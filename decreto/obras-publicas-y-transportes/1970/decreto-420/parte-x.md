@@ -1,0 +1,1 @@
+Rectifícase el artículo 3° del decreto supremo número 373, de fecha 30 de Septiembre de 1970, del Ministerio de Obras Públicas y Transportes, en el sentido que las fechas de apertura y cierre de las inscripciones a que se refiere el mencionado artículo son: 9 de Noviembre de 1970 y 28 de Noviembre de 1970, respectivamente.
