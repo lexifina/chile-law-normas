@@ -1,0 +1,1 @@
+Créase en la comuna de Coyhaique, una Junta Inscriptora Temporal, con sede en la localidad de Ñirehuao, a partir del 1º de junio y hasta el 12 de agosto de 1997, cuyo territorio jurisdiccional será idéntico al de la Circunscripción Electoral Coyhaique.
