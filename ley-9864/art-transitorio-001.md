@@ -1,0 +1,1 @@
+Artículos 1.o Las subvenciones consultadas en la Ley de Presupuestos vigente a la fecha en que se promulgue la presente ley se pagarán en la forma establecida en la Ley de Presupuestos y conforme al procedimiento de esta ley a partir desde la fecha de su publicación en el "Diario Oficial".
