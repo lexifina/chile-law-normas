@@ -1,0 +1,1 @@
+Artículo 26° Los residuos sólidos o líquidos de establecimientos comerciales e industriales que no sean retirados por la Municipalidad, podrán llevarse a los lugares de disposición final establecidos, previa solicitud y pago de la tarifa que corresponda.
