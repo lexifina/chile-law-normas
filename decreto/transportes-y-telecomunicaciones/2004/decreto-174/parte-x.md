@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada para la localidad de Huasco, III Región, señal distintiva XQA-346, individualizada en el acto administrativo señalado en la letra e) de los Vistos, cuyo titular es la Sociedad Radiodifusora el Choapa Limitada.
