@@ -1,6 +1,6 @@
 # Ley 18.614: DISPONE LA ERECCION DE UN MONUMENTO A LOS MARTIRES DE CARABINEROS DE CHILE Y DICTA NORMAS RESPECTO DE LA LEY N° 18.509
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=30005&idVersion=1987-05-07>
-- Date: 1987-05-07 (LeyChile (BCN), versión «Texto Original» vigente desde el 7 de mayo de 1987 (1987-05-07); publicada en el Diario Oficial el 7 de mayo de 1987, promulgada el 27 de abril de 1987)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=30005&idVersion=1989-04-29>
+- Date: 1989-04-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de abril de 1989 (1989-04-29))
 - Text layer: html
 - Units: 9
