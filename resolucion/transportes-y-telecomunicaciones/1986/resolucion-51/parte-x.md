@@ -1,0 +1,1 @@
+Cadúcase la autorización otorgada por Resolución N° 809 de fecha 18 de noviembre de 1985 a la Planta Revisora N° 02, de propiedad de "Servicios Automotrices San Miguel Ltda.", ubicada en calle Departamental N° 2025 comuna de San Miguel, para efectuar revisiones técnicas.
