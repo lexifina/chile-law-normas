@@ -1,0 +1,13 @@
+DISPONE EXCLUSION DE PERSONA QUE INDICA DE LAS NOMINAS DE POSTULANTES SELECCIONADOS PARA EL PRIMER LLAMADO 1989 DEL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL
+Santiago, 16 de Octubre de 1989.- Hoy se resolvió lo que sigue:
+Núm. 3.596 exenta.- Visto: El DS No. 44 (V. y U.), de 1989, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional; la resolución exenta No.
+1.148, de 23 de marzo de 1989, publicada en el Diario Oficial del 01 de Abril de 1989; la resolución exenta No.
+2.432, de 07 de julio de 1989, publicada en el Diario Oficial del 12 de julio de 1989; y,
+Considerando:
+a) Que mediante resolución exenta No. 1.148, de este Ministerio, de 1989, se formuló el primer llamado 1989 del Sistema General Unificado de Subsidio Habitacional conforme al DS No. 44 (V. y U.), de 1988;
+b) Que mediante resolución exenta No. 2.432, de este Ministerio, de 1989, se aprobaron las nóminas de los 9.259 postulantes seleccionados para el goce del Subsidio Habitacional correspondiente al primer llamado 1989 del Sistema General Unificado de Subsidio Habitacional, efectuado por resolución exenta No. 1.148, de este Ministerio, de 1989, nóminas que se publicaron en el Diario La Nación del día 08 de julio de 1989, las que fueron modificadas por resoluciones exentas No. 3.182 y No. 3.369, ambas de este Ministerio, de fechas 12 y 27 de septiembre, de 1989, respectivamente, quedando en 9.291 el número de postulantes seleccionados para el goce de este beneficio;
+c) Que en dichas nóminas se incluyó, entre otros, a don Carlos Patricio Bravo Bravo, a cuyo favor se extendió el Certificado de Subsidio Habitacional Serie A-89 No.
+01-07583, por el equivalente a 150 Unidades de Fomento de subsidio directo;
+d) Que luego de extendido el Certificado de Subsidio Habitacional indicado en el considerando anterior se ha podido comprobar que la cónyuge de don Carlos Patricio Bravo Bravo, doña Rosa del C. Cabezas Madrigal obtuvo algún tipo de solución habitacional que sólo alcanza a constituir parte de la vivienda, manteniéndose a la fecha de postulación de don Carlos Patricio Bravo Bravo como deudora del SERVIU Metropolitano, situación que no se declaró en la solicitud de postulación presentada por el Sr. Bravo Bravo, conforme se acredita en documentos que en fotocopia se acompañan;
+e) Que en tal evento corresponde excluir de las nóminas de postulantes seleccionados para el goce del Subsidio Habitacional correspondiente al primer llamado 1989 del Sistema General Unificado de Subsidio Habitacional a don Carlos Patricio Bravo Bravo, conforme a lo previsto en los artículos 33 y 34 del DS No. 44 (V. y U.), de 1988, dicto la siguiente.
+Resolución:
