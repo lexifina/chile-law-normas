@@ -1,2 +1,0 @@
-Artículo 9°.- El Servicio propenderá al progreso cultural, educacional, deportivo y artístico de los afiliados y sus causantes de asignación familiar, contribuyendo de acuerdo a sus disponibilidades presupuestarias, a su mantenimiento, financiamiento y desarrollo.
-Con este objeto, Bienestar podrá conceder ayudas a los jardines infantiles, hogares sociales, clubes deportivos y, en general, otras actividades que propendan a los fines señalados en el inciso anterior y que beneficien directamente a sus afiliados.
