@@ -1,0 +1,1 @@
+Artículo 2°.- Las sociedades administradoras deberán adecuar los reglamentos internos de los fondos mutuos que administren, a este cuerpo reglamentario, dentro de los 60 días siguientes a la fecha de su publicación en el Diario Oficial.
