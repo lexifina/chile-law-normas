@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Club de Golf Los Libertadores", con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de junio y 29 de septiembre de 2004, otorgadas ante los Notarios Públicos de Santiago, don Gonzalo Hurtado Morales, la primera, y don Juan Ricardo San Martín Urrejola, la segunda.
