@@ -1,0 +1,2 @@
+1°.- Autorízase la existencia legal de la Cooperativa de Viviendas El Encanto del Poeta Ltda., de Santiago, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2°.- Apruébanse los estatutos de la mencionada entidad que se contienen en el acta de la junta general constitutiva, la que se encuentra protocolizada con fecha 30 de abril de 1987, bajo el número 396, en los registros del Notario Público de Santiago don Juan Ricardo San Martín Urrejola.
