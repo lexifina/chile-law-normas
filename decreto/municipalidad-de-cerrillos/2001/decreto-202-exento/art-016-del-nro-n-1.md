@@ -13,16 +13,7 @@ permanente por puesto, por semestre 0,035 UTM
 de temporada por mes o fracción 0,1 U.T.M
 5. Reuniones sociales, carreras, torneos,
 diario 0,1 UTM
-Nota: En casos calificados y excepcionales previa
-autorización de los organismos competentes de la
-Municipalidad, los titulares de los permisos o
-concesiones por ocupación de Bienes Nacionales de
-Uso Público, podrán ceder, vender, o permutar su
-permiso o concesión debiendo pagar a la
-Municipalidad una suma equivalente a 8 UTM, dentro
-del plazo de 30 días de notificada la autorización
-excepto aquellos con autorización producto de un
-beneficio social.
+Nota: En casos calificados y excepcionales previa autorización de los organismos competentes de la Municipalidad, los titulares de los permisos o concesiones por ocupación de Bienes Nacionales de Uso Público, podrán ceder, vender, o permutar su permiso o concesión debiendo pagar a la Municipalidad una suma equivalente a 8 UTM, dentro del plazo de 30 días de notificada la autorización excepto aquellos con autorización producto de un beneficio social.
 6. Las que de entretenciones, espectáculos
 públicos, exposiciones y otros de similares
 características por mes o fracción, por m2 o
@@ -68,5 +59,5 @@ a obras de infraestructura, financiados
 por el Estado tendrán una disminución de
 hasta 90%. INCISO SUPRIMIDO
 16. Puestos de ferias en fechas especiales,
-como navidad u otras similares, por
-puesto, mes o fracción 0,1 UTM
+como Navidad u otras similares, por
+puesto por día 0,004 U.T.M.

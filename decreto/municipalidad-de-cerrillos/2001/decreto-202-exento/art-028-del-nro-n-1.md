@@ -1,7 +1,7 @@
 Artículo 28º: Los servicios que se indican más adelante pagarán los derechos que en cada caso se señalan:
-1. Certificados hechos por funcionarios a
-petición de particulares 0,20 UTM
-2. Certificados de cualquier naturaleza 0,15 UTM
+1. Certificados hechos por funcionarios
+a petición de particulares 0,05 U.T.M
+2. Certificados de cualquier naturaleza 0,05 U.T.M.
 3. Copia de planos, su costo
 más, pagará =0.05 UTM x c/copia
 4. Copia de planos comunales,
