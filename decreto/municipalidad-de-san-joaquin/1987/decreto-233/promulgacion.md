@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase el presente decreto a todas las direcciones municipales, al Juzgado de Policía Local de San Miguel; publíquese en el Diario Oficial, cúmplase y hecho archívese.- Jaime Orpis Bouchon, Alcalde.- Rodrigo Abascal Murrie, Secretario Municipal.
+Lo que comunico a Ud. para su conocimiento y fines a que haya lugar.- Saluda atentamente a Ud.- Rodrigo Abascal Murrie, Secretario Municipal.
