@@ -1,0 +1,6 @@
+Por decreto exento Nº 383, de fecha 8 de noviembre de 1999, del Ministerio de Educación, se reconoció oficialmente al Centro de Formación Técnica Escuela Superior Aeronáutica - ITSA, inscrito en el Registro correspondiente bajo el Nº 265 de fecha 6 de julio de 1999, con domicilio en calle Arzobispo Larraín Gandarilla Nº 385, comuna de Providencia, de la ciudad de Santiago, organizado por Sociedad Centro de Formación Técnica Escuela Superior Aeronáutica Limitada o ITSA Ltda., representada legalmente por don Ernesto Alejandro Urtubia Astudillo, cuyo fin es la docencia a nivel técnico para egresados de enseñanza media.
+Por este mismo decreto, se aprobó el proyecto institucional de dicho Centro de Formación Técnica, según lo dispuesto en el artículo 65º de la ley Nº 18.962, con la carrera y título Técnico de Nivel Superior que se indica, la que podrá impartirse a contar del segundo semestre del año 1999 en la ciudad de Santiago:
+Carrera : Mecánica de Aviación General.
+Título : Técnico de Nivel Superior en Mecánica de
+Aviación General.
+El Ministerio de Educación verificará el desarrollo del proyecto institucional del Centro de Formación Técnica antes mencionado, según lo dispuesto en el artículo 69º de la ley Nº 18.962.
