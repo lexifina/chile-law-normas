@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio de Cooperación en Materia Jurídica, suscrito con el Reino de España el 14 de Abril de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
