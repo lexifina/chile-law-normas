@@ -1,0 +1,2 @@
+Artículo único.- Decláranse ajustados a las disposiciones legales vigentes, los nombramientos a contrata que hubieren efectuado las Municipalidades entre el 8 de Enero y el 30 de Abril de 1975, dentro de las cuotas máximas fijadas por decreto supremo Nº 14, de Interior, de 8 de Enero de 1975, aun cuando no se encuadren dentro de las normas de la ley Nº 11.469, sobre Estatuto de los Empleados Municipales.
+Las designaciones a contrata a que se refiere el inciso anterior no podrán ser renovadas.
