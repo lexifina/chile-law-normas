@@ -1,0 +1,2 @@
+1.- Desígnase a contar del 13 de noviembre del 2000, al Dr. Héctor Martínez Montaner, RUN 7.173.140-5, como Secretario Regional Ministerial de Salud de la III Región, en calidad de segundo subrogante, en ausencia o impedimento del titular.
+2.- El Secretario Regional Ministerial Subrogante asumirá sus funciones en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación del presente decreto.
