@@ -130,8 +130,7 @@ inscripción de más de
 2 (dos) armas de fuego $ 26.127.-
 20 Solicitud de personas jurídicas
 para entregar armas en comodato $ 12.890.-
-II. SOLICITUDES Y DILIGENCIAS RELACIONADAS CON EXPLOSIVOS,
-PRODUCTOS QUIMICOS Y FUEGOS ARTIFICIALES
+II. SOLICITUDES Y DILIGENCIAS RELACIONADAS CON EXPLOSIVOS, PRODUCTOS QUIMICOS Y FUEGOS ARTIFICIALES
 Inscripciones:
 21* Solicitud para construir,
 ampliar, inscribir o renovar
@@ -148,8 +147,8 @@ dinamita 60% o su equivalente
 en otro explosivo:
 a) Hasta 70 Kgs. de dinamita al 60%
 o su equivalente en otros
-ex..
-b) Sobre 70 y hasta 1.000 Kgs. dinamita
+explosivos. $ 2.130 RECTIFICACION
+b) Sobre 70 y hasta 1.000 Kgs. dinamita D.O. 10.09.1999
 al 60% o su equi-
 valente en otros explosivos $ 12.890.-
 c) Sobre 1.000 Kgs. dinamita al 60%
@@ -241,8 +240,7 @@ Complementario de la
 ley 17.798 $ 26.127.-
 33 Solicitud para realizar
 un espectáculo pirotécnico $ 26.127.-
-III. SOLICITUD Y DILIGENCIAS RELACIONADAS CON COMERCIO NACIONAL Y
-EXTERIOR
+III. SOLICITUD Y DILIGENCIAS RELACIONADAS CON COMERCIO NACIONAL Y EXTERIOR
 A. Importaciones definitivas
 34 Solicitud para importar todo
 tipo de elementos sometidos
