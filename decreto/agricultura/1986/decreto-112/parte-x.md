@@ -1,0 +1,2 @@
+1.- Declárase Oficial la XXV Feria Internacional de Santiago y Exposición Agrícola, Forestal y Ganadera, organizada por la Sociedad Nacional de Agricultura a efectuarse en el recinto del Parque Cerrillos, Santiago, entre los días 28 de Octubre y 08 de Noviembre de 1987, ambas fechas inclusive.
+2.- La Exposición y Feria a que se refiere este decreto gozarán de la excención de los impuestos fiscales y municipales establecidos en la ley Nº 11.534.
