@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio "Hipólito Unanue", sobre Cooperación en Salud de los países del Area Andina, suscrito en Lima el 18 de Diciembre de 1971, y el Protocolo Adicional al mismo, firmado en la ciudad de Caracas el 29 de Noviembre de 1974.
