@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y en un medio periodístico de mayor circulación en la comuna.- Gonzalo Duarte Leiva, Alcalde.- Dina Castillo González, Abogado, Secretaria Municipal.
