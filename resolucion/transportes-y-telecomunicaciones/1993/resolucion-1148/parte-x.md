@@ -1,0 +1,1 @@
+El Ministerio de Transportes y Telecomunicaciones llamará a licitación pública para disponer el uso de vías de la ciudad de Santiago que excedan de aquellas licitadas anteriormente y cuyo uso por servicios de transporte de pasajeros se encuentra sujeto a contratos, las que se precisarán en las bases técnicas que se definirán en las bases a que deberá sujetarse esta licitación.
