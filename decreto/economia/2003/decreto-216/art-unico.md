@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el D.S. Nº 125 de 2003 del Ministerio de Economía, Fomento y Reconstrucción que aprobó la Política Nacional de Acuicultura y creó la Comisión Nacional de Acuicultura, en el sentido de reemplazar en su artículo 3º letra m) la expresión "seis" por "siete".
