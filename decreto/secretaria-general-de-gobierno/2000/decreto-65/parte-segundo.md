@@ -1,0 +1,1 @@
+Segundo: Los directores nombrados, atendido lo dispuesto en el artículo 2º transitorio de la ley Nº 19.132, y por razones de buen servicio, deberán asumir de inmediato sus funciones sin esperar la total tramitación del presente decreto.
