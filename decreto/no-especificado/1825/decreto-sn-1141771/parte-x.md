@@ -1,0 +1,4 @@
+1.° Todo el que haya comprado algun fondo y no haya pagado el derecho de alcabala, lo verificará en el término de quince dias perentorios a la publicacion de esto decreto.
+2.° El que no verifique su pago en el término señalado en el artículo anterior, pagará el cuatro tanto de su importe conforme a la lei, siendo la mitad para el denunciante, cuyo nombre se silenciará con toda escrupulosidad.
+3.° Será nulo y de ningun valor cualquiera documento de seguridad que a este fin hagan, el que no se admitirá en ningun Tribunal, quedando el dueño del fundo con todo su derecho, como si no hubiese procedido contrato.
+4.° El Gobierno será inexorable en el cumplimiento de este decreto. Publíquese por bando, fíjese, imprímase en el Boletin y circúlese a los jueces de los partidos para que lo publiquen y ninguno alegue ignorancia.
