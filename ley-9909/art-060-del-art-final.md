@@ -1,1 +1,0 @@
-Artículo 60. El concesionario no podrá impedir a los particulares ni a los establecimientos mineros o de otra naturaleza que existan o puedan existir en las inmediaciones, el uso de las aguas en cuanto las necesiten para la bebida o menesteres domésticos.
