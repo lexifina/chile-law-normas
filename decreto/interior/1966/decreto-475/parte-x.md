@@ -1,0 +1,5 @@
+Compleméntase el decreto reglamentario N° 1.897, del Ministerio del Interior, de 1965, con las siguientes disposiciones:
+1°.- Los Intendentes de las provincias en cuyas ciudades se aplique el sistema de jornada continua de trabajo podrán, por medio de decreto fundado, excluir de esta aplicación a las actividades que estimaren conveniente. Dicho decreto deberá contar, previamente, a su dictación con la aprobación del Ministerio del Interior.
+Las mismas autoridades podrán, una vez desaparecidas las razones que justificaron la exclusión, decretar con el mismo procedimiento, la reincorporación de las actividades de que se trata al sistema de jornada continua.
+2°.- Las Municipalidades cuyas comunas comprendan las ciudades que se aplica la jornada continua de trabajo deberán incorporarse a ese sistema antes del 30 de Junio de 1966.
+La hora de iniciación de las jornadas en dichas Corporaciones será entre las 8,30 y las 9,00 horas. Sus horarios de funcionamiento serán fijados por las propias Municipalidades y las resoluciones que al efecto adopten deberán ser comunicadas al Ministerio del Interior.
