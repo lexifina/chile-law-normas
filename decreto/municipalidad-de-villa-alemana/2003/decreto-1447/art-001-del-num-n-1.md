@@ -1,0 +1,1 @@
+Artículo 1º. La presente ordenanza tiene aplicación dentro de la Comuna de Villa Alemana, respecto de todos los perros que circulen por las calles, plazas y demás lugares de uso público de sus distintas localidades o que se mantengan en ellos.
