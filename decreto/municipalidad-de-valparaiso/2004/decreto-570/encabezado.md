@@ -1,0 +1,3 @@
+APRUEBA LA AMPLIACION DEL PLAZO DE POSTERGACION DE PERMISOS DE CONSTRUCCION DE EDIFICIOS
+Núm. 570.- Valparaíso, 11 de junio de 2004.- Vistos: El acuerdo Nº 10 de fecha 28 de mayo 2004 adoptado en su Décima Sesión Extraordinaria del Concejo Municipal; el ordinario Nº 0875 de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso de 10 de junio 2004; el artículo 117 de la Ley General de Urbanismo y Construcciones; la ley 18.695; la resolución Nº 55 de 31 de enero de 1992 de la Contraloría General de la República; el decreto alcaldicio Nº 1.313 de 6 de diciembre de 2000 y en mi calidad de Alcalde de Valparaíso,
+Decreto:
