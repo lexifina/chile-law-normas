@@ -1,1 +1,0 @@
-Artículo 7º bis: Por resolución del Subsecretario, se determinarán los modelos de: hoja de vida; de calificaciones; hoja de evaluación de desempeño y de observaciones, y hoja de autoevaluación de los funcionarios.
