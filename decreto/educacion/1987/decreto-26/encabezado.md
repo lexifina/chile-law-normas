@@ -1,0 +1,3 @@
+ESTABLECE SUBROGACION PARA CARGO DE SECRETARIO GENERAL DEL CONSEJO DE RECTORES
+Núm. 26.- Santiago, 14 de Enero de 1987.- Visto: Lo dispuesto en el artículo 32 N° 8 de la Constitución Política de la República de Chile; artículo 8° del DFL N° 2, de 1985, de Educación; artículo 3° del Decreto Ley N° 1.608, de 1976; artículo 12 del Decreto Supremo de Hacienda N° 1.178, de 1977; artículo 7°, inciso 5° del DFL N° 338, de 1960, en concordancia con los artículos 16°, letra a) y 23° inciso 2° del mismo cuerpo legal y la Resolución N° 1.050 de 1980, de la Contraloría General de la República.
+Decreto:
