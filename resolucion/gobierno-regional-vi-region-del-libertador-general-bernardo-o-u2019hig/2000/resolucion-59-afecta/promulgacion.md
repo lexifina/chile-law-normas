@@ -1,0 +1,1 @@
+Anótese, comuníquese y tómese razón por la Contraloría Regional.- Raúl Herrera Herrera, Intendente Regional y Presidente Gobierno Regional VI Región.- Jorge San Martín Leyton, Secretario Ejecutivo Consejo Regional, Ministro de Fe.
