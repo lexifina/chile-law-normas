@@ -1,0 +1,1 @@
+Artículo 118. La cantidad que eventualmente, la Dirección deba pagar al contratista como resultado de un reclamo acogido favorablemente, se hará en el estado de pago más próximo. En caso de atraso regirá lo prescrito en el artículo 156.

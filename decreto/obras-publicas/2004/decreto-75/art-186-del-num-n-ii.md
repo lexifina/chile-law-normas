@@ -1,0 +1,1 @@
+Artículo 186. Las normas indicadas en el artículo 185 se podrán también aplicar en lo pertinente, cuando se proceda a liquidar un contrato con anterioridad a la terminación de la obra, previo informe favorable del Director General.

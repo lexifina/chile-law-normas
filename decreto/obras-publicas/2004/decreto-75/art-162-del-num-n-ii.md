@@ -1,0 +1,1 @@
+Artículo 162. El contratista no tiene derecho a prórroga de plazo por los atrasos que puedan experimentar los trabajos, como consecuencia del rechazo que efectúe la inspección fiscal de materiales u obras que no cumplan con las condiciones del contrato.

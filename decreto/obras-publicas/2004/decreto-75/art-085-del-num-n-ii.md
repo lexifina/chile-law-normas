@@ -1,0 +1,1 @@
+Artículo 85. La autoridad correspondiente podrá solicitar por escrito a los proponentes, aclaraciones con respecto a sus propuestas. Estas no podrán alterar la esencia de la oferta o el precio de la misma, ni violar el principio de igualdad de los licitantes.

@@ -1,0 +1,1 @@
+Artículo 67. El Registro de Obras Menores llevará la Hoja de Vida de todos los contratistas inscritos en su Registro, la que tendrá el mismo objetivo que el que lleva el Registro de Obras Mayores y deberá contener todos los antecedentes señalados en el artículo 66.
