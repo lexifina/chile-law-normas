@@ -1,0 +1,1 @@
+Por Decreto No. 109, de 1986, se aprobó una modificación al convenio de traspaso del Liceo C - 39, de Villarrica, aprobado por Decreto No. 8.876, de 1981, de Educación, que incide en la cláusula sexta, relativa al bien raíz.
