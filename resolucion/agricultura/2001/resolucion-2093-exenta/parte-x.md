@@ -1,0 +1,1 @@
+1.- Autorízase el ingreso al país de granos a granel, desde áreas no libres de fiebre aftosa, destinados a la alimentación animal, cargados en naves marítimas, que hayan sido sometidos a procedimientos de secado por calor industrial a no menos de 100° C durante un minuto, proceso que deberá constar en un certificado que ampare la partida.
