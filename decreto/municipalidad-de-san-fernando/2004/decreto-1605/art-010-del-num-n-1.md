@@ -1,0 +1,3 @@
+Artículo 10º: La Secretaría Municipal, con la colaboración de las Unidades Técnicas correspondientes, y previa visación del Secretario Municipal, informará al Alcalde el cumplimiento de las exigencias establecidas en el artículo 6º, y solicitará su inscripción en el Registro correspondiente. Dicha inscripción se ordenará mediante decreto alcaldicio.
+Cualquier irregularidad en cuanto a la veracidad de los antecedentes presentados será causal para rechazar la solicitud de inscripción de una institución.
+Será responsabilidad del Secretario Municipal solicitar a las instituciones aclaraciones respecto de la presentación de antecedentes o la entrega de los documentos faltantes o complementarios de los ya presentados.

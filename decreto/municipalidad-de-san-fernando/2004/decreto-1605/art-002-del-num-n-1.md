@@ -1,0 +1,3 @@
+Artículo 2º: El presente Registro estará a cargo de la Secretaría Municipal, en cuanto a su elaboración, actualización y publicación a través de los medios electrónicos correspondientes.
+Corresponderá, además, a esta Secretaría el envío de información de los Registros a la Subsecretaria de Desarrollo Regional del Ministerio del Interior, para la formación del Registro Central a cargo de esta Subsecretaría, dentro del plazo y en las formas fijadas por ésta.
+Los Registros y sus antecedentes estarán a disposición de la Contraloría General de la República para su fiscalización, y de los demás organismos competentes del Estado que así lo requieran.
