@@ -1,0 +1,4 @@
+Ley núm. 11,156
+FIJA PLAZO EN QUE OFICIALES DE ARMAS Y LOS EMPLEADOS MILITARES, NAVALES Y DE AVIACION QUEDARAN COMPRENDIDOS EN RETIRO ABSOLUTO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
