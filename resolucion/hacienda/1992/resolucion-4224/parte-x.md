@@ -1,0 +1,1 @@
+Incorpórase a las Notas Explicativas del Arancel Aduanero la actualización No. 7 de Julio de 1990, emitida por el Consejo de Cooperación Aduanera de Bruselas, conforme a las traducciones efectuadas por las autoridades aduaneras de España.
