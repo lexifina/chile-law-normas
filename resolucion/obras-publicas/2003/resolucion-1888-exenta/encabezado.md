@@ -1,0 +1,15 @@
+DETERMINA LOS ACTOS, DOCUMENTOS Y ANTECEDENTES DE LA DIRECCION DE VIALIDAD QUE ESTARAN AFECTOS A SECRETO O RESERVA
+Núm. 1.888 exenta.- Santiago, 14 de marzo de 2003.- Vistos:
+- El artículo 13 del DFL Nº 1/19.653 de 2001, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.575.
+- El D.S. Segpres Nº 26 de 2001, que reglamenta sobre el secreto o reserva de los actos y documentos de la Administración del Estado.
+- La resolución Nº 520 de 1996 de la Contraloría General de la República.
+- El DFL MOP Nº 850 de 1997, que fija el texto actualizado de la ley Nº 15.840 de 1964 y del DFL Nº 206 de 1960, del Ministerio de Obras Públicas.
+Considerando:
+- Que, el artículo 13 del DFL 1/19.653 establece como principio rector de la Administración del Estado la probidad administrativa.
+- Que, conforme a lo dispuesto en el D.S. Segpres Nº 26 de 2001, la función pública debe ser ejercida con transparencia, de manera que permita y promueva el conocimiento de los procedimientos, contenidos y fundamentos de las decisiones que se adopten en el ejercicio de ella.
+- Que, en tal virtud y salvo las excepciones establecidas en el D.S. Segpres Nº 26 de 2001 y en otras normas vigentes, los actos administrativos de los Organos de la Administración del Estado son públicos.
+- Que, de acuerdo al considerando anterior, se exceptúan de la publicidad los actos administrativos, documentos y antecedentes declarados secretos o reservados de conformidad a la normativa del D.S. Segpres Nº 26 de 2001, sin perjuicio de lo establecido en leyes o reglamentos especiales.
+- Que, el D.S. Segpres Nº 26 de 2001 en su artículo 8 dispone que la declaración de secreto o reserva sólo puede fundarse en la protección de intereses públicos o privados, señalando expresa y taxativamente los casos.
+- Que, asimismo, el D.S. Segpres Nº 26 de 2001 dispuso que los órganos de la Administración del Estado deben clasificar aquellos actos y documentos que revistan el carácter de secretos o reservados conforme a los criterios señalados precedentemente y en virtud de todo lo anterior.
+- Que, sin perjuicio de lo establecido en la ley Nº 19.628, sobre protección a la intimidad, y en otras disposiciones legales especiales,
+R e s u e l v o:
