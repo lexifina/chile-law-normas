@@ -1,0 +1,2 @@
+Artículo único: Las subvenciones a los establecimientos de enseñanza, dispuestas por el decreto con fuerza de ley Nº 2, de Educación, de 1998, correspondiente al mes de diciembre de 1999, se pagarán a contar del día 23 de ese mes.
+Para el cumplimiento de lo señalado en el artículo anterior, la información que deban remitir los establecimientos en dicho mes, de acuerdo a lo dispuesto en el artículo 14 del decreto supremo de Educación Nº 8.144, de 1980, deberá entregarse a los respectivos Departamentos Provinciales de Educación antes del día 2 de diciembre de 1999.
