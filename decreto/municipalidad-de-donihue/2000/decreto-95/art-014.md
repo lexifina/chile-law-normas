@@ -1,0 +1,1 @@
+Art. 14: Al momento de formalizar la respectiva inscripción, los interesados deberán acompañar los documentos que acrediten los requisitos señalados en el artículo 12 del presente Reglamento, los que serán detallados en el decreto a que se refiere el artículo precedente.
