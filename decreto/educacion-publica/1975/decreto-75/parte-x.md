@@ -1,0 +1,2 @@
+1°.- Declárase Monumento Nacional al edificio denominado "Ex palacio Arzobispal", ubicado en calle Compañía N° 1005 al N° 1039, inclusive, y calle Ahumada N°402 al 442, inclusive, de la comuna de Santiago.
+2°.- Declárase Monumento Nacional al "Templo Parroquial de El Sagrario", ubicado en calle Ahumada entre el ex Palacio Arzobispal y la Catedral de Santiago, frente a la Plaza de Armas de la comuna de Santiago.
