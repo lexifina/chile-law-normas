@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Pangea", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de julio y 11 de noviembre de 2004, otorgadas ante los Notarios Públicos de Santiago, don Max Ringeling Hunger, la primera, y don René Benavente Cash, la segunda.
