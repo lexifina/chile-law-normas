@@ -1,0 +1,1 @@
+1.- Desígnase al Abogado don Pablo Francisco Corvalán Alvarado, RUT 9.250.275-9, profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana, a contar del 1 de octubre de 2002.
