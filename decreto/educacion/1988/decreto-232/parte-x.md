@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia de doña Blanca Torres Barnett, al H. Consejo de Calificación Cinematográfica a contar desde el 15 de abril de 1988.
+2.- Desígnase a contar desde esta fecha a doña Cristina Sanz Albornoz, actual Juez del Tercer Juzgado de Menores de Santiago, como representante del Poder Judicial ante el H. Consejo de Calificación Cinematográfica, por el plazo de dos años, en reemplazo de doña Blanca Torres Barnett.
