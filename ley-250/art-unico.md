@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza a la corporacion denominada "Iglesia Episcopal Anglicana de Valparaiso" para que, en conformidad a lo dispuesto en el art. 556 del Código Civil, pueda conservar por treinta años la propiedad del inmueble que actualmente posee en el cerro de la Concepcion de esa ciudad.
