@@ -1,1 +1,0 @@
-Art. 27. El Ministerio de Hacienda presentará al Presidente de la República una exposición sobre el estado de la Hacienda Pública, sobre la situación del crédito fiscal y sobre la política financiera general del Gobierno; esta exposición será enviada al Congreso juntamente con el proyecto de ley de presupuestos.
