@@ -1,0 +1,1 @@
+Artículo transitorio.- Los automóviles de alquiler que porten letreros sobre la tapa del portamaletas, tendrán el plazo de un año contado desde la fecha de publicación de la presente resolución para su retiro.
