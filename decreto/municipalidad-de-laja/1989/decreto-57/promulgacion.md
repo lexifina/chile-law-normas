@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, transcríbase a Intendencia Región del Bío Bío, dése copia al Juzgado de Policía Local y Departamentos Municipales.- Leslie Smith Clavería, Alcalde(S).- Georgina Toledo Rocha, Secretaria Municipal(S).
