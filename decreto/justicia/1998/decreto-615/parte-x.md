@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Iglesia Concilio Internacional de Iglesias Pentecostales de Jesucristo de Chile'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de agosto de 1997, 24 de marzo y 23 de abril de 1998, todas otorgadas ante el Notario Público de La Cisterna, don Clovis Toro Campos.
