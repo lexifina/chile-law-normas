@@ -1,6 +1,0 @@
-Por resolución No. 1.353, de 28 de Septiembre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a doña María Angélica Bustamante Barría, R.U.T. No. 7.947.913-6, domiciliada en la ciudad de Puerto Montt, calle Chillán No. 138, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en el Sector La Pasada, Río Maullín, Comuna de Maullín, Provincia de Llanquihue, X Región, en un área de 50.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1.519 y la Carta del Instituto Hidrográfico de la Armada No. 724:
-Vértice A Latitud 41° 36' 15,0" S Longitud 73° 36' 21,0" W
-Vértice B Latitud 41° 36' 18,0" S Longitud 73° 36' 16,0" W
-Vértice C Latitud 41° 36' 25,0" S Longitud 73° 36' 24,0" W
-Vértice D Latitud 41° 36' 22,0" S Longitud 73° 36' 29,0" W
-El Alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
