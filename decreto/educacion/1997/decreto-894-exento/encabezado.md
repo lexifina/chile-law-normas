@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA EN DIAS SABADOS, DOMINGOS Y FESTIVOS, EXIMIENDO DE OBLIGACIONES DE USO DE DISCO DISTINTIVO FISCAL Y PONE TERMINO A CONDICIONES DE USO EXCEPCIONAL PARA VEHICULO QUE SE SEÑALA
+Núm. 894 exento.- Santiago, 27 de agosto de 1997.- Vistos: Las disposiciones del Decreto Ley Nº 799 de 1974, modificado por el Decreto con Fuerza de Ley Nº 12-2.345 de 1979, y por la Ley Nº 18.627; la Resolución Nº 520 de 1996 de Contraloría General de la República; las atribuciones que le confiere al Presidente de la República, el Nº 8 del artículo 32º de la Constitución Política de la República de Chile, y
+Considerando: Que la necesidad de cumplir en forma eficiente y oportuna las labores que desarrolla la Junta Nacional de Jardines Infantiles, hace conveniente que el vehículo que posee dicho Servicio pueda circular en días sábados, domingos y festivos.
+D e c r e t o:
