@@ -1,0 +1,1 @@
+Artículo Nº10: Todos los establecimientos donde se expenden y distribuyen bebidas alcohólicas, estarán sujetos a la vigilancia de Carabineros de Chile, y serán de libre acceso a los Inspectores Municipales, Servicio de Impuestos Internos, Servicio Agrícola y Ganadero e Higiene Ambiental cuando corresponda.

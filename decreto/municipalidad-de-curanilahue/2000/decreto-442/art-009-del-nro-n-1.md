@@ -1,0 +1,1 @@
+Artículo Nº9: De acuerdo a la ley 19.418 artículo 43 Nº1, letra F, la junta de vecinos emitirán su opinión en el proceso de otorgamiento y caducidad de patentes de bebidas alcohólicas y colaborarán en la fiscalización del adecuado funcionamiento de los establecimientos en que se expendan.
