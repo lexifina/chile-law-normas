@@ -1,0 +1,1 @@
+Artículo 2°- Las solicitudes en trámite sobre división de predios rústicos al publicarse el presente decreto ley en el Diario Oficial continuarán tramitándose de conformidad a la respectiva ley vigente. Las que se presenten con posterioridad a dicha publicación, deberán regirse por las disposiciones de este decreto ley.
