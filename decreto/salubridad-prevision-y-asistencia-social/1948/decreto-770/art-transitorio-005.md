@@ -1,0 +1,3 @@
+Artículo 5° Los titulares de los montepíos vigentes a la fecha de la promulgación de estos Estatutos tendrán derecho a asistencia médica y cuota mortuoria siempre que acepten quedar afectos al descuento establecido en la letra d) del artículo 10. Este descuento se hará efectivo desde la fecha indicada en este artículo.
+Los jubilados por las leyes números 6,966 y 8,121 tendrán derecho a asistencia médica en la forma establecida en el artículo 27 de estos Estatutos y a cuota mortuoria siempre que se sometan voluntariamente al pago de una imposición mensual del 10% de su pensión.
+Este derecho deberá ejercerse dentro de los sesenta días siguientes a la promulgación de estos Estatutos.
