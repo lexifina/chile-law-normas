@@ -1,0 +1,1 @@
+ACEPTA RENUNCIA VOLUNTARIA A DR. LEONEL ROJAS STOLZE Núm. 694.- Santiago, 25 de Marzo de 1993.- Visto: la renuncia voluntaria del interesado, lo dispuesto en los Arts. 7° y 141° de la Ley N° 18.834 y teniendo presente las facultades que me confieren los Arts. 18° del Decreto Ley N° 2763 de 1979 y 32° N° 12 de la Constitución Política de la República de Chile Decreto:
