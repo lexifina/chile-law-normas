@@ -1,0 +1,1 @@
+Artículo único.- Amplíase hasta el 15 de Julio de 1985, el plazo para pagar los impuestos por permiso de circulación correspondientes a los vehículos clasificados en los números 1 a 3, ambos inclusive, de la letra b) del artículo 12° del decreto ley No. 3.063, de 1979.
