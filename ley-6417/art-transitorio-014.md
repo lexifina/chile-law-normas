@@ -1,0 +1,1 @@
+Art. 14. Los actuales jueces de tercera categoría de los Juzgados del Trabajo, podrán ejercer su profesión de abogado hasta tres años después de dictada la presente ley, en todos aquellos juicios que tengan pendientes.
