@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo N°. 1.173, de 07 de octubre de 1991, aún no publicado en el Diario Oficial, que concedió personalidad jurídica a la entidad denominada "Rotary Club Chillán", en el sentido que la primera escritura citada en el número de 2 de dicho decreto es de fecha 15 de marzo de 1990 y no como en dicho numerando se señala.
