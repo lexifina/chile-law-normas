@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Asociación de Diabéticos de Chile", con domicilio en el departamento de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas 5 de Agosto de 1975 y 10 de Noviembre de 1975, otorgadas ante los notarios de Santiago, con Osvaldo Pereira González y Herman Chadwick Valdés, respectivamente.
