@@ -1,0 +1,3 @@
+1.- Suprímense, a contar del día 1º de marzo de 1998, las Oficinas de Registro Civil e Identificación de Hualaihué y Rolecha, situadas en la comuna de Hualaihué, Provincia de Palena, X Región de Los Lagos, y anéxanse sus territorios jurisdiccionales a la circunscripción de Registro Civil de Caleta Hornopirén.
+2.- Sustitúyese, a contar de la misma fecha, la denominación de la circunscripción y Oficina de Registro Civil de Caleta Hornopirén, por la de Hornopirén.
+3.- Los nuevos límites de la circunscripción de Hornopirén corresponderán a los de la comuna de Hualaihué, determinados en el artículo 10, letra E, número 2, del D.F.L. Nº 3-18.715 de 1989, del Ministerio del Interior, publicado en el Diario Oficial del día 5 de diciembre del mismo año.
