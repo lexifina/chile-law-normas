@@ -1,0 +1,1 @@
+Artículo único.- Renuévase, por un período de tres (3) años, la designación de don Carlos Aldunate del Solar, como representante de la Sociedad Chilena de Arqueología, ante el Consejo de Monumentos Nacionales.
