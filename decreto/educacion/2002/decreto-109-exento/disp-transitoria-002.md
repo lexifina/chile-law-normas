@@ -1,0 +1,1 @@
+Segundo artículo transitorio: Los establecimientos educacionales que imparten enseñanza media técnico - profesional deberán elaborar el primer Reglamento de Práctica y Titulación a más tardar el 30 de junio de 2002.
