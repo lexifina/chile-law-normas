@@ -1,0 +1,3 @@
+MODIFICA DISPOSICIONES LEGALES QUE INDICA, RESPECTO DE TRABAJADORES EMBARCADOS O GENTE DE MAR Y SUSTITUYE ARTICULO 14 DE LA LEY N° 18.018
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de Ley:
