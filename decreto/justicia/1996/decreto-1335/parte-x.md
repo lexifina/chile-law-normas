@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club Rapa Nui", con domicilio en la provincia de Isla de Pascua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de mayo de 1995 y 5 de septiembre de 1996, otorgadas ante los Notarios Públicos de Isla de Pascua, doña María Cristina Núñez Martínez, suplente del titular, don Bernardo Toro Villarroel y de Santiago, don Gonzalo Hurtado Morales, respectivamente.
