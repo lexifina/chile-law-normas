@@ -1,0 +1,2 @@
+Desígnase al abogado don Rodrigo Javier Medina Vidal, R.U.T. Nº 10.102.062-2, profesional grado 9º E.U., a contrata, para que desempeñe la función de abogado del Servicio de Tesorerías, en las comunas de Santiago, Recoleta e Independencia, de la provincia de Santiago, mientras dure la ausencia de los abogados antes individualizados.
+Lo anterior, sin perjuicio que este funcionario continúe como abogado del Servicio de Tesorerías en las comunas que se señala en el Nº 1 de la resolución interna Nº 1.251, de 1998.
