@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Soledad Alvear Valenzuela, Ministro de Justicia.- Carlos Figueroa Serrano, Ministro del Interior.
+Lo que transcribo para su conocimiento.- Le saluda atentamente, José Antonio Gómez Urrutia, Subsecretario de Justicia.
