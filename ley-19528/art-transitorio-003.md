@@ -1,0 +1,1 @@
+Artículo 3º.- Las obligaciones contraídas en virtud de la ley Nº 18.010 con anterioridad a la entrada en vigencia de esta ley, continuarán rigiéndose por las normas en vigor al momento en que éstas se contrajeron y hasta su extinción.
