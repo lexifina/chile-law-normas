@@ -1,0 +1,3 @@
+Establece que los nacidos en el territorio de Chile que, siendo hijos de extranjeros que se encuentren en el país al servicio de su Gobierno, o hijos de extranjeros transeuntes, resolviesen optar por la ciudadanía chilena, conforme al artículo 5.o número 1 de la Constitución, deberán hacerlo mediante una declaración ante el Intendente o Gobernador respectivo o ante el Agente Diplomático o Cónsul de la República en el extranjero, en el plazo fatal de un año, contado desde la fecha en que el interesado cumpla veintiún años.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
