@@ -1,0 +1,2 @@
+Artículo 3º: Las instituciones públicas de carácter ambiental serán las encargadas de orientar y coordinar todo trabajo ecológico-ambiental y actuarán válidamente dentro de su competencia y en la forma que prescriba la ley.
+Sin perjuicio de lo anterior, el Municipio podrá solicitar informes o aportes técnicos a personas naturales o jurídicas que tengan conocimientos específicos, respecto de las materias contempladas en la presente Ordenanza.
