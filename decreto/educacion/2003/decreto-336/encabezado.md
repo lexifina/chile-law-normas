@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO PARA EL NOMBRAMIENTO DE LOS INTEGRANTES DEL DIRECTORIO, DEL COMITÉ CONSULTIVO NACIONAL, DE LOS CONSEJOS REGIONALES Y DE LOS COMITES CONSULTIVOS REGIONALES DEL CONSEJO NACIONAL DE LA CULTURA Y LAS ARTES
+Núm. 336.- Santiago, 12 de septiembre de 2003.- Visto: Lo dispuesto en los artículos 32 Nº 8 y 35 de la Constitución Política de la República; ley Nº 19.891, que crea el Consejo Nacional de la Cultura y las Artes; ley Nº 18.956 y resolución Nº 520 de 1996, de la Contraloría General de la República; y
+Considerando: Que, la ley Nº 19.891 que crea el Consejo Nacional de la Cultura y las Artes dispone que las designaciones de los integrantes que indica del Directorio, del Comité Consultivo Nacional, de los Consejos Regionales y de los Comités Consultivos Regionales deben realizarse en la forma que determine el reglamento.
+D e c r e t o :
+Apruébase el reglamento para el nombramiento de los integrantes del Directorio, del Comité Consultivo Nacional, de los Consejos Regionales y de los Comités Consultivos Regionales del Consejo Nacional de la Cultura y las Artes:
