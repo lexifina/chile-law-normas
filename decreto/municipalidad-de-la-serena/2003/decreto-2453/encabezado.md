@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA QUE FIJA HORARIO DE FUNCIONAMIENTO DE ESTABLECIMIENTOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS
+Núm. 2.453/03.- La Serena, 8 de septiembre de 2003.- Vistos y considerando: Decreto Nº 176/02 de fecha 18 de enero del año 1997 que aprueba la Ordenanza Municipal que Fija Horario de Funcionamiento de Establecimientos de Expendio de Bebidas Alcohólicas, publicada el día sábado 26 de enero de 2002 en el Diario Oficial; Acuerdo del Concejo Comunal en Sesión Ordinaria Nº 506 de fecha 3 de septiembre de 2003, que aprueba modificar el artículo 4º de la referida Ordenanza Municipal; lo dispuesto en la ley Nº 17.105 sobre Alcoholes; y las facultades que me confiere el texto refundido de la ley Nº18.695 Orgánica Constitucional de Municipalidades,
+D e c r e t o:
