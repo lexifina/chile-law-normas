@@ -1,0 +1,1 @@
+Créase un Centro de Reinserción Social en la Región Metropolitana, sector Sur, de la comuna de La Cisterna, Provincia de Santiago, cuya dirección y administración corresponderá a Gendarmería de Chile.
