@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Protección y Desarrollo del Patrimonio Histórico Naval y Marítimo'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de diciembre de 1997, y 28 de julio de 1998, otorgadas ante el Notario Público de Valparaíso, don Luis Enrique Fischer Yávar.
