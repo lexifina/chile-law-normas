@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese el punto final de su artículo 1º, por un punto y coma, agregándose a continuación la conjunción "y", y la siguiente frase final: "comuna de Paredones, localidad de San Pedro de Alcántara, días 3, 4 y 5 de Octubre.".
