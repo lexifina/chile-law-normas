@@ -1,1 +1,0 @@
-RECONOCE CAPITAL INMOVILIZADO DEL FERROCARRIL DE ANTOFAGASTA A BOLIVIA AL 31 DE DICIEMBRE DE 1995 Núm. 18.- Santiago, 20 de marzo de 1996.- Visto: El oficio 5300/96/051, de 20 de febrero de 1996, del Ferrocarril de Antofagasta a Bolivia; lo dispuesto en los artículos 76 y 100 N° 4 de la Ley General de Ferrocarriles, y el artículo 1° de la Ley N° 16.436, R e s u e l v o:
