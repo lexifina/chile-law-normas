@@ -1,0 +1,6 @@
+# Decreto 118 de 1995, Ministerio de Transportes y Telecomunicaciones: AUTORIZA CIRCULACION DE VEHICULO EN LOS TERMINOS QUE SEÑALA Y SU USO PRIVATIVO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=20256&idVersion=1995-10-04>
+- Date: 1995-10-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de octubre de 1995 (1995-10-04); publicada en el Diario Oficial el 4 de octubre de 1995, promulgada el 12 de septiembre de 1995)
+- Text layer: html
+- Units: full text (no article headings found)
