@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Siete Alces de Chile, Chillán", con domicilio en la provincia de Ñuble, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 30 de diciembre de 1987 y 28 de agosto de 1989, otorgadas ante el Notario Público de Chillán, don Manuel Martin Alamos.
