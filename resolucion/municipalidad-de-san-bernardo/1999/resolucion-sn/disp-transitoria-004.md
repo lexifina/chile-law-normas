@@ -1,0 +1,1 @@
+Artículo cuarto: Las reclamaciones que se efectúen al tenor de lo dispuesto en el artículo 30 del presente reglamento no suspenderán los efectos de la elección, salvo resolución en contrario del Tribunal Electoral Regional Metropolitano.
