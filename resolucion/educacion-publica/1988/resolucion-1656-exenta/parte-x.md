@@ -1,0 +1,2 @@
+Por resolución exenta No. 1.656 de fecha 23 de junio de 1988, del Subsecretario de Educación Pública, se aprobaron las modificaciones introducidas al siguierite plan y programas de estudio al Centro de Formación Técnica Pitágoras, de la carrera y título técnico que se indica, para impartirse a contar del año 1988 en la Sede Central Concepción y Sedes de Talca, Temuco, Chillán, Los Angeles y Valdivia, con la siguiente denominación:
+Carrera: Contabilidad General mención Computación Título: Contador General mención Computación
