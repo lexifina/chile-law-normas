@@ -1,0 +1,1 @@
+Artículo 32º.- Pendiente del espacio público: El espacio público existente o proyectado no podrá disminuirse en su ancho por el desarrollo de taludes, muros de contención u otros elementos de adecuación de los desniveles existentes entre el predio y ese espacio público.

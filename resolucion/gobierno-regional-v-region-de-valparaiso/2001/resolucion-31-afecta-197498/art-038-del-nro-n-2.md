@@ -1,0 +1,1 @@
+Artículo 38º.- El trazado de nuevas vías públicas o privadas en el área urbana, deberán cumplir con las normas establecidas por el Art. 2.3.1, 2.3.2, 2.3.3, 2.3.4 y 2.3.5 de la Ordenanza General de Urbanismo y Construcciones, sin perjuicio de observar los estándares mínimos indicados en el Art. 40º de la presente ordenanza.
