@@ -87,7 +87,7 @@ COLECTORAS DISTRIBUIDORAS:
 - Av. Portugal
 - Av. Príncipe de Gales
 - Av. Ricardo Cumming
-- Av. Hojas Magallanes
+- Av. Rojas Magallanes, entre Maturana y Av. Tobalaba.
 - Av. Salvador
 - Av. San Nicolás
 - Av. Simón Bolívar
