@@ -1,0 +1,1 @@
+Artículo 3°- Por decreto supremo del Ministerio de Justicia, que suscribirá además el Ministerio de Hacienda, se determinará la ubicación en la Escala Unica de los cargos de las plantas de los Juzgados de Letras de Menores de Talcahuano y Sexto de Santiago.
