@@ -1,0 +1,3 @@
+1°.- Desígnase tercer subrogante en el cargo de Jefe de División Resoluciones a doña Patricia Rebeca del Carmen Ulloa Vásquez, Rut: 4.958.311-7, Fiscalizadora, grado 13°
+2°.- La presente resolución será habilitante respecto del cargo en el que se subroga y complementa en la parte pertinente la Resolución No. 045, de 28 de Enero de 1987, de esta Dirección Regional.
+3.- Por razones impostergables de buen servicio, la funcionaria designada precedentemente, asumirá su cargo cuando las circunstancias lo requieran, sin esperar la total tramitación de la presente resolución de acuerdo a lo previsto en el artículo 139, del DFL No. 338 de 1980.-
