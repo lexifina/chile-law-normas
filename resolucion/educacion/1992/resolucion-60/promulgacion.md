@@ -1,0 +1,1 @@
+Anótese, regístrese, tómese razón y publíquese.- Ricardo Lagos Escobar, Ministro de Educación, Presidente Consejo Superior de Educación.- María Josefina Lemaitre del Campo, Secretaria Ejecutiva Consejo Superior de Educación.
