@@ -1,0 +1,4 @@
+FIJA NORMAS DE PROCEDIMIENTO DE PILOTAJE Y LIMITES DE ESTACIONES DE TRANSFERENCIA DE PRACTICOS PARA NAVES QUE PROVENGAN DE LA ANTARTICA O DEL OCEANO ATLANTICO Y SE DIRIJAN VIA CANAL BEAGLE AL ESTRECHO DE MAGALLANES O A PUERTOS UBICADOS EN LA ZONA AUSTRAL DE CHILE
+DGTM. y M. Ordinario No. 12600/766 Vrs.- Valparaíso, 10 de Abril de 1989.- Vistos: Lo dispuesto en los artículos 5o., 29o. y 34o. y siguientes de la Ley de Navegación, aprobado por DL No. 2.222 de 21 de Mayo de 1978; el ejercicio de las atribuciones que me confieren los artículos 47 y 48 del Reglamento de Practicaje y Pilotaje, aprobado por DS (M) No. 397, de 08 de Mayo de 1985; Resolución DGTM. y MM. Ordinario No.
+12.600/410 Vrs., de 27 de Octubre de 1986, donde se fija los Límites de Puerto, Zona de Espera de Prácticos, Estaciones de Transferencia y Rutas de Entrada y Salida de Puerto,
+Resuelvo:
