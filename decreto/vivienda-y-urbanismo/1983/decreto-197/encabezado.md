@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE QUILPUE EN SECTOR "ESTERO VIEJO"
+Santiago, 22 de Noviembre de 1983.- Hoy se decretó lo siguiente:
+Núm. 197.- Visto: Lo dispuesto en los artículos 2º y 9º de la Ley Nº 16.391 y 12º letra i) del D.L. Nº 1.305 de 1976; el artículo 50º del D.F.L. Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el ordinario Nº 1.965, de 13 de Julio de 1983, del Servicio de Vivienda y Urbanización V Región de Valparaíso; el ordinario Nº 680, de 22 de Julio de 1983, de la I. Municipalidad de Quilpué; la resolución exenta Nº 609, de 8 de Agosto de 1983, del Sr. Intendente V Región de Valparaíso; el ordinario Nº 0705, de 12 de Agosto de 1983, de la Secretaría Ministerial de Vivienda y Urbanismo V Región de Valparaíso; el ordinario Nº 278, de 15 de Septiembre de 1983; de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y los demás antecedentes que se acompañan,
+Decreto:
