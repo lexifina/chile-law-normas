@@ -1,6 +1,5 @@
 FONDO DE EDUCACION Y EXTENSION SINDICAL
-Santiago, 23 de Octubre de 1967.- Hoy se dictó el siguiente
-decreto con fuerza de ley:
+Santiago, 23 de Octubre de 1967.- Hoy se dictó el siguiente decreto con fuerza de ley:
 Núm. 6.- Considerando:
 1.- Que la ley N° 16.625, de 29 de Abril de 1967, estableció el Fondo de Educación y Extensión para satisfacer las necesidades de los trabajadores campesinos de capacitarse en materias sindicales y de contar con los medios de extensión que les permitan hacer del sindicato un organismo capaz de cumplir adecuadamente sus fines.
 2.- Que esta ley reconoció a los trabajadores campesinos el derecho a organizarse sindicalmente con la más amplia libertad y con la sola condición de observar la ley y el estatuto que ellos mismos se impongan.
