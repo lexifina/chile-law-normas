@@ -1,1 +1,0 @@
-Artículo 24°.- El afiliado que sea expulsado de Bienestar por el Consejo Administrativo, en conformidad a lo previsto en el Reglamento General, sólo podrá solicitar su reincorporación transcurrido el plazo de doce meses, contados desde la fecha en que le fue notificada la sanción.
