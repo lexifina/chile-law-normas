@@ -1,0 +1,3 @@
+DESIGNA SECRETARIO REGIONAL MINISTERIAL DE MINERIA EN LA II REGION DE ANTOFAGASTA
+Núm. 175.- Santiago, 22 de octubre de 2001.- Visto: El oficio reservado Nº 036 de fecha 25 de septiembre de 2001 del señor Intendente de la II Región de Antofagasta; lo establecido en el decreto ley Nº 575 de 1974, del Ministerio del Interior y sus modificaciones posteriores; en la ley Nº 18.834 Estatuto Administrativo; en la ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el DFL Nº 6 de 1990, del Ministerio de Minería; en la resolución Nº 520 de 1996, de la Contraloría General de la República, y en uso de las facultades que me confiere el artículo 32, Nº 12, de la Constitución Política de la República,
+D e c r e t o:
