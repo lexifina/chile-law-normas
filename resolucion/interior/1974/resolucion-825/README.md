@@ -1,0 +1,6 @@
+# Resolución 825 de 1974, Ministerio del Interior: CREA COMITE EJECUTIVO COORDINADOR DE LAS EMPRESAS DE SERVICIO PUBLICO QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1124496&idVersion=1974-07-30>
+- Date: 1974-07-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de julio de 1974 (1974-07-30); publicada en el Diario Oficial el 30 de julio de 1974, promulgada el 22 de julio de 1974)
+- Text layer: html
+- Units: full text (no article headings found)
