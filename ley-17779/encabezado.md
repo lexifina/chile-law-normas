@@ -1,0 +1,3 @@
+DISPOSICIONES CONTEMPLADAS EN ART. 109, LEY N° 16.464, REGIRAN PARA TODOS LOS TRABAJADORES IMPONENTES DE EMPRESAS PERIODISTICAS
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
