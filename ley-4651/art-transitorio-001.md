@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-2} Artículo 1.o Los cargos de oficiales 3.o y 4.o a que se refiere el artículo 1.o, se proveerán a medida que vaque cualquiera de los puestos de oficial 1.o y 2.o de los Juzgados que en ese artículo se indican.
