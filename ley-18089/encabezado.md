@@ -1,0 +1,3 @@
+SUSTITUYE ESCALAFONES QUE INDICA EN LAS PLANTAS DEL PERSONAL DEL SENADO, CAMARA DE DIPUTADOS Y BIBLIOTECA DEL CONGRESO NACIONAL
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente:
+Proyecto de Ley:
