@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República, transcríbase a las unidades municipales, a quienes corresponda y archívese.- Manuel G. Rivera Farías, Alcalde.- Armando Vera Rodríguez, Secretario Municipal.
