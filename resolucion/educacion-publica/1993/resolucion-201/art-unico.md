@@ -1,0 +1,1 @@
+Artículo único: Cancélase la personalidad jurídica de la Corporación Universidad Saint Germain (en formación) y elimínase del Registro de Universidades en el cual se encuentra inscrita bajo el Folio C-N° 65 de fecha 28 de Octubre 1992.
