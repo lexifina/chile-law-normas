@@ -1,0 +1,2 @@
+Artículo 16.- Totalmente tramitada la resolución a que se refiere el artículo anterior, la Comisión emitirá un certificado en que constará la adjudicación de la bonificación.
+El certificado, que se denominará "Certificado de Bonificación al Riego y Drenaje", deberá contener las menciones que establezca la Comisión y su entrega se efectuará en el lugar en que el respectivo interesado se haya presentado al concurso.
