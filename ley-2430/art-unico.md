@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la suma de treinta mil pesos ($ 30,000) en los gastos de sostenimiento de la Escuela de Artes y Oficios durante el resto del presente año.
