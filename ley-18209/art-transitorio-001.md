@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en el artículo 10, continuarán radicadas en el mismo tribunal, hasta su total tramitación, aquellas causas que, a la fecha de vigencia de esta ley, estuvieren en su conocimiento.
