@@ -1,0 +1,2 @@
+Por resolución Nº 1.843 de 18 de agosto de 2000, de esta Subsecretaría, autorízase a INDUSTRIAL ARIES S.A. para ampliar actividades pesqueras extractivas con la nave ''La Niña I'', en el área marítima de la X Región, por fuera del área de reserva artesanal, donde podrá capturar con cerco los recursos Anchoveta, Agujilla, Bonito, Bacaladillo, Cabinza, Cojinoba del norte, Dorado, Machuelo, Palometa y Sierra.
+Deniégase la autorización solicitada respecto del recurso Cachurreta, en virtud de lo dispuesto en los artículos 47 y 19 letra e) de la Ley General de Pesca y Acuicultura.
