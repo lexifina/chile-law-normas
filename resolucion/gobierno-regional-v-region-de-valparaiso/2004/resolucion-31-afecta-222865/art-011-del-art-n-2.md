@@ -1,0 +1,2 @@
+Artículo 11º.- Agrégase a continuación del Cuadro Nº 1 del Art. 8º señalado en la letra C, del resuelvo 2º de la modificación al PRI de Valparaíso, Satélite Borde Costero Norte, aprobado por resolución 31/4 - 35 del 1º/8/96 el siguiente inciso:
+"Para el área graficada en el plano MPIV / MAEU - 4 "Sector Costero Comuna de Puchuncaví, Zona AEU-4" establécese para Zona AEU 2, una Densidad neta máxima de "60 hab./há".
