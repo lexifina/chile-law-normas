@@ -1,0 +1,2 @@
+Artículo 3°: Los nacionales de países limítrofes que deseen adquirir la propiedad u otros derechos reales, o ejercer la posesión o la tenencia sobre inmuebles situados en zonas fronterizas, deberán requerir la autorización del Presidente de la República, presentando su solicitud en la Intendencia o Gobernación Provincial correspondiente al lugar en el que se sitúa el inmueble.
+Igual procedimiento se aplicará a la transferencia de los derechos que hayan adquirido en virtud de la autorización antes referida, por ser ésta expresa y normativa.

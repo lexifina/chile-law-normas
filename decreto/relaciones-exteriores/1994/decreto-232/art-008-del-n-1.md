@@ -1,0 +1,1 @@
+Artículo 8°: El Estado Mayor de la Defensa Nacional y DIFROL emitirán sus informes al Presidente de la República, los que tendrán el carácter de reservados, sin perjuicio de proceder ambas Instituciones en interconsulta.
