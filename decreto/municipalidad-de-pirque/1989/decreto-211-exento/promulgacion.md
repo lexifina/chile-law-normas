@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a todos los Departamentos Municipales al Juzgado de Policía Local y a la Intendencia de la Región Metropolitana. Publíquese en el Diario Oficial. Cúmplase y hecho archívese.- Rosario Chadwick de Nieto, Alcaldesa.- Manuel Durán Gaete, Secretario Municipal.
