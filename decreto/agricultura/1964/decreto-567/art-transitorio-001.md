@@ -1,0 +1,1 @@
+Artículos Transitorios (Arts. 1°-4°) Artículo 1.o- Los fabricantes y los importadores de pesticidas que, con anterioridad a la vigencia de este Reglamento se dediquen a dichas actividades, deberán inscribirse en el Registro correspondiente dentro del plazo de 90 días, contados desde la fecha de publicación de este decreto en el "Diario Oficial".
