@@ -1,0 +1,1 @@
+Artículo 3º.- El mayor gasto que represente la aplicación de la presente ley para el año 1997, se financiará con cargo al Presupuesto del Ministerio de Educación, en las Partidas 09-01-02 y 09-20-01, según corresponda.".
