@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutualista Mantos Blancos", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 213, con fecha 28 de noviembre de 1986, y la escritura pública, de fecha 6 de agosto de 1990, ambos ante el Notario Público de Antofagasta, don Vicente E. Castillo Fernández.
