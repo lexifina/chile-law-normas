@@ -1,0 +1,1 @@
+Artículo 15º: En el caso que correspondiera el remate de una patente de alcohol, en virtud a lo dispuesto en el Art. Nº 147 de la ley Nº 17.105, se procederá conforme a esa norma legal, previo acuerdo del Concejo Municipal.
