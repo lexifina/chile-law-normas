@@ -1,0 +1,4 @@
+CONCEDE PERMISO PARA EJECUTAR LABORES MINERAS EN LAS COVADERAS QUE SEÑALA
+Santiago, 17 de Enero de 1989.- Hoy se decretó lo que sigue:
+Núm. 5.- Visto: La solicitud presentada por don Mario Vega Martínez, en representación de la Sociedad Legal Minera Santa Inés Uno, de Antofagasta, para que se le permita ejecutar labores mineras en la covadera cubierta por las pertenencias mineras denominadas Lagarto, ubicada en la Provincia de Antofagasta, II Región; lo informado por el Ministerio de Agricultura mediante oficio No. 36 de 13 de Enero de 1989, lo dispuesto en el No. 6 del artículo 17 del Código de Minería y en el artículo 6° del Reglamento del mismo Código, en la letra e) del artículo 3° del Decreto con Fuerza de Ley No. RRA. No. 25 de 1963, modificado por el Decreto Ley No. 3.557 y la facultad queme concede el No. 8° del artículo 32 de la Constitución Política de la República,
+Decreto:
