@@ -1,0 +1,1 @@
+Artículo 2.o El anticipo otorgado al personal de los Servicios de Beneficencia y Asistencia Social a cuenta de futuros aumentos en el año 1949 será considerado como gratificación y no será descontado.
