@@ -1,0 +1,1 @@
+Artículo 2°: El requisito de antigüedad referido en el Art. 15°, letra d) N° 1, del presente Reglamento no se aplicará para los efectos de la elección de las personas referidas en dicha disposición, durante los primeros 2 años de existencia del Servicio de Bienestar.
