@@ -115,16 +115,15 @@ la aplicación de 6 16-20
 una formulación 5 21-25
 de fosfuro de 4 Mayor a 26
 magnesio o
-fosfuro de
-aluminio)
+ffosfuro de
+aaluminio)
 7. Los tratamientos con sustancias funguicidas y fumigaciones podrán realizarse alternativamente en el país de origen o en Chile. En este último caso los mismos deberán ser aplicados por profesionales acreditados en instalaciones habilitadas.
 8. Aquellas semillas que no vengan tratadas con productos funguicidas y, que por razones de análisis o evaluación no puedan ser tratadas con dichas sustancias deberán cumplir con las siguientes declaraciones adicionales:
 Especie Requisito de ingreso y
 declaración adicional
 especificado en el certificado
 fitosanitario
-Beta vulgaris var La semilla procede de un
-altísima (=Beta semillero inspeccionado
+Beta vulgaris var La semilla procede de un altísima (=Beta semillero inspeccionado
 vulgaris var durante el período de
 sacharifera) crecimiento activo y
 (remolacha libre de Colletotrichum
