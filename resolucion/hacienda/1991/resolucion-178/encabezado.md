@@ -1,0 +1,3 @@
+NOMBRA EN CARGO DE JEFE DEL DEPARTAMENTO REGIONAL DE FISCALIZACION DE LA III DIRECCION REGIONAL COPIAPO Santiago, 15 de Mayo de 1991.- Esta Dirección Nacional, con fecha de hoy, ha dictado la siguiente resolución:
+Núm. 178.- Vistos: Las necesidades del Servicio; lo dispuesto en el artículo 7°, letra j), de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el artículo primero del DFL. N° 7, de 1980, del Ministerio de Hacienda; lo preceptuado en el artículo 7° de la Ley N° 18.834, de 1989, sobre Estatuto Administrativo; y lo establecido en la Resolución N° 600 de 1977, de la Contraloría General de la República, según texto refundido y actualizado por la resolución N° 1.050, de 1980, del mismo Organismo,
+Resuelvo:
