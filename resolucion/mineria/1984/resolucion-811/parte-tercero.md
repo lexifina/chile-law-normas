@@ -1,0 +1,1 @@
+Tercero.- Las disposiciones de la resolución N° 1.071, de 1983, del Servicio Nacional de Geología y Minería, no serán aplicables al personal que se encuentre actualmente laborando en cargo de Experto en Seguridad Minera, sin perjuicio de hacerse obligatorias para el evento de nombramientos futuros.
