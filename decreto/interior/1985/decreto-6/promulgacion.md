@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, Gabriel Alliende Figueroa, Teniente Coronel, Intendente de la Región de Atacama.- Renán Soto Calderón, Secretario Abogado.
