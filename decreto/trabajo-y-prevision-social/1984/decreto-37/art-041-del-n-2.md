@@ -1,0 +1,1 @@
+Artículo 41°.- Los funcionarios que tengan a su cargo el manejo de bienes o fondos del Bienestar y aquellos que en razón de su cargo les corresponda dirigir o tener a su cargo la administración del mismo, deberán rendir caución de conformidad a lo establecido en el artículo 7° del decreto supremo N° 722, de 1955, del ex-Ministerio de Salud y Previsión Social.

@@ -1,0 +1,1 @@
+Artículo 4°.- La solicitud de ingreso al Bienestar, deberá contener una autorización del postulante para que se le practiquen los descuentos provenientes de la cuota de incorporación, aportes y pagos que deba efectuar al Bienestar.
