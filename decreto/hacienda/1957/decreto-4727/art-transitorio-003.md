@@ -1,0 +1,1 @@
+Artículo 3º. En decreto separado se deja constancia de la nómina del personal que en definitiva forma parte de la planta permanente de la Secretaría y Administración General del Ministerio de Hacienda.
