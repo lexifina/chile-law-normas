@@ -1,0 +1,1 @@
+Prorrógase hasta el 2 de enero del año 2000, la entrada en vigencia de la prohibición establecida en el inciso segundo del artículo 88 de la Ley Nº 18.290, de Tránsito, para las ciudades de Antofagasta, Valparaíso, Viña del Mar, Rancagua, Concepción, Talcahuano y Temuco.
