@@ -1,0 +1,1 @@
+Artículo 1: La presente ordenanza tiene como objeto regular el funcionamiento de los servicios de taxis colectivos que se presten en territorios comunales de Peñaflor sean éstos internos y/o externos.

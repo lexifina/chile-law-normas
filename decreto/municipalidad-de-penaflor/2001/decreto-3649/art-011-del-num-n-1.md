@@ -1,0 +1,1 @@
+Artículo 11: Otórgase un plazo de 30 días corridos, a contar de la fecha de aprobación de esta ordenanza mediante decreto alcaldicio, a todas las líneas de taxis colectivos actualmente en servicio para regularizar y adecuar sus letreros a lo establecido en la presente ordenanza.

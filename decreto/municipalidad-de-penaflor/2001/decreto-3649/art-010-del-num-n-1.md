@@ -1,0 +1,1 @@
+Artículo 10: Las nuevas líneas interesadas en prestar servicios dentro de la red vial básica de la comuna de Peñaflor, deberán contar con un terminal autorizado por la Municipalidad, de acuerdo a las exigencias legales vigentes para este tipo de instalaciones.
