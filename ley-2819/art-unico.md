@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase a la Municipalidad de Santiago para que, en lo que resta del presente año, proceda a formular i aprobar por si sola el presupuesto para el próximo año de 1914, i pueda en la misma forma suplementar las partidas del presupuesto en vijencia, con los sobrantes de las demas partidas o con exceso de renta.
