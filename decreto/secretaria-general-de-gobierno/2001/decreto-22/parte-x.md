@@ -1,0 +1,1 @@
+Nómbrase a contar del 1 de marzo de 2001, como Director del Instituto Nacional de Deportes de Chile, quien tendrá rango de Subsecretario, a don Arturo Alejandro Salah Cassani, RUT Nº5.477.362-5, quien por razones de buen servicio asumirá sus funciones de inmediato.
