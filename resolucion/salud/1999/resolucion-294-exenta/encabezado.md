@@ -1,0 +1,5 @@
+MODIFICA RESOLUCION Nº 77 EXENTA, DE 1998
+(Resolución)
+Núm. 294 exenta.- Concepción, 13 de agosto de 1999.- Vistos: Lo dispuesto en el Art. 43 de ley 18.575, Orgánica Constitucional sobre Bases Generales de la Administración del Estado; en el Art. 66 de la ley 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en los Arts. 4, 6 y 14 letra j) del D.L. 2.763, de 1979; en el Art. 27 del decreto 395, de 1979; en la resolución exenta Nº 77 de la Secretaría Regional Ministerial de Salud de la Región del Bío Bío, publicada en el Diario Oficial el 18 de marzo de 1998; en la resolución exenta Nº 757 del Ministerio de Salud y en la resolución Nº 520, de 1996 de la Contraloría General de la República; y
+Considerando: La necesidad de agregar al Arsenal Farmacológico de los Consultorios de Atención Primaria ubicados en el territorio jurisdiccional de competencia del Servicio de Salud Ñuble los productos farmacéuticos propuestos por el Director del Servicio de Salud Ñuble, mediante oficio Ord. 2D Nº 817, de 19 de julio de 1999, dicto la siguiente
+R e s o l u c i ó n:
