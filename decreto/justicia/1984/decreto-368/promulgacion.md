@@ -1,0 +1,2 @@
+Tómese razón, comuniqúese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hugo Rosende Subiabre, Ministro de Justicia.
+Lo que transcribo para su conocimiento.- Le saluda atentamente.- Alicia Cantarero Aparicio, Subsecretario de Justicia.
