@@ -1,0 +1,1 @@
+Artículo primero.-Exímese del derecho establecido en la lei N.° 980, de 23 de Diciembre de 1897, el ganado ovejuno que se envie a pastar a la República Arjentina i retorne por los puertos de Cordillera.
