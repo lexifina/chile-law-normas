@@ -1,0 +1,3 @@
+Artículo 32. La Dirección General de Aguas declarará zona de prohibición para nuevas explotaciones, en conformidad con lo dispuesto en el artículo 63 del Código de Aguas cuando se constaten alguna de las situaciones que pasan a indicarse:
+a) Que en el plazo de cinco años a lo menos, o durante un período representativo de la situación hidrológica de largo plazo del acuífero, se observe un descenso en el nivel estático y de rendimiento de las captaciones, afectando a lo menos al cincuenta por ciento de las captaciones del área.
+b) Que se haya comprobado la contaminación del acuífero como consecuencia del nivel de explotación existente.

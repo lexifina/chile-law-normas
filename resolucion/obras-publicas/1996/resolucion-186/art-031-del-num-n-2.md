@@ -1,0 +1,1 @@
+Artículo 31. La Dirección General de Aguas de oficio o a petición de cualquier usuario podrá alzar en cualquier momento la declaración de un área de restricción en aquellos casos en que nuevos estudios demuestren que no existen los riesgos que motivaron dicha declaración.

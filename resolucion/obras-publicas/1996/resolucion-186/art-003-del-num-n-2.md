@@ -1,0 +1,2 @@
+Artículo 3. La solicitud de exploración de aguas subterráneas en bienes nacionales deberá ajustarse al procedimiento indicado en el Título I del Libro Segundo del Código de Aguas.
+Si la solicitud comprende terrenos ubicados en dos o más provincias deberá presentarse ante la Oficina de la Dirección General de Aguas del lugar o ante la Gobernación Provincial que abarque la mayor superficie del área pedida.
