@@ -1,0 +1,1 @@
+Artículo único.- Desígnase como representante del Ministro de Economía, Fomento y Reconstrucción ante la Comisión creada por el artículo 11° de la ley No. 18.525, a don Sergio Valdivieso Eguiguren, en calidad de alterno.
