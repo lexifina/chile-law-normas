@@ -1,0 +1,1 @@
+1.- Autorízase a la entidad denominada "Corporación de Oportunidad y Acción Solidaria Opción", para realizar una colecta pública nacional, en las siguientes regiones: I, VI, VII, XI y Metropolitana, el día 17 de diciembre de 2004.
