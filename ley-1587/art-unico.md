@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que invierta hasta la suma de trescientos cuarenta i siete mil pesos ($ 347,000), en atender al pago de las situaciones mensuales de trabajo de los ferrocarriles de Serena a Rivadavia, de Alcones a Pichilemu i de Temuco a Carahue.
