@@ -1,0 +1,1 @@
+A contar desde el 1º de Marzo del presente año, el Reglamento de Evaluación y Promoción aprobado por el decreto Nº 11.207, de 14 de Octubre de 1966, se aplicará en todas sus disposiciones, en el Octavo Año de Educación General Básica.
