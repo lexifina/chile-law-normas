@@ -13,7 +13,7 @@ Décima Dr. Kostantin Ziolkowski Cruz
 Undécima Dr. Jaime Ceballos Vergara
 Duodécima Dra. María del Carmen Bravo G.
 Región
-Metropolitana Dra. María Viviana San Martín Herrera
+Metropolitana Dr. Juan Carlos Oñate Soto.
 Las delegaciones antes descritas se efectúan en los profesionales indicados con una cobertura que abarca la totalidad del medio jurisdiccional correspondiente a su respectiva región.
 2.- Será responsabilidad del Jefe del Servicio Médico Legal Regional respectivo, el mantener informado a los jefes de los Servicios de Salud Regionales, Directores de Hospitales y Jefes de Establecimientos Educacionales con los cuales nuestro Servicio haya celebrado un convenio de destinación de material cadavérico en la región respectiva, acerca de las personas a las cuales el Director Nacional del Servicio Médico Legal haya delegado la facultad objeto de esta resolución.
 3.- Déjese sin efecto resolución exenta Nº 887 de fecha 29 de junio de 2001.
