@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Complementario entre el Gobierno de la República de Chile y el Gobierno de la República del Ecuador para la Colaboración entre las Entidades Nacionales de Cooperación Internacional, suscrito el 7 de noviembre de 2000; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
