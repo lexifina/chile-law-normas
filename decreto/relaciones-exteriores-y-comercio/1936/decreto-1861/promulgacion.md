@@ -1,0 +1,4 @@
+Y por cuanto dicho Tratado ha sido ratificado por mí, previa la aprobación del Congreso Nacional y con la reserva de que el Gobierno de Chile no se considera ligado por las disposiciones del artículo 4.0, ya que no están conformes con la Constitución Política; y por cuanto las respectivas ratificaciones fueron depositadas en la Unión Panamericana el 26 de Octubre de 1936,
+Por tanto,
+y en uso de la facultad que me confiere el número 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando se cumpla y lleve a efecto en todas sus partes y con la referida reserva como Ley de la República.
+Dado en la Sala de mi Despacho, y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago a treinta y un días del mes de Diciembre del año mil novecientos treinta y seis.- ALESSANDRI.- Miguel Cruchaga.
