@@ -1,0 +1,3 @@
+1.- Autorízase el ingreso a la X - XI y XII Región, de semilla de papa corriente producida en la provincia de Arauco, VIII Región, y Cautín IX Región, siempre que procedan de predios inscritos y supervisados por el Servicio para este efecto según los requisitos establecidos en la Resolución No. 1517 de 1984 y, amparados por una Guía de Libre Tránsito que certifique su origen.
+2.- Prohíbese el ingreso de papa y sus envases a las provincias de Arauco y Cautín en la VIII y IX Región respectivamente.
+3.- Las partidas que no cumplan estas condiciones serán destruidas y sus portadores sancionados de acuerdo al Decreto Ley No. 3.557 de 1980.
