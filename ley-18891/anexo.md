@@ -1,0 +1,2 @@
+TRIBUNAL CONSTITUCIONAL Proyecto de ley que modifica Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado.
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que el Tribunal ejerciera el control de su constitucionalidad, y que por sentencia de 12 de diciembre de 1989, declaró que el artículo único del proyecto remitido es constitucional.- Rafael Larraín Cruz, Secretario.
