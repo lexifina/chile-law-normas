@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar del Personal de la Universidad Tecnológica Metropolitana, ex Instituto Profesional de Santiago, aprobado por el D.S. N° 61, de 1982, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
