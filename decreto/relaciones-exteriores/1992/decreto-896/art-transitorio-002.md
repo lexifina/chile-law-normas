@@ -1,0 +1,1 @@
+Art. 2°.- Si la calificación que deba repetirse, en los casos especiales que autoriza el presente Reglamento, ha sido confeccionada con arreglo al anterior sistema de puntaje establecido por el decreto No. 565 de 1979, deber previamente ser asimilada al sistema de puntaje que ahora se establece mediante el cálculo proporcional correspondiente.
