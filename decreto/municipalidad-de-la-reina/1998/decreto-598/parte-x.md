@@ -1,0 +1,1 @@
+Modifícase el decreto alcaldicio Nº251, de fecha 13 de abril de 1998, que a su vez modifica el decreto alcaldicio Nº41, de fecha 20 de enero de 1995, sobre Ordenanza de la comuna de La Reina, sobre derechos, concesiones, permisos y servicios, en el sentido que se agrega la palabra minusválidos en el Nº II puntos 3 y 4.
