@@ -1,0 +1,1 @@
+Artículo 14° transitorio.- Declárase que los efectos del decreto supremo 174, de la Subsecretaría de Previsión, publicado en el Diario Oficial de 21 de agosto de 1969, sólo regirán para los llamados a inscripción efectuados con posterioridad a la fecha de su publicación en el Diario Oficial indicado.
