@@ -1,0 +1,7 @@
+APRUEBA REGLAMENTO SOBRE CONCESIONES PROVISIONALES Y DEFINITIVAS PARA LA DISTRIBUCION Y EL TRANSPORTE DE GAS Núm. 263.- Santiago, 5 de Mayo de 1995.
+Vistos: EL D.F.L. N° 323, de 1931, del Ministerio del Interior y sus modificaciones y el artículo 32 N° 8 de la Constitución Política de la República de Chile, Considerando:
+1. Que el artículo 6° del D.F.L. N° 323, de 1931, del Ministerio del Interior establece que los interesados en instalar nuevas empresas de gas harán llegar a la autoridad competente la solicitud de concesión acompañada de los datos y documentos necesarios para su otorgamiento, según lo indique el Reglamento.
+2. La necesidad de definir el concepto de "acceso abierto" mencionado en diversas normas técnicas, como ocurre en el Protocolo N° 2, de fecha 02 de agosto de 1991, del Acuerdo de Complementación Económica suscrito entre las Repúblicas de Chile y de Argentina, sobre "Normas que Regulan la Interconexión Gasífera y Suministro de Gas Natural entre la República de Chile y la República Argentina (Cuenca Neuquina)".
+3. La necesidad de reglamentar el procedimiento que deberá observarse en el otorgamiento de las concesiones reguladas por el D.F.L. N° 323, de 1931, del Ministerio del Interior y sus modificaciones.
+4. Que el artículo 61 del D.F.L. N° 323, señalado precedentemente, autoriza al Presidente de la República para dictar los reglamentos necesarios para la aplicación de la ley.
+Decreto:
