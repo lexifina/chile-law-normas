@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CORPORACION DE APOYO A LA RED LATINOAMERICANA DE CIENCIAS BIOLOGICAS", DE SANTIAGO
+Santiago, 5 de Agosto de 1993.- Hoy se decretó lo que sigue:
+Núm. 876.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y lo informado por el Sr. Intendente de la Región Metropolitana, y
+Considerando: Que la entidad denominada "Corporación de Apoyo a la Red Latinoamericana de Ciencias Biológicas", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus fines destinados al apoyo a las actividades de desarrollo de las ciencias biológicas y de integración en el ámbito de la región latinoamericana, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
