@@ -1,0 +1,1 @@
+1º Téngase por aprobado el Plan Regulador Intercomunal del Valle del Auco, en conformidad a lo indicado en la Memoria Explicativa, en la Ordenanza y en el plano confeccionado por la Secretaría Regional Ministerial de Vivienda y Urbanismo, Quinta Región, Departamento de Desarrollo Urbano, adjuntos.

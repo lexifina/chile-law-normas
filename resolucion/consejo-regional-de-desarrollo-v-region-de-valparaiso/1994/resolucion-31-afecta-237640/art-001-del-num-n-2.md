@@ -1,0 +1,4 @@
+Artículo 1.- El Plan Regulador Intercomunal del Valle de Auco regula y orienta el proceso de desarrollo físico del territorio de las comunas de Rinconada y Calle Larga en conformidad a lo dispuesto en el párrafo 3º "De la planificación urbana intercomunal", artículos 34º y siguientes de la Ley General de Urbanismo y Construcciones.
+Las disposiciones del Plan Regulador Intercomunal del Valle de Auco prevalecerán sobre las disposiciones de los instrumentos de planeamiento a nivel local vigentes o que se aprueben a futuro, en los territorios comunes antes señalados.
+Las disposiciones del presente Plan que constituyan alteraciones a las establecidas en los instrumentos de planificación local o comunal existentes, se entenderán automáticamente incorporadas a éstos como modificaciones.
+En las áreas comunales que carezcan de instrumentos de planificación territorial harán los efectos de tales disposiciones del presente Plan.

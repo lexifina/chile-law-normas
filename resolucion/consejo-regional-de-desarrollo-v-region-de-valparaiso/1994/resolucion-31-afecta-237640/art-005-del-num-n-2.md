@@ -1,0 +1,1 @@
+Artículo 5.- Los permisos para la ejecución de proyectos de edificación y/o urbanización, de cualquier naturaleza, se regirán por lo dispuesto en el artículo 116º de la Ley General de Urbanismo y Construcciones.
