@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil Digital 1900, otorgada a la empresa Entel Telefonía Móvil S.A., RUT Nº 96.679.680-4, con domicilio en Avenida Andrés Bello Nº 2711, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Eliminar las Estaciones Base denominadas Túnel Zapata 1 y Aeropuerto Internacional, autorizadas por decreto supremo Nº 124 de 08.03.2000, del Ministerio de Transportes y Telecomunicaciones.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
