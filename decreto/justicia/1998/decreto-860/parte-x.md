@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Amigos del Museo Histórico Nacional'', el cual podrá usar indistintamente el nombre ''Corporación Pro Historia'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de mayo de 1997 y 1 de junio de 1998, ambas otorgadas ante el Notario Público de Santiago, doña Nelly Dunlop Rudolffi.
