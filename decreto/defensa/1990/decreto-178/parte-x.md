@@ -1,0 +1,1 @@
+Nómbrase Subsecretario de Aviación, a contar de esta fecha, al Sr. Mario Adolfo Fernández Baeza, RUN. No. 4.822.724-4, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
