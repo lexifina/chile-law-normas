@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Sueños de Niños", que podrá usar también el nombre "O.N.G. Sueños de Niños", y el nombre de fantasía "Children's Dream", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1015/2003, con fecha 3 de noviembre de 2003, ante el Notario Público de Santiago, doña Elba Sanhueza Muñoz.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
