@@ -1,0 +1,1 @@
+Concédese personalidad jurídica a la fundación de beneficencia pública denominada "Federico Santa María", del departamento de Valparaíso, que se rejirá por los estatutos de que da testimonio la escritura pública adjunta, otorgada ante el Notario Público de ese departamento, don Arturo Bascuñan Cruz, el treinta i uno de Marzo de mil novecientos veintiseis.
