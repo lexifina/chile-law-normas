@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Privada de Desarrollo Bremen - Machalí", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de junio de 1995, 16 de julio de 1996 y 7 de marzo de 1997, otorgadas ante los Notarios Públicos de Rancagua, don René Pica Pemjean, y don Renato Astroza Sotomayor, la primera y los dos restantes, respectivamente.
