@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Suboficiales Mayores de Carabineros de Chile en Retiro de Arica", con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 1º de Diciembre de 1980 y 19 de Junio de 1981, otorgadas ante el Notario Público de Arica, don Gabriel Zapata Mella.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley Nº 349, de 1974, y sus modificaciones.
