@@ -1,0 +1,3 @@
+DECLARA FERIA INTERNACIONAL LA IV EXPOSICION INTERNACIONAL DE TECNOLOGIA Y USO DE AGUA, MEDIO AMBIENTE Y TRATAMIENTO DE RESIDUOS, "EXPOAGUA, RESIDUOS & AMBIENTE 2003"
+Núm. 132 exento.- Santiago, 21 de marzo de 2003.- Vistos: el oficio Ord. Nº820, de 14 de marzo de 2003, del Subsecretario de Economía, Fomento y Reconstrucción y la solicitud Nº S.16, de fecha 23 de enero de 2003, de la Sociedad Nacional de Agricultura y sus antecedentes y lo dispuesto en la ley Nº 11.534, en el decreto de Hacienda Nº 159, de 1979, en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República y en la resolución Nº 520, de 1996, de la Contraloría General de la República,
+D e c r e t o:
