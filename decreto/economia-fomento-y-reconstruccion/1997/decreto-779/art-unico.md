@@ -1,0 +1,4 @@
+Artículo único.- Modifícase el artículo 1º del Decreto Exento Nº 365, de 1996, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de aumentar en 400 toneladas, la cuota global anual de captura de la Merluza del sur (Merluccius australis) en la zona de aguas interiores.
+Este incremento se imputará a la cuota establecida para el área de pesca denominada aguas interiores norte, fijada en el número 1 del artículo 2º del Decreto Exento Nº 608, de 1997, del Ministerio de Economía, Fomento y Reconstrucción y se fraccionará de la siguiente manera:
+a) Paralelo 41°28,6' L.S. al límite sur de la X Región: 200 toneladas a ser extraídas entre el 26 y el 31 de diciembre, ambas fechas inclusive.
+b) Límite norte de la XI Región al paralelo 47° L.S.: 200 toneladas a ser extraídas entre el 28 y 31 de diciembre, ambas fechas inclusive.
