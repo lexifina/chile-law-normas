@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el "Diario Oficial" de la República y en el Diario "El Sur" de esta ciudad y, en su oportunidad, archívese.- Eduardo de la Barra Vega, Alcalde.- Manuel Lagos Espinoza, Secretario Municipal.
