@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 05 de Febrero de 1988, la renuncia presentada por el Brigadier General, don Fernando Hormazábal Gajardo, a su cargo de Ministro Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
+2.- Nómbrase, a contar del 05 de Febrero de 1988, con rango de Ministro de Estado, al Coronel de Ejército, don Héctor Guillermo Letelier Skinner, como Ministro Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
