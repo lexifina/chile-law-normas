@@ -1,0 +1,5 @@
+Artículo 3°.- Para el logro del objetivo señalado el Instituto podrá desarrollar las siguientes funciones:
+1.- Otorgar asistencia crediticia al pequeño productor agrícola, pudiendo ésta extenderse al financiamiento de enlace necesario para la construcción y mejoramiento de la vivienda rural.
+2.- Otorgar asistencia crediticia a organizaciones de pequeños productores agrícolas con personalidad jurídica que desarrollen programas o actividades productivas que impliquen beneficio directo a los sectores rurales.
+3.- Proporcionar asistencia técnica y capacitación tanto en los aspectos productivos como de economía en el hogar rural. Para este efecto administrará subsidios o líneas de crédito destinados a que sean los beneficiarios quienes contraten directamente estos servicios en el sector privado, pudiendo otorgarlos INDAP sólo en forma subsidiaria, a título gratuito u oneroso.
+4.- Cumplir las funciones de regularización de la propiedad indígena en conformidad a la ley N° 17.729 y al decreto ley N° 2.568, de 1979.
