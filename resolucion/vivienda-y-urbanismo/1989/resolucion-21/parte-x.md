@@ -1,0 +1,3 @@
+1°.- Prorrógase hasta el 12 de Diciembre de 1989, inclusive, la postergación del otorgamiento de permisos de edificación en el área comprendida por las Avenidas Vitacura Alonso de Córdova, Presidente Kennedy y calle Los Acantos, gratificada en el plano E-125 de la Asesoría Urbana de la I. Municipalidad de Las Condes, para los proyectos que sobrepasen la altura de 4 pisos. Se exceptúan de esta postergación los predios que enfrentan las Avenida Vitacura y Presidente Kennedy.
+2°.- La presente Resolución deberá ser publicada en forma integra en el Diario Oficial y en un diario de los de mayor circulación en la Comuna.
+3°.- Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente Resolución en el plazo de cinco días.
