@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE SEÑALA, EN DIAS QUE SE INDICA Y SIN DISCO DISTINTIVO A LA UNIVERSIDAD METROPOLITANA DE CIENCIAS DE LA EDUCACION
+Núm. 765.- Santiago, 25 de Octubre de 1985.- Considerando: Que la Universidad Metropolitana de Ciencias de la Educación, es una institución de educación superior que necesita contar con vehículos motorizados en forma ininterrumpida, ya que para el cumplimiento de sus altas funciones deben realizar actividades diversas, durante los días sábados en la tarde, domingos y festivos y, además, para efectuar una ágil y eficaz supervisión técnico-pedagógica; y
+Visto: Lo dispuesto en el decreto ley N° 799 de 1974; DFL N° 12-2.345 de 1979; dictamen N° 3.042 de 1983 de la Contraloría General de la República; oficio N° 099 de 1985 del Rector de la Universidad Metropolitana de Ciencias de la Educación y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
