@@ -1,0 +1,7 @@
+APRUEBA EL REGLAMENTO SOBRE INSTITUTO DE EXTENSION MUSICAL (LEY N.o 6,696)
+Núm. 5,575.- Santiago, 3 de Octubre de 1940.- Visto lo establecido en la Ley número 6,696, de 2 de Octubre en curso y considerando:
+Que las disposiciones de orden reglamentario que la citada ley contiene deben entenderse dictadas para regir procedimientos internos de la institución que ella crea, sin perjuicio de lo establecido en el N.o 2.o del artículo 72 de la Constitución Política del Estado, que asigna al Presidente de la República la facultad privativa de "dictar los Reglamentos, decretos e instrucciones que crea convenientes para la ejecución de las leyes";
+Que por otra parte, y sin perjuicio de las atribuciones que dicha ley otorga a la dirección de este organismo, es necesario proveer a la forma cómo han de efectuarse sus relaciones con el Supremo Gobierno, sobre todo cuando la misma ley concede al Instituto fondos que deben ser percibidos previamente por los servicios de Hacienda;
+Que, además, cualquiera que sea la autonomía de dicho Instituto, sus actividades deben encuadrarse siempre dentro del marco de las leyes de orden público dictadas para atender a la seguridad del Estado y a la buena marcha de la Administración, así como la inversión de sus fondos necesita ser fiscalizada convenientemente y la designación de su personal - al que se otorga la calidad de empleado público - encontrarse sujeta a las normas que señala el Estatuto respectivo,
+Decreto:
+La ejecución de la Ley N.o 6,696, de 2 de Octubre en curso, se regirá por el siguiente Reglamento:
