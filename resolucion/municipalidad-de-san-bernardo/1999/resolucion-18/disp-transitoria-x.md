@@ -1,0 +1,1 @@
+Artículo transitorio: Las modificaciones a esta ordenanza se resolverán por el Concejo Municipal, a propuesta del Alcalde, de los concejales, el Consejo Económico y Social, y por presentaciones que se contengan en los mismos procedimientos de participación que establece esta ordenanza.
