@@ -1,0 +1,1 @@
+Nómbrase, a contar del 9 de abril de 1999, Subsecretario de Guerra, en calidad de Suplente, al Jefe Militar de esta Subsecretaría de Estado, Coronel (O.A.) Mario E. Larenas Carmona, RUN. Nº 5.166.487-6, quien por razones de buen servicio asumirá de inmediato sus funciones.
