@@ -1,0 +1,2 @@
+Y, por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, a treinta y uno de Julio de mil novecientos treinta y seis.-ARTURO ALESSADRI.- Matías Silva S.
