@@ -1,0 +1,1 @@
+Artículo 44º ter Se prohibe bloquear el envío de la identificación del abonado que llama entre centros de conmutación ante un requerimiento en tal sentido de cualesquiera de los centros de conmutación que intervienen en una comunicación, siempre y cuando la tecnología del centro local de origen así lo permita.
