@@ -1,0 +1,2 @@
+Artículo noveno.- La cuota de placas especiales o distintivos asignados de conformidad al artículo quinto de este Reglamento, se otorgarán tanto para los vehículos internados con decreto de liberación de este Ministerio, como para, aquellos adquiridos en Chile, dándose prioridad a aquellos internados con franquicia.
+El beneficio del inciso anterior esterá condicionado a la debida reciprocidad que se observe en relación con nuestros nacionales en los países respecto de los cuales se les esté otorgando la indicada franquicia.
