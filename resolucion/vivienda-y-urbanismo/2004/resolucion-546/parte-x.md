@@ -1,0 +1,20 @@
+1º.- Declárase Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción, a la sociedad Laboratorio de Control Técnico Llay-Llay Ltda., con domicilio en Balmaceda Nº 485, de la ciudad de Llay Llay, en las siguientes áreas y especialidades:
+Area Especialidad
+Mecánica de Suelos Pavimentos
+Sondajes
+Aridos
+Hormigón Obras de Edificación y
+Pavimentación
+Asfalto y Mezclas
+Asfálticas
+2º.- La sociedad Laboratorio de Control Técnico Llay-Llay Limitada, se constituyó por escritura pública de fecha 22 de julio de 1998, ante Notario Público de Santiago don Fernando Opazo Larraín, e inscrito su extracto a fs. 107 vuelta Nº 70 del Registro de Comercio del Conservador de Bienes Raíces de San Felipe del año 1998 y publicado en el Diario Oficial de fecha 29 de julio de 1998.
+3º.- Tendrá la calidad de responsable de la institución el Sr. José Aguilera Lobos, constructor civil y serán responsables de las distintas áreas los siguientes profesionales:
+Area Profesional Profesión
+Hormigón José Antonio Silva García Constructor Civil
+Aridos
+Mecánica Ricardo Roa Polanco Ingeniero
+de Suelos Constructor
+y Asfalto
+y Mezclas
+Asfálticas
+4º.- Derógase la resolución Nº 592 del 30 de septiembre de 2002, de este Ministerio, publicada en el Diario Oficial el día 6 de noviembre de 2002.
