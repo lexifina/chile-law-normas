@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se concede al Enviado Estraordinario i Ministro Plenipotenciario de Chile en Francia, don Federico Puga Borne, el derecho de jubilar con una pension igual al sueldo actual de un Ministro de la Corte Suprema de Justicia.
