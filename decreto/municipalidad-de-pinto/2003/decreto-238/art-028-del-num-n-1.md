@@ -19,7 +19,8 @@ De 8 a 14 días Tr = 0,10 U.T.M.
 De 15 a 21 días Tr = 0,18 U.T.M.
 De 22 a 28 días Tr = 0,28 U.T.M.
 Más de 29 días Tr = 0,40 U.T.M.
-Ocupación de veredas, bandejones y áreas verdes, C= K*(0,1 U.T.M.+A*T*Fa*Tr)
+Ocupación de veredas, bandejones y áreas verdes,
+C= K*(0,1 U.T.M.+A*T*Fa*Tr)
 Donde:
 Fa: Para áreas verdes = 1,5
 Fa: para veredas = 1,1
@@ -36,3 +37,9 @@ f) Venta, copia autorizada del plan
 regulador (juego) 2 U.T.M.
 g) Inspección técnica solicitada por
 particulares 1 U.T.M.
+h) Extracción de arena, ripio y otros
+materiales por m3, en terrenos de
+bienes nacionales o de uso público y
+en propiedades particulares 0,75% UTM.
+No se cobrarán derechos municipales cuando la extracción de materiales sean destinadas a la ejecución de obras públicas.
+El cálculo de los derechos será realizado por la Dirección de Obras Municipales.
