@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros e Investigaciones.- AUGUSTO PINOCHET UGARTE, Presidente de la República.- Patricio Carvajal Prado, Ministro de Defensa Nacional.- Carlos Francisco Cáceres C., Ministro del Interior.
+Lo que se transcribe para su conocimiento.- Ricardo Miranda Garbarini, Teniente Coronel, Subsecretario de Guerra subrogante.
