@@ -1,0 +1,4 @@
+ELIMINA Y AUTORIZA CIRCULACION DE VEHICULOS A LA EMPRESA DE TRANSPORTE MARITIMO CHILOE-AYSEN LIMITADA, TRANSMARCHILAY
+Núm. 290. Santiago, 01 de Septiembre de 1986. Visto: Artículos 1º y 3º del DL 799 de 1974, modificado por el DFL Nº 12-2.345 de 1979 del Ministerio del Interior; Circular Nº 9.277 de 1975 y Resoluciones Nºs. 600 de 1977 y 1.050 de 1980, todos de la Contraloría General de la República; Decreto de Economía Nº 310 de 1984; lo solicitado por la Corporación de Fomento de la Producción en su Oficio Ord. 05441 de 05 de Agosto de 1986,
+Considerando: Que, la Empresa de Transporte Marítimo Chiloé-Aysén Limitada, ha adquirido dos nuevos vehículos, para los cuales solicita autorización para que puedan circular en días y horas inhábiles, dado a que deben ser utilizados en zonas apartadas, en reparaciones y/o emergencias, traslado de personal técnico, etc.,
+Decreto:
