@@ -1,0 +1,5 @@
+I.- Modíficase la letra d) de la resolución Nº 137, de 31 de octubre de 1994, del Ministerio de Bienes Nacionales, en el sentido que se autoriza al Jefe de la División Administrativa, para que pueda adquirir bienes de uso y de consumo, y contratar servicios externos en el Nivel Central del Ministerio de Bienes Nacionales, hasta por un monto de 30 U.T.M. cada vez.
+II.- Agrégase a continuación del numerando 4º, de la resolución Nº39, de 20 de diciembre de 1982, del Ministerio de Bienes Nacionales, los siguiente números 5º y 6º:
+5º.- Adquirir bienes de uso y de consumo y contratar servicios externos que deban realizarse o ejecutarse en sus respectivos territorios jurisdiccionales, hasta por un monto de 30 U.T.M. cada vez.
+6º.- Suscribir los contratos o convenios que sean pertinentes con otras entidades, sean éstas públicas o privadas.
+III.- La presente resolución formará parte integrante de las que se modifican y complementan, para todos los efectos legales, las que mantendrán su vigencia en todo lo demás.
