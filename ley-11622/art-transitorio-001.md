@@ -1,1 +1,0 @@
-Artículo 1.o La presente ley se aplicará también a los contratos celebrados con anterioridad a su vigencia y para los efectos de lo dispuesto en el artículo 12 inciso segundo se tomará en cuenta el tiempo anterior de ocupación del inmueble por el arrendatario o subarrendatario.
