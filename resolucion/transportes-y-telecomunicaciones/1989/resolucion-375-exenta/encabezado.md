@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 375 exenta.- Santiago, abril 25 de 1989.- Vistos y considerando: El DFL. N° 10, de 1981, de Telecomunicaciones; el Decreto de Interior N° 1.082, de 1971; la Resolución exenta N° 1.279, de 1984, de esta entidad; el Acuerdo de Directorio N° 54/88, adoptado en Sesión N° 11 del 15 de Junio de 1988, que aprobó la emisión postal conmemorativa alusiva al Centenario de la Especialidad de Ingeniería Naval de la Armada de Chile; la Resolución N° 1.050, de 1980, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la resolución N° 346, de 1988, dicto la siguiente:
+Resolución:
