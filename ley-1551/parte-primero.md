@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Concédese a don Abelardo Pizarro, o a quien sus derechos represente, permiso para construir i esplotar, en la seccion ubicada en el territorio chileno, un ferrocarril aéreo que partirá de Juncal i deberá terminar en el lugar denominado Paramillo de las Cuevas, en territorio arjentino.
