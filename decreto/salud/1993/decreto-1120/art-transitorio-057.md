@@ -1,0 +1,2 @@
+XVII.- ARTICULOS TRANSITORIOS {ARTS. 1-2TRANS}
+Artículo 1°.- Las Comisiones de los concursos que se efectúen para proveer los cargos de Directores de Hospital que queden vacantes, en virtud del artículo 2° transitorio de la ley N°19.198, se integrarán, por una sola vez, con el jefe de Departamento de Programas de las Personas, un jefe de Servicios Clínicos elegido por sorteo y un Director de Hospital más próximo, de tipo igual o superior, el cual no postule a ninguno de esos concursos y que se desempeñe como profesional funcionario en el Servicio de Salud más cercano.
