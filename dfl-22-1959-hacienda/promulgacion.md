@@ -1,1 +1,1 @@
-Tómese razón, comuníquese y publíquese.- J. ALESSANDRI R.- Roberto Vergara Herrera.- Sótero del Río G.
+Tómese razón, comuníquese y publíquese.- JORGE ALESSANDRI RODRIGUEZ.- Roberto Vergara.- Sótero del Río.
