@@ -1,0 +1,1 @@
+Nómbrase, como titular y a contar desde el 11 de marzo de 2000, a don Daniel Eduardo Albarrán Ruiz-Clavijo (RUN Nº6.022.851-5), en el cargo de Subsecretario de Pesca, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
