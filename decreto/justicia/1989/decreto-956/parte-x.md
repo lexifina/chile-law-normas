@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Compañía Cervecerías Unidas S.A. Planta Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de quedan testimonio el instrumento protocolizado bajo el No. 386, con fecha 19 de agosto de 1988 y la escritura pública otorgada el 23 de junio de 1989, ambos ante el Notario Público de Osorno, don Gonzalo Alejandro Martin Iglesias.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
