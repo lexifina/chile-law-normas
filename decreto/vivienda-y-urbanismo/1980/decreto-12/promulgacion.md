@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación de Reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Jaime Estrada Leigh, General de Brigada, Ministro de Vivienda y Urbanismo.- Luis Simón Figueroa del Río, Ministro de Tierras y Colonización subrogante.
+Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Bernardo Garrido Valenzuela, Ministro de Fe.
