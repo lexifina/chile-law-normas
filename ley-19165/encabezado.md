@@ -1,0 +1,3 @@
+MODIFICA LEYES N°s. 18.834 y 18.883 Y SUSTITUYE SISTEMAS DE CALIFICACION DE LOS FUNCIONARIOS PUBLICOS Y MUNICIPALES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente:
+PROYECTO DE LEY:
