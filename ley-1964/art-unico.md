@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a doña Adela de las Mercedes, doña Ana María de Jesus i doña Sofía del Cármen Benavides Cerda, hijas del teniente coronel de Ejército, don Maximiano Benavides, el goce de montepío correspondiente al empleo de coronel.
