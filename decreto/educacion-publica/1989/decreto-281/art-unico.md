@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico las ruinas de la ex-Oficina Salitrera Francisco Puelma, ubicadas a 96 kms. de Antofagasta en el sector del Carmen Alto, del Cantón Pampa Central, II Región de Antofagasta.
