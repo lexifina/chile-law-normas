@@ -1,0 +1,1 @@
+Artículo 40° bis. La ampliación del tiempo de operación entre revisiones mayores (TBO) de motores, hélices y otros componentes, estarán gravados con un derecho de $ 182, más viáticos y transporte, cuando corresponda.
