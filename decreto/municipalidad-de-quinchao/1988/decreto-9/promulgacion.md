@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional de la Xa. Región, infórmese al Sr. Gobernador Provincial de Chiloé, publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales y archívese.- Rafael Arriagada Camus, Alcalde.- Luis A. Navarro San Martín, Secretario Municipal.
