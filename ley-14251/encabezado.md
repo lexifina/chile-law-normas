@@ -1,0 +1,4 @@
+Ley Núm. 14,251
+RECONOCE, POR GRACIA, PARA TODOS LOS EFECTOS LEGALES, EN LA HOJA DE SERVICIOS DE DON JOSE LUIS BASTIAS VEGA, EL TIEMPO SERVIDO QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
