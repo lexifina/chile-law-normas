@@ -1,0 +1,1 @@
+Artículo único: Renuévase a contar del 15 de julio de 2003, por un período de tres años, la designación como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Comandante en Jefe de la Armada de Chile, al Capitán de Navío Sr. Julio Vergara Aimone (RUT Nº 7.848.769-0).
