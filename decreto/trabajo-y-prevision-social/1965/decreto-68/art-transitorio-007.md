@@ -1,0 +1,1 @@
+Artículo 7° No obstante lo dispuesto en el artículo 96°, el encasillamiento del actual personal en la nueva planta, se hará por el Presidente de la República dentro de los sesenta días siguientes a la publicación del presente Estatuto en el "Diario Oficial".
