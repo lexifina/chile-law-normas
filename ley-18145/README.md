@@ -1,0 +1,6 @@
+# Ley 18.145: DEROGA DECRETO CON FUERZA DE LEY N° 324, DE 1931
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=29569&idVersion=1982-07-16>
+- Date: 1982-07-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de julio de 1982 (1982-07-16); publicada en el Diario Oficial el 16 de julio de 1982, promulgada el 5 de julio de 1982)
+- Text layer: html
+- Units: 1
