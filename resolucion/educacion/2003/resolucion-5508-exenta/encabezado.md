@@ -1,0 +1,8 @@
+APRUEBA BASES PARA LA POSTULACION E INTEGRACION A LA "RED MAESTROS DE MAESTROS" EDUCACION BASICA - PROGRAMA APOYO A LA DOCENCIA
+Núm. 5.508 exenta.- Santiago, 24 de abril de 2003.- Considerando:
+Que el Ministerio de Educación es la Secretaría de Estado encargada de fomentar el desarrollo de la educación en todos sus niveles; asegurar a toda la población el acceso a la educación básica; estimular la investigación científica y tecnológica y la creación artística; proteger e incrementar el patrimonio cultural de la Nación.
+Que la ley Nº 19.715 señala que se creará un Programa de Apoyo a la docencia que se denominará Red Maestros de Maestros, con el propósito de fortalecer la profesión docente.
+Que el decreto con fuerza de ley Nº 1 de Educación de 2002 y su Reglamento señalan que el Ministerio de Educación, a través del Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas convocará, al menos una vez al año, a un proceso de postulación voluntaria para la selección nacional de docentes que deseen incorporarse a la Red Maestros de Maestros.
+Que de acuerdo con los cuerpos legales precedentemente señalados corresponde aprobar las presentes bases de postulación para la incorporación al Programa Apoyo a la Docencia Red Maestros de Maestros.
+Visto: Lo dispuesto en la ley Nº 18.962 Orgánica Constitucional de Enseñanza; artículo 4º de la ley Nº 18.956 que reestructura el Ministerio de Educación, ley Nº 19.715; ley Nº 19.842; decreto con fuerza de ley Nº 1 de Educación de 2002; decreto supremo de Educación Nº 270 de 2002 y la resolución Nº 520 de 1996 y sus modificaciones, de Contraloría General de la República, dicto la presente
+R e s o l u c i ó n:
