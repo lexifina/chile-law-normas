@@ -1,0 +1,1 @@
+Artículo único.- Declárase que todo el territorio de la República se encuentra en Estado de Sitio, en grado de Defensa Interna, por el plazo de seis meses, a contar desde la publicación del presente decreto ley en el Diario Oficial.
