@@ -1,0 +1,1 @@
+Artículo primero: El Fondo Nacional de Salud recaudará a contar del 1° de febrero de 1988, los saldos insolutos de los préstamos médicos otorgados de conformidad a la Ley N° 16.781, por las Instituciones Previsionales indicadas en el artículo 2° del decreto con Fuerza de Ley N° 286, de 1960, del Ministerio de Hacienda.
