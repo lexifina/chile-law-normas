@@ -1,0 +1,2 @@
+Artículo 3.- Se efectuará un llamado anual para inscripción en el registro y/o actualización de la misma, a través de una publicación en un diario de alta cobertura nacional que se determine, el primer domingo del mes de mayo.
+Será requisito ineludible que quien postule a inscripción por primera vez debe adquirir el texto del reglamento y formatos de postulación, cuyo valor será definido en la citada publicación.
