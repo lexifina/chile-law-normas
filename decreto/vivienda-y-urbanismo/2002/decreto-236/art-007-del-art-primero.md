@@ -1,0 +1,1 @@
+Artículo 7º.- Los Serviu recurrirán, preferentemente, al sistema de concurso oferta cuando se trate de contratar obras que impliquen la utilización de nuevas técnicas de diseño, sea de arquitectura, ingeniería, urbanismo, paisajismo y/o innovación tecnológica en procesos constructivos o uso de materiales.

@@ -1,0 +1,3 @@
+Artículo 6º.- La alternativa Concursos Ofertas, consiste en la presentación de equipos empresariales a licitaciones convocadas por el Serviu para la ejecución de obras. El concurso oferta se regirá por las disposiciones contenidas en el presente reglamento, y por las bases administrativas especiales.
+Las bases especiales sobre concursos ofertas, establecerán las condiciones que deben cumplirse, en especial, respecto a responsabilidades de las partes, criterio de selección de las ofertas, composición de los jurados, premios, plazos, formas de presentación, todo ello dentro de las normas generales contenidas en el presente reglamento.
+Los concursos ofertas se licitarán, exclusivamente, por el sistema de precio a suma alzada.

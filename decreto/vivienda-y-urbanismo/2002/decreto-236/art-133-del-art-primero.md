@@ -1,0 +1,1 @@
+Artículo 133.- En todos los casos en que de acuerdo con el presente reglamento se ponga término anticipado a un contrato, ello se hará administrativamente, sin forma de juicio, mediante resolución fundada del Director del Serviu.
