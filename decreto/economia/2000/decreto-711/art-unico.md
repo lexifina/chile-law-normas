@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el artículo 1º del DS Nº106 de 1997, del Ministerio de Economía, Fomento y Reconstrucción, que oficializa la nominación de los miembros titulares y suplentes del Consejo Zonal de Pesca de la X y XI Regiones, de conformidad al artículo 152 de la Ley General de Pesca y Acuicultura en el numeral que a continuación se señala:
+Numeral IV Nº 2 El cargo de representante de los tripulantes de naves especiales será ejercido por don Isaac Ovando Bello, RUT Nº 8.941.703-1, en calidad de titular.
+El cargo de representante suplente se declara vacante por no haberse propuesto reemplazante en el término reglamentario.
