@@ -1,0 +1,1 @@
+Artículo 5º: Las infracciones a la presente ordenanza serán sancionadas con multas de hasta cinco UTM, las que serán aplicadas por el Juzgado de Policía Local de La Serena que corresponda. Sin perjuicio de otras sanciones establecidas en otras leyes vigentes.
