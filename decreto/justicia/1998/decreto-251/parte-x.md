@@ -1,0 +1,1 @@
+Créase un establecimiento penitenciario que se denominará ''Centro de Detención Preventiva de Chaitén'', de la comuna de Chaitén, provincia de Palena, de la X Región de Los Lagos, cuya dirección y administración corresponderá a Gendarmería de Chile.
