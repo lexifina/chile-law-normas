@@ -1,0 +1,1 @@
+OCTAVA. Facúltase al Presidente de la República para que, en el plazo de un año fije, mediante un decreto con fuerza de ley del Ministerio de Economía, Fomento y Reconstrucción, el texto refundido, coordinado y sistematizado del Decreto Ley Nº 211.
