@@ -1,0 +1,2 @@
+1.- Apruébase la Carta-Convenio suscrita por el Ministerio de Salud la Universidad Católica de Chile y el Ministerio de Relaciones Exteriores con la Organización Panamericana de la Salud, representada por el Director de la Oficina Sanitaria Panamericana, de fecha 13 de Noviembre de 1975, respecto de un Programa Nacional de Provisión de Equipos Básico, de Diagnóstico para Estudiantes de Medicina (Chile-8203).
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de la Carta-Convenio a que se refiere en el número 1 del presente decreto.
