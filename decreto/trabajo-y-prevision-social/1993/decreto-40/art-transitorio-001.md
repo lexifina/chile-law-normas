@@ -1,0 +1,1 @@
+Artículo transitorio.- En el presente año, la convocatoria y sus publicaciones deberán hacerse durante las seis semanas siguientes a la fecha de publicación de este Reglamento y el período de postulación será durante el mes siguiente a la última publicación de la convocatoria.
