@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Alejandro Foxley Rioseco, Ministro de Hacienda.- Dr. Julio Montt Momberg, Ministro de Salud.
