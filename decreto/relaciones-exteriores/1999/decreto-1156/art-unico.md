@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo y su Anexo entre el Gobierno de la República de Chile y la Organización Mundial del Turismo para la celebración, en Santiago, de la Decimotercera Reunión de la Asamblea General de dicho Organismo Internacional, suscrito el 26 de enero de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
