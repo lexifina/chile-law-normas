@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación "Club Ansco Teniente", con domicilio en la ciudad de Rancagua, provincia de Cachapoal.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos que dan testimonio la escrituras públicas de fecha 1° de Octubre de 1975 y 21 de Abril de 1976, otorgadas ante el notario de Rancagua, don Alberto Cortínez Bascuñan.
+3.- La fundación cuya personalidad jurídica se concede por el presente decreto deberá dar cumplimiento al artículo 2° del decreto ley Nº 349, de 1974, modificado por el artículo 2° del decreto ley Nº 911, de 1975.
