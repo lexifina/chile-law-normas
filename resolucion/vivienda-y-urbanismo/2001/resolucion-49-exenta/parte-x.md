@@ -1,0 +1,1 @@
+1º.- Modifícase la resolución exenta Nº019 de 15/01/2001, que llama a Postular en programas destinados a atender situaciones de Marginalidad Habitacional del Llamado 1/2001, en el sentido que en la Oferta 1 Población Licantén de la comuna de Curicó, dice 82 viviendas disponibles, debe decir, 68 viviendas disponibles.
