@@ -1,0 +1,1 @@
+Artículo 3º.- El Ministerio de Justicia y el Ministerio de Educación, previo informe del Consejo de Defensa del Estado, introducirán las modificaciones que sean indispensables en el decreto Nº 1.422, de 1967, del Ministerio de Justicia, a fin de adecuarlas a las contenidas en el presente decreto.
