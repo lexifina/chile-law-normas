@@ -1,0 +1,6 @@
+# Decreto 444 de 2001, Ministerio de Transportes y Telecomunicaciones: OTORGA CONCESION DE SERVICIO INTERMEDIO DE TELECOMUNICACIONES A TELEPHONE2 S.A.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=190978&idVersion=2001-10-27>
+- Date: 2001-10-27 (LeyChile (BCN), versión «Texto Original» vigente desde el 27 de octubre de 2001 (2001-10-27); publicada en el Diario Oficial el 27 de octubre de 2001, promulgada el 10 de septiembre de 2001)
+- Text layer: html
+- Units: full text (no article headings found)
