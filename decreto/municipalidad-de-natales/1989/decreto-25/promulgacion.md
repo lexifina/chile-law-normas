@@ -1,0 +1,1 @@
+Anótese, comuníquese a los Departamentos Municipales, Intendencia Regional, ordénese las publicaciones legales correspondientes y pase al Departamento de Control, para su conocimiento, hecho, archívese.- Gastón López Gallardo, Alcalde.- Patricio Andrade Yáñez, Secretario Municipal y de Alcaldía.
