@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que la aplicación de esta ley represente durante el año 1999 se financiará con cargo al ítem 50-01-03-25-33.104, del Tesoro Público, del presupuesto vigente para 1999.''.
