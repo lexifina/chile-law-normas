@@ -1,0 +1,3 @@
+APLICA A LAS UNIVERSIDADES QUE INDICA DISPOSICION QUE SEÑALA
+Núm. 421.- Santiago, 15 de Abril de 1974.- Vistos: lo dispuesto en los decretos leyes Nº 1, de 11 de Septiembre de 1973, que constituye la Junta de Gobierno de la República de Chile, y Nº 50, de 1º de Octubre de 1973, que nombra Rectores-Delegados de la misma Junta en todas las Universidades del país y, teniendo presente la necesidad de dotar a esas autoridades universitarias de suficientes facultades que les permitan normalizar a la brevedad posible las actividades docentes y de investigación de estos Institutos de Educación Superior, la Junta de Gobierno viene a dictar el siguiente
+Decreto ley:
