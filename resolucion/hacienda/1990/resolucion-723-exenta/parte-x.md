@@ -1,0 +1,1 @@
+Desígnase a la Abogado doña Cecilia Inés Videla Salinas, Rut. 7.835.319-8, grado 9° EU., Planta de Profesionales, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la III Región, en caso de ausencia o impedimento del Abogado Titular.
