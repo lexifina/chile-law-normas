@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Fundación Universidad de Atacama", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº1.129, con fecha 10 de junio de 2003 y la escritura pública de fecha 3 de diciembre de 2003, otorgados en la Notaría Pública de Copiapó, de don Eduardo Cabrera Cortés.
