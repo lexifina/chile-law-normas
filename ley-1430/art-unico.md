@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para invertir la suma de diecisiete mil doscientas cincuenta libras esterlinas en el estudio definitivo de un proyecto de dársena para el Puerto de Valparaiso.
