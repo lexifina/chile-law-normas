@@ -1,0 +1,2 @@
+1º.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Villa Greco Limitada, de Talca.
+2º.- Apruébanse los estatutos de la citada cooperativa, en los términos en que da testimonio el documento privado, protocolizado en el Registro del notario de Talca, don Eduardo Ramírez Letelier, con fecha 18 de Agosto de 1972, y 3º.- La cooperativa de la referencia deberá iniciar sus operaciones sociales dentro del plazo de 90 días, contados desde la fecha de publicación en el Diario Oficial de la presente resolución.
