@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 18 de Octubre de 1989, Alcalde titular, grado 6, de la I. Municipalidad de Chañaral a doña Myriam Roma Vecchiola Trabucco.
+2.- Por razones impostergables de buen servicio, la persona nombrada deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación de esta Resolución.
+Anótese, regístrese en la Contraloría Regional de Atacama, publíquese, comuníquese a la Ilustre Municipalidad de Chañaral y archívese.- Juan Emilio Cheyre Espinosa, Intendente de la Región Atacama, Presidente COREDE.- Alberto Vidal Gaete Secretario Ejecutivo. COREDE - Atacama.-
