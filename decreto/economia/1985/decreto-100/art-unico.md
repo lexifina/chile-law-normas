@@ -1,0 +1,1 @@
+Artículo único.- Confiérese el patrocinio del Gobierno a la Primera Feria de la Pequeña Industria, Artesanado y Servicios de Iquique, FEPIAIQ - 85, organizada por la Asociación Gremial de Pequeños Industriales y Artesanos de Iquique, que se realizará en la mencionada ciudad entre el 17 y 26 de Mayo de 1985, ambos días inclusive.
