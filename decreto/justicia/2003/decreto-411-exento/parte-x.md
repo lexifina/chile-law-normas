@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Vilcún", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1390, con fecha 2 de octubre de 2002, ante el Notario Público de Temuco, don Humberto Toro Martínez-Conde.
