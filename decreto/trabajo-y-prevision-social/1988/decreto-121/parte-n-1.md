@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar de la Superintendencia de Seguridad Social, aprobado por el D.S. No. 716, de 1961, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.

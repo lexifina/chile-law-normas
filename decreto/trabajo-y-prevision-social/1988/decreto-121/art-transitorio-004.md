@@ -1,0 +1,1 @@
+Artículo 4°.- Mientras no se contemple en la planta de la Superintendencia de Seguridad Social los cargos de Jefe del Servicio de Bienestar y los mencionados en el artículo 12° de este Reglamento, las referencias que éste hace a aquellos se deberán entender efectuadas a quienes sé asignen dichas funciones.
