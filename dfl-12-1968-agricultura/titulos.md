@@ -3,6 +3,8 @@ Párrafo Primero De la Constitución
 Párrafo Segundo De los socios
 Párrafo Tercero Del funcionamiento y administración
 Párrafo Cuarto Del Capital y las Acciones
+@
+@
 @@@
 Párrafo Tercero Del funcionamiento y administración
 Párrafo Quinto De los Remanentes, Reservas y Excedentes
@@ -18,6 +20,7 @@ Sección 4.a De la distribución del excedente
 Párrafo Segundo De la Cooperativa Asignataria de Tierras Sección 1.a Naturaleza, objetivos y domicilio
 @
 Sección 2.a De los Socios
+@
 @
 Sección 3.a Del funcionamiento y administración
 @
