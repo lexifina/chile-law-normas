@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS Artículo 1°.- Los cargos de las Secretarías Regionales de Planificación y Coordinación de la I, II, VIII, XI y XII Región podrán ser provistos de inmediato y los de las regiones restantes en la medida que se disponga de los recursos presupuestarios correspondientes.
