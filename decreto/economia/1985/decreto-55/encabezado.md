@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA EN DIAS QUE SEÑALA AL INSTITUTO DE FOMENTO PESQUERO
+Num. 55.- Santiago, 01 de Marzo de 1985.- Visto: Artículos 1º y 3º del decreto ley Nº 799 de 1974, modificado por el DFL Nº 12-2.345 de 1979; Circular Nº 9.277 de 1975, de la Contraloría General de la República; lo solicitado por el Instituto de Fomento Pesquero, IFOP, en su oficio Ord. 85/24 de 27 de Febrero de 1985, y antecedentes que se acompañan:
+Considerando: Que, el Instituto de Fomento Pesquero, con el objeto de cumplir en forma oportuna las labores de inspección de pre-embarques y embarques de harina y aceite de pescado, en los recintos portuarios, empresas pesqueras y otros lugares en la base zonal que IFOP, posee en Iquique, requiere en forma permanente el funcionamiento de dos vehículos en días Sábados en la tarde, Domingos y festivos,
+Decreto:
