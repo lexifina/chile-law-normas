@@ -1,2 +1,0 @@
-1.- Establécese un derecho antidumping provisorio de 9% a las importaciones de rollos de acero laminados en caliente, clasificados en las subpartidas arancelarias 7208.2500; 7208.2600; 7208.2700; 7208.3700; 7208.3800 y 7208.3900, excepto rollos de espesores inferiores a 1,8 mm., originarios de Ucrania y de la Federación de Rusia.
-2.- Lo dispuesto en este decreto regirá hasta la fecha en que se adopte la resolución definitiva, conforme lo establecido en el artículo 11 de la ley Nº18.525.
