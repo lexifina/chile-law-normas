@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Desde el 1.° de Abril hasta el 31 de Diciembre del presente año, los derechos consulares establecidos por la lei número 2,208, de 21 de Setiembre de 1909, se cobrarán con un cincuenta por ciento de aumento.
