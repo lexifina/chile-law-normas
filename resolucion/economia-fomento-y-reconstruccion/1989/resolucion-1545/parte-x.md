@@ -1,6 +1,0 @@
-Por resolución No. 1.545, de 27 de Octubre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica la resolución No. 725, de 1987, de esta Subsecretaría, que autorizó a don José Diógenes Catalán Catalán, RUT No. 1.434.316-4 domiciliado en Piedra Azul, Correo de Piedra Azul, Puerto Montt, en orden a sustituir el numeral 2° por el que a continuación se indica:
-"2.- El interesado podrá instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en un sector de la localidad de Piedra Azul, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 3.750 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1628 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice A Latitud 41° 30' 40,00" S Longitud 72° 48' 13,00" W
-Vértice B Latitud 41° 30' 40,00" S Longitud 72° 48' 12,00" W
-Vértice C Latitud 41° 30' 48,00" S Longitud 72° 48' 13,00" W
-Vértice D Latitud 41° 30' 48,00" S Longitud 72° 48' 12,00" W La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
