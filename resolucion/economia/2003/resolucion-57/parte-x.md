@@ -1,0 +1,3 @@
+1.- Suspéndase por el plazo de cinco años, contados a partir de la fecha de publicación de la presente resolución en el Diario Oficial, la inscripción en el Registro Artesanal de la I a la XI Regiones, en todas sus categorías, en la Sección Pesquería del recurso Bacalao de profundidad (Dissostichus eleginoides), por haber alcanzado el estado de plena explotación en dicha área de pesca.
+2.- Suspéndase, por el mismo período, el ingreso de nuevas solicitudes y el otorgamiento de autorizaciones para naves industriales, respecto del mencionado recurso hidrobiológico en la señalada área de pesca.
+3.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
