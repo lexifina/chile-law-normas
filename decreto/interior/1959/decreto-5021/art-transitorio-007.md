@@ -1,0 +1,1 @@
+Artículo 7.o En los certificados de permanencia definitiva que se otorguen de conformidad con lo dispuesto en el artículo 57, se continuará la numeración que al respecto ha llevado la Dirección General de Investigaciones.
