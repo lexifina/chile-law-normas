@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir las sumas de doscientos mil pesos ($ 200,000) i de cien mil pesos ($ 100,000), respectivamente, en los gastos que exija la celebración de las Esposiciones Internacional de Agricultura i Nacional de Industrias a que se refiere la lei número 2,249, de 24 de enero del presente año.
