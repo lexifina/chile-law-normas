@@ -1,0 +1,3 @@
+Modifícase el artículo 44º del decreto Nº 103, de 14 de Abril de 1975, del Ministerio de Defensa Nacional -Subsecretaría de Carabineros-, que aprobó el Reglamento Orgánico de la Dirección de Previsión de Carabineros de Chile, en la forma que a continuación se indica:
+1) Reemplázase el penúltimo inciso por el siguiente:
+"Los préstamos especiales contenidos en este artículo, se otorgarán con garantía hipotecaria cuando su monto sea superior a 15 sueldos vitales anuales para el departamento de Santiago, al momento de su otorgamiento. En caso contrario, se garantizará con la fianza de dos imponentes de la Institución, en calidad de fiadores y codeudores solidarios.".
