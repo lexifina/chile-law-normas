@@ -16,8 +16,8 @@ NIVEL E: Trabajadores no calificados.
 Las obras ejecutadas se acreditarán mediante documentos oficiales. En el caso de consorcios, se incluirán certificados correspondientes a cada uno de los socios.
 El listado de obras ejecutadas deberá indicar:
 a) Nombre de la obra.
-d) Decreto o Resolución que aprobó el contrato.
+b) Decreto o Resolución que aprobó el contrato.
 c) Servicio contratante.
 d) Registro y categoría exigida para ejecutar la obra.
-e) Calificación final alcanzada, de acuerdo a lo estipulado en el Título XI del Reglamento para Contratos de Obras Públicas, adjuntando la correspondiente certificación otorgada por la comisión calificadora.
+e) Calificación final alcanzada, de acuerdo a lo estipulado en el Título X del Reglamento para Contratos de Obras Públicas, adjuntando la correspondiente certificación otorgada por la comisión calificadora.
 12.2.8 Considerando la complejidad de la obra, la Dirección podrá agregar en las bases administrativas especiales, otras exigencias adicionales o disminuir las establecidas en el artículo 12.2
