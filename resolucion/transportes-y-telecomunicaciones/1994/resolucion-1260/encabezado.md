@@ -1,0 +1,3 @@
+AUTORIZA LA REVALORIZACION DE SELLOS DECRETO N° 20 DE LA EMISION POSTAL "NAVIDAD '93", CONTENIDAS EN CARTERITAS SELLOS CLIP
+Núm. 1.260 exenta.- Santiago, 15 de septiembre de 1994.- Vistos y Considerando: la necesidad de la Empresa, de cubrir la demanda de sellos postales de primer porte en carteritas D.S. N° 20, y que resulta conveniente para los intereses de la Empresa, revalorizar los sellos que se encuentran en stock correspondiente a la emisión postal "Navidad '93", creada por Resolución Exenta N° 1.738/10.11.93, teniendo presente lo dispuesto en el DFL. N° 10, de 1981, de Telecomunicaciones, y en uso de las atribuciones que me confiere la Resolución N° 453, de 1985 y Resolución N° 33, de 1993, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
