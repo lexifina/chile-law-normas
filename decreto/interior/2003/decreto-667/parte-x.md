@@ -1,0 +1,1 @@
+1.- Facúltase a doña Rosa Elvira Céspedes González, RUT 9.992.574-4, tía y tutora legal de las beneficiarias, para cobrar la Pensión de Gracia de las menores Saray Esnilda Rojas Céspedes, RUT 16.810.471-5 y Damaris Belén Rojas Céspedes, RUT 17.737.408-3.
