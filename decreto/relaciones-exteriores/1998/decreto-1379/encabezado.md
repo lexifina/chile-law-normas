@@ -1,0 +1,9 @@
+PROMULGA EL ACUERDO DE ALCANCE PARCIAL PARA LA PROMOCION DEL COMERCIO
+Núm. 1.379.- Santiago, 18 de agosto de 1998.- Vistos: Los artículos 32, Nº17, y 50, Nº1), inciso segundo, de la Constitución Política de la República.
+Considerando:
+Que por decreto supremo Nº568, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 24 de agosto de 1981 , fue promulgado el Tratado de Montevideo 1980, que creó la Asociación Latinoamericana de Integración (ALADI).
+Que la resolución Nº2, de 12 de agosto de 1980, del Consejo de Ministros de Relaciones Exteriores de ALADI, publicada en el Diario Oficial de 23 de febrero de 1981 , estableció normas básicas y de procedimiento que regulan la celebración de Acuerdos de Alcance Parcial en los que no participa la totalidad de los miembros del Tratado de Montevideo 1980.
+Que el artículo 13 del Tratado de Montevideo 1980 contempla la celebración de Acuerdos de Alcance Parcial sobre Promoción del Comercio.
+Los compromisos contraídos por las Partes Contratantes, en el ''Acuerdo de Marrakech'', por el que se estableció la Organización Mundial del Comercio, publicado en el Diario Oficial de 17 de mayo de 1995, y, particularmente, en el Acuerdo sobre Obstáculos Técnicos al Comercio, contenido en el Anexo 1A de dicho ''Acuerdo de Marrakech''.
+Que con fecha 8 de diciembre de 1997 el Gobierno de la República de Chile, el Gobierno de la República Argentina, el Gobierno de la República de Bolivia, el Gobierno de la República Federativa del Brasil, el Gobierno de la República de Colombia, el Gobierno de la República del Ecuador, el Gobierno de los Estados Unidos Mexicanos, el Gobierno de la República del Paraguay, el Gobierno de la República del Perú y el Gobierno de la República de Venezuela suscribieron, en la ciudad de Montevideo, el Acuerdo de Alcance Parcial para la Promoción del Comercio.
+D e c r e t o:
