@@ -1,0 +1,1 @@
+Artículo 24º: Los gastos que se hagan con cargo a la subvención podrán efectuarse sólo a partir de la fecha de su otorgamiento y dentro del año calendario correspondiente, por consiguiente no se aceptarán gastos efectuados antes de la fecha de entrega de los respectivos fondos y deberán corresponder a la finalidad para la cual fueron otorgados.

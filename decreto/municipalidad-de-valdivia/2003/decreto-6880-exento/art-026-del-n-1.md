@@ -1,0 +1,1 @@
+Artículo 26º: Como documento de respaldo de los gastos sólo se aceptarán facturas o boletas en original. No se aceptarán otro tipo de documentos a los señalados o que presenten alteraciones o remarcaciones.
