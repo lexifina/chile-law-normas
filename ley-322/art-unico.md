@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de 100,000 pesos al ítem 1 de la partida 35 del presupuesto de Guerra para reponer el ganado de los cuerpos de Artillería i Caballería; i 100,000 pesos al ítem 1 de la partida 34 del mismo presupuesto, para reparaciones de cuarteles i establecimientos militares.
