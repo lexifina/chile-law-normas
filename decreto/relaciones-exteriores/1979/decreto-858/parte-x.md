@@ -1,0 +1,1 @@
+Apruébase el Acuerdo Complementario al Convenio Básico de Cooperación Técnica y Científica, relativo a Cooperación Técnica entre los Metros de Santiago y Rio de Janeiro, suscrito entre los Gobiernos de Chile y Brasil, por cambio de notas, en Brasilia, el 19 de Noviembre de 1979. -
