@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el D.S. Nº 113 (V. y U.), de 1998, en el sentido de sustituir en su artículo 1º la expresión ''con cargo al programa correspondiente al año 1998'', por la locución ''con cargo a los programas correspondientes al año 1998 o al año 1999, en su caso''.
