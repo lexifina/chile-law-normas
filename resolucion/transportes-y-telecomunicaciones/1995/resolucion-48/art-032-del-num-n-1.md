@@ -1,0 +1,1 @@
+Art. 32° Presentada la documentación señalada en el Artículo 31°, la Administración del Puerto deberá constatar que contiene la totalidad de la información exigida. La falta de algún antecedente solicitado, suspenderá la tramitación de la concesión, circunstancia que será puesta en conocimiento del interesado.

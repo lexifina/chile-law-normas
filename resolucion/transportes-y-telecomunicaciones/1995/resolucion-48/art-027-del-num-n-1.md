@@ -1,0 +1,1 @@
+Art. 27° La Administración de Puerto notificará por escrito al solicitante sobre el resultado de su solicitud, oportunidad en la cual le indicará las condiciones y documentos requeridos para el otorgamiento y formalización de la concesión.

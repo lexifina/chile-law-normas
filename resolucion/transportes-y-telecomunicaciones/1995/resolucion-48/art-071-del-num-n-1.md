@@ -1,0 +1,1 @@
+Art. 71° Para la tramitación y otorgamiento de la nueva concesión, el solicitante deberá entregar a la Administración de Puerto los antecedentes e instrumentos públicos que acrediten la transferencia de las instalaciones.

@@ -1,0 +1,1 @@
+Art. 9° Las prórrogas de concesión se otorgarán por medio de una resolución exenta que al efecto libre el Administrador del Puerto o el Director, según corresponda, de acuerdo a los plazos establecidos en el Artículo 5°.

@@ -1,0 +1,2 @@
+Art. 7° Las concesiones podrán renovarse, por un plazo igual o distinto del original, para lo cual el concesionario deberá presentar su solicitud por escrito a la Administración de Puerto respectiva, con una antelación de a lo menos 60 días al vencimiento del plazo original. Será la Administración de Puerto quien determinará la conveniencia de acceder o no a dicha solicitud.
+La renovación antes señalada estará sujeta a la normativa general establecida en este reglamento.

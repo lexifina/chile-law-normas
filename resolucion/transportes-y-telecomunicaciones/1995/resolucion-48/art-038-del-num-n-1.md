@@ -1,0 +1,1 @@
+Art. 38° Para concesiones de plazo superior a 15 años, la Administración de Puerto remitirá los antecedentes a la Dirección de la Empresa para que ésta las analice y evalúe, y posteriormente tramite ante el Ministerio de Transportes y Telecomunicaciones la autorización correspondiente.

@@ -1,0 +1,1 @@
+Art. 66° En el evento que el concesionario no diera cumplimiento a lo indicado en el Artículo 62, y la Empresa se viera obligada a efectuar una autorecepción, deberá requerirse la presencia de un notario, y ante él hacer la autorrecepción previo inventario, dejando expresa constancia del estado de la concesión y de su contenido.

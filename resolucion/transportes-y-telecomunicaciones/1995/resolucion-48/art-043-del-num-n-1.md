@@ -1,0 +1,1 @@
+Art. 43° En aquellos casos en que por la importancia del bien entregado en concesión, el Director de la Empresa o el Administrador del Puerto dispongan que la Resolución que otorga la concesión deba reducirse a escritura pública, no se hará entrega de la concesión al interesado, sino una vez firmada por las partes la escritura pública respectiva.
