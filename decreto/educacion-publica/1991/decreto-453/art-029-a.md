@@ -1,0 +1,4 @@
+Artículo 29° A.- El nivel académico del programa, curso o actividad de perfeccionamiento de post-título o post-grado y sus horas de duración serán los siguientes:
+a) Nivel Básico de Actualización: Es aquel que está ligado a la práctica docente, tiene como objetivo el mejoramiento del desempeño profesional actual que realiza el profesional de la educación, con una duración mínima de 20 y una máxima de 200 horas;
+b) Nivel Intermedio de Especialización: Es aquel que implica el estudio particular y en profundidad de una disciplina, de un área de la pedagogía o de una modalidad específica del sistema que entregue una formación en un área o disciplina educacional, con una duración mínima de 250 horas y un máximo de 400;
+c) Nivel avanzado: Los post-grados, asimilándose a este nivel los post-títulos que presenten las características establecidas en el artículo 29 letra d) del presente Reglamento y que tengan una duración mínima de 640 horas.
