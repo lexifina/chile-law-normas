@@ -1,0 +1,2 @@
+1ª Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales "El Rosal" Limitada de Santiago;
+2ª Apruébanse los estatutos de la citada cooperativa, en los términos en que da testimonio el documento privado protocolizado en el Registro del Notario de Santiago, don Gustavo Infante Lecaros, suplente del titular don Javier Echeverría Vial, con fecha 16 de Mayo de 1967, y 3ª La cooperativa de la referencia deberá iniciar sus operaciones sociales dentro de 90 días, contados desde la fecha del presente decreto
