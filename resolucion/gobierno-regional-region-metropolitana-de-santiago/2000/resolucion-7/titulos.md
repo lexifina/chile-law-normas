@@ -4,3 +4,4 @@ CAPITULO II Descripción del límite urbano
 CAPITULO III Definiciones y Normas Generales
 CAPITULO IV Definición de la Zonificación Uso del Suelo y Normas Específicas
 CAPITULO V Vialidad
+CAPÍTULO VI Normas Ambientales
