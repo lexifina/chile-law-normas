@@ -1,0 +1,1 @@
+Artículo único: Rectifíquese el Artículo Unico del Decreto Exento N° 675, de 16 de Diciembre de 1993, en el cual se denominó a la Escuela Básica F N° 821 de San Miguel de Paine como "Escuela Básica Bárbara Kast Ritz", debiendo decir: "Escuela Básica Bárbara Kast Rist".
