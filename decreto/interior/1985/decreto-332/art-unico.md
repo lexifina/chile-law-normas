@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el artículo único del decreto supremo No. 3, de 04 de Enero de 1985, de Interior, en el sentido de dejar establecido que el nombre correcto de la beneficiaria es Sylvia Erica Scheuch Piwonka.
