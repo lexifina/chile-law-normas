@@ -1,0 +1,1 @@
+Artículo único: Remuévese de su cargo de Rector de la Universidad Metropolitana de Ciencias de la Educación a contar desde la total tramitación del presente decreto, a don Ariel Ernesto Leporati Parra.
