@@ -1,0 +1,1 @@
+Acéptase, a contar del 12 de Marzo de 1990, la renuncia voluntaria presentada por don Roberto Víctor Carlos Hube Barra (Rut 7.735.768-8) al cargo de Secretario Regional Ministerial, Nivel I, Grado 5° E.U.R. del Escalafón de Directivos de este Ministerio de Bienes Nacionales, con residencia en Puerto Montt.
