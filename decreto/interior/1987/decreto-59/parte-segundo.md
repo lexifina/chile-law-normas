@@ -1,0 +1,5 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1° y 4° de los estatutos de las organizaciones funcionales que indica:
+- Centro de Madres "Victoria de Lo Prado", Unidad Vecinal 5, comuna de Lo Prado, (ex - Victoria de Pudahuel" Unidad Vecinal 56, modificada por Decreto 237, de 01.03.84, Diario Oficial 31.838 de 1984, comuna de Pudahuel, aprobado por Decreto Supremo de Interior 341, de 05.03.71, Diario Oficial 27.912, de 1971, expediente 3010, Región Metropolitana.
+- Club Rehabilitador de Alcohólicos "Unión y Amistad" Unidad Vecinal 16, comuna de Lo Prado (ex Unidad Vecinal 54, comuna de Pudahuel), aprobado por Decreto Supremo de Interior 934, de 23 de julio de 1982, Diario Oficial 31.357, de 1982, expediente 3766, Región Metropolitana.
+- Club Deportivo "Heriberto Rojas", Unidad Vecinal 19, comuna de Cerro Navia (ex Unidad Vecinal 39, rectificada por Decreto 1256, de 20 de noviembre de 1984, Diario Oficial 32.060, de 1985, comuna de Pudahuel), aprobado por Decreto Supremo de Interior 1.171, de 11 de octubre de 1983, Diario Oficial 31.720, de 1983, expediente 4.568, Región Metropolitana.
+Inscríbase en los registros correspondientes.
