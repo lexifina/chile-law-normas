@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION EXENTA Nº4.692, DE 2004, QUE APRUEBA TERMINOS DE REFERENCIA PARA LA POSTULACION Y ADJUDICACION DE PLANES DE ORIENTACION VOCACIONAL Y LABORAL, PROGRAMA DE EDUCACION Y CAPACITACION PERMANENTE "CHILE CALIFICA", EN LA FORMA QUE SEÑALA
+Núm. 12.543 exenta.- Santiago, 7 de octubre de 2004.
+Visto: Lo dispuesto en la Ley Nº18.962 Orgánica Constitucional de Enseñanza; artículo 4º Ley Nº18.956 que Reestructura el Ministerio de Educación; Ley Nº19.915; resolución exenta de Educación Nº4692, de 2004; Acuerdo de Préstamo Nº7106-CH de fecha 20 de junio de 2002 suscrito entre la República de Chile y el Banco Interamericano de Reconstrucción y Fomento (BIRF) y la resolución Nº520 de 1996 y sus modificaciones, de Contraloría General de la República, dicto la presente
+R e s o l u c i ó n:
