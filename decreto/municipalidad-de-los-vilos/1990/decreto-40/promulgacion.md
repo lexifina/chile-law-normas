@@ -1,0 +1,1 @@
+2.- Anótese, publíquese el presente Decreto en el Diario Oficial de la República, comuníquese a los usuarios y población en general, déjese copia y archívese.- Mirko Vuletin Dujisin, Alcalde.- René Rojas Jaime, Secretario Municipal.
