@@ -1,0 +1,1 @@
+Art. 5.o Los Auditores y demás personal letrado de la Justicia Militar actualmente en servicio, continuarán desempeñando sus funciones de acuerdo con las prescripciones del Código de Justicia Militar y las modificaciones que se le introducen por este decreto-ley.

@@ -1,0 +1,1 @@
+Art. 6.o Los oficiales de Justicia del Ejército que el 30 de Junio se encontraban gozando de mayor sueldo en el grado continuarán disfrutando de este beneficio a partir del 1.o de Julio próximo pasado y mientras pemanezcan en ese grado.
