@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº322, DE 1981, DEL MINISTERIO DEL INTERIOR, QUE OTORGA A LA COMPAÑIA MINERA EL INDIO CONCESION DEFINITIVA
+Núm. 235.- Santiago, 17 de octubre de 2002.- Visto: Estos antecedentes y lo dispuesto en los artículos 11 y 28 del D.F.L. Nº 1, de 1982, del Ministerio de Minería, y en la ley Nº 18.410,
+Considerando:
+1º Que mediante decreto Nº 322, de 1981, del Ministerio del Interior, conforme a la normativa prevista en la Ley General de Servicios Eléctricos y de Gas de la época, contenida en el D.F.L. Nº 4, de 1959, se otorgó a la Compañía Minera El Indio concesión definitiva de servicio privado para establecer, operar y explotar en la Región de Coquimbo, provincia de Elqui, una línea de transmisión de un circuito trifásico en 110 KV, con la finalidad de destinarla a suministrar energía eléctrica a las instalaciones del Mineral El Indio, ubicadas en la comuna de Paihuano.
+2º Que la titular de la concesión referida ha solicitado la modificación de la misma con el propósito de, sin alterar su objeto, adecuar el transporte de la energía a los términos de la actual Ley General de Servicios Eléctricos, contenida en el D.F.L. Nº 1, de 1982, del Ministerio de Minería, solicitud que ha sido informada favorablemente por la Superintendencia de Electricidad y Combustibles,
+D e c r e t o:
