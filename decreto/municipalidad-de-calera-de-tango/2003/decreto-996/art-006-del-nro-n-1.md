@@ -1,0 +1,1 @@
+Artículo 6: Todos los vehículos, que estén destinados al transporte de sólidos o líquidos, deberán contar con los implementos suficientes, destinados a evitar que dichas cargas se escurran, derramen o viertan en la vía pública.

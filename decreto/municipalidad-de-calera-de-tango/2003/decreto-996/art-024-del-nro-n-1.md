@@ -1,0 +1,1 @@
+Artículo 24: Los lugares de culto como parroquias e iglesias deberán pagar los respectivos derechos municipales que se fijen por extracción de aseo domiciliario, así como también por cualquier otro derecho que se genere por aplicación de la ordenanza de derechos municipales.

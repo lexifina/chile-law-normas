@@ -1,0 +1,2 @@
+Artículo 8: Las personas que ordenen o hagan cargar o descargar cualquier clase de mercaderías o materiales, deberán hacer barrer y retirar los residuos que hayan caído a la vía publica, producto de esas operaciones.
+Si se desconociera la persona que dio la orden, la denuncia se formulará al conductor del vehículo y, a falta de éste, será responsable el ocupante de la propiedad en donde se hayan efectuado las faenas de carga o descarga.
