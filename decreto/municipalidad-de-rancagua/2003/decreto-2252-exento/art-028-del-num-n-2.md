@@ -1,0 +1,1 @@
+Art. 28º.- La Municipalidad podrá solicitar en cualquier momento a las Instituciones inscritas en el Registro, alguna información relacionada con este, siendo la obligación de la Institución otorgarla.

@@ -1,0 +1,3 @@
+Art. 4º.- Para postular al otorgamiento de una subvención, las organizaciones interesadas deberán:
+a) Estar inscritas en el "Registro Municipal de Entidades Receptoras de Transferencias" a cargo de la Dirección de Administración y Finanzas del Municipio.
+b) Presentar una solicitud a través de la Oficina de Partes del Municipio, la que constará de una ficha que la Dirección de Desarrollo Comunitario (DIDECO) proporciona, que contenga: Antecedentes de la Institución, individualización del Representante legal, los objetivos específicos, su justificación, costo de las actividades y monto de la subvención solicitada.
