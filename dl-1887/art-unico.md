@@ -1,0 +1,1 @@
+Artículo único.- A contar del 1º de Septiembre de 1977, no se cursarán los registros de importación presentados o que se presenten amparados en el régimen establecido en el decreto ley Nº 889, de 1975, que correspondan a importaciones para las Regiones I y XII.
