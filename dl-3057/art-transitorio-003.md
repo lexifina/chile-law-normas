@@ -1,0 +1,1 @@
+Artículo 3°- Las entidades aseguradoras actualmente vigentes tendrán el plazo de un año para adecuar sus inversiones a lo dispuesto en la modificación del artículo 21 del decreto con fuerza de ley N° 251, de 1931, del Ministerio de Hacienda.
