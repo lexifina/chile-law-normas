@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Alcalde titular de la I. Municipalidad de San Vicente de Tagua Tagua, grado 5 de la Escala Unica Municipal, a doña María Teresa Fondon García. La persona designada, por razones de buen servicio deberá asumir sus funciones el día 18 de octubre de 1989.
