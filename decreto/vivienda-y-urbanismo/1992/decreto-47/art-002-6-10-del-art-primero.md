@@ -2,12 +2,12 @@ Artículo 2.6.10. Las normas de los Planes Reguladores Comunales que puedan ser 
 1. Agrupamiento.
 Podrá variarse únicamente cuando en el sector en que se proyecte construir un Conjunto Armónico, sea obligatoria la construcción continua.
 2. Coeficiente de constructibilidad.
-Se permitirá un incremento del coeficiente en un 30% sobre el fijado por el Plan Regulador.
-No podrán acogerse al incremento indicado en el inciso anterior los predios que se hayan acogido a lo dispuesto en el artículo 63 de la Ley General de Urbanismo y Construcciones.
-En todo caso, la aplicación del coeficiente de constructibilidad resultante, quedará limitada por las alturas indicadas en el número 3 de este artículo y por las exigencias de liberación de suelo para áreas libres de esparcimiento que se establecen en los artículos precedentes.
+El coeficiente de constructibilidad quedará limitado por las normas sobre rasantes y distanciamientos de aplicación general y por el cumplimiento de las exigencias sobre liberación de suelo para áreas verdes y equipamiento que se establecen en el artículo 2.6.6. letra b) de esta Ordenanza, cuando sea el caso.
+El Plan Regulador Comunal podrá fijar el porcentaje en que podrá aumentarse el coeficiente de constructibilidad, siempre que dicho coeficiente se haya fijado para todas y cada una de sus zonas. Este aumento no podrá ser inferior al 30% del referido coeficiente.
+En todo caso, la aplicación del coeficiente de constructibilidad resultante se sujetará a lo dispuesto en los artículos 1.1.2. y 5.1.11. de esta Ordenanza.
 3. Alturas.
-Las alturas mínimas y máximas podrán variarse en la forma que indiquen los respectivos instrumentos de planificación territorial.
-El incremento de las alturas quedará limitado en todos los casos, por el coeficiente de constructibilidad y las rasantes que se aplican al conjunto.
-Para efectos de medición de las alturas se estará a lo dispuesto en la definición Altura de edificación del artículo 1.1.2. de esta Ordenanza, considerando 3,5 m como altura de piso a piso.
+El incremento de las alturas quedará igualmente limitado por las normas sobre rasantes y distanciamientos que se aplican al conjunto.
+Para efectos de medición de las alturas se estará a lo dispuesto en la definición "Altura de edificación" del artículo 1.1.2. de esta Ordenanza.
 4. Tamaños prediales.
-Los tamaños prediales podrán variarse en el porcentaje que defina el instrumento de planificación territorial.
+Los lotes singulares que constituyen un conjunto armónico podrán consultar tamaños prediales mínimos no inferiores a 60 m2 para viviendas en dos pisos o más y a 100 m2 para viviendas en un piso.
+El Plan Regulador Comunal podrá disponer tamaños prediales mínimos mayores a los antes señalados, para este tipo de conjuntos, no superiores a 350 m2, siempre que dicho Plan haya fijado el tamaño predial mínimo para todas y cada una de sus zonas.
