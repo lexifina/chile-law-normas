@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Elvira Lavin, v. de Cruzat, derecho para que continúe gozando de la pensión mensual de treinta pesos que la lei de 20 de octubre de 1863 otorgó a la viuda e hijas solteras de don Antonio Lavin.
