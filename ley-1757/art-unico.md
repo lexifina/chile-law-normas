@@ -1,0 +1,1 @@
+ARTICULO UNICO.-Miéntras se dicta la lei que reorganiza los servicios de correos i telégrafos, auméntase en un cuarenta por ciento el sueldo de los empleados de ámbos ramos desde el departamento de Copiapó al norte, i en un treinta por ciento en el resto de la República.
