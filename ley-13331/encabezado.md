@@ -1,0 +1,4 @@
+Ley núm. 13,331
+AUTORIZA A LA MUNICIPALIDAD DE QUINTERO PARA CONTRATAR EL PRESTAMO QUE SEÑALA Y ESTABLECE LA CONTRIBUCION ADICIONAL QUE INDICA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
