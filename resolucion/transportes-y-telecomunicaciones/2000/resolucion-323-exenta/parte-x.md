@@ -1,0 +1,2 @@
+1. Sustitúyese en el numeral 1.- de las resoluciones exentas Nº 191/00 y 196/00, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VIII Región, el texto ''cursos conducentes a la obtención de licencia profesional clases A1, A2 y A4'' por ''cursos conducentes a la obtención de licencia profesional clases A1, A2, A3 y A4''.
+2. Publíquese por el interesado en el Diario Oficial.
