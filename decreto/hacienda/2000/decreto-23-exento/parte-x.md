@@ -1,0 +1,4 @@
+1.- Confiérese el patrocinio del Gobierno y declárase internacional la Exposición Internacional de Informática y Telecomunicaciones y el Primer Salón de Geoinformación y CAD, Softel Empresa-Hogar'2000, organizados por la Sociedad Nacional de Agricultura -Federación Gremial- y que se llevarán a efecto entre los días 26 y 30 de julio de 2000, ambas fechas inclusive.
+2.- Habílitase como recinto ferial para el desarrollo de la feria que se menciona en este decreto, el recinto denominado FISA-Maipú, ubicado en Camino a Melipilla Nº10339, comuna de Maipú, Santiago, cuyos deslindes son:
+Al norte: en 150 metros con Avenida 5 de Abril. Al sur: en 693,3 metros con Camino a Melipilla. Al oriente: en 607,7 metros con propiedad de General Motors Chile Ltda.
+Al poniente: en 887,7 metros con propiedad de Industrias Pizarreño S.A.

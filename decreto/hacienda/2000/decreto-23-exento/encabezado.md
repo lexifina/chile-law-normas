@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA EXPOSICION INTERNACIONAL DE INFORMATICA Y TELECOMUNICACIONES Y EL PRIMER SALON DE GEOINFORMACION Y CAD, SOFTEL EMPRESA-HOGAR '2000
+Núm. 23 exento.- Santiago, 2 de febrero de 2000.- Vistos: el Oficio Ord. Nº30602/G-1/02, de 27 de enero del 2000, de la Subsecretaría de Telecomunicaciones; la solicitud de la Sociedad Nacional de Agricultura, de fecha 6 de enero de 2000; lo dispuesto en la ley Nº11.534; en el decreto de Hacienda Nº159, de 1979; en el decreto de Interior Nº654, de 1994, y en la resolución Nº520, de 1996, de la Contraloría General de la República,
+D e c r e t o:
