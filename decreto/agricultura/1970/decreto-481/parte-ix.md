@@ -1,0 +1,2 @@
+Artículo IX.- El plazo para que se constituya el C.N.C. es de 30 días a partir de la publicación de este decreto.
+En caso de que las entidades correspondientes no hagan las designaciones en conformidad al Art. III, de sus representantes en este período, el Ministro de Agricultura deberá convocar a la primera reunión del Consejo con los representantes designados y constituir el Consejo Nacional Campesino con las organizaciones que hayan designado representantes.

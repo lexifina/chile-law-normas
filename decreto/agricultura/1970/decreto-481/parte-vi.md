@@ -1,0 +1,2 @@
+Artículo VI.- Para un mejor funcionamiento, los miembros del Consejo podrán formar comités especializados. Estos comités podrán hacerse asesorar por las personas que el Consejo estime conveniente. Estas personas deberán contar con la aprobación de los dos tercios de los miembros del Consejo.
+A requerimiento del Consejo, el Supremo Gobierno proveerá las dignaciones de las personas cuando se trate de funcionarios del sector público agrícola solicitados por aquél.
