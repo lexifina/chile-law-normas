@@ -1,0 +1,1 @@
+Desígnase, a contar desde el 17 de Abril del presente año, a don Alvaro Arriagada Norambuena, RUT Nº 4.227.776-2, profesor de estado, para que se desempeñe como Rector de la Academia Superior de Ciencias Pedagógicas de Santiago, vacante según decreto Nº 190/85.
