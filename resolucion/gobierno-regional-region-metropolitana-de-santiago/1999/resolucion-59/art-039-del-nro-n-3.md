@@ -1,0 +1,1 @@
+Artículo 39.- Cuando un predio esté emplazado con más del 70% de su superficie en un Area de Edificación y/o Zona de Uso de Suelo, regirán las condiciones establecidas para dicha área y/o zona en la totalidad del predio.

@@ -1,0 +1,2 @@
+Artículo 31.- Al evacuar el informe a que se refiere el artículo 58 de la Ley General de Urbanismo y Construcciones, el Director de Obras verificará que las actividades desarrolladas y el destino dado a una propiedad y su edificación, sean efectivamente concordantes con los usos de suelo correspondientes, en cuanto a sus características funcionales e impactos ambientales y urbanos.
+Dicha verificación se practicará atendiendo a los usos de suelo, que para cada zona establece esta ordenanza en el capítulo IV.
