@@ -1,0 +1,1 @@
+Artículo único. Reconócense, por gracia y para todos los efectos legales, al teniente de Sanidad Dental don Julio Bazán González los dos años y cinco meses de servicios prestados ad honores en el Grupo de Ingenieros N.o 3 "Concepción", de guarnición en Puerto Montt.
