@@ -1,0 +1,1 @@
+"Artículo único.- Abónanse, por gracia, y para los efectos de su jubilación, a la actual profesora del Liceo de Niñas de Cauquenes, doña Ana M. García Fuentealba, los cinco años que sirvió en el Liceo de Niñas de Chillán, cuando este establecimiento era particular."
