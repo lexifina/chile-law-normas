@@ -1,0 +1,1 @@
+Artículo 24°.- Cada zona está constituida por sectores, diferenciados por los usos permitidos y condiciona de subdivisión y edificación. Cuando el límite de dos sectores diferentes es una calle, éste va por el eje de ella; en caso contrario, se entiende por los fondos de los sitios que enfrenten una calle, según se grafica en Plano AU No. 02/88.
