@@ -1,0 +1,4 @@
+1.- Autorízase a Radio Nacional de Chile, para transferir en favor del Sr.Feisal Iván Mesías Lehu, chileno, casado, Industrial, Cédula Nacional de Identidad y RUT No.
+3.392.282-5, domiciliado en Los Araucanos No. 2046 Comuna de Providencia, Provincia de Santiago. Región Metropolitana. la concesión de Radiodifusión Sonora en Amplitud Modulada por ondas medias, para la ciudad de Rancagua. que le fuera otorgada por Decreto Supremo No.235. de 19.12.85. del ministerio de Transportes y Telecomunicaciones.
+2.- El nuevo concesionario gozará de lo. mismos derechos y estará afecta a las misma obligaciones que la concesionaria primitiva.
+3.- Será obligación del nuevo concesionario el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus reglamentos y sus modificaciones,en lo que sean aplicables atendida la calidad de concesionario que adquirirá .
