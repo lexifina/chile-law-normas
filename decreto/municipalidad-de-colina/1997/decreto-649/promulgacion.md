@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República de Chile y en un diario de circulación nacional.- Transcríbase a las Unidades Municipales que correspondan y archívese.- Manuel Rojas del Río, Alcalde.- Jaime Laso Aroca, Secretario Municipal.
