@@ -2,8 +2,16 @@ RESTRICCION".
 2.2.4. Señales de Obligación
 2.2.4.1. Tránsito en un Sentido (R-29.a)
 Será utilizada para indicar el sentido del tránsito en una vía. Se podrá adicionar lateralmente a esta señal, otra placa que informe el nombre y numeración de la calle o vía.
+Igualmente se podrá instalar, para uso de personas no videntes, en el poste de la señal una placa metálica de las características que se especifican a continuación, conteniendo información sobre los nombres y numeración de las calles o vías comprendidas en la intersección y una indicación con los 4 puntos cardinales.
+Esta placa deberá cumplir con las siguientes características:
+- Estar construida en acero del tipo 10.20, de 1.2 mm. de espesor, de color negro, y no presentar aristas vivas ni superficies abrasivas que pongan en riesgo la seguridad de los peatones.
+- Poseer como dimensiones 254 mm. de alto por 70 mm. de ancho.
+- Contar con un riel que permita la colocación de una mica de polietileno de alto impacto y transparente, de 190 mm. de alto por 67 mm. de ancho por 0.5 mm. de espesor, la que contendrá grabada en relieve, en sistema Braile, la información de ubicación ya mencionada.
+- Llevar impresa la leyenda SEÑALIZACION PARA CIEGOS, el logotipo de FONADIS y la mención a la ley Nº 19.284. Adicionalmente, y a partir de la cota 79 mm. medida desde el borde superior de la placa, se podrá exhibir un mensaje cualquiera (texto y/o imágenes) definido por el municipio, en cuyo territorio se ubica la señal. El espacio para este mensaje no podrá exceder los 130 mm. de alto, y podrá extenderse a todo lo ancho de la placa.
+- Estar debidamente remachada e instalada a una altura de 150 cm. medidos desde el suelo hasta el borde inferior de la placa, de tal forma que el mensaje en Braile enfrente hacia el interior de la acera, y su disposición sea paralela a la calle o vía que se menciona en primer lugar en dicho mensaje.
 2.2.4.2. Tránsito en Ambos Sentidos (R-29.b)
 Se empleará para indicar dos sentidos de tránsito en una calle o vía. Se podrá adicionar lateralmente a esta señal, otra placa que informe el nombre y numeración de la calle o vía.
+También en el poste de esta señal se podrá instalar, para el uso de personas no videntes, una placa metálica con la información y de las características establecidas en el punto 2.2.4.1 anterior.
 2.2.4.3. Mantenga su Derecha (R-30)
 Se instalará para indicar a los conductores que deben circular por la derecha, a fin de dejar libre las pistas de la izquierda para facilitar los adelantamientos.
 Su uso será más frecuente en zonas rurales que urbanas.
@@ -103,8 +111,7 @@ Será utilizada para prevenir la proximidad de un angostamiento de la vía a amb
 Se colocará para señalar la proximidad de un angostamiento de la vía sólo a un lado.
 2.3.1.8. Puente Angosto (P-8)
 Se instalará para indicar la proximidad de un puente angosto en la vía, cuyo diseño afecta el comportamiento de los conductores.
-2.3.1.9. Ensanchamiento de la Vía a Ambos Lados
-(P-9)
+2.3.1.9. Ensanchamiento de la Vía a Ambos Lados (P-9)
 Será utilizada para prevenir al conductor de un ensanche y/o doble pista en la ruta. Deberá usarse de preferencia en caminos y sectores rurales.
 2.3.1.10. Dos Sentidos de Tránsito (P-10)
 Será utilizada para indicar dos sentidos de tránsito en vías cuyo sentido inicial es único y se transforma en vía de dos sentidos más adelante.
@@ -172,8 +179,8 @@ Se empleará para prevenir la presencia de grava o material suelto, que puede se
 Se instalará para alertar la proximidad de un cable de alta tensión.
 Esta señal debe complementarse con una placa que indique la altura máxima que puede tener el vehículo de manera de no correr peligro.
 No cualquier cable de alta tensión exige la instalación de esta señal, sino aquellos que por cercanías a aeropuertos o viaductos toman alturas bajas, susceptible de constituir un peligro.
-2.3.4.6. Trabajos en la Vía (P-36)
-Se empleará para alertar sobre la proximidad de trabajos en la vía. Es una señal transitoria; los usuarios deberán reducir velocidad y circular con precaución.
+2.3.4.6. Proximidad de señal "Pare" o "Ceda el Paso" (P.36 a y b)
+Se utilizarán estas señales para indicar la proximidad de una señal PARE o CEDA EL PASO; su uso se justificará en aquellos casos en que la falta de visibilidad ya sea temporal o permanente, haga necesaria dicha prevención.
 2.3.4.7. Proximidad de Túnel (P-37)
 Será usada para advertir sobre la proximidad de un túnel.
 2.3.4.8. Existencia Ribera sin Protección (P-38)
