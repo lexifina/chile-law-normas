@@ -1,0 +1,2 @@
+Agrégase en el Nº 1 de la resolución Nº 132 de 1994 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, un inciso segundo del siguiente tenor:
+''A contar del 1 de junio de 2001, los buses que presten servicios interurbanos de transporte público de pasajeros con origen/destino en la Región Metropolitana o cuyo itinerario comprenda cualquier ciudad de dicha región, deberán tener una antigüedad no superior a 18 años.''.
