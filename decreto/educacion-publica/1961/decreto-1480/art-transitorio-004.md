@@ -1,0 +1,3 @@
+Artículo 4.o Hasta la temporada de Diciembre de 1962 no habrá eliminaciones, y todos los alumnos tendrán derecho a presentarse a exámenes, cualesquiera que sean sus calificaciones de rendimiento.
+Una vez terminadas las respectivas temporadas de exámenes, los jefes de liceos fiscales y de colegios particulares con nota reconocida enviarán a la Dirección de Educación Secundaria una estadística del resultado obtenido en los exámenes por los alumnos cuya promedio trimestral hubiere sido inferior a Cuatro (4) en más de tres asignaturas.
+Suspéndese hasta la temporada de Diciembre de 1962 la vigencia de lo dispuesto en la letra d) del artículo 10.o del decreto N.o 1,444, de 30 de Abril de 1929, del Ministerio de Educación Pública.

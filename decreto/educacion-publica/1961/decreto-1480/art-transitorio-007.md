@@ -1,0 +1,1 @@
+Artículo 7.o Los colegios particulares que con anterioridad al año 1961 poseían nota reconocida, pero cuyo profesorado no cumple actualmente con las condiciones establecidas en el artículo 39 del presente reglamento, tendrán derecho a que sus calificaciones sean consideradas en los exámenes de acuerdo con lo dispuesto en el artículo 38 de este reglamento.

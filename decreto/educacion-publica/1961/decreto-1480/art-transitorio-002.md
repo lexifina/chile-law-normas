@@ -1,0 +1,1 @@
+Artículo 2.o Mientras se da cumplimiento a lo dispuesto en el último inciso del N.o 2 del artículo 41 de este reglamento se fija, a contar desde la vigencia del presente reglamento, en 60 % el porcentaje mínimo de horas de clase servidas por profesores titulados a que se refiere la letra c) del N.o 2 del citado artículo.

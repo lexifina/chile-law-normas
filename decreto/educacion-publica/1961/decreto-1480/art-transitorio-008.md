@@ -1,0 +1,3 @@
+Artículo 8.o Para mantener el derecho al reconocimiento de las calificaciones, los colegios particulares que actualmente poseen nota reconocida y cuyo personal docente no cumple con las condiciones establecidas en el artículo 39 de este reglamento, deberán designar, en lo sucesivo, profesores que posean antecedentes profesionales de acuerdo con dichas condiciones.
+No se exigirá el cumplimiento del requisito señalado en los traslados de profesores miembros de congregaciones religiosas, y cuyos antecedentes profesionales hayan sido registrados en la Dirección de Educación Secundaria.
+Lo dispuesto en el inciso anterior regirá sólo hasta el 1.o de Marzo de 1965.
