@@ -1,0 +1,1 @@
+ARTICULO UNICO. Las personas que se consideren con derecho a la gratificacion peruana de 1839, gozarán de los beneficios que el art. 31 de la lei de 22 de Diciembre de 1881 concedió a los que hicieron la campaña contra el Perú i Bolivia.
