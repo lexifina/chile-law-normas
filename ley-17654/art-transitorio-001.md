@@ -1,0 +1,1 @@
+ARTICULO 1º El Presidente de la República fijará la fecha de vigencia de cada uno de los decretos que dicte en uso de las facultades que le otorgan los artículos 23º y 40º de esta ley, las que, en ningún caso, podrán ser anteriores al 1º de enero de 1972.
