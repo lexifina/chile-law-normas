@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Amigos Bomba Italia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de diciembre de 2001, 14 de agosto, 29 de julio y 6 de noviembre de 2002, otorgadas en la Notaría Pública de Santiago, de don Pedro Sadá Azar.
