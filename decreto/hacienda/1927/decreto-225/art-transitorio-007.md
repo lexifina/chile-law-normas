@@ -1,0 +1,1 @@
+Art. 7º Los empleados de la Dirección de Impuestos Internos que prestan sus servicios desde Taltal inclusive al Norte, y en el Territorio de Magallanes, gozarán de una gratificación anual equivalente al veinticinco por ciento de sus sueldos.

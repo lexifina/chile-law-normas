@@ -1,0 +1,1 @@
+Art. 2º Mientras se establece la contraloría, desempeñará las funciones confiadas al Contralor por esta ley, el funcionario u oficina que, por ahora, sea competente y, a falta de éste, el Presidente del Tribunal de Cuentas.
