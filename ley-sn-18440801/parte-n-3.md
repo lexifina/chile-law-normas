@@ -1,0 +1,1 @@
+3.° Una comisión compuesta de un miembro de cada una de las Cámaras Lejislativas, nombrados por ellas mismas, i de un Jeneral del Ejército que elejirá el Gobierno, se embarcarán en un buque de guerra de la Nación, para conducir al seno de la patria las cenizas del finado Jeneral.
