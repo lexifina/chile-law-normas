@@ -1,0 +1,1 @@
+Artículo 38°- Los Oficiales Extranjeros de Pesca y Caza, para revalidar sus Licencias en conformidad al Art. 7°, deberán estar domiciliados en el país y haber obtenido permanencia definitiva en conformidad al Art. 53° del decreto N° 5.021, de 1959, del Ministerio del Interior. A estos Oficiales no les serán aplicables los requisitos de las letras a), b) y e) del artículo 6°.

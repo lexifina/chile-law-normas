@@ -1,0 +1,1 @@
+Artículo 23º.- Los Oficiales abordo, serán los instructores permanentes del personal y por lo tanto además del entrenamiento de las dotaciones, deberán ayudar al personal en todo lo que sea incremento del conocimiento y experiencia profesional.

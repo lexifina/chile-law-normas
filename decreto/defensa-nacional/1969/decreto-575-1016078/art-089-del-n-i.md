@@ -1,0 +1,1 @@
+Artículo 89.o- Los capitanes a bordo velarán por el entrenamiento y nivel de preparación de sus oficiales y tripulantes valorando las condiciones profesionales de los mismos. En caso de contar abordo con oficiales en instrucción, deberán controlar directamente las condiciones intelectuales y profesionales de su desempeño.

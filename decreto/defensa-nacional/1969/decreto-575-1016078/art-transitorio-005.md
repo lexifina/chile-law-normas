@@ -1,0 +1,1 @@
+Artículo 5°- Para los efectos de la aplicación del Art. 58° de la Ley de Navegación, se deberá considerar que la actual denominación de los Oficiales Ingenieros es la que corresponde a la de Maquinistas en dicha ley.
