@@ -1,0 +1,1 @@
+Artículo 1°.- Los actuales afiliados a los Servicios de Bienestar de las ex entidades de las cuales el Instituto de Normalización Previsional es su continuador legal, mantendrán su antigüedad y calidad como tales.
