@@ -1,0 +1,2 @@
+Tómese razón, regístrese y publíquese.- Manuel Concha Martínez, Brigadier de Ejército, Ministro de Economía, Fomento y Reconstrucción.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.- Alfonso Márquez de la Plata Yrarrázaval, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Jorge Valenzuela Durán, Coronel de Ejército, Subsecretario de Economía, Fomento y Reconstrucción.
