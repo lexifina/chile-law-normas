@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el ex-Intendente de Lináres, don Enrique Gazmuri Albano, concédesele por gracia el derecho de jubilar con una pension anual equivalente al sueldo asignado a su último empleo.
