@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo y Promoción Humana Evangelización Dosmil", que podrá usar también el nombre "O.N.G. Tripalei Werayen", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº1.147, con fecha 14 de agosto de 2003, en la Notaría Pública de Nueva Imperial, de don Alvaro Gajardo Swinburn.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
