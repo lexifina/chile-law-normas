@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las unidades municipales, y en su oportunidad, archívese.- Claudio Morales Greene, Alcalde.- Bernardo Bialostocki Díaz, Secretario Municipal.
