@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos: 1°, 3°, 45°, 46° y 50° del Estatuto de la Junta de Vecinos "Santa Rosa", Unidad Vecinal No. 40 (ex 66), Comuna de Arica, aprobados por Decreto Supremo de Interior No. 771 de fecha 22 de Julio de 1977 y publicados en el DO No. 29.851 de 01 de Septiembre de 1977, Expediente 801/76, I Región.
+Inscríbase en los registros correspondientes.
