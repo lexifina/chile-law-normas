@@ -1,0 +1,2 @@
+TRIBUNAL CONSTITUCIONAL Proyecto de ley que modifica la Ley N° 18.695, Orgánica Constitucional de Municipalidades.
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que el Tribunal ejerciera el control de su constitucionalidad, y que por sentencia de 19 de abril de 1988, declaró que el artículo único del proyecto remitido es constitucional.- Rafael Larraín Cruz, Secretario.
