@@ -1,0 +1,1 @@
+Artículo único.- Derógase el decreto No. 102, de 24 de marzo de 1986, del Ministerio de Salud, que fija normas sobre rotulación de los envases de productos farmacéuticos del Formulario Nacional de Medicamentos y sus modificaciones.
