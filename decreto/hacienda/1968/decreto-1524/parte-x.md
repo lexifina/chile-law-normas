@@ -1,0 +1,1 @@
+Sustitúyese la palabra "Septiembre" por "Agosto" en el artículo 6º del decreto Nº 1.263, publicado el 17 de Julio de 1968, que reglamentó el pago del empréstito obligatorio de las empresas al régimen tributario de la ley Nº 16.624.
