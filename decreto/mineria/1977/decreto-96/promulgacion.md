@@ -1,0 +1,2 @@
+Tómese razón, regístrese, publíquese y comuníquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Rubén Schindler Contardo, Coronel (I) de Carabineros, Ministro de Minería Subrogante.- Pedro Larrondo Jara, Capitán de Navío (AB), Ministro de Hacienda subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Bonifacio Arturo Neira Moraga, Teniente Coronel (I) de Carabineros.
