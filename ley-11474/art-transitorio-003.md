@@ -1,0 +1,1 @@
+Artículo 3.o. No se aplicará al personal dependiente del Ministerio de Educación Pública que no haya asistido al trabajo en el curso del mes de Noviembre de 1953, las sanciones previstas en el artículo 133 del Estatuto Administrativo.
