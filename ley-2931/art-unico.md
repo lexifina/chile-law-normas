@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Prorróganse por cinco años los beneficios que las leyes número 1,248, de 31 de Agosto de 1899 i número 1,734, de 4 de Febrero de 1905 conceden a las Juntas de Beneficencia de Iquique, Pisagua, Antofagasta, Tocopilla i Taltal.
