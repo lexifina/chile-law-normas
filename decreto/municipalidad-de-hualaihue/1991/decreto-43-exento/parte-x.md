@@ -1,0 +1,1 @@
+Anótese, comuníquese al Consejo de Desarrollo Comunal y a los Departamentos Municipales, publíquese en el Diario Oficial de la República y archívese.- Mario J. Caroca Estay, Alcalde de Hualaihue (S).- Marco A. Arteche Navarrete, Secretario Municipal (S).
