@@ -1,0 +1,3 @@
+Cursa con alcance Decreto No. 608, de 1991, del Ministerio de Economía, Fomento y Reconstrucción N° 8.123.- Santiago, 03 de Abril de 1992.-
+La Contraloría General ha dado curso regular al documento del rubro, mediante el cual se otorga a la Empresa Eléctrica de la Frontera S.A. la concesión que indica, pero cumple con hacer presente que entiende, de conformidad con los antecedentes adjuntos, que el plano a que se refieren los artículos 1° y 4° es el "PP No. T-1202" y no el que se indica en esos preceptos.
+Con el alcance que precede se ha tomado razón del instrumento del epígrafe. Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República. Al señor Ministro de Economía Fomento y Reconstrucción Presente.
