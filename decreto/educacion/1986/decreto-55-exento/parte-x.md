@@ -1,0 +1,1 @@
+Por decreto de la referencia se han aprobado Planes y Programas Especiales de estudio para segundo ciclo de Educación Media Técnico-Profesional, conducente al título de Técnico Agrícola, a contar del año escolar 1986 y hasta el año escolar 1991 inclusive, para el Liceo Agrícola Chol-Chol, comuna Nueva Imperial, provincia de Cautín, IX Región.
