@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto Chileno Alemán de Cultura de Valparaíso Goethe-Haus", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 3 de mayo de 1994, 9 de marzo y 5 de abril de 1995, otorgadas ante el Notario Público de Viña del Mar, doña Irma Naranjo Quaglia.
