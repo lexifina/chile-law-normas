@@ -1,0 +1,1 @@
+Artículo tercero: Los actuales alumnos y funcionarios docentes, administrativos y demás personal de la sede de Punta Arenas, de la Universidad Técnica del Estado, continuarán siéndolo del Instituto Profesional de Magallanes.
