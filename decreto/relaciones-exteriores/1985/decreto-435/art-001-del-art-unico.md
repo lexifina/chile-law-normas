@@ -1,0 +1,1 @@
+Artículo 1°.- La "Orden de Bernardo O'Higgins" sólo podrá concederse a los ciudadanos extranjeros que se hayan hecho acreedores de ella por servicios prestados a Chile, siempre que cumplan con los requisitos que establece el presente Reglamento.
