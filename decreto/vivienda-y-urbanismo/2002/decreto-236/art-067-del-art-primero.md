@@ -1,0 +1,1 @@
+Artículo 67.- Cuando a juicio de la I.T.O., sea necesario efectuar una verificación técnica especializada, podrá requerir del Director del Serviu la intervención de un profesional experto, cuyos honorarios serán de cargo del Serviu.

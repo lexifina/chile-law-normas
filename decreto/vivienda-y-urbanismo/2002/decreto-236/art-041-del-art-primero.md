@@ -1,0 +1,1 @@
+Artículo 41.- Solamente por resolución fundada, podrá aceptarse una propuesta que no sea la más conveniente económicamente y en tal caso, los proponentes cuyas propuestas no fuesen aceptadas no tenderán derecho a indemnizaciones.

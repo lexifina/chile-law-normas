@@ -1,0 +1,1 @@
+Artículo 68.- Cuando el contratista se crea injustamente perjudicado por los procedimientos empleados por la I.T.O., podrá reclamar, por escrito, ante el Director del Serviu, quien dispondrá una investigación sumaria, sin que por esto se interrumpan los trabajos.

@@ -1,0 +1,1 @@
+Artículo 83.- Si el programa de trabajo se está realizando con retraso, el Serviu impartirá las instrucciones destinadas a normalizar el ritmo de las faenas, debiendo el contratista darles cumplimiento dentro del plazo de 15 días, contados desde la notificación de lo resuelto por el Serviu.

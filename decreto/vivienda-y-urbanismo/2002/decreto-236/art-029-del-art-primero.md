@@ -1,0 +1,1 @@
+Artículo 29.- Para que un contratista pueda participar en una propuesta o trato directo, será condición indispensable que acredite su capacidad económica disponible, cuyo monto y forma de cálculo se sujetará a lo prescrito en el artículo 18 del D.S. Nº 127 (V. y U.), de 1977. La capacidad económica comprobada será acreditada mediante certificación emanada del Renac.

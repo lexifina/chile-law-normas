@@ -1,0 +1,1 @@
+Artículo 26.- El plazo para la apertura de las propuestas, se comunicará en el aviso que deberá publicarse llamando a licitación. En todo caso, este plazo no podrá ser inferior a 15 días, contados desde la fecha de la primera publicación del llamado a licitación o desde la fecha en que se encuentren los antecedentes a disposición de los interesados, según cual fuere posterior.
