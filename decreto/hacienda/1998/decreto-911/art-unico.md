@@ -1,0 +1,2 @@
+Artículo único. Modifícase el artículo 1º del decreto supremo Nº 337 del Ministerio de Hacienda, de 27 de marzo de 1998, que establece las nuevas dotaciones máximas de los servicios que indica, en los siguientes términos:
+a) Suprímese la referencia a los gobiernos regionales de la VIII Región del Bío-Bío y de la Región Metropolitana de Santiago y b) Sustitúyese la denominación ''Subsecretaría de Seguridad Social'' por ''Superintendencia de Seguridad Social''.
