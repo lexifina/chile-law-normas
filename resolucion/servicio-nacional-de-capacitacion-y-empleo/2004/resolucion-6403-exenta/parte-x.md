@@ -1,0 +1,2 @@
+1.- Fíjase en la suma equivalente a una Unidad Tributaria Mensual (1 U.T.M.), el valor por concepto de la inscripción y actualización de cursos en el Registro Nacional de Cursos, que este Servicio Nacional mantiene al efecto.
+2.- El pago deberá efectuarse en efectivo, considerando el valor de la unidad tributaria correspondiente al mes en que se apruebe el curso, mediante depósito en la cuenta corriente Nº 9170723 del Banco Estado.
