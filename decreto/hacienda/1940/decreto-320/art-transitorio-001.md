@@ -1,1 +1,1 @@
-Artículos transitorios {Arts. 1-3} Art. 1.o Para los efectos de lo dispuesto en el artículo 4.o, inciso 2.o de esta ley, transcurridos los dos primeros años de su vigencia, se sortearán los nombres de los seis consejeros que han de permanecer en el Consejo por dos años más, renovándose los otros seis.
+Art. 1° Para los efectos de lo dispuesto en el artículo 4°, inciso 2° de esta ley, transcurridos los dos primeros años de su vigencia, se sortearán los nombres de los seis consejeros que han de permanecer en el Consejo por dos años más, renovándose los otros seis.
