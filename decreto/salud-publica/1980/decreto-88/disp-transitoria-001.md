@@ -1,0 +1,1 @@
+Artículo único transitorio.- Concédese plazo de ciento ochenta días, a contar de la publicación del presente Reglamento en el Diario Oficial, para que las personas que ejercen actividades de cosmetologas, obtengan la autorización sanitaria correspondiente, aun cuando no den cumplimiento a los requisitos contemplados en las letras b) y d) del artículo 2º.
