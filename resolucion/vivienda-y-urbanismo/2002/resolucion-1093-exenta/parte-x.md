@@ -1,0 +1,1 @@
+Modificase la resolución exenta N° 514, de Vivienda y Urbanismo, de 2002, que dispuso el llamado a concurso público para el otorgamiento de subsidios habitacionales en la modalidad Fondo Concursable para Proyectos Habitacionales Solidarios, en el sentido de reemplazar en el número 5° resolutivo la expresión "10 de abril", por la locución "30 de abril".
