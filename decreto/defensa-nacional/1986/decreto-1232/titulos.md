@@ -1,0 +1,7 @@
+Artículo 1°. Apruébase el siguiente Reglamento de Disciplina de la Armada:
+Título I DISPOSICIONES GENERALES
+Título II DE LAS FALTAS
+Título III DE LAS SANCIONES
+Título IV ATRIBUCIONES DISCIPLINARIAS
+Título V PROCEDIMIENTOS DISCIPLINARIOS
+Título VI DE LOS RECLAMOS
