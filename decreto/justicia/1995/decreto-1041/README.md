@@ -1,0 +1,6 @@
+# Decreto 1041 de 1995, Ministerio de Justicia: CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A CORPORACION EVANGELICA PENTECOSTAL HECHOS DOS, DE VALDIVIA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=16650&idVersion=1995-11-23>
+- Date: 1995-11-23 (LeyChile (BCN), versión «Única» vigente desde el 23 de noviembre de 1995 (1995-11-23); publicada en el Diario Oficial el 23 de noviembre de 1995, promulgada el 17 de octubre de 1995)
+- Text layer: html
+- Units: 1
