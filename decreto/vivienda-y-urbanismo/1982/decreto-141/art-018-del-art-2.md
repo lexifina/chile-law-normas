@@ -1,0 +1,1 @@
+Artículo 18º.- Las condiciones de urbanización y las características de los respectivos proyectos, su aprobación, ejecución y recepción se atendrán a las disposiciones específicas de los servicios técnicos correspondientes.

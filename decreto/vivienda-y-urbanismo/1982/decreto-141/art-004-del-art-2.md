@@ -1,0 +1,1 @@
+ARTICULO 4º.- Corresponderá a la Dirección de Obras Municipales de Concepción la responsabilidad de la aplicación del presente cuerpo normativo y a la Secretaría Ministerial de Vivienda y Urbanismo, Región del Bío-Bío, la supervigilancia del cumplimiento de las presentes normas y la interpretación técnica de las mismas.

@@ -1,0 +1,2 @@
+Artículo 13º.- Corresponderá al propietario de un predio decidir dejar o no antejardín frente a las calles, el que de existir deberá tener un ancho mínimo de 2 m.
+No obstante lo anterior, deberá dejarse antejardín frente a las calles cuya línea de edificación no es coincidente con la línea oficial según lo establecido en el Art. 21º de la presente Ordenanza y en aquellos sectores ya consolidados, cuando exista a lo menos en el 60% del mismo costado de la cuadra.
