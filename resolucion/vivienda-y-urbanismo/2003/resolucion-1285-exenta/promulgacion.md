@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase, publíquese en el Diario Oficial y en un periódico de circulación regional y archívese.- Víctor Reyes Alvarado, Secretario Regional Ministerial Región de Los Lagos.- Luis Urrutia Pérez, Director Serviu Región de Los Lagos.
