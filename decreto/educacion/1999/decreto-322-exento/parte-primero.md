@@ -1,0 +1,1 @@
+Artículo Primero: Fíjanse los límites del área de ubicación de la Casa Colonial de Quillota, declarado Monumento Histórico por decreto supremo de Educación Nº 556 de 1976, según polígono marcado por las letras A, B, C, D, E, A, del plano adjunto y que forma parte del presente decreto.
