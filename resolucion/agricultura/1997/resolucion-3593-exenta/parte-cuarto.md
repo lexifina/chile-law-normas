@@ -1,0 +1,1 @@
+Cuarto: Tanto las fechas como las áreas en que se realizará la caza, deberán ser previamente comunicadas a la Dirección Regional SAG XII Región, quienes realizarán el control de las actividades que se efectúen.
