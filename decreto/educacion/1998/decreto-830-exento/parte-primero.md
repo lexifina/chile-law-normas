@@ -1,0 +1,1 @@
+Artículo primero.- Declárase Monumento Histórico las diecisiete Azudas, del sector de Larmahue, comuna de Pichidegua, provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins, ubicadas en los lugares que se señalan en el plano que se adjunta, y que forma parte del presente decreto.
