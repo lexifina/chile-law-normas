@@ -1,0 +1,1 @@
+Artículo único.- El primer concurso de boletas con arreglo a las normas del presente reglamento se efectuará en el curso del mes de Agosto de 1986, o en fecha posterior, según lo determine el Director del Servicio de Impuestos Internos.
