@@ -1,0 +1,1 @@
+Séptima.- Autorízase al Presidente de la República para que pueda invertir hasta la suma de cien mil pesos en atender a los gastos extraordinarios de publicaciones y de formación del Padrón Electoral a que esta ley se refiere. Este gasto será financiado por los ingresos creados por la ley número 4,559.
