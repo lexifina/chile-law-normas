@@ -1,0 +1,4 @@
+"Los Gobiernos de la República de Chile i de la República Oriental del Uruguai, deseando establecer entre ellos el canje de los datos referentes al estado civil de los ciudadanos de uno i otro pais, se comprometen a comunicarse recíprocamente el estracto de las actas de matrimonio, defuncion o sentencia de divorcio, concernientes a dichos ciudadanos.
+Esta comunicacion tendrá lugar sin gasto alguno i en lo forma acostumbrada en ambos paises.
+Cada seis meses el Gobierno de la República de Chile remitirá a la Legacion del Uruguai en Santiago, i el Gobierno de la República Oriental del Uruguai, por su parte, a la Legacion de Chile en Montevideo, el estracto de dichas actas que hubiesen sido rejistradas durante el semestre precedente.
+Este acuerdo comenzará a rejir desde el 1.o de julio de 1914 i estará en vijencia hasta un año despues de que uno de los Gobiernos manifieste la intencion de hacerlo cesar.
