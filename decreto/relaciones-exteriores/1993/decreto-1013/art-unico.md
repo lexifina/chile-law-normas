@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio Básico de Cooperación Técnica y Científica suscrito entre los Gobiernos de las Repúblicas de Chile y Paraguay el 11 de junio de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
