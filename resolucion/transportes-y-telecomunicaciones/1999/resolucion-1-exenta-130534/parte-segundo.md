@@ -1,0 +1,6 @@
+Segundo. Delégase en los Jefes de División respectivos, las facultades de:
+1. Suscribir bajo la fórmula ''Por Orden de la Subsecretaria de Telecomunicaciones'', los siguientes documentos:
+a) Los oficios de invitación a participar en procesos de cotización y en propuestas privadas conducentes a la adquisición de bienes o a la contratación de servicios referidos a proyectos correspondientes al Plan de Ejecución de la División.
+b) Los oficios de respuesta a consultas y petición de información a participantes en procesos de cotización, propuestas públicas o privadas, para la adquisición de bienes o la contratación de servicios referidos a proyectos correspondientes al Plan de Ejecución de la División.
+c) Los oficios que notifican a los participantes el resultado de procesos de cotización, propuestas públicas o privadas, relativos a la adquisición de bienes o a la contratación de servicios referidos a proyectos correspondientes al Plan de Ejecución de la División, o que devuelven sus antecedentes, cuando proceda.
+d) Los oficios que autorizan ampliaciones de plazo en la ejecución de los proyectos referidos en las letras precedentes, cuando corresponda, y con conocimiento del Jefe del Departamento de Finanzas y del Departamento de Planificación y Control de Gestión.
