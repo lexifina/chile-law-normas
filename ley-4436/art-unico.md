@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, y por un término de diez años, a la viuda e hijas solteras del oficial 1.o de la Redacción de Sesiones del Senado, don Jorge Atria, una pensión de tres mil seiscientos pesos anuales, de que disfrutarán conforme a la ley de montepío militar, y a partir desde el 1.o de Enero de 1929.
