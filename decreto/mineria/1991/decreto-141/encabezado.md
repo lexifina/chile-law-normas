@@ -1,0 +1,7 @@
+AUTORIZA LABORES DE EXPLORACION Y FIJA NORMAS DE PRESERVACION AMBIENTAL PARA PROTEGER ZONA DECLARADA AREA DE INTERES CIENTIFICO PARA EFECTOS MINEROS, EN EL PREDIO "HACIENDA AGUA AMARILLA", COMUNA DE LOS VILOS, PROVINCIA DE CHOAPA, IV REGION DE COQUIMBO
+Santiago, 5 de Agosto de 1991.- Hoy se decretó lo que sigue:
+Núm. 141.- Visto: La solicitud de la Sociedad Minera San José Ltda; el Decreto Supremo N° 36, de 26 de Febrero de 1979, del Ministerio de Minería; el Oficio Ordinario N° 319, de 22 de Marzo de 1991, del Ministerio de Agricultura; lo dispuesto en el N° 6 del Artículo 17 del Código de Minería y en el Artículo 6to de su Reglamento, y la facultad que me concede el N° 8 del Artículo 32 de la Constitución Política de la República, Considerando:
+La conveniencia para el Estado de Chile de conocer y evaluar el potencial minero en las áreas prospectivas del país;
+Que es un deber del Supremo Gobierno velar por la conservación de la vegetación natural existente en zonas semidesérticas, así como también, los valores históricos, culturales y arqueológicos;
+Y, por otra parte, la manifiesta utilidad y necesidad establecer las normas técnicas y administrativas generales de protección ambiental básica que, por tanto, deberá cumplir en todo caso la Sociedad Minera San José ltda. para realizar labores mineras en terrenos protegidos del predio "Hacienda Agua Amarilla", declarados área de interés científico para efectos mineros,
+Decreto:
