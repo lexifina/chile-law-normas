@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Juventud Emprendedora", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de junio de 2000 y 6 de abril de 2001, otorgadas ante el Notario Público de Iquique don Néstor Araya Blazina.
