@@ -1,0 +1,6 @@
+# Ley S/N, de 29 de diciembre de 1892
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1158167&idVersion=1892-12-29>
+- Date: 1892-12-29 (LeyChile (BCN), versión «Única» vigente desde el 29 de diciembre de 1892 (1892-12-29); publicada en el Diario Oficial el 29 de diciembre de 1892, promulgada el 29 de diciembre de 1892)
+- Text layer: html
+- Units: 1
