@@ -1,4 +1,0 @@
-Por Resolución N° 1.153 de 30 de noviembre de 1992 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, prorrógase por una año a contar del 4 de septiembre de 1991, el plazo otorgado a PESQUERA CONFISH S.A., R.U.T. N°
-87.688.400-3, por la Resolución N° 1.574, de 1990, de esta Subsecretaría, para operar la embarcación "Freia", en razón de haberse acreditado la existencia de una fuerza mayor.
-Modifícase el numeral 2° de la Resolución N° 1011, de 1989, de esta Subsecretaría en el sentido de reemplazar la expresión: "Capacidad de Bodega 944 m3" por la expresión "Capacidad de Bodega 850 m3." Reemplázase el numeral 3° de la Resolución N° 1011, de 1989, de esta Subsecretaría, por el siguiente:
-"3.- Fíjase como zona de operación de la nave individualizada precedentemente, el litoral comprendido entre la V a VII y IX Región, donde podrá extraer el recurso hidrobiológico Jurel, Trachurus murphyi."
