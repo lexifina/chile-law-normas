@@ -1,0 +1,1 @@
+Fíjase en un 13,48% el porcentaje en que deberán reajustarse, a contar del 1º de Junio de 1981, las pensiones de todos los regímenes previsionales por aplicación de los artículos 14 del decreto ley Nº 2.448 y 2º del decreto ley Nº 2.547, ambos de 1979.
