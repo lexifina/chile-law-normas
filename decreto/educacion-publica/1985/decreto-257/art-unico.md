@@ -1,0 +1,1 @@
+Artículo único.- Derógase a contar del 18 de Marzo de 1985 el decreto ministerial de Educación No. 552 de 1983, que delegó la facultad para suscribir la documentación allí señalada, en el Jefe de la Oficina de Racionalización y Computación Electrónica de la Secretaría y Administración General del Ministerio de Educación Pública.
