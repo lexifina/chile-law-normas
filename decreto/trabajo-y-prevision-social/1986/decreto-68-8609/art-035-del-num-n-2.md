@@ -1,1 +1,0 @@
-Artículo 35°.- El derecho a impetrar cualquiera de las asignaciones de que trata el artículo 32°, prescribirá en el plazo de cuatro meses contado desde la fecha en que se produjo el hecho que le dio origen.

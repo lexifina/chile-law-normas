@@ -1,1 +1,0 @@
-Artículo 28°.- Sin perjuicio de las facultades que competen a la Superintendencia de Seguridad Social y a la Contraloría General de la República, el Director General podrá disponer se practiquen las auditorías contables que juzgue convenientes para supervigilar el funcionamiento del Bienestar.
