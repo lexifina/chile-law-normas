@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo 1° del Decreto Supremo N° 1.825, del 30 de junio de 1995, del Ministerio del Interior, en el sentido de sustituir a contar del 1° de enero de 1996, los coeficientes de distribución del Fondo Común Municipal establecidos en dicho artículo, los que se aplicarán hasta el 31 de diciembre de 1998.
