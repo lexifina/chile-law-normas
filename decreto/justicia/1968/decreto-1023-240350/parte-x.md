@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "IGLESIA CRISTIANA EVANGELICA", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas trece de Noviembre de mil novecientos sesenta y cinco, otorgada ante el Notario de Santiago don Maximiliano Concha Rivas, y veintiuno de Marzo de mil novecientos sesenta y ocho, otorgada ante el Notario de esta ciudad don Enrique Morgan Torres.
