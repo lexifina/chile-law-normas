@@ -1,0 +1,2 @@
+1.- Los servicios de taxis colectivos urbanos que se inscriban en el Registro Nacional de Servicios de Transporte de Pasajeros de la Región Metropolitana, a contar de la fecha de entrada en vigencia de este acto administrativo, deberán contar, a lo menos, con un terminal, según las exigencias del artículo 45, ya citado.
+2.- Lo dispuesto en la presente resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
