@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar de esta fecha, la renuncia presentada al cargo de Ministro Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción a don Héctor Luis Felipe Sandoval Precht.
