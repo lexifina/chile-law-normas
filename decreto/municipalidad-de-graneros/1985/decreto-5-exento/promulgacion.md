@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, e infórmese al Sr. Intendente de la Sexta Región y archívese.- Juan Pablo Navarro Vial, Alcalde.- Rubi Meza Montecinos, Secretaria Municipal.
