@@ -1,0 +1,1 @@
+Artículo primero.- Acéptase, a contar del 28 de abril de 1998, la renuncia presentada por el Capitán de Navío don Jorge Osses Novoa, como representante de la Armada de Chile ante el Consejo de Calificación Cinematográfica.

@@ -1,0 +1,1 @@
+Artículo segundo.- Nómbrase a contar del 28 de abril de 1998, por un período legal de dos años, al Capitán de Navío RN. señor Larry Iratchet Durán, como representante de la Armada de Chile ante el Consejo de Calificación Cinematográfica.
