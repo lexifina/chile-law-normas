@@ -1,0 +1,1 @@
+Artículo 14º: La presentación de proyectos para los distintos concursos se hará en las respectivas Secretarías Regionales Ministeriales de Educación, de acuerdo a las normas contenidas en el presente decreto y en los formularios diseñados para tal efecto.
