@@ -1,4 +1,5 @@
-1.- Modifícase la resolución exenta Nº 1.167 de fecha 4 de octubre del 2002, correspondiente al cuarto proceso de postulación, para viviendas Básicas Serviu, en el sentido de modificar el Nº de viviendas en las siguientes ofertas:
+Resolución Nº 1167 de 04.10.2002
+1.- Modifícase la resolución exenta Nº 1.213 de fecha 4 de octubre de 2001, correspondiente al cuarto proceso de postulación, para viviendas Básicas Serviu, en el sentido de modificar el Nº de viviendas en las siguientes ofertas:
 Oferta Nº 3 Programa de Viviendas Básicas Serviu-
 Adulto Mayor
 Se disminuye a 22 el número de viviendas
