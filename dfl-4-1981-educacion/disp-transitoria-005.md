@@ -1,1 +1,1 @@
-Artículo quinto transitorio: Para los efectos de lo dispuesto en el artículo tercero, en el caso de las nuevas universidades, se considerarán en el primer año de su funcionamiento los alumnos matriculados en ese año. En el segundo año de funcionamiento, se estará al número de alumnos matriculados en el año anterior. En el tercer año, al promedio de los dos años precedentes y, a partir del cuarto año, al promedio de los tres años inmediatamente anteriores al del aporte.
+Artículo quinto transitorio. DEROGADO.
