@@ -1,0 +1,1 @@
+Artículo único: La calle actualmente denominada La Unión, ubicada en la comuna de Renca, sector de calle General Freire, entre las calles Manuel Rodríguez y Angol, Región Metropolitana de Santiago, pasará a denominarse "Cabo de Hornos".
