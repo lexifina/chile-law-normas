@@ -1,0 +1,1 @@
+1.- Elimínese en la parte que corresponde la pensión por Gracia, otorgada mediante decreto supremo Nº 555 de fecha 27 de mayo 2003 a don Eduardo Ortega Mellado, RUT. 7.255.612-7, por cuanto le había sido concedida mediante decreto supremo Nº 755, de fecha 4 de noviembre de 2002.
