@@ -1,0 +1,1 @@
+Artículo 3° transitorio.- Mientras Subsista la escasez de personal experto en prevención de riesgos profesionales, el Servicio Nacional de Salud, podrá, en casos calificados, conceder excepciones a las disposiciones del Título III del presente reglamento.
