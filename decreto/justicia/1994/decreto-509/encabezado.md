@@ -1,0 +1,6 @@
+CREA EQUIPOS DE TRABAJO PARA LA ERRADICACION DE MENORES DE LOS RECINTOS CARCELARIOS DE ADULTOS Santiago, 21 de Marzo de 1994.- Hoy se decretó lo que sigue:
+Núm. 509.- Considerando:
+Que entre las políticas y metas del Ministerio de Justicia, referidas al mejoramiento de la calidad de vida de los menores sujetos de atención del sector, está la de evitar su reclusión en recintos penitenciarios de adultos.
+Para llevar a la práctiva la política antes señalada se hace necesario arbitrar mecanismos de acción que contemplen medidas administrativas en las que participen, coordinadamente, distintos organismos que actúan directamente en el área de los menores en situación irregular, especialmente de los infractores de ley, y
+Visto: Lo dispuesto en los Arts. 24, 32, N° 8 y 35 de la Constitución Política de la República y N°s. 1, 5, 8, 10 y 11 de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; las instrucciones impartidas por la Excelentísima Corte Suprema de Justicia, que constan en el Oficio N° 001959 de Noviembre de 1993; el Oficio N° 1.126 de Octubre de 1993 del Sr. General Director de Carabineros de Chile y el N° 864 de Noviembre de 1993, del Sr. Director General de la Policía de Investigaciones de Chile,
+Decreto:
