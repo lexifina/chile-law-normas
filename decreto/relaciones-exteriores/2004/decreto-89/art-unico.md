@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Quinto Protocolo Anexo al Acuerdo General sobre el Comercio de Servicios (Servicios Financieros) de la Organización Mundial del Comercio, adoptado el 27 de febrero de 1998; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
