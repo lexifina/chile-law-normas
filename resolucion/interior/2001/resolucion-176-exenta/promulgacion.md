@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Patricio Zapata Valenzuela, Intendente Regional de Tarapacá.- Rosa Amelia Theoduluz Dell' Aquila, Abogado Intendencia Regional de Tarapacá.
