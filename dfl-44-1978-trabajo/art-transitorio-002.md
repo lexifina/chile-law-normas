@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Cuando una Caja de Compensación de Asignación Familiar se haga cargo de la administración de los subsidios, los trabajadores que se encuentren subsidiados en ese momento continuarán percibiendo la prestación por la misma entidad que hasta entonces la estaba pagando.
