@@ -1,0 +1,1 @@
+Artículo transitorio.-Las disposiciones del presente Decreto no serán aplicadas a los alumnos que durante 1997 cursen el tercer y cuarto semestre del Curso Regular, quienes estarán afectos, en todas sus partes, a las disposiciones del Decreto Supremo Nº 1.000 de 1993.
