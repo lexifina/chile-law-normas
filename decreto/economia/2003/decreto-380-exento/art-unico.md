@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el decreto exento Nº 1.102 de 2002, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de sustituir el Nº 1 del artículo 1º por el siguiente:
+"1. área de aguas interiores de la X Región: 7.714 toneladas que se dividirán de la siguiente manera:
+849 toneladas para enero; 849 toneladas para febrero; 771 toneladas para marzo; 540 toneladas para abril; 524,1 toneladas para mayo; 524,1 toneladas para junio; 685,8 toneladas para julio; 685,1 toneladas para septiembre; 685,8 toneladas para octubre; 794,3 toneladas para noviembre; 805,8 toneladas para diciembre."
