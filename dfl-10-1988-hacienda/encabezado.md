@@ -1,0 +1,5 @@
+ESTABLECE PORCENTAJE PARA EL, CALCULO DEL IMPUESTO SPECIFICO A PETROLEO DIESEL
+DFL No. 10.- Santiago, 16 de Diciembre de 1988.- Vistos: La facultad que me confiere el artículo 1° de la ley No. 18.696 que modificó el artículo 6° de la ley No.
+18.502; el decreto con fuerza de ley No. 6, de Hacienda, de 1988, él antecedente adjunto y
+Considerando que se ha modificado el precio base del petróleo diesel en los términos señalados en el inciso cuarto, del artículo 6°, de la ley No. 18.502, y a fin de evitar variaciones de precios de dichos combustibles, que se preveen transitorias, dicto el siguiente
+Decreto con fuerza de ley:
