@@ -1,0 +1,1 @@
+Artículos transitorios {Arts. 1-2} Artículo 1° El Contralor General podrá descargar por una sola vez de la Cuenta "Deudores Varios" o de los Libros de Contabilidad aquellas anotaciones originadas en reparos que no hayan significado enriquecimiento indebido del cuentadante.

@@ -1,0 +1,1 @@
+Artículo 2° A los funcionarios que actualmente se desempeñen a contrata en la Contraloría General de la República, no se exigirán los requisitos a que se refiere el inciso cuarto del artículo 6° del decreto con fuerza de ley N° 42, de 26 de Noviembre de 1959."
