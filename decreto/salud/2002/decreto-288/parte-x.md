@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por D. Jeanette Vega Morales, RUN. 6.441.949-8, al cargo de Directora del Instituto de Salud Pública, titular grado 2º EUS, a contar del 15 de octubre de 2002.
+2.- Déjase establecido que D. Jeanette Vega M. no se encuentra acogida a reposo preventivo y está sometida a sumario administrativo del cual no emanan antecedentes serios para ser alejada de la institución por aplicación de la medida disciplinaria de destitución.
