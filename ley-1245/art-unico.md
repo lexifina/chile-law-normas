@@ -1,0 +1,1 @@
+Artículo único. Autorízase a las Municipalidades del Olivar i de Malloa, del Departamento de Caupolican, para que cobren la contribucion de haberes en la parte que corresponda al segundo semestre del presente año, con arreglo al avalúo que rijió en el año próximo pasado.
