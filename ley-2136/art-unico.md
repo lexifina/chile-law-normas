@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese liberacion de derechos de internacion para la estátua en bronce a don Manuel Barros Borgoño, costeada por erogaciones populares i destinada a ser colocada en la Escuela de Medicina.
