@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo de Educación Nº 433, de 27 de agosto de 1998, en el sentido de eliminar en su artículo 1º la frase final ''si ello ocurre con anterioridad a dicha fecha''.
