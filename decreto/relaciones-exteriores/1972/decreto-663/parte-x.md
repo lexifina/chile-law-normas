@@ -1,0 +1,2 @@
+1.- Cúmplase y llévese a efecto en todas sus partes el acuerdo suscrito en Moscú, el 28 de Mayo de 1971, mediante el cual se estipulan las normas que rigen la instalación y funcionamiento de las Representaciones Comerciales de Chile y de la Unión de Repúblicas Socialistas Soviéticas en Moscú y Santiago, respectivamente.
+2.- Publíquese en el Diario Oficial las notas en que consta este acuerdo, cuyas copias autorizadas se acompañan.
