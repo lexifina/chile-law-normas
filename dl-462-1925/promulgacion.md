@@ -1,0 +1,2 @@
+Santiago, 31 de julio de 1925.
+Arturo Alessandri.- Armando Jaramillo V., Ministro del Interior.- Jorge Matte, Ministro de Relaciones Esteriores.- José Maza, Ministro de Justicia e Instruccion Pública.- V. Magallánes, Ministro de Hacienda.- C. Ibáñez C., Ministro de Guerra.- Braulio Bahamonde, Ministro de Marina.- F. Mardónes, Ministro de Obras Públicas, Comercio y Vias de Comunicacion.- Claudio Vicuña, Ministro de Agricultura, Industria y Colonizacion.- J. S. Salas, Ministro de Hijiene, Asistencia, Prevision Social y Trabajo.
