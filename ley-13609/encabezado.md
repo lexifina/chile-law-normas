@@ -1,0 +1,3 @@
+MODIFICA LA PLANTA DEL PERSONAL DEL SENADO. CAMARA DE DIPUTADOS, BIBLIOTECA DEL CONGRESO NACIONAL Y MODIFICA LA LEYES QUE SEÑALA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
