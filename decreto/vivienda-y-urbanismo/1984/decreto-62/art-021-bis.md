@@ -24,10 +24,14 @@ SOME = 24 - ----- * VV
 b.2. Para viviendas de hasta 300 unidades de fomento:
 SOME = 15
 En donde:
-SOLH Subsidio a la Originación para préstamos en Letras Hipotecarias en Unidades de Fomento.
-SOME Subsidio a la Originación para préstamos en Mutuos Hipotecarios Endosables en Unidades de Fomento.
-VV Valor de la Vivienda según Contrato de Compraventa, en Unidades de Fomento.
-Si una vivienda financiada con Subsidio Habitacional y con un crédito hipotecario o mutuo hipotecario endosable de hasta el equivalente a 350 unidades de fomento, fuere objeto de remate judicial por incumplimiento en el servicio de la deuda, y el producido del remate no alcanzare a cubrir el saldo insoluto de la deuda, el Serviu respectivo enterará al acreedor hipotecario hasta el 90% de la diferencia correspondiente a ese saldo insoluto, con sus intereses y comisiones devengadas hasta el día de su pago efectivo, incluyendo las costas del juicio, con un límite máximo de 130 unidades de fomento.
+SOLH Subsidio a la Originación para préstamos en
+Letras Hipotecarias en Unidades de Fomento.
+SOME Subsidio a la Originación para préstamos en
+Mutuos Hipotecarios Endosables en Unidades
+de Fomento.
+VV Valor de la Vivienda según Contrato de
+Compraventa, en Unidades de Fomento.
+Si una vivienda financiada con Subsidio Habitacional y con un crédito hipotecario o mutuo hipotecario endosable de hasta el equivalente a 350 Unidades de Fomento, fuere objeto de remate judicial por incumplimiento en el servicio de la deuda, y el producido del remate no alcanzare a cubrir el saldo insoluto de la deuda, se aplicará lo dispuesto en el inciso primero del artículo 28 del D.S. Nº 44 (V. y U.), de 1988, sustituyéndose para estos efectos los guarismos 75 y 200, señalados en esa disposición, por 90 y 130, respectivamente, y excluyéndose el incremento a que alude la oración final de ese precepto.
 Lo señalado en el inciso anterior se aplicará tanto si el título de la entidad crediticia para iniciar la cobranza judicial constare del propio mutuo hipotecario, como de una transacción extrajudicial y/o de un avenimiento o transacción judicial. Tratándose de transacciones extrajudiciales y/o de avenimientos o transacciones judiciales, las obligaciones pactadas en ellos deberán consistir solamente en la prórroga del plazo para el pago de la parte morosa de dicho mutuo, sin que esta prórroga constituya novación. Además, en estas transacciones y/o avenimientos los intereses que se pacten por el período de la prórroga no podrán exceder de la tasa fijada en el mutuo respectivo.
 Lo dispuesto en los dos incisos anteriores será aplicable asimismo cuando el acreedor hipotecario se adjudicare el inmueble por los dos tercios del avalúo en los casos de los artículos 499 y 500 del Código de Procedimiento Civil.
 En los convenios a que se refieren los incisos primero y undécimo de este artículo, podrán estipularse condiciones diferentes a las señaladas en el inciso duodécimo.
