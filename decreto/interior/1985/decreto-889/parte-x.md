@@ -1,0 +1,1 @@
+Prorróganse hasta el 21 de Abril de 1986, las sobretasas arancelarias que afectan la importación de las mercancías que se clasifican en las posiciones arancelarias individualizadas en el decreto de Hacienda No. 591, de 1985, publicado en el Diario Oficial del 29 de Junio de 1985.
