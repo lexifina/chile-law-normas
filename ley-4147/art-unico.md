@@ -1,0 +1,1 @@
+Artículo único.- Autorízase a la Municipalidad de Valparaíso para cambiar el nombre de la Avenida Merced, por el de Avenida Uruguay; denominar Parque Uruguay al actual Parque El Litre, y dar nombre de Guillermo Rawson a la calle Tivolá
