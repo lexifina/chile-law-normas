@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº 220, DE 1998, QUE APRUEBA OBJETIVOS FUNDAMENTALES Y CONTENIDOS MINIMOS OBLIGATORIOS PARA LA ENSEÑANZA MEDIA
+Núm. 246.- Santiago, 22 de agosto de 2001.- Considerando:
+Que, la ley Nº 18.962, Orgánica Constitucional de Enseñanza establece que el Ministerio de Educación debe elaborar y aprobar Objetivos Fundamentales y Contenidos Mínimos Obligatorios para Enseñanza Básica y Media, ambas modalidades;
+Que, mediante decreto supremo de Educación Nº 220 de 1998 el Ministerio de Educación cumplió con el mandato legal, en lo que refiere a la elaboración y aprobación de los Objetivos Fundamentales y Contenidos Mínimos Obligatorios para la Enseñanza Media, ambas modalidades;
+Que, se ha considerado necesario modificar estos Objetivos Fundamentales y Contenidos Mínimos Obligatorios respecto de los Subsectores de Aprendizaje de Biología y de Química para 4º año de Enseñanza Media, plan de formación general y plan de formación diferenciada de la modalidad humanístico-científica;
+Que, el Consejo Superior de Educación, mediante acuerdo Nº 049 de 2001, en sesión ordinaria del 31 de mayo ppdo., acordó informar favorablemente la proposición de modificación antes señalada presentada por el Ministerio de Educación; y
+Visto: Lo dispuesto en los artículos Nºs. 18, 37 letra e) y 86 de la ley Nº 18.962, Orgánica Constitucional de Enseñanza; ley Nº 18.956; acuerdo Nº 049 de 2001 del Consejo Superior de Educación; decretos supremos de Educación Nºs. 220, 300 y 397 todos de 1998; 3 y 42 ambos de 1999; 593 de 2000, 128 de 2001 y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
