@@ -1,0 +1,4 @@
+FIJA NORMAS PARA LA COBRANZA DE CONTRIBUCIONES, PATENTES, PERMISOS, ARRENDAMIENTO DE BIENES Y DERECHOS MUNICIPALES MOROSOS.
+Núm. 185.- Mulchén, 21 de Abril de 1986.- Vistos: La letra b) del artículo 13 de la Ley No. 15.231, sobre Organización de los Juzgados de Policía Local; los artículos 48, 49, 57, 62 y demás pertinentes del Decreto Ley No. 3.063, de 1979, sobre Rentas Municipales; las facultades que me confiere el Decreto Ley No. 1.289, Orgánico de Municipalidades y Administración Comunal; y, Considerando: Que es necesario fijar normas para la cobranza de contribuciones, patentes, permisos, arrendamiento de bienes y derechos municipales que se encuentren morosos,
+Decreto:
+Apruébase la siguiente Ordenanza para la Cobranza de Contribuciones, Patentes, Permisos, Arrendamiento de Bienes y Derechos Municipales morosos.

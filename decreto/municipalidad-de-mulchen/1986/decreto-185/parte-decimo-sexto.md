@@ -1,0 +1,1 @@
+Artículo décimo sexto: Sin perjuicio de lo anterior, el Alcalde podrá decretar la inmediata clausura del negocio o establecimiento que estuviere en mora en el pago de las patentes, por todo el tiempo que duro la mora y sin perjuicio de las acciones judiciales que correspondiere ejercitar para obtener el pago de lo adeudado.
