@@ -1,0 +1,2 @@
+1.- Declárase oficial la Sexagésima Exposición Agrícola, Ganadera, Industrial y Comercial de Temuco y la XV Feria Internacional de La Frontera, organizada por la Sociedad de Fomento Agrícola de Temuco, que tendrá lugar en la ciudad de Temuco desde el 9 al 18 de Noviembre de 1990, ambas fechas inclusive.
+2.- La Exposición y Feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales establecida en la ley No.11.534.
