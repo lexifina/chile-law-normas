@@ -1,0 +1,1 @@
+Declárase desierta la propuesta pública llamada por Decreto Alcaldicio Secc. 1ª N° 1.407 del 07 de Octubre de 1987 por la contratación de camiones para el traslado de enseres, mediaguas y materiales de construcción de grupos familiares, desde Campamentos a otros lugares dentro de la Comuna de Las Condes, por un período de 10 días.
