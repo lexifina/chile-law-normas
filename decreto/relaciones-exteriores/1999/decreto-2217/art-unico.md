@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorando de Entendimiento y su anexo entre el Gobierno de la República de Chile y las Naciones Unidas sobre las Aportaciones al Sistema de Acuerdos de Fuerzas de Reserva de las Naciones Unidas, suscrito el 11 de noviembre de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
