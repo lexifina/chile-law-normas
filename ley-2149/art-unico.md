@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la cantidad de ciento cincuenta mil pesos ($ 150,000), en los gastos que demande el funcionamiento del Cuarto Congreso Científico Americano.
