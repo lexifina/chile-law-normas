@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "La Palabra de Dios Esperanza para Todos", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 3 de diciembre de 1991, 25 de junio, 16 y 30 de julio de 1992, otorgadas ante los Notarios Públicos de San Bernardo, doña Lylian Jacques Parraguez, la primera y de Santiago, don Eduardo Pinto Peralta, las tres últimas.
