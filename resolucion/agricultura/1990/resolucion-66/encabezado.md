@@ -1,0 +1,5 @@
+APRUEBA MODIFICACION DE ESTATUTOS DE LA COOPERATIVA CAMPESINA PEUMO LTDA., DE LA REGION LIBERTADOR BERNARDO O'HIGGINS
+Santiago, 13 de Septiembre de 1990.- Hoy se resolvió lo que sigue:
+Núm. 66.- Visto: lo acordado por la Asamblea General Extraordinaria en sesión celebrada con fecha 05 de Mayo de 1990;, lo informado por el Instituto de Desarrollo Agropecuario mediante oficio Nos. 418 y 486, ambos de 1990, la Resolución No. 49, de 1969, de la Subsecretaría de Agricultura; el DFL No. 13, de 1968, del Ministerio de Agricultura; la ley No. 16.436, y Considerando:
+Que la Asamblea General de Socios de la Cooperativa Campesina Peumo Ltda., de la Región Libertador Bernardo O'Higgins, en sesión extraordinaria celebrada en la localidad de Peumo, el día 05 de Mayo de 1990, ha acordado introducir diversas modificaciones a los estatutos aprobados por esta Subsecretaría mediante resolución No. 49, de 1969. Que el Instituto de Desarrollo Agropecuario ha evacuado el informe de rigor, y Que la referida Cooperativa ha dado cumplimiento a todos los requisitos legales y estatutarios para proceder a la reforma proyectada,
+Resuelvo:
