@@ -1,0 +1,1 @@
+Artículo 3º.- El Municipio podrá ampliar, trasladar o eliminar el Sistema de Regulación de Estacionamientos a otros sectores, según las circunstancias lo aconsejen. En tales casos se dictarán los correspondientes decretos, que igualmente, se publicarán con la debida antelación y oportunidad.

@@ -1,0 +1,1 @@
+Artículo 8º.- Al momento de dejar el conductor debidamente estacionado su vehículo, comenzará a regir el Sistema de Control mediante la Tarjeta respectiva o los sistemas establecidos al efecto, o deberá introducir en el Parquímetro frente al cual lo ha ubicado, una o más fichas de estacionamiento, según el tiempo que va a permanecer en el lugar.
