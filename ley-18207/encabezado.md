@@ -1,0 +1,3 @@
+AUMENTA COTIZACION PREVISIONAL DE PENSIONADOS DE LA CAJA DE PREVISION DE LA DEFENSA NACIONAL PARA EL FONDO DE MEDICINA CURATIVA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente,
+Proyecto de ley:
