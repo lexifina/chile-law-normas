@@ -1,0 +1,1 @@
+Por decreto No. 292, de 1987, se aprobó una modificación al convenio de traspaso de la Escuela Básica G - 55, aprobado por decreto No. 3829, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
