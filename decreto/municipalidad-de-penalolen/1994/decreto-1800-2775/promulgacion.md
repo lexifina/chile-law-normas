@@ -1,0 +1,1 @@
+Anótese, Comuníquese y Transcríbase el presente decreto a todos los Departamentos municipales, al Juzgado de Policía Local de Peñalolén, y la Intendencia de la Región Metropolitana; Publíquese en el Diario Oficial, Cúmplase y hecho archívese. Carlos Echeverría, Alcalde. Luz Marina Román Duk, Secretario Municipal (S). Carlos Echeverría Muñoz, Alcalde.
