@@ -1,0 +1,1 @@
+Artículo Segundo.- Quienes hayan presentado una solicitud de concesión definitiva de transporte cumpliendo los requisitos establecidos en este reglamento, podrán llevar a cabo las actuaciones o actividades necesarias para garantizar el acceso abierto a que se refiere al artículo 11, aun antes de obtener su concesión.
