@@ -1,0 +1,2 @@
+Incorpórase a la nómina de aditivos establecida por resolución N° 1764 del 10 de Agosto de 1981, el producto denominado Semduramicina Sódica 5%, sólo para los pollos broiler. La administración de este producto debe ser suspendida 5 días antes del sacrificio.
+En la elaboración y comercio del producto referido deberán cumplirse las exigencias establecidas en el Decreto N° 307 de 1979 y en el Decreto N° 302 de 1980, ambos del Ministerio de Agricultura y en la Resolución N° 1764 de 1981, del Servicio Agrícola y Ganadero.
