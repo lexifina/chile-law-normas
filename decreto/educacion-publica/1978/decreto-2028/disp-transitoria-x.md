@@ -1,0 +1,1 @@
+Artículo transitorio.- Durante el 1.er semestre de 1979, los alumnos varones podrán asistir a clases sin el uniforme fijado en el presente decreto, pero con vestimenta sobria y propia de las labores escolares.
