@@ -1,6 +1,6 @@
 # Decreto 156 de 1990, Ministerio de Transportes y Telecomunicaciones: REGLAMENTA REVISIONES TECNICAS Y LA AUTORIZACION Y FUNCIONAMIENTO DE LAS PLANTAS REVISORAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=10183&idVersion=1995-03-20>
-- Date: 1995-03-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de marzo de 1995 (1995-03-20))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=10183&idVersion=1995-08-10>
+- Date: 1995-08-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de agosto de 1995 (1995-08-10))
 - Text layer: html
 - Units: 24
