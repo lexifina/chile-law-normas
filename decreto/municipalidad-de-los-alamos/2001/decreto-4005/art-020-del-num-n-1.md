@@ -1,0 +1,1 @@
+Artículo 20: Las interrupciones de tránsito por obras de cualquier naturaleza, deberán contar con la autorización de la Dirección de Tránsito y Transporte Público por la ocupación de las vías y tener la señalización reglamentaria y adecuada al Manual de Señalización elaborado por el Ministratel, en forma clara y visible.
