@@ -1,0 +1,2 @@
+Artículo Unico: Derógase, al término del año lectivo 1991, el decreto supremo exento de Educación No. 206, de 1988, que aprobó plan especial de estudio para 1° y 2° año de Educación Media Humanístico-Científica al Colegio Argentino del Sagrado Corazón, de Santiago.
+Dichos cursos aplicarán los planes y programas de estudios aprobados por el decreto supremo exento de Educación No. 300, de 1981 y sus modificaciones.
