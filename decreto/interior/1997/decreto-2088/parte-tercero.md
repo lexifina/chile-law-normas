@@ -1,0 +1,2 @@
+Artículo tercero: Facúltase a doña María del Carmen Quezada Cid, RUT. 6.825.354-3, domiciliada en comuna de Nacimiento, madre del menor, para cobrar la pensión en su representación, hasta que el beneficiario cumpla 18 años.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
