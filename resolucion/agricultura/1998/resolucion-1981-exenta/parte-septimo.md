@@ -1,0 +1,1 @@
+Séptimo: Por otra parte, cada interesado deberá declarar la existencia final de las pieles ante la Oficina Provincial del Servicio de Tierra del Fuego, dentro de los primeros siete días de diciembre de 1998.
