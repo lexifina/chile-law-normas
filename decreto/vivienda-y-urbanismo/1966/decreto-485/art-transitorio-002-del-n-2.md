@@ -1,0 +1,1 @@
+Artículo 2º- Las partidas del Presupuesto vigente de la Fundación de Viviendas y Asistencia Social, se considerarán en lo sucesivo, formar parte del Presupuesto de la Corporación de Servicios Habitacionales.
