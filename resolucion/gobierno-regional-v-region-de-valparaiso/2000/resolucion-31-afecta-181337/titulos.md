@@ -1,0 +1,1 @@
+1º Téngase por aprobada la modificación del plan regulador intercomunal de Valparaíso satélite borde costero norte: sector áreas restringidas o excluidas al desarrollo urbano (Aredu), aprobado por decreto supremo Nº 30 del Ministerio de Obras Públicas, publicado en el Diario Oficial el 01/03/65, en la siguiente forma:
