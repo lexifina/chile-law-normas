@@ -1,0 +1,1 @@
+Artículo transitorio. A partir de la fecha de la vigencia de la presente ley podrán proveerse las vacantes ocurridas en los Servicios indicados en el artículo anterior, que se hayan producido desde el 14 de Agosto de 1954".
