@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Afiliados y Usuarios de Instituciones de Salud Previsional", que podrá también usar la sigla "Corpusapres", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de julio de 2000 y 17 de abril de 2001, otorgadas en la Notaría Pública de Santiago, de don René Benavente Cash.
