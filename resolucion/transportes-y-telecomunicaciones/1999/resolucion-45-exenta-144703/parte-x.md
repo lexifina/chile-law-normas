@@ -1,0 +1,2 @@
+1.- Adjudícase a Automotora Gómez Limitada la concesión para operar un establecimiento destinado a la revisión y verificación de emisión de contaminantes de todo tipo de vehículos, sus remolques y semirremolques, en la forma, plazo y condiciones que se señalan en el contrato a que se refiere el número siguiente.
+2.- Apruébase el contrato de concesión, suscrito entre el Ministerio de Transportes y Telecomunicaciones y la Planta Automotora Gómez Limitada, el día 10 de junio de 1999.
