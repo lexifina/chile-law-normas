@@ -1,0 +1,4 @@
+DESTINA EN LA IX REGION VIVIENDAS BASICAS QUE SEÑALA A LA ALTERNATIVA DE POSTULACION, EN PROCESO DE SELECCION EN COMUNAS QUE INDICA
+Santiago, 19 de Junio de 1992.- Hoy se resolvió lo que sigue:
+Núm. 306. Visto:- Lo dispuesto en el DS N°62 (V. y U.), de 1984, y sus modificaciones, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas Destinadas a la Atención de Situaciones de Marginalidad Habitacional, en especial lo previsto en el inciso cuarto de su artículo 10; el artículo 21 inciso cuarto de la Ley Nº 16.391; y Considerando: Lo solicitado por la Sra. Directora SERVIU IX Región de La Araucanía, y verificado que únicamente hay postulante inscritos en la alternativa de postulación individual, que cumplen con los requisitos para participar en e proceso de selección a efectuarse en las Comunas de Pucón, Angol, Collipulli y Victoria, dicto la siguiente
+Resolución:
