@@ -1,0 +1,1 @@
+Artículo único.- Denomínase Centro de Madres "Juan Bosco" al ex Centro de Madres "María Gambotto" ubicado en la Unidad Vecinal Nº 127, Comuna de Valparaíso, aprobado por DS 379, de 20 de Marzo de 1972, publicado en el DO 28.239, de 02 de Mayo de 1972, Expediente 6.550, V Región.
