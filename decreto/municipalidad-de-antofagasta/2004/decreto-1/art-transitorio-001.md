@@ -1,0 +1,1 @@
+Artículo 1º: Entiéndase incorporadas, por única vez, en el Registro, las instituciones a las cuales la Municipalidad le haya otorgado subvenciones durante los años 2001, 2002, 2003 y el periodo comprendido entre el día 1 de enero del año 2004 y hasta la fecha de publicación de la presente ordenanza.
