@@ -1,0 +1,1 @@
+Fíjase el 9 de abril de 2001 como fecha para la puesta en marcha de la planta de revisión técnica clase AB de la Sociedad de Revisiones Técnicas Revtec S.A., ubicada en calle Juan Alberdi Nº 1147, Quillota.
