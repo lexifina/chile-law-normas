@@ -1,0 +1,8 @@
+ARTICULO II
+Las Partes Contratantes, dentro de las limitaciones de sus recursos financieros, fomentarán mutuamente la cooperación educacional y cultural entre ambos países por los siguientes medios:
+a) el establecimiento de centros culturales y educacionales y de instituciones culturales y educacionales y de instituciones culturales, incluyéndose entre éstas algunas escuelas binacionales en el país de la otra Parte, sobre la base de términos y condiciones a ser convenidos en cada caso y para cada materia de acuerdo con y sujetos a las leyes y prácticas del país en que tales centros e instituciones se establecieren;
+b) fomentando el intercambio entre sus territorios de personal universitario, profesores de liceos y colegios, estudiantes, investigadores y representantes de otras profesiones y ocupaciones;
+c) el otorgamiento, en sus respectivos territorios, de becas que permitan a los candidatos idóneos del otro país continuar o iniciar estudios, adiestramiento técnico e investigación científica;
+d) el fomento de una estrecha cooperación entre sociedades profesionales oficialmente reconocidas y organizaciones educacionales y profesionales de sus respectivos territorios para los efectos de llevar a la práctica el presente Convenio;
+e) la colaboración, en virtud de acuerdos especiales aplicables a cada caso, en planes destinados a lograr la permanencia de su herencia cultural y civilización;
+f) visitas de profesores universitarios, instructores y personas dedicadas a la investigación científica y técnica, incluido el suministro o concesión de las necesarias facilidades y medios a tales personas.
