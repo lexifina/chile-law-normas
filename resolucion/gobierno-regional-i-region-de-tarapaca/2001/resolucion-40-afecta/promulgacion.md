@@ -1,0 +1,1 @@
+Tómese razón, anótese, comuníquese, publíquese, y en su oportunidad archívese.- Patricio Zapata Valenzuela, Intendente Regional de Tarapacá.- Jorge Acevedo Gerónimo, Ministro de Fe, Gobierno Regional de Tarapacá.
