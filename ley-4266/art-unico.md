@@ -1,0 +1,1 @@
+"Artículo único.- Se declara de abono el tiempo de servicios que al capitán de Ejército, don Washington Bravo Bravo, le faltaba a la fecha de su fallecimiento para dejar a su familia derecho a montepío, en conformidad a la ley número 3,029, de 9 de Septiembre de 1915".
