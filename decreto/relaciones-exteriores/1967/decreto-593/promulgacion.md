@@ -1,0 +1,2 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Relaciones Exteriores, en Santiago de Chile a los veintinueve días del mes de Septiembre del año un mil novecientos sesenta y siete.- Eduardo Frei M.- Pedro J. Rodríguez G., Ministro de Relaciones Exteriores subrogante.
+Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Mario Darrigrandi Valdés, Director de los Servicios Centrales.
