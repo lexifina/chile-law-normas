@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese en el Diario Oficial e insértese en los Boletines Oficiales del Ejército y Armada, Fuerza Aérea, Carabineros de Chile e Investigaciones.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- Ricardo Izurieta Caffarena, Coronel, Subsecretario de Guerra.
