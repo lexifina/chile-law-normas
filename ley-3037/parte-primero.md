@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Concédese un suplemento de ciento ochenta mil pesos ($ 180,000) al ítem número 3,106 de la partida 14.a del Presupuesto del Ministerio del Interior, para gastos jenerales de Secretaría i servicio de la guardia etc.
