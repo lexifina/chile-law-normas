@@ -1,0 +1,1 @@
+Artículo único.- Reemplázase, en el artículo 3° de la resolución exenta No. 1.444, de la Dirección del Trabajo, publicada en el Diario Oficial de 25 de agosto de 1988, la palabra "diariamente" por la expresión "cada semana".
