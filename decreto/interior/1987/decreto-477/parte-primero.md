@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a cada uno de los menores, don Iván José, doña María Paloma y don Miguel Jesús Hurtado Gutiérrez, una pensión equivalente a un 50% de un ingreso mínimo mensual de la Región Metropolitana de Santiago.
