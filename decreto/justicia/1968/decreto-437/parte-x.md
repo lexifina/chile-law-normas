@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "ASOCIACION DE PENSIONADOS DEL SERVICIO DE SEGURO SOCIAL DE PENCO", con domicilio en Penco, departamento de Concepción.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas treinta de julio de mil novecientos sesenta y seis y once de julio de mil novecientos sesenta y siete, otorgadas ante el Notario de Concepción don Humberto Faundes Rivera.
