@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese por cuenta de la Corporación Nacional Forestal.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la Junta.- Sergio Crespo Montero, Coronel de Aviación (R), Ministro de Agricultura.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Julio Salas Romo, Subsecretario de Agricultura.
