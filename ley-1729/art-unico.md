@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir la suma de cuarenta i seis mil trescientos noventa i seis pesos ($ 46396) en atender a la adquisicion de calzado para el servicio del Ejército.
