@@ -1,0 +1,2 @@
+1. Modifíquese la concesión de servicio limitado de televisión en la banda de 2,6 GHz., otorgada a Maxivisión S.A., para la ciudad de Santiago mediante Resolución No.
+36/90 y 04, de 1991, en el sentido de cambiar de ubicación la planta transmisora a la cima del Cerro San Cristóbal, coordenadas latitud 33° 25' Sur y longitud 70° 37' Oeste, Santiago, Región Metropolitana, lo que se efectuará sin interrupción de los servicios.
