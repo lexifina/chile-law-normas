@@ -1,0 +1,2 @@
+Artículo único.- Autorízase a la Corporación de la Vivienda para transferir a título gratuito a la Municipalidad de Cauquenes los inmuebles correspondientes a la Casa Consistorial y sus dependencias y el Teatro Municipal, ubicados en la ciudad de Cauquenes, roles de avalúo Nºs. 91/10 y 70/10 a 70/21, respectivamente, que fueron construidos por la ex Corporación de Reconstrucción y Auxilio en terrenos de su dominio.
+Esta donación estará exenta del pago de todo impuesto y no requerirá del trámite de insinuación judicial.
