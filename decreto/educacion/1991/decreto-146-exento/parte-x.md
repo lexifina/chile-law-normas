@@ -1,0 +1,1 @@
+Por Decreto Exento No. 146 de fecha 25 de junio de 1991 del Ministerio de Educación, se amplió la autorización de funcionamiento al Instituto Profesional Instituto Superior de Electrónica Gamma a la Sede que el organizador mantiene en Avenida Libertador Bernardo O'Higgins No. 1488 de Santiago, a efecto de mejorar la capacidad de atención de los alumnos de la citada institución.
