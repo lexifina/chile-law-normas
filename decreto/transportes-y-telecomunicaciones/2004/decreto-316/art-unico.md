@@ -1,0 +1,3 @@
+Artículo único.- Introdúcense las siguientes modificaciones al decreto supremo Nº 50, de 1987, del Ministerio de Transportes y Telecomunicaciones, que reglamenta las condiciones técnicas y de explotación para la prestación de servicio público telefónico en zonas rurales.
+1.- Reemplázase, en el artículo 31º bis, el texto donde dice "Código de área + 19XXXXX donde X puede ser cualquier dígito entre 0 y 9, ambos inclusive" por "Código de área + 19R XXXX donde R puede ser 5, 6, 7 u 8 y X puede ser cualquier dígito entre 0 y 9, ambos inclusive".
+2.- Elimínase el Artículo Primero de las Disposiciones Transitorias introducidas por el decreto supremo Nº 266, de 2000, del Ministerio de Transportes y Telecomunicaciones.
