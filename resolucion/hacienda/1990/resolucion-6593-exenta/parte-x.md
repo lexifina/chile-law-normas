@@ -1,0 +1,1 @@
+Aplíquese a contar del 06 de Septiembre de 1990, el Decimoctavo Protocolo Adicional del Acuerdo Comercial No. 21 (Sector de la Industria Química), suscrito en el ámbito de la Aladi entre las Repúblicas de Chile y Uruguay. Copia de la Acta autenticada se encuentran depositadas en la Dirección Económica de Asuntos Bilaterales del Ministerio de Relaciones Exteriores.
