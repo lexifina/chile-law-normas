@@ -1,0 +1,1 @@
+Artículo 8º: En caso de incumplimiento por parte del cliente de las condiciones pactadas, la Empresa de Correos de Chile se reserva el derecho de suspender de inmediato el servicio y poner término al respectivo contrato sin expresión de causa ni derecho a indemnización alguna.
