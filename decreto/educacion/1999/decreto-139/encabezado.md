@@ -1,0 +1,3 @@
+NOMBRA A DON JUAN SILVESTRE RIQUELME ZUCCHET COMO RECTOR DE LA UNIVERSIDAD DE VALPARAISO
+Núm. 139.- Santiago, 23 de abril de 1999.- Visto: Lo dispuesto en el D.F.L. Nº 147, de 1981, de Educación; ley Nº 19.305; decretos supremos de Educación Nºs. 471, de 1994, 433 y 743, ambos de 1998; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; carta de 15 de abril de 1999 del Rector Subrogante de la Universidad de Valparaíso; oficio ordinario Nº134/025 de 14 de abril de 1999 de la Junta Directiva de la Universidad de Valparaíso; certificado de 14 de abril de 1999 del Secretario General Subrogante y oficio Nº 21 de 12 de abril de 1999 del Tribunal Calificador de Elecciones, ambos de la misma Universidad,
+D e c r e t o:
