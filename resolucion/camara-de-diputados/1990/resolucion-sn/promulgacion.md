@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial.- José Antonio Viera-Gallo Quesney, Presidente de la Cámara de Diputados.- Carlos Loyola Opazo, Secretario Accidental de la Cámara de Diputados.
