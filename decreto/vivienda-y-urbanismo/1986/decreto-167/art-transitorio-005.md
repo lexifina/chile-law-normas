@@ -1,1 +1,0 @@
-Artículo 5° transitorio.- En la postulación al llamado que se efectúe durante el año 1990, el Certificado a que se refiere el inciso segundo del artículo 10 del presente reglamento podrá ser extendido con la información referida al último día del mismo mes de inicio del período de postulación a que se refiere el artículo 7°.
