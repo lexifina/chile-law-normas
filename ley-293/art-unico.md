@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al teniente-coronel de Ejército don Amador Elgueta Talavera, para los efectos de su retiro, el abono de los ocho meses i veinticuatro dias que estuvo separado del Ejército el año 1884.
