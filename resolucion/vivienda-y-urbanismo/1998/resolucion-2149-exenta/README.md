@@ -1,0 +1,6 @@
+# Resolución 2149 EXENTA de 1998, Ministerio de Vivienda y Urbanismo: DEJA SIN EFECTO SOLICITUDES DE INSCRIPCION QUE INDICA, PARA EL PRIMER LLAMADO 1998 DEL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL, PARA EL I LLAMADO 1998 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES; PARA EL LLAMADO 1-98 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA Y PARA EL LLAMADO A-98 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=123033&idVersion=1998-08-14>
+- Date: 1998-08-14 (LeyChile (BCN), versión «Única» vigente desde el 14 de agosto de 1998 (1998-08-14); publicada en el Diario Oficial el 14 de agosto de 1998, promulgada el 10 de agosto de 1998)
+- Text layer: html
+- Units: full text (no article headings found)
