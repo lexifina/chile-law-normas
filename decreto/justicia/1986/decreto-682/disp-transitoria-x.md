@@ -1,0 +1,1 @@
+Artículo transitorio.- Las causas en actual tramitación en los juzgados cuyo territorio fue fijado en el Decreto Supremo No. 497, de 14 de Junio de 1984, del Ministerio de Justicia, seguirán radicadas en dichos Tribunales.
