@@ -1,0 +1,1 @@
+SUSPENDE POR UNICA VEZ EXIGIBILIDAD QUE SEÑALA DEL DECRETO N° 212, DE 1992, PARA EFECTO QUE INDICA Núm. 210.- Santiago, 11 de Agosto de 1994.- Visto: El D.S. N° 212, de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el artículo 3° de la Ley N° 18.696; el artículo 10° de la Ley N° 19.040; las leyes N°s 18.059, y 18.290, Decreto:
