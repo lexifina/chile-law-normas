@@ -1,0 +1,12 @@
+Artículo primero: Declárase que las siguientes personas son miembros del Consejo de Política Exterior en virtud del cargo que desempeñan:
+- Señor Juan Gabriel Valdés Soublette, Ministro de Relaciones Exteriores, quien lo presidirá;
+- Señor Mariano Fernández Amunátegui, Subsecretario de Relaciones Exteriores;
+- Vicealmirante señor Hernán Couyoumdjian Bergamali, Jefe del Estado Mayor de la Defensa Nacional;
+- Mayor General señor Carlos Chacón Guerrero, Jefe del Estado Mayor General del Ejército;
+- Vicealmirante señor Jorge Swett Browne, Jefe del Estado Mayor General de la Armada;
+- General de Brigada Aérea (A) señor Hernán Gabrielli Rojas, Jefe del Estado Mayor General de la Fuerza Aérea;
+- Embajador señor Cristián Barros Melet, Director General de Política Exterior del Ministerio de Relaciones Exteriores;
+- Embajador señor Demetrio Infante Figueroa, Director General Administrativo del Ministerio de Relaciones Exteriores;
+- Embajador señor Alejandro Jara Puga, Director General de Relaciones Económicas Internacionales del Ministerio de Relaciones Exteriores;
+- Embajador señor Jaime Lagos Erazo, Director de Asuntos Jurídicos del Ministerio de Relaciones Exteriores;
+- Embajador señor Alberto van Klaveren Stork, Director de Planificación del Ministerio de Relaciones Exteriores, quien actuará además como Secretario Ejecutivo del Consejo.
