@@ -1,0 +1,1 @@
+Artículo octavo.- El presente decreto deberá ser reducido a escritura pública antes de treinta días contados desde su publicación en el Diario Oficial, la cual deberá efectuarse en el plazo de treinta días a contar de la fecha de su comunicación.

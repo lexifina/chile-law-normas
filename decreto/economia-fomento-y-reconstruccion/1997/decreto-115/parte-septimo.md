@@ -1,0 +1,1 @@
+Artículo séptimo: Los nuevos tramos de concesión quedan sometidos a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia. El concesionario deberá asimismo dar cumplimiento a las normas técnicas establecidas o que se establezcan en el futuro en conformidad al D.F.L. Nº 323, de 1931, del Ministerio del Interior.
