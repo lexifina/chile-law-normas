@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 167 EXENTO, DE 2000
+Núm. 244 exento.- Santiago, 20 de junio de 2000.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los decretos exentos Nº 167, Nº 177 y Nº 222, todos del 2000, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 654 y Nº 2.012, ambos de 1994, del Ministerio del Interior; la resolución Nº 520 de la Contraloría General de la República; la comunicación previa al Consejo Zonal de Pesca de la X y XI Regiones.
+D e c r e t o:
