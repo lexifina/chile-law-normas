@@ -1,0 +1,1 @@
+Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada "Orbis Ltda", representada legalmente por el Sr. Germán Reinaldo Manríquez Surco, para impartir los cursos y clases de mecánica conducentes a la obtención de licencias profesionales clases A1, A2, A3, A4 y A5, en la sede ubicada en calle Blanco Encalada Nº204, comuna de Castro.
