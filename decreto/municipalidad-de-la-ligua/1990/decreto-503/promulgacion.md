@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile, transcríbase a las Unidades Municipales y archívese.- Juan Ibacache Ibacache, Alcalde.- Marta Martínez Martínez, Secretaria Municipal.
