@@ -1,0 +1,1 @@
+MODIFICA REGLAMENTO DE BECARIOS DE LA LEY N° 15.076 Núm. 1.993.- Santiago, 25 de Agosto de 1995.- Visto: lo dispuesto en el artículo 43 de la ley N° 15.076 y teniendo presente las facultades que me confiere el artículo 32 N° 8 de la Constitución Política del Estado D e c r e t o :
