@@ -1,0 +1,1 @@
+Artículo 10.- El Banco reconocerá en la Caja Bancaria de Pensiones, los años de servicios prestados por los empleados del Instituto Industrial, y que no resulten reconocidos para los efectos de la jubilación por la mencionada institución de previsión, en conformidad a las disposiciones de la ley N.o 8,569.

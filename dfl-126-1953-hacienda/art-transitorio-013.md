@@ -1,0 +1,1 @@
+Artículo 13.- Quedan vigentes, en lo que no sean contrarias al presente decreto con fuerza de ley, las disposiciones de las leyes N.os 5,185, 5,687, 6,824, 7,123, cuyo texto definitivo se fijó por decreto de Hacienda N.o 3,815, de 18 de Noviembre de 1941, 8,143 y sus modificaciones y 10,814.
