@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Sr. Presidente de la República, Sergio González Tagle, Ministro de Transportes y Telecomunicaciones Subrogante.- Enrique Krauss Rusque, Ministro del Interior. Lo que transcribo para su conocimiento.- Saluda a Ud.- Patricia Muñoz Villela, Jefe Depto. Administrativo.
