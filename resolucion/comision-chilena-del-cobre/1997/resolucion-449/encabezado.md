@@ -1,0 +1,5 @@
+APRUEBA DISPOSICIONES PARA LAS EXPORTACIONES DE COBRE Y SUS SUBPRODUCTOS
+(Resolución)
+Núm. 449.- Santiago, 16 de julio de 1997.- Visto: Lo dispuesto en los artículos 2º letra k), 5º y 7º del D.L. Nº 1.349 de 1976, cuyo texto refundido, coordinado y sistematizado fuera establecido por el D.F.L.
+(Minería) Nº 1 de 1987, el acuerdo del Comité Delegado para Asuntos Comerciales y para la Industria Manufacturera Nacional, de 20 de junio de 1991, creado por el H. Consejo de la Comisión Chilena del Cobre, en Sesión ordinaria de 4 de julio de 1990, en que aprobó disposiciones para las exportaciones de cobre y de sus subproductos, publicadas en el Diario Oficial el 4 de julio de 1991; el acuerdo del H. Consejo de la Comisión Chilena del Cobre modificatorio del anterior de 23 de octubre de 1996, y la facultad que me otorgara el punto II de este último para refundir, coordinar y sistematizar ambos acuerdos en un solo texto, que será modificado a través de su publicación en el Diario Oficial.
+R e s u e l v o:
