@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Montemar", con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 2, con fecha 05.07.88 y la escritura pública otorgada el 10 de febrero de 1989, ante los Notarios Públicos de San Antonio, doña Ximena Ricci Díaz y don Carlos López Fuentes, suplente de la anterior, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349 de 1974, y sus modificaciones.
