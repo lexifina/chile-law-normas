@@ -1,0 +1,2 @@
+Fijase la jornada efectiva de trabajo de los Oficiales de Justicia de Investigaciones de Chile, en 22 horas semanales, con excepción de aquellos que de acuerdo con lo dispuesto en el decreto ley N° 1.619, artículo 3°, de 1976, deben desempeñar jornada completa de 44 horas semanales.
+En ningún caso, la jornada de 22 horas semanales, será impedimento para el cumplimiento de las exigencias de la Institución cuando excedan la referida jornada.
