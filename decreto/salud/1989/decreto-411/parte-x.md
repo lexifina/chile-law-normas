@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Pedro Miguel Escudero Alvarado. RUN. 4.819.669-1, en el cargo de Director del Servicio de Salud Metropolitano Sur, grado 4° E.U.S., en calidad de titular, con 40% de asignación de responsabilidad superior y 80% de asignación profesional, a contar del 18 de Diciembre de 1989.
+2.- Declárase que el desempeño de este cargo está afecto a rendición de fianza y por razones impostergables de buen servicio, el profesional en referencia asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Cárguese el gasto correspondiente a los Items 21-01-001, 21-02-002 y 21-02-007-03 del Presupuesto del Servicio de Salud Metropolitano Sur.
