@@ -2,19 +2,12 @@ Artículo 22.- Los usos permitidos o excluidos en cada zona, y las condiciones d
 ZONA Z-1. RESIDENCIAL
 Usos permitidos:
 - Vivienda.
-- Equipamiento de escala vecinal: de salud, educación
-culto, cultura, organización comunitaria, áreas verdes,
-servicios profesionales y comercio minorista.
-- Servicios artesanales inofensivos calificados en
-categoría 1.
+- Equipamiento de escala vecinal: de salud, educación culto, cultura, organización comunitaria, áreas verdes, servicios profesionales y comercio minorista.
+- Servicios artesanales inofensivos calificados en categoría 1.
 Usos prohibidos:
-- Equipamiento de escala comunal, regional o
-intercomunal, y los vecinales no mencionados como
-permitidos.
-- Actividades productivas de carácter industrial no
-mencionadas como permitidas.
-- Edificios y playas de estacionamiento y centros de
-reparaciones y servicios automotrices.
+- Equipamiento de escala comunal, regional o intercomunal, y los vecinales no mencionados como permitidos.
+- Actividades productivas de carácter industrial no mencionadas como permitidas.
+- Edificios y playas de estacionamiento y centros de reparaciones y servicios automotrices.
 Superficie predial mínima:
 - Vivienda : 200 m²
 - Comercio y servicios
@@ -45,19 +38,12 @@ Densidad bruta máxima : 450 hab/há.
 ZONA Z-2 RESIDENCIAL
 Usos permitidos:
 - Vivienda.
-- Equipamiento de escala vecinal de educación, salud,
-culto, cultura, organización comunitaria, áreas verdes,
-servicios profesionales y comercio minorista.
-- Servicios artesanales inofensivos, los calificados en
-categoría 1.
+- Equipamiento de escala vecinal de educación, salud, culto, cultura, organización comunitaria, áreas verdes, servicios profesionales y comercio minorista.
+- Servicios artesanales inofensivos, los calificados en categoría 1.
 Usos prohibidos:
-- Equipamiento de escala comunal, regional o
-intercomunal, y los vecinales no mencionados como
-permitidos.
-- Actividades productivas de carácter industrial no
-mencionadas como permitidas.
-- Edificios y playas de estacionamientos, centros de
-reparaciones y servicios automotrices.
+- Equipamiento de escala comunal, regional o intercomunal, y los vecinales no mencionados como permitidos.
+- Actividades productivas de carácter industrial no mencionadas como permitidas.
+- Edificios y playas de estacionamientos, centros de reparaciones y servicios automotrices.
 Superficie predial mínima:
 - Vivienda : 250 m²
 - Comercio y servicios
@@ -84,13 +70,13 @@ Construcciones.
 Densidad bruta mínima : 56 hab/há.
 Densidad bruta máxima : 800 hab/há.
 ZONA Z-2.A. RESIDENCIAL
-Condiciones de edificación y uso del suelo similares a la
-Zona Z-2, más los siguientes incentivos a la densificación.
+Condiciones de edificación y uso del suelo similares a la Zona Z-2, más los siguientes incentivos a la densificación.
 Porcentaje de ocupación
 de suelo : 72%
 Coeficiente de
 constructibilidad : 2,4
-Superficie predial mínima : 200 m² Frente predial mínimo : 10 m.
+Superficie predial mínima : 200 m²
+Frente predial mínimo : 10 m.
 Densidad bruta mínima : 150 hab/há.
 Densidad bruta máxima : 900 hab/há.
 ZONA Z-3. RESIDENCIAL Y TALLERES
@@ -103,8 +89,7 @@ Usos permitidos:
 - Edificios y playas de estacionamientos.
 Usos prohibidos:
 - Equipamiento a escala regional o intercomunal.
-- Actividades productivas de carácter industrial
-no mencionadas como permitidas.
+- Actividades productivas de carácter industrial no mencionadas como permitidas.
 Superficie predial mínima:
 - Vivienda, servicios artesanales
 inofensivos anexos a la
@@ -118,7 +103,8 @@ Porcentaje de ocupación de
 suelo : 70%
 Coeficiente de
 constructibilidad : 2,1
-Sistema de agrupamiento : Edificación aislada o pareada
+Sistema de agrupamiento : Edificación continua,
+aislada o pareada
 Profundidad máxima del
 cuerpo continuo : 60% del deslinde común.
 Altura de la edificación : Para la edificación continua
@@ -132,8 +118,7 @@ Construcciones.
 Densidad bruta mínima : 150 hab/há
 Densidad bruta máxima : 800 hab/há
 ZONA Z-3.A. RESIDENCIAL CON DENSIFICACION Y TALLERES
-Condiciones de edificación y uso del suelo similares a la
-Zona Z-3, más los siguientes incentivos a la densificación:
+Condiciones de edificación y uso del suelo similares a la Zona Z-3, más los siguientes incentivos a la densificación:
 Porcentaje de ocupación
 del suelo máximo : 84%
 Coeficiente de construc-
@@ -151,8 +136,7 @@ Usos permitidos:
 - Almacenamientos inofensivos
 Usos prohibidos:
 - Equipamiento a escala regional o intercomunal
-- Actividades productivas de carácter industrial,
-no mencionadas como permitidas
+- Actividades productivas de carácter industrial, no mencionadas como permitidas
 Superficie predial mínima:
 - Vivienda : 160 m2
 - Talleres : 160 m2
@@ -186,8 +170,7 @@ Usos permitidos:
 - Actividades productivas de carácter industrial
 calificadas como inofensivas.
 Usos prohibidos:
-- Actividades productivas de carácter industrial,
-no mencionadas como permitidas.
+- Actividades productivas de carácter industrial, no mencionadas como permitidas.
 Superficie predial mínima:
 - Vivienda : 160 m2
 - Talleres inofensivos : 250 m2
@@ -223,9 +206,7 @@ y Construcciones.
 Densidad bruta mínima : 150 hab/há.
 Densidad bruta máxima : 300 hab/há.
 ZONA Z-5.A. INDUSTRIAL MIXTA CON DENSIFICACION
-Condiciones de edificación y uso del suelo similares a la
-Zona Z-5, más los siguientes incentivos a la densificación
-residencial:
+Condiciones de edificación y uso del suelo similares a la Zona Z-5, más los siguientes incentivos a la densificación residencial:
 Porcentaje de ocupación
 de suelo : 72%
 Coeficiente de constructibilidad
@@ -236,15 +217,17 @@ Densidad bruta mínima : 150 hab/há.
 Densidad bruta máxima : 500 hab/há.
 ZONA Z-6. INDUSTRIAL EXCLUSIVA
 Usos permitidos:
-- Actividades productivas y de servicio de
-carácter industrial inofensivo.
-- Equipamiento de escala intercomunal y comunal
-con excepción de los prohibidos.
+- Actividades productivas y de servicio de carácter industrial inofensivo.
+- Equipamiento de escala intercomunal y comunal con excepción de los prohibidos.
 Usos prohibidos:
 - Vivienda.
 - Equipamiento de salud y de educación.
 - Esparcimiento y turismo: bares, quintas de recreo.
 Superficie predial mínima:
+- Equipamiento : 600 m2
+- Talleres : 300 m2
+- Industria : 1.500 m2
+Frente predial mínimo:
 - Equipamiento : 17,50 m
 - Talleres : 12,50 m
 - Industria : 30,00 m
@@ -260,12 +243,8 @@ impacto similar al
 industrial : 2,2
 Otros usos permitidos : 2,0
 Sistema de Agrupamiento:
-- Para las actividades productivas de carácter industrial
-se exigirá un distanciamiento mínimo a los medianeros
-de 5 m. Sólo se permitirá adosamiento de recintos
-destinados a usos no productivos industriales.
-- Para equipamiento permitido: edificación aislada
-pareada o continua.
+- Para las actividades productivas de carácter industrial se exigirá un distanciamiento mínimo a los medianeros de 5 m. Sólo se permitirá adosamiento de recintos destinados a usos no productivos industriales.
+- Para equipamiento permitido: edificación aislada pareada o continua.
 - Profundidad máxima del
 cuerpo continuo : 70% del deslinde común.
 - Altura de la
@@ -287,8 +266,7 @@ Usos permitidos:
 - Talleres inofensivos.
 - Servicios artesanales inofensivos.
 Usos prohibidos:
-Equipamiento a escala comunal, regional o intercomunal
-no mencionados como permitidos.
+Equipamiento a escala comunal, regional o intercomunal no mencionados como permitidos.
 Superficie predial mínima : 300 m2
 Frente predial mínimo
 - Vivienda : 15 m.
@@ -334,7 +312,10 @@ Usos permitidos:
 - Actividad productiva de carácter industrial calificada
 como inofensiva.
 - Terminales de locomoción colectiva.
-Usos prohibidos: - Actividades productivas de carácter industrial no mencionadas como permitidas. Superficie predial mínima: - Vivienda : 350 m2
+Usos prohibidos:
+- Actividades productivas de carácter industrial no mencionadas como permitidas.
+Superficie predial mínima:
+- Vivienda : 350 m2
 - Equipamiento : 300 m2
 - Industria inofensiva : 1000 m2
 - Talleres : 350 m2
@@ -374,54 +355,47 @@ Construcciones.
 Densidad bruta mínima : 150 hab/há.
 Densidad bruta máxima : 300 hab/há.
 ZONA Z-9. LA CASTRINA
-Para el Parque La Castrina el uso y normas técnico-
-urbanísticas están sujetas al artículo 8.2.1.2. de la
-Ordenanza del Plan Regulador Metropolitano de Santiago,
-sin perjuicio de lo establecido se indica lo siguiente
-para el parque y para el área que lo rodea:
+Para el Parque La Castrina el uso y normas técnico- urbanísticas están sujetas al artículo 8.2.1.2. de la Ordenanza del Plan Regulador Metropolitano de Santiago, sin perjuicio de lo establecido se indica lo siguiente para el parque y para el área que lo rodea:
 Usos permitidos:
-* Para el Parque La Castrina:
+. Para el Parque La Castrina:
 - Equipamiento a escala regional, intercomunal y comunal:
 de área verde, deporte, esparcimiento y cultura.
-* Para el área que rodea el Parque:
-- Vivienda, comercio minorista a escala vecinal y
-servicios artesanales inofensivos calificados en
-categoría 1.
+. Para el área que rodea el Parque:
+- Vivienda, comercio minorista a escala vecinal y servicios artesanales inofensivos calificados en categoría 1.
 Usos prohibidos:
 - Equipamiento no mencionado como permitido.
-- Actividades productivas de carácter industrial
-no mencionadas como permitidas.
+- Actividades productivas de carácter industrial no mencionadas como permitidas.
 Superficie predial mínima:
-* Para el Parque La Castrina:
+. Para el Parque La Castrina:
 - El parque no es subdivisible.
-* Para el área que rodea el Parque:
+. Para el área que rodea el Parque:
 - Vivienda, comercio y servicios artesanales
 inofensivos anexos
 a la vivienda : 200 m2
 - Equipamiento : 300 m2
 Frente predial mínimo:
-* Para el área que rodea el parque:
+. Para el área que rodea el parque:
 - Vivienda : 10 m.
 - Equipamiento : 15 m.
 Porcentaje de ocupación de suelo:
-* Para el Parque La
+. Para el Parque La
 Castrina : 3%
-* Para el área que rodea el Parque:
+. Para el área que rodea el Parque:
 - Vivienda, comercio y servicios artesanales
 inofensivos anexos a
 las viviendas : 70%
 - Equipamiento : 50%
 Coeficiente de constructibilidad:
-* Para el Parque
+. Para el Parque
 La Castrina : 0,05%
-* Para el área que rodea el Parque
+. Para el área que rodea el Parque
 Vivienda : 2,1
 Equipamiento : 1,0
 Sistema de Agrupamiento:
-* Para el Parque
+. Para el Parque
 La Castrina : Equipamiento: Edificación
 aislada.
-* Para el área que
+. Para el área que
 rodea el Parque : Vivienda y otros usos:
 Edificación aislada o pareada.
 Altura máxima de la
