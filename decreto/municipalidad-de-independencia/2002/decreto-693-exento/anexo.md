@@ -1,0 +1,3 @@
+El Concejo Municipal en su sesión extraordinaria Nº 30, realizada el día jueves 30 de mayo de 2002, acordó lo siguiente:
+Acuerdo:
+El Concejo Municipal habiendo tomado conocimiento y considerado la presentación de la Junta de Vecinos Nº 9 "La Estampa", ingresada al municipio con fecha 5 de mayo de 2002, ingreso Nº 854/02, aprobó el proyecto del plan seccional para definir el perfil de la calle General de la Lastra entre Avenida Independencia y Avenida La Paz, por cuatro votos a favor y el voto en contra del concejal Sr. Luis García Hurtado. María Núñez Sepúlveda, Secretario Municipal y del Concejo.
