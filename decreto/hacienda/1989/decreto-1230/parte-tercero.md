@@ -5,14 +5,14 @@ Punto Habilitado Habilitación Operaciones aduaneras
 tipo de operaciones
 aduaneras.
 2.Aeropuerto Permanente Paso de personas y todo
-Internacional Chacalluta tipo de operaciones
-aduaneras.
-3.Estación Ferrocarril Permanente Paso de personas y todo
-Arica-Tacna tipo de operaciones
-aduaneras.
-4.Estación Ferrocarril Permanente Paso de personas y todo
-Arica-La Paz tipo de operaciones
-aduaneras.
+Internacional tipo de operaciones
+Chacalluta aduaneras.
+3.Estación Permanente Paso de personas y todo
+Ferrocarril tipo de operaciones
+Arica-Tacna aduaneras.
+4.Estación Permanente Paso de personas y todo
+Ferrocarril tipo de operaciones
+Arica-La Paz aduaneras.
 5.Paso Visviri Permanente Paso de personas y todo tipo
 17°35'S de operaciones aduaneras.
 69°28'W
@@ -36,9 +36,9 @@ Irpa o Cancosa
 3.Puerto de Iquique Permanente Paso de personas y todo
 tipo de operaciones
 aduaneras.
-4.Aeropuerto Internacional Permanente Paso de personas y
-Diego Aracena todo tipo de
-operaciones aduaneras.
+4.Aeropuerto Permanente Paso de personas y todo tipo
+Internacional de operaciones aduaneras.
+Diego Aracena
 5.Caleta Patillos Ocasional Paso de personas y todo
 tipo de operaciones
 aduaneras.
@@ -60,13 +60,12 @@ salida temporal de
 vehículos,
 controladas en punto
 Ollagüe.
-2.Paso Salar de Ollagüe Permanente Paso de personas y todo
-21°12'S tipo de operaciones
-68°13'W aduaneras, controladas en
-punto Ollagüe.
-3.Ollagüe Permanente Paso de personas y todo
-tipo de operaciones
-aduaneras.
+2.Paso Salar Permanente Paso de personas y todo tipo
+de Ollagüe de operaciones aduaneras,
+21°12'S controladas en
+68°13'W punto Ollagüe.
+3.Ollagüe Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
 4.Aeródromo El Loa Ocasional Paso de personas y todo
 (Calama) tipo de operaciones
 aduaneras.
@@ -79,20 +78,19 @@ rancho de naves.
 22°53'S del Cajón de operaciones
 67°48'W aduaneras,controladas en
 punto San Pedro de Atacama.
-7.San Pedro de Atacama Permanente Paso de personas y todo tipo
-de operaciones aduaneras.
-8.Puerto de Mejillones Permanente Paso de personas,
-importación
+7.San Pedro Permanente Paso de personas y todo tipo
+de Atacama de operaciones aduaneras.
+8.Puerto de Permanente Paso de personas,
+Mejillones importación
 de amoníaco, ácido
 sulfúrico, carbón, trigo,
 ceniza de soda, exportación
 y rancho de naves.
-9.Aeropuerto Internacional Permanente Paso de personas y todo
-Cerro Moreno tipo de operaciones
-aduaneras.
-10.Puerto de Antofagasta Permanente Paso de personas y todo
-tipo de operaciones
-aduaneras.
+9.Aeropuerto Permanente Paso de personas y todo tipo
+Internacional de operaciones aduaneras.
+Cerro Moreno
+10.Puerto de Permanente Paso de personas y todo tipo
+Antofagasta de operaciones aduaneras.
 11.Paso Jama Permanente Paso de personas y todo
 23°14'S tipo de operaciones
 aduaneras,
@@ -140,8 +138,8 @@ Salvador Bajo operaciones aduaneras.
 (Copiapó) operaciones aduaneras.
 8.Aeródromo Vallenar Ocasional Paso de personas y todo tipo de
 (Vallenar) operaciones aduaneras.
-9.Puerto Punta Padrones Permanente Paso de personas y todo
-tipo de operaciones
+9.Puerto Punta Permanente Paso de personas y todo
+Padrones tipo de operaciones
 aduaneras.
 F. SUJETOS A LA JURISDICCION DE LA ADUANA DE COQUIMBO:
 Punto Habilitado Habilitación Operaciones aduaneras
@@ -205,8 +203,7 @@ de importación y
 exportación
 de graneles líquidos y
 sólidos y rancho de naves.
-2.Puerto de Valparaíso Permanente Paso de personas y todo
-tipo
+2.Puerto de Valparaíso Permanente paso de personas y todo tipo
 de operaciones aduaneras.
 3.Terminal Marítimo Permanente Operaciones de importación
 Las Salinas y exportación de
@@ -215,8 +212,7 @@ lubricantes, aceites
 comestibles y productos
 químicos en general, todo a
 granel.
-4.Aeródromo Rodelillo Ocasional Paso de personas y todo
-tipo
+4.Aeródromo Rodelillo Ocasional Paso de personas y todo tipo
 de operaciones aduaneras.
 5.Aeropuerto Permanente Paso de personas.
 Internacional
@@ -242,7 +238,7 @@ San Antonio de operaciones aduaneras.
 2.Muelle Policarpo Ocasional Paso de personas,importación
 Toro líquidos y sólidos y rancho
 de naves.
-3. Muelle Norte Panul Ocasional Paso de personas,
+3.Muelle Norte Panul Ocasional Paso de personas,
 importación líquidos
 y sólidos y rancho de naves.
 J. SUJETOS A LA JURISDICCION DE LA ADUANA METROPOLITANA:
@@ -256,8 +252,7 @@ Los Cerrillos de operaciones aduaneras.
 3.Aeródromo de la Ocasional Paso de personas y todo tipo
 Independencia de operaciones aduaneras.
 (Rancagua)
-4.Paso Portillo de Temporal Paso de personas y
-operaciones
+4.Paso Portillo de Temporal Paso de personas y operaciones
 Piuquenes de admisión y salida temporal
 33°36'S de mercancías por turistas.
 69°52'W
@@ -284,15 +279,12 @@ de operaciones aduaneras.
 operaciones aduaneras.
 7.Molo 500 Base Naval Ocasional Paso de personas y todo tipo
 de operaciones aduaneras.
-8. Puerto de San Vicente Permanente Paso de personas y todo
-tipo de operaciones
-aduaneras.
-9.Puerto de Talcahuano Permanente Paso de personas y todo
-tipo de operaciones
-aduaneras.
-10.Muelle Huachipato Permanente Paso de personas y todo
-tipo de operaciones
-aduaneras.
+8.Puerto de Permanente Paso de personas y todo t ipo
+San Vicente de operaciones aduaneras.
+9.Puerto de Permanente Paso de personas y todo tipo
+Talcahuano de operaciones aduaneras.
+10.Muelle Huachipato Permanente Paso de personas y todo tipo
+de operaciones aduaneras.
 11.Aeropuerto Carriel Ocasional Paso de personas y todo tipo
 Sur (Concepción) de operaciones aduaneras.
 12.Puerto de Coronel Ocasional Paso de personas y
@@ -313,9 +305,8 @@ operaciones aduaneras.
 38°40'S tipo de operaciones aduaneras,
 70°53'W controladas en punto
 Lonquimay.
-18.Aeródromo Manquehue Permanente Paso de personas y todo
-tipo de operaciones
-aduaneras.
+18.Aeródromo Permanente Paso de personas y todo tipo
+Manquehue de operaciones aduaneras.
 19.Paso Icalma Permanente Paso de personas y todo tipo
 36°50'S de operaciones aduaneras,
 71°16'W controladas en punto Lonquimay.
@@ -441,8 +432,9 @@ San Martín
 72°40'W
 O. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO AYSEN:
 Punto Habilitado Habilitación Operaciones aduaneras
-1. Paso Chacabuco Permanente Paso de personas y todo tipo de
-operaciones aduaneras.
+1. Puerto Chacabuco Permanente Paso de personas y
+todo tipo de opera-
+ciones aduaneras.
 P. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUNTA ARENAS:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Río Permanente Paso de personas y todo tipo
@@ -511,3 +503,6 @@ Antártico Chileno)
 21.Nuevo Puerto de Permanente Paso de personas y todo tipo
 Bahía Catalina de operaciones aduaneras.
 22.Isla Hornos Temporal Paso de personas.
+23.Paso Alfa Cullen Permanente Paso de personas e
+52°45'37,6'' S e importación de
+68°36'23,6'' W graneles gaseosos
