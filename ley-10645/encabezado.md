@@ -1,0 +1,3 @@
+PRORROGA EL PLAZO ESTABLECIDO EN LA LEY QUE INDICA, SOBRE EXENCION A LA LINEA AEREA NACIONAL DE TODO IMPUESTO FISCAL O MUNICIPAL
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
