@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República.- Carlos Figueroa Serrano, Ministro del Interior.
+Lo que transcribo Ud., para su conocimiento.- Saluda a Ud., Belisario Velasco Barahona, Subsecretario del Interior.
