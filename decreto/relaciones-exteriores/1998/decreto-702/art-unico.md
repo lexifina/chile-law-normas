@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Administrativo para la Implementación del Convenio de Seguridad Social, suscrito entre la República de Chile y el Reino de Noruega el 3 de abril de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
