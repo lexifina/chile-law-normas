@@ -1,0 +1,1 @@
+Artículo 3.o Dentro de quince días, contados desde la publicación de esta ley, las instituciones indicadas en las letras d), e) y f) del artículo 2.o, procederán a designar a los Consejeros respectivos, y en el mismo plazo el Presidente de la República designará a los Consejeros indicados en la letra h).

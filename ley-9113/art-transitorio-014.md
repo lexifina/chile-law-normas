@@ -1,0 +1,1 @@
+Artículo 14. Autorízase al Presidente de la República para fijar la planta del personal de la Corporación, en forma que le permita atender todas las funciones que le encomiende la presente ley, y para modificar y aumentar el Presupuesto de Gastos del presente año.

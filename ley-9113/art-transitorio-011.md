@@ -1,0 +1,1 @@
+Artículo 11. La Corporación de Reconstrucción continuará las acciones judiciales pendientes para el cobro de las obligaciones constituidas a su favor, ejercitadas por algunas de las instituciones a que se refiere el artículo anterior.
