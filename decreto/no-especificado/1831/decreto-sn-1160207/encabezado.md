@@ -1,0 +1,2 @@
+MINISTROS-NOMBRAMIENTOS.
+Santiago, Marzo 24 de 1831.
