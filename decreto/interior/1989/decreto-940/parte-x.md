@@ -1,0 +1,1 @@
+Desígnase, desde el día 16 de Junio de 1989, hasta el día 18 de Junio de 1989, ambas fechas inclusive, como Ministro del Interior Subrogante, al señor Vicealmirante don Patricio Carvajal Prado, actual Ministro de Defensa Nacional, quien asumirá sus funciones en la fecha antes señalada sin esperar la total tramitación del presente Decreto.
