@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir la suma de veintiseis mil doscientos cuarenta i un peso treinta i siete centavos en pagar las cuentas que se adeudan a la Compañía de Arauco Limitada, i la de cinco mil trescientos setenta i cuatro pesos a la Compañía Ferrocarril de Copiapó.
