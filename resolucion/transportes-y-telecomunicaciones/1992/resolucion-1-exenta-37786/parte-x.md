@@ -1,1 +1,1 @@
-Determínase, para los efectos del D.S. N° 72/91, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes que en las ciudades de la VIII Región, las variantes de los trazados troncales que se señalan deben coincidir con éstos en un 50% como mínimo.
+Determínase, para los efectos del D.S. N° 72/91, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes que en las ciudades de la VIII Región, las variantes de los trazados troncales que se señalan deben coincidir con éstos en un 70% como mínimo.
