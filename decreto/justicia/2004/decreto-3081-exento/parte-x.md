@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social y Cultural Vínculos", que podrá usar también el nombre "O.N.G. Corporación Vínculos", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 228, con fecha 27 de mayo de 2004, y la escritura pública de fecha 11 de agosto de 2004, ambos otorgados en la Notaría Pública de La Serena, de don Jaime Morandé Miranda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
