@@ -1,25 +1,31 @@
-ARTICULO TERCERO.- Fíjase la siguiente planta de personal afecto a la ley número 15.076, del Servicio de Salud: Maule.
+ARTICULO TERCERO.- Fíjase la siguiente planta de personal afecto a la ley número 15.076, del Servicio de Salud Maule.
 -------------------------------------------------------
-Denominacion Horas Semanales Número de Cargos
+Escalafones/Cargos Horas Semanales N° Cargos
 -------------------------------------------------------
-A Médicos Cirujanos
-Médico Cirujano___ -- 28 41
-Médico Cirujano___ 22 -- 34
-Médico Cirujano___ 22 -- 28 4
-Médico Cirujano___ 33 -- 31
-Médico Cirujano___ 44 -- 27
------
-137
-B Odontólogos
-Odontólogo________ 22 -- 10
-Odontólogo________ 33 -- 11
-Odontólogo________ 44 -- 29
+A. Médicos Cirujanos
+-----------------
+Médico Cirujano 22 55
+Médico Cirujano 28 84
+Médico Cirujano 33 54
+Médico Cirujano 44 61
+Médico Cirujano 22-28 5
+---
+259
+B. Cirujanos Dentistas u Odontólogos
+---------------------------------
+Cirujano Dentista u
+Odontólogo 22 11
+Cirujano Dentista u
+Odontólogo 33 7
+Cirujano Dentista u
+Odontólogo 44 28
 ----
-50
-C Químicos Farmacéuticos
-Químico Farmaceútico 44 -- 3
------
-3
------
-TOTAL CARGOS 190
+46
+C. Químicos Farmacéuticos
+-----------------------
+Químico Farmacéutico 44 4
+----
+4
+Total Cargos 309
 -------------------------------------------------------
+ARTICULO 4° Mediante decreto del Ministerio de Salud, suscrito por el Ministerio de Hacienda y firmado por orden del Presidente de la República, se determinarán las especialidades y roles de los cargos creados en los dos artículos precedentes.
