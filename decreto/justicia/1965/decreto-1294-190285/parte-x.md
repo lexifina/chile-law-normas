@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Iglesia Evangélica Luterana en Chile", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas veinte de Octubre de mil novecientos sesenta y cuatro, otorgada ante el notario de Santiago don Herman Chadwick Valdés, y de seis de Abril de mil novecientos sesenta y cinco, otorgada ante el notario de esta ciudad don Juan José Vives Rojas, suplente del funcionario antes mencionado.
