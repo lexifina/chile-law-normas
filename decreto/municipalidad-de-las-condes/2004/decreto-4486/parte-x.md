@@ -1,0 +1,2 @@
+1. Apruébase el Plano Seccional de la Zona de Uso de Suelo Vivienda 3, PS-U-V3, conformado por su texto resolutivo, memoria y plano, cuyos ejemplares se adjuntan y se entiende forman parte integrante del presente decreto alcaldicio.
+2. Publíquese el presente decreto alcaldicio, el acuerdo del Concejo Municipal que aprueba este plano seccional y su texto resolutivo, en el Diario Oficial, y asimismo, publíquese el acuerdo del Concejo Municipal, en un medio de prensa escrito.
