@@ -1,0 +1,2 @@
+Incorpórase a la nómina de aditivos establecidos por resolución No. 1.764, del 10 de Agosto de 1981, el producto denominado Lasalocido Sódico.
+En la elaboración y comercio del producto referido deberá cumplirse las exigencias establecidas en el decreto No. 307 de 1979 y en el decreto No. 302, de 1980, ambos del Ministerio de Agricultura, y en la resolución No. 1.764, de 1981, del Servicio Agrícola y Ganadero.
