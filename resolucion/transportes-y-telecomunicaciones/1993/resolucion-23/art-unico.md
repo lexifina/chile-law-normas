@@ -1,0 +1,1 @@
+Artículo único: Establécese que, a contar del 1° de julio de 1993, se hará exigible en la VIII Región el color amarillo en taxis colectivos de servicios rurales e interurbanos, según lo dispuesto por el artículo 76° del Decreto Supremo N° 212/952, del Ministerio de Transportes y Telecomunicaciones.
