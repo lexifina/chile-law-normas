@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Foro de Altos Estudios Sociales Valparaíso", que también puede usar el nombre "Foro Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de julio de 2003 y 28 de enero de 2004, otorgadas en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
