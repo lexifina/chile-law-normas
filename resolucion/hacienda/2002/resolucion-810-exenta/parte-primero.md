@@ -1,0 +1,1 @@
+Primero.- Modifícase la resolución Nº Ex. 838 de 11 de octubre de 2001, en el sentido de eliminar en la letra C) Nº 2, del resolutivo primero, al funcionario Raúl Zepeda Araya, Técnico Fiscalizador grado 17º.
