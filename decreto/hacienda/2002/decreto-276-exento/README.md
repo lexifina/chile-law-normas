@@ -1,6 +1,6 @@
 # Decreto 276 EXENTO de 2002, Ministerio de Hacienda: AMPLIA LISTA DE PERITOS PARA LA REGION DEL BIOBIO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=199029&idVersion=2002-06-08>
-- Date: 2002-06-08 (LeyChile (BCN), versión «Texto Original» vigente desde el 8 de junio de 2002 (2002-06-08); publicada en el Diario Oficial el 8 de junio de 2002, promulgada el 14 de mayo de 2002)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=199029&idVersion=2002-08-09>
+- Date: 2002-08-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de agosto de 2002 (2002-08-09))
 - Text layer: html
 - Units: full text (no article headings found)
