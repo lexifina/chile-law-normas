@@ -1,0 +1,2 @@
+1.- Reemplázase el punto segundo de la parte resolutiva de la resolución No. 1.179, de 15 de Mayo de 1981, por el siguiente: "2.- Establécese la aplicación de medidas de prevención y control en la I Región de Tarapacá".
+2.- Compleméntase el No. 12 de la parte resolutiva de la resolución No. 1.179 citada, intercalando a continuación de la expresión "insecto" y antes de "en las regiones", la siguiente: "y la aplicación de medidas de prevención".
