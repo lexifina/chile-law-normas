@@ -1,0 +1,1 @@
+Acéptase, a contar desde esta fecha, la renuncia como Director Suplente de la Dirección de Previsión de Carabineros de Chile, presentada por el General del Escalafón de Orden y Seguridad de Carabineros señor Olivares Pizarro, Alejandro Humberto (RUN. Nº 4.594.176-0).
