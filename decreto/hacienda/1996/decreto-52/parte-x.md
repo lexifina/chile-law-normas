@@ -1,0 +1,1 @@
+Desígnase, a contar del 14 de abril de 1996, a don Enrique Guillermo Fanta Ivanovic, Director del Servicio Nacional de Aduanas, como integrante de la Comisión Resolutiva creada por el Decreto Ley N° 211, de 1973.
