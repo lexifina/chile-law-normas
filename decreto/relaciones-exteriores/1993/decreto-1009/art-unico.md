@@ -1,0 +1,1 @@
+Artículo único: Apruébase al Acuerdo de Cooperación referente al Instituto Francés de Investigación Científica para el Desarrollo en Cooperación (ORSTOM), celebrado entre los Gobiernos de las Repúblicas de Chile y Francia el 2 de julio de 1993; y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
