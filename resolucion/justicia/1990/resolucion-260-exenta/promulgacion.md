@@ -1,0 +1,1 @@
+Anótese y comuníquese, al Ministerio de Justicia, al Primer Juzgado de Letras de Menores de Presidente Aguirre Cerda y al Representante de la Asociación Gremial Chilena de Educación para el Desarrollo "EDUCHILE", y publíquese en el Diario Oficial.- Oriana Zanzi Gardilcic, Director Nacional.
