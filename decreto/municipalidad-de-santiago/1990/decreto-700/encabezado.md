@@ -1,0 +1,3 @@
+DEROGA DECRETO SECCION 2da. No. 1.319, DE 1988, Y MODIFICATORIOS N°s. 152 Y 1.271, DE 1989
+Núm. 700.- Santiago, 10 de diciembre de 1990.
+Decreto:
