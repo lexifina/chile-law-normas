@@ -1,0 +1,1 @@
+Artículo 9º: Los propietarios, tenedores o responsables de perros, tendrán la obligación de someterlos a la vacunación antirrábica, en los plazos y forma que determine la autoridad sanitaria, acreditándolo cuando corresponda mediante el certificado oficial, emitido por el facultativo competente.

@@ -1,0 +1,1 @@
+Artículo 11º: Si un animal, retirado de la vía pública y conducido al canil municipal presentara síntomas sospechosos de rabia, será remitido al Instituto de Salud Pública de Chile para la Vigilancia Epidemiológica correspondiente, quedando sujeto a los procedimientos que dicho organismo determine.
