@@ -1,0 +1,1 @@
+ARTICULO CUARTO.- Mediante decreto del Ministerio de Salud, suscrito por el Ministro de Hacienda y firmado por orden del Presidente de la República, se determinarán las especialidades y roles de los cargos creados en los artículos precedentes.
