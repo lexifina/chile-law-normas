@@ -1,0 +1,4 @@
+LLAMA A POSTULACION AL PRIMER LLAMADO AÑO 1999 VIVIENDAS BASICAS Y PROGRESIVAS
+Temuco, 5 de abril de 1999.- Con esta fecha se ha dictado lo siguiente:
+Núm. (E) 196.- Vistos: El D.S. Nº 62 (V. y U.), de 1984, el D.S. Nº 140 (V. y U.), de 1990, la resolución Nº520, de 1996, de la Contraloría General de la República; y el D.S. Nº 1 (V. y U.), de 1996, que designó al infrascrito en el cargo de Secretario Regional Ministerial de Vivienda y Urbanismo en la IX Región, dicto la siguiente,
+R e s o l u c i ó n:
