@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la total tramitación del presente decreto, la renuncia presentada por doña Irma Salas Silva, como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Serena, y nómbrase en su reemplazo desde la misma fecha a don Jorge López Bain.
