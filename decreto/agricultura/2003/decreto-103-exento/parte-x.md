@@ -1,0 +1,2 @@
+1.- Declárase Oficial e Internacional el II Salón Mundial de Equipos y Técnicas de la Vid, el Vino y los Destilados, VINITECH-América Latina 2003, organizado por la Sociedad Nacional de Agricultura-Federación Gremial, a efectuarse en el recinto Centro Cultural Mapocho, de Santiago, entre los días 10 y 12 de julio de 2003, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº11.534.
