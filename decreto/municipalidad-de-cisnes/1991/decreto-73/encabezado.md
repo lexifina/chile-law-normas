@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA COMUNAL SOBRE DERECHOS POR PERMISOS, CONCESIONES Y SERVICIOS
+Núm 73.- Puerto Cisnes, 13 de Febrero de 1991.- Vistos: Las atribuciones que me confiere la Ley No. 18.695/88 Ministerior, Ley Orgánica Constitucional de Municipalidades; lo dispuesto en el Art. 41° y siguientes del DL 3.063/79 sobre rentas municipales; el Decreto No. 536 del 30.12.87 que dicta Ordenanza Comunal (DOF 23.01.88) y sus modificaciones el Acuerdo del CODECO Cisnes en sesión 08.12.91; la Res. Afecta No. 27 del 21.11.89 COREDE Aysén, y Considerando: La necesidad de modificar adecuando y actualizando los derechos que le corresponde cobrar y percibir a la I. Municipalidad de Cisnes.
+Decreto:
