@@ -1,0 +1,3 @@
+ORDENA QUE LAS DISPOSICIONES DEL INCISO 2° DEL ARTICULO 1° DE LA LEY N° 8,715 NO SE APLICARAN AL PERSONAL DE CORREOS Y TELEGRAFOS COMPRENDIDO ENTRE LOS GRADOS QUE INDICA
+Por cuanto el Honorable Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
