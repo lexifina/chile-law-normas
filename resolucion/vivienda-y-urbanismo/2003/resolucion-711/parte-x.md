@@ -1,0 +1,1 @@
+Lo dispuesto en el artículo 23 bis A del D.S. Nº 62 (V. y U.), de 1984, será aplicable para la atención de hasta las 24 familias a las que se refiere el considerando de esta resolución, por parte del Serviu de la Región del Libertador General Bernardo O'Higgins, de acuerdo a lo previsto en el artículo transitorio del D.S. Nº 296 (V. y U.), de 2000.
