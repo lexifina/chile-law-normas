@@ -1,0 +1,1 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo, promúlguese y llévese a efecto en todas sus partes como Ley de la República.- Santiago, a 22 de Diciembre de 1926.- Emiliano Figueroa.- Ramón Montero.
