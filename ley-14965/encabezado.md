@@ -1,0 +1,4 @@
+LEY NUM. 14.965
+AUMENTA, POR GRACIA, LAS PENSIONES DE QUE ACTUALMENTE DISFRUTAN LA VIUDA E HIJA DE DON HUMBERTO TRUCCO FRANZANI
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
