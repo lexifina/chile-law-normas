@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a todos los Departamentos Municipales, a los Juzgados de Policía Local de Ñuñoa, y a la Intendencia de la Región Metropolitana.- Publíquese en el Diario Oficial.- Cúmplase y hecho, archívese.- Eduardo de la Fuente Ceroni, Alcalde subrogante, I. Municipalidad de Ñuñoa.- Enrique Cid Coubles, Secretario Municipal, subrogante.
