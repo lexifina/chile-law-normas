@@ -1,0 +1,1 @@
+Nómbrase, como titular y a contar de esta fecha, a don Héctor Luis Felipe Sandoval Precht (RUT 7.673.035-0) en el cargo de Subsecretario de Pesca, quien, por razones de buen servicio, deberá asumir sus funciones en esta fecha, sin esperar la total tramitación de este decreto.
