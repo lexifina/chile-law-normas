@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para invertir hasta, la suma de seis mil novecientos noventa pesos ($ 6.990) en el pago del servicio de alcantarillado hecho en el Polígono de la Escuela Militar.
