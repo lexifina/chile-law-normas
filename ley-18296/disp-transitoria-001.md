@@ -1,0 +1,1 @@
+Artículo único transitorio.- El personal civil en actual servicio en ASMAR mantendrá el régimen previsional a que se encuentre acogido. No obstante, a partir de la fecha de vigencia de esta ley, no podrá tener un sueldo imponible superior al del grado 5° de la Escala de Sueldos del personal de las Fuerzas Armadas.
