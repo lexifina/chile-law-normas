@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la Torre Campanario del Colegio San Francisco Javier, de Puerto Montt, y el Cerro donde se emplaza dicha Torre Campanario, cuyos límites de protección se fijan en el plano adjunto y que forma parte del presente decreto.
