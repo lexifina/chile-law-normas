@@ -1,0 +1,1 @@
+Artículo 2°.- El enrolamiento de 7.os y 8.os años de Educación General Básica se realizará en los establecimientos educacionales que señale el Ministerio de Educación, desde el 19 al 30 de Diciembre de 1966.
