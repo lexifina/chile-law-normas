@@ -1,0 +1,2 @@
+Artículo único: Reconócese, por gracia, a doña Sara Edith Ruth Caamaño Garretón, para todos los efectos legales y en especial para su jubilación los períodos comprendidos entre el 16 al 21 de Abril de 1958; desde el 1º de Mayo de 1958 y el 1º de Enero de 1959; entre el 12 de Septiembre al 15 de Septiembre de 1972; día 17 de Noviembre de 1972; día 29 de Abril de 1975 y desde el 23 al 24 de Septiembre de 1976.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
