@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Prevención del SIDA", que usará la sigla FRENASIDA, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de noviembre de 1990 y 11 de julio de 1991, otorgadas ante los Notarios Públicos de Santiago, don Félix Saleh Azar, suplente de don Pedro Sadá Azar, y ante este último, respectivamente.
