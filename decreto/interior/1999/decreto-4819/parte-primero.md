@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a cada una de las siguientes personas: Matías Fabián Baldevenito Lagos, RUT 19.519.649-4; Francisca Catalina Espinoza Basualto, RUT 17.677.698-6; Oscar Iván Inostroza Cabrera, RUT 15.527.699-1; una pensión equivalente a un ingreso mínimo mensual.
