@@ -1,0 +1,1 @@
+Artículo único: La calle actualmente denominada "Oriente",. ubicada en la comuna de Parral, Gobernación Provincial de Linares, VII Región del Maule, pasará a denominarse "Doctor Mario Mujica Bordalí".
