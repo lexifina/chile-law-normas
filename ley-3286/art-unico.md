@@ -1,0 +1,2 @@
+Artículo único.- Concédese la suma de ocho mil setecientos sesenta pesos ($ 8,760) para pagar el saldo que se adeuda del valor de la impresion del tomo 8.° de la Recopilacion de Leyes arregladas por la Secretaría del Consejo de Estado, i para gratificar al personal de esta Secretaría que tuvo a su cargo la confeccion de la obra.
+El gasto que consulta el inciso anterior, se deducirá de la mayor entrada que en el presente año ha producido el Telégrafo del Estado.
