@@ -1,1 +1,0 @@
-Desígnase, a contar desde la fecha del presente decreto y por un período de dos años, a don Pablo Serra Banfi, como integrante titular de la Comisión Preventiva Central, creada por el decreto ley Nº211, de 1973, en representación del Ministro de Hacienda, y a don Alvaro Clarke de la Cerda, en calidad de suplente.
