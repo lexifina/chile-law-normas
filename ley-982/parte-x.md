@@ -1,0 +1,1 @@
+Concédese a don Ricardo Wedeles, representante de los señores Fould i C.a, permiso para construir i esplotar un ferrocarril a vapor que, partiendo de la ciudad de Curicó, llegue hasta el lugar denominado Los Queñes.
