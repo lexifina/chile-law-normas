@@ -1,0 +1,1 @@
+Téngase por aceptada la renuncia voluntaria presentada por el señor Pedro Danus Vásquez, a contar desde el 01 de diciembre de 1988, al cargo de Secretario Regional Ministerial de Minería, de la Primera Región, cargo en el que fue designado por el decreto supremo No. 86 de 29 de septiembre de 1986, con sede en la ciudad de Iquique.
