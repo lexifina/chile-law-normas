@@ -1,0 +1,1 @@
+Artículo 21 B.- El nombre de los establecimientos dependientes del Servicio de Salud será determinado mediante decreto supremo expedido a través del Ministerio de Salud, a proposición del respectivo Director del Servicio de Salud, quien deberá acompañar, para estos efectos, la opinión del Consejo Regional correspondiente.
