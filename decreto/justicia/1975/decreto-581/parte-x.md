@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Sociedad Mutua de Carabineros en Retiro de Talca", con domicilio en el departamento de Talca.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas 22 de Diciembre de 1973, 27 de Marzo de 1975 y 8 de Mayo de 1975, otorgadas ante el notario de Talca don Eduardo Ramírez Letelier.
