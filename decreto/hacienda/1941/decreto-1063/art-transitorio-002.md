@@ -1,0 +1,1 @@
+Art. 2.o. Para la aplicación del límite a que se refiere el inciso final del artículo 26, letra e), se considerarán todas las operaciones a largo plazo que existen actualmente pendientes en la Caja Nacional de Ahorros, ya sea bajo la forma de préstamos o de venta de inmuebles.
