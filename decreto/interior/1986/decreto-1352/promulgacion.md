@@ -1,0 +1,2 @@
+Anótese, Tómese razón, comuníquese a la Intendencia de la I. Región de Tarapacá, a la Gobernación Provincial de Iquique, a la I. Municipalidad del mismo nombre y publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Ricardo García Rodríguez, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.
