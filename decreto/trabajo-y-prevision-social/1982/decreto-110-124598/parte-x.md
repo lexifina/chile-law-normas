@@ -1,0 +1,1 @@
+Desígnase Director Laboral Titular ante el Directorio del Banco Exterior S.A. en representación de sus trabajadores a don Miguel de la Cruz González y director laboral suplente al señor Higinio Vásquez Pérez.
