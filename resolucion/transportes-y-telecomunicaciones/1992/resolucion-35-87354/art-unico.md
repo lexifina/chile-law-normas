@@ -1,0 +1,1 @@
+Artículo Unico: Prorrógase hasta el 01 de Septiembre de 1992, la aplicación del No. 2 de la Resolución No. 48 del 18 de Julio de 1991, que modificó a la Resolución No. 157/90, ambas del Ministerio de Transportes y Telecomunicaciones.
