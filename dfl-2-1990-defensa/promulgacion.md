@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Ministro de Defensa Nacional.- Carlos Cáceres Contreras, Ministro del Interior.- Martín Costabal Llona, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.- Miguel E. Moore Barrera, Coronel de Carabineros, Subsecretario de Carabineros, MDN.
