@@ -1,0 +1,1 @@
+Modifícase el número 6º de la resolución exenta Nº 1.930 (V. y U.), de 1997, en el sentido de reemplazar en el inciso primero la expresión ''distribución provincial'', por la locución ''distribución comunal''.
