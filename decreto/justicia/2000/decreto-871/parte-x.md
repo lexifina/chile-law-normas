@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Cuerpo de Bomberos de San Pedro de la Paz'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 892, con fecha 7 de diciembre de 1999, otorgada ante el Notario Público de Concepción, don José Gerardo Bambach Echazarreta.
