@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Financiación del "Programa Chile Norte", suscrito entre el Gobierno de la República de Chile y la Comunidad Europea el 15 de marzo de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
