@@ -1,0 +1,5 @@
+DETERMINA PROCEDIMIENTO PARA EFECTUAR LAS INSPECCIONES Y CONTROLES SANITARIOS A LOS CAMELIDOS SUDAMERICANOS DESTINADOS A LA EXPORTACION
+Núm. 557 exenta.- Santiago, 13 de Abril de 1989.- Vistos: Lo establecido en los artículos 1; 2; 3, letra j); 6 y 7, letra r), de la Ley No. 18.755; lo dispuesto en el D.F.L. RRA. No. 16, de 19 de febrero de 1963, Sobre Sanidad y Protección Animal; lo indicado en los decretos supremos N°s. 59 y 60, de 17 y 18 de junio de 1985, ambos del Ministerio de Agricultura; lo señalado en la resolución No. 1.050, de 31 de julio de 1980, de la Contraloría General de la República, que fijó el texto refundido y actualizado de la resolución del mismo origen No. 600, de 14 de julio de 1977; y
+Considerando:
+1°.- Que las exportaciones de camélidos requieren cumplir las exigencias sanitarias que establezcan los países de destino, debiendo el Servicio Agrícola y Ganadero verificar el cumplimiento de las mismas; y 2°.- Que es necesario uniformar un procedimiento para dar cumplimiento a las inspecciones sanitarias que con tal objeto deba efectuar el referido Servicios
+Resuelvo:
