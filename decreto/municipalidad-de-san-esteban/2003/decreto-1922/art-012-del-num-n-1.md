@@ -1,0 +1,1 @@
+Artículo 12º.- En lo no previsto por la presente ordenanza de Registro Municipal de Entidades Receptoras de Transferencias de la Municipalidad de San Esteban, la entrega y recepción de fondos se regirá por lo dispuesto en la ley Nº 19.862 y el decreto supremo Nº 375 de 2003 del Ministerio de Hacienda, los que en caso de contraposición primarán sobre ésta.
