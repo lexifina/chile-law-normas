@@ -1,0 +1,1 @@
+Artículo 4º. De acuerdo a lo dispuesto en los artículos 2 y 3 de la presente Ordenanza, corresponderá a la Dirección de Obras Municipales de Puerto Montt la responsabilidad de aplicar las normas de la presente Modificación; y a la Secretaría Regional Ministerial de Vivienda y Urbanismo X Región la interpretación de sus disposiciones.

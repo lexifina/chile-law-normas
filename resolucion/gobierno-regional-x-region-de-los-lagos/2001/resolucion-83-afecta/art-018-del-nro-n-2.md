@@ -1,0 +1,1 @@
+Artículo 18º. Publicidad. Se prohíbe dentro del Límite Urbano la instalación de elementos publicitarios salientes que se apoyen total o parcialmente en la construcción. Sólo se permitirá la publicidad adosada al edificio, o sistemas con soporte propio cuya tipología será determinada por la Dirección de Obras Municipales, quien además autorizará su ubicación.

@@ -1,0 +1,1 @@
+Artículo 16º. Estacionamientos. Los estacionamientos deberán cumplir con las disposiciones del capítulo 4 de la Ordenanza General de Urbanismo y Construcciones, y con lo establecido en la Ordenanza Local del Plan Regulador Comunal de Puerto Montt.

@@ -1,0 +1,1 @@
+Artículo 20º. Cuando un predio esté inserto en dos o más zonas, prevalecerá aquella que enfrente la vía de mayor jerarquía. Si ambas vías tuvieran las mismas características, prevalecerá aquella zona que presente un mayor porcentaje de superficie de zona.

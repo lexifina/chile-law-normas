@@ -1,0 +1,1 @@
+Artículo 12º. Bienes Nacionales de Uso Público. En los Bienes Nacionales de Uso Público sólo podrán emplazarse construcciones de carácter provisorio cuyo diseño, uso y emplazamiento serán definidos por una Ordenanza especial aprobada por el Concejo Municipal.
