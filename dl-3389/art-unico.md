@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, para todos los efectos legales y en especial para su jubilación el tiempo servido por don Waldo del Villar Brito, entre el 20 de Julio de 1943 y el 25 de Enero de 1944 y desde el 28 de Enero al 13 de Abril de 1944.
+Las imposiciones correspondientes a dicho período serán de cargo del interesado y la Caja de Empleados Públicos y Periodistas procederá a recibirlas.
