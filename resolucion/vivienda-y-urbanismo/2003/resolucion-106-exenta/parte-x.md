@@ -14,7 +14,7 @@ Mayor monto promedio de aporte de terceros 10
 Subtotal 100
 Puntaje Jurado Regional 20
 Total 120
-2º.- El monto de recursos destinados para el financiamiento del subsidio directo a que se refiere la presente resolución, asciende al equivalente a 138.740 U.F.
+2º El monto de recursos destinado para el financiamiento del subsidio directo a que se refiere la presente resolución, asciende al equivalente a 206.304 U.F.
 3º.- Decláranse como lugares hábiles para presentar la postulación los siguientes:
 Arica: 18 de Septiembre Nº 122, Oficina Operaciones Habitacionales, Delegación Provincial Serviu Arica y Parinacota.
 Iquique: Remodelación Oscar Bonilla, Block B-11, Departamento Operaciones Habitacionales, Dirección Regional Serviu Región de Tarapacá.
