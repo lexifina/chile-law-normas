@@ -1,0 +1,1 @@
+Artículo único: Amplíase la declaración de ZONA TIPICA Y DE PROTECCION DEL PUEBLO DE SAN PEDRO DE ATACAMA, al polígono A, B, C, D, E, F, G, H, I y J, con una superficie aproximada de 77 hectáreas, según plano que se adjunta.
