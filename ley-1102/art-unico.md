@@ -1,0 +1,1 @@
+Artículo único.- Concédese por gracia a doña Celia i a doña María Luisa Azagra, el goce de la pension de montepio correspondiente al empleo de teniente-coronel, de la que disfrutarán conjuntamente i con arreglo a la lei de montepío militar.
