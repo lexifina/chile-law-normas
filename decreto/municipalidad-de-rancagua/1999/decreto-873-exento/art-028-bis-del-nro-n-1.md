@@ -1,0 +1,1 @@
+Art.28 bis.- Sólo se autorizarán los elementos de publicidad y/o propaganda en servicios de urbanización para difusión y/o promoción de proyectos y/u obras de carácter deportivo, culturales o de interés comunitario.
