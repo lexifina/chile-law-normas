@@ -1,0 +1,3 @@
+1º.- Autorízase a Cimak S.A. para operar como Organismo Técnico de inspección periódica y reparación de cilindros para GLP en servicio, en Avenida Pedro Aguirre Cerda Nº 5871, comuna de Maipú, Santiago.
+2º.- La presente autorización solamente será v lida para ejercer con los equipos y las instalaciones adecuadas en la dirección individualizada anteriormente y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes, especialmente, lo prescrito en la norma chilena NCh 957, Cilindros portátiles soldados para gases licuados de petróleo - Inspección periódica y reparación.
+3º.- La presente Resolución Exenta entrará en vigencia a contar de su publicación en el Diario Oficial por cuenta del interesado.
