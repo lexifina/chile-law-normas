@@ -1,0 +1,1 @@
+ARTICULO UNICO.- En atencion a los servicios prestados al pais por el Cirujano en Jefe, retirado inválido absoluto de la guerra del Pacífico, doctor David Tagle Arrate, concédesele por gracia, el goce de los beneficios otorgados por las leyes militares al empleo de Coronel.
