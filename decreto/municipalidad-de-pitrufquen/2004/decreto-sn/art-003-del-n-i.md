@@ -1,0 +1,1 @@
+Artículo 3: Las instituciones registradas deberán mantener actualizados sus antecedentes e informar a la Municipalidad de Pitrufquén toda variación que se produzca en alguno de los datos ahí contenidos.
