@@ -1,0 +1,3 @@
+1.- Déjese sin efecto el decreto supremo Nº 964, de Justicia, de fecha 21 de septiembre de 1998, aún sin publicar en el Diario Oficial, que concedió personalidad jurídica a la entidad denominada "Corporación de Rehabilitación y Salud Mental Itak".
+2.- Concédese personalidad jurídica a la entidad denominada "Corporación de Rehabilitación y Salud Mental Itak", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de diciembre de 1997, 11 de agosto y 2 de diciembre de 1998, otorgadas ante el Notario Público de Santiago, doña Nancy de la Fuente Hernández.
