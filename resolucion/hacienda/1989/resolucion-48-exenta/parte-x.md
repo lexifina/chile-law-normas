@@ -1,0 +1,3 @@
+1.- Déjase sin efecto el nombramiento de don Héctor Enrique Ramírez Ramírez, como Agente Oficial de Sorteos dispuesto en el Acuerdo N° 503, del 27 de diciembre de 1968, del Servicio Nacional de Salud y del Sistema de Pronósticos Deportivos por resolución de Hacienda N° 258, del 15 de marzo de 1976.
+2.- Nómbrase como Agente Oficial de Polla Chilena de Beneficencia a la Soc. Ramírez Capello Ltda., con domicilio particular en calle Concha y Toro N° 107, de Puente Alto de la ciudad de Santiago.
+3.- Rectifícase el número 1 de la resolución exenta de Hacienda N° 45, de 28 de febrero de 1989, en el sentido de que es la resolución exenta N° 149 de Hacienda, de 05 de septiembre de 1985, la que debió citarse y no la que en dicho número se expresó.
