@@ -1,0 +1,2 @@
+1.- Créase en la circunscripción electoral El Centro, una Junta Inscriptora de carácter temporal, con sede en la circunscripción señalada, a partir del 26 de julio y hasta el cierre del período extraordinario de inscripciones electorales de 1999. Esta Junta tendrá idéntico territorio jurisdiccional a la ya existente.
+2.- La Junta que se crea atenderá la inscripción en los Registros Electorales de Mujeres mientras que la de Varones lo será por la Junta Inscriptora permanente.
