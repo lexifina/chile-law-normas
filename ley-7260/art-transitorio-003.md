@@ -1,0 +1,1 @@
+Artículo 3.o El personal que en virtud de las disposiciones de la presente ley deba ser promovido a un empleo distinto, pero con el mismo sueldo de que actualmente disfruta, no se considerará de nuevo nombramiento, para los efectos legales.
