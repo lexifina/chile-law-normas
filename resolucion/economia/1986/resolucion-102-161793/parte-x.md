@@ -1,0 +1,3 @@
+1° Apruébase el programa de estudio de "Técnico Industrial" del Colegio Salesiano Gratitud Nacional Liceo Juan Bosco, Santiago, para los efectos de obtener la licencia de Instalador Eléctrico Clase D, contemplada en el Decreto No.
+92, de 1983, del Ministerio de Economía, Fomento y Reconstrucción, modificado por los Decretos Supremos No. 239, de 1983 y No. 258, de 1984, del mismo Ministerio, sin rendir el examen de competencia a que se refiere dicho cuerpo reglamentario.
+2° La presente Resolución entrar en vigencia a contar de la fecha de su publicación en el Diario Oficial, por cuenta del interesado, y mantendra su validez mientras no se modifique el programa aprobado.
