@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones en el Artículo 1° (cambio de nombre) del estatuto del Club Deportivo de Patinaje "Patines de Plata" (ex-San Genaro) Unidad Vecinal No. 12, Comuna de Ronca, aprobado por Decreto Supremo de Interior 1.230 de 30 de Septiembre de 1985, Diario Oficial 32.423, de 1986, Expediente 6.387, Región Metropolitana.
