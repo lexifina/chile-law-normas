@@ -1,0 +1,1 @@
+Artículo 9°.- Las formas publicitarias, avisos o sistemas propagandísticos no incluidos en esta Ordenanza se entienden como no autorizados; por lo tanto, su uso se entenderá como prohibido en el territorio de la comuna y sólo podrá autorizarse en situaciones especiales mediante Decreto Alcaldicio.

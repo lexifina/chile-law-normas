@@ -1,0 +1,1 @@
+Artículo 25°.- No obstante lo dispuesto en los artículos precedentes, la autorización cualesquiera forma o sistema propagandístico o publicitario a que se refiere la presente Ordenanza, es facultad exclusiva del Alcalde, quien podrá acceder, modificar o rechazar una petición en tal sentido, sin mayor expresión de causa.
