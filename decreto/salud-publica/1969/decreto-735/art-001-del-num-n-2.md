@@ -1,0 +1,1 @@
+Artículo 1º.- Todo servicio de agua potable deberá proporcionar agua de buena calidad en cantidad suficiente para abastecer satisfactoriamente a la población que le corresponde atender, debiendo además, asegurar la continuidad del suministro contra interrupciones ocasionadas por fallas de sus instalaciones o de su explotación.
