@@ -1,0 +1,1 @@
+Art. 20°.- El tráfico de cabotaje es el transporte por mar de mercaderías nacionales o nacionalizadas, o la simple navegación entre dos puntos de la costa del país, aunque sea por fuera de sus aguas territoriales, pero sin tocar puerto extranjero.
