@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese, por gracia, a don Jorje Brunton, derecho de jubilar en conformidad a los años de servicio i al sueldo que disfruta actualmente como director de traccion de los Ferrocarriles del Estado.
