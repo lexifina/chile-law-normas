@@ -1,0 +1,1 @@
+Artículo 12°. Se podrá presentar al concurso cualquier empresa constituida como persona jurídica o, de ser filial o coligada, controlada por o ser un concesionario de un servicio público o intermedio de telecomunicaciones dueño de más del 20% de su capital, constituida como sociedad anónima abierta.
