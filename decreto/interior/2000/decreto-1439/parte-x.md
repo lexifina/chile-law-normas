@@ -1,0 +1,2 @@
+1) Determínase la siguiente codificación única para las regiones, provincias y comunas del país, la que deberá ser utilizada por los órganos que integran la Administración del Estado, incluidas las empresas públicas creadas por ley, en la información que administren respecto a las unidades territoriales antes mencionadas.
+2) Delégase en el Ministro del Interior, la facultad de suscribir, bajo la fórmula ''Por Orden del Presidente de la República'', los decretos que modifiquen la codificación dispuesta por el presente decreto.
