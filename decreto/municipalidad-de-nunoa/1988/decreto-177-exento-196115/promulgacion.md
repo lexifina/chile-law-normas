@@ -1,0 +1,1 @@
+Anótese, publíquese y comuníquese a todos los Departamentos Municipales y a los Juzgados de Policía Local. Cúmplase y hecho archívese.- Pedro Sabat Pietracaprina, Alcalde, I. Municipalidad de Ñuñoa.- Miguel Angel Ponce de León G., Secretario Municipal.
