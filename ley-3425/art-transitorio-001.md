@@ -1,0 +1,1 @@
+Artículo transitorio.- Ambas Municipalidades, sin perjuicio de ejercer desde luego su jurisdiccion en los territorios anexados, seguirán percibiendo durante el presente año la contribucion de haberes de los sectores que por la presente lei se les segregan.
