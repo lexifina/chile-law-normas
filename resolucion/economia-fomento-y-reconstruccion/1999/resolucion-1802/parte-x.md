@@ -1,0 +1,1 @@
+Por resolución Nº 1.802, de 9 de septiembre de 1999, de esta Subsecretaría, se rechaza la solicitud de concesión de acuicultura Nº 97110089, presentada por HUMBERTO JOSE FISCHER LLOP, para operar un centro de cultivo ubicado en Isla Teresa, Sector Oeste de la Isla-1, comuna de Cisnes, provincia de Aysén, XI Región.
