@@ -1,0 +1,4 @@
+MODIFICA DECRETO SUPREMO (M) Nº 1.340 BIS DE 1941, QUE APROBO EL REGLAMENTO GENERAL DE ORDEN, SEGURIDAD Y DISCIPLINA EN LAS NAVES Y LITORAL DE LA REPUBLICA
+Santiago, 25 de septiembre de 2001.- Hoy se decretó lo que sigue:
+Núm. 305.- Visto: lo solicitado por la Comandancia en Jefe de la Armada en su oficio Ordinario Nº 12.600/64, de fecha 4 de septiembre de 2001; el decreto supremo (M) Nº 1.340 bis, publicado en el Diario Oficial de la República con fecha 27 de agosto de 1941, que aprobó el Reglamento General de Orden, Seguridad y Disciplina en las Naves y Litoral de la República, denominación fijada por el artículo 2º del decreto supremo Nº 359, de 1963, del Ministerio de Defensa Nacional, Subsecretaría de Marina; y las facultades que me confiere el artículo 32, en su número 8, de la Constitución Política de la República de Chile,
+D e c r e t o:
