@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de dos mil pesos ($ 2,000) a fin de que atienda al pago de las honras fúnebres celebradas con motivo del fallecimiento del H. Senador don Ricardo Matte Pérez.
