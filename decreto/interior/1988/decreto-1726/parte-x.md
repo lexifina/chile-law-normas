@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 6 de Diciembre de 1988, Alcalde de la Municipalidad de Paredones, grado 7°, en carácter de Interino, a don Héctor Eriko Acuña Muñoz, actual Profesional grado 11°, del Servicio de Gobierno Interior, con desempeño en la Gobernación Provincial de Cardenal Caro, RUN No. 7.735.420-4.
+2.- A la persona nombrada le será aplicable el citado inciso 3° del artículo 169, del D.F.L. No. 338, y en tal virtud, sólo tendrá derecho a percibir las remuneraciones correspondientes al cargo de Alcalde.
+3.- La persona designada, deberá asumir sus funciones, en la fecha señalada, por razones impostergables de buen servicio.
