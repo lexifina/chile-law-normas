@@ -1,0 +1,5 @@
+NOMBRA EN CALIDAD DE TITULAR AL FISCAL DE LA AGENCIA DE COOPERACION INTERNACIONAL
+Núm. 1.- Santiago, 2 de Enero de 1995.- Vistos: Los antecedentes adjuntos, lo dispuesto en el artículo 1° del Decreto Ley N° 786, de 1974; el inciso segundo del artículo 4°, la letra c) del artículo 7° y los artículos 13 y 14, todos de la Ley N° 18.834; la letra e) del inciso quinto del artículo 21 y el artículo 24, de la Ley N° 18.989; la Resolución N° 55, de 1992, de la Contraloría General de la República, y en uso de las atribuciones que me confieren las letras a) y l) del artículo 22, de la citada Ley N° 18.989, y
+Considerando:
+a) Que por la Resolución N° 68, de 1994, de esta Dirección Ejecutiva, se aceptó la renuncia al cargo de Fiscal, grado 3 de la Escala Unica de Sueldos, de la Planta de Directivos de la Agencia de Cooperación Internacional a don Guillermo Laurent Ronda, quedando por lo tanto dicho cargo vacante, y
+b) Que el Consejo de la Agencia de Cooperación Internacional, en su Octogésima Octava sesión ordinaria, celebrada con fecha 5 de diciembre de 1994, adoptó el acuerdo correspondiente, Resuelvo:
