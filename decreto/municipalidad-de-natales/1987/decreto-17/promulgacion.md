@@ -1,0 +1,1 @@
+Anótese, transcríbase a todos los Deptos. Municipales, Intendencia Regional, ordénese las publicaciones legales correspondientes y pase al Departamento de Control y Finanzas para su conocimiento y fines consiguientes.- Gastón López Gallardo, Alcalde.- Francisco Chávez Calderón, Secretario Municipal y de Alcaldía subrogante.
