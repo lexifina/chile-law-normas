@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Matemática de Chile", que podrá también usar el nombre abreviado "S.M.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio la escritura pública de fecha 2 de Marzo de 1983, otorgada ante el Notario Público de Santiago, don Arturo Carvajal Escobar.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
