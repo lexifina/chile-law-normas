@@ -1,0 +1,2 @@
+Nómbrase, a contar del 10 de abril de 1990, a don Luis Germán Cerda Allende, RUT. No. 3.396.523-0, como Secretario Regional Ministerial de la Secretaría y Administración General del Ministerio de Hacienda, grado 4° de la Escala Unica de Sueldos, destinado en la VIII Región de Concepción. La persona citada asumirá sus funciones a contar de la fecha antes mencionada por razones impostergables de buen servicio.
+Imputación: 08 01 01 21 01 001
