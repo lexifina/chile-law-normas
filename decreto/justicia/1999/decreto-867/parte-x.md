@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Desarrollo Comunidad Las Palmas'', que podrá usar también la sigla ''Codepal'', con domicilio en la provincia Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 1 de diciembre de 1998, otorgada ante el Notario Público de Santiago, don Fernando Opazo Larraín.
