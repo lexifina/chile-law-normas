@@ -1,0 +1,1 @@
+ARTICULO 10º.- Tratándose de construcciones destinadas a uso industrial y/o bodegas sean estas molestas o inofensivas, sólo se permitirá adosamiento de aquellas edificaciones que no estén destinadas a actividades industriales y/o bodegas.

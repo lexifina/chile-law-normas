@@ -1,0 +1,1 @@
+ARTICULO 11º.- Para los casos en que en un mismo medianero se consulte una situación de adosamiento, existiendo ya una de pareo y/o continuidad, para el cálculo del porcentaje máximo del 30% de adosamiento, se descontará del deslinde común, el tramo correspondiente ocupado por la edificación contínua y/o pareada.
