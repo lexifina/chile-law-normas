@@ -1,0 +1,1 @@
+Por resolución Nº 1.800, de 14 de agosto de 2000, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 97110513, presentada por MARIO HUMBERTO PUCHI ACUÑA, para instalar y operar el centro de cultivo ubicado en Canal Playa Bonita, Isla May, comuna de Cisnes, provincia de Aysén, XI Región.
