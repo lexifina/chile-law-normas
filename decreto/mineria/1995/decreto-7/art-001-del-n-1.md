@@ -1,0 +1,1 @@
+Artículo 1°.- Las partes del Contrato serán el Estado de Chile, representado por el Ministro de Minería, y, por la otra, la Empresa Nacional del Petróleo y Cardinal Resources, Inc., actuando conjuntamente, que en adelante se denominarán en este decreto el "Contratista", y separadamente "ENAP" y "CARDINAL", o "Partícipe del Contratista".
