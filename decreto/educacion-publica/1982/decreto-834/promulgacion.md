@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la recopilación de reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Seguel Morel, Coronel de Ejército, Ministro de Hacienda subrogante.- Alfredo Prieto Bafulluy, Ministro de Educación Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Alvaro Arriagada Norambuena, Subsecretario de Educación subrogante.
