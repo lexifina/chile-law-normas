@@ -1,0 +1,1 @@
+Artículo 38° bis.- En el evento que las organizaciones interesadas no presentaren quinas o éstas fueren presentadas sin sujeción a los requisitos que exige el presente Reglamento, el Supremo Gobierno designará libremente a los respectivos representantes ante la Comisión Central de Reclamos de Medicina Preventiva.
