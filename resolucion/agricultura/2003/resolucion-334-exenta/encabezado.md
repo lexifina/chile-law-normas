@@ -1,0 +1,7 @@
+MODIFICA RESOLUCION Nº 253, DE 2003, QUE ESTABLECE AREA REGULADA Y REGULACIONES CUARENTENARIAS PARA EL CONTROL DE LA MOSCA DEL MEDITERRANEO (CERATITIS CAPITATA W.)
+Núm. 334 exenta.- Santiago, 26 de mayo de 2003.- Visto: Lo dispuesto en el decreto ley Nº 3.557, de 1980, sobre Protección Agrícola, la ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero, modificada por la ley Nº 19.283, de 1994, la resolución Nº 3.513, de 1995, que declara a Chile como país libre de la Mosca del Mediterráneo, modificada por la resolución Nº 1.095, de 2000, ambas de la Dirección Nacional del Servicio Agrícola y Ganadero y la resolución Nº 253, de abril de 2003, de la Dirección Regional SAG de la Región Metropolitana de Santiago.
+Considerando:
+1º Que por resolución Nº 253 ex., citada en los Vistos, se estableció un área regulada y regulaciones cuarentenarias para el control de "Mosca del Mediterráneo" (Ceratitis capitata W.) a partir de la detección de ejemplares del mencionado insecto en la comuna de Maipú de la Región Metropolitana de Santiago.
+2º Que se ha detectado en el área urbana de las comunas de Estación Central y Quinta Normal la presencia de ejemplares del mencionado insecto.
+3º Que por corresponder las nuevas detecciones a capturas reiteradas en un área, es necesario establecer un área regulada de 7,2 km. alrededor del brote, situación que requiere la ampliación del área regulada y las regulaciones cuarentenarias establecidas en resolución 253 ex. del 24 de abril de 2003,
+R e s u e l v o:
