@@ -1,1 +1,0 @@
-Décimo segundo Terminada la descarga, el representante del Armador u Organización deberá llenar el FORM-DA, consignando los datos finales de la captura desembarcada, régimen de pesquería, arte o aparejo de pesca y destino del desembarque, refrendado con nombre y firma del patrón o persona habilitada.

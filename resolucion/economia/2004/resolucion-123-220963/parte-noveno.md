@@ -1,3 +1,0 @@
-Noveno El certificador deberá registrar la hora de llegada en su agenda, sin perjuicio de los requerimientos que en materia de ingreso o acceso existan en los recintos de descarga, para lo cual deberán presentar su T.I.C.
-En el caso que el Armador o la Organización modificare el horario del desembarque, deberá efectuarlo por escrito y previo al arribo del certificador. Una vez arribado el certificador, el desembarque se podrá postergar sólo con su V°B°, para lo cual efectuará el procedimiento de sellado de bodega.
-Para activar nuevamente el desembarque, el Armador u Organización deberá aplicar el procedimiento descrito en el numeral TERCERO de esta resolución.

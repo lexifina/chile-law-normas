@@ -1,5 +1,0 @@
-Décimo tercero El certificador completará la parte inferior del FORM-DA, donde se certificará el desembarque por cada especie y dejará constancia de aspectos operacionales tales como hora de inicio y término de la certificación.
-a) Hora Inicio de la Certificación (H.I.C): Se entenderá como H.I.C., para todos los efectos, tanto operativos como de cobro de servicio, cuando el Patrón o persona habilitada y el Certificador acuerdan dar inicio al desembarque. Este valor deberá quedar refrendado tanto en la agenda como en el formulario de certificación.
-b) Hora de Término de la Certificación (H.T.C.):
-Se entenderá como H.T.C., para todos los efectos, tanto operativos como de cobro de servicio, cuando el Patrón o persona habilitada firma y entrega el formulario para ser certificado. Este valor deberá quedar refrendado tanto en la agenda como en el formulario de certificación.
-Se exceptuará del criterio anterior, el desembarque de más de una nave en forma continua de un mismo armador. En este caso, la H.T.C para el conjunto de naves será cuando el Patrón o persona habilitada complete, firme y entregue todos los formularios correspondientes a las naves desembarcadas.
