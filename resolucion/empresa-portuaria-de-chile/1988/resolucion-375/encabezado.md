@@ -1,3 +1,0 @@
-COMPLEMENTA RESOLUCION Nº 478, DE 1986
-Núm. 375.- Valparaíso, 24 de Noviembre de 1988.- Vistos: La Resolución Nº 478, de fecha 22.12.86. T.R.C. el 29.12.86., modificada por la Resolución Nº 86, de fecha 16.03.88 T.R.C. el 25.03.88., ambas de la Empresa Portuaria de Chile, sobre mercancías peligrosas, publicadas en el Diario Oficial del 14.01.87 y 31.03.88, respectivamente; la necesidad de complementar dicha Resolución, acorde al Código Internacional de Mercancías Peligrosas, IMDG-IMO; lo previsto en el Artículo 5º, 12º y 13º Nº 20 del D.F.L. Nº 290, de 1960, cuyo texto refundido, coordinado y sistematizado fue fijado por D.S.(TT. Y TT.) Nº 91, DE 1978, dicto la siguiente
-Resolución:
