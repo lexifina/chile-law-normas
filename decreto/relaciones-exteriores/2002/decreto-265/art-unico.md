@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación Técnica, y su documento adjunto titulado Plan Maestro de Operaciones, Programa de Cooperación 2002-2004, suscrito entre el Gobierno de la República de Chile y el Fondo de las Naciones Unidas para la Infancia el 25 de noviembre de 2002; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
