@@ -1,0 +1,2 @@
+Artículo 50.o- Los Ingenieros que egresen de la Escuela Naval como Aspirantes a Ingenieros pueden desempeñarse en máquinas a vapor o combustión interna indiferentemente (Mq. y C.I.).
+Los Ingenieros 3,o, 2.0 y l.o para poder desempeñarse como Ingenieros de Cargo, deberán contar previamente, con un mínimo de un 50% de su requisito de tiempo en el grado sirviendo el sistema de propulsión que tendrá a su cargo.

@@ -1,0 +1,1 @@
+Artículo 76.o- El Oficial que se encuentre navegando durante el lapso indicado, deberá solicitar la revisión de su libreta o licencia de embarco inmediatamente de regresar al puerto de domicilio del armador o en Valparaíso.

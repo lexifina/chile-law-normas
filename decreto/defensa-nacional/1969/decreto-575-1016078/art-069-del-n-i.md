@@ -1,0 +1,1 @@
+Artículo 69.o- Los candidatos que deben rendir exámenes de repetición para naves regionales o especiales, lo harán en el mismo lugar de asiento de la Comisión Examinadora que los reprobó, con excepción de los que hayan legalizado su cambio de residencia ante las autoridades marítimas respectivas.

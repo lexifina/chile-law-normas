@@ -1,0 +1,1 @@
+Artículo 10°- El presente Reglamento, en lo que concierne a exámenes de ascenso, entrará en vigencia 4 meses después de aprobados los nuevos programas de exámenes por la Dirección. Estos programas deberán quedar aprobados antes de 90 días después de entrar en vigencia este Reglamento.

@@ -1,0 +1,1 @@
+Artículo 71.o- El Departamento Personal de la Marina Mercante de la Dirección llevará los libros de Actas de Exámenes, uno para cada rama donde los miembros de la Comisión respectiva firmarán el Acta de cada candidato.

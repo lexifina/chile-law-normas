@@ -1,0 +1,1 @@
+Artículo 8°- A los actuales Oficiales de Administración, que se encuentran en actividad, y que a la fecha de vigencia del presente Reglamento estén en posesión de sus Licencias de Embarco de Contadores con más de tres años efectivos en el cargo, se les otorgará el Título de Comisario.

@@ -1,0 +1,2 @@
+Artículo 11º.- A las especialidades de Electricidad y Comunicaciones, podrán ingresar los egresados de establecimientos técnicos o especializados reconocidos por el Estado, previo concurso dispuesto por el Director y de acuerdo con las normas pertinentes de este Reglamento.
+Los Oficiales de los Servicios de la Marina Mercante dentro de la clasificación establecida en el artículo 2º podrán ingresar siempre que cumplan con los requisitos pertinentes de este Reglamento.
