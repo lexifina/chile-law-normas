@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la viuda e hijos menores de don Guillermo Pinto Agüero, ex-Enviado Estraordinario i Ministro Plenipotenciario de Chile en Bolivia, una pension de tres mil pesos ($ 3,000) anuales, de que gozarán con arreglo a la lei de montepío militar.
