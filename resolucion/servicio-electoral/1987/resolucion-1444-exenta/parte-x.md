@@ -1,0 +1,2 @@
+Créanse en la Comuna de Providencia a partir del 01 de Agosto de 1987, dos nuevas Juntas Inscriptoras, una de varones y otra de mujeres, de carácter transitorio por un período de dieciocho meses, las cuales tendrán idéntico territorio jurisdiccional a las actuales existentes.
+Durante dicho período estas Juntas atenderán las inscripciones en los Registros Electorales de numeraciones pares, mientras que las de los impares lo serán por las Juntas actualmente en funcionamiento.
