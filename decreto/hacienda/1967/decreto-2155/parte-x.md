@@ -1,2 +1,0 @@
-Compleméntase el decreto de este Ministerio Nº 1.296, de 11 de Mayo de 1966, en el sentido de incluir en sus disposiciones las importaciones que se indican a continuación:
-Nº 34.- Las importaciones de tabaco que se efectúen en conformidad al Convenio de Excedentes Agrícolas a que se refiere el decreto Nº 1.098 del Ministerio de Economía, Fomento y Reconstrucción, publicado en el Diario Oficial del 19 de Octubre de 1967.
