@@ -1,0 +1,1 @@
+2.- Infórmese a la Intendencia Regional, publíquese en el Diario Oficial de la República, comuníquese a la reparticiones municipales, déjese copia y archívese.- Carlos Salinas Altamirano, Alcalde.- René Rojas Jaime, Secretario Municipal.
