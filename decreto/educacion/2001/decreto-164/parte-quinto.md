@@ -1,0 +1,1 @@
+Artículo quinto.- Los gastos que irrogue la realización de actividades relacionadas con el funcionamiento de los Comités serán pagados una vez totalmente tramitados los actos administrativos aprobatorios de los contratos o convenios que para tal efecto se deban celebrar.
