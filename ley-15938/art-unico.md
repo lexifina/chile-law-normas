@@ -1,0 +1,2 @@
+Artículo único.- Reconócense, por gracia, para todos los efectos legales, incluso el goce de trienios que percibe el personal del Ministerio de Educación Pública, en la hoja de servicios de doña Lily Sepúlveda Paul, 2 años y 9 meses que sirvió en el Liceo Europeo de Santiago, y 9 meses que sirvió en el Colegio "Inglés Católico", de Arica.
+El gasto que demande el cumplimiento de esta ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
