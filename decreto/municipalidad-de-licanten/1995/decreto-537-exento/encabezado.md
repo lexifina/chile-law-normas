@@ -1,0 +1,3 @@
+EXTRACTO DECRETO N° 57, DE 1993, QUE MODIFICA ORDENANZA LOCAL
+Núm. 537/95 exento.- Licantén, Agosto 29 de 1995.
+Decreto:
