@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el sitio "Hornos de Lonquén" ubicado en la localidad de Lonquén, Comuna de Talagante, Provincia de Santiago, Región Metropolitana, que comprende la superficie señalada en el plano adjunto.
