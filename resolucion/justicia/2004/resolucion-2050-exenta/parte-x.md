@@ -1,0 +1,14 @@
+1.- Fíjanse, a contar del día 1º del mes siguiente al de la publicación de la presente resolución exenta en el Diario Oficial, los límites de las circunscripciones de Registro Civil e Identificación de Alto Hospicio e Iquique de la forma que se indican a continuación:
+a) Circunscripción Alto Hospicio
+Sus límites son:
+Norte: Una línea recta, desde el cerro Toro hasta el cerro Constancia.
+Este: La poligonal que une los cerros Constancia y Huemul, pasando por el cerro La Isla.
+Sur: La poligonal que une el cerro Huemul y el morro de Tarapacá, pasando por el cerro La Cruz de Carpas.
+Oeste: La poligonal que une el morro de Tarapacá y el trigonométrico Uribe, pasando por el trigonométrico Molle; el paralelo astronómico del trigonométrico cerro Uribe, desde dicho paralelo al poniente hasta la cota 500, de la carta 1:50.000 del Instituto Geográfico Militar; la cota 500, desde su intersección con el paralelo astronómico del trigonométrico Uribe hasta la intersección por la prolongación al poniente del paralelo astronómico del trigonométrico cerro Aldea; el paralelo mencionado, desde la cota 500 de la carta 1:50.000 del Instituto Geográfico Militar hasta el trigonométrico cerro Aldea; y la poligonal, desde el trigonométrico cerro Aldea hasta el cerro Toro, pasando por los cerros Esmeralda, Riquelme, Covadonga y Anzuelo.
+b) Circunscripción Iquique
+Sus límites son:
+Norte: Una línea recta, desde la punta Colorada, junto al Mar Chileno hasta el cerro El Toro.
+Este: La poligonal, desde el cerro Toro hasta el trigonométrico Cerro Aldea, pasando por los cerros Anzuelo, Covadonga, Riquelme y Esmeralda; el paralelo astronómico del trigonométrico Cerro Aldea, desde dicho trigonométrico al poniente a la cota 500 de la carta 1:500.000 del Instituto Geográfico Militar; dicha cota 500, desde su intersección por la prolongación del paralelo astronómico del trigonométrico Cerro Aldea hasta su intersección por el paralelo astronómico del trigonométrico Uribe; dicho paralelo astronómico, desde la cota 500 al oriente hasta el trigonométrico Uribe; la poligonal, desde el trigonométrico Uribe hasta el morro Tarapacá, pasando por el trigonométrico Molle; la poligonal que une el morro Tarapacá y el cerro Quebradillas, pasando por los cerros Oyarbide, Soronal, Pinturas, Orientación y Chuculay, morro Colorado y cerro Desamparado; y el meridiano astronómico del cerro Quebradillas, desde el cerro Quebradillas hasta su intersección con el río Loa.
+Sur: El río Loa, desde su intersección con el meridiano astronómico del cerro Quebradillas hasta su desembocadura en el Mar Chileno.
+Oeste: El Mar Chileno, desde la desembocadura del río Loa hasta la Punta Colorada.
+2.- Las modificaciones de los límites de las circunscripciones a que se refiere la presente resolución comenzarán a regir, a contar del día 1º del mes siguiente al de su publicación en el Diario Oficial.
