@@ -1,0 +1,1 @@
+Pónese término, a contar del 1° de febrero de 1985, a la designación del Capitán de Fragata, señor Roberto de Bonnafos Gándara, como Miembro de la Primera Comisión Legislativa, hecha mediante resolución exenta N° 4, de 6 de junio de 1983, a fin de que cumpla la destinación dispuesta por la Dirección General del Personal de la Armada.
