@@ -1,0 +1,1 @@
+Cuarto.- Los terrenos de los Parques Nacionales de Turismo creados por el presente decreto se encuentran individualizados en el plano N.o 77 de la Colección de Magallanes, del Archivo de Planos del Ministerio de Tierras y Colonización, plano éste que también se encuentra archivado con el N.o 14 P.N. en el Archivo de Planos del Departamento Forestal.

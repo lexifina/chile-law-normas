@@ -1,0 +1,1 @@
+Tercero.- Créase el Parque Nacional de Turismo "Monte Balmaceda", que estará formado por los terrenos fiscales correspondientes a los lotes N.o 18 y N.o 23 del plano N.o 10 de Ultima Esperanza, comuna de Puerto Natales, departamento de Ultima Esperanza, provincia de Magallanes, terrenos que tienen una superficie aproximada de 7.900 hectáreas.
