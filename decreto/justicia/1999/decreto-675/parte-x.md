@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Fomento y Desarrollo de la Pesca Artesanal Puertecito de San Antonio'', con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de junio de 1998 y 17 de marzo de 1999, otorgadas ante los Notarios Públicos Interinos de Valparaíso, don Carlos Swett Muñoz, y doña Marcela Tavolari Oliveros, respectivamente.
