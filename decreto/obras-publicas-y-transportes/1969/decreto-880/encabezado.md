@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DE PAGARES DE LA LEY 5.604, EN RELACION CON EL ARTICULO 25 DE LA LEY 16.742
+Santiago, 12 de Septiembre de 1969.- S.E. decretó hoy lo que sigue:
+Núm. 880.- Vistos lo dispuesto en los artículos 24, 26, 29 y 35 de la ley 5.604, cuyo texto refundido fue fijado por decreto del Ministerio de la Vivienda y Urbanismo Nº 103, de 21 de Febrero de 1968, en el Código Civil, en el Código de Comercio y en la legislación complementaria de estos cuerpos legales, lo establecido en el artículo 25 de la ley 16.742 y la facultad que me confiere el Nº 2º del artículo 72 de la Constitución Política del Estado,
+Decreto:
+Apruébase el siguiente Reglamento de Pagarés que emitirá la Dirección General de Obras Públicas para solucionar, en conformidad a la ley 5.604, en relación con el artículo 25 de la ley 16.742, las indemnizaciones provenientes de las expropiaciones a que se refiere el artículo 60 de la ley 15.840 y el mayor valor de ellas que pueda fijarse en el correspondiente juicio de reclamo.
