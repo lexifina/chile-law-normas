@@ -1,0 +1,2 @@
+Artículo único: Sustitúyese el artículo único del decreto ley Nº 399, de 1974, por el siguiente:
+"Artículo único.- Siete cargos de Cónsules Generales de Primera Clase y un cargo de Consejero de la Planta del Servicio Exterior del Ministerio de Relaciones Exteriores, Presupuesto en dólares, serán de libre designación del Ejecutivo, debiendo recaer los correspondientes nombramientos en ciudadanos chilenos no pertenecientes a dicha Planta".
