@@ -1,0 +1,1 @@
+Artículo seis: Se libera del pago de dicha tasa a los vecinos de la comuna de Zapallar, que hayan obtenido su permiso de circulación en la Municipalidad de Zapallar, lo que deberá acreditar en cada caso el interesado.
