@@ -1,0 +1,1 @@
+ARTICULO UNICO. Para los efectos de las leyes de 22 de Diciembre de 1881 i de 9 de Enero de 1892, se considera que el soldado don Wenceslao Vega ha sido inutilizado por actos del servicio militar durante la campaña constitucional i se le habilita para tramitar su espediente de invalidez.
