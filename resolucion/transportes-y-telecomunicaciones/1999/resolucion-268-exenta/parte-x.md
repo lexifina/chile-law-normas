@@ -1,1 +1,0 @@
-Apruébase el procedimiento definitivo para efectuar modificaciones de recorridos a los servicios concesionados en la Licitación de Vías 1998 y 1998-II, contenido en el oficio circular Nº 34/99 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
