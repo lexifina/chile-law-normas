@@ -1,0 +1,3 @@
+Y teniendo presente que el H. Congreso Nacional ha desechado las observaciones formuladas por el Presidente de la República a los artículos 1.o, 2.o, 3.o, 6.o, 9.o y 11.o del proyecto de ley que precede e insistido en su aprobación, de acuerdo con el artículo 54°. de la Constitución Política del Estado, promúlguese y llévese a efecto como ley de la República.
+Santiago, treinta y uno de Octubre de mil novecientos setenta.- EDUARDO FREI MONTALVA.- Eduardo León Villarreal.- Eugenio Celedón Silva.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Alvaro Covarrubias Bernales, Subsecretario de Previsión Social.
