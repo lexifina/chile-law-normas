@@ -1,0 +1,1 @@
+Artículo único.- Abónense, por gracia y para todos los efectos legales, en la hoja de servicios del señor Alberto Valenzuela de la Vega, 4 años de servicios prestados en diversas ramas de la Administración Pública.
