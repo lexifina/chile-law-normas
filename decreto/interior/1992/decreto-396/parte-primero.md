@@ -1,0 +1,1 @@
+Artículo Primero: Concédese, por gracia, a doña Cecilia Sánchez y a doña Dayse Cecilia Ellis Sánchez, una pensión equivalente a un ingreso mínimo mensual a cada una, debiendo considerarse que el monto del ingreso mínimo para estos efectos es aquel a que hace referencia el inciso 1° del artículo 5° de la Ley No. 18.647, que se emplea para fines no remuneracionales.
