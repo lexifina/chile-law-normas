@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Facultad de Ciencias Agronómicas de la Universidad de Chile" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de julio de 1999 y 3 de julio de 2002, otorgadas ante los Notarios Públicos de Santiago, don Eduardo Pinto Peralta y don Gastón Santibáñez Soto, respectivamente.
