@@ -1,0 +1,1 @@
+Artículo transitorio.- La formalización a que se refiere el artículo 42, se podrá realizar, por esta única vez, hasta el 28 de febrero de 1990, siempre y cuando se haya dado cumplimiento al aviso previsto en el inciso tercero del referido artículo.
