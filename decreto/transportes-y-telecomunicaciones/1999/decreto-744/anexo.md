@@ -1,0 +1,3 @@
+Cursa con alcance decreto Nº 744, de 1999, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones
+Núm. 2.589.- Santiago, 24 de enero de 2000.- La Contraloría General ha dado curso regular al documento del epígrafe, a través del cual se modifica Concesión de Servicio de Radiodifusión Sonora que indica, en el entendido que el decreto Nº 511 citado en sus vistos, es de fecha 15 de octubre de 1998, y no como se menciona. Saluda atentamente a US., Arturo Aylwin Azócar, Contralor General de la República.
+Al señor Ministro de Transportes y Telecomunicaciones, Presente.
