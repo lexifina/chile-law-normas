@@ -1,0 +1,2 @@
+Artículo único: Concédese, por gracia, a doña Rebeca Hurtado Silva, una pensión equivalente a dos ingresos mínimos mensuales, debiendo considerarse que el monto del ingreso mínimo para estos efectos es aquel a que hace referencia el inciso 1º del artículo 5 de la Ley Nº18.647, que se emplea para fines no remumeracionales.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
