@@ -1,0 +1,5 @@
+1.- Exprópiese, mediante el sistema de expropiación pactada, a la Empresa de Ferrocarriles del Estado, un retazo de terreno de su propiedad, de aproximadamente 5.666 metros cuadrados, inscrito en mayor cabida a Fs.
+1.482 vta. N° 2.201 del Registro de Propiedad de 1981 del Conservador de Bienes Raíces de Osorno, rol N° 1043-1 de la Comuna de Osorno. El retazo mencionado, se encuentra singularizado como Polígono A-B-C-D-E en el plano de expropiación s/n confeccionado por la Dirección de Obras de la Municipalidad de Osorno.
+2.- El valor de la expropiación, pactada entre la Empresa de Ferrocarriles del Estado y la Municipalidad de Osorno, asciende a la suma de $18.784.898.-
+(dieciocho millones setecientos ochenta y cuatro mil ochocientos noventa y ocho pesos), que será pagada al contado al momento de suscribirse la escritura pública sobre convenio expropiatorio, reajustada en la forma establecida en el artículo 5 del Decreto Ley N° 2.186 de 1978.- El pago se imputará al Subtítulo 31 Item 52 Asignación 000 "Terrenos y Edificios", del presupuesto municipal vigente.
+3.- Suscríbase en su oportunidad, la escritura pública sobre convenio expropiatorio.
