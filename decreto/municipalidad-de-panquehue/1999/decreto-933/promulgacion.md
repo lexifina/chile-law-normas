@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, transcríbase a los Departamentos Municipales correspondientes y a Carabineros de Chile; hecho, archívese.- René Ahumada Ortega, Alcalde.- Juana Vásquez Chahuán, Secretaria Municipal.
