@@ -1,0 +1,1 @@
+Artículo único: Requiérese a la Junta Directiva de la Universidad Arturo Prat para que, en el plazo de 30 días contado desde la publicación de este decreto en el Diario Of icial, presente una terna de postulantes al cargo de Rector de dicha institución de educación superior.
