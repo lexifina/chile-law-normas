@@ -1,0 +1,2 @@
+1°.- Autorízase la existencia legal de la Cooperativa de Viviendas y Servicios Habitacionales "Santa Carolina Limitada", a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2°.- Apruébanse los estatutos de la mencionada entidad, en los términos de que da cuenta el documento protocolizado en los registros del Notario Público de Talca, don Mario Bravo Ramírez, con fecha 20 de Septiembre de 1990, bajo el número 22.
