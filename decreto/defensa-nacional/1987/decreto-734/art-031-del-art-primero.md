@@ -1,0 +1,1 @@
+Artículo 31°.- Las naves fluviales o lacustres dedicadas al transporte de pasajeros, cualquiera que sea su tonelaje, están obligadas a llevar una estación conforme a lo prescrito en el Artículo 25°. En caso de no existir radioestación marítima, el armador estará obligado a solicitar autorización para instalar y operar una estación base.

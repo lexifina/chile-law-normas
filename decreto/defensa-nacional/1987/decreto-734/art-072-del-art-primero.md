@@ -1,0 +1,1 @@
+Artículo 72°.- Las estaciones bases están sujetas a inspección inicial, y a posteriores reconocimientos siempre y cuando hayan modificaciones sustanciales que alteren la instalación o cuando lo determine la Autoridad Marítima.

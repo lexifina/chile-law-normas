@@ -1,0 +1,1 @@
+Artículo 38°.- Las naves de arqueo bruto inferior a 1600 TRG equipadas con una estación radiotelefónica, mantendrán escucha permanente mientras estén en la mar, en las frecuencias de socorro usada en telefonía.

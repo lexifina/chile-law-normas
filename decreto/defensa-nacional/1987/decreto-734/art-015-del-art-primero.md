@@ -1,0 +1,1 @@
+Artículo 15°.- Los certificados concedidos por otras Administraciones, firmantes del SOLAS, Convenios o Acuerdos con la Administración Nacional, serán reconocidos como válidos en la forma establecidas en los respectivos Convenios.

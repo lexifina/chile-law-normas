@@ -1,0 +1,1 @@
+Artículo 45°.- En caso de emergencias que comprometan la seguridad del buque o de otros buques, el operador de comunicaciones no podrá abandonar la radioestación hasta el término de las causas que originaron tal emergencia o hasta la solución de la misma.

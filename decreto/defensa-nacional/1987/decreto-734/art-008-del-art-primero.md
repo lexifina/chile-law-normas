@@ -1,0 +1,3 @@
+Artículo 8°.-
+a) No obstante lo dispuesto en el artículo anterior, las naves de cualquier tipo que conduzcan más de 12 pasajeros y que sean de tonelaje inferior a 50 TRG, podrán estar equipadas con una instalación radiotelefónica en ondas métricas (VHF), siempre y cuando no se alejen más de 10 millas de la costa, y la duración de su viaje, entre puerto y puerto, no sea mayor de 8 horas.
+b) Las naves de pasajeros mayores de 50 TRG, deberán estar equipadas de acuerdo con las prescripciones de SOLAS, salvo que por resolución expresa del Director General se establezca exenciones, las que dependerán de las características de los viajes y los medios de telecomunicaciones involucrados. En todo caso, las exenciones serán para navegaciones dentro del mar territorial chileno.

@@ -1,0 +1,1 @@
+Artículo 9°.- Lo prescrito en los artículos 6° y 7°, será aplicable a las embarcaciones fluviales y lacustres siempre y cuando exista una Estación del Servicio Móvil Marítimo para servicios de seguridad, correspondencia pública a ambos.

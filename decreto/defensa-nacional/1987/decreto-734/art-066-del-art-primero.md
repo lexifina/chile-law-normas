@@ -1,0 +1,1 @@
+Artículo 66°.- En casos de urgencia que afecten a otros buques el radiooperador deberá, puesto que la señal de urgencia tiene prioridad sobre todas las demás comunicaciones a excepción de las de socorro, cuidar de no producir interferencia en dicha señal o en la transmisión del mensaje que siga a la misma.
