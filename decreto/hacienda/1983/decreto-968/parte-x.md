@@ -1,0 +1,1 @@
+Los emolumentos del personal de los Servicios dependientes del Ministerio de Salud Pública a que se refiere el Nº 2 del decreto de Hacienda, Nº 159, de 1982, correspondientes al mes de Diciembre de 1982, se ajustarán el día 23 de dicho mes.
