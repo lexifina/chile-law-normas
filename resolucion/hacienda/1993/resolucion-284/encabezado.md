@@ -1,0 +1,1 @@
+DETERMINA PROCEDIMIENTOS Y REQUISITOS QUE SEÑALA Núm. 284 exenta de 19.01.93 que determina procedimientos y requisitos de devolución del remanente del anticipo no utilizado por el comprador de harina en el plazo que se señala, según res. N°s. 3382/91, 3594/91, 4058/92.
