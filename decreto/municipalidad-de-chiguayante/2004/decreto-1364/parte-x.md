@@ -1,0 +1,2 @@
+Promúlguese y llévese a efecto la enmienda al texto de la Ordenanza al Plan Regulador Comunal de Chiguayante, en su Artículo 11, agregando el siguiente inciso segundo:
+''Sin perjuicio de lo anterior, la Dirección de Obras podrá excepcionalmente y por una vez disminuir hasta en un 100% la exigencia de antejardines en proyectos de obra nueva, obras menores y remodelaciones, cuando se trata de edificaciones que se vean afectadas por la ejecución de proyectos de infraestructura vial''.
