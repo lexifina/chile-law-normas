@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Evangélica Bautista Manantial de Vida'' con domicilio en la provincia de Temuco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 22 de noviembre de 1995, 23 de abril de 1997 y 7 de abril de 1998, todas otorgadas ante el Notario Público de Temuco, don René Ramírez Molina.
