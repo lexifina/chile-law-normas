@@ -1,0 +1,1 @@
+Artículo 1°. El Presidente de la República dentro del plazo de los diez días siguientes a la fecha de publicación de la Ley N° 19.170, deberá designar al Presidente y demás Directores de la Empresa, los que asumirán sus funciones una vez totalmente tramitado el Decreto Supremo respectivo.
