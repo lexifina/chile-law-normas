@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y transcríbase la presente Ordenanza a las Direcciones, Departamentos y Oficinas Municipales, quedando una copia de ésta en Secretaría Municipal a disposición del público, archívese.- Héctor Orellana Sánchez, Alcalde (S).- Alejandro Aguirre Cuadra, Secretario Municipal (S).
