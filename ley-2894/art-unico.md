@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se declara que la suma de diez mil pesos ($ 10,000) consignada en el ítem 2,341 de la partida 10 del Presupuesto del Ministerio del Inteterior, debe destinarse a los gastos del Hospital de Casablanca.
