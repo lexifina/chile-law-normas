@@ -1,0 +1,3 @@
+1º.- Autorízase la existencia legal de la "Cooperativa de Vivienda y Servicios Habitacionales Villa Wenke Limitada", de Cabildo, departamento de Petorca, provincia de Aconcagua;
+2º.- Apruébase el estatuto por el cual ha de regirse dicha cooperativa, en conformidad a los términos contenidos en la escritura pública, suscrita ante el notario de Santiago, don Juan G. Calderón Paul, con fecha 28 de Octubre de 1965, y
+3º.- Concédese un plazo de tres meses, contados desde la publicación del presente decreto, para que la "Cooperativa de Vivienda y Servicios Habitacionales Villa Wenke Limitada", de Cabildo, departamento de Petorca, provincia de Aconcagua, inicie sus operaciones sociales.
