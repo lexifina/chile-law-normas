@@ -1,0 +1,2 @@
+IV
+Una junta compuesta de siete individuos de ilustracion, patriotismo e ideas liberales, proteje tambien la libertad de la prensa; i en todo caso de reclamacion contra un escrito, declara si hai o nó abuso de esta libertad. Si lo hai, las justicias ordinarias conocen del delito i aplican las penas que corresponden. Ningun tribunal, ningún juez puede proceder a conocer i castigar crimen de esta clase sin la previa declaracion del hecho, que debe dar la junta protectora, de que hai abuso.
