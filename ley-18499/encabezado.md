@@ -1,0 +1,2 @@
+PRORROGA DERECHO A PAGO DE BONIFICACION COMPENSATORIA OTORGADA POR LEY N° 18.390 PARA CONTRATOS DE OBRAS PUBLICAS, Y ACTUALIZA SALDOS DE OBRAS La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
