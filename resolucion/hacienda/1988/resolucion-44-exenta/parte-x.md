@@ -1,0 +1,1 @@
+Desígnase como representante del Ministerio de Hacienda ante la Comisión creada por el artículo 11 de la Ley Nº 18.525, de 1986, encargada de investigar la existencia de distorsiones en el precio de las mercancías importadas, al señor Sergio Bonilla Soto, Asesor Económico del Ministerio de Hacienda, en calidad de titular, en reemplazo del señor Cristian Larroulet Vignau.
