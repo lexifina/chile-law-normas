@@ -1,0 +1,1 @@
+Artículo 12º.- La estadística de hidrología a considerar por los CDEC en la programación de la operación de los sistemas eléctricos deberá ajustarse a lo previsto en el artículo 190 dentro de los tres meses siguientes a la vigencia de este reglamento.
