@@ -1,0 +1,1 @@
+Apruébase el Programa de Capacitacion y su Anexo, adjuntos a la presente resolución y que forman parte integrante de la misma, y que regirá para el Segundo Período del Programa de Capacitación obligatorio que se impartirá al personal de conducción de vehículos de servicios de transporte público licitado de pasajeros de la ciudad de Santiago.
