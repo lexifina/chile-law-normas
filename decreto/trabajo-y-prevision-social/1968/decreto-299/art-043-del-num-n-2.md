@@ -1,0 +1,1 @@
+Artículo 43º.- La apelación deberá mencionar en forma expresa aquellos factores con cuya apreciación el afectado se encuentre disconforme. Esta disconformidad con los conceptos o las notas debe fundarse debidamente, acompañando todos los antecedentes probatorios de los argumentos que justifiquen la apelación.

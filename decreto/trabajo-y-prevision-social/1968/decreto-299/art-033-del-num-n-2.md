@@ -1,0 +1,7 @@
+Artículo 33º.- El factor salud y presentación personal tendrá seis graduaciones y sus conceptos serán los siguientes:
+Sobresaliente.- Nota de calificación 6.- Corresponderá a aquellos funcionarios que posean excelentes condiciones físicas que les permitan ejecutar cualquier tipo de trabajo que se les encomiende. Además, se caracterizan por ser muy ordenados y pulcros en su presentación personal.
+Bueno.- Nota de calificación 5.- Corresponderá a aquellos funcionarios capacitados físicamente para realizar trabajos normales, además, se preocupan por presentarse adecuadamente a sus labores.
+Más que regular.- Nota de calificación 4.- Corresponderá a aquellos funcionarios que tienen condiciones físicas aptas para el trabajo, además, se preocupan de su presentación personal y descuidándola sólo en contadas ocasiones.
+Regular.- Nota de calificación 3.- Corresponderá a aquellos funcionarios que posean condiciones físicas inestables y poco aptas para su trabajo que disminuyen su rendimiento. Además, su presentación personal la descuidan habitualmente, lo que obliga a llamadas de atención frecuentes.
+Menos que regular.- Nota de calificación 2.- Corresponderá a aquellos funcionarios de condiciones físicas tan precarias que les impidan un rendimiento mínimo. Además, su presentación es desordenada y descuidada, pese a los llamados de atención que se les haga.
+Malo.- Nota de calificación 1.- Corresponderá a aquellos funcionarios que no tienen condiciones físicas para el trabajo que se les asigne. Además, su presentación personal es absolutamente deficiente.
