@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Centro Cultural, Cine Arte Alameda", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Aprúebanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública, de fecha 11 de junio de 1992, otorgada ante el Notario Público de Santiago, don Félix Jara Cadot.
