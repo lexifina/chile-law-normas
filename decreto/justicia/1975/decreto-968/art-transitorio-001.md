@@ -1,0 +1,1 @@
+Artículo 1º.- El Directorio provisional de la Corporación estará integrado por los señores (indicar siete nombres), y permanecerá en funciones hasta la fecha de la celebración de la primera Asamblea General Ordinaria de Socios en que corresponda proceder a la elección en la forma señalada en el artículo vigésimo primero.
