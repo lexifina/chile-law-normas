@@ -1,0 +1,2 @@
+Y teniendo presente que el H. Congreso Nacional ha rechazado el Veto formulado por S. E. el Presidente de la República e insistido en la aprobación del proyecto de ley que precede, de acuerdo con el artículo 54° de la Constitución Política del Estado, promúlguese y llevése a efecto como ley de la República.
+Santiago, veintiuno de noviembre de mil novecientos sesenta y dos.- JORGE ALESSANDRI RODRIGUEZ.- Benjamín Cid.
