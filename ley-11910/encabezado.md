@@ -1,0 +1,3 @@
+AUTORIZA LA ENTRADA Y PERMANENCIA EN TERRITORIO NACIONAL DEL CUERPO DE OFICIALES Y TRIPULACION DEL PORTAAVIONES "BENNINGTON"
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
