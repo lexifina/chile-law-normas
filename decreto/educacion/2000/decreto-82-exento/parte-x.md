@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación Nº 82, de 10 de marzo de 2000, se ha aprobado el programa oficial de estudio para 5º año (NB.3) de enseñanza básica del Subsector de Educación Tecnológica que se aplicará a partir desde el año escolar 2000, con una carga horaria de dos clases semanales.
