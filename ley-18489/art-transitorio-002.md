@@ -1,0 +1,1 @@
+Artículo 2°.- El derecho al crédito a que se refiere el inciso final del artículo 3° transitorio de la ley N° 18.293, procederá también respecto del impuesto establecido en el decreto ley N° 2.398, de 1978.
