@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio sobre Servicios Aéreos entre el Gobierno de la República de Chile y el Gobierno de la Federación de Rusia, suscrito el 14 de febrero de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
