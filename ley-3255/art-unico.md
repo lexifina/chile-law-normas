@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al Pro-Secretario de Comisiones de la Cámara de Senadores, don Cárlos Sudy, el derecho de jubilar con una pension equivalente al sueldo íntegro del empleo que actualmente desempeña.
