@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese y regístrese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- María Teresa Infante Barros, Ministro del Trabajo y Previsión Social.- Carlos Francisco Cáceres C., Ministro del Interior.- Martín Costabal Llona, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atentamente a Ud.- Juan Jorge Rodríguez, Subsecretario del Trabajo.
