@@ -1,4 +1,5 @@
-Artículo único: Adécuanse las plantas y escalafones del personal del Servicio Médico Legal a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la forma que se señala:
+Artículo único: Adécuanse las plantas y escalafones del personal del Servicio Médico Legal a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la forma que se
+señala:
 SITUACION ACTUAL
 ______________________________________________________
 N°
@@ -82,16 +83,29 @@ JEFE DE OFICINA 12° 1
 JEFES DE OFICINA 13° 2
 PROFESIONALES:
 --------------
+PROFESIONAL 15° 1
+PROFESIONAL 16° 1
 PROFESIONAL 17° 1
 PROFESIONAL 18° 1
 TECNICOS:
 ---------
 TECNICO 13° 1
+TECNICO 16° 2
+TECNICO 17° 3
+TECNICO 18° 3
 TECNICO 18° 1
+TECNICO 19° 4
+TECNICO 20° 4
+TECNICO 21° 4
+TECNICO 22° 5
+TECNICO 23° 5
+TECNICO 24° 5
 ADMINISTRATIVOS:
 ----------------
 ADMINISTRATIVOS 14° 8
 ADMINISTRATIVOS 16° 3
+ADMINISTRATIVOS 16° 3
+ADMINISTRATIVOS 17° 3
 ADMINISTRATIVOS 18° 1
 ADMINISTRATIVOS 19° 7
 ADMINISTRATIVOS 20° 3
@@ -121,13 +135,14 @@ a) Título de una carrera de a lo menos 6 semestres de duración, otorgado por u
 b) Desempeño de a lo menos 10 años en la Administración del Estado en cargos de la Planta Administrativa o en cargos que hubieren pertenecido a escalafones que han pasado a integrarla, uno de los cuales debe ser en cargo tope de esta Planta más un curso de Gestión Directiva de a lo menos 90 horas.
 PROFESIONALES:
 Título profesional otorgado por un establecimiento de educación superior del Estado o reconocido por éste.
-TECNICOS: Alternativamente:
-a) Título de Técnico otorgado por un establecimiento de educación superior del Estado o reconocido por éste, o
-b) Título de Técnico otorgado por un establecimiento de Educación Media Técnico Profesional.
+TECNICOS:
+Un cargo grado 13 y un cargo grado 18 requerirán,
+alternativamente:
+- Título de Técnico o Contador u otro correspondiente a especialidades del área de la Computación o Informática otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste, o
+- Título de Técnico o Contador u otro correspondiente a especialidades del área de la Computación o Informática otorgado por un establecimiento de Educación Media Técnico-Profesional del Estado o reconocido por éste.
+b) Dos cargos grado 16, tres cargos grado 17, tres cargos grado 18 y los cargos ubicados entre los grados 19 y 24 requerirán:
+- Licencia de Educación Media o equivalente, y - Haber aprobado curso de formación de Auxiliar Paramédico, Auxiliar de Laboratorio o Auxiliar de Tanatología de 1.500 horas como mínimo, o, experiencia de, a lo menos, 4 años en el Servicio en labores equivalentes.
 ADMINISTRATIVOS
 Licencia de Educación Media o equivalente.
-1 cargo grado 21° requerirá curso de formación de Auxiliar Paramédico de 1.500 horas o 5 años en labores equivalentes.
-6 cargos grado 23° requerirá curso de formación de Auxiliar Paramédico de 1.500 horas o 5 años en labores equivalentes.
-1 cargo grado 25° requerirá curso de formación de Auxiliar Paramédico de 1.500 horas o 5 años en labores equivalentes.
 AUXILIARES:
 Haber aprobado la Educación Básica.
