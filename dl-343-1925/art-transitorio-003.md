@@ -1,0 +1,1 @@
+Art. 3.o Los notarios designados para integrar las Juntas en las inscripciones estraordinarias, podrán proponer al Juez Letrado de turno un reemplazante en las tareas propias de su oficio, mientras duran sus funciones electorales.
