@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, Rabindranath Quinteros Lara, Intendente Regional X Región "Los Lagos".- Marcia Yurgens Raimann, Secretario Abogado Intendencia Regional.
