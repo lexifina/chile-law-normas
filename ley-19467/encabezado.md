@@ -1,0 +1,3 @@
+CONCEDE BENEFICIOS QUE INDICA A PROFESIONALES FUNCIONARIOS DE LAS FUERZAS ARMADAS Y DE CARABINEROS DE CHILE AFECTOS A LA LEY N° 15.076
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
