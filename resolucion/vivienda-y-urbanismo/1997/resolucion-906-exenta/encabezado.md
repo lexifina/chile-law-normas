@@ -1,0 +1,5 @@
+LLAMA A INSCRIPCION DE POSTULANTES AL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL (PRIMER LLAMADO 1997; I LLAMADO 1997 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES; LLAMADO 1-97 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA Y LLAMADO A-97 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION
+(Resolución)
+Santiago, 2 de abril de 1997.- Hoy se resolvió lo que sigue:
+Núm. 906 exenta.- Visto: El D.S. Nº 44 (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional; la resolución exenta Nº 3.520, de fecha 20 de diciembre de 1996, de los Ministerios de Hacienda y de Vivienda y Urbanismo; la resolución exenta Nº 839, de este Ministerio, de fecha 26 de marzo de 1997, publicada en el Diario Oficial del 1º de abril de 1997, dicto la siguiente
+R e s o l u c i ó n:
