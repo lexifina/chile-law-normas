@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Administrativo y sus documentos anexos, para la Implementación del Convenio de Seguridad Social, suscrito entre la República de Chile y la República Francesa el 22 de octubre de 1999; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
