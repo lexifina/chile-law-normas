@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional Sexta Región, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones municipales, regístrese y archívese.- Julio Sepúlveda Celsi, Alcalde.- Juan Arellano Olguín, Secretario Municipal.-.
