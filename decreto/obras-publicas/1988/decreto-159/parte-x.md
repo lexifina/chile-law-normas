@@ -1,0 +1,1 @@
+Suspéndese la aplicación del numeral 9 del decreto supremo No. 295, de 1985, del Ministerio de Obras Públicas, entre los meses de julio y noviembre de 1988, inclusive. En todo caso al reanudarse su aplicación y por única vez, no se considerará el límite superior del 5%, establecido en el numeral señalado.
