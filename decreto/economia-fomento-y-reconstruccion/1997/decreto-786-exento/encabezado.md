@@ -1,4 +1,5 @@
-DEROGA DECRETO NUMERO 271 EXENTO, DE 1996, ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA
+DEROGA DECRETO NUMERO 271 EXENTO, DE 1996, ASIGNA Y
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA
 Núm. 786 exento.- Santiago, 23 de diciembre de 1997.- Visto: Artículos Nºs 1º, 2º, 3º y 6º del DL. Nº 799 de 1974 y sus modificaciones; Artículo 1º, Número 7 del Decreto Supremo Nº 654 de 1994, del Interior y sus modificaciones; Decreto Ex. Nº 271 de 1996, de Economía; Circular Nº 35.593 de 1995 y Resolución Nº 520 de 1996, de la Contraloría General de la República; Oficio Segpres (D.Ejec.) Nº 225 de 1994; Oficio Nº 06324 de 1997, de la Corporación de Fomento de la Producción y antecedentes que se acompañan.
 Considerando:
 Que, la Corporación de Fomento de la Producción (CORFO), ha solicitado la derogación del Decreto Ex. Nº 271 de 1996, de Economía, en atención a que esta Corporación ha realizado una redistribución de sus vehículos, tanto regional como central.
