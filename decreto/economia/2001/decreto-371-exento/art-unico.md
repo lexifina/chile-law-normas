@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese la recepción de solicitudes y el otorgamiento de nuevas autorizaciones de pesca, referidas a la unidad de pesquería de la especie Langostino amarillo Cervimunida johni, individualizada en el D.S. Nº 377 de 1995, del Ministerio de Economía, Fomento y Reconstrucción, por el término de un año contado desde el 28 de julio de 2001.
