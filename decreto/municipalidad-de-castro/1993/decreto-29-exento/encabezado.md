@@ -1,0 +1,3 @@
+ESTABLECE DERECHO MUNICIPAL QUE INDICA
+Núm. 29 exento.- Castro, 29 de Enero de 1993.- Vistos: La Sesión Constitutiva del Concejo de fecha 26 de Septiembre de 1992; la Ordenanza N° 1 para regularizar forma de cobro y monto de Derechos Municipales, publicada en el D.O. del 11.04.86 y, modificada por publicaciones en el D.O. de fecha 13.11.87, 27.06.88, 09.09.89 y 12.06.90; la necesidad de modificar algunas disposiciones y establecer nuevos derechos; el acuerdo del Concejo Municipal en la Sesión Extraordinaria N° 1 de fecha 28.01.93; lo dispuesto en el D.L. N° 3.063, de 1979; y, las facultades que me confiere la ley N° 18.695, Orgánica Constitucional de Municipalidades:
+Decreto:
