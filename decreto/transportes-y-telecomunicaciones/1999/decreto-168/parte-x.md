@@ -1,0 +1,2 @@
+Modifícase el decreto supremo Nº 212 de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en el sentido de reemplazar el inciso segundo del artículo 47, por el siguiente:
+''En aquellas ciudades o conglomerados de ciudades que por resolución establezca el Secretario Regional, las líneas de taxis colectivos que hagan uso de la excepción del inciso anterior, no podrán inscribir nuevos vehículos, salvo aquellas nuevas inscripciones que procedan por la vía del reemplazo.''.
