@@ -1,0 +1,2 @@
+1.- Apruébase, con esta fecha la Ordenanza Municipal sobre Protección y Conservación del Medio Ambiente de la Comuna de Santa Cruz.
+2.- Los infractores a la presente ordenanza serán denunciados al Juzgado de Policía Local de esta ciudad, el que aplicará multas que van desde un mínimo de 0,5 UTM hasta un máximo de 5 UTM mensuales, atendida la gravedad, permanencia del hecho, así como el haber o no incurrido en reincidencia.
