@@ -1,3 +1,0 @@
-Por decreto supremo exento de Educación No. 52 de 18 de marzo de 1987 los Directores de las Escuelas Básicas Fronterizas del país, a partir del año escolar 1987, aplicarán las normas de evaluación y promoción escolar vigentes, que consideren más adecuadas a la realidad de su comunidad educativa, una vez oído el Consejo General de Profesores.
-Las normas elegidas se aplicarán con adecuaciones que se señalan en el presente decreto.
-Además, se derogan desde la fecha de vigencia del presente decreto, las disposiciones establecidas en el Decreto Supremo de Educación No. 817, de 1979, que se opongan a las normas en é1 contenidas.
