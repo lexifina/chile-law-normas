@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Ministerio Eli-Jireh'', con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de junio de 1999, 9 de junio y 2 de agosto de 2000, todas otorgadas en la Notaría Pública de Santiago, de don Alvaro Bianchi Rosas.
