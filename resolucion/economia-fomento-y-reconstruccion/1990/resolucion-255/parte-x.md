@@ -1,6 +1,0 @@
-Por resolución No. 255 de 14 de Febrero de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Nazael Hernán Riquelme Espinoza, RUT No. 4.511.001-K, domiciliado en la ciudad de Valdivia, calle Carampangue No. 642, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en Ensenada San Juan, Comuna de Corral, Provincia de Valdivia, X Región, en un área de 130.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el ordinal No. 1956 y la Carta del Instituto Hidrográfico de la Armada No. 623:
-Vértice A Latitud 39° 54' 43,50" S Longitud 73° 23' 44,00" W
-Vértice B Latitud 39° 54' 43,50" S Longitud 73° 23' 33.00" W
-Vértice C Latitud 39° 55' 00.00" S Longitud 73° 23' 44.00" W
-Vértice D Latitud 39° 55' 00,00" S Longitud 73° 23' 33,00" W
-El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
