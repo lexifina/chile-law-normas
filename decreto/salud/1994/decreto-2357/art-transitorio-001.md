@@ -1,0 +1,1 @@
+Artículo transitorio: Los centros de diálisis actualmente en funcionamiento tendrán el plazo de un año a contar de la fecha de publicación de este decreto en el Diario Oficial, para dar cumplimiento a las exigencias que en él se contienen, circunstancia que será verificada por la autoridad sanitaria competente.

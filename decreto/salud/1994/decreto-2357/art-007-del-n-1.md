@@ -1,0 +1,3 @@
+Artículo 7°: Las enfermeras deberán tener un entrenamiento en diálisis, debidamente certificado, de a lo menos tres meses en un centro autorizado y serán responsables de la ejecución del procedimiento de diálisis.
+Cada enfermera tendrá a su cargo el número de pacientes que se determinará en cada caso por el Director Técnico, teniendo en cuenta los siguientes factores: experiencia en diálisis, gravedad de los pacientes, recursos e infraestructura del centro, automatización de las máquinas y del procedimiento, número de auxiliares de enfermería y régimen y duración de la jornada de trabajo.
+Con todo, cada enfermera sólo podrá atender simultáneamente un número máximo de seis pacientes.
