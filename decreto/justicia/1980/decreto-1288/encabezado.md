@@ -1,0 +1,5 @@
+APRUEBA REFORMA DE ESTATUTOS A LA ENTIDAD DENOMINADA "INSTITUTO DE INVESTIGACIONES AGROPECUARIAS", DE SANTIAGO
+Santiago, 25 de Septiembre de 1980.- Hoy se decretó lo que sigue:
+Núm. 1.288.- Vistos: Estos antecedentes, lo dispuesto en los decretos leyes N° 527, de 1974 y N° 3.277, de 1980, y en el inciso final del artículo 23 del decreto supremo N° 110, publicado en el Diario Oficial de 20 de Marzo de 1979, y
+Considerando: Que el "Instituto de Investigaciones Agropecuarias", requiere que se aprueben a la brevedad las reformas que ha acordado introducir a sus estatutos, para dar cumplimiento a sus finalidades destinadas a realizar y contribuir al desarrollo de las investigaciones agrícolas, pecuarias, veterinarias, tecnológicas y todas aquellas destinadas a procurar el aumento y mejoramiento de la producción agropecuaria nacional y de su utilización, lo que constituye un fundamento suficiente y calificado para otorgarle dicha aprobación con prescindencia de los trámites y requisitos establecidos en el decreto supremo N° 110, de 1979,
+Decreto:
