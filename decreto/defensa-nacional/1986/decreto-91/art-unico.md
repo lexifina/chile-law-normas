@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyese el inciso primero del artículo 35 del Reglamento Complementario del Decreto con Fuerza de Ley No. 1, de Guerra, de 1968, aprobado por Decreto Supremo No. 204, de Guerra, de 1969, por el siguiente:
+"Las especialidades a que podrán optar los Oficiales y su vigencia, serán las determinadas en la reglamentación institucional correspondiente y en el párrafo 3° del presente Capítulo".
