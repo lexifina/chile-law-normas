@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos: 3°; 45°; 46° y 50° de los Estatutos de la Junta de Vecinos "Patria Nueva", Unidad Vecinal No. 11, de la Comuna de La Florida, aprobados por Decreto Supremo de Interior No. 567 de 1971, y publicados en el Diario Oficial No. 27.936 de 1971. Expediente 3404/71, Región Metropolitana.
