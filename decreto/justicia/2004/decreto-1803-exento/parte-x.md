@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Nuestra Ayuda Inspirada en María - Curicó", la cual podrá actuar válidamente con el nombre "Corporación Naim - Curicó", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de mayo de 2003 y 13 de abril de 2004, ambas otorgadas en la Notaría Pública de Curicó, de don Rodrigo Domínguez Jara.
