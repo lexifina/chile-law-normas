@@ -1,6 +1,6 @@
 # Resolución 1251 EXENTA de 1998, Ministerio de Vivienda y Urbanismo: LLAMA A INSCRIPCION DE POSTULANTES AL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL (PRIMER LLAMADO 1998; I LLAMADO 1998 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES, LLAMADO 1-98 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA Y LLAMADO A-98 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=99214&idVersion=1998-05-16>
-- Date: 1998-05-16 (LeyChile (BCN), versión «Texto Original» vigente desde el 16 de mayo de 1998 (1998-05-16); publicada en el Diario Oficial el 16 de mayo de 1998, promulgada el 12 de mayo de 1998)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=99214&idVersion=1998-08-14>
+- Date: 1998-08-14 (LeyChile (BCN), versión «Última Versión» vigente desde el 14 de agosto de 1998 (1998-08-14))
 - Text layer: html
 - Units: full text (no article headings found)
