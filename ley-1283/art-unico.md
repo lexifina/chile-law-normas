@@ -1,0 +1,1 @@
+ARTICULO UNICO. Rehabilítase al ex-teniente de Ejército don José Manuel Espiga, para tramitar su espediente de invalidez, en conformidad a lo dispuesto en las leyes de 22 de diciembre de 1881 i 9 de Enero de 1892.
