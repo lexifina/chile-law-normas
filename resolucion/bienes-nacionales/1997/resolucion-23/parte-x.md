@@ -1,0 +1,16 @@
+1.- Deléganse en los Secretarios Regionales Ministeriales de Bienes Nacionales, las siguientes atribuciones en materia de herencias deferidas al Fisco:
+a) La de solicitar para el Fisco la posesión efectiva de las herencias que se le defieran y efectuar el inventario de los bienes de la sucesión, el cual deberá realizarse dentro de los cinco (5) días hábiles siguientes desde que se tome conocimiento de la denuncia respectiva. El inventario de los bienes de la herencia deberá hacerse en presencia del Secretario Regional Ministerial, quien será personalmente responsable de la conservación e integridad del patrimonio del causante;
+b) Fijar los plazos a que se refiere el inciso final del artículo 49 del D.L. 1.939, de 1977;
+c) Adoptar las medidas indicadas en el artículo 46, inciso 2º del D.L. 1.939, de 1977, incluyendo la de designar depositarios provisionales para la conservación de las herencias vacantes deferidas al Fisco y que no se han liquidado;
+d) Proceder a la liquidación de las herencias de conformidad a lo establecido en el artículo 46, del D.L. 1.939, de 1977;
+e) Calificar la diligencia y eficacia de la acción prestada por el denunciante de bienes o herencias pertenecientes al Fisco;
+f) La de efectuar la tasación comercial para el cálculo de la recompensa del denunciante cuando corresponda; y g) Otorgar y disponer el pago de galardones por denuncias de herencias y otros bienes, cualquiera sea el monto de los bienes denunciados y de la recompensa a pagar;
+2.- Deléganse a su vez las siguientes facultades en los Jefes de Oficinas Provinciales:
+a) La de solicitar para el Fisco la posesión efectiva de las herencias que se le defieran y efectuar el inventario de los bienes de la sucesión, el cual deberá realizarse dentro de los cinco (5) días hábiles siguientes desde que se tome conocimiento de la denuncia respectiva. El inventario de los bienes de la herencia deberá hacerse en presencia del Jefe de la Oficina Provincial, quien será personalmente responsable de la conservación e integridad del patrimonio del causante;
+b) Fijar los plazos a que se refiere el inciso final del artículo 49 del D.L. 1.939, de 1977;
+c) Adoptar las medidas indicadas en el artículo 46, inciso 2º del D.L. 1.939, de 1977, incluyendo la de designar depositarios provisionales para la conservación de las herencias vacantes deferidas al Fisco y que no se han liquidado;
+d) Proceder a la liquidación de las herencias de conformidad a lo establecido en el artículo 46, del D.L. 1.939, de 1977;
+e) Calificar la diligencia y eficacia de la acción prestada por el denunciante de bienes o herencias pertenecientes al Fisco;
+f) La de efectuar la tasación comercial para el cálculo de la recompensa del denunciante cuando corresponda; y g) Otorgar y disponer el pago de galardones por denuncias de herencias y otros bienes, cuando el monto de la recompensa fuere inferior a 100 U.T.M..
+3º.- Deróganse todas las delegaciones de atribuciones en materia hereditaria, dictadas con anterioridad, en lo que sean contradictorias o incompatibles con la presente resolución.
+4º.- Las atribuciones delegadas por el presente instrumento, serán ejercidas dentro del ámbito de la jurisdicción de cada uno de los Secretarios Regionales Ministeriales y Jefes de Oficinas Provinciales respectivas.
