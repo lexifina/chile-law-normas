@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la "Convención sobre la Prohibición del Desarrollo, la Producción y el Almacenamiento de Armas Bacteriológicas (Biológicas) y Toxínicas y sobre su Destrucción", suscrita por Chile el 10 de Abril de 1972.
