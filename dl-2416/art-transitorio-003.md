@@ -1,0 +1,1 @@
+Artículo 3°.- Los Juzgados del Crimen que se crean por el artículo 4°, entrarán en funcionamiento cuando les sea fijado por decreto su territorio jurisdiccional y una vez que el Ministerio de Justicia haya puesto a disposición de la Corte de Apelaciones de Santiago los locales en que ellos deban funcionar. En todo caso, su instalación deberá efectuarse en forma simultánea.
