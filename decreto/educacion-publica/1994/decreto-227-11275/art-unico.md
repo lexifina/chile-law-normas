@@ -1,0 +1,2 @@
+Artículo único: Modifícase el Decreto Supremo de Eduación N° 182 de 1992, modificado por el Decreto Supremo de Educación N° 673 de 1993, en el sentido de agregar el siguiente inciso 3° nuevo:
+"Los discapacitados mayores de 26 años, que hubieren aprobado las Etapas o Niveles Prebásico y Básico de su educación general básica, podrán continuar en el sistema educativo en cursos talleres de la Etapa o Nivel de Orientación o Capacitación Laboral de la educación general básica especial diferenciada".
