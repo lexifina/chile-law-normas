@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 20° del decreto supremo de Economía N° 859, de 1955, en el sentido de sustituir las expresiones "Gerente de Administraciún y Finanzas" por "Gerente Administrativo".
