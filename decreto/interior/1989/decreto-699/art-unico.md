@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los Estatutos del Centro de Madres "Madres Unidas No. 1", Unidad Vecinal No. 6 (Ex 26), Comuna de Cerro Navia (ex-Las Barrancas), aprobados por Decreto Supremo de Interior No. 1.898, de 1970, y publicado en el Diario Oficial No. 27.836, de 1971, Exp, 1.938% 70, Región Metropolitana.
+Inscríbase en los registros correspondientes.
