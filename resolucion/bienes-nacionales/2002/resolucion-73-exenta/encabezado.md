@@ -1,0 +1,7 @@
+CONCEDE USO GRATUITO DE INMUEBLE FISCAL EN CURANIPE DE LA COMUNA DE PELLUHUE, PROVINCIA DE CAUQUENES, REGION DEL MAULE A CORPORACION HOGAR BELEN, CON DOMICILIO EN LA PROVINCIA DE TALCA, VII REGION DEL MAULE
+Núm. 73 exenta.- Talca, 9 de agosto de 2002.- Vistos y considerando:
+La solicitud presentada por Hogar Belén Talca; según en expediente Nº074CU00000016 de fecha 26 de febrero de 2002; informe del Consejo Regional (Core) emitido por Ord. Nº239 de fecha 17 de abril de 2002 de Secretario Ejecutivo Consejo Regional del Maule, en el que informa que en sesión ordinaria Nº242 de fecha 16/04/2002, acordó emitir opinión favorable para el otorgamiento de la concesión de uso gratuito, de acuerdo al artículo 58 de la ley 19.606.
+Que, mediante resolución Nº 9 de fecha 10 de marzo de 2000 de esta Secretaría Regional Ministerial de Bienes Nacionales, Región del Maule, se concedió en uso gratuito por 2 años el inmueble de la referencia, la cual se encuentra de plazo vencido.
+Que, la institución recurrente es una entidad que no persigue fines de lucro y que tiene por finalidad otorgar descanso, esparcimiento y terapia a los niños y jóvenes que atiende la institución para así contribuir a mejorar su calidad de vida;
+Teniendo presente: Las normas contenidas en el DL Nº1.939 de 1977, y sus modificaciones; la resolución Nº520, de 1996, de la Contraloría General de la República; y la facultad que se me confiere mediante DS Nº511, de 20 de agosto de 1999, publicado en el Diario Oficial el 5 de octubre de 1999.
+R e s u e l v o:
