@@ -1,0 +1,1 @@
+Artículo sexto: La pensión de gracia que se concede a los menores: Damián Eduardo Velásquez López, Brenda Victoria Velásquez López, Rubén Marcos Velásquez López y Pablo Ariel Velásquez López, se pagará hasta los 18 ó 23 años, siendo requisito indispensable para su cobro, que al comienzo de cada año lectivo acredite ser alumno regular de un plantel educacional.
