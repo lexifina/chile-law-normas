@@ -1,1 +1,0 @@
-Artículo 2.o Los Receptores y Depositarios que a dicha fecha se encontraren desempeñando funciones en comunas distintas a las que están designados en propiedad, podrán ser trasladados a aquéllas, siempre que su nombramiento haya sido propuesto con anterioridad a la promulgación del presente decreto.
