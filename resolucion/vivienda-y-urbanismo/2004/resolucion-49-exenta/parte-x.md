@@ -1,0 +1,1 @@
+1º Apruébanse los criterios y metodologías de selección de grupos, requisitos y condiciones del llamado para postular al Programa Especial del Trabajador año 2004, uno de cuyos ejemplares se acompaña y que se entenderá formar parte integrante de la presente resolución.
