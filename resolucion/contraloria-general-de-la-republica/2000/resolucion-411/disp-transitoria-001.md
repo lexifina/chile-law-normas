@@ -1,0 +1,1 @@
+Artículo único.- Los funcionarios que se encuentren desempeñando los cargos de Contralor Regional y Jefaturas de las Unidades actualmente existentes en las Contralorías Regionales, podrán continuar ejerciéndolas, aun cuando no tengan los títulos profesionales consignados en la presente resolución.
