@@ -1,0 +1,5 @@
+1. Déjase sin efecto el D.S. (M) N.o 12, de 4 de Enero de 1949, publicado en el "Diario Oficial" N.o 21.574, de 7 de Febrero de 1950.
+2. Derógase el D.S. (M) N.o 1.500, de 21 de Agosto de 1931, y disposiciones posteriores que lo hayan modificado.
+3. Apruébase el adjunto Reglamento General sobre Concesiones Marítimas, que comenzará a regir con la excepcion contemplada en el artículo 5.o del presente decreto, desde la fecha de su publicación en el "Diario Oficial".
+4. Las concesiones y permisos ya otorgados entre el 7 de Febrero de 1950 y la fecha de la publicación en el "Diario Oficial" del Reglamento General sobre Concesiones Marítimas, se regirán por el Reglamento General para las Concesiones Marítimas, aprobado por D.S. (M) N.o 1.500, de 21 de Agosto de 1931, y disposiciones que lo hayan modificado.
+5. Las rentas, tarifas, derechos, regalías y garantías contempladas en el adjunto Reglamento empezarán a regir desde la fecha de la publicación de él en el "Diario Oficial", con excepción de los que correspondan a concesiones o permisos ya otorgados con anterioridad a esa fecha, a los cuales no les serán aplicables sino a contar desde el 1.o de Enero de 1951.
