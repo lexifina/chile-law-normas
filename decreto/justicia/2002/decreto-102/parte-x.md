@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Comunidades Terapéuticas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de julio de 1998, 13 de mayo de 1999 y 3 de julio de 2001, otorgadas ante los Notarios Públicos de Santiago, don Juan Ricardo San Martín Urrejola, la primera y segunda, y doña Antonieta Mendoza Escalas, la tercera.
