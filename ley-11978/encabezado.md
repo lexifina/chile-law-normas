@@ -1,0 +1,3 @@
+OTORGA UN APORTE DE $ 1.200.000 A LA ASOCIACION DE FUTBOL DE RANCAGUA Y OTORGA, ASIMISMO, UN APORTE DE $ 1.000.000 A LA ASOCIACION DE FUTBOL DE RENGO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
