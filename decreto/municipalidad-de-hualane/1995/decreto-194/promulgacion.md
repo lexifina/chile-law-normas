@@ -1,0 +1,1 @@
+Anótese, comuníquese a los departamentos municipales, publíquese en el Diario Oficial de la República de Chile, cúmplase y archívese.- Octavio Fredes Serrano, Alcalde.- Luis Arturo Flores Cabrera, Secretario Municipal.
