@@ -1,0 +1,1 @@
+Artículo 22º.- Es el encargado de asesorar a la Cruz Roja Chilena en materias de orden legal y jurídico. Deberá mantener estrecha relación con el Presidente Nacional y asistirá a las reuniones de Comité Central y Junta Ejecutiva cuando se necesite de su intervención en los diferentes aspectos legales que se le soliciten.
