@@ -1,0 +1,1 @@
+Artículo sexto: Los valores recaudados serán ingresados en la cuenta corriente del Banco del Estado de Chile, Fondo Rotativo de Abastecimiento - Carabineros de Chile - y serán destinados a los fines previstos en la ley N° 16.256.
