@@ -1,0 +1,1 @@
+Art. 15º.- Para solicitar cualquier beneficio reembolsable que en su conjunto exceda de dos Unidades de Fomento, el afiliado deberá presentar dos codeudores solidarios, también afiliados al Servicio de Bienestar, con más de un año de antigüedad cada uno.
