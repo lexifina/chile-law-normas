@@ -1,0 +1,4 @@
+ESTABLECE ORDEN DE SUBROGACION DEL SUBSECRETARIO DE MINERIA
+Núm. 2.- Santiago, 13 de enero de 2003.- Vistos: Lo dispuesto en los artículos 4 y 75 de la ley Nº 18.834; en el DFL Nº 302, de 1960 del Ministerio de Hacienda; en el Título I Nº 22 del decreto supremo Nº 19, de 2001 del Ministerio Secretaría de la Presidencia; en el artículo 32 Nº 8 de la Constitución Política de la República de Chile; en la resolución Nº 520, de 1996 de la Contraloría General de la República y sus modificaciones posteriores.
+Considerando: Que para un mejor ordenamiento y con el objeto de mantener la continuidad de la prestación de la función pública, en caso de ausencia o impedimento del Subsecretario de Minería, se hace necesario establecer un orden de subrogación distinto al establecido en la ley.
+D e c r e t o:
