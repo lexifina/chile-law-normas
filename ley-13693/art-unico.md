@@ -1,0 +1,2 @@
+Artículo único. Abónase, por gracia, para todos los efectos legales y, especialmente para el goce de quinquenios, en la Hoja de Servicios del ex Sargento (R) de la Armada Nacional, don Dionisio Garrido Segura, los 7 años, 11 meses y 9 días que sirvió a jornal en el Apostadero Naval de Talcahuano.
+El gasto que demande esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
