@@ -1,0 +1,1 @@
+Artículo XVII.- La Asamblea Nacional Campesina estará integrada por los miembros del C.N.C. y por un representante de cada organismo provincial que forme parte de los Consejos Provinciales Campesinos.
