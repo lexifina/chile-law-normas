@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la señora Sara Fernández de Arriagada, una pension anual de seis mil pesos ($ 6,000), la que será pagada con fondos de la Empresa de los Ferrocarriles del Estado.
