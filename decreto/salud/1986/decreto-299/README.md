@@ -1,0 +1,6 @@
+# Decreto 299 de 1986, Ministerio de Salud: MODIFICA DECRETO No. 369, DE 1985
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=146132&idVersion=1987-01-10>
+- Date: 1987-01-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de enero de 1987 (1987-01-10); publicada en el Diario Oficial el 10 de enero de 1987, promulgada el 13 de octubre de 1986)
+- Text layer: html
+- Units: 1
