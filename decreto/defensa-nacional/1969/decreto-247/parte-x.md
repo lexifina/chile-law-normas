@@ -1,0 +1,2 @@
+1.- Modifícase el decreto supremo (M.) Nº 658 de 1º de Agosto de 1966, publicado en el Diario Oficial de fecha 10 de Diciembre de 1966, en la siguiente forma:
+Agrégase como artículo décimoquinto: "El personal de empleados y obreros de ASMAR gozará una asignación por años de servicio de un 3% sobre el sueldo o salario base, por cada tres años de servicios en la Empresa. Esta gratificación no será imponible."
