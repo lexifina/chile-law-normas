@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE RANCAGUA Y DESAFECTA DE SU CALIDAD DE BIENES NACIONALES DE USO PUBLICO TERRENOS QUE INDICA
+Santiago, 22 de Mayo de 1985.- Hoy se decretó lo siguiente:
+Núm 78.- Visto: Lo dispuesto en los artículos 2º y 9º de la Ley Nº 16.391 y 12º letra i) del DL Nº 1.305 de 1976; el artículo 65 del DL Nº 1.939 de 1977; los artículos 50º y 61º del DFL Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el Ordinario Nº 1551, de 31 de Julio de 1984, del Sr. Director SERVIU VI Región del Libertador General Bernardo O'Higgins; el Ordinario Nº 19, de 08 de Abril de 1985, de la I. Municipalidad de Rancagua; el Ordinario Nº 332, de 17 de Abril de 1985, de la Secretaría Ministerial de Vivienda y Urbanismo VI Región del Libertador General Bernardo O'Higgins; el Ordinario Nº 146, de 06 de Mayo de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
