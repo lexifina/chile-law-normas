@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos lo y 4° de los estatutos del Club Deportivo "Defensor Villa San Carlos", Unidad Vecinal No. 12 (ex 60), comuna de Pudahuel, aprobado por Decreto Supremo de Interior No. 749, de 27 de julio de 1984, Diario Oficial 31974, de 1984, expediente 5331, Región Metropolitana.
