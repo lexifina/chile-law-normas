@@ -1,0 +1,2 @@
+Sustitúyese el inciso primero del artículo 34 del Decreto Supremo Nº 163/84 del Ministerio de Transportes y Telecomunicaciones, por el siguiente:
+"Las concesiones para efectuar servicios de transporte terrestre internacional de pasajeros serán entregadas previo un llamado a Concurso de Antecedentes, para lo cual el Ministerio de Transportes y Telecomunicaciones publicará un aviso en uno de los diarios de mayor circulación en el país, salvo cuando se acuerde bilateral o multilateralmente por Chile la liberalización del transporte de pasajeros en condiciones especiales.".
