@@ -1,0 +1,2 @@
+Artículo único: Acéptase, a contar del 1 de abril de 2001, la renuncia no voluntaria presentada por don Alejandro de la Fuente Palavecino, rol único tributario Nº 5.314.430-6, al cargo de gerente, grado 4, del Escalafón de Directivos Superiores de la Planta de Personal de la Empresa de Abastecimiento de Zonas Aisladas.
+El señor De la Fuente, precedentemente individualizado, no se encuentra sometido a sumario administrativo.
