@@ -1,0 +1,2 @@
+1°.- Prohíbese, en la Ruta 57, entre el Km 63 y el Km 81, incluido el Túnel Chacabuco, la circulación de vehículos de carga transportando cualquiera de las siguientes sustancias peligrosas: gasolina, petróleo diésel, kerosene, gas licuado de petróleo, explosivos y sustancias corrosivas. Esta prohibición regir también para los vehículos-estanques de transporte de los productos antes señalados aunque transiten vacíos.
+2°.- La prohibición a que se refiere el numeral anterior, regirá 6 días después de la publicación de la presente resolución en el Diario Oficial.
