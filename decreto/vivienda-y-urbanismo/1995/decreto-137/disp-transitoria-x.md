@@ -1,0 +1,2 @@
+Artículo transitorio.- La modificación al decreto supremo N° 44 (V. y U.), de 1988, dispuesta por el presente decreto, se aplicará igualmente a los certificados de subsidio correspondientes a llamados efectuados con anterioridad a la fecha de su publicación, por ser más conveniente para dichos beneficiarios.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
