@@ -1,0 +1,4 @@
+Artículo sexto.- En su nuevo trazado, el gasoducto cruzará las propiedades fiscales, municipales y particulares que se singularizan en el artículo tercero y los planos indicados en el artículo quinto, sobre los cuales será necesario constituir las servidumbres a que se refieren los artículos 22-A y siguientes del D.F.L.
+Nº 323, de 1931, del Ministerio del Interior, en forma voluntaria o judicial.
+El ancho de la franja de servidumbre será de 20 metros durante la construcción y 10 metros en forma permanente. Sin perjuicio de lo anterior, durante el período de construcción se afectarán superficies adicionales a la ruta antes citada, las cuales se singularizan en el plano de servidumbres.
+Los edificios no quedarán en todo caso sujetos a estas servidumbres, al igual que los huertos, parques, jardines o patios que dependan de edificios a los que sean anexos o circundantes.
