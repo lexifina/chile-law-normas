@@ -1,0 +1,1 @@
+Artículo 21º: Los convenios a que se refiere el artículo precedente serán redactados por la Dirección de Asesoría Jurídica y una copia de ellos será archivada en la Dirección de Desarrollo Comunitario (Dideco).

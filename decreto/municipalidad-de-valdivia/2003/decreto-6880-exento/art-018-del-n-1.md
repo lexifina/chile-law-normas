@@ -1,0 +1,1 @@
+Artículo 18º: Las subvenciones aprobadas se entregarán a partir de la fecha de la firma del convenio de que trata el artículo 20 de esta ordenanza, de acuerdo a lo establecido en él y a la disponibilidad de recursos de la Municipalidad. En todo caso, podrán convenirse con la institución solicitante fechas y condiciones distintas a las contempladas en el proyecto.
