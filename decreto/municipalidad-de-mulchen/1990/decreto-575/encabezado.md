@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 575.- Mulchén, 28 de Septiembre de 1990.- Vistos: El Decreto Administrativo No. 836, de fecha 20 de diciembre de 1989, que contiene la Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios, publicada en el Diario Oficial de fecha 23 de Enero de 1990; lo dispuesto en el Art. 41° y siguientes del Decreto Ley No.
+3.063, de 1979, del Ministerio del Interior, sobre Rentas Municipales; el acuerdo adoptado por el Consejo de Desarrollo Comunal de Mulchén, en reunión Ordinaria celebrada con fecha 04 de Septiembre de 1990, según consta en Certificado extendido por el señor Secretario Municipal y del Codeco, que se adjunta; y, la facultad que me confiere la Ley No. 18.695, de 1988, del Ministerio del Interior, Ley Orgánica Constitucional de Municipalidades,
+Decreto:
