@@ -1,1 +1,1 @@
-Artículo 3°.- DEROGADO.-
+Artículo 3°. DEROGADO

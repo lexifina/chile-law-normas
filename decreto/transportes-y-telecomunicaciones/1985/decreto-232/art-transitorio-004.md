@@ -1,1 +1,1 @@
-Artículo 4°.- DEROGADO.-
+Artículo 4°. DEROGADO
