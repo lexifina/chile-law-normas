@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese, por gracia, al Secretario de Comisiones de la Cámara de Diputados don J. Guillermo Guerra el derecho a jubilar con una pension equivalente a las veintidos cuarentavas partes del sueldo de que actualmente goza en dicho empleo.
