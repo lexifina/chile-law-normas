@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a Doña María Pía Gabriela Figueroa Edwards en el cargo de Subsecretaria de Bienes Nacionales, quien por razones impostergables en buen servicio deberá asumir de inmediato sus funciones.
