@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Promoción de la Democracia" la que podrá usar indistintamente las siglas "CEPEDE", "CPD", "CORPADEM" o "CORPODE", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 31 de mayo y 19 de agosto de 1991, otorgadas ante el Notario Público de Santiago, don Humberto Quezada Moreno.
