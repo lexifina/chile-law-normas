@@ -1,0 +1,4 @@
+LEY NUM. 15.999
+CONCEDE PENSION, POR GRACIA, A DOÑA MARIA EUGENIA SALINAS ARRIAGADA VIUDA DE CALDERON Y A SUS HIJOS MENORES QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
