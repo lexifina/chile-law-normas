@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el Acuerdo en el Area de la Coproducción Audiovisual y su anexo, relativo a Normas de Procedimiento, suscritos entre el Gobierno de la República de Chile y el Gobierno de Canadá el 2 de septiembre de 1994; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
