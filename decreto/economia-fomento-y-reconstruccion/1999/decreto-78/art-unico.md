@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el artículo 6 del decreto Nº 516 de 1998, del Ministerio de Economía, Fomento y Reconstrucción, en lo relativo al puntaje de calificación para lista Nº 4, de eliminación, dice ''de 1 a 49,99 puntos'', debe decir ''de 1 a 40,99 puntos''.
