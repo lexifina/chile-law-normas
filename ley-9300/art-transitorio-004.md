@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Las escrituras públicas de aumento de capital de la sociedad estarán exentas de los derechos notariales establecidos en el número 1 del artículo 1° del decreto con fuerza de ley N° 254, de 22 de Mayo de 1931, modificado por la ley 7,868.
