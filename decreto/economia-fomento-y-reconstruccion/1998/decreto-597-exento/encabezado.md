@@ -1,0 +1,7 @@
+ESTABLECE CUOTAS GLOBALES ANUALES DE CAPTURA PARA EL RECURSO MERLUZA DEL SUR EN LAS ZONAS DE AGUAS INTERIORES Y PERIODOS QUE INDICA
+Núm. 597 exento.- Santiago, 22 de diciembre de 1998.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en memorandum técnico (R. Pesq.) Nº 73 de 30 de octubre de 1998; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 445 de 1989; Nº 354 de 1993, Nº 140 exento de 1996 y Nº 351 de 1998, todos del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 654 y Nº 2.012, ambos de 1994, del Ministerio del Interior; la resolución Nº 520, de 1996, de la Contraloría General de la República; las comunicaciones previas a los Consejos Zonales de Pesca de la X y XI Regiones y XII Región y Antártica Chilena
+Considerando:
+Que el artículo 1º letras f) y g) del D.S. Nº 354, de 1993, citado en Visto, declaró a las unidades de pesquería del recurso Merluza del sur en estado y régimen de plena explotación.
+Que se debe fijar para el año 1999 una cuota global anual de captura del recurso Merluza del sur (Merluccius australis), en el área de aguas interiores, de conformidad al artículo 11 transitorio de la Ley General de Pesca y Acuicultura.
+Que se ha comunicado esta medida de administración a los Consejos Zonales de Pesca correspondientes.
+D e c r e t o:
