@@ -1,0 +1,1 @@
+Anótese, comuníquese a quien corresponda, publíquese en el Diario Oficial; informando al Sr. Gobernador Provincial, Sr. Intendente Regional, hecho archívese.- Eugenia Pirzio-Biroli Marini, Alcalde Municipalidad Cisnes.- Jorge E. Moya Delgado, Secretario Municipal.

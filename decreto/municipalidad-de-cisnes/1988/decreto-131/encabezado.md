@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA COMUNAL SOBRE DERECHOS MUNICIPALES POR PERMISOS, CONCESIONES Y SERVICIOS
+Núm. 131.- Puerto Cisnes, 21.03.88.- Vistos: Las atribuciones que me confiere el DL No. 1.289, Ley Orgánica de Municipalidades y Administración Comunal de 1975, Ministerio del Interior; lo dispuesto en los Artículos 41 y siguiente del DL 3063/79 sobre Rentas Municipales; la Circular L-6 de 1988 Subsecretaría Interior, el Decreto No. 536 del 30.12.87 que dicta Ordenanza Comunal; y Considerando: La necesidad de modificar la Ordenanza Comunal sobre Derechos Municipales, en los Artículos y Números que se detallan a continuación:
+Decreto:
