@@ -1,0 +1,7 @@
+Artículo primero. Apruébanse las siguientes modificaciones a la resolución exenta Nº669, de 01 de junio de 2001, que fija indicadores de calidad del servicio de acceso a Internet desde la perspectiva del usuario, y el sistema de publicación de los mismos:
+1. Agrégase a continuación del punto b) del artículo 1, el siguiente punto: "c) Módem: Dispositivo de comunicaciones que modula o convierte una señal digital a una señal analógica y demodula o convierte una señal analógica a una señal digital, con el propósito que dicha señal sea transmitida".
+2. Suprímase del punto 3 del artículo 2, la siguiente expresión: "y presentada en tres parámetros:
+promedio, máxima y mínima".
+3. Agrégase a continuación del punto 3, del artículo 2, el siguiente punto: "4. Porcentaje de módems disponibles: corresponde al porcentaje de módems que están disponibles respecto del total de módems con que cuenta el ISP para ofrecer conexión vía conmutada, durante un período de tiempo determinado."
+4. Sustitúyase del inciso tercero del artículo 2 el siguiente texto: "Los parámetros indicados en los números 1 y 2 se medirán" por el siguiente: "La medición del indicador 1 por parte de los ISPs que ofrezcan conexión vía conmutada, se realizará".
+5. Del artículo 4, sustitúyase la mención: "estos" por "los". Agréguese la mención "1 y 4" posterior a la palabra "indicadores" y anterior a la palabra "será". Además, en el mismo artículo, sustitúyase la frase "la medición y publicación del indicador tasa de transferencia de datos" por "lo establecido en el artículo siguiente".
