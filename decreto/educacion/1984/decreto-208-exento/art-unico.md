@@ -1,0 +1,2 @@
+Artículo único.- Amplíase la autorización concedida al Instituto Profesional "Adventista", en el sentido de que además impartirá docencia en profesiones relacionadas con el área de la salud y de la administración, salvo aquellas carreras que la ley reserva a las Universidades.
+El Instituto podrá comenzar a impartir las carreras pertinentes una vez que la entidad examinadora apruebe los respectivos programas de estudio, circunstancia que certificará este Ministerio mediante una publicación en el Diario Oficial, con cargo al interesado.
