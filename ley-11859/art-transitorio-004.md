@@ -1,0 +1,1 @@
+Artículo 4°.- Autorízase a la Caja para rectificar, por una sola vez la, compensación del fondo de asignación familiar correspondiente al año 1955, si dicha compensación estuviera ya hecha en el momento de entrar en vigencia la presente ley.
