@@ -1,0 +1,1 @@
+Artículo 1.° Los honorarios imponibles de los Abogados de la Defensa Fiscal de la Ley de Alcoholes y Bebidas Alcohólicas que regirán para el presente año, se determinarán en la forma indicada en el artículo 3.° y entrarán en vigencia a contar desde el 1.° de Enero último.
