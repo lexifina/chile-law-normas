@@ -1,0 +1,1 @@
+Art. 36.- A los locales comerciales en general y en especial a los que expenden discos o cassettes, queda prohibido reproducir música de cualquier estilo a un volumen tal que transcienda hacia el exterior del establecimiento.

@@ -1,0 +1,1 @@
+Art. 20.- Previa autorización de la Municipalidad, la basura podrá depositarse en contenedores o usarse otros sistemas adecuados para tal fin. Quedan excluidos los receptáculos de madera, papel y cartones.
