@@ -1,0 +1,3 @@
+NOMBRA RECTOR DE LA UNIVERSIDAD DE CHILE A DON JAIME LAVADOS MONTES
+Núm. 574.- Santiago, 18 de Junio de 1990.- Visto: Lo dispuesto en el artículo 11 del DFL No. 153, de 1981, cuyo texto fue establecido por la letra f) del artículo único del DFL No. 3, de 1989; lo dispuesto en los artículos 32 No. 12 y 35 de la Constitución Política del Estado y el oficio No. 738, de 13 de junio en curso, del Sr. Rector de la Universidad de Chile, que da cuenta de la consulta efectuada en dicha Universidad para la elaboración de la terna de candidatos para ocupar el cargo de Rector de dicha Corporación,
+Decreto:
