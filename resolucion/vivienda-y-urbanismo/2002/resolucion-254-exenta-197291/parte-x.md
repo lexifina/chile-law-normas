@@ -15,7 +15,7 @@ Postulación : Individual
 Monto Subsidio Habitacional : Hasta 150 U.F.
 Fecha Acreditación Ahorro : 30 de abril del 2002
 Localización : Toda la Región
-Recursos Disponibles : 218.269 U.F.
+Recursos Disponibles : 173.269 U.F.
 OFERTA 2
 Programa de Viviendas Progresivas
 Segunda Etapa
