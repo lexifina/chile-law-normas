@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial de la República de Chile y en los Boletines Oficiales de la Defensa Nacional.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Patricio Rojas Saavedra, Ministro de Defensa Nacional.- Enrique Krauss Rusque, Ministro del Interior.- Enrique Silva Cimma, Ministro de Relaciones Exteriores.- Carlos Ominami Pascual, Ministro de Economía, Fomento y Reconstrucción.
+Lo que se transcribe para su conocimiento.- Marcos Sánchez Edwards, Subsecretario de Guerra.
