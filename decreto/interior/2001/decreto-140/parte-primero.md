@@ -1,0 +1,1 @@
+Artículo primero: Señálase como zona afectada por la catástrofe derivada del incendio del Hospital de la ciudad de San Fernando, ocurrido el 1 de diciembre de 2000, al sector geográfico de la comuna del mismo nombre de la provincia de Colchagua, VI Región del Libertador General Bernardo O'Higgins, el cual corresponde al lugar en que se encuentra situado dicho centro hospitalario.
