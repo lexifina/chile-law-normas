@@ -1,0 +1,2 @@
+Deléganse en doña Carmen Undurraga Martínez, RUT.
+Nº 2.823.170-9, Abogado de esta Superintendencia, todas las funciones de síndico a que se refiere el artículo 37º del DFL Nº 251, de Hacienda, de 1931, en la quiebra de la "Compañía de Seguros Francisco de Aguirre S.A." Corresponderá ejercer al delegado, bajo su responsabilidad, todas las facultades, atribuciones y deberes inherentes a la función de síndico que se delega por la presente resolución.
