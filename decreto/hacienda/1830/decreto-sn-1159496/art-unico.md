@@ -1,0 +1,1 @@
+Art. único. Se autoriza al Poder Ejecutivo para que haga uso de las rentas y bienes de la nacion, y de cuantos arbitrios le dicte su prudencia, para proporcionarse recursos con que subvenir a los gastos que se ofrecieren, hasta que se restablezca el órden público.
