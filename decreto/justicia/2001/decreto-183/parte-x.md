@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporacion Ciudadana Chileredes'', que podrá usar también el nombre de ''Chileredes'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de abril y 28 de diciembre de 2000, otorgadas ante los notarios públicos de Santiago, don Max Eduardo Ordóñez Urbina y don Juan Ricardo San Martín Urrejola, respectivamente.
