@@ -1,0 +1,3 @@
+LIBERA DEL PAGO DE DERECHOS DE INTERNACION Y, EN GENERAL, DE TODO DERECHO O CONTRIBUCION, A LA INTERNACION DE LOS VEHICULOS QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
