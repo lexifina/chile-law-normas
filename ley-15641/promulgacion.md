@@ -1,0 +1,3 @@
+Por tanto, de acuerdo con lo dispuesto en el artículo 54.o de la Constitución Política del Estado y no obstante que el Presidente de la República formuló observaciones a dicho proyecto de ley destinadas a mejorar su financiamiento; que el Honorable Congreso Nacional las ha desechado parcialmente e insistido en su aprobación, con lo cual dicho proyecto ha quedado sin su debido financiamiento, publíquese y llévese a efecto como ley de la República.
+Santiago, a trece de Agosto de mil novecientos sesenta y cuatro.- JORGE ALESSANDRI RODRIGUEZ.- Ernesto Pinto Lagarrigue.- Luis Mackenna Shiell.
+Lo que transcribo a Ud. para su conocimiento.- Dios gue. a Ud.- Guillermo Ríos Mackenna, Subsecretario de Obras Públicas.
