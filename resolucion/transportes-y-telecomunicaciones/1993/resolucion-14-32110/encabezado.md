@@ -1,0 +1,4 @@
+ESTABLECE REGLAMENTO PARA LOS SERVICIOS PRESTADOS A LA CARGA EN TRANSITO DESDE/HACIA BOLIVIA
+Núm. 14.- Valparaíso, 15 de Marzo de 1993.- Vistos: La resolución N° 265 del 25 de Septiembre de 1991, publicada en el D.O. del 9 de Octubre de 1991; las recomendaciones de la Delegación que representó a la Empresa Portuaria de Chile en la Reunión Técnica celebrada durante los días 2, 3, 4, 5 y 6 de Noviembre de 1992, en la ciudad de Arica, entre la Empresa Portuaria de Chile y la Administración Autónoma de Almacenes Aduaneros de Bolivia; la Resolución N° 199, de fecha 23.10.92, T.R.C. el 03.11.92, que establece el orden de subrogancia del Director, y la facultad que me otorga el Art. 13° N° 20 del D.F.L. N° 290, de 1960, ley orgánica de la Empresa Portuaria de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por D.S. (TT.y TT.) N° 91, de 1978,
+dicto la siguiente:
+Resolución:

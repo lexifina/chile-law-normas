@@ -1,0 +1,1 @@
+Artículo 1°.- Este servicio consiste en el aporte de la infraestructura de los delantales de los muelles y la correspondiente mantención y conservación de los mismos; de instalaciones, iluminación, vías de grúas, etc., que permitan mantener en condiciones de operatividad la infraestructura necesaria para que se efectúen las faenas de cargue y/o descarga de o desde la nave.
