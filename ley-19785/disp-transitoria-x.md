@@ -1,0 +1,1 @@
+Artículo transitorio.- Considéranse válidas las firmas del Director Nacional del Instituto de Normalización Previsional, que por motivos de buen servicio se hubieren estampado a través de procedimientos mecánicos hasta la fecha de entrada en vigencia de esta ley.".
