@@ -1,0 +1,1 @@
+Artículo 117.- Las notificaciones que deban efectuarse conforme al presente Reglamento se harán por carta certificada, sin perjuicio de que el titular o interesado, o su representante legal, concurran personalmente a notificarse.
