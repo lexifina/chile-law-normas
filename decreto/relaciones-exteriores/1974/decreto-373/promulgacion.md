@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese. - Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General, Comandante en Jefe del Ejército, Presidente de la Junta de Gobierno - Ismael Huerta Díaz, Vicealmirante, Ministro de Relaciones Exteriores. - Alberto Spoerer Covarrubias, Coronel de Aviación (S), Ministro de Salud.
+Lo que transcribo a US, para su conocimiento Mario Darrlgrandi Valdés, Director General Administrativo.
