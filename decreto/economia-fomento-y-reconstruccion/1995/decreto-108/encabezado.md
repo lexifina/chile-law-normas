@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 108 exento.- Santiago, 8 de junio de 1995.- Visto: Estos antecedentes, el Oficio N° 11.202-400 de 11 de abril de 1995, del Instituto Nacional de Normalización; lo informado por el señor Superintendente de Electricidad y Combustibles mediante el Ord. N° 1.850 de 23 de Mayo de 1995; el D.F.L. N° 1 de 1988 de Minería; lo dispuesto en los artículos 2° y 3° N° 14 y N° 26 de la Ley N° 18.410; el D.F.L. N° 88 de Hacienda de 1953; lo previsto en el Decreto N° 654 de 1994 del Ministerio del Interior y en la Resolución N° 55 de 1992, de la Contraloría General de la República.
+D e c r e t o:
