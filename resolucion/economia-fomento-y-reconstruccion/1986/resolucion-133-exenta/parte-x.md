@@ -1,0 +1,1 @@
+Desígnase como representante del Ministro de Economía, Fomento y Reconstrucción ante la Comisión Creada por el artículo 11° de la Ley 18.525, de 1986, encargada de investigar la existencia de distorsiones en el precio de las mercancías importadas, al señor Edmundo Lee Ward Cantwell, en calidad de titular y al señor Wally Meza San Martín, en calidad de alterno.
