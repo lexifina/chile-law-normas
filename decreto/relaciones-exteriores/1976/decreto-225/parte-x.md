@@ -1,0 +1,2 @@
+1.- Apruébase la Carta-Convenio suscrita por el Ministerio de Salud Pública, la Universidad de Chile y el Ministerio de Relaciones Exteriores con la Organización Panamericana de la Salud, representada por el Director de la Oficina Sanitaria Panamericana, de fecha 13 de Noviembre de 1975, para llevar a cabo un programa de Tecnología Educacional en Enfermería (AMRO-8770-Chile),
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de la Carta-Convenio a que se refiere el número 1 del presento Decreto.
