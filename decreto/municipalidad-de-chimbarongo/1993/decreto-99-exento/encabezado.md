@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL DE CARGA Y DESCARGA, TRANSITO PEATONAL Y VEHICULAR
+Núm. 99 exento.- Chimbarongo, marzo 05 de 1993.- Considerando: La necesidad de mantener actualizada la Ordenanza Local de Carga y Descarga, Tránsito Peatonal y Vehicular e introducir las modificaciones que se ha estimado pertinentes; y
+Vistos: Las facultades que me confiere la Ley N° 18.695 Orgánica Constitucional de Municipalidades, publicada en el D.O. del día 31.03.88 modificada por la ley N° 19.130 publicada en el D.O. del día 19.03.92; lo establecido en la Ley N° 18.290 y 18.287 sobre Tránsito; la resolución N° 1050/80 de Contraloría General de la República; el acuerdo del H. Concejo Administrativo Comunal, sesión ord. N° 16 de 26 enero de 1993, Decreto:
