@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Apostólica Tierra Santa Mariana de San Fernando", con domicilio en la provincia de Colchagua, Sexta Región del Libertador Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 27 de marzo de 2000 y 3 de abril de 2001, otorgadas ante los Notarios Públicos de San Fernando, don Héctor Villarreal Espinoza, la primera y don Jaime Bernales Valenzuela, la segunda, respectivamente.
