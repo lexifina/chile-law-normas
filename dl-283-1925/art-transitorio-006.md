@@ -1,0 +1,1 @@
+Art. 6.o La presente lei comenzará a rejir desde el 1.o de marzo de 1925 y quedan derogadas las leyes números 3,547, de 10 de setiembre de 1919; 3,656, de 5 de setiembre de 1920; y 3,759, de 25 de febrero de 1921, y todas las demas disposiciones legales que se refieren al Cuerpo de Carabineros.
