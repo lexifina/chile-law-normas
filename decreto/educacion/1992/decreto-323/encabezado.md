@@ -1,0 +1,8 @@
+REVOCA RECONOCIMIENTO OFICIAL Y ELIMINA DEL REGISTRO DE CENTROS DE FORMACION TECNICA A LA INSTITUCION QUE INDICA
+Núm. 323.- Santiago, junio 24 de 1992.- Considerando: Que el Centro de Formación Técnica Centro de Estudios Superiores San Cristóbal de Santiago, ha sido creado y organizado en virtud de las normas contenidas en el DFL No. 24 de 1981, mediante decreto exento No. 262 de 13 de agosto de 1986 y resolución exenta No. 985 de 12 de mayo de 1987. Que, de acuerdo a lo dispuesto en el artículo 83°, inciso 1° de la ley No. 18.962 Orgánica Constitucional de Enseñanza, se encuentra reconocido oficialmente.
+Que, a la fecha, el Centro de Formación Técnica Centro de Estudios Superiores San Cristóbal de Santiago no está realizando actividades académicas, las que se encuentran suspendidas desde el año 1990. En consecuencia, dicho Centro no est cumpliendo con los fines para los cuales fue creado y autorizado a funcionar.
+Que, el Centro de Formación Técnica Centro de Estudios Superiores San Cristóbal de Santiago, ha dejado de otorgar títulos de técnico de nivel superior.
+Que, la institución no se ajustó a lo establecido en el artículo 30° inciso 2° de la ley No. 18.962, dentro del plazo señalado por la misma.
+Que, comunicado el inicio del procedimiento de revocación del reconocimiento oficial a la institución, mediante ordinario No. 06/890 de fecha 20 de mayo de 1992, ésta no formuló descargos en forma oportuna, por lo que procede la adopción de la medida estudiada.
+Visto: Lo dispuesto en la ley No. 18.962 Orgánica Constitucional de Enseñanza, especialmente lo dispuesto en su artículo 70° letras a) y e) y la resolución No. 55 de 1992 de la Contraloría General de la República, dicto el siguiente:
+Decreto:
