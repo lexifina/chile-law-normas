@@ -5,3 +5,15 @@ Dirección : Rengo 538, Ñuñoa
 Teléfono : 2052115
 Marca del taxímetro : EKO MAIKO
 Modelo : EM-700
+Fabricante o proveedor : Electrónica SAM.
+Dirección : Fermín Vivaceta 467.
+Comuna : Santiago.
+Teléfono : 7322422.
+Marca del Taxímetro : SAM.
+Modelo : SC-12
+Fabricante o proveedor : Clinitaxi.
+Dirección : Los Angeles 1749.
+Comuna : Independencia.
+Teléfono : 09-2371568.
+Marca del taxímetro : Clinitaxi.
+Modelo : Metrix FR.
