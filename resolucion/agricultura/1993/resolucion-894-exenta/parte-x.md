@@ -1,0 +1,2 @@
+1.- Derógase la Resolución N° 2007 de 1991, del Servicio Agrícola y Ganadero, que establece el área de control obligatorio de la polilla del brote del pino (Rhyacionia buoliana), extendida al sur de la X Región y al norte de las comunas de Arauco, Nacimiento, Los Angeles, y Santa Bárbara en la VIII Región.
+2.- El contro de plantas de vivero que pudieran portar esta plaga, deberá realizarse en los términos dispuestos por la Resolución N° 1.910 de 1982 que establece normas para los criaderos, viveros y depósito de plantas.
