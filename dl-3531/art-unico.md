@@ -1,0 +1,1 @@
+Artículo único.- Traspásense de la Dirección General de Metro del Ministerio de Obras Públicas a la Dirección General de Obras Públicas del mismo Ministerio para ser asignadas a la Dirección de Vialidad la cantidad de veinticinco mil horas extraordinarias, otorgadas a la primera de las nombradas para el año 1980.
