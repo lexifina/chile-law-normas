@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, como representante del Ministerio de Educación en el Consejo del Arte y la Industria Audiovisual a don Pablo Andrés Mecklenburg Bravo, profesor de Estado, RUT Nº8.968.447-1.
