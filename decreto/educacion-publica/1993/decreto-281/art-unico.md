@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico "La Iglesia de la Comunidad Apóstol Pedro o del Buen Pastor", ubicada en Avenida Carlos Schorr N° 83 de la ciudad de Talca, provincia de Talca, VII Región del Maule.
