@@ -6,5 +6,6 @@ a) El decreto ley N° 32, de 21 de Septiembre pasado y publicado en el Diario Of
 b) Que es conveniente que el mismo Juez que tramite el procedimiento establecido en el decreto ley N° 32, que integrará el Tribunal Especial, sea también quien concurra a la dictación de los fallos, en aquellos departamentos en que no exista Juez del Trabajo, y que, según lo dispuesto en la ley 17.574, lo reemplace el Juez de Letras de Mayor Cuantía del respectivo departamento;
 c) Que es conveniente simplificar el procedimiento de apremio que dispone el artículo 8° del decreto ley N° 32, y
 Teniendo presente:
-Que hasta la fecha no se han constituido los Tribunales Especiales creados por el decreto ley N° 32, La Junta de Gobierno ha acordado dictar el siguiente
+Que hasta la fecha no se han constituido los Tribunales Especiales creados por el decreto ley N° 32,
+La Junta de Gobierno ha acordado dictar el siguiente
 Decreto ley:
