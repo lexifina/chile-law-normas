@@ -1,0 +1,1 @@
+Agrégase en el número 1° de la Resolución Exenta No. 726/86, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, bajo el subtítulo IX Región, a la Municipalidad de Lautaro.
