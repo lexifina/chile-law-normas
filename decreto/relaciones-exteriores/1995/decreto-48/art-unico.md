@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno del Estado de Israel sobre Supresión del Requisito de Visa para Titulares de Pasaportes Diplomáticos, de Servicio, Oficiales y Especiales; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
