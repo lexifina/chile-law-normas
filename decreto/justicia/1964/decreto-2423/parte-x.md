@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Asociación Chilena de Sismología e Ingeniería Antisísmica", "Achisina", con domicilio en Santiago.
+2.o- Apruébense los estatutos por los cuales se ha de regir dicha Asociación en los términos en que dan testimonio las escrituras públicas de fechas veintisiete de Mayo de mil novecientos sesenta y tres y veinte de Julio de mil novecientos sesenta y cuatro otorgadas ante el notario de Santiago don Luis Azócar Alvarez.
