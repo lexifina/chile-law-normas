@@ -1,0 +1,3 @@
+MODIFICA MONTOS DE DERECHOS MUNICIPALES QUE INDICA
+Núm. 23 exento.- Quilicura, 18 de Enero de 1988.- Vistos estos antecedentes: Lo dispuesto en los artículos 41º, 42º, 43º y 609 del Decreto Ley Nº 3.063, Ley de Rentas Municipales; el Decreto Exento Nº 007/86, publicado en Diario Oficial de 24.01.86 que dicta Ordenanza Local sobre Derechos Municipales por Concesiones permisos y servicios; las modificaciones efectuadas mediante Decretos Exentos Nºs. 042 y 255 de 1987; y en uso de las facultades y atribuciones que me otorga el DL 1.289, Ley Orgánica de Municipalidades y Administración Comunal.
+Decreto:
