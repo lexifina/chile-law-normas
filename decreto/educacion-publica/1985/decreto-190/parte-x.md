@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 17 de Abril del presente año, la renuncia voluntaria presentada por don Mariano Augusto Sepúlveda Mattus, RUT. Nº 2.697.937-4, Capitán de Navío, al cargo de Rector de la Academia Superior de Ciencias Pedagógicas de Santiago, cargo otorgado según decreto Nº 154/83.
