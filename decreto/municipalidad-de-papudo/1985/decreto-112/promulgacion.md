@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, transcríbase a las unidades Municipales correspondientes y archívese.- Julio Paredes Pizarro, Alcalde.- Sonia González Valdés, Secretaria Municipal, Subrgte.
