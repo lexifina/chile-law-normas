@@ -1,0 +1,5 @@
+3º) Reemplázase el artículo 8.4. del decreto M.O.P.
+Nº 180, de fecha 3 de Febrero de 1978, por el siguiente:
+"Art. 8.4. Las sociedades anónimas podrán inscribirse siempre que a lo menos uno de sus directores posea la calidad profesional y los años de ejercicio profesional exigidos para las distintas Categorías y Registros.
+Podrán inscribirse también sociedades cuyos socios sean únicamente personas jurídicas, siempre que el uso de la razón social corresponda a lo menos a una persona que posea las condiciones profesionales a que se refiere el inciso anterior, o bien, que cualquiera de dichas personas jurídicas tenga un director, tratándose de sociedades anónimas, o un socio, en el caso de otras sociedades, que posea las condiciones aludidas.
+Si el director, el profesional o el socio mencionados en esta disposición pierden la calidad que permitió inscribirse en las sociedades referidas en este artículo, la inscripción de ellas, como contratistas, se suspenderá hasta que se cumpla nuevamente el requisito. Mientras dure la suspensión, el contratista queda inhabilitado para participar en licitaciones del Ministerio".
