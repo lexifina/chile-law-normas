@@ -1,0 +1,1 @@
+Fíjase los honorarios de la comisión liquidadora de la Cooperativa de Edificación de Viviendas Pedro Aguirre Cerda Limitada, de Puente Alto, en una suma equivalente al 2,5% del monto bruto total liquidado por la comisión.
