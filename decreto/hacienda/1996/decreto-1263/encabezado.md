@@ -1,0 +1,2 @@
+DESIGNA A DON CARLOS ALBERTO MASSAD ABUD COMO GOBERNADOR PROPIETARIO, EN REPRESENTACION DEL GOBIERNO DE CHILE, ANTE EL FONDO MONETARIO INTERNACIONAL Núm. 1.263.- Santiago, 21 de Octubre de 1996.- Vistos: Lo dispuesto en el Decreto Supremo de Hacienda N° 1.155, de 12 de Septiembre de 1996; la Ley N° 8.403; el artículo 38 número 1 del Artículo Primero de la Ley N° 18.840 y el artículo 32 número 10 de la Constitución Política de la República de Chile,
+D e c r e t o:
