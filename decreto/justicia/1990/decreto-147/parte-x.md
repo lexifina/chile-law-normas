@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Carabineros en Retiro de Maipú", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de octubre de 1988 y 27 de noviembre de 1989, otorgadas ante los Notarios Públicos de Maipú, don Oscar A. Oyarzo Labra y don César Salvatierra León, suplente del anterior, respectivamente.
