@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 2.940, DE 1965
+Núm. 455.- Santiago, 25 de Mayo de 1984.- Vistos: Estos antecedentes, y teniendo presente: Lo dispuesto en el Art. IV del Convenio concertado en Santiago el 6 de Noviembre de 1963, entre el Gobierno de Chile y la Organización Europea para la Investigación Astronómica en el Hemisferio Austral, promulgado mediante decreto supremo Nº 18, de 1964, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de fecha 4 de Abril de ese año; el decreto supremo Nº 739, de 1954, del Ministerio de Relaciones Exteriores que promulgó el Convenio concertado entre el Gobierno de Chile y la Comisión Económica para América Latina (CEPAL); el artículo 32 Nº 8 de la Constitución Política del Estado, y
+Considerando
+La necesidad de dictar normas convenientes para el adecuado perfeccionamiento y cabal aplicación del Convenio suscrito en la República de Chile y la Organización Europea para la Investigación Astronómica en el Hemisferio Austral "ESO",
+La necesidad de amparar las actividades científicas que realiza la Organización Europea para la Investigación Astronómica en el Hemisferio Austral "ESO", de acuerdo con el espíritu y texto del Convenio antes mencionado, y
+Las dificultades de orden práctico que han surgido en la aplicación del decreto supremo Nº 2.940, de 26 de Octubre de 1965, del Ministerio de Hacienda, y por lo tanto, la necesidad de aclararlo y adecuarlo a la legislación vigente:
+Decreto:
