@@ -1,0 +1,1 @@
+Artículo único.- Fundado en los considerandos precedentes, libérase del pago de derechos e impuestos que afecten a los sacos importados que se utilicen como continentes de harina de pescado originaria de la provincia de Tarapacá, destinados al consumo en el resto del país.
