@@ -1,0 +1,1 @@
+Apruébase el adjunto Reglamento de Permisos para la Explotación de las Riquezas del Pacífico Sur, dictado en uso de sus atribuciones por la Comisión Permanente de la Conferencia sobre Explotación y Conservación de las Riquezas Marítimas del Pacífico Sur, en la III Reunión de dicha Comisión Permanente verificada en la ciudad de Quito, Ecuador, el 12 de Diciembre de 1955.
