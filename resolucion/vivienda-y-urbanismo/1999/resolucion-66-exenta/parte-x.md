@@ -1,0 +1,2 @@
+1. Déjese sin efecto la resolución exenta Nº 37 de fecha 19/2/1999, de la Seremi Minvu Región de Coquimbo, que dispuso cambios en la distribución de recursos para el llamado a Subsidio Habitacional Extraordinario 2/98, aprobados por resolución exenta Nº 33 de fecha 12/2/1999.
+2. La resolución exenta Nº 33 de fecha 12/2/1999 de la Seremi Minvu Región de Coquimbo, se mantiene vigente en todas sus partes.
