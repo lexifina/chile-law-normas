@@ -1,0 +1,1 @@
+Desígnase, a contar del 1 de agosto de 2004, por un período de dos años a don Juan Pablo Román Rodríguez, como representante del Presidente de la República ante el Consejo de la Editorial Jurídica de Chile.
