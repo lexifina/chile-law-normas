@@ -1,0 +1,1 @@
+Artículo 2º.- La primera diferencia que por concepto de aumento de remuneraciones y pensiones de retiro y montepío, se origine por aplicación del presente D.F.L., se descontará en 6 cuotas mensuales iguales, a contar desde el día 1º de Enero de 1970.
