@@ -1,0 +1,2 @@
+1.- La Empresa de los Ferrocarriles del Estado deberá proceder a practicar un reavalúo general de sus bienes sobre la base del inventario físico.
+2.- El Director General de la Empresa de los Ferrocarriles del Estado podrá disponer que el cometido señalado sea hecho por una Comisión interna designada por éste, o bien contratar en forma externa su ejecución, impartiendo en ambos casos las instrucciones pertinentes para el cabal cumplimiento de lo ordenado,
