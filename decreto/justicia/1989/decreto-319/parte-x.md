@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica La Peña del Horeb", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de mayo y 23 de diciembre de 1988 y 30 de enero de 1989, otorgadas ante los Notarios Públicos de Santiago, don Manuel CP Cammas Montes, interino en la Notaría de don Gustavo Bopp Blu, la primera y don Fernando Opazo Larraín, las restantes.
