@@ -1,0 +1,1 @@
+Desígnase a contar de esta fecha como directores de la Empresa de Ferrocarriles del Estado, a don Carlos Gárate Sánchez y a don Sergio Henríquez Díaz, quienes por razones impostergables de buen servicio deberán asumir de inmediato sus funciones, sin esperar la total tramitación del presente Decreto.
