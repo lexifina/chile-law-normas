@@ -1,0 +1,1 @@
+Artículo noveno: Los beneficios establecidos en este decreto se pondrán a disposición de los becarios, mediante depósitos que se efectuarán en una cuenta personal de ahorro de una institución bancaria que establezca el Consejo de la Beca.
