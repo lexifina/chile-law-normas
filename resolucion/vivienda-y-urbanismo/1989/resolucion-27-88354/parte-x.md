@@ -1,0 +1,1 @@
+Apruébase la Modificación al Plan Regulador Comunal de Zapallar, contenido en el DS No. 189 (V. y U.) del 20 de Noviembre de 1984, la que consta en la Memoria Explicativa, Ordenanza Local y Plano PRCZ - 1.1. que se acompañan.
