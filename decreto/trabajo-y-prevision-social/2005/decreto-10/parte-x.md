@@ -1,0 +1,1 @@
+Acéptase a contar del 1º de febrero de 2005, la renuncia voluntaria que doña Macarena de los Angeles Carvallo Silva, RUT. Nº 9.669.026-6, Grado "C" E.U.S., formula a su cargo de Subsecretaria de Previsión Social.
