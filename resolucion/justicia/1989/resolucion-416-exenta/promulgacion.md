@@ -1,1 +1,0 @@
-Anótese y comuníquese, al Ministerio de Justicia, al Juzgado de Letras de Menores de San Bernardo y al Representante de la Corporación para la Educación, Protección y Desarrollo del Menor "PROMEN" y publíquese en el Diario Oficial.- Oriana Zanzi Gardilcic, Director Nacional Servicio Nacional de Menores.
