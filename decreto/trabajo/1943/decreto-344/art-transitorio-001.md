@@ -1,0 +1,1 @@
+Artículo 1.o Para todos los efectos legales los porcentajes adicionales percibidos por los camareros o garzones desde la vigencia de la ley 7,388, hasta la fecha del presente Reglamento, se calcularán tomando el término medio de lo que perciba el garzón en los primeros treinta días de vigencia del presente Reglamento.
