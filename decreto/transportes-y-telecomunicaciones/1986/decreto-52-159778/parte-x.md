@@ -1,0 +1,4 @@
+1°.- Acéptase a contar del 01 de Mayo de 1986, la renuncia voluntaria que a su cargo formula como Director y Delegado de Gobierno ante la Empresa de los Ferrocarriles del Estado, el Brigadier de Ejército, Ingeniero Politécnico Militar (IPM), don Jorge Augusto Correa Gatica, RUN. 3.240.485-5.
+2°.- Desígnase a contar de igual fecha en el cargo de Director de la Empresa de los Ferrocarriles del Estado, al Brigadier General don Jaime Estrada Leigh, RUN. 2.490.155-6, y desígnasele, al mismo tiempo como Delegado de Gobierno ante la misma, en representación de S.E. el Presidente de la República.
+3°.- Por razones impostergables de buen servicio, la persona nombrada asumirá de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
+4°.- El Brigadier General Estrada Leigh, deberá rendir fianza.
