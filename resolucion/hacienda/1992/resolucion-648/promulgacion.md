@@ -1,1 +1,0 @@
-Anótese, comuníquese y notífiquese y publíquese.- Por orden del Director, José I. Carrasco Cruces, Director Regional(s). Lo que transcribo a Ud., para su conocimiento y demás fines.- Yolanda Toledo Rivera, Secretaria Regional.
