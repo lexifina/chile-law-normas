@@ -1,0 +1,2 @@
+Por resolución exenta de Educación Nº 4.075, de 6 de mayo de 1999, se ha aprobado al Colegio Saint Gabriel's School de Santiago, un plan de estudio para los cursos de 1º a 4º año de Enseñanza Media, el que se aplicará a partir del año escolar 1999, de acuerdo a la gradualidad establecida en el decreto supremo de Educación Nº 220, de 1998.
+Además, se aprueban programas de estudio para los cursos y subsectores que se indican en la presente resolución, incluyendo los de Bachillerato Internacional.
