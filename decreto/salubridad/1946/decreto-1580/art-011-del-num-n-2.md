@@ -1,0 +1,1 @@
+Artículo 11. Cuando una zona del territorio se encuentre amenazada o en estado de epidemia, las jefaturas sanitarias provinciales podrán dictar todas las medidas de control que se estimen necesarias, en relación con estos espectáculos públicos.
