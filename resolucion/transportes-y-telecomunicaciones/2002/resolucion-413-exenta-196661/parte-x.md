@@ -16,4 +16,4 @@ h. Potencia igual o mayor a 10 watt.
 4. La luz proyectada debe ser amarilla o anaranjada.
 5. La instalación eléctrica y todos sus componentes deben ser herméticos, no expuestos y considerar todas las medidas de seguridad que minimicen los riesgos de accidentes por el uso de la luz.
 6. El interruptor de encendido debe encontrarse en la cabina de conducción y debe ser independiente de todo otro dispositivo eléctrico o electrónico.
-7. La presente resolución regirá a contar del 1 de junio de 2002.
+7. La presente resolución regirá a contar del 1 de septiembre de 2002.
