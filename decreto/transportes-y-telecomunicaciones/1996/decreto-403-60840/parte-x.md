@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia desde el 22 de noviembre de 1996, de don Sergio González Tagle, al cargo de Presidente del Directorio de la Empresa de Ferrocarriles del Estado.
+2.- Desígnase desde el 2 de enero de 1997 Presidente del Directorio de la Empresa de Ferrocarriles del Estado a don Hugo Trivelli Oyarzún, quien por razones de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente Decreto.
