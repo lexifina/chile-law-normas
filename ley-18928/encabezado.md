@@ -1,0 +1,5 @@
+FIJA NORMAS SOBRE ADQUISICIONES Y ENAJENACIONES DE
+BIENES CORPORALES E INCORPORALES MUEBLES Y SERVICIOS DE
+LAS FUERZAS ARMADAS
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de Ley
