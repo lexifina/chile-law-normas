@@ -1,0 +1,1 @@
+Artículo 3°.- Para el cálculo de las indemnizaciones de los trabajadores con contrato de trabajo vigente a la fecha que entre en vigor esta ley y que hubieren sido contratados con anterioridad al 1° de marzo de 1981, no se considerará el incremento o factor previsional establecido para las remuneraciones por el decreto ley N° 3.501, de 1980.
