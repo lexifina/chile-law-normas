@@ -1,0 +1,3 @@
+1.- Modifícase las concesiones de servicio público telefónico, otorgadas mediante decretos supremos identificados en letra d) de los vistos, a la empresa Gilat To Home S.A., RUT Nº 96.722.730-7, en el sentido que su nuevo titular es la empresa Rural Telecommunications Chile S.A., RUT Nº96.956.550-1, ambas sociedades con domicilio en Lo Echevers Nº891, módulo A-6, comuna de Quilicura, Región Metropolitana.
+2.- La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+3.- Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
