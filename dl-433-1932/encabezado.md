@@ -1,0 +1,1 @@
+Fondos para atender al pago de las gratificaciones por cambio de guarnición del personal de Carabineros Núm. 433.- Santiago, 13 de Agosto de 1932.- Vistos estos antecedentes, he acordado y dicto el siguiente Decreto-ley:
