@@ -1,0 +1,1 @@
+Art. III. - Irremisiblemente será fusilada aquella persona, a quien se le justificare la ocultacion, cooperacion a ella, o que no se descubriere a la comision de que se hablará en el artículo siguiente.
