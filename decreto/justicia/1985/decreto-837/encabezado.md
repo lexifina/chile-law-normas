@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CLUB DEPORTIVO CABILDO", DE PETORCA
+Santiago, 06 de Septiembre de 1985.- Hoy se decretó lo que sigue:
+Núm. 837.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo No 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de Marzo de 1979, y en el Decreto Supremo No.
+1.448, de 05 de Noviembre de 1981, y sus modificaciones, y lo informado por la Dirección General de Deportes y Recreación y por el Alcalde de la I. Municipalidad de Cabildo,
+Decreto:
