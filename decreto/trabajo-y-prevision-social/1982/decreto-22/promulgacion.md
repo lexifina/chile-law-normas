@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General del Ejército, Presidente de República.- Miguel Kast Rist, Ministro del Trabajo y Previsión Social.- Roberto Verdugo Gormaz, Ministro de Economía, Fomento y Reconstrucción subrogante.
+Lo que transcribo a U. para su conocimiento. Saluda a U.- Alfonso Serrano Spoerer, Subsecretario de Previsión Social.
