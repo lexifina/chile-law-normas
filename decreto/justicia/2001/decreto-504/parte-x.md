@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para el Desarrollo de las Ciencias de la Salud de la Universidad de Santiago de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de agosto de 2000 y 5 de abril de 2001, otorgadas ante los Notarios Públicos de Santiago, don Aliro Veloso Muñoz y don Alberto Mozó Aguilar, respectivamente.
