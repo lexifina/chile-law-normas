@@ -1,0 +1,1 @@
+Artículo primero: Otórgase a la Comercial Ecotal Limitada, rol único tributario N° 78.641.960-3, una concesión provisional para el servicio público de distribución de gas de red en la ciudad de Talca.
