@@ -1,11 +1,12 @@
 Art. 24º Derechos municipales por servicios prestados en el Cementerio Municipal serán los siguientes:
 1. Venta de terrenos para construcción de
 Bóvedas y Mausoleos, por m2 5 UTM
-2. Arriendo Nichos por 10 años:
-a) Primera Corrida 5 UTM
-b) Segunda y Tercera Corrida 8 UTM
-c) Cuarta Corrida 6 UTM
-d) Quinta Corrida 3 UTM
+2. Arriendo nichos por 10 años:
+M. DE NANCAGUA
+a) Primera corrida 4 U.T.M.
+b) Segunda corrida 8 U.T.M.
+c) Cuarta corrida 5 U.T.M.
+d) Quinta corrida 2 U.T.M.
 3. Arriendo de Nichos por 5 años 50% de lo indicado en
 punto Nº 2
 4. Arriendo de Nichos por 15 años 150% de lo indicado
@@ -60,9 +61,12 @@ c) Mausoleos de familias 150 UTM
 21. Permisos para confección de jardineras
 en sepulturas 15% UTM
 22. Permisos no consultados, diario 10% UTM
-23. Todos aquellos casos de personas indigentes
-que fallezcan, serán evaluados por la
-Dirección de Desarrollo Comunitario,
-emitiendo un informe social de su situación.
+23. Todos aquellos casos de personas indigentes que fallezcan, serán evaluados por la Dirección de Desarrollo Comunitario, emitiendo un informe social de su situación.
 El beneficio a conceder será la asignación
 de un nicho de la Quinta Corrida. Exento
+24. Nuevos nichos párvulos y de restos
+a perpetuidad: 16 U.T.M. M. DE NANCAGUA
+25. Derecho inviolabilidad nuevos nichos
+y nuevas sepulturas perpetuas: 4 U.T.M.
+26. Las sepulturas del patio de acceso al
+cementerio tendrá el carácter de perpetuo.

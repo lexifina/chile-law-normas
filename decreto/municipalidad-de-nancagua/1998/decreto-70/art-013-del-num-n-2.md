@@ -10,23 +10,13 @@ o fracción 1 UTM
 o fracción 25% UTM
 6. Promociones de casas comerciales no instaladas
 en la Comuna, por día o fracción 3 UTM
-7. Autorización especial transitoria para expendio
-de bebidas alcohólicas en fuentes de soda,
-fondas u otros establecimientos de comercio,
-según art. 159 de la Ley Nº 17.105, por
+7. Autorización especial transitoria para expendio de bebidas alcohólicas en fuentes de soda, fondas u otros establecimientos de comercio, según art. 159 de la Ley Nº 17.105, por
 día de funcionamiento 1 UTM
-8. Autorización transitoria para expendio de bebidas
-alcohólicas en Juntas de Vecinos y otras
-organizaciones comunitarias, clubes deportivos,
-sociales y demás instituciones que no
-persigan fines de lucro, por día de funcionamiento 50% UTM
-9. Puestos de frutas, verduras y helados por
-temporada de verano, por mes o fracción
+8. Autorización transitoria para expendio de bebidas alcohólicas en Juntas de Vecinos y otras organizaciones comunitarias, clubes deportivos, sociales y demás instituciones que no persigan fines de lucro, por día de funcionamiento 50% UTM 9. Puestos de frutas, verduras y helados por temporada de verano, por mes o fracción
 (fijando el Concejo Municipal su zonificación) 50% UTM
 10. Puestos de ventas especiales, autorizados por
 el Concejo Municipal, por mes o fracción 40% UTM
-11. Ferias artesanales, juguetes de Navidad, de
-libros, de vestuario, promocionales y similares,
+11. Ferias artesanales, juguetes de Navidad, de libros, de vestuario, promocionales y similares,
 por semana o fracción. 50% UTM
 12. Puestos de ventas que se instalen en el
 desarrollo de la Semana Nancagüina y otro
@@ -46,3 +36,4 @@ festividades patrias 1 UTM
 distinto a festividades patrias 50% UTM
 21. Reuniones de bailes sociales, carreras, torneos
 y otros, por día 10% UTM
+El pago de patentes para el comercio establecido se realizará en tres cuotas durante el transcurso del M. DE NANCAGUA año y para el comerciante de la Feria libre se realizará en cuatro cuotas anuales, dos semestrales. Las fechas de pago las determinará el Depto. de Administración y Finanzas.
