@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 1 de febrero de 2002 a doña Josefina Patricia Durán González, RUT 6.436.141-4, Profesional grado 11° EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías con jurisdicción en todas las comunas de las provincias de Aysén, General Carrera, Capitán Prat y Coyhaique.
