@@ -1,0 +1,1 @@
+Artículo 5.o En caso de reclamación por parte del empresario o de su representante, el pago hecho se considerará como depósito en garantía. La reclamación se interpondrá junto con hacer dicho depósito, y la Dirección resolverá definitivamente dentro de los quince (15) días siguientes.
