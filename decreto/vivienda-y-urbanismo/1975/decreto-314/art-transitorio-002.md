@@ -1,1 +1,0 @@
-Artículo 2º.- En los casos que este Reglamento hace mención a los Intendentes Regionales y Gobernadores Provinciales, se entenderá que se refiere a los Intendentes y Gobernadores, respectivamente, en tanto en la región o provincia no esté funcionando la regionalización.

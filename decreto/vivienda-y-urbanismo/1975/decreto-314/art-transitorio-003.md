@@ -1,2 +1,0 @@
-Artículo 3º.- Las menciones a las Secretarías Regionales o Metropolitana del Ministerio de la Vivienda y Urbanismo contenidas en el presente Reglamento, en tanto éstas no estén creadas, se entenderán referidas a las Delegaciones o al Ministerio de la Vivienda y Urbanismo, respectivamente.
-El cargo de Secretario Regional o Metropolitano, será servido por la persona nombrada en tal función o, en su defecto, por la que designe el Ministro de la Vivienda y Urbanismo.
