@@ -1,0 +1,1 @@
+Artículo 1°. Las pensiones otorgadas durante la vigencia de la ley N° 10,662, se reliquidarán a partir de la fecha de vigencia de la presente ley, de acuerdo con las normas establecidas en el N° 4 del artículo 1° de esta ley, sobre cálculo del sueldo base.
