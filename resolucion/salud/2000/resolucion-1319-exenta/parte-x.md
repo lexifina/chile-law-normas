@@ -6,6 +6,7 @@ Tiamina (mg) 0,28
 Riboflavina (mg) 0,32
 Vitamina B6 (mg) 0,4
 Acido Fólico, (mg) 0,04
-Vitamina B12, (mg) 0,002
+Vitamina B12, (mg) 0,0002
 Hierro, (mg) 2,8
 Zinc, (mg) 3,0
+Niacina 3,6 mg.
