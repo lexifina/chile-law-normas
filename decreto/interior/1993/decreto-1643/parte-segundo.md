@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase al Sr. Alcalde de la I. Municipalidad de Estación Central, para usar privativamente en el desempeño de las funciones inherentes a su cargo el vehículo antes individualizado, el que podrá ser guardado en su domicilio una vez finalizada la jornada de trabajo.
