@@ -1,0 +1,3 @@
+AUTORIZA EMPLEO DE EQUIPOS DE LOS SERVICIOS DE MEDICINA PREVENTIVA DE LAS FUERZAS ARMADAS EN FINALIDADES DE MEDICINA CURATIVA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente:
+Proyecto de ley:
