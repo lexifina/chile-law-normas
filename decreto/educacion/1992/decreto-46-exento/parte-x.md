@@ -1,6 +1,0 @@
-Por Decreto Exento No. 46 de fecha 25 de febrero de 1992 del Ministerio de Educación, se concedió el reconocimiento oficial al Instituto Profesional ITES inscrito en el Registro de Institutos Profesionales bajo el No. 84 del año 1990, organizado por la So ciedad García y Silva Ltda., cuyo domicilio es la ciudad de Viña del Mar.
-El Instituto Profesional ITES comenzará sus actividades académicas en su sede de Viña del Mar, impartiendo las siguientes carreras conducentes a los títulos profesionales y técnicos de nivel superior que se indican:
-- Diseño Gráfico, conducente al título profesional de Diseñador Gráfico.
-- Ingeniería de Ejecución en Administración de Empresas, conducente al título profesional de Ingeniero de Ejecución en Administración de Empresas.
-- Traducción e Interpretación Inglés-Español-Inglés, conducente al título profesional de Traductor e Intérprete Inglés-Español-Inglés y a la correspondiente salida intermedia conducente al título técnico de nivel superior de Traductor Inglés-Español-Inglés.
-El Instituto Profesional ITES podrá iniciar sus actividades docentes a contar del año 1992 y corresponderá al Consejo Superior de Educación la verificación progresiva de su desarrollo institucional.
