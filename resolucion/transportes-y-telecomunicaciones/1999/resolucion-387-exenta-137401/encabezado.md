@@ -1,5 +1,6 @@
 AMPLIA HORARIO DE RESTRICCION VEHICULAR Y DISPONE DIGITOS ADICIONALES QUE INDICA PARA LOS DIAS SABADO 5 DE JUNIO Y DOMINGO 6 DE JUNIO DE 1999
-Núm. 387 exenta.- Santiago, 4 de junio de 1999.- Visto: Lo dispuesto en los artículos Nº 1º y 19º Nº 8 de la Constitución Política de la República de Chile, la ley 19.300, de Bases Generales del Medio Ambiente; los artículos Nºs. 113 y 118 de la ley Nº18.290; los decretos supremos Nº 16 y Nº 59 de 1998, del Ministerio Secretaría General de la Presidencia; la resolución Nº 59 de 1985, del Ministerio de Transportes y Telecomunicaciones; y
+Núm. 387 exenta.- Santiago, 4 de junio de 1999.-
+Visto: Lo dispuesto en los artículos Nº 1º y 19º Nº 8 de la Constitución Política de la República de Chile, la ley 19.300, de Bases Generales del Medio Ambiente; los artículos Nºs. 113 y 118 de la ley Nº18.290; los decretos supremos Nº 16 y Nº 59 de 1998, del Ministerio Secretaría General de la Presidencia; la resolución Nº 59 de 1985, del Ministerio de Transportes y Telecomunicaciones; y
 Considerando:
 1º La necesidad de controlar el aumento de la contaminación atmosférica, provocado en parte importante, por los vehículos motorizados que circulan por las vías de la provincia de Santiago y de las comunas de San Bernardo y Puente Alto;
 2º La necesidad de dar cumplimiento al Plan Operacional para enfrentar Episodios Críticos de Contaminación, contenido en el Plan de Prevención y Descontaminación Atmosférica de la Región Metropolitana, establecido para los períodos de Alerta,
