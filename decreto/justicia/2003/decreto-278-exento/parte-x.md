@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Educativo Crecer", que podrá usar también el nombre "O.N.G. Cedec", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 11195/2002, con fecha 9 de julio de 2002, ante el Notario Público de Santiago, don Patricio Zaldívar Mackenna.
