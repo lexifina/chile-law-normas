@@ -1,0 +1,1 @@
+ARTICULO UNICO. Desde la fecha de la promulgacion de esta lei, la pension que disfrutará el sarjento mayor graduado de Ejército don Clodomiro Hurtado, será igual a la que le correspondería si se hubiera retirado actualmente del Ejército en el empleo de sarjento mayor efectivo.
