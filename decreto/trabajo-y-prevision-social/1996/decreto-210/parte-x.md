@@ -1,7 +1,6 @@
 1. Apruébase el siguiente Programa del Fondo Unico de Prestaciones Familiares y Subsidios de Cesantía para el ejercicio del año 1997.
 2. De acuerdo con el artículo 21º del D.F.L. Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social, el Fondo Unico de Prestaciones Familiares y Subsidios de Cesantía se financiará exclusivamente con los aportes fiscales contemplados en la Ley de Presupuestos.
-3. Los montos de la asignación familiar para el año 1997, serán los establecidos en el artículo 3º de la Ley Nº 19.457.
-4. Los recursos para gastos de administración para el año 1997, serán los siguientes, para las instituciones que se indican:
+3. Los montos de la asignación familiar para el año 1997, serán los establecidos en el artículo 3º de la Ley Nº 19.457. 4. Los recursos para gastos de administración para el año 1997, serán los siguientes, para las instituciones que se indican:
 (miles de pesos)
 - Instituto de Normalización Previsional 120
 - Cajas de Compensación de Asignación
@@ -88,6 +87,10 @@ Servicio de Salud Metropolitano Sur-Oriente 322.940
 Servicio de Salud Metropolitano Oriente 869.400
 Servicio de Salud Metropolitano Norte 299.830
 Servicio de Salud Metropolitano Occidente 219.460
+Servicio de Salud Concepción 198.880
+Servicio de Salud Arauco 49.720 D.O.17.04.1997
+Servicio de Salud Araucanía Norte 47.067
+Servicio de Salud Araucanía Sur 187.967
 Instituto de Salud Pública 10.200
 Servicio de Salud de Arica 103.550
 Servicio de Salud de Iquique 142.820
@@ -100,11 +103,11 @@ Servicio de Salud de San Felipe-Los Andes 182.950
 Servicio de Salud del Libertador General Bernardo
 O'Higgins 301.700
 Servicio de Salud del Maule 300.900
-Servicio de Salud de Concepción-Arauco 271.200
+Servicio de Salud de Concepción-Arauco 248.600
 Servicio de Salud de Talcahuano 106.350
 Servicio de Salud de Ñuble 133.400
 Servicio de Salud de Bío-Bío 126.190
-Servicio de Salud de La Araucanía 256.400
+Servicio de Salud de La Araucanía 235.034
 Servicio de Salud de Valdivia 115.750
 Servicio de Salud de Osorno 53.500
 Servicio de Salud de Llanquihue-Chiloé-Palena 152.100
@@ -123,7 +126,8 @@ Universidad de La Frontera 11.760
 Universidad de Los Lagos 5.880
 Universidad de Magallanes 1.950
 Universidad de Talca 3.960
-Universidad Metropolitana de Ciencias de la Educación 11.280
+Universidad Metropolitana de Ciencias de la
+Educación 11.280
 Universidad Playa Ancha de Ciencias de la Educación 7.420
 Asociación Chilena de Seguridad 122.440
 Mutual de Seguridad de la Cámara Chilena de la
@@ -142,7 +146,8 @@ A.F.P. Bansander S.A. 1.200
 A.F.P. Fomenta S.A. 1.200
 A.F.P. Qualitas S.A. 1.800
 A.F.P. Aporta S.A. 1.200
-Le Mans Desarrollo, Compañía de Seguros de Vida S.A. 42.000
+Le Mans Desarrollo, Compañía de Seguros de
+Vida S.A 42.000
 Aetna Chile Seguros de Vida S.A. 116.860
 Compañía de Seguros de Vida La Construcción S.A. 150.530
 Compañía de Seguros de Vida Consorcio Nacional
@@ -159,7 +164,8 @@ Renta Nacional Compañía de Seguros de Vida S.A. 85.540
 I.S.E. Compañía de Seguros de Vida S.A. 38.570
 Cruz Blanca Seguros de Vida S.A. 62.400
 Compañía de Seguros de Vida Santander S.A. 280.180
-Compañía de Pensiones, Compañía de Seguros de Vida S.A. 81.120
+Compañía de Pensiones, Compañía de Seguros
+de Vida S.A. 81.120
 UAP Seguros de Vida (Chile) S.A. 16.800
 Banrenta Compañía de Seguros de Vida S.A. 88.200
 Convida, Compañía de Seguros de Vida S.A. 47.960
