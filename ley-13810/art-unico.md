@@ -1,0 +1,1 @@
+"Artículo único. Reemplázase en el inciso primero de la ley N.o 12,649, las frases "a la suma de $ 35.000 mensuales", por la siguiente: "en la suma de $ 35.000 mensuales", y "calculado a base de esta cantidad" por la siguiente: "calculado a base de su pensión total"."
