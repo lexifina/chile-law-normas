@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional del Salitre", con domicilio en la Provincia de Tocopilla, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 11 de Diciembre de 1987, 03 de Enero de 1991 y 02 de Marzo de 1992, otorgadas ante el Notario Público de Tocopilla, doña Drina Medar Araya; de Antofagasta, doña Elvira Mary Brady Roche y de Santiago, don Juan Ricardo San Martín Urrejola, respectivamente.
