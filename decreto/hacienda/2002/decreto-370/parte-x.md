@@ -1,0 +1,3 @@
+Déjanse sin efecto las designaciones como
+representantes del Presidente de la República de don
+Arturo Larraín Morandé, en calidad de titular y de don Leopoldo Salgado Aponte, como suplente del titular don Archival Hughes Montealegre, en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Valparaíso, efectuadas por decreto supremo de Hacienda Nº 1.061, de 1º de diciembre de 1989, publicado en el Diario Oficial de 16 de enero de 1990, designándose en su reemplazo, respectivamente, a los arquitectos don Fernando José Senerman Mandel, RUT Nº 6.498.791-7 y a doña Mitzi Rojas Muñoz, RUT Nº 7.325.387-K.
