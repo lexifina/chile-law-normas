@@ -1,0 +1,1 @@
+Artículo 17º: Las rendiciones de cuenta deberán detallarse en un formulario especial elaborado por la Dirección de Administración y Finanzas de la Municipalidad, al cual deberán adjuntarse la documentación original que respalde los gastos efectuados, debidamente ordenados.

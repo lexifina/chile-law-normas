@@ -1,0 +1,1 @@
+Artículo 11º: Las subvenciones aprobadas se otorgarán a partir del mes de enero del año siguiente, de acuerdo a la disponibilidad financiera, deberá elaborar el flujo de caja la Secretaría de Planificación.
