@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo único del decreto supremo exento de Educación No. 126, de 1984, en el sentido de sustituir la denominación de la Escuela Básica F No. 340 de Agua Santa, Viña del Mar, comuna Viña del Mar, provincia de Valparaíso, V Región de Valparaíso, "Villa Agua Santa" por "Colegio Hermanos Clark".
