@@ -1,0 +1,1 @@
+Artículo 1°- Las referencias que las leyes y otras normas vigentes hacen a la Dirección de Deportes del Estado se entenderán referidas, a partir de esta ley, a la Dirección General de Deportes y Recreación.
