@@ -1,0 +1,1 @@
+Artículo único: Desígnase a don Alberto Koch Sologuren como representante del Presidente de la República ante la Junta Directiva de la Universidad de Tarapacá, cargo vacante por fallecimiento de don Luis Beretta Porcel (Q.E.P.D.), a cuya función se pone término por este decreto.
