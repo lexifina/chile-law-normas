@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo N° 3.749, del 28 de Septiembre de 1996, en la parte pertinente al segundo apellido del señor Ministro Secretario General de la Presidencia el cual debe decir, don Juan Villarzú Rohde, y no como se señala en el citado Decreto.
