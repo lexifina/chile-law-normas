@@ -1,0 +1,7 @@
+DISPONE LA APLICACION Y CUMPLIMIENTO DE LA DECISION N.o 56 DE LA COMISION DEL ACUERDO DE CARTAGENA
+Santiago, 13 de Noviembre de 1975.- Hoy se decretó lo que sigue:
+Núm. 1.255.- Considerando: Que el decreto del Ministerio de Relaciones Exteriores N.o 269, de 1961, puso en aplicación en nuestro país el Tratado de Montevideo suscrito junto con los demás Países Miembros de ALALC, y que el decreto del Ministerio de Relaciones Exteriores N.o 428, de 1969, puso en aplicación en Chile el Acuerdo de Cartagena, suscrito ese mismo año junto con Bolivia, Colombia, Ecuador, Perú y últimamente Venezuela;
+Que el Acuerdo de Cartagena persigue, para la realización de sus objetivos, obtener la integración física de la Subregión para lo que la posibilidad de realizar transporte internacional por carretera envuelve una importancia especial;
+Que la Comisión, órgano máximo del Acuerdo de Cartagena, dictó la decisión N.o 56, que aprobó un convenio subregional para favorecer el transporte internacional por carretera;
+Vistos: Lo dispuesto en los decretos leyes N.os 1 y 128, de 1973; 247 y 527, de 1974, dictados por la H. Junta de Gobierno; el decreto del Ministerio de Relaciones Exteriores N.o 269, de 1961, que puso en aplicación interna el Tratado de Montevideo; el decreto del Ministerio de Relaciones Exteriores número 428, de 1969, que puso en aplicación en nuestro país el Acuerdo de Cartagena, y la decisión N.o 56, de la Comisión del Acuerdo de Cartagena, la H. Junta de Gobierno ha acordado dictar el siguiente
+Decreto ley:
