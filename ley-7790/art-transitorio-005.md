@@ -1,0 +1,1 @@
+Artículo 5.° - Los empleados a sueldo y comisión solamente, que actualmente tengan declaración hecha, podrán hacer de inmediato una nueva, conforme a lo que dispone el inciso primero de la letra e) del artículo 4.°
