@@ -1,0 +1,1 @@
+Artículo 4.3.12. En los locales en que se manipule, expenda o almacene productos inflamables, la Dirección de Obras Municipales, previo al otorgamiento de la patente respectiva deberá exigir la colocación de dispositivos adecuados contra incendio.

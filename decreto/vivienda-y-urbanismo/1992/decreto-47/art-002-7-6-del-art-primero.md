@@ -1,0 +1,1 @@
+Artículo 2.7.6. Todos los propietarios están obligados a revocar, limpiar o pintar las fachadas de sus casas y las medianeras que hayan quedado al descubierto, siempre que, como medida de ornato lo ordene la autoridad local.

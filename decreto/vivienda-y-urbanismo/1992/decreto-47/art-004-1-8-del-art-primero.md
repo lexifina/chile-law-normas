@@ -1,0 +1,1 @@
+Artículo 4.1.8. Las disposiciones de la presente Ordenanza no excluyen el cumplimiento de las normas sanitarias dictadas por la autoridad correspondiente en virtud de lo dispuesto en el Código Sanitario.

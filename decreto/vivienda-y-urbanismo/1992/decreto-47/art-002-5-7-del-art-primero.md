@@ -1,0 +1,1 @@
+Artículo 2.5.7. Los ochavos se podrán suprimir en el caso de que se establezcan obligatoriamente jardines entre la vía pública y el edificio o se trate del cruce de avenidas o de éstas con calles de 15 o más metros de ancho.

@@ -1,0 +1,1 @@
+Artículo 5.7.2. Los cimientos tendrán la superficie necesaria para que la presión máxima sobre el terreno no exceda del valor admisible, según la norma oficial correspondiente y, a falta de ésta, de acuerdo con la calidad del terreno.

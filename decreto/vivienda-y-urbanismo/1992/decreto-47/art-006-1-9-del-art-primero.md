@@ -1,0 +1,1 @@
+Artículo 6.1.9. Todas las instalaciones mecánicas, tales como ascensores, bombas elevadoras de agua, que produzcan ruidos molestos a los moradores del edificio, deberán consultar la aislación acústica necesaria y los dispositivos especiales que impidan las trepidaciones.

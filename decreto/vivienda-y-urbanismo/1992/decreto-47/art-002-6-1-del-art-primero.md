@@ -1,0 +1,2 @@
+Artículo 2.6.1. El agrupamiento de los edificios se determinará en los Planes Reguladores Comunales y estará destinado a definir las alternativas de emplazamiento de éstos dentro de un predio, cautelando que no se afecte el asoleamiento y privacidad de los predios adyacentes.
+Para los fines previstos en el inciso anterior, se podrán distinguir tres tipos de agrupamiento: edificación aislada, edificación continua y edificación pareada.

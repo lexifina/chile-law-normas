@@ -1,0 +1,8 @@
+Artículo 5.1.5. La superficie total construida de cualquier edificio o unidad de vivienda, oficina, local, entre otros, será el resultado de sumar las siguientes superficies parciales:
+1. El 100% de la superficie interior cubierta y lateralmente cerrada en forma total, medida en obra gruesa por el perímetro exterior de la edificación.
+En el caso de edificaciones pareadas o continuas acogidas o no a la Ley de Propiedad Horizontal, se medirá por el eje de los muros medianeros, inclusive los que deslindan con los espacios comunes.
+En el caso de muros inclinados, la superficie será el área cerrada por una altura de 1,60 m, medida en forma perpendicular al respectivo piso terminado.
+En el caso de escaleras, se descontará la superficie correspondiente a la escotilla por una sola vez.
+2. El 50% de la superficie cubierta y lateralmente abierta por 1 lado; o abierta por 2 lados convergentes a un pilar.
+3. El 100% de la parte que proporcionalmente corresponde al respectivo departamento, oficina o local de un edificio, en el prorrateo de la superficie edificada, que es bien común según el artículo 111 de la Ley General de Urbanismo y Construcciones, siempre que esa parte sea igual o superior al 20% de la superficie del respectivo departamento, oficina o local. En los casos en que dicho porcentaje no exceda ese 20%, la parte que le corresponde al respectivo departamento, oficina o local no será computada.
+Tampoco se computará la superficie cubierta y lateralmente abierta por 2 o más lados contiguos y sin ningún pilar en esta superficie ni en el perímetro de los lados abiertos; o descubierta en más de un 50% de la superficie y lateralmente abierta por uno o más lados.
