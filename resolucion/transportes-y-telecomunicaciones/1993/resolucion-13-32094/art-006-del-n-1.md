@@ -1,0 +1,1 @@
+Art. 6° Cuando las cargas cambien su condición de embalaje o presentación durante el proceso que abarca de la recepción al despacho, tanto en el embarque como en el desembarque, se le aplicará la tarifa de porteo que resulte de promediar las tarifas correspondientes de ambas condiciones de presentación.
