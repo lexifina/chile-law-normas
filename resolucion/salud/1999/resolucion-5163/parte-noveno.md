@@ -1,0 +1,1 @@
+Artículo noveno.- El incumplimiento a las disposiciones contempladas en esta resolución, será sancionado por la autoridad sanitaria, en forma y con arreglo al procedimiento establecido en el Libro Décimo del Código Sanitario.
