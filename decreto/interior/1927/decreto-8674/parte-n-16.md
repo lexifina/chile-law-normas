@@ -1,0 +1,1 @@
+16. A los empleados reincorporados al servicio público se les exigirá para jubilar o retirarse, haber permanecido en servicio activo, cinco años a lo menos, contados desde la fecha de su reincorporación, además de los requisitos establecidos en las leyes generales de jubilación o de retiro.

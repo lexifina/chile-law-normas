@@ -1,0 +1,1 @@
+7.o Todo empleo civil es incompatible con los cargos de representación electiva, como Senador, como Diputado o Municipal, salvo lo dispuesto en el artículo 29 de la Constitución Política. Dichos empleos serán igualmente incompatibles entre sí y con los municipales, excepto con las funciones o comisiones de la educación pública.

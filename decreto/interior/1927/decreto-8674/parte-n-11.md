@@ -1,0 +1,1 @@
+11. El jefe de cada servicio u oficina, llevará una hoja de vida de los empleados de su dependencia, en la cual se consignarán las faltas de disciplina y todos los datos y hechos que puedan influir en la carrera del empleado.
