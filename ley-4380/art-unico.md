@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, a doña Ester Erazo, viuda del guardafaro de segunda clase, don Martín Díaz, muerto en acto del servicio, y sus hijos menores, una pensión mensual de cincuenta pesos, de que disfrutarán, en conformidad a la Ley de Montepío Militar.
