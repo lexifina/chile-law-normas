@@ -1,0 +1,2 @@
+Establécese, a contar de la fecha de publicación en el Diario Oficial del presente decreto, una sobretasa arancelaria provisoria de 5% sobre el valor aduanero en la importación de maíz, que se clasifica en la Subposición arancelaria 1005.9000.
+Lo dispuesto en este decreto regirá hasta la fecha en que se adopte la resolución definitiva, conforme lo establecido en el inciso sexto del artículo 11 de la Ley N° 18.525.
