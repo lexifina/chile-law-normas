@@ -1,0 +1,1 @@
+Artículo único: Delégase en el Ministro de Economía, Fomento y Reconstrucción la facultad de suscribir, bajo la fórmula ''Por Orden del Presidente de la República'', los decretos supremos de nombramientos, petición de renuncia y aceptación de renuncia de funcionarios del Escalafón de Directivos Superiores de la Planta de Personal de la Empresa de Abastecimiento de Zonas Aisladas.
