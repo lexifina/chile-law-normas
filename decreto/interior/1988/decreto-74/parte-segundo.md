@@ -1,0 +1,1 @@
+Artículo segundo.- La facultad para firmar que se delega por el presente decreto, no obstará a que las citadas materias sean objeto de decretos suscritos por el Presidente de la República en los casos que estime necesario.
