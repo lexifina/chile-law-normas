@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 90 exenta.- Santiago, 21 de marzo de 2002.- Visto: Estos antecedentes; los oficios Nº 17608-300, de fecha 03.12.01; 17617-300, de fecha 06.12.01; Nº 3000-0002, de fecha 09.01.02; 3000-0007-2002, de fecha 09.01.02; 3000 - 0020-2002 de fecha 16.01.02.; 3000-0021-2002, de fecha 16.01.02 y 3000-0061-2002, de fecha 05.02.02, todos del Instituto Nacional de Normalización; el D.F.L. Nº 88, de 1953, del Ministerio de Hacienda, y lo previsto en el Párrafo VI del artículo 1º de la ley Nº 16.436 y en la resolución Nº 55, de 1992, de la Contraloría General de la República.
+R e s u e l v o:
