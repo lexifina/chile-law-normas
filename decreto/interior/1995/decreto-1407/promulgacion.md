@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Carlos Figueroa Serrano, Ministro del Interior.- Edmundo Pérez Yoma, Ministro de Defensa Nacional.- Eduardo Aninat Ureta, Ministro de Hacienda.- Sergio Molina Silva, Ministro de Educación.- María Soledad Alvear Valenzuela, Ministro de Justicia.- Fernando Muñoz Porras, Ministro de Salud Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Belisario Velasco Baraona, Subsecretario del Interior.
