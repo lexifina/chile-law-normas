@@ -1,0 +1,4 @@
+APRUEBA RESOLUCION No. 64, DE 1985, DEL SERVICIO DE SALUD COQUIMBO, QUE CONCEDE ASIGNACION DE ESTIMULO POR TRABAJO EN CONSULTORIO A PROFESIONALES FUNCIONARIOS QUE INDICA
+Santiago, 10.Abr.1985.- Hoy se decretó lo que sigue:
+No. 105.- Visto: lo establecido en los artículos 9° letra b) de la ley No. 15.076 y 27 letras A) de su reglamento, aprobado por decreto supremo No. 110, de 1963, del Ministerio de Salud; en el artículo 2° del decreto con fuerza de ley No. 68, de 1960; en la resolución No. 678, de 28 de octubre de 1983, del Ministerio de Salud; en la resolución No. 64, del 28 de febrero de 1985, del Servicio de Salud Coquimbo; en el artículo 62, del decreto ley No. 2.763, de 1979, y teniendo presente las facultades contempladas en ese mismo decreto ley y las que me otorga el artículo 32 No. 8 de la Constitución Política de la República de Chile,
+Decreto:
