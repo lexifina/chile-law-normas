@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DE CONCURSO PARA PROVEER CARGOS DE TITULARES EN LA PLANTA DE PROFESIONALES FUNCIONARIOS DE LA LEY 15.076 DEL SERVICIO MEDICO LEGAL
+(Resolución)
+Núm. 457 exenta.- Santiago, 19 de abril de 2000.- Vistos: Lo dispuesto en los artículos: 46 de la ley Nº 18.575 de 1986, Orgánica Constitucional de Bases Generales de la Administración del Estado; 3º de la ley Nº 15.076, texto del Estatuto para los médicos cirujanos, farmacéuticos o químico farmacéuticos, bioquímicos y cirujanos dentistas; 4º del D.S. Nº 110 de 1963 de Salud, que aprobó el Reglamento para la aplicación de la ley Nº 15.076, las facultades que me confieren el D.F.L. Nº 196, de 1960, Orgánica del Servicio Médico Legal, la resolución Nº 520/96, de la Contraloría General de la República, y teniendo presente las necesidades del Servicio,
+R e s u e l v o:
+Apruébase el siguiente Reglamento de concurso para proveer los cargos titulares de la Planta de Profesionales funcionarios de la ley 15.076 del Servicio Médico Legal.
