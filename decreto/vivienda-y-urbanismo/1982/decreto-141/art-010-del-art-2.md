@@ -1,0 +1,1 @@
+ARTICULO 10º.- Las áreas verdes, parques y vías son las indicadas en los Planos PR-08a y PR-08b. En las áreas verdes y parques sólo se permitirá la construcción de elementos complementarios con este uso, previa autorización de la Dirección de Obras Municipales y del organismo competente, cuando proceda.

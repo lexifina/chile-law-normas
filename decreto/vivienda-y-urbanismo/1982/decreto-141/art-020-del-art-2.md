@@ -1,0 +1,1 @@
+Artículo 20º.- Las avenidas que constituyen la trama vial de la ciudad de Concepción, a excepción de aquellas que son vías estructurales y que se indican en el Art. 21 siguiente, conservarán su actual ancho entre líneas oficiales.
