@@ -79,7 +79,8 @@ remolque
 5 Camiones de 2 ejes 1.800
 6 Buses de más de 2 ejes 3.200
 7 Camiones de más de 2 ejes 3.200
-B) Plaza Troncal sobre el Acceso Sur a Santiago 1.- Plaza Troncal Acceso Sur Km. 19,0 (aproximadamente)
+B) Plaza Troncal sobre el Acceso Sur a Santiago
+1.- Plaza Troncal Acceso Sur Km. 19,0 (aproximadamente)
 Las Tarifas Máximas (expresadas en pesos del 31.12.94) por sentido en esta plaza de peaje troncal será:
 Categoría Tipo de Vehículo Tarifas Máximas($)
 1 Motos y Motonetas 90
@@ -152,8 +153,7 @@ remolque
 7 Camiones de más de 2 ejes 480
 Estas tarifas serán reajustadas según las fórmulas de ajuste tarifario establecidas en el punto 1.13.3 de las Bases de Licitación. Les será aplicable también, el mecanismo de ajuste por fraccionamiento de monedas en los términos previstos en 1.13.2.6 de las Bases de Licitación.
 11 Para los efectos del Impuesto al Valor Agregado la presente concesión se regirá según lo dispuesto en el DL Nº 825 de 1974 y sus modificaciones posteriores, en particular la ley Nº 19.460 de 1996 y las demás disposiciones que sean aplicables. Se estipula una imputación de los ingresos por tarifa para pagar los servicios de mantención y explotación del 20%. Por lo tanto, se estipula una imputación de los ingresos por tarifa para pagar los servicios de construcción del 80%, todo ello de acuerdo a lo señalado en 1.11.6 de las Bases de Licitación.
-12 El licitante adjudicatario deberá pagar al Estado, de conformidad con lo señalado en 1.11.4.1 de las Bases de Licitación y lo ofrecido en su Oferta Económica, la suma de UF 4.020.000 por concepto de Bienes o Derechos Utilizados en la Concesión. Dicho pago deberá efectuarse mediante Vale Vista a nombre del DGOP, antes de la constitución de la Sociedad prometida en su Oferta Técnica señalada en 1.3.3.
-A) de las Bases de Licitación. El no pago de esta cantidad implicará que el Adjudicatario no pueda constituir legalmente la Sociedad Concesionaria aplicándose lo señalado en el inciso segundo del artículo 9º de la Ley de Concesiones. Además el MOP podrá hacer efectiva la Boleta que garantiza el pago por bienes y derechos utilizados en la Concesión acompañada en la Oferta Económica. Este pago, de acuerdo con lo señalado en 1.5.4 de las Bases de Licitación, no podrá ser imputado a la Sociedad Concesionaria, incluirse dentro del capital de la misma ni registrarse en su contabilidad durante toda el plazo de la concesión.
+12 El licitante adjudicatario deberá pagar al Estado, de conformidad con lo señalado en 1.11.4.1 de las Bases de Licitación y lo ofrecido en su Oferta Económica, la suma de UF 4.020.000 por concepto de Bienes o Derechos Utilizados en la Concesión. Dicho pago deberá efectuarse mediante Vale Vista a nombre del DGOP, antes de la constitución de la Sociedad prometida en su Oferta Técnica señalada en 1.3.3. A) de las Bases de Licitación. El no pago de esta cantidad implicará que el Adjudicatario no pueda constituir legalmente la Sociedad Concesionaria aplicándose lo señalado en el inciso segundo del artículo 9º de la Ley de Concesiones. Además el MOP podrá hacer efectiva la Boleta que garantiza el pago por bienes y derechos utilizados en la Concesión acompañada en la Oferta Económica. Este pago, de acuerdo con lo señalado en 1.5.4 de las Bases de Licitación, no podrá ser imputado a la Sociedad Concesionaria, incluirse dentro del capital de la misma ni registrarse en su contabilidad durante toda el plazo de la concesión.
 13 Las obligaciones y derechos del concesionario son los establecidos en los Cuerpos Legales citados precedentemente y toda la normativa legal vigente, en las Bases de Licitación, en sus Circulares Aclaratorias y en la Oferta Técnica y Económica presentada por el Licitante Adjudicatario.
 Sin perjuicio de lo anterior, a título ejemplar, se indican las siguientes:
 Obligaciones del Concesionario
@@ -180,7 +180,9 @@ Dicha cantidad será pagada al MOP en los siguientes plazos a contar del inicio 
 - UF 220.000 en el plazo de 2 meses
 - UF 210.000 en el plazo de 8 meses
 - UF 210.000 en el plazo de 14 meses
-- UF 210.000 en el plazo de 20 meses Las diferencias producidas en el financiamiento de dichas facilidades y estudios, será aportada por el MOP. h) El concesionario deberá contratar los Seguros de Responsabilidad Civil por Daños a Terceros y los Seguros por Catástrofe en las condiciones y de acuerdo a lo previsto en 1.6.13 y 1.6.14 respectivamente, de las Bases de Licitación.
+- UF 210.000 en el plazo de 20 meses
+Las diferencias producidas en el financiamiento de dichas facilidades y estudios, será aportada por el MOP.
+h) El concesionario deberá contratar los Seguros de Responsabilidad Civil por Daños a Terceros y los Seguros por Catástrofe en las condiciones y de acuerdo a lo previsto en 1.6.13 y 1.6.14 respectivamente, de las Bases de Licitación.
 i) Una vez cumplida la relación señalada en 1.12 b) de las Bases de Licitación, comenzará a regir la Coparticipación del Estado en los ingresos de la Sociedad Concesionaria, en la forma, condiciones y proporción que señalen las Bases de Licitación. El no pago de la Coparticipación al Estado por parte de la Sociedad Concesionaria, será causal de incumplimiento del contrato y dará derecho al cobro de las multas establecidas en 1.6.8.1 de las Bases de Licitación, de las garantías establecidas en 1.6.1 de las Bases de Licitación y a las acciones legales correspondientes.
 Derechos del Concesionario
 a) Explotar las obras a contar de la autorización de Puesta en Servicio Provisorio, de conformidad con lo dispuesto en 1.8.1 de las Bases de Licitación, hasta el término del período de concesión.
