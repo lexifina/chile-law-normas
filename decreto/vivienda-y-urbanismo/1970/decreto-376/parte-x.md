@@ -1,0 +1,1 @@
+Derógase el inciso 1.o del artículo 5.o del decreto supremo N.o 107, de 9 de Febrero de 1970, publicado en el Diario Oficial del 5 de Junio de 1970, que modifica la Ordenanza General de Construcciones y Urbanización.
