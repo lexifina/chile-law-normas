@@ -1,0 +1,2 @@
+Habilítase entre el 28 y el 31 de marzo de 1996 el Paso Copahue, dependiente de la Dirección Regional de Aduanas de Talcahuano, para el ingreso y salida de autoridades argentinas que concurrirán a un encuentro programado por el Alcalde de Santa Bárbara.
+La Dirección Regional de la Aduana de Talcahuano deberá adoptar las medidas de coordinación necesarias con los organismos públicos que operan en fronteras para la realización de los controles que sean pertinentes.
