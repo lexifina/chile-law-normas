@@ -1,0 +1,3 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los estatutos de los Centros de Madres que indica: - "René Schneider", Unidad Vecinal No. a-41 (ex-a-19), Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 1.661, de 16.11.71, Diario Oficial 28.114, de 1971, Expediente 5.232, Región Metropolitana.
+- "Las Ilusiones" (cambió de nombre por Resolución 50, de 18.05.76, Diario Oficial 29.495, de 1976), Unidad Vecinal a-11 (ex-a-4), Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 594, de 26.04.71, Diario Oficial 27.960, de 1971, Expediente 3.130, Región Metropolitana.
+Inscríbase en los registros correspondientes.
