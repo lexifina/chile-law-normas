@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Latinoamericana de Profesores de Piano, Alapp (Chile)", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 25 de noviembre de 1996 y 16 de julio de 1997, otorgadas ante los notarios públicos de Santiago, don Félix Jara Cadot, la primera y doña Gladys Pizarro Pizarro, la segunda, respectivamente.
