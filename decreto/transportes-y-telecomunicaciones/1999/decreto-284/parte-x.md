@@ -1,0 +1,1 @@
+Certifícase, por vencimiento del plazo, la extinción de la concesión de radiodifusión sonora en Mínima Cobertura para la comuna de Lolol, señal distintiva XQY-050, otorgada a la Casa de la Mujer de Lolol por decreto supremo Nº 497 de 05.10.95, del Ministerio de Transportes y Telecomunicaciones.
