@@ -1,0 +1,1 @@
+MODIFICA EL DECRETO CON FUERZA DE LEY N.o 104, QUE CREO LA SUPERINTENDENCIA DE EDUCACION PUBLICA Núm. 136.- Santiago, 19 de Junio de 1953.- Vistas las facultades que me confiere la ley N.o 11,151, de fecha 5 de Febrero de 1953, dicto el siguiente Decreto con fuerza de ley:
