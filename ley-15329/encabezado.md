@@ -1,0 +1,4 @@
+LEY NUM. 15.329
+CONCEDE, POR GRACIA, A DON JUAN NOGUEIRA GONZALEZ EL DERECHO A QUE SE RELIQUIDE SU ACTUAL PENSION DE JUBILACION EN LA FORMA QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
