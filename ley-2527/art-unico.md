@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Rehabilítase, por gracia, al ex Sub-teniente de Ejército, don Benjamin Chacon, separado del servicio a causa de los sucesos políticos de 1891, para que pueda iniciar su espediente de retiro con arreglo a la lei de 2 de Enero de 1895.
