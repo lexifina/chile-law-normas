@@ -1,0 +1,2 @@
+1.- Autorízase a la Asesoría Filatélica de la Gerencia General, para que solicite a Casa de Moneda de Chile, un tercer aumento de tirada de 200.000 Aerogramas.
+2.- Autorízase a la Gerencia de Finanzas, para que cancele a Casa de Moneda de Chile, la cantidad de $1.380.240 (un millón trescientos ochenta mí doscientos cuarenta pesos), incluido IVA. Impútese el gasto el Item 23-24-002 Bienes y Servicios para producción, sellos, folletos y cupones respuesta del presupuesto vigente de la Empresa de Correos de Chile.
