@@ -1,0 +1,1 @@
+Fíjase en US$ 1,13 por tonelada la tarifa T-432 - Carga a Granel con Equipo de Transferencia y Personal Ajenos a la Empresa, que se transfiere por el Muelle Comandante Policarpo Toro Hurtado de San Antonio.
