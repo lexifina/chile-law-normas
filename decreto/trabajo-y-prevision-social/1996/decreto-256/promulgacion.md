@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Jorge Arrate Mac Niven, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a usted para su conocimiento.- Atentamente, Julio Valladares Muñoz, Subsecretario del Trabajo.
