@@ -1,0 +1,1 @@
+Agrégase en la letra c) del número 3° de la Resolución No. 1, de 1984, sustituido por la Resolución No. 18, del mismo año, ambos del Ministerio de Trans portes y Telecomuniciones, a continuación de "renovación de material" y antes de la coma(,) lo siguiente: "hecha por un mismo empresario".
