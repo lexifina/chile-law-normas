@@ -1,0 +1,2 @@
+1º.- Declárase Monumento Histórico al "Santuario de Isluga", ubicado en la región limítrofe con la República de Bolivia, de la provincia de Tarapacá.
+2º.- Declárase Santuario de la Naturaleza a la "Laguna de Torca", incluyendo una faja de terreno que la circunda en todo su perímetro, de 8 metros de ancho, desde la orilla marcada por el nivel máximo de las aguas. Dicha laguna se encuentra ubicada en la localidad de Llico, comuna de Vichuquén, provincia de Curicó.
