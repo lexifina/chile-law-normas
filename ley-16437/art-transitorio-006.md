@@ -1,0 +1,1 @@
+Artículo 6°.- El actual personal de los Juzgados de Letras de Menor Cuantía del Departamento Presidente Aguirre Cerda, continuará ocupando los cargos respectivos en los nuevos Juzgados de Letras de Mayor Cuantía, sin necesidad de nuevo nombramiento.

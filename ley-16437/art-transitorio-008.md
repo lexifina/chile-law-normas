@@ -1,0 +1,1 @@
+Artículo 8°.- Instalado que sea el Segundo Juzgado de Letras en lo Civil que se crea en el artículo 15° de la presente ley, corresponderá a dicho Tribunal comenzar el turno a que se refiere el artículo 175 del Código Orgánico de Tribunales.
