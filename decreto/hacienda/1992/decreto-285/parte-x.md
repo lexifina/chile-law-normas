@@ -1,0 +1,2 @@
+1).- Pónese término al nombramiento de don Manuel Agustín Barría Subiabre, como Presidente suplente, del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, No Agrícolas, de Coyhaique.
+2).- Desígnase al Ministro de la Ilustrísima Corte de Apelaciones de Coyhaique don Pedro Leñam Licancura, como Presidente suplente del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, No Agrícolas, de Coyhaique.
