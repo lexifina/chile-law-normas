@@ -1,0 +1,1 @@
+Artículo 37°: El derecho a solicitar cualquier beneficio que conceda el Servicio de Bienestar, caducará automáticamente transcurrido un lapso de 3 meses, contados desde la fecha en que se produzca el hecho constitutivo de la causal que se invoque para solicitarlo.

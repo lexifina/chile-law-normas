@@ -1,0 +1,1 @@
+Artículo 25°: Para solicitar los beneficios del Servicio de Bienestar, los afiliados no requerirán de un período de afiliación mímima. Todos los beneficios podrán otorgarse desde el momento en que el afiliado efectúe su primer aporte, siempre que hayan sido generados por causas ocurridas con posterioridad a su ingreso.
