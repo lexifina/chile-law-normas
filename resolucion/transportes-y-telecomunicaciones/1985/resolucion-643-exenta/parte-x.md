@@ -1,0 +1,1 @@
+Por resolución exenta Nº 643 de fecha 29 de Mayo de 1985, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región se autoriza a Pedro Aspe Vilches para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
