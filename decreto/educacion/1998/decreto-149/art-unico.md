@@ -1,0 +1,1 @@
+Artículo único.- Institúyese el 7 de Abril como el Día Nacional de la Educación Rural, fecha que deberá ser incorporada dentro de las efemérides que deben celebrar las escuelas y liceos rurales del país.
