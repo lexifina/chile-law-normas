@@ -1,0 +1,4 @@
+1.- Apruébase las zonas de aplicación de la ley Nº 19.583 del Ministerio de Vivienda y Urbanismo que ''Regulariza la Construcción de Bienes Raíces Urbanos sin recepción definitiva'', de acuerdo al artículo 2º de la citada ley, que se detalla a continuación, la que fuera publicada en el Diario Oficial el día lunes 14 de septiembre de 1998, de conformidad a lo señalado en la parte expositiva del presente instrumento.
+- Viviendas y Organizaciones Comunitarias serán regularizadas en todas las zonas consolidadas y de extensión urbana de la ciudad.
+- Las instalaciones inofensivas podrán ser regularizadas en las zonas C5 y U1B del Plan Regulador Comunal vigente de Antofagasta.
+2.- Encomiéndese a la Dirección de Obras Municipales adoptar las medidas necesarias para el fiel cumplimiento de lo dispuesto en este decreto.
