@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Tratado de Extradición y Asistencia Judicial en Materia Penal entre la República de Chile y el Reino de España, suscrito el 14 de abril de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
