@@ -1,0 +1,1 @@
+Certifícase que, entre el 1º de enero de 1999 y el 31 de diciembre de 1999, el Arancel Aduanero Medio ha resultado ser de 7,36% y que la disminución porcentual experimentada por el Arancel Aduanero Medio durante el período ya indicado, ha resultado ser de 4,022%.
