@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Memoria y Justicia", que podrá usar el nombre de "O.N.G. Corporación Memoria y Justicia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 83, con fecha 24 de abril de 2000, en la Notaría Pública de Santiago, de doña Gladys E. Pizarro Pizarro.
