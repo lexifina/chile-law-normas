@@ -1,0 +1,1 @@
+Artículo 2° Tan pronto esté constituida la Junta propondrá al Presidente de la República, a través del Ministerio de la Vivienda y Urbanismo, el Presupuesto de Capital y Corriente que debe regir para la Institución durante el resto del año 1966.
