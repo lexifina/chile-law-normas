@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyese el artículo 9° del decreto supremo N° 79, de 1980, del Ministerio de Salud, que aprueba el Reglamento Orgánico del Instituto de Salud Pública, por el siguiente:
+"Artículo 9°.- El Director será subrogado, en caso de ausencia o impedimento, por el Jefe del Departamento de Producción y, en su defecto, por el Jefe del Departamento de Control Nacional, sin perjuicio que mediante decreto supremo, el Presidente de la República pueda designar un subrogante distinto a los indicados".
