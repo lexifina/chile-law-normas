@@ -1,0 +1,2 @@
+Artículo transitorio
+Para la primera fijación de montos mínimos imponibles que se haga después de dictado el presente Reglamento, y en tanto la Caja de Previsión de Empleados Particulares esté en situación de proporcionar los datos a que se refiere el artículo 7.o, las comisiones provinciales mixtas de sueldos no podrán alzar los actuales montos mínimos imponibles en un porcentaje superior al 50% de aquel que experimente el sueldo vital clase a) de cada departamento.
