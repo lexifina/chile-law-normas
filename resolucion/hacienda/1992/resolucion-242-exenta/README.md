@@ -1,6 +1,6 @@
 # Resolución 242 EXENTA de 1992, Ministerio de Hacienda: AUTORIZA A LOS CONTRIBUYENTES DE ESTA DIRECCION REGIONAL PARA LLEVAR LIBROS DE CONTABILIDAD Y/O AUXILIARES EN HOJAS SUELTAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=38625&idVersion=1992-01-31>
-- Date: 1992-01-31 (LeyChile (BCN), versión «Texto Original» vigente desde el 31 de enero de 1992 (1992-01-31); publicada en el Diario Oficial el 31 de enero de 1992, promulgada el 22 de enero de 1992)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=38625&idVersion=2000-01-06>
+- Date: 2000-01-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de enero de 2000 (2000-01-06))
 - Text layer: html
 - Units: full text (no article headings found)
