@@ -1,0 +1,2 @@
+"Artículo único.- Elimínase en el inciso segundo del
+artículo 21 de la ley Nº 19.418, que establece normas sobre Juntas de Vecinos y demás Organizaciones Comunitarias, cuyo texto refundido, coordinado y sistematizado fue fijado mediante decreto supremo Nº 58, del Ministerio del Interior, publicado en el Diario Oficial de 20 de marzo de 1997, la frase final que dice "En todo caso, quienes resulten elegidos sólo podrán ser reelectos por una sola vez.".".
