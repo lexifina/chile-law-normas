@@ -1,0 +1,1 @@
+Cuarto.- Las Reservas Forestales establecidas por el presente decreto quedarán bajo la exclusiva tuición y administración del Servicio Agrícola y Ganadero, las que serán ejercidas a través de su División Forestal.
