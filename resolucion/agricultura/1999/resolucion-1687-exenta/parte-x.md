@@ -1,0 +1,1 @@
+Dispónese que los viveristas deberán entregar a la Oficina Sectorial del Servicio correspondiente a la ubicación del vivero, antes del 1º de agosto del presente año, una declaración que contenga la lista de variedades frutales al expendio.
