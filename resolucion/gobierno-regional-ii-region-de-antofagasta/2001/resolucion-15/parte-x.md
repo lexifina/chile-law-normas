@@ -1,0 +1,3 @@
+1.- Promúlguense los Planes Seccionales del Plan Regulador Comunal de San Pedro de Atacama, denominados "Area de Entorno del Pukará de Quitor" y "Area de Entorno Pozo Tres", de la I. Municipalidad de San Pedro de Atacama.
+2.- Publíquese por la I. Municipalidad de San Pedro de Atacama el texto íntegro de la presente resolución y la ordenanza del Plan Regulador en mención en el Diario Oficial y un extracto de ellos en el diario de mayor circulación de la comuna.
+3.- Archívese un ejemplar del plano respectivo en el Conservador de Bienes Raíces de Calama, Dirección de Obras de la I. Municipalidad de Mejillones, Secretaría Regional Ministerial de Vivienda y Urbanismo, Consejo Regional y otro en el Gobierno Regional de Antofagasta.
