@@ -1,0 +1,1 @@
+Artículo único.- No obstante lo dispuesto en el inciso segundo del artículo 16 del decreto supremo de Educación N° 8.144, de 1980, las subvenciones a los establecimientos particulares gratuitos de enseñanza, correspondientes al mes de Diciembre de 1984, se pagar n a contar del día 21 de ese mes.
