@@ -1,0 +1,1 @@
+Nómbrase a contar desde esta fecha a don Hernán Gajardo Lorca, RUT. No. 3.635.982-K, como Director de la Caja Central de Ahorro y Préstamos, en liquidación. El Sr. Gajardo Lorca, por razones de buen servicio asumirá de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
