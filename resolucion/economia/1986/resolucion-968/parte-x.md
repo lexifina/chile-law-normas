@@ -1,1 +1,0 @@
-Por resolución Nº 968, de 15 de Diciembre de 1986, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Pesquera Cantábrico S.A., domiciliada en Santiago, para instalar y operar una planta en calle Colón Nº 2276, Talcahuano, VIII Región, en la línea de salado, pudiendo utilizar como materia prima el recurso Anchoveta, Engraulis ringens.
