@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club Oriente de Talca", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de marzo de 2000 y 17 de noviembre de 2000, otorgadas ante el Notario Público de Talca, don Héctor Manuel Ferrada Escobar.
