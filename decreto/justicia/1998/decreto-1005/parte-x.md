@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ex-Presos Políticos de Pisagua", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 13 de marzo de 1997 y 19 de febrero de 1998, ambas otorgadas en la Notaría Pública de Iquique, de don Néstor Araya Blazina.
