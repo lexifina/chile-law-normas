@@ -1,0 +1,1 @@
+Por resolución exenta Nº 478 de 20 de febrero de 2004 de esta Subsecretaría, recházase la solicitud de autorización de acuicultura Nº 202081005 presentada por SOCIEDAD DE INVERSIONES HANTSCH Y COMPAÑIA LTDA. para una piscicultura ubicada en Estero Sin Nombre, sector Los Pellines, VIII Región.
