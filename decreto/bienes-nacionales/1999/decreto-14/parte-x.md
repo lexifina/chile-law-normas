@@ -1,0 +1,2 @@
+Compleméntase el decreto supremo Nº 626 de fecha 10 de septiembre de 1997, en el punto Nº 1 en el sentido que a contar del 1 de febrero de 1999 se designa a don Héctor Soto Aravena, actual Directivo Grado 6° EUR., quien ocupará el segundo lugar en el orden de subrogancia del señor Secretario Regional Ministerial de Bienes Nacionales de la X Región de Los Lagos.
+Se deja constancia que, por razones de buen servicio, el presente decreto regirá a contar del nombramiento de subrogación.
