@@ -1,0 +1,1 @@
+Por tanto, en uso de la facultad que me confieren los artículos 43 i 82 de la Constitucion, he venido en aprobarlo i sancionarlo, i dispongo se publique, imprima i circule.-Prieto.- Diego Portales.-(Boletin, libro VII, pájina 73, año 1837).
