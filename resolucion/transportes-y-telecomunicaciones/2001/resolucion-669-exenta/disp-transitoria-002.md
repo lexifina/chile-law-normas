@@ -1,0 +1,1 @@
+Artículo segundo: Diez días antes del término del plazo establecido en el artículo anterior, la Subsecretaría evaluará los resultados del período de prueba, y de considerarlo pertinente, emitirá las indicaciones que sean necesarias para la correcta aplicación de la presente norma.
