@@ -1,0 +1,1 @@
+Anótese y transcríbase a todos los departamentos Municipales, Intendencia Regional, ordénese las publicaciones legales correspondientes y pase al departamento de Finanzas para su conocimiento y fines consiguientes.- Vicente A. Márquez Morales, Alcalde.- José F. Paredes Mansilla, Secretario Municipal y de Alcaldía Suplente.
