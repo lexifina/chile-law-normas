@@ -1,1 +1,1 @@
-Artículo 2°.- Mientras no se restructuren los Servicios del Ministerio de Agricultura, el organismo pertinente del Ministerio de Agricultura a que se refiere el presente decreto ley, será el Servicio Agrícola y Ganadero.
+ARTICULO 2°. Mientras no se reestructuren los Servicios del Ministerio de Agricultura, el organismo pertinente del Ministerio de Agricultura a que se refiere el presente decreto ley, será el Servicio Agrícola y Ganadero.
