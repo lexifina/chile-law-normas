@@ -1,0 +1,1 @@
+Modifícase el Decreto Supremo N° 146, del Ministerio de Planificación y Cooperación, de fecha 30 de marzo de 1994, que nombra representantes regionales del Fosis, en el sentido de dejar sin efecto la designación de los señores Jorge Negrete Sepúlveda de la V Región de Valparaíso y Gonzalo Castillo Navasal de la VI Región del Libertador Bernardo O'Higgins.
