@@ -1,0 +1,1 @@
+"Artículo único.- Se declara de abono, por gracia, al oficial de la 5.a circunscripcion civil del departamento de Santiago, don Florencio Pérez, para los efectos de su jubilacion, el tiempo en que desempeñó las funciones de receptor de mayor cuantía del mismo departamento."
