@@ -1,4 +1,6 @@
-CREA SISTEMA DE ADMINISTRACION DE COOPERATIVA PARA ENFRENTAR DESARROLLO DE PROGRAMAS HABITACIONALES Y DE EQUIPAMIENTO
+CREA SISTEMA DE ADMINISTRACION DE COOPERATIVA PARA
+ENFRENTAR DESARROLLO DE PROGRAMAS HABITACIONALES Y
+DE EQUIPAMIENTO
 Santiago, 31 de Diciembre de 1975.- Hoy se decretó lo que sigue:
 Núm. 1.320.- Considerando:
 1.- Que para contribuir a la solución del problema habitacional es conveniente facilitar la participación activa con un esfuerzo continuado de la población necesitada de vivienda;
