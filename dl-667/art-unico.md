@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio de Cooperación Científica y Tecnológica entre el Gobierno de la República de Chile y el Gobierno de la República Argentina, suscrito en Buenos Aires, con fecha 17 de Mayo de 1974.
