@@ -1,0 +1,1 @@
+Artículo 11º.- Todos los locales comerciales que por la naturaleza de su giro produzca una gran cantidad de aportes de desecho, tales como lugares de venta de loterías, de helados u otros productos similares, deberán tener recipientes apropiados para que el público deposite en ellos dichos desperdicios. Igual medida rige para los comerciantes ambulantes.
