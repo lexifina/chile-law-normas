@@ -1,0 +1,1 @@
+Anótese, publíquese, transcríbase a todas las reparticiones municipales, y pase a la Dirección de Aseo para su conocimiento y fines procedentes.- Héctor Aballay Araos, Alcalde.- Pablo Solervicens Mortada, Secretario Municipal y de Alcaldía (S).
