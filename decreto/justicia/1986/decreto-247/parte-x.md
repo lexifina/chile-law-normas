@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Misión Poder Pentecostal", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de agosto de 1985 y 30 de enero de 1986, otorgadas ante el Notario Público de Santiago, don Maximiliano Concha Rivas.
