@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a doña Inés del Carmen Pérez Masnaz, una pensión equivalente a 1.25 ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
