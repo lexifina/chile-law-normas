@@ -1,0 +1,1 @@
+Artículo 3°- Mientras entra en vigencia el Título Tercero del presente decreto con fuerza de ley, podrán desempeñarse como receptores y depositarios los que a esta fecha tengan dicho nombramiento y los que sean designados como recaudadores fiscales en el Servicio de Tesorerías.
