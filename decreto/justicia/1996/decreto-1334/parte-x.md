@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para el Adulto Mayor Nueva Pocochay", la cual podrá indistintamente usar la sigla "Fundación Nueva Pocochay", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de julio y 3 de diciembre de 1996, otorgadas ante el Notario Público de Santiago, doña Antonieta Mendoza Escalas.
