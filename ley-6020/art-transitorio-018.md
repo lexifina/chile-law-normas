@@ -1,0 +1,1 @@
+Artículo 18. No se harán los descuentos que establece esta ley para el fondo especial de cesantía y para la asignación familiar a los empleados en actual servicio cuyos sueldos no resulten aumentados como consecuencia de la aplicación de sus disposiciones. Les serán aplicables esos descuentos desde que obtengan aumento de remuneración por cualquier motivo.
