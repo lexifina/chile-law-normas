@@ -1,0 +1,2 @@
+Artículo único: Concédese, por gracia, a don Fortunato Manzano Manzano, Rut. 3.219.999-2, domiciliado en la comuna de General Lagos, una pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la ley Nº18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al item ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
