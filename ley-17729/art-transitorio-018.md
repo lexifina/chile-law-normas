@@ -1,1 +1,0 @@
-Artículo 18.- El Presidente de la República podrá, durante el año 1972, efectuar los traspasos de ítem necesarios en el Presupuesto del Ministerio de Agricultura, para asignar recursos al Instituto de Desarrollo Indígena".
