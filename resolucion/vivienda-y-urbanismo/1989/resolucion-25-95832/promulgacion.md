@@ -1,0 +1,1 @@
+Tómese razón, anótese, comuníquese y publíquese.- Ramón Gutiérrez Henríquez, Secretario Ministerial Metropolitano. Lo anterior se pone en conocimiento de la comunidad, en cumplimiento de lo establecido en los artículos 43 y 45 de la Ley General de Urbanismo y Construcciones.- María de la Luz Herrera , Alcaldesa.
