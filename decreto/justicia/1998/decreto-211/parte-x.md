@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para la Recuperación y el Fomento de la Palma Chilena", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 30 de junio y 28 de noviembre de 1997, otorgadas ante los Notarios Públicos de Santiago, don Arturo Carvajal Escobar y Raúl Iván Perry Pefaur, respectivamente.
