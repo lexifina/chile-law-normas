@@ -1,0 +1,1 @@
+Comuníquese a Intendencia IV Región; Gobernación Provincial del Choapa; Empresa Ferrocarriles del Estado; Conservador de Bienes Raíces Illapel; Tesorería; publíquese en el Diario Oficial, en el Diario de mayor circulación de la Provincia; déjese copia y archívese.- Juan Jorquera Niño de Zepeda, Alcalde.- Berta Martínez González, Secretaria Municipal subrogante.
