@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO. Las causas actualmente pendientes en la Corte Suprema, por recurso de casacion, continuarán tramitándose en conformidad a las antiguas disposiciones del Código de Procedimiento Civil. Sin embargo las que se hubieren pasado en informe a alguno de sus Ministros se mandarán traer desde luego en relacion.
