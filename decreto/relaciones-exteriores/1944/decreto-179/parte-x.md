@@ -1,0 +1,3 @@
+1. Decláranse en vigencia las Recomendaciones, Resoluciones y Declaraciones de la Tercera Reunión Interamericana de Consulta de Río de Janeiro y de la Conferencia sobre sistemas de Control Económico y Financiero de Washington, celebradas en 1942;
+2. Díctense, por los Ministerios respectivos, las nuevas reglamentaciones que requiera la completa aplicación de las aludidas Recomendaciones, Resoluciones y Declaraciones.
+Los decretos que al respecto se expidan serán en todo caso firmados por el Ministro de Relaciones Exteriores y por los Ministros del Interior, de Economía y Comercio y de Hacienda.
