@@ -1,0 +1,3 @@
+Modifícase el decreto Nº 825 de 1997, del Ministerio de Salud, que determina el aporte estatal para las entidades administradoras de salud municipal por el período comprendido entre los meses de enero a diciembre de 1998, en la siguiente forma:
+1º.- Sustitúyese en su artículo 1º la cifra ''$67.349.720.171 (sesenta y siete mil trescientos cuarenta y nueve millones setecientos veinte mil ciento setenta y un peso)'', por la cifra ''$67.574.814.635 (sesenta y siete mil quinientos setenta y cuatro millones ochocientos catorce mil seiscientos treinta y cinco pesos)''.
+2º.- Reemplázase en la letra a) de su artículo 2º la cifra ''$721 (setecientos y veintiún pesos)'', por la cifra ''$750 (setecientos cincuenta pesos)''.
