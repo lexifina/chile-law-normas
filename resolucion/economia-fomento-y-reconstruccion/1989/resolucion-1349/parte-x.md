@@ -1,6 +1,0 @@
-Por resolución No. 1.349 de 28 de Septiembre de 1989 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica la Resolución No. 1.237, de 1987, de esta Subsecretaría, que autorizó a don Alberto Paredes Almonacid, R.U.T. No. 4.500.948-3, domiciliado en la ciudad de Calbuco, calle Arturo Prat S/N° , X Región, en orden a sustituir el numeral 2° por el que a continuación se indica: "2.- El interesado podrá instalar y operar un establecimiento de cultivo del recurso Ostra Chilena, Ostrea chilensis, en un sector del Canal Quihua, Comuna de Calbuco, Provincia de Llanquihue, X Región, en un área de 60.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1618 y la Carta del Instituto Hidrográfico de la Armada No. 706:
-Vértice A Latitud 41° 46' 16,60" S Longitud 73° 12' 28,63" W
-Vértice B Latitud 41° 46' 17,06" S Longitud 73° 12' 24,62" W
-Vértice C Latitud 41° 45' 57,13" S Longitud 73° 12' 23,36" W
-Vértice D Latitud 41° 45' 58,00" S Longitud 73° 12' 21,00" W
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
