@@ -1,0 +1,5 @@
+JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada, Miembro de la Junta de Gobierno.- CESAR MENDOZA DURAN, General Director de Carabineros, Miembro de la Junta de Gobierno.- CESAR RAUL BENAVIDES ESCOBAR, Teniente General de Ejército, Miembro de la Junta de Gobierno.- JAVIER LOPETEGUI TORRES, General de Aviación, Comandante en Jefe de la Fuerza Aérea y Miembro de la Junta de Gobierno, Subrogante.
+Por cuanto he tenido a bien aprobar la precedente ley, la sanciono y la firmo en señal de promulgación.
+Llévese a efecto como Ley de la República.
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insertése en la Recopilación Oficial de dicha Contraloría.
+Santiago, siete de Octubre de mil novecientos ochenta y uno.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Jaime Estrada Leigh, Brigadier General, Ministro de la Vivienda y Urbanismo. Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Arthur Clark Flores, Coronel de Aviación, Subsecretario de Vivienda y Urbanismo.
