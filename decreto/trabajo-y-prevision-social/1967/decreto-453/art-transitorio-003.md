@@ -1,0 +1,7 @@
+Artículo 3°.- Los sindicatos agrícolas formados en el periodo comprendido entre la fecha de vigencia de la ley N°16.625 y la del presente Reglamento, se considerarán válidos, siempre que en su constitución se hubiere dado cumplimiento, a lo menos, a lo siguiente:
+1°) Que se haya celebrado asamblea con asistencia de no menos de 100 trabajadores agrícolas que laboran en predios ubicados en el territorio que le sirva de base al sindicato; o diez empleadores, en su caso;
+2°) Que el acuerdo de constituir el sindicato haya sido adoptado por la mayoría de los asistentes, siempre que esa mayoría no sea inferior al número de personas indicadas en el numerando anterior;
+3°) Que se haya levantado acta de lo actuado, con la individualización y firma de los asistentes. No invalidará el acto, la circunstancia de que las firmas hayan sido sustituidas por la impresión digital de los concurrentes, y
+4°) Que se haya dado cumplimiento a lo ordenado en los incisos segundo y tercero del artículo 4 de la ley N°16,625.
+Para gozar de la personalidad jurídica, los referidos sindicatos en formación deberán cumplir con lo dispuesto en el artículo 29° de este Reglamento, dentro del plazo de dos meses de promulgado. Si se dejare transcurrir dicho plazo, sin efectuarse el depósito a que se refiere el artículo citado, la asamblea de constitución se tendrá por no efectuada para todos los efectos legales.
+No será necesario efectuar el depósito del acta de constitución, si ésta hubiese sido recibida por la inspección del Trabajo que corresponda.
