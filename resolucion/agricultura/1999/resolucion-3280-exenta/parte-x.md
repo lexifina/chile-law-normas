@@ -130,7 +130,7 @@ a) Estructura de confinamiento:
 . La(s) estructura(s) de confinamiento del material cuarentenado deberá estar ubicada a una distancia mínima de 30 metros de especies vegetales fitosanitariamente afines.
 b) Material de aislamiento de las estructuras:
 . Deberá corresponder a malla antiáfido, de una densidad de malla de 50 mesh como mínimo (20x10 hebras por cm²), el que puede combinarse con otro material como polietileno o vidrio.
-c) Accesos:
+c) Accesos
 . Deberán estar dotados de doble puerta, la exterior con llave, distanciadas entre ellas a lo menos por un espacio de 1,5 metros y contar con pediluvio o sistema de desinfección para los calzados, que contenga una sustancia desinfectante la que debe mantenerse activa durante todo el período de la cuarentena.
 d) Informe Fitosanitario:
 . Deberá contar con un informe fitosanitario oficial, que califique al suelo o sustrato como apto nematológicamente, de acuerdo a la legislación de viveros vigente.
@@ -187,7 +187,7 @@ El importador deberá avisar al Servicio por escrito, con 72 horas de anticipaci
 27. El término de las restricciones cuarentenarias para el material sometido al régimen de cuarentena de post-entrada, se hará efectivo una vez que se cumplan el (los) período(s) vegetativo(s) de cuarentena requerido(s) por la especie, y/o cuando todos los análisis de laboratorio realizados en la cuarentena de filtro y cuarentena de post-entrada predial, demuestran la fitosanidad del material con respecto a las plagas reglamentadas. El término de las restricciones cuarentenarias se formalizará a través de una resolución del Departamento de Protección Agrícola del Servicio.
 28. Los períodos de cuarentena de post-entrada podrán prolongarse si el Servicio lo estima conveniente, de acuerdo a los antecedentes fitosanitarios que presente el material cuarentenado.
 29. Cuando dos o más partidas o especies compartan el espacio dentro de una unidad de cuarentena, la liberación del material se autorizará simultáneamente, para toda la unidad, cuando finalice el período de cuarentena definido para todas las partidas o especies que comparten la unidad.
-30. Una vez finalizado el período de cuarentena el sustrato utilizado en la cuarentena deberá ser esterilizado con un tratamiento cuarentenario, el cual será supervisado por el inspector del Servicio.
+30.DEROGADO
 31. Las cuarentenas absoluta y de filtro, se desarrollarán en la Estación Cuarentenaria Agrícola, dependiente del Departamento de Laboratorios y Estaciones Cuarentenarias Agrícola y Pecuaria de Servicio Agrícola y Ganadero. Las especies que deban cumplir con este tipo de cuarentenas, así como el porcentaje de la partida que deberá someterse a cuarentena de filtro, serán establecidos en el permiso de importación.
 32. La presente resolución entrará en vigencia 30 días después de su publicación en el Diario Oficial.
 33. Derógase los puntos 4, 5, 7, 8, 9, 10 y 11 de la resolución Nº 350 del 19 de febrero de 1981, que establece normas para el ingreso de mercaderías peligrosas al país y la resolución Nº 2.967 del 24 de octubre de 1995, que dispone régimen de cuarentena a los productos de internación que se indica.
