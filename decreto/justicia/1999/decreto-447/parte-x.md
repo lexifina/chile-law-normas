@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Coasin Chile S.A.'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de agosto de 1998 y 23 de marzo de 1999, ambas otorgadas ante el Notario Público de Santiago, don Pedro Ricardo Reveco Hormazábal.
