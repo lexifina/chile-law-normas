@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese en el artículo quinto del Decreto Supremo Nº 31, de 6 de abril de 1988, del Ministerio de Defensa Nacional, Subsecretaría de Guerra el guarismo "5" por "4", entre las palabras "los" y "primeros números", permaneciendo inalterado dicho inciso en todo lo demás.
