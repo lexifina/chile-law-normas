@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante, por 3 días, a contar del 30 de octubre y hasta el 1 de noviembre de 1997, para que reemplace al Ministro de Relaciones Exteriores don José Miguel Insulza Salinas a don José Joaquín Brunner Ried, Ministro Secretario General de Gobierno.
