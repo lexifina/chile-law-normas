@@ -1,0 +1,1 @@
+Artículo 46º.- A los empleados calificados por resolución ejecutoriada en Lista 4, o por dos años consecutivos en Lista 3, se les aplicarán las disposiciones contenidas en el Art. 47º, del Estatuto Administrativo.

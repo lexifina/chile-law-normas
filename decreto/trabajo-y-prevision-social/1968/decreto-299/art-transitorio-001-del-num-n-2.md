@@ -1,0 +1,1 @@
+Artículo 1º.- El Formulario de Evaluación de Antecedentes u Hoja de Antecedentes aplicado durante el año 1968, tendrá validez legal para el proceso calificatorio correspondiente al mismo año, debiendo ser considerado por la Junta Calificadora, de conformidad a lo dispuesto en el Art. 19 del presente Reglamento.

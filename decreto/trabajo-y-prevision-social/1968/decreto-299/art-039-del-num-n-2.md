@@ -1,0 +1,1 @@
+Artículo 39º.- El empleado que obtenga nota 1 en dos factores quedará en todo caso calificado en Lista Cuatro y, si obtuviere esta misma nota en uno de los factores, sólo podrá figurar en Lista Tres o Cuatro.
