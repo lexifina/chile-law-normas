@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Metrología", la que podrá usar también la sigla de "CHILMET", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 24 de junio de 1996 y 14 de enero de 1997, ambas otorgadas en la Notaría Pública de Santiago, de don Gastón Iván Santibáñez Soto.
