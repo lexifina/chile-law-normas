@@ -1,0 +1,1 @@
+No ha lugar a la solicitud de concesión de personalidad jurídica impetrada por la entidad denominada "Cuerpo de Bomberos de Lampa", con domicilio en la Provincia de Chacabuco, Región Metropolitana de Santiago.
