@@ -1,0 +1,1 @@
+Apruébase la convencion suscrita el 5 de Abril de 1897 entre los Plenipotenciarios de Chile i el Perú para el establecimiento del Tribunal Arbitral Chileno-Peruano, prescrito por el artículo XII del Tratado de Paz de 20 de Octubre de 1883 para fallar las reclamaciones de chilenos perjudicados con motivo de la guerra del Pacífico.
