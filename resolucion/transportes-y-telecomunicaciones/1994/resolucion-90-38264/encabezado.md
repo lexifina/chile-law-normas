@@ -1,0 +1,3 @@
+PROHIBE CIRCULACION DE VEHICULOS MOTORIZADOS EL DIA 19 DE SEPTIEMBRE EN LA RUTA 68, DESDE SANTIAGO HACIA LA V REGION
+Núm. 90 exenta.- Santiago, 15 de Septiembre de 1994.- Visto: La Ley N° 18.059; la Ley N° 18.290, artículo 118; y la Resolución N° 59 de 1985; del Ministerio de Transportes y Telecomunicaciones; y Considerando: El oficio N° 1084/94 de Carabineros de Chile, Departamento de Servicios de Tránsito (O.S. 2), en que se solicita autorización para suspender parcialmente el tránsito de vehículos motorizados por la Ruta 68, con motivo del masivo desplazamiento vehicular a raíz de la celebración de las Fiestas Patrias, para dar mayor seguridad a los usuarios de esa vía;
+Resuelvo:
