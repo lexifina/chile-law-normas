@@ -11,7 +11,7 @@ Reñaca 0,0471
 Viña del Mar 0,3052
 Valparaíso 0,4038
 Quilpué 0,1859
-Villa Alemana 0,361
+Villa Alemana 0,0361
 Casablanca 0,0035''
 c) Los incrementos por concepto de tratamiento de las aguas servidas, de los cargos variables de alcantarillado de aguas servidas, a que se refiere el punto 2.7 del DS Nº 65/95 citado, en adelante serán las siguientes:
 ''CV 10 CV12
