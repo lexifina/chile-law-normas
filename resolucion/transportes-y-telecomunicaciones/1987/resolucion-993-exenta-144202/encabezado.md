@@ -1,4 +1,0 @@
-APRUEBA REGLAMENTO DEL SERVICIO DE FRANQUEO CONVENIDO
-Núm. 993 exenta.- Santiago, 26.05.87.- Vistos y Considerando: Los artículos 9°, letras f) y h), y 26 del DFL No. 10, de 1981, de Telecomunicaciones; el artículo 58, letra c), del DFL No. 171, de 1960, de Interior, Ley Orgánica del Servicio de Correos y Telégrafos la necesidad de reglamentar la forma y condiciones en que podrá acordarse con los usuarios el pago en numerario de los valores tarifarios a que por su naturaleza y categoría estén afectos los envíos postales que despachen; el acuerdo del Directorio de la Empresa de Correos de Chile No. 15/87, adoptado en sesión tercera ordinaria, celebrada el 05 de marzo de 1987; la resolución No. 1050, de 1980, de la Contraloría General de la República; y, las facultades que me confiere la resolución No. 453, de 1985, de la Empresa, dicto la siguiente:
-Resolución:
-Apruébase el Reglamento del Servicio de Franqueo Convenido que es del tenor siguiente:
