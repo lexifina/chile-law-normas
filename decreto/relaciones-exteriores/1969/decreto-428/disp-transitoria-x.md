@@ -1,0 +1,1 @@
+Disposición Transitoria.- Se exceptúan de lo previsto en el artículo 54°, las alteraciones de niveles que resulten de la conversión que haga el Ecuador en su Arancel Nacional de Aduanas como consecuencia de la adopción de la Nomenclatura Arancelaria de Bruselas.
