@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2000, la renuncia voluntaria presentada por don Christian Humberto Nicolai Orellana, RUT Nº6.069.948-8, al cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, cargo en que fue designado por decreto supremo Nº87, de 1999 del Ministerio de Minería.
