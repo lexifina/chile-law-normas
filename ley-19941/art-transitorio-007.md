@@ -1,0 +1,1 @@
+Artículo 7º transitorio.- Los bonos establecidos en los artículos 5º y 6º transitorios se calcularán sobre la base de la última remuneración imponible y se pagarán en el valor que tenía dicha remuneración al momento del retiro, sin aumentos de ningún tipo. El pago lo realizará Carabineros de Chile un año después de producirse el retiro.
