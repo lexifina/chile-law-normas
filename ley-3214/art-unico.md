@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para que invierta, durante el próximo año de 1917, hasta la suma de 70,000 pesos destinados al arriendo de la casa, funciones i gastos jenerales de la Escuela Normal de Niñas de Puerto Montt.
