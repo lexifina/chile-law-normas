@@ -1,0 +1,2 @@
+1.- Desígnase a don Mario César Díaz-Muñoz Cormatches actual Jefe de División de la Planta Directivos de la Secretaría y Administración General del Ministerio de Minería, para que asuma el cargo de Subsecretario de Minería, en calidad de Subrogante, con el objeto de mantener la continuidad de la prestación de la función pública, en caso de ausencia o impedimento de su titular.
+2.- Por razones de buen servicio el Sr. Díaz-Muñoz Cormatches asumirá las funciones cada vez que las circunstancias así lo requieran, sin esperar la total tramitación del presente Decreto.
