@@ -1,1 +1,0 @@
-Art. 2.o Deróganse los decretos-leyes números 93, de 15 de Noviembre de 1924; número 414, de 19 de Mayo de 1925, y número 158, de 18 de Diciembre de 1924, y las demás disposiciones contrarias a la presente ley.
