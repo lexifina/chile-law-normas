@@ -1,0 +1,1 @@
+Artículo transitorio. Los aviones, combustibles y lubricantes que se hayan internado para la Línea Aérea Nacional entre el 1.o de Enero de 1935 y la fecha de vigencia de esta Ley, gozarán de las franquicias aduaneras a que se refiere el artículo 1.o.
