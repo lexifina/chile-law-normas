@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de "Comendador" al pintor chileno don Carlos Catasse, radicado en Ecuador, por sus destacados méritos artísticos, aporte a la difusión de nuestros valores culturales y al fortalecimiento de los vínculos de amistad, solidaridad y cooperación entre Chile y Ecuador.
