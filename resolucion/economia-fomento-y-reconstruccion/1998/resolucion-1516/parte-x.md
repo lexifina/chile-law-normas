@@ -1,0 +1,2 @@
+1.- Suspéndase transitoriamente, por el período de un año, a contar del 18 de noviembre de 1998, la inscripción en el Registro Artesanal de la VIII a la X Regiones, en todas sus categorías, en la sección pesquería Raya volantín Raja flavirostris.
+2.- Asimismo suspéndase por igual período, las inscripciones en el Registro Artesanal de la VIII a la X regiones, de todas las especies que constituyan fauna acompañante del recurso Raya volantín, con espinel horizontal de fondo.
