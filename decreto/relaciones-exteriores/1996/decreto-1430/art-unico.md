@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Cooperación Cultural, Científica y Educativa, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de Turquía el 7 de abril de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
