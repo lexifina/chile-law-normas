@@ -1,0 +1,1 @@
+Art. 94. La primera obra de pavimentación definitiva sobre base de concreto que deberá emprenderse de acuerdo con las disposiciones de la presente ley, será la parte aún no pavimentada en forma definitiva de la Avenida Pedro de Valdivia, dentro del territorio municipal de la Comuna de Providencia.
