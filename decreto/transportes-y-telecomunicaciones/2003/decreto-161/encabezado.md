@@ -1,0 +1,14 @@
+MODIFICA CONCESION DE SERVICIO PUBLICO DE TELEFONIA
+MOVIL A LA EMPRESA TELEFONICA MOVIL DE CHILE S.A.
+Santiago, 17 de febrero de 2003.- Con esta fecha se ha decretado lo que sigue:
+Núm. 161.- Vistos:
+a) El decreto ley Nº1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones.
+b) La ley Nº18.168, Ley General de Telecomunicaciones.
+c) La resolución Nº 55, de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por resolución Nº 520, de 1996, ambas de la Contraloría General de la República.
+d) La resolución exenta Nº308, de 2000, modificada por la resolución exenta Nº81, de 2001, ambas de la Subsecretaría de Telecomunicaciones, que destina las Bandas de Frecuencias 1.865 - 1.870 MHz; 1.885 - 1.895 MHz; 1.945 - 1.950 MHz. y 1.965 - 1.975 MHz al servicio público de telefonía móvil.
+e) El decreto supremo Nº657 de 2002, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión.
+f) La resolución exenta Nº127 de 2003, del Ministerio de Transportes y Telecomunicaciones, que autorizó provisoriamente la modificación de concesión.
+Considerando:
+a) Lo solicitado por la interesada mediante ingreso Subtel Nº37.397, de 28.11.2002.
+b) Que no se presentaron oposiciones a la publicación del extracto de la solicitud de modificación de concesión,
+D e c r e t o:
