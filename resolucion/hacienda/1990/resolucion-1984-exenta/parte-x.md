@@ -1,0 +1,1 @@
+Asígnase las funciones de Director Regional de la VII Dirección Regional Talca al señor Edmundo Sergio Ramírez Jara, R.U.T. No. 2.697.700-2, Director Regional grado 5° de la planta de Directivos de esta Repartición, a contar desde el 13 de Julio de 1990.
