@@ -1,0 +1,4 @@
+1.- Desígnase en el Ministerio de Salud a la Dra. Lidia Amarales Osorio, RUN 6.855.464-0, en el cargo de Secretario Regional Ministerial de Salud de la XII Región, grado 2º EUS, 40% de asignación de responsabilidad superior y la asignación profesional correspondiente estipulada en el art. 19º de la ley Nº 19.185, en calidad de titular, a contar del 27 de marzo de 2000.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que con esta designación la Dra. Amarales Osorio, conserva el cargo de Médico, ley 15.076, 22 horas que sirve en calidad de titular en el Hospital Dr. Lautaro Navarro Avaria.
+4.- Impútese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-006 del Presupuesto del Ministerio de Salud.
