@@ -1,0 +1,1 @@
+Artículo 12°.- Lo dispuesto en los incisos tercero y cuarto del artículo 10 de esta ley no se aplicará en las causas que, por disposición del artículo 1° transitorio, pasen a ser de conocimiento de un ministro de Corte de Apelaciones. El ministro será competente para conocer de todos los hechos y delitos materia del proceso.
