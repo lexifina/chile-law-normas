@@ -1,0 +1,1 @@
+Artículo único.- Autorízase la extracción desde el territorio nacional en calidad de préstamo, del Moai, ubicado en la ciudad de La Serena, para su exhibición en la Exposición "La Terra dei Moai: dalla Polinesia all'Isola di Pasqua", a realizarse en el Palacio Real de Milán durante los meses de Marzo a Junio de 1995, organizada por el Municipio de Milán.
