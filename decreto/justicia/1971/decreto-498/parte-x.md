@@ -1,0 +1,2 @@
+1º Concédese personalidad jurídica a la Corporación denominada "ASOCIACION NACIONAL DE EMPLEADOS DEL PODER JUDICIAL", con domicilio en Santiago.
+2º Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas trece de Octubre de mil novecientos setenta, otorgada ante el Notario de Concepción don Humberto Faundes Rivera, y siete de Enero de mil novecientos setenta y uno, otorgada ante el Notario de Talca don Eduardo Ramírez Letelier.
