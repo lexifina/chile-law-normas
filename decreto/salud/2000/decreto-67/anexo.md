@@ -1,4 +1,0 @@
-Cursa con alcance el decreto Nº 67, de 2000, del Ministerio de Salud
-Núm. 21.743.- Santiago, 15 de junio de 2000.- Esta Contraloría General ha tomado razón del documento de la suma, a través del cual se modifica el decreto número 466, de 1984, de ese Ministerio, que aprueba el Reglamento de Farmacias, Droguerías, Almacenes Farmacéuticos, Botiquines y Depósitos Autorizados, pero cumple con hacer presente que entiende que el ''examen de competencia'' a que alude el inciso segundo de su artículo transitorio es aquél a que se refieren los artículos 67 y siguientes de la reglamentación que se modifica, y no los ''artículos 60 y siguientes'', como se expresa en su texto.
-Con el alcance que antecede, se ha dado curso al acto administrativo del epígrafe.- Dios guarde a US.,Arturo Aylwin Azócar, Contralor General de la República.
-A la señora Ministra de Salud Presente
