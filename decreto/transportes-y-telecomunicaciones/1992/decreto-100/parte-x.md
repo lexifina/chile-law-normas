@@ -1,0 +1,5 @@
+1.- Autorízase a Radio Nacional de Chile, R.U.T. No.
+70.061.100-0, para transferir en favor de la sociedad Contreras, Fernández y Olivares Limitada, R.U.T. No.
+78.183.280-4, representada por don Félix Marcelo Contreras Nieto, chileno, casado, empresario, cédula de identidad nacional y R.U.T.N° 5.011.997-1, ambos con domicilio en calle Alberto Reyes No. 032, comuna de Providencia, Provincia de Santiago, Región Metropolitana, la concesión de Radiodifusión Sonora en amplitud modulada por ondas medias para la ciudad de Temuco, que disfruta en virtud del Decreto Supremo No. 143, de 14.08.86 y modificado por Decreto Supremo No. 66, de 11.03.91, ambos del Ministerio de Transportes y Telecomunicaciones.
+2.- La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas obligaciones que el concesionario primitivo.
+3.- Será obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus reglamentos y sus modificaciones, en lo que sean aplicables, atendida la calidad de concesionaria que adquirirá.
