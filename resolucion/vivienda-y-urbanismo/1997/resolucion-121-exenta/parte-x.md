@@ -1,0 +1,2 @@
+1.- Autorízase el funcionamiento del terminal de buses no urbanos, ubicado en calle Chañarcillo Nº 670 de la ciudad de Copiapó, de propiedad de Comercial e Inversiones del Pacífico Ltda.
+2.- El propietario del terminal, antes individualizado, deberá dar cumplimiento a lo establecido en la citada Ordenanza Municipal y en la Resolución exenta Nº 197/95 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Atacama.
