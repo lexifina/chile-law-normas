@@ -1,3 +1,0 @@
-MODIFICA RESOLUCION EXENTA N° 0496 DE 1994, DE ESTA ADMINISTRACION DE PUERTO
-Núm. 139 exenta.- San Antonio, 4 de mayo de 1995.- Vistos: El Decreto Supremo N° 125 (TT. y TT.) Art. 4 que dice "Las tarifas que se refieren a los primeros cinco (5) días de almacenamiento, serán reguladas por los Administradores de Puerto"; La Resolución N° 142 del 21 de octubre 1993, T.R.C. el 26 de octubre de 1993, que "Delega facultades en materia de Operaciones"; La Resolución N° 55 del 24 de enero de 1992, de la Contraloría General de la República; y en uso de las facultades que me confiere la Resolución N° 138 del 21 de octubre de 1993, T.R.C. el 26 de octubre de 1993, dicto la siguiente
-Resolución:
