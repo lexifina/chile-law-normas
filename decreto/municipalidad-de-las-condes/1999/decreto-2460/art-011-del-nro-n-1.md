@@ -1,0 +1,1 @@
+Artículo 11º.- La opinión de los vecinos se recibirá para los cambios de nombre de calles, pasajes y avenidas; los cambios de sentido del tránsito en las calles y pasajes que forman parte de la vialidad menor de uso residencial; la elaboración del plan comunal de desarrollo, y la autorización para el cierre de calles y pasajes ciegos.

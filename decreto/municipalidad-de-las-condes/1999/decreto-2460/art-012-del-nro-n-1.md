@@ -1,0 +1,1 @@
+Artículo 12º.- Cada vez que la Municipalidad tenga interés en cambiar de nombre a una calle, pasaje o avenida, sea de propia iniciativa o a solicitud de un tercero, se recibirá la opinión de todos los vecinos que tengan domicilio en dicha arteria.
