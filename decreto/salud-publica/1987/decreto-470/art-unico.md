@@ -1,0 +1,3 @@
+Artículo único.- Sustitúyese el artículo 20 del Reglamento General de Cementerios, aprobado por decreto supremo Nº 357, de 15 de mayo de 1970, del Ministerio de Salud Pública, por el siguiente:
+"Artículo 20.- El área destinada a sepultación de los cementerios no podrá estar situada a una distancia menor de treinta metros de la ribera de un río, manantial, acequia, pozo u otra fuente que pueda abastecer de agua para la bebida o el riego".
+"Se entenderá por área de sepultación aquella parte de los terrenos del cementerio específicamente destinados a la sepultación de cadáveres o restos humanos".
