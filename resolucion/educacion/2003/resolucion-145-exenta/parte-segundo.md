@@ -1,0 +1,1 @@
+Segundo: La declaración de secreto y reserva de los actos y documentos indicados en el artículo anterior producirá los efectos establecidos en el artículo 10 del decreto supremo Nº 26, del Ministerio Secretaría General de la Presidencia.
