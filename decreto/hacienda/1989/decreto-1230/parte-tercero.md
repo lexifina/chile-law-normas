@@ -381,12 +381,10 @@ todo tipo de
 operaciones aduaneras.
 11.Aeropuerto Carriel Permanente Paso de personas y
 Sur (Concepción) todo tipo de
-12.Puerto de Coronel Permanente Paso de personas y
-operaciones de
-importación de
-graneles sólidos,
-de exportación y
-rancho de naves.
+12.Puerto de Coronel Permanente Paso de personas
+y todo tipo de
+operaciones
+aduaneras
 13.Puerto de Lota Ocasional Paso de personas y
 operaciones de
 exportación y
