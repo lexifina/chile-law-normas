@@ -1,0 +1,1 @@
+"Artículo único. Concédese a doña Elvira Villaseca, viuda del; ex-guardián de la cárcel de Peumo, Ernesto Trujillo, y a sus menores hijos: Ernesto, Andrés, Inés y Olga Ester Trujillo Villaseca, una pensión mensual de ciento veinte pesos, de que disfrutarán en conformidad a la ley de montepío militar.
