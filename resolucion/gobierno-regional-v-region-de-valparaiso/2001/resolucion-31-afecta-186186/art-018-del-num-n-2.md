@@ -4,8 +4,7 @@ V5
 1.1. Usos Permitidos
 1.1.1. Viviendas;
 1.1.2. Equipamiento:
-En la zona V5 se permitirá la localización de los
-siguientes equipamientos:
+En la zona V5 se permitirá la localización de los siguientes equipamientos:
 Tipo Escala Regional Escala Escala
 e Interurbana Comunal Vecinal
 Salud Clínicas Consultorios
@@ -63,8 +62,7 @@ Servicios
 Artesanales Lavanderías
 Costurerías
 Transporte
-1.2. Usos prohibidos: Todo otro uso no indicado
-precedentemente.
+1.2. Usos prohibidos: Todo otro uso no indicado precedentemente.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Para viviendas:
 2.1.1. Subdivisión predial mínima : 1.000 m².
@@ -103,8 +101,7 @@ Zona V 6
 1.1. Usos permitidos:
 1.1.1. Viviendas.
 1.1.2. Equipamientos:
-En esta zona V6 se permitirá la localización
-de los siguientes equipamientos.
+En esta zona V6 se permitirá la localización de los siguientes equipamientos.
 Tipo Escala Comunal Escala Vecinal
 Salud Clínicas Consultorios
 Postas
@@ -158,8 +155,7 @@ Servicios
 Financieros Bancos e Bancos e
 instituciones instituciones
 afines afines
-1.2. Usos prohibidos: Todo uso no indicado
-precedentemente.
+1.2. Usos prohibidos: Todo uso no indicado precedentemente.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Para viviendas:
 2.1.1. Subdivisión predial mínima : 1.000 m².
@@ -205,8 +201,7 @@ V7
 1.1. Usos permitidos:
 1.1.1. Viviendas.
 1.1.2. Equipamientos:
-En la zona V7 se permitirá la localización de los
-siguientes equipamientos:
+En la zona V7 se permitirá la localización de los siguientes equipamientos:
 Tipo Escala Comunal Escala Vecinal
 Salud Clínicas Consultorios
 Postas
@@ -258,8 +253,7 @@ Financieros Bancos y otras Bancos y otras
 oficinas de oficinas de
 instituciones instituciones
 afines afines
-1.2. Usos prohibidos: Todo otro uso no indicado
-precedentemente.
+1.2. Usos prohibidos: Todo otro uso no indicado precedentemente.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Para viviendas con densidad 10 viv./Há.
 2.1.1. Subdivisión predial mínima : 1.000 m².
@@ -322,8 +316,7 @@ V9
 1.1. Usos permitidos:
 1.1.1. Viviendas:
 1.1.2. Equipamientos:
-En la zona V9 se permitirá la localización de los
-siguientes equipamientos:
+En la zona V9 se permitirá la localización de los siguientes equipamientos:
 Tipo Escala Regional Escala Escala
 e Interurbana Comunal Vecinal
 Salud Hospitales Clínicas Consultorios
@@ -490,8 +483,7 @@ V 10
 1.1. Usos permitidos:
 1.1.1. Viviendas.
 1.1.2. Equipamiento.
-En esta zona V 10 se permitirá la localización de
-los siguientes equipamientos:
+En esta zona V 10 se permitirá la localización de los siguientes equipamientos:
 Tipo Escala Comunal Escala Vecinal
 Salud Postas Consultorios
 Educación Institutos Jardines Infantiles
@@ -517,8 +509,7 @@ Profesionales
 Servicios
 Artesanales Jardín de plantas
 Transporte
-1.2. Usos prohibidos: Todo otro uso no indicado
-precedentemente.
+1.2. Usos prohibidos: Todo otro uso no indicado precedentemente.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Para viviendas con densidad de 25 viv./Há.:
 2.1.1. Subdivisión predial mínima : 400 m2
@@ -576,8 +567,7 @@ V 11
 1.1. Usos permitidos:
 1.1.1. Viviendas:
 1.1.2. Equipamientos:
-En la zona V 11 se permitirá la localización de
-los siguientes equipamientos:
+En la zona V 11 se permitirá la localización de los siguientes equipamientos:
 Tipo Escala Comunal Escala Vecinal
 Salud Clínicas Consultorios
 Postas Dispensatorios
@@ -638,8 +628,7 @@ Servicio de
 automóviles
 Edificio de
 estacionamiento
-1.2. Usos prohibidos: Todo otro uso no
-indicado precedentemente.
+1.2. Usos prohibidos: Todo otro uso no indicado precedentemente.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Para viviendas con densidad de 16 viv./Há.:
 2.1.1. Subdivisión predial mínima : 600 m2
@@ -701,8 +690,7 @@ V 12
 1.1. Usos permitidos:
 1.1.1. Viviendas
 1.1.2. Equipamientos:
-En esta zona V 12 se permitirá la localización
-de los siguientes equipamientos:
+En esta zona V 12 se permitirá la localización de los siguientes equipamientos:
 Tipo Escala Comunal Escala Vecinal
 Salud
 Educación Universidades
@@ -726,8 +714,7 @@ Profesionales
 Servicios
 Artesanales
 Transporte
-1.2. Usos prohibidos: Todo otro uso no indicado
-precedentemente.
+1.2. Usos prohibidos: Todo otro uso no indicado precedentemente.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 2.1. Para viviendas con densidad de 14 viv./Há.:
 2.1.1. Subdivisión predial mínima : 1.500 m2
@@ -781,8 +768,7 @@ V 13
 1.1. Usos permitidos:
 1.1.1. Viviendas
 1.1.2. Equipamientos:
-En esta zona V 13 se permitirá la localización de
-los siguientes equipamientos.
+En esta zona V 13 se permitirá la localización de los siguientes equipamientos.
 Tipo Escala Comunal Escala Vecinal
 Salud Clínicas Consultorios
 Postas Dispensatorios
@@ -848,8 +834,7 @@ Estación de servicio
 automotor
 Edificio de
 estacionamiento
-1.2. Usos prohibidos: Todo otro uso no indicado
-precedentemente.
+1.2. Usos prohibidos: Todo otro uso no indicado precedentemente.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Para viviendas con densidad de 20 viv./Há.:
 2.1.1. Subdivisión predial mínima : 1.000 m2
@@ -934,72 +919,30 @@ el artículo 2.6.3.
 V 14
 1. USOS DEL SUELO
 1.1. Usos permitidos
-Equipamiento: Areas verdes, parques, plazas,
-jardines, juegos infantiles.
-1.2. Usos prohibidos: Todo otro uso no indicado
-precedentemente.
+Equipamiento: Areas verdes, parques, plazas, jardines, juegos infantiles.
+1.2. Usos prohibidos: Todo otro uso no indicado precedentemente.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
-2.1. Subdivisión predial
-mínima : No se permite la subdivisión.
-2.2. Coef. máx. de
-constructibilidad : 0.01
-2.3. Sólo se permitirán las construcciones que sean
-complementarias al uso del suelo permitido, tales
-como: fuentes de agua, glorietas, kioscos, juegos
-infantiles, miradores, mobiliario urbano u otras
-similares, de ornato no habitable.
-Las condiciones de edificación para estas obras
-complementarias serán determinadas en proyectos
-específicos, los cuales deberán ser aprobados por
-la D.O.M.
-2.4. En la aprobación de cada loteo la Dirección de
-Obras Municipales determinará el lugar a que se
-deberá imputar las áreas verdes, emplazándolas, ya
-sea en el Parque Los Pellines y/o en el Parque
-Norte cumpliendo lo estipulado por la Ordenanza
-General de Urbanismo y Construcciones, en el
-artículo 2.2.5.
-Una vez que se haya completado la imputación a las
-áreas verdes de los referidos parques,
-correspondientes a los diferentes loteos de
-Seccional, el excedente deberá entregarse donde
-corresponda.
-2.5. El ancho del Parque Los Pellines y del Parque
-Norte será variable, con un promedio de 25 m. para
-el primero y de 35 m. para el segundo.
+2.1. Subdivisión predial mínima : No se permite la subdivisión.
+2.2. Coef. máx. de constructibilidad : 0.01
+2.3. Sólo se permitirán las construcciones que sean complementarias al uso del suelo permitido, tales como: fuentes de agua, glorietas, kioscos, juegos infantiles, miradores, mobiliario urbano u otras similares, de ornato no habitable.
+Las condiciones de edificación para estas obras complementarias serán determinadas en proyectos específicos, los cuales deberán ser aprobados por la D.O.M.
+2.4. En la aprobación de cada loteo la Dirección de Obras Municipales determinará el lugar a que se deberá imputar las áreas verdes, emplazándolas, ya sea en el Parque Los Pellines y/o en el Parque Norte cumpliendo lo estipulado por la Ordenanza General de Urbanismo y Construcciones, en el artículo 2.2.5.
+Una vez que se haya completado la imputación a las áreas verdes de los referidos parques, correspondientes a los diferentes loteos de Seccional, el excedente deberá entregarse donde corresponda.
+2.5. El ancho del Parque Los Pellines y del Parque Norte será variable, con un promedio de 25 m. para el primero y de 35 m. para el segundo.
 V 15
 1. USOS DEL SUELO
 1.1. Usos permitidos
 Equipamiento municipal:
-Esta zona es destinada a equipamiento Municipal
-graficada en plano Seccional LM y se irá
-entregando en la medida que se vaya loteando. En
-la aprobación de cada loteo la Dirección de Obras
-Municipales determinará el lugar al que se debe
-imputar, cumpliendo además lo estipulado por la
-Ordenanza General de Urbanismo y Construcciones,
-en el artículo 2.2.5.
-La Dirección de Obras Municipales determinará las
-normas, en relación a las condiciones de
-subdivisión y edificación, teniendo en
-consideración, los estándares de los barrios o
-urbanizaciones adyacentes.
-Una vez que se haya completado la imputación de
-los equipamientos en la zona V15, correspondientes
-a los diferentes loteos del presente Seccional, el
-excedente deberá entregarse donde corresponda.
-Las cesiones se efectuarán además de acuerdo a lo
-establecido en el artículo 70 de la Ley General de
-Urbanismo y Construcciones, bajo las condiciones
-determinadas en los artículos 2.2.6 y 2.2.7, de la
-Ordenanza General de Urbanismo y Construcciones.
+Esta zona es destinada a equipamiento Municipal graficada en plano Seccional LM y se irá entregando en la medida que se vaya loteando. En la aprobación de cada loteo la Dirección de Obras Municipales determinará el lugar al que se debe imputar, cumpliendo además lo estipulado por la Ordenanza General de Urbanismo y Construcciones, en el artículo 2.2.5.
+La Dirección de Obras Municipales determinará las normas, en relación a las condiciones de subdivisión y edificación, teniendo en consideración, los estándares de los barrios o urbanizaciones adyacentes.
+Una vez que se haya completado la imputación de los equipamientos en la zona V15, correspondientes a los diferentes loteos del presente Seccional, el excedente deberá entregarse donde corresponda.
+Las cesiones se efectuarán además de acuerdo a lo establecido en el artículo 70 de la Ley General de Urbanismo y Construcciones, bajo las condiciones determinadas en los artículos 2.2.6 y 2.2.7, de la Ordenanza General de Urbanismo y Construcciones.
 V 16
 1. USOS DEL SUELO
 1.1. Usos permitidos
 Equipamiento:
 Servicios de utilidad pública de Agua Potable
-1.2. Usos prohibidos: Todo otro uso no indicado
-precedentemente.
+1.2. Usos prohibidos: Todo otro uso no indicado precedentemente.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Subdivisión predial mínima : 5.000 m2
 2.2. Coef. máx. de
@@ -1015,13 +958,5 @@ Ordenanza General de
 Urbanismo y
 Construcciones, en
 el artículo 2.6.3.
-2.6. Sólo se permitirán las construcciones que sean
-complementarias al uso del suelo permitido, tales
-como: salas de máquinas, viviendas del cuidador,
-estanques de distribución y/o de regulación, salas
-de bombas u otras similares. Las condiciones de
-edificación para estas obras complementarias serán
-determinadas en proyectos específicos, los cuales
-deberán ser aprobados por la D.O.M. de Concón.
-Para determinar el lugar de esta zona, se cuenta
-con el monolito V32B existente.
+2.6. Sólo se permitirán las construcciones que sean complementarias al uso del suelo permitido, tales como: salas de máquinas, viviendas del cuidador, estanques de distribución y/o de regulación, salas de bombas u otras similares. Las condiciones de edificación para estas obras complementarias serán determinadas en proyectos específicos, los cuales deberán ser aprobados por la D.O.M. de Concón.
+Para determinar el lugar de esta zona, se cuenta con el monolito V32B existente.
