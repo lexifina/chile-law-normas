@@ -1,0 +1,4 @@
+1.- Modifícase el Plan Regulador de Iquique aprobado por DS No. 233 (V. y U.) del 29.10.81; y el Decreto Supremo No. 05 del 15.01.86 (V. v U.) en el sentido de sustituir en el artículo 23°, Subsector D-3 El Camino Bellavista, para uso de suelo de equipamiento, destino turístico y, a continuación del adjetivo "cada", el guarismo 50 m2. por 100 m2.
+Asimismo, sustitúyase en el Subsector F-2 Balneario, para el uso de suelo de equipamiento destino turístico y, a continuación del adjetivo "cada", el guarismo 25 m2. por 100 m2.
+2.- Publiquese el texto íntegro de la presente Resolución en el Diario Oficial de la República de Chile y un extracto de la misma en el Diario de mayor circulación de la Comuna de Iquique.
+3.- Archívese un ejemplar oficial de esta modificación en el Conservador de Bienes Raíces de Iquique.
