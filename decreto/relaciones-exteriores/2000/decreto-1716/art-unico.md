@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de Colombia para la Puesta en Marcha de la Cooperación Bilateral en Materia de Desarrollo Alternativo, suscrito el 11 de octubre de 2000; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
