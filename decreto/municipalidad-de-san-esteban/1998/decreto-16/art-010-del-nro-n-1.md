@@ -1,0 +1,1 @@
+Artículo Nº 10.- Las infracciones serán sancionadas con multas que oscilarán entre una a tres Unidades Tributarias Mensuales (U.T.M), vigentes a la fecha de la resolución del juez de Policía Local, sin perjuicio de las sanciones establecidas en otras normas legales o reglamentarias.
