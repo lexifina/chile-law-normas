@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "ASOCIACION DEPORTIVA EL CORTIJO DE CONCHALI"
+Santiago, 14 de Septiembre de 1992.- Hoy se decretó lo que sigue:
+Num. 1.229.- Vistos: Estos antecedentes, lo dispuesto en el artículo 29 del decreto supremo No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y en el decreto supremo de Justicia No. 1440, de 04 de noviembre de 1981, y lo informado por el Sr. Intendente de la Región Metropolitana y por la Dirección General de Deportes y Recreación,
+Decreto:
