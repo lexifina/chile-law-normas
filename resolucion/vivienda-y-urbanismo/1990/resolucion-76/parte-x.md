@@ -1,0 +1,4 @@
+1°.- Apruébase el Nuevo Plan Regulador Comunal de Parral (comprende la ciudad de Parral y Localidad de Catillo) compuesto de: Una Memoria Explicativa, Un Estudio de Factibilidad de agua potable y alcantarillado, la Ordenanza Local y los Planos No. PRPa 01 y PRPa 02 Escala 1:5.000 que lo grafican los que igualmente se aprueban.
+2°.- Derógase el Plan Regulador Comunal de Parral aprobado por decreto supremo No. 1.410 (V. y U.) del 26 de Octubre de 1965 y el límite Urbano de la Localidad de Catillo aprobado por Decreto Supremo No. 184 (V. y U.) del 27 de Marzo de 1968.
+3°.- Publíquese el texto íntegro de la presente resolución y de la Ordenanza Local del Plan Regulador Comunal en el Diario Oficial y un extracto de ellos en el diario de mayor circulación de la comuna.
+4°.- Archívese un ejemplar oficial de los Planos No. PRPa 01 y PRPa 02 en el Conservador de Bienes Raíces de Parral.
