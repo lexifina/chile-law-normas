@@ -1,0 +1,2 @@
+1º.- Autorízase a la Empresa de los Ferrocarriles del Estado, para suprimir el cruce público a nivel del Km. 25,312 (Escorial), ubicado entre las estaciones de Palomar y San Felipe, del Ramal Los Andes.
+2º.- Exclúyase dicho cruce público a nivel de la nómina establecida en el artículo 2º, del decreto supremo N° 500, de 21 de Agosto de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes.
