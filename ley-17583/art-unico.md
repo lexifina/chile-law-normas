@@ -1,0 +1,2 @@
+"Artículo único.- Reconócese, por gracia, para todos los efectos legales, los 6 años, 4 meses y 27 días en que don Pedro Alfonso Araya Pereira se desempeñó como Director de la Casa de Socorros de Villa Prat, departamento de Lontué, entre el 31 de Diciembre de 1932 y el 27 de Mayo de 1939.
+El gasto que demande la aplicación de la presente ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda".
