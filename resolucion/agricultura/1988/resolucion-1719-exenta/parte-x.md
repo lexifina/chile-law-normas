@@ -1,2 +1,0 @@
-1º.- Derógase las resoluciones No. 306 de 1984; No. 980 de 1984; No. 1.174 de 1985 y No. 140 de 1986, expedidas por el Servicio Agrícola y Ganadero.
-2º.- Prohíbese el ingreso, tenencia, uso, consumo y comercialización de papa y sus envases en la Provincia de Arauco de la VIII Región y en las Regiones IX, X, XI y XII, con excepción de sus propias producciones y de las que provengan sólo de las Regiones antes citadas,
