@@ -1,0 +1,1 @@
+2º Déjase sin efecto el anterior Reglamento Especial de Calificaciones del Fondo de Solidaridad e Inversión Social, el que fue aprobado por decreto Nº 209, de 1999, del Ministerio de Planificación y Cooperación.
