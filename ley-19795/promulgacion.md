@@ -1,0 +1,3 @@
+En consecuencia, y habiéndose dado cumplimiento al control de constitucionalidad establecido en el artículo 82, Nº 1, de la Constitución Política de la República; y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 15 de febrero de 2002.- RICARDO LAGOS ESCOBAR, Presidente de la República.- María Ariadna Hornkohl Venegas, Ministra del Trabajo y Previsión Social (S).- Mario Marcel Cullell, Ministro de Hacienda (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., María Ariadna Hornkohl Venegas, Subsecretaria de Previsión Social.
