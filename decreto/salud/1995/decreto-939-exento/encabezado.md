@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE LA QUE INDICA
+Núm. 939 exento.- Santiago, 21 de Abril de 1995.- Visto: lo solicitado en el oficio N° 11.080-400, de 13 de enero de 1995, del Instituto Nacional de Normalización; lo informado por memorándum N° 4B/368, de 31 de marzo de 1995, del Jefe de División Programas de Salud del Ministerio de Salud; lo establecido en el artículo 1° N° 30 del decreto N° 654 de 1994, del Ministerio del Interior; en la resolución N° 55 de 1992 de la Contraloría General de la República y teniendo presente las atribuciones que me confieren los artículos 4° y 6° del decreto ley N° 2763, de 1979 y los artículos, 32 N° 8 y 35 de la Constitución Política del Estado,
+D e c r e t o:
