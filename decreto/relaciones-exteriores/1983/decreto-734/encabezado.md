@@ -1,4 +1,5 @@
-APRUEBA EL REGLAMENTO ORGANICO DE LA ACADEMIA DIPLOMATICA DE CHILE "ANDRES BELLO"
+APRUEBA EL REGLAMENTO ORGANICO DE LA ACADEMIA
+DIPLOMATICA DE CHILE "ANDRES BELLO"
 Núm. 734.- Santiago, 27 de Octubre de 1983.- Vistos: Los artículos 24, 32 N° 8 y disposición transitoria Décimo Cuarta de la Constitución Política de la República de Chile, DFL N°s 338 de 1960, 161 de 1978 y 33 de 1979, estos dos últimos del Ministerio de Relaciones Exteriores, y
 Considerando:
 Que el Reglamento Orgánico de la Academia Diplomática de Chile "Andrés Bello", dictado por decreto N° 799, de 20 de Noviembre de 1974, del Ministerio de Relaciones Exteriores, no corresponde ya a las necesidades y estructuras básicas de este centro de estudios;
