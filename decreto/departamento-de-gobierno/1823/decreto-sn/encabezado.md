@@ -1,0 +1,3 @@
+ACADEMIA DE PRACTICA.
+Santiago, Febrero 13 de 1823.
+Teniendo en consideración la Junta Gubernativa que la Academia de leyes y práctica forense era uno de los principales ornamentos literarios de Chile: que por la planta dada al Instituto Nacional quedó restablecida como sección del mismo Instituto Nacional quedó restablecida como sección del mismo Instituto; y que es del mayor interes público que los literatos que se dedican a la noble y delicada profesión de la abogacía, se preparen por un estudio que los literatos que se dedican a la noble y delicada profesión de la abogacía, se preparen por n estudio constante y notorio, y los ciudadanos tengan suficiente garantía de la idoneidad de las personas, a quienes encomiendan la defensa de sus derechos, decreta:
