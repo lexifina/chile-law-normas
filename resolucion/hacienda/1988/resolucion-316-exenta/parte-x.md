@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Fernando Aníbal Pinto Miranda, Rut 8.386.170-3, grado 7° EU. Nivel III del Escalafón de Directivos, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la V Región.
