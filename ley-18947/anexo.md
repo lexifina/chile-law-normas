@@ -1,0 +1,2 @@
+TRIBUNAL CONSTITUCIONAL PROYECTO DE LEY QUE MODIFICA LEY N° 18.460, LEY ORGANICA CONSTITUCIONAL DEL TRIBUNAL CALIFICADOR DE ELECCIONES Y N° 18.918, ORGANICA CONSTITUCIONAL DEL CONGRESO NACIONAL
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que este Tribunal ejerciera el control de su constitucionalidad y que por sentencia de 15 de febrero de 1990 declaró que el proyecto remitido es constitucional.- Rafael Larraín Cruz, Secretario.
