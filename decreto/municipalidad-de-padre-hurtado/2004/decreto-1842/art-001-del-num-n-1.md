@@ -1,0 +1,1 @@
+Artículo 1º: La ley Nº 18.287, otorga al Juez de Policía Local la facultad de conmutar todo o parte de la multa aplicada, por la realización de trabajos en beneficio de la comunidad, contenidos en un plan establecido por la Municipalidad, siempre que así lo pida expresamente el infractor, fundado en la carencia de medios económicos suficientes para el pago de la multa.
