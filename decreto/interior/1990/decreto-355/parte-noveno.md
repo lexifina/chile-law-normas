@@ -1,0 +1,1 @@
+Artículo noveno: Los miembros de la Comisión desempeñarán sus funciones ad honorem. El Secretario y el personal de secretaría serán remunerados como funcionarios a contrata. El Ministerio de Justicia otorgará el apoyo técnico y administrativo que sea necesario.
