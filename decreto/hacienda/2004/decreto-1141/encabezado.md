@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 846, DE 1989, EN SU TEXTO REEMPLAZADO POR EL DECRETO Nº 696, DE 2001
+Núm. 1.141.- Santiago, 20 de diciembre de 2004.- Vistos: Lo dispuesto en el artículo 90 de la ley Nº 18.768; el decreto con fuerza de ley Nº 120, de 1960; el decreto ley Nº 1.298, de 1975; la ley Nº 18.851; el decreto supremo Nº 846, de Hacienda, de 1989, en su texto reemplazado por el decreto supremo Nº 696, de Hacienda de 2001, modificado por el decreto supremo Nº 428, de Hacienda de 2003; lo propuesto por Polla Chilena de Beneficencia S.A. en su oficio Nº 1.034 de fecha 27 de agosto de 2004, y las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile, dicto el siguiente:
+Decreto:
