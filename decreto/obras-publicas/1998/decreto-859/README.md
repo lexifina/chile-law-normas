@@ -1,6 +1,6 @@
 # Decreto 859 de 1998, Ministerio de Obras Públicas: ADJUDICA CONTRATO DE CONCESION PARA LA EJECUCION, CONSERVACION Y EXPLOTACION DE LAS OBRAS PUBLICAS FISCALES COMPRENDIDAS ENTRE LOS KILOMETROS 29,014 Y 219,490 DE LA RUTA 5 SUR, INCLUYENDOSE LAS OBRAS CORRESPONDIENTES AL ACCESO SUR A SANTIAGO, COMPRENDIDAS ENTRE LOS KILOMETROS 0,0 Y 46,586 DE LA AUTOPISTA ACCESO SUR A SANTIAGO. COMPRENDE ADEMAS LAS OBRAS CORRESPONDIENTES A LA OBRA BY PASS A LA CIUDAD DE RANCAGUA, COMPRENDIDAS ENTRE LOS KILOMETROS 66,76 Y 94,829 DE LA RUTA 5 SUR DENOMINADAS ''CONCESION INTERNACIONAL RUTA 5 TRAMO SANTIAGO TALCA Y ACCESO SUR A SANTIAGO''
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=123606&idVersion=2001-07-10>
-- Date: 2001-07-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de julio de 2001 (2001-07-10))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=123606&idVersion=2001-10-06>
+- Date: 2001-10-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de octubre de 2001 (2001-10-06))
 - Text layer: html
 - Units: full text (no article headings found)
