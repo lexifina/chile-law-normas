@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Específico entre la República de Chile y el Reino de Bélgica relativo al Proyecto de Cooperación "Fortalecimiento de la Acción Social y Comunitaria de la Fundación de La Familia", suscrito el 19 de noviembre de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
