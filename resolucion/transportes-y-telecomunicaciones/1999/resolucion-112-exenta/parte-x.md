@@ -124,11 +124,11 @@ de Los Andes, Av. Argentina, Membrillar,
 Av. Chacabuco, República Argentina,
 Arturo Prat, Raúl Vargas, Elías Foncea
 hasta el recinto.
-Salida: Desde el recinto continúa por Elías
+Salida: desde el recinto continúa por Elías
 Foncea, Raúl Vargas, Arturo Prat, Av.
 Chile, Av. Chacabuco, Av. Independencia,
-Esmeralda, Membrillar, Las Heras, Av.
-Santa Teresa de Los Andes, Esmeralda
+Esmeralda, Membrillar, O'Higgins, Av.
+Independencia, Esmeralda , Esmeralda
 Poniente, Camino Los Villares.
 c) Servicios desde y hacia San Esteban (continúen o no hacia San Felipe):
 Acceso: Puente David García, Av. Hermanos Clark,
@@ -146,18 +146,21 @@ Hermanos Clark, Puente David García.
 a) Servicios desde y hacia Valparaíso:
 Ruta 60 Ch, San Rafael, Av. Argentina Poniente, Av. Santa Teresa de Los Andes, Esmeralda Poniente, Pedro Aguirre Cerda, San Rafael, Ruta 60 Ch.
 b) Servicios desde y hacia San Felipe:
-Ruta 60 Ch, San Rafael, Av. Argentina Poniente, Av. Argentina, Membrillar, O'Higgins, Av. Independencia, Av. Argentina, Av. Argentina Poniente, San Rafael, Ruta 60 Ch.
+Ruta 60 CH, San Rafael, Av. Argentina Poniente, Av. Argentina, Rancagua, Esmeralda, Av. Santa Teresa, Av. Argentina Poniente, San Rafael, Ruta 60 CH.
 c) Servicios desde el sector poniente hacia el sector sur-poniente de la comuna de Los Andes y viceversa.
 Ruta 60 Ch, San Rafael, Av. Argentina Poniente, Av. Santa Teresa de Los Andes, Ruta 57 Ch y viceversa.
 d) Servicios desde y hacia Santiago:
 Ruta 57 Ch, Av. Santa Teresa de Los Andes, Av. Chacabuco, Av. Independencia, Av. Argentina, Av. Santa Teresa de Los Andes, Ruta 57 Ch.
 e) Servicios desde y hacia la comuna de Calle Larga:
-Ruta 57 Ch, Av. Santa Teresa de Los Andes, Av. Argentina, Membrillar, Av. Chacabuco, Av. Santa Teresa de Los Andes, Ruta 57 Ch.
+Ruta 57 CH, Av. Santa Teresa de los Andes, Av. Argentina, Rancagua, Esmeralda, Av. Santa Teresa de los Andes, Ruta 57 CH.
 f) Servicios desde y hacia el sector de San Vicente:
 Av. Pascual Baburizza, Av. Independencia, Av. Argentina, Membrillar, Av. Chacabuco, Av. Pascual Baburizza.
 g) Servicios desde y hacia el sector oriente de la comuna de Los Andes:
 Ruta 60 Ch, General Del Canto, Av. Argentina Oriente, Av. Argentina, Membrillar, O'Higgins, Av. Independencia, General Del Canto, Ruta 60 Ch.
-h) Servicios desde y hacia San Esteban (continúen o no hacia San Felipe):
-Puente David García, Av. Hermanos Clark, Av. Argentina, Membrillar, O'Higgins, Independencia, Av. Argentina, Av. Hermanos Clark, Puente David García.
+h) Servicios desde y hacia la comuna de San Esteban:
+Puente David García, Av. Hermanos Clark, Av. Argentina, Rancagua, Esmeralda, Santa Rosa, O'Higgins, Av. Independencia, Av. Argentina, Av. Hermanos Clark, Puente David García.
+i) Servicios desde y hacia la comuna de Rinconada: (continúen o no hacia San Felipe)
+Camino Los Villares, Esmeralda Poniente, Balmaceda, Rodríguez, Av. Santa Teresa de los Andes, Av.
+Argentina, Rancagua, Esmeralda, Esmeralda Poniente, Camino Los Villares.
 6º La presente resolución entrará en vigencia transcurridos 60 días de la fecha de su publicación en el Diario Oficial.
 7º Carabineros de Chile e inspectores fiscales y municipales fiscalizarán el fiel cumplimiento de la presente resolución.
