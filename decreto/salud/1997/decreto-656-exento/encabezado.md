@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE LA QUE INDICA
+Núm. 656 exento.- Santiago, 31 de marzo de 1997.- Visto: lo solicitado en oficio Nº 12.477-300 de 8 de enero de 1997 del Instituto Nacional de Normalización; lo informado por el Jefe de la División de Salud Ambiental a través de su memorándum Nº 4B/60, de 3 de febrero de 1997; lo establecido en el artículo 1º Nº 30 del decreto Nº 654, de 1994, del Ministerio del Interior; en la resolución Nº 55, de 1992, de la Contraloría General de la República; las facultades que me confieren los artículos 4º y 6º del decreto ley Nº 2.763, de 1979 y teniendo presente lo dispuesto en los artículos 24 y 32 Nº 8 de la Constitución Política de la República,
+D e c r e t o:
