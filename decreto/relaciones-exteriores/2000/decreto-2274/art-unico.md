@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre las Repúblicas de Chile y de Colombia sobre Asistencia a la Niñez, suscrito el 16 de julio de 1991; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
