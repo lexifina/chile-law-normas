@@ -1,0 +1,1 @@
+Artículo 2.o Para la aplicación de las disposiciones contenidas en el Título IV de la presente ley, deberá previamente darse complimiento a lo prescrito en el artículo 41 de la ley que crea el Banco de Chile.
