@@ -14,10 +14,9 @@ Habitacional Precio de la Vivienda
 100 Más de 500 UF hasta 600 UF
 OFERTA 1
 Comuna Recursos Disponibles
-Rancagua 10.090 UF
+Rancagua 10.810 UF.
 Antigüedad Libreta Ahorro 12 meses
-Fecha acreditación ahorro 30 de septiembre de 2003
-Ahorro mínimo postulación 20 UF
+Fecha acreditación ahorro 30 de septiembre de 2003 Ahorro mínimo postulación 20 UF
 Crédito Hipotecario Por entidad crediticia
 bancaria
 OFERTA 2
