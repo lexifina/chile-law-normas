@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- Mario Ebner Pinochet, Director Nacional de Industria y Comercio. Lo que transcribe a Ud. para su conocimiento y dem s fines. Adriana Alvarez Sarret, Jefe Unidad de Administración subrogante.
