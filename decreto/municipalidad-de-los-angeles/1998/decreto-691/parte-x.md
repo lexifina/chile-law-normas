@@ -1,0 +1,1 @@
+Artículo 1.- Los establecimientos de entretenciones electrónicas, taca tacas, salas de billar y salas de pool, deberán cumplir las normas de emplazamiento fijadas por los instrumentos de planificación territorial vigentes de la comuna de Los Angeles, con las demás disposiciones legales aplicables y, en especial, con las normas que se establecen en la presente ordenanza.
