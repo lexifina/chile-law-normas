@@ -1,0 +1,3 @@
+PROMULGA MODIFICACION DEL PLAN REGULADOR COMUNAL DE SANTIAGO
+Secc. 2da. Núm. 2.- Santiago, 3 de enero de 2003.- Vistos: antecedentes Nº1.794/02, resolución exenta Nº281, del 16 de mayo 2002, de Comisión Regional del Medio Ambiente de la Región Metropolitana; acuerdo Nº114, del 10 de julio 2002, del Concejo de Santiago; decreto Alcaldicio Secc. 2da. Nº98, de fecha 30 de julio del mismo año; oficio Nº4.120, del 5 de diciembre 2002, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; y oficio Nº541, del 12 de diciembre en curso, de la Asesoría Urbana, y en ejercicio de las atribuciones que me confiere la ley Nº18.695, de 1988, Orgánica Constitucional de Municipalidades;
+D e c r e t o:
