@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para la Educación y el Desarrollo San Nicolás", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 27 de septiembre y 27 de noviembre de 1991 y 31 de enero de 1992, otorgadas ante los Notarios Públicos de Santiago, don Víctor Olguín Peña, suplente de don Pedro Sadá Azar, la primera y tercera, y ante este último, la segunda, respectivamente.
