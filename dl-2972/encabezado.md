@@ -1,0 +1,5 @@
+ESTABLECE QUE LAS INSTITUCIONES DE PREVISION SOCIAL QUE INDICA DEBERAN OTORGAR LAS ESCRITURAS DEFINITIVAS DE COMPRAVENTA DE VIVIENDAS EN FAVOR DE LOS ASIGNATARIOS SELECCIONADOS, AUN DESPUES DE QUE ESTOS HAYAN PERDIDO LA CALIDAD DE IMPONENTES O PENSIONADOS
+Santiago, 5 de Diciembre de 1979.- Hoy se decretó lo siguiente:
+Núm. 2.972.- Visto: lo dispuesto en los decretos leyes Nºs. 1 y 128, de 1973; 527, de 1974; y 991, de 1976.
+La Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
+Decreto ley:
