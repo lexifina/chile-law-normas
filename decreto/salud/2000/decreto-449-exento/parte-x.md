@@ -2,8 +2,7 @@
 2.- Asígnese a las autoridades Seremis y Jefaturas de este Ministerio, que a continuación se indican, el uso privativo de los vehículos que más adelante se detallan, para el cumplimiento de las actividades de sus cargos.
 1) Automóvil para el Sr. Ministro, marca Toyota, modelo Camry LE 2.200 c.c. año 1999, color beige metálico, motor Nº 5S-0773059, chassis Nº JTB53SK20W0238380, inscripción R.N.V.M.: TE.1571-0.
 2) Automóvil para el Sr. Director de Presupuesto y Administración, marca Daewoo, modelo Espero Base M/T 2000 c.c. año 1997, color verde oscuro, motor Nº 164128, chassis Nº KLAJF19W1VB-164128, inscripción R.N.V.M.: PT.4865-7.
-3) Automóvil para el Subsecretario, marca Ford, modelo Taurus GL, año 1995, color verde oscuro, motor Nº 164128, chassis Nº 1FALP52U2SG-164128, inscripción R.N.V.M.
-NG.5650-K.
+3).- Automóvil para el Subsecretario marca Peugeot, modelo 406 D-9, 2.2 c.c., año 2000, color rojo vulcano, motor Nº 10HKH53016576, chassis Nº YS004755, inscripción R.N.V.M. TV.9158-0."
 4) Automóvil para el Sr. Jefe de Gabinete Sr. Ministro, marca Mazda, modelo 626 GLX 2,0, año 1999, color azul oscuro, motor Nº FS-496500, chassis Nº JMZ-GLF5-01205235, inscripción R.N.V.M.: TE.4794-9.
 5) Automóvil para el Jefe de División de Inversiones y Desarrollo de la Red Asistencial, marca Daewoo, modelo Espero 2.0, 2.000 c.c., año 1997, color plateado, motor Nº 186522, chassis Nº KLAJF19W1VB175639, inscripción R.N.V.M.:
 RK.6310-8.
@@ -21,11 +20,12 @@ KG.7163-5.
 15) Automóvil para el Seremi de Salud III Región, marca Subaru, modelo Legacy 1.8 DL, año 1992, color blanco, motor Nº 532540, chassis Nº 045399, inscripción R.N.V.M.:
 KG.7164-3.
 16) Automóvil para el Seremi IV Región, marca Subaru, modelo Legacy 1.8 DL, año 1992, color blanco, motor Nº 55057, chassis Nº 047458, inscripción R.N.V.M.: KG.7164-2.
-17) Automóvil para Seremi de Salud V Región, marca Toyota Hi Lux Standard, modelo YN 54, doble cabina, tracción simple, motor bencinero de 4 cilindros, 1.800 c.c., 5 velocidades, capacidad de carga útil para 825 kilos, motor Nº 2Y-0712103, chassis Nº YN 85-0034778, color gris metálico, año 1993, Stock 52566, inscripción R.N.V.M.: 4827-2.
+17).- Automóvil para Seremi de Salud V Región, marca Ford, modelo Taurus GL, año 1995, color verde oscuro, motor Nº 1645128, chassis Nº 1FALP52U2SG-164128, inscripción R.C.V.M. NG.5650-K
 18) Automóvil para el Seremi de Salud de la VI Región, marca Subaru, modelo Legacy 1.8 DL, año 1992, color rojo metálico, motor Nº 552925, chassis Nº 047760, inscripción R.N.V.M.:
 KG.7166-K.
 19) Automóvil para Seremi de Salud de la VII Región, marca Toyota Hi Lux Standard, modelo YN 85L-P.R.M.R.S., tracción simple, motor bencinero de 4 cilindros, 1.800 c.c., 5 velocidades, capacidad de carga útil 8.215 kilos, motor Nº 2-0710093, chassis Nº YN 85-00334217, color gris oscuro azulado, año 1993, inscripción R.N.V.M. KF.4826-4.
-20) Automóvil para el Seremi de Salud VIII Región, marca Subaru, modelo Legacy 1.8 DL, año 1992, color plata, motor Nº 548527, chassis Nº 047374, inscripción R.N.V.M.: KG.7162-7.
+20) Automóvil para el Seremi de Salud VIII Región, marca Subaru, modelo Legacy 1.8 DL, año 1992, color plata, motor Nº 548527, chassis Nº 047374, inscripción R.N.V.M.:
+KG.7162-7.
 21) Automóvil para el Seremi de Salud IX Región, marca Subaru, modelo Legacy 1.8 GL AT, año 1991, color gris arenisca, motor Nº 273136, chassis Nº 022937, inscripción R.N.V.M.: DJ.6351-6.
 22) Automóvil para el Seremi de Salud de la X Región, marca Subaru, modelo Legacy 1.8 DL, año 1992, color rojo metálico, motor Nº 550829, chassis Nº 047601, inscripción Nº 047601 R.N.V.M.: KG.7161-9.
 23) Automóvil para el Seremi de Salud de la XI Región, marca Toyota Hi Lux Stand, modelo YN 106L-P.R.M.R.S., motor Nº 4Y 0349181, chassis Nº YN 106-0012560, color verde oscuro metálico, año 1993, inscripción R.N.V.M.: BD.8012.
