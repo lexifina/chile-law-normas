@@ -1,0 +1,2 @@
+01) Postérguese por única vez y atendido los fundamentos expresados, hasta el 30 de Octubre de 1990, la realización de la Rifa que se autorizó al Club Deportivo Comercial de Temuco, por la Resolución Exenta señalada en los Vistos 02.
+02) La entidad referida, deberá dar cumplimiento a todo lo demás previsto en la Resolución Exenta que autorizó su Rifa, publicando en un diario local y en uno de circulación en todo el país, el segundo domingo siguiente al sorteo los resultados obtenidos, especificando claramente los números premiados y nombre de los favorecidos.
