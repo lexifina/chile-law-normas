@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo No. 721, de 04 de junio de 1992, que concedió personalidad jurídica a la entidad denominada "Fundación para la Promoción y el Desarrollo de la Mujer", en el sentido que el nombre correcto de dicha corporación es "Fundación para la Promoción y Desarrollo de la Mujer", que podrá usar la sigla "PRODEMU" y no como en dicho decreto se señala.
