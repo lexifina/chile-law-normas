@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Educación y Tecnología", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de Julio de 1990, y 6 de Febrero de 1991, otorgadas ante el Notario Público de Santiago, don Humberto Quezada Moreno.
