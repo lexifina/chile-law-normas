@@ -1,0 +1,1 @@
+"Artículo único. Declárase incorporado el departamento de Cauquenes, de la provincia de Maule, a los beneficios tributarios establecidos en el artículo 15°, letra h), de la ley 15.142 y por el artículo 29° de la ley 15.143".
