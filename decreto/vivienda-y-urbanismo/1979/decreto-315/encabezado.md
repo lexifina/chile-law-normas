@@ -1,0 +1,7 @@
+APRUEBA REGLAMENTO PARA LA ASIGNACION Y EL OTORGAMIENTO DE TITULO DE DOMINIO DE SITIOS EN LOTEOS O POBLACIONES FISCALES TRASPASADOS A LOS SERVIU POR EL MINISTERIO DE TIERRAS Y COLONIZACION
+Santiago, 31 de Julio de 1979.- Hoy se decretó lo que sigue:
+Núm. 315.- Visto: El D.S. N° 176, del Ministerio del Interior, de 1976; el D.L. N° 1.305, de 1976; el D.S. N° 355 (V. y U.), de 1976, y en especial lo previsto en sus artículos 5° y 26°, letra l); el artículo 13°, de la ley N° 16.742; el D.L. número 2.552, de 1979; el Título IV del D.F.L. N° 2, de 1959; el N° 3°, del artículo 2°, y el N° 1), del artículo 58°, de la ley N° 16.391, y
+Considerando:
+Que en cumplimiento del D.S. N° 176, del Ministerio del Interior, publicado en el Diario Oficial de 8 de Marzo de 1976, que aprobó los Programas Ministeriales para ese año, el Ministerio de Tierras y Colonización ha transferido gratuitamente a los Servicios de Vivienda y Urbanización los loteos o poblaciones formados en terrenos fiscales, a fin de que dichos Servicios, ejerciendo las facultades que les son propias, procedan a asignar los sitios o loteos a sus legítimos ocupantes y a otorgarles título gratuito de dominio,
+Decreto:
+Apruébase el siguiente Reglamento para la asignación de sitios y el otorgamiento de título gratuito de dominio por los Servicios de Vivienda y Urbanización, en loteos o poblaciones fiscales formados por el Ministerio de Tierras y Colonización y traspasados a dichos Servicios en cumplimiento de los Programas Ministeriales aprobados por el D.S. N° 176, del Ministerio del Interior, de 1976:
