@@ -1,0 +1,5 @@
+SUSTITUYE ARTICULO 1° TRANSITORIO DEL DECRETO LEY N° 2.145, DE 1978
+Núm. 2.542.- Santiago, 6 de Febrero de 1979.- Visto: lo dispuesto en los decretos leyes Nos. 1 y 128, de 1973; 527, de 1974, y 991, de 1976, y teniendo presente:
+Que el artículo 1° transitorio del decreto ley N° 2.145, de 1978, que crea la Corte de Apelaciones del departamento Presidente Aguirre Cerda, dispone que las ternas para el nombramiento de los funcionarios y personal de empleados de Secretaría de esa Corte, no serán formadas ni propuestas al Ministerio de Justicia mientras esta Secretaría de Estado no ponga a disposición de la Corte Suprema el local en que ese tribunal deba funcionar;
+Que disponiéndose en la actualidad de un inmueble para el funcionamiento de la referida Corte, el texto de la disposición citada impide contar con el personal necesario para la instalación del Tribunal al ponerse ese inmueble a disposición de la Corte Suprema, La Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
+Decreto ley:
