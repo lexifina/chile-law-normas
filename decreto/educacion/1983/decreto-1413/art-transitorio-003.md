@@ -1,0 +1,1 @@
+3° Los sostenedores que deseen desarrollar programas de Educación Fundamental durante el año 1984, deberán presentar la documentación indicada en el artículo 12° del presente decreto en la Secretaría Regional Ministerial de Educación respectiva, la que deberá remitirlo a la Dirección de Educación Primaria y Normal, antes del 30 de Abril de ese año.
