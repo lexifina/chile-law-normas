@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Grupo de Transferencia Tecnológica La Junta", que podrá usar la sigla "GTT LA JUNTA", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 02 de mayo y 29 de septiembre de 1989, otorgadas ante el Notario Público de Osorno, don Oscar Aníbal Henríquez Marino.
