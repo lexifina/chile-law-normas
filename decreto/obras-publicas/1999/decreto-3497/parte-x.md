@@ -1,0 +1,5 @@
+1. Derógase el decreto MOP No 101, de 1992, que declaró formalizada las concesiones de los servicios públicos de producción y distribución de agua potable y de recolección y disposición final de aguas servidas de la Empresa de Agua Potable Valle Nevado S.A., Región Metropolitana.
+2. Restitúyanse a la Empresa de Agua Potable Valle Nevado S.A. las garantías otorgadas en cumplimiento de lo dispuesto en el numeral 7 del decreto que se deroga.
+3. Déjase sin efecto la inscripción del Decreto MOP No 101, de 1992, en Registro Público de Concesionarios que lleva la Superintendencia de Servicios Sanitarios.
+4. Establécese que en su carácter de servicio sanitario particular, la Empresa Agua Potable Valle Nevado S.A., deberá sujetarse al Código Sanitario y estará sometido a la supervigilancia de los Servicios de Salud competentes en el cumplimiento de las normas de calidad de los servicios de agua potable y saneamiento.
+5. Publíquese un extracto del presente decreto en el Diario Oficial los días 1 o 15 o día hábil siguiente, dentro del plazo de 60 días a la fecha de su total tramitación.
