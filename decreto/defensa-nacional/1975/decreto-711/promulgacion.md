@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, regístrese y publíquese en el Diario Oficial y en el Boletín Oficial de la Armada.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Herman Brady Roche, General de División, Ministro de Defensa Nacional.- Patricio Carvajal Prado, Vicealmirante, Ministro de Relaciones Exteriores.
+Lo que se transcribe para su conocimiento.- Ernesto Jobet Ojeda, Contraalmirante, Subsecretario de Marina.
