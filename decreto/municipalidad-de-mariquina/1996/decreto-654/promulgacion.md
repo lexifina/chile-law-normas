@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Director del Servicio de Impuestos Internos, publíquese en el Diario Oficial de la República y archívese.- Gillermo Rolando Mitre Gatica, Alcalde.- Sigifredo Salgado Blanco, Secretario Municipal.
