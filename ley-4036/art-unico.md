@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a don Antonio Diez, Profesor de frances en el Instituto Pedagójico y en el Instituto Nacional, el derecho a que se le computen sus premios de constancia para los efectos de su jubilación.
