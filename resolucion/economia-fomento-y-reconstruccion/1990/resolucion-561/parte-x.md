@@ -1,0 +1,6 @@
+Por resolución No. 561, de 09 de Abril de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Adrián Santiago Fretz Salse, R.U.T. No. 8.186.783-6, domiciliado en calle Gaspar del Río No. 455, Maullín, X Región, para iniciar actividades pesqueras en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en el sector Lolcura del Río Maullín, Comuna de Maullín, Provincia de Llanquihue, X Región, en un área de 108.650 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2160 y la Carta del Instituto Hidrográfico de la Armada No. 702:
+Vértice A Latitud 41° 34' 45,64" S Longitud 73° 31' 44,35" W
+Vértice B Latitud 41° 34' 54,10" S Longitud 73° 31' 29,74" W
+Vértice C Latitud 41° 35' 13,77" S Longitud 73° 31' 42,78" W
+Vértice D Latitud 41° 35' 00,00" S Longitud 73° 31' 47,48" W
+El alga provendrá de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
