@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "La Revelación de Jesucristo", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 10 de agosto de 1981 y 16 de febrero de 1982, otorgadas ante el Notario Público de Concepción, don Humberto Enríquez Frödden.
