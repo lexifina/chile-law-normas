@@ -1,0 +1,2 @@
+1°.- Autorízase la existencia legal de la Cooperativa Agrícola Los Héroes Limitada, de sigla Los Héroes Coop., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2°.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada con fecha 29de enero de 1986, bajo el número 21 del respectivo Registro de don Manuel Bravo Bravo, Notario Público de Chillán.
