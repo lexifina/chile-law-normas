@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Francesa Relativo a Consultas de Alto Nivel, suscrito el 24 de octubre de 1994; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
