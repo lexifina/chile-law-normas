@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+División Jurídica Cursa con alcance decreto No. 1.170, de 1986, del Ministerio de Justicia No. 4.438.- Santiago, 28 de Enero de 1987.
+La Contraloría General ha tomado razón del documento de la suma, que reajusta el monto de los impuestos y valores que indica, relacionados con actuaciones del Servicio de Registro Civil e Identificación por cuanto se ajusta a derecho. No obstante, cumple con hacer presente que esa Secretaría de Estado debe adoptar las medidas que sean necesarias a fin de que los documentos señalados en el artículo 3º de este decreto sean reajustados semestralmente, acorde con lo que en tal sentido establece el artículo 7º del DL No. 1.268, de 1975, y no como ha acontecido en la especie en que se ha excedido dicho período sin disponer el ajuste correspondiente. Con el alcance indicado, se da curso al decreto del epígrafe.
+Transcríbase a la División de Auditoría Administrativa.- Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Justicia Presente
