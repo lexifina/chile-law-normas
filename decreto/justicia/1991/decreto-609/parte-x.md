@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Personalidad y Relaciones Humanas Chile", que podrá usar la sigla "PHR-CHILE", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas, de fechas 19 de Noviembre de 1990 y 12 de Abril de 1991, otorgadas ante el Notario Público de Santiago, don Humberto Quezada Moreno.
