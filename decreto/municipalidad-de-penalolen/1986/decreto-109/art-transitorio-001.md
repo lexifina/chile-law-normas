@@ -1,0 +1,3 @@
+CAPITULO VIII
+ARTICULOS TRANSITORIOS
+Artículo 1°.- Todos los avisos o formas propagandísticas y o publicitarias instaladas con autorización municipal, con anterioridad a la fecha de puesta en vigencia de la presente ordenanza y que contravengan sus disposiciones, se mantendrán en las mismas condiciones por el plazo de un año a contar de la vigencia de la presente ordenanza, mientras su propietario esté al día en el pago de los derechos que corresponda, pero caducará dicha autorización si éste incurriere en mora o venciere el plazo señalado, sin haber regularizado las instalaciones respectivas.
