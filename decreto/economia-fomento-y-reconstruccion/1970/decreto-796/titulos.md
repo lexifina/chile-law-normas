@@ -1,0 +1,3 @@
+1º.- El postulante a Corredor de Propiedades deberá rendir un examen ante una Comisión que se denominará Comisión Nacional Calificadora de Postulantes a Corredores de Propiedades, que tendrá por objeto comprobar si los postulantes a Corredores de Propiedades tienen conocimientos profesionales suficientes para optar al Título de Corredor de Propiedades. Ningún postulante a Corredor de Propiedades podrá ser inscrito en el futuro, en el Registro especial que lleva el Ministerio de Economía, Fomento y Reconstrucción, sin contar con el informe favorable de la Comisión Calificadora.
+De la Comisión Calificadora
+De la Comisión Calificadora
