@@ -1,0 +1,1 @@
+Artículo tercero: El anexo deberá comprender un instructivo para su debida inteligencia por parte de los suscriptores, el que deberá ser previamente aprobado por la Subsecretaría de Telecomunicaciones.
