@@ -1,6 +1,6 @@
 # Decreto 1230 de 1989, Ministerio de Hacienda: ESTABLECE LAS ADUANAS; FIJA LOS PUNTOS HABILITADOS;PARA EL PASO DE PERSONAS Y MERCANCIAS POR LAS FRONTERAS,;DETERMINA LAS DESTINACIONES ADUANERAS SUSCEPTIBLES DE;TRAMITARSE ANTE LAS ADUANAS Y LAS OPERACIONES ADUANERAS;QUE PODRAN REALIZARSE POR LOS PUNTOS HABILITADOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=17297&idVersion=2001-12-03>
-- Date: 2001-12-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de diciembre de 2001 (2001-12-03))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=17297&idVersion=2002-02-23>
+- Date: 2002-02-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de febrero de 2002 (2002-02-23))
 - Text layer: html
 - Units: full text (no article headings found)
