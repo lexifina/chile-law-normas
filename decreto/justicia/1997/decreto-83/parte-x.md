@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club Villarrica Lafquen", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 24 de agosto de 1994, 31 de mayo y 27 de diciembre de 1996, otorgadas ante el Notario Público de Villarrica, don Humberto Toro Martínez-Conde.
