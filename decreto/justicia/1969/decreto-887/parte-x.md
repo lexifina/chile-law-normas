@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "ASOCIACION NACIONAL DE MAGISTRADOS DEL PODER JUDICIAL DE CHILE", con domicilio en Santiago.
+2º Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas trece de Octubre de mil novecientos sesenta y ocho, otorgada ante el Notario de Concepción don Francisco Molina Valdés, y doce de Febrero de mil novecientos sesenta y nueve, otorgada ante el Notario de Santiago don ramón Valdivieso Sánchez.
