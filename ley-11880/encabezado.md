@@ -1,0 +1,3 @@
+APRUEBA EL INGRESO DE LOS AGENTES DE CABOTAJE AL REGIMEN DE PREVISION DE LA CAJA DE PREVISION DE LA MARINA MERCANTE NACIONAL
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
