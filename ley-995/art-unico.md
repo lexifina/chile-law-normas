@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir la suma de nueve mil setecientos sesenta i tres pesos cincuenta centavos con el objeto de cancelar los gastos que ha demandado la instalacion de la Escuela Correccional de Niños de Santiago.
