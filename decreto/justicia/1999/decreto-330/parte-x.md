@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Leones de Antofagasta ''Perla del Norte'', con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de noviembre de 1997, 2 de julio y 7 de octubre de 1998, todas otorgadas en la Notaría Pública de Antofagasta, de doña Elvira Mary Brady Roche.
