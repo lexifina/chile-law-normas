@@ -5,5 +5,4 @@ Los perfiles geométricos viales, así como el ancho de las calzadas, el diseño
 Los anchos mínimos entre líneas oficiales de las vías intercomunales y vías comunales, son los indicados en los cuadros siguientes:
 I. Listado de Ancho de Vías Intercomunales; y
 II. Listado de Ancho de Vías Comunales.
-VER DIARIO OFICIAL DE 24.02.1995.
-PAGINAS 6 A 15.
+VER DIARIO OFICIAL DE 24.02.1995. PAGINAS 6 A 15.
