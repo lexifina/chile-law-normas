@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ex Alumnos, Ex Profesores y Amigos del Liceo Darío Salas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de enero y 7 de abril de 2004, otorgadas ante el Notario Público Interino de la Sexta Notaría Pública de Santiago, doña Pamela Cecilia Hernández Machuca.
