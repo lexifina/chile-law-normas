@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Villa Minera Andina de Los Andes", con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N°. 49 con fecha 27 de noviembre de 1984, y las escrituras públicas otorgadas el 12 de mayo y el 10 de agosto de 1989, ante los Notarios Públicos de Los Andes don Eduardo Pinto Peralta, el primero, y doña Marta Rivas Schulz, las restantes.
