@@ -1,0 +1,1 @@
+Artículo único: Desígnase por el período legal de tres años, a contar de la total tramitación del presente decreto, en el Consejo Superior de Ciencia, a doña Sol Serrano Pérez y don Sergio Lavandero González, en las vacantes dejadas por don Cristóbal Holzapfel Ossa y don Carlos Vío Lagos, respectivamente.
