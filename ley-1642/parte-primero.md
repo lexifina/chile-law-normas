@@ -1,0 +1,1 @@
+Artículo primero. Reorganízanse los reguardos de cordillera formando con su personal un cuerpo movilizable, bajo el nombre de "Resguardo de Fronteras", el que dependerá inmediatamente de la Superintendencia de Aduanas.
