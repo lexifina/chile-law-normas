@@ -1,0 +1,2 @@
+Artículo 2º transitorio.- Los plazos indicados en los incisos tercero y sexto del artículo 23, agregado por el presente decreto al D.S. Nº 235 (V. y U.), de 1985, no regirán para el año 2000.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
