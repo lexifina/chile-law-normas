@@ -1,0 +1,1 @@
+Artículo único. Concédese un suplemento de dos mil libras esterlinas (L2,000) al ítem 3 de la partida 3.a del presupuesto en oro correspondiente al Ministerio de Relaciones Exteriores, destinado a pagar la reclamación deducida por el ciudadano arjentino don Juan Quevedo, con motivo del apresamiento de la Jeanne Amelie.
