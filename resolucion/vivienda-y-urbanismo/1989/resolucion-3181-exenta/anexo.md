@@ -1,0 +1,2 @@
+REGION DE POSTULACION: VII Región del Maule
+VER D.O. DE 27.09.1989.
