@@ -1,0 +1,1 @@
+Déjase sin efecto la resolución exenta No. 1982, de 1987, sobre Servicio Rapid - Fax, y deróganse las tarifas aplicables a dicho servicio incluidas en la resolución exenta No. 2041, de 1987, ambas de la Empresa de Correos de Chile, publicadas en el Diario Oficial de 07 y 28 de diciembre, del mismo a¤o respectivamente.
