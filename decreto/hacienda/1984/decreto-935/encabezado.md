@@ -1,0 +1,3 @@
+EXCEPTUA DE LA OBLIGACION DE USAR DISCO DISTINTIVO A VEHICULOS QUE INDICA, ASIGNADOS A CASA DE MONEDA DE CHILE
+Núm. 935.- Santiago, 20 de Noviembre de 1984.- Vistos: El oficio Ord. N° 1,699, de Casa de Moneda de Chile, de 02 de Noviembre de 1984 lo dispuesto en el artículo 3° del decreto ley N° 799, de 1974; la letra a) del artículo 2° del decreto ley N° 1.028, de 1975; y Teniendo presente que, por la naturaleza de las funciones propias de Casa de Moneda de Chile, es necesario exceptuar a los vehículos de dicha Repartición, que más adelante se indican, de la obligación de llevar pintado el respectivo disco distintivo estatal,
+Decreto:
