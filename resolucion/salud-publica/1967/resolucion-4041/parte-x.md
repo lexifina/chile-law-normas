@@ -1,0 +1,2 @@
+Inclúyese en el Art. 2° letra n) del Reglamento de Estupefacientes, decreto N° 137 de 12 de Marzo de 1960, del Ministerio de Salud, la sustancia química (éster etílico del ácido 1-(3-hidroxi-3-fenilpropil) 4 - fenilpiperidina - 4 - carboxilico conocida con el nombre de Fenoperidina.
+Publíquese la presente resolución en el "Diario Oficial" para su cumplimiento, según lo dispone el inciso 2° del Art. 4° del Reglamento de Estupefacientes en vigencia.
