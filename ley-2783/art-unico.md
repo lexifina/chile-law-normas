@@ -1,0 +1,1 @@
+ARTICULO UNICO.- En atencion a los servicios prestados en la Secretaria del Senado por el portero, Maximiliano Aldunate, concédesele, por gracia, el derecho de jubilar con la pension anual de mil ochocientos pesos.
