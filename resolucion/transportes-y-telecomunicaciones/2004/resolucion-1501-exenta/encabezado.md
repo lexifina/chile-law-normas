@@ -1,0 +1,5 @@
+PAUTAS GENERALES PARA LA CERTIFICACION DE SISTEMAS DE POST TRATAMIENTO DE EMISIONES
+Núm. 1.501 exenta.- Santiago, 13 de octubre de 2004.
+Vistos: Lo dispuesto en el artículo 32 de la Constitución Política de la República; lo prescrito en las Leyes Nº18.059, y Nº19.300, sobre Bases Generales del Medio Ambiente; lo dispuesto en el artículo 56 de la Ley Nº18.290, de Tránsito, la Ley Nº19.040, el decreto supremo Nº58, de 4 de abril de 2003, del Ministerio Secretaría General de la Presidencia, que reformula y actualiza el Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana, el decreto supremo Nº654, de 1994, del Ministerio del Interior, y en especial el decreto supremo Nº65, de 24 de junio de 2004, sobre certificación de sistemas de post tratamiento de emisiones, y las demás normas aplicables.
+Considerando: Que de conformidad a lo dispuesto en el artículo 16º del decreto supremo Nº65, de 24 de junio de 2004, el Ministerio de Transportes y Telecomunicaciones establecerá las demás condiciones, requisitos o procedimientos que la aplicación de sus normas haga necesarios.
+Resuelvo:
