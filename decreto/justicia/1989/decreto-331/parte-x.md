@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva de Rayuela de San Bernardo", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 40, con fecha 02 de abril de 1987 y la escritura pública otorgada el 17 de diciembre de 1988, ante los Notarios Públicos de San Bernardo, doña Waltrudis Walker Castro y don Nibaldo Jacques Parraguez, respectivamente ambos en calidad de suplentes del titular, doña Lylian Jacques Parraguez.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
