@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "The Christian and Missionary Alliance en Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 24 de octubre de 1984, otorgada ante el Notario Público de Santiago, don Félix Jara Cadot.
