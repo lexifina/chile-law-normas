@@ -1,0 +1,5 @@
+Modifícase el Decreto Exento N° 287, de 24.08.96, que contiene la Ordenanza Local Sobre Cierre de Calles y Pasajes, en el siguiente sentido:
+1.- El inciso final del artículo primero tendrá la siguiente redacción:
+"La calidad de propietario, arrendatario u ocupante se acreditará mediante fotocopia simple del título respectivo o copia del boletín de pago al día de contribuciones, de servicio de aseo, o comprobante de pago de luz o agua potable que se entregará a la Dirección del Tránsito y Transporte Público." 2.- El artículo séptimo su redacción será:
+"En todo caso, los beneficiarios deberán arbitrar las medidas necesarias para garantizar el acceso público, a fin de asegurar la debida fluidez del tránsito desde y hacia dicha vía, en especial tratándose de funcionarios o empleados de servicios públicos, tales como: Municipalidades, empresas de electricidad, teléfonos, agua potable y alcantarillado, correos, bomberos, ambulancias, Carabineros, etc."
+En lo no modificado por el presente decreto, la Ordenanza sobre Cierre de Calles y Pasajes, se mantiene plenamente vigente.
