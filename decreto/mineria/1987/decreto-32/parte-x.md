@@ -1,0 +1,1 @@
+Artículo único.- Desígnase perito para el efecto de que en tal calidad, además de los ingenieros civiles de minas, efectúe mensuras de pertenencias reineras, durante el año 1987, a elección de los interesados, en cada una de las Regiones Primera a Décima Segunda y Región Metropolitana, a don Ricardo Vásquez Urrutia.
