@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto Regional de Administración de Empresas" que podrá usar la sigla "IRADE", con domicilio en la provincia de Concepción, Octava Región del Bio-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19 de noviembre de 1987 y 23 de mayo, 07 de octubre de 1988, otorgadas ante el Notario Público de Concepción, doña María Eugenia Rivera González.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
