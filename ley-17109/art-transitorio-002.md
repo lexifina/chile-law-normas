@@ -1,0 +1,1 @@
+Artículo 2°.- Durante el lapso de dos años a contar de la publicación de esta ley, no regirán las exigencias contempladas en el artículo 8°. relativo a la antigüedad como miembro del Colegio para ser designado Consejero Nacional o Consejero Regional en su caso"
