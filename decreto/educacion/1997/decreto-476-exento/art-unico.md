@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica la localidad denominada Huerta de Maule, conformada por la plaza y las cuatro calles que la rodean: Manuel Montt, Diego Portales, Camilo Henríquez y Manso de Velasco, según plano que forma parte del presente decreto, ubicada en la comuna de San Javier, provincia de Linares, VII Región del Maule.
