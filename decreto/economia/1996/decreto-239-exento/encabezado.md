@@ -1,0 +1,7 @@
+ESTABLECE VEDA BIOLOGICA DE LOS RECURSOS ANCHOVETA Y SARDINA COMUN EN EL AREA Y PERIODO QUE INDICA. DEJA SIN EFECTO DECRETO EXENTO QUE SEÑALA
+Núm. 239 exento.- Santiago, 28 de Octubre de 1996.- Visto: Lo informado por el Departamento de Pesquerías de esta Subsecretaría de Pesca, en Memorándum Técnico (R. Pesq.) N° 42, de 2 de octubre de 1996; lo comunicado a los Consejos Zonales de Pesca de las V a IX Regiones e Islas Oceánicas y X y XI Regiones; lo establecido en el artículo 32 N° 8 de la Constitución Política de la República; lo dispuesto en el D.S. N° 654, de 1994, del Ministerio del Interior; la Resolución N° 55, de 1992, de la Contraloría General de la República y sus modificaciones; lo dispuesto en el D.F.L. N° 5, de 1983; lo dispuesto en la Ley N° 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el Decreto Exento N° 234, de 1996, del Ministerio de Economía, Fomento y Reconstrucción.
+C o n s i d e r a n d o:
+Que corresponde al Estado velar por la conservación de los recursos hidrobiológicos.
+Que atendida la evolución del proceso de reclutamiento de las especies Anchoveta (Engraulis ringens) y Sardina común (Clupea bentincki), se hace necesario establecer una veda biológica con el objetivo de reducir la mortalidad por pesca sobre los ejemplares juveniles de ambas especies.
+Que esta medida de conservación se ha comunicado a los Consejos Zonales de Pesca de la V a la IX Regiones e Islas Oceánicas y X y XI Regiones.
+D e c r e t o:
