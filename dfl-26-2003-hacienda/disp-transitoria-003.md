@@ -1,0 +1,1 @@
+Artículo tercero. Fíjase como fecha de creación de la Dirección Nacional del Servicio Civil y de vigencia de las plantas de personal determinadas en el artículo 1º, el día de la total tramitación del acto administrativo que nombra al Director Nacional.
