@@ -1,0 +1,1 @@
+Por resolución Nº1.772, de 11 de agosto de 2000, de esta Subsecretaría, autorízase a PESCA CHILE S.A., para ampliar las actividades pesqueras extractivas con la nave ''Cote Saint Jacques'', en el área marítima comprendida entre los paralelos 37° L.S. y 41°28,6' L.S., por fuera del área de reserva artesanal, con arrastre, sobre recurso hidrobiológico Alfonsino.
