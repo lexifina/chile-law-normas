@@ -1,0 +1,1 @@
+Artículo tercero: Una copia íntegra y autorizada de la Resolución N° 918, de 17 de mayo de 1994, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial de la República de Chile.
