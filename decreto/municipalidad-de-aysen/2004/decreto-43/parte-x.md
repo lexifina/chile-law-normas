@@ -1,0 +1,2 @@
+1º.- Déjese sin efecto el punto 4 del artículo 1º del decreto 2.582 de fecha 21 de octubre de 2003, por cuanto la modificación indicada a la Ordenanza Local de Urbanismo y Construcción y aprobada por el Honorable Concejo Municipal, no cumplió con la tramitación exigida en la legislación vigente.
+2º.- Lo anterior no invalida el Acuerdo de Concejo Nº150 de fecha 29 de abril de 2002, cuya respectiva tramitación se iniciará próximamente.
