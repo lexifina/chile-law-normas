@@ -1,0 +1,2 @@
+TRIBUNAL CONSTITUCIONAL PROYECTO DE LEY QUE ESTABLECE PLAZO ADICIONAL PARA CONSTITUCION DE CONSEJOS REGIONALES DE DESARROLLO QUE SEÑALA CON POSTERIORIDAD A FECHA QUE INDICA
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que el Tribunal ejerciera el control de su constitucionalidad, y que por sentencia de 19 de enero de 1988, declaró que el artículo único del proyecto es constitucional.- Rafael Larraín Cruz, Secretario.
