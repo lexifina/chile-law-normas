@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Bruno Siebert Held, Mayor General, Ministro de Obras Publicas.- Pablo Baraona Urzúa, Ministro de Economía, Fomento y Reconstrucción.- Enrique Seguel Morel, Brigadier General, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Germán García Arriagada, Teniente Coronel, Subsecretario de Obras Públicas.
