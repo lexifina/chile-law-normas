@@ -1,0 +1,1 @@
+Artículo 8º: Los reclamos que se deriven de la aplicación de la presente norma deberán tramitarse de conformidad a lo dispuesto en el decreto supremo Nº556, de 1997, modificado por decreto supremo Nº533, de 2000, ambos del Ministerio de Transportes y Telecomunicaciones, Reglamento sobre Tramitación y Resolución de Reclamos de Servicios de Telecomunicaciones.

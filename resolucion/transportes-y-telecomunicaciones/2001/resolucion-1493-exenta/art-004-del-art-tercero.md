@@ -1,0 +1,1 @@
+Artículo 4º: La medición y publicación de los indicadores 1 y 4 será obligatoria respecto al servicio de acceso a Internet provisto mediante conexión conmutada. Aquellos ISPs que provean el servicio de acceso a Internet vía Cable Módem o ADSL, sólo estarán obligados a lo establecido en el artículo siguiente.
