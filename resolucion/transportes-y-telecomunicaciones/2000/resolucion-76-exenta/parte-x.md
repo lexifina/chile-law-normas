@@ -1,0 +1,1 @@
+1.- Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales, denominada Inacap S.A., ubicada en Av. Argentina Nº864 de Valparaíso, representada por don Tomás Irarrázabal Llona, para impartir los cursos conducentes a la obtención de licencia profesional clase A-2, A-3 y A-5.
