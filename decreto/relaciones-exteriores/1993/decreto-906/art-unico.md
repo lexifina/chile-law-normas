@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio entre los Gobiernos de las Repúblicas de Chile y de Singapur para eximir de impuesto a la renta, sobre una base de reciprocidad, los ingresos obtenidos por las empresas navieras del otro país, derivados de la operación internacional de buques, celebrado por Cambio de Notas de fecha 24 de enero de 1991.
