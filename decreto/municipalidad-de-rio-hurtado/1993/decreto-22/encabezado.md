@@ -1,0 +1,3 @@
+ACTUALIZA Y MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS PARA EL AÑO 1993
+Núm. 22.- Samo Alto, 22 de Enero de 1993.- Hoy se decretó lo que sigue:
+Vistos: estos antecedentes; la necesidad de actualizar y modificar la Ordenanza Local de Derechos Municipales sobre concesiones, permisos y servicios dictada por Decreto Alcaldicio N° 002, del 10 de enero de 1992; el acuerdo adoptado por el Concejo Municipal de Río Hurtado, en sesión ordinaria N° 03, del 19.01.93; lo dispuesto en el título VIII, artículos N°s. 41, 42 y 43 del D.L. N° 3.063/79, "Ley de Rentas Municipales"; y la facultad que me confiere el Art. 56° de la Ley N° 18.695/88, Orgánica Constitucional de Municipalidades, Decreto:
