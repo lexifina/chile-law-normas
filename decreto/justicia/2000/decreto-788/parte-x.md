@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización no Gubernamental de Desarrollo Centro Evangelístico Carcelario'', que podrá usar el nombre ''O.N.G. C.E.C.A.R.'', con domicilio en la provincia de Cautín, Novena Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº24, de fecha 16 de marzo 1999, y la escritura pública de fecha 22 de marzo de 2000, ambos otorgados ante el Notario Público de Temuco, don Marcelo Emilio Gay Pasche.
