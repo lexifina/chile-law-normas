@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Margarita Rivadeneira, hija lejítima del servidor de la Independencia, don José Miguel Rivadeneira, el goce de una pension mensual de cincuenta pesos ($ 50), de que disfrutará con arreglo a la lei de montepío militar."
