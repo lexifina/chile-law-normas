@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS No. 62 (V. y U.), de 1984, en el sentido de sustituir en el artículo 2° de las disposiciones transitorias la locución "1985", por las expresiones "1985 y hasta el 30 de Junio de 1986", reemplazando previamente la conjunción "y" que la antecede por el signo coma.
+Por razones de urgencia, la Contraloría General de la República, tomará razón del presente decreto en el plazo de cinco días.
