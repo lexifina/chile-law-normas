@@ -1,0 +1,2 @@
+1º Concédese personalidad jurídica a la corporación denominada "Club de Leones de La Cisterna", con domicilio en la comuna de La Cisterna, del departamento de Santiago.
+2º Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan constancia las escrituras públicas de fechas veinte de Enero y veintiséis de Mayo de mil novecientos sesenta y uno, otorgadas ante los notarios de Santiago don Fernando Escobar Vivian y don Carlos Villagrán Cabrera, suplente del primero.
