@@ -114,9 +114,13 @@ Chonchi Chonchi
 Región Metropolitana Isla de Maipo La Islita
 Buin Linderos
 Buin Alto Jahuel
-San Bernardo San León
+San Bernardo Lo Herrera
+San Bernardo Nos (incluye San León
+y La Selva)
 Peñaflor Malloco
-Padre Hurtado Sta. Rosa de Chena
-Paine Paine
+Padre Hurtado Santa Rosa de Chena
+Paine Paine (incluye La
+Trilla)
+Paine Hospital
 Paine Huelquén
 7º.- De acuerdo a lo dispuesto en el artículo 7º del DS Nº 167 (V. y U.), de 1986, el ''período de postulación'' para los llamados a subsidio habitacional dispuestos en los números 1º, 2º y 3º de la presente resolución se extenderá desde el 8 al 31 de mayo de 2000, ambas fechas inclusive, período durante el cual los Serviu entregarán a los interesados los formularios para la solicitud de inscripción o para la renovación de la inscripción, en su caso, les proporcionarán la información que éstos requieran sobre la materia y procederán, dentro del mismo período, a la recepción de las solicitudes correspondientes y de los antecedentes que deban acompañarse a ellas.
