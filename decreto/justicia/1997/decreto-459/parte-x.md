@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Defensa de los Derechos de los Animales", con domicilio en la provincia de Magallanes, Duodécima Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de julio de 1996 y 19 de marzo de 1997, otorgadas ante los Notarios Públicos de Punta Arenas, don Horacio Silva Reyes y de Santiago, don Félix Jara Cadot, respectivamente.
