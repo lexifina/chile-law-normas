@@ -1,0 +1,1 @@
+Artículo primero.- Apruébase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo, suscrito el 25 de mayo de 1993, denominado "Apoyo a las Actividades de Cooperación Técnica entre Países en Desarrollo-CTPD".
