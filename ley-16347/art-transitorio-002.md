@@ -1,0 +1,2 @@
+Artículo 2.o- Lo dispuesto en el artículo único de esta ley que fija el nuevo texto del artículo 29.o de la ley N.o 6.037, se aplicará a los imponentes de la Caja de Previsión de la Marina Mercante Nacional fallecidos con motivo del accidente ocurrido el 13 de Enero de 1965 al vapor "María Elizabeth" en el puerto de Antofagasta.
+La aplicación de lo establecido en el inciso anterior no podrá significar, en ningún caso, una disminución de la cuota mortuoria que hubieren percibido los beneficios."
