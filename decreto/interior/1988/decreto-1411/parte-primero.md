@@ -1,0 +1,3 @@
+Artículo Primero: Apruébanse las modificaciones introducidas en los artículos; 1°, 3°, 45°, 46° y 50° de los Estatutos de las Juntas de Vecinos que indica:
+- "Esmeralda", Unidad Vecinal No. 15 (ex-ll), Comuna de Colina, aprobada por Decreto Supremo de Interior No. 116 de 1980, y publicada en el Diario Oficial No. 30.604 de 1980, Exp. 2572 de 1979, Región Metropolitana.
+- "Villa El Dorado", Unidad Vecinal No. A-7, (ex-9-B) Comuna de Vitacura, (ex Las Condes), aprobada por Decreto Supremo de Interior No. 997 de 1971 y publicada en el Diario Oficial No. 28.013 de 1971, Exp. 3993/71, Región Metropolitana.
