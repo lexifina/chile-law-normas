@@ -1,0 +1,1 @@
+Art. 3.o Los procesos sobre faltas del Código Penal o sobre las contravenciones que en esta ley se indican, pendientes a la fecha de su promulgación, continuarán radicados ante los respectivos tribunales o autoridades.
