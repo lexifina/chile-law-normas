@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL DE ARTE (ARTE DE LA REPRESENTACION) AÑO 1984, A DON ERNESTO UTHOFF BIEFANG
+Núm. 564.- Santiago, 13 de Septiembre de 1984.- Visto: Lo dispuesto en los decretos leyes Nº 681, de 1974 y 2.396, de 1978; Ley Nº 18.188, de 1982; decreto supremo de Educación Nº 3.160, de 1979; resolución Nº 1.050, de 1980, que fija el texto refundido y actualizado de la resolución Nº 600, de 1977, ambas de la Contraloría General de la República; acuerdo de la Sesión de 27 de Agosto de 1984, del Jurado para otorgar el Premio Nacional de Arte 1984; y los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
