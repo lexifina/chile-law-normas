@@ -1,0 +1,1 @@
+No ha lugar a la solicitud de concesión de personalidad jurídica impetrada por la entidad denominada "Cuerpo de Bomberos de Cerrillos", que indicó domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
