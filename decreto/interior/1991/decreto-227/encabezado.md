@@ -1,0 +1,3 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA Santiago, 26 de Febrero de 1991.- Hoy se decretó lo que sigue:
+Núm. 227.- Teniendo presente: Que las funciones de variada índole que deben desempeñarse en la Gobernación Provincial de Iquique dentro del territorio de su jurisdicción hacen necesario que el vehículo asignado a esa Entidad pueda mantenerse en funcionamiento los días Sábados en la tarde, Domingos y Festivos.
+Visto: El Oficio N° 890/1694, de 12 de Diciembre de 1990 del Sr. Intendente Regional de Tarapacá y, lo previsto en los artículos 1° y 3° del D.L. N° 799, de 1974, modificado por el D.F.L. N° 12-2345 de 1979, Decreto:
