@@ -1,0 +1,2 @@
+1°.- Autorízase la existencia legal de la Cooperativa Abierta de Vivienda Ciudad de los Trabajadores, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2°.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada ante don Jaime Morandé Orrego, Notario Público de esta ciudad, con fecha 15 de Julio de 1985, bajo el número 362.
