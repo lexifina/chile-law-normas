@@ -1,0 +1,1 @@
+Fíjase el 30 de Junio de 1978 como plazo máximo de funcionamiento de la Comisión Especial a que se refiere la letra d) del Art. 5º transitorio del Reglamento de Laboratoristas Dentales, para que las personas que hayan cursado estudios de Laboratoristas Dentales en la Escuela Industrial Nº 2, de Santiago, aprueben el examen específico que deben rendir ante dicha Comisión.
