@@ -1,0 +1,1 @@
+Aclárase el decreto supremo Nº 288, de Vivienda y Urbanismo, de 23 de Mayo de 1974, publicado en el Diario Oficial de 11 de Junio en curso, que fijó el nuevo texto del artículo 34º del decreto supremo (V. y U.) Nº 121, de 1967, en el sentido de que el referido decreto entrará a regir a partir del 1º de Julio de 1974.
