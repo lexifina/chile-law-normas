@@ -1,0 +1,3 @@
+1º.- Autorízase la existencia legal de la "Cooperativa de Servicio de Agua Potable y Saneamiento Ambiental de la Comunidad de Sagrada Familia Limitada", de Sagrada Familia, departamento de Molina, provincia de Talca;
+2º.- Apruébase el estatuto por el cual ha de regirse dicha cooperativa, en conformidad a los términos contenidos en el documento privado, protocolizado con fecha 8 de Abril de 1965, ante el notario de Santiago don Pedro Avalos Balhvián; y
+3º.- Concédese un plazo de tres meses, contados desde la fecha de publicación del presente decreto, para que la "Cooperativa de Servicio de Agua Potable y Saneamiento Ambiental de la Comunidad d Sagrada Familia Limitada", de Sagrada Familia, departamento de Molina, provincia de Talca, inicie sus operaciones sociales.
