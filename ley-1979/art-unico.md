@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que invierta la suma de once mil ochocientos pesos en pagar a los profesores del tercer año de humanidades de los liceos de Taltal i Traiguen los sueldos que les corresponda durante el año actual, i a los profesores de segundo año de los mismos liceos correspondientes a enero i febrero del presente año.
