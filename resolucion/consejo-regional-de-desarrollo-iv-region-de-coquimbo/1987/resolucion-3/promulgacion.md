@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Hernán Reyes Santelices, Tte. Coronel de Ejército, Intendente IV Región Coquimbo, Presidente Comisión.- Juan García Contu, Contralor Regional, Contraloría General de la República.- Kerima Navia Pefaur, Ministro de la I. Corte de Apelaciones de La Serena.- José María Saavedra Viollier, Jefe de la División de Modernización Administrativa.
