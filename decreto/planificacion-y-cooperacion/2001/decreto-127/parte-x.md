@@ -1,0 +1,3 @@
+1º.- Nómbrase, a contar del 18 de junio de 2001, a don Héctor Alejandro Oyarzún Cárdenas, RUT Nº 9.079.215-6, profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, X Región de Los Lagos (Puerto Montt).
+2º.- El funcionario mencionado asumirá en la fecha señalada sus funciones por razones impostergables de buen servicio.
+3º.- Impútese el gasto que demande el presente decreto a la partida 21-01-01 Subtítulos 21-01 "Personal de Planta" y 21-02 "Sobresueldos del Personal de Planta", del Presupuesto del Ministerio de Planificación y Cooperación (Serplac X Región de Los Lagos).
