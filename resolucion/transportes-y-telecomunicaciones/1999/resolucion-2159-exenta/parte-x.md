@@ -17,3 +17,16 @@ Comuna : Independencia.
 Teléfono : 09-2371568.
 Marca del taxímetro : Clinitaxi.
 Modelo : Metrix FR.
+Fabricante o proveedor : ENAC (Electrónica
+Nacional S.A.)
+Dirección : Lira 353
+Comuna : Santiago
+Teléfono : 2222222
+Marca del Taxímetro : ENAC
+Modelo : TM-1001
+Fabricante o proveedor : Instrumentos Coppola
+Dirección : Santa Rosa 399
+Comuna : Santiago
+Teléfono : 6391905-6390543
+Marca del Taxímetro : Coppola
+Modelo : LK-93P
