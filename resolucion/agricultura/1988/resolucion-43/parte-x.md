@@ -1,0 +1,1 @@
+Desígnase como Ministro de Fe para actuar en las localidades de la IX Región en que no haya Notario ni Oficiales del Registro Civil, al funcionario del Instituto de Desarrollo Agropecuario, don Sergio Reyes Tatin, Técnico Agrícola, grado 20 EUR., con residencia en la IX Región.
