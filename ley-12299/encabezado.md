@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA QUE VENDA A LAS PERSONAS QUE SEÑALA LAS CASAS Y LOCALES COMERCIALES QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
