@@ -1,0 +1,2 @@
+Acéptase, a contar desde el 18 de octubre de 2000, la renuncia no voluntaria al cargo de Gerente General de la Empresa de Abastecimiento de Zonas Aisladas, grado 3º del Escalafón de Directivos Superiores de la Planta del Personal de la Empresa, a don Alvaro Beca Infante (RUT Nº 4.185.414-6), dispuesto por decreto Nº 254, de 2000, de Economía.
+El señor Beca no se encuentra sometido a sumario administrativo.
