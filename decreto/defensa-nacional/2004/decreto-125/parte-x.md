@@ -1,0 +1,1 @@
+Nómbrase a contar del 1 de noviembre de 2004, Ministro integrante de la Ilustrísima Corte Marcial, en representación del Ejército de Chile, al Coronel (OSJM.) Juan Patricio Arab Nessrallah, RUN Nº 6.069.935-6, en reemplazo del Coronel (OSJM.) Juan Miguel Rodríguez Etcheverry, RUN. Nº5.264.942-0.
