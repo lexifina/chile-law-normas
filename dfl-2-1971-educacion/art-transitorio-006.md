@@ -1,0 +1,1 @@
+Artículo VI.- El Reglamento General de la Ley de la Universidad Técnica del Estado y el de Carrera Académica, deberán ser dictados por el Consejo Superior dentro de un plazo de 90 días contado desde la constitución de este organismo.
