@@ -1,0 +1,2 @@
+ARTICULO XIV
+Se crea una Comisión Mixta, integrada por representantes de ambos Gobiernos, que se reunirá a pedido de cualquiera de las partes, en Santiago o en Belgrado. Esta Comisión tendrá por cometido facilitar las relaciones económicas entre ambos países y proponer a los respectivos Gobiernos las medidas adecuadas para estimular el intercambio recíproco y favorecer su desarrollo. Incumbirá particularmente a la Comisión Mixta proponer a los Gobiernos, de acuerdo con el Artículo III, las nuevas Listas A y B correspondientes a cada próximo período de vigencia del Convenio.
