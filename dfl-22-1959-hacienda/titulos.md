@@ -3,7 +3,7 @@ TITULO II.- DE LOS INTENDENTES Y GOBERNADORES
 Párrafo 1°.- Requisitos para el nombramiento y ejercicio del cargo.
 Párrafo 2°.- Atribuciones y deberes de Intendentes y Gobernadores.
 Párrafo 3°.- Disposiciones especiales para los Intendentes
-Párrafo 4°.- Disposiciones especiales para los Gobernadores
+Gobernadores
 Párrafo 5°.- Disposiciones comunes a Intendentes y Gobernadores
 TITULO III.- DE LOS SUBDELEGADOS E INSPECTORES
 TITULO IV.- DEL ORDEN PUBLICO, REUNIONES PUBLICAS, DETENCIONES Y ALLANAMIENTOS
