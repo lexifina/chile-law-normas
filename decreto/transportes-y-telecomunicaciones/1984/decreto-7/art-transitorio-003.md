@@ -1,0 +1,2 @@
+Artículo 3º.- El Plan de Transición debe contener la planificación y programación de la ejecución de las obras que correspondan dentro del citado período, dando especial énfasis a la pronta materialización de aquellas obras que permitan cumplir los principales objetivos finales del Plan de Numeración Telefónica.
+En la elaboración de los Planes de Transición, las empresas concesionarias deberán considerar todos los Planes Técnicos Fundamentales, a fin de compatibilizar la aplicación coordinada de ellos.
