@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO DE CONCURSOS PARA PROVEER EN PROPIEDAD CARGOS DE PROFESIONALES FUNCIONARIOS
+Núm. 132.- Antofagasta, 23 de Mayo de 1990.- Vistos: El Art. 3° de la Ley 15.076; artículos 4° y 6° del DS No. 110/63. Reglamentario de la Ley 15.076; las resoluciones No. s. 600/77 y 1.050/80 de Contraloría General de la República; las atribuciones que me confiere el DL No. 2.763/79; artículos 14° letra h) y 18° del DS No. 42/86 del Ministerio de Salud, que aprobó el Reglamento Orgánico de los Servicios de Salud; y en uso de las facultades que me otorga el DS No. 77 de 1990, del Ministerio de Salud, dicto la siguiente:
+Resolución:
+Apruébase el siguiente Reglamento de Concursos para proveer en propiedad los cargos de Profesionales Funcionarios de la planta de personal del Servicio de Salud Antofagasta.
