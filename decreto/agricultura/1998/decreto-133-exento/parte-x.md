@@ -1,3 +1,0 @@
-1.- Asígnase al Jefe del Proyecto de Desarrollo Rural de Comunidades Campesinas y Pequeños Productores de la IV Región del Instituto de Desarrollo Agropecuario, en forma permanente, sin sujeción a la jornada ordinaria de trabajo y para el cumplimiento de labores inherentes a sus funciones el uso de la camioneta Mazda B2200, patente SH 41-41-1, número de inventario 964-3-381, Nº de motor F-2807822, año 1998, propiedad del Instituto de Desarrollo Agropecuario.
-2.- El vehículo individualizado podrá circular los sábados en la tarde, domingos y festivos sin restricción de horario y sin el logo del Instituto de Desarrollo Agropecuario.
-3.- El funcionario indicado deberá rendir caución en la forma establecida en el decreto Nº 799, de 1974.
