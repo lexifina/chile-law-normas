@@ -1,0 +1,2 @@
+Artículo sexto.- La inversión comprometida por Distribuidora de Gas Enagas S.A. para la construcción de las obras, en el período de tiempo señalado en el artículo anterior, será de US$3.006.000.
+Nota: Dicha inversión considera la planta de gas propano diluido, las redes básicas en las zonas de servicio y las instalaciones complementarias como válvulas de corte general de las matrices principales, reguladores de presión para la distribución a futuros clientes industriales, comerciales y residenciales.
