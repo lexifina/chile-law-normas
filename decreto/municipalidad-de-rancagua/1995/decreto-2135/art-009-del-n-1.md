@@ -1,0 +1,2 @@
+Artículo 9°: Queda prohibido a la totalidad de los arrendatarios o usuarios del Hangar Comercial que en él se desarrollen actividades que produzcan malos olores, ruidos molestos, peligros de incendio o de estabilidad del Edificio, o que en el mismo funcionen industrias o fábricas.
+No obstante lo anterior, los locales del Edificio podrán destinarse al expendio de comidas y bebidas, siempre que cumplan con todas las normas tributarias, sanitarias, legales y municipales.
