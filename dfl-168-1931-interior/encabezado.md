@@ -1,0 +1,2 @@
+Núm. 168.- Santiago, 12 de Mayo de 1931.- Teniendo presente que la suma de setenta y dos mil pesos que se consulta en el presupuesto de la Presidencia de la República como remuneración correspondiente a los cargos de secretario, grados 4.o y 6.o, no se invertirá en el año en curso, en atención a que ellos no serán proveídos; de acuerdo con lo dispuesto en el artículo 21 de la Ley Orgánica de Presupuesto; y en uso de las facultades que me confiere la ley número 4,945, de 6 de Febrero del presente año.
+Decreto:
