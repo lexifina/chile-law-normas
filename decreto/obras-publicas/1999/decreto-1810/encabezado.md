@@ -1,0 +1,8 @@
+MODIFICA CONTRATO DE CONCESION DE LA OBRA PUBLICA FISCAL DENOMINADA ''CONCESION INTERNACIONAL RUTA 5 TRAMO SANTIAGO - TALCA Y ACCESO SUR A SANTIAGO''
+Núm. 1.810.- Santiago, 15 de julio de 1999.- Vistos:
+El artículo 87º del DFL MOP Nº 850, de 1997, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, de 1960, Ley de Caminos. El DS MOP Nº 900, de 1996, que fijó el texto refundido, coordinado y sistematizado del DFL MOP Nº164, de 1991, Ley de Concesiones de Obras Públicas, y en particular el artículo 19º.
+El DS MOP Nº 240, de 1991, Reglamento de Concesiones.
+El decreto supremo MOP Nº 859, de fecha 30 de junio de 1998, que adjudica el contrato de concesión para la ejecución, conservación y explotación de las obras públicas fiscales comprendidas entre los kilómetros 29,014 y 219,490 de la Ruta 5, incluyéndose las obras correspondientes al Acceso Sur a Santiago, comprendidas entre los kilómetros 0,0 y 46,586 de la Autopista Acceso Sur a Santiago, comprendiéndose además las obras correspondientes a la obra By Pass a la ciudad de Rancagua, comprendidas entre los kilómetros 66,76 y 94,829 de la Ruta 5 Sur denominadas ''Concesión Internacional Ruta 5 Tramo Santiago - Talca y Acceso Sur a Santiago''.
+La resolución Nº 1.358, de fecha 11 de mayo de 1999, del Sr. Director General de Obras Públicas.
+La resolución Nº 1.727, de fecha 15 de junio de 1999, del Sr. Director General de Obras Públicas. La resolución Nº 520, de 1996 de la Contraloría General de la República, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55, de 1992.
+D e c r e t o:
