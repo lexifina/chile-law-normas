@@ -1,0 +1,2 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA Núm. 121 exenta.- Santiago, 22 de Octubre de 1993.- Visto: Los antecedentes que se acompaña, lo informado por el Instituto Nacional de Normalización en el oficio N° 10316-400, de 1993; y lo dispuesto en el número 16 del artículo 4° del decreto con fuerza de ley N° 88, de 1953, del Ministerio de Hacienda, en el número 3 del párrafo VI del artículo 1° de la Ley 16.436, en el número 14 del artículo 3° de la Ley 18.410, y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
+Resolución
