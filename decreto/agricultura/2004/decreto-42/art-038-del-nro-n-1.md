@@ -1,0 +1,2 @@
+Artículo 38. Las instituciones financieras deberán proporcionar toda la información y antecedentes necesarios para efectuar una evaluación cuantitativa y cualitativa del Programa y las bases de datos que Indap requiera al efecto.
+En las bases especiales de cada licitación, se establecerán la forma y los aspectos relativos a la metodología, forma y oportunidad de la información y antecedentes que deberán entregar las instituciones financieras a Indap para un adecuado seguimiento y control.
