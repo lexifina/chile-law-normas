@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Alcalde de la 1. Municipalidad de Palmilla, grado 7 de la Escala Unica Municipal, a don Leonel Fernando Littin Luengo. La persona designada deberá asumir de inmediato sus funciones, por razones impostergables de buen servicio.
