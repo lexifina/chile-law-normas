@@ -1,0 +1,1 @@
+Artículo 6.- Establécese una zona de restricción ZR-2, protección de vertientes y cauces naturales de agua, según lo establecido en el art. 26 de la Ordenanza Local vigente del Plan Regulador Comunal de Puerto Montt, entre los puntos M-LL, R-Q del límite urbano norte.
