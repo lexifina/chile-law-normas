@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República, infórmese al Sr. Intendente Regional, transcríbase a los Deptos. Municipales y archívese.- Patricio Toro Hiribarren, Alcalde.- Francisco H. Reyes Cortés, Secretarjo Municipal.
