@@ -1,0 +1,1 @@
+Suspéndese transitoriamente, a contar de la fecha de publicación de la presente resolución y por el lapso de dos años, la inscripción en el Registro Artesanal de la VII Región, categoría mariscador, en la sección pesquería de la especie Huepo (Ensis macha).
