@@ -1,0 +1,2 @@
+Apruébase la reforma de los estatutos de la Cooperativa Multiactiva de los Trabajadores del Cobre Limitada, cuya existencia fue autorizada por la resolución ministerial No.
+1-196, de 1977, del Ministerio de Economía, Fomento y Reconstrucción, en los términos en que da testimonio la escritura pública suscrita con fecha 04.11.87, ante el Notario Público del Departamento de Santiago don Orlando Godoy Reyes, y anotada en su repertorio con el número 1283.
