@@ -1,0 +1,1 @@
+Art. transitorio.- Los funcionarios que en la actualidad se estén desempañando como representantes del personal ante la Comisión Disciplinaria seguirán hasta la elección que se practicará en la fecha y forma determinadas en este Reglamento.
