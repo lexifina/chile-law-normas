@@ -1,1 +1,0 @@
-Artículo 42º.- Las especialidades farmacéuticas no podrán emplear denominaciones que sugieran conceptos falsos sobre el origen, naturaleza o propiedad del producto, como tampoco reproducir gráficos, dibujos, signos o cualquier otro medio de expresión que sugieran o induzcan a dichos conceptos falsos.

@@ -1,1 +1,0 @@
-Artículo 28º.- En todo caso el Servicio Nacional de Salud cancelará la autorización y el respectivo registro de aquellos productos farmacéuticos fabricados en establecimientos que hayan dejado de funcionar definitivamente, transcurrido el plazo de 180 días contados desde la fecha del cierre.

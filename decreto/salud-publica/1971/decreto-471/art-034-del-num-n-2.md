@@ -1,1 +1,0 @@
-Artículo 34º.- El registro de un producto farmacéutico sólo podrá ser solicitado por los laboratorios que cumplan con los requisitos exigidos por las normas legales reglamentarias y vigentes, además de las condiciones especiales que en cada caso se requieran a juicio del Servicio Nacional de Salud.

@@ -1,1 +1,0 @@
-Artículo 46º.- Sólo con la autorización del Servicio Nacional de Salud podrá modificarse el envase, cantidad del contenido, nombre, rotulado gráfico o textos anexos de un producto farmacéutico registrado.

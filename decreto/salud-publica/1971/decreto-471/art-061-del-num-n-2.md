@@ -1,1 +1,0 @@
-Artículo 61º.- A los alimentos de uso médico les serán aplicables las normas contenidas en los párrafos 2º a 7º, del Título II, y de las disposiciones generales, en todo lo que no contravengan a lo dispuesto en este Título.

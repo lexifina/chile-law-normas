@@ -1,1 +1,0 @@
-Artículo 4º.- La autorización y registro, elaboración, fabricación, importación, envase, distribución, publicidad, propaganda, venta y expendio a cualquier título, de productos farmacéuticos, alimentos de uso médico o cosméticos se regirá por las disposiciones contempladas en el presente Reglamento.

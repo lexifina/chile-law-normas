@@ -1,1 +1,0 @@
-Artículo 19º.- La solicitud de autorización para importar o fabricar un producto farmacéutico debe presentarse al Servicio Nacional de Salud en formularios especiales, que proporcionará éste, los que deberán ser suscritos por el interesado o su representante legal y por el Director Técnico.
