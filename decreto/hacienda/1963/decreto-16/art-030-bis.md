@@ -1,0 +1,1 @@
+Artículo 30° bis La infracción a los preceptos de este título, será sancionada con multa de uno a diez sueldos vitales mensuales de los empleados particulares de la industria y el comercio del departamento de Santiago en proporción al número de animales que sean marcados en contravención a sus preceptos.
