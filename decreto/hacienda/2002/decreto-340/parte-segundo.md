@@ -1,0 +1,1 @@
+Artículo segundo: Los recursos del préstamo estarán destinados a financiar programas, proyectos y actividades de cooperación económica, destinados a fortalecer el desarrollo productivo en áreas temáticas y sectores industriales.
