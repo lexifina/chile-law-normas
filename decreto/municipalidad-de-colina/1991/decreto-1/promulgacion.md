@@ -1,0 +1,1 @@
+Anótese, comuníquese al señor Intendente Regional, publíquese en el Diario Oficial de la República, transcríbase a las Unidades Municipales que corresponda y archívese.- Ciro Gutiérrez Simonielle, Alcalde.- Blanca Guerrero Espinoza Secretaria Municipal (S).
