@@ -1,0 +1,1 @@
+Artículo único. Concédese por gracia a doña Isabel Aliste, madre del alférez don Enrique Stange, una pensión vitalicia de veinte pesos mensuales, la que gozará en conformidad a la lei de montepío militar.
