@@ -1,0 +1,1 @@
+"Artículo único. Substituyese la palabra "Enfermeras" contempladas en las letras I, J, K, L, M y N de la letra c) del artículo 5°, de la ley 11.595, de 3 de septiembre de 1954, por "Practicantes femeninos".
