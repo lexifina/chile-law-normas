@@ -1,0 +1,2 @@
+1.- Apruébase la Carta-Convenio suscrita por el Ministerio de Salud, el Ministerio de Relaciones Exteriores y la Universidad Austral de Chile, con la Organización Panamericana de la Salud, representada por el Director de la Oficina Sanitaria Panamericana, de fecha 15 de Abril de 1974, con el objeto de participar en la ejecución del Convenio Chile-6200.
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de la Carta-Convenio, a que se refiere el N° 1 de este decreto.
