@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Protocolo de 23 de Marzo de 1973, que prorrogó el Convenio Internacional del Aceite de Oliva de 1963, con las enmiendas introducidas a dicho Convenio por el Protocolo antes mencionado y por el Protocolo de 7 de Marzo de 1969.
