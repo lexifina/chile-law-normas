@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República de Chile, transcríbase a Intendencia VIII Región, Gobernación Provincial de Ñuble y Departamentos Municipales.- Arturo Merino Lagos, Alcalde.- Luis A. Hernández Valle, Secretario Municipal.
