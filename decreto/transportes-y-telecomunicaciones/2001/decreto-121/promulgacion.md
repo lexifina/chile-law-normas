@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, notifíquese a la interesada y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Patricio Tombolini Véliz, Ministro de Transportes y Telecomunicaciones Subrogante.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Edgardo Mimica Miranda, Jefe División Concesiones.
