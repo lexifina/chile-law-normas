@@ -1,0 +1,1 @@
+Artículo 22 bis.- No obstante lo dispuesto en el inciso octavo del artículo anterior, el SERVIU podrá alzar la hipoteca y prohibiciones a que se refiere dicho artículo, en los mismos casos señalados en el artículo 20 bis,siempre que se cumplan las condiciones y exigencias establecidos en dicho precepto.
