@@ -1,0 +1,1 @@
+Por Resolución Exenta No. 1.529 de fecha 29 de Noviembre de 1985, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región se autoriza a la Sra. Mirta Guerra Rodríguez para efectuar servicio de taxi colectivo no urbano dentro del
