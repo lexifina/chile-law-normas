@@ -1,0 +1,2 @@
+Reemplázase la individualización del vehículo destinado al uso del Director de la Empresa Portuaria de Chile, contenida en los Decretos Supremos N°s. 314, de 28 de agosto de 1974; 223, de 25 de junio de 1975; 268, de 14 de junio de 1978 y 76, de 19 de junio de 1984, del Ministerio de Transportes y Telecomunicaciones, por el siguiente:
+"Un automóvil marca Peugeot, modelo 505 GTX, año 1988, motor No. 001990".
