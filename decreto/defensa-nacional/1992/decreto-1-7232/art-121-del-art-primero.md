@@ -1,0 +1,1 @@
+Artículo 121.- Los materiales que se empleen en la instalación de un terminal marítimo deben ser seleccionados de acuerdo con las especificaciones del diseño. Asimismo, deben corresponder a una norma de calidad reconocida y haber sido probados en fábrica mediante métodos no destructivos.

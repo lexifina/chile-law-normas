@@ -1,0 +1,1 @@
+Artículo 129.- El incumplimiento de las inspecciones dispuestas en los artículos 127 y 128, significará la suspensión automática de la operación del terminal marítimo, la cual se mantendrá mientras la Administración del terminal no cumpla con ellas.

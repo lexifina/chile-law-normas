@@ -1,0 +1,1 @@
+Artículo 63.- Los buques a que se refiere el artículo 54, deberán estar provistos de un colector de descarga que pueda conectarse a las instalaciones de recepción para la descarga de aguas de lastre contaminado o de aguas que contenga hidrocarburos, el cual estará situado en la cubierta alta con conductos que corran a ambas bandas del buque.

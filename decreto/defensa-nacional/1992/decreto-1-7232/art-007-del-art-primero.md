@@ -1,0 +1,1 @@
+Artículo 7°.- La Autoridad Marítima deberá investigar todo siniestro o accidente que sobrevenga a cualquier nave en las aguas sometidas a la jurisdicción nacional, a fin de adoptar las medidas necesarias para impedir la contaminación de las aguas o minimizar sus efectos.

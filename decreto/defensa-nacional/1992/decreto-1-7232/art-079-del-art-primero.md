@@ -1,0 +1,1 @@
+Artículo 79.- Los artefactos navales deberán cumplir, en lo que se refiere a sus aguas de achique de sentinas de los espacios de máquinas, todas las disposiciones aplicables a los buques no petroleros de 400 toneladas de Registro Grueso o más.

@@ -1,0 +1,2 @@
+Artículo 6°.- La Autoridad Marítima podrá negar la entrada a las aguas sometidas a la jurisdicción nacional a una nave o artefacto naval extranjero, cuando tengan deficiencias en sus sistemas de control de la contaminación o presenten averías que puedan originar contaminación de las aguas.
+Podrá asimismo, negar la entrada a un puerto o terminal marítimo a cualquier nave que se encuentre en las condiciones antes indicadas.

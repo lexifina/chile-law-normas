@@ -1,0 +1,1 @@
+Artículo 104.- Las naves, artefactos navales y aeronaves chilenas que carguen desechos con el fin de verterlos en las aguas sometidas a la jurisdicción nacional o en alta mar, se regirán por las disposiciones del presente capítulo.

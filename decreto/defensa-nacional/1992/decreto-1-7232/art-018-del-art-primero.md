@@ -1,0 +1,1 @@
+Artículo 18.- Los servicios que preste la Autoridad Marítima, con motivo de un accidente que cause o pueda causar contaminación de las aguas, estarán afectos al reglamento de Tarifas y Derechos de la Dirección General del Territorio Marítimo y de Marina Mercante.
