@@ -1,0 +1,2 @@
+1.- Apruébanse los planes y programas de la Escuela de Conductores Profesionales denominada ''Instituto Nacional de Conductores de Chile, Inacoch'', representada por Santiago Martínez Perales, Carlos Martínez Perales, Ramón Martínez Perales y Fernando Martínez Perales, correspondientes a los cursos conducentes a la obtención de licencia profesional clase A1 y A2.
+2.- Incorpórense los planes y programas aprobados al registro que para estos efectos llevará esta Secretaría Regional Ministerial.
