@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro Integrativo para el Desarrollo de la Salud Mental", que podrá usar también el nombre "O.N.G. CIDESAM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 39, con fecha 30 de junio de 2004, ante el Notario Público de Providencia, don Camilo Valenzuela Riveros.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
