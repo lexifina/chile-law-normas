@@ -1,0 +1,3 @@
+ESTABLECE FECHA DE INICIO DE LAS FUNCIONES DEL QUINTO JUZGADO DE POLICIA LOCAL DE SANTIAGO, DEROGA DECRETO SECC. 2DA. Nº16, DE 1992, Y FIJA LIMITES JURISDICCIONALES A LOS JUZGADOS DE POLICIA LOCAL DE LA COMUNA DE SANTIAGO
+Núm. 190.- Santiago, 30 de diciembre de 2002.- Vistos: antecedentes Nº 9396/02; Oficio Nº 532, de fecha 22 de octubre de 2002, de la I. Corte de Apelaciones; decreto Secc. 3ª Nº2475, de fecha 4 de noviembre de 2002, por el que se nombró en propiedad en el cargo de Juez del Quinto Juzgado de Policía Local a don Andrés Fernández Arriagada; decreto Secc. 2ª Nº 16, de fecha 10 de enero de 1992, y en ejercicio de las atribuciones que me confiere la ley Nº 18.695, de 1988, Orgánica Constitucional de Municipalidades,
+D e c r e t o:
