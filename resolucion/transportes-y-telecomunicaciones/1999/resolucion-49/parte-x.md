@@ -1,0 +1,1 @@
+Modifícase el numeral 2 de la resolución Nº22, de 1999, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en el sentido de reemplazar la frase ''en el plazo de 90 días, contados desde la fecha de publicación de la presente resolución'' por ''el 31 de marzo de 2000''.
