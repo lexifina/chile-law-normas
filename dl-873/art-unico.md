@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, adoptada en Washington, el 3 de Marzo de 1973; suscrita por Chile el 16 de Septiembre de 1974.
