@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para el Desarrollo social Chile", que podrá usar las siglas "FDS" o "FDS-CHILE", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación en los términos de que da testimonio la escritura pública de fecha 29 de diciembre de 1989, otorgada ante el Notario Público de Santiago, don Mario Farren Cornejo.
