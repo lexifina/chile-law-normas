@@ -1,0 +1,10 @@
+ESTABLECE CUOTAS GLOBALES ANUALES DE CAPTURA PARA EL RECURSO JUREL EN LAS UNIDADES DE PESQUERIA QUE INDICA, AÑO 2002
+Núm. 957 exento.- Santiago, 27 de diciembre de 2001.- Visto: Lo informado por Departamento de Pesquerías de la Subsecretaría en Informe Técnico (R.PESQ.) Nº 105/2001; por los Consejos Zonales de Pesca de la I y II Regiones; III y IV Regiones, de la V a la IX Regiones e Islas Oceánicas, y de la X y XI Regiones; por el Consejo Nacional de Pesca; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 19.713; los D.S.
+Nº 354 de 1993, Nº 608 de 1997, Nº 545 de 1998 y el decreto exento Nº 483 de 2001, todos del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+Que mediante D.S. Nº 354 de 1993, Nº 608 de 1997 y Nº 545 de 1998, todos del Ministerio de Economía, Fomento y Reconstrucción, se declaró a las unidades de pesquería de la especie Jurel de la I y II Regiones; III y IV Regiones; V a IX Regiones y X Región, en estado y régimen de plena explotación.
+Que dichas unidades de pesquería se encuentran sometidas a la medida de administración denominada Límite Máximo de Captura por Armador, por lo que corresponde fijar cuotas globales anuales de captura conforme lo dispuesto en el artículo 3º de la ley Nº 19.713.
+Que asimismo corresponde fijar cuota global anual de captura para la unidad de pesquería de la especie Jurel de la I y II Regiones.
+Que los artículos 3 y 26 de la Ley General de Pesca y Acuicultura, establecen la facultad y el procedimiento para fijar cuotas globales anuales de captura.
+Que se ha consultado previamente esta medida de administración a los Consejos Zonales de Pesca correspondientes y se ha obtenido la aprobación del Consejo Nacional de Pesca.
+D e c r e t o:
