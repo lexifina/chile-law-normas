@@ -1,0 +1,2 @@
+Artículo segundo: Para todos los efectos legales, la Academia Superior de Ciencias Pedagógicas de Valparaíso, será la sucesora y continuadora legal de la Facultad de Educación y Letras de la Universidad de Valparaíso, incluso en todos los Convenios o Contratos que dicha entidad o la Universidad hubiere celebrado a su respecto.
+Los actuales alumnos y funcionarios docentes, administrativos y demás personal de la Facultad de Educación y Letras de la Universidad de Valparaíso, continuarán siéndolo de la Academia Superior que se crea en el artículo primero.
