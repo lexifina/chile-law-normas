@@ -1,0 +1,6 @@
+# Ley 14.593: AUTORIZA AL SERVICIO NACIONAL DE SALUD PARA MODIFICAR, DENTRO DEL PLAZO QUE SEñALA Y EN LAS CONDICIONES QUE INDICA, EL ENCASILLAMIENTO DE SU PERSONAL EFECTUADO EN CUMPLIMIENTO DEL DECRETO CON FUERZA DE LEY 72, DE 1960; SEñALA EL HORARIO DE TRABAJO DE LOS LABORATORISTAS DENTALES; REEMPLAZA EL ARTICULO 243° DEL CODIGO SANITARIO, APROBADO POR DECRETO CON FUERZA DE LEY 226, DE 1931.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27787&idVersion=1961-07-28>
+- Date: 1961-07-28 (LeyChile (BCN), versión «Única» vigente desde el 28 de julio de 1961 (1961-07-28); publicada en el Diario Oficial el 28 de julio de 1961, promulgada el 21 de julio de 1961)
+- Text layer: html
+- Units: 15
