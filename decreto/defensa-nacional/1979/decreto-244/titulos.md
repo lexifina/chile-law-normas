@@ -62,7 +62,8 @@ C.- Disposiciones comunes.
 CAPITULO IV Escalafones Especiales de Reserva
 A.- Escalafones de Enfermeras de Guerra del Ejército, Armada y Fuerza Aérea.
 B.- Escalafón Especial de Reserva Aérea Femenina.
-C.- Escalafón de Reserva de Aviación de Ejército
+C.- Escalafón de Reserva de Aviación de Ejército y Armada.
+D.- Reserva Especial proveniente de la Marina Mercante Nacional.
 TITULO VI De la Movilización del Potencial Humano
 TITULO VII De la penalidad y procedimiento penal
 CAPITULO I De la responsabilidad penal
