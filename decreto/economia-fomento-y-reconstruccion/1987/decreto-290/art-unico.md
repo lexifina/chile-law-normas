@@ -1,0 +1,1 @@
+Artículo único.- Confiérese el Patrocinio Oficial del Gobierno a la Feria de la Pequeña Industria y Artesanado de Iquique - FEPIAIQ 87 - organizada por la Asociación Gremial de Pequeños Industriales y Artesanos de Iquique, que se realizará en la mencionada ciudad entre los días 19 y 29 de Noviembre de 1987, ambas fechas inclusive.
