@@ -1,9 +1,7 @@
 Artículo 21º: Los servicios, concesiones, permisos relativos a la urbanización y construcción que se señalan más adelante, pagarán los derechos municipales que para cada caso se indica, en conformidad a lo dispuesto en el artículo 130, de la Ley General de Urbanismo y Construcciones, contenida en el decreto supremo Nº 458 del Minviu.
 1) La subdivisión y loteo.
-a) Las subdivisiones, pagarán = 1.5 % Avalúo
-Fiscal del terreno
-b) Los loteos, pagarán = 2.0 % Avalúo
-Fiscal del terreno
+a) ELIMINADA
+b) ELIMINADA
 c) Las modificaciones de loteos
 y subdivisiones, pagarán = 0.05 % Avalúo
 Fiscal del terreno
