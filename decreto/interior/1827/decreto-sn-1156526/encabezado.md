@@ -1,0 +1,4 @@
+NUEVO ESTABLECIMIENTO DE NIÑOS.
+Santiago, Noviembre 28 de 1827.
+EL VICE-PRESIDENTE DE LA REPÚBLICA.
+Conociendo que entre los objetos que mas deben llamar la atencion de los que gobiernan, uno de los principales es la educacion pública, como que sin ella son infructuosas las mejores instituciones, y ni aun se pueden sentir los beneficios de la sociedad: penetrado al mismo tiempo de las grandes ventajas que proporcionará a este respecto la planificacion del proyecto que ha sometido al público el ciudadano D. José Melian, de fundar en las inmediaciones de Santiago un nuevo establecimiento de niños por el método que ha publicado en Francia y practica allí mismo el Sr. Prado en sociedad de los Sres. Vallejo y Prion, transportando de Europa profesores hábiles que los verifiquen aquí; y deseando cooperar en cuanto se lo permitan sus facultades, al éxito de una empresa tan benéfica, ha venidio en acordar y decreta:
