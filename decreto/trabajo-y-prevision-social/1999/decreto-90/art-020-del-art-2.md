@@ -1,0 +1,1 @@
+Artículo 20°: Se procurará que dicho permiso sea de carácter magnético, especialmente en aquellos puertos con mayor volumen de actividad, circunstancia debidamente calificada por la Autoridad Marítima, sobre la base de la información proporcionada por el Ministerio de Transportes.
