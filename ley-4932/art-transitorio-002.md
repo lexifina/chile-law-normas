@@ -1,0 +1,1 @@
+Art. 2.o Todos los artículos gravados que existan en las fábricas, almacenes o depósitos deberán, dentro del plazo a que se refiere el artículo 14, completar el pago del impuesto establecido en el artículo 12 de la presente ley.
