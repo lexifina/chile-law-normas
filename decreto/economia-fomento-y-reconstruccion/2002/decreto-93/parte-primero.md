@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Metrogas S.A., RUT 96.722.460-K, concesión definitiva, para establecer, operar y explotar el servicio público de distribución de gas natural de red en la comuna de Paine, Región Metropolitana, y en las comunas de San Francisco de Mostazal, Codegua y Graneros, Sexta Región, en el área definida en el artículo cuarto de este decreto.
