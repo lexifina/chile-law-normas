@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la resolución A. 358 (IX), sobre Enmiendas a la Convención Constitutiva de la Organización Consultiva Marítima Intergubernamental, aprobada en Londres el 14 de Noviembre de 1975, por la Asamblea de dicha Organización, durante su noveno período de sesiones.
