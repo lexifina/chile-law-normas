@@ -4,8 +4,7 @@ Plazo para formalizar la postulación:
 10 de abril de 2000 al 20 de abril de 2000, ambas fechas inclusive.
 Período de suspensión:
 21 de abril de 2000.
-Oferta Nº1
-PROGRAMA DE VIVIENDA BASICA
+Oferta Nº1 PROGRAMA DE VIVIENDA BASICA
 Modalidad Privada
 Postulación Individual y Colectiva
 Monto Subsidio Habitacional 140 U.F.
@@ -14,14 +13,13 @@ Crédito Serviu Hasta 100 U.F.
 Fecha acreditación ahorro 31 de marzo de 2000
 Localización Toda la región
 Recursos disponibles 148.000 U.F.
-Oferta Nº2
-PROGRAMA DE VIVIENDA PROGRESIVA 1ª ETAPA
+Oferta Nº2 PROGRAMA DE VIVIENDA PROGRESIVA 1ª ETAPA
 Modalidad Privada
 Postulación Individual y Colectiva
 Monto Subsidio Habitacional Hasta 150 U.F.
 Fecha acreditación ahorro 31 de marzo de 2000
 Localización: Toda la región.
-Recursos disponibles: 174.530 U.F.
+Recursos disponibles: 162.380 U.F.
 Oferta Nº3
 PROGRAMA DE VIVIENDA PROGRESIVA 2ª ETAPA
 Modalidad Privada
