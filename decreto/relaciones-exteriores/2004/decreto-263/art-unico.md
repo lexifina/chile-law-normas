@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención Interamericana contra el Terrorismo, adoptada el 3 de junio de 2002, con la Declaración señalada precedentemente; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
