@@ -1,0 +1,1 @@
+Dada en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile a los trece días del mes de Junio del año mil novecientos cuarenta y nueve.- GABRIEL GONZALEZ V.- Germán Riesco E.
