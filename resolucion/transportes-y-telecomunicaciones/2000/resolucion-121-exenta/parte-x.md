@@ -1,0 +1,2 @@
+1.- Modifíquese la resolución exenta Nº 91/2000 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la II Región que reconoce oficialmente a la Escuela de Conductores Profesionales denominada Panamericana Ltda., ubicada en calle Ascotán 2057, Villa Ayquina, de la ciudad de Calama, representada por don Waldo Enrique Saldaño Alegre y doña Angélica Ortiz Mujica, para ampliar la autorización al curso conducente a la obtención de licencia profesional Clase A-4.
+2.- Publíquese en extracto por el interesado en el Diario Oficial.
