@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por los servidores de la Independencia, comandante de caballería don Tomas Andrews, i capitan de artillería don Vicente Romero, concédese, por gracia, a su nieta lejítima doña Celia Andrews Romero, derecho a gozar de la pension de montepío asignada a la familia de un sarjento-mayor de Ejército.
