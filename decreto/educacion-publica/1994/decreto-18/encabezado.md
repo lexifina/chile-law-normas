@@ -1,0 +1,5 @@
+DENOMINA ESTABLECIMIENTOS EDUCACIONALES QUE INDICA, UBICADOS EN LA IV REGION DE COQUIMBO
+Núm. 18 exento.- Santiago, 17 de enero de 1994.- Considerando: Que, es interés del Supremo Gobierno honrar la memoria de aquellas personas nacionales y extranjeras que se hayan destacado en la esferas de sus actividades y constituyan un ejemplo para la comunidad nacional; y
+Visto: Lo dispuesto en el decreto ley N° 736 de 1974; decretos supremos de Educación N°s. 1.673 de 1979;
+10.274 de 1981; 632 de 1983; 760 de 1986 y 406 de 1992; Resolución N° 55 de 1992 de la Contraloría General de la República; acuerdo de sesión de 26 de noviembre de 1993 de la Comisión a que se refiere el decreto ley N° 736, de 1974; Ords. N° 161, 372, 448, 804, 895, de 25 de enero, de 16 de marzo, 23 de marzo, 22 de abril, 29 de abril y 04 de mayo de 1993, respectivamente, del Secretario Ministerial de Educación de la IV Región de Coquimbo; Ord. N° 02279 de 27 de diciembre de 1993 del Jefe de División de Educación General y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile;
+Decreto:
