@@ -1,0 +1,1 @@
+Certifícase, por vencimiento del plazo, la extinción de la concesión de radiodifusión sonora en mínima cobertura para la comuna de La Reina, señal distintiva XQX-50, otorgada a la Universidad de Artes Ciencias y Comunicación por decreto supremo Nº14 de 19.01.96, del Ministerio de Transportes y Telecomunicaciones.
