@@ -1,0 +1,1 @@
+Asígnanse las funciones de Jefe de la División de Fiscalización de la Dirección Regional Metropolitana Santiago Centro, a contar desde el 17 de Julio de 1989, al Directivo VII grado 8° señor Gustavo Jesús Hidalgo Campos, R.U.T. No. 5.966.856-0.
