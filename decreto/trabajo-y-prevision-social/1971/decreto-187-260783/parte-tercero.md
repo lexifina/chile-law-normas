@@ -1,0 +1,1 @@
+Artículo tercero.- El H. Consejo de la Caja fijará, de acuerdo con las disponibilidades presupuestarias, el monto de los préstamos que, en todo caso, no podrá exceder de los dos sueldos vitales mensuales escala A) para el Departamento de Santiago. De acuerdo a las mismas disponibilidades, también podrá restringir a determinadas épocas la admisión de solicitudes.

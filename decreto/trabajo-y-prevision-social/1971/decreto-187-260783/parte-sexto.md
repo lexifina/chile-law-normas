@@ -1,0 +1,1 @@
+Artículo sexto.- El servicio de estos préstamos se hará en un plazo de doce meses, con los intereses y comisión que se aplican a los préstamos de auxilio otorgados por la Caja, regidos por el D.S. 516, de 13 de Julio de 1955, y su descuento se efectuará por planillas a contar del mes siguiente a su otorgamiento.
