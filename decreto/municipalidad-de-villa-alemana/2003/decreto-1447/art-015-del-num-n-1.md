@@ -1,0 +1,1 @@
+Artículo 15º. La persona que rescate algún animal deberá pagar los costos por alimentación y medidas sanitarias que se hayan adoptado o se adopten para su salud, los cuales no podrán ser inferiores a 0,25 UTM ni superiores a 0,5 UTM. Si el Municipio contrata los servicios operativos de esta ordenanza, éstos quedarán en beneficio del contratista.
