@@ -1,0 +1,2 @@
+I) Prorrógase hasta el 30 de Noviembre de 1990, la vigencia de la resolución No. 650 exenta de 23 de Noviembre de 1989, publicada en el Diario Oficial del 07 de Diciembre de 1989.
+II) Modifícase la resolución No. 650 exenta en el sentido de excepcionar de la prohibición al Cajón "Pajaritos" de la comuna de San Fabián, quedando afecto en su reemplazo el Cajón "Renegado", de la misma comuna, desde la unión del Estero "Renegado" con el Río Ñuble, hacia el Sur.
