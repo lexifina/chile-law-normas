@@ -1,0 +1,3 @@
+COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE INDICA
+Núm. 1.119 exenta.- Santiago, 3 de Agosto de 1995.- Vistos: El D.F.L. N° 10 de 1981 y el artículo 5° del Decreto N° 2 de 1995, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de reajustar las tarifas de la prestación postal complementaria Valija Comercial; el acuerdo de Directorio N° 74/92 del 02 de diciembre de 1992; las resoluciones exentas N° 62 y N° 08 de 1995, ambas de esta Empresa; la Resolución N° 55 de 1992, de la Contraloría General de la República, y en uso de las atribuciones que me confieren las Resoluciones N° 233 de 1994 y N° 14 de 1995, ambas de la Empresa de Correos de Chile, vengo en dictar la siguiente:
+R e s o l u c i ó n:
