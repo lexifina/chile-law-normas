@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo de Justicia Nº 124, de 29 de enero de 2004, que aprobó reforma de estatutos de la "Corporación Educacional Andalue", en el sentido de establecer que en lo sucesivo se denominará "Corporación Educacional Tricahue".
