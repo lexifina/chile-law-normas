@@ -1,0 +1,2 @@
+Compleméntase el decreto de este Ministerio número 1.296, de 11 de Mayo de 1966, en el sentido de que se incluye entre sus disposiciones lo siguiente:
+47.- Las importaciones que efectúen los expertos extranjeros de Convenios de Cooperación científica, cultural o técnica celebrados entre el Gobierno de Chile y los Gobierno extranjeros, y las que efectúen las personas acogidas a las disposiciones contenidas en el decreto Nº 403 del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial del 6 de Octubre de 1968.
