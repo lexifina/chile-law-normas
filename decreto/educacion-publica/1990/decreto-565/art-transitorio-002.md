@@ -1,0 +1,1 @@
+Artículo 2°.- El Ministerio de Justicia y el Ministerio de Educación, previo informe del Consejo de Defensa del Estado, introducirán las modificaciones que sean procedentes al decreto supremo de Justicia N° 593, de 1982, que aprueba el Estatuto Tipo.
