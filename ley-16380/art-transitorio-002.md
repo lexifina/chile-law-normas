@@ -1,0 +1,1 @@
+Artículo 2°.- Sin perjuicio de lo dispuesto en el artículo 1° transitorio de la ley N° 14.709, los Presupuestos de la Nación de los años 1966 y 1967 consultarán la suma de E° 700.000 anuales, destinada a incrementar extraordinariamente el Fondo de Desahucio de las Fuerzas Armadas. Estas cantidades serán aportadas por duodécimos a la Caja de Previsión de la Defensa Nacional.
