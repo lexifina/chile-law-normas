@@ -45,8 +45,8 @@ Sauce Av. Los Aromos -
 Julio Letelier
 Hurtado de Mendoza José Miguel Carrera -
 Baquedano
-Baquedano Hurtado de Mendoza -
-Av.Providencia
+Baquedano Rafael de la Presa -
+Avda. Providencia.
 Arzobispo Valdivieso Av. Providencia -
 Santa Lucía
 Av. Providencia Santa Lucía -
