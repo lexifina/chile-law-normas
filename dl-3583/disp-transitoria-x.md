@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el artículo 3°, letra a) del presente decreto ley, sólo regirá respecto de los funcionarios que en lo sucesivo se designen para desempeñar los cargos a que se refiere dicha disposición.
