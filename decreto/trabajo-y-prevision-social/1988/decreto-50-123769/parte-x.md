@@ -1,0 +1,1 @@
+Otórgase el premio al mérito de la relación laboral a la Empresa "Corporación de Televisión de la Universidad Católica de Chile", de la Región Metropolitana, en homenaje a las acciones emprendidas por la parte empleadora y trabajadora en pro del logro de óptimas relaciones de trabajo.
