@@ -1,0 +1,3 @@
+Iº Autorícese como Organismo de Inspección de Instalaciones de Gas a la sociedad B y G Inspecciones Ltda., Rut 77.296.820-5, representada legalmente por los Sres. Augusto Biere Cárdenas, Rut 9.639.805-0, y Guillermo Gutiérrez Rosas, Rut 10.144.705-7, para que mediante la normativa vigente certifique instalaciones de gas hasta el 26 de febrero de 2007.
+IIº La entidad autorizada deberá dar cumplimiento a todas las disposiciones de la RE Nº 489/99 y sus modificaciones, en especial a lo establecido por el punto 3.3.3. de la RE. Nº 1.073 del 12 de julio de 2002 "Incompatibilidad de las Entidades de Certificación de Instalaciones Interiores de Gas".
+IIIº La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
