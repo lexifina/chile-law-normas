@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Juan Luis Pérez Moraga, Subsecretario de Telecomunicaciones Subrogante. Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Víctor Garay Silva, Jefe División Concesiones Subrogante.
