@@ -1,1 +1,1 @@
-Artículo 3.o Facúltase al Presidente de la República para que dentro del plazo de seis meses fije los requisitos que deberán cumplir los establecimientos particulares de enseñanza para gozar de la subvención fiscal establecida por la ley.
+Artículo 3° Facúltase al Presidente de la República para que dentro del plazo de seis meses fije los requisitos que deberán cumplir los establecimientos particulares de enseñanza para gozar de la subvención fiscal establecida por la ley.
