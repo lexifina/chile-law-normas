@@ -1,0 +1,2 @@
+Modifícase a contar del 2 diciembre de 2002, la tasa de interés corriente para operaciones reajustables a menos de un año determinada en el Certificado Nº 2002/11, de esta Superintendencia, publicado en el Diario Oficial de 9 de noviembre de 2002, en cuanto dicha tasa queda reemplazada por la de 4,58% anual.
+En consecuencia, desde la misma fecha la tasa de interés máximo convencional para operaciones reajustables en moneda nacional a menos de un año, es de 6,87% anual.-
