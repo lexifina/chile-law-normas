@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA EFECTUAR LA VENTA DEL INMUEBLE QUE INDICA, UBICADO EN WASHINGTON, D. C., ESTADOS UNIDOS DE N. A.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
