@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo contenido en las Notas de Interpretación sobre Algunas Disposiciones del Capítulo 9 - Inversión, del Tratado de Libre Comercio entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos Mexicanos, adoptadas el 7 de agosto de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
