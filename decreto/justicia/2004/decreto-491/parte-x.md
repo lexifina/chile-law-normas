@@ -1,0 +1,3 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la entidad denominada "Instituto de Economía", que puede usar la sigla "Idecon", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 1.275, de fecha 29 de octubre de 1993, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Destínanse los bienes y el patrimonio de la entidad disuelta a la "Universidad de Chile".
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia de la Región Metropolitana y al Intendente de la Región Metropolitana, de conformidad a lo dispuesto en el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a corporaciones y fundaciones.
