@@ -1,0 +1,4 @@
+LEY NUM. 19.881
+ESTABLECE UN NUEVO PLAZO PARA ACOGERSE A LA LEY Nº 19.234, QUE OTORGA BENEFICIOS PREVISIONALES PARA EXONERADOS POR MOTIVOS POLITICOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
