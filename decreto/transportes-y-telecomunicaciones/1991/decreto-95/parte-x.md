@@ -1,0 +1,2 @@
+Extíngase, de conformidad con lo dispuesto en el artículo 23°, letra c), de la Ley General de Telecomunicaciones, No.
+18.168, de 1982, la concesión de Radiodifusión Sonora en Amplitud Modulada por Ondas Medias, para la comuna de San Bernardo, otorgada a la Ilustre Municipalidad de San Bernardo, mediante Decreto Supremo No. 49, de 24.04.79, del Ministerio de Transportes y Telecomunicaciones, por alterar elementos de la esencia de la concesión, como lo son su titular, ubicación de las instalaciones, potencia de transmisión y frecuencia de operación.
