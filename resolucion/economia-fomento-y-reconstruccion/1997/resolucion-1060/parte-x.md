@@ -1,0 +1,2 @@
+Suspéndase transitoriamente por el período de un año, a contar del 24 de julio de 1997, la inscripción en el Registro Artesanal de la III y IV Regiones, en todas sus categorías, en la sección pesquería de la especie Langostino amarillo (Cervimunida Johni).
+Asimismo suspéndase por el mismo período, las inscripciones en el Registro Artesanal de la III y IV Regiones, de todas las especies que constituyen fauna acompañante del recurso Langostino amarillo, con red de arrastre.
