@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a don José Manuel Cortínez Castillo en el cargo de Subsecretario de Vivienda y Urbanismo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
