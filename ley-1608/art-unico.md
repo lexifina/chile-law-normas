@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la "Sociedad Española de Socorros Mútuos", de esta capital, el permiso requerido por el artículo 556 del Código Civil, para que pueda conservar, hasta por treinta años, la posesion del bien raiz que tiene adquirido en la calle de Santa Rosa de esta ciudad, signado con los núms. 73 i 75.
