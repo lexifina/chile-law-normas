@@ -1,0 +1,1 @@
+Artículo único: Prorrógase, a contar del año escolar 1993, el decreto supremo exento de Educación N° 186 de 1989, que aprueba un programa especial de estudio de la asignatura Idioma Extranjero 2 -Latín para 7° y 8° año de Educación Básica al Colegio Santa Catalina de Siena, de Santiago.
