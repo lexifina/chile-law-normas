@@ -14,7 +14,7 @@ hasta 500 d c c b b b a
 sobre 1.500 c c b b b a a
 Museos sobre 500 y hasta 1.500 c c c b b b a
 hasta 500 d c c b b b a
-Salud(clínica, sobre 1.000 c b b a a a a
+Salud (clínica, sobre 1.000 c b b a a a a
 Hospitales y hasta 1.000 c c b b a a a
 laboratorios)
 Salud sobre 400 c c b b b b a
@@ -51,7 +51,7 @@ Docentes sobre 250 y hasta 500 c c b b a a
 hasta 250 d c c b b a
 1MJ/m2= 238.85 k cal/m2
 1 MJ= 0.06 kg madera equivalente de 4.000 k cal/kg
-En el caso de edificios habitacionales, la cifra indicada como superficie edificada en la tabla 1, que sirve como límite de clasificación, no contabiliza los espacios comunes de los edificios y corresponde al promedio aritmético de las superficies de todas las unidades.
+INCISO ELIMINADO.
 Cuando los locales comerciales a que se refiere la tabla 1, tengan una superficie edificada superior a 200 m2, se podrá destinar hasta un 25% de su superficie a bodega y cuando no tengan más de 200 m2 edificados, se podrá destinar hasta el 50% a bodega. En ambos casos, si la bodega supera el porcentaje máximo permitido, dichas edificaciones deberán tratarse como si fueran de uso mixto.
 Para los destinos indicados en la TABLA 3, cuando no se presente un Estudio de Carga Combustible, la edificación deberá proyectarse y construirse de acuerdo al tipo a.
 INCISO ELIMINADO.
