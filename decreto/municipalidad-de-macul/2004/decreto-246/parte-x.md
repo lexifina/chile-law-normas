@@ -1,0 +1,4 @@
+1.- Modifícase la Ordenanza sobre Comercio en la Vía Pública, aprobada mediante decreto alcaldicio Nº 1.561, de fecha 18 de diciembre del 2002, en los siguientes términos:
+2.- Agrégase al artículo 19º, el siguiente párrafo tercero:
+"Asimismo, las dimensiones y características de los kioscos podrán ser modificadas por decreto alcaldicio, en el caso que la Municipalidad desarrolle proyectos de modernización en algún sector de la Comuna, para lo cual notificará a los interesados con 30 días de anticipación a lo menos, a fin de que éstos puedan dar cumplimiento a las nuevas exigencias. En estos casos, la Municipalidad podrá establecer el reemplazo de los kioscos, si ello fuere necesario para la adecuada ejecución del respectivo proyecto".
+3.- Publíquese por la Dirección de Administración y Finanzas la presente modificación a la Ordenanza.
