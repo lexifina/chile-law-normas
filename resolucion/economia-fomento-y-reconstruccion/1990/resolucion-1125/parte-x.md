@@ -1,9 +1,0 @@
-Por resolución No. 1.125, de 20 de Septiembre de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Manuel Enrique Pedreira, RUT. No. 48.013.913-5. domiciliado en Dalcahue, calle 05 de Abril No. 14, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo de los recursos Chorito, y Ostión del Norte, en dos sectores ubicados en Isla Cheniao, Comuna de Quemchi, Provincia de Chiloé, X Región, con un área total de 10.000 m2. Sector 1: Ubicado en Isla Cheniao, Sur Islote Queten, con una superficie de 5.000 m2, cuyas coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2313 y la Carta del Instituto Hidrográfico de la Armada No. 709:
-Vértice A Latitud 42° 18' 06,00" S Longitud 73° 13' 51,20" W
-Vértice B Latitud 42° 18' 06,00" S Longitud 73° 13' 49,00" W
-Vértice C Latitud 42° 18' 09,20" S Longitud 73° 13' 49,00" W
-Vértice D Latitud 42° 18' 09,20" S Longitud 73° 13' 51,20" W Sector 2: Ubicado en Isla Cheniao, Puerto Voigue, con una superficie de 5.000 m2., cuyas coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2313 y la Carta del Instituto Hidrográfico de la Armada No. 709:
-Vértice A Latitud 42° 18' 13,40" S Longitud 73° 13' 34,40" W
-Vértice B Latitud 42° 18' 13,40" S Longitud 73° 13' 30,00" W
-Vértice C Latitud 42° 18' 15,00" S Longitud 73° 13' 30,00" W
-Vértice D Latitud 42° 18' 15,00" S Longitud 73° 13' 34,40" W La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
