@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese, publíquese en el Boletín Oficial e insértese en el Boletín de las Leyes y Decretos del Gobierno.- C. IBAÑEZ C.- P. Charpin.- C. O. Froedden.- H. Marchant.- R. Jaramillo.
