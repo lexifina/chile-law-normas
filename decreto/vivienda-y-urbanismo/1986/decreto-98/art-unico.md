@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS N° 235 (V. y U.), de 1985, en el sentido de reemplazar en el inciso segundo de su artículo 4° la frase "Estos créditos se otorgarán a los postulantes en Unidades de Fomento,", por la frase "Estos créditos se otorgarán a los postulantes en Unidades de Fomento o en Indice de Valor Promedio.".
+Por razones de urgencia la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
