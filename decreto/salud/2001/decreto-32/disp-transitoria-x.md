@@ -1,0 +1,1 @@
+Artículo transitorio.- Para la formulación de la propuesta de Programas de Perfeccionamiento que el Comité de Capacitación de cada Servicio de Salud deberá hacer al respectivo Director durante el año 2001, el plazo se extenderá al 1º de abril de este año.
