@@ -16,7 +16,7 @@ Características de las
 viviendas : Block de Departamentos.
 Tipo C de 3 y 4 pisos.
 Localización : Comuna San Fernando.
-Pobl. San Francisco II
+Pobl. La Huerta
 Disponibilidad de viviendas : 188 viviendas
 Obras de equipamiento : Sede Comunitaria
 Oferta Nº2
