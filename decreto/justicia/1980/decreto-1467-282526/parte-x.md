@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo N° 1.193, de 4 de Septiembre de 1980, del Ministerio de Justicia, en el sentido que en la cláusula 5ª, letra c), debe reemplazarse la mención "al Sr. Packars" por "al Sr. Kelly".
