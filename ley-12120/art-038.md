@@ -1,0 +1,1 @@
+Artículo 38. Las oficinas fiscales, semifiscales, de administración autónoma y municipales, estarán obligadas a proporcionar al Servicio de Impuestos Internos todos los datos y antecedentes que éste solicite para la fiscalización de la presente ley.
