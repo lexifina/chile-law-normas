@@ -1,0 +1,1 @@
+Artículo transitorio.- Respecto a las instalaciones y vehículos ferroviarios actualmente existentes, será exigible el cumplimiento de las normas del presente Reglamento una vez transcurridos cuatro años a contar de la fecha de su publicación en el Diario Oficial.
