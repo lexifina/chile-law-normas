@@ -1,0 +1,3 @@
+AUTORIZA ENAJENACION EN VENTA DIRECTA, DE INMUEBLE DE PROPIEDAD DE LA MUNICIPALIDAD DE TALCA
+Núm. 67.- Santiago, 22 de Enero de 1993.- Vistos: Lo dispuesto en el Título II, Enajenación de Activos Art. 14 del D.L. N° 1.056 de 1975, y sus modificaciones, y, Considerando: El Oficio Ordinario N° 1.155 de 22 de Octubre de 1992, lo aprobado por el Concejo en sesión 5/92 de 7 de Octubre de 1992, el decreto alcaldicio N° 1.851 de 9 de Octubre de 1992, modificado por el Decreto Alcaldicio N° 1.896 de 21 de Octubre de 1992 y siendo conveniente enajenar en forma directa el inmueble de propiedad municipal, ubicado en dicha comuna, sector Parque Industrial y teniendo presente lo previsto por el artículo 14 del Decreto ley N° 1.056 de 1975.
+Decreto:
