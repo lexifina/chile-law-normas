@@ -1,0 +1,9 @@
+MODIFICA RESOLUCION Nº 180, DE 2005
+Núm. 859 exenta.- Valparaíso, 31 de marzo de 2005.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en Memorándum Técnico (R.Pesq.) Nº 23/2005, de fecha 7 de marzo de 2005; el DFL Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822, Nº 19.849, Nº 19.880; el DS Nº 11 de 2003, y los decretos exentos Nº 1.067 de 2004;
+Nº 114 y Nº 392, ambos de 2005, todos del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº 3.729 de 2004; Nº 180, Nº 181, Nº 673 y Nº 742, todas de 2005, de esta Subsecretaría de Pesca.
+Considerando:
+Que la pesquería artesanal de Merluza del sur Merluccius australis correspondiente a la XI Región, se encuentra sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, de conformidad con lo dispuesto en el decreto exento Nº 114 de 2005, del Ministerio de Economía, Fomento y Reconstrucción.
+Que mediante decreto exento Nº 392 de 2005, se modificó el Régimen Artesanal de Extracción antes señalado, incorporando dos nuevas organizaciones de pescadores artesanales a la Flota Sur 1.
+Que asimismo las organizaciones de pescadores artesanales sometidas al mencionado régimen de administración han informado cambios en la composición de sus asociados.
+Que conforme lo anterior corresponde modificar la resolución Nº 180 de 2005, de esta Subsecretaría de Pesca que estableció la distribución de la fracción artesanal de la pesquería de Merluza del sur de la XI Región, sometida al mencionado régimen de administración, en lo relativo al período abril - diciembre de 2005,
+Resuelvo:
