@@ -1,0 +1,2 @@
+1.- Desígnase a la abogado doña Mercedes Angélica Valdivia Dubó, RUT 10.305.538-5, Profesional grado 11° EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 22 de marzo de 2004, con jurisdicción en todas las comunas de la provincia de Limarí.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la IV Región de Coquimbo.
