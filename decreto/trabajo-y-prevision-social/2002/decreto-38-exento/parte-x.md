@@ -1,0 +1,2 @@
+1.- Exceptúase el vehículo marca Hyundai, modelo Elantra XD 1.8 GLS año 2002, Nº de motor G4GB1970227, Nº chasis KMHDN41CPU135833, color gris plata, inscripción en el Registro de Vehículos Motorizados VB.1166-0, de propiedad de la Dirección del Trabajo y de uso exclusivo del Subdirector de dicho Servicio, de la obligación contenida en el artículo Nº 3 del decreto ley Nº 799, de 1974, sobre uso de disco distintivo;
+2.- Autorízase la circulación del vehículo individualizado anteriormente en días sábado, domingo y festivos.
