@@ -1,0 +1,4 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE VIÑA DEL MAR
+Valparaíso, 14 de Abril de 1992.- Con esta fecha se ha dictado la siguiente resolución:
+Núm. 15.- Vistos: Lo dispuesto en los Artículos 2° de la Ley No. 16.391 de 1965 y 12° del DL No. 1.305 de 1976; el DS No. 397 (V. y U. ) de 1977; los Artículos 4°, 43°, 44° e inciso 1° del Artículo 45° del DFL No. 458 de 1975 (V. y U.), Ley General de Urbanismo y Construcciones; la Resolución No. 221 (V. y U.) del 10 de Julio de 1990 firmada por el Sr. Ministro de Vivienda y Urbanismo que nombra Secretario Regional Ministerial de Vivienda y Urbanismo en la V a Región; el Decreto Alcaldicio No. 3424 del 24 de Septiembre de 1991; el Ord. No. P-008 de fecha 10 de Marzo de 1992 de la Unidad de Desarrollo Urbano e Infraestructura; y los demás antecedentes que se acompañan, dicto la siguiente
+Resolución:
