@@ -1,0 +1,1 @@
+Artículo 1.° Desde la vigencia de la presente ley y hasta el 31 de diciembre de 1953, los aportes a que se refiere la letra a) del artículo 6.° serán del 10% sobre las rentas declaradas por el abogado.
