@@ -1,0 +1,1 @@
+Dispónese la cancelación de la autorización para desarrollar actividades en el país concedida a la entidad denominada ''Instituto de Asuntos Culturales'', otorgada por decreto supremo de Justicia Nº 1.193, de 4 de septiembre de 1980, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
