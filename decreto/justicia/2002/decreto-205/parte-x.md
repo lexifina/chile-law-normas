@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Ilustre Municipalidad de Cabildo", con domicilio en la provincia de Petorca, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 118, de fecha 27 de diciembre de 2000, y la escritura pública otorgada con fecha 13 de septiembre de 2001, ambos ante el Notario Público de La Ligua doña Alina Morales Tórtora.
