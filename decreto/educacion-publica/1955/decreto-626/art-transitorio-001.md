@@ -1,0 +1,1 @@
+Artículo transitorio. Con el fin de que la Corporación de la Vivienda pueda dar cumplimiento a los compromisos ya contraídos directamente por ella en cuanto a construcciones escolares, se establece que por el presente año de 1955 le corresponderá la obligación de construir esas escuelas, de común acuerdo con la Dirección de Arquitectura del Ministerio de Obras Públicas.
