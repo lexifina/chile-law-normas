@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Caza, Pesca y Lanzamiento de Telecomunicaciones'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 201-99, de fecha 10 de noviembre de 1999, y la escritura pública de fecha 28 de agosto de 2000, otorgados ante los Notarios Públicos de Santiago, don Rubén Galecio Gómez, el documento, y don Osvaldo Pereira González, la escritura.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
