@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio entre los Gobiernos de las Repúblicas de Chile y Venezuela para Evitar la Doble Tributación en relación con el Transporte Internacional Marítimo y Aéreo, suscrito el 10 de octubre de 1990; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.-
