@@ -1,0 +1,1 @@
+Artículo segundo: Concédese, por gracia, a cada una de las siguientes personas: Silvio Enrique Ceballos Soto, RUT 2.306.446-4; Daniel Midian Palma Garrido, RUT 6.271.462-K; una pensión equivalente al 75% de un ingreso mínimo mensual.
