@@ -1,0 +1,1 @@
+Noveno: Los beneficiarios del permiso precario de ocupación del espacio de uso público, deberán pagar los derechos que para este tipo de permiso establezca la Ordenanza Local sobre Derechos Municipales vigente.
