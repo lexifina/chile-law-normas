@@ -1,0 +1,1 @@
+Infórmese al Sr. Intendente de la IX Región, publíquese en el Diario Oficial de la República, transcríbase a todas las reparticiones municipales. Hecho, archívese.- Edmundo Fahrenkrog Butendieck, Alcalde.- Mario Alfredo Adriasola Caulier, Secretario.
