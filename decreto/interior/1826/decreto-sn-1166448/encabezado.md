@@ -1,0 +1,3 @@
+PROCESOS CRIMINALES.
+Santiago, Enero 18 de 1826.
+Considerando el Gobierno que la ignorancia en la fórmula y modo de procesar de los jueces o diputados subalternos, principalmente en las campañas, orijinan graves males, y retardacion en el progreso de los juicios criminales, con igual perjuicio de los individuos prevenidos del delito como de la vindicta pública, a propuesta del juez de lo criminal de esta capital D. Manuel Joaquin Valdivieso, y adoptadas por el Gobierno las observaciones y correcciones que se han hecho por el Tribunal de la Suprema Corte de Justicia al formulario presentado por aquel, ha venido en decretar y decreta:
