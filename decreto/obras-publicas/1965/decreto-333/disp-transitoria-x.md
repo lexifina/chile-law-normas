@@ -1,0 +1,1 @@
+Artículo transitorio.- La asignación de estímulo a que se refiere el artículo 41º de la ley Nº 15.840 se pagará durante el año 1965, a partir del 1º de Enero, de acuerdo con las calificaciones que se practiquen en el presente año en conformidad al Reglamento aprobado por decreto de este Ministerio Nº 100, de 29 de Enero de 1965.
