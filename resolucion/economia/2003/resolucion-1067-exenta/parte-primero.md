@@ -1,0 +1,1 @@
+Primero. Las embarcaciones artesanales que se encuentren participando en la pesca de investigación "Estudio biológico-pesquero de Cabinza, Machuelo, Cochinilla y otras especies pelágicas pequeñas en el área de la VIII Región", deberán dar cumplimiento a los procedimientos que se señalan en la presente resolución.
