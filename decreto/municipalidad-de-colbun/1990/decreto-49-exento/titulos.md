@@ -1,0 +1,11 @@
+TITULO I (Liquidación, Giro y Pago de los Derechos)
+TITULO II (Devolución de Derechos Municipales)
+TITULO III (Derechos Municipales por Servicios de Aseo y Ornato)
+TITULO IV (Derechos relativos a Urbanización y Construcciones)
+TITULO V
+TITULO VI (Derechos municipales relacionados con las Patentes por ejercicio transitorio de actividaes lucrativas)
+TITULO VII (Derechos relativos a Propaganda)
+TITULO VIII (Derechos del Comercio Ambulante)
+CAPITULO X (Derechos Varios)
+TITULO XI (Sanciones)
+TITULO XII (Facultades del Alcalde)
