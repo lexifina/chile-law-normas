@@ -1,0 +1,2 @@
+Artículo 16: Urbanización.
+La aprobación de proyectos de urbanización, como asimismo la ejecución y recepción de las obras de alcantarillado, de agua potable, luz eléctrica, gas, pavimentaciones, canalizaciones y obras de defensa, se regirán por las disposiciones de la Ley General de Construcciones y Urbanización y, además, por las Normas técnicas oficiales emanadas del Instituto Nacional de Normalización y de los Servicios respectivos.
