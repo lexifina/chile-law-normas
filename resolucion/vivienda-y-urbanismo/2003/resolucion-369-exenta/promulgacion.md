@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y en un periódico de circulación regional y archívese.- Víctor Reyes Alvarado, Secretario Regional Ministerial Vivienda y Urbanismo Región de Los Lagos.
