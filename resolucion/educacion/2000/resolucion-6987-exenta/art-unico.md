@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural ''Gabriela Mistral'' en grado de ''Gran Oficial'' a la Doctora Marjorie Agosín, por su destacada y reconocida contribución a la difusión internacional de la obra de la poetisa nacional Gabriela Mistral y de la literatura chilena en general.
