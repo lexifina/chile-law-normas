@@ -1,0 +1,2 @@
+Artículo 8°.- La Comunidad se entenderá constituida si concurre, a lo menos, un tercio de los indígenas mayores de edad con derecho a afiliarse a ella. Para el solo efecto de establecer el cumplimiento del quórum mínimo de constitución, y sin que ello implique afiliación obligatoria, se individualizará en el acta constitutiva a todos los indígenas que se encuentren en dicha situación.
+Con todo, se requerirá un mínimo de 10 miembro mayores de edad.
