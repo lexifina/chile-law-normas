@@ -1,0 +1,1 @@
+Artículo transitorio.- El aporte fiscal a que se refiere la letra d) del artículo 1°, se calculará, para 1970, en base a la cantidad de E° 73.000.000 reajustada en el porcentaje de aumento anual experimentado por el índice de precios al consumidor al 31 de Diciembre de 1969.".
