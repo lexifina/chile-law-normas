@@ -1,0 +1,3 @@
+LOTERIA.
+Santiago, Agosto 11 de 1824.
+Sin policía no hai orden en la sociedad, ni salubridad en los pueblos. Sin fondos no hai policía. La insuficiencia de los de Santiago causa su desaseo y algunas enfermedades epidémicas. El Gobierno en su actual situacion no puede desprenderse de los fondos que necesita para el objeto primordial de la República. Asi es que mal pagada la policía descuida sus atenciones y los males se aumentan. Una lotería semanal, a mas de contribuir a la distraccion del pueblo, y dar jiro a sus pequeños ahorros con probabilidad de ganancia, mejorará a la capital, y desahogará en parte al Gobierno. Por tanto usando de las facultades que reviste ha acordado y decreta:
