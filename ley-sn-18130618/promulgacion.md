@@ -1,0 +1,1 @@
+Dado en el Palacio de la Junta Suprema de Chile.- Santiago,i junio 18 de 1813.- Francisco Antonio Pérez.- José Miguel Infante.-Agustín Eyzaguire.-Mariano de Egaña, secretario.- (Boletin, pájinas 248 a 253, año 1813).
