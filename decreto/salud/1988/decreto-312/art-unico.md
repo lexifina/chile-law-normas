@@ -1,0 +1,1 @@
+Artículo único.- Derógase el decreto supremo No. 86, de 25 de marzo de 1988, del Ministerio de Salud, que aprueba el Reglamento de Concursos para nombrar en propiedad profesionales funcionarios en los Servicios de Salud y el decreto supremo No. 272, de 16 de septiembre de 1988, del Ministerio de Salud, sin tramitar, modificatorio del anterior.
