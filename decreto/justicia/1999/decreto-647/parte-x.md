@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Evangélica de Ayuda al Anciano Desamparado Cristo Viene'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de septiembre de 1998 y 14 de mayo de 1999, ambas otorgadas en la Notaría Pública de Concepción, de don Mario Patricio Aburto Contardo.
