@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE LAS NORMAS TECNICAS QUE INDICA
+Santiago, 1 de septiembre de 2003.- Hoy se decretó lo que sigue: Núm. 178.- Visto: Lo solicitado por el Instituto Nacional de Normalización por carta Nº 3000-0565-2002, de 21 de agosto de 2002 y Nº 3000-366-03 de 12 de junio de 2003; el oficio Ord. Nº 31, de 7 de enero de 2003, del Jefe del Departamento de Comercio Exterior del Ministerio de Economía, Fomento y Reconstrucción; el artículo 13º, letra c), del D.L. Nº 1.305, de 1976, y el artículo 3º, incisos quinto y sexto del D.F.L. Nº 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones,
+D e c r e t o:
