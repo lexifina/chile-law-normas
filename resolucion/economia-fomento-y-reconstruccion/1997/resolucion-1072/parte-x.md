@@ -1,0 +1,2 @@
+Por Resolución Nº 1.072, de 31 de julio de 1997, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase el numeral 2 de la Resolución Nº 96 de 1997, de esta Subsecretaría, que autorizó a PESQUERA IQUIQUE GUANAYE S.A., para operar por sustitución la nave "Guanaye 5", en el sentido de agregar lo siguiente:
+"d) Litoral de la I a la IV Regiones, por fuera del área de reserva artesanal, con red de cerco: Bacaladillo o mote.
