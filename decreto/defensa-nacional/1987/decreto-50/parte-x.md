@@ -1,0 +1,1 @@
+Prorrógase la vigencia del decreto supremo señalado en la letra d) del Visto, hasta el 30 de Junio de 1987, que fijó para el 2° Semestre de 1986 las tasas de derechos a las solicitudes y actuaciones relacionadas con el decreto ley No. 2.306 de 1978, sobre Reclutamiento y Movilización de las Fuerzas Armadas.
