@@ -1,0 +1,2 @@
+Presupuestos.- Lei que aprueba los jenerales de la Nacion para 1898
+Lei núm. 1,022.- Por cuanto el Congreso Nacional ha prestado su aprobacion al proyecto de lei de presupuestos de gastos de la Administracion Pública para el presente año, cuyo total es de setenta i nueve millones novecientos treinta i un mil cuatrocientos cincuenta i dos pesos doce centavos ($ 79.931,452.12), distribuidos en la forma siguiente:
