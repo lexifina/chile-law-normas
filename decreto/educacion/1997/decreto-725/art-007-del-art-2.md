@@ -1,0 +1,1 @@
+Artículo 7º: La ejecución del Programa comprende tanto la celebración de los actos jurídicos necesarios para la implementación de las actividades indicadas en el artículo 2º precedente, como la celebración de convenios que se requieran para la realización del mismo entre esta Secretaría de Estado y las personas naturales o jurídicas que correspondan.

@@ -1,0 +1,1 @@
+Artículo 5º: El Programa de Informática Educativa podrá, además, atender liceos que cuenten con equipamiento propio. Estos podrán recibir del Ministerio, a través de los Centros Zonales, capacitación, asistencia técnica y conexión a la Red Enlaces.
