@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Marta Graciela Gutiérrez Swenson, para todos los efectos legales, el tiempo servido entre el 1º de Marzo de 1947 y el 31 de Diciembre de 1953; 1º de Marzo de 1965 y el 31 de Diciembre de 1967.
+Las imposiciones correspondientes a dicho período serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
