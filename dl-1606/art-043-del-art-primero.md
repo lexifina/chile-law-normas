@@ -1,3 +1,6 @@
-Artículo 43°- Las empresas de servicio público que adquieran el gas licuado de petróleo con el fin de mezclarlo con otros tipos de gas para ser distribuido por cañerías que forman parte de una red de servicio público, quedarán también afectas, respecto de este gas licuado, al impuesto a que se refiere el artículo 44°, pero tendrán derecho a deducir de este último gravamen el impuesto del artículo anterior que hubieren pagado por el mismo período tributario.
-En el caso que estas empresas destinen a la mezcla parte del gas licuado de petróleo que adquieran, sólo podrán deducir el impuesto que efectivamente corresponda al gas licuado destinado a este fin.
-Si en un mes determinado resultare un crédito mayor que el impuesto adeudado, se aplicará lo dispuesto en los artículos 26° y 27°.
+ARTICULO 43°- Estarán afectos al impuesto establecido en el artículo anterior, por las ventas o importaciones que realicen de las especies allíseñaladas:
+a) Los importadores por las importaciones habituales o no y por sus ventas;
+b) Los productores elaboradores y envasadores;
+c) Las empresas distribuidoras, y
+d) Cualquier otro vendedor por las operaciones que efectúe con otro vendedor.
+No se encuentran afectas a este impuesto adicional las ventas del comerciante minorista al consumidor, como tampoco las ventas de vinos a granel efectuadas por productores a otros vendedores sujetos de este impuesto.
