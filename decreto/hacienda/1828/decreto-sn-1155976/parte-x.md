@@ -1,0 +1,3 @@
+1.° La Factoría jeneral del estanco debe rendir cuentas al Tribunal de ellas en el término prefijado para las demas oficinas fiscales.
+2.° La Factoría jeneral en la capital, y las particulares en la provincias, quedan sujetas a la visita mensual, fianzas, responsabilidad y cualesquiera otras disposiciones vijentes, relativas a la seguridad y manejo de los intereses fiscales.
+3.° El Instituto nacional y provinciales, y demás establecimientos expresados en el artículo 2.° del decreto a que se dirije la consulta, deben rendir sus cuentas por semestre y sujetarse a la visita mensual presentando en ella los estados de entrada y salida de caudales.
