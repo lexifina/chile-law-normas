@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE LA QUE INDICA
+Núm. 147.- Santiago, 12 de febrero de 1996.- Visto: Lo solicitado por el Instituto Nacional de Normalización en su oficio N° 11.711-400, de 4 de enero de 1996; lo informado mediante memorándum N° 4B/091, de 23 de enero de 1995, del Jefe de la División de Programas de Salud; lo establecido en el artículo 1°, N° 30, del decreto supremo N° 654 de 1994, del Ministerio del Interior; en la resolución N° 55 de 1992, de la Contraloría General de la República; las atribuciones que me confieren los artículos 4° letra f) y 6° del decreto ley N° 2763 de 1979, y teniendo presente lo dispuesto en los artículos 24 y 32 N° 8 de la Constitución Política de la República,
+D e c r e t o:
