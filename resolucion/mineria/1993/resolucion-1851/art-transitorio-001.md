@@ -1,0 +1,1 @@
+DISPOSICION TRANSITORIA: {ART. 1TRANS} Sin perjuicio de lo establecido en este Reglamento, los Expertos que se encuentren desempeñando funciones diferentes a las establecidas, podrán continuar en sus cargos, hasta la extinción de su contrato.
