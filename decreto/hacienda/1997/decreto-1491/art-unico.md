@@ -1,0 +1,2 @@
+Artículo único: Agrégase el siguiente inciso final al artículo 3º del Decreto de Hacienda Nº 561, de 1997:
+"Sin perjuicio de lo dispuesto en el presente artículo, el cumplimiento de las metas del programa de mejoramiento de la gestión del Servicio Nacional de Aduanas para 1997, que fije el Ministerio de Hacienda por decreto supremo dictado a más tardar en el mes de diciembre de 1997, previa proposición del citado Servicio, dará derecho a cada funcionario durante el año 1998, al pago de esta bonificación de productividad.".
