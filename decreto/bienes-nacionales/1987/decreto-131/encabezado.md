@@ -1,0 +1,12 @@
+DISPONE AMPLIACION DEL PARQUE NACIONAL "CONGUILLIO" EN LA IX REGION DE LA ARAUCANIA Y FIJA SUS NUEVOS DESLINDES
+Núm. 131.- Santiago, 15 de Abril de 1987.- Vistos estos antecedentes, lo solicitado por el Ministerio de Agricultura, en oficio No. 582, del 13 de Noviembre de 1986; lo informado por el Asesor Ecológico y por la División de Bienes Nacionales, en oficios N°s. 10/87 y 235, de fechas 26 de Enero y 02 de Febrero de 1987, respectivamente.
+Considerando:
+Que, mediante DS No. 1.682, de 21 de Agosto de 1940, del Ministerio de Tierras y Colonización, se creó el Parque Nacional "Los Paraguas", en los terrenos fiscales situados en los alrededores del volcán "Llaima";
+Que, por DS No. 271, de 11 de Agosto de 1970, fue creado el Parque Nacional "Conguillío" en los terrenos ocupados por la Reserva Forestal del mismo nombre situados en los faldeos de la zona Norte y Noreste del volcán "Llaima";
+Que, a través del DS No. 1.670, de 31 de Marzo de 1931, del Ministerio de la Propiedad Austral, fue creada la Reserva Forestal "Malalcahuello", en terrenos situados en las comunas de Curacautín y Lautaro del antiguo Departamento de Victoria;
+Que, las características naturales del Parque Nacional "Los Paraguas" son similares a las del Parque Nacional "Conguillío", con el cual es colindante, conformando una sola área geográfico - ecológica existiendo, además, en el sector Sur de la Reserva Forestal "Malalcahuello", un paño de 620 Hás. de superficie que, encontrándose separada de ésta por un conjunto de predios particulares, es colindante también con el Parque Nacional "Conguillío", con el cual forma una sola área geográfica ecológica;
+Que, por otra parte, al Poniente del Parque Nacional "Los Paraguas", se encuentra situado el predio fiscal denominado "Marsella", de 5.462,8 Hás. de superficie que también posee características naturales que se ajustan adecuadamente al concepto y objetivos de un Parque Nacional;
+Que, desde el punto de vista técnico así como del legal y administrativo, resulta de toda conveniencia fusionarlos, incorporando a la unidad así conformada el predio fiscal "Marsella" y el sector segregado de la Reserva Forestal "Malalcahuello"; y,
+Teniendo presente, que dentro del proceso de consolidación del Sistema Nacional de Areas Protegidas, se ha estimado de toda conveniencia fusionar las unidades antes citadas en un solo Parque Nacional; y, en virtud de lo dispuesto en el artículo 21° del DL No.
+1.939, de 1977,
+Decreto:
