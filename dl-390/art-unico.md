@@ -1,0 +1,1 @@
+Artículo único.- Facúltase al Tesorero General de la República para que, previo decreto del Ministerio de Hacienda, proceda a emitir, colocar y negociar bonos, pagarees, vales de impuestos, títulos y valores en el mercado interno, fijándoles el monto, interés anual, plazo, reajustabilidad y otras características de conversión o pago.
