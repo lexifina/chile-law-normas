@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a todos los Departamentos municipales, a los Juzgados de Policía Local de Ñuñoa y a la Intendencia de la Región Metropolitana, publíquese en el Diario Oficial, cúmplase y hecho, archívese.- Luis Navarrete Carvacho, Alcalde, I. Municipalidad de Ñuñoa.- Pedro Sabat Pietracaprina, Secretario Municipal.
