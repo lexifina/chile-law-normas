@@ -1,0 +1,1 @@
+Artículo 2º.- A contar de la vigencia del presente reglamento y hasta el 31 de Diciembre de 1980, el Ministerio de Educación cancelará directamente los valores a que tengan derecho los planteles subvencionados de educación, mediante cheques girados a nombre del establecimiento.
