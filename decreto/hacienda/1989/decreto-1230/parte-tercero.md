@@ -465,24 +465,24 @@ operaciones aduaneras.
 Internacional y todo tipo de
 El Tepual operaciones aduaneras.
 5.Paso Carirriñe Permanente Paso de personas y
-operaciones
-39º47'S de admisión y salida
-temporal
-71º40'W de mercancías por
-turistas,
+39º47'S operaciones
+71º40'W de admisión y
+salida temporal
+de mercancías
+por turistas,
 controladas en punto
 Panguipulli.
 6.Paso Huahum Permanente Paso de personas y
-todo tipo de
-40º06'S operaciones aduaneras,
-71º40'W controladas en punto
+40º06'S todo tipo de
+71º40'W operaciones aduaneras,
+controladas en punto
 Panguipulli.
-7. Paso Pérez Rosales Permanente Paso de personas y
+7.Paso Pérez Rosales Permanente Paso de personas y
 41º04'S operaciones de admisión
 71º49'W y salida temporal de
 mercancías por
 turistas.
-8. Paso Vuriloche Temporal Paso de personas y
+8.Paso Vuriloche Temporal Paso de personas y
 41º13'S operaciones de admisión
 71º51'W y salida temporal de
 mercancías por
@@ -527,34 +527,31 @@ Appeleg todo tipo de opera-
 5.Paso Coihaique Permanente Paso de personas y
 45º31'S todo tipo de opera-
 71º33'W ciones aduaneras.
-6.Paso Triana Permanente Paso de personas y
-45º35'S todo tipo de opera-
-71º44'W ciones aduaneras.
-7.Aeródromo Ocasional Paso de personas y
+6.Aeródromo Ocasional Paso de personas y
 Balmaceda todo tipo de opera-
 (Balmaceda) ciones aduaneras.
-8.Paso Huemules Permanente Paso de personas y
+7.Paso Huemules Permanente Paso de personas y
 45º55'S todo tipo de opera-
 71º39'W ciones aduaneras.
-9.Paso Ingeniero Permanente Paso de personas y
+8.Paso Ingeniero Permanente Paso de personas y
 Ibáñez Pallavecini todo tipo de opera-
 46º16'S ciones aduaneras.
 71º43'W
-10.Paso Río Permanente Paso de personas y
+9.Paso Río Permanente Paso de personas y
 Jeinemeni todo tipo de opera-
 46º33'S ciones aduaneras.
 71º40'W
-11.Paso Roballos Permanente Paso de personas y
+10.Paso Roballos Permanente Paso de personas y
 47º09'S todo tipo de opera-
 71º51'W ciones aduaneras.
-12.Paso Río Mayer Permanente Paso de personas y
+11.Paso Río Mayer Permanente Paso de personas y
 Ribera Norte todo tipo de opera-
 48º13'S ciones aduaneras
 72º16'W
-13.Paso Río Mosco Permanente Paso de personas y
+12.Paso Río Mosco Permanente Paso de personas y
 48º29'S todo tipo de opera-
 72º33'W ciones aduaneras.
-14.Paso Lago Permanente Paso de personas y
+13.Paso Lago Permanente Paso de personas y
 O'Higgins- todo tipo de
 San Martín operaciones
 48º31'S aduaneras.
@@ -651,7 +648,7 @@ ciones aduaneras.
 52º20' S operaciones de
 68º25' W importación de
 graneles gaseosos
-25. Muelle Capitán Permanente Paso de personas y
+25.Muelle Capitán Permanente Paso de personas y
 Juan Guillermos operaciones
 (Asmar-Magallanes) de ingreso de
 Mercancías
@@ -669,7 +666,7 @@ y salida de
 mercancías
 pertenecientes a los
 recintos de Asmar.
-26. Puerto Navarino Temporal Paso de personas y
+26.Puerto Navarino Temporal Paso de personas y
 54º55'34" S operaciones de
 68º19'20" W admisión y salida
 temporal de
