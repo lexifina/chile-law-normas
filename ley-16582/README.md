@@ -1,6 +1,6 @@
 # Ley 16.582: SUPLEMENTA LOS ITEM QUE INDICA DEL PRESUPUESTO DE CAPITAL VIGENTE DEL MINISTERIO DE OBRAS PUBLICAS Y DEL MINISTERIO DE LA VIVIENDA Y URBANISMO. CONCEDE ASIGNACION DE ZONA AL PERSONAL QUE MENCIONA. DISPONE QUE EL PARQUE METROPOLITANO DE SANTIAGO DEPENDERA DEL MINISTERIO DE LA VIVIENDA Y URBANISMO. MODIFICA LAS LEYES N.ºS 15.840, 15.676 Y 16.426. DESTINA EL RECURSO DE LOS IMPUESTOS QUE INDICA A LOS SERVICIOS QUE SEÑALA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28549&idVersion=1966-11-24>
-- Date: 1966-11-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de noviembre de 1966 (1966-11-24); publicada en el Diario Oficial el 24 de noviembre de 1966, promulgada el 18 de noviembre de 1966)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28549&idVersion=1967-09-02>
+- Date: 1967-09-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de septiembre de 1967 (1967-09-02))
 - Text layer: html
 - Units: 26
