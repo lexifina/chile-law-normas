@@ -44,16 +44,17 @@ Comité Técnico de Bioquímica:
 11. Arturo Yudelevich Sirota, gerente general, Bios Chile.
 12. Orlando Alarcón Ascencio, Instituto Bioquímico Facultad de Ciencias, Universidad Austral de Chile.
 13. David Fuentes Ramírez, Servicio de Salud del Ambiente Región Metropolitana.
-Comité Técnico Derecho:
-1. Francisco Samper Polo, director de Investigación y Post Grado, Facultad de Derecho, Pontificia Universidad Católica de Chile.
-2. Daniel Peñailillo Arévalo, Facultad de Ciencias Jurídicas y Sociales, Universidad de Concepción.
-3. Enrique Aimone Gibson, decano, Facultad de Ciencias Jurídicas y Sociales, Universidad Católica de Valparaíso.
-4. Aldo Valle Acevedo, Facultad de Derecho y Ciencias Sociales, Universidad de Valparaíso.
-5. María Angélica Figueroa, Facultad de Derecho, Universidad de Chile.
-6. Antonio Bascuñán Valdés, Facultad de Derecho, Universidad de Chile.
-7. Sergio Carrasco Delgado, Facultad de Derecho, Universidad de Concepción.
-8. Antonio Pedrals García de Cortázar, Facultad de Derecho y Ciencias Sociales, Universidad de Valparaíso.
-9. Raúl Lecaros Zegers, decano, Facultad de Derecho, Pontificia Universidad Católica de Chile.
+Comité Técnico de Derecho:
+1. Eduardo Aldunate Lizana, Facultad de Ciencias
+Jurídicas y Sociales, Universidad Católica de Valparaíso.
+2. Amaya Alvez Marín, Facultad de Ciencias Jurídicas y Sociales, Universidad de Concepción.
+3. Andrés Cuneo Macchiavello, Facultad de Derecho, Universidad Diego Portales.
+4. Jaime Náquira Riveros, Facultad de Derecho, Pontificia Universidad Católica de Chile.
+5. Humberto Nogueira Alcalá, Facultad de Derecho, Universidad de Talca.
+6. Claudio Osorio Johannsen, Facultad de Derecho, Universidad Adolfo Ibáñez.
+7. Sergio Urrejola Monckeberg, Colegio de Abogados de Chile.
+8. Hernán Varela Valenzuela, Facultad de Derecho, Universidad de la Santísima Concepción, y
+9. Aldo Valle Acevedo, Facultad de Derecho y Ciencias Sociales, Universidad de Valparaíso.
 Comité Técnico Educación:
 1. René Flores Castillo, Facultad de Ciencias de la Educación, Universidad de Playa Ancha Ciencias y Educación.
 2. Gloria Inostroza de Celis, Facultad de Educación, Universidad Católica de Temuco.
