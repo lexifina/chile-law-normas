@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al ex-sarjento segundo don Valeriano Flores una pension anual vitalicia de doscientos cuarenta pesos, de la cual gozará con esclusion de toda otra asignacion fiscal.
