@@ -1,0 +1,4 @@
+1°.- Desígnase al Dr. Gabriel González Lillo, RUN 3.547.2959, Director del Servicio de Salud Magallanes, grado 5° EUS., 80 % de asignación profesional, en calidad titular a contar del 11 de Marzo de 1990.
+2°.- Declárase que el desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3°.- Déjase establecido que con la presente designación el Dr. González Lillo, conserva el cargo de Médico Anestesiólogo 33 horas semanales, que sirve en calidad de titular en el citado Servicio de Salud.
+4°.- Cárguese el gasto que irroga el presente nombramiento a los Item respectivos del Sub Título 21, Gastos en Personal, del Presupuesto del Servicio de Salud Magallanes.
