@@ -1,0 +1,1 @@
+"Apruébase el Plan Regulador Intercomunal de Concepción con su respectiva Ordenanza, a que se refiere el acuerdo del 15 de Enero de 1962, de la H. Junta de Planeamiento y Coordinación de Obras Públicas, y en conformidad al plano y texto que se adjuntan.
