@@ -1,0 +1,1 @@
+Artículo 4.o Las cuestiones a que dé origen la aplicación de las disposiciones transitorias de esta ley, referentes a remuneraciones mínimas, reajustes de sueldos y aumentos por antigüedad, serán de la competencia de las Comisiones Mixtas de Sueldos. Las demás serán resueltas por los Tribunales del Trabajo".
