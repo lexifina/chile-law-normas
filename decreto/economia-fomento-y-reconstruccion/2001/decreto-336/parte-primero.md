@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Abastecedora de Combustibles S.A. (Abastible S.A.), RUT Nº 91.806.000-6, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red para gas propano vaporizado y/o gas natural en la comuna de San Pedro de la Paz, Octava Región.
