@@ -1,0 +1,1 @@
+Artículo 8°.- Una vez recibida las especies a que se refiere el artículo anterior, la Aduana bajo cuya jurisdicción se encuentre el recinto donde fueron depositadas dispondrá que se practique el aforo de ellas.

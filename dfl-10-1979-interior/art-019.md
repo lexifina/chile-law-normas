@@ -1,0 +1,1 @@
+Artículo 19°.- La adjudicación de las mercancías en subasta pública no libera al adquirente de cumplir las normas sobre visaciones y controles que puedan afectar a las mercancías en su importación, bajo el régimen general.
