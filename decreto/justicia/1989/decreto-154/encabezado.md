@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CIRCULO DE FUNCIONARIOS AERONAUTICOS EN RETIRO DE LA DIRECCION GENERAL DE AERONAUTICA CIVIL (CIRFAER)", DE SANTIAGO
+Santiago, 02 de Febrero de 1989.- Hoy se decretó lo que sigue:
+Núm. 154.- Vistos: Estos antecedentes, lo dispuesto en el artículo 29 del Decreto Supremo No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979 y en el Decreto Supremo de Justicia No. 766, de 03 de agosto de 1982, y lo informado por el Intendente de la Región Metropolitana de Santiago, por el Subsecretario de Aviación, por el Superintendente de Seguridad Social, por el Director General de Aeronáutica Civil, por el Jefe del Estado Mayor General de la Fuerza Aérea y por el Alcalde de la Ilustre Municipalidad de Santiago,
+Decreto:
