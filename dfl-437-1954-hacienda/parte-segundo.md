@@ -1,0 +1,1 @@
+Artículo segundo. El Presidente de la República dictará el reglamento del decreto con fuerza de ley N.o 427, de 10 de Noviembre de 1953, dentro del plazo de 90 días, a contar desde la publicación en el "Diario Oficial" del presente decreto con fuerza de ley que fija su texto definitivo.
