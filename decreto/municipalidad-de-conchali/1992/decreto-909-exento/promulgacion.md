@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase a los Departamentos Municipales, Tesorería Municipal, Juzgado de Policía Local y Publíquese en el Diario Oficial en el mes de enero de 1993.- Carlos Sottolichio Urquiza, Alcalde de Conchalí.- Graciela Varas Arriaza, Secretaria Municipal..
