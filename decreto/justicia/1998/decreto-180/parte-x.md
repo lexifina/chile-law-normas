@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Evangélica Pentecostal Los Lirios", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19 de junio de 1997 y 26 de enero de 1998, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur, respectivamente.
