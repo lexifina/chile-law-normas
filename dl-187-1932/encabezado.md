@@ -1,0 +1,3 @@
+HONORARIO DE LOS CONSEJEROS DE LAS CAJAS DE RETIRO Y MONTEPIO DE LAS FUERZAS DE LA DEFENSA NACIONAL Y DE CARABINEROS
+Núm. 187.- Santiago, 7 de Julio de 1932.- En atención a que la ley número 5,095, de 23 de Marzo del presente año, aumentó de nueve a veinte el número de los miembros del Consejo de las Cajas de Retiro y Montepío de las Fuerzas de la Defensa Nacional y de Previsión de los Carabineros de Chile, sin disminuir a la vez en forma proporcional la asignación que perciben por sesión, lo que ha significado para ambas instituciones un mayor gasto que conviene evitar,
+la Junta de Gobierno acuerda y dicta el siguiente, Decreto-ley:
