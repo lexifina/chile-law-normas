@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club de Chuquicamata", con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19 de abril, 12 de septiembre y 6 de noviembre de 1990, otorgadas ante el Notario Público de El Loa, Calama, don José Miguel Sepúlveda García.
