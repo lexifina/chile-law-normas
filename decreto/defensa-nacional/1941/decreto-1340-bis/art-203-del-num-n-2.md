@@ -1,1 +1,1 @@
-Art. 203. El capitán de puerto al despachar a la nave, devolverá las libretas y documentos de la tripulación y pasajeros que hubiere recibido en el acto de su recepción. Antes de esta devolución confrontará esta documentación con el nuevo rol y lista de pasajeros y con los que recibió al arribo de la nave, asegurándose con ello, que ninguno de los tripulantes o pasajeros se haya quedado en el puerto, salvo los que viniesen con ese destino.
+Artículo 203° (DEL NUM. Nº2).- Derogado.

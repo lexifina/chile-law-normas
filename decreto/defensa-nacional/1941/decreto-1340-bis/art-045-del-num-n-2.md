@@ -1,1 +1,1 @@
-Art. 45. El capitán de puerto fiscalizará el cumplimiento de las leyes y reglamentos sanitarios a bordo de las naves mercantes, quedando autorizado para tomar las medidas urgentes, a fin de hacerlos efectivos incluso las de reemplazar en sus comisiones al personal que no proceda con celo o diligencia en el cumplimiento de su deber, en cuyo caso los emolumentos respectivos corresponderá al o a los reemplazantes por la misión que haya desempeñado y sin perjuicio de denunciar las infracciones a quienes corresponda.
+Artículo 45° (DEL NUM. Nº2).- Derogado.

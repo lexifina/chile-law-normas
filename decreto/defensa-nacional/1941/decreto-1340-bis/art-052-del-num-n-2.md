@@ -1,1 +1,1 @@
-Art. 52. Si de esta revisión resulta alguna persona que no cumpla con los requisitos señalados en la ley citada o en los Reglamentos que la complementen, se notificará al capitán de la nave que dicha persona queda retenida o arrestada, preventivamente, a su bordo y bajo su custodia.
+Artículo 52° (DEL NUM. Nº2).- Derogado.

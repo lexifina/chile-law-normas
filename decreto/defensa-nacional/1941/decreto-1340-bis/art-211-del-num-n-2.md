@@ -1,1 +1,1 @@
-Art. 211. Llenadas todas estas formalidades, el capitán de puerto entregará personalmente la licencia de salida, con el decreto de zarpe a los capitanes de naves, salvo en los casos en que tengan oficiales ayudantes o prácticos a sus órdenes, en que lo podrán entregar éstos verificando que se cumplan los Reglamentos y la Ley de Navegación, responsabilizándolos de ello.
+Artículo 211° (DEL NUM. Nº2).- Derogado.

@@ -1,1 +1,1 @@
-Art. 60. Si en esta nave vinieran algunas de las personas sobre las cuales debe ejercerse vigilancia especial, el capitán de puerto se atendrá a las instrucciones que hubiere recibido sobre el particular.
+Artículo 60° (DEL NUM. Nº2).- Derogado.

@@ -1,2 +1,1 @@
-Art. 207. Si algún tripulante o pasajero se ha quedado en tierra, el capitán de puerto rectificará los roles o lista correspondientes bajo su firma, antes de despachar la nave y procederá a hacer el desembarco de los tripulantes que no se encuentren a bordo, reemplazándolos por otros del puerto, si fuere necesario. El tripulante que sea desembarcado por faltar sin causa justificada a la hora del despacho de la nave, será sancionado con multa o suspensión, conforme al Reglamento respectivo o declarado desertor conforme al Art. 196 si corresponde.
-Los capitanes que descubran, después de despachada la nave, pasajeros clandestinos, estarán obligados a entregarlos al capitán de puerto, en caso contrario serán sancionados con multas.
+Artículo 207° (DEL NUM. Nº2).- Derogado.

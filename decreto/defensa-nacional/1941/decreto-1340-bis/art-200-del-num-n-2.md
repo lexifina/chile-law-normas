@@ -1,1 +1,1 @@
-Art. 200. Mientras una nave nacional o extranjera navegue entre los puertos chilenos, la boleta de sanidad que recibió en el puerto inicial de viaje o la que fue visada en los puertos-estaciones sanitarias en su caso, le servirá para navegar en todo el litoral, salvo las excepciones contempladas en el Art. 10 del Reglamento de Sanidad Marítima y de las Fronteras.
+Artículo 200° (DEL NUM. Nº2).- Derogado.

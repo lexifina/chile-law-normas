@@ -1,1 +1,1 @@
-Art. 213. En los puertos en que no haya ayudantes, ni prácticos y si el capitán de puerto está imposibilitado para despachar una nave, por enfermedad u otra causa de verdadera importancia, dará cuenta por telégrafo a la Dirección del Litoral y de Marina Mercante e instruirá bajo su responsabilidad a la persona que lo reemplace a fin de que cumpla correctamente su cometido.
+Artículo 213° (DEL NUM. Nº2).- Derogado.
