@@ -1,0 +1,1 @@
+Artículo sexto: El presente decreto deberá ser publicado en el Diario Oficial y deberá ser reducido a escritura pública por el interesado, dentro de los treinta días siguientes a la fecha de su publicación.
