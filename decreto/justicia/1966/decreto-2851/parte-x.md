@@ -1,0 +1,2 @@
+1°.- Concédese personalidad jurídica a la corporación denominad a CENTRO DE EX-SERVIDORES DEL REGIMIENTO DE INFANTERÍA NUMERO DOS MAIPO Y PERSONAL EN RETIRO DEL EJERCITO", con domicilio en Valparaíso.
+2°.- Apruébanse los estatutos por los cuales se ha de regir dicho Centro en los términos en que dan testimonio las escrituras públicas de fechas treinta de Marzo y quince, de Octubre de mil novecientos sesenta y seis, otorgadas ante el Notario de Valparaíso don Luis Díaz Miéres.
