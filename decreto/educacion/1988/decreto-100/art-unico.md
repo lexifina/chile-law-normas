@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico el edificio del antiguo Casino de Pichilemu y los jardines del Parque Agustín Ross, contiguos al inmueble, ubicados en Pichilemu, Provincia Cardenal Caro, VI Región del Libertador General Bernardo O'Higgins.
