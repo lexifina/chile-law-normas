@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 1.254 EXENTO, DE 2000
+Núm. 650 exento.- Santiago, 29 de mayo de 2001.- Vistos: estos antecedentes; lo solicitado por la empresa Jungla Salvaje S.A.; lo informado por la Secretaría Regional Ministerial de Bienes Nacionales de la XI Región Aysén del General Carlos Ibáñez del Campo, en Oficio Nº SE.11-534-2001, de fecha 16 de marzo; por la División de Bienes Nacionales, en Oficio Nº 332, de fecha 24 de abril; y, por el Jefe de Gabinete del señor Ministro de Bienes Nacionales, en Of. Int. Nº 261, de fecha 4 de mayo, todos del 2001;
+Considerando:
+Que, mediante decreto (exento) Nº 1.254, de 2000, se autorizó la transferencia en venta directa contraproyecto, en favor de la sociedad Jungla Salvaje S.A., sobre el inmueble situado en el lugar denominado Isla Magdalena, que corresponde a los lotes a y b, Cisnes, comuna de Cisnes, provincia de Aysén, XI Región Aysén del General Carlos Ibáñez del Campo;
+Que, una vez notificada la sociedad compradora, ha solicitado la modificación del decreto señalado, en orden a que, tanto el plazo como el inicio de ejecución del proyecto que condiciona la compraventa, coincida con los términos convenidos en la concesión de uso oneroso otorgada mediante DS. Nº 319, de 2000, del Ministerio de Bienes Nacionales;
+Teniendo presente: lo dispuesto en el DL. Nº 1.939, de 1977; en el DS. Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; y, en la resolución Nº 520, de 1996 y sus modificaciones (C.G.R.),
+D e c r e t o:
