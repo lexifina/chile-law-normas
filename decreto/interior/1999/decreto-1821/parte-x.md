@@ -1,0 +1,1 @@
+Rectifícase el nombre del beneficiario de la pensión otorgada por gracia, mediante decreto supremo de Interior Nº 129 de fecha 19 de enero de 1999, en el sentido de dejar establecido que el nombre correcto es Reinaldo Baeza Campos, RUT 4.787.071-2; y no Reinaldo Baeza Alarcón como se consignó en el Considerando párrafo segundo, del citado documento.
