@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Carlos Balbontín Walls", con domicilio en la provincia de Valparaíso Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 652, con fecha 30 de abril de 1986 y la escritura pública otorgada el 27 de enero de 1987, ante los Notarios Públicos de Valparaíso, don Roberto Fuentes Hurtado, el primero y doña Noris Hormaechea Solé suplente del anterior la segunda, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del citado club.
