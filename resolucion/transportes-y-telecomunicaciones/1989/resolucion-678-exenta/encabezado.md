@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION No. 1.094 EXENTA, DE 1987, QUE CREA EL SERVICIO DE CORREO ACELERADO INTERNACIONAL CAI-EMS.
+Núm. 678 exenta.- Santiago, 28 de julio de 1989.- Vistos y considerando: El DFL No. 10, de 1981, de Telecomunicaciones; el Decreto No. 1093, de 1986, del Ministerio de Relaciones Exteriores, que aprueba las Actas adoptadas por la Unión Postal Universal, durante el XIX Congreso, celebrado en Hamburgo, Alemania Federal, en julio de 1984 el artículo 5° del Decreto No.
+16, de 1989, de Telecomunicaciones; los Acuerdos de Directorio N°s 69/89 y 91/89, del 15 de junio y 20 de julio de 1989, respectivamente; la resolución No. 1050, de 1980, de la Contraloría General de la República; y, las facultades que me otorga la resolución No. 453, de 1985, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
