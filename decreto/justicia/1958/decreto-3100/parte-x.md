@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica a la "Federación Chilena de Hockey y Patinaje", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada Federación, en los términos de que dan cuenta las escrituras públicas otorgadas ante los notarios de Santiago don Enrique Rodríguez Merino, suplente del titular don Ernesto Almarza Gundián, y don Armando Briones Sepúlveda, con fechas veintinueve de Agosto de mil novecientos cincuenta y cinco y veintisiete de Mayo de mil novecientos cincuenta y ocho, respectivamente.
+3.o Declárase que queda prohibido el expendio de bebidas alcohólicas dentro del recinto social.
