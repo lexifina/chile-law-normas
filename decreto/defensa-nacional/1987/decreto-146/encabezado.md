@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO PARA LA CONSTRUCCION, REPARACIONES Y CONSERVACION DE LAS NAVES MERCANTES Y ESPECIALES MAYORES Y DE ARTEFACTOS NAVALES, SUS INSPECCIONES Y SU RECONOCIMIENTO
+Núm. 146.- Santiago, 06 de Febrero de 1987.- Visto: Lo manifestado por la Comandancia en Jefe de la Armada en su oficio ordinario No. 12600/36, de 26 de Noviembre de 1986; lo informado por la Dirección General del Territorio Marítimo y de Marina Mercante; lo dispuesto en el Decreto Ley No. 2.222 de 1978 Ley de Navegación y en el artículo 3°, letras c) y d), del Decreto con Fuerza de Ley No. 292, de 1953, y la facultad que me confiere el número 8 del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
