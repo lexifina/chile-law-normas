@@ -1,2 +1,0 @@
-Por Resolución No. 1.524, de 11 de Diciembre de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, prorrógase por 12 meses a contar de esta fecha, el plazo otorgado a la SOCIEDAD DE CULTIVOS MARINOS G Y G LIMITADA, R.U.T. No.
-79.722.830-3, domiciliada en la ciudad de Santiago, en el numeral 5 de la Resolución No. 1203, de 1989, de esta Subsecretaría, en razón de haberse acreditado la ocurrencia de una fuerza mayor.
