@@ -1,0 +1,1 @@
+Primero: Autorízase, desde la fecha de publicación de esta resolución y hasta el 30 de diciembre de 1997, exclusivamente en la provincia de Tierra del Fuego, XII Región, la caza de un máximo de 3.500 ejemplares de Zorro gris (Pseudalopex griseus), como asimismo la tenencia, posesión, transporte y comercialización de sus pieles, en las siguientes condiciones.
