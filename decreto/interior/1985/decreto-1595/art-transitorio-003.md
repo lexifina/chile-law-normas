@@ -1,0 +1,2 @@
+Artículo 3°.- Las municipalidades de "origen" tienen un plazo de sesenta (60) días, a contar de la fecha de publicación de esta norma legal, para dar cumplimiento a lo establecido en el inciso 3° del artículo 10° de este decreto.
+Estas respuestas podrán ser remitidas mediante nóminas con los datos indicados en el artículo 2° transitorio, indicando la aprobación o denegación del traslado, y en este último caso, el monto adeudado por concepto de impuestos por Permiso de Circulación.
