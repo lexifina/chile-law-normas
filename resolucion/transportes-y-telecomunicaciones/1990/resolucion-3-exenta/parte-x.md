@@ -1,0 +1,1 @@
+Solicítese a la Casa de Moneda de Chile un tercer aumento de tirada de 200.000 Aerogramas, conforme a la características señaladas en el punto 2 de la resolución exenta No. 993, de 1988, de la Empresa de Correos de Chile.
