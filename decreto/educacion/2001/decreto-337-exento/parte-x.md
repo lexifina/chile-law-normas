@@ -1,0 +1,2 @@
+Por decreto exento de Educación Nº 337 de 7 de junio del año 2001, se ha aprobado al Liceo Experimental Artístico de Santiago, comuna de Santiago, Región Metropolitana, un plan de estudio para Séptimo año de enseñanza Básica (NB.5), el que se aplicará a partir del año escolar 2001.
+Además, se aprueban programas de estudio correspondientes a los Planes Complementarios, que se señalan en la presente resolución.
