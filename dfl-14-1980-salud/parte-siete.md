@@ -1,0 +1,1 @@
+ARTICULO SIETE.- El Gasto que irrogue el presente decreto con fuerza de ley se imputará a los ítem correspondientes del subtítulo 21 "Gastos en Personal" del Presupuesto del Servicio de Salud Libertador Gral. Bernardo O'Higgins.
