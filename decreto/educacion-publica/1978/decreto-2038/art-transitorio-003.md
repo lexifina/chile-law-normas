@@ -1,0 +1,2 @@
+Artículo 3º- La Dirección de Educación, dentro del plazo de 60 días, contados desde la fecha de publicación del presente decreto, presentará las readecuaciones correspondientes a los decretos Nº 164/74 y Nº 440/75.
+Dichas readecuaciones deberán contemplar las sustituciones en los referidos decretos, de los artículos que reglamentan la promoción de los alumnos, por las disposiciones que para tales efectos se establecen en los artículos 22º y 23º del presente Reglamento.
