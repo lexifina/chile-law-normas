@@ -1,0 +1,1 @@
+Artículo primero.- Rectifíquese el decreto supremo N° 1.171, de Interior, de fecha 11 de Octubre de 1983, publicado en el Diario Oficial de fecha 15 de Noviembre de 1983, en el sentido que el Club Deportivo "Heriberto Rojas" pertenece a la Unidad Vecinal 39 y no como en dicho decreto se menciona.
