@@ -1,0 +1,4 @@
+DISPONE VACUNACION OBLIGATORIA CONTRA ENFERMEDADES INMUNOPREVENIBLES PARA LA POBLACION INFANTIL DEL PAIS
+Núm. 233 exento.- Santiago, 28 de enero de 2005.- Visto: Lo dispuesto en los artículos 1º, 2º, y 32 del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725, de 1967 del Ministerio de Salud; en el Nº 2 del decreto Nº 72 de 2004, del Ministerio de Salud; en los artículos 4º y 6º del decreto ley Nº 2.763 y Teniendo presente las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política de la República,
+Considerando: Que por razones epidemiológicas se hace necesario administrar una dosis de vacuna Hepatitis B a los niños de 2, 4 y 6 meses de vida y que resultan innecesarias las revacunaciones de polio en niños de 4 años y BCG en escolares de primero básico, por no brindar mayor protección sobre la ofrecida por las dosis anteriores y por encontrarse erradicada la poliomielitis en el país,
+D e c r e t o:
