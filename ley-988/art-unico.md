@@ -1,0 +1,1 @@
+ARTICULO UNICO. Rehabilítase a doña Luisa Irarrázaval i Vera, actualmente viuda, nieta del servidor de la patria doctor don Bernardo Vera i Pintado, en el goce de la pension de cien cien pesos mensuales que gozaba por lei de 7 de Setiembre de 1860 i que dejó de percibir por haber contraido matrimonio
