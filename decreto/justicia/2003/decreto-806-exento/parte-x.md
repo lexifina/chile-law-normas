@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Formación Técnica Sofofa", pudiendo también usar el nombre "C.F.T. SOFOFA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 26 de diciembre de 2002, otorgada ante la Notario Público de Santiago, doña Nancy de la Fuente Hernández.
