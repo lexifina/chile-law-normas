@@ -1,0 +1,1 @@
+Artículo 11°._ Todo afiliado que pierda su calidad de tal, excepto por expulsión, podrá solicitar por escrito su reincorparación, quedando en estas circunstancias sujeto a las mismas condiciones que rigen para aquellos que ingresan por primera vez al Servicio de Bienestar.
