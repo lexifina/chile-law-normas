@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Dirección de Tránsito; Secretaría Municipal; Juzgado de Policía Local; Departamento de Finanzas y Control; Carabineros de Chile, para su conocimiento y fines procedentes. Gabriela Zepeda Fuentes, Alcaldesa de Vicuña (S). Eduardo Valenzuela Palma, Secretario Municipal (S).
