@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar de la fecha del presente decreto a los señores Gerardo Martínez Rodríguez, R.U.T. No. 4.451.272-6; Filadelfo de Mateo Gómez, R.U.T. No. 5.019.340-3 y Juan Raffo Sívori, R.U.T. No. 1.887.298-6, como representantes del Presidente de la República ante la Junta Directiva de la Universidad del Bío-Bío.
