@@ -1,0 +1,4 @@
+TRAJE DE LOS ALUMNOS Y EMPLEADOS EN LOS INSTITUTOS NACIONALES.
+Santiago, Febrero 6 de 1828.
+Habiendo acreditado la experiencia lo mui conveniente y necesario que es uniformar el traje de los superiores y alumnos internos de los colejios públicos tanto en lo correspondiente al que deben usar en la calle para por él sean distinguidos, como al que han de vestir en lo interior; y deseando conciliar su aseo y decencia con el menor gasto de los padres de familia, que muchas veces se ven precisados a excederse de lo que permiten sus facultades, porque no desdigan sus hijos de los que tienen mayores posibles; el Gobierno ha venido en acordar y decreta:
+Los individuos ya espresados de los Institutos nacionales de Santiago, Concepcion, Coquimbo, Talca y los que en adelante se establezcan, deberán usar el traje que detallan los articulos siguientes:
