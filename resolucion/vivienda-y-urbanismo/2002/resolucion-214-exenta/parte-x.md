@@ -1,0 +1,1 @@
+Modifícase, en el Segundo Llamado a Postulación del año 2002, efectuado mediante resolución Nº 178, de fecha 25 de marzo del año 2002, la fecha de postulación para el Programa de Atención Especial a Adultos Mayores, que en definitiva se extenderá entre los días 15 y 30 de abril del año 2002, ambas fechas inclusive.
