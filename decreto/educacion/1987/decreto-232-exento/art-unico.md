@@ -1,0 +1,1 @@
+Artículo único: Establécese que, a contar del año escolar 1987, no se aplicarán las normas sobre exámenes de fin de año dispuestas por el decreto supremo exento de Edutación No. 76, de 1985, a la Educación de Adultos.
