@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Plástica Latina Internacional de Chile", cuya sigla es "APLICH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 06 de agosto de 1990, 06 de mayo y 31 de mayo de 1991, otorgadas ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
