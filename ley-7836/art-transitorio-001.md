@@ -1,0 +1,2 @@
+{Arts. 1-2} Artículo 1.o En los juicios pendientes a la fecha en que entre en vigencia esta ley, los plazos que hayan comenzado a correr se regirán por la ley antigua.
+La supresión de los trámites que establece esta ley se hará efectiva desde que entre en vigor, pero los términos que hubiesen empezado a correr y las actuaciones y diligencias que ya estuviesen iniciadas, se regirán por la ley vigente al tiempo de su iniciación.
