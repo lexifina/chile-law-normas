@@ -1,0 +1,1 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1° y N° 4° del estatuto del Centro de Madres "Corina 74", Unidad Vecinal N° 1, (ex-50), de la Comuna de Pudahuel, aprobado por Decreto Supremo de Interior N° 1539 de 1982 y publicado en el Diario Oficial N° 31.467 de 1983, Expediente 4091/82, Región Metropolitana.
