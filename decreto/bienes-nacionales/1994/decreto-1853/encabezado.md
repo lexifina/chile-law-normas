@@ -1,0 +1,2 @@
+FIJA NORMAS PARA TRANSACCIONES, RENEGOCIACIONES Y REPROGRAMACIONES DE DEUDORES HIPOTECARIOS EX ANAP, DE ACUERDO CON EL ARTICULO 4° DE LA LEY N° 19.229 Núm. 1.853.- Santiago, 17 de Noviembre de 1994.- Vistos: Estos antecedentes; lo dispuesto en la Ley N° 19.229, artículo 4°; los Oficios N°s 527/473, de fecha 7 de Mayo y 30/24, de 27 de Septiembre, ambos de 1994, del Ministerio de Hacienda,
+D e c r e t o:
