@@ -1,0 +1,3 @@
+Artículo Primero: Declárase Duelo Oficial en todo el territorio de la República los días 2 y 3 de Abril del presente año, con motivo del fallecimiento del Honorable Senador de la República don Jaime Guzmán Errázuriz.
+Durante estos días se izará el Pabellón Nacional a media asta en la sede de Gobierno y en las Oficinas y Reparticiones Públicas y en las Unidades de las Fuerzas Armadas y Carabineros, y se suspenderán los actos o ceremonias de Gobierno que revistan el carácter de festejo.
+Se faculta, además, a las personas y entidades particulares para izar en igual forma el Pabellón Nacional en todos los edificios, residencias o establecimientos de carácter privado.
