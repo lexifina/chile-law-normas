@@ -1,0 +1,1 @@
+1.- Desígnase a la Abogada doña María Inés Canessa Murúa, RUT 8.547.438-3, Profesional grado 9º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de las provincias de Chañaral, Copiapó y Huasco, a contar del 15 de agosto de 2002.
