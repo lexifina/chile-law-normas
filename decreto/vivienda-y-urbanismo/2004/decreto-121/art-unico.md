@@ -1,0 +1,11 @@
+Artículo único: Modifícase el Reglamento del Sistema de Financiamiento Urbano Compartido, cuyo texto fue fijado por el DS Nº132 (V. y U.), de 2003, en la siguiente forma:
+1.- Reemplázase el inciso segundo del artículo 12 por el siguiente:
+"Tratándose de proyectos tipo 2, categorías C, D y E el Serviu estará obligado a consultar al Ministerio de Planificación y Cooperación, en adelante Mideplan. La opinión de este organismo deberá ser emitida dentro del plazo de 30 días contados desde la recepción de la consulta y de no existir pronunciamiento se entenderá que existe interés público. Asimismo, se informará al Ministerio de Hacienda y se le remitirá copia de los resultados de dicha evaluación.".
+2.- Reemplázase en el inciso segundo del artículo 17 la expresión "Copia de los resultados de dicha evaluación se remitirá a la Dirección de Presupuestos del Ministerio de Hacienda"., por la locución "Copia de los resultados de dicha evaluación se remitirá al Ministerio de Hacienda.".
+3.-Reemplázanse los incisos segundo y tercero del artículo 24 por los siguientes:
+"Si dentro de los 45 días contados desde la solicitud de aprobación de las bases de licitación no se reciben observaciones, éstas se entenderán aprobadas. El plazo antes fijado se suspenderá cada vez que el Seremi de Vivienda y Urbanismo o el Concejo Municipal efectúen observaciones o soliciten información al organismo licitante.".
+"Tratándose de licitaciones efectuadas por los Serviu que se refieran a proyectos tipo 2 incluidos en las categorías D y E, este organismo deberá remitir copia de la resolución que aprueba las bases al Ministerio Hacienda, dentro del plazo de 15 días de su dictación.".
+4.- Reemplázase el inciso cuarto del artículo 28 por el siguiente:
+"Tratándose de los casos contemplados en el inciso tercero del artículo 24, dichas modificaciones requerirán ser informadas al Ministerio de Hacienda.".
+5.- Reemplázase el inciso segundo del artículo 39 por el siguiente:
+"Copia de la resolución señalada precedentemente, se remitirá al Ministerio de Hacienda dentro del plazo de 15 días desde su dictación.".
