@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Contraloría Municipal, Secretaría Municipal, Ministerio del Interior, Intendencia Regional Metropolitana y a todas las reparticiones municipales y pase al Departamento de Rentas y Finanzas para su conocimiento y publicación en el Diario Oficial.- Carlos Bombal Oteagui, Alcalde de Santiago.- Luis Manríquez Reyes, Secretario Abogado Municipal.
