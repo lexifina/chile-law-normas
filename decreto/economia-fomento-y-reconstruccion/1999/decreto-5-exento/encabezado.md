@@ -1,4 +1,4 @@
-ASIGNA Y AUTORIZA CIRCULACION DE VE-HICULO AL SERVICIO NACIONAL DEL CONSUMIDOR
+ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO AL SERVICIO NACIONAL DEL CONSUMIDOR
 Núm. 5 exento.- Santiago, 5 de enero de 1999.- Visto: artículos Nºs. 1º, 2º, 3º y 6º, del D.L. Nº 799 de 1974, modificado por el DFL. Nº 12-2.345 de 1979; artículo 1º número 7 del decreto supremo Nº 654 de 1994, del Interior y sus modificaciones; Circular Nº 35.593 de 1995 y resolución Nº 520 de 1996, de la Contraloría General de la república; oficio Segpres (D. Ejec.) Nº 225 de 1994; oficios Nºs 6.392 y 7.077 de 1998, del Sernac y antecedentes que se acompañan.
 Considerando:
 Que, el Servicio Nacional de Consumidor -Sernac-, ha solicitado la asignación para uso privativo del Jefe del Departamento Jurídico de ese Servicio, de un vehículo recientemente adquirido, autorizándolo para circular en días sábados, domingos y festivos, sin sujeción a la jornada ordinaria de trabajo y exento del uso del disco fiscal distintivo, a que se refiere el artículo 3º del D.L. Nº 799 de 1974.
