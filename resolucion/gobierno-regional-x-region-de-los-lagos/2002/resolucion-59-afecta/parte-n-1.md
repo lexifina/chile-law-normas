@@ -1,0 +1,1 @@
+1.- Apruébase la modificación al Plan Seccional Balneario Calcurrupe, comuna de Lago Ranco, provincia de Valdivia que deja sin efecto el Plan Seccional Balneario Calcurrupe, comuna de Lago Ranco, en conformidad a lo indicado en la ordenanza local y el Plano Código VAL-01, a escala 1:2000, documento elaborado por la I. Municipalidad de Lago Ranco.

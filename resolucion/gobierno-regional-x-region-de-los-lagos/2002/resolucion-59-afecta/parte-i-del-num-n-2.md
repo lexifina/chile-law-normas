@@ -1,0 +1,1 @@
+Artículo I.- Apruébase "Modificación Plan Seccional Balneario Calcurrupe, déjese sin efecto el Plan Seccional Balneario Calcurrupe, Comuna de Lago Ranco", en conformidad a lo indicado en la ordenanza local y el Plano Código VAL-01, a escala 1:2000, confeccionado por la I. Municipalidad de Lago Ranco, documentos que por el presente decreto se dejan sin efecto.
