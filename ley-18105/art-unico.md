@@ -1,0 +1,1 @@
+Artículo Unico.- Sustitúyese en el inciso décimo primero del artículo 35 de la ley N° 13.039, la letra "y" por una coma (,) y agrégase después de la palabra "Carabineros" la frase "y de investigaciones".
