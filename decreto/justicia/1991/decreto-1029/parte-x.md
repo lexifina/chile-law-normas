@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Estudios Sobre Política Exterior", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 24 de abril de 1990, 03 de mayo y 18 de julio de 1991, otorgadas ante los Notarios Públicos de Santiago, don Jaime Morandé Orrego, la primera y tercera, y don Eduardo Pinto Peralta, la segunda, respectivamente.
