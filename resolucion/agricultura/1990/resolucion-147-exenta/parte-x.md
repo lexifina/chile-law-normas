@@ -1,0 +1,2 @@
+Incorpórase a la nómina establecida por Resolución No.
+1.764, de 1981, aquellos aditivos que contengan: Acido fórmico y sus sales, bisulfito de socio, ácido sulfúrico, ácido fosfórico formalina (formaldehido) y lactobacillus. En la elaboración y comercio de los productos referidos, deberá cumplirse las exigencias establecidas en el Decreto No. 307 de 1979 y 302, de 1980, ambos del Ministerio de Agricultura y en la Resolución No. 1.764, de 1981 del Servicio Agrícola y Ganadero, y ajustarse a las concentraciones e instrucciones de la Industria elaboradora.
