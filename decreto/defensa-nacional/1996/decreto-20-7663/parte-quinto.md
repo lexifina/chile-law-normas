@@ -1,0 +1,1 @@
+Artículo quinto: Los documentos señalados en el artículo segundo estarán exentos de pago, cuando los soliciten los tribunales de Justicia o las autoridades político-administrativas o su dación gratuita esté dispuesta por la Ley.
