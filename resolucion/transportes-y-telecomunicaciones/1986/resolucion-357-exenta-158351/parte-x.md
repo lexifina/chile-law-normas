@@ -1,0 +1,1 @@
+Por resolución Exenta No. 357 de fecha 06 de Mayo de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, de la Región Metropolitana, se autoriza a don Pedro Jiménez Marín, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.-
