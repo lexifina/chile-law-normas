@@ -1,0 +1,2 @@
+Artículo único.- Reemplázase el inciso segundo de la letra d) del artículo 28° del D.S. N° 138, de 1982, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social, que aprobó el Reglamento para el Servicio de Bienestar del Servicio de Tesorerías, por el siguiente:
+"El afiliado también tendrá derecho a este beneficio en caso de fallecimiento de su cónyuge y cargas familiares, incluido el mortinato a partir del 5° mes de gestación".
