@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al Ministro de la Corte de Cuentas, don Nicanor Zenteno Uribe, el derecho de jubilar con una pension equivalente al sueldo íntegro asignado al puesto que desempeña.
