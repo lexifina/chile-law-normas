@@ -1,0 +1,4 @@
+Ha lugar a lo solicitado
+1.- Excepciónase a la empresa Quezada Hnos. Ltda. del régimen normativo establecido en la resolución No. 1086 exenta, publicada en el DO del 29.08.78, que dispone el cambio de sujeto del IVA, en las operaciones que la misma señala; en este caso, por las adquisiciones de cigarrillos.
+2.- Conforme al No. 6 de la resolución antes señalada, la ocurrente quedará sometida a todas las obligaciones que al respecto establece el Decreto Ley No. 825 de 1974, incluyendo la obligación de emitir boletas o facturas por las ventas que realice.
+3.- La vigencia de esta autorización es a contar del día primero del mes siguiente al de su publicación en el Diario Oficial y se mantendrá mientras el interesado dé cabal cumplimiento a las obligaciones señaladas en el No. 2.3 de la resolución No. Ex-2301 de 1986. El incumplimiento de estas obligaciones producirá la caducidad de esta excepción y la aplicación de las sanciones que fueren procedentes.
