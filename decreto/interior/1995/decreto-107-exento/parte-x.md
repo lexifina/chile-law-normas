@@ -1,0 +1,1 @@
+1.- Déjase sin efecto el Decreto N° 1.026, del 20 de Julio de 1987, de Interior, que exceptúa de la obligación de llevar pintado el disco distintivo estatal al automóvil marca Toyota, rol D.A.E. CL-3045-0, de dotación de la Contraloría General de la República, por haber sido dado de baja.
