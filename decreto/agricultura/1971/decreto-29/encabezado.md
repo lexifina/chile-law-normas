@@ -1,4 +1,0 @@
-AUTORIZA A SOCIEDAD PESQUERA COLOSO S.A. PARA AMPLIAR ACTIVIDADES Y AUMENTAR SU CAPACIDAD DE USO DE MATERIA PRIMA.
-Santiago, 13 de Enero de 1971.- Hoy se decretó lo que sigue:
-Núm. 29.- Vistos: la solicitud de la interesada; lo informado por la División de Pesca y Caza del Servicio Agrícola y Ganadero en oficio Nº11, de 6 de Enero de 1971; lo expuesto por la Corporación de Fomento de la Producción, en su oficio Nº2.996, de 12 de Febrero de 1969; lo dispuesto en el decreto supremo Nº152, de 18 de Abril de 1969, publicado en el Diario Oficial de 5 de Mayo de ese mismo año; el decreto reglamentario de Agricultura Nº524, modificado por el decreto número 163, de la misma Secretaría de Estado, publicados en el Diario Oficial de 12 de Noviembre de 1964 y 20 de Julio de 1969, respectivamente; y el DFL. Nº294, de 5 de Abril de 1960, Orgánico del Ministerio de Agricultura,
-Decreto:
