@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia del Señor Fundamentalista", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de marzo y 13 de diciembre de 1996, y 11 de abril de 1997, otorgadas ante el Notario Público de Osorno, don Oscar Aníbal Henríquez Marino.
