@@ -3,4 +3,3 @@ Por cuanto he tenido a bien aprobar la precedente ley, la sanciono y la firmo en
 Llévese a efecto como Ley de la República.
 Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.
 Santiago, 21 de enero de 1985.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Miguel Angel Poduje Sapiaín, Ministro de la Vivienda y Urbanismo.- Modesto Collados Núñez, Ministro de Economía, Fomento y Reconstrucción.- Luis Escobar Cerda, Ministro de Hacienda.
-Lo que transcribo a US., para su conocimiento.- Dios guarde a Us.- Ramón Gutiérrez Henríquez, Subsecretario de Vivienda y Urbanismo Subrogante.
