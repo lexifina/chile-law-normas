@@ -1,0 +1,2 @@
+Art. 3°- Los profesionales en actual servicio cuyos cargos se declaran en extinción en el Art. 1° Transitorio, pertenecientes al presente DFL. y los que prestan servicio a Contrata, a Honorarios, ya sean pagados con fondos del Presupuesto, de otras Leyes o con cargo a fondos propios de los respectivos Servicios, tendrán preferencia para ser nombrados en las Plantas a que se refiere el Art. 2° de este DFL, en las condiciones que fije el Reglamento.
+El plazo para hacer uso de esta preferencia lo fijará el Reglamento ya mencionado.

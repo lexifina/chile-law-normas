@@ -1,0 +1,2 @@
+Art. 4°- A medida que se efectúen los nombramientos en la Planta de los Profesionales que contempla este DFL. de aquellos funcionarios cuyas remuneraciones se consulten desde 1969 a 1972 en el Item 004
+"Remuneraciones Variables" de los Presupuestos de las Subsecretarías de Guerra, Marina y Aviación, se efectuarán los traspasos de tales recursos a los Item 002 y 003 de sus respectivos Presupuestos.
