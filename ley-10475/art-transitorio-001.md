@@ -1,0 +1,1 @@
+Artículo 1°. La imposición a que se refiere la letra c) del artículo 3° será de un 1% para el empleador y de un 1% para el empleado a partir del 1° de Enero de 1956; de un 2% para ambos a partir del 1° de Enero de 1958, y de un 3% a partir del 1° de Enero de 1960.
