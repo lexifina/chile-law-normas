@@ -1,0 +1,4 @@
+LEY NUM. 19.926
+PERMITE EFECTUAR ANTICIPOS AL FONDO COMUN MUNICIPAL EN LOS CASOS QUE INDICA Y MODIFICA EL DECRETO LEY Nº 3.063, DE 1979, SOBRE RENTAS MUNICIPALES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
