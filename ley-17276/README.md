@@ -1,6 +1,6 @@
 # Ley 17.276: APRUEBA NORMAS PARA EL FOMENTO DEL DEPORTE.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28882&idVersion=1970-01-15>
-- Date: 1970-01-15 (LeyChile (BCN), versión «Texto Original» vigente desde el 15 de enero de 1970 (1970-01-15); publicada en el Diario Oficial el 15 de enero de 1970, promulgada el 7 de enero de 1970)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28882&idVersion=1989-12-30>
+- Date: 1989-12-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de diciembre de 1989 (1989-12-30))
 - Text layer: html
 - Units: 73
