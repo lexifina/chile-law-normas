@@ -1,0 +1,1 @@
+Art. 4º.- Autorízase al Presidente de la República para que convoque a elecciones de municipales dentro del plazo de ciento veinte días, contados desde la fecha en que los nuevos Registros entren en plena validez legal, con arreglo a lo determinado en el artículo 84 de la Ley General sobre Inscripciones Electorales.
