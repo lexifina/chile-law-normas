@@ -1,0 +1,1 @@
+Artículo 3°: Durante un plazo que no podrá exceder de 12 meses, contado desde la publicación del presente decreto, la copia autorizada del título que habilita al interesado a destinar los vehículos al servicio, a que se alude en el artículo 5°, podrá ser reemplazada por un poder notarial simple que autorice a un tercero para administrar y explotar su vehículo.
