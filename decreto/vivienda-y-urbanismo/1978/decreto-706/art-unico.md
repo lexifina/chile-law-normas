@@ -1,0 +1,2 @@
+Artículo único.- Apruébase la modificación del Plan Regulador de la comuna de Providencia, aprobado por D.S.
+N° 424 (V. y U.), de 21 de Noviembre de 1975, y modifícase, asimismo, el plano oficial de urbanización de dicha comuna, en el paño de terreno que conforma la esquina sur-poniente de la intersección de las Avenidas Providencia y Los Leones, en la forma que señala el plano de modificación número 2, que forma parte integrante de este decreto.
