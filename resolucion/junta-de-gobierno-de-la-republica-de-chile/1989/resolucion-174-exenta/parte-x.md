@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Miguel Otero Lathrop, con fecha 01 de septiembre de 1989, al cargo de Consultor de la Tercera Comisión Legislativa, para el cual fue designado mediante Resolución No. 85 exenta, de 04 de marzo de 1986.
