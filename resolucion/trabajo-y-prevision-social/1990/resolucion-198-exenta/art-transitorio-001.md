@@ -1,0 +1,1 @@
+Artículo 1°.- En las empresas de servicios de aseo en que no sea posible aplicar adecuadamente los sistemas de registro previstos en el inciso 1° del artículo 32 del Código del Trabajo, los empleadores podrán implantar el sistema especial establecido en los artículos siguientes.
