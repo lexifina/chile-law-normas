@@ -1,0 +1,2 @@
+Artículo único: Sin perjuicio de lo establecido en los artículos 275 y 276 del decreto supremo Nº 42 de 1986, del Ministerio de Salud, se dispone que el centro de diagnóstico terapéutico (CDT), denominado "Dra. Eloísa Díaz" del Servicio de Salud Metropolitano Norte, dependerá directamente del Director del Hospital San José.
+Atendido lo anterior, las referencias efectuadas por las letras d), e) y g) del artículo 276, del citado decreto Nº 42 deberán entenderse efectuadas, respectivamente, al Director y a la Dirección del Hospital San José.
