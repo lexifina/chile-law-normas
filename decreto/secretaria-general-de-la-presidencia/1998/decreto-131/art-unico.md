@@ -1,0 +1,7 @@
+''Artículo único.- Sustitúyese la letra h) del artículo 3º del Decreto Supremo Nº 30, de 1997, del Ministerio Secretaría General de la Presidencia, Reglamento del Sistema de Evaluación de Impacto Ambiental, por la siguiente:
+''h) Planes regionales de desarrollo urbano, planes intercomunales, planes reguladores comunales y planes seccionales.
+Asimismo, deberán someterse al Sistema de Evaluación de Impacto Ambiental los proyectos industriales y los proyectos inmobiliarios que se ejecuten en zonas comprendidas en los planes a que se refiere esta letra, cuando los modifiquen o exista declaración de zona saturada o latente.
+Para los efectos del inciso anterior se entenderá por proyectos inmobiliarios aquellos conjuntos que contemplen obras de edificación y urbanización cuyo destino sea habitacional y/o de equipamiento, y que presenten alguna de las siguientes características:
+h.1 que se emplacen en áreas urbanizables, de acuerdo al instrumento de planificación correspondiente, y requieran de sistemas propios de producción y distribución de agua potable y de recolección, tratamiento y disposición de aguas servidas; o
+h.2 que den lugar a la incorporación al dominio nacional de uso público de vías expresas, troncales, colectoras o de servicio.
+En todo caso, se entenderán comprendidas en esta disposición aquellos conjuntos que se emplacen en una superficie igual o superior a 7 hectáreas o consulten la construcción de 300 o más viviendas o edificios de uso público con una capacidad para cinco mil o más personas o con 1000 o más estacionamientos.''.
