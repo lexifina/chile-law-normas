@@ -1,1 +1,0 @@
-Artículo 9.o- La Dirección de Obras Municipales podrá rebajar la categoría de un inscrito a la inmediatamente inferior si en cualquier momento comprueba incapacidad técnica o administrativa para la categoría en que figura.

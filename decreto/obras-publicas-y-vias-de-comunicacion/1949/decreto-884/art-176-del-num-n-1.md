@@ -1,1 +1,0 @@
-Artículo 176.- La sala de operaciones o de curaciones deberá contar con los anexos para médicos, instrumental, ropas y servicios higiénicos; estará aislada de los demás departamentos y, preferiblemente, en pabellón separado.

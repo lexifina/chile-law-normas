@@ -1,2 +1,0 @@
-Artículo 266.- 1.- Los entramados de acero se constituirán con perfiles laminados. Los espacios intermedios se cubrirán con losa de hormigón armado, viguetas de madera, planchas de acero, bloques de vidrio, etc. Las dimensiones deberán justificarse por el cálculo.
-2. Los entramados de acero se apoyarán sobre cadenas de hormigón armado, debiendo recubrirse los extremos de los perfiles con hormigón de igual dosificación que la cadena.
