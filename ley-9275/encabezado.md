@@ -1,0 +1,3 @@
+EFECTUA EL TRASPASO QUE INDICA DENTRO DEL ACTUAL PRESUPUESTO GENERAL DE LA NACION DEL MINISTERIO DE DEFENSA NACIONAL, SUBSECRETARIA DE GUERRA
+Por cuanto el Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
