@@ -1,0 +1,8 @@
+Llámase a entidades organizadoras que cumplan con los requisitos señalados en esta resolución, a postular al 2º Llamado Regional año 2004, Modalidad Entornos, del Programa Especial de Viviendas para Trabajadores-PET.
+Recursos Disponibles: 10.680 Unidades de Fomento. Período de Información: Hasta el 31 de julio de 2004. Período de Postulación: Del 2 al 13 de agosto de 2004. Presentación de Antecedentes: Oficinas Serviu IX Región:
+- Temuco: O'Higgins Nº 830.
+- Angol: Prat Nº 475.
+Requisitos Especiales de Postulación:
+- Propietarios o asignatarios de "Lotes con Servicios" o "Infraestructura Sanitaria".
+- Inscritos al 31 de julio de 2004, en el Registro Unico de Inscritos del Serviu IX Región, y - Ahorro exigido (según plan), enterado al 31 de julio de 2004.
+Demás estipulaciones en resolución extractada.
