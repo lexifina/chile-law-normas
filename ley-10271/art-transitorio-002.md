@@ -1,0 +1,1 @@
+Artículo 2.o- Dentro del término de un año contado desde la vigencia de la presente ley, podrán legitimarse en la forma señalada por el artículo 208 del Código Civil, hijos vivos que no lo hayan sido oportunamente, y siempre que el instrumento público correspondiente se otorgue dentro de ese plazo.
