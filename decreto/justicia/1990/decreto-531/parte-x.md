@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fondo de Solidaridad e Inversión Social", que podrá usar la sigla "FOSIS", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 09 de Marzo de 1990, otorgada ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
