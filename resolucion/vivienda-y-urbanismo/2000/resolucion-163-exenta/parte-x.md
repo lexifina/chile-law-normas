@@ -1,0 +1,2 @@
+Modifícase la resolución exenta Nº 161, de fecha 25 de abril de 2000, señalada en el visto a) de la presente resolución, sólo en los términos que se pasan a indicar, manteniéndose inalterable dicha resolución en todo lo demás:
+En la letra A, comuna de Arica, Oferta 4, Programa de atención especial a discapacidad en silla de ruedas, se establece que el ahorro mínimo para postular es de 5 UF y el ahorro mínimo para asignar es de 10 UF.
