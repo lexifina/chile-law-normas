@@ -1,0 +1,1 @@
+Por resolución N° 169 de 06 de Julio de 1984, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VII Región, se autoriza a la señora Rubidia Garrido Tapia, para efectuar el servicio de taxis colectivos no urbanos por calles y Caminos dentro del territorio nacional, a excepción del servicio de taxis colectivos urbanos.-
