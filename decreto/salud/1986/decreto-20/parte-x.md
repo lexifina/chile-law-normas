@@ -1,0 +1,2 @@
+1.- Desígnase al Dr. José Mario Goycolea Chaparro, RUN 2.795.465-0, como Secretario Ministerial de Salud en la Región de Antofagasta, en tercer orden de subrogancia, a contar del 20 de Enero de 1986.
+2.- El Secretario Regional subrogante asumir sus funciones en caso de seránecesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto y sin perjuicio de las inherentes al cargo que sirve en la actualidad.
