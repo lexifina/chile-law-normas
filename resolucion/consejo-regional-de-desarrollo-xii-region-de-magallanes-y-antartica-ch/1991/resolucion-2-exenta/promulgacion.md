@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese y publíquese en el Diario Oficial y en el Diario La Prensa Austral de Punta Arenas, dentro del quinto día de dictada.- Roque T. Scarpa Martinich, Intendente XII Región Magallanes y Antártica Chilena.- Sergio Muñoz Alarcón, Contralor Regional (S).- Rubén Ballesteros Cárcamo, Ministro Iltma.- Corte de Apelaciones de Punta Arenas.
