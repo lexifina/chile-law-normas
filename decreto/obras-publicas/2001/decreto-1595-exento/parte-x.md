@@ -1,0 +1,1 @@
+Ratifícase la resolución MOP (exenta) 2.002, de 21.09.2001, que fijó a contar de las 12:00 horas del día martes 25 de septiembre de 2001 el límite máximo de velocidad en la obra pública concesionada denominada "Concesión Internacional Ruta 5 Tramo Los Vilos-La Serena".
