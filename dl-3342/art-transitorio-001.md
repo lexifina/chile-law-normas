@@ -1,0 +1,1 @@
+Artículo transitorio.- Las instituciones mutualistas o de socorros mutuos que actualmente forman parte de la Confederacion Mutualista de Chile a que se refiere el artículo 1°, continuarán integrándola, a menos que acuerden desafiliarse de ella.
