@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Leones Ñuñoa-Macul", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 13 de Junio de 1980 y 31 de Julio de 1981, otorgadas ante los Notarios Públicos de Santiago, don Arturo Carvajal escobar y don Raúl Undurraga Laso respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto Ley Nº 349, de 1974 y sus modificaciones.
