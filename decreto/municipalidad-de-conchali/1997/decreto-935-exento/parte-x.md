@@ -1,14 +1,11 @@
-1.- Modifícase la Ordenanza Local sobre Derechos Municipales por Permisos, Concesiones y Servicios Municipales, fijados en Texto Refundido y Sistematizado por Decreto exento Nº 127 del 27.02.97, en los siguientes términos:
+1.- Modificase la Ordenanza Local sobre Derechos Municipales por Permisos, Concesiones y Servicios Municipales, fijados en Texto Refundido y Sistematizado por Decreto exento Nº 127 del 27.02.97, en los siguientes términos:
 I. Sustitúyese el Nº 1 del artículo 5º por el siguiente:
 1. Retiro de escombros, por M3 15% U.T.M.
-II. En el Nº 1 del artículo Nº 7, insértase la expresión
-"motorizados de dos o más ejes", a continuación de la palabra
-"vehículo".
+II. En el Nº 1 del artículo Nº 7, insértase la expresión "motorizados de dos o más ejes", a continuación de la palabra "vehículo".
 III. Modifíquese el Nº 6 y 7 del Artículo 7º, por los siguientes:
 6.- Sanitización por vivienda 18% U.T.M.
 7.- Desratización por vivienda 20% U.T.M.
-IV. Agrégase los números Nº 8, 9, 10 y 11 a continuación del Nº 7
-del artículo 7º:
+IV. Agrégase los números Nº 8, 9, 10 y 11 a continuación del Nº 7 del artículo 7º:
 8. Desinsectación por vivienda 25% U.T.M.
 9. Sanitización Comercial o Industrial
 hasta 50 m2. 35% U.T.M.
@@ -17,12 +14,9 @@ Sobre 50 m2 y hasta 100 m2. 50% U.T.M.
 por c/100 m2 o fracción 50% U.T.M.
 11. Desinsectación comercial o industrial por
 c/100 m2 o fracción 100% U.T.M.
-V. Sustitúyese la expresión "artículos 5º y 7º" del inciso final
-del Artículo 7º por la siguiente: "Números 5, 6, 7 y 8".
-VI. Sustitúyese la expresión "15% U.T.M." del Nº 1 del artículo
-9º, por la siguiente: "25% U.T.M."
-VII. Modifíquese, en la forma que se indica a continuación, los
-siguientes números del Artículo 10º:
+V. Sustitúyese la expresión "artículos 5º y 7º" del inciso final del Artículo 7º por la siguiente: "Números 5, 6, 7 y 8".
+VI. Sustitúyese la expresión "15% U.T.M." del Nº 1 del artículo 9º, por la siguiente: "25% U.T.M."
+VII. Modifíquese, en la forma que se indica a continuación, los siguientes números del Artículo 10º:
 3. Control cada 6 años licencia de conducir
 clase B, C, D y F. 45% U.T.M.
 7. Cada extensión de clase en licencia
@@ -40,15 +34,15 @@ de la temporada, en recintos particulares,
 por mes o fracción. 25% U.T.M.
 X. Sustitúyese la expresión "0.50 U.T.M." del Nº 4 del artículo
 12 por la siguiente: "50% U.T.M."
+Elimínese la expresión ''%'', quedando como sigue:
 XI. Sustitúyese el Nº 1 del artículo 13º, por el siguiente:
 Instalación y Construcción en Bienes Nacionales de Uso
-Público por M2 o fracción ocupada, mensual:
-Sector I 0,08% U.T.M.
-Sector II 0,05% U.T.M.
-Sector III 0,04% U.T.M.
-Sector IV 0,03% U.T.M.
-XII. Sustitúyese en el Nº 3 del artículo 13, la expresión "50%
-U.T.M." por "1 U.T.M."
+Público por m2 o fracción ocupada, mensual:
+Sector I 0,08 U.T.M.
+Sector II 0,05 U.T.M.
+Sector III 0,04 U.T.M.
+Sector IV 0,03 U.T.M.
+XII. Sustitúyese en el Nº 3 del artículo 13, la expresión "50% U.T.M." por "1 U.T.M."
 XIII.Agréguese el siguiente Nº 6 al artículo 13º.
 6.-Ocupación transitoria de Bien Nacional de
 Uso Público para Ferias ocasionales, por
@@ -64,8 +58,7 @@ Sector I 1,5 U.T.M.
 Sector II 0,60 U.T.M.
 Sector III 0,40 U.T.M.
 Sector IV 0,35 U.T.M.
-2. Letreros, carteles y avisos luminosos o iluminados pagarán
-por m2 o fracción:
+2. Letreros, carteles y avisos luminosos o iluminados pagarán por m2 o fracción:
 Sector I 1,00 U.T.M.
 Sector II 0,40 U.T.M.
 Sector III 0,25 U.T.M.
@@ -75,8 +68,8 @@ Sector IV 0,20 U.T.M.
 público, anual por unidad o m2. 5% U.T.M.
 5. Hombre-publicidad, semanal. 5% U.T.M.
 6.- Propagandas especiales no señaladas, por m2 anual. 30% U.T.M.
-7.- Vallas doble impacto, instaladas en Bien Nacional de Uso
-Público.
+7.- Vallas doble impacto y Valla de Alto Impacto instaladas
+en Bien Nacional de Uso Público.
 Sector I 0,75 U.T.M.
 Sector II 0,75 U.T.M.
 Sector III 0,75 U.T.M.
@@ -86,7 +79,10 @@ Los sectores señalados en los números 1, 2 y 7 del presente artículo y los se
 Sector I
 - Panamericana Norte
 - Américo Vespucio
-- Barón de Juras Reales, acera poniente entre Avda. Los Zapadores y Avda. El Cortijo, Sector Industrial.
+- Barón de Juras Reales, acera poniente entre Avda. Los
+Zapadores y Avda. El Cortijo, Sector Industrial,
+incluidas las calles El Trabajo, Las Industrias y
+Calle Nueva.
 Sector II
 - Avda. Independencia
 Sector III
@@ -149,9 +145,7 @@ Seminarios, charlas, etc. (por hora):
 Lunes a viernes 15% U.T.M.
 Sábados 20% U.T.M.
 Domingos y festivos 25% U.T.M.
-XVIII. En el Nº 11 del artículo 22º elimínese la expresión entre
-paréntesis "(Ley 19.483)" y agréguese al final del párrafo
-la expresión "por hoja".
+XVIII. En el Nº 11 del artículo 22º elimínese la expresión entre paréntesis "(Ley 19.483)" y agréguese al final del párrafo la expresión "por hoja".
 XIX. Agréganse los Números 12 y 13 al Artículo 22º:
 12.- Informes o certificados hechos por funcionarios
 municipales a petición de particulares 10% U.T.M.
