@@ -1,0 +1,1 @@
+Artículo 1º.- Fíjase el plazo de cinco años, contados desde la fecha de vigencia de este Reglamento, para que los Vinificadores, Destiladores y Envasadores Pisqueros ajusten sus procesos a las exigencias consignadas en la presente normativa.
