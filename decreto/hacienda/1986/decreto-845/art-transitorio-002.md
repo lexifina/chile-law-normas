@@ -1,1 +1,0 @@
-ARTICULO 2° El almacenista de mercancías en los recintos de depósito aduanero a cargo del Servicio Nacional de Aduanas se regirá por las disposiciones del decreto del Ministerio de Hacienda 450, de 1978.
