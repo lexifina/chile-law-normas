@@ -1,0 +1,1 @@
+3.- Remítase el Plano correspondiente a la Ilustre Municipalidad de San Javier, a fin de que proceda a archivarlo en el Conservador de Bienes Raíces competente, como asimismo a la División de Desarrollo Urbano e Infraestructura de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Maule.

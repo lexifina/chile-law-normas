@@ -1,0 +1,1 @@
+4.- Remítase copia autorizada de la presente Resolución, a la Ilustre Municipalidad de San Javier, a fin de que proceda a su publicación íntegra, por una sola vez, en el Diario Oficial de la República de Chile y a su publicación en extracto, en algún Diario de los de mayor circulación en la Comuna.
