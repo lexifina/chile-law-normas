@@ -1,0 +1,1 @@
+Artículo 2.o- Autorízase al Presidente de la República para que, dentro de los 180 días, contados desde la vigencia de esta ley, fije la dependencia de los empleos, establecimientos y servicios del Ministerio de Educación Pública.
