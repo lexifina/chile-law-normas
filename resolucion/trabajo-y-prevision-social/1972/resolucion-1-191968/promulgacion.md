@@ -1,0 +1,2 @@
+Acordada en Santiago, a diecinueve de Enero de mil novecientos setenta y dos, por la unanimidad de los miembros de la Comisión, señores: Hugo León Puelma, David Frías Donoso y Sergio May Colvin, en representación de los empleadores; José Concha M., René Mora A. y Alejandro Vivanco, en representación de los trabajadores, y Luis Díaz Buzeta, Pedro Morini Bocca y Duhamel Aravena Astudillo, en representación del Gobierno.
+Comuníquese, archívese y publíquese.- Rafael Venegas Cortés, secretario.
