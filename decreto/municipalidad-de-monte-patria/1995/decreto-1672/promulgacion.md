@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Contraloría General de la República IV Región, Secretaría Municipal, Dirección de Obras Municipales, Carabineros de Chile, anótese, regístrese y archívese.- Bernardita Cortés Gómez, Alcaldesa (S).- Antonio Martinac Boric, Secretario Municipal (S).
