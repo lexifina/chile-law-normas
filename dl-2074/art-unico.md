@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio relativo al Programa Cooperativo de Observaciones Meteorológicas de la República de Chile y los Estados Unidos de América, suscrito entre ambos países por intercambio de notas en Santiago, Chile, el 2 de Junio de 1977.
