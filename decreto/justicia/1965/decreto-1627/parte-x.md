@@ -1,0 +1,2 @@
+1.o.- Concédese personalidad jurídica a la Corporación denominada "Cruzada de Literatura Cristiana", con domicilio en Santiago.
+2.o.- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas veinticuatro de Diciembre de mil novecientos sesenta y cuatro y veintiséis de Mayo de mil novecientos sesenta y cinco, otorgadas ante el Notario de Santiago, don. Herman Chadwick Valdés.
