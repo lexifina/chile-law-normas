@@ -1,0 +1,2 @@
+Artículo único.- Concédese , por gracia, a don José Santos Rubio Morales, una pensión equivalente a dos ingresos mlnimos mensuales, debiendo considerarse que el monto del ingreso mínimo para estos efectos es aquel a que hace referencia el inciso 1° del Artículo 5 de la Ley No. 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente Decreto Supremo, se imputará al ítem "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
