@@ -1,0 +1,6 @@
+ContralorIa General de la República Cursa con alcance Resolución N° 764 de 1995, del Ministerio de Defensa Nacional, Subsecretaría de Marina N° 14.037.- Santiago, 9 de Mayo de 1995.
+La Contraloría General ha dado curso al documento del epígrafe, que en conformidad con lo previsto en el artículo 5° transitorio, inciso sexto, de la ley N° 18.892, General de Pesca y Acuicultura, otorga la concesión de acuicultura de porción de agua y fondo de mar que singulariza, en el Sector a), Pilpilehue, Bahía Terao, comuna de Chonchi, provincia de Chiloé, X Región de Los Lagos, por cuanto se ajusta a derecho.
+No obstante, cumple con hacer presente, en conformidad con lo establecido en la resolución N° 1.527, de 1990, de la Subsecretaría de Pesca, y lo consignado en los planos adjuntos, que en el Vértice C de las coordenadas geográficas indicadas en el N° 2°, del documento en estudio, debe decir Longitud 73°36'57,00" W y no como se expresa en el citado acápite.
+Con el alcance que antecede se ha tomado razón del instrumento de la suma.
+Saluda atentamente a Ud., por orden del Contralor General de la República, Jefe Subdivisión Crédito Público y Bienes Nacionales.
+Al Señor Subsecretario de Marina Presente.
