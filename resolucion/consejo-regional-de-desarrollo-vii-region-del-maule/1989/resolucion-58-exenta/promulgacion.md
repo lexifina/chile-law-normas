@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, Publíquese, comuníquese a la I. Municipalidad de Empedrado y Archívese.- Manuel Gamboa Valenzuela, Presidente.- Juan Carlos Mosca González, Abogado, Secretario Ejecutivo.
