@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Refugio Vida Nueva", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 11 de mayo de 1994 y 14 de enero de 1997, otorgadas ante los Notarios Públicos de Temuco, don Claudio González Rosas y don Antonio Loyola Opazo, respectivamente.
+Tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, María Soledad Alvear Valenzuela, Ministro de Justicia.
