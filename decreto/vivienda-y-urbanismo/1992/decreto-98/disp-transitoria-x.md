@@ -1,0 +1,1 @@
+Artículo transitorio.- El proceso de selección correspondiente a los proyectos contratados entre el 01 de Julio de 1990 y el 30 de Junio de 1992, se regirá por las disposiciones del DS No. 41 (V. y U.), de 1989 y sus modificaciones, el que se mantendrá vigente para este solo efecto.
