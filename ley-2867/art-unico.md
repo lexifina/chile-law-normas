@@ -1,0 +1,1 @@
+Artículo único.- El artículo 5.º de la Lei de Reorganización de los Ferrocarriles del Estado, en lo referente al nombramiento de los consejeros, i la presente lei, comenzará a rejir desde su publicacion en el Diario Oficial.
