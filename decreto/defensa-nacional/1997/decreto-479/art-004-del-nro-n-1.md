@@ -1,0 +1,1 @@
+Artículo 4º.- La Asamblea Nacional es la máxima representación de la Cruz Roja Chilena, con atribuciones destinadas a mantener las directivas, objetivos y programas en el ámbito nacional y establecer las políticas para la acción de la Institución.

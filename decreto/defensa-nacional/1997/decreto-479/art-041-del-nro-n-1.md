@@ -1,0 +1,1 @@
+Artículo 41º.- Para el cumplimiento de la misión de la Cruz Roja Chilena las Autoridades Civiles y Militares podrán prestar a la Institución la cooperación que sea requerida y le otorgarán las facilidades tendientes a este fin, si las disponibilidades así lo permiten.
