@@ -1,0 +1,1 @@
+Artículo segundo.- El mayor gasto que demande la modificación del artículo 19, número II-, del decreto ley N° 600, de 1974, durante el año 1992, se imputará a los recursos contemplados en el Subtítulo 21 del presupuesto vigente de la Secretaría Ejecutiva del Comité de Inversiones Extranjeras.".
