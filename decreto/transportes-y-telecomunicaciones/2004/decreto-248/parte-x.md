@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, otorgada a la empresa Telefónica Móvil de Chile S.A., RUT Nº 96.786.140-5, con domicilio en calle Miraflores Nº 130, piso 14, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Modificar la clase de emisión autorizada en los decretos supremos Nº 657 y Nº 658, ambos de 2002, ambos del Ministerio de Transportes y Telecomunicaciones, y sus modificaciones, cambiando de: G7EET a G7WET. Las demás características técnicas, como las zonas de servicio autorizadas por ambos decretos antes mencionados se mantienen sin modificación.
+2. Lo autorizado en el punto anterior no implica una modificación de la naturaleza del servicio de telefonía móvil concedido.
+3. La autorización provisoria otorgada por resolución exenta, indicada en la letra f) de los Vistos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
