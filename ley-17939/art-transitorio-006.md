@@ -1,0 +1,1 @@
+Artículo 6°.- Facúltase al Presidente de la República para que dentro del termino de 90 días a partir de la fecha de vigencia de la presente ley, dicte un reglamento de organización y atribuciones de la Oficina de Presupuestos del Poder Judicial, previo informe de la Corte Suprema.
