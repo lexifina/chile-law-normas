@@ -1,0 +1,1 @@
+Segunda.- Los establecimientos de enseñanza normal que tuvieron la calidad de subvencionados durante 1973, continuarán gozando de dicho beneficio mientras sigan funcionando bajo el régimen jurídico-educacional actual, para cuyo otorgamiento se dictarán normas especiales en el reglamento.
