@@ -1,0 +1,1 @@
+Artículo Decimosexto: La entrega de los recursos al municipio, los eventuales anticipos y demás puntos relativo al pago de éstos, así como las garantías que correspondan, serán definidos en el convenio que al efecto suscribirá el municipio respectivo y el Subsecretario del Interior, el que será aprobado por el correspondiente acto administrativo.
