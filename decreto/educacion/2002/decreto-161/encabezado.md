@@ -1,0 +1,3 @@
+NOMBRA A DON LUIS RIVEROS CORNEJO COMO RECTOR DE LA UNIVERSIDAD DE CHILE
+Núm. 161.- Santiago, 20 de junio de 2002.- Visto: Lo dispuesto en el artículo 11 del D.F.L. Nº 153, de 1981, de Educación, cuyo texto fue establecido por la letra f) del artículo único del D.F.L. Nº 3 de 1989; ley Nº 19.305; decreto supremo de Educación Nº 292 de 1998; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; oficio Nº 12 de 5 de junio de 2002 de Secretario General (S) de la Universidad de Chile; Acuerdo del Consejo Universitario Nº 27 de 28 de mayo de 2002 y Acta de Escrutinio de la Junta Electoral Central de 15 de mayo de 2002,
+D e c r e t o:
