@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denomina da "Comunidad de Renovación Cristiana de Laja" con domicilio en la provincia de Bío-Bío. Octava Región de Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que da testimonio la escritura pública de fecha 04 de Marzo de 1983, otorgada ante el Notario Público de Lota don Ramón García Carrasco.
