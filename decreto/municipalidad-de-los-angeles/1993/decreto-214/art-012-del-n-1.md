@@ -1,0 +1,2 @@
+Artículo 12° La Municipalidad o Empresa por ella contratada retirará la basura domiciliaria, entendiéndose por tal la que resulta de la permanencia de las personas en locales habitados y los productos del aseo de los locales y del barrido a que se refiere el Art. 7°.
+Igualmente retirará los residuos provenientes de los establecimientos comerciales o industriales que no excedan a 200 lts. diarios. Los que sobrepasen esta cantidad deberán utilizar otro sistema de eliminación, previa autorización municipal.
