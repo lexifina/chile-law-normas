@@ -1,0 +1,1 @@
+Artículo único.- Declárase bien invertidas las sumas que han sido canceladas al Personal de los Estadios Nacional de Santiago y Fiscal de Talca, por concepto de horas extraordinarias durante el año 1974 y los meses de Enero a Mayo de 1975.
