@@ -1,0 +1,1 @@
+Prorrógase por el término de dos años, a contar de esta fecha, el nombramiento del señor Mario Andrés Salazar Castro, como representante del Ministerio de Educación Pública, ante el Consejo de Calificación Cinematográfica.
