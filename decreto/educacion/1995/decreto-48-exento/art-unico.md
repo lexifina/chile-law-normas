@@ -1,0 +1,1 @@
+Artículo único: Derógase, el Decreto Supremo N° 260 de 1991, mediante el cual se autorizó al vehículo camioneta Nissan UTL 720 T, año 1991 motor N° M.8Z1DO115, placa única DL.2986-2, de la Subsecretaría de Educación, a circular en días sábados en la tarde, domingos y festivos, y sin la obligación del uso del disco distintivo fiscal.
