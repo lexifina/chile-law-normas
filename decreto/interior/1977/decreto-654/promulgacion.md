@@ -1,0 +1,2 @@
+Tómese razón, anótese, regístrese, refréndese, comuníquese, publíquese en el Diario Oficial y regístrese en el Departamento de Bienes Nacionales del Ministerio de Tierras y Colonización.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Raúl Benavides Escobar, General de División, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Enrique Montero Marx, Subsecretario del Interior.
