@@ -1,0 +1,1 @@
+ARTICULO 2° El Intendente de la provincia sede de cada Consejo, en su calidad de presidente del mismo, adoptará las medidas necesarias a fin de que se cumpla con lo dispuesto en el artículo anterior, como asimismo el Alcalde de Viña del Mar.
