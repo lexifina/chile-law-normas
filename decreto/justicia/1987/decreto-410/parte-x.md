@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ministerio Evangelístico Cristo Viene Ya", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 07 de noviembre de 1984 y 09 de diciembre de 1986, otorgadas ante los Notarios Públicos de Santiago, don Eduardo Avello Arellano y don Arturo Carvajal Escobar, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este Decreto, deberá dar cumpli miento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
