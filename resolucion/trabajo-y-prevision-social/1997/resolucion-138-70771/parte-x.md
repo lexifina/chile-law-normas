@@ -1,0 +1,1 @@
+Autorízase la reforma a los estatutos de la Administradora de Fondos de Pensiones Santa María S.A., acordada en la Séptima Junta General Extraordinaria de Accionistas de dicha sociedad, celebrada el día 5 de marzo de 1997, que consta del acta reducida a escritura pública con fecha 12 de marzo de 1997, ante el Notario Público de Santiago, don Patricio Zaldívar Mackenna.
