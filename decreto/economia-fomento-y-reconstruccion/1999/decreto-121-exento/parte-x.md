@@ -1,0 +1,2 @@
+Artículo único: Modifícase el artículo 1º del decreto exento Nº 14 de 1999, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la cuota global anual de captura de Huepo (Ensis macha) correspondiente a 1999, a ser extraída en el área de reserva artesanal de la VII Región, ascenderá a 68 toneladas, la cual se fraccionará de la siguiente manera: febrero: 20 toneladas; marzo: 20 toneladas; abril a diciembre: 26 toneladas.
+La fracción de 2 toneladas restantes se imputará a las capturas efectuadas durante el mes de enero de 1999.
