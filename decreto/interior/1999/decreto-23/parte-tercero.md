@@ -1,0 +1,1 @@
+Artículo tercero: Concédese por gracia, a cada una de las siguientes personas: Cristián Marcelo Alegría Lara, RUT 11.745.795-8; Rodrigo Hernán Fernández Lara, RUT 17.171.445-1; Gilberto Obdulio Cejas Díaz, RUT 2.972.924-7; Silvia Justina Gómez Lucero, RUT 4.600.581-1; Angel Custodio Stuardo Vergara, RUT 3.673.078-1; una pensión equivalente al 50% de un ingreso mínimo mensual.
