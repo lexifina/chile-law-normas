@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio sobre Inversiones y Complementación Industrial entre la República de Chile y la República del Paraguay, suscrito en Santiago, con fecha 19 de Septiembre de 1974.
