@@ -1,0 +1,1 @@
+Art... Los préstamos de reintegro de que tratan los artículos 20 y 23, se considerarán cancelados si se extinguen las pensiones de que trata el artículo 16 o por muerte del pensionado sin beneficiarios de pensiones de viudez u orfandad.
