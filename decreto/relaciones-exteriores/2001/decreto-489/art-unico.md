@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto científico bajo el nombre TIGO (Observatorio Geodésico Integrado Transportable), adoptado por Cambio de Notas de fechas 6 de agosto y 28 de septiembre de 2001; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
