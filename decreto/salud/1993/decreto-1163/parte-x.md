@@ -1,0 +1,5 @@
+1°.- Déjanse sin efecto los órdenes de subrogación del Director del Servicio de Salud Antofagasta, dispuestos por decreto supremo N° 872, de 20 de agosto de 1992, del Ministerio de Salud.
+2°.- Fíjase el siguiente nuevo orden de subrogación del cargo de Director del Servicio de Salud Antofagasta, en caso de ausencia o impedimento del titular: - Primer orden de subrogancia: D. Alex Patricio Arroyo Meneses, Subdirector Médico del Servicio de Salud Antofagasta.
+- Segundo orden de subrogancia: D. Ricardo Sepúlveda Bagú, Director del Hospital Regional de Antofagasta. - Tercer orden de subrogancia: D. Jorge Valenzuela Thompson, Jefe de Auditoría de la Dirección del Servicio de Salud Antofagasta.
+- Cuarto orden de subrogancia: D. María Cristina Rojas Neumann, Jefe del Departamento de Programa de las Personas del Servicio de Salud Antofagasta.
+3°.- Declárase que el Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha de este decreto, sin esperar su total tramitación.
