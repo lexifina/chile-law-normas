@@ -2,8 +2,13 @@
 1.1.- Las solicitudes de certificación se presentarán en las Oficinas de Partes del Servicio Agrícola y Ganadero de la Región respectiva momento en el cual se dejará constancia de la fecha y hora de presentación de la solicitud.
 1.2.- Dichas solicitudes, deben ser acompañadas de los siguientes antecedentes:
 a) Inscripción de dominio del predio, con certificación de su vigencia.
-b) Al menos dos copias de plano planimétrico o topográfico de subdivisión, suscrito por profesional competente (Ingeniero Agronomo, Ingeniero Civil, Ingeniero Forestal, Arquitecto, Constructor Civil, Topógrafo) y por el propietario. El plano deberá contener un rotulado indicando el nombre del predio, propietario, rol de avalúo, comuna, profesional ejecutante, cuadro completo de superficie de las parcelas o lotes resultantes, de los caminos proyectados, del total parcelado y confeccionado a escala según la siguiente pauta:
+b) Al menos cinco copias de plano planimétrico o topográfico de subdivisión, suscrito por profesional competente (Ingeniero Agrónomo, Ingeniero Civil, Ingeniero Forestal, Arquitecto, Constructor Civil, Topógrafo u otros profesionales afines) y por el propietario, de las cuales 3 quedarán a disposición del Servicio Agrícola y Ganadero. El plano deberá contener un rotulado indicando el nombre del predio, propietario, rol de avalúo, comuna, profesional ejecutante, cuadro completo de superficie de las parcelas o lotes resultantes, de los caminos proyectados, del total parcelado y confeccionado a escala según la siguiente pauta:
+Parcelas resultantes no superiores a 1 hectárea: Escala no superior a 1:2.000.
+Parcelas resultantes de 1 a 10 hectáreas: Escala no superior a 1:5.000.
+Parcelas resultantes de 10 a 100 hectáreas: Escala no superior a 1:10.000.
+Parcelas resultantes de 100 o más hectáreas: Escala no superior a 1:20.000.
 c) Certificado Municipal que indique la ubicación del predio con respecto al radio urbano y/o Plan Regulador Intercomunal, cuando corresponda.
+d) Certificado de avalúo con clasificación de suelos, emitido por el Servicio de Impuestos Internos.
 1.3.- La verificación de los antecedentes acompañados estará a cargo de los funcionarios del Departamento de Protección de los Recursos Naturales Renovables, quienes procederán a verificar:
 a) Con medición planimétrica en el Plano, la superficie de cada lote o parcela producto de la subdivisión, comprobando que ninguno sea inferior a 0,5 hectáreas físicas.
 b) Comprobar que los datos indicados en la rotulación del plano concuerden con la documentación solicitada.
