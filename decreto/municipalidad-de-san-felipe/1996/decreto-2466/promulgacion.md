@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase la presente ordenanza a todas las Unidades Municipales y publíquese en el Diario Oficial de la República y en un Diario de la comuna.- Jaime Amar Amar, Alcalde.- Ema García Iturrieta, Secretaria Municipal (S).
