@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se esceptúan de lo dispuesto en el art. 3.° transitorio de la lei de Municipalidades de 22 de Diciembre de 1891, los baños termales i terrenos adyacentes que la Municipalidad de Chillan posee en la cordillera de este nombre.
