@@ -1,0 +1,1 @@
+Artículo 2°.- Para los efectos de lo dispuesto en los artículos 8° y 9°, por el período anterior al mes de abril de 1993, se deberá utilizar el Indice de Remuneraciones publicado por el Instituto Nacional de Estadísticas, en reemplazo del Indice de Remuneraciones por Hora.".
