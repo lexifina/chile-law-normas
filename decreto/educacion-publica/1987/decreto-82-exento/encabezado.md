@@ -1,0 +1,3 @@
+ELIMINA DEL REGISTRO DE CENTROS DE FORMACION TECNICA A INSTITUCION QUE INDICA
+Núm. 82 exento.- Santiago, 24 de Abril de 1987.- Considerando: Que, el Representante Legal de la Corporación Instituto de Capacitación del Comercio Exterior organizadora del Centro de Formación Técnica Escuela de Comercio Exterior de Santiago ICCE con sede en Viña del Mar, solicitó a este Ministerio el cierre definitivo de la Institución. Visto: Lo dispuesto en el DL No. 3.541 de 1980, DFL No. 24 de 1981, DS No. 9.555 de 1980 y DS 1.080 de 1983, todos del Ministerio de Educación Pública y la Resolución No. 1.050 de 1980 de la Contraloría General de la República, dicto el siguiente,
+Decreto:
