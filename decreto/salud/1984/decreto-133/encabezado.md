@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO SOBRE AUTORIZACIONES PARA INSTALACIONES RADIACTIVAS O EQUIPOS GENERADORES DE RADIACIONES IONIZANTES, PERSONAL QUE SE DESEMPEÑA EN ELLAS, U OPERE TALES EQUIPOS Y OTRAS ACTIVIDADES AFINES Santiago, 22 de Mayo de 1984.- Hoy se decretó lo que sigue:
+Núm. 133.- Visto: Lo dispuesto en los artículos 86 y 90 del decreto con fuerza de ley N° 725, de 1968, que aprobó el Código Sanitario; en el Libro Décimo del mismo cuerpo legal; en el artículo 67 de la Ley N° 18.302; en la Ley N° 16.319 y las facultades que me confiere el artículo 32 N° 8 de la Constitución Política del Estado.
+Decreto:
+Apruébase el siguiente reglamento sobre autorizaciones para instalaciones radiactivas o equipos generadores de radiaciones ionizantes, personal que se desempeña en ellas, u opere tales equipos y otras actividades afines.
