@@ -4,15 +4,13 @@ Artículo primero.- Delégase en los Ministros de Estado la facultad de suscribi
 3.- Contratos de personal a honorarios que se pagan por mensualidades, siempre que la remuneración mensual no exceda de 30 UTM;
 4.- Contratos de personal a honorarios a suma alzada u otro sistema, siempre que éstos no respresenten una retribución mensual superior a 30 UTM;
 5.- Contratos a honorarios de personas jurídicas cuyo monto total no exceda de 260 UTM.
-6.- Petición y aceptación de renuncia y término anticipado del contrato respecto de los números 3, 4 y 5 del presente decreto.
-7.- Exención del uso del disco distintivo y autorización para la circulación en días sábados, domingos y festivos de vehículos sujetos a las disposiciones del decreto ley N° 799, de 1974.
-8.- Mantener bienes en el patrimonio del gobierno regional de conformidad con el artículo 70 letra h) de la Ley N° 19.175.
+6.- Término anticipado del contrato respecto de los números 3, 4 y 5 del presente decreto. 7.- Exención del uso del disco distintivo y autorización para la circulación en días sábados, domingos y festivos de vehículos sujetos a las disposiciones del decreto ley N° 799, de 1974.
+8.- Destinar determinados bienes al patrimonio del gobierno regional por aplicación de lo dispuesto por el inciso 2° de la Disposición Quinta Transitoria de la Ley N° 19.175, como asimismo, mantener determinados bienes en dicho patrimonio de conformidad con el Artículo 70° letra h) de la referida ley, incluyéndose además en esta delegación, el perfeccionamiento de transferencia de dominio de bienes adquiridos o construidos con recursos del F.N.D.R. con anterioridad a la entrada en vigencia de la citada ley, a las entidades públicas que no sean fiscales y que estén actualmente destinadas a éstas, según lo dispuesto por el inciso 1° de la citada Disposición Quinta Transitoria.
 9.- Determinar balnearios y lugares de turismo para el expendio de bebidas alcohólicas, de conformidad con el artículo 28 del decreto ley N° 3.063, de 1979.
 10.- Determinar los factores que fijarán los coeficientes de distribución del Fondo Común Municipal; establecer las ponderaciones relativas al número de habitantes que corresponda asignar a comunas-balnearios y otras de población flotante, de conformidad con el artículo 38, inciso cuarto, del decreto ley N° 3.063, de 1979.
 11.- Establecer el menor ingreso que presenten ciertas municipalidades para cubrir sus gastos de operación, y la cantidad que podrá destinarse a esos efectos, de conformidad con el artículo 38, inciso sexto, del decreto ley N° 3.063, de 1979.
-12.- Nombramientos de empleados civiles en las plantas de las Fuerzas Armadas, Carabineros e Investigaciones.
-13.- Llamado, prórroga y término del llamado al servicio activo en la reserva de las instituciones de las Fuerzas Armadas.
-14.- Declaración de accidente en actos de servicio del personal de las Fuerzas Armadas, Carabineros e Invetigaciones, clasificación de lesiones y abonos por años de servicio como consecuencia de tales accidentes.
+12.- Nombramientos, ascensos y retiros del Personal Civil de Nombramiento Supremo de las plantas de personal Interior, de las Fuerzas de Orden y Seguridad Pública. 13.- Llamado, prórroga y término del llamado al servicio activo en la reserva de las instituciones de las Fuerzas Armadas.
+14.- Clasificación de las lesiones y abonos por años de servicio como consecuencia de accidentes en actos de servicio del personal de las Fuerzas Armadas y de las Fuerzas de Orden y Seguridad Pública.
 15.- Nombramientos, ascensos, retiros y aceptación de renuncia de los Oficiales hasta el grado de Teniente Coronel o su equivalente el las FF.AA. y en las Fuerzas de Orden y Seguridad Pública.
 16.- Fijación de la jornada efectiva de trabajo de los Oficiales de los Servicios que requieran título profesional universitario, de conformidad al artículo 27 del D.F.L. N° 1, (G), de 1968.
 17.- Decretos a que se refiere el artículo 43 del D.F.L. N° 1, (G), de 1968.
@@ -20,7 +18,7 @@ Artículo primero.- Delégase en los Ministros de Estado la facultad de suscribi
 19.- Concesión de gratificación de zona al personal de Concriptos de las Fuerzas Armadas, de conformidad al artículo 114, letra c), N° 4, del D.F.L. N° 1 (G), de 1968.
 20.- Determinación del derecho y fijación del monto de los rubros especiales señalados en el artículo 129 del D.F.L. N° 1, (G), de 1968.
 21.- Declaración de la procedencia para otorgar el derecho de montepío a favor de los asignatorios de dicho beneficio para aquel personal de las Fuerzas Armadas y Fuerzas de Orden y Seguridad Pública que desapareciere a consecuencia de un accidente o catástrofe ocurrida en actos de servicio, de acuerdo a las normas de su estatuto de personal.
-22.- Aumento transitorio de plazas en escalafones pertenecientes a las Fuerzas Armadas y a las Fuerzas de Orden y Seguridad Pública.
+22.- Aumento transitorio de plazas en escalafones pertenecientes a las Fuerzas Armadas y a las Fuerzas de Orden y Seguridad Pública, en caso que estos aumentos importen ascensos o nombramientos, hasta el grado de Teniente Coronel o su equivalente.
 23.- Decretos del Ministerio de Defensa Nacional que llaman anualmente a reconocer cuartel al contingente.
 24.- Fijación del número o cuota de Oficiales y empleados civiles que deben acogerse a retiro y el número, grado e individualización de Oficiales que deben pasar a integrar el Escalafón de Complemento.
 25.- Declaración de vacancia por fallecimiento, respecto de las Fuerzas de Orden y Seguridad Pública.
@@ -48,8 +46,7 @@ Artículo primero.- Delégase en los Ministros de Estado la facultad de suscribi
 47.- Actualización de los montos a que se refiere el artículo 35 de la Ley N° 13.039.
 48.- Fijación de las tarifas relativas a las labores de inspección del Ministerio de Agricultura y de los servicios dependientes.
 49.- Fijación de áreas apropiadas para el ejercicio de la acuicultura.
-50.- Establecimiento de la Cuota Global Anual de Captura de una determinada especie, de conformidad al artículo 39 de la Ley N° 18.892.
-51.- Establecimiento y prórroga de períodos de veda de recursos marinos.
+50.- Fijación de cuotas anuales de captura por especie contempladas por la Ley N° 18.892, Ley General de Pesca y Acuicultura y sus modificaciones. 51.- Establecimiento y prórroga de períodos de veda de recursos marinos.
 52.- Fijación y reajuste de los valores de los documentos proporcionados por los servicios públicos.
 53.- Fijación de las tasas contempladas en las leyes de reclutamiento, control de armas, artes marciales y derechos aeronáuticos.
 54.- Reajuste del monto de las multas fijadas por los Juzgados de Policía Local y de aquellas a que se refiere la Ley N° 18.290.
@@ -81,7 +78,7 @@ Artículo primero.- Delégase en los Ministros de Estado la facultad de suscribi
 80.- Autorización al Director de la Empresa Portuaria de Chile para otorgar concesión de uso sobre inmuebles ubicados en recintos sujetos a la administración de dicha empresa.
 81.- Modificación de fecha de emisión de bonos correspondientes a la Reforma Agraria.
 82.- Calificación de las exoneraciones ocurridas entre el 11 de septiembre de 1973 y 10 de marzo de 1990 a que se refieren los artículos 7°, 8°, 9° y 10° de la ley 19.234.
-83.- Otorgamiento de los beneficios de cargo fiscal establecidos en los artículos 3 a 18 de la Ley N° 19.234.
+83.- Otorgamiento de los beneficios de cargo fiscal VER NOTA 1 establecidos en los artículos 3 a 18 de la Ley N° 19.234.
 84.- Declaración de loteos en situación irregular para los efectos de proceder a la correspondiente regularización de títulos de dominio.
 85.- Transferencia gratuita de inmuebles municipales a instituciones públicas o privadas que no persigan fines de lucro y a personas naturales, chilenas y de escasos recursos previstas en el inciso 2° del artículo 16 del D.F.L. 789, de 1978, del ex-Ministerio de Tierras y Colonización.
 86.- Izamiento del pabellón nacional en los casos que autoriza la ley cuando ello se efectúe en todo el territorio nacional.
@@ -104,4 +101,4 @@ Artículo primero.- Delégase en los Ministros de Estado la facultad de suscribi
 103.- Permutas de inmuebles fiscales cuyo avalúo no exceda de 1.000 unidades de fomento.
 104.- Constitución y alzamiento de servidumbre sobre bienes raíces fiscales.
 105.- Afectación y desafectación de bienes nacionales de uso público.
-106.- Rectificación y modificación de aquellos decretos referidos a las materias anteriormente señaladas.
+106.- Nombramiento de Intendentes Regionales y de Gobernadores Provinciales en calidad de Suplentes. 107.- Rectificación y modificación de aquellos decretos referidos a las materias anteriormente señaladas.
