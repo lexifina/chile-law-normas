@@ -1,0 +1,3 @@
+DISPONE OBLIGATORIEDAD DE EXHIBIR IDENTIFICACION DEL CONDUCTOR Y DEL VEHICULO EN BUSES DE LA LOCOMOCION COLECTIVA LICITADA DE LA REGION METROPOLITANA, EN LA FORMA QUE SEÑALA
+Núm. 1.693.- Santiago, 28 de septiembre de 2000.- Visto: Lo dispuesto en el 32 Nº 8 de la Constitución Política del Estado; los artículos 56, 87, inciso segundo, 89 y 199 de la ley Nº 18.290, de Tránsito, y el artículo 3º de la ley Nº 18.696, en relación con las respectivas Bases Técnicas y Administrativas de las Licitaciones de Vías para la Prestación de Servicios de Transporte Público Remunerado de Pasajeros Mediante Buses en Vías de la Ciudad de Santiago.
+R e s u e l v o:
