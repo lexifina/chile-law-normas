@@ -1,0 +1,6 @@
+FIJA LIMITES DE ENTORNO DE IGLESIAS DE ACHAO, QUINCHAO, RILAN, NERCON, VILUPULLI, CHONCHI, DALCAHUE Y CASTRO, DECLARADAS MONUMENTO HISTORICO Y UBICADAS EN LA PROVINCIA DE CHILOE, X REGION DE LOS LAGOS
+Núm. 260 exento.- Santiago, 8 de septiembre de 1999.- Considerando:
+Que, las Iglesias de Achao, Quinchao, Rilán, Nercón, Vilupulli, Chonchi, Dalcahue y Castro fueron declaradas Monumento Histórico, pero en sus respectivos decretos no se señalaron los límites que comprende cada declaratoria;
+Que, estas Iglesias están incluidas en la nómina que el Supremo Gobierno postuló a la Organización de Naciones Unidas para la Educación, la Ciencia y la Cultura, Unesco, para ser incorporadas en la Lista del Patrimonio Mundial, por lo que es necesario establecer oficialmente el área protegida en casa caso; y,
+Visto: Lo dispuesto en la ley Nº 17.288, de 1970; decreto supremo de Interior Nº 654, de 1994; acuerdo de sesión de 4 de agosto de 1999 del Consejo de Monumentos Nacionales; Ord. Nº 3.889, de Secretario del Consejo de Monumentos Nacionales, de 26 de agosto de 1999; resolución Nº 520, de 1996 de la Contraloría General de la República y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile;
+D e c r e t o:
