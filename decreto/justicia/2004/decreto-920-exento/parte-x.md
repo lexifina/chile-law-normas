@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Colectividad Argentina Martín Miguel de Guemes", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de junio de 2001, 16 de abril de 2002, 6 de enero y 24 de octubre de 2003, otorgadas en las Notarías Públicas de Antofagasta, de doña Elvira Mary Brady Roche, la primera, la segunda y la tercera y de don Julio Abasolo Aravena, la cuarta.
