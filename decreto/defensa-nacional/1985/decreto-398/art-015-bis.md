@@ -1,0 +1,1 @@
+Artículo 15 bis.- En caso de que el Director General, en uso de la facultad que le otorga el inciso final del artículo 15, resuelva nombrar un número de prácticos que exceda al determinado por la fórmula a que se refiere el artículo precedente, el nombramiento de éstos será temporal y por un plazo máximo de un año.
