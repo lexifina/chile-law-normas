@@ -1,0 +1,1 @@
+Artículo único.- Concédese por gracia, al Jefe de la Redaccion de Sesiones del Senado, don Rafael Egaña, el derecho de jubilar con una pension equivalente a las veinticinco cuarentavas partes del sueldo asignado al empleo que actualmente desempeña.
