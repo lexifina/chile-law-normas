@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Margarita Pacheco Canales, para todos los efectos legales y, en especial, para que reliquide su pensión computándole un nuevo trienio, el período de tiempo comprendido entre el 23 de Octubre al 2 de Noviembre de 1976.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones respectivas, las que serán de cargo de la interesada.
