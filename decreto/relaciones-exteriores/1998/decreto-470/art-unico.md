@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Francesa por el cual se Crea la Comisión General Franco-Chilena, adoptado por Cambio de Notas de fechas 12 de agosto y 25 de septiembre de 1997; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
