@@ -1,0 +1,1 @@
+Artículo 10º: Establécese que el "Registro Público de Entidades que reciben Transferencias, Subvenciones o Donaciones de la Municipalidad de Quillota", deberá adaptarse a las normas e instrucciones que dicte el Ministerio de Hacienda, con la finalidad de uniformar las bases de datos a nivel nacional.

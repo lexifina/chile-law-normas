@@ -1,0 +1,1 @@
+Artículo 8º: A partir del 1º enero de 2004, los funcionarios que autoricen la entrega de recursos municipales a entidades no inscritas en el "Registro Público de Entidades que reciben Transferencias, Subvenciones o Donaciones de la Municipalidad de Quillota", quedarán sujetos a que se haga efectiva su responsabilidad administrativa.
