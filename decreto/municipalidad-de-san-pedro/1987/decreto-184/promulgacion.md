@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones municipales, regístrese, cúmplase y archívese.- Germán Moyano González, Alcalde de San Pedro.- María Patricia Orozco Araos, Secretaria Municipal.
