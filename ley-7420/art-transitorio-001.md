@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS 1-3} Artículo 1.o El cargo de Médico-Jefe, grado 6°, de la Oficina de Aguas Termo-Minerales de la Dirección General de Sanidad, tendrá el grado y renta de Jefe de Departamento, grado 2° de la presente ley.
