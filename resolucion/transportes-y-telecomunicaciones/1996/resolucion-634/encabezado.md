@@ -1,0 +1,4 @@
+PROHIBE CIRCULACION DE VEHICULOS MOTORIZADOS POR LA RUTA 68 EN DIAS Y HORARIOS QUE INDICA
+Núm. 634 exenta.- Santiago, 12 de septiembre de 1996.- Visto: Lo dispuesto en la Ley N° 18.059 y en el artículo N° 118 de la Ley N° 18.290, de Tránsito.
+Considerando: El Fax N° 7666/96 de la Subdirección de Mantenimiento, Dirección de Vialidad, Dirección General de Obras Públicas, Ministerio de Obras Públicas y el Oficio N° 42/96 de la Oficina de Coordinación de Carabineros de Chile ante el Ministerio de Transportes y Telecomunicaciones, en los cuales se solicita autorización para suspender parcialmente el tránsito de vehículos motorizados por la Ruta 68, con motivo del masivo desplazamiento que se produce a causa de las Fiestas Patrias, para dar mayor seguridad a los usuarios de la vía;
+R e s u e l v o:
