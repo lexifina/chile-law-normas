@@ -1,0 +1,8 @@
+LLAMA A LICITACION PUBLICA DE ENTIDADES AUDITORAS PARA LA APLICACION DE LA LEY 19.713
+Núm. 1.390.- Valparaíso, 24 de diciembre de 2002.- Vistos: El D.S. Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892 y sus modificaciones, Ley General de Pesca y Acuicultura; el D.F.L. Nº 5 de 1983 del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 520 de 1996 de la Contraloría General de la República; artículo 10º de la ley Nº 19.713 y lo dispuesto en el art. 1º numeral 5) de la ley Nº 19.849.
+Considerando
+Que, conforme a lo establecido en el artículo 10º de la ley Nº 19.713, los armadores pesqueros industriales o quienes éstos faculten, deberán entregar la información de captura por viaje de pesca a que se refiere el artículo 63 de la Ley General de Pesca y Acuicultura, certificada por una entidad auditora acreditada por el Servicio Nacional de Pesca.
+Que, conforme al inciso segundo del artículo 10º de la ley Nº 19.713, la forma, requisitos y condiciones de la certificación y acreditación de las entidades auditoras, serán establecidos por resolución del Servicio Nacional de Pesca.
+Que, la ley Nº 19.713 fue prorrogada por 10 años conforme a la ley Nº 19.849
+Que, se hace recomendable designar las empresas auditoras por medio del mecanismo de Licitación Pública, conforme a bases de licitación, que comprendan Bases Administrativas y Técnicas para acreditación de las entidades auditoras que efectuarán la certificación que señala el artículo 10º de la ley Nº 19.713.
+R e s u e l v o:
