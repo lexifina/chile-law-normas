@@ -1,0 +1,2 @@
+1°- Autorizase la circulación en días Sábados en la tarde, Domingos y festivos, del automóvil marca Peugeot 404, modelo 1977, motor N° 272.217, de propiedad del Instituto Nacional de Hidráulica, asignado al Director Ejecutivo de ese organismo, quedando, asimismo, autorizado para guardarse en sitios particulares, su área de acción se extiende a todo el territorio nacional.
+2°- Exímese de la obligación de llevar pintado el disco distintivo a que se refiere el articulo 3°, inciso 4°, del decreto ley N° 799, de 1974, al vehículo individualizado en el artículo anterior.
