@@ -1,0 +1,1 @@
+Artículo 28. Los perfiles geométricos viales, así como el ancho de sus calzadas y el diseño de sus empalmes, intersecciones, puentes y atraviesos, serán definidos en los respectivos proyectos de loteos, en planos seccionales o en estudios o proyectos de vialidad, según corresponda.
