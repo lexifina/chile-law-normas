@@ -1,0 +1,2 @@
+Artículo único.- Autorízase la reincorporación, por gracia, al servicio activo de Carabineros de Chile, en el empleo de Capitán de Sanidad (VII Categoría), al ex Médico 2º don Oscar Klein Kohn (rol Nº 43.971), quien ocupará la primera vacante que se produzca en el escalafón correspondiente.
+Se le ubicará en el respectivo escalafón en el último lugar de los de su grado, conforme a lo dispuesto en el artículo 30 del decreto con fuerza de ley Nº 2, de 1968, del Ministerio del Interior, y sus modificaciones posteriores.
