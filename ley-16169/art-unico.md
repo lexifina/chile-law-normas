@@ -1,0 +1,2 @@
+Artículo único.- Reconócense, por gracia, para todos los efectos legales, en la hoja de servicios de don Luis Pardo Gallo, seis años y diez meses servidos en la Escuela N.o 41 "José Cortés Brown" de Valparaíso, desde el 1.o de Marzo de 1933 hasta el 28 de Febrero de 1939 y en el Liceo "Juan Bosco" de Santiago, desde el 1.o de Marzo de 1939 hasta el 31 de Diciembre de 1939.
+El gasto que demande la aplicación de la presente ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
