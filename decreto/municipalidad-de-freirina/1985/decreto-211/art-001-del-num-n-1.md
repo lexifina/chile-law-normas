@@ -1,0 +1,1 @@
+Art. 1°.- La presente Ordenanza tiene por objeto regularizar la forma de cobro y el monto de los Derechos Municipales que deben pagar las personas naturales o jurídicas sean de Derechos Público o Privado, por las concesiones, permisos o servicios que obtenga de la Municipalidad.

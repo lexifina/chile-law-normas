@@ -1,0 +1,1 @@
+Art. 8°.- La presente Ordenanza empezará a regir desde la fecha de publicación en el Diario Oficial y su duración será indefinida, salvo cualquier modificación que se dicte para cambiar todo o parte de la presente Tasa de Valores.
