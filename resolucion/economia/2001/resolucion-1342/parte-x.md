@@ -1,0 +1,1 @@
+Por resolución Nº 1.342, de 20 de junio de 2001, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 95104036, presentada por RAMON ROBERTO CARDENAS BORQUEZ, para un centro de cultivo en Canal San Antonio, X Región.
