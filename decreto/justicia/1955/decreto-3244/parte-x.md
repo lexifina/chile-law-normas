@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sociedad Mutual Femenina con Montepío de las Fuerzas Armadas de Chile", con domicilio en Talcahuano.
+2.o Apruébanse los estatutos por los cuales ha de regirse la referida corporación, en los términos en que da testimonio la escritura pública otorgada ante el notario del departamento de Talcahuano, don Carlos Soffia Stuardo, con fecha quince de Enero de mil novecientos cincuenta y uno, complementada por la escritura pública otorgada ante el notario del mismo departamento don Daniel Brieba Soffia, con fecha dos de Marzo de mil novecientos cincuenta y cinco.
+3.o Se declara que queda prohibido el expendio de bebidas alcohólicas dentro del recinto social.
