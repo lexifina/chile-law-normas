@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais durante la guerra de la independencia por el coronel don Domingo de Torres, concédese a sus nietas doña Cristobalina i doña Rosa Amelia Torres Labarca derecho a disfrutar de la pension de montepío correspondiente al empleo de coronel.
