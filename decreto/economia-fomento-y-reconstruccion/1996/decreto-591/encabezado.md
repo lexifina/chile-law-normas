@@ -1,0 +1,2 @@
+OTORGA A LA SOCIEDAD AUSTRAL DE ELECTRICIDAD S.A. CONCESION DEFINITIVA DE SERVICIO PUBLICO DE DISTRIBUCION EN LAS COMUNAS DE ANCUD, CASTRO, QUEILEN, QUELLON, DALCAHUE Y QUEMCHI, DE LA X REGION DE LOS LAGOS Núm. 591.- Santiago, 14 de agosto de 1996.- Visto: Estos antecedentes y lo dispuesto en los artículos 11° y 28° del D.F.L. N° 1, de 1982, del Ministerio de Minería, y en la Ley N° 18.410.
+Decreto:
