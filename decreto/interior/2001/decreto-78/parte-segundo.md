@@ -1,0 +1,2 @@
+Artículo segundo: La ayuda mencionada será sacada del acopio de elementos de socorro que mantiene la Oficina Nacional de Emergencia del Ministerio del Interior, a la que se faculta para hacer la entrega de la donación antes referida.
+El costo de reposición de los elementos de socorro enviados por Onemi, y que ascienden a la suma de $32.750.000.-, como el financiamiento para el transporte serán asumidos por los Ministerios del Interior, de Relaciones Exteriores y de Defensa Nacional como se señala en el artículo primero.
