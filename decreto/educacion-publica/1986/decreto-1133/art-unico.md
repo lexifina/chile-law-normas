@@ -1,0 +1,1 @@
+Artículo único.- Desaféctase de la calidad de Monumento Histórico la Iglesia de Quilquico de la provincia de Chiloé, X Región de Los Lagos, calidad que le fue otorgada por decreto supremo de Educación Nº 1.750 de 1971.
