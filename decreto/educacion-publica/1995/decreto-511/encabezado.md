@@ -1,0 +1,7 @@
+APRUEBA EL REGLAMENTO PARA LA ASIGNACION DE FONDOS DESTINADOS A LA SUBVENCION DE INVESTIGADORES DE TRAYECTORIA DESTACADA
+Núm. 511.- Santiago, 17 de Julio de 1995.- Visto: Lo dispuesto en los artículos 24 y 32 N° 8 de la Constitución Política de la República de Chile; la Ley N° 19.356, Item 09-08-01-25-31-013, glosa 06, y el Decreto Supremo N° 20 de 1995, del Ministerio Secretaría General de la Presidencia y la Resolución N° 55 de 1992 de la Contraloría General de la República.
+C o n s i d e r a n d o:
+La decisión de la Presidencia de la República de contribuir directamente al desarrollo armónico de la actividad científica, para cuyo efecto se ha creado, mediante Decreto Supremo N° 20 de 1995, la Comisión Asesora Presidencial en Materias Científicas, entre cuyas funciones específicas se encuentran las de asesorar al Presidente de la República en la formulación de planes y acciones que estimulen el desarrollo de la ciencia, así como las medidas e instrumentos que sean adecuados para el perfeccionamiento de la institucionalidad científica.
+Que la Ley N° 19.356 de Presupuestos del Sector Público para el año 1995, consigna recursos para la subvención directa a las actividades de investigadores destacados, determinando en la glosa respectiva que la asignación de estos fondos estará a cargo de una comisión integrada por personalidades designadas por el Presidente de la República.
+Que resulta necesario fijar los criterios y el mecanismo de asignación de estos recursos, que la Ley de Presupuestos denomina Fondo de Liderazgo Científico.
+D e c r e t o:
