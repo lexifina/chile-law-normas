@@ -57,27 +57,3 @@ Aérea.
 Caso 3: Red de Baja Tensión Subterránea y Red de Alta Tensión
 Subterránea
 En el cuadro siguiente se muestra la aplicación tarifaria de cada caso:
-NOTA: Ver cuadro en Diario Oficial Nº 35.799 del día miércoles 25 de junio de 1997 pag. 6.
-Se entenderá que los denominadores (1S) y (1A) corresponden al área típica 1 subterránea y 1 aérea, respectivamente.
-Los factores de economías de escala para los casos 1 y 3 definidos anteriormente, serán los correspondientes al área 1S y para el caso 2 serán los correspondientes al área 1A, según se establece en el punto 7.2 y 7.3 del presente decreto.
-El cargo fijo que se aplique dependerá de si la opción tarifaria está definida en alta o baja tensión.
-Asimismo, de existir una solicitud fundada de un concesionario y previo informe técnico favorable de la Comisión Nacional de Energía, el Ministerio de Economía, Fomento y Reconstrucción podrá autorizar la aplicación de los casos anteriores a clientes ubicados en otras áreas de clasificación, y bajo las mismas condiciones descritas. En caso de ser acogida la solicitud, la empresa deberá avisar a los usuarios con 30 días de anticipación y además, publicar en un diario de circulación nacional con una anticipación mínima de 30 días, las tarifas resultantes y su lugar de aplicación.
-Cuando un tendido de distribución se canalice subterráneamente debido a la imposición de una disposición municipal, las tarifas subterráneas de los clientes beneficiados por dicha obra se mantendrán por el período de vigencia del presente decreto, independiente de modificaciones de las disposiciones que le dieron origen.
-Con treinta días de anticipación a la aplicación de las tarifas respectivas, los concesionarios deberán enviar a la Superintendencia de Electricidad y Combustibles el listado de las obras ejecutadas, una copia de la disposición municipal que les dio origen y la nómina de los clientes a los que se les aplicará la tarifa.
-5.5.2 Situación de Clientes a la Fecha de Publicación del Presente Decreto
-Los concesionarios de distribución podrán aplicar las tarifas descritas a los clientes ubicados en áreas de clasificación 1, que a la fecha de publicación del presente decreto eran abastecidos total o parcialmente por redes subterráneas según las condiciones que se establecen más adelante.
-Para este efecto estos clientes deberán ser clasificados según el tipo de alimentación que reciban en alta y baja tensión, la que puede ser aérea o subterránea de acuerdo a las siguientes condiciones :
-Condición de Clasificación Clientes de Alta Tensión de Distribución
-El cliente será clasificado como alimentado por redes de alta tensión subterráneas si el alimentador de alta tensión de distribución que lo abastece se encuentra canalizado subterráneamente en más de un 50% de su longitud total.
-Si no se cumple esta condición el cliente será clasificado como alimentado por redes de alta tensión aéreas.
-Condición de Clasificación Clientes Baja Tensión
-Condición AT :
-El cliente será clasificado como alimentado por redes de alta tensión subterráneas si el alimentador de alta tensión de distribución que abastece al transformador de distribución asociado al cliente, se encuentra canalizado subterráneamente en más de un 50% de su longitud total.
-Si no se cumple esta condición, el cliente será clasificado como alimentado por redes de alta tensión aéreas.
-Condición BT :
-El cliente será clasificado como alimentado por redes de baja tensión subterráneas si se cumplen simultáneamente las siguientes dos condiciones :
-i) La red de distribución de baja tensión que lo abastece es subterránea en el punto de conexión con el empalme del cliente y la red BT está completamente canalizada en forma subterránea en el frontis de la propiedad del cliente.
-ii) El transformador de distribución asociado al cliente es subterráneo.
-Si no se cumplen esta condiciones, cliente será clasificado como alimentado por redes de baja tensión aéreas.
-A los nuevos clientes que con posterioridad a la fecha de publicación de este decreto se conecten a las redes que cumplan las condiciones descritas en este punto, se les aplicará la tarifa que corresponda de acuerdo a las mismas condiciones anteriores.
-En el plazo de tres meses a partir de la fecha de publicación del presente decreto, las empresas concesionarias deberán informar a la Superintendencia de Electricidad y Combustibles la nómina de los alimentadores de alta tensión que a esta misma fecha cumplen con la condición de estar canalizados subterráneamente en más de un 50% de su longitud total, así como el listado de clientes que cumplen las condiciones de estar alimentados total o parcialmente en forma subterránea. Este envío de información se hará según el formato de solicitud de información que la Superintendencia defina para este efecto.
