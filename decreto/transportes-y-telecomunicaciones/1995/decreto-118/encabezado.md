@@ -1,0 +1,7 @@
+AUTORIZA CIRCULACION DE VEHICULO EN LOS TERMINOS QUE
+SEÑALA Y SU USO PRIVATIVO
+Núm. 118 exento.- Santiago, 12 de Septiembre de 1995.-
+_______________________________________________________
+| NOTA: VER DIARIO OFICIAL N° 35.283 DE 04 DE |
+| OCTUBRE DE 1995, PAGINA 11. |
+|_____________________________________________________|
