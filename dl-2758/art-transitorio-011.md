@@ -1,1 +1,0 @@
-Artículo 11.- Corresponderá al Ministerio de Economía, Fomento y Reconstrucción, fijar la primera fecha de negociación para las empresas en que el Estado tenga aportes, participación o representación, o para sus establecimientos, en su caso, y el plazo mínimo de duración del correspondiente contrato colectivo que se celebre.
