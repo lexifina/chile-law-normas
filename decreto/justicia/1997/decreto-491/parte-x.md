@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Polo Huelquén", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de octubre de 1996 y 5 de mayo de 1997, otorgadas ante los Notarios Públicos de Santiago, don Juan Ricardo San Martín Urrejola y don Iván Torrealba Acevedo, respectivamente.
