@@ -1,13 +1,6 @@
 Artículo 12º: Los permisos y servicios que se señalan más adelante pagarán los siguientes derechos:
-1. Obtención y renovación de licencia de
-conducir, se cancela de acuerdo a lo
-establecido en el Art. 41 Nº 6, letra a)
-y b) de la Ley de Rentas Municipales,
-modificándose el valor los meses de
-Enero y Julio de cada año, con su
-correspondiente corrección monetaria).
-a) De vehículos motorizados, setecientos
-pesos.
+1. Obtención y renovación de licencia de conducir, se cancela de acuerdo a lo establecido en el Art. 41 Nº 6, letra a) y b) de la Ley de Rentas Municipales, modificándose el valor los meses de Enero y Julio de cada año, con su correspondiente corrección monetaria).
+a) De vehículos motorizados, setecientos pesos.
 b) De otros vehículos, ciento veinte pesos.
 2. Duplicado de permiso de circulación,
 por pérdida, extravío o deterioro 0,10 UTM.
@@ -36,8 +29,8 @@ sin perjuicio del valor de la señal 0,15 UTM.
 12. Ampliación de clase, fuera de fecha
 de control de licencia de conductor 0,4 UTM
 13. Cobro por una sola vez, por suministro
-e instalación de señal de tránsito
-2 UTM (Incluye poste y placa).
+e instalación de señal de tránsito 2 UTM
+(Incluye poste y placa).
 14. Permiso para cuidadores de vehículos
 en la vía pública, anual 0,12 UTM
 15. Control de licencias de conductor cada
@@ -117,8 +110,15 @@ A1, A2, A3,A4 o A5 0,5 UTM
 39. Ampliación a más de una clase a la vez,
 dentro de fecha de control
 A1, A2, A3, A4 o A5 0,55 UTM
-40. Control cuatrianual clases A1, A2, A3,
-A4 y A5 0,4 UTM
+40. Control cuatrianual clases
+A1, A2, A3, A4 y A5 0,4 UTM
+- Control trianual clases A1, A2, A3, A4, 0,3 UTM
+- Control bianual clases A1, A2, A3, A4, A5 0,2 UTM
+- Control anual clases A1, A2, A3, A4, A5 0,1 UTM
+- Control semestral clases
+A1, A2, A3, A4, A5 0,05 UTM
+- Control trimestral clases
+A1, A2, A3, A4, A5 0,03 UTM
 41. Cuestionario base exámenes teóricos
 clases A1 y A2 (obtenidos antes del
 08 de marzo de 1997), A1, A2, A3, A4,
