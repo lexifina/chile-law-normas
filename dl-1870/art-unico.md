@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo sobre Cooperación en el Campo de los Usos Pacíficos de la Energía Nuclear, entre la República de Chile y la República Argentina, suscrito en Santiago de Chile el 13 de Noviembre de 1976.
