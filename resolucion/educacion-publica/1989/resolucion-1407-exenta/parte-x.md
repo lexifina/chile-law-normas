@@ -1,0 +1,1 @@
+Por Resolución Exenta No. 1.407 de fecha 11 de mayo de 1989 de la Subsecretaria de Educación Pública, se aprobaron las adecuaciones introducidas al plan y programas de estudio de la carrera Contabilidad y Auditoría del Centro de Formación Técnica Instituto Nacional de Estudios Superiores de Santiago, las que podrán aplicarse a contar del año 1989.
