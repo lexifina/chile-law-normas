@@ -1,0 +1,1 @@
+Artículo 10°- Los interesados deberán dar aviso al Servicio, por escrito, de la plantación, replante, trasplante y arranque de viñas, antes del 31 de Diciembre del año en que los hubieren efectuado. Dicho aviso contendrá las menciones e informaciones que determine el reglamento.
