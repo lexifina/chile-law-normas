@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se declara que los delitos a que se refiere el número 3.° del artículo 26 de la Constitucion Política son aquellos a que se aplica, conforme a las disposiciones del Código Penal, la inhabilitacion temporal o perpétua para algun cargo u oficio público.
