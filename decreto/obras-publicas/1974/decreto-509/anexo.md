@@ -1,0 +1,12 @@
+Cursa con alcance el decreto Nº 509, de 1974, del Ministerio de Obras Públicas y Transportes
+Nº 68.603.- Santiago, 20 de Septiembre de 1974.
+Esta Contraloría General ha dado curso al decreto del rubro, que aprueba el Reglamento Orgánico y de Funcionamiento de la Dirección General de Metro, porque en su concepto se conforma con las disposiciones legales que le sirven de fundamento. No obstante, entiende que las facultades entregadas a esta Dirección por los artículos 1º, inciso 2º; 2º, letra a), y 9º,inciso 2º, del documento en estudio, son sin perjuicio de lo dispuesto en los Planos Reguladores Comunales, Intercomunales o Interprovinciales y de las funciones y atribuciones que corresponden a las Municipalidades y a otros Servicios dentro de sus respectivas órbitas de competencia.
+Asimismo, considera que las expropiaciones referidas en el artículo 1º, inciso 2º, deben efectuarse por la Fiscalía del Ministerio de Obras Públicas a propuesta del Director General de Metro, conforme se indica en el artículo 7º, letra s).
+En torno a la atribución contenida en la letra e) del artículo 7º estima que, pese a su tenor literal, ella no encierra el ejercicio de una potestad reglamentaria propiamente tal, sino que su intención no es otra que la de permitir la dictación de normas de carácter técnico interno para la correcta aplicación de las leyes y reglamentos que digan relación con los objetivos de la Dirección General de Metro.
+Respecto del artículo 18, letra f), supone que los proyectos o construcciones específicas deben estar vinculados con los objetivos de la Dirección General de Metro.
+En relación con el artículo 29, considera que el desempeño mediante cometido de servicio de la función de Delegado Metropolitano, reviste las características de una destinación, atendida la forma en que se deberá cumplir.
+Finalmente, entiende que el artículo 31 está referido a trabajos nocturnos y en días festivos, que son los únicos que dan derecho a pago de horas extraordinarias, en conformidad con el DFL. Nº 338, de 1960, en relación con los artículos 5º y 30 del decreto ley Nº 249.
+Con los alcances indicados se cursa el decreto Nº 509, de 1974, del Ministerio de Obras Públicas y Transportes.
+Transcríbase a los Departamentos de la Vivienda y Urbanismo y Obras Públicas y Transportes, de toma de razón y registro, y al Subdepartamento de Municipalidades.
+Dios guarde a US.- Héctor Humeres M., Contralor General de la República.
+Al señor Ministro de Obras Públicas y Transportes Presente
