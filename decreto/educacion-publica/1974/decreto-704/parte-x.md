@@ -1,0 +1,7 @@
+1º- Agrégase a continuación del inciso 3º del
+artículo 138 del decreto supremo Nº 6.234, de 1929, modificado por el decreto supremo Nº 12.450, de 1959, de Educación, los siguientes nuevos:
+La Dirección de Bibliotecas, Archivos y Museos podrá cobrar entrada a los actos de extensión cultural que se realicen tanto en la Biblioteca Nacional como en los Museos y otros servicios dependientes, en Santiago y provincias.
+El valor de la entrada, que consistirá en una suma módica, destinada a costear los gastos de extensión cultural, será fijado por el Director. En el caso de los Museos y otros servicios dependientes, tal fijación la hará a propuesta del Conservador del respectivo establecimiento.
+Los fondos provenientes de la cesión del Salón Auditorium y de la Sala de Exposiciones de la Biblioteca Nacional, y del valor de las entradas a los actos de extensión cultural que se realicen en esta última, serán depositados en una cuenta bancaria fiscal, de la cual podrá girar la Dirección para pagar gastos de conservación y habilitación de dichos locales y los de extensión cultural de la Biblioteca Nacional.
+Los Museos y demás servicios dependientes depositarán estos fondos como entradas propias y podrán girarlos e invertirlos con autorización de la Dirección, en conformidad con la ley 7.079 y sus modificaciones posteriores.
+2º- Derógase el Inc. 4º del artículo 138 del decreto supremo Nº 6.234, de 1929.
