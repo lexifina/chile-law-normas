@@ -1,6 +1,0 @@
-Por resolución No. 649, de 16 de Mayo de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Francisco Gerardo Almonacid Villegas, R.U.T. No. 8.878.536-3, domiciliado en la ciudad de Puerto Montt, calle Antihual No. 1285, Villa Antihual, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el Estero Cholhue de Isla Huar, Comuna de Calbuco, Provincia de Llanquihue, X Región, en un área de 3.000 m2. Las coordenadas geograficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2083 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice: A Latitud: 41° 39' 49,00" S Longitud: 72° 58' 37,00" W
-Vértice: B Latitud: 41° 39' 49,00" S Longitud: 72° 58' 30,00" W
-Vértice: C Latitud: 41° 39' 50,00" S Longitud: 72° 58' 37,00" W
-Vértice: D Latitud: 41° 39' 50,00" S Longitud: 72° 58' 30,00" W
-El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
