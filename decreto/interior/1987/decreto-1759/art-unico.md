@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo 2º, Decreto Supremo Nº 877, de 1987, de Interior, en el sentido que el segundo apellido de la persona nombrada Ministro de Estado en la Cartera de Educación Pública, es Molinari y no Molinare como se señala en el Decreto que se modifica.
