@@ -1,0 +1,1 @@
+Artículo 20°.- Tratándose de compromisos de los afiliados por deudas contraídas en razón de convenios suscritos con empresas comerciales o de servicios, el Consejo Administrativo podrá exigir la constitución de la garantía de uno o más deudores solidarios, u otras, de acuerdo al monto, plazo y demás condiciones del compromiso.
