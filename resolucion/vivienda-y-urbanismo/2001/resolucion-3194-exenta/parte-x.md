@@ -1,0 +1,1 @@
+1º.- Modifícase la resolución exenta Nº 2.367, modificada por resolución exenta Nº 2.606, ambas de este Ministerio, de 2001, en el sentido de reemplazar en su número 6º resolutivo, las fechas establecidas para el "período de postulación" respectivo, el que en definitiva se extenderá "desde el 13 de septiembre de 2001 hasta el 20 de noviembre de 2001, ambas fechas inclusive".
