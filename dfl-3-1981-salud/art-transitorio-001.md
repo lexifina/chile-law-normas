@@ -1,1 +1,0 @@
-Artículo primero.- Facúltase al Director del Fondo Nacional de Salud para que no obstante lo dispuesto en el artículo 4° de esta ley, califique en forma discrecional durante un período de 3 años, contados desde la entrada en vigencia de esta ley, la procedencia de los registros que se le soliciten.
