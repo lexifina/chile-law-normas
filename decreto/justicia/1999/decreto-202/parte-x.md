@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Integral de los ex-Mineros de Schwager'', la cual podrá usar también el nombre de ''O.N.G. de ex-Mineros de Schwager'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 229, con fecha 9 de noviembre de 1998, ante el Notario Público de Lota, doña Mariana Abuter Game.
