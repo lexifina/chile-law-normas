@@ -1,0 +1,3 @@
+Apruébanse los Estatutos de las Organizaciones Funcionales que indica:
+- Centro Juvenil "Monte Olimpo", Unidad Vecinal No. 41, Comuna de Renca, Expediente 8152, Región Metropolitana. - Centro de Madres "Renacimiento", Unidad Vecinal No. 4, Comuna de Pudahuel, Expediente 8153, Región Metropolitana. - Centro de Madres "Amor y Paz", Unidad Vecinal No. 19, Comuna de Pudahuel, Expediente 8154, Región Metropolitana. - Club Deportivo "O'Higgins", Unidad Vecinal No. 4, Comuna de San Bernardo, Expediente 8156, Región Metropolitana. - Club Deportivo Cultural "Los Carolinos", Unidad Vecinal No. 12-A, Comuna de San Bernardo, Expediente 8157, Región Metropolitana.
+Inscríbase en los registros correspondientes.
