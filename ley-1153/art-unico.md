@@ -1,0 +1,1 @@
+Artículo único.- Concédese a doña Cármen Puga, hija del capitán de la Independencia, don José María Puga, el goce de la pensión de montepío respectivo, de la que disfrutará con arreglo a la lei de montepío militar.
