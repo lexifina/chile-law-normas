@@ -1,0 +1,1 @@
+Artículo sexto. En los Departamentos en que no haya juez especial del Trabajo ni juez de letras de Mayor Cuantía, el Juzgado del Trabajo será desempeñado por el juez de letras de Menor Cuantía y si tampoco lo hubiere, por el intendente o gobernador respectivo que tendrá como secretario al que lo sea de la Intendencia o Gobernación.

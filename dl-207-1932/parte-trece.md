@@ -1,0 +1,1 @@
+Artículo trece. Este decreto regirá desde el 1.o de Junio del presente año, salvo en cuanto a la nueva jurisdicción que se fija para el Tribunal de Alzada de Concepción, la que regirá para las apelaciones que se interpongan desde el 15 de Julio próximo.
