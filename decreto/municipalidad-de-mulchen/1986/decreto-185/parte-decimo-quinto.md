@@ -1,0 +1,1 @@
+Artículo décimo quinto: Las infracciones a la Ley de Rentas Municipales y la presente Ordenanza serán castigadas con una multa no inferior al 50% de la Unidad Tributaria Mensual ni superior a tres Unidades Tributarias Mensuales.

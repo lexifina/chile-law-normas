@@ -1,0 +1,1 @@
+Artículo séptimo: Los pagos realizados en virtud del convenio a que se refiere el artículo anterior se considerarán como abono a la deuda, en conformidad a las normas del artículo 50 del Código Tributario y sus modificaciones.
