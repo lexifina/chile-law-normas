@@ -1,0 +1,1 @@
+1°.- Tratándose de primera etapa de viviendas progresivas emplazadas en las Regiones XI y XII, el monto del subsidio habitacional para esta etapa, a que se refiere la letra b) del artículo 16 del DS No. 140 (V. y U.), de 1990, ascenderá al equivalente a 150 Unidades de Fomento, siendo la diferencia, en que se incluye ahorro y crédito hipotecario, de cargo del beneficiario.
