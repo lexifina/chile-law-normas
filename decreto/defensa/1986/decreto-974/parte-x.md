@@ -1,0 +1,1 @@
+Suprímase en el inciso 1° del artículo 21° del Reglamento de Títulos Profesionales y Permisos de Embarco de Oficiales de la Marina Mercante y de Naves Especiales, aprobado por Decreto Supremo (M) No. 680, de 17 de Julio de 1985, la frase final "ni postular al Escalafón de Prácticos de la Armada Nacional", reemplazando la coma (,) que la antecede por un punto (.).
