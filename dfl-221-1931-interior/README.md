@@ -1,6 +1,6 @@
 # DFL 221: NAVEGACION AEREA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5096&idVersion=1931-05-30>
-- Date: 1931-05-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de mayo de 1931 (1931-05-30); publicada en el Diario Oficial el 30 de mayo de 1931, promulgada el 15 de mayo de 1931)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5096&idVersion=1990-02-08>
+- Date: 1990-02-08 (LeyChile (BCN), versión «Última Versión» vigente desde el 8 de febrero de 1990 (1990-02-08))
 - Text layer: html
 - Units: 93
