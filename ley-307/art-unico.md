@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir, durante el presente año, hasta la cantidad de veintidos mil setecientos ochenta i dos pesos setenta i siete centavos en el pago de las pensiones decretadas por el Ministerio de Marina i que no figuran en el anexo correspondiente al presupuesto del ramo para 1895.
