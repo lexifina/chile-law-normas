@@ -1,0 +1,2 @@
+Artículo 2.1.14. Lo dispuesto en el artículo 2.1.7. será igualmente aplicable en la confección de Planes Seccionales y en la fijación y modificación de Límites Urbanos de centros poblados que no cuenten con Plan Regulador Comunal.
+Para estos efectos, el informe de la Secretaría Regional Ministerial de Agricultura, a que alude el artículo 53 de la Ley General de Urbanismo y Construcciones, deberá recabarse por la Municipalidad con antelación a la remisión del proyecto respectivo al Consejo de Desarrollo Comunal para su aprobación.

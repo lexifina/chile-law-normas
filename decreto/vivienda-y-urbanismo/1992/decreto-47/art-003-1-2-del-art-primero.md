@@ -1,0 +1,1 @@
+Artículo 3.1.2. Subdivisión del suelo es la gestión que tiene por objeto dividir un predio en lotes, sin que el propietario esté obligado a urbanizar por ser suficientes las obras de urbanización existentes.

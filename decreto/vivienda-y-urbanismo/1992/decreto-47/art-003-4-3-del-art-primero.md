@@ -1,0 +1,1 @@
+Artículo 3.4.3. Se entenderá que una subdivisión ha sido recepcionada, cuando el Director de Obras Municipales estampe sobre el plano del proyecto presentado a su consideración, su aprobación a la subdivisión propuesta, y además, señale en forma expresa, su autorización para transferir el dominio de los lotes resultantes.

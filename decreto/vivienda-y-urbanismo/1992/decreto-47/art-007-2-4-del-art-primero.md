@@ -1,0 +1,1 @@
+Artículo 7.2.4. En las áreas de extensión urbana que permitan la aglomeración de 300 o más viviendas económicas, se requerirá la aprobación previa de un Plan Seccional que defina la localización del equipamiento del nivel de barrio o superior que corresponda, y demás condiciones técnico-urbanísticas del área.

@@ -1,0 +1,2 @@
+Artículo 2.7.9. Los Municipios, a través de los Planes Reguladores Comunales o Seccionales, podrán establecer en cada caso, como obligatorias para una calle, plaza o avenida, o para una cierta extensión de ésta, la adopción de determinado estilo en las fachadas y altura correlativa de piso en los edificios, con el fin de obtener un efecto armónico con el conjunto de la edificación.
+Esta misma medida podrá imponerse cuando un lote de terreno sea de menor ancho de 10 m y quede comprendido entre edificios ya construidos, a cuya arquitectura debe armonizar la del nuevo edificio.

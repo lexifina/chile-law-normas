@@ -1,0 +1,1 @@
+Artículo 2.1.12. En caso que los trabajos complementarios contemplados en un instrumento de planificación territorial emanaren de un servicio estatal o de una entidad de otra naturaleza, deberá dejarse constancia del documento que aprobó el trabajo.

@@ -1,0 +1,2 @@
+Artículo 7.2.1. Las viviendas económicas deberán cumplir con las normas sobre trazados viales, uso de suelo, zonificación, densidad y condiciones de subdivisión predial, y demás normas que se establecen en los instrumentos de planificación territorial respectivos.
+Las viviendas económicas no podrán emplazarse en zonas de restricción y de riesgo identificadas como tales en los instrumentos de planificación territorial respectivos.

@@ -1,0 +1,1 @@
+Artículo 4.9.10. Todo establecimiento que suministre comidas a sus huéspedes deberá contar con un recinto destinado a cocina de superficie equivalente a 1,50 m2 por cada uno de los primeros 20 dormitorios, más 1 m2 por cada cinco habitaciones suplementarias o fracción de esta cifra. La superficie mínima de la cocina será de 20 m2.

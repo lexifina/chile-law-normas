@@ -1,0 +1,15 @@
+Artículo 2.6.6. Para aplicar la calificación de Conjunto Armónico, el agrupamiento de construcciones que lo componen, deberá cumplir con alguna de las siguientes condiciones:
+1. De uso:
+a) Que estén destinados a equipamiento de escala nacional, regional, intercomunal o comunal de servicios de utilidad pública, tales como, establecimientos hospitalarios, de educación, culto, cultura.
+La calificación correspondiente será efectuada por la Secretaría Regional Ministerial de Vivienda y Urbanismo, en forma previa a la respectiva autorización municipal del proyecto.
+b) Que conformen conjuntos de viviendas con construcción simultánea, emplazados en terrenos de una superficie no inferior a 1 ha y que contemplen, como parte del conjunto, áreas verdes y equipamiento, tales como, plazas, jardines, juegos infantiles, con un estándar no inferior a 10 m² por unidad de vivienda.
+Las superficies indicadas se imputarán a los estándares de cesión de terrenos exigidos para el caso de crecimiento urbano por densificación en el artículo 2.2.2. de esta Ordenanza.
+2. De localización:
+Que las construcciones que se proyecten estén ubicadas en el entorno inmediato de influencia de un monumento nacional. Esta condición se podrá aplicar sólo cuando ya exista un instrumento de planificación territorial y las construcciones se emplacen en terrenos que deslinden o enfrenten un monumento nacional.
+En este caso, las condiciones arquitectónicas de las construcciones serán aprobadas por el Consejo de Monumentos Nacionales, previo informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo, antes de la aprobación municipal de rigor.
+3. De dimensión:
+Que las construcciones estén destinadas a acogerse a la Ley de Propiedad Horizontal y se emplacen en un terreno de superficie igual o superior a 2500 m², cuyo frente sea igual o superior a 50 m. El terreno además, deberá enfrentar vías estructurantes del instrumento de planificación territorial, o alternativamente, vías de un ancho no inferior a 25 m entre líneas oficiales. En el primer piso o planta a nivel de calle, deberá contemplarse un área no inferior al 10% de la superficie del terreno, destinada a espacios peatonales de uso público fácilmente accesibles.
+En el caso que el conjunto consulte viviendas, deberá proveerse un mínimo de 10 m² por unidad de vivienda como parte del conjunto, destinada a áreas verdes, tales como, jardines, plazas, juegos infantiles, adicionales a la superficie indicada en el inciso anterior. La provisión de estas áreas podrá resolverse a nivel de terreno o en otro plano que indique el proyecto.
+Las superficies indicadas se imputarán a los estándares de cesión de terreno exigidos para el caso de crecimiento urbano por densificación en el artículo 2.2.2. de esta Ordenanza.
+4. De ampliación:
+Que las construcciones complementen un Conjunto Armónico ya existente o en construcción en el mismo predio, siempre que se mantenga el cumplimiento de las disposiciones específicas para la tipología correspondiente.

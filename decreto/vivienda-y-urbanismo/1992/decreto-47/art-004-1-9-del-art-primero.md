@@ -1,0 +1,1 @@
+Artículo 4.1.9. Las Direcciones de Obras Municipales podrán dar permiso de edificación, y otorgar la recepción final de las construcciones, siempre que se cumplan los requisitos establecidos en las disposiciones a que se refiere el artículo anterior, correspondiéndole a las autoridades de salud controlar su aplicación desde el momento en que se haga uso de los edificios.

@@ -1,0 +1,2 @@
+Artículo 5.6.1. Las disposiciones de este Capítulo no se aplican a las construcciones que puedan quedar sometidas a la acción de cargas extraordinarias o de fuerzas repetidas o vibratorias. Los temblores no están considerados, para este efecto, como cargas repetidas vibratorias. Las dimensiones de las diversas partes constitutivas de tales construcciones, deberán justificarse por el cálculo.
+Las disposiciones de este capítulo solamente podrán aplicarse a construcciones de uno y dos pisos.

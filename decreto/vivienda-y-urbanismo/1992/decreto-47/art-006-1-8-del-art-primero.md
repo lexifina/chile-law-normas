@@ -1,0 +1,1 @@
+Artículo 6.1.8. En edificios de 3 o más pisos, los revestimientos de pasillos, escaleras y vestíbulos de acceso o distribución deberán ser de material no combustible, cuando su espesor sea superior a 1 mm.

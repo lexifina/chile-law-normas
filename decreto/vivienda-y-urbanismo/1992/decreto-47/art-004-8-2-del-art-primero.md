@@ -1,0 +1,1 @@
+Artículo 4.8.2. Los locales destinados a piscinas se regirán por las disposiciones contenidas en el D.S. N° 327, de 1977, del Ministerio de Salud, normado conforme a las disposiciones del Código Sanitario.

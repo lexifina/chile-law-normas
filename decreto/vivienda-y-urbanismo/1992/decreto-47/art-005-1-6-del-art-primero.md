@@ -1,0 +1,1 @@
+Artículo 5.1.6. Cuando se trate de obras o de instalaciones que requieran la aprobación o intervención de otras reparticiones públicas, será obligación del interesado acompañar la autorización o los certificados de factibilidad de dación del servicio que corresponda otorgado por la institución competente.

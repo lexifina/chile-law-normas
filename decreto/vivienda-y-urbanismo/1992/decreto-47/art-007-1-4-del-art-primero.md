@@ -1,0 +1,3 @@
+Artículo 7.1.4. Las viviendas sociales serán tasadas por el Director de Obras Municipales respectivo, considerando la suma de los siguientes factores:
+1. El valor del terreno, que será el del avalúo fiscal del inmueble, vigente a la fecha de la solicitud del permiso.
+2. El valor de construcción de la vivienda, según el proyecto presentado, que se evaluará conforme a la tabla de costos unitarios a que se refiere el artículo 127 de la Ley General de Urbanismo y Construcciones. Para ello, el Ministerio de Vivienda y Urbanismo elaborará dicha tabla y sus reajustes trimestrales, de acuerdo con las tablas de valores bases de construcción utilizadas por el Servicio de Impuestos Internos, excluyendo los factores relativos a clasificación comunal

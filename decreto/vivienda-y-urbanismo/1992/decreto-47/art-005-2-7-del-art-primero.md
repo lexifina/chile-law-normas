@@ -1,0 +1,2 @@
+Artículo 5.2.7. Ningún edificio podrá habitarse antes de que se haya efectuado la inspección final.
+Sin embargo, la Dirección de Obras Municipales podrá autorizar que se habite parte de un edificio, siempre que no existan inconvenientes, habida consideración a la naturaleza de las construcciones, las condiciones climáticas locales, la estación del año y otras circunstancias influyentes desde el punto de vista higiénico.

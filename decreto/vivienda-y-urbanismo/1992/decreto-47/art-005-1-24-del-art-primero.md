@@ -1,0 +1,1 @@
+Artículo 5.1.24. Todo profesional competente vinculado a una obra de construcción o urbanización, estará obligado a responder las observaciones que al respecto le sean formuladas por el Director de Obras Municipales.

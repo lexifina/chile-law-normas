@@ -1,0 +1,1 @@
+Artículo 3.4.5. En igual forma que la reglamentada en el artículo anterior se entenderán por recibidos los nuevos barrios y poblaciones; la apertura de nuevas calles de tránsito público en subdivisiones o loteos existentes y las demás gestiones que conlleven crecimiento de la densidad de ocupación de suelo que requiera de la ejecución de obras de urbanización.

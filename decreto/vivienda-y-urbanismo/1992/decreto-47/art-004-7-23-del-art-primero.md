@@ -1,0 +1,1 @@
+Artículo 4.7.23. Las salas destinadas a los espectadores estarán provistas de dispositivos eficaces o de instalaciones mecánicas de ventilaciones y de calefacción, proyectadas en consideración a las condiciones climáticas locales.

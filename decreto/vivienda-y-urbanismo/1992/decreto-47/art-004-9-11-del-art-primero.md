@@ -1,0 +1,1 @@
+Artículo 4.9.11. Las cocinas deberán estar provistas de dispositivos de ventilación natural o artificial eficaces; el pavimento y zócalo, hasta una altura mínima de 1,40 m deben ser impermeables y el resto de las superficies de muros y el cielo, pintados al óleo u otro material lavable.

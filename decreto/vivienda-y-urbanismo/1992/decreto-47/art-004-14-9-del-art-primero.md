@@ -1,0 +1,1 @@
+Artículo 4.14.9. Ningún establecimiento industrial podrá establecer faenas en subterráneos o pisos bajo el nivel de las calles, a menos que los locales correspondientes cumplan con las condiciones establecidas para los locales habitables en el Título 4 Capítulo 1 y 3 de esta Ordenanza.

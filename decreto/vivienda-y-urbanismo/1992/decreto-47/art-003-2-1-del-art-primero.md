@@ -1,0 +1,1 @@
+Artículo 3.2.1. Las obras de urbanización, deberán ajustarse estrictamente a los planos, especificaciones técnicas y demás antecedentes aprobados tanto por los servicios, empresas u organismos técnicos competentes como por la Dirección de Obras Municipales respectiva.

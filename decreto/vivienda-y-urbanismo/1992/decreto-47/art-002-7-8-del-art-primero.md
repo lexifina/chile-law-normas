@@ -1,0 +1,1 @@
+Artículo 2.7.8. Los Municipios, a través de los Planes Reguladores Comunales o Seccionales, podrán establecer características arquitectónicas determinadas para los edificios particulares que se construyan con frente a monumentos, edificios, vías o sitios públicos importantes.

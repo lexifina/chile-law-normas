@@ -1,0 +1,2 @@
+Artículo 5.1.17. El Director de Obras resolverá las solicitudes que se presenten a su consideración en el plazo máximo de 15 días hábiles, a menos que la Ley General de Urbanismo y Construcciones o la presente Ordenanza fijen otro plazo para casos específicos.
+Deberá poner en conocimiento del interesado, por escrito, la totalidad de las observaciones que hubiere merecido el proyecto formulado y que deban ser atendidas antes de concederse el permiso.

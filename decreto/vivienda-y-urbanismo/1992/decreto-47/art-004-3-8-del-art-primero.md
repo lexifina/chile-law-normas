@@ -1,0 +1,1 @@
+Artículo 4.3.8. En todo edificio de 7 o más pisos y en los de menor altura cuya superficie edificada supere los 3.000 m2, se deberá instalar un sistema automático que permita detectar oportunamente cualquier principio de incendio y un sistema de alarma que permita, en caso de emergencia, alertar a los usuarios en forma progresiva y zonificada según convenga.

@@ -1,0 +1,1 @@
+Artículo 2.5.3. En las esquinas de las calles y pasajes que determine el Plan Regulador Comunal, los muros de fachada o cierros ubicados en la línea oficial formarán ochavos perpendiculares a la bisectriz del ángulo que forme la línea oficial.

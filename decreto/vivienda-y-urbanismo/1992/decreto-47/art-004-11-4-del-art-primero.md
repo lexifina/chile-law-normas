@@ -1,0 +1,1 @@
+Artículo 4.11.4. El almacenamiento de combustible se dispondrá en estanques subterráneos y el suministro se hará por medio de bombas que conduzcan el combustible directamente al estanque o depósito de los vehículos, y el aceite se almacenará en local separado.
