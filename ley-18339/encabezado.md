@@ -1,0 +1,2 @@
+REBAJA PORCENTAJE DE REDUCCION ESTABLECIDO EN EL DECRETO LEY N° 3.551, DE 1981, PARA EL MINISTERIO DE SALUD Y SUS ORGANISMOS Y SERVICIOS DEPENDIENTES La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
