@@ -1,0 +1,6 @@
+OFICIALIZA NOMINACION DE LOS MIEMBROS TITULARES Y SUPLENTES DEL CONSEJO NACIONAL DE PESCA EN REPRESENTACION DE LAS ORGANIZACIONES GREMIALES DEL SECTOR LABORAL
+Núm. 161.- Santiago, 22 de marzo de 2001.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los DS Nº 334 de 1992, Nº 280 del 2000 y Nº 71 del 1001, todos del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 2249 del 2000, de la Subsecretaría de Pesca; el Informe de Cómputos del Sector Laboral elaborado por la Comisión Asesora del Subsecretario de Pesca, contenido en memorándum Nº 038 de 12 de enero del 2001; la ley Nº 10.336.
+Considerando:
+Que el artículo 146 de la Ley General de Pesca y Acuicultura dispone que el Presidente de la República deberá oficializar la nominación definitiva de los miembros titulares y suplentes del Consejo Nacional de Pesca.
+Que se ha evacuado el Informe de Cómputos relativo a las nominaciones de los representantes de las organizaciones gremiales del sector laboral legalmente constituidas.
+D e c r e t o:
