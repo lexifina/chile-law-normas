@@ -1,0 +1,1 @@
+Anótese, comuníquese al Señor Intendente de la Séptima Región del Maule, publíquese en el Diario Oficial de la República de Chile, infórmese a todos los Departamentos Municipales y Archívese.- Adolfo E. Valenzuela Díaz, Alcalde.- Manuel E. Rosales Ferrada, Secretario Municipal.
