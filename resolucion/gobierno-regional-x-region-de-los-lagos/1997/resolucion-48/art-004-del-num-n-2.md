@@ -1,0 +1,1 @@
+Artículo 4°: En conformidad a la Ley General de Urbanismo y Construcciones, correponderá a la Dirección de Obras Municipales de Calbuco la responsabilidad en la aplicación de las normas de la presente Ordenanza y a la Secretaría Regional Ministerial de Vivienda y Urbanismo X Región la supervigilancia de su cumplimiento y la interpretación técnica de ellas.
