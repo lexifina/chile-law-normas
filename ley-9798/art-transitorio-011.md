@@ -1,0 +1,1 @@
+Artículo 11. En la Municipalidad de Santiago serán considerados como técnicos los funcionarios que desempeñan actualmente las Jefaturas de Servicios y asisten en este carácter al Consejo de Jefes de Oficina, en conformidad a lo dispuesto en el artículo 14 de la Ley sobre Estatuto de los Empleados Municipales.
