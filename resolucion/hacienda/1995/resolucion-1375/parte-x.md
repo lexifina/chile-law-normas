@@ -1,2 +1,0 @@
-Desígnase al Abogado grado 6° EU., de la Planta de Directivos, don Fernando Aníbal Pinto Miranda, Rut.
-8.386.170-3, para que desempeñe la función de Abogado Provincial de Santiago, con competencia en las comunas comprendidas en el territorio jurisdiccional de la sede Santiago Oriente de la Tesorería Regional Metropolitana, esto es en las comunas de Providencia, Vitacura, Lo Barnechea, Las Condes, Ñuñoa, La Reina, Macul, Peñalolén y La Florida.
