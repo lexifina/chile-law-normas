@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 267, del 16 de mayo de 2000, de esta Intendencia Regional, en el sentido de dejar establecido que la rifa autorizada por la resolución que se modifica, se efectuará el domingo 5 de noviembre del año en curso.
