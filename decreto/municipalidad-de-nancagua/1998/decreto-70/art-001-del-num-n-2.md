@@ -1,0 +1,1 @@
+Art. 1º La presente ordenanza tiene por objeto regular el monto y cobro de los Derechos Municipales, que deben pagar las personas naturales y/o jurídicas, sean de derecho público o privado por permisos, concesiones o servicios que obtengan de la Municipalidad de Nancagua.
