@@ -1,0 +1,5 @@
+Artículo único: Modificase el Decreto Supremo N° 170/85, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, como sigue:
+1.- Agrégase al artículo 14° el siguiente inciso segundo:
+"Tratándose de una solicitud de registro de nuevo domicilio o de duplicado de una licencia, presentada ante una municipalidad distinta de la que otorgó la licencia primitiva, aquella requerirá de esta última copia de todos los antecedentes que obren en la carpeta del titular. Igual procedimiento se seguirá con ocasión de los exámenes a que se refiere el artículo 18° de la ley N° 18.290, o de una solicitud de cambio de clase de la licencia, si ésta presenta indicios de haber sido falsificada o adulterada."
+2.- Reemplázase el inciso primero del artículo 15° por el siguiente:
+"Además de lo señalado en el artículo 13° del presente decreto, los Departamentos de Tránsito y Transporte Público deberán mantener un archivo sobre la base de carpetas individuales, una por cada persona que hubiere solicitado ahí su licencia.".
