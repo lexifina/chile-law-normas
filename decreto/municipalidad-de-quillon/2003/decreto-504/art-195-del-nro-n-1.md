@@ -1,0 +1,1 @@
+ARTICULO Nº 195 - Excepcionalmente, en casos en que el estudiante se encuentre interno, la beca podrá consistir en aporte en especie, esto es, una canasta de útiles escolares y/o de aseo, cuya especificación realizará para cada período académico el comité, de acuerdo al número de beneficiarios y los recursos que se dispongan.

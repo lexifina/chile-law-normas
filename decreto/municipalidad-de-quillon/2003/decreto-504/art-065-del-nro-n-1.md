@@ -1,0 +1,1 @@
+ARTICULO Nº 65.- Con el Informe favorable de la Dirección de Obras Municipales el Alcalde dictará el Decreto Alcaldicio que otorga el correspondiente Permiso precario, el que se notificará al solicitante de conformidad lo disponen las normas sobre Notificación de resoluciones Municipales.

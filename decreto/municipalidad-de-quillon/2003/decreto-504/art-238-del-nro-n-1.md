@@ -1,0 +1,1 @@
+ARTICULO Nº 238.- Los proyectos inmobiliarios de más 5 viviendas deberán tener autorización de la Dirección de Obras Municipales para depositar la basura en contenedores que cumplan con las normas sanitarias vigentes y se cuenten con los vehículos adecuados para su transporte al vertedero de basuras.

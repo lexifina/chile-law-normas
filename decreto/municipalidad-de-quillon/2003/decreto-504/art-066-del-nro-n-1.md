@@ -1,0 +1,1 @@
+ARTICULO Nº 66.- Practicada la notificación de la respectiva Resolución Alcaldicia, los beneficiarios dispondrán de un plazo de 120 días para instalar el cierro y el sistema de comunicación propuesto. Vencido este plazo, deberán solicitar por escrito a la Dirección de Obras la recepción de los mismos.

@@ -1,0 +1,1 @@
+ARTICULO Nº 126.- Toda persona natural o jurídica, que posea un permiso o concesión para extraer áridos dentro los límites de la Comuna se encuentra obligada a pagar la totalidad de los Derechos Municipales relativos a Patente y a extracción de áridos de Bienes nacionales de Uso Público.

@@ -1,0 +1,2 @@
+ARTICULO Nº 107.- La acumulación, tratamiento y disposición final de residuos industriales, deberán contar con la autorización sanitaria.
+Para los efectos de la presente Ordenanza se entenderá por Residuo Industrial todo aquel residuo sólido o líquido de éstos, provenientes de los procesos industriales y que por sus características físicas, químicas o microbiológicas no pueden asimilarse a los residuos sólidos municipales.
