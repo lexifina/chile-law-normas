@@ -1,0 +1,1 @@
+Artículo 2.o Fíjase a los empleados de los oficios referidos un plazo de noventa días, contado desde la fecha de vigencia de la presente ley, para que hagan la declaración de renta conformándose a los aumentos que se contemplan en esta ley.
