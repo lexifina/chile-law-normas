@@ -1,0 +1,1 @@
+Osvaldo Hiriart Rodríguez, Alcalde.
