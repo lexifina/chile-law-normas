@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo Básico entre el Gobierno de la República de Chile y el Instituto Interamericano de Cooperación para la Agricultura, sobre Relaciones Institucionales, Privilegios e Inmunidades, suscrito en Santiago el 23 de enero de 1991.
