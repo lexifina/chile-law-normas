@@ -1,0 +1,3 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los Estatutos de las siguientes Juntas de Vecinos:
+-"Población Nogales Norte", U.V. No. 22 (ex 12), de la Comuna de Estación Central, (Ex - comuna de Santiago), 4ta. Agrupación, aprobada por Decreto Supremo de Interior No. 70, de 1970, y publicada en el Diario Oficial No. 27635 de 1970, Exp. 196/70, Región Metropolitana.
+-"Cherquenco" (ex - Llaima), Unidad Vecinal 5, (ex-7), de la Comuna de Vilcún, aprobada por Decreto Supremo de Interior No. 1.218, de 1977 y publicada en el Diario Oficial No. 29.952, de 1978, Exp. 1.386/77, IX Región.
