@@ -1,0 +1,1 @@
+Artículo 23: Los usuarios podrán utilizar los servicios de internet por un tiempo máximo de 50 minutos, para realizar sus trabajos e investigaciones, estando bajo la supervisión del encargado de la sala.

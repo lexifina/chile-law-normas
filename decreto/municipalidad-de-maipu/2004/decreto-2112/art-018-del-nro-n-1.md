@@ -1,0 +1,1 @@
+Artículo 18: El socio que extravíe o dañe un ejemplar del material bibliográfico o audivisual deberá reemplazarlo por un ejemplar similar en el plazo de un mes, contado desde que se haya producido el siniestro. Su incumplimiento le hará perder su calidad de socio.

@@ -1,0 +1,1 @@
+Artículo 16: Se excluye del préstamo a domicilio el material de referencia, esto es, enciclopedias, diccionarios, atlas, almanaques, anuarios, directorios, entre otros. El uso de este material bibliográfico se limitará solamente a la consulta en sala.
