@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese. Sergio Antonio Gálvez Aravena, Alcalde.- Beatriz Caro Monsalve, Secretaria Municipal.- Transcríbase a quien corresponda para conocimiento y y fines.- Beatriz del C. Caro Monsalve, Secretaria Municipal.
