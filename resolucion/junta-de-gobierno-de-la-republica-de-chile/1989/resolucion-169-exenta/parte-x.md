@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Jorge José Prado Aránguiz a contar del 01 de abril de 1989 al cargo de Consultor de la Tercera Comisión legislativa, para el cual fue designado mediante resolución número 148 exenta, de 24 de noviembre de 1988.
