@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio de Turismo y Tránsito de Pasajeros, sus Equipajes y Vehículos, entre la República de Chile y la República del Paraguay, suscrito en Asunción, Paraguay, el 16 de Diciembre de 1976.
