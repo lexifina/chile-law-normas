@@ -1,0 +1,1 @@
+Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por el doctor Roberto Hojman Guiñerman, al nombramiento como Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación de S.E. el Presidente de la República, nombramiento que fue designado por decreto supremo Nº138 de 1999, del Ministerio de Minería.
