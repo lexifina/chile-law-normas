@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a don Hugolino Muñoz, ex-preceptor de la escuela número 3 de San Fernando, una pension anual de novecientos pesos ($ 900), en vez de la jubilacion de que actualmente disfruta en virtud del decreto número 1,667, de 8 de agosto de 1896.
