@@ -1,0 +1,1 @@
+Artículo transitorio. Los fondos que se hayan acumulado por la aplicación del artículo 4.o de la ley N.o 11,867 pasarán a incrementar la cuenta especial a que se refiere el artículo 6.o de dicho cuerpo legal".
