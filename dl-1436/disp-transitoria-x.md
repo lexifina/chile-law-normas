@@ -1,0 +1,1 @@
+Artículo transitorio.- La Junta de Desarrollo Industrial de Bío-Bío, Malleco y Cautín conservará su personalidad jurídica para el solo efecto de donar y transferir los terrenos a la I. Municipalidad de Freire, conforme a la autorización que se da por este decreto ley, aunque se produzca su extinción, de acuerdo con lo prevenido en el decreto ley Nº 575, de 1974.
