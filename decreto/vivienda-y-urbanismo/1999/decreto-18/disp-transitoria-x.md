@@ -1,0 +1,2 @@
+Artículo transitorio.- La modificación al D.S. Nº 235 (V.y U.), de 1985, contenida en el presente decreto, regirá a partir de su publicación en el Diario Oficial y no se aplicará a convenios celebrados antes de esa fecha, los que continuarán rigiéndose por las disposiciones vigentes al momento de su suscripción.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco dias.
