@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase la Convención que establece un Consejo de Cooperación Aduanera adoptada en Bruselas el 15 de diciembre de 1950; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
