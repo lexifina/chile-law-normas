@@ -1,0 +1,1 @@
+"Apruébase la Ordenanza Local y el Plano Regulador de Puerto Saavedra contenido en los planos N.o 2318, y 2192-A de la Corporación de la Vivienda, conforme a los documentos que sirven de antecedentes al presente decreto."
