@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia de la XI Región Aysén, Gobernación Provincia General Carrera, publíquese en el Diario Oficial, comuníquese y transcríbase a todas las unidades municipales y archívese.- José Armando Godoy Bórquez, Alcalde (S).- Ercira Yáñez Inostroza,Secretaria Municipal (S).
