@@ -1,0 +1,3 @@
+DISPONE QUE LAS PERSONAS QUE SE DESEMPEÑEN COMO CARGADORES EN LAS FERIAS Y MERCADOS ESTARAN AFECTAS AL SERVICIO DE SEGURO SOCIAL
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:

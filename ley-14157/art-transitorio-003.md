@@ -1,0 +1,1 @@
+Artículo 3.o Las Municipalidades, dentro del plazo de sesenta días, deberán proceder a matricular a los cargadores, de acuerdo con el Reglamento que cada Municipalidad dicte. Tendrán derecho preferente para matricularse los que desempeñen actualmente funciones de cargadores."
