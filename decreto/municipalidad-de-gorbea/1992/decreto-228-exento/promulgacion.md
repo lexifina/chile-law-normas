@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase a todas las unidades municipales y a la Intendencia de la IX Región, publíquese en el Diario Oficial de la República y archívese.- Emilio Jaramillo Laurent, Alcalde.- Mario Navarrete Massi, Secretario Municipal.
