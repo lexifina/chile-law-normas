@@ -1,0 +1,3 @@
+ARTICULO 17.- Edificación y cambios de destino en Predios Existentes: Los proyectos de construcción, reconstrucción, reparación, alteración y ampliación que se emplacen en predios existentes que no cumplan con las superficies y frentes mínimos establecidos en esta Ordenanza, se aprobarán dándose cumplimiento a las demás normas que se establecen en ella.
+Esta excepción no regirá para las actividades productivas de todo tipo, excepto servicios artesanales, usos que deberán cumplir con las exigencias que para ello se establezcan en cada zona.
+Los cambios de destino de la edificación existente, solo podrá autorizarse previo cumplimiento de lo dispuesto en los arts. 57, 58 , 59 y 60, de la Ley General de Urbanismo y Construcciones.

@@ -1,0 +1,1 @@
+ARTICULO 31- Los perfiles geométricos viales, así como el ancho de sus calzadas, el diseño de sus empalmes, cruces a nivel y demás elementos viales, serán definidos en los respectivos proyectos de loteos, en seccionales o en estudios o proyectos de pavimentación, según corresponda, debiendo contar con la aprobación del Servicio de Vivienda y Urbanización.

@@ -1,0 +1,1 @@
+ARTICULO 12 .- Condiciones de Seguridad contra Incendios: Todo edificio deberá cumplir con las normas mínimas de seguridad contra incendios establecidas en el Título 4 Capítulo 3, "De las condiciones de Seguridad contra Incendio", de la Ordenanza General de Urbanismo y Construcciones D.S. 75 (V y U), de 2001 y sus modificaciones por D.S. 217 de 2001.

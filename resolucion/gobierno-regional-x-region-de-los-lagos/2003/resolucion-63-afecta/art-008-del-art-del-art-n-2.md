@@ -1,0 +1,1 @@
+ARTICULO 8 .- Rasantes y Distanciamientos: Se aplicará lo establecido en el Título 2 Capítulo 6, Artículo 2.6.3.- de la Ordenanza General de Urbanismo y Construcciones D.S. 75 (V. y U.) de 2001 y sus modificaciones.
