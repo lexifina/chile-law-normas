@@ -1,0 +1,3 @@
+NOMBRA A DON FERNANDO GABRIEL JOHNSON DURAN SECRETARIO REGIONAL MINISTERIAL DE LA XI REGION
+Núm. 108.- Santiago, 20 de junio de 2003.- Visto: Artículos Nos 3º, 7º, 14º, 81º letra e) y 82º de la ley Nº 18.834; art. 19º de la ley Nº 19.185; artículo 61º de la ley Nº 19.175; DFL Nº 1/18.834, de 1990, de Economía; lo dispuesto en el artículo 62 del decreto supremo del Ministerio del Interior Nº291, de 20 de marzo de 1993, que fija el texto refundido de la ley Nº 19.175, sobre Gobierno y Administración Regional; ord. Nº 32/1.362 de 2003, de Mideplan; resolución Nº520 de 1996, modificada por la resolución Nº117 de 2001, ambas de la Contraloría General de la República y antecedentes que se acompañan,
+D e c r e t o:
