@@ -1,0 +1,1 @@
+Artículo 15º: Se rechazarán las postulaciones de aquellos proyectos que las normativas y leyes vigentes no permitan ejecutar, cuyo costo exceda a los recursos disponibles asignados o que no sean compatibles con planes y políticas municipales.

@@ -1,0 +1,1 @@
+Artículo 20º: Las organizaciones seleccionadas deberán utilizar los fondos entregados por el Municipio única y exclusivamente para financiar los ítems indicados en el proyecto, de acuerdo al desgloce de la ficha técnica aprobada por la Municipalidad.
