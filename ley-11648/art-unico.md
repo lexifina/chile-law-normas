@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Rosa Molina viuda de Mardones y a doña Rosa Mardones Molina, viuda e hija soltera, respectivamente, del ex Guardián de la Policía de Bulnes, don Joel Mardones Romero, una pensión de un mil quinientos pesos ($ 1.500) mensuales, de la que disfrutarán con derecho de acrecer.
+El gasto que significa la aplicación de esta ley se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda.
