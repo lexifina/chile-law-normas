@@ -1,0 +1,1 @@
+Artículo segundo: La pensión de gracia que se concede a la menor, se pagará hasta que ésta cumpla 18 ó 24 años de edad, siendo requisito indispensable para su cobro que al comienzo de cada año lectivo acredite ser alumna de un plantel educacional.
