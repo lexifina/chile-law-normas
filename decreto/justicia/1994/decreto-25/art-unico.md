@@ -1,0 +1,1 @@
+Artículo único: Reajústanse, a contar del 1° de febrero de 1994, en 12,2% las multas expresadas en pesos que corresponde aplicar a los Juzgados de Policía Local, debiendo aproximarse su monto a la centena.
