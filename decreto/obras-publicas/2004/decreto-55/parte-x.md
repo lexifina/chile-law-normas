@@ -1,0 +1,1 @@
+Apruébase la reforma de estatutos de la Junta de Vigilancia de la Segunda Sección del Río Cachapoal y sus Afluentes, domiciliada en la comuna de Doñihue, provincia de Cachapoal, Sexta Región, en la forma que da cuenta la escritura pública otorgada ante el Notario Público de Rancagua, don Ernesto Montoya Peredo, de fecha 15 de octubre de 2003.
