@@ -1,0 +1,3 @@
+1° Agrégase el siguiente inciso segundo al N° 4 del Decreto N° 1.009, de 1978, del Ministerio de Hacienda;
+"Las autorizaciones a que se refiere el N° 1 regir n para los contratos de sociedad y los pactos y convenios complementarios, entre los socios, que la Corporación de Fomento de la Producción celebre para el desarrollo de proyectos en el país con participación mayoritaria de inversionistas extranjeros, así como también para los contratos que esas sociedades celebren con la citada Corporación.".
+2° Esta norma regir mientras se encuentren vigentes las disposiciones del Decreto N° 1.009, de 1978, del Ministerio de Hacienda.
