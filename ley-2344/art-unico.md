@@ -1,0 +1,1 @@
+"Artículo único.- En atención a los servicios prestados al pais por don Fanor Velasco, se concede, por gracia, a su señora viuda, hijos menores de edad e hijas solteras, una pensión de cuatro mil pesos ($ 4,000) anuales, de la cual gozarán en conformidad a la lei de montepío militar."
