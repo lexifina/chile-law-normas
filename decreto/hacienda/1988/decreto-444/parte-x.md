@@ -1,0 +1,3 @@
+1. Otórgase el Patrocinio del Gobierno a la Feria Internacional Marítima de Valparaíso, Fimar 88, organizada por la Corporación para el Desarrollo de la V Región a efectuarse en el Centro de Exposiciones de Valparaíso entre los días 01 y 12 de Octubre de 1988.
+2. Habilítase como recinto ferial para el funcionamiento de la mencionada Feria el Centro de Exposiciones a que se refiere el Decreto No. 6.964, de 17 de Diciembre de 1985, de la I. Municipalidad de Valparaíso.
+3. La Feria señalada gozará de las exenciones de impuestos fiscales y municipales de conformidad a lo dispuesto en la Ley No. 11.534.
