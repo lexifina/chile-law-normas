@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, comuníquese a Intendencia XIIa. Región "Magallanes y Antártica Chilena", Gobernación Provincial de Tierra del Fuego, Contraloría Regional de Magallanes y Departamentos Municipales, y una vez hecho, archívese.- Gloria Chartier Astudillo, Alcalde.- María I. Castillo Peruzovic, Secretaria Municipal.
