@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 19 de Octubre de 1987, inclusive, la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones en el área territoríal definida en el Decreto Alcaldicio No. 0131, de 19 de Enero de 1987, de la I. Municipalidad de Pudahuel, en los términos en él establecidos.
