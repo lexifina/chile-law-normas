@@ -1,0 +1,1 @@
+Artículo 2º.- Los incentivos, que a la fecha de publicación del presente reglamento se encontraren en proceso de postulación o pendientes de pago, continuarán tramitándose de acuerdo a las normas del decreto supremo Nº 24, a que se refiere el artículo anterior.
