@@ -1,0 +1,1 @@
+Artículo único transitorio: Este Reglamento Especial empezará a regir a contar del período de desempeño funcionario que se inicia el 1º de septiembre de 2002, para todo el personal de planta y a contrata de la Dirección Nacional de Fronteras y Límites del Estado.
