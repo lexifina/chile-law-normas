@@ -1,0 +1,3 @@
+1.- Autorízase, provisoriamente, por un plazo de 6 meses, el funcionamiento del inmueble ubicado en Camino a Rinconada Nº 5750, de la comuna de Maipú, de propiedad de la Asociación Gremial de Transporte de Pasajeros Maipú Cerrillos Villa Olímpica, para uso de terminal de buses de los servicios licitados 212, 333, 381 y 668 de responsabilidad de la Soc. de Transportes Los Halcones S.A.
+2.- La administración de este terminal corresponderá a la Soc. de Transportes Los Halcones S.A.
+3.- Esta autorización entrará en vigencia a partir de la fecha de publicación de la presente resolución en el Diario Oficial.
