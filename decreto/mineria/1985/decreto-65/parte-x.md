@@ -1,0 +1,1 @@
+Otórgase el Auspicio y el Patrocinio Oficial de Gobierno al "Simposio de Geología de los Andes y su relación con los recursos minerales y energéticos" a realizarse en Santiago, entre los días 11 y 15 de Noviembre próximo, ambas fechas inclusive.
