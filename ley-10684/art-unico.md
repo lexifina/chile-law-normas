@@ -1,0 +1,1 @@
+Artículo único. Prorrógase por el plazo de cinco años, a contar desde el 8 de Septiembre de 1952, la liberación del impuesto de embarque y desembarque establecida por la ley N.o 9,668, para el cemento nacional que se destine a la exportación.
