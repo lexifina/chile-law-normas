@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, al sarjento mayor graduado, don Mateo Bravo Rivera, retirado con veintidos años once meses veintisiete dias de servicios, el abono de tres dias que le faltan para completar veintitres años.
