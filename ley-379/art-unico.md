@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a las Sociedades de Beneficencia i Socorros Mútuos de Iquique "Fratellanza Italiana" el permiso requerido por el artículo 556 del Código Civil, para que pueda conservar por treinta años el bien raiz que tiene adquirido en dicha ciudad, ubicado en la calle de Tarapacá.
