@@ -1,0 +1,1 @@
+Modifícase decreto supremo del Ministerio de Justicia Nº 667, de 6 de julio de 1998, en el sentido de establecer que el número de R.U.N. de don Raúl Antonio Zárate Marisio es 5.009.479-0 y no 5.966.024-1, como se indicó en dicho decreto.
