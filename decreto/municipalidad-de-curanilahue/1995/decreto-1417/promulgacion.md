@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República, transcríbase a Intendencia Región del Biobío, dése copia al Juzgado de Polícia Local, 4ta. Comisaría de Carabineros de Curanilahue y Departamentos Municipales.- Fermín Fierro Luengo, Alcalde.- Aldo E. Sanhueza Aguayo, Secretario Municipal.
