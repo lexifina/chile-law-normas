@@ -1,0 +1,8 @@
+DISPONE LA REESTRUCTURACION Y FUNCIONES DE LA SUBSECRETARIA DEL TRABAJO
+Núm. 1.- Santiago 30 de Mayo de 1967.- Considerando:
+1°.- Que las funciones y atribuciones del actual Ministerio del Trabajo y Previsión Social están fijadas por el D.S. N° 7.912 de 30 de Noviembre de 1927 y por el D.F.L. N° 25 de 26 de Octubre de 1959 que en materias laborales se remite a aquél;
+2°.- Que según dichas disposiciones corresponden a la Subsecretaría del Trabajo todas las funciones que hasta ese momento desempeñaba el Ministerio del Trabajo;
+3°.- Que, por consiguiente, en conformidad a los mismos preceptos, todas las funciones laborales del actual Ministerio del Trabajo, y Previsión Social quedaron asignadas a la Subsecretaría del Trabajo, de igual modo que la administración general interna común a ambas Subsecretarías de Trabajo y Previsión;
+4°.- Que las funciones asignadas al Ministerio de Bienestar Social por el D.S. N° 7.912 de 30 de Noviembre de 1927, en cuanto dicen relación con asuntos del trabajo, revelan las circunstancias propias de la época en que fue dictado, siendo de impostergable necesidad hacer uso de las facultades concedidas por la ley 16.617, en sus artículos 168 y siguientes en orden a darle al Ministerio del Trabajo y Previsión Social, en todo cuanto dice relación con las funciones que hasta hoy se entregaban a la Subsecretaría del Trabajo, la estructura y funciones adecuadas a las actuales exigencias del mundo laboral, y
+Visto: lo dispuesto en el D.S. N° 7.912 de 30 de Noviembre de 1927, en el D.F.L. N° 25, de 26 de Octubre de 1959 y las facultades que me confieren los artículos 168, 169, 170 y 171 de la ley N° 16.617, de 31 de Enero de 1967,
+dicto el siguiente Decreto con fuerza de ley
