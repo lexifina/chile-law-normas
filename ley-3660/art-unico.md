@@ -1,0 +1,2 @@
+Artículo único.- Autorízase a la Junta de Beneficencia de Santiago para aumentar en dos millones quinientos mil pesos ($ 2.500,000) la hipoteca que grava a la Casa de Orates de Santiago a fin de destinar su producido a saldar los déficit de los establecimientos de beneficencia de esta capital.
+El servicio de esta deuda se atenderá con fondos fiscales que se consultarán anualmente en la Lei de Presupuestos en la cantidad necesaria para este objeto.
