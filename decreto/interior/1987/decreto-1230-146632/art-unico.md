@@ -1,0 +1,1 @@
+Artículo único.- Concédese el auspicio oficial del Supremo Gobierno a la "VIII Bienal Internacional de Arte Valparaíso 1987", organizada por la I. Municipalidad de Valparaíso y que será inaugurada el 13 de Noviembre del año en curso.
