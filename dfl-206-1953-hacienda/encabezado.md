@@ -1,0 +1,4 @@
+DISMINUYE A LAS CANTIDADES QUE SEÑALA LOS DERECHOS DE INTERNACION QUE GRAVAN LAS MERCADERIAS QUE DETALLA
+Núm. 206.- Santiago, 21 de Julio de 1953.- Teniendo presente que con motivo de la eliminación de los cambios preferenciales que se otorgaban para la importación de azúcar, parafina en pasta, té y yerba mate, los derechos e impuestos que gravan su internación, -cuyo monto guarda relación directa con el tipo de cambio-, deberán elevarse en la misma proporción en que dichos cambios han sido aumentados;
+Que estas mercaderías constituyen artículos de primera necesidad y es el propósito del Gobierno evitar nuevas alzas en sus actuales precios oficiales, y En uso de la facultad que me confiere la letra a) del artículo 12.o de la ley N.o 11,151, de 5 de Febrero de 1953, vengo en dictar el siguiente
+Decreto con fuerza de ley:
