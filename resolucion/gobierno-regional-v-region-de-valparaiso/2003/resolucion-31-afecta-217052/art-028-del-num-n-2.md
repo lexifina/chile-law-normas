@@ -1,0 +1,1 @@
+Artículo 28: Antes de evacuar el informe al que se refiere el artículo 58 de la Ley General de Urbanismo y Construcciones, el Director de Obras deberá comprobar que exista correspondencia con los usos de suelos permitidos, restringidos y prohibidos, que para cada zona establece esta ordenanza en el Capítulo IV.

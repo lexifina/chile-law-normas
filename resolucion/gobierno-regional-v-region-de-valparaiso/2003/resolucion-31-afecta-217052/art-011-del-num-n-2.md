@@ -1,0 +1,1 @@
+Artículo 11: Si como resultado de la subdivisión del suelo o de los proyectos de subdivisión, resultaren áreas verdes públicas de superficie inferior a 500 m2, éstas deberán concentrarse en un solo paño, o ubicarse colindantes a áreas verdes existentes o establecidas en el Plano Regulador.

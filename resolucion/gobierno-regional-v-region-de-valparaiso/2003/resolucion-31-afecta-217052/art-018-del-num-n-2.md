@@ -1,0 +1,1 @@
+Artículo 18: En lo que respecta a la aplicación de rasantes y distanciamientos, se estará a lo dispuesto en el art. 2.6.3 de la Ordenanza General de Urbanismo y Construcciones, sin perjuicio de aplicar aquellas normas específicas que se establecen en la presente ordenanza.
