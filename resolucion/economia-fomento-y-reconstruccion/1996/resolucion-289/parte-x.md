@@ -1,4 +1,0 @@
-Por Resolución N° 289, del 09 de Febrero de 1996, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA CHILESUR S.A., R.U.T. N° 96.565.200-0, para desarrollar actividades pesqueras extractivas, en virtud de lo dispuesto en la letra a) del numeral 1° de la Resolución N° 058, de 1995, de esta Subsecretaría.
-La interesada podrá operar la nave en construcción, en el litoral comprendido entre la V a VII y IX Regiones, donde podrá extraer, mediante cerco, el recurso hidrobiológico Jurel.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
-Déjase sin efecto la letra a) del numeral 1° de la Resolución N° 058, de 1995, de esta Subsecretaría, en virtud de lo dispuesto en la presente Resolución.
