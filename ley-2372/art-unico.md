@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a doña Ester, doña Elvira, doña Domitila, doña Pastorisa, doña Cármen i doña Ana Rosa Cruzat Fernández, nietas del coronel de la Independencia, don Santiago Fernández, una pension mensual de ciento veinte pesos, de que disfrutarán con arreglo a la lei de montepío militar.
