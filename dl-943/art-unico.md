@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese, a contar del 8 de Septiembre de 1974, los cobros de patentes del Nº 224, del Cuadro Anexo Nº 2, de la ley Nº 11.704, sobre Rentas Municipales, a las empresas de recepción o remisión de carga o transporte de pasajeros o mercaderías por tierra.
