@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno del Reino de Dinamarca, suscrito el 28 de mayo de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
