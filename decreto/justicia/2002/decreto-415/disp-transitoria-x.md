@@ -1,0 +1,2 @@
+Artículo Transitorio.- Los pasaportes ordinarios y documentos de viaje expedidos por el Servicio de Registro Civil e Identificación con anterioridad a la vigencia del presente decreto, mantendrán su validez hasta la fecha de vencimiento que en ellos se señale.
+Los documentos de viaje emitidos por el Servicio de Registro Civil e Identificación con anterioridad a la vigencia del presente decreto, no serán prorrogables en la forma establecida en el inciso 4º del artículo 11 del decreto Nº 1.010 de Justicia.
