@@ -1,0 +1,1 @@
+Artículo único: Renuévase a contar del 15 de julio de 2003, por un período de tres años, la designación como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear en representación del H. Consejo de Rectores de las Universidades Chilenas, al Ingeniero Juan Music Tomicic (RUT Nº 6.309.420-K).
