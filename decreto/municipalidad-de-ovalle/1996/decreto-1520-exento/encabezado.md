@@ -1,0 +1,3 @@
+DICTA ORDENANZA DE TERMINALES DE LOCO MOCION COLECTIVA NO URBANA
+Núm 1.520 exento.- Ovalle 30 de Julio de 1996.- Vistos: Lo dispuesto en la Ley 18.290 de Tránsito, el artículo 3° del Decreto Supremo N° 94 de 1984 y el Decreto Supremo N° 212 de 1992, ambos del Ministerio de Transportes y Telecomunicaciones, el acuerdo del Concejo Comunal de fecha 30 de Julio de 1996 y las facultades que me confiere la Ley N° 18.696, Orgánica de Municipalidades,
+se dicta la siguiente, Ordenanza Municipal de Terminales de Locomoción colectiva no urbana en general y de recintos habilitados para la locomoción colectiva rural.
