@@ -1,0 +1,1 @@
+Modifícase el decreto supremo N° 983, de 26 de Septiembre de 1984, de Interior, en el sentido de sustituir la frase final "hasta el 31 de Diciembre de 1984, inclusive", por "hasta el 30 de Abril de 1985, inclusive".
