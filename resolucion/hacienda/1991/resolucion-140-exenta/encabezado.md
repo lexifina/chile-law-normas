@@ -1,0 +1,2 @@
+DETERMINA FORMALIDADES QUE DEBERAN CUMPLIR LOS CONTRIBUYENTES PARA ACOGERSE A LOS BENEFICIOS ESTABLECIDOS EN LA LEY Nº 19.041
+Núm. 140, exenta.- Santiago, 20 de Febrero de 1991.- Vistos: Lo dispuesto en los artículos 2° No. 12° y 5° letra e) y n) del DFL No. 5 de 1963, del Ministerio de Hacienda, sobre Estatuto Orgánico del Servicio de Tesorerías, vengo en dictar las siguientes instrucciones, respecto de la forma en que los contribuyentes podrán acogerse a los beneficios establecidos en esta Ley.
