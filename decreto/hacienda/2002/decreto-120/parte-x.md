@@ -1,0 +1,1 @@
+Acéptase, a contar del 8 de febrero de 2002, la renuncia voluntaria presentada por don Alejandro Bell Jara, RUT Nº 3.835.932-0, a su cargo de Secretario Regional Ministerial de Hacienda, grado 4º de la Escala Unica de Sueldos, destinado en la I Región de Tarapacá.
