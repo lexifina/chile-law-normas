@@ -1,0 +1,1 @@
+Artículo único. Exclúyese al puerto de Valdivia de la enumeración del inciso primero del artículo 4° del D.F.L. N° 299, de 1960, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto (D.F.L.) N° 91, de 1978, del Ministerio de Transportes y Telecomunicaciones.
