@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO.- El beneficio que se concede a los asegurados por el presente decreto se entenderá formar parte integrante de los seguros ya pactados y actualmente vigentes, sin que para ello sea menester modificar los contratos ya celebrados. En estos casos la causal que de origen a la indemnización deberá haberse producido con posterioridad a la vigencia de este decreto.
