@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE CHILLAN PARA DONAR, A LA INSTITUCION QUE SEÑALA, PARTE DEL INMUEBLE DE SU PROPIEDAD QUE INDICA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
