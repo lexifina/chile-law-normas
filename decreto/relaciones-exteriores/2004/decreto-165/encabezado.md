@@ -1,0 +1,7 @@
+PROMULGA EL CUARTO PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA Nº 32 CON ECUADOR, POR EL CUAL SE MODIFICAN LAS CONDICIONES DE ACCESO AL MERCADO CHILENO PARA LAS EXPORTACIONES DEL ACEITE CRUDO DE PETROLEO DE ORIGEN ECUATORIANO
+Núm. 165.- Santiago, 22 de julio de 2004.- Vistos: El artículo 32, Nº17, y 50, Nº1, inciso segundo, de la Constitución Política de la República.
+Considerando:
+Que por decreto supremo Nº568, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 24 de agosto de 1981, fue promulgado el Tratado de Montevideo 1980, que creó la Asociación Latinoamericana de Integración (ALADI).
+Que la resolución Nº2, de 12 de agosto de 1980, del Consejo de Ministros de Relaciones Exteriores de ALADI, publicada en el Diario Oficial de 23 de febrero de 1981, estableció normas básicas y de procedimiento que regulan la celebración de Acuerdos de Alcance Parcial en las que no participa la totalidad de los miembros del Tratado de Montevideo 1980.
+Que con fecha 25 de junio de 2004 los Gobiernos de la República de Chile y de la República del Ecuador suscribieron, en la ciudad de Montevideo, el Cuarto Protocolo Adicional al Acuerdo de Complementación Económica Nº32, publicado en el Diario Oficial de 18 de mayo de 1995 , por el cual se modifican las condiciones de acceso al mercado chileno para las exportaciones del aceite crudo de petróleo de origen ecuatoriano.
+D e c r e t o:

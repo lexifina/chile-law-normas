@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Cuarto Protocolo Adicional al Acuerdo de Complementación Económica Nº32 con Ecuador, suscrito el 25 de junio de 2004, por el cual se modifican las condiciones de acceso al mercado chileno para las exportaciones del aceite de petróleo de origen ecuatoriano; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
