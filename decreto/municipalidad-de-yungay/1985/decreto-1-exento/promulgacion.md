@@ -1,0 +1,1 @@
+Anótese y transcríbase a los Departamentos Municipales, Intendencia Región del Bío Bío, publíquese en el Diario Oficial de la República para los efectos legales correspondientes y archívese.- Marta González Paublo, Alcalde.- Amelia del C. Viveros Fritz, Secretaria Municipal.
