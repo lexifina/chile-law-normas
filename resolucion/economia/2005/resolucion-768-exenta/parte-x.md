@@ -1,0 +1,7 @@
+1.- Desígnase como integrantes de la Comisión Evaluadora, para el proceso eleccionario de los integrantes de los Consejos Zonales de Pesca período 2005-2009, a los siguientes funcionarios:
+1. Sra. Dodani Araneda López, ingeniero pesquero, División de Desarrollo Pesquero, quien actuará como secretaria.
+2. Sr. Max Montoya Bing, ingeniero pesquero, Departamento de Análisis Sectorial.
+3. Sr. Germán Loyola Bastías, abogado, División Jurídica.
+2.- La Comisión antes señalada sesionará en la ciudad de Valparaíso a partir de la fecha de la presente resolución, actuará como evaluadora de las nominaciones presentadas e informará de las mismas al Subsecretario de Pesca.
+3.- Las organizaciones que presenten nominaciones tendrán derecho a designar un apoderado que las represente ante la Comisión Evaluadora. El apoderado podrá estar presente en el acto formal de apertura de los sobres de postulación, el cual se llevará a efecto el día miércoles 30 de marzo de 2005, a las 10:00 horas, en las dependencias de la Subsecretaría de Pesca, Bellavista Nº168, piso 19, Valparaíso.
+4.- La presente resolución podrá ser impugnada mediante la interposición de los recursos administrativos de reposición y jerárquico contemplados en el artículo 59 de la ley 19.880 y dentro del plazo de 5 días hábiles contados desde la respectiva notificación, sin perjuicio de la aclaración del acto dispuesta en el artículo 62 del citado cuerpo legal y de las demás acciones jurisdiccionales y recursos que correspondan de acuerdo a la normativa vigente.
