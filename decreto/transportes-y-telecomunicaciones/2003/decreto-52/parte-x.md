@@ -1,0 +1,1 @@
+Certifícase, por vencimiento del plazo, de conformidad al Nº4 del artículo 23º, de la Ley General de Telecomunicaciones, la extinción de la concesión de radiodifusión sonora en Mínima Cobertura, otorgada a la Ilustre Municipalidad de Lanco, para la comuna de Lanco, X Región, mediante el decreto Nº375 del 26.07.2000.
