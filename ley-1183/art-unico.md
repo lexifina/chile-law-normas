@@ -1,0 +1,2 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de once mil seiscientos pesos en la reparacion de la línea telegráfica de Curacautin a Villa Portales, en la instalacion inmediata del servicio telegráfico a traves del Canal de Chacao i en la instalacion del servicio en la nueva línea entre Punta Arenas i Punta Dungeness.
+Esta lei comenzará a rejir desde su publicacion en el Diario Oficial.
