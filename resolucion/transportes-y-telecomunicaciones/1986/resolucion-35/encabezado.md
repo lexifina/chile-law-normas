@@ -1,0 +1,3 @@
+DISPONE PROHIBICION DE FUMAR EN VEHICULOS DE LOCOMOCION COLECTIVA, E INSTALACION DE LETRERO CON ESAS CARACTERISTICAS
+Núm. 35.- Santiago, 21 de Abril de 1986.- Visto: El Decreto con Fuerza de Ley N° 279, de 1960; el Decreto Ley N° 557, de 1974; y la Ley N° 18.290,
+Resuelvo:
