@@ -1,0 +1,6 @@
+PROMULGA EL CONVENIO INTERNACIONAL SOBRE ARQUEO DE BUQUES Y SUS ANEXOS, ADOPTADO EN LONDRES, AñO 1969
+N° 22.-
+AUGUSTO PINOCHET UGARTE
+Presidente de la República de Chile
+POR CUANTO, la Conferencia Internacional convocada por la Organización Consultiva Marítima Intergubernamental adoptó en Londres, entre los días 27 de Marzo y 23 de Junio de 1969, el Convenio Internacional sobre Arqueo de Buques, 1969; su Anexo I: "Reglamento para la Determinación de los Arqueos Bruto y Neto de los Buques", con sus Apéndices 1 y 2, y su Anexo II: "Certificado Internacional de Arqueo, 1969", cuyo texto íntegro y exacto se acompaña.
+Y POR CUANTO, dicho Convenio ha sido aceptado por mí previa aprobación de la Honorable Junta de Gobierno, según consta en el Acuerdo adoptado con fecha 7 de Septiembre de 1982, y con fecha 22 de Noviembre de 1982 se depositó ante el Secretario General de la Organización Consultiva Marítima Intergubernamental el Instrumento de Adhesión respectivo con la reserva de que las enmiendas a que se refiere el artículo 18 del Convenio no obligarán a Chile sino una vez que haya dado cumplimiento al procedimiento interno que establece la Constitución Política de la República para aprobar los Tratados Internacionales.
