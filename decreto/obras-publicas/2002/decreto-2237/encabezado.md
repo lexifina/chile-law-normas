@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE
+Núm. 2.237.- Santiago, 17 de diciembre de 2002.- Vistos: Estos antecedentes: Oficios del Instituto Nacional de Normalización: Ref. 3000-0564-2002 de fecha 21 de agosto del 2002, Ref. 17436-300 de fecha 24/09/2001 y Ref. 3000-0761-02 de fecha 05/11/2002; Ord. Nº 575 de fecha 02/10/2002 de la Dirección General de Aguas; Ord. Nº 6.078 de fecha 26/11/2002 y Ord. Nº 829 de fecha 16/09/2002, de la Dirección Nacional de Obras Hidráulicas; Ord. Nº 795 de fecha 29/08/2002 de la Dirección Nacional de Arquitectura; Ord. Nº 2.947 de fecha 21/10/2002 de la Superintendencia de Servicios Sanitarios; y lo dispuesto en el decreto supremo del Ministerio del Interior Nº 654 de 1994,
+D e c r e t o
