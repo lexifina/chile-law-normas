@@ -1,0 +1,2 @@
+"Artículo único.- Reconócense, por gracia, para todos los efectos legales, en la Hoja de Servicio de don Ramiro González Allendes, 2 años, 3 meses y 27 días, servidos como Inspector a mérito en el Internado Nacional "Barros Arana", desde el 1º de Marzo de 1940, hasta el 28 de Septiembre de 1941 y desde el 1º de Abril de 1942, hasta el 31 de Diciembre de 1942, respectivamente.
+El gasto que demande la aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.".
