@@ -1,0 +1,1 @@
+Artículo único.- Desígnase al señor General Subdirector de Carabineros don Juan Bautista Alegría Valdés, en reemplazo del señor General Director de Carabineros don Rodolfo Stange Oelckers, como integrante de la Comisión Pro-Monumento al General don José Miguel Carrera Verdugo.
