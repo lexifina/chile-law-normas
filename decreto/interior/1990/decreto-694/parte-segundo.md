@@ -1,0 +1,1 @@
+Artículo Segundo: Déjase establecido que los terrenos municipales cuya transferencia gratuita al SERVIU IV Región se autoriza por el presente decreto, se destinarán a los programas de construcción de viviendas que ejecuta dicho Servicio para bajar el déficit habitacional que afecta a la comuna.
