@@ -1,0 +1,1 @@
+Artículo 6.o Las disposiciones sobre asignación familiar para choferes, que se consultan en el artículo 23 de la presente ley, empezarán a regir el 1.o de enero de 1943, y hasta ese momento continuarán en vigor las que regían antes de dictarse la presente ley.
