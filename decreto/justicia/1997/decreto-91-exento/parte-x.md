@@ -1,4 +1,6 @@
-Artículo único: Reajústase, a contar del 1º de marzo de 1996, en 6,6%, las multas expresadas en pesos a que se refieren los artículos 102, 201 y 206 de la ley Nº 18.290, fijándose su nuevo monto en las cantidades que a continuación se indican:
+Artículo único: Reajústase, a contar del 1º de marzo de 1997, en 6,6%, las multas expresadas en pesos a que
+se refieren los artículos 102, 201 y 206 de la ley D.O.
+Nº 18.290, fijándose su nuevo monto en las cantidades que a continuación se indican:
 Monto Anterior Monto Nuevo
 1.- Artículo 102 $ 167.300 178.300
 278.500 296.900
