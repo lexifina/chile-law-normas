@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres de la Escuela San Ignacio de Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 30, con fecha 17 de mayo de 1989, ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
