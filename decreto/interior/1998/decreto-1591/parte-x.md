@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar de esta fecha, como Ministro de Estado en la Cartera de Interior, al Señor Raúl Troncoso Castillo, (R.U.N. Nº 3.519.385-5)
+2.- El Sr. Troncoso Castillo deberá, por razones impostergables de buen servicio, asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto. Sus antecedentes personales se encuentran registrados en la Contraloría General de la República.
