@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de la Ancianidad y Salud (C.A.S.) Oro Viejo'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de diciembre de 1998 y 17 de junio de 1999, otorgadas ante el Notario Público de Santiago, don Eduardo Pinto Peralta.
