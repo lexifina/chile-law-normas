@@ -1,0 +1,1 @@
+Anótese, publíquese, comuníquese a la Intendencia Regional Sexta Región, a los Departamentos Municipales pertinentes y archívese.- Sylvia Aravena Derpich, Alcaldesa.- Oscar L. Fuentes Román, Secretario Municipal.
