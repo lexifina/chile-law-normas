@@ -1,1 +1,1 @@
-Artículo 1.4.5. Cuando se trate de obras o de instalaciones de servicios que requieran la aprobación o intervención de otras reparticiones públicas, será obligación del interesado acompañar la autorización o los certificados de factibilidad de dación del servicio que corresponda, otorgado por la institución competente.
+Artículo 1.4.5. Será obligación del interesado presentar los certificados de factibilidad de dación de servicios que en cada caso correspondan de acuerdo a esta Ordenanza.

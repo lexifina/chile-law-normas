@@ -1,4 +1,4 @@
-Artículo 5.3.2. Las edificaciones que no cuenten con proyecto de estructuras suscrito por un profesional competente tendrán las siguientes restricciones:
+Artículo 5.3.2. Las clases de construcción señaladas en el artículo anterior, salvo que el proyecto de estructuras señale otra cosa, tendrán las siguientes restricciones:
 Las construcciones Clase C no podrán tener más de 4 pisos, las losas de hormigón armado sólo podrán reemplazarse en el suelo del último piso de edificaciones de hasta 3 pisos y la altura libre de piso a cielo no podrá exceder de 5 m.
 Las construcciones Clase D, G, H e I, no podrán tener más de 2 pisos y la altura libre de piso a cielo no podrá exceder de 2,60 m.
 Las construcciones Clase F no podrán tener más de un piso y su altura libre máxima será de 3,5 m.

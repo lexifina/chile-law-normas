@@ -26,6 +26,6 @@ b) Cuando el pozo sobrepase 1,5 m de profundidad deberá preverse una escala fij
 a) Sobre la plataforma del carro se construirá la cabina destinada al transporte de pasajeros, que deberá estar cerrada en todos sus costados sin otras aberturas que las puertas de acceso y las de evacuación. En caso de emergencia las puertas se deberán poder accionar desde el exterior.
 b) Deberá cumplir con las disposiciones para personas con discapacidad indicadas en los números 10, 11, 12 y 13 del artículo 4.1.7. de esta Ordenanza.
 En el caso de ascensores especiales, tales como los panorámicos o hidráulicos, las características señaladas en los números 2, 3 y 4 de este artículo serán las que determine el fabricante.
-Los sistemas electromecánicos o electrohidráulicos de los elevadores se aprobarán por la Superintendencia de Electricidad y Combustibles.
+Los sistemas electromecánicos o electrohidráulicos de los ascensores se aprobarán por la Superintendencia de Electricidad y Combustibles.
 Todo tipo de ascensores y funiculares deberá contar para su funcionamiento con un certificado de revisión técnica, válido durante un año, otorgado por el fabricante, o por servicios técnicos especialistas en la materia, autorizados por la Superintendencia de Electricidad y Combustibles, o por esta última, que permita asegurar su uso sin peligro de accidentes.
 Los montacargas, escaleras o rampas mecánicas y similares, sólo deberán cumplir con las especificaciones técnicas que determine el fabricante.
