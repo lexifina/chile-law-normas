@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto de Fomento de Bío-Bío", con domicilio en la provincia de Bío-Bío, Octava Región de Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 18 de octubre de 1990, otorgada ante el Notario Público de Los Angeles, don Axel Rolando Montero Burgueño.
