@@ -1,0 +1,2 @@
+Dispónese la vacunación anual obligatoria contra la influenza de todo el personal que labora en el Ministerio de Salud, en los Servicios de Salud y en los demás organismos dependientes de ese Ministerio y los que con él se relacionan y el personal de atención primaria de salud.
+2º La vacunación será aplicada en forma gratuita al referido personal en los mismos servicios, entidades y establecimientos en que se desempeñan.
