@@ -1,0 +1,4 @@
+AUTORIZA A LA DIRECCION NACIONAL DE CORREOS Y TELEGRAFOS PARA CONTRATAR TRABAJOS DE HABILITACION, AMPLIACIONES, REPARACIONES E INSTALACIONES DE CUALQUIER NATURALEZA SIN INTERVENCION DEL MINISTERIO QUE INDICA
+Santiago, 13 de Marzo de 1974.- La Junta de Gobierno de la República de Chile decretó hoy lo que sigue:
+Núm. 363.- Vistos: lo dispuesto en el decreto ley Nº 1, de 11 de Septiembre último, y en el artículo 12º del decreto ley Nº 233, de 24 de Diciembre de 1973, y teniendo presente la necesidad de la Dirección Nacional de Correos y Telégrafos de indicar y/o dar término inmediato a obras de habilitación, ampliaciones, reparaciones e instalaciones incompletas o inconclusas de sus locales, que se requieren para impulsar la modernización del Servicio, la Junta de Gobierno viene en dictar el siguiente
+Decreto ley:
