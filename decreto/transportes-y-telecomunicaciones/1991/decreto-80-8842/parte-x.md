@@ -1,0 +1,2 @@
+Reemplázase la individualización del vehículo destinado al uso del Director de la Empresa Portuaria de Chile, contenida en los Decretos N°s. 314, 223, 268, 76 y 47 de fechas 28 de Agosto de 1974, 25 de Junio de 1975, 14 de Junio de 1978, 19 de Junio de 1984 y 22 de Marzo de 1988, respectivamente, del Ministerio de Transportes y Telecomunicaciones, por lo siguiente:
+"Un vehículo marca Mazda, modelo GLX 2,2. motor N° F2-354485, Placa Unica CG 4229-2".
