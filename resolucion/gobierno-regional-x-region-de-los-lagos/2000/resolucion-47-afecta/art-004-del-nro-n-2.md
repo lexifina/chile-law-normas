@@ -1,0 +1,1 @@
+Artículo 4º. En conformidad a la Ley General de Urbanismo y Construcciones corresponde a la Dirección de Obras Municipales de Puyehue la responsabilidad en la aplicación de las normas de la presente Ordenanza y a la Secretaría Ministerial de Vivienda y Urbanismo X Región, la supervigilancia de su cumplimiento y la interpretación técnica de las mismas.

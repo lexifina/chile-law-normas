@@ -1,0 +1,1 @@
+Artículo 7º. Para efectos de determinar el proceso de desarrollo urbano, el territorio comprendido dentro del límite urbano del PRBE que se denomina área urbana se divide en zonas que a través de su normativa definen el uso de suelo y las normas técnicas para su ocupación.
