@@ -1,0 +1,3 @@
+PROHIBE CIRCULACION DE VEHICULOS MOTORIZADOS LOS DIAS 07 Y 08 DE DICIEMBRE POR RUTAS N°s 66 Y 68 Núm. 104.- Valparaíso, 2 de Diciembre de 1993.- Visto: El artículo N°118 de la Ley N°18.290, y la Resolución N° 59/85 del Ministerio de Transportes y Telecomunicaciones;
+Considerando: El Oficio N°1155 de Carabineros de Chile Departamento de Servicios de Tránsito (O.S.2), en que se solicita autorización para suspender el tránsito de vehículos motorizados por las Rutas 66 y 68, los días 07 y 08 de Diciembre, de acuerdo a una programación horaria, con motivo de la celebración de la festividad religiosa "Inmaculada Concepción de María", a efectuarse en el Santuario de Lo Vásquez.
+Resuelvo:
