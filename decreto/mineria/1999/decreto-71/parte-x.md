@@ -1,1 +1,0 @@
-1.- Desígnase miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del señor Ministro de Minería, a don Roberto Hojman Guiñerman (Rut Nº 6.227.269-4), por un período de tres años, a contar del 1 de abril de 1999 hasta el 31 de marzo de 2002.
