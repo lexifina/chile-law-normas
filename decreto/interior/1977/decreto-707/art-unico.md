@@ -1,0 +1,2 @@
+Artículo único.- El límite entre la I y II Región será el siguiente:
+Se iniciará en el Océano Pacífico, siguiendo el trazado del límite histórico existente entre las antiguas provincias de Tarapacá y Antofagasta, desde la desembocadura del río Loa hasta el cerro Yocas; continuará por una línea recta que va desde el cerro Yocas hasta el cerro León; otra línea recta que va desde el cerro León hasta el cerro Alconcha, y la línea recta que va desde el cerro Alconcha al volcán Olca, sobre la frontera con Bolivia.
