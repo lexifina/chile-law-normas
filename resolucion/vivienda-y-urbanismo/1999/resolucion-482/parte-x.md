@@ -1,0 +1,2 @@
+Apruébase para los efectos de lo dispuesto en el
+artículo 4.1.10 del DS Nº 47 (V. y U.), de 1992, Ordenanza General de Urbanismo y Construcciones, el listado de Zonificación Térmica, Reglamentación Térmica y los Planos de Zonificación de Grados Días de Calefacción a Nivel Comunal, correspondientes a las regiones I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII y a la Región Metropolitana, esta última graficada en los planos XIIIA y XIIIB, documentos todos que se acompañan y se entenderán formar parte integrante de la presente resolución.
