@@ -1,0 +1,1 @@
+ARTICULO UNICO.- En atencion a los servicios prestados a la Cámara de Diputados por el Jefe de la Redaccion de Sesiones don Mateo Enrique Cerda, concédesele el derecho de jubilar con una pension de veintitres mil setecientos pesos ($ 23,700) anuales.
