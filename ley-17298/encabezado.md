@@ -1,0 +1,2 @@
+AUTORIZA PAGO DE INDEMNIZACION QUE INDICA A PERSONAS QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su
