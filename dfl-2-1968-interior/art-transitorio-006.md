@@ -1,0 +1,1 @@
+Artículo 6º.- Las pensiones de retiro y montepío del personal eliminado por invalidez de segunda clase y los montepíos del personal fallecido en acto determinado del servicio, continuarán rigiéndose por las disposiciones especiales que regulaban su monto.
