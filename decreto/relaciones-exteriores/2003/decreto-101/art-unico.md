@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el "Protocolo de 1992" que enmienda el Convenio Internacional sobre Responsabilidad Civil Nacida de Daños Debidos a Contaminación por Hidrocarburos, 1969, y su Anexo, adoptado el 27 de noviembre de 1992; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
