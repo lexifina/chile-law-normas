@@ -1,10 +1,8 @@
-1. Tienen carácter de secretos, en razón de la
-debida protección de los intereses públicos, los
-siguientes actos y documentos:
+1. Tienen carácter de secretos, en razón de la debida protección de los intereses públicos, los siguientes actos y documentos:
 a. Correspondencia oficial del Servicio, debidamente calificada por la autoridad responsable, de conformidad con lo dispuesto en el DS 291, de 15 de febrero de 1974, del Ministerio del Interior.
 2. Tienen carácter de reservados, en razón de la debida protección de los intereses públicos, los siguientes actos y documentos:
 a. Correspondencia oficial del Servicio, debidamente calificada por la autoridad responsable, de conformidad con lo dispuesto en el DS 291, de 15 de febrero de 1974, del Ministerio del Interior.
-b. Documentación relacionada con las demandas, recursos y/o reclamos, interpuestos ante los tribunales de Justicia, en contra del Servicio, así como los informes que éste debe emitir por disposición de estos tribunales y todos los antecedentes que les sirven de sustento y/o complemento directo.
+b. SUPRIMIDA
 c. Denuncias, investigaciones y antecedentes recopilados que sirven de fundamentos a éstas y sus complementos directos, respecto a los delitos que deben ser denunciados, en virtud de lo dispuesto en el Estatuto Administrativo y el Código de Procedimiento Penal, por hechos de terceros que tienen directa relación con el Servicio.
 3. Tienen carácter de secretos, en razón de la debida protección de los intereses privados, los siguientes actos y documentos:
 a. Informes emitidos a requerimiento de los tribunales de Justicia respecto de personas identificadas o claramente identificables, en causas que éstos deben resolver.
@@ -13,7 +11,7 @@ b. Sumarios e investigaciones sumarias, salvo respecto del acusado y su abogado,
 a. Todos aquellos actos inherentes al proceso calificatorio del personal.
 b. Carpetas de vida funcionaria que custodie el Departamento de Recursos Humanos.
 c. Documentación del Servicio de Bienestar relativa a antecedentes personales de sus socios y grupo familiar.
-d. Toda la información relativa a las remuneraciones del personal.
+d. SUPRIMIDA
 e. Procesos de evaluación de los participantes a concursos públicos e internos.
 f. Informes evacuados por la Unidad de Auditoría Interna relativos a personas determinadas o claramente identificables.
 g. Antecedentes relativos a la capacidad económica de un oferente en un proceso de licitación o contratación.
