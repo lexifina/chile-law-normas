@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Liceo Nuevo Amanecer'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 1.125, con fecha 17 de noviembre de 1998, y la escritura pública otorgada con fecha 30 de julio de 1999, ante los Notarios Públicos de Santiago, doña Laura Andrea Galecio Pesse, y don Félix Jara Cadot, respectivamente.
