@@ -1,0 +1,1 @@
+Primero: Créase el Comité Nacional del Programa sobre "El Hombre y la Biósfera" ("Programme on Man and Biósphere", en adelante "Programa MAB") de UNESCO, cuya sede permanente residirá en la Comisión Nacional de Investigación Científica y Tecnológica creada por la ley número 16.746.
