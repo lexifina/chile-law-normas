@@ -1,0 +1,3 @@
+1°.- Declárase Norma Oficial de la República de Chile la norma técnica confeccionada por el Instituto Nacional de Normalización, que a continuación se indica.
+- N CH 1928 "Albañilería Armada. Requisitos para el diseño y cálculo".
+2°.- La norma aprobada en el número primero deberá ser publicada integramente en la revista u órgano de difusión del Instituto Nacional de Normalización, el que deberá enviar tres ejemplares de esta norma, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y, además, pro. porcionará gratuitamente el mismo número de ejemplares a los organismos fiscales y semifiscales que tengan relación con la materia de que se trata.
