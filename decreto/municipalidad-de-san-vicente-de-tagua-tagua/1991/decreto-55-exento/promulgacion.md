@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, transcríbase al Juzgado de Policía Local, Sexta Comisaría de Carabineros de San Vicente de Tagua Tagua y a los Departamentos Municipales.- María Teresa Fondon García, Alcaldesa.- María Lorena Echeverría Alcaíno, Secretario Municipal (S).
