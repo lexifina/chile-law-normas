@@ -1,0 +1,1 @@
+ART. 37 Si la DGAC recepciona información concerniente a riesgos que puedan afectar la seguridad de las operaciones aéreas, provenientes de cualquier persona relacionada o no con actividades aeronáuticas, si lo estima pertinente, administrará las medidas de prevención necesarias a fin de eliminar o minimizar el riesgo informado.

@@ -1,0 +1,1 @@
+ART. 35 Cada vez que la DGAC considere necesario, enviará Recomendaciones sobre Seguridad derivadas de una investigación de accidentes o incidentes de aviación, a otros Estados interesados en dicha información.
