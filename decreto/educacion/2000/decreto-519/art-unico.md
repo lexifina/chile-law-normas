@@ -1,0 +1,1 @@
+Artículo único.- Desígnase por un período de dos años, a contar de esta fecha, a la Fiscal de la Corte de Apelaciones de San Miguel, doña Carlina Figueroa Hevia, como representante del Poder Judicial ante el Consejo de Calificación Cinematográfica.
