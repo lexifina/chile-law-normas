@@ -1,0 +1,1 @@
+Artículo Primero: Apruébase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo, denominado "Apoyo a la Descentralización y Modernización de la Infraestructura de los Servicios de Salud del País", suscrito el 8 de agosto de 1995.
