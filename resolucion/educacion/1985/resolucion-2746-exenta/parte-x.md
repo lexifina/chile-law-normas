@@ -1,0 +1,1 @@
+Por Resolución Exenta No. 2.746 de fecha 26 de Septiembre de 1985, del Subsecretario de Educación Pública, se modificó la Resolución Exenta de Educación No. 1.019 de 1985, en su artículo 5°, en lo que respecta a normas de evaluación, promoción y titulación del Centro de Formación Técnica ESANE DEL NORTE, a contar de Agosto de 1985.
