@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Para los efectos de la aplicación, durante 1991, de las letras a) y b) del artículo 9° del decreto con fuerza de ley N° 2, de 1990, del Ministerio de Educación Pública, se considerará como valor de la USE vigente al 1° de enero de 1991, el de $ 4.359,914.".
