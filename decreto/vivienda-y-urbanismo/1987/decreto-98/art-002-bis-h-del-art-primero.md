@@ -1,0 +1,1 @@
+Artículo 2º bis H.- Los beneficios que establecen los artículos 2º bis a 2º bis C, ambos inclusive, serán incompatibles con los otorgados conforme a los decretos supremos Nº94, de 1987, Nº35, de 1988, y Nº132, de 1990, y sus modificaciones, todos del Ministerio de Vivienda y Urbanismo.
