@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, publíquese y llévese a efecto como ley de la República.
+Santiago, catorce de Agosto de mil novecientos setenta y dos.- SALVADOR ALLENDE GOSSENS.- JORGE TAPIA VALDES.
+Lo digo a U. para su conocimiento.- Dios guarde a U.- Ignacio Mujica Araya, Subsecretario subrogante.
