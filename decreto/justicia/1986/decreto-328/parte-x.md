@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asamblea Apostólica de la Fe en Cristo Jesús", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la cada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 30 de Mayo de 1984 y 16 de Abril de 1986, otorgadas ante los Notarios Públicos de Santiago, don Domingo Valenzuela Ramírez, suplente de don Orlando Godoy Reyes y don Humberto Quezada Moreno, respectivamente.
