@@ -1,0 +1,1 @@
+1.- Prorrógase, a contar del 2 de abril de 2002, por un período de dos años, la designación de la señora Marisa Blázquez Palma, como representante del Ministerio de Educación ante el Consejo de Calificación Cinematográfica.
