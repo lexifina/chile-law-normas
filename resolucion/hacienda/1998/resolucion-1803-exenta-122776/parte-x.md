@@ -1,0 +1,3 @@
+Ha lugar a lo solicitado.
+Otórgase la calidad de retenedor del Impuesto al Valor Agregado a H.A.M. Cárnicos Ltda., Rut. Nº 78.721.820-2, en conformidad a la resolución Nº 2.379, de 1998.
+Esta resolución se dicta de acuerdo a las facultades delegadas por la Res. Nº Ex. 2.379 de 1998 y regirá a contar del día 1º del mes siguiente al de la publicación de su extracto en el Diario Oficial, por cuenta y costo del peticionario, y se mantendrá vigente hasta el 31 de julio de 1999, siempre que se dé cumplimiento a las resoluciones Nº Ex. 2.379, y Nº 3.785.- El incumplimiento de dichas obligaciones producirá la caducidad de esta resolución y la aplicación de las sanciones que fueren procedentes.
