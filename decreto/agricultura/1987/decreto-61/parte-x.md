@@ -1,0 +1,2 @@
+1.- Declárase Oficial la LVII Exposición Agrícola, Ganadera, Industrial y Comercial de Temuco y la XII Feria Internacional de la Frontera, organizada por la Sociedad de Fomento Agrícola de Temuco, que tendrá lugar en la ciudad de Temuco entre los días 17 y 22 de Noviembre de 1987, ambas fechas inclusive.
+2.- La Exposición y Feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales establecida en la Ley No. 11.534.
