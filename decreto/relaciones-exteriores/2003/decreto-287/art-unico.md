@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio sobre Cooperación Financiera Programa de Crédito para Pequeñas Empresas Corfo, suscrito entre los Gobiernos de la República de Chile y la República Federal de Alemania el 10 de noviembre de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
