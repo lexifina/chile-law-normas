@@ -1,0 +1,1 @@
+Artículo 2°.- Lo dispuesto en el artículo 16° del Título II, de la presente ley, sólo regirá respecto de las designaciones que se hicieren con posterioridad al 16 de Abril de 1966, fecha de vigencia de la ley número 16.452.
