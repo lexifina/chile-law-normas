@@ -1,0 +1,2 @@
+Artículo transitorio: Las modificaciones a los decretos supremos Nº 44, de 1988 y Nº 235, de 1985, ambos de Vivienda y Urbanismo, contenidas en el presente decreto, por ceder en favor de los beneficiarios, serán asimismo aplicables a las operaciones formalizadas con anterioridad a la fecha de su publicación.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
