@@ -1,0 +1,2 @@
+Por resolución No. 417 de 06 de marzo de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía. Fomento y Reconstrucción., se modifica la Resolución No. 576, de 1986, que autorizó a Sociedad Astilleros y Servicios Navales Limitada, domiciliada en Santiago, para desarrollar actividades pesqueras de extracción, en el sentido de señalar que se sustituye el titular de dicha autorización antes mencionado por "Pesquera Germania S.A.", RUT No.
+96.570.980-0, domiciliada en Santiago. Asimismo, se deroga la Resolución antes señalada, por renuncia de su titular.
