@@ -1,19 +1,22 @@
-ARTICULO TERCERO.- Fíjase la siguiente Planta de Personal afecto a la ley número 15.076, del Servicio de Salud: Aysen Gral. Carlos Ibáñez del Campo:
+ARTICULO TERCERO.- Fíjase la siguiente Planta de Personal afecto a la ley número 15.076, del Servicio de Salud: Aysén Gral. Carlos Ibáñez del Campo:
 -------------------------------------------------------
-DENOMINACION Horas Semanales Número de Cargos
+Horas Números
+Denominación semanales de cargos
 -------------------------------------------------------
-Médico Cirujano___ -- 28 2
-Médico Cirujano___ 22 -- 28 1
-Médico Cirujano___ 33 -- 28 2
-Médico Cirujano___ 44 -- 3
+A Médicos Cirujanos
+Médicos Cirujano _ _ _ _ _ _ _ -28 2
+Médico Cirujano _ _ _ _ _ _ _ 22-28 1
+Médico Cirujano _ _ _ _ _ _ _ 33- 2
+Médico Cirujano _ _ _ _ _ _ _ 28- 2
+Médico Cirujano _ _ _ _ _ _ _ 44- 3
 ---
-8
-B ODONTOLOGOS
-Odontólogo________ 22 -- 2
-Odontólogo________ 33 -- 1
-Odontólogo________ 44 -- 4
+10
+B Odontólogos
+Odontólogo _ _ _ _ _ _ _ _ _ _ 22- 2
+Odontólogo _ _ _ _ _ _ _ _ _ _ 33- 1
+Odontólogo _ _ _ _ _ _ _ _ _ _ 44- 4
 ---
 7
-----
-TOTAL CARGOS________ 15
--------------------------------------------------------
+---
+TOTAL CARGOS 17
+=======================================================
