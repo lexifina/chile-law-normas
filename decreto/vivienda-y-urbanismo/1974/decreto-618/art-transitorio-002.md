@@ -1,0 +1,2 @@
+Artículo 2º.- Las viviendas asignadas mediante sistema de postulación o regularización con anterioridad al presente Reglamento se transferirán al valor de tasación tipo para el respectivo año de asignación, que confeccionará la Corporación de la Vivienda o la Corporación de Servicios Habitacionales, según corresponda, por los años 1970 a 1974.
+Para los efectos de la transferencia de estas viviendas los postulantes deberán acreditar haber completado el ahorro previo correspondiente.
