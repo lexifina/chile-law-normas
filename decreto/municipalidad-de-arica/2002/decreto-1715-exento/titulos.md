@@ -1,0 +1,1 @@
+Artículo 2º: Fíjase su nuevo texto refundido, coordinado y sistematizado del decreto alcaldicio Nº 5167/2001 que contiene la Ordenanza que Regula la Instalación de Líneas de Transmisión y/o Distribución de Energía Eléctrica en la comuna de Arica:

@@ -1,0 +1,2 @@
+Art. 15º. Toda infracción a la presente ordenanza será sancionada con el pago de una multa a beneficio municipal de 5 UTM cuyo procedimiento se ajustará a la tramitación de los Juzgados de Policía Local, conforme a lo dispuesto en el artículo 12º, inciso 2º, de la ley 18.695.
+En todo caso, se deberá proceder al retiro inmediato de las líneas aéreas instaladas con infracción a la presente ordenanza.

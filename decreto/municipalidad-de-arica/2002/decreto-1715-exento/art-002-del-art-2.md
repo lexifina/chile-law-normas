@@ -1,0 +1,1 @@
+Art. 2º. De acuerdo a la forma en que se puede hacer el tendido de las líneas de transmisión y/o distribución de energía eléctrica, la comuna se divide en lugares de canalización subterránea y lugares de tendido aéreo.
