@@ -1,0 +1,1 @@
+Artículo único.- Reconócese la competencia del Comité de Derechos Humanos del Pacto Internacional de Derechos Civiles y Políticos, en virtud de lo dispuesto en el artículo 41 del Pacto, respecto de todo hecho que hubiere tenido su principio de ejecución después del 11 de marzo de 1990.
