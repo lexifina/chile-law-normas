@@ -1,0 +1,5 @@
+AUTORIZA EL TRASPASO DE FONDOS A CORFO PARA LA INVERSION
+TECNOLOGICA QUE PERMITA EL USO DEL GAS NATURAL EN EL
+TRANSPORTE PUBLICO DE PASAJEROS DE SUPERFICIE
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o d e l e y:
