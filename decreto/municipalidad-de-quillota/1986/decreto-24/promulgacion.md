@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia V Región, publíquese en el Diario Oficial de la República, transcríbase a quienes corresponda.- Eugenio Ortúzar Latapiat, Alcalde.- Roberto Barrios Valdés, Secretario Municipal.
