@@ -1,0 +1,4 @@
+FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES DE INSCRIPCION PARA POSTULAR AL TERCER LLAMADO 1991 DEL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONL Y AL LLAMADO A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA; DOCUMENTOS QUE DEBERAN ACOMPAÑARSE A ELLAS O EXHIBIRSE; Y SU FORMA DE PRESENTACION
+Santiago, 6 de Diciembre de 1991.- Hoy se resolvió lo que sigue:
+Núm. 3.500 exenta.- Visto: El D.S. N° 44, (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional, en especial lo dispuesto en los artículos 32, 33 y 35 número 3 y en su Título III,
+dicto la siguiente Resolución:
