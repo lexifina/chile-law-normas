@@ -1,0 +1,6 @@
+1.- Rectifícase la resolución Nº 176 de 2001, de esta Subsecretaría de Pesca, en el sentido de corregir la información de las capturas totales mensuales y anuales correspondientes a los años 1997, 1998, 1999 y 2000, de la unidad de pesquería Anchoveta Engraulis ringens, área marítima de la V a X Regiones, individualizada en la letra e) del artículo 2º de la ley Nº 19.713.
+2.- La información corregida corresponde a la informada en Anexo adjunto, el cual se considera parte integrante de esta resolución.
+3.- Los titulares de autorizaciones de pesca vigentes podrán reclamar con antecedentes fundados ante el Ministro de Economía, respecto de la información corregida de captura de la unidad de pesquería Anchoveta Engraulis ringens, área marítima de la V a X Regiones, informada en el Anexo de la presente resolución, dentro del plazo de 10 días corridos contados desde su publicación en el Diario Oficial.
+No serán acogidas a trámite las reclamaciones que no se refieran a la información de captura contenida en Anexo de la presente resolución.
+Asimismo, no se acogerán a trámite las reclamaciones que no indiquen específicamente la diferencia reclamada respecto de cada mes y año.
+4.- Transcríbase copia de la presente resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
