@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación para el Desarrollo de la Universidad de Tarapacá'', con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de junio de 1998, 8 de septiembre de 1999, y 17 de marzo de 2000, otorgadas ante los Notarios Públicos de Arica, don Armando Sánchez Risi, las dos primeras, y de Santiago, doña Elena Torres Seguel, la última, respectivamente.
