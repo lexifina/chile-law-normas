@@ -1,4 +1,4 @@
-DISPONE QUE CAJA CENTRAL DE AHORROS Y PRESTAMOS SE RELACIONE CON EL GOBIERNO A TRAVES DEL MINISTERIO DE HACIENDA
+DISPONE QUE CAJA CENTRAL DE AHORROS Y PRESTAMOS SE RELACIONE CON EL GOBIERNO A TRAVES DEL MINISTERIO DE HACIENDA.- DEROGADO.-
 Núm. 1.027.- Santiago, 15 de Mayo de 1975.- Vistos: lo dispuesto en los decretos leyes N°s 1 y 128, de 1973, y 527, de 1974, y
 Considerando:
 1°- Que por decreto supremo N° 265, del Ministerio del Interior, de fecha 28 de Febrero del presente año, publicado en el Diario Oficial de fecha 1° de Marzo pasado, se aprobó el documento "Programas Ministeriales año 1975".
