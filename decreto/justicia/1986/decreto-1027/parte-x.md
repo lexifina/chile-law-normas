@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Gabriela Mistral", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 25 de abril y 07 de octubre de 1986, otorgadas ante los Notarios Públicos de Coquimbo, doña Mariela Torres Valenzuela Ad-Hoc en la Notaría de don Alberto Mozó Aguilar, y de Santiago, don Antonio Raveau Sotomayor, suplente de don Jaime Morandé Orrego, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley Nº 349, de 1974, y sus modificaciones.
