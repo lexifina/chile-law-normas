@@ -1,0 +1,7 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+División Jurídica
+Cursa con alcance el decreto No. 690, de 1989, del Ministerio de Bienes Nacionales
+No. 31.883.- Santiago, 28 de Noviembre de 1989.
+Esta Contraloría General ha tomado razón del instrumento del epígrafe, que excluye la materia relativa a la destinación de los inmuebles fiscales a los organismos que indica, de la redistribución de la firma en los Secretarios Regionales del ex Ministerio de Tierras y Colonización, contemplada en el decreto supremo No. 53 de 1978, de esa Secretaría de Estado, pero cumple con hacer presente que entiende que las destinaciones de dichos bienes que se efectúen en lo sucesivo, serán formalizadas a través de decreto del Ministerio de Bienes Nacionales, firmado bajo la fórmula "por orden del Presidente de la República", acorde con lo establecido en el artículo 2° de la Ley No. 16.436, en relación con el No. 3 del Párrafo XIII del artículo 1° del mismo cuerpo legal. Lo anterior, sin perjuicio que el Jefe del Estado, si lo estima necesario, ejerza la facultad que le confiere el artículo 56 del decreto Ley No. 1.939 de 1979, y efectúe directamente esas destinaciones, mediante decreto supremo. Con el alcance que precede se ha dado curso al documento de la suma.
+Transcríbase a la División de Contabilidad. Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al Señor Ministro de Bienes Nacionales Presente
