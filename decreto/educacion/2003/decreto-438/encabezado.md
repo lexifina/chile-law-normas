@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL A LA MUSICA CHILENA "PRESIDENTE DE LA REPUBLICA 2003", GENERO MUSICA FOLCLORICA AL GRUPO "ILLAPU"
+Núm. 438.- Santiago, 17 de diciembre de 2003.- Visto: Lo dispuesto en la ley Nº 19.842 de Presupuesto del Sector Público para el año 2003; decreto supremo de Educación Nº 325 de 5 de septiembre de 2003; Acta de Sesión de Jurado para discernir el Premio a la Música Chilena "Presidente de la República" género música folclórica, de 4 de diciembre de 2003; resolución Nº 520, de 1996, de la Contraloría General de la República, y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
