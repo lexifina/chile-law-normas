@@ -1,0 +1,4 @@
+Artículo 96-D.- La Junta de Selección para el Ascenso de Oficiales Superiores estará constituida por todos los Oficiales Generales de Armas y será presidida por el Comandante en Jefe del Ejército. En caso de ausencia de éste, será presidida por el Oficial General más antiguo. En el caso de tratarse del ascenso de Oficiales Superiores de los Servicios, la Junta se integrará, además, por el Oficial más antiguo del respectivo Servicio o Escalafón, si éste fuere Oficial General.
+Servirá de Secretario Relator el Director del Personal del Ejército o el Oficial General que designe el Comandante en Jefe.
+Serán aplicables a la Junta de Selección de que trata este Párrafo, en lo que no se contrapongan a su funcionamiento, las disposiciones de los artículos 75, 76 y 77 de este Estatuto.
+Los acuerdos de esta Junta no serán susceptibles de recurso alguno.
