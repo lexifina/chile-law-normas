@@ -1,0 +1,3 @@
+Por decreto exento MOP Nº1.283, de 20 de septiembre
+de 2001, y en base a la facultad otorgada por el
+artículo 105 del DFL MOP Nº850, de 1997, que fijó el texto actualizado de la ley Nº15.840, se expropió para la Empresa Metropolitana de Obras Sanitarias S.A., el lote de terreno Nº15, para la obra Mejoramiento del Servicio de Alcantarillado El Monte-Lo Chacón-El Paico, que figura a nombre de Ana María Navarro Hevia, rol de avalúo 258-55, comuna de El Monte, Región Metropolitana, superficie 330 m². La Comisión de Peritos fijó con fecha 27 de noviembre de 2000, el valor provisional de la indemnizacion en la cantidad de $1.643.800, la que se pagará al contado. La publicación se efectúa en cumplimiento a lo dispuesto en el artículo 7º del decreto ley Nº2.186, de 1978.
