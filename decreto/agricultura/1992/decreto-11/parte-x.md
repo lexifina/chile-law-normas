@@ -1,0 +1,1 @@
+Nómbrase ministro de Agricultura subrogante al señor ministro de Planificación y Cooperación don Sergio Molina Silva, por el período comprendido entre los días 18 y 21 de Febrero de 1992, ambas fechas inclusive.
