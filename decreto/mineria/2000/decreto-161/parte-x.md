@@ -1,0 +1,2 @@
+1º Acéptase, a contr del día 12 de abril de 2000, la renuncia con carácter de no voluntaria presentada a su cargo, por el señor Secretario Regional Ministerial de Minería, de la VIII Región del Bío Bío, don Juan Pablo Astudillo Encina, RUT 5.010.011-1, declarándose que el funcionario indicado trabajó hasta la fecha señalada.
+2º Déjase sin efecto el decreto supremo Nº 66, de fecha 10 de marzo del año 2000, por no haber sido tramitado.
