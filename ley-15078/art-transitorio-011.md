@@ -1,0 +1,1 @@
+Artículo 11.o- Mientras el cargo de Intendente de Aduanas sea desempeñado por quien actualmente lo sirve, le corresponderá la 2a. Categoría de la Escala Directiva, Profesional y Técnica, con las remuneraciones y demás derechos inherentes a dicho cargo y categoría.
