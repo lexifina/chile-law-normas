@@ -4,6 +4,7 @@ I.- Normas Generales:
 a) En el caso de prestaciones que se otorguen fuera de la jornada ordinaria de trabajo, por causas no imputables al Servicio de Salud, el valor de la prestación u hora de trabajo en su caso según arancel se recargará en un 50%. La fracción de hora, cuando corresponda, se cobrará por hora completa cuando exceda de 30 minutos. Tratándose de Inspección de Mataderos, el valor de estas prestaciones deberá calcularse en base a la opción -mensual, diaria o parcial- que haya escogido el propietario del matadero o su representante legal.
 b) Respecto de las prestaciones que requieran para su ejecución de apoyo de análisis de laboratorio, éstos se cobrarán aparte del valor de la prestación de acuerdo a su correspondiente arancel.
 c) El pago del correspondiente arancel deberá efectuarse por el interesado al momento de solicitar la prestación; en el caso que ésta deba cumplirse fuera de la jornada ordinaria de trabajo, deberá pagarse contra presentación de la respectiva liquidación.
+Podrá también cobrarse el pago del arancel correspondiente con posterioridad a la prestación, cuando la ejecución efectiva de ésta dependa de factores ajenos a la voluntad del solicitante, cual es el caso de las prestaciones consignadas en los Nºs. 8.1 y 8.2.
 d) Toda prestación que no figure en el presente arancel será cobrada por los Servicios de Salud asimilándola a aquellas que se le asemejen en cuanto a recursos empleados y en el rubro que corresponda. En todo caso sólo podrán cobrarse aquellas prestaciones que tengan el debido respaldo legal o reglamentario sanitario.
 e) Los Directores de Servicios de Salud y el del Ambiente de la Región Metropolitana, en casos excepcionales, y por resolución fundada podrán rebajar los aranceles o eximir de su pago a determinadas personas naturales o jurídicas que ejecuten actividades de asistencia social, docencia o investigación científica.
 f) El presente arancel se reajustará anualmente y en forma automática, a contar del 10 de enero de cada año, conforme a la variación que haya experimentado el Indice de Precios al Consumidor, determinado por el Instituto Nacional de Estadísticas o por el organismo que lo reemplace, entre los meses de enero y diciembre de cada año.
@@ -100,8 +101,7 @@ CON UN MAXIMO DE 231,109
 1.3.6 AUTORIZACION DE INSTALACION Y FUNCIONAMIENTO
 DE HOSPEDERIAS Y HOGARES DE MENORES 7,221
 1.3.7 AUTORIZACION DE FUNCIONAMIENTO DE CAMPING O
-CAMPAMENTOS DE TURISMO Y ZONAS DE PICNIC
-ARANCEL BASE HASTA 2 HECTAREAS: 23,255
+CAMPAMENTOS DE TURISMO Y ZONAS DE PICNIC ARANCEL BASE HASTA 2 HECTAREAS: 23,255
 MAS UN ADICIONAL POR 1/2 HECTAREA DE 14,444
 CON UN MAXIMO DE 86,669
 1.3.8 AUTORIZACION DE INSTALACION Y FUNCIONAMIENTO
@@ -395,7 +395,8 @@ CINO SE APLICARÁ UNA 1.569
 TARIFA DE:
 POR CADA ANIMAL OVINO O CAPRINO SE
 APLICARÁ UNA TARIFA DE: 264
-POR CADA AVE, CONEJO U OTRA ESPECIE DE TALLA MENOR SE APLICARÁ UNA
+POR CADA AVE, CONEJO U OTRA ESPECIE
+DE TALLA MENOR SE APLICARÁ UNA
 TARIFA DE: 123
 4.2. Arancel por cada profesional médico-
 veterinario.
