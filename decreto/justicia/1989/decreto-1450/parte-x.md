@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres del Liceo Técnico A 24 de Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 1876, con fecha 26 de agosto de 1988 y la escritura pública otorgada con fecha 07 de noviembre de 1989, ante el Notario Público de Valparaíso, don Ricardo Maure Gallardo.
