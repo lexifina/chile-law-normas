@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Habitacional Portuaria'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 31 de agosto de 1998, otorgada ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
