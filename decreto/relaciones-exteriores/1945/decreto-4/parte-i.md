@@ -1,0 +1,2 @@
+ARTICULO I
+Las Altas Partes Contratantes dejan constancia de su común voluntad de cooperar decididamente y en cuanto les sea posible al mantenimiento de la paz y solidaridad interamericanas, de repudiar la guerra como medio de resolver los conflictos interamericanos y de cumplir fiel y estrictamente todos los Tratados vigentes o que se celebren entre los dos países, asegurando así que habrá entre ellos paz y amistad perpetua e inviolables.
