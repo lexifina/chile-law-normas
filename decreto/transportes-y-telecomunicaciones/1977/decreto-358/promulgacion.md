@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese, publíquese e insértese en el Boletín de Leyes y Decretos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Raúl Vargas Miquel, General de Brigada Aérea (A), Ministro de Transportes y Telecomunicaciones.- Herman Brady Roche, General de División (E), Ministro de Defensa Nacional.- Pedro Larrondo Jara, Ministro de Hacienda subrogante.
+Lo que transcribo a Ud. para su conocimiento.- J. G. Amarante Valverde F., Coronel de Carabineros (R), Jefe Administrativo.
