@@ -1,0 +1,1 @@
+Artículo segundo: Para aquellos profesionales de la educación que tengan una designación o contrato inferior a 44 horas cronológicas semanales, el valor de la remuneración total mínima estará determinado por la proporción correspondiente.
