@@ -1,0 +1,2 @@
+1.- Declárase Oficial la XXXVI Feria Internacional de Santiago, FISA'98, organizada por la Sociedad Nacional de Agricultura - Federación Gremial, a efectuarse en el recinto Fisa-Maipú, de Santiago, entre los días 23 de octubre y 1 de noviembre de 1998, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
