@@ -1,0 +1,1 @@
+Artículo final. El presente decreto con fuerza de ley regirá desde esta fecha y, a contar desde la misma fecha, quedarán derogadas todas las disposiciones generales y especiales que versen sobre las mismas materias.
