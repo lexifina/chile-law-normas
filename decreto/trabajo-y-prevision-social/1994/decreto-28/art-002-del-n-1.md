@@ -1,0 +1,1 @@
+Artículo 2°.- Los Servicios de Bienestar se regirán por el artículo 134 de la Ley N° 11.764, la Ley N° 17.538, el artículo 24 de la Ley N° 16.395, este Reglamento General y sus respectivos reglamentos.
