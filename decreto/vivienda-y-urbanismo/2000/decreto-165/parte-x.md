@@ -1,5 +1,6 @@
 1º.- Declárase Normas Oficiales de la República de Chile las normas técnicas que se indican a continuación:
-NCh 345/1. Of 2000 DEROGADA
+NCh 345/1. Of 2000 Cerraduras para puertas - Parte 1:
+Terminología y clasificación.
 NCh 446. Of 2000 Arquitectura y Construcción -
 Puertas y Ventanas - Terminología
 y clasificación.
