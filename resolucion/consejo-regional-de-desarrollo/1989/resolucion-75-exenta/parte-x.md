@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Alcalde titular de la I. Municipalidad de Pichidegua, grado 6 de la Escala Unica Municipal, a doña Marie Jeanne Lyon Amand de Mendieta. La persona designada por razones de buen servicio deberá asumir sus funciones el día 16 de octubre de 1989.
