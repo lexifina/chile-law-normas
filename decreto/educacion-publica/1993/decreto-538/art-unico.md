@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Escuela Básica Adriana Lyon Vial", a la Escuela Básica F N° 466 de los Callejones de Nancagua, Comuna de Nancagua, Provincia de Colchagua, VI Región del Libertador General Bernardo O'Higgins.
