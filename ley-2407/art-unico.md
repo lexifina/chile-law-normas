@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir la suma de un millon setecientos veintiseis mil pesos ($ 1.726.000) en el pago de gastos orijinados por el llamamiento de reservistas para las festividades del Centenario Nacional.
