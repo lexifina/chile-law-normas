@@ -1,0 +1,1 @@
+Artículo transitorio.- La Superintendencia de Seguridad Social revisará, al término de un año de vigencia de este reglamento, la forma en que se ha desarrollado el sistema de protección en él establecido a objeto de proponer al Presidente de la República las modificaciones que sean pertinentes.
