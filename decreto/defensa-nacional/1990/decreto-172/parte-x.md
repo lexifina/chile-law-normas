@@ -1,0 +1,1 @@
+Nómbrase, a contar desde esta fecha, a don Jorge Osvaldo Kindermann Fernández (RUN No. 3.878.369-6), en el cargo de Subsecretario de Carabineros del Ministerio de Defensa Nacional, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
