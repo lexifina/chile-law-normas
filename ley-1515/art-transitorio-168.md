@@ -1,0 +1,1 @@
+ART. 168. El alcohol existente de fabricacion anterior que tenga una cantidad de impurezas superior a la tolerada, no podrá ser entregado al consumo sin ser préviamente desnaturalizado, conforme a las disposiciones de esta lei.
