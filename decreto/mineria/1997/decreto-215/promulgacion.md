@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Sergio Jiménez Moraga, Ministro de Minería.- José Miguel Insulza Salinas, Ministro de Relaciones Exteriores.- Alex Figueroa Muñoz, Ministro de Salud Pública.- Juan Villarzú Rohde, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud., César Díaz-Muñoz Cormatches, Subsecretario de Minería.
