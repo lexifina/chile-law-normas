@@ -1,0 +1,11 @@
+1.- Declárase disuelta la persona jurídica denominada Club Radical de la Tercera Comuna de Valparaíso, cuya personalidad jurídica le fue concedida por decreto Nº 3.262 del año 1932 del Ministerio de Justicia.
+2.- Declárase disuelta la persona jurídica denominada Club Radical Rolando Rivas Fernández de Valparaíso, cuya personalidad jurídica le fue otorgada por decreto Nº 1.100, de fecha 10 de Junio de 1969, del Ministerio de Justicia.
+3.- Declárase disuelta la persona jurídica denominada Club Radical Pedro Aguirre Cerda de Curepto, cuya personalidad jurídica le fue otorgada por decreto Nº 4.297, de 19 de Julio de 1960, del Ministerio de Justicia.
+4.- Declárase disuelta la persona jurídica denominada Club Radical de Molina, departamento de Lontué, cuya personalidad jurídica le fue concedida por decreto Nº 1.653, de 15 de Abril de 1940, del Ministerio de Justicia.
+5.- Declárase disuelta la persona jurídica denominada Club Radical de Arauco, cuya personalidad jurídica le fue otorgada por decreto Nº 3.742, de 18 de Octubre de 1943, del Ministerio de Justicia.
+6.- Declárase disuelta la persona jurídica denominada Club Social Radical Juan Antonio Ríos, del departamento de Arauco, cuya personalidad jurídica le fue concedida por decreto Nº 2.629, de 2 de Noviembre de 1965, del Ministerio de Justicia.
+7.- Declárase disuelta la persona jurídica denominada Club Radical de Cañete, cuya personalidad jurídica le fue concedida por decreto Nº 3.665, de 2 de Noviembre de 1935, del Ministerio de Justicia.
+8.- Declárase disuelta la persona jurídica denominada Club Radical de Lebu.
+9.- Decláranse disueltas las personas jurídicas denominadas Club Radical
+"Benigno Acuña Roberts" de Santa María, provincia de Aconcagua, cuya personalidad jurídica le fue otorgada por decreto número 3.366, de 8 de Septiembre de 1941, del Ministerio de Justicia, y Club Radical de La Ligua, con personería jurídica otorgada por decreto Nº 964, de 7 de Marzo de 1938, del Ministerio de Justicia.
+10.- Declárase que pasan a dominio del Estado los bienes muebles de propiedad de los clubes mencionados en el número anterior, conforme al inventario de los mismos enviados por el Intendente de Aconcagua al Ministerio del Interior, el que debe entenderse formar parte de este decreto para todos los efectos legales.
