@@ -1,0 +1,1 @@
+Rectifícase el número 2.- del artículo único del D.S. Nº 76 (V. y U.), de 1995, publicado en el Diario Oficial del 6 de Julio de 1995, en el sentido de reemplazar la expresión "inciso tercero del artículo 6º", por "inciso segundo del artículo 6º".
