@@ -1,0 +1,9 @@
+ADJUDICA APORTE SUPLEMENTARIO POR COSTO DE CAPITAL ADICIONAL A PROYECTOS DE INFRAESTRUCTURA PRESENTADOS EN EL TERCER CONCURSO PUBLICO (N°1/2000), EN EL MARCO DE LA LEY N°19.532
+Núm. 10.746 exenta.- Santiago, 13 de septiembre de 2001.- Considerando:
+Que, en el marco de la ley N°19.532 que crea el Régimen de Jornada Escolar Completa Diurna y dicta normas para su aplicación, el Ministerio de Educación llamó al Tercer Concurso Público (N°1/2000) sobre proyectos de infraestructura para que establecimientos educacionales regidos por el D.F.L. N°2, de 1998, optaran al aporte suplementario por costo de capital adicional;
+Que, se efectuó la evaluación y selección de proyectos de infraestructura, como asimismo, se resolvió sobre los reclamos por aquellos establecimientos educacionales que no resultaron preseleccionados, todo ello conforme a las bases que rigen el concurso, la ley N°19.532 y su reglamento;
+Que, por restricción presupuestaria no todos los establecimientos preseleccionados pudieron ser adjudicados;
+Que, con fecha 29 de mayo de 2001 se dictó decreto N°493, de Hacienda, mediante el cual se modifica el presupuesto del Programa Extensión de la Jornada Escolar de la Subsecretaría de Educación, glosa 09, aumentándose los recursos asignados;
+Que, dado lo anterior, corresponde adjudicar, de acuerdo a lo dispuesto en el punto 14 bis de las bases administrativas que rigen el concurso, el aporte suplementario por costo de capital adicional a los siguientes proyectos seleccionados, y
+Visto: Lo dispuesto en la ley N°18.956; ley N°19.532; decreto supremo de Educación N°755, de 1997; resoluciones de Educación N°s. 6 y 98, ambas de 2000; ley N°19.702; decreto de Hacienda N°493, de 2001, y resolución N°520, de 1996 y sus modificaciones, de la Contraloría General de la República,
+R e s u e l v o :
