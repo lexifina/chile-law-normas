@@ -1,0 +1,2 @@
+"Artículo único.- Introdúcese el siguiente inciso segundo al artículo 32° del decreto con fuerza de ley N° 263, de 24 de Julio de 1953:
+"Quedan exceptuados de lo dispuesto en el inciso anterior los Servicios de Seguro Social y Nacional de Salud respecto de los remates de especies embargadas en conformidad a sus leyes orgánicas, o de productos, animales, mercancías u otras especies provenientes de los fundos de su propiedad."
