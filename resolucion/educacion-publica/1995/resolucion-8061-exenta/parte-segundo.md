@@ -1,0 +1,1 @@
+Artículo segundo: La Corporación de Actores de Chile (Chile-Actores), deberá adecuar sus estatutos conforme a las disposiciones de la letra d), del artículo 91°, del Título V de la Ley N° 17.336, agregado por la Ley N° 19.166, antes del 31 de Diciembre de 1996, adecuación que deberá ser remitida al Ministerio de Educación.
