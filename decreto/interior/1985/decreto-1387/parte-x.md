@@ -1,0 +1,1 @@
+Desígnase, a partir del 01 de Diciembre de 1985, Miembro Titular de la Honorable Junta de Gobierno, al Teniente General de Ejército Dn. JULIO OCTAVIO CANESSA ROBERT (RUN No. 1.920.2313), en reemplazo del Teniente General de Ejército Dn. CESAR RAUL BENAVIDES ESCOBAR (RUN No. 1.094.117-2).
