@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Centro General de Padres y Apoderados del Liceo San Felipe Benicio", con domicilio en la ciudad de Coyhaique, del departamento de Coyhaique.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 24 de Mayo de 1972 y 29 de Enero de 1973, otorgadas ante el notario de Coyhaique don Guillermo Rebolledo López.
