@@ -1,0 +1,1 @@
+Modifícase el Decreto Alcaldicio N° 5.499 de fecha 16 de Septiembre de 1991, en el sentido que las obras a que se refiere el Artículo Transitorio de la Ordenanza Local de Ornato, estarán exentas de pago de todos los derechos durante 90 días a contar de esta fecha.
