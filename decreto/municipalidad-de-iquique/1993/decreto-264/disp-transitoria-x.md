@@ -1,0 +1,2 @@
+Normas Transitorias {ARTS. 1TRANS-2TRANS}
+Artículo Primero Transitorio: Desde la fecha de vigencia del presente seccional y hasta el 22 de febrero de 1994, de acuerdo a lo dispuesto en el artículo único del Decreto Supremo número 22, (MINVU), de fecha 23 de febrero de 1993, para los efectos de la aplicación de los coeficientes de constructibilidad se considerarán como superficie edificada, las que se ejecuten a partir del nivel de la acera que enfrenta el predio, de acuerdo a la metodología que al respecto establece la Ordenanza General de Urbanismo y Construcciones.
