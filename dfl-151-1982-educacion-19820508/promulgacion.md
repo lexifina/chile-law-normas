@@ -1,0 +1,1 @@
+Tómese razón, publíquese en el Diario Oficial e insértese en la Recopilación oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE.- Alfredo Prieto, Ministro de Educación Pública.
