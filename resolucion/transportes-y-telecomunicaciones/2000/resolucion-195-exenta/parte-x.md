@@ -1,0 +1,1 @@
+Suspéndese por un plazo de 60 (sesenta) días a partir de la fecha de publicación en el Diario Oficial de la presente resolución, la aplicación de las resoluciones exentas Nº 103 y Nº 104, ambas de fecha 7 de marzo de 2000, de esta Secretaría Regional Ministerial.
