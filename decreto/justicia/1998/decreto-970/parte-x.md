@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Colegio Nuestra Señora de Loreto'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 8, con fecha 5 de mayo de 1998 y la escritura pública otorgada el 3 de septiembre de 1998, ante los Notarios Públicos de Santiago, don Andrés Rubio Flores y don Gustavo Montero Martí, suplente del anterior, respectivamente.
