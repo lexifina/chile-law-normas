@@ -1,0 +1,6 @@
+Introdúcense las siguientes modificaciones al Reglamento General de Préstamos Hipotecarios para las Instituciones de Previsión Social, aprobado por decreto N° 148, de 29 de Marzo de 1963, de este Ministerio:
+a) Deróganse los incisos 5º, 6º y 7º del Art. 8º.
+b) Agrégase a la Tabla de Prioridades, establecida por el Art. 14º, la siguiente causal: "Causal N° 7. Antigüedad del cónyuge imponente de otra Caja de Previsión, 40 puntos, por cada doce meses o 52 semanas de imposiciones, que correspondan a períodos efectivamente trabajados, del cónyuge imponente en otra Caja de Previsión, siempre que cuente con un mínimo de 10 años".
+c) Agrégase el siguiente artículo transitorio:
+"Las concurrencias a préstamos hipotecarios de una Institución de Previsión a otra por aplicación de los incisos 5º, 6º y 7º del Art. 8º, solicitadas con anterioridad al 31 de Diciembre de 1967, se conformarán a las normas reglamentarias vigentes en esa época.
+Los puntajes asignados por las Cajas de Previsión a sus imponentes en la selección para optar a préstamos hipotecarios se confirmarán, aun cuando las respectivas solicitudes de concurrencias se hayan hecho con posterioridad al 31 de Diciembre de 1967. Sin embargo, en este caso, el préstamo hipotecario se otorgará en su totalidad por la Caja de Previsión que efectuó la selección, a su imponente".
