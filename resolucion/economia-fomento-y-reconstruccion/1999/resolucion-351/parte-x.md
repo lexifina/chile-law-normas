@@ -1,2 +1,0 @@
-Por resolución Nº 351, de 9 de marzo de 1999 de esta Subsecretaría, autorízase a SOCIEDAD PESQUERA COLOSO S.A., par ampliar actividades pesqueras extractivas con la nave ''Bío Bío'', cuyas características náuticas son las siguientes: Matrícula 2196; Eslora total: 31,27 m; T.R.G.: 208,96; Capacidad de bodega: 300 m3; Arte de Pesca: Cerco.
-La interesada podrá realizar actividades pesqueras con la nave ''Bío Bío'' en el litoral de la I y II Región respecto de los recursos Anchoa blanca y Vinciguerria.
