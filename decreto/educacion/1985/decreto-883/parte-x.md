@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período de dos años, el nombramiento de las señoras María Romero Cordero, María Inés Sáez Jara y el señor Hvalimir Balic Mimisa, como representantes del Colegio de Periodistas de Chile A.G., ante el Consejo de Calificación Cinematográfica.
