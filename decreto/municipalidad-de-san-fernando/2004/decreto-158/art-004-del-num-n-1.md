@@ -1,0 +1,4 @@
+Artículo 4º.- Se permitirá la instalación de antenas en todas las zonas de uso y cualquier área de edificación, siempre que se emplacen dentro de la línea de edificación vigente, y con el distancimiento mínimo establecido por la Ordenanza General de Urbanismo y Construcción respecto a los deslindes de vecinos, debiendo cumplirse las siguientes condiciones:
+a) Sólo se permitirá la instalación de Antenas y Parábolas donde no esté prohibido por el Plan Regulador de la comuna de San Fernando y sus Planes Seccionales, debiendo contar con la autorización del Ministerio de Transportes y Telecomunicaciones, y
+b) Sólo se permitirá la instalación de Antenas y Parábolas sobre cerros y edificios.
+El cumplimiento de las condiciones señaladas en éste artículo será fiscalizado por la Dirección de Obras Municipales.

@@ -1,0 +1,1 @@
+Artículo 3º.- Cuando una Antena o Parábola requiera para su funcionamiento de la instalación de una sala de equipos en un bien raíz o inmueble, dicha construcción sólo podrá hacerse previo otorgamiento de un Permiso de Edificación por la Dirección de Obras Municipales, debiendo cumplir con todas las exigencias relativas al uso de suelo y condiciones de edificación.

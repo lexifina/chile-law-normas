@@ -1,0 +1,1 @@
+Artículo 8.- Se exceptúan de la aplicación de la presente Ordenanza los radioaficionados y aquellas instalaciones que deban realizar personas jurídicas de derecho público o privado, sin fines de lucro, cuyo domicilio principal esté ubicado en la comuna de San Fernando, y que sean necesarias para el cumplimiento de sus fines específicos.
