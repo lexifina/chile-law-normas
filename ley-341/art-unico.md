@@ -1,0 +1,1 @@
+ARTICULO UNICO. Destínanse las sumas de diezisiete mil y veinte mil pesos, respectivamente, a gastos de las Secretarías del Senado i de la Cámara de Diputados debiendo deducirse de ellas las cantidades que correspondan a las gratificaciones acordadas por dichas corporaciones a favor de sus empleados.
