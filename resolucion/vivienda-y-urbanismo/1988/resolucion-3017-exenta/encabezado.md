@@ -1,0 +1,4 @@
+SUSTITUYE NOMINAS DE AGRUPACIONES DE COMUNAS Y DE COMUNAS, DE LA REGION METROPOLITANA, PARA LOS EFECTOS DE POSTULAR AL SISTEMA QUE SEÑALA
+Santiago, 16 de Septiembre de 1988.- Hoy se resolvió lo que sigue:
+Núm. 3.017 exenta.- Vistos: El DS No. 62 (V. y U.), de 1984, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas destinadas a la Atención de Situaciones de Marginalidad Habitacional, y sus modificaciones, en especial lo dispuesto en la letra f) del artículo 10; la Resolución Exenta No. 2.679 (V. y U.), de 1987, que aprobó las nóminas de agrupaciones de comunas y de comunas para los efectos de postular al referido Sistema, y la proposición de modificaciones de aquélla, elaborada por la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región Metropolitana, dicto la siguiente:
+Resolución:
