@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización no Gubernamental de Desarrollo Humano'', la cual podrá usar indistintamente el nombre de ''O.N.G. Bastión'', con domiciliio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el N°1.848, de fecha 20 de octubre de 1999, ante el Notario Público Interino de San Miguel, doña Valeria del Carmen Ronchera Flores.
