@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre los Gobiernos de la República de Chile y de la República de Croacia, Referente a la Exención del Requisito de Visa para Portadores de Pasaportes Diplomáticos, Oficiales y Especiales, suscrito el 2 de mayo de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
