@@ -18,4 +18,4 @@ factible no 10
 seleccionado en llamados anteriores
 Subtotal 30
 Total 130 puntos
-5. Recursos Disponibles: 28.000 U.F.-
+5. Recursos Disponibles: 114.809 U.F.
