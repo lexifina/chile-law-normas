@@ -1,0 +1,1 @@
+Art. 2º Cada dirección y/o Departamento Municipal confeccionará la liquidación de los Derechos que proceda según se establece en esta Ordenanza, y los pagos deberán entregarse en la Tesorería Municipal, en el plazo que fije la Municipalidad.
