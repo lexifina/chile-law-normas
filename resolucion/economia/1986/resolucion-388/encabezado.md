@@ -1,0 +1,2 @@
+MODIFICA RESOLUCION N° 26, DE 1985
+(Extracto)
