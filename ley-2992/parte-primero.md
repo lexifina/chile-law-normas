@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Las entradas de las oficinas del Telégrafo del Estado que no costeen sus gastos i que el Presidente de la República determine, dentro de los tres meses siguientes a la fecha de esta lei, podrán ser percibidas, como única remuneracion fiscal, por el empleado que las sirva.
