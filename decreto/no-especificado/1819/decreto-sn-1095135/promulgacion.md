@@ -1,0 +1,1 @@
+- Dios guarde a Vuestra Soberanía muchos años.- Buenos Aires, Julio 21 de 1819.- Soberano Señor.- José Rondeau.- Soberano Congreso Nacional.
