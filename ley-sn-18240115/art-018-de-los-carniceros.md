@@ -1,0 +1,1 @@
+Art. 18. Dentro de la plaza, y por las calles se podrán vender libremente todas las volaterías como son tórtolas, perdices, patos, torcazas, &a. e igualmente huebos, todo jénero de miniestras, verduras y frutas maduras y en sazon.

@@ -1,0 +1,1 @@
+Art. 4.° Todo carnicero que no queriendo vender par su mano la carne envíe vendedores a la plaza, deberá dar al peon un papel firmado de su mano, que se presentará al Juez de Abastos, para que examine si dicha carne pertenece o no a los carniceros matriculados.
