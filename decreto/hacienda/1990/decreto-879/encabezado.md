@@ -1,0 +1,2 @@
+DEROGA DECRETO N° 196, DE 1987, Y AUTORIZA A ENTIDADES QUE SEÑALA PARA EMITIR POLIZAS QUE INDICA Núm. 879.- Santiago, 24 de Octubre de 1990.- Vistos: Lo informado por la Superintendencia de Valores y Seguros, en su oficio N° 004555, de 17 de Octubre de 1990, lo dispuesto en los artículos 68 y 73, letra d) de la Ley N° 10.336 y lo preceptuado en los artículos 19 N° 22 y 32 N° 8, de la Constitución Política de la República de Chile,
+Decreto:
