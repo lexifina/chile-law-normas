@@ -1,0 +1,1 @@
+Por resolución Nº 932, de 20 de mayo de 1999, de esta Subsecretaría, modifícase la resolución Nº 1.901 de 1998, de esta Subsecretaría, en el sentido de incorporar en su numeral 1º lo siguiente: PESQUERA PACIFICO SUR S.A.: Don Enrique.
