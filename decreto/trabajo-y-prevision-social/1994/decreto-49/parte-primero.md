@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del día 11 de Marzo de 1994, a don Julio Alfredo Valladares Muñoz, Profesor de Estado, (Rut 8.009.233-4), en el cargo de Director Nacional de Capacitación y Empleo, Nivel IV Grado 3° EUS, en el carácter de titular.
