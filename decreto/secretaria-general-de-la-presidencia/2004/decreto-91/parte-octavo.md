@@ -1,0 +1,1 @@
+Artículo octavo: La junta calificadora central estará compuesta por los cinco funcionarios de más alto nivel jerárquico, con excepción del Jefe Superior, y por un representante del personal designado según el estamento a calificar.
