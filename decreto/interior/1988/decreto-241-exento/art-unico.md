@@ -1,0 +1,3 @@
+Artículo único: Modifícase el artículo 1º del Decreto Supremo Nº 1.748, de Interior, en los siguientes términos:
+1.- Sustitúyese, en la Ia. Región, excepto la Provincia de Arica, al Jefe Reemplazante de la Defensa Nacional, General de Brigada Aérea (A), FERNANDEZ Cortés, Enrique, RUN Nº 3.851.057-6, por el Brigadier General de Ejército, GREENHILL Morales, Lautaro, RUN Nº 3.588.969-8.
+2.- Sustitúyese en la IIa. Región al Jefe Reemplazante de la Defensa Nacional, Coronel de Aviación, PARRA Santos, Jaime, RUN Nº 3.837.671-3, por el Coronel de Aviación, BARAHONA Valenzuela, Carlos, RUN Nº 4.006.288-N.
