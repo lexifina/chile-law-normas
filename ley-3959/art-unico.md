@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Carolina Saldivia viuda de don Jorje Pórter Wilkinson, nieta del servidor de la Independencia, el capitan de navío don Guillermo Wilkinson, el goce de una pension mensual de cien pesos, de que disfrutará con arreglo a la lei jeneral de montepío militar."
