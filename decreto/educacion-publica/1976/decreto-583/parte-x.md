@@ -1,0 +1,1 @@
+Decláranse Monumentos Históricos al edificio del Congreso Nacional y a los jardines que le rodean, que se encuentra ubicado en calle Compañía, entre las calles Bandera y Morandé de esta ciudad y al Edificio del Palacio de los Tribunales de Justicia, ubicado en calle Compañía, entre las calles Morandé y Bandera.
