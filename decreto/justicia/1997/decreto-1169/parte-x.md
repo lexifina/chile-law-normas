@@ -1,0 +1,1 @@
+Apruébase el acuerdo de disolución y cancélase la personalidad jurídica de la entidad denominada "Fundación Cultural Orshalon", concedida por decreto supremo Nº 168, de 2 de febrero de 1996, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
