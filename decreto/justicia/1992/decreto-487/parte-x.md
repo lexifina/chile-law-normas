@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Nacional de Empleados del Crédito Prendario", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 15 de julio de 1991 y 21 de febrero de 1992, otorgadas ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
