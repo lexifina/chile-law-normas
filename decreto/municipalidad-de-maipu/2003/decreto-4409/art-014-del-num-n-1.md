@@ -1,0 +1,1 @@
+Artículo 14º: La Dirección en cuestión presentará los proyectos evaluados y priorizados al Sr. Alcalde para su posterior analisis y aprobación posterior por el Concejo Municipal que determinará conjuntamente la entrega de los recursos financieros a las organizaciones adjudicadas.
