@@ -1,0 +1,1 @@
+Se declara que las Universidades particulares existentes a que se refiere el Art. 81 del Estatuto de la Enseñanza Universitaria, aprobado por decreto N.o 4,807 , de 4 del actual, son la Universidad Católica de Chile y la Universidad de Concepción.
