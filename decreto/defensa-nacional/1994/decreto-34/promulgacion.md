@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Feurza Aérea, Carabineros y Policía de Investigaciones de Chile.- GERMAN CORREA DIAZ, Vicepresidente de la República.- Edmundo Pérez Yoma, Ministro de Defensa Nacional.- Belisario Velasco Baraona, Ministro del Interior Subrogante.
+Lo que transcribo para su conocimiento.- Jorge Burgos Varela, Subsecretario de Guerra.
