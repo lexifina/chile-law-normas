@@ -1,0 +1,3 @@
+Publíquese en el Diario Oficial la solicitud de inscripción en el Registro de Partidos Políticos, del partido en formación "Social Democracia Chilena", cuya sigla es S.D. y su símbolo es un puño izquierdo cerrado que porta una rosa sin espinas, todo ello enmarcado en un circulo formado en su parte superior por la expresión "Social Democracia Chilena", y en su parte inferior, por tres franjas de distintos colores.
+Las escrituras públicas de constitución fueron otorgadas con fecha 15 de Junio de 1987 y 01 de Julio de 1987, ante el Notario Público de Santiago señor Osvaldo Pereira González.
+La solicitud se refiere a las Regiones X, XI y XII.
