@@ -1,0 +1,1 @@
+Artículo 17º.- El personal acogido al artículo 9º transitorio del decreto con fuerza de ley 209 y en actual servicio en las Fuerzas Armadas, conservará el derecho, aún cuando no haya cumplido el pago adicional dispuesto en ese artículo.

@@ -1,0 +1,1 @@
+Artículo 36º.- Para los efectos de lo establecido en el artículo 108, se considerarán además los años de abono válidos para todos los efectos legales que expresamente concedieron por gracia las leyes Nºs. 11.290 y 14.614.
