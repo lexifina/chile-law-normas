@@ -1,1 +1,1 @@
-Artículo tercero transitorio.- Reemplázanse en el artículo 3° transitorio del decreto ley N° 818, de 1974, las palabras "el decreto ley N° 749, de 1974" por "el artículo 66 de la Ley General de Bancos reemplazado por el presente decreto ley".
+ARTICULO 3° Reemplázanse en el artículo 3° transitorio del decreto ley 818, de 1974, las palabras "el decreto ley 749, de 1974" por "el artículo 66° de la Ley General de Bancos reemplazado por el presente decreto ley".
