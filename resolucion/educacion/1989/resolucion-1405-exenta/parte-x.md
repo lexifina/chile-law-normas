@@ -1,0 +1,4 @@
+Por resolución exenta No. 1.405 de fecha 11 de mayo de 1989 de la Subsecretaría de Educación Pública, se aprobaron las modificaciones introducidas al siguiente plan y programas de estudio al Centro de Formación Técnica La Frontera de Temuco, de la carrera y título técnico que se indica, para impartirse a contar del año 1989, con la siguiente denominación:
+Carrera: Secretariado Ejecutivo
+Título: Secretario (a) Ejecutivo (a) Secretario (a) Ejecutivo (a) especialidad Jurídico Secretario (a) Ejecutivo (a) mención en Comunicación Social Secretario (a) Ejecutivo (a) con mención en Bancos Secretario (a) Ejecutivo (a) Bilingüe Secretario (a) Ejecutivo (a) especialidad Computacional.
+Por este mismo cuerpo legal se reemplazaron las normas de evaluación, promoción y titulación aprobadas por resolución exenta de Educación No. 718 de 1983, las que podrán aplicarse a contar del año 1989.
