@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Programa de Asociación Chile-Japón para Promover la Cooperación Técnica entre ambos países, suscrito entre el Gobierno de la República de Chile y el Gobierno del Japón el 30 de junio de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
