@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Pentecostal de la Comunión de Los Santos", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de diciembre de 1980, 15 de octubre de 1984 y 10 de enero de 1985, otorgadas ante el Notario Público de Ancud, don Juan Roberto Arias Garrido.
