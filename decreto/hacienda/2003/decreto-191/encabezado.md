@@ -1,0 +1,3 @@
+OTORGA GARANTIA DEL ESTADO A LA EMISION DE BONOS DE LA EMPRESA DE LOS FERROCARRILES DEL ESTADO
+Núm. 191.- Santiago, 3 de marzo de 2003.- Vistos: el artículo 32 número 8 de la Constitución Política de la República de Chile; el D.L. Nº 1.263 de 1975; el artículo 11 de la ley Nº 18.196; la ley Nº 18.550, los artículos 1º y 2º de la ley Nº 19.847; el decreto exento conjunto Nº 26 de 23.01.2003 de los Ministerios de Hacienda y Economía, Fomento y Reconstrucción; y el Convenio de Programación Nº 4, de 2003, suscrito entre el Comité Sistema de Empresas de la Corporación de Fomento de la Producción y la Empresa de los Ferrocarriles del Estado,
+D e c r e t o:
