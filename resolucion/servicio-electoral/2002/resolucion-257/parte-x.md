@@ -1,0 +1,2 @@
+1. Modifícase, sólo para el año 2002, el funcionamiento de la Junta Inscriptora de Juan Fernández, dispuesto en la resolución O Nº 4/2002, en el sentido que dicha Junta Inscriptora funcionará en los meses de julio, agosto y septiembre del año 2002, sin perjuicio de los períodos extraordinarios que contempla la ley.
+2. Publíquese la presente resolución en el Diario Oficial, y en un periódico de la región respectiva.
