@@ -1,0 +1,1 @@
+ARTICULO 5° En el año 1975, la parte no exenta del impuesto territorial y el derecho de aseo se harán efectivos mediante roles de reemplazo que se pondrán en cobranza en diciembre del mismo año. El pago respectivo deberá efectuarse también en el mes indicado.

@@ -1,0 +1,1 @@
+ARTICULO 4° Tampoco estarán afectos a lo dispuesto en el artículo 18° del presente decreto los bienes provenientes del extranjero que lleguen a las Regiones mencionadas en dicho artículo, cuyos registros correspondan a solicitudes de importación con cobertura diferida, aprobadas por el Banco Central con anterioridad al 1° de enero de 1975.
