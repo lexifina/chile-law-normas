@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese permiso, hasta por tres años, al Teniente-Coronel de Ejército, don Luis A. Cabrera, para que pueda prestar sus servicios a las órdenes del Gobierno de la República del Ecuador, conservando sus empleos i antigüedades en el Ejército de Chile.
