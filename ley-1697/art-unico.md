@@ -1,0 +1,1 @@
+Artículo único. Se autoriza a la Municipalidad de Peñaflor para que pueda conceder hasta por treinta años, el uso de sus calles, caminos i plazas para el establecimiento de un ferrocarril de traccion animal o a vapor.
