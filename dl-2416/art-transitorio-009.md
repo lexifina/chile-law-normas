@@ -1,1 +1,1 @@
-Artículo 9°.- A contar de la fecha de instalación del Segundo Juzgado de Letras de Mayor Cuantía de Santa Cruz, se iniciarán los turnos a que se refiere el artículo 175, del Código Orgánico de Tribunales.
+Artículo 9°.- A contar de la fecha de instalación del Segundo Juzgado de Letras de Mayor Cuantía de Santa Cruz, se iniciarán los turnos a que se refiere el artículo 175 del Código Orgánico de Tribunales.
