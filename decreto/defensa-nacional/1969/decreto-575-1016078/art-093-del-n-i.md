@@ -1,0 +1,4 @@
+Artículo 93.o- Los cuadernos de cálculo que figuran en los requisitos de Oficiales de Cubierta o Puente, serán confeccionados a lápiz o tinta, en orden cronológico. Deben contener su índice inicial en el que se indique el número de cálculos que se le exige, la cantidad que presenta de cada uno y las páginas en que se encuentran.
+Este cuaderno debe ser el mismo en el cual el candidato hizo sus cálculos originales, debiendo figurar todas las operaciones y correcciones.
+Los cálculos (observaciones astronómicas y otros) corresponderán a los efectuados en su actual grado y llevarán el V° B° con nombre y timbre del Capitán a cuyas órdenes estaba el Oficial al hacerlos.
+Este cuaderno previa revisión y firma del Capital, debe ser presentado cada seis meses a la Inspección de Navegación y Maniobras de la Dirección para su revisión, en Valparaíso. Estas visaciones semestrales son requisitos indispensables para poder presentarse a exámenes.

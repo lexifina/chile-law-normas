@@ -1,0 +1,1 @@
+Artículo 68.o- En aquellas materias que consulten examen escrito y oral, el candidato que obtenga en el primero menos del 20% del puntaje total se considerará reprobado en dicha materia, no pudiendo rendir el examen oral.

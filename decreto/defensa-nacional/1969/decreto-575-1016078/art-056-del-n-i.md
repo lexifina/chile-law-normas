@@ -1,0 +1,1 @@
+Artículo 56.o- Podrán también presentarse a examen los Oficiales a quienes les falte seis meses o menos del tiempo reglamentario de embarco. Sin embargo, en caso de ser aprobados, el título respectivo se les otorgará sólo cuando hayan cumplido dicho tiempo.
