@@ -1,0 +1,1 @@
+Artículo 15: Edificación en predios existentes. Los proyectos de construcción, de construcción, reparación, alteración y ampliación que se emplacen en predios existentes que no cumplan con las superficies y frentes prediales minimos establecidos en esta Ordenanza Especial, se aprobarán dándose cumplimiento a las demás normas que se establecen en ella.

@@ -1,0 +1,1 @@
+Artículo 17: Para los efectos de la aplicación de la presente Ordenanza Especial, el área territorial del Seccional está conformada por las zonas Z1 y Z2. Los limites de dichas zonas son los fijados en el plano.
