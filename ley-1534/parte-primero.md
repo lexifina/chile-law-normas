@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Declárase de utilidad pública los terrenos de propiedad particular o municipal necesarios para establecer un camino público que una la poblacion de San Gregorio con la estacion de Ñiquen, ya sea partiendo del mismo San Gregorio, ya sea de algun punto del camino público entre San Gregorio i San Cárlos.
