@@ -1,0 +1,10 @@
+PROMULGA EL ESTATUTO DEL CENTRO INTERNACIONAL DE INGENIERIA GENETICA Y BIOTECNOLOGIA Y SU PROTOCOLO COMPLEMENTARIO
+Núm. 396.- Santiago, 17 de marzo de 1998.- Vistos: Lo dispuesto en los artículos 32, Nº17, y 50 Nº1), de la Constitución Política de la República.
+Considerando:
+Que con fecha 13 de septiembre de 1983 el Gobierno de Chile suscribió, en Madrid, España, el Estatuto del Centro Internacional de Ingeniería Genética y Biotecnología, y con fecha 4 de abril de 1984 suscribió, en Viena, Austria, el Protocolo que complementa el Nº2. del artículo 1 de dicho Estatuto.
+Que dichos Acuerdos Internacionales fueron aprobados conforme a los procedimientos constitucionales pertinentes.
+Que el Instrumento de Ratificación del mencionado Estatuto fue depositado ante el Secretario General de las Naciones Unidas con fecha 27 de abril de 1994, con las siguientes reservas:
+"a) el Gobierno de Chile formula reserva en relación con lo que dispone el número 3. del artículo 13 del Estatuto, en el sentido de que, de conformidad con lo que prescriben sus normas constitucionales y legales internas, los bienes y haberes del Centro pueden ser expropiados en virtud de una ley general o especial que autorice la expropiación por causa de utilidad pública o de interés nacional, calificada por el legislador.
+b) el Gobierno de Chile formula reserva en relación con lo que disponen los números 5. 6. y 7. del artículo 13 del Estatuto, en el sentido de que las prerrogativas e inmunidades de los representantes de los Miembros, de los funcionarios y de los expertos del Centro se otorgarán en los términos señalados en dichos textos, salvo cuando alguna de esas personas tenga la nacionalidad chilena."
+Que ambos Acuerdos Internacionales entraron en vigor internacional el 3 de febrero de 1994, de conformidad con lo dispuesto en el artículo 21 del Estatuto del Centro Internacional de Ingeniería Genética y Biotecnología, y que dicho Estatuto entró en vigor internacional para Chile el 27 de mayo de 1994, acorde con lo que dispone el Nº 2. del mencionado artículo 21.
+D e c r e t o:
