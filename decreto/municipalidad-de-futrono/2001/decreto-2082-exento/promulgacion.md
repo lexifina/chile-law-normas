@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en extracto en el Diario Oficial y con 1.000 ejemplares para distribuir a organizaciones comunitarias y comunidad y archívese.- Octavio Cazaux González, Alcalde.- Rebeca Asenjo Jaramillo, Secretaria Municipal.
