@@ -1,0 +1,1 @@
+"Artículo único.- Concédese amnistía a don Sergio Elizardo Fuentealba Betanzo por el delito de maltrato de obra a Carabineros de servicio a que fue condenado por el IV Juzgado Militar de Valdivia, por sentencia de 6 de septiembre de 1967 recaída en el proceso N.o 143-67 del referido Tribunal.".
