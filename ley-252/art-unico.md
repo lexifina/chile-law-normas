@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la "Sociedad de Socorros Mútuos de Artesanos de Concepcion" el permiso requerido por el artículo 556 del Código Civil, para que pueda conservar por treinta años la propiedad de un bien raiz que posee en dicha ciudad, ubicado entre las calles de Carrera i Tucapel.
