@@ -1,0 +1,1 @@
+Artículo único.- Auméntase de 1 a 3 la dotación máxima de vehículos autorizada para la Comisión Nacional de la Reforma Administrativa en la Partida 01, Capítulo 03 del Presupuesto del Sector Público, vigente para el año 1980.
