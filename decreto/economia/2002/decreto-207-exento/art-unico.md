@@ -2,7 +2,7 @@ Artículo único.- Modifícase el decreto supremo Nº 509 de 1997, del Ministeri
 18) En el sector denominado "Maitencillo", un área inscrita en la figura irregular, entre la línea de la costa y los vértices cuyas coordenadas son las siguientes:
 (CARTA IGM 3115-7130; ESC. 1:50.000; 1ª ED. 1967)
 Vértice Latitud S. Longitud W.
-A 31°15'48,65" 71°37'55,31"
+A 31°15'48,65" 71°37'57,71"
 B 31°15'48,65" 71°38'23,81"
 C 31°16'25,94" 71°38'23,81"
 D 31°16'25,94" 71°38'10,79"
