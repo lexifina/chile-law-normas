@@ -1,0 +1,1 @@
+Artículo 6° El portador debe habilitar los servicios de informaciones y de recepción de reclamos, dentro del plazo de tres meses, contado desde la fecha de publicación de este Reglamento en el Diario Oficial. Durante dicho plazo, la compañía telefónica deberá traspasar los reclamos recibidos a los respectivos portadores, en términos no discriminatorios.

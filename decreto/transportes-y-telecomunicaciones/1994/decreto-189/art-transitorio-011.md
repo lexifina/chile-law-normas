@@ -1,0 +1,1 @@
+Artículo 11° La compañía telefónica tendrá un plazo de dos meses, contados desde la fecha de publicación de este Reglamento en el Diario Oficial, para cumplir cabalmente las especificaciones de la cuenta única, indicadas en el inciso primero del artículo 43°.
