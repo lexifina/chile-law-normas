@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede un suplemento de cuatro mil pesos al ítem 20 de la partida 2.a del presupuesto del Ministerio del Interior, para gastos jenerales de la Secretaría de la Cámara de Diputados.
