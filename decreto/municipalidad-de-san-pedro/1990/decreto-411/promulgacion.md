@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República y transcríbase a las reparticiones Municipales, regístrese y archívese.- Guillermo Varas Fournet, Alcalde de San Pedro.- José Rubio Garrido, Secretario Municipal.
