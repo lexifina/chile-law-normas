@@ -1,0 +1,1 @@
+1º.- Téngase por aprobada la modificación del Plan Regulador Intercomunal de Valparaíso, Sector El Llano y Normandie, Comunas de Quintero y Puchuncaví, aprobado mediante decreto supremo Nº30, del MOP, de 12 de enero de 1965, publicado en el Diario Oficial el 1 de marzo de 1965 y sus modificaciones posteriores, en la siguiente forma:
