@@ -1,0 +1,2 @@
+Y, por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlgase y llévese a efecto como Ley de la República.
+Santiago, a dieciséis de Febrero de mil novecientos treinta y ocho.- ARTURO ALESSANDRI.- Ricardo Bascuñán S.
