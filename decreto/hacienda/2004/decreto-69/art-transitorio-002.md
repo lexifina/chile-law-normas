@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Las normas contenidas en el Título III comenzarán a regir respecto de todas las promociones que se dispongan a contar del 21 de diciembre de 2003, sin considerar la fecha en que se haya producido el hecho que genera dicho proceso.
