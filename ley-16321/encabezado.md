@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA ENAJENAR LA PROPIEDAD FISCAL QUE OCUPA LA SEDE DE LA EMBAJADA DE CHILE EN BUENOS AIRES
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
