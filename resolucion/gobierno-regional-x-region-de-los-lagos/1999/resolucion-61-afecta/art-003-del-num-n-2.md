@@ -1,0 +1,1 @@
+Artículo 3.- Manténganse en estas zonas toda la normativa pertinente relativa a Usos de Suelos Permitidos, Usos de Suelos Prohibidos y Normas Específicas contempladas en el artículo 22 de la Ordenanza Local del Plan Regulador Comunal vigente de Valdivia, para las zonas: ZU -1, ZU -2, ZR -1, respectivamente.-

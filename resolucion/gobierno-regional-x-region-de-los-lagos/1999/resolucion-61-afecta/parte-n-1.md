@@ -1,0 +1,1 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de Valdivia, comuna de Valdivia, provincia de Valdivia, en conformidad a lo indicado en el plano Código PR - VAL 14/M 98-01 y 98-02, denominado ''Plan Regulador Comunal de Valdivia, Modificación 98-01 y 98-02'', a escala 1:5.000, documento elaborado por la Dirección de Obras de la I. Municipalidad de Valdivia.
