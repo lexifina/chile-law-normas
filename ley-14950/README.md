@@ -1,0 +1,6 @@
+# Ley 14.950: AUTORIZA A LA MUNICIPALIDAD DE LOTA PARA CONTRATAR UN PRESTAMO QUE PRODUZCA HASTA LA CANTIDAD DE E° 60.000 CON EL FIN DE DESTINARLOS A DIVERSAS OBRAS DE ADELANTO LOCAL; PARA SU SERVICIO ESTABLECE UNA CONTRIBUCION ADICIONAL DE UN UNO POR MIL SOBRE EL AVALUO DE LOS BIENES RAICES DE LA COMUNA Y PRORROGA LA CONTRIBUCION ADICIONAL ESTABLECIDA EN EL ARTICULO 4° DE LA LEY 11.936, DE 10 DE NOVIEMBRE DE 1955.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27995&idVersion=1962-10-23>
+- Date: 1962-10-23 (LeyChile (BCN), versión «Única» vigente desde el 23 de octubre de 1962 (1962-10-23); publicada en el Diario Oficial el 23 de octubre de 1962, promulgada el 10 de octubre de 1962)
+- Text layer: html
+- Units: 10
