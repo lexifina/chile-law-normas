@@ -1,0 +1,3 @@
+Por resolución No. 387, de 30 de Marzo de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Leonel Polgatti y Compañía Limitada, "Pesquera Polmar Limitada", R.U.T. No.
+79.719.210-4, domiciliada en Santiago, para ampliar las actividades pesqueras, autorizadas por resolución No. 902, de 1987, de esta Subsecretaría en orden a operar con la embarcación en construcción que tiene autorizada por resolución antes citada, en el litoral de la VIII Región, donde podrá extraer los recursos hidrobiológicos: Machuelo y merluza de cola.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
