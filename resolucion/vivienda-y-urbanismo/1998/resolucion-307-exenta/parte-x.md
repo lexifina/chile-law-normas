@@ -7,9 +7,11 @@ A. Viviendas Básicas Gestión Serviu
 Oferta Nº1:
 Comuna Talca
 Localidad Sector Pobl. Las Américas V Etapa
-Nº Viviendas disponibles 88 dtos. en 1º, 2º y 3º piso
+Nº Viviendas disponibles 120 dtos. en 1º, 2º y 3º
+piso
 Superficie c/vivienda 38,23 m2 edificados
-Valor Promedio 230 - 237 - 223 U.F. aprox.
+Valor Promedio 230 - 237 - 223 U.F.
+aprox.
 Ahorro para postular 5 U.F. mínimo
 Ahorro para Asignación 10 U.F. mínimo
 Subsidio Minvu 140 U.F. máximo
@@ -42,16 +44,19 @@ Ahorro para Asignación 11 U.F. mínimo
 Subsidio Minvu 140 U.F. máximo
 B.- Programa Arriendo o Comodato de Vivienda para Adulto Mayor
 Oferta Nº5:
-Comuna Linares Pobl. Las Pataguas
+Comuna Linares
+Pobl. Las Pataguas
 Nº viviendas disponibles 10 viv. en un piso
 Superficie c/vivienda 32,28 m2 edificados
 Oferta Nº6:
-Comuna Talca Población Las Américas V etapa
+Comuna Talca
+Población Las Américas V etapa
 Nº viviendas disponibles 12 viv. en primer piso
 Superficie c/vivienda 38,23 m2 edificados
 C.- Programa de Privados
 Oferta Nº7:
-Programa de Vivienda Progresiva Primeras Etapas - Alternativa de postulación Individual o colectivo
+Programa de Vivienda Progresiva Primeras Etapas
+- Alternativa de postulación Individual o colectivo
 - Monto Subsidio 150 ó 132 U.F. máximo
 - Ahorro mínimo postulación 8 U.F. mínimo
 - Subsidios disponibles 500 certificados
@@ -59,7 +64,8 @@ aproximados
 - Recursos disponibles 66.000 U.F.
 - Localización Toda la región
 Oferta Nº8:
-Programa de Vivienda Progresiva Segundas Etapas - Alternativa de postulación Individual o colectiva
+Programa de Vivienda Progresiva Segundas Etapas
+- Alternativa de postulación Individual o colectiva
 - Monto subsidio 35 U. F. máximo
 - Ahorro postulación 5 U.F. mínimo
 - Crédito Serviu máx. 30 U.F. máximo
@@ -67,7 +73,8 @@ Programa de Vivienda Progresiva Segundas Etapas - Alternativa de postulación In
 - Localización Toda la región
 - Recursos disponibles 3.200 U.F.
 Oferta Nº9:
-Programa de Vivienda Básica Libre Elección - Alternativa de postulación Individual o colectiva
+Programa de Vivienda Básica Libre Elección
+- Alternativa de postulación Individual o colectiva
 - Monto subsidio 140 U.F. máximo
 - Ahorro postulación 20 U.F. mínimo
 - Crédito Hipotecario Serviu 100 U.F. máximo
