@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Luisa Salinas v. de Lynch, nieta del servidor de la Independencia, don Francisco de la Lastra, el goce de una pension anual de dos mil cuatrocientos pesos ($ 2,400), de la que disfrutará, conjuntamente con sus dos hijos menores, y con arreglo a la lei jeneral de montepío militar."
