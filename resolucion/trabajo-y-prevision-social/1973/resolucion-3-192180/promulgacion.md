@@ -1,0 +1,2 @@
+Acordada en Santiago, a 24 de Abril de 1973, por los miembros de la Comisión, señores Carlos Pérez Benítez, Alfonso Salinas Urbina, Antonio Fuentes Araneda, Humberto Urriaga San Martín y Duhamel Aravena Astudillo, quienes votaron favorablemente, y los señores Angel Peñaloza Eyraud, Manfredo Messenger Landsberger y Jesús Manríquez Burboa, quienes votaron en contra.
+Comuníquese, publíquese y archívese.- Lucy Montriou Munita, Secretario.
