@@ -1,0 +1,3 @@
+MODIFICA DISPOSICIONES DE LA ORDENANZA MUNICIPAL
+Nº 3.764.- Limache, 19 de Diciembre de 1994.- Vistos: el acuerdo del Consejo en sesión ordinaria de fecha 07/12/94; La Ordenanza Municipal Decreto Alcaldicio Nº 2.052 de f. 31/12/86 y sus modificaciones Decretos Alcaldicios Nº 1.443 de fecha 01/09/88; 2.096 de f. 27.12.91 y Nº 3.081 de f. 26/11/93 respectivamente "Ordenanza Local Sobre Derechos Municipales por Concesiones, Permisos y Servicios" publicaciones en los Diarios Oficiales de fechas 16/01/87; 17/09/88; 30/01/92 y 25/03/94 respectivamente; el D.L. Nº 3.063 de 1979 Ley de Rentas Municipales y el uso de las atribuciones que me confiere la Ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades.
+D e c r e t o:
