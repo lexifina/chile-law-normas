@@ -30,12 +30,9 @@ los remates de las especies D.O. 31.05.2002
 incautadas o decomisadas de
 conformidad con la Ley de
 Alcoholes, que mantendrá bajo
-su custodia. El remate se
-efectuará una vez que lo autorice
-el Ministerio Público, el juez
-de garantía o el tribunal de
-juicio oral en lo penal, según
-corresponda.
+su custodia. El remate se LEY 19925
+efectuará una vez que lo autorice Art. QUINTO
+el tribunal respectivo. D.O. 19.01.2004
 Inc. 3° Art. 32 La Dirección General del Crédito
 DFL. 263 de 1953. Prendario podrá, por intermedio
 Art. 38 DFL. de sus funcionarios especialmente
