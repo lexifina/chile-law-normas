@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Valparaíso Tango Club", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 04 de agosto y 07 de septiembre de 1992, otorgadas ante los notarios públicos de Valparaíso, don Jorge Aspillaga Fajardo, suplente de don Alfonso Díaz Sanhueza y de Santiago, don Eduardo Pinto Peralta, respectivamente.
