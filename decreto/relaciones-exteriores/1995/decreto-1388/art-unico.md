@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el convenio por el cual se reconstituyen las Oficinas Agrícolas del Commonwealth con el nombre de C.A.B. International, suscrito en Londres el 8 de julio de 1986; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
