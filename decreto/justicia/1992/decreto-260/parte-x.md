@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Investigación y Asesoría Sindical", que podrá usar la sigla "CIASI", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por lo cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 31 de Enero de 1991 y 04 de Febrero de 1992, otorgadas ante los Notarios Públicos de Santiago, don Enrique Morgan Torres y don Guillermo Le-Fort Campos, Suplente del anterior, respectivamente.
