@@ -1,0 +1,1 @@
+Artículo Transitorio: Los establecimientos de traslado de pacientes que se encuentren en funciones a la fecha de publicación del presente reglamento, tendrán un plazo de un año contado desde ese día para ajustarse a sus disposiciones y solicitar su respectiva autorización de funcionamiento.
