@@ -1,0 +1,14 @@
+RECHAZA LAS CANDIDATURAS A DIPUTADO QUE SEÑALA
+Núm. 0-2578 exenta.- Santiago, 21 de Agosto de 1989.- Visto y considerando:
+1) Las declaraciones de candidaturas a Diputado por el período constitucional 1990-1994, formuladas ante este Servicio.
+2) Que, de conformidad al artículo 44 de la Constitución Política para ser diputado es necesario ser ciudadano con derecho a sufragio, tener cumplidos veintiún años de edad y haber cursado la Enseñanza Media o equivalente.
+3) Que, el artículo 54 de la Constitución Política establece que no pueden ser candidatos a diputados las personas que tengan las inhabilidades ahí establecidas.
+4) Que, el artículo 16 No. 2 de la Constitución Política establece que el derecho a sufragio se suspende por hallarse la persona procesada por delito que merezca pena aflictiva o por delito que la ley califique como conducta terrorista.
+5) Que, el artículo 3° de la Ley 18.700 dispone que ningún candidato podrá figurar en más de una declaración.
+6) Que, el artículo 3° Bis de la Ley 18.700 obliga a que la declaración de candidatura hecha en pacto electoral, sólo podrá incluir candidatos de los partidos políticos que se encuentren legalmente constituidos en la respectiva región.
+7) Que, el artículo 4° de la Ley 18.700 prescribe que las candidaturas de un partido político deberán conformarse con personas que tengan a lo menos dos meses de afiliación a ese partido, con anticipación al vencimiento del plazo de la declaración respectiva; y, que tratándose de declaraciones de candidaturas en pacto electoral, podrán incluirse a candidatos afiliados a cualquiera de los partidos integrantes del pacto o candidatos independientes, debiendo estos últimos no haber estado afiliados a partido político alguno dentro de los dos meses anteriores al vencimiento del plazo.
+8) Que, el artículo 9° de la Ley 18.700 dispone que sólo podrán ser candidatos de un partido político las personas que figuren como afiliados en el duplicado del respectivo registro general que se encuentra en poder del Director del Servicio Electoral, el cual debió remitirse por los partidos políticos a más tardar el 11 de Julio de 1989, según prescribe el artículo 15 transitorio letra f) de la misma ley.
+9) Que de conformidad a lo dispuesto en el artículo 11 de la ley 18.700 el patrocinio de candidaturas independientes requiere la suscripción de una declaración jurada ante Notario, de sus patrocinantes de no estar afiliado a un partido político o en formación.
+10) Que, el artículo 17 inciso 3° de la Ley 18.700 expresa que no se invalidarán las candidaturas independientes por personas afiliadas a partidos políticos salvo que ellas representen más del 5% del total de los patrocinantes.
+11) Que, el artículo 1° transitorio de la Ley 18.700 señala el número mínimo de patrocinantes de candidaturas independientes a diputados en los distintos distritos electorales.
+Resuelvo:
