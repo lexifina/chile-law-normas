@@ -1,0 +1,1 @@
+Decimonoveno: Las infracciones a la presente ordenanza serán denunciadas ante el Juzgado de Policía Local el que las sancionará con multas de 1 a 3 UTM., todo sin perjuicio de las demás atribuciones que la ley entrega a estos tribunales.
