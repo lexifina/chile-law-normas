@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 01 de Agosto del año en curso, la renuncia voluntaria presentada por don Luis Ortiz Lorenzo, Coronel de Ejército (R), al cargo de Rector del Instituto Profesional de Santiago, otorgado según Decreto No. 1315/81.
