@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Letras de Chile'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de enero y 8 de agosto de 2000, ambas otorgadas ante los Notarios Públicos de Santiago, don Rubén Galecio Gómez y don Patricio Zaldívar Mackenna, respectivamente.
