@@ -1,0 +1,1 @@
+Artículo 1°.- Los Campings ya construidos y debidamente autorizados con anterioridad a la dictación del presente reglamento, tendrán un plazo de 6 meses a contar de la publicación de éste en el Diario Oficial, para adecuarse y ajustar sus condiciones al presente reglamento.
