@@ -1,0 +1,1 @@
+Artículo séptimo: Por razones impostergables de buen servicio las personas indicadas darán cumplimiento a la comisión dispuesta sin esperar la total tramitación de este acto administrativo y durante su permanencia en el extranjero conservarán la propiedad de sus cargos o empleos percibiendo sus rentas en moneda nacional.

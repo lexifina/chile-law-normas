@@ -1,0 +1,1 @@
+Artículo octavo: Los gastos que implique la aplicación del presente decreto, incluido el pago de los viáticos que procedan, serán con cargo a los fondos que el Ministerio de Hacienda coloque para estos efectos a disposición del Ministerio del Interior. Este financiamiento se imputará al ítem 05-01-01-25-33-030 "Transferencias a Entidades y Organismos del Sector Público".
