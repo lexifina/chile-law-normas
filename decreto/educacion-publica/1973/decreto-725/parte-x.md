@@ -1,0 +1,1 @@
+Decláranse Zonas Típicas el pueblo de Tarapacá, de la provincia de Tarapacá, y toda la Isla de Mancera, de una superficie aproximada de 1,8 Kms2., ubicada en el estuario del río Valdivia, de la provincia de Valdivia.
