@@ -1,0 +1,1 @@
+Artículo segundo Para los efectos de esta resolución, se entenderá por permanencia, el período de tiempo que se extiende desde la entrada de la mercadería a la aduana chilena en el puerto de ingreso hasta la salida de la misma desde la aduana en el puerto de egreso.
