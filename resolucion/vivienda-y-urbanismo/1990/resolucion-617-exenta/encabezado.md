@@ -1,0 +1,4 @@
+APRUEBA NOMINAS DE POSTULANTES SELECCIONADOS PARA EL TERCER LLAMADO 1989 DEL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL Y FIJA DISTRIBUCION POR TRAMOS Y POR REGIONES
+Santiago, 09 de Febrero de 1990. Hoy se resolvió lo que sigue:
+Núm. 617 exenta.- Visto: El DS No. 44 (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional, y en especial lo dispuesto en sus artículos 15, 16, 17, 35 números 5 y 11 y en sus artículos 2° y 4° transitorios; las resoluciones exentan No. 3.935 y No. 3.936, ambas de este Ministro, de fecha 10 de noviembre de 1989, publicadas en el Diario Oficial del 13 de noviembre de 1989, la primera de ellas modificada por resolución exenta No. 0383, de fecha 26 de enero de 1990, de este Ministerio, dicto la siguiente:
+Resolución:
