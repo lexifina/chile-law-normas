@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial. Gutenberg Martínez Ocamica, Presidente de la Cámara de Diputados.- Carlos Loyola Opazo, Secretario de la Cámara de Diputados.
