@@ -1,0 +1,3 @@
+REAJUSTA MONTO DE INGRESOS ESTABLECIDOS EN LA LEY Nº 18.469
+Núm. 1.272 exenta.- Santiago, 17 de Junio de 1991.- Visto: Lo dispuesto en el artículo 29 de la Ley N° 18.469 y en el artículo 61 de su Reglamento, aprobado por decreto supremo N° 369, de 1985, del Ministerio de Salud; en los decretos supremos N° 1.106, de 1987 y N° 1 de 1989, de los Ministerios de Hacienda y Salud, respectivamente; en las resoluciones exentas N° 1.661, de 1989 y N° 973, de 1990, ambas de esta última Secretaría de Estado, y teniendo presente las facultades que me conceden los citados artículos 29 y 61, dicto la siguiente
+Resolución:
