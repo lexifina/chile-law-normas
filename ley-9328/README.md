@@ -1,0 +1,6 @@
+# Ley 9.328: AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA QUE TRANSFIERA A LA SOCIEDAD CONSTRUCTORA DE ESTABLECIMIENTOS EDUCACIONALES, A LA CAJA DE LA HABITACION POPULAR Y AL CUERPO DE CARABINEROS DE CHILE, LOS TERRENOS FISCALES QUE INDICA, UBICADOS EN LA COMUNA DE RETIRO, DEL DEPARTAMENTO DE PARRAL, CON EL FIN DE QUE ESTAS INSTITUCIONES CONSTRUYAN UN GRUPO ESCOLAR, POBLACIONES OBRERAS Y UN RETEN, RESPECTIVAMENTE.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=26016&idVersion=1984-12-28>
+- Date: 1984-12-28 (LeyChile (BCN), versión «Única» vigente desde el 28 de diciembre de 1984 (1984-12-28); publicada en el Diario Oficial el 2 de marzo de 1949)
+- Text layer: html
+- Units: full text (no article headings found)
