@@ -1,2 +1,0 @@
-Artículo 2°.- Las transferencias de dominio dispuestas en el artículo anterior y sus correspondientes inscripciones deberán materializarse dentro del plazo máximo de dos años, contados desde la fecha de publicación del decreto con fuerza de ley 321, de 1960, en el Diario Oficial.
-Dentro del mismo plazo deberán delimitarse los terrenos y separarse los servicios para el funcionamiento y total organización de ASMAR.
