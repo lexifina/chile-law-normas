@@ -1,0 +1,1 @@
+Anótese, notifíquese y publíquese.- Jaime Schatz Prilutzky, Superintendente.- Lo que comunica a Ud. para su conocimiento.- Saluda atentamente a Ud., Paulina Concha Gazmuri, Jefe depto. Adm. y Finanzas.
