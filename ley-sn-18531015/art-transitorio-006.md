@@ -1,0 +1,1 @@
+Art. 6.° "Desde la promulgacion de la presente lei se procederá a hacer los nombramientos de los comisionados de que habla el artículo 2.°, gozando de un sueldo que guarde consonancia con el cargo conferido i el lugar en que deban desempeñarlo."
