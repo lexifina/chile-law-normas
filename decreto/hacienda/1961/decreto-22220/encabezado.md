@@ -1,1 +1,16 @@
-(sin texto)
+PONE EN VIGENCIA LA LISTA NACIONAL DE CHILE CONFORME AL TRATADO DE MONTEVIDEO Y CONCEDE VENTAJAS A PRODUCTOS ORIGINARIOS DE PARAGUAY
+Núm. 22,220.- Santiago, 26 de Diciembre de 1961.- Considerando:
+Que con fecha 18 de Febrero de 1960 Chile suscribió el Tratado de Montevideo, que instituye la Asociación Latinoamericana de Libre Comercio;
+Que por decreto N° 269, de fecha 2 de Mayo de 1961, del Ministerio de Relaciones Exteriores, se promulgó dicho instrumento internacional y se ordenó cumplir como ley de la República, en virtud de la aprobación otorgada por el Honorable Congreso Nacional y del depósito del instrumento de ratificación respectivo;
+Que el Tratado establece que la Zona de Libre Comercio se perfeccionará en un período no superior a 12 años, durante el cual las Partes Contratantes eliminarán, gradualmente, para lo esencial de su comercio recíproco, los gravámenes y restricciones de todo orden que incidan sobre la importación de los productos originarios del territorio de cualquier Parte Contratante;
+Que el objetivo mencionado se cumplirá por medio de negociaciones periódicas, entre las Partes Contratantes y de las cuales resultarán, además de la Lista Común, Listas Nacionales, con las reducciones anuales de gravámenes y demás restricciones que cada Parte Contratante concede a las otras Partes Contratantes;
+Que, para los efectos previstos en el Tratado, se entiende por gravámenes los derechos aduaneros y cualesquiera otros recargos de efectos equivalentes, sean de carácter fiscal, monetario o cambiario que incidan sobre las importaciones;
+Que en conformidad al artículo 32, letra a), del Tratado de Montevideo, las Partes Contratantes pueden autorizar a una Parte para conceder a otra Parte Contratante de menor desarrollo económico relativo, ventajas no extensivas a las demás, con el fin de estimular la instalación o expansión de sus actividades productivas;
+Que, conjuntamente con suscribirse dicho Tratado, se declaró por las Partes Contratantes, en un Protocolo especial, que Paraguay se encuentra en la situación de invocar los tratamientos previstos para los referidos países de menor desarrollo económico relativo;
+Que la Conferencia, en su primer período de sesiones, aprobó la resolución N° 12, de 1º de Septiembre de 1961, por la cual se autoriza a las Partes a otorgar a Paraguay ventajas no extensivas a las demás Partes Contratantes.
+Y vistos:
+La resolución N° 28, de la Conferencia, que aprueba el Acta de Negociaciones, de fecha 11 de Diciembre de 1961, suscrita por los representantes de las Partes Contratantes, que refleja el resultado de las negociaciones efectuadas en el primer período de sesiones de la Conferencia:
+El acuerdo de las Partes Contratantes de que las Listas Nacionales resultantes de estas negociaciones entren en vigencia el 1º de Enero de 1962;
+Los acuerdos del Comité Ejecutivo del Banco Central de Chile, que liberan de depósito la importación de las mercaderías a que se refiere el presente decreto;
+El oficio N° 17.579, de fecha 19 de Diciembre de 1961, del Ministerio de Relaciones Exteriores, y Vistos, además, las facultades que me confiere el Tratado de Montevideo y el artículo 169 de la ley 13,305, lo acordado en el Acta de negociaciones citada y sus resoluciones adjuntas y la Lista Nacional de Chile convenida en la Conferencia,
+Decreto:
