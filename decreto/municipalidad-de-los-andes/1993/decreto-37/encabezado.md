@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA N° 1, DE 1992 Los Andes, enero 18 de 1993.- Hoy la Alcaldía decretó lo siguiente:
+Núm. 37.- Vistos: - La necesidad de modificar la Ordenanza N° 1, de 1992, que fija valores correspondientes a los derechos municipales que deben cancelar las personas que impetren y obtengan concesiones, permisos o servicios que conceda la I. Municipalidad de Los Andes, el Acuerdo N° 32 de 15 de enero de 1993, del Concejo Municipal de Los Andes, el artículo 43 del D.L. N° 3.063, de 1979, sobre Rentas Municipales; la Resolución N° 55 de 1992, de Contraloría General de la República; las facultades y atribuciones de la Ley N° 18.695, Orgánica Constitucional de Municipalidades; modificada por la Ley N° 19.130.
+Decreto:
