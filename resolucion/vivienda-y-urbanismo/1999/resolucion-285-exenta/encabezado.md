@@ -1,0 +1,5 @@
+LLAMA A POSTULACION CUARTO LLAMADO AÑO 1999 A VIVIENDAS PROGRESIVAS Y BASICAS
+(Resolución)
+Núm. 285 exenta.- Antofagasta, 6 de agosto de 1999.- Vistos:
+La resolución exenta Nº 253 (V. y U.) de 6 de febrero de 1997, publicada en el Diario Oficial de 17 de febrero de 1997 que fija menciones y datos que deben contener las solicitudes de inscripción y postulación al sistema de asignación y venta de viviendas destinadas a atender situaciones de marginalidad habitacional, documentación requerida para ello y forma de presentación; las modificaciones dispuestas por resolución exenta Nº 2.196 (V. y U.) de 1997; por resolución exenta Nº 1.614 (V. y U.) de 1998; por resolución exenta Nº 2.518 (V. y U.) de 1998 y por resolución exenta Nº 1.767 (V. y U.) de 1999; lo establecido en el decreto supremo Nº 62 (V. y U.) de 1984 y sus modificaciones posteriores; en el decreto supremo Nº 140 (V. y U.) de 1990 y sus modificaciones posteriores; en el decreto supremo Nº 397 (V. y U.) de 1976, Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo y mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región.
+R e s u e l v o:
