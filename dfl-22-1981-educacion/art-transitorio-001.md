@@ -1,0 +1,1 @@
+Artículo transitorio.- El Programa a que se refiere el presente decreto con fuerza de ley comprende el otorgamiento de 400 becas, para lo cual la Ley de Presupuesto contemplará por única vez los aportes necesarios que requiera su cumplimiento.
