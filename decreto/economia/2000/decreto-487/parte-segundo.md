@@ -1,0 +1,1 @@
+Artículo segundo: Los patrones nacionales de medición señalados en el artículo precedente, serán custodiados y administrados por la entidad denominada ''Instituto de Investigaciones y Control del Ejército, IDIC'', en virtud del convenio referido en los considerandos de este decreto.
