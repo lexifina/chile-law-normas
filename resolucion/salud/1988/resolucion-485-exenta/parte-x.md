@@ -1,0 +1,2 @@
+1°.- Modifícase la resolución exenta No. 1.716, de 19 de diciembre de 1985, de esta Secretaría de Estado, que aprobó el Arancel del Régimen de Prestaciones de Salud de la ley No. 18.469, reemplazándose, en los códigos 01 01 001 Consulta Médica y 01 06 001 Consulta Médica, los valores actuales de las respectivas prestaciones, por $ 710.
+2°.- La presente resolución entrará en vigencia el 01 de julio de 1988, previo su publicación en el Diario Oficial.
