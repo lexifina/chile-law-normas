@@ -1,0 +1,1 @@
+Artículo Primero: Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los Estatutos del Centro de Madres "Santa Teresa", Unidad Vecinal No. 16 (ex-3, 7a. Agrupación Comuna de Santiago), Comuna de Providencia, aprobado por Decreto Supremo de Interior 611, de 27 de Abril de 1972, Expediente 6805, Región Metropolitana.
