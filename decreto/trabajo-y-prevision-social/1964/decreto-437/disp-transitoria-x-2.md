@@ -1,0 +1,1 @@
+Artículo transitorio. - Los plazos que establece este Reglamento para los efectos de la designación de consejeros regirán para la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado, por esta sola vez, a contar desde la fecha de publicación en el Diario Oficial del presente decreto.
