@@ -1,0 +1,1 @@
+Artículo c).- El presente Régimen entrará en vigor cuando todos los Países Miembros hayan depositado en la Secretaría de la Junta los instrumentos por los cuales lo pongan en práctica en sus respectivos territorios de conformidad con lo dispuesto en el último párrafo del artículo 28 del Acuerdo de Cartagena.
