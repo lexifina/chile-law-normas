@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a: Héctor Isaac Acuña Hernández, RUT. 17.419.457-2; Lidia Felicita Allera Cerini, RUT. 1.628.745-8; Luciana Marcela Becerra Piñeira, RUT. 14.258.592-8; José Eugenio González Pardo, RUT. 3.802.909-6, una pensión equivalente a un ingreso mínimo mensual.
