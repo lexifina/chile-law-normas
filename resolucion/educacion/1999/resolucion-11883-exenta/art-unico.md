@@ -1,0 +1,2 @@
+Artículo único: Apruébase el siguiente Formulario Unico de Acreditación Socioeconómica, de los Alumnos que postulan a préstamos otorgados con cargo a los Fondos Solidarios de Crédito Universitario con su correspondiente instructivo, los que son parte integrante de la presente resolución.
+Este Formulario y su Instructivo serán aplicados por las instituciones a que se refiere el artículo 70° de la Ley Nº18.591, a contar del año 2000.
