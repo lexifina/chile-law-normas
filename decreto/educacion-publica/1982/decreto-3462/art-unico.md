@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyese el inciso 1° del artículo 85° del decreto supremo de Educación N° 6.234 de 1929, modificado por el decreto supremo de Educación N° 874 de 1974, por el siguiente:
+"Artículo 85°.- La Sección Lectura a Domicilio tendrá, además, un sistema de préstamo de libros sin depósito de garantía, previa inscripción y pago de un derecho anual de lectura a domicilio, que se fija en hasta un 25 avo de un ingreso mínimo para el público en general y en hasta un 50 avo de dicho ingreso mínimo para los estudiantes de cualquier nivel".
