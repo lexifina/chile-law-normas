@@ -1,0 +1,4 @@
+APRUEBA MODIFICACION DE LA ORDENANZA LOCAL DEL PLAN REGULADOR COMUNAL DE PROVIDENCIA
+Santiago, 27 de Marzo de 1979.- Hoy se decretó lo que sigue:
+Núm. 159.- Visto: Lo dispuesto en los artículos 2° y 9° de la ley N° 16.391; 12° letra i) del decreto ley número 1.305, de 1976; artículo 44°, 45° y 46° del decreto supremo N° 453 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; artículo 550° de la Ordenanza General de Construcciones y Urbanización, modificado por el D.S. número 562 (V.y U.), de 1974; decreto Alcaldicio N° 577, de 22 de Noviembre de 1978, de la I. Municipalidad de Providencia; Oficio Ordinario N° 195, de 8 de Febrero de 1979, del Secretario Ministerial Metropolitano; Oficio Ord. N° 93, de 21 de Febrero de 1979 del Jefe de la División de Desarrollo Urbano, y demás antecedentes acompañados,
+Decreto:
