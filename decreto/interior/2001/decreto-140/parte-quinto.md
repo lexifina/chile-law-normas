@@ -1,0 +1,1 @@
+Artículo quinto: Las medidas que se disponen en el presente decreto se harán efectivas en el plazo establecido en el inciso primero del artículo 19 de la ley Nº16.282, contado desde el 1 de diciembre de 2000, fecha de incendio del Hospital de San Fernando.
