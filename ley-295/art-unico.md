@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese, por gracia, a doña Mercedes Henríquez, hija del teniente de Ejército don Manuel Henríquez, el derecho de percibir la pension de montepío militar de que disfrutó su señora madre doña María García.
