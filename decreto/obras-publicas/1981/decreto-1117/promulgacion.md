@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Torres Rojas, Mayor General, Ministro de Obras Públicas.- Caupolicán Boisset Mujica, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Nidia Grossi Guaita, Secretario General.
