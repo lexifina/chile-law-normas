@@ -1,0 +1,3 @@
+NOMBRA A DON CLAUDIO DOUGLAS ROE ALVAREZ COMO FISCAL REGIONAL DE LA I REGION DE TARAPACA
+Núm 208.- Santiago, 6 de febrero de 2003.- Considerando: La terna propuesta por la I. Corte de Apelaciones de Iquique y el expediente sobre concurso público abierto por esa I. Corte para proveer el cargo de Fiscal Regional del Ministerio Público de la I Región de Tarapacá, remitido por oficio Nº0264 de 4 de febrero de 2003 y Visto, además lo dispuesto en los artículos 29 y 71 de la ley Nº19.640, Orgánica Constitucional del Ministerio Público, y en la resolución FN (T) Nº334 de 18 de noviembre de 2002,
+R e s u e l v o:
