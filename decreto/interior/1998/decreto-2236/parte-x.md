@@ -1,0 +1,1 @@
+Rectifícase que la pensión otorgada por gracia, al menor Rodolfo Alejandro Cabrera Navarrete, mediante decreto supremo de Interior Nº 1.402, de 13 de julio de 1998, no tiene tope de edad y, que el nombre de la facultada para cobrar la pensión en su representación es Berta Alicia Navarrete Fuentes, Rut. 8.614.258-9, madre del menor.
