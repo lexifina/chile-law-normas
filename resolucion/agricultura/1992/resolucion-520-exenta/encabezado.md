@@ -1,0 +1,3 @@
+AUTORIZA EL TRANSPORTE AL SUR DE LA BARRERA FITOSANITARIA DE CALDERA DE POMELOS FRESCOS CON TRATAMIENTO CUARENTENARIO EN LAS CONDICIONES QUE INDICA Santiago, 2 de Abril de 1992.- Hoy se resolvió lo que sigue:
+Núm. 520 exenta.- Vistos: El Decreto Ley N° 3.557, de 1980, sobre Protección Agrícola; las resoluciones N°s. 39 y 1.179, de 1981 y 364 y 2.006, de 1988, todas expedidas por el Servicio Agrícola y Ganadero; el Informe de la I Región sobre "Tratamiento de Pomelos con Bromuro de Metilo, como medida cuarentenaria contra la Mosca del Mediterráneo Ceratitis capitata (Diptera: Tephritidae)".
+Resuelvo:
