@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese a quien corresponda y archívese.- Osmán I. Cortés Gómez, Alcalde I. Municipalidad Combarbalá (subrogante).- Carmen Lagunas Rojas, Secretaria Municipal Combarbalá (subrogante).
