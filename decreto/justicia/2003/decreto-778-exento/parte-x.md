@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Lupus Chile", pudiendo usar el nombre de fantasía "Lupus Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de diciembre de 2002 y 18 de julio de 2003, otorgadas en la Notaría Pública de Santiago, de don René Benavente Cash.
