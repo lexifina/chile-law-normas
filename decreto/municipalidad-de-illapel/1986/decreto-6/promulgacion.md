@@ -1,0 +1,1 @@
+- Petronila Fernández Araya, Alcaldesa.- Renato Tapia Núñez, Secretario Subrogante.
