@@ -1,3 +1,0 @@
-NOMINA DE ARMADORES INDUSTRIALES Y EMBARCACIONES HABILITADOS PARA REALIZAR ACTIVIDADES PESQUERAS EN UNIDAD DE PESQUERIA DE ANCHOVETA Y SARDINA ESPAÑOLA DEL ARTICULO 1º DEL DECRETO Nº 493, DE 1996
-Núm. 2.205.- Valparaíso, 31 de diciembre de 1996.- Visto: Lo informado por la División de Desarrollo Pesquero de esta Subsecretaría en Memorándum Nº 446 del 27 de diciembre de 1996; lo dispuesto en el D.F.L. Nº 5, de 1983; el D.S. Nº 493 de 1996, del Ministerio de Economía, Fomento y Reconstrucción; el artículo 22 del D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, que fijó el texto refundido, coordinado y sistematizado de la Ley 18.892 sobre Pesca y Acuicultura;
-R e s u e l v o:
