@@ -1,0 +1,1 @@
+Artículo único. Se rehabilita a doña Estefanía Donoso, viuda del soldado del Batallón Chacabuco Nicolas Arroyo, para que pueda iniciar el respectivo espediente a fin de hacer valer sus derechos, con arreglo a la lei de 22 de Diciembre de 1881.
