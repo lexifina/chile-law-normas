@@ -1,0 +1,1 @@
+Autorízase la circulación sin disco distintivo y en días Sábados en la tarde, Domingos y festivos, del vehículo automóvil, marca Volkswagen, modelo escarabajo, motor LOO21349, chassis No. 119208191, Rol DAE 732, I.B.R. 32273-A, año 1968.
