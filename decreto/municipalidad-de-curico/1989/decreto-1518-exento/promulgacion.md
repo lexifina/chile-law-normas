@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región del Maule, anótese publíquese en el Diario Oficial de la República, remítase copia a los departamentos municipales y archívese.- Héctor Callejas Guerrero, Alcalde (S).- José G. Piérola Palma, Secretario Municipal (S).
