@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al Procurador de Causas Fiscales de segunda instancia, don Leonardo Valle, el derecho a jubilar con el goce de una pension equivalente al sueldo íntegro asignado al referido empleo.
