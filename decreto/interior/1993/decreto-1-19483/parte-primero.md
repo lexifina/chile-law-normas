@@ -1,0 +1,1 @@
+Artículo primero: Autorízase a la "Fundación Nacional para el Desarrollo Integral del Menor" -INTEGRA-, para realizar una colecta pública en todo el territorio nacional el día 15 de Enero de 1993, que se efectuará a través de voluntarios de la Cruz Roja de Chile, de la Defensa Civil y Cuerpos de Bomberos del país.
