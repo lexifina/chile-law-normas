@@ -1,0 +1,13 @@
+1.- Fíjanse las siguientes tarifas para los servicios portuarios que se efectúan en los sitios 9 y 10 del Puerto de Valparaíso:
+TITULO II
+T-300 Tarifa de Muellaje. US$ 0,30 por nave/mt.
+eslora/hora.
+TITULO III
+T-431 Tarifa de Transferencia
+Carga Ceneral con
+equipo de transferencia
+y personal ajenos a la
+Empresa. US$ 1,00 por ton.
+o metro cúbico.
+2.- Las presentes tarifas regirán entre el 1° de Enero y el
+31 de Marzo de 1991.
