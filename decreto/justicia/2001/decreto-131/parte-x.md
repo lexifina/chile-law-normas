@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Círculo de Escritores de la Quinta Región'', la que podrá usar la sigla ''Cesquinta'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de julio y 20 de diciembre de 2000, otorgadas ante el Notario Público de Valparaíso, don Manuel Jordán López.
