@@ -1,0 +1,1 @@
+Renuévase a contar desde el 29 de Mayo de 1984, por un período de tres (3) años, la designación como miembro del Consejo de Estado de doña Adriana Olguín Buche, en su calidad de representante de las actividades profesionales colegiadas del país, designada en el Consejo por decreto supremo de Justicia N° 770, de 29 de Mayo de 1981.
