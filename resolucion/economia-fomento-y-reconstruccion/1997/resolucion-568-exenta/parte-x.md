@@ -1,0 +1,6 @@
+1º Autorízase a Ustest Services Chile Limitada, Rut: 78.976.450-6, con domicilio en Parroquia Nº 1574, comuna San Ramón, Santiago, representada por el Sr. Carlos Miguel Eliessetch Díaz, Rut: 6.553.729-K, como Laboratorio o Entidad de Control de Seguridad y Calidad (LEC), para que, mediante los procedimientos de certificación, realice las siguientes actividades relacionadas con productos de combustibles líquidos:
+Certificación periódica de hermeticidad de estanques enterrados de combustibles líquidos derivados del petróleo, en servicio.
+Certificación de hermeticidad de tuberías enterradas anexas a estanques de combustibles líquidos, en servicio.
+2º Establécese como número de inscripción de la Entidad de Certificación Ustest Services Chile Limitada, el Código "21".
+3º La autorización contenida en el punto 1º precedente, es válida para ejercer con la infraestructura humana y física evaluada por la Superintendencia, mediante los métodos de detección de fugas UST 2000/P y UST 2000/U para aplicarse en los sectores del estanque con combustible y sin combustible, respectivamente, y sujeta al cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes.
+4º La presente Resolución exenta entrará en vigencia una vez que haya sido publicada en el Diario Oficial, trámite que será de cuenta de Ustest Services Chile Limitada.
