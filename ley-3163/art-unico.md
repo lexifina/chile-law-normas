@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la viuda e hijos del fogonero primero de la Armada, don Juan Francisco Mansilla, señora Eudocia Mancilla Herrera, el derecho a gozar una pension de quince pesos ($ 15) que disfrutará conforme a la lei de montepío militar.
