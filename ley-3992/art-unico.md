@@ -1,0 +1,1 @@
+Artículo único.- Autorízase a la Municipalidad de Santiago para conceder a la Sociedad Nacional de Agricultura, en las condiciones establecidas en el acuerdo aprobado por esa Municipalidad el 24 de noviembre último, el uso y goce del terreno en que se ha instalado el Instituto Biolójico de esta capital.
