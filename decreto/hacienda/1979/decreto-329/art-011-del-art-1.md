@@ -1,5 +1,1 @@
-Artículo 11°.- Corresponderá al Departamento de Informática, entre otras funciones:
-a) Analizar, diseñar y desarrollar programas de procesamiento de datos, de acuerdo a los requerimientos definidos por el Director Nacional.
-b) Llevar a cabo y/o supervigilar el procesamiento de los datos dentro o fuera del Servicio.
-c) Coordinar con el Departamento de Estudios el análisis, la programación y la evaluación de los sistemas de envío y recepción de los datos que deban ser procesados.
-d) Controlar y mantener actualizados los archivos y programas de Procesamiento.
+ARTICULO 11° Corresponderá a la Subdirección de Informática, por sí o a través de los Departamentos de su dependencia, desarrollar, analizar y controlar los sistemas computacionales requeridos por el Servicio, administrar el uso, mantención y operación de los equipos, archivos y programas computacionales del Servicio; velar por la seguridad e integridad de los datos que se administren computacionalmente en cualquier medio electrónico o magnético y las demás funciones que le asigne el Director.
