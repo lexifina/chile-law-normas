@@ -1,0 +1,3 @@
+FACULTA A LAS MUNICIPALIDADES PARA DESARROLLAR PROGRAMAS DE CONSTRUCCION DE VIVIENDAS Y DE INFRAESTRUCTURAS SANITARIAS
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
