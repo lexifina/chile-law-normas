@@ -1,2 +1,0 @@
-Por resolución Nº 560, de 9 de abril de 1999, de esta Subsecretaría, autorízase a SOCIEDAD PESQUERA COLOSO S.A., para ampliar las actividades de pesca autorizadas por las resoluciones Nº 1.473 de 1988, Nº 403 de 1990, Nº 596 de 1994, Nº 1.106 de 1997 y Nº 1.107 de 1997, todas de esta Subsecretaría.
-La interesada podrá realizar actividades pesqueras extractivas con la nave ''Trueno I'', en el litoral de la I y II Regiones, respecto de los recursos Anchoa blanca y Vinciguerria.
