@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir con cargo al ítem 3,765 del Presupuesto del Interior, vijente, hasta la suma de cincuenta mil pesos ($ 50,000.) en combatir la epidemia de tracoma en el territorio de la República.
