@@ -1,2 +1,0 @@
-1.- Reemplázase la letra b.2 del punto Nº 2 de la Resolución Nº 478, de 22.12.86, publicada en el Diario Oficial el 14 de Enero de 1987, por la siguiente:
-b.2. Substancias no indexadas en el Código IMDG de IMO y otras mercancías, tales como fármacos, estupefacientes, tóxicos, psicotrópicos cuyas características físico químicas les sean aplicables los criterios establecidos en dicho Código para la calificación de substancia peligrosa para el transporte, manipulación y almacenamiento.
