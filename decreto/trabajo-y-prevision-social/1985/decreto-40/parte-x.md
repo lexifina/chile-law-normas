@@ -1,0 +1,3 @@
+1.- Acéptase a contar desde el 01 de Junio del presente año, la renuncia voluntaria que don José Fernández Richard formula a su cargo de Fiscal de la Caja Nacional de Empleados Públicos y Periodistas, Directivo superior, Nivel III, grado 4º E.U.R.
+2.- Desígnase a don Javier Sierra Infante, para que a contar desde el 01 de Junio de 1985, y en el carácter de titular, desempeñe el cargo de Fiscal de la Caja Nacional de Empleados Públicos y Periodistas, Directivo Superior, Nivel III grado 4º E.U.R.
+3.- Se declara que por razones impostergables de buen servicio el señor Sierra Infante deberá asumir de inmediato sus funciones en la fecha señalada.
