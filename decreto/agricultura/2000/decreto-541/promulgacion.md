@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- JOSE MIGUEL INSULZA SALINAS, Vicepresidente de la República.- Jaime Campos Quiroga, Ministro de Agricultura.- Alvaro Díaz Pérez, Ministro de Economía, Fomento y Reconstrucción Subrogante.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Carlos Cruz Lorenzen, Ministro de Obras Públicas, Transportes y Telecomunicaciones.- Alejandra Krauss Valle, Ministra de Planificación y Cooperación.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Arturo Barrera Miranda, Subsecretario de Agricultura.
