@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Pablo Baraona Urzúa, Ministro de Economía, Fomento y Reconstrucción.- Sergio Fernández Fernández, Ministro del Trabajo y Previsión Social.- Fernando Matthei Aubel, General de Brigada Aérea, Ministro de Salud Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Sergio Pérez Hormazabal, Coronel, Subsecretario de Economía, Fomento y Reconstrucción.
