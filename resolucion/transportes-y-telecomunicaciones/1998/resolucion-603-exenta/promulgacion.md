@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Antonio Dourthé Castrillón, Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana. Lo que transcribo para su conocimiento.- Saluda a Ud., Luis Silva Moya, Jefe Administrativo Subrogante.
