@@ -1,0 +1,1 @@
+Artículo 3. Desaféctese la Zona ZR-5.3 Protección de Trazados Ferroviarios, de su condición de tal; para el sector comprendido en el Polígono de estudio y aplíquense las normas de la nueva Zona C-3 indicadas precedentemente.
