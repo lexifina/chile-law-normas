@@ -1,0 +1,1 @@
+Aplíquese, la rebaja de la tasa de valores vigentes de las Patentes Comerciales, Industriales y Oficios de 5% a 2,5% (dos coma cinco por ciento), que comenzarán a regir a contar del día 01 de enero del año 2000.
