@@ -1,0 +1,3 @@
+Cursa con alcance el Decreto No. 75, de 1992, del Ministerio del Interior
+Núm. 13.391.- Santiago, 03 de Junio de 1992. Esta Contraloría General ha dado curso al decreto del rubro, ingresado a este Organismo el 26 de mayo de 1992, que concede una asignación especial a los alumnos originarios de Isla de Pascua, por ajustarse a derecho, pero cumple con hacer presente que, de acuerdo con la glosa 01 del programa relativo al Fondo Social de la Ley de Presupuesto vigente, el decreto en examen es de ejecución inmediata y, por ende, no le es aplicable al trámite extraordinario de urgencia a que se refiere a su artículo 4°.
+Dios guarde a US.- Miguel Solar Mandiola, Contralor General. Al señor Ministro del Interior Presente

@@ -1,0 +1,1 @@
+Artículo Primero: Concédese una asignación especial de $ 21.000.- (Veintiún mil pesos) mensuales destinados a los estudiantes beneficiarios de becas de estudios, subsidios u otros beneficios similares y que, además sean originarios de la Provincia de Isla de Pascua, cualquiera que sea el lugar de su residencia.
