@@ -1,0 +1,1 @@
+- Oscar Sumonte González, Alcalde.
