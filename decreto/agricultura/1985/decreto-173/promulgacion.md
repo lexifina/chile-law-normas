@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Jorge Prado Aránguiz, Ministro de Agricultura.- Juan Carlos Délano Ortúzar, Ministro de Economía, Fomento y Reconstrucción.- Hernán Buchi Buc, Ministro de Hacienda.- Bruno Siebert Held, Ministro de Obras Públicas.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Jaime de la Sotta Benavente, Subsecretario de Agricultura.
