@@ -1,0 +1,5 @@
+Cursa con alcances el decreto No. 30 de 1988, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social No. 16.005.- Santiago, 03 de Junio de 1988.
+Esta Contraloría General ha dado curso al documento del rubro, por el cual se modifica el reglamento para la constitución y funcionamiento de los Comités Paritarios de Higiene y Seguridad y hace presente que el citado cuerpo reglamentario fue aprobado por decreto No. 54 de 1969, de Previsión Social y no como se indica en la parte inicial del documento en examen.
+Asimismo, entiende esta Contraloría General que la modificación dispuesta por el No. 1 de dicho documento en cuanto concierne al inciso segundo del artículo 10° del decreto No. 54 de 1969 -agregado por el decreto No. 186 de igual año, de Previsión Social- debe considerarse hecha, en ese caso, en plural.
+Con los alcances que anteceden se ha tomado razón del acto administrativo individualizado en el epígrafe.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República Al señor Ministro del Trabajo y Previsión Social Presente
