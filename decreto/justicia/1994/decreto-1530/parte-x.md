@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Golf Damas Seniors de Chile", que podrá usar la sigla "DASECH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 23 de diciembre de 1993 y 19 de octubre de 1994, otorgadas ante los Notarios Públicos de Santiago, don Gonzalo Hurtado Morales y don Iván Torrealba Acevedo, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada Corporación.
