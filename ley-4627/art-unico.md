@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia y para los efectos de mejorar su pensión de retiro, un abono de cinco años de servicios al ex-oficial del Ejército y de Carabineros, don José Demofilo Rubio Astorga.
