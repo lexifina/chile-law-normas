@@ -1,0 +1,10 @@
+1.- Modifícase los "Visto" de la Resolución N° 612, antes citada, en cuanto debe agregarse en ellos la mención de la letra c), del artículo 19, del Decreto Supremo N° 175, de 1980, del Ministerio de Economía, Fomento y Reconstrucción; del D.F.L. N° 5 de 1983; de la Ley N° 18.575 de 1986, Orgánica Constitucional de Bases Generales de la Administración del Estado; y del Informe Técnico del Instituto de Fomento Pesquero "Evaluación del stock de bacalao de profundidad entre las latitudes 47° S y 57° S", de 1992.
+2.- Modifícase los "Considerando" de la misma Resolución N° 612, ya mencionada, en el sentido de agregar como segundo considerando el siguiente:
+"Que, en la especie, la fiscalización incide precisamente en el control del cumplimiento de las normas de manejo aplicado a estas pesquerías, en particular a la determinación de cuotas globales e individuales por área".
+3.- Agrégase al numeral 3.- del "Resuelvo" de la Resolución N° 612 de 1993, los siguientes dos incisos:
+"La Bitácora de Pesca deberá ser firmada por el Capitán de la Nave y la Bitácora de Proceso por el encargado de la factoría del buque, teniendo ambos la obligación de indentificarse detalladamente al pie de firma".
+"Lo anterior, sin perjuicio de la responsabilidad del armador de la nave, en cuanto a que la información contenida en las citadas bitácoras sea completa y veraz".
+4.- Modifícase en el "Resuelvo" de la Resolución N° 612, los siguientes puntos, en la forma que a continuación se señala:
+a) El punto 5.-: "Los armadores deberán informar vía fax u otra vía documentaria, a la Oficina del Servicio más próxima al puerto respectivo, con 24 horas de anticipación, tanto el zarpe cuanto la recalada de las naves".
+b) El punto 11.- "En caso de transbordo, se deberá dar aviso al Servicio con a lo menos 48 horas de anticipación a su ocurrencia. El armador deberá pesar los productos que se transfieran, lo que será fiscalizado por el Servicio o la Dirección General de Territorio Marítimo y Marina Mercante".
+5.- Derógase el numeral 6.- de la Resolución N° 612 de 30 de Marzo de 1993, ya citada, sustituyéndose el número 7.- y siguientes por el número correlativo que corresponda.
