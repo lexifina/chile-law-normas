@@ -1,1 +1,1 @@
-Artículo primero.- Reemplázase el texto del decreto ley N° 600, de 1974, sobre Estatuto de la Inversión Extranjera, y las modificaciones posteriores que se le han incorporado, por el siguiente, manteniéndose el mismo número de decreto ley:
+Artículo primero.- Reemplázase el texto del Decreto Ley N° 600, de 1974, sobre Estatuto de la Inversión Extranjera, y las modificaciones posteriores que se le han incorporado, por el siguiente, manteniéndose el mismo número de decreto ley:
