@@ -1,4 +1,5 @@
-DEROGA RESOLUCION DE CONTROL OBLIGATORIO DE LA POLILLA DEL BROTE DEL PINO (RHYACIONIA BUOLIANA) Santiago, 28 de Mayo de 1993.- Hoy se resolvió lo que sigue:
+DEROGA RESOLUCION DE CONTROL OBLIGATORIO DE LA POLILLA DEL BROTE DEL PINO (RHYACIONIA BUOLIANA)
+Santiago, 28 de Mayo de 1993.- Hoy se resolvió lo que sigue:
 Núm. 894 exenta.- Visto: Lo dispuesto en el Decreto Ley N° 3.557 de 1980, sobre Protección Agrícola, la Ley N° 18.755 de 1989 y la Resolución N° 2007 de 1991 del Servicio Agrícola y Ganadero.
 Considerando:
 1.- Que la plaga forestal "polilla del brote del pino" (Rhyacionia buoliana Schiff) se distribuye actualmente desde la VIII a X Regiones del país.
