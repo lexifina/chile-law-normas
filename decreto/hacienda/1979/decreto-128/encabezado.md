@@ -1,0 +1,6 @@
+REACTUALIZA CANTIDADES EXPRESADAS EN CENTAVOS DE DOLAR QUE CONFORMAN ESCALAS CONTENIDAS EN LOS ARTICULOS 23° Y 34°, NUMERO 1, DE LA LEY DE LA RENTA
+Núm. 128.- Santiago, 2 de Febrero de 1979.- Vistos: las facultades que me confieren el N° 1 del artículo 10 del decreto ley N° 527, de 1974, y lo dispuesto en el inciso final del N° 1 del artículo 34° de la Ley sobre Impuesto a la Renta, y
+Considerando:
+1.- Que el inciso final del N° 1 del artículo 34 de la Ley de la Renta, según texto fijado por el N° 10 del artículo 1° del decreto ley N° 1.604, de 1976, dispone que las cantidades expresadas en centavos de dólar de los Estado Unidos de Norteamérica, que conforman las escalas contenidas en los artículos 23 y 34, número 1 de la Ley de la Renta, deben reactualizarse anualmente mediante decreto supremo, de acuerdo a la variación experimentada por el Indice de Precios al Consumidor en dicho país, en el año calendario precedente, según lo determine el Banco Central de Chile, y
+2.- Que de conformidad a lo informado por el Banco Central de Chile, el índice de precios al consumidor en los Estados Unidos de Norteamérica tuvo durante el año calendario 1978 un incremento de 9,03% (nueve coma cero tres por ciento),
+Decreto:
