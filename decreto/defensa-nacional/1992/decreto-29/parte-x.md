@@ -1,0 +1,1 @@
+Nómbrase a contar de la fecha del presente decreto, al Contralmirante (R) Vásquez Norman, Arturo Guillermo como integrante del Consejo de la Caja de Previsión de la Defensa Nacional, en calidad de Consejero de libre elección del Presidente de la República.
