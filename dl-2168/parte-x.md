@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Ana Berta Rodríguez Véliz, para todos los efectos legales, el tiempo efectivamente servido entre el 1º de Septiembre al 30 de Noviembre de 1948; 21 de Agosto al 20 de Octubre de 1950 y 1º de Septiembre al 31 de Octubre de 1952.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a la recepción de las imposiciones por el período señalado, las que serán de cargo de la interesada.
