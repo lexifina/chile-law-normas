@@ -1,0 +1,4 @@
+I. Introdúcense las siguientes modificaciones a la resolución Nº 850/79, de esta Dirección Nacional de Aduanas.
+CAPITULO XI
+Reemplazar el subnumeral 39.6, por el siguiente:
+"39.6 En las exportaciones efectuadas bajo modalidad de venta "no a firme", se hayan o no producido variaciones en los precios señalados en la Declaración de Exportación con los definitivos, el Despachador quedará obligado a presentar a la Aduana respectiva un Informe de Variación del Valor (Anexo Nº 31), dentro de los dos días hábiles siguientes a la fecha de recepción de la o las Facturas Comerciales o de la Nota de Crédito, según corresponda. El aludido Informe deberá presentarse a la Aduana, a más tardar, a los 30 días siguientes a la fecha de vencimiento del plazo de retorno. La no presentación o la presentación extemporánea será sancionada de conformidad a lo dispuesto en el artículo 183 letra ñ), de la Ordenanza de Aduanas.
