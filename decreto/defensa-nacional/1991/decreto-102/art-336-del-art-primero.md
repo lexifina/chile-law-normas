@@ -1,0 +1,1 @@
+ART. 336.- Los elementos y medicamentos del botiquín se guardarán en una caja de porte adecuado, construida especialmente para la tales propósitos, en cuyo interior se pegarán las instrucciones escritas para el uso y aplicación de los medicamentos.

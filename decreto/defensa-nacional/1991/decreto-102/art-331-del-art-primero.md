@@ -1,0 +1,2 @@
+ART. 331.- Sin perjuicio de lo establecido en los artículos precedentes, el Capitán hará confeccionar el cuadro de obligaciones de la tripulación, el cual se mantendrá permanentemente al día, especificando claramente las obligaciones que desempeñará cada tripulante en caso de abandono o incendio, y se cerciorará que cada uno conozca los deberes especiales que se le han asignado.
+En el cuadro de obligaciones se especificará también los pormenores relativos a la señal de alarma general.

@@ -1,0 +1,1 @@
+ART. 303.- En los pasillos y en lugares visibles se instalarán los cuadros con las instrucciones y obligaciones para los casos de abandono o incendio, como asimismo, instrucciones para el uso de chalecos salvavidas y máscaras de incendio.
