@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Jorge Ignacio Drago Morales, R.U.T. N° 5.088.603-4, Nivel III, grado 4° E.U.S., al cargo de Fiscal del Servicio Nacional de Capacitación y Empleo, a contar del 01 de Septiembre de 1986.
+2.- Déjase establecido que el señor Drago Morales no se encuentra sometido a sumario administrativo, ni le afecta medida disciplinaria alguna, ni cargos pecuniarios por el desempeño de sus funciones.
