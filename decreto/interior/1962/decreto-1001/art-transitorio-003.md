@@ -1,0 +1,1 @@
+ARTICULO 3°. Las normas sobre modificaciones en la constitución de las juntas inscriptoras establecidas en esta ley, entrarán en vigencia cuarenta días después de su publicación en el "Diario Oficial".
