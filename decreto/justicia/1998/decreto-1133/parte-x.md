@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Iglesia Evangélica de Jesucristo de Coronel'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 29 de octubre de 1997 y 4 de septiembre de 1998, otorgadas ante el Notario Público de Coronel, don Nelson Gutiérrez González.
