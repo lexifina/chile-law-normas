@@ -1,0 +1,1 @@
+Apruébase la reforma de estatutos de la Asociación de Canalistas del Canal de Pirque, domiciliada en la localidad de Pirque, provincia de Cordillera, Región Metropolitana, en la forma que dan cuenta las escrituras públicas otorgadas ante el Notario Público de Santiago, don René Benavente Cash, de fechas 12 de junio y 9 de octubre de 2001.
