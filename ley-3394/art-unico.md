@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Rita Aguilera, hija del teniente-coronel de la Independencia, don Pedro Aguilera, el goce de una pension mensual de ciento cincuenta pesos ($ 150) en vez de la que actualmente disfruta".
