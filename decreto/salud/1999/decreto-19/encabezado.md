@@ -1,0 +1,3 @@
+ESTABLECE ORDEN DE SUBROGANCIA del CARGO DE DIRECTOR DEL SERVICIO DE SALUD IQUIQUE
+Núm. 19.- Santiago, 8 de enero de 1999.- Visto: lo solicitado a través de Ord. Nº0001 de 1999 del Director del Servicio de Salud Iquique, lo dispuesto en el artículo 75 de la ley Nº18.834, lo establecido en el artículo 18 del decreto supremo Nº42, de 1986 del Ministerio de Salud y lo señalado en el Nº108 del artículo 1 del decreto supremo Nº 654 de 1994 del Ministerio del Interior y teniendo presente las facultades que me confieren los artículos 24, 32 Nº8 y Nº12 y 35 de la Constitución Política de la República de Chile.
+D e c r e t o:
