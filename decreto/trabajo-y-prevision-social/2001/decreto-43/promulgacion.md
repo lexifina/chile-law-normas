@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Ricardo Solari Saavedra, Ministro del Trabajo y Previsión Social.- José Miguel Insulza Salinas, Ministro del Interior, Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.
