@@ -1,6 +1,6 @@
 # Decreto Ley 1.298: CREA SISTEMA DE PRONOSTICOS DEPORTIVOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6559&idVersion=1987-12-31>
-- Date: 1987-12-31 (LeyChile (BCN), versión «Intermedio» vigente desde el 31 de diciembre de 1987 (1987-12-31))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6559&idVersion=1989-11-22>
+- Date: 1989-11-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de noviembre de 1989 (1989-11-22))
 - Text layer: html
 - Units: 14
