@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ministerio Red Vida", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de febrero de 2002 y 31 de octubre de 2003, otorgadas ante los Notarios Públicos de Santiago, don Hedwig Steidle Jooss, suplente del titular don Raúl Iván Perry Pefaur, la primera, y doña María Gloria Acharán Toledo, la segunda.
