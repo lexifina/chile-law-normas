@@ -1,0 +1,1 @@
+Tratándose de Viviendas emplazadas en la comuna de Isla de Pascua, de la provincia del mismo nombre de la V Región, el monto del Subsidio Habitacional a que se refiere el artículo 43 del Título II del DS No. 92, (V. y U.), de 1984, ascenderá hasta el equivalente al 80% del precio de la compraventa, o de la construcción en su caso, con un máximo de 300 Unidades de Fomento.
