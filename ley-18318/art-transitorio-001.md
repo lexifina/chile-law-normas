@@ -1,0 +1,1 @@
+Artículo 1°.- Otórgase una bonificación especial correspondiente al 10% de sus respectivas inversiones, con cargo al Fondo de Fomento y Desarrollo, a los concesionarios de radioemisoras a quienes se haya denegado en su oportunidad tal beneficio o se les haya exigido la restitución de las sumas percibidas por dicho concepto.
