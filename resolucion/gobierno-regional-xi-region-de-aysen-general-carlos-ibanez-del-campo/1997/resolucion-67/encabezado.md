@@ -1,5 +1,4 @@
 APRUEBA PLAN REGULADOR DE COYHAIQUE
-(Resolución)
 Núm. 67 afecta.- Coyhaique, 6 de agosto de 1997.- Vistos:
 a) El Informe Técnico Nº 01 de fecha 27.05.96 del jefe del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Regional de Vivienda y Urbanismo de la XI Región.
 b) La Resolución exenta Nº 200 de fecha 04.07.96 de la Secretaría Regional de Vivienda y Urbanismo de la XI Región.
