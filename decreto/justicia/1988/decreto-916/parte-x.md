@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fondo de Solidaridad de Trabajadores de la Empresa Portuaria de Chile", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo los N°s. 395 y 658, con fechas 07 y 31 de Diciembre de 1987 ante el Notario Público de Valparaíso, don Alfonso Díaz Sangüeza.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
