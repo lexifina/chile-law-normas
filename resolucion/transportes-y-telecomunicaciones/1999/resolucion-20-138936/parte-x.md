@@ -1,0 +1,1 @@
+Apruébanse las bases de licitación pública para la prestación de servicios urbanos de transporte público remunerado de pasajeros mediante buses en vías de la ciudad de Santiago 1999 (Licitación de Vías 1999).
