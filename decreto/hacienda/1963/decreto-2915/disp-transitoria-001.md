@@ -1,0 +1,1 @@
+Art. único transitorio.- Para los efectos previstos en el artículo 6º de la ley Nº 15.021, que ordena una retasación general de bienes raíces, el plazo de treinta días establecido en el artículo 3º del presente reglamento, por esta sola vez será de doce días.
