@@ -1,0 +1,2 @@
+Artículo transitorio: El plazo para el retiro de antecedentes de solicitud de inscripción en los Registros será de treinta (30) días hábiles, contados desde la fecha de publicación del presente Reglamento en el Diario Oficial.
+La documentación exigida será entregada en el Subdepartamento de Infraestructura de Gendarmería de Chile, en un plazo de sesenta (60) días hábiles a contar de la fecha de clausura del retiro de antecedentes.
