@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada a Bellsouth Chile S.A., RUT Nº 96.672.160-K, con domicilio en Avenida El Bosque Sur Nº 90, piso 12, comuna de Las Condes, Región Metropolitana, en el sentido que indican los numerandos siguientes.
+1. Déjese sin efecto el decreto supremo Nº 485, de 04.10.2001, publicado en el Diario Oficial Nº 37.119 del 24.11.2001, eliminando el radioenlace autorizado mediante dicho acto administrativo, por renuncia voluntaria de la titular.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
