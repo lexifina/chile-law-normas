@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Derecho Privado Escuadrón Simbólico de Caballería de Personal en Retiro", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de marzo de 1986 y 03 de septiembre de 1987, otorgadas ante el Notario Público del Departamento presidente Aguirre Cerda, don Iván Tamargo Barros.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto ley No. 349, de 1974, y sus modificaciones.
