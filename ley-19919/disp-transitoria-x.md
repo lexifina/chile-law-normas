@@ -1,0 +1,1 @@
+Artículo transitorio.- A partir de la fecha de publicación de la presente ley, todas las referencias que las leyes efectúan al 16 de diciembre de 2004, en tanto plazo para la implementación de la reforma procesal penal en la Región Metropolitana de Santiago, se entenderán efectuadas al 16 de junio de 2005, para todos los efectos legales pertinentes.".
