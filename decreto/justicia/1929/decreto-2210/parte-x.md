@@ -1,0 +1,2 @@
+1.° Concédese personalidad jurídica a la corporación denominada "Instituto de Previsión y Asistencia para Empleados de Bancos, de Seguros y del Alto Comercio", con domicilio en Valparaíso; y
+2.° Apruébanse los estatutos por que ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el Notario Público de Valparaíso don Moisés Cruz Anguita, el 15 de Mayo de 1929.
