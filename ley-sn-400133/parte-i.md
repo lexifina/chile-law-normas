@@ -1,0 +1,2 @@
+ARTÍCULO I
+Las Altas Partes Contratantes se garantizan recíprocamente al tratamiento de la Nacion mas favorecida en todo lo que concierne a sus respectivos nacionales i en materia de comercio i navegacion. En consecuencia, los ciudadanos i los productos chilenos en Dinamarca i los súbditos i productos dinamarqueses en Chile, serán admitidos al goce de cualquier favor, privilejio o inmunidad que en Chile o en Dinamarca se acordaren a los ciudadanos i productos de cualquiera otra nacion.

@@ -1,0 +1,2 @@
+II
+Ambos Contratantes se reservan el derecho de alterar las leyes i reglamentos que rijen el comercio de cabotaje en favor de los armadores nacionales. Chile podrá estender estos favores a los armadores de los otros Estados Centro i Sud-Americanos, i Dinamarca a los otros Estados Escandinavos, sin poder Dinamarca reclamar las franquicias concedidas por Chile a los Estados Centro i Sud-Americanos, ni Chile las concedidas por Dinamarca a los Estados Escandinavos, siempre que no se hagan estensivas a ningun Estado fuera de los mencionados.
