@@ -1,0 +1,1 @@
+Artículo primero: La presente norma fija los tiempos máximos dentro de los cuales una concesionaria asignataria del Fondo, en adelante la concesionaria, respecto de un teléfono público y/o centro de llamados que se encuentra fuera de servicio, debe proceder a regularizarlo.
