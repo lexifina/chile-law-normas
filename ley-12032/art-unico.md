@@ -1,0 +1,1 @@
+"Artículo único.- Reemplázase en el inciso primero del artículo único de la ley N° 11,519, de 29 de Abril de 1954, por una coma (,) la conjunción "y" que precede a la expresión "a la Universidad Técnica Santa María" y agrégase a continuación de la citada expresión, la siguiente: "y a la Universidad Austral de Chile."
