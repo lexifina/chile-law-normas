@@ -1,0 +1,1 @@
+Artículo 22°: El Jefe del Servicio será designado por el Vicepresidente Ejecutivo de la Junta Nacional de Jardines Infantiles en conformidad con las disposiciones legales y reglamentarias vigentes. En caso de ausencia o impedimento será reemplazado por su subrogante.

@@ -1,0 +1,4 @@
+Artículo 15°: Los fondos del Servicio deberán depositarse en una cuenta subsidiaria de la cuenta única fiscal y de ella sólo se podrá girar cuando la orden de pago lleve la firma del Jefe del Servicio y del Contador del mismo.
+En caso de ausencia o impedimiento de los giradores, serán reemplazados por los funcionarios que la Comisión determine en calidad de suplentes.
+El personal que tenga a su cargo el manejo de bienes o fondos del Servicio, deberá rendir caución suficiente, no inferior a un año de sueldo, cuyo monto será determinado por la Comisión.
+Los funcionarios de la Institución a quienes en razón del cargo que desempeñen, les corresponda dirigir o tener a su cargo la administración del Servicio, estarán obligados a rendir caución, la que se regirá por las modalidades señaladas en la Ley N° 10.336.

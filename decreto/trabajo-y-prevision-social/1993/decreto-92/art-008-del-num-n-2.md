@@ -1,0 +1,1 @@
+Artículo 8°: La circunstancia de encontrarse el afiliado haciendo uso de licencia médica, feriado legal, permiso sin goce de remuneraciones, comisión de servicio u otra ausencia temporal que no signifique la pérdida de la calidad de funcionario, no lo exime de la obligación de cumplir sus compromisos pecuniarios con el Servicio de Bienestar.
