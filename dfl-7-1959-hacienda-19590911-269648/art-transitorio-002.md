@@ -1,0 +1,1 @@
+Artículo transitorio 2.o El mayor gasto que significa el presente decreto con fuerza de ley se compensará con la supresión del cargo de Oficial grado 20.o, vacante, de la Planta del Servicio de Seguro Social, para lo cual deberán realizarse los traspasos correspondientes.

@@ -1,0 +1,1 @@
+Artículo transitorio 3.o Los actuales Consejeros en ejercicio a que se refieren los incisos 2.o y 3.o del artículo 1.o transitorio, continuarán en sus funciones hasta la fecha en que sean designados sus respectivos reemplazantes.
