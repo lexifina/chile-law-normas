@@ -1,9 +1,7 @@
-1.- Déjese sin efecto la resolución exenta Nº 766, defecha 19.08.2003, del Seremi Vivienda VI Región llamado a Postulación Nº 8/2003 Programa Nueva Básica, publicada en el Diario Oficial el día 02.09.2003 y reemplácese por el presente instrumento.
+1.- Déjese sin efecto la resolución exenta Nº 766, de fecha 19.08.2003, del Seremi Vivienda VI Región llamado a Postulación Nº 8/2003 Programa Nueva Básica, publicada en el Diario Oficial el día 02.09.2003 y reemplácese por el presente instrumento.
 2.- Llámese a postular en la VI Región del Libertador Bernardo O'Higgins a todo interesado que cumpla con los requisitos y exigencias establecidas en la resolución exenta Nº 941 mencionadas en el Visto b) precedente, de acuerdo a las siguientes condiciones y programas que a continuación se ofrecen:
 LLAMADO A POSTULACION Nº 8/2003 PROGRAMA NUEVA BASICA
-Plazo para formalizar la postulación
-1º de octubre de 2003 al 10 de octubre de 2003,
-ambas fechas inclusive
+Plazo para formalizar la postulación 1º de octubre de 2003 al 10 de octubre de 2003, ambas fechas inclusive
 Período de suspensión:
 11 de octubre de 2003
 Condiciones Generales Programa Nueva Básica
@@ -57,11 +55,9 @@ Fecha acreditación ahorro 30 de septiembre de 2003
 Ahorro mínimo postulación 20 UF
 Crédito Hipotecario Por entidad crediticia bancaria
 OFERTA 6
-Subsidio Nueva Básica, para ser empleado exclusivamente en la
-compra de vivienda bá-
-sica Serviu del Conjunto Villa Los Líderes.
+Subsidio Nueva Básica, para ser empleado exclusivamente en la compra de vivienda básica Serviu del Conjunto Villa Los Líderes.
 Comuna Recursos Disponibles
-Graneros 4.800 UF
+Graneros 6.000 UF
 Antigüedad Libreta Ahorro No se exige
 Fecha acreditación ahorro 30 de septiembre de
 2003
@@ -70,11 +66,9 @@ Crédito Hipotecario Preaprobado por
 entidad crediticia
 bancaria
 OFERTA 7
-Subsidio Nueva Básica, para ser empleado exclusivamente en la
-compra de vivienda bá-
-sica Serviu del Conjunto Villa Los Lingues.
+Subsidio Nueva Básica, para ser empleado exclusivamente en la compra de vivienda básica Serviu del Conjunto Villa Doña Georgina 2.
 Comuna Recursos Disponibles
-San Fernando 8.304 UF
+San Fernando 7.104 UF
 Antigüedad Libreta Ahorro No se exige
 Fecha acreditación ahorro 30 de septiembre de 2003
 Ahorro mínimo postulación 20 UF
