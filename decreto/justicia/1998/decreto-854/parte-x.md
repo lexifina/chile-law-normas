@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Círculo de Abastecimiento y Servicios de la Armada en Retiro'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos que dan testimonio las escrituras públicas de fechas 26 de noviembre de 1996, 21 de abril y 7 de julio de 1998, otorgadas en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
