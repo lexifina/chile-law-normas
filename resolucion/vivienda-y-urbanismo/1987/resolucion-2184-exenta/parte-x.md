@@ -1,0 +1,1 @@
+Para la aplicación práctica de lo dispuesto en el inciso final del artículo 11 del DS No. 62 (V. y U;), de 1984, en cuanto a la forma de expresar el puntaje definitivo del postulante, el resultado que arroje el cálculo del puntaje por ahorro, practicado conforme a la letra b) de ese mismo artículo, se consignará con tres decimales.
