@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Deportes Quintero Unido", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 255, con fecha 26 de Septiembre de 1983, ante el Notario Público de Valparaíso, don Jorge Bofill Vergara, suplente de don Alfonso Díaz Sangüeza y la escritura pública de fecha 16 de Noviembre de 1984, suscrita ante el último de los Notarios mencionados.
+3.- Prohibese el expendio de bebidas alcohólicas en el recinto del citado club.
