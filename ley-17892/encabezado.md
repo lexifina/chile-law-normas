@@ -1,0 +1,2 @@
+AUTORIZA AL BANCO DEL ESTADO PARA CONDONAR LA DEUDA QUE INDICA
+Por cuanto el Congreso Nacional ha dado su
