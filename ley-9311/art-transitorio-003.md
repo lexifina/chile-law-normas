@@ -1,0 +1,1 @@
+Artículo 3°.- Se declara que la disposición transitoria de la ley 6,782, se refiere a los servicios prestados en cualquiera rama de la Administración Pública, declaración que debe entenderse incorporada a dicha disposición desde la fecha de su vigencia.
