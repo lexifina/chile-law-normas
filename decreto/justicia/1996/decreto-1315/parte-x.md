@@ -1,0 +1,1 @@
+Créase una Novena Notaría en Concepción, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras en lo Civil de esa ciudad, la que deberá establecer su oficio en la comuna de San Pedro de la Paz.
