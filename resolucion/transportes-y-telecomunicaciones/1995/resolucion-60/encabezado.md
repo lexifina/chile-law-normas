@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE LOS ANGELES Núm. 60 exenta.- Concepción, 22 de mayo de 1995.- Vistos: el artículo 3° de la Ley N° 18.696, la Resolución N° 36/91, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio N° 398/19.04.95 de la Prefectura de Carabineros Bío Bío N° 20 y el Ord. N° 279/10.05.95 de la I. Municipalidad de Los Angeles.
+R e s u e l v o:
