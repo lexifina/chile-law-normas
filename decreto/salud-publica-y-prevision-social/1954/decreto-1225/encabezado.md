@@ -1,0 +1,5 @@
+APRUEBA EL REGLAMENTO ORGÁNICO DE LA CAJA DE RETIRO Y PREVISIÓN DE LOS EMPLEADOS MUNICIPALES DE LA REPÚBLICA; DEROGA EL DECRETO 343, DE 11 DE MARZO DE 1954, DE SALUD PÚBLICA
+Núm. 1.225.- Santiago, 26 de noviembre de 1954.- Vistos lo informado por la Superintendencia de Seguridad Social en oficios 1.179 y 1.592, de 9 de septiembre y 11 de noviembre del presente año; el oficio 53.690, de 29 de octubre de 1954, de la Contraloría General de la República; lo dispuesto en la ley 11.219, de 11 de septiembre de 1953, y la facultad que me confiere el N° 2 del artículo 72° de la Constitución Política del Estado,
+Decreto:
+1.° Deróganse los decretos de este Ministerio 343, de 11 de marzo del presente año, totalmente tramitado, y 940, de 23 de septiembre de 1954, sin tramitar.
+2.° Apruébase el siguiente reglamento para la aplicación de la ley 11.219, de 11 de septiembre de 1953, que fija las disposiciones por las que se regirá la Caja de Retiro y Previsión de los Empleados Municipales de la República:
