@@ -1,0 +1,3 @@
+REEMPLAZA EL ARTICULO 4.o DE LA LEY 5,872, DE 12 DE AGOSTO DE 1936, QUE CREA LA COMUNA SUBDELEGACION DE PUCON, EN EL DEPARTAMENTO DE VILLARRICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
