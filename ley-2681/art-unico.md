@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados durante la Guerra del Pacífico por el sarjento-mayor de Ejército, don José Antonio Errázuriz, concédese, por gracia, a su viuda doña Cármen Paulsen, derecho a disfrutar de la pension de montepío militar que corresponde al empleo de sarjento-mayor.
