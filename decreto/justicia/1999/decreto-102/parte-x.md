@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Desarrollo Cultural de Algarrobo'', con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de 28 de noviembre de 1997 y 25 de agosto de 1998, otorgadas ante los Notarios Públicos de Santiago don Gastón Iván Santibáñez Soto, y don Juan Ricardo San Martín Urrejola, respectivamente.
