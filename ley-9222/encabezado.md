@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE CATEMU PARA CONTRATAR, EN LAS CONDICIONES QUE INDICA, UNO O VARIOS EMPRESTITOS HASTA POR LA SUMA DE $ 1.000,000
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
