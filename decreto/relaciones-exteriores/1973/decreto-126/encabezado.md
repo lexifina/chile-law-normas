@@ -1,0 +1,4 @@
+APRUEBA CONVENCION PARA LA REPRESION DEL TRAFICO ILICITO DE DROGAS PELIGROSAS
+NUM. 126.- SALVADOR ALLENDE GOSSENS, Presidente de la República de Chile.
+Por cuanto, el Gobierno de la República de Chile adhirió a la Convención para la Represión del Tráfico Ilícito de Drogas Peligrosas, suscrita en Ginebra el 26 de junio de 193 y enmendada por un Protocolo firmado en Lake Success, Nueva York, el 11 de Diciembre de 1946;
+Y por cuanto, dicha Convención ha sido aceptada por mí, previa aprobación del Honorable Congreso Nacional, según consta en el oficio 1.944, de 28 de agosto de 1972, de la Cámara de Diputados, cuya copia autenticada se acompaña, y el Instrumento de Adhesión correspondiente fue depositado en la Secretaría General de la Organización de las Naciones Unidas, Nueva York, el 21 de noviembre de 1972;
