@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Marco para Reasentamiento de Refugiados en Chile entre el Gobierno de la República de Chile y el Alto Comisionado de las Naciones Unidas para los Refugiados, suscrito el 5 de enero de 1999; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
