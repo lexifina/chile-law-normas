@@ -1,0 +1,1 @@
+Artículo 54°.- Facúltase al Superintendente de Aduanas, para que determine la forma y modalidades a que se sujetará el cobro y la cancelación de las tasas de almacenaje y movilización cuya aplicación corresponde al Servicio de Aduanas.
