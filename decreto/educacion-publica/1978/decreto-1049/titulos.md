@@ -15,5 +15,5 @@ PARRAFO 3º Del Consejo de Profesores Jefes de Curso
 PARRAFO 4º De los Consejos de Profesores de Curso
 PARRAFO 5º De los Consejos de Profesores de Asignaturas
 @
-CAPITULO X De los Centros de Padres
+@
 @
