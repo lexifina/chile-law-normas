@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres del Colegio The English Institute'' con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 13076-98, con fecha 15 de diciembre de 1998 y escritura pública de fecha 31 de marzo de 1999, ambos ante el Notario Público de Santiago, don Félix Jara Cadot.
