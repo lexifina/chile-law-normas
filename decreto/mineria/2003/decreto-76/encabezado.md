@@ -1,0 +1,9 @@
+APRUEBA POLITICA DE FOMENTO DE LA PEQUEÑA Y MEDIANA MINERIA
+Núm. 76.- Santiago, 24 de julio de 2003.- Vistos: lo dispuesto en el Art. 24 y 32 Nº8, de la Constitución Política de la República, el DFL Nº153 de 1960 del Ministerio de Hacienda y sus modificaciones posteriores, estatuto orgánico de la Empresa Nacional de Minería y el DFL Nº302 del mismo Ministerio y año que estableció las funciones y estructura del Ministerio de Minería,
+Considerando
+Que el potencial de desarrollo económico del territorio nacional comprendido entre la Primera y Sexta regiones, está estrechamente ligado al quehacer de la minería.
+Que, aun cuando el desarrollo de esta industria ha sido conducido principalmente por la minería de gran escala, tanto por la Corporación Nacional del Cobre de Chile y por el sector privado, la minería de menor tamaño, pequeña y mediana, es también un sector que ofrece importantes oportunidades de desarrollo económico.
+Que, sin embargo, estos sectores de pequeña y mediana minería enfrentan dificultades para competir en los mercados internacionales del cobre que resultan de obstáculos estructurales asociados a desventajas de escala.
+Que, en mérito de los fundamentos anteriores se hace necesaria la aplicación de una política pública destinada a subsanar dichas dificultades, de manera de mejorar la productividad de la pequeña y mediana minería, aumentar su competitividad y promover el acceso más equitativo a las oportunidades de negocio.
+Que el Protocolo de Acuerdo de 6 de enero del 2003, suscrito por los Presidentes de las Comisiones de Hacienda y Minería de la Cámara de Diputados y del Senado y los Ministros de Hacienda y de Minería, estableció la necesidad de fortalecer y mejorar la política de fomento a la pequeña y mediana minería, a la vez que sentar las bases de una solución financiera para la Empresa Nacional de Minería, conducente a su estabilidad, viabilidad y mayor especialización en las labores de fomento,
+D e c r e t o:
