@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Evangélica Pentecostal La Grandeza de Dios", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de septiembre de 1999, 1 de junio de 2000 y 6 de agosto de 2001, todas otorgadas en la Notaría Pública de Puente Alto, de don Eugenio Camus Mesa.
