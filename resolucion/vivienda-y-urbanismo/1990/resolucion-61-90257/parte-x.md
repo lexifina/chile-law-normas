@@ -1,0 +1,3 @@
+1°.- Apruébase el Nuevo Plan Regulador Comunal de Talca, que reemplaza al aprobado mediante Decreto Supremo No. 1505 (V. y U.) de 1965. compuesto de: Una Memoria Explicativa, Un Estudio de Factibilidad de agua potable alcantarillado, la Ordenanza Local y dos Planos Escala 1:5000 que lo grafican, los que igualmente se aprueban.
+2°.- Publíquese el texto íntegro de la presente Resolución de la Ordenanza Local del Plan Regulador Comunal en el Diario Oficial y un extracto de ellos en el diario de mayor circulación de la comuna.
+3°.- Archívese un ejemplar oficial de los Planos PRT 1 Sector Norte PRT 1 Sector Sur en el Conservador de Bienes Raíces de Talca.
