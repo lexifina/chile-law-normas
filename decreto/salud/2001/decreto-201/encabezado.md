@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 594, DE 1999
+Núm. 201.- Santiago, 27 de abril de 2001.- Visto: lo dispuesto en los artículos 2º, 9 letra c) y en el Libro Tercero, Título III, en especial en el artículo 82, del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud; en los artículos 65 y 68 de la ley Nº 16.744; en los artículos 4º letra b) y 6º del decreto ley Nº 2.763 de 1979; en los decretos Nº 18 y Nº 173 de 1982; Nº 48 y Nº 133 de 1984 y Nº 3 de 1985, todos del Ministerio de Salud y teniendo presente las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política de la República,
+D e c r e t o:
