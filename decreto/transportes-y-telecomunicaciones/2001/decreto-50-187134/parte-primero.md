@@ -1,0 +1,1 @@
+Artículo primero.- En el artículo 3º, letra a), del decreto supremo Nº 231, de 2000, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, reemplázase la expresión "49CFR579.278", por "49CFR 571.218".
