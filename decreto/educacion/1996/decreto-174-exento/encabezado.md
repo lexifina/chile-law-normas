@@ -1,6 +1,0 @@
-ASIGNA A AUTORIDAD QUE INDICA, VEHICULO QUE SEÑALA
-Núm. 174 exento.- Santiago, 27 de marzo de 1996.- Considerando:
-Que, las diversas autoridades del Ministerio de Educación, entre otras, el Jefe de la División de Educación General, desarrolla funciones de suma importancia ministerial y de estrecha colaboración con la más alta autoridad de esta Secretaría de Estado;
-Que, el cumplimiento de sus múltiples tareas, exige que la autoridad señalada en este decreto, en el ejercicio de las funciones inherentes a su cargo, que normalmente exceden la jornada diaria y semanal de trabajo, cuente en forma permanente con un vehículo motorizado, permitiéndole un desempeño eficiente y seguro; y
-Visto: Lo dispuesto en el Decreto Ley Nº 799, de 1974; D.F.L. Nº 12-2.345, de 1979; artículo 14º de la Ley Nº 18.267; Decretos Supremos de Interior Nºs 654, de 1994 y 976, de 1995; Decreto Exento de Educación Nº 567, de 1993; Ord. Nº 023/070, de 26 de marzo de 1996 del Jefe Sección Equipamiento del Ministerio de Educación; Dictamen Nº 36.835, de 1982; Resolución Nº 55, de 1992, de la Contraloría General de la República y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
-D e c r e t o:
