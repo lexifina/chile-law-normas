@@ -1,0 +1,3 @@
+MODIFICA NOMINA DE CRUCES FERROVIARIOS PUBLICOS A NIVEL CONTENIDA EN EL DECRETO N° 500, DEL MINISTERIO DE ECONOMIA, FOMENTO Y RECONSTRUCCION, DE 1962 Y SUS MODIFICACIONES
+Núm. 252.- Santiago, 3 de Octubre de 1994.- Visto: Lo informado por la Empresa de los Ferrocarriles del Estado, mediante oficios GG N° 0932, de 28 de abril de 1994, y GG N° 2016, de 9 de septiembre de 1994; lo dispuesto en los artículos N°s 41 y 42 del D.F.L. N° 1, de esta Secretaría de Estado, de 30 de junio de 1993, que fijó el texto refundido, coordinado y sistematizado de la Ley Orgánica de la Empresa de los Ferrocarriles del Estado y la ley N° 16.436.
+Decreto:
