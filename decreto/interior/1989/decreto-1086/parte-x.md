@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 11 de Julio de 1989, Alcalde de la Municipalidad de Parral, grado 5°, a don Claudio Eugenio Bravo Araya.
+2. Declárase que la persona designada asumió sus funciones el 29 de Diciembre de 1988, en virtud de nombramiento efectuado por decreto supremo a que se refiere, el número siguiente.
+3. Déjase sin efecto, el decreto supremo No. 1.957, de 27 de Diciembre de 1988, de este Ministerio, no tramitado, que se observó por Contraloría General, según Oficio No. 9943, de 17 de Abril de 1989, que fue comunicado el 16 de Mayo de 1989, en conformidad al inciso 2° del artículo 139 del citado DFL No. 338.
