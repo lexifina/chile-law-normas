@@ -1,0 +1,1 @@
+Artículo 1: Las patentes de alcoholes para los giros contemplados en la ley Nº17.105, se otorgarán previo cumplimiento de las exigencias establecidas en dicho cuerpo legal normativo y en el D.L. 3.063, sobre Rentas Municipales.
