@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Honduras referente a la Exención del Requisito de Visa para Titulares de Pasaportes Diplomáticos, Oficiales y Especiales, suscrito el 1 de julio de 1999; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
