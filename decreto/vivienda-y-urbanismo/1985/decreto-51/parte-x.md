@@ -1,0 +1,4 @@
+1°.- Decláranse Normas Oficiales de la República de Chile las normas técnicas confeccionadas por el Instituto Nacional de Normalización, que a continuación se indican:
+- NCh933 Prevención de incendio en edificios - Terminología.
+- NCh19114/2 Prevención de incendio en edificios - Ensayo de reacción al fuego - Parte 2: Determinación del calor de combustión de materiales en general.
+2°.- Las normas aprobadas en el número primero deberán ser publicadas íntegramente en la revista u órgano de difusión del Instituto Nacional de Normalización, el que deberá enviar tres ejemplares de estas normas, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y, además, proporcionará gratuitamente el mismo número de ejemplares a los organismos fiscales y semifiscales que tengan relación con la materia de que tratan.
