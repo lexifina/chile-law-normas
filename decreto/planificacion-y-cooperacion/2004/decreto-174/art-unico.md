@@ -1,0 +1,2 @@
+Artículo único: Agréguese al artículo 5º del decreto supremo Nº 395, de 1993, del Ministerio de Planificación y Cooperación, el siguiente inciso nuevo:
+"No obstante lo señalado en el inciso anterior respecto que el no uso del subsidio en el plazo de 6 meses, contado desde la fecha de su recepción por parte del beneficiario, producirá su caducidad, el Director Nacional de la Conadi, mediante resolución fundada y en casos calificados, podrá prorrogar la vigencia del subsidio, hasta por un plazo adicional de 6 meses, contado desde la fecha de su caducidad".
