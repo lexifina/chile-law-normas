@@ -1,0 +1,1 @@
+Déjase sin efecto la inclusión de Empresa Nacional de Semillas S.A.C. en la lista contenida en el artículo 1° del decreto supremo N° 412, de 4 de Noviembre de 1970, del Ministerio de Agricultura, a contar del día 30 de Junio de 1976.
