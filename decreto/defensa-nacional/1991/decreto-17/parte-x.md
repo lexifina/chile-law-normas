@@ -1,0 +1,1 @@
+Modifícase el D.S. MDN. (G) No.11, de 1º.Feb.1991, en el sentido que el Sr. Ministro del Interior don Enrique Krauss Rusque subrogará al Sr. Ministro titular de la Cartera de Defensa hasta el 24.Feb.1991.
