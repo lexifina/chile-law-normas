@@ -1,0 +1,1 @@
+Artículo 28º: El incumplimiento en la presentación de las rendiciones de cuentas o el no reintegro de los montos entregados por concepto de una subvención facultará a la Municipalidad para efectuar la cobranza judicial de los montos correspondientes.
