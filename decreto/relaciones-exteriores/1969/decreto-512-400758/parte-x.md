@@ -1,0 +1,4 @@
+EDUARDO FREI MONTALVA
+POR CUANTO, el 28 de Abril de 1967 la República de Chile adhirió al Convenio sobre Transporte Internacional Terrestre y sus anexos, suscrito entre la República Argentina, República del Brasil y la República Oriental del Uruguay, suscrito el 19 de Octubre de 1966, cuyo texto se acompaña.
+Y POR CUANTO, dicho Convenio ha sido ratificado por mí, previa aprobación del Honorable Congreso Nacional, según consta en el oficio número 3.102, de 25 de Marzo de 1969 de la Honorable Cámara de Diputados y el instrumento de Adhesión ha sido depositado en el Ministerio de Relaciones Exteriores y Culto de la República Argentina, el día 28 de Junio de 1969,
+POR TANTO, y en uso de la facultad que me confiere el número 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando quo se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el Diario Oficial.
