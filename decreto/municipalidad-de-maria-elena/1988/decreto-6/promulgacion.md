@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional, Juzgado de Polícia Local de María Elena, Carabineros de María Elena, oficinas y departamentos municipales, publíquese en el Diario Oficial de la República.- Nelson A. Avendaño Véliz, Alcalde de María Elena.- Benigno Godoy Figueroa, Secretario Municipal (I).
