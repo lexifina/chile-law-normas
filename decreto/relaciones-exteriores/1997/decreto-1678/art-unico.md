@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Primer Programa Ejecutivo del Acuerdo Cultural, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Italiana el 23 de julio de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
