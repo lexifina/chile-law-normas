@@ -1,0 +1,2 @@
+Artículo único.- Los Servicios de la Administración central y descentralizada del Estado estarán facultados para cobrar el valor de costo de los documentos o copias de éstos que deban proporcionar a particulares, para la celebración de contratos, llamados a licitación, o por otra causa, y cuya dación gratuita no esté dispuesta por ley, sin perjuicio de mantener a disposición de los interesados los respectivos antecedentes, cuando ello proceda.
+Los recursos provenientes de estos cobros constituirán ingresos propios para las instituciones del Sector Público.
