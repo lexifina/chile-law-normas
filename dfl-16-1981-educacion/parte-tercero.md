@@ -1,0 +1,1 @@
+Artículo tercero: Los actuales alumnos y funcionarios docentes, administrativos y demás personal de la sede de Concepción de la Universidad Técnica del Estado, continuará siéndolo de la Universidad de Bío-Bío.
