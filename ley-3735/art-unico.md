@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir en la reconstruccion del actual Hospital de Quillota, la suma de ciento treinta i cinco mil pesos ($ 135,000) que corresponde al Fisco en el concurso de don Luis Schiefelbein i se halla despositada en el Banco Nacional de Santiago a la órden del Juzgado de Limache.
