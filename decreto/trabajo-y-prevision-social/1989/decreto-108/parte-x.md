@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia que don Manuel Tagle Valdés, formula a su cargo de Director de la Caja de Compensación de Asignación Familiar Valles de Chile.
+2.- Desígnase a don Gerardo Arteaga Oehninger, Rut No.
+4.107.701-8, para que a contar desde la fecha del presente decreto, integre el Directorio de la Caja de Compensación de Asignación Familiar Valles de Chile, en representación de las empresas afiliadas, hasta completar el período legal de 3 años del Directorio designado por el DS No. 98, del 07 de octubre de 1988 del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
