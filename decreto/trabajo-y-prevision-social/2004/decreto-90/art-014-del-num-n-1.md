@@ -1,0 +1,5 @@
+Artículo 14. Los instructores de la Escuela de Tasadores serán contratados por la institución a través de los procedimientos legales y reglamentarios vigentes.
+Cuando dichas contrataciones recaigan en funcionarios de la misma institución o en personas que tengan la calidad de empleados públicos, fiscales, semifiscales, de instituciones o empresas autónomas del Estado, o Municipales, los honorarios de estos instructores serán compatibles con las remuneraciones que perciban en razón de sus respectivos cargos.
+Asimismo, la Dirección General podrá contratar a personas u organizaciones especializadas en las materias requeridas para la formación integral e instrucción técnica de los Peritos Tasadores.
+Cuando la designación como instructor recaiga en algún funcionario de la institución, éste percibirá por tal concepto una suma mensual equivalente al 25% de su sueldo imponible, en proporción al número de días en los cuales hubiere impartido clases en el mes respectivo.
+La circunstancia de ser designado instructor de la Escuela de Tasadores no eximirá al funcionario de la institución del cumplimiento de las obligaciones propias de su cargo.
