@@ -1,6 +1,6 @@
 # Ley 18.290: LEY DE TRANSITO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=29708&idVersion=1998-02-10>
-- Date: 1998-02-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de febrero de 1998 (1998-02-10))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=29708&idVersion=1998-02-18>
+- Date: 1998-02-18 (LeyChile (BCN), versión «Intermedio» vigente desde el 18 de febrero de 1998 (1998-02-18))
 - Text layer: html
 - Units: 231
