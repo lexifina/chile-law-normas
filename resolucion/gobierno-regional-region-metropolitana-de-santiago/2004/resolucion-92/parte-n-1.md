@@ -1,0 +1,1 @@
+1º. Derógase el Plan Regulador Comunal de Peñaflor, en todo lo vigente para la comuna de Padre Hurtado, aprobado por D.S. Nº 108 del 09 de febrero de 1970 y sus modificaciones posteriores, con excepción de las disposiciones contenidas en el D.S. Nº 156 (V. y U.) de 2002, publicado en el Diario Oficial de 16 de Mayo de 2003, las que continuarán vigentes.
