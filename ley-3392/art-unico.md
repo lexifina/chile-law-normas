@@ -1,0 +1,1 @@
+"Artículo único.- Elévese, por gracia, a treinta y dos pesos ($ 32), la pension mensual de que actualmente disfruta, como inválido relativo, el teniente 2.o de la Armada, don Horacio Urmeneta Prieto".
