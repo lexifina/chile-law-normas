@@ -1,0 +1,2 @@
+1. Extíngase, de conformidad con lo dispuesto en el
+artículo 23, letra e), de la Ley Nº 18.168, de 1982 y artículo 4º transitorio del DFL Nº 1 de 1987, del Ministerio de Transportes y Telecomunicaciones, las concesiones de Servicio Público Telefónico otorgadas a la Companía Telefónica General Limitada por Decretos Supremos Nº 114 y 116, ambos de fecha 18 de Junio de 1982, del Ministerio de Transportes y Telecomunicaciones, por no iniciar los servicios dentro de los plazos senalados en estos decretos.
