@@ -1,0 +1,2 @@
+1°.- Acéptase a contar desde el 01 de junio de 1985, la renuncia que don Arturo Kupfer Kupfer, formula a su cargo de Director de la Caja de Compensación de Asignación Familiar "Los Héroes", en representación de las empresas afiliadas.
+2°.- Desígnase a don Sergio Rodríguez Garcés, para que a contar desde el 10 de noviembre de 1985, integre el Directorio de la Caja de Compensación de Asignación Familiar "Los Héroes", en representación de las empresas afiliadas.
