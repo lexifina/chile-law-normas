@@ -1,0 +1,1 @@
+Sexto: La calidad de integrante se adquiere por la solicitud de afiliación aceptada por el Consejo y previo el informe favorable de su Directorio, que se fundamentará en la opinión de la Comisión Jurídica.

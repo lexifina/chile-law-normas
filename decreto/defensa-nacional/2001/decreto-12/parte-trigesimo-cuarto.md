@@ -1,0 +1,1 @@
+Trigésimo Cuarto: La Comisión Jurídica tendrá por finalidad conocer e informar al Consejo, Directorio y demás Comisiones del Comité, sobre todas las materias legales y reglamentarias que le sean sometidas a su conocimiento y otras que se señalan en este estatuto, y especialmente sobre las afiliaciones de las Federaciones y los poderes de sus representantes.
