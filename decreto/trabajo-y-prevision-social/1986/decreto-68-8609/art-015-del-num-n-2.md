@@ -1,0 +1,1 @@
+Artículo 15°.- La ausencia injustificada a tres sesiones consecutivas de la Directiva del Bienestar sean ordinarias o extraordinarias, determinará la cesación definitiva de sus funciones en el Bienestar de los representantes titulares de los afiliados respectivos y su reemplazo por los suplentes, hasta completar el período correspondiente.
