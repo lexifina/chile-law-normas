@@ -1,0 +1,2 @@
+1.o Apruébase el Acuerdo Ampliatorio del Convenio de Pasaportes de 18 de Septiembre de 1937, y de las Notas Reversales de 30 de Noviembre del mismo año y 20 de Marzo de 1940, concluido por Cambio de Notas en Santiago, el 7 de Agosto de 1958, con el Gobierno de Bolivia y cuyas disposiciones regirán desde la fecha de su firma.
+2.o Copia autenticada de este Acuerdo que se acompaña al presente decreto se publicará en el "Diario Oficial".
