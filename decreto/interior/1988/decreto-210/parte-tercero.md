@@ -1,0 +1,2 @@
+Artículo tercero.- Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° del Estatuto de la Junta de Vecinos "Población Antigua San Ramón" Unidad Vecinal 17, Comuna de San Ramón (ex Unidad Vecinal 25, Comuna de La Granja), aprobado por decreto Supremo de Interior No. 58, de 04 de Enero de 1972, Diario Oficial 28.164 de 1972, Exp. 5899, Región Metropolitana.
+Inscríbase en los registros correspondientes.
