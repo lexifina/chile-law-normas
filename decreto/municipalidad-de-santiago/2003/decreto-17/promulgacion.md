@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Dirección de Control, Secretaría Municipal, Dirección Area Urbana, Dirección General de Inspección, Asesoría Urbana, Diario Oficial para su publicación, y pase a la Dirección de Obras Municipales para su conocimiento y fines consiguientes.- Joaquín Lavín Infante, Alcalde de Santiago.- Alfredo Egaña Respaldiza, Secretario Municipal.
