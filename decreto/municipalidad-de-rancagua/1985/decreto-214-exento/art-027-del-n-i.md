@@ -1,0 +1,1 @@
+Artículo 27º.- Las autorizaciones transitorias de instalación de formas publicitarias, tales como afiches, carteles o telones, serán otorgadas en casos calificados, mediante decreto alcaldicio. Estas autorizaciones tendrán un plazo máximo de vigencia de hasta 30 días.

@@ -1,0 +1,1 @@
+Artículo 13º.- Son avisos en antejardines aquellos que se ubican en antejardines, en postes independientes, con el fin de señalar el acceso a estaciones de servicio, hosterías, restaurantes, drive-in, etc.

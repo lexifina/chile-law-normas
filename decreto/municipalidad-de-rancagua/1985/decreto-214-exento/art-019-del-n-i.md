@@ -1,0 +1,1 @@
+Artículo 19º.- Se prohíbe toda propaganda que contenga frases o figuras de carácter subversivo, ofensas contra las autoridades, expresiones reñidas con la moral y las buenas costumbres y las que están mal escritas o que manifiestamente constituyen engaño.

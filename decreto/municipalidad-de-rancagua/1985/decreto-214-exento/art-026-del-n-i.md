@@ -1,0 +1,1 @@
+Artículo 26º.- El permiso concedido para la instalación de un aviso, implica la autorización de ocupación de la vía pública durante el plazo necesario para efectuar los trabajos, previo pago de los derechos correspondientes, así como las facilidades para ejecutar las tareas de conservación del mismo.

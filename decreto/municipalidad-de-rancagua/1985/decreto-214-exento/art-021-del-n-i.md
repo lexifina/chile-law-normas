@@ -1,0 +1,1 @@
+Artículo 21º.- La Municipalidad procederá por intermedio de sus departamentos dependientes, al inmediato retiro o limpieza de los elementos de propaganda efectuados o instalados en contravención de las normas contenidas en esta Ordenanza. Estos elementos caerán en comiso, ya sea para su remate o su destrucción. Para denunciar las infracciones cometidas se concede acción pública.
