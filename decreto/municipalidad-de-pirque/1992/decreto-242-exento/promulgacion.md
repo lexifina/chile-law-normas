@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República, comuníquese, transcríbase y archívese.- Manuel José Ossandón I., Alcalde.- Ericka Molina García, Secretaria Municipal (S).
