@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese. AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Valenzuela Blanquier, Ministro de Minería.- Sergio de Castro Spikula, Ministro de Hacienda.- Pablo Baraona Urzúa, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Rubén Schindler Contardo, Coronel (I) de Carabineros, Subsecretario de Minería.
