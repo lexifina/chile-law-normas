@@ -1,0 +1,1 @@
+Artículo tercero: Determínase que el presente decreto tendrá trámite extraordinario de urgencia atendida la necesidad de disponer la inmediata ejecución en las comunas mencionadas de las medidas dispuestas en el decreto antes citado.
