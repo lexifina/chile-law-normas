@@ -1,0 +1,2 @@
+1.- Reconócese como área libre de Carbón Parcial del Trigo (Tilletia indica Mitra) al Valle de Mexicali, perteneciente a los Estados Unidos de México que comprende los municipios de Mexicali, Baja California y San Luis Río Colorado, Sonora. Esta área libre está situada a una altitud de 3 m. sobre el nivel del mar y con 32°39' latitud Norte y 115°27' longitud Oeste.
+2.- Esta resolución entrará en vigencia al momento de su publicación en el Diario Oficial.
