@@ -1,0 +1,6 @@
+CONTRALORIA GENERAL DE LA REPUBLICA Departamento Jurídico Cursa con alcance decreto 707, de 1977, del Ministerio del Interior
+N° 51.226.- Santiago, 22 de Agosto de 1977.
+La Contraloría General ha procedido a dar curso regular al decreto del rubro, que señala el límite entre la I y II Región, pero cumple con hacer presente, que entiende que las "proposiciones regionales" a que se alude tanto en los "Considerandos" del presente documento, como igualmente en el informe adjunto de la Comisión Nacional de la Reforma Administrativa, cumplen con la exigencia dispuesta en el artículo 8° del decreto ley 1.230, de 1975, con arreglo al cual la demarcación específica de los deslindes físicos de cada una de las provincias cuyos límites han sido establecidos en el citado texto legal, será determinada por una sola vez por decreto supremo "previa proposición de las respectivas Intendencias Regionales, con la asesoría del Instituto Geográfico Militar y de la Comisión Nacional de la Reforma Administrativa".
+Con el alcance que antecede, la Contraloría General da curso al decreto del epígrafe.
+Dios guarde a US.- Héctor Humeres M., Contralor General de la República.
+Al señor Ministro del Interior Presente.
