@@ -1,0 +1,3 @@
+1.- Rectifícase el nombre de la beneficiaria de la Pensión otorgada por Gracia, mediante decreto supremo de Interior Nº 556 de 27 de mayo de 2003, en el sentido de dejar establecido que la identificación correcta es Anaís Catalina Gutiérrez Arancibia, RUT 19.859.257-9 y no Anaís Catalina Arancibia Arancibia, como se consignó en el citado documento.
+2.- Déjase sin efecto la facultad de doña María Isabel Arancibia Ojeda.
+3.- Facúltase a doña Filomena Aróstica Henríquez, RUT 1.477.223-5, bisabuela de la menor, para cobrar la Pensión de Gracia de la menor Anaís Catalina Gutiérrez Arancibia, RUT 19.859.257-9.
