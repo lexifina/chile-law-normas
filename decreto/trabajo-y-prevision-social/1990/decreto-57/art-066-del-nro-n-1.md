@@ -1,2 +1,2 @@
-Artículo 66.- El Fondo de Pensiones deberá ser expresado en cuotas de igual valor y características, las que serán inembargables, con excepción de aquellas que formen parte de la cuenta de ahorro voluntario.
-Al iniciar su funcionamiento una Administradora, deberá definir el valor inicial de la cuota del Fondo que administre, el que corresponderá a un múltiplo entero de $ 100.
+Artículo 66.- El valor de cada Tipo de Fondo de Pensiones se expresará en cuotas. Todas las cuotas de un Fondo de Pensiones serán de igual monto y características y serán además, inembargables, con excepción de aquellas que formen parte de la cuenta de ahorro voluntario.
+Al iniciar su funcionamiento una Administradora, deberá definir el valor inicial de la cuota de los Fondos que administre, el que corresponderá a un múltiplo entero de $ 100.

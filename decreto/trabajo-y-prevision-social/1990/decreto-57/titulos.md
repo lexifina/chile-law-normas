@@ -9,9 +9,10 @@ TITULO IV De la Comisión Médica Central
 TITULO V Del financiamiento de los exámenes para la calificación de invalidez
 TITULO VI De la Comisión Técnica de Invalidez
 TITULO VII De las Administradoras de Fondos de Pensiones
-TITULO VIII Del Fondo de Pensiones
+TITULO VIII De los Fondos de Pensiones, Tipo 1 y Tipo 2
 @@@
-De las Pensiones
+1. De las Pensiones en General
 2. De la Invalidez Previa a la Afiliación.
+3. Traspasos que pueden efectuar los Pensionados
 TITULO X De la Garantía Estatal
 TITULO XI Del Bono de Reconocimiento
