@@ -1,0 +1,3 @@
+COMISIONA A DON GUSTAVO LABATUT G. PARA QUE COLABORE EN LA REDACCION DE LA ENCICLOPEDIA DE CHILE, DURANTE EL PLAZO QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
