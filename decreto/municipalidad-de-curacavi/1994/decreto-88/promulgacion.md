@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, y en lugares visibles de la comuna, comuníquese a las Direcciones Municipales. Cúmplase y hecho archívese.- Pedro E. Julio Maturana, Alcalde.- Carlos Valdebenito Donoso, Secretario Municipal.
