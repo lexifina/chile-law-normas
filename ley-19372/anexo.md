@@ -1,0 +1,2 @@
+Tribunal Constitucional Proyecto de ley que modifica la Ley N° 19.300, de Bases Generales del Medio Ambiente El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de su constitucionalidad, y que por sentencia de 18 de enero de 1995, lo declaró constitucional.
+Santiago, enero 19 de 1995.- Rafael Larraín Cruz, Secretario.
