@@ -1,0 +1,1 @@
+Artículo 8º: El Coordinador deberá efectuar llamados públicos para el otorgamiento de las distintas modalidades de perfeccionamiento de que trata este Reglamento. Cada llamado deberá hacerse por una sola vez en, a lo menos, dos periódicos de circulación nacional, debiendo contener la información necesaria para postular.
