@@ -1,0 +1,1 @@
+Artículo 3º.- El Título IV del presente reglamento comenzará a regir el 1º de Enero de 1981. En el período anterior a esta fecha se mantendrá vigente el régimen actual de los colegios particulares de Enseñanza Media para percibir derechos de escolaridad y matrícula.
