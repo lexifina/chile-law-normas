@@ -1,5 +1,4 @@
 DISPONE MEDIDAS DE CONTROL PARA NEMATODO DORADO EN PROVINCIA DE HUASCO, III REGION
-(Resolución)
 Santiago, 27 de Noviembre de 1985.- Hoy se resolvió lo que sigue:
 Núm 1.515 exenta.- Visto: Lo dispuesto en el Decreto Ley No. 3.557 de 1980, sobre Protección Agrícola; lo dispuesto en la Resolución No. 2.383 de 1981, que establece el control obligatorio en todo el país, de la plaga denominada "nemátodo dorado"; el Informe Fitosanitario No. 2.456 de 1985, emitido por el Departamento de Laboratorios de la División de Protección Agrícola; las facultades que invisto como Director Ejecutivo, y,
 Considerando:
