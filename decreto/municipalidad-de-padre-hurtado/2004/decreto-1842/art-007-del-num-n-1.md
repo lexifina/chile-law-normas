@@ -1,0 +1,1 @@
+Artículo 7º: La Dirección de Administración y Finanzas deberá llevar un sistema de control o libro de asistencia de las personas que realicen trabajos comunitarios ordenados por el Juez de Policía Local, con indicación precisa de la hora de entrada y salida y registrará las observaciones que corresponda.
