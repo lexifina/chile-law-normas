@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social Ambiental", que podrá usar también el nombre "O.N.G. Codesam", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2, con fecha 2 de enero de 2004, ante el Notario Público Interino de la Primera Notaría de Rancagua, don Edmundo Antonio Figueroa Alvarez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
