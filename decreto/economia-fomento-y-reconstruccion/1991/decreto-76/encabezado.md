@@ -1,0 +1,2 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA Núm. 76.- Santiago, 1° de Marzo de 1991.- Visto: Lo solicitado por el Instituto Nacional de Normalización en presentación de fecha 26 de Noviembre de 1990, lo informado por la Superintendencia de Electricidad y Combustibles, mediante Oficio N° 189, de 15 de Enero de 1991; lo prescrito en el D.F.L. N° 1 de Minería de 1978, y la facultad que me concede el artículo 32 N° 8 de la Constitución Política de la República.
+Decreto:
