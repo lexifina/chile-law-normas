@@ -1,0 +1,3 @@
+AUTORIZA EMISION POSTAL ALUSIVA "AÑO INTERNACIONAL DE LA VIVIENDA"
+Núm. 1.318 exenta.- Santiago, agosto 6 de 1987.- Vistos y Considerando: Que el Directorio de la Empresa de Correos de Chile, por acuerdo No. 104/86, aprobó la emisión postal alusiva "Año Internacional de la Vivienda"; teniendo presente lo dispuesto en el DFL No. 10 de Telecomunicaciones, Artículo 2° de la Resolución No. 1.050, de 1980 y Dictamen No. 9.189, de 1982, ambas de la Contraloría General de la República, en uso de las atribuciones delegadas por el Directorio de la Empresa mediante Resolución No. 453, de 1985, dicto la siguiente,
+Resolución:
