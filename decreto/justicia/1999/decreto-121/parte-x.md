@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Círculo de Abastecimientos y Servicios de la Armada, en Retiro, ''Milton Flores Caamaño'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de abril de 1997, 14 de julio y 2 de diciembre de 1998, todas otorgadas ante el Notario Público de Talcahuano, don Ernesto Valenzuela Norambuena.
