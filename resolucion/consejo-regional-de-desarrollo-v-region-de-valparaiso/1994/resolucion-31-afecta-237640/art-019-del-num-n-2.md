@@ -1,0 +1,1 @@
+Artículo 19.- Las construcciones existentes, recibidas por la Dirección de Obras Municipales respectivas, que se emplacen en las Zonas de Restricción y que no cumplan con las disposiciones contenidas en el presente Plan, se entenderán congeladas en los términos previstos en el artículo 62º de la Ley General de Urbanismo y Construcciones, inciso primero.

@@ -1,0 +1,1 @@
+Artículo 17.- Los basurales, vertederos, plantas y rellenos sanitarios sólo podrán emplazarse en el Area Rural a una distancia no inferior a 2 kms. De las Zonas Urbanas Intercomunales y cumplir con las disposiciones de los servicios competentes.
