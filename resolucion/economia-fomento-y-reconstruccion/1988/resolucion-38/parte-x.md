@@ -1,0 +1,2 @@
+1°.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Villa León XIII Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2°.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada el día 23 de febrero de 1988, ante don Alberto Mozó Aguilar, Notario Público de Coquimbo, y agregada al final del respectivo registro bajo el número 28.
