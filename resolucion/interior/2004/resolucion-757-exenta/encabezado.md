@@ -1,0 +1,6 @@
+MODIFICA RESOLUCION Nº 654, EXENTA DE 2004, QUE AUTORIZA A LA FUNDACION CHILENA "TIERRA DE ESPERANZA" PARA REALIZAR COLECTA PUBLICA REGIONAL
+Núm. 757 exenta.- Concepción, 1 de octubre de 2004.- Considerando:
+1. La carta de fecha 30 de septiembre de 2004 de la Fundación Chilena "Tierra de Esperanza", mediante la cual solicita cambio de fecha en la realización de la colecta pública que le fuera autorizada por resolución de referencia.
+2. La circunstancia de no haberse realizado la publicación en el Diario Oficial de la resolución exenta Nº 654, de 8 de septiembre de 2004 que autoriza a la Fundación Chilena "Tierra de Esperanza" a realizar Colecta Pública Regional.
+Vistos: Lo dispuesto en la ley Nº 10.262 de 1952; ley Nº 16.436 de 1966; decreto del Ministerio del Interior Nº 955 publicado en el Diario Oficial del 24 de junio de 1974; modificado por el decreto supremo del Ministerio del Interior Nº 1.309, publicado en el Diario Oficial de 21 de septiembre de 1974; la facultad que me otorga el decreto supremo del Ministerio del Interior Nº 969; publicado en el Diario Oficial de 22 de agosto de 1975; y lo señalado en la resolución Nº 520 de 1996; de la Contraloría General de la República.
+Resuelvo:
