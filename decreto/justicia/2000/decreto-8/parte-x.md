@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Profesionales y Técnicos Humanistas Cristianos", que también podrá usar la sigla "O.N.G. Protehuc", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 6830, con fecha 7 de julio de 1999, ante el Notario Público de Santiago, don Félix Jara Cadot.
