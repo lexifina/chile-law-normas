@@ -1,0 +1,3 @@
+APRUEBA EL REGLAMENTO PARA LA APLICACIÓN DEL ARTÍCULO 39° DE LA LEY 16.282, DE 28 DE JULIO DE 1965, REFERENTE A LA FIJACIÓN DE PRECIOS DE VENTA DE LAS CASAS Y VIVIENDAS QUE LOS IMPONENTES DE LAS INSTITUCIONES DE PREVISIÓN CONSTRUYAN O ADQUIERAN DE LA CORPORACIÓN DE LA VIVIENDA.
+Núm. 278.- Santiago, 24 de septiembre de 1965.- Vistos: los antecedentes adjuntos; lo informado por la Superintendencia de Seguridad Social en oficio 2.758, de 23 de septiembre en curso; lo dispuesto en el artículo 39° de la ley 16.282 y de acuerdo con la facultad que me confiere el artículo 72°, N° 2, de la Constitución Política del Estado,
+DECRETO:
