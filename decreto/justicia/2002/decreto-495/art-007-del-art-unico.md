@@ -1,0 +1,1 @@
+ARTICULO 7º: Normas aplicables. La convocatoria a licitación, los procesos de evaluación de las ofertas y posterior adjudicación, suscripción y condiciones de los contratos de prestación del servicio de defensa penal pública, se regularán por las disposiciones de la ley 19.718, este reglamento y las bases.
