@@ -1,4 +1,0 @@
-1.- Suspéndase la aplicación de los puntos 5 y 6 de la Resolución N° 0392 del 16 de Marzo de 1995 de esta Autoridad Sanitaria, y publicada en el Diario Oficial con fecha 03 de Abril de 1995 y en consecuencia, para el transporte de mariscos se podrá utilizar todos los puertos de desembarco y sin restricción horaria.
-2.- Derógase el punto 9 de la Resolución N° 0392/95 relacionada con la exigencia de obtención del documento "Autorización Sanitaria para Transportar Alimentos".
-3.- Manténgase en todo lo no modificado, la Resolución N° 0392 del 16 de Abril de 1995 de esta Autoridad.
-4.- Las presentes modificaciones regirán a contar del día 14 de Abril de 1995 y esta Resolución deberá publicarse en todos los medios de comunicación de la Jurisdicción de este Servicio, en el Servicio de Salud Aysén, Araucanía y en el Servicio Metropolitano del Ambiente, incluso en el Diario Oficial.
