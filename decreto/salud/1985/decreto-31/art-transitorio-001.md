@@ -1,0 +1,1 @@
+Artículo 1° Transitorio.- La Unidad Arancelaria a que hace referencia al artículo 2° tendrá, al momento de entrar en vigencia el presente decreto, una equivalencia en moneda corriente a $ 123. (Ciento veinte y tres pesos).
