@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA NUMERO 35, DE 1983
+Núm. 224.- Santiago, abril 8 de 1997.
