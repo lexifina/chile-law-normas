@@ -1,6 +1,6 @@
 # Decreto Ley 678: LEI DE RECLUTAS Y REEMPLAZOS DEL EJERCITO Y LA ARMADA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=212992&idVersion=1925-11-27>
-- Date: 1925-11-27 (LeyChile (BCN), versión «Texto Original» vigente desde el 27 de noviembre de 1925 (1925-11-27); publicada en el Diario Oficial el 27 de noviembre de 1925, promulgada el 17 de octubre de 1925)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=212992&idVersion=1953-01-26>
+- Date: 1953-01-26 (LeyChile (BCN), versión «Última Versión» vigente desde el 26 de enero de 1953 (1953-01-26))
 - Text layer: html
 - Units: 57
