@@ -1,0 +1,4 @@
+LEY NUM. 16.291
+CONCEDE PENSION, POR GRACIA, A DOÑA LIA DEL SOCORRO MUÑOZ ECHEVERRIA VIUDA DE RIFFO Y A DOÑA ROSA ARENAS LARA VIUDA DE MALDONADO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
