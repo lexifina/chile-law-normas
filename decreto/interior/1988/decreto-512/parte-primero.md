@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a cada uno de los menores, don Jorge Andrés y don Ronald Denis Cortés Avila, una pensión equivalente a un ingreso mínimo mensual de la Región Metropolitana de Santiago.
