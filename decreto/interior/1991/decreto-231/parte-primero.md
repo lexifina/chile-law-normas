@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase como Ministro de Estado Subrogante en el Ministerio de Salud durante los días 27 y 28 de Febrero de 1991, en que estará ausente su titular, al Sr. Ministro de la Vivienda y Urbanismo don Alberto Etchegaray Aubry, quien mantendrá la titularidad de su cargo en esta última Cartera.
