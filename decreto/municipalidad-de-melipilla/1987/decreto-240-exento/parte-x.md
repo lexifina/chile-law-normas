@@ -1,0 +1,2 @@
+1. Autorízase una rebaja del 50% del valor del pago por derechos municipales para las construcciones habitacionales de hasta 60 m2. (sesenta metros cuadrados) tanto en el sector urbano como rural de la Comuna de Melipilla.
+2. Para acogerse al beneficio señalado en el No. 1, los interesados deberán presentar un informe social sobre su incapacidad económica, emanado de la Dirección de Desarrollo Social "Municipal.
