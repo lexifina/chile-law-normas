@@ -1,0 +1,1 @@
+Art. 5º Queda facultado el Supremo Gobierno para redactar en un solo testo las disposiciones del presente decreto-lei y las del decreto-lei número 122, de 23 de enero de 1925, que refundió las leyes sobre la renta y haberes.

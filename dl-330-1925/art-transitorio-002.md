@@ -1,0 +1,1 @@
+Art. 2º El impuesto complementario sobre la renta, establecido por el presente decreto-lei, se adeudará y se pagará desde el 1º de junio del presente año y será calculado, para el segundo semestre del año 1925, sobre la mitad de todas las rentas percibidas durante el año 1924, prévias las deducciones legales.
