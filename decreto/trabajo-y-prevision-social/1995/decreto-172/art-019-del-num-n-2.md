@@ -1,0 +1,1 @@
+Artículo 19°.- Las cuotas mensuales que los afiliados deban pagar en virtud de los beneficios reembolsables que otorga el Servicio de Bienestar, no podrán exceder en total al 40% de su remuneración mensual imponible para pensiones o de su pensión, según corresponda.
