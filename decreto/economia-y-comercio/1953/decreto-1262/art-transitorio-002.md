@@ -1,0 +1,1 @@
+Artículo 2.o La facultad que tiene la Superintendencia para hacerse parte en los procesos a que se refiere el artículo 57 podrá ejercitarse aun respecto de los juicios en actual tramitación en que el Comisariato General o los Comisariatos Departamentales hubieren sido denunciantes.
