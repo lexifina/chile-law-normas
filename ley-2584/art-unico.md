@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir la cantidad de ciento cincuenta i tres mil ciento cuarenta i cinco pesos setenta centavos ($ 153,145.70) en la terminacion del edificio adquirido por el Supremo Gobierno para que sirva de residencia a la Legacion arjentina en Chile.
