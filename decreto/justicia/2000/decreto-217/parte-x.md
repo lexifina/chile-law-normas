@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Obra Padre Antonio Ronchi'' ''Madre de la Divina Providencia'' con domicilio en la provincia de Coyhaique, Undécima Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de enero y 7 de septiembre de 1999, ambas otorgadas ante el Notario Público de Coyhaique, don Juan Antonio Retamal Concha.
