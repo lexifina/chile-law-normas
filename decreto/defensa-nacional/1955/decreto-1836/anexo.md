@@ -85,7 +85,7 @@ c) En las maniobras de levantar, fondear y recorrer cañerías petroleras o de o
 CAPITULO IV
 EL SERVICIO DE PRACTICO DE PUERTO
 Artículo 30. Los Armadores o sus Agentes solicitarán directamente a las Capitanías de Puerto respectivas el servicio de Práctico mediante la anotación que en tal sentido harán en el libro de faenas que debe existir en cada repartición marítima.
-Artículo 31.- Los servicios de Prácticos para las naves de la Armada de Chile, deberán ser solicitados por la autoridad naval correspondiente o por sus Comandantes, según sea el caso, y las naves de guerra extranjera podrán solicitarlo por intermedio del Comandante en Jefe de la Zona Naval, del Comandante de la Base Naval o de la Autoridad Marítima, de acuerdo con las circunstancias y necesidades.
+Artículo 31.- Los servicios de Prácticos para las naves de la Armada de Chile, deberán ser solicitados por la autoridad naval correspondiente o por sus Comandantes, según sea el caso, y las naves de guerra extranjera podrán solicitarlo por intermedio del Comandante en Jefe de la Zona Naval, del Comandante de la Base Naval o de la Autoridad Marítima, de acuerdo con las circunstancias y necesidades".
 Artículo 32. En las horas extraordinarias de 12.00 a 14.00 horas, y de 18.00 a 06.00 horas, los Capitanes de Puerto autorizarán las faenas de servicio de practicaje sólo en casos calificados de urgencia.
 Los servicios realizados dentro de las horas indicadas en el inciso anterior tendrán un recargo de la tarifa base del 50% de 12.00 a 14.00 horas y de 18.00 a 24.00 horas y de un 100% de las 00.00 a 06.00 horas.
 Artículo 33. Si después de haberse solicitado los servicios de Práctico a una hora determinada y la faena no se efectuare y siempre que no se haya solicitado postergación de ella con dos horas de anticipación o la nave se haya retrasado en su recalada, se recargará la tarifa base por la hora de espera, en la siguiente forma:
@@ -168,23 +168,19 @@ Artículo 72. El desamarre a boyas, levar y fondear a la gira pagará el 50% de 
 Artículo 73. No se exigirá el pago del fondeo a la gira a una nave extranjera, cuando ejecute esta faena sin Práctico en casos de espera, y la nave no ha sido recibida por las Autoridades respectivas.
 Artículo 74. Las tarifas por las faenas de levantar, fondear y recorrer boyas, cañerías o líneas de fondeo para amarra de buques o lanchas serán las siguiente:
 Oro
-Boyas para vapores, fondeadas con dos
-anclas $110.
-Boyas para remolcadores, faluchos o
-boyas decables submarinos, fondeadas
-con dos anclas 53.
-Levantar o fondear extra anclas 35.
-o rejeras permanentes
-Cañerías petroleras u otros elementos
-similares, los diez metros lineales 2.
+Boyas para vapores, fondeadas con dos anclas $110.
+Boyas para remolcadores, faluchos o boyas de cables
+submarinos, fondeadas con dos anclas 53.
+Levantar o fondear extra anclas o rejeras permanentes 35.
+Cañerías petroleras u otros elementos similares, los
+diez metros lineales 2.
 Artículo 75. Las naves que ocupen boyas de amarra fiscal, a cargo de las Capitanías de Puerto, pagarán una tarifa, por cada 24 horas o fracción, de 55 pesos oro.
 Articulo 76. La tarifa para los servicios de Práctico en los ríos navegables será la siguiente
 Oro
 Buques hasta de 200 toneladas gruesas 30
 Buques desde 201 a 500 toneladas gruesas 55
 Buques desde 501 a 1000 toneladas gruesas 90
-Buques desde 1001 a 2000 toneladas
-gruesas 110
+Buques desde 1001 a 2000 toneladas gruesas 110
 Buques mayores de 2000 toneladas gruesas 155
 Esta tarifa sólo es considerada para la faena desde la boca del rió hasta el muelle o fondeadero fluvial o viceversa. Fuera de estos límites las tarifas tendrán un 50% de recargo. Las faenas en el puerto fluvial se cobrarán de acuerdo con las tarifas indicadas en el artículo 70.
 Las naves con matrícula nacional que efectúan el Comercio de Cabotaje tendrán una rebaja del 50% de estas tarifas y aquellas que no lo efectúan un 25% de rebaja.
@@ -257,8 +253,12 @@ CHAÑARAL:
 La zona comprendida entre el paralelo que pasa por el cementerio y el meridiano que pasa por la Punta Rocosa.
 CALDERA:
 La zona comprendida por una línea que une Punta Caleta con Punta Fuerte por el W. y una línea orientada al 330° verdadero que pasa por Punta Peligrosa por el este.
+CALDERILLA
+La zona interior comprendida entre el Islote Centinela Negro y la parte Oeste de los Islotes Jorge.
 HUASCO:
 La zona comprendida entre el paralelo que pasa por la desembocadura del Río Huasco y el meridiano que pasa por Punta Panulcillo.
+SANTA BARBARA
+La zona interior comprendida entre el Islote Cayo por el Este y el Islote Blanco por el Oeste.
 CRUZ GRANDE:
 La zona que queda dentro de una línea que une Punta Medanitos con Punta Mostacilla.
 GUAYACAN:
