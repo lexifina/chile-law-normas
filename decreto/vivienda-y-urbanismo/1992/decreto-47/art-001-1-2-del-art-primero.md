@@ -48,6 +48,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Densidad neta": Número de unidades por unidad de superficie, siendo esta última la del predio en que se emplaza el proyecto, descontada, en su caso, la parte afecta a declaración de utilidad pública establecida en el respectivo Instrumento de Planificación Territorial.
 "Densidad predial": DEROGADO.
 "Densificación": DEROGADO.
+"Depósito de vehículos": inmueble destinado a guardar los vehículos de locomoción colectiva urbana una vez que han concluido sus servicios.
 "Desmonte":rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
 "Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.
 "Ducto" (Shaft) : conducto técnico generalmente destinado a contener las instalaciones de un edificio.
@@ -71,6 +72,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Espacio público": bien nacional de uso público, destinado a circulación y esparcimiento entre otros.
 "Espesor de un muro": la dimensión de la sección de un muro, medida en forma transversal al plano de éste.
 "Establecimiento de bodegaje": lugar destinado al acopio de insumos o productos.
+"Estación de intercambio modal": inmueble destinado al intercambio de pasajeros entre distintos modos de transporte, tipos de servicios y/o vehículos de transporte público.
 "Estación de servicio automotor": lugar destinado a servicios de lavado y lubricación de automóviles, con o sin venta minorista de combustibles líquidos.
 "Estudio de ascensores": evaluación de cargas, flujos y demás aspectos técnicos que determinan las características de diseño de la instalación de ascensores, para satisfacer las necesidades de un proyecto de edificación, suscrito por un profesional especialista o por el fabricante.
 "Estudio de carga combustible": evaluación de los materiales, elementos, componentes, instalaciones y contenidos de un edificio, realizada conforme a la norma NCh 1916, suscrito por un profesional especialista.
@@ -82,7 +84,8 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Galería": espacio generalmente cubierto, horizontal o en rampa, destinado a la circulación de público, con locales comerciales a uno o ambos lados.
 Informe de riesgos": DEROGADO.
 "Inmueble de conservación histórica": el individualizado como tal en un Instrumento de Planificación Territorial dadas sus características arquitectónicas, históricas o de valor cultural, que no cuenta con declaratoria de Monumento Nacional.
-"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente. Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
+"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente.
+Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
 "Instrumento de Planificación Territorial": vocablo referido genérica e indistintamente al Plan Regional de Desarrollo Urbano, al Plan Regulador Intercomunal o Metropolitano, al Plan Regulador Comunal, al Plan Seccional y al Límite Urbano.
 "Libro de Obras": documento con páginas numeradas que forma parte del expediente oficial de la obra y que se mantiene en ésta durante su desarrollo, en el cual se consignan las instrucciones y observaciones a la obra formuladas por los profesionales competentes, los instaladores autorizados, el inspector técnico, el revisor independiente cuando corresponda, y los inspectores de la Dirección de Obras Municipales o de los Organismos que autorizan las instalaciones.
 "Línea de edificación": la señalada en el instrumento de planificación territorial, a partir de la cual se podrá levantar la edificación en un predio.
@@ -90,7 +93,7 @@ Informe de riesgos": DEROGADO.
 "Línea oficial": la indicada en el plano del instrumento de planificación territorial, como deslinde entre propiedades particulares y bienes de uso público o entre bienes de uso público.
 "Local": recinto cubierto, parcial o totalmente cerrado.
 "Lote": superficie de terreno continua resultante del proceso de división y urbanización del suelo, o de modificaciones, anexiones o sustracciones de la misma.
-"Loteo de terrenos": proceso de división del suelo, cualquiera sea el número de predios resultantes, cuyo proyecto contempla la apertura de nuevas vías públicas, y su correspondiente urbanización.
+"Loteo de terrenos": proceso de división del suelo, cualquiera sea el número de sitios resultantes, que requiere la ejecución de obras de urbanización.
 "Maestranza": local industrial destinado a mantener, transformar, rehacer o construir cualquier clase de maquinaria, sea móvil, semifija o estacionaria, para transporte u otro fin.
 "Mansarda": espacio habitable bajo los planos inclinados de la techumbre de una edificación.
 "Manzana": predio o conjunto de predios rodeados de bienes nacionales de uso público.
@@ -110,7 +113,7 @@ Informe de riesgos": DEROGADO.
 "Obras de mantención": aquellas destinadas a conservar la calidad de las terminaciones y de las instalaciones de edificios existentes, tales como el cambio de hojas de puertas y ventanas, los estucos, los arreglos de pavimentos, cielos, cubiertas y canales de aguas lluvias, pintura, papeles y la colocación de cañerías o canalización de aguas, desagües, alumbrado y calefacción.
 "Obra gruesa": parte de una edificación que abarca desde los cimientos hasta la techumbre, incluida la totalidad de su estructura y muros divisorios, sin incluir las instalaciones, las terminaciones y cierres de vanos.
 "Obra gruesa habitable": construcción techada y lateralmente cerrada, con piso o radier afinado, dotada de, a lo menos, un recinto de baño habilitado, con puerta, y en el caso de viviendas, dotada, además, con un recinto de cocina habilitado.
-"Obra menor": modificaciones de edificios existentes que no alteran la estructura o las fachadas y ampliaciones de edificaciones cuando la superficie a ampliar no represente más de un 20% de la existente, no supere los 100 m2 y no comprometa construcciones vecinas .
+"Obra menor": modificaciones de edificios existentes que no alteran la estructura o las fachadas y ampliaciones de edificaciones cuando la superficie a ampliar no represente más de un 20% de la existente, no supere los 100 m2 y no comprometa construcciones vecinas.
 "Obra nueva": la que se construye sin utilizar partes o elementos de alguna construcción preexistente en el predio.
 "Ochavo": chaflán que se aplica a un edificio o cierro situado en la esquina de vías de circulación vehicular o peatonal y que en los predios de esquinas rectangulares se constituye como servidumbre de vista.
 "Ochavo de una edificación": DEROGADO.
@@ -165,8 +168,7 @@ Informe de riesgos": DEROGADO.
 "Superficie común": superficie edificada de uso común calculada hasta el eje de los muros o línea que la separa de la superficie útil.
 "Superficie edificada": superficie de una construcción calculada horizontalmente por pisos, sin incluir los vacíos, los ductos verticales y las escaleras de evacuación, medida hasta la cara exterior de los muros perimetrales.
 "Superficie servida": superficie útil que se sirve de los sistemas de evacuación.
-"Superficie útil": suma de la superficie edificada de las unidades que conforman un edificio, calculada hasta el eje de los muros o líneas divisorias entre ellas y la superficie común.
-"Supermercado": edificación cerrada destinada a la venta al público de productos diversos, mediante el sistema de autoservicio generalmente en una misma sala de venta.
+"Superficie útil": suma de la superficie edificada de las unidades que conforman un edificio, calculada hasta el eje de los muros o líneas divisorias entre ellas y la superficie común. "Supermercado": edificación cerrada destinada a la venta al público de productos diversos, mediante el sistema de autoservicio generalmente en una misma sala de venta.
 "Supervisor": autor del proyecto de arquitectura de una obra o el profesional competente que lo reemplace, cuya misión es velar por que el proyecto de arquitectura se materialice en la forma concebida y de acuerdo con el correspondiente permiso de edificación.
 "Tabique no soportante": elemento vertical de separación no estructural.
 "Tabique soportante": el que debe resistir cualquier carga, además de su propio peso.
@@ -174,8 +176,11 @@ Informe de riesgos": DEROGADO.
 "Taller mecánico": recinto destinado a la reparación y mantención de vehículos.
 "Teatro": local destinado a espectáculos públicos.
 "Techumbre": parte de una edificación que comprende desde el cielo del recinto más elevado hasta la cubierta.
-"Terminal de locomoción colectiva": recinto habilitado para la llegada y salida controlada de vehículos de locomoción colectiva.
-"Terminal de locomoción colectiva urbana": recinto habilitado para la llegada y salida controlada de vehículos de locomoción colectiva que prestan servicios urbanos de transporte público de pasajeros.
+"Terminal de locomoción colectiva": SUPRIMIDO.
+"Terminal de locomoción colectiva urbana": SUPRIMIDO.
+"Terminal de servicios de locomoción colectiva urbana": inmueble destinado para la llegada y salida controlada de vehículos de locomoción colectiva urbana y que puede ser de distinto tipo según las funciones que cumpla, de conformidad con las normas que dicte el Ministerio de Transportes y Telecomunicaciones.
+"Terminal de vehículos": inmueble destinado al estacionamiento temporal de vehículos de locomoción colectiva urbana una vez que han concluido una vuelta o recorrido y que se disponen a salir nuevamente.
+"Terminal externo": área ubicada en el recorrido de el o los servicios de locomoción colectiva urbana destinada a la detención temporal de vehículos con el objetivo de controlar y regular las frecuencias y cambio de personal.
 "Terreno de playa": la faja de terreno de propiedad del Fisco de hasta 80 metros de ancho, medida desde la línea de la playa de la costa del litoral y desde la ribera en los ríos y lagos.
 "Unidad funcional independiente": la que, formando parte de una edificación colectiva, permite su utilización en forma independiente del resto de la edificación, tales como departamentos, oficinas y locales comerciales, sin perjuicio de que se acceda a ella a través de espacios de uso común.
 "Urbanizar": ejecutar el pavimento de las calles y pasajes, las plantaciones y obras de ornato, las instalaciones sanitarias y energéticas, con sus obras de alimentación y desagües de aguas servidas y aguas lluvias, y las obras de defensa y de servicio del terreno.
