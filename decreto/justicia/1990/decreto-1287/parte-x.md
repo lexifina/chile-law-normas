@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva de Tiro IV Región", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébase los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº114, con fecha 6 de abril de 1990, ante el Notario Público de Coquimbo, doña Roxana Camus Argaluza, suplente de don Alberto Mozó Aguilar.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar estricto cumplimiento a las normas que regulan el ejercicio de la pesca y caza deportiva, como asimismo a las disposiciones sobre protección de la flora y fauna silvestre y del medio ambiente en general y a las normas de la Ley Nº17.798, sobre Control de Armas.
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
