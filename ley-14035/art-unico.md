@@ -1,0 +1,1 @@
+"Artículo único. Derógase el inciso 3° del artículo 1° de la ley N° 7,692, de 9 de Noviembre de 1943, que dispone de los predios destinados a fines deportivos que las Municipalidades transfieran a título gratuito al Fisco deberán estar ubicados fuera de los límites urbanos de la comuna respectiva".
