@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia y para todos los efectos legales, en la hoja de servicios de don Luis Droguett Castillo, el tiempo comprendido entre el 17 de Abril de 1934 y el 27 de Septiembre de 1937, que sirvió como funcionario de la Caja Nacional de Empleados Públicos y Periodistas las imposiciones correspondientes al tiempo que se le abona.
