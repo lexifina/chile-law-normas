@@ -1,0 +1,1 @@
+Y por cuanto be tenido a bien aprobarlo y sancionarlo; por tanto, publíquese y llévese a efecto como ley de la República. Santiago, a dos de Abril de mil novecientos cincuenta y seis. - CARLOS IBAÑEZ DEL CAMPO.- Adalberto Fernández Ferreira.
