@@ -1,0 +1,5 @@
+APRUEBA MODIFICACIONES AL REGLAMENTO PARA LA CONCESION DE LA ASIGNACION DE ESTIMULO ESTABLECIDA EN LA LEY Nº 19.664
+Núm. 143.- Santiago, 29 de abril de 2002.- Visto: Las facultades que me confieren los artículos 32 Nº 8 y 34 de la Constitución Política de la República y los artículos 28 letra b) y 35 de la ley Nº 19.664, conforme a los cuales corresponde al Reglamento determinar la forma y circunstancias que dan origen a los conceptos de estímulo, como asimismo, establecer los rangos de porcentajes establecidos para cada uno de ellos;
+Considerando: La necesidad de regular en forma particular el establecimiento de estímulos para los profesionales funcionarios ingresados conforme al artículo 8º de la ley Nº 19.664 a la Etapa de Destinación y Formación de los Servicios de Salud, como asimismo, respecto de quienes fueron incorporados en dicha etapa por aplicación del artículo 2 transitorio de ese cuerpo legal, sus circunstancias fundantes y los rangos de porcentaje para su pago;
+D e c r e t o:
+Apruébanse las siguientes modificaciones al decreto supremo Nº 847 de 2000 del Ministerio de Salud:
