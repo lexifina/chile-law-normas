@@ -1,0 +1,1 @@
+Cuarto: "El Ministerio" y "la Fundación" declaran expresamente que en todo lo no comprendido en la presente modificación, siguen plenamente vigentes las disposiciones del convenio de 30 de septiembre de 1996, aprobado por decreto de Educación Nº 1.230, de 1996.
