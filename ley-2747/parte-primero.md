@@ -1,0 +1,1 @@
+Artículo primero.- Las comunas de nueva creacion continuarán rejidas por las Municipalidades de cuyo territorio formaban parte hasta que se instale la Municipalidad que se elija con arreglo a la presente lei.
