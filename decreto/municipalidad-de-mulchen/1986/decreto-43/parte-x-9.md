@@ -1,0 +1,1 @@
+Artículo noveno.- Una vez vencido el plazo de ocupación de una sepultura temporal, la administración del Cementerio, si nadie reclama los restos existentes en ella, podrá hacerlos retirar para trasladarlos a la fosa común.
