@@ -1,0 +1,3 @@
+DESIGNA A DON JOSE DE GREGORIO REBECO COMO GOBERNADOR SUPLENTE, EN REPRESENTACION DEL GOBIERNO DE CHILE, ANTE EL FONDO MONETARIO INTERNACIONAL
+Núm. 42.- Santiago, 26 de enero de 2004.- Vistos: Lo dispuesto en el decreto supremo de Hacienda Nº 1.111, de fecha 22 de noviembre de 2001; el Acuerdo Nº 1102E-01-031218 del Consejo del Banco Central de Chile; la ley Nº 8.403; el artículo 38 número 1 del Artículo Primero de la ley Nº 18.840, el artículo 32 número 10 de la Constitución Política de la República de Chile, y el oficio Ord. Nº 00053, de 20 de enero de 2004, del Banco Central de Chile.
+D e c r e t o:
