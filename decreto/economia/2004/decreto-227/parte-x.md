@@ -1,0 +1,1 @@
+Modifícase el artículo 9º del D.S. Nº 180 de 2003, de este Ministerio, que creó el Programa de Capacitación, Apoyo Social y Reconversión Laboral para trabajadores desplazados del sector pesquero industrial durante la vigencia de la ley 19.713, en el sentido de eliminar sus numerales 1, 3 y 5.
