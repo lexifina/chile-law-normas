@@ -1,0 +1,3 @@
+MODIFICA LA LEY N° 7,184, QUE AUTORIZA INVERTIR LA SUMA DE $ 850,000 EN LA CELEBRACION DE LAS FIESTAS BICENTENARIAS DE LA CIUDAD DE TALCA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
