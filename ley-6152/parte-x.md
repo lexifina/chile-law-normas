@@ -1,0 +1,1 @@
+Artículo... En lo previsto por esta ley se aplicarán las normas del Título XI del Libro Tercero del Código de Procedimiento Civil, sin perjuicio de lo dispuesto en los artículo 751° y 752°, del mismo cuerpo legal.
