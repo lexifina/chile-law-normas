@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia Regional, VI Región, publíquese en el Diario Oficial, archívese.- Daniel Sánchez Sánchez, Alcalde de Coínco.- Francisco Astete Mancilla, Secretario Municipal.
