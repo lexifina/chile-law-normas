@@ -1,0 +1,1 @@
+Artículo 1°.- Facúltase a la Dirección General de la Policía de Investigaciones de Chile para disponer las medidas de reemplazo de los actuales distintivos por los contemplados en el presente Reglamento.
