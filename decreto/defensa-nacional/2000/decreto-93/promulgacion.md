@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines del Ejército, Armada, Fuerza Aérea, Carabineros y de la Policía de Investigaciones de Chile.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Mario Fernández Baeza, Ministro de Defensa Nacional.- José Miguel Insulza Salinas, Ministro del Interior.
+Lo que transcribo para su conocimiento.- Gabriel Gaspar Tapia, Subsecretario de Guerra.
