@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese en el "Diario Oficial" y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea- J. ALESSANDRI R.- Julio Pereira Larraín, Ministro de Defensa Nacional.- Luis Mackenna Shiell, Ministro de Hacienda.
