@@ -1,0 +1,1 @@
+Artículo 2°: Las asociaciones con emplazamiento autorizado en actual vigencia, tendrán un plazo de 60 días a partir de la vigencia de la presente Ordenanza, para instalar el aviso previsto en los Artículos 30 y 31.
