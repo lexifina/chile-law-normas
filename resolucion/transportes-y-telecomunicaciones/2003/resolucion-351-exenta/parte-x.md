@@ -1,2 +1,0 @@
-1.- Modifícase el numeral 2 del resuelvo de la resolución exenta Nº 257, de 2002, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de sustituir en el cuadro correspondiente al Eje San Luis (punta mañana) la expresión "Diez de Julio" por "Pedro Lagos" y en el cuadro correspondiente al Eje San Luis (punta tarde) la expresión "Av. Diez de Julio" por "Franklin".
-2.- La presente resolución entrará en vigencia a partir del día 19 de agosto de 2003.
