@@ -11,11 +11,12 @@ Requisitos y Condiciones Generales del Llamado:
 6. En caso postulación con sitio propio, acreditar dominio con certificado de dominio vigente completo, otorgado por el Conservador de Bienes Raíces del lugar en que se encuentra inscrito el inmueble y presentar Certificados de Urbanización otorgado por la Dirección de Obras Municipales; de Avalúo Fiscal otorgado por el Servicio de Impuestos Internos; Certificado Depto. Técnico Serviu II Región en relación a que el terreno cumple con las exigencias para postular al Programa.
 7. Concretar postulación durante el período señalado.
 Plazos:
-Periodo de Difusión : Mes de febrero de 2005.
-Periodo de Postulación : Desde el 7 al 18 de marzo de
+Periodo de Difusión : Mes de marzo 2005.
+Periodo de Postulación : Desde el
+18 de marzo al 29 de Abril
 2005.
-Cierre de Registro : 21 de marzo de 2005.
-Ahorro depositado al : 28 de febrero de 2005.
+Cierre de Registro : 30 de abril 2005.
+Ahorro depositado al : 31 de marzo de 2005. Actualización CAS II : 31 de marzo 2005 Recursos disponibles : 51.000 UF.
 Lugares Hábiles para presentar Postulaciones:
 Antofagasta : Pasaje La Frontera Nº 110,
 Dpto. Operaciones
