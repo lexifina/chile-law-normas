@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS (Arts. 1-2) Artículo 1.- Dentro del plazo de treinta días, a contar de la fecha de publicación de este decreto ley, la Dirección General de Deportes y Recreación elaborará un balance y memoria que reflejen la situación de la Corporación de Construcciones Deportivas a la fecha de su disolución.
