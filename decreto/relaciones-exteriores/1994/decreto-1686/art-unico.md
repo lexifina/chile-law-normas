@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo para la Creación del Instituto Interamericano para la Investigación del Cambio Global, suscrito el 13 de mayo de 1992, en Montevideo, República Oriental del Uruguay; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
