@@ -1,0 +1,1 @@
+Prorrógase haste el día dos de julio del presente año el plazo para adecuar las etiquetas de los envases de los plaguicidas de uso agrícola a lo dispuesto en la resolución Nº2.195 de 2000 del Servicio.
