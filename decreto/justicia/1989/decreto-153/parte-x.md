@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Jotabeche", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 3 de noviembre de 1987 y 3 de mayo y 19 de diciembre de 1988, otorgadas ante los Notarios Públicos de Copiapó, don Jaime Morandé Miranda, suplente de don Hernán Cañas Valdes, la primera, y ante este último, las restantes.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
