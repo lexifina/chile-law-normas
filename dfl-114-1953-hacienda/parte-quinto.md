@@ -1,0 +1,1 @@
+Artículo quinto.- La explotación del Ferrocarril Metropolitano se hará por la Empresa de Transportes Colectivos del Estado, en conformidad con lo establecido en el artículo 9.o del D.F.L. N.o 54, de fecha 2 de Mayo de 1953.
