@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los importantes servicios prestados a la Nacion por el contra-almirante don Galvarino Riveros, elévese a seis mil pesos anuales la pension de que actualmente disfruta su viuda, la señora doña Domitila Ramírez de Riveros.
