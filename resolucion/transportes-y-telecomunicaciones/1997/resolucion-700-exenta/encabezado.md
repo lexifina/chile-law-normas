@@ -1,0 +1,4 @@
+COMPLEMENTA TARIFAS CARTAS Y TARJETAS NACIONALES
+(Resolución)
+Núm. 700 exenta.- Santiago, abril 4 de 1997.- Vistos: El D.F.L. Nº 10, de 1981, y el artículo Nº 5 del Decreto Nº 21 del 21 de enero de 1997, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales complementarias; la Resolución Exenta Nº 227 de 1997 y sus modificaciones, todas de esta Empresa de Correos de Chile; Acuerdo Nº 031/97 del 5 de marzo de 1997 del Directorio de la Empresa; la Resolución Nº 520 de 1996, de la Contraloría General de la República y, en uso de las atribuciones que me confieren las Resoluciones Nº 223 de 1994 y Nº 1.861 del 4 de diciembre de 1995 ambas de la Empresa de Correos de Chile, vengo en dictar la siguiente:
+R e s o l u c i ó n
