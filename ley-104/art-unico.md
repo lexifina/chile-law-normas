@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese al ítem 1 de la partida 27 del Presupuesto del Ministerio de Marina un suplemento de ciento ochenta i cinco mil cuatrocientos treinta i siete libras esterlinas diez chelines (L 185,437.10).
