@@ -1,0 +1,11 @@
+MODIFICA LEY N° 16.807 Santiago, 26 de Noviembre de 1973.- Hoy se decretó lo que sigue:
+Decreto ley N° 162.- Visto: lo dispuesto en el decreto ley N° 1, de 11 de Septiembre de 1973, y teniendo presente:
+a) Que el DFL. N° 205, de 1960, hoy ley N° 16.807, que creó el Sistema Nacional de Ahorros y Préstamos, formado esencialmente por la Caja Central de Ahorros y Préstamos y las Asociaciones de Ahorro y Préstamo, se dictó inspirado en la necesidad de constituir un mecanismo de carácter privado, de naturaleza mutual, controlado por el Estado, que financiaría fundamentalmente la demanda habitacional;
+b) Que a lo largo de los años el Sistema Nacional de Ahorros y Préstamos se ha ido fortaleciendo por la confianza del público y por su contribución sustancial a la solución del problema de la vivienda;
+c) Que los ahorrantes de las Asociaciones de Ahorro y Préstamo, no obstante la eficiencia del mecanismo, fueron también afectados por la crisis económica, viendo alejarse la posibilidad de tener su casa propia;
+d) Que la situación del país, el deterioro de la actividad privada de la construcción y la falta de capacidad de inversión hace difícil la aparición de oferta de nuevas viviendas;
+e) Que el Sistema de Ahorros y Préstamos, como resultado de la confianza pública, y de la situación nacional que vivimos, ha captado recursos en cantidad importante que no han podido destinarse a financiar demanda habitacional por la inexistencia de oferta para sus asociados;
+f) Que frente a lo anterior, y debido a la imprescindible necesidad de crear oferta de viviendas, e incentivar la economía, movilizando recursos paralizados, es conveniente que el Sistema, equilibradamente, contribuya a financiar directamente la construcción habitacional a precios no especulativos, a la vez que conceda a sus asociados los recursos necesarios para adquirir las viviendas que se construyan, y
+g) Que se agrega a lo anterior el hecho que la crisis económica a que fue llevado el país afecta también a la Caja Central de Ahorros y Préstamos, a las Asociaciones de Ahorro y Préstamo y a sus ahorrantes, deudores e inversionistas, lo que hace necesario modificar el sistema financiero de la ley N° 16.807, actualmente en vigencia, por lo que
+la Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
+Decreto ley:
