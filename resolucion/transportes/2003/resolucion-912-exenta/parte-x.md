@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 680 del 29 de abril del año 2003, de esta Seremitt, en el sentido que la fecha para la puesta en marcha de la planta de revisión técnica Nº AB0529, ubicada en el lote 22 B, parcela 22, Camino Público a Quebradilla, comuna de La Ligua para el día 21 de julio del año 2003.
