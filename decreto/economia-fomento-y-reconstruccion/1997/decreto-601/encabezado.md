@@ -1,0 +1,7 @@
+SUSPENDE POR PERIODO QUE INDICA LA RECEPCION DE SOLICITUDES Y EL OTORGAMIENTO DE AUTORIZACIONES DE PESCA PARA LA UNIDAD DE PESQUERIA DE LA ESPECIE RAYA VOLANTIN
+Núm. 601.- Santiago, 13 de octubre de 1997.- Visto: Lo informado por el Departamento de Pesquerías de esta Subsecretaría de Pesca en Memorándum Técnico (R. Pesq.) Nº 36 de 21 de agosto de 1997; por los Consejos Zonales de Pesca de la V a IX Regiones e Islas Oceánicas y X y XI Regiones y por el Consejo Nacional de Pesca; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5, de 1983; la Ley Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 577, de 1997, del Ministerio de Economía, Fomento y Reconstrucción; la Ley Nº 10.336.
+Considerando:
+Que la pesquería de la especie Raya volantín (Raja flavirostris) ha sido declarada en estado y régimen de plena explotación en el área marítima comprendida entre el límite norte de la VIII Región y el paralelo 41°28,6' L.S.
+Que el artículo 24 del D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, establece la facultad y el procedimiento para suspender por el plazo de un año, la recepción de solicitudes y el otorgamiento de nuevas autorizaciones de pesca.
+Que el Consejo Nacional de Pesca y los Consejos Zonales de Pesca de la V a IX Regiones e Islas Oceánicas y X y XI Regiones han aprobado la medida antes señalada.
+D e c r e t o:
