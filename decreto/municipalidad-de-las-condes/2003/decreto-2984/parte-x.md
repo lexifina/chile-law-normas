@@ -5,8 +5,8 @@ a. Apoquindo Av. IV Centenario / E. del Orto 18
 b. Lateral
 Vitacura Presidente Riesco / I. Goyenechea 47
 c. Cerro
-Colorado Alonso de Córdova
-con Rosario Norte 100
+Colorado Alonso de Córdova /
+Rosario Norte 70
 3. Incorpórase el lugar de Av. Apoquindo frente al Nº 5002 con capacidad para 5 vehículos.
 4. Notifíquese a la empresa Interparking Ltda., RUT 78.777.490-3, del presente decreto.
 5. Publíquese el presente decreto en el Diario Oficial.
