@@ -1,0 +1,1 @@
+1.- Rectifícase el Decreto No. 427 de 1986, en la parte que indica la nómina del personal docente a traspasar en el sentido que se debe excluir a doña Iris Dominga Pinaud Gallardo, RUT. 4.106.750-0; docente grado 15° EUS, del Escalafón de Educación General Básica, con 06 bienios, jornada de 30 hrs. cronológicas semanales, con 30% de asignación docente.
