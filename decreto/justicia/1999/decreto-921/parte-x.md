@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación para el Desarrollo Sustentable del Lago General Carrera'', que podrá usar también el nombre de ''Agrupación Costa Carrera'', con domicilio en la provincia de Coyhaique, Undécima Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos que dan testimonio las escrituras públicas de fechas 19 de marzo y 4 de agosto de 1999, otorgadas ante el Notario Público de Coyhaique, don Juan Antonio Retamal Concha.
