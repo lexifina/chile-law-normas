@@ -1,0 +1,3 @@
+1.º- Autorízase la existencia legal de la Cooperativa de Viviendas y Servicios Habitacionales "California de Norte América" Limitada, de Valparaíso:
+2.º- Apruébase el estatuto por el cual ha de regirse decha cooperativa, en conformidad a los términos contenidos en la escritura pública de fecha 16 de Abril de 1963, suscrita ante el notario de Valparaíso don Luis Díaz Mieres, modificada por escritura de 26 de Junio del año en curso, suscrita ante el mismo notario; y
+3.º- Concédese un plazo de tres meses, contados desde la fecha de publicación del presente decreto, para que la Cooperativa de Viviendas y Servicios Habitacionales "California de Norte América" Limitada, de Valparaíso, inicie sus operaciones sociales.
