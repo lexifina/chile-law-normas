@@ -1,0 +1,1 @@
+Artículo 5.° Por decreto se deberán dejar sin efecto las autorizaciones de fondos ordenadas por el decreto N.° 287, de 10 de Febrero de 1953, con cargo al ítem 12/03/11 del Presupuesto vigente, del Ministerio de Obras Públicas y Vías de Comunicación, que se refieren al pago de la Planta Adicional de la Dirección General de Obras Públicas y Servicios dependientes de aquella.
