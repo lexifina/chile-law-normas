@@ -1,0 +1,2 @@
+Refréndese, tómese razón, comuníquese, regístrese en el Ministerio de Bienes Nacionales, publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Pablo Saldías Maripangue, General de Aviación, Ministro de Defensa Nacional Subrogante.- Hernán Büchi Buc, Ministro de Hacienda.- René Peri Fagerstrom, General Inspector, Ministro de Bienes Nacionales.
+Lo que se transcribe para su conocimiento.- Octavio Bolelli Luna, Capit n de Navío, Subsecretario de Marina.
