@@ -1,0 +1,1 @@
+Artículo transitorio.- El requisito de servicios a que se refiere el inciso primero del artículo 35° del Estatuto del Personal de la Policía de Investigaciones de Chile, modificado en la forma dispuesta por el artículo anterior, no será exigible a los Oficiales Policiales a quienes corresponda ascender dentro de los cuatro años siguientes a la fecha de vigencia de esta ley.
