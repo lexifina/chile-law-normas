@@ -1,0 +1,4 @@
+Artículo único.- Delégase en el Ministro de Economía, Fomento y Reconstrucción la facultad de suscribir, bajo la fórmula "Por orden del Presidente de la República", los decretos supremos que:
+a) declaren unidades de pesquería en estado de plena explotación y sometidas al régimen de plena explotación, de conformidad con lo dispuesto en el artículo 21 de la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado mediante DS Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; y
+b) fijen el valor sanción por especie, de
+conformidad con lo dispuesto en el artículo 2º Nº 47 de la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado mediante DS Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
