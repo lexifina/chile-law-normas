@@ -1,0 +1,1 @@
+Artículo Decimotercero: El "Directorio de Ministros", permanecerá en sus funciones por un espacio de seis años, término que corresponde a la vigencia del Acuerdo de Préstamo Nº 7106-CH, suscrito entre la República de Chile y el Banco Internacional de Reconstrucción y Fomento, de fecha 20 de junio de 2002.
