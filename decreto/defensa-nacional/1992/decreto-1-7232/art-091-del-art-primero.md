@@ -1,0 +1,2 @@
+Artículo 91.- Sin perjuicio de las normas sobre inspecciones a que se refieren los artículos 88 y 89, la Autoridad Marítima efectuará inspecciones anuales, a fin de garantizar que los equipos e instalaciones a bordo mantienen plenamente su capacidad de funcionamiento.
+Cuando exista clara evidencia de que el estado de los equipos y su mantenimiento no corresponde a lo establecido en el certificado exhibido por la nave o artefacto naval, la Autoridad Marítima podrá efectuar inspecciones extraordinarias.

@@ -1,0 +1,1 @@
+Artículo 30.- Se prohíbe toda descarga de hidrocarburos o de mezclas oleosas en las aguas sometidas a la jurisdicción nacional, desde naves o artefactos navales, salvo los casos previstos en los artículos siguientes.

@@ -1,0 +1,1 @@
+Artículo 15.- Toda nave o artefacto naval, empresa de puerto, terminal marítimo y cualquier instalación o faena susceptible de provocar contaminación de las aguas sometidas a las jurisdicción nacional, deberá contar con los elementos y equipos necesarios para prevenir en caso de accidente, la contaminación de las aguas o minimizar sus efectos.

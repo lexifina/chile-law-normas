@@ -1,0 +1,1 @@
+Artículo 82.- Sin perjuicio de lo anterior, la Autoridad Marítima intervendrá, tomando las medidas que estime procedente para evitar la destrucción de la flora y fauna marina o los daños al litoral de la República.

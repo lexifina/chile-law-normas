@@ -1,0 +1,1 @@
+Artículo 156.- La Autoridad Marítima, en coordinación con el Capitán y las demás autoridades competentes, dispondrá el procedimiento adecuado, que considere la adopción de medidas especiales de seguridad y alistamiento, ante posibles emergencias originadas por la nave o artefacto naval nuclear en puerto.
