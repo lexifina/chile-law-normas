@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Tierra Nuestra", que podrá usar también el nombre "O.N.G. "Tierra Nuestra" , con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 325, con fecha 14 de enero de 2003, y escritura pública de fecha 10 de noviembre de 2003, otorgados ante el Notario Público de Santiago, don Rubén Galecio Gómez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
