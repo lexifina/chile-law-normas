@@ -1,0 +1,2 @@
+Artículo único: Sustitúyese el artículo 8° del decreto supremo N° 232, de 1994, del Ministerio de Relaciones Exteriores, por el siguiente:
+"Artículo 8° Recepcionados todos los antecedentes, el Estado Mayor de la Defensa Nacional y DIFROL emitirán sus informes dentro del plazo de quince días. Dichos informes tendrán el carácter de reservados, sin perjuicio de proceder ambas instituciones en interconsulta".
