@@ -1,0 +1,1 @@
+Artículo único: acéptase a contar de la fecha del presente Decreto la renuncia voluntaria presentada por don Fernando Claudio Barros Rodríguez, como representante del Presidente de la República ante la Junta Directiva del Instituto Profesional de Osorno.
