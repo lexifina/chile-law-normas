@@ -1,0 +1,2 @@
+1.- Apruébase la modificación al Plan Regulador Comunal de Viña del Mar en orden a modificar los límites entre la Zona H-1 y la Zona C Sector San Antonio, en conformidad a lo señalado en la Memoria Explicativa y Plano S1-001 confeccionado a escala 1:5.000 por la I. Municipalidad de Viña del Mar, que se acompañan.
+2.- Publíquese el texto íntegro de la presente resolución en el Diario Oficial y además publíquese un extracto en algún diario de los de mayor circulación de la comuna.
