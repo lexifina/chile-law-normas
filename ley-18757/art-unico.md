@@ -1,0 +1,1 @@
+Artículo único.- Agrégase al artículo 4° de la ley N° 16.673, sustituyéndose el punto final (.) por una coma (,), la siguiente frase: "con excepción del sector a que se refiere la letra b) de dicho artículo.".
