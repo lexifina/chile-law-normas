@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría General de la República, Regional Tarapacá, publíquese, comuníquese a la I. Municipalidad de Pozo Almonte y archívese.- Nelson Garrido Alvarez, Intendente Regional de Tarapacá, Presidente COREDE I Región.
