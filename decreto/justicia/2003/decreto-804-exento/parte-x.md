@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Elqui Punto Futuro", pudiendo usar el nombre de "Fundación Elqui.Futuro" o "Fundacion Elqui Futuro", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de abril de 2002 y 21 de abril de 2003, otorgadas en las Notarías Públicas de Coquimbo, de don Sergio Yáber Lozano, la primera, y de La Serena, de don Jaime Morandé Miranda, la segunda.
