@@ -1,0 +1,2 @@
+1.- Declárase oficial la II Exposición Mundial para la Minería Latinaomericana, "EXPOMIN '92", organizada por la Sociedad Nacional de Agricultura, que tendrá lugar entre los días 12 y 16 de Mayo de 1992, ambas fechas inclusive, en el recinto ferial de la entidad organizadora, ubicado en el Parque Cerrillos - Santiago, de esta ciudad.
+2.- La Exposición a que se refiere este Decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la Ley Nº11.534.-
