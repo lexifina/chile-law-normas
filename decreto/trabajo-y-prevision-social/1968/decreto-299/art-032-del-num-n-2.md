@@ -1,0 +1,1 @@
+Artículo 32º.- Para estos factores se aplicarán las mismas definiciones expresadas para el personal de las Plantas Directivas, Profesional y Técnica y Administrativa, las que deberán entenderse referidas a la naturaleza específica de las labores ejecutadas por estos funcionarios.

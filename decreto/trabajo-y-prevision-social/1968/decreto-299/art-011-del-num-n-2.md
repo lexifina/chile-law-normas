@@ -1,0 +1,1 @@
+Artículo 11º.- Los Jefes directos deberán remitir el informe Precalificatorio al correspondiente Jefe de Departamento o Subdepartamento, quien estampará en dicho informe sus observaciones y las remitirá, antes del 30 de Diciembre de cada año, al Jefe del Departamento del Personal y Bienestar.

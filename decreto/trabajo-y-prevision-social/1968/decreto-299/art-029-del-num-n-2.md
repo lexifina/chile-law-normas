@@ -1,0 +1,4 @@
+Artículo 29º.- Para calificar los méritos de los empleados que se desempeñan como Jefes, hasta el nivel de Sección u Oficina, debe agregarse a los factores ya mencionados el siguiente: Capacidad de Organización y Dirección.
+A través de este factor se pretende medir básicamente las siguientes cualidades del calificado:
+a) Habilidad para programar actividades, distribuir el trabajo y fijar responsabilidades; capacidad para coordinar e integrar las labores de sus subalternos dentro de la Unidad y, las relaciones de ésta con el resto de la Institución; y, por otra parte, la aptitud para adoptar controles que permitan lograr un mayor aprovechamiento de los recursos humanos y materiales disponibles, y
+b) Condiciones de mando, esto es, la capacidad para impartir órdenes e instrucciones y obtener su cumplimiento; adoptar decisiones, delegar atribuciones y lograr la colaboración de su personal a través de su ascendiente u otros medios que lo incentiven.
