@@ -1,0 +1,2 @@
+1º Acéptase, a contar de esta fecha, la renuncia voluntaria presentada por don Jorge Esteban Torres Jara, al cargo de Subdirector Nacional del Instituto Nacional de la Juventud.
+2º Se deja constancia que el señor Torres Jara se encuentra sometido a sumario administrativo instruido por la Contraloría General de la República y que, en consecuencia, estará sujeto a las normas contenidas en el artículo 141 de la Ley Nº 18.834, sobre Estatuto Administrativo.
