@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que condone a la I. Municipalidad de Copiapó, el crédito por cincuenta mil pesos ($ 50,000), que le fué otorgado a virtud de la ley número 3,447, de 12 de Diciembre de 1918.
