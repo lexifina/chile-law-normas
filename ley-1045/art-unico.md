@@ -1,0 +1,1 @@
+Artículo único. Concédese a la Sociedad "Colejio Aleman de Temuco" el permiso requerido por el art. 556 del Código Civil para conservar, durante treinta años, el bien raiz que posee en la manzana número 25 de la ciudad de Temuco.
