@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de doscientos mil pesos ($ 200,000) moneda corriente, en los gastos que demande la próxima visita al pais de S. A. R. el Príncipe Heredero de Italia.
