@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre Cooperación Financiera (Línea Crediticia Medioambiental, CORFO), suscrito el 1 de junio de 2001; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
