@@ -1,0 +1,1 @@
+1.- Aplícase en la comuna de Futaleufú, el adelanto de la vigencia del Reavalúo de los Bienes Raíces no Agrícolas, en conformidad a lo establecido en la Ley Nº 19.380/95 a partir desde el primer semestre de 1998.
