@@ -1,0 +1,1 @@
+B) Déjase sin efecto la resolución N.o 508, de 21 de Abril de 1967, expedida por la Jefatura del Servicio, la cual fue devuelta sin tramitar por la Contraloría General de la República según oficio N.o 43.604, de 1967.
