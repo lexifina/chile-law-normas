@@ -1,0 +1,5 @@
+Primero: Créase la Reserva Forestal "Laguna Parrillar", integrada por terrenos situados en la comuna de Magallanes, departamento y provincia de Magallanes, XII Región, con una extensión de 20.814 hectáreas, aproximadamente, y con los siguientes deslindes:
+Norte: Con el lote Nº 3, plano 53, arrendado por el Sr. Juan Gibbons, en una extensión de 11.500 metros.
+Sur: Con el lote Nº 7, plano 6, dado en guardaduría al Sr. Eliseo Santana, en una extensión de 3.050 metros, y con el lote Nº 7, plano 71, arrendado al Sr. Sandalio Vivar.
+Este: Con el lote Nº 2, plano 71, arrendado por el Sr. Sandalio Vivar, en una extensión de 2.400 metros. Con el lote Nº 4, plano 71, arrendado al Sr. Guillermo Ahern, en una extensión de 8.550 metros. Y con el lote Nº 7, plano 71, arrendado al Sr. Sandalio Vivar, en una extensión de 7.250 metros.
+Oeste: Con el lote Nº 5, plano 6, arrendado por el Sr. José Grimaldi, en una extensión de 4.750 metros. Y con el lote Nº 7, plano 6, entregado por el Fisco en guardaduría al Sr. Eliseo Santana, en una extensión de 16.900 metros.
