@@ -1,0 +1,1 @@
+Artículo 12.- El indicador calidad de vida en educación, por región, se calcula restando de 100% el porcentaje promedio de cobertura de educación básica y media, incluyendo las zonas urbanas y rurales, de acuerdo a la información proporcionada por la Encuesta CASEN.

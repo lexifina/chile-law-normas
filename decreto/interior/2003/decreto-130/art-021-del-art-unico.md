@@ -1,0 +1,2 @@
+Artículo 21.- Los datos estandarizados de cada indicador definen un vector para la variable que mide el nivel socioeconómico (S) y otro para la variable territorial (T) como resultado del promedio simple de cada uno de los indicadores que conforman cada variable para cada región, las que también se estandarizarán, definiéndose un sólo vector (W) con la misma ponderación de estas dos variables. Esto es:
+W = 0,5 * S + 0,5 * T

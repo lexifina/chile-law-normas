@@ -1,0 +1,1 @@
+Artículo 1º.- El presente reglamento regula la aplicación de las variables de distribución interregional del Fondo Nacional de Desarrollo Regional y sus procedimientos de operación, conforme lo dispone la Ley Orgánica Constitucional sobre Gobierno y Administración Regional.
