@@ -1,0 +1,3 @@
+Agréganse a la nomenclatura indicada en el artículo 2.o de la Ordenanza General de Construcciones y Urbanización, aprobada por decreto N.o 884, de 13 de Julio de 1949, del Ministerio de Obras Públicas y Vías de Comunicación, los siguientes términos:
+"MAESTRANZA".- Local industrial destinado a mantener, transformar, rehacer o construir cualquiera clase de maquinaria, sea móvil, semifija o estacionaria, para transporte u otro fin.
+"CARROCERIA".- Local destinado a mantener, reparar, transformar, rehacer o construir carruajes, sean automóviles o de tracción adicional, incluyendo en los trabajos por efectuar todo lo relacionado con la mecánica, mecanismos, desabolladura, carpintería, pintura y tapicería".
