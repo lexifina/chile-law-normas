@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar desde el 7 de Enero de 1985, la renuncia que formula don Francisco Ibáñez Barceló, a su cargo de Presidente del Comité Ejecutivo del Banco Central de Chile.
+2°.- Desígnase, a contar desde el 7 de Enero de 1985, a don Enrique Seguel Morel, Coronel de Ejército, en el cargo de Presidente del comité Ejecutivo del Banco Central de Chile. No regirá en este caso el inciso primero del artículo 29 del decreto ley N° 1.078, de 1975.
