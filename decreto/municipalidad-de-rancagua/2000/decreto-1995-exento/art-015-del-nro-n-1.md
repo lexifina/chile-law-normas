@@ -1,0 +1,3 @@
+Artículo 15º: La supervisión del cumplimiento de las disposiciones de esta ordenanza estará a cargo del Departamento de Inspección de Obras de la Dirección de Obras Municipales, quien coordinará su acción con las Unidades que correspondan.
+La inobservancia, por parte de los beneficiarios, de cualquiera de los requisitos establecidos en la presente ordenanza, dará derecho al Municipio a poner término inmediato al permiso, de conformidad a lo dispuesto en esta ordenanza.
+Sin perjuicio de lo anterior, en caso de cualquier infracción a esta ordenanza, el municipio podrá citar previamente al representante de los beneficiarios, a objeto de obtener el acatamiento de las obligaciones establecidas en esta Ordenanza.

@@ -1,0 +1,1 @@
+Artículo 2º: Para optar a este beneficio, se deberá contar con informe fundado de la Dirección de Desarrollo Comunitario, al respecto, en el que conste todas las acciones previas de participación ciudadana, que ameritan solicitar dicho beneficio.
