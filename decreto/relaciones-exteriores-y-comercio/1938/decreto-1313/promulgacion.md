@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho, y refrendado por el Ministro de Estado en el Departamento de las Relaciones Exteriores, en Santiago, a veintisiete días del mes de Septiembre de mil novecientos treinta y ocho. -ALESSANDRI. - Luis Arteaga.
