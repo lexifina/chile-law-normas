@@ -1,0 +1,1 @@
+Suprímese el funcionamiento del Centro de Cumplimiento Penitenciario de Valparaíso (C.C.P.) antiguo C.R.S. de dicha ciudad, ubicado en Castro s/n, Cerro Cárcel, en la comuna y provincia de Valparaíso, V Región, cuya construcción, de acuerdo a documentos históricos, data del año 1814.
