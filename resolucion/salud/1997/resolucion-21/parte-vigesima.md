@@ -1,0 +1,1 @@
+Vigésima.- El presente Convenio deberá ser aprobado por Resolución del Ministerio de Salud y entrará en vigencia a contar del día 1º del mes siguiente al de la fecha de la publicación en el Diario Oficial del Decreto Supremo que lo apruebe.

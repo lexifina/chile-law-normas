@@ -1,0 +1,1 @@
+Séptima.- Los aranceles a cobrar, tanto en sala común como en pensionado, como así también aquellos para la atención abierta, exámenes y otros, equivaldrán a los establecidos en el "Arancel del Régimen de Prestaciones de Salud. Normas técnicas y administrativas" -Nivel 1- del Fonasa, más un recargo del 20% para la atención en Sala Común y un 45% en Pensionado.

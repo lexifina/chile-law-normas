@@ -1,0 +1,1 @@
+Vigesimoséptima.- La personería del Sr. Jefe de Sanidad Militar, General Manuel Vitis Engelsberg consta de la nueva Ley de Salud de las F.F.A.A. Nº 19.465, publicada en el Diario Oficial de fecha 2 de agosto de 1996, Art. 26.
