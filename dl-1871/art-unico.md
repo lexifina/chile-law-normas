@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo sobre Cooperación en el Campo de los Usos Pacíficos de la Energía Nuclear, suscrito entre la República de Chile y la República del Paraguay, en Asunción, el 16 de Diciembre de 1976.
