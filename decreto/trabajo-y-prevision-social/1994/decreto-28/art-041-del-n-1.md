@@ -1,0 +1,2 @@
+Artículo 41°.- El personal que desee afiliarse al Servicio de Bienestar de su institución deberá autorizar el descuento de las cuotas que el Reglamento de éste establezca de su cargo, así como el de las sumas que sean necesarias para cubrir las obligaciones que contraiga con él o a través de él.
+El Servicio de Bienestar deberá proporcionar a cada afiliado, dentro de los 10 días siguientes a la aprobación de su solicitud de incorporación, una copia de su Reglamento.
