@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para suplementar con la suma de trescientos cincuenta mil pesos ($ 350,000) al ítem 2,142, partida 22 del Presupuesto de Instruccion Pública vijente.
