@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de la fecha del presente decreto, como representante del Presidente de la República ante la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación, a don Gonzalo Piwonka Figueroa, R.U.T. N° 2.300.798-3.
