@@ -1,0 +1,1 @@
+Acéptase, a contar del 8 de febrero de 2002, la renuncia no voluntaria presentada por don René Alberto Mellado Díaz, RUT Nº 8.517.382-0, a su cargo de Secretario Regional Ministerial de Hacienda, grado 4º de la Escala Unica de Sueldos, destinado en la IX Región de la Araucanía.
