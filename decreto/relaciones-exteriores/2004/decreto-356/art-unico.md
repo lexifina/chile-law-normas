@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio entre la República de Chile y la República de Croacia para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal en Relación al Impuesto a la Renta y su Protocolo, suscritos en Zagreb el 24 de junio de 2003; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
