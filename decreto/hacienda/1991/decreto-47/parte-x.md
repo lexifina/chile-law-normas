@@ -1,0 +1,2 @@
+Amplíase el Decreto Supremo de Hacienda No. 303, de 11 de Abril de 1990, en el sentido que el subrogante legal del Tesorero General de la República que desempeñará el cargo en caso de ausencia o impedimento de aquél, además de los señores Selim Carrasco Domínguez y Eugenio Guzmán Fredes, será el señor Jorge Morales Molina, Jefe del Departamento de Personal, grado 3° de la Escala Unica de Sueldos.
+El señor Morales Molina asumirá estas funciones sin esperar la total tramitación del presente Decreto, por razones impostergables de buen servicio.
