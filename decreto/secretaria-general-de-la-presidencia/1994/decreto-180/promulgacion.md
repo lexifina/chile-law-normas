@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Genaro Arriagada Herrera, Ministro Secretario General de la Presidencia.- Benjamín Teplizky Lijavetzky, Ministro de Minería.- Carlos Massad Abud, Ministro de Salud.- Emiliano Ortega Riquelme, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., José Cisternas Talma, Jefe División de Administración General, Ministerio Secretaría General de la Presidencia.
