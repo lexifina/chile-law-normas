@@ -1,0 +1,3 @@
+FIJA NUEVOS MONTOS DE LAS ASIGNACIONES DE RESPONSABILIDAD Y DE ESTIMULO A LOS PROFESIONALES DEL SERVICIO MEDICO LEGAL AFECTOS A LA LEY N° 15.076 Santiago, 31 de Marzo de 1994.- Hoy se decretó lo que sigue:
+Núm. 561.- Vistos: estos antecedentes, lo dispuesto en el artículo 32 N° 8 de la Constitución Política de la República, lo establecido en el artículo 9° de la Ley N° 15.076, y en el artículo 6° de la Ley N° 19.112, lo preceptuado en el artículo 30 del Decreto Supremo N° 110, de 1963, del Ministerio de Salud, y el Decreto Supremo N° 414, de 1975, del Ministerio de Justicia, y conforme a lo informado por la Dirección de Presupuestos del Ministerio de Hacienda, en sus oficios N°s. 497 y 150, de 30 de Noviembre de 1993, y 9 de Marzo de 1994, respectivamente,
+Decreto:
