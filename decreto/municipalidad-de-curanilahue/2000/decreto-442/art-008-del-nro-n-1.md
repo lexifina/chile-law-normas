@@ -5,15 +5,15 @@ Depósito de bebidas alcohólicas tarde 14 a 23 horas.
 B Hoteles, anexos de hoteles, casa
 residenciales o casas de pensión, 9 a 24 horas
 venta alimentos y alcoholes (bar).
-Recepción de pasajeros sólo con alimento y
-alojamiento.
+Recepción de pasajeros sólo con
+alimento y alojamiento.
 Horario libre sin alcohol.
 C Restaurantes diurnos 9 a 24 horas
 C Restaurantes nocturnos 9 a 02 horas
 D Cabaret o Peña Folclóricas y
 Discotheque verano 21 a 05 horas.
 Discotheque invierno (según cambio
-de hora nacional) 21 a 04 horas.
+de hora nacional) 21 a 06 horas.
 E Cantinas, bares y tabernas 09 a 23 horas
 F Negocios de expendio de cervezas o
 sidra de frutas 09 a 23 horas
