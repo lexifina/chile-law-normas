@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club de Golf Sport Francés", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por decreto supremo No.
+96, de 16 de Enero de 1970, en los términos de que da testimonio la escritura pública de fecha 26 de Septiembre de 1984, otorgada ante el Notario Público de Santiago (Las Condes), don Gonzalo Hurtado Morales.
