@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Créase para el Ejército i la Armada Nacional una Caja de Retiro i Montepío de los oficiales de guerra i mayores, i de la jente de mar i de tropa contratadas, que tendrá a su cargo el pago de las pensiones de retiro i montepío que se decretaren con posterioridad a la fecha de la promulgacion de la presente lei.
