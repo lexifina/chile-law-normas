@@ -1,0 +1,1 @@
+Artículo 23° transitorio. Facúltase al Vicepresidente Ejecutivo de la Caja de Previsión de Empleados Particulares, por el plazo de un año, para asignar libremente viviendas de la institución a sus actuales ocupantes, siempre que sean imponentes o pensionados de ella, cuando circunstancias calificadas, a su juicio, lo justifiquen.
