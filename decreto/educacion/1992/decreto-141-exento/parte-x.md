@@ -1,1 +1,0 @@
-Por decreto exento No. 141 de fecha 25 de mayo de 1992 del Ministerio de Educación, se reemplazaron a contar del año 1992, las normas de evaluación, promoción y titulación del Centro de Formación Técnica CREP de Quilpué, que fueran aprobadas por resolución exenta No. 1.746 de 1988.
