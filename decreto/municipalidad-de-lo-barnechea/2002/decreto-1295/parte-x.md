@@ -1,0 +1,4 @@
+1.- Promúlgase el Plan Regulador Comunal de Lo Barnechea, conforme a lo establecido en la Memoria Explicativa, Estudio de Factibilidad de Agua Potable y Evacuación de Aguas Servidas y Aguas Lluvias, Ordenanza Local y Planos denominados PRC-LB-1 "Zonificación" y PRC-LB-2 "Vialidad", confeccionados por la Municipalidad de Lo Barnechea, antecedentes que por el presente decreto se aprueban.
+2.- Promúlgase asimismo, el texto de la ordenanza local del nuevo Plan Regulador Comunal de Lo Barnechea.
+3.- Deróguese el Plan Regulador Comunal de Las Condes, MR-80 lámina A, sancionado por D.S. Nº 46 (Minvu), de 1981, en lo que resultaba aplicable a la comuna de Lo Barnechea.
+4.- El Plan Regulador Comunal de Lo Barnechea, se publicará y archivará de conformidad a lo dispuesto en el artículo 43 de la Ley General de Urbanismos y Construcciones.
