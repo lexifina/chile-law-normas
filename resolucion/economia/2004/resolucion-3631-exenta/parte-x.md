@@ -1,0 +1,2 @@
+1.- Suspéndase desde el 1º de enero de 2005 y hasta el 31 de diciembre de 2009, ambas fechas inclusive, la inscripción en el Registro Artesanal de la I a la XII Regiones, en todas sus categorías, en la sección pesquería del recurso Erizo (Loxechinus albus).
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
