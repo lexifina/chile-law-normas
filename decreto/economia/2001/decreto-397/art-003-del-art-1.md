@@ -1,0 +1,4 @@
+ARTICULO 3º.- Las organizaciones de segundo nivel del sector pesquero artesanal, esto es, las federaciones y confederaciones, podrán presentar nominaciones a una o ambas categorías a que se refieren las letras b) y c) del artículo 1º.
+Las nominaciones de estas organizaciones, así como el apoyo de aquellas que las respalden, serán considerados siempre que cumplan con los siguientes requisitos:
+a) Que acrediten su existencia y vigencia legal;
+b) Que acompañen certificado de la autoridad competente en que se señale el listado de organizaciones afiliadas a la organización de segundo nivel a diciembre del año 2000; y c) Que acompañen certificado de la autoridad competente en que conste el número de los individuos afiliados a cada una de las organizaciones de base que la componen, a diciembre del año 2000 y la directiva vigente a la fecha de la postulación.
