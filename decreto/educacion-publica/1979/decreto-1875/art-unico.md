@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico el Templo de San Francisco de Castro, Chiloé, ubicado en la esquina Nor Oriente de las calles San Martín y Latorre, frente a la Plaza de Armas, que la Orden Franciscana de Chiloé tiene en dicha ciudad.
