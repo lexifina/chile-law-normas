@@ -1,0 +1,2 @@
+1º.- Agrégase al artículo 2º transitorio del Reglamento de Productos Farmacéuticos, Alimentos de Uso Médico y Cosméticos el siguiente inciso final:
+''Excepcionalmente, el Instituto podrá aceptar su pago en tres cuotas mensuales iguales, siempre que la primera sea anterior a la expiración del registro y las restantes se paguen a 30 y 60 días, respectivamente. En caso de atraso en el pago de cualquiera de las cuotas que se hubiere aceptado, la caducidad se producirá por ese solo hecho''.
