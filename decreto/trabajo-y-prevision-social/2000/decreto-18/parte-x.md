@@ -1,0 +1,1 @@
+Acéptase a contar desde el 11 de marzo de 2000, la renuncia voluntaria que don Vicente Patricio Tombolini Véliz, RUT Nº 6.522.453-4, Grado ''C'' E.U.S., formula a su cargo de Subsecretario de Previsión Social.
