@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Paillaco", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de diciembre de 1987, 13 de julio de 1988 y 09 de enero de 1989, otorgadas ante el Notario Público de La Unión, don Boris Alejandro Osnovikoff Romero.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
