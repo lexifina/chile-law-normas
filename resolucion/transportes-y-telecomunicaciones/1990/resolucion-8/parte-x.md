@@ -1,0 +1,1 @@
+Delégase en el Jefe del Departamento de Transporte Terrestre la facultad de autorizar los vehículos que se utilizarán en la prestación de servicios internacionales de transporte terrestre de pasajeros atendidos por empresas que cuenten con sus respectivos permisos originarios.
