@@ -1,0 +1,4 @@
+LLAMA A INSCRIPCION DE POSTULANTES PARA EL SISTEMA DE SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL (LLAMADO 1991), FIJA EL MONTO DE LOS RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO, SU FORMA DE DISTRIBUCION REGIONAL Y POR TIPO DE POSTULACION, FIJA REQUISITOS Y FORMALIDADES QUE DEBERAN CUMPLIR PARA SU INSCRIPCION
+Santiago, 30 de Agosto de 1991.- Hoy se resolvió lo que sigue:
+Núm. 2.491 exenta.- Visto: El D.S. N° 167, (V. y U.), de 1986, y sus modificaciones, que reglamenta el Sistema de Subsidio Habitacional para la atención del Sector Rural, y en especial lo dispuesto en sus artículos 3°, 6°, 7°, 8°, 18, 19, 32 y 33; la resolución N° 477, de este Ministerio, de fecha 10 de diciembre de 1990, publicada en el Diario Oficial del 27 de diciembre de 1990; la resolución exenta N° 1.476, de fecha 23 de mayo de 1991, de los Ministerios de Hacienda y de Vivienda y Urbanismo, dicto la siguiente
+Resolución:
