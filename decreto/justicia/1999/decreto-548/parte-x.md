@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Presidente Germán Riesco Errázuriz'', con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de enero de 1998 y 18 de marzo de 1999, otorgadas ante los Notarios Públicos de Rancagua, don René Ernesto Pica Pemjean, la primera, y don Manuel Jenaro Aburto Contardo, la última, respectivamente.
