@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara que para los efectos de la subvencion de diez mil pesos acordada a la Escuela Alemana de Valdivia, por el ítem 3,427 de la partida 12, gastos variables, del presupuesto de Instruccion Pública del año en curso, dicho establecimiento debe considerarse como escuela primaria, i que esa subvencion es en la intelijencia de concederse veinte becas.
