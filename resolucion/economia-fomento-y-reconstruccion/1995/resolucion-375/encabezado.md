@@ -1,0 +1,6 @@
+ESTABLECE NORMAS SOBRE ASIGNACION DE CUOTAS INDIVIDUALES DE EXTRACCION PARA LAS PESQUERIAS DEL RECURSO LOCO QUE INDICA
+Núm. 375.- Valparaíso, 5 de Abril de 1995.- Visto: Lo informado por el Departamento de Pesquerías de esta Subsecretaría en Memorándum Técnico N° 49, de 28 de Marzo de 1995; la Ley N° 18.892 y sus modificaciones, cuyo texto refundido, fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los Decretos Supremos N° 126, de 1989, N° 574, de 1992 y los Decretos Exentos N° 207, de 1994 y N° 71, de 1995, todos del Ministerio de Economía, Fomento y Reconstrucción, el Decreto Supremo N° 203, de 1991, del Ministerio de Defensa Nacional; la Resolución N° 1124, de 1994, de esta Subsecretaría.
+Considerando:
+Que, el Reglamento del Régimen Bentónico de Extracción y Proceso del Recurso Loco, contenido en el D.S. N° 574, de 1992, citado en Visto establece la facultad y el procedimiento para determinar las cuotas individuales, iniciales y suplementarias, de extracción, del referido recurso.
+Que asimismo, el referido Reglamento faculta a la Subsecretaría de Pesca para definir el período de entrega efectiva de los respectivos Certificados de cuotas individuales de extracción.
+Resuelvo:
