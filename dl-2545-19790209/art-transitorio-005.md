@@ -1,0 +1,1 @@
+Artículo 5º.- Antes del 1º de Junio de 1979 los sindicatos de trabajadores agrícolas deberán ajustarse a lo dispuesto en el artículo 10, continuando hasta dicha fecha, con el sistema legal actualmente vigente.
