@@ -1,0 +1,1 @@
+Artículo tercero: Concédese, por Gracia, a cada una de las siguientes personas: Alex Sebastián Tillería Roco, RUT 12.788.030-1; Manuel Jesús Medina Alarcón, RUT 4.200.714-5; una pensión equivalente a un ingreso mínimo mensual.
