@@ -1,0 +1,1 @@
+Artículo único. Reconócese, por gracia, y para todos los efectos legales, a don Guillermo Aguilera Moya, el rango y categoría de jefe de sección de la ex Oficina de Pensiones de la Defensa Nacional con renta similar a la que disfruta o disfruten los jefes de sección de la Subsecretaría del Ministerio de Defensa Nacional.
