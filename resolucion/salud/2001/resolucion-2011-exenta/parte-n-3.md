@@ -1,0 +1,1 @@
+3.- Déjase sin efecto, a contar de la entrada en vigencia del presente Reglamento, el decreto supremo Nº 187 del Ministerio de Salud, de 12 de marzo de 1998, publicado en el Diario Oficial de 29 de agosto de 1998, de conformidad a lo dispuesto en el artículo 31 del decreto ley Nº 2.763 de 1979, modificado por la ley Nº 19.650.

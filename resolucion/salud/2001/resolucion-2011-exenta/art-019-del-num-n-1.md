@@ -1,0 +1,1 @@
+Artículo 19º.- El Departamento de Finanzas y Recursos Humanos estará integrado por el Subdepartamento de Programación Financiera, el Subdepartamento de Recaudación y Fiscalización de Cotizaciones, el Subdepartamento de Administración y el Subdepartamento de Recursos Humanos.

@@ -1,0 +1,1 @@
+Artículo 15º.- El Departamento de Comercialización estará integrado y de él dependerán directamente, el Subdepartamento de Intermediación, el Subdepartamento de Venta y Aranceles y el Subdepartamento de Marketing.
