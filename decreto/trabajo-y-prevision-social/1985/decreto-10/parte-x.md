@@ -1,0 +1,20 @@
+Reemplázanse las normas que a continuación se indican del DS No. 148, de 1963, del Ministerio del Trabajo y Previsión Social y agrégase la que se señala:
+1.- Reemplázase el artículo 25° transitorio por el siguiente:
+"Artículo 25° transitorio.- Facúltase al Vicepresidente Ejecutivo de la Caja de Previsión de Empleados Particulares, por el término de cinco años, para vender las viviendas de la Institución que no hayan sido asignadas o que hubieren sido devueltas o restituidas por sus primitivos asignatarios.
+Podrán optar a la compra de las viviendas los imponentes activos o pasivos que resulten individual y definitivamente seleccionados y cumplan con los requisitos establecidos en las letras a), b) y c) del artículo 5° del presente Reglamento.
+El Vicepresidente Ejecutivo, en las fechas que estime pertinentes, llamará a concurso para los fines señalados en el inciso primero mediante avisos que se publicarán en la prensa.
+Las solicitudes se seleccionarán por el puntaje que obtengan, aplicando: a) las causales señaladas en los No.s. 1, 2 y 3 de la tabla de prioridades del artículo 14° del presente Reglamento, y b) 10 puntos por cada Unidad de Fomento de aporte de dinero al contado.
+Las listas de selección se publicarán en la prensa, indicándose por cada vivienda las cinco solicitudes que obtengan el puntaje más alto ordenadas correlativamente.
+Los interesados podrán reclamar de los defectos que observen en el cómputo de sus puntajes o de toda otra anomalía que pudiera haberse producido en el proceso de selección correspondiente, conforme al inciso séptimo del artículo 13° del presente Reglamento.
+Las deudas por los precios o saldos de precios se servirán en un plazo que no podrá exceder de 20 años".
+2.- Reemplázase el artículo 26° transitorio por el siguiente:
+"Artículo 26° transitorio.- Facúltase, asimismo, al Vicepresidente Ejecutivo de la Caja de Previsión de Empleados Particulares, por el término de cinco años, para vender en forma directa a sus imponentes activos o pasivos las viviendas de la Institución que no hayan sido asignadas o que hubieran sido restituidas o devueltas por sus primitivos asignatarios, siempre que actualmente las ocupen y cumplan con los requisitos establecidos en las letras a), b) y c) del artículo 5° del presente Reglamento y efectúen un aporte mínimo de dinero al contado equivalente al 10% del valor de la vivienda.
+El saldo del precio se pagará en un plazo que no podrá exceder de 20 años.
+Los interesados deberán presentar la correspondiente solicitud de compra y los documentos que acrediten el cumplimiento de los requisitos señalados, dentro del plazo que fije el Vicepresidente Ejecutivo.
+Las viviendas que no se vendan conforme a las normas de los incisos anteriores deberán venderse de acuerdo con el procedimiento establecido en el artículo 25° transitorio.
+En dicho proceso podrán participar también los ocupantes que no hubieran optado a la adquisición directa de tales viviendas.
+En el evento que los ocupantes no compren en forma directa o no resulten seleccionados, en su caso, deber n restituir a la Caja las viviendas que ocupan, dentro del plazo de 60 días contado desde la fecha de publicación en la prensa de las listas de selección".
+3.- Agrégase el siguiente artículo transitorio:
+"Artículo 29° transitorio.- Las viviendas que se adquieran en conformidad con los artículos 25° y 26° transitorios de este Reglamento, estarán sujetas a la prohibición de gravar y enajenar durante cinco años contados desde la respectiva resolución de asignación, y, en todo caso, mientras no se haya pagado la totalidad del precio.
+Asimismo, para garantizar el pago de las deudas por los precios y por los saldos de precios a que se refieren tales artículos, se deberá constituir primera hipoteca sobre la vivienda en favor de la Caja.
+El alzamiento y / o cancelación de la referida garantía procederá una vez que el asignatario pague la totalidad del precio y las demás obligaciones contraídas en la correspondiente operación hipotecaria".
