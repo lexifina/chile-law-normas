@@ -1,0 +1,2 @@
+Artículo cuarto
+Las Altas Partes Contratantes convienen en prestar su ayuda a la publicación, en su idioma nacional, de una serie de libros o biblioteca de autores brasileños o chilenos, con el objeto de divulgar en la mejor forma, en uno y otro país, las obras principales de su literatura, dando preferencia a la Historia y a la biografía de los grandes personajes, de acuerdo con una lista de esos libros que les será mutuamente sometida.
