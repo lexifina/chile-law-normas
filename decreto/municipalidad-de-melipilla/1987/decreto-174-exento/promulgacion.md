@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y en el periódico local "El Labrador", comuníquese a la Intendencia Región Metropolitana y Archívese.- Andrés Vicuña Videla, Alcalde, Municipalidad de Melipilla.- Hernán Gutiérrez Castillo, Secretario Municipal.
