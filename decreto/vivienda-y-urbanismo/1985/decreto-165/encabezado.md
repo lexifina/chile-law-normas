@@ -1,0 +1,3 @@
+MODIFICA DECRETOS SUPREMOS No. 92 Y No. 62, AMBOS DEL MINISTERIO DE VIVIENDA Y URBANISMO, DE 1984
+Núm. 165.- Santiago, 26 de Septiembre de 1985.- Visto: El DS No. 92, (V. y U.), de 1984, cuyo Título I, que reglamenta el Sistema General de Subsidio Habitacional, fue sustituido por DS No. 9, (V. y U.), de 1985; el DS. No. 62, (V. y U.), de 1984, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas Destinadas a Atender Situaciones de Marginalidad Habitacional; el artículo 21 inciso cuarto de la Ley No. 16.391, y las facultades que me confiere el número 8° del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
