@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, al señor Mario Brito Crovetto, el derecho a acogerse a las leyes de previsión de los representantes populares N.os 11.745, 12.566 y 13.044, computándosele los 25 años servidos en el ex Comisariato de Subsistencias y Precios para disfrutar de los beneficios que estas leyes otorgan.
+El gasto que demande esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
