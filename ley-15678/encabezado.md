@@ -1,0 +1,3 @@
+ESTABLECE QUE EL LICEO COEDUCACIONAL DE QUIRIHUE SE DENOMINARA EN LA FORMA QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
