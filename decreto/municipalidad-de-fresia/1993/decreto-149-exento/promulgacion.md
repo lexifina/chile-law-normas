@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional, Décima Región "Los Lagos", a la Gobernación Provincial de Llanquihue, transcríbase a los departamentos municipales, a la Tenencia de Carabineros de Fresia, publíquese en el Diario Oficial y archívese.- Bernardo Espinoza Villalobos, Alcalde.- Víctor Hernández Vargas, Secretario Municipal (S).
