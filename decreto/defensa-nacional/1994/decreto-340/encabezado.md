@@ -1,0 +1,4 @@
+FIJA AREAS APROPIADAS PARA EL EJERCICIO DE LA ACUICULTURA EN LA XII REGION DE MAGALLANES Y ANTARTICA CHILENA
+Núm. 340.- Santiago, 16 de Septiembre de 1994.
+Visto: La Resolución de la Subsecretaría de Pesca N° 62 de 28 de Enero de 1993, del Ministerio de Economía, Fomento y Reconstrucción; el Informe Técnico de dicha Subsecretaría para la determinación de Areas Apropiadas para el Ejercicio de la Acuicultura remitido por oficio Ord. N° 774 de fecha 17 de Noviembre de 1993; lo dispuesto en el artículo 67 de la Ley N° 18.892, de 1989, Ley General de Pesca y Acuicultura y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por D.F.L. N° 430, del Ministerio de Economía, Fomento y Reconstrucción, de 1992; lo señalado por la Dirección General de Fronteras y Límites del Estado, según Oficio Ordinario N° F-42 de fecha de 07 de Enero de 1994; y el Decreto Supremo N° 654, de 1994, del Ministerio del Interior.
+Decreto:
