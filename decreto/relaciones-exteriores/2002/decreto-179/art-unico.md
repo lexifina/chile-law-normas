@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Enmienda al Protocolo de Montreal, de 1987, Relativo a las Sustancias que agotan la Capa de Ozono, adoptada el 3 de diciembre de 1999 por los Estados Partes de dicho Protocolo; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
