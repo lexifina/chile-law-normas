@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Conductores Navales", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 681/2004, con fecha 21 de enero de 2004, y las escrituras públicas de fechas 14 de junio de 2004 y 17 de junio de 2004, otorgados en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
