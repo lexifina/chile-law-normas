@@ -1,0 +1,1 @@
+Artículo único.- Autorízase para liberar de derechos de internación por la Aduana de Valparaíso, hasta por la cantidad de treinta mil pesos ($ 30,000), el mobiliario usado, de casa que trae desde Alemania, la señora Matilde Yunge v. de Korner.
