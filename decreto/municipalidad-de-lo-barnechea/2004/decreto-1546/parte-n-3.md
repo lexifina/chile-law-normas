@@ -1,0 +1,1 @@
+3.- La Modificación al Plan Regulador Comunal de Lo Barnechea se publicará y archivará de conformidad a lo dispuesto en el artículo 43 de la Ley General de Urbanismo y Construcciones y al artículo 2.1.11 de su Ordenanza General.
