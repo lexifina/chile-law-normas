@@ -1,0 +1,1 @@
+Artículo 150.- No podrán haber gradas o peldaños en el piso de la sala de espectáculos, ni en el de los vestíbulos, pasillos, y corredores ligados con ellas. Las diferencias de nivel se salvarán con planos inclinados de pendiente no mayor de 1 %. Para rampas de más de 10 m. de desarrollo, la pendiente se disminuirá proporcionalmente.

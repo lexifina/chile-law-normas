@@ -1,0 +1,1 @@
+Artículo 163.- Las salas de curaciones y las de servicios higiénicos deben tener sus pavimentos impermeable, zócalos también impermeables hasta la altura mínima de 2 m., los ángulos que formen los muros entre sí y con el pavimento y el cielo serán redondeados o achaflanados, y la superficie de los muros y cielos pintada al óleo y sin decoraciones saliente o entrantes.

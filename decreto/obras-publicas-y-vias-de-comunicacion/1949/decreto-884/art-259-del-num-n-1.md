@@ -1,0 +1,2 @@
+Artículo 259.- Los edificios de un piso, con muros de 25 cm. de espesor y no más de 2.70 m. de altura, cuya cadena sirva de dintel, podrán no llevar pilares, siempre que no haya ningún paño de muralla de perímetro con más de 5 mts. de longitud y siempre que los vanos no ocupen más del 50% en cada paño. La altura mínima de la cadena dintel será de 0,30 m.
+Si la altura del edificio es de 2.40 m., el espesor mínimo del muro puede reducirse a 0,20 m. y la longitud máxima de los paños puede aumentarse a 6 metros.

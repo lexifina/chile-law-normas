@@ -1,0 +1,2 @@
+Artículo 264.- 1.- El espesor mínimo de los tabiques de albañilería de ladrillo será de 0,12 m.
+2.- Podrán, sin embargo, construirse tabiques de menor espesor siempre que se fijen en su contorno mediante amarras de fierro colocadas a 0,50 m. de distancia, o mediante otro sistema equivalente, y que su menor longitud no exceda de 25 veces su espesor terminado. En estos casos, los bordes libres de los vanos se reforzarán con nervios de hormigón de 60 cm2. de sección, armados con 2 barras de 6 mm. de diámetro y con horquillas de alambre a no más de 0,20 m. de distancia entre sí.

@@ -1,0 +1,1 @@
+Artículo 21.- Cuando se trate de obras o instalaciones que requieran la aprobación o intervención de otras reparticiones públicas, será obligación del interesado acompañar los certificados de aprobación o autorización de las oficinas correspondientes.

@@ -1,0 +1,2 @@
+Artículo 84.- 1.- Todos los locales habitables de un edificio deberán recibir directamente aire y luz, sea de las vías públicas o particulares, de pasajes o de patios de dimensiones no inferiores a las especificadas en el artículo 81.
+2.- En la zona Norte del país, los patios tendrán un área mínima de 10 m2. y ningún lado tendrá menos de 2,50 m.; en la zona Central del país, la superficie mínima de los patios será 10 m2. y ningún lado menor de 2.50 m; en la zona Sur, la superficie mínima será de 12 m2. y ningún lado tendrá menos de 3 m.

@@ -1,0 +1,1 @@
+Artículo 139.- La autoridad municipal podrá hacer instalar, por cuenta del propietario, grifos contra incendio en la acera contigua al teatro o sala de reuniones de cabida superior a 300 personas. Estos grifos se ubicarán a una distancia aproximada de 50 m. de la puerta principal del edificio.
