@@ -1,0 +1,4 @@
+EXTRACTO DE RESOLUCION Nº43 EXENTA, DE 2002
+a) El Servicio de Impuestos Internos, en conformidad a lo dispuesto en el inciso segundo del Nº 5 del artículo 31 de la Ley de la Renta, en concordancia con lo establecido en el artículo 1º transitorio de la ley Nº 19.840, publicada en el Diario Oficial de 13 de noviembre del año 2002, mediante la resolución exenta Nº ... de fecha ..., ha procedido a fijar una nueva vida útil a los bienes físicos del activo inmovilizado para los efectos de su depreciación, conforme a las normas de la disposición legal de la ley del ramo antes mencionada.
+b) A continuación se da a conocer el "Resolutivo" de la mencionada resolución, la que será publicada íntegramente en la página web que tiene habilitada este Servicio en Internet, cuya dirección es www.sii.cl, y en el Boletín que edita este organismo del mes de diciembre del año 2002.
+"S e r e s u e l v e:
