@@ -1,0 +1,5 @@
+AUTORIZA A VEHICULO QUE INDICA PARA CIRCULAR EN DIAS SABADO, DOMINGO Y FESTIVOS, EXIMIENDOLO DE LA OBLIGACION DE LLEVAR DISCO FISCAL
+Santiago, 15 de junio de 2001.- Hoy se decretó lo que sigue:
+Núm. 226 exento.- Visto: Lo dispuesto en el D.L. Nº 799 de 1979, modificado por la ley Nº 18.267, de 1983, y por el DFL. Nº 12-2.345, de 1979 de Interior; el DS. Nº 19, de 2001, del Ministerio Segpres; las instrucciones impartidas por la Contraloría General de la República en el oficio circular Nº 35.593 de 1995, sobre uso y circulación de vehículos estatales; el Ord. Nº 426, de 2001, de la Directora del Serviu Metropolitano; y,
+Teniendo presente: Que por la naturaleza de las labores permanentes de supervigilancia y fiscalización que realiza la Directora del Serviu Metropolitano, con visitas en terreno a los diferentes proyectos habitacionales y de vialidad urbana, es necesario que el vehículo asignado a dicha Dirección, que más adelante se singulariza, pueda circular sin las restricciones y desprovisto del disco distintivo a que se refieren los artículos 1º y 3º del DL. Nº 799, de 1974,
+D e c r e t o:
