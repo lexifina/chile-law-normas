@@ -1,1 +1,1 @@
-Artículo Cuadragésimo Primero: En el cumplimiento de sus funciones el Tribunal de Disciplina estará facultado para aplicar sólo las sanciones que establece el artículo Duodécimo, en la forma que señala dicho artículo.
+Artículo Cuadragésimo Primero: En el cumplimiento de sus funciones el Tribunal de Disciplina estará facultado para aplicar sólo las sanciones que establece el artículo 12, en la forma que señala dicho artículo.
