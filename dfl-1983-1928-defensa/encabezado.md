@@ -1,0 +1,7 @@
+HACE EXTENSIVO A LA MARINA DE GUERRA EL CODIGO DE JUSTICIA MILITAR
+Santiago, 4 de Octubre de 1927.- Considerando:
+1.o Que las disposiciones de la ley de 15 de Octubre de 1875, sobre Organización y Atribuciones de los Tribunales, que establecieron el fuero militar en la forma que actualmente existe importan respecto del vocablo "militar", una acepción genérica que comprende por igual a los miembros del Ejército y Armada, como quiera que la Ordenanza General del Ejército, de 25 de Abril de 1839, así en su parte penal como orgánica de tribunales fué también uniformemente aplicada a los miembros de la Marina;
+2.o Que el decreto ley número 806, de 23 de Diciembre de 1925, al aprobar el Código de Justicia Militar, mantuvo el mismo concepto que hace común el carácter militar, para el Ejército y la Armada, que se manifiesta en la Ley Orgánica de Tribunales, puesto que se refiere a la justicia militar en términos generales, sin excluir expresamente de sus disposiciones al personal de la Armada;
+3.o Que es lógico que el Código de Justicia Militar se aplique con la misma latitud con que ha sido aplicada la Ordenanza General del Ejército, a la cual el citado Código ha venido a substituir;
+4.° Que es conveniente declarar el alcance del referido decreto-ley número 806, con autorización del Ministerio respectivo, en forma que se entienda incorporado en su texto legal; y
+5.o Que la ley número 4,156, de 5 de Agosto de 1927, ha conferido atribuciones especiales al Poder Ejecutivo, Decreto:
