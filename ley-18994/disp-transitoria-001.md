@@ -1,0 +1,1 @@
+Artículo primero.- El gasto fiscal que represente esta ley durante 1990 se financiará con recursos provenientes de reasignaciones presupuestarias del Programa Operaciones Complementarias del Tesoro Público.
