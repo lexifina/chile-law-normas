@@ -1,0 +1,3 @@
+1.- Declárase disuelta y cancélase la personalídad jurídica a la entidad denomina "Orfeón Municipal de Santiago", concedida por decreto supremo de Justicia N° 3.594, de fecha 10 de Diciembre de 1953, y domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y patrimonio de la corporación disuelta pasarán a la Ilustre Municipalidad de Santiago.
+3.- El Alcalde de la I. Municipalidad de Santiago se hará cargo de los bienes y patrimonio de la entidad, bajo inventario valorado, que se levantará en acta triplicada, debiendo remitir copia de dicho inventario al Ministerio de Justicia.
