@@ -1,0 +1,1 @@
+Artículo 7.o Se deroga a contar desde el 1.o de Enero de 1961, el impuesto establecido por la ley N.o 3,852, sobre el embarque y desembarque de mercaderías y los recargos que le fijaron leyes posteriores, en los puertos que explote la Empresa.

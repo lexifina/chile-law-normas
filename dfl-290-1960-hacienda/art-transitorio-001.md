@@ -1,0 +1,1 @@
+Artículo 1.o Las sumas que, a título de impuesto de cifra de negocios, cobre la Empresa sobre el valor de los servicios que realice, se incorporará a los respectivos valores y quedará a beneficio de ella, hasta el 31 de Diciembre de 1961. Con posterioridad a dicha fecha, estos ingresos se integrarán en arcas fiscales.

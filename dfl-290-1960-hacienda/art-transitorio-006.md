@@ -1,0 +1,3 @@
+Artículo 6.o Mientras ni se disponga lo contrario, por la Empresa, continuarán vigentes las actuales tarifas portuarias y de almacenamiento.
+El producto íntegro de las tarifas portuarias y de almacenamiento continuarán siendo de beneficio fiscal durante el año 1960, pasando a percibirlas la Empresa a contar desde el 1.o de Enero de 1961, y los gastos de todo orden que irroguen los almacenes y el almacenaje durante el mismo plazo deberán pagarse con cargo a los ítem correspondientes del Presupuesto de la Nación.
+Durante el período de seis mesee a que se refiere el artículo 5.o transitorio del presente decreto con fuerza de ley, las tarifas antedichas continuarán siendo aplicadas por la Aduana. Posteriormente a dicho plazo,su aplicación corresponderá a la Empresa.
