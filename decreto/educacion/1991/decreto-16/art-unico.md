@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia, a contar de la total tramitación del presente decreto, a su designación como representante del Presidente de la República ante la Junta Directiva del Instituto Profesional de Santiago, a don Luis Leonidas Pinto Faverio.
