@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don Enrique Rosales Egli, con domicilio comercial en Avenida Brasil No. 1479, de la ciudad de Valparaíso, V Región.
