@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación N° 409 de 30 de julio de 1996, se ha modificado el Decreto Supremo Exento de Educación N° 15 de 1995, que aprobó plan y programas especiales de estudio al Colegio "Adventista Las Condes" de Santiago, en el sentido que indica el presente decreto.
