@@ -1,0 +1,1 @@
+Sustitúyese en el inciso segundo del artículo 6° del Decreto Supremo de Hacienda No. 249, de 1982, que contiene el Reglamento de Fondos Mutuos, la expresión tres y el guarismo 90 por dos y 30, respectivamente.
