@@ -1,0 +1,1 @@
+Artículo unico.- Desígnase, por un período de tres (3) años, a don Guillermo Izquierdo Araya, como representante del Instituto de Conmemoración Histórica de Chile, ante el Consejo de Monumentos Nacionales.
