@@ -1,0 +1,1 @@
+Artículo 13º.- La apertura de nuevas calles u otro tipo de vías, sean éstas de uso público o privado, como asimismo, las obras de urbanización, se efectuarán conforme a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza.

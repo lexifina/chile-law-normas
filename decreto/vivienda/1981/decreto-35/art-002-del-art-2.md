@@ -1,0 +1,1 @@
+Artículo 2º.- Las construcciones, reparaciones, ampliaciones, alteraciones, subdivisiones, loteos y obras de urbanización se regirán por la presente Ordenanza en todas aquellas disposiciones que les sean propias, por la Ley General de Urbanismo y Construcciones, Ordenanza General de Construcciones y Urbanización y otras leyes relativas a la materia.
