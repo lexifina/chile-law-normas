@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo Administrativo, adoptado el 20 de agosto de 1993, para la Ejecución del Convenio sobre Pensiones y su Protocolo Final, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania el 5 de marzo de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
