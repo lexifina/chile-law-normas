@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- Por orden del Presidente de la República, Juan Carlos Délano Ortúzar, Ministro de Economía, Fomento y Reconstrucción. Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Roberto Verdugo Gormaz, Subsecretario de Pesca.
