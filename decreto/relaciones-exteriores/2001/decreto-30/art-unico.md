@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Alto Comisionado de las Naciones Unidas para los Refugiados, por el cual se modifica el Acuerdo Marco para Reasentamiento de Refugiados en Chile, adoptado por Cambio de Notas de fechas 7 y 29 de diciembre de 2000; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
