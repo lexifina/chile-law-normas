@@ -1,0 +1,4 @@
+FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES DE INSCRIPCION DE POSTULANTES PARA EL UNDECIMO LLAMADO AL SUBSIDIO HABITACIONAL, Y PARA EL LLAMADO EXTRAORDINARIO DIRIGIDO A LA ATENCION DE DAMNIFICADOS POR LOS SISMOS DE MARZO DE 1985, DOCUMENTOS QUE DEBERAN ACOMPAÑARSE A ELLAS O EXHIBIRSE, Y SU FORMA DE PRESENTACION
+Santiago, 13 de Mayo de 1985.- Hoy se resolvió lo que sigue:
+Num. 1.363 exenta.- Visto: El Título I del DS Nº 92, (V. y U.), de 1984, substituido por el DS Nº 9, (V. y U.), de 1985; que reglamenta el Sistema General de Subsidio Habitacional, y en especial lo dispuesto en sus artículos 7º, 28 y 29; los artículos 2º y 3º transitorios del DS Nº 9, (V. y U.), de 1985, modificados por DS Nº 71, (V. y U.), de 1985, y el DS Nº 63, (V. y U.), de 1985, dicto la siguiente
+Resolución:
