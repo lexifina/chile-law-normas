@@ -1,0 +1,3 @@
+Artículo 1°.- El Servicio de Bienestar de la Superintendencia de Electricidad y Combustibles, tiene por finalidad contribuir al mejoramiento de las condiciones de vida de sus afiliados y cargas familiares, para lo cual podrá cooperar, en la medida que sus recursos lo permitan, con asistencia médica, social y económica de acuerdo con las normas que establece el presente Reglamento.
+El Servicio de Bienestar de la Superintendencia de Electricidad y Combustibles, en adelante "El Servicio", se regirá por el artículo 134 de la Ley N° 11.764, la Ley N° 17.538, el art. 24 de la Ley N° 16.395, el D.S.
+N° 28, de 1994, del Ministerio del Trabajo y Previsión Social, en adelante "El Reglamento General", y por el presente Reglamento.

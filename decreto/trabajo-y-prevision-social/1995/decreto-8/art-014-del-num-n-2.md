@@ -1,0 +1,2 @@
+Artículo 14°.- El reintegro de los préstamos señalados en el artículo 12°, deberá hacerse en cuotas iguales y sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
+La tasa de interés que devengarán estos préstamos será fijada por el Consejo Administrativo y consistirá en un porcentaje del interés corriente para operaciones no reajustables que fije al efecto la Superintendencia de Bancos e Instituciones Financieras, de acuerdo con lo establecido en la Ley N° 18.010, lo que será fijado anualmente por el referido Consejo.
