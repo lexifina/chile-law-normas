@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el Decreto Supremo Exento de Educación No. 39, de 1987, en el sentido de sustituir en todas sus partes la denominación Centro Vocacional Artesanal Rural Particular "Alberto Hurtado Cruchaga" por "Colegio Particular Alberto Hurtado Cruchaga".
