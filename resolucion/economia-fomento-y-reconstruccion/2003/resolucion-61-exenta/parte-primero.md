@@ -14,27 +14,29 @@ laboratorio que realiza el diagnóstico de enfermedades de especies hidrobiológ
 5. Reglamento: Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas, aprobado por DS Nº 319 de 2001, del Ministerio de Economía, Fomento y Reconstrucción.
 6. Servicio: Servicio Nacional de Pesca.
 7. Sistema SIVA: Sistema de visación documental de la acuicultura, para el movimiento de recursos y productos derivados de ellos.
-8. Unidades de cultivo: corresponde a la
-infraestructura mínima dentro de un centro de cultivo en que son mantenidos ovas o peces, tales como bateas, estanques, balsas jaula, etc.
+8. Unidades de cultivo: corresponde a la infraestructura mínima dentro de un centro de cultivo en que son mantenidos ovas o peces, tales como bateas, estanques, balsas jaula, etc.
 IV. VIGILANCIA ACTIVA
 1. Aspectos Generales
 a) Todos los centros de cultivo de peces serán objeto de 2 (dos) visitas sanitarias anuales en las que se deberá confirmar la ausencia de EAR Lista 1 y evaluar la condición respecto de EAR Lista 2.
 Junto con la evaluación de la signología clínica se deberán tomar muestras para realizar exámenes en laboratorio para las EAR Lista 1 y para las siguientes EAR Lista 2: Anemia Infecciosa del Salmón / ''Síndrome Ictérico'', Síndrome producido por organismos tipo cocáceas Gram positivas y Furunculosis atípica.
-b) Los análisis sólo deberán desarrollarse en aquellas especies descritas como susceptibles para cada EAR.
-c) Las visitas a que se refiere la letra a) de este numeral y los correspondientes muestreos deberán ser efectuados por médicos veterinarios pertenecientes a los laboratorios de diagnóstico.
+Se excluyen del grupo de enfermedades respecto de las cuales deberán efectuarse exámenes de laboratorio ECONOMIA a partir de muestras obtenidas en las dos visitas anuales previstas en el Programa, a las siguientes:
+Síndrome producido por Cocáceas Gram positivas, Furunculosis atípica y la entidad denominada Anemia Infecciosa del Salmón/Síndrome Ictérico en su presentación con ictericia.
+b) La presentación clásica de la enfermedad Anemia Infecciosa del Salmón, incorporada en la entidad Anemia Infecciosa del Salmón/Síndrome Ictérico, cuya descripción se reseña en el Manual de Técnicas Diagnósticas de la oficina Internacional de Epizootias, deberá ser vigilada activamente.
+c) Respecto de las enfermedades Síndrome por Cocáceas Gram positivas y Furinculosis atípica, así como la presentación con ictericia de la entidad denominada Anemia Infeccciosa del Salmón/Síndrome Ictérico, sus diagnósticos deberán informarse, a través del sistema de información INF/PVP, descrito en el programa Sanitario General de Registros de Datos y Entrega de Información de Laboratorios (PSGDL), siendo obligatorio que respecto de esas tres enfermedades los diagnósticos realizados se identifiquen por centro de cultivo y no por zona
+d) Los análisis sólo deberán desarrollarse en aquellas especies descritas como susceptibles para cada EAR.
+e) Las visitas a que se refiere la letra a) de este numeral y los correspondientes muestreos deberán ser efectuados por médicos veterinarios pertenecientes a los laboratorios de diagnóstico.
 Estas entidades deberán informar con antelación al Servicio el programa mensual de estas visitas a centros de cultivo e informar oportunamente eventuales cambios.
-d) Los análisis deberán ser desarrollados por laboratorios de diagnóstico y deberán incluir la necropsia y análisis virales y bacterianos de los especímenes muestreados.
-e) Las inspecciones, muestreos y análisis deberán ser desarrollados en las oportunidades y de acuerdo a los procedimientos descritos en el presente Programa.
-f) Los laboratorios de diagnóstico deberán emitir un informe (INF/PSEV) con los resultados obtenidos, en un original y una copia, quedando el primero en el centro de cultivo desde el cual se obtuvieron las muestras y la copia en el laboratorio.
-g) El laboratorio deberá informar estos resultados al Servicio, bajo los formatos y sistemas dispuestos para tal efecto en el PSG Registro de Datos y Entrega de Información de Laboratorios.
-h) Los centros de cultivo deberán utilizar el informe INF/PSEV como respaldo para la certificación sanitaria que debe acompañar el transporte de peces vivos.
-i) El Servicio podrá negar la visación de las facturas, guías de despacho y guías de libre tránsito así como la aplicación del Sistema de Visación Documental para la Acuicultura (SIVA), en caso que no se dé cumplimiento a los procedimientos indicados en el presente Programa.
-j) Se tendrá por ficha técnica de cada una de las EAR a que alude el presente Programa, aquellas que figuran en el Código Sanitario Internacional para Animales Acuáticos y en el Manual de Técnicas Diagnósticas para Enfermedades de Animales Acuáticos, ambos de la Oficina Internacional de Epizootias (OIE).
+f) Los análisis deberán ser desarrollados por laboratorios de diagnóstico y deberán incluir la necropsia y análisis virales y bacterianos de los especímenes muestreados.
+g) Las inspecciones, muestreos y análisis deberán ser desarrollados en las oportunidades y de acuerdo a los procedimientos descritos en el presente Programa.
+h) Los laboratorios de diagnóstico deberán emitir un informe (INF/PSEV) con los resultados obtenidos, en un original y una copia, quedando el primero en el centro de cultivo desde el cual se obtuvieron las muestras y la copia en el laboratorio.
+i) El laboratorio deberá informar estos resultados al Servicio, bajo los formatos y sistemas dispuestos para tal efecto en el PSG Registro de Datos y Entrega de Información de Laboratorios.
+j) Los centros de cultivo deberán utilizar el informe INF/PSEV como respaldo para la certificación sanitaria que debe acompañar el transporte de peces vivos.
+k) El Servicio podrá negar la visación de las facturas, guías de despacho y guías de libre tránsito así como la aplicación del Sistema de Visación Documental para la Acuicultura (SIVA), en caso que no se dé cumplimiento a los procedimientos indicados en el presente Programa.
+l) Se tendrá por ficha técnica de cada una de las EAR a que alude el presente Programa, aquellas que figuran en el Código Sanitario Internacional para Animales Acuáticos y en el Manual de Técnicas Diagnósticas para Enfermedades de Animales Acuáticos, ambos de la Oficina Internacional de Epizootias (OIE).
 2. Procedimientos de inspección y muestreo
 a) El intervalo entre las visitas sanitarias anuales a que se refiere la letra a) del numeral 1, deberá ser de un mínimo de cuatro meses. Al menos una de ellas deberá efectuarse cuando la temperatura del agua esté por debajo de los 14°C, salvo en aquellos casos en que la temperatura del agua sea constantemente mayor a 14°C.
 b) Se deberán inspeccionar todas las unidades de cultivo presentes en el centro.
-c) Los peces que se tomen como muestra se
-seleccionarán de acuerdo a lo siguiente:
+c) Los peces que se tomen como muestra se seleccionarán de acuerdo a lo siguiente:
 1. Los ejemplares deberán ser recogidos de tal modo que estén representadas proporcionalmente todas las unidades de cultivo del centro, las clases de edad y las especies susceptibles a las EAR.
 2. La muestra deberá estar compuesta por ejemplares enfermos, completando el número de peces a obtener con individuos aparentemente sanos.
 3. Para estos efectos, aquellos peces que sólo presenten rasgos morfológicos anormales no indicativos de enfermedades transmisibles no serán considerados como enfermos.
@@ -43,10 +45,15 @@ seleccionarán de acuerdo a lo siguiente:
 d) El número de muestras a tomar en cada oportunidad de inspección, se establecerá de acuerdo a lo señalado por la Oficina Internacional de Epizootias en el Manual de Diagnóstico para Enfermedades de Animales Acuáticos, considerando como norma general una prevalencia asumida del 5% con un límite de confianza del 95%. El número de muestras por tipo de centro se indica en el Anexo.
 e) Una vez establecida la condición sanitaria del país, luego de dos años de aplicación del presente programa se podrá reducir el número de muestras.
 f) Se deberá enviar preferentemente peces vivos o enteros. Si esto no es posible, las muestras deberán cumplir, de acuerdo al tamaño de los peces, las siguientes especificaciones:
-* Alevines y alevines con saco: pez entero removiendo el saco.
-* Peces de 4-6 cm: todas las vísceras, incluyendo el riñón. Una porción de encéfalo puede ser obtenida después de separar la cabeza a nivel del margen posterior del opérculo y presionando éste lateral-mente.
-* Peces de más de 6 cm: riñón, bazo y encéfalo.
-* Reproductores: riñón, bazo y encéfalo.
+. Alevines y alevines con saco: pez entero
+removiendo el saco.
+. Peces de 4-6 cm: todas las vísceras, incluyendo
+el riñón. Una porción de encéfalo puede ser
+obtenida después de separar la cabeza a nivel
+del margen posterior del opérculo y presionando
+éste lateral-mente.
+. Peces de más de 6 cm: riñón, bazo y encéfalo.
+. Reproductores: riñón, bazo y encéfalo.
 g) El transporte de las muestras deberá realizarse en condiciones que garanticen su integridad, embalados de modo que cualquier contaminación exterior resulte imposible (recipientes sólidos y perfectamente sellados, cajas o contenedores protectores sólidos y perfectamente cerrados), sustancia absorbente en cantidad suficiente y etiquetados con al menos la siguiente información:
 código del centro de cultivo, fecha de muestreo y números o códigos que identifiquen los grupos muestreados. Asimismo, se deberá cuidar la temperatura agregando una cantidad suficiente de hielo o de bloques de enfriamiento para garantizar la refrigeración durante su traslado al laboratorio. Se deberá evitar la congelación.
 h) Las muestras deben ser procesadas tan pronto como sea posible.
@@ -56,6 +63,8 @@ b) En caso de trasladar muestras al laboratorio, se extraerán de los peces part
 c) En caso de cumplirse los requisitos de temperatura durante el transporte, podrán enviarse peces muertos enteros al laboratorio. Los peces enteros deberán enviarse en bolsas de plástico refrigeradas según se indica en la letra g) del numeral 2.
 d) Las muestras deberán ser almacenadas a 4°C hasta que se realice el análisis virológico en el laboratorio, el cual deberá iniciarse dentro de las 24 horas posteriores al muestreo, siendo aceptable hasta 48 horas.
 e) Las muestras pueden ser combinadas como pools de no más de cinco peces/pool, para un peso total de 1.5 g.
+f) En el caso específico de la presentación clásica de Anemia Infecciosa del Salmón, el laboratorio que efectúa la visita inspectiva, deberá chequear registros y vigilar signos macroscópicos consistentes con el cuadro clásico de la Anemia Infecciosa del Salmón.
+De existir sospechas de la enfermedad, deberá continuarse con la búsqueda de signos anatomopatológicos y hemapatológicos y si la sospecha persiste, deberá realizarse una prueba conducente a la detección del virus, pudiendo ser éstas PCR o IFAT
 4. Procedimientos específicos para enfermedades bacterianas
 a) De preferencia se deberán enviar peces vivos, utilizando para ello recipientes herméticos y condiciones ambientales que permitan mantener vivos los ejemplares durante el tiempo que demore el traslado.
 b) Se deberá utilizar material estéril para la toma de muestras.
@@ -69,4 +78,4 @@ V. PROCEDIMIENTOS ANTE SOSPECHA FUNDADA DE EAR LISTA 1
 ANEXO
 Plan de inspección y muestreo para centros de cultivo de peces sometidos a vigilancia activa para EAR. (5% prevalencia y 95% de confianza)
 VER DIARIO OFICIAL DE 30.01.2003, PAGINA 6
-(1) Se incluyen en el número total de muestras (2) Las muestras deberán tomarse no antes de tres semanas posteriores al traslado de los peces desde agua dulce a salada
+(1) Se incluyen en el número total de muestras (2) Las muestras deberán tomarse no antes de tres semanas posteriores al traslado de los peces desde agua dulce a salada.
