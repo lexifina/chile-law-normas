@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Hijos y Amigos de Cautín", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de diciembre de 1983 y 02 de agosto de 1985, otorgadas ante los Notarios Públicos de Valparaíso, don Roberto Fuentes Hurtado y de Villa Alemana, don Trist n Sotomayor Bahamondes. respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
