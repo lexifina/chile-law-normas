@@ -1,7 +1,0 @@
-ESTABLECE AREAS DE MANEJO Y EXPLOTACION DE RECURSOS BENTONICOS PARA LA V REGION
-Núm. 886.- Santiago, 5 de diciembre de 1996.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5, de 1983; la Ley Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 355, de 1995, del Ministerio de Economía, Fomento y Reconstrucción; lo informado por el Departamento de Coordinación Pesquera de la Subsecretaría de Pesca en Memorándum Nº 434, de 28 de noviembre de 1996; por el Consejo Zonal de Pesca de la V a IX Regiones e Islas Oceánicas mediante Oficio Nº 38, del 26 de junio de 1996; por la Subsecretaría de Marina mediante Oficios S.S.M. Ord. Nº 12210/2367SSP, de 28 de agosto y SSM Ord. Nº 1221/3160SSP, de 18 de noviembre, ambos de 1996.
-Considerando:
-Que el artículo 48 letra d) establece la facultad y el procedimiento para establecer áreas, de manejo y explotación de recursos bentónicos.
-Que los informes técnicos de la Subsecretaría de Pesca y del Consejo Zonal de Pesca de la V a IX Regiones e Islas Oceánicas aprueban el establecimiento de siete áreas de manejo ubicadas en los sectores denominados El Quisco, Quintay, Los Molles y Papagayo, V Región.
-Que se ha consultado esta medida de administración a la Subsecretaría de Marina, de conformidad con lo dispuesto en el artículo 6º de D.S. Nº 355, de 1995, citado en visto.
-D e c r e t o:
