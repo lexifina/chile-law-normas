@@ -1,0 +1,1 @@
+Desígnase tercer subrogante del Director Regional de la VI Dirección Regional Rancagua, al señor Leonel Ceferino Tornero Requena, R.U.T. No. 2.356.286-3, Directivo grado 10°, Jefe Departamento Regional Jurídico de la expresada Dirección Regional.
