@@ -1,0 +1,1 @@
+Acéptase a contar desde la total tramitación de este decreto, las renuncias voluntarias que don Pedro Pizarro Baltz formula a sus cargos de Vicepresidente Ejecutivo de la Caja de Previsión de Empleados Particulares y Director General del Servicio de Seguro Social.
