@@ -1,0 +1,1 @@
+Tómese razón, transcríbase, comuníquese, publíquese y archívese.- Claudio Salcedo Alemparte, Secretario Regional Ministerial Vivienda y Urbanismo IV Región-Coquimbo.- Ruth Ponce Contreras, Ministro de Fe (S).
