@@ -1,0 +1,1 @@
+Artículo único.- Concédese permiso a don Fernando Castillo Castillo para ejecutar labores mineras en la covadera denominada Santa Rosa, Provincia y Comuna de Arica, Primera Región, cuyo Punto de Interés tiene las siguientes vistas U.T.M.: Norte a 7.000 Punta Blanca; Sur, a 10.000 m. Caleta Vitor: Este, a 2.000 m. Cerro Camaraca: Oeste, a 100 m. Oceano Pacífico.
