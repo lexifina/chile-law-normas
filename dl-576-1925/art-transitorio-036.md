@@ -1,0 +1,1 @@
+Art. 36. Despues de cinco años de promulgado este Decreto-Lei y siempre que se acumulen los fondos suficientes la Caja estará obligada a fundar y mantener el Asilo de Temperancia a que se refiere el Decreto-Lei número 1,055 de 6 de mayo de 1925.
