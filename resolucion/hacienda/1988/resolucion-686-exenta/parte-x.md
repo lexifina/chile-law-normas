@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Andres Antonio Pinto Fraser, Rut. 7.678.910-K, grado 10º EU., Nivel II del Escalafón de Jefaturas A y al Abogado señor Roberto Ariel Pinto Gutierrez, Rut. 7.732.283-3, grado 8º EU. Nivel II del Escalafón de Abogados, para que se desempeñen indistintamente como Abogado Provincial en todas las provincias que comprende la jurisdicción de la I Región.
