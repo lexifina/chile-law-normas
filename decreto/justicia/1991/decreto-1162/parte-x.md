@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Taller de Cooperación al Desarrollo", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 13 de marzo y 16 de septiembre de 1991, otorgadas ante los Notarios Públicos de Santiago, don Eduardo Pinto Peralta y doña Ximena Raquel Estay Penna, suplente del anterior, respectivamente.
