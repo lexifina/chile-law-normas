@@ -14,4 +14,4 @@ Monto Ahorro Mínimo: 20 U.F.
 Crédito Serviu : 100 U.F.
 Fecha acreditación ahorro: 28 de febrero de 2001
 Localización: Toda la Región
-Recursos disponibles: 103.600 U.F.
+Recursos disponibles: 140.000 U.F.
