@@ -1,0 +1,1 @@
+Modifícase el decreto Nº 1.071, de 10 de Noviembre de 1983, de este Ministerio, que nombró a las personas que conforman la nómina nacional de síndicos, en el sentido de que el nombre correcto de don Simón González de Grote, es Simón González de Groote, y no como se indicó en el decreto que mediante este acto se modifica.
