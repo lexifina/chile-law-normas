@@ -1,0 +1,1 @@
+1º Tratándose de viviendas básicas emplazadas en la Comuna de El Monte de la Región Metropolitana (Modalidad Serviu), el monto máximo del subsidio habitacional a que se refiere la letra b) del artículo 21 del D.S. Nº 62, (V. y U.), de 1984, ascenderá al equivalente a 188 Unidades de Fomento, siendo la diferencia, en que se incluye el ahorro, de cargo del beneficiario.
