@@ -1,0 +1,3 @@
+Artículo 12º.- Son avisos camineros los letreros de propaganda emplazados en terrenos particulares o en espacios públicos, visibles desde caminos públicos.
+En la zona urbana estos avisos se autorizar n de acuerdo al Capítulo IV de la presente Ordenanza.
+En todo caso, tanto dentro de la comuna como especificamente en la zona urbana, los avisos que se ubiquen a menos de 55,00 m. del eje de la panamericana (Ruta 5), o a menos de 30,00 m. desde el eje de la Carretera El Cobre, camino a Machalí o camino a Doñihue, deberán contar con el visto bueno previo de la Dirección de Vialidad (Reglamento especial para franja de protección).
