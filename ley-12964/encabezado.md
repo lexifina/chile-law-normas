@@ -1,0 +1,3 @@
+LIBERA DE TODO DERECHO, IMPUESTO O CONTRIBUCION, LA INTERNACION DE UNA AMBULANCIA, DESTINADA A LA CLINICA SANTA MARGARITA, DE SANTIAGO.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
