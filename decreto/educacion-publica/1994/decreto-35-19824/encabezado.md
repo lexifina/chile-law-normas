@@ -1,0 +1,3 @@
+DEROGA DECRETO N° 663 EXENTO, DE 1993
+Núm. 35 exento.- Santiago, 27 de Enero de 1994.- Visto: Lo dispuesto en las Leyes N°s 18.956 y 18.962, Decreto Supremo de Educación N° 2.039, de 1980; resolución N° 55, de 1992 y Dictamen N° 012962, de 1993, ambos de la Contraloría General de la República y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
