@@ -1,0 +1,3 @@
+MODIFICA DECRETO No. 320, DE 1981
+Núm. 149.- Santiago, 25 de Abril de 1986.- Visto: Lo solicitado por la Subsecretaría de Pesca; lo dispuesto en el DFL No. 34, de 1931, que legisla sobre la industria pesquera y sus derivados, cuyo texto refundido, coordinado y sistematizado fue fijado por DFL No. 5, de 1983; en el DS No. 320, de 1981, del Ministerio de Economía, Fomento y Reconstrucción que reglamenta las actividades de pesca deportiva, y Considerando: Que es necesario ajustar el período de pesca deportiva, que rige para la XI Región, teniendo presente el comportamiento de las especies salmonídeas de la zona,
+Decreto:
