@@ -1,0 +1,1 @@
+Artículo único: Los actos administrativos que aprueban planes y programas oficiales de estudio, de acuerdo al artículo 18 de la ley Nº 18.962, Orgánica Constitucional de Enseñanza, deberán publicase in extenso en edición oficial financiada por el Ministerio de Educación y en extracto en el Diario Oficial.
