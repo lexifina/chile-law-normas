@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el DS No. 132 (V. y U.), de 1990, en la siguiente forma:
+1.- Agrégase la siguiente frase al inciso tercero de su artículo 1°: "Lo dispuesto en este inciso y en el inciso anterior para los deudores pensionados, se aplicará también en los casos en que el pensionado sea el cónyuge del deudor y fuere dicho cónyuge quien estuviere sirviendo la deuda.".
+2.- Reemplázase en el artículo 10, la expresión "31 de Diciembre de 1990", por "21 de Enero de 1991". Por razones de urgencia, la Contraloría General de la República se sirvará tomar razón del presente decreto en el plazo de cinco días.
