@@ -1,0 +1,2 @@
+1º- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales El Oasis Limitada, de Santiago;
+2º- Apruébanse los estatutos de la citada cooperativa, en los términos en que da testimonio el documento privado protocolizado en el Registro del notario de Santiago don Enrique Morgan Torres, con fecha 9 de Febrero de 1970, y 3º- La Cooperativa de la referencia deberá iniciar sus operaciones sociales dentro del plazo de 90 días, contados desde la fecha del presente decreto.
