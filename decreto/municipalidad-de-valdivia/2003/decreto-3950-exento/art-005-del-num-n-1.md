@@ -1,0 +1,1 @@
+Artículo 5º: La Dirección de Obras Municipales cuando algún contribuyente solicite este tipo de patente, tendrá la obligación de verificar si el local que se desea implementar como supermercado reúne las condiciones señaladas en la presente Ordenanza. Solo una vez verificado el cumplimiento de estas exigencias se continuará adelante con la tramitación de la misma.
