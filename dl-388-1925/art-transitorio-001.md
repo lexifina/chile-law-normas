@@ -1,0 +1,1 @@
+Artículo transitorio.- Todas las reparticiones públicas entregarán al Depósito de Publicaciones Oficiales, las publicaciones oficiales que actualmente tuvieren y que el Presidente de la República determine.
