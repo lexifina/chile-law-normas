@@ -1,0 +1,1 @@
+ARTICULO UNICO. En las elecciones que se verifiquen desde el 7 de Marzo próximo, se usará en el territorio municipal de Temuco el ejemplar del rejistro electoral que conserva en su poder el notario conservador de bienes raices de ese departamento.
