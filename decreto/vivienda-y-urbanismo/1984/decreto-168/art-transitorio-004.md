@@ -1,0 +1,1 @@
+Artículo 4°.- Las modificaciones introducidas al Reglamento Especial de Viviendas Económicas por los decretos supremos N° 28 y N° 103 (V. y U.), de 1984, no serán aplicables a las viviendas para cuya construcción se hubiere llamado a licitación en propuesta pública con anterioridad al 5 de Abril de 1984, fecha de publicación del D.S. N° 28 (V. y U), de 1984.
