@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la casa ubicada en calle El Roble N°s 535 y 531 de la ciudad de San Carlos, Provincia de Ñuble, Región del Bío-Bío, inmueble en el que nació doña Violeta Parra Sandoval.
