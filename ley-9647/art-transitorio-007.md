@@ -1,0 +1,1 @@
+Artículo 7º. El personal que en razón de sus cargos y en virtud de otras leyes tuviere derecho a una remuneración total superior a la que le fija la presente ley podrá optar entre una u otra de dichas remuneraciones.
