@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. Nº 74, (V. y U.), de 1984, en el sentido de reemplazar en el inciso primero del artículo 8º la locución "y en uno de circulación regional, a lo menos", por la expresión "y, a lo menos, en un periódico de cada una de las regiones en que hubiere postulantes seleccionados.".
+Por razones de urgencia, la Contraloría General de la República tomará razón del presente decreto en el plazo de cinco días.
