@@ -1,0 +1,2 @@
+1°.- Prorrógase por un plazo de nueve meses a contar del 11 de agosto de 1996 y hasta el 10 de mayo de 1997, inclusive, la postergación selectiva de permisos de edificación para actividades no residenciales en el sector comprendido por todos los predios que enfrentan las calles Tegualda y Girardi, entre el límite sur de la comuna y la Avda. Santa Isabel.
+2°.- La presente Resolución deberá ser publicada en el Diario Oficial y en uno de los Diarios de mayor circulación de la Comuna.
