@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Sofía Ofelia Mendoza Sobarzo, 11 años y 9 meses servido en los siguientes períodos: Desde el 1º de Marzo de 1958 al 31 de Marzo de 1959: 1 año, 1 mes. Desde el 1º de Marzo de 1961 al 31 de Marzo de 1971: 10 años, 1 mes.- Desde el 1º de Enero de 1972 al 31 de Julio de 1972: 7 meses.
+Estos servicios se le reconocen como efectivamente servidos en su actual grado, para todos los efectos legales, incluso para el goce de trienios.
