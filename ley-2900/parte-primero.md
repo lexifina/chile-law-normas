@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Autorízase al Presidente de la República para invertir la cantidad de dieciseis mil pesos, oro de 18 peniques, en los gastos de fundicion, trasporte y colocacion del grupo escultórico que obsequiará el Gobierno de Chile al Palacio de Paz de La Haya.
