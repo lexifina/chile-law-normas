@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al señor Luis Enrique Gatica Silva (Lucho Gatica) por su indiscutida y exitosa trayectoria nacional e internacional en el campo de la música popular.
