@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Tiempo 2.000", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio la escritura pública de fecha 08 de marzo de 1991, otorgada ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
