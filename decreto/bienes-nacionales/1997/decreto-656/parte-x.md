@@ -1,0 +1,4 @@
+1º.- Modifícase y compleméntase el Decreto Supremo Nº 14, de fecha 24 de enero de 1996, del Ministerio de Bienes Nacionales, en el sentido que se agrega la cláusula que se individualiza más adelante y que quedará con el siguiente numerando:
+X.- Delégase, asimismo, en los Secretarios Regionales Ministeriales de Bienes Nacionales, todas las atribuciones que el artículo 9º de la Ley Nº 19.229, modificada por la Ley Nº 19.402, otorga al Ministerio de Bienes Nacionales, quedando expresamente facultados para dictar los actos administrativos que correspondan y suscribir las escrituras e instrumentos que fueren necesarios.
+2º.- Modifícase el decreto señalado anteriormente, además, en el sentido que la cláusula mencionada con el numerando X.-, quedará con el numerando XI.-.
+3º.- El presente decreto, formará parte integrante del que se modifica, para todos los efectos legales.
