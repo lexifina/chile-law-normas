@@ -1,0 +1,3 @@
+AUTORIZA A LA LINEA AEREA NACIONAL PARA CONTRATAR UN EMPRÉSTITO HASTA POR LA SUMA DE $ 25.000,000
+Por cuanto el Congrego Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
