@@ -1,0 +1,3 @@
+Y teniendo presente que el H. Congreso Nacional ha desechado las observaciones formuladas por el Presidente de la República al artículo transitorio del proyecto de ley que precede e insistido en su aprobación, de acuerdo con el artículo 54° de la Constitución Política del Estado, promúlguese y llévese a efecto como ley de la República.
+Santiago, veintinueve de Enero de mil novecientos setenta.- EDUARDO FREI MONTALVA.- Eduardo León Villarreal.- Andrés Donoso Larraín.- Patricio Rojas Saavedra.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Alvaro Covarrubias Bernales, Subsecretario de Previsión Social.
