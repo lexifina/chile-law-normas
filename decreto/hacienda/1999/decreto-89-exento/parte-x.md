@@ -1,0 +1,4 @@
+1.- Declárase Internacional el ''XIV Congreso Latinoamericano e Ibérico de Químicos Cosméticos & I.F.S.C.C. International Conference'', organizado por la Sociedad Chilena de Químicos Cosméticos, RUT 72.477.400-8, que se llevará a efecto entre los días 23 al 26 de mayo de 1999, ambas fechas inclusive.
+2.- Habilítanse como Recintos Feriales para el desarrollo del Congreso a que se refiere este decreto, los siguientes recintos del Hotel Sheraton San Cristóbal, ubicado en Avenida Santa María Nº 1742, Santiago:
+1.- El Salón San Cristóbal y el pasillo que se encuentra al frente y en torno a dicho Salón (Foyer 3), ubicados en el primer piso del mencionado hotel.
+2.- El pasillo que se encuentra al frente y en torno (Foyer 5) de los Salones Pedro de Valdivia, ubicados en el segundo piso del mencionado hotel.
