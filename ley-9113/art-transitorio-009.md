@@ -1,0 +1,1 @@
+Artículo 9.o La Corporación podrá destinar hasta la suma de $ 2.000.000 a la construcción de una escuela, o grupo escolar, en la ciudad de Calbuco, para lo cual podrá suscribir acciones de la Sociedad Constructora de Establecimientos Educacionales.
