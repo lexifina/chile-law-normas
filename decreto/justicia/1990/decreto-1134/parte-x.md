@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Regional para el Desarrollo Radio Oncológico", con domicilio en la Provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de Junio de 1989 y 31 de Julio de 1990, otorgadas ante los Notarios Públicos de Concepción, don Humberto Faundes Rivera, y don Gonzalo Rioseco Martínez, suplente del anterior, respectivamente.
