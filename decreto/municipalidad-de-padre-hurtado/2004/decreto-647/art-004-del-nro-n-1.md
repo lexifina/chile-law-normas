@@ -1,0 +1,4 @@
+Artículo 4º: Será de responsabilidad de la Secretaría Municipal certificar, previamente al otorgamiento de cada subvención, la inscripción en el Registro de la institución beneficiada en los términos ya señalados.
+Asimismo se requerirá la inscripción de las entidades donantes antes de la entrega del certificado respectivo que las haga acreedoras de beneficios tributarios.
+La contravención a lo dispuesto en el presente artículo dará lugar a las sanciones que corresponda, haciéndose efectiva la responsabilidad administrativa de los funcionarios encargados del Registro.
+Las instituciones que reciban subvenciones sin estar inscritas en este Registro deberán devolver los fondos recibidos, debidamente reajustados, más el interés máximo convencional vigente, aplicado desde la fecha de su recepción, hasta su devolución efectiva
