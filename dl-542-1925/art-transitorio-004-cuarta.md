@@ -1,0 +1,1 @@
+- Cuarta.- Antes del 13 de diciembre próximo, el Tribunal calificador cumplirá con la obligacion que impone la Disposicion Transitoria tercera de la Constitucion.
