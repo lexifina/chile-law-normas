@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República, por el término de dos meses, para invertir hasta la suma de ciento cincuenta mil pesos ($ 150,000) en pagar el mayor gasto que se ocasione en los diferentes servicios de los establecimientos penales.
