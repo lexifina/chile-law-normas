@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese por cuenta de la entidad interesada.- Por orden del Presidente de la República, Carlos Mladinic Alonso, Ministro de Agricultura.- Mariano Fernández Amunátegui, Ministro de Relaciones Exteriores (S).- Eduardo Aninat Ureta, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Jean Jacques Duhart Saurel, Subsecretario de Agricultura.
