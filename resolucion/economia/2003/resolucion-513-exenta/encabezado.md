@@ -1,0 +1,6 @@
+FIJA LA FORMA DE DISTRIBUCION DEL FONDO DE REVALORIZACION DEL CAPITAL PROPIO DE LAS COOPERATIVAS
+Núm. R.A. 513 exenta.- Santiago, 4 de diciembre de 2003.- Visto: Lo dispuesto en los incisos primero y tercero letra d) del artículo 132, de la Ley General de Cooperativas; en el artículo 17 Nº 1, letra e), del decreto ley Nº 824, de 1974; en el decreto con fuerza de ley Nº 1/3511, de 1981, del Ministerio de Economía, Fomento y Reconstrucción; y en la resolución Nº55, de 1992, de la Contraloría General de la República.
+Considerando:
+a) Las modificaciones introducidas a la Ley General de Cooperativas, contenida en el D.S. 502, de 1978, del Ministerio de Economía, Fomento y Reconstrucción, por la ley Nº 19.832, de 2002, de este mismo Ministerio, especialmente en lo que dice relación a la forma de determinar la participación de los socios en el patrimonio de las cooperativas;
+b) La necesidad de contar con una base sólida para calcular el valor de las cuotas de participación, a que se alude en el tercer inciso del artículo 25 de la Ley General de Cooperativas;
+c) La necesidad de regularizar la situación de un importante número de cooperativas, que no han dado cumplimiento a las normas que regulan la distribución de capital propio, contenidas en la resolución exenta Nº 142, de 1985, de este Departamento, Resuelvo:
