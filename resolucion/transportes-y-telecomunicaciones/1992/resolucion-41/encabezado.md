@@ -1,0 +1,2 @@
+FIJA VIAS PARA LA CIRCULACION DE VEHICULOS QUE PRESENTEN SERVICIOS RURAL EN COMUNA DE MULCHEN Núm. 41 exenta.- Concepción, 09 de Diciembre de 1992.- Visto: lo dispuesto en el D.S. N° 212, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, la Ley N° 18.696, el Oficio N° 0648 del 22 de Julio de 1992, del Sr. Alcalde de la I. Municipalidad de Mulchén, el Oficio N° 968 del 08 de Noviembre de 1992, de la Prefectura de Carabineros de Bío Bío, Los Angeles:
+Resuelvo:
