@@ -1,0 +1,1 @@
+Don Nicolas de Echeverría será reconocido por uno de los mejores republicanos amantes de la libertad e independencia de su pais por su ofrenda de cien pesos, que equivale a una de las mayores sumas de otros donantes, por constar al Gobierno el estado de su escasa fortuna. Dénsele a su nombre las gracias por el Ministerio de Hacienda.
