@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, al soldado inválido absoluto de la guerra contra el Perú i Bolivia don Juan Portilla, el derecho a disfrutar de la pension de invalidez que corresponde al empleo de sarjento primero.
