@@ -1,0 +1,1 @@
+Fíjase las 00:00 horas del día 26 de octubre de 2002 como la fecha de puesta en marcha de los servicios de transporte público remunerado de pasajeros correspondiente a la Licitación de Concepción 2001, cuyos contratos de concesión fueron aprobados por la resolución exenta Nº 1007, de 14 de octubre de 2002, del Ministerio de Transportes y Telecomunicaciones, citada en los Vistos.
