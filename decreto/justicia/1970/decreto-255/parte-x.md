@@ -1,0 +1,4 @@
+1º- Concédese personalidad jurídica a la corporación denominada "CLUB DE SUBOFICIALES EN RETIRO DE LA DEFENSA NACIONAL DE SAN BERNARDO "GENERAL SAN MARTIN", con domicilio en San Bernardo.
+2º- Apruébase los estatutos por los cuales se ha de regir la citada corporación, en los términos en que dan testimonio las escrituras públicas de fechas veintitrés de Junio de mil novecientos sesenta y nueve, otorgada ante el Notario de San Bernardo, don Hugo Guerra Baeza, y dieciséis de Enero de mil novecientos setenta, otorgada ante la Notario Suplente del mencionado funcionario doña Graciela Latorre Ceballos.
+3º- Declárase que queda permitido el expendio de bebidas alcohólicas en la sede social de la mencionada corporación, únicamente a los socios.
+Tómese razón, comuníquese y publíquese.- POR ORDEN DEL PRESIDENTE, GUSTAVO LAGOS MATUS.
