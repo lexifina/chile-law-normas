@@ -1,0 +1,2 @@
+ARTICULO 16.- En materia de adosamientos, se observarán las normas que contempla la Ordenanza General de Construcciones y Urbanización.
+En los casos en que en un mismo medianero se consulte una situación de adosamiento, existiendo ya una de pareo, y/o continuidad, para el cálculo del porcentaje máximo del 30% de adosamiento, se descontará del deslinde común, el tramo correspondiente ocupado por la edificación pareada y/o continua.
