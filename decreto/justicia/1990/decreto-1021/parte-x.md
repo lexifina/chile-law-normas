@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Socorros Mutuos, Miramar Sur-Este", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 2.896, con fecha 22 de noviembre de 1989 y la escritura pública otorgada con fecha 24 de abril de 1990, ambos ante el Notario Público de Antofagasta, don Vicente E. Castillo Fernández.
