@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase, publíquese en el Diario Oficial, infórmese a la Intendencia Regional de la IV Región y Archívese.- Beltrán Aguirre Galleguillos, Alcalde.- Mario Pérez Rojas, Secretario.
