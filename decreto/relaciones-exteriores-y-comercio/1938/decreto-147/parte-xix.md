@@ -1,0 +1,2 @@
+Artículo XIX
+El presente Convenio será ratificado y sus ratificaciones se canjearán en La Habana dentro del más breve término. Regirá por el plazo de un año contado desde la fecha del canje de las ratificaciones y se entenderá prorrogado por vía de tácita reconducción por períodos de un año, si no fuere, denunciado por una de las Altas Partes Contratantes con seis meses, a lo menos, de anterioridad al término de su vigencia.
