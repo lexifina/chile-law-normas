@@ -1,0 +1,2 @@
+Artículos transitorios (ARTS. 1-5) ARTICULO 1° Los procesos administrativos iniciados hasta el día 31 de agosto de 1978, inclusive, continuarán substanciándose hasta su término definitivo por las disposiciones contenidas en el decreto con fuerza de ley 338, de 1960, y sus modificaciones posteriores.
+Igual procedimiento de adoptará respecto de los precesos iniciados entre el 1° de septiembre de 1978 y la fecha de publicación del presente Reglamento.
