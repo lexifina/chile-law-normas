@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación David Trumbull", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de septiembre de 2002 y 12 de agosto de 2003, ambas otorgadas en la Notaría Pública de Santiago, de don Osvaldo Pereira González.
