@@ -1,0 +1,4 @@
+ESTABLECE ENTRADA EN VIGENCIA DE NORMATIVA QUE INDICA
+Núm. 553 exenta.- Santiago, 27 de abril de 2004.- Vistos: Lo dispuesto en el artículo 3º de la ley Nº 18.696, en relación con la ley Nº 18.059; el artículo 56 de la ley Nº 18.290, de Tránsito; el decreto con fuerza de ley Nº 279 de 1960; el decreto con fuerza de ley Nº 343, de 1953; el decreto supremo Nº 122, de 1991, modificado por el decreto supremo Nº 170, de 2003, ambos del Ministerio de Transportes y Telecomunicaciones, y; las demás normas pertinentes;
+Considerando: Que actualmente se encuentra en pleno desarrollo el proceso de Licitación Pública de Uso de Vías de la Ciudad de Santiago para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Mediante Buses, denominada Licitación Transantiago 2003, el cual contempla la incorporación de buses de nuevas tecnologías para la prestación de servicios de transporte en la Región Metropolitana,
+Resuelvo:
