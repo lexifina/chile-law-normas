@@ -1,0 +1,4 @@
+1.- Desígnase en el Ministerio de Salud, al Dr. Aníbal Scarella Calandroni, RUN. 2.118.633-3, en el cargo de Secretario Regional Ministerial de Salud de la V Región, grado 4° EUS., 40% de asignación de responsabilidad superior y 80% de asignación profesional, en calidad de Titular, a contar del 30 de Mayo de 1990.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de la presente resolución.
+3.- Con la presente designación el Dr. Scarella Calandroni, conserva el cargo de Jefe de Servicio Clínico 33 horas semanales, que sirve en calidad de Titular en el Servicio de Salud Valparaíso San Antonio.
+4.- Impútese el gasto que irrogue el presente nombramiento a los Item respectivos del Sub Título 21, gastos en personal del Presupuesto del Ministerio de Salud.
