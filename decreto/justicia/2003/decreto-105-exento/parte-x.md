@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Voz del Calvario", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de mayo de 1999, 13 de octubre de 2000 y 20 de junio de 2002, otorgadas en las Notarías Públicas de Quilpué, de don Martín Borger Ferrari, la primera, de Santiago de don Clovis Toro Campos, la segunda, y de don Rubén Galecio Gómez, la tercera.
