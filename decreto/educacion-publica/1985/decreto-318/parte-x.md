@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período de dos años el nombramiento del Capitán de Navío, señor Raúl Monsalve Poblete, como representante de la Armada de Chile, ante el Consejo de Calificación Cinematográfica.
