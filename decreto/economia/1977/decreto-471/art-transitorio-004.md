@@ -1,0 +1,1 @@
+Artículo 4º.- El personal del ex Consejo Nacional de Comercio Exterior que pasó a depender de la ex Comisión de Cambios Internacionales conservará su antigüedad y emolumentos para todos los efectos legales. A estos funcionarios les serán aplicables las disposiciones del artículo 58º de la ley 7.295.
