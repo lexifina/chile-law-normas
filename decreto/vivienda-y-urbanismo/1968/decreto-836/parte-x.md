@@ -1,0 +1,2 @@
+1º.- Aplícase a la Corporación de la Vivienda, la Corporación de Servicios Habitacionales, la Corporación de Mejoramiento Urbano, y la Caja Central de Ahorros y Préstamos, lo dispuesto en el artículo 5.o, letra g) de la ley Nº 15.840, sobre organización y atribuciones del Ministerio de Obras Públicas y Transporte.
+2º.- Aplícase a las instituciones señaladas en el número anterior, lo dispuesto en el decreto supremo N.o 534, de 1965, del Ministerio de Obras Públicas y Transportes, sobre Reglamento de Viáticos.
