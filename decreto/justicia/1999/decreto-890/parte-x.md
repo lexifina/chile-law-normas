@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Estudios de la Educación Superior'', que podrá usar también el nombre de ''CEDES'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 29 de septiembre de 1998 y 12 de marzo de 1999, ambas otorgadas ante el notario público de Santiago, don Fernando Opazo Larraín.
