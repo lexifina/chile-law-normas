@@ -1,0 +1,6 @@
+Artículo único.- Reemplázanse los artículos 55 (64), 56 (65), 57 (66) i 58 (67) de la Constitucion Política, por los siguientes:
+Art. 55 (64). El nombramiento de electores se hará por departamentos noventa dias ántes de aquél en que espire la presidencia. Las calidades de los electores son las mismas que se requieren para ser Diputado.
+Art. 56 (65). Los electores reunidos cincuenta dias despues de aquél en que hayan sido nombrados procederán a la eleccion de Presidente, conforme a la Lei Jeneral de Elecciones.
+Art. 57 (66). Las mesas electorales formarán dos listas de todos los individuos que resultaren elejidos i despues de firmada por todos los electores, las remitirán firmadas i selladas, una al Cabildo de la capital de la Provincia, en cuyo archivo quedará depositada i cerrada i la otra al Senado.
+Art. 58 (67). Veinte dias ántes de aquél en que espire la presidencia se abrirán i leerán dichas listas en sesion pública de las dos Cámaras reunidas, que se celebrará en la Sala del Senado, a las dos de la tarde, haciendo de Presidente el que lo sea del Senado, i se procederá al escrutinio i en caso necesario a rectificar la eleccion.
+Si por cualquiera causa no terminasen estos actos en la fecha indicada, continuarán en los dias siguientes, constituyéndose el Congreso en sesion permanente.

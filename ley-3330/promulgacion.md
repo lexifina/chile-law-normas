@@ -1,0 +1,2 @@
+I por cuanto, oido el Consejo de Estado, he tenido a bien aprobarlo i sancionarlo; por tanto, promúlguese i llévese a efecto como lei de la República, publíquese i anúnciese al pais, que en conformidad al inciso 6.° del art. 158 (167) de la Constitución Política, el Congreso que se va a elejir tiene el encargo de aceptar i ratificar las reformas propuestas.
+Santiago, a treinta de Noviembre de mil novecientos diecisiete.- JUAN LUIS SANFUENTES.- Eliodoro Yáñez.
