@@ -1,0 +1,3 @@
+INTRODUCE MODIFICACIONES EN ORDENANZA N° 1, SOBRE DERECHOS MUNICIPALES POR PERMISOS, CONCESIONES Y SERVICIOS
+Núm. 347 exento.- Pedro Aguirre Cerda, 27 de mayo de 1996.- Vistos: Estos antecedentes: El D.F.L. N° 34-18.992, publicado en el Diario Oficial del 2 de julio de 1991; Memorándum N° 176/96 de Dirección Jurídica; Acuerdo N° 714/1996 adoptado por el Honorable Concejo Municipal Sesión Ordinaria N° 8 de fecha 11 de abril de 1996, Resolución N° 55 de 1992 de la Contraloría General de la República; y las atribuciones que me confiere la ley N° 18.695 Orgánica Constitucional de Municipalidades y sus modificaciones, cuyo texto refundido fue aprobado por Decreto Supremo N° 662, publicado en el Diario Oficial del 27 de agosto de 1992;
+D e c r e t o:
