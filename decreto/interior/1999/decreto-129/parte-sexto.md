@@ -1,0 +1,1 @@
+Artículo sexto: La pensión de Gracia que se concede a la menor María Priscilla Sanhueza Villegas, se pagará hasta los 18 ó 23 años, siendo requisito indispensable para su cobro, que al comienzo de cada año lectivo acredite ser alumna regular de un plantel educacional.
