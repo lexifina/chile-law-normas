@@ -1,7 +1,7 @@
 1º.- Convócase a los Municipios, Corporaciones, Cooperativas, Fundaciones y Entidades Prestadoras de Servicios de Asistencia Técnica que actúan como entidades organizadoras para participar en el llamado año 2003 del Fondo Concursable para Proyectos Habitacionales Solidarios.
 2º.- Condiciones del llamado 1º año 2003:
 a) Podrán participar los proyectos que hayan sido ingresados al Banco de Proyectos hasta el 04.04.2003.
-b) Los grupos con proyectos ingresados al 04.04.2003 que dispongan de certificados de Precalificación Definitiva o Precalificación Condicionada deberán ratificar su postulación hasta el 30 de mayo de 2003.
+b) Los grupos con proyectos ingresados al 04.04.2003 que dispongan de certificados de Precalificación Definitiva o Precalificación Condicionada deberán ratificar su postulación hasta el 17 de junio de 2003.
 c) El puntaje máximo de Corte Promedio de Ficha CAS II del grupo podrá ser igual o inferior a 527 puntos.
 d) Criterios de Selección.
 Criterios de puntaje Valor
