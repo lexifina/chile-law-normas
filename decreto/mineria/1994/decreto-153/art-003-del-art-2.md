@@ -1,0 +1,9 @@
+ARTICULO II Declaraciones y Títulos
+2.1. Capacidad de los Participantes. Cada uno de los Participantes declara y garantiza lo siguiente:
+(a) que es una empresa o sociedad debidamente constituida y vigente en el Estado en que fue constituida y que está autorizada para hacer negocios y está vigente en aquellos Estados donde sea necesario con el fin de realizar los objetivos de este Contrato;
+(b) que tiene la autorización para celebrar y llevar a cabo este Contrato y todas las transacciones que aquí se contemplan, y que se han tomado todas las otras acciones que se necesitan para autorizarla a celebrar y llevar a cabo este Contrato.
+(c) que no infringirá ningún otro acuerdo o arreglo al celebrar este Contrato.
+(d) que este Contrato ha sido debidamente suscrito y otorgado por ella y es válido y que la obliga de acuerdo con sus términos.
+2.2. Declaraciones.
+Codelco declara que es titular exclusivo de las Propiedades señaladas en la sección 1.16, las que se encuentran libres de gravámenes, prohibiciones y embargos y que a su mejor juicio no tiene conocimiento de actos u omisiones que pudieren tener efectos adversos a la capacidad de Santa Fe para explorar y desarrollar las referidas Propiedades Mineras.
+Las Partes declaran saber que es indispensable para el desarrollo del Proyecto que Codelco realice sus mejores esfuerzos para lograr que sus concesiones mineras contiguas a las Propiedades Mineras, como así también las del dominio de terceros, o los demás derechos que puedan relacionarse con el desarrollo del proyecto, se pongan a disposición de Santa Fe o de la sociedad que se promete formar según el Artículo VIII. En este sentido, Codelco procurará que se otorguen las facilidades para utilizar derechos superficiales, derechos de agua u otros necesarios para el desarrollo del Proyecto, como así también otorgará su consentimiento para la constitución de servidumbres que puedan ser necesarias para el mismo objeto.

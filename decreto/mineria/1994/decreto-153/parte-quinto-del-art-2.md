@@ -1,0 +1,1 @@
+Artículo Quinto: El interés social se divide en ... acciones sin valor nominal, las cuales se encuentran totalmente suscritas y pagadas, y que se encuentran totalmente distribuidas entre los accionistas. El monto del capital social podrá ser aumentado o disminuido en junta de accionistas.
