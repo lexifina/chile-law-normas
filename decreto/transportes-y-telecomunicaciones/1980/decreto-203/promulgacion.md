@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército. Presidente de la República.- Caupolicán Bolsset Mujica, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.- José Luis. Federici Rojas, Ministro de Economía, Fomento y Reconstrucción.
+Lo que Transcribo a Ud. para su conocimiento - Saluda atentamente a Ud.- Héctor Hernández Lezana, Subsecretario de Telecomunicaciones Subrogante.
