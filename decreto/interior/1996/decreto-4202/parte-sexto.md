@@ -1,0 +1,1 @@
+Artículo sexto: Déjase establecido que en el transporte aéreo referido en el presente decreto se trasladarán las ayudas al país dañado, de la Cruz Roja Chilena y de la comunidad peruana residente, consistentes en ropa, leche en polvo y elementos varios.
