@@ -1,0 +1,3 @@
+AUTORIZA AL GERENTE GENERAL DE LA EMPRESA PORTUARIA DE CHILE PARA OTORGAR CONCESION DE USO SOBRE INMUEBLE EN RECINTOS DE LA ADMINISTRACION DEL PUERTO DE IQUIQUE
+Núm. 97 exento.- Santiago, 1 de abril de 1998.- Vistos: Lo dispuesto en el artículo 8 inciso 2º del D.F.L. Nº290, de 1960, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. (TT. y TT.) Nº91, de 1978; las modificaciones incorporadas por la ley Nº19.542; lo previsto en el artículo primero Nº80 del D.S. Nº654 (I), de 17 de mayo de 1994; lo dispuesto en la resolución Nº520, de 1996, de la Contraloría General de la República, y lo previsto en el artículo 32 Nº 8 de la Constitución Política de la República,
+D e c r e t o:
