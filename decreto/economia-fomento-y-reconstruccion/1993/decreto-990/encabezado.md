@@ -1,0 +1,3 @@
+BASES ADMINISTRATIVAS DE SUBASTA DE PERMISOS EXTRAORDINARIOS DEL RECURSO LANGOSTINO COLORADO Núm. 990.- Valparaíso, 30 de Noviembre de 1993.- Visto: Lo informado por el Departamento de Pesquería de esta Subsecretaría; la Ley N° 18.892, y sus modificaciones; el D.F.L. N° 5, de 1983; los D.S. N° 92, de 1992 y N° 655, de 1993, ambos del Ministerio de Economía, Fomento y Reconstrucción;
+Considerando: Que el reglamento de subasta de permisos extraordinarios de pesca del recurso Langostino colorado establece que deben dictarse las Bases Administrativas de la Subasta, con el propósito de fijar las normas que regirán el proceso de adjudicación de los derechos de captura emanados de estos permisos extraordinarios.
+Resuelvo:
