@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza la inversion de la cantidad de seis mil setecientos pesos ($ 6,700), para pagar la impresion del informe i proyectos presentados por la Comision nombrada por la Cámara de Diputados para estudiar las necesidades de las provincias de Tarapacá i Antofagasta i para atender a otros gastos orijinados por ella.
