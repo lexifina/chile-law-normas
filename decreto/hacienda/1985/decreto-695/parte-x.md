@@ -1,0 +1,2 @@
+1.- Agrégase en el No. 2 del decreto supremo de Hacienda No. 1.009 del 13 de Diciembre de 1978, publicado en el Diario Oficial del día 23 de ese mismo mes y año, la siguiente frase, entre las expresiones "bienes en general", y "operaciones a futuro": "compraventa de gas natural o de otros hidrocarburos para su transformación en otro u otros productos".
+2.- La norma anterior regirá mientras se encuentre vigente la renovación de las disposiciones del decreto supremo 1.009.
