@@ -1,0 +1,4 @@
+LEY NUM. 19.879
+REGULA APLICACION DE NORMAS SOBRE ENDEUDAMIENTO EXCESIVO A FINANCIAMIENTOS DE PROYECTOS Y OTRAS MATERIAS TRIBUTARIAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
