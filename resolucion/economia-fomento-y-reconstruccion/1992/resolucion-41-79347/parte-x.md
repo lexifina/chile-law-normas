@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Servicios de Agua Potable La Puntilla Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contiene en el acta constitutiva protocolizada al final de los Registros de don Eugenio Camus Mesa, Notario Público de Puente Alto, bajo el No. 582, con fecha 18 de Febrero de 1992.
