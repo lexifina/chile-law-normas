@@ -1,0 +1,1 @@
+Artículo único.- Abónase, por gracia, al teniente-administrador de las aduanas de Penco i Lirquen, don Félix A. Valladares, para los efectos de su jubilacion, el tiempo que sirvió como subdelegado marítimo de Penco, de Dichato i de Lirquen i los seis años i diez meses que estuvo separado del servicio, con motivo de los sucesos políticos de 1891.
