@@ -1,0 +1,1 @@
+Artículo único: Prorrógase la vigencia de las exigencias establecidas en el artículo primero del D. exento Nº 480 de 1998 del Ministerio de Economía, Fomento y Reconstrucción, desde el 1º de mayo hasta el 31 de agosto de 1999, ambas fechas inclusive.
