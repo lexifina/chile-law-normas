@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase a la Tesorería General de la República como Agente Fiscal, para los efectos de abrir y mantener una Cuenta Especial en moneda extranjera en el Banco Central de Chile, necesaria para llevar a cabo esta asistencia financiera.
