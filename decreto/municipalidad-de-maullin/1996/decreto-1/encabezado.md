@@ -1,0 +1,2 @@
+DICTA ORDENANZA SOBRE COBRO DE SERVICIO DOMICILIARIO POR EXTRACCION DE BASURA Y EXENCIONES
+Núm. 1.- Maullín a 28 de junio de 1996.- Vistos: El Artículo N° 2 de la Ley N° 19.388, publicada en el Diario Oficial del 30 de mayo de 1995, el acuerdo de fecha 28 de junio de 1996 del Concejo Municipal y en ejercicio de las atribuciones que me confiere la Ley N° 18.695, Orgánica Constitucional de Municipalidades, dicto lo siguiente:

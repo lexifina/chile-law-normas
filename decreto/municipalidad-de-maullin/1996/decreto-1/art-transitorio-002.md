@@ -1,0 +1,1 @@
+Artículo 2.- Los interesados en acogerse a las exenciones que se contemplan en el Art. 16 de la presente Ordenanza, deberán solicitarlo antes del 30 de septiembre de 1996, para efecto de los pagos de la tercera y cuarta cuota del presente año.

@@ -1,0 +1,1 @@
+Artículo 3.- El monto de los derechos a cobrar en el segundo semestre de 1996 será aquel que se informó al Servicio de Impuestos Internos al 15 de noviembre de 1995, debidamente actualizado en conformidad a la variación experimentada en el Indice de Precios al Consumidor.
