@@ -1,0 +1,2 @@
+Agrégase a continuación del párrafo final del Resuelvo 2 de la resolución exenta N° 84 de 22 de marzo de 2001, lo siguiente:
+", excepto festivos, de lunes a viernes, entre las 22:30 y las 06:00 horas y en el horario comprendido entre las 16:00 horas del día sábado y las 06:00 horas del lunes siguiente, períodos durante los cuales podrán circular por la vía segregada de la Alameda sin encontrarse sujetos a la limitación indicada precedentemente"·
