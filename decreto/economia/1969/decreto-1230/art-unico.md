@@ -1,0 +1,1 @@
+Artículo único: Declárase que las cooperativas, las federaciones, uniones, confederaciones y sociedades auxiliares de cooperativas, cualesquiera sean las actividades a que legalmente se dediquen, no están afectas a la obligación de inscribirse en el Registro Nacional de Comerciantes Establecidos de Chile.
