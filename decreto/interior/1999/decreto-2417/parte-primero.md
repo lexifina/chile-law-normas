@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a cada una de las siguientes personas: Francisco Rolando Núñez Jorquera, Rut. 3.396.777-2; René Humberto Vega Benítez, Rut. 5.594.220-K; una pensión equivalente a uno y cuarto ingreso mínimo mensual.
