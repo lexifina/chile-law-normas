@@ -1,0 +1,1 @@
+Anótese, comuníquese y notifíquese.- Por orden del Director Nacional, Tomás Bravo Cuervo, Director Regional. Lo que transcribo a Ud. para su conocimiento y demás fines.- Mireya Pérez Rodríguez, Secretario Regional.
