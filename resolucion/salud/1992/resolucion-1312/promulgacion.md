@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, regístrese y publíquese.- Dr. Ernesto Behnke Gutiérrez, Director Servicio de Salud Metropolitano Sur Oriente. Transcrito fielmente.- Rosa Baeza Rojas, Ministro de Fe.
