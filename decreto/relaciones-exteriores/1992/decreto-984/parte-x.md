@@ -1,0 +1,1 @@
+1. Desígnase, en calidad de subrogante por 04 días, a contar del 30 de agosto y hasta el 02 de septiembre de 1992, para que reemplace al Ministro de Relaciones Exteriores don Enrique Silva Cimma, a don Patricio Enrique Rojas Saavedra, Ministro de Defensa Nacional.
