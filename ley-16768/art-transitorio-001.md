@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-3} Artículo 1.o- Autorízase al Presidente de la República para refundir en un solo texto el DFL. N.o 213, de 1953, y sus modificaciones, inclusive las de la presente ley, debiendo darle número de ley.
