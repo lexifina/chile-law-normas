@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 3°, 45°, 46° y 50° del estatuto de la Junta de Vecinos "Las Quilas", Unidad Vecinal 12, comuna de San Ignacio, aprobado por Decreto Supremo de Interior 1.663, de 16 de noviembre de 1971, Diario Oficial 28.114, de 1971, expediente 5069, VIII Región.
