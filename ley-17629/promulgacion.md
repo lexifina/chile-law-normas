@@ -1,0 +1,2 @@
+Y por cuanto el Congreso Nacional ha aprobado las observaciones del Presidente de la República, con excepción de la que se efectuó al inciso primero del artículo 1, en conformidad al artículo 54 de la Constitución Política del Estado,publíquese y llévese a efecto como ley de la República.
+SANTIAGO, veintitrés de Febrero de mil novecientos setenta y dos.- SALVADOR ALLENDE GOSSENS.- MANUEL SANHUEZA CRUZ.- Lo digo a U. para su conocimiento.- Dios guarde a U.- José Antonio Viera Gallo, Subsecretario de Justicia.
