@@ -1,0 +1,1 @@
+Por resolución exenta de Educación Nº 4.076 de 6 de mayo de 1999, se han aprobado plan de estudio para Primer Año de Educación Media y programas de estudio para los Subsectores (asignaturas) que se indican al Colegio Isabel La Católica de Santiago, Región Metropolitana.-
