@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Arreglo Administrativo para la Aplicación del Acuerdo en Materia de Seguridad Social, suscrito entre el Gobierno de la República de Chile y el Gobierno de Quebec el 21 de febrero de 1997; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
