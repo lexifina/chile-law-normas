@@ -1,0 +1,1 @@
+Art. 18º Los cargos de: Directivos adscritos a la Ley 15.076 de Jefaturas Clínicas y de Unidades de Apoyo, se proveerán mediante concurso. Los cargos de exclusiva confianza se proveerán por libre designación, o por concurso, cuando la autoridad del Servicio de Salud así lo determine.
