@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural ''Gabriela Mistral'' en grado de ''Gran Oficial'' al artista británico Sting (Gordon Sumner), por su indiscutible aporte a la cultura universal y su permanente contribución a la defensa de los derechos de las personas.
