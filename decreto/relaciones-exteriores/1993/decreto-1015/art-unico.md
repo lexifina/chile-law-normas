@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo sobre Otorgamiento de un Financiamiento Mixto y sus Anexos I y II, suscrito entre el Gobierno de la República de Chile y el Gobierno de la Confederación Suiza el 26 de noviembre de 1990; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
