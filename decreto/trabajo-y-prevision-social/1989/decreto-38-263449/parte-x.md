@@ -1,0 +1,1 @@
+Fusiónase a contar del 1º de abril de 1989 en el Instituto de Normalización Previsional creado por el D.L. Nº 3.502, de 1980, la Sección de Retiro de los Empleados de la Sociedad Mauricio Hochschild y Cía. Ltda.
