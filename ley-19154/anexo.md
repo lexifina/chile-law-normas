@@ -1,0 +1,5 @@
+TRIBUNAL CONSTITUCIONAL Proyecto de ley que modifica diversos cuerpos legales relativos a la Administración del Estado El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de la constitucionalidad del artículo 1° y el N° 9 del artículo 2°, y que por sentencia de 16 de julio de 1992, declaró:
+1. Que la disposición contenida en el artículo 1° del proyecto remitido, es constitucional.
+2. Que la disposición contenida en el inciso primero del artículo 20 transitorio, agregado por el N° 9 del artículo 2°, es constitucional en cuanto hace no aplicable el artículo 48 de la Ley N° 18.575 para los efectos indicados en la misma norma.
+3. Que no corresponde pronunciarse a este Tribunal sobre las demás disposiciones contenidas en el N° 9 del artículo 2° del proyecto, por versar sobre materias que no son propias de ley orgánica constitucional, sino de ley común.
+Santiago, julio 21 de 1992.- Rafael Larraín Cruz, Secretario.
