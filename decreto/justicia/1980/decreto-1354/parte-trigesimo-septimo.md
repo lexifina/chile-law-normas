@@ -1,0 +1,1 @@
+Artículo Trigésimo Séptimo: En el cumplimiento de sus funciones el Tribunal de Disciplina estará facultado para aplicar las sanciones que establece el artículo 9° en la forma que señala dicho artículo.

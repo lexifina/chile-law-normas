@@ -1,0 +1,1 @@
+Artículo Primero: El Directorio Provisorio y el Primero Definitivo serán designados de entre los socios constituyentes por el Intendente de la Región ......................., mientras se encuentren vigentes las disposiciones del decreto ley N° 349, de 1974 y sus modificaciones.

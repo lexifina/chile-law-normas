@@ -1,0 +1,1 @@
+Artículo Vigésimo Noveno: El Vicepresidente debe colaborar permanentemente con el Presidente en todas las materias que a éste le son propias. En caso de ausencia o imposibilidad transitoria, el Presidente será subrogado por el Vicepresidente, el que tendrá en tal caso todas las obligaciones y atribuciones que corresponden al Presidente.
