@@ -1,0 +1,4 @@
+MODIFICA Y DEFINE NUEVA VIGENCIA DE LA RESOLUCION NUMERO 3.707 EXENTA, DE 1994, QUE DISPONE CAMBIO DE SUJETO DE DERECHO DEL IVA EN LOS PRODUCTOS SILVESTRES Núm. 4.181 exenta.- Santiago, 30 de agosto de 1996.- Vistos: Las facultades que me otorgan los artículos 6°, letra A), N° 1, y los artículos 87° y 88° del Código Tributario, contenido en el artículo 1° del D.L. N° 830 de 1974, y lo dispuesto en los artículos 2° y 3° del D.L. N° 825, sobre Impuesto a las Ventas y Servicios, y C o n s i d e r a n d o:
+1.- Que, por razones de buen servicio se hace necesario prorrogar la vigencia de la Resolución N° Ex.
+3.707, de 1994, que dispuso el cambio de sujeto de derecho del IVA al adquirente en las ventas de productos silvestres que indica y durante el período que señala, y modificar los resolutivos N° 5 y 7 conforme a instrucciones impartidas en Circular N° 48 de 23 de agosto de 1996.
+Se resuelve:
