@@ -1,0 +1,1 @@
+Artículo 15º.- Durante la permanencia ''en puerto'', las naves o artefactos navales deberán mantener a bordo como guardia de seguridad un porcentaje de su dotación mínima de seguridad que comprenda un número suficiente de personal idóneo, que le permita reaccionar en situaciones de emergencia y que incluya personal de oficiales y tripulantes, de cubierta y de máquina.
