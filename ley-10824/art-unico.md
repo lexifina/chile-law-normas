@@ -1,0 +1,2 @@
+Artículo único. Reconócese por gracia y para todos los efectos legales, el tiempo ininterrumpidamente servido por don Manuel Cuevas Carrasco como mayordomo de la Embajada de Chile en Francia, desde el 1.o de Enero de 1930 hasta que se retire del cargo o presente solicitud de jubilación.
+El mayor gasto que importe esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
