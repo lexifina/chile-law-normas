@@ -1,0 +1,1 @@
+Artículo 1º. El presente Reglamento establece las condiciones y el procedimiento que se aplicará en los llamados a licitación pública y privada referentes a estudios, proyectos, servicios y adquisiciones y a los respectivos contratos.
