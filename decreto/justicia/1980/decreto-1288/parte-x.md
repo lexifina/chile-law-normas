@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha introducido a sus estatutos la entidad denominada "Instituto de Investigaciones Agropecuarias", con domicilio en el Area Metropolitana de Santiago, Región Metropolitana y personalidad jurídica concedida por decreto supremo N° 1.093, de 8 de Abril de 1964, en las términos de que da testimonio la escritura pública de fecha 4 de Agosto de 1980, otorgada ante el notario público de Santiago, don Jaime Morandé Orrego.
+2.- Declárase que en conformidad a sus estatutos, la entidad puede también actuar bajo la sigla "INIA".
