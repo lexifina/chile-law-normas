@@ -1,0 +1,1 @@
+Este tribunal como todo el comercio ha visto con placer la última ampliacion del decreto de seis de Julio último, y mirando desde luego en ella una prueba del decidido empeño, con que procura el Gobierno el fomento del comercio no puede menos, que tributarles su mas cordial gratitud, por sí y a nombre del comercio en jeneral.
