@@ -1,0 +1,1 @@
+ARTICULO 31°: La Dirección de Obras y la Dirección de Subsistencias y Patentes podrán cambiar de ubicación un kiosko, suspender su funcionamiento en cualquier momento, cuando razones de necesidad o de bien público así lo aconsejen. El usuario no tendrá derecho a indemnización alguna en los casos señalados.

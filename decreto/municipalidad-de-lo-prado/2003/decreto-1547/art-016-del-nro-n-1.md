@@ -1,0 +1,1 @@
+ARTICULO 16°: La Dirección de Subsistencias y Patentes confeccionará semestralmente el rol de patentes de la comuna, sobre la base de los antecedentes recibidos hasta 60 días antes de la fecha de iniciación del cobro del semestre respectivo.

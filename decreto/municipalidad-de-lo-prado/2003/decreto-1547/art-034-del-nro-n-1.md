@@ -1,0 +1,1 @@
+ARTICULO 34°: La Dirección de Obras, en los casos excepcionales señalados en el artículo precedente, deberá fijar la ubicación, plazo y características de todo lugar de venta en la vía pública, sea ambulante o fijo.

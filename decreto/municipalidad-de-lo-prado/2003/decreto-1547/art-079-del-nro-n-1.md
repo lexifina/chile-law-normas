@@ -1,0 +1,1 @@
+ARTICULO 79°: El delegado estará facultado para recibir carta aviso de aquellos comerciantes que falten a sus puestos y deberán comunicar, en forma oportuna al Departamento de Inspección, las ausencias por 4 o más veces durante el mes.

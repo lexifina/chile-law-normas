@@ -1,0 +1,1 @@
+ARTICULO 97°: Recibida la solicitud con los antecedentes indicados en el artículo anterior, se solicitará informes a la respectiva Junta de Vecinos en conformidad a la Ley 19.418, y a la Dirección de Obras Municipales.

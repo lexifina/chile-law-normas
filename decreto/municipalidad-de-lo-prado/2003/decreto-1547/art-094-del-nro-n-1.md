@@ -1,0 +1,1 @@
+ARTICULO 94°: Cuando el contribuyente tenga una actividad gravada con patente de alcoholes se girará la correspondiente patente por el valor determinado en el artículo 140 de la Ley 17.105, sin perjuicio de la patente comercial cuando proceda, la que se girará por el valor que resulte de aplicar el artículo 24 del Decreto Ley N°3063.

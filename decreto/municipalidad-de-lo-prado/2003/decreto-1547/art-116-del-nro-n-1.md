@@ -1,0 +1,1 @@
+ARTICULO 116°: Cualquier infracción a las normas establecidas en la Ley de Alcoholes, será causal suficiente para que el municipio establezca la prohibición de renovar la patente respectiva, a contar del semestre siguiente.
