@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al señor Intendente Regional XIa. Región, transcríbase a las unidades municipales y hecho archívese.- Eduardo A. Manosalva Retamal, Alcalde.- Eugenio Ortega Ortega, Secretario Municipal.
