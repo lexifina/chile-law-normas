@@ -5,4 +5,6 @@ Párrafo I Normas Generales
 Párrafo II Del Registro Nacional de Organismos Técnicos de Capacitación
 Párrafo III De la capacitación efectuada por las empresas y su financiamiento
 Párrafo IV De la capacitación financiada a través del Fondo Nacional de Capacitación
-T I T U L O IV Disposiciones Varias
+TITULO IV De la Nivelación de Estudios Básicos y Medios
+De la Nivelación de Estudios Básicos y Medios Párrafo I
+T I T U L O V Disposiciones Varias
