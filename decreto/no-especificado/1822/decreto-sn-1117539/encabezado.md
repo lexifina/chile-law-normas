@@ -1,0 +1,3 @@
+Estanco del tabaco
+Santiago, Junio 8 de 1822.
+Habiéndose declarado estancado el tabaco estranjero en reglamento acordado por el Excmo. Senado en 27 de Noviembre de 1820, sancionado por esta supremacía en decreto de 30 del mismo, i no obstante que por otro decreto de 21 de Mayo de 1821 se permitió por el término de dos años la introduccion por vía de comercio, pagando un 40 por ciento en metálico a los cincuenta dias de pasar las aduanas; no habiendo correspondido los resultados ni en beneficio del comercio ni del Fisco, se deroga el citado decreto de 21 de Mayo de 1821, quedando por consiguiente en práctica el estanco de tabaco estranjero bajo las reglas prescritas en aquel reglamento i con las prevenciones siguientes:
