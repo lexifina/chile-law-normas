@@ -1,0 +1,2 @@
+Nómbrase Subsecretario de Economía, Fomento y Reconstrucción en calidad de Subrogante, a partir del día 2 de febrero de 1998 y hasta el día 8 de febrero del mismo año, ambas fechas inclusive, a don Eugenio Rivera Urrutia RUT Nº 6.055.734-9, Jefe del Departamento de Política Comercial e Industrial.
+Por razones de buen servicio el señor Rivera asumirá sus funciones en la fecha señalada, sin esperar la total tramitación de este decreto.
