@@ -1,0 +1,2 @@
+Por resolución Nº 317, de 9 de marzo de 1999, de esta Subsecretaría, autorízase a SOCIEDAD PESQUERA COLOSO S.A., para ampliar actividades pesqueras extractivas con la nave ''Yungay'', matrícula Nº 2123 de Valparaíso, autorizada por la resolución Nº 1.240, de 1998, de esta Subsecretaría.
+La interesada podrá realizar actividades pesqueras con la nave ''Yungay'' en el litoral de la I y II Región respecto de los recursos Anchoa blanca y Vinciguerria.
