@@ -1,0 +1,1 @@
+Artículo único: Amplíase el decreto exento Nº 672, de 5 de mayo de 2000, en el sentido de autorizar al Sr. Alcalde de la I. Municipalidad de Retiro para usar privativamente en el desempeño de su cargo, el vehículo individualizado en el artículo único del mencionado decreto, el cual podrá guardar en su domicilio particular debiendo adoptar los resguardos procedentes.
