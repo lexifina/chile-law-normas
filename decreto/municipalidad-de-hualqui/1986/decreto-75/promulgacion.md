@@ -1,0 +1,1 @@
+Anótese, publíquese por una sola vez en el Diario Oficial de la República, infórmese al Sr. Intendente Región del Bío Bío, transcríbase a los Departamentos Municipales y en su oportunidad archívese.- Sergio A. Valenzuela Benavente, Alcalde. Juan E. Bustos Carrasco, Secretario Municipal.
