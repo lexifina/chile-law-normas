@@ -1,0 +1,1 @@
+1.- Déjese sin efecto en todas sus partes la resolución individualizada en el Visto a) precedente y téngase presente que la convocatoria al Concurso Público del Programa Fondo Concursable 1/2004, se hará a nivel nacional a través de resolución exenta suscrita por el señor Ministro de Vivienda y Urbanismo.
