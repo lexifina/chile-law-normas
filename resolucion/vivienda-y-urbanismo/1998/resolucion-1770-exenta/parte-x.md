@@ -63,6 +63,9 @@ Total 28.820
 Lo anterior es sin perjuicio de las redistribuciones que pudieren practicarse como consecuencia de lo dispuesto en el inciso tercero del artículo 20 del D.S. N° 167 (V. y U.), de 1986.
 8°.- Los llamados a inscripción dispuestos en los números 1°, 2° y 3° de esta resolución se efectuarán por tipo de postulación en el caso señalado en el número 1° y en el número 2°, a nivel regional y provincial, cuando corresponda, y el subsidio que obtenga el postulante seleccionado deberá ser aplicado al financiamiento de una vivienda nueva y terminada, definitiva, segura e higiénica, o, en el caso a que se refiere el Título III, al saneamiento sanitario de un predio rural, en todos estos casos (Título I, II y III), emplazado en cualquier lugar del territorio nacional de la misma región o provincia de postulación, excluidas las áreas urbanas de más de 2.500 habitantes, según el Censo de Población efectuado en 1992, que corresponde al último del cual se dispone de datos publicados con anterioridad a la fecha de este llamado. No obstante lo anterior, el subsidio que obtenga el postulante en este llamado podrá aplicarse en las localidades urbanas de más de 2.500 habitantes que a continuación se indican:
 Región Comuna Localidad
+VI Región del Libertador, Mostazal San Francisco
+General Bernardo de Mostazal
+O.Higigns
 VII Región del Maule San Rafael San Rafael
 VIII Región del Bío Bío Los Alamos
 IX Región de la Araucanía Nueva Imperial Cholchol
