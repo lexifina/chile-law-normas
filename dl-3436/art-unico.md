@@ -1,0 +1,1 @@
+Artículo único.- Renuévase, por el término de 90 días, la facultad otorgada al Presidente de la República por el artículo 1° transitorio del D.L. N° 2.859, de 1979, y prorrogada por el artículo único del D.L. N° 3.169, de 1980.
