@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE LOS LAGOS PARA TRANSFERIR GRATUITAMENTE AL FISCO EL DOMINIO DE UN TERRENO CUYAS CARACTERISTICAS INDICA
+Por cuanto el Honorable Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
