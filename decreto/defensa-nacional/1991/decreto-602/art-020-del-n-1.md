@@ -1,1 +1,0 @@
-ART. 20 La Investigación comprenderá la reunión, el registro y el análisis de toda la información pertinente de que se dispone, si es posible, se determinará la causa o causas, se redactará el informe correspondiente, y cuando proceda, se formularán recomendaciones sobre seguridad, para evitar que ocurran hechos de igual naturaleza.

@@ -1,1 +1,0 @@
-ART. 29 Cuando ocurran accidente de aeronaves de matrícula chilena en aguas o en territorios no sujetos a otra soberanía, según sea su magnitud y complejidad, regirá lo dispuesto en los artículos 16 y siguientes en cuanto fueren aplicables.

@@ -1,1 +1,0 @@
-ART. 30 Cuando ocurra un accidente a aeronaves de matrícula nacional en un Estado no contratante al Convenio de Aviación Civil, la Dirección General de Aeronáutica Civil deberá tratar de realizar la investigación en colaboración con el Estado del suceso, pero si no fuera posible obtener tal colaboración, debará efectuar la investigación valiéndose de los datos de que disponga.
