@@ -1,0 +1,1 @@
+Artículo único.- Elévase, por gracia, a cuarenta i cinco pesos al mes la pension de que actualmente disfruta doña María Robles, viuda del capitan de Ejército don Pío Guilardes, que murió asesinado en el motin ocurrido en la colonia de Magallánes el 13 de noviembre de 1877.
