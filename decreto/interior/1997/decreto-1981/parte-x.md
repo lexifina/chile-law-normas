@@ -1,0 +1,1 @@
+Entre el 28 de agosto y el 5 de septiembre de 1997 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior don Carlos Figueroa Serrano.
