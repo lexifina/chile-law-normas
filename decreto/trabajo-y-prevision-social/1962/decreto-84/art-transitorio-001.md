@@ -1,0 +1,2 @@
+Artículo transitorio.- Las pensiones de jubilación otorgadas en conformidad a la ley 6.708, y que se estuvieren pagando a la fecha de la dictación del presente reglamento, se reliquidarán para determinar la parte en que sea de cargo de la Municipalidad respectiva, la que deberá concurrir al pago en la proporción que le corresponda a partir de la fecha de su reliquidación.
+Las sumas que la Caja haya pagado en exceso serán reembolsadas por las Municipalidades respectivas en el término de cinco años, sin interés.
