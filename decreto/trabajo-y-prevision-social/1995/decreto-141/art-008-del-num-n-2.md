@@ -9,4 +9,6 @@ En caso de fallecimiento del afiliado, esta ayuda se otorgará en el siguiente o
 4° A los hijos naturales;
 5° A los padres legítimos;
 6° A la persona que acredite haber efectuado los gastos del funeral.
-El monto de las ayudas contempladas en las letras a), b) y c) será determinado por el Consejo Administrativo conforme a lo señalado en la letra g), del artículo 29°, del Reglamento General.
+d) Asignación por actividad cultural: Se concederá una asignación, por una sola vez al año, al afiliado que se encuentre cursando estudios o realizando actividades culturales que tiendan a su progreso social, cultural, educacional, deportivo o artístico.
+e) Condonación por fallecimiento: Al fallecimiento de un afiliado se entenderán condonadas automáticamente todas las deudas que tuviera pendientes con el Servicio de Bienestar por concepto de préstamos que éste le hubiere otorgado.
+El monto de las ayudas contempladas en las letras a), b), c) d) y e) será determinado por el Consejo Administrativo conforme a lo señalado en la letra g), del artículo 29°, del Reglamento General.
