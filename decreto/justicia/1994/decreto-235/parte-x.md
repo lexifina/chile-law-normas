@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para la Extensión Académica y Cultural de la Universidad de Atacama", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 27 de abril y 19 de noviembre de 1993 y 21 de enero de 1994, todas otorgadas en la Notaría Pública de Copiapó, de don Eduardo Cabrera Cortés.
