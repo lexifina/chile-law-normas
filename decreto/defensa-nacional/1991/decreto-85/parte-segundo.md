@@ -1,0 +1,1 @@
+ARTICULO SEGUNDO.- El derecho aeronáutico a que se refiere el artículo 59 del Reglamento de Tasas y Derechos Aeronáuticos que deberá pagar el concesionario por metro cúbico de combustible y lubricante de aviación vendido será de $ 1.910 durante los 7 meses siguientes a la fecha de publicación en el Diario Oficial del presente decreto.
