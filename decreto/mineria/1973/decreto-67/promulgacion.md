@@ -1,0 +1,2 @@
+Anótese, regístrese en la Contraloría General de la República, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros de Chile e Investigaciones.- Por orden de la Junta de Gobierno, Arturo Yovane Zúñiga, General Subdirector Carabineros, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Rubén Schnidler Contardo, Coronel (I) de Carabineros Subsecretario de Minería.
