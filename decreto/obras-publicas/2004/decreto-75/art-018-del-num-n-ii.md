@@ -1,0 +1,1 @@
+Artículo 18. Las cantidades mínimas de obra o su equivalencia en el valor monetario reajustado para cada categoría, son las que se señalan en el Cuadro Nº2, que se incluye en el documento "Registro de Contratistas - Categorías y Especialidades".

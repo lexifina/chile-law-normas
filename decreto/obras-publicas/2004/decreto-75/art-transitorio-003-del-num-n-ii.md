@@ -1,0 +1,1 @@
+Artículo 3. Los contratos vigentes se regirán según los términos del Reglamento mediante el cual fueron contratados. El mismo concepto se aplicará a los contratos en proceso de licitación a la fecha de la puesta en vigencia de este Reglamento.
