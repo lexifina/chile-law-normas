@@ -1,0 +1,1 @@
+Rectifícase el nombre de la beneficiaria de la pensión otorgada, por gracia, mediante Decreto Supremo N°. 1.135, de fecha 11 de Noviembre de 1991, de Interior, en el sentido de dejar establecido que su verdadero nombre es Eliana Blanca del Carmen Berroeta Reyes y no como erróneamente se consignó en el citado documento.
