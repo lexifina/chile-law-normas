@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese al Señor Intendente de la VIII Región, publíquese en el Diario Oficial y archívese. José Miguel Arjona Ballesteros, Alcalde (S). María Adela Serra Jofré, Secretaría Municipal (S).
