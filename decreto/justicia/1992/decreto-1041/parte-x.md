@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Formación Social Pablo Laurin", que podrá usar la sigla "CEFOSO", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de Junio de 1988, 28 de abril y 01 de Junio de 1992, otorgadas ante los Notarios Públicos de Santiago, doña María Gloria Acharán Toledo, la primera, y don Arturo Carvajal Escobar, las restantes.
