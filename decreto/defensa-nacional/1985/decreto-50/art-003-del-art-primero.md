@@ -1,0 +1,1 @@
+ART. 3.- El Estado contribuirá al mantenimiento y difusión de estos Clubes en la forma que lo establece el presente Reglamento, e intervendrá en la dirección técnica del Tiro, en la inversión de los fondos fiscales, en la conservación y empleo del material de guerra, y en el mantenimiento de los polígonos de tiro.

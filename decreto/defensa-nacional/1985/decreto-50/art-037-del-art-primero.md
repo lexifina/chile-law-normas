@@ -1,0 +1,1 @@
+ART. 37.- El material de guerra que se entregue de cargo a los Clubes de Tiro, se dispondrá por Orden de la Jefatura de Material de Guerra y remitido por el Regimiento de Arsenales de Guerra, en perfectas condiciones de servicio.

@@ -1,0 +1,1 @@
+ART. 11.- En cumplimiento de lo dispuesto en D.S. N° 1.380, de 17 de Diciembre de 1952, del Ministerio de Defensa Nacional, el Jefe del Departamento de Tiro Nacional integrará el Consejo de la Federación, con derecho a voz y voto.
