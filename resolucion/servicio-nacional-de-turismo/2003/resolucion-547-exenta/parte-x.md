@@ -1,0 +1,2 @@
+1. Declárase zona de interés turístico nacional las comunas de Pucón y Villarrica, ubicadas en la Región de la Araucanía.
+2. A contar de la publicación de la presente resolución en el Diario Oficial y hasta la aprobación del correspondiente Plan de Ordenamiento, el Servicio Nacional de Turismo deberá pronunciarse sobre los proyectos específicos de inversiones en el área señalada en el Nº 1 precedente en un plazo no superior a 45 días.
