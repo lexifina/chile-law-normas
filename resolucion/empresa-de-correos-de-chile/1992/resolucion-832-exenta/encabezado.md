@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLO POSTAL Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 832 exenta.- Santiago, Junio 25 de 1992.- Vistos y considerando: el DFL No. 10 de 1981, de Telecomunicaciones; el Decreto de Interior No. 1.082 de 1971; la Resolución Exenta No. 586, de 1990, de esta Entidad; el Acuerdo de Directorio No. 119/91, adoptado en sesión No. 21, del 18 de Diciembre de 1991, que aprobó la emisión postal "50 Años Estado Mayor Defensa Nacional", la Resolución No. 55 de 1992, de la Contraería General de la República y, en uso de las atribuciones que me confiere la Resolución No. 453, de 1985, dicto la siguiente:
+Resolución:
