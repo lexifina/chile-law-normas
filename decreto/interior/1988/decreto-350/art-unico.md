@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el artículo único del Decreto Supremo No. 125, de fecha 22 de Enero de 1988, de Interior, en el sentido de dejar establecido que el cambio de nombre de calle a que se refiere el citado decreto corresponde a la población "Lautaro 3" de la comuna de San Fernando y no a la población "Lautaro 1", como en él se indica.
