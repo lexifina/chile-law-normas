@@ -1,0 +1,3 @@
+PROPONE AREAS AUTORIZADAS PARA EJERCICIO DE ACUICULTURA EN CUERPOS DE AGUA CONTINENTALES DE PROVINCIA ANTARTICA CHILENA
+Núm. 11.- Valparaíso, 9 de enero de 1997.- Vistos: Lo dispuesto en el Artículo 67º de la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones; lo informado por la Intendencia de la XII Región en Oficios Nº 684, de fecha 24 de mayo de 1995 y Nº 808, de fecha 26 de julio de 1996; por el Servicio Nacional de Pesca; por la Corporación Nacional Forestal; por la Gobernación Provincial de la Antártica Chilena; por la Dirección Regional de Conama XII Región; por la Dirección Regional de Turismo XII Región y el Informe Técnico Nº 1.130, de 19 de noviembre de 1996, del Departamento de Acuicultura de la Subsecretaría de Pesca.
+R e s u e l v o:
