@@ -1,0 +1,1 @@
+Artículo transitorio.- Dentro del plazo de 60 días, el Consejo de Supervigilancia de la Cobranza presentará al Ministerio de Hacienda un proyecto de reglamento que comprenda todas las materias relacionadas con la cobranza de impuestos morosos y los deberes y atribuciones del personal que con ella se relaciona.
