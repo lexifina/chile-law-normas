@@ -1,1 +1,0 @@
-Artículo 29º.- El Director General de Salud podrá suspender temporalmente la autorización de importar, fabricar, distribuir, vender o expender un producto farmacéutico cuando una información técnica sobre la peligrosidad del producto así lo aconseje. Esclarecidos los hechos se restablecerá la autorización o se procederá a su cancelación.

@@ -1,1 +1,0 @@
-Artículo 2º.- Alimentos de uso médico son aquellos que, por haber sido sometidos a procesos que modifican la concentración relativa de los diversos nutrientes de su constitución o la calidad de los mismos, o por incorporación de substancias ajenas de su composición adquieren propiedades terapéuticas.

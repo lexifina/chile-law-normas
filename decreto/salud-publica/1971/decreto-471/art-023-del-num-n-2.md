@@ -1,2 +1,0 @@
-Artículo 23º.- Cuando los textos oficiales no indiquen márgenes de tolerancia y el interesado estime que no son aplicables las normas generales establecidas, dichos márgenes podrán ser señalados en la solicitud de autorización para que resuelva la Comisión del Formulario Nacional de Medicamentos.
-Tratándose de formas farmacéuticas de composición unitaria (Ampollas, comprimidos, óvulos, supositorios, etc.), esta tolerancia deberá referirse a sus principios activos y al peso o volumen por unidad.
