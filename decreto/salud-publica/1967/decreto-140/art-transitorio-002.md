@@ -1,0 +1,1 @@
+Artículo 2°- Los Consejos Regionales de Antofagasta, Santiago y Valdivia traspasarán a los de Iquique, Rancagua y Puerto Montt, respectivamente, la parte de cuotas ordinarias que corresponden a los Consejos Regionales, que hayan sido pagadas por médicos que pasarán a la jurisdicción de los indicados nuevos Consejos Regionales y que hayan percibido desde el 1° de Enero de 1967.
