@@ -1,0 +1,1 @@
+Artículo tercero: Como consecuencia de lo precedentemente indicado, ratifícanse las políticas, medidas, acuerdos y decisiones adoptadas por el Consejo Nacional de la Beca Presidente de la República desde el mes de julio del año 2000.
