@@ -1,0 +1,4 @@
+Ley núm. 14,436
+CONCEDE, POR GRACIA, A DOÑA SERAFINA DE LAS MERCEDES LEIVA EL DERECHO A QUE SU ACTUAL PENSION DE RETIRO LE SEA RELIQUIDADA EN LAS CONDICIONES QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
