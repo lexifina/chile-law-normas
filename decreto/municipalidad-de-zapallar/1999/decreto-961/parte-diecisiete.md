@@ -1,0 +1,1 @@
+Artículo diecisiete: Si transcurren todos los plazos mencionados sin que el o los animales sean rescatados, se considerará que éstos son perros vagos y por lo tanto vectores de enfermedades transmisibles a los humanos, debiendo en esta circunstancia ser sacrificados.

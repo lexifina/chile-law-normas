@@ -1,0 +1,1 @@
+Artículo catorce: Los perros capturados serán retenidos en caniles especialmente habilitados al efecto por el Municipio por espacio de setenta y dos horas, contadas desde su captura, de donde podrán ser rescatados por sus dueños o por cualquiera otra persona que se interese por algún animal, que no tenga propietario o que se presuma que no lo tenga.

@@ -1,0 +1,2 @@
+Artículo diecinueve: El método o procedimiento del sacrificio será el siguiente: a) Acedán 1 ml c/10 Kg., como tranquilizantes; b) Ketamina o Triopental, como anestésico que provoque inconciencia; c) Agua oxigenada de 30 Vol. V. Endovenosa o I. Cardiaca.
+Por razones éticas y a fin de evitar crueldades, se buscarán siempre métodos que no provoquen ansiedad al animal, ni que le generen algún grado de sufrimiento, tanto en su captura como en el sacrificio.
