@@ -1,0 +1,1 @@
+Segunda: Mientras no se proceda a la designación de consejeros y representantes conforme a lo dispuesto en el artículo 4º del presente Reglamento, continuarán en ejercicio los actuales integrantes del Consejo.
