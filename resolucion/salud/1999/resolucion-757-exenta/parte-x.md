@@ -1,67 +1,17 @@
 1º.- Apruébase el siguiente Arancel para las Prestaciones que Otorga el Instituto de Salud Pública de Chile:
 1. NORMAS GENERALES
 a) El pago de los derechos que se establecen en estos
-aranceles deberá efectuarse por el interesado al momento
-de solicitar la prestación salvo que exista un convenio de
-facturación mensual.
-No obstante, los interesados podrán convenir con el
-Instituto que el pago del valor único anual de la
-inscripción en los programas de evaluación externa de la
-calidad, sea fraccionado en tres
-cuotas iguales, la primera previa a la inscripción y las
-dos siguientes en los meses de mayo y julio.
-b) Toda prestación que por su especialidad no figure en el
-presente arancel, será cobrada por el Instituto asimilándola
-a aquella que se le asemeja en cuanto a naturaleza y recursos
-empleados. En todo caso, sólo podrán cobrarse aquellas
-prestaciones que tengan el debido respaldo legal o
-reglamentario sanitario.
-c) El presente arancel se reajustará anualmente y en
-forma automática, a contar del 10 de enero de cada año,
-conforme a la variación que haya experimentado el
-Indice de Precios al Consumidor, determinado por el
-Instituto Nacional de Estadísticas o por el organismo que
-lo reemplace, entre los meses de enero y diciembre del año
-inmediatamente anterior.
-d) Si la ejecución de las prestaciones exige el
-desplazamiento de personal técnico del Instituto, el
-requirente deberá enterar, conjuntamente con el respectivo
-arancel, el valor de los pasajes y, además, a título de
-expensas para alimentación y alojamiento, según el caso,
-una suma equivalente a los viáticos que le corresponde
-recibir a un funcionario grado 5º de la E.U.S. para
-cumplir cometidos fuera de su lugar de desempeño habitual.
-e) El Director del Instituto podrá eximir de pago o rebajar
-los derechos del presente arancel, con la sola excepción
-de los relativos al control de serie, en favor de
-servicios públicos, instituciones de asistencia social o
-beneficencia, de docencia o investigación científica y
-cuando se trate de importación de medicamentos para
-necesidades personales de enfermos o donaciones en caso de
-emergencias o catástrofes. Asimismo, podrá fijar
-derechos inferiores a los que se señalan en el presente
-arancel, a los productos que se presentan en
-series reducidas correspondientes a medicamentos de bajo
-costo o cuyo uso sea limitado e indispensable para la
-atención de salud de la población.
-Estas facultades las ejercerá el Director del Instituto
-mediante resolución fundada.
-f) En el caso de los productos contenidos en envases
-clínicos, los derechos arancelarios correspondientes al
-control de serie se aplicarán sobre la base del número
-de envases múltiples y no respecto de las unidades que
-ellos encierren.
-Las muestras médicas estarán sujetas al arancel mínimo fijado
-para el producto respectivo.
-g) Las prestaciones a que se refiere el Párrafo II, letra B,
-C, D y E, de este arancel, que se otorguen en jornada
-u horario extraordinario por causas ajenas al Instituto,
-darán lugar a que los derechos correspondientes se
-incrementen con un recargo del 50% para el solicitante.
-Cuando la ejecución de alguna de estas prestaciones requiera
-del apoyo de análisis de laboratorio, éstos se cobrarán
-aparte de la prestación de acuerdo a su correspondiente
-arancel.
+aranceles deberá efectuarse por el interesado al
+momento de solicitar la prestación salvo que exista un convenio de facturación mensual.
+No obstante, los interesados podrán convenir con el Instituto que el pago del valor único anual de la inscripción en los programas de evaluación externa de la calidad, sea fraccionado en tres cuotas iguales, la primera previa a la inscripción y las dos siguientes en los meses de mayo y julio.
+El pago de los derechos que se establecen en estos aranceles deberá efectuarse por el interesado al momento de solicitar la prestación, salvo que exista un convenio de facturación mensual o se trate de la renovación de registros, caso este último en que el Instituto podrá aceptar su pago en tres cuotas mensuales iguales, siempre que la primera sea anterior a la expiración y las restantes se enteren a 30 y 60 días, respectivamente.
+b) Toda prestación que por su especialidad no figure en el presente arancel, será cobrada por el Instituto asimilándola a aquella que se le asemeja en cuanto a naturaleza y recursos empleados. En todo caso, sólo podrán cobrarse aquellas prestaciones que tengan el debido respaldo legal o reglamentario sanitario.
+c) El presente arancel se reajustará anualmente y en forma automática, a contar del 10 de enero de cada año, conforme a la variación que haya experimentado el Indice de Precios al Consumidor, determinado por el Instituto Nacional de Estadísticas o por el organismo que lo reemplace, entre los meses de enero y diciembre del año inmediatamente anterior.
+d) Si la ejecución de las prestaciones exige el desplazamiento de personal técnico del Instituto, el requirente deberá enterar, conjuntamente con el respectivo arancel, el valor de los pasajes y, además, a título de expensas para alimentación y alojamiento, según el caso, una suma equivalente a los viáticos que le corresponde recibir a un funcionario grado 5º de la E.U.S. para cumplir cometidos fuera de su lugar de desempeño habitual.
+e) El Director del Instituto podrá eximir de pago o rebajar los derechos del presente arancel, con la sola excepción de los relativos al control de serie, en favor de servicios públicos, instituciones de asistencia social o beneficencia, de docencia o investigación científica y cuando se trate de importación de medicamentos para necesidades personales de enfermos o donaciones en caso de emergencias o catástrofes. Asimismo, podrá fijar derechos inferiores a los que se señalan en el presente arancel, a los productos que se presentan en series reducidas correspondientes a medicamentos de bajo costo o cuyo uso sea limitado e indispensable para la atención de salud de la población. Estas facultades las ejercerá el Director del Instituto mediante resolución fundada.
+f) En el caso de los productos contenidos en envases clínicos, los derechos arancelarios correspondientes al control de serie se aplicarán sobre la base del número de envases múltiples y no respecto de las unidades que ellos encierren. Las muestras médicas estarán sujetas al arancel mínimo fijado para el producto respectivo.
+g) Las prestaciones a que se refiere el Párrafo II, letra B, C, D y E, de este arancel, que se otorguen en jornada u horario extraordinario por causas ajenas al Instituto, darán lugar a que los derechos correspondientes se incrementen con un recargo del 50% para el solicitante.
+Cuando la ejecución de alguna de estas prestaciones requiera del apoyo de análisis de laboratorio, éstos se cobrarán aparte de la prestación de acuerdo a su correspondiente arancel.
 II. NOMINA DE PRESTACIONES
 A. DEPARTAMENTO LABORATORIOS DE SALUD
 Valor en
