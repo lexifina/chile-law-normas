@@ -1,0 +1,2 @@
+1. Apruébase el Reglamento Específico para la Acreditación de Empresas Certificadoras de Uvas y Vinos con denominación de origen, cuyo texto adjunto se entenderá como parte integrante de la presente resolución, y al que deberán dar cumplimiento todas las personas jurídicas, públicas o privadas, nacionales o extranjeras, interesadas en la certificación requerida por el Servicio.
+2. La presente resolución entrará en vigencia el día de su publicación en el Diario Oficial.
