@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República, por el término de un año, para invertir en el fomento de los intereses nacionales dentro de la provincia de Tacna i Arica, la suma de quinientos mil pesos.
