@@ -1,0 +1,1 @@
+Anótese, comuníquese el presente decreto a todas las Direcciones Municipales, publíquese en el Diario Oficial, cúmplase y archívese.- Enrique Bohler Mohr, Alcalde, Municipalidad San Pablo.- José Solís González, Secretario Municipal, Municipalidad San Pablo.
