@@ -1,0 +1,3 @@
+MODIFICA DECRETOS ALCALDICIOS No. 320 DE 1983, 672 DE 1985 Y 33 DE 1986
+Núm. 847.- Cartagena, 29 de Diciembre de 1986.- Vistos: 1.- El DS No. 768 de fecha 07 de Julio de 1986 del Ministerio del interior; 2.- El Decreto Alcaldicio No. 320 de fecha 14.06.83; 3.- El Decreto Alcaldicio No. 672 de fecha 25.10.85; 4°. El Decreto Alcaldicio No. 33 de fecha 14.01.86; 5°.- El Oficio No. 226 de fecha 12.11. 86, el Oficio No. 250 de fecha 09.12.86, el Oficio No. 258 de fecha 17.12.86 del Departamento de Rentas; 6°.- Las facultades que me confiere la Ley 1.289 Orgánica de Municipios y Administración Comunal:
+Decreto:
