@@ -1,0 +1,5 @@
+Coronel, Subsecretario de Telecomunicaciones. CONTRALORIA GENERAL DE LA REPUBLICA
+División de la Vivienda y Urbanismo y Obras Públicas y Transportes
+Cursa con alcance decreto con fuerza de ley N° 4, de 1987, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones N° 19.136.- Santiago, 9 de Julio de 1987 Esta Contraloría General ha cursado el documento del rubro, que modifica y deroga parcialmente el D.F.L. N° 144, de 1982, de ese Ministerio, en virtud de la facultad que otorga al Jefe del Estado el artículo 1° de la ley N° 18.518, pero se permite hacer presente que lo dispuesto en el artículo 3° del acto de la especie supone haberse efectuado transferencias de cuotas de derechos de dominio a la Empresa de Correos de Chile en inmuebles fiscales o municipales ocupados en todo o en parte por organismos de la Administración del Estado, Poder Judicial o Municipalidad, circunstancia que no consta de los antecedentes del caso.
+Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Transportes y Telecomunicaciones Presente
