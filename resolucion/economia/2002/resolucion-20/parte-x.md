@@ -1,0 +1,1 @@
+Por resolución Nº 20, de 4 de enero de 2002, de esta Subsecretaría, autorízase a PESQUERA QUINTERO S.A., para ampliar las actividades pesqueras extractivas con la nave "Crusoe I", matrícula 2060, en el área máritima comprendida entre la I y III Regiones, con espinel, por fuera del área de reserva artesanal, sobre: Reineta Brama australis.
