@@ -1,0 +1,3 @@
+Determínase que las cédulas oficiales de votación que se utilizarán en el plebiscito el día cinco de octubre de 1988, tendrán las siguientes características de impresión de los datos que contienen:
+1. La tipografía de los textos corresponde a la familia de letras Aster Roman - 1056, tamaño de cuerpo No. 11.
+2. La tipografía de la serie corresponde a la familia de letras Helvética Light Roman 422, tamaños de cuerpo No. 6 y 8. Además, llevará fondo de seguridad consistente en dos franjas laterales de 24 mms. de ancho a ambos costados del voto, con la leyenda oval "Servicio Electoral" repetido 11 veces en sentido vertical. Las líneas horizontales ubicadas sobre ambas alternativas tendrán una longitud de 8 mm.
