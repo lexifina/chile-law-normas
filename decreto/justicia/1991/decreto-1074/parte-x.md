@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Mutualista Villas Unidas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº7384, con fecha 2 de agosto de 1990, y la escritura pública de 13 de mayo de 1991, ambos ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
