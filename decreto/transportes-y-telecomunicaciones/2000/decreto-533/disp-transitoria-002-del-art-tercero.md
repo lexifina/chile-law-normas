@@ -1,0 +1,1 @@
+carta certificada a la Subsecretaría el domicilio donde ésta deberá practicar las comunicaciones y notificaciones contempladas en el presente reglamento. El no cumplimiento de lo anterior habilitará a la Subsecretaría para notificar a la reclamada en cualquiera de las oficinas que ésta registre en ese organismo de Estado.
