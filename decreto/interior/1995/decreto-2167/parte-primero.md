@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por Gracia, a cada uno de los Sres. Jaime Reynaldo, Miguel Andrés y David Alejandro Leppe Rojas, una pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley 18.647, que se emplea para fines no remuneracionales.
