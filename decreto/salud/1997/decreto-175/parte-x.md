@@ -1,0 +1,1 @@
+Modifícase el Decreto Afecto Nº 1.228, de 1996, del Ministerio de Salud, que designa como Secretario Regional Ministerial de Salud X Región al Dr. Raúl Alejandro Koch Barbagelata Run. 8.525.193-7, en el sentido de dejar establecido que en el punto Nº 3 debe decir conserva el cargo de Director de Atención Primaria, grado 5º EUR.
