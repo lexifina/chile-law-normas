@@ -1,0 +1,1 @@
+Artículo 15.- Autorízase a las Municipalidades del país para modificar sus presupuestos para el año 1970, antes del 31 de Enero de 1970, con el fin de que puedan dar cumplimiento a lo dispuesto en el artículo 49 de la presente ley.
