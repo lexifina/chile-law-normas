@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Social Puyehue XXI", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los tér minos que dan testimonio las escrituras públicas de fechas 6 de marzo de 2001 y 22 de marzo de 2002, otorgadas ante el Notario Público de Osorno, don Cristián Sanhueza Pimentel.
