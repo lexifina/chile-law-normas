@@ -1,0 +1,1 @@
+Segundo: Adopte la Encargada de Medio Ambiente las medidas pertinentes para la divulgación de este documento, y la fiscalización de su cumplimiento con un período de marcha blanca de un mes a partir de la fecha de su publicación en la prensa local.

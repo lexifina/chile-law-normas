@@ -1,0 +1,1 @@
+Artículo 26: Queda prohibida la entrada y permanencia de animales, aunque sea acompañados de sus dueños, en toda clase de locales destinados a la fabricación, venta, almacenaje, transporte y manipulación de alimentos, o de aquellos productos relacionados con la salud humana, con excepción de los perros lazarillos que acompañen a sus dueños.

@@ -1,0 +1,1 @@
+Artículo 12: La tenencia de animales domésticos en viviendas urbanas y otros inmuebles queda condicionada a las circunstancias higiénicas óptimas de su alojamiento, a la ausencia de riesgos sanitarios y a la existencia de peligros y molestias para los vecinos.

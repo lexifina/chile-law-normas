@@ -1,0 +1,1 @@
+Artículo 37: Se establece acción pública para formular denuncios al municipio o Autoridad Sanitaria por la presencia de animales abandonados, vagos o en condiciones de peligro para la sanidad de las personas o riesgo físico de las mismas, existentes en espacios públicos.

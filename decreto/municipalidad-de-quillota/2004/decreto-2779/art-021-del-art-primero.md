@@ -1,0 +1,1 @@
+Artículo 21: No será responsabilidad del municipio, ni de la institución de acogida o refugio de animales, o de la autoridad sanitaria, las enfermedades infecciosas u otras que contraigan los animales durante su estada en los caniles o pesebreras autorizadas.
