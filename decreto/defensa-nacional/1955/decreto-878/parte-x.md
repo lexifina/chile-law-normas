@@ -1,0 +1,1 @@
+Aclárase el decreto supremo (Guerra) N.o 399, de 12-II-1955, que fijó el texto refundido de las diversas disposiciones sobre sueldos y demás beneficios económicos que rigen para el personal dependiente del Ministerio de Defensa Nacional, en el sentido de que le corresponde el número de ley 11,824.
