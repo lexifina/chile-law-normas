@@ -1,3 +1,1 @@
-Artículo 19.- Establécese un impuesto especial de exclusivo beneficio fiscal de 8% que se aplicará sobre el precio o valor de transferencia de las primeras ventas u otras convenciones que sirvan para transferir el dominio de los automóviles y station wagons para uso particular.
-Igual impuesto, pero con tasa de 9% se aplicará a los siguientes artefactos eléctricos: jugueras y similares; lavadoras y secadores; enceradoras y aspiradoras, y refrigeradores o conservadoras.
-Para los efectos de la administración, recaudación y fiscalización de estos tributos se aplicarán, en lo que fueren compatibles, las normas de la ley N° 12.120, sobre impuesto a las compraventas y otras convenciones sobre bienes y servicios.
+ARTICULO 19° DEROGADO

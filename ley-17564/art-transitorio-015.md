@@ -1,1 +1,1 @@
-Artículo 15.- Los plazos de 180 y de 30 días que se establecen en los artículos C y E, agregados por el artículo 1 de esta ley a la ley N° 16.282, se contarán respecto del sismo del 8 de Julio de 1971, desde la fecha de publicación de la presente ley.
+ARTICULO 15° Los plazos de 180 y de 30 días que se establecen en los artículos C y E, agregados por el artículo 1° de esta ley a la ley 16.282, se contarán respecto del sismo del 8 de julio de 1971, desde la fecha de publicación de la presente ley.

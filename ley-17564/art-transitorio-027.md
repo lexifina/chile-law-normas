@@ -1,1 +1,1 @@
-Artículo 27.- Los plazos de 60 días y seis meses establecidos en los artículos 16 y 17 permanentes de la ley N° 16.282, respecto del sismo del 8 de Julio de 1971, se contarán a contar de la vigencia de esta ley.".
+ARTICULO 27° Los plazos de 60 días y seis meses establecidos en los artículos 16° y 17° permanentes de la ley 16.282, respecto del sismo del 8 de julio de 1971, se contarán a contar de la vigencia de esta ley.".
