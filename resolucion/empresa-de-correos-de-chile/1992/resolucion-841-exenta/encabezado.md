@@ -1,0 +1,3 @@
+AUTORIZA REVALORIZACION DE SELLOS DE EMISION QUE INDICA
+Núm. 841 exenta.- Santiago, 26 de Junio de 1992.- Vistos y Considerando: el DFL No. 10, de 1981 de Telecomunicaciones, la Resolución Exenta No. 344, del 17 de Abril de 1989 que autorizó la emisión postal ordinaria "Chile Exporta" de $ 25 DS-No. 20; la Resolución Exenta No. 406, del 30 de Abril de 1991 que revaloriza en $ 45 la emisión postal "Chile Exporta", que resulta conveniente para los intereses de la Empresa, revalorizar los sellos aludidos que se encuentran en stock; la Resolución N°55,de 1992 de la Contraloría General de la República, y en uso de las atribuciones que me confiere la Resolución N°453,de 1985, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:

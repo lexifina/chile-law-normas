@@ -1,0 +1,2 @@
+1.- Solícitas a la Casa de Moneda de Chile, la revalorización mediante retimbraje de 2.967.570 sellos "Chile Exporta" de $ 45 con un nuevo valor de $ 60, contenidas en carteritas de 10 sellos cada una denominadas Sello Clip, la revalorización mediante retimbraje de 2.326.340 sellos "Chile Exporta" DS-N° 20 de $ 45 con un nuevo valor de $ 60 contenidas en carteritas de 10 sellos cada una denominadas Sello Clip DS-20.
+2.- Autorízase la puesta en circulación de las especies señaladas a partir del 02 de julio de 1992.
