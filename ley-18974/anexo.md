@@ -1,0 +1,3 @@
+TRIBUNAL CONSTITUCIONAL Proyecto de ley que modifica el artículo 73 de la Ley N° 10.336
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que este Tribunal ejerciera el control de su constitucionalidad y que por sentencia de 5 de marzo de 1990 declaró:
+Que el inciso segundo agregado al artículo 73 de la Ley N° 10.336, que contempla el artículo único del proyecto remitido es constitucional con la salvedad de su frase "que contemplen sus propios Estatutos y los Reglamentos", sobre la cual el Tribunal no se pronuncia en atención a lo expresado en el considerando 4° de esta sentencia.- Rafael Larraín Cruz, Secretario.
