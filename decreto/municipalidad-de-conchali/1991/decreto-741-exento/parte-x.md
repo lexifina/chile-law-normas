@@ -1,0 +1,3 @@
+1.- En la letra C. No. 6.- donde dice "Examen sicotécnico que debe rendirse para otorgamiento de licencia", debe decir "Examen sicotécnico cuando no se trate del que debe rendirse para el otorgamiento de licencia".
+2.- En la letra D, en el punto 2.- debe ser reemplazado por el siguiente punto: "3.- Reuniones sociales, carreras, torneos por día. 15% UTM".
+3.- En consecuencia de la rectificación contenida en el punto 2) precedente, el No. 2 del Art. 12° de la Ordenanza, se mantiene sin variación en un monto de 50% UTM En lo no modificado por el presente decreto, el decreto exento No. 717, del 16.12.91 se mantiene plenamente vigente.
