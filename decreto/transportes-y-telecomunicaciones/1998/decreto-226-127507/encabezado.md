@@ -1,0 +1,3 @@
+DETERMINA VEHICULOS QUE CONFORMAN PATRIMONIO DE LA EMPRESA PORTUARIA VALPARAISO
+Núm. 226.- Santiago, 16 de septiembre de 1998.- Vistos: La ley Nº 19.542, que moderniza el Sector Portuario Estatal, en particular sus artículos 6º y 7º transitorios; la resolución Nº 3, de la Dirección de la Empresa Portuaria de Chile, de 28 de enero de 1997, que adjudicó la Propuesta Pública Dir 7/96, sobre Valorización Activos Fijos a Inecon Ltda., el D.S. Nº 10 del Ministerio de Transportes y Telecomunicaciones, de fecha 29 de enero de 1998, que designó al primer directorio de la Empresa Portuaria Valparaíso y la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile,
+D e c r e t o:
