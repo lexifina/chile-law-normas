@@ -1,0 +1,1 @@
+Disposición Segunda: Los radioaficionados de categoría Novicio A que disponían de sufijos de dos letras con anterioridad a la entrada en vigencia del decreto supremo Nº 372 de 1999, del Ministerio de Transportes y Telecomunicaciones, podrán conservarlos mientras no se disponga lo contrario por la Subsecretaría.
