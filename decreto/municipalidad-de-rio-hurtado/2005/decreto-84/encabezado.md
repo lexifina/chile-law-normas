@@ -1,0 +1,4 @@
+PRORROGA Y MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS PARA EL AÑO 2005
+Samo Alto, 7 de febrero de 2005.- Hoy se decretó lo siguiente:
+Núm. 84.- Vistos: Estos antecedentes; la necesidad de prorrogar con modificaciones la ordenanza local de Derechos Municipales sobre concesiones, permisos y pago de servicios, dictada por decreto alcaldicio Nº 18 del 20 de enero de 2004, prorrogada y modificada mediante decreto alcaldicio Nº 84 de 7 de febrero de 2005; el acuerdo adoptado por el Honorable Concejo Municipal de Río Hurtado, en sesión ordinaria Nº 4 de fecha 2 de febrero de 2005; lo dispuesto en el Título VII, artículos 41 y 42 y Título VIII, artículo 43 del D.L Nº 3.063 del año 1979, "Ley de Rentas Municipales", y la facultad que me confiere el artículo 63 de la Ley Orgánica Constitucional de Municipalidades Nº 18.695,
+Decreto:
