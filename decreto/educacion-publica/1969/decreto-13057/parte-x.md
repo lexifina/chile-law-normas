@@ -16,6 +16,7 @@ MATERIA
 13.- Convocatoria a propuestas públicas, cualquiera que sea su cuantía y aceptación o rechazo de las mismas hasta por el monto de 40 sueldos vitales anuales escala A) del departamento de Santiago.
 14.- Decretos de fondos, de autorización de gastos ordinarios, de pagos directos, de traspasos o de reducciones, sin perjuicio de la firma del Ministro de Hacienda y de la visación de la Dirección de Presupuestos, cuando proceda.
 15.- Cumplimiento de sentencias ejecutoriadas que afecten al interés fiscal.
+16.- Aprobación del planes y programas de estudio.
 SUBSECRETARIO DE EDUCACION
 MATERIA
 1.- Nombramientos en cualquier calidad, reincorporaciones o contrataciones de funcionarios en empleos que tengan asignados o se encuentren asimilados a los grados de la Planta Directiva, Profesional y Técnica y de todo el personal de la Planta Administrativa, de la Secretaría y Administración General.
@@ -53,7 +54,7 @@ MATERIA:
 10.- Rectificación de los decretos de firmas del Presidente de la República y de sola firma del Ministro, para corregir errores de estructuración o numéricos manifiestos.
 11.- Reconocimiento y pago de asignación por cambio de residencia del personal dependiente de la Superintendencia de Educación Pública.
 12.- Designación de funcionarios alumnos de su dependencia para hacer cursos de perfeccionamiento y asistir a Seminarios.
-13.- eclaración de Material Didáctico auxiliar, complementario y/o de consulta para la educación chilena.
+13.- Declaración de Material Didáctico auxiliar, complementario y/o de consulta para la educación chilena.
 DIRECTORES DE EDUCACION
 MATERIA
 1.- Nombramientos en cualquier calidad, reincorporaciones, contrataciones de funcionarios en empleos de la Planta Directiva, Profesional y Técnica y Administrativa, de la respectiva Dirección, con excepción de las categorías de la Planta Directiva.
