@@ -1,0 +1,1 @@
+Artículo 10º.- Dependiente de la Escuela de Artes y Oficios está la Escuela Nocturna para Obreros, cuyos profesores participarán, en esta ocasión, en la designación de los representantes de las Escuelas No Universitarias ante la Asamblea General.
