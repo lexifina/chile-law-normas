@@ -1,1 +1,0 @@
-Artículo 3° transitorio.- La norma establecida en el inciso segundo del artículo 3° se aplicará a los cargos de jefaturas cuyas vacantes se produzcan con posterioridad al encasillamiento que establece la presente ley.".
