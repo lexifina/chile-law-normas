@@ -1,0 +1,4 @@
+Por Resolución N° 1.364 de 30 de Diciembre de 1992 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a SOCIEDAD PESQUERA COLOSO S.A., R.U.T. N° 93.065.000-5, para realizar actividades pesqueras con la embarcación "Costa Grande 5", de conformidad con la escritura pública de compraventa citada en visto.
+La solicitante podrá extraer en el litoral de la I y II Región al oeste de las 5 millas medidas desde la línea de base normales, los siguientes recursos hidrobiológicos, con cerco: Anchoveta, Jurel, Sardina.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
+Déjase sin efecto, en lo que se refiere a la nave "Costa Grande 5", las Resoluciones N° 759, N° 1882, ambas de 1989 y N° 1520, de 1990 y N° 982, todas de esta Subsecretaría.
