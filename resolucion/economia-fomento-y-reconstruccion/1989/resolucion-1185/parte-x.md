@@ -1,2 +1,0 @@
-Por resolución No. 1.185, de 29 de Agosto de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica el numeral 10° de la resolución No. 895, de 1989, de esta Subsecretaría, que autorizó a Pesquera Auro S.A., R.U.T. No. 95.268.000-5, domiciliada en Iquique, para ampliar actividades pesqueras que tiene autorizadas por resolución No. 142, de 1986, de esta Subsecretaría, en la forma que a continuación se indica:
-"10.- Deniégase la autorización solicitada por la peticionaria para operar en el litoral de la X Región.".
