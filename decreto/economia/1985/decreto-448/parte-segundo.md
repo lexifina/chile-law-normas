@@ -1,0 +1,1 @@
+Artículo segundo: Los bienes individualizados en el artículo anterior, son transferidos a la Corporación de Fomento de la Producción por el valor indicado para cada caso en el documento anexo al Oficio Reservado N° 280/85 citado en los vistos, que forma parte integrante del presente decreto supremo.
