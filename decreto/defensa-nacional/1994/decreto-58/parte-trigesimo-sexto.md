@@ -1,0 +1,1 @@
+Artículo trigésimo sexto: Acordada la disolución o producida ésta por cualquier otra causa, los bienes del Comité Olímpico de Chile pasarán al Consejo Nacional de Deportes para ser destinados al fomento de las actividades deportivas de la juventud, o en su defecto, a las Federaciones Deportivas Nacionales afiliadas al Comité Olímpico de Chile.

@@ -1,0 +1,1 @@
+Artículo décimo octavo: Para los efectos señalados en el artículo anterior, las citaciones se harán con quince días de anticipación. Las citaciones se despacharán por carta certificada, lo que cumplirá el Secretario de la Comisión Ejecutiva.

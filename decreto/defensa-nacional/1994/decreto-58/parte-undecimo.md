@@ -1,0 +1,1 @@
+Artículo undécimo: Los dirigentes que sean designados por cada Federación para integrar el Consejo del Comité Olímpico de Chile, en su calidad de Delegados Titular o Suplente durarán cuatro años en sus funciones, pudiendo ser reelegidos o revocado su mandato, por acuerdo de su Federación.
