@@ -1,0 +1,1 @@
+Artículo único: Prorrógase nuevamente por tres meses contados desde el 28 de julio de 1991, el plazo establecido en el Artículo Unico del Decreto Supremo N° 98, de 1° de Junio de 1990, del Ministerio de Minería.
