@@ -1,0 +1,1 @@
+Artículo 6º: En este contexto, deben tenerse por transferencias todas las subvenciones y aportes a que se refiere la letra g) del artículo 5 de la ley Nº 18.695, incluidas aquellas que se destinen a las actividades de educación, de salud o de atención de menores y las que se efectúen a los Cuerpos de Bomberos.
