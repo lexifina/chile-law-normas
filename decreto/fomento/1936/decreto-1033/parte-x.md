@@ -1,0 +1,3 @@
+Agrégase a continuación del primer inciso del
+artículo 40 del Reglamento Orgánico de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado, aprobado por decreto del Ministerio de Fomento N.o 1,416, de 19 de Julio de 1935, el siguiente inciso nuevo:
+"En caso de que el imponente cuya cuenta se hubiere liquidado en conformidad al N.o 4.o del artículo 31 de este Reglamento, obtuviere sentencia absolutoria, o sobreseimiento definitivo en juicio seguido por la Empresa o en que ésta se hubiese hecho parte y que se refiere a los cargos que motivaron su separación, podrá procederse, asimismo, a la reliquidación de su cuenta de fondos de retiro en conformidad a los números 1.o y 2.o del precitado artículo, previo acuerdo del Consejo de Administración de la Caja."
