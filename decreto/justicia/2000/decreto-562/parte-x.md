@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''La Casa de mi Gloria'', con domicilio en la provincia de Cachapoal, Sexta Región del Libertador Bernardo O' Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de mayo de 1999 y 12 de abril de 2000, ambas otorgadas ante el Notario Público de Graneros, don Luis Gerardo Carvallo Salazar.
