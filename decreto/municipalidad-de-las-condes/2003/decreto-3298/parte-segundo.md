@@ -1,0 +1,1 @@
+Segundo. En todo lo no modificado expresamente por este decreto permanece vigente lo establecido en el decreto alcaldicio sección 1ª Nº 1.092 de fecha 7 de abril de 2003, que contiene el texto refundido de la Ordenanza Local sobre Derechos Municipales de la Municipalidad de Las Condes.
