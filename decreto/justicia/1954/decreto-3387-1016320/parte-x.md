@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Club Social Sub-Oficiales en Retiro de la Fuerza Aérea de Chile", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales ha de regirse la referida corporación, en los términos en que da testimonio la escritura pública otorgada ante el notario don Víctor Hugo Vásquez Díaz, suplente del titular don Jorge Maira Castellón, con fecha seis de Julio de mil novecientos cincuenta y tres, complementada por la escritura de fecha doce de Junio de mil novecientos cincuenta y cuatro, expedida ante el notario don Armando Briones Sepúlveda.
+3.o Se declara que dentro del recinto social se permitirá el expendio de bebidas alcohólicas solamente para los socios.
