@@ -1,0 +1,2 @@
+AUTORIZA EXPROPIAR LOS INMUEBLES QUE INDICA Y CUYOS DESLINDES SEÑALA, CON EL OBJETO DE AMPLIAR LAS INSTALACIONES DEL INSTITUTO COMERCIAL DE TALCA Por cuanto el Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
