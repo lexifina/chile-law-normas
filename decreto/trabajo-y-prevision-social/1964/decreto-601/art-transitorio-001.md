@@ -1,0 +1,1 @@
+Artículo 1º.- Sin perjuicio de lo dispuesto en el artículo 33º del presente Reglamento, los aportes señalados en los números 3º, 4º y 6º del artículo 32º los hará por primera vez la Caja de Previsión de Empleados Particulares en el mes de Diciembre de 1964.
