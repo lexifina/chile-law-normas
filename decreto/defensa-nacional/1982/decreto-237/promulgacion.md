@@ -1,0 +1,3 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros e Investigaciones.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Washington Carrasco Fernández, Teniente General, Ministro de Defensa Nacional.- Sergio Fernández Fernández. Ministro del Interior.- Patricio Torres Rojas, Mayor General, Ministro de Obras Públicas.- René Rojas Galdames, Ministro de Relaciones Exteriores.
+Hernán Rivera Calderón, Contralmirante, Ministro de Salud Pública.- Caupolícán Boisset Mujica, General de Brigada, Ministro de Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento.- Víctor Larenas Quijada, Capitán de Navío, Subsecretario de Marina.
