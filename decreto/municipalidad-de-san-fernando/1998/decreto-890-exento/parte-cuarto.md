@@ -1,0 +1,1 @@
+Artículo cuarto: La forma de medir la distancia entre los establecimientos de acuerdo a lo señalado en el artículo anterior, se hará si así lo estima necesario la Municipalidad, previo informe de la Junta de Vecinos del sector si se tratare de un sector residencial y/o informe de Carabineros de Chile.

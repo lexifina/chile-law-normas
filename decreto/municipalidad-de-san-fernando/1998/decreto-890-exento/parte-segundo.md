@@ -1,0 +1,1 @@
+Artículo segundo: Los negocios que después de establecidos resultaran afectados por esta prohibición, sólo podrán funcionar hasta el vencimiento de la patente semestral que hayan cancelado y la Municipalidad podrá, por una sola vez, otorgarle patente por otro semestre.
