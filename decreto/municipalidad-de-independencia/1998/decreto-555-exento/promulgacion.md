@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a las Direcciones y Departamentos municipales correspondientes y, hecho archívese.- Antonio Garrido Mardones, Alcalde.- Gustavo Reyes Rubio, Abogado Secretario Municipal.
