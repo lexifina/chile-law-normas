@@ -1,0 +1,1 @@
+Art. 5.o Los reglamentos a que se refiere la presente lei deberán estar dictados por el Presidente de la República ántes del 1.o de julio del presente año, y el pertinente a la Caja de Retiro ántes del 1.o de abril del mismo año.
