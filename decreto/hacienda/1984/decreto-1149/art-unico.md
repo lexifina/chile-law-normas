@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese por un año contados desde la fecha de publicación en el Diario Oficial del presente decreto, 1as preferencias arancelarias otorgadas por Chile a Brasil en el Acuerdo de Alcance Parcial N° 3, para las Partidas NABALALC 04.03.0.01, 17.01.1.03 (01) y 17.01.1.99 (01).
