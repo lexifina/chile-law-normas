@@ -1,0 +1,1 @@
+Rectifícase el N° 2 del decreto supremo N° 232, de 4 de Febrero de 1980, en el sentido de que la citada corporación se denominará en adelante "Asociación de Radiodifusores de Chile-ARCHI", y no como lo expresa el citado decreto.
