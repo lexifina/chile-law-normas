@@ -1,0 +1,1 @@
+3°.- El texto de las modificaciones que por este acto se tienen por aprobadas es el siguiente: MODIFICACION A LA ORDENANZA LOCAL DE CONSTRUCCIONES Y URBANISMO DE LA CIUDAD DE QUILPUE Y A LAS ORDENANZAS ESPECIALES QUE SE INDICAN
