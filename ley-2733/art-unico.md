@@ -1,0 +1,1 @@
+Artículo único.- Elévase, por gracia, a ciento cincuenta pesos ($ 150) la pension de montepío militar que actualmente perciben las señoritas Digna, Atenais i Herminia Oliva, como hijas del sarjento-mayor graduado, servidor de la Independencia, don Joaquin Oliva.
