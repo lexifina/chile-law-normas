@@ -1,0 +1,1 @@
+Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada ''Sociedad Escuela de Conductores Automóvil Club de Chile'', representada por Fernando Araya Granifo, para impartir el curso conducente a la obtención de licencia profesional clase A-1, A-2, A-3, A-4 y A-5 en la sede ubicada en Chacabuco 460 de Arica.
