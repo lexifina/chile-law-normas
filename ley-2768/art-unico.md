@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la cantidad de trescientos mil pesos ($ 300,000) en los gastos de reforzamiento de las defensas de la ciudad de Santiago contra las crecidas del rio Mapocho.
