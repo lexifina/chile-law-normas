@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Educación I. Municipalidad de Talca'', con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 278 con fecha 9 de febrero de 1998, y la escritura pública otorgada con fecha 3 de julio de 1998, ambos en la Notaría Pública de Talca, de don Eduardo Ramírez Letelier.
