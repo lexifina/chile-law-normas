@@ -1,0 +1,2 @@
+Artículo primero: Concédese, por Gracia, a cada uno de los menores, don Boris Jesús Mena Faúndez y a don Sebastián Alejandro Leiva Faúndez, una pensión equivalente al 50% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley No.
+18.647, que se emplea para fines no renumeracionales.
