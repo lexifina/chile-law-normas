@@ -1,0 +1,1 @@
+Artículo Trigésimo Tercero: Los inspectores municipales deberán denunciar dichas infracciones al Juzgado de Policía Local, también corresponderá a Carabineros denunciar las infracciones al artículo 9º de esta Ordenanza.

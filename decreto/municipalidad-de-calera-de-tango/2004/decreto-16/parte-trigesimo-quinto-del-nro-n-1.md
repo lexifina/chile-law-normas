@@ -1,0 +1,1 @@
+Artículo Trigésimo Quinto: Cuando la infracción se debiere a la mala instalación o deficiente fabricación de los avisos de propaganda, será responsable de ella el instalador autorizado o el fabricante del aviso.

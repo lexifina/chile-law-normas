@@ -1,0 +1,1 @@
+Artículo Trigésimo Cuarto: La Municipalidad podrá ordenar el retiro de todo aviso u otro medio de propaganda que se haya instalado en contravención a las normas de esta Ordenanza, a costa de su propietario y sin perjuicio del pago de la multa correspondiente.
