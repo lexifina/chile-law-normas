@@ -1,0 +1,1 @@
+Art. 56. Autorízase al Presidente de la República para invertir hasta la suma de 300,000 pesos en la instalacion y documentacion de las oficinas de reclutamiento; y hasta 700,000 pesos en el fomento del tiro nacional.
