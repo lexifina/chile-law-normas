@@ -1,0 +1,2 @@
+1°.- Suspéndase transitoriamente por el período de un año, a contar del 24 de mayo de 2001, la inscripción en el Registro Artesanal de la I a la IV Regiones, en todas sus categorías, en la sección pesquería de la especie Langostino colorado (Pleuroncodes monodon).
+2°.- Asimismo suspéndase por el mismo período, las inscripciones en el Registro Artesanal de la I a la IV Regiones, de todas las especies que constituyan fauna acompañante del recurso Langostino colorado.
