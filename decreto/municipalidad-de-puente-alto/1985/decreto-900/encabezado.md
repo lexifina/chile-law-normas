@@ -1,0 +1,4 @@
+MODIFICA LA ORDENANZA SOBRE DERECHOS MUNICIPALES POR PERMISOS, CONCESIONES Y SERVICIOS
+Puente Alto, 31 de Diciembre de 1985.- La Alcaldía decretó hoy lo que sigue: Núm. 900.- Vistos: El artículo 6° transitorio y demás pertinentes del Decreto Ley N° 3.063, de 1979, sobre Rentas Municipales, teniendo presente las facultades que me confiere el Decreto Ley N° 1.289, de 1976, Ley Orgánica de Municipios y Administración Comunal, el Decreto Alcaldicio N° 759, de 30 de Diciembre de 1983, que contiene la Ordenanza sobre Derechos Municipales por Permisos, Concesiones y Servicios, modificado por el Decreto Alcaldicio N° 875, de 30 de Diciembre de 1984, y, complementado por el Decreto Alcaldicio N° 96, de 31 de Enero de 1985.
+Considerando: La necesidad de adecuar el cobro de ciertos derechos municipales a la realidad socio - económica de los contribuyentes, de manera que pueda existir una mayor equidad tributaria.
+Decreto:
