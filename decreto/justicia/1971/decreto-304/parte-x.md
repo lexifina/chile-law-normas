@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "SECCIONAL COPIAPO DE LAS FUERZAS DE ORDEN EN RETIRO DE LA CAJA DE PREVISION DE CARABINEROS DE CHILE", con domicilio en Copiapó.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas diecinueve de Abril de mil novecientos sesenta y nueve, y treinta de Noviembre de mil novecientos setenta, otorgadas ante el Notario de Copiapó don Roberto Fuentes Hurtado.
