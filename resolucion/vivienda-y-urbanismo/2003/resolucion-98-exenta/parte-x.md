@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 98 de fecha 25 de marzo de 2003 de la Secretaría Regional Ministerial Minvu Región de Coquimbo, se modificó el guarismo 125.076 Unidades de Fomento por 74.508 Unidades de Fomento, contenido en la resolución exenta Nº 83 de fecha 12 de marzo de 2003.
