@@ -1,0 +1,1 @@
+Décima.- Para el caso de hospitalización en pensionado, se aplicará el arancel citado en la Cláusula Séptima, para los exámenes de apoyo clínico (laboratorio, rayos X y otros), derechos de pabellón, tratamientos especiales (transfusiones de sangre y plasma), medicamentos y cualquier otro procedimiento que sea indicado por el médico tratante.

@@ -1,0 +1,2 @@
+Decimosegunda.- Los honorarios médicos por atención en pensionado, no estarán comprendidos en las facturas del establecimiento, el cual no tendrá intervención alguna en su regulación y cobranza. Los respectivos honorarios serán acordados y cancelados por el paciente, de acuerdo con las normas pertinentes del Fondo de Salud del Ejército.
+Estas atenciones podrán contratarse con los profesionales médicos que tengan la calidad de funcionarios del respectivo establecimiento asistencial, cumpliendo previamente con lo dispuesto en la Cláusula Decimotercera.

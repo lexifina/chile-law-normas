@@ -1,0 +1,1 @@
+Segunda.- El personal atendido será el beneficiario del Fondo de Salud del Ejército, debidamente acreditado con sus tarjetas de identidad militar oficiales, TIM, TIFA o Credencial de Medicina Curativa y su carné de identidad cuando corresponda, en adelante denominados "Beneficiarios Convencionales".
