@@ -1,0 +1,2 @@
+1º.- Apruébanse los planes y programas de la Escuela de Conductores Profesionales denominada ''Escuela de Conductores Automóvil Club de Chile'', representada por don Mario Ignacio Gajardo Alcocer, correspondientes a los cursos conducentes a la obtención de licencia profesional clases A1, A2, A3, A4 y A5.
+2º.- Incorpórense los planes y programas aprobados al registro que para estos efectos llevará esta Secretaría Regional Ministerial.
