@@ -46,9 +46,9 @@ CV7 Cargo variable por recolección de aguas
 servidas 47,99
 CV8 Cargo variable por disposición de aguas
 servidas 3,26\
-El Cargo CV8 corresponde al valor asociado a la disposición propia del Servicio Municipal de Agua Potable y Alcantarillado de Maipú.
-Considerando que el Servicio Municipal de Agua Potable de Maipú dispone sus aguas servidas en redes de recolección de EMOS S.A., al cargo CVAL deberá adicionarse $0,14*IN18 por m3.\
-Una vez que entre en operación el Interceptor Maipú de EMOS S.A., al cargo anterior deberá adicionarse $4,67*IN18 por m3.\
+Párrafo Derogado
+Considerando que las aguas servidas recolectadas por el Servicio Municipal de Agua Potable y Alcantarillado de Maipú son dispuestas y tratadas por EMOS S.A., al cargo variable por servicio de alcantarillado CVAL. deberá adicionarse el cargo variable por interconexión en la disposición de aguas servidas definido en el decreto supremo Nº 76, del Ministerio de Economía, Fomento y Reconstrucción, de fecha 28 de febrero de 2000, publicado el 1 de marzo del año en curso.
+Párrafo Derogado
 b) AE/UDE: Arranque Equivalente y Unión Domiciliaria Equivalente. Sus valores son los que se indican en el cuadro siguiente y están referidos al diámetro del arranque de agua potable:
 Diametro AE/UDE
 (mm)
@@ -74,8 +74,7 @@ IPCo = 242,48
 IPMI : Indice de Precios de Productos Importados calculado como PMI/PMIo, en que PMI es el Indice de Precios al por Mayor de Productos Importados publicado por el INE y PMIo el correspondiente a diciembre de 1994.
 PMIo = 121,07
 IIPM : Indice de Precios al por Mayor, calculado como IPM/IPMo, en que IPM es el Indice de Precios al por Mayor publicado por el INE e IPMo el correspondiente a diciembre de 1994.
-IPMo = 123,09
-A continuación se indican los valores de ai, bi y ci para el respectivo INi:
+IPMo = 123,09 A continuación se indican los valores de ai, bi y ci para el respectivo INi:
 _______________________________________________________
 | NOTA: VER DIARIO OFICIAL N° 35.514, VIERNES 12 DE |
 | JULIO DE 1996, PAGINA 2. |
@@ -85,7 +84,8 @@ _______________________________________________________
 Se cobrará CFAP pesos mensualmente por el servicio de agua potable, independientemente del consumo, incluso si no hubiere.
 2.2. Cargo fijo mensual por alcantarillado:
 Se cobrará CFAL pesos mensualmente por el servicio de alcantarillado de aguas servidas, independientemente del consumo, incluso si no hubiere.
-Residuos Industriales Líquidos (Riles): Por cada control directo del efluente evacuado por las actividades económicas que se definen a continuación, el cargo CFAL se incrementará en los siguientes valores: - Para actividades económicas
+Residuos Industriales Líquidos (Riles): Por cada control directo del efluente evacuado por las actividades económicas que se definen a continuación, el cargo CFAL se incrementará en los siguientes valores:
+- Para actividades económicas
 tipos 1, 2 y 3: 72.844 pesos x IN2
 - Para actividades económicas
 tipo 4: 120.120 pesos x IN2
