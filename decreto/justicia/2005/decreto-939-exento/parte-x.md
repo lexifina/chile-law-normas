@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo del Turismo, Comercio y Servicios de Pirque", que podrá usar también el nombre "O.N.G. Cámara de Turismo, Comercio y Servicios de Pirque", con domicilio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 3.522, con fecha 23 de noviembre de 2004, ante el Notario Público de Puente Alto, don Eugenio Camus Mesa.
