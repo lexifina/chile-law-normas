@@ -1,0 +1,1 @@
+Nómbrase, Ministro de Planificación y Cooperación en calidad de Subrogante, al Ministro Secretario General de Gobierno, don Claudio Huepe García, por el período comprendido entre el 19 y el 23 de febrero de 2001, ambas fechas inclusive.
