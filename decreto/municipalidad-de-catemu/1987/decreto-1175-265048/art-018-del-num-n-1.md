@@ -1,0 +1,2 @@
+Artículo 18º.- Aquellos contribuyentes, respecto de los cuales la Municipalidad ha debido aplicar la presunción de su capital en conformidad a las normas del artículo 24 inciso 4 del DL 3.063 y 8º del reglamento, tendrán plazo para hacer uso del procedimiento que señala el inciso 2º del artículo 8º del reglamento, hasta 60 días corridos antes del término del semestre correspondiente.
+La rectificación que se solicite después del plazo señalado, se aplicará al semestre siguiente.

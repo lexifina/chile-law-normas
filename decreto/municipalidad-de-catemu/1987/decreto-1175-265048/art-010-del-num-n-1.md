@@ -1,0 +1,2 @@
+Artículo 10º.- Recibida la solicitud, el departamento de finanzas pedirá los informes técnicos necesarios para el ejercicio de la correspondiente actividad a los diferentes departamentos municipales o servicios públicos.
+Reunidos los antecedentes, deberá clasificar la actividad de acuerdo al artículo 14 del reglamento del artículo 23 y siguientes de la ley de rentas municipales (DS 484, Interior -"DO" 01.08.80) e informar a la Alcaldía si procede, para el otorgamiento de la autorización de funcionamiento mediante decreto.
