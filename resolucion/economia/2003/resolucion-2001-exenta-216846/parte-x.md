@@ -1,0 +1,2 @@
+1º Déjese sin efecto las autorizaciones para ejercer como Laboratorio o Entidad de Certificación en las actividades de inspección periódica señaladas en el considerando 1º, otorgadas al Centro de Estudios, Medición y Certificación de Calidad, Cesmec Ltda., RUT Nº 81.185.000-4, mediante resoluciones exentas SEC Nº 977, de fecha 31.05.2000 y Nº 1.465 de fecha 21.08.2000.
+2º La presente resolución exenta entrará en vigencia una vez notificada, sin perjuicio de su publicación en el Diario Oficial.
