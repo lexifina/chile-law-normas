@@ -1,0 +1,4 @@
+Artículo 1: Existirá en la Municipalidad de Las Cabras un Registro Público de personas jurídicas receptoras de fondos públicos a cargo de la Secretaría de Planificación Secplan.
+Para estos efectos se entenderán por transferencia de fondos públicos las subvenciones a personas jurídicas, sin prestación recíproca de bienes o servicios y todo subsidio que por cualquier motivo otorgue la Municipalidad de Las Cabras para financiamiento de actividades específicas y los gastos inherentes o asociados a la realización de éstos.
+Las personas jurídicas que postulen a estos fondos o subvenciones municipales deberán estar inscritas en el citado registro con anterioridad a su solicitud de conformidad a lo dispuesto en la ley Nº 19.862, y su reglamento.
+Asimismo deberán incorporarse al registro aquellas personas jurídicas que efectúen donaciones a la Municipalidad de Las Cabras, sujetas a algún beneficio tributario.
