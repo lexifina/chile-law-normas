@@ -1,0 +1,1 @@
+Artículo Primero: Declárase Zona Seca el pueblo de San Lorenzo de Tarapacá, Comuna de Huara, I Región, durante el período comprendido entre los días 01 y 15 de Agosto de cada año, ambas fechas inclusive.
