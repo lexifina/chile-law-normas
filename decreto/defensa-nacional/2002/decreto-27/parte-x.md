@@ -1,0 +1,1 @@
+Acéptase con fecha 6 de septiembre de 2002, la renuncia presentada por el Director General de la Defensa Civil de Chile, Brigadier de Ejército (R) don Víctor Arturo Rojas Martínez, RUN Nº 4.106.304-1.
