@@ -1,0 +1,3 @@
+Reglamento para solemnizar el aniversario de la declaracion de la Independencia
+El Director Supremo de la República de Chile, de acuerdo con el Excmo. Senado:
+Habiendo visto el acuerdo que se me ha pasado con fecha de primero del corriente sobre el modo i forma con que debe solemnizarse el día del aniversario de la declaracion de nuestra Independencia, i el glorioso recuerdo de los momentos en que sacudiendo Chile el ignominioso yugo de la esclavitud, recuperó sus derechos de libertad; conformándome en todo con él, declaro que dicha solemnizacion debe hacerse segun las disposiciones de los artículos siguientes:
