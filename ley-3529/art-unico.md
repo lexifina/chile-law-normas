@@ -1,0 +1,1 @@
+Artículo único.-Se autoriza la inversion de la suma de treinta i siete mil seiscientos sesenta i cinco pesos ($ 37, 665) en modificar el sistema de calefaccion i ventilacion de la Cámara de Diputados.
