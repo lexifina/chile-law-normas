@@ -1,0 +1,2 @@
+Artículo único.- Denomínanse como se indican los siguientes establecimientos educacionales ubicados en la comuna de Lebu, provincia de Arauco, VIII Región del Bío-Bío.
+- Profesora Rebeca Castro Araneda, a la Escuela Básica D No. 777 (ex-Escuela No. 1) - José Joaquín Pérez, a la Escuela Básica F No. 789 (ex-Escuela No. 27) - Armando Arancibia Olivos, a la Escuela Básica G No. 501 (ex-Escuela No. 28)
