@@ -1,0 +1,2 @@
+Artículo 3º. La Dirección Ejecutiva de la Escuela estará a cargo del Jefe del Departamento de Tasaciones y dos Peritos Tasadores nombrados por el Director General del Servicio, debiendo informar permanentemente sus decisiones a un Consejo Consultivo integrado por los Jefes de los Departamentos Jurídico y de Crédito y un representante de la asociación gremial mayoritaria del Servicio.
+A la Dirección Ejecutiva le corresponderá la preparación, organización, implementación, control y supervisión de la Escuela como asimismo la fijación de sus cursos y presupuesto.

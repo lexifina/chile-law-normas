@@ -1,0 +1,1 @@
+Artículo 7º. Los alumnos que aprobaren satisfactoriamente el módulo de Objetos Varios del curso a que se refiere la letra a) del artículo 4º, estarán en condiciones de ser designados en la función de Ayudante de Tasación cuando las necesidades del servicio así lo requieran, sin derecho a firma ni código de acceso al sistema informático.
