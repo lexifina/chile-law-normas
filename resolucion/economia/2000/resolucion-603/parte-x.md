@@ -1,0 +1,1 @@
+Por resolución N°603, de 23 de marzo de 2000, de esta Subsecretaría, autorízase a PESQUERA LA PENINSULA S.A. para ampliar actividades pesqueras con la nave ''Loa 7'', con cerco, en el litoral de la I y II Regiones, por fuera del área de reserva artesanal, sobre los recursos hidrobiológicos Jurel fino, Sardina, Vinciguerria.
