@@ -1,43 +1,56 @@
-Fíjase la escala de tarifas por los servicios prestados por el Ministerio de Relaciones Exteriores, por concepto de traducción de documentos y otros, en las siguientes cantidades:
 1.a. Traducciones al Español de documentos en idiomas Alemán, Francés, Inglés, Italiano y Portugués, pagarán las siguientes tarifas por página traducida:
 A) Partida de Est. Civil
-(Nac., Matrim. y Def.) $ 137.-
+(Nac., Matrim. y Def.) $ 676.-
 B) Diplomas, Certificados de
-estudio, cartas, etc $ 193.-
-C) Poderes, Contratos,
+estudio, cartas, etc $ 1.011.-
+C1) Poderes, Contratos,
 Sentencias Judiciales, todo
 documento de índole técnica
-o jurídica $ 255.-
+o jurídica relativa a personas
+naturales $ 1.450.-
+C2) Escrituras y estatutos de sociedades,
+Convenios, Contratos, Instrumentos
+Comerciales y otros de índole jurídica
+o especializada relativos a personas
+jurídicas. $ 2.000.-
 1.b. Del Español a los idiomas citados anteriormente:
-A) $ 159.-
-B) $ 239.-
-C) $ 287.-
+A) $ 843.-
+B) $ 1.178.-
+C1) $ 1.855.-
+C2) $ 2.500.-
 1.c. Traducciones al Español de documentos en Rumano, Checo, Holandés y/o Flamenco, Polaco, Servio- croata y/o Eslovano
-A) $ 159.-
-B) $ 239.-
-C) $ 287.-
+A) $ 843.-
+B) $ 1.178.-
+C1) $ 1.855.-
+C2) $ 2.500.-
 1.d. Del Español a los idiomas citados anteriormente:
-A) $ 193.-
-B) $ 287.-
-C) $ 380.-
+A) $ 1.011.-
+B) $ 1.350.-
+C1) $ 2.021.-
+C2) $ 2.728.-
 1.e. Traducciones al Español del Arabe, Búlgaro, Hebreo, Chino, Afrikaans, Danés, Finlandés, Griego, Húngaro, Japonés, Noruego, Sueco, Ruso, (Turco), Latín, etc.
-A) $ 193.-
-B) $ 287.-
-C) $ 329.-
+A) $ 1.011.-
+B) $ 1.350.-
+C1) $ 2.021.-
+C2) $ 2.728.-
 1.f. Del Español a los idiomas citados anteriormente:
-A) $ 287.-
-B) $ 329.-
-C) $ 419.-
+A) $ 1.686.-
+B) $ 2.033.-
+C1) $ 2.697.-
+C2) $ 3.641.-
 1.g. COPIAS A PUBLICO:
-A) $ 43.-
-B) $ 52.-
-C) $ 69.-
+A) $ 170.-
+B) $ 201.-
+C1) $ 266.-
+C2) $ 359.-
 1.h. COPIAS NUEVAS:
-A) $ 101.-
-B) $ 137.-
-C) $ 137.-
-2.a. Intérprete para Cartas Credenciales $ 4.433.-
+A) $ 405.-
+B) $ 506.-
+C1) $ 575.-
+C2) $ 776.-
+2.a. Intérprete para Cartas Credenciales $ 16.000.-
+(1 hora)
 2.b. Intérprete por Media Jornada
-(3 horas) $ 7.330.-
+(3 horas) $ 35.000.-
 2.c. Intérprete por Jornada Completa
-(6 horas) $ 14.647.-
+(6 - 8 horas) $ 55.000.-
