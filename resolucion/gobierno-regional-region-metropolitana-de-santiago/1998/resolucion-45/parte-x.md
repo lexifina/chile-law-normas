@@ -1,0 +1,3 @@
+1º Modifícase el Plan Regulador Metropolitano de Santiago, aprobado por resolución Nº 20 del Gobierno Regional Metropolitano del 6 de octubre de 1994, publicado en el Diario Oficial de 4 de noviembre de 1994, en el sentido que a continuación se indica:
+En el artículo 7.1.1.2, de su Ordenanza, referido a Sistema Vial Intercomunal, Cuadro 7, Código C 28 O, elimínase la calle La Piedad y tramo Avda. Pdte. Riesco-Nuestra Sra. del Rosario, comuna de Las Condes, y ancho mínimo 20.
+2º Déjase sin efecto la resolución Nº 34/98, de este Gobierno Regional, sin publicar, que contiene un error de referencia.
