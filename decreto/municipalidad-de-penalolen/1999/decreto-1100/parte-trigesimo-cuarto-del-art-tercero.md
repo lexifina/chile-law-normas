@@ -1,0 +1,2 @@
+Artículo Trigésimo Cuarto: De la modificación. El presente Reglamento podrá ser modificado a iniciativa del Alcalde o a solicitud de la mayoría absoluta de los miembros del Consejo, en sesión extraordinaria, especialmente convocada al efecto, que el Alcalde someterá a la aprobación del Concejo Municipal.
+Aprobada una modificación en la forma indicada, ésta sólo surtirá efecto a partir de la sesión Ordinaria siguiente y una vez aprobada y firmada la correspondiente acta.
