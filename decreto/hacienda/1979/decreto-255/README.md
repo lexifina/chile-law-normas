@@ -1,6 +1,6 @@
 # Decreto 255 de 1979, Ministerio de Hacienda: DEJA SIN EFECTO DECRETO Nº 240, DE 1979
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=179956&idVersion=1979-04-07>
-- Date: 1979-04-07 (LeyChile (BCN), versión «Texto Original» vigente desde el 7 de abril de 1979 (1979-04-07); publicada en el Diario Oficial el 7 de abril de 1979, promulgada el 20 de marzo de 1979)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=179956&idVersion=1981-10-01>
+- Date: 1981-10-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de octubre de 1981 (1981-10-01))
 - Text layer: html
 - Units: 7
