@@ -1,0 +1,2 @@
+Nómbrase, a contar desde la fecha del presente decreto, a don Víctor Andrés Ossa Frugone, RUT Nº 6.067.830-8, en el cargo de Director de la Unidad de Análisis Financiero (UAF) grado 1 de la Escala Fiscalizadores.
+La persona que se nombra, por razones impostergables de buen servicio, asumirá las funciones del cargo en que se le nombra, a contar desde la fecha que se señala, sin esperar la total tramitación de este decreto.
