@@ -1,0 +1,2 @@
+Artículo único.- Auméntase, por gracia, a doscientos escudos mensuales la pensión de que actualmente disfruta doña Liliana Páez viuda del ex Diputado don Fernando Rojas Wolf, y auméntase, asimismo, a cincuenta escudos mensuales la de cada una de sus hijas menores doña Cecilia y doña M. Fernanda Rojas Páez, con derecho de acrecer entre ellas.
+El gasto que demande la aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
