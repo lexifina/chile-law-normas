@@ -1,0 +1,1 @@
+Autorízase el funcionamiento de la Caja de Compensación de Asignación Familiar a los Obreros, instituida por la Asociación de Industriales de Calzado de Chile, y se aprueba su Reglamento Interno, protocolizado con fecha 28 de Septiembre de 1956, ante el notario de Santiago señor Pedro Cuevas.
