@@ -1,0 +1,4 @@
+DELEGA FACULTADES Y DEROGA RESOLUCION SEGUN INDICA
+Núm. 855.- Santiago, 7 de agosto de 2001.- Vistos: Lo dispuesto en los artículos 10 y 43 de la Ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en los artículos 481 y 482 del Código del Trabajo; en el artículo 5º letras a), d), f) y p) del D.F.L. Nº 2, de 1967, del Ministerio del Trabajo y Previsión Social, Orgánico de la Dirección del Trabajo; y en la Resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando: La conveniencia de avanzar en la desconcentración de funciones cuya magnitud en cantidad impide mantenerlas centralizadas, a objeto de agilizar y optimizar su funcionamiento, adecuándolo a la modernización de los procedimientos de fiscalización emprendida por el Servicio y materializada en la Orden de Servicio Nº 4, de 12.06.2001 y la Circular 88, de 05.07.2001.
+R e s u e l v o:
