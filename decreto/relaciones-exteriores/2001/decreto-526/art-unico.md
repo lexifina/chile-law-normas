@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Administrativo para la aplicación del Convenio de Seguridad Social, suscrito entre la República de Chile y los Estados Unidos de América el 16 de febrero de 2000; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
