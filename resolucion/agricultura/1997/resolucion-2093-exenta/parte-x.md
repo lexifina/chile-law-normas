@@ -1,0 +1,1 @@
+Rectifíquese el Nº 4 de la parte resolutiva de la resolución Nº 1.810, de 25 de junio de 1997, en el sentido que la resolución que se deroga es la Nº 1.086, de 6 de julio de 1989, del Servicio Agrícola y Ganadero.
