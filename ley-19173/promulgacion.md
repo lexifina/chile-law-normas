@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el N° 1° del Artículo 82 de la Constitución Política de la República, y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 26 de Octubre de 1992.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Alejandro Hales Jamarne, Ministro de Minería.- René Cortázar Sanz, Ministro del Trabajo y Previsión Social.- Jaime Tohá González, Ministro Presidente de la Comisión Nacional de Energía.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Iván Valenzuela Rabi, Subsecretario de Minería.
