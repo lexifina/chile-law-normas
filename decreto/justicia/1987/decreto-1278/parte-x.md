@@ -1,0 +1,1 @@
+Apruébase el acuerdo de disolución y cancélase la personalidad jurídica de la entidad denominada "Fundación Mauricio Braun", concedida por Decreto Supremo de Justicia No. 819, de 18 de junio de 1980 y con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y Antártica Chilena.
