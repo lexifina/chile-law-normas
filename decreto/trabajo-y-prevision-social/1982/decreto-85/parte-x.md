@@ -1,0 +1,2 @@
+Agrégase el siguiente nuevo artículo transitorio, al reglamento para la aplicación de la Ley Nº 16.744, aprobado por decreto supremo Nº 101, de 29 de Abril de 1968, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión social:
+"Artículo 19º transitorio.- El Supremo Gobierno, durante el año 1982, designará libre y directamente a los representantes médicos señalados en las letras b) y c) del artículo 78º de la Ley Nº 16.744, sin sujeción al procedimiento contemplado en el artículo 82º del presente decreto.".
