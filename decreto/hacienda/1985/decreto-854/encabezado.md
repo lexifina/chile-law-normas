@@ -1,0 +1,3 @@
+DISPONE LA APLICACION DEL SEXTO PROTOCOLO ADICIONAL AL ACUERDO COMERCIAL No. 16SECTOR DE LA INDUSTRIA QUIMICA DERIVADA DEL PETROLEO
+Núm. 854.- Santiago, 04 de Octubre de 1985.- Vistos y Considerando: El Decreto No. 256 del Ministerio de Hacienda, publicado en el Diario Oficial el día 28 de Mayo de 1983; el Sexto Protocolo Adicional al Acuerdo Comercial No. 16 del Sector de la Industria Química derivada del Petróleo; las facultades que me confiere el Tratado de Montevideo de 1980 y el Oficio Reservado No. 1950, de fecha 11 de Abril de 1985, de la Dirección General de Relaciones Económicas Internacionales,
+Decreto:
