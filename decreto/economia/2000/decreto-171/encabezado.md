@@ -1,0 +1,3 @@
+MODIFICA DECRETO NUMERO 43, DE 2000
+Núm. 171.- Santiago, 17 de abril de 2000.- Visto: Lo informado por el Consejo Nacional de Pesca, mediante carta de fecha 24 de enero de 2000; por la División de Desarrollo Pesquero de la Subsecretaría de Pesca en memorándum Nº 158 de 1 de marzo de 2000; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; en el DFL Nº 5 de 1983; en el artículo 2 Nº 47 de la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el DS Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el DS Nº 43 de 2000, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 10.336,
+D e c r e t o:
