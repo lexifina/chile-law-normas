@@ -1,0 +1,3 @@
+1º.- Desígnase a contar del 01 de octubre de 1986, a don Francisco Javier García Martínez, RUT Nº 6.554.704-K, actual profesional grado 7º de la E.U.S. de la Secretaría y Administración General del Ministerio de Minería, en el cargo de. Secretario Regional Ministerial de Minería de la XII Región, grado 5º de la E.U.S. del Escalafón de Directivos de la Secretaría y Administración General del Ministerio de Minería con Sede en Punta Arenas.
+2º.- Impútese el gasto correspondiente al subtítulo 21, ítem 01, asíg. 001, del presupuesto corriente de la Secretaría y Administración General del Ministerio de Minería.
+3º.- El funcionario antes individualizado deberá rendir fianza en el cumplimiento de sus funciones.
