@@ -1,0 +1,1 @@
+Núm. 1,472.- Santiago, 18 de Diciembre de 1928. Por cuanto entre la República de Chile y la República de Colombia se concluyó y firmó en Bogotá el 16 de Noviembre de 1914, un Tratado de Extradición cuyo texto es, a la letra, como sigue:
