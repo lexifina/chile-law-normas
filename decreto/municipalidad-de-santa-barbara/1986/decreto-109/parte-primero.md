@@ -1,0 +1,1 @@
+Primero.- Prorrógase a contar del 21 de Febrero de 1986, la vigencia del Decreto Alcaldicio No. 232, del 26 de Noviembre de 1981, el cual fue publicado en el Diario Oficial para dar cumplimiento a la Ley que contiene la Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios, de la Ilustre Municipalidad de Santa Barbara.
