@@ -1,0 +1,6 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA A EMPRESA DE SERVICIOS SANITARIOS DE ATACAMA S.A.
+Núm. 91 exento.- Santiago, 2 de Noviembre de 1992.- Visto: Artículos N°s 1° y 3° del DL. N° 799, de 1974, modificado por el DFL. N° 09012-2.345 de 1979; decreto N° 1.407 de 1991, modificado por el 090decreto N° 45 de 1992, todos del Interior; circular N° 9.277 de 1975; Ord. N° 000456 de 1992 de Emssat S.A.; Ord. N° 08539 de 1992 de Corfo; resolución N° 55 de 1992 de la Contraloría General de la 090República y antecedentes que se acompañan.
+Considerando:
+1.- Que, la Empresa de Servicios Sanitarios de Atacama S.A. EMSSAT S.A.-, ha solicitado autorización para que varios vehículos de su propiedad, puedan circular los días Sábados, Domingos y Festivos, exentos de portar el disco fiscal, el cual será sustituido por el logotipo de la Empresa, en atención a la naturaleza de las funciones de servicio público que presta esta Empresa, las que demandan una atención permanente y continua.
+2.- Que, por otra parte la Empresa antes citada, ha solicitado autorización para que el vehículo asignado a la Gerencia General de esa Empresa, pueda circular en días Sábados, Domingos y Festivos, exentos de portar tanto el disco distintivo fiscal como el logotipo de social, atendidas las funciones de representación inherentes al cargo.
+Decreto:
