@@ -1,0 +1,2 @@
+Artículo 13° Facúltase a la Caja de Previsión de Empleados Particulares para cargar en la cuenta corriente de sus deudores hipotecarios las sumas de dineros que proporcionalmente les corresponda soportar, por obras que constituyen bienes comunes que deban ejecutarse en grupos habitacionales cuya construcción se encuentre pendiente, pero respecto de los cuales existen viviendas que ya les han sido entregadas y escrituradas.
+El Consejo de la Institución fijará un plazo no superior a 60 meses para el reembolso de las sumas ante dichas.
