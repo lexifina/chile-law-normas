@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de la Ciencia Cristiana de Viña del Mar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de noviembre de 1984 y 02 de enero de 1989, otorgadas ante los Notarios Públicos de Viña del Mar, don Raúl Tavolari Vásquez y doña Eliana Gervasio Zamudio, respectivamente.
