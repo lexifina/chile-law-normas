@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 471 exenta.- Santiago, Mayo 13 de 1991.- Vistos y Considerando: el DFL. N° 10, de 1981, de Telecomunicaciones; el Decreto de Interior N° 1.082, de 1971; la Resolución exenta N° 586, de 1990, de esta Entidad; el Acuerdo de Directorio N° 38/91, adoptado en Sesión N° 5 del 2 de Abril de 1991, que aprobó la emisión postal "XXI Período Ordinario de Sesiones de la Asamblea General de la O.E.A.", la Resolución N° 1.050, de 1980, de la Contraloría General de la República; y en uso de las Atribuciones que me confiere la Resolución N° 231, de 1990, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
