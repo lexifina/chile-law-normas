@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar desde el 10 de Agosto de 1987, a D. Carlos Francisco Nicolás Galeb (RUT 7.967.711-6), Ingeniero Civil Industrial, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la III Región de Atacama, grado 5° eus., del Escalafón Directivo de Secretarios Regionales Ministeriales con derecho a un 80% de Asignación Profesional y la Asignación de Zona correspondiente.
+Déjase constancia que el Sr. Nicolás G., asumirá sus funciones en la fecha señalada anteriormente, por razones de servicio.
+El Sr. Nicolás G., deberá rendir la póliza de Fidelidad Funcionaria pertinente Impútese el gasto que demande este decreto, al Item 07.01.01.21.01.001. del Presupuesto de la Subsecretaría de Economía.
