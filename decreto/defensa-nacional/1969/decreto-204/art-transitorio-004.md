@@ -1,0 +1,1 @@
+Artículo 4º.- Al personal de la Dirección de Fronteras y Límites que le es aplicable el último artículo transitorio del D.F.L. Nº 1, de 1968, le será específicamente aplicable el Título V de ese texto legal, con excepción de lo dispuesto en el Art. 208º de él.

@@ -1,0 +1,1 @@
+Artículo 26º.- Para los efectos de completar el tiempo mínimo como Teniente 2º y Subteniente, a las promociones de Oficiales del 1º de Enero de 1961, 1.o de Enero de 1962 y 1.o de Enero de 1963, les serán aplicables las disposiciones contenidas en los artículos 3º y 8º transitorios del D.F.L. N.o 4, de 1966.
