@@ -1,0 +1,1 @@
+Artículo primero: Aprueba designación de don Luis Celis Muñoz como representante del Colegio de Profesores de Chile A.G., ante el Consejo Nacional del Libro y la Lectura, en reemplazo de don William Thayer Morel, por el período que resta para completar los 2 años de designación inicial, esto es hasta septiembre de 1999.
