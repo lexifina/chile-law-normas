@@ -1,0 +1,2 @@
+Artículo 22. El peticionario del derecho deberá acreditar con copias de la inscripción correspondiente, su dominio sobre el inmueble donde se encuentre ubicada la captación, o la autorización de su dueño.
+Si la obra de captación está ubicada en un bien nacional de uso público, se requerirá la autorización del organismo bajo cuya administración éste se encuentre. Tratándose de un bien fiscal, se requerirá la autorización del Ministerio de Bienes Nacionales.
