@@ -1,0 +1,1 @@
+Artículo 1º: Mientras no se contemple en la planta de la Dirección de Seguridad Pública e Informaciones el cargo de Jefe de Servicio de Bienestar, las referencias que este Reglamento y el Reglamento General hacen a éste se deberán entender efectuadas a quien se asigne dicha función, en conformidad a las normas vigentes.
