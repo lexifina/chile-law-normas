@@ -1,0 +1,1 @@
+ARTICULO UNICO.- El Sarjento Mayor retirado de Ejército, jefe de la guardia de la H. Cámara de Diputados, don Antonio María Torres, gozará del rango, prerrogativas i sueldo correspondiente al empleo de Teniente Coronel de Ejército como si estuviera en servicio activo.
