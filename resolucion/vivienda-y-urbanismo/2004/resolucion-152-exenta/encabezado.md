@@ -1,0 +1,3 @@
+SEGUNDO LLAMADO A POSTULACION PARA 281 VIVIENDAS DINAMICAS SIN DEUDA EN COMUNA DE ANTOFAGASTA
+Núm. 152 exenta.- Antofagasta, 2 de abril de 2004.- Vistos: La resolución exenta Nº253 (V y U) de 1997, publicada en el Diario Oficial de 17 de febrero de 1997 y sus modificaciones posteriores; lo establecido en el decreto supremo Nº62 (V y U) de 1984 y sus modificaciones posteriores; lo establecido en el decreto Nº397 (V y U) de 1976 Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo y mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región, subrogante,
+R e s u e l v o:
