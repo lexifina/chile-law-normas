@@ -1,0 +1,3 @@
+1. Acéptase la renuncia voluntaria que don Raúl Figueroa Martínez formula a su cargo de Director de la Caja de Previsión de los Empleados y Obreros de la Empresa Metropolitana de Obras Sanitarias, a contar del 01 de julio del año en curso.
+2. Nómbrase a don Tulio Espinoza Palma, Brigadier General, RUT No. 588.476-4, para que desempeñe el cargo de Director de la Caja de Previsión de los Empleados y Obreros de la Empresa Metropolitana de Obras Sanitarias, a partir del 01 de julio de 1986.
+3. Se declara que por razones de buen servicio el Sr. Espinoza Palma deberá asumir de inmediato estas funciones, en la fecha indicada.
