@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. José Alberto Revello Leyton, RUN. 5.738.278-3, en el cargo de Director del Servicio de Salud Atacama, grado 6° EUS, 80% de asignación profesional, a contar del 03 de Diciembre de 1988 y hasta el 31 de Marzo de 1989, en calidad de suplente del Dr. Juan Aníbal Mendoza Gómez quien se encuentra haciendo uso de seis meses de licencia médica, por salud no recuperable.
+2.- Declárase que el desempeño de estas funciones est afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumió en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que con la presente designación el Dr. Revello Leyton, conserva la propiedad del cargo de Director del Hospital de Copiapó, grado 7° EUS., del cual es titular.
+4.- Cárguese el gasto correspondiente a los Items 21-03-003 y 21-02-002 del Presupuesto del Servicio de Salud Atacama.
