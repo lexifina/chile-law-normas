@@ -1,0 +1,7 @@
+1.o Desde la fecha de vigencia del presente decreto, las Municipalidades de Santiago y Valparaíso y las de aquellas comunas que sean asiento de Comisariatos Departamentales de Subsistencias y Precios otorgarán permisos y patentes para ejercer el comercio en Ferias Libres y renovarán los permisos o patentes que existan actualmente, ajustándose a lo dispuesto en el artículo 1.o del decreto supremo N.o 811, de 3 de Septiembre de 1946.
+2.o Las Municipalidades a que se refiere el presente decreto deberán comunicar al Comisariato respectivo el lugar o sector en el cual se establecerá una Feria Libre.
+3.o La autorización previa establecida en el artículo 1.o será otorgada por los Comisariatos Departamentales correspondientes y la tramitación de las respectivas solicitudes se regirá por las disposiciones del decreto supremo N.o 811, ya referido, en cuanto les sean aplicables.
+4.o Sólo se otorgará la autorización para el ejercicio del comercio en Feria Libre a aquellos solicitantes que acrediten ser productores directos de las mercaderías que se proponen expender.
+5.o Las autorizaciones concedidas de conformidad al presente decreto son intransferibles.
+6.o No requerirá autorización previa del Comisariato la instalación de comerciantes o productores en recintos municipales.
+7.o El presente decreto importa una orden del Comisariato y la infracción a cualquiera de sus disposiciones será castigada por este organismo con la cancelación definitiva del permiso y con las demás sanciones establecidas en el decreto ley número 520.
