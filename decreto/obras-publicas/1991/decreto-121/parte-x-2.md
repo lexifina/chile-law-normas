@@ -1,0 +1,1 @@
+2.- Apruébase el siguiente Reglamento para la Aplicación del decreto con fuerza de ley N 382, de 1988, del Ministerio de Obras Públicas, en lo referente al régimen de concesiones de los servicios públicos sanitarios.
