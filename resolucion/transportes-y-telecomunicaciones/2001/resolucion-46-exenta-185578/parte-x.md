@@ -1,0 +1,1 @@
+El Ministerio de Transportes y Telecomunicaciones llama a un proceso de licitación pública para disponer el uso de las vías de la ciudad de Concepción, que se precisará en las bases técnicas a que deberá sujetarse esta licitación, para la prestación de los servicios de transporte público, urbano y remunerado de pasajeros.
