@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese un suplemento de un mil novecientos ochenta pesos al ítem 24 de la partida 1.° del presupuesto del Ministerio del Interior, para el servicio de la Guardia de la Cámara de Senadores.
