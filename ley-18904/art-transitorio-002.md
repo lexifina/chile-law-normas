@@ -1,0 +1,1 @@
+Artículo 2°.- El presupuesto asignado en la Ley de Presupuestos del Sector Público correspondiente al año 1990, a la Secretaría Ejecutiva del Comité de Inversiones Extranjeras, partida 07, capítulo 21, programa 01, se entenderá que corresponde al presupuesto del Comité de Inversiones Extranjeras.
