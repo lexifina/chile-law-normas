@@ -1,0 +1,7 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de Municipalidades Departamento Legal Cursa con alcances decreto N° 928, de 1987, del Ministerio del Interior N° 28.936.- Santiago, 02.11.87.
+Esta Contraloria General ha tomado razón del decreto del epígrafe, por el cual se nombra Alcalde de la Municipalidad de Ollague, a contar del 31 de Julio de 1987, a don Eduardo Ahumada Mandiola, por cuanto se ajusta a las normas legales que le sirven de fundamento. No obstante, cumple con hacer presente que, en conformidad con lo prevenido en el artículo 169° del decreto con fuerza de ley 338, de 1960, el citado servidor ha cesado, por el solo ministerio de la ley, en el cargo de Secretario Municipal de la propia Municipalidad de Ollague, que hasta esa fecha desempeñaba.
+Asimismo, cabe reiterar lo expresado en el dictamen N° 25.768, de 1987, en orden a que cuando las designaciones de Alcaldes recaigan en personas que desempeñan cargos incompatibles con aquél, debe citarse expresamente en la parte considerativa del decreto respectivo la indicada disposición legal y acompañar, como alli se establece, una aceptación formal del nuevo cargo.
+Con los alcances que anteceden, se da curso regular al documento del rubro.
+Transcribase a la Municipalidad de Ollague y a la Contraloria Regional de Antofagasta.
+Saluda atentamente a US.- Miguel Solar Mandiola, Contralor General subrogante.
+Al señor Ministro del Interior Presente
