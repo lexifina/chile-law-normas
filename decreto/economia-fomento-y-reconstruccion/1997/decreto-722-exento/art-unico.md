@@ -1,0 +1,3 @@
+Artículo único: Modifícase el Nº 1) del artículo 2º del Decreto exento Nº 608, de 1997, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la cuota de 400 toneladas de Merluza del sur (Merluccius australis) a ser extraída durante el mes de diciembre de 1997, en el área de pesca denominada Aguas Interiores Norte, comprendida entre el límite norte de la XI Región y el paralelo 47° L.S. se fraccionará de la siguiente manera:
+a) 300 toneladas a ser extraídas entre el 1 y el 8 de diciembre, ambas fechas inclusive.
+b) 100 toneladas a ser extraídas entre el 12 y el 15 de diciembre, ambas fechas inclusive.
