@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en el Boletín de las Leyes y Decretos del Gobierno.- Dr.
+J. MENDEZ.- J. Pradenas Muñoz.
