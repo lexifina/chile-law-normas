@@ -1,0 +1,2 @@
+Artículo 12: Remítanse todos los antecedentes a la Secretaría Regional Ministerial del Ministerio de Vivienda y Urbanismo X Región de Los Lagos para su revisión e Informe Técnico favorable de acuerdo a lo previsto en la letra c), Artículo 36 de la Ley Nº 19.175, Orgánica sobre Gobierno y Administración Regional para la prosecución del proceso a nivel regional.
+Anótese, tramítese, comuníquese y archívese.- Alcalde, Secretario Municipal.
