@@ -1,0 +1,2 @@
+Exceptúase a los Consejos o cuerpos colegiados de los Departamentos, Oficinas o Servicios de Bienestar, fiscalizados por la Superintendencia de Seguridad Social según lo establecido en el artículo 24 de la Ley No. 16.395 de 1966, del receso que los afecte dispuesto por el decreto ley No. 49, de 1973.
+Esta resolución no se aplicará al Servicio de Bienestar del Magisterio y de los funcionarios de pendientes del Ministerio de Educación Pública.
