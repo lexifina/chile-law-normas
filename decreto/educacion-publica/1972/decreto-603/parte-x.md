@@ -1,0 +1,1 @@
+Prohíbese, salvo expresa autorización del Consejo de Monumentos Nacionales, otorgada en la forma señalada en la ley N° 17.288, la colocación de placas, láminas, insignias, grabados, letreros y cualquier otra anotación en los Monumentos Públicos e Históricos de la nación.
