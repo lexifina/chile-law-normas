@@ -1,0 +1,8 @@
+CREA COMISION ASESORA EN ASUNTOS RELACIONADOS CON "UNA EDUCACION PARA LA PAZ"
+Núm. 435 exento.- Santiago, 19 de Agosto de 1993.
+Considerando:
+Que, la Convención de los Derechos del Niño, ratificada por Chile el 19 de Agosto de 1990, establece, entre otros, que "la educación del niño deberá estar encaminada a su preparación para una vida responsable en una sociedad libre, con espíritu de comprensión, paz, tolerancia, igualdad de los sexos y amistad entre todos los pueblos, grupos étnicos nacionales y religiosos y personas de origen indígena";
+Que, el niño debe estar preparado para una vida independiente en sociedad;
+Que, los menores pasan una parte importante de su vida en los establecimientos educacionales y, en consecuencia, éstos deben ofrecer un espacio apropiado para su desarrollo;
+Que, es necesario que, al interior de estos establecimientos exista reflexión y diálogo sobre la paz y el entendimiento entre todos los seres humanos que, los contenidos sobre estos temas sean considerados en los programas de estudios de los distintos niveles educativos;
+Que, se considera conveniente designar una Comisión Asesora representativa de diversas oficinas, organismos y programas que se preocupe especialmente de los asuntos relacionados con las proposiciones que se han incluido en el documento "Una Educación para la Paz";y, Visto: Lo dispuesto en las Leyes N°s 16.436, 16.840 y 18.956; Decreto Supremo de Educación N°13.057 de 1969; Resolución N°55 de 1992 de la Contraloría General de la República y en los artículos 32 N°8 y 35 de la Constitución Política de la República de Chile, Decreto:
