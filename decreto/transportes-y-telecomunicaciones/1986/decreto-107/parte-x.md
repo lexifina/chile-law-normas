@@ -1,0 +1,1 @@
+Prorrógase hasta el 25 de Marzo de 1987, el plazo para la iniciación del servicio señalado en el artículo 10º del Decreto Supremo Nº 27 de fecha 27 de febrero de 1985 del Ministerio de Transportes y Telecomunicaciones, que otorgó a don Fernando Wilson Zambra Alzamora, concesión de radiodifusión sonora en Onda Media, para la ciudad de La Serena.
