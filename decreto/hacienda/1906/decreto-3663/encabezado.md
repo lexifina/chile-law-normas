@@ -1,0 +1,2 @@
+Núm. 3.663.- Santiago, 13 de setiembre de 1906.- Teniendo presente lo informado por el injeniero consultor técnico de la Armada, don Emilio De Vidtz, comisionado especialmente para el objeto sobre el cual recae esta resolucion, i visto ademas lo dispuesto en la lei número 1.829, de 7 de febrero del corriente año i en los decretos números 1.529 i 2.603, de fechas 7 de abril i 20 de junio últimos,
+Decreto:
