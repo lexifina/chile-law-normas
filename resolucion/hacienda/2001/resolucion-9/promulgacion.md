@@ -1,0 +1,1 @@
+La presente resolución se publicará en extenso en la página web del Servicio de Impuestos Internos en Internet (www.sii.cl) y en el Boletín del Servicio del mes de febrero del año 2001.- Javier Etcheberry Celhay, Director.
