@@ -1,0 +1,1 @@
+Artículo 1°- Las ternas para el nombramiento de los funcionarios y personal de empleados de secretaría de la Corte que se crea por este decreto ley, no serán formadas ni propuestas al Ministerio de Justicia mientras esta Secretaría de Estado no ponga a disposición de la Corte Suprema el local en que este Tribunal deba funcionar.
