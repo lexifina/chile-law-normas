@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Mutual Santiago Watt, Temuco'', con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 18 de octubre de 1996 y 1º de septiembre de 1997, otorgadas ante los Notarios Públicos de Temuco, don Alfredo Ismael Salas Altamirano y de Santiago, don Eduardo Javier Diez Morello, respectivamente.
