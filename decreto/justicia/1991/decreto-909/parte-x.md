@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club de Yates de Higuerillas", con domicilio en la provincia de Valparaíso, y personalidad jurídica concedida por decreto supremo No.
+5.305 de fecha 15 de noviembre de 1956, en los términos de que da testimonio la escritura pública de fecha 25 de junio de 1990, otorgada ante el Notario Público de Viña del Mar, doña Elsa Naranjo Quaglia, suplente de doña Irma Naranjo Quaglia.
