@@ -1,0 +1,2 @@
+1.- Cadúcase de acuerdo a lo dispuesto en el
+artículo 23º, letra e) de la Ley Nº 18.168, de 1982, la Concesión de Radiodifusión Sonora en Onda Larga (actual Onda Media), en la ciudad de Huasco, transferida a doña Guillermina Quezada Campusano por decreto supremo Nº 33 del 10 de Marzo de 1978 del Ministerio de Transportes y Telecomunicaciones, la que anteriormente habla sido otorgada a doña Greta Pizarro Bugueño por decreto supremo Nº 490 del 29 de Marzo de 1968 del Ministerio del Interior.
