@@ -1,0 +1,1 @@
+Art. XI. Las conservas de frutas de clima tropical, originarias del Perú y las conservas de clima templado, originarias de Chile, serán admitidas en el otro país con una rebaja de cincuenta por ciento (50%) sobre todos los derechos fiscales de importación y adicionales de los mismos fijados en los aranceles respectivos.

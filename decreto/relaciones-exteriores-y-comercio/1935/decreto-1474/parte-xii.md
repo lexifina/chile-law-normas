@@ -1,0 +1,1 @@
+Art. XII. En el caso de que se estableciera en Chile algún gravamen fiscal sobre los hilados de algodón, los de procedencia peruana quedarían liberados de todo impuesto, pero sólo hasta la cantidad anual de quinientos mil (500.00) kilos netos.
