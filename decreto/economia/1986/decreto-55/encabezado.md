@@ -1,0 +1,5 @@
+MODIFICA DECRETOS N°s 360 DE 1982, 186, DE 1983 Y 93, DE 1985
+Núm. 55.- Santiago, 21 de Febrero de 1986.- Vistos: Artículo 3° del Decreto Ley No. 799 de 1974, modificado por el DFL No. 12-2.345 de 1979 del Ministerio del Interior; Circular No. 9.277 de 1975 y Resoluciones N°s. 600 de 1977 y 1050 de 1980 todos de la Contraloría General de la República; lo solicitado por la Industria Azucarera Nacional S.A. Decretos de Economía N°s 360/82, 186/83 y 93/85;
+Considerando:
+Que, por Decretos de Economía N°s 360 de 1982, 186 de 1983 y 93 de 1985, se asignó a los Gerentes de las Plantas de la Industria Azucarera Nacional S.A. IANSA., vehículos autoriz ndolos para circular en días S bados en la tarde, Domingos y festivos, en cumplimiento de labores propias de la Industria, Que, los vehículos asignados fueron enajenados en remate público, debido al intenso uso que fueron sometidos en las distintas regiones, precisaban de reparaciones que demandaban gastos de repuestos y mantenciones onerosas para la Industria, Que, se hace necesario la modificación de los decretos antes citados, eliminando los vehículos y asignando otros en sus reemplazos,
+Decreto:
