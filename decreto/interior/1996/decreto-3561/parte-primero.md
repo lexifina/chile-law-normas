@@ -1,0 +1,3 @@
+Artículo primero: Declárase Duelo Oficial en todo el territorio de la República, los días 31 de agosto, 1° y 2 de septiembre del presente año, con motivo del fallecimiento del Almirante don José Toribio Merino Castro.
+Durante estos días se izará el Pabellón Nacional a media asta en la sede de Gobierno, en las Oficinas y Reparticiones Públicas y en las Unidades de las Fuerzas Armadas y Carabineros, y se suspenderán los actos y ceremonias de Gobierno que revistan el carácter de festejo.
+Se faculta, además, a las personas y entidades particulares para izar en igual forma el Pabellón Nacional en todos los edificios, residencias o establecimientos de carácter privado.
