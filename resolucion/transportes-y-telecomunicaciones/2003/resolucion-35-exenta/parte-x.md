@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 175/01 en el sentido de incorporar, para la prestación de servicios rurales e interurbanos con minibuses, los siguientes tramos: Cochrane - Caleta Tortel; Puerto Sánchez - Bahía Murta; Cochrane - Bahía Silva; La Junta - Puerto Raúl Marín Balmaceda; Puerto Río Tranquilo - Bahía Exploradores.
