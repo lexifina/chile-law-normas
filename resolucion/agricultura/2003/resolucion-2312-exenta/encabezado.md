@@ -1,7 +1,0 @@
-RECONOCE ZONA LIBRE DE PESTE PORCINA CLASICA LOS ESTADOS DE BAJA CALIFORNIA NORTE, BAJA CALIFORNIA SUR, CAMPECHE, CHIGUAGUA, QUINTANA ROO Y SINALOA DE MEXICO
-Núm. 2.312 exenta.- Santiago, 26 de agosto de 2003.- Vistos: Lo dispuesto en la ley Nº 18.755, modificada por la ley Nº 19.283; el DFL RRA Nº 16, de 1963, que para la internación de animales y productos pecuarios dispone cumplir las exigencias de orden sanitario que se especifiquen en cada caso; la ley Nº 18.164; las resoluciones exentas Nº 3.138 de 1999 y Nº 1.150 de 2000, ambas de la Dirección Nacional del Servicio Agrícola y Ganadero.
-Considerando:
-1. Que la autoridad sanitaria competente ha solicitado el reconocimiento de Zona Libre de Peste Porcina Clásica los Estados de Baja California Norte, Baja California Sur, Campeche, Chiguagua, Quintana Roo y Sinaloa, de los Estados Unidos de México.
-2. Que la información técnica epidemiológica proporcionada por las autoridades competentes de la Dirección General de Salud Animal, de la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, de los Estados Unidos Mexicanos, acreditan la situación de libre de Peste Porcina Clásica de dichos territorios.
-3. Que la evaluación epidemiológica de los antecedentes, en conjunto con información específica sobre la situación sanitaria de dicho país, realizada por el Departamento de Protección Pecuaria, ratifican lo expuesto por la autoridad competente de México.
-R e s u e l v o:
