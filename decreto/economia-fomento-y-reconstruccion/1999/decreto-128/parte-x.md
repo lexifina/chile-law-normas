@@ -59,7 +59,9 @@ INi = ai x IIPC + bi x IPMI + ci x IIPM
 donde:
 IIPC : Indice de Precios al Consumidor, calculado como IPC/IPCo, en que IPC es el Indice de Precios al Consumidor, publicado por el INE e IPCo el correspondiente a diciembre de 1997.
 IPCo = 296,67 IPMI : Indice de Precios de Productos Importados calculado como PMI/PMIo, en que PMI es el Indice de Precios al por Mayor de Productos Importados Publicado por el INE e IPMIo el correspondiente a diciembre de 1997.
-IPMIo = 131,05 IIPM : Indice de Precios al por Mayor, calculado como IPM/IPMo, en que IPM es el Indice de Precios al por Mayor publicado por el INE e IPMo el correspondiente a diciembre de 1997.
+IPMIo = 131,05
+IIPM : Indice de Precios al por Mayor, calculado como IPM/IPMo,
+en que IPM es el Indice de Precios al por Mayor publicado por el INE e IPMo el correspondiente a diciembre de 1997.
 IPMo = 139,97
 A continuación se indican los valores de ai, bi y ci para el respectivo INi.
 b.1) Grupo 1
@@ -108,23 +110,21 @@ El sobreconsumo, entendiéndose como tal, el exceso de consumo sobre 40 metros c
 En las zonas abastecidas por sistemas de producción que incorporen la fluoruración del agua potable, los cargos CV2 y CV3 se incrementarán en 1,31 y 1,98 pesos respectivamente.
 2.4. Cargo variable por servicio de alcantarillado de aguas servidas:
 Se cobrará CVAL pesos por metro cúbico consumido de agua potable a los usuarios del servicio de alcantarillado de aguas servidas.
-En los sistemas correspondientes a la cuenca de Mapocho, en los que exista el servicio de alcantarillado de aguas servidas, el cargo CV8 se incrementará en $CAPTi x CTj.
-Donde CAPTi se define como el cargo adicional por tratamiento de aguas servidas en el grupo i.
+En los sistemas en los que exista el servicio de tratamiento de aguas servidas, el cargo CV8 se incrementará en 21,02 pesos para el sistema Colina-Esmeralda y en 80,21 pesos el sistema Lampa.
 CAPT1 = 21,02 pesos
-CAPT2 = 80.21 pesos
+CAPT2 = 80,21 pesos
 Donde CTj se especifica como:
-CTj: Factor de grado de tratamiento de aguas
-servidas para la cuenca j, y que se determinará
-considerando la siguiente formula:
-CTj= Sumatoria de los TTk. Esta sumatoria incluirá
-sólo los valores de TTk correspondientes a las
-localidades k pertenecientes a cada cuenca j y
-en las cuales se realice el tratamiento de aguas
-servidas; y
-TTk= Factor de prorrateo por cuenca para cada
-localidad k por tratamiento de aguas servidas.
+CTj: Factor de grado de tratamiento de aguas servidas para
+la cuenca j, y que se determinará considerando la
+siguiente fórmula:
+CTj= Sumatoria de los TTk. Esta sumatoria incluirá sólo los
+valores de TTk correspondientes a las localidades k
+pertenecientes a cada cuenca j y en las cuales se
+realice el tratamiento de aguas servidas; y
+TTk= Factor de prorrateo por cuenca para cada localidad k
+por tratamiento de aguas servidas.
 A continuación se indican los valores de los factores de prorrateo por cuenca por tratamiento de aguas servidas, para las respectivas localidades:
-Cuenca j Localidad k TTK
+Cuenca j Localidad k TTk
 Río Mapocho Colina - Esmeralda 1,00
 Lampa 0,00
 2.5. La facturación del consumo de agua potable correspondiente a pilones de cargo municipal, instalados para el abastecimiento de viviendas de campamentos de emergencia, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1. de este decreto, en la forma que considera el artículo 53º del decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
