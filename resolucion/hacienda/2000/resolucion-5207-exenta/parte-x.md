@@ -1,0 +1,4 @@
+1º Declárese que los Certificados de Avalúo Fiscal obtenidos a través del sitio web del Servicio de Impuestos Internos (www.sii.cl) son válidos para ser presentados ante las personas naturales y jurídicas y las entidades o agrupaciones sin personalidad jurídica, para cualquier trámite.
+2º Las personas naturales y jurídicas y las entidades o agrupaciones sin personalidad jurídica, requirentes de Certificados de Avalúo, podrán obtener dichos documentos directamente desde el sitio web del Servicio de Impuestos Internos.
+3º Las personas naturales y jurídicas y las entidades o agrupaciones sin personalidad jurídica, que reciban, por parte del interesado, un Certificado de Avalúo obtenido a través del sitio web del Servicio de Impuestos Internos, podrán validar la información de dicho certificado a través del mismo sitio web.
+4º La presente resolución regirá a contar de la fecha de su publicación.
