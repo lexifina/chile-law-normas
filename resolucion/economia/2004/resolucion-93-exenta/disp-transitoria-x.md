@@ -1,0 +1,1 @@
+Artículo transitorio: Por única vez las cooperativas que no estuvieren en condiciones de remitir la información cuya primera entrega vence el 31 de enero de 2004, podrán solicitar una prórroga para el 13 de febrero del mismo año.
