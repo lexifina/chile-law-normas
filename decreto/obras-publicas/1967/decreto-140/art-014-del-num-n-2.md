@@ -1,1 +1,0 @@
-Artículo 14º.- Las calificaciones definitivas del personal de la Dirección General de Obras Públicas y de los Servicios dependientes, servirán de base para la fijación de la asignación de estímulo a que se refiere el artículo 41 de la ley Nº 15.840.
