@@ -1,0 +1,1 @@
+Art. 12: La Municipalidad o empresa por ella contratada será responsable de retirar la basura domiciliaria entendiéndose por tal la que resulte de la permanencia de las personas en locales habitados y los productos del Aseo de los locales y barrido de calles.

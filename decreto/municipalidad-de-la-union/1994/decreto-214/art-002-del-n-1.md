@@ -1,0 +1,1 @@
+Art. 2: Prohíbese la ejecución de trabajos de mecánica en la vía pública, sólo excepcionalmente se aceptará la reparación menor de un vehículo si en su ubicación no cause obstrucción de la vía pública. También se prohíbe el lavado de vehículos en la vía pública.
