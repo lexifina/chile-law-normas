@@ -1,0 +1,5 @@
+Por resolución No. 975 de 24 de Agosto de 1987 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Asociación Gremial de Pescadores Artesanales y Algueros de Lolcura, domiciliada en la localidad de Lolcura, Comuna de Maullín, X Región, para instalar y operar establecimiento de cultivo de alga Gracilaria, en Río Maullín, localidad de Lolcura, Comuna de Maullín, Provincia de Llanquihue, Xa. Región, en un área de 9.0.000 m2. de fondo de río, cuyas coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el SERNAP con el No. Ordinal 541:
+Vértice A. Lat. 41° 36' 05,85" S. Long. 73° 34' 12,39" W.
+Vértice B. Lat. 41° 36' 00,98" S. Long. 73° 34' 13,69" W.;
+Vértice C. Lat. 41° 35' 58,08" S. Long. 73° 33' 54,25" W.;
+Vértice D. Lat. 41° 36' 02,95" S. Long. 73° 33' 52,95" W. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
