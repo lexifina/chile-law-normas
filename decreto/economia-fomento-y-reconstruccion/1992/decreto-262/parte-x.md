@@ -1,0 +1,6 @@
+1°.- Contrátase en el Servicio Nacional de Pesca, a contar del 01 de Mayo y hasta el 31 de Diciembre de 1992, a don Jaime Fernando Rolleri Chiuminatto (R.U.N. No. 4.972.104-8) como directivo, grado 7 de la E.U.S., contrato adscrito. El señor Rolleri desempeñará sus funciones en la Región de Valparaíso, con una jornada de 44 horas a la semana.
+2°.- Se deja establecido que la presente contratación se prorrogará automáticamente cada año, hasta que opere alguna causal de cesación de funciones aplicable al funcionario cuya situación jurídica está garantizada por la ley.
+3°.- La contratación se efectúa en el mismo grado y con igual remuneración al cargo de la Planta del Servicio Nacional de Pesca que ocupaba el renunciante al momento de su opción.
+4°.- Se garantiza al señor Rolleri todos los derechos que le correspondían al dejar de pertenecer a la Planta mencionada, de carácter remuneracional, previsional y otros, derivados precisamente de su pertenencia a esa Planta.
+5°.- Este contrato adscrito constituir dotación adicional en el Servicio Nacional de Pesca.
+6°.- Impútese el gasto que el cumplimiento del presente decreto irrogue al subtítulo 21, ítem 15, asignación 001, del Presupuesto asignado para el año 1992 al Servicio Nacional de Pesca.
