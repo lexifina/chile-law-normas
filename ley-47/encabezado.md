@@ -1,0 +1,2 @@
+Convencion universal de Correos Lei núm. 47.- Por cuanto el Congreso Nacional ha prestado su aprobacion al siguiente
+PROYECTO DE LEI:
