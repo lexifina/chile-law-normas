@@ -1,0 +1,1 @@
+Artículo 4.° El requisito exigido en la letra d) del artículo 20 no regirá respecto de aquellas personas que, cumpliendo los demás requisitos de este artículo, actualmente se desempeñen como periodistas en presas periodistas, agencias noticiosas o radioemisoras.
