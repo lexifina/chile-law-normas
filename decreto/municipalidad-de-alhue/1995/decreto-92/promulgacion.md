@@ -1,0 +1,1 @@
+Anótese comuníquese y transcríbase, el presente Decreto a Contraloría General de la República, Concejo Municipal de Alhué, Secretaría Municipal, Alcaldía, Dpto. de Adm. y Fzas., Dpto. Obras., Dpto. Educación, Dpto. Social, Dpto. Salud, Dideco, Secplac, hecho, archívese.- René Vargas Yáñez, Alcalde de Alhué.- Juan Carlos Simpson Carvajal, Secretario Municipal.
