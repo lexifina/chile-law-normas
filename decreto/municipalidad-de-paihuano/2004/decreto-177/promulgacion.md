@@ -1,0 +1,1 @@
+- Lorenzo Torres Medina, Alcalde de Paihuano.- Gloria Ramos Rodríguez, Secretaria Municipal.
