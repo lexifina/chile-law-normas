@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia y para los efectos de su jubilación, al Secretario de la Corte de Apelaciones de Talca don Guillermo Chamorro Morales, el tiempo durante el cual sirvió, sin sueldo del Estado, el cargo de Secretario del Juzgado de Letras de Constitución.
