@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en el Boletín de Leyes y Decretos de la Contraloría General de la República.- J. ALESSANDRI R.- L. Mackenna S., Ministro de Hacienda.- O. Sandoval V., Ministro de Agricultura.- L. Escobar C., Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud.- Odette Teuber Cárcamo, Subsecretario de Hacienda subrogante.
