@@ -1,1 +1,3 @@
-(sin texto)
+IMPLEMENTA PRODUCTO INTRARREGIONAL EN TERCERA REGION Y COMPLEMENTA SISTEMA TARIFARIO
+Núm. 370 exenta.- Santiago, marzo 18 de 1998.- Vistos: El D.F.L. Nº 10, de 1981, y el artículo Nº 5 del decreto Nº 21 de 1997, ambos del Ministerio de Transportes y Telecomunicaciones; la necesidad de crear tarifas a un producto de carácter intrarregional en la Tercera Región; la resolución exenta Nº 1.862 de la Empresa de Correos de Chile; los acuerdos de Directorio Nº 14 y 80 de 1997; la resolución Nº 520 de 1996 de la Contraloría General de la República y las facultades que me confieren las resoluciones Nº 233 de 1994 y Nº 11 de 1996, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
