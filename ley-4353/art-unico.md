@@ -1,0 +1,1 @@
+Artículo único. Autorízase a la Municipalidad de Rancagua para cambiar el nombre de las calles "Peilla" e "Independencia", desde la Plaza de los Héroes al Oriente, de esa ciudad, por los de "José Victorino Lastarria" y "Germán Riesco", respectivamente.
