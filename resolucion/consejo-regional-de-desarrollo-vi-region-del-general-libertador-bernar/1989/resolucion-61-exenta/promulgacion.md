@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional de la República, publíquese, comuníquese por carta certificada a la I. Municipalidad de Palmilla y archívese.- Pedro Enrique Aviles Jasse, Intendente Regional y Presidente COREDE VI Región.- Rodrigo Meléndez Larios, Secretario Ejecutivo COREDE VI Región.- Carlos Rojas Labra, Secretario Ejecutivo, COREDE VI Región.
