@@ -1,0 +1,1 @@
+Artículo Transitorio.- Las empresas de Arica que a la fecha de la presente ley desarrollen sus actividades acogidas al régimen preferencial establecido en el decreto ley N° 1.055, de 1975, no requerirán de la calificación a que se refiere el artículo 1° para que éste les sea aplicable.
