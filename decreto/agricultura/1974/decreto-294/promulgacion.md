@@ -1,0 +1,2 @@
+Anótese, regístrese en la Contraloría General de la República y publíquese por cuenta de la Corporación Nacional Forestal.- AUGUSTO PINOCHET UGARTE, General de Ejército, Jefe del Estado.- Tucapel Vallejos Reginato, General de Carabineros, Ministro de Agricultura.- César Benavides Escobar, General de División, Ministro del Interior.- Oscar Bonilla Bradanovic, General de Ejército, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Renato Gazmuri Schleyer, Subsecretario de Agricultura.
