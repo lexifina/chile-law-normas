@@ -1,0 +1,1 @@
+Anótese, transcríbase, comuníquese a la Intendencia XII Región Magallanes y Antártica Chilena, publíquese en el Diario Oficial de la República de Chile, y una vez hecho, archívese.- Carlos González Yaksic, Alcalde.- Silvia Alvarado Oyarzún, Secretaria Municipal.
