@@ -1,0 +1,2 @@
+APRUEBA CONTRATO DE CONCESION PARA LA PRESTACION DE SERVICIOS DE TRANSPORTE REMUNERADO DE PASAJEROS, MEDIANTE BUSES EN VIAS DE LA CIUDAD DE SANTIAGO Núm. 284.- Santiago, 27 de Octubre de 1994.- Visto: Lo dispuesto en el artículo 3° de la Ley N° 18.696, modificado por la Ley N° 19.011; la resolución exenta N° 193/94 y la resolución N° 73/94, ambas de la Subsecretaría de Transportes del Ministerio de Transportes y Telecomunicaciones.
+R e s u e l v o :
