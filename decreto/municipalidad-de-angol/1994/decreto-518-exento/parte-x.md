@@ -1,0 +1,3 @@
+1. Deróganse los Decretos y Ordenanzas de funcionamiento de Feria Libre que existen con anterioridad a la fecha del presente Decreto.
+2. Apruébense el funcionamiento de la Feria Libre de Angol dispuesto en la Ordenanza de Ferias Libres y Chacareros de la Comuna de fecha 23 de Diciembre de 1994 y que entrará en vigencia a contar de la publicación de la Ordenanza de conformidad a las disposiciones de la Ley rentas Municipales y Ordenanzas local de Cobro de Derechos.
+3. El cumplimiento de estas normas, será fiscalizada por Carabineros de Chile e Inspectores Municipales y las infracciones serán denunciadas al Juzgado de Policía Local, cuyo Tribunal aplicará multas de una a tres Unidades Tributarias Mensuales.
