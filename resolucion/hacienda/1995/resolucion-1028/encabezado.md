@@ -1,0 +1,2 @@
+DESIGNA SUBROGANTE EN CARGO QUE SEÑALA Santiago, 12 de Julio de 1995.- Hoy se resolvió lo que sigue:
+Núm. 1.028.- Vistos: el Art. 5° letras d) y g) del DFL. de Hacienda N° 1, de 1994, Orgánico del Servicio de Tesorerías, el Art. 75 de la Ley N° 18.834, sobre Estatuto Administrativo que faculta al Jefe de Servicio para modificar el orden de subrogación legal en los cargos de exclusiva confianza y la Resolución N° 55, de 1992, de la Contraloría General, dicto la siguiente Resolución:
