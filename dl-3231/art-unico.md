@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el decreto ley número 2.814, de 19 de Julio de 1979, que reconoce, por gracia, a doña Amanda Virginia Bravo Soto tiempo servido, en el sentido que su nombre es Amada y no Amanda.
