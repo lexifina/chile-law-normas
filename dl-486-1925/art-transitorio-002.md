@@ -1,0 +1,1 @@
+2. La Comision Organizadora no tendrá derecho a remuneracion. La Comision será asistida por un secretario y los demas empleados que el buen servicio requiera. El secretario tendrá una remuneracion de 5,000 pesos mensuales y los demas empleados la que les fije la Comision.
