@@ -1,0 +1,1 @@
+Artículo 36: En la construcción y/o cambio de destino de todo o parte de un edificio, será obligatorio considerar o construir, el número de estacionamientos que resulte aplicar de acuerdo a lo dispuesto en el artículo 2.4.2. de la Ordenanza General de Urbanismo y Construcciones.
