@@ -1,0 +1,1 @@
+Sexta. Hasta que entren en Vigencia los reglamentos y los acuerdos a que se refiere el artículo anterior el Rector tendrá las facultades y atribuciones legales y reglamentarias que tenía el Rector del Instituto Profesional de Arica y esta Universidad se regirá, en lo que proceda, por las normas que eran aplicables a dicho Instituto.

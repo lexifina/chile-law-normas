@@ -1,0 +1,1 @@
+Cuarta. Dentro del plazo de ciento ochenta días, contados desde la fecha de publicación del presente Decreto con Fuerza de Ley, deberán quedar constituidos todos los cuerpos colegiados que en él se establezcan.
