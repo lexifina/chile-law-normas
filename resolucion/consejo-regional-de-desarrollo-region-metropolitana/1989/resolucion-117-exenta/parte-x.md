@@ -1,0 +1,2 @@
+1.- Desígnase, a contar del 01 de Octubre de 1989, Alcalde Titular de la I. Municipalidad de Pirque, Gr° 7 EMR., a doña Rosario Chadwick Larraín.
+2.- La persona designada deberá, por razones impostergables de buen servicio, asumir sus funciones en la fecha señalada anteriormente.
