@@ -1,0 +1,1 @@
+Créase en la comuna de Natales, una Junta Inscriptora de carácter temporal, denominada Puerto Edén, a partir del 01 de Julio de 1993 y hasta el 12 de Agosto de 1993, que tendrá idéntico territorio jurisdiccional a la ya existente y su Sede será en la localidad de Puerto Edén.
