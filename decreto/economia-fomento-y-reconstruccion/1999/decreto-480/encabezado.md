@@ -1,6 +1,4 @@
-DICTA DECRETO COMPLEMENTARIO QUE MODIFICA FORMULAS
-TARIFARIAS PARA LA EMPRESA DE SERVICIOS SANITARIOS DE
-AYSEN S.A.
+DICTA DECRETO COMPLEMENTARIO QUE MODIFICA FORMULAS TARIFARIAS PARA LA EMPRESA DE SERVICIOS SANITARIOS DE AYSEN S.A.
 Núm. 480.- Santiago, 1º de septiembre de 1999.- Visto: Lo dispuesto en el decreto con fuerza de ley Nº 70 de 1988, del Ministerio de Obras Públicas en especial sus artículos 12º, 12A y 12B y sus modificaciones contenidas en la ley Nº 19.549; el decreto supremo Nº 453 del 12 de diciembre de 1989, modificado por decreto Nº 109 del 10 de marzo de 1998, todos ellos del Ministerio de Economía, Fomento y Reconstrucción; el artículo 10º de la ley Nº 10.336; la ley Nº 18.902; el decreto supremo del Ministerio de Economía, Fomento y Reconstrucción Nº 780 de 1996; el estudio de Reasignación de cargos fijos realizado por la Superintendencia de Servicios Sanitarios, y estos antecedentes.
 Considerando:
 Que, la ley Nº 19.549, en su artículo 2º, ha modificado el sistema de cobro en los cargos fijos de agua potable y de alcantarillado.
