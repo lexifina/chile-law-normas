@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Foro Permanente de Educación Internacional para la Integración y Desarrollo de las Naciones", la que podrá usar también la sigla "FPEIID", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de julio de 1999 y 10 de agosto de 2001, otorgadas en la Notaría Pública de Santiago, de doña Elena Torres Seguel.
