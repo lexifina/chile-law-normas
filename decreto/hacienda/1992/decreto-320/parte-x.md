@@ -1,0 +1,1 @@
+Exceptúase de la limitación que establece el inciso segundo del artículo 9° de la Ley No. 19.104 al Servicio Electoral, hasta el 31 de julio de 1992, sin que ello signifique aumentar el número de horas extraordinarias autorizadas en glosa presupuestaria ni los recursos financieros destinados para tales efectos.
