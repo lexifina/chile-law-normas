@@ -1,1 +1,0 @@
-Artículo 7°.- Los sorteos serán públicos y se realizarán en el lugar, día y hora que Polla Chilena de Beneficencia S.A. determine previamente y que se dará a conocer por los medios que estime convenientes.
