@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club Temuco Frontera", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fecha 27 de septiembre de 1996 y 6 de octubre de 1997, otorgadas ante el Notario Público de Temuco, don Marcelo Emilio Gay Pasche.
