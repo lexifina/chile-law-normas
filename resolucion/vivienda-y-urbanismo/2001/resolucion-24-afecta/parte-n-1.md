@@ -1,0 +1,1 @@
+1.- Apruébese la fijación del Límite Urbano de San Pablo, comuna de San Pablo, provincia de Osorno, en conformidad a lo indicado en el plano LU-SPA-01, denominado "Límite Urbano de San Pablo", a escala 1:2000, documento elaborado por la Dirección de Obras de la I. Municipalidad de San Pablo.
