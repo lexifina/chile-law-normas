@@ -1,0 +1,1 @@
+Artículo 26: El Alcalde deberá informar al Consejo acerca de los presupuestos de inversión, del plan de desarrollo comunal y del plan regulador. El Consejo dispondrá de 15 días para formular sus observaciones a dicho informe.

@@ -1,0 +1,1 @@
+Artículo 7: Serán aplicables a los miembros del Consejo Económico y Social Comunal las inhabilidades e incompatibilidades, que contempla la ley 18.695 Orgánica Constitucional de Municipalidades en sus artículos 64 y 65 letra b).

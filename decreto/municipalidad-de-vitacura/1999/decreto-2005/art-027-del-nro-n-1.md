@@ -1,0 +1,1 @@
+Artículo 27: El Consejo deberá pronunciarse en todas aquellas otras materias que el Alcalde o el Consejo Comunal sometan a su consideración. Todos estos informes deberán evacuarse en un plazo no superior a 20 días.

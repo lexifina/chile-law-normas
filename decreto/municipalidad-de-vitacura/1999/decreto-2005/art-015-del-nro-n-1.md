@@ -1,0 +1,1 @@
+Artículo 15: Asistirá a estas reuniones el Secretario Municipal quien levantará un acta en la que constará quienes asistieron y quienes resultaron elegidos como miembros del Cesco. El Secretario Municipal refundirá en una sola acta el resultado de estas elecciones señalando quienes son los consejeros que integran el Cesco.
