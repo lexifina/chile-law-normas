@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Chile - Tenis'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 30, con fecha 5 de octubre de 1999, y la escritura pública otorgada con fecha 4 de febrero de 2000, ambos ante el Notario Público de Santiago, don Fernando Opazo Larraín.
