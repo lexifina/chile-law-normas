@@ -1,0 +1,1 @@
+Artículo 9º.- El requisito de mando o de especialidad, en su caso, en el grado de Mayor (A) será de un año para aquellos Oficiales egresados de la Escuela Militar entre el 1.o de Enero de 1946 y el 1.o de Enero de 1950.

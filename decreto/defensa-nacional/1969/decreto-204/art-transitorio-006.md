@@ -1,0 +1,2 @@
+b.- Ejército.-
+Artículo 6º.- El requisito de Curso de Informaciones para Jefes de los Servicios de Intendencia, Transporte, Material de Guerra, Justicia, Sanidad, Sanidad Dental y Veterinaria, establecido para ascender a Teniente Coronel, se exigirá a partir del 1º de Enero de 1970, en todo caso deberán tomar parte en este Curso incluso los Oficiales de los Servicios que a la fecha de vigencia del presente Reglamento Complementario invistan el grado de Teniente Coronel y no hayan cumplido esta exigencia.
