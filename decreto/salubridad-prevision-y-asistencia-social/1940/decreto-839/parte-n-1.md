@@ -1,0 +1,1 @@
+1.o Revócase, a contar desde la fecha de la publicación del presente decreto en el Diario Oficial, el Reglamento sobre Maternidades Particulares aprobado por decreto número 946, de 14 de Diciembre de 1938, de este Ministerio.
