@@ -1,0 +1,1 @@
+Artículo 8º: Los contribuyentes que registren Patentes de Alcoholes, que deban regularizar sus antecedentes ante la Dirección de Obras Municipales y el Servicio de Salud respectivo, tendrán plazo de un año para su regularización, a contar de la fecha de publicación de la presente ordenanza.

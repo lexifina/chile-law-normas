@@ -1,0 +1,1 @@
+Artículo 12º: El Jefe del Departamento de Rentas y Patentes deberá enviar a la Secretaría Municipal, para que el Alcalde haga su presentación al Concejo Municipal, los antecedentes que correspondan para la otorgación, renovación, caducidad o traslado de la patente de alcohol en trámite.
