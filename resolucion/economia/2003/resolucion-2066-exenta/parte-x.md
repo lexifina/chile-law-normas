@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.066, de 21 de agosto de 2003, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 200111548 presentada por PESCA CHILE S.A. para instalar un centro de cultivo ubicado en Isla Victoria, Canal Carrera del Cuchi, Caleta Gallese, XI Región.
