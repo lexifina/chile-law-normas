@@ -1,0 +1,1 @@
+Apruébase el reglamento del programa de becas de matrícula de educación superior, financiadas con cargo al ítem de Becas de la educación superior, constituido en la Ley N° 19.430, de presupuestos del sector público para el año 1996.
