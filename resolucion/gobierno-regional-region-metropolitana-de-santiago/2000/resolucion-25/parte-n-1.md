@@ -1,0 +1,1 @@
+1º Apruébase la modificación del Plan Regulador de la Comuna de Ñuñoa, en los términos establecidos por el Concejo Municipal y ratificados en el decreto alcaldicio contenidos en los Vistos, cuyo texto es el siguiente:
