@@ -1,0 +1,1 @@
+Artículo 3° transitorio.- El primer presupuesto del Fondo Común será propuesto por la Superintendencia de Seguridad Social al Ministerio del Trabajo y Previsión Social dentro de los treinta días siguientes a la fecha de vigencia de este decreto.
