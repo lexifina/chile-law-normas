@@ -1,0 +1,2 @@
+Artículo 4° Los que habiendo hecho exportaciones con anterioridad a la vigencia de la presente ley, no hayan efectuado el retorno del valor de ellas o no hayan procedido a su liquidación, quedarán afectos a las sanciones que establece la presente ley, si dentro del plazo de 120 días, a contar desde el 18 de Agosto de 1956, no han liquidado el valor de los retornos.
+Por acuerdo unánime y previa resolución fundada, la Junta Directiva queda autorizada para ampliar dicho plazo hasta por 180 días más y por una sola vez y aceptar pagos parciales dentro de dicho plazo.
