@@ -1,0 +1,2 @@
+Artículo único: Sustitúyase el artículo 1° del Decreto Exento N°106, de 1996, del Ministerio de Economía, Fomento y Reconstrucción, por el siguiente:
+"Artículo 1°.- Establécese entre el 1° de enero de 1997 y el 30 de junio de 1999, una veda biológica de reclutamiento para la especie Merluza del sur (Merluccius australis), en las aguas interiores de la X Región, correspondiente al área del Seno de Reloncaví, limitada por la línea imaginaria que une Punta Perhue (41°51'15" L.S.; 72°59'10" L.W.) y Punta Hurón (41°54'45" L.S.; 72°52'15" L.W.)."
