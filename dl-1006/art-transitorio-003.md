@@ -1,0 +1,1 @@
+Artículo 3°. transitorio.- La presente ley entrará en vigencia el mismo día en que comience a regir el nuevo Código del Trabajo, que reemplazará al contenido en el texto oficial fijado por decreto 875, de 25 de Junio de 1971 y sus modificaciones.
