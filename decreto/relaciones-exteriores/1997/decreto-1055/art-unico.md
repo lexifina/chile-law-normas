@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el Acuerdo para la Promoción y Protección Recíproca de las Inversiones y su Protocolo, suscritos entre el Gobierno de la República de Chile y el Gobierno de Rumania, suscritos el 4 de julio de 1995; cúmplanse y llévense a efecto como ley y publíquese copia autorizada de sus textos en el Diario Oficial.
