@@ -1,0 +1,1 @@
+Artículo único: Fíjese para el año 1995 el coeficiente de distribución del 10% del Fondo Común Municipal para cubrir el menor ingreso que presentan ciertas Municipalidades para financiar sus gastos de operación ajustados.
