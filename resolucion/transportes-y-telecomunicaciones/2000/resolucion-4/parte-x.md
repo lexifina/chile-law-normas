@@ -1,0 +1,2 @@
+Reemplázase la Metodología de Reajustabilidad de Tarifas contenida en el anexo Nº 6 de las Bases de Licitación del proceso Centro II y en el anexo Nº 5 de las bases de los procesos 1995, 1995-II y 1996, aludidas en los vistos de la presente resolución, por la descrita en el anexo que se acompaña y que forma parte integral de este acto administrativo.
+La presente resolución regirá desde la fecha de su publicación en el Diario Oficial.
