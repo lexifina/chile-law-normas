@@ -1,0 +1,1 @@
+Artículo 9º.- El gasto fiscal que represente la creación de los nuevos cargos contemplados en el artículo 5º precedente, durante el año 1998, se financiará con cargo al ítem 50-01-03-25-33.104 del Tesoro Público del Presupuesto vigente.''.
