@@ -1,0 +1,1 @@
+Artículo único.- Agrégase al artículo 4º de la ley Nº 12.045, cuyo texto fue reemplazado por la letra B del artículo único del decreto ley Nº 2.146, la siguiente frase: "Estos últimos solamente tendrán derecho a voz".
