@@ -1,0 +1,1 @@
+Exclúyese de la Tercera Nómina Nacional de Síndicos, fijada por Decreto No. 1.071, de fecha 10 de noviembre de 1983, de este Ministerio, a don Néstor Araya Blazina, por haber sido nombrado Notario de Iquique, según Decreto No. 424, de fecha 30 de mayo de 1986, de esta Secretaría de Estado.
