@@ -1,0 +1,3 @@
+DECLARA DUELO NACIONAL EL DIA DE LA SEPULTACION EN CHILE DE LOS RESTOS MORTALES DE LUCILA GODOY ALCAYAGA (GABRIELA MISTRAL)
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
