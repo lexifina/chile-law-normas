@@ -1,0 +1,3 @@
+DESIGNA REPRESENTANTES DEL PRESIDENTE DE LA REPUBLICA EN EL CONSEJO UNIVERSITARIO DE LA UNIVERSIDAD DE CHILE
+Núm. 520.- Santiago, 16 de Abril de 1990.- Considerando: Que, el DFL No. 3, de 1989, publicado en el Diario Oficial de fecha 10 de enero de 1990, sustituyó la Junta Directiva de la Universidad de Chile por un Consejo Universitario, con características diferentes y facultades diversas; Que, es necesario designar a los primeros representantes del Presidente de la República en el Consejo Universitario antes aludido; y, Visto: Lo dispuesto en los DFL N°s. 153, de 1981 y 3, de 1989; Ley No. 18.852 y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
