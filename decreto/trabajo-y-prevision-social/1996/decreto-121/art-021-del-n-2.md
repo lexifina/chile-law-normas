@@ -1,0 +1,1 @@
+Artículo 21º.- Para impetrar los beneficios que otorga el presente reglamento, establécese un período de carencia de tres meses a contar de la fecha de afiliación, con la sola excepción de aquellos de carácter médico y dental.
