@@ -1,0 +1,1 @@
+Los ajentes fiscales de la República entablarán ante el juzgado de comercio o juez de primera instancia respectivos los reclamos a que dieren lugar las matrículas de los establecimientos i profesiones sujetos al pago de patente, siempre que dichas matrículas perjudiquen los intereses fiscales.
