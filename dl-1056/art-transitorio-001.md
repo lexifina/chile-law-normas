@@ -1,0 +1,1 @@
+Artículo 1.- Los reajustes trimestrales establecidos en el artículo 21 se aplicarán, respecto de los gravámenes y derechos que corresponda pagar con posterioridad a la fecha en que entre en vigencia esta ley, considerando el IPC correspondiente a los trimestres completos que hayan transcurrido a contar del 1° de Enero de 1975.
