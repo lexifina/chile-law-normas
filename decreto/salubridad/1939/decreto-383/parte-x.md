@@ -1,0 +1,1 @@
+Derógase el inciso 2.o del artículo 121, del Reglamento de Farmacias, Droguerías y Establecimientos similares, aprobado por decreto supremo N o 2, de 5 de Enero de 1935, de este Departamento de Estado, a contar desde la fecha del presente decreto.
