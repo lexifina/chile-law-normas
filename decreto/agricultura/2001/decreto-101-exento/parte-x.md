@@ -1,0 +1,2 @@
+1.- Declárase Oficial la 71ª Exposición Agrícola, Ganadera, Industrial y Comercial de Temuco y Oficial e Internacional la 26ª Feria Internacional de la Frontera - Exposofo 2001, organizadas por la Sociedad de Fomento Agrícola de Temuco, Asociación Gremial, que tendrán lugar en la ciudad de Temuco desde el 1 al 11 de noviembre de 2001, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición y feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
