@@ -1,1 +1,0 @@
-Artículo 16º.- Deberán ser calificados también, de acuerdo con el presente Reglamento y en cuanto estas disposiciones fueren aplicables a la naturaleza de sus funciones, los obreros considerados en las plantas, o asimilados a ellas, de la Dirección General de Obras Públicas y Servicios dependientes.
