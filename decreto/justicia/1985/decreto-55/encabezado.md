@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION PARA LA CAPACITACION DEL PESCADOR ARTESANAL", "FUNCAP", DE SANTIAGO
+Santiago, 16 de Enero de 1985.- Hoy se decretó lo que sigue:
+Núm. 55.- Vistos: Estos antecedentes, lo dispuesto en el decreto supremo de Justicia Nº 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de Marzo de 1979, y
+Considerando: Que la entidad denominada "Fundación para la Capacitación del Pescador Artesanal", FUNCAP", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus finalidades, especialmente destinadas a colaborar con el Estado en acciones de fomento y desarrollo de las actividades pesqueras artesanales, creando, manteniendo o administrando centros nacionales o internacionales de capacitación pesquera artesanal, y elevar la formación técnica de los pescadores y sus núcleos familiares, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso 3º del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
