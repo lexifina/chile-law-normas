@@ -1,0 +1,2 @@
+1°.- Dispónese que los servicios de locomoción colectiva de pasajeros que transitan actualmente por Pingüinos y cruzan Av. General Velásquez en dirección a Logroño, deberán efectuar sus recorridos por: Pingüinos- Calzada lateral poniente a Av. General Velásquez- Paso bajo nivel de Av. Ferrocarril con Av. General Velásquez- Calzada lateral oriente a Av. General Velásquez-Logroño, a sus recorridos habituales.
+2°.- La presente Resolución regir a contar de la fecha de su publicación en el Diario Oficial.
