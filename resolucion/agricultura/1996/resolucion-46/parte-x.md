@@ -1,0 +1,2 @@
+1.- Apruébase la modificación de los estatutos de la Cooperativa Campesina Río Bueno Limitada, de la Comuna de Río Bueno, de la X Región, acordada por la Asamblea General Extraordinaria de Socios, celebrada el día 18 de agosto de 1995, cuyo texto se encuentra registrado en esta Subsecretaría.
+2.- La presente resolución deberá publicarse gratuitamente en el Diario Oficial, de acuerdo con lo dispuesto en el artículo 8º del DFL. Nº 13, de 1968, del Ministerio de Agricultura.
