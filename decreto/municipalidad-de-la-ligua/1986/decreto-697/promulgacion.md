@@ -1,0 +1,1 @@
+Infórmese al Sr. Intendente de la V Región, publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las reparticiones municipales. Hecho, archívese.- Gloria Yagul Ahumada, Alcalde.- Marta Martínez Martínez, Secretaria Municipal.
