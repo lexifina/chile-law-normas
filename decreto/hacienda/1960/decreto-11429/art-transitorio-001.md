@@ -1,0 +1,1 @@
+Artículo 1° A fin de efectuar la renovación parcial de la Junta Directiva de la Caja Central en la forma prevista en el artículo 30° del decreto con fuerza de ley 205, los decretos supremos de nombramiento indicarán la duración de uno, dos y tres años, respectivamente, para cada uno de sus integrantes.
