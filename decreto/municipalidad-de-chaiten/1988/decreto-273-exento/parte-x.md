@@ -1,0 +1,1 @@
+1.- Denomina se Calle "11 de Septiembre" a la vía comprendida entre el acceso al recinto del Regimiento de Ingenieros No. 8 "Chiloé" y su intersección con la Ruta No. 7, ubicada en la ciudad de Chaitén, Provincia de Palena, Décima Región.
