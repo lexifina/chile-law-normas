@@ -16,12 +16,13 @@ c) Certificados de Estudios
 d) Certificado que acredite haber cumplido con la Ley de Reclutamiento.
 e) Declaración Notarial en que conste que no ha sido eliminado de los registros de matrículas en ninguna sede de la Autoridad Marítima.
 f) Certificado Médico, que acredite estar apto para desempeñarse en la actividad de buceo profesional conforme a lo indicado en la Ficha Médica que figura como Anexo "A" del presente Reglamento.
-g) Para los postulantes a Asistentes de Buzo y Contratista de Buceo, el certificado médico debe acreditar una salud compatible con la actividad marítima.
+g) Para los postulantes a Supervisor de Buceo y Contratista de Buceo, el certificado médico debe acreditar una salud compatible con la actividad marítima.
 h) Las edades límites para postular a las diferentes categorías de matrícula son las siguientes:
-Asistente de Buzo Min. 16 máxima 60 años
-Buzo Mariscador Min. 18 máxima 35 años
-Buzo Especialista Min. 18 máxima 30 años
-Buzo Comercial Min. 18 máxima 30 años
-Buzo Instructor Min. 25 máxima 40 años
-Contratista de Buzo Min. 18 máxima 60 años
+Asistente de Buzo Min. 16 años
+Buzo Mariscador Min. 18 años
+Buzo Especialista Min. 18 años
+Buzo Comercial Min. 18 años
+Buzo Instructor Min. 25 años
+Contratista de Buzo Min. 18 años
+Supervisor de Buceo: Min. 21 años
 i) Los postulantes a las matrículas de Buzo Instructor deberán tener como mínimo 5 años de experiencia, lo que se acreditará mediante la matrícula de Buzo Comercial o de Buzo Especialista, la que tendrá que haber estado vigente sin interrupción en este lapso.
