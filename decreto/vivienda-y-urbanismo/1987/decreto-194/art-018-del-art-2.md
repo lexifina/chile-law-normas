@@ -1,0 +1,5 @@
+ARTICULO 18 El Plan Regulador comprende las áreas consolidadas, de extensión urbana y esptxiales. Los Iímites se grafican en plano indicado en artículo 1 de la presente Ordenanza.
+Para efecto de esta Ordenanza corresponden las siguientes definiciones para cada una de las áreas: AREAS CONSOLIDADAS: Son las áreas urbanas que cuentan efectivamente con urbanización completa, entendiéndose por tal la que ha capacitado al suelo para ser dividido y para recibir edificación, debidamente conectada a las redes de los servicios de utilidad pública, o que cuenten eon otro sistema autorizado por la reglamentación vigente.
+Los límites exteriores de estas áreas se denominan "límites de consolidación".
+AREAS DE EXTENSION URBANA: Son las áreas planificadas externas a las áreas consolidadas, capaces de recibir el crecimiento en extensión previsto para el centro poblado en los 30 años siguientes a la aprobación del Plan Regulador.
+AREAS ESPECIALES: Son las áreas planificadas que, en razón a su especial destino o naturaleza, están sujetas a restricciones de diverso grado en cuanto a su urbanización y edificación.
