@@ -1,6 +1,6 @@
 # Resolución 2383 EXENTA de 1995, Ministerio de Vivienda y Urbanismo: FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES DE INSCRIPCION PARA POSTULAR AL SEGUNDO LLAMADO 1995 DEL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL, AL LLAMADO A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES (II LLAMADO 1995), AL LLAMADO A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA (LLAMADO 2-95) Y AL LLAMADO A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA (LLAMADO B-95), DOCUMENTOS QUE DEBERAN ACOMPAÑARSE A ELLAS O EXHIBIRSE Y SU FORMA DE PRESENTACION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=40171&idVersion=1995-10-20>
-- Date: 1995-10-20 (LeyChile (BCN), versión «Texto Original» vigente desde el 20 de octubre de 1995 (1995-10-20); publicada en el Diario Oficial el 20 de octubre de 1995, promulgada el 5 de octubre de 1995)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=40171&idVersion=1997-04-07>
+- Date: 1997-04-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de abril de 1997 (1997-04-07))
 - Text layer: html
-- Units: 1
+- Units: full text (no article headings found)
