@@ -57,7 +57,7 @@ de la de la de
 Subestación Tensión Potencia de Energía Influencia
 Troncal (KV) punta ($/KWh) (MW)
 ($/KW/mes)
-Coyhaique 23-13,2 5839,27 41,001 4
+Coyhaique 23-13,2 5839,27 40,559 4
 Sistema Punta Arenas
 Precio Base Precio Base Potencia
 de la de la de
@@ -448,14 +448,14 @@ Estabilización de Precios del petróleo.
 PPDCo: Precio del petróleo Diesel en Coyhaique
 vigente, incluidos los efectos del Fondo de
 Estabilización de Precios del petróleo
-(151.235 $/ m3).
+(151.172 $/ m3).
 PIFOC: Precio del IFO180 en Coyhaique, en $/Ton,
 incluidos los efectos del Fondo de
 Estabilización de Precios del petróleo.
 PIFOCo: Precio del IFO 180 en Coyhaique vigente,
 incluidos los efectos del Fondo de
 Estabilización de Precios del petróleo
-(173.205 $/Ton).
+(168.778 $/Ton).
 PPDPA: Precio del petróleo Diesel en Punta Arenas,
 en $/m3, incluidos los efectos del Fondo de
 Estabilización de Precios del petróleo.
@@ -481,16 +481,16 @@ Estabilización de Precios del petróleo
 GN: Precio del gas natural en Punta Arenas,
 Puerto Natales y Puerto Porvenir en $/m3
 GNo: Precio del gas natural en Punta Arenas,
-Puerto Natales y Puerto Porvenir vigente en
-$/m3 (34,4320).
-: Coeficiente que multiplica el precio de la
+Puerto Natales y Puerto Porvenir vigente
+en $/m3 (34,4320).
+(: Coeficiente que multiplica el precio de la
 energía para tomar en cuenta la desviación
 que presente la energía embalsada en el
 lago Laja más el embalse de central Colbún
 más el embalse del lago Chapo de central
 Canutillar, respecto de 3340,74 GWh, energía
 embalsada esperada al 1º de julio de 2002.
-Valores de :
+Valores de (:
 Período abril a junio de 2002: 1,0
 Desde el 1º de julio de 2002 en adelante : 1,0282 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1º.7.2002 es inferior a 2875,021 GWh; 0,9745 si esa energía embalsada es superior a 3823,482 GWh; 1,0 si esa energía embalsada está en el rango intermedio.
 Nota: Los precios de combustibles aplicables en las fórmulas de indexación del precio de energía serán los pagados por las empresas eléctricas en los lugares señalados, sin incluir IVA.
@@ -504,13 +504,24 @@ Para establecer la distancia entre una subestación principal y otra subestació
 2.3 Costos de conexión directa.
 Los precios de nudo en las subestaciones de generación-transporte no principales, aplicables a las ventas en nivel de voltaje de alta tensión de distribución, estarán limitados a valores máximos, que se determinan a través del procedimiento que se señala, considerando la alternativa de conexión directa a las líneas de 154 kV y de 220 kV que unan las subestaciones principales más cercanas.
 Estos precios máximos se determinarán comparando mensualmente, para un consumo con demanda máxima en horas de punta igual a la suma de todas las demandas máximas en horas de punta vigentes para fines de facturación en nivel de voltaje de alta tensión de distribución, y con un factor de carga mensual de 55%, el precio medio de la electricidad, en nivel de voltaje de alta tensión de distribución, que resultaría sin considerar esta opción de conexión directa, con el precio medio resultante para un consumo de las mismas características con los precios alternativos siguientes:
-Precio alternativo de la energía = PNET * (1+ µ ) Precio alternativo de la potencia de punta = PNPT * (1+ µ )
-si DEM mayor que 20 MW : µ = 0,26 + 0,024 * KM si DEM menor o igual a 20 MW: µ =0,26 + 0,019 * (20-DEM) + 0,024 * KM
+Precio alternativo de la energía = PNET * (1+ µ )
+Precio alternativo de la potencia de punta = PNPT * (1+ µ )
+si DEM mayor que 20 MW : µ = 0,26 + 0,024 * KM
+si DEM menor o igual a 20 MW: µ =0,26 + 0,019 * (20-DEM) + 0,024 * KM
 en que:
-PNET: Precio de nudo de la energía en la subestación principal más cercana en nivel de voltaje igual o superior a 154 KV.
-PNPT: Precio de nudo de la potencia de punta en la subestación principal más cercana en nivel de voltaje igual o superior a 154 KV.
-DEM: Suma de todas las demandas máximas en horas de punta vigentes para fines de facturación en nivel de voltaje de alta tensión de distribución y superiores, expresados en MW.
-KM: Distancia en kilómetros, en línea recta desde la subestación en que se efectúa la venta a la línea de 154 kV o 220 kV según corresponda.
+PNET: Precio de nudo de la energía en la subestación
+principal más cercana en nivel de voltaje igual o
+superior a 154 KV.
+PNPT: Precio de nudo de la potencia de punta en la
+subestación principal más cercana en nivel de
+voltaje igual o superior a 154 KV.
+DEM: Suma de todas las demandas máximas en horas de
+punta vigentes para fines de facturación en nivel
+de voltaje de alta tensión de distribución y
+superiores, expresados en MW.
+KM: Distancia en kilómetros, en línea recta desde la
+subestación en que se efectúa la venta a la línea
+de 154 kV o 220 kV según corresponda.
 Si el precio medio de la electricidad en la alternativa de conexión directa resulta menor que el precio medio sin considerar dicha opción, se deberán reducir en la misma proporción los precios de energía y de potencia de punta correspondientes a la opción que no considera la conexión directa, hasta igualar ambos precios medios. En caso contrario, los precios correspondientes a la opción directa no serán considerados.
 Para el caso en que el nivel de voltaje de suministro sea superior al de alta tensión de distribución, el cliente podrá solicitar la aplicación de un coeficiente que refleje la alternativa de conexión directa. El valor de dicho coeficiente se establecerá de común acuerdo entre el vendedor y el cliente.
 2.4 Información
