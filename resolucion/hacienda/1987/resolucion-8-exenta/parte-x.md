@@ -1,0 +1,1 @@
+Asígnase, a contar desde el 19 de Enero de 1987, las funciones de Director Regional de la IV Dirección Regional La Serena, al Directivo grado 5° señor Marcos Alfredo Hermosilla Brito, RUT No. 1.818.917-8.
