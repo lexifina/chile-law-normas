@@ -1,0 +1,3 @@
+Artículo segundo.- Los puntos de origen y destino para el trazado solicitado se señalan a continuación:
+Punto de origen: Coordenadas U.T.M. Norte 6.285,55 y Este 340,30. Punto ubicado sobre el trazado del gasoducto definido en el D.S. Nº 548, de 1995, de Economía y sus modificaciones, y a una distancia aproximada de 940 metros al Sur de la Estación de Regulación y Medida Nº 2 de GasAndes S.A.
+Punto de destino: Nueva Estación de Regulación y Medida de Gas "Chena", que se ubicará en Avenida San Eugenio Nº 12.601, comuna de San Bernardo, correspondiente a la propiedad singularizada con el Rol Nº 4453-1, del Lote 7, Manzana H, del Loteo Industrial Estrella del Sur.
