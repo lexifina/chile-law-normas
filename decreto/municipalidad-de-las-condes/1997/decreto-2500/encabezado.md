@@ -1,0 +1,3 @@
+POSTERGA PERMISOS DE EDIFICACION
+Núm. 2.500.- Las Condes, 28 de noviembre de 1997.- Vistos y teniendo presente: el Ordinario Alcaldicio Nº 11/1334 de fecha 14 de noviembre de 1997, en que se solicita la postergación de los permisos de edificación por tres meses en dos sectores de la Comuna de Las Condes; el Ordinario Nº 3142 de la Secretaría Ministerial Metropolitana, de fecha 21 de noviembre de 1997, en que autoriza decretar la postergación de permisos solicitada por el Municipio de acuerdo a lo señalado en el artículo 117 de la Ley General de Urbanismo y Construcciones; y en uso de las facultades contenidas en la Ley 18.695 Ley Orgánica Constitucional de Municipalidades,
+D e c r e t o:
