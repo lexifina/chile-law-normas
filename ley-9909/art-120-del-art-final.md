@@ -1,0 +1,1 @@
+Artículo 120. Las sesiones de las Juntas serán presididas por el Presidente del Directorio; en su defecto, por sus subrogantes, y a falta de éstos, por el accionista presente de más edad, sin que pueda reclamarse por este motivo.
