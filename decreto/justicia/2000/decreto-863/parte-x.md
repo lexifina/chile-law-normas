@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro Evangélico de Estudios Pentecostales'', la que podrá usar también el nombre de ''CEEP'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de septiembre de 1997 y 14 de marzo de 2000, ambas otorgadas ante el Notario Público de Concepción, doña María Eugenia Rivera González.
