@@ -1,1 +1,0 @@
-ARTICULO 3º.- Los Sindicatos Industriales de la Potrerillos Railway Co., y Profesional de Empleados Ferrocarril Potrerillos, Llanta, podrán continuar funcionando mientras el número de sus respectivos asociados no baje de 25.
