@@ -1,0 +1,1 @@
+Artículo octavo: Todas las capturas y desembarques deberán certificarse por una Entidad Auditora acreditada por el Servicio, conforme a los procedimientos establecidos por la resolución del Servicio que se encuentre vigente a esa fecha.
