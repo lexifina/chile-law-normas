@@ -1,0 +1,2 @@
+Por resolución No. 669 de 24 de Mayo de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, prorrógase por 30 días a contar de la fecha de publicación del extracto de esta resolución, el plazo otorgado a don Samuel Uribe Carvajal, R.U.T. No.
+7.070.773-K, domiciliado en calle Río Backer, No. 4815, Conjunto El Alba, Comuna de La Florida, Región Metropolitana en el numeral 4° de la resolución No. 1812; de 1989, de esta Subsecretaría, en razón de haberse acreditado la ocurrencia de una fuerza mayor.
