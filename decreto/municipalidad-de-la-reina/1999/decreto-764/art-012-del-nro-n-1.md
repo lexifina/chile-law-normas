@@ -1,0 +1,1 @@
+Artículo 12º Los funcionarios de Carabineros y los Inspectores Municipales que sorprendan infracciones a la presente ordenanza, deberán cursar las correspondientes denuncias al Juzgado de Policía Local de la comuna, de acuerdo al procedimiento previsto en el artículo 3º de la ley 18.287.
