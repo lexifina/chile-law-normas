@@ -1,0 +1,1 @@
+Artículo 19.- La Autoridad Marítima podrá negar la autorización de zarpe de cualquier nave o suspender la operación del artefacto naval, que no cuente con el pertinente certificado, otorgado de conformidad con lo previsto en el presente reglamento, y en la legislación y reglamentación nacional o con certificados reconocidos por ella.

@@ -1,0 +1,1 @@
+Artículo 11.- La determinación del desplazamiento liviano de los artefactos navales mayores será efectuada por la Dirección General, y la de los artefactos navales menores por la respectiva Autoridad Marítima local.
