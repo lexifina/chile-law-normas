@@ -1,0 +1,1 @@
+Cúmplanse y llévense a efecto en todas sus partes el Convenio de Tráfico Internacional y el Acuerdo Complementario al mismo, suscritos el 5 de mayo de 1971, entre la Empresa de Ferrocarriles del Estado y la Empresa de Ferrocarriles Argentinos, publicándose copia autorizada de sus textos en el Diario Oficial.
