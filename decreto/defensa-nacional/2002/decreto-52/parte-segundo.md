@@ -1,0 +1,1 @@
+Artículo segundo: Deróganse la resolución Nº113 del 3 de agosto de 1970 "Operación de Aviones de Transporte Público y Aviación General" y la resolución Nº1.522 del 10 de diciembre de 1992 "Trabajos Aéreos", ambas de la Dirección General de Aeronáutica Civil.
