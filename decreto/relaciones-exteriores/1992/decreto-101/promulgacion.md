@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Krauss Rusque, Ministro del Interior.- Enrique Silva Cimma, Ministro de Relaciones Exteriores.- Francisco Cumplido Cereceda, Ministro de Justicia.- Jorge Jiménez de la Jara, Ministro de Salud Pública.-
+Lo que transcribo a US. para su conocimiento.- Cristián Barros Melet, Director General Administrativo.
