@@ -1,0 +1,1 @@
+Artículo único. Se autoriza al Presidente de la República para que invierta la suma de trescientos treinta i cinco mil pesos en atender al pago del equipo contratado en virtud de la lei núm. 998, de 17 de Enero de 1898.
