@@ -1,0 +1,1 @@
+Apruébanse los Estatutos de la Caja de Compensación de Asignación Familiar "18 de Septiembre", reducidos a escritura pública el 13 de Diciembre de 1989, ante el Notario de Santiago don Patricio Raby Benavente.
