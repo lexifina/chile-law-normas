@@ -1,0 +1,3 @@
+LIBERA DE TODO DERECHO, IMPUESTO O CONTRIBUCION LA INTERNACION DE LA MAQUINA QUE INDICA, DESTINADA A LOS PADRES PASIONISTAS DE VIÑA DEL MAR.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
