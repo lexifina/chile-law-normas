@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Carlos Ramiro Gatica Ortiz'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de julio de 2002, 24 de febrero de 2003, y 16 de enero de 2004, todas otorgadas en la Notaría Pública de Concepción, de don Francisco Molina Valdés.
