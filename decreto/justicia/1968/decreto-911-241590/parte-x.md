@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "CLUB DE LEONES DE LAS VERTIENTES", con domicilio en la localidad de Las Vertientes del departamento de Puente Alto.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas ocho de Septiembre de mil novecientos sesenta y siete y treinta de Abril de mil novecientos sesenta y ocho, otorgadas ante el Notario de Santiago don Herman Chadwick Valdés.
