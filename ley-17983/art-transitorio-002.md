@@ -1,0 +1,1 @@
+Artículo 2.°-. El decreto supremo N° 220, del Ministerio de Justicia, de 1976, continuará vigente en aquellas normas que no fueren contrarias o incompatibles con esta ley, en tanto no se dicten por la Junta las disposiciones complementarias y reglamentarias correspondientes.
