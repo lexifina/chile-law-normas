@@ -1,0 +1,1 @@
+Modifíquese la resolución exenta Nº 386 de 08.07.03 de esta Secretaría Ministerial, en orden a que los recursos disponibles de dicho llamado son: 11.280 UF para ser aplicados en 94 viviendas nueva básica de la Población Cardenal Raúl Silva Henríquez de Antofagasta. Esta resolución se entenderá formar parte de la resolución que modifica.
