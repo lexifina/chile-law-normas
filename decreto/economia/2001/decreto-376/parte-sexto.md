@@ -1,0 +1,1 @@
+Artículo sexto.- La inversión estimada por Ecogas S.A. para desarrollar el proyecto completo de Distribución de Gas Natural en la ciudad de Los Angeles, que se materializará en el período 2001 - 2010, será de US$16.050.210.-
