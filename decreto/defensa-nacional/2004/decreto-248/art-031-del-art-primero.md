@@ -1,0 +1,1 @@
+Artículo 31º.- El "Certificado de Calado Máximo de Operación" tendrá una validez de cinco años. La fecha de otorgamiento, refrendo y de renovación de los certificados de seguridad de las naves y artefactos navales será, por regla general, siempre la misma, manteniéndose inalterable en el tiempo.

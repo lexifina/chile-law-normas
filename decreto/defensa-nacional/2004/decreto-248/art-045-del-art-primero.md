@@ -1,0 +1,1 @@
+Artículo 45º.- El Director General designará, anualmente, al personal de su dependencia que deberá integrar las comisiones de inspección de naves y artefactos navales, para llevar a efecto los reconocimientos e inspecciones de ambos, como, asimismo, al personal que se desempeñará como inspectores del Estado rector del puerto.
