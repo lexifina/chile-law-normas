@@ -1,0 +1,3 @@
+OTORGA GRATUIDAD EN LAS ATENCIONES DE SALUD QUE REQUIERAN FUNCIONARIOS DE LA ATENCION PRIMARIA AFILIADOS AL SISTEMA PUBLICO DE SALUD
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:

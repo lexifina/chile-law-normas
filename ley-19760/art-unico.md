@@ -1,0 +1,1 @@
+"Artículo único.- Intercálase, en el artículo 8º de la ley Nº 19.086, a continuación de las palabras "artículo 1º", la siguiente frase: "y el personal a que se refiere el artículo 3º de la ley Nº 19.378".".
