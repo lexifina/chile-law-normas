@@ -1,10 +1,4 @@
-1º.- La distribución de la fracción artesanal de
-las pesquerías artesanales de Anchoveta Engraulis
-ringens, Sardina común Strangomera bentincki y Jurel
-Trachurus murphyi en la V Región para el periodo
-enero-diciembre de 2004 sometidas al Régimen Artesanal
-de Extracción por organizaciones de pescadores
-artesanales, se efectuará de la siguiente manera:
+1º.- La distribución de la fracción artesanal de las pesquerías artesanales de Anchoveta Engraulis ringens, Sardina común Strangomera bentincki y Jurel Trachurus murphyi en la V Región para el periodo enero-diciembre de 2004 sometidas al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, se efectuará de la siguiente manera:
 1) Pesquería artesanal de Anchoveta
 a) Asociación Gremial de Armadores Artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº2510: 14.888 toneladas anuales, fraccionadas de la siguiente manera:
 - 11.166 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
@@ -34,30 +28,31 @@ e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesa
 - 56 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 37 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 3) Pesquería artesanal de Jurel
-a) Asociación Gremial de Armadores artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº 2510: 6.839 toneladas anuales, fraccionadas de la siguiente manera:
-- 1.368 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
-- 3.419 toneladas a ser capturadas en el período comprendido entre el 1º de abril y el 30 de junio de 2004.
-- 1.368 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
-- 684 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
+a) Asociación Gremial de Armadores artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº2510: 6.839 toneladas anuales, fraccionadas de la siguiente manera:
+- 2.737 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
+- 1.367 toneladas a ser capturadas en el período comprendido entre el 1º de abril y el 30 de junio de 2004.
+- 1.367 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
+- 1.368 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
 b) Sindicato de Trabajadores Independientes Pescadores Artesanales de Caleta Diego Portales de Valparaíso, Registro Sindical Unico: 05.01.37: 9 toneladas anuales, fraccionadas de la siguiente manera:
-- 2 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
-- 4 toneladas a ser capturadas en el período comprendido entre el 1º abril y el 30 de junio de 2004.
+- 3 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
+- 2 toneladas a ser capturadas en el período comprendido entre el 1º abril y el 30 de junio de 2004.
 - 2 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
-- 1 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
-c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-924 toneladas anuales, fraccionadas de la siguiente manera:
-- 185 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
-- 462 toneladas a ser capturadas en el período comprendido entre el 1º de abril y el 30 de junio de 2004.
+- 2 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
+c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 924 toneladas anuales, fraccionadas de la siguiente manera:
+- 369 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
+- 185 toneladas a ser capturadas en el período comprendido entre el 1º de abril y el 30 de junio de 2004.
 - 185 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
-- 92 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
+- 185 toneladas a ser capturadas en el período comprendida entre el 1º de octubre y el 31 de diciembre de 2004.
 2.- La cuota asignada a cada organización, conforme al numeral 1º de la presente resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
 3.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta, Sardina común y Jurel y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
 4º.- Las fracciones artesanales asignadas de conformidad con el numeral 1º de la presente resolución se regirán por las siguientes reglas:
 a) Una vez agotada la fracción autorizada de Anchoveta conforme al numeral 1º de la presente resolución, se permitirá su captura en calidad de fauna acompañante en la pesca dirigida a Sardina común hasta un 20% medido en peso por viaje de pesca, conforme lo indicado en el decreto exento Nº 825, de 2003, citado en Visto. Las capturas efectuadas en esta calidad se imputarán a prorrata a las fracciones autorizadas para los períodos siguientes. La misma regla se aplicará respecto de las fracciones autorizadas de Sardina común.
 b) En el evento que las fracciones señaladas en el numeral 1º de la presente resolución, sean extraídas antes del término del respectivo período autorizado, se deberán suspender las actividades extractivas sobre el recurso respectivo, entendiéndose que desde ese momento el recurso se encuentra en veda.
 c) Los excesos en la extracción de la fracción autorizada en el período respectivo, se descontarán de la fracción autorizada para el periodo siguiente.
-d) Si al vencimiento de cada período, una organización de pescadores artesanales no ha capturado la totalidad de la cuota asignada al período respectivo, el remanente acrecerá a la fracción asignada al período siguiente a la otra organización. En caso que ninguna organización haya capturado la totalidad de la cuota asignada al período respectivo, el remanente acrecerá a la fracción asignada al período siguiente para la misma organización.
-e) Si al vencimiento de cada período, los pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización, no capturan la totalidad de la cuota asignada, se redistribuirá dicho remanente conforme a las siguientes reglas:
+d) Si al vencimiento de cada período, una organización de pescadores artesanales no ha capturado la totalidad de la cuota asignada al período respectivo, el remanente acrecerá a la fracción asignada al período siguiente a la otra organización. En caso que ninguna organización haya capturado la totalidad de la cuota de Anchoveta o Sardina común asignada al período respectivo, el remanente acrecerá a la fracción asignada al período siguiente para la misma organización.
+e) Si al vencimiento de cada período, los pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización, no capturan la totalidad de la cuota de Anchoveta o Sardina común asignada, se redistribuirá dicho remanente conforme a las siguientes reglas:
 - entre las organizaciones que hubieren capturado la totalidad de la cuota asignada en el período respectivo y que no hubieren incurrido en excesos, en la misma proporción que la participación que dichas organizaciones tengan en la totalidad de la cuota asignada en dicho período.
 - el saldo que restare de la aplicación de la regla anterior acrecentará la cuota asignada para el período siguiente a los pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización.
-f) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados.
+f) Si al vencimiento de cada período, una organización de pescadores artesanales no ha capturado la totalidad de la cuota de Jurel asignada al período respectivo, el remanente acrecerá a la fracción asignada al período siguiente para la misma organización.
+La misma regla se aplicará en el caso de que los pescadores artesanales no afiliados a las organizaciones antes individualizadas no capturen la totalidad de la cuota de Jurel asignada a cada período.
+g) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados.
