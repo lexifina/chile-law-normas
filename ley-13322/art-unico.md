@@ -1,0 +1,1 @@
+Artículo único. Reemplázase en el artículo único de la ley 13.147, de 31 de octubre de 1958, en la parte que se refiere a la Escuela de Lisiados de Santiago, la frase "Una camioneta", por "Un station wagon".
