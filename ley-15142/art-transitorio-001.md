@@ -1,0 +1,1 @@
+Artículos transitorios {Arts. 1-2} Artículo 1.o- Se faculta al Presidente de la República para introducir las modificaciones necesarias al Decreto N.o 6.223, de 9 de mayo de 1959, a fin de armonizarlo con las disposiciones de la presente ley.
