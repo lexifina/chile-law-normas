@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial e insértese en el Boletín Oficial de Investigaciones. - AUGUST O PINOCHET UGARTE, General de Ejército, Presidente de la República.- Carlos Forestier Haensgen, Teniente General, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Mario Messen García, Coronel de Ejército, Subsecretario de Investigaciones
