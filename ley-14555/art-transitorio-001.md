@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-2} Artículo 1.o Lo dispuesto en el artículo 2.o será aplicable también a los envíos que se hubieren hecho con anterioridad a la dictación de la presente ley, si los impuestos y derechos de que se trata no se hubieren enterado en arcas fiscales.
