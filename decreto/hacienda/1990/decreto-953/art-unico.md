@@ -1,0 +1,2 @@
+Artículo único: Sustitúyase el artículo 1° del Decreto de Hacienda No. 725 de 1990, por el siguiente:
+1° Autorízase al Ministro de Hacienda para que en representación de la República de Chile, contrate con el Banco Internacional de Reconstrucción y Fomento (BIRF) dos préstamos destinados a financiar la preparación de un Segundo Proyecto de Administración del Sector Público, y de un Proyecto de Desarrollo de Instituciones del Medio Ambiente, hasta por las sumas de US$ 377.000 y US$ 250.000, respectivamente.
