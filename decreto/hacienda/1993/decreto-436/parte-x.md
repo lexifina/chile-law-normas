@@ -1,0 +1,1 @@
+Los emolumentos del personal de los servicios dependientes de los Ministerios de Relaciones Exteriores, de Economía, Fomento y Reconstrucción, de Justicia, de Bienes Nacionales y de la Vivienda y Urbanismo que, según el N° 2 del decreto de Hacienda N° 159, de 1982, deben ajustarse el día 22 de cada mes, en lo que se refiere al mes de Mayo de 1993, lo serán el día 20 de dicho mes.
