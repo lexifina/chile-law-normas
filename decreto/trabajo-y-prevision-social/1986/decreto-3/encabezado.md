@@ -1,0 +1,4 @@
+DESIGNA DIRECTOR LABORAL SUPLENTE EN REPRESENTACION DE LOS TRABAJADORES ANTE DIRECTORIO DEL BANCO DE CHILE
+Núm. 3.- Santiago, 19 de Marzo de 1986.- Visto: Las disposiciones contenidas en el artículo 3° y dem s pertinentes del decreto ley No. 818, de 24 de Diciembre de 1974; el artículo 4° transitorio del decreto Ley No. 1.171, de 03 de Septiembre de 1975, y la presentación hecha en cumplimiento de estas normas legales por la Federación y Sindicatos de Trabajadores del Banco de Chile, y Teniendo presente:
+Que, el Director Laboral Suplente del Banco de Chile designado por decreto No. 3, de 12 de Marzo de 1985 Señor Eduardo Muñoz del Canto presentó renuncia indeclinable al ejercicio de su cargo con fecha 22 de Marzo de 1985. Que, en estas circunstancias se hace necesario proceder al nombramiento de un reemplazante por el tiempo legal que falta para completar el período,
+Decreto:
