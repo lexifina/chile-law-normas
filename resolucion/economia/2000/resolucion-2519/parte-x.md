@@ -1,0 +1,2 @@
+Por resolución Nº 2.519, de 17 de noviembre de 2000, de esta Subsecretaría, autorízase a PESCA CHILE S.A., para ampliar las actividades pesqueras extractivas con la nave ''Puyuguapi'', en el área marítima comprendida entre la I y la III Regiones, por fuera del área de reserva artesanal, donde podrá capturar con palangre el recurso Alfonsino.
+Deniégase la autorización solicitada por la peticionaria respecto del recurso Alfonsino en las áreas no mencionadas en la presente resolución, en virtud de lo dispuesto en el artículo 19 letra c) de la Ley General de Pesca y Acuicultura.
