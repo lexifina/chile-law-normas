@@ -1,0 +1,1 @@
+Artículo 1° Transitorio.- No obstante lo dispuesto en el artículo 9°, las solicitudes presentadas con anterioridad a la vigencia de la presente ley y en conformidad al decreto con fuerza de ley N° 409, de 1970, podrán seguir sujetas a las normas establecidas en dicho decreto.
