@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Pentecostal Emmanuel", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de febrero de 1986, 21 de septiembre de 1987 y 09 de febrero de 1988, otorgadas ante el Notario Público de Temuco, don Venancio Lisboa Echeverría.
