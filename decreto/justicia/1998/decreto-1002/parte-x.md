@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Sociedad Científica de Enfermería Quirúrgica'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos que dan testimonio las escrituras públicas de fechas 9 de diciembre de 1997 y 7 de agosto de 1998, otorgadas ante el Notario Público de Santiago, don Gonzalo de la Cuadra Fabres.
