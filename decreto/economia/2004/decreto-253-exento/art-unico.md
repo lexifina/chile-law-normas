@@ -1,0 +1,1 @@
+Artículo único.- Déjase sin efecto el número 2) del artículo 1º del D.S. Nº 470 de 2000, del Ministerio de Economía, Fomento y Reconstrucción, que estableció el área de manejo y explotación de recursos bentónicos denominada Cobija Sector B, en la II Región.
