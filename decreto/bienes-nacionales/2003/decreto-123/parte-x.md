@@ -1,0 +1,6 @@
+1. Acéptase, a contar del 1 de agosto de 2003, la renuncia voluntaria presentada por doña Gabriela Victoria Gómez Peralta (RUT. Nº12.797.595-7), al cargo de Secretaria Regional Ministerial, Grado 5º EUR, de la Planta de Directivos de este Ministerio de Bienes Nacionales con residencia en Antofagasta.
+Se deja constancia que la Sra. Gómez Peralta, no está sujeta a Investigación Sumaria ni Sumario Administrativo.
+2. Nómbrase, a contar de igual fecha, a doña Marcela del Pilar Zulantay Alfaro (RUT. 11.511.969-9), Ingeniero Agrónomo, en el cargo de Secretaria Regional Ministerial de Bienes Nacionales, Grado 5º EUR, con residencia en Antofagasta.
+3. Por razones impostergables de buen servicio, la persona antes individualizada, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+4. Asimismo, la persona antes señalada, tendrá derecho a percibir el monto establecido en el artículo 19º de la ley Nº19.185 de 1992.
+5. El gasto que demande este nombramiento, deberá imputarse a la partida 1ª, capítulo 01, Programa 01 del Ministerio de Bienes Nacionales, Subtítulo 21 '' gastos de personal '' , Item 01 '' Personal de Planta '' , del presupuesto vigente para el año 2003.
