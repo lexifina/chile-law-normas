@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO.- Los actuales empleados civiles de la Escuela de Sub-Oficiales que queden cesantes, tendrán derecho a un desahucio correspondiente a tres meses del sueldo que actualmente perciben.
