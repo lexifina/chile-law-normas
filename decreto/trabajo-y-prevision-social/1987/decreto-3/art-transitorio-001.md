@@ -1,1 +1,0 @@
-Artículo 1°.- Mientras en la Planta de la Universidad de Atacama no se contemple el cargo de Jefe del Servicio de Bienestar, las menciones que hace el presente Reglamento a él, deben entenderse referidas al funcionario a quien se designe en dichas funciones.
