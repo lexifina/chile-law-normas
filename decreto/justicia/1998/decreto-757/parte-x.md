@@ -1,0 +1,1 @@
+Déjase sin efecto la prohibición de expendio de bebidas alcohólicas, contenidas en el Nº 3 del decreto supremo Nº 1.319, de 30 de septiembre de 1992, que concedió personalidad jurídica a la entidad denominada ''Club Unión Española''.
