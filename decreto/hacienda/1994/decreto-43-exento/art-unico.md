@@ -1,0 +1,1 @@
+Artículo único: Reemplázanse en el N° 14 de la letra D del artículo 3, del Decreto Supremo N° 1.230, de 1989, del Ministerio de Hacienda, agregado por el Decreto Supremo N° 954, del mismo Ministerio, de 1990, las operaciones "Paso de personas y operaciones de exportación de concentrado de minerales y rancho de naves" por "Paso de personas y todo tipo de operaciones aduaneras".
