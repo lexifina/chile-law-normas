@@ -1,0 +1,1 @@
+Pónese término, a contar del 01 de Febrero de 1985, a la designación del Capitán de Navío, señor Alberto Casal Ibaceta, como Miembro de la Primera Comisión Legislativa, hecha mediante resolución exenta N° 2, de 08 de Marzo de 1983.
