@@ -1,0 +1,1 @@
+Artículo 6º.- Los concesionarios de servicio público de distribución deberán ajustar sus facturas y boletas a las exigencias del artículo 127 dentro del plazo de tres meses, contado desde la fecha de entrada en vigencia de este reglamento.

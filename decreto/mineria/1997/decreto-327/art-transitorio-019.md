@@ -1,0 +1,1 @@
+Artículo 19º.- Los concesionarios de servicio público de distribución deberán implementar el sistema de registro previsto en el artículo 235, dentro del plazo de tres meses contado desde la publicación de este reglamento.

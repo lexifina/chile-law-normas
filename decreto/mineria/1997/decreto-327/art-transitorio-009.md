@@ -1,0 +1,1 @@
+Artículo 9º.- Dentro del plazo de 90 días contado desde la vigencia del presente reglamento, los CDEC deberán elaborar, aprobar e incorporar a su reglamento interno, el procedimiento de citación a que alude el inciso 1º del artículo 177.
