@@ -16,7 +16,7 @@ Oferta XII Región
 Programa Subsidio Nueva Básica
 Alternativa postulación Individual
 Monto de subsidio habitacional 220 U.F. Promedio
-Oferta 168 certificados de
+Oferta 245 certificados de
 subsidio
 Ahorro mínimo de postulación 20 U.F.
 Forma de acreditar ahorro Libreta de ahorro para
@@ -25,8 +25,10 @@ Fecha de acreditación
 del ahorro 31 de marzo del 2002
 Localización Todas las comunas de
 la XII Región
-Recursos disponibles 36.960 UF
-El Serviu no otorgará créditos, por lo tanto los postulantes operarán con un Crédito Hipotecario otorgado por un Banco Comercial
+Recursos disponibles 53.900 UF
+El Serviu no otorgará créditos, por lo tanto los
+postulantes operarán con un Crédito Hipotecario
+otorgado por un Banco Comercial
 LLAMADO A POSTULACION AÑO 2002 PROGRAMA
 ESPECIAL DE TRABAJADORES (PET)
 Plazo para formalizar la postulación, complementación y/o actualización de la información Desde el 1 de abril al 15 de abril de 2002, ambas fechas inclusive.
