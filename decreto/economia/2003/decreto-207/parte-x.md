@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria a contar desde el 17 de noviembre de 2003, presentada por don Fernando Gabriel Johnson Durán (RUT Nº7.382.109-6), al cargo de Secretario Regional Ministerial de Economía en la XI Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Johnson Durán no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
