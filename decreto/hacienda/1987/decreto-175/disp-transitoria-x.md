@@ -1,0 +1,2 @@
+Artículo Transitorio. Lo dispuesto en el artículo único precedente será aplicable a los combustibles almacenados en Isla de Pascua a la fecha de publicación del decreto modificatorio, y que hayan sido transportados a partir desde la fecha de vigencia de la ley Nº 18.502.
+En sustitución del certificado que exige el inciso segundo del artículo referido, el Gobernador del Departamento emitirá un certificado del que conste la cantidad almacenada a la fecha de publicación de este decreto modificatorio de cada uno de los combustibles afectos al subsidio.
