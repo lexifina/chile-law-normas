@@ -1,0 +1,2 @@
+1.- El Ministerio de Educación Pública otorgará como premio al ganador de la VI Bienal de Arquitectura, don Leonardo Valdés Cruz, un pasaje vía aérea de ida y regreso Santiago-Nueva York-Santiago.
+2.- El gasto que demande el cumplimiento de la presente Resolución, se imputará al Subtítulo 22 "Bienes y Servicios de Consumo", Item 17 "Servicios Generales", Asignación 004 "Gastos de Representación", del Presupuesto de Secretaria y Administración General del Ministerio de Educación Pública.
