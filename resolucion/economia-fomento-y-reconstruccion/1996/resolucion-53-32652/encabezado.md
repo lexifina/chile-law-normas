@@ -1,0 +1,7 @@
+AUTORIZA A SINEL S.A. INGENIERIA Y CONSTRUCCION PARA TRANSFERIR LAS CONCESIONES QUE INDICA A EMPRESA ELECTRICA COLINA S.A.
+Núm. 53.- Santiago, 30 de mayo de 1996.- Visto: Lo dispuesto en el artículo 46° del D.F.L. N° 1, de 1982, del Ministerio de Minería, en el artículo 3° de la Ley N° 18.410 y en la Resolución N° 55, de 1992, de la Contraloría General de la República, y
+Considerando:
+1°.- Que Sinel S.A. Ingeniería y Construcción, mediante carta de fecha 15.04.96, ha solicitado autorización para transferir a la Empresa Eléctrica de Colina S.A. las concesiones que le han sido otorgadas en su calidad de concesionaria de servicio público de distribución de energía eléctrica.
+2°.- Que la Empresa Eléctrica de Colina S.A. fue formada como consecuencia de la división de la Sociedad Sinel S.A. Ingeniería y Construcción, según acuerdo de la Junta General Extraordinaria de Accionistas de fecha 26.01.96, cuya acta fue reducida a escritura pública en la Notaría de Santiago de don Félix Jara Cadot, de la misma fecha, la que fue debidamente inscrita a fojas 6484, N° 5341 en el Registro de Comercio del Conservador de Bienes Raíces de Santiago.
+3°. Que la Empresa Eléctrica de Colina S.A. fue creada para desarrollar su principal objetivo de efectuar el servicio público de distribución de energía eléctrica que realiza en la actualidad Sinel S.A. Ingeniería y Construcción en la comuna de Colina, provincia de Chacabuco, Región Metropolitana.
+Resuelvo:
