@@ -1,0 +1,3 @@
+1. Créase a partir del día 12 de Mayo de 1989 en la Comuna de Rengo, localidad de Rosario, una Junta Inscriptora, que tendrá como territorio jurisdiccional el que se establece en el número segundo.
+2. En mérito a lo resuelto, en la Comuna de Rengo funcionarán dos Juntas Inscriptoras con las jurisdicciones que se indican:
+Una en Rengo con jurisdicción en todo el territorio comunal excepto sobre el sector correspondiente a la Junta de Rosario: y una en Rosario con jurisdicción sobre el Sector de la Comuna ubicado al Norte del Rio Claro desde el límite comunal con la Comuna de Malloa hasta el Canal Putil y la línea recta imaginaria desde el Río Claro con el Canal Putil hasta la cumbre del Cerro Paragua en el límite comunal con la Comuna de Requínoa.
