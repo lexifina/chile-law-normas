@@ -1,0 +1,1 @@
+Artículo 1°.- Créase el Servicio de Bienestar de la Junta Nacional de Jardines Infantiles, el que tendrá por finalidad propender al mejoramiento de las condiciones de vida de sus afiliados, para lo cual podrá proporcionarles, en la medida que sus recursos lo permitan, atención médico-asistencial, social y económica, de acuerdo con las normas que establece el presente Reglamento.
