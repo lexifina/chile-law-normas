@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase la ereccion, en la ciudad de Santiago, de un monumento costeado por erogaciones populares i destinado a conmemorar el sacrificio de los setenta i siete héroes de la Concepcion.
