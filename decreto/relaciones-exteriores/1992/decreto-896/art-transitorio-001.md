@@ -1,0 +1,1 @@
+Art. 1°.- Las disposiciones del presente Reglamento regirán a contar de la fecha de su publicación en el Diario Oficial. Sin embargo, para los efectos de la precalificación establecida en los artículos 20 y siguientes el jefe directo del funcionario deberá considerar las anotaciones que rolen en la Hoja de Vida funcionaria registradas de acuerdo con el Reglamento en actual vigor.
