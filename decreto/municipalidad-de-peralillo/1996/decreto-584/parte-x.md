@@ -1,0 +1,1 @@
+1. Apruébase la entrada en vigencia del Reavalúo de los Bienes Raíces no Agrícolas, de la Comuna de Peralillo, a partir del segundo semestre de 1996, de conformidad a lo establecido en el Artículo 2° de la ley N° 19.380, publicada en el Diario Oficial el día 31 de marzo de 1995.
