@@ -1,0 +1,3 @@
+Introdúcense las siguientes modificaciones al decreto supremo N.o 110, de este Ministerio, publicado en el "Diario Oficial" con fecha 6 de Julio de 1963:
+a) Reemplázase en el inciso final de la letra a) del artículo 62.o, la frase "el Jefe del Sub- Departamento del Personal de la Dirección General" por "el Jefe de la Sección Escalafones del Subdepartamento del Personal de la Dirección General;" y
+b) Substitúyese en el inciso 2.o del artículo 71.o la frase "el Secretario General de la respectiva institución o, en su defecto, el Jefe del Personal" por "el Jefe del Personal o, en su defecto, el Secretario General."
