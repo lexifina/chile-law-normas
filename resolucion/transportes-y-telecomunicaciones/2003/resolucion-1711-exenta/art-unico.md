@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo 1º de la resolución exenta Nº 1.471/87 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones V Región, en orden a agregar en la categoría vial Autopista la vía "Troncal Sur", desde su inicio en el empalme con la Ruta 62 CH, sector El Carmen, hasta el límite comunal de Quilpué.
