@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Compañía Cervecerías Unidas S.A. Planta La Serena", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 4, con fecha 05 de enero de 1988 y la escritura pública otorgada con fecha 08 de noviembre de 1988, ambos ante los Notarios Públicos de La Serena, don Humberto Santelices Narducci y doña Elena Leyton Carvajal, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
