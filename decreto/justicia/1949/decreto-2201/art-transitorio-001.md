@@ -1,0 +1,1 @@
+Artículo 1.o Mientras se establecen los jueces de menores a que se refiere el artículo 12, el juez letrado de mayor cuantía desempeñará las funciones de tal en cada departamento, y en donde hubiere más de uno, el que designe el Presidente de la República, previo informe de la Corte de Apelaciones respectiva.
