@@ -1,0 +1,2 @@
+Artículo 17º: Se entiende por Servicio de Aseo, la Extracción usual y ordinaria la que no sobrepasa un volumen de doscientos litros de desperdicios de promedio diario (200 decímetros cúbicos), lo que equivale a 54 Kilogramos aproximadamente.
+La extracción de basura superior a la cantidad indicada en el inciso anterior, cancelará el derecho de aseo, considerando el valor de extracción de un kilo de basura como base multiplicado por los Kilos excedidos a 54 Kilogramos.
