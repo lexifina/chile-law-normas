@@ -1,0 +1,1 @@
+Artículo 17º Para los efectos de controlar las horas de trabajo y pagar las horas extraordinarias, cada servicio llevará un registro especial o libro de asistencia del personal donde se dejará constancia de las horas de entrada y salida del trabajador de su faena u ocupación.
