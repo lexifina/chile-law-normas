@@ -1,0 +1,1 @@
+Artículo 3°.- El excedente del Estado de Situación del Fondo Común de Prestaciones de Seguridad Social existente a la fecha de vigencia de esta ley se traspasará al Fondo de Financiamiento Previsional, conforme a las instrucciones que imparta al respecto la Superintendencia de Seguridad Social.
