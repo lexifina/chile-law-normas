@@ -1,0 +1,1 @@
+Artículo Unico: Autorízase, a contar del año lectivo 1992, al Colegio "San Pedro Nolasco", de Santiago, para que en todos los cursos que imparte, aumente a cuatro clases semanales la asignatura de Religión.
