@@ -1,0 +1,1 @@
+- Hugo Vidal Merino, Alcalde (S).
