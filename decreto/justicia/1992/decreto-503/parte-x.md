@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Ex Alumnos del Colegio Seminario Conciliar San Luis Gonzaga", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 26 de febrero y 16 de diciembre de 1991, otorgada ante el Notario Público de La Serena, doña Elena Leyton Carvajal.
