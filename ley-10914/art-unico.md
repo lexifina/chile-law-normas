@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia, y para todos los efecto legales, en la hoja de servicios del funcionario de la Subsecretaría de Marina del Ministerio de Defensa Nacional, don Miguel Ramírez Lazcano, el tiempo comprendido entre el 6 de Enero de 1917 y el 25 de Diciembre de 1918, durante el cual prestó servicios en la Tesorería Fiscal de Tacna.
