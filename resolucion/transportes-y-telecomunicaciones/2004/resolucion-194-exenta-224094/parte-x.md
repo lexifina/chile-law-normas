@@ -1,0 +1,3 @@
+1.- Apruébase el listado de adjudicación de las propuestas presentadas en el proceso de Licitación Complementaria de Servicios de Taxis Colectivos en Vías de la Provincia de Santiago y las Comunas de Puente Alto y San Bernardo, Proceso 2003, el cual se reproduce a continuación:
+VER DIARIO OFICIAL DE 21.04.2004, PÁGINAS 28 -29.
+2.- Los documentos de garantía a que se refiere el punto 4.5 de las Bases de Licitación, citadas en el Visto, serán puestos a disposición de los proponentes no adjudicados, de acuerdo al procedimiento que señale al efecto el señor Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, de conformidad al punto 4.8.10 de las mismas.
