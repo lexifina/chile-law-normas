@@ -1,0 +1,1 @@
+Artículo 8° transitorio.- El mayor gasto que demande durante 1994 la aplicación de lo dispuesto en el artículo 28 A de esta ley, se finaciará mediante transferencias del ítem 50-01-03-25-33.104 de la Partida Tesoro Público del presupuesto vigente.".
