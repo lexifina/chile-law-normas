@@ -1,0 +1,2 @@
+Artículo quinto.- La Secretaría Técnica y Administrativa será el organismo que asesorará técnicamente a la Comisión. Será, además, responsable de proponer la formulación de los Planes y programas y supervisará su puesta en marcha y ejecución.
+La Secretaría General de la Presidencia proporcionará la Secretaría Técnica y Administrativa de la Comisión. Para dicho efecto, se dispondrá de expertos y demás funcionarios que sean necesarios, ajustándose a las normas estatutarias vigentes y las disponibilidades presupuestarias.

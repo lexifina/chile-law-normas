@@ -1,0 +1,1 @@
+Artículo séptimo: Los Ministros y Jefes de Servicio velarán porque en todo contrato de desarrollo, ejecución de estudios y proyectos de infraestructuras que se celebre, y que digan relación con materias contenidas en los Planes formulados por la Comisión, aprobados por el Presidente de la República, se ajusten a ellos y a los respectivos programas.

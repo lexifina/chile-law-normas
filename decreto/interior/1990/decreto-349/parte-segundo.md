@@ -1,0 +1,1 @@
+Artículo segundo.- La Comisión estará compuesta por un Comité de Ministros, por un Comité operativo y una Secretaría Técnica y Administrativa. Estará radicada administrativamente en la Secretaría General de la Presidencia.
