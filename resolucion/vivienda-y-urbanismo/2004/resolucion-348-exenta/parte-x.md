@@ -9,6 +9,6 @@ Por resolución exenta Nº 348 de 08/06/2004, diose curso al 2º llamado postula
 Oferta Nº 1: Programa de Vivienda Progresiva I Etapa del Programa Chile Barrio
 Alternativa postulación : Individual o Colectiva
 Monto del subsidio : 150 UF
-Recursos disponibles : 30.000 UF
+Recursos disponibles : 35.100 UF
 Localización : Toda la Región del Maule.
 Demás estipulaciones resolución extractada.
