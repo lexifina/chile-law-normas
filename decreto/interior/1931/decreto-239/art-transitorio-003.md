@@ -1,0 +1,1 @@
+Art. 3.o Los negocios que se encuentran actualmente en las condiciones a que se refiere el artículo 16, sólo podrán continuar funcionando mientras no expire el trienio para el cual se encuentran clasificados.
