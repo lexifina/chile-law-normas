@@ -1,0 +1,2 @@
+AMPLIA EFECTOS DE LA LEY N° 16.260 A LOS NACIDOS HASTA EL DIA 31 DE DICIEMBRE DE 1952
+Por cuanto el H. Congreso Nacional ha dado su
