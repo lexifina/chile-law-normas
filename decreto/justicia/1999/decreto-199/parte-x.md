@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización de Ciegos del Sur'', la cual podrá usar indistintamente la sigla ''O.C.S.'', con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 16 de diciembre de 1997, y 26 de noviembre de 1998, otorgadas ante los Notarios Públicos de Valdivia, don Conrado Zülch Herrmann, y de Santiago, don Pedro Ricardo Reveco Hormazábal, respectivamente.
