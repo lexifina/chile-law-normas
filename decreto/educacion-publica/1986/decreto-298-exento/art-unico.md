@@ -1,0 +1,1 @@
+Artículo único: rectifícanse los Decretos Supremos Exentos de Educación Nºs. 122 y 186, ambos de 1986, en el sentido de que el establecimiento educacional para el cual se aprueban planes y programas de estudio, se denomina "Centro Educacional Esperanza".
