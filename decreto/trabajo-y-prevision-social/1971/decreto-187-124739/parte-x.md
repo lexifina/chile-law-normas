@@ -1,0 +1,1 @@
+Modifícase el decreto número 90, de 25 de Enero de 1971, de la Subsecretaría del Trabajo, sólo en cuanto se designa como nuevo Interventor a don Erico Oettinger Eimbeke, funcionario del Instituto de Desarrollo Agropecuario de Paillaco, en reemplazo del señor Mario Riesco García.
