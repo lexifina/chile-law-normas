@@ -1,0 +1,1 @@
+Artículo transitorio.- A contar de la fecha de publicación de esta resolución, los laboratorios de semillas particulares que se dediquen al análisis de semilla corriente deberán dar cuenta de sus iniciación de funcionamiento a la Unidad Técnica de Semillas, y tendrán de plazo hasta el primero de Enero de 1980, para cumplir todos los requisitos que exige el reglamento.
