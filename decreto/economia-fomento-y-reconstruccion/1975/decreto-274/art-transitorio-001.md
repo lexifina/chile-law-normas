@@ -1,0 +1,4 @@
+TITULO V
+ARTICULOS TRANSITORIOS
+A: ADUANAS: NORMA TRANSITORIA RELATIVA A LA IMPORTACION DE MERCANCIAS QUE CUENTAN CON REGISTROS DE IMPORTACION APROBADOS CON ANTERIORIDAD A LA PUBLICACION DEL PRESENTE REGLAMENTO
+ARTICULO 1° Como excepción a lo dispuesto en los artículos 147° y 155°, de la Ordenanza de Aduanas, declárase que la importación de mercancías señaladas en el artículo 8° literal, g) del presente reglamento a las zonas de tratamiento aduanero especial a que se refiere el decreto ley 889, efectuada al amparo de Registros de Importación aprobados por el Banco Central con anterioridad a la publicación de ese texto legal, terminará su tramitación de importación a la región respectiva en conformidad a las normas preexistentes al decreto ley 889, con excepción de la Tasa de Despacho que será de 4%. El traslado de estas mercancías al resto del país se sujetará a lo prescrito en el artículo 10° de este reglamento.
