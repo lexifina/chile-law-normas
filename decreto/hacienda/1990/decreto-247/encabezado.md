@@ -1,0 +1,3 @@
+HABILITA RECINTO FERIAL PARA EL FUNCIONAMIENTO DE LA XVI FERIA INTERNACIONAL AGRICOLA, INDUSTRIAL, MINERA Y ARTESANAL DE LOS ANDES
+Núm. 247.- Santiago, 23 de Marzo de 1990.- Vistos: La solicitud de la Asociación Gremial de Agricultores "Sta. Rosa de Los Andes" de fecha 12 de marzo de 1990; el decreto No. 38, de 1990, del Ministerio de Agricultura, mediante el cual se declara Oficial la XVI Feria Internacional Agrícola, Industrial, Minera y Artesanal de Los Andes, que se efectuará del 05 al 15 de Abril de 1990, ambas fechas inclusive; y Teniendo presente lo dispuesto en el decreto No. 159, de 1979, del Ministerio de Hacienda,
+Decreto:
