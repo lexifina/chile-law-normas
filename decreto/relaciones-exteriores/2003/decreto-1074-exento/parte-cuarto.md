@@ -1,0 +1,1 @@
+Artículo cuarto: Serán gratuitos los certificados señalados en el artículo primero de este decreto emitidos de acuerdo a la misma disposición cuando conste la falta de medios económicos del chileno solicitante.
