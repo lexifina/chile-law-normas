@@ -1,0 +1,1 @@
+Artículo Unico: Apruébase el Convenio Comercial entre los Gobiernos de las Repúblicas de Chile y Hungría, suscrito el 11 de septiembre de 1990; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
