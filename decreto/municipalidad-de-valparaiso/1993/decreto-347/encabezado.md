@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS QUE INDICA Núm. 347.- Valparaíso, 3 de Febrero de 1993.- Vistos: los Acuerdos N° 26 de fecha 03 de Febrero; N° 67 de fecha 30 de Diciembre de 1992, del Concejo Municipal de Valparaíso; el Decreto Alcaldicio N° 7923 de fecha 31 de Diciembre de 1992; la Ley 18.695; la Resolución 55 de 1992 de la Contraloría General de la República; el Decreto Alcaldicio N° 5710 de 1992; y en mi calidad de Alcalde de Valparaíso,
+Decreto:
