@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase el presente decreto a todos los Departamentos y Direcciones Municipales, al Juzgado de Policía Local que corresponda, y a la Intendencia de la Región Metropolitana; publíquese en el Diario Oficial, cúmplase y, hecho, archívese.- María Angélica Cristi Marfil, Alcaldesa.- Carlos Ramos Meléndez, Secretario Municipal.
+Lo que comunico a Ud. para su conocimiento y fines que haya lugar.- Carlos Ramos Meléndez, Secretario Municipal.
