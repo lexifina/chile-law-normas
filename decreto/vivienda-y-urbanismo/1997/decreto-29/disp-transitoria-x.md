@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el artículo 1º de este decreto se aplicará a las actuaciones aún no realizadas y/o a los efectos aún no producidos, en la medida en que sus disposiciones pudieren resultar más favorables para el beneficiario.
