@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo sobre Transporte Internacional Terrestre suscrito entre los Gobiernos de la República de Chile, la República Argentina, la República de Bolivia, la República Federativa del Brasil, la República del Paraguay, la República del Perú y la República Oriental del Uruguay, en Montevideo, el 1 de Enero de 1990.
