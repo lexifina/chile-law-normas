@@ -1,0 +1,1 @@
+I por cuanto, con la facultad que me confieren los artículos 43 i 82 de la Constitución, he tenido a bien aprobar i sancionar el presente acuerdo; por tanto, dispongo se promulgue i lleve a efecto como lei del Estado.- Prieto.- Joaquín Tocornal.
