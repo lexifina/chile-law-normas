@@ -1,0 +1,1 @@
+ARTICULO 3° El Ministerio de Agricultura podrá dictar normas transitorias para organizar el Registro de Propiedad de Variedades o Cultivares y para la designación del Director del mismo, en tanto se apruebe el reglamento del presente decreto ley.
