@@ -1,1 +1,1 @@
-Artículo 2° transitorio.- Mientras se dictan los reglamentos necesarios para la aplicación de la presente Ley Orgánica, se mantendrán los actualmente vigentes en lo que no se contrapongan con el presente decreto ley.
+Artículo 2° Transitorio.- Mientras se dictan los reglamentos necesarios para la aplicación de la presente Ley Orgánica, se mantendrán los actualmente vigentes en lo que no se contrapongan con el presente decreto ley.
