@@ -1,0 +1,3 @@
+MODIFICA DECRETO ALCALDICIO N° 626, DE 1984
+Núm. 265.- Arica, 22 de Mayo de 1986.- Vistos: Estos antecedentes; la Ordenanza de Derechos Municipales N° 6, sancionada por Decreto Alcaldicio N° 626, de 30 de Noviembre de 1984; el Decreto Alcaldicio N° 553, de 27 de Noviembre de 1985, que actualiza y modifica la mencionada Ordenanza de Derechos Municipales, que regirá a contar del año 1986; el Decreto Alcaldicio N° 54, de 05 de Febrero de 1986, que adecuó el cobro de los Derechos del Cementerio Municipal de San Miguel de Azapa; y, en uso de las facultades que me otorga el Decreto Ley N° 1.289, de 1976, "Ley Orgánica de Municipios y Administración Comunal",
+Decreto:
