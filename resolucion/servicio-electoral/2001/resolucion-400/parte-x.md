@@ -1,0 +1,1 @@
+Declárase que los símbolos que identificarán en las cédulas oficiales de votación las listas o nóminas de los candidatos a Diputados y Senadores para la Elección Parlamentaria a efectuarse el 16 de diciembre de 2001, son los que se señalan en el anexo que se entiende parte integrante de la presente resolución.
