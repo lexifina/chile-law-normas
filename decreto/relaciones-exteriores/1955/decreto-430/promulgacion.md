@@ -1,0 +1,5 @@
+EN FE DE LO CUAL, los respectivos representantes, debidamente autorizados para este objeto, han suscrito el presente Convenio.
+Hecho en Santiago, en cuatro ejemplares, dos de ellos en español y dos en inglés, el veintisiete de Enero de mil novecientos cincuenta, y cinco.- Osvaldo Koch. - Willard. L. Beaulac."
+Y por cuanto el mencionado Convenio ha sido aprobado por el Congreso Nacional, según consta en el oficio de la H. Cámara de Diputados N.o 3,696, de fecha 27 de Septiembre de 1955, vengo en aceptarlo y ratificarlo.
+POR TANTO, y en uso de las facultades que me confiere el N.o 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el "Diario Oficial"
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los diecisiete días del mes de Octubre del año mil novecientos cincuenta y cinco. - C. IBAÑEZ C. - Kaare Olsen N.
