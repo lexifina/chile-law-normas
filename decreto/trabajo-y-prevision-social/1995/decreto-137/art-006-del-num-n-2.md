@@ -1,0 +1,1 @@
+Artículo 6°.- La solicitud de cualquier tipo de préstamos será avalada por dos codeudores solidarios, que deberán tener a lo menos 3 meses de afiliación al Servicio y una remuneración imponible para pensiones o pensión similar a la del solicitante.
