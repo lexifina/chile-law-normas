@@ -1,5 +1,6 @@
 DEROGA DECRETO EXENTO N° 119, DE 1988
-Núm. 134 exento.- Santiago, 24 de Marzo de 1993.- Considerando:
+Núm. 134 exento.- Santiago, 24 de Marzo de 1993.-
+Considerando:
 Que, el decreto supremo exento de Educación N° 119 de 1988, dio normas especiales para los establecimientos educacionales que sean utilizados como lugar de votación, permitiéndoles reducir su año lectivo en el número de días que fueran necesarios para que dichos actos se realizaran adecuadamente;
 Que, las normas del calendario escolar sobre duración del año lectivo y actividades de finalización del año escolar, han sido fijadas tomando en cuenta las necesidades del proceso enseñanza-aprendizaje y de los procesos administrativos de fin de año escolar;
 Que, de acuerdo a estas necesidades se ha fijado la duración del año lectivo en 38 semanas;
