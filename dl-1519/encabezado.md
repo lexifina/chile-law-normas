@@ -1,0 +1,6 @@
+FIJA NUEVO TEXTO DE LA LEY SOBRE IMPUESTO HABITACIONAL Y DEROGA DISPOSICIONES QUE SEÑALA Núm. 1.519.- Santiago, 1° de Julio de 1976.- Vistos: lo dispuesto en los decretos leyes N°s. 1 y 128, de 1973, y 527, de 1974, y
+Considerando:
+a) Que el decreto ley N° 1.088, de 1975, creó los Comités Habitacionales Comunales, destinados a construir viviendas sociales para los sectores más desposeídos, disponiendo que el impuesto habitacional sea pagado directamente por los contribuyentes en las Tesorerías Comunales respectivas, con el objeto de ayudar al financiamiento de los citados Comités;
+b) Que la legislación sobre impuesto habitacional establecida en la ley N° 16.959 es extremadamente compleja, lo que hace difícil el control y la correcta aplicación de dichas disposiciones legales, y c) Que con el objeto que este impuesto sea utilizado en la mejor forma posible, sin apartarse de la necesidad de contemplar situaciones de excepción para aquellos contribuyentes que obtengan utilidades que les permita financiar con este impuesto un volumen considerable de "viviendas económicas", se hace necesario dictar un nuevo texto legal conforme al cual se coordine y desarrolle una efectiva labor habitacional,
+La H. Junta de Gobierno ha aprobado y dicta el siguiente
+Decreto ley:
