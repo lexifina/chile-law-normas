@@ -1,0 +1,1 @@
+Anótese, remítase copia a la Intendencia IV Región de Coquimbo, comuníquese a los diferentes Departamentos Municipales, publíquese en el Diario Oficial de la República, cúmplase y archívese.- Eliseo Pérez Torres, Alcalde Víctor Carvajar Villarroel, Secretario Municipal
