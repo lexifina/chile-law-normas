@@ -1,0 +1,3 @@
+ESTABLECE PLAZO ADICIONAL PARA CONSTITUCION DE CONSEJOS REGIONALES DE DESARROLLO QUE SEÑALA CON POSTERIORIDAD A FECHA QUE INDICA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
