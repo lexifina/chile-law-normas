@@ -1,0 +1,1 @@
+Nómbrase, a contar del 29 de Diciembre de 1989, Alcalde titular de la Municipalidad de Tortel, Provincia Capitán Prat, Undécima Región Aysén, grado 7 de la Escala Municipal, al Sr. Jorge Eric Vera Vera, cédula nacional de identidad número 5.837.840-2.
