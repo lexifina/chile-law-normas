@@ -1,0 +1,1 @@
+Desígnase, a contar desde el 02 de Mayo del presente año, a don Carlos Ceruti Gardeazabal, Ingeniero Civil Mecánico, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Santiago de Chile.
