@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE.- Capitán General, Presidente de la República.- Enrique Escobar Rodríguez, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.- Patricio CarvajaI Prado, Vicealmirante, Ministro de Defensa Nacional.- Modesto Collados Núñez, Ministro de Economía, Fomento y Reconstrucción.- Bruno Siebert Held, Brigadier General, Ministro de Obras Públicas.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Patricia Muñoz Villela, Jefe Administrativo. Secretaría Regional Ministerial Región Metropolitana
