@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia Regional VI Región del Libertador Bernardo O'Higgins, publíquese en el Diario Oficial, archívese.- Danilo Sánchez Sánchez, Alcalde de Coínco.- Francisco Astete Mancilla, Secretario Municipal.
