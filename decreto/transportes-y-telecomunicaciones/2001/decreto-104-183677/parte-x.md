@@ -1,6 +1,6 @@
 1. Otórgase una concesión de Radiodifusión Sonora en Onda Corta para la localidad de Putre, I Región, a la Ilustre Municipalidad de Putre, RUT Nº 69.250.800-9, con domicilio en calle José Miguel Carrera Nº 350, comuna de Putre, I Región, en adelante la concesionaria.
 2. Apruébase el proyecto técnico, base de la solicitud, presentado por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
-3. Facúltase a la concesionaria para instalar, operar y explotar la estación de radiodifusión sonora en frecuencia modulada, señal distintiva CE-6, cuyos elementos de la esencia de la concesión, características técnicas y ubicación de la radioemisora se indican a continuación:
+3. Facúltase a la concesionaria para instalar, operar y explotar la estación de radiodifusión sonora en onda corta, señal distintiva CE-6, cuyos elementos de la esencia de la concesión, características técnicas y ubicación de la radioemisora se indican a continuación:
 Elementos de la esencia de la concesión
 - Tipo de servicio : Radiodifusión sonora en onda
 corta.
