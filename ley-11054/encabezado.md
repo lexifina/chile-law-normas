@@ -1,0 +1,3 @@
+AUTORIZA LA INVERSION DE LA SUMA QUE INDICA, DESTINADA A LA CONSTRUCCION DE UN EDIFICIO PARA LA ASISTENCIA PUBLICA DE SANTIAGO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
