@@ -1,0 +1,1 @@
+Prohíbase la inscripción de nuevos vehículos en el Registro Nacional de Servicios de Transporte de Pasajeros, en líneas de taxis colectivos de la ciudad de Valdivia, que se encuentren haciendo uso de la excepción consistente en iniciar y terminar sus servicios desde la vía pública, salvo aquellas nuevas inscripciones que procedan por la vía del reemplazo.
