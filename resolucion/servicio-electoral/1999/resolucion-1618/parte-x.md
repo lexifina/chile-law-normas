@@ -1,0 +1,1 @@
+Declárase que el ''Partido Liberal'', en formación, si bien ha cumplido con los requisitos de afiliación exigidos por el artículo 6º de la Ley Nº 18.603, en las Regiones VI y VII, deberá subsanar los reparos establecidos por el Tribunal Calificador de Elecciones respecto de la VIII Región del Bío-Bío dentro del plazo de dos meses de notificada la presente resolución.
