@@ -1,0 +1,2 @@
+1º Apruébanse los estatutos de la Junta de Vigilancia de la Primera Sección del Río Maipo, que constan de la escritura de 9 de Diciembre de 1953, otorgada ante el notario de esta ciudad, don Javier Echeverría Vial.
+2º Modifícase el decreto Nº 1.976, de 6 de Septiembre de 1952, en el sentido de que la jurisdicción de la Junta de Vigilancia mencionada comprenderá el río Maipo, entre la Cordillera de los Andes y el puente del Ferrocarril de Paine a Talagante, y no el puente del Ferrocarril Longitudinal, como erradamente se estableció en dicho decreto.
