@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada a la Empresa de Servicios de Telecomunicaciones de la V Región S.A., RUT Nº96.813.720-4, con domicilio en Avenida Argentina Nº51, comuna de Valparaíso, V Región, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1.- Autorízase a ampliar en 24 meses los plazos de Término de Obras e Inicio de Servicio autorizado por decreto supremo Nº3 de 1998, modificado por el decreto supremo Nº221 de 2001, ambos del Ministerio de Transportes y Telecomunicaciones.
+Los plazos se contabilizarán a partir de la publicación en el Diario Oficial del presente decreto.
+2.- Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
