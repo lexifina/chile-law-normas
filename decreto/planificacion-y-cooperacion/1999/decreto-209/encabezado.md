@@ -1,5 +1,4 @@
-APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL
-PERSONAL DEL FONDO DE SOLIDARIDAD E INVERSION SOCIAL
+APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DEL FONDO DE SOLIDARIDAD E INVERSION SOCIAL
 Núm. 209.- Santiago, 20 de julio de 1999.- Vistos: Lo dispuesto en la Ley Nº 18.989, Orgánica del Fosis; en el artículo 49 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto Nº 1.825 de 1998 del Ministerio del Interior; en el párrafo 3º del título II de la Ley Nº 18.834; en el artículo 32 Nº 8 de la Constitución Política de la República; y lo establecido en la resolución Nº 55 de 1992, de la Contraloría General de la República;
 Considerando:
 La necesidad de contar con un Reglamento Especial de Calificaciones del personal del Fondo de Solidaridad e Inversión Social, destinado a complementar el sistema general de calificaciones, mediante la incorporación de factores y características propias del Servicio a dicho sistema;
