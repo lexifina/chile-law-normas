@@ -1,0 +1,2 @@
+Artículo 16: En las zonas en que se establece el sistema de agrupamiento aislado, la facultad del adosamiento se materializará a una distancia mínima de 9 metros desde la línea de edificación.
+En caso que la distancia resultante fuese inferior al 30% del deslinde, la facultad aludida podrá aplicarse desde el fondo del predio hacia la línea oficial, hasta completar el 40% de la longitud del medianero.

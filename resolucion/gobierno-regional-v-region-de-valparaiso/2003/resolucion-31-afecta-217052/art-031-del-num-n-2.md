@@ -1,0 +1,1 @@
+Artículo 31: En las zonas de uso residencial se podrá destinar hasta un 10% de su superficie construida para usos de servicios profesionales, sin alterar el uso residencial, sólo en primer piso. En dicho caso se debe considerar un estacionamiento adicional al interior del predio por sobre la norma de la zona donde se encuentre localizado.
