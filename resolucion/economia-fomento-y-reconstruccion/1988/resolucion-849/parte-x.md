@@ -1,8 +1,0 @@
-Por resolución No. 849, de 17 de Agosto de 1988, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Salmones Puntra S.A.
-R.U.T. 96.524.770-K domiciiiada en Castro, para miciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo de salmón plateado, salmón del atlántico y trucha arco iris, en bmnos adyacentes al rio Puntra, a 48 km. de Castro, Comuna de Dalcahue, Provincia de Chiloé, X Región, cuyas coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud sigriado por el Servicio Nacional de Pesca con el Ordinal No. 905:
-Latitud 42° 09' 43,0" S Longitud 73° 42' 51,0" W Además, podrá instalar y operar un establecimiento de cultivo utilizando los mismos recurso.s antes señalados, ubicado en la localidad de Bahia Vilipulli, Canal Yal, Comuna de Chonchi, Provincia de Chiloé, X Región, en un área de 160.000 m2. Las coordenadas geográficas de acuerdo a carta de Instituto Hidrográfico de la Armada No. 712 y el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 906, son las siguientes:
-Vértice A Lat. 42° 36' 28,00" S Long. 73° 46' 57,00" W
-Vértice B Lat. 42° 36' 53,50" S Long. 73° 47' 07,00" W
-Vértice C Lat; 42° 36' 51,80" S Long 73° 47' 15,00" W
-Vértice D Lat. 42° 36' 26,80" S Long. 73° 47' 07,00" W
-Los recursos salmón y trucha deberan provenir de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
