@@ -1,1 +1,0 @@
-Por resolución Nº 608, de 20 de abril de 1999, de esta Subsecretaría, rectifícase el numeral 3 de la resolución Nº 84 de 21 de enero de 1999, de esta Subsecretaría, que autorizó a PESQUERA CAZADOR S.A., para ampliar actividades pesqueras con la nave "El Cazador" en el sentido de eliminar de sus literales a), b), c) y d) la expresión "como fauna acompañante del recurso jurel".
