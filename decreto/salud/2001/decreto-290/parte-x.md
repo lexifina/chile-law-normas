@@ -1,0 +1,1 @@
+1.- Pónese término a contar del 1 de octubre de 2001, a la orden de subrogancia del Director del Servicio de Salud Libertador Bernardo O'Higgins, establecida por decreto Nº52 de 2001 del Ministerio de Salud.
