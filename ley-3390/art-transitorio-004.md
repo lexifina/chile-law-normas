@@ -1,2 +1,1 @@
-Art. 4.° Miéntras haya retardo, la primera sala de la Corte Suprema deberá funcionar, a lo ménos dos dias a la semana para conocer de los negocios a que se refiere el artículo 6.° de la presente lei, i en el resto de la semana, salvo el dia destinado a los acuerdos, deberá constituirse con siete miembros para conocer de los recursos de casacion en el fondo en materia criminal, de los que incidan en juicios posesorios i sumarios i de los demas que le asigne el Presidente del Tribunal.
-El Presidente del Tribunal podrá, asimismo, disponer esta nueva forma de constitucion de la primera sala, siempre que las necesidades del servicio lo requieran.
+Art. 4.° DEROGADO
