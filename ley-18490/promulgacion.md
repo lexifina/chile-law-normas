@@ -1,0 +1,6 @@
+JOSE T. MERINO CASTRO, Almirante, Comandante en jefe de la Armada, Miembro de la Junta de Gobierno.- FERNANDO MATTHEI AUBEL, General del Aire, Comandante en Jefe de la Fuerza Aérea Miembro de la Junta de gobierno.- RODOLFO STANGE OELCKERS, General Director de Carabineros, Miembro de la Junta de Gobierno.- JULIO CANESSA ROBERT, Teniente General de Ejército, Miembro de la Junta de Gobierno.
+Por cuanto he tenido a bien aprobar la precedente ley, la sanciono y la firmo en señal de promulgación.
+Llévese a efecto como ley de la República.
+Regístrese en la Contraloria General de la República, publíquese en el Diario Oficial e insértese en la Recopilación de dicha Contraloria.
+Santiago, 2 de Enero de 1986.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hernán Büchi Buc, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a ud.- Manuel Concha Martínez, Coronel de Ejército, Subsecretario de Hacienda.
