@@ -1,0 +1,2 @@
+1.- Declárase oficial la Quincuagésima Octava Exposición Internacional Agrícola, Ganadera, Industrial y Minera de Peñuelas, organizada por la Sociedad Agrícola del Norte A.G., que se realizará en la ciudad de Coquimbo desde el 25 de Enero al 5 de Febrero de 1996, ambas fechas inclusive.
+2.- La exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la Ley N° 11.534.
