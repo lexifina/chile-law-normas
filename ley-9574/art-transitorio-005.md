@@ -1,0 +1,1 @@
+Artículo 5.o Las obras de carácter permanente que se realicen con motivo de las festividades centenarias pasarán a dominio municipal una vez que sean entregadas a la ciudad por la Comisión que crea esta ley.
