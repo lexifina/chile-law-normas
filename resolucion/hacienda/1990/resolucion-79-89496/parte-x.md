@@ -1,0 +1,2 @@
+Nómbrase, a contar del 17 de abril de 1990, a don Santiago Enrique Vera Torrealba, RUT. No. 7.921.981-9, como Secretario Regional Ministerial de la Secretaría y Administración General del Ministerio de Hacienda, grado 4º de la Escala Unica de Sueldos, destinado en la I Región de Tarapacá.
+La persona citada asumirá sus funciones a contar de la fecha antes mencionada por razones impostergables de buen servicio.
