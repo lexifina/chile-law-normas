@@ -1,0 +1,1 @@
+Desígnase a don Jorge Rodríguez Cabello, RUT:10.534.458-9, integrante titular, en representación del Ministerio de Hacienda, en el Comité del Fondo de Desarrollo e Innovación, de la Corporación de Fomento de la Producción.
