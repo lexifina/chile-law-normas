@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Panamá sobre Cooperación en Materia de Prevención del Uso Indebido y el Control del Tráfico Ilícito de Estupefacientes y Sustancias Sicotrópicas, suscrito el 21 de octubre de 1997; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
