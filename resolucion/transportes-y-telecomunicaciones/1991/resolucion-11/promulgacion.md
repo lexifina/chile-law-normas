@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- Sergio González Tagle, Ministro de Transportes y Telecomunicaciones subrogante. Lo que transcribo para su conocimiento.- Saluda a Ud.- Elizabeth Silva Cid, Jefe Administrativo subrogante.
