@@ -1,0 +1,2 @@
+Artículo único. Abónanse, por gracia, y para todos los efectos legales, en la hoja de servicios de don Augusto Bravo Valdivieso, tres años de servicios que desempeñara como integrante del Tercer Tribunal de la Vivienda en Talca y en diversas Comisiones de Hombres Buenos.
+El gasto que significa la aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
