@@ -1,0 +1,1 @@
+Artículo único: Concédese auspicio Oficial del Supremo Gobierno al IV Congreso Regional Americano de Derecho del Trabajo y de la Seguridad Social, que se realizará en la ciudad de Santiago durante los días 11 al 13 de noviembre de 1998, por ser un evento de interés nacional.
