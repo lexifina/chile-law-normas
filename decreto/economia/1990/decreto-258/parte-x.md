@@ -1,0 +1,1 @@
+Apruébase el balance al 24 de Enero de 1990 realizado por la Dirección General del Metro, conforme a lo dispuesto en el inciso tercero del artículo 3° de la ley No. 18.772, el cual formará parte integrante del presente decreto para los efectos de la norma legal antes citada.
