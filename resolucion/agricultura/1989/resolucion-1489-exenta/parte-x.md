@@ -1,0 +1,1 @@
+Elimínase de la nómina de aditivos autorizados para su uso en alimentación animal, contenida en la Resolución No. 1764 de 1981 del Servicio Agrícola y Ganadero, los productos que contengan arsenicales.
