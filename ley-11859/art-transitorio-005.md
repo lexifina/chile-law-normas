@@ -1,0 +1,1 @@
+Artículo 5°.- La modificación establecida en la letra a) del artículo 8° comenzará a regir 60 días después de la fecha de vigencia de la presente ley, y no afectará a los contratos de fletamento celebrados con anterioridad a su promulgación.

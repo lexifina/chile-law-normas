@@ -1,0 +1,1 @@
+Artículo 2°.- Todos los aumentos y asignaciones que establece la presente ley regirán desde el día 1° del mes siguiente al de su publicación. En la misma fecha entrarán en vigencia las imposiciones que establecen las letras a) y c) de su artículo 4°.
