@@ -1,6 +1,0 @@
-# Resolución 2002 EXENTA de 2001, Ministerio de Obras Públicas: FIJA LIMITES DE VELOCIDAD MAXIMA EN LA OBRA PUBLICA CONCESIONADA DENOMINADA CONCESION INTERNACIONAL RUTA 5 TRAMO LOS VILOS - LA SERENA
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=190380&idVersion=2003-01-03>
-- Date: 2003-01-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de enero de 2003 (2003-01-03))
-- Text layer: html
-- Units: full text (no article headings found)
