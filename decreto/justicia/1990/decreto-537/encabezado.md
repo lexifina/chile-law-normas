@@ -1,0 +1,4 @@
+DECLARA DISUELTA Y CANCELA PERSONALIDAD JURIDICA DE ENTIDAD QUE SEÑALA
+Santiago, 21 de Marzo de 1990.- Hoy se decretó lo que sigue:
+Núm. 537.- Vistos: Estos antecedentes, lo dispuesto en los artículos 545 y siguientes del Título XXXIII del Libro I del Código Civil y en los artículos 25 inciso 1° y 1° transitorio del Decreto Reglamentario No. 110, publicado en el Diario Oficial de 20 de marzo de 1979 y lo informado por el señor Intendente de la Región Metropolitana, por el señor Presidente de la Junta Nacional de Cuerpos de Bomberos de Chile y por el Consejo de Defensa del Estado, y, Considerando: Que la entidad denominada "Cuerpo de Bomberos de Pudahuel", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, no cumple con los fines para los cuales fue constituida, ni ha dado cumplimiento a la obligación prevista en el inciso 1° del artículo 1° transitorio del Decreto Supremo de Justicia No. 110, de 1979,
+Decreto:
