@@ -1,0 +1,6 @@
+# Ley 4.519, de 4 de enero de 1929
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=149129&idVersion=1929-01-04>
+- Date: 1929-01-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de enero de 1929 (1929-01-04); publicada en el Diario Oficial el 4 de enero de 1929, promulgada el 3 de enero de 1929)
+- Text layer: html
+- Units: 1
