@@ -1,0 +1,1 @@
+Anótese, Regístrese en la Contraloría Regional, Comuníquese a la I. Municipalidad de Retiro y Archívese.- Manuel. Gamboa Valenzuela Presidente.- Juan Carlos Mosca González, Abogado, Secretario Ejecutivo.
