@@ -1,0 +1,4 @@
+MODIFICA DECRETO SUPREMO DE EDUCACION Nº 139 DE 1998 QUE FIJA TEXTO REFUNDIDO DEL DECRETO SUPREMO DE EDUCACION Nº 52 DE 1995, Y ESTABLECE CANTIDAD Y MONTO DE LAS BECAS QUE SE OTORGARAN DURANTE EL AÑO 2004 A LOS BENEFICIARIOS DEL PROGRAMA BECAS INDIGENAS
+Núm. 61.- Santiago, 12 de febrero de 2004.- Considerando: Que, la Ley de Presupuestos del Sector Público para el año 2004, en su asignación 09.01.01.25.31.189 - Glosa 07 - contempla el financiamiento para el Programa de Becas Indígenas que deben otorgarse a sus beneficiarios durante el año 2004.
+Visto: Lo dispuesto en las leyes Nºs. 19.915 de Presupuesto del Sector Público para el año 2004; decreto supremo de Educación Nº 139 de 1998 que fija el texto refundido del decreto supremo de Educación Nº 52 de 1995, Reglamento del Programa de Becas Indígenas, y sus modificaciones; y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
