@@ -1,0 +1,1 @@
+Por resolución exenta Nº 19 de fecha 26 de enero de 2000, del Ministerio de Economía, Fomento y Reconstrucción, se ha rechazado el Recurso de Reclamación interpuesto por Pesquera María Elena S.A., RUT 79.946.810-7, en contra de la resolución Nº 629, de 1999 de la Subsecretaría de Pesca.
