@@ -1,0 +1,4 @@
+1.- Pónese término al cumplimiento de funciones encomendadas por decreto No. 111 de 1982 del Ministerio de Minería.
+2.- Desígnase a contar del 16 de mayo de 1988, a don Gonzalo Alvarez Baduel, RUT No. 1.424.880-3, Ingeniero Civil con jubilación en la Caja de Empleados Públicos y Periodistas; en el cargo de Secretario Regional Ministerial de Minería de la Región Metropolitana, Grado 5º de la E.U.S. del Escalafón Directivo de la Secretaría y Administración General del Ministerio de Minería, con sede en la ciudad de Santiago.
+3.- Impútese el gasto correspondiente al subtítulo 21, ítem 01, asig. 001, del presupuesto corriente de la Secretaría y Administración General del Ministerio de Minería.
+4.- El funcionario antes individualizado, deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto y deberá rendir fianza para el cumplimiento de sus funciones, situación que será verificada por el Ministerio de Minería.
