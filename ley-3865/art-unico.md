@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese, por gracia, el derecho a jubilarse al Superintendente de Aduanas don Salvador Zegers Recasens, con la renta anual de veintiocho mil ochocientos pesos ($ 28,800), de que goza a virtud de las leyes 2,764, de 28 de Enero de 1913, i 3,626, de 21 de Junio de 1920.
