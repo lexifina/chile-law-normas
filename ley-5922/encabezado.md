@@ -1,0 +1,5 @@
+RECTIFICACION Al publicarse en el Diario Oficial del 29 de Septiembre del presente año, la Ley N° 5.922, que prohibe adquirir el dominio de bienes raíces ubicados en los departamentos que determine el Presidente de la República, a los nacionales de países en que rija una prohibición análoga respecto a los chilenos se incurrió, por haber sido enviada con error la transcripción correspondiente, en el inciso 2° del artículo III, en la omisión de las palabras: "de las" que deben ir intercaladas entre las palabras "las" y "propiedades", quedando de esta manera la frase completa: "serán aplicables las disposiciones que rigen las de las propiedades" etc.
+En consecuencia se publica a continuación el texto corregido de la Ley mencionada:
+PROHIBE ADQUIRIR EL DOMINIO DE BIENES RAICES UBICADOS EN LOS DEPARTAMENTOS QUE DETERMINE EL PRESIDENTE DE LA REPUBLICA, A LOS NACIONALES DE PAISES EN QUE RIJA UNA PROHIBICION ANALOGA RESPECTO DE LOS CHILENOS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
