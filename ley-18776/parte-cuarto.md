@@ -61,7 +61,8 @@ Un juzgado con asiento en la comuna de Molina, con jurisdicción sobre las comun
 Tres juzgados con asiento en la comuna de Linares, con jurisdicción sobre las comunas de Linares , Yerbas Buenas, Colbún y Longaví;
 Un juzgado con asiento en la comuna de San Javier, con jurisdicción sobre las comunas de San Javier y Villa Alegre;
 Un juzgado con asiento en la comuna de Cauquenes, con jurisdicción sobre la misma comuna;
-Un juzgado con asiento en la comuna de Chanco, con jurisdicción sobre las comunas de Chanco y Pelluhue, y Un juzgado con asiento en la comuna de Parral, con jurisdicción sobre las comunas de Parral y Retiro.
+Un juzgado con asiento en la comuna de Chanco, con jurisdicción sobre las comunas de Chanco y Pelluhue, y
+Un juzgado con asiento en la comuna de Parral, con jurisdicción sobre las comunas de Parral y Retiro.
 Artículo 35.- En la Octava Región, del Biobío, existirán los siguientes juzgados de letras:
 Cuatro juzgados con asiento en la comuna de Chillán, con jurisdicción sobre las comunas de Chillán, Pinto y Coihueco.
 Dos juzgados con asiento en la comuna de San Carlos, con jurisdicción sobre las comunas de San Carlos, Ñiquén, San Fabián y San Nicolás;
@@ -131,7 +132,7 @@ Un juzgado con asiento en la comuna de Natales, con jurisdicción sobre las comu
 Un juzgado con asiento en la comuna de Porvenir, con jurisdicción sobre las comunas de la provincia de Tierra del Fuego.
 Artículo 40.- En la Región Metropolitana de Santiago, existirán los siguientes juzgados de letras:
 A.- JUZGADOS CIVILES:
-Treita juzgados de letras en lo civil, con asiento en la comuna de Santiago, con jurisdicción sobre las comunas de las provincias de Chacabuco y Santiago, con excepción de las comunas de San Joaquín, La Granja, La Pintana, San Ramón, San Miguel, La Cisterna, El Bosque, Pedro Aguirre Cerda y Lo Espejo. Cualquiera fuere la comuna en que estos tribunales tengan su asiento, ellos tendrán la categoría de juzgados de asiento de Corte para todos los efectos legales.
+Treinta juzgados de letras en lo civil, con asiento en la comuna de Santiago, con jurisdicción sobre las comunas de las provincias de Chacabuco y Santiago, con excepción de las comunas de San Joaquín, La Granja, La Pintana, San Ramón, San Miguel, La Cisterna, El Bosque, Pedro Aguirre Cerda y Lo Espejo. Cualquiera fuere la comuna en que estos tribunales tengan su asiento, ellos tendrán la categoría de juzgados de asiento de Corte para todos los efectos legales.
 Cuatro juzgados de letras en lo civil, con jurisdicción sobre las comunas de San Miguel, San Joaquín, La Granja, La Pintana, San Ramón, Pedro Aguirre Cerda, La Cisterna, El Bosque y Lo Espejo. Cualquiera fuere la comuna en que estos tribunales tengan su asiento, ellos tendrán la categoría de juzgados de asiento de Corte para todos los efectos legales.
 B.- JUZGADOS DEL CRIMEN:
 Veintiséis juzgados del crimen con jurisdicción sobre las comunas de las provincias de Chacabuco y Santiago, con excepción de las comunas de San Joaquín, La Granja, La Pintana, San Ramón, San Miguel, La Cisterna, El Bosque, Pedro Aguirre Cerda y Lo Espejo. Cualquiera fuere la comuna en que estos tribunales tengan su asiento, ellos tendrán la categoría de juzgados de asiento de Corte para todos los efectos legales.
@@ -156,13 +157,13 @@ b) Reemplázase el inciso segundo de la letra e) de su número 2°, por el sigui
 c) Reemplázase el inciso segundo de la letra f) del N° 2 por el siguiente:
 "No obstante, las infracciones mencionadas en el inciso anterior que se cometan dentro del territorio jurisdiccional de Juzgados de Letras con competencia exclusiva en lo criminal de la Región Metropolitana de Santiago, serán juzgadas por el respectivo tribunal.";
 d) Reemplázase la letra h) del N° 2° por la siguiente:
-h) De las causas del trabajo y de menores cuyo conocimiento no corresponda a los juzgados de letras del trabajo y de menores respectivamente.", y
+h) De las causas del trabajo y de menores cuyo conocimiento no corresponda a los juzgados de letras del 28 Ene. 89 trabajo y de menores respectivamente.", y
 e) Suprímese el número 3°;
 7.- Reemplázase el artículo 46 por el siguiente:
 "Artículo 46.- Los jueces de letras de comunas asiento de Corte conocerán en primera instancia de las causas criminales en que sea parte o tenga interés un juez de letras de una comuna o agrupación de comunas de la jurisdicción de esa misma Corte de Apelaciones.";
 8.- Derógase el artículo 47;
 9.- Reemplázase en el artículo 48, la frase inicial "Los jueces de letras de asiento de Corte" por la siguiente: "Los jueces de letras de comunas asiento de Corte";
-10.- Reemplázase en el artículo 50 N° 2, la expresión "los Intendentes de Provincia y Gobernadores de Departamento" por "los Intendentes y Gobernadores";
+10.- Reemplázase en el artículo 50 N° 2°, la expresión "los Intendentes de Provincia y Gobernadores de Departamento" por los "Intendentes y Gobernadores";
 11.- Sustitúyese el artículo 54 por el siguiente:
 "Artículo 54.- Habrá en la República diecisiete Cortes de Apelaciones, las que tendrán su asiento en las siguientes comunas: Arica, Iquique, Antofagasta, Copiapó, La Serena, Valparaíso, Santiago, San Miguel, Rancagua, Talca, Chillán, Concepción, Temuco, Valdivia, Puerto Montt, Coihaique y Punta Arenas.";
 12.- Sustitúyese el artículo 55 por el siguiente:
@@ -187,7 +188,7 @@ q) El de la Corte de Punta Arenas comprenderá la Décimo Segunda Región de Mag
 13.- Reemplázase en el artículo 56 N° 4, la expresión "Presidente Aguirre Cerda" por la expresión "San Miguel";
 14.- Sustitúyese en el artículo 58, la expresión "Presidente Aguirre Cerda" por la expresión "San Miguel";
 15.- Reemplázase en el artículo 59 N° 4°, la expresión "Presidente Aguirre Cerda" por la expresión "San Miguel";
-16.- Reemplázase en el artículo 61, inciso segundo, la expresión "Presidente Aguirre Cerda" por la expresión "San Miguel";
+16.- Reemplázase en el artículo 61, inciso primero, la expresión "Presidente Aguirre Cerda" por la expresión "San Miguel";
 17.- Sustitúyense en el artículo 143, las palabras "departamento" y "departamentos" por las expresiones "territorio jurisdiccional" y "territorios jurisdiccionales", respectivamente;
 18.- Sustitúyese el artículo 144 por el siguiente:
 "Artículo 144.- Será juez competente para conocer de los juicios de distribución de aguas el de la comuna o agrupación de comunas en que se encuentra el predio del demandado. Si el predio estuviere ubicado en comunas o agrupaciones de comunas cuyo territorio correspondiere a distintos juzgados, será competente el de cualquiera de ellas.";
@@ -283,14 +284,13 @@ Primera categoría: Oficiales segundos y bibliotecario estadístico de la Corte 
 Segunda categoría: Oficiales terceros de la Corte Suprema, oficiales segundos de las Cortes de Apelaciones, bibliotecario estadístico de la Corte de Apelaciones de Santiago y oficiales primeros de los juzgados de letras de asiento de Corte.
 Tercera categoría: Oficiales cuartos de la Corte Suprema, oficiales terceros de las Cortes de Apelaciones, oficiales segundos de los juzgados de letras de asiento de Corte, oficiales cuartos de las Cortes de Apelaciones, oficiales de los fiscales de estos mismos tribunales, estadístico de la Corte de Apelaciones de Concepción, oficiales terceros de los juzgados de letras de asiento de Corte, oficiales primeros de los juzgados de letras de capital de provincia y oficial de archivo de la Biblioteca de la Corte Suprema.
 Cuarta categoría: Oficiales cuartos de los juzgados de letras de asiento de Corte, oficiales de los defensores públicos de Santiago y Valparaíso, oficiales segundos de los juzgados de letras de capital de provincia, oficiales primeros de los juzgados de letras de comunas o agrupaciones de comunas.
-Quinta categoría: Oficiales auxiliares de la Corte Suprema, ayudante de biblioteca de la Corte Suprema, oficiales terceros y cuartos de los juzgados de letras de capital de provincia, oficiales segundos y terceros de los juzgados de letras de comunas o agrupaciones de comunas.
+Quinta categoría: Oficiales auxiliares de la Corte Suprema, ayudante de Biblioteca de la Corte Suprema, oficiales terceros y cuartos de los juzgados de letras de capital de provincia, oficiales segundos y terceros de los juzgados de letras de comunas o agrupaciones de comunas.
 Sexta categoría: Oficiales asistentes de la Corte Suprema y de las Cortes de Apelaciones, chofer de la Presidencia de la Corte Suprema, oficiales de sala de la Corte Suprema, de las Cortes de Apelaciones, de los juzgados de letras y demás personal auxiliar de aseo o de servicio que se desempeñe en los Tribunales de Justicia.";
 52.- Introdúcense las siguientes modificaciones al artículo 293:
-a) Reemplázase en el inciso primero, la expresión "personal subalterno" por la expresión: "de secretaría", y
+a) Reemplázase en el inciso primero, la expresión " del personal subalterno" por la expresión: "de secretaría", y
 b) Elimínase en el inciso segundo, la palabra "subalternos";
 53.- Introdúcense las siguientes modificaciones en el artículo 294:
-a) Sustitúyese en el inciso sexto la palabra "subalterno" por la expresión "de empleados", y
-b) Reemplázanse en el inciso séptimo los vocablos "del departamento" por "de la comuna";
+a) Sustitúyese en el inciso sexto la palabra "subalterno" por la expresión "de empleados", y b) Reemplázanse en el inciso séptimo los vocablos "del departamento" por "de la comuna";
 54.- Deróganse los artículos 296, 297 y 298;
 55.- Modifícase el artículo 314, en su inciso primero, reemplazándose las palabras "En los departamentos" por la frase "En las comunas o agrupaciones de comunas";
 56.- Derógase el inciso segundo del artículo 326;
@@ -343,7 +343,8 @@ Los archiveros judiciales tendrán por territorio jurisdiccional el que correspo
 Cuando el archivero estuviere implicado o se imposibilitare por cualquier causa para el ejercicio de sus funciones, será reemplazado por los notarios de la comuna de su asiento, conforme al orden de su antigüedad.";
 75.- Modifícase el N° 1° del artículo 455 en la forma siguiente:
 a) Sustitúyense en la letra a) las palabras "el departamento" por la frase "la comuna o agrupación de comunas" y las palabras "del departamento" por "del territorio jurisdiccional";
-b) Sustitúyese en la letra b) la palabra "departamento" por la frase "territorio jurisdiccional respectivo";
+b) Sustitúyese en la letra b) la palabra
+"departamento" por la frase "territorio jurisdiccional respectivo";
 c) Elimínase en la letra c) la oración "y los de los jueces de distrito y de subdelegación", y
 d) Sustitúyese en la letra d) las palabras "el departamento" por la expresión "la jurisdicción respectiva";
 76.- Modifícase el artículo 459 en la siguiente forma:
@@ -376,7 +377,7 @@ Deberán emplear estos medios en el orden expresado y sólo podrán hacer uso de
 a) Reemplázase en el inciso primero, la palabra "departamento" por la palabra "territorio" y la palabra "subalternos" por la expresión "de secretaría";
 b) Elimínase en el inciso segundo la frase "de los jueces de distrito y subdelegación y", y
 c) Reemplázase el número 3) del inciso tercero por el siguiente:
-"3) Multa de uno a quince días de sueldo o de una cantidad que no exceda de ocho y media Unidades Tributarias Mensuales.";
+"3) Multa de uno a quince días de sueldo o de una cantidad que no exceda de ocho y media Unidades Tributarias Mensuales, y"."
 92.- Reemplázase en el artículo 539, inciso segundo, la palabra "subalternos" por la expresión "de secretaría";
 93.- Reemplázase el inciso primero del artículo 549 por el siguiente:
 "Artículo 549.- Todo recurso de queja deberá interponerse en el plazo fatal de cinco días. Este plazo se suspenderá durante los días feriados y se aumentará en la forma indicada en el artículo 259 del Código de Procedimiento Civil, cuando el tribunal que haya pronunciado la resolución recurrida tenga su asiento en una comuna diversa de aquella en que funciona el que haya de conocer del recurso.";
