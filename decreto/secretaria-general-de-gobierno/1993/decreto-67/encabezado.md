@@ -1,0 +1,3 @@
+APRUEBA CARTA ANEXA A CONVENIO N° 60 DEL 27 DE ABRIL DE 1992 ENTRE EL MSGG Y FOSIS
+Núm. 67.- Santiago, 6 de Diciembre de 1993.- Vistos: lo dispuesto en los artículos 1° y 2° de la ley N° 19.032 de 1991, que reorganiza el Ministerio Secretaría General de Gobierno, resolución N° 55 de 1992 de la Contraloría General de la República y párrafo final de la Cláusula 8a del Convenio suscrito entre el Ministerio Secretaría General de Gobierno y el Fondo de Solidaridad e Inversión Social aprobado por Resolución N° 60 del 27 de Abril de 1992, con toma de razón por la Contraloría General de la República con fecha 15 de Junio de 1992, y conforme con el Decreto N° 17 de fecha 22 de Junio de 1992 con toma de razón el 1° de Octubre de 1992.
+Decreto:
