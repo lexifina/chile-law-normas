@@ -1,0 +1,3 @@
+Artículo transitorio.- Los representantes titulares y suplente de los afiliados ante el Consejo Administrativo, conforme a lo dispuesto por el artículo 2º, serán elegidos dentro del plazo de sesenta (60) días contado desde la fecha de publicación del presente Reglamento y asumirán sus funciones a contar del día 1°del mes siguiente a aquel en que se realice la votación.
+La Asociación de Funcionarios deberá designar al representante titular y suplente dentro del mismo plazo indicado en el inciso anterior cuando proceda, de acuerdo al inciso tercero del artículo 18° del Reglamento General.
+Para las primeras elecciones de los representantes de los afiliados, no se exigirá la afiliación previa que establece el artículo N°3.
