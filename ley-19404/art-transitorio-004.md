@@ -1,0 +1,1 @@
+Artículo 4°.- El mayor gasto que irrogue durante 1995 lo dispuesto en el artículo 2° de la presente ley se imputará al ítem respectivo del presupuesto vigente del Instituto de Normalización Previsional.".
