@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFERIR LOS TERRENOS Y CASAS QUE FORMAN LA POBLACION RUIZ TAGLE DE SANTIAGO
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
