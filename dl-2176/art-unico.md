@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio para evitar la Doble Tributación en materia de Impuestos sobre la Renta, Ganancia o Beneficio y sobre el Capital y el Patrimonio entre los Gobiernos de la República de Chile y de la República Argentina, suscrito en Santiago de Chile, el 13 de Noviembre de 1976.
