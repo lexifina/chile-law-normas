@@ -1,0 +1,1 @@
+Artículo único: Declárase que las disposiciones del Decreto Supremo Exento de Educación N° 14 de 1996, no se aplicarán a los 4tos. años medios 1996 del Liceo "Isaura Dinator de Guzmán (Ex A N° 4 de Niñas) de Santiago, cursos que aplicarán el Decreto Supremo Exento de Educación N° 312 de 1986.
