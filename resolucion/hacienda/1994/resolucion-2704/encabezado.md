@@ -1,0 +1,3 @@
+CERTIFICA CALIDAD DE AGENTE RETENEDOR EN CONFORMIDAD A RESOLUCION N° EX. 6.510, DE 1993, A DESARROLLO CAMPESINO S.A.
+Las Condes, 6 de Mayo de 1994.- Hoy de ha resuelto lo que sigue:
+Núm. 2.704 exenta.-
