@@ -1,0 +1,1 @@
+Artículo 5°- Sin perjuicio de lo dispuesto en el artículo precedente, el Servicio Nacional de Turismo podrá eximir a los establecimientos en actual funcionamiento, de aquellas exigencias de construcción que sean imposibles de cumplir por limitaciones de su estructura o de sus características arquitectónicas.
