@@ -1,0 +1,1 @@
+Artículo único. Mientras no entren en vigencia las resoluciones que deberá dictarse de acuerdo a lo establecido expresamente en el presente plan, seguirán vigentes aquellas disposiciones que sobre esas materias se haya establecido, especialmente las asignaciones provisionales de numeración de servicios complementarios las que mantendrán este carácter.
