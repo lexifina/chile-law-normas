@@ -1,0 +1,7 @@
+1.- Decláranse Monumentos Naturales las áreas silvestres que se señalan a continuación:
+Contulmo: De aproximadamente 82 hás. de superficie, ubicada en la Región de la Araucanía, con los deslindes del ex Parque Nacional del mismo nombre, creado por decreto supremo Nº 365 de 8 de Abril de 1941 del Ministerio de Tierras y Colonización.
+Dos Lagunas: De aproximadamente 181 hás, de superficie, ubicada en la Región del General Carlos Ibáñez del Campo, con los deslindes del ex Parque Nacional del mismo nombre creado por decreto supremo Nº 319, de 1º de Junio de 1967, del Ministerio de Agricultura.
+Cinco Hermanas: De aproximadamente 228 hás. de superficie, ubicada en la Región del General Carlos Ibáñez del Campo, con los deslindes del ex Parque Nacional del mismo nombre, creado por decreto supremo Nº 285, de 20 de Agosto de 1970, del Ministerio de Agricultura.
+Laguna de los Cisnes: De aproximadamente 25 hás. de superficie, ubicada en la Región de Magallanes y Antártica Chilena con los deslindes del ex Parque Nacional del mismo nombre, creado por decreto supremo Nº 207, de 22 de Abril de 1966, del Ministerio de Agricultura.
+Los Pingüinos: De aproximadamente 97 hás de superficie, ubicada en la Región de Magallanes y Antártica Chilena, con los deslindes del ex Parque Nacional del mismo nombre, creado también en virtud del decreto supremo Nº 207 de 22 de Abril de 1966, del Ministerio de Agricultura.
+2.- La administración y manejo de las áreas individualizadas seguirán siendo ejercidos por los organismos competentes del Ministerio de Agricultura.
