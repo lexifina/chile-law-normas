@@ -1,0 +1,2 @@
+1.- Cancélase la inscripción en el Registro Nacional de Organismos Capacitadores a la entidad "Centro Nacional de Educación y Protección Radiológica Limitada" (Cenade Ltda.) RUT: 77.266.950-K, por no disponer en forma permanente de una oficina administrativa en la cual solicita su inscripción, a saber, V Región.
+2.- Notifíquese la presente resolución al organismo técnico de capacitación sancionado, mediante publicación del extracto de la misma en el Diario Oficial, dentro del plazo de treinta días, contados desde la fecha de su dictación.
