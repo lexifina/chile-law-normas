@@ -1,0 +1,1 @@
+1.- Apruébese la modificación a la Ordenanza Local del Plan Regulador Comunal de Panguipulli, comuna de Panguipulli, provincia de Valdivia, documento elaborado por la Dirección de Obras de la I. Municipalidad de Panguipulli.
