@@ -1,5 +1,6 @@
 Desígnase como Ministros de Fe para actuar en las localidades ubicadas en las Regiones que se indica, en que no hayan Notarios ni Oficiales del Registro Civil, a los siguientes funcionarios:
-II Región - Jorge Omar Latorre Fuentes
+II Región
+- Jorge Omar Latorre Fuentes
 III Región
 - Eduardo Germán Quiroz Fuenzalida
 - Jaime Arturo Muñoz Muñoz
