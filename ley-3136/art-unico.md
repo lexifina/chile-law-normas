@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, al ex - soldado de Ejército don Gavino Villagra, el goce de una pension de veinticinco pesos ($ 25) mensuales, de que disfrutará con arreglo a la lei de montepío militar".
