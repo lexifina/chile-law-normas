@@ -1,0 +1,3 @@
+1º Prohíbese la circulación de todo vehículo motorizado por la pista poniente de Avda. Matucana, entre las calles Santo Domingo y Compañía, desde el día 14 de junio de 2002 y hasta el día 20 de julio de 2002.
+2º El ejecutor de la obra deberá dar estricto cumplimiento a los planes de desvíos aprobados por las distintas instituciones, pudiendo únicamente modificarla con la autorización expresa de esta Secretaría Regional.
+3º Carabineros de Chile dispondrá de las medidas necesarias que aseguren el buen desplazamiento de peatones y vehículos, así como el cumplimiento de las disposiciones contenidas en la presente resolución.
