@@ -1,0 +1,1 @@
+3.- La I. Municipalidad de Llanquihue publicará en forma íntegra la presente Resolución en el Diario Oficial y un extracto de la misma en algún periódico de los de mayor circulación de la comuna. Asimismo deberá archivar en el Conservador de Bienes Raíces de la Comuna los planos que contiene la proposición aprobada.

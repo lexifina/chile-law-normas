@@ -1,0 +1,1 @@
+1.- Apruébase la modificación del Plan Regulador Comunal de Llanquihue, Comuna de Llanquihue, Provincia de Llanquihue, en conformidad a lo indicado en la Memoria Explicativa y los Planos Código PRC LLA-M01-1/2-96 y PRC LLA-M01-2/2-96, confeccionado a escala 1:2000, por la I. Municipalidad de Llanquihue;
