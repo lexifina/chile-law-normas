@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Oportunidad y Acción Solidaria" que podrá usar la sigla "OPCION", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 21 de junio de 1990, otorgada ante el Notario Público de Santiago, doña Norma López González, suplente de don René J.T. Martínez Miranda.
