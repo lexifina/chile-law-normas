@@ -1,0 +1,1 @@
+Crea la "Empresa de Correos de Chile", dispone la constitución de "TELEX CHILE Comunicaciones Telegráficas S.A." y pone término a la existencia legal del Servicio de Correos y Telégrafos a contar de la fecha que indica NUM. 10.- Santiago, 24 de diciembre de 1981.- Visto: La facultad que me confiere la ley 18.016, de 1981, dicto el siguiente DECRETO CON FUERZA DE LEY:
