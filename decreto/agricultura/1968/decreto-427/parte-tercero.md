@@ -1,0 +1,1 @@
+Tercero.- El Servicio Agrícola y Ganadero fiscalizará el cumplimiento de este decreto y velará por el respeto de la prohibición que en él se establece, así como de las prohibiciones contenidas en el artículo 5° de la Ley de Bosques.

@@ -1,0 +1,1 @@
+Primero.- Prohíbese la corta de los árboles situados en quebradas u otras áreas no susceptible de aprovechamiento agrícola y ganadero, existentes dentro del predio rústico denominado "Tantehue", ubicado en la comuna y departamento de Melipilla, provincia de Santiago, de propiedad de la Corporación de la Reforma Agraria.
