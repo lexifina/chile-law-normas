@@ -1,0 +1,1 @@
+Rectifícase el nombre de la persona facultada mediante Decreto Supremo N° 81 de fecha 20 de Enero de 1993, de Interior, en el sentido de dejar establecido que su verdadero nombre es María Mirella Inostroza Altamirano y no como erróneamente se consignó en el citado documento.
