@@ -1,0 +1,2 @@
+1°.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Villa Universo Limitada, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2°.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva reducida a escritura pública ante don Juan Jansana Salazar, Notario Público del Departamento de Maipo (ciudad de Buin), con fecha 07 de junio de 1988 y anotada en el Repertorio con el número 142.
