@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Alcalde titular de la I. Municipalidad de Placilla, grado 7 de la Escala Unica Municipal, a doña María Victoria Catalán Lorca. La persona designada por razones de buen servicio deberá asumir sus funciones el día 16 de Octubre de 1989.
