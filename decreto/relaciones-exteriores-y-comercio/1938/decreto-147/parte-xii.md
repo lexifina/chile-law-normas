@@ -1,0 +1,2 @@
+Artículo XII
+Los Gobiernos de Chile y Cuba se garantizan recíprocamente que los artículos cosechados, producidos o fabricados en uno de los dos países, a que se refiere el artículo VI, no serán sometidos a su entrada en el territorio del otro país, sin limitación de Cantidad, a derechos de Aduana o accesorios, o a cualquiera otra forma de impuestos directos o indirectos, mayores que los mínimos vigentes en el día de la firma del presente Convenio.
