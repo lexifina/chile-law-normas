@@ -1,0 +1,3 @@
+APRUEBA LAS BASES ADMINISTRATIVAS Y TECNICAS Y LLAMA A LICITACION PUBLICA PARA LA "CONCESION DEL SERVICIO DE RECOLECCION DE RESIDUOS DOMICILIARIOS, RESIDUOS VEGETALES, LEVANTE DE MICROBASURALES Y SERVICIO DE EMERGENCIA EN LA COMUNA DE LAS CONDES"
+Secc. 1ª Núm. 2.822.- Las Condes, 16 de octubre de 2003.- Vistos y Teniendo Presente: La necesidad de contratar un servicio de aseo domiciliario por término de la concesión; el Certificado de Disponibilidad Presupuestaria de fecha 6 de octubre de 2003 de la Dirección de Administración y Finanzas; lo dispuesto en el decreto alcaldicio sección 1ª Nº 3.228 de 2000 y en uso de las facultades que me han sido delegadas por decreto alcaldicio sección 1ª Nº 3.257 del 15 de diciembre del 2000,
+D e c r e t o:
