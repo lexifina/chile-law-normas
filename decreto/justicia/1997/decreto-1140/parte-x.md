@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Salud del Personal de Compañía Minera del Pacífico S.A. Valle del Huasco", con domicilio en la provincia de Huasco, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de mayo de 1996, 14 de agosto y 16 de octubre de 1997, otorgadas ante el Notario Público de Vallenar, don Hernán Zúñiga Acevedo.
