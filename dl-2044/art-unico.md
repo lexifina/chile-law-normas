@@ -1,0 +1,3 @@
+Artículo único.- Otórgase, por gracia, a doña Julia Ainabilla Brignardello Pizarro, viuda del chofer Hernán Jesús Espinoza Zúñiga, fallecido trágicamente en un bus electrocutado en Valparaíso, una pensión de un sueldo vital mensual de la Región Metropolitana de Santiago, mientras no contraiga nupcias.
+Igualmente otórgase, por gracia, a sus hijos menores Walter, Erwin y Gianina Espinoza Brignardello, una pensión de dos sueldos vitales mensuales de la Región Metropolitana, para cada uno de ellos, hasta los 21 años de edad, con derecho a acrecer.
+El gasto que importe la aplicación del presente decreto ley, se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
