@@ -1,0 +1,1 @@
+Artículo único.- Derógase el Decreto N° 17, de 1987, del Ministerio Secretaría General de Gobierno, que otorgó a los Secretarios Regionales Ministeriales de Gobierno las atribuciones y facultades que indica.
