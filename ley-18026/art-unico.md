@@ -1,1 +1,1 @@
-Artículo único.- Declarase a contar de esta fecha, feriado legal el día 11 de Septiembre de cada año.
+Artículo único. Declárase feriado legal el primer lunes del mes de septiembre, fecha que se denominará "Día de la Unidad Nacional".
