@@ -1,2 +1,2 @@
-Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como ley de la República.
-Santiago, tres de Diciembre de mil novecientos veintinueve.- Carlos Ibáñez C.- Osvaldo Koch.
+Y por cuanto, he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como ley de la República.
+Santiago, tres de Diciembre de mil novecientos veintinueve.- CARLOS IBAÑEZ C.- Osvaldo Koch.
