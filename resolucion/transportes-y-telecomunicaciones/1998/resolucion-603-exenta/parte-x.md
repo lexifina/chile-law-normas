@@ -1,0 +1,8 @@
+1º Las empresas que gestionen servicios concesionarios a virtud de la Licitación de Vías 1998 y otras a que ésta hubiere dado lugar, podrán destinar hasta dos vehículos adicionales a los de su flota, a efectuar servicios de tipo expreso, para lo cual deberán cumplir las siguientes disposiciones generales:
+a) El concesionario deberá individualizar en su solicitud el o los vehículos de tipo expreso que desea incorporar, con indicación específica del servicio respecto del cual se solicita dicha incorporación.
+b) Los vehículos que se deseen incorporar podrán ser tipo pullman.
+c) Estos vehículos en el trayecto del servicio sólo podrán llevar pasajeros sentados.
+d) En su solicitud el concesionario deberá indicar la tarifa a cobrar por el referido servicio de tipo expreso.
+e) El vehículo de tipo expreso a incorporar no podrá contemplar una cantidad superior a 22 paradas en el trazado del recorrido, excluyendo los paraderos o terminales de origen o destino, las que deberán señalarse en la solicitud, pudiendo rechazarlas la Secretaría Regional por motivos fundados.
+f) El concesionario deberá informar en el interior del o los vehículos de tipo expreso las paradas que serán atendidas en el trazado del recorrido y además que sólo se puede transportar pasajeros sentados.
+2º Los vehículos de tipo expreso se regirán en lo relativo a su presentación exterior por la resolución Nº18 citada en el Visto, debiendo indicar además su carácter de expreso en el letrero complementario del servicio pudiendo en dicho caso el letrero superar la altura máxima de 51 cm hasta en 5 cm adicionales y la tarifa a cobrar en un lugar destacado y visible.
