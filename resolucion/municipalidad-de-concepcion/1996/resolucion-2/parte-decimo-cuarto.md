@@ -1,0 +1,1 @@
+Décimo Cuarto: Los ocupantes, a cualquier título, de propiedades ubicadas en calles ciegas o pasajes en fondo de saco que a la fecha de publicación de la presente Ordenanza los mantuvieran cerrados tendrán un plazo de 60 días corridos, contados desde su entrada en vigencia, para regularizar su situación en los términos prescritos por esta Ordenanza.
