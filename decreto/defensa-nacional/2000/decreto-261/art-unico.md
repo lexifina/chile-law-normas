@@ -1,0 +1,17 @@
+Artículo único: Introdúcense las siguientes modificaciones al decreto supremo Nº 1.190 del 29 de diciembre de 1976, que organiza el Servicio de Búsqueda y Rescate Marítimo:
+Sustitúyense las letras a), b), c), d) y e) del párrafo 1, del Título II, por las siguientes:
+''a) Primer Distrito de Búsqueda y Rescate Marítimo
+Corresponde a la Cuarta Zona Naval, desde el límite norte de la I Región de Tarapacá, Latitud 18°21'03" Sur y hasta el límite norte de la III Región de Atacama, Latitud 26°03'20" Sur, comprendiendo hasta Longitud 120° Weste, con excepción de la zona contigua, la zona económica exclusiva y la plataforma continental correspondientes, según sea el caso, de las islas de Pascua, Salas y Gómez, San Félix y San Ambrosio, que dependerán del Segundo Distrito de Búsqueda y Rescate Marítimo.
+El Centro Operacional de Búsqueda y Rescate Marítimo (MRCC) estará ubicado en la Gobernación Marítima de Iquique.
+b) Segundo Distrito de Búsqueda y Rescate Marítimo
+Corresponde a la Primera Zona Naval, desde el límite norte de la III Región de Atacama, Latitud 26°03'20" Sur hasta Latitud 30°00'00", comprendiendo hasta Longitud 120° Weste. Desde Latitud 30°00'00" Sur hasta el límite Sur de la VI Región del Libertador Bernardo O'Higgins, Latitud 34°41'00" Sur, comprendiendo hasta Longitud 131° Weste.
+El Centro Operacional de Búsqueda y Rescate Marítimo (MRCC) estará ubicado en la Gobernación Marítima de Valparaíso.
+c) Tercer Distrito de Búsqueda y Rescate Marítimo
+Se encuentra dentro de la jurisdicción de la Segunda Zona Naval, comprendiendo desde el límite norte de la VII Región del Maule, Latitud 34°41'00" Sur hasta Latitud 38°23'00" Sur, considerando hasta Longitud 131° Weste, con excepción de la zona contigua y la zona económica exclusiva del archipiélago de Juan Fernández, que dependerá del Segundo Distrito de Búsqueda y Rescate Marítimo.
+El Centro Operacional de Búsqueda y Rescate Marítimo (MRCC) estará ubicado en la Gobernación Marítima de Talcahuano.
+d) Cuarto Distrito de Búsqueda y Rescate Marítimo
+Se encuentra dentro de la jurisdicción de la Segunda Zona Naval, comprendiendo desde Latitud 38°23'00" Sur hasta el límite sur de la XI Región Aisén del General Carlos Ibáñez del Campo, el cual se extiende desde una línea recta trazada de la cumbre del cerro Chaltel o Fitz Roy, sobre el límite con Argentina al extremo oriental del seno Iceberg o Témpano, desde dicha cumbre hasta dicho extremo oriente del seno Iceberg o Témpano; el seno Iceberg o Témpano, desde su extremo oriental hasta el canal Messier; y los canales Messier, Adalberto, Fallos y del Castillo, Latitud 48°49'00" Sur; desde el seno Iceberg o Témpano hasta el Mar Chileno y desde allí comprende hasta Longitud 131° Weste.
+El Centro Operacional de Búsqueda y Rescate Marítimo (MRCC) estará ubicado en la Gobernación Marítima de Puerto Montt.
+e) Quinto Distrito de Búsqueda y Rescate Marítimo
+Corresponde a la Tercera Zona Naval, desde el límite sur de la XI Región Aysén del General Carlos Ibáñez del Campo, en Latitud 48°49'00" Sur, hasta el Polo Sur, comprendiendo hasta Longitud 131° Weste, todas las aguas que se encuentran al weste de la línea que une los puntos A, B, C, D, E y F de la carta Nº 1 del Tratado de Paz y Amistad con la República de Argentina y las aguas que, quedando al sur del paralelo 58° 21',1 Sur, se encuentran al weste del meridiano 53°00'00" Weste y hasta el Territorio Antártico.
+El Centro Operacional de Búsqueda y Rescate Marítimo (MRCC) estará ubicado en la Gobernación Marítima de Punta Arenas.''.
