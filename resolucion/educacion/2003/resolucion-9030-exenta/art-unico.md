@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de "Lazo de Dama" a la educadora señora Alicia González Opazo, por su extensa trayectoria e importantes aportes a la educación chilena, en forma especial por la creación de la metodología educativa denominada Sistema Luz.
