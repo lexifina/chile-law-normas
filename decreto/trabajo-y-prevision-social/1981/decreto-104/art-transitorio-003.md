@@ -1,0 +1,2 @@
+ARTICULO 3º- Mientras se mantenga la vigencia del decreto ley Nº 49, de 1973 no tendrán aplicación las disposiciones contenidas en los artículos 12º, 13º, 14º, 15º, 16º, 17º, 18º, 19º y 20º del presente Reglamento.
+Durante dicho lapso, las atribuciones y obligaciones que el artículo 20º u otras disposiciones del presente Reglamento otorgan a la Directiva del Servicio, serán ejercidas por el Vicepresidente Ejecutivo de la Caja de Previsión de Empleados Particulares, quien podrá delegar esas funciones en conformidad a la ley.
