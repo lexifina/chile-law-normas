@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los estatutos del Centro de Madres "Chile", Unidad Vecinal No. 4 U (ex. 4) de la comuna de San Carlos, aprobado por decreto supremo 72 de 9 de Enero de 1970, Expediente 180/70, VIII Región.
