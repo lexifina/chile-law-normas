@@ -1,0 +1,3 @@
+MODIFICA DECRETO (M) N° 991, DE 1987, QUE FIJO LA JURISDICCION DE LAS GOBERNACIONES MARITIMAS Y ESTABLECE LAS CAPITANIAS DE PUERTO Y SUS RESPECTIVAS JURISDICCIONES
+Santiago, 28 de Febrero de 1992.- Hoy se decretó lo que sigue:
+Núm. 118.- Visto: lo manifestado por la Comandancia en Jefe de la Armada en su oficio Ordinario N° 12.600/392, de 29 de Enero de 1992; lo dispuesto en el artículo 1° del Decreto Supremo (M) N° 991, de 26 de Octubre de 1987; lo establecido en los artículos 13 y 14 del D.F.L. N° 292, de 25 de Julio de 1953 y las atribuciones que me confiere el artículo 32 N° 8 de la Constitución Política de la República de Chile, Decreto:
