@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese el punto 2.4.2. Señales de Servicio, del Capítulo II, 2.- Señales, publicado como Anexo del D.S. N° 20/86 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, por el siguiente: "2.4.2. Señales de Servicio y de Atractivo Turístico", cuyo texto se incluye en Anexo al presente decreto, el que forma parte integrante del mismo.
