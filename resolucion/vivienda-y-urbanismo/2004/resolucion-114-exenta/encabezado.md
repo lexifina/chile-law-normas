@@ -1,0 +1,3 @@
+LLAMA A POSTULACION AÑO 2004, PRIMER LLAMADO A SUBSIDIO HABITACIONAL DECRETO Nº 235 (V. Y U.), DE 1985
+Núm. 114 exenta.- Antofagasta, 19 de marzo de 2004.- Vistos: El DS Nº 235 (V. y U.) de 1985 y sus modificaciones, Reglamento de participación de las Instituciones del Sector Vivienda en el desarrollo de Programas especiales de construcción de viviendas sociales y sus modificaciones posteriores; lo establecido en el decreto Nº 397 (V. y U.) de 1976, Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región, Subrogante.
+R e s u e l v o:
