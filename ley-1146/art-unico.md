@@ -1,0 +1,1 @@
+ARTICULO UNICO. Los empleados públicos que justificaren haber servido cuarenta años, sin tomar en cuenta abonos, i que hubieren cumplido sesenta i cinco años de edad, podrán jubilarse con una pension anual igual al sueldo íntegro asignado a sus respectivos empleos, sin necesidad de justificar imposibilidad física o moral.
