@@ -1,0 +1,2 @@
+1.- Fíjase para el año 1981, en 0,0431 unidades tributarias por alumno, el monto de subvención por alojamiento y alimentación diaria completa a los colegios particulares con servicio de internado gratuito.
+2.- La Secretaría Regional Ministerial de Educación respectiva, procederá a efectuar los pagos correspondientes por este concepto, conforme a lo señalado en el Art. 13 del Decreto Reglamentario Nº 8.144, de 1980.
