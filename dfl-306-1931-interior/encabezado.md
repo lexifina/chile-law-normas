@@ -1,0 +1,1 @@
+Núm. 306.- Santiago, 20 de Mayo de 1931.-Vistas las facultades que me confiere la ley N.o 4,945 de 6 de Febrero de 1931 y lo informado por la Contraloría General de la República en el oficio que se acompaña, Decreto:
