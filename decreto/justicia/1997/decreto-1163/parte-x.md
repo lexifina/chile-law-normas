@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Peugeot Chile S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 81, con fecha 24 de septiembre de 1997 y la escritura pública otorgada con fecha 28 de noviembre de 1997, ambos ante el Notario Público de Santiago, don Arturo Carvajal Escobar.
