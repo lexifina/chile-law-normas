@@ -1,0 +1,1 @@
+"Artículo único.- Auméntase por gracia y en forma vitalicia, a un sueldo vital y medio de la escala A), del departamento de Santiago, para cada una, la pensión de que disfrutan doña Mercedes y doña Julia Pineda Ríos, con derecho a acrecer entre ellas."
