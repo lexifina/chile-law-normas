@@ -1,0 +1,2 @@
+Artículo 1.° Las imposiciones de hasta el 3% sobre el sueldo y comisiones a que se refieren los números 3.° y 4.° del artículo 6.° de este reglamento, regirán a contar desde el 1.° de enero de 1956.
+Estas imposiciones serán del 1% para el empleador y de un 1% para el empleado durante los años 1956 y 1957; de un 2%, para ambos, a contar desde el 1.° de enero de 1958, y de un 3% desde el 1.° de enero de 1960 en adelante.
