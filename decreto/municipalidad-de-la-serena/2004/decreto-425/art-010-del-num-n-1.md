@@ -1,0 +1,1 @@
+Artículo 10º: El Secretario Municipal deberá certificar que la institución solicitante del aporte, subvención o subsidio se encuentra debidamente inscrita en el Registro antes de que se apruebe la transferencia correspondiente.
