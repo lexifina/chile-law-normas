@@ -1,0 +1,2 @@
+Reemplázanse los Nºs 3 y 5 del Art. 118 del decreto Nº 1.208, de 1955, modificado por el decreto número 269, de 1970, ambos de este Ministerio, por el siguiente:
+"No podrá adquirirse automóviles ni, camionetas si no se ha concedido autorización previa por decreto supremo en el cual deberá identificarse el vehículo que será dado de baja en canje del nuevo. Si se trata de adquisición de vehículos que aumente la dotación del Servicio, la autorización deberá otorgarse por decreto supremo fundado, firmado además por los Ministros del Interior y de Hacienda."
