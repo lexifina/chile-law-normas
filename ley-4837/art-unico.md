@@ -1,0 +1,1 @@
+Artículo 1.o. Autorízase al Tesorero General de la República para que proceda a la cancelación de los cargos de ciento treinta y cinco mil ciento sesenta y nueve pesos cuarenta centavos ($ 135,169.40) formulados a la ex-Tesorería Provincial y Comunal de Tacna y a la anulación de los recibos correspondientes a dichos cargos.
