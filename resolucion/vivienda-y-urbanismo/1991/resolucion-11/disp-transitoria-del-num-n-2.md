@@ -1,0 +1,3 @@
+Artículo Transitorio: Las solicitudes de permisos de edificación que, contando con todos sus antecedentes, hubiesen ingresado a la Dirección de Obras Municipales 30 días antes de la publicación de la presente resolución en el Diario Oficial, se tramitarán en conformidad a las normas de urbanismos y construcciones vigentes a la fecha de ingreso, siempre que el respectivo permiso se otorgue en un plazo no superior a 30 días contados desde la fecha de publicación de la presente Resolución.
+Corresponderá al Secretario Municipal certificar, en cada caso, el cumplimiento de las exigencias establecidas en el inciso precedente.
+Lo dispuesto en los incisos anteriores, es sin perjuicio de lo prescrito en el artículo 22 de la Ordenanza General de Construcciones y Urbanización.

@@ -1,0 +1,1 @@
+1.- Apruébase el Plan Regulador Comunal de Castro en conformidad a lo señalado en su Memoria Explicativa; Estudio de Factibilidad para ampliar y dotar de Agua Potable y Alcantarillado; su Ordenanza Local y los Planos Códigos Cas 01, Cas 02 y Cas 03 a escala 1:2000 elaborado por la I. Municipalidad de Castro, que por la presente Resolución se aprueban.
