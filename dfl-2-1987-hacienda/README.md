@@ -1,6 +1,6 @@
 # DFL 2: TRASPASA, TRANSFORMA Y CREA CARGOS QUE INDICA EN LA PLANTA DE PERSONAL DE LA SUBSECRETARIA DEL TRABAJO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3518&idVersion=1987-04-08>
-- Date: 1987-04-08 (LeyChile (BCN), versión «Texto Original» vigente desde el 8 de abril de 1987 (1987-04-08); publicada en el Diario Oficial el 8 de abril de 1987, promulgada el 19 de febrero de 1987)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3518&idVersion=1988-01-01>
+- Date: 1988-01-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de enero de 1988 (1988-01-01))
 - Text layer: html
 - Units: 4
