@@ -1,0 +1,4 @@
+ESTABLECE LOS METODOS DE ANALISIS Y DIAGNOSTICO ACEPTADOS POR CHILE PARA LA CERTIFICACION DE AUSENCIA DE ENFERMEDADES VIRALES EN LAS OVAS DE SALMONIDOS DESTINADOS A CHILE
+Núm. 1.599 exenta.- Valparaíso, 29 de agosto de 1996.- Visto: La Ley General de Pesca y Acuicultura, N° 18.892 y sus modificaciones; el D.S. N° 75, de 1996, del Ministerio de Economía, Fomento y Reconstrucción; el D.F.L. N° 5, de 1983 y la Resolución N° 55, de 1992, de Contraloría General de la República y sus modificaciones,
+Considerando: Que el Reglamento de certificados sanitarios y otros exigibles para la importación de especies hidrobiológicas dispone que el Servicio Nacional de Pesca determinará por resolución los estándares exigibles a los exámenes virológicos efectuados a reproductores que dan origen a las ovas que se importen al país,
+R e s u e l v o:
