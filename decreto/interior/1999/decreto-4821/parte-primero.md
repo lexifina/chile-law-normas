@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a cada una de las siguientes personas: María Helia Infanta Sandoval, RUT 8.250.906-2, José Tomás Mandiola Deckert, RUT 8.943.584-6, una pensión equivalente a uno y medio ingreso mínimo mensual.
