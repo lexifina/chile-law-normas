@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial e infórmese a la Gobernación Provincial e Intendencia Regional y archívese.- Luis Gianini Núñez,. Alcalde.- Pedro Peña Forbes, Secretario Municipal.
