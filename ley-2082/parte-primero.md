@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Autorízase al Presidente de la República para invertir hasta la suma de trescientos mil pesos ($ 300,000) en atender a los damnificados de Temuco i a las necesidades creadas con motivo del incendio de dicha ciudad.
