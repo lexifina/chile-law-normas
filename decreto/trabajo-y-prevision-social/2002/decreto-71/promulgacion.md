@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Yerko Ljubetic Godoy, Ministro del Trabajo y Previsión Social(S).- Mario Marcel Cullel, Ministro de Hacienda(S).- Mario Fernández Baeza, Ministro Secretario General de la Presidencia.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted, Cecilia Valdés León, Subsecretaria del Trabajo Subrogante.
