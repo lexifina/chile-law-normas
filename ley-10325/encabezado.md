@@ -1,0 +1,3 @@
+LIBERA DE TODO DERECHO LA INTERNACION DE UNA AMBULANCIA CONSIGNADA AL DEPARTAMENTO CENTRAL DE COMPRAS DE LA BENEFICENCIA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
