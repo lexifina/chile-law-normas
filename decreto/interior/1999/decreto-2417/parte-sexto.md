@@ -1,0 +1,2 @@
+Artículo sexto: Facúltase, en el caso de los menores Juan Carlos y Karen Edith Brizuelas Riquelme, a doña Rebeca Rita Riquelme Saravia, Rut. 7.627.010-4, madre de los beneficiarios; en el caso de Paula Andrea Neira Pino, a doña Celma Elida Pino Rivas, Rut.
+5.187.203-7, madre de la beneficiaria; en el caso de René Humberto Vega Benítez, a doña María Uberlinda Aravena Chávez, Rut. 8.086.547-3, cónyuge del beneficiario, para cobrar la pensión en su representación.
