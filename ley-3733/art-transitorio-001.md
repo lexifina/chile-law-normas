@@ -1,0 +1,1 @@
+Artículo 1.° Autorízase al Presidente de la República para que invierta hasta la suma de cincuenta mil pesos en la adquisicion de maquinarias, timbres, papel i demas gastos que demande el cumplimiento de la presente lei.
