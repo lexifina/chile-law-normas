@@ -1,0 +1,1 @@
+4.- Derógese el DS No. 427 de (V. y U.) de fecha 03 de Agosto de 1966, publicado en el Diario Oficial de fecha 30 de Agosto de 1966, que aprobó el anterior Plan Regulador y Ordenanza Local de Loncoche.
