@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de ochenta mil pesos ($ 80,000), moneda legal de oro, en los gastos que demande la concurrencia de Chile a las fiestas conmemorativas del Centenario de la Independencia del Brasil.
