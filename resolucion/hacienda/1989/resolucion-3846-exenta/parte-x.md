@@ -1,0 +1,1 @@
+A contar del 29 de Junio de 1989, modifíquese la preferencia que nuestro país había otorgado al producto "Carboximetil Celulosa, 75% de Activo", clasificado en el ítem 39.03.4.06 del referido Protocolo Adicional, testando la preferencia arancelaria de 50% e interlineando en su lugar la que efectivamente corresponde, esto es, 65%.
