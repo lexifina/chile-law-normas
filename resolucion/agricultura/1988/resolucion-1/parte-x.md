@@ -1,0 +1,1 @@
+Otórgase a la Comisión Liquidadora de la Cooperativa Campesina "San Fernando Ltda." un nuevo plazo de ciento ochenta días para concluir las gestiones pendientes que se contará a partir de la publicación de esta resolución en el Diario Oficial. Dicha Comisión estará integrada por doña Ximena Peña Royo, don Pedro A. Condell Mazo y don Francisco Javier González Iturria.
