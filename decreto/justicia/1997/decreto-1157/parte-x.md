@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Premonstratense Chilena", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 11 de abril y 17 de septiembre de 1997, ambas otorgadas ante el Notario Público de Santiago, don Arturo Carvajal Escobar.
