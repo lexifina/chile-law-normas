@@ -1,0 +1,1 @@
+1º.- Cadúcase de acuerdo a la letra d) del artículo 23º de la Ley Nº 18.168 de 1982, la concesión de Servicio Público de Radiobúsqueda otorgada a la Sociedad Ramgue Ltda., por decreto supremo Nº 112 de 1981, y modificada por decreto Nº 1 de 1983 ambos del Ministerio de Transportes y Telecomunicaciones.
