@@ -1,0 +1,1 @@
+Anótese en la Contraloría General de la República, tómese razón, regístrese, comuníquese, publíquese en el Boletín Oficial e insértese en el Boletín de Leyes y Decretos del Gobierno.- C. IBAÑEZ C.- P. Charpín.- Rodolfo Jaramillo.
