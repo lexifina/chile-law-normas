@@ -1,0 +1,5 @@
+MODIFICA VIATICO UNICO PARA TRABAJADORES DEL SECTOR PUBLICO
+Núm. 608.- Santiago, 6 de Abril de 1973.- Vistos: Que el decreto N.o 1.916, de 1972, del Ministerio de Hacienda, publicado en el Diario Oficial de 6 de Diciembre de 1972, estableció el monto del viático único que tienen derecho a percibir los trabajadores del Sector Público, a contar del 1.o de Octubre del año 1972;
+Que, de acuerdo con la legislación y reglamentación vigentes, debe fijarse el monto del viático único que deberá regir desde el 1.o de Enero del presente año, para los trabajadores del Estado a quienes se aplica, y Que en el período transcurrido entre el 1.o de Enero de 1973 y el 31 de Marzo próximo pasado, se han presentado circunstancias especiales que han alterado los precios generales de alojamiento y alimentación en el país en un porcentaje superior al 10%, según se acredita con los informes de la Dirección de Turismo y de la Dirección de Industria y Comercio que se acompañan a este decreto;
+La facultad establecida en el artículo 7.o del decreto reglamentario N.o 867, de 1972, y las disposiciones contenidas en los artículos 66 y siguientes de la ley número 17.654
+Decreto:
