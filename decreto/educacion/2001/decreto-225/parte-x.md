@@ -1,0 +1,1 @@
+Nómbrase a contar del 3 de julio de 2001, y por un período de dos años, al señor Osvaldo Faúndez Vallejos, Ministro del Tribunal Supremo, como representante del Poder Judicial ante el H. Consejo de Calificación Cinematográfica.
