@@ -1,0 +1,1 @@
+Artículos Transitorios {Arts. 1-3} Artículo 1.° La Junta Nacional podrá disponer, por una sola vez, de los fondos destinados a la adquisición del menaje necesario para el cumplimiento del presente D.F.L.
