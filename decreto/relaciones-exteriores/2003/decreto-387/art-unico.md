@@ -1,0 +1,1 @@
+Articulo único: Promúlgase el Acuerdo sobre Aceptación Mutua de Prácticas Enológicas y su Anexo, adoptado el 18 de diciembre de 2001; cúmplase y llévese a efecto como ley y publíquese copia autorizada de sus textos en el Diario Oficial.
