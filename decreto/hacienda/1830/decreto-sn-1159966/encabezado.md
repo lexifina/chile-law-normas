@@ -1,0 +1,3 @@
+PAPEL SELLADO.
+Santiago, Agosto 13 de 1830.
+El Vice-Presidente de la República, consultando el mas fácil espendio de los ramos de papel sellado y patentes que actualmente están a cargo de la Tesorería jeneral y principales, y de sus respectivos tenientes; y teniendo en consideracion que en algunos lugares no se prestan sujetos que den la fianza de ley para espender con seguridad fiscal los espresados ramos, - por falta quizá de relaciones de los ministros, cuando estos abundan en la Factoría jeneral, por medio de los administradores, estanquilleros y otros individuos de su dependencia diseminados aun en las campañas mas remotas, ha acordado y decreta:
