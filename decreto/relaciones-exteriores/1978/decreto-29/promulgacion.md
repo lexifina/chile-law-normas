@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Carvajal Prado, Vicealmirante, Ministro de Relaciones Exteriores.
