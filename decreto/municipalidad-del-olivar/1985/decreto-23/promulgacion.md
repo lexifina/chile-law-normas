@@ -1,0 +1,1 @@
+4.- Anótese, comuníquese a Intendencia Regional VI Región, regístrese y publíquese en el Diario Oficial de la República de Chile.- Guido Oyarzún Oyarzún, Alcalde de Olivar (S). Hernán Jorquera Salas, Secretario Municipal (S) .
