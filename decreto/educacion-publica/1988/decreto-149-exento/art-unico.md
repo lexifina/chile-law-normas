@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Libertador Bernardo O'Higgins Riquelme" a la Escuela Básica F No. 44 de la localidad de Puerto Guadal, comuna de Chile Chico, provincia General Carrera, Xl Región de Aysén.
