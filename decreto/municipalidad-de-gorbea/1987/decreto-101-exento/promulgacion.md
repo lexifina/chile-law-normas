@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la Novena Región de la Araucanía, al Sr. Gobernador Provincial de Cautín, publíquese, en el Diario Oficial de la República, transcríbase, a las Oficinas Municipales y archívese.- Inés Allende Haverbeck, Alcalde.- Mario Navarrete Riquelme, Secretario Municipal.
