@@ -2,7 +2,8 @@
 A) VALDIVIA
 1.- El sistema vial que interconecta la Ruta 205 Mariquina-Valdivia, con la Ruta 207, Paillaco-Valdivia, a través de:
 - Av. Pedro Aguirre Cerda, desde el límite urbano norte de dicha ciudad hasta la Av. Picarte.
-- Av. Picarte, desde su intersección con Av. Pedro Aguirre Cerda, hasta el límite urbano sur-oriente de dicha ciudad.
+- Av. Picarte, desde su intersección con Av. Pedro Aguirre Cerda, hasta el límite urbano sur-oriente de
+dicha ciudad.
 2.- El tramo urbano del camino al Nuevo Puente Cruces, comprendido entre su intersección con calle Los Pelúes y el límite urbano sur, en Isla Teja, a través de la Av. Los Lingues.
 B) OSORNO
 1.- El tramo urbano de la Ruta 5, Longitudinal Sur, comprendido entre el límite urbano norte y el límite urbano sur de dicha ciudad.
