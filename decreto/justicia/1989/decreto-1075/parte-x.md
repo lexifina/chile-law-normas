@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Trabajadores Municipales de Lota", con domicilio en la provincia de Concepción. Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de marzo de 1986 y 31 de marzo y 18 de julio de 1989, otorgadas ante el Notario Público de Lota don Ramón García Carrasco.
