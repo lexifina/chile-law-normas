@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Dirección de Educación Municipal de Cauquenes", con domicilio en la provincia de Cauquenes, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo los N°s. 566, 567 y 568. con fecha 30 de noviembre de 1980 y la escritura pública otorgada el 30 de noviembre de 1989, todo ante el Notario Público de Cauquenes, don Italo Vani Silva.
