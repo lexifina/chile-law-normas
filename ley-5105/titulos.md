@@ -1,0 +1,1 @@
+Art. 3º Establécense las siguientes contribuciones extraordinarias, durante cuatro años, para atender exclusivamente al servicio de intereses y amortizaciones de los ochenta millones de pesos en vales del tesoro cuya emisión se autoriza por el artículo anterior.
