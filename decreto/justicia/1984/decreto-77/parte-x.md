@@ -1,0 +1,1 @@
+Renuévase, a contar desde el 20 de Marzo de 1984, por un período de tres (3) años, la designación como miembro del Consejo de Estado de don William Thayer Arteaga, en su calidad de ex Rector de la Universidad Austral de Valdivia, designado en el Consejo por decreto supremo de Justicia N° 359, de 20 de Marzo de 1981.
