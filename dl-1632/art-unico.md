@@ -1,0 +1,1 @@
+Artículo único.- Incorpórase a contar desde el 31 de Diciembre de 1976, en la Planta de Oficiales de la Fuerza Aérea de Chile, en el escalafón de Oficiales Técnicos, al Subteniente de Reserva de la misma institución don Pedro Iván Ulloa Cárcamo.
