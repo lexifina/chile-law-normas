@@ -1,0 +1,1 @@
+Modifícase el Decreto Supremo del Ministerio de Relaciones Exteriores N° 714 de 27 de Octubre de 1976, en el sentido que la denominación "The Seventh Day Adventist World Service" (Servicio Mundial Adventista del Séptimo Día), se sustituye, desde esta fecha por la denominación "Adventist Development and Relief Agency" (Agencia Adventista de Desarrollo y Recursos Asistenciales).
