@@ -1,0 +1,9 @@
+APRUEBA CARTA-CONVENIO PARA PROVISION DE EQUIPO BASICO DE DIAGNOSTICO CLINICO PARA ESTUDIANTES DE MEDICINA
+Santiago, 17 de Octubre de 1974.- Hoy se decretó lo que sigue:
+Núm. 696.- Vistos; lo dispuesto en los decretos leyes N.os 1 y 9 de 1973; 247 y 527, de 1974, y lo previsto en el Acuerdo Básico sobre Asistencia Técnica, celebrado entre el Gobierno de Chile y las Agencias Especializadas de Naciones Unidas, de 1957, promulgado por decreto supremo número 545, del Ministerio de Relaciones Exteriores , y publicado en el Diario Oficial de 24 de Octubre de 1960, y
+Considerando:
+Que en la aplicación del Acuerdo Básico sobre Asistencia Técnica entre el Gobierno de Chile y las Naciones Unidas y sus Agencias Especializadas, de 1957, el Ministerio de Salud concertó con la Organización Panamericana de la Salud, representada por el Director de la Oficina Sanitaria Panamericana, un Acuerdo para un Programa de Educación Médica y Ciencia de la Salud (Chile 6.200), con fecha 17 de Agosto de 1972, promulgado por decreto supremo N° 528, del Ministerio de Relaciones Exteriores , y publicado en el Diario Oficial de 14 de Octubre de 1974.
+Que el referido Acuerdo Básico sobre Asistencia Técnica dispone en su artículo X, N° 5, que los Convenios Suplementarios para la ejecución de los Programas de Asistencia Técnica serán concertados, cuando sea necesario, por correspondencia entre el Ministerio de Relaciones Exteriores en representación del Gobierno de Chile y el funcionario competente del organismo internacional interesado;
+Que para poder gozar de los beneficios del Acuerdo para un Programa de Educación Médica y Ciencias de la Salud, y de acuerdo a sus disposiciones, la Universidad Austral de Chile suscribió la correspondiente Carta-Convenio con el Director de la Oficina Sanitaria Panamericana;
+Que la expedita ejecución de los programas convenidos con la Organización Panamericana de la Salud es de alto interés para la enseñanza de la medicina en Chile,
+Decreto:
