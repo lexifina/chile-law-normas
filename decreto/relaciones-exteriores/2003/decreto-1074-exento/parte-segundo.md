@@ -1,0 +1,1 @@
+Artículo segundo: Para calcular en otras monedas el valor establecido en este decreto, se podrá computar el precio del dólar al cambio del día con un diez por ciento de recargo para cubrir posibles fluctuaciones cambiarias.
