@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Liceo Miguel Luis Amunátegui A-8", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 104, con fecha 23 de marzo de 1994 y la escritura pública otorgada con fecha 17 de diciembre de 1997, ante los Notarios Públicos de Santiago, don Raúl Perry Pefaur y don Pedro Ricardo Reveco Hormazábal, respectivamente.
