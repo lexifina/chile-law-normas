@@ -1,0 +1,3 @@
+1.- Póngase término a contar del 16 de abril del 2002, a la subrogancia de Secretario Regional Ministerial de Salud de la VI Región, dispuesta por decreto supremo Nº 41 de 1993.
+2.- Desígnase a contar del 16 de abril del 2002, al Dr. Juan Toro Gallardo, RUN. 5.484.774-2, Médico Medicina Interna 22 horas semanales, titular, del Hospital Regional de Rancagua, como subrogante en el cargo de Secretario Regional Ministerial de la VI Región, a contar del 16 de abril del 2002, en ausencia o impedimento del titular.
+3.- El Secretario Regional Ministerial Subrogante asumirá sus funciones en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación del presente decreto.
