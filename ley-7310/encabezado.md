@@ -1,0 +1,2 @@
+CONCEDE GRATIFICACION AL PERSONAL QUE SE INDICA, DEPENDIENTE DEL MINISTERIO DE EDUCACION PUBLICA El Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
