@@ -3,19 +3,17 @@ TERCER LLAMADO A POSTULACION AÑO 2003
 PROGRAMA DE SUBSIDIO NUEVA BASICA
 Período de Información del Llamado:
 Desde el 1º de septiembre al 12 de septiembre de 2003.
-Plazo para Formalizar la Postulación, Complementación
-y/o Actualización de la Información:
+Plazo para Formalizar la Postulación, Complementación y/o Actualización de la Información:
 Desde el 15 de septiembre al 30 de septiembre de 2003.
 Inicio del Período de Postulación:
 15 de septiembre de 2003.
 Término del Período de Postulación:
 30 de septiembre de 2003.
 Fecha de Acreditación del Ahorro:
-29 de agosto de 2003.
+31 de agosto de 2003.
 Período de Suspensión de Inscripción:
 No hay.
-Interesados (as) deberán presentar los siguientes
-Antecedentes:
+Interesados (as) deberán presentar los siguientes Antecedentes:
 a) Cédula de Identidad inscrito (a).
 b) Libreta de Ahorro o Cuenta de Ahorro para la Vivienda con ahorro mínimo pactado y cumplido de 20 UF. al 29 de agosto de 2003 y 12 meses de antigüedad en la libreta de ahorro (en caso de haber efectuado modificaciones al contrato original de ahorro deberán portar copia del contrato de modificación).
 c) Libreta de matrimonio o certificado de matrimonio, si corresponde y certificados de nacimientos de los hijos menores de 18 años del inscrito (a).
@@ -34,7 +32,7 @@ Forma de Acreditar Ahorro : Libreta de Ahorro para
 la Vivienda y/o
 Certificado de
 Mantención de Cuenta
-Fecha Acreditación del Ahorro : 29 de agosto de 2003.
+Fecha Acreditación del Ahorro : 31 de agosto de 2003.
 Localización : Para todas las comunas
 de la XII Región
 Recursos Disponibles : 22.660 UF.
