@@ -1,0 +1,3 @@
+Artículo transitorio.- Las modificaciones al D.S.
+Nº 44 (V. y U.), de 1988, contenidas en el presente decreto, regirán para los llamados a postulación que se efectúen a partir de su publicación en el Diario Oficial y no se aplicarán a los llamados realizados antes de esa fecha, los cuales se regirán por las normas conforme a las cuales se efectuó el correspondiente llamado. No obstante lo anterior, podrá aplicarse al llamado efectuado por resolución exenta Nº 1.491, de Vivienda y Urbanismo, de 2000, publicada en el Diario Oficial del 22 de junio de 2000, por ser más favorable para esos postulantes.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
