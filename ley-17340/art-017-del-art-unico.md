@@ -1,0 +1,1 @@
+Artículo 17°.- Si alguno de los Consejeros falleciere, renunciare o perdiere las calidades exigidas en los artículos 7° y 10°, deberá ser reemplazado en forma análoga a la indicada en el artículo anterior.
