@@ -1,0 +1,1 @@
+Artículo segundo: Concédese, por gracia, a cada una de las siguientes personas: Juan Miguel Castro Bobadilla, RUT 8.863.056-4; Jovita del Carmen Fernández Araya, RUT 5.840.737-2; Jaime Rodrigo Valenzuela Rebolledo, RUT 13.003.187-0; una pensión equivalente a un ingreso mínimo mensual.
