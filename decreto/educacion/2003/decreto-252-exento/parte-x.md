@@ -1,0 +1,1 @@
+Por decreto exento Nº 252 de fecha 15 de abril de 2003 del Ministerio de Educación, se reemplazan a contar del año 2003, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Osorno, que fueran aprobadas por decreto exento Nº 664 del 16 de junio de 1997.
