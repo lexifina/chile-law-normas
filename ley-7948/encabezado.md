@@ -1,0 +1,3 @@
+ORDENA A LA CAJA DE RETIROS Y PREVISION SOCIAL DE LOS FERROCARRILES DEL ESTADO DEVOLVER FONDOS ACUMULADOS AL PERSONAL JUBILADO.
+Por cuanto el Congreso Nacional ha prestado su aprobación al siguiente
+Proyecto de ley:
