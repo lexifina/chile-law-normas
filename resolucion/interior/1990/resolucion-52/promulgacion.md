@@ -1,0 +1,1 @@
+Tómese razón, anótese, comuníquese y publíquese.- Por orden de S.E. el Presidente de la República, Carlos A. Carvallo Yáñez, Brigadier General, Intendente Región Metropolitana.- María Paz Mir Brahm, Ministro de Fe.
