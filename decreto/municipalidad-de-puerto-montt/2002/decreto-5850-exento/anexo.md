@@ -1,0 +1,4 @@
+CERTIFICADO
+El Secretario Municipal que suscribe, certifica que en Sesión Ordinaria del Concejo Municipal de Puerto Montt, de fecha 24 de mayo del 2002, se acordó aprobar la Enmienda al Plan Regulador Comunal de Puerto Montt, sector Mirasol según lo graficado en el Plano código PRC-PMO-M-04-2001 y explicitado en la Memoria Explicativa Complementaria correspondiente, elaborada por el Asesor Urbanista.
+Dicha modificación cambia el uso de suelo de dos lotes destinados a área verde de 151,23 m2 cada uno, ubicados en Población Ewaldo Hohmann, para uso habitacional, de acuerdo a lo establecido en la Zona H-2, en la Ordenanza Local y destina a su vez un lote de Reserva Serviu, de 353,79 m2, ubicado en Población Padre Hurtado, para área verde, de escala vecinal, de acuerdo a lo establecido en la Ordenanza Local del Plan Regulador Comunal de Puerto Montt.
+Puerto Montt, octubre 14 del 2002.- Jorge Schmidt Billeke, Secretario Municipal.
