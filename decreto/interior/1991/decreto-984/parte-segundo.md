@@ -1,0 +1,2 @@
+Artículo segundo: Las Pensiones de Gracia que se conceden, se pagarán hasta que las beneficiarias cumplan 18 años ó 23 años de edad, siendo requisito indispensable para su cobro que al comienzo de cada año lectivo, acrediten ser alumna regular de un plantel educacional.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuestó vigente del Tesoro Público.
