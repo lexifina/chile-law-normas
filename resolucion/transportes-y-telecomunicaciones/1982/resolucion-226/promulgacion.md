@@ -1,0 +1,2 @@
+Tómese razón, refréndese, regístrese, publíquese y comuníquese.- Caupolicán Boisset Mujica, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.- Rolando Ramos Muñoz, Brigadier General, Ministro de Economía, Fomento y Reconstrucción.- Sergio de Castro Spikula, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Patricia Muñoz Villela, Jefe Administrativo.
