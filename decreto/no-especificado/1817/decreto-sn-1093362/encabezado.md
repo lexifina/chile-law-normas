@@ -1,0 +1,3 @@
+Eleccion de don Bernardo O'Higgins para Director Supremo interino del Estado
+El Excmo. señor Brigadier de los Ejércitos de la Patria Don Bernardo O'Higgins Director Supremo del Estado de Chile, etc.
+Por cuanto el pueblo de esta capital, en uso libre de sus inalienables derechos para darse la forma de Gobierno que le sea mas análoga i por la voluntad interpretativa de las demas provincias que en el apurado conflicto de la acefalía del Gobierno no ha podido suplirse de un modo mas solemne, acordó en Cabildo abierto por voto unánime conferirme el honroso i delicado cargo de Director Supremo en actas cuyo tenor es el siguiente:
