@@ -1,0 +1,2 @@
+DEUDAS DE TESORERIA Y ADUANA.
+Santiago, Setiembre 13 de 1824.
