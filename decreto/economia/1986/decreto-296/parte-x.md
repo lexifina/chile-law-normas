@@ -1,0 +1,1 @@
+Otórgase el patrocinio del Gobierno a la Feria Exposición de la Región del Bío-Bío FERBIO 87, organiza por la Corporación Feria Exposición de la Región del Bío-Bío, que se efectuará en la ciudad de Concepción entre los días 16 de enero y 01 de febrero de 1987, ambas fechas inclusive.
