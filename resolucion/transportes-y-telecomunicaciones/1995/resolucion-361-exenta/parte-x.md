@@ -1,0 +1,1 @@
+Fíjase el 15 de Enero de 1996, como fecha a contar de la cual entrará en vigencia en la Región de Antofagasta las normas establecidas en el D.S. 211/95 del Ministerio de Transportes y Telecomunicaciones, que reglamenta los servicios de transporte público remunerado de pasajeros desde y hacia Aeródromos y Aeropuertos.
