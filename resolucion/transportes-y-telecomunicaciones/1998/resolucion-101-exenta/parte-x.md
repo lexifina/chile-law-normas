@@ -1,0 +1,1 @@
+1. Modifícase la resolución exenta Nº 110/93, citada en Visto, en orden a excluir a la ciudad de Frutillar para la que se fija la siguiente frecuencia mínima: dos vehículos/hora en el período comprendido entre las 7:30 y las 9:30 horas.
