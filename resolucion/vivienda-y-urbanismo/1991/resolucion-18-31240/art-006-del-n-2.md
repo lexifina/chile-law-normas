@@ -1,0 +1,1 @@
+Artículo 5.- Desaféctase de su calidad de zona de restricción ZR-5.4., el terreno comprendido en el polígano cerrado Ñ-O-P-Q_Ñ; asimilando sus Usos de Suelos Permitidos y Prohibidos y Normas Específicas a la zona inmediatamente adyacente individualizada como C, definida en la Ordenanza Local del Plan Regulador Comunal de Puerto Montt.
