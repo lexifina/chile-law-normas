@@ -20,12 +20,16 @@ E.U.S.
 ------
 Jefe División de
 Educacion Superior I 2° 1
-Jefe División de Cultura I 2° 1
+Jefe de la División de I 2° 1
+Extensión Cultural
 Jefe División de Planifi-
 cación y Presupuesto I 2° 1
 ---
 4
-Los cargos de jefes de División corresponden a los cargos de jefes Superiores de Servicio, Nivel III, grado 2° E.U.S. y Nivel II, grado 1° C E.U.S. y Directivo, Nivel II, grado 6° E.U.S.
+Los cargos de jefes de División corresponden a los
+cargos de jefes Superiores de Servicio, Nivel III, grado
+2° E.U.S. y Nivel II, grado 1° C E.U.S. y Directivo,
+Nivel II, grado 6° E.U.S.
 Directores de Departamento
 --------------------------
 Director de Departamento
@@ -36,7 +40,9 @@ Director de Departamento
 C.P.E.I.P. II 3° 1
 ---
 3
-Los cargos de Directores de Departamento corresponden a los cargos de jefes Superiores de Servicio, Nivel IV, grado 3° E.U.S. y Nivel V, grado 4° E.U.S. y al cargo de Directivos Superiores, Nivel III, grado 4° E.U.S.
+Los cargos de Directores de Departamento corresponden a los cargos de jefes Superiores de Servicio, Nivel
+IV, grado 3° E.U.S. y Nivel V, grado 4° E.U.S. y al
+cargo de Directivos Superiores, Nivel III, grado 4° E.U.S.
 Jefe de Gabinete
 Ministro II 3° 1
 Escalafones/Cargos Nivel Grado N° Cargos
@@ -49,8 +55,8 @@ Departamento de Estudios
 Educacionales III 4° 1
 Departamento de Universidades
 e Institutos Profesionales III 4° 1
-Departamento de Extensión
-Cultural III 4° 1
+Departamento de Actividades
+de Extensión Cultural III 4° 1
 Departamento de Planificación,
 Estudios y Proyectos III 4° 1
 Departamento de Programación
@@ -60,8 +66,10 @@ Departamento de Informática
 y Computación III 4° 1
 -----
 7
-5 cargos, grado 4° E.U.S., Nivel III, corresponden a 5 cargos, grado 4° escalafón profesionales.
-2 cargos, grado 4° E.U.S., Nivel III, corresponden a 2 cargos, grado 4° escalafón profesionales paralelo.
+5 cargos, grado 4° E.U.S., Nivel III, corresponden
+a 5 cargos, grado 4° escalafón profesionales.
+2 cargos, grado 4° E.U.S., Nivel III, corresponden
+a 2 cargos, grado 4° escalafón profesionales paralelo.
 Jefes de Sección III 4° 3
 ----------------
 Los 3 cargos, grado 4° E.U.S., Nivel III, Jefe de
@@ -215,7 +223,10 @@ Auxiliares 30° 8
 ----
 118
 TOTAL CARGOS 613
-Artículo 72 B.- Sustitúyese la planta del personal de la Subsecretaría de Educación del Ministerio de Educación Pública, nivel regional y provincial, por la siguiente:
+Artículo 72 B.- Sustitúyese la planta del
+personal de la Subsecretaría de Educación del
+Ministerio de Educación Pública, nivel regional
+y provincial, por la siguiente:
 Escalafones/Cargos Nivel Grado N° Cargos
 ------------------ ----- ----- ---------
 E.U.S.
@@ -234,7 +245,9 @@ E.U.S.
 Directivos
 ----------
 Jefes de Departamento III 8° 46
-Los 46 cargos de Jefes de Departamento, grado 8° E.U.S., corresponden a 46 cargos de Jefes de Area, grado 8° E.U.S.
+Los 46 cargos de Jefes de Departamento, grado
+8° E.U.S., corresponden a 46 cargos de Jefes de
+Area, grado 8° E.U.S.
 Escalafones/Cargos Nivel Grado N° Cargos
 ------------------ ----- ----- ---------
 E.U.S.
@@ -314,7 +327,10 @@ Jefaturas A I 9° 40
 Jefaturas A II 10° 1
 ----
 41
-39 cargos de Jefaturas A, Nivel I, grado 9° E.U.S., corresponden a 39 cargos de Jefaturas A, Nivel I, grado 9° E.U.S., Directores Provinciales de Educación.
+39 cargos de Jefaturas A, Nivel I, grado 9°
+E.U.S., corresponden a 39 cargos de Jefaturas A,
+Nivel I, grado 9° E.U.S., Directores Provinciales
+de Educación.
 Jefaturas B
 -----------
 Jefaturas B I 12° 6
