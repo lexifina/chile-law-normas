@@ -1,0 +1,1 @@
+Art. 56°.- Para incorporarse al Servicio de Aduanas se requiere reunir las condiciones generales de ingreso a la Administración Pública y ser aprobado, además, en un examen de eficiencia rendido en concurso público de admisión, cuyas bases fijará la Superintendencia de Aduanas.
