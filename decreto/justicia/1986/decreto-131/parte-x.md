@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Ex-Alumnos del Programa de Estudios Superiores en Administración de Empresas de la Pontificia Universidad Católica de Chile" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada asociación, en los términos de que da testimonio la escritura pública de fecha 30 de Mayo de 1985, otorgada ante el Notario Público de Santiago, don Raúl Undurraga Laso.
+3.- La asociación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
