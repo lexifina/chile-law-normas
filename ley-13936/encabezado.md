@@ -1,0 +1,3 @@
+FACULTA AL PRESIDENTE DE LA REPUBLICA PARA ORGANIZAR LAS FESTIVIDADES DEL 150.o ANIVERSARIO DE LA INDEPENDENCIA NACIONAL
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
