@@ -1,0 +1,1 @@
+Por cuanto la República de Chile subscribió con la República Argentina, en Buenos Aires, el 18 de Febrero de 1938, un Protocolo Adicional al Tratado de Comercio de 3 de Junio de 1933, vigente entre ambos países.
