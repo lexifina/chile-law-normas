@@ -1,0 +1,4 @@
+Artículo único.- Las siguientes calles ubicadas en la comuna de Providencia, Región Metropolitana de Santiago pasarán a cambiar sus denominaciones de la manera que se indica a continuación:
+a) La calle denominada Diagonal Oriente, en el tramo ubicado en la intersección de las calles Julio Prado y Clemente Fabres, pasará a denominarse "Teresa Salas", que es el nombre de la continuación hacia el Oriente;
+b) La calle denominada Santa Isabel, en el tramo ubicado entre las calles Miguel Claro y José Tomás Rider, pasará a denominarse "José Luis Aguilar" por ser continuación de la que lleva ese nombre hacia el Oriente;
+c) La calle denominada Diagonal Oriente en el tramo que empalma con la Diagonal Santa Isabel, recientemente prolongada, pasará a denominarse "Santa Isabel" hasta su intersección con calle Manuel Montt, de manera que recibirá dicha denominación en toda su extensión.
