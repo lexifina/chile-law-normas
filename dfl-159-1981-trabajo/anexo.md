@@ -1,0 +1,11 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica - División de Toma de Razón y Registro
+Cursa con alcance D.F.L. 159, de 1981, del Ministerio del Trabajo y Previsión Social
+N° 41.939.- Santiago, 28 de Diciembre de 1981.
+Esta Contraloría General ha dado curso al decreto con fuerza de ley del epígrafe, que suprime cargos de la planta del personal de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado, porque ha sido dictado en conformidad a la facultad delegada al Presidente de la República por el artículo 35 del D.L.
+3.551, de 1980.
+No obstante, cumple con manifestar que como no resulta necesario que la autoridad respectiva dicte resoluciones con el objeto de identificar a las personas cuyos cargos se suprimen, como lo previene el artículo 3° del documento en estudio, en aquellos casos en que la medida que se dispone afecta a cargos de denominación específica o a cargos únicos de determinados grados de algunos escalafones, sea que ellos se encuentren provistos o vacantes, este Organismo entiende que en tales eventualidades las supresiones regirán a partir de la fecha de publicación en el Diario Oficial de este decreto con fuerza de ley.
+En lo que atañe a las supresiones que no se encuentran en la situación antes descrita y que son las concernientes a las plazas de Inspector, nivel III, grado 13° E.U.S.; Asistente Social, nivel I, grado 12° E.U.S.; Operador II Computador (Periférico) grado 19° E.U.S.; Oficiales Administrativos, Auxiliares y profesionales funcionarios afectos a la ley 15.076, necesario es señalar que ellas regirán desde la fecha de notificación a los funcionarios afectados de la resolución o resoluciones que, conforme a lo dispuesto en el citado artículo 3°, deberá dictar el Vicepresidente Ejecutivo de la entidad previsional mencionada identificando a las personas afectadas con la medida, notificación ésta que, por cierto, sólo podrá efectuarse una vez tramitadas las antedichas resoluciones.
+Por otra parte, cabe anotar que la denominación correcta de uno de los cargos que se suprimen es "Jefe de Planificación y Racionalización" y no como se indica.
+Con los alcances que anteceden, esta Entidad Fiscalizadora ha tomado razón del documento del rubro.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General.
+Al señor Ministro del Trabajo y Previsión Social Presente.
