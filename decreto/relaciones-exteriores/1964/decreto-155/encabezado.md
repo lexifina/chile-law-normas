@@ -1,0 +1,7 @@
+APRUEBA EL PROGRAMA DE ASISTENCIA TECNICA CHILE - CALIFORNIA
+Santiago, 25 de Marzo de 1964.- Hoy se decretó lo que sigue:
+Núm. 155.- Considerando: Que de conformidad con el Acuerdo Básico para Cooperación Técnica, y firmado el 16 de Enero de 1951 y con el Convenio "Programa de Asistencia Técnica Chile - California" suscrito el 6 de Diciembre de 1963 por el Embajador de Chile en los Estados Unidos de América, en representación de la Dirección de Presupuestos del Ministerio de Hacienda, y el señor David Bell por la Agencia para el Desarrollo Internacional, sucesor legal de la Administración de Cooperación Técnica de los Estados Unidos de América ratificado por decreto N.o 154 del Ministerio de Relaciones Exteriores de Chile de fecha 25 de Marzo los Gobiernos de Chile y de los Estados Unidos de América han programado la realización de proyectos de Cooperación Técnica en diferentes campos del Desarrollo Económico y Social.
+Que, de conformidad con el último Convenio citado precedentemente se ha programado la realización de Proyectos de Asistencia Técnica, cuyo desarrollo será la responsabilidad de los Organismos Públicos correspondientes;
+Que el Organismo Coordinador del referido "Programa de Asistencia Técnica Chile - California" es la Dirección del Presupuesto del Ministerio de Hacienda; y
+Vistos: las facultades que me confiere el N.o 2 del artículo N.o 72 de la Constitución Política del Estado,
+Decreto:
