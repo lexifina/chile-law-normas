@@ -1,0 +1,1 @@
+1.- Modifíquese la resolución Nº 797 de fecha 9 de agosto de 2000, que fija tarifas para el cobro de prestaciones efectuadas por el Ministerio de Bienes Nacionales, en el sentido que se indica en el Considerando de la presente resolución.
