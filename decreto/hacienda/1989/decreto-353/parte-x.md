@@ -1,0 +1,1 @@
+Desígnase, a don Manuel Concha Martínez, Presidente del Comité Ejecutivo del Banco Central de Chile, como Gobernador Propietario, en representación de Chile, ante el Fondo Monetario Internacional, en reemplazo de don Enrique Seguel Morel.
