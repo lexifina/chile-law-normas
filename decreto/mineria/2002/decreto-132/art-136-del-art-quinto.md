@@ -1,0 +1,1 @@
+Artículo 136.- Todo proyecto de ventilación general de una mina subterránea, previo a su aplicación, deberá ser enviado al Servicio para su aprobación. El Servicio tendrá un plazo de treinta (30) días para responder la solicitud, desde la fecha de presentación de ella en la Oficina de Parte.

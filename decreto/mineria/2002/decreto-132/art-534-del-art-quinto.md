@@ -1,0 +1,5 @@
+Artículo 534.- Para iniciar el ANFO u otras mezclas explosivas a base de nitratos, se empleará un iniciador de explosivos potente y en cantidad suficiente, debidamente primado mediante una adecuada combinación de explosivos auxiliares, cordón detonante, mecha, detonador de mecha, detonador eléctrico, primadet, nonel, u otros autorizados.
+La cantidad de iniciador empleado en un taladro cargado con una mezcla explosiva a base de nitratos, será determinada por la empresa en base a las indicaciones entregadas por los fabricantes.
+La utilización del ANFO o mezclas explosivas a base de nitratos en tiros menores de 21/2 pulgadas de diámetro requiere de adecuado confinamiento, el que se dará taqueándolo en forma manual, como se hace con la dinamita o mediante presión de aire de las máquinas cargadoras.
+En caso de usar máquinas neumáticas, la presión de carguío debe ser controlada de manera de no confinar en exceso, aproximándose demasiado a la densidad crítica.
+El empleo de cargadores neumáticos donde circule el ANFO, exige la aplicación de mangueras semiconductoras y su respectiva unión a tierra.

@@ -1,0 +1,1 @@
+Artículo 270.- Prohíbese en el interior de las minas de carbón, el uso de motores bencineros, así como de todo otro equipo, herramientas y en general de cualquier artefacto no autorizado por la Administración de la faena minera.

@@ -1,0 +1,1 @@
+Artículo 248.- Para el transporte, almacenamiento y manipulación de explosivos en las faenas a rajo abierto serán aplicables, en lo concerniente, las disposiciones contenidas en el Título XI del Reglamento.

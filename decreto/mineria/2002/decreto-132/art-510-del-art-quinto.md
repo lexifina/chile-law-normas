@@ -1,0 +1,2 @@
+Artículo 510.- El sistema eléctrico del equipo de transporte deberá ser a prueba de chispas y su carrocería mantenerse a tierra mediante empleo de cadenas de arrastre o cualquier otro sistema aprobado. La posibilidad de chispas por rozamiento será eliminada aplicando al camión o vehículo un revestimiento interno de aluminio, cobre, goma o madera, con fijación de metal no ferroso.
+En lo posible, el trayecto no deberá incluir cruce con instalaciones de alta tensión, ni ejecutarse con riesgo de tempestad eléctrica.

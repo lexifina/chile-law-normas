@@ -1,0 +1,1 @@
+Artículo 156.- Después de realizada la tronadura, será obligatorio el uso de instrumentos detectores de gases nocivos, los que deberán ser utilizados por personal instruido y capacitado para evaluar las condiciones ambientales.

@@ -1,0 +1,1 @@
+Artículo 477.- Los rieles se conectarán eléctricamente en cada juntura, conformando un conductor continuo. Estas conexiones deben inspeccionarse periódicamente, reacondicionando las uniones que se hayan soltado.

@@ -1,0 +1,1 @@
+Artículo 159.- En los piques cuya fortificación sea total o parcial, la revisión deberá efectuarse en períodos no superiores a seis meses, pudiendo el Servicio exigir, de acuerdo al estado de éstos, revisiones antes de la fecha límite.

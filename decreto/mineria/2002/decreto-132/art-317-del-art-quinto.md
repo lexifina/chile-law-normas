@@ -1,0 +1,1 @@
+Artículo 317.- No se podrá vaciar material a buzones, chancadores, tolvas o chutes hasta que una señal visible o audible sea dada al operador del camión, maquinista de locomotora u operador del equipo, de acuerdo a procedimientos internos de la faena.

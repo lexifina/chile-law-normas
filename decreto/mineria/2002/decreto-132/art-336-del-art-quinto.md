@@ -1,0 +1,1 @@
+Artículo 336.- En el diseño, disposición y construcción de sitios de almacenamientos se deberá establecer que estos permanecerán cercados, con accesos restringidos y convenientemente señalizados e identificados de acuerdo a codificación de colores aceptado.

@@ -1,0 +1,1 @@
+Artículo 582.- Antes del carguío de tiros para el cachorreo, se detendrá toda actividad ajena a estas operaciones y no se permitirá la permanencia de personas extrañas, ni tránsito de vehículos o equipos, en el área delimitada por el Supervisor a cargo del cachorreo.

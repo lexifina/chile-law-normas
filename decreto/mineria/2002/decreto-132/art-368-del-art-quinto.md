@@ -1,0 +1,1 @@
+Artículo 368.- En todo lugar donde exista movimiento de trenes, particularmente andenes de embarque, puertos de carga y descarga, cambios de vías y otros, se deberá disponer de las protecciones y medidas de seguridad pertinentes para controlar los riesgos presentes.

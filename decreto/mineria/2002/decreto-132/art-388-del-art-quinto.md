@@ -1,0 +1,1 @@
+Artículo 388.- En trabajos de soldadura eléctrica, el operador deberá usar guantes y careta con lentes protectores adecuados y, dependiendo del tipo de trabajo, traje protector completo. Además, el resplandor de los rayos del arco eléctrico deberá aislarse con pantallas o biombos.

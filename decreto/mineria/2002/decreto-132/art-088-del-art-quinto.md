@@ -1,0 +1,1 @@
+Artículo 88.- Las chimeneas en ascenso no podrán romperse en forma ascendente a la galería superior existente, para ello se debe dejar como mínimo dos metros (2m) de pilar para romper en forma descendente.

@@ -1,0 +1,16 @@
+Artículo 495.- El Proyecto de Plan de Cierre de Depósitos de Relaves deberá contener lo siguiente:
+- Desmantelamiento de instalaciones,
+- Secado de lagunas de aguas claras,
+- Mantención de canales perimetrales,
+- Sistema de evacuación de aguas lluvias,
+- Cierre de accesos,
+- Recubrimiento de cubeta y taludes,
+- Estabilización de taludes,
+- Señalizaciones,
+- Habilitación de vertedero de emergencia,
+- Cercado de torres colectoras,
+- Instalación de cortavientos,
+- Compactación de berma de coronamiento,
+- Piscinas de emergencia (evaporación),
+- Construcción de muro de protección al pie del talud, y
+- Medidas de reparación.

@@ -1,0 +1,1 @@
+Artículo 394.- El diseño y construcción de un campamento minero deberá cumplir estándares máximos de seguridad y confort, según las condiciones ambientales del lugar en que se emplaza y de acuerdo a las condiciones sanitarias básicas, dispuestas por la reglamentación.

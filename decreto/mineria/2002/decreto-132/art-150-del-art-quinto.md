@@ -1,0 +1,1 @@
+Artículo 150.- Los ventiladores, puertas de regulación de caudales, medidores, sistemas de control y otros, deberán estar sujeto a un riguroso plan de mantención, llevándose los respectivos registros.

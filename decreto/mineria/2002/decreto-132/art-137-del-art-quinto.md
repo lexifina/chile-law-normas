@@ -1,0 +1,1 @@
+Artículo 137.- En toda mina subterránea se deberá disponer de circuitos de ventilación, ya sea natural o forzado a objeto de mantener un suministro permanente de aire fresco y retorno del aire viciado.

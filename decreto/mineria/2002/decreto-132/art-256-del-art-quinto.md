@@ -1,0 +1,1 @@
+Artículo 256.- En el diseño de caminos, rampas, patios de estacionamiento y zonas de servicio, deberá considerar además de la envergadura de los equipos, los siguientes factores: pendientes máximas, salidas de emergencia o desahogos, bermas de protección y contención, señalización de advertencia efectiva y cruzamiento de vehículos y equipos

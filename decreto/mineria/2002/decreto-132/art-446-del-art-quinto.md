@@ -1,0 +1,1 @@
+Artículo 446.- Los motores deben ser protegidos con dispositivos de sobrecorriente y bajo voltaje, que impidan su involuntaria reenergización después de una interrupción de corriente. En los motores fraccionales, cuya reenergización involuntaria no origine riesgos, podrá omitirse la protección de bajo voltaje.

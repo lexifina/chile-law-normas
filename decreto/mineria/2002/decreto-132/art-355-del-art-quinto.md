@@ -1,0 +1,1 @@
+Artículo 355.- En el diseño, construcción y funcionamiento de los recintos administrativos, bodegas, talleres, campamentos u otras dependencias; se deberán considerar los mejores estándares de funcionamiento de acuerdo a las condiciones ambientales y permanencia del personal en los lugares de trabajo.

@@ -1,0 +1,1 @@
+Artículo 29.- Las Empresas mineras, para la ejecución de sus trabajos, deberán regirse primeramente por las normas técnicas especificadas en este Reglamento, luego por las aprobadas por los competentes Organismos Nacionales y en subsidio, por aquellas normas técnicas internacionalmente aceptadas.

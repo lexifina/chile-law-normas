@@ -1,0 +1,1 @@
+Artículo 28.- Las Empresas Mineras deberán capacitar a sus trabajadores sobre el método y procedimiento para ejecutar correctamente su trabajo, implementando los registros de asistencia y asignaturas, que podrán ser requeridos por el Servicio.
