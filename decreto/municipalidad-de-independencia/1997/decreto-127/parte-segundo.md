@@ -1,0 +1,1 @@
+Artículo segundo: Se considerarán espectáculos públicos masivos, para los efectos de esta Ordenanza, toda aquella función o diversión pública de cualquier género que convoque sobre 5.000 (cinco mil) personas.
