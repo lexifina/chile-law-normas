@@ -1,0 +1,1 @@
+Artículo 1.o Las pensiones de jubilación del personal del Ministerio de Educación Pública que se soliciten en virtud de lo dipuesto en el artículo 59 de la ley N.o 10,343 se liquidarán con el aumento contemplado en la presente ley, rigiéndose por las demás normas del citado artículo.
