@@ -1,0 +1,1 @@
+Desígnase a don Víctor Hugo Fernández Astudillo, Fiscalizador grado 14°, RUT 3.813.708-5, como secretario titular del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie correspondiente a la jurisdicción de la Iltma. Corte de Apelaciones del Departamento Pedro Aguirre Cerda.
