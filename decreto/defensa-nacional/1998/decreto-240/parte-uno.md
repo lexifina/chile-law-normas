@@ -12,6 +12,7 @@ Chanavaya (Pabellón de Pica)
 Río Seco
 San Marcos
 Chipana
+Caramucho
 II Región de Antofagasta
 Provincia Caleta
 Antofagasta Abtao (Juan López)
@@ -31,6 +32,7 @@ Punta Atala
 Tocopilla
 Paquica (La Cuchara)
 Punta Arenas
+Urcu
 III Región de Atacama
 Provincia Caleta
 Chañaral Chañaral (San Pedro)
@@ -151,7 +153,7 @@ Taucu
 Boca Itata
 Concepción Perales
 Purema
-Montecristo
+SUPRIMIDO
 Burca
 Villarrica
 Dichato
@@ -182,14 +184,14 @@ Chome
 Boca Sur
 Maule
 Lo Rojas
-Playa Sur
+SUPRIMIDO
 Puerto Norte (I. Sta. María)
 Puerto Sur (I. Sta. María)
 Pueblo Hundido
 El Morro-Lota
 La Conchilla
 El Blanco
-Lota Bajo (La Playa de Lota)
+Caleta Lota Bajo
 Punta Astorga
 Colcura
 Arauco Laraquete
@@ -219,18 +221,22 @@ Tranicura B - Tirúa Sur 4
 Los Chilcos - Tirúa Sur 5
 Comillahue - Tirúa Sur 6
 Casa de Piedra - Tirúa Sur 7
+Morguilla
+Pangue
+Huentelolén
+Antiquina
 IX Región de la Araucanía
 Provincia Caleta
 Cautín Queule
 Los Pinos
 La Barra (Toltén)
 Puerto Domínguez
-Río Imperial
+SUPRIMIDO
 Lago Budi-Nahuelhuapi
 Romopulli
 Boca Budi
 Puerto Saavedra (El Huilque)
-Moncul
+SUPRIMIDO
 Nehuentué
 X Región de Los Lagos
 Provincia Caleta
@@ -257,6 +263,7 @@ Bonifacio
 San Ignacio
 Isla del Rey
 Valdivia
+Chan-chan
 Osorno Manquemapu
 San Pedro
 Milagro
@@ -274,18 +281,18 @@ Pergue
 San Rafael
 San Agustín
 Pollollo
-Puluqui Sector 1
-Puluqui Sector 2
+SUPRIMIDO
+SUPRIMIDO
 Machil
 San Ramón
 Cholhue
 Alfaro
 Cascajal
 Sotomo
-Cochamó
+SUPRIMIDO
 Río Puelo Bajo
 Ralún
-Punta Capitanía
+Punta Capitanes
 Estaquilla
 Carelmapu
 La Pasada
@@ -314,6 +321,9 @@ Puqueldón
 Surgidero
 El Estero
 Tenglo
+Chauquear
+Chope
+Aguantao
 Palena Ayacara
 Buill
 Palena
@@ -345,6 +355,8 @@ Pichicolo
 Puerto Bonito
 Puerto Hualaihué
 Rolecha
+Huequi
+Redelhue
 Chiloé Ancud
 Caipulli
 Calle
@@ -389,20 +401,20 @@ Cucao
 Dalcahue
 Tenaun
 Queilén
-Isla Tranqui
+SUPRIMIDO
 Quellón
 Curanue
-Caserío Aucho
+Auchac
 Yaldad
 Río Inio
 Compu
 Huildad
-Auchac
+SUPRIMIDO
 Isla Chaullín
 Puerto Carmen
 Añihue
 Aulín
-Butachauques
+San José de Butachauques
 Caucahue
 Cheñiao
 Lliuco
@@ -425,6 +437,21 @@ Quehui
 Quenac
 Puqueldón
 Chulchuy
+Tac (Isla Tac)
+El Dique
+Pilluco
+Pulelo
+Pullihue
+Alqui
+Mapué
+San José de Tranqui
+Isla Acui
+Blandchard
+Candelaria
+San Antonio de Chadmo
+Santa Rosa
+Auchó
+Puerto Montt Panitao Bajo
 XI Región Aysén del General Carlos Ibáñez del Campo
 Provincia Caleta
 Aysén Puerto Aysén
@@ -434,12 +461,12 @@ Estero Copa
 Puerto Americano
 Isla Costa
 Playas Blancas
-Andrade
+Caleta Andrade
 Puerto Gaviota
 Grupo Gala
 Puerto Cisnes
 Puerto Puyuguapi
-Isla Toto
+Caleta Puerto Gala
 Melimoyu
 Santo Domingo
 Pto. Raúl Marín Balmaceda
@@ -456,6 +483,7 @@ Bahía Mansa
 Punta Carrera
 Los Pinos
 Río Canelo
-Puerto Palomares
+SUPRIMIDO
+Barranco Amarillo
 Antártica Chilena Puerto Williams
 Puerto Toro
