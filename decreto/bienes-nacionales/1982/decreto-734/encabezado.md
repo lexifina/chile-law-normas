@@ -1,0 +1,10 @@
+DESAFECTA DE SU CALIDAD DE TAL RESERVAS FORESTALES QUE INDICA Y CREA PARQUE NACIONAL "CHILOE"
+Núm. 734.- Santiago; 17 de Noviembre de 1982.- Vistos estos antecedentes; lo informado por la División de Bienes Nacionales en oficio N° 2.006, de 29 de Octubre de 1982; por el Ministerio de Agricultura en oficio N° 64 y por la Asesoría Ecológica de Bienes Nacionales en oficio interno N° 4, ambos del año en curso;
+Teniendo presente: que la Constitución Política de la República de Chile establece que es deber del Estado tutelar la preservación de la naturaleza;
+Que es función del Estado la mantención de un Sistema Nacional de Areas Silvestres Protegidas, que resguarde la herencia natural del país;
+Que estudios efectuados en la Cordillera de Piuchén, Isla Grande de Chiloé, X Región de Los Lagos, determinaron la existencia de un área ubicada en la vertiente occidental, con una amplia faja litoral, cuyos recursos naturales y escénicos no están representados en otros Parques Nacionales del país;
+Que el área se encuentra prácticamente inalterada y resguarda interesantes comunidades vegetacionales, de bosques siempreverdes, cipresales y es el limite de la distribución sur del Alerce en la Cordillera de la Costa, que son el hábitat de la fauna típica de Chiloé, entre ellas el zorro chilote;
+Que la faja litoral y la Isla Metalqui constituyen el hábitat y refugio de numerosas especies de fauna, destacando la nutria de mar, especie en peligro de extinción, y las loberías permanentes de la isla mencionada;
+Que la evaluación del área y sus recursos, demostró que parte de las Reservas Forestales y terrenos fiscales existentes, deben ser reclasificados como Parque Nacional para cumplir en forma adecuada los objetivos de preservación de la naturaleza;
+Considerando: la creación del Parque Nacional "Chiloé" en terrenos que actualmente integran las mencionadas Reservas, parte del predio fiscal "Potrero Anay", Isla Metalqui y roqueríos adyacentes; en virtud de lo dispuesto en el D.L. N° 1.939, de 1977,
+Decreto:
