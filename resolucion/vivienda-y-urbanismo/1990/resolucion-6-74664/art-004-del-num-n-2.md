@@ -1,0 +1,1 @@
+Artículo 4 En conformidad a la Ley General de Urbanismo y Construcciones, corresponde a la Dirección de Obras Municipales de Puerto Montt la responsabilidad en la aplicación de las normas de la presente Ordenanza y a la Secretaría Ministerial de Vivienda y Urbanismo de la Xª. Región Los Lagos, la supervigilancia de su cumplimiento y la interpretación técnica de ellas.

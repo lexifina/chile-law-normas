@@ -1,0 +1,7 @@
+Artículo 12 Cierros exteriores
+Serán obligatorios en conformidad a lo indicado en los artículos 487 y 493 de la Ordenanza General de Construcciones y Urbanización; los sitios eriazos deberán disponer de cierros de carácter permanente que aseguren que dichos predios no se utilizarán como botaderos de basura y escombros y cuyas características aprobará la Dirección de Obras Municipales.
+Cuando se consulten cierros en los sitios ya edificados o por edificarse, éstos no podrán ser contrarios a su propósito de dar privacidad y protección, debiendo aprobar sus características la Dirección de Obras Municipales.
+Los cierros en esquina deberán formar los ochavos previstos en los artículos 452, 453, 454 y 456 de la Ordenanza General de Construcciones y Urbanización.
+Los cierros exteriores de los terrenos situados en las zonas "H-2, H-3 y H-4" deberán armonizar con los edificios y tendrán una altura máxima de 2,00 m. en frente de calles y de 1,50 m. en frente de pasajes. Considerarán, además, una transparencia mínima de un 50% en calles y de un 70% en pasajes. En los cierros que conforman esquinas, estos porcentajes se aplicarán independientemente a cada uno de ellos.
+Se permitirán cierros en perfiles metálicos y en madera: los zócalos no podrán tener una altura superior a 0.50 m., pudiendo ejecutarse en hormigón, albañilería, piedra, bloques u otro material sólido similar.
+Los cierros exteriores situados en las restantes zonas del presente Plan, serán normados específicamente por una Ordenanza especial elaborada por la Dirección de Obras Municipales.

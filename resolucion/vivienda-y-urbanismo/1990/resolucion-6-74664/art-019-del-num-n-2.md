@@ -1,0 +1,4 @@
+Artículo 19 Asismicidad de las construcciones.
+Debido a las particulares características geomorfológicas y Físicas que presenta el suelo de la ciudad de Puerto Montt, se exigirán estudios técnicos puntuales y específicos, sin perjuicio de lo dispuesto en el número 4 del Artículo 25, del Capìtulo II y en el Capítulo XXIV, ambos de la Ordenanza General de Construcciones y Urbanización.
+Todo edificio que se quiera construir en un terreno con pendiente igual o superior al 25%, independiente de su altura, material y destino, deberá incluir necesariamente un estudio de mecánica de suelo, para la cabal justificación de sus fundaciones, y el pliego de cálculo completo y detallado de su estructura.
+Dependiendo del terreno, la Dirección de Obras Municipales, podrá exigir, además, los elementos y obras anexas para protección del terreno y las obras, tales como muros de contención, drenajes especiales, forestación obligatoria, etc.

@@ -1,0 +1,2 @@
+Artículo 25 Límites de Zonas
+Los límites de zonas, en sus tramos compartidos con los límites de otras zonas, trazado por el interior de las manzanas coincidirá con los ejes de los deslindes prediales actualmente existentes, debidamente inscritos en el Conservador de Bienes Raíces de Puerto Montt. Cuando un predio enfrente dos calles y se opte por el uso de suelo menos restrictivo que le permite la calle, la edificación deberá presentar todos los accesos vehiculares y peatonales principales sólo por la calle que le permite ese sentido.
