@@ -1,9 +1,9 @@
 1. Llámese a postular en la XI Región de Aysén, a todos los inscritos que cumplan con los requisitos y exigencias establecidas en la resolución exenta Nº253 mencionada en el visto b) precedente, a los programas que en el cuerpo de esta resolución se indican, y bajo las condiciones que se detallan.
 1º Llamado a postulación año 2000
 Período de postulación
-Plazo: 5 al 19 de junio de 2000 (ambas fechas incluidas) Durante este período los postulantes inscritos deberán formalizar su postulación y/o actualizar la información según corresponda.
+Plazo: 5 al 21 de junio de 2000 (ambas fechas incluidas) Durante este período los postulantes inscritos deberán formalizar su postulación y/o actualizar la información según corresponda.
 Período de suspensión inscripción registro de postulantes
-Plazo: 20 al 30 de junio de 2000 (ambas fechas inclusive)
+Plazo: 22 al 30 de junio de 2000 (ambas fechas inclusive)
 Durante este período se suspenden las inscripciones al registro de vivienda básica y progresiva en cualquiera de sus modalidades y alternativas de postulación, por proceso de selección del 1º llamado año 2000.
 Programas a los que se puede postular
 1.- Viviendas Básicas Serviu
@@ -12,9 +12,10 @@ VIVIENDAS BASICAS MODALIDAD SERVIU
 VER D.O. 02.06.2000
 NOTA: Para todos los cálculos, el valor de la unidad de fomento debe ser considerado al 31 de mayo del año 2000.
 2.- Programa Adulto Mayor
-- Coyhaique Oferta Nº9
-Adulto Mayor : 06 viviendas
-- No requiere ahorro al postular - Inmuebles se entregan en arriendo o comodato 3.- Subsidios Básicos Privados o de Libre Elección, postulación individual y colectiva, toda la Región.
+- Pto. Aysén Oferta Nº17 Adulto Mayor : 06 viviendas
+- No requiere ahorro al postular
+- Inmuebles se entregan en arriendo o comodato
+3.- Subsidios Básicos Privados o de Libre Elección, postulación individual y colectiva, toda la Región.
 Recursos comprometidos: 24.000 UF.
 Totalidad subsidios : 100: Postulación Individual
 Postulación Colectiva
