@@ -1,0 +1,1 @@
+Artículo undécimo.- En lo no modificado se mantienen vigentes las restantes disposiciones legales y reglamentarias señaladas en los decretos supremos Nº 95 y 454 de 1998 del Ministerio de Economía, Fomento y Reconstrucción.
