@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que pueda permutar el sitio fiscal eriazo, ubicado en el paseo OHiggins de la ciudad de Copiapó, por el sitio i terrenos pertenecientes a la Comision del "Monumento Manuel Antonio Matta", situado en la calle de Atacama esquina de Maipú, el cual se destinará a dar ensanche al edificio del liceo de niñas de Copiapó.
