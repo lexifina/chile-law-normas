@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Colectividad Asturiana de Valparaíso'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de julio de 1997, 20 de agosto de 1998 y 10 de agosto de 1999, otorgadas ante los Notarios Públicos de Viña del Mar, don Raúl Tavolari Vásquez, la primera y segunda, y don Gilberto Harris Dazarola, la última, respectivamente.
