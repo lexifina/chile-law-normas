@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para invertir hasta la cantidad de un millon de pesos ($ 1.000,000) en atender a los gastos que demande el cumplimiento de la Lei de Reclutas i Reemplazos, durante el presente año.
