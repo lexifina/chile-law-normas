@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se hace estensivo a la Municipalidad de Talcahuano lo dispuesto en la lei de 11 de Setiembre de 1879, sobre autorizacion a la Municipalidad de Concepcion para hacer obligatoria la pavimentacion de las calles i veredas de esa ciudad.
