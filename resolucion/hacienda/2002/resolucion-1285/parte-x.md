@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 15 de abril de 2002 a don Luis Antonio Núñez Urbina, RUT 5.668.046-2, Planta de Directivos, Jefe Departamento grado 5º EU, para que se desempeñe como Director Regional Tesorero de la Tesorería Regional de la X Región-Puerto Montt.
