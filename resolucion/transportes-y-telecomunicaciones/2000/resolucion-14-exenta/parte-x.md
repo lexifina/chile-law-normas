@@ -1,0 +1,1 @@
+Otórgase reconocimiento oficial a la escuela de conductores profesionales denominada Escuela de Conductores Profesionales ''Icasa'' representada por Juan Carlos Muñoz Oruex para impartir los cursos conducentes a la obtención de licencia profesional clases A1, A2, A3, A4, en la sede ubicada en calle Ibieta Nº515, comuna de Rancagua, de la Sexta Región.
