@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Dominicana, Referente a la Supresión del Requisito de Visa para Titulares de Pasaportes Diplomáticos, Oficiales y Especiales, suscrito el 4 de marzo de 1998; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
