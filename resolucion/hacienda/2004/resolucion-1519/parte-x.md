@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 6 de agosto de 2004 a don Joaquín Ernesto Riquelme Valenzuela, RUT 5.259.744-7, Planta de Directivos, Director Regional Tesorero grado 6º EU., para que desempeñe la función de Director Regional Tesorero en la Tesorería Regional de Magallanes.
