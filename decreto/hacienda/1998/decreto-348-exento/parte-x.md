@@ -1,0 +1,3 @@
+1.- Establécese un derecho antidumping definitivo de 9% a las importaciones de rollos de acero laminados en caliente clasificados en las subpartidas arancelarias 7208.2500; 7208.2600; 7208.2700; 7208.3700; 7208.3800 y 7208.3900, excepto rollos de espesores inferiores a 1,8 mm., originarios de Ucrania y de la Federación de Rusia.
+2.- La medida señalada en el número 1 precedente regirá por el período de un año, a contar de la fecha de publicación del presente decreto en el Diario Oficial.
+3.- El derecho antidumping provisorio establecido por el decreto exento de Hacienda Nº 228, de 1998, cesa en su vigencia conforme lo dispuesto en el inciso sexto del artículo 11 de la ley Nº 18.525.
