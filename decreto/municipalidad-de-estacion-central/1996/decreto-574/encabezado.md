@@ -1,0 +1,3 @@
+PROMULGA ACUERDO N. 201, QUE MODIFICA ORDENANZA N° 18 SOBRE DERECHOS MUNICIPALES
+Núm. 574 exento.- Estación Central, 24 de diciembre de 1996.- Vistos: Estos antecedentes; Acuerdo N° 201 del Concejo Municipal de Estación Central de fecha 28.11.96; Notificación Sesión Ord. N° 42 de fecha 19.11.96; Proposición N° 80 de fecha 28.11.96; Síntesis N° 8 de la Comisión de Finanzas; Ord. N° 2201/917 de la Dirección de Administración y Finanzas de fecha 11.11.96; Proyecto Modificaciones Ordenanza N° 18 sobre Derechos Municipales, demás antecedentes que rolan a fs. 30 y en virtud de las facultades que me confiere el art. 56° de la Ley 18.695/88 Orgánica Constitucional de Municipalidades y sus modificaciones posteriores.
+D e c r e t o:
