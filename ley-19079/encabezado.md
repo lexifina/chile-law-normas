@@ -1,0 +1,3 @@
+INTRODUCE MODIFICACIONES A LA LEY N° 18.892, GENERAL DE PESCA Y ACUICULTURA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
