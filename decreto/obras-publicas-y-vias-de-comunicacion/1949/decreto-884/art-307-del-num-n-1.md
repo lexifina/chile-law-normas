@@ -1,0 +1,1 @@
+Artículo 307.- La instalación de cierros, de elevadores de materiales y de andamios en las aceras de las vías públicas, requiere permiso especial de la Dirección de Obras Municipales; este permiso está sujeto al pago de los respectivos derechos municipales, se concederá con plazo determinado y podrá ser suspendido en cualquier momento en que se establezca su inconveniencia.

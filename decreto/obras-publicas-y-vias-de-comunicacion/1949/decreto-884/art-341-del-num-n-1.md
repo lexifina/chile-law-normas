@@ -1,0 +1,1 @@
+Artículo 341.- Si la construcción del piso de la sala de máquinas no fuera capaz de resistir directamente las cargas transmitidas por la maquinaria, ésta se montará sobre vigas metálicas, o de concreto armado, empotradas en la estructura del edificio.

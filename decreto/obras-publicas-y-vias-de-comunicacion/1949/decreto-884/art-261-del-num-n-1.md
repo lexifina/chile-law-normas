@@ -1,0 +1,2 @@
+Artículo 261.- 1.- Los dinteles de las puertas y ventanas en los muros de albañilería se constituirán con la cadena general o con una viga de hormigón armado que debe penetrar en la albañilería, a partir del interior de la mocheta, en una longitud suficiente para trasmitir las cargas sin exceder la fatiga admisible, y en ningún caso inferior a 0,30 m. a cada lado del vano.
+2.- Las dimensiones y armaduras de los dinteles de más de 2 m. de luz, o que estén sometidos a una carga concentrada, deberán justificarse por el cálculo.

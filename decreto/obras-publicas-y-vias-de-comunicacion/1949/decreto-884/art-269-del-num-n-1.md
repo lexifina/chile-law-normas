@@ -1,0 +1,1 @@
+Artículo 269.- Los cimientos tendrán la superficie necesaria para que la presión máxima sobre el terreno no exceda del valor admisible, según la Norma correspondiente y, a falta de ésta, de acuerdo con la calidad del terreno.

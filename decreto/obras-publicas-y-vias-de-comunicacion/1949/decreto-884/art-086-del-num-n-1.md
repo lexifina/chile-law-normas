@@ -1,0 +1,1 @@
+Artículo 86.- Los claros de los patios que no tuvieren forma rectangular deberán tener a cualquier altura una superficie no menor que la del cuadrado de la dimensión mínima que le correspondería en conformidad a lo prescrito en los artículos 81 y 84.

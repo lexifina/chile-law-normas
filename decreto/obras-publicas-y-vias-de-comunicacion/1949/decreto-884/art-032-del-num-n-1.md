@@ -1,0 +1,2 @@
+Artículo 32.- 1.- Salvo los casos en que sea necesario consultar a organismos distintos de las Municipalidades, las Direcciones de Obras despacharán las solicitudes que se presenten a su consideración en un plazo máximo de quince días hábiles.
+2.- Deberán poner en conocimiento del interesado, por escrito, la totalidad de las observaciones que hubiere merecido el proyecto formulado y que deban ser atendidas antes de concederse el permiso.

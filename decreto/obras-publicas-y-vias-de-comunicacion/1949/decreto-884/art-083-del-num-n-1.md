@@ -1,0 +1,1 @@
+Artículo 83.- No se permitirá acumular las superficies de patios de una propiedad por edificar en forma que resulten porciones edificadas en que la ventilación e iluminación naturales sean deficientes.

@@ -1,0 +1,1 @@
+Artículo 344.- Si se proyectase vías de circulación bajo el pozo de la escotilla del ascensor, el apoyo de los amortiguadores deberá ser suficientemente resistente como para soportar el impacto del contrapeso o de la cabina con su carga máxima, en la hipótesis de que la velocidad de caída sea 50% superior a la velocidad de régimen.

@@ -1,0 +1,1 @@
+Artículo 190.- Los retretes y los cuartos de baño y demás locales del servicio higiénico tendrán pavimento y zócalo impermeable hasta una altura de 1.20 m., a lo menos, y las paredes serán pintadas al aceite.

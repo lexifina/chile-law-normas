@@ -1,0 +1,1 @@
+Artículo 60.- La Dirección de Obras Municipales podrá negar su autorización para que un constructor o instalador tome a su cargo nuevas obras mientras no haya cancelado el valor de alguna multa ejecutoriada.

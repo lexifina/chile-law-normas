@@ -1,0 +1,1 @@
+Artículo 204.- La Dirección de Obras Municipales podrá exigir, en casos justificados, que los edificios a que se refiere el presente capítulo queden separados de las propiedades vecinas por zonas de aislamiento y que se adopten todas aquellas medidas que considere necesarias para la higiene y seguridad del vecindario y de los ocupantes mismos de los locales.

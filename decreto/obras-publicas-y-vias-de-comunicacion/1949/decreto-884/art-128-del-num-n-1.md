@@ -1,0 +1,1 @@
+Artículo 128.- Las salas o aulas de conferencia o de reunión, para una capacidad superior a 400 personas, deberán cumplir con las prescripciones que establece la presente Ordenanza para los teatros y otras salas de reunión, en cuanto se refiere a la seguridad contra incendio.
