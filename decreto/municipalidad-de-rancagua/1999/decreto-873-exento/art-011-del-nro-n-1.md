@@ -1,0 +1,1 @@
+Artículo 11º En los inmuebles acogidos, indistintamente, sea a la ley Nº 6.071, sobre Propiedad Horizontal, o a la ley Nº 19.735, sobre Copropiedad Inmobiliaria, los elementos de propaganda y/o publicidad que se emplacen en ellos, se sujetarán a las normas de las leyes antes indicadas y a las disposiciones de la ley y Ordenanza General de Urbanismo y Construcciones.

@@ -1,0 +1,1 @@
+Artículo 8º Todo propietario de un elemento de propaganda y/o publicidad está obligado a mantenerlo en buenas condiciones de limpieza, conservación y mantención, siendo responsable de los daños que por incumplimiento de esta causal, pudiese ocasionar a terceros.

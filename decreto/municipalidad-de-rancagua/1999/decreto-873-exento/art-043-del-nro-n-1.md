@@ -1,0 +1,1 @@
+Artículo 43º Cuando la infracción se debiere a mala instalación o deficiente fabricación de los elementos de publicidad y/o propaganda, será responsable de ella el instalador autorizado o el fabricante del mismo.
