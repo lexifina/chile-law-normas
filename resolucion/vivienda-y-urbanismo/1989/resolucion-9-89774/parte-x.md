@@ -1,0 +1,2 @@
+a) Apruébase el nuevo Plan Regulador Comunal de Cañete, de conformidad a lo indicado en la Memoria Explicativa, en el Estudio de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y el Plano PR-O, denominado "Plan Regulador Comunal de Cañete", confeccionado a escala 1:5000 por la Ilustre Municipalidad de Cañete, documentos que se acompañan y que se aprueban por la presente Resolución.
+b) Archívese el Plano PR-O, denominado "Plan Regulador Comunal de Cañete" en el Conservador de Bienes Raíces respectivo.
