@@ -1,0 +1,2 @@
+1.- Habilítase como Puerto de ingreso el Paso Fronterizo Huemules, localidad de Balmaceda, XI Región, para la importación de productos de origen silvoagropecuario, revisión de pasajeros, medios de transporte y sus tripulantes.
+2.- En este Paso deberán aplicarse todas las regulaciones cuarentenarias destinadas a evitar el ingreso de plagas al territorio nacional, dispuestas por el Decreto Ley Nº 3.557 de 1980, y sus resoluciones complementarias e instrucciones impartidas por el Departamento de Protección Agrícola del Servicio Agrícola y Ganadero.
