@@ -1,1 +1,0 @@
-Amplíase la resolución exenta N° 25, de 08 de Enero de 1984, en la parte que se refiere al Abogado señor Eugenio Indalicio Ortiz Torres, RUT. 3,630.541-K, grado 10° EU. Nivel II del Escalafón de Abogados, en el sentido que se desempeñará, además, como Abogado Provincial en todas las provincias que comprende la jurisdicción de la VIII Región.
