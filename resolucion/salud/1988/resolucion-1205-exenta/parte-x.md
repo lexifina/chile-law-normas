@@ -1,0 +1,2 @@
+Agrégase en el punto 1.4.1. de la resolución exenta No. 32 de 10 de enero de 1986, del Ministerio de Salud, que aprueba Aranceles de Prestaciones de Salud Ambiental a continuación del texto que incorporó la resolución exenta No. 981, de 31 de julio de 1986, del mismo Ministerio, el siguiente párrafo, antecedido de un punto seguido:
+"Sin perjuicio de lo anterior. el Servicio podrá solicitar un certificado de capital suscrito por un contador".
