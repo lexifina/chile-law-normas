@@ -1,0 +1,1 @@
+Artículo tercero: Los actuales alumnos y funcionarios docentes, administrativos y demás personal de las Sedes de Talca, de la Universidad de Chile y Universidad Técnica del Estado, continuarán siéndolo del Instituto Profesional de Talca.
