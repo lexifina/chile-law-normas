@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asamblea de Dios Autónoma de Talcahuano", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de agosto de 1986 y 08 de agosto de 1988, otorgadas ante el Notario Público de Talagante, don Ramón Peña Jensen.
