@@ -1,0 +1,2 @@
+Artículo 10° En el caso de proyectos presentados por personas naturales, se entiende que quien lo presente es el resposable del mismo, es decir, velará por su correcta y completa ejecución según los objetivos y actividades planteadas en la postulación o en la correspondiente readecuación, en su caso.
+En el caso de proyectos presentados por personas jurídicas, el responsable del proyecto será su representante legal, debidamente acreditado al momento de la postulación.

@@ -1,0 +1,3 @@
+Artículo 15° La facultad de evaluar y en definitiva seleccionar los proyectos que serán financiados por el Fondo, corresponderá exclusivamente a "la Comisión". Los informes de priorización regional realizados por los Comités regionales y los informes de los comités por área específica, constituirán antecedentes para la decisión de "la Comisión".
+Para realizar la evaluación y selección definitiva, "la Comisión" tendrá un plazo máximo de quince (15) días, a contar de la recepción de los informes de los Comités por área específica. Los acuerdos serán adoptados por la mayoría de sus integrantes.
+Podrá otorgarse financiamiento por el total o sólo por una parte del monto solicitado.
