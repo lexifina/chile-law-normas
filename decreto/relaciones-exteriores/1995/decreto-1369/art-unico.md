@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Seguridad Social, suscrito entre el Gobierno de la República de Chile y el Gobierno del Reino de Suecia el 13 de Marzo de 1995; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
