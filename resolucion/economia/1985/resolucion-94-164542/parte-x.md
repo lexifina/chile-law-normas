@@ -1,0 +1,2 @@
+1° Rectifícase el decreto N° 1.617, de 1966, de este Ministerio, sustituyéndose la fecha que se menciona en su número 2°.- por la de "18 de mayo de 1966".
+2° Apruébase la completación que al estatuto de la Cooperativa de Vivienda y Servicios Habitacionales se ha hecho por instrucciones del Departamento de Cooperativas, en los términos de que da testimonio la escritura pública suscrita ante don Eduardo Avello Arellano, Notario Público de Santiago, con fecha 22 de julio de 1985, y anotada bajo el N° 5.056 del correspondiente Repertorio.
