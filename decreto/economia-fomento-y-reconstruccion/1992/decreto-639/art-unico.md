@@ -1,0 +1,1 @@
+Artículo Unico: Sustitúyese en el artículo 6° del Decreto Supremo N° 438, de Economía, de fecha 28 de Agosto de 1992, publicado en el Diario Oficial de fecha 30 de Octubre del mismo año, la expresión "en la norma oficial NCH 1375Of.77" por "en la norma oficial NCH1375Of.88".
