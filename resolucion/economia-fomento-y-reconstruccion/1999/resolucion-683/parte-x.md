@@ -1,2 +1,0 @@
-Por resolución Nº683, de 22 de abril de 1999, de esta Subsecretaría, autorízase a SEABAY CHILE S.A., para ampliar actividades pesqueras de transformación, autorizadas por resoluciones Nº476 de 1989, Nº754 de 1991 y Nº1.608 de 1996, en la forma y bajo las condiciones que a continuación se expresan.
-La peticionaria podrá incorporar a la planta ubicada en Puerto Montt, camino Las Quemas, Km. 12, Sector Tepual, en las líneas de elaboración de Fresco refrigerado y Congelado, los recursos hidrobiológicos Anchoveta y Albacora o Pez espada.
