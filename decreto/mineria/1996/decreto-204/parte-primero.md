@@ -1,0 +1,1 @@
+Artículo primero: Institúyese el premio a la investigación científica, tecnológica o científica-tecnológica aplicada, desarrollada en territorio nacional, relacionada con la actividad geológica, minera y/o minero-metalúrgica; denominado "Alexander Sutulov".
