@@ -1,0 +1,1 @@
+Artículo único.- Facúltase al Presidente de la República, hasta por el plazo de un año, para otorgar o pactar exenciones totales o parciales de impuestos a las empresas de navegación marítima y aérea extranjeras que operen en el país, sobre la base de reciprocidad internacional.
