@@ -1,0 +1,7 @@
+CONTRALORIA GENERAL DE LA REPUBLICA DE CHILE Departamento Jurídico Da curso, con el alcance que indica, al decreto con fuerza de ley N° 2, de 1970, del Ministerio del Trabajo y Previsión Social
+Núm. 80,689.- Santiago, 26 de Noviembre de 1970.
+La Contraloría General ha dado curso al decreto con fuerza de ley de la referencia, toda vez que, a su juicio, las reglas que en él se consignan se ajustan a lo prevenido en la ley N° 17,378, de 27 de Octubre de 1970; pero estima necesario hacer presente, al mismo tiempo, que el otorgamiento de los beneficios derivados del Fondo de Desahucio, deberá disponerse mediante resoluciones formalmente emitidas y sujetas al trámite de toma de razón ante este Organismo Contralor, por encontrarse la referida materia comprendida entre aquellas que la resolución N° 522, de 15 de Octubre de 1970 -publicada en el Diario Oficial de 30 de Octubre de 1970- de la Contraloría General, considera esenciales.
+En efecto, previene el artículo 1° de la mencionada resolución, que estarán sometidas al control preventivo de legalidad todas aquellas resoluciones relativas a la "fijación de monto... de todo otro tipo de beneficios pecuniarios", expresiones éstas que, indudablemente, son comprensivas del pago del desahucio que contempla el decreto con fuerza de ley en examen.
+Saluda Atte. a US.- Héctor Humeres M., Contralor General de la República.
+Al señor Ministro del Trabajo y Previsión Social.
+Presente.
