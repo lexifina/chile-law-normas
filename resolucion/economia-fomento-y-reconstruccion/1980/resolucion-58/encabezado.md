@@ -1,0 +1,3 @@
+MODIFICA ARTICULOS 2° Y 3° DEL DECRETO SUPREMO N° 522, DE 1973, DEL MINISTERIO DE ECONOMIA, FOMENTO Y RECONSTRUCCION.
+Núm. 58.- Santiago, 8 de Mayo de 1980.- Vistos: Lo dispuesto en el DFL. N° 242, de 1960; en relación con el decreto supremo N° 1.262, de 1953, de Economía; los decretos supremos N° 1.379, de 1966, y N° 522, de 1973, ambos del Ministerio de Economía, Fomento y Reconstrucción; la resolución N° 600, del 14 de Julio de 1977, de la Contraloría General de la República, y lo informado por el Ministerio de Economía, Fomento y Reconstrucción y esta Dirección de Industria y Comercio,
+Resuelvo:
