@@ -1,0 +1,1 @@
+Reemplázase en el inciso 1.o del artículo 28.o del decreto N.o 110, de 26 de Junio de 1963, de este Ministerio, que aprobó el Reglamento para la aplicación de la ley número 15,076, las palabras "un mayor numero de horas que las de trabajo profesional contratadas, ya sea en días de trabajo, en Domingos o en días festivos" por "a horas distintas de las contratadas".
