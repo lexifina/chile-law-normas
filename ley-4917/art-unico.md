@@ -1,0 +1,1 @@
+Artículo único. Traspásase del ítem 04/12/01, al ítem 04 12 04 g, del Presupuesto del Ministerio del Interior (Subsecretaría de Aviación), correspondiente al año 1930, la suma de doscientos treinta mil pesos ($ 230,000).
