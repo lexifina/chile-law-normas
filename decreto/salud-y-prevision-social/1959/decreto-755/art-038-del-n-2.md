@@ -1,0 +1,2 @@
+Artículo 38. El Director General de Salud presentará al Consejo Nacional en la última sesión ordinaria del mes de Octubre de cada año, el proyecto de Presupuesto del Servicio. En él se considerará el aporte fiscal que indique el proyecto de Presupuesto de la Nación que el Ejecutivo haya enviado al H. Congreso Nacional, el cálculo estimativo de los demás recursos del Servicio y el cómputo de todos los gastos del próximo año.
+Las entradas y gastos serán indicados íntegramente en dicho proyecto, por separado, y sin deducción de ninguna especie.

@@ -1,0 +1,1 @@
+Artículo 1.o Dentro del término de sesenta días, contados desde la publicación en el "Diario Oficial" del presente reglamento, deberá, a propuesta del Director General, aprobarse por el Consejo Nacional la estructuración de los Departamentos Técnicos y Administrativo y de las Direcciones Zonales.

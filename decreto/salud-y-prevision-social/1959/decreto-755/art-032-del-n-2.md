@@ -1,0 +1,1 @@
+Artículo 32. Las Directivas de las Instituciones Patronales que señala la letra g) del artículo 68 de la ley, remitirán al Ministerio de Salud Pública dentro del plazo que señala el artículo anterior las ternas respectivas, conteniendo tres nombres de miembros de su institución, para la designación de sus Consejeros ante el Consejo Nacional de Salud.

@@ -1,0 +1,1 @@
+Artículo 43. El Servicio Nacional de Salud, y por lo tanto también las Direcciones Zonales, solamente podrán hacer gastos con arreglo estricto al presupuesto vigente aprobado en la forma que establece este reglamento.

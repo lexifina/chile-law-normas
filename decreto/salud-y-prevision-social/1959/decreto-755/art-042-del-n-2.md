@@ -1,0 +1,2 @@
+Artículo 42. La distribución, asimismo como la ampliación de los gastos del servicio, se hará de acuerdo con el Reglamento de Finanzas aprobado por el Consejo Nacional, a propuesta del Director General de Salud.
+En todo caso, los aportes que efectúen las Municipalidades del país, para atender funciones médicas y sanitarias, deberán aplicarse en los respectivos territorios jurisdiccionales junto con los demás gastos que éstos requieran.

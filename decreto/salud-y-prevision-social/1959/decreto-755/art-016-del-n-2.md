@@ -1,0 +1,1 @@
+Artículo 16. La Secretaría General es el organismo coordinador central sin acción directiva ni ejecutiva y a quien corresponderá la recepción y envío de las comunicaciones, el Registro del Personal, el Bienestar de los funcionarios, las Bibliotecas y Publicaciones, la Secretaría del Consejo, el Archivo, etc.
