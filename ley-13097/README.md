@@ -1,0 +1,6 @@
+# Ley 13.097: AUTORIZA A LA CORPORACION DE LA VIVIENDA PARA ATENDER A LOS COLEGIOS DE ABOGADOS, ARQUITECTOS, CONSTRUCTORES, DENTISTAS, FARMACEUTICOS Y MEDICO Y A LOS INSTITUTOS DE INGENIEROS Y ARQUITECTOS DE CONCEPCION, EL TERRENO QUE INDICA Y CUYOS DESLINDES SEÑALA, CON EL FIN DE QUE ESTOS CONSTRUYAN LA CASA HOGAR PARA LOS COLEGIOS PROFESIONALES DE FORMACION UNIVERSITARIA DE CONCEPCION.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27366&idVersion=1958-10-24>
+- Date: 1958-10-24 (LeyChile (BCN), versión «Única» vigente desde el 24 de octubre de 1958 (1958-10-24); publicada en el Diario Oficial el 24 de octubre de 1958, promulgada el 14 de octubre de 1958)
+- Text layer: html
+- Units: 4
