@@ -1,0 +1,1 @@
+Artículo 2°: Las solicitudes de exención para el año 1997, deberán ser presentadas en la Dirección de Desarrollo Comunitario del Municipio hasta el 15 de diciembre de 1996, las que de ser aprobadas tendrán una vigencia de dos años, de acuerdo a lo estipulado en el Artículo N° 11, inciso cuarto, de la presente Ordenanza.
