@@ -1,0 +1,3 @@
+NOMBRA SUPERINTENDENTE DE CASINOS DE JUEGO
+Núm. 72.- Santiago, 27 de enero de 2005.- Vistos: Lo dispuesto en los artículos 35º y 40º, de la ley Nº 19.995; el artículo 40 del decreto con fuerza de ley Nº 1-19.653, del Ministerio Secretaría General de la Presidencia, de 2001, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; los artículos 4º, 7º letra c) y 14º inciso segundo, de la ley Nº 18.834, que aprueba el Estatuto Administrativo; la ley Nº 19.882; lo dispuesto en los artículos 24º y 32º Nº 12º, de la Constitución Política de la República de Chile, y la resolución Nº 520, de 1996, de la Contraloría General de la República, dicto lo siguiente:
+Decreto:
