@@ -1,0 +1,10 @@
+DEROGA DECRETO Nº535 EXENTO, DE 2000. ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS EN FORMA QUE SEÑALA
+Núm. 999 exento.- Santiago, 26 de octubre de 2001.- Vistos: Los antecedentes; las resoluciones Nº 772/2001, Nº 787/2001, Nº 788/2001, que aprueban traslado de vehículos a las Seremis de Bienes Nacionales, el Convenio de Comodato con fecha 08.08.2001, entre el Ministerio de Bienes Nacionales y Ministerio de Vivienda y Urbanismo, y la Orden de Servicio Nº4 de fecha 06.07.2001, del Ministerio de Bienes Nacionales, y Documento Conductor Nº 37213 de fecha 4 de septiembre de 2001, de la Unidad Recursos Físicos.
+Considerando:
+Que mediante decreto exento Nº 535 de fecha 10 de mayo del 2000, del Ministerio de Bienes Nacionales, se dispuso el uso y circulación de los vehículos del Nivel Central.
+Que, dicho decreto se encuentra obsoleto, atendido que en él se señalan vehículos que ya no son de uso de la oficina del Nivel Central, por el solo hecho de haber sido trasladados a regiones y prestados en Comodato y a través de Orden de Servicio al Ministerio de Vivienda y Urbanismo.
+Que, habiéndose originado una redistribución, incluyendo préstamos y traslados de vehículos del Nivel Central.
+Que, en Convenio de Comodato fechado 08.08.2001, se entregaron el vehículo marca Chevrolet, modelo Lumina, patente RD 6536-9 y, en Orden de Servicio Nº4 de fecha 06.07.2001, el camión, marca Iveco, modelo Daily, patente NB 6086-5, ambos al Ministerio de Vivienda y Urbanismo.
+Por lo anteriormente expuesto, es preciso derogar el decreto Nº535 fechado el 10 de mayo de 2000, antes señalado.
+Teniendo presente: Lo establecido en los artículos 1º y 3º del decreto ley Nº 799, de 1974, modificado por el DFL Nº 12-2.345, de 1979, del Ministerio del Interior, y por la ley Nº 18.267, artículo 14º; las instrucciones impartidas por la CGR, con fecha 6 de febrero de 1975, que rige la materia objeto del presente decreto; el oficio Circular Nº 6, de fecha 14 de julio de 1998, del Ministerio de Bienes Nacionales; el D.S. Nº 19, de 2001, del Ministerio Secretaría General de Gobierno y, la resolución Nº 520 de 1996, de la C.G.R., y sus modificaciones,
+D e c r e t o:
