@@ -1,0 +1,2 @@
+Art. 15.- Los contratistas inscritos en el Registro de Obras Mayores del Ministerio de Obras Públicas, en cualquier Categoría y Registro que sea, quedan expresamente habilitados para desempeñarse como Contratista de Obras Menores correspondientes a cualquiera de los Registros y Categorías que lo componen.
+En ningún caso el hecho de estar inscrito en el Registro de Obras Menores, habilita a un contratista a ejecutar obras correspondientes al Registro de Obras Mayores.
