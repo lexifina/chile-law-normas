@@ -1,0 +1,3 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-2} Artículo N° 1: Este Municipio para el año 1996 aplicará la cobranza del Servicio de Aseo de los predios destinados a vivienda o unidades habitacionales, por períodos trimestrales y a contar del 2° semestre del presente año. El primer vencimiento corresponderá al día 30 de Septiembre, y comprenderá los meses de Julio, Agosto y Septiembre de 1996.
+Lo anterior sin perjuicio del cobro ejecutado a través del Servicio de Impuestos Internos, a contar del primer semestre del presente año, a los predios afectos al pago de contribuciones y los calificados como sitios eriazos.
+Para efectos de solicitar exención total o parcial, los usuarios deberán presentar la solicitud respectiva antes del 30 de Agosto de 1996.
