@@ -1,0 +1,1 @@
+Infórmese al Sr. Intendente Región del Bío Bío, publíquese en el Diario Oficial de la República de Chile y transcríbase a todas las reparticiones municipales para su aplicación.- René Correa Hermosilla, Alcalde.- Edith Medina Cáceres, Secretaria.
