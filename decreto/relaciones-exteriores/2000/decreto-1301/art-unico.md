@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio sobre la Marcación de Explosivos Plásticos para los Fines de Detección, adoptado por la Conferencia Internacional de Derecho Aéreo, reunida en Montreal, Canadá, el 1 de marzo de 1991; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
