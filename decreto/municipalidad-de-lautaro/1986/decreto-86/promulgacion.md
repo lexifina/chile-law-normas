@@ -1,0 +1,1 @@
+- José García Ruminot, Alcalde de Lautaro.- Carlos Wenzel Melo, Secretario Municipal.
