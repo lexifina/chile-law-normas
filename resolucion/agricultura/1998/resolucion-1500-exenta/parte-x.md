@@ -1,0 +1,5 @@
+1.- Prohíbese el uso de productos farmacéuticos de uso exclusivamente veterinario que contengan sustancias derivadas de Nitrofuranos y 5-Nitroimidazoles, para ser administrados a animales cuyos productos sean o puedan ser destinados a la alimentación humana, en cualquier etapa de su vida.
+2.- Las prohibiciones dispuestas en la presente Resolución comenzarán a regir a contar de 180 días de la fecha de su publicación en el Diario Oficial.
+3.- Los usuarios podrán solicitar las modificaciones correspondientes de los registros de los productos que contengan sustancias derivadas de Nitrofuranos y 5-Nitroimidazoles, en un plazo que no exceda los 180 días, para ser usados en especies no destinadas al consumo humano, tales como perros, gatos u otros animales de compañía.
+4.- Una vez transcurrido el plazo de 180 días, quedarán cancelados todos los registros de los productos farmacéuticos de uso veterinario que contengan sustancias derivadas de Nitrofuranos y 5-
+Nitroimidazoles, que no hayan sido modificados a través del número anterior.
