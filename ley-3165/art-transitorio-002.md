@@ -1,0 +1,1 @@
+ART. 2.°- Durante el primer año de vijencia de esta lei se cobrarán las patentes fijadas en ella con una rebaja de veinte por ciento, i las de los aserraderos i barracas de madera con una rebaja de cuarenta por ciento.
