@@ -1,0 +1,4 @@
+1.- Desígnase en el Ministerio de Salud, al Dr. Ramón González Munizaga, RUN. 6.517.433-2, en el cargo de Secretario Regional Ministerial de Salud de la IV Región, grado 5° EUS., 80% de asignación profesional, en calidad de Titular, a contar del 23 de Abril de 1990.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3.- Con la presente designación el Dr. González Munizaga, cesa en el cargo de Director del Servicio de Salud Coquimbo grado 4° EUS., que sirve en calidad de titular en el citado Servicio de Salud.
+4.- Impútese el gasto que irrogue el presente nombramiento a los Item respectivos del Sub Título 21, gastos en personal del Presupuesto del Ministerio de Salud.
