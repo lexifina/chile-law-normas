@@ -1,0 +1,1 @@
+Rectifícase el decreto N° 58, de 15 de Septiembre de 1973, de este Ministerio, publicado en el Diario Oficial de fecha 24 del mismo mes, en el sentido de que el nombre correcto de la persona designada como Vicepresidente Ejecutivo de la Corporación del Cobre es Andrés Zauschquevich Fuscheleff y no como se indicaba en el mencionado decreto.
