@@ -1,0 +1,1 @@
+Créase, a contar del día 26 de Abril de 1993, la Oficina de Registro Civil de San Joaquín, con jurisdicción sobre la circunscripción del mismo nombre, creada por Decreto Exento N°128 de 1992, del Ministerio de Justicia, la que en esa fecha se separará de la circunscripción de San Miguel, a la que estaba anexada.
