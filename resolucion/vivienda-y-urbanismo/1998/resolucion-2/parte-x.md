@@ -1,0 +1,14 @@
+Tratándose de primera etapa de viviendas progresivas emplazadas en las comunas señaladas en el considerando c), de la IX Región de la Araucanía (Modalidad Serviu), el monto máximo del subsidio habitacional para esta etapa, a que se refiere la letra c) del artículo 16 del D.S. Nº 140 (V. y U.), de 1990, ascenderá al equivalente a las Unidades de Fomento que se indican, siendo la diferencia, en que se incluye el ahorro, de cargo del beneficiario:
+- Angol - 166 U.F.
+- Collipulli - 151 U.F.
+- Cunco - 162 U.F.
+- Freire - 153 U.F.
+- Galvarino - 153 U.F.
+- Gorbea - 153 U.F.
+- Imperial - 153 U.F.
+- Lautaro - 151 U.F.
+- Los Sauces - 151 U.F.
+- Temuco - 187 U.F.
+- Traiguén - 151 U.F.
+- Victoria - 156 U.F.
+- Vilcún - 153 U.F.
