@@ -1,0 +1,1 @@
+Artículo 38º.- A los Tenientes (T) que a la fecha de vigencia del presente Reglamento Complementario, tengan más de la mitad del tiempo de permanencia en el grado, sólo se les exigirá como requisito para ascender, un año de permanencia en Unidad.

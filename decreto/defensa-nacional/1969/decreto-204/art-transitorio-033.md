@@ -1,0 +1,1 @@
+Artículo 33º.- A los Capitanes de Bandada de Línea que a la fecha de vigencia del D.F.L. Nº 4, tenían cumplidos los cuatro años que exigía para el ascenso el D.F.L. Nº 129, les servirá de abono el exceso hasta de un año del tiempo que con los requisitos cumplidos hayan permanecido en dicho grado.

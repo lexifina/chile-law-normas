@@ -1,0 +1,1 @@
+Artículo 17º.- A los Capitanes de Fragata Ejecutivos de las promociones del 24 de Octubre de 1942 al 23 de Diciembre de 1944, que a la fecha de vigencia del presente Reglamento se hubiesen desempeñado en este grado como 2º Comandante de Buque en Servicio Activo, se le considerará como requisito de Mando.

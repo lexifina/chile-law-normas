@@ -1,0 +1,1 @@
+Artículo 19º.- A los Oficiales de Mar que a la fecha de la vigencia del presente Reglamento tengan más de dos años en el grado de Capitán de Corbeta, no se les exigirá el requisito de Trabajo o Memoria Profesional.

@@ -1,0 +1,1 @@
+Artículo 36º.- El requisito de estar en posesión de la Tarjeta de Vuelo por Instrumento que deben llenar los Oficiales (A) para ascender a los grados de Teniente, Capitán de Bandada y Comandante de Escuadrilla, sólo les será exigible a partir del 1º de Enero de 1970.

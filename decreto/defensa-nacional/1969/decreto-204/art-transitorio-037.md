@@ -1,0 +1,1 @@
+Artículo 37º.- A los Subtenientes (A) que hayan recibido su nombramiento con anterioridad a la fecha de vigencia del presente Reglamento Complementario, sólo se les exigirá para el ascenso al grado superior dos años de permanencia en los tipos de Unidades establecidas en la letra d) del artículo 215º.

@@ -1,0 +1,1 @@
+Artículo 20º.- Los Tenientes 1ºs. Ejecutivos e Ingenieros Navales de la Promoción de 1957 y los Tenientes 1ºs. IM. De las promociones de 1956 y 1957, quedan exentos de efectuar el Curso de Informaciones por Correspondencia.
