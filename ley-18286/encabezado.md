@@ -1,0 +1,3 @@
+SEÑALA NORMAS ESPECIALES SOBRE VIVIENDAS ECONOMICAS Y FIJA NUEVO PLAZO PARA OBTENER RECEPCION DEFINITIVA DE LAS OBRAS QUE INDICA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
