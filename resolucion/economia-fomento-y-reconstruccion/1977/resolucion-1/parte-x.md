@@ -1,0 +1,1 @@
+Fíjase un nuevo plazo de cuatro meses a contar del 16 de Agosto de 1977, para que la Comisión Liquidadora de la cooperativa señalada, integrada por los señores Guillermo Cortés Espinoza, Sergio Villarroel Villarroel y Jorge Ahumada Acuña, cumpla su cometido en las mismas condiciones, atribuciones señaladas en la resolución Nº 67, ya citada.
