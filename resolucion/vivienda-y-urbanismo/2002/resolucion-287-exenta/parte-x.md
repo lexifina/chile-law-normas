@@ -10,7 +10,8 @@ Crédito Hipotecario Serviu: No se otorgará, por lo que los
 interesados deberán ser sujetos
 de crédito en la Banca Privada
 para obtenerlo.
-Monto subsidio habitacional Provincias de Valdivia, Osorno, Llanquihue y Chiloé:
+Monto subsidio habitacional Provincias de Valdivia,
+Osorno, Llanquihue y Chiloé:
 Precio de la Vivienda Monto del Subsidio
 A.1 Hasta 400 U.F. 140 U.F.
 A.2 Más de 400 U.F. y hasta 500 U.F. 120 U.F.
@@ -25,7 +26,7 @@ Localización : Comuna de Osorno
 Recursos disponibles : 56.000 U.F.
 OFERTA Nº 2.-
 Localización : Comuna de Quellón
-Recursos disponibles : 12.600 U.F.
+Recursos disponibles : 420 U.F.
 OFERTA Nº 3.-
 Localización : Toda la región, excepto
 comunas de Osorno y Quellón
