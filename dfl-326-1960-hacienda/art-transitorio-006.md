@@ -1,0 +1,1 @@
+Artículo 6º.- Mientras se cree la Dirección de Industrias y Comercio a que se refiere el presente decreto con fuerza de ley, las atribuciones correspondientes serán ejercidas por el Ministerio de Economía a través del Departamento de Cooperativas.
