@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Latinoamericana para el Desarrollo e Integración de la Mujer", la que podrá usar la sigla "ALADIM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de julio de 1984 y 09 de marzo de 1988, otorgadas ante los Notarios Públicos de Santiago, don César Máttar Porcile, suplente de don Pedro Sadá Azar y don Eduardo Pinto Peralta, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
