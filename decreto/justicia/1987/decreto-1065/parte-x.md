@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la I. Municipalidad de Conchalí", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 3, con fecha 05 de mayo de 1987 y la escritura pública otorgada el 05 de octubre de 1987, ante los Notarios Públicos de Santiago, don Jorge Raúl Saa Jiménez, suplente de don Samuel Klecky Rapaport, y ante este último, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este Decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
