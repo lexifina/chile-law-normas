@@ -1,1 +1,0 @@
-Artículo único.- El dígito adicional que deberán anteponer las compañías telefónicas móviles a la actual numeración asignada, y el procedimiento de asignación de la numeración, les será informado mediante oficio de esta Subsecretaría, dentro del plazo de 15 días, contado desde la fecha de publicación de la presente resolución en el Diario Oficial.
