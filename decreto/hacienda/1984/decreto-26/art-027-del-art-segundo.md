@@ -1,0 +1,1 @@
+Artículo 27º.- El Director Nacional de Aduanas fijará los sistemas de control e impartirá las instrucciones necesarias para el fiel cumplimiento de las destinaciones de que trata el presente reglamento y para hacer exigible la responsabilidad administrativa de las personas que actúen como despachadores de estas declaraciones.

@@ -1,0 +1,2 @@
+Artículo 20º.- El Servicio de Aduanas, antes del retiro de las mercancías desde los recintos de depósito aduanero, podrá disponer medidas de resguardo para las mercancías en tránsito, transbordo y redestinación, tales como sellos, precintos, etc., circunstancias éstas que deberán consignarse en los respectivos ejemplares de la declaración correspondiente.
+Asimismo, las aludidas destinaciones podrán ser objeto de revisiones físicas por la Aduana, a fin de verificar la exactitud de lo declarado.
