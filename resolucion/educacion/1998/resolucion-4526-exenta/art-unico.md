@@ -1,0 +1,1 @@
+Artículo único: Derógase la resolución Nº 5.705 de 1993 del Ministerio de Educación, que autorizó a la Sociedad de Autores Teatrales de Chile (SATCH) para realizar actividades de gestión colectiva de derechos intelectuales.
