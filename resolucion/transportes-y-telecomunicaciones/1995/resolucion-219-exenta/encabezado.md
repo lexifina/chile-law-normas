@@ -1,0 +1,2 @@
+MODIFICA RESOLUCION N° 27 EXENTA, DE 1995 Núm. 219 exenta.- Valparaíso, 30 de octubre de 1995.- Visto: Las facultades que me confiere el artículo 6° del D.S. N° 237/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, la Resolución N° 27 exenta de 09 de marzo de 1995 de esta Secretaría Regional Ministerial, la antigüedad de los vehículos de locomoción colectiva mayor en las Provincias como Petorca, San Felipe, Los Andes y San Antonio de la V Región,
+R e s u e l v o:
