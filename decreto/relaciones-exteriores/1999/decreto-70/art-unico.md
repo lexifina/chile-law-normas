@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Básico de Cooperación Técnica y Científica, suscrito entre los Gobiernos de las Repúblicas de Chile y de Nicaragua el 27 de marzo de 1992; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
