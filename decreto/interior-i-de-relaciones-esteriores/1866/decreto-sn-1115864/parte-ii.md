@@ -1,0 +1,2 @@
+ARTÍCULO II.
+Por ahora i por el presente tratado, las Repúblicas de Chile i el Perú se obligan a unir las fuerzas navales que tienen disponibles o puedan tener en adelante, para batir con ellas las fuerzas marítimas españolas que se encuentran o pudieran encontrarse en las aguas del Pacífico, ya sea bloqueando, como actualmente sucede, los puertos de una de las Repúblicas mencionadas, o de ambas, como puede acontecer, ya sea hostilizando de cualquiera otra manera a Chile o al Perú

@@ -1,0 +1,2 @@
+ARTÍCULO I.
+Las Repúblicas de Chile i el Perú pactan entre sí la mas estrecha alianza ofensiva i defensiva para repeler la actual agresion del Gobierno Español, como cualquiera otra del mismo Gobierno que tenga por objeto atentar contra la independencia, la soberanía o las instituciones democráticas de ambas Repúblicas o de cualquiera otra del Continente Sud-Americano, o que traiga su oríjen de reclamaciones injustas, calificadas de tales por ambas Naciones, no formuladas segun los preceptos del derecho de jentes, ni juzgadas en la forma que el mismo derecho determina.

@@ -1,0 +1,3 @@
+ARTÍCULO IV.
+Cada una de las Repúblicas contratantes, en cuyas aguas se hallaren por causa de la actual guerra con el Gobierno Español las fuerzas navales combinadas, pagará los gastos de toda clase que el mantenimiento de la escuadra o de uno o mas de sus buques haga necesarios, pero a la terminacion de la guerra ambas Repúblicas nombrarán dos comisionados, uno por cada parte, los cuales practicarán la liquidacion definitiva de los gastos hechos i debidamente justificados, i cargarán a cada una de ellas la mitad del valor total a que esos gastos asciendan.
+En la liquidacion se tomarán en cuenta, para que sean de abono, los gastos parciales que durante la guerra haya hecho cada una de las Repúblicas en el mantenimiento de la escuadra o de uno o mas de sus buques.
