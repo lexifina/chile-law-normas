@@ -1,0 +1,1 @@
+Por Decreto exento Nº 660 de fecha 13 de junio de 1997 del Ministerio de Educación, se reemplazaron a contar del año 1997 las normas de evaluación, promoción y titulación del Instituto Profesional Escuela de Comunicación Mónica Herrera, que fueran aprobadas por Decreto exento de Educación Nº 289 del 18 de julio de 1985.
