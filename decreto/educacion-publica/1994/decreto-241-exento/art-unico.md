@@ -1,0 +1,1 @@
+Artículo único: Elimínase en el párrafo 1, Nota (1) del artículo 1° del Decreto Supremo Exento de Educación N° 607 de 1993 la palabra "No" que inicia la frase luego del punto seguido y sustituye la letra "i" minúscula por "I" mayúscula de la palabra "incidirá".
