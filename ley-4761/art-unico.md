@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia y para los efectos de su jubilación, al Secretario del Primer Juzgado de Letras en lo Civil de Mayor Cuantía de Valparaíso, don Manuel Rojas Huneeus, el tiempo durante el cual desempeñó el cargo de Notario Público y Conservador del Departamento de Melipilla.
