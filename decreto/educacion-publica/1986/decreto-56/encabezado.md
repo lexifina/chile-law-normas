@@ -1,0 +1,10 @@
+APRUEBA CONVENIO EN VIRTUD DEL CUAL EL MINISTERIO DE EDUCACION PUBLICA ENTREGA A LA CORPORACION PRIVADA DE DESARROLLO DE CURICO LA ADMINISTRACION DEL LICEO POLITECNICO B No. 22 DE CONSTITUCION
+Núm. 56.- Santiago, 11 de Febrero de 1986.
+Considerando:
+1°.- Que el Ministerio de Educación Pública está consciente de que la enseñanza que actualmente imparte en los establecimientos de educación media técnico profesional adolece de deficiencias que se traducen en una insuficiente preparación de los técnicos titulados en estas escuelas paro su desempeño posterior en el campo laboral;
+2°.- Que, por lo tanto, resulta indispensable adoptar las medidas necesarias para el mejoramiento cualitativo de esta enseñanza, a fin de que los distintos sectores de la producción que requieren del concurso de estos técnicos puedan contar con los recursos humanos más calificados;
+3°.- Que, para ello, deben considerarse los recursos humanos y materiales con que cuentan actualmente estos establecimientos y la posibilidad de aprovechar la cooperación de organismos del sector privado a quienes interese poder contar con técnicos de nivel medio más idóneos y eficaces;
+4°.- Que, para lograr lo anterior es necesario y conveniente propender a la integración de los establecimientos educacionales destinados a la formación de los técnicos con las organizaciones empresariales correspondientes;
+5°.- Que, es necesario considerar, además, la capacidad instalada y los recursos humanos y materiales con que actualmente cuentan estos establecimientos educacionales, la necesidad de incorporar a ellos la tecnología más moderna en la especialidad y, al mismo tiempo, las características y demanda del campo ocupacional para estos técnicos; y
+Visto: Lo dispuesto en el decreto ley No. 3.166, de 1980; en el decreto supremo No. 5.077, de Educación, de 1980; en los Artículos 24, 32 No. 8 y 35 de la Constitución Política de la República de Chile; en la Resolución No. 1.050 de 31 de Julio de 1980, de la Contraloría General de la República: y en el decreto supremo No. 632, de Educación de 01 de Julio de 1983 en su Artículo 1°, letra j), dicto el siguiente
+Decreto:
