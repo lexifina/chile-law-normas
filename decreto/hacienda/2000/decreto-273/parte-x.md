@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo del año 2000, la renuncia presentada por don Andrés Vicente Sanfuentes Vergara, al cargo de Director del Consejo Directivo del Banco del Estado de Chile y Presidente de dicha entidad bancaria.
