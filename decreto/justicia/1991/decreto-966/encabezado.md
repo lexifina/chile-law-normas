@@ -1,0 +1,4 @@
+DEJA SIN EFECTO DECRETO No. 893, DE 1990 Y SUS MODIFICACIONES POSTERIORES Y ESTABLECE NUEVO ORDEN DE SUBROGACION PARA EL CARGO DE DIRECTOR NACIONAL DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACION
+Santiago, 12 de Agosto de 1991.- Hoy se decretó lo que sigue:
+Núm. 966.- Vistos: Lo dispuesto en los artículos N°s 73 y 75 de la Ley No. 18.834, sobre Estatuto Administrativo,
+Decreto:
