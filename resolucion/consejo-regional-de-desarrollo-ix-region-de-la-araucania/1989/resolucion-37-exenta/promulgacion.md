@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la Municipalidad de Victoria y archívese.- Alejandro González Samohod, Brigadier General, Intendente Regional, Presidente Corede IX Región de la Araucanía.- Eduardo Portilla Rodríguez, Secretario Ejecutivo Corede IX Región.
