@@ -1,0 +1,1 @@
+Se resuelve: Incorpórase a las Notas Explicativas del Arancel Aduanero la actualización No. 39 emitida por el Consejo de Cooperación Aduanera de Bruselas, conforme a las traducciones efectuadas por las autoridades de España.
