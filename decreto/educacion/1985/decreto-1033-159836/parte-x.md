@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar desde el 09 de Octubre de 1985 y por el término de dos años, a doña Leslie Cooper Allan, Director Subrogante de la División de Comunicación Social, para que en representación del Ejecutivo integre el Consejo Nacional de Televisión y, en calidad de subrogante, desde la misma fecha y por igual período, D. José Vicente León Celsi.
