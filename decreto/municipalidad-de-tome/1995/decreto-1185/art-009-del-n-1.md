@@ -1,0 +1,1 @@
+Artículo 9°: Sin embargo cuando los permisos sean solicitados por ESSBIO o SERVIU Regional, estos servicios pagarán el 50% del valor total de los derechos calculados, sin perjuicio de las rebajas o exenciones que contemplen otras disposiciones legales para ciertos tipos de obras.

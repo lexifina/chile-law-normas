@@ -1,0 +1,1 @@
+Artículo 15°: Para la rotura de los pavimentos, cuando no existan juntas de dilatación ni sean paños completos se deberá utilizar maquinaria de corte y demolición para evitar fracturas y no debilitar los paños de pavimento próximos.
