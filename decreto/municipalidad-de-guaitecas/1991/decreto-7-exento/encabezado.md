@@ -1,0 +1,4 @@
+MUNICIPALIDAD DE GUAITECAS APRUEBA ORDENANZA MUNICIPAL LOCAL, POR CONCEPTO DE DERECHOS MUNICIPALES, CONCESIONES O PERMISOS
+Núm. 7/D/1 exento.- Pto. Melinka, Enero 15 de 1991.- Vistos: Lo establecido en el Art. 43 y demás pertinentes del Decreto Ley No. 3.063 de 1979, sobre Rentas Municipales; la sesión del Consejo de Desarrollo Comunal de Guaitecas, de fecha 09.01.91; y en uso de las facultades que me confiere la Ley No. 18.695/88, Orgánica Constitucional de Municipalidades de la República; y Teniendo presente: La necesidad de actualizar los Derechos Municipales determinados en las Ordenanzas No. 4 y 104 D/4, sobre Derechos Municipales por Concesiones, Permisos y Servicios.
+Decreto:
+Apruébase la siguiente Ordenanza Local por concepto de Derechos Municipales, Concesiones o Permisos otorgados por la I. Municipalidad de Guaitecas:
