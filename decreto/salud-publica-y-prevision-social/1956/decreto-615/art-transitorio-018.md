@@ -1,0 +1,1 @@
+Artículo 18° Las pensiones de invalidez y de vejez, concedidas con anterioridad a la vigencia de la ley 10.383, estarán afectas también a la imposición del 5% y serán reajustadas y aumentadas en la forma y condiciones indicadas en el artículo anterior.

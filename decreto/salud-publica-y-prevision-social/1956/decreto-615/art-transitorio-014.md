@@ -1,0 +1,1 @@
+Artículo 14° Las pensiones de vejez e invalidez concedidas desde la vigencia de la ley 10.383 y que sean inferiores a la suma de un mil pesos mensuales, serán elevadas a esta suma sin más trámite a contar de la fecha inicial de estas pensiones.
