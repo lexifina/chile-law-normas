@@ -1,0 +1,3 @@
+DECLARA CONSULTORIOS PERIFERICOS A UNIDADES MEDICO - DENTALES DEL SERVICIO DE BIENESTAR M.O.P. Y FIJA PORCENTAJES DE ASIGNACION DE ESTIMULO
+Núm. 192.- Santiago, 18 de Agosto de 1988.- Visto: Lo dispuesto en el Art. 9, letra b), de la Ley No. 15.076, cuyo texto fue refundido, coordinado y sistematizado, por el DS No. 252, de 1976, en el DS No. 110, de 1963, ambos del Ministerio de Salud; lo establecido en el Art. 28°, del DL No. 1.056, de 1975: en el Art. 2°. del DFL No. 68, de 1960 y las facultades que me confiere el decreto M.O.P. No. 294, de 1984, que fija el texto actualizado de la Ley No. 15.840, de 1964,
+Decreto:
