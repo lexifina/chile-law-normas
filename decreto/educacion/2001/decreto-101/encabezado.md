@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 27, DE 1998
+Núm. 101.- Santiago, 5 de marzo de 2001.- Considerando:
+Que la Ley Nº 19.702, de Presupuesto del Sector Público para el año 2001, consigna en la Partida 09, Capítulo 01, Programa 02 de Extensión de la Jornada Escolar, Item 33-132, fondos para el fortalecimiento a la formación Inicial de Docentes.
+Que, la glosa respectiva contempla recursos para financiar la ejecución de proyectos de mejoramiento de la formación de estudiantes de carreras conducentes a la obtención de un título de profesional de la educación en sus distintas especialidades, niveles y menciones, de acuerdo a lo establecido en el decreto supremo Nº 27, de 1998 de Educación, y sus modificaciones, y los convenios celebrados entre esa Secretaría de Estado y las instituciones de educación superior participantes en este programa.
+Que, con el propósito de cumplir con los fines y objetivos que demanda el Programa de Fortalecimiento de la Formación Inicial de Docentes, para el evento de situaciones que hacen necesaria la contratación directa para la continuación de proyectos ya iniciados, es preciso modificar el decreto Nº 27 de 1998 de Educación.
+Visto: Lo dispuesto en la Ley Nº 19.702 de Presupuestos del Sector Público para el año 2001, Glosa 06, partidas 09, Capítulo 01, Programa 02 de Extensión de la Jornada Escolar, Item 33-132, decreto supremo Nº 27 de 1998 del Ministerio de Educación, artículos 32º, Nº 8 y 35º de la Constitución Política de la República de Chile.
+D e c r e t o:
