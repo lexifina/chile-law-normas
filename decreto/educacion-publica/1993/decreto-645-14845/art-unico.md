@@ -1,0 +1,1 @@
+Artículo único: Amplíase la declaración de Monumento Histórico otorgada a la casa que fue del Sr. Mauricio Braun Menéndez, ubicada en calle Magallanes N° 949 de la ciudad de Punta Arenas, mediante decreto supremo de Educación N° 9 de 1974, al parque que forma parte del entorno de dicha casa.
