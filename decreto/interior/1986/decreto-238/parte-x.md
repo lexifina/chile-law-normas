@@ -1,0 +1,1 @@
+Otórgase el patrocinio del Gobierno a la Exposición Industrial del Norte, EXPOIN'86, organizada por la Asociación de Industriales de Antofagasta Asociación Gremial y la Sociedad de Fomento Fabril - Federación Gremial, que se efectuará en la ciudad de Antofagasta entre los días 5 y 14 de Diciembre de 1986, ambas fechas inclusive.
