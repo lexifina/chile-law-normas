@@ -1,0 +1,1 @@
+Artículo transitorio.- Los actuales Tasadores de Alhajas podrán optar a los "Cursos de Formación Técnica de Tasadores en los rubros de Ropa, Objetos Varios y Muebles" y su selección podrá efectuarse de acuerdo con las normas establecidas en el inciso 2º del artículo 6º de este decreto.
