@@ -1,0 +1,1 @@
+Artículo quinto: La pensión de gracia que se concede a los menores Karina Denise Luna Cortés, Raúl Eduardo Luna Cortés, Tamara del Pilar Luna Cortés y Pablo Andrés Luna Cortés, se pagarán hasta los 18 o 23 años, siendo requisito indispensable para su cobro que al comienzo de cada año lectivo acredite ser alumno regular de un plantel educacional.
