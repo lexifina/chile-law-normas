@@ -1,0 +1,3 @@
+AGREGA LETRA c) AL ARTICULO 5° DE LA LEY 12.851, DE 6 DE FEBRERO DE 1958, QUE CREO LOS COLEGIOS DE INGENIEROS Y DE TECNICOS.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
