@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don Juan de Dios López, con domicilio comercial en calle Juan Todesco No. 189, Chaitén, X Región.
