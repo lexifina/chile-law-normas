@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Los Aromos de Santiago", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 15 de enero y 17 de mayo de 1990, otorgadas ante los Notario Público de Santiago, don Andrés Rubio Flores y don Martín Vásquez Cordero, suplente del anterior, respectivamente.
