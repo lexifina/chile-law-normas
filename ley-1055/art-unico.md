@@ -1,0 +1,1 @@
+Artículo único. Las Municipalidades que no hubieren nombrado en el presente año las comisiones avaluadoras podrán cobrar la contribucion sobre haberes en la misma forma que lo hubieren hecho en el año próximo pasado.
