@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Programa Terapéutico-Educativo ''Proyecto Ser'' la cual podrá usar indistintamente el nombre de ''O.N.G. Proyecto Ser'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 13.040/98, con fecha 16 de octubre de 1998, otorgado ante el Notario Público de Santiago, don Patricio Zaldívar Mackenna.
