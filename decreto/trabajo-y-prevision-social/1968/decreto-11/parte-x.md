@@ -1,0 +1,3 @@
+Introdúcese la siguiente modificación al Reglamento General del Préstamos Hipotecarios para las Instituciones de Previsión, aprobado por decreto N° 148, de 1963, de este Ministerio y modificado, entre otros, por el decreto N° 308, de 1965, también de esta Secretaría de Estado.
+Reemplázase el N° 6 de la letra b) del artículo 5º por el siguiente:
+"Al solicitante que, él o su cónyuge, sea copropietario de una vivienda en comunidad con terceros, siempre que ninguno de ellos sea o haya sido deudor hipotecario por saldo de precio o por préstamos concedido para edificación o adquisición de casa habitación o predio agrícola por intermedio de cualquier institución de previsión o de la Corporación de la Vivienda".
