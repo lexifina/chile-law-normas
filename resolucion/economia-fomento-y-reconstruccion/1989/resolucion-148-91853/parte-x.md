@@ -1,0 +1,2 @@
+1) Autorízase la existencia legal de la "Cooperativa de Ahorro y Crédito Pacificoop Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2) Apruébanse los estatutos de la mencionada entidad, en que términos de que dan cuenta las escrituras públicas suscritas los días 14 de junio y 09 de agosto de 1989, ante el Notario Público de Santiago don Alvaro Bianchi Rosas, las que se encuentran anotadas en el Repertorio bajo los números 2.773 y 3.876, respectivamente.
