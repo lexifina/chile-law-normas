@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Corporación de Damas Argentinas en Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de octubre de 2000, 25 de octubre de 2002 y 22 de enero de 2003, otorgadas en las Notarías Públicas de Santiago, de doña Gladys Pizarro Pizarro, la primera y de don Raúl Undurraga Laso, la segunda y tercera.
