@@ -1,0 +1,2 @@
+Artículo único.- Los vehículos con patente otorgada en la República Argentina que presten servicios de transporte internacional terrestre de pasajeros, estarán exentos de efectuar las revisiones técnicas a que se refiere el Decreto Supremo No. 167 de 1984 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, siempre que cuenten con el Certificado de Habilitación o Revisión Técnica del país de origen, vigente.
+Derógase el decreto supremo No. 88/87 del Ministerio de Transportes y Telecomunicaciones, sin tramitar.
