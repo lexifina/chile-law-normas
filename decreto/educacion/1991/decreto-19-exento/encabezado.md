@@ -1,0 +1,3 @@
+DENOMINA COMO INDICA LAS BIBLIOTECAS PUBLICAS QUE SEÑALA, UBICADAS EN LA VII REGION DEL MAULE
+Núm. 19 exento.- Santiago 05 de Febrero de 1991.- Considerando: El interés del Supremo Gobierno por honrar la memoria de personas chilenas o extranjeras que hayan prestado valiosos servicios al país; y Visto: Lo dispuesto en el Decreto Ley No. 736, de 1974 Decretos Supremos de Educación N°s. 632, de 1983 y 760, de 1986; acuerdo de sesión de 02 de enero de 1991 de la Comisión a que se refiere el Decreto Ley No. 736, de 1974; Resolución No. 1.050, de 1980 de la Contraloría General de la República y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
