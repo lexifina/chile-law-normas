@@ -1,0 +1,1 @@
+Anótese y comuníquese el presente decreto a las Direcciones y Departamentos Municipales correspondientes, cúmplase y hecho, archívese.- Luis Gómez Muñoz, Alcalde (S).- Sonia Pérez Sepúlveda, Secretaria Municipal.
