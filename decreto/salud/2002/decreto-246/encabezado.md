@@ -1,0 +1,5 @@
+REGLAMENTO PARA LA FORMULACION DE PETICIONES, CRITICAS Y SUGERENCIAS POR PARTE DE LOS USUARIOS DEL HOSPITAL PADRE ALBERTO HURTADO
+Núm. 246.- Santiago, 14 de octubre de 2002.- Visto: Lo establecido en el artículo 6º de la Ley Nº 19.650, que perfecciona normas del área de la salud; en los artículos 4º y 6º del decreto ley Nº 2.763 de 1979; en el artículo 11º del decreto con fuerza de ley Nº 29 de 19 de diciembre de 2000, del Ministerio de Salud, en el artículo 32 Nº 8 de la Constitución Política de la República; y lo dispuesto en la resolución Nº 520 de 1996, de la Contraloría General de la República,
+Considerando: Que el conocimiento de las opiniones de los usuarios del Hospital Padre Alberto Hurtado tiene por finalidad última mejorar la gestión y la calidad de la atención por parte de las diversas unidades de dicho establecimiento, por lo cual éstas deben responder adecuadamente las peticiones, críticas y sugerencias presentadas responsablemente por la población usuaria,
+D e c r e t o
+Apruébase el siguiente Reglamento para la formulación de peticiones, críticas y sugerencias por parte de los usuarios del Hospital Padre Alberto Hurtado:
