@@ -1,0 +1,2 @@
+1.- Artículo 14: Exímase de la cancelación del permiso de edificación a todas las viviendas sociales, como los subsidios habitacionales rurales, progresivas PET, entorno, fondos solidarios concursables y en general a todas las viviendas sociales construidas con subsidios habitacionales, otorgados por el Estado o Municipalidad.
+2.- Dicha modificación a la ordenanza municipal comenzará a regir a partir de la publicación en el Diario Oficial.
