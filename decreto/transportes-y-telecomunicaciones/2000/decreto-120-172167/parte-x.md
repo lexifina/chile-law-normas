@@ -1,0 +1,2 @@
+Desígnase a contar de la fecha del presente decreto, como Director de la Empresa Portuaria San Antonio, a don Carlos Rubén González Márquez, RUT 2.658.148-6, por el tiempo que reste para completar el período por el cual fue nombrado el señor Gastón Pereira Massei cuya renuncia fue aceptada por el DS Nº 90/00 de este Ministerio.
+Por razones impostergables de buen servicio, la persona designada deberá asumir sus funciones, sin esperar la total tramitación del presente decreto.
