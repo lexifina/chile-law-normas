@@ -1,0 +1,4 @@
+LEY N.o 5,487
+RESTABLECE ANTIGUAS COMUNAS DE PLACILLA Y DE LA ESTRELLA EN LOS DEPARTAMENTOS DE SAN FEMANDO Y SANTA CRUZ, RESPECTIVAMENTE.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
