@@ -1,1 +1,0 @@
-Artículo 3°: Los actuales Directores, en representación de los afiliados, continuarán en sus funciones hasta la fecha de terminación de sus mandatos, en conformidad a lo establecido en el Decreto Supremo N° 268 de 30 de Noviembre de 1971, esto es, hasta el 16 de Julio de 1994.
