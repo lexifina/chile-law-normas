@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir durante el presente año hasta la suma de novecientos sesenta i cinco mil pesos ($ 965,000) en la inspeccion técnica, espropiaciones de terrenos, policía i otros gastos del ferrocarril lonjitudinal.
