@@ -1,0 +1,186 @@
+CAPITULO 5
+LOS DEMAS PRODUCTOS DE ORIGEN ANIMAL NO EXPRESADOS NI COMPRENDIDOS EN OTRAS PARTIDAS
+Notas.
+1. Este capítulo no comprende:
+a) los productos comestibles,
+excepto a sangre animal
+líquida o desecada y las
+tripas, vejigas y estómagos
+de animales, enteros o en
+trozos;
+b) los cueros, pieles y
+peletería, excepto
+los productos de la
+partida 05.05 y los
+recortes y desechos
+similares de pieles sin
+curtir de la partida
+05.11 (capítulos 41 6 43);
+c) las materias primas
+textiles de origen
+animal, excepto la crin y
+los desperdicios de crin
+(sección XI);
+d) las cabezas preparadas para
+artículos de cepillería
+(p. 96.03).
+2. En la partida 05.01, se
+considera cabello en bruto,
+incluso a los cabellos
+extendidos longitudinalmente
+paro sin colocar en el mismo
+sentido.
+3. En la Nomenclatura se considera
+marfil la materia de las
+defensas de elefante, morsa
+narval, jabalí, rinoceronte,
+así como los dientes de todos
+los animales.
+4. En la Nomenclatura se
+considera crin, tanto
+el pelo de la crin como el
+de la cola de los
+équidos o de los bóvidos.
+05.01 0501.00 CABELLO EN BRUTO,
+INCLUSO LAVADO O
+DESGRASADO;
+DESPERDICIOS DE
+CABELLO. KB 15 KN-06
+05.02 CERDAS DE JABALI O
+DE CERDO; PELO DE
+TEJON Y DEMAS PELOS
+DE CEPILLERIA;
+DESPERDICIOS DE
+DICHAS CERDAS O PELOS.
+0502.10 - Cerdas de jabalí
+o de cerdo y sus
+desperdicios. KB 15 KN-06
+0502.90 - Los demás. KB 15 KN-06
+05.03 0503.00 CRIN Y SUS
+DESPERDICIOS,
+INCLUSO EN
+CAPAS CON SOPORTE
+O SIN EL. KB 15 KN-06
+05.04 0504.00 TRIPAS, VEJIGAS Y
+ESTOMAGOS DE
+ANIMALES, EXCEPTO
+LOS DE PESCADO,
+ENTEROS O EN
+TROZOS. KB 15 KN-06
+05.05 PIELES Y OTRAS
+PARTES DE AVES, CON
+LAS PLUMAS O CON
+EL PLUMON, PLUMAS
+Y PARTES DE PLUMAS
+(INCLUSO RECORTADAS)
+Y PLUMON, EN BRUTO
+O SIMPLEMENTE
+LIMPIADOS,
+DESINFECTADOS O
+PREPARADOS
+PARA SU CONSERVACION;
+POLVO Y
+DESPERDICIOS DE
+PLUMAS O DE PARTES
+DE PLUMAS.
+0505.10 - Plumas de las
+utilizadas para
+relleno; plumón. KB 15 KN-06
+0505.90 - Los demás. KB 15 KN-06
+05.06 HUESOS Y NUCLEOS
+CORNEOS, EN BRUTO,
+DESGRASADOS,
+SIMPLEMENTE PREPARADOS
+(PERO SIN CORTAR EN
+FORMA DETERMINADA),
+ACIDULADOS O
+DESGELATIMIZADOS;
+POLVO Y
+DESPERDICIOS DE
+ESTAS MATERIAS.
+0506.10 - Oseína y huesos
+acidulados. KB 15 KN-06
+0506.90 - Los demás. KB 15 KB-06
+05.07 MARFIL, CONCHA DE
+TORTUGA, BALLENAS
+DE MAMIFEROS MARINOS
+(INCLUIDAS LAS
+BARBAS), CUERNOS,
+ASTAS, CASCOS,
+PEZUÑAS, UÑAS,
+GARRAS Y PICOS, EN
+BRUTO O SIMPLEMENTE
+PREPARADOS, PERO
+SIN CORTAR EN
+FORMA DETERMINADA;
+POLVO Y
+DESPERDICIOS DE
+ESTAS MATERIAS.
+0507.10 - Marfil; y
+desperdicios de
+marfil. KB 15 KN-06
+0507 - Los demás KB 15 KN-06
+05.08 0508.00 CORAL Y MATERIAS
+SIMILARES, EN
+BRUTO O SIMPLEMENTE
+PREPARADOS PERO SIN
+OTRO TRABAJO;
+VALVAS Y
+CAPARAZONES, DE
+MOLUSCOS, CRUSTACEOS
+O EQUINODERMOS, Y
+JIBIONES EN BRUTO
+O SIMPLEMENTE
+PREPARADOS PERO
+SIN CORTAR EN
+FORMA DETERMINADA,
+SUS POLVOS Y
+DESPERDICIOS. KB 15 KN-06
+05.09 0509.00 ESPONJAS NATURALES
+DE ORIGEN ANIMAL KB 15 KN-06
+05.10 0510.00 AMBAR GRIS,
+CASTOREO, ALGALIA
+Y ALMIZCLE;
+CANTARIDAS; BILIS,
+INCLUSO DESECADA;
+GLANDULAS Y
+DEMAS SUSTANCIAS
+DE ORIGEN ANIMAL
+UTILIZADAS PARA LA
+PREPARACION DE
+PRODUCTOS
+FARMACEUTICOS,
+FRESCAS,
+REFRIGERADAS,
+CONGELADAS O
+CONSERVADAS
+PROVISIONALMENTE
+DE OTRA FORMA. KB 15 KN-06
+05.11 PRODUCTOS DE
+ORIGEN ANIMAL DE
+EXPRESADOS NI
+COMPRENDIDOS EN
+OTRAS PARTIDAS;
+ANIMALES MUERTOS
+DE LOS CAPITULOS 1
+O 3, IMPROPIOS
+PARA LA
+ALIMENTACION
+HUMANA.
+0511.10 - SEMEN DE BOVINO. KB 15 KN-06
+- Los demás:
+0511.91 - Productos de
+pescado o de
+crustáceos,
+moluscos u otros
+invertebrados
+acuáticos;
+animales muertos
+del capítulo 3.
+0511.9110 - Nuevas y Lechas
+de Pescado KB 15 KN-06
+0511.9190 - Los demás KB 15 KN-06
+0511.99 - Los demás.
+0511.9910 - Semen de otros
+animales KB 15 KN-06
+0511.9990 - Los demás KB 15 KN-06
