@@ -1,0 +1,1 @@
+ARTICULO 22.- Los perfiles geométricos viales, así como el ancho de su o sus calzadas, el diseño de sus empalmes, cruces, etc., serán definidos en los respectivos proyectos o estudios de vialidad, según corresponda.
