@@ -1,1 +1,4 @@
-(sin texto)
+ESCUELAS.
+Santiago, Julio 12 de 1832.
+En 14 de setiembre de 1830, decretó el Congreso de plenipotenciarios la devolucion de las temporalidades a los Regulares, con la condicion precisa de que se estableciese en cada Convento una escuela de primeras letras, conforme al plan jeneral que diese el Ejecutivo. El deseo de jeneralizar la instruccion en todos los pueblos de la República hasta hacerla estensiva a los habitantes de los campos; la esperanza de uniformarla, como el resorte mas eficaz de lograr la conformidad de opiniones y sentimientos, la union y fraternidad entre los ciudadanos de un mismo Estado, base primordial del órden y de la felicidad pública, ha demorado el cumplimiento de aquella disposicion, y hecho vacilar al Gobierno en la eleccion de los medios de llevar al cabo su proyecto; pero convencido al fin de que ni los fondos municipales, ni los del Erario nacional alcanzan a sufragar estos gastos, ha acordado, que, interin se mejoran las circunstancias y se proporcionan arbitrios para proveer a estas necesidades, se observe como plan jeneral el siguiente:
+DECRETO.
