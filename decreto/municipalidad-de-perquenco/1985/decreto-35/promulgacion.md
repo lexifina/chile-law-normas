@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, transcríbase a los niveles superiores, a los Departamentos pertinentes y archívese.- René Caminondo Vidal, Alcalde de la comuna.- Alejandro Pacheco Valdés, Secretario Municipal.
