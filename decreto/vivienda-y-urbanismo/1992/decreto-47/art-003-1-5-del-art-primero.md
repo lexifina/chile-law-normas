@@ -1,9 +1,5 @@
-Artículo 3.1.5. Cuando se proyecte incrementar la densidad de ocupación del suelo mediante la ejecución de una obra de edificación nueva o de ampliación de una existente, originando crecimiento urbano por densificación, y, previa calificación del Director de Obras Municipales, fuere necesario reforzar la urbanización periférica existente, para satisfacer los requerimientos de la nueva densidad propuesta, deberán acompañarse los siguientes antecedentes:
-1. Solicitud de permiso de ampliación de la capacidad de las obras de urbanización, firmada por el propietario del terreno afecto y los profesionales competentes.
-2. Declaración jurada del propietario de ser titular del dominio del predio.
-3. Certificado de informaciones previas.
-4. Memoria explicativa que deberá contener los antecedentes esenciales que permitan tener una visión global del proyecto de edificación que se pretende desarrollar y su impacto sobre la urbanización existente por el aumento de la densidad prevista, cuando el Director de Obras Municipales lo exija por escrito.
-5. Plano de ubicación del terreno a escala no inferior a 1:1.000, con indicación de las vías o espacios de uso público existentes en su proximidad y de otros elementos referenciales relevantes que faciliten su identificación, pudiéndose incorporar en el anteproyecto de edificación o ampliación.
-6. plano de anteproyecto de la edificación o ampliación, cuando corresponda, debidamente aprobado por el Director de Obras Municipales.
-7. Planos con los proyectos de reforzamiento de la urbanización existente, debidamente firmados por los profesionales competentes, correspondientes a redes de agua potable y alcantarillado de aguas servidas y aguas lluvias cuando corresponda, redes de electrificación, alumbrado público, y de gas; redes de telecomunicaciones, cuando corresponda; de pavimentación y sus obras complementarias; de las plantaciones y obras de ornato; y de obras de defensa del terreno, cuando corresponda.
-Deberán adjuntarse sus memorias explicativas y especificaciones técnicas.
+Artículo 3.1.5. El legajo de antecedentes anexo a la solicitud de permiso de loteo y de ejecución de obras de urbanización estará constituido por los siguientes documentos:
+1. Los antecedentes señalados en el artículo 3.1.4., con excepción de los correspondientes al número 5, o anteproyecto de loteo aprobado.
+2. Plano de loteo con las características del número 5 del artículo 3.1.4.
+3. Planos de los proyectos de urbanización, debidamente firmados por los profesionales competentes, correspondientes a redes de agua potable y alcantarillado de aguas servidas y aguas lluvia, cuando corresponda; redes de electrificación, alumbrado público, de gas, de telecomunicaciones, cuando corresponda; de pavimentación y sus obras complementarias; de las plantaciones y obras de ornato, y obras de defensa del terreno, cuando corresponda.
+Deberán adjuntarse sus memorias explicativas y sus especificaciones técnicas.

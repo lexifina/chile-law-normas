@@ -1,0 +1,1 @@
+Artículo 1.2.12. La responsabilidad civil a que se refieren los artículos precedentes de este capítulo, tratándose de personas jurídicas que se hayan disuelto, se hará efectiva respecto de quienes eran sus representantes legales a la fecha de celebración del contrato.
