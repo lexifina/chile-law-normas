@@ -1,0 +1,4 @@
+LEY NUM. 14,464
+CONCEDE PENSION, POR GRACIA, A DOÑA MARIA RAQUEL PIZARRO VIUDA DE CORTES Y A SUS HIJOS MENORES ALBERTO Y JORGE CORTES PIZARRO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
