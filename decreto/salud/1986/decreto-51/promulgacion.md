@@ -1,0 +1,1 @@
+- Fernando Symon Torres, Subsecretario de Salud subrogante.
