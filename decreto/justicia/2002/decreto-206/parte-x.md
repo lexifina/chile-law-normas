@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Pueblo de Dios Unido", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de diciembre de 2000 y 11 de septiembre de 2001, ambas otorgadas ante el Notario Público de Concepción, don Mario Patricio Aburto Contardo.
