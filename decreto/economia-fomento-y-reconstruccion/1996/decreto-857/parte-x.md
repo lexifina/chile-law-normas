@@ -1,0 +1,1 @@
+Reemplázase en el artículo 1º del Decreto Supremo Nº 42, de 1985, del Ministerio de Economía, Fomento y Reconstrucción, cuyo texto fue sustituido por la letra A. del Decreto Supremo Nº 674, de 1994, del mismo Ministerio, la cantidad de "US$100.000.000.-" por "US$80.000.000".
