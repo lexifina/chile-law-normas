@@ -1,0 +1,6 @@
+# Ley 17.032: AUTORIZA AL CLUB HIPICO DE SANTIAGO, AL HIPODROMO CHILE Y AL VALPARAISO SPORTING CLUB PARA REALIZAR, CADA UNO DE ELLOS, DOS REUNIONES EXTRAORDINARIAS DE CARRERAS EN LAS FECHAS QUE INDICA, CON EL OBJETO DE OTORGAR RECURSOS A LA FEDERACION ECUESTRE DE CHILE PARA LA REALIZACION DEL CAMPEONATO HIPICO INTERCONTINENTAL DE LAS AMERICAS DESTINA EL PRODUCTO DE ESTA LEY A LOS FINES QUE SEÑALA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28762&idVersion=1968-11-26>
+- Date: 1968-11-26 (LeyChile (BCN), versión «Única» vigente desde el 26 de noviembre de 1968 (1968-11-26); publicada en el Diario Oficial el 26 de noviembre de 1968, promulgada el 23 de noviembre de 1968)
+- Text layer: html
+- Units: 3
