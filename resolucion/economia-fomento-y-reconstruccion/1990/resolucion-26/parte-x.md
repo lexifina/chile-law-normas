@@ -1,0 +1,1 @@
+Desígnase a don Lee Ward Catwell (R.U.N. 4.172.970-8) como representante del Ministerio de Economía, Fomento y Reconstrucción en la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, creada por el artículo II de la ley 18.525; y en el carácter de Subrogante a doña Ana María Vallina Hernández (R.U.N. 6.848.912-1).
