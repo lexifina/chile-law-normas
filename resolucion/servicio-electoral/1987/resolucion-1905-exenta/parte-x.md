@@ -1,0 +1,2 @@
+1°.- Créanse en las Circunscripciones de Bellavista, Trinidad y San José de la Estrella, de la Comuna de La Florida, a partir del día 01 de Diciembre de 1987, tres Juntas Inscriptoras una en cada Circunscripción, de carácter transitorio y hasta el día 31 de Diciembre de 1988; éstas tendrán idéntico territorio jurisdiccional a las actuales existentes.
+2°.- Las Juntas transitorias que se crean atenderán la inscripción en los Registros Electorales de Mujeres, en tanto que la de Varones serán efectuadas por las Juntas Inscriptoras actuales.
