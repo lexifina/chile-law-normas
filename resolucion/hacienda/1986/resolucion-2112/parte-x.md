@@ -1,0 +1,1 @@
+1. Modifíquese el numeral III de la Resolución N° 1.270 del 10 de Abril de 1986, en el sentido que las instrucciones contenidas en los numerales 1, 8 y 10 entrarán en vigencia el 1° de Septiembre del año en curso.
