@@ -1,0 +1,1 @@
+Artículo 12.- Si a la fecha de ejecución total del proyecto el establecimiento educacional contara con recursos provenientes de las donaciones destinadas a su cumplimiento, deberá obligadamente constituir la Comisión de Confianza referida en el inciso cuarto del artículo 6°.
