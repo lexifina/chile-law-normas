@@ -1,0 +1,2 @@
+ESTABLECE MENCIONES DE LA CERTIFICACION PARA LA CREDENCIAL DE SALUD E INSTRUCCIONES PARA SU PRESENTACION Núm. 1.046 exenta.- Santiago, 9 de Octubre de 1995.- Visto: Lo solicitado por el Fondo Nacional de Salud por Ord. N° 2F.1/3.174, de 1995, lo dispuesto en los artículos 4° del decreto ley N° 2.763, de 1979 y 6° del decreto supremo N° 395, de 1980, del Ministerio de Salud; en el artículo 32 de la Ley N° 18.469 y 13° del decreto supremo N° 369, de 1985, del Ministerio de Salud, dicto la siguiente
+R e s o l u c i ó n:
