@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación del Ministerio Evangélico Internacional Nueva Esperanza", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de diciembre de 2001 y 3 de abril de 2003, otorgadas en la Notaría Pública de Concepción, de don Juan Espinosa Bancalari.
