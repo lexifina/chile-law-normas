@@ -1,0 +1,1 @@
+Artículo 2°.- Los alumnos de la Academia Superior de Ciencias Pedagógicas de Santiago conservarán igual calidad respecto de la Universidad Metropolitana de Ciencias de la Educación, sin perjuicio de quedar sometidos a las normas que establezcan sus estatutos y reglamentos.
