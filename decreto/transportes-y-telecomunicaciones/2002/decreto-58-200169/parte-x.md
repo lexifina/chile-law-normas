@@ -1,0 +1,1 @@
+Modifícase el artículo 3º numeral 14 del decreto supremo Nº 122 de 1991, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en el sentido de agregar en el párrafo segundo después de suprimir el punto aparte (.) la siguiente frase: "y la luz que proyecten debe ser blanca".
