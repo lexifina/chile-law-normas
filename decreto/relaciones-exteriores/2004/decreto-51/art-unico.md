@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Cooperación Ambiental entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América, suscrito el 17 de junio de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
