@@ -1,0 +1,1 @@
+Anótese, tómese razón, publíquese, comuníquese e inscríbase.- Armando Arancibia Calderón, Intendente Regional Gobierno Regional de Atacama.- Mario Pedro Chassignolle Reyes, Abogado Gobierno Regional de Atacama.
