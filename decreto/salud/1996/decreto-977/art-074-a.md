@@ -1,0 +1,1 @@
+Artículo 74.a.- Los puestos, casetas y carros destinados al expendio de carnes, productos cárneos, pescados, mariscos y productos de la pesca, emplazados en las ferias, deberán contar con lavamanos, sistemas de refrigeración eléctricos y conexión a la red de agua potable y desagüe de alcantarillado.
