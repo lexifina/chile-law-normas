@@ -1,0 +1,3 @@
+MODIFICA EL INCISO 1° DEL ARTICULO UNICO DE LA LEY 14.311, DE 30 DE NOVIEMBRE DE 1960, QUE CONCEDIO PENSION DE MONTEPIO A DOÑA EMMA E. VIDELA VIUDA DE CASTILLO.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
