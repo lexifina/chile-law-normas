@@ -1,0 +1,1 @@
+Por decreto exento Nº609, de fecha 05 de julio de 2002, del Ministerio de Educación, se reemplaza a contar de agosto del año 2002, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Iprosec, que fueran aprobadas por decreto exento Nº288 del 8 de junio de 1993.
