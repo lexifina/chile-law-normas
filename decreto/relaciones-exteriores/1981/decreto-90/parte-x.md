@@ -1,0 +1,3 @@
+1.- Apruébanse las ocho Recomendaciones adoptadas en la Décima Reunión Consultiva del Tratado Antártico, celebrado en Washington D.C. entre el 17 de Septiembre y el 5 de Octubre de 1979, y las Recomendaciones N°s. 4 y 9, adoptadas en la Séptima Reunión Consultiva del Tratado Antártico celebrada en Nueva Zelandia, entre el 30 de Octubre y el 10 de Noviembre de 1972.
+2.- Que el Ministerio de Relaciones Exteriores comunicará esta aprobación al Gobierno depositario del Tratado Antártico y a las demás partes consultivas.
+3.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de las Recomendaciones a que se refiere el número 1.- del presente decreto.
