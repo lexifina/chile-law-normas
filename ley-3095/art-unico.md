@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de treina i seis mil cuatrocientos pesos ($ 36,400) en pagar los servicios de catorce profesores de medicina que han atendido a los enfermos del Hospital de San Vicente de Paul durante los años 1914 i 1915.
