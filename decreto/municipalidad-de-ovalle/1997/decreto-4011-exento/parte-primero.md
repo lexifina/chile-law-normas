@@ -1,0 +1,1 @@
+Primero: Las calles o pasajes ciegos, esto es, que sólo acceden a una vía, podrán cerrarse por los propietarios de los inmuebles, conforme al proyecto de cierro que apruebe la Dirección de Obras Municipales.
