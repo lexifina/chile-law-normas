@@ -1,0 +1,1 @@
+Modifíquese y amplíese la siguiente ''Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios'', las que regirán a partir de la fecha de publicación en el Diario Oficial de la República.
