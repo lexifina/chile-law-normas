@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Educacional, Cultural y Social Dr. Luis Reuss Berndt'', con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de enero, 6 de junio y 14 de septiembre de 2000, otorgadas en la Notaría Pública de San Antonio, de doña Ximena Ricci Díaz.
