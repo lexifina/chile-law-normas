@@ -1,0 +1,1 @@
+Modifícase el punto Nº 3 de la resolución O-Nº 136, de fecha 16 de abril de 2001, en el sentido que el funcionamiento en período ordinario de la Junta Inscriptora Maipú Poniente corresponderá a los siete primeros días hábiles de cada mes.
