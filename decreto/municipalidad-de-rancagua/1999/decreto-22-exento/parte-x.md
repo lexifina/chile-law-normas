@@ -1,0 +1,2 @@
+Modifícase la Ordenanza Municipal para el Comercio en la Vía Pública, contenida en el decreto exento Nº 8, de fecha 6 de enero de 1993, y modificada mediante los decretos exentos números 1.474, de fecha 26 de julio de 1996; 83 y 2.095, de fecha 10 de enero y 5 de noviembre de 1997, en el siguiente sentido:
+a) En su artículo 3º, inclúyase dentro de la prohibición de este artículo a la Alameda del Libertador Bernardo O'Higgins, entre las calles Del Estado y Bueras, ambas aceras.
