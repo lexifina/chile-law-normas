@@ -1,0 +1,1 @@
+Artículo segundo: Sustitúyese, en los artículos 10°, 34° y 39° letras c) y d) del Reglamento de Tasas y Derechos Aeronáuticos, las expresiones "Registro de Matrícula de Aeronaves", "Registro Nacional de Matrículas" y "Registro Nacional de Matrículas de Aeronaves" por "Registro Nacional de Aeronaves".
