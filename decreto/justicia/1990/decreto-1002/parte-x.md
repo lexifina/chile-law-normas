@@ -1,0 +1,1 @@
+No ha lugar a la aprobación del acuerdo de modificar los estatutos y disolución de la personalidad jurídica solicitado por la fundación "Premio Doctor J. Luis Aguilar", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, reducido a escritura pública con fecha 21 de junio de 1989 ante el Notario Público de Santiago, don Sergio Rodríguez Garcés.
