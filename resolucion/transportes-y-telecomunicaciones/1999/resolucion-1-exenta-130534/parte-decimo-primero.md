@@ -1,0 +1,1 @@
+Décimo Primero. Delégase en el Jefe de la División Fiscalización la facultad de efectuar la liquidación de las multas ordenada por el Ministro de Transportes y Telecomunicaciones dentro del proceso de cargos a que se refiere el artículo 36A de la ley Nº 18.168.

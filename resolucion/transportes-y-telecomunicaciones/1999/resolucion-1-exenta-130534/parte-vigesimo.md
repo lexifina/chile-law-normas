@@ -1,0 +1,1 @@
+Vigésimo. Delégase en quien se desempeñe a cargo del material bibliográfico y documentación del Servicio, la facultad de visar, suscribir o autorizar los documentos concernientes a suscripciones a diarios, revistas y publicaciones, solicitadas por las jefaturas autorizadas para ese efecto.
