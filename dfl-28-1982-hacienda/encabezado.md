@@ -1,0 +1,2 @@
+MODIFICA PLANTAS DE LAS MUNICIPALIDADES QUE INDICA D.F.L. N° 28.- Santiago, 21 de Junio de 1982.- Visto: Lo dispuesto en el artículo 32° N° 3 de la Constitución Política del Estado, del año 1980 y la facultad que me otorga el artículo 27° del decreto ley N° 3.551, de 1981 prorrogado por el artículo 23° de la Ley N° 18.073, y el traspaso de funcionarios a las Municipalidades en virtud de lo ordenado por el DFL. N° 178, de 1981.
+Decreto con fuerza de ley:
