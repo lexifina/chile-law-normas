@@ -1,0 +1,1 @@
+Artículo 13º.- Todos los terminales de buses y/o colectivos deberán disponer de receptáculos para basura de las características señaladas en el Capítulo IV y mantener barrido y aseado el sector correspondiente.
