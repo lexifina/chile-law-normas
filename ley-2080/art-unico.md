@@ -1,0 +1,1 @@
+Artículo único.- La planta de oficiales jenerales, de oficiales superiores, de capitanes i de oficiales subalternos del Ejército constará de cuatro jenerales de division, ocho jenerales de brigada, veinte coroneles, cuarenta tenientes-coroneles, ochenta mayores, doscientos capitanes, doscientos cincuenta tenientes primeros i doscientos tenientes segundos.
