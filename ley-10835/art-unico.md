@@ -1,0 +1,1 @@
+"Artículo único. Reemplázase en el artículo 1.o de la ley N° 10,296, de 10 de Junio de 1952, que autorizó un empréstito para la Municipalidad de Calbuco, la expresión "8 oó" por la siguiente: "10 oó".
