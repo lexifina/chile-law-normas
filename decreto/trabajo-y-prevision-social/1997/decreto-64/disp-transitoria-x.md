@@ -1,0 +1,1 @@
+Artículo transitorio.- Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo, conforme a lo dispuesto por el artículo 4, serán elegidos dentro del plazo de 60 días contados desde la fecha de publicación del presente Reglamento y asumirán a contar del 1º del mes siguiente a aquel en que se realice la votación.
