@@ -1,0 +1,1 @@
+Modifícase la Ordenanza para Determinar Tarifas de Retiro de la Basura Domiciliaria, Cobro y Exenciones, en su artículo 26 inciso segundo, en el sentido que se disminuya la cantidad de litros, del volumen por extracción usual del retiro de basuras domiciliarias a 60 litros.
