@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL DE HISTORIA AÑO 1986, A DON ROLANDO MELLAFE ROJAS
+Núm. 996.- Santiago, 26 de Agosto de 1986.- Visto: Lo dispuesto en la letra b) del artículo 8° y el artículo 11, ambos del Decreto Ley N° 681, de 1974 y Decreto Ley N° 2.396, de 1978, la Ley N° 18.473, de 1985, el Decreto Supremo N° 3.160, de 1979, del Ministerio de Educación Pública; las Resoluciones N° 600, de 1977 y 1.050, de 1980, ambas de la Contraloría General de la República; el acuerdo de la Sesión del 13 de agosto de 1986 del Jurado para otorgar el Premio Nacional de Historia 1986; y los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
