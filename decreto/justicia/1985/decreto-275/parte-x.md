@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Fuerzas de Orden en Retiro Carahue", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de Diciembre de 1682 y 21 de Octubre de 1983, otorgadas ante los Notarios Públicos de Carahue, don Mario Peña Villarroel suplente de don Pedro Aruta Cunazza y don Carlos Gómez Oyarzún, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
