@@ -1,0 +1,1 @@
+Artículo transitorio.- No será aplicable el requisito que se establece en este decreto a las personas que a la fecha de su vigencia reúnan las exigencias que contemplaba hasta ese momento el artículo que se modifica, y hubieren presentado la solicitud para rendir examen y demás documentos a que se refiere el artículo 68 del decreto N° 466 de 1984, del Ministerio de Salud.
