@@ -1,1 +1,0 @@
-Apruébanse, para su aplicación por los Servicios de Vivienda y Urbanización, las Bases Generales Reglamentarias para Contratación de Obras por el Sistema de Obra Vendida, cuyo texto se entenderá formar parte integrante del presente decreto.
