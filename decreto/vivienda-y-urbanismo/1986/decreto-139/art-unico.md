@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 28 de Abril de 1987, inclusive, la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, en el área definida en el Decreto Alcaldicio No. 215, de 29 de Abril de 1986, de la I. Municipalidad de Providencia.
