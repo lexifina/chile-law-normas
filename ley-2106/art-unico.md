@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para que con cargo a la lei número 1,835, de 12 de febrero de 1906, i con sujecion a sus disposiciones, contrate en licitacion pública i a precio alzado los alcantarillados de las ciudades de la República que tengan mas de diez mil habitantes.
