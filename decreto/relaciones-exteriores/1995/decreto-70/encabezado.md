@@ -1,0 +1,6 @@
+PROMULGA PROTOCOLO DE EJECUCION ENTRE EL GOBIERNO DE LA REPUBLICA DE CHILE Y EL GOBIERNO DE LA REPUBLICA ITALIANA, DENOMINADO "PROGRAMA EXTRAORDINARIO GRATUITO PARA EL SANEAMIENTO URBANISTICO, AMBIENTAL Y SANITARIO EN FAVOR DE LAS AREAS MAS DEGRADADAS DE SANTIAGO, VALPARAISO Y CONCEPCION" - "SUBPROGRAMA SOCIOSANITARIO"
+Núm. 70.- Santiago, 18 de Enero de 1995.- Vistos: Lo dispuesto en los artículos 32, N° 17, y 50, N° 1), inciso segundo, de la Constitución Política de la República; el Acuerdo Básico de Cooperación Económica, Industrial, Científico-Tecnológica, Técnica y Cultural suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Italiana el 8 de Noviembre de 1990, publicado en el Diario Oficial de 4 de Febrero de 1994 .
+Considerando:
+Que con fecha 30 de Septiembre de 1991, el Gobierno de la República de Chile y el Gobierno de la República Italiana suscribieron el Protocolo de Ejecución denominado "Programa Extraordinario Gratuito para el Saneamiento Urbanístico, Ambiental y Sanitario en favor de las áreas más degradadas de Santiago, Valparaíso y Concepción" - "Subprograma Sociosanitario".
+Que dicho Protocolo fue suscrito en el Marco de lo dispuesto en el citado Acuerdo Básico de Cooperación de 1990.
+Decreto:
