@@ -1,0 +1,1 @@
+Artículo 1º.- Los decretos supremos que ordenen el pago de las indemnizaciones deberán indicar las fechas en que éste se efectuará. No podrá realizarse ningún pago antes del 1º de enero siguiente a la fecha de publicación de esta ley.
