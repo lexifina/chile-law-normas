@@ -1,0 +1,6 @@
+# Ley 9.005: AUTORIZA A LOS CONSEJOS DE LAS INSTITUCIONES SEMIFISCALES Y DE ADMINISTRACION AUTONOMA PARA LIBERAR A LOS EMPLEADOS DE DICHAS INSTITUCIONES DE LA OBLIGACION DE RESTITUIR LOS PRESTAMOS O ANTICIPOS OTORGADOS DURANTE EL AñO 1946; ESTABLECE LOS BENEFICIOS QUE INDICA A LOS EMPLEADOS DE LAS CAJAS DE RETIRO Y PREVISION SOCIAL DE LOS FERROCARRILES DEL ESTADO Y DE PREVISION DE LOS CARABINEROS DE CHILE.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25894&idVersion=1989-12-31>
+- Date: 1989-12-31 (LeyChile (BCN), versión «Única» vigente desde el 31 de diciembre de 1989 (1989-12-31); publicada en el Diario Oficial el 10 de septiembre de 1948)
+- Text layer: html
+- Units: full text (no article headings found)
