@@ -1,0 +1,2 @@
+ARTICULO XI
+Ambos Gobiernos se comprometen a favorecer el intercambio de discos, películas, noticiarios cinematográficos, chilenos y panameños, y música impresa propias de cada país. Este intercambio será patrocinado y controlado por los Institutos Culturales a que se refiere el Artículo IX y los productos referidos gozarán de la liberación de toda clase de derechos e impuestos, una vez establecida su exclusiva finalidad cultural.

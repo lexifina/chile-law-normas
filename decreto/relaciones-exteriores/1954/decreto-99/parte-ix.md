@@ -1,0 +1,2 @@
+ARTICULO IX
+Ambos Gobiernos promoverán el desarrollo de los Institutos de Cooperación Intelectual entre los dos países. Estos Institutos tendrán las atribuciones que correspondan a las entidades de esta clase según Convenios Internacionales vigentes de Cooperación intelectual. Corresponderá también a estos Institutos proporcionar datos e informaciones a los estudiantes chilenos y panameños interesados en el conocimiento recíprocos.
