@@ -1,0 +1,1 @@
+Artículo 31. Los Consejeros del Servicio Nacional de Salud que establece el artículo 68 de la ley N.o 10.383 en sus letras g) y h), serán elegidos en la forma que indica el presente reglamento, dentro de los sesenta días anteriores al término del ejercicio del Consejero que finaliza su mandato.

@@ -1,0 +1,2 @@
+Artículo 9.o La Dirección Superior del Servicio Nacional de Salud estará a cargo del Director General, quien tendrá las facultades y obligaciones inherentes a su cargo de acuerdo con las disposiciones de la ley N.o 10.383 y de este reglamento, sin perjuicio de aquellas facultades que correspondan al Consejo Nacional.
+El Director General de Salud será el representante legal de la Junta Central de Beneficencia y Asistencia Social.
