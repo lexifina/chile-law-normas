@@ -1,0 +1,2 @@
+DECLARA QUE LA CABECERA DE LA COMUNA QUE SEÑALA ES EL PUEBLO DE HUEPIL
+Por cuanto el H. Congreso Nacional ha dado su
