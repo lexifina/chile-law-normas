@@ -1,0 +1,2 @@
+Artículo II. Los abonos naturales que se producen en el Perú podrán importarse en Chile libres de todo impuesto y su comercio gozará allí de amplia libertad. En las mismas condiciones se realizará en el Perú la importación y comercio de los abonos naturales que se producen en Chile.
+En consecuencia, el salitre chileno está en el Perú, en lo que se refiere al pago de impuestos, en la misma condición que el guano peruano.
