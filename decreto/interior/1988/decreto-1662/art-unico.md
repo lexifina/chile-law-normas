@@ -1,0 +1,2 @@
+Artículo único: Apruébanse los Estatutos de las Organizaciones Funcionales que indica:
+- Club Deportivo de Rayuela "Orompello", Unidad Vecinal N° 14, Comuna de Los Angeles, Exp. 9.344, VIII Región - Club Deportivo "Las Rosas del Sur", Unidad Vecinal 36, Comuna de Los Angeles, Exp. 9.345, VIII Región. - Club Deportivo "Colonia Santa Fe", Unidad Vecinal 49, Comuna de Los Angeles, Exp. 9.346, VIII Región. - Club Deportivo "Avenida Estación Santa Fe", Unidad Vecinal 49, Comuna de Los Angeles, Exp. 9.347, VIII Región. Inscríbase en los registros correspondientes.
