@@ -1,0 +1,2 @@
+Por resolución No. 1.043 de 28 de Agosto de 1991 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a SOCIEDAD ABAROA Y GOMEZ LTDA., R.U.T. No. 79.820.710-5, domiciliada en la ciudad de Antofagasta, para continuar desarrollando actividades pesqueras autorizadas mediante resoluciones No. 188 de 1989 y No. 1127 de 1989, de esta Subsecretaría.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
