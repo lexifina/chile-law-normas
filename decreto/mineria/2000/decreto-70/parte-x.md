@@ -1,0 +1,1 @@
+Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Gilberto Villablanca Collado, RUT Nº2.303.717-3, al nombramiento de representante de S.E. el Presidente de la República, como integrante del Consejo Directivo de la Comisión Chilena del Cobre, cargo en que fue designado por decreto supremo Nº58, de 1998 del Ministerio de Minería.
