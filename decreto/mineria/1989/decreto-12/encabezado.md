@@ -1,0 +1,4 @@
+CONCEDE PERMISO PARA EFECTUAR LABORES MINERAS EN EL LUGAR QUE SEÑALA, UBICADO EN EL PARQUE NACIONAL LAUCA
+Santiago, 13 de Febrero de 1989.- Hoy se decretó lo que sigue:
+Núm. 12.- Visto: La solicitud presentada por don Leonardo Fosk Abrahamson, en representación de la Empresa Química e Industrial del Bórax Ltda., para que se le permita ejecutar labores mineras en pertenencias que cubren parte del Salar de Surire, Provincia de Parinacota, Comuna de Putre, Primera Región, ubicadas dentro del Parque Nacional Lauca, declarado lugar de interés científico para efectos mineros; lo informado por el Ministerio de Agricultura mediante oficio No. 69 de 01 de Febrero de 1989; lo dispuesto en el No. 6 del artículo 17 del Código de Minería y en el artículo 6 del Reglamento del mismo Código y la facultad que me concede el No. 8 del artículo 32 de la Constitución Política de la República,
+Decreto:
