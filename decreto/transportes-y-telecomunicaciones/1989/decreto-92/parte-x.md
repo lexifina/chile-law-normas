@@ -1,0 +1,1 @@
+Extíngase, de conformidad con lo dispuesto en el Artículo 23°, letra e) de la Ley No. 18.168, de 1982, la concesión otorgada a don Cerguey Nishnikow Glebko, por Decreto Supremo No. 145, de fecha 12 de Septiembre de 1985 y publicado en el Diario Oficial No. 32.657, de fecha 27 de Diciembre de 1986, por no iniciar el servicio dentro del plazo señalado en el nombrado Decreto.
