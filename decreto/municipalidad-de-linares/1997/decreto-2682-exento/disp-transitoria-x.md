@@ -1,0 +1,1 @@
+Artículo transitorio: Los cobros y exenciones de la tarifa de aseo establecidos en la presente Ordenanza, regirán a partir del 01 de enero de 1998. Para los efectos de la presentación de la solicitud de exención y/o de rebajas para el año 1998, las mismas deberán presentarse en la oficina de Rentas Municipales antes del 28 de febrero de 1998.
