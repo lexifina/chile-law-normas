@@ -1,0 +1,1 @@
+Apruébase la determinación de Tarifa Anual Servicio de Aseo para el año 1999, cuyo valor asciende a la suma de $13.849 (trece mil ochocientos cuarenta y nueve pesos), la cual regirá a contar del 1 de enero de 1999.
