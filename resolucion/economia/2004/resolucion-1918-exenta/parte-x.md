@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.918, de 14 de julio de 2004, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 202101006 presentada por SOCIEDAD GUSTAVO ROMAN E HIJOS LIMITADA, para instalar y operar un centro de cultivo ubicado en Seno Reloncaví, Bahía Quillaipe, suroeste de Roca Verde, X Región.
