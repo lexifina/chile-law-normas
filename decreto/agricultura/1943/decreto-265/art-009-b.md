@@ -1,0 +1,2 @@
+Artículo 9 b.- Las bodegas elaboradoras sólo podrán expender sidra de manzana o de otras frutas con autorización especial de la Dirección de Impuestos Internos, siempre que sea embotellada, sometiéndose a las medidas de control que esta repartición establezca. En todo caso, la producción deberá ser movilizada con guía de libre tránsito.
+La producción de sidra deberá ser declarada a Impuestos Internos. El exceso vendido sobre la declaración será considerado como jugo destinado a la falsificación de vinos, estando afecto a las penas del Art. 77 de la Ley de Alcoholes.
