@@ -1,0 +1,2 @@
+Artículo único.- Se autoriza al Presidente de la República, para invertir, de fondos nacionales, la cantidad de dos millones de pesos en reparar o reconstruir los establecimientos públicos de educacion o beneficencia, los edificios fiscales, los templos i casas parroquiales i las casas consistoriales deterioradas o destruidas por el terremoto de 16 de Agosto último, fuera de la ciudad de Valparaiso.
+La reconstruccion de los edificios fiscales deberá hacerse por propuestas públicas.
