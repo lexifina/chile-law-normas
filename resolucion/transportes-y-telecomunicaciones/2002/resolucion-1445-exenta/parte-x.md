@@ -1,0 +1,1 @@
+Apruébase la exhibición, en el costado derecho de la carrocería de los buses con que se presten servicios de transporte público en vías concesionadas de la ciudad de Santiago, de anuncios publicitarios relativos a la "Campaña Nacional por un Buen Trato Infantil", por el período comprendido entre los días 23 de octubre y 27 de noviembre de 2002.
