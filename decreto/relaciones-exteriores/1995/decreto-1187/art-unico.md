@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación Económica entre el Gobierno de la República de Chile y la Unión Económica Belgo-Luxemburguesa, suscrito el 15 de junio de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diaro Oficial.
