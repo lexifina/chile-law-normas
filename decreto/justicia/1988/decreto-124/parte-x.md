@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Santa Cruz de Triana", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 26 de octubre de 1987 y 25 de enero de 1988, otorgadas ante el Notario Público de Rancagua, don Ricardo Valderrama Lathrop.
+3.- La fundación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley Nº 349, de 1974, y sus modificaciones.
