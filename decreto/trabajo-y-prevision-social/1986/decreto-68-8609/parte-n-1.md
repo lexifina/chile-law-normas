@@ -1,1 +1,0 @@
-1.- Créase en la Empresa de los Ferrocarriles del Estado el Servicio de Bienestar, el cual estará sujeto a lo dispuesto en el artículo 134 de la Ley N° 11.764 y a las normas contenidas en el D.S. N° 722, de 1955, antes citado.
