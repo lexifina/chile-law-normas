@@ -1,0 +1,1 @@
+Artículo Octavo.- El mayor gasto que signifique esta modificación de Planta será absorbido con las economías producidas en el Presupuesto de la Subsecretaría de Economía, Fomento y Reconstrucción, durante el presente año.
