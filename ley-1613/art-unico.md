@@ -1,0 +1,1 @@
+Artículo único.- Abónase, por gracia, al ministro de la Corte Suprema de Justicia don Gabriel Palma Guzman, para los efectos de su jubilacion, nueve años diez meses durante los cuales desempeñó el cargo de defensor de obras pías en Santiago.
