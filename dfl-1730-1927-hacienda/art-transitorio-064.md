@@ -1,1 +1,0 @@
-Art. 64. El personal de Inspectores contratados por decreto del Ministerio de Hacienda N.o 602, de fecha 7 de Abril de este año, que no haya rendido los exámenes y pruebas exigidas para el desempeño de dichos puestos, deberá someterse a ellos en la forma y fecha que el Director General lo determine.
