@@ -1,0 +1,3 @@
+1º.- Autorízase la existencia legal de la Cooperativa de Servicios de Veraneo, Recreación y Descanso "Los Vilos" Limitada, de Santiago.
+2º.- Apruébanse los estatutos de la citada cooperativa, en los términos en que da testimonio el documento privado protocolizado en el Registro del notario de Santiago don Arturo Carvajal Escobar, con fecha 26 de Noviembre de 1973, modificado por instrumento privado protocolizado ante el mismo notario, el 25 de Marzo de 1974, y
+3º.- La cooperativa de la referencia deberá iniciar sus operaciones sociales dentro del plazo de 90 días, contados desde la fecha de publicación de la presente resolución en el Diario Oficial.
