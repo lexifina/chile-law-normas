@@ -1,0 +1,6 @@
+Atiende oficio ordinario Nº 2.116 y cursa con alcance decreto Nº 358, ambos de 1977, del Ministerio de Salud
+Nº 1.747.- Santiago, 11 de enero de 1978.
+Habiéndose subsanado una de las observaciones formuladas en el oficio Nº 29.818, de 1977, de este Organismo Contralor, mediante el cual se devolvió sin tramitar el decreto Nº 39, de igual año, del Ministerio de Salud -que disponía la creación de los cargos de que trata el adjunto documento-, y por estimar que es suficiente la certificación que se acompaña, otorgada por el jefe de la Unidad de Recursos Humanos, destinada a acreditar que los empleos que se crean en la planta del Servicio Nacional de Salud corresponden exactamente al número de cirujanos dentistas contratados en esa repartición al 31 de Mayo de 1974, esta Contraloría General ha procedido a tomar razón del adjunto decreto, en el entendido de que él no constituye un decreto supremo propiamente tal, sino que un decreto con fuerza de ley, habida consideración de la materia de que trata y porque su dictación obedece al mandato del inciso 3º del artículo 2º del D.L. Nº 721, de 1974.
+Transcríbase a la Sección Publicaciones del Subdepartamento de Coordinación e Información Jurídica.
+Dios guarde a US.- Sergio Fernández F., Contralor General de la República.
+Al señor Ministro de Salud Pública Presente.
