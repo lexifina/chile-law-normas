@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica la Capilla y el Cementerio Indígena de Caicaén, ubicados en la comuna de Calbuco, provincia de Llanquihue, X Región de Los Lagos, asignándose como límites del área protegida los demarcados en el polígono A, B, C, D, A, del plano adjunto y que forma parte del presente decreto.
