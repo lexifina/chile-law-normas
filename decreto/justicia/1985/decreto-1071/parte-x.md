@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Ex-Alumnos del Iquique English. College", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 11 de junio de 1984 y 11 de enero y 07 de mayo de 1985, otorgadas ante los Notarios Públicos de Iquique, doña Dora Silva Letelier, interina en el oficio de don Rubén Bravo Valenzuela, la primera, y don Manuel Jenaro Aburto Contardo, las restantes.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
