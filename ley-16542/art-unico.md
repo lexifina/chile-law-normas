@@ -1,0 +1,1 @@
+Artículo único.- Son válidos para todos los efectos legales, especialmente para el de reliquidar su actual pensión de jubilación, los servicios prestados por el señor Andrés Vitaljic Kuljis, en la Oficina Salitrera "Chacabuco" en Antofagasta, entre el año 1924 y 1925.
