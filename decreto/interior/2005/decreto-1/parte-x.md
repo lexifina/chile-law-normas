@@ -1,0 +1,1 @@
+Acéptase, a contar de esta fecha, la renuncia voluntaria presentada a su cargo de Ministro de Estado en las Carteras de Obras Públicas, Transportes y Telecomunicaciones, por don Javier Etcheberry Celhay (4.891.404-7).
