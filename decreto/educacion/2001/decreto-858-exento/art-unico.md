@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la casa ubicada en la Avenida Vicuña Mackenna Nº84 de la comuna de Providencia, provincia de Santiago, Región Metropolitana, conformado por el área delimitada por el polígono A, B, C, D, E, A, según se indica en plano adjunto, que forma parte del presente decreto.
