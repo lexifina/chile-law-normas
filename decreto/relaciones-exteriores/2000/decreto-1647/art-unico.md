@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Exención de Visas para los Titulares de Pasaportes Diplomáticos, Oficiales y Especiales, suscrito entre la República de Chile y el Reino Hachemita de Jordania el 18 de junio de 1997; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
