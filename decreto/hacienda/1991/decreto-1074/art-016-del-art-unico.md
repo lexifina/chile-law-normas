@@ -1,1 +1,0 @@
-Artículo 16.- La participación del apostador, en el sorteo se formaliza mediante el pago del valor indicado en el recibo y/o cartón e implica su adhesión a la forma, plazos y procedimientos de los sorteos, al método de la determinación de apuestas ganadoras, siendo inadmisible cualquier petición o reclamación fundada en la ignorancia o desconocimiento de dichas normas.
