@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.454 de 24 de mayo de 2004 de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 202103157 presentada por JUAN WLADIMIR VIVAR URIBE, para instalar y operar un centro de cultivo ubicado en sector sur de Punta Matao, Isla Quinchao, X Región.
