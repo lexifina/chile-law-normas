@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza la inversion de cuarenta mil pesos en la adquisicion i reparaciones de mobiliario de la Cámara de Senadores, i la de treinta i cinco mil pesos en la adquisicion i reparaciones de mobiliario de la Cámara de Diputados.
