@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por el guardian tercero de la Policía de Seguridad de Santiago, don Manuel Molina Vergara, se le concede, por gracia, el derecho a retirarse del servicio de esa policía con una pension igual al sueldo de que actualmente goza.
