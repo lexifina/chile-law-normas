@@ -1,0 +1,2 @@
+1.- Modifícase la resolución exenta Nº 172 indicada en el Visto b) precedente, que informa el llamado a postulación 2/2003, para las viviendas Nueva Básica Programa Serviu, de la "Villa Cruz Roja" de la comuna de Graneros, donde dice 34 viviendas disponibles, debe decir 42 viviendas disponibles, de conformidad al visto c) precedente.
+2.- En lo no modificado, rige en todas sus partes la resolución mencionada en el Nº 1.
