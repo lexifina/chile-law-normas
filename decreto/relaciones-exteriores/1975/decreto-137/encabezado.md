@@ -1,0 +1,8 @@
+REEMPLAZA ARTICULO 1.o DEL DECRETO REGLAMENTARIO N.o 403, DE 1968, Y MODIFICA DECRETO N.o 193, DE 1973
+Núm. 137.- Santiago, 17 de Febrero de 1975.- Vistos: los decretos de Relaciones Exteriores N.os 666 y 709, de 1967, que promulgaron las Convenciones de Viena sobre Relaciones Diplomáticas y sobre Relaciones Consulares, respectivamente, decreto N.o 403, de 1968, del Ministerio de Relaciones Exteriores,
+Teniendo presente: Lo dispuesto en el decreto ley N.o 1; 128, de 1973, y 527, 806, de 1974, respectivamente,
+Considerando: Que es necesario modificar el decreto N.o 403, de 18 de Junio de 1968, que constituye el "Reglamento para las importaciones de los funcionarios administrativos y técnicos de las Misiones Diplomáticas y Representaciones Consulares de Carrera acreditados ante el Gobierno de Chile".
+Que lo dispuesto en el artículo 1.o del decreto de Relaciones Exteriores N.o 403, de 18 de Junio de 1968, que estableció una importación con un máximo de US$ 10.000, y el decreto N.o 193, de 23 de Marzo de 1973, aumentó el valor para la adquisición de un vehículo por la suma de US$ 3.000.
+Que la baja del dólar en el mercado mundial y las alzas en los precios de los automóviles y transportes, y
+Que generalmente quedan fuera del margen establecido en el decreto reglamentario, debido al alto costo de flete y seguros en las mercancías que no les alcanza para cubrir sus especies más necesarias para el desenvolvimiento en las funciones que fueron encomendados,
+Decreto:
