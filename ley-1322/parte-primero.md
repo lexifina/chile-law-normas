@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Se autoriza al Presidente de la República para invertir hasta la suma de noventa i siete mil ochocientos treinta i cuatro pesos quince centavos en la reconstruccion de las líneas telegráficas de Taltal al norte hasta Tocopilla.
