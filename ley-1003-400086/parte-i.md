@@ -1,0 +1,2 @@
+ARTÍCULO I
+Se establece entre Chile I los Estados Unidos de América un cambio regular de jiros postales. Este cambio se hará por intermedio de una oficina designada a este propósito por cado una de las dos administraciones, la cual estará encargada de enviar a su correspondiente los títulos de los jiros emitidos por las oficinas del pais a que pertenece, acompañándolos de una lista en que éstos aparezcan consignados.
