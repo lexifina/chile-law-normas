@@ -1,23 +1,35 @@
-ARTICULO TERCERO: Fíjase la siguiente Planta de Personal afecto a la ley número 15.076, del Servicio de Salud: Iquique.
+ARTICULO TERCERO.- Fíjase la siguiente Planta de Personal afecto a la ley número 15.076, del Servicio de Salud: Iquique.
 -------------------------------------------------------
-Denominación Horas Semanales Número de Cargos
--------------------------------------------------------
+Escalafones/Cargos Horas N° Cargos
+------------------ Semanales -----------
+-----------
 A Médicos Cirujanos
-Médico Cirujano___ -- 28 2
-Médico Cirujano___ 22 -- 4
-Médico Cirujano___ 22 -- 28 13
-Médico Cirujano___ 33 -- 3
-Médico Cirujano___ 44 -- 1
-----
-23
-B Odontólogos
-Odontólogo________ 22 -- 11
-Odontólogo________ 33 -- 2
-Odontólogo________ 44 -- 3
-----
-16
+-----------------
+Médico Cirujano 22 5
+Médico Cirujano 28 1
+Médico Cirujano 33 2
+Médico Cirujano 11 - 28 1
+Médico Cirujano 44 1
+Médico Cirujano 22 - 28 21
+-----
+31
+B Cirujanos Dentistas u
+Odontólogos
+---------------------
+Cirujano Dentista u
+Odontólogo 22 6
+Cirujano Dentista u
+Odontólogo 33 1
+Cirujano Dentista u
+Odontólogo 44 3
+-----
+10
 C Químicos Farmacéuticos
-Químico Farmacéutico 33 -- 1
----
-1
-TOTAL CARGOS 40
+-----------------------
+Químico Farmacéutico 11 1
+Químico Farmacéutico 33 1
+------
+2
+------
+TOTAL CARGOS 43
+-------------------------------------------------------
