@@ -1,0 +1,1 @@
+Artículo 66º. La adquisición o compra se efectuará procurando satisfacer en forma oportuna la necesidad de que se trate y adoptando las medidas destinadas a cautelar los intereses municipales, en especial en lo relativo a precio, duración, garantías, servicio de mantención, plazos de entrega y otros de similar naturaleza.

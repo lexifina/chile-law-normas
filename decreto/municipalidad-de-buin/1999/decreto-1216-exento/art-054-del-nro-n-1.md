@@ -1,0 +1,1 @@
+Artículo 54º. La Municipalidad podrá disponer libremente de aquellos estudios que contrate, en los objetivos específicos de la licitación y en todas las materias que estén relacionadas con aquellos y el área de su competencia, y, el contratista queda inhibido de usarlo sin autorización expresa de la Municipalidad.

@@ -1,0 +1,2 @@
+Artículo 70º. Queda estrictamente prohibido que los Jefes de los Servicios de la Municipalidad o Encargados de los mismos compren, soliciten facturas, coticen o retiren materiales o útiles directamente de la industria o comercio.
+En caso de incumplimiento de esta norma reglamentaria, la Unidad de Adquisiciones no causará el pago e informará al Alcalde para que, si lo estima procedente, adopte las medidas disciplinarias que estime convenientes.

@@ -1,0 +1,6 @@
+Artículo 68º. Las adquisiciones se efectuarán a petición escrita de los Directores, Jefes o Encargados de las distintas Unidades Municipales y del Alcalde, cuando éste lo requiera. Para estos efectos se deberán usar los formularios que proporcione la Unidad de Aprovisionamiento o el respectivo encargado. Con el propósito de ordenar el proceso de adquisiciones, se tendrán dos tipos de formularios:
+1. Uno destinado a consignar la solicitud de materiales de uso y consumo corriente de las distintas dependencias municipales, principalmente los artículos de escritorio, de aseo y eléctricos. Estas solicitudes se efectuarán semestralmente por cada Dirección, o unidad en las fechas que se indican:
+- Primer semestre hasta el 31 de marzo, para ser utilizado durante el segundo semestre del año.
+- Segundo semestre hasta el 30 de septiembre, para ser utilizado en el primer semestre.
+2. Un formulario destinado a solicitar otro tipo de materiales en donde será necesario detallar con claridad las especificaciones técnicas -la clase, cantidad, tipo, peso, medida- de los materiales, útiles, herramientas o elementos que se soliciten.
+De no contar con dicha información, el Jefe o Encargado de Adquisiciones procederá a devolver la solicitud a la unidad en donde tuvo su origen, para su complementación o aclaración.

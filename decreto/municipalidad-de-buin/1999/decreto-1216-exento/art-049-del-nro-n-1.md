@@ -1,0 +1,1 @@
+Artículo 49º. La recepción definitiva se hará con las mismas solemnidades que la final, después que haya transcurrido el plazo de garantía fijado en las Bases Especiales sobre la calidad o buen comportamiento del objeto contratado o concedido.
