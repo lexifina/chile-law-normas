@@ -1,0 +1,1 @@
+Artículo único.- Elévase, a contar desde el 1.o de Enero de 1929, a la cantidad anual de doce mil pesos, la pensión de montepío de que disfruta la hija viuda del ex Vicealmirante don Patricio Lynch, siendo de cargo fiscal este aumento.
