@@ -1,0 +1,1 @@
+Artículo 24º: En el caso que el Servicio de Salud Metropolitano del Ambiente efectúe su propio procedimiento sancionatorio por un mismo caso y por la misma causa, dejará sin efecto la denuncia municipal.
