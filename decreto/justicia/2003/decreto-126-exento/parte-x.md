@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Pesquero y Acuícola Renacer", la que podrá usar también el nombre "O.N.G. Renacer", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 78, con fecha 25 de junio de 2002, ante el Notario Público de Puerto Varas, don Orlando Vásquez Schwencke.
