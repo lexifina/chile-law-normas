@@ -1,0 +1,7 @@
+ELIMINA Y AUTORIZA CIRCULACION DE VEHICULOS DE EMPRESA DE SERVICIOS SANITARIOS DE TARAPACA S.A.
+Núm. 449 exento.- Santiago, 14 de diciembre de 1999.- Vistos: Artículos Nºs. 1º y 3º del DL Nº799 de 1974 y sus modificaciones; decreto Nº654 de 1994 del Interior y sus modificaciones; circular Nº35.593 de 1995 y resolución Nº520 de 1995, de la Contraloría General de la República, decretos Nºs. 95 de 1991 y 111 de 1992, ambos de Economía; oficio Segpres (D. Ejec.) Nº225 de 1994; oficio Nº07175 del SAE, y antecedentes que se acompañan.
+Considerando:
+Que, se hace necesario eliminar de los decretos Nºs.95 de 1991 y 11 de 1992, algunos vehículos de propiedad de la Empresa de Servicios Sanitarios de Tarapacá S.A. -Essat S.A.- los cuales fueron dados de baja y enajenados en subasta pública.
+Que, es necesario dictar un nuevo decreto, con el fin de autorizar la circulación en días sábado, domingo y festivos, exentos del uso del disco fiscal distintivo, el cual será reemplazado por el logotipo de la Empresa, a varios vehículos adquiridos recientemente, que renovaron a los dados de baja.
+Que, el fundamento para lo antes solicitado se basa en la necesidad de contar con estos vehículos, para operar sin interrupciones los sistemas de producción y distribución de agua potable y recolección y disposición de aguas servidas, en las ciudades de la I Región atendidas por la Empresa y resolver con rapidez las emergencias que puedan producirse.
+D e c r e t o:
