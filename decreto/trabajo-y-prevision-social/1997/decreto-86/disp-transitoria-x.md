@@ -1,0 +1,3 @@
+La elección de los Integrantes del Consejo Administrativo que representará a los afiliados de este Servicio de Bienestar, se efectuará dentro del plazo de 60 días contado desde la fecha de publicación en el Diario Oficial del presente Reglamento.
+Dentro del plazo señalado en el inciso anterior, la Asociación de Funcionarios, cuando proceda, deberá asignar a uno de sus socios, y a su suplente, para que integre el Consejo Administrativo, de acuerdo a lo indicado en el Artículo 7º, letra d) del presente Reglamento.
+El Consejo Administrativo entrará en funciones el primer día del mes siguiente al que se efectúen las elecciones de los representantes de los afiliados.
