@@ -1,0 +1,2 @@
+AUTORIZA CIRCULACION DE VEHICULOS EN DIAS SABADO, DOMINGO Y FESTIVOS A PETROX S.A., REFINERIA DEL PETROLEO Santiago, 4 de octubre de 1996.- Hoy se decretó lo que sigue:
+Núm. 52.- Visto:
