@@ -1,0 +1,1 @@
+ARTICULO UNICO. Asígnase a la viuda e hijas solteras de don Enrique Ballacey, doña Enriqueta, doña María Luisa i doña Mercedes, una pension de quinientos pesos por año, que gozarán con arreglo a la lei de montepío militar.
