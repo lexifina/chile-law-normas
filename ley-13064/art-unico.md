@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, el grado de General de Brigada Aérea de Armas, Rama del Aire, de la Fuerza Aérea de Chile, al Capitán de Ejército (R) y Piloto Militar, don Luis Eduardo Molina Lavín, sin que esto signifique modificación alguna en su pensión de retiro.
