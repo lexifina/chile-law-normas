@@ -1,0 +1,1 @@
+Artículo Cuarto.- La indemnización a que se refiere el artículo anterior y que comprenderá sueldo base y las demás asignaciones ordinarias que conforman la remuneración, por lo que no se considerará la asignación familiar, se pagará por la Empresa de Comercio Agrícola, por mes vencido, y no será imponible ni se considerará sueldo para ningún efecto legal.
