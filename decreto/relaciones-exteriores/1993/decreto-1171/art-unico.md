@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio entre los Gobiernos de la República de Chile y de la República Federal de Alemania para el Fomento del Establecimiento de Pequeñas Empresas por parte de Ciudadanos Chilenos Repatriados desde dicho Estado, suscrito el 26 de octubre de 1990; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
