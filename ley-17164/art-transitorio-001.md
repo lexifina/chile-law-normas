@@ -1,0 +1,1 @@
+Artículo 1.o.- Los egresados de la ex-Escuela de Técnicos Laborantes del Servicio Nacional de Salud que en la actualidad presten servicios como tales, deberán inscribirse en los Registros del Colegio de Tecnólogos Médicos de Chile.
