@@ -1,0 +1,4 @@
+1. Las Aduanas, a contar del 27 de Abril de 1987, darán aplicación al Protocolo Modificatorio del Acuerdo de Alcance Regional No. 4.
+2. Se exceptúan a Bolivia, Ecuador, Colombia y Venezuela de la aplicación de la A.A.R. No. 4, como asimismo de su Protocolo Modificatorio.
+3. Aplíquese la nueva magnitud porcentual de preferencia arancelaria establecida en el Protocolo Modificatorio a Argentina, Uruguay y Brasil, en consideración a que estos países han puesto en vigor y aplicación lo dispuesto en el Protocolo Modificatorio.
+4. El resto de los países, excluidos los individualizados en el numeral 2, sólo se beneficiarán con la preferencia arancelaria regional vigente hasta el 27 de Abril de 1987, en la medida que éstos no den cumplimiento a lo establecido en el artículo sexto del Protocolo Modificatorio.
