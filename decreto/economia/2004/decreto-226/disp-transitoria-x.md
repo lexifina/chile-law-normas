@@ -1,0 +1,1 @@
+Artículo transitorio.- Para los efectos del proceso de postulación correspondiente al año 2004, se considerará como fecha de inicio del proceso de postulación el día siguiente hábil al de la publicación del presente decreto en el Diario Oficial.
