@@ -1,0 +1,2 @@
+Suspéndese, desde el 1.o de Enero de 1961 hasta el 7 de Abril del mismo año, el impuesto de 3% establecido en el artículo 2.o del decreto de Hacienda 2,772, de 1943, y sus modificaciones posteriores, que grava la internación de carne de vacuno congelada y/o enfriada que se afora por la Partida 184 del Arancel Aduanero.
+El presente decreto empezará a regir treinta días después de su publicación en el "Diario Oficial".
