@@ -1,0 +1,2 @@
+1°.- Concédese personalidad jurídica a la "FUNDACION DE VIVIENDAS HOGAR DE CRISTO", con domicilio en Santiago.
+2°.- Apruébanse los estatutos por los cuales se ha de regir dicha Fundación en los términos en que dan testimonio las escrituras públicas de fechas catorce de Septiembre de mil novecientos sesenta y seis, otorgada ante el Notario de Santiago don Rafael Zaldívar Díaz y veintidós de Noviembre último, otorgada ante el Notario de esta ciudad don Patricio Zaldívar Mackenna, suplente del funcionario antes mencionado.
