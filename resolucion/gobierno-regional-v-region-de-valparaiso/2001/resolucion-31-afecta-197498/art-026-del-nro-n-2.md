@@ -1,0 +1,1 @@
+Artículo 26º.- Manejo Medio Ambiental: Serán aplicables a las obras cuyos proyectos sean calificados "de impacto" dentro del área urbana de Juan Fernández, las normas sobre el manejo Medio Ambiental previstas por la Ley 19.300 sobre Bases Generales del Medio Ambiente y su respectivo Reglamento.

@@ -1,0 +1,26 @@
+Artículo 18º.- Altura máxima de edificación: Art. 2.6.3 de la O.G.U. y C. Con el objeto de asegurar condiciones mínimas de asoleamiento y privacidad, tanto a los habitantes de propiedades vecinas como a sus propios ocupantes, las edificaciones y sus salientes no podrán sobrepasar en ningún punto la superficie de rasante ni ubicarse a menor distancia de los deslindes que las que se indican en el presente artículo.
+Para determinar la superficie de rasante se construirá imaginariamente la envolvente de los mantos de cono que se generan por rotación de las rasantes sobre sus puntos de aplicación, los que estarán a nivel del terreno o a los indicados especialmente en este artículo.
+Los conos que generan las rasantes al rotar sobre su punto de aplicación son rectos, invertidos y de eje vertical.
+En los casos en que predios contiguos presenten diferentes niveles en el deslinde común, entre los cuales se haya construido o se proyecte construir un muro de contención, las rasantes correspondientes a cada predio se levantarán en el nivel medio de ambos niveles y en cada uno de los puntos del deslinde. Los casos que no puedan solucionarse de acuerdo a lo señalado, se resolverán técnicamente por el Director de Obras Municipales, previo informe favorable de la Secretaría Ministerial de la Vivienda respectiva.
+El ángulo máximo de las rasantes con respecto al plano horizontal, expresado en grados sexagesimales, será el que se indica en la siguiente tabla:
+Angulo de las Rasantes
+Regiones Fachadas con y sin vano
+I a III Región 80°
+IV a IX Región y R.M. 70°
+X a XII Región 60°
+Para determinar el distanciamiento, se levantarán planos imaginarios verticales en los ejes de los respectivos deslindes y tangentes a la fachada con o sin vano, entre los cuales y en forma perpendicular a los planos de deslinde, en los puntos de tangencia, deberá respetarse la distancia mínima que se indica en la siguiente tabla:
+Distancia Mínima
+Pisos Fachada con vano Fachada sin vano
+1° 3.0 m 1.4 m
+2° 3.0 m 2.5 m
+3° y siguientes 4.0 m 4.0 m
+Para los efectos de la tabla anterior se entenderá fachada con vano la superficie vertical exterior de cada elevación, de una edificación la que incluye entrantes y salientes, tales como puertas, ventanas, bow window, balcones, terrazas, azoteas, loggias, escaleras y pasillos exteriores.
+La distancia mínima de la tabla anterior, no será exigible a las partes de la edificación que corresponde a los elementos de techumbre, tales como aleros, vigas, marquesinas, a las cuales sólo debe aplicarse la superficie de rasante correspondiente.
+Cuando los planos verticales no fueren paralelos, la distancia mínima deberá cumplirse entre los puntos más cercanos de ambos.
+Sin perjuicio de lo dispuesto en la tabla anterior, cuando entre los planos verticales resulten distancias inferiores a 4 m, la fachada respectiva no podrá tener una longitud superior a cinco veces la menor distancia real que separe dichos planos.
+Las normas de distanciamiento y superficie de rasante contenidas en el presente artículo se aplicarán en forma simultánea y regirán para edificaciones aisladas, pareadas y para las que se construyan en sectores en que expresamente el instrumento de planificación territorial permita construcción aislada por sobre la altura máxima de la edificación continua. En este último caso las distancias mínimas y las rasantes se aplicarán a partir de la altura máxima fijada para la edificación continua.
+También para este caso y para el solo efecto de aplicar las tablas respectivas, se considerará como primer piso, el piso construido inmediatamente sobre la altura máxima (Modificado por D.S. 112-D.O. 05.01.93; reemplaza expresión inciso 12°).
+Las instalaciones de telecomunicaciones, tales como antenas, torres y parábolas, construidas sobre el terreno o incorporadas a los edificios, deberán cumplir con los distanciamientos exigidos en el presente artículo.
+Por su parte las instalaciones tales como salas de máquinas, estanques, chimeneas, ductos, equipos de climas artificiales y equipos solares construidos sobre el terreno o incorporados a los edificios, deberán cumplir con los distanciamientos y ángulos de rasantes exigidos en el presente artículo. Para estos efectos, las instalaciones se considerarán como fachadas sin vanos, su altura se asimilará a pisos a razón de 3.5 m por piso y los planos imaginarios verticales entre los cuales deberá respetarse la distancia mínima, se levantarán tangentes a los puntos más salientes de la instalación, en su posición más desfavorable, y en los ejes de los respectivos deslindes. Corresponderá a las Direcciones de Obras Municipales controlar el cumplimiento de esta disposición, para cuyo efecto el interesado deberá presentar a la respectiva Dirección de Obras Municipales un aviso de instalaciones y los planos correspondientes.
+Los Planos Reguladores Comunales según sean las características ambientales, topográficas o de asoleamiento, podrán disponer mayores exigencias que las señaladas en las tablas contenidas en el presente artículo. Excepcionalmente, para las Regiones I, II, XI y XII, los Planes Reguladores Comunales podrán disponer menores exigencias.
+Para todos los efectos previstos en el presente artículo, se entenderá por piso la altura entre el suelo y el cielo de un recinto, con un máximo de 3.50 m.

@@ -1,0 +1,1 @@
+Artículo 4º.- De acuerdo a lo dispuesto en la Ley General de Urbanismo y Construcciones mencionada, corresponderá a la Dirección de Obras Municipales la responsabilidad en la aplicación de las normas de la presente ordenanza y a la Secretaría Regional Ministerial de Vivienda y Urbanismo, Quinta Región, la supervigilancia de su cumplimiento e interpretación.

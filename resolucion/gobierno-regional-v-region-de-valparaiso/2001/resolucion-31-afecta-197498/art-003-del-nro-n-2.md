@@ -1,0 +1,1 @@
+Artículo 3º.- Todas aquellas materias relativas al desarrollo urbano que no se encuentren reglamentadas por esta ordenanza, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones, D.F.L. Nº 458/75 y por su ordenanza D.S. (V. y U.) Nº 47/92 y otros cuerpos legales y técnicos y administrativos sobre la materia.
