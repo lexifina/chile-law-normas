@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo No. 920, de 1968, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de suprimir en el artículo 1º la norma técnica "484n 68, Cuerpos grasos. Determinación de la humedad de las semillas oleaginosas".
