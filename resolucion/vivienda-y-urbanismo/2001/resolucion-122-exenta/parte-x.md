@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº3.166, de este Ministerio, de 2000, en el sentido de reemplazar en su número 3º resolutivo la expresión ''12 de enero de 2001'', por la locución ''26 de enero de 2001''.
