@@ -1,2 +1,1 @@
-Tómese razón, regístrese, comuníquese y publíquese.-
-J. ALESSANDRI R.- R. Vergara H.
+Tómese rázon, regístrese, comuníquese y publíquese.- JORGE ALESSANDRI RODRIGUEZ.- Roberto Vergara.
