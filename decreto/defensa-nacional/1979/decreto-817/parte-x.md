@@ -1,0 +1,5 @@
+Introdúcense las siguientes modificaciones al decreto supremo (M) Nº 1.190, de 1976:
+1º.- Reemplázase el considerando d), por el siguiente:
+"d) La necesidad de aprobar una organización que asegure una constante permanencia operacional, como asimismo, la dictación de normas de búsqueda y rescate marítimo, con el fin de proporcionar ayuda indispensable a las personas que se encuentren en peligro o perdidas en la zona de alta mar, litoral costero y zonas lacustres o fluviales donde existan autoridades marítimas y, además, cooperar de propia iniciativa o a requerimiento de autoridades o particulares, y en la forma que lo determine la Comandancia en Jefe de la Armada, a la búsqueda y rescate de vidas humanas y bienes de cualquier naturaleza que se encuentren en peligro o perdidas en el mar."
+2º.- Sustitúyese el artículo 1º del TITULO I, por el siguiente:
+"1.- Organizar y efectuar la búsqueda de las naves, artefactos navales u otros vehículos de transporte en el área marítima de responsabilidad nacional, con el propósito de rescatar a su dotación y pasajeros que se hallen en peligro, a consecuencias de un accidente en el mar."
