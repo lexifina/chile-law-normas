@@ -1,0 +1,3 @@
+1.- Autorízase a la Asesoría Filatélica de la Gerencia General, para que solicite a Casa de Moneda de Chile, un aumento de tirada del sello ordinario que se indica:
+- Juan Luis Sanfuentes $ 5; 5.000.000 de ejemplares.
+2.- Autorízase a la Gerencia de Finanzas, para que cancele a Casa de Moneda de Chile, la cantidad de $ 2.204.439 (dos millones doscientos cuatro mil cuatrocientos treinta y nueve pesos), incluido el IVA. Impútese el gasto al ítem 23.24.002 Bienes y Servicios para producción, sellos, folletos y cupones respuesta del presupuesto corriente de la Empresa de Correos de Chile.
