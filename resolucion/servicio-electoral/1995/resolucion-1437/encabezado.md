@@ -1,0 +1,2 @@
+DETERMINACION DE NUMERO DE CONCEJALES POR COMUNA Núm. O-1.437.- Santiago, 5 de Diciembre de 1995.- Visto: Lo dispuesto en el artículo N° 62 inciso 3 de la Ley N° 18.695, orgánica constitucional de municipalidades, el acuerdo de 4 de Diciembre de 1995, del Tribunal Calificador de Elecciones, comunicado a este servicio por oficio N° 290/95 recibido con esta fecha, y las facultades que me confiere el artículo 93 letras b) e i) de la Ley N° 18.556, orgánica constitucional sobre sistema de inscripciones electorales y Servicio Electoral,
+R e s u e l v o:
