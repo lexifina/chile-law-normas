@@ -1,0 +1,8 @@
+APRUEBA MODIFICACION AL P.R.C. DE PURRANQUE, VARIOS
+SECTORES
+Núm. 1.257 afecta.- Puerto Montt, 21 de agosto de 2002.- Vistos:
+a) El decreto exento Nº 2.719, de 19/10/2001, de la I. Municipalidad de Purranque, por el cual se aprueba la Modificación al Plan Regulador Comunal de Purranque, Ordenanza Local, Varios Aspectos, de esa comuna, todo de acuerdo con los antecedentes técnicos denominados "Modificación Plan Regulador Comunal de Purranque, Ordenanza Local, Varios Aspectos" confeccionado por la I. Municipalidad de Purranque;
+b) La Res. Ex. Nº 343, de 29/04/02, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 25/04/02, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Purranque, Ordenanza Local, Varios Aspectos;
+c) El certificado Nº 048, de 07/08/02, del Secretario Ejecutivo del Core, que informa que en la sesión ordinaria Nº 049, de 06/08/02, el Core aprobó la modificación al Plan Regulador Comunal de Purranque;
+d) Lo dispuesto en los Arts. 43, 44, 45 y 46 del DFL Nº 458 (V. y U.), de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los Arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº 47 (V. y U.), de 1992; lo establecido en los Arts. 24 letra "o" y 36 letra "c" de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nº 520 de 1996, de la Contraloría General de la República y el D.S. 1.219, del 26 de diciembre de 2002 de Interior, que me designa como Intendente Regional.
+R e s u e l v o:
