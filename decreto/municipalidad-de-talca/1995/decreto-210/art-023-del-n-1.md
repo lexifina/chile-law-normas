@@ -1,0 +1,1 @@
+Artículo 23°: Se prohíbe a los vendedores ambulantes o estacionados, proferir gritos o pregones, usar cuernos, campanillas u otros instrumentos en forma persistente o exagerada en la vía pública. Se prohíbe el uso de altoparlantes para hacer publicidad en la vía pública, ya sea fija o móvil.

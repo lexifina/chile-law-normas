@@ -1,0 +1,1 @@
+Artículo 18°: Se prohíbe después de las 23:00 horas en las vías públicas las conversaciones en alta voz sostenidas por personas estacionadas frente a casas habitación, las canciones, la música y los ruidos ya sea que los ejecutantes vayan a pie o en vehículo.

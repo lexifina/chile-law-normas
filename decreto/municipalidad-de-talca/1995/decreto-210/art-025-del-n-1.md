@@ -1,0 +1,1 @@
+Artículo 25°: La emisión de los ruidos generados por fuentes estacionarias se evaluarán mediante instrumentos especializados que permitan captar los decibeles producidos por los diferentes ruidos clasificándolos de acuerdo al Decreto Ley N° 286, del 30 de Agosto de 1984, del Ministerio de Salud.

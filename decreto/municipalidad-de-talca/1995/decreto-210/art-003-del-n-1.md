@@ -1,0 +1,6 @@
+Artículo 3°: En los inmuebles en que se ejecuten obras de construcción deberán observarse las siguientes normas en relación a los ruidos molestos:
+a) Deberá solicitarse previamente un permiso especial de la Dirección de Obras Municipales en el que se señalarán las condiciones en que puedan llevarse a efecto a fin de evitar molestias.
+b) Sólo estará permitido trabajar en días hábiles en jornada de Lunes a Viernes de 08:00 a 21:00 horas y Sábados de 08:00 a 14:00 horas. Trabajos fuera de este horario, requerirán autorización expresa de la Dirección de Obras.
+c) Queda estrictamente prohibido el uso de máquinas que produzcan ruidos estridentes tales como sierras circulares o de huincha, a menos que sean ubicadas en recintos cerrados y aislados que eviten la propagación del ruido.
+d) Las máquinas ruidosas de la construcción, tales como betoneras, compresoras, huinches y elevadoras deberán instalarse lo más alejado posible de los predios vecinos habitados.
+e) El movimiento de camiones, betoneras, etc., para las faenas de construcción en las Calles y Avenidas donde se realicen dichas obras se hará desde las 09:30 a 17:30 horas de Lunes a Viernes y de 09:30 a 14:00 horas los días Sábados, no permitiéndose camiones estacionados frente a las construcciones antes ni después de dicho horario.
