@@ -1,4 +1,0 @@
-Por Resolución No. 805, de 25 de Agosto de 1992, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a SARPESCA S.A., R.U.T. No.
-96.539.160-6, domiciliada en Camino al Fuerte s/N° , Casilla Postal 205, Coquimbo, para ampliar actividades pesqueras de transformación autorizadas por Resolución No. 1175, de 1988, de esta Subsecretaría, en orden a incorporar a su planta ubicada en Camino al Fuerte s/N° en Coquimbo, autorizada por la Resolución citada precedentemente, los procesos de congelado, conserva, semi-conserva, seco-salado, salado, deshidratado y fresco-refrigerado, para elaborar los recursos ya autorizados y además el recurso Jibia, Dossidicus spp.
-Deberá adquirir el recurso Jibia de pescadores artesanales e industriales autorizados.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
