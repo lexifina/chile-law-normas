@@ -1,0 +1,2 @@
+Fíjase en la IX Región la siguiente distribución para 41 soluciones habitacionales correspondientes a la primera etapa de viviendas progresivas, en la modalidad de Programa SERVIU, construidas en la Comuna de Lautaro:
+Para atender a postulación individual: 12 Unidades Para atender a postulación colectiva: 29 Unidades Por razones de urgencia, la Contraloría General de la República se servir tomar razón de la presente resolución en el plazo de cinco días.
