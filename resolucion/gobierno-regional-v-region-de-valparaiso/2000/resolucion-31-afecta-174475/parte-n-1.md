@@ -1,0 +1,1 @@
+1º Apruébase la modificación al Plan Regulador Comunal de Valparaíso, aprobado por decreto supremo Nº26 de Vivienda y Urbanismo en sus documentos consecutivos, memoria explicativa, ordenanza local y plano PSPC-01, referida al proyecto seccional denominado ''Modificación Plan Regulador Comunal de Valparaíso, Localidad de Placilla de Peñuelas, Sector Plaza Cívica''.
