@@ -1,0 +1,2 @@
+Rectifícase el artículo único del D.S. Nº 173, (V. y U.), de 1996, publicado en el Diario Oficial del 12 de marzo de 1997, en el sentido de anteponer al artículo 3.4.1., que va entre los números 10 y 12, la expresión "11.- Sustitúyese el artículo 3.4.1. por el siguiente:".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
