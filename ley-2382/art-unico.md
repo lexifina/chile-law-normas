@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República, con motivo de las fiestas del Centenario, para invertir la cantidad de trescientos mil pesos ($ 300.000) en el aumento de las policías de la República.
