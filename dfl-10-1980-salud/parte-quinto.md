@@ -1,0 +1,1 @@
+ARTICULO QUINTO.- La dotación autorizada del Servicio de Salud Coquimbo para 1980, estará constituida por los cargos de planta creados por los artículos precedentes, más 702 empleos a contrata afectos al decreto ley número 249, de 1973, y 40 empleos a contrata afectos a la ley número 15.076.
