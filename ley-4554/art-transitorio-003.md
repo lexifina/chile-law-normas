@@ -1,0 +1,1 @@
+Art. 3.o Se autoriza al Presidente de la República para invertir hasta un millón de pesos en atender a los gastos que demande la renovación de los Registros Electorales cada vez que corresponda proceder a hacerlo en su totalidad.
