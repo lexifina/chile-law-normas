@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-4} Artículo 1.o Los dueños del suelo en que existan yacimientos de yeso o sulfato de calcio, tendrán el plazo de un año, a contar desde la fecha de su publicación, en el Diario Oficial del presente decreto, para constituir pertenencias con exclusión de toda otra persona.
