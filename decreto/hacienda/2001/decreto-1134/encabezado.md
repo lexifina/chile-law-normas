@@ -1,0 +1,3 @@
+REGLAMENTO PARA LA APLICACION DEL ACUERDO REFERENTE AL ARTICULO VII DEL ACUERDO GENERAL SOBRE ARANCELES Y COMERCIO DE 1994
+Núm. 1.134.- Santiago, 26 de noviembre de 2001.- Visto: el oficio Ord. N° 011574, de 20 noviembre de 2001, de la Dirección Nacional de Aduanas, el artículo 25 de la ley N° 19.738, que facultó al Presidente de la República para dictar normas reglamentarias para la aplicación del Acuerdo Relativo al Artículo VII del Acuerdo General sobre Aranceles y Comercio de 1994, adoptado en Marrakech el 15 de abril de 1994 y promulgado por decreto N° 16 de 1995, del Ministerio de Relaciones Exteriores, y lo dispuesto en el artículo 32, N° 8 de la Constitución Política de la República de Chile,
+D e c r e t o :
