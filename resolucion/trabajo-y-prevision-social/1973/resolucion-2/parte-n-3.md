@@ -1,0 +1,1 @@
+3º.- Las condiciones de trabajo y remuneraciones establecidas mediante convenios colectivos, contratos colectivos, actas de avenimiento o fallos arbitrales, entre patrones y trabajadores que sean inferiores a las aquí señaladas, se regirán por las condiciones de trabajo y remuneraciones acordadas en la presente resolución, desde la fecha que ella indica.
