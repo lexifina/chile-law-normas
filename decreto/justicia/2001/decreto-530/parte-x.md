@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización Iberoamericana para la Biología Molecular", que también podrá usar la sigla "IMBO", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de 21 de enero de 2000 y 2 de marzo de 2001, otorgadas ante los Notarios Públicos de Santiago, don Mario Farren Cornejo y don Alberto Mozó Aguilar, respectivamente.
