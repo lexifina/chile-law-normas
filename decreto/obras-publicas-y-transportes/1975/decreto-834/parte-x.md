@@ -1,0 +1,2 @@
+1°- Agrégase a continuación del N° 7 de la letra a) del Art. 4° del decreto supremo N° 262, de 1969, del Ministerio de Obras Públicas, el siguiente número:
+"N° 8.- No obstante lo anterior, el Consejo podrá por imprescindible necesidad del Servicio, autorizar el ingreso de personal que no reúna alguno de los requisitos señalados en este artículo, en casos calificados y siempre que se trate de expertos."
