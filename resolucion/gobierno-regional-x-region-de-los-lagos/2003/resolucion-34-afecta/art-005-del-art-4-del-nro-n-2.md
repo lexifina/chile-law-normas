@@ -1,0 +1,2 @@
+Artículo 5º. Recomendaciones de líneas arquitectónicas: Con la finalidad de mantener una línea arquitectónica en el sector, la Dirección de Obras Municipales deberá sugerir la utilización de materiales nobles en las edificaciones, indicando un cierto porcentaje de madera en la construcción, (preferentemente un porcentaje mayor o igual al 50% de madera), también se sugerirá utilizar cubiertas de tejas o similares.
+Los colores de preferencia serán los amarillos ocres, verdes, rojos, azules en tonos pasteles oscuro, terrosos en general.
