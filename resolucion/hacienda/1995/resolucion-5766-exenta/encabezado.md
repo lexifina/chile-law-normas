@@ -1,4 +1,0 @@
-MODIFICA RESOLUCION N° 5.178 EXENTA, DE 1995
-Núm. 5.766 exenta.- Santiago, 1° de diciembre de 1995.- Vistos: Las facultades que me confieren los artículos 6°, letra A, N° 1 y 30, del Código Tributario, y lo dispuesto en el Decreto Supremo de Hacienda N° 255, de 1979, cuyo texto fue sustituido por el Decreto Supremo de Hacienda N° 668, publicado en el Diario Oficial de 1°.10.81, y modificado por el Decreto Supremo de Hacienda N° 481, publicado en el Diario Oficial del 7.9.91, y en el Decreto Supremo de Hacienda N° 291, publicado en el Diario Oficial de 31.03.76, cuyo texto fue sustituido por el Decreto Supremo de Hacienda N° 910, publicado en el Diario Oficial de 7.12.78; y lo prescrito en la letra d) del artículo transitorio de la Ley N° 19.398, de 4.8.95, y
-Considerando: Que por razones de buen servicio se hace conveniente modificar la Resolución N° Ex. 5.178, de 31 de octubre de 1995, publicada en el Diario Oficial de 3 de noviembre de 1995,
-R e s u e l v o:
