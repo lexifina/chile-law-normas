@@ -1,0 +1,1 @@
+Rectifícase la resolución N° 1, (V. y U.), de 1989, publicada en el Diario Oficial de 14 de Febrero de 1989, en orden a reemplazar en el enunciado del N° 1° resolutivo el año "1986", referido a la resolución exenta N° 1.839, de este Ministerio, por "1988".
