@@ -1,0 +1,3 @@
+Artículo único.- Sustitúyese el artículo 29 del Decreto Supremo (G) No. 277, de 09 de Abril de 1974, Reglamento de Investigaciones Sumarias Administrativas de las Fuerzas Armadas por el siguiente:
+"Artículo 29.- El declarante será individualizado en su primera comparecencia ante la Fiscalía. Si pertenece a las Fuerzas Armadas, de Orden y Seguridad Pública, se le exigirá el nombre, apellidos, grado, repartición en que presta sus servicios, Cédula Nacional de Identidad, escalafón y fecha de nacimiento.
+A las personas que no pertenecen a las Fuerzas Armadas, de Orden y Seguridad Pública, se les identificará por medio de los siguientes datos: nombres, apellidos, profesión, Cédula Nacional de Identidad, domicilio nacionalidad y edad.".
