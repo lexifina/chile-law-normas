@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el Convenio para la Promoción y Protección Recíproca de las Inversiones y su Protocolo, suscritos entre el Gobierno de la República de Chile y el Gobierno del Reino de Suecia, en Estocolmo, el 24 de mayo de 1993; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
