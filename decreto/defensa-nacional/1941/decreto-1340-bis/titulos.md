@@ -19,7 +19,7 @@ CAPITULO XVII Disparo y lanzamiento de materias explosivas
 CAPITULO XVIII Mal tiempo
 CAPITULO XIX SINIESTROS MARITIMOS
 CAPITULO XX Uso de banderas y silbatos
-CAPITULO XXI Lastres, piedras, basuras, etc.
+CAPITULO XXI Prohibición de arrojar o derramar en las aguas jurisdiccionales de la República, petróleo y sus derivados, lastre, escombros, basura, etc.
 CAPITULO XXII Embarco y desembarco de navegantes
 CAPITULO XXIII Salida de buques
 CAPITULO XXIV Transporte de pasajeros
