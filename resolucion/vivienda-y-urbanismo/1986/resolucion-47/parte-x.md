@@ -1,0 +1,2 @@
+Limítase a los postulantes estratificados en el nivel socio económico definido por la Ficha CAS-1 la participación en el proceso de selección para la asignación y venta de 320 viviendas del Conjunto Habitacional "Carol Urzúa" de la Comuna de Curacaví, Región Metropolitana.
+Por razones de urgencia, la Contraloría General de la República se servir tomar razón de la presente resolución en el plazo de cinco días.
