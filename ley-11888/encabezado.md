@@ -1,0 +1,3 @@
+AUTORIZA AL SERVICIO DE SEGURO SOCIAL Y AL SERVICIO NACIONAL DE SALUD PARA VENDER POR PISOS Y DEPARTAMENTOS SUS BIENES RAICES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
