@@ -29,4 +29,14 @@ línea de base normal, entre Caleta Pajonal
 b) Al oeste de 2 millas marinas medidas desde la
 línea de base normal, entre Punta Mariposa
 (28°28'30" L.S.) y Punta Pájaros (28°54'00" L.S.)
-2 bis.- Autorízase transitoriamente por un plazo de 4 meses, a contar de la fecha de publicación de la presente resolución, la actividad pesquera extractiva de embarcaciones industriales, que utilicen como arte de pesca la red de arrastre, para la especie Langostino colorado (Pleuroncodes monodon) en la zona de mar comprendida en el área de reserva para la pesca artesanal de la III Región, que a continuación se indica: Al oeste de 2 millas marinas, medidas desde las líneas de base normales entre Punta Carrizalillo (26°03'30" S.) e Isla Pan de Azúcar (26°08'53" S.). 3.- Queda prohibida la actividad pesquera extractiva en el área de reserva de la pesca artesanal de 5 millas marinas, medidas desde la línea de base normal, a naves pesqueras industriales que operen sobre otras áreas o especies distintas o que utilicen otros artes o sistemas de pesca diferentes a los individualizados en los numerales 1º y 2º de la presente resolución. 4.- La operación de las naves industriales en las zonas comprendidas en el área de reserva para la pesca artesanal, señaladas en los numerales 1º y 2º de esta resolución, deberá efectuarse de conformidad con la normativa pesquera vigente.
+2 bis.- Autorízase transitoriamente, por el plazo que en cada caso se indica, la actividad pesquera extractiva de embarcaciones industriales, que utilicen como arte de pesca la red de arrastre, para la especie Langostino colorado (Pleuroncodes monodon) en las zonas de mar comprendidas en el área de reserva para la pesca artesanal de la III Región, que a continuación se indican: a) Al oeste de 2 millas marinas, medidas desde las
+líneas de base normales entre Punta Carrizalillo
+(26°03'30" S.) e Isla Pan de Azúcar (26°08'53" S.),
+durante el plazo de 4 meses a contar de la fecha de
+publicación de la presente resolución.
+b) Al oeste de 2 millas marinas, medidas desde las
+líneas de base normales entre Punta Las Animas
+(26°23'25" S.) y Punta Salado (26°30'20" S.), entre la
+fecha de la publicación de la presente resolución hasta
+el 31 de agosto de 2002, ambas fechas inclusive.
+3.- Queda prohibida la actividad pesquera extractiva en el área de reserva de la pesca artesanal de 5 millas marinas, medidas desde la línea de base normal, a naves pesqueras industriales que operen sobre otras áreas o especies distintas o que utilicen otros artes o sistemas de pesca diferentes a los individualizados en los numerales 1º y 2º de la presente resolución. 4.- La operación de las naves industriales en las zonas comprendidas en el área de reserva para la pesca artesanal, señaladas en los numerales 1º y 2º de esta resolución, deberá efectuarse de conformidad con la normativa pesquera vigente.
