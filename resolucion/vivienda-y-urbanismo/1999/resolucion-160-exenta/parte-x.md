@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 3.511, de este Ministerio, de 30 de diciembre 1998, publicada en el Diario oficial de 7 de enero de 1999, en el sentido de sustituir en su número 5º resolutivo el guarismo ''5.000'' por ''4.000''.
