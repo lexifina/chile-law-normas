@@ -1,0 +1,2 @@
+1°) Desígnase a don Guillermo Whittaker Rojas, Directivo grado 12°, RUT. 2.118.330-K, como secretario titular del Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie de Copiapó, y como suplente, a don Marcelo Molina Ross, fiscalizador grado 14°, RUT 7.323.017-9.
+2°) Desígnase a don Marcelo Molina Ross, fiscalizador grado 14°, RUT. 7.323.017-9, como secretario titular del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie de Copiapó, y como suplente, a don Guillermo Whittaker Rojas, Directivo grado 12°, RUT. 2,.118.330-K.
