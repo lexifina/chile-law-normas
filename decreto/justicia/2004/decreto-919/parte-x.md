@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 445, de 3 de mayo de 2002, en el sentido de dejar establecido que don Patricio Octavio Fernando Díaz Puelma (RUN Nº8.951.230-1), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
