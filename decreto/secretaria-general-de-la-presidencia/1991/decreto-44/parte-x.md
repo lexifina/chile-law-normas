@@ -1,0 +1,1 @@
+Desígnase a don Pedro Correa Opaso, Jefe de la División Jurídico-legislativa; grado 2° de la E.U.S., por que a contar del 10 y hasta el 23 de Noviembre de 1991, desempeñe, en calidad de subrogante el cargo de Subsecretario General de la Presidencia de la República.
