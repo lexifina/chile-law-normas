@@ -1,0 +1,1 @@
+Artículo 52. Toda infracción a la presente ley o a sus reglamentos que no tenga señalada una sanción especial, será penada con una multa de hasta seiscientos cuarenta mil pesos ($ 640.000) conforme a los procedimientos reglamentarios respectivos.
