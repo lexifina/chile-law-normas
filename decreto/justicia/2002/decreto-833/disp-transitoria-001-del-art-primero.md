@@ -1,1 +1,1 @@
-Artículo Primero Transitorio: Durante los tres primeros años de vigencia de la Corporación, no se exigirá para ser Director, el requisito de antigüedad prescrito en el Art. Vigésimo Sexto de los Estatutos.
+Artículo Primero Transitorio: Durante los dos primeros años de vigencia de la Corporación, no se exigirá para ser Director, el requisito de antigüedad prescrito en el Artículo Vigésimo Sexto de los Estatutos.
