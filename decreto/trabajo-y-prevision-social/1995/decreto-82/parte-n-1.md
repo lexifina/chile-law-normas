@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar de la Superintendencia de Compañías de Seguros, Sociedades Anónimas y Bolsas de Comercio, hoy Superintendencia de Valores y Seguros, aprobado por el D.S. N° 97, de 1980, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
