@@ -1,0 +1,1 @@
+Artículo tercero.- Apruébase, del mismo modo, la ampliación de los límites urbanos de Arica de acuerdo a los deslindes señalados en el Título I de la Ordenanza Local referida en el artículo precedente.
