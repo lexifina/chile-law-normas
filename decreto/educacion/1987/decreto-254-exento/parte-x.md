@@ -1,0 +1,1 @@
+Por DS exento de Educación No. 254, de 29 de diciembre de 1987, se ha aprobado, a contar del año escolar 1988, al Liceo Alexander Fleming de Santiago, un plan especial de estudio para 1° y 2° año de Educación Media Humanístico - Científica.
