@@ -1,0 +1,1 @@
+Artículo séptimo: Si los vecinos no cumplieren adecuadamente con las obligaciones antes indicadas en los artículos 5 y 6 de la presente Ordenanza, la limpieza la efectuará la Municipalidad, cobrando el respectivo derecho por el servicio, sin perjuicio de efectuar las denuncias que correspondan para su ulterior sanción.

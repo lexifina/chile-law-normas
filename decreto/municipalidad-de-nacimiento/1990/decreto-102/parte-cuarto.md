@@ -1,0 +1,2 @@
+Artículo cuarto: Los vehículos que transporten desperdicios, arena, ripio, tierra u otros materiales, ya sean sólidos o líquidos que puedan escurrir o caer al suelo, deberán estar habilitados de tal forma o llevar los dispositivos necesarios de manera que impidan que estos materiales escurran o caigan a la vía pública.
+Será responsable de la infracción a esta norma el dueño de la carga, si ello se puede determinar, o en su defecto o desconocimiento, el dueño o el conductor del vehículo.
