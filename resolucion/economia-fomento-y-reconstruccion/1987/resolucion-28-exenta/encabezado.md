@@ -1,0 +1,6 @@
+CONCEDE NUEVO PLAZO A LA COMISION LIQUIDADORA DE LA COOPERATIVA DE HUERTOS FAMILIARES MANUEL RODRIGUEZ LIMITADA, DE SANTIAGO
+Núm. 28 exenta.- Santiago, 16 de Enero de 1987.- Visto: Lo dispuesto en los artículos 53 y 132, del:, decreto, supremo N° 502, de 1978, del Ministerio de Economía, Fomento y Reconstrucción; en la Ley N° 16.436; en los decretos supremos N°s. 505, de 1966, y 232, de 1982, ambos de este Ministerio; en la resolución N° 1767, de 1982, del Departamento de Cooperativas de la Subsecretaria de Economía, Fomento y Reconstrucción, y en la resolución N° 600, de 1977, de la Contraloría General de la República.
+Considerando:
+Que la cooperativa de la referencia fue disuelta mediante decreto supremo N° 295, de 1968, del Ministerio de Economía, Fomento y Reconstrucción, Publicado en el Diario Oficial de fecha 29 de marzo del mismo año, designándose una comisión liquidadora encargada de practicar la liquidación del activo y pasivo de la entidad.
+Que el plazo que se otorgó a dicha comisión liquidadora para el cumplimiento de su cometido se encuentra vencido y es procedente fijar un nuevo plazo, con el objeto que se finiquiten trámites pendientes y se concluya la liquidación,
+Resuelvo:
