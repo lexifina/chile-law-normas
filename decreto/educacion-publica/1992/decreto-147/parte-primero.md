@@ -1,0 +1,1 @@
+Artículo Primero: Institúyese el 11 de mayo como "Día del Alumno" para los establecimientos educacionales de enseñanza básica y media. Cuando dicha fecha corresponda a sábado o domingo, el Día del Alumno será celebrado el día lunes inmediatamente siguiente.
