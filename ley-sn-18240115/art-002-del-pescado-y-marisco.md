@@ -1,0 +1,1 @@
+Art. 2.° Ninguna persona del pueblo sea de la calidad que fuere tiene título para exijir preferencia en el despacho del pescado y marisco, a todos y sin distincion se debe vender el que haya en las plazas.

@@ -1,0 +1,1 @@
+Art. 4.° Se permite por ahora el expendio del pan por petaqueros en las calles, o en puntos fijos, que no sean pulperías, bodegones, o cuartos desaseados e indecentes mientras se edifican y arreglan las plazas donde, necesariamente se haya de vender al público.

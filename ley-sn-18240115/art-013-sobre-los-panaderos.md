@@ -1,0 +1,1 @@
+Art. 13. Se encarga a la vijilancia del Juzgado de Abastos el cuidado de que no se introduzcan en esta ciudad harinas aterradas, agorgojadas, o mezcladas de semillas extrañas, y señaladamente de la que llaman ballico que es funestísima a la salud.

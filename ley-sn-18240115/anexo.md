@@ -1,0 +1,1 @@
+NOTA. En el mismo dia se pasó copia de este reglamento a los Jueces de Abastos, a quienes se ordenó por medio del Gobernador Intendente, que lo pusiesen inmediatamente en ejecucion; y posteriormente se encargó al mismo Gobernador Intendente que celase cuidadosamente su mas estricta observancia.
