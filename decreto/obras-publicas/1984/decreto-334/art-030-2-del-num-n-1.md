@@ -1,3 +1,0 @@
-Artículo 30.2.- Podrán participar en los concursos con Registro Especial, quienes cumplan con los requisitos establecidos para él, conforme el procedimiento definido en el artículo 12°.
-Si el número de inscritos en la categoría de la especialidad que se exige es inferior a tres, la Dirección o Secretaría Regional Ministerial que invita deberá llamar a una inscripción especial, la que sólo tendrá validez para la ejecución del trabajo de consultoría que motiva dicha inscripción especial.
-Si después de efectuado y resuelto el llamado a inscripción en Registro Especial, el número de inscritos sigue siendo inferior a tres, se procederá a invitar a presentar propuestas a estos consultores, siguiendo el procedimiento de selección establecido en el artículo 38°.

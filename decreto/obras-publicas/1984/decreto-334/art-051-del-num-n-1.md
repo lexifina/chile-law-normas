@@ -1,1 +1,0 @@
-Artículo 51°.- En los casos que corresponda, la liquidación final del contrato se hará efectiva dentro de los noventa días siguientes de la fecha de término del trabajo de consultoría, en las condiciones señaladas por aquél.

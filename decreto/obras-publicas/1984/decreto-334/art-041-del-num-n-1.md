@@ -1,4 +1,0 @@
-Artículo 41°.- Los contratos por trabajos de consultoría comenzarán a regir desde la fecha en que la resolución o decreto que lo aprobó ingrese totalmente tramitado a la Oficina de Partes respectiva.
-Esta fecha se consignará en las tres transcripciones de las resoluciones respectivas que el consultor deberá suscribir ante Notario, en señal de aceptación de su contenido, debiendo protocolizarse ante el mismo Notario uno de los ejemplares.
-El consultor deberá entregar, dentro del plazo de treinta días, contados desde el ingreso del decreto o resolución a la Oficina de Partes del Ministerio o de la respectiva Dirección, una de la transcripciones a que se refiere el artículo anterior para el archivo de la Dirección correspondiente, y otra, para informe respectivo, a la Fiscalía del Ministerio.
-Las transcripciones suscritas en la forma señalada en el inciso segundo, harán fe respecto de toda persona y tendrán mérito ejecutivo sin necesidad de reconocimiento previo.

@@ -1,2 +1,0 @@
-Artículo 83°.- El consultor que obtenga tres calificaciones sucesivas con nota igual o superior a 6, 5 en contratos pertenecientes a una especialidad podrá ser ascendido, previa solicitud, a la categoría inmediatamente superior del Registro en esa especialidad.
-Para poder optar a ello deberá acreditar los requisitos mínimos de calidad profesional y personal profesional establecidos en los artículos 18°, 19° y 21° del Título II.
