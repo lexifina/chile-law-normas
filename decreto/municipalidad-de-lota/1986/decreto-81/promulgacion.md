@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese al Sr. Intendente de la VIII Región, publíquese en el Diario Oficial y archivese.- Edmundo Vélez Montaño, Alcalde subrogante.- Jorge Chamorro Rodríguez, Secretario Municipal y de la Alcaldía.
