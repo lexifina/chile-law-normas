@@ -1,0 +1,6 @@
+# Ley 12.587: DEROGA EL DECRETO CON FUERZA DE LEY 9/9.975, DE 13 DE DICIEMBRE DE 1956, QUE FUSIONÓ EL SERVICIO DE EXPLOTACIÓN DE PUERTOS, DEPENDIENTE DEL MINISTERIO DE HACIENDA, Y LA DIRECCIÓN DE OBRAS PORTUARIAS DEL MINISTERIO DE OBRAS PÚBLICAS, EN UN SÓLO ORGANISMO QUE SE DENOMINARÁ DIRECCIÓN DE PUERTOS, DEPENDIENTE DEL MINISTERIO DE ECONOMÍA, QUEDANDO, EN CONSECUENCIA, SIN EFECTO LA FUSIÓN DE LOS REFERIDOS SERVICIOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27178&idVersion=1957-10-11>
+- Date: 1957-10-11 (LeyChile (BCN), versión «Única» vigente desde el 11 de octubre de 1957 (1957-10-11); publicada en el Diario Oficial el 11 de octubre de 1957, promulgada el 4 de octubre de 1957)
+- Text layer: html
+- Units: 1
