@@ -1,0 +1,1 @@
+Artículo 47. Créase el Comité de Normas para el Documento Electrónico, cuya función principal será asesorar al Presidente de la República con respecto a la fijación de normas técnicas que deberán seguir los órganos de la Administración del Estado para garantizar la compatibilidad de los distintos tipos de documentos electrónicos.

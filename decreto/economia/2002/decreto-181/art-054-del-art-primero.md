@@ -1,0 +1,1 @@
+Artículo 54. El Comité creado en el artículo 47, dentro del plazo de 90 días contados desde la fecha de entrada en vigencia del presente Reglamento, elaborará la norma técnica que permita que las comunicaciones por medios electrónicos efectuadas entre los órganos de la Administración del Estado y de éstos con los ciudadanos operen de manera efectiva y eficiente.
