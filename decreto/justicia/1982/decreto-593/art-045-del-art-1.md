@@ -1,2 +1,0 @@
-Artículo 45.- La cuota ordinaria será mensual o anual y tendrá un valor mínimo de____________________________ y un máximo de______
-Tanto la cuota de incorporación, como la ordinaria mensual serán determinadas para el período social correspondiente, dentro de los límites señalados en este artículo y en el anterior, por la Asamblea General Ordinaria, a proposición fundada del directorio y considerando las posibilidades económicas de la entidad.
