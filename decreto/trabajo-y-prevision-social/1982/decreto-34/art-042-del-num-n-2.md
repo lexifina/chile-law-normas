@@ -1,0 +1,1 @@
+Artículo 42º.- El Servicio otorgará una bonificación a los afiliados que tengan a sus hijos, cargas familiares del afiliado, en Jardín Infantil, la cual será de hasta un 50% del valor pagado por tal concepto.

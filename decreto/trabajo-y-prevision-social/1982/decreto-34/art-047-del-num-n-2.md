@@ -1,0 +1,1 @@
+Artículo 47º.- Para solicitar los préstamos señalados en los artículos 44º, 45º y 46º el afiliado deberá presentar la solicitud correspondiente, la que deberá ser avalada por, a lo menos, dos codeudores solidarios, funcionarios de la Dirección General de Deportes y Recreación.
