@@ -1,0 +1,1 @@
+Apruébase la "2ª Propuesta de Enmienda del Plan Regulador Comunal de San Felipe" para las Zonas C1, C2, C3, H4, H5, H6, H7, H8, I1, I2, E5, E6, E9, E10, además de las rectificaciones y anotaciones del texto en general de su Ordenanza.
