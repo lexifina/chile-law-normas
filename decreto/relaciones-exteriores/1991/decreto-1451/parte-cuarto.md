@@ -1,0 +1,1 @@
+Artículo cuarto.- La presente Comisión Especial dependerá de la Comisión Nacional Preparatoria de la Celebración del Quinto Centenario de la Llegada de Cristóbal Colón a América y deberá dar cuenta a la misma de las funciones realizadas.
