@@ -1,0 +1,4 @@
+Ley núm. 5,445
+DISPONE QUE EL PERSONAL DE PRISIONES QUEDA AFECTO AL REGIMEN DE RETIRO, INVALIDEZ Y MONTEPIO DE LA CAJA DE PREVISION DE LOS CARABINEROS DE CHILE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
