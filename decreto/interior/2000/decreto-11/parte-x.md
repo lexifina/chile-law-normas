@@ -1,0 +1,5 @@
+1.- Autorízase a la entidad denominada Asociación de Dializados y Transplantados, Asodi, filial Punta Arenas, para realizar una colecta pública en todo el territorio de la Región de Magallanes y Antártica Chilena, el día martes 29 de agosto de 2000.
+2.- Las utilidades, producto de esta colecta, serán destinadas para apoyar a los pacientes con Insuficiencia Renal Crónica.
+3.- Las personas que tendrán a su cargo la referida colecta son la señora Janet Enriqueta Pérez Pérez, representante legal de la institución, RUT 7.655.712-8, domiciliada en Ernesto Donoso Nº166, de esta ciudad y doña Edith del Carmen Vera Vera, RUT 9.262.161-8, domiciliada en Justo Alarcón Nº2936 de esta ciudad.
+4.- La referida asociación deberá remitir a esta Intendencia Regional, dentro del plazo de sesenta días contados desde la fecha de la realización de la colecta, un informe detallado y documentado de los ingresos obtenidos y de su inversión.
+5.- La autorización que se concede mediante el presente decreto obliga a Asodi a cumplir con las disposiciones que establece el decreto Nº955, de 03.06.74.
