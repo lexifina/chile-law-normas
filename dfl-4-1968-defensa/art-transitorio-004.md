@@ -1,0 +1,1 @@
+Artículo 4°.- A contar desde la fecha de publicación del presente D.F.L. los montepíos del personal fallecido y con goce de pensión de retiro por inutilidad de Segunda Clase, y actualmente afecto al Fondo de Revalorización, gozará del beneficio establecido en el artículo 198° del D.F.L. N° 1, de 1968.
