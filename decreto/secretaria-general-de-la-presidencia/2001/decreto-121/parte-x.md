@@ -1,0 +1,1 @@
+Nómbrase, a contar desde el 7 de noviembre de 2001, a don Gianni César López Ramírez, RUT 9.805.238-0, en el cargo de Director Ejecutivo de la Comisión Nacional del Medio Ambiente, grado 1C E.U.S., quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
