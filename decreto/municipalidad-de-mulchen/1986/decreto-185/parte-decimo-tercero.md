@@ -1,0 +1,1 @@
+Artículo décimo tercero: El Tesorero Municipal en cualquier momento, de oficio o a petición de parte, podrá corregir los errores o vicios de que adolezca la nómina de contribuyentes morosos, tales como duplicidad, modificación, boletines u órdenes de ingreso u otros pertinentes.
