@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Amigos de la Bomba Española Número Siete de Antofagasta", pudiendo actuar legalmente con el nombre "Centro de Amigos de la Bomba España", con domicilio en la Provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de junio de 2001 y 29 de octubre de 2002, otorgadas en la Notaría Pública de Antofagasta, de don Julio Alejandro Abasolo Aravena.
