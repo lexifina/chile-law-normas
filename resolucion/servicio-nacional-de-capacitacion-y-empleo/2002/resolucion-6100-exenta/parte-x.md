@@ -1,0 +1,3 @@
+1.- Revócase la autorización otorgada al organismo técnico de capacitación "Capacitación, Asesoría y Gestión Limitada" (Cap. Ase.Ges. Ltda.), RUT Nº 77.578.650-7, para actuar como organismo técnico de capacitación, cancelándose su inscripción en el Registro Nacional pertinente.
+2.- Pónganse los presentes antecedentes en conocimiento del Departamento Jurídico, para el inicio de las acciones legales que procedan.
+3.- Notifíquese la presente resolución al organismo técnico de capacitación sancionado mediante carta certificada y publíquese un extracto de la misma en el Diario Oficial, dentro del plazo de treinta días contados desde la fecha de su dictación.
