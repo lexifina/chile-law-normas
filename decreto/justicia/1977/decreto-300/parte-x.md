@@ -1,0 +1,3 @@
+1.-Concédese personalidad Jurídica a la corporación denominada "Corporación de Desarrollo Social del Sector Rural", con domicilio en la ciudad de Santiago, Región Metropolitana.
+2.-Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 5 de Octubre de 1976 y 3 de Enero de 1977, ambas otorgadas ante el notario público de Santiago don Patricio Zaldívar Mackenna.
+3.-La corporación cuya personalidad jurídica se concede por el presente decreto, deberá dar cumplimiento a las disposiciones del decreto ley N°349, de 1974, modificado por los decretos leyes N°s. 911, de 1975, y 1.623, de 1976.
