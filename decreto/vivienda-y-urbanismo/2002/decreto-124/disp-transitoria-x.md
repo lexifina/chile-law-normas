@@ -1,0 +1,3 @@
+Artículo transitorio.- Las modificaciones al D.S.
+Nº 62 (V. y U.), de 1984, contenidas en el presente decreto, regirán a partir de la fecha de su publicación en el Diario Oficial, pudiendo aplicarse, a partir de esa fecha, incluso a beneficiarios de selecciones realizadas con anterioridad, cuyos Certificados de Subsidio Habitacional se encuentren vigentes a la fecha de la respectiva operación, por ser más favorable para ellos, pero en este caso se aplicarán sólo a las actuaciones aún no realizadas y/o a los efectos aún no producidos.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
