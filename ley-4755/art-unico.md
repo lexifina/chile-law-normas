@@ -1,0 +1,1 @@
+Artículo único. Concédece, por gracia y por el plazo de diez años, a doña Catalina Elías viuda de Gutiérrez, el goce de una pensión de setenta y cinco pesos mensuales, la cual disfrutará con arreglo a lo dispuesto en la ley de montepío militar, y a contar desde el 1.o de Enero de 1930.
