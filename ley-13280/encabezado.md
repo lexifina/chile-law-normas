@@ -1,0 +1,3 @@
+DECLARA DUELO NACIONAL EL DIA DE LA SEPULTACION DE LOS RESTOS DEL ARZOBISPO DE SANTIAGO, CARDENAL JOSE MARIA CARO RODRIGUEZ.
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
