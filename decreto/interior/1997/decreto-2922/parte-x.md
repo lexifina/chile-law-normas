@@ -1,0 +1,1 @@
+Rectifícase el nombre de la beneficiaria de la pensión otorgada por Gracia, mediante Decreto Supremo de Interior Nº 946, de fecha 21 de abril de 1997, en el sentido de dejar establecido que su verdadero nombre es Alicia Icela Barraza Izquierdo y no Alicia Isela Barraza Izquierdo, como se consignó en el citado documento.
