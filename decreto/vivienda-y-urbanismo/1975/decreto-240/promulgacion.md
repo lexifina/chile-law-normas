@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército. Presidente de la República.- Carlos Granifo Harms, Ministro de la Vivienda y Urbanismo.- Raúl Benavides Escobar, General de División, Ministro del Interior.- Pedro Larrondo Jara, Capitán de Navío (AB), Subsecretario de Hacienda, Ministro de Hacienda subrogante.
+Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Arthur Clark Flores, Comandante de Grupo(I). Subsecretario de Vivienda y Urbanismo.
