@@ -1,0 +1,2 @@
+Artículo único: Reemplázase en el número 11 -Paso de Carirriñe-, de la letra M -Sujetos a la Jurisdicción de la Aduana de Puerto Montt-, del artículo tercero, del Decreto Supremo No. 1.230, de 1989, del Ministerio de Hacienda, las operaciones aduaneras que se indican, por las siguientes:
+"Pasos de personas y operaciones de admisión y salida temporal de vehículos y ganado y de exportación, controladas en punto Panguipulli."
