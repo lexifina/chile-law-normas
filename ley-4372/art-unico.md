@@ -1,0 +1,1 @@
+"Artículo único.- En atención a los servicios prestados a la Instrucción Pública por la educacionista doña Concepción Urbina v. de Villalón, concédesele, por gracia, una pensión de mil doscientos pesos ($ 1,200) anuales."
