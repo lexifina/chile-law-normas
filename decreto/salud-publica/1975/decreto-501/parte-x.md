@@ -1,0 +1,2 @@
+Compleméntase el decreto N.o 449, de 22 de Noviembre de 1974, publicado en el Diario Oficial, de 24 de Febrero de 1975, agregando el siguiente nuevo inciso:
+"Los profesionales generales de zona que se desempeñen en localidades que no tengan señalado un porcentaje especial, percibirán el 60% de asignación de estímulo, equivalente al mínimo señalado en el artículo 27, letra E) del decreto supremo N.o 110, de 1963, del Ministerio de Salud, Reglamentario de la ley 15.076".
