@@ -1,0 +1,1 @@
+Artículo 2º.- El cumplimiento y la adaptación a estas normas por las instalaciones existentes que incidan sobre el sistema nacional, no debe exceder a 10 años, por lo cual, las empresas concesionarias deben remitir a la Subsecretaría de Telecomunicaciones un Plan de Transición dentro de 270 días contados a partir de la fecha de promulgación del presente decreto.
