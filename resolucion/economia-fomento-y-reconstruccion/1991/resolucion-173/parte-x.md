@@ -1,0 +1,2 @@
+1. Autorízase la existencia legal de la Cooperativa de Consumo "Migracoop Ltda.". o "Migracoop", a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2. Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los Registros de don Julio Mario Angulo Matamala, Notario Público Titular de la ciudad de Coyhaique, bajo el Nº44, con fecha 17 de Octubre de 1991.
