@@ -1,0 +1,3 @@
+Artículo 9: La densidad habitacional máxima establecida para cada zona tiene por objeto determinar la cantidad de viviendas posibles de construir en cada predio y resulta de multiplicar la superficie neta del predio ya urbanizado por la cifra de densidad máxima para cada zona; cuando resulte una cifra con un decimal igual o superior a 5 se aproximará al número entero superior.
+Sólo se aceptará una vivienda por predio equivalente al tamaño mínimo predial establecido para cada zona.
+Cuando un predio por cualquiera causa pueda contener más de una vivienda, éstas deben construirse en forma aisladas unas de otras, no pudiendo existir entre cualquier punto de ellas una separación inferior a 8,00 m.
