@@ -1,0 +1,1 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, publíquese en extracto en el Diario Oficial, comuníquese y archívese.- Por orden del Sr. Presidente de la República, Alfonso Cáceres Riquelme, Ingeniero (E) en Geomensura, Secretario Regional Ministerial Bienes Nacionales, Región del Bío Bío (S).
