@@ -1,0 +1,1 @@
+Artículo cuarto: El Presidente de esta Comisión tendrá amplias facultades para citar a reuniones y reglamentar, en general el funcionamiento de esta comisión para el más adecuado y expedito ejercicio de su cometido.
