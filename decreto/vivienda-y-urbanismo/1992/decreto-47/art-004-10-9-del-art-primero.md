@@ -1,0 +1,1 @@
+Artículo 4.10.9. Los cines y locales de reunión, distintos a los patios de comida, con una carga de ocupación superior a 200 personas, que forman parte de un centro comercial cerrado, deberán disponer a lo menos de la mitad de sus salidas en forma independiente de las vías de evacuación del centro comercial.

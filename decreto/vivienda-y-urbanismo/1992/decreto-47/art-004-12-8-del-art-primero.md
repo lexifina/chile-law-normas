@@ -1,1 +1,1 @@
-Artículo 4.12.8. Los locales destinados a depósito de forrajes, aceite o materiales que se puedan inflamar o incendiar deben ser construidos con resistencia mínima al fuego de tipo a, aislados y cerrados.
+Artículo 4.12.8. Los locales destinados a depósitos de forraje o materiales que se puedan inflamar, deben ser construidos con una resistencia mínima al fuego equivalente a los establecimientos de bodegaje que señala la Tabla 3 del artículo 4.3.4. de este mismo Capítulo.

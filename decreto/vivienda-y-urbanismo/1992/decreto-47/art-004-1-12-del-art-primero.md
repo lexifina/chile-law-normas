@@ -1,0 +1,1 @@
+Artículo 4.1.12. Todas las instalaciones mecánicas, cuyo funcionamiento pueda producir ruidos o vibraciones molestas a los moradores del edificio, deberán consultar la aislación acústica necesaria y los dispositivos especiales que impidan las trepidaciones.
