@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA ADQUIRIR LA PROPIEDAD SITUADA EN CALLE AMUNATEGUI N.° 58, DE ESTA CAPITAL
+Por cuanto el Congreso Pleno ha dado su aprobación al siguiente
+Proyecto de Ley:
