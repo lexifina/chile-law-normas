@@ -1,0 +1,1 @@
+Artículo 3.o- Los aumentos de grados que se produzcan en virtud de la presente ley no se considerarán ascensos para los efectos del beneficio que establecen los artículos 59 y 60 del DFL. N.o 338, de 1960.
