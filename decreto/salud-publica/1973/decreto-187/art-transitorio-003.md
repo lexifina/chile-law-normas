@@ -1,0 +1,1 @@
+Artículo 3º.- La designación de los Representantes Provinciales y de los Representantes Departamentales a que se refiere el artículo 68º del presente Reglamento se efectuará una vez que el Consejo General del Colegio de Químico-Farmacéuticos de Chile determine la distribución geográfica y número de miembros que corresponda nombrar a cada Consejo Regional.
