@@ -1,0 +1,1 @@
+- José J. Latorre Muñoz, Alcalde.- Mario Carvajal Correa, Secretario Municipal.
