@@ -1,0 +1,1 @@
+Artículo transitorio. Los beneficios que se otorgan en la actualidad, en conformidad al artículo 1.o, letra d), de la ley N.o 6,935, serán reajustados de acuerdo con las modificaciones que se introducen por este texto a dicha ley y a contar de la vigencia de éste.
