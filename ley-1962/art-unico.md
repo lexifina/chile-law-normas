@@ -1,0 +1,1 @@
+ARTICULO UNICO. Inclúyese a Taltal i Tocopilla entre los puertos por los cuales, segun el artículo 118 de la lei sobre alcoholes número 1,515 de 18 de enero de 1902, puede importarse i esportarse alcoholes, licores espirituosos i vinos de todas clases.
