@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Pensionados y Montepiadas del ex Servicio de Seguro Social Población La Victoria Comuna de San Miguel", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 02 de abril de 1991 y 03 de febrero de 1992, otorgadas ante el Notario Público de Santiago, doña Gloria Patricia Cortés Escaida.
