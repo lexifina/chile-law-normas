@@ -1,0 +1,4 @@
+INTRODUCE MODIFICACIONES A LA ORDENANZA PARA EL COMERCIO ESTACIONADO Y AMBULANTE EN LA VIA PUBLICA
+Quilicura, 28 de Enero de 1986.- La Alcaldía Municipal decretó hoy lo que sigue:
+Núm. 11 exento.- Vistos estos antecedentes: La Ordenanza para el Comercio Estacionado y Ambulante en la vía pública, del 18 de Enero de 1978; la conveniencia de ampliar dicha Ordenanza comprendiendo en ella y dándole el mismo tratamiento que al comercio que se ejerce en la vía pública, al comercio menor que se realiza en quioscos y/o pequeños recintos en el antejardín de casas habitación; lo propuesto por la Dirección de Obras Municipales y lo informado por el Sr. Asesor Legal Municipal; y en ejercicio de las atribuciones que me confiere el Art. 12 del Decreto Ley N° 1.289, Ley Orgánica de Municipalidades y Administración Comunal.
+Decreto:
