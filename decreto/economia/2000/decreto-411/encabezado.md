@@ -1,0 +1,8 @@
+ESTABLECE PORCENTAJE DE DESEMBARQUE DE ESPECIES COMO FAUNA ACOMPAÑANTE DE RECURSOS QUE INDICA
+Núm. 411.- Santiago, 7 de agosto de 2000.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en memorándum técnico (R.Pesq.) Nº 2 de 11 de enero del año 2000; lo dispuesto en el DFL Nº 5 de 1983; Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 10.336; la resolución Nº 1.700, de 2000, de la Subsecretaría de Pesca; las comunicaciones previas a los Consejos Zonales de Pesca de la I y II Regiones; III y IV Regiones; V a IX Regiones e Islas Oceánicas y X y XI Regiones,
+Considerando:
+Que mediante resolución Nº 1.700 de 2000, de la Subsecretaría de Pesca se autorizó la extracción de determinadas especies hidrobiológicas, mediante la utilización de artes y aparejos de pesca que indica, quedando prohibida la realización de actividades pesqueras extractivas en contravención a la señalada medida de administración.
+Que es necesario establecer porcentajes de desembarque de las especies antes señaladas como fauna acompañante, con artes o aparejos distintos a los autorizados en la mencionada resolución.
+Que el artículo 3º letra e) de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para decretar el establecimiento de porcentaje de desembarque de especies como fauna acompañante.
+Que se ha comunicado previamente esta medida de administración a los Consejos Zonales de Pesca correspondientes,
+D e c r e t o:
