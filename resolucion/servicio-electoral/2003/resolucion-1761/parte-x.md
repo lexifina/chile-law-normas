@@ -1,0 +1,2 @@
+1.- Créanse a contar del día 5 de abril de 2004, en las localidades de Mininco y Pillanlelbún, comunas de Collipulli y Lautaro, respectivamente, Juntas Inscriptoras permanentes, cuyos territorios jurisdiccionales serán comunales.
+2.- Las Juntas Inscriptoras que se crean funcionarán, en período ordinario, los siete primeros días hábiles de los meses de junio, julio y agosto de cada año, y en los períodos extraordinarios que contempla la letra b) del inciso 1º del artículo 35 de la ley Nº 18.556.
