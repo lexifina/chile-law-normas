@@ -1,0 +1,1 @@
+Acéptase, a contar del 13 de marzo de 2003, la renuncia voluntaria presentada por don Leopoldo Reyes Aranis, RUT Nº5.892.838-0, como integrante del Consejo Directivo de la Comisión Chilena del Cobre, cargo en que fue designado por decreto supremo Nº 51, de 2002, del Ministerio de Minería.
