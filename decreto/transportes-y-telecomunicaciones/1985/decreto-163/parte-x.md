@@ -1,0 +1,3 @@
+Agrégase al Decreto Supremo N° 14 (TT. y TT.) del 14 de Febrero de 1983, que aprobó el Reglamento del Convenio sobre Transporte Marítimo, suscrito entre la República de Chile y la República Federativa del Brasil, a continuación del artículo 7° agregado por Decreto Supremo N° 10 (TT. y TT.) de 09 de Enero de 1985, el siguiente artículo:
+"Artículo 8°.- Los fletamentos de espacio, "Space Charter", solamente serán permitidos entre empresas autorizadas para operar en el tráfico bilateral y en naves propias o fletadas, matriculadas en Chile o Brasil, según corresponda.
+Las Autoridades Marítimas Competentes se comunicarán recíprocamente las autorizaciones concedidas".
