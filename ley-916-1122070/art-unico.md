@@ -1,0 +1,2 @@
+Artículo único.- Autorízase a las municipalidades de Santiago, San Bernardo i Ñuñoa para que puedan conceder, hasta por treinta años, el uso de sus calles, caminos i plazas para el establecimiento de alumbrado eléctrico i de ferrocarriles urbanos con traccion eléctrica o mecánica.
+La precedente autorizacion queda sujeta a las disposiciones que dicte el Presidente de la República para reglamentar al empleo de la fuerza eléctrica.
