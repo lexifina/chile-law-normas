@@ -1,0 +1,1 @@
+ART. 1° La presente ordenanza tiene por objeto regular la forma de cobro y el monto de los derechos municipales que deben pagar los que obtengan de la I. Municipalidad, una concesión, un permiso o reciban un servicio.
