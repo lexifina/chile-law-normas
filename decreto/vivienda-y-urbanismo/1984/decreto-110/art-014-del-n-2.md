@@ -1,0 +1,1 @@
+Artículo 14.- Estacionamientos. Todo proyecto de edificación en materia de estacionamientos estará sujeto a lo establecido en el artículo 480° de la Ordenanza General de Construcciones y Urbanización para las comunas categoría D.

@@ -1,0 +1,2 @@
+Artículo 1°.- Las disposiciones a que se refiere la presente ordenanza local, contienen normas referentes a zonificación y usos de suelo, subdivisión predial, condiciones de edificación, vialidad y de urbanización, las que regirán dentro del área territorial del Plan Regulador Comunal de San Antonio, de conformidad a lo graficado en los planos PRC.SA-02a y PRC.SA-02b, escala 1:5.000, en adelante los planos con los cuales se conforma un sólo cuerpo legal.
+Este cuerpo normativo complementa las disposiciones gráficas de los planos y prevalece sobre estos últimos.
