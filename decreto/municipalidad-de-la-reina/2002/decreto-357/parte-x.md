@@ -1,0 +1,1 @@
+Desestímase la solicitud de llamado a un plebiscito sobre la prolongación de calle Vicente Pérez Rosales, entre Valenzuela Puelma y Florencio Barrios, a través del Parque Intercomunal, por no ser esta materia propia de la esfera de competencia municipal.
