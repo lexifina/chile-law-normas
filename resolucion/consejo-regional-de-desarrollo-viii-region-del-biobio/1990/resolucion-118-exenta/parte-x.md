@@ -1,0 +1,1 @@
+1° Nómbrase, a contar del 26 de septiembre de 1989, Alcalde titular de la Municipalidad de Pinto, a don Héctor Raúl Carrasco Jara, cédula nacional de identidad No. 4.118.096-K 2° La persona designada deberá asumir sus funciones de inmediato, una vez recibida la presente resolución en la Municipalidad de Pinto.
