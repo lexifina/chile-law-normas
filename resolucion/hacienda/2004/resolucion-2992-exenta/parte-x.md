@@ -1,0 +1,1 @@
+Incorpórase a las Notas Explicativas la versión actualizada, que incluye la Tercera Enmienda, en español, correspondiente al texto oficial de las Notas Explicativas del Sistema Armonizado de Designación y Codificación de Mercancías, emitidas por la Organización Mundial de Aduanas, conforme a la traducción efectuada por la autoridad aduanera de España.
