@@ -1,0 +1,1 @@
+Artículo 1º.- Apruébase el Protocolo Adicional suscrito por los Países Miembros del Acuerdo de Cartagena el 5 de Octubre de 1976, cuyo texto es el siguiente: "PROTOCOLO ADICIONAL AL ACUERDO DE CARTAGENA "Los Gobiernos de Bolivia, Colombia, Chile, Ecuador, Perú y Venezuela, "Convienen, por medio de sus representantes Plenipotenciarios, debidamente autorizados, en lo siguiente:
