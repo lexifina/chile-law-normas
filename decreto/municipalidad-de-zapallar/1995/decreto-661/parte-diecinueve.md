@@ -1,0 +1,1 @@
+Artículo diecinueve: La plantación de toda especie arbórea, en los lugares señalados en los artículos uno y dos, requerirá de permiso municipal, que será gratuito, pero que deberá sujetarse a las instrucciones que ésta señale al efecto.
