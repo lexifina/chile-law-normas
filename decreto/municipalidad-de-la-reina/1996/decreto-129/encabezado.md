@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA ESPECIAL DE CIERROS DE PREDIOS, LIMPIEZA Y MANTENCION DE SITIOS ERIAZOS Y EVACUACION DE RESIDUOS VEGETALES
+Núm. 129.- La Reina, Marzo 1 de 1996.- Vistos: Que la Municipalidad de La Reina debe contar con una Ordenanza Especial de Cierros de Predios, Limpieza y Mantención de Sitios Eriazos y Evacuación de Residuos Vegetales; el Acuerdo N° 300, de fecha 29 de Febrero de 1996 del Concejo Municipal de La Reina; el Memorandum N° 137, de fecha 1° de Marzo de 1996, de la señora Directora de Secplac; y en uso de las atribuciones que me confieren los artículos 17 y 56, de la Ley N° 18.695; Ley Orgánica Constitucional de Municipalidades.
+Decreto:
