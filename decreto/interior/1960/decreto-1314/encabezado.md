@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO SOBRE APLICACION DE MULTAS POR EMPLEO DE PERSONAS NO AUTORIZADAS PARA EJERCER FUNCIONES DE OPERADOR O INSTALADOR ELECTRICO EN CINES Y TEATROS
+Núm. 1.314.- Santiago, 15 de Marzo de 1960.- Visto estos antecedentes; lo informado por la Dirección General de Servicios Eléctricos y de Gas en oficio N.o 557, de 5 de Febrero del año en curso; el dictamen N.o 11,127, de 1.o de Marzo en curso, de la Contraloría General de la República; lo establecido en el artículo 172 de la Ley General de Servicios Eléctricos, y teniendo presente la facultad que me confiere el número 2 del artículo 72.o de la Constitución Política del Estado,
+Decreto:
