@@ -1,0 +1,3 @@
+DESIGNA DIRECTOR DEL ESTABLECIMIENTO DE SALUD DE CARACTER EXPERIMENTAL "HOSPITAL PADRE ALBERTO HURTADO" AL DR. ERNESTO BEHNKE GUTIERREZ
+Núm. 9.- Santiago, 24 de enero de 2002.- Visto: lo dispuesto en el artículo 6º de la ley Nº 19.650; en los artículos 5º, 16º, 35º y 6º transitorio del decreto con fuerza de ley Nº 29, de 2000, del Ministerio de Salud; en los artículos 7º letra c) y 14º de la ley Nº 18.834; en los artículos 4º y 6º del decreto ley Nº 2.763 de 1979 y teniendo presente las facultades que me confiere el artículo 32º Nº 12 de la Constitución Política de la República de Chile,
+D e c r e t o:
