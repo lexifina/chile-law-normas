@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular, la extinción de la concesión de radiodifusión sonora en frecuencia modulada para la ciudad de Cañete, señal distintiva XQD-32, otorgada a don Climaco Hermosilla Silva por decreto supremo Nº 268, de 17 de noviembre de 1981, del Ministerio de Transportes y Telecomunicaciones.
