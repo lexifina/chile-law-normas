@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase la Convención Interamericana contra la Fabricación y el Tráfico Ilícitos de Armas de Fuego, Municiones, Explosivos y otros Materiales Relacionados y su Anexo, adoptada el 14 de noviembre de 1997 en Washington; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
