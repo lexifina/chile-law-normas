@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DE LOS SERVICIOS DE INFORMACION AERONAUTICA
+Santiago, 2 de Octubre de 1986.- S.E. Decretó hoy lo que sigue:
+Núm. 836.- Vistos: Lo propuesto por la Dirección General de Aeronáutica Civil en oficio ordinario N° 05/0/1897, de 15-Sep-1986; lo informado por la Auditoría de la Subsecretaría de Aviación en oficio ordinario N° 1567, de 30-Sep-1986, y lo dispuesto en el artículo 32, N° 8, de la Constitución Política de la República, y Considerando: que la Organización de Aviación Civil Internacional (OACI) de la cual Chile es miembro, ha elaborado un conjunto de normas para regular los Servicios de Información Aeronáutica, a cuyo efecto ha recomendado la aplicación de las disposiciones contenidas en el Anexo 15 al Convenio de Aviación Civil Internacional.
+Que lo propuesto por la Dirección General de Aeronáutica Civil en conformidad al artículo 3°, letra t), de la Ley N° 16.752, se encuadra dentro de las normas y métodos recomendados por la Organización de Aviación Civil Internacional,
+Decreto:
