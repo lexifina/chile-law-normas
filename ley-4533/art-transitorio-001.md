@@ -1,0 +1,1 @@
+Artículo 1.o Las personas jurídicas a que se refiere el artículo 89, que tengan treinta y tres años o más de existencia, adeudarán el impuesto desde la promulgación de la presente ley, y las que cumplieren los treinta y tres años con posterioridad a esa fecha, lo adeudarán desde que cumplan aquel plazo.
