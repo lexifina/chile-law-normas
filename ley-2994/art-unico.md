@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Suprímense los empleos de oficiales segundos de las Intendencias de Tarapacá, Antofagasta, Atacama, Coquimbo, Aconcagua, Talca i Concepcion, i los de oficiales terceros de las Intendencias de Santiago i Valparaiso.
