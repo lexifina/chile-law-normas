@@ -71,20 +71,25 @@ B.- REGIONAL
 Of. 5. Programa Subsidio Vivienda Básica
 Modalidad: Privada
 Alternativa de postulación: individual o colectiva
-Recursos disponibles: M$171.100
+Recursos disponibles: M$17.760 U.F.
 Localización: toda la I Región
 Ahorro mínimo requerido: 20 U.F.
 Fecha acreditación del ahorro: 30 de abril de 2000
 Of. 6. Programa Subsidio Vivienda Progresiva 1ª y 2ª
 Etapa
-Modalidad: Privada
-Alternativa de postulación: individual o colectiva
-Recursos disponibles: M$191.000
+Modalidad: Privada Alternativa de postulación: individual o colectiva
+Recursos disponibles: M$17.820 U.F.
 Localización: toda la I Región
 Ahorro mínimo para postulación:
 1ª Etapa: Acreditar sitio propio
 2ª Etapa: 5 U.F.
 Fecha acreditación del ahorro: 30 de abril de 2000
+Of. 7 Programa Subsidio Vivienda Progresiva
+Modalidad Privada 2ª Etapa
+Alternativa de postulación: individual o colectiva
+Localización: toda la Región
+Acreditar sitio propio
+Recursos disponibles: M$ 3.430 U.F.
 3º Decláranse lugares hábiles para presentar la
 postulación, los siguientes:
 Iquique: Remodelación Oscar Bonilla, Block D-11, primer
