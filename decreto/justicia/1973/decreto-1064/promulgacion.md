@@ -1,0 +1,2 @@
+Regístrese en la Contraloría General de la República, comuníquese y publíquese.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército y Presidente de la Junta de Gobierno.- Gonzalo Prieto Gándara, Ministro de Justica.- Oscar Bonilla Bradanovic, Ministro del Interior.
+Lo digo a U. para su conocimiento.- Dios guarde a U.- Max Silva del Campo, Subsecretario de Justicia.
