@@ -1,0 +1,1 @@
+Desígnase a don Eduardo Bitran Colodro, RUT No. 7.950.535-8, como integrante en la Comisión del artículo 4° del Decreto Ley No. 3.059, de 1979, de Fomento a la Marina Mercante Nacional, en representación del Ministerio de Hacienda.
