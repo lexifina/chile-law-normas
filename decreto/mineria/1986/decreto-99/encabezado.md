@@ -1,0 +1,9 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA EN DIAS SABADOS, DOMINGOS Y FESTIVOS Y EXIME DE LA OBLIGACION DE USAR DISCO DISTINTIVO FISCAL A LOS QUE SEÑALA
+Santiago, 27 de octubre de 1986.- Hoy se decretó lo que sigue:
+Núm. 99.- Visto : El Oficio Nº 2423 de 05 de septiembre de 1985 de Petrox S.A. Refinería de Petróleo y los Oficios Nºs. 1106 y 2032 de 26 de mayo de 1986 y 15 de septiembre de 1986, respectivamente, ambos de la Empresa Nacional del Petróleo, las disposiciones del Decreto Ley Nº 799 de 1974, modificado por el Decreto con Fuerza de Ley Nº 12-2345 de 1979 y las atribuciones que me confiero el Nº 8 del artículo 32 de la Constitución Política de la República.
+Considerando:
+1) Que Petrox Sociedad Anónima Refinería de Petróleo, tiene por objeto operar la Refinería ubicada en Talcahuano, lo que comprende producir, transportar por vía terrestre, marítima y oleoductos y comercializar productos derivados de hidrocarburos.
+2) Que la naturaleza de sus operaciones, unida a un alto grado de riesgo, existe dentro de su estructura organizacional, un Plan de Emergencia, asignando obligaciones y responsabilidades a diferentes trabajadores de distintos niveles, pero todos vinculados a satisfacer necesidades frente a siniestros imprevistos.
+3) Que la operación de la Refinería se desarrolla en forma continua, día y noche, durante todo el año, encontrándose los puntos de riesgos ubicados en distintos lugares, tales como, la Refinería propiamente tal, bocatomas sobre río Bío-Bío, almacenamiento de agua de refrigeración situado en un cerro cercano a la Refinería, terminal San Vicente y finalmente oleoducto que se extiende desde la Refinería hasta San Fernando, en la VI Región.
+Todo lo anterior obliga a la empresa a mantener al personal del Plan de Emergencia dispuesto para que en forma rápida pueda trasladarse a los puntos de siniestros a cualquier hora y a cualquier día incluyendo Sábados, Domingos y Festivos.
+Decreto:
