@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Grupo de Transferencia Tecnológica de Traiguén", que usará la sigla "GTT - Traiguén", con domicilio en la provincia de Malleco, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de octubre de 1988 y 10 de octubre de 1989, otorgadas ante los Notarios Públicos de Traiguén, don Marcelo Cay Pasche y de Santiago, don Juan Ricardo San Martín Urrejola.
