@@ -1,0 +1,4 @@
+1.- Reajústanse en un 25 las tarifas de los servicios que contempla el decreto supremo (TT. y TT.) N° 465 publicado en el Diario Oficial del 17 de Enero de 1975.
+2.- Reajústanse las tarifas de los servicios que contempla el decreto supremo (TT. y TT.) N° 465 de 1975, incluido el reajuste del número anterior, en un 3,68% a partir del 1° de Julio de 1983.
+3.- Fíjase en US$ 0.87 por tonelada, la tarifa del servicio de transferencia para las cargas en tránsito hacia o desde Bolivia por el Puerto de Arica, que lleguen mediante contrato de fletes en condiciones F.I.O. y que sean operadas en las modalidades. "combinación de elementos de propiedad de la Empresa y elementos ajenos a ella" o "con equipos de transferencia y personal ajenos a la Empresa".
+4.- Fíjase en US$ 1.02 por tonelada, la tarifa mencionada en el punto anterior, a partir del 1° de Julio de 1983.
