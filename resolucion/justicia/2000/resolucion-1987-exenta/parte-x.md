@@ -1,0 +1,1 @@
+Modifícase el número 1 de la resolución exenta Nº 1.108, de 1989, del Servicio de Registro Civil e Identificación en el sentido de intercalar a continuación de la frase ''marca de agua con la efigie de don Diego Portales'' lo siguiente: ''o marca de agua con el logotipo de la Casa de Moneda de Chile''.
