@@ -1,2 +1,1 @@
-Artículo 3º.- El presente reglamento comenzará a regir a contar de la fecha de su publicación en el Diario Oficial.
-La Junta Directiva se constituirá dentro del plazo de quince días de la publicación del presente reglamento en el Diario Oficial y fijará los porcentajes y monto de las ayudas, beneficios y préstamos que regirán en 1967.
+Artículo 3º Transitorio.- Derógase el decreto Nº345, del 24 de Abril de 1959, del ex Ministerio de Salud Pública y Previsión Social, publicado en el Diario Oficial de 24 de Junio de 1959, que aprobaba el Reglamento Orgánico para la Sección Bienestar de la Oficina de Presupuestos y Finanzas del Ministerio de Hacienda.
