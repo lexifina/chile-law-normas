@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Fundación Departamento Universitario Obrero y Campesino de la Universidad Católica de Chile", con domicilio en el departamento de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas 28 de Diciembre de 1973 y 6 de Septiembre de 1974, otorgadas ante el notario de Santiago don Sergio Rodríguez Garcés.
