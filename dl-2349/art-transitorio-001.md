@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el inciso primero del artículo 4° y en el artículo 8° no se aplicará a las operaciones aprobadas por la autoridad competente con anterioridad a la vigencia de este decreto ley.
