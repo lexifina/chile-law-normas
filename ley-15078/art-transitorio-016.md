@@ -1,0 +1,1 @@
+Artículo 16.o- Si por cualquier motivo, algún funcionario de los Servicios a que se refiere el artículo 1.o permanente no tuviere vigente una calificación se tendrá por tal, para los efectos de lo previsto en el artículo 2.o permanente, la última que le hubiere sido aplicada.
