@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que invierta hasta la suma de cincuenta mil pesos en hacer los estudios definitivos de un ferrocarril que una a la ciudad de Chillan con Tomé i Penco.
