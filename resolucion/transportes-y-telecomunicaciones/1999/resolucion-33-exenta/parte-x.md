@@ -1,0 +1,1 @@
+Asígnase el número Nº 45 a la Línea de Buses Urbanos, en la ciudad de Osorno, denominada como ''Centenario Nº 22'', por la Soc. de Transportes Centenario Ltda., inscrita con el folio Nº 932, en el Registro Nacional de Servicios de Transporte de Pasajeros, a cargo de esta Seremi.
