@@ -1,0 +1,1 @@
+Derógase, a contar de la fecha de publicación en el Diario Oficial del presente decreto, el Decreto Exento de Hacienda N° 73, de 1995, publicado en el Diario Oficial con fecha 13 de Mayo de 1995, mediante el cual se estableció una sobretasa arancelaria provisoria de 5%, sobre el valor aduanero en la importación de maíz, que se clasifica en la Subposición arancelaria 1005.9000.
