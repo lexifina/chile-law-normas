@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Empresa del Ferrocarril de Arica i Tacna, o a quien sus derechos represente, una prórroga de dieziocho meses contada desde la promulgacion de esta lei, para que concluya i entregue al servicio público la prolongacion de dicho ferrocarril hasta el punto denominado San Francisco.
