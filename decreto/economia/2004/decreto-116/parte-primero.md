@@ -1,0 +1,1 @@
+Artículo primero. Otórgase a Metrogas S.A., RUT Nº 96.722.460-K, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red, en la comuna de Pudahuel, Región Metropolitana, en la zona definida en el artículo segundo del presente decreto.
