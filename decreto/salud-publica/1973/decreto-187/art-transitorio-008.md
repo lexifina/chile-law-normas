@@ -1,0 +1,2 @@
+Artículo 8º.- Los Consejos Regionales creados por la ley Nº 7.205 harán inventario de sus bienes, suscrito por el Presidente, el Secretario y el Tesorero del respectivo Consejo Regional y lo enviarán al Consejo General del Colegio de Farmacéuticos de Chile, dentro de la segunda quincena del mes de Marzo de 1973.
+Para los efectos del inciso anterior, el Consejo General del Colegio de Farmacéuticos de Chile lo hará como Consejo Regional Santiago.
