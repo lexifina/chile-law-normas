@@ -1,0 +1,1 @@
+Artículo único.- La calle actualmente denominada "Unión Soviética" ubicada en el sector Forestal de la Comuna de Viña del Mar, Provincia de Valparaíso, V Región del mismo nombre, pasará a denominarse "Antonio Subercaseaux Vicuña".
