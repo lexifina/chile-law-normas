@@ -1,0 +1,1 @@
+Artículo 3°: Modifícase el N° 8 de D.S. N° 363 de 18 de Abril de 1991, modificado por el N° 8 del D.S. N° 4 de 6 de Enero de 1992, ambos del Ministerio del Interior, en el sentido de reemplazar el punto seguido de la parte inicial de esta disposición, por una coma, y de agregarle la siguiente frase "y que podrá tener la calidad de integrante del mismo Consejo".
