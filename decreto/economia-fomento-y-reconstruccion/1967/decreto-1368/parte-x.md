@@ -1,0 +1,3 @@
+1º- Autorízase la existencia legal de la "Cooperativa de Servicio de Agua Potable de La Chiripa Limitada", de La Chiripa, departamento y provincia de Linares;
+2º- Apruébase el estatuto por el cual ha de regirse dicha cooperativa, en conformidad a los terminos contenidos en el documento privado protocolizado con fecha 10 de Mayo de 1967, ante el notario de Santiago, don Ramón Valdivieso Sánchez, y
+3º- Concédese un plazo de tres meses, contados desde la fecha de publicación del presente decreto para que la "Cooperativa de Servicio de Agua Potable de La Chiripa Limitada", de La Chiripa, departamento y provincia de Linares, inicie sus operaciones sociales.
