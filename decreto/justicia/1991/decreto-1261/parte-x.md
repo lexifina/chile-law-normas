@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de la Asociación de Funcionarios de la Ilustre Municipalidad de Pudahuel", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas, de 24 de mayo de 1990 y 10 de septiembre y 02 de octubre de 1991 ambas otorgadas ante el Notario Público de Santiago, don Humberto Quezada Moreno.
