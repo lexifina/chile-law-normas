@@ -1,0 +1,1 @@
+Tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República.- Norman Bull de la Jara, Ministro de Economía, Fomento y Reconstrucción, Subrogante. Lo que transcribo a Ud, para su conocimiento, saluda a Ud., Norman Bull de la Jara, Subsecretario Economía, Fomento y Reconstrucción,
