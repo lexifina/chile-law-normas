@@ -1,0 +1,2 @@
+Artículo único: Sustitúyase el artículo segundo transitorio del decreto supremo Nº 266 de 2000, del Ministerio de Transportes y Telecomunicaciones, que modifica decreto que reglamenta las condiciones técnicas y de explotación para la prestación de servicio público telefónico en zonas rurales, por el siguiente:
+Artículo segundo: Los servicios autorizados deberán adecuarse a lo dispuesto en el presente decreto a partir del 1 de enero del año 2002.
