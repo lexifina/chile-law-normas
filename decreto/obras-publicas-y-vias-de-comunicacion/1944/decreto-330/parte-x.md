@@ -1,0 +1,2 @@
+Sustitúyese el N.o 21, del artículo 150 del Reglamento Orgánico de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado, aprobado por decreto supremo N.o 1,416, de 19 de Julio de 1935, por el siguiente:
+"N.o 21. Autorizar a los funcionarios de la Caja que deberán firmar los cheques de las Cuentas Corrientes bancarias de la Institución. Todo cheque deberá llevar dos firmas autorizadas".
