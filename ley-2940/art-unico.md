@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Auméntase en dieciocho mil pesos ($ 18,000) el monto del ítem 200 del Presupuesto de Guerra destinado a pagar los jornales de la Fábrica de Calzado para el Ejército, i disminúyese en igual suma el ítem 272, que tiene por objeto comprar materiales para la misma Fábrica.
