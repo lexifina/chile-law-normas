@@ -1,0 +1,2 @@
+1.- Otórgase el patrocinio oficial del Gobierno y el carácter de Feria Internacional a la Exposición Industrial del Norte, EXPOIN' 90, organizada por la Asociación de Industriales de Antofagasta Asociación Gremial, la que se realizará en la ciudad de Antofagasta, entre los días 20 de noviembre y 10 de diciembre de 1990, ambas fechas inclusive.
+2.- La exposición a que se refiere este decreto gozará de la exención de impuestos fiscales y municipales establecidos en la Ley No. 11.534.
