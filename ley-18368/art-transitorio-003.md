@@ -1,0 +1,1 @@
+Artículo 3°.- El aporte fiscal, directo o indirecto, y el crédito fiscal universitario que corresponden al Instituto Profesional de Iquique y a sus alumnos, determinados en conformidad a lo establecido en el decreto con fuerza de ley N° 4, de 1981, corresponderán a la Universidad Arturo Prat.
