@@ -1,0 +1,1 @@
+Artículo 3.o- Los miembros de la Comisión creada en el artículo 1.o transitorio gozarán de una remuneración de $ 250 por sesión a que asistan, con un máximo de $ 30.000 anuales, excepto el actuario, que tendrá la remuneración que le fije la comisión.
