@@ -1,6 +1,6 @@
 # DFL 2: FIJA TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DEL CODIGO CIVIL DE LA LEY DE MATRIMONIO CIVIL DE LA LEY SOBRE REGISTRO CIVIL, DE LA LEY N° 7.613, QUE ESTABLECE DISPOSICIONES SOBRE ADOPCION, DE LA LEY N° 18.703, QUE DICTA NORMAS SOBRE ADOPCION DE MENORES Y DEROGA LA LEY N° 16.346, Y DE LA LEY N° 14.908, SOBRE ABANDONO DE FAMILIA Y PAGO DE PENSIONES ALIMENTICIAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3551&idVersion=2000-05-30>
-- Date: 2000-05-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de mayo de 2000 (2000-05-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3551&idVersion=2003-10-03>
+- Date: 2003-10-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de octubre de 2003 (2003-10-03))
 - Text layer: html
 - Units: 2793
