@@ -1,0 +1,4 @@
+1.- Prorrógase la postergación de permisos de subdivisión, loteo y urbanización predial y de construcción, por un período de nueve (9) meses a contar del 25-12-2002 y hasta el 25-09-2003, en el sector Recreo de Viña del Mar de conformidad a lo establecido en el artículo 117º inciso segundo del D.F.L. Nº458 (V. y U.) de 1975 Ley General de Urbanismo y Construcciones, con lo que se cumple el plazo máximo permitido de doce (12) meses.
+2.- El sector donde será aplicable lo indicado en el resuelvo 1 de la presente resolución, corresponde al área definida por la poligonal
+1-2-3-4-5-6-7-8-9-10-11-12-1, graficada en el plano PPPSR-01 a esc. 1:5.000 elaborado por la Asesoría Urbana Municipal.
+3.- Esta resolución deberá publicarse en el Diario Oficial y en algún diario de los de mayor circulación en la comuna.
