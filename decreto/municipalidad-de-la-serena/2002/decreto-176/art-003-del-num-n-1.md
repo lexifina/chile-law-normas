@@ -1,0 +1,2 @@
+Artículo 3º: El otorgamiento, renovación, caducación y traslado de patentes de alcoholes se establecerá por decreto alcaldicio, previo acuerdo del Concejo Municipal, una vez cumplidas todas las exigencias legales y reglamentarias.
+Para otorgar, renovar y trasladar patentes de alcoholes se oirá, previamente, a la Junta de Vecinos correspondiente de acuerdo al procedimiento estipulado por el municipio en su Ordenanza de Alcoholes.

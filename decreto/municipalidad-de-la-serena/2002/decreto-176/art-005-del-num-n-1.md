@@ -1,0 +1,1 @@
+Artículo 5º: Durante la temporada estival, considerando como tal, el período que se inicia a partir del 15 de diciembre y termina el 15 de marzo, los horarios de cierre de los establecimientos señalados en el artículo precedente se extenderán en una hora.
