@@ -1,0 +1,1 @@
+Tercero.- Publíquese la presente Resolución y el texto completo de la Ordenanza en el Diario Oficial de la República de Chile, un extracto de ambos en un diario de mayor circulación en la comuna y archívense los planos PRMC-01 y PRMC-02 en el Conservador de Bienes Raíces respectivo.
