@@ -1,0 +1,2 @@
+Artículos transitorios
+Artículo 1.o El beneficio contemplado en el inciso primero del Art. 2.o del presente reglamento no podrá invocarse en aquellos casos en que, por aplicación de las disposiciones legales y reglamentarias anteriores a la vigencia de la ley 14,140, el no ser imponente de la institución hizo perder la opción, siempre que se hubiese otorgado ya escritura de compraventa sobre el respectivo inmueble a otro comprador.
