@@ -1,0 +1,1 @@
+Artículo transitorio.- La rendición de cuentas a que se refiere el inciso segundo del artículo 15 de la ley Nº 17.976, deberá efectuarse en la forma dispuesta en dicho artículo, dentro del plazo de 90 días, contado desde la publicación del presente decreto ley.
