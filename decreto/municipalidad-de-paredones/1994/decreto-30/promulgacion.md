@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las oficinas municipales, cúmplase y archívese.- Mirella Catalán Urzúa, Alcalde.- Jaime García Ramírez, Secretario Municipal.
