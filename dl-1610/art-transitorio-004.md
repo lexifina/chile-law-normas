@@ -1,0 +1,1 @@
+Artículo 4°.- El personal en retiro al 31 de Diciembre de 1973 y sus asignatarios de montepío tendrán derecho a la reliquidación de sus pensiones en el caso de hallarse en la situación prevista en el artículo 46°, letra a), cuarto inciso, a contar desde el 1° de Enero de 1974.
