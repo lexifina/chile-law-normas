@@ -1,0 +1,1 @@
+Artículo único: Declárase, por gracia, que el tiempo de 4 años y 3 meses de desafiliación, ya reconocidos a doña Marie Larre Salgado, son válidos para todos los efectos legales, y, en especial para cumplir 25 años de servicios y obtener con ello la jubilación correspondiente, por intermedio de la Caja Nacional de Empleados Públicos y Periodistas.
