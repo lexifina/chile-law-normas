@@ -1,0 +1,1 @@
+Artículo único: En el artículo 3°, letra J, número 4, del Decreto Supremo N° 1.230, de 1989, del Ministerio de Hacienda, relativo al punto habilitado Paso de Maipo, sujeto a la jurisdicción de la Aduana Metropolitana, agrégase con carácter de habilitación "Permanente", la operación aduanera de "Importación de graneles gaseosos".
