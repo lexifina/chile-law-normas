@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Niños en la Huella (Menores de la calle)", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 4 de marzo de 1996 y 14 de febrero de 1997, otorgadas ante los Notarios Públicos de Iquique, don Raúl Arancibia Cerda, suplente de don Néstor Araya Blazina, y don Manuel Schepeler Raveau, respectivamente.
