@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, José Pablo Arellano Marín, Ministro de Educación.- Carlos Figueroa Serrano, Ministro del Interior.
+Lo que transcribo a usted para su conocimiento.- Jaime Pérez de Arce, Subsecretario de Educación.
