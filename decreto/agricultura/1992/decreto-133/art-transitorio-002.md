@@ -1,0 +1,1 @@
+ARTICULO 2°- Los propietarios de criaderos de animales silvestres terrestres que no hayan comunicado su instalación al Servicio Agrícola y Ganadero, deberán hacerlo dentro del plazo de 60 días, contados desde la fecha de publicación del presente reglamento en el Diario Oficial.
