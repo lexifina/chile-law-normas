@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Sociedad Chilena de Profesionales del Caucho'', que también podrá usar la sigla ''Sochicau'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de abril de 1998, 29 de julio y 29 de octubre de 1999, otorgadas ante el Notario Público de Santiago, don Jaime Morandé Orrego.
