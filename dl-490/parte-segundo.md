@@ -1,0 +1,1 @@
+Artículo segundo.- Derógase la letra e) del artículo 3° del decreto con fuerza de ley N° 25, de 29 de Octubre de 1959, y suprímese la frase final: "con excepción del Consejo de Defensa del Niño", insertada en su inciso último.
