@@ -1,0 +1,2 @@
+Artículo único.-Autorízase al Presidente de la República, por el término de un año, para que con el acuerdo del Consejo de Estado, contrate para el cosumo de la Agricultura Nacional, por medio de propuestas públicas i por un plazo que no exceda de siete años, la esplotacion de las Covaderas ubicadas desde el puerto de Coquimbo hasta el de Arica.
+Las estipulaciones del contrato consignarán aquellas condiciones de los contratos anteriores, que consulten el interes Fiscal i el de la Agricultura Nacional.
