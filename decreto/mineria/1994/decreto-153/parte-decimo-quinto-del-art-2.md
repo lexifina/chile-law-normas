@@ -1,0 +1,1 @@
+Artículo Décimo Quinto: El quórum para las sesiones de directorio y la mayoría para adoptar acuerdos será de ... de sus miembros con derecho a voto. En caso de empate, el presidente del directorio o el director suplente que lo reemplace tendrán voto dirimente.

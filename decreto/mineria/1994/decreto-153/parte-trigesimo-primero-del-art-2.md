@@ -1,0 +1,1 @@
+Artículo Trigésimo Primero: En todo lo no previsto en estos estatutos regirán las disposiciones de los artículos doscientos a doscientos cinco del Código de Minería. En todo caso, no serán aplicables las disposiciones de la sección primera del párrafo segundo del Título XI del Código de Minería.
