@@ -1,0 +1,3 @@
+AUTORIZA MANTENCION DE CLAUSULA QUE INDICA DEL CONTRATO FIRMADO EL 04 DE MAYO DE 1984 ENTRE LA EMPRESA NACIONAL DEL PETROLEO, CON SIGNAL METHANOL INC., HOY CAPE HORN METHANOL LIMITED
+Núm. 91.- Santiago, 29 de Enero de 1988.- Vistos: Lo expuesto por la Empresa Nacional del Petróleo, en comunicación de 16 de septiembre de 1986 dirigida al Ministerio de Hacienda; el informe favorable contenido en la resolución No. 266, de 01 de diciembre de 1987, pronunciada por la Comisión Resolutiva; lo dispuesto en el inciso final del artículo 4_ del decreto ley No. 211, de 1973 y las facultades que me confiere el artículo 32, No. 8 de la Constitución Política de la República, dicto el siguiente:
+Decreto:
