@@ -1,0 +1,6 @@
+# Ley 17.013: AUTORIZA A LA MUNICIPALIDAD DE ÑUÑOA PARA CONTRATAR UNO O MAS EMPRESTITOS QUE PRODUZCAN HASTA LA SUMA DE E° 8.270.000, CON EL FIN DE INVERTIRLO EN LA EJECUCION DE DIVERSAS OBRAS DE ADELANTO LOCAL; PARA SU SERVICIO DESTINA EL RENDIMIENTO DE LA TASA UNICA QUE GRAVA EL AVALUO IMPONIBLE DE LOS BIENES RAICES DE ESA COMUNA, SEÑALADA EN LA LETRA E) DEL ARTICULO 2° DEL DECRETO 2.047, DE 29 de JULIO de 1965, DE HACIENDA, REGLAMENTARIO DE LA LEY 15.021
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28755&idVersion=1968-11-15>
+- Date: 1968-11-15 (LeyChile (BCN), versión «Única» vigente desde el 15 de noviembre de 1968 (1968-11-15); publicada en el Diario Oficial el 15 de noviembre de 1968, promulgada el 9 de octubre de 1968)
+- Text layer: html
+- Units: 11
