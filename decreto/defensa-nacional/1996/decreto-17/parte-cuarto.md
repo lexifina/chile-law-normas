@@ -1,1 +1,0 @@
-Cuarto.- Las Autoridades, Jefes de Servicios y demás Directivos de la Administración del Estado, dentro del ámbito de sus respectivas competencias, prestarán a la Comisión toda la colaboración que se les solicite.
