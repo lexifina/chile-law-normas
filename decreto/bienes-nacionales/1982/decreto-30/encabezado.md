@@ -1,0 +1,5 @@
+DESAFECTA DE SU CALIDAD DE TAL, SECTOR DE PARQUE NACIONAL QUE INDICA
+Núm. 30.- Santiago 14 de Enero de 1982.- Vistos estos antecedentes: lo informado por el Ministerio de Agricultura en oficio N° 573, de 1981: por la Asesoría Ecológica del Ministerio de Bienes Nacionales en oficio interno N° 35, de 1981 y por la División de Bienes Nacionales en oficio interno N° 35, de 1981 y por la División de Bienes Nacionales en oficio N° 3.191, de 1° de Diciembre del mismo año;
+Teniendo presente: los decretos N°s. 552, de 1926 y 338, de 1950, ambos del ex Ministerio de Tierras y Colonización, actual Ministerio de Bienes Nacionales, mediante los cuales se creó el Parque Nacional "Vicente Pérez Rosales";
+Considerando: que la zona que se desafecta no cumple con los requisitos que debe tener un Parque Nacional debido a la deforestación, conversión en pastizales de especies foráneas y la presencia de centenares de cabezas de ganado vacuno, así como la existencia de un complejo lechero en su interior; en virtud de lo dispuesto en el Art. 21° del D.L. N° 1939, de 1977,
+Decreto:
