@@ -1,0 +1,1 @@
+Artículo 32: En las sesiones de audiencias públicas las funciones del presidente son las de atender los temas tratados, que deben ser pertinentes a la municipalidad, para posteriormente coordinar las acciones que correspondan, con la finalidad de resolver los temas tratados.
