@@ -24,7 +24,7 @@ B 45º20'47,10" 073º42'42,70"
 C 45º20'36,50" 073º42'32,10"
 D 45º20'22,40" 073º43'10,40"
 4) En el sector denominado Islote Queulat, un área inscrita en la figura irregular, cuyos vértices tienen las siguientes coordenadas:
-(CARTA SHOA Nº8500; ESC. 1:250.000; 1ª ED. 1949)
+(CARTA SHOA Nº8500; ESC. 1:80.000; 1ª ED. 1949)
 Vértices Latitud S. Longitud W.
 A 44º29'27,00" 072º36'15,00"
 B 44º29'22,00" 072º36'46,00"
@@ -39,14 +39,16 @@ B 44º19'20,00" 072º55'00,00"
 C 44º19'16,00" 072º55'24,00"
 D 44º19'50,00" 072º56'03,30"
 E 44º19'55,00" 072º54'57,00"
-6) En el sector denominado Cerro Colorado, un área inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes:
+6) En el sector denominado Cerro Colorado, un área
+inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes:
 Sector A
 (CARTA SHOA Nº7400; ESC. 1:200.000; 3ª ED. 2000)
 Vértices Latitud S. Longitud W.
 A 43º47'23,00" 072º58'57,00"
 B 43º47'30,00" 072º59'22,00"
 C 43º48'36,00" 072º58'38,00"
-7) En el sector denominado Cerro Colorado, un área inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes:
+7) En el sector denominado Cerro Colorado, un área
+inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes:
 Sector B
 (CARTA SHOA Nº7400; ESC. 1:200.000; 3ª ED. 2000)
 Vértices Latitud S. Longitud W.
@@ -129,8 +131,9 @@ A 44º57'03,40" 073º29'23,30"
 B 44º57'11,10" 073º29'43,40"
 C 44º57'16,00" 073º29'42,30"
 17) En el sector denominado Isla Costa, un área inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes
-(CARTA SHOA Nº8600; ESC. 1:150.000; 1ª ED. 1950)
-Vértices Latitud S. Longitud W.
+(CARTA SHOA Nº8600; ESC. 1:70.000; 1ª ED. 1950)
+ECONOMIA
+Vértices Latitud S. Longitud W. Art. 2°
 A 45º14'17,00" 073º33'25,00"
 B 45º14'10,00" 073º33'09,60"
 C 45º13'53,00" 073º33'12,00"
