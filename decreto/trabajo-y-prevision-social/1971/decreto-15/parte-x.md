@@ -1,0 +1,3 @@
+Agrégase el siguiente artículo transitorio al Reglamento General de Préstamos Hipotecarios, para las Instituciones de Previsión, aprobado por decreto Nº 148, de 1963, de este Ministerio:
+"Autorízase a la Caja de Previsión de Empleados Particulares para vender las viviendas de la población "José Santos Ossa Nº 1", de Conchalí, a sus actuales ocupantes, que las detentan en razón de habérseles asignado por acuerdo del Consejo de la Caja.
+El Consejo de la Institución fijará los precios de venta sin sujeción a limitación alguna. El precio y los dividendos respectivos, serán reajustables en los términos establecidos en el artículo 68 del DFL. Nº 2, de 1959.
