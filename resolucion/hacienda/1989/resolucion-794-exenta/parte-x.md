@@ -1,0 +1,1 @@
+Desígnase a la Abogado doña Marta Catalina Moreno Romanini Rut. 6.977.083-5, grado 8° EU. Nivel III del Escalafón de Directivos, para que se desempeñe como Abogado Provincial en la provincia de Talca VII Región.
