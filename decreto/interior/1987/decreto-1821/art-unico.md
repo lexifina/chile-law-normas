@@ -1,0 +1,1 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1º, 4º, 46º, 47º y 51º de Estatuto del Club Deportivo "San José de Apalta", Unidad Vecinal Nº 19 (ex - 4), Comuna de Santa Cruz (ex - Palmilla), aprobado por Decreto Supremo de Interior Nº 230, de 1978, publicado en el Diario Oficial Nº 30.052, de 1978, Exp. 1631/78, VI Región.
