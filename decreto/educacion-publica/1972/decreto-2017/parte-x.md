@@ -3,4 +3,4 @@ La Ponchera que fue obsequiada por el Zar Alejandro III de Rusia al almirante se
 El Fuerte de San Diego de Tucapel, ubicado en el pueblo de Tucapel, departamento de Yungay, provincia de Ñuble.
 El Parque de la Viña Santa Rita, en Alto Jahuel, incluyendo la casa principal, la casa que fue de doña Paula Jaraquemada, la capilla y las bodegas, con una superficie aproximada de 40 Hás. y con los siguientes deslindes: Norte, camino de acceso al fundo Viña Santa Rita; Sur, el mismo camino desde Alto Jahuel; Este, prolongación del mismo camino, y Oeste, canal Huidobro.
 El reloj, con su torre, ubicado en la Estación Barón de los Ferrocarriles del Estado, provincia de Valparaíso, por tratarse de una pieza de la segunda mitad del siglo XIX.
-El edificio de la antigua Aduana de Antofagasta, ubicado en calle Baquedano N° 2714 al 2786, de dicha ciudad, con una superficie de 1.774,50 m2.
+El edificio de la antigua Aduana de Antofagasta, ubicado en Avenida Balmaceda esquina Simón Bolívar, en un espacio de 30 metros de frente y contrafrente, y 41,50 metros de fondo, con una superficie de 1.245 metros cuadrados.
