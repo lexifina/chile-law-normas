@@ -1,0 +1,2 @@
+1º.- Autorízase la existencia legal de la Cooperativa de Vivienda Los Telares de La Ligua Ltda. a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2º.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada con fecha 25 de junio de 1986 bajo el número 151 del respectivo registro de don Luis Enrique Fischer Yávar, Notario Público de San Felipe.
