@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de Marzo de 1990, a don José Florencio Guzmán Correa, como Superintendente de Bancos e Instituciones Financieras, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
