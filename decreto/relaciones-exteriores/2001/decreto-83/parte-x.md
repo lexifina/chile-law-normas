@@ -1,0 +1,3 @@
+1.- De conformidad con lo resuelto por la Comisión Administradora del Acuerdo de Complementación Económica suscrito entre la República de Chile y la República de Bolivia, el Gobierno de Chile dispone otorgar estricto y total cumplimiento a la decisión de dicha Comisión contenida en la resolución Nº 2/2000, de fecha 1 de noviembre de 2000.
+2.- A los efectos de lo dispuesto en el numeral precedente las Autoridades y Organos del Estado velarán para que, en el ámbito de sus atribuciones, se otorgue el más completo y estricto acatamiento a la referida resolución.
+3.- Una copia íntegra y autorizada del texto de dicha resolución, de 1 de noviembre de 2000, se publicará en el Diario Oficial de la República de Chile.
