@@ -1,0 +1,5 @@
+1) Autorízase a la Corporación del Niño Fisurado, Coanifis, de Temuco, para realizar una Colecta Pública en la comuna de Temuco el día 18 de agosto de 1998.
+2) Las utilidades producto de esta colecta serán destinadas a financiar gastos de alimentación, medicamentos y operaciones de los niños que atiende la Institución.
+3) Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por el Gobernador Provincial respectivo o las personas que designe en su representación.
+4) La Institución beneficiaria deberá remitir a la Intendencia IX Región dentro del plazo de 60 días, contados desde la fecha de la realización de la colecta, un informe detallado y documentado del ingreso obtenido y de su inversión, más una copia del acta de apertura de las alcancías firmada por el Gobernador Provincial correspondiente o la persona que éste designe, más los representantes de la entidad organizadora de la presente colecta.
+5) La autorización que se concede mediante la presente resolución obliga a la Corporación del Niño Fisurado, Coanifis a cumplir las disposiciones que establece el decreto Nº 955 de fecha 03.06.74.
