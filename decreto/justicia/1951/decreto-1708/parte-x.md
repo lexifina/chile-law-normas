@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Fundación ex Alumnos del Internado Nacional Barros Arana", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública otorgada ante el notario del departamento de Santiago don Roberto Arriagada Bruce, con fecha tres de Noviembre de mil novecientos cincuenta.
