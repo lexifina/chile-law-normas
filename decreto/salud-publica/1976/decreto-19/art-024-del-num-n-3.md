@@ -1,0 +1,1 @@
+Artículo 24º.- Todas las empresas o entidades en cuyos lugares de trabajo se excedan los límites establecidos en el presente Reglamento, están obligadas a adoptar las medidas necesarias para rebajar dichos límites a valores permisibles.

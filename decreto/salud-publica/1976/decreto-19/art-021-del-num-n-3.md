@@ -1,0 +1,1 @@
+Artículo 21º.- Los valores de los índices biológicos que excedan lo permisible decidirán la existencia de riesgo cuando no hubieren determinaciones ambientales o éstas estén bajo el máximo permisible.
