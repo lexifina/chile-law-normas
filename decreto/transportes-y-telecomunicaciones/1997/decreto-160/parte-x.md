@@ -18,6 +18,32 @@ cuentan con vehículos amparados por un Certificado de
 Homologación dado para el modelo al que pertenecen o por
 el Ministerio, a través del Centro de Control y
 Certificación Vehicular.
+Los formularios a que se refiere el inciso anterior
+serán para uso exclusivo de la firma adquirente y su
+custodia será de su responsabilidad, sin perjuicio que
+ella pueda delegarse en dependientes suyos determinados,
+cuya individualización deberá comunicarse al Centro
+mencionado.
+Los formularios que sean malogrados deberán
+anularse por su responsable con una indicación clara
+puesta en ellos mismos y mantenerse en custodia en
+esas condiciones, incluyéndose su caso en la relación
+mensual correlativa a que se refiere el número 5º del
+decreto supremo Nº 54/97 del Ministerio de Transportes
+y Telecomunicaciones. Si uno o más formularios se
+extraviaren, deberá informarse al Centro con una
+justificación del extravío en las cuarenta y ocho horas
+después de conocido el hecho y, si fuere el caso,
+hacerse la denuncia judicial correspondiente, esto
+sin perjuicio de darse cuenta al Centro en la relación
+mensual correlativa más inmediata. En estos informes
+deberá darse conocimiento de los avances de los
+denuncios judiciales que se hayan hecho según lo
+expresado. En ningún caso podrán mantenerse
+formularios firmados en blanco y deberán ocuparse
+en el orden de su numeración. Lo expuesto no es
+obstáculo para los procesos administrativos o denuncios
+que, por su parte, pueda hacer el Ministerio.
 3º Los C.H.I. deberán señalar: la fecha en que se
 extienden; un número de código por modelo que entregará
 el Ministerio con motivo de la homologación; su
@@ -28,7 +54,7 @@ fabricante (V.I.N.); su placa patente y su número de
 motor; la constancia de cumplir el vehículo con las
 regulaciones que le son aplicables en lo relativo a
 emisiones y a aspectos constructivos; la vigencia del
-Certificado que estará vinculada al �ltimo dígito de su
+Certificado que estará vinculada al último dígito de su
 placa patente de acuerdo al calendario del artículo 7º
 del decreto Nº 156, de 1990, en relación con el decreto
 Nº 227, de 1994, ambos del Ministerio, y las demás
