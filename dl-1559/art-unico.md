@@ -1,1 +1,0 @@
-Artículo único.- Reemplázase, para todos los efectos legales y reglamentarios, el nombre de la Dirección General de Reclutamiento y Estadísticas de las Fuerzas Armadas por Dirección General de Reclutamiento y Movilización de las Fuerzas Armadas.
