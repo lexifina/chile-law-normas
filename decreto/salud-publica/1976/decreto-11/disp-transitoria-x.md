@@ -1,0 +1,1 @@
+Artículo transitorio.- Los Médicos Generales de Zona que continúen desempeñándose en localidades cuya asignación de estímulo se elimina en el presente decreto, seguirán percibiendo el porcentaje previsto en el decreto Nº 449, de 1974, hasta el término de sus contratos en esa calidad.
