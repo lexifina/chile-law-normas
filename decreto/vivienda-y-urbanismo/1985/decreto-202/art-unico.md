@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 14 de Febrero de 1986 inclusive, la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones en el área definida en el Decreto Alcaldicio No. 139, de 14 de Agosto de 1985, de la I. Municipalidad de Coquimbo.
