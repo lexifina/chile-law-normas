@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº87, DE 1992
+Núm. 101.- Santiago, 6 de febrero de 2002.- Vistos: Lo dispuesto en el artículo 90 de la ley Nº18.768, modificado por el artículo 1º de la ley Nº19.135, el decreto con fuerza de ley Nº120, de 1960; el decreto ley Nº1.298, de 1975, y la ley Nº18.851, el decreto supremo Nº87, de Hacienda de 1992, modificado por el decreto supremo Nº758, de Hacienda, de 1997; lo propuesto por Polla Chilena de Beneficencia S.A. en su oficio Nº110 de fecha 18 de enero de 2002, y las facultades que me confieren el artículo 32 Nº8 de la Constitución Política de la República de Chile, dicto el siguiente,
+D e c r e t o :
