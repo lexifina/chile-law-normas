@@ -1,0 +1,2 @@
+CONSULTA A LAS PROVINCIAS SOBRE LA FORMA DE GOBIERNO, DISOLUCION DEL CONGRESO CONSTITUYENTE Y NOMBRAMIENTO DE UNA COMISION.
+Por cuanto el Congreso nacional con fecha 20 de este mes ha decretado lo siguiente:
