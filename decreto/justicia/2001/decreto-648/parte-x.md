@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Dianova Chile", que podrá usar el nombre de "O.N.G. Dianova Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 173, con fecha 23 de enero de 2001, ante el Notario Público de Santiago, don Hedwig Steidle Jooss, suplente del titular don Raúl Iván Perry Pefaur.
