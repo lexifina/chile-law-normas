@@ -1,0 +1,2 @@
+Modifícase la resolución exenta No. 872, de este Ministerio, de 1987, agregando a la letra e) del número 9 del punto 1, la frase que a continuación se indica, sustituyendo previamente el signo punto y coma con que finaliza dicha letra, por un punto seguido:
+"Si los representantes legales de la Cooperativa no estuvieren individualizados en el Certificado mencionado, se aceptará que se acompañe fotocopia de la escritura en que conste su designación.".
