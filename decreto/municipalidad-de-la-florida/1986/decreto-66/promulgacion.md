@@ -1,0 +1,1 @@
+Anótese, comuníquese, remítase copia a la Intendencia de la Región Metropolitana, publíquese en el Diario Oficial, y hecho, archívese.- Walton Ojeda Vargas, Alcalde.- José Manuel Dávila Ruiz-Tagle, Secretario Municipal.
