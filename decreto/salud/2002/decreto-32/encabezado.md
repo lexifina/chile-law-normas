@@ -1,0 +1,3 @@
+PONE TERMINO A NOMBRAMIENTO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA II REGION
+Núm. 32.- Santiago, 1 de febrero de 2002.- Visto: Ord. Nº58 de 2002, los antecedentes adjuntos, lo dispuesto en el art. 75º de la ley Nº18.834, y lo señalado en el Nº108 del artículo 1 del decreto supremo Nº654 de 1994 del Ministerio del Interior y teniendo presente las facultades que me confieren los artículos 24, 32 Nº8 y 35 de la Constitución Política de la República de Chile
+D e c r e t o:
