@@ -1,0 +1,2 @@
+Artículo 1.o Mientras se fundan en el país los establecimientos indicados en el Título I, la Casa de Orates de Santiago y el Manicomio Avello de Concepción, se regirán por las disposiciones del Reglamento Orgánico de la Beneficencia Pública.
+Las Juntas de Beneficencia de Santiago y Concepción procurarán que en estos dos establecimientos se habiliten Secciones Especiales para que funcionen como Hospitales Psiquiátricos.

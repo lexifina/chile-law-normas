@@ -1,0 +1,2 @@
+Art. 2.o La Casa de Observación de Insanos establecida en la Casa de Orates funcionará como una sección dependiente de la dirección administrativa y técnica del establecimiento y estará destinada para someter a los enfermos que se presenten o que envíen las autoridades del país a un reconocimiento y examen médico de sus facultades mentales.
+El reconocimiento y examen serán practicados por los médicos del establecimiento como delegados de la Dirección General de Sanidad, procediéndose en la forma indicada en el artículo 26 de este reglamento.
