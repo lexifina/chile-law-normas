@@ -1,0 +1,1 @@
+Certifico que la presente resolución fue visada por el Sr. Ministro de Hacienda el 22 de Marzo de 1979.- Luis Morand Valdivieso, Jefe Departamento Jurídico Superintendencia de Bancos e Instituciones Financieras.
