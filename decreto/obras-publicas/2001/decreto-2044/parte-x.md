@@ -1,0 +1,1 @@
+Apruébase la reforma de estatutos de la Junta de Vigilancia del Estero Derecho, domiciliada en la localidad de Pisco Elqui, provincia de Elqui, Cuarta Región, en la forma que da cuenta la escritura pública otorgada ante el Notario Público de Santiago, don Rubén Galecio Gómez, de fecha 5 de diciembre de 2001.
