@@ -1,6 +1,6 @@
 # Ley 13.305: REAJUSTA LAS REMUNERACIONES DE TODOS LOS EMPLEADOS QUE PRESTAN SERVICIOS EN CHILE, SUPLEMENTA EL PRESUPUESTO DE LA NACION, ESTABLECE NUEVA UNIDAD MONETARIA, CONCEDE FACULTADES EXTRAORDINARIAS AL PRESIDENTE DE LA REPUBLICA Y MODIFICA LAS LEYES QUE SEÑALA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27399&idVersion=1974-06-22>
-- Date: 1974-06-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de junio de 1974 (1974-06-22))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27399&idVersion=1975-08-04>
+- Date: 1975-08-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de agosto de 1975 (1975-08-04))
 - Text layer: html
 - Units: 259
