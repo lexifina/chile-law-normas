@@ -9,7 +9,7 @@ TITULO VII De las plantas procesadoras o reductoras
 TITULO VIII De la producción de ovas de peces
 TITULO IX De la introducción de enfermedades de alto riesgo
 TITULO X Del transporte de especies hidrobiologicas y sus muestras
-TITULO XI De los tratamientos terapéuticos y profilácticos
+TITULO XII De los tratamientos terapéuticos y profilácticos
 TITULO XII Del Comité Técnico
 TITULO XIII De los laboratorios de diagnóstico
 TITULO XIV Disposiciones Varias
