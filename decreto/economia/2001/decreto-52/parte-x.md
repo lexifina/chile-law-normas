@@ -1,0 +1,2 @@
+1.- Desígnase subrogante del cargo de Director del Servicio de Salud del Libertador Bernardo O'Higgins al Dr. Enrique Dintrans Schafer, RUN 4.161.343-2 Secretario Regional Ministerial de la VI Región, a contar 7 de febrero de 2001.
+2.- Declárase que el Director subrogante asumirá sus funciones, en caso de ausencia o impedimento del titular, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
