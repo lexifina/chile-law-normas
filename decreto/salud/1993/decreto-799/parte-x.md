@@ -1,0 +1,1 @@
+Aclárase el Decreto Supremo N° 10 del 8 de Enero de 1993 de Salud, en el sentido de dejar establecido que el grado del cargo de Director de Servicio de Salud de Coquimbo, es 2° y no 3° como se señala en el decreto antes mencionado.
