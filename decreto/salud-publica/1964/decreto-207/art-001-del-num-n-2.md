@@ -1,0 +1,1 @@
+Artículo 1º.- La asignación de estímulo a que se refiere el artículo 34 de la ley Nº 15.021, modificado por la ley Nº 15.575, se concederá en la forma que señalan estas disposiciones, su monto será de un cincuenta por ciento, calculado sobre los respectivos sueldos bases y beneficiará a todo el personal de la Planta Directiva, Profesional y Técnica.
