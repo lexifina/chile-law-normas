@@ -1,0 +1,1 @@
+1. Desígnase en la vacante generada en el Consejo Superior de Desarrollo Tecnológico del Fondo Nacional de Desarrollo Científico y Tecnológico-Fondecyt, por un período de tres años, al Sr. Alejandro Buschmann Rubio, RUT. Nº6.635.205-6, a contar de la total tramitación del presente decreto.
