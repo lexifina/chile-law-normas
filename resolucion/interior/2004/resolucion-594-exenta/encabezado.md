@@ -1,0 +1,3 @@
+AUTORIZA A SOCIEDAD CONFERENCIAS SAN VICENTE DE PAUL DE IQUIQUE PARA REALIZAR COLECTA PUBLICA
+Núm. 594 exenta.- Iquique, 7 de septiembre de 2004.- Vistos: Lo solicitado por la Sociedad Conferencias San Vicente de Paul de Iquique, mediante carta fechada 3 de septiembre de 2004; en uso de las facultades que me concede el decreto supremo de Interior Nº 955 de 3 de junio de 1974, en relación con el DS. Nº 969 de 1975, ambos del Ministerio del Interior; el decreto con fuerza de ley Nº 22 de 1959, Ley de Régimen Interior; la ley Nº 19.175; y lo establecido en la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Resuelvo:
