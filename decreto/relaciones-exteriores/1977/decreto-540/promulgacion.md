@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, a los doce días del mes de septiembre de mil novecientos setenta y siete. - AUGUSTO PINOCHET UGARTE. - Patricio Carvajal.
