@@ -1,0 +1,1 @@
+Artículo transitorio.- La proposición del listado de los establecimientos y sus antecedentes efectuada, en el mes de diciembre de 1996, conforme lo establecido en el inciso 2º del artículo 22º, debe entenderse que corresponde al período de pago de la asignación por los años 1997 y 1998.
