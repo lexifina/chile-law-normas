@@ -1,0 +1,2 @@
+FIJA MONTOS MAXIMOS DE DERECHOS DE MATRICULA Y ESCOLARIDAD POR ALUMNOS DE ESTABLECIMIENTOS DE ENSEÑANZA MEDIA SUBVENCIONADOS, PARA 1992
+Núm. 307 exento.- Santiago, 19 de Noviembre de 1991.- Visto: Lo dispuesto en el D.F.L. N° 2, de 1989, de Educación; Decreto Supremo de Educación N° 632, de 1983; Resolución N° 1.050, de 1980, de la Contraloría General de la República y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
