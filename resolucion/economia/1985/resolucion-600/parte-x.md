@@ -1,0 +1,1 @@
+Por resolución N° 600, de 25 de Septiembre de 1985 de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Ilustre Municipalidad de Tirúa, para instalar y operar un cultivo dé trocha, en el río Matranquil, VIII Región.
