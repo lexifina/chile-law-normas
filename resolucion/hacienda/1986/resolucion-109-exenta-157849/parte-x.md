@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don José Angel González Henríquez, domiciliado en O'Higgins N° 765, Linares, VII Región.
