@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 421.- Santiago, 11 de julio de 2001.- Vistos: Estos antecedentes; el oficio Nº16404-300, de fecha 12.10.00 del Instituto Nacional de Normalización; el Ord. Nº7.885, de fecha 29.12.00, del Superintendente Subrogante de Electricidad y Combustibles; el memorándum Nº407 de fecha 10.11.00, de la Jefa Subrogante del Departamento de Comercio Exterior; lo dispuesto en el Nº16 del artículo 4º del DFL Nº88, de 1953, del Ministerio de Hacienda; el DFL Nº1, de 1982, del Ministerio de Minería; el decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia, y la resolución Nº55, de 1992, de la Contraloría General de la República,
+D e c r e t o:
