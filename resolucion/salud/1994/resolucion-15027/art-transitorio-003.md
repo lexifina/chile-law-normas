@@ -1,0 +1,1 @@
+Artículo 3°.- Para los efectos de lo establecido en el artículo décimo primero de esta resolución, durante el primer año de vigencia de la presente, no será necesario completar el espacio del formulario de Declaración, correspondiente al "Registro Fuente Emisora" de la fuente.
