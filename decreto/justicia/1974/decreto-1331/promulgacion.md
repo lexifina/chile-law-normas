@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- Por orden del Jefe del Estado, Hugo Musante Romero, General (J) de Carabineros, Ministro de Justicia.
+Lo que transcribo para su conocimiento.- Le saluda atentamente.- Mario Duvauchelle Rodríguez, Capitán de Navío (J), Subsecretario de Justicia.
