@@ -1,0 +1,3 @@
+1°- Declárase población en situación irregular el loteo denominado "Cooperativa Zañartu", ubicado en la comuna de El Quisco, provincia de Valparaíso, formado por don Silvano Hospital Martin, declaración que se hace por la causal señalada en el N° 1 del artículo 2° de la ley N° 16.741, modificada por la ley N° 17.645.
+2°- La inscripción de dominio del terreno a que se refiere el artículo anterior, se encuentra a Fs. 630, N° 598, y Fs. 244, N° 226, del Registro de Propiedad del Conservador de Bienes Raíces de Casablanca, correspondiente a los años 1965 y 1969, respectivamente.
+3°- El presente decreto deberá tramitarse en el plazo de cinco días, de acuerdo a lo dispuesto en el artículo 3° de la ley N° 16.741.
