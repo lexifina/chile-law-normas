@@ -1,0 +1,2 @@
+1. Créase a contar del Lunes 3 de Mayo y hasta el Jueves 12 de Agosto de 1993 en las comunas de Maipú y Puente Alto una Junta Inscriptora de carácter temporal para cada una de las comunas señaladas, las cuales tendrán idéntico territorio jurisdiccional a la existentes.
+2. Las Juntas que se crean atenderán la inscripción en los Registros Electorales de Mujeres mientras que las de Varones lo serán por las Juntas Inscriptoras permanentes.
