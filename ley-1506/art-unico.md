@@ -1,0 +1,1 @@
+Artículo único. Concédese un suplemento de doce mil diez i nueve pesos setenta i cinco centavos ($ 12,019.75) al ítem 2 de la partida 14 del presupuesto de Justicia para compra i distribucion de libros i para impresiones del Rejistro Civil.
