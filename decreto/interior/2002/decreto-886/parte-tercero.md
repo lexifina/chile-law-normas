@@ -1,0 +1,1 @@
+Artículo tercero: Ratifícanse todas las medidas que adoptaron las autoridades administrativas regionales, provinciales o comunales con ocasión de la referida catástrofe de conformidad con la legislación vigente y las atribuciones que ahora se detallan.
