@@ -1,0 +1,1 @@
+"Artículo único.- En atencion a los servicios prestados al pais en el ramo de aduanas por el Jefe de Vistas, jubilado, don José Luis de Ferrari, concédese, por gracia, a su señora viuda e hijas solteras, una pension de tres mil pesos ($ 3,000) anuales, de la cual gozarán en conformidad a la lei de montepío militar."
