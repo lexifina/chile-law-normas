@@ -1,0 +1,1 @@
+Artículo 29º.- El Servicio Nacional de Salud controlará el cumplimiento de las disposiciones del presente Reglamento y sus infracciones serán sancionadas en conformidad al Libro IX del Código Sanitario, DFL. Nº 725, de 1967.
