@@ -1,0 +1,1 @@
+Artículo primero: Los armadores de naves pesqueras industriales y buques fábricas todos de bandera nacional, en adelante "armadores" que operen sobre las distintas pesquerías de interés en el área de la Convención y sujetas a las Medidas de Conservación y resoluciones de la CCAMLR, deberán cumplir los procedimientos y plazos que establece la presente resolución.

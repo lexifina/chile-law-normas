@@ -1,0 +1,1 @@
+Artículo duodécimo: En el caso que el desembarque se produzca en puerto extranjero, el Servicio coordinará tanto los procedimientos a adoptar como el mecanismo de la entrega de la información oficial.

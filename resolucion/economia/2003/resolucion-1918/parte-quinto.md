@@ -1,0 +1,1 @@
+Artículo quinto: Los armadores cuyas naves se encuentren operando en aguas extrajurisdiccionales que no correspondan a áreas de la CCAMLR e ingresen a ésta, deberán previamente informarlo a la oficina del Servicio correspondiente a su puerto de operación. Asimismo, deberán informar cualquier desplazamiento entre áreas, subáreas y divisiones dentro del área de la Convención.
