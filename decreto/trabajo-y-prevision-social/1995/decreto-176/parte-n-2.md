@@ -1,0 +1,1 @@
+1° Derógase el Reglamento del Bienestar de los trabajadores de la Empresa de Correos de Chile, aprobado por el D.S. N° 89, de 1982, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
