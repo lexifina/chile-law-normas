@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 5 de mayo de 2000, a don Germán Molina Valdivieso, RUT 5.150.714-2, como Director de la Empresa de los Ferrocarriles del Estado quien, por razones impostergables de buen servicio, deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
