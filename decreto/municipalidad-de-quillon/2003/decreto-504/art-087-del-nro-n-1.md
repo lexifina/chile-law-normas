@@ -1,0 +1,3 @@
+ARTICULO Nº 87.- El permiso de estacionamiento reservado en bienes nacionales de uso público, en los casos que la Ley de Tránsito, Plan Regulador Comunal, Ordenanza Municipal sobre estacionamiento reservado para vehículos, y demás normas legales aplicables lo permitan, estará gravado con los siguientes derechos semestrales:
+a) Automóviles, Station Wagon, vehículos de transportes, pasajeros, carga y otros cada uno pagarán 0,50 UTM
+b) Los vehículos destinados a la realización de fletes, sin perjuicio de la respectiva autorización del SII. para ejercer la actividad, pagarán por m2 0,20 UTM c) Ocupación para paradero de Taxi por m2 0,05 UTM

@@ -1,0 +1,1 @@
+ARTICULO Nº 75.- Los ocupantes, a cualquier título, de propiedades ubicadas en calles ciegas o pasajes en fondo de saco que a la fecha de la publicación de la presente Ordenanza los mantuvieren cerrados, tendrán un plazo de 60 días contados desde su entrada en vigencia, para regularizar su situación en los términos prescritos por esta Ordenanza.

@@ -1,0 +1,1 @@
+ARTICULO Nº 216.- No es permitido el traslado de residuos tóxicos por el sector urbano de la ciudad en carros no habilitados para tal efecto. Sólo será permitido con una autorización expresa de los servicios competentes, Salud, Medio Ambiente y Carabineros.

@@ -1,0 +1,1 @@
+ARTICULO Nº 200.- Excepcionalmente, podrán continuar con el beneficio obtenido aquellos estudiantes que hayan debido suspender sus estudios por razones de salud o de fuerza mayor, debidamente acreditadas. Con todo la suspensión de la beca se autorizará solo por un año académico, durante la vigencia del beneficio.

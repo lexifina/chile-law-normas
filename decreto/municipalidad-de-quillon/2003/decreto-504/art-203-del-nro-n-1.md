@@ -1,0 +1,3 @@
+artificiales
+ARTICULO Nº 203.- No es permitido botar basura de cualquier tipo, en general toda clase de objetos, desechos sólidos y sustancias en la vía pública, parques, jardines, cauces naturales y artificiales, sumideros, acequias, canales, esteros, ríos, humedales, lagunas, lagos, zonas ribereñas o cualquier depósito natural o artificial de aguas corrientes o estancadas de la comuna de Quillón.
+De igual modo queda prohibido vaciar, mover o descargar aguas servidas de cualquier tipo de líquido contaminante, inflamable, corrosivo proveniente de los servicios, talleres fábricas, industrias o de cualquier otro origen hacia los espacios antes mencionados.

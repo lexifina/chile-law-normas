@@ -1,0 +1,1 @@
+ARTICULO Nº 215.- Prohíbase la ejecución de trabajos de mecánica en la vía pública. Sólo excepcionalmente se aceptará la reparación menor de un vehículo si en su ubicación no causa obstrucción de la vía pública, también se prohíbe el lavado de vehículos en la vía pública.

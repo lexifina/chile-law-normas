@@ -1,0 +1,51 @@
+1.- Apruébese en todas sus partes la Ordenanza Municipal sobre Actividad Comercial, Industrial, Servicios, Concesiones, Derechos, Alcoholes, Medio Ambiente, Ocupación de Bienes Nacionales de Uso Público y Otros.
+I. OBJETIVO
+TITULO I GIRO, LIQUIDACION Y PAGO DE LOS DERECHOS
+TITULO II DEVOLUCION DE DERECHOS MUNICIPALES
+TITULO III DERECHOS MUNICIPALES POR SERVICIO DE ASEO Y ORNATO
+TITULO IV ASEO DOMICILIARIO, DETERMINACION DE LA TARIFA, EXENCIONES PARCIAL Y TOTAL
+Exenciones Parciales y Totales
+Varios
+Derechos Municipales por Servicios de Aseo u Ornato
+TITULO V DERECHOS MUNICIPALES RELATIVOS A ACTIVIDADES LUCRATIVAS
+Derechos Varios
+TITULO VI DERECHOS RELATIVOS A LA PROPAGANDA
+TITULO VII DERECHOS RELATIVOS A LAS CONCESIONES Y PERMISOS DE CONSTRUCCIONES O INSTALACIONES EN BIENES NACIONALES DE USO PUBLICO
+Ferias Libres
+TITULO VIII OCUPACION DE BIENES NACIONALES DE USO PUBLICO QUE CORRESPONDEN A CALLES CIEGAS Y PASAJES EN FONDO DE SACO Y QUE PERMITE SU CIERRO
+TITULO IX ORDENANZA MUNICIPAL SOBRE PATENTES DE ALCOHOLES Y HORARIO DE FUNCIONAMIENTO DE ESTABLECIMIENTOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS
+Del otorgamiento de Patentes de Alcoholes
+Del Horario de funcionamiento de los Establecimientos de Expendio de Bebidas Alcohólicas
+Del plazo de cancelación de las Patentes
+De las sanciones
+TITULO X DERECHOS MUNICIPALES SOBRE TRANSPORTE PUBLICO, TRANSITO Y VEHICULOS
+TITULO XI DERECHOS RELATIVOS A EDIFICACION
+De las condiciones generales de construcciones y sanitarias
+TITULO XII PERMISOS Y CONCESIONES DE ARIDOS EN RIOS Y POZOS LASTREROS
+Normas Especiales para Permisos y Concesiones de Extracción de Materiales Aridos
+TITULO XIII DERECHOS MUNICIPALES RELATIVOS A CEMENTERIOS
+TITULO XIV TRABAJOS EN BENEFICIO DE LA COMUNIDAD PARA CUMPLIR SENTENCIA
+TITULO XV SUBVENCIONES MUNICIPALES
+Disposiciones Generales
+De las Solicitudes de Subvención
+Del Otorgamiento de las Subvenciones
+De los Convenios
+De las Rendiciones de Cuenta
+TITULO XVI BECAS PARA ESTUDIANTES DE ENSEÑANZA BASICA, MEDIA, TECNICA Y SUPERIOR
+TITULO XVII MEDIO AMBIENTE
+Aseo y protección de cuerpos de agua naturales y
+Aseo y protección de los bienes de uso público
+Contaminación
+Recolección de Basura
+Almacenamiento de Basuras Domiciliarias
+De los Animales
+Prevención y Control de la Contaminación Acústica
+Estacionamiento de Vehículos
+Evaluación de Impacto Ambiental
+TITULO XVIII REGISTRO DE PERSONAS JURIDICAS RECEPTORAS DE FONDOS PUBLICOS
+TITULO XIX REGULACION AL ACCESO A LA INFORMACION MUNICIPAL Y ESTABLECE EL SECRETO O RESERVA DE DOCUMENTOS Y ACTOS ADMINISTRATIVOS
+Normas Generales
+Actos y documentos secretos
+Actos y documentos reservados
+TITULO XX PROCEDIMIENTO, FISCALIZACION Y SANCIONES
+TRANSITORIO

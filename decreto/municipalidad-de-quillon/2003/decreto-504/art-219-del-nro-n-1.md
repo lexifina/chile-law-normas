@@ -1,0 +1,1 @@
+ARTICULO Nº 219.- Los Propietarios, Beneficiarios y/o Arrendatarios de los Predios Agrícolas y Urbanos colindantes con los caminos públicos de la comuna de Quillón, deben mantener las fosas y cunetas de éstos, limpias de malezas, tacos de regadío u otros, en todo el frente de sus propiedades, en forma permanente.

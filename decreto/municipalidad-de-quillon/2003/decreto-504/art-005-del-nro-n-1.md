@@ -1,0 +1,3 @@
+ARTICULO Nº 5.- Cuando por cualquier causa corresponda devolver todo o parte de algún derecho municipal, ello deberá hacerse por Decreto Alcaldicio, previo informe del Departamento respectivo, en un plazo máximo de 30 días.
+Copia del Decreto de devolución indicado se transcribirá al Departamento respectivo, para su anotación en los libros o registros correspondientes.
+Los contribuyentes que, por cualquier causa, cesen en el ejercicio de la actividad lucrativa que desarrollan, después de pagada la patente, no tendrán derecho a reembolso por el tiempo que les faltare, para enterar el periodo pagado.

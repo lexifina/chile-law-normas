@@ -1,0 +1,2 @@
+ARTICULO Nº 23.- Se considerarán servicio especiales, la recolección prestada a aquellos usuarios cuya producción de basura exceda los doscientos litros diarios (54 kgs. aproximadamente).
+Los excedentes de producción diaria de basura pagarán tarifa especial con relación al costo por tonelada, la que será determinada por la Municipalidad. Los Centros Turísticos, Balnearios, Supermercados, Industrias y otros similares pagarán por concepto de derechos municipales por litro o su equivalente de basura, mensual o trimestralmente 0,0003 UTM.

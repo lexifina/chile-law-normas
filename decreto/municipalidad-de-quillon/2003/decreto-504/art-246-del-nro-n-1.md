@@ -1,0 +1,1 @@
+ARTICULO Nº 246.- Se prohíbe el uso de petardo u otros elementos detonantes en cualquier época del año exceptuando durante la conmemoración de fiestas patrias, navidad, año nuevo, aniversario de la comuna u otra celebración masiva.

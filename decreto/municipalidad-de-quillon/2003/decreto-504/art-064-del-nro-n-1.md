@@ -1,0 +1,1 @@
+ARTICULO Nº 64.- La Dirección de Obras, si lo estima necesario, podrá solicitar informe a la Dirección de Tránsito, debiendo pronunciarse, en todo caso, dentro del plazo de 10 días de recibida la Solicitud.

@@ -1,0 +1,1 @@
+ARTICULO Nº 214.- No es permitido almacenar basuras o desperdicios en predios particulares del sector urbano sin dar estricto cumplimiento a las normas de sanidad del servicio de salubridad pública. Del mismo modo se prohíbe arrojar desperdicios, escombros o basuras de cualquier tipo en sitios eriazos particulares sin contar con la autorización expresa para tal efecto.

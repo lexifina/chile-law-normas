@@ -1,0 +1,1 @@
+ARTICULO Nº 177.- Se otorgarán Becas de estudio de alumnos que estén cursando enseñanza Básica, Media, Técnico Profesional, Institutos Profesionales y Universidades, por parte de la Municipalidad de Quillón y que reúnan los requisitos que más adelante se indican.

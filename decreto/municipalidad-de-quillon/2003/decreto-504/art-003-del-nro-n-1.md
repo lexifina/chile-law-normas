@@ -1,0 +1,3 @@
+ARTICULO Nº 3.- Cada Dirección o Departamento Municipal confeccionará respecto de su Area de funciones, el giro de los derechos que proceda según se establece en esta Ordenanza, y la dará a conocer al interesado, quien deberá enterar su pago en la Tesorería, dentro del plazo que corresponda.
+Los giros y sus correspondientes pagos, deberán hacerse antes del inicio de la concesión, otorgamiento del permiso o la fecha en que se comience a prestar el servicio, salvo en aquellos casos en que la ley ha fijado otros plazos.
+En cada caso dejará testimonio del pago efectuado en el Libro o registro correspondiente, con indicación en su caso, del Boletín de Ingresos y de su fecha.
