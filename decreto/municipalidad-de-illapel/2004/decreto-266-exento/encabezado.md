@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA SOBRE EL REGISTRO MUNICIPAL DE ENTIDADES RECEPTORAS DE TRANSFERENCIA DE FONDOS PUBLICOS
+Núm. 266 exento.- Illapel, Abril 28 de 2004.- Vistos y teniendo Presente: a) Lo dispuesto en la ley Nº 19.862, que establece los Registros de las Personas Jurídicas Receptoras de Fondos Públicos y su Reglamento, aprobado por decreto del Ministerio de Hacienda Nº 375 de fecha 19 de mayo de 2003; b) La necesidad de contar con una ordenanza sobre Registro Público de Personas Jurídicas Receptoras de Fondos Públicos y de Donaciones con Franquicias Tributarias; c) Acuerdo del Honorable Concejo Municipal, adoptado en sesión Nº 94 de fecha 23 de abril de 2004; d) Las facultades que me confiere la ley Nº 18.695 Orgánica Constitucional de Municipalidades,
+D e c r e t o:
