@@ -1,0 +1,4 @@
+1°.- Desígnase al Dr. Leonel Rojas Stolze, RUN. 3.638.164-2, Director del Instituto de Salud Pública, grado 2° EUS., 40% de asignación de responsabilidad superior y 80% de asignación profesional, en calidad de titular, a contar del 11 de Marzo de 1990.
+2°.- Declárase que el desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3°.- Déjase establecido que con la presente designación el Dr. Rojas Stolze cesa en el cargo de Médico Cirujano, grado 6° EUS, que sirve en calidad de contratado en el Ministerio de Salud.
+4°.- Cárguese el gasto que irroga el presente nombramiento a los Item respectivos del Sub Título 21, Gastos en Personal, del Presupuesto del Instituto de Salud Pública.
