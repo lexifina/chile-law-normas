@@ -1,0 +1,3 @@
+NOMBRA A DON SERGIO MIGUEL GOMEZ ROJAS COMO SECRETARIO REGIONAL MINISTERIAL DE LA IV REGION
+Núm. 169.- Santiago, 17 de abril de 2000.- Visto: Artículos Nºs 3º, 7º, 14º de la ley Nº18.834; Art. 19º de la ley Nº19.185; artículo 61º de la ley Nº19.175; DFL Nº1/18.834 de 1990, de Economía; lo dispuesto en el artículo 62 del decreto supremo del Ministerio del Interior Nº291, de 20 de marzo de 1993, que fija el texto refundido de la ley Nº19.175, sobre Gobierno y Administración Regional; resolución Nº520 de 1996, de la Contraloría General de la República y antecedentes que se acompañan,
+D e c r e t o:
