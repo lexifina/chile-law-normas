@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional VI Región, regístrese y publíquese en el Diario Oficial de la República de Chile.- Arturo Campos Astete, Alcalde de Malloa (S).- Mireya Gálvez Troncoso, Secretaria Municipal (S).
