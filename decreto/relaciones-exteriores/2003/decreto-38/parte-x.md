@@ -1,0 +1,1 @@
+1. Desígnase en calidad de Subrogante por el término de 6 días, a contar del 10 al 16 de febrero del año 2003, para que reemplace a la señora María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores, a don Alfonso Dulanto Rencoret, Ministro de Minería.
