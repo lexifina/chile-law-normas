@@ -1,1 +1,0 @@
-"Artículo 1°.- Autorízase a Polla Chilena de Beneficencia S.A. para que, derivado de los Sistemas de Sorteos y Pronósticos Deportivos que opera en conformidad a la ley, administre en forma independiente de éstos, el sorteo de números que a continuación se indica, el que se denominará "Polla-Loto" o "Loto".

@@ -1,1 +1,0 @@
-Artículo 17.- En los demás aspectos, y en lo que resulten aplicables, el sistema se regirá por las diposiciones del D.F.L. N° 120, de 1960, Ley Orgánica de Polla Chilena de Beneficencia, y del D.L. N° 1.298, de 1975 y su Reglamento.".
