@@ -1,0 +1,2 @@
+Artículo 4º.- El plazo para efectuar las elecciones de los Consejeros y sus respectivos suplentes a que se refiere el artículo 3 letra e) del presente reglamento no podrá exceder de 120 días a contar de su vigencia. Los Consejeros elegidos asumirán sus funciones a contar del día 1º del mes siguiente a aquel en que se realice la elección.
+La Asociación de funcionarios deberá designar a su representante titular y su suplente dentro del mismo plazo indicado en el inciso anterior cuando proceda de acuerdo al inciso Nº 3 del artículo 18º del Reglamento General.
