@@ -1,0 +1,1 @@
+Art. 5: El Consejo Económico y Social Comunal estará integrado por el Alcalde, por derecho propio y por 5 miembros titulares y 5 miembros suplentes para cada estamento, durarán cuatro años en sus cargos y se elegirán en conformidad a las normas, proporciones y procedimientos que se establecen en los artículos siguientes:

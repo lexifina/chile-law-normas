@@ -1,0 +1,1 @@
+Art. 2: El funcionamiento del Consejo Económico y Social Comunal se regirá por las normas contenidas en el presente reglamento, de conformidad a lo dispuesto en el inciso segundo del artículo 80 de la ley 18.695 Orgánica Constitucional de Municipalidades.
