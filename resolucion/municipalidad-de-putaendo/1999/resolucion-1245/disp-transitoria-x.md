@@ -1,0 +1,1 @@
+Artículo transitorio: Los plazos de días establecidos en esta ordenanza serán de días hábiles, salvo aquel establecido en artículo 41 respecto de las respuestas a las presentaciones, que serán de días corridos, según lo dispone el artículo 138 de la ley Nº 18.695.
