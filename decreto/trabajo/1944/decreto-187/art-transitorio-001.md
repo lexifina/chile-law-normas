@@ -1,0 +1,1 @@
+Articulo l.o La terna que debe proponer la Asociación de Arquitectos será formada y elevada a la consideración del Gobierno por el Colegio de Arquitectos, creado por la Ley N.o 7,211, de fecha 4 de Agosto de 1942, en el evento de que aquélla no existiera.
