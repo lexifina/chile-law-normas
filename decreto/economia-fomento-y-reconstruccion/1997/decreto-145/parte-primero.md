@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a la Empresa de Gas de la Quinta Región S.A. (GasValpo S.A.) RUT: 96.682.150-7, concesión definitiva de servicio público de distribución de gas de red para gas natural, en las comunas de Quilpué, Villa Alemana, Quillota, La Cruz, La Calera, Limache, Concón y Quintero, en las zonas definidas más adelante.
