@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 345 exento.- Santiago, 14 de mayo de 1997.- Visto: Estos antecedentes; el oficio Nº 12.588-300, del Instituto Nacional de Normalización; lo informado por el señor Superintendente de Electricidad y Combustibles mediante Ord.: Nº 1381 DIC 213 SC0075; el D.F.L. Nº 1 de 1982 de Minería, lo dispuesto en el artículo 3 Nº 14 y Nº 26 de la Ley Nº 18.410; el D.F.L. Nº 88 de Hacienda de 1953, lo previsto en el Decreto Nº 654, de 1994 del Ministerio del Interior y en la Resolución Nº 55 de 1992, de la Contraloría General de República.
+D e c r e t o:
