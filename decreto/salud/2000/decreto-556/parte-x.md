@@ -1,0 +1,1 @@
+Modifícase el artículo 119 del decreto supremo Nº 594 de 1999, del Ministerio de Salud, que Aprueba el Reglamento sobre Condiciones Sanitarias y Ambientales Básicas en los Lugares de Trabajo, sustituyendo la expresión ''90 días'', que allí aparece, por ''365 días''.
