@@ -1,0 +1,1 @@
+Vigésimo Sexto: El Secretario General será el ministro de fe de todas las actuaciones del Comité y sus organismos. Le corresponderá cumplir con todas las funciones propias de su cargo y las demás que le señalen este estatuto y los reglamentos que lo complementen.
