@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Servicios Centro Comercial Alameda-Maipú Limitada, de la ciudad de Santiago, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros de don Félix Jara Cadot, Notario Público de la ciudad de Santiago, bajo el Repertorio Nº 1249, con fecha 30 de diciembre de 1996.
