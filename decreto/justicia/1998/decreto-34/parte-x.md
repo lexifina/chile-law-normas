@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cristo en el Tabernáculo" que podrá usar también el nombre "El Tabernáculo", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 15 de julio de 1997, otorgada ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
