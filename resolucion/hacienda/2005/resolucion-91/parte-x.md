@@ -1,0 +1,2 @@
+1.- Desígnase al abogado don Marcos Felipe Vicencio Ramos, RUT 11.929.884-9, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 28 de enero de 2005, con jurisdicción en todas las comunas de la III Región.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional de Atacama.
