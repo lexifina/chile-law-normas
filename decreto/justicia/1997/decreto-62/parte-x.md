@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Casa Comunitaria de Salud Integral Malaquías Concha", que podrá usar también el nombre de "O.N.G. Casa de Salud Integral M.C.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que da testimonio el instrumento protocolizado bajo el Nº 43, con fecha 5 de septiembre de 1996, en la Notaría Pública de Santiago, de don José Iturrieta H.
