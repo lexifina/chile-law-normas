@@ -1,0 +1,1 @@
+Artículo segundo: Nómbranse, a contar de esta fecha, como Ministro de Estado en la Cartera de Educación Pública, a don René Salame Martín y como Ministro de Estado en la Cartera de Minería, a don Jorge López Bain.
