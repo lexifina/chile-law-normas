@@ -1,1 +1,0 @@
-Artículo 9°.- Las inversiones que hayan efectuado las Cajas de Compensación con anterioridad a la publicación del presente Estatuto, podrán ser mantenidas en los términos y condiciones en que fueron realizadas, pero los fondos prevenientes de su liquidación, sólo podrán ser reinvertidos conforme a lo establecido en este Estatuto.

@@ -1,1 +1,0 @@
-Artículo 4°.- Las empresas afiliadas a una Caja de Compensación no podrán desafiliarse para constituir otra Caja dentro del término de cinco años, que se contará desde la fecha de vigencia de este decreto.

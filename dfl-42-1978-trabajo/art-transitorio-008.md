@@ -1,1 +1,0 @@
-Artículo 8°.- Las actuales Cajas de Compensación, durante el año 1978, continuarán percibiendo los aportes destinados a gastos de administración respecto del Sistema Unico de Prestaciones Familiares, conforme a las normas vigentes con anterioridad a la fecha de publicación de este decreto.

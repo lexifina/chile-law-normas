@@ -1,1 +1,0 @@
-Artículo 1°.- Las actuales Cajas de Compensación deberán adecuar sus estatutos particulares al presente Estatuto General dentro del plazo de seis meses contado desde la fecha de vigencia de este decreto.
