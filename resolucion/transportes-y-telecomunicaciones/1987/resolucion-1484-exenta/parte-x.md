@@ -1,0 +1,3 @@
+1°.- Autorízase la inscripción en el Registro de Talleres Autorizados GLP, de esta Secretaría Regional, de S.A.C.I. Salinas y Fabres. RUT N° 91.502.000-3 con Taller ubicado en calle Rondizzoni N° 2130 de la Comuna de Santiago.
+2°.- El Taller autorizado individualizado precedentemente, deberá ajustarse en su operación a lo establecido en la Norma NCH 2102, Of87.
+3°.- La responsabilidad técnica del Taller será asumida por el Ingeniero señor Horacio Federico Marín Ladrón de Guevara, o del Profesional cuyo nombre sea comunicado al Registro de conformidad con lo estipulado en el inciso cuarto del artículo 3°, del DS N° 52/87, del Ministerio de Transportes y Telecomunicaciones.
