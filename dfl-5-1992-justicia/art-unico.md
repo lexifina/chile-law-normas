@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyense, en el Artículo 803, inciso segundo, del Código de Procedimiento Civil, las expresiones "reo preso" por las de "procesado que se encuentra sometido a prisión preventiva".
