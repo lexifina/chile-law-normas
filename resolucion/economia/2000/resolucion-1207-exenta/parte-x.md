@@ -1,0 +1,1 @@
+Delégase a contar del 10 de julio de 2000, en el Jefe del Departamento de Ingeniería de Combustibles, o en su subrogante legal, la facultad de suscribir las credenciales de Inspectores Certificadores autorizados para realizar inspección periódica de instalaciones interiores de gas.
