@@ -1,0 +1,1 @@
+1.- Modifícase la Ordenanza Nº 62, de fecha 15 de marzo de 1995, sobre ''Realización de Propaganda Comercial que sea vista desde la Vía Pública'', en el sentido de que se deroga el artículo 40º del texto vigente.
