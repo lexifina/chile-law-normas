@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Teatro Temos y Amigos del Teatro de Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas, de 22 de abril de 1991 y 09 de octubre de 1991, ambas otorgadas ante el Notario Público de Osorno don Oscar Aníbal Henríquez Marino.
