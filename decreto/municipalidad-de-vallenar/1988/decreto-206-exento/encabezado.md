@@ -1,0 +1,3 @@
+MODIFICA Y COMPLEMENTA ORDENANZA SOBRE TERMINALES DE LOCOMOCION COLECTIVA NO URBANA
+Núm. 206 exento.- Vallenar, 09 de Febrero de 1988.- Vistos: La necesidad de actualizar los derechos municipales que se cobran en el Departamento de Tránsito y Transporte Público de esta Municipalidad; Ordenanza Nº 1 sobre derechos, concesiones, permisos y servicios Ley 18.290, Ord. Nº 1.077, del Depto. de Tránsito, informe Nº 09/88 del Depto. Jurídico; Circular L-53 del Ministerio del Interior y teniendo presente las atribuciones que me confiere el DL 1.289, de 1976, Orgánico de las Municipalidades y Administración Comunal;
+Decreto:
