@@ -1,0 +1,1 @@
+Artículo Decimoséptimo: Todos los organismos y entidades que reciban recursos con cargo a este Programa, deberán rendir cuenta documentada de la inversión de los mismos de acuerdo a las normas que sobre la materia ha emitido o emita en el futuro la Contraloría General de la República.
