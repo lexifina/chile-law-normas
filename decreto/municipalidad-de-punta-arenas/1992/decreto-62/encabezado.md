@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL DE DERECHOS MUNICIPALES
+Núm. 062. (Sección "B). Punta Arenas, Enero 16 de 1992. Vistos: Los antecedentes N°s. 452008, 452131 y 452317, de los Sres. Directores de Departamentos en donde solicitan modificación a la Ordenanza Local de Derechos Municipales por Permisos, Concesiones y Servicios; el acuerdo No. 382, adoptado por la unanimidad de los Miembros presentes a la Sesión Ordinaria No. 74 del Consejo de Desarrollo Comunal, efectuada el 14 de los corrientes; lo dispuesto en los Artículos 55 letra c) y 53 de la Ley No. 18.695, Orgánica Constitucional de Municipalidades y Decreto Supremo No. 230 de fecha 11 de Marzo de 1990, del Ministerio del Interior,
+Decreto:
