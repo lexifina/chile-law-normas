@@ -1,0 +1,1 @@
+Artículo 2º. Para efectos de la presentación a la Dirección de Presupuestos de los Programas de Mejoramiento de la Gestión a que se refiere el artículo 3º de este reglamento, correspondiente al año 1999, se considerará como plazo máximo el 15 de agosto de 1998.
