@@ -1,0 +1,1 @@
+Apruébase la Determinación de Tarifa Anual Servicio de Aseo para el año 1998, cuyo valor asciende a la suma de $14.284.- (catorce mil doscientos ochenta y cuatro pesos), la cual regirá a contar del 1 de enero de 1998.
