@@ -1,0 +1,3 @@
+FACULTA AL REGISTRO CIVIL E IDENTIFICACION PARA ELIMINAR ANOTACIONES DE LOS CONDUCTORES NO DUEÑOS EN EL REGISTRO NACIONAL DE CONDUCTORES
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
