@@ -1,0 +1,2 @@
+Artículo sexto: El transporte aéreo necesario para el traslado de ida y regreso del funcionario Víctor Saavedra Torres y el de ida de Jaime Espina Ampuero, será proporcionado por la Fuerza Aérea de Chile.
+Respecto al costo que irrogue el transporte terrestre de ida y retorno a que se refieren las disposiciones anteriores será de cargo del Ministerio del Interior, imputable al ítem Nº 2533002 de su Presupuesto y, de la Central de Abastecimientos del Sistema Nacional de Servicios de Salud, imputable en este último caso al ítem 121-2217012 del Presupuesto de ese Servicio.
