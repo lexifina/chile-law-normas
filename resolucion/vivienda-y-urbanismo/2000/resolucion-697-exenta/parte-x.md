@@ -1,0 +1,1 @@
+1.- Compleméntase la resolución exenta Nº 556, consignada en el visto b) de la presente resolución, en el sentido de agregar en el Llamado 4/2000, en la oferta Nº 1 Vivienda Básica, modalidad Serviu, la siguiente frase: ''Podrán participar los inscritos en el Programa Chile Barrio''.
