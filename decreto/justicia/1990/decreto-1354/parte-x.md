@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Comité Histórico de Topater", con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha regir la citada entidad en los términos de que dan testimonio las escrituras públicas, de fechas 23 de febrero, 08 de marzo y 12 de septiembre de 1990, otorgadas ante el Notario Público de El Loa (Calama), don Efrén Araya Adamá.
