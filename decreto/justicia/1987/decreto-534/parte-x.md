@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Jubilados y Montepiadas de Marineros Auxiliares de Bahía, Marítimos y Portuarios de la V Región", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 13 de septiembre de 1984 y 2 de abril de 1987, otorgadas ante el Notario Público de Valparaíso, don Alfonso Díaz Sangüeza.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
