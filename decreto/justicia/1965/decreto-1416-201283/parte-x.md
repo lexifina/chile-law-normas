@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Instituto Forestal", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas quince de Octubre de mil novecientos sesenta y cuatro y treinta de Abril de mil novecientos sesenta y cinco, otorgadas ante el notario de Santiago don Luis Azócar Alvarez.
