@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE
+Núm. 981.- Santiago, 16 de septiembre de 2003.- Vistos: Estos antecedentes: Oficio del Instituto Nacional de Normalización, Ref. 3000-0761-02 de fecha 5 de noviembre de 2002; ord. Nº 202 de fecha 14/01/2003 de la Dirección Nacional de Obras Hidráulicas; ord. DAP Nº 531/222 de fecha 9/12/2002 de la Dirección Nacional de Aeropuertos; ord. Nº 3.348 de fecha 2/12/2002 de la Superintendencia de Servicios Sanitarios; y lo dispuesto en el D.S. Ministerio Secretaría General de la Presidencia, Nº 19, del 10 de febrero de 2001, modificado por el D.S. Nº 61, del 17 de mayo de 2001.
+D e c r e t o:
