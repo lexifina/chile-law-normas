@@ -1,0 +1,2 @@
+Establécese que la Subrogancia del Superintendente de Educación Pública, en caso de ausencia temporal, impedimento del titular o vacancia del cargo, corresponder al Secretario Técnico, Directivo Superior, Grado 3 EUS., de dicho Servicio.
+El Subrogante tendrá derecho al pago de la asignación de gastos de representación sin obligación de rendir cuenta, prevista en el Art. 3° del Decreto Ley N° 773 de 1974, en la proporción correspondiente al tiempo durante el cual haya desempeñado o desempeñe efectivamente la subrogancia.
