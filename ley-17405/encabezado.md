@@ -1,0 +1,2 @@
+CONCEDE AUTORIZACION QUE INDICA A LA MUNICIPALIDAD DE VICHUQUEN
+Por cuanto el H. Congreso Nacional ha dado su
