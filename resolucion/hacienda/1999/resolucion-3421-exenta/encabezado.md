@@ -1,0 +1,6 @@
+RECTIFICA LISTA ANEXA QUE CONTIENE RESOLUCION Nº 210 EXENTA, DE 1999
+(Resolución)
+Núm 3.421 exenta.- Santiago, 26 de mayo de 1999.- Vistos: Lo dispuesto en el artículo 6º, letra A), del Código Tributario, contenido en el artículo 1º del decreto ley Nº 830, de 1974, y el artículo 12º, letra a), del decreto ley Nº 3.063, de 1979, sobre Rentas Municipales, y
+Considerando:
+1) Que, en virtud de las disposiciones legales citadas precedentemente, se dictó la resolución Nº 210 exenta de fecha 13 de enero de 1999, publicada en el Diario Oficial del día 27 del mismo mes y año, y 2) Que, la lista anexa de dicha resolución, publicada en el diario El Mercurio del día 28 de enero de 1999, contiene algunos errores en su emisión, que se hace necesario rectificar:
+S e r e s u e l v e:
