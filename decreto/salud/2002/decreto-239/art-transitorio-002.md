@@ -1,0 +1,1 @@
+Artículo 2º: Respecto de los productos cosméticos que contengan sustancias que no se conformen a los Listados a que se refiere el Título III, se dispondrá de un plazo de 6 meses para retirarlos del mercado o modificar su formulación conforme a ellos, plazo que se contará desde la publicación de los Listados o sus posteriores modificaciones.

@@ -1,0 +1,19 @@
+T I T U L O I Disposiciones Generales
+T I T U L O II Del Registro de Cosméticos
+§ 1º NORMAS GENERALES
+§ 2º EVALUACION
+§ 3º ROTULACION
+T I T U L O III De los Ingredientes
+T I T U L O IV Publicidad y Promoción
+T I T U L O V Del Control en el Mercado
+T I T U L O VI Del Control de Calidad
+T I T U L O VII De los Establecimientos
+§ 1º DISPOSICIONES GENERALES
+§ 2º DE LA AUTORIZACION DE INSTALACION Y FUNCIONAMIENTO
+§ 3º DE LA PLANTA FISICA
+§ 4º ORGANIZACION Y FUNCIONAMIENTO
+§ 5º DE LA AUTORIZACION DE LOS LABORATORIOS QUE FABRIQUEN PRODUCTOS DE BAJO RIESGO
+§ 6º DE LAS RESPONSABILIDADES
+T I T U L O VIII De las Sanciones
+TITULO FINAL
+Artículos Transitorios
