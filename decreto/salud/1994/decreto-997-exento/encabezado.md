@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE LAS QUE INDICA
+Núm.997 exento.- Santiago, 30 de Marzo de 1994.- Vistos: Lo solicitado en el oficio N°10.586-400 de 4 de Marzo de 1994, del Instituto Nacional de Normalización; lo informado por memorándum N°4B/334 de 17 de Marzo de 1994, del Jefe de División Programas de Salud del Ministerio de Salud y teniendo presente lo previsto en los artículos 4° letra f) y 6° del decreto ley N°2.763 de 1979 y las facultades que me confieren los artículos 24 y 32 N°8 de la Constitución Política del Estado y las facultades delegadas por el N°10 del artículo primero del decreto 1.407 de 1991 del Ministerio del Interior.
+Decreto:
