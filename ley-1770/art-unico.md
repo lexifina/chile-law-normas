@@ -1,0 +1,1 @@
+ARTICULO UNICO.-Concédese un suplemento de cincuenta mil pesos al ítem 1896 de la partida 22 del presupuesto de Justicia, para cubrir el mayor gasto que se ocasione en los diferentes servicios de los establecimientos penales.
