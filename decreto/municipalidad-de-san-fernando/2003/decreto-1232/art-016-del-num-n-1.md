@@ -1,0 +1,1 @@
+Artículo 16º: Todo daño que sufra la vía, equipamiento, jardines, y otro bien de uso público o privado como consecuencia de la carga y descarga, serán solidariamente responsables el propietario del vehículo y el destinatario de la carga, siendo responsables ante la justicia por el total de los daños.
