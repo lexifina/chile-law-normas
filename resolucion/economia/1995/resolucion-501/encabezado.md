@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 501 exenta.- Santiago, 25 de septiembre de 1995.- Visto: Estos antecedentes, el oficio N° 11367-400, de 24 de julio de 1995, del Instituto Nacional de Normalización; lo informado por el señor Superintendente de Electricidad y Combustibles mediante el ord. N° 3002 de 22 de agosto de 1995; lo dispuesto en el DFL N° 88 de Hacienda de 1953 y en el N° 3 del Párrafo VI del artículo 1 de la Ley N° 16.436 y lo previsto en el Decreto N° 654 de 1994, del Ministerio del Interior y en la Resolución N° 55 de la Contraloría General de la República.
+Resuelvo:
