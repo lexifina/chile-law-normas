@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República de Chile, transcríbase la presente ordenanza a las Unidades Municipales que corresponda, quedando un ejemplar de ella en Secretaría Municipal a disposición del público.- Hecho, archívese.- Manuel Rojas del Río, Alcalde.- Jaime Laso Aroca, Secretario Municipal.
