@@ -1,0 +1,1 @@
+1.- Apruébese la fijación del límite urbano de la localidad de Carelmapu, comuna de Maullín, en conformidad a lo indicado en la memoria explicativa y en el plano LU-CA-01-99, denominado ''Límite Urbano de Carelmapu, Comuna de Maullín'', a escala 1:2.500, documento elaborado por la Dirección de Obras de la I. Municipalidad de Maullín.
