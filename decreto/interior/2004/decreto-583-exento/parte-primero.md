@@ -6,5 +6,5 @@ Año : 2004
 Color : Blanco Fairy
 Nº chassis : JMYSREA2A4Z000205
 Nº motor : 4G63JL7919
-I.R.V.M. : XG-8810-1
-Placa fiscal : XG-8810-1
+I.R.V.M. : XR-8810-1
+Placa fiscal : XR-8810-1
