@@ -1,6 +1,6 @@
 # Ley 17.729: ESTABLECE NORMAS SOBRE INDIGENAS Y TIERRAS DE INDIGENAS. TRANSFORMA LA DIRECCION DE ASUNTOS INDIGENAS EN INSTITUTO DE DESARROLLO INDIGENA. ESTABLECE DISPOSICIONES JUDICIALES, ADMINISTRATIVAS Y DE DESARROLLO EDUCACIONAL EN LA MATERIA Y MODIFICA O DEROGA LOS TEXTOS LEGALES QUE SEÑALA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=29250&idVersion=1979-03-28>
-- Date: 1979-03-28 (LeyChile (BCN), versión «Intermedio» vigente desde el 28 de marzo de 1979 (1979-03-28))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=29250&idVersion=1979-07-10>
+- Date: 1979-07-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de julio de 1979 (1979-07-10))
 - Text layer: html
 - Units: 92
