@@ -1,0 +1,9 @@
+PONE EN VIGENCIA NORMAS Y METODOS RECOMENDADAS POR LA ORGANIZACION DE AVIACION CIVIL INTERNACIONAL (OACI), SOBRE BUSQUEDA Y SALVAMENTO
+Núm. 871.- Santiago, 3 de Junio de 1955.- Vistos: lo dispuesto en los artículos 37.o y 54.o, letra l), de la Convención de Aviación Civil Internacional, que se ha ordenado cumplir como ley de la República por decreto N.o 509 bis, de 28 de Abril de 1947, y lo propuesto por la Comisión designada según orden ministerial E. M. FF. A.A., N.o 40, de 9 de Febrero de 1955; y
+Considerando:
+1.o Que, en conformidad a lo dispuesto en el artículo 37.o de la Convención de Aviación Civil Internacional, los Estados signatarios se comprometieron a poner en práctica las normas que la Organización de Aviación Civil Internacional adoptare para la uniformidad de la navegación aérea.
+2.o Que, en uso de la facultad conferida en la letra l) del artículo 54.o de la citada Convención, el Consejo de la Organización de Aviación Civil Internacional adoptó las "Normas y Métodos Recomendados para la Búsqueda y Salvamento" contenidas en el Anexo 12 a la Convención.
+3.o Que el referido Anexo 12 contiene tanto "Normas" como "Métodos Recomendados". Las primeras son reglas cuya aplicación se estima necesaria y, en caso de ser ella imposible, debe notificarse esto al Consejo. Los "Métodos Recomendados" se consideran indicaciones de aplicación simplemente aconsejable.
+4.o Que, en cumplimiento del compromiso contraído por Chile, procede poner en vigor las Normas contenidas en el referido Anexo 12, en todo aquello que no contravengan a las leyes chilenas.
+5.o Que la enumeración de las disposiciones del Anexo 12 es correlativa, se trate de "Normas" o "Recomendaciones", por lo que al ponerse en vigor sólo las "Normas" dicha enumeración aparecería interrumpida en el texto que más adelante se acompañe; pero ella se conserva para mantener la identidad con el anexo adoptado,
+Decreto:
