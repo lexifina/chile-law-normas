@@ -1,0 +1,1 @@
+Artículo 7°.- El Presidente de la República dictará en conformidad a las disposiciones legales vigentes, y previo acuerdo de la Superintendencia de Seguridad Social, las normas por las cuales ha de regirse el Servicio de Bienestar de la Oficina de Planificación Nacional".
