@@ -1,0 +1,1 @@
+Artículo Primero: Apruébase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo denominado "Consolidación de la Infraestructura Científica y Tecnológica en los Centros de Investigación y Universidades", suscrito el 19 de agosto de 1992.
