@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Segundo Protocolo Adicional al Tratado de Libre Comercio, suscrito entre el Gobierno de la República de Chile y el Gobierno de Canadá el 25 de octubre de 2001, por el cual se eliminan diversos bienes de la Lista de Desgravación de Chile, contenida en el Anexo C-022 del Tratado; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
