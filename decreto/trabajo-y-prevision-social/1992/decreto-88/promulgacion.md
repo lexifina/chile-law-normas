@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- René Cortázar Sanz, Ministro de Trabajo y Previsión Social. Lo que transcribo para su conocimiento.- Saluda a U.- Luis A. Orlandini Molina, Subsecretario de Previsión Social.
