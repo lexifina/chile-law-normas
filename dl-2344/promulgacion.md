@@ -1,0 +1,3 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en los boletines oficiales del Ejército, Armada, Fuerza Aérea, Carabineros e Investigaciones y en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- CESAR MENDOZA DURAN, General Director de Carabineros.- FERNANDO MATTHEI AUBEL, General del Aire, Comandante en Jefe de la Fuerza Aérea de Chile.- Carlos Forestier Haensgen, General de División, Ministro de Defensa Nacional subrogante.
+Lo que transcribo a Ud. para su conocimiento.-
+Víctor W. Vargas Cabrera, Coronel de Carabineros, Subsecretario de Carabineros:
