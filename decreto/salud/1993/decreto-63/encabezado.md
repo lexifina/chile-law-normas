@@ -1,0 +1,3 @@
+APRUEBA CONVENIO ENTRE SERVICIO DE SALUD METROPOLITANO NORTE Y MUNICIPALIDAD DE RECOLETA, SOBRE ESTABLECIMIENTO ASISTENCIAL TRASPASADO QUE INDICA Santiago, 20 de Enero de 1993.- Hoy se decretó lo que sigue:
+Núm. 63.- Visto: lo establecido en el decreto ley N° 2763, de 1979; en los decretos con fuerza de ley N° 1-3.063, de 1980 y N° 29-18992, de 1991, ambos del Ministerio del Interior; en las leyes N° 18.294 y N° 18.992; en los decretos supremos N° 164, de 1981 y N° 739, de 1987 y en la resolución exenta N° 725, de 1992, todos del Ministerio de Salud; y en el decreto exento N° 155, de 1992, de la Municipalidad de Recoleta, y teniendo presente las facultades que me otorga el artículo 32 N° 8 y 35 de la Constitución Política del Estado.
+Decreto:
