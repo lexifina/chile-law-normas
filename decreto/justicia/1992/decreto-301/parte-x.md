@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Pucón", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 30 de abril y 27 de diciembre de 1991, otorgadas ante los Notarios Públicos de Pucón, don Luis Enrique Espinoza Garrido y de Santiago, don Alvaro Bianchi Rosas, respectivamente.
