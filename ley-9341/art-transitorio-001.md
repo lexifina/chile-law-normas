@@ -1,0 +1,1 @@
+Artículo 1.o Para los efectos de determinar los períodos de renovación del Registro Electoral cada doce años, se fija como fecha de su primera renovación el primero de Enero del año 1935, y desde esa fecha comenzarán a contarse los períodos siguientes de duración.
