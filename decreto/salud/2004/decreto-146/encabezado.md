@@ -1,0 +1,3 @@
+FACULTA A LOS SECRETARIOS REGIONALES MINISTERIALES DE SALUD PARA FIRMAR "POR ORDEN DEL PRESIDENTE DE LA REPUBLICA''
+Núm. 146.- Santiago, 30 de septiembre de 2004.- Visto: lo dispuesto en el inciso segundo del artículo 5º de la ley Nº 16.436; en el artículo 65 de la ley Nº 16.840; en los artículos 5º y 41 de la ley Nº 18.575, según su texto refundido, coordinado y sistematizado fijado en el DFL Nº 1/19.653 de 2000, del Ministerio Secretaría General de la Presidencia, en los artículos 4º, 6º y 14 del decreto ley Nº 2.763 de 1979 y teniendo presente las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política de la República,
+D e c r e t o:
