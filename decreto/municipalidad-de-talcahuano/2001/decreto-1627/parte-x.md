@@ -1,0 +1,4 @@
+1.- Apruébase adjudicar la Propuesta Pública Nº 42/2000, denominada ''Manejo Final de Residuos Sólidos Urbanos de Talcahuano'', a la Empresa de Tratamiento de Residuos ''Copiulemu S.A.''. RUT. Nº 77.187.840-7, representada por el Sr. Luis Antonio Ayestarán Uriarte, RUT. Nº 7.040.610-1.
+2.- El plazo de adjudicación del servicio será de 10 años, con renovación de contrato cada 5 años, de acuerdo a formato oferta económica y ofertas adicionales presentadas por la empresa.
+3.- Sin perjuicio de lo anterior, cada 5 años a partir de la firma del contrato las partes efectuarán una revisión en conjunto de precios, tecnologías y normativas. Lo anterior, en función de los antecedentes de la propuesta y de la oferta presentada por la empresa, la cual será parte integral del contrato.
+4.- Las Direcciones de Secplan, Asesoría Jurídica y Aseo y Ornato, serán las encargadas del cumplimiento de los procesos administrativos correspondientes.
