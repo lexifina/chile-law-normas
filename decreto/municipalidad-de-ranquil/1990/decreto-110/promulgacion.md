@@ -1,0 +1,1 @@
+Anótese, comuníquese, archívese e infórmese al señor Intendente Regional del Bío Bío, publíquese en el Diario Oficial de la República de Chile, transcríbase a las oficinas municipales.- Carlos Gruebler Dardel, Alcalde.- Patricia Vergara Gómez, Secretaria Municipal.
