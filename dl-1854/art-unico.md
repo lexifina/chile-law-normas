@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la reforma de los artículos 34 y 55 de la Constitución de la Organización Mundial de la Salud, contenida en la resolución número treinta y siete, adoptada por la vigésima sexta Asamblea Mundial de la Salud, celebrada en el mes de Mayo de 1973.
