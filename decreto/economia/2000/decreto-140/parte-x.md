@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 1º de abril de 2000, presentada por D. Rodrigo Alonso Saavedra Palacios (RUT Nº11.180.258-0), al cargo de Secretario Regional Ministerial de Economía en la IX Región, grado 5º E.U.S. de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Saavedra Palacios no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
