@@ -1,1 +1,9 @@
-(sin texto)
+INCLUYE DENTRO DEL SECTOR AGRICOLA LOS ORGANISMOS DEL ESTADO QUE SENALA
+Santiago, 4 de Noviembre de 1970.- Hoy se decretó lo que sigue:
+Núm. 412.- Vistos: La facultad que me confiere el Art. 198 de la ley N° 16.640, de 28 de Julio de 1970, sobre Reforma Agraria; lo prescrito por el Art. 197 de la misma ley, y la proposición formulada por el señor Ministro de Agricultura en su oficio N° 1.073, de 4 de Noviembre en curso, y
+Considerando:
+1°- Que el citado Art. 197 de la ley N° 16.640 establece que "para los efectos de la presente ley, se entenderá por sector "agrícola el conjunto de servicios, instituciones, empresas del Estado u otras personas jurídicas en las cuales el Estado tenga participación o aporte de capital, que, realicen actividades de planificación, investigación, asistencia técnica y crediticia inversiones en infraestructura y administración de las mismas, provisión de insumos y equipos comercialización, habilitación de suelos y conservación de recursos naturales, control sanitario y de calidad, de capacitación y educación rural, u otras actividades no enunciadas anteriormente, pero que, directa o indirectamente estén relacionadas con ellas, y que se efectúen en los campos de producción agrícola, ganadera, forestal y pesquera; de suelos, aguas, clima y comunidad rural"
+2°- Que el Art. 198 de la misma ley dispone que "el Presidente de la República determinará, a proposición del Ministro de Agricultura, que organismos del Estado serán incluidos dentro del sector agrícola";
+3°- Que de conformidad a lo dispuesto en el Art. 199 de la referida ley, corresponde al Ministerio de Agricultura la planificación y control de las actividades que el Estado efectúe para el desarrollo de la agricultura y la pesca;
+4°- Que los organismos del Estado señalados en la parte dispositiva del presente decreto cumplen con los requisitos exigidos por el Art. 197 de la ley ya citada,
+Decreto:
