@@ -1,0 +1,2 @@
+Desígnase al abogado don Fernando Enrico Dante Sciolla Peña, RUT 9.788.273-8, Profesional grado 11º EU, a contrata, para que desempeñe la función de Abogado del Servicio de Tesorerías en las comunas de Santiago, Recoleta e Independencia (expedientes pares).
+En caso de ausencia o impedimento del abogado individualizado precedentemente, éste será subrogado por el abogado que señale para estos efectos el Director Regional Tesorero Metropolitano.
