@@ -118,14 +118,32 @@ NOTA: VER D.O. 08.07.2004, PAGINA 7
 Cargo por concepto de transformación y transporte de potencia:
 NOTA: VER D.O. 08.07.2004, PAGINA 7
 donde:
-PBEP es el precio base de la energía en la subestación principal.
-CBTE es el cargo base por transformación de energía desde el nivel de tensión en que se dispone del precio base en la subestación principal al nivel de tensión en que se desea calcular el precio de nudo. Se expresa en (%).
-CBTP es el cargo base por transformación de potencia desde el nivel de tensión en que se dispone del precio base en la subestación principal al nivel de tensión en que se desea calcular el precio de nudo. Se expresa en ($/kW/mes).
-n es el número de tramos líneas de transmisión hasta el punto en que se desea calcular el precio de nudo, para un mismo nivel de tensión.
-CBLEi es el cargo base por transporte de energía, denominado CBLE, correspondiente al tramo i, expresado en (%/km).
-CBLPi es el cargo base por transporte de potencia, denominado CBLP, correspondiente al tramo i, expresado en ($/kW-mes/km).
-FE Parámetro de enmallamiento para ajuste de costo de inversión aplicable a tramo 'i', (p,u,).
-kmi es la longitud de cada tramo i, calculada de acuerdo a lo indicado en 2.2 expresada en kilómetros.
+PBEP es el precio base de la energía en la subestación
+principal.
+CBTE es el cargo base por transformación de energía
+desde el nivel de tensión en que se dispone del
+precio base en la subestación principal al nivel
+de tensión en que se desea calcular el precio de
+nudo. Se expresa en (%).
+CBTP es el cargo base por transformación de potencia
+desde el nivel de tensión en que se dispone del
+precio base en la subestación principal al nivel
+de tensión en que se desea calcular el precio de
+nudo. Se expresa en ($/kW/mes).
+n es el número de tramos líneas de transmisión
+hasta el punto en que se desea calcular el precio
+de nudo, para un mismo nivel de tensión.
+CBLEi es el cargo base por transporte de energía,
+denominado CBLE, correspondiente al tramo i,
+expresado en (%/km).
+CBLPi es el cargo base por transporte de potencia,
+denominado CBLP, correspondiente al tramo i,
+expresado en ($/kW-mes/km).
+FE Parámetro de enmallamiento para ajuste de costo
+de inversión aplicable a tramo 'i', (p,u,).
+kmi es la longitud de cada tramo i, calculada de
+acuerdo a lo indicado en 2.2 expresada en
+kilómetros.
 Estos cargos permiten obtener los factores de penalización de energía y de potencia en estos nudos e incorporan todos los costos de inversión, operación, mantenimiento, y pérdidas de potencia y energía en las instalaciones. Los valores para CBTE, CBLE, CBTP, y CBLP se indican a continuación. Por definición, los precios de nudo en subestaciones primarias de distribución no incluirán cargos por transporte de energía ni cargos por transporte de potencia en niveles de tensión de distribución.
 Valor de CBTE(%) desde la tensión señalada en 1.1:
 Sistema Interconectado del Norte Grande
@@ -548,8 +566,8 @@ Dólar: Valor promedio de los días hábiles de los
 que determina el Banco Central para el dólar
 de los Estados Unidos de América "Dólar
 Observado" o el que lo reemplace.
-DOLo: Promedio dólar observado de septiembre de
-2003 (603,91 $/US$)
+DOLo: Promedio dólar observado de marzo de
+2004 (603,91 $/US$)
 ISS: Índices general de remuneraciones publicado
 por el INE, para el tercer mes anterior al
 cual se aplique la indexación.
@@ -674,10 +692,10 @@ que presente la energía embalsada en el lago
 Laja más el embalse de la central Colbún más
 el embalse del lago Chapo de central
 Canutillar, respecto de 2.615,11 GWh, energía
-embalsada esperada al 1º de enero de 2004.
+embalsada esperada al 1º de julio de 2004.
 Valores de ?:
-Período octubre a diciembre de 2003: 1,0
-Desde el 1º de enero de 2004 en adelante: 1,0253 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1º de enero de 2004 es inferior a 2.177,307 GWh; 0,9750 si esa energía embalsada es superior a 3.070,848 GWh; 1,0 si esa energía embalsada está en el rango intermedio,
+Período abril a junio de 2004: 1,0
+Desde el 1º de enero de 2004 en adelante: 1,0253 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1º de julio de 2004 es inferior a 2.177,307 GWh; 0,9750 si esa energía embalsada es superior a 3.070,848 GWh; 1,0 si esa energía embalsada está en el rango intermedio,
 Nota: Los precios de combustibles aplicables en las fórmulas de indexación del precio de energía, referidos a los Sistemas Interconectado del Norte Grande, Coyhaique, Punta Arenas, Puerto Natales y Puerto Porvenir, serán los pagados por las empresas eléctricas en los lugares señalados, sin incluir IVA.
 Las fórmulas de indexación se aplicarán según lo dispuesto en el artículo Nº 104 del DFL Nº1 de 1982, del Ministerio de Minería, modificado según ley 19.940 del 13 de marzo de 2004.
 2. CONDICIONES DE APLICACION
