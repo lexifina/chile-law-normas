@@ -1,0 +1,1 @@
+Artículo único. Déjase sin efecto el artículo 1º Nº 4) del D.S. Nº 22 de 1998, del Ministerio de Economía, Fomento y Reconstrucción, que estableció el área de manejo y explotación de recursos bentónicos denominada Cardonal, VII Región.
