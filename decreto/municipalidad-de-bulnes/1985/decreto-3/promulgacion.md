@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia de la Región del Bio Bio, publíquese en el Diario Oficial de la República, transcríbase a los departamentos y dependencias municipales y archivese.- Isidora Valverde de Alamos, Alcalde.- Amanda Osorio Maldonado, Secretaría Municipal.
