@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 11 de marzo de 2000, como Subsecretario de Desarrollo Regional y Administrativo a don Francisco Vidal Salinas (6.551.646-2), quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2. Los antecedentes personales de la citada persona se encuentran registrados en la Contraloría General de la República.
