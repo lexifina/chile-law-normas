@@ -1,0 +1,1 @@
+Artículo 16.- Edificación en predios existentes: Los proyectos de construcción, reconstrucción, alteración, reparación, ampliación y obras menores, que se emplacen en predios existentes, que no cumplan con las superficies y/o los frentes prediales mínimos establecidos en esta Ordenanza, se aprobarán siempre que cumplan con las demás normas que se establecen en ella.

@@ -1,0 +1,1 @@
+Artículo 1.- La presente Ordenanza del Plan Regulador Comunal de Palena, contiene las normas referentes a límite urbano, zonificación, usos de suelo, condiciones de subdivisión predial, de edificación, de urbanización y vialidad, que rigen dentro del área territorial graficada en el Plano PAL-PR-01, en adelante el Plano, y que complementan la información gráfica contenida en él.
