@@ -1,0 +1,1 @@
+Derógase la resolución de este origen Nº 1.904 de 2001 sobre la disposición de medidas fitosanitarias para la erradicación de la avispa de la madera del pino Sirex noctilio Fabricius de la Región Metropolitana.
