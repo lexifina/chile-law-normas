@@ -1,0 +1,1 @@
+Los emolumentos del personal del Servicio de Impuestos Internos que según el Nº2 del decreto de Hacienda Nº159, de 1982, deben ajustarse el día 19 de cada mes, en lo que se refiere al mes de enero de 1997, lo serán el día 16 de dicho mes.
