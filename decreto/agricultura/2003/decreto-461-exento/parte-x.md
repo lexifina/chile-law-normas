@@ -1,27 +1,20 @@
 1.- Fíjase, las siguientes tarifas y derechos por las prestaciones que a continuación se indica, que le soliciten los productores al Servicio Agrícola y Ganadero, dentro del procedimiento de certificación de semillas y por las inscripciones que se practiquen en el Registro de Variedades Aptas para la Certificación:
-.1.1. Por Inspección de Semilleros
+1.1 Por Inspección de Semilleros
 UTM por hectárea
-1 Há 1,01 a 5,01 a 15,01 a Arriba de 50
-5 Hás 15 Hás 50 Hás Há cada Há
+1 Há 1,01 a 5,01 a 15,01 a Arriba
+5 Hás 15 Hás 50 Hás de
+50 Há por
+cada Há
 adicional
-Espe-
-cies
-con
-3 ins-
-pec-
-ciones 1,04 0,80 0,70 0,65 0,15
-Espe-
-cies
-con
+Especies
+con 3
+inspecciones
+1,04 0,80 0,70 0,65 0,15
+Especies con
 1 a 2
-ins-
-pec-
-ciones 0,40 UTM por hectárea
-Espe-
-cies
-de
-repro-
-ducción
+Inspecciones 0,48 UTM por hectárea
+Especies de
+reproducción
 asexuada 0,89 UTM por hectárea
 La tarifa mínima de inspección de semilleros será la correspondiente a 1 hectárea.
 Cada inspección adicional para reconsiderar condicionalidad o rechazo de un semillero o por información errónea o atribuible al productor, tendrá una tarifa de 0,5 UTM por cada hora de inspección, con un mínimo de 1/2 hora..
