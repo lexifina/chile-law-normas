@@ -1,0 +1,1 @@
+Artículo 33. Los empleadores que se acojan a lo dispuesto por el inciso final del Art 18 de la Ley, estarán obligados a pagar la asignación familiar desde el 1.o de Enero del presente año, o en su defecto, a depositar los aportes correspondientes en la Caja de Previsión de Empleados Particulares.
