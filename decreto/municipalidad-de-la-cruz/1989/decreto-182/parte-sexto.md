@@ -1,0 +1,1 @@
+SEXTO: Los morosos incluidos en dicho listado, serán notificados personalmente por personal municipal o carta certificada, en el domicilio registrado en el Municipio o en el que fehacientemente se le conozca.
