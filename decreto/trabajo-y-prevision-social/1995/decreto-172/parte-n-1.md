@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar para los funcionarios de la Universidad de Atacama, aprobado por el D.S. N° 3, de 1987, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.

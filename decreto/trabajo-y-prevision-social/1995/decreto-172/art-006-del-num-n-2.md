@@ -1,0 +1,1 @@
+Artículo 6°.- Los préstamos indicados precedentemente deberán ser garantizados por 2 avales que tengan más de 6 meses de afiliación al Servicio de Bienestar y se servirán en un plazo máximo de 12 meses.
