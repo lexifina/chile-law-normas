@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Recursos e Investigación para el Desarrollo Sustentable", la que podrá usar también el nombre "O.N.G. Corporación Rides", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 647, con fecha 29 de mayo de 2002, ante el Notario Público de Santiago, don Iván Torrealba Acevedo.
