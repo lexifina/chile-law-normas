@@ -1,0 +1,6 @@
+APRUEBA PRORROGA DE CONVENIO QUE INDICA Santiago, 9 de Agosto de 1991.- Hoy se decretó lo que sigue:
+Núm. 918.- Vistos: estos antecedentes, lo dispuesto en el artículo 32 N° 8, de la Constitución Política de la República, el Decreto Supremo del Ministerio de Hacienda N° 691, de 1977 y sus modificaciones; el Decreto Supremo del Ministerio de Justicia N° 632, de 20 de Abril de 1990, y
+Considerando:
+Que es altamente conveniente para el Ministerio de Justicia continuar utilizando los servicios de la Subdirección de Práctica Profesional y Asistencia Legal de la Facultad de Derecho de la Pontificia Universidad Católica, para llevar adelante un programa destinado a proporcionar asistencia legal a los reclusos del Centro de Detención Preventiva Santiago-Sur en la forma acordada en el convenio suscrito con fecha 1° de Abril de 1989, entre el Ministerio de Justicia y la Pontifica Universidad Católica de Chile, el cual fue aprobado por Decreto Supremo del Ministerio de Justicia N° 960, de 31 de Agosto de 1989.
+Que las referidas labores no pueden ser realizadas con los recursos humanos propios del Ministerio de Justicia y son labores indispensables para la ejecución eficiente de sus funciones, y se han presupuestado los fondos suficientes para su financiamiento.
+Decreto:
