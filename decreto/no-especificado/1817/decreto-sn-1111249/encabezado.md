@@ -1,0 +1,1 @@
+Blanqueo de los edificios
