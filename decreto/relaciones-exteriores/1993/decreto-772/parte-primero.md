@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de Chile decide dar estricto y fiel cumplimiento a la Resolución N° 778, del Consejo de Seguridad de la Organización de las Naciones Unidas, de fecha 2 de octubre de 1992, por la que se adoptan diversas medidas de orden económico en contra de Iraq.
