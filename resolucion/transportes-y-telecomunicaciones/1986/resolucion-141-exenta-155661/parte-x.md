@@ -1,0 +1,3 @@
+Agrénganse los siguientes incisos segundo y tercero, al número primero de la Resolución N° 910, 10.09.82, de este Ministerio, que autoriza complementariamente a la Empresa de origen brasileño Pluma Conforto e Turismo S.A., para efectuar transporte terrestre de pasajeros entre Río de Janeiro (Brasil) y Santiago (Chile), por el Paso Caracoles (Túnel Cristo Redentor):
+"La empresa antes individualizada podrá operar con escalas comerciales en Sao Paulo, Curitiba, Florianópolis, Porto Alegre, Alegrete y Uruguaya, permitiéndose consecuentemente la venta de pasajes con seccionamiento y fraccionamiento en esas ciudades.
+Cuando no esté habilitado el túnel Las Cuevas-Caracoles, podrá utilizarse como alternativa el Paso Puyehue".
