@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Colegio Santa Ana de la Luz", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 59, con fecha 16 de noviembre de 1989, ante el Notario Público de Santiago, doña Cristina Reyes Donoso, suplente de don Kamel Saquel Zaror.
