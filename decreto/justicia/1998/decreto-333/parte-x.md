@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Hijos del Salitre", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 17/97, con fecha 10 de noviembre de 1997, ante el Notario Público de Iquique don Jorge Tomás Agurto Chamorro.
