@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada ASOCIACION DE JUBILADOS Y MONTEPIADAS FERROVIARIOS VILLA ALEMANA", con domicilio en dicha ciudad del Departamento de Valparaíso.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio la escritura pública de fecha trece de Abril de mil novecientos setenta, otorgada ante el Notario de Santiago don Sergio Rodríguez Garcés.
