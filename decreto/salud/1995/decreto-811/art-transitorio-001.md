@@ -1,0 +1,1 @@
+Artículo 1°.- Durante los primeros doce meses de vigencia de este reglamento, podrán integrar las Comisiones funcionarios que se encuentren nombrados en carácter de suplente o subrogante, pudiendo extenderse este período sólo si la Comisión no hubiere terminado su cometido.
