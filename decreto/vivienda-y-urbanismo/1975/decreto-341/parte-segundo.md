@@ -1,0 +1,1 @@
+Artículo segundo.- Autorízase a don Antonio Padrós Bigas para ampliar sus redes de distribución de agua potable de 273 sitios a 453 sitios del loteo "El Colorado", ubicado en Farellones y La Parva, en la comuna de Las Condes, provincia de Santiago, proyecto aprobado por la División de Servicios Sanitarios de la Corporación de Obras Urbanas con el Nº 4355-A.

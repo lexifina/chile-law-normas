@@ -1,0 +1,1 @@
+Artículo cuarto.- La concesionaria deberá garantizar la eficiente explotación del servicio, mediante boleta de garantía de plazo indefinido, por la suma de Eº 146.340, y que permanecerá en poder de la División de Servicios Sanitarios de la Corporación de Obras Urbanas, hasta la fecha de término de la concesión.
