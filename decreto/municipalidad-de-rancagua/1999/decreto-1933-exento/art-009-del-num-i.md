@@ -1,0 +1,1 @@
+Artículo 9º: El infractor podrá dejar constancia de su disconformidad con el tenor del Acta de Inventario, presentando los antecedentes que posea para fundamentar su reclamo, el que será resuelto administrativamente por el Director de Aseo y Ornato, sin perjuicio de la reserva de derecho que hiciera en virtud de lo dispuesto en las leyes vigentes.

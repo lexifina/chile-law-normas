@@ -1,0 +1,1 @@
+Artículo 2º: Carabineros retirará también de circulación y pondrá a disposición del Tribunal competente los vehículos participantes en accidentes del tránsito, en que resulten lesionados graves o muertos y los que llevaran placa patente falsa o que correspondiera a otro vehículo.

@@ -1,0 +1,1 @@
+Artículo 11º: Si dentro del plazo señalado en el artículo anterior no se presentara persona alguna que justifique su dominio sobre el vehículo retirado de la vía pública, la Municipalidad procederá a su venta en pública subasta.
