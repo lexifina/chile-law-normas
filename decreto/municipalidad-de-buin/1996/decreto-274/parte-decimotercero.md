@@ -1,0 +1,1 @@
+Decimotercero: Prohíbese el empleo de cualquier clase de tarjeta o elemento que no sea la tarjeta oficial para uso o funcionamiento del sistema en esta Comuna, debiendo los usuarios y el público en general abstenerse de emplear cualquier otro medio que pueda transgredir lo anterior y en general la aplicación de esta ordenanza.
