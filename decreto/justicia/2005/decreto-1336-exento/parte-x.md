@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional San José Familia" con domicilio en la provincia de Temuco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 15 de noviembre de 2004, otorgada ante el Notario Público de Santiago, don Enrique Morgan Torres.
