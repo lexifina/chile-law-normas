@@ -1,0 +1,1 @@
+1.- Acéptase, a contar del 11 de Marzo de 1990, la renuncia presentada por el Coronel de Ejército don Gustavo Adolfo Arenas Corral, Rut No. 4.608.938-3, al cargo de Subsecretario de Telecomunicaciones.
