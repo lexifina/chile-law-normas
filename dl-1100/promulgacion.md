@@ -1,0 +1,3 @@
+Regístrese, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- JOSE TORIBIO MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea.- CESAR MENDOZA DURAN, General, Director General de Carabineros.- Carlos Granifo Harms, Ministro de la Vivienda y Urbanismo.-
+Raúl Benavides Escobar, General de División, Ministro del Interior.- Jorge Cauas Lama, Ministro de Hacienda.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- Arthur Clark Flores, Comandante de Grupo (I), Subsecretario de Vivienda y Urbanismo.
