@@ -1,0 +1,2 @@
+Artículo único.- Reemplázase el Artículo 3º del Título III, De las frecuencias, de la norma técnica para el servicio público buscapersonas digital 900 aprobada por la Resolución Exenta Nº 724, de 1996, de la Subsecretaría de Telecomunicaciones, por el que a continuación se indica:
+''Artículo 3º Las frecuencias a utilizar para este servicio serán las comprendidas en las bandas 929,5-929,8 MHz y 931,3-932,0 MHz, canalizadas a 25 kHz.''
