@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 3 días, a contar del 9 y hasta el 11 de septiembre del año 2001, para que reemplace a la señora María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores, a don Claudio Huepe García, Ministro Secretario General de Gobierno.
