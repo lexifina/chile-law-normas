@@ -1,0 +1,1 @@
+El texto del Tratado Antártico suscrito en Washington el 1º de Diciembre de 1959 y publicado en el "Diario Oficial" Nº 25.110, de 2 de Diciembre de 1961 , debe ser tenido, para todos los efectos legales, como el texto auténtico y oficial.
