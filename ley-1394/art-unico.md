@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que pague a don Ladislao Cueto Guzmán, a razon de dos mil quinientos pesos anuales, los servicios que prestó desde el 1.° de Julio de 1892 hasta el 13 de Junio de 1893, como secretario suplente del cuarto Juzgado del Crímen de Santiago.
