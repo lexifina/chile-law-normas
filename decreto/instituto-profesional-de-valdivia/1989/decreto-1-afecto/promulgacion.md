@@ -1,0 +1,1 @@
+Tómese razón, comuníquese y publíquese.- Fredy Ríos Martínez, Rector Subrogante, Inst. Prof. de Valdivia.- Juan Jorge Ebert Kroneberg, Rector, Universidad Austral de Chile.- Enrique Salinas Aguilar, Secretario General. Inst. Prof. de Valdivia.
