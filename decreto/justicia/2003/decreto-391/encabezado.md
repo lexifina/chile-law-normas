@@ -1,0 +1,9 @@
+CANCELA PERSONALIDAD JURIDICA A "CLUB DE LAWN TENNIS DE COPIAPO"
+Santiago, 27 de mayo de 2003.- Hoy se decretó lo que sigue:
+Núm. 391.- Vistos: estos antecedentes, lo dispuesto en el decreto supremo Nº 110, de Justicia, de 1979, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979 y en la resolución Nº 520, de 1996, modificada por resolución Nº 661, publicada en el Diario Oficial de 31 de octubre de 2002, ambas de la Contraloría General de la República; y lo informado por el Sr. Gobernador Provincial de Copiapó, por el Instituto Nacional de Deportes y por el Consejo de Defensa del Estado,
+Considerando:
+1.- Que mediante oficio ordinario Nº 40, de 11 de enero de 2002, el Sr. Secretario Regional Ministerial de Justicia de Atacama solicita tramitar disolución de "Lawn Tennis de Copiapó" por los motivos que indica.
+2.- Que la entidad denominada "Club de Lawn Tennis de Copiapó", cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 2.804, de 19 de julio de 1940, con domicilio en la provincia de Copiapó, Tercera Región de Atacama, y,
+3.- Que de acuerdo a lo informado por el Sr. Gobernador Provincial de Copiapó a través de oficio Nº 31, de 10 de enero de 2002, la corporación "Club de Lawn Tennis de Copiapó", no cumple con los fines que se propone según sus estatutos, no existe registro de socios y no se han presentado memorias y balances en este Ministerio desde el año 1940.
+4.- Que conforme lo dispone el artículo décimo quinto de los estatutos del "Club de Lawn Tennis de Copiapó", en caso de disolución de la corporación sus bienes se destinarán al rescate de acciones, y el saldo quedará a disposición del Directorio o, en su falta, a los socios accionistas residentes. Se recomienda que en tal evento cualquier saldo que hubiese será pagado a instituciones caritativas de Copiapó.
+D e c r e t o:

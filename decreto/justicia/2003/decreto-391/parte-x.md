@@ -1,0 +1,4 @@
+1.- Dispónese la cancelación de la personalidad jurídica concedida a la institución denominada "Club de Lawn Tennis de Copiapó", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 2.804, de 19 de julio de 1940, con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán al Fisco, para los fines de bien público y social que el Presidente de la República determine.
+3.- El Secretario Regional Ministerial de Bienes Nacionales de la Tercera Región se hará cargo de los bienes existentes, a la fecha, bajo inventario valorado, quedando dichos bienes bajo su custodia hasta que se destinen en conformidad al número anterior.
+4.- Remítase copia del presente decreto al Sr. Secretario Regional Ministerial de Justicia de la Tercera Región y al Sr. Gobernador Provincial de Copiapó, en conformidad a lo dispuesto en el artículo 28º del decreto supremo de Justicia Nº 110, de 1979.
