@@ -1,0 +1,1 @@
+Modificase el artículo 2°, del decreto N" 440, de 1° de Septiembre de 1982, del Ministerio de Obras Públicas, en orden a que la vigencia del citado decreto, se prorroga hasta el 31 de Diciembre de 1983.
