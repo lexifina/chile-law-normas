@@ -1,0 +1,1 @@
+ARTICULO UNICO.- La suma de tres mil pesos ($ 3,000) consignada en el ítem 3,270, partida 25 del Presupuesto del Ministerio del Interior, para pagar la deuda hipotecaria que grava al Hospital de Freirina, se destinará a completar el pago de los gastos que demande el sostenimiento del Hospital de esa ciudad, durante el presente año.
