@@ -1,0 +1,4 @@
+FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES DE INSCRIPCION PARA POSTULAR AL PRIMER LLAMADO 1999 DEL SISTEMA DE SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL; AL I LLAMADO 1999 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS RURALES EMPLAZADAS EN ASENTAMIENTOS POBLACIONALES; AL LLAMADO 1-99 A POSTULACION COLECTIVA CON PROYECTOS DE SANEAMIENTO SANITARIO PARA PREDIOS RURALES. DOCUMENTOS QUE DEBERAN ACOMPAÑARSE A ELLAS O EXHIBIRSE Y SU FORMA DE PRESENTACION
+Santiago, 25 de marzo de 1999.- Hoy se resolvió lo que sigue:
+Núm. 817 exenta.- Visto: El D.S. Nº 167 (V. y U.), de 1986, y sus modificaciones, que regula el Sistema de Subsidio Habitacional para la Atención del Sector Rural, en especial lo dispuesto en los artículos 32 y 33 y en sus Títulos II y III; la resolución exenta Nº1.507, de fecha 23 de mayo de 1996, publicada en el Diario Oficial del 27 de mayo de 1996, dicto la siguiente
+R e s o l u c i ó n:
