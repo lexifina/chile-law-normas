@@ -1,0 +1,2 @@
+1º.- Modifícase el Plano Regulador de Arica, aprobado por decreto Nº 455 de 23 de Julio de 1971, del Ministerio de la Vivienda y Urbanismo.
+2º.- Apruébase el cambio de destino de calle Esmeralda, en el tramo comprendido entre calle 18 de Septiembre y calle Caupolicán, con el objeto de destinarlo a área verde, de acuerdo al plano Nº 120 de la Oficina de Urbanismo de la I. Municipalidad de Arica, cuya copia se acompaña. El tramo individualizado no pierde su calidad de Bien Nacional de Uso Público.
