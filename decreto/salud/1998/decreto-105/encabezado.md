@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DE EMPRESAS APLICADORAS DE PESTICIDAS DE USO DOMESTICO Y SANITARIO
+Núm. 105.- Santiago, 13 de febrero de 1998.- Visto: Lo dispuesto en los artículos 3°, 7°, 29, 67, 82, 91, 92 y demás pertinentes del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725 de 1968, del Ministerio de Salud; en el Nº 41, del decreto con fuerza de ley Nº 1 de 1989, de la misma Secretaría de Estado, que determina las materias que requieren de autorización sanitaria expresa; en los artículos 5°, 11, 31 y 32, del decreto supremo Nº 263 de 1985, del citado Ministerio, que aprueba el Reglamento de Sanidad Marítima, Aérea y de las Fronteras,
+Considerando: la necesidad de reactualizar las normas contenidas en la resolución Nº 3.996 de 1979, del Delegado de Gobierno del ex Servicio Nacional de Salud; y Teniendo presente: las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política del Estado,
+D e c r e t o:
+Apruébase el siguiente Reglamento de las Empresas Aplicadoras de Pesticidas de Uso Sanitario y Doméstico:
