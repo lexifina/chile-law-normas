@@ -1,0 +1,2 @@
+MODIFICA DECRETO ALCALDICIO Nº 16, DE 1992
+Núm. 239.- Santiago, 22 de mayo de 1992
