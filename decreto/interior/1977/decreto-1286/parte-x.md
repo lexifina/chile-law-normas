@@ -1,0 +1,2 @@
+1º- Autorízase a la Superintendencia de Servicios Eléctricos y de Gas para que, de acuerdo con lo establecido en el artículo 130º del D. F. L. Nº 4, de 1959, tome a su cargo la administración y explotación de la Empresa Eléctrica Municipal de Colina.
+2º- La Superintendencia podrá tomar las medidas administrativas y técnicas que procedan para regularizar el suministro eléctrico a la población, por cuenta de la entidad concesionaria, ateniéndose a las disposiciones que sobre el particular establece la Ley General de Servicios Eléctricos.
