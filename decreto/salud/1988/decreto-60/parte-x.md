@@ -1,0 +1,2 @@
+1.- Acéptase a contar del 17 de Marzo de 1988, la renuncia no voluntaria presentada a su cargo por el Dr. Pablo Atria Ramírez, RUN. 1.558.606-0, Secretario Ministerial de Salud de la Región de la Araucanía, grado 4° E.U., que sirve en calidad de titular en el Ministerio de Salud, correlativo 150.
+2.- Declárase que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo.
