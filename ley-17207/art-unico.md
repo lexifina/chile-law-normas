@@ -1,0 +1,1 @@
+Artículo único.- Concédese amnistía a don Jorge Enrique Ruz Medina, condenado como autor del delito de deserción simple por sentencia de 11 de Abril de 1962, recaída en el proceso Nº 2.234, del Juzgado Naval de Talcahuano.
