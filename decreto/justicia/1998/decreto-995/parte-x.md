@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Educacional y Cultural Masónica de la Quinta Región'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de julio de 1997 y 14 de julio de 1998, otorgadas ante los Notarios Públicos de Quilpué, don Jorge Acuña Pérez, y don Carlos Anabalón Ramírez, suplente del anterior, respectivamente.
