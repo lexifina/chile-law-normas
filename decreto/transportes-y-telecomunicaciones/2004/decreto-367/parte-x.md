@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada para la ciudad de Illapel, IV Región, señal distintiva XQA-37, individualizada en el acto administrativo señalado en la letra e) de los Vistos, cuyo titular es don Luis Horacio Pinochet Rodríguez.
