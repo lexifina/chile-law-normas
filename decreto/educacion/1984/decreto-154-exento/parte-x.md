@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 154 de 14 de Septiembre de 1984 se ha aprobado el programa especial para la asignatura de Matemática del plan electivo de 3er. año de enseñanza media humanístico científica del Colegio Saint Dominic, de Viña del Mar.
