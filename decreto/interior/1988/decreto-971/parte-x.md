@@ -1,0 +1,1 @@
+Prorrógase entre el 29 de Junio y hasta el 28 de Julio de 1988, ambas fechas inclusive, la suplencia del señor Juan Carlos Mella Astudillo, en el cargo de Alcalde de la Municipalidad de Pirque, dispuesta en el Decreto Supremo No. 820, de 27 de Mayo de 1988.
