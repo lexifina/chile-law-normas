@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre los Gobiernos de la República de Chile y la República Federal de Alemania, sobre el proyecto "Control de la Contaminación Atmosférica en Santiago", adoptado por Cambio de Notas de fechas 22 de agosto y 9 de noviembre de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
