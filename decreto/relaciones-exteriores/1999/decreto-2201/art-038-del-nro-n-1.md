@@ -1,1 +1,0 @@
-Artículo 38º.- Los alumnos serán calificados desde su ingreso a la Academia, conforme a lo dispuesto en el Reglamento de Calificaciones de la Planta del Servicio Exterior. Las calificaciones obtenidas en el curso regular deberán considerarse para evaluar el desempeño funcionario del alumno, de acuerdo con los conceptos que contempla dicho Reglamento.

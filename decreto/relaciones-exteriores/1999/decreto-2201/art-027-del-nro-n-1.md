@@ -1,1 +1,0 @@
-Artículo 27º.- El curso regular está diseñado para los alumnos de la Academia Diplomática. Las asignaturas del plan de estudios procurarán un avance coherente y progresivo de su formación profesional. Los seminarios optativos se impartirán cada año lectivo en un número variable y se referirán a los temas de mayor actualidad e interés.
