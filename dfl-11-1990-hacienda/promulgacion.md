@@ -1,0 +1,2 @@
+Regístrese, tómese razón y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Alejandro Foxley Rioseco, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud.- Marta Tonda Mitri, Subsecretaria de Hacienda, Subrogante.
