@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION EN DIAS Y HORAS INHABILES Y EXIME DE OBLIGACION DE LLEVAR DISTINTIVO ESTATAL A VEHICULO QUE INDICA
+Santiago, 12 de diciembre de 1997.- Hoy se decretó lo que sigue:
+Núm. 116 exento.- Visto: lo dispuesto en el decreto ley Nº 799, de 1974 y sus modificaciones; el decreto Nº 654, de 1994, del Ministerio del Interior; el DFL. Nº 294, de 1960; la resolución Nº 520 de 1996, de la Contraloría General de la República y los artículos 32º, Nº 8, y 35º de la Constitución Política de la República, y
+Considerando: Que el Secretario Regional Ministerial de Agricultura de la Novena Región, debe cumplir funciones en que se encuentra obligado a trasladarse a diferentes lugares que dispone el Ministerio de Agricultura y la Intendencia Regional correspondiente, además debe concurrir a reuniones con entidades públicas y privadas, que significan la prolongación de sus actividades más allá de la jornada de trabajo, para lo cual requiere contar con un vehículo que pueda circular sin restricción de horarios los días sábados, en la tarde, domingos y festivos y sin el distintivo estatal,
+D e c r e t o:
