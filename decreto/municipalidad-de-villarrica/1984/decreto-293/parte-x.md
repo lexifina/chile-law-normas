@@ -1,0 +1,1 @@
+Revalídase íntegramente el decreto alcaldicio N° 182, del 31 de diciembre de 1980, que regula la ordenanza local sobre derechos municipales por concesiones, permisos y servicios, a contar del primero de enero de mil novecientos ochenta y cinco.
