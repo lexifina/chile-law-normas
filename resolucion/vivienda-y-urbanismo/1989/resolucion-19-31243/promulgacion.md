@@ -1,0 +1,1 @@
+Tómese razón, anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Hernán Rivera Marín, Secretario Regional Ministerial (S), Vivienda y Urbanismo IV Región- Coquimbo.- Jimena Ponce C., Secretaria Regional Ministerial Vivienda y Urbanismo IV Región-Coquimbo.
