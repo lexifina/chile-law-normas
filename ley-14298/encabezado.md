@@ -1,0 +1,4 @@
+Ley núm. 14,298
+CONDONA, POR GRACIA, LA CANTIDAD QUE SEÑALA QUE LA TESORERIA GENERAL DE LA REPUBLICA PAGO INDEBIDAMENTE A LA SEÑORA ERNESTINA GONZALEZ DE QUIROGA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
