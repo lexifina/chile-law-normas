@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a cada uno de los menores doña Jacqueline María Bernarda, don Juan Francisco, don Christian Andrés y doña Katherine Elizabeth Araneda Bravo, una pensión equivalente al 50% de un ingreso mínimo mensual de la Región Metropolitana de Santiago.
