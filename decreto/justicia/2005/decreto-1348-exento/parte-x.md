@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Fundamentos de la Fe", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de julio de 2003 y 10 de enero de 2005, otorgadas en las Notarías Públicas de Santiago, de don Arturo Carvajal Escobar, la primera y de don Sergio Henríquez Silva, la segunda.
