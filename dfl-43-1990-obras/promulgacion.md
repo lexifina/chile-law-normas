@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, publíquese y comuníquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Hernán Abad Cid, Brigadier General, Ministro de Obras Públicas.- Carlos Cáceres Contreras, Ministro del Interior.- Martín Costabal Llona, Ministro de Hacienda.
