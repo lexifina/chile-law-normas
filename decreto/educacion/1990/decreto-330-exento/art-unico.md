@@ -1,0 +1,1 @@
+Artículo único: Denomínanse "Manuel Bulnes", al Liceo C No. 14 (Ex-Liceo de Hombres); y "Celia Urrutia Prieto", a la Escuela Básica E No. 303 (Ex-Escuela No. 3), ambos de Bulnes, comuna de Bulnes, provincia de Ñuble, VIII Región del Bío-Bío.
