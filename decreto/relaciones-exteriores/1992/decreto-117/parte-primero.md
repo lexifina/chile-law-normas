@@ -1,0 +1,1 @@
+Artículo Primero: Declárase que el Gobierno de Chile otorgará el más estricto y fiel cumplimiento a lo dispuesto en la Resolución N° 733, de 23 de Enero de 1992, del Consejo de Seguridad de la Organización de las Naciones Unidas, a través de la cual se impone un embargo general y completo de todos los suministros de armas y equipo militar a Somalía.
