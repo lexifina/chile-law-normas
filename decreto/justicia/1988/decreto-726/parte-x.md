@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Rotary Club de Cauquenes", con domicilio en la provincia de Cauquenes, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 19 de mayo de 1987 y 18 de abril de 1988, otorgadas ante los Notarios Públicos de Cauquenes don Luis Mendoza Camus suplente de don Raúl Garretón Arriagada y don Marcelo Riesco Vega, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
