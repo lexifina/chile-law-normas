@@ -1,0 +1,2 @@
+1.- Desígnase como miembro de la Comisión Liquidadora de la Cooperativa de Vivienda y Servicios Habitacionales Canal Beagle Limitada, al señor Rosamel Muñoz Capilla en reemplazo del señor Marcos Schmidt Magasich, quedando en consecuencia integrada dicha comisión por la señora Ursula del Carmen González Rubio y por los señores Luis Antonio Díaz Gaete y Rosamel Muñoz Capilla.
+2.- Concédese a la comisión liquidadora como plazo para el cumplimiento de sus funciones el comprendido entre el día 31 de Octubre y el 31 de Diciembre de 1989.
