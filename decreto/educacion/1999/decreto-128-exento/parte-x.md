@@ -1,0 +1,1 @@
+Por decreto exento Nº 128 de fecha 20 de mayo de 1999 del Ministerio de Educación, se reemplazaron a contar del año 1999 las normas de evaluación, promoción y titulación del Centro de Formación Técnica Diego Portales, que fueran aprobadas por resolución exenta Nº 3.432, del 21 de diciembre de 1988.-
