@@ -1,0 +1,1 @@
+Apruébase el reglamento del programa de becas de matrícula de la educación superior, financiadas con cargo a parte del fondo de becas y desarrollo de la educación superior, constituido en la Ley N° 19.356, de Presupuestos del Sector Público para el año 1995.
