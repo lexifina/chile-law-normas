@@ -1,0 +1,1 @@
+Se aprueba la eleccion de Vicario capitular del Obispado de Concepcion en la persona del Litmo. Obispo de Rétimo, Dean de esta Iglesia Catedral Dr. D. José Ignacio Cienfuegos, a quien se trascribirá esta nota, y contéstese.
