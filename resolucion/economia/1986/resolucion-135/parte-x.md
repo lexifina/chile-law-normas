@@ -1,0 +1,2 @@
+1°.- Autorízase la existencia legal de la Cooperativa Abierta de Vivienda Región del Bío-Bío Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2°.- Apruébanse los estatutos de la entidad, que se contienen en el acta de la junta general constitutiva, la que fue reducida a escritura pública con fecha 25 de Julio de 1986, ante el Notario Público del Departamento de Concepción, don Humberto Enríquez Frödden.
