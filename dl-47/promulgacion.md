@@ -1,0 +1,2 @@
+JUNTA DE GOBIERNO DE LA REPUBLICA DE CHILE.- AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe.- CESAR MENDOZA DURAN, General Director, Director General.- Sergio Crespo Montero, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Julio Salas Romo, Subsecretario de Agricultura.
