@@ -1,0 +1,1 @@
+Artículo 5°. Los usuarios deberán imprimir en los envíos amparados en sobre, envoltorios o fajas, su razón social o nombre, la mención "Franqueo Convenido" cuando se trate de envíos nacionales o "Porte Pagado" para los envíos internacionales, el número y fecha de la Resolución que aprueba el Contrato y la mención "Empresa de Correos de Chile", inscripciones que serán de su cargo.
