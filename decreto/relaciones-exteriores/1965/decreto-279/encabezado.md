@@ -1,0 +1,3 @@
+MODIFICA EL DECRETO N.o 272, DEL AÑO 1964, QUE SE REFIERE A TARIFAS POR LOS SERVICIOS QUE EL MINISTERIO DE RELACIONES EXTERIORES PRESTA AL PUBLICO
+Núm. 279.- Santiago, 19 de Abril de 1965.- Vistos: los artículos 59.o y 60.o de la ley 15.266; el decreto N.o 272, de 4 de Junio de 1964, sobre tarifas por los servicios que el Ministerio de Relaciones Exteriores presta al público; el decreto N.o 204, de 15 de Marzo de 1965, Reglamento de Pasaportes Diplomáticos y Oficiales; el decreto N.o 401, de 1.o de Agosto de 1964, que fija el pago de honorarios para los Traductores Auxiliares que ocupe el Ministerio de Relaciones Exteriores,
+Decreto:
