@@ -1,0 +1,4 @@
+1. Créase una nueva Notaría en el Departamento de Santiago, la cual deberá establecer su oficio en la comuna de Colina. El cargo que se crea tendrá asignada la Primera Categoría de la Primera Serie del Escalafón Secundario del Poder Judicial.
+2. Creáse una tercera Notaría en el Departamento de La Serena. El cargo que se crea tendrá asignada la Segunda categoría de la Primera Serie del Escalafón Secundario del Poder Judicial.
+3. Créase una tercera Notaría en el Departamento de Ovalle. El cargo que se crea tendrá asignada la Cuarta Categoría de la Primera Serie del Escalafón Secundario del Poder Judicial.
+4. Créase una segunda Notaría en el Departamento de Illapel, la cual deberá establecer su oficio en la comuna de Salamanca. El cargo que se crea tendrá asignada la Cuarta Categoría de la Primera Serie del Escalafón Secundario del Poder Judicial.
