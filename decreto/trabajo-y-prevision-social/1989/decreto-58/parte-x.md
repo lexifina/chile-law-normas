@@ -1,0 +1,1 @@
+Otórgase, el premio "Presidente de la República" a don Alberto Baltazar Zapata Herrera, de la V (quinta) Región, quien ha propuesto la mejor medida de seguridad destinada a la prevención de riesgos profesionales en la empresa a la que pertenece.
