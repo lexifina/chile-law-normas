@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, Carlos de la Barrera Werner, Brigadier de Ejército, Intendente Regional subrogante.- Marcia Yurgens Raimann, Secretario Abogado, Intendencia Regional.
