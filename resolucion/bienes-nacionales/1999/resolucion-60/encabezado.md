@@ -1,0 +1,9 @@
+ADJUDICA Y APRUEBA CONTRATO DE PRESTACION DE SERVICIOS ENTRE EL MINISTERIO DE BIENES NACIONALES Y LA COMPAÑIA DE TELECOMUNICACIONES DE CHILE - CORP
+(Resolución)
+Núm. 60.- Santiago, 27 de septiembre de 1999.- Vistos: Lo dispuesto en la ley Nº 18.803; en el decreto supremo Nº 21 de 1990, del Ministerio de Hacienda; en la resolución Nº 520 de 1996 y sus modificaciones, de la Contraloría General de la República; en la ley Nº 19.596 de 1999, y la facultad que me confiere mediante decreto supremo Nº 386 de 1981, del Ministerio de Bienes Nacionales y sus modificaciones,
+Considerando:
+Que es necesario contar con un sistema de transmisión de voz y datos, que permita a los funcionarios de esta Secretaría de Estado comunicarse con otras reparticiones o personas, ubicadas en distintas regiones, con un costo de llamada local, permitiendo con ello disminuir los costos por concepto de llamadas de larga distancia.
+Que, para contar con este sistema, es necesario contratar los servicios consistentes en Telecomunicaciones, es decir, Enlaces de Transmisión Frame Realy de datos y voz a 128 Kbps.
+Que se cuenta con el financiamiento necesario y suficiente para la ejecución del Proyecto de: ''Red de Comunicaciones Corporativa'' del Ministerio de Bienes Nacionales.
+Teniendo presente: La resolución Nº 1.999 de fecha 2 de octubre de 1998 del Ministerio de Bienes Nacionales, que aprueba las Bases Administrativas y Técnicas del Proyecto ''Red Corporativa''; el Acta de Entrega y Apertura de las Propuestas de la Licitación Pública de fecha 23 de octubre de 1998; las Actas de la Comisión Evaluadora de fecha 28 de octubre de 1998 y 2 de noviembre de 1998; lo informado por oficio ordinario Nº 266, de fecha 25 de noviembre de 1998 y Nº 32, de fecha 17 de febrero de 1999, ambos de la División Jurídica de esta Secretaría de Estado, y el Conductor Nº 10803 de fecha 2 de septiembre de 1999, del Gabinete de la Sra. Subsecretaria.
+R e s u e l v o:
