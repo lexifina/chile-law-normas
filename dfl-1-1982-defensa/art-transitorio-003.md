@@ -1,1 +1,1 @@
-ARTICULO 3°.- Declárase que el patrimonio inicial perteneciente al "Fondo para Hospitales de Carabineros" será aquel que, dentro de 180 días a contar desde la publicación del presente decreto con fuerza de ley, le sea asignado por resolución interna de la Dirección General de Carabineros.
+Artículo 3.- Declárese que el patrimonio inicial perteneciente al "Fondo para Hospitales de Carabineros" será aquel que, dentro de 180 días a contar desde la publicación del presente decreto con fuerza de ley, le sea asignado por resolución interna de la Dirección General de Carabineros.
