@@ -1,0 +1,2 @@
+1) Modifícase el anexo del contrato Ad-Referéndum para la prestación de servicios de revisión técnica suscrito por el concesionario Revisiones Santiago S.A., en el sentido de autorizar el alza de la tarifa TB1 que quedará establecida en 0.196 UTM y la tarifa TB2 en 0.064.
+2) La modificación aprobada pasará a formar parte integrante del anexo que se adjunta al respectivo contrato Ad-Referéndum así como del contenido de este último.
