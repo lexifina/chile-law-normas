@@ -1,1 +1,0 @@
-Por decreto exento Nº 1.201 de fecha 19 de diciembre de 1997 del Ministerio de Educación, se reemplazarán a contar del año 1998 las normas de evaluación, promoción y titulación del Centro de Formación Técnica Centro de Estudios Navieros Concepción, que fueran aprobadas por decreto exento de Educación Nº 2.368 de fecha 30 de agosto de 1989.
