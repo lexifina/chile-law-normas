@@ -1,0 +1,2 @@
+1.- Prohíbese hasta el 11 de octubre de 1998, el tránsito de vehículos motorizados, sus remolques y semirremolques, por el segmento de la Ruta I-30-J, comprendido entre el puente San Antonio y puente El Carnero.
+2.- Se excluyen de la anterior prohibición los vehículos que tengan como destino lugares o inmuebles a los cuales sólo pueda accederse por la ruta individualizada en el numeral 1.-, con el objeto de mantener el tránsito local.
