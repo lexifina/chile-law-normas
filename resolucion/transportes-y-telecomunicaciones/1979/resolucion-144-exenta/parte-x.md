@@ -1,0 +1,2 @@
+Por resolución exenta N° 144, de 16 de Noviembre de 1979, la Subsecretaria de Telecomunicaciones estableció los requisitos que deben cumplir los aparatos de intercomunicación, controles remotos y alarmas, que empleen ondas radioeléctricas, para que sean catalogados como aparatos de baja potencia, quedando su uso exento de las autorizaciones establecidas en las disposiciones legales vigentes.
+La Subsecretaria de Telecomunicaciones proporcionará ejemplares de la citada resolución a los organismos fiscales, semifiscales y particulares, que tengan relación con la citada materia.
