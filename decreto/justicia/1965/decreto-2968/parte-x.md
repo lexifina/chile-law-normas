@@ -1,0 +1,2 @@
+1.°- Concédese personalidad jurídica a la corporación denominada "Asociación de Vecinos Villa Eldorado", con domicilio en la comuna de Las Condes del departamento de Santiago.
+2.°- Apruébanse los estatutos por los cuales se ha de regir dicha Asociación en los términos en que dan testimonio las escrituras públicas de fechas dieciocho de Junio y once de Octubre de mil novecientos sesenta y cinco, otorgadas ante el notario de Santiago don Eduardo González Abbott.
