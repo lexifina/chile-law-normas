@@ -1,0 +1,5 @@
+DISPONE LA APLICACION DEL ACUERDO DE ALCANCE PARCIAL SUSCRITO POR CHILE CON BOLIVIA Y DE LOS PROTOCOLOS MODIFICATORIOS DE LOS ACUERDOS DE ALCANCE PARCIAL SUSCRITOS POR CHILE CON COLOMBIA, PERU Y VENEZUELA.
+Núm. 815.- Santiago, 22 de Septiembre de 1981.
+- Vistos y Considerando:
+Los Decretos de Relaciones Exteriores números 263, publicado en el D.O., del 14 de Julio de 1981; 264, publicado en el D.O. del 15 de Julio de 1981; 265, publicado en el D.O. del 16 de Julio de 1981, y 266, publicado en el D.O. del 17 de Julio de 1981; las facultades que me confieren el Tratado de Montevideo 1980 y las Resoluciones del Consejo de Ministros de ALALC adoptadas el 12 de Agosto de 1980; el Acta Final del Primer Período de Sesiones Extraordinarias de la Conferencia de Evaluación y Convergencia de los Países Miembros del Tratado de Montevideo 1980, y el Oficio N° 2250, de fecha 15 de Julio de 1981, de la Dirección General de Relaciones Económicas Internacionales del Ministerio de Relaciones Exteriores,
+Decreto:
