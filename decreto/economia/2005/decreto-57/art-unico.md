@@ -1,0 +1,1 @@
+Artículo único: Delégase en el Ministro de Economía, Fomento y Reconstrucción la facultad de suscribir, bajo la fórmula "Por orden del Presidente de la República", los decretos supremos que aprueben la suscripción de convenios de cooperación interinstitucional, que impliquen el traspaso de recursos por sumas de hasta 5.000 Unidades Tributarias Mensuales.
