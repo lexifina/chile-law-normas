@@ -1,0 +1,1 @@
+Art. 103. Los empleados actuales ingresarán al escalafon que les corresponda segun su clase; gozarán de los aumentos correspondientes a sus años de servicios y conservarán los empleos que actualmente desempeñan. Para sus nuevos ascensos y aumentos, se sujetarán a lo dispuesto en esta lei.
