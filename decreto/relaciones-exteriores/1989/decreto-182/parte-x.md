@@ -1,0 +1,1 @@
+Autorízase a "World Vision International" denominada también "Visión Mundial Internacional" para acogerse al Acuerdo para facilitar las Actividades de las Agencias Voluntarias de Ayuda y Rehabilitación, promulgado por Decreto No. 400, de 1956, del Ministerio de Relaciones Exteriores.
