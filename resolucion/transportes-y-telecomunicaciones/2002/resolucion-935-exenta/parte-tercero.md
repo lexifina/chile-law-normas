@@ -1,0 +1,2 @@
+Tercero.- Los actos y documentos correspondientes se irán incorporando, en lo sucesivo, al índice o registro señalado, a contar de su fecha de publicación en el Diario Oficial.
+Asimismo, podrán incorporarse al registro todos aquellos actos o documentos publicados con anterioridad al 12 de diciembre de 1999, fecha de entrada en vigencia de la ley Nº19.653, en caso de que, por su trascendencia y efectos generales, amerite tal inclusión de acuerdo lo estime la Unidad responsable.
