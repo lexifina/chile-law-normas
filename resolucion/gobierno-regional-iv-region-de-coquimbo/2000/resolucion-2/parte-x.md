@@ -1,0 +1,2 @@
+1º.- Promúlgase la Fijación del Límite Urbano de la localidad de Tulahuén, comuna de Monte Patria en los mismos términos en que fue aprobado en el acuerdo Nº1.259, adoptado por el Consejo Regional del Gobierno Regional de Coquimbo en la sesión ordinaria Nº163, celebrada el 14 de diciembre de 1999.
+2º.- La Municipalidad de Monte Patria deberá publicar en el Diario Oficial el texto íntegro de esta resolución y de la Ordenanza Local pertinente, además de un extracto de ambos documentos en algún diario de los de mayor circulación en su comuna.
