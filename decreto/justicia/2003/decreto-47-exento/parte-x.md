@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Atenea", con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de marzo, 17 de agosto y 16 de noviembre de 2001 y 23 de enero de 2002, otorgadas en las Notarías Públicas de Arica, de don Víctor Warner Sarria, la primera, de don Gustavo Marcel Miranda Espinoza, la segunda, y de don Juan Antonio Retamal Concha, la tercera y cuarta.
