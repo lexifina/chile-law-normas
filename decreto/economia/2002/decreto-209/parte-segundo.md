@@ -1,0 +1,1 @@
+Artículo segundo.- Por razones de buen servicio, si concurren las condiciones descritas en el artículo precedente, las personas antes designadas deberán asumir de inmediato sus funciones, aun sin esperar la total tramitación de este decreto.
