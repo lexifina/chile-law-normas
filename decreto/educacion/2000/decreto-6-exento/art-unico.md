@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica la Población Madrid, ubicada entre las calles Madrid, Porvenir, Coquimbo y Cuevas, de la comuna y provincia de Santiago, Región Metropolitana, demarcada por el polígono A, B, C, D, A, según consta del plano que se adjunta y que forma parte del presente decreto.
