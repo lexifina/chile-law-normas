@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, publíquese y llévese a efecto como ley de la República y téngase por incorporadas sus disposiciones a la Constitución Política del Estado, como lo manda el artículo 110 de este Cuerpo Legal.
+Santiago, quince de Julio de mil novecientos setenta y uno.- SALVADOR ALLENDE GOSSENS.- Orlando Cantuarias Zepeda.- José Tohá Gonzáles.- Clodomiro Almeyda Medina.- Pedro Vuskovic Bravo.- Lisandro Cruz Ponce.- Alejandro Ríos Valdivia.- Pascual Barraza Barraza.- Jacques Chonchol Chait.- Humberto Martones Morales.- José Oyarce Jara.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- David Silberman Gurovic, Subsecretario de Minería suplente.
