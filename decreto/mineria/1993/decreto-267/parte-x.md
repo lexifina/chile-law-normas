@@ -1,0 +1,1 @@
+Fíjanse los siguientes requisitos y condiciones que deberá cumplir el contrato especial de operación para la exploración y explotación de yacimientos de hidrocarburos, en adelante "el contrato", que el Estado de Chile suscribirá con Empresa Nacional del Petróleo, Anderman/ Smith (Chile), Inc., y Advantage Resources International, Inc., Agencia en Chile.
