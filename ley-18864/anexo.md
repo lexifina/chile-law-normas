@@ -1,0 +1,2 @@
+Tribunal Constitucional PRYECTO DE LEY QUE MODIFICA LEY N° 18.297, ORGANICA DE LA EMPRESA NACIONAL DE AERONAUTICA DE CHILE.
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que el Tribunal ejerciera el control de constitucionalidad respecto del N° 4 del artículo único, y que por sentencia de 7 de noviembre de 1989, declaró que dicho artículo único, N° 4, del proyecto remitido es constitucional.- Rafael Larraín Cruz, Secretario.
