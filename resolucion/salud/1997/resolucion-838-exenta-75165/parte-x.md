@@ -9,3 +9,4 @@ Niacina : como tal 4,5 mg
 Acido Fólico : en su forma pura 50 ug
 Hierro+ : hierro reducido 3,5 mg
 Acido Pantoténico : como tal 1,5 mg.
+Zinc, óxido de zinc: 2,25mg
