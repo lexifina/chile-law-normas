@@ -1,0 +1,2 @@
+1.- Elimínase del VIII Protocolo Adicional del Acuerdo de Alcance Parcial Nº 26 el ítem 39.07.0.99.
+2.- Intercálase en el mismo Protocolo indicado, el ítem 48.21.0.99, comprensivo de "Los demás" con la siguiente especificación en la columna "Observaciones": "Cintas de sujeción para la fabricación de pañales descartables constituida por tiras adhesivas plásticas y papel laminado en rollo", con una preferencia arancelaria procentual de 30%.
