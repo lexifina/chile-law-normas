@@ -1,0 +1,1 @@
+Inclúyese al Instituto de Investigaciones Pedagógicas, dependiente de la Dirección de Educación Primaria y Normal, entre las Instituciones a que se refiere el Art. 12 del decreto 6.494, de 1° de Septiembre de 1967, del Ministerio de Educación.
