@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Rehabilitase, por gracia, al Teniente Coronel de Ejército retirado temporalmente, don Santiago Campbell, para que pueda iniciar su espediente de invalidez, con arreglo a la lei de 22 de Diciembre de 1881.
