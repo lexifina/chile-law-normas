@@ -1,0 +1,1 @@
+Desígnase Ministro de Educación subrogante al Ministro de Agricultura don Jaime Campos Quiroga desde el 30 de enero al 2 de febrero de 2005, ambas fechas inclusive, mientras dure la ausencia del titular y de su subrogante legal.
