@@ -1,0 +1,8 @@
+CONCEDE AL SERVICIO NACIONAL DE MENORES USO GRATUITO DE INMUEBLE FISCAL EN LA COMUNA Y PROVINCIA DE CURICO, REGION DEL MAULE
+Núm. 77 exenta.- Talca, 9 de agosto de 2002.- Vistos y considerando:
+La solicitud presentada por el Servicio Nacional de Menores; según en expediente Nº 071CU00000017 de fecha 16 de febrero de 2001; informe del Consejo Regional (CORE) emitido por Ord. Nº 241 de fecha 17 de abril de 2002 de Secretario Ejecutivo Consejo Regional del Maule en el que informa que en sesión ordinaria Nº 242 de fecha 16/04/2002, acordó emitir opinión favorable para el otorgamiento de la concesión de uso gratuito, de acuerdo al artículo 58 de la ley Nº 19.606.
+Que, mediante resolución Nº 101 de fecha 18 de agosto de 1998, de esta Secretaría Regional Ministerial de Bienes Nacionales, Región del Maule, se concedió en uso gratuito por 2 años el inmueble de la referencia, la cual se encuentra de plazo vencido.
+Que, la institución recurrente es una entidad que no persigue fines de lucro y que tiene por objeto realizar proyectos (establecimientos dependientes del Servicio Nacional de Menores);
+Que, en su presentación ha manifestado que requiere el inmueble objeto de la presente resolución, para atención integral a niños y jóvenes en riesgo social y dependiente de la red Sename;
+Teniendo presente: Las normas contenidas en el DL Nº 1.939 de 1977, y sus modificaciones; la resolución Nº 520, de 1996, de la Contraloría General de la República; y la facultad que se me confiere mediante DS Nº 511, de 20 de agosto de 1999, publicado en el Diario Oficial el 5 de octubre de 1999.
+R e s u e l v o:
