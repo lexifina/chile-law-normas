@@ -1,0 +1,1 @@
+"Artículo único.- En atención a los servicios prestados al pais por el coronel de Ejército, don Eulojio Robles, concédese, por gracia, a su viuda doña Rosario Rodríguez, el goce de una pension de cien pesos ($ 100) mensuales en vez de la que actualmente disfruta".
