@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile a los treinta días del mes de Septiembre de 1946.- ALFREDO DUHALDE V.- Joaquin Fernández F.
