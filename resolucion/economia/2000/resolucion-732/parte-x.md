@@ -1,0 +1,1 @@
+Por resolución Nº732, de 12 de abril de 2000, de esta Subsecretaría, se rechaza la solicitud de concesión de acuicultura Nº97103223, presentada por CULTIVOS MARINOS WYBORN LIMITADA, para operar un centro de cultivo ubicado en Sector entre Punta Tanecuhe y Punta Coñao, Isla Quinchao, comuna de Quinchao, provincia de Chiloé, X Región.
