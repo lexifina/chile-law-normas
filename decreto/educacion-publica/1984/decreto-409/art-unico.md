@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico el Refugio de Correos, situado a 52 Kms. de la ciudad de Los Andes por la carretera internacional a Mendoza, en el recinto de la Estación Meteorológica Militar de Juncal, localidad de Juncal, Región de Valparaíso.
