@@ -1,0 +1,1 @@
+Apruébase la modificación de los Estatutos de la Caja de Compensación de Asignación Familiar De Los Andes, acordada en Sesión Extraordinaria de su Directorio de fecha 22 de diciembre de 1997, reducida a escritura pública en igual fecha, ante el Notario Público de Santiago don Enrique Morgan Torres.
