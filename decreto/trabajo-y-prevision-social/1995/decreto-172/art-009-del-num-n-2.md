@@ -1,0 +1,2 @@
+Artículo 9°.- De acuerdo a sus disponibilidades presupuestarias, el Servicio de Bienestar podrá desarrollar actividades culturales, deportivas y recreativas, como cursos de perfeccionamiento y de capacitación, administración de gimnasios, campos deportivos, colonias veraniegas y otros centros para el desarrollo cultural y deportivo a sus afiliados y de los familiares de éstos.
+El Consejo Administrativo fijará anualmente el porcentaje del presupuesto que se destinará para estos efectos, incluyendo la adquisición de implementos para el funcionamiento de los centros.
