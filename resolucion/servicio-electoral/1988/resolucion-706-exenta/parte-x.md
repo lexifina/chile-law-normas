@@ -1,0 +1,2 @@
+1.- Créase en la Circunscripción de Apoquindo a partir del 11 de Mayo de 1988 y hasta el día 31 de Diciembre de 1988, una nueva Junta Inscriptora, de mujeres, de carácter transitorio, la cual tendrá idéntico territorio jurisdiccional a la actual existente, y que funciona en el mismo local.
+2.- Durante dicho periodo esta Junta atenderá las inscripciones en los Registros Electorales de numeración pares, mientras que las impares lo serán por la Junta actualmente en funcionamiento
