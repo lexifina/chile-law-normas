@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Edén", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 11 de junio y 24 de diciembre de 1996 y 20 de mayo de 1997, otorgadas ante los Notarios Públicos de Santiago, don Kamel Saquel Zaror, la primera, y don Roberto Bennett Urzúa, suplente de don René Benavente Cash, las dos restantes.
