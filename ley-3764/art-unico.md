@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, y por el plazo de diez años, a doña Romelia, doña Leontina y doña María Figueroa, el goce de una pension mensual de ciento cincuenta pesos ($ 150) de que gozarán con las restricciones establecidas por la lei de montepío militar".
