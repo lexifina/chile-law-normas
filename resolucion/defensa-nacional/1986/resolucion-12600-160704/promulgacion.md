@@ -1,0 +1,1 @@
+7.- Anótese y comuníquese a quienes corresponda, para su conocimiento y cumplimiento, y publíquese la presente resolución en el Diario Oficial de la República de Chile.- Fernando Camus Scherrer, Contraalmirante, Director General
