@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Ramiro Pizarro Ruedi, Intendente y Ejecutivo del Gobierno Regional de La Araucanía.- Adelmo Bórquez Macías, Secretario Ejecutivo del Consejo Regional del Gobierno Regional de La Araucanía.
