@@ -1,1 +1,1 @@
-Artículo 2°- En la provincia Capitán Prat, en tanto se logre la implementación necesaria para establecer en Tortel su capital antes de 1981, continuará como capital de dicha provincia la ciudad de Cochrane.
+Artículo 2°.- En la provincia Capitán Prat, en tanto se logre la implementación necesaria para establecer en Tortel su capital antes de 1981, continuará como capital de dicha provincia la ciudad de Cochrane.
