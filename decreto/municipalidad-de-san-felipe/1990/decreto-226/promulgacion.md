@@ -1,0 +1,1 @@
+Anótese, comuníquese, envíese copia a la Oficina Regional de la Contraloría Regional de Valparaíso, transcríbase y dése cuenta.- Renato Chacón Blanchot, Alcalde.- Luis Alfonso Foncea Eva, Abogado, Secretario Municipal.
