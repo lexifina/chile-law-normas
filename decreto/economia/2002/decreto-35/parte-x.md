@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 14 de enero de 2002 presentada por D. Miguel Vargas Correa (RUT Nº10.638.055-4), al cargo de Secretario Regional Ministerial de Economía en la III Región, grado 5° E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Vargas Correa, no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
