@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio Gaete Rojas, Ministro de Educación Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- René Salamé Martín, Subsecretario de Educación Pública.
