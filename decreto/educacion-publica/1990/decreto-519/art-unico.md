@@ -1,0 +1,2 @@
+Artículo único: Desígnanse, a contar de la fecha del presente decreto, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Playa Ancha de Ciencias de la Educación, a las siguientes personas:
+Doña Carmen Rosa Ibáñez Castillo, RUT No. 5.586.895-6. Don Juan Roberto Orellana Peralta, RUT No. 3.580.918-K. Don Sergio Ricardo Pereira Pozas, RUT No. 3.563.354-5.
