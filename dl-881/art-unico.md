@@ -1,0 +1,1 @@
+Artículo Unico.- Reemplázase en el artículo 349º del Código del Trabajo, en el número 3) la frase "Este certificado deberá ser renovado cada tres meses" por la frase "Este certificado deberá ser renovado anualmente".
