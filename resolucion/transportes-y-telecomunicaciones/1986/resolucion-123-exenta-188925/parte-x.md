@@ -1,0 +1,1 @@
+Por resolución exenta No. 123 de 19 de Marzo de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VIII Región del Bío Bío, se autoriza a José Daniel Medina Carrasco, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
