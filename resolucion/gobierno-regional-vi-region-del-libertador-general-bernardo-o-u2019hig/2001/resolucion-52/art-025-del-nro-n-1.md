@@ -1,0 +1,1 @@
+Artículo 25. Los campings o lugares de acampamiento deberán cumplir con lo establecido en el Reglamento sobre condiciones sanitarias mínimas de los campings o campamentos de turismo, D.S. Nº 301, del Ministerio de Salud, de fecha 24.09.84., sin perjuicio de cumplir con las demás normas para las Zonas en que emplacen.

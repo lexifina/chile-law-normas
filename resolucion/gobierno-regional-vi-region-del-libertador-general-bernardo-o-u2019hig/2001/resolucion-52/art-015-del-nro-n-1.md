@@ -1,0 +1,2 @@
+Artículo 15. Infraestructura Sanitaria. En las Zonas Urbanas, de Extensión Urbana se exigirá urbanización por redes de acuerdo a las normas y disposiciones de los servicios competentes.
+En las Zonas de Extensión Urbana, mientras no exista red pública, se aceptará soluciones particulares debidamente autorizadas por el organismo competente, siendo obligatoria la conexión a redes públicas cuando éstas se implementen en las respectivas zonas.

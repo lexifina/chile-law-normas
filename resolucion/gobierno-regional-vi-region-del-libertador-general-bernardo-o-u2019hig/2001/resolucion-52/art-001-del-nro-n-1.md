@@ -1,0 +1,1 @@
+Artículo 1. El Plan Regulador Intercomunal de Rancagua, en adelante el Plan, regula y orienta el proceso de desarrollo territorial de las comunas de Rancagua, Graneros, Mostazal, Codegua, Machalí, Olivar y Requínoa.
