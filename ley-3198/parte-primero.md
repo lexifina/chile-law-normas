@@ -1,0 +1,2 @@
+ARTICULO PRIMERO.- Toda persona que en cualquier lugar o bajo cualquiera forma i aun a título gratuito u oneroso ofrezca apostar en las carreras por cuenta de cualquier individuo o sirva de intermediario para adquirir en los hipódromos boletos de apuestas mútuas, será castigado con reclusion menor en sus grados medio a máximo.
+El dinero i los instrumentos, objetos i útiles de que se valgan estos intermediarios caerán siempre en comiso.
