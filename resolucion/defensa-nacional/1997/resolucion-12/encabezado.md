@@ -1,4 +1,0 @@
-DETERMINA TARIFA GLOBAL DEL SERVICIO DE PRACTICAJE EN QUINTERO
-DGTM. y MM. Ord. Nº 12.500/12.- Valparaíso, 9 de enero de 1997.- Visto: el artículo 169 del decreto ley Nº 2.222 del año 1978 y lo dispuesto en el artículo 303 del decreto supremo (M) Nº 427 de fecha 25 de junio de 1979, modificado por el decreto supremo (M) Nº 110 de fecha 17 de abril de 1995, correspondiente al Reglamento de Tarifas y Derechos de la Dirección General del Territorio Marítimo y de Marina Mercante;
-Considerando: que la bahía de Quintero presenta características variables de tiempo atmosférico y estado de mar, que dificultan solicitar con exactitud el practicaje, hacen necesario determinar una tarifa global para este servicio a la cual los navieros o sus agentes podrán optar en conformidad al artículo 303 del mencionado reglamento,
-R e s u e l v o:
