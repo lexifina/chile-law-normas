@@ -1,0 +1,7 @@
+Cursa con alcance decreto No. 24, de 1989, del Ministerio de Obras Públicas
+No 22.763.- Santiago, 22 de Agosto de 1989.
+La Contraloría General ha dado curso regular al documento del rubro, que autoriza a la "Sociedad Administradora de Aguas Américo Vespucio Ltda y Cía. Comandita por Acciones" para ampliar concesión de servicio público de agua potable, en Comuna de Quilicura, Región Metropolitana, puesto que se ajusta a derecho.
+En todo caso debe dejarse constancia que entiende que en el No.3 del acto administrativo en comento se viene aprobando el proyecto S.C. No.1.019, en circunstancias que allí se menciona como ya aprobado.
+Cabe puntualizar, además, que al tenor de lo que se estatuye en el No.5 del instrumento en análisis, estima esta Entidad Fiscalizadora que la autorización expresa del SENDOS procede, en cuanto a la ejecución de nuevas extensiones de redes y a dar factibilidad de dación de servicios a nuevas subdivisiones o loteos que no estén contemplados en los proyectos aprobados, siempre que dichas acciones se desarrollen dentro del área autorizada previamente, puesto que si se extendieran fuera de dicho perímetro se requeriría de decreto supremo del Presidente de la República, de conformidad con lo preceptuado en el artículo 1º del referido decreto 5.798/48.
+Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Obras Públicas Presente
