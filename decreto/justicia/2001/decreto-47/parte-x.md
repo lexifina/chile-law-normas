@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Innovación Comunitaria", que podrá usar el nombre de "O.N.G. Cinco", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 112-2000, con fecha 1 de agosto de 2000, en la Notaría Pública de Santiago, de don Rubén Galecio Gómez.
