@@ -1,0 +1,1 @@
+1.- Fíjase la ''Ordenanza Municipal de Gestión Ambiental'', la que regirá a contar del 1° día del mes siguiente al de su publicación y por tiempo indefinido, la cual pasa a ser parte integrante del presente decreto alcaldicio.
