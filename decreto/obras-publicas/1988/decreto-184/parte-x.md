@@ -1,0 +1,2 @@
+- Intercálase el siguiente inciso a continuación del inciso primero del Artículo 17 del Decreto Supremo MCP No. 316, de 1984;
+- "Cuando en un inmueble exista más de un arranque o unión domiciliaria, la falta de pago relativa a cualquiera de ellas hará aplicable la suspensión anterior a todas las conexiones".
