@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico Las Casas Patronales de la ex Hacienda Polpaico, ubicadas en la comuna de Tiltil, provincia de Chacabuco, Región Metropolitana, cuyos limites están constituidos por el cierre de muro de ladrillos que rodea el conjunto de casas y parque.
