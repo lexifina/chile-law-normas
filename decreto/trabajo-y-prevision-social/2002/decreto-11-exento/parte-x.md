@@ -1,0 +1,1 @@
+Modifícase el decreto supremo exento Nº 40, de 12 de junio de 2001, del Ministerio del Trabajo y Previsión Social, sólo en el sentido de eximir de la obligación de usar el disco distintivo Estatal a los vehículos fiscales asignados a los Secretarios Regionales Ministeriales del Trabajo y Previsión Social de las regiones Quinta, Décima y Décimo Primera.
