@@ -20,3 +20,5 @@ TITULO VI Del marcado de los productos
 TITULO VII De las Sanciones
 CAPITULO 1° De los Organismos de Certificación
 CAPITULO 2° Del Comercio Establecido, Fabricantes e Importadores de productos eléctricos
+TITULO VIII Disposiciones Varias
+TITULO IX Disposiciones transitorias
