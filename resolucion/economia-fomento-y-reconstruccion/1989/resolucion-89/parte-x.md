@@ -1,0 +1,2 @@
+1. Autorízase la existencia legal de la "Cooperativa Agrícola Pisquera San Carlos Limitada", a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2. Apruébanse los estatutos de la mencionada entidad, en los términos de que dan cuenta los documentos protocolizados en los registros de la Notario Público de Santiago doña María Gloria Acharan Toledo, con fecha 11 de Mayo de 1989, bajo los números 26 y 88.
