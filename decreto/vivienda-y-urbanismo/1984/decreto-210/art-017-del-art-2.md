@@ -1,0 +1,2 @@
+ARTICULO 17.- En los edificios sujetos a sistema de agrupamiento continuo, la altura máxima de los deslindes edificados, no podrá ser superior a 14 m. medidos en la misma forma que establece el inciso primero del artículo 478 de la Ordenanza General de Construcciones y Urbanización para los adosamientos.
+Sobre esta altura máxima se permite la edificación aislada por sobre la continua. La profundidad de la continuidad será un 50% máxima.

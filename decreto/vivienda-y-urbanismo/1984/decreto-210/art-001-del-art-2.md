@@ -1,0 +1,1 @@
+ARTICULO 1.- La presente Ordenanza del Plan Regulador de Renca contiene disposiciones sobre el uso del suelo; condiciones de edificación y urbanización que rigen dentro del Area territorial definida en el plano PRR-82-1, en adelante "El Plano", con el cual conforman un solo instrumento de Planificación Urbana.
