@@ -1,0 +1,2 @@
+Art. 31. Los arranque de propiedades que actualmente disponen de servicio directo, deberán dotarse de su correspondiente medidor de consumo en los plazos que fije la Junta Administrativa, no pudiendo éstos ser superiores a seis meses.
+Vencido el plazo fijado, se suspenderá el servicio en las propiedades en que se infrinja la disposición que precede y habrá lugar a lo prevenido en el inciso 4.o del artículo 1.o del presente Reglamento.
