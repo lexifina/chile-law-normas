@@ -1,0 +1,1 @@
+Artículo Nº8: Antejardines: Tendrán un ancho mínimo de 3.00 metros respecto a la línea oficial de la propiedad que enfrenta a las áreas de uso público, debiendo materializarse como antejardín duro al modo de continuación de la vereda.
