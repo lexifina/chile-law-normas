@@ -1,0 +1,2 @@
+Artículo 23.- El peticionario dispondrá de treinta días, para la elaboración e inicio de trámite de aprobación del proyecto de ingeniería de explotación de áridos ante el Departamento de Obras Fluviales.
+Si transcurrido dicho plazo no se hubiere efectuado trámite alguno, la Municipalidad queda facultada para anular la concesión y para hacer efectiva la boleta de garantía correspondiente, y para proceder a la entrega de la concesión sobre ese tramo del río a través del procedimiento establecido en el artículo 19 de esta ordenanza.

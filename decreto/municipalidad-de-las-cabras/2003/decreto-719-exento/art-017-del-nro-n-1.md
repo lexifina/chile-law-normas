@@ -1,0 +1,1 @@
+Artículo 17.- El permiso se declarará extinguido por Decreto Alcaldicio, previo informe de la Dirección de Obras Municipales, en los casos que corresponda. De este hecho se informará al Departamento de Obras Fluviales.
