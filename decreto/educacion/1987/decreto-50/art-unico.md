@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico las Casas Patronales de la Hacienda Santa Rosa de Colmo, cuyos límites son el cierre que acota las casas y el parque, y la construcción de dos pisos, denominada alquería, que se encuentra a muy corta distancia del citado cierre, ubicados en la comuna de Concón, provincia de Valparaíso, V Región de Valparaíso.
