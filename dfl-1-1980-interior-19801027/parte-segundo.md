@@ -1,0 +1,1 @@
+Artículo segundo.- Los territorios jurisdiccionales de las Gobernaciones Provinciales que se crean por este decreto serán los establecidos para las correspondientes Provincias en los términos fijados en el decreto ley N° 2.867, de 1979.
