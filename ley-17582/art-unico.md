@@ -1,0 +1,1 @@
+"Artículo único.- Facúltase a la Corporación de Mejoramiento Urbano, para transferir a título gratuito a doña Iris Pussic Gaete, viuda de don Carlos Cortés Díaz, ex Ministro de la Vivienda y Urbanismo, una vivienda en la Remodelación San Borja de Santiago, adecuada a sus necesidades. La transferencia no estará gravada con impuesto alguno.".
