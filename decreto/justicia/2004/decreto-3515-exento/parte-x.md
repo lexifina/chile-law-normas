@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Prodeporte y Salud", la que para todos los efectos podrá usar la sigla "Fundación Prodeporte", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de enero de 2003 y 7 de abril de 2004, ambas otorgadas en la Notaría Pública de Santiago, de don Gastón Iván Santibáñez Soto.
