@@ -1,0 +1,1 @@
+Anótese, comuníquese al señor Intendente Regional, publíquese en el Diario Oficial de la República, transcríbase a las unidades Municipales que corresponda y archívese.- Ciro Gutiérrez Simonielle, Alcalde, I. Municipalidad de Colina.- Fernando Rojas Salinas, Secretario Municipal, abogado.
