@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de octubre de 1997, 10 de abril de 2000 y 9 de mayo de 2001, otorgadas en la Notaría Pública de Concepción, de don Francisco Molina Valdés.
