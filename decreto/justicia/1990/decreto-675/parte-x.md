@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural del Mataquito", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 13 de diciembre de 1988 y 12 de septiembre y 14 de noviembre de 1989, otorgadas ante los Notarios Públicos de Santiago, doña Ana María Sepúlveda, la primera y don Humberto Quezada Moreno, las restantes.
