@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada " Iglesia Evangélica de Dios Pentecostal de Los Andes", que podrá usar la sigla "I.E.P.L.A.", con domicilio en la Provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas, de fecha 23 de Marzo y 27 de Julio de 1992, otorgadas ante el Notario Público de Santiago, don Osvaldo Pereira González.
