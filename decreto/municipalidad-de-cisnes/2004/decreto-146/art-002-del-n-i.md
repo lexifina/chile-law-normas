@@ -1,0 +1,1 @@
+Artículo 2º.- Las personas jurídicas que postulen a obtener fondos o subvenciones municipales, así como aquellas personas naturales o jurídicas a las que se les concedan franquicias tributarias en virtud de donaciones realizadas a la municipalidad, deberán estar inscritas en los registros señalados en el art. 1º, incisos 1 y 3 de esta ordenanza, con anterioridad a su solicitud.
