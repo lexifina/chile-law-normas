@@ -1,0 +1,2 @@
+1. Congélense los permisos de construcción, subdivisión y loteo, en el sector de la comuna de La Reina declarado Zona de Remoción en Masa, por el período de tres meses, a contar de la fecha de publicación en el Diario Oficial de la Modificación al Plan Regulador Metropolitano de Santiago, que desafecta el Area de Remoción en Masa de la Quebrada de Ramón.
+2. Relaciones Públicas del Municipio efectuará la publicación correspondiente en el Diario Oficial y diario La Tercera, por un día.
