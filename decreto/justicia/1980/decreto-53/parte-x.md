@@ -1,0 +1,3 @@
+1.- Declárase disuelta y cancélase la personalidad jurídica a la entidad denominada "Organización Cultural Nueva Acrópolis Chile", concedida por decreto supremo N° 1.214, de 6 de Julio de 1976, y con domicilio en la ciudad de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y patrimonio de la corporación disuelta pasarán a la entidad denominada Cruz Roja de Chile, con personalidad jurídica, concedida por ley N° 3.924, de 1923.
+3.- La entrega de los bienes de la Institución que se señala en el párrafo anterior, se hará por el Intendente de la Región Metropolitana, bajo inventario valorado, que se levantará en acta triplicada, debiendo remitirse copia de dicho inventario al Ministerio de Justicia.
