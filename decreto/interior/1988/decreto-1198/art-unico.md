@@ -1,0 +1,1 @@
+Artículo único: Pónese término a contar de la fecha de publicación del presente decreto en el Diario Oficial, el estado de peligro de perturbación de la paz interior, renovado por el decreto supremo No. 301, de 1988, del Ministerio del Interior.
