@@ -1,0 +1,2 @@
+1° Acéptase, a contar del 1° de abril de 2000, la renuncia voluntaria presentada por doña Rita Eliana Navarro Torres (RUT N°6.182.992-K), Secretario Regional Ministerial, grado 4°de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación en la Secretaría Regional Ministerial de Planificación y Coordinación VIII Región del Bío Bío (Concepción).
+2° Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
