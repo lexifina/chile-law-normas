@@ -1,0 +1,2 @@
+Artículo único.- Reemplázase el artículo transitorio del DS Nº 10 (V. y U.) de 2002, por el siguiente nuevo artículo transitorio:
+"Artículo transitorio.- Las Instituciones que a la fecha de publicación en el Diario Oficial del presente Reglamento se encuentren declaradas Instituciones Oficiales de Control Técnico de Calidad de Materiales y Elementos para la Construcción, tendrán plazo para inscribirse en el Registro Oficial de Laboratorios hasta el día 31 de diciembre de 2004, vencido el cual caducará automáticamente dicha declaración."
