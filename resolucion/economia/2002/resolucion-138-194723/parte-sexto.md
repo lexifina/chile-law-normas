@@ -1,0 +1,1 @@
+Sexto Las Entidades Auditoras podrán incrementar los valores antes señalados en los porcentajes establecidos en el numeral IV, cuando el servicio de certificación solicitado se realice entre las 22:00 hrs. y las 08:00 hrs. del día siguiente. Para contabilizar este horario se tomará como referencia la hora de inicio del desembarque.
