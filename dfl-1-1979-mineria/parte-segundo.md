@@ -1,0 +1,1 @@
+Artículo segundo.- Establécese un Registro en el que deberán inscribirse las personas que importen, refinen, distribuyan, transporten o expendan directamente al público petróleo, combustibles derivados del petróleo, gas natural y gas licuado. Este registro será llevado por el Ministerio de Minería.
