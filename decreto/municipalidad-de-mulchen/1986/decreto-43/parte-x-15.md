@@ -1,0 +1,1 @@
+Décimo quinto.- Para todos los efectos de reglamentación no contemplada en la presente Ordenanza, regirá en su totalidad el Reglamento General de Cementerios, contenido en el Decreto Supremo N° 357, de fecha 15 de mayo de 1970, del Ministerio de Salud Pública.
