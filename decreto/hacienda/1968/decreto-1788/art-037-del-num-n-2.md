@@ -1,0 +1,1 @@
+Artículo 37.- El sistema para expresar, en los formularios indicados en el artículo precedente, la calificación de los funcionarios, será el de tarjar con dos líneas el concepto de cada factor de calificación.

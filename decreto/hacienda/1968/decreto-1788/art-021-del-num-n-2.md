@@ -1,0 +1,3 @@
+Artículo 21.- El Secretario de la Junta levantará un acta de lo obrado en cada sesión. Dicha acta será leída en la sesión siguiente y, una vez aprobada, con las observaciones que haya merecido, será firmada por todos los asistentes a la reunión que la originó y si alguno de éstos no concurriere a la nueva sesión, la firmará con posterioridad.
+Ningún acuerdo de la Junta tendrá valor si no consta en el acta respectiva, extendida y firmada conforme a lo establecido en el inciso anterior.
+Si alguno de los miembros de la Junta se negare a firmar un Acta, se dejará testimonio de las razones que ha tenido para ello en el Libro de Actas, con la firma del Secretario de la Junta.
