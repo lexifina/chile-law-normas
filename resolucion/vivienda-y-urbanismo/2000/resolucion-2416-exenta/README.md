@@ -1,6 +1,6 @@
 # Resolución 2416 EXENTA de 2000, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCION EXENTA Nº 1.491, DE 2000, EN EL SENTIDO QUE INDICA Y APRUEBA NOMINAS DE POSTULANTES SELECCIONADOS PARA EL LLAMADO TITULO I 2000 DEL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL; PARA EL LLAMADO TITULO II 2000 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES; PARA EL LLAMADO TITULO III 2000 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA O EN ZONAS DE DESARROLLO PRIORITARIO Y PARA EL LLAMADO TITULO II/III 2000 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA O EN ZONAS DE DESARROLLO PRIORITARIO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=176550&idVersion=2000-10-11>
-- Date: 2000-10-11 (LeyChile (BCN), versión «Texto Original» vigente desde el 11 de octubre de 2000 (2000-10-11); publicada en el Diario Oficial el 11 de octubre de 2000, promulgada el 6 de octubre de 2000)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=176550&idVersion=2001-07-20>
+- Date: 2001-07-20 (LeyChile (BCN), versión «Última Versión» vigente desde el 20 de julio de 2001 (2001-07-20))
 - Text layer: html
 - Units: full text (no article headings found)
