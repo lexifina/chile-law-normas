@@ -1,0 +1,1 @@
+Artículo 3º transitorio.- Lo dispuesto en el inciso quinto del artículo 35º del D.F.L. Nº 382, de 1988, del Ministerio de Obras Públicas, que se modifica por la presente ley, será aplicable a contar de los 180 días siguientes a la fecha de publicación de esta ley.".

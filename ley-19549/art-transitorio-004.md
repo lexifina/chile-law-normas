@@ -1,0 +1,1 @@
+Artículo 4º transitorio.- Para dar cumplimiento a lo dispuesto en el inciso tercero del artículo 5º de la ley Nº 18.902, el Superintendente dispondrá del plazo de un año a contar de la entrada en vigencia de la presente ley.
