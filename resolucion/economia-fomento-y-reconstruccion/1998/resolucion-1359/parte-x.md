@@ -1,0 +1,2 @@
+Por resolución Nº 1.359, de 28 de septiembre de 1998, de esta Subsecretaría, autorízase a PESQUERA DEL CABO S.A., para ampliar las actividades pesqueras extractivas con la nave ''Don Pedro'' con la cual podrá operar en el litoral de la V a IX Regiones, por fuera del área de reserva artesanal, donde podrá capturar con red de cerco los siguientes recursos hidrobiológicos: Anchoveta, Bonito, Caballa, Merluza de cola, Sardina Española y Sardina Común.
+Deniégase la autorización solicitada respecto de los recursos y áreas no mencionados en la presente resolución.
