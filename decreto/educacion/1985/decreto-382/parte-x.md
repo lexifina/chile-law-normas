@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 31 de Julio de 1985, la renuncia no voluntaria, presentada por don Juan Barrientos Vidaurre, Coronel de Ejército (R), al cargo de Rector Delegado de la Universidad de La Frontera.
