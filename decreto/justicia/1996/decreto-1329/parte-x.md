@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados del Liceo Comercial "Alejandro Lubet Vergara" de Quilpué", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 617, con fecha 8 de mayo de 1996 y la escritura pública otorgada con fecha 21 de noviembre de 1996, ambos ante el Notario Público de Quilpué, don Carlos Montenegro Torres.
