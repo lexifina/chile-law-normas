@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Carabineros en Retiro de Ancud Alférez Bartolo Aguilera Sandoval", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de mayo de 2001 y 21 de agosto de 2002, otorgadas en la Notaría Pública de Ancud, de doña Martita Wörner Tapia.
