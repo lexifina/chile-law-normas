@@ -1,0 +1,4 @@
+DEROGA Y REEMPLAZA LOS ARTICULOS 79 A 97 DEL TITULO II DEL DECRETO Nº 6.234, DE 1929
+Santiago, 30 de Agosto de 1974.- Hoy se decretó lo siguiente:
+Núm. 874.- Vistos: la necesidad de establecer un pequeño derecho a los usuarios de los préstamos de libros a domicilio, consistente en un porcentaje del depósito de garantía por el valor del libro y en un derecho anual de inscripción en el caso de los préstamos sin depósito de garantía, pero sujeto a fianza de personal solvente, con el objeto de adquirir el material bibliográfico destinado a este servicio especial que se da a los lectores y de procurar su incremento, y lo dispuesto en el artículo 1º, letras c) y o) y en los artículos 79 a 97 del decreto supremo Nº 6.234, de 1929, y en el artículo 10 de decreto ley Nº 527, de 26 de Junio de 1974, dicto el siguiente
+Decreto:
