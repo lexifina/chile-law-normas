@@ -1,0 +1,1 @@
+Artículo 9° Los actuales Mayordomos de Buques de Carga con matrícula, podrán canjear sus libretas por Licencias de Embarco de Mayordomos (Oficiales de Cámara) y los que no lo deseen seguirán con su matrícula hasta su extinción.

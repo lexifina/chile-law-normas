@@ -1,0 +1,1 @@
+Artículo 5° Mientras no se apruebe el nuevo Reglamento de Títulos, Licencias de Embarco y Exámenes para oficiales de la Marina Mercante Nacional, los actuales Maquinistas-Motoristas mantendrán la matrícula respectiva, desempeñándose solamente como tripulantes de naves especiales.
