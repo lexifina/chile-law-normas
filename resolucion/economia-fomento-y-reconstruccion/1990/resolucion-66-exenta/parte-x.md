@@ -1,0 +1,2 @@
+Establécese que los productos eléctricos que se indican a continuación, correspondientes al área de artefactos eléctricos de uso doméstico y similares para ambiente normal, deben contar con su correspondiente Certificado de Aprobación otorgado por un Organismo de Certificación autorizado por la Superintendencia de Electricidad y Combustibles, para su comercialización en el país:
+1.1. Hornos de Cocción por Microondas
