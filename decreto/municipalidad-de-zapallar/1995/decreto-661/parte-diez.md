@@ -1,0 +1,1 @@
+Artículo diez: Siempre que se haga necesario cortar o mutilar una especie arbórea o algunas de sus ramas, por representar una amenaza o daño para los vecinos o transeúntes, se requerirá el permiso de la Dirección de Obras Municipales, sin el cual no se procederá a ello.

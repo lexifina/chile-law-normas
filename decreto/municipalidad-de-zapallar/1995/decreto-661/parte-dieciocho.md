@@ -1,0 +1,1 @@
+Artículo dieciocho: Queda prohibido a los funcionarios de EMEC, Compañías de Teléfonos u otras, cortar las especies indicadas en esta Ordenanza, en forma total o parcial por las necesidades de sus respectivos servicios, sin el permiso previo de la autoridad señalada en el artículo once.

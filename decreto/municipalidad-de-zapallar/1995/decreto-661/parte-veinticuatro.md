@@ -1,0 +1,1 @@
+Artículo veinticuatro: Las denuncias se efectuarán a la o las personas que hayan ejecutado la acción prohibida, incurriendo en la contravención; y, en caso de no poderse ubicar, se notificará al propietario del predio en donde existían las especies afectadas o en sus veredas.
