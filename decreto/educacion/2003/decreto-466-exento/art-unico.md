@@ -1,0 +1,1 @@
+Artículo único: Fíjanse los límites del Monumento Histórico Museo Nacional de Historia Natural, ubicado en el Parque Quinta Normal, Santiago, Región Metropolitana, declarado por decreto supremo de Educación Nº 69 de 28 de febrero de 1991, al entorno demarcado con el polígono A, B, C, D, E, F, G, H, I, A, según plano que se adjunta y que forma parte del presente decreto.
