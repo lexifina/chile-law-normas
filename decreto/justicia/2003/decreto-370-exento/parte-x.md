@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Protección Mutua del Magisterio de Antofagasta", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de noviembre de 2000, 22 de agosto y 19 de diciembre de 2002, otorgadas ante los Notarios Públicos de Antofagasta, don Raúl Farren Paredes, la primera y la segunda y doña María Angélica Rojas Ramos, la tercera.
