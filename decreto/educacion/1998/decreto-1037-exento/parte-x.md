@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación Nº 1.037 de 10 de noviembre de 1998, se ha prorrogado, al Colegio Latinoamericano de Integración, de la comuna de Providencia, de Santiago, Región Metropolitana, para todos los aspectos legales y administrativos, la vigencia del decreto supremo exento de Educación Nº 139 de 1989.
