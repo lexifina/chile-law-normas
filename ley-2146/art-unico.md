@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de veintiocho mil pesos al ítem 141 de la partida 6.a del Presupuesto vijente de Guerra destinado a la compra de materiales, aseo de armamento, pago de jornales i gastos jenerales de la Direccion de Material de Guerra.
