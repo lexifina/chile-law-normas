@@ -1,0 +1,1 @@
+Artículo 7°.- La Empresa Nacional de Minería, ENAMI, deberá instalar una red permanente de monitoreo de calidad del aire en la zona circundante a la fundición Hernán Videla Lira, antes del 30 de Junio de 1992.
