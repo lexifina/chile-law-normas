@@ -1,0 +1,2 @@
+1º Acéptase, a contar de la total tramitación del presente decreto, la renuncia voluntaria presentada por don José Luis Suárez Muñoz (Rut Nº 7.275.739-4), Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación Región de los Lagos (Puerto Montt).
+2º Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
