@@ -1,0 +1,1 @@
+Artículo único.- Desígnase a contar del día 4 de Agosto de 1995, al Señor Director del Instituto Nacional de Estadísticas, don Alexis Guardia Basso, como miembro integrante de la Comisión Resolutiva del decreto ley N° 211, de 1973, conforme, a lo previsto en la letra b) del artículo 16° del mismo cuerpo legal.
