@@ -1,0 +1,1 @@
+Modifícase el inciso segundo del artículo 9° del decreto supremo No. 125, de 01 de Agosto de 1990, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a sustituir la expresión "pago" por "facturación".
