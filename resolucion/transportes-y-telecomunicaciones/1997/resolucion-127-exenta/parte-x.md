@@ -1,0 +1,2 @@
+1) Prorróguese, la concesión de la empresa Transporte de Pasajeros Central Ovalle S.A., para gestionar los servicios Nºs 612 y 622, por el plazo de 24 meses a contar de la fecha de término de la concesión original otorgada por 36 meses que es para estos efectos el día 21 de octubre de 1997, dado que la fecha de toma de razón del acto administrativo aprobatorio de los respectivos Contratos Ad Referéndum fue el 21 de octubre de 1994.
+2) La referida prórroga se entiende incorporada a la presente Resolución y a los Contratos Ad Referéndum celebrados entre las partes.
