@@ -1,0 +1,1 @@
+Derógase el decreto Nº 27.960, de 3 de noviembre de 1954, del Director General del ex Servicio Nacional de Salud, que prohíbe el empleo de la creosota, guayacol, sus sales y derivados en la fabricación de especialidades farmacéuticas destinadas al tratamiento de afecciones bronco pulmonares.
