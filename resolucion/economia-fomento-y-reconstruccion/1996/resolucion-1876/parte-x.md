@@ -1,0 +1,1 @@
+Por Resolución N° 1.876, de 8 de noviembre de 1996, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA LA PENINSULA S.A., para continuar desarrollando las actividades pesqueras autorizadas a Pesquera Loa Norte S.A., mismo R.U.T. y domicilio, en virtud de la escritura pública y disposiciones legales.
