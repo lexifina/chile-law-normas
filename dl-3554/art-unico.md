@@ -1,0 +1,2 @@
+Artículo único.- Destínase a Investigaciones de Chile, en conformidad a lo dispuesto en la parte final del inciso cuarto del artículo 7° de la ley N° 16.582, el inmueble fiscal ubicado en calle Sargento Aldea N° 771, de la ciudad de Puerto Aysen, inscrito a fojas 38 vuelta número 52 del Registro de Propiedad del Conservador de Bienes Raíces de Puerto Aysen, correspondiente al año 1968.
+Cualquier nuevo cambio de destinación del inmueble referido en el inciso anterior, se sujetará a las disposiciones del decreto ley N° 1.939 de 1977.
