@@ -1,0 +1,3 @@
+DESIGNA SUBROGANTES DEL SECRETARIO REGIONAL MINISTERIAL DE ECONOMIA, FOMENTO Y RECONSTRUCCION DE LA REGION DEL BIO-BIO
+Núm. 80.- Santiago, 8 de febrero de 2005.- Visto: El oficio Ord. Nº 35, de 2005, del Secretario Regional Ministerial de Economía de la Región del Bío-Bío y sus antecedentes, lo dispuesto en los artículos 7º y 75º de la ley Nº 18.834, en el artículo 62 de la Ley Orgánica Constitucional sobre Gobierno y Administración Regional, cuyo texto refundido, coordinado y sistematizado fue fijado mediante el decreto supremo Nº 291, de 1993, del Ministerio del Interior, en el decreto con fuerza de ley Nº 1/18.834, de 1990, del Ministerio Secretaría General de la Presidencia, y en la resolución Nº 55, de 1992, de la Contraloría General de la República,
+Decreto:
