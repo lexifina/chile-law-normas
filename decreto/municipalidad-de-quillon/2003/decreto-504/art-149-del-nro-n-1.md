@@ -1,0 +1,1 @@
+ARTICULO Nº 149.- La presente Ordenanza regula el procedimiento para el otorgamiento de Subvenciones que la Municipalidad pueda entregar para fines específicos, a personas jurídicas de carácter público o privado sin fines de lucro que colaboren directamente en el cumplimiento de sus funciones.

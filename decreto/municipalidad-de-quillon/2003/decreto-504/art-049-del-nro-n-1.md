@@ -1,0 +1,1 @@
+ARTICULO Nº 49.- El incumplimiento de las normas de la presente ordenanza relacionada con el uso de Gimnasio y el Estadio podrán ser denunciadas las infracciones al Juzgado de Policía Local, el cual podrá aplicar multas de hasta 1 UTM.

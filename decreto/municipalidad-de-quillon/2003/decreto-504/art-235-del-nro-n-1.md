@@ -1,0 +1,1 @@
+ARTICULO Nº 235.- Prohíbase el transporte de basuras en vehículos particulares sin la correspondiente autorización municipal, la cual estará sujeta a la verificación de las características de los desechos y condiciones del medio de transporte para el traslado.

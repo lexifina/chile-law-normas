@@ -1,0 +1,6 @@
+ARTICULO Nº 153.- Las instituciones que deseen recibir una subvención deberán presentar solicitud en la ficha que para estos efectos proporcionará la Secretaría Comunal de Planificación, indicando los siguientes datos:
+a) Antecedentes de la Institución: nombre, domicilio, RUT, teléfono, fax, Decreto que otorgó personalidad jurídica (Nº, fecha, Ministerio o inscripción en el Registro de Organizaciones Comunitarias, según corresponda), objetivos generales según sus estatutos y fuentes de financiamiento.
+b) Antecedentes de Representante Legal de la Institución: nombre, RUT, domicilio, teléfono y fax.
+c) Area a la cual se destinaría la subvención: Asistencia social, educación, cultura, salud, protección de medio ambiente, deporte y recreación, capacitación, turismo u otra.
+d) Programas o Proyectos específicos a desarrollar con la subvención; indicando el nombre, objetivo específicos, descripción breve, costo y antecedentes sobre los beneficiarios como características socio-económicas, número total de ellos y el número aproximado de beneficiarios de Quillón.
+e) Monto de la Subvención Solicitada: señalando el o los meses en que desea recibir, no pudiendo ser en más de tres cuotas en el año calendario.

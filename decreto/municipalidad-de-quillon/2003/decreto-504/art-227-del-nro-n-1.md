@@ -1,0 +1,1 @@
+ARTICULO Nº 227.- Todos los locales comerciales, terminales de buses u otros, deberán disponer de receptáculos de basura en cantidad suficiente para asegurar el depósito de los desechos provenientes de su actividad. Los propietarios o arrendatarios serán responsables de mantener el aseo del sector donde desarrollan su actividad económica.

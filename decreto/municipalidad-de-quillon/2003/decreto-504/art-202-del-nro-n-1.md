@@ -1,0 +1,1 @@
+ARTICULO Nº 202.- El municipio otorgará un reconocimiento a los alumnos que egresen con la mejor promoción de Octavo Básico y Enseñanza Media diurna y vespertina, por cada establecimiento de la Comuna, consistente en un galvano y un reloj grabado con un costo máximo de 2 UTM.

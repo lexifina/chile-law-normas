@@ -1,0 +1,1 @@
+ARTICULO Nº 98.- La construcción, reconstrucción, ampliación, alteraciones, modificación y reparación de establecimientos y locales de trabajo, se regirán por la Ordenanza General de Urbanismo y Construcciones.

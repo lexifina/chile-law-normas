@@ -1,0 +1,1 @@
+ARTICULO Nº 158.- Las Subvenciones aprobadas se otorgarán a partir del mes de enero del año siguiente, de acuerdo al flujo de caja que elabore la Secretaría Comunal de Planificación y el Depto. de Administración y Finanzas.

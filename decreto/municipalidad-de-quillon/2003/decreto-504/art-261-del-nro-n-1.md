@@ -1,0 +1,1 @@
+ARTICULO Nº 261.- La función municipal se ejercerá con transparencia, de manera que permita y promueva el conocimiento de los procedimientos y fundamentos de las decisiones que se adopten en ejercicio de ella.

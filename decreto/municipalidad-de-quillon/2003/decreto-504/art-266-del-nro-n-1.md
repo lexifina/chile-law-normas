@@ -1,0 +1,1 @@
+ARTICULO Nº 266.- En todo caso, la declaración de secreto o reservado que contempla el presente Reglamento no afectará las facultades de fiscalización de los organismos, ni la labor fiscalizadora de la contraloría Interna.

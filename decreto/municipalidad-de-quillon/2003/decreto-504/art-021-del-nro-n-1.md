@@ -1,0 +1,1 @@
+ARTICULO Nº 21.- El costo total del servicio se establecerá según la contabilidad de costo o planilla de ingresos y egresos del Municipio, comprendiendo un período de doce meses, entre el 1º de Julio y el 30 de Junio del año calendario anterior a aquel en que se vaya aplicar la Tarifa determinada.

@@ -1,0 +1,2 @@
+ARTICULO Nº 82.- Los Establecimientos de Expendio de Bebidas Alcohólicas deberán exhibir, en lugar destacado y claramente visible al público, un cartel en el cual se indiquen de manera didáctica las prohibiciones a que se refieren los artículos 2º, 25, 26, 29, 41 y 42 de la Ley de Alcoholes y el artículo 115 A de la Ley de Tránsito, en ambos casos junto con las medidas y sanciones que les son aplicables.
+El costo del cartel será vendido por el municipio el cual tendrá un valor de 0,15 UTM

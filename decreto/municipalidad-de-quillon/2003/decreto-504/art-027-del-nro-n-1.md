@@ -1,0 +1,1 @@
+ARTICULO Nº 27.- Cuando el Municipio tenga convenio con el Servicio de Impuestos Internos, deberá comunicar a dicho Servicio, antes del 15 de Diciembre de cada año, la tarifa determinada y las propiedades afectas a dicho pago, indicando su respectivo Rol de avalúo o bien comunicar los roles no afectos.

@@ -1,0 +1,4 @@
+ARTICULO Nº 51. - Toda propaganda que se realice en la vía pública, que sea oída o vista desde la misma, pagará los siguientes derechos municipales por m2 o fracción:
+a) letreros, carteles, banderas, afiches y otros sean luminosos o no, ubicados en el sector urbano de la comuna, por m2, se pagará semestralmente Están afectos a este derecho todas las patentes comerciales industriales, profesionales y de alcoholes, y en general todo contribuyente que realice este tipo de publicidad. 0,25 UTM
+b) Parlantes, radiodifusión o cualquier elemento reproductor o difusor de sonido al exterior, estacionado o móvil, controlándose la contaminación acústica, por día 0,10 UTM
+c) Letreros, carteles, banderas, afiches y otros, sean luminosos o no, ubicados en el sector rural de la comuna, pagarán por m2. y por semestre 0,15 UTM

@@ -1,0 +1,1 @@
+ARTICULO Nº 229.- Se prohíbe eliminar desde los vehículos, ya sea que estos se encuentren detenidos o en marcha, colillas de cigarrillos, papel o cualquier tipo de desperdicios a la vías pública. Prohíbase también a las personas el orinar y/o defecar en las aceras o vías públicas.

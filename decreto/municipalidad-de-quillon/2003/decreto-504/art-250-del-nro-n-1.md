@@ -1,0 +1,1 @@
+ARTICULO Nº 250.- Cuando la Municipalidad estime pertinente, exigirá incluir en las obras contenidas en un determinado proyecto de inversión, medidas de mitigación y compensación que minimicen la magnitud de los impactos ambientales negativos.

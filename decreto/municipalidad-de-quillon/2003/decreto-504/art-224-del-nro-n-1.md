@@ -1,0 +1,1 @@
+ARTICULO Nº 224.- Los vecinos deberán mantener aseadas las veredas o aceras en todo el frente de los predios que ocupen, incluyendo los espacios destinados a jardines. También deberán tomar las medidas para impedir que se ensucien y mantener aseada las áreas verdes que circunden su propiedad. El producto de este deberá recoger y almacenar junto a la basura domiciliaria.
