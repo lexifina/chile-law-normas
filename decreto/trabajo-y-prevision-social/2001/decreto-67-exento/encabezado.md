@@ -1,0 +1,5 @@
+AUTORIZA EXENCION DEL USO DE DISTINTIVO FISCAL DE VEHICULO QUE INDICA, DEL INSTITUTO DE NORMALIZACION PREVISIONAL Y CIRCULACION EN DIAS SABADO, DOMINGO Y FESTIVOS
+Núm. 67 exento.- Santiago, 13 de agosto de 2001.- Vistos: El oficio ordinario Nº BS-376, de 2 de agosto de 2001, del Subdepartamento Bienes y Servicios del Instituto de Normalización Previsional; lo dispuesto en los artículos 1º, 3º y 6º, del D.L. Nº 799, de 1974, D.S. Nº 1.407, de 1991, del Ministerio del Interior; la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55 de 1992 y dictamen Nº 036329, emitidos por la Contraloría General de la República y el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia,
+Teniendo presente: Que el Instituto de Normalización Previsional necesita contar con un vehículo para el Jefe de su Departamento Administración y Finanzas, eximido del uso del distintivo fiscal a que se refiere el inciso primero del artículo 3º, del D.L.
+Nº 779, de 1974, que además, pueda circular los días sábado, domingo y festivos.
+D e c r e t o:
