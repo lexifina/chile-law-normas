@@ -1,0 +1,3 @@
+ARTICULOS TRANSITORIOS {Arts. 1-4} Artículo 1.o- Los pensionados de la Sección Periodistas de la Caja Nacional de Empleados Públicos y Periodistas que, al 30 de Abril de 1965, gozaban de beneficios de asignación familiar por cargas no reconocidas en el nuevo régimen establecido en el presente reglamento, continuarán gozando de este beneficio hasta su extinción pero su monto se mantendrá por el valor vigente a esa fecha.
+Asimismo, continuarán gozando del beneficio aquéllos que lo percibían a esa fecha respecto de hijos mayores de 18 años, aun cuando conforme con el nuevo régimen no les correspondiere percibirlo.
+El gasto producido por aplicación de los incisos anteriores se imputará al Fondo de Asignación Familiar de la Caja de Previsión de Empleados Particulares.

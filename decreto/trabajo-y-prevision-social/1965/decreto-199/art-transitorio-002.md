@@ -1,0 +1,1 @@
+Artículo 2.o- La Caja Nacional de Empleados Públicos y Periodistas, Sección Periodistas, descontará con efecto retroactivo al 1.o de Mayo de 1965, la imposición del 5 % a que se refiere el artículo 5.o del presente reglamento, sirviendo de abono el 2% que se haya descontado en virtud de lo dispuesto en el artículo 3.o de la ley N.o 12.880.
