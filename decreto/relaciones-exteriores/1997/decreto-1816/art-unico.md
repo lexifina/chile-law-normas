@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y la Comunidad del Caribe para Establecer una Comisión Mixta Permanente de Consulta, Cooperación y Coordinación, suscrito el 13 de mayo de 1996; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
