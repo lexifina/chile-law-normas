@@ -1,0 +1,2 @@
+Artículo único: Introdúcese la siguiente modificación al Artículo Primero del decreto supremo Nº 91, de 14 de febrero de 2002, en el sentido siguiente:
+Donde dice: "... y cuyo valor total asciende a la suma de $110.257.955 (ciento diez millones doscientos cincuenta y siete mil novecientos cincuenta y cinco pesos)." debe decir "... y cuyo valor total asciende a la suma de $131.302.482 (ciento treinta y un millones trescientos dos mil cuatrocientos ochenta y dos pesos), IVA incluido".
