@@ -1,0 +1,4 @@
+1.- Desígnase a D. Mario Rafael Caviedes Dupra, RUN. 5.892.106-8, Director del Fondo Nacional de Salud, grado 2° EUS., como Delegado de Gobierno en la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, a contar del 01 de Febrero de 1989.
+2.- En el ejercicio de sus funciones el Delegado de Gobierno tendr todas las facultades y atribuciones que las leyes y reglamentos otorgan al Director de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud.
+3.- Déjase establecido que en su calidad de Delegado de Gobierno de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, deber administrar las medidas que le corresponde desarrollar a dicho Servicio.
+4.- Declárase que por razones impostergables de buen servicio, el profesional en referencia asumir en la fecha indicada, sin esperar la total tramitación del presente decreto, manteniendo su cargo actual de Director del Fondo Nacional de Salud.
