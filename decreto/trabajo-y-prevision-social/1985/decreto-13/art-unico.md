@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el Reglamento del Servicio de Bienestar del Personal de la Dirección de Previsión de Carabineros de Chile, contenido en el DS N° 13, de 1982, del Ministerio del Trabajo y Previsión Social, incorporándose a su artículo 24° el siguiente inciso segundo:
+"El Servicio de Bienestar podrá organizar y financiar la celebración de la festividad de Navidad para sus afiliados y cargas familiares.".
