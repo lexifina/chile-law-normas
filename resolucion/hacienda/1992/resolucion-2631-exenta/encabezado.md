@@ -1,0 +1,14 @@
+DISPONE CAMBIO DE SUJETO DEL IMPUESTO AL VALOR AGREGADO A LA COMPAÑIA NACIONAL DE TELEFONOS, TELEFONICA DEL SUR S A.
+(Resolución) Santiago, 14 de Julio de 1992. Hoy se ha resuelto lo que sigue:
+Núm. 2.631 exenta.- Vistos: La facultad que me confieren los artículos 6°, letra A, No. 1 y 88° del Código Tributario, contenido en el DL No. 830, de 1974 y artículos 2° y 3° de la Ley sobre Impuesto a las Ventas y Servicios, contenida en el artículo 1° del DL No. 825, de 1974; la solicitud presentada por don Jorge Bascur Maturana, Rut. No.
+4.770.279-8, en representación de Compañía Nacional de Teléfonos, Telefónica del Sur S.A., Rut. No. 90.299.000-3, ambos domiciliados en calle San Carlos No. 107, de Valdivia, y
+Considerando:
+1°.- Que, los servicios telefónicos están gravados con el Impuesto al Valor Agregado de acuerdo a lo previsto en los artículos 1° y 2° de la Ley sobre Impuesto a las Ventas y Servicios contenida en el artículo 1° del DL No. 825, de 1974;
+2°.- Que, según lo dispuesto en el artículo 10° de la citada norma legal, el sujeto del Impuesto es la persona que presta el servicio;
+3°.- Que, conforme a lo establecido en el inciso 3° del artículo 3° de la Ley antes señalada, las obligaciones de declarar y pagar el Impuesto a los Servicios pueden recaer sobre el beneficiario del servicio o persona que deba soportar el recargo o inclusión de dicho tributo, cuando así lo determine, a su juicio exclusivo, el Servicio de Impuestos Internos;
+4°.- Que, en la Resolución Ex. No. 416, publicada en el Diario Oficial el 07.04.76 se eximió a los concesionarios de teléfonos públicos de la Compañía de Teléfonos de Chile de la obligación de emitir boletas por las ventas de fichas y por los cobros de llamadas telefónicas.
+5°.- Que, dadas las especiales características y modalidad que significa este tipo de prestaciones, como asimismo, las complicaciones que se crearían en algunos concesionarios telefónicos, que no siempre tiene un adecuado nivel de preparación.
+6°.- Que, a objeto de cautelar los intereses fiscales, esta Dirección estima necesario hacer uso, en este caso, de la facultad que le confiere el precepto citado en el considerando 3° de esta Resolución, y
+7°.- Que, el artículo 56 de la Ley sobre Impuesto a las Ventas y Servicios, faculta a la Dirección Nacional para eximir de las obligaciones señaladas a determinadas actividades, grupos o gremios de contribuyentes; a contribuyentes que vendan o transfieran productos exentos o que presten servicios exentos y a contribuyentes afectos a los impuestos establecidos en esta ley cuando por la modalidad de comercialización de algunos productos o de prestaciones de algunos servicios, la emisión de boletas por cada operación pueda dificultar o entrabar las actividades que ellos desarrollan.
+Teniendo presente además lo dispuesto en el Artículo 6°, letra A), No. 4, del Código Tributario,
+Se resuelve:
