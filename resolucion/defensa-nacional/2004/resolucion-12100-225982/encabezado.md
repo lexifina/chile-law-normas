@@ -1,0 +1,4 @@
+AGREGA NUEVOS TRAMOS, SENOS Y ESTEROS A LAS RESPECTIVAS TABLAS DEL REGLAMENTO DE TARIFAS Y DERECHOS DE LA DIRECCION GENERAL DEL TERRITORIO MARITIMO Y DE MARINA MERCANTE
+D.G.T.M. y M.M. ordinario Nº 12.100/10 VRS.- Valparaíso, 7 de mayo de 2004.- Visto: Las facultades que me confiere el artículo 308 letra f), del Reglamento de Tarifas y Derechos de la Dirección General del Territorio Marítimo y de Marina Mercante, aprobado por D.S. (M.) Nº 427 del 25 de junio de 1979, para incluir nuevos tramos, senos y esteros a las respectivas tablas, con sus factores multiplicadores que se aplican a la Base de Tarifa para el cálculo de la Tarifa Global definida en el mismo Reglamento.
+Considerando: Que existe la cartografía adecuada y que es conveniente satisfacer los requerimientos de las agencias de naves y armadores, para que sus naves de turismo puedan acceder a lugares de interés turístico, adicionales a las ya indicadas en la reglamentación precitada.
+R e s u e l v o:
