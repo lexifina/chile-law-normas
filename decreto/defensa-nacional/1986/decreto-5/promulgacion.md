@@ -1,0 +1,2 @@
+Tómese razón, regístrese y publíquese en el Diario Oficial y Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile. AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República. Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.- Hernan Büchi Buc, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento, Patricio Aranda Rodríguez, Teniente Coronel, Subsecretario de Guerra Subrogante.
