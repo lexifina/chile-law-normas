@@ -1,0 +1,6 @@
+# DFL 4: FIJA IMPUESTO UNICO DE PRODUCCION A LICORES DE FABRICACION NACIONAL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3615&idVersion=1972-06-01>
+- Date: 1972-06-01 (LeyChile (BCN), versión «Única» vigente desde el 1 de junio de 1972 (1972-06-01); publicada en el Diario Oficial el 1 de junio de 1972, promulgada el 26 de mayo de 1972)
+- Text layer: html
+- Units: 13
