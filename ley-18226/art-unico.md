@@ -1,0 +1,1 @@
+Artículo único.- Intercálase en la letra d) del artículo 48 del decreto con fuerza de ley N° 2, de 1968, del Ministerio del Interior, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto N° 12, de 1977, de la Subsecretaría de Carabineros, entre las expresiones "el personal" y la palabra "que", la frase "de fila de Orden y Seguridad".
