@@ -1,0 +1,1 @@
+Artículo 24º: Bajo circunstancias fundadas, la Municipalidad podrá otorgar un plazo adicional para el retiro del animal, caso en el cual el reclamante deberá pagar los días que correspondan a la estadía en el canil municipal.

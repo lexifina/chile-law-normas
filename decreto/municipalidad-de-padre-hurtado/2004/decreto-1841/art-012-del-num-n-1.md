@@ -1,0 +1,1 @@
+Artículo 12º: Todo perro que haya mordido a personas en la vía pública y no tenga domicilio conocido, será capturado y transportado por personal municipal al Instituto de Salud Pública de Chile para la observación y exámenes correspondientes en los plazos y condiciones que dicho organismo determine.
