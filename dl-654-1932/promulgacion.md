@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese, e insértese en el Boletín de Leyes y Decretos del Gobierno.- BARTOLOME BLANCHE E.- F. Mardones.- Ernesto Barros.- Luis Barriga Errázuriz.- Luis D. Cruz Ocampo.- J. Antonio Ríos M.- L. Otero. M.- J. M. Montalva B.- Gustavo Lira.- Arturo Riveros.- Fidel Estay Cortés.- V. Morales.
