@@ -1,0 +1,1 @@
+- Sergio Jorquera Darricades, Alcalde.- Mario Vicanco Pino, Secretario Municipal.
