@@ -1,0 +1,2 @@
+Delego el ejercicio de mis atribuciones exclusivas contempladas en el artículo Nº 56 letras a, b, e, f, g, h, i, k, l y ll de la Ley 18.695 en el Funcionario Administrador Municipal, Directivo Grado 4, don Ernesto Lo Carrasco, o quien lo subrogue en conformidad a la Ley.
+Lo anterior sin perjuicio de conservar la facultad de reasumir en plenitud mis funciones y atribuciones exclusivas, cuando lo estime pertinente.
