@@ -1,0 +1,2 @@
+Octavo: Para la medición del tiempo de estacionamiento se podrá utilizar cualquier medio manual, mecánico, eléctrico o electrónico, que presente garantías para el cumplimiento de esta Ordenanza, quedando facultada la autoridad edilicia para requerir o determinar algún sistema específico en los llamados a licitación correspondientes.
+En todo caso, cualquiera sea el sistema, las características para permitir su control deben ser acordadas, en las licitaciones respectivas, con la Dirección de Tránsito y Transporte Público, a quien corresponderá efectuar la fiscalización.
