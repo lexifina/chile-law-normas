@@ -68,17 +68,19 @@ Talcahuano Cerro Centinela 8 36°43'30" 73°07'25" 2
 Tomé Tomé 8 36°40'15" 72°48'09" 3
 Coronel Coronel 8 37°07'35" 73°03'05" 3
 Temuco Cerro Ñielol 9 38°44'58" 72°35'00" 2
-Valdivia Cerro Buenaventura 10 39°49'00" 73°14'10" 1
+Valdivia Cerro Buenaventura10 39°49'00" 73°14'10" 1
 Osorno Loma Sommer 10 40°35'00" 73°08'30" 1
 Puerto
 Montt Cerro Cardonal 10 41°28'05" 72°56'20" 3
 Punta
 Arenas Cerro Mirador 12 53°09'02" 71°03'55" 3
-Zona de Servicio: Dentro de la zona limitada por el contorno
-donde la intensidad de campo nominal es igual o
-superior a 39 [(dBµV/m)] y que permita a lo
-menos comunicaciones durante el 50% del tiempo,
-en el 90% de los emplazamientos.
+Zona de Servicio: Dentro de la zona limitada por el
+contorno donde la intensidad de campo
+nominal es igual o superior a 39
+[dB(µV/m)] y que permita a lo
+menos comunicaciones durante el
+50% del tiempo, en el 90% de los
+emplazamientos.
 De acuerdo al artículo 4º de la Norma Técnica fijada para este servicio, las instalaciones correspondientes a las Regiones II y XII no podrán iniciar servicio antes del 31.12.99.
 3. Los plazos serán los que se indican a continuación:
 Inicio Término Inicio
