@@ -1,0 +1,1 @@
+Artículo transitorio.- Para efectos de esta ley se entiende por regularización el acto administrativo del Director de Obras Municipales por el cual se otorga simultáneamente el permiso de edificación y la recepción final de la construcción.''.
