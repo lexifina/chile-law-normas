@@ -1,0 +1,2 @@
+1°.- Concédese personalidad jurídica a la corporación denominada "ASOCIACION BAUTISTA DE EVANGELIZACION MUNDIAL", con domicilio en Santiago.
+2°.- Apruébanse los estatutos por los cuales deberá regirse dicha corporación, en los términos en que dan testimonio las escrituras públicas de once de Agosto de mil novecientos sesenta y cuatro, otorgada ante el Notario de Santiago, don Fernando Escobar Vivian y de tres de octubre de mil novecientos sesenta y seis, otorgada ante el Notario de Santiago, don Franklin Geldres Aguilar, suplente del titular antes mencionado.
