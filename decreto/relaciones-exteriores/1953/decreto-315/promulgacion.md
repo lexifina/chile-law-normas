@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrentado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los cinco días del mes de Junio del año de un mil novecientos cincuenta y tres.- CARLOS IBAÑEZ DEL CAMPO.- Oscar Fenner M.
