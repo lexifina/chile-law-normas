@@ -1,0 +1,1 @@
+Artículo Primero: Apruébanse las Modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los estatutos del Centro de Madres "Vicente Pérez Rosales" Unidad Vecinal A-41 (Ex A-19) Comuna de Puente Alto aprobado por Decreto Supremo de Interior 594 de 1971, Diario Oficial 27960 de 1971, Exp. 3125, Región Metropolitana.
