@@ -1,0 +1,1 @@
+Artículo 1º- El personal auxiliar será calificado anualmente conforme al Reglamento que se dictará para tales efectos, en el intertanto el Jefe del Servicio calificará los méritos del referido personal.
