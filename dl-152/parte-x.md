@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Centro de Promoción y Desarrollo Social Monseñor Fagnano", con domicilio en la ciudad de Santiago del departamento del mismo nombre.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos que dan testimonio las escrituras públicas de fechas 12 de Julio de 1974 y 20 de Diciembre de 1974 otorgadas ante el notario de Santiago, don Sergio Rodríguez Garcés.
