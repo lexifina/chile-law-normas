@@ -1,0 +1,1 @@
+Artículo tercero: Las naves autorizadas para operar en aguas de la CCAMLR serán inspeccionadas previo al zarpe, por el Servicio Nacional de Pesca, y/o la Autoridad Marítima local, a objeto de verificar el cumplimiento de los requisitos establecidos por la Comisión y aprobadas por el respectivo decreto del Ministerio de Relaciones Exteriores.

@@ -1,0 +1,1 @@
+Artículo segundo: Las naves individualizadas en el artículo anterior, que operen en aguas de la CCAMLR deberán previamente obtener una autorización ante la Subsecretaría de Pesca y dar cumplimiento a las normas establecidas en la resolución Nº 857, de 1991, de este Servicio.
