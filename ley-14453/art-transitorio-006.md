@@ -1,0 +1,1 @@
+Artículo 6.o Suspéndese, por el plazo de dos años, para los Liceos de Santiago números 11, 12, 13 y 14 de Hombres y 12 de Niñas, la aplicación del inciso segundo del artículo 284 del DFL. N.o 338, de 6 de Abril de 1960.
