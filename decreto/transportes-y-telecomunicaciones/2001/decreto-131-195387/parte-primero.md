@@ -96,6 +96,6 @@ D.S. Nº 82 de 1993 o en el D.S. Nº 55
 de 1994, ambos del Ministerio de
 Transportes y Telecomunicaciones. 1.9
 3) En el inciso tercero del artículo 3º, después del punto final, que pasa a ser seguido, agrégase: "En regiones distintas a la Metropolitana, la medición de opacidad en flujo parcial en el ensayo de aceleración libre, será obligatoria para los vehículos con motor Diesel, a partir de la fecha en que las plantas de revisión técnica deban contar con el instrumento para hacer dicha medición".
-4) En el artículo 5º inciso final sustitúyese la oración: "los valores a que se refiere el artículo 3º serán los equivalentes técnicos correspondientes", por la siguiente: "se aplicarán los valores a que se refiere la letra b.2) del artículo 3º.";
+4) En el artículo 5º agrégase a la letra b.3), reemplazando el punto final (.) por una coma (,), lo siguiente: en cuyo caso, se aplicarán los valores a que se refiere la letra b.2) del artículo 3º.".;
 5) En el artículo 6º intercálase entre la palabra "chispa" y la expresión "(ciclo Otto)", la frase "y de 4 tiempos", y
 6) En el artículo 8º, agrégase el siguiente inciso: "A los vehículos con motor Diesel, regidos por las normas de emisión a que se refiere el inciso anterior, se les aplicarán además, las normas de los acápites b.2.1) y b.2.2) del artículo 3º del presente decreto".
