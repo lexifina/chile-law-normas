@@ -1,0 +1,1 @@
+Artículo único.- Determínase que la tasa de costo anual de capital relevante para las empresas distribuidoras de gas de red que operan en el territorio nacional, que se considerará para todos los efectos de la Ley de Servicios de Gas, asciende a 10% (diez por ciento).
