@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Evangélica Hombres para Misiones", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de julio de 1985 y 31 de enero y 17 de abril de 1986, otorgadas ante los Notarios Públicos de Concepción, don Humberto Enrique Frodden, las dos primeras y don Manuel Córdova Navarrete, suplente del anterior, la última, respectivamente.
