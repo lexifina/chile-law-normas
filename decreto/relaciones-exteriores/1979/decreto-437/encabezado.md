@@ -1,0 +1,6 @@
+APRUEBA CARTA-CONVENIO PARA EL PROGRAMA DE LIBROS DE TEXTO Y MATERIALES DE INSTRUCCION (AMPLIACION DEL PROGRAMA DE LIBROS DE TEXTO DE MEDICINA)
+N° 437.- Santiago, 19 de Junio de 1979.
+Visto: Lo dispuesto en los decretos leyes números 1 y 9, de 1973; 217 y 527, de 1974, y lo previsto en el Acuerdo Básico de Asistencia Técnica celebrado entre el Gobierno de la República de Chile y las Agencias Especializadas de Naciones Unidas, de 1957, promulgado por decreto supremo 545, de Ministerio de Relaciones Exteriores y publicado en el Diario Oficial de 24 de Octubre de 1960, y
+Considerando; Que el propósito del Programa Nacional de Libros de Texto y Materiales de instrucción, es incluir a todas las universidades del país, escuelas profesionales o técnicas y otros organismos de adiestramiento de personal de salud a cualquier nivel en todos los campos de las ciencias de la salud, se establecerá un fondo rotatorio para el Programa de Libros de Texto y Materiales de Instrucción, el cual será auto-financiable y sin fines de lucro.
+Que para poder hacer uso de los beneficios previstos en el Acuerdo básico sobre Asistencia Técnica antes mencionado, el Gobierno de Chile suscribió la correspondiente Carta-Convenio con el Director de la Oficina Sanitaria Panamericana,
+Decreto:
