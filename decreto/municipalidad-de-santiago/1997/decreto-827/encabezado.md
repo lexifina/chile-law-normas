@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA Nº 61, DE 1995, SOBRE CENTRO COMERCIAL PARQUE DE LOS REYES
+Núm. 827.- Santiago, noviembre 5 de 1997.-
+D e c r e t o:
