@@ -1,1 +1,0 @@
-Décimo tercero: En el talonario de Facturas emitidas por la Entidad Auditora, se deberá incorporar una copia adicional, la que debe llevar una leyenda en su parte inferior que diga "COPIA SERNAPESCA", de un color diferente a las utilizadas para los efectos tributarios.
