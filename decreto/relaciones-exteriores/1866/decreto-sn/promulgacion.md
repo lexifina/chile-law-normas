@@ -1,0 +1,4 @@
+I por cuanto el tratado y acta preinserto han sido ratificados por mí, previa la aprobacion del Congreso Nacional, i las respectivas ratificaciones se han canjeado en Santiago con fecha 9 del presente mes, entre don Federico Errázuriz, Ministro de Estado en los Departamentos de Guerra y Marina, encargado accidentalmente del de Relaciones Esteriores, i el señor don Juan Ramon Muñoz Cabrera, Enviado Estraordinario y Ministro Plenipotenciario de Bolivia; por tanto, en virtud de la facultad que me confiere la Constitucion Política del Estado, dispongo que el tratado preinserto se cumpla i lleve a efecto en todas sus partes como lei de la República.
+Dado en la sala de mi despacho, en Santiago, a trece dias del mes de diciembre del año de N.S. mil ochocientos sesenta y seis.
+JOSÉ JOAQUIN PÉREZ.
+Federico Errázuriz.

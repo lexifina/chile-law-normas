@@ -1,0 +1,2 @@
+ARTÍCULO VII.
+En atención a los perjuicios que la cuestion de límites entre Chile i Bolivia ha irrogado, segun es notorio, a los individuos que, asociados, fueron los primeros en esplotar seriamente las huaneras de Mejillones, i cuyos trabajos de esplotación fueron suspendidos por disposicion de las autoridades de Chile en 17 de febrero de 1863, las Altas Partes contratantes se comprometen a dar, por equidad, a los espresados individuos una indemnizacion de ochenta mil pesos, pagadera con el diez por ciento de los productos líquidos de la aduana de Mejillones.
