@@ -1,0 +1,1 @@
+Art. 3.o En el plan que el Presidente de la República elabore para el año 1937, deberán incluirse los establecimientos cuya construcción o terminación esté prevista en la Ley de Presupuestos del mismo año.
