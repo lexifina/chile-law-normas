@@ -1,0 +1,6 @@
+# Resolución 203 de 1996, Ministerio de Vivienda y Urbanismo: LLAMA A INSCRIPCION EN EL REGISTRO DE POSTULANTES SUBSIDIO LEY 19.281, SOBRE ARRENDAMIENTO DE VIVIENDAS CON PROMESA DE COMPRAVENTA. FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES DE INSCRIPCION, SU FORMA DE PRESENTACION Y DOCUMENTOS QUE DEBERAN ACOMPAÑARSE A ELLAS; LA CANTIDAD DE SUBSIDIOS A OTORGAR; TASA DE INTERES UTILIZADA PARA CALCULAR EL VALOR DE LAS CUOTAS PERIODICAS DEL SUBSIDIO Y EL VALOR DE ESAS CUOTAS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=38552&idVersion=1996-02-05>
+- Date: 1996-02-05 (LeyChile (BCN), versión «Única» vigente desde el 5 de febrero de 1996 (1996-02-05); publicada en el Diario Oficial el 5 de febrero de 1996, promulgada el 23 de enero de 1996)
+- Text layer: html
+- Units: 1
