@@ -1,0 +1,10 @@
+TITULO I
+TITULO II Liquidación y pago de los derechos
+TITULO III Devolución de derechos municipales
+TITULO IV Departamento de Rentas Municipales
+TITULO V Derechos relativos a la propaganda
+TITULO VI Departamento de Tránsito
+TITULO VII Cementerio Municipal
+TITULO VIII Dirección de Obras Municipales
+TITULO IX Departamento de Aseo y Ornato
+Derechos varios
