@@ -1,0 +1,1 @@
+Artículo único.- Declárase de abono, para los efectos de su retiro, al ex-capitan don Alejo Santiagos, los cinco años tres meses i cinco días que sirvió como oficial ausiliar de la Comandancia Jeneral de Marina, desde el 11 de mayo de 1875 hasta el 10 de setiembre de 1880.
