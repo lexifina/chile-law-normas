@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE.- General de Ejército, Presidente de la República. Dr. Juan Giaconi Gadolfo.- Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Patricio Silva Rojas, Subsecretario de Salud.
