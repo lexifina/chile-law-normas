@@ -1,0 +1,6 @@
+Artículo único: Modifícase el Reglamento del Programa de Informática Educativa en los Liceos, cuyo texto refundido fue fijado por el decreto supremo de Educación Nº140 de 2000, en la forma siguiente:
+1) En el artículo 2º, agrégase la letra e) siguiente:
+"e) Proporcionar, a los liceos beneficiarios, asistencia técnica pedagógica y en gestión, a objeto que éstos puedan ofrecer a la comunidad educativa, la capacitación necesaria para acceder y utilizar las tecnologías de información".
+2) En el artículo 3º elimínase, en el primer párrafo, la siguiente frase: "Se dará prioridad a los Liceos que lleven mayor tiempo participando en el Programa Mece-Media".
+3) Sustitúyese el primer párrafo del artículo 7º por el siguiente:
+"El Ministerio de Educación, con cargo a los recursos del Programa, podrá proveer el financiamiento, mediante la entrega de bienes o fondos a los sostenedores de los establecimientos o a quienes éstos deleguen facultades conforme al marco legal vigente, para que los liceos beneficiarios renueven o amplíen sus recursos informáticos, esto es, configuración computacional, mobiliario, asistencia técnica (capacitación y asistencia técnica pedagógica) y capacitación de la comunidad educativa en el uso de las tecnologías de información".
