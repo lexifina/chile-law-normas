@@ -1,0 +1,1 @@
+Mientras se reune la Convencion preparatoria i se concluyen las salas del Supremo Tribunal de Justicia, suspéndese la instalacion decretada de éste para el 31 del corriente i encárguese a los majistrados nombrados formen un reglamento de sus atribuciones i gobierno interior para presentarlo a la Convencion.
