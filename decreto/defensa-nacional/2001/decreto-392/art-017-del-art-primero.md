@@ -1,0 +1,1 @@
+Artículo 17º.- Con la salvedad de lo dispuesto en el artículo 23º del presente Reglamento, todo buque irá provisto de una o más fuentes de energía de reserva para alimentar las instalaciones radioeléctricas, con el propósito de mantener las radiocomunicaciones de socorro y seguridad, en caso de falla de las fuentes de energía principal o de emergencia del buque.
