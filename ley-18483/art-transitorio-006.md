@@ -1,0 +1,1 @@
+Artículo 6°.- Hasta el 31 de diciembre de 1987 el crédito fiscal señalado en el artículo 11 de esta ley será, respecto del valor FOB de las exportaciones, de 20% y de 15% durante el período comprendido entre el 1° de enero de 1988 y el 31 de diciembre de 1989, con el máximo del 20% establecido en dicho artículo.

@@ -1,0 +1,1 @@
+Artículo 9°.- La Comisión a que se refiere el artículo 15 de esta ley, deberá ser designada y constituirse dentro del plazo de 30 diás de publicada esta ley, debiendo reglamentar sus procedimientos internos en un lapso no superior a 30 días luego de constituida.
