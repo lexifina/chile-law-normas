@@ -1,0 +1,1 @@
+Artículo Transitorio.- Las causas en actual tramitación en los Juzgados cuyo territorio se cambie, seguirán radicadas en dichos Tribunales, como también las iniciadas en ellos y archivadas, que vuelvan a tramitación en el futuro.
