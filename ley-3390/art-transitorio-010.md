@@ -1,0 +1,1 @@
+Art. 10. El Presidente de la República dispondrá que se haga una nueva edicion del Código de Procedimiento Civil con las modificaciones introducidas en él hasta la fecha, dándole la numeracion correlativa correspondiente.
