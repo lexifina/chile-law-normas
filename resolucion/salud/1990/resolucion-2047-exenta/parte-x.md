@@ -1,0 +1,1 @@
+1°.- Modifícase la resolución exenta No. 267, de 25 de febrero de 1986, de este Ministerio de Salud, publicada en el Diario Oficial de fecha 03 de abril de 1986, que determina botiquines que deberán llevar los navíos a bordo, eliminándose en su Anexo No. 1 destinado a Botiquín para Naves Mayores, el medicamento tranquilizante Flunitrazepam Comp. 2 mg., cantidad 20 comprimidos.
