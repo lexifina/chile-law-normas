@@ -1,0 +1,3 @@
+PROCEDIMIENTO PARA LA REGULARIZACION U MODIFICACIONES Y AMPLIACIONES A INSTALACIONES DE AGUA POTABLE Y ALCANTARILLADO
+Núm. 697. Santiago, 29 de Septiembre de 1987. Vistos: El DFL N° 235, de 1931, el DL N° 2050, de 1977, y los incisos segundo y tercero del art. 15 del DS MINVU N° 267, de 1980,
+Resuelvo:
