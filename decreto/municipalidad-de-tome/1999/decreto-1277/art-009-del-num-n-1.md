@@ -1,0 +1,1 @@
+Artículo 9º: Quedan excluidas de las disposiciones de la presente ordenanza, los expendios de bebidas alcohólicas, autorizado por la autoridad municipal, con motivo de los días de fiestas patrias, navidad y año nuevo.
