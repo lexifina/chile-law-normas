@@ -1,0 +1,1 @@
+Otórgase el patrocinio del Ministerio de Planificación y Cooperación al Seminario Internacional ''Pensando Estrategias para el Adulto Mayor del Siglo XXI'', organizado por el Comité Regional del Adulto Mayor V Región, a realizarse en Valparaíso, entre los días 17, 18 y 19 de enero del año 2000, en dependencias de la Universidad Técnica Federico Santa María.
