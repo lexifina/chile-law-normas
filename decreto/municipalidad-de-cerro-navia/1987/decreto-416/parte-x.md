@@ -1,0 +1,2 @@
+1.- A contar de esta fecha, el Pasaje existente en la Población de la Soc. Cooperativa de Viviendas "El Rosario Ltda.", de la comuna de Cerro Navia y que va desde la calle J.J. Pérez hasta calle Huelén pasará a denominarse "Sor Teresa De Los Andes", conocida anteriormente como M. Houton.
+2.- El Departamento de Tránsito arbitrará las medidas pertinentes en cuanto a señalización, a fin de dar cumplimiento a lo dispuesto.
