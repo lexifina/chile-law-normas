@@ -1,0 +1,2 @@
+AGREGA ARTICULO A ORDENANZA MUNICIPAL QUE SEÑALA Núm. 79 (Sección "B"). Punta Arenas, Enero 29 de 1993.- Vistos: Los antecedentes N° 4631-10, recaído en el Ord. N° 618 del Director de Obras Municipales sobre Modificaciones a la Ordenanza Local de Derechos Municipales por permisos, concesiones y servicios: Acuerdo N° 143, adoptado por la unanimidad de los Concejales asistentes a la sesión Ordinaria N° 13, de 26 de Enero en curso; las atribuciones que me otorgan los arts. 56° y 115°, inciso 2do de la Ley 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
