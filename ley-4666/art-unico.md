@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, a doña Teresa Coveri, viuda del ex-profesor de esgrima don Orlando Cristini, una pensión de mil doscientos pesos anuales, a contar desde el día 1.o de Enero de 1929, y con arreglo a la ley de montepío militar.
