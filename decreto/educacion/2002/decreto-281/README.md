@@ -1,0 +1,6 @@
+# Decreto 281 de 2002, Ministerio de Educación: APRUEBA CONVENIO EN VIRTUD DEL CUAL EL MINISTERIO DE EDUCACION ENTREGA A LA CORPORACION EDUCACIONAL INSTITUTO DEL MAR, LA ADMINISTRACION DE LA ESCUELA INDUSTRIAL SUPERIOR DE VALPARAISO (EX LICEO INDUSTRIAL A Nº 20), DE ACUERDO AL DECRETO LEY Nº 3.166 DE 1980
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=208232&idVersion=2003-03-07>
+- Date: 2003-03-07 (LeyChile (BCN), versión «Única» vigente desde el 7 de marzo de 2003 (2003-03-07); publicada en el Diario Oficial el 7 de marzo de 2003, promulgada el 18 de diciembre de 2002)
+- Text layer: html
+- Units: 5
