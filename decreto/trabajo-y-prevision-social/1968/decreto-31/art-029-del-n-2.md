@@ -1,0 +1,1 @@
+Artículo 29.°- El Director General estará facultado para autorizar las permutas y los traslados que solicitan los adquirentes, previa calificación de sus respectivos antecedentes, como asimismo para no ocupar las viviendas en casos justificados. El adquirente deberá, sin embargo, continuar pagando los gastos comunes que correspondan.
