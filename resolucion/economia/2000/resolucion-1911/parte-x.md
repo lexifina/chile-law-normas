@@ -1,2 +1,0 @@
-Por resolución Nº 1.911, de 6 de septiembre de 2000, de esta Subsecretaría, autorízase a PESQUERA CAMANCHACA S.A., para continuar desarrollando actividades pesqueras con la nave "Guajache", en el área marítima de la I y II Regiones, por fuera del área de reserva artesanal, donde podrá capturar con cerco los recursos Anchoveta, Jurel y Sardina española.
-Déjase sin efecto las resoluciones Nº 507 y Nº 1.260, ambas de 1988, y Nº 1.050 de 1991, de esta Subsecretaría, que autorizaron a Vicente Saavedra Alcayaga para operar la nave "Guajache".
