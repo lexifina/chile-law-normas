@@ -1,0 +1,5 @@
+MODIFICA PLAN REGULADOR COMUNAL DE SAN MIGUEL EN CONFORMIDAD "SECCIONAL BRASILIA DEPARTAMENTAL"
+Santiago.- 13.Set.85.- Hoy se decretó lo siguiente:
+No. 159.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley No. 16.391 y 12° letra i) del DL No. 1.305 de 1976; el artículo 50° del DFL No. 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el Ordinario No. 4.116, de 17 de Junio de 1985, del Servicio de Vivienda y Urbanización Metropolitano; el Ordinario No. 38/1.553, de 10 de Agosto de 1985, de la I. Municipalidad de San Miguel; el Ordinario No.
+1.900/2.757, de 19 de Agosto de 1985, del Sr. Intendente Región Metropolitana; el Ordinario No. 1.689, de 30 de Agosto de 1985, del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; el Ordinario No. 305, de 04 de Septiembre de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; Y, los demás antecedentes que se acompañan,
+Decreto:
