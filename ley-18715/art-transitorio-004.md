@@ -1,0 +1,1 @@
+Artículo 4°.- El mayor gasto que represente la aplicación de esta ley se financiará con cargo al 10% del Fondo Común Municipal a que se refiere el inciso sexto del artículo 38 del decreto ley N° 3.063, de 1979.
