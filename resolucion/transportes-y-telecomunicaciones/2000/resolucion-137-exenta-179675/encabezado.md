@@ -1,0 +1,2 @@
+FIJA TARIFAS DE SERVICIOS POSTALES QUE INDICA
+Núm. 137 exenta.- Santiago, 27 de diciembre de 2000.- Vistos: El DFL Nº10, de 1981 y el decreto Nº69 de 2000, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones, y en especial lo dispuesto en el Nº2 del mencionado decreto Nº69; la resolución 520, de 1996, de la Contraloría General de la República; y en uso de las atribuciones que me confieren la resolución Nº5, de 2000 y resolución exenta Nº100, de 2000, ambas de la Empresa de Correos de Chile, dicto lo siguiente:
