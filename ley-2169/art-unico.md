@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a los capitanes señores Francisco J. Diaz i Pedro Charpin, permiso para que puedan prestar sus servicios a las órdenes del Gobierno de la República de Colombia, conservando sus empleos i antigüedades en el Ejército de Chile.
