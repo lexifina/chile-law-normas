@@ -1,4 +1,4 @@
-1º.- Para los efectos de lo dispuesto en la letra b) del artículo 48 del Título III del D.S. Nº 44 (V. y U.), de 1988, en relación a los llamados que se efectúen a partir del año 2001, conforme al Título III de dicho reglamento, determínanse las siguientes zonas de desarrollo prioritario, en las que los postulantes que resultaren seleccionados en dichos llamados, podrán adquirir o construir una vivienda nueva, en las condiciones que establece el Título III del D.S. Nº 44 (V. y U.), de 1988 para este tipo de viviendas;
+1º.- Para los efectos de lo dispuesto en la letra b) del artículo 48 del Título III del D.S. Nº 44 (V. y U.),de 1988, en relación a los llamados que se efectúen a partir del año 2001, conforme al Título III de dicho reglamento, determínanse las siguientes zonas de desarrollo prioritario, en las que los postulantes que resultaren seleccionados en dichos llamados, podrán adquirir o construir una vivienda nueva, en las condiciones que establece el Título III del D.S. Nº 44 V. y U.), de 1988 para este tipo de viviendas;
 Región Ciudad o Sector
 Comuna (Límites)
 VIII del San Pedro Polígono delimitado por
