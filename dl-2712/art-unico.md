@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto ley Nº 2.233, de 6 de Junio de 1978, que reconoce tiempo servido a doña Eliana Soria Pérez, en el sentido que la fecha de inicio es 1º de Febrero de 1965 y no 1º de Febrero de 1968.
