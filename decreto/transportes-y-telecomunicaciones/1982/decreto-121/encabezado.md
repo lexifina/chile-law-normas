@@ -1,0 +1,3 @@
+DICTA NORMAS SOBRE SEÑALIZACION QUE INDICA Núm, 121.- Santiago, 22 de Noviembre de 1982.- Visto: Lo dispuesto en el artículo 1°, letra d), de la Ley 18.059, y,
+Considerando: Que es necesario que se emita un documento oficial sobre la señalización vial que deba regir en Chile, que considere especialmente a las normas y convenciones internacionales vigentes, como la "Convención Sobre Señalización Vial", suscrita en Viena el 8 de Noviembre de 1968, promulgada por decreto supremo N° 140-75, del Ministerio de Relaciones Exteriores, y publicada en el Diario Oficial de 24 de Marzo de 1975, y las emanadas de la Dirección de Vialidad,
+Decreto;
