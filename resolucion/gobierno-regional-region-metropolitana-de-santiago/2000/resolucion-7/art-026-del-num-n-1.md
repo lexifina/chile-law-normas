@@ -1,0 +1,1 @@
+ARTICULO 26. Las Zonas Industriales Exclusivas que permiten Actividad Molesta quedan reguladas por la Resolución 5/02 del Gobierno Regional Metropolitano que modifica el Plan Regulador Metropolitano de Santiago.
