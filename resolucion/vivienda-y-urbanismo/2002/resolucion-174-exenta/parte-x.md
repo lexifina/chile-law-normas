@@ -6,8 +6,9 @@ PRIMER LLAMADO A POSTULACION AÑO 2002
 5.- El ahorro mínimo señalado para cada oferta deberá estar enterado en alguna de las cuentas a que se refiere la letra b) del inciso tercero del Art. 10 del DS (V. y U.) Nº62, al día 28 de marzo del año 2002, dicha fecha inclusive y a la que se referirá dicha información.
 6.- Los recursos ofertados son los siguientes:
 Oferta Nº 1:
-Subsidio Programa de Vivienda Nueva Básica - Programa Privado
-Recursos disponibles: 19.560 unidades de fomento
+Subsidio Programa de Vivienda Nueva Básica - Programa
+Privado
+Recursos disponibles: 27.956 unidades de fomento
 Monto Subsidio
 Habitacional: Viviendas de valor hasta
 400 UF: 140 UF
@@ -24,7 +25,8 @@ deberán ser sujetos de crédito
 de la banca privada
 Localización: Toda la IX Región.
 Oferta Nº 2:
-Subsidio para Viviendas Progresivas - Primera Etapa - Programa Privado
+Subsidio para Viviendas Progresivas - Primera Etapa -
+Programa Privado
 Recursos disponibles: 92.220 unidades
 de fomento
 Monto Subsidio
@@ -53,7 +55,8 @@ UF) y la parte de precio ya
 pagada
 Localización: Toda la IX Región.
 Oferta Nº 3:
-Subsidio para Viviendas Progresivas - Segunda Etapa - Programa Privado
+Subsidio para Viviendas Progresivas - Segunda Etapa -
+Programa Privado
 Recursos disponibles: 9.225 unidades de fomento
 Monto Subsidio
 Habitacional: Hasta 35 UF
