@@ -2,8 +2,8 @@
 Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie:
 Presidente:
 Titular: Don Hugo Faúndez López.
-Suplente: Doña María Isabel San Martín Morales.
+Suplente: Doña Virginia Bravo Saavedra.
 Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie:
 Presidente:
-Titular: Don Renato Campos González.
-Suplente: Doña Virginia Bravo Saavedra.
+Titular: Doña María Isabel San Martín Morales.
+Suplente: Don Renato Campos González.
