@@ -1,0 +1,2 @@
+1.- Declárase que don Juan Vivar Uribe en la calidad que inviste para los efectos señalados en el considerando, será el representante legal del Ministerio de Justicia en la XII Región.
+2.- Facúltase al Secretario Regional Ministerial de Justicia XII Región, don Juan Vivar Uribe, para suscribir los documentos necesarios en la Declaración de Impacto Ambiental que debe efectuarse para construir el Complejo Penitenciario de Punta Arenas.
