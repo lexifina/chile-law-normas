@@ -1,0 +1,3 @@
+FACULTA AL MINISTRO DE SALUD PARA FIRMAR "POR ORDEN DEL PRESIDENTE DE LA REPUBLICA"
+Núm. 72.- Santiago, 16 de abril de 2004.- Visto: Lo dispuesto en el inciso segundo del artículo 5º de la ley 16.436; en el artículo 65 de la ley Nº 16.840; en los artículos 5º y 41 del DFL Nº 1/19.653, texto refundido, coordinado y sistematizado de la ley 18.575; los artículos 4 letra f) y 6º del decreto ley Nº 2.763 de 1979; lo establecido en los artículos 32 Nº 8 y 35 de la Constitución Política del Estado y teniendo presente la resolución Nº 520 de 1996 de la Contraloría General de la República,
+D e c r e t o:
