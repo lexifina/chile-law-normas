@@ -1,0 +1,1 @@
+Artículo 2º.- Los ejecutores de trabajos que obedezcan a contratos que hayan sido celebrados con anterioridad a la fecha de publicación de este decreto en el Diario Oficial, dispondrán de un plazo de 120 días contados desde dicha fecha para adecuarse a las nuevas normas.
