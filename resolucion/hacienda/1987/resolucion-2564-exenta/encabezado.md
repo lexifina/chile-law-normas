@@ -1,0 +1,6 @@
+ESTABLECE SISTEMA PARA LA EMISION DE CUPONES EN VENTA DE COMBUSTIBLES, BAJO CONDICIONES QUE INDICA. DEROGA AUTORIZACIONES CONCEDIDAS SOBRE LA MATERIA
+Santiago, 04 de Noviembre de 1987. Hoy se ha resuelto lo que sigue:
+Núm. 2.564 exenta. Vistos: Las facultades contempladas en el artículo 6, letra A), N° 1°, del Código Tributario, y artículos 1° y 7° del DFL N° 7, de 1980, del Ministerio de Hacienda que contiene la Ley Orgánica del Servicio de Impuestos Internos; lo dispuesto en el DL N° 825, de 1974, sobre Impuesto a las Ventas y Servicios, y en el Decreto Supremo N° 55, de 1977, reglamentario del DL N° 825, y Considerando:
+1°. Que, de conformidad a los artículos 1° y 7° de la Ley Orgánica del Servicio de Impuestos Internos, y artículo 6 del Código Tributario, corresponde al Servicio la aplicación y fiscalización de las disposiciones tributarias, incluyendo la interpretación administrativa de dichas disposiciones, fijar normas, impartir instrucciones y dictar órdenes para la aplicación y fiscalización de los impuestos.
+2°. Que, en conformidad a lo dispuesto en el artículo 56° del DL N° 825, de 1974 y, con el fin de facilitar la comercialización de los combustibles por medio de cupones, estima necesario establecer el siguiente procedimiento para su emisión, uso y control.
+Se resuelve:
