@@ -1,0 +1,1 @@
+Artículo segundo: Derógase la resolución 1.659 del 6 de septiembre de 2000, de la Dirección General de Aeronáutica Civil, que aprobó la Norma sobre "Operación Aérea de Lanzamiento de Paracaidismo", DAN 02-01.
