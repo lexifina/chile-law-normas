@@ -1,0 +1,1 @@
+"Artículo único.Condónanse las rentas de arrendamiento, constribuciones de biene raíces, intereses, indemnizaciones y demás prestaciones adeudadas al Fisco, por los actuales ocupantes de la Población Carlos Ibáñez del Campo, de Antofagasta, con motivo del arrendamiento de sitios y viviendas de dicha Población".
