@@ -1,0 +1,1 @@
+La religión Católica, Apostólica, Romana es la única y exclusiva del Estado de Chile. Su protección, conservación, pureza e inviolabilidad, será uno de los primeros deberes de los jefes de la sociedad, que no permitirán jamás otro culto público ni doctrina contraria a la de Jesucristo.
