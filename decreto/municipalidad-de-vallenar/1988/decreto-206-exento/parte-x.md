@@ -1,0 +1,2 @@
+1º.- Efectúese la modificación y complementación que más adelante se indica en el Art. 14º como inciso 3º de la Ordenanza sobre Terminales de Locomoción Colectiva no Urbana; publicada en el Diario Oficial con fecha 15 de marzo de 1986.
+"Del mismo modo, si no hubiere disponibilidad de oficinas, a petición de los interesados, la Administración del Terminal estará obligada a mantener, en un lugar visible, un letrero o aviso anunciando el nombre de aquellas empresas que no tienen cabina en dicho recinto, sus direcciones, servicios que prestan y sus respectivas tarifas".
