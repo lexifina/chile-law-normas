@@ -1,0 +1,4 @@
+1.- Los productores, elaboradores, envasadores, importadores, exportadores y comerciantes de alcoholes etílicos puros, desnaturalizados y de quemar deberán renovar su inscripción en los Registros que para tales efectos tiene el Servicio.
+2.- Tal obligación deberá ser cumplida con anterioridad al 1° de Abril del presente año. y, quienes no lo hicieren quedarán impedidos de adquirir dichos productos.
+3.- La tramitación de esta inscripción en la Región Metropolitana deberá efectuarse en Av. Bulnes 140 2° piso, Departamento de Alcoholes y Viñas, o por intermedio de las Oficinas Sectoriales del Servicio. En las otras Regiones podrá solicitarse en las Oficinas del Servicio destacadas en ellas. pudiendo hacerlo en forma inmediata.
+4.- El no cumplimiento a lo establecido en la presente Resolución será motivo de sanción, de acuerdo a lo dispuesto en la Ley No. 18.455.
