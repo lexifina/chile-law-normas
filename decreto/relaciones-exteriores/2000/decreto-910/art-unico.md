@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Costa Rica para la Promoción y Protección Recíproca de las Inversiones y su Protocolo, suscritos el 11 de julio de 1996; cúmplanse y llévense a efecto como ley y publíquese copia autorizada de sus textos en el Diario Oficial.
