@@ -1,0 +1,2 @@
+APRUEBA REGLAMENTO DE CONVALIDACION DE MODULOS Y/O CONTENIDOS TEMATICOS DE CURSOS IMPARTIDOS POR LAS ESCUELAS DE CONDUCTORES PROFESIONALES
+Por resolución exenta Nº 657, de 30 de mayo de 2002, de este Ministerio, Subsecretaría de Transportes, se aprobó "Reglamento de convalidación de módulos y/o contenidos temáticos de cursos impartidos por las Escuelas de Conductores Profesionales", cuyo texto es el siguiente:
