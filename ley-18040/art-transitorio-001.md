@@ -1,0 +1,1 @@
+Artículo 1°.- Los Agentes de Aduana en actual ejercicio tendrán un plazo de seis meses a contar de la publicación de esta ley para constituir la garantía establecida en el artículo 239 de la Ordenanza de Aduanas.
