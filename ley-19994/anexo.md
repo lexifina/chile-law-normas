@@ -1,0 +1,3 @@
+Tribunal Constitucional
+Proyecto de ley que crea una asignacion de estímulo y desempeño y proporciona normas sobre carrera funcionaria para los trabajadores de la Dirección del Trabajo El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del artículo 7º del mismo, y por sentencia de 17 de diciembre de 2004, dictada en los autos rol Nº430, declaró que el artículo 7º del proyecto remitido es constitucional.
+Santiago, diciembre 17 de 2004.- Rafael Larraín Cruz, Secretario
