@@ -1,0 +1,6 @@
+1° Autorízase a los Laboratorios o Entidades de Certificación que cuentan con autorización vigente para certificar calefones de potencia fija que utilizan combustibles gaseosos, de acuerdo al PC N° 6/1, oficializado a través del Oficio Circular SEC N° 7.120, de fecha 04/12/2002, y sus modificaciones o la disposición que lo reemplace, para certificar el producto de gas denominado calefón de potencia fija que utiliza gas de la primera familia, según a lo dispuesto en la resolución exenta SEC N° 697, de fecha 01/09/1998, en las siguientes condiciones:
+a) Aplicar el PC N° 6/1 indicado precedentemente para la realización de los ensayos del producto en cuestión.
+b) Utilizar el gas manufacturado producido por la empresa Metrogas S.A., de acuerdo con las características indicadas en la tercera columna de la Tabla señalada en el punto 3.5 del Considerando 3° precedente.
+Será responsabilidad de los Laboratorios o Entidades de Certificación asegurarse que el gas utilizado cumpla con las características ya señaladas.
+2° Los fabricantes nacionales e importadores de calefones que deseen fabricar el producto en comento deberán incorporar un regulador de presión del gas, certificado de acuerdo con alguno de los procedimientos establecidos por SEC.
+3° La presente resolución entrará en vigencia a partir de la fecha de su notificación.
