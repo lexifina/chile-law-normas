@@ -1,0 +1,7 @@
+CREA EL MINISTERIO DEL TRABAJO Y PREVISION SOCIAL CON DOS SUBSECRETARIAS Y EL MINISTERIO DE SALUD PUBLICA Núm. 25. Santiago, 14 de Octubre de 1959.- Considerando:
+1.o Que la complejidad e importancia que han tenido los problemas del trabajo y los derechos inherentes de las clases pasivas, hace indispensable reunir en un solo Ministerio las materias del Trabajo y de Previsión Social:
+2.o Que por otra parte, la naturaleza misma de los problemas de la salud pública, se relaciona con toda la población del país, sea o no trabajadora; y ahora aparecen, sin embargo, entregados a un Ministerio conjuntamente con los problemas de la seguridad social:
+3.o Que debe reconocerse que existe gran diferencia entre las materias que abarca la previsión social y la salud pública, siendo de mayor urgencia las que se relacionan con el saneamiento de las poblaciones y defensa de la infancia, frente a plagas o epidemias que amenazan su desarrollo, para procurar condiciones aceptables de sanidad, independientemente del trabajo que pueden o no tener sus padres;
+4.o Que incluso la Constitución Política del Estado trata conjuntamente los problemas del trabajo y la previsión social, dedicando un párrafo aparte a la salud pública, tal cual lo concibe el Gobierno en la nueva estructura de los Ministerios a que se refiere este cuerpo legal;
+Y vistas las facultades que me confiere la ley 13,305, de 6 de Abril de 1959, vengo en dictar el siguiente
+Decreto con fuerza de ley:
