@@ -1,6 +1,6 @@
 # Decreto 762 EXENTO de 1996, Municipalidad de Conchalí: MODIFICA ORDENANZA SOBRE CIERRE DE CALLES Y PASAJES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3219&idVersion=1996-12-05>
-- Date: 1996-12-05 (LeyChile (BCN), versión «Texto Original» vigente desde el 5 de diciembre de 1996 (1996-12-05); publicada en el Diario Oficial el 5 de diciembre de 1996, promulgada el 20 de noviembre de 1996)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3219&idVersion=1997-10-02>
+- Date: 1997-10-02 (LeyChile (BCN), versión «Última Versión» vigente desde el 2 de octubre de 1997 (1997-10-02))
 - Text layer: html
 - Units: full text (no article headings found)
