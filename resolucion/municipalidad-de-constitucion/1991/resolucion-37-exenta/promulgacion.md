@@ -1,0 +1,1 @@
+Anótese, Comuníquese y Publíquese.- Carlos Pérez Molina, Secretario Regional Ministerial de Transportes y Telecomunicaciones Región del Maule.- Saluda atentamente a Ud., George H. Mujica Drake, Alcalde.
