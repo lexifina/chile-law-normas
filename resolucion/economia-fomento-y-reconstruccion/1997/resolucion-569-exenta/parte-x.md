@@ -1,0 +1,1 @@
+Derógase la Resolución Administrativa Exta. Nº 170, de 1997, del Ministerio de Economía, Fomento y Reconstrucción publicada el 5 de mayo pasado, que declaró Oficial la norma técnica NCh 2349, del Instituto Nacional de Normalización.
