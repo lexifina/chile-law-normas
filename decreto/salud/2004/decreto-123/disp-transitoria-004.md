@@ -1,0 +1,1 @@
+Artículo cuarto. Las metas sanitarias nacionales y las específicas por establecimiento para el año 2004, sus fechas, ponderadores, su número, período y procedimiento de evaluación se fijarán por resoluciones del Subsecretario de Salud y a su respecto no serán aplicables las normas contenidas en el Título III de este reglamento.
