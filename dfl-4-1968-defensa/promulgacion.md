@@ -1,2 +1,1 @@
-Tómese razón, regístrese, comuníquese, publíquese e insértese en la Recopilación de Leyes de la Contraloría General de la República.- E. FREI M.- Tulio Marambio Marchant.- Andrés Zaldívar Larraín.
-Lo que se transcribe para su conocimiento.- Carlos Gardeweg Costa, Subsecretario de Guerra.
+Tómese razón, regístrese, comuníquese, publiquese e insértese en la Recopilación de Leyes de la Contraloría General de la República.-EDUARDO FREI MONTALVA.-Tulio Marambio.- Andrés Zaldivar.
