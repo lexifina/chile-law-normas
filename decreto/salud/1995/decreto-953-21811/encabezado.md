@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE LAS QUE INDICA
+Núm. 953 exento.- Santiago, 28 de Abril de 1995.- Visto: lo solicitado por el Instituto Nacional de Normalización en su Oficio N° 11.132-400 de 8 de Marzo de 1995; lo informado mediante memorándum N° 4B/402 de 7 de Abril de 1995, del Jefe de la División de Programas de Salud del Ministerio de Salud; lo establecido en el artículo 1° N° 30 del decreto supremo N° 654 de 1994, del Ministerio del Interior, en la resolución N° 55 de 1992, de la Contraloría General de la República; las atribuciones que me confieren los artículos 4° letra f) y 6° del decreto Ley N° 2.763 de 1979 y teniendo presente lo dispuesto en los artículos 24 y 32 N° 8 de la Constitución Política del Estado,
+Decreto:
