@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el Decreto Exento No. 255, de 24 de Abril de 1992, de Interior, publicado en el Diario Oficial el 11 de Mayo del presente año, en el sentido de dejar establecido que precede a la firma del Sr. Ministro del Interior, la frase "Por orden del Presidente de la República", omitida por error de transcripción.
