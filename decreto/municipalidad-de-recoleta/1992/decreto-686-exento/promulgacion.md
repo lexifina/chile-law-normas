@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase y publíquese, a la Dirección de Control, a todas las Reparticiones Municipales, Intendencia Región Metropolitana, Ministerio del Interior Secretaría Municipal, y pase a la Dirección de Administración y Finanzas para su conocimiento y fines consiguientes.- Ernesto Moreno Beauchemin, Alcalde de Recoleta.- Omar Ahumada Mora, Secretario Municipal.
