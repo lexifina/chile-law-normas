@@ -1,0 +1,1 @@
+Díctase la siguiente "Ordenanza local sobre derechos municipales por concesiones, permisos y servicios" que se adjuntan, las que regirán a partir de la fecha de publicación en el Diario Oficial de la República.
