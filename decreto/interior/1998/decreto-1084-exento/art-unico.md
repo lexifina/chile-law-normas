@@ -1,0 +1,1 @@
+Artículo único: Concédese auspicio Oficial del Supremo Gobierno al Primer Festival del Cantar Región Metropolitana, a realizarse en la ciudad de Santiago entre los días 13 y 14 de noviembre de 1998 por ser un evento de interés nacional.
