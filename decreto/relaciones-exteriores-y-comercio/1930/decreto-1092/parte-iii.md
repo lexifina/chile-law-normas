@@ -1,0 +1,3 @@
+Art. III.- 1.° Ninguna carta o comunicación que tenga el carácter de correspondencia personal podrá acompañar el paquete, ya sea que esté escrita sobre él, o incluida en él mismo;
+2° Si se encontrare alguna carta, se pondrá en el correo, si pudiere separarse, y si la comunicación estuviere adherida de manera que no pueda separarse, se desechará el paquete entero. Sin embargo, si alguna carta fuere enviada inadvertidamente, el país de destino cobrará doble porte por ella, conforme a la Convención Postal Universal; y
+3.° Ningún paquete podrá contener encomiendas con dirección diferente de la que aparezca en la cubierta de aquél. Si se encontrasen tales encomiendas, deberán remitirse separadamente, cobrando nuevo y distinto porte por cada una de ellas.
