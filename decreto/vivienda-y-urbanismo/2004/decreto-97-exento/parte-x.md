@@ -1,2 +1,2 @@
 1.- Déjese sin efecto el decreto exento Nº 152 (V. y U.), del 2000.
-2.- Lo dispuesto en el presente decreto producirá sus efectos a partir de la fecha de su publicación en el Diario Oficial conjuntamente con la resolución del Gobierno Regional de Atacama que autorice la circulación así como la excepción de uso de disco fiscal del vehículo patente VT-3484 que reemplazará el singularizado en el considerando a) del presente decreto.
+2.- Lo dispuesto en el presente decreto producirá sus efectos a partir de la fecha en que entre en vigencia la resolución del Gobierno Regional de Atacama que autorice la circulación así como la excepción de uso de disco fiscal del vehículo patente VT-3484, que reemplazará al singularizado en el considerando a) del presente decreto.
