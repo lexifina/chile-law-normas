@@ -1,1 +1,0 @@
-Artículo único: Modifícase el Decreto Exento de Educación N° 250 de 1981 en el sentido de que se aprueba nuevo texto del Reglamento a que se refiere el Artículo 6° del DFL N° 5 de 1981, presentado por el Instituto Profesional "Educares".
