@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 10, DE 1998
+Núm. 352.- Santiago, 2 de julio de 1998.- Visto: Lo informado por el Departamento de Coordinación Pesquera de la Subsecretaría de Pesca en Memorándum Nº312 de 19 de mayo de 1998; lo dispuesto en el artículo 32 Nº8 de la Constitución Política de la República; el D.F.L. Nº5, de 1983; la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº355, de 1995, y Nº10, de 1998, ambos del Ministerio de Economía, Fomento y Reconstrucción,
+D e c r e t o:
