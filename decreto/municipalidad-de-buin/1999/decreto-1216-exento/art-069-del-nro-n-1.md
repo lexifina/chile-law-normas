@@ -1,0 +1,1 @@
+Artículo 69º. Será responsabilidad de los Directivos, Jefes de Departamentos o Encargados de Unidad, efectuar los pedidos de materiales, útiles o elementos que requiere para su funcionamiento en las fechas estable-cidas.

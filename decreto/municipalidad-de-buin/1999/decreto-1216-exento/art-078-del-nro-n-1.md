@@ -1,0 +1,4 @@
+Artículo 78º. Todas las adquisiciones se harán por medio de órdenes de compra a nombre del proveedor elegido, numeradas en forma correlativa, las que serán suscritas por el Jefe o Encargado de Aprovisionamiento y serán copia fiel de la cotización favorecida.
+El Jefe o Encargado de Aprovisionamiento deberá verificar que exista disponibilidad presupuestaria, antes de colocar la orden de compra o la suscripción del contrato de provisión.
+En caso de no existir dicha disponibilidad presupuestaria, deberá solicitar a la Unidad de Administración y Finanzas para que se efectúen los trámites necesarios ante las instancias municipales pertinentes. De no existir disponibilidad de recurso, se comunicará de inmediato dicha situación.
+No se podrán recibir materiales u otros elementos que no cuenten con la correspondiente orden de compra.

@@ -1,0 +1,1 @@
+Artículo 18º. El adjudicatario no podrá dar inicio a sus obligaciones, sino una vez suscrito el contrato por ambas partes y cumplido los requisitos que pudiere establecer las Bases. Previo a la firma del contrato, el adjudicatario deberá entregar la garantía de fiel cumplimiento en un plazo no superior a 4 días hábiles desde la fecha de la notificación de su adjudicación.

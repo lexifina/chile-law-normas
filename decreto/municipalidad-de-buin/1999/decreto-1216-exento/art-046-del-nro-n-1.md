@@ -1,0 +1,3 @@
+Artículo 46º. Si de la supervisión o inspección de las actividades contratadas, resultare que no están terminadas o no están ejecutadas de acuerdo a las especificaciones técnicas correspondientes, se dará curso a la recepción provisional de ellas, fijándose un plazo para que el contratista ejecute, a su costo, los trabajos o reparaciones que ella determine, sin perjuicio de las multas y demás sanciones que fueren procedentes.
+Si el contratista no hiciere los trabajos, enmiendas o reparaciones que se ordenaren dentro del plazo fijado, la Municipalidad podrá llevar a cabo su ejecución por cuenta de éste, y con cargo a las garantías del contrato.
+Una vez subsanados los defectos se procederá a efectuar la recepción final, mediante el acta correspondiente.
