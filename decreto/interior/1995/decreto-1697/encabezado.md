@@ -1,0 +1,4 @@
+CONCEDE PENSION, POR GRACIA, A LOS MENORES PAOLA ANDREA, ALBARO ANTONIO, SERGIO EDUARDO, GABRIELA DEL CARMEN, CAROLINA ALEJANDRA Y ANGELA IVETTE SAEZ ROA Santiago, 13 de Junio de 1995.- Hoy se decretó lo que sigue:
+Núm. 1.697.- Visto: Lo dispuesto en el Art. 32 N° 13, de la Constitución Política de la República de Chile, en la Ley N° 18.056, el Informe favorable emitido en reunión de fecha 27 de Abril de 1995, de la Comisión Especial, creada por Decreto Supremo N° 1.928, de 1981, de Interior, y
+Considerando: Que los menores Paola Andrea, Albaro Antonio, Sergio Eduardo, Gabriela del Carmen, Carolina Alejandra y Angela Ivette Sáez Roa, se encuentran en la situación prevista en el art. 6°, de la Ley N° 18.056, la que ha sido debidamente calificada y en uso de la facultad privativa que la disposición citada me confiere,
+D e c r e t o:
