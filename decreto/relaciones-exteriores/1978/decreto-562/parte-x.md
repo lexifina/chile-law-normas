@@ -1,0 +1,2 @@
+1.- Apruébase el Acuerdo suscrito entro el Gobierno de la República de Chile y la Secretaría General de la Organización de los Estados Americanos relativo a la celebración de la Novena Reunión Ordinaria del Consejo Interamericano para la Educación, la Ciencia y la Cultura suscrito en Washington, D.C., el 4 de Agosto de 1978.
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial del texto de este Acuerdo.
