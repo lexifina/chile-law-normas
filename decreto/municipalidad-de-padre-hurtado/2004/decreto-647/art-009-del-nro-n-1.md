@@ -1,0 +1,1 @@
+Artículo 9º: La Secretaría Municipal podrá solicitar en cualquier momento a las instituciones inscritas en el Registro, alguna información relacionada con éste, siendo obligación de la institución entregarla, en un plazo de diez días hábiles. La negativa de una institución a hacerlo, la inhabilitará para recibir fondos municipales.
