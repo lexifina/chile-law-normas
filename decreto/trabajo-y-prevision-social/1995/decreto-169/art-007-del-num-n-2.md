@@ -1,0 +1,2 @@
+Artículo 7°.- Los fondos del Servicio serán depositados en cuentas corrientes bancarias y subsidiarias de la cuenta única fiscal del Banco del Estado y contra ellas podrán girar, conjuntamente en calidad de titulares el Jefe del Servicio de Bienestar y el funcionario designado como contador del mismo.
+En caso de ausencia o impedimento de aquellos podrán girar, en calidad de suplentes, los funcionarios que en dicha condición hayan sido nominados por el Consejo.
