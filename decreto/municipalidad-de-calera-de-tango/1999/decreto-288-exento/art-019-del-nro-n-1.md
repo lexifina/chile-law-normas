@@ -1,0 +1,1 @@
+Artículo 19º.- El Alcalde presidirá la audiencia pública, dirigirá el debate, otorgará la palabra, pondrá orden en la sala, podrá suspender la audiencia por máximo de 20 minutos y en general tendrá todas las facultades que permitan la correcta ejecución de la audiencia pública, pero requerirá acuerdo del Concejo para poner término anticipado a la audiencia.

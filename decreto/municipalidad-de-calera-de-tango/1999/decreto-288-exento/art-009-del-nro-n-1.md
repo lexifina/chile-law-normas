@@ -1,0 +1,1 @@
+Artículo 9º.- El Concejo Municipal calificará su contenido, para establecer si se cumple con los requisitos señalados en la ley y la presente ordenanza y saber si amerita conceder la audiencia pública o no.

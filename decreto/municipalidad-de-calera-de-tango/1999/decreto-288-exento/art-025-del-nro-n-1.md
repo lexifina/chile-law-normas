@@ -1,0 +1,2 @@
+Artículo 25º.- Cualquier organización comunitaria que desee proponer alguna iniciativa atingente al desarrollo de su sector puede hacerlo mediante una carta dirigida a la Sra. Alcaldesa en donde explique en qué consiste la petición, lo que se propone, el compromiso o aporte de los vecinos involucrados y cualquier antecedente que estimen pertinente.
+La Municipalidad a través de su Gabinete deberá proporcionar la respuesta por escrito dentro de un plazo máximo de 30 días desde que fue recepcionada la petición.
