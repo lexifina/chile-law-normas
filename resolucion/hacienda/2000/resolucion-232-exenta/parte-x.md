@@ -1,0 +1,1 @@
+Desígnase, a don Raúl Sáez Contreras, Rut Nº8.321.357-4, como representante titular del Ministro de Hacienda ante la Comisión creada por el artículo 11 de la ley Nº18.525, encargada de investigar la existencia de distorsiones en el precio de las mercancías importadas, en reemplazo de doña María Eugenia Wagner Brizzi.
