@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Italo Chilena de Difusión Cultural'', la cual podrá usar también la sigla ''CIDIC'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de marzo, 21 de julio, 18 de agosto y 15 de octubre de 1998, todas otorgadas en la Notaría Pública de Santiago, de don Fernando Opazo Larraín.
