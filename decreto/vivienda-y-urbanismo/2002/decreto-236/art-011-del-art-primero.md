@@ -1,0 +1,1 @@
+Artículo 11.- La selección de las ofertas la hará un jurado, designado por el Serviu, integrado por representantes de dicho Servicio, de las asociaciones gremiales de profesionales del área de la construcción o de especialidades incluidas en las bases administrativas especiales, y de los propios participantes.

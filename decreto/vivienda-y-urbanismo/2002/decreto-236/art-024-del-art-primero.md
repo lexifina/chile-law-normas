@@ -1,0 +1,1 @@
+Artículo 24.- El llamado a licitación pública se hará mediante la publicación, como mínimo, de un aviso en un diario de reconocida circulación en la respectiva región, o a falta de éste, en el país y en el portal web de Internet denominado Chilecompra, establecido por el Ministerio de Hacienda, cuya dirección en Internet es http://www.chilecompra.cl.
