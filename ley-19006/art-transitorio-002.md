@@ -1,0 +1,1 @@
+Artículo 2°.- El mayor gasto que origine la aplicación de la presente ley, de acuerdo a lo establecido en el artículo precedente, será de cargo fiscal y su financiamiento será consultado anualmente en el Presupuesto de la Subsecretaría de Carabineros de Chile.
