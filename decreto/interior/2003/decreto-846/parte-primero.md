@@ -1,0 +1,1 @@
+Artículo primero: Institúyase para el personal del Ministerio del Interior que cumpla 10, 20, 25, 30, 35, 40 y más años de servicio en la institución y que se encuentre en Lista de Distinción, un reconocimiento por el período de desempeño en el cargo, cuyo otorgamiento se regulará por las disposiciones del presente decreto.
