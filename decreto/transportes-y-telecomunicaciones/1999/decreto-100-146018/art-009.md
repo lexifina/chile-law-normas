@@ -1,0 +1,1 @@
+Artículo 9º: Las modificaciones al Plan de Gestión Anual producirán todos sus efectos legales una vez que se cumplan en lo pertinente las formalidades y procedimientos que se señalan en el artículo 5º de este reglamento.
