@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Concédese a la "Britihs & Arjentine Corporation Limited" el permiso necesario para construir i esplotar un ferrocarril que termine en el límite con la República Arjentina i empalme con el ferrocarril del Sur de esa República. El punto de arranque de la línea será un punto de la línea central de los Ferrocarriles del Estado, situado en la provincia de Malleco.
