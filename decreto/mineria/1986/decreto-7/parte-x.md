@@ -1,0 +1,6 @@
+1°.- Acéptase, a contar desde el 01 de Enero de 1986, las renuncias presentadas por los señores: Brigadier General don Renato Fuenzalida Maechel, Capitán de Navío don Alvaro Larenas Letelier y Coronel don Ralo Seccatore Gómez, como miembros del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Ministerio de Defensa Nacional, Ministerio de Minería y representación de S.E. el Presidente de la República, respectivamente.
+2°.- Desígnase a contar de la misma fecha, miembros integrantes del Consejo Directivo de la Comisión Chilena de Energía Nuclear por el tiempo que restaba a los Consejeros a quienes reemplazar n, a las siguientes personas:
+- Mayor General don Patricio Torres Rojas, actual representante de S.E. el Presidente de la República, como representante del Ministerio de Minería, hasta el 28 de Marzo de 1986.
+- General de Brigada Aérea don Jorge Massa Armijo, Subjefe del Estado Mayor de la Defensa Nacional, en representación del Ministerio de Defensa Nacional, hasta el 28 de Marzo de 1987.
+- Contralmirante don Sergio Altamirano Velásquez en representación de S.E. el Presidente de la República, hasta el 28 de Marzo de 1987.
+- Brigadier General don Luis A. Reyes Tastets, en representación de S.E. el Presidente de la República, hasta el 28 de Marzo de 1987.
