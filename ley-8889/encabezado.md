@@ -1,0 +1,4 @@
+Ley núm. 8,889
+AUTORIZA AL PRESIDENTE DE LA REPÚBLICA PARA TRANSFERIR GRATUITAMENTE AL CLUB ANDINO DE CHILE, SECCIÓN PUNTA ARENAS, EL DOMINIO DE LOS TERRENOS QUE SEÑALA
+Por cuanto el Congreso Nacional ha prestado su aprobación al siguiente
+Proyecto de ley:
