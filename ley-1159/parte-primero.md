@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Autorízase al Presidente de la República para que dicte los aranceles que han de rejir en las aduanas durante el año 1899, para el pago de los servicios de descarga, movilizacion, reconocimiento i despacho de las mercaderías que se internen por los puertos de la República.
