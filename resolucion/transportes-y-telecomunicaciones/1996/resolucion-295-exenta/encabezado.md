@@ -1,0 +1,1 @@
+MODIFICA RESOLUCION N° 281 EXENTA, DE 1996 Núm. 295 exenta.- Valparaíso, 6 de diciembre de 1996.- Visto: La Resolución exenta N° 281 de 25 de octubre de 1996, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones V Región, R e s u e l v o:
