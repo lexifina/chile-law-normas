@@ -1,0 +1,4 @@
+CREA COMISION TRIPARTITA PARA LA ACTIVIDAD DE LA CONSTRUCCION DE LOS SECTORES PRIVADO Y PUBLICO
+Santiago, 27 de Diciembre de 1971.- Hoy se dictó lo siguiente:
+Núm. 1.324.- Vistos: lo dispuesto en el artículo 7.o de la ley N.o 17.074 y en el decreto supremo número 825, de 16 de Diciembre de 1970, de la Subsecretaría del Trabajo, y la facultad que me confiere el N.o 2 del artículo 72.o de la Constitución Política del Estado, y Teniendo presente, la utilidad y conveniencia de crear una Comisión Tripartita que se encargue de fijar remuneraciones y condiciones de trabajo obligatorias para los empleadores y trabajadores que desarrollen su actividad directamente en la construcción total o parcial de cualquiera obra material inmueble, sea ésta de edificación o ingeniería, y en uso de la iniciativa que el inciso 1.o del artículo 2.o del decreto supremo N.o 825, me permite ejercer.
+Decreto:
