@@ -10,7 +10,7 @@ c) Sobre 5.000 personas: los destinados, además, a la realización de campeonat
 a) Las normas de esta Ordenanza y de la Ordenanza Local respectiva relativas entre otras a coeficientes de edificación, línea de edificación, separación a los deslindes.
 b) Las normas establecidas para este tipo de construcciones por la Dirección General de Deportes y Recreación o, en su defecto, las normas oficiales.
 c) Las normas que dicte el Ministerio de Vivienda y Urbanismo cuando no existan las anteriores.
-d) Graderías: Los asientos de las graderías deberán considerar una distancia mínima entre el respaldo de 0.75 m y un ancho mínimo de 0.50 m.
+d) Graderías: Los asientos de las graderías deberán considerar una distancia mínima entre respaldos de 0.75 m y un ancho mínimo de 0.50 m.
 e) Estos recintos deberán considerar espacios e instalaciones para minusválidos en estacionamientos, baños, circulaciones y graderías, de acuerdo a lo establecido en esta Ordenanza.
 4. Contaminación acústica: Deberán cumplir con las normas del reglamento "Sobre niveles máximos permisibles de ruidos molestos, generados por fuentes fijas" DS N°. 286, de 1984, del Ministerio de Salud.
 5. Evacuación: Las zonas de evacuación deberán estar señalizadas y libres de elementos que impidan el paso, tales como, barandas, torniquetes, cuentas personas. En recintos para deportes y espectáculos descubiertos deberá considerarse la posibilidad de evacuar el público hacia el campo de juego.

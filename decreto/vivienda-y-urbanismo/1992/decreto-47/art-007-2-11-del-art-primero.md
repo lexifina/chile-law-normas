@@ -1,4 +1,1 @@
-Artículo 7.2.11. Los predios rústicos singulares en que se proyecte construir una vivienda económica deberán cumplir las siguientes condiciones:
-1. Contar con acceso directo a un espacio de uso público o servidumbre de tránsito constituida de conformidad con lo preceptuado en el Código Civil.
-2. Tener una cabida o superficie no inferior a la fijada por el organismo competente.
-Se exceptúan de esta condición aquellos predios de menor cabida debidamente inscritos en el Conservador de Bienes Raíces correspondiente.
+Artículo 7.2.11. En los sitios remanentes de loteos D.F.L. N° 2 que cuentan con la recepción municipal y cuya superficie sea inferior a la mínima establecida en el instrumento de planificación territorial, podrán construirse viviendas no económicas siempre que cumplan con las demás normas del instrumento de planificación territorial respectivo, sin perjuicio de lo dispuesto en el artículo 19 del D.F.L. N° 2, de 1959.
