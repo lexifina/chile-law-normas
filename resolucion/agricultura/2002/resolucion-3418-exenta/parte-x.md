@@ -295,18 +295,19 @@ Dyspessa ulula, y
 encontrados libre de
 cualquier estado de
 desarrollo de la plaga.
-5. Se considerará como tratamiento cuarentenario para el control de Dyspessa ulula y Brachycerus spp. lo siguiente:
-Producto Fitosanitario: Bromuro de Metilo
-Dosis (gr./m3) Tiempo de exposición Temperatura
-(horas) (°C)
-2 1.5 &gt; a 32.2
-2 2 26.6 - 31.6
-2.5 2 21.1 - 26.1
-3 2 15.5 - 20.5
-3 3 10.0 - 15.0
-3 4 4.4 - 9.4
+5. Se considerará como tratamiento cuarentenario para el control de Dyspessa ulula y Brachicerus spp. lo que se detalla a continuación:
+Producto Fitosanitario: Bromuro de Metilo aplicado al vacío
+Dosis Tiempo de exposición Temperatura
+(gr/m3) (horas) (°C)
+32 1.5 &gt; a 32.2
+40 2 26.6 - 31.6
+48 2 21.1 - 26.1
+48 2 15.5 - 20.5
+48 3 10.0 - 15.0
+48 4 4.4 - 9.4
 6. Al arribo al país las estructuras subterráneas de propagación vegetativa, serán inspeccionadas por los profesionales del Servicio destacados en el puerto habilitado de ingreso, quienes verificarán el cumplimiento de los requisitos y condiciones fitosanitarias y, con la documentación adjunta, resolverán su internación.
-7. Se aceptará como declaración adicional alternativa, que la partida proviene de un área o país libre de una plaga
+7. Se aceptará como declaración adicional
+alternativa, que la partida proviene de un área o país libre de una plaga
 8. Los envíos deberán venir embalados en envases cerrados, desde el país de origen que no permitan la exposición de la mercadería al medio ambiente, factibles de ser sellados y resistentes a la manipulación.
 9. Las siguientes especies no requerirán declaraciones adicionales en el Certificado Fitosanitario para su ingreso al país:
 VER DIARIO OFICIAL DE 11.11.2002, PAGINA 4
