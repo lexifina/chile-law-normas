@@ -1,0 +1,5 @@
+MODIFICA RESOLUCION N° 1.420 EXENTA, DE 1990, SOBRE EMISION DE DOCUMENTOS EN LAS TRANSACCIONES DE MONEDA EXTRANJERA, DE ORO EN FORMA DE MONEDAS, COSPELES U ONZAS TROY, EFECTUADAS EN EL MERCADO INFORMAL
+Santiago, 19 de Febrero de 1996.- Hoy se ha resuelto lo que sigue:
+Núm. 806 exenta.- Vistos: Lo dispuesto en el artículo 6° letra A) N° 1 y en el artículo 88° del Código Tributario, contenido en el artículo 1° del Decreto Ley N° 830, de 1974, Resolución N° Ex. 1661 de 1985, del Servicio de Impuestos Internos, publicada en el Diario Oficial de 09.07.85 y
+Considerando: Que, resulta necesario consignar en documentación nominativa las operaciones de compra y venta de moneda extranjera, que realizan en el mercado informal los particulares, a fin de permitir una adecuada fiscalización del origen de dicha moneda extranjera o disponibilidad para su adquisición, lo que hace necesario modificar la Resolución Ex N° 1.420 de 1990, publicada en el Diario Oficial de 14 de mayo de 1990, complementada por la Resolución Ex N° 2.909, publicada en el Diario Oficial del 6 de octubre de 1990.
+Resuelvo:
