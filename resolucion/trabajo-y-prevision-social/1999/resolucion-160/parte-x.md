@@ -1,0 +1,2 @@
+Apruébase la reforma a los estatutos de la Administradora de Fondos de Pensiones Magister S.A., acordada en la novena junta general extraordinaria de accionistas, celebrada el día 28 de mayo de 1999, que consta del acta reducida a escritura pública con fecha 15 de junio de 1999, ante el Notario de Santiago, don Iván Torrealba Acevedo.
+Cúmplase con lo dispuesto en el artículo 131 de la ley Nº 18.046.-
