@@ -1,0 +1,1 @@
+Artículo primero: La designación del Sr. Gerente General de la Corporación de Fomento de la Producción como integrante en el Comité Intersectorial para el Desarrollo de Lota que dispuso el decreto supremo Nº1.004, del Ministerio del Interior, de 1997, a raíz de la dictación de la ley Nº19.530, será ejercida por el Sr. Vicepresidente Ejecutivo de la citada Corporación.
