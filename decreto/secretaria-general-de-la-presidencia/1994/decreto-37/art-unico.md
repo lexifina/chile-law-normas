@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar del 11 de marzo de 1994, a don Angel Flisfisch Fernández, R.U.T., N° 4.491.995-8, en el cargo de Subsecretario General de la Presidencia de la República, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
