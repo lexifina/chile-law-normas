@@ -1,0 +1,2 @@
+Artículo 2º.- Las clasificaciones del período comprendido entre el 1º de Noviembre de 1981 y el 31 de Octubre de 1982 se sujetarán, también, a las disposiciones del presente Reglamento.
+Las anotaciones excepcionales a que se refieren los artículos 11 y 12, correspondientes al lapso anterior a la vigencia de este Reglamento, se practicarán en la forma establecida en la letra a) del artículo anterior.
