@@ -1,0 +1,2 @@
+Artículo transitorio.- Para el primer concurso a que se llame para entregar el Premio no se aplicará lo dispuesto en la letra f) del artículo 5º del presente decreto, debiendo en este caso integrar el Jurado el galardonado con el Premio de Urbanismo reglamentado por D.S. Nº 144, (V. y U.) de 1996, otorgado el año 1998.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
