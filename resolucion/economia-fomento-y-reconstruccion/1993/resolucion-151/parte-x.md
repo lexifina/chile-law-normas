@@ -1,0 +1,3 @@
+Por Resolución N° 151, de 1 de Marzo de 1993, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a don LUIS ORLANDO CASTILLO SAAVEDRA, R.U.T. N° 3.307.694-0, para iniciar actividades pesqueras de transformación, en orden a operar una planta industrial, ubicada en Caleta Punta Arenas s/n°, Comuna de Tocopilla, II Región, en donde podrá elaborar en las líneas de proceso que se indican los siguientes recursos hidrobiológicos: Molienda y Secado de Algas; Chascón y Huiro.
+La materia prima será adquirida a recolectores de algas de la II Región.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
