@@ -1,0 +1,1 @@
+Artículo Nº 11.- Déjese sin efecto, y por lo tanto derogados, todos los reglamentos, disposiciones, ordenanzas y demás resoluciones alcaldicias anteriores, que digan relación con la materia reglada en la presente ordenanza, o que la contravengan.
