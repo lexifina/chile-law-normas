@@ -1,0 +1,1 @@
+Por tanto, y en uso de la facultad que me confiere el N° 16 del artículo 72° de la Constitución Política del Estado, dispongo y mando que las mencionadas Actas del X° Congreso de la UPAE, que comprenden los acuerdos antes indicados, se cumplan y lleven a efecto en todas sus partes como ley de la República, publicándose copia autorizada de sus textos en el Diario Oficial.
