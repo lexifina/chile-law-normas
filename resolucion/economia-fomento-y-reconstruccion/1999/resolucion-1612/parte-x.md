@@ -1,2 +1,0 @@
-Por resolución Nº 1.612, de 23 de agosto de 1999 de esta Subsecretaría, autorízase a INDUSTRIAL BAHIA MANSA S.A., para ampliar las actividades de pesca autorizadas por resolución Nº 282, de 1998, de esta Subsecretaría.
-La interesada podrá realizar actividades pesqueras con la nave "Oficina Progreso", en el litoral comprendido entre la V a la VII y IX Regiones, respecto de los recursos Sardina española, Caballa, Merluza de cola y Sardina común.
