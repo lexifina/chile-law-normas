@@ -54,8 +54,8 @@ En aquellas subestaciones de generación-transporte no principales, con niveles 
 Coeficiente FE.
 El valor del parámetro FE a aplicar en un tramo de línea se obtendrá de la siguiente tabla, para cada uno de los tramos de las líneas de 110 kV que se indican en el cuadro a) y que forman parte de la ruta para la determinación del precio en los puntos de inyección a distribución que se indican en el cuadro b).
 El valor del parámetro FE será igual a 1,0 en los siguientes casos:
-* Para el resto de las líneas de transmisión secundaria del sistema.
-* Para los tramos de líneas de 110 kV que se indican en a) pero que no forman parte de la ruta que determina el precio en los puntos del cuadro b).
+. Para el resto de las líneas de transmisión secundaria del sistema.
+. Para los tramos de líneas de 110 kV que se indican en a) pero que no forman parte de la ruta que determina el precio en los puntos del cuadro b).
 NOTA: VER DIARIO OFICIAL DE 30.04.2003. PAGINA 7
 1.3 Indisponibilidad de Generación y Transmisión
 Las indisponibilidades aceptables de generación y de transmisión asociadas a estos precios, establecidas en la forma de horas de falla al año, se indican a continuación:
@@ -212,11 +212,9 @@ Para establecer la distancia entre una subestación principal y otra subestació
 Los precios de nudo en las subestaciones de generación-transporte no principales, aplicables a las ventas en nivel de voltaje de alta tensión de distribución, estarán limitados a valores máximos, que se determinan a través del procedimiento que se señala, considerando la alternativa de conexión directa a las líneas de 154 kV y de 220 kV que unan las subestaciones principales más cercanas.
 Estos precios máximos se determinarán comparando mensualmente, para un consumo con demanda máxima en horas de punta igual a la suma de todas las demandas máximas en horas de punta vigentes para fines de facturación en nivel de voltaje de alta tensión de distribución, y con un factor de carga mensual de 55%, el precio medio de la electricidad, en nivel de voltaje de alta tensión de distribución, que resultaría sin considerar esta opción de conexión directa, con el precio medio resultante para un consumo de las mismas características con los precios alternativos siguientes:
 Precio alternativo de la energía = PNET * (1+ µ )
-Precio alternativo de la potencia de punta = PNPT *
-(1+ µ )
+Precio alternativo de la potencia de punta = PNPT * (1+ µ )
 si DEM mayor que 20 MW : µ = 0,20 + 0,019 * KM
-si DEM menor o igual a 20 MW: µ =0,20 + 0,015 *
-(20-DEM) + 0,019 * KM
+si DEM menor o igual a 20 MW: µ =0,20 + 0,015 * (20-DEM) + 0,019 * KM
 en que:
 PNET: Precio de nudo de la energía en la subestación
 principal más cercana en nivel de voltaje igual o
@@ -256,8 +254,7 @@ En el caso que un cliente no opte por uno de los sistemas de facturación mencio
 Si un mismo cliente recibe energía en dos o más puntos de entrega, cuyos precios de nudo se calculan sobre la base de los precios de nudo en la misma subestación principal, los clientes podrán solicitar al vendedor, o a los vendedores, que para los fines de facturación, se consideren las demandas máximas de cada punto afectadas por un coeficiente, para compensar el posible efecto de diversidad. El valor de dicho coeficiente y demás normas de aplicación a este respecto se establecerán de común acuerdo entre el vendedor, o los vendedores, y el cliente.
 Los clientes tendrán el derecho de instalar a su cargo los equipos necesarios de medición y registro de demanda, en los grupos de puntos de suministro cuyos precios de nudo se calculen sobre la base de precios en la misma subestación principal, para establecer mensualmente el factor de diversidad del grupo correspondiente. En este caso, la demanda máxima en horas de punta a considerar en cada punto de entrega para fines de facturación será su aporte a la demanda máxima conjunta del grupo. Asimismo, la demanda máxima en horas fuera de punta a considerar en cada punto de entrega para fines de facturación será su aporte a la demanda máxima conjunta en horas fuera de punta del grupo. La empresa vendedora tendrá acceso a los equipos para su control e inspección. Lo anterior será igualmente aplicable en el caso de más de un suministrador.
 2.8.1 Demanda máxima leída
-En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega.
-Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora.
+En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega. Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora.
 En el caso que no existan o no hayan existido instrumentos que permitan obtener dichas demandas máximas directamente, la empresa vendedora las determinará mediante algún método adecuado
 Para los efectos de facturación se consideran los dos casos siguientes :
 Caso a): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas de punta.
@@ -300,15 +297,9 @@ Cargos aplicables a la Energía Reactiva Inductiva para el Sistema Interconectad
 NOTA: VER DIARIO OFICIAL DE 30.04.2003. PAGINA 11
 3.1.3 El cómputo de las energías para los efectos del cobro por energía reactiva indicado en los números 3.1.1 y 3.1.2 se hará por días, excepto domingos y festivos.
 3.1.4 A partir de Septiembre de 2003 en adelante, en cada uno de los puntos de compra de toda empresa distribuidora de servicio público que esté recibiendo energía eléctrica de una empresa generadora, se deberá aplicar horariamente el siguiente procedimiento:
-a) Medir y registrar energía activa, reactiva
-inductiva y reactiva capacitiva.
-b) Calcular el cuociente entre energía reactiva
-inductiva y energía activa.
-c) Conforme al cuociente anterior y de acuerdo al
-nivel de tensión del punto de compra, aplicar
-los cargos por energía reactiva inductiva
-presentados en las tablas 3.1.3 y 3.1.4, según
-corresponda.
+a) Medir y registrar energía activa, reactiva inductiva y reactiva capacitiva.
+b) Calcular el cuociente entre energía reactiva inductiva y energía activa.
+c) Conforme al cuociente anterior y de acuerdo al nivel de tensión del punto de compra, aplicar los cargos por energía reactiva inductiva presentados en las tablas 3.1.3 y 3.1.4, según corresponda.
 Tabla 3.1.3:
 Cargos aplicables a la Energía Reactiva Inductiva para los Sistemas Interconectado del Norte Grande, Coyhaique, Punta Arenas, Puerto Natales y Puerto Porvenir según Nivel de Tensión de Punto de Compra
 NOTA: VER DIARIO OFICIAL DE 30.04.2003. PAGINA 11
@@ -316,16 +307,13 @@ Tabla 3.1.4:
 Cargos aplicables a la Energía Reactiva Inductiva para el Sistema Interconectado Central según Nivel de Tensión de Punto de Compra
 NOTA: VER DIARIO OFICIAL DE 30.04.2003. PAGINA 11
 3.1.5 Se exceptúa la aplicación de los cargos definidos en 3.1.4 para:
-a) Las horas del período comprendido entre las
-00:00 y 08:00 hrs. de cada día, y
-b) Todas las horas de los días domingos o
-festivos.
+a) Las horas del período comprendido entre las 00:00 y 08:00 hrs. de cada día, y
+b) Todas las horas de los días domingos o festivos.
 3.2 Recargo por factor de potencia medio mensual.
 La facturación por consumos efectuados en instalaciones cuyo factor de potencia medio mensual sea inferior a 0,93, se recargará en un 1% por cada 0,01 en que dicho factor baje de 0,93.
 3.3 Facturación de la energía reactiva.
 El recargo por energía reactiva que se aplique a la facturación de un mes cualquiera, será el más alto que resulte de comparar los recargos calculados de acuerdo con los incisos 3.1 y 3.2 precedentes.
-4. Precios de Nudo Aplicables a Clientes Regulados
-en Zonas de Concesión de Empresas Distribuidoras
+4. Precios de Nudo Aplicables a Clientes Regulados en Zonas de Concesión de Empresas Distribuidoras
 Para efecto de la determinación de los precios de nudo a utilizar en las fórmulas tarifarias de concesionarios de servicio público de distribución, según dicha aplicación se establece en el decreto del Ministerio de Economía, Fomento y Reconstrucción correspondiente, se considerarán los precios que resultan de aplicar las siguientes fórmulas, para cada concesionario y sector de nudo en donde se ubica el cliente de la empresa concesionaria, considerando la siguiente clasificación:
 NOTA: VER DIARIO OFICIAL DE 30.04.2003. PAGINA 11
 Para cada concesionario y sector de nudo los precios de nudo de energía y potencia se calcularán de la siguiente forma:
