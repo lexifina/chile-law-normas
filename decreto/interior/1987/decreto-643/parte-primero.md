@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a cada uno de los menores, don Carlos Roberto, doña Ana María y doña Pamela Soledad Orellana Yévenes, una pensión equivalente a un 50% de un ingreso mínimo mensual de la Región Metropolitana de Santiago.
