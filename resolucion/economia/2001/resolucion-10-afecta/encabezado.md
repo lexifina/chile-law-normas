@@ -1,0 +1,4 @@
+FACULTA A PERSONAS QUE INDICA PARA VISAR RESOLUCIONES QUE SEÑALA
+Núm. 10 afecta.- Santiago, 23 de abril de 2001.- Visto: Las facultades que me confieren los artículos 5º y 43 de la ley Nº 18.575, y lo dispuesto en el artículo 13 y 21 de la ley Nº 19.702 y en la resolución Nº 55, de 1992, de la Contraloría General de la República.
+Considerando: Que el inciso segundo del artículo 13 de la ley Nº 19.702 dispone que "los decretos o resoluciones que aprueben la contratación de personas naturales a honorarios cualquiera que sea el ítem de imputación, deberán contar con visación del Ministerio correspondiente, para lo cual se acompañará un certificado emanado del órgano o servicio respectivo en que conste que el monto comprometido se ajusta a la disponibilidad presupuestaria y, en su caso, a la autorización otorgada en la presente ley."
+R e s u e l v o:
