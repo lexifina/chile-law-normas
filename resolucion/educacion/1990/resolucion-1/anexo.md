@@ -1,0 +1,4 @@
+Cursa con alcance resolución No. 1 de 1990, del Consejo Superior de Educación
+N° 30.134.- Santiago, 29 de Octubre de 1990. Esta Contraloría General ha dado curso al documento del rubro, en el entendido que la designación de don José Joaquín Brunner Ried, como Vicepresidente del Consejo Superior de Educación se dispone por dos años, de acuerdo a lo establecido en el artículo 32° de la Ley No. 18.962. Por otra parte, cabe hacer presente que de acuerdo al certificado de nacimiento que se acompaña, el nombre correcto de la persona que se designa, como Secretario Ejecutivo del Organismo antes citado, es María Josefina Lemaitre del Campo y no como se indica en el texto de la resolución en estudio.
+Saluda atentamente a Ud.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Presidente del Consejo Superior de Educación Presente
