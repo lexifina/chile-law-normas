@@ -1,0 +1,2 @@
+Artículo 1° - Desde la fecha de vigencia de esta ley, quedarán derogadas las disposiciones relativas a las Juntas de Auxilio Escolar contenidas en el DFL. N° 191, de 27 de Julio de 1953.
+No obstante, mientras se aprueba el Reglamento General de esta ley y se constituyen las Juntas Nacional, Provinciales y Locales de acuerdo con lo que la presente ley dispone, las Juntas actualmente en funciones continuarán desempeñando sus labores conforme a las normas legales y reglamentarias del DFL. N° 191.
