@@ -352,9 +352,10 @@ d) Presentación del proyecto de mejoramiento, con su presupuesto respectivo, vi
 e) Documento que acredite que a lo menos el 80% de los copropietarios se encuentran al día en el pago de los gastos comunes.
 f) Documento que acredite que a lo menos el 80% de los copropietarios se encuentran al día en el pago de sus dividendos hipotecarios, entendiéndose para estos efectos que están al día cuando no tengan más de 3 dividendos impagos.
 g) Acta de la asamblea de copropietarios en que conste:
-1. La representación del administrador del condominio o del presidente del comité de administración. Si no se ha elegido el comité, se deberá proceder a su nombramiento en esta asamblea. 2. La voluntad de participar en el Programa. 3. El compromiso genérico de aporte al mismo.
+1. La representación del administrador del condominio o del presidente del comité de administración. Si no se ha elegido el comité, se deberá proceder a su nombramiento en esta asamblea.
+2. La voluntad de participar en el Programa. 3. El compromiso genérico de aporte al mismo.
 h) Reglamento de Copropiedad reducido a escritura pública, inscrito en el Registro de Hipotecas y Gravámenes del Conservador de Bienes Raíces, debidamente protocolizado en Notaría.
-i) Certificado vigente de aprobación con sello verde de la inspección periódica de las instalaciones de gas, otorgado por un inspector autorizado por la Superintendencia de Electricidad y Combustibles.
+i) ELIMINADA
 5.- Los montos de los aportes definidos en las letras b) y c), del número 4 anterior, se calcularán en base al valor total de la obra según el valor referencial del metro cuadrado de construcción de equipamiento a que se refiere el número 6 siguiente.
 6.- Anualmente, el Serviu correspondiente confeccionará una tabla donde se señalarán los valores referenciales de costos por metro cuadrado de construcción de obras de mejoramiento de condominios, tales como reparación de techumbres, pinturas, instalaciones eléctricas, reparación de instalaciones sanitarias y de gas, pavimentos exteriores y cierros exteriores, entre otras. Esta tabla deberá estar a disposición de los interesados en postular a estas obras de mejoramiento, en la Secretaría Regional Ministerial de Vivienda y Urbanismo, en el Serviu y en el Municipio respectivo.
 7.- La Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva, informará técnicamente los proyectos que se postulen, luego de lo cual éstos se priorizarán por la Comisión Calificadora Regional, a que se refiere el artículo 8º del D.S. Nº 127, (V. y U.), de 1998.
@@ -368,18 +369,18 @@ La priorización de proyectos deberá efectuarse teniendo en consideración los 
 eléctrico, filtraciones,
 instalaciones privadas que dañan
 a terceros).
-7.1.3. Seguridad del condominio : 9 Puntos
+7.1.3. Seguridad del condominio: 9 Puntos
 (cierro, iluminación, etc.)
-7.1.4. Mejoramiento condominio : 6 Puntos
+7.1.4. Mejoramiento condominio: 6 Puntos
 (pintura, etc.)
 7.2. Condición Socio-Económica Condominio
 7.2.1. Población Viviendas Básicas y
-Progresivas : 27 Puntos
-7.2.2. Otro tipo de Viviendas Sociales : 20 Puntos
+Progresivas: 27 Puntos
+7.2.2. Otro tipo de Viviendas Sociales: 20 Puntos
 7.3. Aporte
 El puntaje del aporte se calculará en forma lineal, correspondiendo 0 punto en el caso de aporte mínimo a que se refiere la letra b) del número 4, y 9 puntos por el aporte que exceda dicho número siempre que éste alcance al 50% sobre el aporte mínimo obligatorio. Sobre este 50% no habrá puntaje.
 Ejemplo:
-Aporte Viviendas Básicas y Progresivas : 20% = 0 Punto
+Aporte Viviendas Básicas y Progresivas: 20% = 0 Punto
 : 30% = 9 Puntos
 Aporte otras Viviendas Sociales : 30% = 0 Punto
 : 45% = 9 Puntos
@@ -396,8 +397,10 @@ Hasta 0,1 U.F./vivienda = 27 Puntos.
 Aquellos proyectos que no resulten seleccionados, podrán repostular en el llamado siguiente, obteniendo 10 puntos por cada vez que se presenten.
 7.7. Cumplimiento del pago de la deuda de la vivienda
 El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
-100% de deudores al día en su deuda: 15% incremento puntaje.
-80% de deudores al día en su deuda: 0% incremento puntaje.
+100% de deudores al día en su deuda: 15% incremento
+puntaje.
+80% de deudores al día en su deuda : 0% incremento
+puntaje.
 8.- Los proyectos que no resulten seleccionados quedarán en lista de espera, pudiendo cada Secretaría Regional Ministerial de Vivienda y Urbanismo conformar un Banco de Proyectos, convenientemente priorizados, los que podrán concursar en los años siguientes, obteniendo el correspondiente puntaje por antigüedad.
 9.- Si un condominio que ha sido favorecido con el beneficio de este Programa, postula un nuevo proyecto, al puntaje obtenido en esta nueva postulación se les restarán 20 puntos.
 10.- Para la materialización de los proyectos se deberá suscribir un convenio entre el Serviu y la Municipalidad correspondiente, con anterioridad a la fecha del llamado a propuesta para su ejecución. En esta oportunidad, se deberá contar, cuando proceda, con permiso de la Dirección de Obras Municipales.
@@ -415,11 +418,6 @@ Si los Municipios o los beneficiarios no enteran el aporte a que se han comprome
 14.- A la Formalización del Reglamento de Copropiedad le será aplicable lo dispuesto en el inciso primero del número 7, los números 8, 9, 10 y 11 de la presente resolución. Los proyectos postulados se priorizarán en un plazo máximo de 15 días corridos teniendo en consideración los parámetros de selección descritos en los números 7.2, 7.3, y 7.6 y obteniendo los puntajes que en dichos puntos se indican. Además, a esta postulación se le asignarán 54 puntos adicionales.
 Si un condominio ha postulado a la Formalización del Reglamento de Copropiedad y ha resultado favorecido con este beneficio y con posterioridad a ello postula un Proyecto de Mejoramiento, al puntaje obtenido en esta última postulación no se le restará los 20 puntos que establece el número 9 precedente.
 Cuando al postular un Proyecto de Mejoramiento no pueda acreditarse el requisito exigido en la letra h) del número 4, será obligatorio postular conjuntamente con el Proyecto de Mejoramiento la Formalización del Reglamento de Copropiedad. A esta postulación conjunta se le otorgará solamente el puntaje obtenido por el Proyecto de Mejoramiento.
-Cuando al postular un Proyecto de Mejoramiento no pueda acreditarse el requisito exigido en la letra i) del número 4, será obligatorio postular primero a la reparación de las instalaciones de gas, y sólo si se cuenta con recursos suficientes, postular conjuntamente al Mejoramiento del Condominio; en caso contrario, repostular en una próxima oportunidad a dicho mejoramiento, cuando se cuente con los recursos para ello.
-A la postulación conjunta indicada en el inciso anterior se le otorgará el puntaje que se detalla a continuación, de acuerdo a la categoría en que se encuentre la instalación de gas, la que será definida por la Superintendencia de Electricidad y Combustibles luego de su inspección técnica:
-1.- Estado Crítico: Si es de inmediato corte, 15 puntos.
-2.- Deficiencias Mayores: Si puede esperar con medidas de mitigación, 13 puntos.
-3.- Deficiencias Menores: Si permite una reparación en breve plazo, 10 puntos.
-Al puntaje descrito en el inciso anterior se le deberá agregar el que corresponda por Tipo de Obra de mejoramiento o seguridad, según lo establecido en el punto 7.1.
+INCISOS SUPRIMIDOS
 15.- El período se postulación para el año 1998 se cerrará el 5 de marzo de 1999.
 16.- Deróganse las resoluciones exentas Nº 3.002 y Nº 3.293, ambas de Vivienda y Urbanismo, de 1998.
