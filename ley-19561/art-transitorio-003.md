@@ -1,0 +1,1 @@
+Artículo 3º.- Ningún terreno que haya gozado de los beneficios de la bonificación por forestación durante el período de vigencia del anterior decreto ley Nº701, de 1974, podrá acceder nuevamente a beneficios por este concepto.
