@@ -1,0 +1,3 @@
+COMPLEMENTA NORMAS TECNICAS ADMINISTRATIVAS PARA LA APLICACION DEL ARANCEL DEL REGIMEN DE PRESTACIONES DE SALUD DE LA LEY No. 18.469, EN LA MODALIDAD INSTITUCIONAL
+Núm. 490 exenta.- Santiago, 27 de Marzo de 1986.- Visto: Lo establecido ea la Ley No. 18.469; en la letra b) del artículo 4° y en el inciso segundo del artículo 6°, del decreto Ley No. 2.763, de 1979: lo dispuesto en la resolución No. 1.716 de Diciembre de 1985, del Ministerio de Salud y Ministerio de Economía, Fomento y Reconstrucción, que aprobó el Arancel del Régimen de Prestaciones de Salud; resolución exenta No. 62, de 20 de Enero de 1986, del Ministerio de Salud y la resolución exenta No. 441, de 20 de Marzo de 1986, también de este Ministerio, dicto la siguiente:
+Resolución:
