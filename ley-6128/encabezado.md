@@ -1,0 +1,2 @@
+SUSPENDE, HASTA LA FECHA QUE SE INDICA, LOS EFECTOS DEL ART. 6.o DE LA LEY N.o 5,992, QUE CREA LA PROVIDENCIA DE MALLECO Y EL DEPARTAMENTO DE NACIMIENTO Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
