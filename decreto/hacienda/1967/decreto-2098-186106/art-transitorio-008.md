@@ -1,0 +1,1 @@
+Art. 8.- Derógase la resolución de la Superintendencia de Compañías de Seguros, Sociedades Anónimas y Bolsas de Comercio Nº 24 de 3 de Noviembre de 1947 y el decreto del Ministerio del Trabajo número 596, de 30 de Junio de 1937.
