@@ -1,0 +1,1 @@
+Artículo K.- Para financiar el reajuste que de conformidad a lo establecido en la presente ley corresponderá a los empleados y obreros de la Empresa Municipal de Desagües de Valparaíso y Viña del Mar, se podrá aplicar el 20% de los recursos del artículo 20 de la ley número 17.235, a que se refiere el artículo 16 de la ley N.o 17.416.
