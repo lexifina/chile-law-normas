@@ -1,0 +1,1 @@
+Por resolución Nº 419, de 19 de febrero de 2002, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 200106036, presentada por PATRICIO EUGENIO HUENCHULLANCA HUISCA, para un centro de cultivo ubicado en estero Yaldad, X Región.
