@@ -43,11 +43,10 @@ a) Servicios desde y hacia San Felipe:
 Acceso: Ruta 60 Ch, San Rafael, Av. Argentina
 Poniente, Av. Argentina, Membrillar
 hasta el recinto.
-Salida: Desde el recinto continúa por
-Membrillar, O'Higgins, Av.
-Independencia, Av. Argentina, Av.
-Argentina Poniente, San Rafael, Ruta 60
-Ch.
+Salida: Desde el recinto continúa por Membrillar, RES 63 EXENTA
+Esmeralda, Av. Santa Teresa de Los Andes, TRANSPORTES
+Av. Argentina Poniente, San Rafael,
+Ruta 60 Ch.
 b) Servicios desde y hacia el sector oriente de la comuna de Los Andes:
 Acceso: Ruta 60 Ch, General Del Canto, Av.
 Argentina Oriente, Av. Argentina,
@@ -58,6 +57,9 @@ Independencia, General Del Canto, Ruta
 60 Ch.
 c) Servicios desde y hacia San Esteban (continúen o no hacia San Felipe):
 Acceso: Puente David García, Av. Hermanos Clark,
+Av. Argentina, Membrillar hasta el
+Recinto; o bien, Puente David García,
+Av. Argentina, Av. Carlos Díaz,
 Av. Argentina, Membrillar hasta el
 recinto.
 Salida: Desde el recinto continúa por
@@ -73,7 +75,7 @@ Salida: Desde el recinto continúa por Esmeralda,
 Av. Santa Teresa de Los Andes, Av.
 Argentina Poniente, San Rafael, Ruta 60
 Ch.
-b) Servicios desde y hacia Rinconada:
+b) Servicios desde y hacia Rinconada (continúen o no hacia San Felipe):
 Acceso: Camino Los Villares, Esmeralda Poniente,
 Balmaceda, Rodríguez, Av. Santa Teresa
 de Los Andes, Av. Argentina, Rancagua,
@@ -94,15 +96,19 @@ Rancagua, Esmeralda hasta el recinto.
 Salida: Desde el recinto continúa por Esmeralda,
 Santa Rosa, O'Higgins, Av.
 Independencia, General Del Canto, Ruta
-60 Ch.
+60 Ch; o bien, desde el recinto continúa
+por Esmeralda, Papudo, Av. Argentina,
+Av. Argentina Oriente, Ruta 60 Ch.
 e) Servicios desde y hacia San Esteban (continúen o no hacia San Felipe):
 Acceso: Puente David García, Av. Hermanos Clark,
 Av. Argentina, Rancagua, Esmeralda hasta
-el recinto.
-Salida: Desde el recinto continúa por Esmeralda,
-Santa Rosa, O'Higgins, Av.
-Independencia, Av. Argentina, Av.
-Hermanos Clark, Puente David García.
+el recinto; o bien, Puente David García,
+Hermanos Clark, Av. Argentina, Carlos
+Díaz, Av. Argentina, Rancagua, Esmeralda
+hasta el recinto.
+Salida: desde el recinto continúa por Esmeralda,
+Papudo, Av. Argentina, Av. Hermanos
+Clark, Puente David García.
 4º Fíjanse al interior de la zona urbana de la comuna de Los Andes, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural, para ingresar y salir del recinto ubicado en calle Elías Foncea S/Nº esquina de Raúl Vargas de Los Andes:
 a) Servicios desde y hacia San Felipe:
 Acceso: Ruta 60 Ch, San Rafael, Av. Argentina
@@ -156,8 +162,8 @@ f) Servicios desde y hacia el sector de San Vicente:
 Av. Pascual Baburizza, Av. Independencia, Av. Argentina, Membrillar, Av. Chacabuco, Av. Pascual Baburizza.
 g) Servicios desde y hacia el sector oriente de la comuna de Los Andes:
 Ruta 60 Ch, General Del Canto, Av. Argentina Oriente, Av. Argentina, Membrillar, O'Higgins, Av. Independencia, General Del Canto, Ruta 60 Ch.
-h) Servicios desde y hacia la comuna de San Esteban:
-Puente David García, Av. Hermanos Clark, Av. Argentina, Rancagua, Esmeralda, Santa Rosa, O'Higgins, Av. Independencia, Av. Argentina, Av. Hermanos Clark, Puente David García.
+h) Servicios desde y hacia la comuna de San Esteban (continúen o no hacia San Felipe)
+Puente David García, Av. Hermanos Clark, Av. Argentina, Rancagua, Esmeralda, Papudo, Av. Argentina, Av. Hermanos Clark, Puente David García; o bien, Puente David García, Av. Hermanos Clark, Av. Argentina, Carlos Díaz, Av. Argentina, Rancagua, Esmeralda, Papudo, Av. Argentina, Av. Hermanos Clark, Puente David García.
 i) Servicios desde y hacia la comuna de Rinconada: (continúen o no hacia San Felipe)
 Camino Los Villares, Esmeralda Poniente, Balmaceda, Rodríguez, Av. Santa Teresa de los Andes, Av. Argentina, Rancagua, Esmeralda, Esmeralda Poniente, Camino Los Villares.
 6º Fíjanse al interior de la zona urbana de la comuna de Los Andes, los siguientes trazados que deberán utilizar TRANSPORTES los servicios de locomoción colectiva rural, para ingresar N° 1, c) o salir del recinto ubicado en Av. Argentina Nº131 de Los Andes:
