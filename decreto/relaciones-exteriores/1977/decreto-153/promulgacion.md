@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile a los once días del mes de marzo de mil novecientos setenta y siete. - AUGUSTO PINOCHET UGARTE. - Enrique Valdés.
