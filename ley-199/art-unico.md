@@ -1,0 +1,1 @@
+Artículo único. Concédese por gracia a doña Catalina Candia, viuda de Muñoz, la pension de montepío que le correspondería si su marido, el teniente don Jacinto Muñoz, hubiera obtenido el permiso necesario para contraer matrimonio.
