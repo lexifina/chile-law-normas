@@ -1,5 +1,0 @@
-Por resolución No. 692 de 09 de Julio de 1987 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Karlheina Horst Berthold Laage Hidalgo, R.U.T. No. 3.574.849-0, domiciliadoen J.J. Latorre s/n, Puerto Chacabuco, XI Región, para instalar y operar un establecimiento de cultivo de alga Gracilaria, en un sector de Estero Barros, Isla Benjamín, Comuna y Provincia de Aysén, XI Región, en un área de 142.45i m2. de fondo de mar, cuyas coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el SERNAP con el No. Ordinal 582:
-Vértice NW. Lat. 44 °40'06,00" S; Lat. 73°58'03,00" W., Vértice NE. Lat. 44°40'10,00" S. Long. 73°58'40,00" W.;
-Vértice SW. Lat. 44°40'22,00" S. Long. 73°59'14,00" W.;
-Vértice SE. Lat. 44°40'27,00" S. Long. 73°59'09,00" W.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
