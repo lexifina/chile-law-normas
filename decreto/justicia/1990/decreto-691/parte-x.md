@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para la Promoción de la Educación y la Cultura", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 02 de agosto de 1989 y 09 de marzo de 1990, otorgadas ante el Notario Público de Santiago, don Enrique Morgan Torres.
