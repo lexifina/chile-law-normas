@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto el decreto exento Nº 947, de 26 de mayo de 2003, del Ministerio del Interior que autorizaba la circulación del vehículo del Servicio Agrícola y Ganadero IX Región, Placa Patente UP-2635-4, en días sábados en la tarde, domingos y festivos, exento de usar el disco distintivo que señala el artículo 3º del decreto ley Nº 799, de 1974.
