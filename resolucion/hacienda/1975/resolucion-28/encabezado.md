@@ -1,0 +1,6 @@
+AUTORIZA A LA SOCIEDAD ANONIMA EXTRANJERA DENOMINADA "FIRST NATIONAL CITY BANK" PARA ESTABLECER SUCURSAL EN CHILE
+Núm. 28.- Santiago, 15 de Diciembre de 1975.- Vistos:
+1º.- La solicitud presentada por don Tomás Muller Sproat, en calidad de agente oficioso de la sociedad anónima extranjera denominada First National City Bank y ratificada por el mismo señor Muller en su calidad de mandatario autorizado de la misma sociedad, en las que pide se autorice a su representada para establecer una sucursal en el territorio de la República, asignándole un capital equivalente a la conversión a moneda nacional de US$ 4.000.000.
+2º.- Que el referido Banco ha celebrado con el Estado de Chile un contrato de inversión extranjera, que consta de la escritura pública de doce de Diciembre de 1975, ante el notario de Hacienda de este departamento, don Alfredo Astaburuaga Gálvez, en el cual ha obtenido la autorización legal para invertir en Chile la suma de cuatro millones de dólares, moneda de los Estados Unidos de América, para la sucursal a que se refiere el punto 1º;
+Y conforme a lo preceptuado por los artículos 29 y 30 de la Ley General de Bancos, DFL. Nº 252, de 1960; el DL. Nº 600, de 1974; el inciso 3º del artículo 427 del Código de Comercio, y en los artículos 122 y siguientes del DFL. Nº 251, de 1931, y 47 y siguientes del Reglamento de Sociedades Anónimas,
+Resuelvo:
