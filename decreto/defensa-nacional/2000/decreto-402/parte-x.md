@@ -1,0 +1,1 @@
+Nómbrase, a contar desde el 1 de agosto de 2000, Director de la Dirección de Previsión de Carabineros de Chile (grado 3), de la EUS, al señor Coronel (R) de Carabineros don Lionel Nicomedes Acuña Faúndez (RUN Nº 4.470.072-7), quien por razones impostergables de buen servicio, asumirá de inmediato sus funciones en la fecha indicada.
