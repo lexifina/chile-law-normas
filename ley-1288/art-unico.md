@@ -1,0 +1,1 @@
+ARTICULO UNICO. Apruébase el mayor gasto de $ 6,940.86 en que se excedieron los ítems 19, 22 i 34 de la partida 57 del Presupuesto de Instruccion Pública vijente en 1896, mayor gasto que se dedujo del ítem 16, partida 57 del mismo presupuesto.
