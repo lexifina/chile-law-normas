@@ -1,0 +1,3 @@
+Amnistía Roberto Figueroa Vilches, por doble inscripción electoral
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
