@@ -1,0 +1,1 @@
+Deróganse los decretos N°s. 2055, de 1922, 5815, de 1940, 1998, de 1965 y 773, de 1972, todos del Ministerio del Interior, publicados en la Diarios Oficiales de 30 de agosto de 1922, 04 de diciembre de 1940, 10 de enero de 1966 y 15 de junio de 1972, respectivamente, y sus modificaciones posteriores.
