@@ -1,0 +1,109 @@
+1342 LA GRANJA : MUJERES : La Granja,
+117.
+TOTAL : 117 MESAS.
+1365 LA PINTANA : VARONES : La Pintana,
+102.
+TOTAL : 102 MESAS.
+1372 LA PINTANA : MUJERES : La Pintana,
+108.
+TOTAL : 108 MESAS.
+1343 SAN RAMON : VARONES : San Ramón, 97.
+TOTAL : 97 MESAS.
+1373 SAN RAMON : MUJERES : San Ramón, 102.
+TOTAL : 102 MESAS.
+1344 ESTACION LO ESPEJO : VARONES : Estación Lo
+Espejo, 55.
+MUJERES : Estación Lo
+Espejo, 59.
+TOTAL : 114 MESAS.
+1345 PEDRO AGUIRRE : VARONES : Pedro Aguirre
+CERDA Cerda Norte,
+57;
+Pedro Aguirre
+Cerda Sur, 83.
+TOTAL : 140 MESAS.
+1346 PEDRO AGUIRRE : MUJERES : Pedro Aguirre
+CERDA Cerda Norte,
+63;
+Pedro Aguirre
+Cerda Sur, 94.
+TOTAL : 157 MESAS.
+1374 LO VALLEDOR : VARONES : Lo Valledor,
+73.
+MUJERES : Lo Valledor,
+77.
+TOTAL : 150 MESAS.
+1347 SAN MIGUEL : VARONES : San Miguel,
+94.
+TOTAL : 94 MESAS.
+1348 SAN MIGUEL : MUJERES : San Miguel,
+109.
+TOTAL : 109 MESAS.
+1366 SAN JOAQUIN : VARONES : San Joaquín,
+111.
+TOTAL : 111 MESAS.
+1367 SAN JOAQUIN : MUJERES : San Joaquín,
+123.
+TOTAL : 123 MESAS.
+1349 PUENTE ALTO : VARONES : Puente Alto,
+173.
+TOTAL : 173 MESAS.
+1350 PUENTE ALTO : MUJERES : Puente Alto,
+187.
+TOTAL : 187 MESAS.
+1377 SAN JOSE DE MAIPO : VARONES : San José de
+Maipo, 14;
+Pirque, 13.
+: MUJERES : San José de
+Maipo, 13;
+Pirque, 12.
+TOTAL : 52 MESAS.
+1351 SAN BERNARDO : VARONES : San Bernardo,
+179; Calera de
+Tango, 12.
+TOTAL : 191 MESAS.
+1352 SAN BERNARDO : MUJERES : San Bernardo,
+179; Calera de
+Tango, 12.
+TOTAL : 191 MESAS.
+1353 BUIN : VARONES : Buin, 49;
+Paine, 31;
+Champa, 9.
+MUJERES : Buin, 49;
+Paine, 29;
+Champa, 8.
+MIXTA : Champa, 1.
+TOTAL : 176 MESAS.
+1354 TALAGANTE : VARONES : Talagante, 43;
+El Monte, 22;
+Isla de Maipo,
+19.
+MUJERES : Talagante, 43;
+El Monte, 22;
+Isla de Maipo,
+19.
+TOTAL : 168 MESAS.
+1355 PEÑAFLOR : VARONES : Peñaflor, 68.
+MUJERES : Peñaflor, 71.
+MIXTA : Peñaflor, 1.
+TOTAL : 140 MESAS.
+1356 MELIPILLA : VARONES : Melipilla, 79;
+Alhué, 5; San
+Pedro, 9;
+María Pinto,
+9.
+TOTAL : 102 MESAS.
+1375 MELIPILLA : MUJERES : Melipilla, 77;
+Alhué, 4; San
+Pedro, 7;
+María Pinto,
+8.
+TOTAL : 96 MESAS.
+1357 CURACAVI : VARONES : Curacaví, 20.
+MUJERES : Curacaví, 19.
+TOTAL : 39 MESAS.
+1358 MACUL : VARONES : Macul, 115.
+TOTAL : 115 MESAS.
+1359 MACUL : MUJERES : Macul, 130.
+TOTAL : 130 MESAS.
+TOTAL : 77 COLEGIOS.
