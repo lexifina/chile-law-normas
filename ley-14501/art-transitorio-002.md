@@ -1,0 +1,1 @@
+Artículo 2.o.- Para los efectos de la presente ley se autoriza al Presidente de la República para suspender total o parcialmente lo dispuesto en el artículo 34.o de la Ley Orgánica de Presupuestos, aprobada por DFL. N.o 47, de Diciembre de 1950.
