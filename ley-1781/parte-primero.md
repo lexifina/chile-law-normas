@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Se autoriza al Presidente de la República para que invierta hasta la suma de doscientos once mil trescientos cuarenta i dos pesos ($ 211 342), en atender a los gastos que orijine durante un mes el continjente de conscriptos, cuyo período de instruccion ha sido prorrogado hasta el 30 de Noviembre de 1905.
