@@ -1,0 +1,2 @@
+Por tanto, publíquese y llévese a efecto en todas sus partes como ley de la República.
+Santiago, siete de Noviembre de mil novecientos veintinueve.- Carlos Ibáñez C.- Luis Carvajal L.
