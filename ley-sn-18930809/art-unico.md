@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de dieciséis mil ciento setenta y tres pesos cincuenta centavos en la colocación de dos hilos telegráficos entre Curicó y Parral y de uno entre Cauquenes y Tomé.
