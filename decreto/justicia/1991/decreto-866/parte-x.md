@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Grupo Arte de Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de diciembre de 1990 y 09 de julio de 1991, otorgadas ante el Notario Público de Río Negro, doña María Lidia Díaz Díaz.
