@@ -27,7 +27,7 @@ Sin perjuicio de lo anterior, se podrán emplear para certificar los productos e
 Ensayos por lote".
 14.- En el artículo 58 reemplázase el punto 58.1.1 por el siguiente, pasando a signarse los actuales puntos "58.1.1" y "58.1.2" como "58.1.2" y "58.1.3", respectivamente, y sustituyéndose en este último el guarismo "58.1.1" que contiene por "58.1.2":
 58.1.1 Si el solicitante no opta voluntariamente por ninguno de los sistemas del punto 53.1 y 53.2 del presente reglamento, se procederá de la siguiente manera:
-a) El Ensayo de Tipo será efectuado por un Organismo de Certificación autorizado por SEC, quien realizará para cada solicitante y sobre una muestra unitaria los ensayos que contempla el protocolo reducido aprobado por SEC para este Sistema de Certificación, extractados de las normas o especificaciones técnicas establecidas por el Ministerio.
+a) El Ensayo de Tipo será efectuado por un Organismo de Certificación autorizado por SEC, quien realizará para cada solicitante y sobre una muestra unitaria los el protocolo reducido aprobado por SEC para este Sistema de Certificación, extractados de las normas o especificaciones técnicas establecidas por el Ministerio.
 b) El solicitante que cuente con la Certificación de tipo, deberá enviar a SEC, por cada nuevo lote o por la producción mensual, una Declaración Jurada que establezca que se trata del mismo producto al cual se efectuó el Ensayo de Tipo, acompañada del Informe de Importación o del documento que corresponda.
 Las unidades de cada lote o de la producción mensual, deberán ser debidamente marcadas por el importador o fabricante, de manera que en el Control de Comercio puedan ser identificadas. En la Declaración Jurada deberá quedar claramente establecido que se trata del mismo producto ensayado, desde el punto de vista de características de funcionamiento, diseño y materiales de construcción.
 c) SEC podrá efectuar un control selectivo de los productos eléctricos que se certifiquen bajo este sistema. Para tal efecto podrá disponer que se realicen ciertas pruebas o ensayos. El control selectivo se realizará teniendo en cuenta las siguientes directrices:
@@ -57,3 +57,4 @@ d) En el punto 58.5.2 "58.1.2" por "58.1.3".
 25.- En el artículo 69 agréganse los puntos 69.17 y 69.18 siguientes:
 "69.17 Declarar que un producto es idéntico al tipo certificado sin corresponder ello a la verdad".
 "69.18 No marcar en forma adecuada los nuevos lotes o partidas de fabricación mensuales, como se establece en el párrafo segundo de la letra b) del punto 58.1.1. del artículo 58".
+NOTA: El N°2 de la Resolución N°715 exenta, reemplaza los protocolos reducidos que señala esta letra, para los efectos de certificación de los artefactos de uso doméstico que indica.
