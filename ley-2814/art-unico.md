@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la suma de setecientos mil pesos ($ 700,000) en las reparaciones del emplantillado de la canalizacion del Mapocho i en la terminacion de las defensas provisorias de Santiago, al oriente i al poniente de dicha canalizacion.
