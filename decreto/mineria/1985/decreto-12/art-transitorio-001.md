@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO.- La Comisión Chilena de Energía Nuclear podrá delegar en el Ministerio de Salud Pública la facultad de autorizar el transporte de sustancias radiactivas que se vayan a utilizar para fines médicos, de investigación o industriales.
