@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA A INSTITUTO FORESTAL-INFOR
+Núm. 498.- Santiago, 28 de octubre de 1991.- Vistos: Artículos 1° y 3° del D.L. N° 799 de 1974, modificado por el DFL. N° 12-2.345 de 1979, del Ministerio del Interior; Circular N° 9.277 de 1975 y Resoluciones N°s. 600 de 1977 y 1050 de 1980, todas de la Contraloría General de la República, lo solicitado por la Corporación de Fomento de la Producción, en su Oficio Ord. N° 08627 de 1991 y antecedentes que se acompañan.
+Considerando: Que, el Instituto Forestal-INFOR, filial de la Corporación de Fomento de la Producción, ha solicitado autorización para que tres vehículos de su propiedad puedan circular durante los días sábados en la tarde, domingos y festivos; en las regiones del Bío-Bío y la Araucanía, en cumplimiento del Proyecto Inventario y Manejo Forestal de Bosques Nativos y Renovables en el Area Andina de las regiones antes citadas.
+Decreto:
