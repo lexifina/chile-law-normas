@@ -1,0 +1,1 @@
+Artículo 16º: En el caso de aquellos usuarios que soliciten la exención, conforme lo establece el artículo 4º de esta Ordenanza, no procederá la aplicación de multas ni reajustes, en el tiempo que medie entre la presentación de su solicitud y la respuesta por la Municipalidad, cuando el puntaje CAS II, obtenido en el caso particular, no exceda los 580 puntos.

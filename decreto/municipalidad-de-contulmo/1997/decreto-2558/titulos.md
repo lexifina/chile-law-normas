@@ -1,0 +1,1 @@
+1.- Apruébase la siguiente Ordenanza Municipal que regula el Cobro de Servicio de Aseo y Extracción de Basuras. ORDENANZA MUNICIPAL PARA DETERMINAR TARIFA DE ASEO, SUS EXENCIONES Y REBAJAS PARA EL AÑO 1998

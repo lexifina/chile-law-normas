@@ -1,0 +1,1 @@
+Artículo 5º: Para hacer efectiva la exención referida en el artículo 3º de esta Ordenanza, los usuarios deberán presentar una solicitud al Departamento de Administración y Finanzas, la que verificará el cumplimiento de los requisitos e informará al Alcalde para su Resolución.
