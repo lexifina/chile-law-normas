@@ -1,0 +1,2 @@
+Artículo 13: Para conceder un préstamo, el Consejo Administrativo deberá considerar, especialmente, las posibilidades de recuperación de los dineros prestados. Además será requisito indispensable la constitución de la garantía de dos codeudores solidarios, que sean afiliados al Servicio de Bienestar, y su solvencia será calificada por dicho Consejo Administrativo.
+Para solicitar cualquier préstamo el afiliado deberá tener por lo menos tres meses de afiliación ininterrumpida al Servicio.

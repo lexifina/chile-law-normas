@@ -1,0 +1,1 @@
+Artículo 8º: El Servicio de Bienestar podrá otorgar beneficios de carácter médico y odontológico a sus afiliados y causantes de asignación familiar, en la medida que sus recursos lo permitan, por las prestaciones establecidas en el artículo 15º del Reglamento General.

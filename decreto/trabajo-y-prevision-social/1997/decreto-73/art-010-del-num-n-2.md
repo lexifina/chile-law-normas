@@ -1,0 +1,1 @@
+Artículo 10: Para solicitar los beneficios señalados en las letras a), b), c), d) y e) del artículo 9º, el beneficiario deberá presentar una solicitud de ayuda acompañada del certificado respectivo emitido por la Oficina de Registro Civil e Identificación y/o el establecimiento educacional, según corresponda.
