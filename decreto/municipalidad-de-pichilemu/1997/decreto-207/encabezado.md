@@ -1,0 +1,3 @@
+ORDENA EXPROPIACION QUE INDICA
+Núm. 207.- Pichilemu, 7 de marzo de 1997.- Vistos: La necesidad pública de instalar cámaras de evacuación, elevación y tratamiento de aguas servidas del radio urbano de la ciudad de Pichilemu, declaración de utilidad pública que más adelante se indica y acuerdo del Concejo Municipal de esta comuna de fecha 8 de agosto de 1996 y ratificado en sesión ordinaria de fecha 14 de febrero de 1997, conforme a lo establecido en los Artículos 29 y 58 letra f) de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, Decreto Ley Nº 789 de 1978 y Decreto Municipal Nº 0198 de fecha 28 de febrero de 1997.
+D e c r e t o:
