@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Concédese a don Manuel J. Barrenechea, o a quien sus derechos represente, permiso para construir i esplotar una línea de ferrocarril a vapor de trocha de un metro entre el Puerto de Huanillos i el Salar Grande de Tarapacá.
