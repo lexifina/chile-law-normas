@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación de Ayuda y Protección al Perro Maltratado'', que podrá usar el nombre ''Fundación Mican'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de marzo, 13 de septiembre y 10 de noviembre de 2004, otorgadas en la Notaría Pública de Santiago, de don Humberto Quezada Moreno.
