@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a Don Gonzalo Daniel Martner Fanta en el cargo de Subsecretario de Desarrollo Regional y Administrativo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
