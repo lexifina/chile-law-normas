@@ -1,0 +1,1 @@
+1.- Autorízase a Productos del Mar Ventisqueros S.A., RUT 96.545.040-8, domicilio en Seminario 110, Puerto Montt, para incorporar el cultivo del grupo de especies Salmónidos, en el establecimiento concesionado según resolución (M) 1.349, de 31 de mayo de 1999, en el lugar denominado Caleta Telele, estero Comau, comuna de Chaitén, provincia de Palena, X Región de Los Lagos.
