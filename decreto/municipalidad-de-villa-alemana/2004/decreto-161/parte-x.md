@@ -1,0 +1,1 @@
+Derógase la letra d) del Nº 16 del artículo 5 de los "Derechos relativos a permisos de construcciones e instalaciones en bien nacional de uso público, postes de alumbrado público, postes telefónicos y otros", de la ordenanza sobre Derechos Municipales por Permisos, Concesiones y Servicios, vigente para el año 2004.
