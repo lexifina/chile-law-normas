@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto supremo Nº179, de 1996, del Ministerio del Trabajo y Previsión Social, que aprobó el Reglamento particular del Servicio de Bienestar del Fondo Nacional de Salud, en la forma que a continuación se indica:
+Agrégase al artículo 11º bis, el siguiente inciso 2º: ''Podrá, además, administrar colonias, casas de huéspedes u otras instalaciones que le sean asignadas para el uso de sus beneficiarios, quedando expresamente excluida de dicha facultad la de contratar personal, que corresponderá a la respectiva institución''.
