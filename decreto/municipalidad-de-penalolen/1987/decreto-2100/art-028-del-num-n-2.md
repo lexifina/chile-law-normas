@@ -1,0 +1,2 @@
+Artículo 28°.- Corresponderá a los inspectores municipales y a Carabineros de Chile denunciar las infracciones de la presente Ordenanza al Juzgado de Policía Local de Peñalolén.
+El Juzgado al igual que la Dirección de Operaciones (Depto. Inspección) recibirán denuncias directas de ciudadanos que sean afectados por avisos o formas publicitarias y/o propagandísticas ilegales o que representen un peligro a la seguridad de las personas.
