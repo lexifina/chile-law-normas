@@ -1,0 +1,1 @@
+Art. 49.- Las personas que por alguna causa se encuentren infringiendo alguna disposición de la presente Ordenanza, serán notificados debiendo concurrir a normalizar su situación, sin perjuicio de la aplicación de las sanciones contempladas en la presente Ordenanza.
