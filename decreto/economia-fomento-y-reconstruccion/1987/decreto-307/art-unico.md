@@ -1,0 +1,1 @@
+Artículo único.- Para los efectos previstos en el artículo 5° de la ley N° 18.480 serán organismos competentes para emitir Certificados de Origen, el Banco Central de Chile, el Servicio Agrícola y Ganadero, la Corporación Nacional Forestal, el Servicio Nacional de Pesca y la Comisión Chilena del Cobre, según corresponda a la especie de mercancía.
