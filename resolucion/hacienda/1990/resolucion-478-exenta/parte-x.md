@@ -1,0 +1,1 @@
+Desígnase a la Abogado doña Marcela Paz Contreras Illanes, RUT: 8.389.140-8, grado 10° EU. para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la XII Región - Magallanes de la Antártica Chilena.
