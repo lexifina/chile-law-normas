@@ -1,0 +1,10 @@
+MODIFICA DECRETO Nº 397, DE 1970, DE AGRICULTURA. DESAFECTA E INCORPORA RESERVA FORESTAL "HOLANDA" Y PARTE DEL PARQUE NACIONAL "HERNANDO DE MAGALLANES" AL PARQUE NACIONAL "ALBERTO M. DE AGOSTINI", DE LA XII REGION
+Núm. 136.- Santiago, 24 de Abril de 1985.- Vistos: Estos antecedentes: los DS Nºs. 397 de 1970, 262 de 1969 y 80 de 1965, modificado por el DS Nº 252, de 1969, mediante los cuales fueron creados: la Reserva Forestal "Holanda" y los Parques Nacionales de Turismo "Hernando de Magallanes" y "Alberto M. de Agostini", respectivamente, todos por decretos del Ministerio de Agricultura;
+Teniendo presente: Lo informado por la Asesoría Ecológica del Ministerio de Bienes Nacionales en oficios adjuntos, de 1983, por el Ministerio de Agricultura en oficio Nº 797 del mismo año, y por la División de Bienes Nacionales en oficio Nº 1.992 de 1984; en virtud de lo dispuesto en el artículo 21º, del DL Nº 1.939, de 1977.
+Considerando:
+Que de acuerdo a estudios técnicos, los cuales determinaron que la totalidad de la Reserva Forestal "Holanda" presenta características y aptitudes propias de un Parque Nacional, conjuntamente con parte de los terrenos del Parque Nacional de Turismo "Hernando de Magallanes", los cuales son colindantes con el Parque Nacional de Turismo "Alberto M. de Agostini", es necesario conformar una sola unidad de manejo;
+Que existen formaciones vegetales de relativo buen, desarrollo, las que constituyen excelente refugio para especies animales de la zona, manifestándose en densidades y variedad de especies mayor a la de sectores vecinos;
+Que la formación de Ñirre que existe en el lugar, reviste especial importancia, ya que se caracteriza por ser un bosque alto, ubicado en una terraza fluvioglacial, con una fisonomía muy atractiva;
+Que se encuentra en la zona un total de 108 especies de fauna, resultando un lugar hermoso y atrayente para los visitantes; y
+Que, prácticamente la totalidad de los terrenos que conforman las unidades señaladas anteriormente son aptos para la protección de hoyas hidrográficas, la recreación y la preservación de la vida silvestre,
+Decreto:
