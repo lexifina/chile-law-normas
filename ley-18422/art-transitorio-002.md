@@ -1,0 +1,2 @@
+Artículo 2°.- No obstante lo dispuesto en el inciso segundo del artículo 5° bis, las personas que actualmente estén proporcionando u ofreciendo, bajo cualquier forma o denominación, vigilantes privados, a través de ellas o de otras personas naturales o jurídicas, podrán continuar ejerciendo esas actividades hasta por el plazo de noventa días, contado desde la fecha de vigencia de esta ley.
+Durante dicho período no podrán, en ningún caso, aumentar el número de vigilantes privados que tengan a la fecha antes señalada, con el propósito de ofrecer sus servicios a terceros.".
