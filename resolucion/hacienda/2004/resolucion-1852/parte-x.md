@@ -14,7 +14,7 @@ Exportadora
 Ltda.
 77.309.460-8 Ofermax
 Ltda. Harina 1861 16-12-2004
-08.159.091-1 Luis A. Barros
+08.195.091-1 Luis A. Barros AVIS S/N, HACIENDA
 Fritz Ganado Vivo 1860 16-12-2004
 78.622.000-9 Soc. Comercial
 Ecomax Harina 1859 16-12-2004
