@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia de Jesucristo Fundamento Apostólico", con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de junio de 1996 y 26 de mayo de 1997, ambas otorgadas ante el Notario Público de Los Andes, don Fernando Igualt Ansted.
