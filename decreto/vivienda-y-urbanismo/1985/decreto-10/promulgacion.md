@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación de Reglamento de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Luis Salas Romo, Ministro de Vivienda y Urbanismo subrogante.
+Lo que transcribo a US. para su conocimiento.- Dios guarde a US.- Ramón Gutiérrez Henríquez, Subsecretario de Vivienda y Urbanismo, subrogante.
