@@ -1,0 +1,2 @@
+Concédese personalidad jurídica a la corporación denominada Servicio de Bienestar de los Empleados de Kaufmann S. A. Vehículos Motorizados, con domicilio en la ciudad de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas catorce de diciembre de mil novecientos setenta y uno, y veintiuno de junio de mil novecientos setenta y dos, otorgadas ante el Notario de Santiago don Hermán Chadwick Valdés.
