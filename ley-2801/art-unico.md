@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por el Ministro de la Corte de Apelaciones de Santiago don Luis Barriga, a la comision especial de Código de Tribunales de la Cámara de Diputados, concédese a dicho funcionario una remuneracion de diez mil pesos.
