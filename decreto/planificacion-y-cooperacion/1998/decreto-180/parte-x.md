@@ -1,0 +1,2 @@
+1º.- Acéptase, las renuncias voluntarias al cargo de consejeros, de la Corporación Nacional de Desarrollo Indígena (CONADI), presentadas por doña Mylene Valenzuela Reyes y por don Cristián Vives Pérez-Cotapos.
+2º.- Desígnase, a los señores Rodrigo Mario González López, Rut Nº 5.644.295-2, y Hernán Genaro Saavedra Parra, Rut Nº 8.422.532-0, como consejeros de la Corporación Nacional de Desarrollo Indígena (CONADI), para el caso previsto en la letra c) del artículo 41 de la ley Nº 19.253.
