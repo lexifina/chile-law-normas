@@ -1,0 +1,3 @@
+MODIFICA PLAN REGULADOR COMUNAL DE EL QUISCO SECTOR PUNTA DE TRALCA
+Santiago, 15 de Octubre de 1993.- Hoy se decretó lo que sigue:
+Núm. 113.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley N°16.391 y 12 letra i) del D.L. N°1.305, de 1976; el artículo 50 del D.F.L. N°458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; El Ordinario N°887, de 22 de Septiembre de 1993, complementado por Ordinario N°912, de 29 de Septiembre de 1993, ambos de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; los antecedentes que se acompañan; el artículo 32 N°8° y el artículo 35 de la Constitución Política de la República de Chile, Decreto:
