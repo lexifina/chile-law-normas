@@ -1,0 +1,1 @@
+Modifícase el número 3 de la resolución exenta Nº 431/01 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, sustituyéndose en la letra a) la palabra "amarillo" por "morado" y en la letra b) "morado" por "amarillo".
