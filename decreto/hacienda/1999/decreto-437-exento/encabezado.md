@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION Y EXCEPTUA USO DISTINTIVO FISCAL A VEHICULOS DEL SERVICIO DE IMPUESTOS INTERNOS
+Núm. 437 exento.- Santiago, 29 de diciembre de 1999.- Vistos: La resolución Nº 520 de 1996 de la Contraloría General de la República, el D.L. Nº 799 de 1974, el Nº 7 del artículo primero del decreto supremo de Interior Nº 654 de 1994, el oficio Ord. Nº 2.868, de 13 de julio de 1999, del Servicio de Impuestos Internos, y
+Considerando: Que el Director del Servicio de Impuestos Internos ha solicitado la dictación de un decreto que autorice la circulación de vehículos de las distintas Direcciones Regionales sin restricción de horario, los días sábado, domingo y festivos, como asimismo se les excluya de colocar el disco distintivo estatal, por razones inherentes a los cometidos que llevarán a efecto,
+D e c r e t o:
