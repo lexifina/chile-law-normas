@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Más Vida", que podrá usar también el nombre "O.N.G. Más Vida", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2.373, con fecha 9 de julio de 2004, y la escritura pública, de fecha 1 de septiembre de 2004, ambos otorgados en la Notaría Pública de Talca, de don Héctor Manuel Ferrada Escobar.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
