@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Suboficiales Mayores de Carabineros en Retiro Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de marzo de 2000, 03 de mayo y 04 de octubre de 2001, todas otorgadas ante el Notario Público de Osorno, don Oscar Henríquez Marino.
