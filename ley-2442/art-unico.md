@@ -1,0 +1,1 @@
+Artículo único.- Elévase, por gracia, a trescientos pesos ($ 300) anuales la pension de que actualmente disfruta doña Dolores Bueno, v. de García, como hija del servidor de la Independencia don Francisco Bueno.
