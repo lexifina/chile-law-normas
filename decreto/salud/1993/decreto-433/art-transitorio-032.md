@@ -1,0 +1,1 @@
+Artículo 1°.- Lo dispuesto en el artículo 22 de este reglamento no afectará a las personas que a la fecha de su vigencia hayan obtenido autorización para desempeñarse como Auxiliar Paramédico de laboratorio, en conformidad al decreto N° 160 de 1977, del Ministerio de Salud.
