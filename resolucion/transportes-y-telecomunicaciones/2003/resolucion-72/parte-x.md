@@ -1,1 +1,0 @@
-Apruébanse las bases de licitación denominadas "Bases de Licitación Pública Internacional. Adquisición e Instalación de Equipamiento para Pruebas de Emisiones de Vehículos Pesados", las que se adjuntan y forman parte integrante de la presente resolución.
