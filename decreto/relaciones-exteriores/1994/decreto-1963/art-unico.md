@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio sobre la Diversidad Biológica, adoptado el 5 de junio de 1992 en Río de Janeiro, República Federativa de Brasil, cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
