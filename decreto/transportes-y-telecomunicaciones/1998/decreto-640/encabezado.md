@@ -1,0 +1,10 @@
+MODIFICA CONCESION DE SERVICIO PUBLICO TELEFONICO A COMPAÑIA DE TELECOMUNICACIONES DE CHILE S.A.
+Santiago, 26 de noviembre de 1998.- Con esta fecha se ha decretado lo que sigue:
+Núm. 640.- Vistos:
+a) El decreto ley Nº 1.762 de 1977.
+b) La ley Nº 18.168 de 1982, Ley General de Telecomunicaciones.
+c) El artículo 1º de la ley Nº 16.436 de 1966.
+d) El Nº 1 del artículo 3º del párrafo III de la resolución Nº 55 de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución Nº 520, de 1996, ambas de la Contraloría General de la República.
+e) Los decretos supremos Nº 202 de 1982 y Nº 381 de 1996, ambos del Ministerio de Transportes y Telecomunicaciones.
+Considerando: La solicitud de modificación Ingreso Subtel Nº 22.009 del 25.09.98.
+D e c r e t o:
