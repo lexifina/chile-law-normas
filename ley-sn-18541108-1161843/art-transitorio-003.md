@@ -1,0 +1,1 @@
+Art. 3.° Las sociedades que no solicitaren la autorizacion gubernativa dentro del plazo señalado en el art. 1.° de estas disposiciones, serán consideradas como colectivas, i los socios quedarán personal i solidariamente obligados por los contratos i operaciones ulteriores.
