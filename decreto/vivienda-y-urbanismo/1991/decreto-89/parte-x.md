@@ -1,0 +1,3 @@
+1º.- Derógase, el D.S. Nº 44 (V. y U.), de 1990.
+2º.- Establécese que durante la ausencia o impedimento de la Subsecretaria de Vivienda y Urbanismo, será subrogada en primer lugar por don Jaime Arancibia, Secretario Ministerial Metropolitano, grado 3 EUR., y en segundo lugar por el jefe de la División de Política Habitacional, don Ramón Santelices Tello, grado 4 EUR., ambos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, sus Subsecretaría Ministeriales y los Servicios Regionales y Metropolitano de Vivienda y Urbanización.
+3º.- Por razones de buen servicio el presente documento producirá su efecto de inmediato, sin esperar el término de su total tramitación.
