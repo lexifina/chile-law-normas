@@ -1,6 +1,5 @@
 Artículo único:
-Fíjanse los siguientes precios de nudo, sus fórmulas de indexación y las condiciones de aplicación de los mismos, para los suministros de electricidad a que se refiere el número 3 del artículo 90º del DFL Nº 1, de 1982, de Minería, modificado mediante ley 19.940 del 13 de marzo de 2004, que se efectúen desde las subestaciones de generación-transporte que se señalan.
-Estos precios podrán ser aplicados a más tardar dentro del tercer día hábil siguiente a la fecha de publicación de este Decreto. No obstante, los nuevos precios de nudo entrarán en vigencia a contar del 1° de Mayo de 2004, conforme a lo dispuesto en el artículo 103 del D.F.L. N° 1, de 1982 , modificado por la ley antes mencionada.
+Fíjanse los siguientes precios de nudo, sus fórmulas de indexación y las condiciones de aplicación de los mismos, para los suministros de electricidad a que se refiere el número 3 del artículo 90º del DFL Nº 1, de 1982, de Minería, modificado mediante ley 19.940 del 13 de marzo de 2004, que se efectúen desde las subestaciones de generación-transporte que se señalan. Estos precios podrán ser aplicados a más tardar dentro del tercer día hábil siguiente a la fecha de publicación de este Decreto. No obstante, los nuevos precios de nudo entrarán en vigencia a contar del 1° de Mayo de 2004, conforme a lo dispuesto en el artículo 103 del D.F.L. N° 1, de 1982 , modificado por la ley antes mencionada.
 1. PRECIOS DE NUDO
 1.1 Precios base de nudo en subestaciones troncales.
 A continuación se detallan los precios base por potencia de punta y por energía que se aplicarán a los suministros servidos en las subestaciones denominadas troncales, y para los niveles de tensión que se indican.
@@ -111,8 +110,7 @@ Influencia
 (MW)
 Puerto
 Porvenir 23 7.083,38 29,354 1
-Los precios de nudo en las subestaciones de centrales generadoras cuya potencia instalada supere la potencia de influencia de la subestación troncal más cercana, serán iguales a los precios en dicha subestación troncal para el mismo nivel de tensión.
-Estas subestaciones de centrales generadoras, en conjunto con las subestaciones troncales, se denominarán subestaciones principales. Los precios de nudo para las subestaciones principales, en otros niveles de tensión, y para el resto de las subestaciones de generación-transporte, incluidas las subestaciones de centrales generadoras no principales, serán iguales a los que se determinen según lo señalado en 1.2.
+Los precios de nudo en las subestaciones de centrales generadoras cuya potencia instalada supere la potencia de influencia de la subestación troncal más cercana, serán iguales a los precios en dicha subestación troncal para el mismo nivel de tensión. Estas subestaciones de centrales generadoras, en conjunto con las subestaciones troncales, se denominarán subestaciones principales. Los precios de nudo para las subestaciones principales, en otros niveles de tensión, y para el resto de las subestaciones de generación-transporte, incluidas las subestaciones de centrales generadoras no principales, serán iguales a los que se determinen según lo señalado en 1.2.
 1.2 Precios base de nudo en subestaciones principales en niveles de tensión diferentes a los señalados en 1.1 y en subestaciones no principales.
 Los precios de nudo en subestaciones principales en niveles de tensión diferentes a los señalados en 1.1 y en subestaciones no principales, incluidas las subestaciones primarias de distribución, se determinarán incrementando los precios de la energía y de la potencia de punta de la subestación principal que corresponda conforme se establece en 2.1, en los cargos por concepto de transformación y de transporte que resulten de la aplicación de las fórmulas siguientes, y verificando que no se exceda los límites denominados costos de conexión directa, de acuerdo con las condiciones de aplicación que se establece en 2.
 Cargo por concepto de transformación y transporte de energía:
@@ -120,32 +118,14 @@ NOTA: VER D.O. 08.07.2004, PAGINA 7
 Cargo por concepto de transformación y transporte de potencia:
 NOTA: VER D.O. 08.07.2004, PAGINA 7
 donde:
-PBEP es el precio base de la energía en la subestación
-principal.
-CBTE es el cargo base por transformación de energía
-desde el nivel de tensión en que se dispone del
-precio base en la subestación principal al nivel
-de tensión en que se desea calcular el precio de
-nudo. Se expresa en (%).
-CBTP es el cargo base por transformación de potencia
-desde el nivel de tensión en que se dispone del
-precio base en la subestación principal al nivel
-de tensión en que se desea calcular el precio de
-nudo. Se expresa en ($/kW/mes).
-n es el número de tramos líneas de transmisión
-hasta el punto en que se desea calcular el precio
-de nudo, para un mismo nivel de tensión.
-CBLEi es el cargo base por transporte de energía,
-denominado CBLE, correspondiente al tramo i,
-expresado en (%/km).
-CBLPi es el cargo base por transporte de potencia,
-denominado CBLP, correspondiente al tramo i,
-expresado en ($/kW-mes/km).
-FE Parámetro de enmallamiento para ajuste de costo
-de inversión aplicable a tramo 'i', (p,u,).
-kmi es la longitud de cada tramo i, calculada de
-acuerdo a lo indicado en 2.2 expresada en
-kilómetros.
+PBEP es el precio base de la energía en la subestación principal.
+CBTE es el cargo base por transformación de energía desde el nivel de tensión en que se dispone del precio base en la subestación principal al nivel de tensión en que se desea calcular el precio de nudo. Se expresa en (%).
+CBTP es el cargo base por transformación de potencia desde el nivel de tensión en que se dispone del precio base en la subestación principal al nivel de tensión en que se desea calcular el precio de nudo. Se expresa en ($/kW/mes).
+n es el número de tramos líneas de transmisión hasta el punto en que se desea calcular el precio de nudo, para un mismo nivel de tensión.
+CBLEi es el cargo base por transporte de energía, denominado CBLE, correspondiente al tramo i, expresado en (%/km).
+CBLPi es el cargo base por transporte de potencia, denominado CBLP, correspondiente al tramo i, expresado en ($/kW-mes/km).
+FE Parámetro de enmallamiento para ajuste de costo de inversión aplicable a tramo 'i', (p,u,).
+kmi es la longitud de cada tramo i, calculada de acuerdo a lo indicado en 2.2 expresada en kilómetros.
 Estos cargos permiten obtener los factores de penalización de energía y de potencia en estos nudos e incorporan todos los costos de inversión, operación, mantenimiento, y pérdidas de potencia y energía en las instalaciones. Los valores para CBTE, CBLE, CBTP, y CBLP se indican a continuación. Por definición, los precios de nudo en subestaciones primarias de distribución no incluirán cargos por transporte de energía ni cargos por transporte de potencia en niveles de tensión de distribución.
 Valor de CBTE(%) desde la tensión señalada en 1.1:
 Sistema Interconectado del Norte Grande
@@ -381,13 +361,13 @@ del Norte
 Grande 9,78 9,98 16,63 30,61 73,24
 Interconectado
 Central 12,88 13,22 22,18 40,24 96,99
-Coyhaique 13,19 13,50 22,49 99,00 99,00
+Coyhaique 13,19 13,50 22,49 41,38 99,00
 Punta
-Arenas 13,19 13,50 22,49 99,00 99,00
+Arenas 13,19 13,50 22,49 41,38 99,00
 Puerto
-Natales 13,19 13,50 22,49 99,00 99,00
+Natales 13,19 13,50 22,49 41,38 99,00
 Puerto
-Porvenir 13,19 13,50 22,49 99,00 99,00
+Porvenir 13,19 13,50 22,49 41,38 99,00
 En aquellas subestaciones de generación-transporte no principales, con niveles de tensión inferiores a 154 kV pero ubicadas en zonas geográficas en las cuales existan líneas de 154 kV ó de 220 kV, los precios de nudo estarán adicionalmente limitados a los valores máximos que resultan de evaluar a través del procedimiento señalado en el punto 2.3 de las Condiciones de Aplicación de dicha posibilidad de suministro, denominados costos de conexión directa.
 Coeficiente FE.
 El valor del parámetro FE a aplicar en un tramo de línea se obtendrá de la siguiente tabla, para cada uno de los tramos de las líneas de 110 kV que se indican en el cuadro a) y que forman parte de la ruta para la determinación del precio en los puntos de inyección a distribución que se indican en el cuadro b).
@@ -452,7 +432,7 @@ a) Subestaciones principales del Sistema Interconectado Central
 Precio por potencia en la más alta tensión de la subestación principal =
 Precio base de potencia x
 ((0,733 x CHE +0,024 x CPI ) x 1+d2 x Precio dólar ($)
----- ---- ---- -------------- CHEo +
+---- ---- ---- -------------- CHEo
 CPIo 1+d2o DOLo
 0,201 x ISS + 0,006 x IPM +
 0,036 x IPC )
@@ -732,8 +712,7 @@ línea de 154 kV o 220 kV según corresponda.
 Si el precio medio de la electricidad en la alternativa de conexión directa resulta menor que el precio medio sin considerar dicha opción, se deberán reducir en la misma proporción los precios de energía y de potencia de punta correspondientes a la opción que no considera la conexión directa, hasta igualar ambos precios medios. En caso contrario, los precios correspondientes a la opción directa no serán considerados.
 Para el caso en que el nivel de voltaje de suministro sea superior al de alta tensión de distribución, el cliente podrá solicitar la aplicación de un coeficiente que refleje la alternativa de conexión directa. El valor de dicho coeficiente se establecerá de común acuerdo entre el vendedor y el cliente.
 2.4 Información
-Las empresas propietarias y arrendatarias de los sistemas de generación, transmisión y distribución de energía eléctrica, deberán proporcionar a las empresas que se abastecen de sus instalaciones, toda la información necesaria para determinar el precio de nudo que corresponda a la compra de energía y potencia, según lo establecido en los puntos 2.1, 2.2 y 2.3 precedentes.
-Esta información deberá proporcionarse a requerimiento de la empresa compradora en forma escrita y magnética, y enviarse copia a la Superintendencia de Electricidad y Combustibles en la misma forma.
+Las empresas propietarias y arrendatarias de los sistemas de generación, transmisión y distribución de energía eléctrica, deberán proporcionar a las empresas que se abastecen de sus instalaciones, toda la información necesaria para determinar el precio de nudo que corresponda a la compra de energía y potencia, según lo establecido en los puntos 2.1, 2.2 y 2.3 precedentes. Esta información deberá proporcionarse a requerimiento de la empresa compradora en forma escrita y magnética, y enviarse copia a la Superintendencia de Electricidad y Combustibles en la misma forma.
 2.5 Cliente
 Se considerará cliente a toda empresa distribuidora de servicio público que esté recibiendo energía eléctrica de una empresa generadora, aunque no esté vigente un contrato entre las partes para ese objeto.
 2.6 Entrega y medida
@@ -753,14 +732,11 @@ En el caso que un cliente no opte por uno de los sistemas de facturación mencio
 Si un mismo cliente recibe energía en dos o más puntos de entrega, cuyos precios de nudo se calculan sobre la base de los precios de nudo en la misma subestación principal, los clientes podrán solicitar al vendedor, o a los vendedores, que para los fines de facturación, se consideren las demandas máximas de cada punto afectadas por un coeficiente, para compensar el posible efecto de diversidad. El valor de dicho coeficiente y demás normas de aplicación a este respecto se establecerán de común acuerdo entre el vendedor, o los vendedores, y el cliente.
 Los clientes tendrán el derecho de instalar a su cargo los equipos necesarios de medición y registro de demanda, en los grupos de puntos de suministro cuyos precios de nudo se calculen sobre la base de precios en la misma subestación principal, para establecer mensualmente el factor de diversidad del grupo correspondiente. En este caso, la demanda máxima en horas de punta a considerar en cada punto de entrega para fines de facturación será su aporte a la demanda máxima conjunta del grupo. Asimismo, la demanda máxima en horas fuera de punta a considerar en cada punto de entrega para fines de facturación será su aporte a la demanda máxima conjunta en horas fuera de punta del grupo. La empresa vendedora tendrá acceso a los equipos para su control e inspección. Lo anterior será igualmente aplicable en el caso de más de un suministrador.
 2.8.1 Demanda máxima leída
-En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega.
-Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora.
-En el caso que no existan o no hayan existido instrumentos que permitan obtener dichas demandas máximas directamente, la empresa vendedora las determinará mediante algún método adecuado.
+En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega. Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora. En el caso que no existan o no hayan existido instrumentos que permitan obtener dichas demandas máximas directamente, la empresa vendedora las determinará mediante algún método adecuado.
 Para los efectos de facturación se consideran los dos casos siguientes:
 Caso a): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas de punta.
 Caso b): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas fuera de punta.
-Para la clasificación de las empresas distribuidoras en los casos a) o b) señalados anteriormente, se considerarán las demandas máximas leídas en los últimos 12 meses de consumo, incluido el mes que se factura.
-Se entenderá por demanda máxima leída al más alto valor de las demandas integradas en períodos sucesivos de 15 minutos.
+Para la clasificación de las empresas distribuidoras en los casos a) o b) señalados anteriormente, se considerarán las demandas máximas leídas en los últimos 12 meses de consumo, incluido el mes que se factura. Se entenderá por demanda máxima leída al más alto valor de las demandas integradas en períodos sucesivos de 15 minutos.
 Para las empresas distribuidoras clasificadas en el caso a); la demanda de facturación, en la cual se basa el cargo mensual por demanda máxima, será el promedio de las dos más altas demandas máximas leídas en las horas de punta de los últimos 12 meses, incluido el propio mes que se factura.
 Para las empresas distribuidoras clasificadas en el caso b), la facturación mensual de la demanda máxima incluirá los dos siguientes elementos que se sumarán en la factura:
 1. Cargo por demanda máxima de punta, y
@@ -778,49 +754,26 @@ Aquellas empresas cuya demanda máxima anual se produce durante las horas de pun
 La potencia de punta contratada se facturará mensualmente al precio de nudo de la potencia de punta en el punto de entrega.
 A las empresas que contraten potencia fuera de punta, por aquella parte en que la potencia fuera de punta excede de la potencia de punta, se les aplicará un precio establecido de común acuerdo entre la empresa vendedora y la empresa compradora.
 Dicho precio se basará en los costos adicionales en que incurra la empresa vendedora para suministrar la diferencia entre la potencia fuera de punta y la potencia de punta.
-Si en cualquier mes las demandas máximas registradas sobrepasan las potencias de contrato respectivas, por aquella parte que las demandas máximas excedan la potencia de contrato, la empresa vendedora podrá aplicar ese mes un precio igual al doble del estipulado.
-De manera similar, si en cualquier mes la demanda máxima registrada de una empresa compradora, excede las sumas de las potencias contratadas con diferentes suministradores, este exceso de potencia será prorrateado entre las empresas vendedoras, en proporción a las potencias contratadas que el cliente tenga con cada una de ellas, quienes podrán aplicar en ese mes, a la proporción del exceso que les corresponda, un precio igual al doble del estipulado.
+Si en cualquier mes las demandas máximas registradas sobrepasan las potencias de contrato respectivas, por aquella parte que las demandas máximas excedan la potencia de contrato, la empresa vendedora podrá aplicar ese mes un precio igual al doble del estipulado. De manera similar, si en cualquier mes la demanda máxima registrada de una empresa compradora, excede las sumas de las potencias contratadas con diferentes suministradores, este exceso de potencia será prorrateado entre las empresas vendedoras, en proporción a las potencias contratadas que el cliente tenga con cada una de ellas, quienes podrán aplicar en ese mes, a la proporción del exceso que les corresponda, un precio igual al doble del estipulado.
 Adicionalmente, si la potencia de contrato es excedida en más de 2 días, en el período de vigencia de la potencia contratada, la empresa vendedora podrá obligar a la empresa compradora a recontratar potencia en forma inmediata por un monto igual a la suma de la potencia contratada vigente, del exceso registrado y del crecimiento de la demanda máxima correspondiente verificada en el último año, siempre que este crecimiento sea positivo.
 Igualmente, si la suma de las potencias contratadas por una empresa compradora con los diferentes suministradores, es excedida en más de 2 días en el período de vigencia de las potencias contratadas, la empresa compradora estará obligada a recontratar potencia en forma inmediata por un monto igual a la suma de las potencias contratadas vigentes con los diferentes suministradores, del exceso registrado y del crecimiento de la demanda máxima verificada en el último año, siempre que este crecimiento sea positivo.
-En todo caso, la empresa vendedora no estará obligada a suministrar más potencia que las contratadas.
-Se entenderá por exceso registrado a la diferencia entre la mayor demanda máxima leída, ocurrida en el período de vigencia hasta el momento en que se efectúa recontratación obligada, y la potencia de contrato. El crecimiento registrado se obtendrá como la diferencia entre dicha demanda máxima leída y la mayor demanda máxima leída ocurrida en el período de vigencia anterior. El período máximo de vigencia de la potencia recontratada será de 12 meses. Los clientes podrán recontratar una nueva potencia con la respectiva empresa suministradora la que regirá por un plazo mínimo de un año. Durante dicho período los clientes no podrán disminuir su potencia contratada sin el acuerdo de la empresa suministradora. Al término de la vigencia anual del contrato los clientes podrán recontratar la potencia.
+En todo caso, la empresa vendedora no estará obligada a suministrar más potencia que las contratadas. Se entenderá por exceso registrado a la diferencia entre la mayor demanda máxima leída, ocurrida en el período de vigencia hasta el momento en que se efectúa recontratación obligada, y la potencia de contrato. El crecimiento registrado se obtendrá como la diferencia entre dicha demanda máxima leída y la mayor demanda máxima leída ocurrida en el período de vigencia anterior. El período máximo de vigencia de la potencia recontratada será de 12 meses. Los clientes podrán recontratar una nueva potencia con la respectiva empresa suministradora la que regirá por un plazo mínimo de un año. Durante dicho período los clientes no podrán disminuir su potencia contratada sin el acuerdo de la empresa suministradora. Al término de la vigencia anual del contrato los clientes podrán recontratar la potencia.
 3. ENERGIA REACTIVA
 3.1 Recargo por factor de potencia.
 3.1.1 En cada uno de los puntos de compra de toda empresa distribuidora de servicio público que esté recibiendo energía eléctrica de una empresa generadora, se deberá aplicar horariamente el siguiente procedimiento:
-a) Medir y registrar energía activa, reactiva
-inductiva y reactiva capacitiva.
-b) Calcular el cuociente entre energía reactiva
-inductiva y energía activa.
-c) Conforme al cuociente anterior y de acuerdo
-al nivel de tensión del punto de compra,
-aplicar los cargos por energía reactiva
-inductiva presentados en las tablas 3.1 y
-3.2, según corresponda.
+a) Medir y registrar energía activa, reactiva inductiva y reactiva capacitiva.
+b) Calcular el cuociente entre energía reactiva inductiva y energía activa.
+c) Conforme al cuociente anterior y de acuerdo al nivel de tensión del punto de compra, aplicar los cargos por energía reactiva inductiva presentados en las tablas 3.1 y 3.2, según corresponda.
 Tabla 3.1:
 Cargos aplicables a la Energía Reactiva Inductiva para los Sistemas Interconectado del Norte Grande, Coyhaique, Punta Arenas, Puerto Natales y Puerto Porvenir según Nivel de Tensión de Punto de Compra
 VER DIARIO OFICIAL DE 08.07.2004, PÁGINA 12.
 Tabla 3.2:
-Cargos aplicables a la Energía Reactiva Inductiva
-para el Sistema Interconectado Central
-según Nivel de Tensión de Punto de Compra
+Cargos aplicables a la Energía Reactiva Inductiva para el Sistema Interconectado Central según Nivel de Tensión de Punto de Compra
 VER DIARIO OFICIAL DE 08.07.2004, PÁGINA 12.
 3.1.2 Se exceptúa la aplicación de los cargos definidos en 3.1.1 para:
-a) Las horas del período comprendido entre las
-00:00 y 08:00 hrs. de cada día, y
-b) Todas las horas de los días domingos o
-festivos.
-3.1.3 En aquellos casos en que existan puntos de
-compra con mediciones que incluyan
-inyecciones o consumos de energía activa o
-reactiva, distintos a los reconocidos por la
-empresa distribuidora consumidora, la
-Dirección de Peajes del Centro de Despacho
-Económico de Carga (CDEC) respetivo, se
-deberá realizar un balance horario que
-permita identificar el consumo de energía
-activa y reactiva al cual se deben aplicar
-los recargos presentados en las tablas 3.1
-y 3.2, según corresponda.
+a) Las horas del período comprendido entre las 00:00 y 08:00 hrs. de cada día, y
+b) Todas las horas de los días domingos o festivos.
+3.1.3 En aquellos casos en que existan puntos de compra con mediciones que incluyan inyecciones o consumos de energía activa o reactiva, distintos a los reconocidos por la empresa distribuidora consumidora, la Dirección de Peajes del Centro de Despacho Económico de Carga (CDEC) respetivo, se deberá realizar un balance horario que permita identificar el consumo de energía activa y reactiva al cual se deben aplicar los recargos presentados en las tablas 3.1 y 3.2, según corresponda.
 3.2 Recargo por factor de potencia medio mensual.
 La facturación por consumos efectuados en instalaciones cuyo factor de potencia medio mensual sea inferior a 0,93, se recargará en un 1% por cada 0,01 en que dicho factor baje de 0,93.
 3.3 Facturación de la energía reactiva.
