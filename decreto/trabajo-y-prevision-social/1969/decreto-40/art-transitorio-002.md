@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Las personas que a la fecha de vigencia del presente reglamento estén trabajando en la prevención de riesgos profesionales tendrán el plazo de un año para obtener la calidad de experto en alguna de las dos categorías indicadas en el artículo 9°.
