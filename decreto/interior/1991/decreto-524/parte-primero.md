@@ -1,0 +1,1 @@
+Artículo primero: Compleméntase el Artículo 1° del Decreto Supremo N° 513, de Interior, de 1991, publicado en el Diario Oficial de 21 de junio de 1991, en el sentido que también se señala como afectada por la catástrofe allí descrita, a la comuna de Tal-Tal, Provincia de Antofagasta II Región del mismo nombre.
