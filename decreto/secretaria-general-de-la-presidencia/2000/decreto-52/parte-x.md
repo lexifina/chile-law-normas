@@ -1,0 +1,2 @@
+1. Acéptase a contar del 1 de abril del año 2000, la renuncia presentada por don Eduardo Arriagada Moreno, a su calidad de representante del Presidente de la República en el Consejo Consultivo de la Comisión Nacional del Medio Ambiente.
+2. Desígnase, a contar del 1 de abril de 2000 y por el período que restare de los dos años por los cuales fue nombrado el señor Eduardo Arriagada, como miembro integrante del Consejo Consultivo de la Comisión Nacional del Medio Ambiente, en representación del Presidente de la República, a don Hernán Durán de la Fuente.
