@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación N° 96 de 07 de marzo de 1990 se ha aprobado, a partir del año escolar 1990, un plan especial de estudio al Colegio del Sagrado Corazón Apoquindo, de Santiago, para la Educación Media Humanístico Científica, el que se aplicará simultáneamente en todos los cursos del nivel señalado.
