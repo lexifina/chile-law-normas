@@ -1,0 +1,1 @@
+Desígnase, a contar de esta fecha, Secretario - Relator del Segundo Tribunal Electoral de la Región Metropolitana, al abogado señor Mario Steffens Fortune, RUT No. 4.125.628-1, con una remuneración mensual equivalente a la del grado 4° Directivo Superior Profesional de la Escala Unica de Sueldos de la Administración Pública.
