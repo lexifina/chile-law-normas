@@ -1,0 +1,2 @@
+Artículo único.- Reemplázase el artículo 19 del decreto supremo N.o 955, del Ministerio del Interior, de fecha 3 de Junio de 1974, por el siguiente:
+Artículo 19.- En caso que un premio no fuere reclamado dentro del plazo de seis meses, contados desde la notificación por carta certificada al interesado, o si por cualquier otro motivo, transcurrido dicho plazo contado desde la realización de la rifa o sorteo, permanece algún premio sin ser entregado, será adjudicado por el Ministerio del Interior a la institución que estime conveniente.
