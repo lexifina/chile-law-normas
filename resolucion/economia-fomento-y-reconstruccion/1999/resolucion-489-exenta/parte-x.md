@@ -30,10 +30,11 @@ El calendario de inspección para instalaciones en uso se aplicará gradualmente
 · Desde el 1 de enero de 2000 el calendario será obligatorio para todo tipo de instalaciones interiores.
 Para los plazos señalados anteriormente, se considerará lo dispuesto en el inciso 2º del artículo 3º del decreto Nº 78, de 1998, del Ministerio de Economía, Fomento y Reconstrucción.
 No obstante lo anterior, la Superintendencia de Electricidad y Combustibles podrá establecer períodos diferentes, si así lo estimase conveniente.
-3.- Requisitos de los Inspectores y Otros Aspectos Relacionados
+3.- Requisitos de los Inspectores y Otros Aspectos
+Relacionados
 Los instaladores que realizarán las inspecciones, en adelante los inspectores, a que se refiere el capítulo VIII y el inciso 2º del artículo 193º del decreto Nº 222, de 1995, del Ministerio de Economía, Fomento y Reconstrucción, modificado y complementado por el decreto Nº 78, de 1998, del mismo Ministerio, deberán cumplir con los requisitos siguientes:
 3.1 Acreditación de Competencia:
-Poseer competencia acreditable relativa a manejo o manipulación y conocimiento de instalaciones de gas, o en su defecto en materias afines tales como piping, equipos productores de calor, equipos de medición, inspección técnica y certificación de productos de combustibles.
+Poseer competencia acreditable relativa a manejo o manipulación y conocimiento de instalaciones de gas
 De no demostrarse la experiencia anterior, el instalador, postulante a inspector, deberá capacitarse de acuerdo a las instrucciones que emitirá SEC para poder optar a la autorización respectiva.
 En todo caso los postulantes a inspector serán evaluados de acuerdo con los procedimientos que establezca SEC, debiendo cumplir con los niveles de aprobación necesarios para contar con la respectiva autorización.
 El postulante deberá acompañar los antecedentes siguientes:
@@ -42,17 +43,19 @@ El postulante deberá acompañar los antecedentes siguientes:
 · Certificado de antecedentes para fines especiales, vigente.
 · Fono, fax, domicilio y dirección electrónica (e-mail).
 · Licencia SEC: Nº, clase, fecha de emisión.
-· Listado de instalaciones declaradas en los últimos años o experiencias afines (piping, equipos productores de calor, equipos de medición, inspección técnica, certificación de productos de combustibles, etc.).
+· Listado de instalaciones declaradas en los últimos años. En el caso de no haber efectuado declaraciones, se podrá acreditar competencia en el área a través de un certificado otorgado por un organismo de formación técnica.
+El programa de formación respectivo deberá cumplir con los requisitos que establezca SEC.
 3.2 Equipo de Operadores de Apoyo:
-El inspector deberá contar con, a lo menos, cinco operadores, los cuales deberán ser egresados de la enseñanza técnico-profesional y estar capacitados para verificar instalaciones de gas, de acuerdo a las instrucciones de SEC. Asimismo, deberán tener conocimientos en primeros auxilios. Los equipos de inspección podrán estar constituidos, para desarrollar esta actividad, con un máximo de nueve operadores por cada inspector.
+El inspector deberá contar con, a lo menos, cinco operadores, los cuales deberán ser egresados de la enseñanza científico humanista o técnico-profesional y estar capacitados para verificar instalaciones de gas, de acuerdo a las instrucciones de SEC.
+Asimismo, deberán tener conocimientos en primeros auxilios. Los equipos de inspección podrán estar constituidos, para desarrollar esta actividad, con un máximo de nueve operadores por cada inspector.
 En todo caso los operadores presentados serán evaluados de acuerdo con los procedimientos que establezca SEC, debiendo cumplir con los niveles de aprobación necesarios para contar con la respectiva autorización.
 Por cada operador, que debe ser presentado por el inspector respectivo (postulante o acreditado), se deberá incluir en la postulación los siguientes antecedentes:
 · Nombre y Rut.
 · Una foto tamaño carné.
 · Certificado de antecedentes para fines especiales, vigente.
-· Especialidad técnica, acompañando certificado o documento que así lo acredite.
-· Institución formadora.
-· Cursos en instalaciones de gas o materias afines realizados (empresa o institución; período; actividades realizadas).
+· Certificado de egresado de la enseñanza media científico humanista o técnico profesional, otorgado por el establecimiento formador
+ELIMINADO
+· Cursos en instalaciones de gas realizados o materias (empresa o institución; período; actividades realizadas).
 3.3 Antecedentes Financieros:
 Se deberán presentar los siguientes antecedentes comerciales, emitidos dentro de los 30 días anteriores a la fecha de postulación:
 · Cuentas corrientes, certificadas por la institución financiera.
@@ -64,28 +67,19 @@ Los inspectores deberán contar con el equipamiento e instrumental necesario par
 · Los instrumentos estén debidamente identificados con su número de serie.
 3.4.1 Equipamiento Mínimo:
 El equipamiento mínimo para efectuar la inspección periódica establecida en este procedimiento será el siguiente:
-1.- Analizador de Combustión que permita determinar a lo menos:
-Rango de Resolución Exactitud
-Medición
-Tiro ± 80 mbar 0,01 mbar ± 0,03 mbar
-CO corregido 0 - 10.000 ppm 1 ppm ± 5%
-2.- Detector de CO ambiente:
-Rango de medición Resolución Exactitud
-0 - 1000 ppm 1 ppm ± 5%
-Nota: Para el equipamiento identificado en los puntos 1 y 2 precedentes, se ha entregado valores de referencia.
-Equipamiento que no cumpla exactamente con estos requisitos, deberá ser sometido a evaluación por parte de SEC.
-3.- Cámara y Equipo para Conductoscopía:
+1.- Instrumentos que permitan determinar tiro, CO corregido y CO ambiente, dentro de los rangos establecidos ECONOMIA en la presente resolución y con un error de _+ 5%
+2.- Cámara y Equipo para Conductoscopía:
 Se deberá contar con una cámara de inspección y el equipamiento adecuado que permita obtener imágenes nítidas para la evaluación de todo el conducto colectivo y que permita registrar dichas imágenes.
-4.- Detector de Gases:
+3.- Detector de Gases:
 Uno o más detectores de gases combustibles (natural, de ciudad y licuado), con alarma auditiva que actúe a un 20% del límite inferior de explosividad.
-5.- Equipamiento para Pruebas de Hermeticidad:
+4.- Equipamiento para Pruebas de Hermeticidad:
 Equipo para realizar las pruebas de hermeticidad establecidas en el punto 4.4 (fuente de aire).
-6.- Equipamiento de Seguridad para Trabajo en Altura y de Protección contra la Inhalación de Gases que asegure una adecuada protección del personal que realiza la inspección.
-7.- Elementos de Medición:
+5.- Equipamiento de Seguridad para Trabajo en Altura y detector de CO ambiente que asegure una adecuada protección del personal que realiza la conductoscopía.
+6.- Elementos de Medición:
 Elementos de medición tales como: Huincha de medir, tornillo micrométrico, pie de metro, cronómetro, manómetros, etc.
-8.- Elementos Fumígenos.
-9.- Sistema de Comunicaciones:
-Sistemas de comunicaciones para coordinar inspecciones y mediciones dentro de edificios (radios u otros).
+7.- Elementos Fumígenos.
+8.- Sistema de Comunicaciones:
+Sistemas de comunicaciones para coordinar inspecciones y mediciones dentro de edificios (radios u otros). Los sistemas de comunicaciones deberán contar con protección contra radiaciones electromagnéticas que puedan interferir con los instrumentos de medición electrónicos
 3.5 Organización Funcional del Equipo de Trabajo:
 En la postulación se deberá presentar la organización formal que tendrá el equipo de trabajo del inspector, en la que deberán detallarse como mínimo los aspectos relacionados con administración general (gerencia, secretaría, contabilidad, etc.) y otras funciones operativas y de apoyo (contacto con clientes, atención de reclamos, niveles de supervisión, inspecciones, mediciones, etc.).
 Lo anterior se deberá presentar en un organigrama que contenga los cargos o responsabilidades y los nombres de las personas asociadas.
@@ -106,20 +100,21 @@ Poseer sellos, de forma circular, con un radio de 5 cm. para las instalaciones i
 Los Sellos serán adquiridos, por los inspectores autorizados por el SEC, en la Casa de Moneda de Chile.
 VER CUADRO EN DIARIO OFICIAL DE 06.04.1999. PAGINA 4
 3.8 Requisitos Generales de las Postulaciones:
-Los postulantes preseleccionados deberán cumplir con los siguientes requisitos para su reconocimiento como aptos para realizar la inspección periódica de instalaciones de gas, en el orden indicado:
+Los postulantes a inspectores y operadores deberán haber aprobado una evaluación teórica y práctica definida por SEC. En caso que lo requieran, podrán capacitarse en las materias correspondientes.
 Los instaladores y operadores deberán haber aprobado una evaluación teórica y práctica definida por SEC. Los instaladores y operadores, en caso que lo requieran, podrán capacitarse en las materias correspondientes, en organismos debidamente autorizados por SEC.
-* Acreditación de calidad de funcionarios del personal registrado como operadores. Para ello se requiere de la presentación de una copia legalizada de los contratos de trabajo.
+* Acreditación de calidad de funcionarios del personal registrado como operadores.
+Para ello se requiere de la presentación de una copia legalizada de los contratos de trabajo.
 * Acreditar la contratación de una póliza de seguro por responsabilidad civil, para cubrir los riesgos derivados de la inspección por un monto de UF 2.000 (dos mil unidades de fomento). Esta póliza deberá mantenerse vigente mientras el inspector mantenga su condición de tal o al menos hasta seis meses después de haber perdido esa condición.
 * Presentación de los equipos identificados en el punto 3.4 (se registrará el Nº de serie o de identificación del equipo).
 * Tarifas del Servicio de Inspección en formulario (Tarifas), definido por la Superintendencia que se presenta en los anexos. Los cambios de tarifa deben ser comunicados a la Superintendencia el último día hábil del mes en el cual se han modificado.
 3.9 Registro de Inspectores:
-La Superintendencia pondrá a disposición del público en general un registro de los Inspectores autorizados para efectuar estas evaluaciones, con información de sus domicilios, teléfonos, características de su equipo y personal y otros antecedentes.
+La Superintendencia pondrá a disposición del público en general un registro de los Inspectores autorizados para efectuar estas evaluaciones.
 3.10 Condicionalidad Temporal de la Acreditación:
 La primera autorización otorgada por la Superintendencia a un Inspector quedará en calidad de condicional durante un período de seis meses, período durante el cual se evaluará el desempeño de los Inspectores y de su equipo de acuerdo con los procedimientos que defina la Superintendencia.
 Los resultados de dicha evaluación podrán significar la suspensión definitiva o transitoria del Inspector, la exigencia de modificaciones o adaptaciones para seguir operando, confirmación de la autorización, u otra disposición de la Superintendencia.
 En el caso que se constaten deficiencias en las competencias y condiciones del Inspector, la Superintendencia podrá ordenar que se adopten medidas y que se inicien acciones para asegurar que los trabajos desarrollados por el Inspector y su equipo han sido correctamente ejecutados. Entre las medidas se contemplan nuevas inspecciones, totales o parciales, inspecciones independientes u otras, cuyo costo será de cargo del Inspector.
 3.11 Incompatibilidad de la Actividad de
-Inspección y la de Reparación:
+Inspección con otras actividades:
 Los Inspectores acreditados para efectuar la inspección periódica a que se refiere la presente resolución exenta, no podrán ejecutar ni declarar instalaciones de gas. Además, no podrán efectuar reparaciones y/o mantenciones de instalaciones, tener participación o relación con sociedades o instituciones que las hagan, ni efectuar la inspección periódica de instalaciones en las cuales ellos hayan tenido participación, en trabajos de construcción, mantención o reparación.
 Por lo tanto, al momento de recibir la credencial de Inspector, deberá entregar a la Superintendencia su licencia de instalador. Sin embargo, podrá volver a desempeñarse como instalador una vez que haya renunciado a su condición de inspector para lo cual deberá entregar la licencia respectiva. En ningún caso se podrá ser instalador de una instalación inspeccionada por el mismo y viceversa.
 3.12 Cambio de Operadores:
@@ -135,16 +130,19 @@ Inspector durante la Inspección:
 Dado que el Inspector firma el certificado de inspección, debe estar presente en todo momento durante el desarrollo de los trabajos de inspección. En ningún caso se podrán realizar trabajos de certificación, en las que éste participe en forma simultánea en más de una instalación.
 Antes de realizar una inspección, deberá comunicarse por escrito a la SEC de acuerdo con el formulario ''Programa de Inspección'' definida en los anexos.
 4.- Procedimiento de Inspección
-Se reitera que, al aplicar el procedimiento de inspección periódica, deberá tenerse en consideración que una de las principales variables para el cumplimiento del objetivo de la inspección, radica en la adecuada coordinación entre los Inspectores y los usuarios (administración, junta de vigilancia, comité de administración, residentes, etc).
+Se reitera que, al aplicar el procedimiento de inspección periódica, deberá tenerse en consideración que una de las principales variables para el cumplimiento del objetivo de la inspección, radica en la adecuada coordinación entre los Inspectores y los usuarios (administración, comité de administración, residentes, etc).
 Por lo anterior, previo al proceso de inspección, deberá informárseles claramente las condiciones de la inspección, los posibles resultados de ella, los aspectos económicos involucrados y las acciones o trabajos que deberán desarrollarse, dependiendo si la instalación es aprobada, rechazada o queda pendiente su certificación.
 La inspección de las instalaciones comprenderá las etapas siguientes:
 4.1 Estudio de Antecedentes y Verificación del
 Proyecto:
 a) Estudio de Antecedentes:
 En términos generales, la inspección se inicia con la recopilación de los antecedentes de la instalación a inspeccionar.
-Será responsabilidad del Inspector solicitar a los propietarios del inmueble o a la Junta de Vigilancia o Administración, según corresponda, el proyecto de la instalación de gas y del sistema de evacuación de gases producto de la combustión. Esta solicitud debe efectuarla por escrito, con el fin de registrar la totalidad de la documentación relacionada con el proceso de inspección.
+Será responsabilidad del Inspector solicitar a los propietarios del inmueble o al Administrador o Comité de Administración, según corresponda, el proyecto de la instalación de gas y del sistema de evacuación de gases producto de la combustión.
+Esta solicitud debe efectuarla por escrito, con el fin de registrar la totalidad de la documentación relacionada con el proceso de inspección.
 Será responsabilidad de los usuarios entregar a los inspectores todos los antecedentes relacionados con la instalación.
-b) Generación de Antecedentes de Reemplazo: En aquellos casos en los cuales el propietario no tenga los antecedentes solicitados, será responsabilidad del Inspector generar la documentación de reemplazo que permita planificar la inspección. Copia de esta documentación deberá entregarse a la Administración y Junta de Vigilancia o al propietario según corresponda. Para los efectos de generar la documentación de reemplazo, el Inspector podrá solicitar los antecedentes de la instalación en las oficinas de la Superintendencia. Si el proyecto no se encontrara en estos registros, se podrá recurrir a la inmobiliaria, la empresa constructora, la municipalidad o la empresa distribuidora de gas que entrega suministro a la instalación.
+b) Generación de Antecedentes de Reemplazo:
+En aquellos casos en los cuales el propietario no tenga los antecedentes solicitados, será responsabilidad del Inspector generar la documentación de reemplazo que permita planificar la inspección. Copia de esta documentación deberá entregarse al Administrador o Comité de Administración o al propietario según corresponda.
+Para los efectos de generar la documentación de reemplazo, el Inspector podrá solicitar los antecedentes de la instalación en las oficinas de la Superintendencia. Si el proyecto no se encontrara en estos registros, se podrá recurrir a la inmobiliaria, la empresa constructora, la municipalidad o la empresa distribuidora de gas que entrega suministro a la instalación.
 Si no fuera posible encontrar antecedentes del proyecto, el Inspector deberá efectuar un levantamiento de la instalación, cuidando de seguir los siguientes pasos:
 1) Obtener o dibujar los planos de todas las plantas de la edificación. Para estos efectos se recomienda el uso de planos de arquitectura o la confección de un plano simplificado que contenga la información mínima para poder efectuar la inspección.
 2) Realizar una visita ocular a todas las dependencias existentes, indicando en el plano los arranques para artefactos de gas que observe.
@@ -173,8 +171,10 @@ En lo que se refiere a conductos colectivos de evacuación de gases producto de 
 4.2.1 Inspección Visual:
 Tiene por objeto detectar la presencia de defectos o anomalías respecto del proyecto aprobado, de las disposiciones vigentes o la presencia de elementos extraños que puedan obstruir o dificultar la evacuación de los gases.
 La verificación se realiza mediante inspección visual directa y conductoscopía, método que es obligatorio para todo tipo de edificios colectivos de habitación.
-En términos generales, la conductoscopía se realiza mediante la introducción de una sonda de televisión, conectada a un videograbador, por el extremo de salida de los gases, por el sombrerete o a través de una tapa de registro del conducto que se inspecciona, registro que deberá encontrarse en el extremo del conducto. Si es necesario, puede removerse el sombrerete, cuidando de reinstalarlo según las condiciones originales utilizando los medios de fijación correspondientes.
+En términos generales, la conductoscopía se realiza mediante la introducción de una sonda de televisión, conectada a un videograbador, por el extremo de salida de los gases, por el sombrerete o a través de una tapa de registro del conducto que se inspecciona, registro que deberá encontrarse en el extremo del conducto.
+Si es necesario, puede removerse el sombrerete, cuidando de reinstalarlo según las condiciones originales utilizando los medios de fijación correspondientes.
 La cinta de video que registra la conductoscopía deberá ser en formato VHS para reproducción según sistema NTSC, deberá llevar registrada la fecha de inspección y la identificación de la instalación inspeccionada. Una copia de la cinta deberá conservarse en archivo del usuario, para consulta pública (SEC, residente, inspectores municipales, empresa distribuidora y personal autorizado en la reparación y/o mantención de dichas instalaciones), y otra copia deberá conservarla el Inspector. Estas copias deberán estar disponibles hasta la realización de una nueva conductoscopía.
+Podrá usarse medios complementarios para capturade imágenes, con el objeto de facilitar el manejo de la información.
 4.2.1.1 Observación Visual Directa:
 Se entiende por observación visual directa a aquella que no requiere de ningún tipo de equipamiento para su realización.
 a) Verificación de Sombrerete:
@@ -186,8 +186,7 @@ a) Estado del Conducto:
 Esta observación se realiza mediante conductoscopía, método que consiste en ingresar al interior del conducto con una cámara de video, filmando todo el recorrido.
 El equipo usado para la observación permite detectar fisuras, roturas, obstrucciones, estrangulamientos y discontinuidades. Por otro lado, la sola posibilidad de realización de esta prueba permite determinar si el conducto colectivo de evacuación cumple con los requisitos de verticalidad.
 Especial cuidado se debe tener en observar aquellos puntos donde hay contacto con materiales diferentes a los del conducto, buscando minuciosamente el sello de uniones entre tramos del conducto, zonas de ingreso de conductos secundarios y posibles discontinuidades en su trayectoria.
-La detección de fisuras, roturas, obstrucciones, discontinuidades o estrangulamientos que dejen una sección por debajo de la establecida en las disposiciones vigentes, será motivo de rechazo (sello rojo) al existir problemas de tiro, y quedará en calidad de ''pendiente con observaciones'' (sello amarillo), si no hubiera problemas de tiro. (Los resultados de esta prueba deben ser considerados para los efectos de su aceptación o rechazo, en directa relación con la prueba de CO (Ver 4.3.4.))
-b) Verificación de Obstrucciones:
+La detección de fisuras, roturas, obstrucciones, discontinuidades o estrangulamientos que dejen una sección por debajo de la establecida en las disposiciones vigentes, será motivo de rechazo (sello rojo) al existir problemas de tiro, y quedará en calidad de ''pendiente con observaciones'' (sello amarillo), si no hubiera problemas de tiro. (Los resultados de esta prueba deben ser considerados para los efectos de su aceptación o rechazo, en directa relación con la prueba de CO (Ver 4.3.4.)) b) Verificación de Obstrucciones:
 La conductoscopía permite verificar la existencia de obstrucciones en el conducto.
 Al detectar obstrucciones, el Inspector deberá informarlas, de manera que los usuarios las hagan retirar.
 Se entenderá por obstrucción cualquier elemento, de cualquier material, que dificulte o impida la evacuación de gases.
@@ -206,35 +205,33 @@ Si la conductoscopía o inspección directa del conducto no presenta problemas, 
 4.2.3 Funcionalidad del Conducto de Evacuación:
 La funcionalidad del conducto de evacuación de gases producto de la combustión se establece mediante la realización de dos pruebas: la primera para determinar la estanqueidad del conducto y la segunda para medir el tiro del mismo. Con la primera de estas pruebas se determina si hay puntos donde existe filtración de gases producto de la combustión desde el conducto y, con la segunda, si el conducto presenta las condiciones para asegurar un adecuado tiro o capacidad de evacuación.
 a) Verificación de Estanqueidad (Prueba de Humo):
-La estanqueidad no es fácilmente verificable en un edificio ocupado debido a que los artefactos están conectados al conducto colectivo de evacuación. Lo anterior impide sellar el conducto para efectuar las pruebas correspondientes.
+La estanqueidad no es fácilmente verificable en un edificio ocupado debido a que los artefactos están conectados al conducto colectivo de evacuación.
+Lo anterior impide sellar el conducto para efectuar las pruebas correspondientes.
 Sin embargo, el Inspector deberá realizar una prueba de humo de acuerdo al siguiente procedimiento:
-El ensayo consiste en hacer arder un material que produzca humo (cartucho fumígeno) en la base del conducto y detectar las fugas eventuales de humo a lo largo de él.
+El ensayo consiste en hacer arder un material que produzca humo (elemento fumígeno) en la base del conducto y detectar las fugas eventuales de humo a lo largo de él.
 El ensayo se efectúa una vez que se ha completado la instalación del conducto, antes de empalmar los artefactos y colocar el sombrerete.
-El procedimiento requiere la presencia de dos operadores, uno en cada extremo del conducto. Antes del ensayo se necesita conocer el volumen estimado del sistema de evacuación, para elegir el cartucho fumígeno adecuado al ensayo (ver tabla adjunta).
+El procedimiento requiere la presencia de dos operadores, uno en cada extremo del conducto.
+Antes del ensayo se necesita conocer el volumen estimado del sistema de evacuación, para elegir el elemento fumígeno adecuado al ensayo; el humo producido deberá llenar completamente dicho volúmen y se fácilmente visible.
 · Subir a la techumbre el primer operador, llevando una placa que le permite obturar la salida del conducto.
-· Instalarse el segundo operador frente al orificio inferior, preparado en el conducto, y crear una corriente de aire ascensional en el conducto mediante la combustión de un poco de papel o de paja; a continuación, encender un cartucho fumígeno del tamaño correspondiente al volumen del conducto que se ensaya e introducirlo en la base del conducto tapando el orificio.
-Nota: El cartucho fumígeno puede reemplazarse por un sistema productor de humo, el que se inyecta por el orificio inferior del conducto, aplicando una presión positiva en el conducto, equivalente al tiro proyectado.
+· Instalarse el segundo operador frente al orificio inferior, preparado en el conducto, y crear una corriente de aire ascensional en el conducto mediante la combustión de un poco de papel o de paja; a continuación, encender un elemento fumígeno del tamaño correspondiente al volumen del conducto que se ensaya e introducirlo en la base del conducto tapando el orificio.
+ELIMINADO
 · Observar el primer operador el comportamiento del humo y, cuando aparece por la salida superior, tapar la salida con la placa.
-· Así, mantener tapado el conducto por un tiempo de 10 min. durante los cuales cada operador vigila los orificios de entrada y de salida del aire de ventilación, con el objeto de detectar las posibles fugas de humo.
+· Así, mantener tapado el conducto por un tiempo de 10 min.
+durante los cuales cada operador vigila los orificios de entrada y de salida del aire de ventilación, i efectúa un recorrido a lo largo del conducto, con el objeto de detectar las posibles fugas de humo.
 · Completado este tiempo considerar terminado el ensayo; destapar el extremo superior del conducto para permitir la evacuación del humo acumulado y luego destapar el orificio en la base de la tubería.
 · Es el momento de comprobar que se ha completado la combustión del cartucho fumígeno, hecho lo cual puede volverse a comenzar el ensayo.
 Considerar que el ensayo es satisfactorio (sello verde) si no se ha detectado ninguna fuga de humo en el sistema de evacuación, a lo largo del conducto, de lo contrario se rechaza la certificación (sello rojo).
-Tabla para Determinar el Cartucho Fumígeno a Usar
-Volumen del Conducto Designación del Duración de la
-(V) m3 cartucho que se combustión min-s
-utiliza
-V < 0,4 RB nº 1 bis 1 - 30
-0,4 < V < 0,6 RB nº 2 2
-(V) = producto del área interior del conducto x longitud de este.
-Esta prueba sólo se realizará en instalaciones que se pongan en servicio por primera vez (instalaciones nuevas)
+ELIMINADO
 b) Verificación del Tiro:
 Para verificar el tiro del conducto de evacuación de gases producto de la combustión, se procede de la siguiente forma:
-1.- Efectuar una perforación de 9 mm de diámetro en el conducto de línea de humo de cada artefacto tipo B, a una distancia de dos diámetros sobre el collarín del artefacto. Esta perforación debe hacerse en aquella parte del conducto que está a la vista y que asegure poder sellar la perforación una vez terminada la prueba. Si no fuera posible hacer la perforación a la distancia indicada, se permitirá reducir la distancia hasta un mínimo de 1/2 diámetro, medido desde el collarín. Esta perforación la deben efectuar los operadores previo al inicio de la prueba.
-2.- Preparar la línea del conducto colectivo de evacuación de gases producto de la combustión, lo que implica hacer todas las perforaciones de la línea y coordinar con los usuarios la realización de la prueba.
+1.- Efectuar una perforación de 9 mm de diámetro en el conducto de línea de humo de cada artefacto tipo B de tiro natural, a una distancia de dos diámetros sobre el collarín del artefacto.
+Esta perforación debe hacerse en aquella parte del conducto que está a la vista y que asegure poder sellar la perforación una vez terminada la prueba.
+Si no fuera posible hacer la perforación a la distancia indicada, se permitirá reducir la distancia hasta un mínimo de 1/2 diámetro, medido desde el collarín. Esta perforación la deben efectuar los operadores previo al inicio de la prueba.
+2.- Preparar la línea del conducto colectivo evacuación de gases producto de la combustión, lo que implica hacer todas las perforaciones de la línea y coordinar con los usuarios la realización de la prueba.
 3.- Se debe someter el conducto a las condiciones de mínima carga y máxima carga.
-4.- La prueba de mínima carga se realiza en la instalación del extremo inferior del conducto (primer piso), y se procede encendiendo el primer artefacto a mínima carga, cerrando puertas y ventanas del recinto, poniendo en funcionamiento extractores, si los hubiera, se espera dos minutos y se introduce la sonda del instrumento analizador de combustión por la perforación para tomar las lecturas de combustión (Ver punto 4.3.4)
+4.- La prueba de mínima carga se realiza en la instalación del extremo inferior del conducto (primer piso), y se procede encendiendo el primer artefacto a mínima carga, cerrando puertas y ventanas del recinto, poniendo en funcionamiento extractores, si los hubiera, se espera dos minutos y se introduce la sonda del instrumento por la perforación.
 5.- Verificar el correcto funcionamiento de extractores y cualquier otro artefacto que pueda incidir en la formación de efectos adversos al tiro adecuado.
-6.- Tomar tres lecturas de tiro y combustión, separadas un minuto cada una.
+6.- Tomar tres lecturas de tiro, separadas un minuto cada una.
 7.- Para la prueba de máxima carga, se debe encender toda la columna a máxima potencia, es decir, todos los artefactos conectados a un mismo conducto deben estar operando a máxima potencia. Luego, se deben efectuar las mediciones establecidas en los puntos anteriores, para todos los artefactos conectados al conducto, siguiendo el mismo procedimiento.
 8.- Mantener a lo menos un operador con equipo de comunicaciones verificando que los artefactos ya probados se mantengan encendidos y funcionando en las condiciones señaladas.
 9.- Tomadas todas las lecturas, apagar todos los artefactos.
@@ -243,8 +240,10 @@ Para verificar el tiro del conducto de evacuación de gases producto de la combu
 La verificación de tiro requiere que toda la línea esté con sus artefactos funcionando; sin embargo, en consideración al hecho que es probable que algunos consumidores no estén presentes al momento de su realización, se aceptará como mínimo que un 75% de los artefactos estén efectivamente operando simultáneamente, siempre que los productos de la combustión recorran todo el conducto. Es decir, el artefacto del primer piso funcionando. Será responsabilidad del inspector efectuar las mediciones individuales de funcionamiento a los artefactos faltantes.
 Si por alguna causa no se pudiera contar con al menos el 75% del total de los artefactos que se conectan al conducto colectivo de evacuación de los gases producto de la combustión, la inspección debe ser suspendida y reprogramada.
 El inspector tiene un plazo de 15 días, contados desde la fecha programada originalmente, para reprogramar la inspección de los artefactos faltantes. Si transcurrido dicho plazo no se ha programado una nueva inspección, el inspector informará por escrito a la Superintendencia, a la Distribuidora de Gas, al usuario y a la Administración de la situación.
-Conjuntamente con la verificación del tiro a través del método anteriormente detallado, se verificará el tiro en forma cualitativa, a través del método siguiente (BS 5440):
-Los equipos a gas conectados a un conducto deberán hacerse funcionar durante varios minutos y deberán verificarse que los productos de combustión ascienden adecuadamente por la chimenea o el conducto de gas pasando un fósforo o una mecha encendida alrededor del borde del cortatiro. Si la chimenea o el conducto de gas están tirando adecuadamente, la llama del fósforo se verá tirada hacia el interior del cortatiro. Si los productos de la combustión estuvieran escapando a través del cortatiro, la certificación de la instalación quedará reprobada (sello rojo).
+( referencia al método de la BS 5440):
+Los equipos a gas conectados a un conducto deberán hacerse funcionar durante varios minutos y deberán verificarse que los productos de combustión D.O. 20.08.1999 ascienden adecuadamente por la chimenea o el conducto de gas pasando un fósforo o una mecha encendida alrededor del borde del cortatiro.
+Si la chimenea o el conducto de gas están tirando adecuadamente, la llama del fósforo se verá tirada hacia el interior del cortatiro. Si los productos de la combustión estuvieran escapando a través del cortatiro, la certificación de la instalación quedará reprobada (sello rojo).
+A los artefactos tipo B de tiro forzado y tipo C no les será aplicable el procedimiento de verificación del tiro. En el caso de los artefactos tipo B de tiro forzado, se verificará que no exista rechazo de los productos de la combustión hacia el interior del recinto en que se encuentran instalados; y en el caso de los artefactos tipo C, se verificará la hermeticidad del circuito estanco, de tal manera de determinar la inexistencia de fugas de los productos de la combustión hacia el interior del recinto en que se encuentran instalados. Será responsabilidad de los usuarios efectuar las mantenciones recomendadas por el fabricante.
 4.2.4 Modelo de Informe:
 La evaluación de los conductos colectivos se informará de acuerdo con el formulario que se acompaña en los anexos ''Declaración de Inspección'' (formulario Nº 05).
 4.3 Inspección de Artefactos:
@@ -295,7 +294,7 @@ a) Determinación del CO Corregido Referencial:
 La medición del CO corregido referencial se hace siguiendo el procedimiento indicado en la letra b) del punto 4.2.3, sobre medición de tiro.
 El instrumento a utilizar debe medir directamente los valores de CO corregido referencial en el punto donde se ha instalado la sonda.
 Para esta medición también se toman tres lecturas separadas por un minuto cada una, y se considera el valor promedio de las tres como valor a registrar en la inspección.
-Si los valores de CO corregido referencial se encuentran entre 0 y 400 ppm, el artefacto debe ser considerado en buenas condiciones (sello verde); para valores entre 400 y 1.000 ppm, se debe indicar al usuario que es necesario efectuar una reparación o mantención del artefacto, para lo cual el usuario tendrá un plazo máximo de 15 días para encargar este trabajo (sello amarillo), y si el valor está por sobre 1.000 ppm, el artefacto debe ser reparado o reemplazado, procediéndose a cortar el suministro hasta que la reparación o reemplazo se haya efectuado (sello rojo).
+Si los valores de CO corregido referencial se encuentran entre 0 y 400 ppm, el artefacto debe ser considerado en buenas condiciones (sello verde); para valores entre 400 y 1.000 ppm, se debe indicar al usuario que es necesario efectuar una reparación o mantención del artefacto, para lo cual el usuario tendrá un plazo máximo de 15 días para encargar este trabajo (sello amarillo), y si el valor está por sobre 1.000 ppm, el artefacto debe ser reparado o reemplazado (sello rojo).
 b) Determinación del CO Ambiente:
 El procedimiento que se indica a continuación permite detectar CO en un ambiente, cuyas concentraciones pueden afectar la salud de las personas.
 Esta prueba es complementaria al resto de las que se hacen en el recinto. En consecuencia, se realizará, antes de encender los artefactos y durante el funcionamiento de los mismos, en conjunto con las pruebas de medición de tiro y CO corregido. En todo caso, con el fin de lograr resultados reales, se ha determinado que el paso 1 de este procedimiento se ejecute antes de iniciar las mediciones de tiro y CO corregido:
@@ -307,48 +306,62 @@ Nota: Mientras se realizan las pruebas de tiro y CO corregido, el operador deber
 4.3.5 Modelo de Informe:
 Para informar los resultados de la inspección de artefactos, se deberá utilizar el facsímil que se entrega en los anexos de esta Resolución, Formulario Nº 05 ''Declaración de Inspección''.
 4.4 Inspección de Tuberías:
-Con el objeto de verificar la hermeticidad de la instalación de gas, se deberá efectuar una prueba en baja o en media presión, según corresponda.
-4.4.1 Prueba de Hermeticidad en Baja Presión:
-Esta prueba se realizará con aire o gas:
-a) Para Instalaciones Nuevas:
-Se realizará según lo establecido en el artículo 153º punto 2) del D.S. 222 de Economía.
-b) Para Instalaciones en Uso:
-La prueba se realiza a la presión de servicio de la instalación que se inspecciona, siguiendo el procedimiento siguiente:
-1. Verificar que todas las llaves de control de los artefactos y pilotos estén cerradas, y las llaves de paso estén abiertas.
-2. Conectar al sistema una T en una de cuyas ramas se conecta un manómetro tipo U, con un intervalo de medición de 500 mm H2O y una resolución de 1 mm H2O, o un manómetro digital con un rango de medición de 10000 Pa (1000 mm H2O) y una resolución de 10 Pa (1 mm H2O).
-En caso que la prueba se realice con aire, conectar a la otra rama de la T la fuente de aire.
-3. Elevar la presión hasta la presión de servicio de la instalación y cerrar el suministro del gas de prueba.
-4. Esperar el tiempo suficiente para que se alcance el equilibrio térmico. Si se observa un aumento de presión en el manómetro, la temperatura del sistema está aumentando y se debe esperar minutos adicionales hasta su estabilización.
-5. Abrir alguna llave de control para producir una disminución de presión de 50 Pa (5 mm H2O) en el manómetro; cerrar inmediatamente la llave de control.
-6. Registrar cualquier variación de presión en el manómetro en los siguientes dos minutos.
-7. Si la presión aumenta, existe una filtración en la válvula de suministro del gas de prueba. En dicho caso, la válvula debe ser reemplazada y la prueba repetirse.
-8. Si la presión disminuye, existe una fuga en el sistema.
-9. Si la prueba es realizada con aire, se deberá purgar exhaustivamente los artefactos y tuberías, de manera que se garantice la inexistencia de aire en el circuito de gas.
+Con el objeto de verificar la hermeticidad de la instalación de gas, se deberá efectuar una prueba a la matriz interior y a la instalación interior, según corresponda.
+4.4.1 Prueba de hermeticidad de matriz interior
+a) Instalaciones nuevas
+Esta prueba la realizará un inspector - certificador autorizado por SEC. Previo a la prueba, el inspector deberá solicitar a la empresa distribuidora los antecedentes relativos a la instalación de la matriz, tales como certificado de aprobación de los tubos, calificación de los soldadores, informes de radiografías de las soldaduras, etc. Copia de estos antecedentes se adjuntarán a los antecedentes de la inspección efectuada por los inspectores - certificadores.
+Dependiendo del tipo de gas, esta prueba se realizará en baja o en media presión:
+a.1) Baja presión (gas de ciudad)
+Deberá realizarse conforme a lo dispuesto en el artículo 95 del decreto Nº 739, de 1993, del Ministerio de Economía, Fomento y Reconstrucción (D.O. de fecha 09.12.94).
+a.2) Media presión
+· Gas de ciudad: Deberá realizarse conforme a lo dispuesto en el artículo 95 del decreto Nº 739, de 1993, del Ministerio de Economía, Fomento y Reconstrucción (D.O. de fecha 09.12.94).
+· Gas licuado de petróleo: Deberá realizarse conforme a lo dispuesto en el artículo 154 del decreto Nº 222, de 1995, del Ministerio de Economía, Fomento y Reconstrucción (D.O. de fecha 25.04.96).
+· Gas natural: Mientras no se dicte una disposición nacional sobre el particular, deberá realizarse conforme a lo dispuesto en el artículo 95 del decreto Nº 739, de 1993, del Ministerio de Economía, Fomento y Reconstrucción (D.O. de fecha 09.12.94).
+b) Instalaciones en uso
+Las matrices interiores, sean de gas de ciudad, gas licuado o gas natural, que se encuentren en uso a la fecha de vigencia de la presente resolución, deberán ser inspeccionadas de la siguiente manera:
+b.1) Por los Inspectores
+El inspector - certificador autorizado por SEC evaluará si existen fugas usando un detector de gas para verificar la hermeticidad a lo largo de toda la matriz interior (aguas arriba del medidor de gas), con una velocidad de desplazamiento tal que le permita detectar las posibles fugas, y con especial atención en aquellas zonas que correspondan a uniones, llaves u otras singularidades. En caso de no detectarse fuga, esta prueba se considerará aprobada (sello verde); si se detectase fuga de gas, la inspección debe ser rechazada (sello rojo), situación que deberá ser puesta de inmediato en conocimiento de la empresa distribuidora, con copia a SEC.
+b.2) Por las empresas distribuidoras
+Efectuarán una prueba de hermeticidad, utilizando para ello la presión de servicio. El resultado de la inspección deberá ser comunicado a los usuarios por escrito, quienes deberán adjuntarlo al informe de inspección periódica efectuada por los inspectores - certificadores, y una copia deberá quedar a disposición de SEC en las oficinas de la empresa distribuidora.
+El documento de constancia de la prueba deberá contener las condiciones en que se realizó (presión y tiempo de la prueba), el personal responsable y el criterio de aceptación o rechazo.
+Las empresas distribuidoras de gas deberán verificar anualmente las matrices interiores del 25% de las instalaciones que ellas abastecen, distribuyendo este porcentaje en forma uniforme a lo largo del tiempo. La información correspondiente a estas verificaciones deberá estar a disposición de SEC en las oficinas de la empresa distribuidora.
+4.4.2 Prueba de hermeticidad de instalación interior
+Esta prueba la realizará el inspector - certificador.
+a) Instalaciones nuevas
+Dependiendo del tipo de gas, esta prueba se realizará en baja o en media presión.
+a.1) Baja presión
+Deberá realizarse conforme a lo dispuesto en el artículo 153 punto 2) del decreto Nº 222, de 1995, del Ministerio de Economía, Fomento y Reconstrucción (D.O. de fecha 25.04.96).
+a.2) Media presión
+Deberá realizarse conforme a lo dispuesto en el artículo 154 punto 2) del decreto Nº 222, de 1995, del Ministerio de Economía, Fomento y Reconstrucción (D.O. de fecha 25.04.96).
+b) Instalaciones en uso
+b.1) Baja presión
+La prueba se realizará a la presión de servicio de la instalación que se inspecciona, siguiendo el procedimiento siguiente:
+A. Verificar que todas las llaves de paso estén cerradas.
+B. Conectar al sistema una T en una de cuyas ramas se conecta un manómetro apropiado para el rango de presiones a determinar. En caso que la prueba se realice con aire, conectar a la otra rama de la T la fuente de aire.
+C. Elevar la presión hasta la presión de servicio de la instalación y cerrar el suministro del gas de prueba.
+D. Esperar el tiempo suficiente para que se alcance el equilibrio térmico. Si se observa un aumento de presión en el manómetro, la temperatura del sistema está aumentando y se debe esperar minutos adicionales hasta su estabilización.
+E. Abrir alguna llave de control para producir una disminución de presión de 50 Pa (5 mm H2O) en el manómetro; cerrar inmediatamente la llave de control.
+F. Registrar cualquier variación de presión en el manómetro en los siguientes dos minutos.
+G. Si la presión aumenta, existe una filtración en la válvula de suministro del gas de prueba. En dicho caso, la válvula debe ser reemplazada y la prueba repetirse.
+H. Si la presión disminuye, existe una fuga en el sistema.
+I. Si la prueba es realizada con aire, se deberá purgar exhaustivamente los artefactos y tuberías, de manera que se garantice la inexistencia de aire en el circuito de gas.
 La prueba se considerará aceptada cuando la pérdida de presión en el manómetro durante los dos minutos del período de ensayo sea igual o inferior a 70 Pa (7 mm H2O). Si el sistema no cumple con el requisito indicado, se considera que la instalación no es apta para el uso (sello rojo).
-Nota: Para baja presión se podrá usar como referencia el método alternativo definido en la norma australiana AG 601, punto 2.6, última versión, u otro método normalizado que permita un nivel de fuga que no constituya un defecto crítico o mayor. Sin embargo, estos métodos no serán aceptados para efectos de una verificación oficial.
-4.4.2 Prueba de Hermeticidad en Media Presión:
-1. Aislar la matriz interior a ensayar. Quemar el gas, cuando corresponda y luego ventear la matriz al exterior, nunca en un recinto confinado o en áreas en que existan fuentes de ignición.
-2. Insertar en el sistema un manómetro tipo Bourdon relleno con glicerina con un rango de medición apropiado, una resolución de 0,1 bar y un cuadrante de diámetro mínimo de 100 mm.
-3. Aplicar al sistema la siguiente presión: Para el caso de instalaciones nuevas tres veces la presión de servicio.
-Para las inspecciones posteriores se aplicará la presión de servicio.
-4. Registrar cualquier pérdida de presión en el manómetro en los siguientes diez minutos.
-5. Rechazar la instalación al existir cualquier pérdida de presión en el lapso de 10 minutos del período de ensayo.
-6. Localizar las fugas de gas usando un detector de gas.
-7. Si la prueba es realizada con aire, se deberá purgar exhaustivamente los artefactos y tuberías, de manera que se garantice la inexistencia de aire en el circuito de gas.
-Nota: Al realizar la prueba de hermeticidad, se deberá tener especial cuidado en verificar válvulas, tapagorros, tapatornillos y cualquier fitting asociado; cuando la prueba se realice con aire, se deberá purgar la línea adecuadamente.
-4.4.2.1 Coordinación con Empresa Distribuidora de Gas:
-La prueba de hermeticidad en media presión deberá hacerse en forma coordinada con la empresa distribuidora de gas, especialmente en aquellos casos en que deban manipularse partes de la instalación que son de propiedad de la distribuidora (por ejemplo: medidores). Para dicho efecto, el Inspector enviará un comunicado a la empresa distribuidora solicitando una fecha y hora para realizar dicha prueba, solicitud que deberá ser respondida en un período que no sea superior a una semana a contar de la fecha de la comunicación.
-Esta prueba debería realizarse en un lapso no superior a 2 semanas posteriores al término de la inspección, salvo casos debidamente justificados, que deberán ser informados a la Superintendencia.
-Durante el proceso de inspección, si no se ha realizado la prueba de hermeticidad en media presión, el inspector evaluará si existen fugas usando un detector de gas para verificar la hermeticidad a lo largo de toda la matriz interior (del medidor de gas hacia atrás).
-En caso de no detectarse fuga esta prueba quedará pendiente (sello amarillo), en espera de la prueba de hermeticidad.
-Si se detectase fuga gas la inspección debe ser rechazada (sello rojo).
-Nota: En todos los casos que para realizar la inspección sea necesario intervenir algún artefacto o parte de la instalación que sea de propiedad o deba ser mantenida o manipulada por la empresa de gas, se deberá proceder en forma similar a lo anteriormente expuesto.
+Nota: Para baja presión se aceptará también como método alternativo el definido en la forma australiana AG 601, punto 2.6, última versión, u otro método normalizado que permita un nivel de fuga que no constituya un defecto crítico o mayor.
+b.2) Media presión
+A. Aislar la tubería a ensayar. Quemar el gas cuando corresponda y luego ventear la tubería al exterior, nunca en un recinto confinado o en áreas en que existan fuentes de ignición.
+B. Insertar en el sistema un manómetro tipo Bourdon con un intervalo de medición apropiado, una resolución de 0,1 bar y un cuadrante de diámetro mínimo de 100 mm.
+C. Aplicar al sistema la presión de servicio.
+D. Registrar cualquier pérdida de presión en el manómetro en los siguientes diez minutos.
+E. Rechazar la instalación al existir cualquier pérdida de presión en el lapso de 10 minutos del período de ensayo.
+F. Localizar las fugas de gas usando un detector de gas.
+G. Si la prueba es realizada con aire, se deberá purgar exhaustivamente los artefactos y tuberías, de manera que se garantice la inexistencia de aire en el circuito de gas.
+Nota: Al realizar la prueba de hermeticidad, se deberá tener especial cuidado en verificar válvulas, tapagorros, tapatornillos y cualquier fitting asociado.
 4.4.3 Informe de Pruebas de Hermeticidad:
 Las pruebas de hermeticidad, tanto de baja como de media presión, se informarán de acuerdo a los formularios ''Declaración de Inspección'' y ''Declaración de Prueba de Hermeticidad en Media Presión'' respectivamente, los que se acompañan en los anexos de esta resolución (formularios Nº 5 y Nº 06).
 5.- Resultados de la Evaluación
 5.1 Comunicación de Defectos a Usuarios:
 Las deficiencias detectadas en la inspección, deberán ser comunicadas por escrito por los inspectores a los usuarios y a la Administración, para lo cual se deberá dejar una copia de los informes y comunicados que emita el inspector.
-Es responsabilidad de los propietarios reparar y regularizar las instalaciones, a través de los servicios de personal autorizado (instaladores autorizados por la Superintendencia, Servicios Técnicos Autorizados o la Distribuidora, según corresponda).
+Es responsabilidad de los propietarios reparar y regularizar las instalaciones, a través de los servicios de personal autorizado (instaladores autorizados por la Superintendencia, Servicios Técnicos Autorizados para los efectos de la reparación o mantención de los artefactos,o la Distribuidora, según corresponda).
 5.2 Comunicación de Defectos Críticos a la Autoridad:
 Los Inspectores comunicarán de inmediato a la Superintendencia y a la empresa distribuidora correspondiente los defectos críticos, mediante el formulario ''Comunicación de Defectos Críticos'', que se acompaña en los anexos (Formulario Nº 7), además deberá dejar una copia en poder del administrador o propietario.
 Dicho comunicado no podrá sobrepasar las 24 horas de detectados los defectos. Se deberán tomar medidas para disminuir los riesgos a la comunidad (ventilar, cerrar llaves de paso de artefactos, señalizar el peligro y comunicar a la comunidad, etc.).
@@ -381,10 +394,10 @@ Antes de la realización de cualquier inspección, el usuario debe estar en cono
 El inspector deberá comunicar lo anterior en forma escrita a los usuarios y a la Administración, distinguiendo claramente una inspección de otra y los costos asociados.
 5.7 Registro o Base de Datos Computacional de Inspecciones:
 Cada inspección será registrada computacionalmente, de acuerdo a la estructura, formato y software que defina la Superintendencia.
-El inspector deberá declarar en la Superintendencia, bajo este sistema, cada inspección que finalice, en un plazo inferior a dos semanas de terminada la inspección.
+El inspector deberá declarar en la Superintendencia, bajo este sistema, cada inspección que finalice, en un plazo inferior a treinta días de terminada la inspección.
 6.- Certificación
-Una vez realizadas las inspecciones, el inspector deberá emitir un certificado de aceptación o rechazo de las instalaciones o de certificación pendiente, de acuerdo al facsímil que se acompaña en los anexos (Formulario Nº 08), adjuntando las respectivas evaluaciones de conductos colectivos, artefactos y detección de fugas. Copia del certificado deberá ser entregada a la empresa distribuidora, a la Administración y Junta de Vigilancia, y al propietario de la instalación cuando corresponda.
-El inspector deberá conservar en su poder, hasta que se efectúe una nueva inspección periódica, todo documento que respalde las verificaciones realizadas, tales como hoja de inspección de terreno, fotografías, videos, informes, copias de los distintos formularios mencionados en esta resolución, etc., los cuales podrán ser requeridos por la Superintendencia cuando lo estime conveniente. Además, deberá dejar en poder de la comunidad una copia de los antecedentes antes mencionados.
+Una vez realizadas las inspecciones, el inspector deberá emitir un certificado de aceptación o rechazo de las instalaciones o de certificación pendiente, de acuerdo al facsímil que se acompaña en los anexos (Formulario Nº 08). Copia del certificado deberá ser entregada a la empresa distribuidora.
+El inspector deberá conservar en su poder, hasta que se efectúe una nueva inspección periódica, todo documento que respalde las verificaciones realizadas, tales como hoja de inspección de terreno, fotografías, videos, informes, evaluaciones de conductos colectivos, artefactos y detección de fugas, copias de los distintos formularios mencionados en esta resolución, etc., los cuales podrán ser requeridos por la Superintendencia cuando lo estime conveniente. Además, deberá dejar en poder de la comunidad una copia de los antecedentes antes mencionados.
 7.- Marcado
 Las instalaciones aprobadas, rechazadas o pendientes (sello verde, rojo o amarillo), ya sean las de uso común como las individuales, deberán ser identificadas con el sello autoadhesivo característico del resultado de la inspección.
 Los sellos asociados a las instalaciones interiores (sello de radio de 5 cm.) deberán ser colocados en un lugar de fácil acceso que identifique la instalación respectiva, por ejemplo en los medidores de gas de los departamentos inspeccionados. El sello que representa el conjunto de las instalaciones interiores y comunes (sello de radio de 10 cm.) deberá quedar en un lugar visible y de fácil acceso, por ejemplo en la entrada del edificio (puerta o ventanal de acceso).
@@ -395,19 +408,19 @@ Las discrepancias que se produzcan entre los inspectores y los usuarios serán r
 9.1 Control recíproco de los Inspectores:
 Cada veinte (20) trabajos de inspección realizados (independientemente del resultado), el inspector deberá verificar o controlar un trabajo de inspección realizado por otro inspector.
 Los Controles:
-· Deberán seguir el procedimiento definido por la Superintendencia.
-· La Superintendencia podrá ordenar que se realicen en cualquier lugar del territorio nacional.
-· Serán costeados por el inspector que los ejecuta.
-· Los resultados deberán ser comunicados a SEC mensualmente.
-· Se realizarán controles a instalaciones equivalentes en tamaño al promedio de las últimas 20 inspecciones realizadas por el Inspector que realiza el control. El tamaño promedio estará dado por las siguientes variables:
+Deberán seguir el procedimiento definido por la Superintendencia.
+La Superintendencia podrá ordenar que se realicen en cualquier lugar del territorio nacional.
+Serán costeados por el inspector que los ejecuta.
+Los resultados deberán ser comunicados a SEC mensualmente.
+Se realizarán controles a instalaciones equivalentes en tamaño al promedio de las últimas 20 inspecciones realizadas por el Inspector que realiza el control. El tamaño promedio estará dado por las siguientes variables:
 Potencia Total, Cantidad de Conductos y Cantidad Departamentos.
-· Se realizarán a las instalaciones que la Superintendencia determine y el inspector deberá comunicar a la autoridad que ya ha completado las 20 inspecciones respectivas.
+Se realizarán a las instalaciones que la Superintendencia determine y el inspector deberá comunicar a la autoridad que ya ha completado las 20 inspecciones respectivas.
 Si en un lapso de 6 meses un inspector ha revisado menos de 20 instalaciones, éste deberá controlar una instalación equivalente en tamaño al 5% del total de las instalaciones inspeccionadas en los últimos 6 meses, después del último control.
 9.2 Control de las Empresas Distribuidoras de Gas:
 Las empresas distribuidoras de gas no podrán mantener el suministro de gas, ni entregar gas a aquellas instalaciones de gas que no estén con su inspección periódica vigente, salvo que existan situaciones que, fundadamente, así lo justifiquen. Para lo cual, se deberá presentar a la Superintendencia un informe con las razones para posponer la inspección, una nueva fecha de realización y las medidas de resguardo que se han adoptado.
 La Superintendencia fiscalizará el cumplimiento estricto de las instrucciones señaladas en esta resolución, particularmente las actividades de certificación (inspección periódica), como las de control. El incumplimiento de éstas será sancionado de acuerdo con la normativa legal y reglamentaria vigente.
 10.- Sanciones
-Además de las sanciones contempladas en la reglamentación vigente, los inspectores que emitan certificados de instalaciones que no cumplan con el presente procedimiento, serán sancionados de acuerdo a las disposiciones vigentes.
+Los inspectores que emitan certificados, los inspectores que emitan certificados de instalaciones que no cumplan con el presente procedimiento, serán sancionados de acuerdo a las disposiciones vigentes. D.O. 20.08.1999
 La Superintendencia fiscalizará el cumplimiento de estas instrucciones, haciendo valer la responsabilidad infraccional de los Administradores, Juntas de Vigilancia, usuarios y propietarios, en caso de no acatamiento de las disposiciones legales y reglamentarias pertinentes, sin perjuicio de adoptar las medidas que estime procedentes en resguardo de la seguridad de las personas, entre ellas, ordenar la suspensión inmediata del suministro de gas a los edificios que no hayan efectuado esta inspección obligatoria dentro de plazo.
 Toda inspección, realizada por un inspector autorizado, que no cumpla con los procedimientos vigentes, deberá ser efectuada nuevamente. Sin perjuicio de las sanciones ya señaladas, será responsabilidad del inspector que realizó dicha inspección que ella se repita y deberá ser sin costo para los usuarios.
 2º Déjanse sin efecto las resoluciones exentas de SEC Nº 768 de fecha 22 de septiembre de 1998 y Nº 1.001 de fecha 3 de diciembre de 1998.
