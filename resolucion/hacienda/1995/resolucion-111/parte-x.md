@@ -1,0 +1,2 @@
+Modifícase, a contar desde el 29 de agosto de 1995, la tasa de interés corriente para operaciones no reajustables en moneda nacional de menos de noventa días, determinada en el Certificado N° 1995/8, publicado en el Diario Oficial de 4 de agosto de 1995, en cuanto dicha tasa queda reemplazada por la de 22,68% anual.
+En consecuencia, desde la misma fecha, la tasa de interés máximo convencional para operaciones no reajustables en moneda nacional de menos de 90 días es de 34,02% anual.-
