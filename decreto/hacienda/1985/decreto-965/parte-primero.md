@@ -1,0 +1,1 @@
+Primero.- Decláranse prescindibles y autorízase al Tesorero General de la República para enajenar 14.186.477 acciones de capital de la Empresa Nacional de Electricidad S.A., de propiedad del Fisco, representadas por los títulos N° 000042 extendido por 13.187.400 acciones y N° 000117 extendido por 999.077 acciones.
