@@ -1,0 +1,3 @@
+1.- Declárase disuelta la personalidad jurídica de la entidad denominada "Fundación de Menores San Antonio" y/o "Fundación San Antonio", cuya sigla es "FUMESAN", concedida por Decreto No. 21 de 09 de enero de 1989, y con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán a la "Congregación Religiosa del Buen Pastor", entidad que no tiene personalidad jurídica concedida por este Ministerio.
+3.- La entrega de los bienes a la institución señalada en el párrafo anterior, se hará por el señor Intendente de la Región Metropolitana, bajo inventario valorado, que se levantará en acta triplicada, debiendo remitirse copia de dicho inventario y del acta de entrega al Ministerio de Justicia.
