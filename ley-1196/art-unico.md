@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir, hasta la suma de cuatro mil ochocientos setenta i siete pesos cincuenta i dos centavos en pagar las comisiones que devengaron en el año 1897 diversos ajentes postales de la República
