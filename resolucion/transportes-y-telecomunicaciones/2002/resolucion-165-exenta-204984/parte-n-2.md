@@ -1,0 +1,1 @@
+2º Las tarifas del servicio postal Ultracom Operaciones Especiales serán las contenidas en el numeral 14 de la resolución exenta Nº 17 del 16 de febrero de 2001 y el comunicado general Nº 15 de fecha 20 de febrero de 2001, ambas de la Empresa de Correos de Chile.
