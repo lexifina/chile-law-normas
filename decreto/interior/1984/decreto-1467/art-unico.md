@@ -1,0 +1,1 @@
+Artículo único.- La calle denominada "Inés Matte Urrejola", en su tramo norte-sur, ubicada en la comuna de Providencia, de la Región Metropolitana de Santiago pasará a denominarse "Piñones" por será continuación de ,aquella que recibe esta denominación.
