@@ -1,0 +1,3 @@
+ARTICULO IV
+El Gobierno de la República de Chile autorizará la exportación a la República Popular Federativa de Yugoeslavia de las mercaderías enumeradas en la Lista A anexa al presente Convenio y concederá todas las facilidades posibles para la realización de dichas exportaciones, de acuerdo con sus leyes y reglamentaciones vigentes.
+Por su parte, el Gobierno de la República Popular Federativa de Yugoeslavia otorgará, conforme a sus leyes y reglamentaciones vigentes y de acuerdo con el presente Convenio, los permisos necesarios para la importación de las mercaderías enumeradas en la referida Lista A., así como todas las facilidades posibles para la realización de dichas importaciones.
