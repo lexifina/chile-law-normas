@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese en el Diario Oficial, comuníquese a la Municipalidad de Puerto Octay y Archívese.- Julio Maiers Pardo, Intendente Regional, Presidente Consejo Regional Desarrollo Xa. Región "Los Lagos".- Alberto Berndt Bahamondes, Secretario Ejecutivo, Consejo Regional Desarrollo.
