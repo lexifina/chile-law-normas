@@ -1,0 +1,1 @@
+Noveno Si durante la emisión de la certificación se cometen errores de escritura, el formulario no debe ser enmendado y se cruzará una línea diagonal para inutilizarlo o anularlo, procediendo a generar un nuevo formulario. El original del documento anulado debe ser entregado al Servicio junto con el formulario que consigne la información efectiva del desembarque.

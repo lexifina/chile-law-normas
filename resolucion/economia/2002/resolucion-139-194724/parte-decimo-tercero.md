@@ -1,0 +1,1 @@
+Décimo tercero Diariamente antes de las 12:00 horas de cada día los Usuarios deberán entregar en la oficina del Servicio de su jurisdicción los formularios originales del formulario emitidos durante el día anterior. El Servicio no recibirá a tramite los formularios que no tengan incorporada la certificación de la Entidad Auditora.
