@@ -1,0 +1,3 @@
+NOMBRA EN CARGO QUE INDICA A DON RENE MARIO BOBADILLA LOPEZ
+Núm. 22.- Santiago, 20 de Abril de 1990.- Vistos: Estos antecedentes; las necesidades del Servicio; el D.S. No.196 de 19 de marzo del presente año, que acepta a don Sergio Espinaza Urriola, la renuncia voluntaria al cargo de Secretario Regional Ministerial de Bienes Nacionales de la XII Región, grado 6º EUR., a contar del 19 de marzo del año en curso; el DFL No.71 de 1990, del Ministerio de Bienes Nacionales; en virtud de lo dispuesto en la Ley No.18.834 de 1989, que aprueba el Estatuto Administrativo y en los DL Nos.575 de 1974 y 937 de 1975,
+Resuelvo:
