@@ -1,0 +1,1 @@
+Por tanto, haciendo uso de la facultad que me confiere la parte 19 del artículo 73 de la Constitucion Política del Estado, dispongo i mando que el presente Protocolo se cumpla i lleve a efecto en todas sus partes como lei de la República".
