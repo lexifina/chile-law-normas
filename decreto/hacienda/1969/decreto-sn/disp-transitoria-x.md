@@ -1,0 +1,1 @@
+Artículo transitorio: Las obligaciones impuestas al Servicio de Minas del Estado, por los artículos 6° y 9° del decreto N° 936, de 1967, serán cumplidas por esta Repartición en el presente año, en el curso del mes de Febrero.
