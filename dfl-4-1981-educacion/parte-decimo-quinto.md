@@ -1,0 +1,1 @@
+Artículo décimo quinto: Para los efectos de las obligaciones contraídas conforme a los artículos precedentes, los alumnos se considerarán plenamente capaces. Dichas obligaciones se extinguirán por la muerte del deudor.
