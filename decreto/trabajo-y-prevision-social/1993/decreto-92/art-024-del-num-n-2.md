@@ -1,0 +1,1 @@
+Artículo 24°: La contablidad del Servicio estará a cargo de un Contador de la Junta Nacional de Jardines Infantiles, el que deberá confeccionar el Balance Anual, como también el Presupuesto Operativo del Servicio.

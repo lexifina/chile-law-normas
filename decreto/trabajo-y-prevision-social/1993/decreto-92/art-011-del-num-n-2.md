@@ -1,0 +1,1 @@
+Artículo 11°: La reincorporación de quienes hayan sido expulsados conforme a la letra c) del art. 9, procederá a solicitud del afectado por una sola vez y transcurridos 2 años desde la aplicación de la sanción.

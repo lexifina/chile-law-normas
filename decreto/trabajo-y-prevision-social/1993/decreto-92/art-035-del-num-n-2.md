@@ -1,0 +1,1 @@
+Artículo 35°: Las cuotas que el afiliado adeude al Servicio de Bienestar por préstamos o por concepto de crédito de casas comerciales o de cualquier índole, no podrán en ningún caso exceder del 30% de la remuneración imponible para pensiones del afiliado o de su pensión, según corresponda.
