@@ -1,0 +1,2 @@
+Por Resolución Exenta No. 352 de 30.10.85, de la Subsecretaría de Telecomunicaciones, se aprueba el Instructivo Relativo a los Servicios Limitados de Telecomunicaciones que requieren permiso, de acuerdo a la Ley General de Telecomunicaciones y su correspondiente Reglamento.
+El citado Instructivo se refiere a los aspectos formales de las solicitudes que deben presentarse para este tipo de servicio y estará a disposición de los interesados en la Oficina de Partes de la Subsecretaría de Telecomunicaciones, Amunátegui No. 139, Santiago.
