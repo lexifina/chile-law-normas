@@ -1,0 +1,4 @@
+APRUEBA MODIFICACION DEL PLAN REGULADOR COMUNAL DE NOGALES
+Valparaíso, 10 de Agosto de 1989.- Con esta fecha se ha dictado la siguiente resolución:
+Núm. 26.- Vistos: Lo dispuesto en los Arts. 2º de la Ley Nº 16.391 y 12º del D.L. Nº 1.305 de 1976; el D.S. Nº 397 (V. y U.) de 1977, los Arts. 4º, 43º, 44º y 45º inciso primero del D.F.L. Nº 458 (V. y U.) de 1975, Ley General de Urbanismo y Construcciones, el D.S. Nº 180 (V. y U.) del 7 de Octubre de 1988, la Orden de Servicio Nº 01 de fecha 25 de Enero de 1989 de la Secretaría Regional Ministerial de Vivienda y Urbanismo y lo dispuesto en el Art. 9º del D.S. Nº 397 (V. y U.) de fecha 24 de Noviembre de 1976, el Decreto Alcaldicio Nº 73 de fecha 25 de Abril de 1989, el Ord. Nº N-10 de fecha 6 de Julio de 1989 del Depto. de Desarrollo Urbano e Infraestructura, y los demás antecedentes que se acompañan:
+Resuelvo:
