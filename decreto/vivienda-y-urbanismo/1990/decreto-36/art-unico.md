@@ -1,0 +1,3 @@
+Artículo único: Agrégase el siguiente artículo transitorio al DS No. 44 (V. y U.), de 1988:
+"Artículo 5° transitorio.- A los beneficiarios del tramo de valor de vivienda de hasta 400 UF, de los llamados a postulación del Sistema General Unificado de Subsidio Habitacional correspondientes al año 1990, que tengan contrato de ahorro vigente y modificado al 28-02-90, inclusive, se aplicará la norma de excepción contenida en el número 2 del inciso segundo del artículo 1° transitorio del presente decreto.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de este decreto en el plazo de cinco días.
