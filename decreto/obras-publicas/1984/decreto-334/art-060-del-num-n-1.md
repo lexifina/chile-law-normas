@@ -1,0 +1,4 @@
+Artículo 60°.- El consultor deberá presentar un programa detallado de la forma en que ejecutará los trabajos contratados, en el plazo señalado en el contrato, o si éste no hubiera sido definido, a más tardar catorce días después de la puesta en vigencia del contrato.
+Este programa deberá incluir los plazos y etapas definidos en el contrato, ya sea que éstos hayan sido exigidos por la Dirección contratante o propuestos en su oferta por el consultor.
+El programa deberá ser entregado al inspector fiscal, quien lo enviará al Jefe del Departamento o Jefe Regional, para su aprobación y sólo tendrá validez oficial después de esa aprobación, la cual deberá producirse dentro de los catorce días siguientes su presentación, sin reparos por parte del Inspector.
+Este trámite podrá ser obviado o simplificado, a criterio del Director respectivo, en contratos cuyo plazo de ejecución sea inferior a 90 días.

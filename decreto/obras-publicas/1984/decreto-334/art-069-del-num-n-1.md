@@ -1,0 +1,2 @@
+Artículo 69°.- Los pagos se harán mediante la presentación de Estados de Pago, por cada etapa del trabajo de consultoría aprobada por el inspector, en las formalidades y oportunidades establecidas en el contrato y por los montos ahí fijados.
+Cuando en el contrato se haya establecido reembolso de gastos, éstos se incluirán en los estados de pago, pero sólo se aceptarán aquellos que correspondan al parlado cubierto por el estado de pago y siempre que hayan sido incluidos explícitamente como procedentes en el contrato.
