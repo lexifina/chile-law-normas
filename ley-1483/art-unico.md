@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de cinco mil pesos ($ 5,000) al ítem 27 de la partida 2.a del presupuesto del Ministerio del Interior, para gastos jenerales de la Secretaría de la Cámara de Diputados.
