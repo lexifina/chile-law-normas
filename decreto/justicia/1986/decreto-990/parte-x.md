@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Radio Club Punta Arenas", con domicilio en !a provincia de Magallanes, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 27; con fecha 09 de mayo de 1986, y la escritura pública otorgada el 02 de octubre de 1986, ante los Notarios Públicos de Punta Arenas, don Fernando Ríos Olavarría, y de Santiago, don Miguel Garay Figueroa, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
