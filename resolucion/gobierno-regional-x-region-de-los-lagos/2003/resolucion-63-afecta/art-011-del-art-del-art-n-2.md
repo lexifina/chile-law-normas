@@ -1,0 +1,4 @@
+ARTICULO 11 .- Antejardines: Se exigirá antejardín en toda construcción, reconstrucción, alteración y ampliación que se emplace dentro de una cuadra donde el 50% o más de su longitud ya disponga de antejardines y la zonificación indicada en el artículo 29 lo exija.
+Respecto a la profundidad del antejardín se aplicará lo dispuesto en el artículo 29 de la presente Ordenanza.
+En los predios esquinas y cuando el destino sea vivienda unifamiliar, se exigirá antejardín cuando corresponda exclusivamente en el frente en que se ubique el acceso a la vivienda quedando el otro costado liberado de tal exigencia. No obstante lo anterior, cuando el predio enfrente dos vías de carácter estructurante, definidas en el Artículo 32 de la presente Ordenanza, lo consignado precedentemente no será aplicable.
+En los planos de loteos, de terrenos superiores a 1 há, habrá libertad para establecer o no antejardines, cuando estos no hayan sido establecido en el presente Plan Regulador.
