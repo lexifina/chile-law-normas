@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Juan Pablo Segundo Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada con fecha 29 de Marzo de 1990, ante don Rubén Galecio Gómez, Notario Público de la ciudad de Santiago, y agregada al final del respectivo registro bajo el número 22.
