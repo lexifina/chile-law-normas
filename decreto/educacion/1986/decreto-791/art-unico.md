@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico el edificio de Avenida Libertad No. 250, entre las calles 3 y 4 Norte, incluido el parque que lo circunda con el grupo escultórico "La Defense" emplazado en los jardines de su frontis, y todos los objetos que le pertenecen o forman parte de él, de Viña del Mar, V Región de Valparaíso.
