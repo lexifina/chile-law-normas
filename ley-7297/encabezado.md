@@ -1,0 +1,2 @@
+DESTINA A BENEFICIO DE LA UNIVERSIDAD DE CHILE EL MAYOR IMPUESTO QUE SE APLIQUE A LOS LICORES NACIONALES El Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
