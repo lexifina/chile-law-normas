@@ -1,0 +1,4 @@
+1º Acéptase, a contar del 1º de mayo de 2003, la renuncia presentada por don Carlos Alberto Massad Abud, al cargo de consejero y Presidente del Banco Central de Chile.
+2º Desígnase, a contar del 1º de mayo de 2003, a don Vittorio Corbo Lioi, RUT. Nº 4.965.604-1, en el cargo de consejero del Consejo del Banco Central de Chile, en reemplazo de don Carlos Alberto Massad Abud y por el tiempo que falte para completar el período del consejero que reemplaza.
+3º Asimismo, nómbrase a contar de la misma fecha antes señalada, a don Vittorio Corbo Lioi, en el cargo de Presidente del Consejo del Banco Central de Chile, por el tiempo que se le nombra como consejero.
+4º El señor Corbo Lioi, por razones de buen servicio, asumirá sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
