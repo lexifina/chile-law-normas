@@ -1,0 +1,2 @@
+1.- Prohíbese a los dueños de apiarios identificados en el punto 2° movilizar dentro y fuera de la Comuna de Casablanca material biológico apícola, salvo que esté amparado por un certificado oficial en el que conste que el apiario fue sometido al diagnóstico de la varroasis en dos oportunidades sucesivas con un intervalo mínimo de 15 días con resultado negativo. La vigencia de dicho certificado oficial será de 30 días.
+2.- Toda infracción a esta Resolución será sancionada de acuerdo al DFL RRA. No. 16 de 1963.
