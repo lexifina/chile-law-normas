@@ -1,0 +1,1 @@
+Requiérase al Notario Sr. Arturo Carvajal Escobar, de la Séptima Notaría de Santiago, para que haga constar la caducidad del derecho a inscripción, al margen de la escritura pública de constitución del Partido "Democrático Nacional" otorgada ante aquel Ministro de Fe con fecha 28 de Diciembre de 1987.
