@@ -1,0 +1,3 @@
+1º.- Autorízase a la I. Municipalidad de Lo Barnechea para transferir a la sociedad Luz Andes S.A. la concesión de servicio público de distribución de energía eléctrica que detenta, indicada en el Considerando 1º de la presente resolución, incluidas las servidumbres definitivas, temporales o de ocupación.
+2º.- La sociedad Luz Andes S.A., dentro del plazo de seis meses, contado desde la fecha de publicación en el Diario Oficial de la presente resolución, deberá cumplir con todas las condiciones que el D.F.L. Nº 1, ya citado, establece para ser concesionario.
+3.- La presente resolución deberá ser reducida a escritura pública por el interesado, antes de 30 días contados desde su publicación en el Diario Oficial.
