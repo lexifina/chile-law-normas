@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 1 de 05 de enero de 1989 se ha aprobado, a contar del año escolar 1989, un plan especial de estudio para el Colegio The British School, de Punta Arenas, para la Educación Media Humanístico - Científica.-
