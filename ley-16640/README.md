@@ -1,6 +1,6 @@
 # Ley 16.640: REFORMA AGRARIA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28596&idVersion=1967-07-28>
-- Date: 1967-07-28 (LeyChile (BCN), versión «Texto Original» vigente desde el 28 de julio de 1967 (1967-07-28); publicada en el Diario Oficial el 28 de julio de 1967, promulgada el 16 de julio de 1967)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28596&idVersion=1989-01-07>
+- Date: 1989-01-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de enero de 1989 (1989-01-07))
 - Text layer: html
 - Units: 368
