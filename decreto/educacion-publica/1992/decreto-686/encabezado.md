@@ -1,0 +1,2 @@
+ACEPTA RENUNCIA QUE INDICA Y NOMBRA RECTOR DEL INSTITUTO PROFESIONAL DE OSORNO A PERSONA QUE SEÑALA Núm. 686.- Santiago, 08 de Octubre de 1992.- Visto: Lo dispuesto en el D.F.L. N° 159, de 1981, de Educación; decreto supremo de Educación N° 683, de 1990; carta de 28 de septiembre de 1992 del Presidente de la Junta Directiva del Instituto Profesional de Osorno; y en los artículos 32 N° 12 y 35 de la Constitución Política de la República de Chile,
+Decreto:
