@@ -1,0 +1,1 @@
+Artículo único.- Autorízase a contar del presente año escolar al Colegio De los Sagrados Corazones, Monjas Francesas, de Viña del Mar, para suprimir en 3ro. y 4to. año de Enseñanza Media Humanístico Científico, las actividades complementarias de Laboratorio o Taller de Pr ctica del Inglés y Academia de Cultura Francesa.
