@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA INVERTIR LA CANTIDAD DE CINCUENTA MILLONES DE PESOS EN LAS OBRAS PUBLICAS QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
