@@ -1,0 +1,1 @@
+Séptimo: En todo caso, los beneficiarios deberán arbitrar las medidas necesarias para garantizar el acceso público de funcionarios o empleados de servicios públicos, tales como: Municipalidades, empresas de electricidad, teléfonos, agua potable, alcantarillado, correos, bomberos, ambulancias, Carabineros, etc.
