@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Amigos del Hogar de Ancianos San José de La Unión", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 12 de julio y 23 de diciembre de 1991, otorgadas ante el Notario Público de La Unión, don Boris Alejandro Osnovikoff Romero.
