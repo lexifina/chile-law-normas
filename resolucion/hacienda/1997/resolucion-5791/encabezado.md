@@ -1,1 +1,1 @@
-(sin texto)
+EXTRACTO DE RESOLUCION Nº 5.791, DE 1997
