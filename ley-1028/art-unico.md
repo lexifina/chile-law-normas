@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los grandes servicios prestados a la República por el jeneral de brigada don José Velásquez, concédese a su viuda e hijas solteras una pension anual de cinco mil pesos ($ 5,000), que gozarán en conformidad a la lei de montepío militar.
