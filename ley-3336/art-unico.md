@@ -1,0 +1,1 @@
+Artículo único.- Concédese un suplemento de doce mil pesos al ítem 1,723 de la partida 11 del Presupuesto de Instruccion Pública, que consulta fondos para la impresión de los Anales de la Universidad i demas publicaciones ordenadas por el Consejo de Instruccion Pública.
