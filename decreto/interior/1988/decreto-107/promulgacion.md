@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio Fernández Fernández, Ministro del Interior.- Dante Santoni Compiano, Teniente Coronel (E), Ministro de Hacienda subrogante.- Luis Salas Romo, Ministro de Vivienda y Urbanismo subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Fernando Salamanca Itojas, Subsecretario del Interior subrogante.
