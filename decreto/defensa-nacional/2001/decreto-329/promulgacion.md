@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Mario Fernández Baeza, Ministro de Defensa Nacional.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Carlos Cruz Lorenzen, Ministro de Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento.- Angel Flisfisch Fernández, Subsecretario de Marina.
