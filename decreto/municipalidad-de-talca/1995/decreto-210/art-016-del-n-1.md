@@ -1,0 +1,1 @@
+Artículo 16°: Se permitirá el uso de instrumentos o equipos musicales en aquellos establecimientos que los empleen como medio de entretenimiento para sus huéspedes y siempre que funcionen en el interior de manera de no producir molestias al vecindario.

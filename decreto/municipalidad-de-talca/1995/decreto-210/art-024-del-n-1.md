@@ -1,0 +1,1 @@
+Artículo 24°: En general se prohíbe todo ruido o sonido que por su duración e intensidad ocasione molestias al vecindario sea de día o de noche, que se produzcan en el aire, en la vía pública o locales destinados a la habitación, comercio, industria o a las diversiones y pasatiempos.
