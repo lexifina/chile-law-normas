@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA Nº 40, DE 1987
+Núm. 120.- Santiago, 29 de Enero de 1988.- Vistos: lo dispuesto en la Ordenanza Nº 40 sobre derechos municipales por permisos, concesiones y servicios municipales de fecha 31 de diciembre de 1987, publicada en el Diario Oficial de fecha 08 de enero de 1988; decreto secc. 2da. Nº 1.042 de fecha 29 de septiembre de 1987; Oficio Nº 295 de fecha 20 de enero de 1988 del Departamento del Tránsito y Transporte Público; Oficios Nºs. 848 y 913 ambos de fecha 27 de enero de 1988 del Departamento de Obras Municipales; y en uso de las atribuciones que me confiere el Decreto Ley Nº 1289 de 1976, que contiene la Ley Orgánica de Municipalidades,
+Decreto:
