@@ -1,0 +1,1 @@
+7º Las piezas teatrales tendrán ademas el privilejio de no poder representarse en ningun teatro de Chile sin permiso escrito de su autor ó de sus herederos, durante la vida del primero, y los cinco años concedidos a los últimos.
