@@ -1,7 +1,0 @@
-DEROGA EL DECRETO Nº 544, DE 1996. NOMBRA SECRETARIO REGIONAL MINISTERIAL DE BIENES NACIONALES SUBROGANTE DE LA X REGION DE LOS LAGOS A PERSONA QUE INDICA
-Núm. 21 exento.- Santiago, 3 de febrero de 1997.- Vistos: Estos antecedentes; el Oficio Nº 134, de fecha 15 de enero de 1997, de la Secretaría Regional Ministerial de Bienes Nacionales de la X Región de Los Lagos; y la Providencia Int. Nº 42, de 28 de enero de 1997, del Sr. Subsecretario de Bienes Nacionales.
-Considerando:
-Que, mediante Decreto Nº 544, de fecha 20 de agosto de 1996, del Ministerio de Bienes Nacionales, se nombró como Secretario Regional Ministerial de Bienes Nacionales Subrogante de la X Región de Los Lagos a doña Gilda Quichel Abarca, para el caso de ausencia o impedimento del Secretario Regional Ministerial de Bienes Nacionales de la X Región de Los Lagos; Que, la funcionaria antes individualizada solicitó, mediante nota de fecha 14 de enero del año en curso, reconsiderar el orden de subrogancia dispuesto para esa Secretaría Regional, con el objeto de atender en mejor forma las tareas propias asignadas a ella;
-Que, es de imprescindible necesidad determinar a la persona que tendrá la subrogancia legal del señor Secretario Regional Ministerial de Bienes Nacionales de la X Región de Los Lagos, en caso de ausencia o impedimento del titular; y
-Teniendo presente: Lo dispuesto en el artículo 75º, letra a), de la Ley 18.834, que aprobó el Estatuto Administrativo; y, el D.S. Nº 654, de 1994, del Ministerio del Interior y sus modificaciones,
-D e c r e t o:
