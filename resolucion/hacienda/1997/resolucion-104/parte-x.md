@@ -1,0 +1,4 @@
+1. Declárase que el Agente de la sucursal en Chile de The First National Bank of Boston hoy BankBoston, National Association, ha puesto en conocimiento de esta Superintendencia el mencionado cambio de nombre.
+2. Apruébase el cambio de nombre de la sucursal en Chile de The First Nacional Bank of Boston, la que pasará a denominarse BankBoston, National Association; pudiendo usar también las siglas de BankBoston N.A. o BankBoston.
+3. Suprímese el Nº 4 de la Resolución Nº 38, de esta Superintendencia, ya citada, con lo cual la sucursal de BankBoston, National Association, tiene duración indefinida.
+Inscríbase esta Resolución en el Registro de Comercio del Conservador de Bienes Raíces de Santiago y publíquese en el Diario Oficial, todo ello dentro de 60 días contado desde la fecha de esta Resolución, anotándose al margen de la inscripción de la Resolución que autorizó la instalación de la sucursal.-
