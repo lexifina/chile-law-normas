@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Conchalí de Educación, Salud y Atención de Menores Coresam", con domicilio en la comuna de Conchalí, provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio el instrumento protocolizado con fecha 20 de Julio de 1981, bajo el N°58, del Registro correspondiente al mismo mes y año, ante el notario público de Santiago, don Alvaro Bianchi Rosas.
+3.-La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N°349, de 1974, y sus modificaciones.
