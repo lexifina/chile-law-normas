@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Nelly Méndez Padilla, para todos los efectos legales, el tiempo servido desde el 5 de Julio al 15 de Agosto de 1955; desde el 1º de Septiembre al 29 de Enero de 1956; desde el 20 de Abril al 25 de Mayo de 1956, y desde el 16 de Mayo al 31 de Diciembre de 1957.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
