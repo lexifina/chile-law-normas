@@ -6,4 +6,7 @@ d) Con el aporte mensual de sus afiliados jubilados de hasta el 1% de sus pensio
 e) Con los intereses de los préstamos que otorga el Servicio de Bienestar a sus afiliados;
 f) Con las comisiones que perciba en virtud de los convenios que celebre con terceros para el otorgamiento de beneficios a los afiliados;
 g) Con las sumas provenientes de herencias, legados, donaciones y erogaciones voluntarias, y
-h) Con los demás bienes o recursos que el Servicio de Bienestar obtenga a cualquier título.
+h) Con los excedentes que generan la administración
+de servicios dependientes.
+i) Con los demás bienes o recursos que el Servicio
+de Bienestar obtenga a cualquier título.
