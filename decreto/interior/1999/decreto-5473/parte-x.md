@@ -1,0 +1,1 @@
+Rectifícase el nombre de la beneficiaria de la pensión otorgada por gracia, mediante decreto supremo de Interior Nº 725, de 11 de mayo de 1989, en el sentido de dejar establecido que el nombre correcto es Leontina Flores Tamayo, RUT 3.709.840-K, y no Ana Leontina Flores Tamayo como se consignó en el citado documento.
