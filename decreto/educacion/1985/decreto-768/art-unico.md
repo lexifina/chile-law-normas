@@ -1,0 +1,1 @@
+Artículo único.- Desaféctase de la calidad de Santuario de la Naturaleza, el predio denominado "Fundo San Enrique", ubicado en el Valle del Arrayán, comuna de Las Condes, provincia de Santiago, Región Metropolitana, de una extensión aproximada de 11.000 hectáreas, calidad que le fue otorgada por decreto supremo de Educación No. 726 de 1973.
