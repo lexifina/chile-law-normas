@@ -1,1 +1,0 @@
-Por resolución N° 310, de 20 de Junio de 1984, de la Subsecretaria de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Sociedad Pesquera Guanaye Ltda., domiciliada en la comuna de Providencia, para instalar y operar un establecimiento de cultivo de ostión del Norte, en seis sectores ubicados en Bahía de Mejillones del Sur, II Región.
