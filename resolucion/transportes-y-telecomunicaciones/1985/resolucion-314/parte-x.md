@@ -1,0 +1,3 @@
+1.- Exclúyese a las naves de bandera italiana como, asimismo, a las naves retadas y operarias por empresas navieras italianas del transporte marítimo de carga general de puertos chilenos a puertos de Venezuela y viceversa.
+2.- La exclusión a que se refiere el número precedente, regirá mientras las naves de propiedad o fletadas por la Empresa Marítima del Estado se encuentren impedidas de acceder al transporte marítimo de mercaderías desde, puertos de Italia a puertos de Venezuela y viceversa, circunstancia que será oportunamente calificada por la Comisión.
+3.- La Dirección General del Territorio Marítimo y de Marina Mercante, fiscalizará el cumplimiento de la presente resolución.
