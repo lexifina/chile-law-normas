@@ -1,0 +1,1 @@
+Desígnase a contar del 11 de marzo de 2000, al señor Jaime Rubén Pérez de Arce Araya, RUT 7.547.546-2, en el cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería, quien por razones de buen servicio asumirá sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
