@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la Política Nacional para la Participación del Estado Chileno en Operaciones de Mantenimiento de la Paz, cuyo contenido, objetivos y funciones se adjuntan en documento anexo, que forma parte integrante de este decreto.
