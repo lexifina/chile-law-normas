@@ -1,0 +1,2 @@
+1.- En cumplimiento de las disposiciones legales señaladas en los considerandos, los formularios 29 que los contribuyentes presenten a contar del día 1º de septiembre de 1997, serán procesados por el Servicio de Impuestos Internos.
+2.- El Servicio de Impuestos Internos, de acuerdo a lo dispuesto en el inciso segundo del artículo 30 del Código Tributario, entregará las informaciones procedentes producto del procesamiento, a que se refiere el numeral anterior, que el Servicio de Tesorerías requiera para el cumplimiento de sus atribuciones legales.
