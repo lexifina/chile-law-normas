@@ -1,8 +1,4 @@
-APRUEBA LOS ACTOS Y CONTRATOS PARA LA EXPLORACION Y
-EXPLOTACION ENTRE CODELCO-CHILE Y LA SOCIEDAD ASARCO
-EXPLORATION COMPANY CHILE, DEL GRUPO DE CONCESIONES
-MINERAS, EN LA COMUNA DE CALAMA, DE PROPIEDAD DE
-CODELCO-CHILE
+APRUEBA LOS ACTOS Y CONTRATOS PARA LA EXPLORACION Y EXPLOTACION ENTRE CODELCO-CHILE Y LA SOCIEDAD ASARCO EXPLORATION COMPANY CHILE, DEL GRUPO DE CONCESIONES MINERAS, UBICADAS EN LA COMUNA DE CALAMA,PROVINCIA DEL LOA, II REGION DE ANTOFAGASTA, DE PROPIEDAD DE CODELCO-CHILE.
 PROSPECTO EL LOA
 Santiago, 19 de junio de 1997.- Hoy se decretó lo que sigue:
 Núm. 132.- Visto: Lo dispuesto por la Ley 19.137; en el Estatuto Especial contenido en el artículo 3º transitorio de la Constitución Política de la República de Chile; el Decreto Ley 1.350 de 1976; el Decreto Supremo Nº 96, de 1992, del Ministerio de Minería; lo solicitado por la Corporación Nacional del Cobre de Chile, en Oficio Nº PE-97/149 de 17 de abril de 1997; el Acuerdo Fundado del Directorio de la Corporación Nacional del Cobre de Chile, Nº 07 de fecha 2 de abril de 1997; Resolución Nº 520 de 1996 que fija el texto refundido, coordinado y sistematizado de la Resolución Nº 55 de 1992 de la Contraloría General de la República; el artículo 32 Nº 8, de la Constitución Política de la República de Chile, y
