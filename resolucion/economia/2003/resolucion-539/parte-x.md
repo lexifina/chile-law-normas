@@ -1,0 +1,2 @@
+1.- Suspéndase transitoriamente, por el plazo de cinco años, contado desde la fecha de término de vigencia de la resolución Nº 1.758 de 1997, de esta Subsecretaría, la inscripción en el Registro Artesanal de la I a la XII regiones, en todas sus categorías, en la sección pesquería del recurso Loco (Concholepas concholepas), por haber alcanzado el estado de plena explotación en todo el litoral del país.
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
