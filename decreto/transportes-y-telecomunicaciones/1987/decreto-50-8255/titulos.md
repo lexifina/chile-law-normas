@@ -15,6 +15,7 @@ Grado de Servicio
 Intercepción
 Condiciones Anormales de Operación
 Características y Facilidades en los Centros de Conmutación que Atiende una Zona Rural
+Del uso de medios pertenecientes a concesionarias de servicio público telefónico.
 Título 2. Plan Técnico Fundamental de Transmisión Telefónica.
 Equivalente de Referencia Corregido Global
 Distribución del Equivalente de Referencia Corregido
@@ -27,6 +28,7 @@ Señalización entre Centros de Conmutación
 Señalización en Líneas de Abonados
 Tonos Auditivos
 Línea Bloqueada
+Estructura de la numeración.
 Procedimiento de Marcación
 CAPITULO V De los Modos de Tarificación
 CAPITULO VI De las Disposiciones Finales
