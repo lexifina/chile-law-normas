@@ -1,0 +1,1 @@
+"Artículo único.- Declárase ilegal el llamado a retiro del Mayor de Carabineros don Luis Fuenzalida Fuenzalida dispuesta por la Junta Calificadora de Méritos del año 1960 y facúltase a la Contraloría General de la República para extender una nueva cédula de retiro en conformidad al artículo 36° de la ley N° 11.595"
