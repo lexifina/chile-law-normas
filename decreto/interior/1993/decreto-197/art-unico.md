@@ -1,0 +1,2 @@
+Artículo único. Concédese, por Gracia, a doña María Virginia Vidal Vidal, una pensión equivalente a un y medio ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquél a que hace referencia el inciso 1° del artículo 4405 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del presupuesto vigente del Tesoro Público.
