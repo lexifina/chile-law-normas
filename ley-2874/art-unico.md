@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para reorganizar la Escuela de Sub-Oficiales i para invertir durante el año de 1914 hasta la suma de trescientos mil pesos ($ 300,000) en el pago de los servicios correspondientes a dicho establecimiento.
