@@ -12,4 +12,4 @@ Carrera : Ingeniería Civil de Industrias
 (jornada diurna)
 Grado Académico : Licenciado en Ciencias de la
 Ingeniería.
-Título Profesional: Ingeniero Civil Industrial.
+Título Profesional: Ingeniero Civil de Industrias.
