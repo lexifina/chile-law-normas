@@ -1,0 +1,1 @@
+Artículo transitorio. El Director de Bienes Nacionales del Ministerio de Tierras y Colonización procederá a inscribir como bien del Estado en el Registro de Propiedades del Conservador de Bienes Raíces de Magallanes, el territorio ubicado dentro de los límites definidos por el decreto supremo N.o 1,747, del 6 de Noviembre de 1940, del Ministerio de Relaciones Exteriores.
