@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 12 de mayo de 2003, la renuncia voluntaria presentada por el señor Antonino Prado Castro, RUT 4.829.229-1, al cargo de Secretario Regional Ministerial de Minería, de la III Región de Atacama, grado 4º de la Planta Directiva, de la Secretaría y Administración General del Ministerio de Minería, declarándose que el funcionario indicado trabajó hasta la fecha señalada.
+2º Déjase constancia que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo ni tiene cargos pendientes.
