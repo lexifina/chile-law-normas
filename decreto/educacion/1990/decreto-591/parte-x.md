@@ -1,0 +1,1 @@
+Desígnase en calidad de miembro titular del Consejo Superior de Desarrollo Tecnológico del Fondo Nacional de Desarrollo Científico y Tecnológico, hasta el 13 de Febrero de 1993, al Sr. Luigi Ciampi Panno, R.U.T. No. 4.844.105-K.
