@@ -1,0 +1,3 @@
+Mediante la resolución exenta Nº 4.722 de 29.10.2004 del Servicio Nacional de Aduanas, se aprueban las instrucciones para la transmisión electrónica del documento Manifiesto Internacional de Carga/Declaración de Tránsito Aduanero (MIC/DTA).
+El procedimiento contemplado en esta resolución podrá ser utilizado a contar del 25 de noviembre de 2004 para los MIC/DTA que sean presentados en la Aduana de Los Andes. En las otras Aduanas del país, la presentación del MIC/DTA deberá continuar efectuándose de acuerdo a las normas de la resolución Nº 9.190 de 1992 y sus modificaciones.
+El texto íntegro de esta resolución se encuentra publicado en el sitio web del Servicio Nacional de Aduanas: www.aduana.cl.
