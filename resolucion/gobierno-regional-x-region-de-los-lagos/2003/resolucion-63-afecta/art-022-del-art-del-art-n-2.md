@@ -1,0 +1,4 @@
+ARTICULO 22.- Cuerpos salientes de la edificación : A partir de la altura de 3m. podrán existir cuerpos salientes de la linea oficial, hasta un ancho máximo de 1,80 m.
+Respecto a cuerpos salientes que no constituyen espacios cerrados, como balcones, marquesinas, vigas, cornisas, pisos en volado, vigas, cortinas y toldos, podrán tener un saliente de la linea oficial hasta de un ancho máximo de 2,50 m. o bien el ancho de la acera disminuida en 0,50 m.
+Las salientes no podrán afectar la arborización de las calles.
+En General se procurará que el diseño de marquesinas propuestas por los diseñadores, armonice en el diseño del edificio y conjunto, manteniendo para ello continuidad de salientes, alturas y materiales que contribuyan a caracterizar y unificar los frentes de vias. Estas marquesinas serán exigibles en las edificaciones nuevas, de equipamiento, que se construyan en las calles San Carlos, San José, San Francisco, Irarrázabal, dentro de la Zona ZU-1.

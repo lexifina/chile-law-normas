@@ -1,0 +1,1 @@
+ARTICULO 21.- Normas para el desplazamiento de personas descapacitadas por espacios de uso público: Se aplicarán las prescripciones indicadas en el art. 2.2.8. de la Ordenanza General de Urbanismo y Construcciones D.S. 75 de 2001.
