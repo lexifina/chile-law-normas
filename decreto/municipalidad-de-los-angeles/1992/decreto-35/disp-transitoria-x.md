@@ -1,0 +1,1 @@
+Artículo Transitorio.- Excepcionalmente, para las construcciones ejecutadas con anterioridad a Enero de 1992, se aplicará una rebaja del 50% de los derechos contemplados en el Artículo N° 12, siempre que la regularización se efectúe ante la D.O.M. hasta el 30 de Abril de 1992.
