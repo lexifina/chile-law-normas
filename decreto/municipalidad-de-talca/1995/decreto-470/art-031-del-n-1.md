@@ -1,0 +1,1 @@
+Artículo 31°: Las infracciones a las disposiciones establecidas precedentemente serán sancionadas con multas que van desde 0,1 hasta 6 U.T.M. correspondiendo su conocimiento al Juzgado de Policía Local, previa denuncia de particulares afectados, de Carabineros o Inspectores Municipales, sin perjuicio de las sanciones establecidas en el Código Sanitario.

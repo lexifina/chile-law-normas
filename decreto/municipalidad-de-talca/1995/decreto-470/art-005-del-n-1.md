@@ -1,0 +1,2 @@
+Artículo 5°: Las personas que ordenen o hagan descargar o cargar cualquier clase de mercaderías o materiales, deberán hacer barrer o retirar los residuos que haya caído a la vía pública, faenas que deberán ejecutarse sin entorpecer el libre tránsito vehicular y peatonal.
+Si se desconociere a la persona que dio la orden, será responsable el conductor del vehículo y, a falta de éste, el ocupante de la propiedad donde se haya efectuado la carga o descarga.
