@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Recolectores de Material Reciclable, Coormar Limitada, de sigla Coormar Ltda., de la ciudad de Santiago, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada al final de los registros de don Aliro Veloso Muñoz, Notario Público de la ciudad de Santiago, bajo el Nº 10.335-98, con fecha 17 de noviembre de 1998.
