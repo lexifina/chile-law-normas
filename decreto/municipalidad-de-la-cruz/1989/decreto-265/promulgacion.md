@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional de Valparaíso, Departamento de Obras Municipales, publíquese en el Diario Oficial de la República, Tesorería Municipal, a quienes corresponda, regístrese y archívese.- Sergio Rojas Bustamante, Alcalde.- Manuel Araya Castillo, Secretario Municipal (S).
