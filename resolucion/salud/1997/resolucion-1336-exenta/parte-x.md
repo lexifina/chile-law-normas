@@ -329,7 +329,9 @@ INDUSTRIAS (D.S. 10/90 DE VIVIENDA Y URBANISMO) 37,556
 2.1.5 CERTIFICADO DE CAMBIO DE RAZON SOCIAL 9,821
 2.1.6 CERTIFICADO DE AUTORIZACION SANITARIA VIGENTE 5,200
 2.1.7 CERTIFICADO DE APTITUD PARA EL CONSUMO
-HUMANO (ALIMENTOS) INCLUYE INSPECCION Y/O TOMA DE MUESTRAS, EL VALOR DEL ANALISIS DEBERA CANCELARSE EN EL INSTITUTO DE SALUD
+HUMANO (ALIMENTOS) INCLUYE INSPECCION
+Y/O TOMA DE MUESTRAS, EL VALOR DEL ANALISIS
+DEBERA CANCELARSE EN EL INSTITUTO DE SALUD
 PUBLICA O EN EL LABORATORIO DEL SERVICIO DE
 SALUD CORRESPONDIENTE 9,821
 2.2 OTROS
@@ -379,13 +381,12 @@ INTERNACIONES ENTRE 1001 KG. Y 2000 KG. 20,073
 POR CADA 2 TONELADAS ADICIONALES 1,730
 CON UN MAXIMO DE 103,807
 4.- INSPECCIÓN DE MATADEROS
-LOS PROPIETARIOS O REPRESENTANTES LEGALES DE
-MATADEROS DEL PAÍS PODRÁN OPTAR PARA EL
-SERVICIO DE INSPECCIÓN MÉDICO-VETERINARIA DE
-LOS ANIMALES QUE SE BENEFICIAN EN ELLOS Y DE
-LAS CARNES, POR ALGUNA DE LAS TARIFAS QUE A
-CONTINUACIÓN SE INDICAN CON UN MÍNIMO DE:
-22.211
+Los propietarios o representantes legales
+de mataderos del país podrán optar para el
+servicio de inspección médico veterinaria
+de los animales que se benefician en ellos
+y de las carnes, por alguna de las tarifas indicadas en los puntos 4.1 y 4.2, con un
+mínimo de 22.211
 4.1. ARANCEL POR CADA ANIMAL INSPECCIONADO:
 POR CADA ANIMAL BOVINO, EQUINO O AUQUÉNIDO
 SE APLICARÁ UNA TARIFA DE: 2.092
@@ -394,30 +395,47 @@ CINO SE APLICARÁ UNA 1.569
 TARIFA DE:
 POR CADA ANIMAL OVINO O CAPRINO SE
 APLICARÁ UNA TARIFA DE: 264
-POR CADA AVE, CONEJO U OTRA ESPECIE
-DE TALLA MENOR SE APLICARÁ UNA
+POR CADA AVE, CONEJO U OTRA ESPECIE DE TALLA MENOR SE APLICARÁ UNA
 TARIFA DE: 123
-4.2. ARANCEL POR CADA PROFESIONAL MÉDICO-
-VETERINARIO:
-ARANCEL MENSUAL POR CADA PROFESIONAL
-MÉDICO-VETERINARIO EN JORNADA DIURNA
-NORMAL DE 8 HORAS DE TRABAJO EN EL
-MATADERO, SE APLICARÁ UNA
-TARIFA DE : 914.546
-ARANCEL DIARIO POR CADA PROFESIONAL
-MÉDICO-VETERINARIO EN JORNADA
-DIURNA NORMAL DE 8 HORAS DE TRABAJO
-EN EL MATADERO, SE APLICARÁ UNA
-TARIFA DE: 44.422
-ARANCEL DIARIO POR CADA PROFESIONAL
-MÉDICO-VETERINARIO EN JORNADA
-DIURNA NORMAL DE 4 HORAS DE TRABAJO
-EN EL MATADERO, SE APLICARÁ UNA
-TARIFA DE: 22.211
-ARANCEL MENSUAL CON 4 HORAS DE
-TRABAJO DIURNO EN MATADERO POR
-PROFESIONALES MÉDICO-
-VETERINARIOS : 446.295
+4.2. Arancel por cada profesional médico-
+veterinario.
+. Arancel mensual por cada profesional
+médico-veterinario en jornada diurna normal de 8 horas de trabajo en el
+matadero, se aplicará una tarifa de:
+914.546
+. Arancel mensual por cada profesional
+médico-veterinario en jornada diurna
+normal de 4 horas de trabajo en el
+matadero, se aplicará una tarifa de:
+446.295
+. Arancel diario por cada profesional
+médico-veterinario en jornada
+diurna normal de 8 horas de trabajo
+en el matadero, se aplicará una
+tarifa de: 44.422
+. Arancel diario por cada profesional
+médico-veterinario en jornada
+diurna normal de 4 horas de trabajo
+en el matadero, se aplicará una
+tarifa de: 22.211
+4.3. Arancel por cada técnico de apoyo:
+Los propietarios o representantes
+legales de mataderos del país
+habilitados para la exportación de sus productos, podrán solicitar
+la participación en la referida
+inspección médico veterinaria de
+técnicos de apoyo de dicho proceso
+de inspección.
+. Arancel mensual por cada técnico
+de apoyo en jornada diurna normal
+de 8 horas de trabajo en el
+matadero, se aplicará una tarifa
+de 300.000
+. Arancel mensual por cada técnico
+de apoyo en jornada diurna normal
+de 4 horas de trabajo en el
+matadero, se aplicará una tarifa
+de 150.000
 5.- ANALISIS DE LABORATORIO DE ALIMENTOS
 5.1 GENERALES
 5.1.1 ANALISIS PROXIMAL (NO INCLUYE FIBRA CRUDA)
