@@ -1,0 +1,2 @@
+Reglamento de policía. Se pone en vijencia el formado en 1811
+Considerando el Gobierno por una parte que nunca mas bien que en las presentes circunstancias es necesario afianzar la tranquilidad pública, la seguridad de los ciudadanos, i vijilar sobre los perturbadores del órden i paz del Estado; i atendiendo por otra parte que estos fines no podrán lograrse si no adoptamos un Reglamento de Policía trabajando con un profundo exámen i conocimiento de las circunstancias políticas de este pais: despues de las mas sérias meditaciones he venido en decretar i decreto lo que sigue:
