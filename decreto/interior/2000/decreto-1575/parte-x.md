@@ -1,0 +1,1 @@
+1.- Acéptase, a contar del 11 de marzo de 2000, la renuncia voluntaria presentada a su cargo de Director, grado 1º-C de la EUR, de la Dirección de Seguridad Pública e Informaciones, por don Mario E. Papi Beyer (5.204.014-0).
