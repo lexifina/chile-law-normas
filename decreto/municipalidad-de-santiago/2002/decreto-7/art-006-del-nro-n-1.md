@@ -1,0 +1,2 @@
+Artículo Nº 6. Lavado de Autos:
+Las playas de estacionamiento que realicen lavado de autos; salvo que se disponga de un sistema ambulante a base de carros de lavado; deberán contar con un área pavimentada bordeada de canaletas perimetrales protegidas con rejilla que permitan eliminar el agua. Esta área deberá aislarse del resto de los estacionamientos mediante tabiques, a una altura mínima de 1.80 m y no ser visible desde la vía pública.
