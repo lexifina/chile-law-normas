@@ -1,0 +1,1 @@
+ARTICULO 1° TRANSITORIO Mientras la Academia referida en el artículo 7° letra f) de este Reglamento no tenga existencia legal, hará sus veces la Academia de Ciencias Sociales, Políticas y Morales del Instituto de Chile.
