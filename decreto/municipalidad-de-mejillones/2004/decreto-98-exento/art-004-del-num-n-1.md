@@ -1,0 +1,1 @@
+Artículo 4º: Es deber de los habitantes de la comuna dar cumplimiento a la presente Ordenanza, procurando incentivar su conocimiento en otras personas, con el objeto de mantener el aseo, ornato y proteger el medio ambiente de la Comuna de Mejillones.

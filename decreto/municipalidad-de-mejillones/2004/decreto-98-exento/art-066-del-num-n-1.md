@@ -1,0 +1,1 @@
+Artículo 66º: El cobro de otros servicios y/o derechos establecidos en la presente ordenanza, se realizará a la Ilustre Municipalidad de Mejillones, previa tasación por la Dirección de Obras Municipales cuando corresponda, según lo establecido en la Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios.

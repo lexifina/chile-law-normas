@@ -1,0 +1,1 @@
+Artículo 10º: Queda prohibido botar, abandonar, y/o depositar escombros, chatarra y vehículos abandonados en los bienes nacionales de uso público no autorizados para tales efectos, Todo permiso para depositar escombros en lugares públicos estará sujeto a las condiciones y a la temporalidad que establezca el permito municipal.
