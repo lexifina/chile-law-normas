@@ -1,0 +1,2 @@
+Invalídase, para todos los efectos legales, el Decreto Alcaldicio Secc. 1a. No. 1.345 de 24 de Agosto de 1989, publicado en el Diario El Mercurio y en el Diario Oficial los días 26 y 28 del mes de Julio de 1989, respectivamente. La Dirección de Obras Municipales dictará las resoluciones y demás actos administrativos indispensables para dar cumplimiento a lo dispuesto por el presente Decreto Alcaldicio.
+Publíquese por una vez en el Diario Oficial y en un diario de circulación comunal.
