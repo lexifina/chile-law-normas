@@ -1,0 +1,1 @@
+Artículo 3°.- Durante los cinco primeros años de vigencia de esta ley, los riesgos de crédito sólo podrán ser asegurados por compañías del primer grupo que tengan por objeto exclusivo precisamente cubrir este tipo de riesgos, pudiendo además cubrir los de garantía y fidelidad.
