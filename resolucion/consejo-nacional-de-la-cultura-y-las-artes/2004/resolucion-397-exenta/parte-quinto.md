@@ -1,0 +1,1 @@
+Artículo quinto: Fíjese como fecha de recepción de las designaciones o proposiciones y las respectivas aceptaciones previas de las personas designadas o propuestas, señaladas en los artículos primero y segundo de esta resolución, para el día 13 de mayo de 2004.

@@ -1,0 +1,8 @@
+FIJA PROCEDIMIENTO PARA LA CONSTITUCION DEL CONSEJO DE FOMENTO DE LA MUSICA NACIONAL
+Núm. 397 exenta.- Valparaíso, 20 de abril de 2004.- Considerando:
+Que, la ley Nº 19.928, del Ministerio de Educación de fecha 31 de enero de 2004, crea el Consejo de Fomento de la Música, y ella establece que el Estado de Chile apoya, estimula, promueve y difunde la labor de los autores, compositores, artistas e intérpretes, y ejecutantes, recopiladores, investigadores y productores de fonogramas chilenos, forjadores del patrimonio de la música nacional, para la preservación y fomento de la identidad cultural.
+Que, el Consejo de Fomento de la Música, según dicha ley, forma parte del Consejo Nacional de la Cultura y las Artes, y que corresponde a su Presidente nombrar o designar las personas designadas o propuestas por las entidades de carácter nacional más representativas que los agrupe.
+Que, asimismo, corresponde al Presidente del Consejo Nacional de la Cultura y las Artes, convocar a los rectores de universidades chilenas que gocen de plena autonomía para designar a dos académicos.
+Que, de lo señalado anteriormente, es necesario fijar un procedimiento para la constitución del Consejo de Fomento de la Música Nacional.
+Visto: Lo dispuesto en la ley Nº 19.891, de 23 de agosto de 2003; en los artículos 3º y 4º de la ley Nº 19.928, de 31 de enero de 2004, ambas del Ministerio de Educación; ley Nº18.575 del Ministerio del Interior, de 5 noviembre de 1986; ley Nº19.880 del Ministerio Secretaría General de la Presidencia, de 29 de mayo de 2003 y la resolución Nº 520 y sus modificaciones, del año 1996 de la Contraloría General de la República,
+Resuelvo:
