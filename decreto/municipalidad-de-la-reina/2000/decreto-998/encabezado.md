@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE DERECHOS, CONCESIONES, PERMISOS Y SERVICIOS
+Núm 998.- La Reina, 21 de diciembre de 2000.- Vistos: El decreto alcaldicio Nº 49, de fecha 20 de enero de 2000, que fija texto refundido, coordinado y actualizado de la ordenanza de la comuna de La Reina sobre derechos, concesiones, permisos y servicios; el Acuerdo Nº 744, de fecha 19 de diciembre de 2000, del Concejo Municipal de La Reina; el decreto alcaldicio Nº 111, de fecha 7 de febrero de 1997, sobre subrogancias; y en uso de las atribuciones que me confieren los artículos 20 y 63, de la Ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades.
+D e c r e t o:
