@@ -1,0 +1,4 @@
+1º.- Modifícase el Plan Regulador Comunal de Molina aprobado por Decreto Supremo No.163 de Septiembre de 1988 y publicado en el Diario Oficial el 25 de Octubre de 1988, de conformidad a lo graficado en el Plano Seccional PSM-1 escala 1:1000 que por la presente Resolución se aprueba y en los términos que se indica:
+Se cambia la ubicación de Avda. Norte, desde su inicio en Avda. Norte y Avda. Poniente por el Oriente, hasta su término en calle Doctor Hurtado en su lado Poniente. El nuevo trazado pasa por el deslinde Sur del Estadio ANFA, tomándose posteriormente el eje paralelo al límite Urbano Norponiente de la ciudad de Molina. Se disminuye el ancho de la Avda. de 35 m. a 25 m. en toda su extensión.
+2º.- Publíquese el texto íntegro de la presente Resolución en el Diario Oficial y en el diario de mayor circulación de la Comuna.
+3º.- Archívese un ejemplar oficial del Plano PSM-1 en el Conservador de Bienes Raíces respectivo.
