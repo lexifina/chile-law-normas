@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para que invierta hasta la suma de doce mil treinta i tres libras esterlinas quince chelines (L12,033.15.0) en pagar el valor de los billetes fiscales suministrados por la Compañía Americana de Billetes de Banco.
