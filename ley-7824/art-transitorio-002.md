@@ -1,0 +1,1 @@
+Artículo 2.o Un año después de la fecha en que empiece a regir la presente ley se aplicará lo dispuesto en los artículos 2.o y 3.o, a aquellos fondos que se encontraren en las condiciones señaladas por esos artículos.
