@@ -1,0 +1,3 @@
+DISPOSICIONES TRANSITORIAS
+Artículo Nº 1.- Otorgue el plazo de 1 año, contado desde la fecha en que entre a regir la presente ordenanza, a los propietarios de los cables o líneas a que se refiere. el artículo 1º definitivo, que a la misma fecha se encuentren en la situación descrita en dicho artículo, según catastro general o sectorial confeccionado por la Municipalidad, para retirarlo si no obtuviese el permiso o concesión correspondiente.
+Para los efectos de la confección del catastro aludido en el párrafo precedente, la Municipalidad solicitará, a las empresas propietarias correspondientes, información de las líneas, postaciones, generadores e instalaciones en general, que posean en los bienes nacionales de uso público de la comuna.
