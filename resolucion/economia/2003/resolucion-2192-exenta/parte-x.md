@@ -1,0 +1,1 @@
+Por resolución exenta Nº2.192, de 9 de septiembre de 2003, de esta Subsecretaría, autorízase a CONSERVERA SACRAMENTO S.A., para ampliar actividades pesqueras de transformación, en orden a incorporar a la planta ubicada en Eulogio Goycolea Nº720, Calbuco, X Región, en la línea de elaboración de Congelado, el recurso hidrobiológico Juliana.
