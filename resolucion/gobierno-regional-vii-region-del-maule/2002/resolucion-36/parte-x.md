@@ -1,0 +1,3 @@
+Modifícase, la resolución (A) Nº 71, de fecha 5 de diciembre de 2001, del Gobierno Regional del Maule, que promulga modificación al Plan Regulador Comunal de Linares, tomada razón con fecha 28 de diciembre de 2001, por la Contraloría Regional del Maule, en la forma siguiente:
+1.- Reemplázase en los Considerandos letras a), i) y k) y en la parte resolutiva Nºs 1 y 2, la referencia que en todos ellos se hace a la "Zona Z R-4", por la expresión "Zona Z-4"; y
+2.- Reemplázase en la parte resolutiva Nº 2, cuando se consignan las modificaciones al Plan Regulador Comunal de Linares y Ordenanza Local, la referencia que en ella se hace a la "Zona Z-1", por la expresión "Zona Z-4".
