@@ -1,0 +1,2 @@
+1. Incorpórase a las Notas Explicativas del Arancel Aduanero, las actualizaciones Nºs.: 1, de febrero de 1996; Nº 2, de julio de 1996; Nº 3, de febrero de 1997;
+Nº 4, de julio de 1997 y Nº 5, de febrero de 1998, a las Notas Explicativas del Sistema Armonizado de Designación y Codificación de Mercancías, emitidas por el Consejo de Cooperación Aduanera de Bruselas, conforme a la traducción efectuada por la Autoridad Aduanera de España.
