@@ -1,0 +1,1 @@
+ARTICULO 18º.- Las condiciones de urbanización, tanto en lo que se refiere a la aprobación de los proyectos de agua potable, alcantarillado, electricidad, gas y pavimentación, como también en lo relacionado con la ejecución y recepción de las obras respectivas, se regirá por las normas vigentes del Servicio que corresponda.
