@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a Seremitt, Prefectura de Carabineros, Director Depto. de Tránsito, Director Depto. de Adm. y Finanzas, Juez Juzgado Policía Local, Administrador Municipal, Depto. Jurídico, Jefe Relaciones Públicas.- Jorge Venegas Troncoso, Alcalde.- José Miguel Arjona Ballestero, Secretario Municipal.
