@@ -1,0 +1,4 @@
+LEY NUM. 9.566
+AUTORIZA A LA MUNICIPALIDAD DE RIO NEGRO PARA CONTRATAR UN EMPRESTITO EN LAS CONDICIONES Y POR LA SUMA QUE INDICA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
