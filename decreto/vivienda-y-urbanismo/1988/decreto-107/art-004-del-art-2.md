@@ -1,0 +1,1 @@
+ARTICULO 4: De conformidad a la Ley General de Urbanismo y construcciones, corresponde a la Dirección de Obras Municipales de Viña del Mar la responsabilidad en la aplicación de las normas de la presente ordenanza y a la secretaría Regional Ministerial de Vivienda y Urbanismo de la V Región, la supervigilancia en su cumplimiento y la interpretación técnica de las mismas.
