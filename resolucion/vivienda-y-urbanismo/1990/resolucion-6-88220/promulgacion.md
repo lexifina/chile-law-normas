@@ -1,0 +1,1 @@
+Tómese razón, transcríbase publíquese y archívese.- Juan Hernández Galaz, Secretario Regional Ministerial de Vivienda y Urbanismo V Región.
