@@ -1,6 +1,6 @@
 # Decreto 29 de 1975, Ministerio de Educación Pública: ACTUALIZA Y REFUNDE DISPOSICIONES SOBRE EL ENALTECIMIENTO DE LOS VALORES PATRIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=7807&idVersion=1992-09-29>
-- Date: 1992-09-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de septiembre de 1992 (1992-09-29))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=7807&idVersion=2003-11-17>
+- Date: 2003-11-17 (LeyChile (BCN), versión «Última Versión» vigente desde el 17 de noviembre de 2003 (2003-11-17))
 - Text layer: html
 - Units: 8
