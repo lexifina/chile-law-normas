@@ -1,1 +1,0 @@
-ART. 103.- No podrán otorgarse, a las naves inspeccionadas, los certificados de seguridad que corresponda, cuando existan observaciones formuladas por el inspector, a los cargos de navegación y maniobras.
