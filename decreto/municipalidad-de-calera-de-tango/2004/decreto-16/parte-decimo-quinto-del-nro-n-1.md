@@ -1,0 +1,1 @@
+Artículo Décimo Quinto: En los condominios acogidos a la Ley Nº 19.537 de Copropiedad Inmobiliaria, los letreros que se emplacen o se instalen en espacios o lugares tipificados como bienes comunes deberán contar con la autorización de la Asamblea de Copropietarios.

@@ -1,0 +1,1 @@
+Artículo Vigésimo Séptimo: Las solicitudes para la autorización de avisos que no requieran de antecedentes estructurales, adjuntarán sólo croquis, acotado a escala no inferior a 1:100, en el entendido que éste deberá permitir apreciar con claridad el contenido del aviso.
