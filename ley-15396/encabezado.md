@@ -1,0 +1,2 @@
+DECLARA LA COMPATIBILIDAD DE LAS FUNCIONES DOCENTES QUE SEÑALA
+Por cuanto el Congreso Nacional ha despachado en todos sus trámites el proyecto de ley que declara la compatibilidad de funciones que se indican, rechazando el veto del Ejecutivo al artículo transitorio, veto que se fundamentó en la absoluta inconsecuencia de reconocer y sancionar con la legalidad el desempeño de funciones efectuado sin autorización legal alguna y atendido que el Congreso Nacional ha dado su aprobación al siguiente PROYECTO DE LEY:
