@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos: 1°, 4°, 45°, 46° y 50° del Estatuto del Centro de Madres "Villa Ecuador", Unidad Vecinal No. 15, (ex-5), Comuna de Lo Prado, (ex-Las Barrancas), aprobados por Decreto Supremo de Interior No. 1.803 de 1971, y publicados en el Diario Oficial N°28.139, de 1972, Expediente 5807171, Región Metropolitana.
