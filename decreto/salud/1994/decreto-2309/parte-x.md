@@ -9,7 +9,7 @@ Alternativa: Isoflurano: Solución, fco.
 Oxígeno
 Protóxido de nitrógeno
 Inyectables:
-Ketamina Clorhidrato Solución inyect. 50 mg/ml.,
+Ketamina clorhidrato Solución inyect. 50 mg/ml.,
 fco. amp. 10 ml.
 Tiopental sódico Polvo para solución inyect.
 0,5 g. y 1 g., fco. amp.
@@ -18,7 +18,7 @@ Bupivacaína clorhidrato Solución inyect. 0,5%,
 amp. o fco. amp. 10 ml.
 Solución inyect. 0,75%,
 amp. o fco. amp. 20 ml.
-Lidocaína Clorhidrato Solución inyect. 2%,
+Lidocaína clorhidrato Solución inyect. 2%,
 amp. 2 ml., 5 ml. y 10
 ml.
 Gel uso tópico 2% y 4%,
@@ -33,7 +33,7 @@ fco. 30 ml.
 1.3.- Premedicación anestésica
 Atropina sulfato Sol. inyect. 1 mg/ml,
 amp. 1 ml. 14.4
-Cloral Hidrato Solución oral 10%.
+Cloral hidrato Solución oral 10%.
 Diazepam Sol. inyect. 5 mg/ml,
 amp. 2 ml.
 Alternativa: Midazolam clorhidrato:
@@ -134,8 +134,8 @@ Supositorios 30 mg.
 Droperidol Solución inyect. 2,5
 mg/ml, fco. amp. 10 ml.
 1.6
-Metoclopramida clorhi- Soluc. inyect. 5 mg/ml,
-hidrato amp. 2 ml.
+Metoclopramida Soluc. inyect. 5 mg/ml,
+clorhidrato amp. 2 ml.
 Comprimidos 10 mg.
 Soluc. gotas orales 2
 mg/ml, fco. 20 ml.
@@ -162,7 +162,7 @@ Polvo para soluc.
 inyect. 20 mg., fco.
 amp.
 1.14.- Medicamentos utilizados en el tratamiento del alcoholismo
-Disulfiram Compromidos 500 mg.
+Disulfiram Comprimidos 500 mg.
 1.15.- Estimulantes SNC
 Metilfenidato (b) Comprimidos 10 mg.
 clorhidrato
@@ -408,8 +408,8 @@ mg y 300 mg.
 Solución inyect. 10
 mg/ml, amp. 5 ml.
 6.2.- Antieméticos
-Clorpromazina Comprimidos 25 mg. .6
-Clorhidrato Sol. inyect. 12,5
+Clorpromazina Comprimidos 25 mg. 1.6
+clorhidrato Sol. inyect. 12,5
 mg/ml., amp. 2 ml. 1.6
 Domperidona Comp. o cáps. 10 mg.
 Supositorios 30 mg.
@@ -485,7 +485,7 @@ Neostigmina metil- Solución inyect. 0,5
 sulfato mg/ml, amp.1 ml.14.3
 6.11.- Antiparasitarios
 Mebendazol Comprimidos 100 mg.
-Alternativas: Trinidazol: Comprimidos
+Alternativas: Tinidazol: Comprimidos
 500 mg.
 Metronidazol:
 Comprimidos vaginales
@@ -676,14 +676,14 @@ Grageas 100 mg. 6.6
 Furosemida Comprimidos 40 mg.
 Solución inyect. 20
 mg/ml, amp. 1 ml.
-Hidroclorotiazida Compromidos 50 mg.
-Triamtereno Compromidos 100 mg.
+Hidroclorotiazida Comprimidos 50 mg.
+Triamtereno Comprimidos 100 mg.
 GRUPO 10
 MEDICAMENTOS DERMATOLOGICOS
 10.1.- Antivirales
 Aciclovir Crema 5% (50 mg/g),
 pomos 5 g. y 15 g.
-10.2.- Antiinfeccioso
+10.2.- Antiinfecciosos
 Bacitracina Ungüento dérmico 1%.
 Metilrosanilina cloruro Solución 2%.
 (violeta de genciana)
@@ -696,11 +696,11 @@ Ketoconazol Comprimidos 200 mg.
 Ovulos vaginales 400
 mg. 5.12
 Crema 2% (20 mg/g).
-Micanazol nitrato Crema 2% (20 mg/g).
+Miconazol nitrato Crema 2% (20 mg/g).
 Nistatina Comp. vaginales 100.000
 U.I. 5.12
 Pomada 100.000 U.I./g.
-10.4.- Atiinflamatorios
+10.4.- Antiinflamatorios
 Betametasona Crema 0,1% (1 mg/g)
 (como valerato).
 Hidrocortisona acetato Ungüento dérmico 1%.
@@ -710,9 +710,10 @@ Crotamiton Crema o loción tópica
 Lindano Emulsión al 1%.
 GRUPO 11
 MEDICAMENTOS UTILIZADOS EN DIAGNOSTICO
-11.1.- Medicamentos utilizados como medio de contraste de uso radiológico
+11.1.- Medicamentos utilizados como medio de
+contraste de uso radiológico
 Amidotrizoato sódico Solución inyect. 75%,
-(Diatrizoato de meglu- fc. amp.50 ml.
+(Diatrizoato de meglu- fco. amp.50 ml.
 mina) Solución inyect. 60%,
 fco. amp. 30 ml.
 Bario sulfato Polvo para suspensión.
@@ -730,12 +731,12 @@ Sol. acuosa inyect.
 Iodotalamato de me- Solución inyect. 60%,
 glumina fco. amp. 20 ml. y 30
 ml.
-Iodotalmato de sodio Solución inyect. 80%,
+Iodotalamato de sodio Solución inyect. 80%,
 amp. 50 ml.
 Iodopato sódico Cápsulas 500 mg.
 Ioglicamato de meglu- Solución inyect. 35%,
 mina amp. 30 ml.
-Ioxitalamato de metil- Solución inyect. 77,
+Ioxitalamato de metil- Solución inyect. 77%,
 glucamina y sodio fco. amp.40 ml.
 11.2.- Otros
 Glucagon Polvo para sol. inyect.
@@ -767,11 +768,12 @@ Levotiroxina sódica Comprimidos 0,1 mg.
 13.1.2.- Medicamentos antitiroídeos
 Yodo Solución iodo iodurado
 5%.
-Propiltiouracilo Comprimido 50 mg.
+Propiltiouracilo Comprimidos 50 mg.
 13.2.- Hormonas de la hipófisis posterior
 Desmopresina acetato Solución intranasal 0,1
 mg/ml. fco. 5 ml.
-13.3.- Medicamentos utilizados en alteraciones de la gónadas
+13.3.- Medicamentos utilizados en alteraciones de las
+gónadas
 13.3.1.- Gonadotrofina Polvo para sol. inyect.
 Coriónica 5.000 U.I., fco. amp.
 13.3.2.- Medicamentos estrógenos
@@ -851,7 +853,7 @@ MEDICAMENTOS QUE ACTUAN EN EL SISTEMA NEUROVEGETATIVO Y MUSCULO LISO
 14.1.- Simpaticomiméticos o adrenérgicos
 Dopamina clorhidrato Sol. inyect. 40 mg/ml.,
 amp. 5 ml.
-Alternativa: Doburatina: Sol.
+Alternativa: Dobutamina: Sol.
 Inyect. 50 mg/ml.
 amp. 5 ml.
 Epinefrina clorhidrato Sol. inyect. 1 mg/ml,
@@ -1057,7 +1059,7 @@ MEDICAMENTOS UTILIZADOS PARA CORREGIR PERTURBACIONES DE LA COMPOSICION DEL MEDIO
 18.1.- Expandidores del plasma
 Albúmina humana Sol. inyect. 20%, fco.
 amp. 50 ml. 8.3
-Destrano Sol. inyect. 6% en
+Dextrano Sol. inyect. 6% en
 sodio cloruro 0,9%, 500
 ml.
 18.2.- Azúcares
@@ -1128,4 +1130,4 @@ NOTAS EXPLICATIVAS
 2.- Cuando un mismo medicamento aparece en más de un grupo o subgrupo, este hecho se señala con el Nº respectivo a continuación de la forma de presentación.
 2º.- Apruébase como anexo, integrante del presente decreto supremo, el estudio que incluye las monografías de cada uno de éstos productos farmacéuticos, cuya edición ser autorizada por el Ministerio de Salud, de conformidad con lo dispuesto en el artículo 3º de su Reglamento, aprobado por decreto supremo Nº 1031, de 1968, de esta misma Secretaría de Estado.
 3º.- Derógase, a contar de la fecha de vigencia de este decreto, el decreto supremo Nº 314 de 1983 del Ministerio de Salud, publicado en el Diario Oficial de 6 de octubre de 1983.
-4º.- El presente decreto supremo comenzar a regir 90 días después de su publicación en el Diario Oficial.
+4º.- El presente decreto supremo comenzará a regir 90 días después de su publicación en el Diario Oficial.
