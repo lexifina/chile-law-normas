@@ -1,0 +1,1 @@
+Quedan exentas del impuesto adicional las empresas, sociedades o personas jurídicas constituidas en el estranjero que no ejerzan en Chile por medio de sucursales, oficinas, ajencias o representantes, el jiro de su casa matriz i que sólo se limiten a tener en el pais inversiones en bienes raíces o valores mobiliarios.
