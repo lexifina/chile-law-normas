@@ -1,0 +1,3 @@
+Artículo 2: En el Artículo 13° Antejardines, intercálase a continuación del Párrafo 2°, lo siguiente:
+Para los predios emplazados en esquinas y cuyo destino sea vivienda unifamiliar, se exigirá antejardín cuando corresponda, exclusivamente en el costado de la cuadra que conforme al proyecto se ubique el acceso principal de la construcción. Para el otro costado se exigirá un antejardín mínimo de una profundidad igual a la mitad del requerido en el acceso de la vivienda.
+No obstante lo anterior, cuando el predio enfrente dos vías de carácter estructurante (definida en el Art. 30 de la presente Ordenanza Local), lo consignado precedentemente no será aplicable.
