@@ -1,0 +1,1 @@
+Anótese, publíquese por una sola vez en el Diario Oficial, comuníquese a las Direcciones, Departamentos y Secciones Municipales, y al Señor Contralor Regional VI. Reg. y archívese.- Gabriela Errázuriz Grez, Alcalde.- Mario Segundo Peña Pérez, Secretario Municipal (S).
