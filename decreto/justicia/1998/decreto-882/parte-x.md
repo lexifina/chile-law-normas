@@ -1,0 +1,1 @@
+Modifícase el decreto de Justicia Nº 267, de 4 de abril de 1997, publicado en el Diario Oficial de fecha 13 de mayo del mismo año, en el sentido de dejar establecido que don Fidel Eugenio Quinteros Fuentes (Run Nº 4.776.247-2), Síndico Privado de Quiebras, podrá ejercer sus funciones en todo el territorio nacional.
