@@ -1,0 +1,1 @@
+Artículo sexto: La Fuerza Aérea de Chile proporcionará el transporte aéreo necesario para el traslado de ida y retorno de los recursos humanos y materiales a que se refieren los artículos que anteceden.
