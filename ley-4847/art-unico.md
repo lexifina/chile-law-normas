@@ -1,0 +1,1 @@
+"Artículo único. Concédese, por gracia y por el término de diez años, a doña Florencia Zañartu, viuda del ex - visitador de Liceos don Luis Torres Pinto, el goce de una pensión de seis mil pesos anuales, que disfrutará desde el 1.o de Enero de 1930".
