@@ -1,0 +1,3 @@
+1. Declárase caducado el derecho a inscripción en el Registro de los Partidos Políticos de la entidad denominada Partido "Los Jubilados", en formación, cuya sigla es "P.J".
+2. Requiérase al Notario Sr. Juan Ricardo San Martín Urrejola, de la cuadragésima tercera Notaría de Santiago, para que haga constar la caducidad del derecho a inscripción, al margen de las escrituras públicas de constitución del Partido "Los Jubilados", en formación, otorgadas ante aquel Ministro de Fe con fecha 08 de Junio y 28 de Julio de 1988.
+3. Anótese la presente resolución al margen del registro de la directiva provisional del Partido "Los Jubilados" en formación, de fs. 14 N° 12, del Registro de Directivas Centrales de Partidos Políticos.
