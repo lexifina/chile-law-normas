@@ -1,0 +1,1 @@
+Conforme lo dispone la Entidad Fiscalizadora en antecedente citado en Vistos, letra c), déjase sin efecto, en todas sus partes, la resolución exenta Nº 94, de 07 de julio de 1983, de la Subsecretaría de Telecomunicaciones, la cual trata sobre asignaciones de frecuencias para pruebas de enlaces y experimentación.
