@@ -1,0 +1,1 @@
+Desígnase a la Abogado doña Margarita Ercilla Burgos Jara, Rut. 8.821.799-3 grado 12° EU. Nivel I del Escalafón de Jefaturas B, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la XI Región.
