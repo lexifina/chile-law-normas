@@ -1,0 +1,1 @@
+Déjase sin efecto la resolución exenta No. 65, de 28 de Enero de 1985, que designa Abogado Provincial de la provincia de Iquique y Abogado Provincial de Arica, en caso de ausencia del titular, a don Hernán Millán Alvarez, RUT. 5.283.987-1, grado 8° EU. Nivel III del escalafón de Directivos.
