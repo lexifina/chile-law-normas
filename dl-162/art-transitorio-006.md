@@ -1,0 +1,1 @@
+Artículo 6° transitorio.- Todos los valores expresados en dinero tales como los señalados en los artículos 30°, 38°, 40°, 44° y 64° se entenderán reajustados en el índice aplicado al período comprendido entre el 1° de Julio y el 31 de Diciembre, ambos de 1973.
