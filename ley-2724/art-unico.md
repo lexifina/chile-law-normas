@@ -1,0 +1,1 @@
+Artículo único.- Los profesores de Preparatoria de los Liceos de Hombres, a escepcion de los del Instituto Nacional, tendrán, durante el año de 1912, un sueldo anual de tres mil seiscientos pesos ($ 3,600) sin derecho a gratificacion.
