@@ -1,0 +1,2 @@
+TRASPASA LA SUMA DE $ 35,000, ENTRE LOS NUMEROS QUE SE INDICAN, DE LA LETRA A) DEL ITEM 11, CAPITULO 06 DEL PRESUPUESTO VIGENTE DEL MINISTERIO DE FOMENTO Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
