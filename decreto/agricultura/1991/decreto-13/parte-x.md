@@ -1,0 +1,1 @@
+Otórgase un nuevo plazo de 60 días, a contar desde la fecha de publicación de este decreto en el Diario Oficial, para presentar las solicitudes de indemnización a que se refiere el artículo 3º del decreto supremo No.76, de 1990, de esa Secretaría de Estado.
