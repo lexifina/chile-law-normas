@@ -1,0 +1,1 @@
+Artículo primero.- La sede Valparaíso de la Universidad de Chile constituirá, a partir de la fecha de vigencia de la presente ley, una institución de educación superior independiente, autónoma, con personalidad jurídica propia que se denominará "Universidad de Valparaíso". Su representante legal será el Rector.
