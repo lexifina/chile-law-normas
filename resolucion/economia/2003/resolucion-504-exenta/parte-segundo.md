@@ -1,0 +1,1 @@
+Segundo.- Las Entidades deberán certificar las capturas y desembarques de origen industrial, de todos los armadores pesqueros industriales que desembarquen en las regiones señaladas en el numeral anterior, servicio por el cual tendrán derecho a percibir ingresos de acuerdo al tarifado establecido en el numeral cuarto de esta resolución.

@@ -1,0 +1,1 @@
+Décimo tercero.- El incumplimiento a lo establecido en la presente resolución será sancionado conforme a lo dispuesto en la ley Nº 19.713, a la resolución que establece los procedimientos de certificación y a las Bases de Licitación aprobadas por resolución Nº 1.390, de 2002, ambas del Servicio Nacional de Pesca.
