@@ -1,0 +1,1 @@
+Artículo 4°.- Lo dispuesto en el nuevo artículo 66 del decreto ley N° 2.200, de 1978, no afectará a las deducciones que actualmente se practiquen, por obligaciones contraídas con anterioridad a esta ley hasta el momento en que se complete el pago a que correspondan esos descuentos.
