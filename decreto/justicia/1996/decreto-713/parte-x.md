@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Campo Leñadura", con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de marzo y 26 de junio de 1996, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
