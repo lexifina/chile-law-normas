@@ -1,0 +1,1 @@
+Nómbrase, a contar desde la fecha de total tramitación del presente decreto y por el plazo de cinco años, a don Francisco Javier Fernández Fredes, cédula nacional de identidad Nº 4.488.063-6, en el cargo de Abogado integrante del Tribunal de Contratación Pública, creado por el artículo 22 de la ley Nº 19.886, en calidad de titular.
