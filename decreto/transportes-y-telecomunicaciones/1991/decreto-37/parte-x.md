@@ -1,0 +1,1 @@
+Modifícase el DS No. 69, de 27 de marzo de 1989, modificado por el DS No. 11, de 16 de enero de 1990, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, reemplazando en la columna "Opacidad Máxima Permitida", de la letra b.2), del artículo 2°, las cifras "25%", "34%" y "34%", por "22%", "30%" y "30%", respectivamente.
