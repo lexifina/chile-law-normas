@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA DE DON JOSE LOPEZ TORRES COMO REPRESENTANTE DEL PRESIDENTE DE LA REPUBLICA EN LA JUNTA DIRECTIVA DE LA UNIVERSIDAD ARTURO PRAT
+Núm. 491.- Santiago, 03 de Abril de 1990.- Visto: Lo dispuesto en el DFL No. 1, de 1985, de Educación; en el decreto supremo de Educación No. 320, de 1988 y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
