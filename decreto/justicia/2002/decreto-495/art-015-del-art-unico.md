@@ -1,0 +1,1 @@
+ARTICULO 15º: Recepción. Las ofertas serán recibidas en el lugar y hasta el plazo que en cada caso el llamado a licitación determine. Cualquier oferta entregada fuera de plazo o en otro lugar que el determinado por las bases, se considerará extemporánea y será devuelta sin abrir al oferente.

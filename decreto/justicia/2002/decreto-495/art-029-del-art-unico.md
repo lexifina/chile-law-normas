@@ -1,0 +1,1 @@
+ARTICULO 29º: Ejecución de las garantías. Las garantías antes señaladas se harán efectivas en los casos y conforme con las disposiciones que se establezcan en las bases de licitación y los contratos o convenios respectivos.
