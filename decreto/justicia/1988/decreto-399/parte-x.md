@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Comunidad Balneario Juan López", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 16 de septiembre de 1986 y 21 de enero de 1988, otorgadas ante los Notarios Públicos de Antofagasta, doña Elvira Brady Roche y don Ivo Vrsalovic Chávez, suplente del anterior, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
