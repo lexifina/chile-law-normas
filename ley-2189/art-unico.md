@@ -1,0 +1,1 @@
+ARTICULO UNICO. El impuesto sobre haberes muebles e inmuebles, establecido en el núm. 2, del artículo 34 de la Lei de Organizacion i Atribuciones de la Municipalidades de 22 de Diciembre de 1891, será de un tres por mil para la Municipalidad de Santiago.
