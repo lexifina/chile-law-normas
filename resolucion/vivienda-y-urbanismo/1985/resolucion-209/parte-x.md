@@ -1,0 +1,2 @@
+1°.- Apruébase el Reglamento para la Precalificación Internacional de Consultores del Ministerio de Vivienda y Urbanismo que se interesen en participar en los estudios que se contraten en el programa MINVU - BIRF, cuyo texto se adjunta y se entenderá formar parte integrante de la presente resolución.
+Por razones de urgencia la Contraloría General de la República tomará razón de la presente resolución en el plazo de cinco días.
