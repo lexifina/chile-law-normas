@@ -1,0 +1,1 @@
+Tercero: La Dirección de Obras Municipales debe pronunciarse respecto del proyecto de cierro acompañado, dentro del plazo de 10 días contados desde su ingreso a la Oficina de Partes e informará dichos antecedentes al Alcalde, proponiendo la resolución respectiva.

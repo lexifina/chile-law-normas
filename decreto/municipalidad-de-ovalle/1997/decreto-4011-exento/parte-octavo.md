@@ -1,0 +1,2 @@
+Octavo: El permiso otorgado dará derecho al uso exclusivo del pasaje o calle de los solicitantes o de quienes a su nombre se encuentren haciendo uso de los respectivos inmuebles. Los permisionarios estarán obligados a efectuar la mantención de las áreas verdes y aseo de dichas calles o pasajes y a velar por su adecuado equipamiento y presentación. La I.
+Municipalidad de Ovalle, por concepto de contraprestación, continuará cubriendo los costos del alumbrado público correspondiente.

@@ -1,0 +1,1 @@
+Cuarto: Los beneficiarios tendrán el plazo de 180 días, contados desde la fecha del decreto que lo autoriza para ejecutar e instalar el cierre de la respectiva calle o pasaje de acuerdo a la aprobación del proyecto hecho por la Dirección de Obras Municipales.
