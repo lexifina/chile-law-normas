@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio de Financiación y sus Anexos, suscrito entre la Comunidad Europea y los Países Miembros del Grupo de Río el 21 de marzo de 1994, denominado "Programa CE/Grupo de Río de Formación de Recursos Humanos -FOR CE- RIO"; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
