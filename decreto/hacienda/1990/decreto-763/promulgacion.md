@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- ENRIQUE KRAUSS RUSQUE, Vicepresidente de la República.- Pablo Piñera Echenique, Ministro de Hacienda subrogante.- Belisario Velasco Baraona, Ministro del Interior subrogante. Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud.- Pablo Piñera Echenique, Subsecretario de Hacienda
