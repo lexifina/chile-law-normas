@@ -1,0 +1,2 @@
+Artículo 4°. Los consejeros mencionados en las letras e, f y g del artículo anterior serán designados por el Presidente de la República, tomando en consideración las ternas propuestas por el Ministro de Transportes y Telecomunicaciones, en su calidad de Presidente del Consejo, y durarán en sus funciones mientras se mantenga vigente su designación.
+Los referidos consejeros deben ser chilenos, con título profesional reconocido por el Estado y no podrán ser presidentes, directores o empleados de empresas concesionarias de servicio público o intermedio de telecomunicaciones.
