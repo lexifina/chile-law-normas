@@ -1,0 +1,1 @@
+Artículo único. Reconócese, por gracia, y para todos los efectos legales, al señor Manuel Ruiz Williams los tres años que sirvió como Inspector ad honores en el Liceo de Hombres de Concepción, entre Marzo de 1923 y Marzo de 1926.
