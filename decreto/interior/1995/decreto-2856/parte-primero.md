@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por Gracia, a don Juan Guillermo Leal Peña y doña Mónica del Carmen Carrillo Pirul, una pensión equivalente a un ingreso mínimo mensual a cada uno de ellos, debiendo considerarse que el ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
