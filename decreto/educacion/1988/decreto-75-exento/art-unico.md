@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Mayor General Oscar Bonilla Bradanovic", al Liceo Humanístico Científico A No. 26 de la ciudad de Antofagasta, comunal y provincia de Antofagasta, II Región de Antofagasta.
