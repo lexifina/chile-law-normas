@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese en el DO y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea y Carabineros de Chile.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.- Hugo Rosende Subiabre, Ministro de Justicia.
+Lo que se transcribe para su conocimiento.- Renato Fuenzalida Maechel, Brigadier, Subsecretario de Guerra.

@@ -1,0 +1,2 @@
+Nómbrase a contar del día 01 de Enero de 1985, como integrante de libre designación del Presidente de la República, Ministro integrante de la I. Corte Marcial, en representación del Ejército, al Coronel de Justicia Erlbaum Thomas, Joaquín (RUN N° 3.649.004-7), en reemplazo del Brigadier de Justicia Avello Concha, Eduardo Cipriano (RUN.
+N° 3.836.654-8), nombrado por decreto supremo N° 4, de 02 de Enero de 1980, del Ministerio de Defensa Nacional (Guerra).
