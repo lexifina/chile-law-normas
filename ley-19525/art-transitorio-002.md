@@ -1,0 +1,1 @@
+Artículo 2º.- No será exigible a los urbanizadores la construcción de colectores de aguas lluvias, mientras no se haya aprobado el plan maestro correspondiente al área en que se encuentre ubicado el terreno que será urbanizado, debiendo emplearse otro sistema de evacuación de aguas lluvias.
