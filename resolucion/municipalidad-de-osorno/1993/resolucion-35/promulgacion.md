@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República de Chile, transcríbase a la Intendencia Regional, Gobernación Provincial, Carabineros de Chile, Departamentos Municipales y Juzgado de Policía Local, cúmplase y archívese.- Mauricio Saint-Jean Astudillo, Alcalde de Osorno.- Yamil J. Uarac Rojas, Secretario Municipal.
