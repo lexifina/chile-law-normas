@@ -1,6 +1,6 @@
 # DFL 1: APRUEBA MODIFICACIONES AL D.F.L. N° 4, DE 1959, LEY GENERAL DE SERVICIOS ELECTRICOS, EN MATERIA DE ENERGIA ELECTRICA.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3410&idVersion=1988-12-29>
-- Date: 1988-12-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de diciembre de 1988 (1988-12-29))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3410&idVersion=1990-02-12>
+- Date: 1990-02-12 (LeyChile (BCN), versión «Intermedio» vigente desde el 12 de febrero de 1990 (1990-02-12))
 - Text layer: html
-- Units: 164
+- Units: 172
