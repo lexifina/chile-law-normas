@@ -1,0 +1,2 @@
+Artículo 8º.- Los fondos del Servicio serán depositados en cuentas corrientes bancarias y contra ellas podrán girar conjuntamente el Jefe del Servicio y el funcionario designado como contador jefe del mismo, siempre y cuando esta persona no sea la misma que prepara la documentación de respaldo y posterior confección del cheque que dará origen al giro.
+En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, éstos serán reemplazados, respectivamente, por el Secretario General y/o por el Director de Administración y Finanzas.
