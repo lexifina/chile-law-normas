@@ -1,0 +1,1 @@
+MODIFICA ARTICULO 2.o TRANSITORIO DEL DECRETO CON CON FUERZA DE LEY N.o DE 12 DE MAYO DEL AÑO EN CURSO Núm. 404.- Santiago, 29 de julio de 1953.- Vista la facultad que me confiere la ley 11.151, de 5 de febrero del presente año, vengo en dictar el siguiente Decreto con fuerza de ley:
