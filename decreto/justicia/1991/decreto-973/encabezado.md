@@ -1,0 +1,3 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "SERVICIO DE BIENESTAR DEL PERSONAL DE TRABAJADORES EX OBREROS DE AGUAS MINERALES CACHANTUN S.A.", DE CACHAPOAL Santiago, 14 de Agosto de 1991.- Hoy se decretó lo que sigue:
+Núm. 973.- Vistos: Estos antecedentes, lo dispuesto en el artículo 29 del Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y en el Decreto Supremo de Justicia N° 610, de 1° de agosto de 1984; y lo informado por el Sr. Gobernador Provincial de Cachapoal, por el Sr. Alcalde de la Ilustre Municipalidad de Coinco y por la Superintendencia de Seguridad Social.
+Decreto:
