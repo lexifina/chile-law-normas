@@ -1,0 +1,1 @@
+Desígnase al abogado don Alejandro Nicolás Droppelman Jurgens, Rut. 11.711.983-1, profesional grado 11º EU., a contrata, para ejercer la función de abogado del Servicio de Tesorerías, con competencia en todas las comunas de la XI Región, en caso de ausencia o impedimento del titular, por cualquier causa.
