@@ -1,0 +1,1 @@
+Artículo 15: Los vehículos a tracción humana, vale decir, los carros de mano, triciclos, bicicletas, etc., no podrán ser conducidos por las aceras, ni contra el sentido del tránsito, al igual que toda clase de vehículos.
