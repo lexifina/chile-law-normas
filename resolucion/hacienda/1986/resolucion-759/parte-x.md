@@ -1,0 +1,8 @@
+Fíjase el siguiente valor aduanero mínimo a la mercancía que se indica:
+Posición
+Arancelaria Producto Valor Ad. Mínimo
+US$/T.M.
+39.02.01.02 Polietileno de baja densidad
+(PEBD) 662
+Este valor aduanero mínimo se utilizar cuando sea superior a la base imponible que resulte de la aplicación de las reglas generales, partiendo del precio de factura o valor de transacción.
+La declaración errónea del valor aduanero mínimo, en los casos en que proceda, según las reglas anteriores, dar lugar a una denuncia por infracción al artículo 181 de la Ordenanza de Aduanas.
