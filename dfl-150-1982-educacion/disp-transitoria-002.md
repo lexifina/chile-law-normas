@@ -1,0 +1,1 @@
+Segunda. Los aportes fiscales y el crédito fiscal universitario que correspondían al Instituto Profesional de Arica, que se determinaron en conformidad a lo establecido en los artículos 1°, 2°, 4° y 5° transitorios del D.F.L. N° 4 de 1981, corresponderán a la Universidad de Tarapacá.
