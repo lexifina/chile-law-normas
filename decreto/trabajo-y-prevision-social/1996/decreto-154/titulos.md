@@ -6,4 +6,5 @@ T I T U L O V De los beneficios
 Párrafo Primero Atención médica y odontológica
 Párrafo Segundo Otras prestaciones
 Párrafo Tercero De los préstamos
-T I T U L O VI Disposiciones generales
+T I T U L O VI
+Párrafo Cuarto De la atención social, cultural y deportiva
