@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de doscientos mil pesos ($ 200,000) en cubrir los gastos que demande el envío al Brasil de una Embajada Especial Estraordinaria.
