@@ -1,0 +1,4 @@
+DISPONE LA APLICACION DEL PROTOCOLO MODIFICATORIO DEL ACUERDO DE ALCANCE PARCIAL SUSCRITO ENTRE CHILE Y ECUADOR (ACUERDO N° 15) Y DEL SEGUNDO PROTOCOLO MODIFICATORIO DEL ACUERDO DE ALCANCE PARCIAL, SUSCRITO ENTRE CHILE Y MEXICO (ACUERDO N° 37)
+Núm. 855.- Santiago, 04 de Octubre de 1985.- Vistos y considerando: El decreto del Ministerio de Hacienda N° 687 de 30 de Septiembre de 1983; publicado en el Diario Oficial el 30 de Noviembre de 1983; el decreto del Ministerio de Hacienda N° 539 de 20 de Junio de 1964, publicado en el Diario Oficial de 06 de Julio de 1984; el Protocolo Modificatorio del Acuerdo de Alcance Parcial N° 37, las facultades que me confiere el Tratado de Montevideo de 1980 y los Oficios Reservados N°s.
+1.663 y 2.310, de fecha 27 de Marzo y 02 de Mayo de 1985, respectivamente, de la Dirección General de Relaciones Económicas Internacionales del Ministerio de Relaciones Exteriores,
+Decreto:
