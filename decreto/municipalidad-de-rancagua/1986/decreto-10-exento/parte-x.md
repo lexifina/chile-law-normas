@@ -1,0 +1,1 @@
+Revalídase, para el año 1986, los Decretos Alcaldicios señalados en el punto N° 2, del "Visto", del presente documento, que dice relación a la Ordenanza Local, sobre derechos municipales por concesiones, permisos y servicios.
