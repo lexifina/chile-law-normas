@@ -1,0 +1,1 @@
+Infórmese al Sr. Intendente Regional, anótese, publíquese en el Diario Oficial y transcrívase a todos los Departamentos de la Municipalidad.- Mario Carvajal Correa, Alcalde (S).- Ema López Palma, Secretario Municipal (S).
