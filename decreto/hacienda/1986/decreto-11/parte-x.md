@@ -1,0 +1,1 @@
+Fijase en 14,26% el porcentaje en que deber n reajustarse, a contar del 01 de enero de 1986, las pensiones de los regímenes previsionales, incluidas las pensiones asistenciales, a que se refieren los artículos 14 del decreto ley N° 2.448 y 2° del decreto ley N° 2.547. ambos de 1979, por aplicación de lo ordenado por el inciso segundo del artículo 1° de la ley N° 18.413.
