@@ -1,0 +1,1 @@
+Artículo único: Valídanse los estudios realizados por los alumnos de 1° y 2° año de Educación Media Humanístico - Científica en 1990, del Colegio "El Dorado", de Santiago, en el que se aplicó el plan de estudio sin la segunda asignatura de Arte contemplada en el decreto supremo exento de Educación No. 300, de 1981.
