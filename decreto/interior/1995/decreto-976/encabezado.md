@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 654, DE 1994 Santiago, 20 de Abril de 1995.- Hoy se decretó lo que sigue:
+Núm. 976.- Visto: Lo dispuesto en los artículos N°s.
+5, 37 y 43 de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional, cuyo texto refundido fue fijado por el Decreto Supremo N° 291 del Ministerio del Interior, de 1993; en el Decreto Supremo N° 654 del mismo Ministerio, de 1994, y sus modificaciones; en el artículo 10 de la Ley N° 10.336, Orgánica de la Contraloría General de la República y las atribuciones que me confieren los artículos 32 N° 8, 35 y 100 de la Constitución Política de la República de Chile, Decreto:
