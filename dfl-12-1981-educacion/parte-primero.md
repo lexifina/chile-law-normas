@@ -1,0 +1,1 @@
+Artículo primero: Créase a contar de la fecha de vigencia de esta Ley la Universidad de La Serena, institución de Educación Superior del Estado, independiente, autónoma, con personalidad jurídica propia. Su representante legal será el Rector.

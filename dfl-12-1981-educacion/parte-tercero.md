@@ -1,0 +1,1 @@
+Artículo tercero: Los actuales alumnos y funcionarios docentes, administrativos y demás personal de las sedes de La Serena de las Universidades de Chile y Técnica del Estado, continuarán siéndolo de la Universidad de La Serena.
