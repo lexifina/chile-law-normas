@@ -1,1 +1,1 @@
-Artículo 16º.- En los predios destinados a uso industrial, se consultará dentro de ellos los espacios necesarios para efectuar las labores de carga y descarga y los estacionamientos requeridos por los usuarios. Para tal objeto, los estándares serán determinados por la Dirección de Obras Municipales, previo informe favorable de la Secretaría Ministerial de Vivienda y Urbanismo, Región del Bío-Bío.
+Articulo 16°.- En los predios destinados a uso industrial y/ o bodegas se consultara dentro de ellos, los espacios necesarios para efectuar las labores de carga y descarga.
