@@ -1,5 +1,4 @@
 ESTABLECE PROCEDIMIENTOS PARA EL CONTROL DE LA VEDA PESQUERIA DEL JUREL
-(Resolución)
 Núm. 282 exenta.- Valparaíso, 16 de febrero de 1999.- Visto: Lo dispuesto en la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones; el DFL Nº 5, de 1983 y sus modificaciones; el decreto exento Nº 604, de 1998, del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 520 de 1996 y sus modificaciones, de la Contraloría General de la República
 Considerando:
 Que es un deber del Estado velar por la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos que existen en la Nación;
