@@ -1,0 +1,1 @@
+Anótese comuníquese y transcríbase el presente Decreto a los Deptos. Municipales respectivos.- Cúmplase y hecho, archívese.- Pedro Salat Pietracaprina Alcalde, Municipalidad de Nuñoa.- Miguel Angel Ponce de León González, Secretario Municipal.
