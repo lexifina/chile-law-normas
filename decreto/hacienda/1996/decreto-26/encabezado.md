@@ -1,0 +1,2 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA FERIA INTERNACIONAL DE INFORMATICA, TELECOMUNICACIONES Y AUTOMATIZACION DE OFICINAS SOFTEL '96
+Núm. 26 exento.- Santiago, 16 de febrero de 1996.- Vistos: La solicitud de la Sociedad Nacional de Agricultura, Federación Gremial, de 26 de Julio de 1995, y sus antecedentes, y lo dispuesto en la Ley N° 11.534, en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994, y en la Resolución N° 55, de 1992, de la Contraloría General de la República, D e c r e t o:
