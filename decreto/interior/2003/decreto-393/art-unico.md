@@ -1,0 +1,2 @@
+Artículo único.- Fíjase para los años 2003 y 2004, el monto de compensación anual a percibir por los municipios del país por reducción de su participación en el Fondo Común Municipal debido a la aplicación de los nuevos coeficientes de distribución determinados por el decreto supremo Nº 889, de 2002, del Ministerio del Interior y apruébanse sus bases técnicas de cálculo, que se indican seguidamente:
+VER DIARIO OFICIAL DE 07.06.2003, PAGINA 2-4.
