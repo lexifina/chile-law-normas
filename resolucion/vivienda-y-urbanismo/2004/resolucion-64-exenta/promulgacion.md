@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, diario de circulación regional y archívese.- Daniela Donoso Grunberg, Secretaria Regional Ministerial de Vivienda y Urbanismo, IV Región-Coquimbo.
