@@ -1,0 +1,1 @@
+Artículo 15°.- Establécese la Condecoración "Servicios Meritorios a la República", que estará reservada a todo ciudadano chileno que haya prestado un servicio o realizado una acción cuyas consecuencias sean de especial relevancia.
