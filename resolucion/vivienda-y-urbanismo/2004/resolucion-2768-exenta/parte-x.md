@@ -1,0 +1,2 @@
+1º.- Modifícase la resolución exenta Nº 2.236, de este Ministerio, de 2004, en el sentido de sustituir la Zona A de la comuna de Conchalí incorporada por esa resolución, por la siguiente zona:
+"Zona A: Polígono delimitado por eje de las calles 14 de la Fama; Fermín Vivaceta; Dorsal; Independencia; La Palma; Pedro Fontova; Vascongado, Nahuelbuta; Puntiagudo; La Coruña; Independencia; Fermín Vivaceta; Teniente Ponce y fondos de sitios que se enfrentan a calle Monseñor Muller Población Copacabana; eje de las calles Santa Inés; Carlos Salas Herrera y Bajos de Jiménez.".
