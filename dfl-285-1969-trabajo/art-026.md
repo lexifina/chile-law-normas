@@ -1,0 +1,1 @@
+Artículo 26°.- Sin perjuicio de los Fondos señalados en los artículos 22° y 23°, las Mutualidades podrán constituir reservas, de acuerdo con lo que establezcan sus estatutos y los acuerdos de sus Directorios, para atender la futura instalación, ampliación o mejoramiento de sus servicios médicos, de prevención y de administración.
