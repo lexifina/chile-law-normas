@@ -1,0 +1,2 @@
+ARTICULO TRANSITORIO.- Autorízase a la Caja de Previsión de Empleados Particulares para vender las viviendas de la población "José Santos Ossa N° 1", de Conchalí, a sus actuales ocupantes, que las detentan en razón de habérseles asignado por acuerdo del Consejo de la Caja.
+El Consejo de la Institución fijará los precios sin sujeción a limitación alguna. El precio y los dividendos serán reajustables en los términos establecidos en el artículo 68° del decreto con fuerza de ley 2, de 1959.
