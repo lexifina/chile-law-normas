@@ -1,0 +1,1 @@
+Artículo 22: Retírese de las vías públicas urbanas, toda señalización relativa a estacionamientos que no se ajuste a lo ordenado. Notifíquese a los actuales beneficiarios conforme a la presente ordenanza.

@@ -1,0 +1,1 @@
+Artículo 4: El sentido de circulación en las calles de la comuna deberá ser respetado por toda clase de vehículos, sean éstos motorizados o de tracción animal o humana y sólo podrá ser alterado por expresa disposición municipal, o en los casos previstos por la ley.

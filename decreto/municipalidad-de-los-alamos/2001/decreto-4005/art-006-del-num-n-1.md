@@ -1,0 +1,1 @@
+Artículo 6: La circulación de los vehículos de carga motorizados por las calles o vías públicas de la comuna, quedará sometida a las normas generales y con las excepciones que se establecen en el presente párrafo.

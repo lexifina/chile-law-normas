@@ -1,0 +1,1 @@
+Artículo 11: Los artículos 9 y 10 no serán aplicables a los vehículos que transportan abastecimientos desde y hacia locales comerciales y feria libre de la comuna, lo anterior siempre y cuando fundamenten su gestión.

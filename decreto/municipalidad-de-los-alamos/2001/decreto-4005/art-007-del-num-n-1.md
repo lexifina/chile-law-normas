@@ -1,0 +1,1 @@
+Artículo 7: Se entenderá por vehículos de carga todos aquellos cuya capacidad exceda los 1.750 kg. y los tractores maquinarias agrícolas industrial y de faenas camineras de tipo pesado o de gran volumen.
