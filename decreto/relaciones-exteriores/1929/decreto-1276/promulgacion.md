@@ -1,0 +1,1 @@
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago, a 27 días de Agosto del año de mil novecientos veintinueve.-Carlos Ibáñez C.-Conrado Ríos Gallardo.
