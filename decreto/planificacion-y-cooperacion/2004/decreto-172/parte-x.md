@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de octubre de 2004, la renuncia voluntaria presentada por don Claudio López Klocker (RUT Nº 8.386.458-3), Profesional, Secretario Regional Ministerial, grado 4° de la Escala Unica de Sueldos, Planta de Directivos del Ministerio de Planificación y Cooperación en la Secretaría Regional Ministerial de Planificación y Coordinación Región de Atacama (Copiapó).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
