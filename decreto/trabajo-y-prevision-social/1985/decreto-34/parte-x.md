@@ -1,0 +1,4 @@
+1.- Acéptase, a contar desde el 01 de Mayo de 1985, la renuncia voluntaria que don Arturo Arriagada Vladilo, formula a sus cargos de Fiscal de la Caja de Previsión de Empleados Particulares y del Servicio de Seguro Social, Directivo Superior, Nivel III, grado 4º E.U.R.
+2.- Nómbrase a doña Luz María Vergara Fisher, para que a contar desde el 01 de Mayo de 1985, y en el carácter de titular, desempeñe los cargos de Fiscal de la Caja de Previsión de Empleados Particulares y del Servicio de Seguro Social, Directivo Superior, Nivel III, grado 4º E.U.R.
+3.- Se declara que por razones de buen servicio, la señora Vergara Fisher deberá asumir de inmediato sus nuevas funciones en la fecha indicada.
+4.- Se declara, asimismo, que la señora Vergara Fisher sólo percibirá las remuneraciones correspondientes al cargo de Fiscal de la Caja de Previsión de Empleados Particulares, Directivo Superior, Nivel III, grado 4º E.U.R.
