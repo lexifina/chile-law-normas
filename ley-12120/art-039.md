@@ -1,0 +1,1 @@
+Artículo 39. Las Aduanas deberán remitir, mensualmente, dentro de los primeros diez días, al Servicio de Impuestos Internos, copia de las pólizas de internación de las mercaderías importadas en el mes anterior.
