@@ -1,0 +1,2 @@
+1°.- Establécese en $50.- (cincuenta pesos) el valor mínimo a cobrar a los estudiantes en los servicios públicos de locomoción colectiva urbana de la X Región, en el caso que por aplicación de la tabla del inciso primero del numeral 1.- del Decreto Supremo N° 45 de 1989, citado en Visto, resultare una cifra menor.
+2°.- Lo anterior no excluye que los empresarios de la locomoción colectiva urbana de la X Región, si así lo determinan, puedan cobrar un valor inferior al señalado.
