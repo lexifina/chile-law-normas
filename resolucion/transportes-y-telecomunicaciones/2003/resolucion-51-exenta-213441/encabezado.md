@@ -1,0 +1,3 @@
+FIJA SISTEMA TARIFARIO
+Núm. 51 exenta.- Santiago, 6 de agosto de 2003.- Vistos: El DFL Nº10, de 1981 y el artículo Nº5 del decreto Nº615, de 2001, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales no señaladas en el citado decreto de Telecomunicaciones Nº615 de 2001; el Acuerdo Nº097/2003, del Directorio de la Empresa de Correos de Chile, adoptado en la sesión Sexta Extraordinaria, del 8 de julio del 2003; la resolución Nº520/1996 de la Contraloría General de la república; y en uso de las facultades que me confieren la resolución Nº1 del 2002, y la resolución exenta Nº20 del 2001, de la Empresa de Correos de Chile, dicto lo siguiente:
+R e s o l u c i ó n:
