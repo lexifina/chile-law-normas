@@ -8,7 +8,11 @@ CVAP = CV1 x IN2 + CV2 x IN3
 a.3 Cargo variable por servicio de alcantarillado
 de aguas servidas ($/m3): CVAL
 CVAL = CV3 x IN4 + CV4 x IN5
-b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, al 31 de diciembre de 1999, son los indicados a continuación, para los grupos de sistemas que se señalan:
+b) La descripción de las variables incorporadas
+en las fórmulas tarifarias anteriores y sus
+respectivos valores, al 31 de diciembre de 1999,
+son los indicados a continuación, para los grupos
+de sistemas que se señalan:
 b.1 Grupo 1: Comprende los sistemas de las localidades
 de: Coyhaique, Puerto Ibáñez y Balmaceda.
 Variable Definición Valor
@@ -32,16 +36,34 @@ CV2 Cargo variable por distribución 100,89
 de agua potable
 CV3 Cargo variable por recolección 135,00
 de aguas servidas
-CV4 Cargo variable por disposición 40,11
+CV4 Cargo variable por disposición 0,00
 de aguas servidas
 c. Polinomios de indexación
-IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12: polinomios de indexación de tarifas.
-Se calculan utilizando la siguiente fórmula general:
+IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10,
+IN11, IN12: polinomios de indexación de tarifas.
+Se calculan utilizando la siguiente fórmula
+general:
 INi = ai x IIPC + bi x IIPMN + ci x IIPMI
 donde:
-IIPC : Indice del Indice de Precios al Consumidor, calculado como IPC/IPCo, en que IPC es el Indice de Precios al Consumidor, publicado por el INE e IPCo el correspondiente a diciembre de 1999 IPCo = 102,31
-IIPMN : Indice del Indice de Precios al por Mayor de Productos Nacionales, calculado como IPMN/IPMNo, en que IPMN es el Indice de Precios al por Mayor de Productos Nacionales publicado por el INE e IPMNo el correspondiente a diciembre de 1999 IPMNo = 159,23
-IIPMI : Indice del Indice de Precios al por Mayor de Productos Importados calculado como IPMI/IPMIo, en que IPMI es el Indice de Precios al por Mayor de Productos Importados publicado por el INE e IPMIo el correspondiente a diciembre de 1999 IPMIo = 159,78
+IIPC : Indice del Indice de Precios al Consumidor,
+calculado como IPC/IPCo, en que IPC es el
+Indice de Precios al Consumidor, publicado
+por el INE e IPCo el correspondiente a
+diciembre de 1999 IPCo = 102,31
+IIPMN : Indice del Indice de Precios al por Mayor
+de Productos Nacionales, calculado como
+IPMN/IPMNo, en que IPMN es el Indice de
+Precios al por Mayor de Productos Nacionales
+publicado por el INE e IPMNo el
+correspondiente a diciembre de 1999 IPMNo =
+159,23
+IIPMI : Indice del Indice de Precios al por Mayor
+de Productos Importados calculado como
+IPMI/IPMIo, en que IPMI es el Indice de
+Precios al por Mayor de Productos Importados
+publicado por el INE e IPMIo el
+correspondiente a diciembre de 1999 IPMIo =
+159,78
 A continuación se indican los valores de ai, bi y ci, para el respectivo INi.
 VER DIARIO OFICIAL DE 29.11.2001, PAGINA 6
 2. Las tarifas a cobrar a los usuarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
@@ -54,7 +76,7 @@ En las zonas abastecidas por sistemas de producción que incorporen la fluorurac
 Se cobrará CVAL pesos por metro cúbico facturados de agua potable a los usuarios del servicio de alcantarillado de aguas servidas.
 En las localidades del grupo 1 en que exista la etapa de disposición con tratamiento el cargo CV4 se incrementará 204,00 pesos por metro cúbico.
 Adicionalmente se incrementará en 6,52 pesos por metro cúbico cuando se incorpore el tratamiento de aguas servidas en Puerto Ibáñez y en 7,85 pesos por metro cúbico cuando se incorpore el tratamiento de AS en Balmaceda.
-En las localidades del grupo 2 en que exista la etapa de disposición con tratamiento el cargo CV4 se incrementará en 192,98 pesos por metro cúbico.
+En las localidades del grupo 2 en que exista la etapa de disposición con tratamiento el cargo CV4 se incrementará en 233,09 pesos por metro cúbico.
 En las localidades que aún no se esté cobrando el incremento del cargo de disposición de aguas servidas por concepto de tratamiento, para proceder al cobro de este cargo se requiere previamente la autorización de la Superintendencia de Servicios Sanitarios. Tal autorización deberá requerirse una vez que entre en operación el sistema de tratamiento.
 2.4. Para las localidades que aún no estén cobrando el incremento por fluoruración, éste se podrá aplicar previo informe de la Empresa de Servicios Sanitarios de Aysén S.A. a la Superintendencia de Servicios Sanitarios, en el que se adjunte la resolución por la cual se ordena la fluoruración y se fije la concentración de fluoruro en la red y condiciones de fiscalización y supervigilancia emitida por el organismo competente para tales fines.
 2.5. Residuos Líquidos Industriales (Riles):
@@ -95,8 +117,7 @@ Valor por Gasto Administrativo:
 Costo Administrativo $/Control
 Cargo por Empresa 5.600
 La identificación de las industrias a controlar en cada uno de estos subgrupos se realizará de acuerdo a las tablas Nº 5 (Parámetros según actividad económica) y Nº 6 (Descripción de actividades según código CIIU) del punto Nº 6.2 de la NCh 609/98. En el caso de que alguna de las industrias presente más de un tipo de contaminación o parámetros, la frecuencia de muestreo corresponderá al tipo mayor que se seleccione medir.
-b) Cobro por revisión de proyectos y emisión de informe técnico
-El cobro a realizar por cada proyecto revisado por el prestador y su correspondiente informe técnico, corresponderá a:
+b) Cobro por revisión de proyectos y emisión de informe técnico El cobro a realizar por cada proyecto revisado por el prestador y su correspondiente informe técnico, corresponderá a:
 Rango $/Proyecto
 Valor mínimo a cobrar (caudal menor 116.016
 o igual a 30 M3/día)
@@ -142,23 +163,16 @@ Arranque con rotura y 37.280 37.280
 reposición de pavimento
 (Calzada)
 3. Los montos máximos a cobrar por concepto de aportes de financiamiento reembolsables por capacidad serán los siguientes:
-3.1. Aporte de financiamiento reembolsable por
-capacidad de producción de agua potable
+3.1. Aporte de financiamiento reembolsable por capacidad de producción de agua potable
 ($/m3): AFRP.
 AFRP = CCP x IN9
-3.2. Aporte de financiamiento reembolsable por
-capacidad de distribución de agua potable
-($/m3): AFRD.
+3.2. Aporte de financiamiento reembolsable por capacidad de distribución de agua potable ($/m3): AFRD.
 AFRD = CCD x IN10
-3.3. Aporte de financiamiento reembolsable por
-capacidad de recolección de aguas servidas
-($/m3): AFRR.
+3.3. Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3): AFRR.
 AFRR = CCR x IN11
-3.4. Aporte de financiamiento reembolsable por
-capacidad de disposición de aguas servidas
-($/m3): AFRT.
+3.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3): AFRT.
 AFRT = CCT x IN12
-La descripción de las variables incorporadas en las fórmulas anteriores y sus respectivos valores son los indicados a continuación para los sistemas correspondientes a los grupos señalados en los puntos b.1, b.2 y b.3 del punto 1. de este decreto.
+La descripción de las variables incorporadas en las fórmulas anteriores y sus respectivos valores son los indicados a continuación para los sistemas correspondientes a los grupos señalados en los puntos b.1 y b.2 del punto 1. de este decreto.
 a) Grupo 1.
 Variable Definición Valor ($/m3)
 CCP Costo de capacidad del sistema 362,80
@@ -181,7 +195,7 @@ CCD Costo de capacidad del sistema 600,69
 de distribución de agua potable.
 CCR Costo de capacidad del sistema 830,76
 de recolección de aguas servidas.
-CCT Costo de capacidad del sistema 1,67
+CCT Costo de capacidad del sistema 0,00
 de disposición de aguas servidas
 sin tratamiento.
 Los índices IN9, IN10, IN11 e IN12, corresponden a los definidos en el punto 1 de este decreto.
@@ -196,8 +210,7 @@ Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capac
 4.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
 Si la disposición se efectúa con tratamiento el costo de capacidad del sistema de disposición se incrementará en los siguientes valores:
-Grupo 1: 335,45 $/m3
-Grupo 2: 439,44 $/m3
+Grupo 1: 335,45 $/m3 Grupo 2: 441,11 $/m3
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el año, por los montos de aporte establecidos en el punto 3.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de Aysén S.A. en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
 5. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán lineal-mente):
