@@ -1,1 +1,1 @@
-Artículo 2° Transitorio.- Sin perjuicio de lo dispuesto en el artículo 3°, durante el plazo de un año contado desde la fecha de publicación de esta ley, corresponderá al Director Nacional de Aduanas determinar el reintegro a que se refiere este texto legal.
+Artículo 2° Transitorio.- Sin perjuicio de lo dispuesto en el artículo 3°, hasta el 31 de diciembre de 1992, corresponderá al Director Nacional de Aduanas determinar el reintegro a que se refiere este texto legal.
