@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la I. Municipalidad de Navarino y archívese.- Patricio Gualda Tiffaine, Mayor General, Intendente XII Región "Magallanes y Antártica Chilena", Presidente del COREDE.- Gustava Aguilar Moraga, Secretaria Ejecutiva Consejo Regional de Desarrollo XII Región "Magallanes y Antártica Chilena".
