@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros de Chile.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la Junta de Gobierno.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- Aníbal F. Labarca Ricci, Coronel, Subsecretario de Guerra.
