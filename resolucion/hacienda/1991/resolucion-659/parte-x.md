@@ -1,0 +1,1 @@
+Amplíase la Resolución Interna No. 25 de 06 de Enero de 1984, que designa Abogado Provincial de la provincia de Valdivia a don Osvaldo Miguel Brahm Arce, Rut. 6.349.582-4 grado 10° EU., de la Planta de Profesionales, en el sentido que, además, podrá desempeñarse como Abogado Provincial de la provincia de Osorno.
