@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Sistemas Inteligentes de Transporte, Chile", la que podrá usar además e indistintamente, cualquiera de las denominaciones abreviadas de "ITS Chile" o "SIT Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de abril, 20 de junio y 7 de agosto de 2002, otorgadas ante Notario Público de Santiago, don José Musalem Saffie.
