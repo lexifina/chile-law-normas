@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército. Armada, Fuerza Aérea, Carabineros de Chile e Investigaciones. AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República. Herman Brady Roche, General do División, Ministro de Defensa Nacional. César R. Benavides Escobar, General de División, Ministro del Interior.
+Lo que se transcribe para su conocimiento. Roberto Guillard Marinot, Coronel, Subsecretario de Guerra.
