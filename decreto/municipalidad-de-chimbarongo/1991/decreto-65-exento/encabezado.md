@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 65 exento.- Chimbarongo, Enero 25.de 1991.- Considerando: La necesidad del Servicio de actualizar los valores contenidos en la Ordenanza Local sobre Derechos, Concesiones, Permisos y Servicios, y Vistos: Las facultades que me confiere la Ley No. 18.695 Orgánica Constitucional de Municipalidades, publicada en el DO del 31.03.88; el Art. 42° y demás pertinentes sobre Rentas Municipales contenidos en el DL No. 3.063 de 1979, el acuerdo del H. Consejo de Desarrollo Comunal de fecha 15 de Enero de 1991, que aprueba e introduce modificaciones a los valores de la Ordenanza Local, sesión ordinaria No. 30,
+Decreto:
