@@ -1,0 +1,2 @@
+Regístrese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Lautaro Recabarren Hidalgo, General de Carabineros, Ministro de Tierras y Colonización.- Raúl Benavides Escobar, General de División, Ministro del Interior.- Sergio de Castro Spikula, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Luis Beytía Barrios, Subsecretario de Tierras y Colonización.
