@@ -1,0 +1,1 @@
+Art. 310. La Capitanía de Puerto determinará el número de bañeros y de botes para los mismos, que cada establecimientos balneario tendrá a su servicio, atendiendo para ello al número de bañistas y demás circunstancias peculiares pertinentes.

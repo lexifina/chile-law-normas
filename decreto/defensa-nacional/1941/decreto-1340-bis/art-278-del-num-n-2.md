@@ -1,0 +1,1 @@
+Art. 278. Todo propietario o armador que venda o alquile una embarcación o que en alguna forma la haga depender de otra persona dará cuenta de ello al capitán de puerto y el nuevo propietario, armador, arrendatario o administrador se presentará a la Capitanía de Puerto para los efectos del artículo anterior.

@@ -1,0 +1,1 @@
+Art. 292. Todo individuo que fuese sorprendido embarcándose o desembarcándose en lugares u horas prohibidos, será conducido ante el capitán de puerto, para ser de ahí puesto a disposición del Juzgado correspondiente.

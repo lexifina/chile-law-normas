@@ -1,0 +1,1 @@
+Art. 82. En los puertos donde las naves no tengan fondeadero determinado y deban cargar o descargar una cantidad considerable de mercaderías, el capitán de puerto les asignara un fondeadero tan cercano al lugar de embarque o desembarque, como lo permite la seguridad del buque y demás circunstancias locales.

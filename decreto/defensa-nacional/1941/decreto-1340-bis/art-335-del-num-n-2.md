@@ -1,0 +1,1 @@
+Art. 335. Toda nave o embarcación del tránsito que habiendo sido multada no abone el importe de la multa que le haya impuesto, cesará en el servicio activo hasta que se verifique el pago efectivo de ella.

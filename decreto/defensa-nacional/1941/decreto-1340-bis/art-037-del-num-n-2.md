@@ -1,0 +1,1 @@
+Art. 37. Las naves no podrán fondearse a menor distancia de otra que la necesaria para poder bornear libremente, aunque sea de vuelta encontrada. La infracción a lo así dispuesto, obligara a la nave a enmendar su fondeadero tan pronto sea requerida y en caso contrario, lo hará la Capitanía de Puerto a su costo.

@@ -1,0 +1,1 @@
+Art. 290. Las Capitanías de Puerto darán a los jefes de los Resguardos respectivos, aviso oportuno de las licencias que concedan para transitar en los puertos en horas extraordinarias o para desembarcar pasajeros en cualquier punto de la costa que no sea el muelle destinado para este objeto.

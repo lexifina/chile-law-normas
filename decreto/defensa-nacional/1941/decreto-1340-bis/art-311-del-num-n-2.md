@@ -1,0 +1,1 @@
+Art. 311. Todo establecimiento balneario está obligado a establecer cercos de cabos amarrados a postes de hierros y mantener a lo menos un bote con una boga y un número suficiente de salvavidas para la seguridad de los bañistas.

@@ -1,0 +1,1 @@
+Art. 333. Las multas que por decreto imponga la Dirección del Litoral y de marina mercante a los armadores gente de mar (oficiales, tripulantes, empleados y obreros ) y que sean pagadas en alguna Capitanía de Puerto, deberán ser remitidas a la Dirección del Litoral y de Marina Mercante en estampillas y serán excluidas de las planillas mensuales de entradas de esa capitanía.

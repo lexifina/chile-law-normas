@@ -1,0 +1,1 @@
+Art. 161. Las copias de sumarios sólo se podrán dar a los interesados, una vez que la Dirección del Litoral y de Marina Mercante, haya expedido su veredicto final y los gastos serán de cuenta de aquellos.

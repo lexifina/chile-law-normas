@@ -1,0 +1,1 @@
+Art. 153. Para reglamentar el tránsito, carga y descarga en casos de malos tiempos en puertos de características especiales, los capitanes de puerto confeccionarán un sistema propio de señales, el que pondrán en vigencia una vez que haya sido aprobado por la Dirección del Litoral y de Marina Mercante.
