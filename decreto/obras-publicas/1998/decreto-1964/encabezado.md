@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO PARA EL OTORGAMIENTO DE LA ASIGNACION DE OPERADOR DE MAQUINARIA PESADA
+Núm. 1.964.- Santiago, 22 de octubre de 1998.- Vistos: Lo dispuesto en el artículo 32, Nº 8, de la Constitución Política de la República; lo prescrito en el artículo único de la ley Nº 19.580, que moderniza el sistema de remuneraciones del Ministerio de Obras Públicas, de sus servicios dependientes y del Instituto Nacional de Hidráulica; lo señalado en los artículos 70, inciso 1º, del DFL MOP Nº 850, de 1997, y normas pertinentes del Código del Trabajo, y lo estatuido en la resolución Nº 520, de 1996, de la Contraloría General de la República.
+D e c r e t o:
+Apruébase el siguiente reglamento para la aplicación del artículo único de la ley Nº 19.580, que establece el pago de una asignación mensual en favor del personal del Ministerio de Obras Públicas y sus servicios dependientes que en forma permanente ejerza funciones de operador de maquinaria pesada.
