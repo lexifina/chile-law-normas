@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio sobre Transporte Aéreo y su Anexo, suscrito entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos Mexicanos el 14 de enero de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
