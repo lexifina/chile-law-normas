@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia, y para todos los efectos legales en la hoja de servicios de don Roberto Ode Zanelli, tres años que sirvió en el Departamento de Equipos Agrícolas Mecanizados de la Corporación de Fomento de la Producción y 7 meses servidos en el Ministerio de Obras Públicas.
+El gasto que demande el cumplimiento de la presente ley se imputará al respectivo ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
