@@ -223,11 +223,9 @@ d) Desempeño de a lo menos 8 años en la Administración del Estado en cargos d
 e) Desempeño de a lo menos 10 años en la Administración del Estado en cargos de la Planta Administrativa o en cargos que hubieren pertenecido a escalafones que han pasado a integrarla, uno de los cuales debe ser en cargos topes de esta planta, más un curso de Gestión Directiva de a lo menos 90 horas.
 No obstante, para los cargos de exclusiva confianza no se exigirán otros requisitos que los necesarios para el desempeño de la función.
 2.- Planta de Profesionales: Alternativamente:
-a) Título Profesional de una carrera con un
-curriculum de a lo menos 6 semestres de duración otorgado por una Universidad o instituto Profesional del Estado o reconocido por éste.
+a) Título Profesional de una carrera con un curriculum de a lo menos 6 semestres de duración otorgado por una Universidad o instituto Profesional del Estado o reconocido por éste.
 b) Grado académico de licenciado, magister o doctor, otorgado por una Universidad del Estado o reconocida por éste.
-No obstante el cargo de Profesional, Grado 6° EUS.
-requerirá Título de Abogado y un cargo de Profesional, Grado 12° EUS., el Título de Asistente Social.
+No obstante el cargo de Profesional, Grado 6° EUS. requerirá Título de Abogado y un cargo de Profesional, Grado 12° EUS., el Título de Asistente Social.
 3.- Planta de Técnicos: Alternativamente:
 a) Título de Técnico o equivalente de una carrera con un curriculum inferior a 6 semestres de duración, otorgado por un instituto o establecimiento de Educación Superior del Estado o reconocido por éste.
 b) Título de Técnico otorgado por un establecimiento de Educación Media o Técnico-Profesional.
