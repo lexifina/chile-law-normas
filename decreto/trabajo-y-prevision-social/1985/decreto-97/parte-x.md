@@ -1,0 +1,1 @@
+Autorizase a la Caja de Compensación de Asignación Familiar "Valles de Chile" para administrar los regímenes previsionales de subsidios de cesantía, subsidios por incapacidad laboral y de asignación por muerte, a contar desde el 01 de diciembre de 1985.
