@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE LAS APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 117 exenta.- Santiago, 12 de abril de 2002.- Visto: Estos antecedentes; el oficio Nº 16.997-300, de fecha 25 de abril del 2001, del Instituto Nacional de Normalización; el oficio Nº 155, de fecha 18 de mayo de 2001 del Departamento de Comercio Exterior; el oficio Nº 3.912, de fecha 12 de junio del 2001, de la Superintendencia de Electricidad y Combustibles; el oficio Nº 2.918, de fecha 4 de abril de 2002, del Servicio Nacional del Consumidor; el DFL Nº 88 de 1953, del Ministerio de Hacienda; lo previsto en el Párrafo VI del artículo 1º de la ley Nº 16.436 y en la resolución Nº 55, de 1992, de la Contraloría General de la República,
+R e s u e l v o:
