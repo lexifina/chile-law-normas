@@ -1,0 +1,3 @@
+Por resolución Nº 2.140, de 10 de octubre de 2001, de esta Subsecretaría, autorízase a SABROPESCA LIMITADA, para ampliar actividades pesqueras de transformación, para incorporar a la planta ubicada en Avenida Principal Nº 130, Coquimbo IV Región, en las líneas de elaboración Fresco - Enfriado y Fresco - Refrigerado: Merluza común, Congrio negro, Congrio colorado, Corvina, Cojinova, Loco, Ostión del norte, Piure, Palometa, Ostra chilena, Ostra del Pacífico, Pulpo y Erizo.
+El abastecimiento de la materia prima deberá provenir de pescadores artesanales e industriales debidamente autorizados.
+El abastecimiento de los recursos Ostión del norte y Ostra del Pacífico, deberá provenir de centros de cultivo debidamente autorizados.
