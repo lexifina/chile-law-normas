@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación Nº 705, de 26 de diciembre de 1996, se han validado los estudios realizados durante 1996 por los alumnos de 2º año de Enseñanza Media del Colegio "Nuestra Señora" de Graneros.
