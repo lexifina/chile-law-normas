@@ -1,0 +1,1 @@
+Artículo 31°.- En conformidad a lo establecido en el artículo 59° del DFL No. 458 (V. y U.) de 1975, se declaran de utilidad pública los predios o partes de ellos que se requieren para la apertura, prolongación y ensanches de la red vial, establecidos en los artículos 19° y 20 de la presente Ordenanza Local, como igualmente los demás espacios públicos.
