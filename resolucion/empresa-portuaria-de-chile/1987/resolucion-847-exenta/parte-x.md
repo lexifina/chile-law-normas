@@ -1,0 +1,3 @@
+1.- Fíjase hasta el 31 de Diciembre de 1987, por concepto de transferencia de carga en sus distintas modalidades, una tarifa equivalente al 50% de su valor normal, a aquellas mercancías que se embarquen por Puerto de Puerto Montt con destino a la XI Región, correspondientes a enseres y materiales debidamente acreditados como de propiedad de los colonos que forman parte del Plan de Colonización de dicha Región.
+2- Esta tarifa rebajada se otorgará por única vez al embarque de las mercancías con destino a su lugar de colonización.
+3.- Las disposiciones de la presente Resolución, comenzarán a regir a contar del día siguiente al de su publicación en el Diario Oficial.
