@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el artículo único del Decreto Supremo No. 770, de 10 de Junio de 1985, de Interior, en el sentido de dejar establecido que el nombre de la beneficiaria es Ltda Ester García Osandón.
