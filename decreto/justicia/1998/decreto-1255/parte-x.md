@@ -1,0 +1,1 @@
+Déjase sin efecto a contar del día de su dictación, los Decretos Nºs. 1.032, 1.033, 1.034, 1.035, 1.036, 1.037, 1.038, 1.039 y 1.040, todos de fecha 05.10.98, del Ministerio de Justicia, tomados razón por la Contraloría General de la República con fecha 13.10.98 y publicados en el Diario Oficial con fecha 24.10.98.
