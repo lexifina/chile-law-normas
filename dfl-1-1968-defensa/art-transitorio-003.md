@@ -1,0 +1,1 @@
+Artículo 3º.- En la Planta de la Oficina de Pensiones de la Subsecretaría de Guerra, en uno de los cargos de "Oficial 3º (Grado 4º)", deberá encasillarse al actual "Ecónomo Casino Ministerio Def. Nac. (Grado 4º)" que figura en el Nº 7 Personal que no forma Escalafón, c). Administrativos, del D.F.L. Nº 6, de 1966.

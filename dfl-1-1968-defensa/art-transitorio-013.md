@@ -1,0 +1,1 @@
+Artículo 13º.- Las vacantes que se produzcan en el Escalafón de Oficiales Ingenieros de la Armada (en extinción), una vez efectuados los ascensos correspondientes, no se llenarán y pasarán a incrementar el Escalafón de Oficiales Ejecutivos e Ingenieros Navales en los grados equivalentes.

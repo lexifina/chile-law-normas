@@ -1,0 +1,1 @@
+Artículo 11º.- El cargo de Administrativo de la Escuela Militar (Grado 5º), establecido en la letra c) del Nº 4. de la letra C. del artículo 220º, será llenado por el actual bibliotecario Escuela Militar (Grado 5º), que figura en el Nº 7 "Personal que no forma Escalafón", e) Administrativos, del D.F.L. Nº 6, de 1966.
