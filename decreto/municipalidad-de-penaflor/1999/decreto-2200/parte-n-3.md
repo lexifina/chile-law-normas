@@ -1,0 +1,1 @@
+3.- Lo anterior no obsta que en casos excepcionales, definido por las características de las obras, estudios, o por mandante externo al municipio, sea obligatorio la utilización de otros registros de rango nacional o internacional.

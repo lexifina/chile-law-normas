@@ -1,0 +1,1 @@
+Artículo 8.- A los llamados de licitación pública o privada sólo podrán postular los contratistas o consultores cuya fecha de vigencia de la inscripción sea previa a la fecha de publicación del llamado a licitación. Esto rige también para las contrataciones directas que determine el municipio.
