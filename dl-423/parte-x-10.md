@@ -1,1 +1,0 @@
-Artículo décimo: El presente decreto ley y las normas que dicte el Director en uso de las facultades que se le otorgan, regirán desde el 1° de Enero del presente año, con excepción de las que se dicten de acuerdo a lo señalado por el artículo séptimo del presente decreto ley.

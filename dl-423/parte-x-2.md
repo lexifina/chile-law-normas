@@ -1,2 +1,0 @@
-Artículo segundo: Los dos cargos de Asesores 2a Categoría existentes en la Planta del año 1973 se ubicarán en los grados 6° y 9° de la Escala Unica, en los que serán encasillados los mismos funcionarios que actualmente ocupan dichos cargos.
-Los cargos antes señalados se entenderán suprimidos automáticamente en las fechas en que dejen de desempeñarse en la Empresa los funcionarios en ellos encasillados.
