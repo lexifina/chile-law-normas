@@ -1,0 +1,2 @@
+1º.- Autorízase la existeneia legal de la Cooperativa de Viviendas y Servicios Habitacionales Valle Blanco Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2º.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva reducida a escritura pública con fecha 12 de septiembre de 1986 ante don Ernesto Valenzuela Norambuena, Notario Público de Talcahuano, y anotada en el correspondiente Repertorio con el Nº 63.
