@@ -1,0 +1,2 @@
+a) Suspéndase por un período de 3 meses, a contar de la fecha de publicación del presente decreto, los permisos de edificación en el polígono a, b, c, d, e, f, g, h, i, j, k, l, m, a, establecido en el plano denominado "Postergación Permisos de Construcción".
+b) Esta suspensión se aplicará a todos aquellos proyectos ubicados en el área de estudio y que no se ajusten a las nuevas normas propuestas por la Dirección de Obras Municipales.
