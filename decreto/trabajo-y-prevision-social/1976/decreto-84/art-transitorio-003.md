@@ -1,0 +1,1 @@
+Artículo 3°- Quedan transferidos al Servicio de Bienestar de que trata el presente Reglamento, el Activo y Pasivo de las actuales Comisiones de Bienestar del Personal de la Secretaría y Administración General, y del Servicio de Gobierno Interior.
