@@ -1,0 +1,1 @@
+Art. 4.o Los Ministros de la Corte de Apelaciones de Santiago que desempeñen actualmente las funciones de miembros de la Corte Marcial, continuarán en su desempeño hasta el término del tiempo por el cual fueron designados.
