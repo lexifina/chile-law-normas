@@ -1,0 +1,2 @@
+1°.- Desígnase, a contar del 16 de junio de 1987, a doña María Inés Verdugo Escobar, funcionaria del Servicio Nacional de Menores, para que se desempeñe como administrador provisional del Centro de Observación, Tránsito y Diagnóstico, ubicado en Camino Cerro Moreno, Sector La Chimba, de la II Región de Antofagasta.
+2°.- La persona designada precedentemente, asumirá sus funciones en la fecha señalada, per razones de buen servicio, y tendrá las facultades y deberes establecidos en el artículo 39 del Decreto Supremo de Justicia No. 356, de 1980.
