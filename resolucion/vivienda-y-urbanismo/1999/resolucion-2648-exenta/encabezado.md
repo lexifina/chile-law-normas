@@ -1,0 +1,4 @@
+LLAMA A INSCRIPCION DE POSTULANTES PARA EL LLAMADO EXTRAORDINARIO 1999 A POSTULACION A SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL (TITULO I), PARA ATENDER A POSTULANTES DEL AREA DE DESARROLLO INDIGENA DEL ALTO BIO BIO, VIII REGION DEL BIO BIO
+Santiago, 23 de septiembre de 1999.- Hoy se resolvió lo que sigue:
+Núm. 2.648 exenta.- Visto: El D.S. Nº 167, (V. y U.), de 1986, y sus modificaciones, que regula el Sistema de Subsidio Habitacional para la atención del Sector Rural; el artículo 26 de la ley Nº 19.253; el D.S. Nº 93, del Ministerio de Planificación y Cooperación, de 1997; la resolución exenta Nº 507, de fecha 18 de febrero de 1999, modificada por resolución exenta Nº 1.703, de fecha 25 de junio de 1999, ambas de los Ministerios de Hacienda y de Vivienda y Urbanismo, dicto la siguiente
+R e s o l u c i ó n:
