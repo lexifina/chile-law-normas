@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Pro Ayuda al Lisiado", que podrá usar también el nombre "O.N.G. "Corpoalis", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 62, con fecha 31 de marzo de 2004, ante Notario Público de San Miguel, don Armando Arancibia Calderón.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
