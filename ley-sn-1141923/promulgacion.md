@@ -1,0 +1,1 @@
+Tómese razon en el Excmo. Cabildo.- Dada en el Palacio Directorial de Santiago de Chile a 31 de Mayo de 1822.- Bernardo O'Higgins.- Joaquin de Echeverría.- S. E. concede carta de ciudadanía a favor de don Diego Thompson.
