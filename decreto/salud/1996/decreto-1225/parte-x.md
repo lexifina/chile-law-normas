@@ -1,11 +1,11 @@
-1º.- Califícase para 1997, los siguientes establecimientos de atención primaria de salud municipal como establecimientos de Desempeño Difícil, cuyas dotaciones corresponden al 24,91% del total nacional de dotaciones, el que asciende a 191.868 horas semanales. Ellos darán derecho a la asignación correspondiente en los porcentajes que a continuación se indica:
-30% de Asignación de desempeño dificil
-2,47% del total nacional de dotaciones= 19.016
+1º.- Califícase para 1997, los siguientes establecimientos de atención primaria de salud municipal como establecimientos de desempeño difícil, cuyas dotaciones alcanzan a 192.011 horas que corresponden al 24,76% del total nacional de dotaciones, el que asciende a 775.590 horas semanales. Ellos darán derecho a la asignación correspondiente en los porcentajes que a continuación se indica:
+30% de Asignación de desempeño difícil
+2,47% del total nacional de dotaciones = 19.159 horas
 Región Comuna Establecimiento Sapu Tipo Jornadas
 8 Florida Cancha Los Monteros PSR 96
 9 Curarrehue Curarrehue CGR 732
 9 Lonquimay Lolén PSR 59
-9 Lonquimay Pedregoso PSR 12
+9 Lonquimay Pedregoso PSR 61
 9 Lonquimay Icalma PSR 75
 9 Lonquimay Liucura PSR 75
 9 Curarrehue Reigolil PSR 60
@@ -45,7 +45,7 @@ Región Comuna Establecimiento Sapu Tipo Jornadas
 9 Saavedra Puaucho PSR 109
 5 Valparaíso Reina Isabel II CGU 1984
 8 Contulmo Los Huapes PSR 44
-9 Lumaco Pichi Pellahuén PSR 12
+9 Lumaco Pichi Pellahuén PSR 106
 10 Quinchao Cahuach PSR 68
 1 Putre Putre CGR 308
 8 Santa Juana Purgatorio PSR 80
@@ -114,7 +114,7 @@ Cerda SAPU CGU 1243
 5 Valparaíso Las Cañas CGU 813
 10 Futaleufú Río Azul PSR 44
 20% de asignación de Desempeño Difícil
-4,94% del total nacional de dotaciones = 38.046 horas
+4,91 del total nacional de dotaciones = 38.046 horas
 1 Pica Pica CGR 528
 4 Río Hurtado El Chañar PSR 44
 4 Río Hurtado Hurtado PSR 44
@@ -281,7 +281,7 @@ Sta. María PSR 88
 7 Curepto Rapilermo PSR 57
 10 Cochamó Llanada Grande PSR 48
 15% de asignación de Desempeño Difícil
-17,50% del total nacional de dotaciones = 134.806
+17,38% del total nacional de dotaciones = 134.806
 10 Chonchi Chonchi CGR 924
 10 Puqueldón Ichuac PSR 44
 5 San Antonio El Asilo PSR 44
@@ -595,7 +595,7 @@ Rodríguez PSR 92
 7 Colbún Colbún CGR 1092
 7 Retiro Talhuenes PSR 60
 13 La Pintana El Roble CGU 2508
-2º.- Otórgase una asignación de Desempeño Difícil de 15% para el personal que labora en servicios de atención primaria de urgencia en las siguientes comunas, que representan el 3,17% del total nacional de dotaciones correspondiente a 24.433 horas semanales.
+2º.- Otórgase una asignación de Desempeño Difícil de 15% para el personal que labora en servicios de atención primaria de urgencia en las siguientes comunas, que representan el 3,99% del total nacional de dotaciones correspondiente a 30.977 horas semanales.
 Comuna Servicio Atención Nº Personas Total Jornadas
 Primaria Urgencia
 Concepción Chiguayante 35 960
@@ -613,21 +613,26 @@ La Granja La Granja 44 330
 Las Condes Aníbal Ariztía 38 1062
 Lo Barnechea Barnechea 40 1157
 Lo Espejo Julio Acuña Pinzón 42 1115
-Lo Prado Raúl Yazigi 43 597
+Lo Prado Raúl Yazigi 43 792
 Maule Julio Contardo 10 242
 Ñuñoa Rosita Renard 49 1614
 Osorno Jáuregui 40 794
 P. Aguirre Cerda Neghme 31 682
 Peñalolén La Faena 42 1071
 Peñalolén San Luis 42 1071
-Pudahuel Pudahuel 32 673
+Pudahuel Pudahuel 32 779
 Puente Alto Alejandro del Río 60 440
 Quilicura Irene Frei 21 802
 Recoleta Comunal Recoleta 10 242
-Renca Renca 30 691
+Renca Renca 30 1348
 San Clemente San Clemente 13 374
 San Joaquín Sor Teresa 30 389
 San Ramón San Ramón 9 376
 Valparaíso Quebrada Verde 29 936
 Valparaíso Los Placeres 18 620
 Viña del Mar Miraflores 39 1223
+Caldera Caldera 15 600
+Antofagasta Norte 31 1200
+Calama Alemania 49 2122
+Cerro Navia Cerro Navia 30 770
+Con-Con Con-Con 23 894
