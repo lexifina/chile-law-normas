@@ -1,0 +1,1 @@
+Artículo 42° bis Se considerarán falsificados todos los productos señalados en el artículo 1°, inciso primero de la ley cuya procedencia no pueda justificarse 1981, N° con los documentos pertinentes emitidos en conformidad al decreto ley 825, de 1974 y su Reglamento, tanto durante su movilización como en los distintos lugares de guarda y mantención de los mismos.
