@@ -1,0 +1,1 @@
+"Artículo único.- Sustitúyese en el artículo 2° transitorio de la ley N° 18.893, la expresión "veinticuatro meses", introducida por el artículo único de la ley N° 18.982, por la de "treinta y seis meses".".
