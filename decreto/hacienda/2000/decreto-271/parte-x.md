@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo del 2000, la renuncia voluntaria presentada por don Roberto Gillet Bebin, RUT Nº 6.779.717-5, a su cargo de Secretario Regional Ministerial de Hacienda, grado 4º de la Escala Unica de Sueldos, destinado en la XII Región de Punta Arenas.
