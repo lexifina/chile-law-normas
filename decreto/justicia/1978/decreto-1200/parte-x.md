@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Asociación de ex Alumnas Villa María Academy", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 17 de Mayo y 29 de Agosto de 1978, otorgadas ante los notarios públicos de Santiago, don Leopoldo Macías Campos, suplente del titular don Eduardo Quezada Roldán, y ante este último, respectivamente.
+3.- La corporación, cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
