@@ -1,0 +1,1 @@
+Artículo noveno: Las autoridades y servicios de la Administración del Estado deberán prestar a la Comisión, dentro del ámbito de sus atribuciones, toda la colaboración que ésta solicite en el desarrollo de sus labores, poner a su disposición los antecedentes que se les requieran y facilitar su acceso a todos los lugares que ella estime necesario visitar.
