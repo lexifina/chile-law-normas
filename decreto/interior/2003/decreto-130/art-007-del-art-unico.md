@@ -1,0 +1,1 @@
+Artículo 7º.- El indicador tasa de mortalidad infantil se refiere al número de defunciones, por cualquier causa, de la población menor de un año, en relación al total de nacimientos del mismo año, por cada 1.000 nacidos vivos en la región, aplicando el índice respectivo del Instituto Nacional de Estadísticas.
