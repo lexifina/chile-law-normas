@@ -1,0 +1,1 @@
+Artículo 10°: El Servicio de Registro Civil e Identificación cobrará, por los certificados, credenciales e información que otorgue, el valor de su costo que se establezca de conformidad con lo preceptuado en el Decreto Ley N° 2.136, de 1978.

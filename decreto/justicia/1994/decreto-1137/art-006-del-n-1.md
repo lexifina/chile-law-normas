@@ -1,0 +1,1 @@
+Artículo 6°: El Servicio de Registro Civil e Identificación, al momento de practicar la inscripción, emitirá una credencial que acredite haberse practicado la referida inscripción en el Registro Nacional de la Discapacidad, la cual será enviada al domicilio que registre el discapacitado.
