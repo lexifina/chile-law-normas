@@ -1,0 +1,1 @@
+Artículo 16°.- Condónanse las deudas actualmente pendientes por cobro de impuestos de cifra de negocios a la Beneficencia Pública y a las instituciones particulares, resultantes de servicios de hospitalización prestados a la Caja de Seguro Obligatorio.
