@@ -1,0 +1,1 @@
+ARTICULO UNICO. Rehabilítase al sarjento-mayor retirado, don Diego Miller Almeida, para que pueda tramitar su espediente de invalidez relativa, en conformidad al artículo 3.° de la lei de 22 de Diciembre de 1881.
