@@ -1,0 +1,1 @@
+1.- Nómbrase, por un período de dos (2) años, a contar del 1 de abril de 2000, al Ingeniero Civil en Minas, don Kurt Kandora Bustos, RUT N°4.101.554-3, y al Abogado, don Gilberto Villablanca Collado, RUT N°2.303.717-3, como miembros integrantes del Consejo Directivo de la Comisión Chilena del Cobre, en representación de S.E. el señor Presidente de la República.
