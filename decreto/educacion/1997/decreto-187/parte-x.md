@@ -1,0 +1,1 @@
+Cancélase la personalidad jurídica a la corporación denominada "Ateneo de La Victoria", cuya personalidad jurídica fue concedida por Decreto Supremo Nº 2252, del Ministerio de Justicia, de fecha 2 de junio de 1944 y domicilio en la provincia de Santiago, Región Metropolitana.
