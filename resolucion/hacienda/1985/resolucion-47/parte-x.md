@@ -1,0 +1,3 @@
+1.- Desígnase como Segundo Subrogante en el cargo de Contralor Interno a don Eduardo Aníbal Gallardo Burgos, Directivo VI, Grado 7°, RUT. No. 1.848.716-0, Jefe del Departamento de Asesoría Jurídica.
+2.- Derógase en la parte pertinente la resolución No. 21, de 05 de Febrero de 1985, de esta, Dirección Nacional.
+3.- Por impostergables razones de buen servicio, el funcionario nombrado precedentemente, asumirá su cargo cuando las circunstancias lo requieran, sin esperar la total tramitación de la presente resolución, de acuerdo a lo establecido en el artículo 139 del decreto con fuerza de ley No. 338, de 1960, sobre Estatuto Administrativo.
