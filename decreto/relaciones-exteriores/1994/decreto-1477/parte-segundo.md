@@ -1,0 +1,1 @@
+Artículo segundo.- A los efectos de lo dispuesto en el artículo primero, las autoridades y órganos del Estado velarán por que, en la órbita de sus atribuciones, se dé cumplimiento a la Resolución N° 942.
