@@ -1,0 +1,5 @@
+MODIFICA RESOLUCION Nº 1.366 EXENTA, DE 2001
+Santiago, 13 de febrero de 2003.- Hoy se resolvió lo que sigue:
+Núm. 529 exenta.- Visto: El D.S. Nº 44 (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional, y en especial lo dispuesto en su Título III; el D.S. Nº 235 (V. y U.), de 1985, y sus modificaciones, que reglamenta la participación de las Instituciones del Sector Vivienda en el Desarrollo de Programas Especiales de Construcción de Viviendas Sociales, y en especial lo dispuesto en su artículo 9º, el D.S. Nº 120 (V. y U.), de 1995, y sus modificaciones, que reglamenta los Títulos III, IV y V de la ley Nº 19.281, sobre Arrendamiento de Viviendas con Promesa de Compraventa, y en especial lo dispuesto en su artículo 23; la resolución exenta Nº 1.366, de fecha 12 de junio de 2001, publicada en el Diario Oficial del 28 de junio de 2001 y sus modificaciones, y
+Considerando: a) Lo solicitado por el Sr. Alcalde de la Ilustre Municipalidad de Macul, mediante oficio Ord. Nº 4.110, de fecha 26 de noviembre de 2002, dicto la siguiente
+R e s o l u c i ó n:
