@@ -1,0 +1,13 @@
+Incorpóranse en la ciudad de Santa Juana, las siguientes vías por las cuales podrán circular los vehículos que prestan servicios de locomoción colectiva urbana:
+- Alameda Bernardo O'Higgins, desde Cañete hasta Irarrázabal.
+- Irarrázabal, desde Alameda Bernardo O'Higgins hasta Yungay.
+- Yungay, desde Irarrázabal hasta J.C. Avello.
+- J.C. Avello, desde Yungay a Lautaro.
+- Lautaro, en toda su extensión.
+- Doctor Sosa, en toda su extensión
+- Calle 1 Norte, en toda su extensión.
+- Calle 1 Poniente, en toda su extensión.
+- A Pinto, en toda su extensión.
+- Av. Baquedano, desde A. Pinto hasta los Aromos.
+- Los Aromos, en toda su extensión.
+- Cañete, desde Irarrázabal hasta Alameda Bernardo O'Higgins.
