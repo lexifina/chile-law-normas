@@ -1,7 +1,17 @@
-Artículo Séptimo Transitorio: A partir desde el 1 de enero de 1995, se pagará a los establecimientos educacionales regidos por el Decreto con Fuerza de Ley Nº 5, del Ministerio de Educación, de 1992, una subvención adicional especial para ese año, que corresponderá a un monto en pesos por alumno para cada nivel y modalidad de enseñanza, de acuerdo a la siguiente tabla:
-Nivel y modalidad Valores en pesos
-de Enseñanza Subvención
-adicional 1995
+Artículo Séptimo Transitorio: A partir desde
+el 1 de enero de 1995, se pagará a los
+establecimientos educacionales regidos por el
+Decreto con Fuerza de Ley Nº 5, del
+Ministerio de Educación, de 1992, una
+subvención adicional especial para ese año,
+que corresponderá a un monto en pesos por
+alumno para cada nivel y modalidad de
+enseñanza, de acuerdo a la siguiente tabla:
+Nivel y modalidad Valores en
+de Enseñanza pesos
+Subvención
+adicional
+1995
 Educación Parvularia
 (2º nivel de transición) $ 410
 Educación General Básica
@@ -31,11 +41,13 @@ montos en pesos de la subvención adicional
 especial por alumno a que se refiere el
 inciso anterior, para cada nivel y modalidad
 de enseñanza, serán los siguientes:
-Nivel y modalidad Valores en pesos
-de Enseñanza Subvención
-adicional 1996
+Nivel y modalidad Valores en
+de Enseñanza pesos
+Subvención
+adicional
+1996
 Educación Parvularia
-2º nivel de transición) $ 720
+(2º nivel de transición) $ 720
 Educación General Básica
 (1º a 6º años) $ 791
 Educación General Básica
