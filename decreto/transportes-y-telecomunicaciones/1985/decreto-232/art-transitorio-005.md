@@ -1,1 +1,1 @@
-Artículo 5°.. Dada que la asignación de códigos interurbanos existentes difiere de la actual asignación de códigos, se permite transitoriamente que los concesionarios operen con dichos códigos, no obstante, deberán tomar todas las medidas necesarias para cumplir con el presente Plan de Numeración.
+Artículo 5°.- DEROGADO.-
