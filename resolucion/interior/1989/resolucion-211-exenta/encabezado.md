@@ -1,0 +1,3 @@
+AUTORIZA RIFA PUBLICA A BENEFICIO DEL CLUB DEPORTIVO RECREATIVO DE LISIADOS "GRAN ESPERANZA", CONCEPCI0N
+Núm. 211 exenta.- Concepción, 18 de Abril de 1989.- Considerando: El Ord. No. 080/89 de fecha 21 de marzo de 1989, del Club Deportivo Recreativo de Lisiados "Gran Esperanza", Concepción; y Vistos: Lo dispuesto en el decreto del Ministerio del Interior No. 955, publicado en el Diario Oficial del 24 de Junio de 1974. modificado por el decreto del Ministerio del Interior No. 1.309, publicado en el Diario Oficial del 21 de Septiembre de 1974; y en el decreto del Ministerio del Interior No. 989, publicado en el Diario Oficial del 22 de Agosto de 1976:
+Resuelvo:
