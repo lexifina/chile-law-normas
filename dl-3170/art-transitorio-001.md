@@ -1,1 +1,0 @@
-Artículo transitorio.- La distribución de los recursos señalados en el artículo 1o. se efectuara a las universidades en el mismo porcentaje establecido para cada una de ellas en el Presupuesto de 1979, mientras no se dicten normás legales al respecto.
