@@ -1,0 +1,2 @@
+1°.- Renuévase, a contar desde el 23 de Noviembre de 1984 y por un período legal de dos años, el nombramiento de don Alberto Echaurren Gaete, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación de S.E. el Presidente de la República.
+2°.- Renuévase, a contar desde el 23 de Noviembre de 1986 y por un período legal de dos años, el nombramiento de don Alberto Echaurren Gaete, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación de S.E. el Presidente de la República.
