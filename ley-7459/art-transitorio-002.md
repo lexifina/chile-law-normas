@@ -1,0 +1,1 @@
+Artículo 2º Suprímese, para cuando se produzca la vacancia, uno de los cargos de Oficial 1º del Juzgado de Menor Cuantía del Crimen de Santiago, y créase para ese evento un cargo de oficial 2º del mismo Juzgado.
