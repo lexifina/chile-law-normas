@@ -1,0 +1,1 @@
+Créase en la comuna de Santiago, provincia de Santiago, Región Metropolitana de Santiago, un establecimiento penal que se denominará "Anexo Pensionado Femenino de Santiago", cuya dirección y administración corresponderá a la Dirección Regional de la Región Metropolitana de Gendarmería de Chile.
