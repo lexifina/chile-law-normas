@@ -1,0 +1,1 @@
+Artículo 13º: Las actividades realizadas en los módulos deberán ser fiscalizadas por el personal de la Secretaría Comunal de Turismo y la Sección Patentes Comerciales, quienes deberán cautelar el cumplimiento de las normas del presente reglamento y, en especial, se deberá velar por el buen trato que se le entregue al turista.
