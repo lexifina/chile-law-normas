@@ -1,0 +1,1 @@
+"Artículo único. Los guardiamarinas egresados de la Escuela Naval y que obtuvieron sus despachos como tales en el mes de enero de 1960, requirirán de una permanencia de un año en dicho grado y de dos años en el grado de Subteniente, para su ascenso a Teniente 2°.
