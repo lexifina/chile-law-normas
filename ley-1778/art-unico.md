@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir hasta la suma de setecientos cincuenta mil pesos en gastos jenerales e imprevistos de Policía, i hasta la de doscientos cincuenta mil pesos en aumento de sueldos al personal de la Policía de Santiago.
