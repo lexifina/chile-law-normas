@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase, hasta el 30 de noviembre de 1988, la prohibición para extraer recurso langostino (colorado y amarillo), establecida en el artículo 3º del Decreto de Economía No. 200, de 06 de julio de 1987.
