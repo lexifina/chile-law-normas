@@ -1,1 +1,1 @@
-Artículo 1°- La ciudad de Chañaral continuará como capital de la provincia del mismo nombre, mientras no se logre la implementación necesaria para establecer la nueva capital provincial en Pueblo Hundido, antes del año 1985.
+Artículo 1°- DEROGADO
