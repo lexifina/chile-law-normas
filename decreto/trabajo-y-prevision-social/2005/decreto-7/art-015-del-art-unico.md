@@ -1,0 +1,3 @@
+Artículo 15º: El reintegro de los préstamos señalados en el artículo 13º, deberá hacerse en cuotas mensuales, iguales y sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
+La tasa de interés que devengarán estos préstamos será un porcentaje del interés corriente para operaciones no reajustables que fija la Superintendencia de Bancos e Instituciones Financieras, vigente al día primero del mes en que se otorga el préstamo. Esta tasa la acordará anualmente el Consejo Administrativo del Servicio, con una antelación de a lo menos un mes del inicio de cada ejercicio financiero.
+Para solicitar un nuevo préstamo, será necesario haber servido como mínimo el 50% de la deuda por el mismo concepto.

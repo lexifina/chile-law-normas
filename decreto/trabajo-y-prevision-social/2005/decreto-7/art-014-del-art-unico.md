@@ -1,0 +1,2 @@
+Artículo 14º: Para conceder un préstamo el Consejo deberá considerar, especialmente, las posibilidades de recuperación de los dineros prestados. Además, será requisito indispensable la constitución de la garantía de dos codeudores solidarios, que sean funcionarios de planta o a contrata de la Institución y su solvencia será calificada por dicho Consejo.
+Para solicitar cualquier tipo de préstamo, el afiliado deberá tener por lo menos seis meses de afiliación ininterrumpida al Servicio.
