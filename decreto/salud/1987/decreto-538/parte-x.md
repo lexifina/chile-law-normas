@@ -1,0 +1,2 @@
+1.- Desígnase a la Dra. Margarita Solari Ferrando RUN. 7.199.737-5, Jefe del Departamento Programa de las Personas, como Director del Servicio de Salud Metropolitano Sur Oriente, en el cuarto orden de subrogancia, a contar del 10 de Agosto de 1987.
+2.- El Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
