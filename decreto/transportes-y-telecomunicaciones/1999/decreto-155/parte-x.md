@@ -1,0 +1,4 @@
+1. Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada mediante decreto supremo Nº 255 de 1992, del Ministerio de Transportes y Telecomunicaciones, a la empresa Chilesat S.A., R.U.T.
+88.381.200-K, con domicilio en Rinconada El Salto Nº202, comuna de Huechuraba, Región Metropolitana, en el sentido que su nuevo titular es la sociedad Chilesat Redes S.A., R.U.T. Nº 98.850.990-K, con domicilio en Rinconada El Salto Nº 202, comuna de Huechuraba, Región Metropolitana.
+2. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas obligaciones que el concesionario primitivo.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
