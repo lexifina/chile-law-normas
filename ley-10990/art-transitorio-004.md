@@ -1,0 +1,1 @@
+Artículo 4.o No se aplicará a la Superintendencia de Aduanas, a la Tesorería General de la República ni a la Oficina del Presupuesto y Finanzas lo dispuesto en el artículo 5.o transitorio de la ley N.o 10,343.
