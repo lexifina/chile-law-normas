@@ -1,6 +1,0 @@
-Por Resolución No. 651, 7 de junio 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Fernando Vial Claro, R.U.T. No. 6.063.165- 4, domiciliado en Paseo Las Palmas No. 2212, Oficina No. 35, Providencia, Santiago, para ampliar actividades pesqueras, autorizadas por Resolución No. 1.204, de 1987, de esta Subsecretaría, en orden a instalar y operar un establecimiento de cultivo de los recurso hidrobiológicos Salmón del Atlántico, salmón plateado, salmón rey y trucha arco iris, ubicado en Puerto Chalupa, Lago Rupanco, Comuna de Entre Lagos, Provincia de Osorno, X Región, en un área total de 10.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1.313 y la Carta del Instituto Geográfico Militar No. 40457230:
-Vértice A Lat. 40° 45' 54,00" S. Long. 72° 34' 00,00" W.
-Vértice B Lat. 40° 45' 56,00" S. Long. 72° 34' 03,00" W.
-Vértice C Lat. 40° 45' 56,00" S. Long. 72° 33' 56,00" W.
-Vértice D Lat. 40° 45' 58,00" S. Long. 72° 34' 00,00" W.
-Los recursos serán importados de conformidad con la reglamentación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
