@@ -1,0 +1,3 @@
+1.- Autorízase a la Asesoría Filatélica de la Gerencia General para que solicite a Casa de Moneda de Chile, un aumento de tirada de sellos ordinarios que se indica:
+Diego Portales DS Nº 20, $ 10.- 500.000 ejemplares.
+2.- El monto a cancelar a Casa de Moneda de Chile por el trabajo indicado, según cotización contenida en Ord. Nº 1.388, de 1982, de esa Institución, asciende a la suma de $ 296.922,00 (doscientos noventa y seis mil novecientos veintidós pesos), incluido IVA. Impútese el gasto al Item 23-24002, Bienes y Servicios para producción, sellos, folletos y cupones respuesta del presupuesto corriente en moneda nacional de la Empresa de Correos de Chile.
