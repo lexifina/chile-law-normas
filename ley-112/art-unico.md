@@ -1,0 +1,1 @@
+ARTICULO UNICO. Derógase la lei de 29 de Abril último que autorizó al Presidente de la República hasta el 31 de Diciembre del corriente año, para ejercer en las provincias de Aconcagua, Valparaiso, Santiago i O'Higgins las facultades que otorga el artículo 152 de la Constitucion.
