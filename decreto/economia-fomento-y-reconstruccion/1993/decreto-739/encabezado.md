@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO DE SEGURIDAD PARA LA DISTRIBUCION Y EXPENDIO DE GAS DE CIUDAD
+Núm. 739.- Santiago, 29 de Diciembre de 1993.- Visto: Los oficios N°s. 352 y 5.006, ambos de 1993, de los señores Secretario Ejecutivo de la Comisión Nacional de Energía y Superintendente de Electricidad y Combustibles, respectivamente; el D.F.L. N° 323, de 1931, del Ministerio del Interior; el D.F.L. N° 1, de 1978, del Ministerio de Minería; el D.F.L. N° 458, de 1975, del Ministerio de Vivienda y Urbanismo; la Ley N° 18.410; y la facultad que me concede el artículo 32° N° 8 de la Constitución Política de la República de Chile.
+Decreto:
