@@ -1,0 +1,2 @@
+ARTICULO 1° Las personas que al 6 de abril de 1978 se encuentren inscritas en los Registros del Colegio de Periodistas, mantendrán dicha inscripción no obstante no poseer título universitario.
+Asimismo, las personas que, e esa fecha, se encuentren ejerciendo la profesión de periodista, en uso de la autorización de un Consejo Regional y acrediten haber cotizado imposiciones en la Caja Nacional de Empleados Públicos y periodistas, tendrán derecho a inscribirse en los respectivos registros del Colegio, dentro del plazo de 6 meses contado desde la referida fecha.
