@@ -1,0 +1,2 @@
+Artículo primero.- Reemplázase el Nº 2 del artículo único del Decreto Supremo exento Nº 240, de Interior, de 1988, por el siguiente:
+"2.- Sustitúyese, a contar del 08 de Febrero de 1988, en la VIII Región excepto las Comunas de Talcahuano, Penco y Tomé, al Jefe Reemplazante de la Defensa Nacional, Brigadier (E) ARANDA Molina, Renato; RUN Nº 3.802.584-8, por el Brigadier (E) PENROZ de la Barra, Joaquín, RVN Nº 3.634.759-7".
