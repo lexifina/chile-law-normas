@@ -1,1 +1,0 @@
-Artículo 49.- La Comisión Revisora será presidida por el miembro que haya obtenido mayor número de sufragios en la respectiva elección. Si hubiere más de un miembro en esa situación, el empate se dirimirá en favor de aquel que tenga mayor antigüedad como socio; si aún así se mantuviera el empate, él será resuelto por el azar.

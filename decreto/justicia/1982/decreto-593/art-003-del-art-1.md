@@ -1,1 +1,0 @@
-Artículo 3°.- El domicilio de esta Corporación será la ciudad de__________________, provincia de_______________, Región__________________ La duración será indefinida y el número de sus socios ilimitado.
