@@ -1,0 +1,2 @@
+ARTICULO XVIII
+Los capitales que cada uno de los dos países invierta en el otro con el objeto de fomentar el intercambio o desarrollo de las industrias básicas, gozarán de las mismas condiciones legales que los respectivos capitales nacionales, y, en consecuencia, no se les podrá gravar con mayores impuestos discriminatorios ni estirón sujetos a otras restricciones que las que afectan a los nacionales.
