@@ -43,10 +43,18 @@ operaciones aduaneras.
 5.Caleta Patillos Ocasional Paso de personas y todo
 tipo de operaciones
 aduaneras.
-6.Desembocadura Permanente Paso de personas y todo tipo
-Río Loa de operaciones aduaneras.
-7.Quillagua Permanente Paso de personas y todo tipo de
-operaciones aduaneras.
+6.Desembocadura Permanente Paso de personas y
+todo tipo
+Río Loa de operaciones
+aduaneras.
+7.Quillagua Permanente Paso de personas y
+todo tipo de
+operaciones
+aduaneras.
+8.Puerto Patache Permanente
+todo tipo de
+operaciones
+aduaneras
 C. SUJETOS A LA JURISDICCION DE LA ADUANA DE TOCOPILLA:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Tocopilla Permanente Paso de personas y todo
@@ -112,7 +120,11 @@ de Atacama.
 15.Caleta Coloso Permanente Paso de personas y todo
 tipo de operaciones
 aduaneras.
-16. Sector Norte Permanente Paso de personas y Paso Jama 23°13'20" S Operaciones de 67°03'46" W importación de graneles gaseosos
+16. Sector Norte Permanente Paso de personas y
+Paso Jama
+23°13'20" S Operaciones de
+67°03'46" W importación de
+graneles gaseosos
 E. SUJETOS A LA JURISDICCION DE LA ADUANA DE CHAÑARAL:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Barquito Permanente Paso de personas y todo tipo
@@ -514,4 +526,7 @@ Antártico Chileno)
 21.Nuevo Puerto de Permanente Paso de personas y todo tipo
 Bahía Catalina de operaciones aduaneras.
 22.Isla Hornos Temporal Paso de personas''.
-23.Paso Monte Dinero Permanente Paso de personas y 52°20'S operaciones de 68°25'W importación de graneles gaseosos
+23.Paso Monte Dinero Permanente Paso de personas y
+52°20'S operaciones de
+68°25'W importación de
+graneles gaseosos
