@@ -1,0 +1,2 @@
+"Artículo único. Concédese, por gracia, a doña Orfila Breton viuda de Márquez y a sus hijas solteras doña Ambrosina, doña Amanda y doña Adriana Márquez Bretón una pensión de treinta mil pesos mensuales, de la que disfrutarán con arreglo a la Ley de Montepío Militar y con derecho a acrecer entre ellas.
+El gasto que demande esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda."
