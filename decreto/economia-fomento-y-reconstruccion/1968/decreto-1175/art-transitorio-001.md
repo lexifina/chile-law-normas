@@ -1,0 +1,2 @@
+ARTICULOS TRANSITORIOS
+Artículo 1°.- Mientras se procede a las designaciones que contempla el Título II y se integran totalmente, formarán parte de los Consejos Resolutivos de Aysen y Chiloé los Alcaldes de las ciudades de Puerto Aysen y Ancud, respectivamente. En tanto subsista la situación aludida, los Consejos Resolutivos se constituirán y podrán iniciar sus funciones con los miembros señalados en los números 1), 2), 3), 4) y 10) del art. 8°, entendiéndose reducido el quórum que señala el art. 12°, a tres, formado de la manera que dicho precepto establece.
