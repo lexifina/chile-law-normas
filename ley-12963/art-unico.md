@@ -1,0 +1,2 @@
+Artículo único. Se declara que doña Teresa Contreras Fernández, en su calidad de madre del ex teniente de Ejército, fallecido en acto determinado del servicio, don Oscar Inostroza Contreras, reúne las condiciones estipuladas en el artículo 45.o del DFL. 209, de 1953, para los efectos del montepío que deberá ser pagado por la Caja de Previsión de la Defensa Nacional, con cargo a sus fondos.
+Esta ley regirá desde el 13 de Agosto de 1957, día siguiente a la fecha del fallecimiento del causante.
