@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres del Colegio Altamira", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 6438, con fecha 6 de septiembre de 2000, y la escritura pública de fecha 26 de abril de 2001, ambos otorgados ante el Notario Público de Santiago, don Hugo Leonardo Pérez Pousa.
