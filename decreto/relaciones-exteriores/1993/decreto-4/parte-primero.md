@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el Acuerdo entre los Gobiernos de las Repúblicas de Chile y de Argentina, concertado por Cambio de Notas de fecha 2 de Agosto de 1991, por el que se modifica el Convenio de Tránsito de Pasajeros suscrito el 30 de Octubre de 1947.
