@@ -1,0 +1,1 @@
+Prorrógase por el lapso de nueve meses el plazo de tres meses de postergación de los permisos de subdivisión, loteo o urbanización predial y de construcciones en todo el territorio comunal, ordenado por la I. Municipalidad de San Pedro de Atacama mediante Decreto Nº 344 exento de fecha 3 de octubre de 1997.
