@@ -1,5 +1,4 @@
 ACTUALIZA PROCEDIMIENTO PARA LA INSPECCION PERIODICA DE LAS INSTALACIONES DE GAS
-(Resolución)
 Núm. 489 exenta.- Santiago, 30 de marzo de 1999.- Vistos:
 1º Las facultades que confieren a esta Superintendencia los artículos 2º y 3º Nºs. 22, 23 y 24 de la ley Nº 18.410.
 2º Lo dispuesto en el art. 55º del DFL Nº 323, de 1931, del Ministerio del Interior.
