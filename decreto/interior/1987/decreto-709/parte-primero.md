@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del Estatuto del Centro de Madres "Nuevo Pudahuel", Unidad Vecinal 16 comuna de Cerro Navia (ex - Unidad Vecinal 36 comuna de Pudahuel) aprobado por Decreto Supremo de Interior 29 de 5 Enero 1983, Diario Oficial 31.532 de 1983, expediente 4.167, Región Metropolitana.
