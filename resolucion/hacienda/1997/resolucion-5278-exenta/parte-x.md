@@ -1,0 +1,1 @@
+1. Incorpórase a las Notas Explicativas la versión actualizada en español del texto oficial de las Notas Explicativas del Sistema Armonizado de Designación y Codificación de Mercancías, emitidas por la Organización Mundial de Aduanas, conforme a la traducción efectuada por la Autoridad Aduanera de España.
