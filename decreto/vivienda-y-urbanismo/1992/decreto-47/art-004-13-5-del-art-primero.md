@@ -1,0 +1,1 @@
+Artículo 4.13.5. Los terminales de locomoción colectiva urbana sólo podrán localizarse en las zonas en que el instrumento de planificación territorial contemple, implícita o explícitamente, como uso de suelo del equipamiento de locomoción colectiva urbana.
