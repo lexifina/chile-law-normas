@@ -1,0 +1,1 @@
+Artículo 2.- Tendrán prioridad para ingresar a las respectivas plantas del personal de la Municipalidad de Pueblo Hundido, los actuales empleados y obreros de la Municipalidad de Chañaral que solicitaren su traslado a aquella Municipalidad.
