@@ -1,0 +1,3 @@
+1.o Las naves mercantes extranjeras podrán efectuar cabotaje de servicio público desde Chiloé y Puerto Montt con destino al norte del país, por un plazo de tres meses, contados desde el 1.o de Julio de 1960, cuando las empresas chilenas de cabotaje no estén en condiciones de atender el transporte con la oportunidad requerida.
+2.o El Intendente de la provincia correspondiente justificará ante la autoridad marítima respectiva, en cada caso, la procedencia de embarque en nave extranjera de determinada mercadería.
+3.o Para los efectos del presente decreto, no podrán aplicarse tarifas de cabotaje superiores a las actualmente vigentes para las naves nacionales en este servicio.
