@@ -1,0 +1,8 @@
+OTORGA A ENDESA CONCESION PROVISIONAL PARA CENTRAL HIDROELECTRICA CANUTILLAR
+Núm. 15.- Santiago, 02 Jul. 1985. Visto: Lo dispuesto en el artículo 19° del DFL N° 1, de 1982, del Ministerio de Minería, y en la Ley N° 18.410, y
+Considerando:
+1°.- Que la Empresa Nacional de Electricidad S.A. solicitó con fecha 06.12.84, una concesión provisional para efectuar en el rea cordillerana ubicada al oriente de Puerto Montt, Región de Los Lagos, los estudios destinados a confirmar la factibilidad técnica y económica del proyecto de la central hidroeléctrica Canutillar, de una potencia estimada de 125.000 kW, como asimismo para desarrollar el diseño de las obras.
+2°.- Que en cumplimiento de lo dispuesto en el DFL N° 1, de 1982, del Ministerio de Minería, la respectiva solicitud de concesión fue publicada en el Diario Oficial de fecha 15.02.85, después que un extracto de la misma fue publicado por dos veces consecutivas en el diario La Nación de fechas 28 y 29.01.85.
+3°.- Que con motivo de las publicaciones señaladas, Industrias del Agar Agar, Roko Chile S.A., y el Sr. Arnoldo Stange Gabauer, conjuntamente con otros agricultores de la zona, presentaron oposiciones a la mencionada solicitud, las cuales fueron puestas en conocimiento de la Empresa Nacional de Electricidad S.A., quien las respondió dentro de los plazos legales establecidos.
+4°.- Que las oposiciones formuladas est n basadas fundamentalmente en eventuales perjuicios que se provocarían en la naturaleza, debido a cambios ecológicos que se producirían a consecuencia de las obras de aprovechamiento de una concesión definitiva, y no por los estudios que permitir realizar la presente concesión provisional.
+Resuelvo:
