@@ -1,0 +1,1 @@
+Artículo tercero: Facúltase, en el caso de: Sergio Octavio Bustamante Urrejola, a doña Agustina del Carmen Alarcón González, RUT 5.790.860-2, cónyuge del beneficiario, para cobrar la pensión en su representación.
