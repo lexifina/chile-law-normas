@@ -1,0 +1,3 @@
+Y por cuanto el mencionado Convenio ha sido ratificado por mí, previa aprobación del Congreso Nacional, comunicada por oficio de la Honorable Cámara de Diputados, número ochocientos ocho, de fecha veintiocho de Julio de un mil novecientos sesenta y se ha dado al Gobierno de la República Federal de Alemania el aviso escrito establecido en el Artículo V del citado Convenio, por nota diplomática número diez mil doscientos noventa y uno, de fecha tres de Agosto en curso
+POR TANTO
+y en uso de la facultad que me confiere la parte dieciséis del Artículo setenta y dos de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como Ley de la República, publicándose copia autorizada de su texto en el "Diario Oficial".
