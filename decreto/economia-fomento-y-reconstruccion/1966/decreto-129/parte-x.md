@@ -1,0 +1,3 @@
+1.o- Autorízase la existencia legal de la Cooperativa y Vivienda de Servicios habitacionales gráficos Kegan Limitada, de Santiago.
+2.o- Apruébase el estatuto por el cual ha de regirse dicha cooperativa, en conformidad a los términos contenidos en el documento privado protocolizado con fecha 27 de Agosto de 1965, en el registro del notario de Santiago don Gustavo Infante Lecaros, suplente del titular don Javier Echeverria Vial; y
+3.o- Concédese un plazo de tres meses, contados desde la fecha de publicación del presente decreto, para que la Cooperativa de Vivienda y Servicios Habitacionales Gráficos Kegan Limitada, de Santiago, inicie sus operaciones sociales.
