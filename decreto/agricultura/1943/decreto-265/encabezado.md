@@ -1,0 +1,3 @@
+APRUEBA EL REGLAMENTO SOBRE ALCOHOLES Y BEBIDAS ALCOHOLICAS (LIBRO II)
+Núm. 265.- Santiago, 26 de Abril de 1943.- En uso de las facultades que me otorga el número 2.o del artículo 72 de la Constitución Política del Estado, he acordado y decreto el siguiente:
+REGLAMENTO DEL LIBRO II DE LA LEY SOBRE ALCOHOLES Y BEBIDAS ALCOHOLICAS CUYO TEXTO REFUNDIDO FUE FIJADO POR DECRETO SUPREMO DEL MINISTERIO DE HACIENDA N.o 1,000, DE 24 DE MARZO DE 1943.
