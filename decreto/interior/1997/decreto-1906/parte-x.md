@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha en carácter de titular, como Ministro de Minería a don Sergio Jiménez Moraga (Run. 3.519.299-9), quien por razones impostergables de buen servicio, debe asumir sus funciones en la fecha antes señalada sin esperar la total tramitación del presente decreto.
