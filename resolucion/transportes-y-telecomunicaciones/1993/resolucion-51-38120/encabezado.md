@@ -1,0 +1,2 @@
+FIJA VIAS PARA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE COYHAIQUE Núm. 51 exenta.- Coyhaique, 08 de Noviembre de 1993.- Vistos: El Artículo 3° de la Ley N° 18.696, la Resolución N° 36/1991, complementada por la Resolución N° 10/1992, ambas del Ministerio de Transportes y Telecomunicaciones, el Ord. N° 1374/22.09.93, del Sr. Alcalde de la I. Municipalidad de Coyhaique, el Oficio N° 1124/22.10.93 de la Primera Comisaría de Carabineros de Coyhaique:
+Resuelvo:
