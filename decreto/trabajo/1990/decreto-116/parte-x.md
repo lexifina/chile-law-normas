@@ -1,0 +1,2 @@
+1.- Exceptúase de la obligación contenida en el artículo 3 del decreto ley No. 799, de 1974, sobre uso de disco distintivo, al vehículo de propiedad de la Dirección General del Credito Prendario, camioneta marca Chevrolet, modelo LUV 1.6 CC. doble cabina, año 1990, color azul No. de motor 836328, No. chassis TFR10HDL3645, inscrito en el Registro Nacional de Vehículos Motorizados bajo el. No. DG.2358-8, rol D.A.E. en trámite.
+2.- Autorízase la circulación del vehículo individualizado en días Sábado en la tarde, Domingo y festivos.
