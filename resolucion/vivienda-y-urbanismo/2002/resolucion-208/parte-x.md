@@ -6,9 +6,9 @@ Estructuras
 Aridos
 Hormigón Obras de Edificación y
 Pavimentación.
-Prefabricados: Cámaras, Tejas,
-Baldosas, Tubos, Soleras y
-Bloques
+Prefabricados: Cámaras,
+Tejas, Baldosas, Tubos,
+Soleras y Bloques
 Cemento
 Fibrocemento Tubos y Planchas
 Asfalto y Mezclas
@@ -32,8 +32,7 @@ Química de los materiales
 3º.- Tendrá la calidad de responsable de la Institución el Sr. Jaime Retamal Pinto y serán responsables de las distintas áreas los siguientes profesionales:
 Area Profesional Profesión
 Mecánica de Ramón Lobos Aravena Ingeniero
-Civil
-Suelos
+Suelos Civil
 Aridos, Hormigón Javiera Pinochet Ingeniero
 y Cerámicos Visconti Civil
 Fibrocemento Mario Olivares Ingeniero
