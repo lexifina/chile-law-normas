@@ -1,6 +1,11 @@
 TITULO I De las Categorías de Riesgo
+TITULO III
+De las Categorías de Riesgo
 TITULO II De la clasificación de los Instrumentos Representativos de Deuda Emitidos por Instituciones Financieras
 1. Solvencia del Emisor
+2.- Características del Instrumento
+TITULO II De la clasificación de los Instrumentos Representativos de Deuda Emitidos por Instituciones
+@
 2.- Características del Instrumento
 TITULO III De la Clasificación de los Bonos de Empresas Públicas y Privadas
 1.- Solvencia del Emisor
