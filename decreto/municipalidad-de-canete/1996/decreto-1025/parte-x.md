@@ -1,0 +1,1 @@
+1.- Apruébase el adelanto de la vigencia del reavalúo de los Bienes Raíces No Agrícolas de la comuna de Cañete a partir del 1er. semestre de 1997, de conformidad a lo dispuesto en el Art. 2° de la Ley 19.380.
