@@ -1,0 +1,3 @@
+Por cuanto, el Gobierno de la República de Chile y el Estado Español suscribieron en Santiago, el 18 de diciembre de 1967, un Convenio Cultural, cuyo texto se acompaña.
+Y por cuanto, dicho Convenio ha sido ratificado por mí, previa aprobación del Honorable Congreso Nacional, según consta en el oficio 3.113, de 8 de abril de 1969, de la Honorable Cámara de Diputados y el canje de ratificaciones se ha efectuado en Madrid, el 13 de mayo de 1969.
+Por tanto, y en uso de la facultad que me confiere el número 16 del artículo 72° de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el "Diario Oficial".
