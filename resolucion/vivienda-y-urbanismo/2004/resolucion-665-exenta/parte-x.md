@@ -16,5 +16,4 @@ Acreditación de Ahorro : al 31 de octubre 2004
 5.- Podrán postular todos los inscritos en los Registros RUI
 2º.- Las soluciones habitacionales ofertadas Vivienda Social Dinámica sin Deuda
 VER DIARIO OFICIAL DE 16.10.2004, PÁGINA 8.
-Demás estipulaciones en resolución extractada.
-Diario Oficial y en diario de circulación regional.
+Demás estipulaciones en resolución extractada.- Anótese, comuníquese, archívese y publíquese en el Diario Oficial y en diario de circulación regional.
