@@ -1,0 +1,3 @@
+ARTICULO PRIMERO. Sustitúyese el art. 2.° de la lei de 15 de Setiembre por el siguiente:
+"Autorízasele igualmente, por el término de dos años, para invertir hasta la cantidad de dos millones cien mil pesos ( $ 2.100,000) a fin de proceder a la continuacion de dichas obras i demas necesarias para la provision de agua potable de Valparaiso. El producto líquido de la Empresa se destinará al pago semestral al Estado de intereses, a razon de seis por ciento al año i amortizacion acumulativa, a lo ménos, de dos i medio por ciento, tambien anual, de los fondos que se inviertan.
+Las obras de Peñuelas, cañerías, edificio i demas anexos quedarán hipotecados para garantizar las sumas que se inviertan en conformidad a la presente lei".
