@@ -1,0 +1,1 @@
+Artículo tercero.- Apruébase la modificación introducida en el artículo 3° del Estatuto de la Junta de Vecinos "Callejones", Unidad Vecinal N° 3, de la Comuna de Nancagua, aprobados por Decreto Supremo de Interior N° 935 de 1984: y publicados en el Diario Oficial N° 32.022 de 1984, Expediente 5398/84, VI Región.
