@@ -21,10 +21,11 @@ Oriente : Av. Vicuña Mackenna.
 Poniente: Av. Jorge Alessandri R.
 b) Condiciones: deberá pavimentarse toda la superficie de la playa, y el cobertizo será optativo.
 Sector 3:
-a) Límites : Sector comprendido entre las calles:
-Norte : Blanco Encalada/Av. Jorge Alessandri R./Av.
-Vicuña Mackenna.
+a) Límites, sector comprendido entre las calles:
+Norte : Avenida Blanco Encalada / Avda. Manuel
+Antonio Matta.
 Sur : Límite Comunal.
-Oriente : Av. Vicuña Mackenna.
-Poniente: Matucana y Límite Comunal.
+Oriente : Avenida Presidente Jorge Alessandri R. /
+Avenida Benjamín Vicuña Mackenna.
+Poniente: Límite Comunal.
 b) Condiciones: se exigirá pavimento sólo en el área de circulación y gravilla para los espacios de estacionamiento.
