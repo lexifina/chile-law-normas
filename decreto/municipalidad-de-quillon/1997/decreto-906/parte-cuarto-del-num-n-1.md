@@ -1,0 +1,1 @@
+Cuarto: Con el informe favorable de la Dirección de Obras el Alcalde dictará decreto alcaldicio que otorgue el correspondiente permiso precario, el que se notificará al solicitante de conformidad lo disponen las normas sobre Notificación de Resoluciones Municipales.
