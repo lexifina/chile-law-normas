@@ -14,11 +14,8 @@ VER D.O. DE 17.11.2000, PAGINA 6
 Coeficiente FE
 El valor del parámetro FE a aplicar en un tramo de línea se obtendrá de la siguiente tabla, para cada uno de los tramos de las líneas de 110 kV que se indican en el cuadro a) y que forman parte de la ruta para la determinación del precio en los puntos de inyección a distribución que se indican en el cuadro b).
 El valor del parámetro FE será igual a 1,0 en los siguientes casos:
-· Para el resto de las líneas de transmisión
-secundaria del sistema.
-· Para los tramos de líneas de 110 kV que se indican
-en a) pero que no forman parte de la ruta que determina
-el precio en los puntos del cuadro b).
+· Para el resto de las líneas de transmisión secundaria del sistema.
+· Para los tramos de líneas de 110 kV que se indican en a) pero que no forman parte de la ruta que determina el precio en los puntos del cuadro b).
 Cuadro a)
 VER D.O. DE 17.11.2000, PAGINA 6
 Cuadro b)
