@@ -1,1 +1,0 @@
-Compleméntase el decreto Nº 535, de fecha 10 de mayo de 2000, en el sentido que se exima del uso del disco distintivo y autorice la circulación de la camioneta, los días sábados en la tarde, domingos y festivos, que se señala en el considerando de la presente resolución.
