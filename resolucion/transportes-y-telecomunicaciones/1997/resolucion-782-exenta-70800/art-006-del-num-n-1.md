@@ -1,0 +1,8 @@
+Artículo 6º Distribución
+En Santiago, la distribución será en domicilio cuando el cliente lo contrate o en agencia o en el Centro de Paquetería.
+En el resto de Chile, la distribución se realizará a través de las agencias o a domicilio sólo en aquellas agencias que cuenten con esta prestación y el cliente contrate el servicio.
+Los envíos Ultracom tendrán un plazo de permanencia en agencia de destino de 15 días hábiles y comenzarán a devengar bodegaje a partir del undécimo día desde el primer aviso. El destinatario podrá solicitar un plazo mayor o menor de permanencia en la agencia de destino.
+Los envíos reembolso tendrán un plazo de permanencia en destino de siete días hábiles y en caso de existir solicitud de un plazo mayor, devengarán bodegaje sólo a partir del octavo día de permanencia del envío en la agencia de destino, incluyendo los días domingos y festivos, y de siete días hábiles en la agencia de origen cuando sea devuelto al remitente.
+Los envíos Ultracom, con entrega en agencia, generarán hasta dos avisos a su respectivo destinatario, tanto en su entrega, como en su devolución al remitente. El primero, el mismo día de llegada a la agencia, y el segundo, al quinto día hábil. Estos avisos serán sin costo adicional para el destinatario.
+Los envíos Ultracom reembolso generarán un sólo aviso al destinatario, tanto en su entrega como en su devolución al remitente, el mismo día de llegada a la agencia.
+De existir diferencias entre el direccionamiento del destinatario en el Comprobante de Encomienda y los datos del paquete, prevalecerá la información indicada en el Comprobante de Encomienda.
