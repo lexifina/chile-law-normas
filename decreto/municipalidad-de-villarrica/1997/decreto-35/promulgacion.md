@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese del presente Decreto al Sr. Intendente de la IX Región de La Araucanía y publíquese en el Diario Oficial de la República de Chile.- Erwin Gudenschwager Jiménez, Alcalde.- Claudio Vallejos Aravena, Secretario Municipal.
