@@ -1,0 +1,1 @@
+ARTICULO 9º.- Todas las construcciones, cualquiera que sea su sistema de agrupamiento y zona de emplazamiento, deberán respetar las normas sobre rasantes, distanciamientos y adosamientos, establecidas en la Ordenanza General de Construcciones y Urbanización.
