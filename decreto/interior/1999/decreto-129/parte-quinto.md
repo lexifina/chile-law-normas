@@ -1,0 +1,1 @@
+Artículo quinto: Concédese, por Gracia, a cada una de las siguientes personas: Reinaldo Baeza Campos, RUT 4.787.071-2; Rosalba Farías Fredes, RUT 1.828.519-3; José Artemio Henríquez Franco, RUT 4.893.729-2; José Ernesto Parra Gómez, RUT 7.720.670-1; una pensión equivalente al 50% de un ingreso mínimo mensual.
