@@ -1,0 +1,1 @@
+Artículo primero transitorio.- El Premio Nacional de Educación, será conferido por primera vez el año 1979. Para estos efectos, el plazo del artículo 9° del decreto ley N° 681, de 1974, se reducirá a un mes.
