@@ -1,0 +1,1 @@
+Artículo cuarto: La pensión de gracia que se concede a la menor Alejandra Inés Pérez Castro, se pagará hasta los 18 o 23 años, siendo requisito indispensable para su cobro, que al comienzo de cada año lectivo acredite ser alumno regular de un plantel educacional.

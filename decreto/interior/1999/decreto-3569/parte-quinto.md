@@ -1,0 +1,5 @@
+Artículo quinto: Facúltase, en el caso del menor Héctor Isaac Acuña Hernández, a doña Guadalupe del Carmen Hernández Chávez, RUT. 7.202.791-4, madre del beneficiario; en el caso de Luciana Marcela Becerra Piñeira, a don Cristián Manuel Aedo Sandoval, RUT.
+11.646.010-6, cónyuge de la beneficiaria; en el caso de los menores Juan Bernardo y Angela Antonia Castro Torres, a doña Juana Rosa Torres Ojeda, RUT.
+7.187.149-5, madre de los beneficiarios; en el caso del menor Pablo Antonio Díaz Manquez, a doña Irma Marilyn Manquez Orrego, RUT. 10.302.595-8, madre del beneficiario; en el caso de la menor Alejandra Inés Pérez Castro, a don Manuel Antonio Pérez Echeñique, RUT.
+4.948.681-2, padre de la beneficiaria; en el caso de Pascual del Carmen Pizarro Aguirre, a doña Aída Carmen Pizarro Castillo, RUT. 3.621.984-K, hermana del beneficiario; en el caso de Damaris Olivia Villegas Gómez, a doña Mercedes Olivia Gómez Aqueveque, RUT.
+8.252.250-6, madre de la beneficiaria, para cobrar la pensión en su representación.
