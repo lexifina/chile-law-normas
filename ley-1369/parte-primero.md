@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Concédese un suplemento de seis mil pesos al ítem 11 de la partida 6.a del presupuesto de Guerra, para sueldos de profesores civiles i militares, a razon de ciento cincuenta pesos la hora semanal de clase para los primeros i cien pesos para los segundos.
