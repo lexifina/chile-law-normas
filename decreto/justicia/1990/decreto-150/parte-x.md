@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para el Desarrollo Cooperativo y Educacional", que podrá usar la sigla "FUDECE", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de agosto de 1984 y 13 de mayo de 1985, otorgadas ante el Notario Público de Santiago, don Sergio Rodríguez Garcés.
