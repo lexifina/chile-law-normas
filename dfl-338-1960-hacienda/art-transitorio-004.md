@@ -1,0 +1,1 @@
+Cuarta. Los pensionados que hubieren jubilado por inutilidad física, causada por accidente en actos de servicio, con posterioridad al 1° de Julio de 1945, tendrán derecho a reajustar sus pensiones en las condiciones establecidas en el inciso 1° del artículo 129.

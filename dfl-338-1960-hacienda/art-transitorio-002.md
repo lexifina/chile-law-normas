@@ -1,0 +1,2 @@
+Segunda. Los empleados semifiscales que perciban actualmente asignación familiar de la respectiva Caja de Previsión, en conformidad a la ley N° 7,295, mantendrán su régimen vigente, y la institución empleadora que corresponda continuará obligada a efectuar las imposiciones legales. Al mismo régimen estarán afectos los empleados que en el futuro ingresen a estas instituciones.
+Los que perciban esta asignación directamente de la respectiva institución empleadora estarán sujetos al régimen que establece este Estatuto.
