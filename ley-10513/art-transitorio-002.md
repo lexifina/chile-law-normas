@@ -1,0 +1,1 @@
+Artículo 2.o Se autoriza a la Municipalidad de Santiago para modificar el presupuesto de la Dirección de Pavimentación de Santiago correspondiente al año 1952, a fin de ajustarlo a los nuevos ingresos y egresos que se deriven de la aplicación de la presente ley.
