@@ -1,0 +1,1 @@
+Modifícase el Decreto Supremo N° 39 de fecha 6 de marzo de 1992, de este Ministerio, que aprobó la estructura interna de Mideplan, en el sentido de reemplazar en el artículo 5°, inciso final, en la frase "el Departamento de Pequeña Empresa" la palabra Empresa por la palabra "Producción".
