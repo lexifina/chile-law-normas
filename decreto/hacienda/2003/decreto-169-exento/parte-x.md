@@ -1,0 +1,1 @@
+Modifícase el decreto exento de Hacienda Nº 83, de fecha 20 de febrero de 2003, publicado en el Diario Oficial el 2 de abril del presente año, en el sentido de establecer que el número del RUT de la Cámara Chilena de la Construcción, es 81.458.500-K y no 81.458.400-K, como se indica en el aludido decreto.
