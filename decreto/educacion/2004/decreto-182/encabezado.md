@@ -1,0 +1,6 @@
+ESTABLECE ORDEN DE SUBROGACION PARA VICEPRESIDENTE EJECUTIVO DE LA JUNTA NACIONAL DE JARDINES INFANTILES
+Núm. 182.- Santiago, 18 de agosto de 2004.- Vistos: La ley Nº17.301 que crea a la Junta Nacional de Jardines Infantiles; el decreto supremo Nº 1.574, de 1971, del Ministerio de Educación, que aprueba su reglamento; la ley Nº 18.834, Estatuto Administrativo; la ley Nº 19.880, establece bases de los procedimientos administrativos que rigen los actos de los órganos de la administración del Estado; decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; decreto supremo Nº 262, de 2002, de Educación; la resolución Nº 520, de 1996, de la Contraloría General de la República; las resoluciones Nº 015/0029, de 3 de marzo de 2003; la Nº 015/0155, de 10 octubre de 2003, y la Nº 015/0057, de 12 de julio de 2004; minuta Nº 015/359, de 2 de agosto de 2004, de la Vicepresidenta Ejecutiva, y los demás antecedentes tenidos a la vista;
+Considerando:
+1.- Que, en ausencia temporal de la Vicepresidenta Ejecutiva de la Junta Nacional de Jardines Infantiles, se hace necesario establecer un orden de subrogación para el cargo, que asegure la continuidad del servicio;
+2.- Que, el artículo 75 de la ley 18.834 establece la facultad de la autoridad llamada a efectuar el nombramiento para determinar el orden de subrogación.
+D e c r e t o:
