@@ -1,0 +1,1 @@
+Infórmese al Sr. Intendente Regional de la VI Región, anótese, publíquese en el Diario Oficial y transcríbase a todas las direcciones municipales.- José Joaquín Latorre Muñoz, Alcalde.- Mario Carvajal Correa, Secretario Municipal.
