@@ -1,0 +1,1 @@
+Las leyes, los decretos i demas resoluciones del Gobierno que se publiquen en el Diario Oficial de la República de Chile se tendrán como auténticas i oficialmente comunicadas, para que obliguen a las personas i corporaciones a quienes correspondan.
