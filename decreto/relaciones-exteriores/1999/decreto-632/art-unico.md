@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo con la República de Chile y la Comunidad Europea, relativo a los Precursores y a las Sustancias Químicas Utilizadas Frecuentemente para la Fabricación Ilícita de Estupefacientes o Sustancias Sicotrópicas; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
