@@ -1,0 +1,2 @@
+1.- Apruébanse los planes y programas de la escuela de conductores profesionales denominada Escuela de Conductores Profesionales ''Icasa'', representada por Juan Carlos Muñoz Oruex, correspondientes a los cursos conducentes a la obtención de licencia profesional clases A1, A2, A3, A4;
+2.- Incorpórense los planes y programas aprobados al registro que para estos efectos llevará esta Secretaría Regional Ministerial.
