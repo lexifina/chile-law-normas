@@ -27,8 +27,8 @@ Cholga
 Area de Prohibición: 44°50' Latitud Sur hacia el Sur.
 3.- Fíjase el Puerto de Quellón como único puerto de desembarco para todos los mariscos bivalvos y picorocos provenientes de la zona libre de Marea Roja de la XI Región. Fíjase como horario de desembarco de los mariscos, desde las 8:00 horas A.M. hasta las 18:00 horas P.M., inclusive domingo y festivos.
 4.- Dispónese, la exigencia de envasado en origen (mallas, sacos o cajones, etc.) y la identificación de todos los mariscos bivalvos, picorocos y del recurso loco que procedan de la jurisdicción del Servicio de Salud Llanquihue, Chiloé y Palena, mediante tarjetas en las que se señale: Nombre de la embarcación, Matrícula, Identificación completa del Patrón de la embarcación, Identificación completa de los extractores, tipo de mariscos, lugar de extracción y su fecha.
-5.- Fíjase, como puertos de desembarco los puertos o caletas de Quellón, Dalcahue, Ancud, Carelmapu, Maullín, Calbuco, Puerto Montt y Cochamó, para todas las embarcaciones que transporten mariscos bivalvos y picorocos que provengan del territorio jurisdiccional del Servicio de Salud Llanquihue, Chiloé y Palena, lo que deberá ser controlado por la Autoridad Marítima.
-6.- Fíjase, como horario de desembarco de mariscos en los puertos o caletas antes señalados, exclusivamente desde las 8:00 horas A.M. hasta las 18:00 horas P.M. inclusive domingo y festivos.
+5.- SUPRIMIDO
+6.- SUPRIMIDO
 7.- Dispónese que en cada desembarco, muestreo y/o controles realizados por la Autoridad Sanitaria y Autoridad Marítima:
 a) Se decomisarán todos los mariscos bivalvos y picorocos que no exhiban tarjeta de identificación o que provengan de áreas con prohibición de extracción.
 b) Asimismo, caerán en decomiso la nave, lancha o vehículo que transporten mariscos infringiendo esta resolución.
