@@ -1,0 +1,1 @@
+Anótese, transcríbase a las direcciones municipales y publíquese en el Diario Oficial de la República, hecho remítase copia a la Intendencia de la Región Metropolitana y Archívese.- Antonio Garrido Mardones, Alcalde.- Gustavo Reyes Rubio, Secretario Municipal.
