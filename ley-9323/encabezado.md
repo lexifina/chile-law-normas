@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA ENAJENAR EN PUBLICA SUBASTA EL SITIO Y EDIFICIO QUE INDICA, EN LA CIUDAD DE CONCEPCION
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
