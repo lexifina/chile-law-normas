@@ -1,0 +1,1 @@
+Artículo 42°.- El profesional que cambiare de jurisdicción deberá comunicarlo al Consejo a que pertenecía y reinscribirse, dentro del plazo de treinta días, en aquel en cuya jurisdicción vaya a ejercer.

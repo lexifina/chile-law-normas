@@ -1,0 +1,1 @@
+Artículo 9°.- Cada Consejo Regional estará compuesto de cinco miembros, con excepción de los de Valparaíso y Concepción que tendrán siete y, el de Santiago, que tendrá nueve, todos ellos elegidos directamente por los inscritos en el Registro de la jurisdicción correspondiente.
