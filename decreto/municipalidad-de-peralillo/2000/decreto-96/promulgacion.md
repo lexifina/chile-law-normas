@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile, para su aplicación y archívese.- Gerardo José Cornejo Peralillo, Alcalde.- Hernán Angel Castro Moraga, Secretario Municipal.
