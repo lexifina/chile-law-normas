@@ -1,0 +1,2 @@
+Artículo Primero
+El Gobierno de Chile, observando lo dispuesto por el Consejo de Seguridad de la Organización de las Naciones Unidas, en su Resolución No.757, de 30 de mayo de 1992, decide dar el más estricto y fiel cumplimiento a lo dispuesto en la citada Resolución, a través de la cual se resolvió que todos los Estados deberán adoptar diversas medidas con el objeto de hacer efectivas las sanciones económicas, diplomáticas, de transporte, científicas, técnicas, culturales y deportivas que se imponen a la República Federativa de Yugoslavia (Serbia y Montenegro).
