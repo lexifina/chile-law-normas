@@ -30,9 +30,7 @@ mediante técnicas de laboratorio
 adecuadas, las que deberán
 señalarse, y encontradas libres
 de Barley stripe mosaic virus.
-Trifolium spp. Las semillas deben venir con
-tratamiento de fumigación contra
-insectos de la Familia Bruchidae.
+Trifolium spp. ELIMINADA
 2. En el caso de las plagas reglamentadas fungosas aludidas en la presente resolución, se aceptará como alternativa a la declaración adicional, que las mismas sean cubiertas por un tratamiento de desinfección de semillas con productos previamente calificados a su arribo a Chile.
 3. Sin perjuicio de lo dispuesto en esta resolución, todas las semillas mencionadas deberán cumplir los requisitos establecidos en la Ley de Semillas, y deberán encontrarse libres de suelo, restos vegetales y de semillas de malezas.
 4. Todos los géneros de especies forrajeras o césped, que no estén mencionadas en esta resolución, serán reguladas caso a caso.
