@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que, al término de los estudios del Curso Militar de la Escuela Militar "Bernardo O'higgins" que efectúe don Miguel Krassnoff Martehenko, nacionalizado chileno, pueda ser nombrado Oficial de Ejército de Chile, siempre que cumpla con los demás requisitos exigibles.
