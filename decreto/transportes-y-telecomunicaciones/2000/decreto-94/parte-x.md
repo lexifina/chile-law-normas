@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia voluntaria presentada por don Jorge Navarrete Martínez, RUT 4.945.741-3, al cargo de Presidente del Directorio de la Empresa Portuaria Valparaíso, a contar del 12 de abril de 2000.
+2.- Desígnase a contar de esta fecha, como Presidente del Directorio de la Empresa Portuaria Valparaíso, a don Gabriel Aldoney Vargas, RUT 5.596.718-0, por el tiempo que reste para completar el período por el cual fue nombrado el señor Navarrete Martínez.
+Por razones impostergables de buen servicio, la persona designada deberá asumir sus funciones, sin esperar la total tramitación del presente decreto.
