@@ -1,0 +1,1 @@
+Artículo único.- Promulga el Tratado de la OMPI, sobre Derecho de Autor, adoptado el 20 de diciembre de 1996 por la Conferencia Diplomática sobre Ciertas Cuestiones de Derecho de Autor y Derechos Conexos, celebrada en Ginebra, Suiza, del 2 al 20 de diciembre de 1996; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
