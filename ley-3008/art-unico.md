@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para emitir Vales de Tesorería por la cantidad necesaria para renovar los emitidos en conformidad a lo dispuesto en el artículo 5.° de la lei número 2,845 de 29 de Enero de 1914.
