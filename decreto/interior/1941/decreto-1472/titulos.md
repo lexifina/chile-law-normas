@@ -1,0 +1,20 @@
+CAPITULO I DE LA ELECCION DE LOS REGIDORES MUNICIPALES
+TITULO I De las Municipalidades que deben elegirse y el número de Regidores que las formarán
+TITULO II Del Registro
+TITULO III De la inscripción
+TITULO IV De las elecciones
+TITULO V Del Tribunal Calificador Provincial y de las reclamaciones electorales
+TITULO VI De los requisitos e inhabilidades para ser elegido Regidor
+CAPITULO II DE LA ORGANIZACION DE LAS MUNICIPALIDADES
+TITULO I De la instalación y constitución de las Municipalidades
+TITULO II De las sesiones de las Municipalidades
+CAPITULO III DE LAS ATRIBUCIONES DE LAS MUNICIPALIDADES
+CAPITULO IV DE LAS RENTAS MUNICIPALES
+CAPITULO V DE LA ADMINISTRACION DE LOS BIENES Y RENTAS
+CAPITULO VI DE LOS PRESUPUESTOS Y CUENTAS MUNICIPALES
+CAPITULO VII DEL PERSONAL DE LAS MUNICIPALIDAES
+TITULO I De los Alcaldes Municipales
+TITULO II De los Secretarios, Tesoreros y Abogados municipales
+CAPITULO VIII DE LA RESPONSABILIDAD
+CAPITULO IX DEL INTENDENTE Y GOBERNADOR
+CAPITULO X DE LA ADMINISTRACION DE LA JUSTICIA DE POLICIA LOCAL
