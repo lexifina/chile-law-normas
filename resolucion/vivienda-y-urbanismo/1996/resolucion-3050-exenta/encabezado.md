@@ -1,0 +1,4 @@
+FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES DE INSCRIPCION PARA POSTULAR AL SEGUNDO LLAMADO 1996 DEL SISTEMA DE SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL; AL II LLAMADO 1996 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS RURALES EMPLAZADAS EN ASENTAMIENTOS POBLACIONALES Y AL LLAMADO 2-96 A POSTULACION COLECTIVA CON PROYECTOS DE SANEAMIENTO SANITARIO PARA PREDIOS RURALES; DOCUMENTOS QUE DEBERAN ACOMPAÑARSE A ELLAS O EXHIBIRSE Y SU FORMA DE PRESENTACION
+Santiago, 29 de octubre de 1996.- Hoy se resolvió lo que sigue.
+Núm. 3.050 exenta.- Visto: El D.S. N° 167 (V. y U.), de 1986, y sus modificaciones, que regula el Sistema de Subsidio Habitacional para la Atención del Sector Rural, en especial lo dispuesto en los artículos 32 y 33 y en sus Títulos II y III; la resolución exenta N° 1.507, de fecha 23 de mayo de 1996, publicada en el Diario Oficial del 27 de mayo de 1996, dicto la siguiente
+R e s o l u c i ó n:
