@@ -1,0 +1,1 @@
+1. Modifícase el numeral 4° de la Resolución No. O2273/91, en el sentido que la Junta Electoral Primera de Valparaíso mantendrá jurisdicción sobre las Circunscripciones Electorales de Villa Alemana, Quintero, Puchuncaví, El Puerto, Casablanca y Juan Fernández.
