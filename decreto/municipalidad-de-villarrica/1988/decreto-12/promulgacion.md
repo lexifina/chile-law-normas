@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, transcríbase a Intendencia IX Región, Gobernación Provincial de Cautín, Secretaría Municipal, Departamentos Municipales, Juzgado de Policía Local y archívese.- Amador Zerené Chahuan, Alcalde.- Munnir Saphier Abara, Secretario.
