@@ -1,0 +1,1 @@
+Renuévase a contar desde el 27 de Junio de 1986, por un período de tres (3) años, el nombramiento como miembro del Consejo de Estado, en representación de la juventud, a don Juan Antonio Coloma Correa, designado por Decreto Supremo de Justicia No. 639, de 27 de Junio de 1983.
