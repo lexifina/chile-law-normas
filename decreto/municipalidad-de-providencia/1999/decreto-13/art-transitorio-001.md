@@ -1,0 +1,1 @@
+Artículo 1: Para la primera elección de consejeros en conformidad a lo establecido en el presente Reglamento, el plazo a que se refiere el artículo 17 durante el cual se mantendrá abierto el Registro será de 30 días.

@@ -1,0 +1,1 @@
+Artículo 73: Los acuerdos serán redactados por el Secretario quien los suscribirá. Ellos se cumplirán de inmediato, sin esperar la aprobación del acta, salvo indicación expresa en contrario del Consejo.
