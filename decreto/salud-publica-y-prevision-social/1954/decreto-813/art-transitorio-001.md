@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS (ARTS. 1°-4°) Artículo 1.o Dentro del plazo de treinta días, contados desde la promulgación del presente reglamento, procederá el Consejo General a dar cumplimiento a lo determinado por el artículo 11.o, letra a), sin perjuicio de renovar su acuerdo en la oportunidad del caso.
