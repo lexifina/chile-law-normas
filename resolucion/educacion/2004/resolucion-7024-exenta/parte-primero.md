@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, a contar del 15 de mayo de 2004, como Secretario Abogado del Consejo de Calificación Cinematográfica a don Osvaldo Arturo Garay Opaso, RUT. Nº 10.407.789-7, Profesional Escalafón Asesoría y Gestión Organizacional-Abogado, contratado en el Gabinete de la Subsecretaría de Educación.
