@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE, LAS QUE INDICA
+Núm. 1.270.- Santiago, 28 de Diciembre de 1991.- Visto: lo solicitado en los oficios N°s. 9376-400 y 9544-400 de 13 de diciembre de 1990 y 12 de agosto de 1991, respectivamente, del Instituto Nacional de Normalización; lo informado por memorandum N° 4B/1209 y 4B/1733, ambos de 1991, del Jefe de División Programas de Salud del Ministerio de Salud y teniendo presente lo previsto en los artículos 4° letra f) y 6° del decreto ley N° 2763 de 1979 y las facultades que me confieren los artículos 24 y 32 N° 8 de la Constitución Política del Estado
+Decreto:
