@@ -1,5 +1,0 @@
-Artículo único: Modifícase el Decreto Supremo de Educación N° 7.723, de 1981, en la siguiente manera:
-a) Agrégase el siguiente inciso 3° al artículo 9°:
-"Cuando se trate de horas de reemplazo, por ausencias o vacancias que se produzcan durante el año lectivo, sólo se requerirá que el Secretario Regional Ministerial de Educación certifique que no hay profesores titulados o habilitados inscritos en el Rol de Postulantes de la Secretaría Regional, sin que sea menester la publicación a que se refiere el inciso precedente. En este caso la autorización tendrá la duración de la ausencia del titular o, a lo más, hasta que se nombre o contrate un titulado o habilitado para ejercer docencia de acuerdo a las normas generales".
-b) Agrégase la siguiente frase al artículo 15:
-"La autorización a que se refiere el artículo 9° inciso 3° estará vigente por el tiempo de ausencia del titular o, excepcionalmente, hasta que se nombre o contrate un titulado o habilitado para ejercer la docencia de acuerdo a las normas generales".
