@@ -1,0 +1,1 @@
+Artículo transitorio.- El artículo 4° del decreto reglamentario que se modifica por el presente instrumento regirá a partir de la fecha de vigencia del próximo contrato de concesión del Casino de Juegos de Coquimbo.
