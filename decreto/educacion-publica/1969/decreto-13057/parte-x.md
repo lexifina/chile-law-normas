@@ -76,6 +76,7 @@ MATERIA
 17.- Traslados de plazas.
 18.- Pago de honorarios de las comisiones examinadoras de colegios particulares sometidos a su supervisión.
 19.- Declaración de material didáctico auxiliar complementario y/o de consulta para la educación chilena.
+20.- Determinación de los elementos de enseñanza y material didáctico mínimo que deben tener los establecimientos educacionales declarados cooperadores de la función educativa del Estado.
 DIRECTOR DE EDUCACION PRIMARIA Y NORMAL
 MATERIA
 1.- Permisos sin goce de remuneraciones por motivos particulares dentro del país a los Directores Provinciales de Educación y al personal de la Dirección cuyos permisos no sean objeto de resolución de otra autoridad.
