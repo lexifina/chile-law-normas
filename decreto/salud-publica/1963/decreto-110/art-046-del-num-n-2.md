@@ -1,4 +1,1 @@
-Artículo 46.°- El proceso de calificación comprenderá tres etapas:
-a) La precalificación;
-b) La calificación, y
-c) La apelación.
+Artículo 46° La calificación abarcará el período comprendido entre el 1° de enero al 31 de diciembre de cada año.

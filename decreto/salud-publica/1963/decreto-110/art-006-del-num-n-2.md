@@ -1,2 +1,1 @@
-Artículo 6.°- Todo empleo a contrata de un profesional en un Servicio Público tendrá asignado el grado 5.° y, en consecuencia, le corresponderá el sueldo de ese grado, sin perjuicio de las asignaciones y demás beneficios a que tenga derecho por el cargo o función desempeñada.
-No obstante el profesional que ya pertenece a la planta y se le contrata además en otro cargo, estará sujeto a lo dispuesto en el artículo 14.° de este Reglamento.
+Artículo 6° Los concursos podrán ser amplios o externos, abiertos para todo concursante; o internos, en 1966, los casos en que la ley así lo determine, cuando sean limitados a aquellos postulantes que cumplan con los requisitos especiales que señalen los reglamentos propios de cada Institución.

@@ -1,2 +1,1 @@
-Artículo 30.°- La asignación de estímulo a que se refiere la letra e) del artículo 11.° de la ley, se pagará a los profesionales a los cuales la institución empleadora acuerde conceder en razón de las funciones que presten o del lugar o localidad en que deban desempeñarse.
-El monto de esta asignación será de 5 al 60 %.
+Artículo 30° El monto de las asignaciones de responsabilidad y de estímulo que deban regir para los profesionales funcionarios que se desempeñen en el Servicio de Prisiones y en el Servicio Médico Legal, será fijado por el Ministerio de Justicia.

@@ -1,0 +1,1 @@
+Artículo 27° bis. Los profesionales que cumplan horarios inferiores 44 horas semanales gozarán de una asignación de estímulo funcionario no imponible de 35%, que se calculará sobre las horas contratadas.

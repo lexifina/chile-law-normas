@@ -1,1 +1,1 @@
-Artículo 24.°- Las asignaciones a que se refieren los artículos siguientes serán calculadas sobre el sueldo base del grado 5.° por las horas contratadas, y serán consideradas como sueldo para todos los efectos legales.
+Artículo 24° La asignación de responsabilidad tiene por objeto retribuir económicamente la importancia o jerarquía de un empleo. Será inherente al cargo, la percibirá quien desempeñe en cualquier forma un empleo de la planta, será considerada sueldo para todos los efectos legales y se calculará sobre el sueldo base para las horas contratadas.

@@ -1,1 +1,3 @@
-Artículo 45.°- La calificación abarcará el período comprendido entre el 1.° de Enero al 31 de Diciembre de cada año.
+Artículo 45° Las Juntas Calificadoras de cada Institución resolverán la calificación que corresponda a SALUD, cada profesional, a propuesta de su Jefe directo. Se entenderá por Jefe directo el que sea superior jerárquico del calificado.
+Se exceptuarán de la calificación los profesionales ingresados dentro de los últimos tres meses del período calificatorio y los que tengan menos de seis meses de trabajo efectivo en el año.
+El Jefe Superior del Servicio, su subrogante legal, los miembros titulares de la Junta con exclusión del Secretario y los miembros suplentes, cuando la hayan integrado, no serán calificados y mantendrán sus calificaciones anteriores.
