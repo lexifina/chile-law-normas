@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE CAUQUENES Núm. 133 exenta.- Talca, 11 de Junio de 1996.- Visto: El artículo 3° de la Ley N° 18.696, Ley de Tránsito, la Resolución N° 36/91, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio N° 960 del 05.07.95 de la 4a Comisaría de Carabineros de Cauquenes, el Oficio N° 1363 del 21.12.95 de la Ilustre Municipalidad de Cauquenes.
+R e s u e l v o:
