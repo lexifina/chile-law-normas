@@ -1,0 +1,1 @@
+Artículo 2º.- La distancia mínima entre centros de cultivo extensivos establecida en los artículos 11 y 13, no será exigible a las solicitudes acogidas a trámite por el Servicio con antelación a la entrada en vigencia del presente Reglamento, ni a las que se hubieren otorgado con anterioridad a él.
