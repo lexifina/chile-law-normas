@@ -1,6 +1,6 @@
 # Decreto Ley 2.545: ESTABLECE NORMAS SOBRE COTIZACION Y RECAUDACION DE CUOTAS SINDICALES Y GREMIALES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6938&idVersion=1979-02-09>
-- Date: 1979-02-09 (LeyChile (BCN), versión «Texto Original» vigente desde el 9 de febrero de 1979 (1979-02-09); publicada en el Diario Oficial el 9 de febrero de 1979, promulgada el 8 de febrero de 1979)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6938&idVersion=1987-07-06>
+- Date: 1987-07-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de julio de 1987 (1987-07-06))
 - Text layer: html
 - Units: 20
