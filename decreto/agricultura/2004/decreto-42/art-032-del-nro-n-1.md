@@ -1,0 +1,2 @@
+Artículo 32. Los préstamos que otorguen las instituciones financieras con cargo a los recursos del fondo adjudicado, devengarán interés a favor de tales Instituciones, cuya tasa será determinada por las mismas, teniendo en cuenta los objetivos a cumplir con este Programa.
+En ningún caso, la tasa podrá exceder el interés máximo convencional vigente a la fecha de otorgamiento para operaciones de esta naturaleza, fijado por la Superintendencia de Bancos e Instituciones Financieras.

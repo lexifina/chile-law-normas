@@ -1,0 +1,1 @@
+Artículo 17. En las bases especiales de cada licitación se establecerán los aspectos relativos a la metodología, distribución, cálculo de las pérdidas y la información que deberán entregar a Indap las instituciones financieras.

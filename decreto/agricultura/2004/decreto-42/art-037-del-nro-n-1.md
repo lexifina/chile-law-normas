@@ -1,0 +1,2 @@
+Artículo 37. Las instituciones financieras podrán reprogramar, renegociar y prorrogar operaciones concedidas bajo este programa de acuerdo a las políticas y procedimientos que habitualmente utilizan para este tipo de créditos.
+El plazo de las renegociaciones, reprogramaciones y prórrogas que excediere la fecha de extinción de la Administración Delegada de los respectivos fondos adjudicados, será de exclusiva responsabilidad de la institución financiera otorgante del crédito.
