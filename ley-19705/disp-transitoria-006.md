@@ -1,0 +1,1 @@
+Artículo sexto transitorio.- La asignación establecida en el artículo 12 del decreto ley Nº 3.538, de 1980, del texto aprobado por el artículo 12 de la presente ley, se aplicará a contar del 1º de enero del año 2000.
