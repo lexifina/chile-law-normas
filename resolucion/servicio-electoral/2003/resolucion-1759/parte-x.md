@@ -1,0 +1,2 @@
+1.- Créase a contar del día 5 de abril del 2004, en la comuna de La Serena, una Junta Inscriptora permanente con sede en la localidad de Las Compañías, cuyo territorio jurisdiccional será el comunal.
+2.- La Junta Inscriptora que se crea funcionará, en período ordinario, los siete primeros días hábiles de los meses de junio, julio y agosto de cada año, y en los períodos extraordinarios que contempla la letra b) del inciso 1º del artículo 35 de la ley Nº 18.556.
