@@ -1,0 +1,3 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrolo Nuevos Comienzos", que podrá usar también el nombre "O.N.G. Nuevos Comienzos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 29, con fecha 6 de noviembre de 2002 y la escritura pública de fecha 9 de abril de 2003, otorgada en la Notaría Pública de Santiago, de don Raúl Iván Perry Pefaur.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
