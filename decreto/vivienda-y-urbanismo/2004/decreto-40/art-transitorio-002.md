@@ -1,0 +1,1 @@
+Artículo 2° transitorio: En los llamados a postulación a efectuarse durante los años 2004, 2005 y 2006 para el subsidio a que se refiere el Título III del presente reglamento, el subsidio obtenido podrá ser aplicado, además, en una zona típica o pintoresca, declarada como tal conforme al Título VI de la ley N°17.288, sobre Monumentos Nacionales.
