@@ -1,1 +1,2 @@
-Artículo 12º: Serán de cargo del beneficiario todos aquellos gastos que no se encuentren expresamente contemplados en este Reglamento como: obtención de pasaporte, gastos notariales, etc.
+Artículo 12º: El beneficiario de Pasantía deberá caucionar el cumplimiento de las obligaciones contraídas mediante la suscripción de una letra de cambio o pagaré en favor del Fisco de Chile-Ministerio de Educación, ante Notario Público, por el monto que le hubiere sido asignado.
+En el caso de los diplomados dichas obligaciones deberán ser caucionadas mediante prenda, hipoteca, o fianza solidaria de un tercero.
