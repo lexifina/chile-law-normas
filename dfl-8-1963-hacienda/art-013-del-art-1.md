@@ -1,0 +1,1 @@
+Art. 13°.- No obstante lo dispuesto en los artículos anteriores, la Junta General de Aduanas, con aprobación del Presidente de la República, podrá limitar a una o más Aduanas el tráfico nacional o internacional de determinadas mercaderías extranjeras.

@@ -1,0 +1,1 @@
+Art. 45°.- El Intendente de Aduanas y los Jefes de los Departamentos de Estudios y Administrativo, deberán programar, dirigir, guiar, coordinar y supervigilar el funcionamiento de los Departamentos a su cargo.
