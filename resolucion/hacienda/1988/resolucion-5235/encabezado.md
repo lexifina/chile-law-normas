@@ -1,0 +1,9 @@
+ESTABLECE VALOR ADUANERO MINIMO A MERCANCIA QUE INDICA (Resolución)
+Núm. 5.235.- 11 de Noviembre de 1988.- Vistos: El Oficio Reservado No. 399/371 de 09 de Noviembre de 1988 del Ministerio de Hacienda, y Oficio No. 158, de 08 de Noviembre de 1988, del Banco Central de Chile.
+Considerando:
+Que conforme a estudios realizados por la Comisión a que se refiere el Artículo 11 de la Ley No. 18.525 se ha determinado reactualizar el valor aduanero mínimo establecido por la Resolución No. 5.180/09.11.88 publicada en el Diario Oficial del 10 de Noviembre de 1988.
+Que el cuerpo legal mencionado autoriza establecer valores aduaneros mínimos para aquellos productos que, por efectos circunstanciales originados en los mercados internacionales resulten con sus precios normales de transacción temporalmente disminuidos y cuya importación en tales condiciones origine grave daño a la producción.
+Que sobre la base de los antecedentes informados por la Comisión aludida al Ministerio de Hacienda, se demuestra que subsisten los subsidios a las exportaciones de neumáticos provenientes de terceros países y discriminaciones en sus precios, lo que hace necesario adoptar las medidas rectificadoras que contempla la Ley No. 18.525.
+Teniendo presente: Los Artículos 9° y 11° de la Ley No.
+18.525, de 1986, dicto la siguiente:
+Resolución:
