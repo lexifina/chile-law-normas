@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 236, DE 1926, DEL MINISTERIO DE SALUD, QUE APRUEBA EL REGLAMENTO GENERAL DE ALCANTARILLADOS PARTICULARES
+Núm. 75.- Santiago, 26 de abril de 2004.- Visto: lo dispuesto en los artículos 1º, 2º, 3º, 67, 68, 69, 70, 71 y 72 y en el Libro Décimo del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725, de 1957 del Ministerio de Salud; en el decreto Nº 236 de 1926, del Ministerio de Salud, que aprueba el Reglamento General de Alcantarillados Particulares, en los artículos 4º y 6º del decreto ley Nº 2.763 y teniendo presente las facultades que me confiere el artículo 32 Nº8 de la Constitución Política de la República, y
+Considerando: - Que con las actuales tecnologías es posible instalar plantas de tratamiento de aguas servidas a poca distancia de inmuebles, siempre que ellas tengan un adecuado funcionamiento,
+D e c r e t o:
