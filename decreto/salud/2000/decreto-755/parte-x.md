@@ -1,0 +1,1 @@
+Aclárase el decreto afecto Nº569 de 2000, del Ministerio de Salud que designa como Director del Servicio de Salud Valdivia al Dr. René Guzmán Serani, en el sentido de dejar establecido que los gastos que origina dicha designación son de cargo del Servicio de Salud Valdivia y no como se mencionó en el decreto antes señalado.
