@@ -1,0 +1,1 @@
+Artículo 4°.- Las disposiciones sobre medierías o aparcerías contenidas en el presente decreto con fuerza de ley se aplicarán a los contratos existentes a la fecha de su vigencia, a contar del año agrícola 1968-1969.
