@@ -8,11 +8,11 @@ CVAP = CV1 x IN2 + CV4 x IN5
 a.3 Cargo variable por consumo de agua potable en
 período punta ($/m3): CVAPP
 CVAPP = CV2 x IN3 + CV5 x IN6
-a.4 Cargo variable por sobreconsumo de agua potable en
-período punta ($/m3): CVAPP2
+a.4 Cargo variable por sobreconsumo de agua potable
+en período punta ($/m3): CVAPP2
 CVAPP2 = CV3 x IN4 + CV6 x IN7
-a.5 Cargo variable por servicio de alcantarillado de
-aguas servidas ($/m3): CVAL
+a.5 Cargo variable por servicio de alcantarillado
+de aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
 b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, a diciembre de 1998, son los indicados a continuación, para los grupos de sistemas que se señalan:
 b.1 Grupo 1: Comprende el sistema del Gran Santiago.
@@ -128,7 +128,8 @@ Interceptor Mapocho (Planta Mapocho) $ 1,42
 Se cobrará CVAL pesos por metro cúbico facturado de agua potable, a los usuarios del servicio de alcantarillado de aguas servidas.
 En los sistemas en los que exista el servicio de alcantarillado de aguas servidas, el cargo CV8 se incrementará en $ 34,03 * FC.
 Donde FC se especifica como:
-FC : Factor de grado de tratamiento de aguas servidas para la cuenca, y que se determinará considerando la siguiente fórmula:
+FC : Factor de grado de tratamiento de
+aguas servidas para la cuenca, y que se determinará considerando la siguiente fórmula:
 FCj = Sumatoria de los TTk.
 Esta sumatoria incluirá sólo los valores de TTk correspondientes a las localidades k pertenecientes a la cuenca de localidades y en las cuales se realice el tratamiento de aguas servidas, y
 TTk = Factor de prorrateo por cuenca para cada localidad o área tributaria, por tratamiento de aguas servidas.
@@ -249,6 +250,14 @@ Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capac
 Si la disposición se efectúa con tratamiento el costo de capacidad del sistema de disposición se incrementará en 1.514,47 pesos por metro cúbico para el grupo 1 y en 695,71 pesos por metro cúbico para las localidades del grupo 2.
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 3.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa Metropolitana de Obras Sanitarias S.A. en la forma que establece el decreto supremo N°453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
+4 bis. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
+Tasa de Impuesto vigente Factores
+15% 1,0000
+16% 1,0043
+17% 1,0087
+18% 1,0132
+19% 1,0178
+20% 1,0226
 5. Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del DFL N°70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 3 de este decreto.
