@@ -1,0 +1,3 @@
+APRUEBA MODIFICACION DE LOS ESTATUTOS DE LA CAJA DE COMPENSACION DE ASIGNACION FAMILIAR LA ARAUCANA
+Núm. 28.- Santiago, 13 de abril de 1998.- Visto: Que por decreto supremo Nº1.935, de 28 de octubre de 1968, del Ministerio de Justicia, se aprobaron los Estatutos de la Caja de Compensación de Asignación Familiar La Araucana, que constan en las escrituras públicas de 3 de julio y 15 de octubre de 1968, ambas otorgadas ante la Notaría Pública de Santiago de don Fernando Escobar Vivian; lo dispuesto en las leyes Nºs. 16.395, 18.833 y 19.539, artículo 16 y lo informado por la Superintendencia de Seguridad Social en oficio Nº 3.622 de fecha 24 de febrero de 1998.
+D e c r e t o:
