@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Nueva Acrópolis Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 19 de Enero, 06 de Agosto y 24 de Septiembre de 1990, otorgadas ante los Notarios Públicos de Santiago, don Francisco Sepúlveda Figueroa, suplente de don Patricio Raby Benavente, la primera, y ante este último, las dos restantes, respectivamente.
