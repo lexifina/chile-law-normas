@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fondo Internacional de Becas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de mayo, 12 de julio y 26 de septiembre de 2002, otorgadas en la Notaría Pública de Santiago, de doña María Gloria Acharán Toledo.
