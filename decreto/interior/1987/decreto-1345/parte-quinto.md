@@ -1,0 +1,1 @@
+Artículo quinto: Atendido el pronto funcionamiento que requiere la Comisión que se crea para el cumplimiento de su cometido, declárase que el presente decreto tendrá trámite extraordinario de urgencia.
