@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acta de Fundación de la Organización Iberoamericana de Juventud (O.I.J.), adoptada en la VIII Conferencia Iberoamericana de Ministros de Juventud celebrada el 1 de agosto de 1996 en Buenos Aires, Argentina, y suscrita por Chile en igual fecha; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
