@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para pagar los sueldos fijos de los empleados de la Nacion, correspondientes a los meses de Enero i Febrero del presente año, con cargo a las entradas de mil noveciento dieciocho i con imputación, en su oportunidad, al Presupuesto de este año.
