@@ -1,1 +1,5 @@
-Art. 17º.- El Bienestar podrá concurrir al financiamiento de la festividad de Navidad de los afiliados y de sus cargas familiares siempre que sus recursos lo permitan.
+Art. 17º.- El Bienestar, siempre que sus recursos lo permitan, podrá concurrir al financiamiento de las siguientes festividades para sus afiliados y/o sus cargas familiares:
+- Navidad
+- Fiestas Patrias
+- Día del Niño
+- Día de la Secretaria.
