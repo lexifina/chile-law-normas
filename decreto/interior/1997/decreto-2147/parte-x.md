@@ -1,0 +1,1 @@
+Rectifícase el nombre del beneficiario de la pensión otorgada por Gracia, mediante Decreto Supremo de Interior Nº 1.090 de 2 de mayo de 1997, en el sentido de dejar establecido que su verdadero nombre es Ananías Valenzuela Lagazzi y no Anenías Valenzuela Lagazzi, como se consignó en el citado documento.
