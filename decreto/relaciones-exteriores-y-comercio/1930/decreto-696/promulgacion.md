@@ -1,0 +1,1 @@
+Dado en la Sala de mi despacho, y refrendado por el Ministro de Estado, en el Departamento de Relaciones Exteriores, a 25 días del mes de Abril del año mil novecientos treinta.-C. IBAÑEZ C. -Manuel Barros C.
