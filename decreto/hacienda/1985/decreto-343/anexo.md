@@ -1,0 +1,4 @@
+Cursa con alcance decreto Nº 343, de 1985, del Ministerio de Hacienda
+Nº 10.961.- Santiago, 13 de Mayo de 1985.- La Contraloría General ha dado curso al documento del rubro, que autoriza al Banco Central de Chile para que, en la calidad de Agente del Fisco y por cuenta de éste, proceda a colocar los pagarés que emita la Tesorería General de la República en conformidad con lo establecido en el decreto de Hacienda Nº 1, de 1985, pero cumple con hacer presente que entiende que el ejercicio de tal mandato se ceñirá a los procedimientos, tasas de interés y de descuento que determine el Tesorero General de la República, en uso de las atribuciones que le confiere el Nº 5 del decreto Nº 1, antes mencionado.
+Con el alcance que antecede, se ha tomado razón del instrumento de la suma.- Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General.
+Al señor Ministro de Hacienda Presente
