@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo cuarto del decreto supremo Nº 77 citado, en el sentido de reemplazar como integrante de la Comisión Asesora Presidencial para el Fortalecimiento de los principios de probidad y transparencia pública a doña María Luisa Brahm Barril por doña Angela Vivanco Martínez.
