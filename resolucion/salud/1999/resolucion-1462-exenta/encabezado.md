@@ -1,5 +1,4 @@
 FIJA LIMITES MAXIMOS DE RESIDUOS DE MEDICAMENTOS VETERINARIOS EN ALIMENTOS DESTINADOS AL CONSUMO HUMANO
-(Resolución)
 Núm. 1.462 exenta.- Santiago, 25 de agosto de 1999.- Visto: Lo establecido en los artículos 4º y 6º del decreto ley Nº 2.763, de 1979, y en los artículos 1º, 97º y 280º del decreto supremo Nº 977, del 6 de agosto de 1996, del Ministerio de Salud, que aprueba el Reglamento Sanitario de los Alimentos, y
 Considerando:
 - Que es necesario establecer límites máximos de residuos (LMR) para los medicamentos de uso veterinario en los alimentos destinados al consumo humano, con el objeto de proteger la salud de la población.
