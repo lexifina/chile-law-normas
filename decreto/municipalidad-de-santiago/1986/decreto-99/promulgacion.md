@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Contraloría Municipal, y demás reparticiones municipales, hecho, pase al Departamento de Inspección General para su conocimiento y fines procedentes.- Carlos Bombal Otaegui, Alcalde de Santiago.- Luis Manríquez Reyes, Secretario Abogado Municipal.
