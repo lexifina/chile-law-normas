@@ -1,0 +1,5 @@
+CONCEDE USO GRATUITO DE INMUEBLE FISCAL EN LA REGION METROPOLITANA A JUNTA DE VECINOS VILLA ARMONIA
+Núm. 434 exenta.- Santiago, 7 de diciembre de 2001.- Vistos: Estos antecedentes; la solicitud presentada por la Junta de Vecinos "Villa Armonía", en la cual solicita la concesión de uso gratuito del inmueble; lo informado por el Area de Administración de Bienes, y la opinión favorable del Gobierno Regional, manifestada mediante oficio Nº 01855 del 17 de octubre de 2001, de conformidad a lo dispuesto en el DL 1.939 de 1977, modificado por la ley 19.606.
+Considerando, que la institución recurrente es una persona jurídica que no persigue fines de lucro, que tiene por objeto la construcción de una sede social de la Junta de Vecinos; considerándose las anteriores fundadas razones para otorgar la presente concesión de uso en forma directa y gratuita.
+Teniendo presente, lo dispuesto en el Párrafo I del Título III del decreto ley Nº 1.939, de 1977; la resolución Nº 520 (CGR) de 1996; y la facultad que se me confiere mediante DS Nº 511 de 1999, complementado por el DS Nº 798 de 1999 y por el DS Nº 98 de 2000, todos del Ministerio de Bienes Nacionales,
+R e s u e l v o:
