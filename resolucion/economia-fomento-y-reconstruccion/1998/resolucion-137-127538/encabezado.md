@@ -1,0 +1,7 @@
+DECLARA DISUELTA A SOCIEDAD COOPERATIVA DE LOS EMPLEADOS DE LOS SERVICIOS DE BENEFICENCIA Y ASISTENCIA SOCIAL E INSTITUCIONES AFINES LTDA., DE SANTIAGO
+(Resolución)
+Núm. 137.- Santiago, 23 de octubre de 1998.- Visto: Los antecedentes adjuntos, lo informado por el Departamento de Cooperativas de esta Subsecretaría, lo dispuesto en los arts. 13, 51, 53 y 132, de la Ley General de Cooperativas, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo Nº 502, de 1978, del Ministerio de Economía, Fomento y Reconstrucción, en la ley Nº 16.436; en el decreto ley Nº 3.511, de 1980; en el decreto supremo de Economía Nº 505, de 1966, y Nº 148, de 1990, ambos de este Ministerio; y en la resolución Nº 55, de 1992, de la Contraloría General de la República.
+Considerando:
+Que la Sociedad Cooperativa de los Empleados de los Servicios de Beneficencia y Asistencia Social e Instituciones Afines Limitada, Copebene., obtuvo su autorización de existencia legal y la aprobación de su estatuto, mediante decreto Nº 432 del Ministerio del Trabajo, de 1942, la que fue publicada en el Diario Oficial de fecha 16 de mayo del mismo año.
+Que la Cooperativa ha incurrido en las causales de disolución contempladas en las letras a) y b) del artículo 51º de la Ley General de Cooperativas, según consta en el Memorándum Nº 85 de fecha 14 de octubre de 1998, que se acompaña a la presente resolución.
+R e s u e l v o:
