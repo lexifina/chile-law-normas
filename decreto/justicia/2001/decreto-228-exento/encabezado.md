@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA
+Santiago, 15 de junio de 2001.- Hoy se decretó lo que sigue:
+Núm. 228 exento.- Vistos: Lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974, modificado por el decreto con fuerza de ley Nº 12-2.345, de 1979, del Ministerio del Interior; la resolución Nº 520, de 1996, de la Contraloría General de la República, modificada por resolución Nº 488, de 1997, del mismo Organo Contralor; el decreto Nº 19, de 22 de enero de 2001, del Ministerio Secretaría General de la Presidencia y el oficio ordinario Nº 180, de 30 de marzo de 2001, del Servicio Nacional de Menores,
+Considerando: Que por la necesidad que tienen los Centros de Administración Directa del Servicio Nacional de Menores, C.O.D. - Cereco Talca y C.T.D. Entre Silos, de la misma ciudad, se hace preciso que los vehículos asignados a éstos trasladen permanentemente personal, niños y jóvenes, como asimismo, durante las emergencias que habitualmente se presentan en estos establecimientos, sin sujeción a horario y también durante días inhábiles,
+D e c r e t o:
