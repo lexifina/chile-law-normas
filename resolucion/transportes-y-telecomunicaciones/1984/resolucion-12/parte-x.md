@@ -1,0 +1,1 @@
+Reemplázase en el artículo 2° transitorio de la resolución N° 250, de 1982, del Ministerio de Transportes y Telecomunicaciones, Subsecretaria de Transportes, la expresión "del 1° de Enero de 1984" por "del 1° de Enero de 1985".
