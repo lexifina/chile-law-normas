@@ -1,0 +1,3 @@
+MODIFICA DISPOSICIONES DE LA ORNENANZA MUNICIPAL
+Núm. 2.096.- Limache, 27 de Diciembre de 1991.- Vistos; el acuerdo del Consejo de Desarrollo Comunal en sesión ordinaria de fecha 26.12.91; La Ordenanza Municipal Decreto Alcaldicio No. 2.052 de fecha 31.12.86 y sus modificaciones Decreto Alcaldicio No. 1.443 de fecha 01.09.88 "Ordenanza Local Sobre Derechos Municipales por Concesiones, Permisos y Servicios" publicaciones en los Diarios Oficiales de fechas 16.01.87 y 17.09.88 respectivamente; el DL No 3.063, de 1979 Ley de Rentas Municipales y el uso de las atribuciones que me confiere la Ley No. 18.695, Ley Orgánica Constitucional de Municipalidades.
+Decreto:
