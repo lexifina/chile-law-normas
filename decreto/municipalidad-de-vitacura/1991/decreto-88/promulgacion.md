@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, infórmese a la Intendencia de la Región Metropolitana y archívese.- Adolfo Ballas Azócar, Alcalde.- Sergio Villalobos Ríos, Secretario Abogado Municipal. Lo que comunico a Ud. para su conocimiento y fines consiguientes.- Saluda atentamente a Ud.- Sergio Villalobos Ríos, Secretario Abogado Municipal.
