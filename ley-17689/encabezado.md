@@ -1,0 +1,3 @@
+AUTORIZA AL VICEPRESIDENTE DE CAPREMER PARA FINANCIAR PROGRAMA DE BENEFICIOS ADICIONALES DEL DEPARTAMENTO DE BIENESTAR
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de ley:
