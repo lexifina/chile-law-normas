@@ -1,0 +1,2 @@
+Archívese un ejemplar de esta Carta en el Archivo del Ilustre Ayuntamiento de esta Capital i circúlese orden a los pueblos del Estado, haciéndoles saber la gracia conferida.-
+Dada en el Palacio Directorial de Santiago de Chile, a veinte i siete de Mayo de mil ochocientos dieziocho, firmada de mi mano, sellada con el sello del Estado i refrendada por el Secretario de Estado en el Departamento de Gobierno.- Bernardo O'Higgins.-Antonio José de Irisarri.
