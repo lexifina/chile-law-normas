@@ -1,0 +1,5 @@
+Acéptase, a contar desde el 13 de Junio de 1988, la renuncia voluntaria presentada por don Germán Enrique Lobos Andrade (RUT 7.901.566-0), al cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la XII Región, Punta Arenas, grado 5° eus., del Escalafón Directivos dé Secretarios Regionales Ministeriales.
+Nómbrase, a contar desde el 13 de Junio de 1988, a D. Germán Enrique Lobos Andrade (RUT 7.901.566-0), Ingeniero Comercial, en el cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, en la VI Región, Rancagua, grado 5° eus., del Escalafón de Secretarios Regionales Ministeriales, con derecho a un 80% de asignación profesional.
+Déjase constancia que:
+- El Sr. Lobos A., asumirá sus funciones en la fecha indicada, por razones de servicio.
+- Tendrá derecho a los beneficios establecidos en el Art. 78°, letras a), b) y c) del DFL No. 338 de 1960. Impútese d gasto del presente decreto, al Subtítulo 21, Item 01, Asignación 001, del Presupuesto de la Subsecretaría de Economía.
