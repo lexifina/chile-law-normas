@@ -2,3 +2,4 @@
 Riboflavina (mg) 0,47
 Calcio (mg) 545,00
 Hierro (mg) 8,17
+Acido Fólico (mcg) 272/100 gramos de producto.
