@@ -1,0 +1,1 @@
+Art. 2.o Mientras se provee a las Tesorerías de Papel Sellado de veinte centavos, en los juicios que deban tramitarse en papel de ese valor, se usará papel proceso, agregándose la estampilla correspondiente. te.
