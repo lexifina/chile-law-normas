@@ -1,0 +1,1 @@
+Artículo transitorio.- Autorízase al Presidente de la República para que refunda en un solo testo las disposiciones de la lei número 3,849, de 11 de febrero de 1922, que quedan vijentes, y las de la presente.
