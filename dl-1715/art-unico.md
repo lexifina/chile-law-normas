@@ -1,0 +1,1 @@
+Artículo único.- Reconócese, por gracia, en la hoja de servicios de don Miguel Bahamondes Carrillo tres meses y veinticinco días, como servicios efectivamente prestados, para sólo efecto de acreditar el tiempo necesario que le permita incorporar a su pensión de retiro el beneficio establecido en el artículo 4º del DFL. (G) número 3, de 6 de Agosto de 1968.
