@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Funcionarios de la Ilustre Municipalidad de Cabildo" con domicilio en la provincia de Petorca, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales de ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 29 de octubre de 1990 y 15 de octubre de 1991, otorgadas ante el Notario Público de San Felipe, don Alejandro Cea Bustos, suplente de doña Rosemarie Mery Ricci y ante esta última, respectivamente.
