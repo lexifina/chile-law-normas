@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado de Extradición y Asistencia Judicial en Materia Penal, suscrito por el Gobierno de la República de Chile y el Gobierno de la República de Nicaragua el 28 de diciembre de 1993; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
