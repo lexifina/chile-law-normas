@@ -1,0 +1,1 @@
+Artículo tercero: La calle denominada Paseo Los Tamarindos, ubicada en la misma comuna y Región señalada en el artículo primero del presente decreto, entre las calles San Germán y Piloto Fernández, pasará a denominarse "Los Tamarindos".
