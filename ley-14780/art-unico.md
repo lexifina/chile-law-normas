@@ -1,0 +1,2 @@
+Artículo único. Abónanse, por gracia, y para todos los efectos legales, en la hoja de servicios de don Carlos Salinas Manríquez, dos años, once meses y diez y seis días, que prestó servicios como Inspector ad-honorem en el Internado del Liceo de Hombres de Concepción, desde el 4 de Abril de 1927 hasta el 20 de Marzo de 1930.
+El gasto que demande la aplicación de la presente ley se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda.
