@@ -1,0 +1,1 @@
+Artículo 20º: Como documento de respaldo de los gastos sólo se aceptarán boletas o facturas en original debidamente registradas ante el Servicio de Impuestos Internos. No se aceptarán otro tipo de documentos a los señalados o que presenten alteraciones o remarcaciones.

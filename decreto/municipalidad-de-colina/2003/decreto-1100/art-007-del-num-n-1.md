@@ -1,0 +1,1 @@
+Artículo 7º: En el caso de aquellas Instituciones creadas con posterioridad a la entrada en vigencia de la presente ordenanza, para los efectos de dar cumplimiento a la ley Nº 19.862, deberán ajustarse al procedimiento de registro y solicitar subvenciones en el plazo señalado en el art. 6º de la presente ordenanza.

@@ -1,0 +1,1 @@
+Artículo 1º: La presente ordenanza regula el procedimiento para el otorgamiento de subvenciones que la Municipalidad de Colina pueda entregar para fines específicos, a personas jurídicas de carácter público o privado sin fines de lucro que colaboren directamente en el cumplimiento de funciones.
