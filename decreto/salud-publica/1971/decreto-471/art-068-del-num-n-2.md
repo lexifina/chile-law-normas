@@ -1,1 +1,0 @@
-Artículo 68º.- A los productos cosméticos les serán aplicables las disposiciones contenidas en los párrafos 2º y 5º del Título II del presente Reglamento, en todo lo que no contravenga a las normas de este Título.

@@ -1,5 +1,0 @@
-Artículo 56º.- Una vez aprobada la serie sometida a control, el interesado acreditará el pago del arancel correspondiente, para obtener la respectiva resolución que autorice su venta o distribución.
-El pago de los derechos arancelarios deberá efectuarse dentro de los ocho días hábiles, contados desde la fecha en que fue tomada la muestra, plazo durante el cual deben ser ejecutados los análisis correspondientes. Cuando las pruebas de control exijan un lapso mayor se prorrogará el plazo en el tiempo excedido.
-Si dicho pago no se hubiese hecho dentro de los quince días hábiles siguientes al plazo anterior, la autorización quedará nula.
-Funcionarios del Departamento de Control de Calidad antes citado procederán a individualizar la serie aprobada, mediante un sello especial para que el producto sea vendido o distribuido.
-Si una partida fuese rechazada, se dictará la respectiva resolución y el producto que la constituye será destruido o reprocesado, según corresponda, por funcionarios del Servicio Nacional de Salud, levantando acta de lo obrado.

@@ -1,1 +1,0 @@
-Artículo 70º.- El presente Reglamento entrará en vigencia sesenta días después de su publicación en el Diario Oficial, fecha en que se entenderán derogados los decretos supremos Nºs 547 y 788, de 2 de Junio y 1º de Agosto de 1941, respectivamente, ambos del Ministerio de Salubridad, Previsión y Asistencia Social y sus modificaciones posteriores.

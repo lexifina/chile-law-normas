@@ -1,2 +1,0 @@
-Artículo 12º.- Para dar a conocer un producto farmacéutico no se podrá emplear términos o gráficos que contraríen la verdad científica o induzcan a confusión o engaño, como tampoco expresiones exageradas respecto a las propiedades o efectos del producto o comparaciones con otros similares.
-Asimismo, todos los efectos colaterales, secundarios y los peligros y limitaciones deben consignarse en forma precisa y completa, indicándose las precauciones para prevenirlos y la forma de tratar estos accidentes.

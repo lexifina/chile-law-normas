@@ -1,2 +1,0 @@
-Artículo 5º.- Sólo las droguerías de la industria químico farmacéutica y las farmacias legalmente autorizadas podrán importar, elaborar o fabricar productos farmacéuticos y alimentos de uso médico y cosméticos, de acuerdo con las normas contenidas en este Reglamento.
-No obstante, las droguerías podrán importar productos farmacéuticos, alimentos de uso médico y cosméticos en las mismas condiciones del inciso anterior.

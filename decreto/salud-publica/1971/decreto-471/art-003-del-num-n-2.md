@@ -1,1 +1,0 @@
-Artículo 3º.- Cosmético es todo preparado que se destine a ser aplicado externamente al cuerpo humano con fines de embellecimiento, modificación de su aspecto físico o conservaciones físico-químicas normales de la piel y de sus anexos.

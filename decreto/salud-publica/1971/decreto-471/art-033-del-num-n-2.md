@@ -1,1 +1,0 @@
-Artículo 33º.- No obstante lo dispuesto anteriormente, el Director General de Salud podrá autorizar la importación y venta de productos farmacéuticos sin previo registro cuando se requieran para uso medicinales urgentes conforme lo dispone el artículo 14º del presente Reglamento.

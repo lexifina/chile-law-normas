@@ -1,1 +1,0 @@
-Artículo 31º.- Autorizado un producto farmacéutico para ser importado, elaborado o fabricado en el país, será registrado en un rol especial que llevará con numeración correlativa el Servicio Nacional de Salud, previa comprobación de haberse integrado en la Tesorería del Servicio Nacional de Salud los derechos arancelarios de registro que correspondan.

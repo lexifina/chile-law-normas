@@ -1,2 +1,0 @@
-Artículo 54º.- El control de calidad de los productos a que se refiere el presente Título será ejecutado por el Departamento de Control de Calidad de Productos Farmacéuticos y Cosméticos del Servicio Nacional de Salud, para cuyos efectos el fabricante o importador deberá solicitar el control de serie y obtener por separado una autorización especial para cada una de las partidas o lotes.
-El control de serie regirá igualmente para aquellos demás productos y especialidades farmacéuticas que, por razones fundadas, determine el S. N. S.
