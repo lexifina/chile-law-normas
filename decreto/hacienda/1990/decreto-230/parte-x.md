@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 1990, a don Hugo Lavados Montes, como Superintendente de Valores y Seguros, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
