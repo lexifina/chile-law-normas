@@ -65,8 +65,8 @@ SR. BORQUEZ CARRASCO, VICTOR MIGUEL
 RUN. 6.398.090-0
 VIIª REGION
 Titular : BRIGADIER GENERAL (EJERCITO)
-SR. PEREZ EGERT, FRANCISCO JAVIER
-RUN. 5.054.675-6
+SR. VASQUEZ MORENO, ADOLFO EGIDIO
+RUN. 5.098.246-7
 Reemplazante : CORONEL (EJERCITO)
 SR. JARA ARANCIBIA, SERGIO FRANCISCO
 RUN. 5.892.483-0
@@ -104,9 +104,9 @@ PROVINCIAS DE LLANQUIHUE Y CHILOE
 Titular : GENERAL DE BRIGADA AEREA (A)
 SR. BERMUDEZ SANHUEZA, RICARDO EDUARDO
 RUN. 4.811.607-8
-Reemplazante : GENERAL (CARABINEROS)
-SR. SEPULVEDA ROSS, JOSE ALBERTO
-RUN. 5.895.325-3
+Reemplazante : CORONEL (EJERCITO)
+SR. BRAHM BARRIL, JAIME ALBERTO
+(RUN. 7.052.387)
 PROVINCIA DE PALENA
 Titular : CORONEL (EJERCITO)
 SR. ROJAS SAENZ, MARCELO QUINTIN
@@ -122,11 +122,11 @@ Reemplazante : CORONEL (EJERCITO)
 SR. KRAUSS SANCHEZ, RODOLFO PATRICIO
 RUN. 5.502.260-7
 XIIª REGION
-Titular : MAYOR GENERAL (EJERCITO)
-SR. RAMIREZ RURANGE, HERNAN
-RUN. Nº 3.917.407-3
-Reemplazante : CONTRALMIRANTE (ARMADA)
-SR. FRITIS PEREZ, ROMAN
-RUN. 4.015.937-1
+Titular : VICEALMIRANTE (ARMADA)
+SR.FRITIS PEREZ ROMAN
+RUN. Nº 4.015.937-1
+Reemplazante : BRIGADIER GENERAL (EJERCITO)
+SR. CERDA CARRASCO, JULIO
+RUN. 5.395.846
 2.- Quedarán bajo el mando de los Oficiales designados como Jefes de Plaza, los efectivos de las Fuerzas Armadas y Fuerzas de Orden y Seguridad Pública acantonados en las zonas jurisdiccionales de las Jefaturas de Plaza, y de otros efectivos de las fuerzas mencionadas precedentemente, que lleguen a la zona jurisdiccional, o que especialmente se le subordinen, para la mantención del orden público.
 3.- Los Jefes de Plaza, desempeñarán sus funciones hasta el 13 de diciembre de 1997.
