@@ -1,0 +1,1 @@
+Artículo 42°: Los vecinos podrán solicitar autorizaciones a la Dirección de Aseo y Ornato de la Ilustre Municipalidad de Talca, para la construcción de jardines en las franjas señaladas en el Art. 41 y de acuerdo a las normas entregadas por ésta, para su diseño y ejecución, quedando obligado a mantenerlos.
