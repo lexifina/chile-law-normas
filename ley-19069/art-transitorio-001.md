@@ -1,0 +1,1 @@
+Artículo 1°.- En los sindicatos, que de conformidad a lo dispuesto en el artículo 24, corresponda aumentar el número de directores de siete a nueve, sólo procederá la aplicación de esta norma a contar de la primera oportunidad en que se efectúe la renovación total del directorio, de conformidad a los estatutos de los mismos.
