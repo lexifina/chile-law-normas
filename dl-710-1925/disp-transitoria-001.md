@@ -1,0 +1,1 @@
+Primera.- En las partes donde se hubiere designado locales fuera de las cabeceras comunales, las Juntas Electorales procederán, dentro de diez dias, a designarlos nuevamente, de acuerdo con la reforma introducida al artículo 37.
