@@ -1,0 +1,3 @@
+APRUEBA ANTEPROYECTO DE REVISION DEL PLAN DE PREVENCION Y DESCONTAMINACION ATMOSFERICA DE LA REGION METROPOLITANA
+Núm. 399 exenta.- Santiago, 9 de Mayo de 2000.- Vistos: La resolución exenta Nº 304 de 5 de abril de 2000, publicada en Diario Oficial de 17 de abril y en el diario La Nación el 7 de mayo ambos de 2000, que dio inicio al proceso de revisión, reformulación y actualización del Plan de Prevención y Descontaminación Atmosférica (PPDA) para la Región Metropolitana, contenido en el Decreto Supremo Nº 16 de 1998, del Ministerio Secretaría General de la Presidencia. Y, lo dispuesto en el Decreto Supremo Nº 94 de 1995, del Ministerio Secretaría General de la Presidencia,
+R e s u e l v o:
