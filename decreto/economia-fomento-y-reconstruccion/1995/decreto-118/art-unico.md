@@ -1,0 +1,1 @@
+Artículo único.- Establécese una cuota global anual de captura del recurso Langostino amarillo (Cervimunida johni) de 3.000 toneladas, para ser capturadas en el litoral de la III y IV Regiones, a partir de la fecha de publicación del presente decreto y hasta el 31 de diciembre de 1995.
