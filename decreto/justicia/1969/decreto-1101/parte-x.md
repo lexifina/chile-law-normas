@@ -1,0 +1,2 @@
+1°- Concédese personalidad jurídica a la corporación denominada "COMITE NACIONAL PRO DEFENSA DE LA FAUNA Y FLORA", con domicilio en Santiago.
+2°- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que da testimonio la escritura pública de fecha treinta y uno de Diciembre de mil novecientos sesenta y ocho, otorgada ante el Notario de Santiago don Eliseo Peña Abos-Padilla.
