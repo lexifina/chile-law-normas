@@ -1,0 +1,1 @@
+Artículo primero: Prorrógase por un período de dos años la concesión de exploración "Apacheta", otorgada a Geotérmica del Norte S.A. por decreto supremo 166, de fecha 10 de octubre de 2001 y publicado en el Diario Oficial con fecha 18 de enero de 2002, a contar del término del período original de exploración, esto es, desde el día 18 de enero de 2004.
