@@ -1,0 +1,1 @@
+Artículo único. Reconócese, para todos los efectos legales, a don Florencio Martínez Andreo, Intendente de Atacama, un año, seis meses y seis días servidos como Subdelegado Marítimo de Taltal, y abónesele, por gracia, también para todos los efectos legales, el tiempo que le faltare para completar el que exige el artículo 126 del Estatuto Administrativo.
