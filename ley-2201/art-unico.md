@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese la cantidad de veinte mil pesos ($ 20,000), a fin de atender al gasto que demande la insercion en la prensa diaria de Santiago, de las sesiones del H. Senado, en conformidad a las resoluciones que adopte la Comision de Policía Interior.
