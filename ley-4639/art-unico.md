@@ -1,0 +1,1 @@
+Artículo único. Elévase, por gracia, y a contar desde el 1.o de Enero de 1930, a la suma de doce mil pesos ($ 12,000) anuales, la pensión de que disfruta doña Elvira García Lastarria, viuda del General de División, don Luis Arteaga.
