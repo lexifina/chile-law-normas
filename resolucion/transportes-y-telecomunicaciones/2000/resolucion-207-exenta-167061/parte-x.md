@@ -1,0 +1,2 @@
+1.- Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada Inacap, representada por don Tomás Irarrázabal Llona para impartir los cursos conducentes a la obtención de licencia profesional clases A1; A2; A3; A4 y A5 en la sede ubicada en Av. Las Golondrinas Nº 180 de la comuna de Talcahuano, VIII Región.
+2.- Publíquese en extracto por el interesado en el Diario Oficial.
