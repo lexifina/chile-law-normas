@@ -1,0 +1,2 @@
+1.- Concédese personalidad Jurídica a la entidad denominada "Fundación Privada de Salud del Norte", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 13 de junio de 1989 y 08 de mayo de 1990, otorgadas ante el Notario Público de Antofagasta, don Renato Astrosa Sotomayor.
