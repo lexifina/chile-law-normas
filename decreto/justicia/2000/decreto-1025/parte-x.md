@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Educacional Masónica de Coronel'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 6 de agosto de 1998, 26 de julio de 1999, 9 de junio y 14 de julio de 2000, otorgadas en la Notaría Pública de Coronel, de don Nelson Gutiérrez González.
