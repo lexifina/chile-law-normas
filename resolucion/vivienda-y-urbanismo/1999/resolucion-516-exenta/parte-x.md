@@ -27,8 +27,8 @@ Ahorro Mínimo Postulación : 20 U.F.
 Crédito Hipotecario Serviu : Hasta 100 U.F.
 Fecha acreditación Ahorro : 31 de julio de 1999
 Localización : Toda la Región
-Subsidios : 752
-Recursos Disponibles : 105.360 U.F.
+Subsidios : 1002
+Recursos Disponibles : 140.360 U.F.
 OFERTA Nº 2: PROGRAMA DE VIVIENDA BASICA DE LIBRE ELECCION PROVINCIA DE ARAUCO
 Modalidad : Privada
 Alternativa de Postulación : Individual o Colectiva
@@ -191,7 +191,7 @@ Características Viviendas : Block departamentos, dúplex,
 cubierta de acero, 49,55 mts²
 OFERTA Nº 16: PROGRAMA DE VIVIENDA BASICA SERVIU SAN PEDRO DE LA PAZ
 Comuna : San Pedro de la Paz
-Número de Viviendas : 218
+Número de Viviendas : 241 Deptos.
 Modalidad : Serviu
 Alternativa de Postulación : Individual o colectiva
 Valor promedio vivienda : 329 U.F.
