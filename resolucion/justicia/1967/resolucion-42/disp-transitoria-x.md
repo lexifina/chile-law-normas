@@ -1,0 +1,1 @@
+Artículo transitorio.- Dentro del plazo de 60 días, contados desde la fecha de publicación de la presente resolución, el Intendente de la provincia citará a las personas que se mencionan en el artículo 3º, con el objeto de proceder a la constitución del Consejo Consultivo Provincial.
