@@ -1,0 +1,8 @@
+Convención entre Chile y el Perú sobre otorgamiento de cédulas de identidad en Tacna y Arica.
+Núm. 1,245.
+Arturo Alessandri Palma, Presidente de la República de Chile.
+Por cuanto entre la República de Chile y la República del Perú se concluyó y firmó en Lima, el dieciséis de Junio de mil novecientos treinta y tres, por medio de plenipotenciaros debidamente autorizados, una convención destinada a asegurar, en el departamento chileno de Arica y en la provincia peruana de Tacna, todas las facilidades posibles a los nacionales del otro país, por lo que respecta a los carnets o cédulas de identidad que deban adquirir en conformidad a las correspondientes legislaciones, cuyo texto literal dice:
+"Los Gobiernos de Chile y del Perú, con el propósito de asegurar todas las facilidades posibles a los nacionales del otro país, residentes, respectivamente, en el departamento chileno de Arica, y en la provincia peruana de Tacna, respecto a los carnets o cédulas de identidad que deban obtener conforme a la correspondiente ley local, han decidido celebrar un convenio al respecto; y para ello, han nombrado sus Plenipotenciarios, a saber:
+Su Excelencia el Presidente de la República de Chile, al señor don Manuel Rivas Vicuña, Embajador Extraordinario y Plenipotenciaro en el Perú; y
+Su Excelencia el Presidente de la República Peruana, al señor doctor don J. M. Manzanilla, Presidente del Consejo de Ministros y Ministro de Estado en el despacho de Relaciones Exteriores.
+Los cuales, después de exhibir sus correspondientes plenos poderes, hallados en buena y Bebida forma, han convenido en lo siguiente:
