@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA DE PARTICIPACION CIUDADANA
+Núm. 1.055/04.- La Serena, 8 de abril de 2004.- Vistos: La Constitución Política de Chile; lo establecido en los artículos 93, 63 letra i) y 65 letra j) del texto refundido de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades; publicación en el Diario Oficial de fecha 6 de marzo del año 2000 de la Ordenanza de Participación Ciudadana, para la comuna de La Serena, aprobada mediante el decreto alcaldicio Nº 291/00 de fecha 28 de enero del año 2000; el acuerdo unánime del Concejo Comunal obtenido en sesión ordinaria Nº 524 de fecha 7 de abril de 2004.
+Considerando: Que la Ilustre Municipalidad de La Serena constantemente se encuentra desarrollando nuevas instancias de participación de la comunidad, en desarrollo y alcance de metas y objetivos de carácter particular y comunitario.
+D e c r e t o:
