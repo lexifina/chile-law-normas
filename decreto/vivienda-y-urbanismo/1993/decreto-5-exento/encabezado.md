@@ -1,0 +1,5 @@
+AUTORIZA A VEHICULO QUE INDICA, PARA CIRCULAR EN DIAS SABADOS, DOMINGOS Y FESTIVOS, EXIMIENDOLO DE LA OBLIGACION DE LLEVAR DISCO FISCAL
+Santiago, 16 de Agosto de 1993.- Hoy se decretó lo que sigue:
+Núm. 5 exento.- Visto: Lo dispuesto en el DL. N°799 de 1974, modificado por la Ley N°18.267 de 1983 y por el DFL. N° 12-2345 de 1979, de Interior; las instrucciones impartidas por la Contraloría General de la República en el Oficio Circular N°9.277 de 1975, sobre uso y circulación de vehículos estatales; la Resolución Exenta N°1.163 (V. y U.), de 1993; la Providencia N°669 del Jefe de la División Administrativa y el Memorándum N°49 de 1993, de la Unidad de Movilización de esta Secretaría de Estado; y,
+Teniendo presente: Que por la naturaleza de las labores permanentes de inspección y control que debe desempeñar la Secretaría Regional Ministerial de Vivienda y Urbanismo XII Región, es necesario que el vehículo que más adelante se indica, pueda circular sin las restricciones y desprovisto del disco distintivo a que se refieren los artículos 1° y 3° del DL. N°799 de 1974.
+Decreto:
