@@ -1,0 +1,1 @@
+Artículo 2.o.- Traspásase al Ministerio de Educación Pública el edificio y terreno del ex Hospital de Traiguén, perteneciente al Servicio Nacional de Salud y el Pabellón N.o 3 de la ciudad de Parral, en el que funciona la Escuela N.o 7, perteneciente a la Corporación de la Vivienda.

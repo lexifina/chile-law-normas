@@ -1,0 +1,1 @@
+Artículo 3.o.- Transfiérense al Ministerio de Educación Pública los edificios y los terrenos adyacentes que sean necesarios del ex Fuerte San Martín, ubicado en el departamento de Tomé, provincia de Concepción, para ser destinados a la instalación de una Escuela-Hogar para niños.
