@@ -1,0 +1,4 @@
+DECRETO CON FUERZA DE LEY (SALUD PUBLICA) N° 2 (Publicado en el Diario Oficial N° 30.545, de 21 de Diciembre de 1979)
+MINISTERIO DE SALUD PUBLICA FIJA LA PLANTA DEL PERSONAL DEL MINISTERIO DE SALUD Santiago, 20 de Noviembre de 1979.- Hoy se decretó lo que sigue:
+D.F.L. N° 2.- Vistos estos antecedentes; los decretos ley números 249, de 1973, y 1.608, de 1976; el decreto con fuerza de ley N° 90, de 1977, del Ministerio de Hacienda; el Capítulo I del decreto ley N° 2.763, de 3 de Agosto de 1979; el decreto supremo N° 279, de 31 de Agosto de 1979; el oficio N° 63.127, de 18 de Octubre de 1979, de la Contraloría General de la República, y teniendo presente lo establecido en los artículos 56 y 2° transitorio del citado decreto ley N° 2.763, y lo dispuesto en los decretos ley N°s. 1, de 1973, y 527, de 1974, dicto el siguiente
+Decreto con fuerza de ley:
