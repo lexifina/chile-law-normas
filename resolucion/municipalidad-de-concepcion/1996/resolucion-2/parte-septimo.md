@@ -1,0 +1,1 @@
+Séptimo: Para la recolección de los residuos domiciliarios, éstos deben ser depositados en bolsas plásticas enfrente a cada propiedad, en los días y horas en que se efectúa este servicio en el sector debiendo permitir el libre acceso de los camiones recolectores.
