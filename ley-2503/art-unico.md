@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al Ejército espedicionario al interior de la sierra del Perú durante la campaña del Pacífico por don Clemente Olivares Muñoz, elévase, por gracia, de setenta a cien pesos mensuales la pension de que actualmente disfruta.
