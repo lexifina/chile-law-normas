@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Centro de Acción para Ciegos y Limitados Visuales de Curicó'', que podrá usar el nombre ''O.N.G. N'Aitun'', con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.018, de fecha 22 de mayo de 2000, ante el Notario Público de Curicó, don René León.
