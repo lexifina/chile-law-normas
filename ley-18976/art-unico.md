@@ -1,0 +1,1 @@
+"Artículo único.- El seguro obligatorio de responsabilidad civil por daños a vehículos de terceros a que alude el Título II de la Ley N° 18.490, será exigible, para cada vehículo, en la época de renovación del respectivo permiso de circulación correspondiente al año 1991.".
