@@ -1,1 +1,0 @@
-Artículo 42°.- Todos los precios, pagos, multas, retenciones y cualquier otra operación monetaria que establezcan los documentos del contrato, se harán en pesos chilenos, salvo que las bases del concurso señalen otra moneda, en los casos en que legalmente proceda.
