@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre los Gobiernos de la República de Chile y la República Federal de Alemania, sobre el proyecto "Gestión territorial ambiental en la Cuenca del río Huasco", adoptado por Cambio de Notas de fechas 28 de septiembre y 27 de octubre de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
