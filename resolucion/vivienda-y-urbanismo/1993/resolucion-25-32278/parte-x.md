@@ -1,0 +1,1 @@
+1°. Apruébase el Plan Regulador Comunal de Cerro Navia, en conformidad a lo indicado en la Memoria Explicativa, en la Ordenanza Local, en el Estudio de Factibilidad de Servicios y Plano PRC.CN 1-7, confeccionados a escala 1:5.000, por la Dirección de Obras Municipales de Cerro Navia, documentos que se acompañan, y que por la presente Resolución se aprueban.
