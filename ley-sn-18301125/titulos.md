@@ -1,0 +1,7 @@
+CAPITULO 1.° DE LAS ELECCIONES DIRECTAS
+Cabildos y Asambleas
+CAPITULO 2.° DE LA ELECCION DE DIPUTADOS AL CONGRESO NACIONAL Y ELECTORES DE PRESIDENTE Y VICE-PRESIDENTE DE LA REPÚBLICA .
+CAPITULO 3.° DE LAS MESAS RECEPTORAS
+CAPITULO 4.° DE LAS ELECCIONES INDIRECTAS
+Eleccion de Presidente y Vice-Presidente de la República, senadores, intendentes y jueces letrados.
+Eleccion de Gobernadores locales
