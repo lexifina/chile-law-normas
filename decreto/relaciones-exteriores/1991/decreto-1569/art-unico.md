@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo de Complementación Económica suscrito entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos Mexicanos, en Santiago, el 22 de septiembre de 1991.
