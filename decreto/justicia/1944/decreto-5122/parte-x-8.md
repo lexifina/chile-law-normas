@@ -1,0 +1,1 @@
+Artículo... Cualquiera dificultad que se produzca entre los funcionarios a que se refiere la presente ley y sus empleados acerca del monto de la declaración a la renta de estos últimos a la Caja Nacional de Empleados Públicos y Periodistas u otros organismos, será resuelta por el Presidente de la Corte de Apelaciones respectiva, oyendo a los interesados verbalmente o por escrito.
