@@ -1,0 +1,1 @@
+Novena.- Para los efectos de la primera constitución de los Consejos Económicos y Sociales Provinciales, la Comisión a que se refiere el artículo 55, se constituirá sesenta días después de la publicación de la presente ley.
