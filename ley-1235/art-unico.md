@@ -1,0 +1,1 @@
+Artículo único. Concédese a la Sociedad "Iglesia Evanjélica Alemana de Santiago" el permiso especial requerido por el artículo 556 del Código Civil para conservar, durante treinta años, la propiedad del sitio i edificio que posee en la calle Santo Domingo, números 1,821 i 1,825.
