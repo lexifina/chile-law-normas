@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Patrimonio y Destino ", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de febrero de 2002 y 15 de abril de 2003, otorgadas en la Notaría Pública de Santiago, de doña Elba Sanhueza Muñoz.
