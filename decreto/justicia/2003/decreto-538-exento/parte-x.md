@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Scalabrini en América", que podrá usar también el nombre "O.N.G. Scalabrini", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio los instrumentos protocolizados bajo el Nº47, con fecha 3 de diciembre de 2002, y el Nº35, con fecha 14 de marzo de 2003, ante los Notarios Públicos de Santiago, don Raúl Iván Perry Pefaur, el primero, y don Claudio Hernán Mesina Schulz, el segundo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
