@@ -1,0 +1,1 @@
+Artículo Nº 4. Las instituciones registradas deberán mantener actualizados sus antecedentes e informar a la Municipalidad de Calle Larga toda variación o modificación que produzca en alguno de los datos contenidos en el Registro.
