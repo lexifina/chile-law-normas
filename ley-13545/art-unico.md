@@ -1,0 +1,2 @@
+"Artículo único. Declárase de utilidad pública la propiedad signada con el número 1/1 del Rol de Avalúos de la comuna de Nogales, ubicada en la calle Pedro Félix Vicuña N° 1, de que es dueño don Juan Vásquez Zamora, avaluada en la suma de $ 137.000.
+La Municipalidad de Nogales procederá a la expropiación de dicho bien raíz, con el objeto de ampliar la plazuela O'Higgins de dicha localidad, y será de cargo suyo el pago de la indemnización correspondiente."
