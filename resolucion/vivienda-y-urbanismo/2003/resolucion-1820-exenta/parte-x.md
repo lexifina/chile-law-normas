@@ -36,9 +36,7 @@ habitacionales particulares de
 personas de escasos recursos a la
 categoría 2, previo informe social
 de la Municipalidad.
-e) Indicación del monto total del aporte que efectuará
-el Municipio, que no podrá ser inferior al señalado
-a continuación:
+e) Indicación del monto total del aporte que efectuará el Municipio, que no podrá ser inferior al señalado a continuación:
 REGION
 Comuna Aporte Comuna Aporte
 comunal comunal
@@ -236,6 +234,27 @@ El monto de aporte mínimo municipal anteriormente definido es válido tanto par
 f) Individualización completa del representante legal o mandatario del Comité, con indicación de su Cédula Nacional de Identidad, acompañando fotocopia de dicha cédula, como asimismo del instrumento en que conste su designación, extendido con una anticipación no mayor de seis meses a la fecha de la postulación.
 g) Acreditación de existencia de redes públicas de alcantarillado de aguas servidas y agua potable.
 h) Acta de Reunión en que conste que el proyectista expuso el proyecto al respectivo Comité de Pavimentación, acogiendo las observaciones planteadas por sus integrantes, que fueren atendibles, y que dicho Comité está de acuerdo con el diseño realizado.
+i) Presupuesto del proyecto que señale claramente
+el valor unitario del metro cuadrado de
+pavimento a aplicar, el cual deberá ser igual
+o inferior a los valores indicados para cada
+región en el siguiente cuadro:
+Región Valores Límites de Pavimentación
+$/M2
+Pasajes Calles
+I 18.000 24.000
+II 24.000 28.000
+III 18.000 18.000
+IV 17.000 19.500
+V 24.000 29.000
+VI 24.000 28.000
+VII 12.000 15.000
+VIII 20.000 20.000
+IX 19.000 23.000
+X 27.000 35.000
+XI 37.000 41.000
+XII 41.500 52.000
+RM. 27.000 27.000
 Los montos de los aportes definidos en las letras d) y e) anteriores serán calculados en base al valor total de la obra según el valor referencial del metro cuadrado de pavimento a que se refiere el número 7º de la presente resolución.
 En casos calificados por el Municipio se podrá aplicar combinaciones de aportes entre el Comité y el Municipio, diferentes a las referidas en las letras d) y e), siempre que sumados ambos alcancen el aporte mínimo requerido por el programa.
 4º.- El ahorro en dinero deberá estar depositado, a la fecha de la inscripción, a nombre de cada miembro del respectivo Comité o a nombre del Comité, en una Cuenta de Ahorro. El ahorro se acreditará al momento de la inscripción, presentando fotocopia de la libreta de ahorro correspondiente.
@@ -247,13 +266,14 @@ Los Comités de Pavimentación que deseen participar en el Proceso de Selección
 El Serviu tendrá que establecer y brindar a las respectivas comunas alternativas de pavimentación de diferente costo, de forma de permitir la elección de soluciones que requieran una menor inversión. Las soluciones de pavimentación a aplicar deberán cumplir condiciones de calidad, durabilidad y de diseño, establecidas en el Código de Normas y Especificaciones Técnicas de Obras de Pavimentación, de julio de 1994, que garanticen lo siguiente:
 a) Indice de Serviciabilidad Inicial (pi) 4,5 en hormigón de cemento vibrado y 4,2 en concreto asfáltico en caliente e Indice de Serviciabilidad Final (pf) 2,0 para ambas soluciones de pavimentación, o índice equivalente como el Indice de Rugosidad Internacional (IRI).
 b) Nivel de Confiabilidad en el diseño de 70%, o índice equivalente.
-8º.- De los proyectos válidamente postulados, es decir, que cumplen con todos los requisitos del Programa, se priorizarán y seleccionarán por comuna aquéllos que obtengan el mayor puntaje al interior de cada comuna hasta completar los marcos presupuestarios correspondientes, como resultado de considerar los siguientes factores:
+8º.- De los proyectos válidamente postulados, es decir, que cumplen con todos los requisitos del Programa, se priorizarán y seleccionarán aquéllos que obtengan el mayor puntaje hasta completar los marcos presupuestarios correspondientes, como resultado de considerar los siguientes factores:
 a) Monto de los aportes del Comité y del Municipio, expresados en porcentajes con respecto al valor referencial del metro cuadrado de pavimentación de calle o pasaje, según corresponda.
 b) Magnitud del proyecto, entendiéndose por tal su importancia urbana, considerándose para estos efectos el ancho y la longitud de la vía a pavimentar.
-c) Antigüedad del conjunto habitacional, expresada en años, que se acreditará con certificado de la Dirección de Obras Municipales, considerándose para estos efectos un mínimo de 5 años y un máximo
-de 50 años.
-d) Grado de cobertura o eficacia del proyecto, expresado como la superficie de calzada a construir en m² por unidad de viviendas beneficiadas (M2/VIV.). e) Antigüedad de la postulación, expresada como el número de veces que un Comité ha participado válidamente en procesos de selección de proyectos.
-f) Costo del pavimento o eficiencia del proyecto, que relaciona el costo referencial del pavimento adoptado con el costo referencial del pavimento de menor valor de la misma comuna. 9º.- Para calcular el puntaje por concepto de cada uno de los factores definidos en el número anterior, se procederá de la siguiente forma:
+c) Antigüedad del conjunto habitacional, expresada en años, que se acreditará con certificado de la Dirección de Obras Municipales, considerándose para estos efectos un mínimo de 5 años y un máximo de 50 años.
+d) Grado de cobertura o eficacia del proyecto, expresado como la superficie de calzada a construir en m² por unidad de viviendas beneficiadas (M2/VIV.).
+e) Antigüedad de la postulación, expresada como el número de veces que un Comité ha participado válidamente en procesos de selección de proyectos.
+f) Costo del pavimento o eficiencia del proyecto, que relaciona el costo referencial del pavimento adoptado con el costo referencial del pavimento de menor valor de la respectiva región.
+9º.- Para calcular el puntaje por concepto de cada uno de los factores definidos en el número anterior, se procederá de la siguiente forma:
 a) Corresponderá 1 punto de base, más 0,5 punto por cada 1% de aporte que exceda el aporte mínimo exigido. El porcentaje de aporte se calcula en base al valor referencial de la obra, con un límite máximo de un 50%. Si el proyecto de ingeniería fuere financiado por el Comité, se considerará como aporte adicional equivalente a un 3% del valor de la obra, calculado en base al valor referencial del metro cuadrado de pavimento, incluido en todo caso dentro del 50% antes señalado.
 b) Magnitud o importancia urbana del proyecto:
 corresponderá el puntaje que resulte de la aplicación de las siguientes fórmulas:
@@ -279,16 +299,13 @@ Categoría 2: Se multiplica el puntaje por el factor
 1,2.
 Las Categorías corresponden a las definidas en el artículo 3º letra d) de la presente resolución.
 e) Antigüedad de la postulación: Corresponderá 0 punto cuando participe por primera vez en un proceso de selección; cuando participe por segunda vez y las siguientes veces, el puntaje por este concepto será el que resulte de aplicar la siguiente formula:
-AP = 2n siendo, n : el número de veces que el proyecto ha postulado válidamente en un proceso de
+AP = 2n
+siendo, n : el número de veces que el proyecto ha
+postulado válidamente en un proceso de
 selección.
 AP: puntaje por antigüedad de la
 postulación.
-f) Costo del pavimento o eficiencia del proyecto: el
-puntaje por este factor se obtendrá de aplicar la
-siguiente fórmula:
-PC = 65 x (1- (CPA - CB) / CB)
-Donde:
-PC= Puntaje por costo de pavimento.
+f) Costo del pavimento o eficiencia del proyecto: el puntaje por este factor se obtendrá de aplicar la siguiente fórmula: PC = 65 x (1- (CPA - CB) / CB) Donde: PC= Puntaje por costo de pavimento.
 CPA= Costo referencial por m² del pavimento adoptado.
 CB= Costo referencial por m² del pavimento base.
 Corresponde al pavimento de menor valor en cada comuna, distinguiéndose calles de pasajes.
