@@ -135,7 +135,11 @@ Jefe de Oficina 16° 1
 ____
 11
 PROFESIONALES
+Profesionales 5° 4
+Profesional 6° 1
 Profesionales 6° 2
+Profesionales 7° 4
+Profesional 8° 1
 Profesionales 8° 2
 Profesionales 9° 2
 Profesionales 10° 2
@@ -145,37 +149,43 @@ Profesionales 12° 2
 Profesional 12° 1
 Profesionales 12° 2
 Profesionales 13° 3
-Profesionales 14° 4
-Profesionales 15° 4
+Profesionales 14° 3
+Profesionales 15° 2
 Profesional 16° 1
-Profesional 16° 1
-Profesionales 16° 2
 Profesional 17° 1
 ____
-33
+37
 TECNICOS
+Técnico 10° 1
+Técnico 12° 1
 Técnico 12° 1
 Técnico 14° 1
-Técnicos 15° 3
+Técnicos 15° 1
 Técnicos 16° 2
 ___
 7
 ADMINISTRATIVOS
+Administrativo 13° 1
+Administrativos 14° 3
+Administrativos 15° 5
 Administrativos 19° 9
 Administrativos 20° 4
 Administrativos 21° 5
 Administrativos 22° 2
 Administrativos 23° 2
 Administrativos 25° 2
-Administrativos 26° 3
+Administrativos.- suprimidos 26° 3
 ____
-27
+36
+(33)
 AUXILIARES
+Auxiliares 19° 2
+Auxiliares 20° 1
 Auxiliares 22° 3
 Auxiliar 26° 1
 ___
-4
-TOTAL PLANTA NACIONAL 82
+7
+TOTAL PLANTA NACIONAL 95
 ____
 ______________________________________________________
 PLANTA REGIONAL
@@ -322,10 +332,17 @@ Jefe de Oficina 15° 1
 ____
 16
 PROFESIONALES
+Profesionales 7° 2
+Profesionales 8° 2
 Profesional 8° 1
+Profesionales 9° 3
 Profesional 9° 1
+Profesionales 10° 4
+Profesionales 11° 4
+Profesionales 12° 3
 Profesional 12° 1
 Profesional 12° 1
+Profesionales 13° 5
 Profesional 13° 1
 Profesional 13° 1
 Profesionales 14° 4
@@ -339,36 +356,35 @@ Profesional 16° 1
 Profesional 16° 1
 Profesional 16° 1
 Profesional 17° 1
-Profesionales 17° 4
-Profesional 17° 1
 Profesional 18° 1
 Profesional 21° 1
 ____
-52
+70
+(68)
 TECNICOS
+Técnico 10° 1
+Técnico 12° 1
 Técnicos 15° 2
 Técnico 16° 1
-Técnico 18° 1
-Técnico 24° 1
 ___
 5
 ADMINISTRATIVOS
-Administrativo 19° 1
-Administrativo 19° 1
+Administrativo 13° 1
+Administrativo 14° 3
+Administrativo 15° 5 Administrativo 19° 1 Administrativo 19° 1
 Administrativos 20° 4
 Administrativos 21° 2
 Administrativo 22° 1
 Administrativos 23° 2
-Administrativos 25° 7
+Administrativos 25° 4
 ____
-18
+24
 AUXILIARES
-Auxiliar 22° 1
-Auxiliares 23° 2
-Auxiliar 26° 1
-___
-4
-TOTAL PLANTA REGIONAL 95
+Auxiliares 19° 2
+Auxiliares 20° 2
+Auxiliar 22° 1 Auxiliares 23° 2 ___
+7
+TOTAL PLANTA REGIONAL 120
 ____
 ____
 Establécense los siguientes requisitos para el ingreso y promoción en las plantas y cargos que se indican (sólo para cargos de carrera):
@@ -378,10 +394,9 @@ b) Título de una carrera de a lo menos 6 semestres de duración, otorgado por u
 2. Planta de Profesionales alternativamente:
 a) Título Profesional otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste.
 b) Grado académico de licenciado, magister o doctor, otorgado por una Universidad del Estado o reconocido por éste.
+Sin perjuicio de lo señalado en la Planta Nacional, dos cargos grado 5° requerirán título profesional de Psicólogo, Sociólogo, Abogado, Administrador Público, Ingeniero Comercial, Contador Auditor o Asistente Social y tres cargos grado 7 requerirán título de Sociólogo, licenciado en Comunicación Social con mención en Periodistmo, Abogado, Administrador Público, Contador Auditor o Psicólogo. En la Planta Regional un cargo grado 7° reqeurirá título de Psicólogo, Sociólogo, Administrador Público, Ingeniero Comercial, Contador Auditor o Profesor de Educación General Básica.
 3. Planta de Técnicos: Alternativamente: a) Título de técnico otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste.
 b) Título de Técnico otorgado por un establecimiento de Educación Media Técnico-Profesional.
 c) Haber aprobado a lo menos 4 semestres de una carrera profesional impartida en un establecimiento de Educación Superior del Estado o reconocido por éste.
-4. Planta de Administrativos
-- Licencia de Educación Media o equivalente.
-5. Planta de Auxiliares
-- Haber aprobado la Educación Básica.
+4. Planta de Administrativos - Licencia de Educación Media o equivalente.
+5. Planta de Auxiliares - Haber aprobado la Educación Básica.
