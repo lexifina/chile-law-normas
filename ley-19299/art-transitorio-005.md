@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que irrogue durante 1994 la aplicación de esta ley, se financiará mediante transferencias del ítem 50-01-03-25-33.104 de la partida tesoro público del presupuesto vigente."
