@@ -1,0 +1,1 @@
+Anótese e infórmese al Sr. Intendente Regional de la Octava Región del Bío-Bío.- Publíquese en el Diario Oficial de la República.- Transcríbase a las Direcciones Municipales pertinentes y archívese.- Mario Arzola Medina, Alcalde de Chillán.- Vasco Sepúlveda Landeros, Secretario Municipal.
