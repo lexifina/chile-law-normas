@@ -1,0 +1,4 @@
+Fija texto refundido leyes vigentes sobre jubilación, desahucio e indemnizaciones por accidentes del trabajo personal ferroviario
+Núm. 2,259.- Santiago, 26 de Diciembre de 1931.- Vistos lo dispuesto en el artículo 5º del decreto con fuerza de ley 290, de 20 de Mayo último, el oficio número 1,330, de 2 de Octubre próximo pasado, dirigido por este Ministerio a la dirección General de los Ferrocarriles del Estado y los informes números 3,486, de 16 del mismo mes, de la expresada Dirección y 32,914, de 7 de Noviembre del presente año, de la Contraloría General de la República,
+Decreto:
+El texto de las leyes números 3,379, 3,997 y 4,886 y leyes complementarias de las mismas sobre jubilaciones e indemnizaciones por desahucio o por accidentes del servicio o del trabajo, que rigen desde el 1º de Julio de 1931, a beneficio del personal de los Ferrocarriles del Estado, será el siguiente:
