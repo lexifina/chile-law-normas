@@ -1,0 +1,1 @@
+Déjase nula la resolución exenta Nº 1.409, del 16 de octubre de 2003 de la Seremi Metropolitana que fija el proceso de postulación, correspondiente al Tercer Llamado del año 2003, del Programa Fondo Concursable para Proyectos Habitacionales Solidarios, de la Región Metropolitana.
