@@ -1,0 +1,2 @@
+Artículo 2.o.- Para los efectos indicados en el nuevo artículo 134, también podrán inscribirse hasta el 1.o de Septiembre de este año, los prácticos que pudieren acreditar haberse dedicado habitualmente a la elaboración de vinos durante los últimos 15 años y que rindieren satisfactoriamente el examen a que el citado artículo se refiere.
+La comisión podrá eximir del examen mencionado a los Ingenieros Agrónomos que acrediten haberse dedicado en los últimos diez años a la enología y posean reconocidamente, a juicio de la comisión, experiencia y conocimientos de la materia.
