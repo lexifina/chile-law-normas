@@ -1,0 +1,1 @@
+Artículo 1° transitorio.- Facúltase al Presidente de la República para reestructurar la ubicación del personal de Oficiales del Escalafón de Oficiales Auxiliares Femeninos de los Servicios del Ejército, de acuerdo a sus años de servicios en la Institución, una vez producida la integración total del mencionado escalafón.

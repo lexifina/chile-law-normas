@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Suspéndese la vigencia del N° 8 del artículo único de este decreto ley, hasta la fecha en que el Presidente de la República reestructure la ubicación del personal de dicho Escalafón.
