@@ -1,0 +1,2 @@
+1.- Revócase la autorización otorgada a la sociedad ''Ingeniería y Capacitación R.P. Control Limitada'' (R.P. Control Ltda.), RUT Nº 96.652.100-7, para actuar como organismo técnico de capacitación, cancelándose su inscripción en el Registro Nacional pertinente.
+2.- Notifíquese la presente resolución al organismo sancionado mediante carta certificada y publíquese un extracto de la misma en el Diario Oficial, dentro del plazo de treinta días contados desde la fecha de su dictación.
