@@ -1,0 +1,1 @@
+DISPOSICIONES TRANSITORIAS {ARTS. 1-8} Primera. Los actuales alumnos y funcionarios docentes, administrativos y demás personal del Instituto Profesional de Arica, continuarán siéndolo de la Universidad de Tarapacá.
