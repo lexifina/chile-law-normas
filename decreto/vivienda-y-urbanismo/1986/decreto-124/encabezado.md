@@ -1,0 +1,6 @@
+MODIFICA PLAN INTERCOMUNAL DE SANTIAGO SECTOR COMPAÑIA CERVECERIAS UNIDAS
+Santiago, 30 de Junio de 1986.- Hoy se decretó lo que sigue:
+Núm. 124.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley No. 16.391 y 12° letra i) del DL No.
+1.305, de 1976; los artículos 36° y 37° del DFL No. 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 557 de la Ordenanza General de Construcciones y Urbanización; el Ordinario No.
+1.602/81/86, de 03 de Febrero de 1986, de la I. Municipalidad de Conchalí; El Ordinario No. 0201, de 12 de Febrero de 1986, de la I. Municipalidad de La Reina; el Oficio Alcaldicio No. 2.000/20, de 06 de Febrero de 1986, de la I. Municipalidad de Providencia; el Ordinario Alcaldicio No. 4/465, de 24 de Marzo de 1986, de la I. Municipalidad de Las Condes; el Ordinario No. 991, de 15 de Abril de 1986, de la I. Municipalidad de Santiago; el Ordinario No. 864, de 06 de Mayo de 1986, del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; la Resolución No. 1, de 20 de Octubre de 1980, del Sr. Secretario Ministerial Metropolitano de Vivienda y Urbanismo; el Ordinario No. 268, de 12 de Junio de 1986, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
