@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA.
+Núm. 95 exenta.- Santiago, enero 28 de 1992.- Vistos y considerando: el DFL No. 10, de 1981, de Telecomunicaciones; el Decreto de Interior No. 1082, de 1971; la Resolución Exenta No. 586, de 1990, de esta Entidad, el Acuerdo de Directorio No. 199/91, adoptado en Sesión No. 21 del 18 de diciembre de 1991, que aprobó la emisión postal "FIDAE '92", la Resolución No. 1.050, de 1980, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la Resolución No. 231, de 1990, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución
