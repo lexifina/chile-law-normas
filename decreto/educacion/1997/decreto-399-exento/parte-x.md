@@ -1,0 +1,1 @@
+Por Decreto Exento Nº 399 de fecha 15 de abril de 1997 del Ministerio de Educación, se reemplazaron a contar del año 1996 las normas de evaluación, promoción y titulación del Centro de Formación Técnica Centro de Estudios Turísticos CET, que fueran aprobadas por Resolución Exenta de Educación Nº 887 de fecha 14 de abril de 1986.
