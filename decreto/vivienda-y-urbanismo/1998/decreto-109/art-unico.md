@@ -1,0 +1,4 @@
+Artículo único.- Agrégase al artículo 55 del D.S.
+Nº167 (V. y U.), de 1986, el siguiente inciso segundo:
+''No obstante lo anterior, podrán postular al subsidio a que se refiere este Título, los beneficiarios de subsidio habitacional rural que hubieren aplicado dicho beneficio con anterioridad al 04 de julio de 1995, fecha de publicación del D.S. Nº59 (V. y U.), de 1995, que agregó el presente Título III, que regula el Subsidio para saneamiento sanitario de predios rurales, siempre que la vivienda adquirida o construida con el beneficio obtenido tuviere acciones de saneamiento, definidas por el artículo 49 de este reglamento, aún pendientes o no ejecutadas, situación que deberá ser debidamente certificada por la autoridad correspondiente.''.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
