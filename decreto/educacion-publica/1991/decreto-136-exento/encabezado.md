@@ -1,0 +1,2 @@
+ELIMINA EN EL PLAN DE ESTUDIO APROBADO POR DECRETO EXENTO N° 381 DE 1990 PARA 7° Y 8° AÑO BASICO LA ASIGNATURA DE FRANCES A COLEGIO QUE INDICA
+Núm. 136 exento.- Santiago, 20 de Junio de 1991.- Visto: Lo dispuesto en los decretos supremos de Educación N°s. 2.039 y 9.555, ambos de 1980; resolución N° 1.050, de 1980, de la Contraloría General de la República y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
