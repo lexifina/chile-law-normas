@@ -1,0 +1,2 @@
+1.o. Concédese personalidad jurídica a la "Fundación de Beneficencia "Mi Casa", con domicilio en la ciudad de Santiago.
+2.o. Apruébanse los estatutos por los cuales se ha de regir la citada Fundación, en los términos de que dan testimonio las escrituras públicas otorgadas ante el notario de Santiago don Francisco Javier Hurtado, con fecha veinticinco de Junio de mil novecientos cincuenta y uno, y ante el notario de este mismo departamento don Miguel Contardo Pozo, suplente del titular don Francisco Javier Hurtado, con fecha veintidós de Noviembre del año pasado.
