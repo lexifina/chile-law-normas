@@ -1,0 +1,3 @@
+DESAFECTA DE SU CALIDAD DE BIENES NACIONALES DE USO PUBLICO LOS TERRENOS FISCALES QUE SEÑALA, UBICADOS EN LA PROVINCIA DE COQUIMBO
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
