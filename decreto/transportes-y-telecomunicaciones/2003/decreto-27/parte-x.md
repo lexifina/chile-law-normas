@@ -1,0 +1,9 @@
+Modifícase la concesión de Servicio Público Telefónico, otorgada a la Sociedad Comercial e Industrial Megacom Limitada, R.U.T. Nº78.977.260-6, con domicilio en Avenida Aeropuerto Nº2620-A, comuna de Iquique, I Región, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para:
+1.1. Cambiar la forma de interconexión de los teléfonos públicos o centros de llamada para las localidades indicadas en las bases específicas del proyecto Fresia, Código 992975, autorizado por decreto supremo Nº561 de 1999, del Ministerio de Transportes y Telecomunicaciones, por tecnología celular fija arrendada a terceros.
+1.2. Eliminar todos los radioenlaces asignados en las bandas SHF y UHF, por el decreto supremo Nº561, de 1999.
+1.3. Los plazos para inicio y término de obras e inicio de servicio serán los indicados en el decreto Nº561 de 1999.
+2. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. La autorización provisoria otorgada por resolución exenta indicada en la letra e) de los Vistos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+4. La concesionaria podrá prestar inmediatamente los servicios propios de su concesión, sólo si a la referida fecha de publicación la Subsecretaría hubiere recibido conforme las instalaciones y obras.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
