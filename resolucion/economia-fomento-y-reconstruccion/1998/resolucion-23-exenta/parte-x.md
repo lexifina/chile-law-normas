@@ -1,0 +1,2 @@
+1º.- Reemplázase en el artículo 2º de la resolución exenta Nº 477, del 27.05.97, publicada en el Diario Oficial de fecha 12 de septiembre de 1997, lo siguiente: el Rut correcto de los señores Patricio Araya Núñez, Castelli Noriega Mora y Edwin Poma Luján son 12.419.288-9, 10.722.943-4 y 10.331.486-0, respectivamente.
+2º.- La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial por cuenta del interesado.
