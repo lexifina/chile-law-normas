@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Torres Rojas, General de Brigada, Ministro de Obras Públicas.- Raúl Benavides Escobar, Teniente General, Ministro de Defensa Nacional.- Caupolicán Boisset Mujica, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a Ud. para su conocimiento. Saluda Atte. a Ud.- Enrique Rojas Díaz, Jefe Administrativo.
