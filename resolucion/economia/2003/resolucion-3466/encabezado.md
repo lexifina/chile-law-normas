@@ -1,0 +1,7 @@
+MODIFICA RESOLUCION Nº 2.171 DE 2003
+Núm. 3.466.- Valparaíso, 24 de diciembre de 2003.- Visto: Lo informado por el Departamento de Acuicultura de esta Subsecretaría de Pesca mediante Informe Técnico Nº18 de 2003; por el Consejo Zonal de Pesca de la X y XI Regiones mediante Oficio Ord./Z4/Nº386 de fecha 12 de diciembre de 2003; lo dispuesto en el D.F.L. Nº5 de 1983; la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones; los D.S. Nº320 de 1981, Nº452, de 1985, Nº149 de 1986 y Nº539 de 1995 y el decreto exento Nº605 de 2003, todos del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº2.171 de 2003, de esta Subsecretaría.
+Considerando:
+Que mediante Memorándum Técnico citado en Visto, el Departamento de Acuicultura recomienda modificar la regulación de las artes y aparejos de pesca para la pesca recreativa en las aguas terrestres comprendidas entre el Río Palena y el límite sur de la X Región, establecida mediante resolución Nº2.171 de 2003, de esta Subsecretaría.
+Que el artículo 4º de la Ley General de Pesca establece la facultad y el procedimiento para establecer prohibiciones o medidas de administración de los recursos hidrobiológicos, entre las cuales se encuentra la regulación de las artes y aparejos de pesca.
+Que se ha evacuado el informe del Consejo Zonal de Pesca de la X y XI Región, el cual aprueba la modificación de la medida de administración antes señalada.
+R e s u e l v o:
