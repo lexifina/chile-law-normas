@@ -1,0 +1,3 @@
+- Se excepciona al peticionario del régimen de cambio parcial de sujeto establecido en la resolución No. Ex 3.405 y en consecuencia, los Molinos, Fábricas de Fideos y de Sémolas y otros contribuyentes indicados en el No. 1 de dicha resolución no le retendrán el Impuesto al Valor Agregado.
+- En las facturas que por venta de trigo emita el peticionario deberá consignar la frase "Venta de trigo sin retención de IVA", además del número y fecha de la presente resolución como asimismo la fecha de su publicación en el Diario Oficial, la que se hará por su cuenta.
+- Esta resolución regirá a contar del día de su publicación en el Diario Oficial.
