@@ -1,0 +1,1 @@
+Artículo tercero.- Los titulares de las fuentes indicadas en el artículo primero, deberán llevar un Libro de Registro por cada fuente, enumerado y foliado correlativamente, timbrado por este Servicio, en donde se irán anotando las condiciones de operación, mantención y regulación que se le haga, ya fuere en cumplimiento de esta resolución o de las que haga por propia iniciativa.

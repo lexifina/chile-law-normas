@@ -1,0 +1,1 @@
+Artículo segundo.- Las fuentes antes indicadas, no requerirán acreditar la concentración de sus emisiones de material particulado por medio de un muestreo isocinético, y se les estimará la concentración de acuerdo al combustible; en este caso la concentración de estas fuentes es de 15 mg/m3N, siempre que se acredite una buena operación y mantención de sus equipos de combustión.

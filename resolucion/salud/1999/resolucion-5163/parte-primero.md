@@ -1,0 +1,1 @@
+Artículo primero.- La presente resolución se aplicará a las calderas puntuales existentes de la Región Metropolitana que no compensen emisiones y que utilicen gas natural, gas licuado (LPG), gas de ciudad o biogás como combustible y otros de similares características de emisión, aceptados por el Sesma.
