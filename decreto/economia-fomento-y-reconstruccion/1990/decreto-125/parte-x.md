@@ -1,0 +1,1 @@
+Otórgase el Patrocinio Oficial de Gobierno a la Feria EXPOFRIO de la III Jornadas Tecnológicas del Frío, organizada por el Instituto Nacional de Capacitación Profesional, a celebrarse los días 23, 24 y 25 de Mayo de 1990 en la Sede Colón del citado Instituto, Avenida Padre Hurtado No. 875, Las Condes, Santiago.
