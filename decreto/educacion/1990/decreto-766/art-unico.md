@@ -1,0 +1,5 @@
+Artículo único: Modifícase el Decreto Supremo de Educación No. 665, de 1977, en la forma que se indica:
+1.- Reemplázase el inciso 1 del artículo 4, sustituido por el Decreto Supremo de Educación No. 1.000 de 1985, por el siguiente:
+"Artículo 4: El Ministro de Educación, como Gran Canciller, resolverá la concesión de la Orden al Mérito Docente y Cultura "Gabriela Mistral", oído El Consejo de la Orden. El Consejo estará integrado por el propio Ministro, por el Subsecretario de Educación por los Jefes de las Divisiones de Planificación y Presupuestos, de Educación Superior, de Educación General y de Extensión Cultural, por el Director de Bibliotecas, Archivos y Museos y por el Jefe del Departamento Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas".
+2.- Sustitúyese, las veces que aparece la expresión "Ministerio de Educación Pública" por "Ministerio de Educación".
+3. Sustituye expresión "Subsecretario de Educación Pública": por "Subsecretario de Educación", las veces que aparece.
