@@ -1,0 +1,1 @@
+Artículo único.- Autorízase a la Junta Nacional de Auxilio Escolar y Becas para adquirir un bien raíz para el funcionamiento de la Junta Local de Auxilio Escolar y Becas de Quinta Normal de la Corporación, pudiendo el Secretario General invertir en esta compra el total del ítem que para estos efectos contempla el respectivo presupuesto.
