@@ -1,0 +1,4 @@
+APRUEBA ESTATUTO ORGANICO DEL INSTITUTO ANTARTICO CHILENO
+Núm. 82.- Santiago, 22 de Enero de 1979.- Vistos: el D.L. 2.101, de 12 de Enero de 1978, y elD.F.L. número 161, de 3 de Marzo de 1978,
+Decreto fuerza ley:
+ESTATUTO ORGANICO DEL INSTITUTO ANTARTICO CHILENO
