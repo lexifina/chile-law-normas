@@ -1,0 +1,1 @@
+- El Rector del Instituto Nacional pondrá a disposicion del Teniente coronel D. Guillermo Tupper la sala que antes servia de capilla a la Universidad, con la pieza adyacente, para que una y otra puedan ser destinadas a los usos que determine la sociedad.-Comuníquese.
