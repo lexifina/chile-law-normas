@@ -1,0 +1,3 @@
+DESAFECTA DE SU CALIDAD DE BIEN NACIONAL DE USO PUBLICO LA PROLONGACION DE LA CALLE QUE INDICA Y LA SUPERFICIE DE TERRENO QUE SEÑALA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
