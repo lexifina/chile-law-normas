@@ -1,0 +1,1 @@
+Art. 2º En caso de que la autoridad eclesiástica se negare a la celebración del matrimonio, el juez de letras del respectivo departamento, procederá a dicha celebración con arreglo a las disposiciones de esta lei.
