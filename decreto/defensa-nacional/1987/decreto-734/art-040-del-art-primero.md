@@ -1,0 +1,1 @@
+Artículo 40°.- Toda nave de 300 o más TRG, equipada con una estación radiotelegráfica o radiotelefónica, mantendrá, mientras esté en la mar, además de lo exigido por el Artículo 37°, escucha permanente en canal 16 de VHF desde la radioestación o desde el lugar en que normalmente se gobierne el buque.

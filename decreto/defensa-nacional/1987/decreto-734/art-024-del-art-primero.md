@@ -1,0 +1,1 @@
+Artículo 24°.- Las naves de 300 o más TRG, pero inferiores a 1600 TRG, estarán equipadas de acuerdo con las prescripciones de la Convención SOLAS, según corresponda, esto último de acuerdo a su eslora.

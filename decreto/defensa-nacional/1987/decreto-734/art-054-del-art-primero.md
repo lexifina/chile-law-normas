@@ -1,0 +1,1 @@
+Artículo 54°.- Las estaciones de radiobalizas de localización de siniestro, se identificarán por la letra B en Morse y el distintivo de llamada del barco al que pertenezca la radiobaliza, o por cualquiera de los dos.

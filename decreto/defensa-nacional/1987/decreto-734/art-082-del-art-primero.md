@@ -1,0 +1,1 @@
+Artículo 82°.- En aquellos lugares en que no hayan inspectores de telecomunicaciones y se requiera del reconocimiento a una nave mercante, previa la autorización del Director General, aquél podrá ser realizado por un operador general de radiocomunicaciones de la Marina Mercante Nacional, con la salvedad que no podrá inspeccionar su propio buque.

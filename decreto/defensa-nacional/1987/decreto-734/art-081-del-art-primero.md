@@ -1,0 +1,1 @@
+Artículo 81°.- Toda radioestación, ya sea móvil o fija, estará sujeta a inspecciones y reconocimientos obligatorios antes de entrar en servicio, con el objeto de verificar que se cumpla con las normas técnicas del presente Reglamento, y que se adopten las medidas necesarias para evitar interferencias a terceros.

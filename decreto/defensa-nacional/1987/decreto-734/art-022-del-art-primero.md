@@ -1,0 +1,1 @@
+Artículo 22°.- Las contravenciones al artículo precedente serán sancionadas de conformidad con las disposiciones pertinentes del Reglamento General de Orden, Seguridad y Disciplina en las Naves y Litoral de la República, aprobado por D.S. (M) N° 1.340 bis del año 1941 y sus modificaciones.
