@@ -1,0 +1,6 @@
+Por resolución Nº 1.750 de 9 de diciembre de 1998
+de esta Subsecretaría, rectifícase la resolución Nº 449
+de 1998, de esta Subsecretaría, que autorizó a don
+IRNALDO FLORENTINO MANRIQUEZ BUSTAMANTE, para iniciar
+actividades pesqueras, en el sentido de incorporar a los
+artes de pesca señalados en su numeral 2, la red de cerco, y sustituir su numeral 3 por el siguiente: ''3.- El solicitante podrá realizar actividades pesqueras con la nave individualizada precedentemente, en las áreas y especies que a continuación se indica: a) En el litoral de la VIII Región, por fuera del área de reserva artesanal, con arrastre: Merluza común. Además se autoriza la captura de las siguientes especies asociadas, con la utilización de red de arrastre: Congrio negro, Congrio colorado, Congrio dorado, Besugo, Blanquillo, Calamar, Cojinoba del sur, Cojinoba moteada, Merluza de cola, Pejegallo, Gamba y Jibia; b) En el litoral de la VIII Región, por fuera del área de reserva artesanal, con red de cerco: Jurel, Anchoveta y Sardina común; c) En el litoral de la V Región desde Punta Liles (32°45''40' L.S.) hasta el paralelo 47° L.S., por fuera del área de reserva artesanal, con espinel de profundidad: Bacalao de profundidad; d) En el litoral de la X y XI Regiones, por fuera del área de reserva artesanal, con trampa: Centolla y Centollón''.
