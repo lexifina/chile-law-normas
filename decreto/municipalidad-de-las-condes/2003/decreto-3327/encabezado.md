@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA DE REGISTRO DE PERSONAS JURIDICAS RECEPTORAS DE FONDOS PUBLICOS DE LA MUNICIPALIDAD DE LAS CONDES
+Sección 1ª Núm. 3.327.- Las Condes, 17 de diciembre de 2003.- Vistos y teniendo presente: Lo dispuesto en la ley Nº 19.862 y su reglamentación; decreto supremo Nº 375 de 2003 del Ministerio de Hacienda; acuerdo Nº 116 del Concejo Municipal adoptado en la Sesión Ordinaria celebrada el 10 de diciembre de 2003; lo dispuesto en la ley Nº 18.695, Orgánica Constitucional de Municipalidades, el decreto alcaldicio Nº 3.228 de 2000 y en uso de las facultades que me confiere el decreto alcaldicio Sección 1ª Nº 3.257 del 15 de diciembre de 2000,
+Decreto:
