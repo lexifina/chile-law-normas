@@ -1,0 +1,3 @@
+1º Desígnase en forma permanente, a doña Sonia Rojas Valdebenito, Fiscal Regional Metropolitana Nº 1, Santiago-Centro, como segunda Fiscal Nacional subrogante durante la ausencia o impedimento del primer subrogante don Alberto Ayala Gutiérrez.
+2º Desígnase en forma permanente, a don Jorge Abbott Charme, Fiscal Regional de la V Región de Valparaíso, como tercer Fiscal Nacional subrogante durante la ausencia o impedimento de la segunda subrogante doña Sonia Rojas Valdebenito.
+3º Compleméntase a contar de esta fecha, y en la forma dispuesta anteriormente, la resolución FN Nº 334, de fecha 18 de noviembre de 2002, que establece la subrogación del Fiscal Nacional.
