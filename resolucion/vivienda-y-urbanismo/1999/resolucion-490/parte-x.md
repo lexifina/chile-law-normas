@@ -1,0 +1,4 @@
+1.- Fíjase en 7,5% anual la tasa de interés mínima de carátula de las letras de créditos que se emitan para financiar los préstamos que se otorguen a beneficiarios de los Sistemas de Subsidio Habitacional a que se refiere el considerando a) de la presente resolución.
+2.- El interés máximo que se podrá cobrar a los deudores no podrá ser superior a la tasa de interés máxima convencional para operaciones reajustables en moneda nacional, vigente a la fecha de otorgamiento de la escritura o préstamo, que determine la Superintendencia de Bancos e Instituciones Financieras.
+3.- La tasa de interés anual que se fija en el número 1º precedente, regirá a contar del 1º al 31 de octubre de 1999.
+4.- A objeto de no paralizar las actividades correspondientes al otorgamiento de créditos complementarios, la tasa que se fija en la presente resolución comenzará a regir a contar de la fecha de su publicación en el Diario Oficial.
