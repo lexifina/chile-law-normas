@@ -1,0 +1,2 @@
+Artículo Unico: Introdúcese la siguiente modificación al Decreto No. 313 de 20 de Febrero de 1988, de Interior, mediante el cual se autoriza la circulación de vehículos en los términos que señala:
+En la letra B) se reemplaza el encabezamiento de "Dirección Regional IV y V Regiones", por el de "Dirección Regional Puerto Montt, Oficina Punta Arenas", por haber sido trasladado a esta última ciudad el vehículo que ahí se identificaba.
