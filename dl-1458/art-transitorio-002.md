@@ -1,0 +1,1 @@
+Artículo 2°.- Los funcionarios de las Plantas a que se refiere este decreto ley se regirán por las normas del decreto con fuerza de ley número 338, de 1960, y el Consejo de Estado estará incluido entre las entidades enumeradas en el artículo primero del decreto ley N° 249, de 1973.
