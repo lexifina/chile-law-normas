@@ -1,0 +1,1 @@
+Art. 9°. Facúltase al Consejo Provisorio de la Caja de Previsión Social de los Comerciantes, Pequeños Industriales, Transportistas e Independientes para que ejerzan las funciones a que se refiere el artículo 33 de esta ley, hasta la constitución del Primer Consejo Directivo.

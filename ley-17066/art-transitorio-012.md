@@ -1,0 +1,1 @@
+Art. 12. Los afiliados al régimen de previsión establecido en la presente ley, dispondrán de un plazo de tres meses, contado desde la fecha de vigencia de esta ley, para declarar la renta sobre la cual van a hacer imposiciones bajo el apercibimiento del artículo 46.
