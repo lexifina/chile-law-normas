@@ -48,7 +48,9 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Informe de riesgos": documento técnico elaborado por profesionales especialistas, cuyo objetivo es constatar y advertir posibles riesgos yacentes sobre o bajo el terreno o provenientes de áreas colindantes.
 "Línea de edificación": la señalada en el instrumento de planificación territorial, a partir de la cual se podrá levantar la edificación en un predio.
 "Línea oficial": la indicada en el plano del instrumento de planificación territorial, como deslinde entre propiedades particulares y bienes de uso público o entre bienes de uso público.
+"Lote": superficie de terreno continua resultante del proceso de subdivisión del suelo o de la fusión de dos o más lotes.
 "Maestranza": local industrial destinado a mantener, transformar, rehacer o construir cualquier clase de maquinaria, sea móvil, semifija o estacionaria, para transporte u otro fin.
+"Manzana": predio o conjunto de predios rodeados de bienes nacionales de uso público.
 "Mediana": isla continua, realzada altimétricamente mediante soleras, que separa flujos vehiculares.
 "Muro cortafuego": el construido con estabilidad estructural, que cumple con el tiempo mínimo de resistencia al fuego señalado para él en la tabla del artículo 4.3.3. de esta Ordenanza, y que separa totalmente dos partes de un mismo edificio o dos edificios contiguos.
 "Muro de separación": el que divide un predio o un edificio de un mismo dueño.

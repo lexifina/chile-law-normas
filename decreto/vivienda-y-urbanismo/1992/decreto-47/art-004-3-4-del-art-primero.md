@@ -50,23 +50,6 @@ hasta 250 d c c b b a
 sobre 500 b b a a a a
 Docentes sobre 250 y hasta 500 c c b b a a
 hasta 250 d c c b b a
-TABLA 3
-DESTINO DEL DENSIDAD DE CARGA NUMERO DE PISOS
-EDIFICIO COMBUSTIBLE (MJ/m²) 1 2 3 4 5
-o más
-Bodegas y sobre 8.000 b b a a a
-Supermercados sobre 4.000 y hasta 8.000 c b b a a
-sobre 2.000 y hasta 4.000 d c c b a
-hasta 2.000 d d c b a
-Expendio de sobre 8.000 a a a a a
-Combustibles sobre 4.000 y hasta 8.000 b a a a a
-Lubricantes sobre 2.000 y hasta 4.000 c b b a a
-y solventes hasta 2.000 d c b a a
-Industrial sobre 8.000 a a a a a
-sobre 4.000 y hasta 8.000 b b a a a
-sobre 2.000 y hasta 4.000 c b b a a
-sobre 1.000 y hasta 2.000 d c b b a
-hasta 1.000 d d c b a
 1MJ/m2= 238.85 k cal/m2
 1 MJ= 0.06 kg madera equivalente de 4.000 k cal/kg
 En el caso de edificios habitacionales, la cifra indicada como superficie edificada en la tabla 1, que sirve como límite de clasificación, no contabiliza los espacios comunes de los edificios y corresponde al promedio aritmético de las superficies de todas las unidades.
