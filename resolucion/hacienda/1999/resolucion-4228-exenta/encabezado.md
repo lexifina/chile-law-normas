@@ -1,0 +1,9 @@
+ESTABLECE PROCEDIMIENTO QUE DEBERA SEGUIRSE EN EL CASO DE PRESENTACION DE SOLICITUDES PARA LLEVAR CONTABILIDAD EN HOJAS SUELTAS
+(Resolución)
+Núm. 4.228 exenta.- Santiago, 24 de junio de 1999.- Vistos: Las facultades contempladas en el inciso tercero del Código Tributario; en los artículos 1 y 7 del D.F.L. Nº 7, de 1980, del Ministerio de Hacienda, que contiene la Ley Orgánica del Servicio de Impuestos Internos, y las facultades que me confiere el Nº 1 letra A del artículo 6º del Código Tributario y
+Considerando:
+1º Que el artículo 16 del Código Tributario establece que, en los casos que la ley exija llevar contabilidad, los contribuyentes deberán ajustar los sistemas de ésta y los de confección de inventarios a prácticas contables adecuadas, que reflejen claramente el movimiento y resultado de sus negocios.
+2º Que el artículo 17 del Código Tributario señala que el Director Regional podrá autorizar la sustitución de los libros de contabilidad por hojas sueltas, escritas a mano o en otra forma, consultando las garantías necesarias para el resguardo de los intereses fiscales.
+3º Que el inciso tercero del artículo 17, citado en el párrafo anterior, faculta al Director del Servicio para dictar las medidas de control que estime convenientes en el caso de sustitución de los libros de contabilidad por hojas sueltas.
+4º Que los avances tecnológicos en materia informática y el desarrollo experimentado por las comunicaciones hacen necesario actualizar las instrucciones vigentes y adecuarlas a los medios utilizados por los contribuyentes para llevar sus registros contables, a la forma en que envían y reciben información tributaria y a la manera en que deben presentar las declaraciones de impuestos, de modo que se compadezcan con los medios tecnológicos que se autorizan para llevar la contabilidad.
+R e s u e l v o:
