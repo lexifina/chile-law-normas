@@ -1,0 +1,3 @@
+1.o Reemplázase en el art. 88 del decreto N.o 1,584, de 30 de Abril de 1934, reglamentario del decreto CFL. N.o 34, de 12 de Marzo de 1931, las palabras "alcalde de mar", por las de "administrador de caleta pesqueras".
+2.o Agrégase al citado art. 88 del decreto N.o 1,584, de 30 de Abril de 1934, el siguiente inciso:
+"Los administradores de caletas pesqueras estarán encargados de la vigilancia y fiscalización del cumplimiento de las disposiciones legales y reglamentarias sobre pesca y deberán informar regularmente a la Dirección respecto al desarrollo de sus funciones y proporcionar las estadísticas de desembarque y precio de productos marítimos".
