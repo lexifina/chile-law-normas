@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Ricardo Lagos Escobar, Ministro de Educación.- Raúl Allard Neumann, Subsecretario de Educación.
