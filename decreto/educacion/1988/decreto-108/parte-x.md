@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período legal de dos años, la designación de doña María Luisa Ibáñez Langlois, como representante del Ministerio de Educación Pública ante el H. Consejo de Calificación Cinematográfica.
