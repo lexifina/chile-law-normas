@@ -1,0 +1,1 @@
+Designase, a contar del 8 de marzo de 1989, como miembro integrante y Presidente de la Comisión Asesora creada por el Decreto Exento de Justicia N° 17, de fecha 2 de febrero de 1989, al Ministro de la Excma. Corte Suprema, don Enrique Zurita Camps, en reemplazo de don Hernán Cereceda Bravo.
