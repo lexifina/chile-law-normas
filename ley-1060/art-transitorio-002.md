@@ -1,0 +1,1 @@
+ART. 2.° El Presidente de la República dictará dentro de un año, contado desde la promulgacion de esta lei, todos los reglamentos que fuere menester. Estos reglamentos no podrán modificarse antes de dos años de vijencia.
