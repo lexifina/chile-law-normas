@@ -1,0 +1,2 @@
+1. Desígnase en la vacante generada en el Consejo Superior de Ciencia del Fondo Nacional de Desarrollo Científico y Tecnológico -FONDECYT-, al Sr. Felipe Alliende González, R.U.T. Nº2.128.593-5, a contar desde el 29 de Julio del presente año hasta el 09 de Abril de 1994.
+2. Declárase que el Sr. Alliende, de acuerdo al artículo 4to. del DFL Nº33 (EDUC) de 1981, cumplirá funciones durante el período no cumplido por el ex-miembro del Consejo Superior de Ciencia, Sr. José Joaquín Brunner Ried.
