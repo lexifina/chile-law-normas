@@ -1,0 +1,9 @@
+Artículo Unico.- Modifícase el "Capítulo IX Locales Escolares", del Título II de la Primera Parte de la Ordenanza General de Construcciones y Urbanización, en la siguiente forma:
+1. Reemplázase el inciso primero del artículo 114, por el siguiente:
+"Los edificios y construcciones a que se refiere el presente capítulo se calificarán como Locales Escolares cuando se construyan o habiliten con el objeto de desarrollar un proceso de enseñanza - aprendizaje correspondiente a los niveles Parvulario, General Básico, Medio, Superior o Educación de Adultos, sea o no en calidad de Cooperador de la Función Educacional del Estado. El nivel Parvulario comprenderá Sala Cuna y Jardín Infantil".
+2. Intercálase en el artículo 117, a continuación de la tabla inserta en el inciso primero, el siguiente inciso: "En los locales de Educación Superior y de Adultos se autorizará, como complemento, el uso de sistemas mecánicos de ventilación e iluminación artificial, cuando los niveles mínimos establecidos no se logren con ventilación e iluminación natural".
+3. Reemplázase en la tabla contenida en el inciso primero del artículo 118, el nivel "Superior", por "Superior y Educación de Adultos".
+4. Sustitúyese en el inciso primero del artículo 119, la palabra "superior", por la expresión "superior y educación de adultos".
+5. Reemplázase el epígrafe del número 2. del artículo 120, por el siguiente: "2. Niveles General Básico, Medio, Superior y Educación de Adultos:".
+6. Sustitúyese en la frase final del último inciso del número 2. del artículo 120 la palabra "superior", por la expresión "superior y educación de adultos".
+7. Sustitúyese en las tablas contenidas en el inciso primero del artículo 121 y en el inciso segundo del artículo 125, la palabra "Superior", por la expresión "Superior, Educación de Adultos".
