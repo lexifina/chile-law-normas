@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 14, DE 1983
+Núm. 10.- Santiago, 09 de Enero de 1985.- Vistos: Lo acordado por las Autoridades Marítimas Competentes de la República de Chile y de la República Federativa del Brasil, en la Cuarta Reunión de Consulta celebrada en Río de Janeiro, entre los días 10 al 21 de Diciembre de 1984; lo establecido en los artículos XXVI inciso 2° y XXVII del Convenio de Transporte Marítimo, suscrito entre ambos países, el día 25 de Abril de 1974 en Brasilia, aprobado por DL N° 617, de 19 de Agosto de 1974 y promulgado por DS N° 676, publicado en el Diario Oficial con fecha 18 de Diciembre de 1974 y lo dispuesto en el artículo 32, N° 8 de la Constitución Política de la República,
+Decreto:
