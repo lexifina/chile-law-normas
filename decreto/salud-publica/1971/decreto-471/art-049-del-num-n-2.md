@@ -1,0 +1,1 @@
+Artículo 49º.- Los productos farmacéuticos que fabrique o envase un Laboratorio de Producción Químico-Farmacéutico deberán ser individualizados mediante una clave que se reproducirá en sus etiquetas y estuches o envoltorios externos.

@@ -1,0 +1,1 @@
+Artículo 35º.- Los productos farmacéuticos deberán ceñirse en cuanto a envase y rotulación a las normas contenidas en el presente párrafo, sin perjuicio de las especiales que rijan para aquéllos contenidos en el Formulario Nacional de Medicamentos.
