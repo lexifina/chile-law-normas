@@ -1,0 +1,1 @@
+1º.- Derógase la resolución Nº 397 del 4 de agosto de 1997 de este Ministerio publicada en el Diario Oficial del 25 de agosto de 1997 que declara Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción al Laboratorio Geolaben's Ltda., con domicilio en Los Copihues Nº 5748, comuna de Lo Prado, de la ciudad de Santiago.
