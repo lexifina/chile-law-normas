@@ -1,0 +1,1 @@
+Artículo transitorio. La presunción de falta de responsabilidad a que se hace referencia en el artículo 2.o de la presente ley entrará en vigencia un año después de establecido el servicio de dispositivos automáticos de señalización para cada cruce.
