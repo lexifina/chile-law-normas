@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a doña Teresa Barrueto, hija del capitan de la independencia don Bernardo Barrueto, el goce de la pension correspondiente al empleo de capitan, de la que disfrutará con arreglo a la lei de montepío militar.
