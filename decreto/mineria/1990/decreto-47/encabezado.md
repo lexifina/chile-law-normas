@@ -1,0 +1,4 @@
+CONCEDE PERMISO PARA EJECUTAR LABORES MINERAS EN LA COVADERA QUE SEÑALA
+Santiago, 19 de Marzo de 1990.- Hoy se decretó lo que sigue:
+Núm.47.- Visto: La solicitud presentada por don Roberto Valdés Rodríguez, para que se permita ejecutar labores mineras en la covadera cubierta por la pertenencia minera denominada "Marea Uno", ubicada en Tocopilla, II Región, la que manifestó conjuntamente con don Mario Villarroel Gajardo; lo informado por el Ministerio de Agricultura mediante oficio No. 91 de 05 de marzo de 1990, lo dispuesto en el No. 6 del Artículo 17 del Código de Minería y en el Artículo 6° del Reglamento del mismo Código, en la letra e) del Artículo 3° del Decreto con Fuerza de Ley No. RRA No. 25 de 1963, modificado por el Decreto Ley No. 3.557 y la facultad que me concede el No. 8 del Artículo 32 de la Constitución Política de la República,
+Decreto:
