@@ -1,0 +1,2 @@
+Artículo 11°: Los Ministerios y Servicios ejercerán con especial énfasis sus facultades ambientales, en el ámbito de sus respectivas competencias legales. Además, serán responsables del control y fiscalización de los efectos ambientales de sus decisiones y proyectos.
+Los acuerdos u opciones alternativos de efecto supraministerial, se elevarán al Presidente de la República a través del Comité de Ministros, para que adopte las resoluciones que sean pertinentes; en tanto, los Ministerios y Servicios se harán cargo de las actividades que sean de su exclusiva competencia.

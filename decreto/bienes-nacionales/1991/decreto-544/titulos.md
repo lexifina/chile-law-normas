@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese el texto del D.S. N° 240, de 5 de Junio de 1990, del Ministerio de Bienes Nacionales, publicado en el "Diario Oficial" de fecha 8 de Septiembre de 1990, que crea la Comisión Nacional del Medio Ambiente por el siguiente:
