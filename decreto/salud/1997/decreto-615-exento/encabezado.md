@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE LAS QUE INDICA
+Núm. 615 exento.- Santiago, 21 de marzo de 1997.- Visto: lo solicitado por el Instituto Nacional de Normalización en su Oficio Nº 12.464-300 de 8 de enero de 1997; lo informado por el Jefe de la División de Salud Ambiental, a través de su memorándum Nº 4B/61, de 3 de febrero de 1997; lo establecido en el artículo 1º Nº 30 del Decreto Nº 654, de 1994, del Ministerio del Interior; en la Resolución Nº 55, de 1992, de la Contraloría General de la República; y las facultades que me confieren los artículos 4º y 6º del Decreto Ley Nº 2.763, de 1979 y teniendo presente lo dispuesto en los artículos 24 y 32 Nº 8 de la Constitución Política de la República
+D e c r e t o:
