@@ -1,0 +1,1 @@
+Artículo 3º.- Los actuales empleados y obreros de la Comisión de Cambios Internacionales pasarán a formar parte del personal del Banco Central de Chile, conservando sus remuneraciones y su calidad jurídica, y seguirán afectos al mismo régimen previsional a que se encuentran afiliados.
