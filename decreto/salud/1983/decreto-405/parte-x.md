@@ -149,56 +149,132 @@ tetrahidroori
 pavina
 Las sales de las sustancias enumeradas en esta Lista.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE".
-DROGAS: LISTA IV
-ELIMINADA
-ACECARBROMAL N-acetil-N- bromodietilacetil-urea
-BENZ0FETAMINA N-bencil-N,alfa-dimetifenetilamina
-BROMISOVAL alfa-bromo-beta-dimetil-
-propanoilurea
-BUTALLYLONAL Acido 5(2-bromoalil)-5-sec-butil
-barbitúrico
-BUTETAL
-(Butobarbitona) ácido 5-butil-5-etil-barbitúrico
-CARBROMAL N(-alfa-bromo-alfa-etil-butiril-
-urea)
-CLOBENZOREX (+)-N-(O-clorobenzil)-alfa-
-metilfenetilamina
-CLORALODOL 2-metil 4-(2,2,2-tricloro-1-
-hidroxietoxi) 2-pentanol
-CLORALOSA 1,2-o (2,2,2-tricloro etilideno)-
-alfa- D glucofuranosa
-CLORFENTERMINA 1-(p-clorofenil)-2 metil-2-
-aminopropano
+Drogas: Lista IV
+ACECARBROMAL N-acetil-N-bromodietilacetil-urea
+ALPRAZOLAM 8-cloro-1-metil-6-fenil-4H-s-triazolo[4,3-a]
+[1,4] benzodiacepina
+BENZFETAMINA N-bencil-N, à-dimetilfenetilamina
+BROMAZEPAM 7-bromo-1,3-dihidro-5-(2-piridil)-2H-1,4-
+benzodiacepin-2-ona
+BROMISOVAL à-bromo-á-dimetil-propanoilurea
+BUTALLYLONAL Acido 5(2-bromoalil)-5-sec-butil barbitúrico
+BUTOBARBITAL ácido 5-butil-5-etilbarbitúrico
+CAMAZEPAM 7-cloro-1,3-dihidro-3-hidroxi-1-metil-5-
+fenil-2H-1,4-benzodiacepin-2-ona
+dimetilcarbamato (éster)
+CARBROMAL N(-à-bromo-à-etil-butiril-urea)
+CLOBAZAM 7-cloro-1-metil-5-fenil-1H-1,5-
+benzodiacepin-2,4(3H,5H)-diona
+CLOBENZOREX (+)-N-(O-clorobenzil)-à-metilfenetilamina
+CONAZEPAM 5-(o-clorofenil)-1,3-dihidro-7-nitro-2H-1,4-
+benzodiacepin-2-ona
+CLORALODOL 2-metil 4- (2,2,2-tricloro-1-hidroxietoxi)
+2-pentanol
+CLORALOSA 1,2-o (2,2,2-tricloro etilideno)-à- D
+glucofuranosa
+CLORAZEPATO 7-cloro-2,3-dihidro-2-oxo-5-fenil-1H-1,4-
+benzodiacepin-3-ácido carboxílico
+CLORDIAZEPOXIDO 7-cloro-2-(metilamino)-5-fenil-3H-1,4-
+benzodiacepin-4-óxido
+CLORFENTERMINA 1-(p-clorofenil)-2 metil-2-aminopropano
+CLOTIAZEPAM 5-(o-clorofenil)-7-etil-1,3-dihidro-1-metil-
+2H-tieno[2,3-e]-1,4-diacepin-2-ona
+CLOXAZOLAM 10-cloro-11b-(o-clorofenil)-2,3,7,11b-
+tetrahidrooxazolo[3,2d][1,4]benzodiacepin-
+6(5H)-ona
+DELORAZEPAM 7-cloro-5-(o-clorofenil)-1,3-dihidro-2H-1,4-
+benzodiacepin-2-ona
 DEXTROMETORFANO (+) 3-metoxi-N-metil-morfinano
+DIAZEPAM 7-cloro-1,3-dihidro-1-metil-5-fenil-2H-1,4-
+benzodiacepin-2-ona
+ESTAZOLAM 8-cloro-6-fenil-4H-s-triazolo[4,3-a][1,4]
+benzodiacepina
 ETCLORVINOL 1-cloro-3-etil-1-penteno-4-in-3-ol
-ETINAMATO 1-Carbamato de etinilciclohexanol
+ETILANFETAMINA N-etil-à-metilfenetilamina
+ETINAMATO 1-carbamato de etinilciclohexanol
+FENCANFAMINA N-etil-3-fenil-2-norbornanamina
 FENILETINILCARBINOL
-CARBAMATO Etil-bencil-carbamato
-HEPTABARBO Acido 5-ciclo-hep-1-enil-5-etil-
-barbitúrico
+CARBAMATO Etinil-bencil-carbamato
+FLUDIAZEPAM 7-cloro-5-(o-fluorofenil)-1,3-dihidro-1-
+metil-2H-1,4-benzodiacepin-2-ona
+FLUNITRAZEPAM 5-(o-fluorofenil)-1,3-dihidro-1-
+metil-7-nitro-2H-
+1,4-benzodiacepin-2-ona
+FLURAZEPAM 7-cloro-1-[2-(dietilamino)etil]-
+5-(o-fluorofenil)-
+1,3-dihidro-2H-1,4-benzodiacepin-2-ona
+HALAZEPAM 7-cloro-1,3-dihidro-5-fenil-1-(2,2,2-
+trifluoroetil)-2H-1,4-benzodiacepin-2-ona
+HALOXAZOLAM 10-bromo-11b-(o-fluorofenil)-2,3,7,11b-
+tetrahidrooxazolo[3,2-d][1,4]benzodiacepin-
+6(5H)-ona
+HEPTABARBO Acido 5-ciclo-hep-1-enil-5-etil-barbitúrico
 HIDRATO DE CLORAL 2-2-2-tricloroetano 1-1-diol
-ELIMINADO
+KETAZOLAM 11-cloro-8,12b-dihidro-2,8-dimetil
+-12b-fenil-4H-[1,3]-oxazino-
+[3,2-d][1,4]benzodiacepin-
+4,7(6H)-diona
+LOFLAZEPATO DE
+ETILO etil 7-cloro-5-(o-fluorofenil)-
+2,3-dihidro-2-oxo-1H-1,4-
+benzodiacepin-3-carboxilato
+LOPRAZOLAM 6-(o-clorofenil)-2,4-dihidro-2-
+[(4-metil-1-piperacinil)
+metileno]-8-nitro-1H-
+imidazo[1,2- a][1,4]
+benzodiacepin-1-ona
+LORAZEPAM 7-cloro-5-(o-clorofenil)-
+1,3-dihidro-3-hidroxi-2H-
+1,4-benzodiacepin-2-ona
+LORMETAZEPAM 7-cloro-5-(o-clorofenil)-
+1,3-dihidro-3-hidroxi-1-
+metil-2H-1,4-benzodiacepin-2-ona
+MEDAZEPAM 7-cloro-2,3-dihidro-1-metil-5-fenil-1H-1,4-
+benzodiacepina
+MEFENOREX N-(3-cloropropil)-à-metil-fenetilamina
 METILPENTINOL 3-metil-1-pentil-3-ol
-METIPRILONA 3,3-dietil-5-metil-2,4-piperidino-
-diona
-PEMOLINA 2-amino-5-fenil-oxazolina-4-ona
-PIPRADROL alfa, alfa-difenil-2-
-piperidinametanol
+METIPRILONA 3,3-dietil-5-metil-2,4-piperidino-diona
+MIDAZOLAM 8-cloro-6-(o-fluorofenil)-1-
+metil-4H-imidazo[1,5-
+a][1,4]benzodiacepina
+N-ETILANFETAMINA dl-N, etil-alfa-metilfeniletilamina
+NIMETAZEPAM 1,3-dihidro-1-metil-7-
+nitro-5-fenil-2H-1,4-
+benzodiacepin-2-ona
+NITRAZEPAM 1,3-dihidro-7-nitro-5-fenil-
+2H-1,4-benzodiacepin-2-ona
+NORDAZEPAM 7-cloro-1,3-dihidro-5-fenil-
+2H-1,4-benzodiacepin-2-
+ona
+OXAZEPAM 7-cloro-1,3-dihidro-3-
+hidroxi-5-fenil-2H-1,4-
+benzodiacepin-2-ona
+OXAZOLAM 10-cloro-2,3,7,11b-tetrahidro-
+2-metil-11b-feniloxazolo
+[3,2-d][1,4]benzodiacepin-
+6(5H)-ona
+PEMOLINA 2-amino-5-fenil-2-oxazolina-4-ona
+PINAZEPAM 7-cloro-1,3-dihidro-5-fenil-
+1-(2-propinil)-2H-1,4-
+benzodiacepin-2-ona
+PIPRADROL à,à-difenil-2-piperidinametanol
+PIROVALERONA 4'-metil-2-(1-pirrolidinil)valerofenona
+PRAZEPAM 7-cloro-1-(ciclopropilmetil)-
+1,3-dihidro-5-fenil-
+2H-1,4-benzodiacepin-2-ona
+PROPILHEXEDRINA N,à-dimetilciclohexanoctilamina
 PROBARBITAL Acido 5 etil-5-isopropil-barbitúrico
+PROLINTANO 1 fenil-2-pirrolidilpentano
+TEMAZEPAM 7-cloro-1,3-dihidro-3-
+hidroxi-1-metil-5-fenil-2H-
+1,4-benzodiacepin-2-ona
+TETRAZEPAM 7-cloro-5-(1-ciclohexen-1-
+il)-1,3-dihidro-1-metil-
+2h-1,4-benzodiacepin-2-ona
 TRANILCIPROMINA 2 fenil ciclopropanamina
-PROLINTANO N - : dl - Netil - alfa -
-metilfeniletilamina
-FENCANFAMINA: dl - N - etil - 3 - fenilbiciclo -
-(2,2,1)-heptan - 2 - amina
-MEFENOREX: dl - N - (3 - cloropropil) -
-alfa - metiifenetilamina
-PROPILHEXEDRINA: dl - l - ciclohexil - 2 -
-metilaminopropano
-PIROVALERONA: dl - 1 - (4 - metilfenil)
-- 2 - (1 - pirrolidinil)
-- 1 - pentatona
-VINILBITAL ácido 5-(1-meti
-lbutil)-5-vinilbar
-bitúrico.
+TRIAZOLAM 8-cloro-6-(o-clorofenil)-
+1-metil-4H-s-triazolo[4,3-
+a][1,4]benzodiacepina
+VINILBITAL ácido 5-(1-metilbutil)-5-vinil-barbitúrico
 Las sales de las sustancias enumeradas en esta lista.
 La condición de venta de los productos farmacéuticos que contengan estas drogas y sus sales es mediante "RECETA MEDICA RETENIDA".
