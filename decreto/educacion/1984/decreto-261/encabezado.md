@@ -1,0 +1,3 @@
+DECLARA MONUMENTO HISTORICO LA CASA DE LO MATTA Y LOS TERRENOS ADYACENTES, UBICADOS EN LA COMUNA DE LAS CONDES, REGION METROPOLITANA
+Núm. 261.- Santiago, 4 de Mayo de 1984.- Considerando: Que la Casa de Lo Matta es un valioso exponente de la arquitectura rural del siglo XVIII, constituyendo un ejemplo de lo que eran las casas patronales típicas de la zona central chilena, y Visto: Lo dispuesto en la Ley Nº 17.288, de 1970; acuerdo de sesión de 4 de Abril de 1984 del Consejo de Monumentos Nacionales y lo señalado en el artículo 32, Nº 8 de la Constitución Política de la República de Chile,
+Decreto:
