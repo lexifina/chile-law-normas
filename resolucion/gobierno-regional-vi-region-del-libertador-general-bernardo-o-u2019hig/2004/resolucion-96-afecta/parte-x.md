@@ -1,0 +1,4 @@
+1. Téngase por aprobada la Modificación del Plan Regulador Comunal de Pichilemu, Localidades de Pichilemu y Cahuil.
+2. Promúlgase y llévese a efecto la Modificación del Plan Regulador Comunal de Pichilemu, Localidades de Pichilemu y Cahuil.
+3. Remítase la Ordenanza Local y Ordenanza Especial Patrimonial de la Modificación del Plan Regulador Comunal de Pichilemu, localidades de Pichilemu y Cahuil, y la resolución aprobatoria del Gobierno Regional para su publicación en el Diario Oficial.
+Una copia oficial de dichos documentos será archivada en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; en la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de O'Higgins, en el Conservador de Bienes Raíces correspondiente y en la Ilustre Municipalidad de Pichilemu.
