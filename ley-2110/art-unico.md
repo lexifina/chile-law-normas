@@ -1,0 +1,1 @@
+"Artículo único.- Se concede, por gracia, a doña Felicinda i doña Isabel Garreton una pension de cuarenta i cinco pesos ($ 45) mensuales, de que gozarán conjuntamente i con arreglo a la lei de montepío militar".
