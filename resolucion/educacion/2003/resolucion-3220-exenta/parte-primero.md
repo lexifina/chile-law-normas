@@ -1,0 +1,1 @@
+Artículo primero: Integra, a contar de esta fecha, el Consejo de Calificación Cinematográfica a don Ricardo Bernabé Candia Cares (RUT Nº 7.436.191-9) en representación de la Asociación Gremial Colegio de Profesores de Chile, en reemplazo de doña María Loreto Muñoz Villa, por el tiempo que faltare para completar el período de cuatro años para el cual fue designada la renunciada.
