@@ -1,0 +1,9 @@
+MODIFICA Y AMPLIA TRAZADO DE GASODUCTO NOR ANDINO S.A.,
+DEFINIDO A TRAVES DEL D.S. Nº 95, DE 1998, DE ECONOMIA,
+EN LAS ZONAS DE COLOSO Y TOCOPILLA, EN LA SEGUNDA
+REGION
+Núm. 454.- Santiago, 25 de agosto de 1998.- Vistos: Lo dispuesto en el decreto con fuerza de ley Nº 323, de 1931, del Ministerio del Interior; en el decreto supremo Nº 263, de 1995, del Ministerio de Economía, Fomento y Reconstrucción, ''Reglamento sobre Concesiones Provisionales y Definitivas para la Distribución y el Transporte de Gas''; en el Acuerdo de Complementación Económica Nº 16, suscrito entre los gobiernos de las Repúblicas de Chile y Argentina, con fecha 2 de agosto de 1991; en el Protocolo sustitutivo del Protocolo Nº 2, promulgado a través del decreto supremo Nº 1.183, de 1995, del Ministerio de Relaciones Exteriores, en virtud del cual se establecen las normas que regulan la interconexión gasífera y el suministro de gas natural entre ambos países; en el decreto supremo Nº 254, del Ministerio de Economía, Fomento y Reconstrucción ''Reglamento de Seguridad para el Transporte y Distribución de Gas Natural''; los oficios Nºs. 04045 y 04046, ambos de 1998, de la Superintendencia de Electricidad y Combustibles; y en la resolución Nº 520, de 1996, de la Contraloría General de la República;
+Considerando:
+1.- Que el decreto supremo Nº 95, de 1998, de este Ministerio, otorgó a Gasoducto Nor Andino S.A., concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta Paso de Jama-Tocopilla, Mejillones y La Negra, en la Segunda Región.
+2.- Que Gasoducto Nor Andino S.A., con fecha 31 de abril de 1998, presentó a la Superintendencia de Electricidad y Combustibles una solicitud para modificar y ampliar el trazado del gasoducto de transporte de gas natural en las zonas de Tocopilla y Coloso, en la Segunda Región.
+D e c r e t o:
