@@ -1,0 +1,2 @@
+Artículos Transitorios {ARTS. 1-2}
+Artículo 1°: Para los efectos de la presente Ordenanza para el año 1996, la Municipalidad a través de los departamentos respectivos, remitirá a los usuarios las boletas de la 3a y 4a cuota de pago hasta el 10 de octubre y 10 de diciembre respectivamente, las que corresponden al derecho de aseo del segundo semestre 1996. Por única vez se deja exento de pago la 1a y 2a cuota correspondiente al servicio de aseo 1° semestre 1996.
