@@ -1,0 +1,1 @@
+Y por cuanto la mencionada Convención ha sido ratificada por mí, previa aprobación del Congreso Nacional, y la ratificación ha sido depositada en la Secretaría de las Naciones Unidas en Lake Success. Nueva York, el día quince de Octubre de mil novecientos cuarenta y ocho,
