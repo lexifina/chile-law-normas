@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Amigos de la Música de Isla de Maipo", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de julio de 1998, 10 de marzo de 1999 y 30 de abril de 2001, todas otorgadas ante el Notario Público de Santiago, don Raúl Undurraga Laso.
