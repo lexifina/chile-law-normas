@@ -1,0 +1,2 @@
+1°.- Desígnase al Dr. Galvarino Arnaldo Pérez Gómez, Médico grado 6° E.U.S. contratado del Ministerio de Salud, como Secretario Regional Ministerial subrogante de la Región Metropolitana, en ausencia o impedimento del titular.
+2°.- El Secretario Regional Ministerial subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha de esta resolución, sin esperar su total tramitación.
