@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la cantidad de diez mil pesos oro en auxiliar a los ciudadanos chilenos damnificados con motivo de la reciente inundacion ocurrida en Mendoza.
