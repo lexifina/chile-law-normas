@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Agrícola de Beneficencia Emilio Trivelli Franzolini", el que podrá abreviarse por "Fundación Emilio Trivelli Franzolini", con domicilio en la provincia de San Felipe, de Aconcagua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación en los términos de que dan testimonio las escrituras públicas de fechas 24 de Mayo de 1984 y 28 de junio de 1985, otorgadas ante los Notarios Públicos de San Felipe, don Luis Enrique Fischer Y var y don Jaime Polloni Contardo, respectivamente.
+3.- La fundación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
