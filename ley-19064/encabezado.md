@@ -1,0 +1,2 @@
+ACOGE A LAS NORMAS DE LA LEY N° 6.071, SOBRE PROPIEDAD HORIZONTAL, LAS EDIFICACIONES EXISTENTES EN FERIAS, VEGAS, MERCADOS Y MATADEROS QUE INDICA Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
