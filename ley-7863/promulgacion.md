@@ -1,0 +1,2 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a fecto como ley de la República.
+Santiago, doce de Septiembre de mil novecientos cuarenta y cuatro.- JUAN ANTONIO RIOS M.-O. Vial.
