@@ -1,0 +1,1 @@
+1.- Nómbrase a don Félix Antonio Dillems Hill, como Alcalde Titular, Grado No. 6, de la I. Municipalidad de Natales, a contar del 26 octubre de 1989.2.- La persona designada, deberá asumir de inmediato sus funciones, por razones impostergables de buen servicio.
