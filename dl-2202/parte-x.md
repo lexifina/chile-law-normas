@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo para la Supresión de Visas de Turismo entre los Gobiernos de la República de Chile y de la República Socialista de Yugoeslavia, concertado en Santiago por medio de notas reversales el 16 de Mayo de 1973.
