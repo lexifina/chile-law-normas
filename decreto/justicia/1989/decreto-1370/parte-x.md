@@ -1,0 +1,1 @@
+Declárase disuelta y cancélase la personalidad jurídica de la denominada "Asociación de Obreros Municipales de La Reina, concedida por Decreto Supremo de Justicia No. 719, de 10 de mayo de 1971, y domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
