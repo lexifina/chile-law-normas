@@ -1,0 +1,1 @@
+Artículo 3º.- Autorízase al Presidente de la República para dictar el texto refundido de las disposiciones de la ley Nº 7.758 con las enmiendas que se introducen en la presente, el cual llevará número de ley.".
