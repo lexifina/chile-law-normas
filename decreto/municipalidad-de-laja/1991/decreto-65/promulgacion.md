@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República, dése copia al Juzgado de Policía Local de Laja, a la Subcomisaría de Carabineros de Laja y a los Departamentos Municipales.- Joel Rosales Guzmán, Alcalde.- Leslie Smith Clavería, Secretaria Municipal.
