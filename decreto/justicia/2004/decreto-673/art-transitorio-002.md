@@ -1,0 +1,1 @@
+Artículo 2º.- El Ministerio de Justicia pondrá a disposición del Servicio de Registro Civil e Identificación la nómina de las entidades religiosas que gozan de personalidad jurídica de derecho público, en conformidad a lo previsto en los artículos 23 y 24 de este reglamento.
