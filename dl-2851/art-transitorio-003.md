@@ -1,0 +1,1 @@
+Artículo 3º transitorio.- El mayor gasto que demande la aplicación de este decreto ley, en el presente año, se imputará a la provisión de fondos para creación de tribunales, contenida en el Presupuesto de la Nación.
