@@ -1,0 +1,4 @@
+Artículo primero.- Apruébanse las modificaciones en los Artículos l° y 3° de los estatutos de las Juntas de Vecinos que indica;
+- "Villa Los Copihues", Unidad Vecinal No. 3, Comuna de Lo Prado (ex- "Villa Los Copihues y La Africana", Unidad Vecinal 51, comuna de Pudahuel) aprobado por Decreto Supremo de Interior 937 de 23 de Julio de 1982, Diario Oficial 31.357 de 1982, Expediente 3871/82, Región Metropolitana.
+- "Villa General Bernardo O'Higgins", Unidad Vecinal No. 17, Comuna de Lo Prado (ex-Unidad Vecinal No. 54, Comuna de Pudahuel), aprobado por Decreto Supremo de Interior 937 de 23.07.82, Diario Oficial 31357, de 1982, Expediente 3866/82, Región Metropolitana.
+- "Marta Luisa Bombal", Unidad Vecinal No. 5, Comuna de Lo Prado (ex- "Villa Pudahuel Oriente", Unidad Vecinal No. 56, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 937 de 23 de Julio de 1982, Diario Oficial 31357, de 1982, Expediente 3869/82, Región Metropolitana.
