@@ -1,0 +1,2 @@
+1.- Delégase en los Secretarios Regionales Ministeriales de Agricultura la facultad de celebrar y aprobar convenios mandatos, completos e irrevocables, con los respectivos Gobiernos Regionales, aprobar bases administrativas, licitar, adjudicar y celebrar contratos para la ejecución de proyectos financiados con recursos del Fondo Nacional de Desarrollo Regional (FNDR).
+2.- Los actos administrativos que se efectúen en aplicación del número precedente deberán ser comunicados al Subsecretario de la cartera para su información y ajuste jurídico administrativo.
