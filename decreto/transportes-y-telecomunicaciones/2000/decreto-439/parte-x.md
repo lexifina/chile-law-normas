@@ -1,0 +1,1 @@
+1. Certifícase, por renuncia de su titular la extinción de la concesión de Servicio Público de Telefonía Móvil por Satélite 1600, otorgada por decreto supremo Nº483, de 1997 del Ministerio de Transportes y Telecomunicaciones a la empresa Iridium Chile S.A. RUT Nº96.759.700-7, con domicilio en calle Miraflores Nº222, piso 24, comuna de Santiago, Región Metropolitana.
