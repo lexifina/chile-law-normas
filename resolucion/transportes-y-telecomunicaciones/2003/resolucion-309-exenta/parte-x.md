@@ -1,0 +1,1 @@
+Derógase la resolución exenta Nº 60, de 22 de agosto de 1996, y sus modificaciones, salvo lo dispuesto en el numeral 2 de la resolución exenta Nº 223, de 2000, y numeral 2 de la resolución exenta Nº 105, de 2001, ambas de esta Secretaría Regional Ministerial, exigencias que mantienen su vigencia.
