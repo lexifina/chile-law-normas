@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a SGN Transportes S.A., Rol Unico Tributario 96.856.700-4, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de las rutas que se definen más adelante, en las comunas de Talcahuano, Coronel, Penco y Concepción, en la Octava Región.
