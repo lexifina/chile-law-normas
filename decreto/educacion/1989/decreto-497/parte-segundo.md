@@ -1,0 +1,1 @@
+Artículo segundo.- Nombra a contar de la misma fecha como Rector del Instituto Profesional de Osorno, a don Juan Carlos Uribe Barichivich, RUT No. 6.428.773-7, el que asumirá de inmediato sus funciones sin esperar la total tramitación del presente decreto.

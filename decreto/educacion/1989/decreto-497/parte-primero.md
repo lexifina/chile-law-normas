@@ -1,0 +1,1 @@
+Artículo primero.- Acepta a contar de la fecha del presente decreto la renuncia de don Dieter Guillermo Konow Hott al cargo de Rector del Instituto Profesional de Osorno en el cual fue designado, por decreto supremo de Educación No. 166, de 31 de Marzo de 1988.
