@@ -1,0 +1,2 @@
+1.- Declárase Oficial la VII Feria Internacional Forestal, Celulosa y Papel, EXPOCORMA'97, organizada por la Corporación Chilena de la Madera A.G., que se realizará en la ciudad de Concepción, del 12 al 16 de Noviembre de 1997, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
