@@ -1,0 +1,1 @@
+Artículo 2°.- Los vehículos tipo station wagons que a la fecha de vigencia del presente reglamento, estén en posesión del permiso de circulación correspondiente, podrán continuar prestando dichos servicios, siempre que cumplan con los requisitos establecidos en el artículo 20° del D.S. N° 100/82 y sus modificaciones posteriores.
