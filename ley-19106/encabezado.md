@@ -1,0 +1,3 @@
+PRORROGA PLAZO A QUE SE REFIERE ARTICULO 4° TRANSITORIO DE LA LEY N° 18.892, GENERAL DE PESCA Y ACUICULTURA, REEMPLAZADO POR LA LETRA G.- DEL ARTICULO PRIMERO DE LA LEY N° 19.080
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
