@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Zoila Rosa y a doña Nora Elsa del Valle Núñez, una pensión equivalente a un ingreso mínimo mensual de la Región Metropolitana de Santiago, a cada una, con derecho a acrecer.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
