@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Manejo Sustentable del Bosque Nativo", adoptado por Cambio de Notas de fechas 13 y 31 de mayo de 1996; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
