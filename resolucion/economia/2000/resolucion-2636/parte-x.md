@@ -1,0 +1,3 @@
+Por resolución Nº 2.,636, de 18 de diciembre de 2000, de esta Subsecretaría, autorízase a PESQUERA UNI SEA FOODS S.A., para ampliar actividades pesqueras de transformación, autorizadas por resolución Nº 1.207, de 1997, de esta Subsecretaría, en orden a incorporar a la planta ubicada en Astillero (rural), sector Hueñocoihue, comuna de Dalcahue, provincia de Chiloé, X Región, en las líneas de elaboración que se indican, los siguientes recursos hidrobiológicos: Fresco-Enfriado, Fresco-Refrigerado, Congelado: Ostra chilena y Ostra del Pacífico.
+La materia prima será adquirida a pescadores artesanales debidamente autorizados.
+El recurso Ostra del Pacífico deberá provenir de centros de cultivos autorizados.
