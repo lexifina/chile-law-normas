@@ -1,0 +1,1 @@
+Art. 3. El Superintendente tomará el lugar y tendrá las atribuciones de la Superintendencia de Compañías de Seguros o de la Inspección General de Sociedades Anónimas, en su caso, para los efectos contemplados en leyes, decretos, o actos anteriores a la presente.
