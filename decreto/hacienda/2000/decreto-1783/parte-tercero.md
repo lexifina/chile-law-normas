@@ -1,0 +1,1 @@
+Artículo tercero: El servicio de la deuda y las comisiones que se deriven de la utilización del préstamo serán efectuados por la Tesorería General de la República con cargo a los recursos que para tales efectos se dispongan en el presupuesto de la Secretaría y Administración General del Ministerio de Hacienda, Programa de Coordinación Proyectos de Gestión.
