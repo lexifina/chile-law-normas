@@ -1,0 +1,1 @@
+Artículo único: Desíngase a contar de esta fecha, a don Claudio Hohmann Barrientos, Rut; 6.578.844-6, en el cargo de Subsecretario de Transportes, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
