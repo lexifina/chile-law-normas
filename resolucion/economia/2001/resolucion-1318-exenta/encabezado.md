@@ -1,0 +1,6 @@
+DELEGA FACULTAD PARA ORDENAR CLAUSURA TEMPORAL DE ESTANQUES DE COMBUSTIBLES LIQUIDOS EN FUNCIONARIOS QUE INDICA
+Núm. 1.318 exenta.- Santiago, 4 de octubre de 2001.- Vistos: La ley Nº 18.410, Orgánica del Servicio; el D.F.L. Nº 1, de 1978, del Ministerio de Minería; el artículo 43 de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, y la resolución Nº 520, de 1996, de la Contraloría General de la República,
+Considerando:
+a) El programa de fiscalización de combustibles líquidos previsto para el presente año por la superioridad del Servicio, para la Región Metropolitana.
+b) La necesidad de fiscalizar el cumplimiento de la normativa sobre calidad del kerosene y del petróleo diesel contenida especialmente en el decreto Nº 174, de 2001, del Ministerio de Economía, Fomento y Reconstrucción, en el decreto Nº 16, de 1998, del Ministerio Secretaría General de la Presidencia y en la resolución exenta Nº 963, de 2001, de esta Superintendencia, cuya infracción puede dar origen a una fuente de contaminación peligrosa para la salud, así como también el imperativo de ordenar en terreno la clausura temporal inmediata de las respectivas instalaciones de almacenamiento de combustibles líquidos debido a irregularidades detectadas en los combustibles almacenados.
+R e s u e l v o:
