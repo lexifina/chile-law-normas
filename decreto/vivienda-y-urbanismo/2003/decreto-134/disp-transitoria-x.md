@@ -1,0 +1,2 @@
+Artículo transitorio.- Las modificaciones a los decretos supremos Nº 62, de 1984; Nº 44, de 1988; Nº 120, de 1995 y Nº 117, de 2002, todos ellos de Vivienda y Urbanismo, contenidas en el presente decreto, regirán para los llamados cuyo período de postulación se inicie con posterioridad al 1º de enero de 2004.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
