@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, a don Luis Domínguez Barra, Juez Letrado del Primer Juzgado de Curicó, el abono de cinco años seis meses y veintiocho días, durante los cuales desempeñó los cargos de Secretario Judicial y Notario Conservador del Departamento de Puchacay y de Promotor Fiscal del Departamento de Itata.
