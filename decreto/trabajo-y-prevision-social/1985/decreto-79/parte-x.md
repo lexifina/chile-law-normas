@@ -1,0 +1,1 @@
+Concédese personalidad jurídica a la Caja de Compensación de Asignación Familiar "Valles de Chile" y apruébanse sus Estatutos, reducidos a escritura pública el 27 de agosto de 1985, ante el Notario Público, don Patricio Zaldívar Mackenna.
