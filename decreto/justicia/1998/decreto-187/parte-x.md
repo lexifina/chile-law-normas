@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Presbiteriana de Talca", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de febrero y 25 de noviembre de 1997 y 16 de enero de 1998, otorgadas ante el notario público de Talca, don Adolfo Pino Parra.
