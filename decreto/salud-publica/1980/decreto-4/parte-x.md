@@ -1,0 +1,2 @@
+Reemplázase el número 2) del artículo 65º del decreto supremo Nº 357, de fecha 15 de Mayo de 1970, publicado en el Diario Oficial del 18 de Junio del mismo año del Ministerio de Salud sobre Reglamento General de Cementerios, por el siguiente:
+"No podrán estar ubicadas en la misma cuadra, sea en la misma acera o en la de enfrente, respecto de la o las puertas de acceso al público, de los establecimientos de atención médica que cuenten con servicio de hospitalización, sean éstos públicos o privados".
