@@ -1,1 +1,2 @@
-Artículo transitorio.- Mientras se dicta el reglamento especial a que se refiere el inciso final del artículo 1° y, de acuerdo con sus disposiciones se proveen en propiedad los cargos de que trata su letra d), el Ministro de Defensa Nacional designará Consejeros Provisionales en representación de los retirados y montepiadas de las Fuerzas Armadas de entre los Presidentes de las organizaciones con personalidad jurídica que los agrupen y que acrediten poseerla, debiendo hacer la designación en el plazo de treinta días contado desde la vigencia de esta ley."
+DISPOSICIONES TRANSITORIAS
+Artículo transitorio DEROGADO.-
