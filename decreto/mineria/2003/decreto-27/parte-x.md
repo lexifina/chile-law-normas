@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 17 de marzo de 2003, la renuncia voluntaria presentada por el señor Jorge Fernando Candia Díaz, RUT 8.544.205-8, al cargo de Secretario Regional Ministerial de Minería, de la II Región de Antofagasta, grado 5º de Escala Unica de Sueldos, declarándose que el funcionario indicado trabajó hasta la fecha señalada.
+2º Déjase constancia que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
