@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2002, la renuncia voluntaria presentada a su cargo de Director Nacional de la Corporación Nacional de Desarrollo Indígena (Conadi), formulada por don Edgardo Jacinto Lienlaf Nahuelñir, RUT Nº8.539.852-0.
