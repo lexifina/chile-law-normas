@@ -1,0 +1,1 @@
+Artículo 3.o- Facúltase al Presidente de la República para fijar por sendos decretos supremos que llevarán número de ley, los textos refundidos de todas las disposiciones legales vigentes relativas a sueldos y demás beneficios económicos del personal de las Fuerzas Armadas y del de Carabineros de Chile, respectivamente.
