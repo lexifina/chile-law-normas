@@ -1,0 +1,1 @@
+Por Decreto Exento Nº190 de fecha 24 de Julio de 1991 del Ministerio de Educación, se reemplazaron las normas de evaluación, promoción y titulación del Centro de Formación Técnica Instituto Central de Idiomas INCENI, que fueran aprobadas por Resolución Exenta Nº1915 de 1982.
