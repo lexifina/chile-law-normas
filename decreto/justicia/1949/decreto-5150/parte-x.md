@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sociedad Fiesta El Caballo Chileno", con domicilio en la ciudad de Chillán.
+2.o Apruébanse los estatutos por los cuales ha de regirse la citada corporación, en los términos de que da testimonio la escritura pública otorgada ante el notario del departamento de Chillán, don Santiago Domínguez Acuña, con fecha veinticuatro de Junio de mil novecientos cuarenta y nueve.
