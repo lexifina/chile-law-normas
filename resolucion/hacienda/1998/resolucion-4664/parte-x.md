@@ -1,0 +1,2 @@
+Compleméntase la resolución Nº 4.766, de 1997, de esta Dirección Nacional, en el sentido de agregar el siguiente inciso 1º al numeral 3, quedando como segundo inciso el actual inciso 1º:
+3. El valor FOB de los vehículos nuevos se determinará a partir del precio de lista del último modelo nuevo, vigente a la fecha de aceptación de la solicitud que impetra el beneficio, o a enero del año del modelo o a la fecha de la factura de fábrica si estos últimos resultaren más favorables para el interesado.
