@@ -1,0 +1,1 @@
+Artículo 24.- La mujer casada que postule a este Subsidio Habitacional se presumirá separada de bienes conforme a lo dispuesto en el artículo 41 de la Ley No. 18.196. No obstante lo anterior, dicha presunción no operará en el evento que la mujer beneficiaria del Certificado de Subsidio lo ceda a su cónyuge. Siempre procederá la cesión del Certificado de Subsidio entre cónyuges.
