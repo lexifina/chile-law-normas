@@ -1,0 +1,6 @@
+# Decreto 558 de 1993, Ministerio de Salud: DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE LA QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=21462&idVersion=1993-03-10>
+- Date: 1993-03-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de marzo de 1993 (1993-03-10); publicada en el Diario Oficial el 10 de marzo de 1993, promulgada el 23 de febrero de 1993)
+- Text layer: html
+- Units: 1
