@@ -1,0 +1,19 @@
+TITULO I Disposiciones Generales
+TITULO II De las Farmacias
+PARRAFO I Del Dominio, Instalación, Funcionamiento y Cierre.
+PARRAFO II De los Requisitos que Deben Reunir sus Instalaciones
+PARRAFO III Del Personal, sus Obligaciones y Responsabilidades
+PARRAFO IV De la Preparación y Expendio de Productos Farmacéuticos
+PARRAFO V Del Horario de Atención y Turnos
+TITULO III De las Droguerías
+TITULO IV De los Almacenes Farmacéuticos
+PARRAFO I
+PARRAFO II Del Personal, sus Obligaciones y Responsabilidades
+TITULO V De los Botiquines
+TITULO VI De los Depósitos de Productos Farmacéuticos, Humanos Veterinarios y Dentales
+TITULO VII De la Subasta de Productos Farmacéuticos y Alimento de Uso Médico
+TITULO VIII De las Sanciones y Otras Disposiciones
+TITULO IX Petitorio de Farmacia
+TITULO X
+TITULO XI De las farmacias homeopáticas
+Disposiciones Transitorias
