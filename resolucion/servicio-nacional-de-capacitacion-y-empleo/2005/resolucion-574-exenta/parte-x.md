@@ -1,0 +1,1 @@
+Delégase en los Directores Regionales de las regiones V y VIII de este Servicio Nacional, o en quienes los subroguen, la facultad de efectuar los pagos del Subsidio de Manutención del programa antes aludido, así como la atribución de dejarlos sin efecto, en caso de incumplimiento de las normas que lo rigen, todo ello en el ámbito de su respectiva región.
