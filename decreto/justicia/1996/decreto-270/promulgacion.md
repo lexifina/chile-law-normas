@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, Ma Soledad Alvear Valenzuela, Ministro de Justicia.- Eduardo Aninat Ureta, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Le saluda atentamente, Eduardo Jara Miranda, Subsecretario de Justicia.
