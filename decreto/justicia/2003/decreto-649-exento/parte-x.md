@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Liceo Tajamar", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº258, con fecha 30 de marzo de 1999, ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
