@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Agrupación de Profesionales de Origen Catalán de Chile", la que también podrá usar la sigla "APOC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos que dan testimonio las escrituras públicas de fechas 7 de junio de 2002, 4 de febrero y 27 de mayo de 2003, otorgadas en la Notaría Pública de Santiago, de don Arturo Carvajal Escobar.
