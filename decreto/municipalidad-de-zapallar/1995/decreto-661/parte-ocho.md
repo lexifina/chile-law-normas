@@ -1,0 +1,1 @@
+Artículo ocho: Se prohíbe la corta indiscriminada de los árboles y/o arbustos que signifique para éstos un detrimento grave o transformación significativa en su perjuicio y en su aspecto ornamental, aun cuando no se secaren.

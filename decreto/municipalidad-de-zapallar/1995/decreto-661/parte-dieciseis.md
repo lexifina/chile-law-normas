@@ -1,0 +1,1 @@
+Artículo dieciséis: El personal encargado de la poda que efectúa ésta en términos inadecuados o que no se sujete a las instrucciones impartidas por la autoridad Municipal mencionada, será responsable como autor de la contravención al artículo ocho.
