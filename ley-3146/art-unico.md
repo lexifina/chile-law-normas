@@ -1,0 +1,1 @@
+Artículo único.- Concédese a los hijos de don Marcial Rivera A., una pension anual de tres mil seiscientos pesos ($ 3,600), que gozarán por iguales partes, los hombres hasta la edad de veintiun años y las mujeres hasta que contraigan matrimonio.
