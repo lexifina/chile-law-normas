@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. La construccion de edificios, apertura, ensanche, union, prolongacion o rectificacion de calles, avenidas i plazas, como asimismo la formacion de nuevos parques i jardines en la ciudad de Santiago, se sujetarán a las disposiciones de la presente lei.
