@@ -54,7 +54,7 @@ aguas servidas 84,64
 Los valores de las variables mencionadas en los puntos 1.2, 1.3 y 1.4, del presente decreto, se encuentran expresados en pesos del 31 de diciembre de 1994.
 1.5.- Los valores de los coeficientes de indexación, ai, bi y ci para el respectivo INi, que se indican a continuación, a que se refiere el punto 1.c.1) Grupo 1 del D.S. Minecon Nº 458/96, en adelante serán los siguientes:
 Polinomios de Indexación:
-INi= ai x IICM + bi x IPMI + ci x IIPM
+INi= ai x IIPC + bi x IPMI + ci x IIPM
 Variable ai bi Ci
 Asociada
 IN7 0,344 0,084 0,572
@@ -63,7 +63,7 @@ IN9 0,336 0,057 0,607
 IN10 0,441 0,101 0,458
 1.6.- Los valores de los coeficientes de indexación, ai, bi y ci para el respectivo INi, que se indican a continuación, a que se refiere el punto 1.c.2) Grupo 2 del D.S. Minecon Nº 458/96, en adelante serán los siguientes:
 Polinomios de Indexación:
-INi= ai x IICM + bi x IPMI + ci x IIPM
+INi= ai x IIPC + bi x IPMI + ci x IIPM
 Variable ai bi Ci
 Asociada
 IN7 0,373 0,036 0,591
@@ -72,7 +72,7 @@ IN9 0,351 0,042 0,607
 IN10 0,510 0,164 0,326
 1.7.- Los valores de los coeficientes de indexación ai, bi y ci para el respectivo INi, que se indican a continuación, a que se refiere el punto 1.c.3) Grupo 3 del D.S. Minecon Nº 458/96, en adelante serán los siguientes:
 Polinomios de Indexación:
-INi= ai x IICM + bi x IPMI + ci x IIPM
+INi= ai x IIPC + bi x IPMI + ci x IIPM
 Variable ai bi ci
 Asociada
 IN7 0,414 0,031 0,555
