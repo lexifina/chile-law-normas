@@ -1,0 +1,1 @@
+Artículo 1º: Declárese "zona de protección", todos los sectores de la comuna de La Serena, que tengan el carácter de bien nacional de uso público, donde se aprecie la flora y fauna nativa de esta comuna.

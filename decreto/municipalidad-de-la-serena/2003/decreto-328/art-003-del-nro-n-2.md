@@ -1,0 +1,1 @@
+Artículo 3º: Prohíbase la corta, arranque, transporte y comercialización de todas las especies silvestres ubicadas en los bienes nacionales de uso público de la comuna de La Serena. La fiscalización de esta normativa se realizará mediante los inspectores municipales y Carabineros de Chile.

@@ -1,0 +1,10 @@
+Artículo 4º: Prohíbase la caza y comercialización de las siguientes especies animales, entre otras:
+1.- Cóndor Vulnerable (Vultur Gryphus)
+2.- Llaca Rara (Marmosa Elegans)
+3.- Ratón Chinchilla (Chinchilla Laniger)
+4.- Sapo de Rulo (Bufo Chilensis)
+5.- Garza Chica y Garza Grande (Ergretta Thula y Casmerodius Albus)
+6.- Huairavo (Nycticorax nycticorax)
+7.- Piuquén o Guayata (Chioephaga melanoptera) 8.- Tricahue (Cyanoliseus patagounus)
+9.- Zorro Gris, Chilla o Zorro Chico (Dusicyon Griseus)
+10.- Araña pollito (Grammostola spathulata)
