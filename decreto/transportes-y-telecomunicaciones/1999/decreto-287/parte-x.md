@@ -1,0 +1,4 @@
+1. Modifícase la concesión de Servicio Público Buscapersonas Digital 900, otorgada mediante decreto supremo Nº 38 de 1998, del Ministerio de Transportes y Telecomunicaciones, a la empresa Comunicaciones Multikom Limitada, R.U.T. 78.456.640-4, con domicilio en Avenida Eliodoro Yáñez Nº 1634, comuna de Providencia, Región Metropolitana, en el sentido que su nuevo titular es la sociedad Comunicaciones Multisistemas Limitada, R.U.T.
+Nº 78.710.710-9, con domicilio en Avenida Eliodoro Yáñez Nº 1634, comuna de Providencia, Región Metropolitana.
+2. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas obligaciones que el concesionario primitivo.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan el servicio de telecomunicaciones, en lo que le sean aplicables.
