@@ -1,0 +1,4 @@
+REGLAMENTA AUTORIZACION DE LABORATORIOS QUE CERTIFIQUEN LA CALIDAD DE ELEMENTOS DE PROTECCION PERSONAL CONTRA RIESGOS OCUPACIONALES
+Santiago, 18 de Agosto de 1982.- Hoy se decretó lo que sigue:
+Núm. 173.- Visto: Estos antecedentes; el oficio ordinario N° 321, de 14 de Junio de 1982, del Instituto de Salud Pública de Chile; lo dispuesto en el decreto supremo N° 18, de 25 de Enero de 1982, y N° 79, de 25 de Febrero de 1980, ambos del Ministerio de Salud; en los artículos N°s. 4°, 6°, 35°, 37°, letra a), y 42° del decreto ley N° 2.763, de 1979, y teniendo presente las facultades que me confiere el N° 8 del artículo 32 de la Constitución Política de la República,
+Decreto: Apruébase el siguiente reglamento para la autorización de instituciones, laboratorios y establecimientos que presten servicios de control y certificación de la calidad de elementos de protección personal contra riesgos ocupacionales:
