@@ -1,0 +1,1 @@
+Artículo único: Nómbrase a contar del 15 de julio de 2003, por un período de tres años, al señor General de Aviación, don Patricio Gaete Yantén (RUT Nº 6.415.872-4), como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Comandante en Jefe de la Fuerza Aérea.
