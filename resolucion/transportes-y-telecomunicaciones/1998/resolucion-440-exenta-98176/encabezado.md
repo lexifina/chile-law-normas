@@ -1,0 +1,3 @@
+AUTORIZA EMISION CONMEMORATIVA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y ESPECIES FILATELICAS
+Núm. 440 exenta.- Santiago, 30 de marzo de 1998.- Visto y considerando: el DFL Nº10 de 1981, de Telecomunicaciones, el decreto de interior Nº1082 de 1971, las resoluciones exentas Nº1279 de 1984 y Nº586 de 1990, de esta entidad, la resolución Nº520 de 1996, de la Contraloría General de la República, el Acuerdo de Directorio Nº114/97, que aprobó el Programa de la Emisión Postales para el año 1998 y entre otras, la emisión conmemorativa, "100 Años Servicio de Veterinaria del Ejército"; y en uso de las atribuciones que me confiere la resolución Nº233 de 1994, de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
