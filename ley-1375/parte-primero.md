@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Concédese a don Ramon Rabal o a quien sus derechos represente, el permiso para construir i esplotar un ferrocarril que, partiendo del lugar denominado los Rios de Curanilahue, ubicado en el departamento de Lebu, termine en la Caleta de Yáñez, en el departamento de Arauco.
