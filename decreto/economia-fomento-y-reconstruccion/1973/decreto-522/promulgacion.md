@@ -1,0 +1,2 @@
+Anótese, publíquese y regístrese en la Contraloría General de la República.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la Junta de Gobierno.- Fernando Léniz Cerda, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento y demás fines.- Saluda atentamente a Ud.- Enrique Lackington Montt, Coronel, Subsecretario del Ministerio de Economía, Fomento y Reconstrucción.
