@@ -1,0 +1,1 @@
+Artículo Segundo: En mérito a lo dispuesto en el artículo 10 de la Ley Orgánica de la Contraloría General de la República se dispone que este decreto tendrá trámite extraordinario de urgencia, por tratarse de medidas que perderían su oportunidad o estarían expuestas a desvirtuarse si no se aplicaran inmediatamente.
