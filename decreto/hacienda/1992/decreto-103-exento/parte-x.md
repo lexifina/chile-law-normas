@@ -1,0 +1,1 @@
+Desígnase, por un nuevo período de dos años, a contar desde el 25 de Julio de 1992, a don Hugo Lavados Montes, Superintendente de Valores y Seguros, como integrante de la Comisión Resolutiva creada por el Decreto Ley No. 211, de 1973.
