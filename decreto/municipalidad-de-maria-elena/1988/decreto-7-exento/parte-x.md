@@ -1,0 +1,1 @@
+1.- Prorróga se por todo el año 1988, la vigencia de la ordenanza sobre derechos municipales, por concesiones, permisos y servicios contenida en la ordenanza Nº 2 de fecha 20 de Marzo de 1985 y modifica da por el Decreto Exento Nº 68, de fecha 03 de Julio de 1986 y Decreto Exento Nº 008-88 de 1988.
