@@ -1,0 +1,3 @@
+REQUISITOS Y CONDICIONES GENERALES DE LOS PROCESOS DE LICITACION, DE LAS BASES Y DE LOS CONTRATOS DE CONCESION RELATIVOS A LA ADMINISTRACION Y EXPLOTACION DE LOS CENTROS DE EXPORTACION A QUE SE REFIERE EL PARRAFO SEGUNDO DE LA LEY N° 19.420
+Núm. 603.- Santiago, 14 de mayo de 1996.
+Vistos: Lo dispuesto en el artículo 10 de la ley N° 19.420, y en artículo 32 N° 8 de la Constitución Política de la República de Chile, dicto el siguiente, D e c r e t o:
