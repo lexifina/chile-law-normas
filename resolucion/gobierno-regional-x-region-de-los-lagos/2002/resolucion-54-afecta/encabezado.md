@@ -1,0 +1,8 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE VALDIVIA, SECTOR PUNTA NIEBLA
+Núm. 54 afecta.- Puerto Montt, 16 de septiembre de 2002.- Vistos:
+a) El decreto exento Nº 3.317, de 03/07/2002, de la I. Municipalidad de Valdivia, por el cual se aprueba la Modificación al Plan Regulador Comunal, de esa comuna, según el Plano Código PR VAL Nº 01-2002, denominado "Modificación al Plan Regulador de Valdivia, Sector Punta Niebla", elaborado a escala 1:2000, por el Asesor Urbanista de la I. Municipalidad de Valdivia;
+b) La Res. Ex. Nº 602, de 14/08/02, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 06/08/02, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Valdivia, en el Sector Punta Niebla;
+c) El Certificado Nº 49, de 10/09/02 del Secretario Ejecutivo del Core, que informa que en la sesión ordinaria Nº 51, del día 27/08/02, el Core aprobó la modificación al Plan Regulador Comunal de la Comuna de Valdivia, sector Punta Niebla;
+e) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V y U) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº 47 (V y U) de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nº 520/96, de la Contraloría General de la República y el D.S.
+1.219, del 26 de diciembre de 2001 de Interior, que me designa como Intendente Regional,
+R e s u e l v o:
