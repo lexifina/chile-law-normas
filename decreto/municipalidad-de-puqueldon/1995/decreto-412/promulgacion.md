@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile, transcríbase al S.I.I. y Tesorería Regional y archívese.- José Araya Martínez, Alcalde.- Sandra Aguilar Aguilar, Secretaria Municipal.
