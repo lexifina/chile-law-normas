@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Deportes y Recreación Empresas Santander Chile" o "Club Santander Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 1º de abril y 7 de noviembre de 1996, otorgadas ante los Notarios Públicos de Santiago, don Juan José Veloso Mora, suplente de don Aliro Veloso Muñoz y ante este último, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada corporación.
