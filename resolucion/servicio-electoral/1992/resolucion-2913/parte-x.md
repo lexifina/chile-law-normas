@@ -1,0 +1,2 @@
+1.- Declárese caducado el derecho a inscripción en el Registro de Partidos Políticos de la entidad denominada Partido "Izquierda Cristiana de Chile",
+2.- Requiérase al señor Notario Público titular de la Tercera Notaría de Illapel, con asiento en Los Vilos, don Patricio Hurtado Pereira, para que haga constar la caducidad al margen de las escrituras de constitución y modificación del Partido "Izquierda Cristiana de Chile", de fechas 02 de Septiembre de 1991 y 10 de enero de 1992, respectivamente.
