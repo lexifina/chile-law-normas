@@ -1,0 +1,3 @@
+APRUEBA PROTOCOLOS DE ENSAYOS REDUCIDOS ESTABLECIDOS EN DECRETO Nº 152, DE 1988, PARA LA CERTIFICACION DE PRODUCTOS ELECTRICOS COMPRENDIDOS EN RESOLUCIONES EXENTAS Nº 32, DE 1988 Y Nº 218, DE 1989
+Núm. 1202 exenta.- Santiago, 6 de Agosto de 1993.- Visto: Lo dispuesto en el Nº 3 del artículo 131º del D.F.L. Nº 1, de 1982, del Ministerio de Minería; en el Nº 14 del artículo 3º de la Ley Nº 18.410; en el artículo 60º de la Ley Nº 18.681; en el D.S. Nº 399 de 1986, modificado por el D.S. Nº 152 de 1988, ambos del Ministerio de Economía, Fomento y Reconstrucción; en las Resoluciones Exentas Nº 32 de 1988 y Nº 218 de 1989, del Ministerio de Economía, Fomento y Reconstrucción y la Resolución Nº 55 de 1992, de la Contraloría General de la República,
+Resuelvo:
