@@ -1,0 +1,1 @@
+Artículo 1°.- Para los efectos de la aplicación del artículo 3° de la Ley N° 19.284, la discapacidad deberá estar referida a la plena capacidad de satisfacer las exigencias del medio respecto de un sujeto sin discapacidad de igual edad, sexo, capacitación, condición social, familiar y de igual localidad geográfica que el sujeto a evaluar.
