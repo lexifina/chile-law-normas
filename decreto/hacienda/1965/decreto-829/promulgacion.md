@@ -1,0 +1,2 @@
+Tómese Razón, comuníquese y publíquese.- E. FREI M.- S. Molina S.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- Andrés Zaldívar Larraín, Subsecretario de Hacienda.
