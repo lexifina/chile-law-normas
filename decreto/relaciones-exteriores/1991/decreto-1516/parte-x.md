@@ -1,0 +1,3 @@
+Artículo único: Apruébanse las diez recomendaciones adoptadas en la Decimocuarta Reunión Consultiva del Tratado Antártico, efectuada en Río de Janeiro, Brasil, desde el 5 hasta el 16 de octubre de 1987, y las veintidós Recomendaciones adoptadas en la Decimoquinta Reunión Consultiva del Tratado Antártico, efectuada en París, Francia, desde el 8 al 20 de octubre de 1989.
+El Ministerio de Relaciones Exteriores comunicará esta aprobación al Gobierno depositario del Tratado Antártico y a las demás Partes Consultivas.
+El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de las Recomendaciones a que se refiere el presente Decreto en la forma establecida en la Ley Nº18.158
