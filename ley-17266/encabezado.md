@@ -1,0 +1,3 @@
+REFORMA CODIGOS PENAL Y DE JUSTICIA MILITAR EN LO QUE SE REFIERE A LA PENA DE MUERTE Y MODIFICA ARTICULO TRANSITORIO LEY N° 17.155
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de ley:
