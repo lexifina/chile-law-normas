@@ -1,0 +1,1 @@
+Artículo 12º.- En el caso de ser desestimada la solicitud de audiencia pública al problema planteado en la petición, debe ser atendido por la Unidad Municipal respectiva y su respuesta no podrá demorar más de treinta días.
