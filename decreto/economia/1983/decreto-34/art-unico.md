@@ -1,0 +1,2 @@
+Artículo único.- Reemplázase el artículo 2° del decreto N° 458, de 1981, del Ministerio de Economía, Fomento y Reconstrucción.
+"Artículo 2°.- No obstante, se permitirá la extracción, transporte, tenencia y elaboración de sardina española y jurel, de un tamaño inferior al establecido en el artículo precedente, hasta un porcentaje no superior al 20% en peso de cada desembarque o de existencia en planta de elaboración o medios de transporte.
