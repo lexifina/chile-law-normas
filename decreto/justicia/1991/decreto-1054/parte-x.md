@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Funcionarios Municipales de Chillán", con domicilio en la provincia de Ñuble, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 16 de agosto de 1989, 11 de octubre de 1990 y 16 de enero y 17 de junio de 1991, otorgadas ante el Notario Público de Chillán, don Guillermo Vega Varas.
