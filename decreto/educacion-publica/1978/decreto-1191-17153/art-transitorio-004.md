@@ -1,0 +1,1 @@
+ARTICULO 4° Los cursos efectuados con anterioridad a la fecha de publicación del presente Reglamento que pudieran ser válidos como requisitos para el ascenso a grados superiores a aquellos en que estuvieren encasillados, se considerarán requisitos cumplidos, previo reconocimiento o convalidación del Centro de Perfeccionamiento, Experimentación e Investigaciones Pedagógicas.

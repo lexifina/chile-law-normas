@@ -1,0 +1,2 @@
+ARTICULO 5° A los profesores que al ser encasillados tengan más tiempo que el mínimo exigido en cada caso particular por el artículo 2° transitorio del decreto ley 2.327, de 1978, se les considerará este mayor tiempo como efectivamente cumplido en el grado para los efectos de su ascenso al grado inmediatamente superior.
+Asimismo, este mayor tiempo se les considerará para los efectos de reconocimiento de nuevos bienios.
