@@ -1,0 +1,4 @@
+APRUEBA PLAN REGULADOR COMUNAL DE MACHALI
+Santiago, 3 de Octubre de 1980.- Hoy se decretó lo que sigue:
+Núm. 288.- Visto: Lo dispuesto en los artículos 2º y 9º de la ley N° 16.391 y 12º letra l) del D.L. N° 1.305 de 1976; los artículos 41º al 44º, 53º y 54º del D.F.L. N° 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550º de la Ordenanza General de Construcciones y Urbanización; el Decreto Alcaldicio N° 42, de 8 de Octubre de 1979, de la I. Municipalidad de Machalí; el Ordinario N° 634, de 24 de Julio de 1980, de la Secretaría Ministerial de Vivienda y Urbanismo VI Región del Libertador General Bernardo O'Higgins; el Ordinario N° 0719, de 5 de Septiembre de 1980, del señor Subsecretario de Agricultura; el Ordinario N° 388, de 17 de Septiembre de 1980, del Jefe de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y los demás antecedentes que se acompañan,
+Decreto:
