@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jorge Rodríguez Grossi, Ministro de Economía, Minería y Energía.- Carlos Cruz Lorenzen, Ministro de Obras Públicas, Transportes y Telecomunicaciones.- Ricardo Solari Saavedra, Ministro del Trabajo y Previsión Social.- Michelle Bachelet Jeria, Ministra de Salud.-Alvaro García Hurtado, Ministro Secretario General de la Presidencia.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Alvaro Díaz Pérez, Subsecretario de Economía, Fomento y Reconstrucción.
