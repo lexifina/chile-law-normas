@@ -1,0 +1,6 @@
+# Decreto 38 de 1997, Ministerio de Defensa Nacional: MODIFICA DECRETO Nº 136, DE 1968, DE EDUCACION
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=76421&idVersion=1997-10-21>
+- Date: 1997-10-21 (LeyChile (BCN), versión «Única» vigente desde el 21 de octubre de 1997 (1997-10-21); publicada en el Diario Oficial el 21 de octubre de 1997, promulgada el 4 de julio de 1997)
+- Text layer: html
+- Units: full text (no article headings found)
