@@ -1,0 +1,1 @@
+Rectifícase el nombre de la facultada para cobrar la pensión del menor Sebastián Ignacio Sepúlveda Ñancucheo, otorgada por gracia, mediante decreto supremo de Interior Nº2.580 de 29 de octubre de 1997, en el sentido de dejar establecido que su verdadero nombre es Luz Rayén Ñancucheo Cayul y no Luz Raren Ñancucheo Cayul, como se dejó consignado en el citado documento.
