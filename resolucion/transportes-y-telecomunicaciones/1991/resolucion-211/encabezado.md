@@ -1,0 +1,3 @@
+REGLAMENTA PROCEDIMIENTOS SOBRE COBROS Y DEVOLUCIONES PROVENIENTES DE LA APLICACION DE LAS TARIFAS Y REGLAMENTOS DE LOS SERVICIOS QUE PRESTA LA EMPRESA PORTUARIA DE CHILE
+Núm. 211.- Valparaíso, 26 de Julio de 1991.- Vistos: La necesidad de actualizar los procedimientos establecidos por resolución N° 191, de 13.06.88, T.R.C. el 28.06.88, que reglamenta los procedimientos sobre cobros y devoluciones provenientes de la aplicación de Tarifas y Reglamentos de los servicios que presta la Empresa Portuaria de Chile, y las facultades que me confiere el N° 20 del Art. N° 13 del D.F.L. N° 290, de 1960, cuyo texto refundido fue fijado por D.S. (TT. y TT.) N° 91, de 1978, dicto la siguiente
+Resolución:
