@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la suma de quinientos mil pesos en la adopcion de medidas para combatir las enfermedades infecciosas i en los gastos ocasionados por las mismas.
