@@ -1,0 +1,2 @@
+Artículo II.
+"Los nacionales de uno de los dos países serán incondicionalmente tratados en el otro, en lo que toca a la protección de sus personas y de sus bienes, el ejercicio del comercio de la navegación y de la industria, el derecho de adquirir y poseer bienes muebles e inmuebles y disponer de ellos, lo mismo que en lo relativo a la obligación de pagar impuestos, tributos y contribuciones, de cualquier naturaleza que sean, en pie de igualdad con los nacionales de la nación más favorecida.
