@@ -1,0 +1,1 @@
+ARTICULO PRIMERO: Créase la Reserva Nacional "Los Flamencos", en terrenos ubicados en la II Región del país, Provincia El Loa, Comuna de San Pedro de Atacama, inscritos a nombre del Fisco de Chile, en mayor cabida, a fs. 34 No. 28, del Registro de Propiedad del año 1933, del Conservador de Bienes Raíces de El Loa - Calama.

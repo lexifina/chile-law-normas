@@ -1,0 +1,1 @@
+ARTICULO TERCERO: Declárase lugar de interés científico para los efectos mineros los terrenos que conforman la Reserva Nacional "Los Flamencos", creada en el No. 1 del presente decreto, para los efectos contemplados en el artículo 17°. de la Ley No. 18.248, "Código de Minería".
