@@ -1,0 +1,1 @@
+Artículo 2° transitorio: Los gastos que se deriven de la aplicación del Programa Especial de Nivelación Básica y Media para Adultos, se imputarán en el año 2000 al ítem 09-01-01-25-33-098, Glosa 17 de la Subsecretaría de Educación. Para los años siguientes se imputará al ítem que consulte para tales efectos la Ley de Presupuestos para el Sector Público respectiva.
