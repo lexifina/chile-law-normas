@@ -1,0 +1,1 @@
+Suspéndese la aplicación del decreto N.o 736, de 22 de Diciembre de 1964, de este Ministerio, que reglamentó la aplicación del artículo 86 del DFL. N.o 338, de 1960, modificado por el artículo 23 de la ley N.o 15.836.
