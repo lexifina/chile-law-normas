@@ -1,0 +1,4 @@
+DEROGA DECRETO N° 225 DE 1980, NO TRAMITADO Y REGLAMENTA D.L. NUMERO 2.885 SOBRE ISLA DE PASCUA Núm. 269.- Santiago, 23 de Septiembre de 1980.- Vistos estos antecedentes; el decreto de este Ministerio N° 225 de 1980, no tramitado, mediante el cual se reglamenta el D.L. N° 2.885, sobre Isla de Pascua;
+Teniendo presente:
+Lo informado por la Contraloría General de la República en Oficio N° 34890, de 12 de Septiembre de 1980; en virtud de lo dispuesto en el D.L. N° 2.885 de 1979; teniendo presente la necesidad de establecer el procedimiento y modalidades destinadas a aplicar las normas contenidas en el citado decreto ley, relativas al otorgamiento de títulos de dominio y administración de los terrenos del Fisco en Isla de Pascua; y de conformidad con lo dispuesto en el artículo 72 N° 2 de la Constitución Política del Estado.
+Decreto:
