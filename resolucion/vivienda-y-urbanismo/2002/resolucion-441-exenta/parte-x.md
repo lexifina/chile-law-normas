@@ -4,7 +4,7 @@ Fecha de término postulación : 27 de septiembre de 2002.
 Programa Modalidad Monto Máx. Recursos disponibles
 Privado Indiv.o Colect. Subsidio Toda la Región
 Oferta 1
-Subsidio Indiv.o Hasta 140 UF 34.800 UF
+Subsidio Indiv.o Hasta 140 UF 45.120 UF
 Nueva Básica Colect.
 Ahorro mínimo postulación: 20 U.F. al 31/08/2002.
 Los demás requisitos y condiciones se encuentran establecidas en la resolución exenta N°441, de fecha 28 de agosto de 2002 extractadas, antes mencionadas.
