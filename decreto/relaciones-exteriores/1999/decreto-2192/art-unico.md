@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto del Gobierno de Chile, denominado ''Apoyo a la Instalación de Sistemas Comunales de Prevención'', suscrito el 22 de noviembre de 1999; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
