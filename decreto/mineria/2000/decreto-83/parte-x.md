@@ -1,0 +1,1 @@
+Desígnase, a contar del 11 de marzo de 2000, en el cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, a la señora Vivianne Amelia Blanlot Soza, RUT 6.964.638-7, quien, por impostergables razones de buen servicio, asumirá el cargo a contar de la fecha indicada, sin esperar la total tramitación del presente decreto.
