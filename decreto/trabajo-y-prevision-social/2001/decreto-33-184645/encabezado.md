@@ -1,0 +1,7 @@
+ESTABLECE COBERTURA, REQUISITOS DE LOS BENEFICIARIOS, PRESTACIONES Y MONTOS INVOLUCRADOS PARA EL DESARROLLO DEL PROGRAMA PILOTO DE CERTIFICACION DE COMPETENCIAS LABORALES
+Núm. 33.- Santiago, 22 de marzo de 2001.- Vistos: Lo dispuesto en los artículos 1º y 3º letra a), de la ley Nº 19.518, sobre Estatuto de Capacitación y Empleo; la glosa 5 asociada al ítem 15-05-01-25-33-258 de la ley Nº 19.702, de Presupuestos del Sector Público para el año 2001 y la resolución Nº 520 de 1996, de la Contraloría General de la República,
+Considerando:
+1.- Que el Programa Certificación de Competencias Laborales persigue como objetivo esencial reconocer formalmente los conocimientos y habilidades que los trabajadores han desarrollado a lo largo de su vida laboral, y al mismo tiempo, disponer de oportunidades de capacitación orientadas específicamente al desarrollo de competencias laborales.
+2.- Que el Servicio Nacional de Capacitación y Empleo tiene por objetivo promover el desarrollo de las competencias laborales de los trabajadores, a fin de contribuir a un adecuado nivel de empleo, mejorar la productividad de los trabajadores y las empresas. Asimismo, le corresponde fomentar el desarrollo de aptitudes y competencias en los trabajadores que faciliten su acceso a empleos de mayor calidad y productividad, de acuerdo a sus aspiraciones e intereses y los requerimientos del sector productivo.
+3.- La disponibilidad para la ejecución de dicho programa en el presupuesto para el año 2001, del Servicio Nacional de Capacitación y Empleo,
+D e c r e t o:
