@@ -1,0 +1,1 @@
+Artículo único.- Facúltase al Presidente de la República para disponer la reincorporación al servicio activo de Carabineros de Chile, del Mayor en Retiro de dicha Institución, don Eduardo Corrales García, quien pasará a ocupar el último lugar en el escalafón de su grado, cuando exista la respectiva vacante.
