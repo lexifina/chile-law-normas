@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Colegio Pierre Faure'', con domicilio en la provincia de Magallanes, Duodécima Región de Magallanes.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 enero, 6 de febrero y 24 de junio de 1998, otorgadas ante el Notario Público de Punta Arenas, don Horacio Silva Reyes.
