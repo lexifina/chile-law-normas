@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir durante el presente año hasta la cantidad de quinientos mil pesos en atender a los servicios del agua potable de las diversas ciudades de la República.
