@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Desarrollo Social de Los Muermos", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo el No. 21 y el No. 121, con fechas 05 de julio y 12 de agosto de 1985, respectivamente, ante el Notario Público de Puerto Montt, don Edward Langlois Danks.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
