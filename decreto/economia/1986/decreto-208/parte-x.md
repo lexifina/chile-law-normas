@@ -1,0 +1,1 @@
+Otórgase el Patrocinio Oficial de Gobierno a la Feria "Expoverano 86", a realizarse en la ciudad de Talca, VII Región, entre los días 28 de noviembre y 08 de diciembre de 1986, ambas fechas inclusive, organizada por la Asociación Gremial de Industriales del Centro, ASICENT.
