@@ -1,0 +1,3 @@
+Agrégase al artículo 2º de la resolución Nº250 de 1982, del Mintratel el siguiente inciso tercero:
+''Para el cumplimiento de los requisitos establecidos en el inciso primero, en vehículos de 12 a 17 asientos, incluido el del conductor, no podrán introducirse modificaciones al chasis o a la carrocería originales de fábrica del vehículo, a menos que éstas sean autorizadas por el fabricante o armador, lo que en todo caso deberá ser debidamente documentado en el Centro de Control y Certificación Vehicular del Ministerio de Transportes y Telecomunicaciones''.
+Lo dispuesto en el inciso precedente será verificado en las plantas revisoras habilitadas para efectuar la revisión técnica de dichos vehículos.
