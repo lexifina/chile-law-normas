@@ -1,0 +1,3 @@
+HACE EXTENSIVOS A LOS IMPONENTES DE LAS INSTITUCIONES DE PREVISION QUE SEÑALA LOS BENEFICIOS OTORGADOS POR LA LEY N° 11,203.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
