@@ -1,0 +1,5 @@
+Artículo único: Efectúense las siguientes modificaciones al Reglamento sobre operaciones aéreas para lanzamientos o saltos en paracaídas, aprobado por decreto supremo (Av.) Nº0208 de fecha 25.Nov.2003:
+1.- Sustitúyase el encabezamiento de la letra (a) de la sección 105.15 por la siguiente:
+"La solicitud para realizar una operación aérea de lanzamiento o saltos en paracaídas deberá presentarse por escrito o por cualquier medio electrónico, a la dependencia de los servicios de tránsito aéreo de la DGAC más cercana, incluyendo la siguiente información y con una antelación mínima de 24 horas, plazo en el cual se preparará y publicará el Notam respectivo:".
+2.- Reemplázase el numeral (3) de letra (a) de la sección 105.25, por el siguiente texto:
+"En los espacios aéreos Clase E y G si no se ha notificado a la dependencia de control de tránsito aéreo respectiva con 24 horas de anticipación y a más tardar una hora antes del inicio de la operación aérea para lanzamiento o saltos en paracaídas, la altitud a la cual se iniciará la operación prevista".
