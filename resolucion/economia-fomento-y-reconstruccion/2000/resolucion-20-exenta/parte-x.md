@@ -1,0 +1,1 @@
+Modifícase la resolución ministerial exenta Nº 40, de 13 de abril de 1992, de esta Secretaría de Estado, en el sentido de designar al representante alterno del Ministerio de Hacienda en la Comisión Técnica a que se refiere el artículo 6º de la ley 18.480, señor Manuel Brito Viñales como titular de la misma y al señor Juan Araya Allende como representante alterno.
