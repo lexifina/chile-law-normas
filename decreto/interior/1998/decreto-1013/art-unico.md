@@ -1,0 +1,1 @@
+Artículo único.- Nómbrase, a contar del 28 de mayo de 1998, como Intendente de la Región Metropolitana de Santiago, Grado E.U.R. 1-A, a don Ernesto Leonardo Velasco Rodríguez, RUN Nº 9.896.218-2 quien por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes señalada sin esperar la total tramitación del presente decreto.
