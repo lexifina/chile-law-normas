@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Osorno", con domicilio en la provincia de Osorno, Décima Región de los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de julio de 1999 y 26 de diciembre de 2000, otorgadas en la Notaría Pública de Osorno, de don Cristián Sanhueza Pimentel.
