@@ -1,0 +1,1 @@
+Artículo Nº 9. El control y fiscalización del funcionamiento de estos establecimientos y del cumplimiento de las disposiciones de la presente Ordenanza, corresponderán en forma coordinada, a los Inspectores de las Direcciones de Obras Municipales, Tránsito y Transporte Públicos, e Inspección General.

@@ -1,0 +1,1 @@
+2º Facúltase a la Secretaría Municipal para que proceda a confeccionar el texto completo, refundido y actualizado de la Ordenanza Nº 47, de 1990, con la debida transcripción a todas las reparticiones municipales.
