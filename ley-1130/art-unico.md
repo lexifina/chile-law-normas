@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para pagar a la Compañía Inglesa de Vapores la suma de veinticinco mil sesenta pesos veintiun centavos que se le adeuda por perjuicios sufridos con motivo del viaje directo que hizo el vapor Arequipa de Iquique a Valparaiso en Agosto de 1891.
