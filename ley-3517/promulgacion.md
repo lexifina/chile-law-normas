@@ -1,0 +1,2 @@
+I por cuanto, oido el Consejo el Estado, he Tenido a bien aprobarlo i sancionarlo; por tanto, promúlguese i llévese a efecto como lei de la República.
+Santiago, a dieciseis de Julio de mil novecientos diecinueve.- JUAN LUIS SANFUENTES.- Luis Serrano A.
