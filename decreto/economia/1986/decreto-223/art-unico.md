@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo 1° del decreto No. 144, de 25 de abril de 1986, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de sustituir la frase "15 de agosto y el 15 de marzo" por la siguiente "15 de octubre y el 15 de enero".
