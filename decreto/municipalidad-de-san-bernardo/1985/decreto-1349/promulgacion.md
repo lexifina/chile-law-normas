@@ -1,0 +1,1 @@
+Comuníquese, publíquese por una sola vez en el Diario Oficial la modificación a que se refiere el presente Decreto, infórmese a la Intendencia Región Metropolitana y Archívese.- Cristina Salas Wenzel, Alcaldesa.
