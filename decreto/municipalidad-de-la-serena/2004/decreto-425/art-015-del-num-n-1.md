@@ -1,0 +1,1 @@
+Artículo 15º: El Registro Municipal de Personas Jurídicas receptoras de Transferencias deberá estar a disposición de la Contraloría General de la República, con el propósito de facilitar su fiscalización.
