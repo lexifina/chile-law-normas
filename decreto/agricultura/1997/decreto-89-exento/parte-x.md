@@ -1,0 +1,2 @@
+Sustitúyase el Nº 1, del decreto Nº 100, de 1990, del Ministerio de Agricultura, por el siguiente:
+"1.- Prohíbese desde el 1º de mayo al 31 de agosto de cada año, en los terrenos agrícolas, ganaderos o de aptitud preferentemente forestal de todas las provincias de la Región Metropolitana de Santiago y en la provincia de Cachapoal de la VI Región, el uso del fuego para la quema de rastrojos, de ramas y materiales leñosos, de especies vegetales consideradas perjudiciales, y, en general para cualquier quema de vegetación viva o muerta que se encuentre en dichos terrenos.".
