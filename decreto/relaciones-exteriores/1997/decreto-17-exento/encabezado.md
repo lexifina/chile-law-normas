@@ -1,0 +1,8 @@
+MODIFICA ARTICULO 2º DEL DECRETO Nº 355, DE 1982
+Núm. 17 exento.- Santiago, 18 de junio de 1997.- Vistos: El Decreto Ley Nº 799 de 1974, modificado por el Decreto Ley Nº 12 - 2.345 de 1979; el Decreto Supremo Nº 654 de 1994, del Ministerio del Interior; la Resolución Nº 520 de 1996, de la Contraloría General de la República, que fijó el texto refundido, coordinado y sistematizado de la Resolución Nº 55 de 1992, del mismo órgano Contralor, el Oficio Ordinario Nº 1.238 de 3 de junio de 1997, de la Dirección Nacional de Fronteras y Límites del Estado, y los antecedentes que se acompañan:
+Considerando:
+a) Que mediante Decretos Supremos Nºs. 355 y 985, de 1982 y 1985, respectivamente, ambos del Ministerio de Relaciones Exteriores, se autorizó a vehículos de la Dirección Nacional de Fronteras y Límites del Estado para circular en días sábados en la tarde, domingos y festivos, sin la obligación de usar el disco distintivo a que se refiere el inciso 1º del art. 3 del Decreto Ley Nº 799 de 1974;
+b) Que mediante Decreto Supremo exento Nº 1 de 1995 se modificaron los Decretos Supremos indicados en la letra a) precedente, a la vez que se autorizó a otros vehículos de la Dirección Nacional de Fronteras y Límites del Estado para circular en los términos antes referidos;
+c) Que la Dirección Nacional de Fronteras y Límites del Estado ha solicitado actualizar la lista de vehículos actualmente individualizados consignados en el Decreto Supremo Nº 355 de 1982, dado que algunos de ellos han sido dados de baja;
+d) Que la Dirección Nacional de Fronteras y Límites del Estado tiene otros vehículos que reemplazan a los dados de baja, que no cuentan a la fecha con la autorización a que se refiere el Decreto Ley Nº 799 de 1974;
+D e c r e t o:
