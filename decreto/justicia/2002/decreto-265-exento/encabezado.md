@@ -1,0 +1,7 @@
+REAJUSTA MONTOS DE LOS DERECHOS EN LAS ACTUACIONES DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACION DE ACUERDO A LA LEY Nº 18.290 Y REAJUSTA EL MONTO DE LOS DERECHOS Y VALORES DE LAS DEMAS ACTUACIONES Y DOCUMENTOS QUE SEÑALA
+Santiago, 30 de abril de 2002.- Hoy se decretó lo que sigue:
+Núm. 265 exento.- Vistos: Lo dispuesto en el artículo 44 de la ley Nº 18.290; en el Nº 10 del artículo 1º del D.S. Nº 19, de 22 de enero de 2001, del Ministerio Secretaría General de la Presidencia y los decretos supremos Nºs 856, de 1991, 560, de 1992, 319, de 1993, 431, de 1994, 254, de 1995, 271, de 1996, 168, de 1997, 684, de 1998, 394 de 1999, 407 de 2000 y 308 de 2001, todos del Ministerio de Justicia, y la facultad que me confiere el artículo 32 Nº 8, de la Constitución Política de la República, y lo previsto en la resolución Nº 520, de 1996 y sus modificaciones, de la Contraloría General de la República,
+Considerando:
+a) Que de conformidad a la información oficial del Instituto Nacional de Estadísticas, el Indice de Precios al Consumidor en el período comprendido entre el 1º de enero de 2001 y el 31 de diciembre de 2001, varió en un 2,6%.
+b) Que de acuerdo a lo establecido en los vistos anteriores, el Supremo Gobierno está facultado para reajustar prudencialmente el monto de las actuaciones y documentos que el Servicio de Registro Civil e Identificación efectúe u otorgue, en relación con la ley Nº 18.290, dentro de la limitación porcentual antes indicada,
+D e c r e t o:
