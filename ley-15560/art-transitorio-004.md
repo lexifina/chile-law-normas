@@ -1,0 +1,1 @@
+Artículo 4.o- No regirá la exigencia del artículo 2.o, inciso cuarto, respecto del personal que actualmente está desempeñando funciones de Procurador Judicial en la provincia de Santiago, el que podrá ser encasillado en estos cargos aún cuando no cumpla el referido requisito.
