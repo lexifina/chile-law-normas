@@ -1,0 +1,3 @@
+LIBERA DE TODO DERECHO, IMPUESTO O CONTRIBUCION, LA INTERNACION DEL MATERIAL QUE INDICA, DESTINADO AL HOSPITAL DE NIÑOS Y CUNAS DE VIÑA DEL MAR.
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley;
