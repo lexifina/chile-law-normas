@@ -1,0 +1,1 @@
+Artículo 4.o Autorízase al Presidente de la República para refundir en un solo texto con numeración de ley las disposiciones de la presente ley, del decreto ley N.o 767 y de las demás leyes que se refieren a la previsión de los periodistas.
