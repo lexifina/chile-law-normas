@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ministerio Evangelístico y Misionero: Cristo Viene Ya", con domicilio en la provincia de Osorno, Décima Región de los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 4 de febrero, 4 de noviembre y 2 de diciembre de 1997, otorgadas ante el Notario Público de Osorno, don Oscar Aníbal Henríquez Marino.
