@@ -1,0 +1,5 @@
+AUTORIZA A LA I. MUNICIPALIDAD DE LOS ANDES PARA TRANSFERIR GRATUITAMENTE DERECHO DE AGUA QUE INDICA A MONASTERIO DE CARMELITAS DESCALZAS DEL ESPIRITU SANTO, DOMICILIADO EN DICHA CIUDAD
+Santiago, 13.02.87.- Hoy se decretó lo que sigue:
+Núm. 201.- Visto: LO solicitado por los Sres. Gobernador Provincial de Los Andes y Alcalde de la I. Municipalidad del mismo nombre, en sus Oficios Reservados No. 215 y 44, de 13 de Febrero del año en curso y de 26 de Diciembre de 1985, respectivamente, la Resolución Exenta No. 105, de 19 de Agosto de 1986 expedida por el Sr. Gobernador Provincial antes citado, lo dispuesto en los Artículos 32 No. 8, 10 No. 6 inc.
+3°, de la Constitución de la República de Chile y lo prevenido en el Art. 43 del Decreto Ley No. 1.289, de 1976, en Art. 2° y en el inc. 2° del Artículo 16 del Decreto con Fuerza de Ley No. 789, de 1978, del ex Ministerio de Tierras y Colonización, en les Artículos 547 inc. 2° y 586 del Código Civil y en CC 115, 116, 118 en relación con CC 615 y 634 No. 1 del Código de Derecho Canónico cuyo texto vigente fue promulgado con fecha 27 de Octubre de 1983,
+Decreto:
