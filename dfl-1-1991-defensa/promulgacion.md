@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Krauss Rusque, Ministro de Defensa Nacional, Subrogante.- Lo que setranscribe para su conocimiento.- Marcos Sánchez Edwards, Subsecretario de Guerra.
