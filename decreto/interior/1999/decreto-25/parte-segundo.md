@@ -1,0 +1,1 @@
+Artículo segundo: Concédese por Gracia, a cada una de las siguientes personas: Fresia Cristina Astica Cisterna, RUT. 2.026.047-5, Luis Custodio Roga Domínguez, RUT. 10.409.387-6; Omar Augusto Sepúlveda Villacura, RUT. 2.693.377-3; Jacqueline de las Mercedes Vargas Quintanilla, RUT. 13.346.996-6; una pensión equivalente a un ingreso mínimo mensual.
