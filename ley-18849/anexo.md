@@ -1,0 +1,4 @@
+Tribunal Constitucional
+CERTIFICADO
+Proyecto de ley que modifica el Código Orgánico de Tribunales y la Ley N° 18.776.
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Junta de Gobierno envió el proyecto de ley enunciado en el rubro a fin de que el Tribunal ejerciera el control de su constitucionalidad, y que por sentencia de 19 de octubre de 1989, declaró que los artículos 1°, N.os 1, 2, 3, 4, 5, 6, 7 y 8 y 2°, N°s. 1, en cuanto sustituye el inciso primero del artículo 2° de la ley N° 18.776, 2, 3 y 4 del proyecto remitido son constitucionales, y que no le corresponde pronunciarse sobre el artículo 2°, N° 1 del proyecto referido, en cuanto contiene los nuevos incisos segundo y tercero del artículo 2° de la Ley N° 18.776, por versar sobre materia propia de ley ordinaria o común.- Rafael Larraín Cruz, Secretario.
