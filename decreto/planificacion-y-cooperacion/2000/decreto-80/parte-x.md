@@ -1,0 +1,2 @@
+1º Nómbrase, a contar del 11 de marzo de 2000, en el cargo de Director Ejecutivo del Fondo de Solidaridad e Inversión Social (Fosis), a don Carlos Mario Orlando Ossandón Cañas (RUT Nº 6.138.484-7), quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2º Impútese el gasto que demanda el presente decreto supremo a la Partida 21-02-01, Subtítulos 21-01 y 21-02, del Presupuesto del Fondo de Solidaridad e Inversión Social.
