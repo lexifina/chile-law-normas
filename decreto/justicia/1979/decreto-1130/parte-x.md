@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fondo de Retiro de los Empleados de la Clínica Santa María S.A.", con domicilio en la Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 24 de Octubre de 1977 y 27 de Febrero de 1979, otorgadas ante los notarios públicos de Santiago don Alvaro Bianchi Rosas y don Sebastián Aninat Salas, suplente del anterior, respectivamente.
+3.- El "Fondo de Retiro de los Empleados de la Clínica Santa María S.A." deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
