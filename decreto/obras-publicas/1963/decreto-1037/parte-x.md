@@ -1,0 +1,4 @@
+Agrégase al artículo 5.o de la Ordenanza General de Construcciones y Urbanización el siguiente inciso:
+"Podrán inscribirse también en el Registro e "Constructores las sociedades constituidas por "escritura pública, en que tengan participación "reconocida en la escritura de sociedad, cualquiera "de los profesionales que en conformidad a este "artículo pueden inscribirse en el citado Registro de
+"Constructores. La inscripción en este caso se "efectuará en la misma categoría a que tenga derecho "el respectivo profesional.
+"Cuando se trate de sociedades anónimas bastará "que uno de sus directores posea alguna de las "calidades profesionales exigidas para las distintas "categorías, circunstancias que deberá acreditarse "cada vez que la respectiva Dirección de Obras "Municipales lo estime conveniente y en todo caso una "vez dentro de cada año calendario".
