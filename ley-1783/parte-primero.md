@@ -1,0 +1,30 @@
+ARTICULO PRIMERO.- Los sub-oficiales, los soldados, los músicos i los empleados especiales de los cuerpos gozarán de los sueldos anuales siguientes:
+SUB-OFICIALES
+Sarjento primero______________________________ $ 840
+Vice-sarjento primero_________________________ 660
+Sarjento segundo______________________________ 540
+Cabo primero__________________________________ 384
+Cabo segundo__________________________________ 348
+Aspirante a sub-oficial_______________________ 300
+Soldado_______________________________________ 300
+Corneta_______________________________________ 300
+Soldados ordenanzas caballerizos______________ 240
+Jefe de banda_________________________________ 800
+Tambor mayor__________________________________ 420
+Músico primero________________________________ 480
+Músico segundo________________________________ 420
+Músico tercero________________________________ 324
+Veterinario mayor_____________________________ 1200
+Veterinario primero___________________________ 840
+Veterinario segundo___________________________ 600
+Mariscal primero______________________________ 600
+Mariscal segundo______________________________ 480
+Carpintero primero____________________________ 600
+Carpintero segundo____________________________ 420
+Mecánico______________________________________ 600
+Jefes de talleres (sastres, zapateros i
+talabarteros__________________________________ 540
+Armero________________________________________ 800
+Ecónomo_______________________________________ 840
+Practicaute___________________________________ 720
+Obreros (sastres, zapateros, talabarteros)____ 360
