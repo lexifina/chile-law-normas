@@ -1,0 +1,5 @@
+Artículo único: Modifícase el Reglamento del Servicio de Bienestar del Gobierno Regional V Región, publicado en el Diario Oficial del 3 de marzo de 1998, en el sentido siguiente:
+1. Sustitúyase el artículo 5º, por el siguiente:
+Artículo 5.- "El Consejo Administrativo sesionará ordinariamente, una vez cada dos meses, en el día y hora que fijen sus miembros y se citará por escrito por el Jefe del Servicio de Bienestar.
+Sesionará extraordinariamente cuando proceda en conformidad al artículo 23 del Reglamento General y le será aplicable la misma forma de citación indicada en el inciso precedente", y
+2. Agrégase al artículo 8º el siguiente inciso segundo: "El Servicio de Bienestar podrá financiar con cargo a sus propios recursos, de acuerdo con sus disponibilidades presupuestarias, y contratar seguros de vida para sus afiliados, seguros de salud, para solventar los gastos de salud de sus afiliados y/o cargas familiares no cubiertos por los sistemas de salud previsional, sin perjuicio de que los propios beneficiarios puedan concurrir a sufragar dichos seguros".
