@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Patricia Román Valenzuela, Intendente Regional de Tarapacá Subrogante.- Rosa Amelia Theoduloz Dell'Aquila, Abogado Intendencia Regional de Tarapacá.
