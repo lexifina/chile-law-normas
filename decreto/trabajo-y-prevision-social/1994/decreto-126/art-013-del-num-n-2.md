@@ -1,0 +1,1 @@
+Artículo 13°: Las citaciones a sesiones ordinarias o extraordinarias del Consejo Administrativo, deberán ser enviadas por el Presidente del mismo, por oficio y a lo menos 72 horas antes de su celebración.
