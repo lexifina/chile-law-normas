@@ -1,0 +1,2 @@
+Artículo único transitorio.- Mientras se mantenga la vigencia del decreto ley Nº 49, de 1973, no tendrá aplicación lo dispuesto en los artículos 7º, 8º, 9º, 10º, 11º, 12º, 13º, 14º y 16º del presente Reglamento. Durante dicho lapso, las atribuciones y obligaciones que los artículos 15º, 19º, inciso tercero; 23º, letra d);
+25º, inciso segundo, y 27º, confieren al Directorio del Servicio de Bienestar, serán ejercidas por el Subsecretario de Economía, Fomento y Reconstrucción.
