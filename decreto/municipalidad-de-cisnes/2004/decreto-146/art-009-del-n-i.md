@@ -1,0 +1,1 @@
+Artículo 9º.- Será responsabilidad de la Dirección de Administración y Finanzas certificar, previo al otorgamiento de cualquier subvención o traspaso de fondos municipales, o aceptación de una donación, la inscripción en el registro correspondiente de la institución beneficiada.
