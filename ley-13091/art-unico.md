@@ -1,0 +1,1 @@
+"Artículo único. Reemplázanse en el artículo 30 de la ley 6.382, de 9 de agosto de 1939, modificado por la ley 8.829, de 9 de septiembre de 1947, las palabras "$ 150.000", por "veinticinco sueldos vitales mensuales del departamento de Santiago.".
