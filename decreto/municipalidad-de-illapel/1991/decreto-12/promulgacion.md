@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el diario Oficial de la República, transcríbase a Intendencia Regional de Coquimbo, dése copia al Juzgado de Policía Local, 4ta. Comisaría de Carabineros de Illapel y Departamentos Municipales.- María N. Jorquera Valencia, Alcalde (S).- Héctor Hevia Molina, Secretario (S).
