@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese.- Marta Cruz-Coke Madrid, Intendente Región Metropolitana, suplente, Presidente Comisión Constitutiva.- Hernán Correa de la Cerda, Ministro Corte Apelaciones de Santiago.- Jorge Reyes Rivero, Contraloría General de la República.
