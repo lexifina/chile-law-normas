@@ -1,0 +1,1 @@
+Artículo 15: Para la formalización del otorgamiento de una subvención a una organización comunitaria, deberá suscribirse un convenio en donde se establezca la modalidad y monto a asignar, el tiempo de ejecución, el detalle de los gastos y la forma en que se rendirá cuenta de los mismos.

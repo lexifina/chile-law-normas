@@ -1,0 +1,1 @@
+Artículo transitorio: Para los efectos de la aplicación y pago de las subvenciones correspondientes al año 2004, en forma excepcional se establece como plazo máximo de presentación de las respectivas solicitudes el día 31 de junio de 2004.
