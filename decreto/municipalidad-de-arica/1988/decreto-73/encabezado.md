@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA No. 7 SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS O SERVICIOS
+Núm. 73.- Arica, 22 de Enero de 1988.- Vistos: Estos antecedentes: Ordenanza Local No. 7, sancionada por Decreto Alcaldicio No. 819 de fecha 31 de Diciembre de 1986, el Ord. No. 553 del 13 de Noviembre de 1987, memorándum No. 103, de fecha 06.11.87 del Departamento de Rentas, Ord. No. 1.494 del 03 de Noviembre de la Dirección de Obras Municipales, los artículos N°s. 42 y 43 del DL No. 3.063; y en uso de las atribuciones que me confiere el DL No. 1.289 del 14 de Enero de 1976, "Ley Orgánica de Municipios y Administración Comunal",
+Decreto:
