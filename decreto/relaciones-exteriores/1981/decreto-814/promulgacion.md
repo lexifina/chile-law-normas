@@ -1,0 +1,2 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago, Chile, a los veintidós días del mes de Septiembre de mil novecientos ochenta y uno.
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Fernando Arancibia Reyes, Coronel de Ejército, Ministro de Relaciones Exteriores subrogante.
