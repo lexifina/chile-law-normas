@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, y por el término de diez años, a la señora Emilia Williams, viuda del ex Tesorero Fiscal de San Felipe, don Manuel I. Aravena, una pensión de tres mil seiscientos pesos anuales ($ 3,600), de la que disfrutará a contar desde el 1.o de Enero de 1929.
