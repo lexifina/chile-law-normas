@@ -1,0 +1,1 @@
+Llámase al proceso de licitación pública complementaria para disponer el uso de las vías de la ciudad de Santiago, que se precisarán en las bases técnicas a que deberá sujetarse esta licitación para la prestación del servicio de transporte público, urbano y rural remunerado de pasajero, en la modalidad de metrobús.
