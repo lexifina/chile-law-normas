@@ -1,1 +1,1 @@
-ARTICULO 7° Cada persona podrá tener sólo un pasaporte chileno válido en su poder. Se exceptúan aquéllas que dispongan de un pasaporte diplomático, oficial o especial, otorgado por el Ministerio de Relaciones Exteriores, y las que se encuentren incluidas en un pasaporte familiar en conformidad con las disposiciones del presente reglamento.
+ARTICULO 7° Cada persona podrá tener sólo un pasaporte chileno válido en su poder. Se exceptúan aquéllas que dispongan de un pasaporte diplomático, oficial o especial, otorgado por el Ministerio de Relaciones Exteriores.
