@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Colegio Santa María de Lo Cañas'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 14, con fecha 14 de agosto de 1998, y la escritura pública otorgada con fecha 6 de agosto de 1999, ambos en la Notaría Pública de Santiago, de doña Olimpia Schneider Moenne-Loccoz.
