@@ -1,0 +1,2 @@
+"Artículo único. Autorízase al Presidente de la República para que destine a la construcción de un Estadio, el predio fiscal ubicado en la localidad de Sarmiento, comuna de Romeral, del departamento y provincia de Curicó, de una cuadra de superficie, y que deslinda: Norte, Narciso Molina; Sur, Dorila Bastías; Oriente, camino vecinal, y Poniente, línea férrea.
+Este terreno se encuentra inscrito a nombre del Fisco a fojas 390, N° 594, del Registro de Propiedad del año 1957, del Conservador de Bienes Raíces de Curicó."
