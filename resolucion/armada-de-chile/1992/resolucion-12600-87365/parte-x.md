@@ -1,0 +1,2 @@
+Apruébase, como disposición complementaria obligatoria de seguridad en los puertos, naves y aguas de jurisdicción nacional, el siguiente suplemento del Código Marítimo Internacional de Mercancías Peligrosas (Código IMDG), edición 1990, de la Organización Marítima Internacional, cuyo texto se encuentra depositado en la Dirección General del Territorio Marítimo y de Marina Mercante:
+- "Procedimientos de Emergencia para Buques que Transporten Mercancías Peligrosas".
