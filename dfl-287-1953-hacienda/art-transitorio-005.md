@@ -1,2 +1,0 @@
-Artículo 5.o Reemplázase la letra g) del artículo 1.o del DFL 88, de 12 de Mayo de 1953, por la siguiente:
-"g) Impartir, conjuntamente con el Ministerio de Relaciones Exteriores, las instrucciones de carácter económico y comercial a los Cónsules y demás agregados comerciales de Chile en el extranjero. Los Agregados Comerciales serán designados por el Ministerio de Relaciones Exteriores a propuesta del Ministerio de Economía.
