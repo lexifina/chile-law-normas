@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo de Casablanca", con domicilio en la Provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 23 de Julio de 1990, 16.de Junio y 29 de Julio de 1992, otorgadas en la Notaría de Santiago, de don Víctor Manuel Correa Valenzuela.
