@@ -1,0 +1,1 @@
+Artículo 7.°- Los corresponsales a que se refiere el artículo 9.°, tendrán derecho a que se les reconozcan sus años de servicios anteriores a la dictación de la presente ley, mediante el reintegro correspondiente de sus imposiciones, en la forma y condiciones generales.
