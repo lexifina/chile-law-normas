@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el Decreto Supremo de Educación No. 50 de 29 de enero de 1987 que declaró Monumento Histórico las Casas Patronales de la Hacienda Santa Rosa de Colmo, ubicada en la comuna de Concón, provincia de Valparaíso, V Región de Valparaíso, en el sentido de que en donde se señala la comuna de Concón debe decir comuna de Quintero.
