@@ -1,0 +1,2 @@
+AUTORIZA A "SOCIEDAD CHILENA DE LA HEMOFILIA", PARA EFECTUAR COLECTA PUBLICA
+Santiago, 4 de Marzo de 1994.- Hoy se decretó lo que sigue:
