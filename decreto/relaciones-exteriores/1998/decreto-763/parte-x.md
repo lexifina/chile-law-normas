@@ -1,0 +1,1 @@
+1. Desígnase, en calidad de subrogante a contar del 16 y hasta el 20 de mayo de 1998, para que reemplace al Ministro de Relaciones Exteriores don José Miguel Insulza Salinas, a don Raúl Troncoso Castillo, Ministro de Defensa Nacional.
