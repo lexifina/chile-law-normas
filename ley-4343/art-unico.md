@@ -1,0 +1,1 @@
+Artículo único. Concédese por gracia, a la viuda e hijos menores del capitán de fragata, don Luis A. Barrientos, el derecho a una pensión anual de tres mil seiscientos pesos ($ 3,600), en vez de la que percibe actualmente.
