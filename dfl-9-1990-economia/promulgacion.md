@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de República.- Pedro Larrondo Jara, Contralmirante, Ministro de Economía, Fomento y Reconstrucción. Carlos Cáceres Contreras, Ministro del Interior.- Martín Costabal Llona, Ministro de Hacienda.-
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Ximena Del Pozo Parada, Subsecretario de Economía, Fomento y Reconstrucción Subrogante.
