@@ -1,0 +1,2 @@
+Artículo 13º: Se prohíbe a los propietarios o tenedores de especies caninas mantener a dichos animales sueltos en la vía pública.
+Será obligación de los propietarios de perros, tenedores o los responsables de su cuidado dotarlo de un bozal, un collar o arnés, y estar refrenado por una correa u otro medio de sujeción, el que será sostenido en todo momento por su dueño o por el responsable de éste, a fin de impedir su fuga y evitar mordeduras u otro tipo de lesiones a las personas que transitan en los lugares de uso público.

@@ -1,0 +1,1 @@
+Artículo 16º: La Municipalidad implementará el Registro Unico Municipal de Caninos, en el que se consignarán los datos relativos al animal y su propietario, cuyo objetivo es optimizar el control de perros en la vía pública.

@@ -1,0 +1,1 @@
+Artículo 4º: Será obligación de los propietarios o tenedores de especies caninas, evitar su escape a la vía pública, como asimismo, impedir la proyección al exterior de la cabeza de los canes, debiendo mantener los cierres perimetrales en buenas condiciones estructurales y de ser necesarios instalar dispositivos adecuados para resguardar la seguridad de las personas.
