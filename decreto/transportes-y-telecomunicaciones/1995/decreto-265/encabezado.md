@@ -1,0 +1,1 @@
+MODIFICA ANEXO DE DECRETO N° 20, DE 1986 Núm. 265.- Santiago, 5 de octubre de 1995.- Visto: Lo dispuesto por el artículo 99° de la Ley N° 18.290, Ley de Tránsito, en relación con la Ley N° 18.059, D e c r e t o:
