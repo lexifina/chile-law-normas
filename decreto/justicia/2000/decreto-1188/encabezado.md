@@ -1,0 +1,5 @@
+APRUEBA DISOLUCION Y CANCELA PERSONALIDAD JURIDICA A ''FUNDACION DE COOPERACION AL DESARROLLO DE APOYO A LA MIGRACION Y AL RETORNO'', DE SANTIAGO
+Santiago, 13 de diciembre de 2000.- Hoy se decretó lo que sigue:
+Núm. 1.188.- Vistos: estos antecedentes; lo dispuesto en los artículos 545 y siguientes del Código Civil y en el artículo 26 del decreto supremo Nº 110, de Justicia, de 1979, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y lo informado por el Sr. Intendente de la Región Metropolitana y por el Consejo de Defensa del Estado,
+Considerando: Que la entidad denominada ''Fundación de Cooperación al Desarrollo de Apoyo a la Migración y al Retorno'', que puede usar la sigla ''FARET'', con personalidad jurídica vigente y domicilio en la provincia de Santiago, Región Metropolitana de Santiago, ha acordado la disolución de la Fundación en Asamblea General Extraordinaria de fecha 12 de agosto de 1999, cuya acta se redujo a escritura pública el 4 de octubre de 1999, suscrita ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
+D e c r e t o:
