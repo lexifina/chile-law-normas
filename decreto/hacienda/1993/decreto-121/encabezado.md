@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO OFICIAL Y OTORGA CARACTER INTERNACIONAL A LA XX FERIA EXPOSICION DE LA REGION DEL BIO-BIO
+Núm. 121.- Santiago, 28 de Junio de 1993.- Visto: la solicitud de la Corporación "Feria-Exposición de la Región del Bío-Bío", "F.E.R.B.I.O.", presentada con fecha 18 de junio de 1993, y sus antecedentes, para que se confiera el patrocinio del Gobierno y se otorgue el carácter de Internacional a la XX Feria-Exposición de la Región del Bío-Bío, "FERBIO '94", lo dispuesto en la Ley N° 11.534, en el decreto de Hacienda N° 159, de 1979, en los decretos de Interior N° 1.407, de 1991 y N° 45, de 1992, y lo dispuesto en la resolución N° 55, de 1992, de la Contraloría General de la República,
+Decreto:
