@@ -1,0 +1,4 @@
+APRUEBA NOMINA DE POSTULANTES SELECCIONADOS PARA EL LLAMADO EXTRAORDINARIO 2001 A POSTULACION A SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL, DESTINADO A DAMNIFICADOS POR EL SISMO ACAECIDO EN LA I REGION DE TARAPACA, PROVINCIA DE ARICA
+Santiago, 11 de septiembre de 2001.- Hoy se resolvió lo que sigue:
+Núm. 2.353 exenta.- Visto: El D.S. Nº167 (V. y U.) de 1986 y sus modificaciones, que regula el Sistema de Subsidio Habitacional para la Atención del Sector Rural; el D.S. Nº332 (V. y U.), de 2000, que Reglamenta Sistema de Atención Habitacional para situaciones de Emergencia; el D.S. Nº639, de Interior, de 2001; las resoluciones exentas Nº1.640 de fecha 10 de julio de 2001, publicada en el Diario Oficial del 17 de julio de 2001 y Nº1.657, de fecha 11 de julio de 2001, publicada en el Diario Oficial del 17 de julio de 2001, ambas de este Ministerio, dicto la siguiente
+R e s o l u c i ó n:
