@@ -1,0 +1,3 @@
+Artículo segundo.- El sistema de distribución de gas se compone de dos tipos de redes:
+1.- Las redes de media presión o secundarias se conectarán a la actual red secundaria, de propiedad de Energas en La Calera, a una presión de 1 MPa (10 bar), y distribuirán a una presión de 1 MPa (10 bar) hacia las Plantas de Regulación Secundarias, a ubicarse dentro de la ciudad.
+2.- Las redes de baja presión o terciarias, se conectarán a las Plantas de Regulación Secundarias o Plantas de Regulación Tipo B (PRB) y distribuirán a una presión de 0.4 MPa (4 bar), hacia los consumidores industriales, comerciales y domiciliarios en las áreas explícitamente señaladas en esa concesión.

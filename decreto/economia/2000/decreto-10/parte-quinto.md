@@ -1,0 +1,1 @@
+Artículo quinto.- La inversión estimada por Energas S.A.para desarrollar el proyecto completo de Distribución de Gas Natural en el sector de Hijuelas, que se materializará en el período 2000 - 2029, será de US$1.488.000.
