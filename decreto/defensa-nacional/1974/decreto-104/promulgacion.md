@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Jefe Supremo de la Nación.- Oscar Bonilla Bradanovic, General de División, Ministro de Defensa Nacional.- Nicanor Díaz Estrada, General de Brigada Aérea, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Hosmán A. Pérez Sepúlveda, Subsecretario de Carabineros.
