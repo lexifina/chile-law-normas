@@ -1,0 +1,2 @@
+1°.- Autorizase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Los Huillines Limitada, de Arauco, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2°.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva reducida a escritura pública el día 23 de julio de 1987, ante don Anfión Podlech Romero, Notario Público de Arauco, y anotada en el correspondiente repertorio bajo el número 51.
