@@ -1,0 +1,1 @@
+Art. 3.- La Dirección de Vialidad autorizará los accesos a los caminos públicos de conformidad a las normas establecidas en la presente resolución, sin perjuicio de lo establecido en el inciso 2º art. 56 de la Ley General de Urbanismo y Construcción.
