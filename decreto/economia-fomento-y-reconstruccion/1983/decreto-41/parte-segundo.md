@@ -1,0 +1,1 @@
+Artículo segundo: Las fórmulas tarifarias establecidas en el artículo primero de este decreto regirán hasta el mes de Octubre de 1984, de acuerdo con lo estipulado en el artículo 7° transitorio del citado DFL N° 1.
