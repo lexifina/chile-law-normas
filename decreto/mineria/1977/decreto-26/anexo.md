@@ -1,0 +1,10 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+Departamento Jurídico
+Cursa con alcance decreto Nº 26, de 1977, del Ministerio de Minería.
+Nº 33.202.- Santiago, 27 de Mayo de 1977.
+Esta Contraloría General ha dado curso regular al documento del rubro, por el cual se aprueba el Estatuto del Personal de la Comisión Chilena del Cobre, en atención a que se ajusta a las normas legales que le sirven de fundamento, pero cumple con hacer presente que el acto administrativo que se cursa no constituye un decreto supremo propiamente tal, sino que un decreto con fuerza de ley, por haber sido dictado en virtud de la facultad otorgada al Presidente de la República por el artículo 2º transitorio del D.L. 1.349, de 1976, que creó la Comisión Chilena del Cobre, y considerando que el D.L. Nº 1.583, de 1976, otorgó un nuevo plazo para el ejercicio de dicha facultad.
+Al margen de lo anotado precedentemente, cabe destacar, en lo que atañe al artículo 3º del documento del rubro, que este Organismo Fiscalizador entiende que la provisión de los empleos de esa Comisión que correspondan a las categorías 2a., 3a. y 4a., la que se efectuará "por acuerdo del Consejo de la Institución, a propuesta del Vicepresidente Ejecutivo", se materializará, en todo caso, a través de una resolución dictada por esta última autoridad.
+Del mismo modo, este Organismo de Control entiende que la regla del artículo 3º transitorio no tiene otro alcance que el de precisar que tanto el ingreso a esa institución como el ascenso de su personal se efectuará discrecionalmente por el Vicepresidente Ejecutivo, salvo tratándose de los cargos de las categorías 2, 3 y 4, al tenor de lo que señala el artículo 3º del presente decreto.
+Por último, es preciso hacer presente que en el artículo 2º falta la palabra "Nacional" entre "Caja" y "de" y que la derogación que ordena el artículo 9º dice relación con los decretos con fuerza de ley Nºs. 101 y 130, de 1966, del Ministerio de Minería, y no como se indica en el texto.
+Transcríbase al Departamento de Toma de Razón y Registro.- Dios guarde a US.- Héctor Humeres M., Contralor General de la República.
+Al señor Ministro de Minería Presente.
