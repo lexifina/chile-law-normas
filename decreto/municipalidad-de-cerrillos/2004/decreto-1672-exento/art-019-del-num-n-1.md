@@ -1,0 +1,1 @@
+Artículo 19°: En edificios o casas de hasta tres pisos de altura, los residuos sólidos domiciliarios se deberán almacenar en recipientes adecuados para este fin y que cumplan con las características establecidas en el capítulo IV de la presente Ordenanza.

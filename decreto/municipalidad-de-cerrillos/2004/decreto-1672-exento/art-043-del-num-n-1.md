@@ -1,0 +1,2 @@
+Artículo 43°: En los centros públicos o privados, viviendas, mercados, galerías de alimentación, centros sanitarios, entre otros, la retirada de los residuos sólidos domiciliarios, correrá a cargo del servicio municipal competente, y/o terceros según corresponda, pero no el barrido y limpieza de los mismos.
+Estas últimas operaciones tendrán que realizarse con la frecuencia que sea necesario para mantener los locales en debidas condiciones de salubridad e higiene.
