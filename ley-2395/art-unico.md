@@ -1,0 +1,1 @@
+Artículo único.- Se declara de abono, para los efectos de su retiro, al sarjento-mayor don Antonio D. Hurtado dos años cuatro meses i diecinueve dias, tiempo que permanecio fuera del Ejército con motivo de los sucesos políticos del año 1891.
