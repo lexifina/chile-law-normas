@@ -1,0 +1,2 @@
+Por resolución Nº930, de 20 de mayo de 1999, autorízase a PESQUERA LA PENINSULA S.A., para ampliar las actividades de pesca autorizadas por las resoluciones Nº543 de 1988, Nº641 de 1996, Nº1.455 de 1996, Nº1.876 de 1996, Nº42 de 1999 y Nº43 de 1999, todas de esta Subsecretaría.
+La interesada podrá realizar actividades pesqueras extractivas con la nave ''Loa 5'', en el litoral de la I y II Regiones, respecto del recurso Anchoa blanca.
