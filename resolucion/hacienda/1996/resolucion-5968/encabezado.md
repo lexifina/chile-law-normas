@@ -1,0 +1,3 @@
+FIJA PERIODO DE FUNCIONAMIENTO DE PASOS FRONTERIZOS Núm. 5.968.- Valparaíso, 23 de agosto de 1996.- Vistos: El Fax N° 391/96 de la Dirección de Fronteras y Límites del Estado en que pide se habiliten temporalmente entre el 15 de Noviembre de 1996 y el 15 de Abril de 1997 los pasos fronterizos que se individualizan, a fin sean utilizados en veranadas de ganado en el marco de un plan de acción entre el Servicio Agrícola y Ganadero (SAG) de Chile y el Servicio Nacional de Sanidad Animal (SENASA) de Argentina, a fin de paliar la grave situación de los criadores de ganado de la IV Región, por la prolongada sequía;
+Teniendo presente: Lo dispuesto en el inciso segundo del artículo 4° de la Ordenanza de Aduanas, dicto la siguiente;
+R e s o l u c i ó n:
