@@ -1,0 +1,1 @@
+Apruébase, de conformidad al 2.2.2 de las Bases de Licitación de Vías 1998, la modificación de recorrido presentada por la empresa Transporte de Pasajeros Macul S.A., relativa al servicio Nº 627, contenida en el oficio ordinario de esta Secretaría Regional Nº 1.175, de 9 de marzo de 2000.
