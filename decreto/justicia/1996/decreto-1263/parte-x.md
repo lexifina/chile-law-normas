@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Estadio Arabe de Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 13 de mayo y 11 de noviembre de 1996, otorgadas ante los Notarios Públicos de Concepción, don Manuel Vicente Córdova Salinas, suplente del titular don Enrique Herrera Silva, la primera y ante este último, la segunda, respectivamente.
