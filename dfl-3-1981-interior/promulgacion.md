@@ -1,0 +1,2 @@
+Tómese razón, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHETUGARTE, General de Ejercito, Presidente de la República.- Sergio Fernández Fernández, Ministro del Interior.- Sergio de Castro Spikula, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Enrique Montero Marx, General de Brigada Aérea (J), Ministro Subsecretario del Interior.
