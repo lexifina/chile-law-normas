@@ -1,0 +1,1 @@
+Artículo séptimo: Los Institutos Profesionales podrán funcionar como tales después de obtenida la correspondiente autorización del Ministerio de Educación, según las normas de los artículos siguientes y de haber aprobado sus programas de estudios según se establece en los artículos 11° y siguientes.
