@@ -1,0 +1,3 @@
+Artículo único: Los Prácticos Agrícolas que acrediten 15 o más años de trabajo en actividades técnico-profesionales, serán considerados para todos los efectos legales como técnicos de nivel medio agrícola.
+Asimismo, serán válidas para estos efectos, las actividades docentes sistemáticas desempeñadas en la educación técnico-profesional.
+Los interesados deberán elevar una solicitud ante el Secretario Regional Ministerial de Educación correspondiente, acompañada de los certificados de estudios, los certificados que acrediten los años de trabajo y un certificado de título. Analizados los antecedentes, la autoridad regional otorgará el título de técnico de nivel medio agrícola.
