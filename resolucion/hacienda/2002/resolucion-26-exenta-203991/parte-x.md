@@ -1,0 +1,1 @@
+Desígnase al Director Regional de la Dirección Regional Metropolitana Santiago Centro, para los efectos de dar cumplimiento a lo dispuesto en el Nº 1 del artículo 64 de la ley Nº 19.712, respecto de los donatarios que tengan su domicilio en la Región Metropolitana.
