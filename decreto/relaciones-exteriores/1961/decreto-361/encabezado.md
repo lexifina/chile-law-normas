@@ -1,0 +1,4 @@
+PROMULGA EL TRATADO ANTARTICO
+Núm. 361.
+JORGE ALESSANDRI RODRIGUEZ
+Presidente de la República de Chile
