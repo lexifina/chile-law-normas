@@ -1,7 +1,7 @@
-ESTABLECE OBLIGACION DE PRESENTAR DECLARACION JURADA SOBRE RETIROS
+ESTABLECE OBLIGACION DE PRESENTAR DECLARACION JURADA
+SOBRE RETIROS
 Santiago, 28 de Diciembre de 1993.- Hoy se ha resuelto lo que sigue:
-Núm. 6.835 exenta.- Vistos: Lo dispuesto en el artículo 6°, letra A), N° 1 del Código Tributario, en el inciso 8° del artículo 60° del mismo cuerpo legal y en los artículos 1° y 7° de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el Art. 1° del D.F.L.
-N° 7, del Ministerio de Hacienda, publicado en el Diario Oficial el 15 de Octubre de 1980, y
+Núm. 6.835 exenta.- Vistos: Lo dispuesto en el artículo 6°, letra A), N° 1 del Código Tributario, en el inciso 8° del artículo 60° del mismo cuerpo legal y en los artículos 1° y 7° de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el Art. 1° del D.F.L. N° 7, del Ministerio de Hacienda, publicado en el Diario Oficial el 15 de Octubre de 1980, y
 Considerando:
 1°.- Que, conforme a las disposiciones contenidas en el D.L. N° 824, de 1974, sobre Ley de Impuesto a la Renta, las sociedades de personas, sociedades en comandita por acciones y comunidades que declaran en la Primera Categoría, mediante contabilidad completa, quedan afectadas con el impuesto de la señalada categoría, respecto de las rentas afectivas generadas o devengadas, en tanto que los socios, socios gestores de tales sociedades y comuneros de comunidades que se encuentran en la situación descrita anteriormente, se afectan por esas mismas rentas con los impuestos Global Complementario o Adicional, según corresponda, cuando ellas son retiradas.
 2°.- Que, por su parte, las sociedades y comunidades señaladas en el número anterior, acogidas al régimen de tributación optativo simplificado a que se refiere el artículo 14 bis de la referida Ley de Impuesto a la Renta, deben tributar con el Impuesto de Primera Categoría y sus socios con Global Complementario o Adicional, según corresponda, por todas las rentas o utilidades retiradas.
