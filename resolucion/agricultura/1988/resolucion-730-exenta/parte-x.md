@@ -1,0 +1,5 @@
+I.- Agrégase en el No. 1 de la resolución No. 676 exenta, de 17 de Noviembre de 1988, de este origen, como letra c, el siguiente texto:
+"C. Asimismo, será exigible a los propietarios del ganado que se traslade a los campos de veranada y a los propietarios del ganado que actualmente ocupen dichos campos, la designación de un Médico Veterinario particular, quien deberá efectuar visitas periódicas al lugar en que se encuentren los animales, a objeto de vigilar su estado sanitario.
+Tal designación deberá acreditarla el interesado conjuntamente con la solicitud que presente, para obtener la autorización del Servicio de traslado de ganado a campos de pastoreo en pre y alta cordillera.
+En el caso en que los animales ya se encuentren en los campos de pastoreo, el interesado deberá efectuar la designación de Veterinario a la brevedad y comunicarla al Servicio en el plazo máximo de 10 días contados desde la publicación de la presente".
+II.- Téngase la presente resolución como parte integrante de la resolución que se complementa.
