@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el artículo 63º de la ley número 16.068 será aplicable durante el año 1965, a todos los ítem de los distintos programas del Presupuesto Corriente en moneda nacional de la Subsecretaría de Marina."
