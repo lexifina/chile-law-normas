@@ -1,0 +1,1 @@
+Artículo segundo.- Los valores que se perciban por este concepto se depositarán en una cuenta corriente del Banco del Estado de Chile, pasarán a formar parte de los recursos propios de la Dirección de Industria y Comercio y serán utilizados para financiar parte de sus gastos de operación.
