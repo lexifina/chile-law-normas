@@ -1,0 +1,1 @@
+Agrégase al final del inciso 1.o del artículo 205 del Reglamento de Explotación de Servicios Eléctricos de Alumbrado y Fuerza Motriz, aprobado por decreto del Ministerio del Interior N.o 3,386, de 16 de Agosto de 1935, y modificado por decretos del citado Ministerio N.os 417, de 30 de Enero de 1940, y 3,662, de 15 de Septiembre de 1944, la frase: "" por Kwh. consumido".
