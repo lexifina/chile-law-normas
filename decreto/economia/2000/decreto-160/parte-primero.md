@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Gasoducto Taltal Limitada, Rol Unico Tributario 77.032.280-4, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural para el ramal ''Conexión Gasoducto Taltal - Fundición Alto Norte'', en la Segunda Región.
