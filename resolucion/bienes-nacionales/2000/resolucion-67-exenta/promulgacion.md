@@ -1,0 +1,1 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, publíquese en extracto en el Diario Oficial, comuníquese y archívese.- Por orden del Presidente de la República, Juan Espinoza Millán, Secretario Regional Ministerial.
