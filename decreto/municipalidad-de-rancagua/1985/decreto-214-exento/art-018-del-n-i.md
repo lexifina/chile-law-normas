@@ -1,0 +1,2 @@
+Artículo 18º.- Los profesionales competentes serán los que especificarán y diseñarán las características técnicas de los avisos, adecuadas a su forma de expresión, emplazamiento, estructuración y materialización.
+Todos los diseños de las formas propagandísticas reglamentadas por la presente ordenanza, deberán cumplir con las normas chilenas relativas a la seguridad, resistencia y estabilidad de las mismas, considerando factores tales como asismicidad, reacción al viento, comportamiento de materiales y sistemas eléctricos, an lisis de suelo y fundaciones, entre otras.
