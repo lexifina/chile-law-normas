@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Mutual Santiago Watt, San Eugenio'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de diciembre de 1997, 26 de noviembre de 1998, 22 de abril de 1999 y 1 de febrero de 2000, todas otorgadas ante el Notario de Santiago, don Arturo Carvajal Escobar.
