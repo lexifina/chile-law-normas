@@ -1,0 +1,1 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica de la entidad denominada "Corporación Educacional La Aurora de Chile", concedida por Decreto Supremo de Justicia No. 116, de 29 de enero de 1982 y domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
