@@ -1,0 +1,38 @@
+1º.- Llámase a inscripción para postular al Plan Piloto de Movilidad Habitacional, a los propietarios de viviendas de las poblaciones señaladas en el considerando a) de esta resolución, conforme a las siguientes alternativas contempladas en el artículo 23 bis A) del D.S. Nº 62 (V. y U.), de 1984, agregado por el DS Nº 296 (V. y U.), de 2000:
+a) Vender al Serviu la vivienda primitivamente adquirida para adquirir de éste otra vivienda o permutar con el Serviu la vivienda primitivamente adquirida por otra vivienda. El precio de la vivienda primitiva será igual al valor, expresado en Unidades de Fomento, en que el Serviu le vendió la vivienda primitiva, el cual comprenderá el subsidio recibido, el ahorro aportado y el monto amortizado del crédito hipotecario obtenido. Si el precio de la nueva vivienda supera el de la vivienda readquirida por el Serviu, éste le otorgará al beneficiario un subsidio de hasta 50 Unidades de Fomento, pudiendo otorgarle, además, un crédito en las condiciones señaladas en la letra c) del artículo 21 del DS Nº 62 (V. y U.), de 1984, con el fin de enterar el precio de la nueva vivienda.
+b) Vender al Serviu la vivienda primitiva recibiendo el precio, calculado en la misma forma señalada en la alternativa anterior, en un certificado que incluirá un subsidio adicional de 80 Unidades de Fomento, para adquirir otra vivienda en el mercado inmobiliario. Del monto de este subsidio se podrá destinar hasta el equivalente a 3 Unidades de Fomento para financiar la contratación por el Serviu de servicios de asistencia técnica al beneficiario para la adquisición de la vivienda. Si el valor de la nueva vivienda excede el monto indicado en el certificado, el beneficiario deberá solventar la diferencia con recursos propios o mediante un préstamo obtenido del sector financiero privado.
+c) Vender al Serviu la vivienda primitiva para que éste la repare o rehabilite, readquiriendo luego del Serviu esa misma vivienda reparada u otra de la misma población. El precio de la vivienda primitiva se calculará de la misma forma señalada en la letra a) precedente. El precio de la vivienda reparada lo enterará el beneficiario con el precio de readquisición pagado por el Serviu; con un crédito que éste le otorgará en las condiciones señaladas en la letra c) del artículo 21 del DS Nº 62 (V. y U.), de 1984, de un monto equivalente al saldo insoluto de la deuda proveniente del préstamo obtenido para la compra de la vivienda readquirida por el Serviu, sumado a los dividendos en mora y a los intereses penales correspondientes, más un subsidio que le otorgará el Serviu, de un monto equivalente al requerido para enterar el precio de la vivienda reparada o rehabilitada.
+2º.- Fíjase en el equivalente a 228.000 Unidades de Fomento (U.F.), el monto de los recursos presupuestarios que se destinarán para el financiamiento de las operaciones de movilidad habitacional contempladas en los incisos segundo, tercero y cuarto del artículo 23 bis A) del D.S. Nº 62 (V. y U.), de 1984, incluidos en ese monto los recursos necesarios para cubrir los subsidios adicionales a que se refieren esos mismos incisos, para el llamado a postulación a que se refiere la presente resolución.
+3º.- El Serviu Metropolitano mantendrá abiertas las inscripciones para postular al llamado para el sistema de movilidad habitacional, dispuesto en el número 1º de la presente resolución, entre el 18 de diciembre de 2000 y el 12 de enero de 2001, ambas fechas inclusive, período durante el cual procederá a la recepción de las solicitudes de postulación y de los documentos que deben acompañarla, además, de proporcionar la información que requieran los interesados en postular a este llamado.
+4º.- La modalidad de postulación será colectiva, seleccionándose grupos de postulantes por estricto orden de puntaje o prelación, independiente de la modalidad o alternativa de postulación, hasta copar los recursos dispuestos para este llamado. Los integrantes del grupo deberán pertenecer, a lo menos, a todos los propietarios colindantes a una misma caja de escalera de un block o edificio, por lo que no se considerarán en la selección, grupos que no contengan ese mínimo.
+5º.- Para la sección de los postulantes que operarán a través de sistema de movilidad habitacional regulado por el artículo 23 bis A) del D.S. Nº 62 (V. y U.), de 1984, se aplicará el siguiente sistema de selección:
+1.- Se determinará la situación de deuda de cada postulante en los siguientes términos:
+Número de dividendos de atraso = (mora + intereses
+penales) / monto dividendo
+El número de dividendo se determinará como la parte entera del cálculo anterior.
+2.- Se asignará un puntaje a cada postulante de acuerdo a la escala siguiente:
+Puntos Situación deuda del postulante
+100 Deuda totalmente pagada o con uno o más
+dividendos aún no vencidos a la fecha de
+postulación, pagados anticipadamente.
+90 Deudor al día
+80 Deudor con 1 dividendo de atraso
+70 Deudor con 2 dividendos de atraso
+60 Deudor con 3 dividendos de atraso
+50 Deudor con 4 a 6 dividendos de atraso
+40 Deudor con 7 a 9 dividendos de atraso
+30 Deudor con 10 a 12 dividendos de atraso
+20 Deudor con 13 a 24 dividendos de atraso
+10 Deudor con 25 o más dividendos de atraso
+0 Deudor sin ningún dividendo pagado
+3.- El puntaje de cada grupo se obtiene como el promedio aritmético de los puntajes individuales de los postulantes que lo conforman. Para estos efectos el puntaje se determinará utilizando hasta 4 decimales.
+4.- La selección se efectuará por grupo, debiendo incorporarse la totalidad de sus integrantes o ninguno de ellos si los recursos disponibles al momento de efectuarse el corte no fueren suficientes para atenderlos a todos, en cuyo caso se podrá seleccionar al grupo que siga en el orden de prelación, que alcance al ser atendido en su totalidad, con los recursos sobrantes, independientemente de la alternativa de solución a la que postulen.
+5.- El orden de prioridad de los grupos se determinará según el puntaje promedio obtenido.
+6.- En la eventualidad de tener que dirimir entre dos o más grupos con el mismo puntaje, se aplicarán los siguientes criterios y en el mismo orden:
+* Tendrá un mayor orden de prioridad, el grupo que incorpore un mayor número relativo de postulantes que opten por la alternativa señalada en la letra b) del número 1º de esta resolución.
+* De mantenerse la igualdad, se priorizará por el grupo que incorpore un mayor número relativo de postulantes con deuda totalmente pagada o con uno o más dividendos aún no vencidos a la fecha de postulación, pagados anticipadamente.
+* De mantenerse la igualdad, se priorizará por el grupo que incorpore un mayor número relativo de postulantes con deudores al día.
+* De mantenerse la igualdad, se priorizará por el grupo que tenga una deuda total relativa menor.
+* De mantenerse la igualdad, se resolverá por sorteo.
+6º.- Mediante resolución de la Directora del Serviu Metropolitano, que se publicará en un periódico de circulación nacional o regional a lo menos, se aprobarán las nóminas de postulantes seleccionados.
+7º.- Los postulantes seleccionados tendrán un plazo de 90 días corridos, contados desde la fecha de la publicación de los resultados de la selección, para desalojar las viviendas que habitan, a objeto de proceder a su reparación o rehabilitación. En caso de no hacerlo en el plazo establecido, el grupo completo que integra podrá ser excluido de la selección, en cuyo caso el Serviu Metropolitano podrá disponer que se atienda en su lugar, con los recursos que queden disponibles por esta circunstancia, al grupo que no hubiere resultado seleccionado, que siga en el orden de prelación establecido.
