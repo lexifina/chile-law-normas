@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Asociación General de Pensionados Facela Laja'', con domicilio en la provincia del Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de septiembre de 1998 y 18 de abril de 2000, otorgadas en la Notaría Pública de Concepción, de doña María Eugenia Rivera González.
