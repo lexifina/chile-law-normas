@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Vicente Pérez Rosales" a la Escuela Básica F N° 567 y "Pierre Mendés France" a la Escuela Diferencial F N° 655 de San Pedro, ambas de la comuna y provincia de Concepción, VIII Región del Bío Bío.
