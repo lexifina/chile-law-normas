@@ -1,0 +1,1 @@
+Dado en la Sala de mi despacho y refrendado por el Ministro de Relaciones Exteriores a los veinticuatro días del mes de agosto de mil novecientos setenta y uno. - JOSÉ TOHA GONZÁLEZ. - Alejandro Ríos.
