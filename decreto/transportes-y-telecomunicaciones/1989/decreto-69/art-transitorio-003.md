@@ -1,1 +1,0 @@
-Artículo 3° Durante el año 1989, el Ministerio de Transportes y Telecomunicaciones podrá diferir la aplicación de algunos de los ensayos referidos en el artículo 3° del presente Decreto Supremo, como asimismo variar los índices a que se refiere el artículo 2°.
