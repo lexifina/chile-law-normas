@@ -1,0 +1,2 @@
+1.- Concedese personalidad jurídica a la entidad denominada "Congregación Espíritu Cristiano Alfa - Meridiano de la Tierra", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de Julio de 1989 y 12 de Junio de 1990, otorgadas ante los Notarios Públicos de Antofagasta, don Carlos Fermín Conzález Díaz, suplente de doña Elvira Mary Brady Roche, y ante esta última, respectivamente.
