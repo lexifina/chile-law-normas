@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Extensión Cultural Procultura", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 07 de noviembre de 1989 y 11 de enero de 1990, otorgadas ante los Notarios Públicos de La Cisterna, don Andrés Rodríguez Cruchaga y de Santiago, don Jorge Zañartu Squella, suplente de don Patricio Zaldívar Mackenna, respectivamente.
