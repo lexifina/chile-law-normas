@@ -1,0 +1,1 @@
+Amplíase la Resolución Exenta de Hacienda No. 38, de 1990, que designa representante titular del Ministro de Hacienda en la Comisión Nacional encargada de investigar la existencia de distorsiones de precios de las mercaderías importadas en el sentido de designar como subrogante a don Pablo Piñera Echenique, Subsecretario de Hacienda .
