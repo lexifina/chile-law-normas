@@ -168,7 +168,6 @@ Sector Punto Latitud S. Longitud W.
 Sureste de 1 50°51'04,00" 74°11'10,00"
 Isla Chatham 2 50°51'08,00" 74°13'45,00"
 3 50°50'50,00" 74°17'22,00"
-b)
 Area: Isla Owen y Canales Adyacentes (Plano N° 8)
 Carta Shoa N° 1001. Esc. 1:100.000. 1a. Ed. 12 Agosto 1953.
 Sector Punto Latitud S. Longitud W.
@@ -569,7 +568,6 @@ Punto Latitud S. Longitud W.
 21 52°37'40,90" 73°31'45,00"
 22 52°37'40,90" 73°38'46,06"
 23 52°37'40,90" 73°39'56,20"
-D.O. 17.07.1995
 Area: Bahía Beaufort y Canales Adyacentes (Plano N° 15) Carta Shoa N° 1105. Esc. 1:100.000. 3a. Ed. 21 diciembre 1950.
 Sector Punto Latitud S. Longitud W.
 Isla Merino 1 52°42'00,00" 73°26'20,70"
@@ -928,7 +926,9 @@ Jerónimo 2 53°15'08,00" 72°24'06,00"
 4 53°14'39,00" 72°28'44,00"
 5 53°13'18,00" 72°32'54,00"
 6 53°12'15,00" 72°33'03,00"
-7 53°12'13,00" 72°32'42,00
+7 53°12'13,00" 72°32'42,00"
+8 53°13'09,00" 72°32'35,00"
+9 53°14'25,00
 Brazo Núñez 1 53°21'00,00" 72°30'22,00"
 2 53°20'45,00" 72°30'05,00"
 3 53°19'10,00" 72°31'56,00"
@@ -1319,7 +1319,8 @@ Fondeadero
 Radio de
 Borneo 1
 Cable A 53º10.19,48" 73º29.44,16"
-Area: Ribera Weste del canal Valdés (Plano Nº 9) Carta Shoa Nº 1101 esc. 1:150.000. 1a. Ed. 1929.
+Area: Ribera Weste del canal Valdés (Plano Nº 9) Carta
+Shoa Nº 1101 esc. 1:150.000. 1a. Ed. 1929.
 Punto Latitud S. Longitud W.
 1 51°55'15,00" 72°54'11,00"
 2 51°56'34,00" 72°54'30,00"
