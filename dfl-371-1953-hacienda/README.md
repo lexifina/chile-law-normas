@@ -1,6 +1,6 @@
 # DFL 371: FIJA TEXTO DEFINITIVO Y REFUNDIDO DE LAS DISPOSICIONES SOBRE IMPUESTOS DE TIMBRES, ESTAMPILLAS Y PAPEL SELLADO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=201293&idVersion=1953-08-03>
-- Date: 1953-08-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de agosto de 1953 (1953-08-03); publicada en el Diario Oficial el 3 de agosto de 1953, promulgada el 25 de julio de 1953)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=201293&idVersion=1963-09-14>
+- Date: 1963-09-14 (LeyChile (BCN), versión «Última Versión» vigente desde el 14 de septiembre de 1963 (1963-09-14))
 - Text layer: html
 - Units: 62
