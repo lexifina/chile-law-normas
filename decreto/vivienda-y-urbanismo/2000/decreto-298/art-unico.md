@@ -1,0 +1,3 @@
+Artículo único.- Agrégase el siguiente inciso al artículo transitorio del D.S. Nº 147 (V. y U.), de 2000:
+''Las modificaciones introducidas al inciso segundo de la letra b) del artículo 4º y al inciso tercero del artículo 25 bis del D.S. Nº 44 (V. y U.), de 1988, por los números 2 y 20 del artículo primero de este decreto, que impiden postular nuevamente al Subsidio Habitacional a los que hubieren restituido al Serviu el subsidio directo y el subsidio implícito recibidos, no serán aplicables a las personas que hubieren efectuado esa restitución con anterioridad a la fecha de entrada en vigencia de dicha modificación.''.
+Por razones de urgencia la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
