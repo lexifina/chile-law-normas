@@ -2,39 +2,49 @@
 a) Usuarios Finales
 a.1 Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL= CFxIN1
-a.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
+a.2 Cargo variable por consumo de agua potable
+en período no punta ($/m3): CVAP
 CVAP= CV1 x IN2 + CV4 x IN5
-a.3. Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
+a.3. Cargo variable por consumo de agua potable
+en período punta ($/m3): CVAPP
 CVAPP= CV2 x IN3 + CV5 x IN6
-a.4 Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
+a.4 Cargo variable por sobreconsumo de agua
+potable en período punta ($/m3): CVAPP2
 CVAPP2= CV3 x IN4 + CV6 x IN7
-a.5 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
+a.5 Cargo variable por servicio de alcantarillado
+de aguas servidas ($/m3): CVAL
 CVAL= CV7 x IN8 + CV8 x IN9
-b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, a Abril de 2001, son los que a continuación se señalan:
+b) La descripción de las variables incorporadas
+en las fórmulas tarifarias anteriores y sus
+respectivos valores, a Abril de 2001, son los
+que a continuación se señalan:
 b.1) Definición de cargos:
 Variable Definición Valor
-CF Cargo fijo por cliente. 38
+CF Cargo fijo por cliente. 384
 CV1 Cargo variable por producción de
-agua potable en período no punta. 66,7
+agua potable en período no punta. 66,71
 CV2 Cargo variable por producción de
-agua potable en período punta. 71,7
+agua potable en período punta. 71,74
 CV3 Cargo variable de sobreconsumo por
 producción de agua potable en
-período punta. 137,5
+período punta. 137,55
 CV4 Cargo variable por distribución de
-agua potable en período no punta. 62,8
+agua potable en período no punta. 62,86
 CV5 Cargo variable por distribución de
-agua potable en período punta. 62,0
+agua potable en período punta. 62,07
 CV6 Cargo variable de sobreconsumo por
 distribución de agua potable en
-período punta. 177,8
+período punta. 177,89
 CV7 Cargo variable por recolección de
-aguas servidas. 69,7
+aguas servidas. 69,74
 CV8 Cargo variable por disposición de
-aguas servidas. 86,2
+aguas servidas. 86,28
 b.2) Polinomios de Indexación:
-IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, e IN15:
-polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
+IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9,
+IN10, IN11, IN12, IN13, IN14, e IN15:
+polinomios de indexación de tarifas. Se
+calculan utilizando la siguiente fórmula
+general:
 INi= ai x IIPC + bi x IIPMI + ci x IIPMN
 donde:
 IIPC : Indice del Indice de Precios al
@@ -104,8 +114,7 @@ Contaminación alta 4 116.556
 Contaminación media 2 192.201
 Contaminación baja 1 201.425
 La identificación de las industrias a controlar en cada uno de estos subgrupos definidos según contaminación se realizará de acuerdo a las tablas Nº 5 (Parámetros según actividad económica) y Nº 6 (Descripción de actividades según código CIIU) del punto Nº 6.2 de la NCh 609/98. En el caso de que algunas de las industrias presente más de un tipo de contaminación o parámetros, la frecuencia de muestreo corresponderá al tipo mayor que se seleccione medir.
-b) Cobro por revisión de proyectos y emisión de informe técnico
-El cobro a realizar por cada proyecto revisado por el prestador y su correspondiente informe técnico, corresponderá a:
+b) Cobro por revisión de proyectos y emisión de informe técnico El cobro a realizar por cada proyecto revisado por el prestador y su correspondiente informe técnico, corresponderá a:
 Concepto
 Porcentaje de la Inversión del proyecto 0,58%
 Valor mínimo a cobrar (UF) 10
@@ -113,7 +122,8 @@ Valor máximo a cobrar (UF) 45
 El valor de estos cobros se calculará utilizando el valor de la Unidad de Fomento (UF) que publica el Banco Central, considerando el valor del día en que la prestadora emita el informe técnico respectivo.
 2.7 La facturación del consumo de agua potable correspondiente a pilones de cargo municipal, instalados para el abastecimiento de viviendas de campamentos de emergencia, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1 de este decreto, considerando un consumo estimado de acuerdo al determinado por resolución de la entidad normativa, y un cargo fijo cliente por pilón.
 2.8 La facturación a usuarios de los servicios de alcantarillado de aguas servidas que tengan fuente propia de agua potable, se efectuará aplicando el cargo fijo cliente y demás fórmulas tarifarias aplicables a los servicios de recolección y disposición de aguas servidas que correspondan, establecidas en los puntos 1 y 2.4 de este decreto, las que se aplicarán a los volúmenes de descargas que se determinen por cualquiera de las formas que considera el artículo 54º del decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción, y considerando las instrucciones que al efecto ha emitido la Superintendencia de Servicios Sanitarios.
-2.9 La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en los puntos 1, 2.2 y 2.3 de este decreto, en la forma que considera el artículo 55º del decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción, y considerando las instrucciones que al efecto ha emitido la Superintendencia de Servicios Sanitarios.
+2.9 La facturación a edificios y conjuntos
+residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en los puntos 1, 2.2 y 2.3 de este decreto, en la forma que considera el artículo 55º del decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción, y considerando las instrucciones que al efecto ha emitido la Superintendencia de Servicios Sanitarios.
 2.10 Los grifos contra incendio pagarán:
 $1.410 x IN10 pesos por grifo.
 El índice IN10 corresponde a lo definido en el punto 1 de este decreto.
@@ -139,14 +149,11 @@ El índice IN11 corresponde al definido en el punto 1 de este decreto.
 3.1 Aporte de financiamiento reembolsable por capacidad de producción de agua potable
 ($/m3): AFRP.
 AFRP= CCP x IN12
-3.2 Aporte de financiamiento reembolsable por capacidad de distribución de agua potable
-($/m3): AFRD.
+3.2 Aporte de financiamiento reembolsable por capacidad de distribución de agua potable ($/m3): AFRD.
 AFRD= CCD x IN13
-3.3 Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas
-($/m3): AFRR:
+3.3 Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3): AFRR:
 AFRR= CCR x IN14
-3.4 Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas
-($/m3): AFRT:
+3.4 Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3): AFRT:
 AFRT= CCT x IN15
 La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores son los indicados a continuación:
 Variable Definición Valor
