@@ -1,0 +1,6 @@
+REEMPLAZA NUMERAL 1.2 DEL CAPITULO II-69 DEL MANUAL DE TRAFICO TERRESTRE
+Núm. 9.291.- Valparaíso, 21 de diciembre de 1995.- Vistos: Los informes emitidos por los Departamentos Nacionales de Operaciones, Jurídico y Supervisión, relativos al sistema de pasavantes establecido en el artículo 21 del D.F.L. N° 341, de 1977 y en el artículo 43 del Decreto de Hacienda N° 1.355, de 1976, que permite la admisión temporal al resto del país de los vehículos adquiridos por los residentes de zonas francas de extensión y que han sido importados desde las Zonas Francas de Iquique y Punta Arenas.
+Considerando:
+Que el actual procedimiento de otorgamiento de pasavantes no resguarda adecuadamente el acceso exclusivo de esta franquicia a las personas que reúnen las condiciones que la ley establece para ello.
+Que, asimismo, se hace necesario ajustar dicho procedimiento para lograr una mejor fiscalización que permita velar, en forma eficaz, el correcto uso de esta franquicia por parte de los usuarios del sistema, y Teniendo Presente: Las facultades que me confieren los artículos 21 inciso 9 del D.F.L. N° 341, 44 inciso final del Decreto de Hacienda N° 1.355, y, 4 números 7 y 8 del D.F.L. N° 329, Ley Orgánica del Servicio Nacional de Aduanas, dicto la siguiente
+Resolución:
