@@ -1,0 +1,2 @@
+Artículo transitorio.- Las modificaciones a los decretos supremos N° 44 (V. y U.), de 1988 y N° 167 (V. y U.), de 1986, dispuestas por el presente decreto, se aplicarán igualmente a certicados de subsidio correspondientes a llamados efectuados con anterioridad a la fecha de publicación de este decreto, por ser más convenientes para dichos beneficiarios.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
