@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 1.417 de 22 de noviembre de 1991, en el sentido de dejar establecido que don Ricardo Enrique Alid Aleuy, Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
