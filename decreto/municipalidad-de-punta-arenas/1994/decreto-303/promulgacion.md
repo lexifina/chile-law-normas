@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, transcríbase a los departamento municipales y una vez hecho, archívese.- Carlos González Yaksic, alcalde.- Silvia Alvarado Oyarzún, Secretaria Municipal.
