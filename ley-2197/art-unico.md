@@ -1,0 +1,1 @@
+ARTICULO UNICO. Elévase a subdelegacion el distrito de Boroa del departamento de Imperial, que tendrá los siguientes límites: al norte, los rios Cautín e Imperial, hasta la desembocadura del riachuelo de Mañin; al oriente i sur, el límite del departamento; i al poniente, el deslinde de la subdelegacion núm. 3. A esta nueva subdelegacion le corresponderá el núm 4.
