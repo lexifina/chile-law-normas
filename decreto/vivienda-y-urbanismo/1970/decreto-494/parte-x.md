@@ -1,0 +1,1 @@
+Apruébase el plano seccional "Ribera Sur", de Puerto Aysen, correspondiente a la suma de los planos Seccionales del área residencial y centro cívico presentados por la Corporación de Mejoramiento Urbano, modificando el Plano aprobado en sesión extraordinaria del 19 de Marzo de 1969.
