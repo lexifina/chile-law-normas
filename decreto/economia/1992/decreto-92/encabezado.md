@@ -1,0 +1,7 @@
+REGLAMENTA SUBASTA DE PERMISOS EXTRAORDINARIOS DE PESCA PARA LA UNIDAD DE PESQUERIA DE LA LETRA E) DEL ARTICULO 1° TRANSITORIO DE LA LEY GENERAL DE PESCA Y ACUICULTURA
+Núm. 92.- Santiago, 13 de Febrero de 1992.- Visto: Lo solicitado por la Subsecretaría de Pesca; el Artículo 32 N° 8 de la Constitución Política de la República; lo dispuesto en la Ley General de Pesca y Acuicultura N° 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por DS N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la Ley 19.106; el DFL N° 5, de 1983; la Ley 10.336.
+Considerando: Que el Artículo 4° transitorio inciso 3° de la Ley General de Pesca y Acuicultura asimiló la unidad de pesquería del recurso langostino colorado (Pleuroncodes monodon), declarada en estado de plena explotación, al régimen de pesquerías en recuperación.
+Que el régimen de pesquería en recuperación habilita a la Subsecretaría de Pesca para adjudicar en pública subasta el derecho a capturar el recurso langostino colorado.
+Que la Ley General de Pesca y Acuicultura ha dispuesto que un reglamento determine los procedimientos de la subasta y el establecimiento de cortes en los derechos a subastar.
+Decreto:
+REGLAMENTO SUBASTA DE PERMISOS EXTRAORDINARIOS DE PESCA DEL RECURSO LANGOSTINO COLORADO DE LA UNIDAD DE PESQUERIA DE LA LETRA E) DEL ARTICULO 1° TRANSITORIO DE LA LEY GENERAL DE PESCA Y ACUICULTURA
