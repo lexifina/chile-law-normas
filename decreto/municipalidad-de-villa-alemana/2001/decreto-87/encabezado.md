@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA LOCAL DEL PLAN SECCIONAL
+NORPONIENTE ''ARMAT''
+Núm. 87.- Villa Alemana, 23 de enero de 2001.
+D e c r e t o:
