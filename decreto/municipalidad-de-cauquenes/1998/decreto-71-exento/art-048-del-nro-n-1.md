@@ -1,0 +1,1 @@
+Art. 48.- La Municipalidad estará facultada para exigir cualquier proyecto habitacional o de construcción de establecimiento comercial, industrial, minero o de otro tipo, la implementación de un sistema adecuado de manejo y/o tratamiento de sus residuos sólidos y/o líquidos. En este contexto se puede considerar, entre otros, containers, incineradores, etc.
