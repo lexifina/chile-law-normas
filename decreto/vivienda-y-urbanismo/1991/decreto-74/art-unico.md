@@ -1,0 +1,3 @@
+Artículo único: Modifícase el D.S. N° 132 (V. y U.), de 1990, en el sentido de agregar a su artículo 9°, el siguiente inciso:
+"Sin perjuicio de lo dispuesto en el inciso anterior, los SERVIU podrán pagar por el deudor las costas referidas. Las sumas pagadas por este concepto serán incluidas en el saldo de la deuda respectiva, para todos los efectos; sin embargo, esta adición no será considerada para la clasificación del deudor en alguno de los grupos a que se refiere el artículo 1° de este reglamento.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de este decreto en el plazo de cinco días.
