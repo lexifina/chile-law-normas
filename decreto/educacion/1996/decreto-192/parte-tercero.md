@@ -1,0 +1,2 @@
+Artículo tercero: Los decretos y resoluciones que se dicten en virtud de la presente delegación deberán ser suscritos bajo la fórmula "Por orden del Presidente de la República".
+En los casos en que las materias de la presente delegación no tengan procedimientos fijados por ley o por reglamento, los decretos y resoluciones que se dicten en virtud de las mismas deberán ajustarse a los procedimientos que fije el Ministerio de Educación para dichos efectos.
