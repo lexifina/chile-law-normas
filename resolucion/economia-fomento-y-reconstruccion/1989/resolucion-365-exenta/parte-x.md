@@ -1,0 +1,3 @@
+1°- Autorízase a SGS Chile Ltda. para realizar las funciones de ensayos y otorgar los Certificados de Aprobación gue proceda, de acuerdo a lo establecido en los puntos 58.2, 58.3 y 58.6 del Reglamento para la Certificación de Productos Eléctricos, aprobado por DS No. 399, de 1985, del Ministerio de Economía, Fomento y Reconstrucción y su modificación según DS No. 152, del mismo Ministerio, al siguiente producto eléctrico:
+1.1.- Interruptor manual para instalación eléctrica fija, de uso doméstico y similar, para tensión nominal de hasta 440 V y corriente nominal de hasta 63 A.
+2°.- La presente Resolución entrará en vigencia una vez que haya sido publicada en el Diario oficial, por cuenta del interesado.
