@@ -1,6 +1,6 @@
 # DFL 1: ESTABLECE FORMA DE INSTALACION Y PLANTA DE PERSONAL;DE LA MUNICIPALIDAD DE PADRE LAS CASAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3480&idVersion=1996-07-20>
-- Date: 1996-07-20 (LeyChile (BCN), versión «Texto Original» vigente desde el 20 de julio de 1996 (1996-07-20); publicada en el Diario Oficial el 20 de julio de 1996, promulgada el 31 de mayo de 1996)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3480&idVersion=2001-12-05>
+- Date: 2001-12-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de diciembre de 2001 (2001-12-05))
 - Text layer: html
 - Units: 7
