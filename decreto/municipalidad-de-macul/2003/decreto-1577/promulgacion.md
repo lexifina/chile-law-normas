@@ -1,0 +1,1 @@
+- Luis Gómez Muñoz, Alcalde (S).- Sonia Pérez Sepúlveda, Secretario Municipal.
