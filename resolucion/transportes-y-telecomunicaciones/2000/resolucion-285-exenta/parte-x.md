@@ -1,0 +1,2 @@
+1º Autorízase el funcionamiento del Terminal de Transporte Público de Pasajeros, de propiedad de la Sociedad de Transportes Santa Rosa Ltda., ubicado en camino Temuco-Labranza (Ruta S-30) Km 5.5 ciudad de Temuco.
+2º Según lo establecido por el D.S. 47/92 del Ministerio de Vivienda y Urbanismo, dicho terminal se clasifica en la Categoría "C" con una capacidad de vehículos usuarios mayor que 50 e inferior a 101, y satisface los requisitos mínimos de infraestructura física que señalan las tablas Nº1 y 2 del Art. Nº4.13.8 del citado decreto.
