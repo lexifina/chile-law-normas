@@ -1,0 +1,1 @@
+Artículo único: Derógase el decreto supremo N° 1.120, de 2 de junio de 1993, del Ministerio de Salud, publicado en el Diario Oficial del 18 de diciembre de ese año, que aprueba reglamento de concursos para la provisión de cargos de profesionales funcionarios en los Servicios de Salud.
