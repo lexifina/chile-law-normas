@@ -1,0 +1,1 @@
+Artículo dieciocho: Para el sacrificio de estos animales se utilizarán los métodos permitidos por las ''Sociedades Protectoras de Animales''. Se sacrificarán sólo animales que tengan un mínimo de setenta y dos horas de haber sido capturados y después que se hayan agotado todas las instancias de ubicación de sus dueños, en el caso que ello sea posible.

@@ -1,0 +1,1 @@
+Artículo nueve: La operación de captura y/o recolección deberá efectuarse en un horario de poca circulación de personas por las calles y demás lugares de uso público, utilizándose una jaula grande y otra más chica, para perros pequeños, transportadas en un camión o camioneta apropiada y serán conducidos a los caniles que la Municipalidad tenga previamente instalados.
