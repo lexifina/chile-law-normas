@@ -72,15 +72,13 @@ Ambiente, por hoja 0,60 UTM
 14 Resolución modificación de deslindes 0,18 UTM
 17 Certificado perfil de calle 0,18 UTM
 Artículo Decimoséptimo
-Modificar
-5 Certificación y refrendación de planos
+Modificar 5 Certificación y refrendación de planos
 y documentos 0,18 UTM
 7 d) Venta Ordenanza de Publicidad
 al interior de los predios 0,6 UTM
 TITULO IV
 Derechos Municipales sobre Tránsito Transporte y Vehículos
-Artículo Octavo Agregar
-14 Permiso para plastificado de documentos,
+Artículo Octavo Agregar 14 Permiso para plastificado de documentos,
 por el
 período de
 renovación de Permisos de Circulación 0,50 UTM
@@ -91,46 +89,81 @@ Agregar
 Artículo Undécimo
 Agregar
 13 Las empresas deberán cancelar por la revisión, inspección y recepción de los estacionamientos y accesos de los proyectos de edificación como:
-construcción, remodelación, para ser destinado al Mejoramiento de la Vialidad Comunal. Por vivienda. 3,0 UTM
-14 Las empresas deberán cancelar por los permisos de Señalización Vial para trabajar en el B.N.U.P.
+construcción, remodelación, para ser destinado
+al Mejoramiento de la
+Vialidad Comunal. Por vivienda. 3,0 UTM
+14 Las empresas deberán cancelar
+por los permisos de Señalización Vial para trabajar en el B.N.U.P.
 Valor por día. 0,03 UTM
-15 Estarán exentos del pago de las tarifas del Servicio Comunal de Transporte los adultos mayores residentes en la comuna, previa entrega de credencial otorgada por el Municipio (65 años).
+15 Estarán exentos del pago de las tarifas del Servicio Comunal de Transporte los adultos mayores residentes en la comuna, previa entrega de credencial otorgada por el Municipio (65 años), y los alumnos de enseñanza básica y media municipalizada.
 Eliminar
-13 Las empresas constructoras ejecutarán obras de mejoramiento vial por cada vivienda construida o en su defecto realizarán un aporte para ser destinado al mejoramiento de la vialidad comunal equivalente por
+13 Las empresas constructoras ejecutarán obras de mejoramiento vial por cada vivienda construida o en su defecto realizarán un aporte para ser destinado al mejoramiento de la vialidad comunal
+equivalente por
 vivienda 10 UTM
 TITULO VII
 Derechos de propaganda con fines de lucro
 Artículo Decimocuarto Punto 9 Modificar
 Elementos publicitarios (con más una cara), en espacios públicos o privados, valor m² 10,8 UTM Por espacio para publicidad (hasta tres caras) anual, menor a 15 m²
 Agregar
-Publicidad, de una cara (cuya dimensión es menor a 15 m²) en espacios privados, públicos o municipales. Valor por m² por espacio para publicidad. Anual. 7,2 UTM
+Publicidad, de una cara (cuya dimensión es menor a 15 m²) en espacios privados, públicos o municipales. Valor por m²
+por espacio para publicidad. Anual. 7,2 UTM
 Publicidad, de una cara (cuya dimensión es igual o mayor a 15 m² y menor o igual a 30 m²) en espacios privados vistos desde la vía pública. Valor por
 m² por espacio para publicidad. Anual. 2,0 UTM
-Publicidad, de más de una cara (cuya dimensión es igual o mayor a 15 m² y menor o igual a 30 m²) en espacios privados.
-Valor por m² por espacio para publicidad. Anual. 7,0 UTM
-Publicidad, de una cara (cuya dimensión es mayor de 30 m²) en espacios privados vistos desde la vía pública. Valor por m² por espacio para publicidad. Anual. 2,0 UTM
-Publicidad, de más de una cara (cuya dimensión es mayor de 30 m²) en espacios privados.
-Valor por m² por espacio para publicidad. Anual. 3,0 UTM
-Publicidad, de una cara (cuya dimensión es igual o mayor a 15 m² y menor o igual a 30 m²) en espacios públicos o municipales.
-Valor por m² por espacio para publicidad. Anual. 5,0 UTM
-Publicidad, de más de una cara (cuya dimensión es igual o mayor a 15 m² y menor o igual a 30 m²) en espacios públicos o municipales. Valor por m² por espacio para publicidad. Anual. 7,0 UTM
-Publicidad, de una cara (cuya dimensión es mayor de 30 m²) en espacios públicos o municipales. Valor por m² por espacio para publicidad. Anual. 2,0 UTM
-Publicidad, de más de una cara (cuya dimensión es mayor de 30 m²) en espacios públicos o municipales. Valor por m² por espacio para publicidad.
+Publicidad, de más de una cara
+(cuya dimensión es igual o mayor a 15 m² y menor o igual a 30 m²) en espacios privados.
+Valor por m² por espacio para
+publicidad. Anual. 7,0 UTM
+Publicidad, de una cara (cuya dimensión es mayor de 30 m²) en espacios privados vistos desde la vía pública. Valor
+por m² por espacio para
+publicidad. Anual. 2,0 UTM
+Publicidad, de más de una cara
+(cuya dimensión es mayor de 30 m²)
+en espacios privados.
+Valor por m² por espacio
+para publicidad. Anual. 3,0 UTM
+Publicidad, de una cara
+(cuya dimensión es igual
+o mayor a 15 m² y menor o igual a 30 m²) en espacios
+públicos o municipales.
+Valor por m² por espacio
+para publicidad. Anual. 5,0 UTM
+Publicidad, de más de una cara
+(cuya dimensión es igual o mayor a 15 m² y menor o igual a 30 m²)
+en espacios públicos o
+municipales. Valor
+por m² por
+espacio para publicidad. Anual. 7,0 UTM
+Publicidad, de una cara
+(cuya dimensión es mayor de
+30 m²) en espacios
+públicos o municipales.
+Valor por m² por espacio
+para publicidad. Anual. 2,0 UTM
+Publicidad, de más de una cara
+(cuya dimensión es mayor de 30
+m²) en espacios públicos o municipales. Valor por m² por espacio para publicidad.
 Anual. 3,0 UTM
-Eliminar
-Punto 9 Monumentales de una cara, en espacios privados Vistos desde la vía pública.
+Eliminar Punto 9 Monumentales de una cara, en espacios privados Vistos desde la vía pública.
 Valor por m² por espacio para
 publicidad. Anual. 1,5 UTM
-Monumentales de una cara, en espacios públicos municipales. Valor m² por
+Monumentales de una
+cara, en espacios públicos municipales. Valor m² por
 espacio para publicidad. Anual. 1,7 UTM
-Monumentales de más de una cara, en espacios privados o públicos. Valor
+Monumentales de más de una cara, en espacios privados
+o públicos. Valor
 m² por espacio para publicidad. Anual. 2,6 UTM
-Gigantografía de una cara (cuya dimensión es igual o mayor a 15 m² y menor de 30 m²), en espacios privados vistos desde la vía pública. Valor por m² por
+Gigantografía de una cara
+(cuya dimensión es igual o mayor a 15 m² y menor de 30 m²), en espacios privados vistos desde la vía pública. Valor por m² por
 espacio para publicidad. Anual 1,5 UTM
 Gigantografía de una cara
 (cuya dimensión es igual o mayor a 15 m² y menor de 30 m²), en espacios públicos o municipales.
-Valor por m² por espacio para publicidad. Anual 4,0 UTM
-Gigantografía de más de una cara (cuya dimensión es igual o mayor a 15 m² y menor de 30 m²), en espacios privados, públicos o
-municipales. Valor por m² por espacio para publicidad. Anual 7,0 UTM
-Elementos publicitarios de una cara, en espacios privados vistos desde la vía pública. Valor por m² por
+Valor por m² por espacio para
+publicidad. Anual 4,0 UTM
+Gigantografía de más de una cara
+(cuya dimensión es igual o mayor a 15 m² y menor de 30 m²), en espacios privados, públicos o
+municipales. Valor por
+m² por espacio para publicidad. Anual 7,0 UTM
+Elementos publicitarios
+de una cara, en espacios
+privados vistos desde la vía pública. Valor por m² por
 espacio para publicidad. Anual 4,8 UTM
