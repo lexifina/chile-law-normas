@@ -1,0 +1,1 @@
+Segundo: Fíjase como zona geográfica del territorio en la cual se aplicará el Plan de Descontaminación aquella establecida en el artículo 1º transitorio del decreto supremo Nº 185, de 1991, del Ministerio de Minería, mediante el cual se declaró zona saturada por anhídrido sulfuroso y material particulado respirable, el área circundante a la Fundición de Chuquicamata.
