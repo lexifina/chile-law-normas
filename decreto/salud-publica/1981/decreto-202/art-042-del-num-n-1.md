@@ -1,0 +1,1 @@
+Artículo 42°.- El Servicio de Salud dará cuenta a la Dirección del Trabajo de los casos en que un empleador permita que un trabajador continúe desarrollando labores durante el periodo de la licencia médica, para la aplicación de las sanciones a que haya lugar.
