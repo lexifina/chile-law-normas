@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República de Chile.- María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores.- José Miguel Insulza, Ministro del Interior.- Michelle Bachelet Jeria, Ministra de Defensa.- Jorge Rodríguez Grossi, Ministro de Economía y Energía.
+Lo que transcribo a US para su conocimiento.- José Miguel Cruz Sánchez, Embajador, Director General Administrativo.
