@@ -1,0 +1,5 @@
+1.- Rectíficase la resolución Nº 734 de 2002, de esta Subsecretaría que autorizó transitoriamente por un plazo de 2 años, a contar de su fecha, la actividad pesquera extractiva de embarcaciones industriales, que utilicen como arte de pesca la red de cerco, para las especies Jurel (Trachurus murphyi), Anchoveta (Engraulis ringens), Sardina común (Clupea bentincki), Caballa (Scomber japonicus peruanus), Machuelo o tritre (Ethmidium maculatum) y Sardina española (Sardinops sagax) en las zonas de mar comprendidas en el área de reserva para la pesca artesanal de la IV Región, en el sentido de reemplazar en su numeral 1º letras b), l) y m), las siguientes coordenadas geográficas:
+a) En la letra b): 71º33'00" L.W., por 71º33'50" L.W.
+b) En la letra l): 71º31'20" L.W., por 71º31'40" L.W.
+c) En la letra m): 30º14'30" L.S., y 71º32'00" L.W., por 30º14'00" L.S. y 71º31'40" L.W.
+2.- Transcríbase copia de la presente resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
