@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, publíquese y comuníquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- René Salamé Martin, Ministro de Educación Pública.- Carlos Cáceres Contreras, Ministro del Interior.- Martín Costabal Llona, Ministro de Hacienda.
+Lo que transcribo a usted para su conocimiento.- Georgina Bustamante Ortiz, Subsecretaria de Educación Pública Subrogante.
