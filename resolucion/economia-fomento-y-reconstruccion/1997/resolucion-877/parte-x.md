@@ -1,0 +1,2 @@
+Por Resolución Nº 877, de 26 de junio de 1997, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA CAZADOR S.A., para continuar desarrollando las actividades pesqueras autorizadas a Pacific Fisheries S.A., en Resoluciones Nº 80 de 1994 y Nº 173 de 1995, de esta Subsecretaría, respecto de la nave "Vestliner", en virtud de la escritura pública y disposiciones legales.
+Déjase sin efecto la Resolución Nº 87 de 1997, de esta Subsecretaría, en virtud de lo señalado en la presente Resolución.
