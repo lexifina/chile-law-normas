@@ -3,13 +3,11 @@ Las dimensiones libres mínimas de un estacionamiento para un vehículo serán: 
 a. Las viviendas deberán disponer de una cantidad mínima de estacionamientos, conforme a la siguiente tabla:
 - Uno por vivienda de menos de 70 m² útiles.
 - Dos por vivienda de 70 hasta menos de 110 m² útiles.
-- Dos y medio por vivienda de 110 hasta menos de 140 m²
-útiles.
+- Dos y medio por vivienda de 110 hasta menos de 140 m² útiles.
 - Tres por vivienda de 140 hasta menos de 180 m² útiles.
 - Tres y medio por vivienda de 180 m² útiles o mayores.
 b. Los destinos de comercio, servicios públicos o edificios de uso público en general, cualquiera sea su superficie, deberá disponer de un estacionamiento por cada 30 m² útiles, con un mínimo de tres estacionamientos. Aquellos que se desarrollen en edificaciones de más de 200 m² útiles, deberán disponer de un 15% más de estacionamientos; en estos casos se podrá utilizar hasta el 20% del área de antejardín.
-Los supermercados, mercados, grandes tiendas, centros comerciales de todo tamaño, y agrupaciones comerciales de más de 500 m² útiles edificados, deberán contemplar un estacionamiento por cada 25 m² útiles.
-Adicionalmente deberán disponer de estacionamientos para buses, camiones o similares, según los siguientes tramos de superficie útil construida:
+Los supermercados, mercados, grandes tiendas, centros comerciales de todo tamaño, y agrupaciones comerciales de más de 500 m² útiles edificados, deberán contemplar un estacionamiento por cada 25 m² útiles. Adicionalmente deberán disponer de estacionamientos para buses, camiones o similares, según los siguientes tramos de superficie útil construida:
 Hasta 1000 m² 1 estacionamiento de 30 m²
 1000 a 3000 m² 2 estacionamientos de 30 m² c/u
 3000 a 6000 m² 3 estacionamientos de 30 m² c/u
@@ -40,7 +38,7 @@ Para cambio de destino de vivienda existente, que habiliten estacionamientos en 
 g. En los edificios de destino residencial, acogidos a la Ley de Copropiedad Inmobiliaria, se exigirá un 20% adicional de estacionamientos para visitas, sobre el total de estacionamientos exigibles.
 En los edificios de instituciones de salud, previsión o consultas médicas, bancos y otros locales con afluencia de público, se exigirá un 30% adicional de estacionamientos, calculados sobre el total de estacionamientos exigibles.
 Los estacionamientos adicionales que se generen de la aplicación del presente artículo, no podrán venderse ni asignarse y deberán mantenerse disponibles para el uso público. Estos estacionamientos adicionales deberán tener fácil acceso desde la vía pública, y podrán ubicarse ocupando hasta el 20% de la superficie de antejardín.
-h. Los accesos y salidas de los estacionamientos deberán consultar un tramo horizontal dentro del predio, de un largo no inferior a 5 metros y no podrán modificar las características peatonales de la acera, interrumpir su continuidad, disminuir su ancho, bajar su nivel o colocar pavimentos distintos de los aprobados por la Dirección de Obras Municipales; igualmente, no podrán eliminarse lo árboles existentes en la acera, sin la autorización del Departamento de Parques y Jardines de esta Municipalidad, los cuales deberán ser replantados o bien repuestos, en el lugar que el Depto. de Parques y Jardines determine.
+h. Los accesos y salidas de los estacionamientos deberán consultar un tramo horizontal dentro del predio, de un largo no inferior a 5 metros y no podrán modificar las características peatonales de la acera, interrumpir su continuidad, disminuir su ancho, bajar su nivel o colocar pavimentos distintos de los aprobados por la Dirección de Obras Municipales. Igualmente, no podrán eliminarse lo árboles existentes en la acera, sin la autorización del Departamento de Parques y Jardines de esta Municipalidad, los cuales deberán ser replantados o bien repuestos, en el lugar que el Depto. de Parques y Jardines determine.
 i. En los casos de recintos al aire libre o construidos que consulten dos o más usos de suelo, se sumarán las exigencias mínimas de estacionamientos para cada uno de los usos.
 j. En los edificios de 4 pisos o más, con destino residencial ubicados en áreas EAa, los accesos vehiculares deberán producirse por calles pertenecientes a las mismas áreas. En el caso de áreas de EAm, éstos podrán establecerse por calles de área EAa o área EAm.
 Se exceptúan los proyectos que se emplacen en vías estructurantes, o en intersecciones jerárquicas de la malla vial comunal, que justifiquen técnicamente por un estudio de tránsito, la conveniencia de redistribuir sus accesos.
