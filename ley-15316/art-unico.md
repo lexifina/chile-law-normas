@@ -1,0 +1,2 @@
+Artículo único.- Auméntase, por gracia, a cincuenta escudos mensuales la pensión de que actualmente disfruta doña Hortensia Alvarez viuda de Chaparro y auméntase, asimismo, a veinte escudos mensuales la de cada uno de sus hijos menores don Juan Carlos y don Leoncio Enrique Chaparro Alvarez, de la que gozarán con derecho de acrecer entre ellos.
+El mayor gasto que demande el cumplimiento de la presente ley, se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda.
