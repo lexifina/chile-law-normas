@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el DS Nº 262 de 2000, del Ministerio de Economía, Fomento y Reconstrucción que estableció el área de manejo y explotación de recursos bentónicos denominada Caramucho Sector B, I Región, en el sentido de reemplazar en su artículo 1º la expresión ''SHOA'' por ''IGM''.
