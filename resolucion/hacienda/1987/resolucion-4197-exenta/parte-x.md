@@ -1,0 +1,2 @@
+1.- Agrégase en la resolución No. 2042, de 31 de agosto de 1981, que delega facultades en los jefes de División, a continuación del No. 30 el siguiente número 30-A:
+"30-A.- Dictar las resoluciones contempladas en la circular No. 2,5, del 10 de mayo de 1982, complementada por la circular No. 36, de 03 de setiembre de 1984, para declarar no fidedignas las facturas en los casos señalados en dicha circular.".
