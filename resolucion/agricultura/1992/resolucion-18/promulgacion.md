@@ -1,0 +1,2 @@
+Anótese, tómese razón y comuníquese y publíquese.- Por orden del Presidente, Iván Nazif Astorga, Subsecretario de Agricultura Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Iván Nazif Astoga, Subsecretario de Agricultura Subrogante.
