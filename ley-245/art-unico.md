@@ -1,0 +1,1 @@
+ARTICULO UNICO. En atencion a los servicios prestados en la guerra de la Independencia por don Francisco Gana, concédese, por gracia, a su nieta doña Isolina Gana una pension mensual de veinte pesos, de la que disfrutará con arreglo a la lei de montepío militar.
