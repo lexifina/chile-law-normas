@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a cada una de las siguientes personas: Felipe Andrés Correa Correa, Rut 15.453.163-7; María Ester Díaz, Rut 3.502.118-3; Horacio Héctor Morra Díaz, Rut 9.793.901-2; Víctor Manuel Ulloa Flores, Rut 15.609.358-0; una pensión equivalente a un ingreso mínimo mensual.
