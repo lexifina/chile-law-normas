@@ -1,0 +1,1 @@
+ARTICULO 5.1.2 Los perfiles geométricos viales, así como el ancho de sus calzadas, el diseño de sus empalmes, cruces a distinto nivel, etc., serán definidos en los respectivos proyectos de loteo, en seccionales o estudios o proyectos de vialidad que apruebe el SERVIU y/o el MOP, según corresponda, y la Municipalidad de Padre Hurtado.

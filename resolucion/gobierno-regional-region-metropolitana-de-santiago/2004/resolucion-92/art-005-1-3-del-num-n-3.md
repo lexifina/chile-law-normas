@@ -1,0 +1,1 @@
+ARTICULO 5.1.3 Las avenidas o caminos que tienen el carácter de vías regionales son administradas por la Dirección de Vialidad del Ministerio de Obras Públicas y por ello su trazado, ejecución de obras y mantención, quedan sujetos a las disposiciones normativas de ese organismo.
