@@ -1,0 +1,2 @@
+Artículo único. Reconócese, por gracia, a don Francisco Ramírez Soto, para todos los efectos legales, y especialmente para los efectos de las leyes N.os 11.745 y 12.566, el tiempo comprendido entre los años 1912 y 1918, inclusive, que sirvió como regidor de la Municipalidad de Valdivia.
+El gasto que demande el cumplimiento de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
