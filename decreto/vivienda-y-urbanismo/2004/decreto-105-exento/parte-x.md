@@ -1,0 +1,2 @@
+Modifícase el decreto exento Nº 97 (V. y U.), de 2004, en el sentido de sustituir el texto del punto 2.- por el siguiente:
+"2.- Lo dispuesto en el presente decreto producirá sus efectos a partir de la fecha en que entre en vigencia la resolución del Gobierno Regional de Atacama que autorice la circulación así como la excepción de uso de disco fiscal del vehículo patente VT-3484, que reemplazará al singularizado en el considerando a) del presente decreto.".
