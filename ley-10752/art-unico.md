@@ -1,0 +1,2 @@
+"Artículo único. Agrégase al artículo transitorio de la ley 10,437, de 22 de Septiembre de 1952, el siguiente inciso nuevo:
+"Mientras entra en vigencia el Presupuesto de la Nación correspondiente al año 1953, la Caja Nacional de Ahorros podrá otorgar a la Municipalidad de Puerto Montt un préstamo hasta por la suma de cinco millones de pesos, para ser cancelado, con sus intereses respectivos, con cargo a la partida de gastos que consulta para dicha Municipalidad la Ley de Presupuesto de 1953".
