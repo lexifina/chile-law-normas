@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la Convención para la protección del Patrimonio Mundial Cultural y Natural, adoptada el 16 de Noviembre de 1972, por la Conferencia General de la UNESCO, en su 17ª reunión, celebrada en París, desde el 17 de Octubre al 21 de Noviembre de 1972.
