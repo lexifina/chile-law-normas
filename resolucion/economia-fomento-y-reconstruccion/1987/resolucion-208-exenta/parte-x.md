@@ -1,0 +1,3 @@
+1°.- Apruébase el diagrama de intercambiabilidad del gas de ciudad, declarado por la Compañía de Gas de Valparaíso S.A., que representa el campo de variabilidad admisible del gas dentro de los parámetros, poder calorífico, densidad y composición química, lo cual garantiza una combustión eficiente en los quemadores de los distintos tipos de artefactos pertenecientes a los usuarios.
+2°.- En la Superintendencia de Electricidad y Combustibles, estará a disposición de los interesados el referido diagrama de intercambiabilidad de gas de ciudad.
+3°.- La presente Resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
