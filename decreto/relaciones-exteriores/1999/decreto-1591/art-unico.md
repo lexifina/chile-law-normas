@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio Constitutivo de la Organización de Desarrollo de Energía de la Península de Corea, adoptado en Nueva York el 9 de marzo de 1995. Cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
