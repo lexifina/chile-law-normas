@@ -1,0 +1,1 @@
+Artículo único. Reconócense, por gracia y para todos los efectos legales, en la hoja de servicios de la señorita Albertina Moncada Ojeda, profesora del Instituto Comercial de Coquimbo, 4 años que sirvió en la enseñanza particular.
