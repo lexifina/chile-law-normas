@@ -1,0 +1,1 @@
+Artículo único: acéptase a contar de la fecha del presente Decreto la renuncia voluntaria presentada por don Alfredo Prieto Bafalluy, como representante del Presidente de la República ante la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación.
