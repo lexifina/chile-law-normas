@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase, a contar del 13 de septiembre de 2002, por un período de dos años, la designación de doña Carlina Figueroa Hevia, C.I. Nº 3.189.647-9, Fiscal de la Corte de Apelaciones de San Miguel, como representante del Poder Judicial ante el Consejo de Calificación Cinematográfica.
