@@ -1,0 +1,1 @@
+Apruébase el Proyecto Seccional "Cambio de Uso de Suelo del Lote 106 Ubicado en Terrenos de la Cooperativa de Viviendas Villa California", que tiene por objeto cambiar el destino del lote señalado, de multicancha a área verde.
