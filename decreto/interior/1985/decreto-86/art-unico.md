@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Blanca Turrieta Martínez y a doña Zulema Vega Turrieta, una pensión equivalente al 50% de un ingreso mínimo mensual de la Región Metropolitana de Santiago, a cada tina, con derecho a acrecer.
+El gasto que demande el presente decreto supremo se imputar al Item "Jubilaciones, Pensiones, y Montepíos" del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público
