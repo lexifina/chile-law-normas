@@ -1,0 +1,1 @@
+Artículo 45º.- En la rotulación o en el texto de los anexos de un producto farmacéutico de importación o exportación, podrá autorizarse el empleo de otros idiomas además del español, siempre que corresponda literalmente a lo aceptado en el idioma oficial.
