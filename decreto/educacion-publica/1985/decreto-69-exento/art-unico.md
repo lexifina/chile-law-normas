@@ -1,0 +1,1 @@
+Artículo único.- Transfórmase el Microcentro de Diagnóstico de Arica, creado por resolución Nº 10.064 de 1977 del Director de Educación Primaria y Normal, en Centro de Diagnóstico D Nº 126 de Arica, el que funcionará en el local ubicado en calle Sotomayor Nº 525 de dicha ciudad.
