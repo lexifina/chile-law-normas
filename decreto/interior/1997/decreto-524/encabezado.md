@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 1.040, DE 1996
+Santiago, 11 de marzo de 1997.- Hoy se decretó lo que sigue:
+Núm. 524.- Visto: Lo dispuesto en los Artículos 32º Nº 8 y 100º de la Constitución Política de la República de Chile; en la Ley Nº 19.366 y sus modificaciones; en los Artículos 37º y 43º de la Ley Nº 18.575; en el Decreto Nº 683, de 1990, del Ministerio del Interior; en la Resolución Nº 55, de 1992, de la Contraloría General de la República y teniendo presente la conveniencia de perfeccionar la reglamentación permanente sobre administración de los recursos asignados en las respectivas Leyes de Presupuesto del Sector Público para el cumplimiento de las actividades señaladas en el citado Decreto Nº 683, de 1990, de Interior, y lo prevenido en el Artículo 10º de la Ley Nº 10.336, Orgánica de la Contraloría General de la República,
+D e c r e t o:
