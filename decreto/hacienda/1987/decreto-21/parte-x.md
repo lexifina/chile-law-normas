@@ -1,0 +1,1 @@
+Modíficase el Decreto de Hacienda N° 401, de 23 de mayo de 1986, en el sentido de dejar establecido que la Séptima Feria del Hogar, organizada por la Sociedad Nacional de Agricultura, se realizará entre los días 12 y 29 de marzo de 1987, y no entre las fechas allí señaladas.
