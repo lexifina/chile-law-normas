@@ -1,0 +1,1 @@
+Incorpórase a la provincia de Talagante de la Región Metropolitana de Santiago, entre las localidades afectas al régimen de jornada continua de trabajo para los órganos y servicios públicos que integran la Administración Civil del Estado, con sujeción a lo dispuesto en el decreto Nº 1.897, de 1965, del Ministerio del Interior, sus aclaraciones y modificaciones.
