@@ -1,1 +1,1 @@
-Artículo 16.- Los contribuyentes podrán otorgar indistintamente a sus trabajadores alguno de los dos tipos de subsidio a que se refiere el artículo 2°, pero éstos serán incompatibles entre sí y lo serán asimismo respecto de aquéllos otorgados conforme al D.S. N° 216 (V. y U.), de 1984.
+ARTICULO 16° Los contribuyentes podrán otorgar indistintamente a sus trabajadores alguno de los dos tipos de subsidio a que se refiere el artículo 2°, pero éstos serán incompatibles entre sí y lo serán asimismo respecto de aquéllos otorgados conforme al decreto supremo 216 (V. y U.), de 1984.
