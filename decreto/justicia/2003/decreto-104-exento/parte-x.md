@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación del Patrimonio Sonoro, Audiovisual y Cinematográfico, Corporación Cultural", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de agosto de 2001, 12 de abril y 26 de agosto de 2002, otorgadas ante los Notarios Públicos de Santiago don Aliro Veloso Muñoz, la primera, y don Fernando Opazo Larraín, la segunda y la tercera.
