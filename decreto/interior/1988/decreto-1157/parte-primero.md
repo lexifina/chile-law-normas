@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 4° de los Estatutos del Centro de Madres "Santa Gema Galgani", Unidad Vecinal No. 8, (ex 5), Comuna de Ñuñoa, aprobado por Decreto Supremo de Interior No. 1101 de 1982, Diario Oficial No. 31.381 de 1982, Expediente No. 3950, Región Metropolitana.
