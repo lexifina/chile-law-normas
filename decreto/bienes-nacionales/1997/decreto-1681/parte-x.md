@@ -1,0 +1,1 @@
+Nómbrase en calidad de subrogante, en la cartera de Bienes Nacionales, al Ministro de Agricultura don Carlos Mladinic Alonso, quien subrogará dicha Secretaría de Estado, por el día 2 de enero de 1998.
