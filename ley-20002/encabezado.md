@@ -1,0 +1,4 @@
+LEY NUM. 20.002
+PRORROGA LA VIGENCIA DE LOS AVALUOS DE LOS BIENES RAICES NO AGRICOLAS Y DEL MECANISMO DE COMPENSACION DE LO PREVISTO EN LA LEY Nº 19.850
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
