@@ -1,0 +1,1 @@
+Segundo.- Los propietarios de los predios mencionados en este decreto y demás personas que, a cualquier otro título, ocupen terrenos comprendidos dentro de los límites señalados en el número precedente, solamente podrán explotar sus árboles en la forma y condiciones que determine este Ministerio de Agricultura a través del Servicio Agrícola y Ganadero.
