@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Michelle Bachelet Jeria, Ministra de Defensa Nacional.- Jorge Rodríguez Grossi, Ministro de Economía y Energía.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Javier Etcheberry Celhay, Ministro de Obras Públicas, Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento.- Carlos Mackenney Urzúa, Subsecretario de Marina.
