@@ -1,0 +1,2 @@
+ART. 19°.- En las áreas de uso público como son las vías y las áreas verdes existentes o las que se formen en d futuro dentro del límite urbano, no podrá realizarse construcciones de ningún tipo, salvo aquellas que sean necesariamente complementarias a su uso específico, tales como kioscos, fuentes de agua, juegos infantiles y otras similares, según corresponda.
+Las condiciones de edificación para estas construcciones complementarias serán determinada en los proyectos específicos, los cuales serán aprobados por d Director de Obras Municipales.

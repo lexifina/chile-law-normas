@@ -1,0 +1,5 @@
+APRUEBA NUEVO PLAN REGULADOR COMUNAL DE LLAY-LLAY
+Santiago, 02 de Enero de 1985.- Hoy se decretó lo siguiente:
+Núm. 1.- Visto: Lo dispuesto en los artículos 2° y 9°, de la Ley No. 16.391, y 12°, letra i), del DL No.
+1.305, de 1976; los artículos 41° al 44°, 53°, 54° y 60° del DFL No. 458 (V. y U), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550, de la Ordenanza General de Construcciones y Urbanización; el decreto alcaldicio No. 74, de 15 de Diciembre de 1989, de la I. Municipalidad de Llay-Llay; el ordinario (N-66 - 82) No. 1.935, de 29 de Noviembre de 1982, de la Empresa de Obras Sanitarias de la Quinta Región; el ordinario No. 270, de 24 de Noviembre de 1989, de la Secretaría Ministerial de Agricultura V Región de Valparaíso; la resolución exenta No. 612, de 08 de Agosto de 1983, del Sr. Intendente Región de Valparaíso; el ordinario No. 941, de 22 de Agosto de 1984, de la Secretaría Ministerial de Vivienda y Urbanismo V Región de Valparaíso; el ordinario No. 400, de 06 de Diciembre de 1984, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y los demás antecedentes que se acompañan,
+Decreto:
