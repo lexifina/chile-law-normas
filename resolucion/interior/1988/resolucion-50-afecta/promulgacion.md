@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la Re pública, Jorge Iturriaga Moreira, General de Brigada, Aérea, Intendente X Región.- Marcia Yurgens Raimann, Secretario Abogado Intendencia Regional. Secretaría y Administración General.
