@@ -1,0 +1,1 @@
+Artículo 1 La presente Ordenanza contiene disposiciones sobre límites urbanos, zonificación, usos del suelo, condiciones de subdivisión predial, de edificación, de urbanización y vialidad que regirán dentro de las áreas urbanas de la comuna de Puchuncaví graficadas en los planos PRCP números 1, 2 y 3, en adelante los planos, con los cuales se complementa.

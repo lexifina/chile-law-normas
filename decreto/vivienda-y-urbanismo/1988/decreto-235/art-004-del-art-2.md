@@ -1,0 +1,1 @@
+Artículo 4 De conformidad con la Ley General de Urbanismo y Construcciones corresponde a la Dirección de Obras Municipales de Puchuncaví la responsabilidad de la aplicación de las normas de esta Ordenanza, y a la Secretaría Regional Ministerial de Vivienda y Urbanismo V Región Valparaíso la supervigilancia en su cumplimiento y la interpretación técnica de las mismas.
