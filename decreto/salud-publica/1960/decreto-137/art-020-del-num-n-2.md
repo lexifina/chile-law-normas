@@ -1,0 +1,2 @@
+Artículo 20.o Las prescripciones de estupefacientes sólo podrán hacerse con fines terapéuticos, empléandose las especialidades farmacéuticas registradas en el Servicio Nacional de Salud, o fórmulas oficinales o magistrales, en las concentraciones máximas que fije el Director General de dicho Organismo.
+No podrá prescribirse estupefacientes en sustancia, ni soluciones inyectables en frascos o frascos ampollas.

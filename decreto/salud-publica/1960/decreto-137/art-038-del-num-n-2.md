@@ -1,0 +1,2 @@
+Artículo 38.o El Director del Servicio Nacional de Salud exigirá la modificación del contenido de estupefacientes o supresión, en aquellas especialidades que los contengan, cuando su acción terapéutica no se justifique.
+Las solicitudes de registro de especialidades farmacéuticas que contengan estupefacientes serán previamente informadas por la Comisión Asesora de Control de Estupefacientes del Servicio Nacional de Salud, pasando después a la de "Admisión de Productos Medicinales", resolviendo el Director General del Servicio mencionado su aceptación o rechazo definitivo.

@@ -1,0 +1,2 @@
+Artículo 3.o Se adoptan para las sustancias señaladas en las letras a), b), c), d), e), f), g), h), i), j), k), l), m), n), o), p), q) y r), del artículo anterior, las definiciones de los convenios internacionales inscritos en los años 1925 y 1931 y Protocolo de 1948.
+Por droga pura se entiende la sustancia base anhidra y las equivalencias serán las indicadas por el Comité Central Permanente del Opio.
