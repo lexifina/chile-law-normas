@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por un período de dos años, a contar del 11 de mayo de 2000, el nombramiento de la señora Paulina del Carmen León Manfredini, como representante del Ministerio de Educación ante el Consejo de Calificación Cinematográfica.
