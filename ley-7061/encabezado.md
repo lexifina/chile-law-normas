@@ -1,0 +1,4 @@
+Ley núm. 7.061
+MODIFICA LA LEY N.o 5,989, POR LA CUAL SE CONSTITUYO LA SOCIEDAD CONSTRUCTORA DE ESTABLECIMIENTOS EDUCACIONALES
+El Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
