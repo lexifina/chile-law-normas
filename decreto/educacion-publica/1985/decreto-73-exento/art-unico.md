@@ -1,0 +1,1 @@
+Artículo único.- Declárase, ampliando lo señalado en el inciso lo artículo único del decreto exento Nº 250 de 1981, que se autoriza el funcionamiento, a contar del año 1982, de la Sede Viña del Mar, ubicada en calle J. Jackson Nº 377.
