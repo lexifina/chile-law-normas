@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo de Arica y Parinacota", que podrá usar el nombre de fantasía "Cordefap", con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 20 de marzo, 26 de julio y 26 de septiembre de 2001, otorgadas en las Notarías Públicas de Arica de don Víctor Warner Sarría, las dos primeras y de Santiago, don Aliro Veloso Muñoz, la última.
