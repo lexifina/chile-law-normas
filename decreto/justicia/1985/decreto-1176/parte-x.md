@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Rodeo y Recreación de Lo Barnechea", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 02 de noviembre de 1984 y 11 de junio y 19 de noviembre de 1985, otorgadas ante los Notarios Públicos de Santiago, don Mario Farren Cornejo, don Mario Baros González y don Gustavo Bopp Blu, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
