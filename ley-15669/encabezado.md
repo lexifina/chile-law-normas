@@ -1,0 +1,4 @@
+LEY NUM. 15.669
+EXIME, POR GRACIA, DEL REQUISITO QUE INDICA A DOÑA JEANNYE LUISA BELL HUNICKEN PARA QUE PUEDA GOZAR DEL MONTEPIO QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
