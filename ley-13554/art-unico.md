@@ -1,0 +1,1 @@
+"Artículo único. Aclárase el artículo único de la ley 12.449, de 28 de febrero de 1957, en los siguientes términos: agrégase, después de las palabras "contribuciones fiscales" la siguiente frase: "y municipales".
