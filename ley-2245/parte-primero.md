@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Concédese a los oficiales que asistieron a la accion de guerra de Sangra, el derecho de retirarse en conformidad a la lei de 4 de Febrero de 1893, con la pension correspondiente a grado inmediatamente superior al que tuvieren o hubieren tenido a la fecha de su retiro.
