@@ -1,0 +1,1 @@
+Artículo 3° Las seis plazas que figuran como cargos a contrata para oficial de Secretaría de los Tribunales en el ítem 08/03/04-a del Presupuesto del presente año, pasarán a la planta permanente con los sueldos que la presente ley fija a los respectivos cargos. Las personas que se encuentren desempeñando esas funciones no necesitarán de nuevo nombramiento.
