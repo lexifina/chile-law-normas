@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional de Tarapacá, Contraloría Regional de Tarapacá, departamentos municipales y publíquese en el Diario Oficial de la República.- Eustaquio Challapa Gómez, alcalde.- Octavio Viza Baltazar, Secretario Municipal.
