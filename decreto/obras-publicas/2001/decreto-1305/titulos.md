@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el siguiente reglamento del artículo 71 del D.F.L. MOP Nº382/88, que establece plazos, condiciones y forma en que se realizará la enajenación forzada de acciones, cuando éstas contravengan las disposiciones contenidas en los artículos 63, 64 y 65 del citado cuerpo legal: REGLAMENTO PARA ENAJENACION FORZADA DE ACCIONES

@@ -1,0 +1,1 @@
+Artículo 5º.- Lo dispuesto en los artículos precedentes se entiende sin perjuicio de la aplicación de otras sanciones que establece la ley y que podrá imponer la Superintendencia de Servicios Sanitarios.
