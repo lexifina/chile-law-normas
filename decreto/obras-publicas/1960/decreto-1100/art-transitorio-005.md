@@ -1,1 +1,1 @@
-Artículo 5.o Las partidas de los presupuestos vigentes que correspondan a la Caja de la Habitación y a la Corporación de Reconstrucción se considerarán en lo sucesivo como formando parte del presupuesto de la Corporación de la Vivienda.
+Artículo 5°. Las partidas de los presupuestos vigentes que correspondan a la Caja de la Habitación y a la Corporación de Reconstrucción se considerarán en lo sucesivo como formando parte del presupuesto de la Corporación de la Vivienda.
