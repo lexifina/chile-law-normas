@@ -1,0 +1,1 @@
+Artículo 5°- El Presidente de la República podrá revisar el régimen financiero y modificar las tasas y aportes a que se refiere este decreto con fuerza de ley, previo informe favorable de la Superintendencia de Seguridad Social, después del tercer año de vigencia del presente decreto con fuerza de ley.
