@@ -1,10 +1,1 @@
-Artículo 10°.- Corresponderá al Departamento de Estudios, entre otras funciones:
-a) Detectar los requerimientos de información que sean necesarios para las diversas Unidades del Servicio, como asimismo para los usuarios.
-b) Estudiar, programar y evaluar los sistemas de envío y recepción de los datos que deben ser procesados por el Departamento de Informática.
-c) Programar, realizar estudios e informar periódica y regularmente a la Jefatura del Servicio, en relación con la información procesada por el Departamento de Informática.
-d) Estudiar y evaluar permanentemente las disposiciones legales en materias aduaneras, coordinando su implementación con los demás Departamentos de la Dirección Nacional.
-e) Proponer al Director Nacional modificaciones a las normas aduaneras.
-f) Efectuar estudios de racionalización y análisis de los métodos y procedimientos administrativos del Servicio y proponer al Director Nacional de modificaciones de éstos.
-g) Mantener actualizados los manuales de procedimientos o funciones que rigen a las diferentes Unidades del Servicio Nacional de Aduanas.
-h) Asesorar en materias de organización y administración general al Director Nacional, a los Jefes de Departamentos, a los Directores Regionales y a los Administradores de Aduana.
-i) Realizar los estudios, investigaciones y análisis que le encomiende el Director Nacional.
+Artículo 10.- Corresponderá a la Subdirección Jurídica, por sí o a través de los departamentos de su dependencia, preparar los informes legales que le solicite el Director Nacional y otras unidades del Servicio; mantener la Secretaría del Tribunal Aduanero, cuyo juez es el Director Nacional; defender al Servicio, si el Director Nacional lo estima necesario y sin perjuicio de las facultades que le corresponden al Consejo de Defensa del Estado en conformidad a su Ley Orgánica, en todos los asuntos que la Ley le asigne la calidad de parte, en las acciones o recursos extraordinarios que se interpongan en contra de las autoridades o funcionarios del Servicio y en general en todo asunto de carácter jurisdiccional o administrativo relacionado con el ejercicio de las funciones que la ley le encomienda a la Aduana y las demás funciones que le asigne el Director.

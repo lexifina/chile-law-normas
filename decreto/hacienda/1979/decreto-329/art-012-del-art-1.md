@@ -1,7 +1,1 @@
-Artículo 12°.- Corresponderá al Asesor Coordinador, entre otras funciones:
-a) Colaborar en el desarrollo de las actividades del Director.
-b) Ejercer las labores propias de Secretaría en las reuniones del Comité Asesor y Consultivo.
-c) Dirigir, controlar y organizar, de acuerdo a las instrucciones que emanen del Director Nacional, la publicación del Boletín Oficial de Aduanas.
-al de Aduanas.
-d) Coordinar las actividades de los comités internos de trabajo.
-e) Ejercer las funciones de relacionador público del Servicio.
+ARTICULO 12° Corresponderá a la Subdirección de Recursos Humanos, por sí o a través de los departamentos de su dependencia, proponer y ejecutar la política del Servicio en materia de recursos humanos, particularmente, sobre admisión, capacitación, promoción, traslados, destinaciones, bienestar del personal; efectuar o encargar los estudios que se estimen necesarios para la adecuada gestión del área y las demás funciones que le asigne el Director.
