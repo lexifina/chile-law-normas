@@ -1,2 +1,0 @@
-Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Miguel Schweitzer Speisky, Ministro de Justicia.- Raúl Benavides Escobar, General de División, Ministro del Interior.- Luis Niemann Núñez, Contralmirante, Ministro de Educación Pública.- Sergio Fernández Fernández, Ministro del Trabajo y Previsión Social.
-Lo que transcribo para su conocimiento.- Le saluda atentamente.- Alejandro Armstrong de Aguirre, Capitán de Corbeta R. N., Subsecretario de Justicia subrogante.
