@@ -1,0 +1,1 @@
+Artículo 2°: No obstante lo establecido en el artículo 1° del presente decreto, los planes aprobados podrán aplicarse gradualmente durante el primer semestre del presente año escolar, hasta alcanzar su plena vigencia en el segundo semestre.
