@@ -1,0 +1,1 @@
+Artículo 3º.- A partir del momento en que estén construidas las redes de evacuación y drenaje de aguas lluvias y dentro del plazo de cinco años contado desde esa fecha los sumideros de aguas lluvias conectados actualmente a redes de alcantarillado de aguas servidas, deberán ser conectados a las redes de evacuación y drenaje de aguas lluvias.".
