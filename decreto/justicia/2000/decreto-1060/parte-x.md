@@ -1,0 +1,3 @@
+1.- Déjase sin efecto el decreto supremo Nº 440, de Justicia, de 7 de mayo de 1999, sin tramitar ante la Contraloría General de la República.
+2.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Artrogripóticos" "ACHDA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de abril de 1997, 14 de abril y 24 de julio de 1999 y 26 de julio de 2000, otorgadas ante los Notarios Públicos de Santiago, don Sergio Rodríguez Garcés, la primera, y don Juan Ricardo San Martín Urrejola, las restantes.
