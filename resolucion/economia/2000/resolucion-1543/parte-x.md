@@ -1,0 +1,1 @@
+Por resolución Nº1.543, de 14 de julio de 2000, de esta Subsecretaría, declárase la caducidad de las resoluciones Nº1.271 de 1988 y Nº151 de 1998, de esta Subsecretaría, que autorizaron a PESQUERA CANTABRICO S.A. para operar la nave ''Maresma'', en virtud de lo dispuesto en el artículo 143 letra d) de la Ley General de Pesca y Acuicultura.
