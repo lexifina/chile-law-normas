@@ -80,7 +80,8 @@ Crédito Hipotecario : 135 U.F. (máximo 15 años)
 4.4. Comuna de Mariquina
 Oferta Nº 07
 Población : Villa Río Lingue
-Contrato según resolución : Nº 221-30/12/97 Alternativa de postulación : Individual y Colectiva
+Contrato según resolución : Nº 221-30/12/97
+Alternativa de postulación : Individual y Colectiva
 Nº de Viviendas : 75 viviendas básicas, dos
 pisos pareada
 Superficie edificada : 42,18 m².
@@ -100,13 +101,13 @@ Superficie edificada : 42,18 m².
 Ahorro mínimo : No exigible
 Tipo de asignación : Comodato o Arrendamiento
 4.5. Comuna de Osorno
-Oferta Nº 08
+Oferta Nº 09
 Población : Ampl. Parque Norte,
 sector Pampa Alegre
 Contrato según resolución : Nº 169-07/11/97
 Alternativa de postulación : Individual y Colectiva
-Nº de Viviendas : 92 viviendas básicas, dos
-pisos pareada
+Nº de Viviendas : 41 viviendas básicas,
+dos pisos pareada
 Superficie edificada : 42,05 m².
 Costo unitario : 280 U.F.
 Exigencias de ahorro :
@@ -114,7 +115,7 @@ Mínimo para postular : 6 U.F.
 Para asignar debe enterar : 12 U.F.
 Subsidio Minvu : 140 U.F.
 Crédito Hipotecario : 128 U.F. (máximo 15 años)
-Oferta Nº 09
+Oferta Nº 10
 Población : Villa Quilacahuin
 Contrato según resolución : Nº 169-07/11-97
 Alternativa de postulación : Individual y Colectiva
@@ -127,7 +128,7 @@ Mínimo para postular : 6 U.F.
 Para asignar debe enterar : 12 U.F.
 Subsidio Minvu : 140 U.F.
 Crédito Hipotecario : 128 U.F. (máximo 15 años)
-Oferta Nº 10
+Oferta Nº 11
 Población : Villa Quilacahuin
 Contrato según resolución : Nº 169-07/11/97
 Alternativa de postulación : Adulto Mayor
@@ -136,7 +137,7 @@ dos pisos pareada
 Superficie Edificada : 42,05 m².
 Ahorro mínimo : No exigible
 Tipo de Asignación : Comodato o Arrendamiento
-Oferta Nº 11
+Oferta Nº 12
 Población : Ampl. Parque Norte,
 Sector Pampa Alegre
 Contrato según resolución : Nº 220-30/12/97
@@ -150,7 +151,7 @@ Mínimo para postular : 6 U.F.
 Para asignar debe enterar : 12 U.F.
 Subsidio Minvu : 140 U.F.
 Crédito Hipotecario : 128 U.F. (máximo 15 años)
-Oferta Nº 12
+Oferta Nº 13
 Población : Ampl. Parque Norte,
 sector Pampa Alegre
 Contrato según resolución : Nº 220-30/12/97
@@ -161,7 +162,7 @@ Superficie Edificada : 41,71 m².
 Ahorro mínimo : No exigible
 Tipo de Asignación : Comodato o Arrendamiento
 4.6. Comuna de Purranque
-Oferta Nº 13
+Oferta Nº 14
 Población : Localidad de Corte Alto
 Contrato según resolución : Nº 201-12/12/97
 Alternativa de postulación : Individual y Colectiva
@@ -175,7 +176,7 @@ Para asignar debe enterar : 12 U.F.
 Subsidio Minvu : 140 U.F.
 Crédito Hipotecario : 128 U.F. (máximo 15 años)
 4.7. Comuna de Puerto Montt
-Oferta Nº 14
+Oferta Nº 15
 Población : Sector Artesanía
 Contrato según resolución : Nº 171-12/11/97
 Alternativa de postulación : Individual y Colectiva
@@ -206,7 +207,7 @@ Oferta Nº 02
 Población : Quilacahuin
 Contrato según resolución : Nº 167-04/11/97
 Alternativa de postulación : Individual y Colectiva
-Nº de Viviendas : 125 soluciones
+Nº de Viviendas : 74 soluciones
 Superficie Edificada : 13,50 m².
 Costo unitario : 160 U.F.
 Exigencias de ahorro :
