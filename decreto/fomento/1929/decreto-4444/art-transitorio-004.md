@@ -1,0 +1,1 @@
+Art. 4.o Sin perjuicio de las facultades que confieren estas disposiciones al Departamento de Tierras y Colonización, el Presidente de la República, creará en las ciudades que estime conveniente, comisiones provinciales para la aplicación de estas disposiciones, cuyo funcionamiento y atribuciones se determinarán en el Reglamento respectivo.
