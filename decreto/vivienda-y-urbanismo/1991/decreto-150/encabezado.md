@@ -1,0 +1,4 @@
+ESTABLECE ATENCION PREFERENTE A DAMNIFICADOS QUE INDICA, PARA LA ASIGNACION Y VENTA DE VIVIENDAS QUE SEÑALA
+Santiago, 23 de Diciembre de 1991.- Hoy se decretó lo siguiente:
+Núm. 150.- Visto: El D.S. N° 62 (V. y U.), de 1984, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas destinadas a atender situaciones de marginalidad habitacional; la Ley N° 16.282, cuyo texto refundido fue fijado por D.S. N° 104, de Interior, de 1977, y en especial lo dispuesto en sus artículos 3°, 12° y 19°, este último modificado por las Leyes N° 18.522 y 19.095; el decreto supremo N° 821, de Interior, de 1991, publicado en el Diario Oficial de 28 de Agosto de 1991; el artículo 21 inciso quinto de la Ley N° 16.391 y las facultades que me confiere el artículo 32 número 8° de la Constitución Política de la República de Chile;
+Decreto:
