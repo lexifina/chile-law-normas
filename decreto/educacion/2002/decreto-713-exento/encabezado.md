@@ -1,0 +1,9 @@
+AUTORIZA EXTRACCION DESDE EL TERRITORIO NACIONAL DE VEINTIDOS OBRAS QUE INDICA, DE PROPIEDAD DEL CONVENTO DE SAN FRANCISCO DE SANTIAGO
+Núm. 713 exento.- Santiago, 6 de agosto de 2002.- Considerando:
+Que, la Corporación Cultural 3C para el Arte, con sede en Madrid, España, ha solicitado autorización para que veintidós óleos sobre tela de la serie compuesta de cincuenta y cuatro cuadros sobre la vida de San Francisco de Asís realizadas en Cuzco, Perú, en el siglo XVII, por encargo de la Orden Franciscana en Chile, actualmente expuestas en el Convento de San Francisco, de la ciudad de Santiago, integren la exposición "Barroco Hispanoamericano en Chile", que tendrá lugar entre los meses de septiembre de 2002 y septiembre de 2003, en ciudades de España, Francia e Italia.
+Que, la Orden Franciscana de Chile, representada por su Ministro Provincial Fr. Raúl Allimant Jiménez, O.F.M. ha cedido en comodato las obras, por el tiempo que dure la exposición y sean mostradas en los países y ciudades que se señalan en este decreto.
+Que, se han adoptado las medidas pertinentes para el embalaje, transporte y seguro de las obras pictóricas cuya salida se autoriza; y,
+Visto: Lo dispuesto en la ley Nº 17.288 de 1970; artículo 43 de la ley Nº 16.441, decreto supremo de Educación Nº 329 de 1997; acuerdo de sesión de 3 de julio de 2002 del Consejo de Monumentos Nacionales; Ord.
+Nº 2.937 de Secretario del Consejo de Monumentos Nacionales, de 26 de julio de 2002; documento de Fr.
+Raúl Allimant Jiménez, O.F.M. Ministro Provincial Orden Franciscana de Chile, de 27 de junio de 2002; solicitud de Presidente de la Corporación Cultural 3C para el Arte, de 27 de junio de 2002; resolución Nº 520 de 1996 de la Contraloría General de la República y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile;
+D e c r e t o:
