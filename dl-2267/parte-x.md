@@ -1,0 +1,1 @@
+Artículo único.- Compleméntase el decreto ley número 1.916, de 5 de Septiembre de 1977, en el sentido que el tiempo reconocido a doña Teresa Edith Espinoza Sánchez, tendrá efecto retroactivo para los efectos de su jubilación actualmente en trámite en la Caja Nacional de Empleados Públicos y Periodistas, a partir de la fecha en que cesaron sus funciones.
