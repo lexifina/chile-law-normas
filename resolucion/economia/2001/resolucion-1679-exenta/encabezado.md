@@ -1,0 +1,3 @@
+APRUEBA PROGRAMA DE ESTUDIOS DE LA CARRERA ELECTRICIDAD INDUSTRIAL AL LICEO POLI-TECNICO IRENEO BADILLA FUENTES, DE LINARES
+Núm. 1.679 exenta.-Santiago, 20 de noviembre de 2001.- Vistos: Lo dispuesto en el artículo 131º, Nº4 del D.F.L. Nº1 de 1982, del Ministerio de Minería; en el decreto supremo Nº92, artículo 11º, de 1983, modificado por el decreto supremo Nº239, de 1983, por el decreto supremo Nº258, de 1984, y por el decreto supremo Nº68, de 1989, todos del Ministerio de Economía, Fomento y Reconstrucción; en la ley Nº 18.410 y en la resolución exenta Nº520, de la Contraloría General de la República,
+R e s u e l v o:
