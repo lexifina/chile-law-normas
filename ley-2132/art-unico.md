@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara que los Jefes i Oficiales Mayores de la Armada, reincorporados despues de 1891, se hallan comprendidos en la disposicion consignada en el artículo 4.° de la lei 2,046 de 9 de Setiembre de 1907.
