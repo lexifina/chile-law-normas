@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Sociedad de Genética de Chile", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir la referida corporación en los términos de que dan constancia las escrituras públicas de fechas treinta y uno de Agosto y veintiuno de Diciembre de mil novecientos sesenta y cinco, otorgadas ante el notario de Santiago don Luis Azócar Alvarez.
