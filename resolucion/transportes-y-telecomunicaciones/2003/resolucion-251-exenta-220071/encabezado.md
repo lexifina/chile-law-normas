@@ -1,0 +1,3 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA EN LA CIUDAD DE TALCAHUANO
+Núm. 251 exenta.- Concepción, 31 de diciembre de 2003.- Visto: El artículo 3º de la ley Nº 18.696, la resolución Nº36/91 complementada por la resolución Nº 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; los oficios Nº 527/01.07.2003 y Nº 1.058/03. 12.2003, ambos de la I. Municipalidad de Talcahuano, y el Ord. Nº 813/28.08.2003 de la Cuarta Comisaría de Carabineros de Hualpencillo, y Ord. Nº 1.154/10.10.2003 de la Prefectura de Carabineros Chile de Talcahuano,
+Resuelvo:
