@@ -1,0 +1,1 @@
+Artículo único: Apruébanse el Convenio sobre Pensiones y su Protocolo Final suscritos el 5 de marzo de 1993 entre los Gobiernos de la República de Chile y de la República Federal de Alemania; cúmplanse y llévense a efecto como Ley y publíquese copi autorizada de sus textos en el Diario Oficial.
