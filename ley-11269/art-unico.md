@@ -1,0 +1,2 @@
+Artículo único. Agrégase el siguiente inciso al artículo 18 de la ley N.o 4,808, de 10 de Agosto de 1930:
+No obstante, el juez omitirá dicho trámite cuando la solicitud de rectificación de partidas se funde en legitimaciones o reconocimientos de hijos o cuando se trate de corregir errores u omisiones que revistan los caracteres de manifiestos, en los términos del artículo anterior. En este caso el juez deberá dejar testimonio de este hecho en la sentencia, expresando la causa de la omisión.
