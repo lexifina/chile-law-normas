@@ -1,0 +1,3 @@
+1.- Autorízase el desarrollo del XXIX Campeonato Mundial de Tiro al Blanco del Consejo Internacional del Deporte Militar en Santiago de Chile, durante el segundo semestre de 1989.
+2.- Este evento contará con el patrocinio del Ministerio de Defensa Nacional y su ejecución será responsabilidad de la Confederación Deportiva de la Defensa Nacional (CODEFEN).
+3.- Para el efecto, se constituirá una Comisión Organizadora, bajo la dirección del Presidente de la Confederación Deportiva de la Defensa Nacional e integrada por representantes de cada una de las Instituciones de las Fuerzas Armadas y de Orden y Seguridad Pública.
