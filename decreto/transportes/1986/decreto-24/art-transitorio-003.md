@@ -1,0 +1,1 @@
+Artículo tercero: Las empresas navieras chilenas que actualmente se encuentren participando en conferencias de fletes, convenios de pool o consorcios que regulan o racionalizan servicios, deberán cumplir con lo dispuesto en el artículo 30 permanente, dentro del plazo de treinta días hábiles.
