@@ -1,0 +1,1 @@
+Por decreto MOP Nº1.770, de 30 de junio de 1999, se expropió el lote de terreno Nº27, superficie 81,9 m²., rol de avalúo 604-31, comuna de Molina, para la obra Camino Ruta K-175 - Molina - Siete Tazas, Sector Molina - Bifurcación Ruta K-179 y se acordó precio de indemnización con su propietario Jorge Enrique Briones Oyarzún, ascendente a la cantidad de $327.202.-
