@@ -1,0 +1,1 @@
+Artículo único.- Déjase sin efecto la norma primaria de calidad de aire para partículas totales en suspensión (PTS) contenida en la resolución Nº 1.215 de 1978, del Delegado del Gobierno en el Servicio Nacional de Salud.
