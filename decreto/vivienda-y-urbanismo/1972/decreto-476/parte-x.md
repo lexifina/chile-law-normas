@@ -1,0 +1,2 @@
+Agrégase el siguiente inciso al artículo Nº 24 del DS. Nº 1.608, del Ministerio de Obras Públicas, de lº de Agosto de 1959 que contiene el Reglamento Especial de Viviendas Económicas :
+"En los conjuntos habitacionales que se proyecten en terrenos cuya superficie sea igual o mayor a 5.000 metros cuadrados y en los que se garantice la construcción total y simultánea, la superficie mínima del terreno singular podrá rebajarse hasta 100 metros cuadrados."
