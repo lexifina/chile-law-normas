@@ -1,7 +1,0 @@
-MODIFICA RESOLUCION Nº 1.649 EXENTA, DE 2003, QUE DELEGA FACULTAD DE CALIFICAR, RECALIFICAR LA PRODUCCION CINEMATOGRAFICA Y PRONUNCIARSE SOBRE RECURSOS QUE SEÑALA
-Núm. 372 exenta.- Santiago, 12 de enero de 2004.- Considerando:
-Que, de acuerdo con lo dispuesto en el inciso final del artículo 4º de la ley Nº 19.846 sobre Calificación de la Producción Cinematográfica, el Subsecretario de Educación es el Presidente del Consejo de Calificación Cinematográfica y como tal le corresponde ejercer las funciones que dicha ley le ha atribuido, entre las cuales se considera la de calificar y recalificar la producción cinematográfica, como también pronunciarse respecto de los recursos que los interesados interpongan;
-Que, el artículo 41 de la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado permite que se deleguen las facultades propias y específicas en funcionarios de la dependencia, requisitos que se cumplen en la especie;
-Que, por resolución exenta Nº 1.649, de 24 de enero de 2003, la Subsecretaria de Educación procedió a delegar la facultad de calificar y recalificar la producción cinematográfica y de pronunciarse sobre los recursos que se puedan interponer, según lo dispuesto en la ley Nº 19.846, y
-Visto: Lo dispuesto en las leyes Nºs. 18.956 y 19.846; en el artículo 41 del D.F.L. 1/19.653; en decreto supremo de Educación Nº 18, de 2003, y resolución Nº 520, de 1996, de la Contraloría General de la República,
-Resuelvo:
