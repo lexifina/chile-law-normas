@@ -1,0 +1,2 @@
+Tribunal Constitucional PROYECTOS DE LEY QUE MODIFICAN LA LEY N° 18.700, ORGANICA CONSTITUCIONAL SOBRE VOTACIONES POPULARES Y ESCRUTINIOS
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la H. Junta de Gobierno envió los proyectos de ley enunciados en el rubro a fin de que el Tribunal ejerciera el control de su constitucionalidad, y que por sentencia de 12 de junio de 1989, declaró que los artículos de los proyectos remitidos son constitucionales.- Rafael Larraín Cruz, Secretario.

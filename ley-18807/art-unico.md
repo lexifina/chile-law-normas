@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese en el artículo 7° transitorio de la ley N° 18.700, Orgánica Constitucional sobre Votaciones Populares y Escrutinios, la frase: "11 de julio de 1989", por "11 de agosto de 1989".
