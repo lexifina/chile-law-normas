@@ -1,0 +1,3 @@
+APRUEBA CONTRATO DE DELEGACION DE FACULTADES Núm. 353.- Valparaíso, 29 de Agosto de 1991.- Visto: El convenio de delegación de facultades suscrito entre el Servicio Nacional de Pesca y el Servicio Nacional de Turismo, de fecha 7 de Junio de 1991, el D.F.L. N° 5 de 1983; la Ley N° 18.575 sobre Bases Generales de la Administración del Estado y la Resolución N° 1.050, de 1980, de la Contraloría General de la República.
+Considerando: Que, conforme a lo establecido en el artículo 35 de la Ley N° 18.575, en aquellos lugares donde no exista un determinado servicio público, las funciones de éste podrían ser asumidas por otro, situación que concurren en la especie respecto del Servicio Nacional de Pesca.
+Decreto:
