@@ -5,13 +5,13 @@ Usos permitidos: Vivienda, oficinas, comercio, equipamiento,
 vialidad.
 Usos prohibidos: Talleres artesanales molestos, industria y
 bodega inofensivas, molestas y/o contaminantes.
-ZONA SM Corresponde a las graficadas en el Plano, y están
-formadas por los predios que a la fecha de vigencia del
-presente Plan Regulador enfrentan a las vías
-estructurantes de la comuna de Renca, de acuerdo a los
-títulos de dominio vigentes, y a los planos aprobados
-por la Municipalidad e inscritos en el Conservador de
-Bienes Raíces.
+ZONA SM: Corresponde a la graficada en el Plano.
+En los casos en que la zona esté constituida
+por una franja que enfrenta a una vía, se
+entenderá que la zona se conforma por los
+predios existentes que enfrentan a
+dicha vía, en los costados y tramos que
+se grafican en el Plano.
 Usos permitidos: Vivienda, comercio, oficinas, equipamiento,
 áreas verdes, talleres artesanales inofensivos
 y molestos, industria y bodegas inofensivas y
