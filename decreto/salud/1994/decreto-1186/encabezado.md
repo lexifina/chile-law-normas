@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 405 DE 1983 REGLAMENTO DE PRODUCTOS PSICOTROPICOS
+Núm. 1.186.- Santiago, 29 de Abril de 1994.- Visto: lo dispuesto en los artículos 2°, 9° letra c) y 106 del Código Sanitario, decreto con fuerza de ley N° 725 de 1968, del Ministerio de Salud; en el decreto supremo N° 570 de 1976, del Ministerio de Relaciones Exteriores, que promulga el Convenio sobre Substancias Psicotrópicas, suscrito en Viena en 1971; en el decreto supremo N° 164 de 1981, de la misma Secretaría de Estado, que promulgó el Acuerdo Sudamericano de Estupefacientes y Psicotrópicos; y teniendo presente las facultades que me confiere el artículo 32 N° 8, de la Constitución Política del Estado
+Decreto:
