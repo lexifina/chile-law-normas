@@ -1,0 +1,1 @@
+Artículo 4°.- Las sociedades emisoras de títulos de deuda y las de acciones objeto de clasificación, tendrán un plazo de 15 meses a contar de la fecha de vigencia de esta ley, para presentar las clasificaciones requeridas en la ley N° 18.045.

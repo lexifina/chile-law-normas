@@ -1,0 +1,1 @@
+Artículo 7°.- En caso de circunstancia extraordinaria y hasta el 31 de Diciembre de 1991, la Superintendencia podrá autorizar, mediante resolución fundada, que un emisor determinado reemplace una clasificación de aquellas a que se encuentre obligado por la que realice la Comisión Clasificadora de Riesgos, dispuesta por el decreto ley N° 3.500, de 1980.
