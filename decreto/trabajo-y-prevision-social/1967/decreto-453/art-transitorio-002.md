@@ -1,0 +1,1 @@
+Artículo 2°.- A fin de determinar para el año 1968 las organizaciones más representativas de trabajadores y empleadores agrícolas, el Director del Trabajo considerará que todos los afiliados a los respectivos sindicatos tienen la antigüedad requerida por el artículo 121° de este Reglamento.
