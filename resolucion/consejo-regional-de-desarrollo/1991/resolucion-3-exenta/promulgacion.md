@@ -1,0 +1,1 @@
+Regístrese, comuníquese y publíquese.- Juan Ignacio Ugarte Jordana, Intendente Regional (S), Presidente de la Comisión.- José Martínez Gaensly Ministro I. Corte de Apelaciones Concepción.- Angel Mercado Avila, Contralor Regional (S).
