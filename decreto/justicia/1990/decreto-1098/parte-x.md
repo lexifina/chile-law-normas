@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Iglesia de Cristo, Ministerios Asociados Elim" que podrá usar el nombre "Iglesia de Cristo Ministerios Asociados Elim", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de marzo y 08 de agosto de 1990, otorgadas ante el Notario Público de don Mario Baros González.
