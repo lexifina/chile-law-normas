@@ -1,0 +1,4 @@
+1.- Autorízase a la "Corporación Regional de Oncología Bío Bío", para realizar Colecta Pública el día 12 de noviembre de 2002, en la Región del Bío Bío, con el objeto de beneficiar las obras sociales de dicha Corporación.
+2.- Las erogaciones, sólo podrán recibirse en alcancías numeradas y controladas por el Sr. Gobernador Provincial de Concepción, o por las personas que sean designadas para que representen a dicha autoridad.
+3.- La apertura de las alcancías se hará en una sola oportunidad, en acto presidido por el Gobernador Provincial referido precedentemente o por las personas que él designe en su representación.
+4.- El incumplimiento a lo dispuesto en el Reglamento sobre realización de colectas, D.S. 955 (I) de 1974 y de sus modificaciones, será causal suficiente para denegar a la persona jurídica infractora, en el futuro, otra autorización similar, sin perjuicio de la responsabilidad civil y penal en que pudiera incurrir.
