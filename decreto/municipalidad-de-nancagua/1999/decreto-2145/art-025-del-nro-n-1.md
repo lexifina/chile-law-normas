@@ -1,0 +1,1 @@
+Artículo 25º.- Se establecerán mecanismos permanentes, tales como contratos, balances, estados de avances, para asegurar la responsabilidad y transparencia de los gastos en proyectos relacionados con el desarrollo.

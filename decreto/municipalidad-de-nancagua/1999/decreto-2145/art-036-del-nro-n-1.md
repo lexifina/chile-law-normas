@@ -1,0 +1,1 @@
+Artículo 36º.- La solicitud de audiencia con el Alcalde se debe hacer verbalmente en la secretaría de la alcaldía por el o los interesados, donde se les resolverá su atención inmediatamente de acuerdo a la disponibilidad de la autoridad, o se le fijará el día y hora.

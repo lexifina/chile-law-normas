@@ -1,0 +1,1 @@
+Artículo 45º.- El reglamento deberá contemplar el llamado para la inscripción de las asociaciones y organizaciones para constituir el Consejo Económico y Social, que se hará público mediante avisos murales en todas las oficinas públicas y locales comunitarios de la comuna de Nancagua.
