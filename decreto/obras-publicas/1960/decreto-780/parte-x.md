@@ -1,0 +1,2 @@
+1.o Resérvanse provisionalmente a favor del Fisco, sin perjuicio de derechos de terceros legalmente constituidos, la totalidad de las aguas sobrantes del río Malleco y sus afluentes, aguas arriba de la ciudad de Collipulli, y la totalidad de las aguas sobrantes del río Cautín y sus afluentes, aguas arriba de la ciudad de Temuco, con el fin de destinarlas al regadío del as provinciuas de Cautín y Malleco.
+2.o Publíquese el presente decreto por tres veces en un periódico de las ciudades de Angol y Temuco y por una vez en el "Diario Oficial".
