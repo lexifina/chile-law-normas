@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Leonel Ricardo Campusano Abarca, Rut. 6.790.024-3, grado 10° EU. Nivel II del Escalafón de Jefaturas A, para que se desempeñe como Abogado Provincial en la jurisdicción de la V Región, en caso de ausencia o impedimento del titular.
