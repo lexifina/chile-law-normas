@@ -1,0 +1,6 @@
+# Ley 12.657: AUTORIZA A LA MUNICIPALIDAD DE CONCEPCION PARA CONTRATAR UNO O MAS PRESTAMOS QUE PRODUZCAN HASTA LA CANTIDAD DE $ 300.000.000 CON EL FIN DE DESTINARLOS A DIVERSAS OBRAS DE ADELANTO LOCAL; PARA SU SERVICIO PRORROGA EL IMPUESTO ADICIONAL DE DOS POR MIL ANUAL SOBRE EL AVALUO DE LOS BIENES RAICES DE LA COMUNA, CREADO POR EL ARTICULO 17° DE LA LEY 2.658, DE 13 DE JUNIO DE 1912, Y PRORROGADO POR LAS LEYES 4.292, DE 16 DE FEBRERO DE 1928, Y 9.574, DE 22 DE MARZO DE 1950.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27197&idVersion=1989-12-31>
+- Date: 1989-12-31 (LeyChile (BCN), versión «Única» vigente desde el 31 de diciembre de 1989 (1989-12-31); publicada en el Diario Oficial el 29 de octubre de 1957)
+- Text layer: html
+- Units: full text (no article headings found)
