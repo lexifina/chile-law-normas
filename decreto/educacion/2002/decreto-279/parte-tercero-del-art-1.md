@@ -1,0 +1,1 @@
+Tercero: "El Ministerio" efectuará el pago de la diferencia a favor de "la Fundación", ascendente a $73.411.834.- (setenta y tres millones cuatrocientos once mil ochocientos treinta y cuatro pesos), dentro de los cinco días siguientes a la fecha de total tramitación del decreto que apruebe la presente modificación de convenio.
