@@ -121,6 +121,10 @@ operaciones aduaneras.
 Paso Jama Operaciones
 23°13'20"S de importeción
 67°03'46"w de graneles gaseosos
+17. Sector Sur Permanente Paso de personas
+Paso Jama y operaciones de
+23°13'20" S importación de
+67°03'46" W graneles gaseosos
 E. SUJETOS A LA JURISDICCION DE LA ADUANA DE CHAÑARAL:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Barquito Permanente Paso de personas y todo tipo
