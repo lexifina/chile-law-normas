@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al Sr. Intendente Regional, transcríbase a todas las dependencias Municipales y archívese.- Juan Carlos Alvarez Maigret, Alcalde de Parral (S).- Adelqui Millar Bravo, Secretario Municipal (S).
