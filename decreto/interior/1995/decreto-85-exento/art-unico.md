@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto lo señalado en la letra c) del Decreto N° 313, de fecha 20 de Febrero de 1988, de Interior, que se refiere a la circulación de una camioneta Chevrolet, placa única HX 2046-7, asignada a la Dirección Regional de la VI y VII Región.
