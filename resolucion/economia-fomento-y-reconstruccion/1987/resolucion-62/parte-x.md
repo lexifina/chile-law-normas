@@ -1,0 +1,2 @@
+1) Autorízase la existencia legal de la Cooperativa de Ahorro y Crédito Mi Futuro Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2) Apruébanse los estatutos de la mencionada entidad, en los términos de que dan cuenta las escrituras públicas suscritas los días 27 de marzo y 13.05.87, ante la Notario Público de Viña del Mar doña Eliana Gervasio Zamudio, las que se encuentran anotadas en el repertorio bajo los números 449 y 702, respectivamente.
