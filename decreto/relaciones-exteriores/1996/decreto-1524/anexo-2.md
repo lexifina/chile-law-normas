@@ -1,0 +1,5 @@
+ACTA DE CANJE
+A los diecisiete días del mes de octubre de mil novecientos noventa y seis, en la sede del Ministerio de Relaciones Exteriores de la República de Chile, el Ministro de Relaciones Exteriores Subrogante, Mariano Fernández Amunátegui y el Embajador de Italia en Chile, Emanuele Costa, han procedido a efectuar el canje de los instrumentos de ratificación -después de haberlos encontrado en buena y debida forma- del Acuerdo de Colaboración Cultural entre el Gobierno de la República de Chile y el Gobierno de la República Italiana, suscrito en Roma el 18 de abril de 1991.
+En conformidad al Artículo 12, el Acuerdo entrará en vigencia el dieciséis de noviembre de mil novecientos noventa y seis.
+En fe de lo cual, la presente Acta de Canje se redacta en dos ejemplares, en idioma español e italiano, suscritos por el Ministro de Relaciones Exteriores Subrogante de la República de Chile, Mariano Fernández Amunátegui y el Embajador de Italia en la República de Chile, Emanuele Costa.-
+Por la República Chile.- Por la República Italiana.
