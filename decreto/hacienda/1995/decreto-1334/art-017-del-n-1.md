@@ -1,0 +1,1 @@
+Artículo 17.- La institución deberá comunicar al titular, el incumplimiento de su empleador en el pago de las cantidades que éste se haya obligado a retener por planilla, dentro de los 20 días siguientes a la fecha fijada para el pago o dentro del plazo menor establecido en el respectivo contrato de ahorro.
