@@ -1,0 +1,3 @@
+LLAMA A LICITACION PUBLICA PARA LA CONTRATACION DEL "SERVICIO DE MANTENCION Y CONSERVACION DE AREAS VERDES DE LA COMUNA DE LAS CONDES"
+Secc. 1ª Núm. 3.265.- Las Condes, 12 de diciembre de 2003.- Vistos y teniendo presente: la necesidad de contratar la mantención de las áreas verdes de la comuna, lo dispuesto en los artículos 56 y 63, de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, cuyo texto refundido, consolidado, sistematizado y actualizado fue fijado por el DFL Nº 1 - 19.704 del 27 de diciembre 2001 del Ministerio del Interior; lo dispuesto en el decreto alcaldicio Secc. 1ª Nº 3.228 de 7 de diciembre 2000, y en uso de las facultades que me confiere el decreto alcaldicio Secc. 1ª Nº 3.257 de 15 de diciembre 2000
+Decreto:
