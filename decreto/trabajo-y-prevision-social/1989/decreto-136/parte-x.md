@@ -155,7 +155,7 @@ Compañía de Seguros de Vida Consorcio
 Nacional de Seguros S.A 16.800
 Compañía de Seguros de Vida El Roble S.A 120
 Compañía de Seguros de Vida Huelén S.A 120
-Signa Compañía de Seguros de Vida Chile S.A 120
+Cigna Compañía de Seguros de Vida Chile S.A 120
 Compañía de Seguros de Vida La Chilena
 Consolidada S.A 3.600
 Compañía de Seguros de Vida Euroamérica S.A 4.800
@@ -194,9 +194,9 @@ ISAPRE Médica S.A. Cerrada 2.859
 ISAPRE Sociedad de Previsión y Bienestar
 Compañía de Teléfonos de Chile-ISTEL Ltda 23.162
 ISAPRE Médica Regional Sexta Región S.A 28.613
-Unimed S.A.-ISAPRE Médica de Santiago 35.432
+Unimed S.A.-ISAPRE Médica de Santiago 35.433 RECTIFICACION
 ISAPRE Pesquera Coral S.A. Cerrada 8.857
-ISAPRE Crisol Ltda 5.450
+ISAPRE Crisol Ltda
 ISAPRE Más Vida S.A 49.740
 ISAPRE de Los Lagos 13.626
 Cigna Salud ISAPRE S.A 8.857
