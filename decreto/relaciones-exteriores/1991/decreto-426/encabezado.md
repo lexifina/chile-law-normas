@@ -1,0 +1,6 @@
+PROMULGA EL CONVENIO ADMINISTRATIVO CON PERU SOBRE ESTUPEFACIENTES Y SUSTANCIAS PSICOTROPICAS
+Núm. 426.- Santiago, 8 de Abril de 1991.- Vistos: Los artículos 32 N°s. 8 y 17, y 50 N° 1), inciso segundo, de la Constitución Política de la República y el Decreto con Fuerza de Ley N° 161, del Ministerio de Relaciones Exteriores, de 1978.
+Considerando:
+El compromiso contraído por las Repúblicas de Chile y del Perú en el marco de las normas de la Convención Unica de Estupefacientes, de 1961, publicada, en el Diario Oficial de 16 de mayo de 1968 , y de su Protocolo de 1972, publicado en el Diario Oficial de 20 de marzo de 1976 ; del Acuerdo Sudamericano de Estupefacientes y Psicotrópicos, de 1973, publicado en el Diario Oficial de 3 de abril de 1981 , y de la Convención de las Naciones Unidas contra el Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas, publicada en el Diario Oficial de 20 de agosto de 1988.
+Que el presente Convenio Administrativo tiene por objeto consolidar la cooperación entre ambos Estados en la lucha contra el uso indebido y el tráfico ilícito de estupefacientes y sustancias sicotrópicas, a través de sus respectivos organismos y servicios nacionales competentes, los que mantendrán una asistencia técnico científica, así como un intercambio frecuente de informaciones relacionadas con este propósito;
+Decreto:
