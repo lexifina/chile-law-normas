@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados al pais por el coronel de Ejército don Francisco Barceló, elévase, por gracia, a ciento veinte pesos la pensión mensual de que actualmente disfruta su viuda e hijos.
