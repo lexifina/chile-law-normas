@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica la Superficie Urbana del "Barrio del Mulato Gil de Castro" de Santiago según perímetro delimitado por el polígono cuyo trazado pasa por los puntos, A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, y X, del plano que se adjunta y que forma parte de este Decreto.
