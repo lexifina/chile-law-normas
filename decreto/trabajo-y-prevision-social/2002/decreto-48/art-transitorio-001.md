@@ -1,0 +1,1 @@
+Artículo 1º: Sólo para efectos de la constitución del primer Consejo Administrativo se exime a los representantes de los afiliados del requisito establecido en el artículo 3º letra b) de este Reglamento.
