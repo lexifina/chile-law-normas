@@ -1,0 +1,1 @@
+Cadúcase la concesión de radiodifusión sonora en frecuencia modulada otorgada a don Gilberto Omar Santana Añazco, otorgada por decreto supremo Nº253 de 2 de septiembre de 1991, del Ministerio de Transportes y Telecomunicaciones.
