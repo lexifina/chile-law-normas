@@ -1,0 +1,3 @@
+APRUEBA FUSION DE LAS CAJAS DE COMPENSACION DE ASIGNACION FAMILIAR JAVIERA CARRERA Y 18 DE SEPTIEMBRE
+Núm. 2.- Santiago, 12 de enero de 2001.- Visto: Los antecedentes adjuntos; los D.S. Nº 1.099 del Ministerio de Justicia, de 1969, publicado en el Diario Oficial del 30 de junio de 1969 y Nº 633, del Ministerio del Trabajo y Previsión Social de 1955, publicado en el Diario Oficial del 25 de agosto de 1955, y lo informado por la Superintendencia de Seguridad Social mediante oficio Nº 1.237, de 12 de enero de 2001 y de acuerdo a lo dispuesto en la ley Nº 18.833 y Título XXXIII del Libro I del Código Civil.
+D e c r e t o:
