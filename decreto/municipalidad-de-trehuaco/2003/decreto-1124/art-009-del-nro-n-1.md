@@ -1,0 +1,1 @@
+Art.9º: La Secretaría Municipal deberá certificar que la institución solicitante de subvención o de subsidio especial se encuentra debidamente inscrita en el Registro, antes de que se apruebe la transferencia correspondiente.

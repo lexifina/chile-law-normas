@@ -1,0 +1,1 @@
+Art.7º: En el evento de que una institución no actualizare de oficio, la información contenida en el Registro, o a requerimiento de la Secretaría Municipal, quedará inhabilitada para recibir fondos municipales.
