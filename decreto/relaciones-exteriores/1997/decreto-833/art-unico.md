@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto del Gobierno de Chile denominado "Gobernabilidad Democrática y Plan de Acción 1997-2000", suscrito el 22 de mayo de 1997; cúmplase y llévese a efecto como ley y publíquese en la forma establecida en la Ley Nº 18.158.
