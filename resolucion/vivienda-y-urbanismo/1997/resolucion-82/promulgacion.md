@@ -1,2 +1,0 @@
-Anótese, tómese razón y publíquese.- José Manuel Cortínez Castillo, Ministro de Vivienda y Urbanismo (S).
-Lo que transcribo para su conocimiento.- María de la Luz Nieto de los Ríos, Subsecretario de Vivienda y Urbanismo (S).
