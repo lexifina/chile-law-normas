@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia y para todos los efectos legales, el tiempo que doña Olga Olivos Sazo desempeñó el cargo de Agente Postal en Estación Miraflores, entre el 8 de Enero de 1928 y el 1.o de Marzo de 1948, debiendo enterar para este efecto las imposiciones correspondientes en la Caja Nacional de Empleados Públicos y Periodistas.
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, publíquese y llévese a efecto como ley de la República.
