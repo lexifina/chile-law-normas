@@ -1,0 +1,3 @@
+Artículo 3.- (Modificación 99-2) Reemplázase la zona ZE-1d del polígono B1-B2-B3-B4-B1 graficado en el Plano Modificatorio PR-VAL 15/M, en el sector Agua del Obispo, por las siguientes zonas:
+a) Una nueva zona ZE-8 de extensión, delimitada por los polígonos B1-B1a-B4a-B1 y B1b-B2-B2a-B1b, cuyos usos de suelo permitidos, prohibidos y normas específicas y especiales se describen en el artículo 5 del presente decreto; y
+b) Una zona ZR-3 de protección de cauces y laderas de ríos, esteros, canales y quebradas, delimitada por el polígono B1a-B1b-B2a-B3-B4-B4a-B1a, cuyos usos de suelo permitidos, prohibidos y normas específicas y especiales están definidos en el artículo 23 de la Ordenanza Local del Plan Regulador Comunal vigente de Valdivia.
