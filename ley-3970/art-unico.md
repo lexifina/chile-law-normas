@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase a la Municipalidad de Concepcion para que, bajo su sola responsabilidad, contrate con alguna institucion de crédito un préstamo hasta por la cantidad de trescientos mil pesos ($ 300,000), destinado a la cancelación de las deudas de la corporación, orijinadas por los servicios de alumbrado i otros.
