@@ -1,0 +1,1 @@
+Artículo 6º.- Lo dispuesto en la presente ley se entiende sin perjuicio de las normas sobre instalación de nuevas municipalidades, establecidas en la ley Nº 18.695, Orgánica Constitucional de Municipalidades.
