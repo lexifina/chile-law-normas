@@ -1,0 +1,1 @@
+Modifíquese la Ordenanza de Derechos Municipales por Concesiones, Permisos y Servicios, en su artículo Nº 16º, en el sentido de incorporar el siguiente inciso Nº 14: ''La facultad del Alcalde para eximir del pago por uso de Recintos Deportivos a organizaciones deportivas en eventos que no persigan fines de lucro''.
