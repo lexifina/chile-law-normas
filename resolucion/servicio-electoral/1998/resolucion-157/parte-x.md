@@ -1,0 +1,2 @@
+1º Créase a contar del día 1 de septiembre de 1998, en la comuna de Pudahuel una Junta Inscriptora permanente, que funcionará en la Circunscripción Electoral que se denominará ''Pudahuel Sur'' cuyo territorio jurisdiccional será todo el sector de la comuna situado al Sur del eje de la Ruta Nº 68 (camino Santiago-Valparaíso).
+2º La actual Junta Inscriptora con sede en Pudahuel conservará su territorio jurisdiccional, exceptuándose de él aquel que corresponderá a la nueva Junta Inscriptora.
