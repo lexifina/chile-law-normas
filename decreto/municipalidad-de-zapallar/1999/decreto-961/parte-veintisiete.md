@@ -1,0 +1,1 @@
+Artículo veintisiete: La contravención a cualquiera de las normas contenidas en este ordenamiento, cometidas por los funcionarios o personas encargadas de la captura y sacrificio de los animales, será sancionada con multa de hasta cinco unidades tributarias mensuales, sin perjuicio de la responsabilidad que pueda afectarles por el delito en el artículo veintiuno.
