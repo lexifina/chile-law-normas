@@ -1,0 +1,1 @@
+Artículo único. Concédese por gracia a doña Javiera Quezada el montepío correspondiente al empleo de sarjento mayor de Ejército, siempre que por la muerte de don Tadeo Quezada no hubiere otra asignacion fiscal.
