@@ -1,0 +1,1 @@
+Artículo 1º.- La modificación introducida al artículo 142 del Código de Minería por el número 1 del artículo único de la presente ley, se aplicará hasta el pago correspondiente al período anual que comienza el primero de marzo del año 2008, incluido éste.
