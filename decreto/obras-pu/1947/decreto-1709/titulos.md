@@ -1,0 +1,1 @@
+1.o Apruébanse el siguiente Reglamento y Planta del Servicio Médico de la Caja de Retiros y de Previsión Social de los Ferrocarriles del Estado, en conformidad con el acuerdo tomado por el Honorable Consejo de dicha Institución, en sesión celebrada el 7 de Abril del presente año:
