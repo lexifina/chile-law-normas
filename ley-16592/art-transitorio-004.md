@@ -1,1 +1,1 @@
-Artículo 4°- El reajuste que se otorgue para el año 1967 al personal profesional de la Planta Directiva, Profesional y Técnica de la Dirección de Obras Públicas, se aplicará al personal de la Dirección de Fronteras y Límites del Estado".
+Artículo 4°.- DEROGADO.-
