@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Formación Laboral al Adolescente Corfal", con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 05 de diciembre de 1988 y 08 de noviembre de 1989, otorgadas ante los Notarios Públicos de Arica, doña Mirtha Morales Mollo, suplente de don Armando Sánchez Rissi y ante este último, respectivamente.
