@@ -1,0 +1,2 @@
+Artículo primero: Autorízase, según lo dispuesto por el Artículo 7º del D.L. Nº 1.939, de 1997, modificado por la ley Nº 19.256, a la Entidad Bancaria que más adelante se indica, representada por su Gerente General, don Jorge Humberto Rossi, para adquirir un derecho real de Hipoteca sobre los inmuebles que se singularizan a continuación de dominio de la persona natural de nacionalidad chilena, don Hernán Morales Pulighini:
+VER DIARIO OFICIAL 20.04.1998
