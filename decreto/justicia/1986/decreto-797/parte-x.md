@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Damas de la Policía de Investigaciones de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de octubre de 1985 y 18 de agosto de 1986, otorgadas ante el Notario Público de Santiago, doña Olimpia Schneider Moenne-Loccoz.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley Nº 349, de 1974, y sus modificaciones.
