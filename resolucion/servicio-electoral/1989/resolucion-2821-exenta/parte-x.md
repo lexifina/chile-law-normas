@@ -1,0 +1,3 @@
+1° Determínase para las elecciones de Presidente de la República, Senadores y Diputados que se celebrarán el jueves 14 de Diciembre de 1989, el funcionamiento de doscientos cuarenta y cuatro Colegios Escrutadores que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en la nómina anexa ordenada por Regiones que forma parte integrante de la presente Resolución.
+2° Corresponderá a las Juntas Electorales señalar los locales en que deberán funcionar los Colegios Escrutadores de sus respectivas jurisdicciones.
+3° La determinación de Colegios Escrutadores contemplada en el número 1° regirá además, en el evento de celebrarse una nueva elección presidencial de conformidad con lo establecido en el artículo 26 de la Constitución Política.
