@@ -1,0 +1,1 @@
+Artículo único.- Modifícase a contar de la fecha de publicación del presente decreto, el artículo 1° del decreto No. 239, de 1986, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de sustituir el factor "0,17" por el guarismo "0,16"; y la cifra "15,6" por el número "15,0".
