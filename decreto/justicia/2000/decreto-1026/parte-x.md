@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Profesionales de Golf de Chile", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº19, de fecha 17 de septiembre de 1998, y la escritura pública de fecha 24 de marzo de 2000, ambos otorgados ante el Notario Público de Santiago, don Sergio Carmona Barrales.
