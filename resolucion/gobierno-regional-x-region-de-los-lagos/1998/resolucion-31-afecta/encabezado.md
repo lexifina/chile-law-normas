@@ -1,0 +1,11 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE LA UNION
+(Resolución)
+Núm. 31 afecta.- Puerto Montt, 23 de junio de 1998.- Vistos:
+a) El decreto exento Nº 1.211, de 22/04/98, de la I. Municipalidad de La Unión, por el cual se aprueba la modificación al Plan Regulador Comunal de esta comuna, según el Plano Código PRC-LUN-M-03-97, denominado ''Modificación Plan Regulador Comunal de La Unión, Sector Oriente: El Manzanal'', elaborado a escala 1:2.000, por la I. Municipalidad de La Unión;
+b) La Res. Ex. Nº 266, de 28/04/98, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 27/04/98, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de La Unión;
+c) El oficio Nº 723, de 11/05/98, del Seremi de Vivienda y Urbanismo de esta Región, por el que remite el Informe Técnico indicado en el vistos b) de esta resolución;
+d) El certificado Nº 25, de 05/06/98 del Secretario Ejecutivo del CORE, que informa que en la sesión ordinaria Nº 34, del 26/05/98, el Core aprobó la modificación al Plan Regulador Comunal de La Unión;
+e) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V y U) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº 47 (V y U) de 1992; lo establecido en los arts. 24 letra ''o'' y 36 letra ''c'' de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en las Res. Nº s. 55 y 456 de 1992, de la Contraloría General de la República y el D.S. 219 del 11 de marzo de 1990 de Interior, que me designa como Intendente Regional.
+R e s u e l v o:
+1.- Apruébase la modificación al Plan Regulador Comunal de La Unión, comuna de La Unión, provincia de Valdivia, en conformidad a lo indicado en el plano PRC-LUN-M-03-97, denominado ''Modificación Plan Regulador Comunal de La Unión Sector Oriente: ''El Manzanal'', a escala 1:2000, documento elaborado por la Dirección de Obras de la I. Municipalidad de La Unión.
+2.- El texto del decreto de la Modificación de la Ordenanza Local del Plan Regulador Comunal de La Unión, que se aprueba en el punto anterior es el siguiente:
