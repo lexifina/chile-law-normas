@@ -1,2 +1,0 @@
-Artículo único.- Modifícase el artículo 1° del D.S. 683, de 1992, del Ministerio de Economía, Fomento y Reconstrucción, que fija la nominación de los miembros titulares y suplentes del Consejo Zonal de Pesca de la XII Región y Antártica Chilena, de conformidad al artículo 152, de la Ley General de Pesca y Acuicultura, en el numeral de aquél que a continuación se señala:
-Numeral IV N° 4: El cargo de representante de los Acuicultores, será ejercido por don Eduardo Catalán Brunet, en calidad de titular y por don Jorge Ramírez Vargas, en calidad de suplente.
