@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República, Jaime Lavín Fariña, General de Briagada Aérea, Intendente X Región.- Marcia Yurgens Raimann, Secretario Abogado Intendencia Regional.
