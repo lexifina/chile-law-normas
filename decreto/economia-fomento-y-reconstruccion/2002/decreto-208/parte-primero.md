@@ -1,0 +1,1 @@
+Artículo Primero.- Otórgase a Gasoducto GasAndes S.A., Rol Único Tributario 96.721.360-8, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta "Extensión a la Sexta Región, Ruta San Vicente - Caletones", en la Región Metropolitana y la Sexta Región.
