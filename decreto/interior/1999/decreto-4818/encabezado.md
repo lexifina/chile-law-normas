@@ -1,0 +1,4 @@
+REASUME MANDO DEL ESTADO
+Santiago, 28 de agosto de 1999.- Hoy se decretó lo que sigue:
+Núm. 4.818.- Visto: Lo dispuesto en los artículos 29º y 32º, Nº 8 de la Constitución Política de la República de Chile,
+D e c r e t o:
