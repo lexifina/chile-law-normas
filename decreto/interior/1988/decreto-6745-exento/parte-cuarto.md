@@ -1,0 +1,1 @@
+Artículo cuarto.- Delégase en los Jefes de Defensa Nacional designados en el Decreto Supremo No. 782, de Interior, de 1988, las facultades de restringir la libertad de locomoción y de suspender o restringir el derecho de reunión en la respectiva jurisdicción.
