@@ -1,0 +1,3 @@
+ARTICULO V
+Cancelación de los préstamos
+Los préstamos que se hagan de acuerdo con la letra d) del párrafo I del Artículo II precedente serán cancelados en dólares y/o materiales estratégicos al precio del mercado en la fecha de la entrega, de acuerdo con las condiciones que se establezcan mediante acuerdos suplementarios entre ambos Gobiernos. Dichas cancelaciones serán en total equivalente al valor original en dólares de los préstamos efectuados de acuerdo con la letra d) del párrafo I del Artículo II, más sus intereses, y se harán, en cinco cuotas anuales aproximadamente iguales, debiendo abonarse la primera de ellas cinco años después de la fecha del presente Convenio.
