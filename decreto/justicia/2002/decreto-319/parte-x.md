@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Pastoral Evangelística Juntos para Cristo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de agosto de 1999 y 29 de enero de 2002, otorgadas ante los Notarios Públicos de San Miguel, doña Luz Delia Leighton Fuentes, Suplente de don Esteban Ejsmentewicz, la primera, y de Santiago, doña María Gloria Acharán Toledo, la segunda.
