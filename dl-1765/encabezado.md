@@ -1,0 +1,12 @@
+MODIFICA DECRETO LEY N° 670, DE 1974
+Núm. 1.765.- Santiago, 28 de Abril de 1977.- Visto: lo dispuesto en los decretos leyes N°s 1 y 128, de 1973; 527, de 1974; 991, de 1976, y
+Considerando:
+Que el decreto ley N° 670, de 1974, autorizó al Ministerio del Trabajo y Previsión Social conjuntamente con el de Economía, Fomento y Reconstrucción para fijar, mediante resolución, niveles remuneracionales superiores a los dispuestos por las normas generales sobre reajustes en aquellas empresas, áreas de producción o ramas de actividad económica cuyas condiciones así lo permitan.
+Que para tal efecto fueron creadas las Comisiones Tripartitas Consultivas encargadas de estudiar las condiciones económicas, características y situación laboral de tales empresas, áreas o ramas de producción y de proponer a los Ministerios indicados las remuneraciones, beneficios y condiciones de trabajo mínimas y máximas para el sector de su competencia.
+Que esta modalidad constituye, en definitiva, un sistema que es necesario perfeccionar y reforzar progresivamente como una forma de avanzar a una nueva etapa en el logro de la armonización entre todos los intereses comprometidos en la política remuneracional, teniendo en cuenta, en todo caso, la realidad económica y social y las potestades inherentes al Estado como garante de los intereses generales de la comunidad.
+Que en esta virtud se ha estimado conveniente dar carácter obligatorio a los acuerdos de las Comisiones Tripartitas, innovando de este modo en su actual condición meramente consultiva.
+Que para la eficacia de este nuevo sistema es indispensable establecer un procedimiento administrativo que, junto con asegurar una debida expedición, otorgue la necesaria garantía a los sectores interesados en que la decisión estatal sea adoptada dentro de ciertos plazos y con sujeción a formalidades preestablecidas.
+Que para el antedicho efecto es de toda conveniencia consultar la existencia de una comisión esencialmente técnica y de carácter permanente encargada de asesorar al Ministro del Trabajo y Previsión Social en todo los asuntos relativos a la competencia de las Comisiones Tripartitas y fundamentalmente de coordinar el fncionamiento de éstas.
+Que es asimismo indispensable propender a la estructuración racional de las Comisiones Tripartitas sobre la base de estudios que permitan, en la forma más aproximada posible, la correcta clasificación de las actividads y ocupaciones nacionales,
+La Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
+Decreto ley:
