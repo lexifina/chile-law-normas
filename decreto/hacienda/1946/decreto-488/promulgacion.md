@@ -1,1 +1,1 @@
-Tómese razón, comuníquese y publíquese.- J. A. RIOS.- Pablo Ramírez.
+Tómese razón, comuníquese y publíquese.- JUAN ANTONIO RIOS.- Pablo Ramírez.
