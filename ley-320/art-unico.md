@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara, por gracia, que el ex-teniente del Ejército constitucional, don Pablo Wilkinson, tiene opcion a los beneficios que acuerda el artículo 3.° de la lei de 2 de Febrero de 1892.
