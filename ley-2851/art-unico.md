@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados a la instrucción pública por don Máximo Torres Gutiérrez, concédese, por gracia, a su viuda doña Nieves Ramírez, una pensión mensual de veinticinco pesos ($ 25).
