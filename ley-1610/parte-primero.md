@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Concédese permiso para que puedan prestar sus servicios a las órdenes del Gobierno del Ecuador, al capitan don Estanislao García Huidobro i a los tenientes señores Arturo Montesinos i Luis B. Negrete; i para que sirvan a las órdenes del Gobierno del Salvador a los tenientes don Armando Llanos i don Cárlos Ibáñez.
