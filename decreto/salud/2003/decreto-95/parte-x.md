@@ -1,0 +1,4 @@
+1.- Desígnase a la Dra. Catalina Soto Silva, RUN 8.959.182-1, en el cargo de Director, Primer Nivel de la Planta Directiva del personal de Exclusiva Confianza del establecimiento de salud de carácter experimental "Centro de Referencia de Salud de Peñalolén Cordillera Oriente", en calidad de titular, a contar del 1 de mayo de 2003.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- La Dra. Soto Silva se desempeñó hasta el 30 de abril de 2003, como Médico Cirujano 33 horas en el mismo establecimiento.
+4.- Impútese el gasto correspondiente al Presupuesto del establecimiento de salud de carácter experimental "Centro de Referencia de Salud de Peñalolén Cordillera Oriente".
