@@ -1,0 +1,3 @@
+LIBERA DE DERECHOS DE ESTADISTICA, ETC., LA INTERNACION DE 10 CAJONES CON MANGUERAS, CONSIGNADOS AL CUERPO DE BOMBEROS DE LA UNION
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
