@@ -1,0 +1,6 @@
+Artículo 8°.- Los socios activos tendrán los siguientes derechos:
+a) Elegir y ser elegidos para los cargos de miembros al Directorio de la Corporación;
+b) Disfrutar de los servicios y beneficios que, de acuerdo con los estatutos y reglamentos otorgue ls corporación a sus miembros;
+c) Presentar cualquier proyecto o proposición al estudio del Directorio, el que decidirá su rechazo o inclusión en la tabla de una asamblea general.
+Todo proyecto o proposición patrocinada por el 10% de los socios, con anticipación de 15 días a la asamblea general, será presentada a la consideración de éste; y d) Participar con derecho a voz y voto en las asambleas generales.
+Sin perjuicio de lo dispuesto en el artículo 5°, los derechos contemplados en las letras a) y d) del presente artículo sólo podrán ser ejercidos por el padre o la madre presentes en la respectiva reunión o asamblea, o por de ellos, a voluntad de ambos, si los dos tuvieren la calidad de asistentes. En el caso de que el padre y/o la madre hubieren designado a un tercero para que tenga su representación en el ejercicio de los derechos a que este inciso se refiere, se preferirá siempre al presente en la respectiva reunión o asamblea, o al representante del padre si ambos hubieren hecho la designación, y concurrieren simultáneamente a la reunión o asamblea y no se pusieren de acuerdo acerca de cuál actuará.
