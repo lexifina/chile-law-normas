@@ -1,0 +1,1 @@
+Artículo cuarto transitorio.- Hasta el 31 de Diciembre de 1976, el Banco Central de Chile podrá gastar con cargo a la regalía fiscal las cantidades que autorice el Ministerio de Hacienda para desarrollar una adecuada difusión que permita dar a conocar las características y alcances del nuevo signo monetario.
