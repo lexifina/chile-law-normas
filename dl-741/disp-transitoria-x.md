@@ -1,1 +1,0 @@
-Artículo transitorio.- Los actuales Directores de las Asociaciones de Ahorros y Préstamos continuarán en sus cargos hasta que asuman los nuevos Directores que se designen de acuerdo con lo dispuesto en el artículo 6º del presente decreto ley.
