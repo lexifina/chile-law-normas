@@ -1,1 +1,0 @@
-Artículo 3º.- Las substancias que también pueden ser absorbidas a través de la piel llevan a continuación de su nombre la palabra (piel). Con ellas deberán extremarse las medidas de control ambiental y especialmente las de protección e higiene personal.
