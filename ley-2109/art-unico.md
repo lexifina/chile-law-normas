@@ -1,0 +1,1 @@
+Artículo único.- Concédese a la sucesion del ex-Gobernador de Magallánes, contra-almirante don Manuel Señoret, la propiedad del lote número 21 de seis mil quinientas hectáreas de superficie del plano de la rejion de Ultima Esperanza.
