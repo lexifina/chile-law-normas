@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION CRISTO VIVE", DE SANTIAGO
+Santiago, 14 de Septiembre de 1990.- Hoy se decretó lo que sigue:
+Núm. 1.231.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo de Justicia No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979 y lo informado por el señor Intendente de la Región Metropolitana,
+Considerando: Que la entidad denominada "Fundación Cristo Vive", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus objetivos, destinados a promover el desarrollo integral y en dignidad de los más pobres de la sociedad y sus familias, mediante programas de educación de base, capacitación laboral, asistencia médica y dental y de asesoría jurídica y administrativa, destinados a las comunidades y grupos urbanos o rurales de menores ingresos, lo cual constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:

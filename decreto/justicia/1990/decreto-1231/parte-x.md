@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cristo Vive", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 28 de mayo y 21 de agosto de 1990, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
