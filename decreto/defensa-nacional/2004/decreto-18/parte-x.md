@@ -1,0 +1,1 @@
+Amplíase hasta el 30 de abril de 2004, la subrogancia como Ministro de Defensa Nacional del Ministro Secretario General de Gobierno don Francisco Vidal Salinas, dispuesta mediante el decreto supremo (G) Nº 16, de 14.ABR.2004.
