@@ -1,0 +1,1 @@
+Artículo final. La presente ley comenzará a regir desde la fecha de su publicación en el Diario Oficial, salvo en lo referente al ejercicio de voto político de la mujer, en que regirá ciento veinte días después de dicha publicación.
