@@ -1,0 +1,1 @@
+2º.- Los propietarios de los predios individualizados en este decreto, sus administradores, arrendatarios o concesionarios o quienes los exploten, en su totalidad o en parte solamente podrán explotar sus árboles en la forma y condiciones que señale este Ministerio de Agricultura, a través del Servicio Agrícola y Ganadero.
