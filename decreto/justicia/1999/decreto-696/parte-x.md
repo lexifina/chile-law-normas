@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Colegio San Bartolomé'', con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos que da testimonio el instrumento protocolizado bajo el Nº 17 con fecha 27 de febrero de 1998, ante el Notario Público de Santiago, Kamel Saquel Zaror.
