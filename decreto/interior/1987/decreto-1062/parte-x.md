@@ -1,0 +1,2 @@
+1.- Autorízase a la Municipalidad de San Vicente para efectuar la cobranza administrativa y judicial de los impuestos, derechos, recargos y tasas adicionales a que se refiere el citado artículo 1° de la Ley No. 18.227.
+2.- La asignación de funciones de tesorería, asesoría jurídica y defensa judicial, y de recaudación municipal, para los efectos del cobro que se faculta según el No. 1 precedente, se dispondrá por resolución alcaldicia que indicará nominativamente a los empleados que ejercerán dichas funciones y que se publicará en el Diario Oficial.
