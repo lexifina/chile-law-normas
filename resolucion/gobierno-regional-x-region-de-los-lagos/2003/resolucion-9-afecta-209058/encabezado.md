@@ -1,0 +1,7 @@
+APRUEBA PLAN REGULADOR COMUNAL DE LA UNION
+Núm. 9 afecta.- Puerto Montt, 27 de enero de 2003.- Vistos:
+a) El decreto exento Nº 1.199 de 05/04/2002, de la I. Municipalidad de La Unión, por el cual se aprueba el Plan Regulador Comunal de La Unión, en conformidad a lo indicado en la Memoria Explicativa, el estudio de Factibilidad de Agua Potable y Alcantarillado, la ordenanza local y el Plano Código PRC-LUN 01, PRC-LUN 02, PRC-LUN 03, PRC-LUN 04, confeccionado por la I. Municipalidad de La Unión;
+b) La Res. Ex. Nº 905, de 21/11/02, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 18/11/02, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de Plan Regulador Comunal de La Unión;
+c) El Certificado Nº 002, de 15/01/03 del Secretario Ejecutivo del Core, que informa que en la sesión ordinaria Nº 03, de 07/01/03, el Core aprobó la modificación al Plan Regulador Comunal de La Unión;
+d) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V y U), de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº 47 (V y U), de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nº 520 de 1996, de la Contraloría General de la República y el D.S. 1.219 del 26 de diciembre del 2001 de Interior, que me designa como Intendente Regional.
+R e s u e l v o:
