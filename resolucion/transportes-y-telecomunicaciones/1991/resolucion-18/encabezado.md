@@ -1,0 +1,2 @@
+MODIFICA RESOLUCION EXENTA N° 16, DE 1991, SOBRE RESTRICCION VEHICULAR EN LA CIUDAD DE ANTOFAGASTA Núm. 18.- Antofagasta, 1° de Julio de 1991.- Vistos: Lo dispuesto por los artículos N° 113 y 118 de la Ley N° 18.290; la resolución N° 59 de 1985, del Ministerio de Transportes y Telecomunicaciones; y lo prescrito en el Art. N° 1 de la Constitución Política de la República de Chile, dicto la siguiente:
+Resolución:
