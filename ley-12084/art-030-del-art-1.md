@@ -1,0 +1,1 @@
+Artículo 30. Se considerarán específicos para los efectos de la presente ley, todo producto medicinal que sirva para el tratamiento o prevención de las enfermedades del hombre y que se presente en envase uniforme.
