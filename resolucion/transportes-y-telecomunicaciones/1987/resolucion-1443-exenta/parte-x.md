@@ -1,0 +1,5 @@
+1°.- Solicítese a la Casa de Moneda de Chile un segundo aumento de tirada de 2.000.000 de sellos postales ordinarios "Juan Luis Sanfuentes DS No. 20", de $ 15, y la elaboración de 200.000 portasellos para el producto Sello-Clip.
+2°.- El trabajo que se solicite a la Casa de Moneda de Chile deberá considerar la inclusión material en cada uno de los portasellos que confeccione, de 10 unidades de los sellos que se elaboren en virtud del punto 1° de la presente resolución.
+3°.- Autorízase a la Gerencia de Planificación y Finanzas, para que pague a la Casa de Moneda de Chile, la cantidad de $ 2.282.400.- (Dos millones doscientos ochenta y dos mil cuatrocientos pesos) IVA incluido.
+4°.- El pago se efectuará contra presentación de factura debidamente visada por Asesoría Filatélica, una vez que las especies hayan sido recibidas a entera satisfacción de esa Unidad.
+5°.- Impútese el gasto al Item: 23-24-002 Materias Primas y Semielaboradas - Sellos, Folletos y Cupones Respuesta, del presupuesto vigente de la Empresa de Correos de Chile.
