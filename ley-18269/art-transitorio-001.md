@@ -1,0 +1,1 @@
+Artículo transitorio.- Las pensiones e indemnizaciones por enfermedades profesionales que se encuentren en actual tramitación se regirán por las normas vigentes a la fecha de presentación de la solicitud.
