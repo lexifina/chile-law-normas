@@ -1,0 +1,2 @@
+1° Autorízase la existencia legal de la Cooperativa de Consumo de los Trabajadores de Pesquera Palacios, de sigla COTRAPEPA, domiciliaria en Quellón, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2° Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva reducida a escritura pública el día 10 de marzo de 1986, ante don Juan Ricardo San Martín Urrejola, Notario Público de Santiago, y anotada con el número 822 de su Repertorio.
