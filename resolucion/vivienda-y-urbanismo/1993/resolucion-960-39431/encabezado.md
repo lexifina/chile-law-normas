@@ -1,0 +1,6 @@
+DISPONE LLAMADO ESPECIAL A POSTULANTES MAYORES DE 65 AÑOS, PARA OPTAR A LAS ASIGNACION DE VIVIENDA EN EL PROGRAMA DE ATENCION ESPECIAL A ADULTOS MAYORES Núm. 960 exenta.- Valparaíso, 1 de Diciembre de 1993.- Vistos:
+a) Lo dispuesto en el Título VI del D.S. (V. y U.) de 1984, agregado por el N° 20 del Artículo único del D.S. N° 89 (V. y U.) de 1987 publicado en el Diario Oficial el 21.07.87, reemplazado por el N° 8 Artículo único del D.S. N° 150 (V. y U.) de 1990, publicado en el Diario Oficial el 15.10.90, y modificado por el D.S. N° 83 (V. y U.) de 1992, publicado en el Diario Oficial el 23 .11.92, que reglamentó el Sistema de Postulación y Asignación de Viviendas Destinadas a la atención Especial a los Adultos Mayores.
+b) Los Oficios 5.805 del 19 de Octubre y 5.973 del 28 de Octubre de 1993, Oficio 6.715 del 26 de Noviembre de 1993 mediante los cuales el Sr. Director de SERVIU V Región solicitó la reserva del 2% destinada a la atención de los adultos mayores en distintas poblaciones de la V Región.
+c) La Resolución N° 221 de 10.07.90 del Ministerio de Vivienda y Urbanismo, que nombra al infrascrito Secretario Regional Ministerial en la V Región.
+d) Las facultades que me confiere el D.S. N° 397 Reglamento Orgánico de las Secretarías Regionales Ministeriales, dicto la siguiente
+Resolución:
