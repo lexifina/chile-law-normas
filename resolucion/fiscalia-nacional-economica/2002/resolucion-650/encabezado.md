@@ -1,0 +1,2 @@
+RESOLUCION Nº 650 INSTRUCCION GENERAL
+Por orden de la H. Comisión Resolutiva se publica, en extracto, la decisión tercera de la sentencia definitiva dictada en los autos Rol Nº 618-00, caratulados "Requerimiento del Fiscal Nacional Económico y denuncia de los Consejeros Regionales señores Velásquez y Saitz, en licitación pública de Puente Alto", Resolución Nº 650, de fecha diecisiete de mayo de dos mil dos, que ha ordenado, en carácter de instrucción general, lo siguiente:
