@@ -1,0 +1,1 @@
+ART. 405.- Las anclas y cadenas que llevará como mínimo una nave, como asimismo su peso, diámetro y longitud, serán los que según su tipo y porte les fije la Sociedad Clasificadora donde se encuentre registrada y que esté reconocida por la Autoridad Marítima.

@@ -1,0 +1,1 @@
+ART. 403.- Se tendrá especial cuidado de verificar que los cabrestantes, molinetes, estopores, bozas, escapes y demàs elementos para las faenas de anclas, se encuentren en buen estado de funcionamiento. Así como también los roletes tengan sus graseras correspondientes y funcionen correctamente.

@@ -1,0 +1,12 @@
+ART. 337.- El botiquín para las naves menores de 25 Tonelaje de Registro Grueso, y/o naves que naveguen exclusivamente en puertos, sólo contendrán lo siguiente:
+- Un carrete de tela adhesiva
+- 2 paquetes con vendas
+- 2 paquetes con gasa esterilizada
+- 500 gramos de algodón hidrófilo
+- Un frasco de antiséptico de uso externo
+- Agua oxigenada
+- 50 comprimidos de analgésicos
+- Un pomo de ungüento para quemaduras
+- Una tijera
+- Elementos para inmovilizar
+- Torniquete

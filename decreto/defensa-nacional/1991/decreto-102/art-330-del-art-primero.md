@@ -1,0 +1,1 @@
+ART. 330.- El Capitán de toda nave que transporte pasajeros, tomará las medidas necesarias para que éstos, inmediatamente después de su llegada a bordo, sean instruidos por miembros de la tripulación sobre lo que deben hacer en caso de emergencia.

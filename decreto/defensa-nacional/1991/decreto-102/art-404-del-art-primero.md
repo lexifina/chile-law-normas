@@ -1,0 +1,1 @@
+ART. 404.- Durante las entradas reglamentarias a dique, las naves deberán recorrer totalmente sus anclas y cadenas, debiéndose marcar además los paños de cadenas y cambiar aquéllos que presenten un desgaste superior al 20%.
