@@ -1,0 +1,1 @@
+Artículo tercero transitorio: La Prueba de Aptitud Académica que actualmente se rinde, se continuará rigiendo por las mismas normas que la regulan. Cualquiera modificación a dichas normas deberá efectuarse mediante decreto supremo dictado a través del Ministerio de Educación.
