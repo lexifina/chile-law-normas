@@ -1,1 +1,0 @@
-Por resolución Nº 1.904, de 14 de julio de 2004, de esta Subsecretaría, declárase la caducidad de la resolución Nº 2.665 de 1999, de esta Subsecretaría, que otorgó a PESQUERA GRIMAR S.A. un permiso extraordinario de pesca para la unidad de pesquería del recurso hidrobiológico Bacalao de profundidad, con vigencia para los años 2000 a 2009.
