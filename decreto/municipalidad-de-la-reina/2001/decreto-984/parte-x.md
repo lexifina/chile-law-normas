@@ -1,0 +1,150 @@
+Modifícase la ordenanza de la comuna de La Reina sobre derechos, concesiones, permisos y servicios, de la siguiente manera:
+T I T U L O IV
+Derechos Municipales sobre Tránsito, Transporte y Vehículos
+Artículo Noveno
+5. Duplicado de Licencia de Conductor de cualquier clase
+Dice: 0,3 U.T.M.
+Debe decir: 0,2 U.T.M.
+Artículo Décimo
+1. b. Automóviles, camionetas, furgones, jeep, station wagon, etc.
+Dice: 0,5 U.T.M.
+Debe decir: 1 U.T.M.
+Artículo Undécimo
+Modifícase el nombre del título
+Dice: El Servicio de Transporte Comunal cobrará
+los siguientes valores como pasaje
+Debe decir: Servicio Comunal de Transporte,
+Estacionamientos y Otros
+En el Nº 7 modifícase el nombre del ítem y fíjase los valores que se indican:
+Dice: Estacionamientos de automóviles, station
+wagon,
+Por cada uno, Valor Semestral 1,5 U.T.M.
+Debe decir: Estacionamientos reservados destinados para
+vehículos particulares y otros. Valor por
+cada cupo, Anual 5 U.T.M.
+En el Nº 8 modifícase el nombre del ítem:
+Dice: Vehículos de transporte de pasajeros, carga
+y otros, cada uno
+Debe decir: Estacionamientos reservados de taxis, taxi-
+colectivos y carga en la vía pública, Valor
+por cada cupo anual
+En el Nº 9 modifícase el nombre del ítem y fíjase los valores que se indican:
+Dice: Señalización solicitada por particulares,
+sin perjuicio del valor de la señal, Valor
+semestral 3 U.T.M.
+Debe decir: Señalización informativa solicitada, sin
+perjuicio del valor de la señal, valor m²,
+Anual 9,6 U.T.M.
+Se agrega el siguiente Nº 11
+Tránsito por la comuna vehículos de Escuela de
+Conductores,
+Por vehículo, Anual 6 U.T.M.
+T I T U L O VI
+Derechos por Concesiones y Permisos por Construcciones o Instalaciones en Bienes Nacionales de Uso Público
+Artículo Decimotercero
+Elimínase el ítem Nº 11 "Postes sustentadores de letreros, relojes, defensas peatonales, etc., sin perjuicio del derecho que corresponda por propaganda, anuales, por unidad"
+Modifícase el nombre del ítem Nº 12 y fíjase los valores que se indican:
+Dice: Las líneas de taxibuses y buses que
+utilicen Bienes Nacionales de Uso Público
+como terminales en la comuna, pagarán por
+máquina, mensual 0,1 U.T.M.
+Debe decir: Autorización para establecer terminales de
+taxibuses y buses en la comuna, en Bienes
+Nacionales de Uso Público en forma
+excepcional y transitoria, pagarán por
+máquina, Mensual 1 U.T.M.
+T I T U L O VII
+Derechos por Propaganda con Fines de Lucro
+Artículo Decimocuarto
+Modifícase el nombre del ítem Nº 1 y fíjase los valores que se indican:
+Dice: Letreros, carteles o avisos no luminosos,
+por m² o fracción ocupado, anual. Este
+cobro es sólo para patentes 0,3 U.T.M.
+Debe decir: Letreros, carteles o avisos luminosos y no
+luminosos adosados en locales comerciales,
+por m², anual, deducido el tipo del
+negocio (sobre 2 m²) 2 U.T.M.
+Modifícase el nombre del ítem Nº 2 y fíjase los valores que se indican:
+Dice: Letreros, carteles o avisos luminosos, por
+m² o fracción ocupado, anual. Este cobro es
+sólo para patentes 0,15 U.T.M.
+Debe decir: Elementos publicitarios de una cara, en
+espacios privados vistos desde la vía
+pública. Valor m² por espacio para
+publicidad. Anual 4,8 U.T.M.
+Modifícase el nombre del ítem Nº 3 y fíjase los valores que se indican:
+Dice: En paneles, papeleros y otros elementos de
+servicio público anual 0,4 U.T.M.
+Debe decir: Elementos publicitarios de una cara, en
+espacios públicos o municipales, valor
+m² por espacios para publicidad. Anual,
+excepto refugios peatonales 7,2 U.T.M.
+Se agrega los siguientes Nºs. a continuación del Nº 8:
+9. Elementos publicitarios (con más de una cara),
+en espacios públicos o privados, valor m² por
+espacio para publicidad (hasta tres caras)
+Anual 10,8 U.T.M.
+10. Propaganda móvil en las vías públicas,
+sin soporte, sin altavoz, por día 0,1 U.T.M.
+11. En refugios peatonales, valor m²
+propaganda, anual 0,4 U.T.M.
+T I T U L O VIII
+Derechos por Concesiones o Permisos relativos a la Urbanización y Construcción
+Artículo Decimoquinto
+1. Subdivisiones, loteos y fusiones
+Dice: 2% del avalúo fiscal terreno
+Debe decir: 1 U.T.M.
+8. Aprobación de planos para la ley sobre copropiedad inmobiliaria, por unidad a vender
+Dice: 0,5 U.T.M. por unidad a vender
+Debe decir: 1 U.T.M.
+9. Certificado de número
+Dice: 1 cuota ahorro vivienda
+Debe decir: 0,05 U.T.M.
+Modifícase el nombre del ítem Nº 10 y fíjase los valores que se indican:
+Dice: Certificado de línea 0,1 U.T.M.
+Debe decir: Certificado de línea e informes
+previos 0,2 U.T.M.
+13. Certificado de Urbanización:
+Dice: 0,1 U.T.M.
+Debe decir: 0,2 U.T.M.
+15. Zonificación de servicio salud del ambiente
+Dice: 0,2 U.T.M.
+Debe decir: 0,3 U.T.M.
+Se agrega un Nº 17:
+"Certificado perfil de calle" 0,1 U.T.M.
+Se agrega un Nº 18:
+"Permisos de urbanización" 0,2 U.T.M.
+Artículo Decimoséptimo
+Modifícase el nombre del ítem Nº 2.1 y fíjase los valores que se indican:
+Dice: Estudio de anteproyectos 3 U.T.M.
+Debe decir: Estudio de anteproyecto hasta
+500 m² 4 U.T.M.
+Modifícase el nombre del ítem Nº 2.2 y fíjase los valores que se indican:
+Dice: De construcción y loteo 8 U.T.M.
+Debe decir: Construcción y loteo sobre 500 m²
+hasta 3.000 m² 9 U.T.M.
+2.3 Estudio de anteproyecto sobre 3.000 m²
+Dice: 10 U.T.M.
+Debe decir: 12 U.T.M.
+2. Aprobación conjunto armónico
+Dice: 10 U.T.M.
+Debe decir: 12 U.T.M.
+Modifícase el nombre del ítem 7.a
+Dice: Ordenanza local, plano regulador comunal,
+por ejemplar
+Debe decir: Ordenanza, memoria, plano regulador comunal
+en blanco y negro
+Se agrega un Nº 7.b
+"Ordenanza, memoria plano regulador comunal
+en color" 2 U.T.M.
+Se agrega un Nº 8
+"Venta Ordenanza propaganda" 0,5 U.T.M.
+Se agrega un Nº 8
+"Plano comunal de información general
+escala 1:10.000" 1 U.T.M.
+Se agrega un Nº 9
+"Plancheta escala 1:1.000 (ploteada c/u) 1 U.T.M.
+Se agrega un Nº 10
+"Plano equipamiento escala 1:10.000" 1,5 U.T.M.
+Se agrega un Nº 11
+"Ficha información catastral, por propiedad" 0,3 U.T.M.
