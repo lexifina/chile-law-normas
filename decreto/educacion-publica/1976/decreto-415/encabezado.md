@@ -1,0 +1,6 @@
+DELEGA NUEVAS FIRMAS Y ATRIBUCIONES EN SECRETARIOS REGIONALES MINISTERIALES DE EDUCACION
+Núm. 415.- Santiago, 31 de Mayo de 1976.- Considerando:
+Que los Secretarios Regionales Ministeriales de Educación son las autoridades encargadas de poner en práctica el proceso de desconcentración y descentralización administrativa del Ministerio de Educación;
+Que las materias que se delegan en el presente decreto tienen relación directa con el proceso educacional y favorecen su desarrollo;
+Que es indispensable dar a los Secretarios Regionales Ministeriales los mecanismos adecuados para que la gestión pública que les ha sido encomendada cumpla con los postulados de eficacia, oportunidad y eficiencia sustentados por el actual Gobierno, y Vistos: lo dispuesto en el artículo 72, Nº 2, de la Constitución Política del Estado; en los D.L. Nºs. 1, 128, 527, 573, 575 y 937; en las leyes Nºs. 14.832, 16.436, 16.840 y 17.301; en el DFL. 338, de 1960; en los decretos supremos Nºs. 13.057, de 1969; 1.586, de 1973; 824, de 1974, y 571, de 1975, del Ministerio de Educación; en las resoluciones Nºs. 1.100, de 1973; 590, de 1975, y 627, de 1974, de la Contraloría General de la República, y circular Nº 1, de 1974, de la Secretaría General de Gobierno,
+Decreto:
