@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos lo y 4° del estatuto del Club Deportivo "Unión Las Palmeras" Unidad Vecinal N° 42 (ex-l) de la Comuna de Renca, aprobado por Decreto Supremo de Interior 934 de 8 de Julio de 1985, Diario Oficial 32.249, de 1985, Expediente 6327, Región Metropolitana.
