@@ -1,0 +1,5 @@
+Modifícase el decreto supremo Nº 212 de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en los siguientes términos:
+a) En el artículo 12º, inciso segundo, entre las expresiones ''las frecuencias mínimas antes señaladas'' y ''o establecer que éstas se ofrezcan'', intercálase una coma (,), seguida de la expresión ''distinguiendo según tipo de vehículo,'';
+b) En el artículo 45º, inciso primero, a continuación de la expresión ''desde lugares ajenos a la vía pública'' agrégase una coma (,) seguida de la expresión ''los que, conforme al número de vehículos usuarios, deberán cumplir con la superficie mínima de terreno que al efecto fije, por resolución, la autoridad antes señalada'';
+c) En el artículo 47º, sustitúyese la expresión ''previo informe del Secretario Regional competente'' por ''previo informe favorable del Secretario Regional competente'', y d) En el artículo 47º, agrégase el siguiente inciso segundo, nuevo:
+''Las líneas de taxis colectivos que hagan uso de la excepción del inciso anterior, no podrán inscribir nuevos vehículos, salvo aquellas nuevas inscripciones que procedan por la vía del reemplazo.''.
