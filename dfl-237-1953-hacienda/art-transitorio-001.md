@@ -1,0 +1,1 @@
+Artículo 1.o transitorio.- Mientras no se fije la planta del personal de la Superintendencia de Abastecimientos y Precios, tendrán las atribuciones indicadas en el presente decreto con fuerza de ley, el Comisario General de Subsistencias y Precios y los Comisarios Departamentales.
