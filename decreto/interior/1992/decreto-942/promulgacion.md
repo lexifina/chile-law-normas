@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en el Diario Oficial.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Krauss Rusque, Ministro del Interior.- Alejandro Foxley Rioseco, Ministro de Hacienda.- Carlos Hurtado Ruiz Tagle, Ministro de Obras Públicas.- Germán Correa Díaz, Ministro de Transportes y Telecomunicaciones.- Juan Agustín Figueroa Yávar, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Belisario Velasco Baraona, Subsecretario del Interior.
