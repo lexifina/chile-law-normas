@@ -1,0 +1,1 @@
+Artículo 1º: En conformidad a lo establecido en el artículo 1º transitorio de la ley 19.862, de 8 de enero de 2003, el Registro a que se refiere el artículo 5º de la presente Ordenanza deberá establecerse en base a las transferencias o donaciones con franquicias tributarias que se efectuaron en el transcurso del presente año.

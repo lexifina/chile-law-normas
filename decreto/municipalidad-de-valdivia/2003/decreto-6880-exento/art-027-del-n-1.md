@@ -1,0 +1,3 @@
+Artículo 27º: Las facturas deben emitirse a nombre de la institución beneficiaria de la subvención, y en ellas o en su correspondiente guía de despacho deberá especificarse el detalle de los gastos, como igualmente su valor unitario neto y total. Las facturas deberán presentarse canceladas por el proveedor, es decir, con su firma y la fecha de cancelación.
+En el caso de la presentación de facturas por compra de combustible es esencial que se acompañe la guía de despacho que individualice el vehículo.
+Si se presentan facturas en moneda extranjera, deberá acompañarse el documento que acredite su equivalente en moneda nacional.
