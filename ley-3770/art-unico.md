@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la suma de ciento treinta i ocho mil quinientos once pesos, cuarenta i ocho centavos ($ 138,511.48), en la devolucion a la Compañía de Cervecerías Unidas de igual cantidad pagada indebidamente por impuesto a la cerveza; cantidad que se cargará al respectivo ramo de entradas.
