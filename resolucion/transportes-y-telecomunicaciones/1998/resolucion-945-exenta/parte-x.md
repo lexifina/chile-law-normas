@@ -1,0 +1,1 @@
+Autorízase a circular en la Región Metropolitana, por un período de 60 días, al vehículo dedicado a gas marca Scania, modelo L113CLL, año 1995, motor: OSC11, chassis: 1824333, carrocería Neoplan, de propiedad de la empresa Scania S.A.
