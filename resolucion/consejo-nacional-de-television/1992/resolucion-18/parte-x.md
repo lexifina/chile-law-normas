@@ -1,0 +1,2 @@
+1. Modifícase la concesión de servicio limitado de televisión en la banda de 2,6 GHz., otorgada a Spectrovisión S.A., para la ciudad de Santiago, Región Metropolitana, mediante Resolución No. 37 de 1990 en el sentido de aumentar la cantidad de señales, quedando con 4 canales y cambiar de ubicación la planta transmisora a la cima del Cerro San Cristóbal, coordenadas latitud 33° 25' Sur y longitud 70° 37' Oeste Santiago, Región Metropolitana, manteniéndose el plazo para iniciar servicios, conforme a la Resolución No.
+37/90.
