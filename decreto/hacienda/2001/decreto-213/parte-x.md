@@ -1,0 +1,1 @@
+Modifícase, lo dispuesto en el párrafo tercero del Nº1 del decreto supremo de Hacienda Nº837, de 2000, designándose a don Mario Marcel Cullell, Director de Presupuestos, como Gobernador Suplente de Chile ante el Banco Interamericano de Desarrollo y Corporación Interamericana de Inversiones, en reemplazo de doña María Eugenia Wagner Brizzi, Subsecretaria de Hacienda.
