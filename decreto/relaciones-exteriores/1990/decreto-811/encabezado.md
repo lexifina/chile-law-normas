@@ -1,0 +1,7 @@
+CREA LA COMISION ESPECIAL PARA LA EXPOSICION UNIVERSAL DE SEVILLA (EXPO .92)
+Núm. 811.- Santiago, 9 de Agosto de 1990.- Vistos: Los artículos 24 y 32 N° 2 de la Constitución Política de la República; los Decretos con Fuerza de Ley N°s 161 de 1978 y 105 de 1979, los Decretos Supremos N°s 457 de 1983, 117 de 1984, 243 de 1985, 801 de 1985 y 511 de 1989, todos del Ministerio de Relaciones Exteriores.
+Considerando: Que por Decreto Supremo N° 457, del 1° de julio de 1983, publicando en el Diario Oficial de 12 agosto del mismo año, del Ministerio de Relaciones Exteriores, se creó la Comisión Nacional Preparatoria de la Celebración del Quinto Centenario de la llegada de Cristóbal Colón a América.
+Que la indicada Comisión tiene por función coordinar tanto a nivel nacional como internacional la participación de nuestro país en todas las actividades a que dé lugar la celebración del Quinto Centenario.
+Que con motivo de esa conmemoración, se ha organizado en España la Exposición Universal de Sevilla (EXPO 92), que se llevará a cabo en dicha ciudad entre el 20 de abril y el 12 de octubre de 1992.
+Que atendida la complejidad técnica de la organización del mencionado evento ferial, la necesidad que el empresario chileno se encuentre presente en tan importante muestra, la responsabilidad que conlleva la coordinación de disciplinas diversas a fin de lograr una representatividad digna de Chile en la aludida exposición, se hace imprescindible la existencia de una Comisión Especial dedicada al tema.
+Decreto
