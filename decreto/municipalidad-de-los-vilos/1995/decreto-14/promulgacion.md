@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, comuníquese y transcríbase a los Deptos. Municipales pertinentes y archívese.- Carlos Salinas Altamirano, Alcalde.- René Rojas Jaime, Secretario Municipal.
