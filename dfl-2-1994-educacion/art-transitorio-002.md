@@ -1,0 +1,1 @@
+Artículo 2°: Dentro del plazo de treinta días siguientes a la publicación del presente Estatuto en el Diario Oficial, la actual Junta Directiva de la Universidad dictará el Reglamento conforme al cual se elegirán los primeros cinco integrantes académicos del Consejo Superior.
