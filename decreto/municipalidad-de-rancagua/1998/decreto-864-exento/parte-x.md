@@ -1,0 +1,2 @@
+Modifícase la Ordenanza de Ferias Libres, contenida en el decreto exento Nº 214, de fecha 21 de febrero de 1991, y sus modificaciones posteriores, en el siguiente sentido:
+"En su artículo 6º, amplíase el lugar de funcionamiento de la feria libre que funciona los día miércoles en la población Manzanal, pudiendo ocuparse la calle Hermanos Amunátegui, desde calle Héctor Zamorano, 48 metros hacia el norte".
