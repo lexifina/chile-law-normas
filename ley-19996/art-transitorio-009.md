@@ -1,0 +1,1 @@
+Artículo 9.- El mayor gasto fiscal que demande el funcionamiento del Tribunal de Propiedad Industrial que incorpora el artículo único de esta ley, se financiará con cargo al subtítulo 21, ítem 03, asignación 001, del presupuesto de la Subsecretaría de Economía.".
