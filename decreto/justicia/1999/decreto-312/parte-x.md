@@ -1,0 +1,1 @@
+Créase un Centro de Reinserción Social en la VI Región del Libertador General Bernardo O'Higgins, de la provincia de Colchagua, comuna de San Fernando, cuya dirección y administración corresponderá a Gendarmería de Chile.
