@@ -1,0 +1,1 @@
+Primero: Nómbrase como Director de la empresa Televisión Nacional de Chile, por el tiempo que restaba para completar su período a doña Eugenia Weinstein, a don Jorge Guillermo Molina Valdivieso, abogado y periodista, R.U.T. N° 3.401.861-8.
