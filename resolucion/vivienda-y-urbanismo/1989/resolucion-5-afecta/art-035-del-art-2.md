@@ -1,0 +1,1 @@
+Artículo 35 En conformidad a lo establecido en el artículo 59 del DFL 458 (V. y U.) de 1 975, se declaran de utilidad pública los predios o parte de ellos que se requieren para la apertura, prolongación y ensanches de la red vial, establecidos en los Artículos 36 y 37 de la presente Ordenanza, como igualmente los demás espacios de uso público.

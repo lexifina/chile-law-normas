@@ -1,0 +1,1 @@
+Artículo 9 RASANTE Y DISTANCIAMIENTO: Las rasantes y distanciamientos no normados en la presente Ordenanza Especial, se regirán por lo establecido en el artículo 479 de la Ordenanza General de Construcciones y Urbanización.
