@@ -1,0 +1,1 @@
+Artículo 2.o El cargo de Asesor Jurídico de la Dirección del Litoral y de Marina Mercante quedará suprimido una vez que se acoja a retiro el actual titular y, por tanto, la vacante de Capitán de Corbeta Auditor -VIa. categoría- que se crea en el artículo 17 de la presente ley, sólo podrá proveerse cuando ocurra esta circunstancia.
