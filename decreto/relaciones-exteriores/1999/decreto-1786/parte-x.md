@@ -1,0 +1,1 @@
+Desígnase en calidad de Subrogante por 6 días, a contar del 02 y hasta el 07 de noviembre de 1999, para que reemplace al Ministro de Relaciones Exteriores don Juan Gabriel Valdés Soublette, a don José Miguel Insulza Salinas, Ministro Secretario General de la Presidencia.
