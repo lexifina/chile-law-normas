@@ -1,0 +1,1 @@
+Artículo único: Decláranse Monumento Histórico el Edificio Consistorial, actual sede de la Ilustre Municipalidad de Copiapó y todas las estatuas de mármol instaladas en el interior de la Plaza de Armas de esa ciudad, de la III Región de Atacama y la fuente central de dicha plaza.
