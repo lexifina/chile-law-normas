@@ -1,0 +1,1 @@
+Art. 27: Prohíbese en toda el área urbana la crianza de cerdos, aves de corral, bovinos, equinos, caprinos, conejos, abejas y otras especies animales que causen problemas de contaminación o riesgo a la salud pública.
