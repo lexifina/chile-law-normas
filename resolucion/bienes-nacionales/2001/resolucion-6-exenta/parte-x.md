@@ -1,0 +1,7 @@
+1. Concédese a título gratuito a la Asociación Gremial de Pequeños Agricultores de Taltal A.G. el uso del inmueble fiscal ubicado en sector Quebrada El Hueso, comuna de Taltal, provincia y II Región de Antofagasta, individualizado en el plano N° II-2-6160-C-R del Ministerio de Bienes Nacionales;
+2. La concesión que en este acto se otorga, tendrá una duración de 5 años, a contar de la fecha de notificación administrativa de la presente resolución;
+3. El inmueble individualizado cuyo uso se concede, deberá ser utilizado para la construcción de una parcela de uso agropecuario, a fin de evaluar el potencial de ella, de cara a la diversificación de los productos del rubro. Esta finalidad aparece señalada en la solicitud de concesión de uso;
+4. Si la beneficiaria no utilizare el inmueble para los fines señalados, se pondrá término anticipado a la concesión que en este acto se autoriza; asimismo, la presente concesión terminará por resolución administrativa, cuando a juicio del Ministerio de Bienes Nacionales, existan fundadas razones para ello;
+5. Publíquese la presente en conformidad con lo dispuesto por el D.L. 1.939/77.
+6. Realizada la publicación de rigor, pasen los antecedentes a la Unidad Jurídica de esta Ministerial, para que su abogado redacte la minuta de contrato de concesión de uso gratuito, a fin que sea reducida a escritura pública. Dicha minuta deberá contener todas las menciones exigidas por el D.L. 1.939; y
+7. Notifíquese a la beneficiaria la presente resolución por la Oficina de Partes de esta Ministerial.
