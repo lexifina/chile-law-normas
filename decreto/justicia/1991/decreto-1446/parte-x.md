@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Estudios de Administración y Economía (CORFAE)" con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 21 de noviembre de 1990 y 4 de noviembre de 1991, otorgadas ante el Notario Público de Arica, don Hugo Silva Peñailillo, suplente de don Víctor Warner Sarria.
