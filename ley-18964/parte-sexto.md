@@ -1,0 +1,2 @@
+Artículo sexto.- Sustitúyese el inciso segundo del artículo 10 de la ley N° 18.768, por el siguiente:
+"Las personas que tengan derecho a dicho Bono y que no lo hubieren cedido de conformidad a lo dispuesto en el inciso segundo del artículo 68 del decreto ley N° 3.500, de 1980, dispondrán del plazo de dos años contados desde que la respectiva Administradora de Fondos de Pensiones les notifique el monto correspondiente, para reclamar de éste ante el Instituto de Normalización Previsional.".
