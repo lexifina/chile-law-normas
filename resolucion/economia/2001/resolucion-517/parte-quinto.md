@@ -1,0 +1,1 @@
+Quinto.- La información de captura, línea de elaboración, tipo de producto y producción, se informará por cada desembarque utilizando los formatos establecidos por el "Servicio Captura y Elaboración de barcos fábrica", FORM BF-01/02, y "Desembarque Industrial", FORM DI-01, según corresponda.

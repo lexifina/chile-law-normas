@@ -1,0 +1,2 @@
+Tercero.- Los armadores pesqueros industriales que desembarquen especies pelágicas en plantas de transformación que no cuenten con sistema de pesaje, deberán implementar uno a más tardar el 31 de mayo de 2001. No obstante lo anterior, para efectos de la determinación del peso del recurso desembarcado se deberán aplicar los siguientes factores de rendimiento por especie y tipo de producto:
+VER DIARIO OFICIAL DE 03.05.2001, PAGINA 4
