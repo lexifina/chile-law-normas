@@ -1,0 +1,1 @@
+Por Resolución Exenta No. 1.408 de fecha 11 de mayo de 1989 de la Subsecretaría de Educación Pública, se reemplazaron las normas de evaluación, promoción y titulación del Centro de Formación Técnica Agrícola SNA de Paine, aprobadas por Resolución Exenta de Educación No. 3.437 de 1988, las que podrán aplicarse a contar del año académico 1989.
