@@ -1,0 +1,3 @@
+1. Recházanse todas las propuestas válidamente presentadas en la licitación pública para la prestación de servicios de transporte público remunerado de pasajeros mediante buses en vías de la ciudad de Concepción 1999, y en consecuencia;
+2. Declárase desierta la licitación pública para la prestación de servicios de transporte público remunerado de pasajeros mediante buses en vías de la ciudad de Concepción 1999.
+3. Dispónganse las medidas administrativas que corresponda para realizar a la brevedad la devolución de los documentos respectivos a quienes participaron en el citado proceso de licitación.
