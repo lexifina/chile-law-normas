@@ -3,7 +3,31 @@ A) Bienes de Capital que pueden acogerse al sistema de pago previsto en la letra
 Partida Descripción de las
 Arancelaria Mercancías Observaciones
 _______________________________________________________
-5608.1100 Redes confecionadas
+3.917.2900 De los demás
+plásticos Solamente tubos y
+sus accesorios,
+necesarios para la
+construcción de
+ductos para el
+transporte de
+fluídos a larga
+distancia, tales
+como hidroductos,
+mineros ductos y
+análogos, que
+tengan un diámetro
+de 90 o más
+centímetros y un
+largo de 16 o más
+metros.
+4.016.9400 Defensas, incluso Sólo defensas de
+inflables, para el muelles de caucho sin
+atraque de los barcos endurecer, con sus
+respectivas cadenas
+y elementos de
+anclaje, para uso en
+todo tipo de muelles.
+5608.1100 Redes confeccionadas
 para la pesca. Incluidos sus paños
 cuando se presentan
 aisladamente.
@@ -13,19 +37,37 @@ la pesca, incluidos
 sus paños cuando se
 presenten
 aisladamente.
-7302.1000 Carriles(rieles). Sólo aquellos que se
+7302.1000 Carriles(rieles). Sólo aquellos
+necesarios para la
+construcción de una
+vía férrea, que se
 presenten
 conjuntamente con
-las eclisas, anclas
-y enlaces necesarios
-para la construcción
-de una vía férrea.
-7302.9000 Los demás. Solamente eclistas,
-anclas y enlaces
+las piezas
+destinadas a su
+colocación, unión
+y fijación.
+7302.4000 Bridas y placas de
+asiento. Solamente aquellas
 que se presenten
 conjuntamente con
-los rieles
-necesarios para una
+los Carriles
+(rieles) necesarios
+para la
+construcción de una
+vía férrea, y las
+piezas destinadas
+a la colocación,
+unión y fijación de
+los Carriles
+(rieles).
+7302.9000 Los demás. Solamente las piezas
+destinadas a la
+colocación, unión y
+fijación de los
+Carriles (rieles)
+necesarios para la
+construcción de una
 vía férrea.
 7304.1000 Tubos del tipo
 de los utilizados
@@ -688,7 +730,35 @@ petroleros.
 de exclusas,
 accionadas por
 mecanismos
-oleohidráulicos.
+oleohidráulicos, y
+muelles modulares
+prefabricados.
+7309.00 Depósitos,cisternas, Solamente
+cubas y recipientes recipientes,
+similares para depósitos o
+cualquier materia estanques fijos,
+(con excepción de fabricados
+los gases exclusivamente en
+comprimidos o acero inoxidable,
+licuados), de dotados de válvulas
+fundición, de de descarga de
+hierros o de acero, accionamiento
+de capacidad superior neumático y con
+a 300 l, sin una capacidad
+dispositivos mínima de 20
+mecánicos ni metros cúbicos,
+térmicos, incluso para la recepción
+con revestimiento y el almacenamiento
+interior o de recursos
+calorífugo. pesqueros en tierra.
+7311 Recipientes para
+gases comprimidos
+o licuados, de
+fundición, de
+hierro o de acero Sólo Evaporadores
+fríos (tanques
+criogénicos) de
+160 Lts. o más
 7322.9000 Los demás. Solamente
 generadores de
 aire y gases
@@ -903,15 +973,14 @@ para líquidos.
 líquidos.
 8414.1000 Bombas de vacío. Excepto manuales
 o a pedal.
-8414.3000 Compresores del
-tipo de los
+8414.3000 Compresores del Excepto de hasta
+tipo de los 1 HP.
 utilizados en los
 equipos frigoríficos.
 8414.4000 Compresores de aire
 montados en chasis
 remolcable de
-ruedas. Excepto de hasta
-1 HP.
+ruedas.
 8414.5900 Los demás
 ventiladores. Excepto de hasta
 3 HP.
@@ -1823,8 +1892,8 @@ numérico
 8462.2920 Las demás plegadoras
 8462.2990 Las demás máquinas
 para curvar, plegar o
-aplanar
-8462.3110 Prensas, de control
+aplanar 8
+62.3110 Prensas, de control
 numérico, para
 cizallar
 8462.3120 Guillotinas de control
@@ -2408,6 +2477,11 @@ igual a 10.000 KVA
 de dieléctrico
 líquido, de potencia
 superior a 10.000 KVA
+8504.3100 De potencia inferior o
+igual a 1 KVA
+(Transformadores de
+corriente y/o
+potencial).
 8504.3200 Los demás
 transformadores, de
 potencia superior a
@@ -2558,7 +2632,12 @@ radiotelefonía y
 radiotelegrafía Sólo aquéllos cuya
 potencia de salida
 en antena sea
-superior a 5 Watt
+superior a 5 Watt,
+excepto los de
+sistemas de
+microondas que
+pueden ser de 5 o
+menos Watt.
 8525.1020 Emisores para
 radiodifusión
 y televisión
@@ -2569,7 +2648,16 @@ y television
 receptores Sólo aquéllos cuya
 potencia de salida
 en antena sea
-superior a 5 Watt
+superior a 5 Watt,
+excepto los de
+sistemas de
+microondas que
+pueden ser de 5
+o menos Watt.
+8525.3000 Cámaras de Sólo para uso en
+televisión monitoreo interior
+de Hogar de Caldera
+de Poder
 8526.1000 Aparatos de
 radiodetección y
 radiosondeo (radar)
@@ -2647,6 +2735,14 @@ ajustables
 para una tensión
 superior a 1.000
 voltios
+8535.4000 Pararrayos,
+limitadores de
+tensión y
+amortiguadores de
+ondas Sólo pararrayos
+para Centrales y
+Subestaciones
+eléctricas.
 8535.9010 Aparatos de empalme
 y conexión para una
 tensión superior
@@ -2835,6 +2931,16 @@ o varios medios de
 transporte
 8701.3000 Tractores de orugas
 8701.9010 Tractores de ruedas
+8702.9020 Los demás vehículos Sólo los de
+automóviles para el tracción
+transporte colectivo eléctrica.
+de personas, con
+capacidad de más de
+15 asientos incluidos
+el del conductor, de
+tracción eléctrica o
+que utilicen gas como
+combustible.
 8703.2130 Coches ambulancias,
 celulares y
 mortuorios, con motor
@@ -3643,6 +3749,36 @@ y el control
 9402.1010 Sillones de dentista
 9402.9010 Mobiliario
 médico-quirúrgico
+.8519.9900 Los demás aparatos Solamente los que
+pra la reproducción
+de sonido.-Los demás. tes del sistema de
+cine IMAX.
+.9007.2900 Proyectores.- Solamente los que
+Los demás.
+tes del sistema de
+cine IMAX.
+.9010.3000 Pantallas de Solamente los que
+Proyección
+tes del sistema de
+cine IMAX.
+Partida Descripción de las Observaciones
+Arancelaria Mercancías
+8805.2000 Aparatos de Solamente los accio-
+entrenamiento de nados electrónica-
+vuelo en tierra y mente. Las condicio-
+sus partes. nes de vuelo se
+simulan con
+aparatos electrónicos.
+Estos calculan y
+reproducen
+en los mandos e
+instrumentos de abordo de
+la cabina, las
+indicaciones
+que resultan de las
+maniobras del piloto para
+unas condiciones dadas de
+vuelo.
 Las mercancías antes señaladas quedarán comprendidas en el sistema de pago previsto en el artículo 9°, letra c) de la Ley N° 18.634, en los casos que concurran los requisitos que dicha letra establece. Los bienes de capital que por aplicación de las normas tributarias internas tengan un período de depreciación inferior a siete años deberán acogerse a la correspondiente modalidad de pago contenida en la letra d) de la citada norma legal.
 B) Bienes de Capital que pueden acogerse al sistema de pago previsto en la letra b) del artículo 9° de la Ley 18.634, de 1987.
 Partida Descripción de las
@@ -3852,6 +3988,11 @@ se refiere el
 artículo 2°, inciso
 3° de la Ley N°
 18.634 (Taxis)
+8704.2110 Furgones De capacidad de
+carga útil de más
+de 2.500 kilos, en
+su ejecución normal
+de fábrica.
 8704.2130 Vehículos
 automóviles para
 el transporte de
@@ -3874,6 +4015,11 @@ mercancías, con
 capacidad de carga
 útil de más de 2000
 kilos
+8704.2210 Furgones De capacidad de
+carga útil de más
+de 2.500 kilos, en
+su ejecución normal
+de fábrica.
 8704.2230 Vehículos
 automóviles para el
 transporte de
