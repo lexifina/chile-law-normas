@@ -1,1 +1,1 @@
-Tómese razón, regístrese, comuníquese, publíquese e insértese en la Recopilación de Leyes y Decretos de la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO.- Rafael Tarud Siwady.- Oscar Fenner.- Osvaldo Koch.- Abdón Parra.- Orlando Latorre.- Juan Bautista Rossetti.- Alejandro Hales
+Tómese razón, regístrese, comuníquese, publíquese e insértese en la Recopilación de Leyes y Decretos de la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO.- Rafael Tarud.- Oscar Fenner.- Osvaldo Koch.- Abdón Parra.- Orlando Latorre.- Juan B. Rossetti.- Alejandro Hales.
