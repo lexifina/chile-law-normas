@@ -1,0 +1,1 @@
+Tercero.- La selección y acreditación de Entidades Auditoras se efectuará a través de una licitación pública, cuyos requisitos y condiciones se establecen en la presente resolución, Bases administrativas y Técnicas.
