@@ -1,0 +1,1 @@
+Desígnase a la Abogado doña Gabriela Andrea Merino Pérez, Rut. 7.794.740-K, Profesional grado 11º EU., para que se desempeñe como Abogado Provincial de las provincias de Malleco y Cautín, en caso de ausencia o impedimento del respectivo titular.
