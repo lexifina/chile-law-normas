@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en el artículo 2°, durante el plazo de dos años, contado desde la publicación de esta ley, la tasa del 2,4% establecida en él, no podrá exceder del 1,8%, tratándose de créditos para la construcción o compra de viviendas.
