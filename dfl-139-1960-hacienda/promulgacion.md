@@ -1,1 +1,2 @@
-Tómese razón, comuníquese y publíquese.- J. ALESSANDRI R.- R. Vergara H.- Carlos Vial I.- Sótero del Río.- Eduardo Gomien.
+Tómese razón, comuníquese y publíquese.- JORGE ALESSANDRI RODRIGUEZ.- Roberto Vergara.- Carlos Vial.-
+Sótero del Río.- Eduardo Gomien.
