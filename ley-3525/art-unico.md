@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de cuarenta mil pesos ($ 40,000), oro de dieciocho peniques, en los gastos que demande el envio de una Embajada Especial a Gran Bretaña.
