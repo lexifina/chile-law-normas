@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Cristiana La Senda Antigua'', con domicilio en la provincia del Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de marzo de 1996 y 13 de abril de 1999, ambas otorgadas ante el Notario Público de San Bernardo, doña Lylian Jacques Parraguez.
