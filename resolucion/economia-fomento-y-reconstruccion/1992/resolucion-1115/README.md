@@ -1,6 +1,6 @@
 # Resolución 1115 de 1992, Ministerio de Economía, Fomento y Reconstrucción, publicado el 10 de diciembre de 1992
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=36267&idVersion=1992-12-10>
-- Date: 1992-12-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de diciembre de 1992 (1992-12-10); publicada en el Diario Oficial el 10 de diciembre de 1992, promulgada el 25 de noviembre de 1992)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=36267&idVersion=2002-04-30>
+- Date: 2002-04-30 (LeyChile (BCN), versión «Última Versión» vigente desde el 30 de abril de 2002 (2002-04-30))
 - Text layer: html
 - Units: full text (no article headings found)
