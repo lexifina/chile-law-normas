@@ -1,0 +1,2 @@
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los doce días del mes de Septiembre del año mil novecientos setenta y cuatro.- AUGUSTO PINOCHET UGARTE, General de Ejército, Jefe Supremo de la Nación.- Patricio Carvajal Prado, Vicealmirante, Ministro de Relaciones Exteriores.
+Lo que transcribo a US. para su conocimiento.- Mario Darrigrandi Valdés. Director General Administrativo.
