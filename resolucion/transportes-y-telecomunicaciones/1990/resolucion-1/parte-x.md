@@ -1,0 +1,1 @@
+Delégase en el Jefe del Departamento de Transporte Terrestre, la facultad de autorizar permisos provisorios de transporte terrestre internacional de pasajeros y carga, dentro de los plazos acordados o que se acuerden por Chile bilateral o multilateralmente.
