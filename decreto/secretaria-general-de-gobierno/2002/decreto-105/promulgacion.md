@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Heraldo Muñoz Valenzuela, Ministro Secretario General de Gobierno.- José Miguel Insulza Salinas, Ministro del Interior.- María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores.- Mariana Aylwin Oyarzún, Ministra de Educación.
+Lo que transcribo a Ud., para su conocimiento.- María Eliana Arntz Bustos, Subsecretaria General de Gobierno.

@@ -1,0 +1,9 @@
+CREA COMISION ASESORA PRESIDENCIAL PARA LA CONMEMORACION DEL NATALICIO DE PABLO NERUDA
+Núm. 105.- Santiago, 12 de julio de 2002.- Vistos: Lo dispuesto en los artículos 24 y 32 Nº 8 de la Constitución Política de la República,
+Considerando:
+1) Que la figura de don Neftalí Ricardo Reyes Basoalto se erige como un referente ineludible de la cultura nacional, y su obra se ha instalado transversalmente en nuestra sociedad, como una de las más relevantes manifestaciones de la identidad cultural y bagaje literario de nuestro país;
+2) Que la obra poética de Pablo Neruda ha sido profusamente reconocida y premiada, tanto a nivel nacional como internacional, y ha contribuido decisivamente a la difusión universal de nuestra cultura e identidad nacional;
+3) Que el pueblo de Chile comparte un genuino respeto y admiración por la obra del poeta, así como un íntimo sentimiento de orgullo nacional por el genio, creatividad, presencia y proyección que sin discusión se reconocen a un compatriota;
+4) Que, por otra parte, la voluntad y vocación de un país por rescatar y reconocer a sus propios connacionales, así como por preservar y difundir su identidad cultural, constituyen un valor que debe estimularse y promoverse, de manera tal que se acreciente el sentido de pertenencia e identificación con el ser nacional;
+5) Que el próximo año 2004 se cumplirán 100 años desde el nacimiento del poeta Pablo Neruda, lo que constituye una propicia ocasión para realizar conmemoraciones en su honor que signifiquen un solemne reconocimiento a su invaluable aporte a la identidad cultural de nuestro país, y 6) Que para tal efecto y con la finalidad de otorgar a dichas conmemoraciones la categoría y solemnidad que se pretenden, resulta conveniente contar con una comisión de personas que desde ya, planifique, prepare y coordine las acciones que permitirán concretar las celebraciones del centenario del natalicio de Pablo Neruda,
+D e c r e t o:
