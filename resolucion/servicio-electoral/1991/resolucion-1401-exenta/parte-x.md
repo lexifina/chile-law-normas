@@ -1,0 +1,3 @@
+1.- Créanse en las comunas y localidades que se señalan Juntas Inscriptoras que tendrán idéntico territorio jurisdiccional a las ya existentes, dos en Freire una con sede en Radal y otra en Quepe, y una en Teodoro Schmidt con sede en Hualpín.
+2.- Las juntas aludidas funcionarán los siete primeros días hábiles de los meses de Junio, Julio y Agosto de cada año y en los períodos extraordinarios que contempla la letra b) del inciso primero del artículo 35 de la ley 18.556.
+3.- Sin perjuicio de lo anterior, se dispone su funcionamiento ordinario en los meses de Noviembre - Diciembre de 1991 y Enero - Febrero de 1992.
