@@ -1,0 +1,3 @@
+1.- Apruébase el Plan Regulador Comunal de Cabrero, Centros Urbanos de Cabrero y Monte Aguila, de conformidad a lo indicado en la Memoria Explicativa Estudio de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y el Plano PRCC-89, denominado "Plan Regulador Comunal de Cabrero", láminas 1 y 2 confeccionado a escala 1: 5.000, por la llustre Municipalidad de Cabrero, documentos que se acompañan y que se aprueban por la presente Resolución.
+2.- Archívese el Plano PRCC-89, denominado "Plan Regulador Comunal de Cabrero", en el Conservador de Bienes Raíces respectivo.
+3.- La presente Resolución deberá publicarse en el Diario Oficial de la República de Chile y en algún diario de los de mayor circulación en la comuna.
