@@ -1,0 +1,1 @@
+Acéptase, a contar del 5 de agosto de 1998, la renuncia no voluntaria presentada a su cargo de Director Nacional de la Corporación Nacional de Desarrollo Indígena (CONADI), formulada por don Domingo Namuncura Serrano.
