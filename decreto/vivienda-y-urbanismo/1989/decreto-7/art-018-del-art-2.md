@@ -1,0 +1,1 @@
+ART. 18. Los camping o lugares de acampamiento deberán cumplir con lo establecido en el Reglamento sobre condiciones sanitarias mínimas de los campings o campamentos de turismo, DS No. 301, Ministerio de Salud, de fecha 24 de Septiembre de 1984; sin perjuicio del cumplimiento de las normas para las Zonas cuando sea el caso.

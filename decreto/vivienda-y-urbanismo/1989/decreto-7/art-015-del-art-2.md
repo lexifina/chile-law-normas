@@ -1,0 +1,1 @@
+ART. 15. La explotación agrícola y/o forestal en las Zonas intercomunales urbanas o turísticas, se entenderá permitida mientras los correspondientes terrenos no se destinen a algunos de los usos señalados para dichas Zonas, en el Capítulo IV de la presente Ordenanza.

@@ -1,0 +1,7 @@
+ART. 13. Los siguientes términos tienen en esta Ordenanza el significado que se expresa:
+a) Uso generalizado del suelo. Corresponde al conjunto de los usos de suelo que se permiten en las diversas Zonas Intercomunales, mencionados de modo general sin distinguir la localización singular de cada uso al interior de los territorios respectivos. En las Zonas Intercomunales Urbanas los instrumentos de planificación de nivel local que correspondan deberán precisar la localización detallada de dichos usos, en función del rol asignado a cada Zona.
+b) Intensidad de ocupación del territorio. Corresponde al grado de concentración máxima permitida a las actividades o usos de suelo urbanos contemplados para las Zonas Intercomunales, atendida su accesibilidad, la infraestructura sanitaria, las facilidades de equipamiento y las características físicas de los terrenos tales como pendientes, calidad del suelo de fundación, y calidad del suelo agrícola, entre otros.
+En la presente Ordenanza, la intensidad de ocupación del territorio se establecerá a través de la densidad de construcción y/o la densidad habitacional o poblacional netas.
+c) Densidad de construcción. Es la relación entre la cabida máxima de superficie edificada o construida y la superficie predial neta (excluidas las superficies afectadas por declaratoria de utilidad pública).
+d) Densidad Habitacional o Poblacional Neta. Es la relación entre la cantidad de viviendas y la superficie predial que ocupan (viv/ha ó viv/m2); o de habitantes por superficie predial (hab/ha;
+hab/m2).

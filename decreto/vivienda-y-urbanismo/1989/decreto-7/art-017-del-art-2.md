@@ -1,0 +1,2 @@
+ART. 17. En los terrenos comprendidos por las Zonas Intercomunales que se establecen en el Capítulo IV de esta Ordenanza, no se permitirá la localización de agroindustrias, industrias, almacenamiento o bodegaje, clasificados como peligrosos por el organismo competente.
+Asimismo no se permitirán en dichas Zonas los cementerios, lagunas de estabilización, basurales, vertederos o plantas y botaderos de basura. Las instalaciones antes señaladas podrán emplazarse en el Area Rural y deberán dar cumplimiento a las disposiciones técnicas de los Organismos o Servicios pertinentes.
