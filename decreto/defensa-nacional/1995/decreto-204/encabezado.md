@@ -1,0 +1,3 @@
+MODIFICA EL DECRETO (M) N° 1.340 BIS. DE 1941, QUE APROBO EL REGLAMENTO GENERAL DE ORDEN, SEGURIDAD Y DISCIPLINA EN LAS NAVES Y LITORAL DE LA REPUBLICA Santiago, 23 de Junio de 1995.- Hoy se decretó lo que sigue:
+Núm. 204.- Visto: lo solicitado por la Comandancia en Jefe de la Armada en su oficio Ordinario N° 12.600/15, de fecha 10 de Abril de 1995; el Decreto Supremo (M) N° 1.340 bis. de 1941, publicado en el Diario Oficial de fecha 27 de Agosto de 1941, y sus modificaciones; los artículos 87, 88 y 149 del decreto ley N° 2.222, de 1978, Ley de Navegación; y teniendo presente las atribuciones que me confiere el artículo 32, N° 8, de la Constitución Política de la República de Chile,
+Decreto:
