@@ -1,0 +1,1 @@
+Nómbrase, a contar del 3 de julio de 2001, como Subsecretario del Interior grado "C" de la EUR, del Escalafón de la Secretaría y Administración General del Ministerio del Interior, a don Jorge Correa Sutil (7.033.688-K) quien, por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
