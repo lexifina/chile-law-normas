@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 11 de marzo de 1994, la renuncia presentada por la señora María Teresa Chadwick Piñera, RUT: 5.197.775-0, a su cargo de Subdirectora del Servicio Nacional de la Mujer, SERNAM.
