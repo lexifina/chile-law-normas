@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para que, por gracia, conceda el título, sueldo, rango i prerrogativas de Jeneral de Brigada, para los efectos de su retiro i montepío, al Coronel en retiro del Ejército, don Agustin Echavarría Moreno.
