@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región del Maule, anótese, publíquese en el Diario Oficial de la República, remítase copia a las direcciones municipales y archívese.- Eduardo Jara del Río, Alcalde de Curicó.- Mario Yáñez Vásquez, Secretario Municipal.
