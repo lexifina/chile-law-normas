@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyanse los Anexos del Acuerdo de Complementación Económica suscrito con el Gobierno de los Estados Unidos Mexicanos el 22 de Septiembre de 1991, aprobados por la Resolución N° 6 adoptada el 15 de Octubre de 1993 por la Comisión Administradora del indicado Acuerdo; publíquese copia autorizada de la aludida Resolución en el Diario Oficial.
+La publicación de los Anexos aprobados por dicha Resolución se hará en la forma establecida a la Ley N° 18.158.
