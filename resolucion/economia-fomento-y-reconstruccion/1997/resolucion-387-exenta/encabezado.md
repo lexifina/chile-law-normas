@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 387 exenta.- Santiago, 18 de agosto de 1997.- Visto: Los antecedentes que se acompañan; lo informado por el Instituto Nacional de Normalización en el oficio Nº 12811-300 de fecha 16 de junio de 1997; lo señalado en los Oficios Nº 2565 y 648 de la Superintendencia de Electricidad y Combustibles y de la Comisión Nacional de Energía, respectivamente; lo dispuesto en el D.F.L. Nº 88 de 1953, del Ministerio de Hacienda; en el Nº 3 del Párrafo VI del artículo 1º de la Ley Nº 16.436 y en la Resolución Nº 55 de 1992, de la Contraloría General de la República.
+R e s u e l v o:
