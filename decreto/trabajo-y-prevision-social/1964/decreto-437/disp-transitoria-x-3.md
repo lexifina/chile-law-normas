@@ -1,0 +1,1 @@
+Artículo transitorio. - Los plazos que establece este Reglamento para los efectos de la Asignación de Consejeros regirán para la Caja de Retiro y Previsión Social de los Ferrocarriles del Estado, por esta sola vez, a contar desde la fecha de publicación del presente decreto.
