@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DEL CONSEJO DE DEFENSA DEL ESTADO
+Núm. 733.- Santiago, 10 de agosto de 2004.- Vistos: Lo dispuesto en el artículo 32, Nº 8, de la Constitución Política; el artículo 47 del DFL Nº 1/19.653, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; los artículos 27 al 47 de la ley Nº 18.834; el decreto 1.825, de 1998, del Ministerio del Interior, que aprueba Reglamento General de Calificaciones del personal afecto al Estatuto Administrativo, ley Nº 18.834; el DFL Nº1, de 28 de julio de 1993, del Ministerio de Hacienda, Ley Orgánica del Consejo de Defensa del Estado,
+Decreto:
+Apruébase el siguiente Reglamento Especial de Calificaciones del personal del Consejo de Defensa del Estado.
