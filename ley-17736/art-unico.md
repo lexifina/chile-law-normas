@@ -1,0 +1,1 @@
+Artículo único.- Denomínase "Avenida Costanera Enrique Vicente", a la vía, en actual construcción, que corre apegada al mar entre Estación Barón, desde el acceso de Avenida Argentina, en la ciudad de Valparaíso, hasta su conexión con el puente denominado Caleta Abarca, en la ciudad de Viña del Mar.
