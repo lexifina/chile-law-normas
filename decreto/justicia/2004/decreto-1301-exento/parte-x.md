@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Grupo Empresas Pullman", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 141, con fecha 31 de diciembre de 2002 y la escritura pública de fecha 22 de octubre de 2003, otorgados en la Notaría Pública de Santiago, de don Arturo Carvajal Escobar.
