@@ -9,6 +9,6 @@ Párrafo 5° Del seguro de vida
 Párrafo 6° Del montepío
 Párrafo 7° De la asistencia por enfermedad
 Párrafo 8° Servicios de créditos, operaciones sobre propiedades y seguros
-Párrafo 9.o Reglas generales sobre imposiciones
+Párrafo 9° Reglas generales sobre imposiciones
 TITULO III DISPOSICIONES TRANSITORIAS De los empleados públicos.
 TITULO IV DE LA SECCION PARA EMPRESAS PERIODISTICAS
