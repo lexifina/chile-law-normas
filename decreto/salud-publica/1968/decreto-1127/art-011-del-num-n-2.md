@@ -1,0 +1,2 @@
+Artículo 11º.- La licencia médica autorizada regirá a contar desde el primer día de la enfermedad, según lo determine el Servicio Médico Nacional de Empleados.
+Si el Servicio denegare la autorización, el Jefe Superior de la institución empleadora deberá descontar los días no trabajados y disponer la instrucción de la correspondiente investigación o sumario, para los efectos establecidos en los artículos 144º y 187º, letra b) del DFL. Nº 338, de 1960.
