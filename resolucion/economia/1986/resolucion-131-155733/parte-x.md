@@ -1,0 +1,2 @@
+1º Autorízase la existencia legal de la Cooperativa de Trabajo Pesquero Artesanal Llico de Arauco Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2º Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada en agosto de 1986, bajo el Nº 89 del respectivo registro de doña María Eugenia Rivera González, Notario Público de Concepción.
