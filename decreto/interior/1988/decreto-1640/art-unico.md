@@ -1,0 +1,1 @@
+Artículo único: Declárase zona seca la localidad de Corinto, correspondiente a la comuna de Pencahue, con ocasión de la Festividad Religiosa de la Inmaculada Concepción en los dias 06, 07 y 08 de Diciembre, ambas fechas inclusive.
