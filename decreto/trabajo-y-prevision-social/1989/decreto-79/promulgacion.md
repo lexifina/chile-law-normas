@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Paulina Dittborn Cordua, Ministro del Trabajo y Previsión Social.- René Salamé Martin, Ministro de Educación Pública.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Paulina Dittborn Cordua, Subsecretario de Previsión Social.
