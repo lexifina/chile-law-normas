@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio entre la República de Chile y la República de Polonia para Evitar la Doble Tributación y para Prevenir la Evasión Fiscal en Relación al Impuesto a la Renta y al Patrimonio y su Protocolo, suscritos el 10 de marzo de 2000; cúmplanse y llévense a efecto como ley y publíquese copia autorizada de sus textos en el Diario Oficial.
