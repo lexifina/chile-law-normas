@@ -1,0 +1,3 @@
+1.- Fíjase una segunda zona de espera de prácticos en el puerto de Mejillones, para el Terminal Marítimo Interacid Chile Ltda. y Puerto Angamos, definida como "un área circular de 3 cables de radio, cuyo centro se encuentra situado en Latitud 23°03,5' S. Longitud 070°24' W (Carta de referencia: S.H.O.A. Nº 1330)".
+2.- Agréguese dicha zona de espera de prácticos al Apéndice 1 del Reglamento de Practicaje y Pilotaje, párrafo 2.- Puerto de Mejillones, a continuación de la zona de espera de prácticos ya existente.
+3.- Anótese y comuníquese al Servicio Hidrográfico y Oceanográfico de la Armada, para su incorporación en las publicaciones de navegación correspondiente y a quien corresponda.
