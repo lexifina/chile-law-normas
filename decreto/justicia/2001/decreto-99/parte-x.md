@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada ''Club Aéreo Vichuquén'', con domicilio en la provincia de Talca, Séptima Región, y personalidad jurídica concedida por decreto supremo Nº 1.113, de fecha 6 de agosto de 1979, en los términos que da testimonio la escritura pública de fecha 3 de agosto de 1999, otorgada ante el Notario Público de Santiago, don Gonzalo Hurtado Morales.
+2.- Declárase que de conformidad a las reformas aprobadas por el presente decreto la entidad en lo sucesivo se denominará ''Club Aéreo de Vichuquén''.
