@@ -1,0 +1,3 @@
+DICTA ORDENANZA SOBRE CUIDADO DE LOS BIENES NACIONALES DE USO PUBLICO
+Florida, Febrero 20 de 1987.- La Alcaldía decretó hoy lo siguiente:
+Núm. 90.- Vistos: La obligación de los vecinos de colaborar con el Municipio en el progreso de la Comuna, sea en forma individual o integrados a las Juntas de Vecinos respectivas; la necesidad de que la ciudadanía contribuya al cuidado de la integridad del patrimonio municipal y de los bienes nacionales de uso público; lo establecido en la Ordenanza Municipal, y de acuerdo al Artículo 70° del DL No. 1.289/76 y en uso de las atribuciones que me confiere el artículo 13° del citado cuerpo legal que contiene la Ley Orgánica de Municipios, díctase lo siguiente:
