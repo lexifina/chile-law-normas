@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del Estatuto del Club Deportivo "Los Retamos" Unidad Vecinal No. 7, comuna de Lo Prado, (ex Unidad Vecinal 14, comuna de Pudahuel) aprobado por Decreto Supremo de Interior No. 354 de 17 de Marzo de 1983, Diario Oficial No. 31581, de 1983, expediente No. 4261, Región Metropolitana.
+Inscríbase en los registros correspondientes.
