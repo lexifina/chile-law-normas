@@ -1,0 +1,1 @@
+Art. 3.° Las municipalidades de las comunas que tengan establecida oficina de tasacion encargada de preparar su plano catastral, prescindirán del nombramiento del perito de que habla el artículo 8.°, debiendo el perito fiscal proceder en union con la oficina municipal respectiva.
