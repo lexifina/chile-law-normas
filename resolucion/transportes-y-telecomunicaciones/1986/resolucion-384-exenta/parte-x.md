@@ -1,0 +1,1 @@
+Por Resolución Exenta N° 384 de fecha 12 de Mayo de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, se autoriza a don Tomás Segundo Leonardo Iwasaki Avila, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
