@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Asociación de Industriales de Cautín", con domicilio en la ciudad de Temuco.
+2.o Apruébense los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio la escritura pública otorgada ante el notario del departamento de Temuco, don Marcos Antonio Aguirre A., con fecha treinta y uno de Marzo de mil novecientos cuarenta y siete.
