@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE.- General del Ejército, Presidente de la República.- René Salamé Martin, Ministro de Educación Pública.- Carlos Francisco Cáceres C., Ministro del Interior. Lo que transcribo a usted para su conocimiento.- Saluda a usted.- María Sixtina Barriga Guzmán Subsecretaria de Educación Pública.
