@@ -12,7 +12,8 @@ Navajuelas, Ostiones y otros.
 Area Autorizada: Desde los 44° de Latitud Sur hacia el norte. Puntos de referencia: Areas sur de Islas Betecoi y Refugio hacia el norte.
 PUNTO Nº 3:
 Prohíbese por tanto, a partir de la fecha de la presente resolución, la extracción, transporte, procesamiento, elaboración, comercialización y/o consumo de mariscos bivalvos secos y frescos y de picorocos, procedentes de todas aquellas áreas pertenecientes a la jurisdicción del Servicio de Salud Aysén, no contempladas en el punto anterior, específicamente las siguientes, detalladas por recurso:
-Recurso: Chorito (Mytilus chilensis) Area de Prohibición: Desde los 44° de Latitud Sur hacia el norte y los 73°20' de Longitud Weste hacia el este, comprendiendo toda el área de Raúl Marín Balmaceda y desde los 44° de Latitud Sur hacia el sur.
+Recurso: Chorito (Mytilus chilensis)
+Area de Prohibición: Desde los 44° de Latitud Sur hacia el norte y los 73°20' de Longitud Weste hacia el este, comprendiendo toda el área de Raúl Marín Balmaceda y desde los 44° de Latitud Sur hacia el sur.
 Recursos: Picoroco (Megabalanus psittacus)
 Choro (Choromytilus chorus)
 Almeja (Protothaca thaca)
@@ -22,8 +23,8 @@ Navajuelas, Ostiones y otros.
 Area de Prohibición: Desde los 44° de Latitud Sur hacia el sur.
 2. Fíjase el Puerto de Quellón como único puerto de desembarco para todos los mariscos bivalvos y picorocos provenientes de la zona libre de Marea Roja de la XI Región. Fíjase como horario de desembarco de los mariscos, desde las 8:00 horas A.M. hasta las 18:00 horas P.M., inclusive domingo y festivos.
 3.- Dispónese la exigencia de envasado en origen (mallas, sacos o cajones, etc.) y la identificación de todos los mariscos bivalvos, picorocos y del recurso loco que procedan de la jurisdicción del Servicio de Salud Llanquihue, Chiloé y Palena, mediante tarjetas en las que se señale: Nombre de la embarcación, matrícula, identificación completa del patrón de la embarcación, identificación completa de los extractores, tipo de mariscos, lugar de extracción y su fecha.
-4.- Fíjase como puertos de desembarco los puertos o caletas de Quellón, Dalcahue, Ancud, Carelmapu, Maullín, Calbuco, Puerto Montt y Cochamó, para todas las embarcaciones que transporten mariscos bivalvos y picorocos que provengan del territorio jurisdiccional del Servicio de Salud Llanquihue, Chiloé y Palena, lo que deberá ser controlado por la autoridad marítima.
-5.- Fíjase como horario de desembarco de mariscos en los puertos o caletas antes señalados, exclusivamente desde las 8:00 horas A.M. hasta las 18:00 horas P.M., inclusive domingo y festivos.
+4.- ELIMINADO
+5.- ELIMINADO
 6.- Dispónese que en cada desembarco, muestreo y/o controles realizados por la autoridad sanitaria y autoridad marítima:
 a) Se decomisarán todos los mariscos bivalvos y picorocos que no exhiban tarjeta de identificación o que provengan de áreas con prohibición de extracción.
 b) Asimismo, caerán en decomiso la nave, lancha o vehículo que transporten mariscos infringiendo esta resolución.
