@@ -1,0 +1,3 @@
+Por cuanto, el Gobierno de Chile suscribió el 8 de noviembre de 1968, en Viena, Austria, la Convención sobre Señalización Vial, cuyo texto íntegro y exacto se acompaña,
+Y por cuanto, dicha Convención ha sido ratificada por mí, previa aprobación de la Honorable Junta de Gobierno, según consta en el decreto ley 635, de 5 de septiembre de 1974, y el Instrumento de Ratificación ha sido depositado en la Secretaría General de las Naciones Unidas, en Nueva York, el 27 de diciembre de 1974.
+Por tanto, y en uso de la facultad que me confiere el artículo 5° del decreto ley 247, de 17 de enero de 1974, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el "Diario Oficial".
