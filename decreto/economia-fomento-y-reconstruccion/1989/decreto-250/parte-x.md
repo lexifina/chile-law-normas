@@ -1,0 +1,1 @@
+Desígnase, a contar desde la fecha del presente decreto como Secretario Regional Ministerial de Economía, Fomento y Reconstrucción -Subrogante-, en la XI Región de Aysén, a D. Jaime Saldías Rojas, (RUT 8.081.518-2), actual Director Regional de la Corporación de Fomento de la Producción, en la región antes citada.
