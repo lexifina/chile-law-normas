@@ -1,0 +1,1 @@
+Artículo único.- No regirán, por esta sola vez, los requisitos establecidos en los artículos 40°, inciso segundo, y 42° de la Ordenanza de Aduanas, para los efectos del nombramiento dispuesto por decreto de Hacienda N° 1.770, de 3 de Octubre de 1973.
