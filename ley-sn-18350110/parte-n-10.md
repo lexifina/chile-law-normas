@@ -1,0 +1,1 @@
+10. Para entrar en el goce de los derechos concedidos por los artículos anteriores, no se necesita título alguno del Gobierno, y bastará que depositándose previamente tres ejemplares de la obra en la biblioteca pública de Santiago, se anuncie en el frontispicio a quien pertenezca.

@@ -1,0 +1,1 @@
+2º Sus herederos testamentarios y los lejítimos gozarán por cinco años del mismo derecho, prorrogable hasta diez al arbitrio del Gobierno; pero si el fisco fuere el heredero, pasará a ser de propiedad común.
