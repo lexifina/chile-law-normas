@@ -1,0 +1,1 @@
+Artículo décimo primero.- Incurrirán en pena de multa conforme al artículo 200° de la Ley de Tránsito, y el decomiso de la mercadería que expenda, quienes ejerzan el comercio estacionado o ambulante, en la vía pública en zonas de estacionamientos, aunque no se encuentren bajo control con tarjetas.
