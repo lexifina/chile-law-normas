@@ -1,0 +1,1 @@
+Artículo transitorio.- Las modificaciones que corresponda efectuar a las estipulaciones de los contratos individuales de trabajo para dar cumplimiento a lo dispuesto en la Ley N° 18.602, modificada por el artículo 5° de la presente ley, deberán perfeccionarse dentro del plazo de 90 días contados desde la fecha de publicación de este cuerpo legal.
