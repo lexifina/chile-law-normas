@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Desarrollo de municipios" adoptado por Cambio de Notas de fechas de 8 de julio y 4 de septiembre de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
