@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Restaurada Templo del Espíritu Santo", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 6 de mayo de 1996, y 30 de junio de 1997, otorgadas ante los Notarios Públicos de Temuco, don Alfredo Ismael Salas Altamirano, suplente de don Raúl González Bécar y don Juan Antonio Loyola Opazo, respectivamente.
