@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, distribúyase a los departamentos municipales, Carabineros de Chile, Hospital Local y Juzgado de Policía Local.- Eduardo Laibe Vera, Alcalde.- Selim A. Muñoz Arias, Secretario Municipal.
