@@ -1,0 +1,1 @@
+Artículo único.- Desígnase a contar del 7 de enero de 2004 y por el plazo legal de tres años, al coronel don José Vicente Pérez Zúñiga como representante del Ministerio de Defensa Nacional ante el Consejo de Monumentos Nacionales.
