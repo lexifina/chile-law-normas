@@ -1,0 +1,1 @@
+Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por el señor Contraalmirante, don Guillermo Valenzuela Goudié, como miembro del Directorio de la Corporación Nacional del Cobre de Chile, nombramiento que fue designado por decreto supremo N°186, de 1998, del Ministerio de Minería.
