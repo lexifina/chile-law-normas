@@ -1,0 +1,1 @@
+Art. 8º. En los lugares de canalización subterránea el Alcalde estará facultado, previo informe de la Dirección de Obras Municipales y de la Dirección de Desarrollo Comunitario, para autorizar mediante decreto fundado el tendido de líneas de distribución aérea, tratándose de organizaciones comunitarias, construcción de obras o viviendas que a su juicio sean de carácter social.
