@@ -1,0 +1,2 @@
+1º Determínase para las Elecciones Parlamentarias que se celebrarán el 16 de diciembre de 2001, el funcionamiento de trescientos cuarenta y uno (341) Colegios Escrutadores que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en la nómina anexa ordenada por Regiones y que forma parte integrante de la presente Resolución.
+2º Corresponderá a las Juntas Electorales señalar los locales en que deberán funcionar los Colegios Escrutadores de sus respectivos territorios jurisdiccionales.
