@@ -1,0 +1,2 @@
+Art. 34. Siempre que el Presidente de la República someta al Congreso una petición de suplemento, indicará la fuente de recursos con que éste ha de cubrirse.
+En ningún caso se concederá suplemento alguno que altere el equilibrio de los presupuestos, ni se aceptará como fuente de recursos una que no sea entrada verdadera o que esté ya consultada en el presupuesto de ingreso o que haya servido de base a otro suplemento o ley de gastos anterior, en la parte de que ya se haya dispuesto.

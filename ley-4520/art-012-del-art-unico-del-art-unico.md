@@ -1,0 +1,1 @@
+Art. 12. Por "entradas varias" se entenderán todas aquellas que se presuma haya de percibir el Fisco y que provengan de fuentes generales, no comprendidas en los incisos a), b) y c) del artículo anterior.
