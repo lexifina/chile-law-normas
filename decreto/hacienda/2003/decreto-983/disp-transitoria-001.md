@@ -1,0 +1,1 @@
+Artículo primero transitorio: Durante el año 2004, el incentivo al desempeño colectivo se pagará en relación con el cumplimiento de las metas definidas para el segundo semestre del año 2003, conforme a lo dispuesto en la letra c) del artículo segundo transitorio de la ley Nº 19.882.
