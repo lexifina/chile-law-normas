@@ -1,0 +1,1 @@
+Sexto: Los documentos calificados como secretos o reservados deberán ser mantenidos en un lugar especial bajo custodia, el cual será determinado por este Servicio de acuerdo a las necesidades propias de funcionamiento.
