@@ -1,0 +1,3 @@
+REGLAMENTO PARA EL USO DEL CARNET PROFESIONAL
+Núm. 383.- Santiago, 14 de Mayo de 1966.- Vistos: la conveniencia de modificar ciertas disposiciones del decreto supremo N° 77, de 6 de Febrero de 1963, modificado por el decreto supremo N° 398, de 31 de Julio de 1964 ambos del Ministerio del Trabajo y Previsión Social y la necesidad de refundir en un solo texto actualizado, las disposiciones del Reglamento sobre carnet profesional; lo informado por la Dirección del Trabajo en su oficio N° 5.653, de 17 de Agosto de 1965 y de conformidad con lo establecido en el artículo 72 N° 2 de la Constitución Política del Estado,
+Decreto:
