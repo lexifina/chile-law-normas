@@ -1,0 +1,3 @@
+DICTA MODIFICACION ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS O SERVICIOS Melipilla, 12 de Enero de 1996.- La Alcaldía decretó hoy lo siguiente:
+Núm. 15 exento.- Vistos: Lo dispuesto en el art. 43 y demás pertinentes del D.L. 3063 de 1979 sobre rentas municipales; la necesidad de regular los derechos municipales por concesiones, permisos o servicios; el Acuerdo N° 1141 del Honorable Concejo adoptado en sesión extraordinaria de fecha 02-01-96; el Decreto Ex. N° 1015 de fecha 30-12-94; y las facultades que me confiere la Ley 18.695 Orgánica Constitucional de Municipalidades y sus modificaciones, cuyo texto refundido fue fijado por D.S. 662 del Ministerio del Interior;
+D e c r e t o :
