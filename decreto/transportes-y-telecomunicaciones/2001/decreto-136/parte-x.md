@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada para la ciudad de Copiapó, señal distintiva XQA-247, individualizada en el acto administrativo señalado en la letra e) de los Vistos, cuyo titular es sociedad Comunicaciones Paralelo 23 S.A.
