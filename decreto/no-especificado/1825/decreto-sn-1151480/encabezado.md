@@ -1,0 +1,2 @@
+OFICIO DEL TRIBUNAL DEL CONSULADO.
+Santiago, Setiembre 24 de 1825.
