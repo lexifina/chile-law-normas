@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Apostólica de Cristo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+Apruébanse los estatutos por los cuales re ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de abril de 1983, 31 de diciembre de 1985 y 11 de junio de 1987, otorgadas ante los Notarios Públicos de Santiago, doña Olimpia Schneider Moenne-Loccoz, la primera y don Félix Jara Cadot, las restantes.
