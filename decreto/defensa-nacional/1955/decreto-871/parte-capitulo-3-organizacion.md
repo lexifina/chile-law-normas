@@ -1,0 +1,71 @@
+CAPITULO 3.- ORGANIZACION
+Nota.- El primer paso en el establecimiento de los servicios de búsqueda y salvamento por parte de un Estado Contratante consiste en la división o integración de su territorio en áreas de búsqueda y salvamento. Estas áreas pueden extenderse más allá de las fronteras nacionales, y cuando así suceda, será, normalmente, siguiendo las recomendaciones de las Conferencias Regionales de Aeronavegación de la OACI a las Regiones de Información de vuelo y de acuerdo con los Estados vecinos. Debido a que la organización de búsqueda y salvamento opera en estrecha cooperación con la organización del control del tránsito aéreo, existen muchas ventajas materiales en que las regiones de información de vuelo y las áreas de búsqueda y salvamento sean co-extensivas.
+Dentro de cada área de búsqueda y salvamento, la coordinación se lleva a cabo por un centro coordinador de búsqueda y salvamento que tiene a su cargo la elaboración de un plan detallado de operaciones dentro del área (véase el párrafo 4.1.1). Si el área de búsqueda y salvamento abarcara el territorio de varios Estados éstos cooperarán entonces en la preparación de un plan conjunto, para poner a disposición del centro coordinador de salvamento los detalles de la organización de búsqueda y salvamento de que dispongan en su propio territorio, y para suministrar la información relativa a las autoridades que tienen a su cargo la búsqueda y salvamento, dentro del plan detallado de operaciones y con el centro coordinador con el cual deban comunicarse.
+Los requisitos de estos centros, la mayor parte de ellos para comunicaciones, son grandes pero en su mayor parte representan una extensión de las líneas de comunicaciones del control del tránsito aéreo. Por lo general, se aumentará la eficiencia del servicio si el centro de control del área o el centro de información de vuelo y el centro coordinador de salvamento son adyacentes o muy próximos. En efecto, con tal que se disponga de tableros indicadores, de mapas murales de gran escala y de líneas de comunicaciones con las brigadas de salvamento, no existe razón alguna que impida que el centro coordinador de salvamento opere conjuntamente con el centro del control del tránsito aéreo. En consecuencia, las buenas comunicaciones constituyen el equipo común esencial.
+El centro coordinador de salvamento pondrá en movimiento todos los servicios del Estado que puedan ayudar útilmente la búsqueda y salvamento (la Fuerza Aérea, Ejército, Armada, autoridades locales y los de propiedad privada) y coordinará sus actividades. Estos servicios tienen que saber de antemano que puede solicitarse su cooperación en las operaciones de búsqueda y salvamento y lo que requerirá de ellos. Además, en caso de accidente, muchos servicios de índole no especificada pueden ser útiles, aun cuando no se solicite su ayuda hasta el último momento.
+En las regiones donde los servicios para búsqueda y salvamento de que se dispone son tan limitados que los sobrevivientes de accidentes de aviación podrían carecer de ayuda adecuada, podrá ser necesario establecer brigadas de salvamento.
+No es posible que el equipo de las brigadas de salvamento sea uniforme en todo el mundo, ya que es menester adaptarlo a cada región y a las circunstancias en las cuales se usará. La elección del equipo se deja al criterio de los Estados Contratantes, los cuales pueden inspirarse en las recomendaciones de las Conferencias Regionales de Aeronavegación de la OACI. El equipo disponible para arrojar a los sobrevivientes, desde aeronaves, podría incluir los artículos siguientes:
+a) Ropas de abrigo adecuadas.
+b) Botiquín de urgencia adecuado.
+c) Transmisor receptor de radio de emergencia, portátil.
+d) Equipo adecuado para señales diurnas y nocturnas.
+e) Cantidad adecuada de raciones de alimentos y agua.
+f) Balsa o bote salvavidas aerotransportado, o ambos cuando así convenga.
+Nota.- Para permitir que un centro coordinador de salvamento proceda rápidamente, es necesario informarlo tan pronto como la aeronave se halle en peligro. Normalmente, el control del tránsito aéreo suministrará la información, pero ésta puede provenir de otras fuentes, tales como estaciones costeras, estaciones de comunicaciones, barcos, aeronaves, y también puede ser el público quien primero dé la información.
+No se considera la necesidad de proveer centros especiales de alerta, sino más bien designar para este cometido establecimientos ya existentes, tales como centrales telefónicas lejanas, cuartelillos de policía, oficinas de ferrocarril o de cables, etc. Es indispensable que las comunicaciones entre el centro de alerta y el centro coordinador de salvamento se efectúen por el canal más expedito y seguro de que se disponga.
+El Convenio Internacional para la seguridad de la vida humana en el mar, 1949, que entrará en vigor el 19 de Noviembre de 1952, contiene las siguientes disposiciones:
+"Uso indebido de las señales de socorro.
+Se prohibe a los barcos y aeronaves el uso de una señal internacional de socorro, excepto con el fin de indicar que un barco o una aeronave está en peligro; se prohibe también el uso de cualquier señal que pueda ser confundida con una señal internacional de socorro".
+"Mensajes de socorro - Procedimiento.
+a) El capitán de un barco en el mar, al recibir una señal de cualquier procedencia, que indique, que un barco, una aeronave o sus sobrevivientes están en peligro, tiene la obligación de acudir rápidamente en ayuda de las personas en peligro informándoles, si es posible, de que está en camino. Si no le es posible hacerlo, o, si por circunstancias especiales, no considera razonable o cree innecesario acudir en su ayuda, debe indicar en su diario de navegación la razón por la cual dejó de acudir en ayuda de las personas en peligro.
+b) El capitán de un barco en peligro, después de haber consultado, dentro de sus posibilidades, a los capitanes de los barcos que contestan a su llamada de auxilio, tiene el derecho de exigir de uno o más de aquellos barcos la ayuda que considere puedan darle, y el barco o barcos cuya ayuda ha sido exigida tendrán el deber de cumplir con esta demanda acudiendo, con toda rapidez, en ayuda de las personas en peligro.
+c) El capitán de un barco estará eximido de la obligación impuesta en el párrafo a) de este Reglamento cuando se le informe de que otro u otros barcos han sido requisados y están cumpliendo la orden.
+d) Cuando las personas en peligro o el capitán de otro barco que haya llegado hasta ellas le informan de que su ayuda ya no es necesaria, el capitán de barco quedará eximido de la obligación impuesta por el párrafo a) de este Reglamento y, si su barco ha sido requisado, de la obligación impuesta por el párrafo b), del mismo".
+"Búsqueda y Salvamento.
+a) Todo Gobierno Contratante se compromete a tomar las medidas necesarias para asegurar la vigilancia de las costas y el salvamento de las personas que se hallen en peligro en el mar en las inmediaciones de sus costas. Estas medidas debieran incluir el establecimiento, operación y mantenimiento de aquellas instalaciones de seguridad marítima que se juzguen practicables y necesarias, teniendo en cuenta la densidad del tránsito marítimo y los peligros de la navegación, debiendo, dentro de lo posible, proporcionar los medios adecuados para localizar y salvar a aquellas personas.
+b) Todos los Gobiernos Contratantes se comprometen a proporcionar la información relativa a sus actuales instalaciones de salvamento y los cambios que se proyecten en las mismas, si lo hubiere".
+3.1. Establecimiento y designación de los servicios
+3.1.1.- Los Estados Contratantes por Separado o conjuntamente delimitarán las áreas de búsqueda y salvamento de las cuales son responsables, estableciendo un centro coordinador de salvamento en cada una de ellas.
+3.1.2.- Recomendación.- Los límites de las áreas de búsqueda y salvamento debieran coincidir con los límites de las regiones de información de vuelo. Debiera tratarse de establecer en la forma más eficiente los límites de las áreas de búsqueda y salvamento y la ubicación de los centros coordinadores entre los Estados vecinos. Debiera evitarse la superposición entre áreas de búsqueda y salvamento.
+3.1.3.- Los Estados Contratantes designarán, ya sea:
+a) Como brigadas de salvamento, a los servicios públicos o privados situados y equipados convenientemente, o parte de los mismos, en cuyo caso se aplicarán las disposiciones de 3.3. y 4.2, o bien
+b) Como partes del plan de búsqueda y salvamento, a los servicios públicos o privados, o partes de los mismos, que no sea adecuado designar como brigadas de salvamento, pero que no obstante puedan participar en la búsqueda y salvamento, en cuyo caso se aplicarán las disposiciones 4.1.2 e) y 4.1.3 b), o bien
+c) Tanto a) como b),
+y determinarán las funciones correspondientes a estos elementos y a los centros de coordinación de salvamento.
+Nota.- "Los servicios públicos" pueden incluir la Fuerza Aérea, la Marina, el Ejército, el Servicio de Guardacostas, etc.
+3.1.4.- Recomendación.- Cuando remiten inadecuados los servicios de búsqueda y salvamento que se designen, de acuerdo con 3.1.3, los Estados Contratantes debieran establecer brigadas adicionales de salvamento adecuadas.
+3.1.5.- Recomendación.- En las regiones poco pobladas, donde las instalaciones de comunicaciones son exiguas, los Estados Contratantes debieran designar centros de alerta para retransmitir a un centro coordinador de salvamento, mediante los canales más seguros y rápidos, la información de que dispongan relativa a aeronaves en peligro.
+3.1.6.- Los Estados Contratantes deberán poder requerir de sus autoridades locales y de todos los barcos y aeronaves una cooperación completa en la búsqueda y salvamento, y en proporcionar el bienestar de los sobrevivientes de los accidentes de aviación.
+3.1.7.- Los Estados Contratantes publicarán información sobre la ubicación de los centros coordinadores de salvamento y sus áreas generales de responsabilidad.
+3.1.7.1.- Los Estados Contratantes, cuando se les pida, suministrarán la información prescrita en 4.1.2 por conducto de los centros coordinadores de salvamento, o por otros medios.
+3.2.- Equipo de los centros coordinadores de salvamento
+3.2.1.- Todo centro coordinador de salvamento dispondrá de medios de comunicación inmediata con:
+a) La dependencia de servicios de tránsito aéreo correspondiente;
+b) Las estaciones apropiadas, que facilitan marcaciones y posiciones en el área;
+c) Una estación de radio costera, que pueda dar alerta a las embarcaciones marítimas, cuando sea conveniente.
+Nota.- Se considera que son medios de comunicación inmediata las líneas telefónicas directas o teletipos, circuitos directos R T o, cuando no se dispone de estos, los teléfonos o teletipos conectados a una central de comunicación.
+3.2.2.- Todo centro coordinador de salvamento dispondrá de medios de comunicación rápida y segura con:
+a) El puesto central de las brigadas de salvamento de su área;
+b) Los centros coordinadores de salvamento de áreas adyacentes;
+c) Una oficina meteorológica principal o una oficina de vigilancia meteorológica;
+d) Las embarcaciones de salvamento y vehículos de las brigadas de salvamento, cuando se empleen en búsqueda y salvamento;
+e) Los puestos de alerta.
+Nota.- Se considera que son medios de comunicación inmediata el teléfono, teletipo, radio R T. directo o indirecto o, cuando no se disponga de éstos, W/T
+3.3.- Equipo de las brigadas de salvamento
+3.3.1.- El equipo de todas las brigadas de salvamento deberá ser el adecuado para la región y para proporcionar una ayuda rápida en el lugar del accidente.
+3.3.2.- Recomendación.- Debiera disponerse de instalaciones y servicios para permitir que el intercambio de mensajes entre cada aeronave y vehículo que se emplee en la búsqueda y salvamento, con su puesto central y con otras embarcaciones y vehículos que se dediquen a esta operación, se efectúe rápidamente.
+3.3.3.- Recomendación.- Toda aeronave de búsqueda y salvamento debiera estar equipada para transmitir y recibir señales en las frecuencias de socorro y en aquellas otras frecuencias que puedan prescribirse.
+3.3.4.- Recomendación.- Los recipientes o paquetes que contengan artículos para lanzar a los sobrevivientes debieran indicar claramente la naturaleza de su contenido, no sólo mediante la indicación impresa, o con símbolos explicativos, sino también por medio de una clave de colores.
+3.3.4.1.- Si el contenido de los recipientes o paquetes se indica por medio de colores, se usarán para ello banderines de color de acuerdo con la clave siguiente:
+ROJO - medicamentos y equipo de urgencia.
+AZUL - alimentos y agua.
+AMARILLO - frazadas y ropas de abrigo.
+NEGRO - equipo diverso, tal como estufas, hachas, brújulas, utensilios de cocina, etc.
+3.3.4.1.1.- Recomendación.- Cuando en el recipiente o paquete se lanzan provisiones de diversa naturaleza, debiera usarse la clave combinada.
+Las instrucciones sobre el uso del equipo enumerado en 3.3.4 debieran imprimirse, por lo menos, en tres idiomas.
+3.3.5.- Recomendación.- Los Estados debieran facilitar en los aeródromos en que no se dispone con prontitud de aeronaves para búsqueda y salvamento, provisiones para sobrevivientes convenientemente empaquetadas para ser lanzadas desde aeronaves que normalmente no participan en las operaciones de búsqueda y salvamento.
+3.4.- Ayuda para investigación de accidentes
+Recomendación.- A fin de ayudar a la investigación de accidentes, las brigadas de salvamento debieran ir acompañadas de una persona capacitada para examinar los restos de la aeronave y obtener testimonio fotográfico de los mismos.
+3.5.- Registros que debieran llevarse
+3.5.1.- Recomendación.- Todo centro coordinador de salvamento debiera llevar un registro en que se dé cuenta de la eficiencia de las operaciones realizadas por la organización de búsqueda y salvamento de su área.
+3.5.2.- Recomendación.- Todo centro coordinador de salvamento debiera preparar dictámenes sobre las operaciones de búsqueda y salvamento efectuadas en el área de su jurisdicción, sí como de los procedimientos usados por el piloto y acerca del quipo de emergencia y supervivencia que lleva la aeronave, e incluir en ellos sugestiones respecto al mejoramiento de dichos procedimientos y equipo.
