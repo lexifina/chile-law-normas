@@ -1,0 +1,2 @@
+Artículo único: Otórgase el patrocinio del Ministerio de Educación a la "Primera Exposición Internacional de Tecnologías, Instrumentos y Equipos Musicales, Audio, Iluminación y Video-Expomúsica '97", organizada por la Sociedad Nacional de Agricultura, a realizarse entre el 7 y 11 de mayo de 1997 en el Centro de Eventos FISA Oriente, de Santiago.
+Declárase que el presente patrocinio no compromete recursos del Ministerio de Educación.
