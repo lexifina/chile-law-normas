@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase la Convención sobre Protección del Niño y Cooperación en Materia de Adopción Internacional, adoptada el 29 de mayo de 1993 en la Décimo Séptima Sesión de la Conferencia de La Haya de Derecho Internacional Privado; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
