@@ -1,0 +1,2 @@
+1º.- Desígnase a don Jesús Rojas Venegas, Secretario Regional Ministerial del Trabajo de la III Región de Atacama, para ocupar el segundo lugar en el orden de subrogancia en el cargo de Secretario Regional Ministerial de Bienes Nacionales de la III Región de Atacama, en caso de ausencia o impedimento del Titular.
+2º.- Se deja constancia que, por razones de buen servicio, el presente decreto regirá a contar de la fecha de su total tramitación.
