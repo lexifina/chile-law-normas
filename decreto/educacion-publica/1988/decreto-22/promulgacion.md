@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Juan Antonio Guzmán Molinari, Ministro de Educación Pública.- Norman Bull de la Jara, Ministro de Economía, Fomento y Reconstrucción subrogante.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted.- María Piedad Ruiz Ferreras, Subsecretario de Educación Pública subrogante.
