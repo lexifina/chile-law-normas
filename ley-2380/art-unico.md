@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se declara que las inscripciones i demas trámites que conforme a los artículos 39 i siguientes de la Lei Electoral deben practicarse desde el 1.° de Octubre, se verificarán este año, desde el 1.° de Noviembre.
