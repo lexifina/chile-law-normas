@@ -1,0 +1,1 @@
+Artículo 40°- Sin perjuicio del impuesto establecido en el Título II de esta ley, las ventas, servicios y demás prestaciones que se efectúen en bares, tabernas, cantinas, boites, cabarets, discotheques, drive-in y otros negocios similares, estarán afectos a un impuesto de 10%.
