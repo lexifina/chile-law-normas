@@ -1,0 +1,1 @@
+ART. 2.°- Deróganse todas las disposiciones que sobre la materia consignan las leyes números 2,219, de 7 de Setiembre de 1909; 2,288, de 5 de Marzo de 1910 i 2,467 de 1.° de Febrero de 1911, en lo que fueren contrarias a la presente lei.
