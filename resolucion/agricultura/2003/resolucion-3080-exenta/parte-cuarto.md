@@ -1,0 +1,1 @@
+Artículo Cuarto: Establécese que las Plagas Cuarentenarias mencionadas en el Artículo vigésimoprimero, el cual será actualizado periódicamente según la información emanada de las acciones de Vigilancia Fitosanitaria, se encuentran presentes, no extendidas en el territorio nacional y sometidas a control oficial de supresión, contención o erradicación.
