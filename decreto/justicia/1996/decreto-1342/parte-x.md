@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Centros Regionales Integrados", que podrá usar también el nombre de "O.N.G. Corporación Red", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 41, con fecha 6 de septiembre de 1996, en la Notaría Pública de Talca, de don Ignacio Vidal Domínguez.
