@@ -1,0 +1,1 @@
+Artículo 3°.- La Administración del Servicio Nacional de Aduanas corresponderá al Director Nacional, a los Directores Regionales y a los Administradores de Aduana en su respectivo ámbito de competencia.
