@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede a la Sociedad Protectora de Empleados de Valparaiso el permiso especial requerido por el artículo 556 del Código Civil, para que pueda conservar durante treinta años, la posesion del bien raiz que tiene adquirido en la calle Condell de la referida ciudad.
