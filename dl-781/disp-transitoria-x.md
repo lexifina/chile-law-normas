@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en el inciso segundo del artículo 1° del presente decreto ley el artículo transitorio del decreto supremo N° 42, reglamentario del Instituto de Neurocirugía e Investigaciones Cerebrales continuará vigente en lo que no fuere incompatible con lo establecido en los artículos anteriores.
