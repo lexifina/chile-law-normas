@@ -1,1 +1,0 @@
-Artículo transitorio.- Los Organismos Técnicos de Ejecución y los Organismos Técnicos Intermedios que hubieren sido reconocidos o autorizados con anterioridad a la vigencia de este reglamento, mantendrán el respectivo reconocimiento o autorización, pero deberán ajustarse a las disposiciones de aquél en el plazo de un año contado desde la fecha de su entrada en vigor.
