@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación Nº 170, de 14 de Septiembre de 1984, se ha prorrogado a contar del año lectivo 1985 la vigencia del decreto supremo exento de Educación Nº 237, de 1982, que aprobó plan de estudio de la especialidad de Secretariado Bilingüe al Liceo Técnico Particular "Carmen Arriarán" de Santiago, con las modificaciones que se indican.
