@@ -1,0 +1,1 @@
+Artículo único: Concédese el auspicio oficial del Supremo Gobierno a la IV. Jornada de Riesgos de Accidentes y Salud Ocupacional, a celebrarse los días 5, 6 y 7 de Octubre del presente año en el Centro de Eventos Nacionales e Internacionales de la Universidad de Santiago de Chile.
