@@ -1,0 +1,6 @@
+AUTORIZA A LA EMPRESA EASYMAIL CHILE S.A. PARA QUE OPERE EN LA INTERMEDIACION DE INFORMACION QUE INDICA
+(Resolución)
+Núm. 4.912 exenta.- Santiago, 3 de octubre de 1997.- Vistos: Lo dispuesto en el artículo 6º, letra A), Nº 1, del Código Tributario, contenido en el artículo 1º del decreto ley Nº 830, de 1974; en la resolución exenta Nº 1.515, publicada en el Diario Oficial de 3 de abril de 1995, la solicitud de autorización respecto de la Intermediación de Documentos Tributarios Electrónicos de 10 de julio de 1997, y
+Considerando:
+1.- Que, el contribuyente indicado cumple debidamente con las exigencias técnicas necesarias para asegurar, por una parte el debido resguardo y reserva de la información y por otra, la veracidad de ésta, y 2.- Que, de acuerdo a la declaración jurada formulada por el representante legal de la empresa solicitante, cuya firma autorizó el Notario de Santiago don Hugo Leonardo Pérez Pousa con fecha 4 de septiembre del año en curso, los objetos accesorios de la empresa, de acuerdo al Estatuto Social de la peticionaria, consisten en el suministro de equipos y servicios a sus clientes de mensajería electrónica, con el fin, precisamente, de complementar y optimizar dicho servicio.
+S e r e s u e l v e:
