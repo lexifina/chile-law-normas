@@ -1,0 +1,2 @@
+1.- Declárase enfermedad infecto contagiosa de denuncia obligatoria y, por consiguiente, objeto de medidas sanitarias, el Aborto Enzoótico Ovino (Clamydia Psittaci) y la Fiebre Q (Coxiella Burnetii) que afecta a los ovinos, caprinos y bovinos.
+2.- Serán aplicables en la prevención, control y erradicación de esta enfermedad, las normas contenidas en el DFL RRA Nº 16, de 1963, y las que para el efecto emita el Servicio Agrícola y Ganadero.
