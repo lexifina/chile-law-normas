@@ -1,0 +1,3 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea.- CESAR MENDOZA DURAN, General Director de Carabineros.- Herman Brady Roche, General de División, Ministro de Defensa Nacional.
+Lo que transcribo para su conocimiento.- Hosman A.
+Pérez Sepúlveda, Coronel de Carabineros, Subsecretario de Carabineros.
