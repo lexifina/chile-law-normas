@@ -6,7 +6,7 @@ CAPITULO III De los Permisos Municipales
 CAPITULO IV De la Caducidad, Transferencia y Extinción de las Concesiones
 CAPITULO V De las Servidumbres
 TITULO IV De la Explotación de los Servicios Eléctricos y del Suministro
-TITULO IV De las Tarifas
+TITULO V De las Tarifas
 CAPITULO I Generalidades
 CAPITULO II De los precios máximos en sistemas eléctricos cuyo tamaño es superior a 1.500 kilowatts en capacidad instalada de generación.
 CAPITULO III De los precios máximos en sistemas eléctricos cuyo tamaño es igual o inferior a 1.500 kilowatts en capacidad instalada de generación
