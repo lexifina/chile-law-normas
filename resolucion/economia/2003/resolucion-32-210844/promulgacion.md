@@ -1,0 +1,1 @@
+Por orden del señor Subsecretario, Raúl Oliva Camadro, Jefe Departamento Cooperativas.
