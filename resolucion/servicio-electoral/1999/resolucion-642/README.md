@@ -1,0 +1,6 @@
+# Resolución 642 de 1999, Servicio Electoral: INFORMA NUEVA COMPOSICION DE DIRECTIVA CENTRAL DEL PARTIDO RENOVACION NACIONAL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=138252&idVersion=1999-06-30>
+- Date: 1999-06-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de junio de 1999 (1999-06-30); publicada en el Diario Oficial el 30 de junio de 1999, promulgada el 22 de junio de 1999)
+- Text layer: html
+- Units: full text (no article headings found)
