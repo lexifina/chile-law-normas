@@ -1,0 +1,1 @@
+Revócase la resolución Nº 11, de 26 de febrero de 1987, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, que aprobó el Gabinete Técnico y autorizó a la I. Municipalidad de Constitución para otorgar Licencias de Conductor.
