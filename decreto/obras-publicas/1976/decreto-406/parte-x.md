@@ -1,0 +1,2 @@
+Suprímese el cargo de Ingeniero Civil, grado 5 de la Escala a que se refiere el Art. 33° de la ley N° 15.840, de 1964, asimilado al grado 9° de la Escala Unica de Remuneraciones de la Planta de la Dirección de Obras Sanitarias, dependiente de la Dirección General de Obras Públicas, servido por don Lorenzo Barraza Salvatierra (Rol C. G. N° 146.717), RUN N° 1.592.897-K, con residencia en Iquique.
+Notifíquese el presente decreto para los fines legales reglamentarios y administrativos procedentes.
