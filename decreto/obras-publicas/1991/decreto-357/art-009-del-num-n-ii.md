@@ -1,0 +1,1 @@
+Artículo 9°.- Queda prohibida la instalación de avisos en serie y, también de contramano, es decir, que la lectura de ellos la presenten desde el lado contrario a la pista, esto es, a la izquierda del conductor.

@@ -1,0 +1,1 @@
+Artículo 7°.- Las empresas comerciales autorizadas para acceder a un camino público, podrán requerir directamente el permiso para colocar un solo letrero en las fajas adyacentes del inmueble que ocupan, a fin de publicitar los productos o servicios que ofrecen. Para este efecto deberán cumplir respecto del inciso 2° del artículo 4° con la letra e).
