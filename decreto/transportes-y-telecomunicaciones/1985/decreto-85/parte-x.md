@@ -1,0 +1,1 @@
+Otórgase un nuevo plazo, hasta el 30 de Marzo de 1986, para que la Sociedad Radio Portales Valparaíso S.A., inicie el servicio de radiodifusión sonora en onda media, que le fue concedido por decreto supremo No. 19, de fecha 20 de Abril de 1983, del Ministerio de Transportes y Telecomunicaciones.
