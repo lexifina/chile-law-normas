@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase a la Comision de Alcaldes de Magallánes para erijir, por suscricion popular, en la ciudad de Punta Arenas, un monumento a la memoria del ex-Juez Letrado del Territorio don Waldo Seguel.
