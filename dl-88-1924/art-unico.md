@@ -1,0 +1,1 @@
+Artículo único. - Las sumas consultadas en los diversos ítem de la partida 13 del Presupuesto del Interior, corresponderán al Ministerio de Obras y Vias Públicas, y serán decretadas por dicho Departamento.
