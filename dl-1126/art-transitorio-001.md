@@ -1,1 +1,0 @@
-Artículo transitorio.- Lo dispuesto en el artículo 1°, comenzará a regir a contar de la fecha de publicación del presente decreto ley, con los recursos establecidos en los actuales decretos de fijación de tarifas para la movilización colectiva, que se perciban desde esta fecha.
