@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don Gilberto Cárdenas Romero, domiciliado en O'Higgins No. 117, de la ciudad de Quillota, V Región de Valparaíso.
