@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Científico y Tecnológica de Casablanca", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 22 de abril de 1994, 18 de julio de 1996 y 7 de octubre de 1997, otorgadas en la Notaría Pública de Casablanca, don Patricio Ramírez Oyarzún.
