@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir, durante el corriente año, hasta la suma de ciento cincuenta mil pesos en pagos de derechos de Aduana por productos o mercaderías que se internen para el servicio del Ejército.
