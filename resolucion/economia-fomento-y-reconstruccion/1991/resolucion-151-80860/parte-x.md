@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Ahorro y Crédito de La Frontera Limitada, Frontecoop Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los Registros de don Claudio González Rosas, Notario Público de la ciudad de Temuco, bajo el No. 326, con fecha 21 de Agosto de 1991.
