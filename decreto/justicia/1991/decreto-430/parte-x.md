@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Pensionados y Montepiados de la Marina Mercante Nacional, Sección Triomar de Chañaral", con domicilio en la provincia de Chañaral, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 07 de agosto de 1989 y 04 de febrero de 1991, otorgadas ante los Notarios Públicos de Chañaral, doña Irma Cáceres Peña y de Copiapó, don Jaime Morandé Miranda, respectivamente.
