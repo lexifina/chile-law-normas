@@ -1,0 +1,1 @@
+Artículo único: Desígnase como representante del Ministro de Economía, Fomento y Reconstrucción en el Consejo de Desarrollo de las Telecomunicaciones a don Alejandro Gonzalo Medina Aldea, rol único tributario Nº7.192.143-2, quien asumirá inmediatamente su cargo, sin esperar la total tramitación de este decreto.
