@@ -1,1 +1,0 @@
-Artículo 9° transitorio.- El Director del Trabajo tendrá las más amplias facultades para resolver toda duda o dificultad que se suscite con motivo del acto eleccionario y aplicación de esta ley, para lo cual podrá dictar las instrucciones y resoluciones que sean necesarias.
