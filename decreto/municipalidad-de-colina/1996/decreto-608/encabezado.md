@@ -1,0 +1,3 @@
+DICTA MODIFICACION A ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS O SERVICIOS
+Núm. E-608.- Colina, 3 de diciembre de 1996.- Vistos: Lo dispuesto en el Artículo 43 y demás pertinentes del D.L. 3.063 de 1979, sobre Rentas Municipales; la necesidad de regular los Derechos Municipales por concesiones, permisos o servicios, y lo dispuesto en la Ley General de Urbanismo y Construcciones; el Acuerdo N° 109/96 del H. Concejo Municipal, adoptado en Sesión Ordinaria N° 23 de fecha 3 de diciembre de 1996; y las facultades que me confiere el artículo 58, letra d) y demás pertinentes de la Ley N° 18.695 Orgánica Constitucional de Municipalidades;
+D e c r e t o:
