@@ -1,0 +1,1 @@
+Artículo trigésimo quinto: La disolución del Comité Olímpico de Chile no podrá ser acordada mientras existan cinco Federaciones Deportivas Olímpicas dispuestas a mantener la existencia del Comité y perseverar en la consecución de sus finalidades. La disolución, en todo caso, requerirá el cumplimiento de todas las formalidades establecidas en el artículo trigésimo cuarto.

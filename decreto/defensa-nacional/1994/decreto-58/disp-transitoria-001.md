@@ -1,0 +1,1 @@
+Artículos Transitorios {ARTS. 1-8} Artículo primero: De acuerdo a lo dispuesto en el capítulo Cuarto, norma trigésima segunda, inciso uno, punto dos, de la Carta Olímpica, las Federaciones Deportivas Nacionales no Olímpicas, podrán integrarse al Comité Olímpico de Chile, pero rigiéndoles la citada restricción.
