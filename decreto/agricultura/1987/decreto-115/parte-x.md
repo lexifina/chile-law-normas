@@ -1,0 +1,2 @@
+1. Declárase Oficial la I Feria Internacional de Maquinarias y Equipos Forestales EXPOCORMA, organizada por la Corporación Chilena de la Madera A.G., que se realizará en el recinto ubicado en calle Los Canelos con Avenida Pedro Aguirre Cerda, Concepción, entre los días 19 al 22 de Noviembre de 1987, ambas fechas inclusive.
+2.- La Feria a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la ley No. 11.534.
