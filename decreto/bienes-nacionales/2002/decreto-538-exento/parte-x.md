@@ -1,0 +1,4 @@
+I.- Rectifícase en los considerando y en el numerando III de su parte dispositiva del decreto (exento) Nº 491, de 3 de junio de 2002, del Ministerio de Bienes Nacionales, en el sentido que el inmueble fiscal se concede gratuitamente para desarrollar un proyecto denominado "Hogar de Estudiantes de Palena en Valdivia".
+II.- Otórgase un nuevo plazo de treinta (30) días hábiles, a contar de la fecha de publicación en el Diario Oficial, del presente decreto, para suscribir la escritura pública de concesión gratuita a que debe reducirse el decreto (exento) Nº 491, de 3 de junio de 2002.
+III.- El presente decreto formará parte integrante del que se modifica, para todos los efectos legales, el que mantendrá su vigencia en todo lo demás.
+IV.- El presente decreto rectificatorio, deberá publicarse dentro de los treinta (30) días siguientes a su dictación.
