@@ -1,0 +1,3 @@
+MODIFICA LA LEY N° 16.855, ESTABLECE PARA LOS HOTELES, MOTELES, HOSTERIAS Y POSADAS LOS BENEFICIOS QUE SEÑALA Y MODIFICA LAS LEYES QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
