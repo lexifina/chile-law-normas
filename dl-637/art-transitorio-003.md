@@ -1,0 +1,1 @@
+Artículo 3°.- Modifícase el inciso primero del artículo 6° del decreto ley 154, en el sentido que la prohibición para transferir o ceder a cualquier título el dominio o la tenencia de esos vehículos motorizados podrá ser alzada mediante el pago de un impuesto equivalente al 20% del avalúo fiscal de dichos vehículos que determine el Servicio de Impuestos Internos.
