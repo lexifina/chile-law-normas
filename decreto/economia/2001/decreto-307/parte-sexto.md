@@ -1,0 +1,1 @@
+Artículo sexto.- La inversión estimada por Ecogas S.A. para desarrollar el proyecto completo de Distribución de Gas Natural en la ciudad de Chillán, que se materializará en el período 2001 - 2010, será de US$ 23.011.938.-
