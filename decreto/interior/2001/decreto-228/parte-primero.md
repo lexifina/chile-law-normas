@@ -1,0 +1,1 @@
+Artículo primero: Señálanse como afectadas por la catástrofe, derivadas del frente de mal tiempo con fuertes y persistentes lluvias y vientos ocurridas en la zona sur del país, la comuna de Puerto Cisnes, provincia de Aysén, y sector Amengual, comuna de Lago Verde, provincia de Coyhaique, Décimo Primera Región.
