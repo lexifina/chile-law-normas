@@ -1,0 +1,1 @@
+Artículo 17º: Corresponderá al personal de Carabineros de Chile, Unidad de Inspección Municipal, al personal fiscalizador, a los inspectores competentes y a la Dirección de Obras Municipales, debidamente acreditados, controlar el cumplimiento de las disposiciones contenidas en la presente Ordenanza y notificar su infracción al Juzgado de Policía Local de La Serena.
