@@ -1,0 +1,2 @@
+1.- Declárase Oficial la XXIV Feria Internacional Agrícola, Industrial, Minera y Artesanal de Los Andes, en la Región de Valparaíso, organizada por la Asociación Gremial de Agricultores San Esteban, que se realizará entre los días 2 al 12 de abril de 1998, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº11.534.
