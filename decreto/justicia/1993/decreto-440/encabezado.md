@@ -1,0 +1,3 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CORPORACION JOSE ULISES DIAZ CARRASCO", DE SANTIAGO Santiago, 19 de Abril de 1993.- Hoy se decretó lo que sigue:
+Núm. 440.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo N° 110, Reglamento sobre Concesión de personalidad Jurídica, publicado en el Diario Oficial de 20 de Marzo de 1979, lo informado por el Sr. Intendente de la Región Metropolitana, por el Sr. Subsecretario de Agricultura, por el Sr. Subsecretario de Economía, Fomento y Reconstrucción, por el Sr. Subsecretario del Interior y por el Consejo de Defensa del Estado,
+Decreto:
