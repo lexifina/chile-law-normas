@@ -1,0 +1,1 @@
+1º.- Modifíquese el numeral segundo de la resolución exenta Nº790, de 5 de septiembre de 2002 de este Ministerio, en el sentido de que podrá continuar empleándose el formulario aprobado por resolución Nº1.115, de 14 de julio de 1989, del Ministerio de Salud, hasta el día 31 de octubre de 2002.
