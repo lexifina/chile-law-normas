@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ayuda al Niño y Adolescente Diabético", con domicilio en la provincia de Concepción, Octava Región de Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 07 de mayo de 1985 y 15 de septiembre de 1986, otorgadas ante los Notarios Públicos de Concepción, don Carlos Larenas Munita, la primera y don Iván Arriagada Flores, suplente del titular don Enrique Herrera Silva, la segunda, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
