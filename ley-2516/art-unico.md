@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios del ex-juez letrado de Tocopilla, don Emilio Salas Bórquez, muerto en el cumplimiento de su deber, se concede, por gracia, a su viuda una pension de tres mil pesos anuales, de la que disfrutará con arreglo a la lei de montepío militar.
