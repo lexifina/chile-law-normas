@@ -1,0 +1,1 @@
+Artículo único.- La Población actualmente denominada Lautaro 1, ubicada en la comuna de San Fernando, Provincia de Colchagua, VI Región del Libertador General Bernardo O'Higgins, pasará a denominarse "Villa Sur".
