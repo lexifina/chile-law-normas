@@ -1,2 +1,0 @@
-Artículo 12º.- El producto de la cifra representativa de la nota por el coeficiente de importancia será el peso o valor que corresponderá a cada uno de los factores calificados. La suma de cinco totales así obtenidos determinará el número de puntos y servirá para clasificar al personal en las siguientes listas de selección:
-Lista 1, mérito, de 92 a 82 puntos Lista 2, buena, de 81 a 60 puntos Lista 3, regular, de 59 a 37 puntos Lista 4, mala, de 36 o menos puntos.

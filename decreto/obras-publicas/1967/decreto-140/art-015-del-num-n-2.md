@@ -1,1 +1,0 @@
-Artículo 15º.- Los empleados que estén en posesión de un título profesional universitario relacionado con la función que desempeñan, serán bonificados en 4 puntos que se sumarán a su puntaje general de calificación, siempre que los cargos respectivos no requieran la posesión de dicho título. En ningún caso, el puntaje total podrá exceder de 92 puntos.

@@ -1,2 +1,0 @@
-Artículo 7º.- No deberán ser calificados los empleados que por cualquier causa legal, no desempeñaron sus funciones por un lapso superior a seis meses en el período sujeto a calificación. Ellos conservarán su calificación del año anterior.
-Sin embargo, deberá ser calificado el personal que haya ingresado al Servicio en el período sujeto a calificación, cualquiera que sea el tiempo que haya desempeñado sus funciones.
