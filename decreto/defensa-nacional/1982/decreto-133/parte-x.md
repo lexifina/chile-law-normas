@@ -1,0 +1,2 @@
+Sustitúyese el texto de la letra f) del artículo 59 del D/S. (G) Nº 244, de 1979, que aprobó el Reglamento Complementario del decreto ley Nº 2.306, de 1978, sobre Reclutamiento y Movilización de las Fuerzas Armadas, por el siguiente:
+"Los infractores y remisos sobreseidos o absueltos por la Justicia Militar; en el caso de los sobreseídos, cuando la causal de sobreseimiento no sea el haber cumplido el servicio militar o error en la convocatoria".
