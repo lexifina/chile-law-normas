@@ -1,0 +1,1 @@
+Anótese, publíquese, comuníquese a los Departamentos Municipales, Asesor Jurídico Municipal, Jefe Retén de Carabineros de Pichasca y Hurtado, encargados de cementerios de la comuna, Juntas de Vecinos, Buzones Informativos de la comunidad, Radio Terral y Periódico comunal.- Cúmplase y Archívese.- Lidia Zapata Pastén, Alcaldesa.- Victoria Díaz Araya, Secretaria Municipal (S).
