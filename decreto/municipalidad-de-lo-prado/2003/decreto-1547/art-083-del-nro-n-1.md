@@ -1,0 +1,1 @@
+ARTICULO 83°: Se entenderá por Ferias de temporada aquellas en las que se ejerce el comercio en rubros distintos de los señalados en los artículos precedentes, en los días, horas y lugares que autorice la Municipalidad, con ocasión de determinadas festividades o en atención al tema específico de la Feria, tales como Ferias Navideñas, Artesanales y otras similares.

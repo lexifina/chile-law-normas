@@ -1,0 +1,1 @@
+ARTICULO 101°: Si el informe de la Dirección de Obras Municipales fuere favorable, la Dirección de Subsistencias y Patentes remitirá el expediente para conocimiento y resolución del Concejo Municipal.

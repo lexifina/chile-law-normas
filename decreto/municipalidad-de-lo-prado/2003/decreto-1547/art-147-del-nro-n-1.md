@@ -1,0 +1,1 @@
+ARTICULO 147°: La Dirección de Obras deberá velar permanentemente por el cumplimiento de las exigencias de estos establecimientos con relación al Servicio de Salud respectivo, normas de edificación vigentes, la Ordenanza del Plan Intercomunal Metropolitana y Plan Regulador Comunal.

@@ -1,0 +1,1 @@
+ARTICULO 105°: Para la renovación de la patente de alcohol se oirá a la Junta de Vecinos respectiva a la cual se requerirá informe al efecto para que se pronuncie dentro del plazo de 30 días sobre la conveniencia de proceder a la renovación. De no recibirse la respuesta correspondiente, resolverá el Concejo sin considerar esta opinión.

@@ -1,0 +1,1 @@
+ARTICULO 66°: Los usuarios tendrán la obligación de dejar aseado su respectivo lugar (local, puesto), acumular y/o depositar la basura en bolsas desechables, en espera de ser retiradas, todo ello de acuerdo a lo que reglamenten en el terreno los Inspectores Municipales.

@@ -1,0 +1,1 @@
+ARTICULO 78°: Cada uno de los delegados deberá llevar el empadronamiento de su respectiva feria, el que será proporcionado por el Departamento de Inspección de la Dirección de Subsistencias y Patentes.

@@ -1,0 +1,5 @@
+ARTICULO 100°: El informe de la Dirección de Obras Municipales deberá contener, a lo menos los siguientes antecedentes:
+a) Respecto del local: Referencia a condiciones básicas de higiene y seguridad, habida consideración a la categoría y ubicación del negocio. En aquellos negocios de expendio de bebidas alcohólicas para ser consumidas dentro del local deberá tener baño separado para hombres y mujeres y para el personal de servicio.
+b) Ubicación: Deberá informarse si el local se encuentra dentro de una zona para la cual está autorizado el giro comercial que se solicita.
+c) Distancia: Tratándose de patente de cantinas, bares, tabernas y cabarets, el local deberá cumplir con la obligación de distancia señalada en el artículo 153 de la Ley N°17.105.
+La distancia se medirá desde los puntos más cercanos de los respectivos accesos principales de cada establecimiento y se hará en forma lineal por la línea oficial de edificación, incluyendo cuando corresponda el ancho de las o la calles que deba atravesarse para hacer tal medición, la que se hará en forma perpendicular a dichas líneas oficiales de edificación.

@@ -1,0 +1,2 @@
+ARTICULO 92°: Con el objeto de regular la construcción y habilitación de las Ferias, el Municipio dispondrá las normas técnicas necesarias para ello y podrá contratar para su ejecución los servicios de terceros.
+Los interesados pagarán junto con los derechos municipales, el valor que les corresponda de todos los servicios anexos que el Municipio haya contratado para el mejor funcionamiento de la Feria, tales como la habilitación de módulos, empalmes e instalaciones eléctricas, vigilancia, aseo, baños y cualquiera otro semejante.
