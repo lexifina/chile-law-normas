@@ -1,0 +1,1 @@
+Artículo 12. El Fondo de Jubilaciones se formará con las cantidades y porcentajes que fijan las leyes correspondientes y las que se dicten en el futuro y se destinará a financiar los beneficios establecidos en las leyes sociales y provisionales.

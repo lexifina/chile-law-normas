@@ -1,0 +1,1 @@
+Artículo 11. El Fondo de Retiro y el Fondo de Indemnización por Años de Servicios que se depositarán en la cuenta de cada imponente se formarán con las cantidades y porcentajes de sueldos, comisiones, sobresueldos y gratificaciones que establecen las leyes sociales y previsionales vigentes y las que se dicten en el futuro.

@@ -1,0 +1,1 @@
+Artículo 15. Si la Caja termina por cualquier causa, los Fondos de Retiro, de Indemnización y demás serán traspasados a la Caja de Previsión que corresponda con arreglo a la ley y a favor de los imponentes a cuyo nombre debe hacerse el aporte.
