@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados Colegio Alemán R.A. Philippi La Unión", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 30, con fecha 23 de Mayo de 1984, ante el Notario Público de La Unión, don Emilio Osnovikoff Pizarenko.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
