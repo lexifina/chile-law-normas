@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Iglesia Apostólica La Entrada Triunfal de Jesucristo a Jerusalem", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de febrero de 2000 y 29 de enero de 2003, otorgadas en las Notarías Públicas de Concepción, de doña María Eugenia Rivera González, la primera y de Chiguayante, de doña Guacolda Elizabeth Aedo Ormeño, la segunda.
