@@ -1,0 +1,1 @@
+Artículo único. Declárase que el abono de tiempo concedido por la ley número 8,118, de 18 de Junio de 1945, servirá también para obtener el beneficio del sueldo del grado precedente al superior, de conformidad con lo dispuesto en el artículo 1.o, letra d), de la ley 11.595, y para determinar sus derechos quinquenales.
