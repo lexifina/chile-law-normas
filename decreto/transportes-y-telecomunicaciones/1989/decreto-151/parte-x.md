@@ -1,0 +1,1 @@
+1.- Otórgase nuevo plazo, hasta el 06 de Enero de 1990, para que Scharfstein Sociedad Anónima, RUT.92.734.000-3, inicie el Servicio Público de Repetidora Comunitaria en la Región Metropolitana, cuya concesión le fuera concedida por el Decreto Supremo No.233, de fecha 05 de Diciembre de 1986, del Ministerio de Transportes y Telecomunicaciones.
