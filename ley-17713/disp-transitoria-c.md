@@ -1,0 +1,1 @@
+Artículo C.- La gratificación de zona, las horas extraordinarias y las remuneraciones de cualquiera naturaleza que sean porcentajes del sueldo, se aplicarán sobre el sueldo reajustado desde el l.o de Octubre de 1972.
