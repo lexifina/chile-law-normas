@@ -1,0 +1,5 @@
+Primero - Créase el Parque Nacional de Turismo que se denominará "Los Huemules", en terrenos fiscales situados en la comuna, departamento y provincia de Aysen, de una cabida aproximada de 12.500 hectáreas, terrenos individualizados en el plano que se acompaña, cuyos deslindes son:
+NORTE: Lote Nº 14 del señor Benjamín Solís; Estuario Quitralco; lote N° 16 del señor Francisco Brevis Martínez; incluyendo en el Parque Nacional las islas María, Nelly, Lucy, Paty, Caty, Amanda, Teresa, Alicia, Yolanda y otras de menor superficie ubicadas en el Estuario Quitralco.
+SUR: Curso superior del río Pelú; lotes Nºs. 9 y 10 de los señores Eliel Fonceca y Juan 2º Prado T., respectivamente.
+ESTE: Lotes 17 y 19 de los señores Oscar Otth Paillalef y Elías Prado Ulloa, respectivamente; curso superior del río Pistelli hasta su nacimiento; línea imaginaria desde este punto hasta el nacimiento del río Pelú.
+OESTE: Lotes 11, 12 y 13 de los señores Alejandro Pérez Riffo, Juan T. Leiva y Rufino A. Ramos Fierro, respectivamente.
