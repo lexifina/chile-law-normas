@@ -1,0 +1,1 @@
+Prorrógase, hasta el 3 de abril de 2002, la postergación de los permisos de loteo y construcción en la comuna de Lo Barnechea, en los términos dispuestos por el decreto alcaldicio singularizado en el considerando a) del presente decreto.
