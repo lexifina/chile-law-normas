@@ -1,0 +1,1 @@
+ARTICULO 24.- El trazado de nuevas vías en el Area Urbana deberá cumplir con las normas establecidas en la Ordenanza General de Construcciones y Urbanización, sin perjuicio de observar los anchos mínimos indicados en el Art. 26 de la presente Ordenanza.

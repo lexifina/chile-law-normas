@@ -1,0 +1,1 @@
+ARTICULO 4.- En conformidad a la Ley General de Urbanización y Construcciones, corresponde a la Dirección de Obras Municipales de Algarrobo la responsabilidad en la aplicación de las Normas de la presente Ordenanza y a la Secretaría Regional Ministerial de Vivienda y Urbanismo, V Región Valparaíso, la supervigilancia de su cumplimiento y la interpretación técnica de las Normas.
