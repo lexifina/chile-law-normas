@@ -1,0 +1,1 @@
+Artículo 6.- Los aportes de financiamiento reembolsables que establece esta ley serán aplicables a aquellos peticionarios cuyos respectivos proyectos de redes públicas sean aprobados por el prestador a contar de la fecha de publicación de la presente ley.

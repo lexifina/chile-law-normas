@@ -1,0 +1,1 @@
+Artículo 5.- Los prestadores tendrán un plazo máximo de dieciocho meses para emitir, en los términos establecidos en esta ley, los documentos mercantiles correspondientes a la devolución de aportes de financiamiento reembolsables entregados durante el primer año de vigencia del presente cuerpo legal.
