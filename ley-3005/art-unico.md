@@ -1,0 +1,1 @@
+ARTICTLO UNICO.- Se autoriza al Presidente de la República para que invierta hasta la suma de dieciocho mil ochocientos cincuenta i dos pesos cincuenta centavos ($ 18,852.50) en pagar los pasajes de los campeones chilenos que concurrieron a los Juegos Olímpicos de Estokolmo.
