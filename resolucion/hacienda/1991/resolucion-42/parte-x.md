@@ -1,0 +1,2 @@
+Modifícase, a contar desde el 15 de abril de 1991, la tasa de interés corriente para operaciones no reajustables en moneda nacional a menos de noventa días, determinada en Certificado No. 1991/4, de esta Superintendencia, publicado en el Diario Oficial de la misma fecha, en cuanto dicha tasa queda reemplazada por la de 20,04% anual.
+En consecuencia, desde la misma fecha la tasa de interés máximo convencional para operaciones no reajustables en moneda nacional, a menos de noventa días, es de 30,06% anual.
