@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y transcríbase la presente Ordenanza a todos las Direcciones, Jefaturas y Departamentos Municipales, infórmese a Contraloría Regional Valparaíso.- Jaime Amar Amar, Alcalde.- Ema García Iturrieta, Secretaria Municipal (S).
