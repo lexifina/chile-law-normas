@@ -1,0 +1,1 @@
+Artículo cuarto: A los suministros indicados en el punto 2 del artículo 90° del citado DFL N° 1 se les aplicará la tarifa correspondiente a la empresa concesionaria de distribución más próxima al punto de suministro.

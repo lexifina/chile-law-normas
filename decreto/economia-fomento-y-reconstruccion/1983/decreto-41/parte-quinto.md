@@ -1,0 +1,1 @@
+Artículo quinto: Las empresas concesionarias de distribución estarán autorizadas para no variar sus tarifas, si al aplicar las fórmulas indicadas en el artículo primero de este decreto con los índices que correspondan, el parámetro CDBT decrece en menos de 2% respecto del valor correspondiente a las tarifas que está aplicando la empresa.
