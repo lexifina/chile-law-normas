@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {Arts. 30-31} ART. 30.- El Presidente de la República ordenará la publicacion en el Diario Oficial del testo definitivo de la Lei de Organizacion i Atribuciones de las Municipalidades, arreglado conforme a la presente lei.
