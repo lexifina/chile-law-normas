@@ -1,0 +1,5 @@
+Modifíquense las letras i) j) y k), de la Ordenanza Municipal sobre Patentes de Alcoholes y Horario de Funcionamiento de Establecimientos de Expendio de Bebidas Alcohólicas, aprobada por decreto exento N°2.619, de 11 de noviembre de 1999, por las siguientes:
+i) Supermercados de bebidas alcohólicas; de 10:00 a 24:00 horas, con excepción de los días viernes, sábado y vísperas de festivos, en que podrán funcionar de 10:00 a 02:00 de la madrugada.
+j) Depósitos de cervezas y casas importadoras de vinos y licores con venta al por mayor, será de 10:00 a 24:00 horas, con excepción de los días viernes, sábado y vísperas de festivos, en que podrán funcionar de 10:00 a 02:00 de la madrugada.
+k) Bodegas elaboradoras, envasadoras o distribuidoras de vinos y licores, será de 10:00 a 24:00 horas, con excepción de los días viernes, sábado y vísperas de festivos, en que podrán funcionar de 10:00 a 02:00 de la madrugada.
+En lo no modificado por el presente decreto, se mantiene vigente la ordenanza aprobada por el decreto mencionado en los Vistos.
