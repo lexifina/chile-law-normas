@@ -1,0 +1,4 @@
+LEI num. 2,001 QUE TRASLADA A SIERRA GORDA LA CABECERA DE LA COMUNA DE CARACOLES DEL DEPARTAMENTO DE ANTOFAGASTA.
+Lei núm. 2,001.-
+Por cuanto el Congreso Nacional ha dado su aprobacion al siguiente
+PROYECTO DE LEI:
