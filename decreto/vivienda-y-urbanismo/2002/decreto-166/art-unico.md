@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el inciso primero del artículo 24º del D.S. Nº355 (V. y U.), de 1976, Reglamento Orgánico de los Servicios de Vivienda y Urbanización, en el sentido de sustituir la frase "asociación con municipalidades y entidades públicas", por "asociación con municipalidades y con entidades públicas y privadas."
