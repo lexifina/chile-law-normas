@@ -1,0 +1,1 @@
+Artículo único.- Nómbrase, a contar de la total tramitación del presente decreto, a don Eduardo Morales Santos, Ingeniero Civil Electricista, R.U.T. No. 3.509.638-8, como Rector de la Universidad de Santiago de Chile.
