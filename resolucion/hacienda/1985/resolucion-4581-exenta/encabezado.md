@@ -1,0 +1,9 @@
+DISPONE INSCRIPCION OBLIGATORIA DE LAS PERSONAS O ENTIDADES QUE IMPORTEN, PRODUZCAN O SEAN COMERCIANTES DE ALCOHOL POTABLE Y DE LOS COMPRADORES DE AQUELLOS DEL MISMO ARTICULO
+Punta Arenas, 19 de Diciembre de 1985.- Hoy se ha resuelto lo que sigue:
+Núm. 4.581 Ex.- Vistos: El Artículo 67 del Código Tributario que dispone: "La Dirección Regional podrá exigir a las personas que desarrollan determinadas actividades, la inscripción en registros especiales. La misma Dirección Regional indicará, en cada caso, los datos o antecedentes que deban proporcionarse por los contribuyentes para los efectos de la inscripción. Lo dispuesto en el inciso anterior es sin perjuicio de las inscripciones obligatorias exigidas por este Código o por las leyes tributarias"; la resolución No. Ex. 1.798 de 23.08.84, publicada en el Diario Oficial de 06.09.84: la Circular Interna No. 7 de 20.09.84; el Ord. No.
+3.149, de 21.09.84; el Ord. 3.302 de 01.10.84; la resolución No. Ex 2.038 de 01.10.84, y
+Considerando:
+1°) Que, dentro de las actividades fiscalizadoras de esta Dirección Regional, reviste especial importancia el control del cumplimiento tributario de la industrialización y comercialización del alcohol potable.
+2°) Que, para una adecuada fiscalización tributaria general respecto de la comercialización e industrialización del alcohol potable, es conveniente establecer un registro en esta Dirección Regional de todas las personas o entidades que operan, o lo hagan en el futuro, como productor, importador o comerciante de este artículo e igualmente, como compradores de aquellos del mismo producto.
+3°) Que, con el objeto de que el registro mencionado cumpla plenamente su función, es necesario que los referidos vendedores, que tengan calidad de productores, importadores o comerciantes de alcohol potable, exijan al comprador, al momento de efectuar la venta, la respectiva inscripción en el registro llevado en la Dirección Regional.
+Se resuelve:
