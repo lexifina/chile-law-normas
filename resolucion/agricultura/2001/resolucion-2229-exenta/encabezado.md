@@ -1,0 +1,11 @@
+ESTABLECE NORMAS DE INGRESO DE MATERIAL BIOLOGICO Y DEROGA RESOLUCIONES QUE INDICA
+Santiago, 24 de septiembre de 2001.- Hoy se resolvió lo que sigue:
+Núm. 2.229 exenta.- Visto: Lo dispuesto en el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola, la ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero, modificada por la ley Nº 19.283, la ley Nº 19.473 de 1996 sobre Ley de Caza, el decreto supremo Nº 5 de 1998 correspondiente al reglamento de la Ley de Caza, la resolución Nº 1.465 de 1981, la resolución Nº 521 de 1992, la resolución Nº 3.670 de 1999, todas del Servicio Agrícola y Ganadero, y el Código de Conducta para la Importación y Liberación de Agentes Exóticos de Control Biológico de la Secretaría de la Convención Internacional de Protección Fitosanitaria.
+Considerando:
+1.- Que existen plagas cuyo ingreso al país puede provocar daños a la agricultura, silvicultura y/o flora nativa del país.
+2.- Que existen algunos agentes exóticos de control biológico, polinizantes, organismos con propósitos de investigación o de ornamentación, cuyo uso puede ser beneficioso, mientras otros pueden producir impactos negativos en la sanidad vegetal, salud animal o en el medioambiente.
+3.- Que los agentes exóticos de control biológico, polinizantes, organismos con propósitos de investigación o de ornamentación que ingresen al país, pueden estar parasitados o infectados por otras especies de organismos nocivos, los que pueden afectar el éxito de los programas en desarrollo o dañar los recursos vegetales y animales nativos del país.
+4.- Que algunos substratos orgánicos o inorgánicos que se utilizan en el transporte de agentes exóticos de control biológico, polinizantes, organismos con propósitos de investigación o de ornamentación, pueden ser vías de diseminación de plagas cuarentenarias.
+5.- Que se requiere actualizar las regulaciones cuarentenarias para el ingreso al país de agentes exóticos de control biológico, polinizantes, organismos con propósitos de investigación o de ornamentación.
+6.- Que el Servicio Agrícola y Ganadero está facultado para establecer las regulaciones cuarentenarias que normen el ingreso al país de agentes exóticos de control biológico, polinizantes, organismos con propósitos de investigación o de ornamentación.
+R e s u e l v o:
