@@ -669,3 +669,12 @@ y salida de
 mercancías
 pertenecientes a los
 recintos de Asmar.
+26. Puerto Navarino Temporal Paso de personas y
+54º55'34" S operaciones de
+68º19'20" W admisión y salida
+temporal de
+mercancías por
+turistas, controladas
+por Carabineros de
+Chile de la XII
+Zona.
