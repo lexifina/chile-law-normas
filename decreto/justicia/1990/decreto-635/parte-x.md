@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Comité Pro-Adelanto de la Población Eduardo Alfaro Hinojosa", con domicilio en la provincia de Concepción, Octava Región del Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de agosto de 1988 y 09 de enero de 1990, otorgadas ante el Notario Público de Talcahuano, don Ernesto Valenzuela Norambuena.
