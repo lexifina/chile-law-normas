@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se declara que la actual Municipalidad de Santiago i las Municipalidades que fueron elejidas con arreglo a la lei número 2,747, de 1.° de Febrero de 1913, terminan en sus funciones el dia 2 de Mayo de 1915.
