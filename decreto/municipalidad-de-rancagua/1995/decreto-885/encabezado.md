@@ -1,0 +1,2 @@
+APRUEBA ORDENANZA MUNICIPAL SOBRE OCUPACION TRANSITORIA DEL ESPACIO PUBLICO POR FAENAS QUE INDICA Rancagua, 19 de mayo de 1995.- Con esta fecha la Alcaldía decretó lo siguiente:
+Núm. 885 exento.- Apruébase la siguiente Ordenanza Municipal sobre ocupación transitoria del Espacio Público por faenas relacionadas con instalaciones de Servicio de utilidad pública y/o para la modificación, reposición y rebaje de soleras y aceras.
