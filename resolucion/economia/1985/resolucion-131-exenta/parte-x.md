@@ -1,0 +1,5 @@
+1.- Reemplázase en la Comisión Liquidadora de la Cooperativa de Viviendas y Servicios Habitacionales Juventud Ltda., de Santiago, al señor Santiago Román Muñoz por el señor Enrique Sanz Barrera, quedando en adelante la Comisión Liquidadora integrada por los señores Roberto Sandoval Sandoval, Jorge Mejías Henríquez y Enrique Sanz Barrera.
+2.- Concédese un nuevo plazo a contar de la fecha de publicación de la presente resolución en el Diario Oficial y hasta el 31 de Julio de 1985, fecha en la cual cesarán todas las facultades, para que la Comisión Liquidadora cumpla su cometido.
+3.- La liquidación se practicará, conforme a las normas establecidas en la resolución No. 1-767, exenta, de 1982 del Departamento de Cooperativas de esta Subsecretaría.
+4.- Los honorarios de la Comisión Liquidadora se someterán a lo dispuesto en el decreto supremo No. 232, de 1982 de este Ministerio.
+5.- Los miembros de la Comisión Liquidadora est n sujetos en el ejercicio de sus mandatos a las responsabilidades civiles y penales que legalmente correspondan.
