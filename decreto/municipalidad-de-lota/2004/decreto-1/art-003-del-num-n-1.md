@@ -1,0 +1,1 @@
+Artículo 3: Las instituciones subvencionadas sólo podrán destinar la subvención a financiar los programas, proyectos u objetivos específicos aprobados por la Municipalidad, no pudiendo destinarla a fines distintos. Los gastos no considerados en el otorgamiento de la subvención, no serán considerados en el monto de rendición de cuenta de la misma.

@@ -1,0 +1,1 @@
+Artículo 5: A contar del uno de enero del año dos mil cuatro sólo se entregarán subvención a aquellas instituciones inscritas en el Registro de Personas Jurídicas Receptoras de Fondos Públicos que establecerá la Municipalidad en conformidad a lo dispuesto en la ley Nº 19.862 y su reglamento, registro que estará a cargo de la Secretaría Municipal.

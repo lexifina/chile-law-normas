@@ -1,0 +1,1 @@
+Artículo 30: El incumplimiento en la presentación de las rendiciones de cuenta o el no reintegro de los montos entregados por concepto de una subvención, facultará a la Municipalidad para efectuar la cobranza judicial por los montos correspondientes.
