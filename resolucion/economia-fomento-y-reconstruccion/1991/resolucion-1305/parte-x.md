@@ -1,0 +1,2 @@
+Por resolución No. 1.305 de 04 de Octubre de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica la resolución No. 2.010, de 1989, de esta Subsecretaría que autorizó a ATUNMAR S.A.;
+R.U.T. No. 96.555.210-3, domiciliada en Santiago, para desarrollar actividades extractivas, con una embarcación hielera, en orden a señalar sus actuales características náuticas.
