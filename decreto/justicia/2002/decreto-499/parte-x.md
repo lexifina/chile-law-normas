@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación El Camino", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 21 de agosto de 2001 y 7 de febrero de 2002, otorgadas ante los Notarios Públicos de Santiago, don Luis Alfonso Pérez Manríquez, suplente de don Gonzalo de la Cuadra Fabres, y don Eduardo Javier Diez Morello, respectivamente.
