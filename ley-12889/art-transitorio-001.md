@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-2} Artículo 1.o El gasto que demande la aplicación de esta ley por el presente año, se financiará con cargo al excedente que sobre lo calculado para el ejercicio de este año arroje la Cuenta A-3, B) del Cálculo de Entradas para 1958.
