@@ -1,0 +1,1 @@
+Artículo Unico: Modifícase el artículo único del decreto exento de Educación Nº 24 de 1999, en el sentido que se prorroga el préstamo de las cincuenta y dos obras artísticas indicadas, hasta el mes de diciembre del año 2000.
