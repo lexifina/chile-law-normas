@@ -1,0 +1,8 @@
+RESTRINGE USO Y MANEJO DE TODAS LAS FORMULACIONES DE PLAGUICIDAS AGRICOLAS QUE CONTENGAN PARAQUAT COMO INGREDIENTE ACTIVO
+Núm. 909 exenta.- Santiago, 12 de abril de 2001.- Vistos: El decreto ley Nº 3.557 de 1981, la ley Nº 18.755 modificada por la ley Nº 19.283, la Res. exenta del SAG Nº 940 de 1999, modificada por la Res. exenta Nº 3.139 de 2000, el decreto de Agricultura Nº 123 de 2000, el Análisis de Riesgo de Paraquat en Chile año 1999 del Servicio Agrícola y Ganadero, el ordinario Nº 72 de 1999 y Nº 1.615 de 2001 del Ministerio de Salud, y
+Considerando:
+1. Que de acuerdo con la información presentada por el Ministerio de Salud el Paraquat no tiene antídoto, y las diversas alternativas de tratamiento médico no permiten revertir la fibrosis pulmonar la cual es frecuentemente mortal por dañar un órgano vital (pulmón).
+2. Que el Análisis de Riesgo del Paraquat detectó que las condiciones variadas de uso en Chile ocasionan intoxicaciones o efectos adversos hacia las personas y de ese mismo estudio se desprende que los que corren mayores riesgos son los manipuladores de plaguicidas a base de Paraquat, particularmente los mezcladores, cargadores y aplicadores.
+3. Que la principal fuente de exposición al Paraquat es la salpicadura del producto concentrado al medirlo y diluirlo para su uso, y la exposición durante la pulverización por contacto directo con la solución pulverizada o con la vegetación humedecida por ésta.
+4. Que la deriva de la solución de Paraquat durante su aplicación constituye un peligro para aves, mamíferos, plantas terrestres y semiacúaticas no objeto de control incluidas las especies amenazadas.
+R e s u e l v o:
