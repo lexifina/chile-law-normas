@@ -1,0 +1,1 @@
+Art. 113. Los Directores de las Escuelas Experimentales que no vivan en la casa-escuela, percibirán las subvenciones para casa habitación correspondiente a los Directores de una escuela primaria de primera clase.

@@ -1,0 +1,1 @@
+Art. 97. Los directores de escuelas de primera clase que funcionen en edificios modelos, con capacidad superior a setecientos alumnos, tendrán una asignación especial de $ 1,800 y los subdirectores de las mismas escuelas, una de $ 900.

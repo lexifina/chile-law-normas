@@ -1,0 +1,1 @@
+Art. 3.o Los alumnos de la población urbana que, por inasistencias u otras causas que no sean impedimento físicos o mentales, no fueren promovidos regularmente al curso superior correspondiente, tendrán la obligación de cursar, por lo menos, hasta el sexto año inclusive.

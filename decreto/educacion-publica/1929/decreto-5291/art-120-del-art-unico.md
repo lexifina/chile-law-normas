@@ -1,0 +1,1 @@
+Art. 120. La preparación de los futuros profesores de ciegos y sordomudos se hará por el actual profesorado de la Escuela en Curso de Perfeccionamiento organizado en la forma que disponga el Reglamento respectivo y mediante el envío al extranjero de los profesores que más se distingan en su labor.

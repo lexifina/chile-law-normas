@@ -1,0 +1,1 @@
+Art. 107. La Dirección General de Educación Primaria propondrá o adoptará dentro de sus facultades, las medidas necesarias para dar el carácter de escuelas modelos a dos escuelas por lo menos: una de hombres y otra de mujeres, en cada cabecera de provincia.

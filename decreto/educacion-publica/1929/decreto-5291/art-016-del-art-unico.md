@@ -1,0 +1,1 @@
+Art. 16. Se considerarán causas justificadas de inasistencias: la enfermedad del niño, el fallecimiento de algún miembro de su familia, las dificultades de locomoción y otras justipreciadas por la autoridad administrativa correspondiente.

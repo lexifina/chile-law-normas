@@ -1,0 +1,1 @@
+Art. 10. Las personas que empleen en su servicio doméstico a niños que no hayan cumplido la obligación escolar, están obligadas a matricularlos en una escuela y a facilitarles la asistencia regular a las clases.

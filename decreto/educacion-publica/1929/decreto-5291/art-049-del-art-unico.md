@@ -1,0 +1,1 @@
+Art. 49. Las escuelas comunales estarán bajo la supervigilancia del Consejo Provincial de Educación sometidas a la inspección de los funcionarios técnicos del Estado. En su funcionamiento se sujetarán al régimen de las escuelas fiscales.

@@ -1,0 +1,1 @@
+Art. 38. Los Directores Provinciales no podrán permanecer en una provincia más de cinco años consecutivos, y los Inspectores Provinciales no más de cuatro años. Los Inspectores Locales podrán ser trasladados dentro de la provincia, por conveniencia del servicio, en cualquier tiempo, y en ningún caso permanecerán en el mismo sector más de tres años.

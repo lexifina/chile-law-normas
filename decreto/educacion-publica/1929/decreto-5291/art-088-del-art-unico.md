@@ -1,0 +1,1 @@
+Art. 88. A los empleados que figuren en la lista número 5 se les fijará un plazo para su salida del servicio, vencido el cual serán declarados vacantes los cargos de los que aún no hayan dejado sus funciones.

@@ -1,0 +1,1 @@
+Art. 56. Para los casos en que el número de alumnos sea inferior a la cifra indicada, el Director General de Educación Primaria establecerá una circunscripción escolar, agrupando convenientemente la población escolar de dos o más propiedades y tomando en cuenta su proximidad, vialidad y facilidades de movilización para los alumnos.
