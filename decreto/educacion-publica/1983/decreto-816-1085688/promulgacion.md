@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Mónica Madariaga. Gutiérrez, Ministro de Educación Publica.
+Lo que transcribo a usted para su conocimiento,- Saluda a usted.- Juan Enrique Fröemel Andrade, Capital de Fragata, Subsecretario de Educación Pública
