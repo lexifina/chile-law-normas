@@ -7,7 +7,8 @@ V Zona, que contempla la XII Región.
 2º.- Cada una de estas Direcciones Zonales estará dirigida por un Director Zonal.
 3º.- Asígnase a los Directores Zonales las siguientes funciones:
 3.1 Imponer, dentro de sus respectivas zonas, mediante resolución, las siguientes sanciones a las empresas, entidades y personas naturales por infracción a las leyes, reglamentos y demás normas relacionadas con electricidad, gas o combustibles líquidos o en incumplimiento de las instrucciones y órdenes que les imparta la Superintendencia:
-3.1.1 Multa de 501 UTM a 1.000 UTA
+3.1.1 Multa de 501 UTM a 1000 UTM. En aquellos casos en que el Director Zonal estime que una materia bajo su conocimiento debiera considerar una sanción superior a 1000 UTM, deberá poner los antecedentes en conocimiento del Superintendente junto a sus observaciones y sugerencias para resolución. En el mismo acto el Director Zonal se declarará incompetente para seguir conociendo la materia investigada.
+El Superintendente podrá acoger la declaración de incompetencia y proceder según corresponda. En caso contrario, deberá rechazar la declaración de incompetencia y devolver los antecedentes al Director Zonal para que éste proceda en el marco de sus atribuciones.
 3.1.2 Clausura temporal
 3.2 Las sanciones cuya imposición por este acto queda radicada en los Directores Zonales, no podrán ser aplicadas por los Directores Regionales.
 Por su parte, las sanciones que en el ámbito de su competencia apliquen los Directores Regionales deberán ser informadas semanalmente al respectivo Director Zonal.
@@ -27,9 +28,7 @@ IV Zona : Puerto Montt
 V Zona : Punta Arenas.
 9º.- Desígnase para Director Zonal a los siguientes funcionarios:
 I Zona : José Luis Alfaro Huanca
-II Zona : Mauricio Olivares Fernández
-III Zona : Carlos Galeas Maltes
-IV Zona : Manuel Cartagena Segura
+II Zona : Mauricio Olivares Fernández III Zona : Carlos Galeas Maltes IV Zona : Manuel Cartagena Segura
 V Zona : Juan Barticevic Bradasic.
 10º.- Las resoluciones que delegan facultades en los Directores Regionales conservarán su vigencia en todo aquello que no se oponga a este acto administrativo.
 11º.- La presente resolución comenzará a regir a contar del día 1º de junio del presente año, sin perjuicio de la publicación ordenada a continuación.
