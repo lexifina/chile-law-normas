@@ -1,0 +1,1 @@
+Artículo 12.- El desplazamiento liviano de los artefactos navales, se determinará en base al cálculo de peso neto del mismo, en toneladas métricas, a partir del calado en flotación para la condición liviana del artefacto, es decir, sin combustible, ni aceite lubricante, ni agua de lastre, ni agua dulce, ni dotación, ni la posible carga que pueda transportar.
