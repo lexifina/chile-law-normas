@@ -1,0 +1,1 @@
+Artículo 2º Transitorio.- Excepcionalmente y sólo para el proceso presupuestario correspondiente al año 2003, los proyectos postulados deberán ser priorizados hasta el 14 de junio de 2002 y enviados al nivel central hasta el 21 de junio de 2002.
