@@ -1,0 +1,3 @@
+FIJA DESLINDES DEL CAUCE DEL RIO MAULE EN SECTOR QUE INDICA
+Núm. 105.- Santiago, 25 de Marzo de 1987.- Vistos estos antecedentes, lo solicitado por don Juan Picand Corvalán, representado para estos efectos por don Enrique Corvalán Contardo; lo informado por la Dirección Regional de Vialidad de la VII Región del Maule. en oficio No. 121, del 11 de Febrero de 1986, y por la División de Bienes Nacionales, en oficio No. 1.565, del 18 de Junio de 1986; y, teniendo presente, lo dispuesto en el DS No. 609, de 1978, del Ministerio de Tierras y Colonización, publicado en el "Diario Oficial" de fecha 24 de Enero de 1979,
+Decreto:
