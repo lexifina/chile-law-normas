@@ -1,0 +1,2 @@
+"Artículo único, Autorizase a la Municipalidad de Talcahuano para que venda a la Caja de Crédito Popular por el precio de setenta y cuatro mil pesos ($ 74,000) el bien raíz que posee en dicho puerto y cuyos deslindes son los siguientes: al Norte, con calle Sargento Aldea, con frente a la plaza Arturo Prat, con 12,20 metros; al Sur, con el Hospital, con 23,40 metros; al Oriente, con calle Bulnes, con 50,50 metros, y al Poniente, con el Cuartel General de Artillería.
+Esta ley regirá desde su publicación en el Diario Oficial".
