@@ -1,1 +1,1 @@
-Artículo Transitorio. El Director Nacional del Servicio Nacional de Menores podrá convenir la incorporación de la modalidad de término a que se refiere el artículo 41° en los convenios celebrados con anterioridad a la fecha de su vigencia.
+Artículo Transitorio. El Director Nacional del Servicio Nacional de Menores podrá convenir la incorporación de la modalidad de término a que se refiere el artículo cuarenta y uno en los convenios celebrados con anterioridad a la fecha de su vigencia.
