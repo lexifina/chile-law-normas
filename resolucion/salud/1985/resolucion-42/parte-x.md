@@ -5,12 +5,28 @@ b) A continuación se dejará un espacio para identificar al paciente: nombres y
 c) Cuerpo de la receta donde aparece la prescripción.
 d) Espacio para la firma del médico cirujano.
 e) Toda receta deberá contener, en forma clara y visible a continuación de la firma del médico cirujano, la identificación de la imprenta donde se confeccionaron dichas recetas, indicándose su nombre, RUT, domicilio, teléfono y ciudad.
-1.B.- Receta Cheque:
+1.B.- Receta médica retenida extendida por profesionales habilitados en establecimientos asistenciales públicos y privados, para ser despachada en farmacias comerciales.
+a) En la parte superior izquierda de la receta, deberá contener impreso el nombre del establecimiento, Municipalidad a la que pertenece, en el caso de establecimientos municipalizados, y Servicio de Salud en cuyo territorio esté ubicado.
+b) A continuación se dejará un espacio para identificar al paciente:
+- nombres y apellidos.
+- edad.
+- número de cédula de identidad; si es menor de edad deberá consignarse dicho antecedente de su representante legal.
+- domicilio y ciudad.
+c) Cuerpo de la receta donde aparece la prescripción que señalará:
+- nombre genérico de la benzodiazepina.
+- forma farmacéutica y dosis de presentación.
+- período que comprende el tratamiento.
+- total de unidades a despachar.
+- fecha de emisión.
+d) Nombres y apellidos del médico cirujano que suscribe la receta y cédula de identidad consignados manual y personalmente.
+e) Espacio para la firma del médico cirujano que suscribe la receta.
+1.C.- Receta Cheque:
 a) La Receta Cheque se imprimirá en el papel químico autocopiativo, en la casa de Moneda de Chile.
 b) Su tamaño será de 113 x 287 mm.
 c) Contará de 3 cuerpos:
 c)1. Talón.
-c)2. Uso exclusivo del médico cirujano, y c)2. Uso exclusivo del Director Técnico de la farmacia.
+c)2. Uso exclusivo del médico cirujano, y
+c)2. Uso exclusivo del Director Técnico de la farmacia.
 d) Se emitirá en original y copia.
 e) El Talón contendrá la siguiente información:
 Fecha:
@@ -38,8 +54,7 @@ Ciudad:
 Cédula de identidad:
 Fecha de emisión:
 Firma:
-g) El cuerpo de uso exclusivo del Director Técnico,
-contendrá la siguiente información.
+g) El cuerpo de uso exclusivo del Director Técnico, contendrá la siguiente información.
 Serie y número de la receta cheque:
 Nombres y apellidos del adquirente:
 Domicilio:
