@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la Casa de don Domingo Faustino Sarmiento, ubicado en calle Pedro Aguirre Cerda, sector Pocuro, comuna de Calle Larga, Provincia de Los Andes, V Región de Valparaíso.
