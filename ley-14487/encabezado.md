@@ -1,0 +1,3 @@
+ACLARA LA LEY N.o 13,201, DE 8 DE NOVIEMBRE DE 1958, QUE ABONO TIEMPO DE SERVICIOS, PARA TODOS LOS EFECTOS LEGALES, A DON CARLOS CASTILLO VIDELA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
