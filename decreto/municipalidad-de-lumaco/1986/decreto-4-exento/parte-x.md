@@ -1,0 +1,1 @@
+1.- Prorrógase por todo el año 1986, la vigencia de Ordenanzas N° 01 / 85 de 05 de Agosto de 1985 y Ordenanza N° 02/85 de 03 de Octubre de 1985, publicadas en el Diario Oficial del día 05 de Agosto y 17 de Octubre de 1985, respectivamente.
