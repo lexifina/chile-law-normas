@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a todas las Direcciones Municipales. Cúmplase y hecho, archívese.- Pedro Sabat Pietracaprina, Alcalde.- Miguel Angel Ponce de León González, Secretario Municipal.
