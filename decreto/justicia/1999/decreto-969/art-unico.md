@@ -1,0 +1,1 @@
+Artículo único.- ''Prorrógase hasta el 31 de enero del 2000, el plazo de vigencia de las cédulas de identidad para chilenos que hayan caducado o caduquen, entre el 1 de enero de 1990 y el 30 de enero del 2000 ambas fechas inclusive.
