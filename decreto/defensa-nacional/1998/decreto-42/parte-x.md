@@ -1,0 +1,2 @@
+1.- Acéptase con fecha 27 de julio de 1998 la renuncia al cargo de Director General de la Defensa Civil de Chile, presentada por don Mario Sergio Alvarez Ramírez, RUN Nº 3.319.946-5.
+2.- Desígnase a contar de la misma fecha Director General de la Defensa Civil de Chile, en calidad de suplente, sin perjuicio de sus actuales funciones en el Ministerio de Defensa Nacional, al abogado don Pablo Enrique Savagnac Pérez, RUN Nº 4.946.431-2, quien asumirá este cargo por razones de servicio, a contar del 27 de julio de 1998 y hasta el 9 de octubre de 1998.
