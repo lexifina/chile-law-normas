@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese permiso al Mayor don Washington Montero i a los Capitanes don Pedro Vignola i don Manuel Aguirre para que puedan prestar sus servicios, hasta por el término de tres años, a las órdenes del Gobierno de Colombia, conservando sus empleos i antigüedades en el Ejército de Chile.
