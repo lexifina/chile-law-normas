@@ -1,0 +1,1 @@
+Artículo 3º: La Oficina de Relaciones Públicas de la Municipalidad de Chonchi, deberá efectuar la difusión de esta ordenanza, en aquellos medios de comunicación que sean más pertinentes y de mayor cobertura dentro de la comuna, con al menos una periodicidad de una semana durante un mes, desde la fecha de publicación de la presente.
