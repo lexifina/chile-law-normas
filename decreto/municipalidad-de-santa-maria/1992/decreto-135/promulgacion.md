@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase la presente Ordenanza a los correspondientes Departamentos Municipales, publíquese en el Diario Oficial en el mes de Junio de 1992 e infórmese al Sr. Intendente Regional Vta. Región y Archívese.- Víctor Hadad Chef, Alcalde.- Héctor H. Pérez Saa , Secretario Municipal.
+Anótese, comuníquese y regístrese.- Víctor Hadad Chef, Alcalde.- Héctor H. Pérez Saa Secretario Municipal.
