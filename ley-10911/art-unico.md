@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios del señor Samuel Rivera Ruiz, 9 meses y 20 días que sirvió como Inspector ad-honórem, en el Internado Nacional Barros Arana, en el período comprendido entre el 11 de Marzo y el 31 de Diciembre de 1925.
