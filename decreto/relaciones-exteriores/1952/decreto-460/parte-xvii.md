@@ -1,0 +1,2 @@
+Artículo XVII
+A fin de permitir el desarrollo del intercambio entre ambos países, aún cuando la posición de este intercambio sea de desequilibrio, el Banco Central de Chile y el Banco del Brasil, dentro de sus facultades legales, se otorgarán créditos sin intereses y cuyas modalidades serán determinadas en el futuro, directamente entre ambos Bancos, sin perjuicio de los créditos actualmente concedidos.
