@@ -1,0 +1,2 @@
+Anótese y publíquese.- Carlos Cruz Lorenzen, Ministro de Obras Públicas.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Aliro Verdugo Lay, Subsecretario de Obras Públicas Subrogante.
