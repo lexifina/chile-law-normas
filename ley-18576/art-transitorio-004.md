@@ -1,0 +1,1 @@
+Artículo 4°.- El cambio de procedimiento que se establece en el artículo 21 del decreto ley N° 1.097, de 1975, sólo regirá para las reclamaciones que se establecen con posterioridad a la publicación de esta ley.
