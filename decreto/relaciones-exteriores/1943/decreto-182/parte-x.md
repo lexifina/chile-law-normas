@@ -1,0 +1,3 @@
+Decláranse suspendidas, a contar desde esta fecha, las relaciones diplomáticas y consulares del Gobierno de la República con los Gobiernos de Alemania, Italia y Japón.
+El Ministerio de Relaciones Exteriores tomará las medidas y disposiciones consiguientes a la indicada ruptura de relaciones.
+El Ministerio del Interior, de acuerdo con el Ministerio de Relaciones Exteriores, dictará las providencias que requiera el debido resguardo de las personas y propiedades de los agentes diplomáticos y cónsules de los mencionados países extranjeros y de sus nacionales que no contraríen los propósitos que se han tenido en cuenta al resolver la suspensión de las relaciones diplomáticas con los mismos países.
