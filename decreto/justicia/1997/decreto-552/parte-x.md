@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Mecánica Computacional", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 2 de septiembre de 1996 y 26 de mayo de 1997, ambas otorgadas en la Notaría Pública de Concepción, de don Jorge Christoph Stange.
