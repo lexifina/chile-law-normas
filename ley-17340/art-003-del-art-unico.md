@@ -1,0 +1,1 @@
+Artículo 3°.- El Colegio de Químico-Farmacéuticos de Chile tiene por objetivo el perfeccionamiento y la protección económica y social de los colegiados y la supervigilancia del ejercicio de las profesiones de Farmacéuticos, Químico-Farmacéutico y de Bioquímico.
