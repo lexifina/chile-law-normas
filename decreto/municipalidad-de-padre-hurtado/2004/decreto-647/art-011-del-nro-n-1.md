@@ -1,0 +1,1 @@
+Artículo 11º: En lo no previsto en la presente Ordenanza regirá lo dispuesto en la ley 19.862 y su Reglamento y los Reglamentos que la Subsecretaría de Desarrollo Regional y el Ministerio de Hacienda dicten sobre la materia, los que en caso de contradicción primarán sobre ésta.
