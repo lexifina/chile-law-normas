@@ -1,6 +1,6 @@
 # Decreto 106 de 1997, Ministerio de Economía: OFICIALIZA NOMINACION DE MIEMBROS QUE INDICA DEL CONSEJO ZONAL DE PESCA DE LAS X Y XI REGIONES Y DEJA SIN EFECTO DECRETOS QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=70357&idVersion=1997-04-05>
-- Date: 1997-04-05 (LeyChile (BCN), versión «Texto Original» vigente desde el 5 de abril de 1997 (1997-04-05); publicada en el Diario Oficial el 5 de abril de 1997, promulgada el 7 de marzo de 1997)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=70357&idVersion=1998-08-20>
+- Date: 1998-08-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de agosto de 1998 (1998-08-20))
 - Text layer: html
 - Units: 4
