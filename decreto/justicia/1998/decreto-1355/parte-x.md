@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Centro de Educación y Capacitación de la Universidad Católica del Norte'', la cual podrá usar indistintamente la sigla ''Ceduc-UCN'', con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+3.- Aprúebanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de julio y 7 de diciembre de 1998, otorgadas ante el Notario Público de Antofagasta, don Luis Horacio Chávez Zambrano.
