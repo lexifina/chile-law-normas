@@ -1,0 +1,6 @@
+FIJA PROCEDIMIENTO PARA EFECTOS DEL DESCUENTO PREVISTO EN EL ARTICULO 43 BIS DE LA LEY GENERAL DE PESCA Y ACUICULTURA
+Núm. 47.- Santiago, 29 de enero de 2004.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822, Nº 19.849 y Nº19.880.
+Considerando:
+Que el artículo 43 bis de la Ley General de Pesca y Acuicultura, incorporado por el artículo 2º Nº 4 de la ley Nº 19.849, dispone que del monto de la patente única pesquera que deban pagar los titulares de autorizaciones de pesca en unidades de pesquería administradas con límite máximo de captura, sea que efectúen o no la actividad conforme a la excepción establecida en el artículo 8º de la ley Nº 19.713, y los titulares de certificados otorgados en conformidad al artículo 9 de la ley Nº 19.713, se descontará el 33% del valor que cada armador deba pagar por la certificación de capturas establecidas en el artículo 10 de la ley antes mencionada.
+Que para estos efectos es necesario regular la forma y condiciones de aplicar el descuento antes señalado,
+Decreto:
