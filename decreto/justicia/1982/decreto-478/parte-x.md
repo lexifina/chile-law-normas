@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Mutual Equipo Movimiento de Tierra", con domicilio en la provincia de El Loa, II Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 11 de Noviembre de 1980 y 30 de Abril de 1982, otorgadas ante los Notarios Públicos de El Loa (Calama), don León González Castro y don Jorge Acuña Pérez, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
