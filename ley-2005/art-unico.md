@@ -1,0 +1,1 @@
+Artículo único. Los terrenos magallánicos que estuvieren dados en arrendamiento o en uso temporal, no podrán ser enajenados sino año i medio ántes de la fecha en que debe espirar el plazo de los respectivos contratos.
