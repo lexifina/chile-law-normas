@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la resolución A.400 (X) sobre enmiendas a la convención constitutiva de la Organización Consultiva Marítima Intergubernamental, aprobada en Londres, el 17 de Noviembre de 1977, por la Asamblea de dicha Organización, durante su décimo período ordinario de sesiones.
