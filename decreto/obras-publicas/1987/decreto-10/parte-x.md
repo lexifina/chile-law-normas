@@ -1,0 +1,2 @@
+1.- Traspásase a título gratuito a la Empresa Metropolitana de Obras Sanitarias los derechos de agua consistentes en 3 regadores del Canal San Carlos de la Sociedad Canal del Maipo e inscritos a nombre del Fisco en el Registro de Propiedad de Aguas fs. 423 No. 467 de 1986 en el Conservador de Bienes Raíces de Puente Alto.
+2.- El Conservador de Bienes Raíces de Puente Alto procederá a efectuar la correspondiente inscripción de dominio con el solo mérito de una copia autorizada de este decreto.

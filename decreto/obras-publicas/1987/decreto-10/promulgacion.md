@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Díaz Araneda, Teniente Coronel, Ministro de Obras Públicas subrogante.- Hernán Büchi Buc, Ministro de Hacienda.- Jorge Calderón Figueroa, Ministro de Bienes Nacionales subrogante.
+Lo que transcribo a Ud., para su conocimiento.- Saluda Atte. a Ud.- Osvaldo Muñoz Ruiz Tagle, Secretario General subrogante.
