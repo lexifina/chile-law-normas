@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO AERONAUTICO DE "OPERACIONES AEREAS" (DAR-6)
+Núm. 52.- Santiago, 15 de abril de 2002.- Vistos: la facultad que me confiere el artículo 32 Nº8 de la Constitución Política de la República; lo dispuesto en el artículo 3º letra t) de la ley 16.752; el artículo 37 del Convenio de Aviación Civil Internacional; y Considerando: la necesidad de establecer normas sobre operación de los servicios de transporte aéreo, aviación general y dictar normas para efectuar trabajos aéreos; las normas y métodos recomendados por la Organización de Aviación Civil Internacional; y lo propuesto por la Dirección General de Aeronáutica Civil mediante oficio ordinario Nº05/0/1347/5935 de 27.Nov.2001,
+D e c r e t o:
