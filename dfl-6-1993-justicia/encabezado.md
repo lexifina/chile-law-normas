@@ -1,0 +1,3 @@
+INTRODUCE CAMBIOS DE REDACCION A LOS ARTICULOS QUE SEÑALA DEL CODIGO DE PROCEDIMIENTO PENAL
+Santiago, 16 de Diciembre de 1992.- Hoy se decretó lo que sigue:
+D.F.L. Núm. 6.- Vistos: La facultad que me confiere el inciso segundo del artículo 9° de la Ley N° 19.047, agregado por la Ley N° 19.114, y modificado por la Ley N° 19.158, en orden a introducir, en los textos legales que corresponda, los cambios de redacción que sean necesarios para mantener la correlación lógica y gramatical de las frases correspondientes, sin alterar el sentido y alcance de las disposiciones respectivas, vengo en dictar el siguiente, Decreto con fuerza de ley:
