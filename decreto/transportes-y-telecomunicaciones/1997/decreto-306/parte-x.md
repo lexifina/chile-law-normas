@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar del 18 de agosto de 1997, a doña Juanita Cecilia Gana Quiroz, R.U.N.: 6.878.862-5, en el cargo de Subsecretaria de Telecomunicaciones, quien por razones impostergables de buen servicio asumirá de inmediato sus funciones.
