@@ -1,0 +1,1 @@
+Artículo transitorio.- Las comisiones de servicio a que se refiere el artículo único de este decreto ley y que están aún vigentes, continuarán desempeñándose, aun expirado el plazo de su vigencia, salvo que las necesidades de las Instituciones hicieren necesario ponerle fin o el reemplazo de quienes las cumplen.-
