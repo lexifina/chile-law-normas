@@ -1,0 +1,1 @@
+Art. 92. Los empleados que gozaren actualmente de una renta mayor que la fijada por esta lei, continuarán gozando de ella hasta enterar la que les corresponda por su categoría, segun las disposiciones anteriores.

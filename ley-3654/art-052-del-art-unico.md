@@ -1,0 +1,1 @@
+Art. 52. El primer nombramiento de una persona que no sea normalista solo se espedirá por el término de dos años y no se confirmará en propiedad si el nombrado no rinde satisfactoriamente un nuevo exámen de competencia.
