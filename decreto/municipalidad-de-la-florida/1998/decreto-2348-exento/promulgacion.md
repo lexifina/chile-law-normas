@@ -1,0 +1,1 @@
+Anótese, comuníquese, remítase copia a la Intendencia de la Región Metropolitana, publíquese en el Diario Oficial y hecho, archívese.- Dina Castillo González, Alcaldesa Subrogante.- Luis Meneses Villena, Secretario Municipal Subrogante.
