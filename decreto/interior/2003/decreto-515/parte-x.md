@@ -1,0 +1,1 @@
+1.- Facúltase a doña María Patricia Fernández González, RUT 8.253.298-6, hija de los beneficiarios, para cobrar la Pensión de Gracia de don Eduardo Gilberto Fernández Leiton, RUT 2.627.839-2 y doña Julia Ester González Morales, RUT 3.585.181-K.
