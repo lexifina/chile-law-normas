@@ -1,0 +1,1 @@
+Desígnase, a contar desde esta fecha, y por el período de tres años, a don Jorge Enrique Precht Pizarro, RUT. Nº 4.437.912-0, en el cargo de Consejero de la H. Junta General de Aduanas, de libre elección del Presidente de la República, en reemplazo de don Oscar Edmundo Escobar Orellana.
