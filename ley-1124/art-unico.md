@@ -1,0 +1,1 @@
+Artículo único.- Declárase de abono al ex- sarjento-mayor don Francisco J. Herreros, para los efectos de su retiro, cinco años nueve meses i once dias que sirvió como oficial ausiliar en la Tesorería Jeneral de Santiago.
