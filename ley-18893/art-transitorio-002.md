@@ -1,0 +1,1 @@
+Artículo 2.°- Las organizaciones comunitarias regidas por esta ley, existentes a la fecha de su publicación, deberán adecuar sus estatutos a este cuerpo legal en la primera reforma que efectúen a los mismos o, a más tardar, dentro del plazo de seis meses, contado desde la vigencia de esta ley.
