@@ -1,0 +1,3 @@
+AUTORIZA LA RENEGOCIACION DE CREDITOS EXTERNOS QUE INDICA Y ESTABLECE LA GARANTIA DEL ESTADO EN LA REPROGRAMACION DE LA DEUDA EXTERNA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
