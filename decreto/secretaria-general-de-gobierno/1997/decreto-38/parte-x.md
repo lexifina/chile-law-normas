@@ -1,0 +1,1 @@
+Nómbrase, a contar del 01 de julio de 1997, a don Claudio Humberto Huepe García, Rut.: 3.950.431-6, en el cargo de Subsecretario General de Gobierno quien, por razones de buen servicio, deberá asumir funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
