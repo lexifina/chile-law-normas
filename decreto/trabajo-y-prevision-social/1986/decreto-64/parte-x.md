@@ -1,0 +1,9 @@
+N°de
+Decreto Fecha Materia Localidad
+64 14.03.86 Desígnase liquidadora de los bienes Viña
+del ex-Sindicato Profesional de del Mar
+Empleados Particulares de la Industria
+Hotelera de Viña del Mar, a doña Angela
+Blanca Vergara, dependiente de la
+Inspección Comunal del Trabajo de Viña
+del Mar.
