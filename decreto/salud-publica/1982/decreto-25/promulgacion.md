@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, publíquese e insértese en la recopilación oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Roberto Verdugo Gormaz, Ministro de Economía, Fomento y Reconstrucción subrogante.- Hernán Rivera Calderón, Contralmirante, Ministro de Salud.
+Lo que transcrito a Ud. para su conocimiento.- Saluda a Ud.- Dr. Augusto Schuster Cortés, Subsecretario de Salud subrogante.
