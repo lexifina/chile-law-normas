@@ -1,0 +1,7 @@
+MODIFICA LIMITES DEL PARQUE NACIONAL "RAPA NUI", UBICADO EN LA ISLA DE PASCUA
+Núm. 781.- Santiago, 21 de Diciembre de 1983.- Vistos: Estos antecedentes; lo informado por la División de Bienes Nacionales, por la Asesoría Ecológica del Ministerio de Bienes Nacionales y por el Ministerio de Agricultura, en oficios adjuntos, todos de 1983; el DS. N° 148, de 18 de Marzo de 1966, modificado por los D.S. N°s. 285, de 3 de Junio de 1966; 520, de 25 de Octubre de 1968 y 213, de 21 de Julio de 1976, todos del Ministerio de Agricultura;
+Considerando:
+Que es necesario modificar los deslindes de los sectores del Parque Nacional "Rapa Nui", a fin de excluir terrenos asignados a parceleros y explotados desde hace muchos años, que no reúnen los requisitos mínimos para ser mantenidos bajo la categoría de manejo señalada.
+Que la modificación contempla también la posible expansión futura de la población, de modo de evitar la repetición de situaciones que por el presente acto se trata de solucionar;
+Que la presente modificación en nada afecta a las características de la unidad, en lo que se refiere a los aspectos ecológicos y culturales que motivaron su creación y mantención, facilitando en cambio la administración y manejo del Parque Nacional al excluir terrenos alterados, con problemas de dominio y bajo explotación, y en virtud de lo dispuesto en el artículo 21º del D.L N° 1.939, de 1977.
+Decreto:
