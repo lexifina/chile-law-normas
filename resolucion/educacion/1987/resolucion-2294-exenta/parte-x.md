@@ -1,0 +1,1 @@
+Por resolución exenta No. 2.294 de fecha 09 de Octubre de 1987, del Subsecretario de Educación Pública, se aprobaron las modificaciones introducidas a los programas de estudios del Centro de Formación Técnica Pitágoras, de la carrera y título técnico que se indica: Carrera: Programación de Computadores Titulo: Programador de Computadores.
