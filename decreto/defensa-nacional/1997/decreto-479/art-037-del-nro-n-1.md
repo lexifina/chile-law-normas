@@ -1,0 +1,1 @@
+Artículo 37º.- Los legados, herencias, donaciones y cualquier otro beneficio que se instituya u otorgue a cualquier ente, organismo, comité, o filial de la Cruz Roja Chilena, cualquiera que fuere la denominación o lugar que se utilizare, se entenderá hecha en favor de la Cruz Roja Chilena.
