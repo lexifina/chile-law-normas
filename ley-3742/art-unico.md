@@ -1,0 +1,1 @@
+"Artículo único.- Auméntase, por gracia, a cuarenta pesos mensuales, la pension de montepío de que disfruta actualmente doña Elvira Valdes, viuda del capitan de Ejército, don José Agustin Espinosa, debiendo rejir el aumento desde la fecha de la promulgacion de esta lei".
