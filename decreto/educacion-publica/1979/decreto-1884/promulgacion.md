@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación de Leyes y Reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Gonzalo Vial correa, Ministro de Educación Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- J. Agustín Soto Miranda, Coronel de Ejército, Subsecretario de Educación Pública subrogante.
