@@ -1,1 +1,0 @@
-Artículo 2º: El horario de funcionamiento de los establecimientos de expendio de bebidas alcohólicas señalado en el artículo 3º de la presente ordenanza, se prorrogará en el período estival comprendido entre el 1º de diciembre y 28 de febrero hasta la 05:00 A.M.
