@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Intendente Regional.- Publíquese en el Diario Oficial de la República, transcribase a las unidades municipales, a quienes corresponda y archívese.- Patricio Ponce Alvarez, Alcalde (S).- Armando Vera Rodríguez, Secretario Municipal.
