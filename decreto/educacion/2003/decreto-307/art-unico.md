@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto supremo de Educación Nº 637 de 1990, en el sentido de reemplazar en su artículo 2º la expresión "Secretarios Regionales Ministeriales de Educación" por "Jefes de los Departamentos Provinciales de Educación".
