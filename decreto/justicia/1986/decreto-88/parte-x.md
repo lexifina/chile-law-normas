@@ -1,0 +1,4 @@
+1° Acéptase, a contar desde el 01 de octubre de 1986, la renuncia voluntaria del señor Alejandro Muñoz Briceño, al cargo de Secretario Regional Ministerial de Minería de la IV Región.
+2° Desígnase a contar desde el 16 de octubre de 1986, a don Roberto Contreras Santander, RUT. Nº 3.541.704-4, para desempeñar el cargo de Secretario Regional Ministerial de Minería de la IV Región, Grado 5° de la Escala Unica de Sueldos, en la Secretaría y Administración General del Ministerio de Minería, con sede en la ciudad de La Serena.
+3° Impútase el gasto que demande la presente designación al subtítulo 21, Item 01, asignación 001 del Presupuesto Corriente en Moneda Nacional de la Secretaría y Administración General del Ministerio de Minería.
+4° El funcionario antes individualizado deberá rendir fianza por el cumplimiento de sus funciones.
