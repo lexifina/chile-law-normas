@@ -1,0 +1,3 @@
+Y por cuanto dicho Protocolo Adicional ha sido ratificado por mí, previa aprobación del Congreso Nacional, y los instrumentos de ratificación canjeados en Santiago el 3 de Octubre de 1940.
+Por tanto, y en uso de la facultad que me confiere el N.o 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como Ley de la República, publicándose copia autorizada de dicho Protocolo en el Diario Oficial.
+Dado en la sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago, a siete días del mes de Octubre de mil novecientos cuarenta.- PEDRO AGUIRRE CERDA.- Marcial Mora M.
