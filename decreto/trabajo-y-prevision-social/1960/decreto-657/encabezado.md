@@ -1,0 +1,4 @@
+APRUEBA EL REGLAMENTO SOBRE LA CUOTA AL CONTADO QUE PAGARAN LOS COMPRADORES DE LAS VIVIENDAS, OFICINAS Y LOCALES COMERCIALES DE PROPIEDAD DE LAS INSTITUCIONES DE PREVISION INDICADAS EN D.F.L. N.o 39, DE 1959
+Núm. 657.- Santiago, 9 de Agosto de 1960.- Vistos: lo dispuesto en los artículos 14.o, 18.o, 18.o bis, 23, 24, 29 y 30 del DFL. N.o 39, de 1959, modificado por el DFL. N.o 201, de 1960, y en uso de las facultades que me confiere el N.o 2 del artículo 72 de la Constitución Política del Estado,
+Decreto:
+Apruébase el siguiente reglamento sobre la cuota al contado que pagarán los compradores de las viviendas, oficinas y locales comerciales de propiedad de las Instituciones de Previsión indicadas en el artículo 2.o, inciso primero, y en el Título III del DFL N.o 39, de 1959, modificado por el DFL. N.o 201, de 1960:
