@@ -1,0 +1,4 @@
+FIJA EL PROCEDIMIENTO Y ESTABLECE REQUISITOS MINIMOS QUE DEBEN CONTENER LAS PRESENTACIONES QUE SE SOMETAN AL CONOCIMIENTO DE LA COMISION ADMINISTRADORA DEL TRATADO SOBRE INTEGRACION Y COMPLEMENTACION MINERA Y SU PROTOCOLO COMPLEMENTARIO ENTRE LA REPUBLICA DE CHILE Y LA REPUBLICA ARGENTINA
+Núm. O-4/2002.- La Comisión Administradora, en cumplimiento de sus funciones y con el objeto de implementar los mecanismos para la ejecución del Tratado sobre Integración y Complementación Minera entre la República de Chile y la República Argentina, suscrito el 29 de diciembre de 1997, en adelante el Tratado Minero, según lo dispuesto en el literal a) del artículo 18, y teniendo presente la necesidad de actuar con la debida publicidad y eficacia, poniendo en conocimiento del público en general, los contenidos y los documentos que deberán acompañarse a las presentaciones que se sometan a su consideración:
+R e s u e l v e:
+Aprobar el siguiente procedimiento:
