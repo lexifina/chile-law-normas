@@ -27,21 +27,28 @@ Puntiagudo-Villarrica-Avda. Villa
 Olímpica-Diego de Almagro Poniente-Diego
 de Almagro Norte-Avda. Pdte. Ibáñez-Diego
 Portales-Crucero hasta Los Sauces.
-- Bellavista Techo
-para Todos Avda. Pdte. Ibáñez-Cardonal-Las Quemas-
-Neptuno, retornando por Las Quemas a Ruta
-5-Ruta 5-Calle 4 El Teniente-Andacollo-
-Las Hilanderas-Los Artesanos-Ganadera
-Aysén-Maestranza Cernoch-Polpaico-Ruta 5-
-Avda. Petorca hasta Avda. Pdte. Ibáñez.
+- Bellavista
+Techo
+para Todos Avda. Presidente Ibáñez en su cruce con
+Avda. Pdte. Salvador Allende - Avda Pdte.
+Ibáñez - Cardonal - Avda. Nueva Pacífico
+- Diego de Almagro - Calle 3 - Avda.
+Vicuña Mackenna - Calle 2, su
+prolongación hasta Ruta 5 - Ruta 5 -
+Ruta 226 - Neptuno - Pasaje Nuevo -
+Mercurio - Ruta 226 - Ruta 5 - El
+Teniente - Andacollo - Polpaico - Ruta 5
+- Avda. Pdte. Salvador Allende, hasta
+Avda. Pdte. Ibáñez.
 - Libertad Sargento Silva-Caleta Norte-Tortén-Ruta
 5-Avda. Las Industrias-Avda. P. Ibáñez,
 hasta Sargento Silva.
 - Antihual Chacayal-Cuyén-Avda. Monseñor Munita-
 Calle Norte-Curepto-Avda. Monseñor
 Munita-Carén-Icalma hasta Chacayal.
-- La Paloma-Sol de
-Oriente Avda. Monseñor Munita-Calle Norte-Volcán
+- La
+Paloma-Sol
+de Oriente Avda. Monseñor Munita-Calle Norte-Volcán
 Tacora-Volcán Puntiagudo hasta Avda.
 Monseñor Munita.
 - Antuhue Avda. Pdte. Ibáñez-Artemio Mancilla-
@@ -49,7 +56,8 @@ Galvarino Vera-Avda. Pdte. Ibáñez-
 Lautaro-Pedro Aguirre Cerda-Llanquihue-
 Lautaro-Las Higueras-Los Eucaliptus-
 Ejército hasta Avda. Pdte. Ibáñez.
-- Pichi Pelluco Bilbao-Buin-Palena-Regimiento-Camino
+- Pichi
+Pelluco Bilbao-Buin-Palena-Regimiento-Camino
 Chamiza-Pasaje Chamiza, proyección de su
 eje central hasta calle Lago
 Panguipulli-Lago Panguipulli-Lago Tagüa
@@ -58,16 +66,17 @@ Aguirre Cerda-Teniente Merino-Serrano-
 Egaña hasta Bilbao.
 d) Ciudad de La Unión:
 Areas Perímetros
-- Sur y Oriente Ribera río Llollelhue hasta límites
+- Sur y
+Oriente Ribera río Llollelhue hasta límites
 urbanos sur y oriente.
 - Norte Calle Lautaro y las prolongaciones de su
 eje central a límites urbanos oriente y
 poniente, hacia el norte.
 e) Ciudad de Puerto Varas:
 Areas Perímetros
-- Oriente Calle Itata y las prolongaciones de su eje
-central al límite urbano y ribera Lago
-Llanquihue, hacia el oriente.
+- Oriente Calle Itata y las prolongaciones de su
+eje central al límite urbano y ribera
+Lago Llanquihue, hacia el oriente.
 - Poniente Av. Gramados-Ruta 5 hasta límite urbano
 Norte-línea límite urbano norte hasta
 línea férrea-línea férrea hasta Av.
