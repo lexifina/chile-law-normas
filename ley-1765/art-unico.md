@@ -1,0 +1,1 @@
+Artículo único.- Concédese al conductor de trenes de primera clase, don Pedro Nolasco Valenzuela, empleado de los Ferrocarriles del Estado, derecho a jubilar con arreglo a la lei de 20 de agosto de 1857 i tomando por base el setenta i cinco por ciento del sueldo asignado a su empleo.
