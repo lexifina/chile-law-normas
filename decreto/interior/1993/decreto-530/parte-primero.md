@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por Gracia, a don Aquiles Vargas López y a don José Vargas López, una pensión equivalente a un ingreso mínimo mensual a cada uno, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
