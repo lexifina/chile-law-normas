@@ -3,7 +3,7 @@ Artículo 5.3.1. Atendiendo a los sistemas de construcción y a los materiales p
 Las estructuras metálicas deben protegerse convenientemente del fuego de modo de cumplir con la resistencia al fuego estipulada en la tabla del artículo 4.3.3.
 Los elementos metálicos con protección al fuego deberán cumplir los requerimientos señalados ateniéndose a lo estipulado en la norma NCh 935/1, o la que la reemplace.
 Las protecciones deben cubrir íntegramente toda la estructura, sin dejar lugares por donde el fuego pudiese atacarla.
-Se exceptúan de lo dispuesto anteriormente las construcciones de un piso, cualquiera sea su altura de piso a cielo, siempre que en las tablas de clasificación del artículo 4.3.4. correspondan al tipo (d) para un piso, de acuerdo a las característica del edificio.
+Se exceptúan de lo dispuesto anteriormente las edificaciones de un piso, cualquiera sea su altura de piso a cielo, clasificadas como de tipo d en las tablas del artículo 4.3.4., incluidos los casos en que parte de la edificación tenga dos pisos, siempre que ésta no supere el 10% de la superficie construida o un máximo de 50 m2.
 Los suelos se construirán con perfiles de acero o losas de hormigón armado y los muros se ligarán sólidamente a la estructura metálica de manera que se evite su destrucción en caso de sismos.
 2. Clase B.- Construcciones con estructura resistente de hormigón armado, incluidas aquellas en que la armadura es de hierro en perfiles.
 Los suelos se construirán con losas de hormigón armado y los muros se ligarán sólidamente a la estructura soportante, de manera que se evite su destrucción en caso de temblores.
