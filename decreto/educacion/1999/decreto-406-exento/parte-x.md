@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación Nº 406 de 29 de noviembre de 1999, se ha complementado el decreto supremo exento de Educación Nº 204 de 1995, que aprobó plan y programas de estudio al Liceo ''Juan Gómez Millas'', de la comuna de El Bosque, de Santiago.
