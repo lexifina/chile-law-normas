@@ -1,0 +1,1 @@
+Artículo único.- En atención a los importantes servicios prestados al pais por el jeneral de brigada, don Marcial Pinto Agüero, concédese a su hermana, doña Clotilde Pinto Agüero viuda de Molina, la pension anual de mil ciento noventa pesos, que disfrutará con arreglo a la lei jeneral de montepío militar.
