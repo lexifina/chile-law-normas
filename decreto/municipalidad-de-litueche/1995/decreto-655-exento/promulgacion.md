@@ -1,0 +1,1 @@
+Anótese, comuníquese al Director del Servicio de Impuestos Internos, publíquese en el Diario Oficial de la República y archívese.- Armando Echeverría Pino, Alcalde.- Juan Arellano Olguín, Secretario Municipal.
