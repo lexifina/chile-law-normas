@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente IX Región de La Araucanía, publíquese en el Diario Oficial de la República de Chile y transcríbase, para conocimiento público.- Benedicto Sepúlveda Troncoso, Alcalde.- Víctor Manuel Arroyo Novoa, Secretario.
