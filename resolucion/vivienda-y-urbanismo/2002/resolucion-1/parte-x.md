@@ -1,0 +1,2 @@
+1º.- Prorrógase nuevamente por un plazo de 3 meses a contar del 16 de enero del 2002 hasta el 16 de abril de 2002, inclusive, la postergación de los permisos de construcción de playas de estacionamiento en los sectores individualizados en el Vistos a) de la presente resolución.
+2º.- La presente resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación de la comuna.
