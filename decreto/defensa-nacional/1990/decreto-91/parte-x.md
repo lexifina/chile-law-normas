@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de marzo de 1990, la renuncia al cargo de Subsecretario de Carabineros en el Ministerio de Defensa Nacional, presentada por el Coronel del Escalafón de Orden y Seguridad de Carabineros señor Moore Barrera, Miguel Enrique (RUN. No. 4.512.3847) a que se refiere el Decreto Supremo (C) No. 112, de 15 de marzo de 1989, del Ministerio de Defensa Nacional.
