@@ -1,0 +1,14 @@
+AUTORIZA PLAN DE ESTUDIOS DE LOS CURSOS DE LA FUNDACION DEPARTAMENTO UNIVERSITARIO OBRERO CAMPESINO DE LA UNIVERSIDAD CATOLICA DE CHILE
+Núm. 205.- Santiago, 31 de Marzo de 1976.- Considerando:
+- Que es propósito del Supremo Gobierno tender a una desestatización gradual de la gestión educativa directa, delegando esta labor en organismos Intermedios privados debidamente calificados para ello.
+- Que la Fundación Departamento Universitario Obrero y Campesino (DUOC), de la Universidad Católica de Chile es una organización con Personalidad Jurídica de derecho privado, otorgado por decreto supremo N° 1.382, de fecha 30 de Octubre de 1974, del Ministerio de Justicia, destinado a programar labores educacionales orientadas a la formación técnica no universitaria y sub-técnica, a desarrollar actividades de capacitación, perfeccionamiento y extensión tendientes al desarrollo social y a la Integración activa y creadora de los adultos, al servicio de los intereses del país.
+- Que de acuerdo a sus estatutos, los planes de trabajo de la Fundación DUOC se diseñan dentro del marco de las políticas trazadas por el Consejo Superior de la Universidad Católica de Chile, motivo por el cual la presidencia del Consejo de dicha Fundación corresponde desempeñarla al Rector de esa casa de estudios.
+- Que la Fundación DUOC mantiene cursos de Enseñanza Básica de Adultos que se rigen por las normas oficiales existentes sobre la materia.
+- Que imparte Enseñanza Media Científico-Humanista de Adultos, también sujeta a normas generales que rigen en el Sistema Educativo.
+Que, por otra parte, sostiene cursos de Enseñanza Industrial, diurnos de la modalidad Técnico-Profesional, para lo cual se rige por planes y programas oficiales de estudios.
+Que no obstante lo anterior, su labor distintiva es la de colaborar en el proceso de formación, capacitación y perfeccionamiento de mano de obra calificada, a través de planes y programas de estudios que son diferentes a los desarrollados por las establecimientos dependientes del Ministerio de Educación; además de efectuar labores de extensión destinadas a obtener un desarrollo social y cultural consecuentes con las metas de desarrollo económico.
+- Que es de conveniencia respaldar las labores educativas y de extensión que se acojan a lo dispuesto en los Planes Ministeriales del Supremo Gobierno, establecidos por decreto supremo N° 265, de 1975, del Ministerio del Interior.
+- Que, por lo tanto, es necesario aprobar los Planes Especiales de Estudio para la formación profesional que ofrece la Fundación Departamento Universitario Obrero y Campesino de la Universidad Católica de Chile (DUOC).
+Vistos:
+Lo dispuesto en el D. L. 527, de 1974; el D. S. 265, del Ministerio del Interior, de 28 de Febrero de 1975, y en el Art. N° 72, N° 2 de la Constitución Política del Estado,
+Decreto:
