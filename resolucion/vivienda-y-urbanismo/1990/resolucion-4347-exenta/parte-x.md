@@ -1,0 +1,1 @@
+Modifícase la resolución exenta No. 3.869, de este Ministerio, de 1990, en el sentido de agregar la siguiente expresión a lo señalado en la letra j) del número 4° de dicha resolución, eliminando previamente el punto con el que finaliza lo dispuesto en esa letra j): "o al 30 de Noviembre de 1990, indistintamente.".
