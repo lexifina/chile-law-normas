@@ -1,0 +1,3 @@
+Artículo 7.o Facúltase al Consejo del Servicio de Seguro Social para que, por una sola vez, otorgue consolidaciones de dividendos atrasados a aquellos imponentes cuyas operaciones no hayan sido escrituradas a la fecha de publicación del presente decreto en el "Diario Oficial", siempre que el atraso no sea imputable a la sola culpa del imponente.
+La facultad que establece el inciso anterior regirá sólo hasta el 31 de Diciembre de 1959.
+La consolidación a que se refiere este artículo consiste en la formación de una sola deuda hipotecaria que comprenda el préstamo original más el monto de los dividendos atrasados.

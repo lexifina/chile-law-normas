@@ -1,0 +1,1 @@
+Artículo 18.o El adquirente, durante la vigencia de la hipoteca a favor del Servicio de Seguro Social, no podrá hipotecar la propiedad sin el consentimiento del Servicio, el cual lo prestará sólo para los efectos de introducir mejoras en el inmueble, las que deberán efectuarse con intervención del Servicio, el cual aprobará previamente los planos y presupuestos de las obras.
