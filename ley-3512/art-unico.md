@@ -1,0 +1,1 @@
+Artículo único.- Concédese a la señora Rosa Muñoz vda. de Barahona, por una sola vez, la cantidad de ocho mil doscientos cincuenta pesos ($8,250), suma equivalente al sueldo anual de que disfrutaba su esposo don Clemente Barahona Vega, ex-taquígrafo primero de la Cámara de Diputados.
