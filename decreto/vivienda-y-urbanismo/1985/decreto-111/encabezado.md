@@ -1,0 +1,3 @@
+DISPONE SEGUNDO LLAMADO EXTRAORDINARIO A POSTULACION PARA DAMNIFICADOS PARA EL SISTEMA DE AHORRO Y FINANCIAMIENTO DE LA VIVIENDA
+No. 111.- Santiago, 17 de Julio de 1985.- Visto: El DS No. 74 (V. y U.), de 1984, y sus modificaciones, que reglamenta el otorgamiento de Subsidio Habitacional para el Sistema de Ahorro y Financiamiento de la Vivienda; la ley 16.282, cuyo texto refundido fue fijado por DS No. 104, de Interior, de 1977; el DS No. 279, de Interior de 1985, y sus modificaciones; el artículo 21 inciso cuarto de la Ley 16.391 y las facultades que me confiere el número 8° del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
