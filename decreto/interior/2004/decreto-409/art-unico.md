@@ -1,0 +1,1 @@
+Artículo único: Fíjese en 0,05 UTM el precio a cobrar por el cartel a que se refiere el artículo 40 de la ley Nº 19.925, sobre Expendio y Consumo de Bebidas Alcohólicas, a ser vendido por la respectiva municipalidad.
