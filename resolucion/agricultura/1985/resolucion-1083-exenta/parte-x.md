@@ -1,0 +1,1 @@
+1.- Habilítese el puerto de Coyhaique, en la XI Región, para recibir y despachar mercaderías extranjeras, destinadas a un tercer país, que pasen en tránsito por Chile. Para este efecto se entenderá que los lugares de ingreso y salida podrán ser Coyhaique Alto y/o el puerto de Chacabuco.
