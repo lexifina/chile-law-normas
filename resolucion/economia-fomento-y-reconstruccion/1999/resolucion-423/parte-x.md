@@ -1,0 +1,2 @@
+1.- Modifícase el numeral 2 de la resolución exenta Nº 59, de 1999, en el sentido de agregar el siguiente inciso:
+''El Servicio, a través de la Dirección Regional de Pesca de la X Región, informará con a lo menos 12 horas de anticipación, el día de apertura de la pesquería del recurso Merluza del Sur, correspondiente a cada período, en el área de pesca denominada Aguas Interiores de la X Región.''
