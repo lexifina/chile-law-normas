@@ -1,0 +1,1 @@
+Artículo primero: Apruébase balance general realizado por la Empresa Metropolitana de Obras Sanitarias, al 09 de junio de 1989, practicado en conformidad con el artículo 5° inciso 2° de la Ley 18.777.
