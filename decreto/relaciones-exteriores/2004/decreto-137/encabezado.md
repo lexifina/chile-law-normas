@@ -1,0 +1,7 @@
+PROMULGA LA CONVENCION SOBRE PROHIBICION O RESTRICCIONES DEL EMPLEO DE CIERTAS ARMAS CONVENCIONALES QUE PUEDAN CONSIDERARSE EXCESIVAMENTE NOCIVAS O DE EFECTOS INDISCRIMINADOS Y LOS PROTOCOLOS QUE SE INDICAN
+Núm. 137.- Santiago, 8 de junio de 2004.- Vistos: Los artículos 32, Nº 17, y 50), Nº 1), de la Constitución Política de la República.
+Considerando:
+Que con fecha 10 de octubre de 1980 se adoptaron en Ginebra, Suiza, la Convención sobre Prohibiciones o Restricciones del Empleo de ciertas Armas Convencionales que puedan considerarse excesivamente nocivas o de efectos indiscriminados y sus Protocolos Anexos: el Protocolo sobre fragmentos no localizables (Protocolo I); el Protocolo sobre prohibiciones o restricciones del empleo de minas, armas trampa y otros artefactos, según fue enmendado el 3 de mayo de 1996 (Protocolo II enmendado); el Protocolo sobre prohibiciones o restricciones del empleo de armas incendiarias (Protocolo III), y el Protocolo sobre armas láser cegadoras (Protocolo IV), adoptado el 13 de octubre de 1995.
+Que dicha Convención y sus Protocolos fueron aprobados por el Congreso Nacional, según consta en el oficio Nº 4.440, de 18 de julio de 2003, de la Honorable Cámara de Diputados.
+Que el Instrumento de Ratificación de la Convención y sus Protocolos se depositó ante el Secretario General de la Organización de las Naciones Unidas con fecha 15 de octubre de 2003 y entraron en vigor internacional para Chile el 15 de abril de 2004.
+Decreto:
