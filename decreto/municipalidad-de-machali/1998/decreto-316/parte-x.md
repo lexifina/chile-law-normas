@@ -1,0 +1,1 @@
+1.- Fíjase la Ordenanza sobre ''Conservación de las Vías Públicas, Parques y Jardines de la Comuna'', la que regirá a contar del 1º día del mes siguiente al de su publicación y por tiempo indefinido, la cual pasa a ser parte integrante del presente decreto alcaldicio.
