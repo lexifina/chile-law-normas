@@ -1,0 +1,2 @@
+Apruébase la reforma a los estatutos de la Administradora de Fondos de Pensiones Unión S.A., acordada en la Séptima Junta General Extraordinaria de Accionistas, celebrada el día 11 de agosto de 1997, que consta del acta reducida a escritura pública con fecha 4 de septiembre de 1997, ante el notario de Santiago, don Alvaro Bianchi Rosas.
+Cúmplase con lo dispuesto en el artículo 131 de la Ley Nº 18.046.-
