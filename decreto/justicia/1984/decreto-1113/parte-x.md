@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Infectología." con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 31 de Mayo y 21 de Noviembre de 1984, otorgadas ante los Notarios Públicas de Santiago don Ricardo San Martín Ahumada, suplente de don Víctor Manuel Correa Valenzuela y ante éste último, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decretó, deberá dar cumplimiento a las disposiciones del decretó ley N° 349, de 1974, y sus modificaciones.
