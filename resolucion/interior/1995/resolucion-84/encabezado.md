@@ -1,0 +1,3 @@
+AUTORIZA A CONGREGACION DE LOS PADRES ESCOLAPIOS, COLEGIO HISPANO AMERICANO, PARA REALIZAR RIFA Santiago, 4 de septiembre de 1995.- Esta Intendencia resolvió hoy lo que sigue:
+Núm. 84 exenta.- Vistos: estos antecedentes, lo solicitado por la Congregación de los Padres Escolapios, Colegio Hispano Americano, mediante presentación de agosto de 1995 y, teniendo presente lo dispuesto en el D.S. N° 955, de 1974, modificado por el D.S. N° 1.309 del mismo año, en relación al D.S. N° 969, de 1975, todos del Ministerio del Interior, y el art. 2° letra p) de la Ley N° 19.175 y resolución N° 55/92 de la Contraloría General de la República,
+Resuelvo:
