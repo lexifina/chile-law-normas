@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el artículo primero del Decreto No. 75 de este Ministerio, de 28 de Junio de 1988, en el sentido de que el permiso para ejecutar labores mineras que él concede, es a la Sociedad Guano Rojo S.A., representada por don Tomás Tuset Ros.
