@@ -1,0 +1,3 @@
+AMPLIA CREDITO CONCEDIDO A LA CONGREGACION SALESIANA DE PUNTA ARENAS PARA LA CONSTRUCCION DEL "CENTRO JUVENIL" DE ESA CIUDAD
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de ley:
