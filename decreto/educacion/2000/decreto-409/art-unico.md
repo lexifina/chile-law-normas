@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por un período de dos años, a contar del 11 de junio de 2000, el nombramiento del señor Ministro don Oscar Carrasco Acuña, como representante del Poder Judicial ante el Consejo de Calificación Cinematográfica.
