@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Amigos del Servicio de Pediatría del Hospital Regional de Antofagasta'' con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de noviembre de 1998 y 17 de junio de 1999, ambas otorgadas ante el Notario Público de Antofagasta, don Luis Horacio Chávez Zambrano.
