@@ -1,0 +1,6 @@
+Por Resolución No. 390 de 28 de Febrero de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza al Sindicato Trabajadores Independientes, Buzos Mariscadores de Lirquén, domiciliado en la ciudad de Lirquén para iniciar actividades de cultivo, donde podrá instalar y operar un establecimiento de cultivo de los recursos Cholga y Choro, en centro de cultivo en Puerto Lirquén, Bahía de Concepción, Comuna de Penco, Provincia de Concepción, VIII Región en un área de 120.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signada por el Servicio Nacional de Pesca con el Ordinal No. 2015 y Carta del Instituto Hidrográfico de la Armada No. 612.
+Vértice A Lat. 36° 41' 04,00" S Long. 72° 58' 43,00" W
+Vértice B Lat. 36° 42' 05,00" S Long. 72° 58' 35,00" W
+Vértice C Lat. 36° 41' 46,00" S Long. 72° 58' 31,00" W
+Vértice D Lat. 36° 41' 45,00" S Long. 72° 58' 39,00" W
+Los recursos cholga y choro provendrán de centros de cultivo autorizados y/o extracción de bancos naturales, previa autorización de esta Subsecretaría de Pesca. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
