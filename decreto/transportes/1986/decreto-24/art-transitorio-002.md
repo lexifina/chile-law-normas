@@ -1,0 +1,1 @@
+Artículo segundo: Los acuerdos o convenios a que hace referencia en el artículo 20 de este reglamento, actualmente existente, deberán ser registrados en el Ministerio dentro del plazo de treinta días hábiles.
