@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para que invierta hasta la suma de cincuenta mil pesos ($ 50,000) en proveer a los gastos mas urjentes que demande la atencion de enfermedades infecciosas.
