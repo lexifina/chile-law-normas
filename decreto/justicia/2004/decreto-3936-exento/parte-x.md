@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social, Productivo Turístico, Laboral y de Capacitación", que podrá usar también el nombre "O.N.G. Etecpro (Equipo Técnicos Profesionales", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 146, con fecha 27 de mayo de 2004, y las escrituras públicas de fechas 9 de agosto y 2 de noviembre de 2004, todos otorgados en la Notaría Pública de Lota, de doña Mariana Cristina Abuter Game.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
