@@ -1,0 +1,2 @@
+Modifícase la "Ordenanza Local para Ocupación Transitoria de Espacio Público por Trabajos, Rupturas y/o Reposición de Pavimentos", aprobada por Decreto Alcaldicio Secc. 1ª No. 99 de 28 de Enero de 1987, en el sentido de agregar al final del artículo 10 el siguiente inciso:
+"El tendido de tuberías, colectores, matrices, etc., que atraviesen aceras, calzadas, veredones, ingresos vehiculares, áreas verdes u otros bienes nacionales de uso público, deberá ejecutarse mediante zanjas en toda su extensión. No se permitirá la ejecución de túneles para estos tendidos".-
