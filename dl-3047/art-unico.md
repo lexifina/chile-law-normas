@@ -1,0 +1,2 @@
+Artículo único.- Autorízase, por gracia, a doña María Elena Araya Villarroel, para que reintegre las imposiciones correspondientes al período comprendido entre el 1º de Agosto de 1952 y el 30 de Noviembre de 1954.
+Las imposiciones correspondientes a dicho período serán de cargo de la interesada y la Caja de Previsión de Empleados Particulares procederá a recibirlas, y una vez integradas la Caja Nacional de Empleados Públicos y Periodistas considerará dicho período en su jubilación.
