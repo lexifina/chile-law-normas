@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "CENTRO DE ESTUDIOS DE LA GRAN FRATERNIDAD UNIVERSAL", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que da testimonio la escritura pública de fecha dieciocho de Octubre de mil novecientos sesenta y ocho, otorgada ante el Notario de Santiago don Carlos Villagrán Cabrera, suplente del titular don Fernando Escobar Vivian.
