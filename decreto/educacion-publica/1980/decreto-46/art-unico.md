@@ -1,0 +1,2 @@
+Artículo único.- Agrégase a continuación del artículo 89, del decreto supremo de Educación Nº 874, de 30 de agosto de 1974, el siguiente inciso segundo:
+"Sin embargo, la Dirección podrá en circunstancias calificadas, liberar del depósito de garantía en dinero y de toda otra obligación pecuniaria, a los lectores de aquellas bibliotecas de su dependencia que señale expresamente. En todo caso, los usuarios del sistema de préstamos de libros a domicilio de estas bibliotecas deberán proponer un fiador en los términos indicados en el artículo 85".
