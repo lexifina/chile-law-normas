@@ -1,0 +1,1 @@
+Por decreto Exento No. 233 de fecha 05 de Agosto de 1991 del Ministerio de Educación, se insertó en las respectivas Resoluciones Exentas de Educación del Centro de Formación Técnica Simón Bolívar de Santiago, las adecuaciones introducidas a las carreras de Turismo y Hotelería; Secretario Ejecutivo Bilingüe y Control Industrial.
