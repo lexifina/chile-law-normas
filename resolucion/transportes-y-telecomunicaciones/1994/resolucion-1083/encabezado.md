@@ -1,0 +1,3 @@
+COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE INDICA
+Núm. 1.083 exenta.- Santiago, Agosto 19 de 1994.- Vistos: El D.F.L. N° 10 de 1981 y, el artículo 5° del Decreto N° 43 de 1994, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de reajustar las tarifas de la prestación postal complementaria Valija Comercial; el acuerdo de Directorio N° 74/92 del 02 de Diciembre de 1992; las resoluciones exentas N° 147 y N° 143, ambas de 1994 de esta Empresa; la resolución N° 55 de 1992, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la resolución N° 453 de 1985, de esta Empresa, vengo en dictar la siguiente:
+Resolución:
