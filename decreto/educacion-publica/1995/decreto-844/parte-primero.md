@@ -1,0 +1,1 @@
+Artículo primero: Determínase en la suma de $6.000.000.- (Seis millones de pesos) el monto individual del Premio a las Mejores Obras Literarias de Autores Nacionales, del concurso correspondiente al año 1995.
