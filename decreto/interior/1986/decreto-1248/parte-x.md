@@ -1,0 +1,1 @@
+1.- Nómbrase, a contar del 10 de Diciembre de 1986, Alcalde de la Municipalidad de Guaitecas, grado 8°, a don Gabriel Giglio Jerez, actual Alcalde de O'Higgins (DS No. 1.552, de 21 de Diciembre de 1983). 2.- La persona designada, deberá asumir sus funciones, en la fecha señalada, por razones impostergables de buen servicio.
