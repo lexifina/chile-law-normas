@@ -1,0 +1,3 @@
+Por Resolución Exenta No. 1.406 de fecha 11 de mayo de 1989 de la Subsecretaria de Educación Pública, se aprobó el siguiente plan y programas de estudio al Centro de Formación Técnica Instituto Superior de Computación de Santiago, de la carrera y título técnico que se indica, para impartirse a contar del año 1989:
+Carrera: Programación Computacional y Análisis Micrográfico.
+Título: Programador Computacional y Analista Micrográfico. Por este mismo cuerpo legal. se aprobaron las adecuaciones introducidas en la carrera de Análisis de Sistemas y se reemplazaron las normas de evaluación, promoción y titulación aprobadas por Resolución Exenta de Educación No. 737/83 y 48/87. Las que podrán aplicarse a contar del año académico 1989.
