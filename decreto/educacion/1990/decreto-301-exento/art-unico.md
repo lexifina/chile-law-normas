@@ -1,0 +1,1 @@
+Artículo único: Valídanse los estudios realizados por los alumnos de 3° y 4° año medio en 1989 y en 3° y 4° año medio en 1990, en el Colegio Saint James - hoy Colegio Clerc, de acuerdo al decreto supremo exento de Educación No. 16, de 1989, adecuado a la realidad del establecimiento.
