@@ -1,0 +1,1 @@
+Artículo único.- Otórgase matrícula de movilizadores a los socios del Sindicato Profesional de Obreros Movilizadores de Carga de Playa y Bodegas del Recinto del Puerto de Punta Arenas, sin el requisito de límite de edad establecido en la letra I) del artículo 8° del D.S. N° 153 (M) del 22 de Febrero de 1966, por esta única vez.
