@@ -1,0 +1,1 @@
+Se adjunta informe y plano de redes.- Gilda Bibiano Penso, Depto. Desarrollo Urbano e Infraestructura, Secretaría Regional Minvu-I Región.- Clara Palape Olcay, Secretaria Municipal, Municipalidad de Pica.
