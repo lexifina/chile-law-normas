@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Carlos Francisco Cáceres C.,. Ministro del Interior.- Enrique Seguel Morel, Brigadier General, Ministro de Hacienda. Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Gonzalo García Balmaceda, Subsecretario del Interior.
