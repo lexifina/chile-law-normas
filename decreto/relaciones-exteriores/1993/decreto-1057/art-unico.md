@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Acuerdo de Cooperación Comercial y Económica, Técnica y Científica, suscrito el 9 de octubre de 1989 entre los Gobiernos de las Repúblicas de Chile y de Turquía; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
