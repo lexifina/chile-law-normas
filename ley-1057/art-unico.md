@@ -1,0 +1,1 @@
+Artículo único. Concédese a la Sociedad Colejio Aleman el permiso requerido por el artículo 556 del Código Civil para que pueda conservar hasta por treinta años la posesion de un bien raiz en la calle de Santo Domingo de esta ciudad.
