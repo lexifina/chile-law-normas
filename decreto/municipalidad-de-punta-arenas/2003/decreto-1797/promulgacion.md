@@ -1,0 +1,1 @@
+Juan Morano Cornejo, Alcalde.
