@@ -1,0 +1,1 @@
+Acéptanse, a contar del 01 de enero de 1988, las renuncias voluntarias que hacen de sus cargos los Miembros de la Primera Comisión Legislativa, señores Hernán Olivarí Grondona y Salvador Gutiérrez Asenjo, quienes pasarán a desempeñarse como Consultores de dicha Comisión.
