@@ -1,0 +1,2 @@
+ARTICULO 8º.- En el caso de las nominaciones competitivas, se preferirá la de aquella organización que, cumpliendo con los requisitos de los artículos precedentes, según corresponda, cuente con el mayor número de afiliados, contados éstos por individuos.
+Sólo podrán ser designados en los cargos de consejeros titulares y suplentes aquellas personas cuya nominación se ajuste a lo previsto en los artículos precedentes.
