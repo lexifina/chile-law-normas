@@ -1,0 +1,1 @@
+Artículo 1°. Definición Territorial El área reglamentada por el presente Plan Seccional, de una superficie aproximada de 150 hás., aparece delimitada en el Plano RM PIS-84 - 20 - P por el polígono 1-2-3-4-5-6-7-8-9-1.

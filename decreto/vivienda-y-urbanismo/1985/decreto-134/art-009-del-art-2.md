@@ -1,0 +1,2 @@
+Artículo 9° A V Areas Verdes
+En las áreas verdes que se grafican en el Plano RM PIS-84-20-P, y en las que se formen en el futuro dentro del rea reglamentada por la presente Ordenanza, no podrán realizarse construcciones de ningún tipo, salvo aquellas que sean necesariamente complementarias a su uso especifico, tales como kioscos, fuentes de agua, juegos infantiles y otros similares de uso público. Las condiciones de edificación para estas construcciones complementarias serán aprobadas en los proyectos específicos por el Director de Obras Municipales.
