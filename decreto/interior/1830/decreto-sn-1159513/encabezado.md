@@ -1,0 +1,2 @@
+OFICIALES DEL EXTERIOR.
+Santiago, Abril 17 de 1830.
