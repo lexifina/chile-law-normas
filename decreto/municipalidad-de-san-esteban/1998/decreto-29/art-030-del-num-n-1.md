@@ -1,0 +1,1 @@
+Artículo 30º.- Los residuos sólidos de establecimientos comerciales e industriales que no sean retirados por la Municipalidad, sólo podrán llevarse a los lugares de disposición final establecidos, previo otorgamiento del permiso y cancelación de la tarifa correspondiente.

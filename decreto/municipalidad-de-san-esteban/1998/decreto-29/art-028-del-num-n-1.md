@@ -1,0 +1,1 @@
+Artículo 28º.- Se prohíbe botar basura domiciliaria o entregar las bolsas respectivas a los aseadores encargados del barrido en las vías públicas así como su quema. Se prohíbe, también, usar a estos aseadores para el barrido de veredas y bandejones particulares en sus horarios normales de trabajo.

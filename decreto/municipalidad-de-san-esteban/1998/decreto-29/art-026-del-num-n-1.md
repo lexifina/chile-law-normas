@@ -1,0 +1,1 @@
+Artículo 26º.- Los contenedores a que se refiere el artículo 22 se deberán sacar a la vía pública poco antes del paso del camión recolector o según disponga la Municipalidad, evitando entorpecer el tránsito vehicular y peatonal, y se deberán entrar a la propiedad respectiva inmediatamente después que se haya retirado de ellos la basura.

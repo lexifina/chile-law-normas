@@ -1,0 +1,1 @@
+Artículo 14º.- Se prohíbe pintar o pegar carteles, afiches, papeles y cualquier otro tipo de avisos de carácter comercial o de otra índole en la vía pública y, especialmente en los postes de alumbrado público, árboles, cierros, muros o mobiliario urbano. Se presumirá responsable de la infracción al representante de la empresa o entidad anunciante.
