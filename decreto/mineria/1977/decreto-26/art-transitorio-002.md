@@ -1,0 +1,1 @@
+Artículo 2º.- El personal que actualmente presta servicios en la Comisión Chilena del Cobre continuará en el desempeño de sus cargos aún cuando no cumpla con los requisitos de ingreso dispuestos en el DFL. Nº 338, de 1960.
