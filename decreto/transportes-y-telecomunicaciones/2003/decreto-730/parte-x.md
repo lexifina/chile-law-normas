@@ -1,0 +1,9 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, otorgada a la empresa Telefónica Móvil de Chile S.A., RUT Nº96.786.140-5, con domicilio en calle Miraflores Nº 130, piso 14, comuna de Santiago, Región Metropolitana, concesionaria de servicio público de telefonía móvil en las bandas de frecuencias 1.865 -
+1.870 MHz; 1.885 - 1.895 MHz; 1.945 - 1.950 MHz. y 1.965 - 1.975 MHz, en el sentido que se indica en los numerandos siguientes.
+1. Rectificar las direcciones y coordenadas geográficas de las siguientes estaciones base, autorizadas por decreto supremo Nº 516 de 2003, del Ministerio de Transportes y Telecomunicaciones, como se indica a continuación:
+VER DIARIO OFICIAL DE 31.01.2004, PÁGINAS 30 - 31.
+2. Los plazos de implementación se mantienen según lo indicado en el decreto supremo Nº 516 de 2003, del Ministerio de Transportes y Telecomunicaciones.
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. La autorización provisoria otorgada por resolución exenta, indicada en la letra f) de los Vistos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+5. La concesionaria podrá prestar inmediatamente los servicios propios de su concesión, sólo si a la referida fecha de publicación, la Subsecretaría hubiere recibido conforme las instalaciones y obras.
+6. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
