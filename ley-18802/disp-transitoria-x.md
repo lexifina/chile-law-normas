@@ -1,0 +1,1 @@
+Artículo transitorio.- En los juicios cuyas demandas estén notificadas al entrar en vigencia esta ley y que versen sobre materias por ella modificadas, se aplicarán las normas vigentes a la fecha de la notificación de la demanda.
