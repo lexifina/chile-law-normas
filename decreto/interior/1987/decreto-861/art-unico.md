@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos: 1°, 3°, 45°, 46° y 50° de los estatutos de la Junta de Vecinos "Los Guindos", Unidad Vecinal No. 5, (ex-9), de la Comuna de Nuñoa, aprobados por Decreto Supremo de Interior No. 810 de 1970, y publicados en el Diario Oficial No. 27.712 de 1970, Expediente 384/70, Región Metropolitana.
+Inscríbase en los registros correspondientes.
