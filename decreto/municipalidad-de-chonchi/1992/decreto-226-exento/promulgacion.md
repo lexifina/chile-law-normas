@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, transcríbase a la Dirección de Servicios Territoriales y Dirección de Administración y Finanzas, hecho archívese para su posterior revisión de la Contraloría Regional de Los Lagos, Xa. Región.- Iván Haro Uribe, Alcalde.- Héctor Concha Muñoz, Secretario Municipal.
