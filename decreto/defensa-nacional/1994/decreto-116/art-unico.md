@@ -1,0 +1,3 @@
+Artículo único.- Sustitúyese el artículo 50 del Reglamento de Practicaje y Pilotaje, por el siguiente:
+"Artículo 50.- Por regla general no se exigirá el empleo de prácticos en el Estrecho de Magallanes en el tramo comprendido entre Félix y Punta Arenas, para aquellas naves que vayan a cruzar dicho estrecho de océano a océano y que no hayan navegado o naveguen, antes o después de dicho tramo aguas interiores chilenas.
+Cuando alguna circunstancia determine suspender, en carácter general o particular, la presente excepción, la Dirección General dispondrá las medidas convenientes para permitir que tales naves puedan recibir o desembarcar prácticos oportunamente".
