@@ -1,0 +1,1 @@
+Artículo 10°.- La Dirección de Vialidad, podrá por resolución fundada, negar la autorización para colocar avisos en las fajas adyacentes de caminos en los cuales considere que se perjudica la estética panorámica que éstos presentan, o por otros motivos que, a su juicio, lo hagan inconveniente.
