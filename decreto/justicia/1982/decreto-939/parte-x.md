@@ -1,0 +1,1 @@
+Créase en la comuna de San Miguel, provincia de Santiago, Región Metropolitana de Santiago, un establecimiento penal que se denominará "Centro de Detención Preventiva de San Miguel", cuya dirección y administración corresponderá a Gendarmería de Chile.
