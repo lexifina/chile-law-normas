@@ -1,0 +1,1 @@
+Artículo segundo.- Nómbrase, a contar desde esa misma fecha, Director de la Central Nacional de Informaciones al Brigadier General de Ejército, don Gustavo Ignacio Abarzúa Rivadeneira (RUN. 3.834.960-0).
