@@ -1,0 +1,2 @@
+1.- Desígnase al Dr. Eduardo Andrés Wulff Moreno, RUN 11.745.905-5, subdirector Médico grado 3º EUS., titular del Servicio de Salud Maule, en primer orden de subrogancia del cargo de Director del Servicio antes señalado, a contar del 7 de mayo de 2002.
+2.- Declárase que el Director del Servicio de Salud Maule subrogante, asumirá sus funciones, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
