@@ -1,0 +1,1 @@
+1.- Apruébase la reactualización del Plan Regulador Comunal de Calbuco, Comuna de Calbuco, Provincia de Llanquihue, en conformidad a lo indicado en la Memoria Explicativa, Estudio de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y los Planos Código PRC-CAL-01 y PRC-CAL-02, confeccionado a escala 1:2000, por la I. Municipalidad de Calbuco.
