@@ -1,0 +1,1 @@
+Artículo 30°- Facúltase al H. Consejo del Servicio para reservar basta un 15% de las viviendas quo ofrezca en venta a sus imponentes para los pensionados de invalidez, vejez o viudez, y un 5% para los empleados domésticos.
