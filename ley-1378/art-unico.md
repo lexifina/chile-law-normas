@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir, en lo que resta del presente año, hasta la suma de doscientos mil pesos con los que pagará los gastos que orijinen los servicios de descarga, movilizacion i despacho de las mercaderías que se internen por los puertos de la República.
