@@ -1,0 +1,1 @@
+ARTICULO Nº 6.- El valor por doce meses de la patente será de un monto equivalente al cinco por mil del Capital Propio de cada contribuyente, el que no podrá ser inferior a una UTM ni superior a ocho mil UTM.

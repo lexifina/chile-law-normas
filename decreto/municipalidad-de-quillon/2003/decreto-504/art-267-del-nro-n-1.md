@@ -1,0 +1,5 @@
+ARTICULO Nº 267.- Decláranse actos o documentos secretos en razón de la protección de intereses públicos, los que a continuación se señalan :
+a) Las denuncias y querellas presentadas por la Municipalidad ante los tribunales de justicia, referidas a la Ley Nº 19.366, que sanciona el tráfico ilícito de estupefacientes y sustancias sicotrópicas;
+b) Las denuncias recibidas por el propio Municipio referidas a la mencionada ley Nº 19.366;
+c) Todos aquellos actos o documentos que sirvan de sustento, respaldo o complemento a los actos o documentos anteriores, sea éste directo, indirecto o esencial;
+d) Los actos y documentos emitidos por la Dirección de Asesoría Jurídica, de Control o de Recursos Humanos o Personal, y aquellas que realicen aquellas unidades que cumplan labores como unidad técnica en los contratos, convenios y concesiones celebrados por la Municipalidad, que tengan relación con asuntos litigiosos o cuyo conocimiento o comunicación perjudique el desarrollo de procedimientos judiciales.

@@ -1,0 +1,1 @@
+ARTICULO Nº 244.- La municipalidad podrá por sí misma cuantificar los ruidos, o bien solicitar el estudio al Servicio de salud Ñuble u otro organismo competente debidamente autorizado, proceso que deberá ejecutarse cuantitativamente a objeto de evitar apreciaciones subjetivas o emocionales.

@@ -1,0 +1,1 @@
+ARTICULO Nº 105.- No podrán vaciarse a la Red Pública de Alcantarillado sustancias inflamables, explosivas, corrosivas; incrustantes o abrasivas, organismos vivos peligrosos o sus productos, y en general, ninguna sustancia o residuo industrial susceptible de ocasionar perjuicio, obstrucciones o alteraciones que dañen las canalizaciones, personas o medio ambiente.

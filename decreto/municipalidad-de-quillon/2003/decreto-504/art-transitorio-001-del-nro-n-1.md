@@ -1,0 +1,1 @@
+ARTICULO Nº 1.- Otórgase a contar de la publicación de la presente Ordenanza, el plazo de seis meses para que a los que afecten las normas anteriormente señaladas se ajusten a las disposiciones establecidas.

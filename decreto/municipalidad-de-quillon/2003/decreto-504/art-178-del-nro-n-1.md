@@ -1,0 +1,1 @@
+ARTICULO Nº 178.- Se entiende por Beca, el beneficio económico dado en especie o dinero, concedido a un estudiante con residencia en la comuna de a lo menos 2 años contados desde su postulación, que acredite los méritos y cuya situación económica social ponga en riesgo su calidad de tal.

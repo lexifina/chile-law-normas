@@ -1,0 +1,1 @@
+ARTICULO Nº 127.- El cobro de los derechos municipales por la extracción de áridos, éstos se pagan por mes vencido durante los 10 primeros días del mes siguiente, declarando en la Municipalidad el volumen extraído durante el mes anterior.

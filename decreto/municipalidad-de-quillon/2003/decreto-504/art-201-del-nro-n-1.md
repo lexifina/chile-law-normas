@@ -1,0 +1,1 @@
+ARTICULO Nº 201.- Tratándose de estudiantes que estén en condiciones de rendir la PSU, la Municipalidad de Quillón podrá, a propuesta del comité, otorgar una beca consistente en el pago íntegro de la inscripción, siempre que exista disponibilidad presupuestaria para ello, lo que deberá ser informado por el propio comité.

@@ -1,0 +1,1 @@
+ARTICULO Nº 272.- Sin perjuicio de la acción que corresponda a denuncias de particulares afectados, corresponderá a Carabineros de Chile e Inspectores Municipales y el Servicio de Salud controlar las disposiciones contenidas en la presente Ordenanza y notificar su infracción al Juzgado de Policía Local.
