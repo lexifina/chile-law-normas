@@ -1,2 +1,0 @@
-Por resolución No. 1.186 de 31 de Octubre de 1988, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se prorroga en un año, a contar del 03 de julio de 1988, el plazo fijado en el numeral 6° de la resolución No. 613, de 1987, de esta Subsecretaría, que autorizó para desarrollar actividades pesqueras de cultivo a Sociedad Gracilaria Quenuir Limitada. R.U.T. No.
-79.601.430-k, domiciliada en Santiago, en razón de haberse acreditado la ocurrencia de un caso fortuito.
