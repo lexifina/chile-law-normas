@@ -1,0 +1,1 @@
+Autorízase a la Sociedad C Y H Ltda., Representada por el Sr. Luis Calderón Gamonal, para usar en los costados exteriores de los vehículos adscritos al servicio, un logotipo con el nombre y número telefónico que los identifique.
