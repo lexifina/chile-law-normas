@@ -1,0 +1,5 @@
+AUTORIZA EXTRACCION DESDE EL TERRITORIO NACIONAL DE COLECCION DE PLATERIA MAPUCHE, DE PROPIEDAD DEL MUSEO DE ARTE POPULAR AMERICANO DE LA FACULTAD DE ARTES DE LA UNIVERSIDAD DE CHILE
+Núm. 215.- Santiago, 21 de Junio de 1991.- Considerando:
+Que la Universidad de Chile posee en su Museo de Arte Popular Americano una colección de platería mapuche formada por 117 piezas de alto valor histórico, las que serán expuestas en la Casa de la Fundación Santillana ubicada en la ciudad de Santillana del Mar, España, entre los meses de junio y septiembre de 1991;
+Que es valioso para el conocimiento de los pueblos, que la Exposición sobre Arte y Cultura de Chile cuente con la colección de platería señalada, ya que ella representa el quehacer artístico del pueblo mapuche y constituye una muestra significativa de la presencia cultural de Chile en Europa; y
+Visto: Lo dispuesto en el Artículo 43 de la Ley N° 16.441; resolución N° 1050 de 1980 de la Contraloría General de la República y en los Artículos 32 N° 8 y 35 de la Constitución Política de Chile, acuerdo de 07.08.1991 del Consejo de Monumentos Nacionales, Decreto:
