@@ -1,0 +1,1 @@
+Por resolución exenta No. 1.547 de fecha 15 de junio de 1988, del Subsecretario de Educación Pública, se aprobaron las adecuaciones introducidas a la carrera de Ciencias Domésticas y Hoteleras del Centro de Formación Técnica Fundación de Educación y Desarrollo Social Los Lagos, FEDESO o ISI, las que podrán aplicarse a contar del primer semestre académico 1988.
