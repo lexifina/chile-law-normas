@@ -1,1 +1,0 @@
-Artículo 8°.- Mientras entra en vigor la planta de la Oficina de Planificación Agrícola, el Presidente de la República podrá poner a disposición de esa Oficina los profesionales, técnicos, administrativos y personal de Servicios Menores, que sean necesarios para su funcionamiento.
