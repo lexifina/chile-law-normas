@@ -1,0 +1,1 @@
+Artículo primero.- Señálanse como afectadas por la catástrofe derivada de la erupción del Volcán Hudson, las comunas de Río Ibáñez y Chile Chico, ubicadas en la Provincia General Carrera de la XI Región del General Carlos Ibáñez del Campo, manifestada con especial intensidad el día 10 de Agosto de 1991.
