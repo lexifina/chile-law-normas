@@ -1,0 +1,2 @@
+Acordada en Santiago, a 28 de Agosto de 1972, por la unanimidad de los miembros de la Comisión, señores: Luis Zamora Franco, presidente; Juan Urrutia Díaz, Ricardo León Espinoza, representantes del Gobierno; Hernán Vergara Paredes, Guy de Moras Anguita, Juan Ramón de la Paz Inostroza, representantes de los empleadores; Carlos Olivares Berríos, Edmundo Lillo Aravena y Ricardo Morales Morales, en representación de los trabajadores.
+Publíquese, comuníquese y archívese.- Isabel de la Maza, Secretaria.
