@@ -1,0 +1,1 @@
+Anótese, comuníquese a todas las direcciones municipales y Carabineros de Chile - Retén Puqueldón, transcríbase a la Intendencia Décima Región, publíquese en el Diario Oficial de la República y archívese.- Juan Vargas de la Torre, Alcalde.- Aquiles Galindo Villarroel, Secretario Municipal.
