@@ -1,0 +1,1 @@
+Artículo único: Compleméntase el Decreto Supremo de Educación N° 137 de 1995, en el sentido de Autorizar el traslado desde Milán a Barcelona del Moai de la ciudad de La Serena, con el objeto de ser exhibido en la Exposición "Los Moai de Isla de Pascua", que se realiza en Barcelona entre setiembre y diciembre de 1995, organizada por la Fundación "La Caixa".
