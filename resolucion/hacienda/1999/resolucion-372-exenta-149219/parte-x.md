@@ -1,0 +1,2 @@
+Cancélase, a petición de parte, la inscripción en el Registro de Valores Nº 534, de fecha 28 de septiembre de 1995, de la sociedad anónima denominada ''Ingeniería e Inmobiliaria Manso de Velasco S.A.''.
+Publíquese en el mismo diario en que se publican los avisos de citación a junta de accionistas por parte de la sociedad ''Ingeniería e Inmobiliaria Manso de Velasco S.A.'' la presente circunstancia.
