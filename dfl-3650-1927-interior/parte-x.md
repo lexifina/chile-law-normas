@@ -1,0 +1,18 @@
+l.o La institución "Carabineros de Chile" tendrá como Estatuto Orgánico el decreto-ley número 283, cuyo texto definitivo fué fijado por el decreto supremo número. 6,389, de 16 de Diciembre de 1925.
+2.o De las leyes que actualmente rigen a las Policías, sólo se aplicarán los artículos 4 y 17, letra f), del decreto-ley número 754; la ley número 3,244, de 14 de Junio de 1917; los artículos 1 y 3 de la ley número 2,562, de 13 de Septiembre de 1911; los artículos 21 y 23 de la ley número 1,840, de 12 de Febrero de 1906; y la ley número 2,553, de 13 de Septiembre de 1911.
+3.o También se aplicará a la institución "Carabineros de Chile", en lo que no fuere contrario al decreto-ley número 283, el decreto-ley número 496, de 26 de Agosto de 1925, con las siguientes, modificaciones:
+a) La Caja creada por dicho decreto-ley se denominará "Caja de Previsión de los Carabineros de Chile".
+b) La cuantía de las pensiones de retiro, invalidez, montepío y cuotas de funerales que pagará esta Caja, serán las fijadas, por el decreto-ley número 283, debiendo hacerse a todo el personal fusionado el descuento del 5% del sueldo fijado por el mismo decreto-ley;
+c) El Consejo de Administración de la Caja será constituído:
+Por el Director de la Caja de Crédito Hipotecario, que lo presidirá;
+Por el Subsecretario del Ministerio del Interior;
+Por el Jefe del Departamento del Personal;
+Por el Intendente Jefe, por un auditor, un cirujano, dos coroneles, un teniente-coronel, un mayor y un capitán.
+Estos siete últimos serán designados por el Presidente de la República, por el término de un año.
+4.o Las pensiones de retiro y montepío que pagará esta Caja serán las que actualmente paga, para Carabineros, la Caja de Retiro del Ejército y Armada, y las que paga, para las Policías, la Caja de Asistencia, Previsión y Bienestar del Cuerpo de Policías, y las que se soliciten o decreten con posterioridad a la fecha del presente decreto, debiendo el Fisco contribuir con el 75 por ciento de su valor.
+Las pensiones de montepío policial decretadas con anterioridad a este decreto se continuarán pagando por el monto decretado, sin modificación alguna posterior.
+5.o Para los efectos del tiempo servido en la institución, exigidos por los artículos 24 del decreto-ley número 496, y 39, 40 y 49 del decreto-ley número 283, se computarán todos los servicios públicos.
+6.o La Sección Carabineros de la Caja de Retiro del Ejército y Armada, pasará a formar parte, con su activo y pasivo de la Caja de Previsión de Carabineros de Chile, quedando facultados los representantes legales de ambas instituciones para que subscriban las escrituras públicas a que haya lugar.
+7.o La obligación del seguro obligatorio que afecta al personal de Carabineros de Chile, se cumplirá, contratando tal seguro, en la institución denominada Mutualidad de Carabineros, debiendo, para este objeto, la Caja de Previsión, traspasar toda su cartera de seguros a dicha institución, con sus fondos de reserva y obligaciones pendientes
+8.o Desígnase una comisión compuesta de los señores Mardoqueo Fernández, Héctor Williams y Bruno Krumenaker, para que intervenga en el traspaso de la Sección Carabineros de la Caja de Retiro del Ejército y Armada, a la Caja de Previsión de los Carabineros de Chile, y una comisión compuesta de los señores Coronel Arturo Norambuena y Héctor Williams, para que intervenga en la entrega de la Sección Seguros de la Caja de Asistencia, Previsión y Bienestar del Cuerpo de Policía a la Mutualidad de Carabineros.
+El Tribunal de Cuentas tomará razón y las demás oficinas de Hacienda tramitarán el presente decreto.-
