@@ -1,0 +1,1 @@
+Acéptase a contar desde el 01 de diciembre de 1988, la renuncia voluntaria presentada por don Simón Emeterio Sandino García (Run. No. 6.839.901-7), al cargo de Secretario Regional Ministerial, Nivel I, EUR. 5°, del Escalafón de Directivos de este Ministerio de Bienes Nacionales, con residencia en Puerto Montt.
