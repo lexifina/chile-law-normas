@@ -1,0 +1,1 @@
+Artículo primero: Los Institutos Profesionales son instituciones de educación superior que, en el cumplimiento de sus funciones, deben atender adecuadamente los intereses y necesidades del país, mediante la formación de profesionales con los conocimientos necesarios para el ejercicio de sus respectivas actividades.
