@@ -1,2 +1,0 @@
-ART. 21 El Investigador o la Comisión designada tendrá acceso sin restricciones a los restos de la aeronave, así como absoluto control sobre los mismos, a fin de garantizar que el personal autorizado que participe en la investigación proceda, sin demora, a un examen detallado.
-El Propietario, explotador, piloto de una aeronave, como asimismo toda persona natural o jurídica deberá poner a disposición de la DGAC los antecedentes necesarios para realizar la investigación de un accidente o incidente.

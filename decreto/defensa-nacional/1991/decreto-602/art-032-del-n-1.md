@@ -1,1 +1,0 @@
-ART. 32 Si durante cualquier fase de la investigación de un accidente o incidente de aviación, se detectan riesgos que afecten la seguridad de las operaciones aéreas, la DGAC tomará todas las medidas de prevención que se requieran para evitar la ocurrencia de sucesos similares

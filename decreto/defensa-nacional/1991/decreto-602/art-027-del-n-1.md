@@ -1,1 +1,0 @@
-ART. 27 Cuando ocurran accidentes en el territorio nacional de aeronaves de matrícula extranjera pertenecientes a Estados no contratantes al Convenio de Aviación Civil, podrá aceptarse la participación en la investigación de representantes y/o asesores de dichos Estados o del Estado de matrícula, del explotador o del fabricante.

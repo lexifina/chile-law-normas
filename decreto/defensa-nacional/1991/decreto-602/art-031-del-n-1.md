@@ -1,1 +1,0 @@
-ART. 31 El objetivo de las normas contenidas en este Capítulo, es lograr una efectiva prevención de los accidentes e incidentes de aviación, para eliminar o minimizar la ocurrencia de hechos de igual naturaleza.
