@@ -1,0 +1,1 @@
+Infórmese a Intendencia Regional, publíquese en el Diario Oficial de la República, transcríbase a la repartición municipal y archívese.- Carlos E. Recondo Lavanderos, Alcalde.- Luis Soto Angel, Secretario Municipal (S).
