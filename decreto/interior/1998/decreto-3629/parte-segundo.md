@@ -1,0 +1,2 @@
+Artículo segundo: La ayuda mencionada será sacada del acopio de elementos de socorro que mantiene la Oficina Nacional de Emergencia del Ministerio del Interior, a la que se faculta para efectuar la entrega de la donación antes referida. El costo de la reposición de estas especies que asciende a la suma de
+$47.000.000.-, como el financiamiento para el transporte, serán asumidos en partes iguales por los Ministerios del Interior y de Relaciones Exteriores.
