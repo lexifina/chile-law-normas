@@ -1,0 +1,1 @@
+Artículo transitorio.- Se autoriza a la Empresa Municipal de Desagües de Valparaíso y Viña del Mar para que dentro del plazo de 30 días, desde el momento en que se paguen las remuneraciones a su personal ajustadas al presente decreto ley, pueda efectuar los aportes previsionales pertinentes sin estar afecta a intereses de ninguna especie.
