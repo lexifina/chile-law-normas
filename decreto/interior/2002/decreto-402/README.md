@@ -1,0 +1,6 @@
+# Decreto 402 de 2002, Ministerio del Interior: MODIFICA DECRETO Nº 1.109, DE 1996
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=202333&idVersion=2002-09-06>
+- Date: 2002-09-06 (LeyChile (BCN), versión «Única» vigente desde el 6 de septiembre de 2002 (2002-09-06); publicada en el Diario Oficial el 6 de septiembre de 2002, promulgada el 26 de junio de 2002)
+- Text layer: html
+- Units: full text (no article headings found)
