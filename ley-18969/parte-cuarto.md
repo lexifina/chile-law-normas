@@ -1,0 +1,1 @@
+Artículo cuarto.- Créanse en la Corte de Apelaciones de Valparaíso, dos cargos de ministro, de la segunda categoría del Escalafón Primario, grado IV, y un cargo de relator, tercera categoría del mismo Escalafón, grado V, de la Escala de Sueldos Bases Mensuales del Poder Judicial.
