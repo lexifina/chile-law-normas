@@ -1,0 +1,2 @@
+ESTABLECE NORMAS SOBRE DESCUENTOS POR PLANILLAS AL PERSONAL DE LAS FUERZAS ARMADAS Y DE CARABINEROS La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+PROYECTO DE LEY:
