@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre la República de Chile y la República Francesa que crea una Comisión de Cooperación Económica, Financiera e Industrial, adoptado por Intercambio de Notas de fecha 24 de octubre de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
