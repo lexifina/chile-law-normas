@@ -1,0 +1,1 @@
+Art. 12. La calidad de mayor contribuyente, para los efectos de la lei electoral, se determinará por el monto del impuesto fijado en la primera categoría de la lei sobre impuesto a la renta, es decir, por la suma de las cuotas fiscal y municipal.

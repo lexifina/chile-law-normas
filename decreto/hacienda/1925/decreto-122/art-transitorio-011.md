@@ -1,0 +1,1 @@
+Art. 11. El personal de la Direccion de Impuestos Internos gozará de una gratificacion anual equivalente al uno por ciento (1%) del producto de la lei número 3,996, de 2 de enero de 1924, la que se distribuirá a prorrata de sus sueldos.

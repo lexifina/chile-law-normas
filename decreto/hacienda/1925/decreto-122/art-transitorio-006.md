@@ -1,0 +1,1 @@
+Art. 6º Para los efectos del impuesto, para el año 1924, se tomará por base el término medio de los beneficios a que se refieren la tercera y cuarta categorías, y de las rentas comprendidas en la categoría sesta, durante los años 1922 y 1923.
