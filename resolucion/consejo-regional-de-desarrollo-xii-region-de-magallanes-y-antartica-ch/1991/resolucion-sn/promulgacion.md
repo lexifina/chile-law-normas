@@ -1,0 +1,1 @@
+Roque Tomás Scarpa Martinich, Intendente XII Región, Magallanes y Antártica Chilena, Presidente Comisión Art. 3.- Mario López Briones, Contralor Regional, XII Región.- Rubén Ballesteros Cárcamo, Ministro Iltma. Corte de Apelaciones Punta Arenas.
