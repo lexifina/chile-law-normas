@@ -1,0 +1,2 @@
+ARTICULO 3° El Primer Consejo Nacional designado en la forma prevista en el artículo 73° de la ley 17.066, cesará en sus funciones el día 17 de febrero de 1975.
+Corresponderá a dicho Consejo acordar las normas necesarias para la instalación, organización y funcionamiento de los Consejos Provinciales debiendo observar al efecto, en lo que fueren aplicables, las normas pertinentes del presente reglamento.

@@ -1,0 +1,2 @@
+ARTICULO 2° Los transportistas profesionales, deberán inscribirse en el Rol de Transportistas de Carga dentro del plazo señalado en el artículo 74° de la ley 17.066, esto es, hasta el 17 de julio de 1972 inclusive.
+Las personas que se inscriban fuera del plazo señalado, deberán cancelar, además de la cuota de incorporación, un 10% de un sueldo vital mensual, escala A) del departamento de Santiago.
