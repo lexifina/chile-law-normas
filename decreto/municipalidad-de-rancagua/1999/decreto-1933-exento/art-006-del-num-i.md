@@ -1,0 +1,1 @@
+Artículo 6º: Los daños que pudieran originarse por efecto del traslado de los vehículos serán de responsabilidad del propietario de la grúa, hasta el momento en que se levante el inventario señalado en el artículo 7º.
