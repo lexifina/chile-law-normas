@@ -1,0 +1,1 @@
+1.- Adelántese la fecha de entrada en vigencia de los reavalúos de los Bienes Raíces No Agrícolas de la Comuna de Chaitén, según lo establecido en la Ley N° 19.380, a contar desde el segundo semestre de 1996.
