@@ -1,0 +1,1 @@
+Artículo 1.o El presente Reglamento entrará en vigencia, desde su publicación en el Diario Oficial, quedando derogado el decreto N.o 116, de 18 de Mayo de 1933, del Ministerio de Salubridad, por el cual se aprobó el Reglamento de Farmacias, Droguerías y Establecimientos Similares y Petitorio.
