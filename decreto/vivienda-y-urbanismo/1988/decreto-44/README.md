@@ -1,6 +1,6 @@
 # Decreto 44 de 1988, Ministerio de Vivienda y Urbanismo: REGLAMENTA SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=8130&idVersion=2002-03-28>
-- Date: 2002-03-28 (LeyChile (BCN), versión «Intermedio» vigente desde el 28 de marzo de 2002 (2002-03-28))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=8130&idVersion=2002-05-23>
+- Date: 2002-05-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de mayo de 2002 (2002-05-23))
 - Text layer: html
 - Units: 65
