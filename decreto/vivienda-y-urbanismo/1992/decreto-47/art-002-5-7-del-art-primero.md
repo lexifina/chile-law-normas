@@ -1,1 +1,1 @@
-Artículo 2.5.7. Los ochavos se podrán suprimir en el caso de que se establezcan obligatoriamente jardines entre la vía pública y el edificio o se trate del cruce de avenidas o de éstas con calles de 15 o más metros de ancho.
+Artículo 2.5.7. En los ochavos de las esquinas los pisos altos podrán sobresalir del plano del ochavo o llevar balcón. La parte saliente deberá quedar dentro de la prolongación de los planos de las fachadas principales.

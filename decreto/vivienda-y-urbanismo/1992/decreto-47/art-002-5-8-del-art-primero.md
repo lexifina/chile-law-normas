@@ -1,1 +1,1 @@
-Artículo 2.5.8. En los ochavos de las esquinas los pisos altos podrán sobresalir del plano del ochavo o llevar balcón. La parte saliente deberá quedar dentro de la prolongación de los planos de las fachadas principales.
+Artículo 2.5.8. Siempre que el instrumento de planificación territorial lo permita expresamente, en los antejardines se podrá consultar construcciones de carácter ligero, tales como, caseta de portería, zaguán o pérgola.
