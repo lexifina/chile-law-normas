@@ -1,0 +1,3 @@
+APRUEBA EL REGLAMENTO DE LA LEY N.o 10,627, QUE INCORPORA A LOS ABOGADOS AL REGIMEN DE PREVISION DE LA CAJA NACIONAL DE EMPLEADOS PUBLICOS Y PERIODISTAS Núm. 185.- Santiago, 26 de Enero de 1953.- Vistos: el informe de fecha 19 de Diciembre de 1952, de la Comisión designada para redactar el reglamento de la ley N.o 10,627, sobre previsión de los abogados; el oficio N.o 19, de 8 de Enero de 1953, del Ministerio de Justicia; la nota N.o 64, del 19 del mismo mes, de la Dirección General de Previsión Social, y en uso de la facultad que me confiere el N.o 2 del artículo 72 de la Constitución Política,
+Decreto:
+Apruébase el siguiente reglamento de la ley N.o 10,627, que incorpora a los abogados al régimen de previsión de la Caja Nacional de Empleados Públicos y Periodistas:
