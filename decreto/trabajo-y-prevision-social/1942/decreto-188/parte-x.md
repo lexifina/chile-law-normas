@@ -1,0 +1,1 @@
+Suprímense las palabras "o de concesionarios" de la letra c) del artículo 138 del decreto N.o 790, de 6 de Octubre de 1936, de este Ministerio, que reglamenta la aplicación de las disposiciones legales vigentes sobre Sociedades Cooperativas.
