@@ -1,0 +1,4 @@
+PROHIBE EN DIAS Y HORAS QUE INDICA CIRCULACION DE VEHICULOS POR RUTA QUE SEÑALA
+Núm. 378 exenta.- Santiago, 16 de abril de 1996.- Visto: Lo dispuesto en la Ley N° 18.059 y en el artículo N° 118 de la Ley N° 18.290.
+Considerando: La carta del 08 de abril de 1996 de la Empresa Agromán, en el cual se solicita autorización para suspender el tránsito de vehículos motorizados por la Ruta 57-Ch, entre los Kms. 52,310 y 62,300 con motivo de los trabajos de montaje y demolición de un acueducto; El plan de desvíos de señalización presentado por dicha empresa; El certificado del Departamento de Construcción de la Subdirección de Obras, Dirección de Vialidad, Dirección General de Obras Públicas, Ministerio de Obras Públicas, y; El certificado de la 31a Comisaría de Carreteras, Carabineros de Chile;
+Resuelvo:
