@@ -1,0 +1,1 @@
+Prorrógase, hasta el 28 de mayo de 2002, la postergación de los permisos de subdivisión, loteo o urbanización predial y de construcción en el área dispuesta por el decreto alcaldicio singularizado en el considerando a) del presente decreto.
