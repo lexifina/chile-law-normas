@@ -1,0 +1,29 @@
+1.o.- Declárase vigente, por el período comprendido entre la fecha de publicación del presente decreto en el Diario Oficial y hasta el 31 de Diciembre de 1972, la Planta de Cargos para el personal de la Corporación de Mejoramiento Urbano que regía al 31 de Diciembre de 1971, aprobada por decreto (V. y U.) N.o 755, de 3 de Diciembre de 1971, con las siguientes modificaciones:
+A) Sustitúyese la Planta de Servicios Menores por la Siguiente:
+Grado Denominación N.o de Cargos
+PLANTA DE SERVICIOS MENORES
+ESCALAFON DE MAYORDOMO
+M Mayordomo 1
+1
+ESCALAFON DE AUXILIARES ESPECIALIZADOS
+M Auxiliar especializado 1
+N Auxiliar especializado 1
+Ñ Auxiliar especializado 1
+O Auxiliar especializado 2
+P Auxiliar especializado 1
+Q Auxiliar especializado 1
+R Auxiliar especializado 1
+RR Auxiliar especializado 1
+9
+ESCALAFON DE AUXILIARES
+N Auxiliares 3
+Ñ Auxiliares 5
+O Auxiliares 10
+P Auxiliares 13
+Q Auxiliares 10
+R Auxiliares 5
+RR Auxiliares 3
+49
+B) La renta correspondiente a cada grado será aquella determinada por decreto (V. y U.) N.o 380, de 1972, con la limitación establecida en el DFL. (V. y U.) N.o 1, de 1969, cuando corresponda.
+2.o.- Aplícase a la Corporación de Mejoramiento Urbano lo dispuesto en el decreto (V. y U.) N.o 411, de 1972, y sus modificaciones posteriores.
+3.o.- Declárase vigente, asimismo, lo dispuesto en los N.os 3.o y 4.o del decreto (V. y U.) N.o 755, de 1971, y la autorización del artículo 74º, de la ley 15.575.
