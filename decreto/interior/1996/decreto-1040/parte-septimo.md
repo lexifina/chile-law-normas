@@ -1,0 +1,1 @@
+Artículo séptimo: Los proyectos deberán contemplar otras fuentes adicionales de financiamiento para su desarrollo. A los recursos económicos a los que opten, pueden sumarse recursos que aporte una Municipalidad, organizaciones comunitarias y otras fuentes (privadas, donaciones, cooperación internacional, u otras).
