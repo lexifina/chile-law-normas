@@ -1,0 +1,1 @@
+Artículo 2º.- El texto de la Ordenanza Especial de Edificación para el área urbana regulada por el Plan Seccional Compañía de Cervecerías Unidas que se aprueba en el artículo anterior es el siguiente:
