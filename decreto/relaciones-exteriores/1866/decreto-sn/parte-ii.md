@@ -1,0 +1,2 @@
+ARTÍCULO II.
+No obstante la division territorial estipulada en el artículo anterior, la República de Chile i la República de Bolivia se repartirán por mitad los productos provenientes de la esplotacion de los depósitos de huano descubiertos en Mejillones i de los demás depósitos del mismo abono que se descubrieren en el territorio comprendido entre los grados 23 i 25 de latitud meridional, como tambien los derechos de esportacion que se perciban sobre los minerales estraidos del mismo espacio de territorio que acaba de designarse.
