@@ -1,0 +1,2 @@
+Artículo 7.o Los actuales funcionarios Grados "F" y "J" del Servicio Jurídico de la Planta Permanente de Empleados Civiles de la Armada, contenida en el D.F.L.
+N.o 392, de 27/VII/1953, pasarán a integrar el Escalafón de Oficiales de Justicia en el grado de Capitán de Corbeta, donde tendrán el orden que determinen sus respectivos grados y antigüedad dentro de ellos, sin que rija a su respecto el límite de edad fijado en el Reglamento Complementario del D.F.L. N.o 148, aprobado por D.S. N.o 3,910, del 10/IX/1953.
