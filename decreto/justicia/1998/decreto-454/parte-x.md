@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Margen de Apoyo y Promoción de la Mujer", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonios las escrituras públicas de fechas 12 de mayo de 1997 y 27 de febrero de 1998, otorgadas ante el Notario Público de Santiago, doña Gladys Pizarro Pizarro, y de Chañaral, doña Irma Cáceres Peña, respectivamente.
