@@ -1,0 +1,2 @@
+Anótese, regístrese, tómeses razón, comuníquese y publíquese en el Diario Oficial.- Ricardo LAGOS ESCOBAR, Presidente de la República.- Javier Etcheberry Celhay, Ministro de Transportes y Telecomunicaciones.- María Eugenia Wagner Brizzi, Ministra de Economía, Fomento y Reconstrucción Subrogante.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Christian Nicolai Orellana, Subsecretario de Telecomunicaciones.
