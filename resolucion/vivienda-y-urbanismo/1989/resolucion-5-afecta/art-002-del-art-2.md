@@ -1,0 +1,1 @@
+Artículo 2 Los limites del Plan Seccional, que modifican el Plan Regulador vigente y su Ordenanza, están indicados en el Plano PLS-88-02 y quedan definidos por la línea poligonal cerrada de 8 puntos 1 al 8 de acuerdo a la descripción señalada en el artículo 6° de esta Ordenanza.
