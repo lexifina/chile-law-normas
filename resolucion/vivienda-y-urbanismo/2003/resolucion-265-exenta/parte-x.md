@@ -1,5 +1,4 @@
-CONVOCATORIA 1º LLAMADO 2003 FONDO CONCURSABLE PARA
-PROYECTOS HABITACIONALES SOLIDARIOS V REGION
+CONVOCATORIA 1º LLAMADO 2003 FONDO CONCURSABLE PARA PROYECTOS HABITACIONALES SOLIDARIOS V REGION
 Condiciones:
 1) Proyectos ingresados al Banco de Proyectos hasta el 04/04/2003.
 2) Postulación: todos los proyectos que cumpliendo el punto 1), obtienen precalificación Definitiva o Condicionada según definición del Manual de Procedimientos.
