@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la cantidad de cien mil pesos en los gastos que orijine el funcionamiento del cuarto Congreso Científico Latino-Americano, que se verificará en el mes de diciembre próximo en la ciudad de Santiago.
