@@ -1,0 +1,1 @@
+Artículo 3°.- Facúltase al Presidente de la República para refundir el texto del Reglamento, aprobado por decreto del Ministerio de Justicia N° 4.621, de 2 de Noviembre de 1937, sobre Venta por Pisos, con la Ordenanza General de Construcciones y Urbanización, de tal modo que dicho Reglamento pase a ser un título de esta Ordenanza.
