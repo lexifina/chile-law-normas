@@ -1,0 +1,1 @@
+Artículo 5º- El profesor jefe deberá entregar a los apoderados, a lo menos dos veces en cada semestre, una información de la asistencia y de todas las calificaciones parciales obtenidas por los alumnos de su curso hasta la fecha de la información.

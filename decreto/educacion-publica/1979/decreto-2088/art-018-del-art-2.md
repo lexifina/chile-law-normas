@@ -1,0 +1,1 @@
+Artículo 18º- Antes de aplicar las pruebas de síntesis o la prueba global, los profesores procederán a revisar con sus alumnos las materias tratadas. El contenido de estas pruebas deberá corresponder a los temas fundamentales del programa desarrollado.
