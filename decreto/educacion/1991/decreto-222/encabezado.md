@@ -1,0 +1,3 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA, EN CONDICIONES QUE SEÑALA, PERTENECIENTE AL INSTITUTO PROFESIONAL DE SANTIAGO
+Núm. 222.- Santiago, 28 de Junio de 1991.- Considerando: Que, las autoridades del Instituto Profesional de Santiago requieren disponer en forma permanente de un vehículo motorizado que les permita desempeñarse en sus múltiples funciones docentes, administrativas, de difusión y de investigación; y, Visto: Lo dispuesto en el Decreto Ley No. 799, de 1974; DFL No. 12-2.345, de 1979; Dictamen No. 36.835, de 1982 de la Contraloría General de la República; Oficio RECT (O) No. 108 de 14 de Junio de 1991 de Rector del Instituto Profesional de Santiago; y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
