@@ -2,8 +2,8 @@ Artículo tercero.- La ubicación de los puntos de origen y de destino, la longi
 a) Puntos de origen y destino:
 - Punto de Origen: Paso de Buta Mallín, coordenadas UTM 5.879,9 N y 312,1 E, comuna de Antuco, provincia del Bío Bío, VIII Región.
 - Puntos de destino:
-1) Planta Petrox, camino a Lenga S/N coordenadas UTM 5.929,1 y N 667,7 E, comuna de Talcahuano, provincia de Concepción, VIII Región.
-2) Planta Gasco, Avda. Gran Bretaña 5691, coordenadas UTM 5929,6 N y 668,6 E. comuna de Talcahuano, provincia de Concepción, VIII Región.
+1) Planta Petrox, camino a Lenga S/N coordenadas UTM 5.929,1 N y 667,7 E, comuna de Talcahuano, provincia de Concepción, VIII Región.
+2) Planta Gasco, Avda. Gran Bretaña 5691, coordenadas UTM 5929,6 N y 668,6 E, comuna de Talcahuano, provincia de Concepción, VIII Región.
 3) Estación Villa Mora, predio Rol Nº 5014-1, coordenadas UTM 5.903,4 N y 666,4 E, comuna de Coronel, provincia de Concepción, VIII Región.
 Nota: Datum Provisional Sudamericano 1956.
 b) Longitud aproximada: 279 km.
