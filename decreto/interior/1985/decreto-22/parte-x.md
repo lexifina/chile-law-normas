@@ -1,0 +1,1 @@
+Acéptase, a contar del 21 de Enero de 1985, la renuncia voluntaria, presentada por don Gerardo Enrique San Martín Bustamante, Teniente de Carabineros, a su cargo de Alcalde de la Municipalidad de Camarones.
