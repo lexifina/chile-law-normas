@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese, publíquese e insértese en la recopilación que corresponde de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio Fernández Fernández, Ministro del Interior.- Alfonso Márquez de la Plata Y., Ministro de Agricultura.- Pedro Larrondo Jara, Ministro de Hacienda subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Enrique Montero Marx, Coronel de Aviación (J), Subsecretario del Interior.
