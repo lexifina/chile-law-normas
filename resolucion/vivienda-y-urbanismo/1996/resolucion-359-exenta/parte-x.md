@@ -1,0 +1,1 @@
+1° El período de postulación para la asignación de viviendas del programa de atención al adulto mayor en la Región del Maule, indicado en Resolución N° 308 de 20 septiembre 1996, se amplía hasta el 29 noviembre 1996.
