@@ -1,0 +1,1 @@
+Artículo único: Desígnase, por el lapso de cuatro años, a contar de esta fecha, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación del Colegio de Periodistas de Chile, a la señora Lidia Baltra Montaner, cédula de identidad Nª 3.637.643-0.
