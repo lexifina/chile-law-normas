@@ -1,0 +1,2 @@
+1º) Desígnase a don Juan Riquelme Chaparro, Fiscalizador grado 12º, RUT Nº 3.918.773-6, como secretario del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie de Punta Arenas.
+2º) Déjese sin efecto el nombramiento del Fiscalizador grado 12º, RUT Nº 3.643.277-2, St. Osvaldo Vivanco Poblete, como secretario del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie de Punta Arenas, ordenado por decreto supremo Nº 864, de 20 de Septiembre de 1977.
