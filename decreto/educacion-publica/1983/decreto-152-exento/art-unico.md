@@ -1,0 +1,3 @@
+Artículo único: Modificase el decreto supremo de Educación N° 3.548, de 1979, que aprueba planes y programas de estudio de la Fundación de Educación Técnico Profesional, FONTANAR, en el siguiente sentido:
+1.- Agrégase el siguiente artículo 8° "Artículo 8°: Las alumnas que hubieren aprobado el plan de estudio correspondiente a la Especialidad de Hotelería y Hogar, establecido en el artículo 1°, letra C) del presente decreto; pero que no cumplieren con los otros requisitos exigidos en el artículo 7° .para obtener el correspondiente título de subtécnico, recibirán de la Dirección de FONTANAR, un certificado de capacitación para desempeñarse como Ayudante en Hotelería y Hogar.
+2.- Los artículos 8° y 9°, pasan a ser respectivamente, 9° y l0°.
