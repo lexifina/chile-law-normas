@@ -1,0 +1,2 @@
+1. De acuerdo con lo dispuesto en las normas citadas precedentemente, y teniendo presente los documentos y el plano respectivo, ya citados, Téngase por aprobado el Instrumento de Planificación Territorial denominado ''Límite Urbano de Caleta Tortel'', correspondiente a la comuna de Tortel.
+2. Promúlguese la presente aprobación y publíquese en forma íntegra esta resolución en el Diario Oficial y un extracto de ella en un diario de circulación regional.
