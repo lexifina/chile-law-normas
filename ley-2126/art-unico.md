@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a la señora doña Fresia Prado, viuda del Ministro de la Corte de Apelaciones de Santiago, don Cárlos E. Olivos, una asignacion, por una sola vez, equivalente a un año de sueldo de que gozaba su esposo.
