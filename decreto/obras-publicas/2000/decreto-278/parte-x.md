@@ -1,0 +1,1 @@
+Por decreto MOP Nº 278, de 31 de enero del 2000, se expropió el lote de terreno Nº 127, superficie 522 m2, rol de avalúo 136-243, comuna de Paine, para la obra Concesión Internacional Ruta 5 Tramo: Santiago - Talca Sector B, Región Metropolitana y se acordó el valor de indemnización con su propietario Clovis Poblete Millán, ascendente a la cantidad de $3.705.826.
