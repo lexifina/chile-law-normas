@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a los Departamentos Municipales, Tesorería Municipal, Juzgado Policía Local; publíquese en el Diario Oficial. Archívese.- James P. Aravena San Martín, Alcalde (S).- Sergio Enrique Olmos Vásquez, Secretario Municipal (S).
