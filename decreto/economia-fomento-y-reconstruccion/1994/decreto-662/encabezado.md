@@ -1,0 +1,6 @@
+DEROGA DECRETO, ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA, DE PROPIEDAD DEL INSTITUTO FORESTAL INFOR
+Núm. 662.- Santiago, 30 de Noviembre de 1994.- Visto: Artículos Nºs 1º, 2º, 3º y 6º del DL 799 de 1974, modificado por el DFL. Nº 12-2.345 de 1979; artículo 1º número 7 del Decreto Supremo Nº 654de 1994, del Interior; Circular Nº 9.277 de 1975; Oficio Nº 08342 de 1994, de CORFO, y antecedentes que se acompañan.
+C o n s i d e r a n d o:
+Que, el Instituto Forestal INFOR., filial de la Corporación de Fomento de la Producción, ha solicitado derogar el Decreto Ex. de Economía Nº 63 de 1993, que autorizó la circulación de la Camioneta Chevrolet Luv 2.300, Año 1993, Placa Unica KP 2270-2, asignada al Director Ejecutivo de ese Instituto, en atención a que ha sido reemplazada por otro vehículo.
+Que, por otra parte, este Instituto necesita autorización para circular en días Sábados, Domingos y Festivos, exento de la obligación de usar el disco fiscal a un nuevpo vehículo de su propiedad, asignado al Director Ejecutivo, ya que éste como autoridad máxima necesita el vehículo en forma constante y frecuente para desarrollar las importantes labores inherentes a su cargo, que incluye, entre otras, la atención de proyectos con organismos internacionales y las continuas visitas de supervisión a diversas sedes regionales de INFOR.
+D e c r e t o:
