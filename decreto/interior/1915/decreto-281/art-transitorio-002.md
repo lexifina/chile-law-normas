@@ -1,0 +1,1 @@
+Art. 2º. El Presidente de la República ordenará la publicacion en el Diario Oficial del texto definitivo de la Lei de Organización i Atribuciones de las Municipalidades, arreglado conforme a la presente lei.
