@@ -1,0 +1,3 @@
+Ley núm. 5,367
+DISPONE QUE TODO PEDIMENTO SOBRE YACIMIENTOS AURIFEROS QUEDARA SOMETIDO A LAS DISPOSICIONES DEL CODIGO DE MINERIA
+Por cuanto el Congreso Nacional ha dada su aprobación al siguiente Proyecto de ley:
