@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Empresa-Educación de la Cámara de Comercio de Santiago A.G.", la cual podrá usar el nombre "Fundación Empresa-Educación CCS", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 11 de diciembre de 2000, otorgada ante el Notario Público de Santiago, don Enrique Tornero Figueroa.
