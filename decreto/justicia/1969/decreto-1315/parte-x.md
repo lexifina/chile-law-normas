@@ -1,0 +1,2 @@
+1°- Concédese personalidad jurídica a la corporación denominada "CIRCULO DE FILIACION AZUL DE LAS FUERZAS ARMADAS, TALCAHUANO", con domicilio en Talcahuano.
+2°- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas primero de Octubre de mil novecientos sesenta y ocho, veintidós de Marzo y tres de Mayo de mil novecientos sesenta y nueve, otorgadas ante el Notario de Talcahuano don Carlos Larenas Munita.
