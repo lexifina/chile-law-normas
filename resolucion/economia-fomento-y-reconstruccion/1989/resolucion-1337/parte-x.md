@@ -1,6 +1,0 @@
-Por resolución Nº 1.337, de 26 de Septiembre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a doña Carla Lüer Walper, R.U.T. No. 6.235.6561, domiciliada en la ciudad de Temuco, calle Avenida Alemania No. 0779, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en el Sector La Pasada, Río Maullín, Comuna de Maullín, Provincia de Llanquihue, X Región, en un área de 50.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1529 y la Carta del Instituto Hidrográfico de la Armada No. 724:
-Vértice A Latitud 41° 36' 03,00" S Longitud 73° 37' 09,00" W
-Vértice B Latitud 41° 36' 12,00" S Longitud 73° 36' 51,00" W
-Vértice C Latitud 41° 36' 15,00" S Longitud 73° 36' 53,00" W
-Vértice D Latitud 41° 36' 06,00" S Longitud 73° 37' 11,00" W
-El alga provendrá de centros de cultivo autorizados o praderas naturales conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
