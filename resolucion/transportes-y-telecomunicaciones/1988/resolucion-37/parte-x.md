@@ -1,0 +1,1 @@
+Delégase en los Secretarios Regionales Ministeriales de Transportes y Telecomunicaciones la facultad para fijar en sus respectivas regiones las vías por las cuales circularán los vehículos que presten servicios públicos de locomoción colectiva, con informe de Carabineros de Chile.
