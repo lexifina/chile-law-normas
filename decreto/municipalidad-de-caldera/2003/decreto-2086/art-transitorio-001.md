@@ -1,0 +1,1 @@
+Artículo 1º Transitorio: Las solicitudes de subvención para el año 2004 deberán ser presentadas en la Dirección de Administración y Finanzas antes del 3l de marzo de 2004, para su estudio y evaluación y deberán estar consideradas en el Presupuesto Anual correspondiente al año 2004.
