@@ -1,0 +1,1 @@
+Artículo transitorio.- Los recursos que se recauden, en conformidad al inciso primero del artículo 14° de la presente ley, durante el primer trimestre del año 1968 se destinará exclusivamante a un Plan Extraordinario de Obras Públicas en el departamento de Curacautín, que deberá realizar el Ministerio respectivo."
