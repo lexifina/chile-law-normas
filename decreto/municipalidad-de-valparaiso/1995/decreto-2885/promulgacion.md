@@ -1,0 +1,1 @@
+2.- Anótese, transcríbase y publíquese.- Hernán Pinto Miranda, Alcalde.- Gloria Vallejo Solís, Secretaria Municipal.
