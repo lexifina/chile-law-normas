@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Extensión Cultural Educacional y Social Levante", que podrá usar también el nombre "O.N.G. Centro Cultural Levante", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 62, con fecha 13 de mayo de 2004, ante el Notario Público de La Cisterna, don Juan Eugenio del Real Armas.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
