@@ -1,1 +1,0 @@
-Por resolución Nº 1.599 exenta, de 11 de julio de 2003, de esta Subsecretaría, autorízase a SOCIEDAD PESCA MARINA LIMITADA, para ampliar actividades pesqueras extractivas con la nave "Isla Lennox", en el área marítima comprendida entre la I a VII regiones, por fuera del área de reserva artesanal, con arrastre, sobre los recursos hidrobiológicos Gamba, Besugo y Raya.
