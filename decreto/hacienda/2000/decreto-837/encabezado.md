@@ -1,0 +1,3 @@
+DESIGNACIONES ANTE EL BANCO INTERAMERICANO DE DESARROLLO, CORPORACION INTERAMERICANA DE INVERSIONES Y BANCO INTERNACIONAL DE RECONSTRUCCION Y FOMENTO
+Núm. 837.- Santiago, 17 de julio de 2000.- Vistos: El artículo 32º, número 10, de la Constitución Política de la República de Chile,
+D e c r e t o :
