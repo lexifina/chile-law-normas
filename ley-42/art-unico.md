@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de veintitres mil novecientos cuarenta i tres pesos cincuenta i seis centavos ($ 23,943.56) en pagar las cuentas pendientes por gastos de los establecimientos penales durante el año 1892.
