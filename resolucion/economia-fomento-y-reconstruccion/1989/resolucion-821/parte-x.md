@@ -1,6 +1,0 @@
-Por resolución No. 821, de 13 de Julio de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Eliseo Aguilera Azócar, R.U.T. No. 4.675.063-2, domiciliado en la ciudad de Puerto Varas, calle Rosario No. 1271 para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el Sector denominado Panitao, Bahía Huenquillahue, Comuna de Puerto Montt, en la X Región, en un área de 18.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1376 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice A Latitud 41° 35' 43,00" S Longitud 73° 06' 22,00" W
-Vértice B Latitud 41° 35' 37,00" S Longitud 73° 06' 19,00" W
-Vértice C Latitud 41° 35' 39,00" S Longitud 73° 06' 17,00" W
-Vértice D Latitud 41° 34' 45,00" S Longitud 73° 06' 24,00" W El recurso alga será adquirido de centros de cultivo autorizados.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
