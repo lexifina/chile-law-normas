@@ -1,1 +1,0 @@
-Artículo primero transitorio: Los aportes fiscales y el crédito fiscal Universitario corresponderán a la Universidad de Bío-Bío, se determinarán en conformidad a lo establecido en los artículos 1°, 4° y 5° transitorios del DFL. N° 4, de 1981.
