@@ -1,0 +1,4 @@
+Remítase copia autorizada a la Contraloría General de la República para los efectos de lo dispuesto en el artículo 48, inciso tercero, de la Ley N° 17.997, Orgánica Constitucional de este Tribunal.
+Notifíquese a S.E. el Presidente de la República, al Contralor General de la República y al apoderado de los requirentes, regístrese y archívese. Rol N° 209." Esta resolución fue dictada por el Excmo. Tribunal Constitucional integrado por su Presidente Subrogante don Manuel Jiménez Bulnes, y sus Ministros señora Luz Bulnes Aldunate, y señores Ricardo García Rodríguez, Osvaldo Faúndez Vallejos, Servando Jordán López y Juan Colombo Campbell.
+Dios guarde a US.- Manuel Jiménez Bulnes, Presidente Subrogante.- Rafael Larraín Cruz, Secretario.
+Al señor Contralor General de la República Don Osvaldo Iturriaga Ruiz Presente
