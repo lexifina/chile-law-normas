@@ -1,0 +1,1 @@
+Artículo Nuevo. La jornada ordinaria de trabajo del personal a que se refiere el Art. 1° transitorio del DFL N.I. N° 280, (Guerra) N° 5, de 1968, será establecida por las respectivas Instituciones, mediante D/S. firmado por el Presidente de la República.
