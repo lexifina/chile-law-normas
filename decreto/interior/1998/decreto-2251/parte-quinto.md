@@ -1,0 +1,1 @@
+Artículo quinto: Concédese, por gracia, a cada uno de los menores: Juan Humberto Naguil Ibáñez, Rut. 16.337.876-0; Evelyn del Carmen Naguil Ibáñez, Rut. 16.263.640-5 y Germán Rodolfo Naguil Ibáñez, Rut. 17.531.205-6, una pensión equivalente al 25% de un ingreso mínimo mensual.
