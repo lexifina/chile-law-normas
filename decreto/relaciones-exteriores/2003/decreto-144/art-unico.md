@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio sobre Transporte Aéreo y su Anexo entre el Gobierno de la República de Chile y la República Popular China relacionado con el Transporte Aéreo Civil, suscrito el 3 de junio de 1996; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
