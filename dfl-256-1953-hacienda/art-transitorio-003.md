@@ -1,1 +1,0 @@
-Artículo 3.o Concédese al personal en actual servicio de la Administración Pública un plazo de dos años, contados desde la vigencia del presente Estatuto, para acogerse a los beneficios de la ley N.o 10,986, sobre continuidad de la Previsión.

@@ -1,1 +1,0 @@
-Artículo 5.o Suspéndese definitivamente el descuento de una tercera parte de los aumentos de sueldo establecidos para el personal de la Corporación de Reconstrucción por decreto de Hacienda N.o 3,316, de 27 de Abril de 1949, en los casos de ascensos o aplicación del artículo 46 de la ley 8,282.
