@@ -1,0 +1,1 @@
+Art. 2.o Amplíase hasta el 30 de Junio de 1930 el plazo para solicitar del Presidente de la República, en conformidad a las disposiciones de esta ley, el reconocimiento de validez de los títulos de dominio.
