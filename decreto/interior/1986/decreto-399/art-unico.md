@@ -1,0 +1,5 @@
+Artículo único.- Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los estatutos de las Juntas de Vecinos que indica:
+- "Santiago Oeste", Unidad Vecinal N° 20, Comuna de Estación Central (ex - Unidad Vecinal N° 4, 4ª Agrupación, Comuna de Santiago), aprobado por Decreto Supremo de Interior 170 de 21 de Enero de 1970, Diario Oficial 27.635, de 1970, Expediente 149/70, Región Metropolitana.
+- "General Velásquez", Unidad Vecinal N° 21, Comuna de Estación Central (ex - "La Palma", Unidad Vecinal N° 10, 4ª Agrupación, Comuna de Santiago), aprobado por Decreto Supremo de Interior 1.169 de 18 de Agosto de 1971, Diario Oficial 28.039, de 1971, Expediente 4.313/71, Región Metropolitana.
+- "Población Santiago", Unidad Vecinal N° 32, Comuna de Estación Central (ex - Unidad Vecinal N° 14, 4ª Agrupación, Comuna de Santiago), aprobado por Decreto Supremo de Interior 67 de 09 de Enero de 1970, Diario Oficial 27.635, de 1970, Expediente 187/70, Región Metropolitana.
+Inscríbase en los registros correspondientes.
