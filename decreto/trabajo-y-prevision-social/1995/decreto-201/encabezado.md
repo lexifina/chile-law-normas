@@ -1,0 +1,3 @@
+MODIFICA PROGRAMA DEL FONDO UNICO DE PRESTACIONES FAMILIARES Y SUBSIDIOS DE CESANTIA, PARA EL EJERCICIO DEL AÑO 1995
+Núm. 201.- Santiago, Diciembre 26 de 1995.- Vistos: lo dispuesto en los artículos 21 y 23 del D.F.L. N° 150, de 1981, del Ministerio del Trabajo y Previsión Social; el artículo 1° de la Ley N° 18.418; la Ley N° 18.867; el artículo 1° de la Ley N° 18.987; el artículo 7° de la Ley N° 19.355; la Ley N° 19.356; el artículo 3° de la Ley N° 19.392; el D.S. N° 654, de 1994, del Ministerio del Interior; el D.S. N° 1.476, de 1995, del Ministerio de Hacienda, y lo informado por la Superintendencia de Seguridad Social.
+D e c r e t o:
