@@ -1,0 +1,3 @@
+1.- A contar de la fecha de publicación del presente decreto el Pasaje denominado ''El Dante'', ubicado por Avenida Cuarto Centenario, altura del 6.300, según plano de loteo L-440, aprobado por la resolución Nº 167, de 30 de julio de 1963, de Dirección de Obras Municipales, pasará a denominarse ''Pasaje Cuarto Centenario''.
+2.- El Departamento de Relaciones Públicas procederá a publicar un extracto del presente decreto en el Diario Oficial y 2 publicaciones en el diario El Mercurio.
+3.- La Dirección de Tránsito y Transporte Público procederá a colocar la señalización en dicho pasaje con el nombre de ''Pasaje Cuarto Centenario'', oficiando a Carabineros de Chile, Correos e Investigaciones.
