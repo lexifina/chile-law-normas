@@ -1,0 +1,2 @@
+Tómese razón, anótese, comuníquese y publíquese en el Diario Oficial y en el Boletín Oficial de la Fuerza Aérea de Chile.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Carvajal Prado, Vicealmirante, Ministro de Relaciones Exteriores y Ministro de Defensa Nacional interino.
+Lo que se transcribe para su conocimiento.- Juan Pablo González G., Coronel de Aviación (A), Subsecretario de Aviación.
