@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE CONCEPCION Núm. 297 exenta.- Concepción, 9 de Septiembre de 1994.- Visto: El artículo 3° de la Ley N° 18.696, la Resolución N° 36 del año 1991, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el oficio N° 1360 de fecha 26.08.94 de la I. Municipalidad de Concepción y el oficio N° 1363 de fecha 27.07.94 de la Prefectura de Carabineros de Concepción.
+Resuelvo:
