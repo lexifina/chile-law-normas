@@ -1,0 +1,1 @@
+1.- Desígnase a D. José Miguel Insulza Salinas, como Ministro Secretario General de la Presidencia de la República, subrogante, a contar desde el 4 y hasta el 17 de febrero de 2002, ambas fechas inclusive.
