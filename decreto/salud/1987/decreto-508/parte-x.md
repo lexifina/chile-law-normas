@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Erico Sigisfredo Vyhmeister Tzschabran, RUN. 3.526.771-9, en el cargo de Secretario Ministerial de Salud de la Región Metropolitana, grado 4° E.U.S., 40% de asignación de responsabilidad superior y 80% de asignación profesional, en calidad de interino en el Ministerio de Salud, a contar del 03 de Agosto de 1987.
+2.- Declárase que el desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que con la presente designación el Dr. Vyhmeister Tzschabran conserva la propiedad del cargo de Director del Servicio de Salud Metropolitano Central, grado 4° E.U., del cual es titular.
+4.- Cárguese el gasto correspondiente a los Items 21-01-001, 21-02-006 y 21-02-002 del Presupuesto del Ministerio de Salud
