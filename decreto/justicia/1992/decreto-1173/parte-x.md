@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Ilustre Municipalidad de Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 138, con fecha 24 de octubre de 1991, y la escritura pública otorgada con fecha 15 de julio de 1992, ambos en la Notaría de Concepción, de don Humberto Faúndez Rivera.
