@@ -1,0 +1,1 @@
+Artículo 2°.- Quienes hubieren renunciado a los beneficios del sistema por alguna de las causales establecidas en el artículo 27 del decreto supremo N° 507, de 1999, del Ministerio de Agricultura, mantendrán la totalidad de los derechos que tal cuerpo normativo les reconoció con ocasión de la renuncia, para los efectos de una nueva postulación.
