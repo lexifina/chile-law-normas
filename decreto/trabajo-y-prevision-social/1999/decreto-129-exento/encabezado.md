@@ -1,0 +1,7 @@
+ASIGNA VEHICULOS QUE INDICA Y LOS EXCEPTUA DE LA PROHIBICION DE CIRCULAR EN DIAS QUE SEÑALA Y DE LA OBLIGACION DE USAR DISCO DISTINTIVO
+Núm. 129 exento.- Santiago, 30 de junio de 1999.- Vistos: Lo dispuesto en los artículos 1º y 3º del decreto ley Nº 799, de 1974, modificado por el decreto con fuerza de ley Nº 12-2.345, de 1979, del Ministerio del Interior; en el decreto supremo Nº 654, de 1994, del Ministerio del Interior; lo previsto en la resolución Nº 520, de 1996, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55, de 1992 de la Contraloría General de la República y sus modificaciones, y
+Considerando:
+1.- Que se hace necesario asignar vehículos motorizados a los señores Secretarios Regionales Ministeriales del Trabajo y Previsión Social de las regiones V, VI y VIII.
+2.- Que para el correcto y adecuado desempeño de las funciones inherentes a dichos cargos, atendida su naturaleza propia, se hace necesario eximir a los referidos vehículos de la prohibición de circular durante los días sábado en la tarde, domingo y festivos, como también de la obligación de usar disco distintivo, según corresponda.
+3.- Que asimismo resulta necesario destinar al Sr. Secretario Regional Ministerial del Trabajo y Previsión Social de la V Región el vehículo asignado al Sr. Ministro del Trabajo y Previsión Social, automóvil Peugeot, modelo 505 mecánico, año 1991 color gris tungsteno, motor 8912, en virtud del decreto supremo exento Nº 91, de 9 de octubre de 1991.
+D e c r e t o:
