@@ -1,0 +1,2 @@
+1.- Autorízase la revalorización, mediante sobrecarga efectuada en Casa de Moneda de Chile, de los sellos de valor $ 10 correspondiente a la emisión "PERSONAJES TIPICOS", con un valor de $ 15 y un tiraje de 1.030.000 ejemplares.
+2.- Autorízase a la Gerencia de Finanzas, para que cancele a Casa de Moneda de Chile, la cantidad de $ 60.415 (sesenta mil cuatrocientos quince pesos), incluido el IVA. Impútese el gasto al Item 23-24-002, Bienes y Servicios para producción, sellos, folletos y cupones respuesta del presupuesto corriente de la Empresa de Correos de Chile.
