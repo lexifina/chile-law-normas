@@ -1,0 +1,1 @@
+1º.- Facúltase a los Directores de los Servicios de Vivienda y Urbanización, en adelante Serviu, para designar, mediante resoluciones, como Entidades Receptoras Calificadas para acceder al Sistema de Información y Postulación Vía Internet, en adelante
