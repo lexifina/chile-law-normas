@@ -1,0 +1,3 @@
+AUTORIZA LA IMPORTACION Y LIBERA DEL PAGO DE DERECHOS QUE INDICA LA INTERNACION DEL VEHICULO QUE SEÑALA Y MODIFICA LA LEY 12.120
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
