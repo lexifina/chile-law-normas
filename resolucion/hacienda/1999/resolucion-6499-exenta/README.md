@@ -1,0 +1,6 @@
+# Resolución 6499 EXENTA de 1999, Ministerio de Hacienda: AUTORIZA A COMPAÑIA DE PETROLEOS DE CHILE S.A. A EXIMIRSE DE REQUISITOS ESTABLECIDOS EN LA RESOLUCION Nº EX. 1.661, DE 1985, RESPECTO DE GUIAS DE DESPACHO QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=189635&idVersion=2001-09-22>
+- Date: 2001-09-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de septiembre de 2001 (2001-09-22); publicada en el Diario Oficial el 22 de septiembre de 2001, promulgada el 29 de septiembre de 1999)
+- Text layer: html
+- Units: full text (no article headings found)
