@@ -1,0 +1,1 @@
+Artículo 5° .- Hasta que entren en vigencia los reglamentos a que se refiere el artículo anterior, el Rector conservará sus facultades y atribuciones legales y reglamentarias y esta universidad se regirá, en lo que proceda, por las normas que le son actualmente aplicables.

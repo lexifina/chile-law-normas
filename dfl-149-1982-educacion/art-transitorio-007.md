@@ -1,0 +1,1 @@
+Artículo 7°.- Facultáse al Rector para constituir el primer Consejo Académico y los primeros Consejos de Facultad. Asimismo, nombrar a los miembros de la primera Junta Directiva que le corresponde designar al Consejo Académico.
