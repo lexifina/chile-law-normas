@@ -1,0 +1,2 @@
+ACEPTA RENUNCIA A DESIGNACION DE REPRESENTANTE DEL PRESIDENTE DE LA REPUBLICA ANTE LA JUNTA DIRECTIVA DE LA UNIVERSIDAD METROPOLITANA DE CIENCIAS DE LA EDUCACION Núm. 858.- Santiago, 14 de Diciembre de 1993.- Visto: Lo dispuesto en el D.F.L. N° 1, de 1986; Decreto Supremo de Educación N° 504, de 1990; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:

@@ -1,0 +1,1 @@
+Artículo Unico: Acéptase a contar de la fecha del presente decreto, la renuncia a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación, presentada por don Alvaro Góngora Escobedo.
