@@ -1,0 +1,2 @@
+1.- Modifíquese la Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios, aprobada mediante Decreto Alcaldicio N° 022/87 del 20 de Enero de 1987, en el sentido que se agrega al artículo 14 en el punto N° 12 de dicha Ordenanza, lo siguiente:
+12)) Quedará exenta del pago de los derechos establecidos en la presente Ordenanza, la construcción de la Segunda Etapa de las Viviendas Progresivas acogidas al Decreto Supremo N° 140 (MINVU) del 14 de Agosto de 1990.
