@@ -1,0 +1,3 @@
+ESTABLECE NORMAS PARA EVITAR EMANACIONES O CONTAMINANTES ATMOSFERICOS DE CUALQUIERA NATURALEZA
+Núm. 144.- Santiago, 2 de mayo de 1961.- Visto: lo dispuesto en el artículo 5°, letra b), y el artículo 26°, N° 4, del Código Sanitario; artículo 63°, letra g), de la ley 10.383; artículo 1°, letra g), del decreto 755, 26 de septiembre de 1952, y el artículo 17° del decreto 762, de 6 de septiembre de 1956, del Ministerio de Salud Pública, y teniendo presente lo solicitado por el Director General de Salud en oficios 1.709, de 28 de enero, y 7.388, de 8 de abril, del presente año, respectivamente,
+Decreto:
