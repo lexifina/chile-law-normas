@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA LOCAL Y EL PLANO REGULADOR INTERURBANO PUERTO AYSEN-PUERTO CHACABUCO
+Puerto Aysén, 21 de octubre de 2003.- La alcaldía decreta hoy lo que sigue:
+Núm 2.582.- Vistos: Lo establecido en los artículos 43, 45 y 61 del DFL 458/75 Ley General de Urbanismo y Construcciones, los artículos 2.1.10. al 2.1.12. del D.S. 47/92 Ordenanza General de Urbanismo y Construcciones, el artículo 11º letra d del D.S. Nº 397/76 (V y U), el artículo 56 de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, el acuerdo Nº 150 del Honorable Concejo de la Ilustre Municipalidad de Aysén, adoptado en sesión Nº 42 del 29 de abril de 2002, el acuerdo Nº 283 del Honorable Concejo de la Ilustre Municipalidad de Aysén, adoptado en sesión ordinaria Nº 82 de fecha 14 de octubre de 2003, y; Teniendo presente: Las atribuciones que me confiere la ley Nº 18.695, de 1988, Orgánica Constitucional de Municipalidades y sus posteriores modificaciones,
+Decreto:
