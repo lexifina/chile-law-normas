@@ -1,0 +1,3 @@
+MODIFICA EL REGLAMENTO DEL CEREMONIAL PUBLICO Y PROTOCOLO
+Núm. 1.090.- Santiago, 31 de julio de 1996.- Vistos: La Constitución Política de la República, artículo 32 N° 8; el DFL N° 161 del año 1978 del Ministerio de Relaciones Exteriores; el Decreto Supremo N° 150 del año 1990, del Ministerio de Relaciones Exteriores que contiene el Reglamento del Ceremonial Público y Protocolo y sus modificaciones posteriores efectuadas por los Decretos Supremos N° 1.455 del año 1991, N° 957 del año 1992, N° 154 del año 1994, N° 241 del año 1994 y N° 591 del año 1994, todos del Ministerio de Relaciones Exteriores.
+D e c r e t o:
