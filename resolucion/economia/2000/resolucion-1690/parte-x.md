@@ -1,0 +1,3 @@
+1.- Los buzos mariscadores inscritos en el Registro
+Artesanal de la XII Región, en la sección pesquería del recurso Loco Concholepas concholepas, que efectúen actividades extractivas en el período autorizado mediante decreto exento Nº 291, de 2000, del Ministerio de Economía, Fomento y Reconstrucción, deberán revalidar la vigencia de los Certificados de Asignación de las Cuotas Individuales Iniciales de Extracción, otorgados de conformidad con lo dispuesto mediante resolución Nº 1.010, de 2000, de esta Subsecretaría, en cualquier oficina del Servicio Nacional de Pesca correspondiente a la XII Región, previo al inicio de sus actividades.
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca.
