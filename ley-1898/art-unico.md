@@ -1,0 +1,1 @@
+Artículo único . Concédese un suplemento de diez mil pesos ($ 10,000) al ítem 48 de la partida 2.a del presupuesto correspondiente al Ministerio del Interior, que consulta fondos para atender a los gastos jenerales de la Secretaría de la Cámara de Diputados.
