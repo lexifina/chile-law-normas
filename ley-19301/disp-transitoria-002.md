@@ -1,0 +1,1 @@
+Artículo segundo.- Las entidades clasificadoras de riesgo dispondrán de un plazo de seis meses para adecuarse al requerimiento patrimonial dispuesto por el artículo 72, y de un plazo de dos años para adecuarse al requerimiento de dispersión de ingresos por el artículo 82 bis.
