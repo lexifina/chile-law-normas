@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO Miéntras no se produzca alguna vacancia en los empleos de relator de la Corte Suprema, el número de esos empleos será de tres, con el sueldo anual de tres mil quinientos pesos. Producida la vacancia, rejirá la reduccion establecida en el artículo 1.°.
