@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club del Rodeo Chileno de El Sauce", con domicilio en ia provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de septiembre de 1984 y 28 de febrero de 1989, otorgadas ante los Notarios Públicos de Los Andes, don Eduardo Pinto Peralta y don Jorge Rodríguez Gaete, suplente de doña Marta Rivas Schulz, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada entidad.
