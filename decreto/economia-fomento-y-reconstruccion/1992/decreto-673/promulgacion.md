@@ -1,0 +1,2 @@
+Publíquese, comuníquese y tómese razón, PATRICIO AYLWIN AZOCAR, Presidente de la República.- Jorge Marshall Rivera, Ministro de Economía, Fomento y Reconstrucción.- Alejandro Foxley Rioseco, Minstro de Hacienda.-Alejandro Hales Jamarne, Ministro de Minería.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Alvaro Briones Ramírez, Subsecretario de Economía, fomento y Reconstrucción.
