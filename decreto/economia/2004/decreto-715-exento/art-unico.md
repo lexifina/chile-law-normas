@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase la vigencia del decreto exento Nº 630, de 2004, el Ministerio de Economía, Fomento y Reconstrucción. que estableció una venda biológica para el recurso Anchoveta Engraulis ringens, en el área marítima comprendida entre el límite norte de la I Región y el límite sur de la II Región, hasta las 24:00 horas del día 12 de septiembre de 2004.
