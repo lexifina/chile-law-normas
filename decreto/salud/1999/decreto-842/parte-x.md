@@ -1,0 +1,4 @@
+1.- Desígnase en el Ministerio de Salud al Dr. Iván Renato Paul Espinoza, RUN 6.791.371-K, en el cargo de Secretario Regional Ministerial de Salud de la VIII Región, grado 2° EUS, 40% de asignación de responsabilidad superior y la asignación profesional correspondiente estipulada en el Art. 19° de la ley N° 19.185, en calidad de titular, a contar del 1° de diciembre de 1999.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que el Dr. Paul Espinoza, se desempeñó hasta el 30 de noviembre de 1999, como Director del Hospital de Chillán, presentó su renuncia voluntaria a contar del 1° de diciembre del mismo año.
+4.- Impútese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-006 del Presupuesto del Ministerio de Salud.
