@@ -1,0 +1,2 @@
+ARTICULO UNICO.- Autorízase a la Municipalidad de la Ligua, para contratar un empréstito hasta por la suma de diez mil pesos ($ 10,000), que destinará a hacer reparaciones en el edificio de "El Pocito", arrendado al Fisco para el funcionamiento de la Escuela Superior de Hombres i a la construccion de una Sala de Espectáculos.
+El plazo para la estincion de esta deuda, por medio de las amortizaciones, no podrá exeder de veinte años.
