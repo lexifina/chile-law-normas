@@ -1,0 +1,1 @@
+"Artículo único.- Elévase, por gracia, a dos mil cuatrocientos pesos ($ 2,400), la pension anual de que actualmente disfruta la viuda e hijas solteras del jeneral de division, don José Manuel 2.o Novoa".
