@@ -1,0 +1,2 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 44°, 45° y 49° del Estatuto del Club Deportivo "Real Juventud", Unidad Vecinal No. 1, Comuna de Cerro Navia, (ex-Unidad Vecinal No. 21, Comuna de Pudahuel), aprobado por Decreto Supremo de Interior 851 de 31 de Julio de 1980, Diario Oficial 30.755, de 1980, Expediente 2929, Región Metropolitana.
+Inscríbase en los registros correspondientes.
