@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional Sexta Región, publíquese en el Diario Oficial de la República, Transcríbase a las unidades municipales, regístrese y archívese.- Armando Echeverría Pino, Alcalde.- Julio Piña Rojas, Secretario Municipal (S).
