@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar del 5 de marzo de 2002, por el período legal de tres años, la designación del arquitecto don Hernán Montecinos Barrientos, como representante del Colegio de Arquitectos de Chile ante el Consejo de Monumentos Nacionales.
