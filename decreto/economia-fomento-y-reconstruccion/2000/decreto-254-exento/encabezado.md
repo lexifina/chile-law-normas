@@ -1,0 +1,7 @@
+ESTABLECE VEDA BIOLOGICA PARA RECURSO PULPO EN AREA Y PERIODO QUE INDICA
+Núm. 254 exento.- Santiago, 29 de junio de 2000.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca, en memorándum (R. Pesq.) Nº 23 de 15 de mayo de 2000; por el Consejo Zonal de Pesca de las I y II Regiones en ordinario Nº 009, de fecha 16 de mayo de 2000; por el Consejo Zonal de Pesca de las III y IV Regiones en ordinario Nº 43, de 29 de mayo de 2000; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el DFL Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el DS Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción; los DS Nº 137 de 1985 y el decreto exento Nº 489 de 1998, ambos del Ministerio de Economía, Fomento y Reconstrucción; el DS Nº 654, de 1994, del Ministerio del Interior; la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando:
+Que es necesario establecer una veda biológica para resguardar el proceso reproductivo del recurso Pulpo (Familia Octopodidae) en el área marítima comprendida entre el límite norte de la I Región y el límite sur de la IV Región.
+Que el artículo 3 letra a) de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para decretar vedas biológicas por especie en un área determinada.
+Que esta medida de conservación se ha comunicado previamente a los Consejos Zonales de Pesca correspondientes.
+D e c r e t o:
