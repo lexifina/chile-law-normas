@@ -1,0 +1,4 @@
+1º Otórgase a los Directores de los Servicios de Salud Sur, Sur-Oriente, Oriente, Norte, Central y Occidente de la Región Metropolitana las siguientes facultades extraordinarias, con el objeto de enfrentar el notable aumento de enfermedades respiratorias en dicha Región:
+a) Adquisición directa de insumos o equipamientos destinados a las atenciones respiratorias, sin efectuar cotizaciones, licitación pública u otras exigencias de la normativa aplicable a éstas.
+b) Contratación de personal adicional, de acuerdo a las normas del Código del Trabajo, en conformidad con lo dispuesto en el artículo 10 del Código Sanitario.
+2º.- Este decreto supremo tendrá trámite extraordinario de urgencia, en atención a que se trata de medidas que deben adoptarse a la mayor brevedad posible para hacer frente al aumento de las mencionadas enfermedades.
