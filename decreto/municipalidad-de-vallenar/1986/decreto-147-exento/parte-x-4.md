@@ -1,0 +1,2 @@
+LIQUIDACION Y PAGO DE LOS DERECHOS
+Artículo Segundo: La Unidad de Servicios Traspasados de la Ilustre Municipalidad de Vallenar, a través de la Sección Cementerio Confeccionará la liquidación de los Derechos que proceda, según los cobros establecidos en esta Ordenanza entregándose su giro o boleta al contribuyente, quien deberá enterar su pago en la Sección Contabilidad y Tesorería de esta Unidad en los plazos fijados.
