@@ -1,0 +1,4 @@
+MODIFICA Y COMPLEMENTA RESOLUCION Nº J/0267, DE 1997
+(Resolución)
+Núm. J/0335.- Puerto Montt, 1 de abril de 1997. Vistos Estos Antecedentes: La necesidad de modificar y complementar la Resolución Sanitaria Nº J/0267 del 12 de marzo de 1997 debido a la disminución de la extracción y comercialización de mariscos bivalvos, por término de la Semana Santa y fijar un puerto de desembarco para todos los mariscos provenientes de la XI Región, manteniéndose los controles rutinarios para evitar el riesgo de consumo de productos contaminados con el fenómeno de Marea Roja; Teniendo Presente: lo dispuesto en la Resolución Nº J/0267 del 12-03-97, el Decreto Ley Nº 2763/79, Decreto Supremo Nº 42/86, Decreto Supremo Nº 523/96, y lo previsto en los artículos 3, 108 y siguientes del Código Sanitario, artículos 2, 3, 9 y 12 del Reglamento Sanitario de los Alimentos, aprobado por Decreto Supremo Nº 60/82 del Ministerio de Salud, dicto la siguiente,
+Resolución:
