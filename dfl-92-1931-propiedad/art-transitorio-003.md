@@ -1,0 +1,1 @@
+3.o Mientras funciona el Ministerio de Tierras, Bienes Nacionales y Colonización, la aplicación de este decreto con fuerza de ley corresponderá al Ministerio de la Propiedad Austral, cuyos servicios van a quedar comprendidos en aquél.
