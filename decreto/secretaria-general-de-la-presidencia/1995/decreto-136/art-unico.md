@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia voluntaria presentada por don José Mario Goñi Carrasco, R.U.T. N° 3.868.198-2, al cargo de Director Ejecutivo de la Comisión Nacional del Medio Ambiente (Conama), a contar desde el 26 de julio de 1995.
