@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Club Aéreo de San Antonio", con domicilio en dicha ciudad, y
+2.o Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que dan testimonio las escrituras públicas adjuntas otorgadas ante el notario público de San Antonio don Carlos Vergara Ruiz, con fechas 3 de Julio de 1943 y 8 de Febrero de 1945.
