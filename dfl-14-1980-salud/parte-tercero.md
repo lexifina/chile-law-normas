@@ -1,25 +1,36 @@
 ARTICULO TERCERO.- Fíjase la siguiente planta de personal afecto a la ley número 15.076, del Servicio de Salud: Libertador General Bernardo O'Higgins.
 -------------------------------------------------------
-Denominación Horas Semanales Número de Cargos
+Horas Número
+Escalafones/Cargos Semanales de cargos
 -------------------------------------------------------
-A Médicos Cirujanos
-Médico Cirujano___ -- 28 24
-Médico Cirujano___ 22 -- 22
-Médico Cirujano___ 22 -- 28 11
-Médico Cirujano___ 33 -- 18
-Médico Cirujano___ 33 -- 28 1
-Médico Cirujano___ 44 -- 11
-----
-87
-B Odontólogos
-Odontólogo________ -- 28 4
-Odontólogo________ 22 -- 16
-Odontólogo________ 44 -- 16
-----
-36
-C Químicos Farmacéuticos
-Químico Farmacéutico 44 -- 3
----
-3
+A. Médicos Cirujanos
+Médico Cirujano 11 1
+Médico Cirujano 22 38
+Médico Cirujano 28 40
+Médico Cirujano 33 25
+Médico Cirujano 44 38
+Médico Cirujano 22-28 14
 -----
-TOTAL CARGOS 126
+156
+B. Odontólogos o Cirujanos
+Dentistas
+Odontólogo o Cirujano
+Dentista 22 15
+Odontólogo o Cirujano
+Dentista 28 6
+Odontólogo o Cirujano
+Dentista 33 2
+Odontólogo o Cirujano
+Dentista 44 19
+-----
+42
+C. Químicos Farmacéuticos
+Químico Farmacéutico 44 2
+-----
+2
+D. Bioquímicos
+Bioquímico 44 1
+_____
+1
+Total Cargos: 201
+-------------------------------------------------------
