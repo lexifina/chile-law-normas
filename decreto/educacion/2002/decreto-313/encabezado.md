@@ -1,0 +1,7 @@
+REGLAMENTA PROGRAMA FONDO DE PROYECTOS DE MEJORAMIENTO EDUCATIVO
+Núm. 313.- Santiago, 30 de diciembre de 2002.- Considerando:
+Que el Estado tiene el deber de cautelar el mejoramiento de la Educación en todos sus niveles, Que, los desafíos que plantea la Reforma Educacional a las políticas del Sector, en términos de continuar incrementando la calidad y equidad de la educación, demandan a programas como el "Fondo de Proyectos de Mejoramiento Educativo", que se refocalicen sus objetivos y se readecuen los procedimientos que deben orientar su accionar en el sistema escolar, Que, es necesario aportar desde el Fondo de Proyectos de Mejoramiento Educativo al fomento de una cultura de la excelencia, que favorezca mayor autonomía en la toma de decisiones por parte de los docentes y establecimientos en el ámbito pedagógico curricular y gestión institucional,
+Que, para mejorar los resultados de aprendizaje que obtienen los alumnos y alumnas es necesario, en el contexto de la reforma educacional, apoyar el desarrollo curricular a nivel del aula,
+Que, es necesario reglamentar las acciones de carácter permanente que regularán técnicamente los procedimientos para las futuras convocatorias de propuestas de Mejoramiento Educativo que formulen mediante proyectos, los docentes de los establecimientos del país, y
+Visto: Lo dispuesto en ley Nº 18.956, art. 1º, 2º y 4º; glosa Nº 9 del Programa 01 de la Subsecretaría de Educación de la ley Nº 19.842 y resolución Nº 520 de 1996 de la Contraloría General de la República,
+D e c r e t o:
