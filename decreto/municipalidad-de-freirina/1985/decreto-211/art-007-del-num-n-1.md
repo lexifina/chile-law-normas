@@ -1,0 +1,1 @@
+Art. 7°.- La fiscalización del cumplimiento de la presente Ordenanza será efectuada por Carabineros de Chile y por Funcionarios Municipales, y las Multas que se apliquen a los infractores serán sancionados por el Juzgado de Policía Local.
