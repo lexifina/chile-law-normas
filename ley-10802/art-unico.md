@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de don Santiago Davidson Muñoz, los 4 años y 5 meses que sirvió en las Municipalidades de Chimbarongo y Maipú.
