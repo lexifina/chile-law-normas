@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. N° 104, (V. y U.), de 1987, en el sentido de reemplazar en el inciso primero de su artículo 20 la locución "seis meses", por la expresión "un año, contado desde la fecha de la anotación del traspaso respectivo en el Conservador de Bienes Raíces.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
