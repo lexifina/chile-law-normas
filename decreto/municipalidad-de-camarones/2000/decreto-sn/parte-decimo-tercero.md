@@ -1,0 +1,1 @@
+Artículo décimo tercero: Los infractores a la presente ordenanza serán denunciados al Juzgado de Policía Local que corresponda de Arica, el que podrá sancionarlos con la multa máxima correspondiente de acuerdo al art. 10 de la ley 18.695. Lo anterior, sin perjuicio que el municipio pueda ejercer las acciones civiles para el cobro de los derechos municipales pertinentes.
