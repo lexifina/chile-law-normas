@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto Chileno de Derecho Notarial", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de junio de 2001 y 3 de abril de 2002, otorgadas ante el Notario Público de Santiago, don Luis Poza Maldonado.
