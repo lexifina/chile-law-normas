@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Gente de la Calle", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 23 de octubre de 2001 y 17 de diciembre de 2002, ambas otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
