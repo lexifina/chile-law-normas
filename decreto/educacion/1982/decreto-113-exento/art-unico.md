@@ -1,0 +1,2 @@
+Artículo único.- Autorízase el funcionamiento al Centro de Formación Técnica "Instituto de Lenguas y Capacitación Profesional Sociedad Limitada" (INLECAP Ltda), cuyo fin es la docencia a nivel técnica para egresados de enseñanza media, en el área de servicios.
+Las carreras que imparte, los títulos que otorgue y las normas de promoción, evaluación y titulación se aprobarán por resolución del Subsecretario de Educación.
