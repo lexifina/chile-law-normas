@@ -1,0 +1,2 @@
+"Artículo único.- Declárase que el alcance de la ley Nº 11.001 es el de conceder al señor Sergio Gana Lagos el derecho a computar el tiempo servido especialmente para obtener el beneficio de la jubilación.
+Para estos efectos será de cargo del beneficiario el pago de las imposiciones correspondientes al tiempo reconocido en el inciso anterior, y la Caja Nacional de Empleados Públicos y Periodistas deberá recibirlo, calculándolo sobre la base de su primer sueldo mensual imponible en dicha Caja, con un interés del 6% anual.".
