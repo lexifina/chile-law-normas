@@ -1,0 +1,6 @@
+APRUEBA CARTA-CONVENIO ENTRE LA ORGANIZACION PANAMERICANA DE LA SALUD Y EL GOBIERNO DE CHILE MEDIANTE LA CUAL SE INCORPORA A CHILE A LA RED PANAMERICANA DE MUESTREO NORMALIZADO DE CONTAMINACION DEL AIRE
+Núm. 723.- Santiago, 15 de Noviembre de 1978.- Visto: lo dispuesto en los decretos leyes N°s. 1 y 9, de 1973; 247 y 527, de 1974, y lo previsto en el Acuerdo Básico sobre Asistencia Técnica celebrado entre el Gobierno de Chile y las Agencias Especializadas de Naciones Unidas de 1957, promulgado por decreto supremo N° 545, del Ministerio de Relaciones Exteriores publicado en el Diario Oficial de 24 de Octubre de 1960, y
+Considerando:
+Que el Gobierno de la República de Chile ha participado ya durante algún tiempo en este programa, y con la colaboración de la Organización Panamericana de la Salud se han instalado estaciones de muestreo integradas a la Red Panamericana de Muestreo Normalizado de la Contaminación del Aire y dada la conveniencia para la salud pública de contar con datos de esta naturaleza.
+Que para poder hacer uso de los beneficios previstos en el Acuerdo Básico sobre Asistencia Técnica antes mencionado, el Gobierno de la República de Chile suscribió la correspondiente Carta-Convenio con el Director de la Oficina Sanitaria Panamericana.
+Decreto:
