@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para invertir, hasta la cantidad de 20,000 pesos, en integrar el sueldo de 10,000 pesos que corresponde a cada uno de los cuatro injenieros de la Direccion Fiscal de Salitreras por el año de 1911.
