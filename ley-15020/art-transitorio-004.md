@@ -1,0 +1,1 @@
+Artículo 4°- Mientras entren en vigor las plantas del Consejo Superior de Fomento Agropecuario, en conformidad a lo dispuesto en el artículo 44° de la presente ley, el Presidente de la República podrá poner a disposición de ese Servicio los profesionales, técnicos o administrativos que sean necesarios para su funcionamiento.
