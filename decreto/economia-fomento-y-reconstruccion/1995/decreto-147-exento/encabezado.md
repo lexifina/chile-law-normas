@@ -1,0 +1,3 @@
+MODIFICA DECRETO EXENTO QUE INDICA
+Núm. 147 exento.- Santiago, 3 de Agosto de 1995.- Visto: Lo informado por la Subsecretaría de Pesca en Memorándum Técnico N° 134, de 27 de Julio de 1995 del Departamento de Pesquerías; el artículo 32 N° 8 de la Constitución Política del Estado; lo dispuesto en el D.F.L. N° 5, de 1983; la Resolución N° 55, de 1992 y sus modificaciones, de la Contraloría General de la República; la comunicación previa de la Subsecretaría de Pesca dirigida al Consejo Zonal de Pesca de la X y XI Región de fecha 28 de Julio de 1995; el Decreto Exento N° 126, de 1995, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. N° 654 de 1994 y sus modificaciones, del Ministerio del Interior; la Ley N° 18.892 y sus modificaciones.
+D e c r e t o:
