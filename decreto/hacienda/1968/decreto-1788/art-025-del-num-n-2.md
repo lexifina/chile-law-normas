@@ -1,0 +1,5 @@
+Artículo 25.- Se entiende por rendimiento y eficiencia el volumen y calidad de trabajo realizado. La rapidez y seguridad de su trabajo, acuciosidad en los detalles y el criterio para resolver dificultades. Este factor tendrá cuatro graduaciones y sus conceptos serán los siguientes:
+MERITORIO.- Nota de calificación 7. Corresponderá a aquellos funcionarios de gran rendimiento, prolijos y con amplio criterio para resolver por sí mismos los problemas de trabajo.
+SATISFACTORIO.- Nota de calificación 5. Corresponderá a aquellos funcionarios que rinden normalmente, con un porcentaje de pérdida normal en su trabajo y que no necesitan un control directo y permanente en sus tareas.
+CONDICIONAL.- Nota de calificación 3. Corresponderá a aquellos funcionarios que rinden con dificultad; la calidad de trabajo es mediocre y requieren un control permanente en sus tareas.
+DEFICIENTE.- Nota de calificación 1. Corresponderá a aquellos funcionarios cuyo volumen de trabajo es reducido, la calidad es deficiente y no pueden resolver por sí mismos sus problemas del trabajo.

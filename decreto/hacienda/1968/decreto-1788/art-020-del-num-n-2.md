@@ -1,0 +1,2 @@
+Artículo 20.- Corresponderá al Jefe del Personal y Bienestar, recopilar, ordenar y conservar todos los antecedentes que deberá poner a disposición de la Junta Calificadora, para la calificación del personal.
+Deberá, asimismo, formar un expediente de calificaciones para cada funcionario, que contendrá a lo menos, la precalificación, hoja de servicios al día, las dos últimas calificaciones, su ubicación en los escalafones de mérito y antigüedad y todos los antecedentes pertinentes que permitan una justa y exacta calificación de cada funcionario.

@@ -1,0 +1,1 @@
+Artículo 2º.- El acto de calificar confiere al superior una facultad trascendental y por ello debe proceder con justicia, ecuanimidad y antecedentes suficientes, que se traduzcan en una orientación exacta y en una completa fiscalización de las actividades del personal.

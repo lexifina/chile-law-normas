@@ -1,0 +1,1 @@
+Artículo 12- El Jefe Superior del Servicio resolverá con conocimiento de causa sobre las inhabilidades de los precalificadores o miembros de la Junta Calificadora. Estas inhabilidades deberán deducirse respecto a los precalificadores, antes del 31 de Diciembre del año respectivo y con relación a los miembros de la Junta Calificadora, antes del 15 de Enero del año siguiente.
