@@ -1,0 +1,1 @@
+Artículo único: La calle denominada Avenida Canal El Bollo, ubicada en el loteo La Foresta, sector Los Domínicos, de la comuna de Las Condes, Región Metropolitana de Santiago, pasará a denominarse "Francisco Bulnes Correa".
