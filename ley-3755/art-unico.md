@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, y por el plazo de diez años, a doña Claudina Collao viuda del ex-alcaide de la Cárcel y Presidio de La Union, don Heraldo del Pozo, una pension mensual de treinta pesos ($ 30)".
