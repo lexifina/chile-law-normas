@@ -1,0 +1,3 @@
+FACULTA AL PRESIDENTE DE LA REPUBLICA PARA AUTORIZAR RIFAS, SORTEOS, ETC., DE LAS CARACTERISTICAS Y EN LAS CONDICIONES QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
