@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Emilia, doña Telesila i doña Morelia Piña, hijas del capitan de la Independencia don Luciano Piña, el goce de la pension de montepío correspondiente al empleo de sarjento-mayor en vez de la de capitan que actualmente perciben.
