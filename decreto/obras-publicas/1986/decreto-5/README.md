@@ -1,0 +1,6 @@
+# Decreto 5 de 1986, Ministerio de Obras Públicas: APRUEBA TARIFAS POR CONSUMO DE AGUA POTABLE PARA LA EMPRESA DE AGUA POTABLE LO CASTILLO LTDA.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=160336&idVersion=1986-01-18>
+- Date: 1986-01-18 (LeyChile (BCN), versión «Única» vigente desde el 18 de enero de 1986 (1986-01-18); publicada en el Diario Oficial el 18 de enero de 1986, promulgada el 3 de enero de 1986)
+- Text layer: html
+- Units: 3
