@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir la suma de quince mil libras esterlinas (L 15,000) en el arreglo final de todas las reclamaciones de súbditos alemanes, provenientes de la guerra civil de 1891.
