@@ -1,0 +1,1 @@
+Artículo 13.- La primera nómina de árbitros a que se refiere el artículo 40, será designada por el Presidente de la República, a proposición del Ministerio del Trabajo y Previsión Social, propuesta que deberá contener, a lo menos, el doble del número de personas a designar.
