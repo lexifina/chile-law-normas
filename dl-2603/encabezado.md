@@ -1,0 +1,4 @@
+MODIFICA Y COMPLEMENTA ACTA CONSTITUCIONAL N° 3; Y ESTABLECE NORMAS SOBRE DERECHOS DE APROVECHAMIENTO DE AGUAS Y FACULTADES PARA EL ESTABLECIMIENTO DEL REGIMEN GENERAL DE LAS AGUAS
+Núm. 2.603.- Santiago, 18 de Abril de 1979.- Visto: lo dispuesto en los decretos leyes N°s 1 y 128, de 1973; 527 y 788, de 1974, y 991, de 1976, y
+Considerando: que es necesidad nacional iniciar el proceso de normalización de todo cuanto se relaciona con las aguas y sus diferentes formas de aprovechamiento, y Que la legislación vigente sobre esta materia no corresponde a los principios que inspiran al Supremo Gobierno en el proceso de institucionalización del país, expresado, principalmente, a través de las Actas Constitucionales y las leyes que las complementan, La Junta de Gobierno, en ejercicio de sus potestades constituyente y legislativa, ha acordado dictar el siguiente,
+Decreto ley:
