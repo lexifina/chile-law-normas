@@ -5,7 +5,7 @@ Plazo para formalizar la postulación
 1 DE SEPTIEMBRE DE 2003 AL 15 DE SEPTIEMBRE DE 2003
 ambas fechas inclusive
 Período de suspensión:
-11 DE SEPTIEMBRE DE 2003
+16 DE SEPTIEMBRE DE 2003
 Oferta 1
 PROGRAMA DE VIVIENDA PROGRESIVA
 PRIMERA ETAPA
