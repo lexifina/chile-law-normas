@@ -1,0 +1,1 @@
+Artículo 8.o.- La calidad de hijo natural adquirida de acuerdo con estas disposiciones transitorias no se retrotraerá más allá de la fecha en que entre en vigencia la presente ley, y, por consiguiente, no se podrán reclamar derechos deferidos con anterioridad.
