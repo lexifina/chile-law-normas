@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Cuerpo de Bomberos de Lanco", con domicilio en Lanco, del departamento de Valdivia.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan constancia las escrituras públicas otorgadas ante don Juan Concha Benítez, notario del departamento de Valdivia, con fechas veintisiete de Julio de mil novecientos cuarenta y cinco y cuatro de Febrero de mil novecientos cincuenta y dos.
