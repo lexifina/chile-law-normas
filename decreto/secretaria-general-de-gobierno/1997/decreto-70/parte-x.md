@@ -1,0 +1,3 @@
+a) Desígnase al señor Subsecretario General de Gobierno don Claudio Huepe García como Coordinador General de Gobierno para las actividades, a realizarse en el marco del Encuentro Latinoamericano de Jóvenes, organizado por el Pontificio Consejo para los Laicos, el Consejo Episcopal para Latinoamérica (CELAM), la Conferencia Episcopal de Chile, el Arzobispado de Santiago de la Iglesia Católica, que se llevará a efecto en el mes de octubre de 1998 en Santiago de Chile.
+b) El presente Decreto no irrogará gastos al presupuesto anual del Ministerio Secretaría General de Gobierno.
+c) Deróguese el Decreto Nº 194 de 1996 de esta Secretaría de Estado.
