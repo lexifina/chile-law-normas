@@ -1,0 +1,2 @@
+Artículo X
+El Gobierno Chileno no aumentará el monto de los derechos de patente para los viajantes de comercio que se perciben actualmente en Chile. Por su parte el Gobierno Francés mantendrá a los viajantes de comercio chilenos al régimen de reciprocidad actualmente en vigor, que comprende principalmente la facultad de consignar los derechos y tasas de importación correspondientes a las muestras.

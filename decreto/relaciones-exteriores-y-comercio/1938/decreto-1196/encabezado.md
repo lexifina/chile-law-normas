@@ -1,0 +1,7 @@
+RATIFICA EL CONVENIO COMERCIAL CON FRANCIA, SUSCRITO EL 13 DE ENERO DE 1936
+No. 1.196
+Santiago, 30 de Agosto de 1938
+ARTURO ALESSANDRI,
+Presidente de la República de Chile
+Por cuanto entre la República de Chile y la República Francesa se concluyó y firmó en Santiago el 16 de Enero de 1936, por plenipotenciarios debidamente autorizados, un Convenio Comercial; un Protocolo Adicional; un Acuerdo sobre cuestiones anexas a la Compensación; Listas I, II, III y IV anexas al Convenio Comercial; un Cambio de Notas sobre la concurrencia de Chile a la Exposición de París; un Cambio de Notas para hacer figurar ciertas partidas con referencia a la Lista I, a contar del 1.o de Marzo 1936; un Cambio de Notas sobre listas de Denominaciones de origen o genéricas; un Cambio de Notas sobre transferencia de los créditos de Schneider y Compañía.
+Y por cuanto por Cambio de Notas de 19 de Febrero; de 26 de marzo y 13 de junio; de 18 de Junio, 20 de Julio y 11 de Agosto de 1936 se salvaron ciertas comisiones o errores de copia existentes en la Lista I anexa al Convenio Comercial, o se hicieron pequeñas modificaciones o correcciones a dicha Lista I y por nota de 13 de Julio se acompañó las Listas de Denominaciones de Orígen y genéricas para los vinos no espumosos y las bebidas destiladas y por nota de 13 de Octubre se agregó una serie de nombres para hacerlos figurar en dicha Lista de Denominaciones de Orígen, cuyos textos son los siguientes:
