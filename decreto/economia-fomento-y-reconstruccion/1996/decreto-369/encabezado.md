@@ -1,0 +1,2 @@
+REGLAMENTA NORMAS SOBRE EXTINTORES PORTATILES Núm. 369.- Santiago, 31 de mayo de 1996.- Visto: Normas aprobadas por el Instituto Nacional de Normalización declaradas Normas Oficiales de la República; lo dispuesto en el D.F.L. N° 88, de 1953, Orgánico del Ministerio de Economía, Fomento y Reconstrucción; en las leyes N° 18.290 y 18.223; decreto N° 212, de 1992, del Ministerio de Transportes y Telecomunicaciones; decreto N° 745, de 1992, de Salud, publicado el 8 de junio de 1993; y la facultad que me concede el artículo 32 N° 8 de la Constitución Política.
+D e c r e t o:
