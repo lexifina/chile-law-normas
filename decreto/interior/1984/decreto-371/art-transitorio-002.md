@@ -1,1 +1,0 @@
-Artículo 2º.- Sin perjuicio de lo dispuesto en el artículo 7º del presente Reglamento, durante los años 1984, 1985 y 1986, podrán destinarse fondos con cargo al 10% a que se refiere el citado artículo, para financiar la puesta en marcha de las nuevas municipalidades creadas en la Región Metropolitana de Santiago.
