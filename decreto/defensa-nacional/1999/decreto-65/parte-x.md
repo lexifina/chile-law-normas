@@ -2,10 +2,10 @@
 I REGION
 Provincia Arica
 Comuna Arica Circunscripción Arica
-Titular : Coronel (Ejército)
-Horzella Rademacher, Sergio Arnoldo
-Reemplazante : Coronel (Ejército)
-Rojas Cuevas, Patricio Antonio
+Titular : CORONEL (EJERCITO)
+RAMIREZ CHOVAR, GUILLERMO ALEJANDRO
+Reemplazante : TENIENTE CORONEL (EJERCITO)
+ALMUNA MACKERS, ALEJANDRO GERMAN
 Comuna Camarones Circunscripción Camarones y Codpa
 Titular : Mayor (Ejército)
 Armijo Gutiérrez, Milton Alvaro
@@ -31,10 +31,12 @@ Sepúlveda Kloss, Hugo Marcelo
 Provincia Iquique
 Comuna Iquique Circunscripciones Iquique y Alto
 Hospicio
-Titular : Coronel (Ejército)
-Miranda Murray, Francisco Javier
-Reemplazante : Coronel (Ejército)
-Cordero Middleton, Cristián Alberto
+Titular : TENIENTE CORONEL (EJERCITO)
+POLLONI CONTARDO, ALVARO
+ANDRES
+Reemplazante : TENIENTE CORONEL (EJERCITO)
+HENRIQUEZ PLAZA, JORGE
+HOMERO
 Comuna Huara Circunscripción Huara
 Titular : Coronel (Ejército)
 Poblete Mascayano, Sergio del Carmen
@@ -53,8 +55,8 @@ Novoa Cabrera, Pedro Francisco
 Comuna Colchane Circunscripción Colchane
 Titular : Capitán (Carabineros)
 Díaz Quiñones, Héctor Ricardo
-Reemplazante : Teniente (Carabineros)
-Siefert Alcaíno, Walter Rodrigo
+Reemplazante : TENIENTE (CARABINEROS)
+MORA ROMERO, MARIO CRISTIAN
 Comuna Pica Circunscripción Pica
 Titular : Comandante de Escuadrilla (Fach)
 Montenegro Pavez, Carlos Germán
@@ -62,8 +64,8 @@ Reemplazante : Comandante de Escuadrilla (Fach)
 Matus Arancibia, Ricardo Domingo
 Comuna Pozo
 Almonte Circunscripción Pozo Almonte
-Titular : Coronel (Ejército)
-Guzmán Martínez, Víctor Daniel
+Titular : CORONEL (EJERCITO)
+ITURRA INFANTE, RAMON CESAR
 Reemplazante : Teniente Coronel (Ejército)
 Veloso Villarzú, Erardo Juan
 Comuna Pozo
@@ -88,10 +90,10 @@ Reemplazante : Subteniente (Fach)
 Tabilo Silva, Carlos Antonio
 Provincia El Loa
 Comuna Calama Circunscripción Calama
-Titular : Coronel (Ejército)
-Ferreira Rebora, Antonio Sergio
-Reemplazante : Teniente Coronel (Ejército)
-Lee García, Fernando Enrique
+Titular : TENIENTE CORONEL (EJERCITO)
+LEE GARCIA, FERNANDO ENRIQUE
+Reemplazante : MAYOR (EJERCITO)
+CACERES CUADRA, ENRIQUE
 Comuna Calama Circunscripción Chuquicamata
 Titular : Coronel (Ejército)
 Zamora León, Miguel Jesús
@@ -111,10 +113,10 @@ Moreno Araya, Cristián Mauricio
 Provincia Antofagasta
 Comuna
 Antofagasta Circunscripción Antofagasta Norte y Sur
-Titular : Coronel (Ejército)
-González Cortés, Aquiles Mauricio
-Reemplazante : Coronel (Ejército)
-Avendaño Rojas, Andrés Adolfo
+Titular : CORONEL (EJERCITO)
+SANDOVAL ARANCIBIA, PATRICIO
+Reemplazante : CORONEL (EJERCITO)
+SILVA ROJAS, ENRIQUE DELFIN
 Comuna
 Mejillones Circunscripción Mejillones
 Titular : Comandante de Grupo (Fach)
@@ -141,23 +143,23 @@ Reemplazante : Capitán (Ejército)
 Romero Lobos, Pedro Armando
 Comuna Diego
 de Almagro Circunscripción Diego de Almagro
-Titular : Teniente Coronel (Ejército)
-Arteaga Velásquez, Mario Patricio
-Reemplazante : Teniente Coronel (Ejército)
-Martín Quintana, Juan Luis
+Titular : SUBTENIENTE (EJERCITO)
+ROSAS OSSANDON, JOSE LUIS
+Reemplazante : SUBTENIENTE (EJERCITO)
+CASTILLO DURAN, JORGE HUMBERTO
 Comuna Diego
 de Almagro Circunscripción El Salvador y
 Potrerillos
-Titular : Teniente Coronel (Ejército)
-Martín Quintana, Juan Luis
-Reemplazante : Teniente Coronel (Ejército)
-Arteaga Velásquez, Mario Patricio
+Titular : SUBTENIENTE (EJERCITO)
+CASTILLO DURAN, JORGE HUMBERTO
+Reemplazante : SUBTENIENTE (EJERCITO)
+ROSAS OSSANDON, JOSE LUIS
 Provincia Copiapó
 Comuna Copiapó Circunscripción Copiapó
-Titular : Coronel (Ejército)
-Ortega Prado, Rodolfo Antonio
-Reemplazante : Teniente Coronel (Ejército)
-Cichero Santos, José Manuel
+Titular :TENIENTE CORONEL (EJERCITO)
+BRICEÑO AVENDAÑO, RICARDO
+Reemplazante : CAPITAN (EJERCITO)
+ORTEGA LEAL, GALVARINO ALBERTO
 Comuna Caldera Circunscripción Caldera
 Titular : Capitán de Fragata (Armada)
 Jahn Toro, Kristian Juan
@@ -182,7 +184,7 @@ Reemplazante : Subteniente (Ejército)
 Aspée Valenzuela, Alexander Fernando
 Comuna Freirina Circunscripción Freirina
 Titular : Mayor (Ejército)
-Neira Donoso, Emilio Enrique
+Gallego Cavalerie, Ricardo Alfonso
 Reemplazante : Capitán (Ejército)
 Kamke Berríos, Roberto Andrés
 Comuna Huasco Circunscripción Huasco
@@ -194,8 +196,8 @@ Comuna Alto
 del Carmen Circunscripción Alto del Carmen
 Titular : Capitán (Carabineros)
 Bravo Redroban, Bernie Alexis
-Reemplazante : Teniente (Carabineros)
-Paschuan Flashar, Fernando Renato
+Reemplazante : TENIENTE (CARABINEROS)
+BASCUÑAN ARAVENA, RODRIGO GUILLERMO
 Comuna Alto
 del Carmen Circunscripción El Tránsito
 Titular : Teniente (Ejército)
@@ -354,7 +356,7 @@ Reemplazante : Capitán (Ejército)
 Stuckrath Vidal, Fernando Mauricio
 Comuna Petorca Circunscripción Petorca y Chincolco
 Titular : Mayor (Ejército)
-Gatica Bórquez, Jorge Moisés
+Prat Fernandez, Leonardo
 Reemplazante : Capitán (Ejército)
 Marisio Vega, Juan Víctor
 Comuna Cabildo Circunscripción Cabildo
@@ -379,8 +381,8 @@ Dumay Castro, Miguel Alberto
 Reemplazante : Teniente Coronel (Ejército)
 Valdés Viveros, Julio Osvaldo
 Comuna Los Andes Circunscripción Alto Aconcagua
-Titular : Teniente Coronel (Ejército)
-Santibáñez Franulic, Miguel Francisco
+Titular : CORONEL (EJERCITO)
+ORELLANA LAGOS, JORGE RENE
 Reemplazante : Teniente Coronel (Ejército)
 Espinosa Zanelli, Patricio Eugenio
 Comuna San
@@ -564,8 +566,7 @@ Titular : Capitán de Navío (Armada)
 Menzel Zanzi, Ricardo Alberto
 Reemplazante : Comandante de Grupo (Fach)
 Gárate Farías, Francisco Javier
-Región Metropolitana
-y Provincia de San Antonio
+Región Metropolitana y Provincia de San Antonio
 Provincia Santiago y Chacabuco
 Comuna Santiago Circunscripciones El Centro, Parque
 Almagro
@@ -591,29 +592,30 @@ Reemplazante : Coronel (Ejército)
 Morel Concha, Alejandro Roberto
 Comuna
 Quilicura Circunscripción Quilicura
-Titular : Mayor (Carabineros)
-González Theodor, Gerardo Gabriel
-Reemplazante : Mayor (Carabineros)
-Constanzo Melgarejo, Jorge Eduardo
+Titular : MAYOR (CARABINEROS)
+VERGARA VELIZ, MIGUEL ANTONIO
+Reemplazante : CAPITAN (CARABINEROS)
+GUTIERREZ SEVERINO, LUIS
+ALFREDO
 Comunas
 Estación Circunscripciones Alameda,
-y Central Las Américas y Maipú
+Central Las Américas y Maipú
 y Maipú
-Titular : Coronel (Ejército)
-Fuente-Alba Poblete, Juan Miguel
-Reemplazante : Coronel (Ejército)
-Rojas Herrera, Manuel Raúl
+Titular : CORONEL (EJERCITO)
+DIAZ MARTINEZ, FABIAN
+Reemplazante : TENIENTE CORONEL (EJERCITO)
+VON CHRISMAR DE AMESTI, JULIO CESAR
 Comuna Cerrillos Circunscripción Cerrillos
-Titular : Coronel de Aviación (Fach)
-Bahamondes Masafierro, Osvaldo Javier
+Titular : COMANDANTE DE GRUPO (FACH)
+GONZALEZ SILVA, JUAN ALEJANDRO
 Reemplazante : Comandante de Grupo (Fach)
 Espinoza Didier, Leonardo
 Comuna Pudahuel Circunscripciones Pudahuel y Pudahuel
 Sur
 Titular : Coronel (Ejército)
-Iturra Infante, Ramón César
+Teran Barrientos, Julio Elias
 Reemplazante : Coronel (Ejército)
-Navarrete Varas, Miguel Angel
+De Toro Gallardo, Mario
 Comunas Colina, Circunscripciones Colina,
 Lampa y Til-Til Lampa y Til-Til
 Titular : Coronel de Aviación (Fach)
@@ -639,8 +641,9 @@ Comunas La
 Cisterna, Circunscripciones La Cister-
 El Bosque y na, Luis Cruz Martínez, Capitán Avalos y
 San Ramón San Ramón
-Titular : Coronel de Aviación (Fach)
-Rojas Avila, Jorge Claudio
+Titular : CORONEL DE AVIACION (FACH)
+MARTINEZ BAEZA, FELIX
+REINALDO
 Reemplazante : Comandante de Grupo (Fach)
 González Vassallo, Marcos Rolando
 Comunas Pedro
@@ -676,8 +679,9 @@ Comunas
 Las Condes, Circunscripciones El Golf,
 Vitacura y
 Lo Barnechea Apoquindo, Vitacura y Lo Barnechea
-Titular : Coronel (Ejército)
-Duarte Martínez-Conde, Fernando Javier
+Titular : CORONEL (EJERCITO)
+LARENAS CARMONA, MARIO
+EMILIO
 Reemplazante : Coronel (Ejército)
 Contador Cavieres, Danilo Lizardo
 Provincia
@@ -692,17 +696,19 @@ Reemplazante : Coronel (Ejército)
 Palma Ahumada, Ignacio Enrique
 Comuna
 Pirque Circunscripción Pirque
-Titular : Mayor (Carabineros)
-Jerez Pino, Luis Enrique
-Reemplazante : Mayor (Carabineros)
-López Salazar, Humberto Felipe
+Titular : MAYOR (CARABINEROS)
+BEZMALINOVIC HIDALGO, IVAN ALBERTO
+Reemplazante : CAPITAN (CARABINEROS)
+BARRIGA VIDAL, HECTOR
+RICARDO
 Comuna
 San José Circunscripción San José de
 de Maipo Maipo
-Titular : Mayor (Carabineros)
-Cresta Foradori, Alejandro Arnaldo
-Reemplazante : Mayor (Carabineros)
-Villarroel Altamirano, Jorge Eduardo
+Titular : MAYOR (CARABINEROS)
+CABRALES GAMBOA, RODRIGO RENE
+Reemplazante : CAPITAN (CARABINEROS)
+BUSCAGLIONE HARZ, RICARDO
+ALFREDO
 Provincia
 Maipo
 Comunas
@@ -716,26 +722,28 @@ Provis Carrasco, Jorge Enrique
 Comuna
 Calera
 de Tango Circunscripción Calera de Tango
-Titular : Mayor (Carabineros)
-Benavente Palacio, Víctor Antonio
-Reemplazante : Mayor (Carabineros)
-Bahamonde Soza, Claudio Arturo
+Titular : CAPITAN (CARABINEROS)
+WEBER VEJAR, EDUARDO
+ALEJANDRO
+Reemplazante : CAPITAN (CARABINEROS)
+BOHLE BARAHONA, JORGE IVAN
 Comuna
 Paine Circunscripción Paine
-Titular : Mayor (Carabineros)
-Prieto Bustos, Luis Emilio
-Reemplazante : Mayor (Carabineros)
-Quintana Canibillo, Francisco Balbino
+Titular : CAPITAN (CARABINEROS)
+BARRIENTOS VERA, ALDO FERNANDO
+Reemplazante : CAPITAN (CARABINEROS)
+TAPIA GATICA, ALEJANDRO
+HORACIO
 Comuna Paine Circunscripción Champa
-Titular : Mayor (Carabineros)
-Millas Riedemann, Gabriel Guillermo
-Reemplazante : Mayor (Carabineros)
-Alarcón Bello, Marcelo Alonso
+Titular : CAPITAN (CARABINEROS)
+IBARRA STECH, PATRICIO EDUARDO
+Reemplazante : CAPITAN (CARABINEROS)
+MANCILLA HERNANDEZ, RICARDO JERSON
 Comuna Paine Circunscripción Huelquén
-Titular : Mayor (Carabineros)
-Sáez Vargas, Rolando Emilio
-Reemplazante : Mayor (Carabineros)
-Carrasco Oyarzún, José Agustín
+Titular : CAPITAN (CARABINEROS)
+MOLLER MUÑOZ, JORGE FERNANDO
+Reemplazante : CAPITAN (CARABINEROS)
+RETAMAL LOYOLA, JORGE ANTONIO
 Provincias
 Melipilla
 y Talagante
@@ -750,41 +758,44 @@ Bravo Sandoval, O'Higgins Caupolicán
 Reemplazante : Teniente Coronel (Ejército)
 Olivares Dysli, José Benjamín
 Comuna Alhué Circunscripción Alhué
-Titular : Mayor (Carabineros)
-Merino Briceño, Carlos Patricio
-Reemplazante : Mayor (Carabineros)
-Fuentes Pozo, Armando Hugo
+Titular : CAPITAN (CARABINEROS)
+IBACETA FABRES, DANIEL EDUARDO
+Reemplazante : CAPITAN (CARABINEROS)
+VARGAS ZURITA, CESAR AUGUSTO
 Comuna
 El Monte Circunscripción El Monte
-Titular : Mayor (Carabineros)
-Medina Garrido, Oscar Humberto
-Reemplazante : Mayor (Carabineros)
-Quitral Rojas, Luis Moisés
+Titular : CAPITAN (CARABINEROS)
+BLU RODRIGUEZ, GONZALO ALFONSO
+Reemplazante : CAPITAN (CARABINEROS)
+VARELA SABANDO, MIGUEL ANGEL ALEJANDRO
 Comuna
 San Pedro Circunscripción San Pedro
-Titular : Mayor (Carabineros)
-Velásquez Díaz, Adolfo Misindor
-Reemplazante : Mayor (Carabineros)
-Rodríguez Arias, Juan Carlos
+Titular : CAPITAN (CARABINEROS)
+POPA CEPEDA, IOAN MARCO ANTONIO
+Reemplazante : CAPITAN (CARABINEROS)
+FAGGIONI CAMPBELL, LUIS EDUARDO
 Comuna Isla
 de Maipo Circunscripción Isla de Maipo
-Titular : Mayor (Carabineros)
-Robson Muñoz, Ronald Wilbert
-Reemplazante : Mayor (Carabineros)
-Ortiz Romero, Sergio Orlando
+Titular : CAPITAN (CARABINEROS)
+PEREZ MARTINEZ, PATRICIO
+RAMON ELISEO
+Reemplazante : CAPITAN (CARABINEROS)
+CARRILLO MENDOZA, MARIO
+ALEJANDRO
 Comuna
 Curacaví Circunscripción Curacaví
-Titular : Mayor (Carabineros)
-Magaña Mejías, Hugo Antonio
-Reemplazante : Mayor (Carabineros)
-Basualdo Trujillo, Máximo Armando
+Titular : CAPITAN (CARABINEROS)
+FERNANDEZ MARDONES, JORGE HERNAN
+Reemplazante : CAPITAN (CARABINEROS)
+SALINAS CARVAJAL, ALEJANDRO MARCUS
 Comuna
 María
 Pinto Circunscripción María Pinto
-Titular : Mayor (Carabineros)
-Muñoz Medina, Alfonso Armando
-Reemplazante : Mayor (Carabineros)
-Neira Pino, Edgardo Santiago
+Titular : CAPITAN (CARABINEROS)
+TORO TAPIA, MAURICIO
+FERNANDO
+Reemplazante : CAPITAN (CARABINEROS)
+SOTO ISLA, HERMES EUGENIO
 Provincia
 San Antonio
 Comunas
@@ -792,22 +803,22 @@ San Antonio, Circunscripciones San Antonio,
 Cartagena,
 El Tabo y Cuncumén, Cartagena, El Tabo
 Santo Domingo y Santo Domingo
-Titular : Coronel (Ejército)
-Peñafiel González, Juan Hernán
+Titular : CORONEL (EJERCITO)
+VALDIVIESO LASO, JOSE PEDRO
 Reemplazante : Teniente Coronel (Ejército)
 Araneda Valderrama, Carlos Alberto
 Comuna El
 Quisco Circunscripción El Quisco
-Titular : Teniente (Carabineros)
-León Concha, Fernando Patricio
+Titular : CAPITAN (CARABINEROS)
+QUIROZ QUEIROLO, CLAUDIO ANTONIO
 Reemplazante : Teniente (Carabineros)
 Vásquez Pelayo, Alexis Igor
 Comuna
 Algarrobo Circunscripción Algarrobo
-Titular : Teniente (Carabineros)
-Quiroz Queirolo, Claudio Antonio
-Reemplazante : Teniente (Carabineros)
-Lira Carvallo, Luis Roberto
+Titular : MAYOR (CARABINEROS)
+URRUTIA MAUREIRA, HERIBERTO LUIS
+Reemplazante : TENIENTE (CARABINEROS)
+VALDES PINOCHET, MANUEL IVAN
 VI REGION
 Provincia
 Cachapoal
@@ -1069,8 +1080,9 @@ Cabrera Torres, Claudio Adolfo
 Comuna Teno Circunscripción Teno
 Titular : Mayor (Carabineros)
 Díaz Carrasco, Pedro Alberto
-Reemplazante : Teniente (Carabineros)
-Saravia Cortés, Ary Brian
+Reemplazante : TENIENTE (CARABINEROS)
+FRAUNES SALAS, PATRICIO
+ABRAHAM
 Comuna
 Romeral Circunscripción Romeral
 Titular : Teniente (Carabineros)
@@ -1152,8 +1164,9 @@ Comuna
 Empredrado Circunscripción Empedrado
 Titular : Capitán (Carabineros)
 Salazar Robinson, Oscar Emilio
-Reemplazante : Teniente (Carabineros)
-Bustos Moya, Marcelo Sergio
+Reemplazante : TENIENTE (CARABINEROS)
+HUENUMIL LEZANA, GONZALO
+EMILIO
 Comuna
 Pencahue Circunscripciones Pencahue y Toconey
 Titular : Mayor (Ejército)
@@ -1182,8 +1195,9 @@ Arellano Mercado, Francisco Javier
 Provincia
 Linares
 Comuna Linares Circunscripción Linares
-Titular : Coronel (Ejército)
-Merino Fernández, Arturo Daniel
+Titular : CORONEL (EJERCITO)
+GUALDA SALINAS, JORGE
+EDMUNDO
 Reemplazante : Teniente Coronel (Ejército)
 Olid Martínez, Pedro Patricio
 Comuna
@@ -1273,8 +1287,9 @@ Reemplazante : Mayor (Ejército)
 Cuevas Rosende, Fernando Alfonso
 Comuna
 San Carlos Circunscripciones San Carlos y Cachapoal
-Titular : Teniente Coronel (Ejército)
-Polloni Contardo, Alvaro Andrés
+Titular : TENIENTE CORONEL (EJERCITO)
+BABIC LANTERMO, ITALO
+LORENZO
 Reemplazante : Mayor (Ejército)
 Hald Ramírez, Gerd Conrad
 Comuna
@@ -1434,7 +1449,7 @@ Hualqui Circunscripciones Hulaqui y Talcamávida
 Titular : Teniente Coronel (Ejército)
 Gálvez Méndez, Arturo
 Reemplazante : Mayor (Ejército)
-Carrasco Sendra, Néstor Robespierre
+Villegas Zúñiga Erik Patricio
 Comuna
 Santa Juana Circunscripción Santa Juana
 Titular : Teniente Coronel (Ejército)
@@ -1443,8 +1458,9 @@ Reemplazante : Capitán (Ejército)
 Fajardo Zara, Arturo Gastón
 Comuna
 Lota Circunscripción Lota
-Titular : Coronel (Ejército)
-Soto Mosqueira, Jaime Antonio
+Titular : CORONEL (EJERCITO)
+BUNSTER RODWAY, CESAR
+CHRISTIAN A.
 Reemplazante : Teniente Coronel (Ejército)
 Aguirre Vega, Germán Antonio
 Comuna
@@ -1468,8 +1484,8 @@ Reemplazante : Mayor (Ejército)
 Espinoza Arenas, Luis Alfonso
 Comuna
 Chiguayante Circunscripción Chiguayante
-Titular : Coronel (Ejército)
-Riquelme Acevedo, Hernán José
+Titular : CORONEL (EJERCITO)
+CORDERO MIDDLETON, CRISTIAN ALBERTO
 Reemplazante : Teniente Coronel (Ejército)
 Pantoja Moreno, Raúl Gerónimo
 Provincia
@@ -1485,10 +1501,10 @@ Mrugalski Meiser, Otto Manfred
 Reemplazante : Teniente 1º LT (Armada)
 Miguel Grillo, Vicente Gerardo
 Comuna Arauco Circunscripción Arauco y Llico
-Titular : Coronel (Ejército)
-Guzmán Olivares, Pedro Javier
-Reemplazante : Mayor (Ejército)
-Martín Quintana, José Andrés
+Titular : MAYOR (EJERCITO)
+MARTIN QUINTANA, JOSE ANDRES
+Reemplazante : CAPITAN (EJERCITO)
+ALDAY GONZALEZ, JORGE RAMON
 Comuna
 Curanilahue Circunscripción Curanilahue
 Titular : Teniente Coronel (Ejército)
@@ -1510,7 +1526,7 @@ Cubillos Larenas, Claudio Francisco
 Comuna
 Contulmo Circunscripción Contulmo
 Titular : Teniente Coronel (Ejército)
-Fuenzalida Pezzi, Jorge Enrique
+Bastias Martin, Jose
 Reemplazante : Mayor (Ejército)
 Puebla Escobar, Eduardo Antonio
 Comuna Tirúa Circunscripción Tirúa
@@ -1566,8 +1582,8 @@ Comunas
 Santa Circunscripciones Santa Bár-
 Bárbara bara, Alto Bío Bío y Quilaco
 y Quilaco
-Titular : Teniente (Carabineros)
-Huilcamán Leal, Juan Carlos
+Titular : TENIENTE (CARABINEROS)
+RIVAS SANTIBAÑEZ, JUAN ANDRES
 Reemplazante : Teniente (Carabineros)
 Muñoz Avila, Carlos Patricio
 Comuna
@@ -1622,10 +1638,11 @@ Reemplazante : Teniente Coronel (Ejército)
 Beltrami Meckes, Jaime Rolando
 Comuna
 Renaico Circunscripción Renaico
-Titular : Capitán (Carabineros)
-Ramírez Montalva, Alejandro Eusebio
-Reemplazante : Teniente (Carabineros)
-Castillo Ahumada, Carlos Antonio
+Titular : CAPITAN (CARABINEROS)
+BARRERA MOLINA, LUIS LEONEL
+Reemplazante : TENIENTE (CARABINEROS)
+RAMOS MACHUCA, CRISTIAN
+JULIAN
 Comuna
 Collipulli Circunscripción Collipulli
 Titular : Teniente Coronel (Ejército)
@@ -1814,8 +1831,8 @@ Comuna
 Loncoche Circunscripción Huiscapi
 Titular : Capitán (Carabineros)
 Zavala Saldías, Víctor Hugo
-Reemplazante : Teniente (Carabineros)
-Toledo Acuña, Tomás Eduardo
+Reemplazante : CAPITAN (CARABINEROS)
+MEDINA JOFRE, CARLOS ORLANDO
 Comuna
 Toltén Circunscripciones Toltén y Queule
 Titular : Teniente (Carabineros)
@@ -1898,10 +1915,11 @@ Provincia
 Valdivia
 Comuna
 Valdivia Circunscripción Valdivia
-Titular : Coronel (Ejército)
-Contador Pizarro, Marco Antonio
-Reemplazante : Coronel (Ejército)
-Fuentes Busch, Mario Felipe
+Titular : CORONEL (EJERCITO)
+FUENTES BUSCH, MARIO FELIPE
+Reemplazante : CORONEL (EJERCITO)
+VELOSO MIRANDA, WILLIAM
+ROBERTO
 Comuna
 Mariquina Circunscripciones Mariquina y Mehuín
 Titular : Mayor (Ejército)
@@ -1915,8 +1933,9 @@ Reemplazante : Capitán (Ejército)
 Loyola Brunnemann, Jorge Andrés
 Comuna
 Los Lagos Circunscripciones Los Lagos y Antilhue
-Titular : Mayor (Carabineros)
-Verdugo Valdivia, Patricio Cristián
+Titular : MAYOR (CARABINEROS)
+PEÑA MONSALVEZ, HECTOR
+ELIAZAR
 Reemplazante : Capitán (Carabineros)
 Huenumil Lezana, Olaguer Bernardo
 Comuna
@@ -1959,8 +1978,8 @@ Comuna
 Río Bueno Circunscripciones Río Bueno y Mantilhue
 Titular : Teniente Coronel (Ejército)
 Muñoz Contreras, Luis Patricio
-Reemplazante : Capitán (Ejército)
-Del Río Granado, Mario Orlando
+Reemplazante : MAYOR (EJERCITO)
+PEREZ FLORES, JORGE ANTONIO
 Comuna
 Lago Ranco Circunscripciones Lago Ranco y Riñinahue
 Titular : Mayor (Ejército)
@@ -1973,8 +1992,8 @@ Comuna
 Osorno Circunscripciones Osorno y Rahue
 Titular : Coronel (Ejército)
 Cartoni Pruzzo, Alessandro Ernesto
-Reemplazante : Coronel (Ejército)
-Valdivieso Laso, José Pedro
+Reemplazante : CORONEL (EJERCITO)
+VARELA SOLAR, SERGIO CLAUDIO
 Comuna
 San Pablo Circunscripciones San Pablo y
 Quilacahuín
@@ -2080,8 +2099,8 @@ Chiloé
 Comuna Castro Circunscripciones Castro, Quehui y Rilán
 Titular : Coronel (Carabineros)
 Muñoz Romero, Oscar José
-Reemplazante : Teniente Coronel (Carabineros)
-Sáez Tobar, Héctor Nazario
+Reemplazante : TENIENTE CORONEL (CARABINEROS)
+BELMAR ARROYO, PABLO JOEL
 Comuna
 Ancud Circunscripciones Ancud y Chacao
 Titular : Teniente 1º LT (Armada)
@@ -2117,8 +2136,9 @@ Reemplazante : Subteniente (Fach)
 Aguirre Ojeda, Marco Antonio
 Comuna
 Puqueldón Circunscripción Puqueldón
-Titular : Teniente (Carabineros)
-Puentes Guerra, Juan Eduardo
+Titular : SUBTENIENTE (CARABINEROS)
+AREVALO FUENZALIDA, SERGIO
+ENRIQUE
 Reemplazante : Suboficial (Carabineros)
 Yáñez Yáñez, José Bernardino
 Comuna
@@ -2129,16 +2149,17 @@ Reemplazante : Teniente (Fach)
 Montiel Romero, Cristián Rodolfo
 Comuna
 Queilén Circunscripción Queilén
-Titular : Mayor (Carabineros)
-Gotschlich Barrios, Robert Francisco
-Reemplazante : Teniente (Carabineros)
-Droguett Galdames, Alvaro Guido
+Titular : CAPITAN (CARABINEROS)
+HERRERA PINTOR VICTOR HUGO
+Reemplazante : TENIENTE (CARABINEROS)
+MAUREIRA HERRERA, CARLOS
+ALBERTO
 Comuna
 Quellón Circunscripción Quellón
 Titular : Comandante de Escuadrilla (Fach)
 Fuentes Castorene, Sergio Ismael
-Reemplazante : Teniente (Fach)
-Besoaín Riveros, Francisco Javier
+Reemplazante : TENIENTE (FACH)
+ILHARREGY NIKLITSCHEK, JUAN FERNANDO
 Provincia
 Palena
 Comuna
@@ -2191,8 +2212,8 @@ Reemplazante : Teniente (Carabineros)
 Urrejola Ortíz, Juan Marcos
 Comuna
 Palena Circunscripción Palena
-Titular : Mayor (Carabineros)
-Peña Montenegro, Edwin Humberto
+Titular : CAPITAN (CARABINEROS)
+SPRALJA SATALIC, BORIS ANTONIO
 Reemplazante : Teniente (Carabineros)
 Bravo Muñoz, Rodrigo Alberto
 XI REGION
@@ -2200,8 +2221,8 @@ Provincia
 Coyhaique
 Comuna
 Coyhaique Circunscripción Coyhaique
-Titular : Coronel (Ejército)
-Schneider Arce, Víctor Guillermo
+Titular : CORONEL (EJERCITO)
+LOBOS SANTOS, LUIS RICARDO
 Reemplazante : Teniente Coronel (Ejército)
 Durán Sepúlveda, Jorge Enrique
 Comuna
@@ -2224,16 +2245,16 @@ Reemplazante : Subteniente (Ejército)
 Romero Caballero, Julio Hernán
 Comuna
 Lago Verde Circunscripción Lago Verde
-Titular : Capitán (Ejército)
-Torres Vásquez, Francisco Tomás
+Titular : CAPITAN (EJERCITO)
+RIVERA SEPULVEDA, LUIS ARTURO
 Reemplazante : Subteniente (Ejército)
 Brunel Cáceres, Jorge Eduardo
 Provincia
 Aysén
 Comuna
 Aysén Circunscripción Aysén
-Titular : Coronel (Ejército)
-Vásquez Castro, Jorge Ismael
+Titular : TENIENTE CORONEL (EJERCITO)
+PESSE QUAPPE, BOSCO FERNANDO
 Reemplazante : Teniente Coronel (Ejército)
 Zegpi Pons, Luis Felipe
 Comuna
@@ -2363,8 +2384,8 @@ Comuna
 Punta Arenas Circunscripción Punta Arenas
 Titular : Coronel (Ejército)
 Guajardo Lafuente, Juan Fermín
-Reemplazante : Coronel (Ejército)
-Bignon Pérez, Paul
+Reemplazante : CORONEL (EJERCITO)
+TALA MANRIQUEZ, JUAN FERNANDO
 Comuna
 Río Verde Circunscripción Río Verde
 Titular : Mayor (Ejército)
@@ -2422,4 +2443,4 @@ Klock Cruz, Federico Guillermo
 Reemplazante : Comandante de Escuadrilla (Fach)
 Helfmann Uriarte, Enrique Edgardo
 2.- Los Jefes de Fuerza dispondrán las medidas necesarias para el resguardo del orden público, durante la elección presidencial en sus zonas jurisdiccionales y en todos los locales de votación a su cargo, quedando facultados para organizar las fuerzas asignadas a su mando.
-3.- Los Jefes de Fuerza asumirán el resguardo del orden público, a partir de las cero horas del 9 de diciembre de 1999, y hasta el término de las funciones de los Colegios Escrutadores, en sus respectivas zonas jurisdiccionales.
+3.- Los Jefes de Fuerza asumirán el resguardo del orden público, a partir de las cero horas del viernes 14 de enero del año 2000, y hasta el término de las funciones D.O. 12.01.2000 de los Colegios Escrutadores, en sus respectivas zonas jurisdiccionales.
