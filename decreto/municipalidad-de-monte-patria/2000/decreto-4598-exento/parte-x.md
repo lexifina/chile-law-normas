@@ -1,0 +1,3 @@
+1.- Apruébese la Ordenanza de Participación Ciudadana de la Municipalidad de Monte Patria contenida en el anexo de este decreto alcaldicio.
+2.- Entiéndase parte íntegra del presente decreto el anexo señalado en el punto anterior y que contiene en su totalidad la Ordenanza de Participación Ciudadana aprobada por el Honorable Concejo Municipal.
+3.- Notifíquese a las diversas organizaciones comunitarias de la comuna por intermedio de la Dirección de Desarrollo Comunitario; imprímase en la publicación de circulación local que determine la misma Dirección de Desarrollo Comunitario; dispóngase de un ejemplar oficial en Secretaría Municipal para quien lo solicite.
