@@ -100,33 +100,23 @@ Stokesia laevis Sin declaraciones adicionales
 Tagetes erecta Sin declaraciones adicionales
 (clavelón, marigold)
 Vernonia galamensis Sin declaraciones adicionales
-2. En las plagas reglamentadas exigidas, se aceptará
-como Declaración Adicional que las mismas no se
-encuentran reportadas en el país de origen de la
-semilla.
-3. Adicionalmente todas las semillas mencionadas
-deberán cumplir con los requisitos que disponga
-el decreto ley Nº 1.764 de 1977 sobre semillas y
-su Reglamento.
-4. Los tratamientos tanto de fumigación como
-desinfección deberán estar detallados en la sección
-correspondiente del Certificado Fitosanitario,
-especificando forma de aplicación, producto químico
-empleado, dosis, tiempo de exposición, temperatura
-de aplicación, en los casos que corresponda.
-5. Los tratamientos de desinfección con sustancias
-funguicidas, deberán realizarse por método slurry,
-nebulización, film coat o inclusión en el
-peletizado.
-6. Se aceptará como tratamiento fumigatorio contra
-insectos de la familia Bruchidae la fumigación con
-Fosfamina en las siguientes dosis y tiempo de
-exposición según temperatura: 2,5 grs de PH3 / m3
-por :
-Tiempo de exposición en días Temperatura en °C:
-5 días 12- 15 °C.
-4 días 16-20 °C
-3 días Mayor de 20°C.
+2. En las plagas reglamentadas exigidas, se aceptará como Declaración Adicional que las mismas no se encuentran reportadas en el país de origen de la semilla.
+3. Adicionalmente todas las semillas mencionadas deberán cumplir con los requisitos que disponga el decreto ley Nº 1.764 de 1977 sobre semillas y su Reglamento.
+4. Los tratamientos tanto de fumigación como desinfección deberán estar detallados en la sección correspondiente del Certificado Fitosanitario, especificando forma de aplicación, producto químico empleado, dosis, tiempo de exposición, temperatura de aplicación, en los casos que corresponda.
+5. Los tratamientos de desinfección con sustancias funguicidas, deberán realizarse por método slurry, nebulización, film coat o inclusión en el peletizado.
+6. Se aceptará como tratamiento fumigatorio contra insectos de la familia Bruchidae, la fumigación con Fosfamina en las siguientes dosis y tiempo de exposición según temperatura:
+Dosis
+(gr./m3)
+2,5 Tiempo de
+exposición (días) Temperatura
+(°C)
+(generada por 7 12-15
+la aplicación de 6 16-20
+una formulación 5 21-25
+de fosfuro de 4 Mayor a 26
+magnesio o
+fosfuro de
+aluminio)
 7. Los tratamientos con sustancias funguicidas y fumigaciones podrán realizarse alternativamente en el país de origen o en Chile. En este último caso los mismos deberán ser aplicados por profesionales acreditados en instalaciones habilitadas.
 8. Aquellas semillas que no vengan tratadas con productos funguicidas y, que por razones de análisis o evaluación no puedan ser tratadas con dichas sustancias deberán cumplir con las siguientes declaraciones adicionales:
 Especie Requisito de ingreso y
