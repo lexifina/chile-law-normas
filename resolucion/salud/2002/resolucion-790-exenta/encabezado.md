@@ -1,0 +1,3 @@
+APRUEBA FORMULARIO DE LICENCIAS MEDICAS
+Núm. 790 exenta.- Santiago, 5 de septiembre de 2002.- Visto: Estos antecedentes, lo dispuesto en los artículos 18, 19, 20, 21 y 22 de la ley Nº 18.469; en los artículos 4º y 6º del decreto ley Nº 2.763, de 1979; en la ley Nº 18.933; en el decreto con fuerza de ley Nº 44 de 1978, del Ministerio del Trabajo y Previsión Social; en los artículos 4º inciso segundo, 8º y 9º del decreto supremo Nº 3, de 1984, del Ministerio de Salud y sus modificaciones, que aprueba el Reglamento de Autorización de Licencias Médicas por los Servicios de Salud e Instituciones de Salud Previsional; y en la resolución Nº 520, de 1996, de la Contraloría General de la República, dicto la siguiente
+R e s o l u c i ó n:
