@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a doña Elizabeth Joan Mac Donald Maier en el cargo de Subsecretaria de Vivienda y Urbanismo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
