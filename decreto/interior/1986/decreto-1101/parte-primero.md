@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos: 1º y 4º del Estatuto del Club Deportivo "Defensor Anita", Unidad Vecinal Nº 2, (ex-22), de la Comuna de Cerro Navia, (ex-Pudahuel) aprobados por Decreto Supremo de Interior Nº 961 de 1983, y publicados en el Diario Oficial Nº 31772 de 1984, Expediente 4439/83, Región Metropolitana.
