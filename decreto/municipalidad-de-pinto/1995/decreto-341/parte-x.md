@@ -1,0 +1,2 @@
+1.- Adelántese la fecha de vigencia de los Reavalúos de Bienes Raíces no agrícolas, practicado por el Servicio de Impuestos Internos conforme a lo dispuesto en el Art. 3° de la Ley N° 19.000, a contar del Segundo Semestre de 1995, es decir, a contar del 1° de Julio del presente año.
+2.- Publíquese el presente Decreto Alcaldicio en el Diario Oficial, a fin de dar cumplimiento a lo establecido en el Art. 2° de la Ley N° 19.380.
