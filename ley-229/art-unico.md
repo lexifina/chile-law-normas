@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese al ítem 2.°, partida 18 del presupuesto de Justicia, para compra i distribucion de libros i para impresiones del Rejistro Civil, un suplemento de veintisiete mil pesos ($ 27,000).
