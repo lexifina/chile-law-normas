@@ -1,0 +1,1 @@
+Créanse en la comuna de Hualaihué, los cargos de Notario, de Conservador y de Archivero, para el servicio de la comuna que constituye el territorio jurisdiccional del Juzgado de Letras y de Garantía de esa ciudad, los cuales se entenderán como un solo oficio judicial para todos los efectos legales.
