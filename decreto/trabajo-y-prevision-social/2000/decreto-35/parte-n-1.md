@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar de los Astilleros y Maestranzas de la Armada, ASMAR, aprobado por D.S. Nº 262 del 9 de Septiembre de 1965 de la Subsecretaría de Previsión Social del Ministerio del Trabajo y Previsión Social.

@@ -1,0 +1,2 @@
+Artículo 3º: Los Oficiales, Gente de Mar y demás personal de la Armada destinado a prestar servicios en ASMAR sólo podrán afiliarse al Servicio de Bienestar en el evento que renuncien al derecho a solicitar y obtener del Servicio de Bienestar de la Armada cualquier beneficio de idéntico o similar contenido a los indicados en los artículos 8º, 9º, 10º y 15º de este Reglamento.
+La renuncia a que se refiere el inciso anterior se efectuará por escrito al momento de solicitarse la afiliación al Servicio de Bienestar y regirá exclusivamente mientras dure dicha destinación.
