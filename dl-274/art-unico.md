@@ -1,0 +1,1 @@
+Artículo único.- Reemplázase en el inciso 1º del artículo 1º del Decreto ley Nº 96, de 1973, la expresión "el artículo", por "los artículos", y el punto final por la frase "y 17 de la ley número 15.076".
