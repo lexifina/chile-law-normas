@@ -1,0 +1,1 @@
+Artículo 2°.- Corresponderá a la Caja otorgar los beneficios causados por afiliados de las Cajas fusionadas con anterioridad a la fecha de la fusión, en conformidad a las disposiciones legales, reglamentarias y estatutarias vigentes a la sazón.
