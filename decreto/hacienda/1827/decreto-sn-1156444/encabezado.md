@@ -1,0 +1,3 @@
+CERTIFICADOS DE LA TESORERIA JENERAL CONTRA LAS ADUANAS A CUALESQUIERA OTRAS OFICINAS FISCALES.
+Santiago, Julio 19 de 1927.
+El Vice-Presidente de la República ha acordado y decreta:
