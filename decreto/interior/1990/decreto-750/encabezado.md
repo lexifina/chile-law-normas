@@ -1,0 +1,8 @@
+SEÑALA COMO AFECTADAS POR LA CATASTROFE COMUNAS QUE INDICA DE LAS REGIONES QUE SEÑALA. DETERMINA TRAMITE EXTRAORDINARIO DE URGENCIA
+Santiago, 29 de Octubre de 1990.- Hoy se decretó lo que sigue:
+Núm. 750.- Visto: Lo dispuesto en el artículo 32, N° 8 de la Constitución Política de la República de Chile, en el artículo 6° de la Ley N° 18.715, en el Decreto Supremo N° 104, de 28 de Enero de 1977, de Interior, que fijó el texto refundido coordinado y sistematizado del Título I de la Ley N° 16.282, y lo previsto por el artículo 10 de la Ley N° 10.336. Orgánica de la Contraloría General de la República, y
+Considerando:
+Que la prolongada sequía que ha afectado al país se ha afectado al país se ha manifestado con especial intensidad en algunas comunas de las IIIa, IVa. y Va. Regiones, de Atacama, de Coquimbo y de Valparaíso, respectivamente;
+Que tal fenómeno climático ha ocasionado graves y grandes perjuicios a la agricultura, a la ganadería, a la minería, a la disponibilidad de alimentos y de agua para la bebida y el riesgo y, en general, a las actividades que desarrollan los habitantes de dicha zona, revistiendo el carácter de catástrofe, lo que determina la necesidad de que en forma inmediata los organismos competentes acudan a asistir a los damnificados, disponiendo medidas de excepción, así como ratificando las ya adoptadas, a fin de paliar dichos efectos y evitar mayores perjuicios económicos y sociales a los que ya afectan a su población;
+Que es necesario sancionar administrativamente las medidas que sea procedente disponer para la debida materialización de la consideración anterior,
+Decreto:
