@@ -1,0 +1,2 @@
+Por decreto exento Nº 190 de fecha 26 de marzo de 2003 se aprueban las adecuaciones al plan y programas de estudios de la carrera de Asistente Técnico del Educador de Párvulos del Centro de Formación Técnica Diego Portales, que se encuentran anexas y forman parte del decreto. Modifícase, en consecuencia, el decreto exento de Educación Nº 1.008 del 4 de diciembre de 2001, en el sentido de incorporar dichas adecuaciones.
+Las adecuaciones que se aprueban, podrán aplicarse a contar del año 2003.
