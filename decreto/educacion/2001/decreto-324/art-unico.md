@@ -1,0 +1,1 @@
+Artículo único: Las subvenciones a los establecimientos de enseñanza, dispuestas por el decreto con fuerza de ley Nº 2, de Educación, de 1998, correspondientes al mes de diciembre de 2001, se pagarán a contar del 21 de ese mes.
