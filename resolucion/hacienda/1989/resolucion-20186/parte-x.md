@@ -1,0 +1,4 @@
+Ha lugar a lo solicitado
+1.- Excepciónase a A Y C Ingenieros Limitada, del régimen normativo establecido en la resolución No. 328 Ex., publicada en el Diario Oficial de 09 de Marzo de 1977, complementada por resolución No. 1.031 Ex., publicada en el Diario Oficial de 01.08.1979, que dispone del cambio de sujeto del I.V.A. en las operaciones que la misma señala.
+2.- La vigencia de esta autorización es a contar del día primero del mes siguiente al de su publicación en el Diario Oficial y se mantendrá mientras el interesado dé cabal cumplimiento a las obligaciones señaladas en el No. 2.3 de la resolución No. 2.301 Ex., de 1886, El incumplimiento de estas obligaciones producirá la caducidad de esta excepción y 18 aplicación de las sanciones que fueren procedentes.
+3.- La empresa peticionaria deberá publicar íntegramente la presente resolución en el Diario Oficial: por su cuenta y costo.
