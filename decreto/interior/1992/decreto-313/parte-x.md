@@ -1,0 +1,1 @@
+A contar del 21 de Marzo de 1992 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República, el señor Ministro del Interior don Enrique Krauss Rusque.
