@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara que la lei núm. 1,466, de 27 de julio de 1901, que libera de derechos de internacion la dinamita, debe considerarse vijente en todo el pais desde el dia de su promulgacion en el Diario Oficial.
