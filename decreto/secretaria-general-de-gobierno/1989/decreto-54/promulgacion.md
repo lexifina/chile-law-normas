@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE. General de Ejército. Presidente de la República.- Cristián Labbé Galilea. Coronel de Ejército, Ministro Secretario General de Gobierno.- Carlos Francisco Cáceres C.. Ministro del Interior.- René Salamé Martín, Ministro de Educación.
+Lo que transcribo a Ud. para su conocimiento.- Jaime García Covarrubias. Teniente Coronel, Subsecretario General de Gobierno.
