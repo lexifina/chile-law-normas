@@ -1,0 +1,3 @@
+PONE TERMINO A NOMBRAMIENTO Y ESTABLECE NUEVAS SUBROGANCIAS DE SUPERINTENDENTE DE INSTITUCIONES DE SALUD PREVISIONAL
+Núm. 358.- Santiago, 12 de mayo de 2000.- Vistos: los antecedentes adjuntos; el decreto supremo Nº 463, de 1996, del Ministerio de Salud, que dispuso subrogancias de Superintendente de Isapres; el decreto supremo Nº 654, de 1994, del Ministerio del Interior, que delega facultades en los Ministros de Estado; lo dispuesto en los artículos 4º inciso séptimo, 14º y 75º letra a) de la ley Nº 18.834, y teniendo presente las facultades que me confiere el artículo 32º Nº 12 de la Constitución Política de la República de Chile.
+D e c r e t o:
