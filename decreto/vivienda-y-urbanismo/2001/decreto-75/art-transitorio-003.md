@@ -1,0 +1,1 @@
+Artículo 3º transitorio.- Las modificaciones introducidas por el presente decreto a la Ordenanza General de Urbanismo y Construcciones comenzarán a regir una vez transcurridos 60 días desde la fecha de publicación de este decreto en el Diario Oficial.
