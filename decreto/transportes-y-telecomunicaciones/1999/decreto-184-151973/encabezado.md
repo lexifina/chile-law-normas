@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº212, DE 1992
+Núm. 184.- Santiago, 21 de diciembre de 1999.- Visto: El DL Nº557, de 1974; el artículo 3º de la ley Nº18.696; las leyes Nºs 18.059 y 18.290, y lo dispuesto en el artículo 32 Nº8 de la Constitución Política de la República de Chile,
+D e c r e t o:
