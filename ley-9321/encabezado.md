@@ -1,0 +1,3 @@
+MODIFICA EL DECRETO N° 1,000, DE 1943, QUE REFUNDE LAS DISPOSICIONES SOBRE ALCOHOLES Y BEBIDAS ALCOHOLICAS EN LA FORMA QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
