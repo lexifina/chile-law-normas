@@ -1,0 +1,1 @@
+Artículo transitorio.- Aquel concesionario que haya presentado una solicitud de modificación para este servicio con anterioridad a la entrada en vigencia de la presente norma y cuyo extracto hubiese sido oportunamente publicado en el Diario Oficial, se regirá por la resolución exenta Nº 479, de 1999, sin sujeción a las modificaciones precedentes.
