@@ -1,0 +1,1 @@
+Artículo único.- Declárase Zona Típica, y de Protección el sector costero comprendido entre Gatico por el Norte (22° 30's) y Punta Guasilla por el Sur (22° 33's), en el cual se encuentra inserta Cobija (II Región de Antofagasta).
