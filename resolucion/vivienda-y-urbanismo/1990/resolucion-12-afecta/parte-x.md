@@ -1,0 +1,2 @@
+1) Prorrógase hasta el 21 de Marzo de 1991, inclusive, la postergación de permisos de subdivisiones, loteos, urbanización y de construcción en la ciudad de Arica, en los términos señalados en el Decreto Alcaldicio No. 366/90 de 22 de Marzo de 1990, de la I. Municipalidad de Arica.
+2) La presente Resolución deberá publicarse en el Diario Oficial de la República de Chile y en algún diario de los de mayor circulación en la comuna.
