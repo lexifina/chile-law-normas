@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo N° 1.173, de 30 de Noviembre de 1983, publicado en el Diario Oficial de 3 de Diciembre de 1982, en el sentido de que en la cláusula primera debe reemplazarse la mención "provincia de Santiago, Región Metropolitana de Santiago" por "provincia de Antofagasta, Segunda Región de Antofagasta".
