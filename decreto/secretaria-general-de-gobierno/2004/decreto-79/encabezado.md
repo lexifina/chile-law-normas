@@ -1,0 +1,5 @@
+MODIFICA DECRETO Nº 13 DE 1999, QUE ESTABLECE REGLAMENTO DE CALIFICACIONES DEL PERSONAL DEL MINISTERIO SECRETARIA GENERAL DE GOBIERNO
+Núm. 79.- Santiago, 9 de diciembre de 2004.- Vistos: Lo dispuesto en el artículo 47 del DFL Nº 1/19.653, que fija texto refundido y sistematizado de la ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; los artículo 27 al 47 de la ley 18.834; y la facultad que me confiere el artículo 32 Nº 8 de la Constitución Política del Estado;
+Considerando: Que para hacer más eficiente el proceso calificatorio del Ministerio Secretaría General de Gobierno resulta necesario modificar su reglamento especial de calificaciones en la parte relativa al informe de comportamiento funcionario elaborado por el jefe directo,
+Decreto:
+Introdúcense las siguientes modificaciones al decreto Nº 13 de 1999, del Ministerio Secretaría General de Gobierno, que establece reglamento de calificaciones del personal del Ministerio Secretaría General de Gobierno.
