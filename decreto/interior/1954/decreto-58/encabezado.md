@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO QUE CLASIFICA POR CATEGORIAS Y CLASES LAS LESIONES E INVALIDEZ DEL PERSONAL DE CARABINEROS
+Núm. 58.- Santiago, 6 de Enero de 1954.- Visto lo dispuesto en los artículos 15.o y 20.o del decreto con Fuerza de ley N.o 299, de 25 de Julio de 1953, y teniendo presente lo informado por la Dirección General de Carabineros en oficio N.o 13,219, de 30 de Diciembre del mismo año.
+Decreto:
+Apruébese el siguiente Reglamento que clasifica por categorías y clases, respectivamente, las lesiones e invalidez que dan derecho al personal de Carabineros a que se le computen años de abono o se le conceda pensión, de acuerdo con la Ley de Retiro y Montepío del Personal de Carabineros de Chile, cuyo texto definitivo fue aprobado por el decreto con fuerza de ley N.o 299, de 25 de Julio de 1953, publicado en el "Diario Oficial" de 3 de Agosto del mismo año:
