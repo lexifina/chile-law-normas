@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Empleados Municipales de Valdivia", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 24 de octubre de 1986, 21 de noviembre de 1989 y 01 de junio de 1990, otorgadas ante los Notarios Públicos de Valdivia, don Jaime Jaramillo Adriasola, la primera y de Santiago, don Aliro Veloso Muñoz, las restantes, respectivamente.
