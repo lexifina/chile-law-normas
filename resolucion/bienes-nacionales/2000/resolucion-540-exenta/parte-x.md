@@ -1,0 +1,3 @@
+1. Renuévese la concesión de uso gratuito a favor de Universidad de Antofagasta respecto de los inmuebles fiscales ubicados en a) Avenida Angamos Nº 913, individualizado en el plano Nº II-2-898-C-U; y b) Pasaje Las Cruces s/n, individualizado en el plano Nº II-2-3163-C-U, ambos de la comuna, provincia y Región de Antofagasta;
+2. Las obligaciones de la beneficiaria serán las mismas establecidas por la resolución exenta Nº 10 de 1995. Estas obligaciones serán fiscalizadas por la Secretaría Regional Ministerial de Bienes Nacionales de la II Región; y
+3. Notifíquese la presente a la beneficiaria a través de la Oficina de Partes de esta Secretaría.
