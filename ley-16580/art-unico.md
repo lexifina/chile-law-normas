@@ -1,0 +1,1 @@
+Artículo único.- Autorízase a la Corporación de la Vivienda para transferir, a título gratuito, los sitios que ocupan los pobladores de la Villa de Tijeral, ubicada en la comuna de Angol, provincia de Malleco, y cuya expropiación se realizó en 1961.
