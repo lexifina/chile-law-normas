@@ -1,0 +1,1 @@
+Artículo 10°. Las cuotas que el afiliado adeude al SERBICO por préstamos o por conceptos de crédito de casas comerciales, no podrán en ningún caso exceder del 30% de la remuneración imponible para pensiones o de la pensión de jubilación, según corresponda.
