@@ -15,8 +15,9 @@ Alternativa de Postulación: Individual o colectiva
 Cantidad de viviendas : 50
 Monto del Subsidio : 140 UF
 Valor Promedio Vivienda : 390 UF
-OFERTA 2.- Subsidio Habitacional Programa Vivienda Nueva
-Básica
+Recursos Disponibles 6.680 UF.
+OFERTA 2.- Subsidio Habitacional Programa Vivienda
+Nueva Básica
 Modalidad : Privada
 Comuna : Maule
 Nombre Población : Santa Gemita
@@ -24,3 +25,4 @@ Alternativa de Postulación: Individual o colectiva
 Cantidad de viviendas : 50
 Monto del Subsidio : 140 UF
 Valor Promedio Vivienda : 390 UF
+Recursos Disponibles 7.000 UF.
