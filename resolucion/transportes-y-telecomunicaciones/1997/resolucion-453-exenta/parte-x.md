@@ -1,0 +1,2 @@
+1.- Modifícase el numeral 1.- de la Resolución Exenta Nº 538, de 10 de junio de 1986, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a incorporar a Chiguayante, San Pedro de la Paz y Chillán Viejo en la nómina de comunas en que es obligatorio el uso del taxímetro como mecanismo de cobro tarifario en taxis básicos.
+2.- La presente Resolución comenzará a regir a contar de su publicación en el Diario Oficial.
