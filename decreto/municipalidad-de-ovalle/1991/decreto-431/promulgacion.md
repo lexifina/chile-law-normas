@@ -1,0 +1,1 @@
+Anótese.- Publíquese en el Diario Oficial.- Comuníquese a Carabineros de Chile, Secretaría Municipal, Dirección de Obras Municipales, Dirección de Finanzas y Administración, Unidad de Inspección, Juzgado de Policía Local, Unidad de Control, Asesoría Jurídica.- Archívese.- Ester Gutiérrez Zepeda, Secretario Municipal.- Eugenio Darrigrande Pizarro, Alcalde.
