@@ -1,0 +1,3 @@
+1.- Acógese la solicitud de inscripción del Partido "Avanzada Nacional" en el Registro de Partidos Políticos por haberse constituido legalmente en las siguientes Regiones:
+I Región Tarapacá; III Región Atacama; IV Región Coquimbo; V Región Valparaíso; VII Región Maule, XI Región Aysén del Gral. Carlos Ibáñez del Campo; XII Región Magallanes y Antártica Chilena.
+2.- Recházase la solicitud de inscripción del Partido "Avanzada Nacional" en el Registro de Partidos Políticos, referida a la VI Región del Libertador General Dn. B. O'Higgins; y IX Región de la Araucanía, por no haberse completado el mínimo de afiliados exigidos por la ley.
