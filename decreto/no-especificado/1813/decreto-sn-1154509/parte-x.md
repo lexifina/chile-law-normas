@@ -1,0 +1,1 @@
+Atendiendo el Gobierno a la necesidad que hai de aumentar el número de cabalgaduras en todo el territorio del Estado, a fin de poder ausiliar abundantemente al Ejército sin grave pension de los Hacendados; ha venido en suspender el impuesto de ocho reales que se pagaban por cada animal cabalgar que se introducia por la cordillera.
