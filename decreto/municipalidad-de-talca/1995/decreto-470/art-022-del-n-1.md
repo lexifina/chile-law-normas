@@ -1,0 +1,1 @@
+Artículo 22°: En edificios o casas de hasta tres pisos de altura que arrienden por piezas, el encargado deberá disponer las bolsas de uso común para almacenar la basura de todos los ocupantes del inmueble.

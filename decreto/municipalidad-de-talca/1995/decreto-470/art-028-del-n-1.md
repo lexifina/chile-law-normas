@@ -1,0 +1,1 @@
+Artículo 28°: Se prohíbe botar basura domiciliaria en los recipientes para papeles situados en la vía pública. Igualmente se prohíbe entregarla a los funcionarios encargados del barrido en las vías públicas.

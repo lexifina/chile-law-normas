@@ -1,0 +1,2 @@
+Artículo 48°: Las Empresas Públicas o Contratistas particulares que necesiten romper o destruir prados o áreas verdes para realizar trabajos, líneas, etc., deberán dar cuenta previamente por escrito a la Dirección de Aseo y Ornato, la que controlará mediante Inspección Técnica dichos trabajos.
+La reposición de dichas áreas verdes y prados, será de cargo de las Empresas Públicas mandantes o, en su defecto del Contratista o ejecutor de la obra.

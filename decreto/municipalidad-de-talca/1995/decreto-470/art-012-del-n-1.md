@@ -1,0 +1,1 @@
+Artículo 12°: Todos los locales comerciales, en que por la naturaleza de su giro se produzca una gran cantidad de papeles de desecho, tales como, lugares de venta de lotería o de otros productos similares, deberán tener recipientes apropiados para que el público deposite en ellos dichos desperdicios.

@@ -1,0 +1,1 @@
+Artículo 29°: La basura que se deposite en sitios eriazos, como consecuencia de no haberse construido en forma oportuna los cierres reglamentarios, deberá ser retirada por el propietario en forma particular. Si no lo hiciera, podrá encargarse de la limpieza del predio la Municipalidad, cobrando al propietario el valor del servicio, sin perjuicio de las multas que se le apliquen.

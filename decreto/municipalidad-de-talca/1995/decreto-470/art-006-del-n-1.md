@@ -1,0 +1,2 @@
+Artículo 6°: Sólo podrán transportarse desperdicios, arena, ripio, tierra y otros materiales, ya sean sólidos o líquidos, que puedan escurrir, caer al suelo, o producir emanaciones nocivas o desagradables, en vehículos especiales adaptados para ello.
+Será obligatorio el uso de carpas y otros elementos protectores en aquellos vehículos, cuya carga sea susceptible de quedar diseminada en su recorrido.
