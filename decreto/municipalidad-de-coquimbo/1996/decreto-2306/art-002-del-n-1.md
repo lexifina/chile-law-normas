@@ -1,0 +1,1 @@
+Art.2°. Como medida de mantener la unidad arquitectónica del sector, prohíbese la construcción de cierros en antejardines de las propiedades que forman parte de dicha población. Sólo se permitirá la construcción de cierros, muros o portones a partir de la línea de edificación.
