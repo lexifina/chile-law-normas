@@ -1,0 +1,1 @@
+Artículo 6° La Corporación de la Vivienda propondrá a la Corporación de Servicios Habitacionales la liquidación de las operaciones relativas a fondos de ahorro para la vivienda, entre la vigencia de la ley 16.391 y la apertura de la cuenta a que se refiere el artículo precedente.
