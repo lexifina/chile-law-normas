@@ -1,0 +1,3 @@
+1.- Déjase sin efecto el nombramiento, como miembro del Directorio de la Empresa de Correos de Chile en representación del Ministerio de Economía, Fomento y Reconstrucción, de don Jorge Valenzuela Cornejo, RUN N° 6.615.520-K, efectuada mediante Decreto N° 150, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones, de fecha 13 de noviembre de 1984.
+2.- Nómbrase a contar de esta fecha como miembro del Directorio de la Empresa de Correos de Chile, en representación del Ministerio de Economía, Fomento y Reconstrucción a don Antonio Fernández Drey, RUN N° 3.535.254-6.
+3.- Por razones de buen servicio la persona designada asumirá de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
