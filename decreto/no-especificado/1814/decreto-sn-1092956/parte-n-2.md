@@ -1,0 +1,1 @@
+2.° La primera instancia de las causas civiles de los militares domiciliado fuera de la jurisdiccion de capital, se conocerá, por el justicia mayor respectivo; de cuya sentencia podrá apelarse para ante la Junta, del artículo 1.° que en los demás recursos procederá como en él se establece.
