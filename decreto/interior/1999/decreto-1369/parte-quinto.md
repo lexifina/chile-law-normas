@@ -1,0 +1,1 @@
+Artículo quinto: Los programas y los proyectos podrán contemplar recursos económicos del Ministerio del Interior hasta por 5.000 U.T.M., por un período anual conforme a los requerimientos y Bases Técnicas diseñadas para tal efecto por la Secretaría Ejecutiva del Consejo Nacional para el Control de Estupefacientes.
