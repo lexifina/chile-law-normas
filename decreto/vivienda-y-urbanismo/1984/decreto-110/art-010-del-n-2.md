@@ -1,0 +1,1 @@
+Artículo 10.- Adosamientos. En materia de adosamientos, se estará a lo dispuesto por el artículo 478° de la Ordenanza General de Construcciones y Urbanización, exceptúandose aquellas zonas donde se permita un porcentaje máximo de ocupación de suelo del 100%, o donde se permita la edificación continua.

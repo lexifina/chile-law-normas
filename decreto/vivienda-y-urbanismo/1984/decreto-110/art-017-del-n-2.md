@@ -1,0 +1,1 @@
+Artículo 17.- Industrias. Será previo a la autorización municipal para la instalación de una industria, que ésta sea clasificada por el Departamento de Programas del Ambiente, del Ministerio de Salud. Toda edificación deberá ser aislada, conforme al artículo 110° de la Ordenanza General de Construcciones y Urbanización.
