@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Ateneo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas, de fechas 25 de septiembre de 1991 y 1° de julio de 1992, otorgadas ante el Notario Poblico de Santiago, don Sergio Rodríguez Garcés.
