@@ -1,0 +1,3 @@
+1.- Reemplázase la Metodología de Reajustabilidad de Tarifas contenida en el Anexo Nº6 de las Bases de Licitación del proceso Centro II y en el Anexo Nº5 de las Bases de los procesos 1995, 1995-II y 1996, aludidas en los vistos de la presente resolución, por la descrita en el Anexo I que se acompaña y que forma parte integral de este acto administrativo.
+2.- Reemplázase la Metodología de Reajustabilidad de Tarifas contenida en el Anexo Nº6 de las Bases de Licitación de los procesos Metrobús y Metrobús II, aludidas en los vistos de la presente resolución, por la descrita en el Anexo II que se acompaña y que forma parte integral de este acto administrativo.
+La presente resolución regirá desde la fecha de su publicación en el Diario Oficial.
