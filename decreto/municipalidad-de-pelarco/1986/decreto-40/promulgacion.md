@@ -1,0 +1,1 @@
+Transcríbase a los organismos correspondientes, publíquese por una sola vez en el Diario Oficial, anótese, comuníquese, distribúyase, publíquese y cúmplase.- Bonifacio Correa Echenique, Alcalde.- Manuel Vergara Ortúzar, Secretario.
