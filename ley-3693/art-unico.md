@@ -1,0 +1,1 @@
+Artículo único.- Autórizase a la I. Municipalidad de Santiago, para que, con cargo a su presupuesto, y en conformidad a la lei número 3,406, de 10 de setiembre de 1910, pague a doña Clara Célis, viuda del ex - contador municipal, don Luis E. Zubicueta y a sus hijos menores, una pension anual de tres mil pesos ($ 3,000).
