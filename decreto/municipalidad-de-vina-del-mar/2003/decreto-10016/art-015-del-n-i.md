@@ -1,0 +1,2 @@
+ARTICULO 15
+De acuerdo a lo establecido en la ordenanza de la Ley General de Urbanismo y Construcciones, los edificios que se construyan, amplíen, cambien de destino o se regularicen, estén o no destinados a acogerse a la ley de copropiedad inmobiliaria, deberán cumplir con la dotación mínima de estacionamientos que establece la presente ordenanza, de acuerdo a la ubicación y destino de las edificaciones, considerando la superficie total del edificio producto de la construcción, ampliación, cambio de destino o regularización.
