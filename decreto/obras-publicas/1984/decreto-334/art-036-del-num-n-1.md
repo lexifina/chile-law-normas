@@ -1,7 +1,0 @@
-Artículo 36°.- Los propuestas se recibirán por la Comisión de Apertura en el día, hora y lugar establecidos en las bases del concurso, en un acto público.
-La Comisión de apertura será presidida por el Director o el Secretario Regional Ministerial, o por quienes ellos deleguen, e integrada por dos profesionales designados por el Director o por el Secretado Regional Ministerial, según corresponda.
-Al término de la ceremonia de apertura se levantará un acta, en la cual se dejará constancia de las ofertas presentadas, de los antecedentes recibidos, de las ofertas rechazadas y de las observaciones que existieron.
-En el mismo acto se procederá a abrir solamente el sobre "Propuesta Técnica" y a verificar si se han incluido todos los antecedentes solicitados.
-Las propuestas técnicas que no tengan todos los antecedentes requeridos, o que contengan enmiendas, alteraciones o irregularidades serán rechazadas, devolviéndose en el acto y por ende, la Propuesta Económica respectiva, dejando constancia en el acta de apertura.
-No se aceptará por lo tanto, bajo ninguna circunstancia, que los consultores entreguen los antecedentes faltantes o canjeen los rechazados con posterioridad al acto de apertura.
-Los sobres "Propuesta Económica" serán firmados por los integrantes de la Comisión de Apertura y permanecerán en custodia, sin abrir, hasta el momento de haber seleccionado definitivamente las propuestas técnicamente aceptables, de acuerdo al procedimiento establecido en el artículo 37°.
