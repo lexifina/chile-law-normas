@@ -1,0 +1,1 @@
+Autorízase a la camioneta Marca; Chevrolet Tipo: Doble Cabina; Modelo: Luv 2.3 de 1990; Motor No. 812492 Chassis No. 4028; de color blanco, inscrito en el Registro de Vehículos Motorizados No. DA.5259-3 inscrito bajo el Rol D.A.E. No. DA.5259-3 de Propiedad del Servicio Nacional de Aduanas para que circule los días Sábados en la tarde, Domingo y Festivos.
