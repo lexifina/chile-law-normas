@@ -1,0 +1,5 @@
+1. Autorízase al Tesorero General de la República para que, en representación del Gobierno de Chile, proceda a efectuar un aporte de hasta el equivalente de US$2.500.000.- (dos millones quinientos mil dólares de los Estados Unidos de América) al Fondo Regional de Tecnología Agropecuaria.
+2. El aporte se destinará al financiamiento de actividades regionales de investigación agropecuaria, en el marco del propósito del programa, que es el de promover el incremento de la competitividad del sector agroalimentario, asegurando el manejo sostenible de los recursos naturales y la reducción de la pobreza en la región.
+3. El aporte se hará efectivo en una sola cuota, que se pagará en el transcurso del segundo semestre del año 2001.
+4. El gasto que demande el aporte durante el presente ejercicio se imputará al ítem
+50/01/03/33/87/002, "Aporte de Capital a Organismos Financieros Internacionales" de la Partida Tesoro Público, Fisco, Operaciones Complementarias de la Ley de Presupuestos del Sector Público del año 2001.
