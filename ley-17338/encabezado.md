@@ -1,0 +1,2 @@
+AUTORIZA ERECCION DE UN MONUMENTO A LA MEMORIA DE DON VALENTIN LETELIER
+Por cuanto el Congreso Nacional ha tenido a bien
