@@ -1,0 +1,3 @@
+Rebájase a $ 0,085 oro por kilo bruto el derecho específico de internación, y a 10% el impuesto ad-valorem establecido por el decreto de Hacienda N.o 2,772, de 1943, y sus modificaciones posteriores, que gravan la importación de sacos que se aforan en la Partida 419 del Arancel Aduanero.
+Suspéndese el impuesto de embarques y desembarques establecido por la ley 3,852 y modificaciones posteriores, y el impuesto adicional de 10% sobre el valor CIF., establecido por decreto de Hacienda N.o 4,520, de 10 de Mayo de 1960.
+El presente decreto regirá treinta días después de su publicación en el "Diario Oficial".
