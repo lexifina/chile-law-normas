@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la Novena Región de la Araucanía, publíquese en el Diario Oficial de la República, transcríbase a las Oficinas Municipales y archívese.- Luz M. Allende Urrutia, Alcaldesa.- Luis Chávez Vivanco, Secretario Municipal (S.).
