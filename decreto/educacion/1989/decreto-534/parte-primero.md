@@ -1,0 +1,1 @@
+Artículo Primero: Acepta a contar de la fecha del presente Decreto la renuncia de don Félix E. Lagreze Byrt, al cargo de Rector del Instituto Profesional de Santiago en el cual fue designado, por Decreto Supremo de Educación No. 781, de 05 de Agosto de 1966.
