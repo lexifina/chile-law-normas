@@ -1,0 +1,5 @@
+Artículo 32.- Se entiende por valores sociales, los aspectos de su actuación funcionaria que digan relación con la actitud habitual frente a terceros, la veracidad y honradez y la presentación personal. Este factor tendrá cuatro graduaciones y sus conceptos serán los siguientes:
+MERITORIO.- Nota de calificación 7. Corresponderá a aquellos funcionarios que dentro del Servicio demuestren mucha cordialidad y amabilidad en su trato, se esmeran por ser cumplidores y francos y su presentación personal sea muy ordenada y cuidadosa.
+SATISFACTORIO.- Nota de calificación 5. Corresponderá a aquellos funcionarios que sean amables y atentos, cumplidores y veraces y demuestren ser ordenados y limpios en su presentación personal.
+CONDICIONAL.- Nota de calificación 3. Corresponderá a aquellos funcionarios que sean poco atentos en su trato, ocasionalmente mentirosos e irregulares en su correcta presentación personal.
+DEFICIENTE.- Nota de calificación 1. Corresponderá a aquellos funcionarios que sean descorteses, mentirosos y descuidados de su persona, habitualmente.

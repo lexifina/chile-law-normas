@@ -1,0 +1,5 @@
+Artículo 26.- Se entiende por cumplimiento de obligaciones económicas, la solvencia financiera que tenga el funcionario derivada del empleo de las remuneraciones que perciba por su trabajo, así como la cancelación oportuna de las obligaciones económicas que contraiga. Este factor tendrá cuatro graduaciones, con los siguientes conceptos:
+MERITORIO.- Nota de calificación 7. Corresponderá a aquellos funcionarios que cumplen normalmente con sus obligaciones económicas, sin que se produzca ningún reclamo al respecto. Inspirando absoluta confianza por su honradez.
+SATISFACTORIO.- Nota de calificación 5. Corresponderá a aquellos funcionarios que cumplen normalmente con sus obligaciones económicas. No hay reclamos.
+CONDICIONAL.- Nota de calificación 3. Corresponderá a aquellos funcionarios que registran saldos deudores o alcances reducidos en sus liquidaciones mensuales de sueldos y de los cuales ha habido algunos reclamos.
+DEFICIENTE.- Nota de calificación 1. Corresponderá a aquellos funcionarios que no dan cumplimiento a sus compromisos económicos y de los cuales hay continuos reclamos.
