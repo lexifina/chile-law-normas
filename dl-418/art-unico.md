@@ -1,0 +1,6 @@
+Artículo único.- Modifícase la ley Nº 11.860, de 14 de Septiembre de 1955, que fijó el texto refundido de la Ley de Organización y Atribuciones de las Municipalidades, en la forma siguiente:
+a) Reemplázase en el inciso 1º del Nº 2 del artículo 52 el punto (.) aparte por una coma (,) y agrégase a continuación la frase: "como asimismo, a las poblaciones, barrios y sectores, grupos habitacionales y edificios.".
+b) Intercálase entre los incisos 1º y 2º y 2º del Nº 2 del artículo 52, lo siguiente:
+"No obstante, los servicios, instituciones, organizaciones o grupos que financiaren la construcción de poblaciones, grupos habitacionales o edificios o que intervinieren intelectualmente en sus proyectos, podrán proponer al respectivo municipio su denominación, proposición que deberá ser considerada en forma especial si no contraviniere lo dispuesto en el presente artículo.
+Sólo por ley podrán asignarse denominaciones correspondientes al nombre de personas vivas o de personas jurídicas vigentes, de organizaciones o grupos existentes, de ideologías o movimientos políticos o de sucesos o símbolos de significación de carácter político.
+En caso de que las Municipalidades asignen denominaciones con infracción a lo establecido en el inciso anterior, el Ministro del Interior las dejará sin efecto por decreto fundado."
