@@ -1,0 +1,1 @@
+1.- Prorrógase por todo el año 1987, la vigencia de la ordenanza sobre Derechos Municipales, por concesiones, permisos y servicios contenida en la ordenanza No. 2 de fecha 20 de Marzo de 1985 y modificada por el Decreto Exento No. 68 de fecha 03 de Julio de 1986.
