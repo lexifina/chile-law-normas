@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a los menores doña María Luisa, doña Cora i don Juan A. Greene, nietos del coronel de la Independencia don Juan Adams Greene, el goce de la respectiva pensión de montepío de coronel, de la que disfrutarán conjuntamente i con arreglo a la lei de montepío militar.
