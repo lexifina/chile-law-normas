@@ -1,0 +1,1 @@
+1.- Prorrógase, a contar del 29 de abril de 2002, por un período de dos años, la designación del Capitán de Navío RN. Sr. Larry Iratchet Durán, como representante de la Armada de Chile, ante el Consejo de Calificación Cinematográfica.
