@@ -1,0 +1,2 @@
+ESTABLECE PRODUCTOS ELECTRICOS QUE DEBEN CONTAR CON CERTIFICADO DE APROBACION PARA SU COMERCIALIZACION EN EL PAIS
+Núm. 19 exenta.- Santiago, 17 de febrero de 1995.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles mediante oficio N° 0546 de 1995; lo dispuesto en el N° 3 del artículo 131° del D.F.L. N° 1, de 1992, del Ministerio de Minería; el artículo 60° de la Ley N° 18.681 y la Resolución N° 55 de 1992, de la Contraloría General de la República, Resuelvo:
