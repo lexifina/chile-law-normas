@@ -1,0 +1,1 @@
+2.o El presente decreto-ley entrará en vigencia desde la fecha de su publicación en el Diario Oficial. Las modificaciones de la planta del servicio, regirán a contar desde el 1.o de Agosto del presente año.
