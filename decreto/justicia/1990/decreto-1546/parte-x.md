@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Estudios y Colaboración de la Universidad Abierta de Israel", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escritura públicas, de fechas 3 de abril y 29 de noviembre de 1990, otorgadas ante el Notario Público de Santiago, don Humberto Quezada Moreno.
