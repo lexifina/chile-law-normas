@@ -1,0 +1,15 @@
+MODIFICA CONCESION DE SERVICIO DE RADIODIFUSION SONORA
+Santiago, 12 de marzo de 1999.- Con esta fecha se ha decretado lo que sigue:
+Núm. 96.- Vistos:
+a) El decreto ley Nº 1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones.
+b) La ley Nº 18.168 de 1982, Ley General de Telecomunicaciones.
+c) El número 1º del artículo 3º del párrafo III de la resolución Nº 55 de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución Nº 520 de 1996, ambas de la Contraloría General de la República.
+d) El decreto supremo Nº 109 de 11.03.98, del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión.
+Considerando:
+a) La solicitud de transferencia ingreso Subtel Nº 20.877 de 03.09.98.
+b) La solicitud de modificación ingreso Subtel Nº 21.613 de 17.09.98, complementada por la nota ingreso Subtel Nº 25.490 de 16.11.98.
+c) La resolución exenta Nº 1.475 de 23.10.98, de la Subsecretaría de Telecomunicaciones, que autorizó previamente la transferencia.
+d) La escritura pública de fecha 13.11.98, celebrada ante doña Ana María Robert Boettcher, Notario Público Suplente de la comuna de La Unión, que da cuenta material de la transferencia de la concesión, así como la inserción en la misma de la resolución que dispuso la autorización previa a que se refiere el inciso tercero del artículo 21º de la ley Nº 18.168 de 1982.
+e) Que los representantes de la persona jurídica adquirente son chilenos y no se encuentran sometidos a proceso o condenados por delitos que merezca pena aflictiva.
+f) Lo propuesto por la Subsecretaría de Telecomunicaciones mediante memorándum Nº 9 de 19 de enero de 1999.
+D e c r e t o:
