@@ -1,0 +1,2 @@
+1.- Déjase sin efecto el nombramiento como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia de la Soc. Ferry y Cía. Ltda., dispuesto en la Resolución Exenta N° 27, de 29 de marzo de 1974 del Ministerio de Salud Pública.
+2.- Nómbrase, como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia a la Soc. Ferry Hnos. y Cía. Ltda., con domicilio comercial en calle Maipú N° 559 de la ciudad de Arica.
