@@ -1,0 +1,1 @@
+Artículo único: Modifíquese el número 1) del artículo 1° del Decreto Exento N° 258, de 1995, citado en Visto, en el sentido de señalar que la cuota global anual de captura de Congrio dorado (Genypterus blacodes) fijada para el área de pesca denominada aguas interiores norte se aumentará en 60 toneladas.
