@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Administrativa y Docente Arquímides", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 13 de mayo y 02 de septiembre de 1988 y 06 de enero y 02 y 20 de febrero de 1989, otorgadas ante los Notarios Públicos de Santiago, don Kamel Saquel Zaror, las cuatro primeras y doña Cristina Reyes Donoso, suplente del anterior, la última, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
