@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Leones de Máfil", con domicilio en la provincia de Valdivia. Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de diciembre de 1986, 21 de junio de 1988 y 05 de septiembre de 1989 otorgadas ante los Notarios Públicos de Valdivia don Jaime Jaramillo Adriazola y don Rafael Tejeda Naranjo, y de La Unión, don Boris Alejandro Osnovikoff Romero, respectivamente.
