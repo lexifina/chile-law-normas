@@ -1,0 +1,9 @@
+SEÑALA COMO ZONAS AFECTADAS POR LA CATASTROFE LAS COMUNAS, SECTORES Y PROVINCIAS DE LAS REGIONES III, IV Y V DE ATACAMA, COQUIMBO Y VALPARAISO, RESPECTIVAMENTE Y DISPONE MEDIDAS PARA LA RECUPERACION DE LOS SECTORES GEOGRAFICOS INDICADOS
+Santiago, 11 de abril de 1997.- Hoy se decretó lo que sigue:
+Núm. 866.- Vistos: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República de Chile; en el decreto supremo Nº 104, de 29 de enero de 1997 de Interior, que fijó el texto refundido, coordinado y sistematizado del Título I de la Ley Nº 16.282, sobre "Disposiciones Permanentes para Casos de Sismos o Catástrofes" y sus modificaciones; y en el artículo 10 de la Ley Nº 10.336, Orgánica de la Contraloría General de la República, en la Ley Nº 19.061 y los decretos supremos números 306 y 466, de 1996, del Ministerio de Agricultura,
+Considerando:
+Que la sequía que afecta a diversos sectores del territorio nacional se ha manifestado con particular intensidad en algunas comunas, sectores de las mismas y provincias de las Regiones III de Atacama, IV de Coquimbo y V de Valparaíso, respectivamente.
+Que, como consecuencia del fenómeno climático descrito, se han producido daños de consideración que afectan seriamente a la agricultura, a la ganadería y a la disponibilidad de agua, tanto para el riego como para la bebida de las personas y, en general, a las actividades que realizan los habitantes de las zonas indicadas.
+Que la ocurrencia de los hechos reseñados reviste los caracteres de catástrofe lo que determina la necesidad de que los organismos competentes dispongan medidas urgentes ante esta emergencia, a fin de paliar los efectos de los perjuicios ya acaecidos y evitar nuevos daños.
+Que corresponde determinar algunas de las medidas que se consultan en el Título I de la Ley Nº 16.282, que serán aplicables para la recuperación de las comunas afectadas.
+Decreto:
