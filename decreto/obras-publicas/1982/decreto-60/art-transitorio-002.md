@@ -1,0 +1,1 @@
+Artículo 2.- Aún cuando dos o más puntajes de calificación del actual Reglamento, deban ser igualados a un mismo puntaje de la Tabla de Conversión, los trabajadores afectados conservarán sus respectivas ubicaciones en el Escalafón correspondiente.
