@@ -1,0 +1,7 @@
+1º Apruébase la modificación del Plan Regulador Comunal de Santiago aprobado por resolución Nº 26 (Minvu) de fecha 7 de diciembre de 1989, publicado en el Diario Oficial de 27 de enero de 1990, en el sentido de cambiar el ancho entre líneas oficiales de calle Yungay entre las calles Cueto y General Bulnes, establecido en la resolución Nº 5 del Gobierno Regional de 31 de enero de 1995, publicada en el Diario Oficial de 24.02.1995, graficado en las planchetas NºPRS-03-6, a escala 1:1000, y PRS-03 A/PRS-03 B escala 1:5000, en conformidad al Plano Nº149 denominado ''Modificación al Plano Regulador Comunal en calle Yungay entre General Bulnes y Cueto'', confeccionado a escala 1:1000 por el Departamento de Urbanismo de la Dirección de Obras de la Municipalidad de Santiago.
+2º Modifícase asimismo la Ordenanza Local del Plan Regulador Comunal de Santiago, en el Nº139 del Punto II, Listado del Ancho de Vías Comunales del Artículo 24, el tramo, de calle Yungay entre General Bulnes y Cueto, en la siguiente forma:
+Donde dice Debe decir
+E Cueto / Bulnes 32.50 m. E Cueto / Bulnes 30,00 m.
+Ensanche al Norte Ensanche ambos costados
+3º La Municipalidad de Santiago publicará en forma íntegra la presente resolución en el Diario Oficial y un extracto de la misma en un diario de los de mayor circulación en la comuna.
+4º Déjese sin efecto la resolución Nº 65/99 del 30 de diciembre de 1999, no tramitada por la Contraloría General de la República.
