@@ -1,0 +1,6 @@
+Por resolución No. 709 de 28 de Mayo de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Hugo Marcelo Godoy Rivas, R.U.T. No. 7.165.685-3, domiciliado en la ciudad de Puerto Montt, Lolenco No. 700, Villa Antihual, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en Canal Quihua, Sector Huayún, Comuna de Calbuco, Provincia de Llanquihue, X Región, en un área de 50.100 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2089 y la Carta del Instituto Hidrográfico de la Armada No. 706:
+Vértice A Latitud 41° 42' 38,30" S Longitud 73° 13' 41,00" W
+Vértice B Latitud 41° 42' 56,00" S Longitud 73° 13' 26,10" W
+Vértice C Latitud 41° 42' 57,00" S Longitud 73° 13' 29,40" W
+Vértice D Latitud 41° 42' 40,00" S Longitud 73° 13' 44,00" W
+El alga será adquirida de centros de cultivo y recolectores autorizados, conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
