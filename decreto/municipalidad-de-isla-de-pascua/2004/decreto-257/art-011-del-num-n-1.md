@@ -1,0 +1,1 @@
+Artículo 11°: Aprobada una inscripción en la forma indicada en el artículo l0° el Administrador Municipal procederá a anotar los antecedentes indicados en el artículo 4° en el registro computacional. Sin perjuicio de lo cual abrirá una carpeta fisica individual para cada institución.
