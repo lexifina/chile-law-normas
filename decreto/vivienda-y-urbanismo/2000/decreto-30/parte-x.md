@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el D.S. Nº62 (V. y U.), de 1984, en el sentido de agregar el siguiente inciso segundo a la letra c) del inciso primero de su artículo 46:
+''Cuando se trate de subsidios destinados a ser aplicados a la adquisición o construcción de viviendas sociales nuevas, emplazadas en las comunas de Isla de Pascua o de Isla Juan Fernández de la V Región de Valparaíso, el subsidio será de un monto de hasta el equivalente a 350 Unidades de Fomento.''
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
