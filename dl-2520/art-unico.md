@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Silvia Vélez Avalos, en su calidad de cónyuge viuda del Mayor de Ejército don Luis Arturo Torres Correa, el derecho a reliquidar su pensión de montepío de acuerdo con las disposiciones del artículo 102º del decreto con fuerza de ley número 1, de 1968.
+El mayor gasto que origine este beneficio se imputará al ítem de pensiones del presupuesto del Ministerio de Defensa Nacional.
