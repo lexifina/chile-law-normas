@@ -1,0 +1,1 @@
+Artículo 31°: Las contravenciones a las normas de la presente Ordenanza serán denunciadas por Inspectores Municipales y Carabineros, correspondiendo al Juzgado de Policía Local aplicar las sanciones que correspondan, según la naturaleza o reiteración de la falta cometida. El monto de las multas no podrá exceder las cinco Unidades Tributarias Mensuales.
