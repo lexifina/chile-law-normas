@@ -1,0 +1,6 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica División de Toma de Razón y Registro Cursa con alcance DFL. N°s. 3 y 9, de 1986, del Ministerio de Salud
+N° 12.307.- Santiago, 10 de Mayo de 1988.
+La Contraloría General ha dado curso a los decretos con fuerza de ley del rubro, que modifican las plantas de personal de los Servicios de Salud Metropolitano Oriente y Viña del Mar-Quillota, los que han sido dictados por el Presidente de la República en ejercicio de la atribución que le otorgara el artículo 5° transitorio de la ley N° 18.469, sin perjuicio de hacer presente que la disposición sobre dotaciones máximas, contenida en el artículo 2° de cada uno de los documentos en examen, no producirá efecto alguno, desde el momento que ella aparece referida al año presupuestario 1986, y, en la actualidad, rigen respecto de cada Servicio de Salud y para el año 1988, las dotaciones máximas de personal fijadas por la resolución 362, de 1987, de esa Secretaría de Estado, dictada de acuerdo con lo establecido sobre la materia por la ley N° 18.669, de Presupuestos del Sector Público para el año en curso.
+Con el alcance que antecede se ha tomado razón de los decretos con fuerza de ley del epígrafe.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Salud Presente
