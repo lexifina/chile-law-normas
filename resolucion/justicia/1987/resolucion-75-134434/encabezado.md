@@ -1,0 +1,4 @@
+REAJUSTA VALORES POR DOCUMENTOS Y COPIAS QUE INDICA
+Santiago, 11 de Febrero de 1987.- Hoy se resolvió lo que sigue:
+Núm. 75.- Vistos: Estos antecedentes, lo dispuesto en el Decreto Ley N° 2.136, de 1978; en el Decreto Supremo N° 1.581, de 1979, modificado por el Decreto Supremo N° 151, de 1981, y por el Decreto Supremo N° 1.016, de 1981, todos del Ministerio de Justicia, en el Oficio Ordinario N° 1.234, de 6 de marzo de 1986, del Sr. Subsecretario de Economía, Fomento y Reconstrucción, y en la resolución N° 47, de 21 de febrero de 1986, de la Subsecretaría de Justicia,
+Resuelvo:
