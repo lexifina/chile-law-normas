@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Social de Obreros Municipales Jubilados y Montepiados de Antofagasta", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 432, con fecha 06 de mayo de 1986 y la escritura pública otorgada el 05 de julio de 1988, ambos ante el Notario Público de Antofagasta, doña Elvira Mary Brady Roche.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, debera dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
