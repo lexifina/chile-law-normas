@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para pagar a los oficiales de reserva que se llamen al servicio con motivo de las fiestas del Centenario, el sueldo de que gozan los oficiales en servicio activo, el cual deberá deducirse de los ítem 26 i 27 del presupuesto de Guerra vijente.
