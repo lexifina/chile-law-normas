@@ -1,0 +1,1 @@
+Artículo 35: La Secretaría Municipal mantendrá el Registro por medios computacionales. Será un registro permanente y de conocimiento público. En cuanto a su forma y contenido deberá ajustarse a las instrucciones que imparta la Subsecretaría de Desarrollo Regional y Administrativo.

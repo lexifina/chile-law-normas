@@ -1,0 +1,1 @@
+Artículo 29: No se aceptarán para las rendiciones de cuentas los pagos efectuados con tarjetas de crédito. Las rendiciones de cuentas deberán cubrir la totalidad de los gastos efectuados, no aceptándose rendiciones parciales.
