@@ -1,0 +1,1 @@
+Artículo VIII.- El Presidente será encargado de presidir las sesiones del Consejo. El secretario se encargará de las actas, correspondencia, custodia de la documentación del Consejo. Además, podrá delegar funciones en cualquier miembro del Consejo.

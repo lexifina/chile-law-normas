@@ -1,0 +1,2 @@
+Artículo VII.- El C.N.C. tendrá un presidente y un secretario elegido de entre los Consejeros. La presidencia será rotativa para cada una de las organizaciones componentes del C.N.C.; el presidente durará un año en sus funciones y el reglamento establecerá los sistemas de remoción.
+El secretario durará un año en sus funciones, será designado por los dos tercios del Consejo y removido por igual mayoría.
