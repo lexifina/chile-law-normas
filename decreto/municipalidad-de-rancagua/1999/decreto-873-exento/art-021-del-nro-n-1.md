@@ -1,0 +1,1 @@
+Artículo 21º Son elementos de publicidad y/o propaganda en antejardines, aquellos instalados en postes independientes, con el solo fin de señalar el acceso a estaciones de servicio, hosterías, restaurantes, hoteles, moteles, drive-in, etc.

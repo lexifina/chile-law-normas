@@ -1,0 +1,1 @@
+Artículo 29º Se prohíbe todo elemento de propaganda y/o publicidad que contenga frases y figuras de carácter subversivas, ofensas contra las autoridades, expresiones reñidas con la moral y las buenas costumbres, contrarias al orden público y/o que contravengan la legislación vigente.

@@ -1,0 +1,1 @@
+Artículo 37º El permiso concedido para la instalación de un elemento de publicidad y/o propaganda, implica la autorización de ocupación de la vía pública durante el plazo necesario para efectuar los trabajos, previo pago de los derechos correspondientes, así como las facilidades para ejecutar las tareas de conservación del mismo.
