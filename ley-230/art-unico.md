@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de tres mil pesos ($ 3,000) al ítem 24 de la partida 55 del presupuesto de Instruccion Pública, para gastos jenerales de reparaciones de la Escuela Normal de Preceptoras del Sur, mobiliario i material de enseñanza, libros i útiles de dibujo i caligrafía.
