@@ -1,0 +1,1 @@
+Artículo único.- Concédese amnistía para todos los efectos legales, incluso para los del artículo 232 del Código de Justicia Militar, en favor del ex Vice Sargento 1° de Carabineros, don Luis Valenzuela Muñoz, condenado por sentencia del Segundo Juzgado Militar de Santiago de fecha 19 de Febrero de 1960, modificada por sentencia de la Corte Marcial de fecha 11 de Agosto de 1960.
