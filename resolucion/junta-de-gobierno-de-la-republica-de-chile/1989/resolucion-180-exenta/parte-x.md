@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Ricardo García Rodríguez, con fecha a de noviembre de 1989, al cargo de Consultor de la Tercera Comisión Legislativa, para el cual fue designado mediante resolución No. 162 Ex., de 10 de marzo de 1989.
