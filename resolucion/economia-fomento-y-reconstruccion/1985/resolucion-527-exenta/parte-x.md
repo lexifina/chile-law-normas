@@ -17,10 +17,9 @@ Para los efectos de aplicación de esta resolución, los términos empleados tie
 3.- SISTEMAS DE CERTIFICACION
 3.1 Cualesquiera sea el origen de los productos de gas y el sistema de certificación empleado, la Superintendencia velará porque los fabricantes e importadores entreguen dichos productos para su despacho en los niveles de seguridad y calidad establecidos.
 3.2 Los certificados de aprobación de los productos de gas sólo se podrán obtener mediante cualquiera de los siguientes sistemas de certificación:
-3.2.1 Certificación de producción. Este es un sistema basado en la certificación de tipo, pero combinado con intervenciones posteriores para verificar si la producción sigue siendo conforme. La certificación de producción se realiza sobre la base de un control regular de muestras del mismo productos, tomadas en las bodegas de despacho del fabricante nacional o del importador a objeto de verificar que la producción subsecuente a la certificación de tipo está conforme.
+3.2.1.- Certificación de Tipo Seguida de Verificación de Muestras Tomadas en la Fábrica. Este es un sistema de certificación basado en la certificación de tipo, pero combinado con intervenciones posteriores para verificar que la producción sigue siendo conforme. La verificación de las muestras tomadas en la fábrica implica un control regular de las muestras del mismo modelo que se sometió a la certificación de tipo, seleccionadas de la producción del fabricante antes de su expedición.
 3.2.2 Certificación por lotes. Este procedimiento es la certificación de una determinada cantidad de unidades de un producto de características previamente establecidas y que se designa como lote. Los análisis y/o ensayos, se efectúan a una o más muestras del lote y se emite un certificado de conformidad del lote como un todo, si la o las muestras cumplen los requisitos especificados, según los principios estadísticos establecidos.
-3.3 Todo producto de gas que se comercialice en el país deberá ser marcado conforme lo establezcan las normas y/o especificaciones técnicas asignadas para su certificación.
-Además, deberán estar identificados con algún distintivo que permita establecer la correspondencia entre cada unidad del producto y el certificado que lo ampara.
+3.3 Todo producto de gas que se comercialice en el país deberá ser marcado conforme lo establezcan las normas y/o especificaciones técnicas asignadas para su certificación. Además, deberán estar identificados con algún distintivo que permita establecer la correspondencia entre cada unidad del producto y el certificado que lo ampara.
 4.- PROCEDIMIENTO GENERAL DE CERTIFICACION
 El fabricante nacional o el importador deberá certificar la seguridad y calidad de los productos de gas, a través de alguno de los laboratorios o entidades de certificación autorizados por SEC para tal efecto en el país, en base a normas o especificaciones técnicas asignadas por la Superintendencia.
 La certificación se efectuará de acuerdo con uno de los sistemas indicados en 3.
@@ -28,8 +27,7 @@ La certificación se efectuará de acuerdo con uno de los sistemas indicados en 
 4.1.1 La certificación establecida para los productos de gas en el artículo 3º No. 14 de la Ley No. 18.410, deberá ser efectuada por cualquier laboratorio o entidad de control de seguridad y calidad, nacional o extranjero, con domicilio en el país, que cumpla los requisitos establecidos en la presente resolución.
 4.1.2 Corresponde a la Superintendencia ejercer las funciones de autorización y supervisión de dichos laboratorios o entidades de certificación en lo que tenga relación con las actividades que éstos se comprometan a realizar, conforme a lo dispuesto en la presente resolución.
 4.1.3 A los productos de gas se le efectuarán los análisis y/o ensayos que establezca la Superintendencia para cada producto o línea de productos, independientemente de su origen o marca, y estarán basados en las consideraciones siguientes:
-a) Grado de complejidad de fabricación o uso, y
-b) Antecedentes de control de calidad y seguridad que obren en poder de la Superintendencia.
+a) Grado de complejidad de fabricación o uso, y b) Antecedentes de control de calidad y seguridad que obren en poder de la Superintendencia.
 4.1.4 Los laboratorios o entidades de certificación autorizados por la Superintendencia elaborarán las pautas de ensayos (facsímiles de los protocolos de ensayos) correspondientes a las normas o especificaciones técnicas asignadas a cada producto de gas.
 4.2 De la inscripción y obligaciones de los laboratorios o entidades de certificación.
 4.2.1 Los laboratorios o entidades de certificación interesados en desarrollar actividades de certificación de productos de gas, deberán solicitar la autorización respectiva a la Superintendencia, proporcionando al menos la información señalada en el facsímil del Anexo A, que forma parte de la presente resolución.
@@ -51,8 +49,7 @@ i) Mantener un libro de inspecciones técnicas donde se registrarán los resulta
 4.2.8 En general, todos los certificados deberán considerar como mínimo los aspectos siguientes:
 a) Nombre legal completo del laboratorio o entidad de certificación, logotipo y siglas si las hubiese. En caso de adoptar algún nombre de fantasía, deberá consignarse.
 b) En forma destacada y en lugar adecuado deberá ir la frase:
-Autorizado por la Superintendencia de Electricidad y
-Combustibles según Resolución Nº
+Autorizado por la Superintendencia de Electricidad y Combustibles según Resolución Nº
 ......................................................
 de fecha..............................................
 c) Tipo de certificado que se otorga y número. La numeración irá codificada en un recuadro, como se explica más adelante, a la cual se antepondrá la letra G.
@@ -105,12 +102,10 @@ DISPOSICIONES TRANSITORIAS
 1.- A los productos de gas con certificado de aprobación otorgado por la Superintendencia de Servicios Eléctricos y de Gas, y cuyo vencimiento se produzca durante el año 1985, se les podrá prorrogar el certificado de tipo mediante los análisis y/o ensayos básicos indicados en 6 de la presente resolución, y además se le exigirá al solicitante del certificado una declaración jurada ante notario, donde manifieste que el producto presentado es de idénticas características al que anteriormente fue certificado por la Superintendencia de Servicios Eléctricos y de Gas.
 2.- Durante 1985, los laboratorios o entidades de certificación autorizados por SEC podrán otorgar certificados de tipo mediante el procedimiento de realizar sólo los análisis y/o ensayos estipulados en el punto 6 de la presente resolución, a los productos de gas que posean alguna de las siguientes marcas de conformidad: AGA, D.V.G.W., IMQ, JIS, NF y UL.
 3.- El período de vigencia de los certificados de aprobación otorgados a los productos de gas indicados en los puntos precedentes será de 1 año, contado de la fecha de emisión de dicho certificado.
-4.- Una vez que esta resolución entre en vigencia se iniciará un período de transición hasta el 31 de Diciembre de 1986, durante el cual también se aceptará la comercialización de productos de gas con la sola certificación de tipo efectuada por la Superintendencia de Servicios Eléctricos y de Gas, o por un laboratorio o entidad de certificación autorizado por SEC. Terminado dicho período de transición, sólo se podrá comercializar productos de gas certificados conforme a los sistemas señalados en la presente resolución.
+4.- Una vez que esta resolución entre en vigencia se iniciará un período de transición hasta el 31 de Diciembre de 1986, durante el cual también se aceptará la comercialización de productos de gas con la sola certificación de tipo efectuada por la Superintendencia de Servicios Eléctricos y de Gas, o por un laboratorio o entidad de certificación autorizado por SEC, según lo indicado en los puntos 1 y 2 precedentes. Terminado dicho período de transición, sólo se podrá comercializar productos de gas certificados conforme a los sistemas señalados en la presente resolución.
 ANEXO A
-SOLICITUD DE AUTORIZACION COMO LABORATORIO O ENTIDAD DE
-CERTIFICACION DE PRODUCTOS DE GAS
-1.- IDENTIFICACION DEL LABORATORIO O ENTIDAD DE
-CERTIFICACION
+SOLICITUD DE AUTORIZACION COMO LABORATORIO O ENTIDAD DE CERTIFICACION DE PRODUCTOS DE GAS
+1.- IDENTIFICACION DEL LABORATORIO O ENTIDAD DE CERTIFICACION
 1.1 Nombre :.........................
 1.2 Dirección :.........................
 1.3 Región :.........................
@@ -121,14 +116,12 @@ CERTIFICACION
 legal :.........................
 2.- RECONOCIMIENTO LEGAL
 Adjuntar a la presente solicitud, bajo el título de ANEXO No. l, los documentos necesarios que permitan acreditar su constitución legal y la personaría jurídica de su representante legal.
-3.- EXPERIENCIA DEL LABORATORIO O ENTIDAD DE CERTIFICACION
-EN EL AREA DE GAS
+3.- EXPERIENCIA DEL LABORATORIO O ENTIDAD DE CERTIFICACION EN EL AREA DE GAS
 3.1 Actividades anteriores y presentes relativas a análisis y/o ensayos de productos de gas.
 3.2 Actividades anteriores y presentes relativas a control estadístico de calidad
 3.3 Actividades anteriores y presentes relativas a verificación y calibración de instrumentos de medida.
 4.- DEFINICION DEL CAMPO DE ACCION
-4.1 Actividades por realizar. (Marque lo que corresponda)
-4.1.1 Certificación de productos.
+4.1 Actividades por realizar. (Marque lo que corresponda) 4.1.1 Certificación de productos.
 4.1.2 Certificación de productos y verificación y calibración de equipos de medida.
 4.2 Areas de acción. (Marque lo que corresponda) 4.2.1 Artefactos.
 4.2.2 Materiales de instalación.
@@ -174,7 +167,7 @@ Indicar y definir lo siguiente:
 6.3 Nombre y firma de los profesionales habilitados legalmente (máximo 2) para firmar los certificados.
 6.4 Los antecedentes indicados en los puntos 6.2 y 6.3 se adjuntarán a la presente solicitud bajo el título de ANEXO No. 9.
 7.- PAUTAS DE ENSAYOS.
-Adjuntar a la presente solicitud para su aprobación, bajo el título de ANEXO No. 10 el formato de las pautas de ensayo de los diferentes productos que se certificarán, las cuales deberán ser elaboradas de acuerdo a las normas o especificaciones técnicas asignadas en conformidad a lo dispuesto en el punto 5 de la resolución de la cual forma parte este ANEXO A, y que se refiere a los requisitos mínimos que deben cumplir los productos de gas para obtener su certificación.
+Adjuntar a la presente solicitud para su aprobación, bajo el título de ANEXO No. 10 el formato de las pautas de ensayo de los diferentes productos que se certificarán, las cuales deberán ser elaboradas de acuerdo a las normas o especificaciones técnicas asignadas en conformidad a lo dispuesto en el punto 4 de la resolución de la cual forma parte este ANEXO A, y que se refiere a los requisitos mínimos que deben cumplir los productos de gas para obtener su certificación.
 8.- CERTIFICADO DE APROBACION.
 Adjuntar a la presente solicitud para su aprobación, bajo el título de ANEXO No. 11, el formato de certificado de aprobación general o particular que otorgará el laboratorio o entidad de certificación.
 9.- SOLICITUD DE CERTIFICACION.
@@ -192,19 +185,13 @@ Fecha:
 .....................................................
 ANEXO B
 CERTIFICADO DE TIPO DE PRODUCTO DE GAS
-(Nombre legal completo del laboratorio o entidad de
-certificación)
-Autorizado por la Superintendencia de Electricidad y
-Combustibles, según Resolución No...................
-de fecha..........................
+(Nombre legal completo del laboratorio o entidad de certificación)
+Autorizado por la Superintendencia de Electricidad y Combustibles, según Resolución No................... de fecha..........................
 CERTIFICADO DE TIPO No. G .
-NORMAS O ESPECIFICACIONES TECNICAS DE
-CERTIFICACION.........................
+NORMAS O ESPECIFICACIONES TECNICAS DE CERTIFICACION.........................
 FECHA DE EMISION:.......................
-Se certifica el siguiente tipo de producto de gas,
-presentado según Solicitud de aprobación
-No........................... de
-fecha.........................
+Se certifica el siguiente tipo de producto de gas, presentado según Solicitud de aprobación
+No........................... de fecha.........................
 1.- IDENTIFICACION GENERAL DEL PRODUCTO:
 1.1 DENOMINACION:
 1.2 MARCA:
@@ -242,11 +229,8 @@ Firma del profesional habilitado legalmente para firmar los certificados de apro
 ANEXO C
 SOLICITUD DE CERTIFICACION DE PRODUCTOS DE GAS
 (Nombre legal completo del laboratorio o entidad de certificación)
-Autorizado por la Superintendencia de Electricidad y
-Combustibles, según Resolución No...................
-de fecha..........................
-SOLICITUD Nº
-FECHA:
+Autorizado por la Superintendencia de Electricidad y Combustibles, según Resolución No................... de fecha..........................
+SOLICITUD Nº FECHA:
 Por la presente solicito certificado:
 - De aprobación de fabricación (Marque lo que corresponda)
 - De aprobación por lotes.....
