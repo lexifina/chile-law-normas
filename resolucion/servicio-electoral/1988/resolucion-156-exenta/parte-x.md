@@ -1,0 +1,3 @@
+1. Publíquese en el Diario Oficial la solicitud de inscripción en el Registro de Partidos Políticos del Partido en formación denominado "Del Sur", cuyo símbolo es una bandera verde con una araucaria en color negro al centro, la sigla es "Viento Sur"; y el lema, "El Sur también existe".
+2. La escritura pública de constitución fue otorgada con fecha 28 de Diciembre de 1987, ante el Notario Público de Temuco, don Juan Antonio Loyola Opazo. El extracto de la escritura de constitución fue publicado en el Diario Oficial el día 05 de Enero de 1988.
+3. La solicitud se refiere a las Regiones IX, X y XI.
