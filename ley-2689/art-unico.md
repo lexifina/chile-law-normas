@@ -1,0 +1,1 @@
+ARTICULO UNICO.- En atencion a los servicios prestados al pais por el Teniente Coronel de Ejército, retirado, don Abel Gómez, abónasele, por gracia, para los efectos de su retiro los dos años, seis meses i veintidos dias que sirvió como cadete pensionista i supernumerario de la Escuela Militar.
