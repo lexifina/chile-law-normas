@@ -1,0 +1,1 @@
+Autorízase al Presidente de la República para invertir hasta la suma de 10.000,000 de pesos en la adquisicion de vestuario, equipo i elementos de movilizacion del Ejército, debiendo durar esta autorizacion por el término de un año.
