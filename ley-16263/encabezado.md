@@ -1,0 +1,3 @@
+AUTORIZA LA INTERNACION Y LIBERA DE PAGO DE DERECHOS DE INTERNACION LAS ESPECIES DESTINADAS A LAS INTITUCIONES QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
