@@ -1,0 +1,4 @@
+MODIFICA PLANO OFICIAL DE URBANIZACION DE LA COMUNA DE SANTIAGO EN SECTOR QUE INDICA, CONFORME "SECCIONAL POBLACION LOS AROMOS"
+Santiago, 29 de Enero de 1987.- Hoy se decretó lo que sigue:
+Núm. 21.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley N° 16.391 y 12 letra i) del DL N° 1.305, de 1976; los artículos 44, 45 y 50 del DFL N° 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el oficio Ord. N° 1900/123, de 09.01.87, del Sr. Intendente Región Metropolitana; el oficio Ord. N° 109, de 16 de Enero de 1987, del Departamento de Desarrollo Urbano de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; la resolución N° 1, de 20 de Octubre de 1980, del Sr. Secretario Ministerial Metropolitano; el oficio Ord. N° 38, de 22 de Enero de 1987, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y los antecedentes que se acompañan,
+Decreto:
