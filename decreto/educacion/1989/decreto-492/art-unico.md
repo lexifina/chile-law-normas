@@ -1,0 +1,1 @@
+Artículo único.- Extiéndese la Zona Típica de la "Plaza Aníbal Pinto" de Valparaíso, que fue declarada como tal, por decreto supremo de Educación No. 556, de 1976, en el sentido de que se incluyen en ella los edificios de calle Esmeralda signados con los N°s. 1107, 1123 y 1131 a 1153.
