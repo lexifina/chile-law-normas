@@ -1,0 +1,1 @@
+Artículo segundo: El Comité Olímpico de Chile lo integrarán las Federaciones Deportivas Nacionales, con personalidad jurídica, cuyos deportes están incluidos en el programa Olímpico, y aquellas que se afilien conforme a este Estatuto.

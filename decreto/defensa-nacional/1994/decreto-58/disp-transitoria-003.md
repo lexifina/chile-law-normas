@@ -1,0 +1,1 @@
+Artículo tercero: En el futuro, podrán afiliarse al Comité Olímpico de Chile todas las Federaciones Deportivas nacionales que cuenten con Personalidad Jurídica vigente, siempre que se dé cumplimiento a lo dispuesto en el artículo primero transitorio, aceptándose sólo la afiliación de una Federación, por cada disciplina deportiva que se practique en el país.
