@@ -1,0 +1,1 @@
+Declárase que el último inciso del artículo 56º del decreto supremo Nº 103, de 14 de Abril de 1975, del Ministerio de Defensa Nacional, Subsecretaría de Carabineros, debe quedar ubicado en el artículo 57º de dicho decreto, como inciso final.
