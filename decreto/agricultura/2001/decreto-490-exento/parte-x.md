@@ -1,0 +1,1 @@
+Habilítase oficialmente como puerto para el ingreso al país de productos silvoagropecuarios a la Caleta Hanga-Roa, de la provincia de Isla de Pascua, de la Región de Valparaíso, desde el 1º de enero de 2002 y hasta el 28 de febrero del mismo año, ambas fechas inclusive.
