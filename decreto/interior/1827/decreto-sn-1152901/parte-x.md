@@ -1,0 +1,3 @@
+1.° El Cabildo de esta capital, de los fondos que corren a cargo de su administracion, costeará en el dia si fuere posible veinticuatro hachas de la mejor calidad, doce azadones, y seis barretas, todo lo que pondrá a disposicion del Comandante de serenos, bajo formal inventario, exijiendo de él el correspondiente recibo.
+2.° Se mandará igualmente hacer por el Cabildo una bomba de incendio, la que asimismo se pondrá a disposicion del Comandante de serenos, el cual con este auxilio podrá ocurrir con sus dependientes en los casos en que la necesidad lo exijiese.
+El Ministro del interior queda encargado de la ejecucion de este decreto que se trascribirá al Intendente de la Provincia, para que disponga su cumplimiento y se imprimirá.
