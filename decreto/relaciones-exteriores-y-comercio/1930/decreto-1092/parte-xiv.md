@@ -1,0 +1,1 @@
+Art. XIV. Esta Convención se ratificará por los países de acuerdo con sus respectivas leyes. Comenzará a tener efecto inmediatamente después de su ratificación y continuará en vigor hasta que se termine por consentimiento mutuo; pero, podrá anularse, con la notificación de uno de los Departamentos de Correos hecha al otro, con seis meses de anticipación.
