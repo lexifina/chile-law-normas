@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese por cuenta de la Corporación Nacional Forestal. - AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Mario Mac-Kay Jaraquemada, General Inspector de Carabineros, Ministro de Agricultura. - Hermán Brady Roche, General de División, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud. - Sergio Romero Pizarro, Subsecretario de Agricultura.
