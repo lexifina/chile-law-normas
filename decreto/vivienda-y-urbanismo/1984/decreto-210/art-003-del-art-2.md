@@ -1,0 +1,1 @@
+ARTICULO 3.- Todos los aspectos de carácter general o específico que no estén contenidos en la presente Ordenanza, deben regirse por las disposiciones de la Ley General de Urbanismo y Construcciones, la Ordenanza General de Construcciones y Urbanización, el Plan Intercomunal de Santiago y por las demás disposiciones legales atingentes a esta materia.
