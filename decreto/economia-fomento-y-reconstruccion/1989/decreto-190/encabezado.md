@@ -1,0 +1,4 @@
+ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS DE LA EMPRESA ELECTRICA PEHUENCHE S.A.
+Núm. 190.- Santiago, 12 de Junio de 1989.- Visto: Artículos 1° y 3° del Decreto Ley No. 799 de 1974, modificado por el D.F.L. No 12-2.345 de 1979, del Ministerio del Interior; Circular No 9.277 de 1975 y Resoluciones Nos 600 de 1977 y 1.050 de 1980, todos de la Contraloría General de la República; lo solicitado por la Corporación de Fomento de la Producción, en su Oficio Ord. No. 04198 de 1989, y antecedentes que se acompañan:
+Considerando: Que, la Corporación de Fomento de la Producción, CORFO., ha solicitado autorización para que dos vehículos de la flota de la Empresa Eléctrica Pehuenche S.A., asignados a la Gerencia de Construcción, puedan circular durante días Sábados en la tarde, Domingos y festivos, con el correspondiente disco distintivo,
+Decreto:
