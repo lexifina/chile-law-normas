@@ -1,0 +1,1 @@
+Artículo único. Abónase, por gracia y para los efectos de su jubilación, al Ministro de la Corte de Apelaciones de Talca, don Alejandro Lois Solar, los 19 años 3 meses y 26 días durante los cuales sirvió los cargos de Secretario del Juzgado de Letras de Constitución y de Notario y Conservador de Bienes Raíces de Linares.
