@@ -1,0 +1,8 @@
+MODIFICA LAS RESOLUCIONES QUE INDICA
+(Resolución)
+Núm. 902 exenta.- Concepción, 21 de Diciembre de 1990.- Vistos: Lo dispuesto en los artículos 8 y siguientes del DFL RRA. No. 16 de 1963, sobre Sanidad Animal; el artículo 12 del Decreto Supremo No. 46 de 1978, del Ministerio de Agricultura, modificado por el Decreto Supremo No. 142 del mismo origen, publicado en el Diario Oficial del día 4 de Febrero de 1985; el art. 8 de la Ley 18.755, y
+Considerando:
+1.- Que por resoluciones exentas de este origen N°s. 595 de 3 de Noviembre de 1989 publicada en el Diario Oficial del 9 de Noviembre de 1989, modificada por la Resolución No. 650 de 23 de Noviembre de 1989, publicada en el Diario Oficial del 7 de Diciembre de 1989, modificada por Resolución No. 045 de 29 de Enero de 1990, publicada en el Diario Oficial del 6 de Febrero de 1990; Resoluciones cuya vigencia fue prorrogada por Resolución No. 571 exenta de esta Jefatura Regional, de 09 de Noviembre de 1990, publicada en el Diario Oficial del día 15 de Noviembre de 1990, se ordenó la prohibición de uso de campos de veranada de esta Región, para precaver la introducción de enfermedades exóticas, desde la vecina República Argentina, en especial la fiebre aftosa.
+2.- Que en algunos sectores de veranada de la provincia de Biobío de esta Región, han disminuido las condiciones de riesgo que motivaron la dictación de las resoluciones enunciadas en el número anterior.
+3.- Que en consecuencia, es aconsejable alzar parcialmente las medidas dispuestas por las resoluciones que establecieron la restricción de uso de campos de pastoreo de pre y alta cordillera.
+Resuelvo:
