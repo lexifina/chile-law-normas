@@ -1,1 +1,0 @@
-Artículo 12°.- El servicio de almacenamiento que se presta a las mercancías o cosas que se depositan en los recintos portuarios, comenzará a computarse a partir de la fecha de la conformidad de recepción en la boleta respectiva.

@@ -1,1 +1,0 @@
-Artículo 6°.- La tarifa de porteo para productos alimenticios, será aplicable sólo a las cargas procedentes del desembarque. Se entenderá por productos alimenticios, aquellos productos terminados y listos para el consumo humano.
