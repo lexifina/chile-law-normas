@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Crea Vida", que también podrá usar el nombre "O.N.G. Crea Vida" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de julio de 2003 y 2 de junio de 2004, otorgadas en la Notaría Pública de Santiago, de doña Linda Scarlett Bosch Jiménez.
