@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a todos los Departamentos Municipales, al Juzgado de Policía Local, y a la Intendencia de la Región Metropolitana, publíquese en el Diario Oficial, cúmplase y hecho archívese.- Antonio Piraino Valenzuela, Alcalde.- María S. Madariaga Ulloa, Secretaría Municipal.
