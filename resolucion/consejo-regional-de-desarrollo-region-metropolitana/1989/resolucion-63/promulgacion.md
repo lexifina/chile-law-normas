@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional de Atacama, publíquese, comuníquese a la Ilustre Municipalidad de Tierra Amarilla y archívese.- Juan Emilio Cheyre Espinoza, Coronel, Intendente de la Región Atacama, Presidente COREDE.- Alberto Vidal Gaete, Secretario Ejecutivo, COREDE Atacama.
