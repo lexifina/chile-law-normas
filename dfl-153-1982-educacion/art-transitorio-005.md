@@ -1,1 +1,1 @@
-Artículo 5°.- El Rector de la Universidad de Chile conservará las facultades y atribuciones legales y reglamentarias que le confieren los D. L. N°s 111, 139 y sus modificaciones, hasta que entren en vigencia los Reglamentos a que se refiere el artículo 3° transitorio.
+ARTICULO 5° El Rector de la Universidad de Chile conservará las facultades y atribuciones legales y reglamentarias que le confieren los decretos leyes 111, 139 y sus modificaciones, hasta que entren en vigencia los Reglamentos a que se refiere el artículo 3° transitorio.
