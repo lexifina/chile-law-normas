@@ -1,0 +1,1 @@
+Artículo transitorio. La imposición sobre el reajuste de pensiones a que se refiere el artículo 10°, letra d), no se aplicará sobre aquellos ya acordados sino de los que se otorguen a partir de la vigencia de estas modificaciones.
