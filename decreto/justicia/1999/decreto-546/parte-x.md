@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organizacion No Gubernamental de Desarrollo Instituto de Estudios y Acción Social'', con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 15 de diciembre de 1997, 3 de diciembre de 1998, y 18 de marzo de 1999, todas otorgadas en la Notaría Pública de Quillota, de don Eugenio Alberto Gaete González.
