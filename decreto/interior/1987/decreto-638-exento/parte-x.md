@@ -1,0 +1,1 @@
+1.- Modifícase el Decreto Exento No. 499 , del 15 de Junio de 1987, que autoriza a la entidad Centro de Amigos del Hospital Exequiel González Cortés, para efectuar una colecta pública el día 09 de Octubre de 1987, en la V Región, VI Región, VII Región, VIII Región y Región Metropolitana de Santiago, en el sentido que se excluye a la V Región de la mencionada autorización.
