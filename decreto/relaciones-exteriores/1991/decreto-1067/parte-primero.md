@@ -1,0 +1,1 @@
+ARTICULO PRIMERO: El Gobierno de Chile declara que da estricto e íntegro cumplimiento a las Resoluciones N°s. 686, 687, 705 y 706 todas ellas correspondientes a 1991, del Consejo de Seguridad de la Organización de las Naciones Unidas, a través de las cuales se levantan las sanciones impuestas a Kuwait y se alteran las impuestas a Iraq.
