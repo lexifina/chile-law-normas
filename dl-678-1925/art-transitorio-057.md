@@ -1,0 +1,1 @@
+Art. 57. Esta lei comenzará a rejir desde su promulgacion, quedando derogada la lei número 3,676, de 27 de octubre de 1920 y todas las disposiciones existentes en cuanto fueren contrarias a la presente lei.
