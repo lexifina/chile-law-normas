@@ -1,0 +1,2 @@
+Artículo 10°: Cuando se efectúen excavaciones transversales que corten el tránsito o ingresos a recintos en general, tanto vehiculares como peatonales, se mantendrá la continuidad de éstos, mediante puentes y/o pasarelas, conservando el ancho de la vía correspondiente.
+Las excavaciones a tajo abierto se efectuarán por medias secciones de la vía y en forma alternada. En estos casos se deberá cerrar la excavación en la forma indicada en el artículo precedente.

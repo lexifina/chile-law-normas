@@ -1,0 +1,2 @@
+Artículo 7°: En caso de emergencia las empresas de utilidad pública, podrán utilizar el espacio público que requieran para su solución, debiendo cumplir posteriormente con todas las exigencias que correspondan, dentro del plazo máximo de dos días hábiles, desde el momento de su ocupación.
+Se entregarán permisos de Emergencia, en formularios especiales, los que podrán ser utilizados una sola vez, mientras se obtiene el permiso ordinario.

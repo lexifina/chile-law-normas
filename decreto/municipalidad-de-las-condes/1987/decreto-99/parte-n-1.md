@@ -1,0 +1,1 @@
+1.- Déjese sin efecto la Ordenanza Local para ocupación transitoria del espacio público por trabajos, rupturas y/o restituciones, aprobada por Decreto Alcaldicio Secc. 1a. N° 807, de 31 de Diciembre de 1981 y sus modificaciones posteriores.

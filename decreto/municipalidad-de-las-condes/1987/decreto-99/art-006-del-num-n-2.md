@@ -1,0 +1,1 @@
+Artículo 6°: La Municipalidad otorgará la autorización solicitada, si procede, dentro de un plazo máximo de cinco días hábiles, contado desde el momento de la presentación completa de los documentos indicados en el artículo precedente.
