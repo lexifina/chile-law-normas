@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que invierta hasta la suma de cinco mil pesos ($ 5,000) en la ereccion de un mausoleo destinado a honrar los restos de don Enrique Valdes Vergara.
