@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros e investigaciones.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República. Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.- Luis Escobar Cerda, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.- Renato Fuenzalida Maechel, Brigadier, Subsecretario de Guerra.
