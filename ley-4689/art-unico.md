@@ -1,0 +1,1 @@
+"Artículo único. Concédese por gracia, y por el término de diez años, a doña Sara Briones viuda del ex - Comisario de la Policía de Santiago, don Francisco Javier Arriagada Maturana una pensión de tres mil seiscientos pesos anuales, de la que disfrutará a contar desde el 1º de Enero de 1930"
