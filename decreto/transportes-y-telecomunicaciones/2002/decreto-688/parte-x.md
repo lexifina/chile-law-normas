@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Público de Buscapersonas, otorgada mediante decreto supremo Nº 77 de 1981 del Ministerio de Transportes y Telecomunicaciones a la empresa Telefónica Móvil de Chile S.A., RUT Nº 96.786.140-5, en el sentido que su nuevo titular es la Compañía de Telecomunicaciones de Chile S.A., RUT Nº 90.635.000-9, ambas sociedades con domicilio en calle Miraflores Nº 130, piso 13, comuna de Santiago, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
