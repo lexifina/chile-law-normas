@@ -1,0 +1,5 @@
+Artículo único: Modifíquese lo dispuesto en la resolución exenta Nº 6 de 8 de enero de 2001, del Ministerio de Minería, que aprobó Acta de Cierre de Recepción de Solicitudes de Derecho Exclusivo de Concesiones Geotérmicas (Art. Transitorio ley 19.657) -publicada en el Diario Oficial Nº 36.858 de 10 de enero de 2001- en el sentido de rectificar en el numeral 1. de dicha resolución, los datos de la nómina de solicitudes presentadas, de acuerdo al siguiente tenor:
+Nº 2 de la nómina, donde el nombre de la fuente geotermal solicitada dice ''Pachuldiza'', debe decir ''Puchuldiza''.
+Nº 15 de la nómina, donde el nombre del patrocinio dice ''CEG Chile S.A.'', debe decir ''CFG Chile S.A.''.
+Nº 16 de la nómina, donde la extensión de hectáreas dice ''70.000'', debe decir ''33.000''.
+Nºs. 10, 11, 12, 13, 14 y 15 de la nómina, donde el nombre del patrocinio dice ''Empresa Nacional del Petróleo Consorcio ENAP- CFG Chile S.A'' debe decir ''CFG Chile S.A. en lo principal y, en subsidio, Empresa Nacional del Petróleo''.
