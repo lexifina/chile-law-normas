@@ -1,1 +1,1 @@
-Art. 56. Si de la inspección de los documentos mencionados en el artículo 47, se deduce que la nave debe quedar en cuarentena, se decretará ésta en carácter provisorio, mientras resuelve la Autoridad Administrativa.
+Artículo 56° (DEL NUM. Nº2).- Derogado.

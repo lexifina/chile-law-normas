@@ -1,1 +1,1 @@
-Art. 216. La validez de la licencia de salida será de 24 horas, quedando en absoluto prohibido hacer cualquier faena de carga o descarga o alteraciones en la estiba durante este lapso, y el capitán de la nave que se retrase dentro de este tiempo, la devolverá a la Capitanía de Puerto, dando cuenta de las postergación, a fin de que la autoridad nuevamente despache la nave a la hora convenida.
+Artículo 216° (DEL NUM. Nº2).- Derogado.
