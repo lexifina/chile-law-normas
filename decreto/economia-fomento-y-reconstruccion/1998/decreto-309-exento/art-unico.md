@@ -1,1 +1,0 @@
-Artículo único.- Modifícase el artículo único del D.S. exento Nº 270 de 1998 en el sentido de sustituir la expresión ''... entre el 1 y el 20 de julio de 1998, ambas fechas inclusive, para la X y XI regiones ...'' por la expresión ''... entre el 1 y el 31 de julio de 1998, ambas fechas inclusive, para la X y XI regiones ...''.
