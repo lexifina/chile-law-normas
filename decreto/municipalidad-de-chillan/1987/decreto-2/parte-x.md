@@ -1,0 +1,2 @@
+Modifícase, a contar de su publicación en el Diario Oficial de la República, la Ordenanza sobre Derechos Municipales por concesiones, permisos o servicios actualmente vigente en la comuna, en la forma que se señala:
+1.- Reajústanse en un 20% todos los derechos municipales establecidos en el Art. 5°, relativos a la ocupación de pisos, puestos y Locales del Mercado Municipal, Plaza Sargento Aldea, Feria Libre y Portales del Mercado.
