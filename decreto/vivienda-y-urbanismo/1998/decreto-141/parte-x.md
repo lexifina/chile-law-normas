@@ -1,0 +1,5 @@
+1º.- Declárase Norma Oficial de la República de Chile, la Norma Técnica que se indica a continuación:
+NCH 1993 Of. 98 Prevención de incendio en edificios - Clasificación de los edificios según su densidad de carga combustible media y densidad de carga combustible puntual máxima.
+2º.- Se deroga la Norma NCH 1993 Of. 87, declarada oficial de la República por decreto supremo Nº 95 (V. y U.) de 1987, publicada en el Diario Oficial de 20 de julio de 1987.
+3º.- Corresponderá al Instituto Nacional de Normalización publicar una minuta del presente decreto en el Diario Oficial, y el texto íntegro de esta norma en documentos oficiales del mencionado Instituto.
+4º.- El Instituto Nacional de Normalización deberá enviar tres ejemplares de dichas normas, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y, además, proporcionar gratuitamente el mismo número de ejemplares al Ministerio de Vivienda y Urbanismo, que la declara Norma Oficial de la República.
