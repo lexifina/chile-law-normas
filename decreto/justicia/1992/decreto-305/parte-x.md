@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Infantes de Marina y Reservistas", con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y la Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 30 de Octubre de 1989 y 23 de Octubre de 1991, otorgadas ante los Notarios Públicos de Punta Arenas, don Armando Ulloa Contreras y don Horacio Silva Reyes, respectivamente.
