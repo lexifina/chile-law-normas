@@ -1,1 +1,0 @@
-Artículo 1º.- Este Reglamento empezará a regir desde el día siguiente a su publicación; pero las rifas o sorteos autorizados bajo la vigencia del Reglamento anterior, podrán usar los boletos impresos con los requisitos exigidos por dicho Reglamento.
