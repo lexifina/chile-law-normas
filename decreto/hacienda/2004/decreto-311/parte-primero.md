@@ -1,0 +1,1 @@
+Artículo primero: Incorpórase al Sistema de Alta Dirección Pública, conforme a lo establecido en la ley 19.882, al Servicio Nacional de Capacitación y Empleo, y al Instituto de Normalización Previsional.
