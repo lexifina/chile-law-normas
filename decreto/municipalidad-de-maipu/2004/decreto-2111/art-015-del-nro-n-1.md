@@ -1,0 +1,1 @@
+Artículo 15º: El puntaje final de cada postulante será el resultado de la suma de los criterios académicos y socioeconómicos. Para efectos de la presente Ordenanza se entenderá que la situación económica está definida por el ingreso per cápita (IPC).

@@ -1,0 +1,1 @@
+Artículo 19º: La Beca de Estudios de la Municipalidad de Maipú consistirá en un monto de dinero anual que se pagará en un máximo de 10 cuotas mensuales depositadas en la libreta de ahorros bancaria del postulante al citado beneficio.

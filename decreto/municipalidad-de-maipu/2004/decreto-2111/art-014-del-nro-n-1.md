@@ -1,0 +1,1 @@
+Artículo 14º: El requisito "rendimiento académico" se evaluará en cada caso según el tipo de beca a que postule el estudiante y de acuerdo a documentos presentados en el punto anterior. El Alcalde podrá otorgar becas a alumnos que no cumplen con este requisito si su situación socioeconómica lo amerita.
