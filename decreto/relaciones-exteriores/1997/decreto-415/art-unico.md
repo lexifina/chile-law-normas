@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre los Gobiernos de las Repúblicas de Chile y Colombia sobre Cooperación Mutua para la Prevención del Uso Indebido y Control del Tráfico Ilícito de Estupefacientes y Sustancias Sicotrópicas, suscrito el 10 de marzo de 1997; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
