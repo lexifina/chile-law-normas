@@ -1,0 +1,1 @@
+Artículo 11.- Antejardines: Se exigirá antejardín en toda construcción, reconstrucción, alteración y ampliación que se emplace dentro de los límites del presente Plan Seccional. Respecto a la profundidad del antejardín se estará a lo dispuesto en el artículo 22 de la presente ordenanza.
