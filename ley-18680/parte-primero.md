@@ -1,12 +1,19 @@
 Artículo primero.- Sustitúyese el Libro III, "Del Comercio Marítimo", del Código de Comercio, por el siguiente:
-LIBRO III De la Navegación y el Comercio Marítimos TITULO I Disposiciones Generales Art 823- Las disposiciones de este Libro se aplican:
+LIBRO III
+De la Navegación y el Comercio Marítimos
+TITULO I
+Disposiciones Generales
+Art 823- Las disposiciones de este Libro se aplican:
 1° A todos los acontecimientos relacionados con la navegación, que sobrevengan en el mar, independientemente de la característica, dimensión o finalidad de la nave u objeto que interviene o es afectado por tales acontecimientos, sin perjuicio de que en determinadas materias se disponga expresamente su aplicación a otras formas de navegación, y
 2° A todos los actos o contratos que se relacionen con la navegación y el comercio marítimos, incluyendo los que se refieran a naves especiales, a menos que este Libro permita estipular otras reglas.
 No se aplican a las naves de guerra, sean nacionales o extranjeras.
 Art 824- Salvo los casos en que la ley establezca una sanción diferente, se tendrán por no escritas las estipulaciones contrarias a una disposición imperativa de este Libro.
 Art 825- En las materias reguladas por este Libro, la costumbre podrá ser aprobada, además de las formas que señala el artículo 5° de este Código, por informe de peritos, que el tribunal apreciará según las reglas de la sana crítica.
-TITULO II De las Naves y Artefactos Navales. De la Propiedad Naval
-S S 1. De las naves y artefactos navales Art 826- Nave es toda construcción principal, destinada a navegar, cualquiera que sea su clase y dimensión.
+TITULO II
+De las Naves y Artefactos Navales. De la Propiedad Naval
+S
+S 1. De las naves y artefactos navales
+Art 826- Nave es toda construcción principal, destinada a navegar, cualquiera que sea su clase y dimensión.
 Artefacto naval es todo aquel que, no estando construido para navegar, cumple en el agua funciones de complemento o de apoyo a las actividades marítimas, fluviales o lacustres o de extracción de recursos, tales como diques, grúas, plataformas fijas o flotantes, balsas u otros similares. No se incluyen en este concepto las obras portuarias aunque se internen en el agua.
 Art 827- El concepto de nave comprende tanto el casco como la maquinaria y las pertenencias fijas o móvibles que la complementan. No incluye el armamento, las vituallas ni fletes devengados.
 Art 828- La nave es un bien mueble, sujeto a las normas que se establecen en este Libro y demás leyes especiales. En su defecto, se aplicarán las disposiciones del derecho común sobre los bienes muebles.
@@ -14,7 +21,9 @@ Art 829- La nave conserva su identidad, aun cuando los materiales que la forman 
 Art 830- La matrícula de las naves en Chile se regirá por las normas de la Ley de Navegación.
 Deberá tomarse nota al margen de su inscripción en el registro de matrícula, de todo documento por el que se constituya, transfiera, transmita, declare, modifique o extinga un derecho real sobre la nave y cualquiera otra limitación al dominio que recaiga sobre la misma, bajo sanción de ser inoponible a terceros, salvo las excepciones señaladas en la Ley de Navegación.
 La persona natural o jurídica a cuyo nombre figure inscrita la nave en el registro de matrícula respectivo, se presumirá poseedora regular de ella, salvo prueba en contrario.
-S S 2. De la propiedad naval Art 831- Además de los modos de adquirir que establece el derecho común, la propiedad o dominio de una nave puede adquirirse en la siguiente forma:
+S
+S 2. De la propiedad naval
+Art 831- Además de los modos de adquirir que establece el derecho común, la propiedad o dominio de una nave puede adquirirse en la siguiente forma:
 1° Por el asegurador, en el caso de dejación válidamente aceptada;
 2° Por la persona que ha encargado su construcción, en el momento que señale el contrato respectivo o por el que la construye para sí, y
 3° Por el apresador, conforme a las reglas del derecho internacional.
@@ -32,7 +41,11 @@ Los anuncios del remate deberán publicarse en un diario del lugar en que se sig
 Art 836- La adquisición de una nave por prescripción se regirá por las reglas relativas a los inmuebles.
 Art 837- La copropiedad de naves no constituye una sociedad, sino una comunidad que se rige por las normas del derecho común.
 Art 838- Las disposiciones de este título se aplicarán también a los artefactos navales, sean éstos fijos o flotantes, en lo que les sean pertinentes.
-TITULO III De los Privilegios y de la Hipoteca Naval S S 1. De los privilegios marítimos en general Art 839- Los privilegios establecidos en este título serán preferidos y excluirán a cualquier otro privilegio general o especial regulados por otros cuerpos legales, en cuanto se refieran a los mismos bienes y derechos.
+TITULO III
+De los Privilegios y de la Hipoteca Naval
+S
+S 1. De los privilegios marítimos en general
+Art 839- Los privilegios establecidos en este título serán preferidos y excluirán a cualquier otro privilegio general o especial regulados por otros cuerpos legales, en cuanto se refieran a los mismos bienes y derechos.
 Con todo, las normas sobre prelación y privilegios en materia de contaminación o para precaver perjuicios por derrames de substancias dañosas, que se establecen en los convenios internacionales vigentes en Chile y en la Ley de Navegación, gozarán de primacía sobre las disposiciones de este título, en las materias específicas a que ellos se refieren.
 No pueden constituirse prendas, gravámenes, prohibiciones y embargos independientemente sobre partes o pertenencias ya incorporadas a naves o artefactos navales.
 Las prendas y demás gravámenes, los embargos y prohibiciones constituidos sobre bienes que se incorporen a una nave o artefacto naval, se extinguen desde esa incorporación.
@@ -40,7 +53,9 @@ Con todo, no se extinguirán los ya constituidos sobre motores, equipos de comun
 El que defraudare a otro incorporando o consintiendo en que un bien afecto a una prenda, gravamen, prohibición o embargo vigentes sea incorporado a una nave o a un artefacto naval, será sancionado con las penas contempladas en el artículo 467 del Código Penal.
 Art 840- En caso de deterioro, disminución o pérdida del bien sobre el cual recae el privilegio, éste se ejercitará sobre lo que reste, se salve o recupere de aquél, o sobre la indemnización que pague el responsable.
 Art 841- Las disposiciones de este título también serán aplicables cuando los créditos privilegiados surjan por obligaciones del armador no propietario de la nave, salvo que éste disponga de su uso en virtud de un acto ilícito, con conocimiento del acreedor.
-S S 2. De los privilegios sobre la nave y los fletes Art 842- Los privilegios de que trata este párrafo, otorgan al acreedor el derecho de perseguir la nave en poder de quien se halle y hacerse pagar con su producto preferentemente a los demás acreedores, según el orden aquí establecido.
+S
+S 2. De los privilegios sobre la nave y los fletes
+Art 842- Los privilegios de que trata este párrafo, otorgan al acreedor el derecho de perseguir la nave en poder de quien se halle y hacerse pagar con su producto preferentemente a los demás acreedores, según el orden aquí establecido.
 Art 843- El titular del privilegio, en ejercicio de su derecho de persecución, podrá solicitar la retención o arraigo de la nave en cualquier lugar donde ella se encuentre, de conformidad con las normas del párrafo 5 del título VIII de este Libro.
 Art 844- Los siguientes créditos gozan de privilegio sobre la nave, con preferencia a los hipotecarios y en el orden de prelación que se indica:
 1° Las costas judiciales y otros desembolsos causados con ocasión de un juicio, en interés común de los acreedores, para la conservación de la nave o para su enajenación forzada y distribución del precio;
@@ -73,7 +88,8 @@ Los créditos comprendidos en cada uno de los números de los artículos citados
 Art 853- En caso de duda sobre el viaje a que corresponde un crédito, se aplicarán las siguientes reglas:
 1a Para las naves de línea que cumplen itinerarios regulares y preestablecidos, se estará a la numeración o simbología que el naviero o transportador haya asignado al viaje durante el cual se generó el crédito;
 2a Para las naves que cumplen contratos de fletamentos totales por viajes, se entenderá que el viaje comienza desde que la nave zarpa a buscar el cargamento y termina con la descarga total en el último lugar del destino inicial de la nave;
-3a Para las naves que efectúen un crucero de turismo, el viaje comprenderá la navegación desde el puerto inicial de aquél, hasta donde termine o hasta el regreso de la nave al puerto en que se inició el crucero, según lo indique el respectivo programa, y 4a Para las naves de pesca o de investigación científica, se entenderá que el viaje comprende la duración de la respectiva expedición.
+3a Para las naves que efectúen un crucero de turismo, el viaje comprenderá la navegación desde el puerto inicial de aquél, hasta donde termine o hasta el regreso de la nave al puerto en que se inició el crucero, según lo indique el respectivo programa, y
+4a Para las naves de pesca o de investigación científica, se entenderá que el viaje comprende la duración de la respectiva expedición.
 Si no fuere posible aplicar las reglas precedentes, la prelación de los créditos mencionados en los artículos 844 y 846 se determinará en cada numerando, por el orden inverso al de sus respectivas fechas, sin distinción de viajes.
 Art 854- Los créditos derivados de un mismo acontecimiento se consideran nacidos al mismo tiempo.
 Los créditos indicados en el número 4° del artículo 844, tienen prioridad entre ellos en el orden inverso al de las fechas en que se originaron, al igual que los señalados en los números 1°, 2° y 4° del artículo 846.
@@ -83,21 +99,25 @@ Art 855- Independientemente de la extinción de los créditos que los originan, 
 2° Por la venta judicial de la nave, sea voluntaria o forzada, desde su inscripción en el registro pertinente, o transcurridos 30 días consecutivos contados desde el día de la subasta, debiendo aplicarse el plazo que resulte menor, y
 3° En caso de enajenación voluntaria de la nave, transcurridos 90 días consecutivos contados desde la fecha de la inscripción de la transferencia.
 Lo dispuesto en los números 2° y 3° precedentes será sin perjuicio del derecho de los acreedores privilegiados para ejercer su preferencia sobre el saldo insoluto del precio, si lo hubiere.
-Art 856- El astillero que construya o repare una nave tiene sobre ella un derecho de retención para garantizar los créditos resultantes de dichos trabajos. La retención será declarada, sin más trámite, por el tribunal competente del lugar de la construcción o reparación de la nave.
+Art 856- El astillero que construya o repare una nave tiene sobre ella un derecho de retención para garantizar los créditos resultantes de dichos trabajos.
+La retención será declarada, sin más trámite, por el tribunal competente del lugar de la construcción o reparación de la nave.
 Si la resolución que declare el derecho de retención se hubiere inscrito en el Registro de Hipotecas, Gravámenes y Prohibiciones de la Dirección General del Territorio Marítimo y de Marina Mercante, el crédito del constructor o reparador gozará además de preferencia sobre las hipotecas cuya inscripción se hubiere requerido con posterioridad a la fecha de inscripción de la retención.
 Cualquier interesado podrá solicitar el secuestro de la nave que estuviere retenida, y en caso de existir desacuerdo acerca de la persona del secuestre, éste será designado por el Tribunal.
 Los procedimientos a que diere lugar lo dispuesto por este artículo, se regirán por lo establecido en el párrafo 5 del Título VIII de este Libro.
 Art 857- El derecho de retención establecido en el artículo anterior se extingue con la entrega de la nave a quien encargó la obra o con el otorgamiento de una caución, calificada de suficiente por el tribunal que lo decretó, y que sustituirá a la nave como objeto del privilegio.
 Ninguna retención impedirá a otros acreedores el ejercicio de sus derechos sobre la misma nave.
-S S 3. De los privilegios sobre la nave en construcción
+S
+S 3. De los privilegios sobre la nave en construcción
 Art 858- Los créditos enumerados en los artículos 844 y 846 que correspondan, gozan de privilegio sobre la nave en construcción desde que ella se encuentre a flote, con la preferencia y rango establecidos en el párrafo precedente.
 Art 859- Los privilegios sobre la nave en construcción establecidos en el párrafo anterior, terminan en los casos que señala el artículo 855.
 Art 860- Las disposiciones de este párrafo y de los dos precedentes en este título se aplican también a los artefactos navales.
-S S 4. De los privilegios sobre las mercancías transportadas
+S
+S 4. De los privilegios sobre las mercancías transportadas
 Art 861- Gozan de privilegio sobre las mercancías y concurrirán sobre su valor de realización, en el orden que a continuación se enumeran, los créditos que provengan de:
 1° Costas judiciales y otros desembolsos causados con ocasión de un juicio, en interés común de los acreedores del dueño de las mercancías, para la conservación de éstas o para proceder a su enajenación forzada y a la distribución de su precio;
 2° Reembolso de los gastos y remuneraciones por auxilios en el mar en cuyo pago deba participar la carga, y contribuciones en avería gruesa;
-3° Extracción de mercancías náufragas, y 4° Fletes y sus accesorios, incluyendo los gastos de carga, descarga y almacenaje, cuando correspondan.
+3° Extracción de mercancías náufragas, y
+4° Fletes y sus accesorios, incluyendo los gastos de carga, descarga y almacenaje, cuando correspondan.
 Art 862- En el caso del subfletamento señalado en el inciso segundo del artículo 932, el fletante se subrogará en el mismo privilegio que corresponda al subfletante sobre las mercancías del subfletador por el flete insoluto de este último.
 Art 863- Cuando resultare insuficiente el valor de las mercancías sobre las cuales recae el privilegio, los créditos comprendidos en cada numerando del artículo 861, concurrirán a prorrata entre sí, si se hubieren originado en un mismo puerto, con excepción de los señalados en su numerando 2°. En este último caso, preferirán entre sí en orden inverso al de su nacimiento.
 Si los créditos se hubieren originado en puertos distintos o en fechas sucesivas, los posteriores serán preferidos a los de fecha anterior.
@@ -105,7 +125,8 @@ Art 864- Los privilegios sobre las mercancías señalados en el artículo 861, s
 Art 865- El fletante o transportador no podrá retener a bordo las mercancías al momento de su descarga por el hecho de no haberle sido pagado el flete. No obstante lo anterior, podrá solicitar al juez competente del puerto de descarga que ellas sean depositadas en poder de un tercero para su realización, en la proporción que fuere necesaria para satisfacer el flete y sus accesorios, a menos que el fletador o consignatario caucionare suficientemente dicho pago a criterio de ese tribunal.
 La realización se hará conforme a las reglas que para los bienes muebles establece el Título I del Libro Tercero del Código de Procedimiento Civil.
 Las mismas normas se aplicarán al derecho del transportador sobre el equipaje de los pasajeros que no hubiesen pagado el pasaje al término del viaje.
-S S 5. De la hipoteca naval y de la prenda sobre naves menores
+S
+S 5. De la hipoteca naval y de la prenda sobre naves menores
 Art 866- Las naves y artefactos navales mayores podrán ser gravados con hipoteca, siempre que se encuentren debidamente inscritos en los respectivos Registros de Matrícula de la República.
 Art 867- Sólo el propietario podrá hipotecar una nave o artefacto naval.
 Art 868- La hipoteca naval deberá otorgarse por escritura pública. Podrá ser una misma la escritura de hipoteca y la del contrato a que acceda.
@@ -118,7 +139,8 @@ Art 870- El instrumento en que se constituya la hipoteca de una nave o artefacto
 4° El monto del crédito garantizado, intereses convenidos, plazo y lugar para el pago.
 Las menciones señaladas en los números 3° y 4° no serán necesarias en el caso de que la hipoteca sólo se constituya con cláusula de garantía general.
 Art 871- La hipoteca naval deberá inscribirse en el Registro de Hipotecas, Gravámenes y Prohibiciones de la Dirección General del Territorio Marítimo y de Marina Mercante; no tendrá valor alguno sin este requisito y se tendrá como su fecha aquella en que su requerimiento fue registrado en el libro repertorio respectivo.
-Para los efectos de las citaciones establecidas en el artículo 879, en la inscripción respectiva se dejará constancia del domicilio especial que el acreedor fije para recibir la notificación que dicha norma prescribe, dentro de la ciudad de asiento del Registro. La notificación que se practique en él, será válida aunque el acreedor no se encuentre en dicho lugar ni en el país. La fijación de este domicilio podrá hacerse en el acto constitutivo de la hipoteca o al momento de requerirse la inscripción de la misma. La falta de esta mención en la inscripción, sólo será sancionada administrativamente conforme al respectivo reglamento. No se tomará en cuenta el cambio de domicilio posterior que no se hubiere anotado al margen de la inscripción respectiva.
+Para los efectos de las citaciones establecidas en el artículo 879, en la inscripción respectiva se dejará constancia del domicilio especial que el acreedor fije para recibir la notificación que dicha norma prescribe, dentro de la ciudad de asiento del Registro. La notificación que se practique en él, será válida aunque el acreedor no se encuentre en dicho lugar ni en el país. La fijación de este domicilio podrá hacerse en el acto constitutivo de la hipoteca o al momento de requerirse la inscripción de la misma. La falta de esta mención en la inscripción, sólo será sancionada administrativamente conforme al respectivo reglamento.
+No se tomará en cuenta el cambio de domicilio posterior que no se hubiere anotado al margen de la inscripción respectiva.
 Art 872- El orden de inscripción en el Registro de Hipotecas, Gravámenes y Prohibiciones determinará el grado de preferencia de las hipotecas.
 Art 873- Si se trata de la hipoteca de una nave o de un artefacto naval en construcción, en la escritura deberán incluirse las mismas menciones indicadas en el artículo 870, salvo las señaladas en el número 2°, las que se sustituirán por la individualización del astillero donde se esté construyendo; la fecha en que se inició la construcción y aquella en que se espera que termine; el largo de la quilla o del casco, según corresponda; el tonelaje presumido y aproximadamente sus otras dimensiones. Se expresará también en la escritura, la matrícula a que pertenezca, el número que en ella le haya correspondido y el nombre o individualización, si ya los tuviere.
 Art 874- Para los efectos de lo establecido en el artículo anterior, se considerarán además partes integrantes de una nave o artefacto naval en construcción y sujetos a la garantía, los materiales, equipos y elementos de cualquier naturaleza, susceptibles de ser individualizados como especies o cuerpos ciertos, que se hallen acopiados o depositados en el astillero y que estuvieren destinados a la construcción. Lo anterior, aún cuando no hayan sido incorporados todavía a la nave o artefacto naval, con tal que dichos materiales, equipos o elementos sean suficientemente identificados en la escritura de constitución de la hipoteca.
@@ -140,8 +162,10 @@ Con todo, las acreencias que resulten caucionadas mediante una cláusula de gara
 Art 881- Las naves menores podrán ser gravadas con prenda. Cualquiera que sea la naturaleza de ésta, debe ser anotada al margen de la inscripción de la nave en el Registro de Matrícula, sin lo cual es inoponible a terceros. Esta anotación sustituye, además, a cualquier inscripción y publicación exigidas por las normas que regulen la clase de prenda de que se trate. La anotación debe ser fechada y numerada.
 El orden de anotación determina el grado de preferencia entre las prendas.
 Las disposiciones precedentes se aplican a los artefactos navales no susceptibles de hipoteca naval.
-TITULO IV De los Sujetos en la Navegación y Comercio Marítimos
-S S 1. Del armador o naviero
+TITULO IV
+De los Sujetos en la Navegación y Comercio Marítimos
+S
+S 1. Del armador o naviero
 Art 882- Armador o naviero es la persona natural o jurídica, sea o no propietario de la nave, que la explota y expide en su nombre.
 Se presumirá que el propietario o los copropietarios de la nave son sus armadores, salvo prueba en contrario.
 Operador es la persona que sin tener la calidad de armador, a virtud de un mandato de éste ejecuta a nombre propio o en el de su mandante los contratos de transporte u otros para la explotación de naves, soportando las responsabilidades consiguientes.
@@ -154,7 +178,8 @@ Art 886- El armador responde en la forma que prescriben este Libro y la Ley de N
 Art 887- El armador no responde en los siguientes casos:
 1° Si prueba que los hechos del capitán, de los oficiales o tripulación son ajenos a la nave o a la expedición;
 2° Si el que persigue esa responsabilidad fuere cómplice o copartícipe de los hechos del capitán, oficiales o tripulación;
-3° Si se trata de hechos ejecutados por el capitán en su calidad de delegado de la autoridad pública, y 4° En los casos expresamente previstos en este Libro o en otras leyes.
+3° Si se trata de hechos ejecutados por el capitán en su calidad de delegado de la autoridad pública, y
+4° En los casos expresamente previstos en este Libro o en otras leyes.
 Art 888- El armador podrá contractualmente limitar su responsabilidad, excepto cuando la ley se lo prohíba.
 Art 889- El armador podrá también limitar su responsabilidad en los siguientes casos:
 1° Por muerte o lesiones de toda persona que se encuentre a bordo de la nave para ser transportada y por las pérdidas, mermas o daños a los bienes de éstos que también se encuentren a bordo;
@@ -196,7 +221,8 @@ Si se demanda a dos o más personas que hacen uso de la limitación de responsab
 Art 903- Cuando se dirija una acción contra el capitán o los miembros de la dotación, éstos podrán limitar su respectiva responsabilidad aun cuando el hecho que origine la acción haya sido causado por su propia culpa, excepto si se prueba que el daño resulta de un acto u omisión de los mismos, realizado con la intención de provocar el daño, o temerariamente y en circunstancias que pueda presumirse que tuvieron conocimiento de que probablemente se originaría.
 Pero, si el capitán o el miembro de la dotación es al mismo tiempo propietario, copropietario, transportador, fletante, armador u operador, solamente podrá ampararse en la limitación cuando haya incurrido en culpa en su calidad de capitán o de miembro de la dotación.
 Art 904- El valor de la unidad de cuenta a que se refiere el artículo 895, se determinará según la equivalencia que resulte a la fecha en que se constituya el fondo para la limitación, se efectúe el pago o se constituya la garantía que el tribunal competente fije, según sea el caso.
-S S 2. Del Capitán
+S
+S 2. Del Capitán
 Art 905- El capitán es el jefe superior de la nave encargado de su gobierno y dirección y está investido de la autoridad, atribuciones y obligaciones que se indican en este Código y en las demás normas legales relativas al capitán.
 En el desempeño de su cargo, está facultado para ejercer las funciones técnicas, profesionales y comerciales que le sean propias.
 Art 906- Salvo acuerdo o disposición legal en contrario, el capitán de una nave es siempre designado por el armador.
@@ -224,7 +250,8 @@ Art 914- Son obligaciones del capitán, entre otras, sea que las cumpla personal
 Art 915- El capitán tiene, en representación del transportador, la custodia de la carga y de cualquier efecto que reciba a bordo, y está obligado a cuidar de su apropiada manipulación en las operaciones de carga y descarga, de su buen arrumaje y estiba, de su custodia y conservación, y de su adecuada entrega en el puerto de destino.
 Todo lo anterior en los términos que prescriben otras disposiciones de este Libro y sin perjuicio de las normas que sobre limitación de responsabilidad del porteador se contienen en el mismo.
 Art 916- Si durante el curso del viaje y en puerto donde no exista mandatario del armador, se hacen necesarias reparaciones o compra de pertrechos y las circunstancias o la distancia del domicilio del armador no permiten pedir instrucciones, el capitán podrá realizar los referidos actos, dejando constancia de ello en el libro bitácora.
-S S 3. De los agentes
+S
+S 3. De los agentes
 Art 917- Agentes generales son las personas naturales o jurídicas que actúan en nombre de un armador extranjero con el carácter de mandatario mercantil.
 Agentes de naves o consignatarios de naves son las personas, naturales o jurídicas chilenas, que actúan, sea en nombre del armador, del dueño o del capitán de una nave y en representación de ellos, para todos los actos o gestiones concernientes a la atención de la nave en el puerto de su consignación.
 Agentes de estiba y desestiba o empresas de muellaje son las personas, naturales o jurídicas chilenas, que efectúan en forma total o parcial la movilización de la carga entre la nave y los recintos portuarios o los medios de transporte terrestre y viceversa.
@@ -232,7 +259,8 @@ Art 918- Las relaciones entre el agente y sus mandantes, se regirán por lo esti
 Art 919- Sólo podrá desempeñarse como agente quien estuviere inscrito como tal ante la autoridad marítima, en la forma y modalidades que determine la reglamentación pertinente para cada una de las categorías definidas en el artículo 917.
 No obstante lo anterior, los armadores nacionales no requerirán inscribirse en los registros de agentes de naves para desempeñarse como tales, respecto de sus propias naves en los puertos que tengan oficina establecida.
 Art 920- El mandato para actuar como agente en los casos de que trata este párrafo podrá constar por escritura pública o privada, telegrama, télex o cualquier otro medio idóneo.
-Art 921- El agente general, en su carácter de tal, está facultado para representar a su mandante en los contratos de transporte de mercancías y de fletamento. Podrá, además, designar al agente de naves respecto de las que opere su mandante.
+Art 921- El agente general, en su carácter de tal, está facultado para representar a su mandante en los contratos de transporte de mercancías y de fletamento.
+Podrá, además, designar al agente de naves respecto de las que opere su mandante.
 En el ámbito de sus atribuciones, y en cuanto a las funciones que se indican en el artículo 923, sólo podrá realizar las señaladas en los números 2°, 9° y 10.
 Art 922- El agente de naves, por el solo hecho de solicitar la atención de una nave, se entenderá investido de representación suficiente para todos los efectos subsecuentes, sin perjuicio de acreditar su nombramiento en alguna de las formas que señala el artículo 920.
 El agente de naves que realice ante las autoridades las gestiones necesarias para el arribo y zarpe de una nave a o desde puerto nacional, tiene la representación de su dueño, armador o capitán, para todos los efectos y responsabilidades que emanan de la atención de la nave.
@@ -247,8 +275,8 @@ Art 923- Sin perjuicio de la representación del agente de naves ante las autori
 6° Contratar al personal necesario para la atención y operación de la nave en puerto;
 7° Recibir las mercancías para su desembarque, en conformidad con la documentación pertinente;
 8° Atender y supervigilar las faenas de carga y descarga, incluyendo la estiba y desestiba de las mercancías;
-9° Recibir los conocimientos de embarque y entregar las mercancías a sus destinatarios o depositarios;
-10 Firmar como representante del capitán, o de quienes estén operando comercialmente la nave, los conocimientos de embarque y demás documentación necesaria, y 11 En general, realizar todos los actos o gestiones concernientes a la atención de la nave en el puerto de su consignación, sin perjuicio de las instrucciones específicas que le confieran sus mandantes.
+9° Recibir los conocimientos de embarque y entregar las mercancías a sus destinatarios o depositarios;\ 10 Firmar como representante del capitán, o de quienes estén operando comercialmente la nave, los conocimientos de embarque y demás documentación necesaria, y
+11 En general, realizar todos los actos o gestiones concernientes a la atención de la nave en el puerto de su consignación, sin perjuicio de las instrucciones específicas que le confieran sus mandantes.
 Art 924- El capitán, dueño o armador podrán nombrar como su agente a una persona distinta del consignatario de nave, cuando este último haya sido designado por el fletador, de acuerdo a las facultades del contrato de fletamento.
 El agente así nombrado se denominará agente protector y tendrá también la representación judicial suficiente para actuar en juicio, activa o pasivamente, por ellos, siempre que acredite su nombramiento por escrito. Con todo, su nombramiento no alterará la responsabilidad del agente de naves designado por el fletador.
 Art 925- El agente de naves no responderá por las obligaciones de su representado. No obstante, tendrá la responsabilidad que le corresponde ante la autoridad marítima en virtud de la ley y sin perjuicio de la que le afecte por sus propios hechos o los de sus dependientes.
@@ -257,8 +285,10 @@ Art 926- El agente de estiba y de desestiba representará a su cliente ante las 
 a) Estiba y desestiba y demás faenas anexas en la operación de carga o descarga de las naves y artefactos navales;
 b) Estiba y desestiba interior de contenedores dentro de los recintos portuarios, y
 c) En general, todos aquellos actos y gestiones propios de la movilización de la carga entre la nave y los medios de transporte terrestre y viceversa, incluyendo las operaciones intermedias que se deban realizar en los recintos portuarios y en naves atracadas o a la gira, tales como arrumajes, apilamientos, desplazamientos horizontales y verticales, depósitos o almacenamientos.
-TITULO V De los Contratos para la Explotación Comercial de las Naves
-S S 1. Disposiciones comunes
+TITULO V
+De los Contratos para la Explotación Comercial de las Naves
+S
+S 1. Disposiciones comunes
 Art 927- La explotación de una nave como medio de transporte reconoce, principalmente, dos clases de contratos, según sea la naturaleza y extensión de las obligaciones del fletante o armador: contrato de fletamento y contrato de transporte de mercancías por mar.
 Cuando el dueño o armador pone la nave a disposición de otro, para que éste la use según su propia conveniencia dentro de los términos estipulados, el contrato toma el nombre de fletamento. El que pone la nave a disposición de otro se denomina fletante y el que la usa, fletador.
 Cuando el dueño o armador de la nave asume la obligación de embarcar mercancías de terceros en lugares determinados, conducirlas y entregarlas en lugares también determinados, el contrato toma el nombre de transporte de mercancías por mar o contrato de transporte marítimo.
@@ -266,10 +296,11 @@ El transporte por mar que se inicie, incluya o termine con etapas fluviales, se 
 Art 928- El contrato de fletamento debe siempre probarse por escrito. Las condiciones y efectos del fletamento serán establecidas por las partes en el contrato respectivo y, en su defecto, se regularán por las normas del párrafo siguiente. El documento por el que se celebre el contrato se denominará póliza de fletamento.
 La formalidad dispuesta en el inciso anterior no se aplicará a los fletamentos de naves de menos de cincuenta toneladas de registro bruto.
 La expresión por escrito que se emplea en el inciso primero comprende las comunicaciones que las partes hubieren intercambiado sea por telegrama, télex u otros medios que registren o repitan lo estampado por cada parte en instrumentos o aparatos diseñados para tal efecto.
-Cuando no se pueda justificar el fletamento por alguna de las formas antes
-señaladas, las relaciones entre las personas que hubieren intervenido y sus efectos, se regirán por las disposiciones del párrafo 3 de este título, sobre el contrato de transporte marítimo.
+Cuando no se pueda justificar el fletamento por alguna de las formas antes señaladas, las relaciones entre las personas que hubieren intervenido y sus efectos, se regirán por las disposiciones del párrafo 3 de este título, sobre el contrato de transporte marítimo.
 Art 929- Las normas sobre el contrato de transporte marítimo serán imperativas para las partes, salvo en los casos en que la ley expresamente disponga lo contrario.
-S S 2. De los fletamentos Sección Primera. Normas Generales
+S
+S 2. De los fletamentos
+Sección Primera. Normas Generales
 Art 930- Los contratos de fletamento regulados en este párrafo son:
 1° Fletamento por tiempo;
 2° Fletamento por viaje, que podrá ser total o parcial, y
@@ -279,8 +310,7 @@ Art 931- En ausencia de cláusulas expresas en un contrato internacional de flet
 Art 932- El fletador puede subfletar la nave o utilizarla en el transporte de mercancías por mar, salvo prohibición expresa en el contrato, subsistiendo su responsabilidad para con el fletante por las obligaciones resultantes del contrato de fletamento.
 El subfletamento no generará relación alguna entre el fletante y el subfletador. No obstante, si hubieren fletes insolutos de parte del fletador con el fletante, éste podrá accionar en contra del subfletador, cargador o consignatario, por la parte del flete que estuviere aún pendiente de pago.
 Art 933- Si la nave fuere enajenada, deberá cumplirse el viaje que estuviere en ejecución, en la forma establecida en la póliza respectiva, sin perjuicio de los derechos del comprador.
-Sección Segunda.
-Del fletamento por tiempo
+Sección Segunda. Del fletamento por tiempo
 Art 934- Fletamento por tiempo es un contrato por el cual el armador o naviero, conservando su tenencia, pone la nave armada a disposición de otra persona para realizar la actividad que ésta disponga, dentro de los términos estipulados, por un tiempo determinado y mediante el pago de un flete por todo el lapso convenido o calculado a tanto por día, mes o año.
 Art 935- Son menciones propias de la póliza de fletamento:
 1° Nombre y domicilio del fletante y del fletador;
@@ -343,8 +373,7 @@ El fletante podrá resolver el contrato cuando el tiempo de sobrestadía exceda 
 Si en la póliza se establecieren plazos independientes para las faenas de carga y de descarga, éstos se computarán en forma separada.
 Art 955- El fletante debe dar aviso por escrito al fletador que la nave está lista para recibir o entregar la carga. Si nada se hubiere convenido entre las partes, la determinación del momento en que la nave está lista para cargar o descargar, así como el cómputo de los días de estadía, la duración, monto y forma de pago de las sobrestadías, serán determinados preferentemente por los usos del puerto en que tienen lugar las operaciones anteriormente mencionadas.
 Art 956- Corresponde al fletador realizar oportunamente y a su costo, las operaciones de carga y descarga de las mercancías.
-Art 957- Si el fletador embarca sólo parte de la carga, vencido que sea el plazo de sobrestadía, el fletante podrá emprender el viaje con la carga que esté a bordo, en cuyo caso, el fletador deberá pagarle el flete íntegro.
-Si el fletante optare por la resolución del contrato, podrá descargar la nave por cuenta y cargo del fletador, quien además, deberá pagar la mitad del flete convenido, si el fletante no prueba un perjuicio mayor.
+Art 957- Si el fletador embarca sólo parte de la carga, vencido que sea el plazo de sobrestadía, el fletante podrá emprender el viaje con la carga que esté a bordo, en cuyo caso, el fletador deberá pagarle el flete íntegro. Si el fletante optare por la resolución del contrato, podrá descargar la nave por cuenta y cargo del fletador, quien además, deberá pagar la mitad del flete convenido, si el fletante no prueba un perjuicio mayor.
 El fletante hará constar su decisión en una protesta que deberá comunicar al fletador o al representante que éste tuviere en el lugar del embarque.
 Art 958- Los plazos se suspenderán cuando se impida la carga o descarga por caso fortuito o fuerza mayor, o por causas imputables al fletante o sus dependientes.
 Art 959- La indemnización por sobrestadía se considerará como suplemento del flete. Su monto será el que hayan estipulado las partes y, en su defecto, el que corresponda según el uso local. Las fracciones de día, se pagarán a prorrata del importe diario.
@@ -356,14 +385,15 @@ Cuando se trate de impedimento temporal, el fletador podrá descargar las mercan
 Art 963- Salvo que se estipulare otra cosa, el flete se devengará por anticipado respecto de cada viaje y será exigible desde el momento en que terminan las faenas de carga respectivas.
 Cuando en el curso de su ruta ocurra, por efectos de un suceso no imputable al fletante, la detención definitiva de la nave, el fletador pagará un flete en reemplazo del pactado por el viaje, que será proporcional a la distancia que la nave haya recorrido en demanda del punto de destino convenido por las partes, salvo si se hubiere pactado un flete ganado a todo evento.
 Art 964- Cuando la nave ha sido objeto de fletamento total, el fletador podrá hacer la descarga de las mercancías en cualquier puerto o lugar que esté en el curso de la ruta, pero deberá pagar el flete total estipulado por el viaje, así como todos los gastos que se produzcan o que sean consecuencia de la desviación y descarga.
-Sección Cuarta. Del fletamento a casco desnudo Art 965- Fletamento a casco desnudo es el contrato por el cual una parte, mediante el pago de un flete, se obliga a colocar a disposición de otra, por un tiempo determinado, una nave desarmada y sin equipo o con un equipo y armamento incompleto, cediendo a esta última su tenencia, control y explotación, incluido el derecho a designar al capitán y a la dotación.
+Sección Cuarta. Del fletamento a casco desnudo
+Art 965- Fletamento a casco desnudo es el contrato por el cual una parte, mediante el pago de un flete, se obliga a colocar a disposición de otra, por un tiempo determinado, una nave desarmada y sin equipo o con un equipo y armamento incompleto, cediendo a esta última su tenencia, control y explotación, incluido el derecho a designar al capitán y a la dotación.
 En defecto de las estipulaciones del contrato y en lo no previsto en esta sección, en el Párrafo 1 y en la sección primera del párrafo 2 de este título, el fletamento a casco desnudo se regirá por las normas generales del arrendamiento de cosas muebles, en lo que le sean aplicables.
 Art 966- El fletador tendrá la calidad jurídica de armador y, como tal, los derechos y obligaciones de éste.
 El flete se devengará, salvo estipulación de las partes, por períodos anticipados.
 Art 967- El fletador no podrá subfletar a casco desnudo o ceder el contrato, sin la autorización escrita del dueño.
 En lo no convenido expresamente para el subfletamento a casco desnudo, se regulará éste por lo prescrito en esta misma sección.
 Art 968- El fletante debe presentar y entregar al fletador la nave en la fecha y lugar convenidos, provista de la documentación necesaria y en buen estado de navegabilidad. Durante el contrato, serán de cargo del fletante las reparaciones y reemplazos debidos a vicios ocultos.
-Si la nave se inmovilizare como consecuencia de un vicio oculto, no se deberá flete alguno durante el período que dure dicha inmobilización, sobre el exceso de las primeras veinticuatro horas.
+Si la nave se inmovilizare como consecuencia de un vicio oculto, no se deberá flete alguno durante el período que dure dicha inmovilización, sobre el exceso de las primeras veinticuatro horas.
 Art 969- El fletador sólo podrá utilizar la nave de acuerdo con las características técnicas de la misma y en conformidad con las modalidades de empleo convenidas en el contrato.
 La violación de lo establecido en el inciso anterior, dará derecho al fletante para solicitar la terminación del contrato y exigir del fletador las indemnizaciones de los perjuicios que haya causado.
 Pendiente la resolución sobre la terminación del contrato, el juez podrá decretar la retención provisoria de la nave, si apareciere la necesidad de ello. Todo lo cual es sin perjuicio de las medidas cautelares que fueren procedentes conforme a las reglas generales.
@@ -373,13 +403,13 @@ El fletador es responsable ante el fletante por todos los reclamos de terceros, 
 Art 972- El fletador restituirá la nave a la expiración del término estipulado, en el mismo estado en que le fue entregada, salvo el desgaste ocasionado por su uso normal o convenido. Asimismo, el fletador deberá garantizar al fletante la liberación de todo crédito previlegiado derivado de su explotación.
 La restitución se hará en el lugar acordado y, en su defecto, en el puerto de domicilio del fletante.
 Art 973- Se aplicará a este contrato lo dispuesto por los artículos 942 y 947.
-S S 3. Del contrato de transporte marítimo Sección Primera.
-Definiciones
+S
+S 3. Del contrato de transporte marítimo
+Sección Primera. Definiciones
 Art 974- Se entiende por contrato de transporte marítimo aquel en virtud del cual el porteador se obliga, contra el pago de un flete, a transportar mercancías por mar de un puerto a otro.
 El contrato que comprenda transporte marítimo y además trasporte por cualquier otro medio, estará regido por las normas de este párrafo, sólo por el período señalado en el artículo 982. Las otras etapas se regirán por las normas que correspondan al medio de transporte empleado.
 Art 975- Para todos los efectos de este párrafo, se entiende por:
-1) Porteador o transportador, toda persona que por sí o por medio de otra que actúe en su nombre, ha celebrado un contrato de transporte marítimo de mercancías con un cargador;
-2) Porteador efectivo o transportador efectivo, toda persona a quien el transportador ha encargado la ejecución del transporte de las mercancías, o de una parte de éste, así como cualquier otra persona a quien se ha encomendado esa ejecución;
+1) Porteador o transportador, toda persona que por sí o por medio de otra que actúe en su nombre, ha celebrado un contrato de transporte marítimo de mercancías con un cargador; 2) Porteador efectivo o transportador efectivo, toda persona a quien el transportador ha encargado la ejecución del transporte de las mercancías, o de una parte de éste, así como cualquier otra persona a quien se ha encomendado esa ejecución;
 3) Cargador, toda persona que por sí o por medio de otra que actúe en su nombre o por su cuenta, ha celebrado un contrato de transporte marítimo de mercancías con un porteador y toda persona que por sí o por medio de otra que actúe en su nombre o por su cuenta, ha entregado efectivamente las mercancías al porteador en virtud del contrato de transporte marítimo, y
 4) Consignatario, la persona habilitada por un título para recibir las mercancías.
 Art 976- Se entiende por mercancía toda clase de bienes muebles, comprendiendo también los animales vivos.
@@ -387,8 +417,7 @@ Cuando las mercancías se agrupen en contenedores, paletas u otros elementos de 
 Los equipajes se rigen por las disposiciones del contrato de pasaje.
 Art 977- El conocimiento de embarque es un documento que prueba la existencia de un contrato de transporte marítimo, y acredita que el transportador ha tomado a su cargo o ha cargado las mercancías y se ha obligado a entregarlas contra la presentación de ese documento a una persona determinada, a su orden o al portador.
 Art 978- Siempre que en este párrafo se emplee la expresión por escrito, se entenderá que ella comprende el telegrama, el télex, u otros medios que estampen, registren o repitan lo expresado por cada parte mediante instrumentos o aparatos diseñados para tal efecto.
-Sección Segunda.
-Ambito de aplicación
+Sección Segunda. Ambito de aplicación
 Art 979- Sin perjuicio de lo que establezcan los tratados o convenciones internacionales vigentes en Chile, las disposiciones de este párrafo se aplicarán a todos los contratos de transporte marítimo, siempre que:
 1° El puerto de carga o de descarga previsto en el contrato de transporte marítimo esté situado en territorio nacional, o
 2° El conocimiento de embarque u otro documento que haga prueba del contrato de transporte marítimo, estipule que el contrato se regirá por las disposiciones de este párrafo, o
@@ -397,25 +426,24 @@ Art 980- Las disposiciones de este párrafo se aplicarán sea cual fuere la naci
 Art 981- Las disposiciones de este párrafo no son aplicables a los contratos de fletamento. No obstante, cuando se emita un conocimiento de embarque en cumplimiento de un contrato de fletamento, ellas se aplicarán a ese conocimiento de embarque si éste regula la relación entre el transportador o el transportador efectivo y el tenedor del conocimiento que no sea el fletador.
 Si en un contrato se contempla el transporte de mercancías en embarques sucesivos durante un plazo acordado, las disposiciones de este párrafo se aplicarán a cada uno de esos embarques.
 Cuando un embarque se efectúe en virtud de un contrato de fletamento, se le aplicarán las disposiciones del inciso primero.
-Sección Tercera.
-Responsabilidad del transportador
+Sección Tercera. Responsabilidad del transportador
 Art 982- La responsabilidad del transportador por las mercancías comprende el período durante el cual ellas están bajo su custodia, sea en tierra o durante su transporte.
 Art 983- Para los efectos del artículo precedente, se considerará que las mercancías están bajo la custodia del transportador desde el momento en que éste las haya tomado a su cargo al recibirlas del cargador o de la persona que actúe en su nombre, o de una autoridad u otro tercero en poder de los cuales, según las leyes o los reglamentos aplicables en el puerto de carga se hayan de poner las mercancías para ser embarcadas, y hasta el momento en que las haya entregado en alguna de las siguientes formas:
-a) Poniéndolas en poder del consignatario;
-b) En los casos en que el consignatario no reciba las mercancías del transportador, poniéndolas a disposición del consignatario en conformidad con el contrato, las leyes o los usos del comercio de que se trate, aplicables en el puerto de descarga; o c) Poniéndolas en poder de una autoridad u otro tercero a quienes, según las leyes o los reglamentos aplicables en el puerto de descarga, hayan de entregarse las mercancías.
+a) Poniéndolas en poder del consignatario; b) En los casos en que el consignatario no reciba las mercancías del transportador, poniéndolas a disposición del consignatario en conformidad con el contrato, las leyes o los usos del comercio de que se trate, aplicables en el puerto de descarga; o
+c) Poniéndolas en poder de una autoridad u otro tercero a quienes, según las leyes o los reglamentos aplicables en el puerto de descarga, hayan de entregarse las mercancías.
 Los términos transportador y consignatario comprenden también a sus dependientes y agentes, respectivamente.
 Art 984- El transportador será responsable de los perjuicios resultantes de la pérdida o del daño de las mercancías, así como del retraso de su entrega, si el hecho que ha causado la pérdida, el daño o el retraso, se produjo cuando las mercancías estaban bajo su custodia en los términos de los artículos 982 y 983, a menos que pruebe que él, sus dependientes o agentes, adoptaron todas las medidas que razonablemente podían exigirse para evitar el hecho y sus consecuencias.
 Art 985- Hay retraso cuando las mercancías no han sido entregadas en el puerto de descarga previsto en el contrato de transporte marítimo, dentro del plazo expresamente acordado o, a falta de tal acuerdo, cuando no han sido entregadas dentro del plazo que, atendidas las circunstancias del caso, sería razonable exigir de un transportador diligente.
 Art 986- Se considerarán perdidas las mercancías si no han sido entregadas en su destino, en alguna de las formas señaladas en el inciso primero del artículo 983, dentro de los sesenta días siguientes a la expiración del plazo de entrega determinado con arreglo al artículo anterior.
 Art 987- En caso de incendio, el transportador será responsable:
-1° De la pérdida o daño de las mercancías, o del retraso en la entrega de las mismas, si el reclamante prueba que el incendios e produjo por culpa o negligencia del transportador, sus dependientes o agentes, o 2° De la pérdida o el daño o el retraso de la entrega cuando el reclamante pruebe que han sobrevenido por culpa o negligencia del transportador, sus dependientes o agentes, en la adopción de todas las medidas que, razonablemente, podían exigirse para apagar el incendio y evitar o mitigar sus consecuencias.
+1° De la pérdida o daño de las mercancías, o del retraso en la entrega de las mismas, si el reclamante prueba que el incendios e produjo por culpa o negligencia del transportador, sus dependientes o agentes, o
+2° De la pérdida o el daño o el retraso de la entrega cuando el reclamante pruebe que han sobrevenido por culpa o negligencia del transportador, sus dependientes o agentes, en la adopción de todas las medidas que, razonablemente, podían exigirse para apagar el incendio y evitar o mitigar sus consecuencias.
 Art 988- En caso de incendio a bordo, que afecte a las mercancías, si el reclamante o el transportador lo solicitan, se realizará una investigación de las causas y circunstancias del incendio, en conformidad con los reglamentos y las prácticas del transporte marítimo, y se proporcionará a los interesados un ejemplar del informe con las conclusiones de la investigación.
 Art 989- En el transporte de animales vivos, el transportador no será responsable de la pérdida, del daño o del retraso en su entrega, resultantes de los riesgos especiales inherentes a este tipo de transporte.
 Se presumirá que dichos riesgos han sido la causa de la pérdida o del daño o del retraso en la entrega, cuando el transportador pruebe que ha cumplido las instrucciones especiales que le hubiere dado el cargador, y que además, atendidas las circunstancias, la pérdida, el daño o el retraso en su entrega, puedan atribuirse a tales riesgos. No obstante lo dispuesto precedentemente, no tendrá lugar dicha presunción cuando existan pruebas que la totalidad o parte de estos hechos, han tenido su origen en la culpa o negligencia del transportador, sus dependientes o agentes.
 Art 990- En caso de prestarse auxilios a terceros, el transportador no será responsable, salvo por avería gruesa, cuando la pérdida, el daño o el retraso en la entrega, hayan provenido de medidas adoptadas para el salvamento de vidas humanas o de medidas razonablemente adoptadas para el salvamento de bienes en el mar.
 Art 991- Cuando la culpa o negligencia del transportador, sus dependientes o agentes, concurra con otra u otras causas para ocasionar la pérdida, el daño o el retraso en la entrega, el transportador sólo será responsable de la parte de la pérdida, daño o retraso que puedan atribuirse a su culpa o negligencia o a la de sus dependientes o agentes, siempre que pruebe el monto de la pérdida, daño o retraso que son imputables a la otra u otras causas.
-Sección Cuarta.
-Límites de la responsabilidad
+Sección Cuarta. Límites de la responsabilidad
 Art 992- La responsabilidad del transportador por los perjuicios resultantes de la pérdida o del daño de las mercancías, de acuerdo con lo dispuesto en la sección precedente, estará limitada a un máximo equivalente a ochocientas treinta y cinco unidades de cuenta por bulto u otra unidad de carga transportada o a dos y media unidades de cuenta por kilógramo de peso bruto de las mercancías perdidas o dañadas, si esta cantidad es mayor.
 Art 993- La responsabilidad del transportador por el retraso en la entrega con arreglo a lo dispuesto en la sección precedente, estará limitada a una suma equivalente a dos veces y media el flete que deba pagarse por las mercancías que hayan sufrido retraso, pero no excederá de la cuantía total del flete que deba pagarse en virtud del respectivo contrato de transporte marítimo de mercancías.
 Art 994- En ningún caso la responsabilidad acumulada del transportador por los conceptos enunciados en los dos artículos precedentes, excederá del límite determinado en virtud del artículo 992, para la pérdida total de las mercancías respecto de las cuales se haya incurrido en esa responsabilidad.
@@ -430,8 +458,7 @@ Art 1000- Sin perjuicio de lo que disponen los artículos siguientes, la cuantí
 Sección Quinta. Excepciones a la limitación de responsabilidad.
 Art 1001- El transportador no podrá acogerse a la limitación de responsabilidad establecida en los artículos 992 y 993, si se prueba que la pérdida, el daño o el retraso en la entrega provinieron de una acción o una omisión del transportador realizadas con intención de causar tal pérdida, daño o retraso, o temerariamente y en circunstancias que pueda presumirse que tuvo conocimiento de que probablemente sobrevendrían la pérdida, el daño o el retraso.
 Art 1002- No obstante lo dispuesto en el artículo 999, los dependientes o agentes del transportador no podrán acogerse a la limitación de responsabilidad establecida en los artículos 992 y 993, si se prueba que la pérdida, el daño o el retraso de la entrega provinieron de una acción o una omisión de ellos realizada con intención de causar tal pérdida, daño o retraso, o temerariamente y en circunstancias que pueda presumirse que tuvieron conocimiento de que probablemente sobrevendrían la pérdida, el daño o el retraso.
-Sección Sexta.
-Carga sobre cubierta
+Sección Sexta. Carga sobre cubierta
 Art 1003- El transportador sólo podrá transportar mercancías sobre cubierta en virtud de un acuerdo previo con el cargador, o bien, cuando lo permitan o autoricen los usos del comercio de que se trate, o así lo exijan las normas legales vigentes.
 Art 1004- Si el transportador y el cargador han convenido que las mercancías se transporten o puedan transportarse sobre cubierta, así lo expresarán en el conocimiento de embarque o en otro documento que haga prueba del contrato de transporte marítimo. A falta de declaración escrita sobre el particular, deberá el transportador probar la existencia de dicho acuerdo, y no podrá invocarlo contra terceros, incluso respecto del consignatario que adquirió el conocimiento de embarque de buena fe.
 Cuando las mercancías sean conducidas en contenedores de una nave apta para el transporte de éstos, se presumirá el acuerdo previo a que se refiere la primera parte del artículo anterior, salvo que el interesado pruebe lo contrario.
@@ -450,8 +477,7 @@ Art 1010- Las normas sobre responsabilidad del transportador y del transportador
 Sección Octava. Transporte con facultad para transbordar
 Art 1011- No obstante lo dispuesto en el artículo 1006, cuando en un contrato de transporte marítimo se estipule explícitamente que una parte determinada del transporte será ejecutada por una persona distinta del transportador, en el contrato podrá también estipularse que aquél no será responsable de la pérdida, el daño o retraso en la entrega causados por un hecho ocurrido cuando las mercancías estaban bajo la custodia del otro transportador expresamente nominado. Pero esta estipulación no surtirá efecto si no puede incoarse ante tribunal competente algún procedimiento judicial contra el segundo transportador efectivamente nominado, según lo que dispone la Sección Décimosexta de este mismo párrafo.
 La prueba de que la pérdida, el daño o el retraso en la entrega fueron causados por un hecho que ocurrió mientras las mercancías estaban bajo la custodia del transportador efectivo, y la prueba de que el demandante pudo incoar su acción contra el segundo transportador en algún tribunal competente, corresponderá al primer transportador.
-Sección Novena.
-De la responsabilidad del cargador
+Sección Novena. De la responsabilidad del cargador
 Art 1012- Por regla general, el cargador, sus dependientes o agentes, sólo serán responsables de la pérdida sufrida por el transportador o por el transportador efectivo, o del daño sufrido por la nave, cuando la pérdida o el daño de que se trate, hayan sido causados por culpa o negligencia de dicho cargador, sus dependientes o agentes.
 Art 1013- En el caso de mercancías peligrosas, el cargador señalará, de manera adecuada, mediante marcas o etiquetas, las mercancías que tengan esa característica.
 El cargador que ponga mercancías peligrosas en poder del transportador o de un transportador efectivo, según el caso, le informará del carácter peligroso de aquéllas y de ser necesario, de las precauciones que deban adoptarse. Si el cargador no lo hace y el transportador o el transportador efectivo no tienen conocimiento del carácter peligroso de las mercancías por otro conducto, esta omisión tendrá los siguientes efectos:
@@ -459,13 +485,13 @@ El cargador que ponga mercancías peligrosas en poder del transportador o de un 
 2° Las mercancías podrán en cualquier momento ser descargadas, destruídas o transformadas en inofensivas, según requieran las circunstancias, sin que haya lugar a indemnización.
 Las disposiciones de este artículo, no podrán ser invocadas por una persona que durante el transporte se haya hecho cargo de las mercancías, a sabiendas de su carácter peligroso.
 Aun cuando se ponga en conocimiento del transportador o del transportador efectivo el carácter peligroso de las mercancías, si éstas llegaren a constituir un peligro real para la vida humana o los bienes, podrán ser descargadas, destruídas o transformadas en inofensivas, según requieran las circunstancias, sin que haya lugar a indemnización, salvo cuando exista la obligación de contribuir a la avería gruesa o cuando el transportador sea responsable en conformidad con lo dispuesto en los artículos 984 al 991 de este párrafo.
-Sección Décima.
-Documentación del transporte
+Sección Décima. Documentación del transporte
 Art 1014- Cuando el transportador o el transportador efectivo se hagan cargo de las mercancías, el primero deberá emitir un conocimiento de embarque al cargador, si éste lo solicita.
 El conocimiento de embarque podrá ser firmado por una persona autorizada al efecto por el transportador. Se entenderá que el conocimiento de embarque suscrito por el capitán de la nave que transporte las mercancías, lo ha sido en nombre del transportador.
 La firma en el conocimiento de embarque podrá ser manuscrita, impresa en facsímil, perforada, estampada en símbolos o registrada por cualquier otro medio mecánico o electrónico.
 Art 1015- Son estipulaciones propias del conocimiento de embarque:
-1° La naturaleza general de las mercancías, las marcas principales necesarias para su identificación; una declaración expresa, si procede, sobre su carácter peligroso, y si se dieron instrucciones al respecto; el número de bultos o de piezas y el peso de las mercancías o su cantidad manifestada de otro modo. Todos estos datos se harán constar tal como los haya proporcionado el cargador;
+1° La naturaleza general de las mercancías, las marcas principales necesarias para su identificación; una declaración expresa, si procede, sobre su carácter peligroso, y si se dieron instrucciones al respecto; el número de bultos o de piezas y el peso de las mercancías o su cantidad manifestada de otro modo.
+Todos estos datos se harán constar tal como los haya proporcionado el cargador;
 2° El estado aparente de las mercancías;
 3° El nombre y el establecimiento principal del transportador;
 4° El nombre del cargador;
@@ -487,7 +513,8 @@ Cuando el cargador solicite un conocimiento de embarque con la mención embarcad
 Sección Undécima. Valor probatorio y reservas en el conocimiento de embarque.
 Art 1017- El transportador o la persona que emita el conocimiento de embarque en su nombre, estampará en dicho conocimiento una reserva en los siguientes casos:
 1° Cuando sepa o tenga motivos razonables para sospechar que los datos relativos a la naturaleza general, marcas principales, número de bultos o piezas, peso o cantidad de las mercancías, contenidos en el conocimiento de embarque, no representan con exactitud las mercancías que efectivamente ha tomado a su cargo;
-2° En caso de haberse emitido un conocimiento de embarque con la mención embarcado y se sepa o se tengan los mismos motivos razonables de sospecha respecto de las menciones indicadas en el número anterior, y 3° Si no hubiere tenido medios razonables para verificar esos datos.
+2° En caso de haberse emitido un conocimiento de embarque con la mención embarcado y se sepa o se tengan los mismos motivos razonables de sospecha respecto de las menciones indicadas en el número anterior, y
+3° Si no hubiere tenido medios razonables para verificar esos datos.
 Art 1018- Cuando se estampe una reserva en el conocimiento de embarque u otro documento que haga prueba del contrato de transporte, dicha reserva deberá especificar las inexactitudes, los motivos de sospecha o la falta de medios razonables para verificar los datos del conocimiento o documento que fuera materia de la objeción.
 Art 1019- Si el transportador o la persona que emite el conocimiento de embarque en su nombre, no hace constar en dicho documento el estado aparente de las mercancías, se entenderá que ha indicado en el conocimiento de embarque que las mercancías estaban en buen estado.
 Art 1020- Salvo en lo concerniente a los datos acerca de los cuales se haya hecho una reserva autorizada en virtud de los tres artículos anteriores y en la medida de tal reserva:
@@ -498,7 +525,7 @@ Art 1021- Por regla general, a menos que se estipule expresamente otra cosa, el 
 No se deberá flete por las mercancías perdidas por caso fortuito o fuerza mayor. Sin embargo, cuando las mercancías se han perdido por un acto o a consecuencia de avería común, se pagará el flete correspondiente como si aquellas hubiesen llegado a destino.
 La estipulación de flete pagadero a todo evento, surtirá efecto siempre que la carga se encuentre a bordo y la nave haya iniciado el viaje.
 El conocimiento de embarque en el que no se especifiquen el flete pendiente de pago o no se indique de otro modo que el flete ha de ser pagado por el consignatario, conforme a lo dispuesto en el número 11 del artículo 1015, o en que no se especifiquen los pagos por demoras en el puerto de carga que deba hacer el consignatario, hará presumir, salvo prueba en contrario, que el consignatario no ha de pagar ningún flete ni demoras.
-Sin embargo, no se admitirá al transportador prueba en contrario, cuando el conocimiento de embarque haya sido transferido a un tercero, incluido un consignatario, que haya procedido de buen fe basándose en la falta de tales indicaciones en el conocimiento de embarque.
+Sin embargo, no se admitirá al transportador prueba en contrario, cuando el conocimiento de embarque haya sido transferido a un tercero, incluido un consignatario, que haya procedido de buena fe basándose en la falta de tales indicaciones en el conocimiento de embarque.
 Sección Décimotercera. Garantías proporcionadas por el cargador.
 Art 1022- Se considerará que el cargador garantiza al transportador la exactitud de los datos relativos a la naturaleza general de las mercancías, sus marcas, número, peso y cantidad, que haya proporcionado para su inclusión en el conocimiento de embarque.
 El cargador indemnizará al transportador de los perjuicios resultantes de la inexactitud de esos datos, aun cuando haya transferido el conocimiento de embarque.
@@ -526,15 +553,15 @@ Sección Décimosexta. Jurisdicción y prórroga de competencia.
 Art 1032- Sin perjuicio de las normas sobre competencia que establece la ley, en los asuntos judiciales relativos al transporte de mercancías regido por este párrafo, serán también competentes, a elección del demandante, los siguientes tribunales:
 1° El del lugar donde se encuentre el establecimiento principal o la residencia habitual del demandado;
 2° El del lugar de celebración del contrato, siempre que el demandado tenga en él un establecimiento, sucursal o agencia por medio de los cuales se haya celebrado el contrato;
-3° El del puerto o lugar de carga o de descarga, y 4° En las acciones contra el transportador, el de cualquier otro lugar designado al efecto en el contrato de transporte marítimo.
+3° El del puerto o lugar de carga o de descarga, y
+4° En las acciones contra el transportador, el de cualquier otro lugar designado al efecto en el contrato de transporte marítimo.
 Art 1033- Sin perjuicio de lo dispuesto en el artículo anterior, la acción podrá ejercitarse ante los tribunales de cualquier puerto o lugar de Chile en el que la nave que efectúe o haya efectuado el transporte o cualquiera otra nave del mismo propietario, haya sido judicialmente retenida o arraigada.
 En tal caso, si el demandado lo solicitare dentro del término de emplazamiento, el juez podrá autorizar la prórroga de competencia a un tribunal ordinario o al tribunal arbitral que se menciona en la sección siguiente, aunque se oponga el demandante. El Juez deberá proceder con conocimiento de causa.
 La solicitud aludida se tramitará como excepción dilatoria y deberá formularse en el escrito a que se refiere el artículo 305 del Código de Procedimiento Civil. Antes de autorizar la prórroga, el demandado deberá prestar caución bastante para responder de las sumas que pudiera obtener el demandante, en virtud de la decisión que recaiga en el juicio.
 El tribunal de puerto o lugar de la retención o arraigo, resolverá toda cuestión relativa a la prestación de la caución.
 Art 1034- No podrá incoarse ningún procedimiento judicial con relación al transporte de mercancías regido por este párrafo, en un lugar distinto de los especificados en los dos artículos anteriores. Ello sin perjuicio de la facultad para ejercitar medidas prejudiciales o cautelares, de la facultad para incoar el procedimiento arbitral que se indica en la sección siguiente, o de la competencia especial que se disponga para los juicios de quiebras.
 Art 1035- No obstante lo dispuesto en esta sección, las partes, después de presentada una reclamación basada en el contrato de transporte marítimo, podrán acordar el lugar en que el demandante ejercitará su acción.
-Sección Decimoséptima.
-Arbitraje
+Sección Decimoséptima. Arbitraje
 Art 1036- Cuando las partes no hubieren optado por la jurisdicción ordinaria, según lo que se dispone en el párrafo 1 del título VIII de este Libro, el procedimiento arbitral se incoará, a elección del demandante, en uno de los lugares siguientes:
 1° Donde se encontrare el establecimiento principal o a falta de éste, la residencia habitual del demandado; o en el lugar de celebración del contrato, siempre que el demandado tenga en él un establecimiento, sucursal o agencia por medio de los cuales se haya celebrado el contrato; o en el puerto o lugar de carga o de descarga, y
 2° En las acciones contra el transportador, cualquier lugar designado al efecto en la cláusula compromisoria o en el compromiso de arbitraje.
@@ -548,7 +575,8 @@ No obstante, el transportador podrá aumentar la responsabilidad y las obligacio
 El conocimiento de embarque o cualquier otro documento que haga prueba del contrato de transporte marítimo, deberá incluir una declaración en el sentido de que el transporte está sujeto a las disposiciones de este párrafo y por lo tanto toda estipulación que se aparte de ellas en perjuicio del cargador o del consignatario, se tendrá por no escrita.
 Art 1040- Cuando el titular de las mercancías haya sufrido perjuicios, como consecuencia de una estipulación que debe tenerse por no escrita en virtud de lo dispuesto en el artículo anterior, el transportador, en conformidad con las disposiciones de este párrafo, pagará una indemnización de la cuantía necesaria, para resarcir al titular de las mercancías de toda pérdida o todo daño en ellas o del retraso en su entrega.
 Además, el transportador pagará una indemnización por los gastos que haya efectuado el titular para hacer valer su derecho. Los gastos y costas para ejercitar esta última acción, se determinarán en conformidad con la ley del lugar en que se incoe el procedimiento.
-S S 4. Transporte multimodal de mercancías
+S
+S 4. Transporte multimodal de mercancías
 Art 1041- Para los efectos de este párrafo, se entiende por:
 1. Transporte multimodal, el porteo de mercancías por a lo menos dos modos diferentes de transporte, desde un lugar en que el operador de transporte multimodal toma las mercancías bajo su custodia hasta otro lugar designado para su entrega.
 2- Operador de transporte multimodal, toda persona que, por sí o por medio de otra que actúe en su nombre, celebra un contrato de transporte multimodal, actúa como principal y asume la responsabilidad del cumplimiento del contrato.
@@ -562,7 +590,8 @@ Art 1042- Las reglas sobre responsabilidad del contrato de transporte de mercanc
 Las mismas reglas será aplicables mientras se estén empleando otros modos de transporte, si el contrato de transporte multimodal o la ley respectiva no disponen otra cosa.
 Art 1043- La responsabilidad de operador de transporte multimodal no excluye la responsabilidad de las personas que tengan a su cargo los diversos medios de transporte realmente empleados. Cada una de estas personas serán solidariamente responsables entre sí y con el operador de transporte multimodal, respecto de las pérdidas, daños o retardo con que se hubieren recibido las mercancías en su destino final.
 El ejecutor de una parte del transporte multimodal que hubiere sido condenado a pagar perjuicios por hechos que no hubieren ocurrido durante la etapa por él realizada, tendrá derecho a repetir, a su elección, en contra del operador de transporte multimodal o en contra de los transportadores responsables por tales hechos.
-S S 5. Del contrato de pasaje
+S
+S 5. Del contrato de pasaje
 Art 1044- Por el contrato de pasaje el transportador se obliga a conducir a una persona por mar en un trayecto determinado, a cambio del pago de una remuneración denominada pasaje.
 Las disposiciones de este párrafo se aplican solamente a los contratos de pasaje por vía marítima. No se aplicarán al transporte de personas dentro de un mismo puerto, rada o bahía, con fines recreativos o de turismo. Esta especie de transporte se regirá por las normas pertinentes del título V del Libro II de este Código.
 Art 1045- Para los efectos de este contrato se entiende por:
@@ -634,7 +663,8 @@ Art 1077- En los casos en que sea aplicable lo prescrito por los números 1° o 
 a) Ante el tribunal del domicilio o donde tenga una sede comercial el demandado, o
 b) Ante el tribunal del lugar de iniciación o término del viaje, señalados en el contrato de pasaje.
 Para el caso en que la controversia deba someterse a arbitraje, éste deberá tramitarse en alguno de los lugares antes mencionados. Sólo con el acuerdo expreso del pasajero podrá llevarse a cabo en otro lugar.
-S S 6. Del remolque marítimo, fluvial y lacustre.
+S
+S 6. Del remolque marítimo, fluvial y lacustre.
 Art 1078- Se denomina remolque-transporte a la operación de trasladar por agua una nave u otro objeto, remolcándolo desde un lugar a otro, bajo la dirección del capitán de la nave remolcadora y mediante el suministro por ésta de todo o parte de la fuerza de tracción.
 Art 1079- El contrato de remolque-transporte se regirá por las condiciones que se convengan y, en su defecto, por las disposiciones de este párrafo, y en lo no dispuesto por éstas, se le aplicarán las normas que sean pertinentes del contrato de transporte marítimo de mercancías.
 Art 1080- Las operaciones de remolque que tienen por objeto facilitar la entrada o salida de una nave de un puerto, su atraque o desatraque o las faenas de carga y descarga de la misma, constituyen remolque-maniobra.
@@ -647,8 +677,10 @@ Art 1084- En cada nave deberá observarse, durante el curso de la operación, la
 Serán nulas las cláusulas de exoneración de responsabilidad por daños que resulten de la inobservancia de esta disposición, sin perjuicio de lo establecido sobre limitación de responsabilidad del armador en el párrafo 1 del título IV de este Libro.
 Art 1085- Para los efectos de determinar responsabilidades, se presumirá que el remolque-maniobra se inicia con las operaciones preparatorias y necesarias para su ejecución y finaliza cuando quien dirige la maniobra dispone su término o el retiro del remolcador.
 Art 1086- Cuando, con ocasión de prestarse a una nave un servicio contractual de remolque, le sobrevinieren situaciones de peligro que den lugar a servicios especiales, o cuando éstos no puedan considerarse comprendidos en las obligaciones normales que el contrato le impone al remolcador, la nave remolcadora tendrá derecho a las remuneraciones que se indican en el párrafo sobre servicios de asistencia del título VI de este Libro, según sea el caso.
-TITULO VI De los Riesgos de la Navegación
-S S 1. Definiciones y reglas generales
+TITULO VI
+De los Riesgos de la Navegación
+S
+S 1. Definiciones y reglas generales
 Art 1087- Para los efectos de este título, se entenderá por avería:
 1° Todo daño que sufra la nave, estando o no cargada, en puerto o durante la navegación, y los que afecten a la carga desde que es embarcada en el lugar de expedición, hasta su desembarque en el de consignación, y
 2° Todos los gastos extraordinarios e imprevistos incurridos durante la expedición para la conservación de la nave, de la carga o de ambas a la vez.
@@ -656,7 +688,8 @@ Art 1088- No son averías los gastos ordinarios originados por:
 1° Pilotajes y practicajes;
 2° Lanchas y remolques;
 3° Derechos portuarios o por otros servicios a la navegación;
-4° La carga y descarga de las mercancías, y 5° En general, todos los ordinarios de la navegación.
+4° La carga y descarga de las mercancías, y
+5° En general, todos los ordinarios de la navegación.
 Art 1089- Todos los gastos enunciados en el artículo anterior serán de cuenta y de cargo del transportador o fletante, a menos que otras reglas de este Libro o el acuerdo de las partes establezcan otra cosa.
 Art 1090- Las averías se clasifican en:
 1° Simples o particulares, o
@@ -664,13 +697,16 @@ Art 1090- Las averías se clasifican en:
 En ambos casos puede tratarse de averías de gastos y averías de daños.
 Art 1091- A falta de estipulación expresa, la liquidación y pago de las averías, se regirá por las disposiciones de este título.
 Art 1092- El arreglo de las averías hecho fuera del territorio de la República, se regirá por la ley, usos y costumbres del lugar donde se verifique dicho arreglo.
-S S 2- De la avería simple o particular
+S
+S 2- De la avería simple o particular
 Art 1093- Son averías simples o particulares:
 1° Los daños o pérdidas que afecten a la nave o a la carga, por fuerza mayor o caso fortuito, por vicio propio o por actos o hechos del cargador, del naviero, sus dependientes o terceros;
 2° Los gastos extraordinarios e imprevistos incurridos en beneficio exclusivo de la nave, de la carga o de una parte de ésta, y
 3° En general, todos los daños y gastos extraordinarios e imprevistos que no merezcan la calificación de avería común.
 Art 1094- el Propietario de la cosa que hubiese sufrido el daño o causado el gasto, soportará la avería particular, sin perjuicio de su derecho para perseguir las responsabilidades que correspondan.
-S S 3. De la avería gruesa o común Sección Primera. De la admisión en avería gruesa y su declaración.
+S
+S 3. De la avería gruesa o común
+Sección Primera. De la admisión en avería gruesa y su declaración.
 Art 1095- Constituyen avería gruesa o común los sacrificios o gastos extraordinarios e imprevistos, efectuados o contraidos intencional y razonablemente, con el objeto de preservar de un peligro común a los intereses comprometidos en la expedición marítima.
 Art 1096- Sobre la calificación, liquidación y repartimiento de las averías comunes, las partes podrán pactar la aplicación de cualquier clase de normas, sea que hayan recibido sanción legal de un Estado, sea que provengan de usos o acuerdos nacionales, extranjeros o internacionales, públicos o privados, o de reglas de práctica, nacionales o extranjeras.
 Art 1097- La decisión de adoptar medidas que constituyan avería gruesa o común, corresponderá exclusivamente al capitán de la nave o a quien haga sus veces, el cual, atendidas las circunstancias del caso, podrá oir la opinión de los representantes de la carga, si estuvieren presentes.
@@ -687,8 +723,7 @@ Art 1104- La avería común se liquida, tanto en lo concerniente a las pérdidas
 Art 1105- El arreglo de las averías comunes será efectuado por un perito liquidador.
 Declarada la avería gruesa, si no estuviere convenido de antemano el nombre del liquidador, o no se produjere acuerdo en cuanto a la persona a designar, cualquiera de los interesados podrá solicitar el nombramiento al juez competente del puerto donde termina la descarga.
 Requerido el tribunal para la designación, si el puerto fuere chileno, éste procederá a su nombramiento en la forma señalada por los artículos 414 y 415 del Código de Procedimiento Civil, sin más trámite. Si el nombramiento se hiciere en Chile, éste deberá recaer en algún liquidador de seguros chileno que haya sido designado en la forma que determine la ley.
-Sección Segunda.
-Del procedimiento para declarar avería común y para impugnar su legitimidad
+Sección Segunda. Del procedimiento para declarar avería común y para impugnar su legitimidad
 Art 1106- Cuando el capitán o armador de la nave afectada no hubiere declarado una avería común, cualquier interesado en ella, podrá solicitar al juez indicado en el artículo anterior que nombre un árbitro, para que se pronuncie sobre la existencia de la avería común, salvo que ya hubiese sido designado.
 Esta petición sólo podrá formularse dentro del plazo de seis meses, contado desde el término de la descarga.
 El nombramiento, a falta de acuerdo, se ceñirá a las normas del párrafo 1 del título VIII de este Libro.
@@ -703,8 +738,7 @@ Art 1109- Todas las peticiones para que se declare la avería o las impugnacione
 Los demás interesados que no hubieren deducido impugnaciones en tiempo oportuno, podrán hacerse parte en el juicio señalado, siempre que lo hagan antes de la audiencia de contestación establecida en el procedimiento sumario, y desde ese momento se seguirán también con ellos, todos los demás trámites del pleito.
 La sentencia que recaiga en el juicio de impugnación, sólo afectará a quienes hayan sido partes en él. Si la sentencia acogiere la o las impugnaciones, las cuotas de contribución de quienes hubieren obtenido en el juicio, serán soportadas por el armador por cuya cuenta se resolvió producir el daño o incurrir en el gasto.
 Art 1110- Las impugnaciones a la legitimidad de la avería común de que tratan los artículos anteriores no suspenderán los trámites de la liquidación de la misma, sea por el liquidador previamente designado o el que las partes indiquen en el caso del artículo 1105.
-Sección Tercera.
-De la objeción a la liquidación
+Sección Tercera. De la objeción a la liquidación
 Art 1111- Terminada una liquidación de avería gruesa, el liquidador deberá comunicar sus resultados a todos los interesados, enviándoles por carta certificada, una copia de la liquidación o un extracto de ella que contenga, a lo menos, el monto total de los valores admitidos en avería gruesa, las cantidades globales de cada rubro contribuyente y la cuota de contribución respectiva.
 Esta carta certificada la enviará el liquidador por medio de un notario u otro ministro de fe.
 El interesado que no objetare la liquidación dentro del plazo de 45 días, contado desde la expedición de la carta, quedará obligado al pago de su cuota de contribución.
@@ -715,13 +749,14 @@ Art 1113- Las objeciones a la liquidación se tramitarán conforme a las reglas 
 Si el árbitro resolviere acoger las objeciones, en la misma resolución designará un nuevo liquidador indicándole los puntos a que deberá referir su dictamen. Evacuado este segundo dictamen, el árbitro resolverá la controversia. Si fueren desechadas las objeciones, los articulistas serán necesariamente condenados en costas.
 Art 1114- El transportador o el fletante no estarán obligados a entregar las mercancías, mientras no se pague el importe de la contribución provisoria o definitiva o se garantice su pago. Podrán también solicitar el depósito de las mercancías en tierra, por cuenta de quien corresponda, hasta que se dé cumplimiento al pago o a la garantía mencionados anteriormente.
 Art 1115- El asegurador que indemnizare al dueño de bienes afectados por la avería gruesa, quedará subrogado en los derechos que éste pudiere tener en dicha avería.
-S S) 4. Del abordaje
+S
+S) 4. Del abordaje
 Art 1116- Las reglas de este párrafo se aplicarán a los daños que se produzcan en los siguientes casos:
 1° Cuando ocurra una colisión entre dos o más naves, y
 2° Cuando por causa de la ola de desplazamiento de una nave se ocasionaren daños a otra u otras naves, a sus cargas o a las personas que estén a bordo de ellas, aunque no llegue a producirse una colisión.
 Para estos efectos, el concepto de nave incluirá los artefactos navales que puedan desplazarse por medios propios o ajenos.
 Estas normas tendrán también aplicación cuando los hechos ocurran en aguas fluviales, lacustres o cualquier otra vía navegable.
-Art 1117- Se aplicarán también los reglas de este párrafo, a los daños por abordaje que ocurra entre naves pertenecientes a un mismo dueño o sometidas a una misma administración.
+Art 1117- Se aplicarán también las reglas de este párrafo, a los daños por abordaje que ocurra entre naves pertenecientes a un mismo dueño o sometidas a una misma administración.
 Art 1118- En todo abordaje se aplicará la ley del Estado en cuyas aguas jurisdiccionales ocurrió.
 Si el abordaje se produjere en aguas no sometidas a la soberanía de Estado alguno, se aplicará la ley del país ante cuyos tribunales se interponga la demanda.
 Art 1119- En caso de abordaje, el reclamante podrá ocurrir, a su elección, ante el tribunal civil del domicilio del demandado o ante el tribunal civil del puerto donde se encuentre la nave responsable por haberse refugiado, o donde hubiese sido retenida o arraigada.
@@ -733,10 +768,12 @@ Art 1123- Los responsables serán solidariamente obligados al pago de las indemn
 Respecto de los daños en los cargamentos, no habrá solidaridad entre las naves culpables, y cada armador pagará los perjuicios de las cargas dañadas en su nave, en la forma que lo disponga la ley o los respectivos contratos de fletamento o transporte. Si en virtud de lo anterior, o por efecto de acciones directas de los dueños de cargas de la otra u otras naves en abordaje, un naviero o transportador pagare mayor proporción que el porcentaje de culpa asignado a su nave, podrá repetir contra el armador de la otra u otras naves por el exceso que hubiere pagado.
 Art 1124- Para la determinación de las responsabilidades civiles que se deriven de un abordaje, se reputarán verdaderos, salvo prueba en contrario, los hechos establecidos como causas determinantes de aquél, en la resolución definitiva dictada en el sumario que se hubiere incoado por la autoridad marítima.
 Art 1125- Si una nave, después de haber sido abordada, naufragare en el curso de su navegación al puerto o lugar al cual se dirigía, su pérdida será considerada como consecuencia del abordaje, salvo prueba en contrario.
-S S) 5. De la arribada forzosa
+S
+S) 5. De la arribada forzosa
 Art 1126- Constituye arribada forzosa la entrada necesaria de la nave a un puerto o lugar distinto al de escala o término previstos para el viaje.
 Art 1127- Los gastos de una arribada forzosa constituirán avería gruesa si ella se ha efectuado en interés común de la nave y la carga; en los demás casos, serán de cargo del interesado a quien afectaba la necesidad de efectuarla. Todo lo cual es sin perjuicio de las acciones que competan contra los responsables por los hechos que hubieren motivado la arribada forzosa.
-S S) De los servicios que se presten a una nave u otros bienes en peligro
+S
+S) De los servicios que se presten a una nave u otros bienes en peligro
 Sección Primera. Conceptos y ámbito de aplicación
 Art 1128- Para los efectos de este párrafo, se entenderá que:
 1° Operación de salvamento, de asistencia o de auxilio, involucra todo acto o actividad emprendida para ayudar a una nave, artefacto naval o cualquier bien en peligro, sin importar las aguas donde ocurra el acto o se realice la actividad. Para estos efectos, las expresiones salvamento, asistencia o auxilio, se considerarán sinónimas;
@@ -749,8 +786,7 @@ Todo lo anterior es sin perjuicio del derecho de ese armador o del dueño de la 
 Art 1130- Las reglas de este párrafo se aplicarán a toda operación de asistencia, salvo que el contrato respectivo disponga lo contrario en forma expresa o implícita.
 Sin embargo, no se aplicarán:
 1° A los auxilios que se presten a buques de guerra u otras naves públicas, y que sean usados en el momento de las operaciones de asistencia exclusivamente en servicios oficiales, no comerciales, y
-2° A la remoción de restos náufragos.
-También se aplicarán si la nave asistida y la asistente pertenecen a un mismo dueño o están sujetas a una misma administración.
+2° A la remoción de restos náufragos. También se aplicarán si la nave asistida y la asistente pertenecen a un mismo dueño o están sujetas a una misma administración.
 Art 1131- Cualquiera de las partes que hubiere celebrado un contrato o convenio de asistencia, podrá solicitar se le deje sin efecto o se modifique, en los siguientes casos:
 1° Cuando el contrato se ha firmado bajo presión indebida o influencia de peligro y, además, sus términos no sean equitativos, o
 2° Cuando el pago convenido sea excesivamente elevado o demasiado bajo, respecto de los servicios realmente prestados.
@@ -762,7 +798,8 @@ Lo anterior es sin perjuicio de las atribuciones que la Ley de Navegación confi
 3° Pedir o aceptar los servicios de asistencia de otro salvador, cuando razonablemente aparezca que el que está efectuando las operaciones de asistencia no puede completarlas solo, o dentro de un tiempo prudencial, o sus elementos son inadecuados.
 Art 1133- Los dueños de la nave o de los bienes salvados que han sido llevados a un lugar seguro, deben aceptar su restitución cuando razonablemente se estime terminada la labor de los salvadores.
 Art 1134- Son obligaciones del asistente:
-1° Efectuar las operaciones de salvamento con el debido cuidado, empleando sus mejores esfuerzos para salvar la nave y bienes contenidos en ella y para impedir o disminuir el daño al medio ambiente, y 2° Si las circunstancias razonablemente lo requieren, el asistente deberá solicitar ayuda de otros salvadores disponibles y aceptar la intervención de otros asistentes cuando así lo pida el dueño o el capitán, según lo señala el número 3° del artículo 1132. Sin embargo, en este último caso, el monto de su remuneración no resultará afectado, si se demuestra que esa intervención no era necesaria.
+1° Efectuar las operaciones de salvamento con el debido cuidado, empleando sus mejores esfuerzos para salvar la nave y bienes contenidos en ella y para impedir o disminuir el daño al medio ambiente, y
+2° Si las circunstancias razonablemente lo requieren, el asistente deberá solicitar ayuda de otros salvadores disponibles y aceptar la intervención de otros asistentes cuando así lo pida el dueño o el capitán, según lo señala el número 3° del artículo 1132. Sin embargo, en este último caso, el monto de su remuneración no resultará afectado, si se demuestra que esa intervención no era necesaria.
 Art 1135- Todo capitán está obligado a prestar auxilio a cualquier persona que se encuentre en peligro en el mar.
 El dueño u operador de la nave no será responsable por el incumplimiento de esta obligación del capitán.
 Sección Tercera. Derechos de los asistentes.
@@ -779,7 +816,8 @@ Art 1138- La remuneración debe fijarse con la intención de alentar las operaci
 5° Los esfuerzos de los asistentes, incluyendo el tiempo usado, y los gastos y daños por ellos incurridos;
 6° El riesgo de incurrir en responsabilidad y otros riesgos corridos por los asistentes o su equipo;
 7° La prontitud del servicio prestado;
-8° La disponibilidad y uso de equipos y naves destinados especialmente a operaciones de salvamento, y 9° El grado y estado de preparación, la eficiencia y valor de los equipos de los asistentes.
+8° La disponibilidad y uso de equipos y naves destinados especialmente a operaciones de salvamento, y
+9° El grado y estado de preparación, la eficiencia y valor de los equipos de los asistentes.
 Cuando se hubiere convenido que, aun sin resultado útil, el asistente tiene derecho al reembolso de sus gastos y compensación por los daños en las embarcaciones o equipos empleados, para fijar su monto se atenderá, en lo que sea pertinente, a las consideraciones señaladas anteriormente, lo cual es sin perjuicio de lo que se establece en la sección siguiente, si el asistente opta por ella.
 Art 1139- La remuneración señalada en el artículo anterior no puede exceder al valor de los bienes asistidos en el momento del término de la operación de asistencia.
 Sección Cuarta. Reembolso de gastos y compensación especial
@@ -788,9 +826,7 @@ Art 1141- Si en las circunstancias previstas en el artículo anterior, con sus o
 Art 1142- Para los efectos señalados en los dos artículos anteriores se considerarán gastos del asistente, los desembolsos razonablemente efectuados en las operaciones de asistencia y una asignación adecuada por el material y personal efectiva y razonablemente empleados en las mismas operaciones, teniendo en consideración los criterios indicados en los números 7°, 8° y 9° del artículo 1138.
 Art 1143- Cuando la remuneración que corresponda al asistente conforme al artículo 1138, resultare inferior a la compensación total y reembolso de gastos que pudiere obtener por la aplicación de los tres artículos anteriores, podrá exigir que se le pague con base ena esta última modalidad, aunque no estuviere así pactado de antemano.
 Art 1144- Si el asistente ha sido negligente y por ello no ha logrado evitar o disminuir el daño al medio ambiente, puede ser total o parcialmente privado de la compensación y reembolso que le habría correspondido según esta sección.
-Sección Quinta.
-Distribución entre los asistentes
-Art 1145- En caso de haber más de un asistente, la remuneración se distribuirá entre ellos de acuerdo a los criterios señalados en el artículo 1138.
+Sección Quinta. Distribución entre los asistentes Art 1145- En caso de haber más de un asistente, la remuneración se distribuirá entre ellos de acuerdo a los criterios señalados en el artículo 1138.
 Art 1146- La distribución entre el dueño, el capitán y otras personas al servicio de cada nave asistente, será determinada de acuerdo con la ley del pabellón de la nave. Si la asistencia no se ha llevado a cabo desde una nave, se hará la distribución de acuerdo con la ley que rija el contrato vigente entre el asistente y sus dependientes.
 Art 1147- Cuando corresponda aplicar la ley nacional, la distribución se regirá por las siguientes reglas:
 1° Previa deducción de la proporción de costos fijos y variables de la nave, incluidos los costos y daños causados por el auxilio, corresponderá al armador la mitad de la remuneración líquida, y
@@ -798,12 +834,12 @@ Art 1147- Cuando corresponda aplicar la ley nacional, la distribución se regir�
 Cuando deba distribuirse la parte de la compensación especial de que tratan los artículos 1141 y 1142, se asignará a cada ítem la cantidad que respectivamente haya fijado el tribunal, y lo que corresponda a remuneración del personal, si nada se expresa en el fallo, se repartirá según lo dispuesto en el número 2° de este artículo.
 En las naves dedicadas exclusivamente a la prestación de auxilios, la distribución atenderá primero a los pactos que existieren entre el dueño o armador de la nave asistente y su dotación.
 Art 1148- Corresponderá sólo al armador de la nave asistente el ejercicio de las acciones por cobro de remuneración, reembolsos, indemnizaciones y compensación especial que se originen en faenas prestadas por o desde ella.
-Sección Sexta.
-Salvamento de personas
+Sección Sexta. Salvamento de personas
 Art 1149- Las personas cuyas vidas han sido salvadas no deben remuneración alguna. Sin embargo, el salvador de vidas humanas, que ha intervenido con ocasión de un accidente que da lugar a servicios de asistencia a la nave u otros bienes, tiene derecho a una parte equitativa de la remuneración que corresponda al salvador de la nave o de esos otros bienes, o de la que corresponda al que evitó o disminuyó los daños al medio ambiente.
 Sección Séptima. Servicios prestados bajo contratos preexistentes
 Art 1150- Los servicios prestados en cumplimiento de un contrato celebrado antes que surgiera el peligro, no será considerados como auxilio y no darán derecho a las remuneraciones, reembolsos e indemnizaciones de que trata este párrafo, salvo en cuanto estos servicios excedan lo que razonablemente podía considerarse como adecuado cumplimiento de ese contrato.
-Sección Octava. Privación de la remuneración Art 1151- Un asistente puede ser privado de todo o parte de la remuneración, indemnización, reembolsos o compensaciones debidas, en la medida que las operaciones de salvamento se hayan hecho necesarias o más difíciles por su culpa o dolo.
+Sección Octava. Privación de la remuneración
+Art 1151- Un asistente puede ser privado de todo o parte de la remuneración, indemnización, reembolsos o compensaciones debidas, en la medida que las operaciones de salvamento se hayan hecho necesarias o más difíciles por su culpa o dolo.
 Art 1152- Los servicios prestados a pesar de la prohibición expresa y razonable del capitán, dueño u operador de la nave, no dan derecho a las remuneraciones, indemnizaciones, reembolsos y compensaciones señaladas en las disposiciones de este párrafo, salvo lo dispuesto en el número 2° del artículo 1132.
 Sección Novena. Garantías y pagos provisorios
 Art 1153- En tanto no se constituya garantía suficiente para responder al cobro del asistente, los bienes salvados no podrán ser trasladados del primer puerto o lugar a que hayan llegado al término de las operaciones de asistencia.
@@ -819,15 +855,18 @@ Art 1156- Cuando por voluntad de las partes deba un tribunal ordinario conocer s
 4° El lugar donde se han retenido o arraigado los bienes salvados, o
 5° El lugar en el cual se prestaron los servicios.
 Art 1157- Cuando las mismas materias mencionadas en el artículo anterior deban someterse a arbitraje conforme a las normas del párrafo 1 del título VIII de este Libro, y fuere necesario proceder a la designación del árbitro, será competente para hacer tal designación, cualquiera de los tribunales señalados en el referido artículo a elección del demandante.
-TITULO VII De los Seguros Marítimos
-S S 1. Reglas generales Sección Primera.
-Ambito de aplicación
+TITULO VII
+De los Seguros Marítimos
+S
+S 1. Reglas generales
+Sección Primera. Ambito de aplicación
 Art 1158- Se aplicarán a los seguros de que trata este título, las disposiciones contenidas en los artículos 512 y siguientes hasta el 560, inclusive, salvo en las materias que este título regule de otra manera.
 Art 1159- Las reglas de este título se aplicarán en defecto de las estipulaciones de las partes, salvo en las materias en que la norma sea expresamente imperativa.
 Art 1160- Los seguros marítimos pueden versar sobre:
 1° Una nave o artefacto naval, sus accesorios y objetos fijos o movibles, cualquiera sea el lugar en que se encuentren, incluso en construcción;
 2° Mercancías o cualquier otra clase de bienes que puedan sufrir riesgos del transporte marítimo, fluvial o lacustre;
-3° El valor del flete y de los desembolsos en que incurra quien organiza una expedición marítima, o 4° La responsabilidad de una nave u otro objeto, por los perjuicios que puedan resultar frente a terceros como consecuencia de su uso o navegación.
+3° El valor del flete y de los desembolsos en que incurra quien organiza una expedición marítima, o
+4° La responsabilidad de una nave u otro objeto, por los perjuicios que puedan resultar frente a terceros como consecuencia de su uso o navegación.
 Art 1161- Por regla general, los seguros marítimos tienen por objeto indemnizar al asegurado respecto de la pérdida o daño que pueda sufrir la cosa asegurada por los riesgos que implica una aventura marítima, fluvial, lacustre, o en canales interiores.
 Art 1162- La aventura y su extensión dependen de lo que las partes estipulen en el contrato de seguro.
 No obstante, a falta de estipulación en contrario, se entienden incluidos en el riesgo los peligros que provengan o que puedan ocurrir como consecuencia de la navegación o de estar la nave o artefacto naval en puerto o detenidos, incluyendo en este concepto los peligros derivados de las condiciones del tiempo, incendio, piratas, ladrones, asaltantes, capturas, naufragios, varamientos, abordajes, cambios forzados de ruta, apresamiento, saqueo, requisamiento por orden de la autoridad administrativa, retención por orden de potencia extranjera, represalia y, en general, todos los casos fortuitos que ocurran en el mar u otros medios.
@@ -850,13 +889,15 @@ Art 1171- La suma asegurada en el seguro de transporte de cosas podrá comprende
 Con todo, la suma asegurada podrá llevarse hasta la cantidad que razonablemente puede obtenerse de la venta de las cosas, si éstas llegaren sanas al lugar del destino previsto.
 Si existiere duda sobre el precio de venta en el lugar de destino para la carga sana, éste podrá ser también establecido por peritos.
 Art 1172- Pueden asegurarse el valor del flete, y los desembolsos en que incurra quien organiza una expedición marítima, y que pueden dejar de recuperarse por algún riesgo marítimo o de otra naturaleza, expresamente cubierto en la póliza.
-S S 2. Perfeccionamiento del contrato.
+S
+S 2. Perfeccionamiento del contrato.
 Art 1173- El contrato de seguro marítimo se entiende perfeccionado desde el momento en que el asegurador expresa por escrito su aceptación a la propuesta escrita de celebrar el seguro, sea que ésta se haya formulado directamente por el proponente o por alguien en su nombre. Servirán para justificar el momento en que la proposición fue aceptada, las anotaciones que el asegurador hubiere estampado en la propuesta, la hoja de cobertura o otro documento que se acustumbre a utilizar entre asegurados, corredores y aseguradores, para la celebración del contrato.
 Perfeccionado el contrato, el asegurador deberá emitir en el menor tiempo posible la póliza. Tendrá también el mérito de póliza, la nota de cobertura u otro documento que en la práctica use el asegurador para señalar las condiciones del seguro que han sido aceptadas por él.
 Art 1174- En el seguro sobre mercancías o carga, no será necesaria la individualización precisa del asegurado, pudiendo contratarse éste por cuenta de quien corresponda.
 Cuando se trate de seguro de nave y éste no estuviere contratado por su dueño, el asegurador deberá consignar en la póliza la relación o interés asegurable que exista entre la persona a cuyo favor se extiende la póliza y la nave que se asegura. En todo caso, se indicará la fecha y la hora en que empiezan a correr los riesgos por cuenta del asegurador.
 Art 1175- Cuando el seguro se rija por cláusulas de formularios suministrados por el asegurador, o que el uso supone conocidas de las partes, bastará que la póliza haga una mención a ellas, para que esas cláusulas se entiendan incorporadas al contrato. Pero si existiere duda sobre la interpretación que deba darse a las reglas específicas incorporadas, éstas se interpretarán en contra de quien haya emitido la póliza.
-S S 3 De las obligaciones y derechos de las partes.
+S
+S 3 De las obligaciones y derechos de las partes.
 Art 1176- En el caso de las obligaciones señaladas en el número 1° del artículo 556, el asegurado deberá informar cabalmente al asegurador, antes de perfeccionarse el contrato, de toda circunstancia relativa a los riesgos que se propone asegurar y que sea conocida por dicho asegurado.
 Se presume conocida del asegurado toda circunstancia que él no puede ignorar en el curso ordinario de sus negocios.
 Asimismo, toda declaración pertinente a los riesgos hecha por el asegurado al corredor o al asegurador, durante las negociaciones previas al contrato, deberá ser verdadera.
@@ -884,7 +925,8 @@ Art 1188- Si transcurrido un plazo razonable, no se han recibido noticias de una
 Art 1189- Salvo que la póliza disponga otra cosa, existirá pérdida total asimilada, cuando el objeto asegurado sea razonablemente abandonado, ya sea porque la pérdida total efectiva parezca inevitable o porque no es posible evitar su pérdida, sin incurrir en un gasto que exceda del valor de dicho objeto después de efectuado el desembolso.
 Se considerarán como de pérdida total asimilada, en especial, los siguientes casos:
 1° Cuando el asegurado sea privado de la nave o de las mercancías a causa de un riesgo cubierto por la póliza y sea improbable que pueda recuperarlas o el costo de la recuperación exceda al valor de la nave o de las mercancías una vez recuperadas;
-2° Cuando el daño causado a una nave por un riesgo asegurado, sea de tal magnitud que el costo de repararla exceda al valor de esa nave, una vez reprada. Al estimarse el costo de reparación, no se hará deducción alguna por contribuciones de avería gruesa a esas reparaciones, de cargo de otros intereses. Pero se tomarán en cuenta los gastos de futuras operaciones de salvamento y de cualquier futura contribución de avería gruesa que afectaría a la nave, al ser reparada, y 3° Cuando el costo de su reparación y los de reexpedición a su destino, excedan al valor de ellas en la fecha de arribo a su destino, si se trata de daños a las mercancías o carga.
+2° Cuando el daño causado a una nave por un riesgo asegurado, sea de tal magnitud que el costo de repararla exceda al valor de esa nave, una vez reparada. Al estimarse el costo de reparación, no se hará deducción alguna por contribuciones de avería gruesa a esas reparaciones, de cargo de otros intereses. Pero se tomarán en cuenta los gastos de futuras operaciones de salvamento y de cualquier futura contribución de avería gruesa que afectaría a la nave, al ser reparada, y
+3° Cuando el costo de su reparación y los de reexpedición a su destino, excedan al valor de ellas en la fecha de arribo a su destino, si se trata de daños a las mercancías o carga.
 Art 1190- Salvo estipulación en contrario, el seguro contra pérdida total cubre tanto la pérdida total asimilada como la real o efectiva.
 Art 1191- Salvo que la póliza disponga otra cosa, el asegurador es responsable por todos los siniestros que sufra la cosa asegurada durante el período de cobertura, aunque el monto de todos ellos exceda la suma asegurada.
 Pero si una pérdida total se sigue a un daño parcial no reparado, el asegurado sólo podrá exigir la indemnización de la pérdida total.
@@ -901,21 +943,25 @@ Art 1197- La aceptación de la dejación, además de dar a ésta el carácter de
 Art 1198- La dejación aceptada o la declarada válida por sentencia firme, transfiere al asegurador todos los derechos y obligaciones del asegurado respecto de la cosa asegurada, por el solo ministerio de la ley.
 Sin embargo, mientras no esté aceptada la dejación o dictada sentencia firme que la declare válida, el asegurador podrá reconocer su obligación de indemnizar la pérdida total del objeto asegurado y rechazar la transferencia de la propiedad de la cosa asegurada.
 Art 1199- La cosa asegurada que ha sido objeto de dejación queda privilegiadamente afecta al pago de la cantidad asegurada, con preferencia a todo otro crédito que pueda gozar de privilegio sobre ella, con excepción de los créditos sobre la nave indicados en los artículos 844, 845 y 846.
-S S 4. Seguro de responsabilidad.
+S
+S 4. Seguro de responsabilidad.
 Art 1200- El asegurado en un seguro de responsabilidad, sólo tendrá derecho al reembolso de la indemnización y gastos en que incurriere, cuando ya hubiere pagado la indemnización por perjuicios a tercero.
 No obstante lo anterior, el asegurado deberá poner en conocimiento del asegurador cualquier reclamo de que sea objeto y que pueda comprometer la responsabilidad de éste. Estará obligado a adoptar todas las medidas de defensa que fueren procedentes.
 Art 1201- Sólo en los casos en que un asegurador de responsabilidad otorgue una garantía para cubrir la responsabilidad del asegurado, podrá ser demandado directamente por el tercero a cuyo favor se ha emitido dicha garantía.
 Lo anterior no rige en caso que el asegurado tenga derecho a limitar su responsabilidad y el asegurador de ella hubiere constituido el fondo respectivo de limitación.
 El seguro de responsabilidad de un armador por abordaje o por colisión con cualquier objeto fijo o flotante, que tiene como fin la reparación de daños causados a terceros, no produce obligación de indemnizar sino en caso de insuficiencia de la suma asegurada en la póliza del casco.
 Art 1202- Sea cual fuere el número de acontecimientos ocurridos durante la vigencia del seguro de responsabilidad, la suma cubierta por cada asegurador constituye, por cada evento, el límite de su cobertura.
-TITULO VIII De los Procedimientos en el Comercio Marítimo
-S S 1. Reglas generales
+TITULO VIII
+De los Procedimientos en el Comercio Marítimo
+S
+S 1. Reglas generales
 Art 1203- El conocimiento de toda controversia que derive de hechos, actos o contratos a que dé lugasr el comercio marítimo o la navegación, incluidos los seguros marítimos de cualquier clase, será sometido a arbitraje.
 Lo dispuesto en el inciso anterior no será aplicable en los siguientes casos:
 1° Cuando las partes o interesados expresen su voluntad de someterse a la jurisdicción ordinaria, sea en el mismo acto o contrato que origine la controversia, por acuerdo que conste por escrito, anterior a la iniciación del juicio;
 2° Cuando se trate de perseguir responsabilidades de orden penal que pudieren originarse en los mismos hechos. En este caso, la acción civil podrá entablarse ante el tribunal que conoce del respectivo proceso criminal o ante el tribunal arbitral a que se refiere el inciso primero;
 3° Cuando se trate de los juicios que se mencionan en el párrafo 4° del título IX de la Ley de Navegación, o de aquellos que, en este mismo Libro, tienen señalado un procedimiento especial que deba seguirse ante un tribunal ordinario;
-4° Cuando se trate del Fisco o de controversias por responsabilidades que se cumplan ante organismos o servicios portuarios o aduaneros de carácter estatal, u obligaciones controladas por tales entidades, y 5° Cuando la cuantía del juicio no excediere de 5.000 unidades de cuenta y el demandante optare por ejercitar su acción ante la justicia ordinaria.
+4° Cuando se trate del Fisco o de controversias por responsabilidades que se cumplan ante organismos o servicios portuarios o aduaneros de carácter estatal, u obligaciones controladas por tales entidades, y
+5° Cuando la cuantía del juicio no excediere de 5.000 unidades de cuenta y el demandante optare por ejercitar su acción ante la justicia ordinaria.
 Art 1204- Cuando disposiciones de este Libro asignen competencia al tribunal del lugar donde ocurren los hechos, o donde recala o es retenida la nave, ello no obstará a que se constituya el tribunal arbitral en dicho lugar, o en otro si las partes así lo convienen por escrito y bajo sus firmas.
 Sin embargo, a petición del demandado, podrá trasladarse la acción en la forma y en los casos que se mencionan en el inciso segundo del artículo 1033, ante el juez ordinario o árbitro, según sea el procedimiento aplicable, en conformidad con lo dispuesto en el artículo anterior.
 Art 1205- La designación de el o los árbitros, sus calidades y el procedimiento que deban emplear, se regirá por lo que las partes convengan por escrito y bajo sus firmas y, en su defecto, por lo preceptuado en el Código Orgánico de Tribunales sobre los Jueces Arbitros y en el Código de Procedimiento Civil, sobre el Juicio Arbitral.
@@ -925,23 +971,25 @@ Art 1206- Sin perjuicio de lo dispuesto en el artículo anterior, el tribunal ar
 3° Podrá llamar a las partes a su presencia para que reconozcan documentos o instrumentos, justifiquen sus impugnaciones, pudiendo resolver al respecto, sin que ello implique prejuzgamiento en cuanto al asunto principal controvertido, y
 4° Tendrá la facultad de apreciar la prueba de acuerdo con las normas de la sana crítica, debiendo consignar en el fallo los fundamentos de dicha apreciación.
 Art 1207- Cuando se soliciten medidas prejudiciales, sean preparatorias, precautorias o probatorias, o retenciones especiales, antes de estar constituido el tribunal arbitral, el interesado podrá ocurrir ante el juzgado competente en materia civil que estuviere de turno o ante el tribunal al que especialmente asignen competencia normas de este Libro. Lo anterior, sin perjuicio de la prosecución del pleito ante el tribunal arbitral previamente designado o que deba designarse para conocer de la controversia, si las partes no hubieren optado por la jurisdicción ordinaria.
-S S 2 De la comprobación de hechos.
+S
+S 2 De la comprobación de hechos.
 Art 1208- Cuando algún interesado, antes de entablar una demanda, deseare efectuar una inspección sobre el estado de la nave o las mercancías o sobre otros hechos susceptibles de desaparecer, ocurrirá al tribunal civil de turno del lugar en que deba realizarse la inspección, el cual, sin más trámite, designará a un notario u otro ministro de fe para la más pronta constatación que sea posible.
 La persona designada, antes de realizar su cometido, deberá comunicar por cualquier medio su nombramiento y el día, hora y lugar en que se propone realizar la verificación, a la o las contrapartes de quien pidió la inspección. La diligencia se llevará a cabo con o sin la asistencia de las partes.
 Cuando el reconocimiento se refiera a hechos cuya interpretación requiera de conocimientos especiales de alguna ciencia o arte, el tribunal, a petición del requirente, podrá nombrar ministro de fe a un liquidador oficial de seguros u otro perito, o disponer que el ministro de fe designado se asesore del perito, al que también designará sin más trámite.
 El tribunal podrá, en todo caso, realizar personalmente la diligencia.
 El encargado de la inspección levantará acta de lo obrado, dejando en ella constancia de haber comunicado a las partes las circunstancias mencionadas en el inciso segundo de este artículo y, además, constancia sucinta de las observaciones de éstas, si así lo solicitaren. El original del acta se entregará al tribunal que hizo la designación, el que otorgará a los interesados las copias que soliciten.
 Las costas de la diligencia serán de cargo de quien la hubiere requerido, sin perjuicio de lo que sobre el particular resuelva la sentencia definitiva.
-S S 3. Prueba extrajudicial
+S
+S 3. Prueba extrajudicial
 Art 1209- Cuando las partes estuvieren de acuerdo, las diligencias probatorias que se hubieren solicitado en juicio o en medidas prejudiciales y que se refieran a materias tratadas por este Libro, podrán llevarse a cabo extrajudicialmente, pero con asistencia de los abogados de las partes.
 Si durante la producción de estas pruebas se suscitaren desinteligencias entre las partes, se suspenderá el acto reservándose la decisión del desacuerdo para el juez que conoce del proceso o del que deba conocer, si se trata de diligencias prejudiciales.
 Lo anterior, no obsta a que se continúe extrajudicialmente con otras actuaciones probatorias.
 Las diligencias probatorias que se hubieren interrumpido por oposición de alguna de las partes, podrán continuarse judicialmente si así se solicita.
 El tribunal podrá ordenar de oficio la ratificación de las pruebas producidas extrajudicialmente.
-S S 4. Del procedimiento para la constitución y distribución del fondo de limitación de responsabilidad Sección Primera.
-De la constitución del fondo
-Art- 1210- Cualquiera de las personas mencionadas en el
-párrafo 1 del título IV y en el párrafo 3 del título V de este Libro, que se considere con derecho a limitar responsabilidad, o el asegurador en su caso, podrá ocurrir ante alguno de los tribunales que se indican en el artículo siguiente, y solicitar que se inicie un procedimiento con el objeto de constituir el fondo, verificar y liquidar los créditos, y para efectuar su repartimiento de acuerdo con las normas de prelación que disponga la ley.
+S
+S 4. Del procedimiento para la constitución y distribución del fondo de limitación de responsabilidad
+Sección Primera. De la constitución del fondo
+Art- 1210- Cualquiera de las personas mencionadas en el párrafo 1 del título IV y en el párrafo 3 del título V de este Libro, que se considere con derecho a limitar responsabilidad, o el asegurador en su caso, podrá ocurrir ante alguno de los tribunales que se indican en el artículo siguiente, y solicitar que se inicie un procedimiento con el objeto de constituir el fondo, verificar y liquidar los créditos, y para efectuar su repartimiento de acuerdo con las normas de prelación que disponga la ley.
 Art 1211- Será tribunal competente para conocer de todas las materias mencionadas en el artículo anterior y de las que fueren accesorias o consecuenciales de las mismas:
 1° Cuando la limitación de responsabilidad se refiera a una nave matriculada en Chile, el juzgado civil que corresponda al puerto de matrícula de la nave;
 2° Si se trata de una nave extranjera, el juzgado civil chileno competente del puerto donde hubiere ocurrido el accidente, o del primer puerto chileno de recalada después del accidente o, a falta de éstos, el juzgado con competencia en el lugar donde primero se hubiere retenido la nave o donde primero se hubiere otorgado una garantía por la nave, y
@@ -984,10 +1032,12 @@ Los demás acreedores interesados en el fondo, podrán actuar como terceros.
 Art 1229- Las apelaciones a que haya lugar dentro del procedimiento de que trata este párrafo, se concederán en el solo efecto devolutivo.
 Contra la sentencia de segunda instancia, no procederá recurso alguno.
 Art 1230- El procedimiento establecido en este párrafo será aplicable a la constitución y distribución del fondo de limitación, en los casos en que puede ejercitarse el derecho a limitar responsabilidad por los daños derivados del derrame de hidrocarburos y otras sustancias nocivas, de que trata el párrafo 2° del título IX de la Ley de Navegación, excepto en lo relativo al tribunal competente para conocer de dichas materias.
-S S 5. Del procedimiento sobre arraigo o retención de naves y su alzamiento.
+S
+S 5. Del procedimiento sobre arraigo o retención de naves y su alzamiento.
 Art 1231- El titular de un crédito que goce de algún privilegio sobre una nave, establecido en este Código o en las leyes que lo complementan, podrá ocurrir ante el tribunal civil de turno del lugar donde aquélla se encuentre o ante el tribunal civil de turno que fuere competente según las normas de este Libro, para solicitar se prohiba el zarpe de aquélla, desde el puerto o lugar en que se encuentre, con el objeto de garantizar el ejercicio del crédito privilegiado o asegurar el cumplimiento de una decisión judicial que pueda implicar la realización de la nave afectada.
 El tribunal requerido deberá acceder a esa petición, sin más trámite, siempre que se acompañen antecedentes que constituyan presunción del derecho que se reclama. Si no fueren suficientes dichos antecedentes o el peticionario manifestare no poseerlos aún, el tribunal podrá exigir que se constituya garantía por los eventuales perjuicios que se causen si posteriormente resultare que su petición carecía de fundamentos.
-Art 1232- Para los efectos de este párrafo, los términos prohibición de zarpe retención, arraigo e inmovilización, se consideran sinónimos. No se comprende dentro de estas expresiones el embargo de una nave decretado en procedimientos de apremio.
+Art 1232- Para los efectos de este párrafo, los términos prohibición de zarpe retención, arraigo e inmovilización, se consideran sinónimos.
+No se comprende dentro de estas expresiones el embargo de una nave decretado en procedimientos de apremio.
 Art 1233- La retención o arraigo de que trata este párrafo, podrá solicitarse también respecto del puerto o lugar donde se espera que la nave arribe.
 Si el tribunal ante el cual se solicita el arraigo fuere competente para conocer de la acción que se pretende ejercitar, podrá pedirse que el arraigo o retención se practique en cualquier otro puerto al cual arribe la nave.
 Art 1234- Una nave podrá ser objeto de la medida precautoria especial de que trata este párrafo, en los siguientes casos:
@@ -1006,18 +1056,22 @@ Art 1238- La solicitud de oposición a una retención o arraigo, así como la de
 La petición sobre modificación, reducción o alzamiento de una garantía sustitutiva de un arraigo, se tramitará también como incidente.
 Art 1239- En lo no dispuesto en este párrafo o a falta de acuerdo de las partes, regirán para las medidas especiales de que aquí se trata, las normas sobre medidas prejudiciales y precautorias de los títulos IV y V del Libro II del Código de Procedimiento Civil.
 Art 1240- Las disposiciones de este párrafo no excluyen el ejercicio de otras medidas cautelares del derecho común que puedan corresponder a un acreedor para asegurar el resultado de su acción, o para los casos en que no se tratare de un crédito que goce de privilegio sobre una nave.
-TITULO IX Disposiciones Complementarias
-S S 1. De las Protestas
+TITULO IX
+Disposiciones Complementarias
+S
+S 1. De las Protestas
 Art 1241- Para los efectos de este Libro, se entiende por protesta al acto mediante el cual una persona deja constancia del acaecimiento de hechos u omisiones relacionados con la navegación o el comercio marítimo, que puedan afectar su responsabilidad, la de sus principales o dependientes, o bien, hace reserva de derechos o acciones que puedan emanar de dichos hechos u omisiones, respecto de las mismas personas aquí aludidas.
 Art 1242- Las protestas deben expresarse por escrito, de cualquier manera que permita acreditar su formulación.
 La expresión por escrito comprenderá el télex, el telegrama o cualquier otro medio que registre o repita lo estampado por quien protesta en instrumentos o aparatos diseñados para tal efecto.
 Art 1243- Cuando la ley o la reglamentación respectiva dispongan que la protesta deba formularse ante la autoridad marítima, ella se hará mediante una presentación por escrito ante dicha autoridad. Esta presentación será eficaz para todos los demás efectos a que haya lugar.
-S S 2. De la unidad de cuenta y su conversión y de los intereses
+S
+S 2. De la unidad de cuenta y su conversión y de los intereses
 Art 1244- Cuando en este Libro se indique una cantidad o el valor de una indemnización en unidades de cuenta, o que deben establecerse en función de aquéllas, se entenderá por tal, a la unidad denominada Derecho Especial de Giro, definida por el Fondo Monetario Internacional o la que lo reemplace.
 El valor del Derecho Especial de Giro se calculará según el método de evaluación, establecido por el Fondo Monetario Internacional en sus operaciones y transacciones, a la fecha del cumplimiento de la obligación de que se trate.
 La determinación de la equivalencia del Derecho Especial de Giro en moneda nacional, corresponderá al Banco Central de Chile.
 Art 1245- Las obligaciones de dinero devengarán interés corriente desde la constitución en mora del deudor, salvo que se hubiere pactado uno mayor. Las indemnizaciones devengarán también interés corriente, a contar del hecho que las origina.
-TITULO X De la Prescripción
+TITULO X
+De la Prescripción
 Art 1246- Las acciones para el cobro del pasaje y del flete, incluyendo sus accesorios, prescriben en el plazo de seis meses.
 Este plazo se contará desde que la obligación se hubiere hecho exigible, según las respectivas estipulaciones de las partes o normas legales que regulen la materia, y en su defecto, desde el término del viaje para el cobro del pasaje y desde la fecha en que termina la entrega de las mercancías en el lugar de destino o en la fecha en que debieron entregarse, según sea el caso.
 Art 1247- La acción para que se declare una avería común, prescribe en el término de seis meses, contado desde la fecha de entrega de las mercancías o desde que se pone término al viaje.
