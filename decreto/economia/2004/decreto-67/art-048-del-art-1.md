@@ -1,0 +1,9 @@
+Artículo 48: Si por cualquier causa no imputable a la distribuidora o suministradora no pudiere efectuarse la lectura del consumo de gas, la empresa dejará constancia de esta situación en un lugar visible del inmueble y podrá facturar provisoriamente, estimando dicho consumo e indicando el hecho claramente en la boleta o factura mediante una inscripción destacada en su anverso, con la leyenda "CONSUMO ESTIMADO", y con la especificación de la causa.
+La facturación provisoria se efectuará hasta por seis períodos consecutivos, en el caso de facturación mensual y por tres períodos consecutivos, en el caso de facturación bimensual.
+El ajuste del consumo estimado con relación al consumo real se efectuará cuando se obtenga una lectura efectiva del medidor correspondiente, de acuerdo al procedimiento de reliquidación indicado en los artículos 51 y 52.
+La estimación del consumo se efectuará de acuerdo al siguiente procedimiento:
+a) Utilizando el promedio facturado en los seis meses anteriores a la última lectura del medidor o, a elección de la empresa, el consumo registrado para el mismo período del año anterior;
+b) Si no se cuenta con la información anterior, utilizando el promedio facturado en el mayor de los períodos menores de seis meses inmediatamente anteriores para el cual se cuente con información; y
+c) Si no se puede realizar lo anterior, utilizando los consumos tipos para consumidores de la misma categoría y zona tarifaria, pertenecientes al mismo período de facturación, publicados por la Superintendencia con datos provistos por las empresas.
+Para efectos de lo estipulado en el artículo 50, la fecha asignada a la estimación será la misma que correspondía a la de lectura del medidor, según la ruta de lecturas de la empresa.
+Si después del límite máximo autorizado de períodos consecutivos de facturación provisoria no se ha podido leer el medidor, la empresa podrá suspender el servicio de acuerdo a lo estipulado en el artículo 75.

@@ -1,0 +1,6 @@
+Artículo 11: Las empresas distribuidoras o suministradoras de gas de red, que no sean concesionarias, podrán conectar sus instalaciones y/o prestar servicio de gas a las instalaciones del interesado, cuando éste lo solicite, siempre que se cumpla con los siguientes requisitos:
+a) La solicitud cumpla con los términos de este reglamento;
+b) Los consumos previstos del interesado sean compatibles con la capacidad normal de la red de distribución de la empresa y no afecten negativamente las condiciones de seguridad de las instalaciones necesarias para prestar el suministro estipuladas en la normativa correspondiente; y
+c) Las instalaciones del interesado cumplan con las normas legales, reglamentarias y técnicas sobre la materia y con las instrucciones impartidas por la Superintendencia al respecto.
+Los requisitos señalados en este artículo serán también los exigibles para la modificación del servicio de gas.
+Las empresas distribuidoras o suministradoras de gas de red, que no sean concesionarias, deberán informar anualmente a la Superintendencia, en el mes de enero, la ubicación de sus instalaciones de gas, de redes de terceros que utilicen y del trazado de su propia red que utilice bienes nacionales de uso público, según corresponda.
