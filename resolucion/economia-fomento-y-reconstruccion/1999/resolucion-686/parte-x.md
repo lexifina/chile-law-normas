@@ -1,0 +1,1 @@
+Por resolución Nº686, de 22 de abril de 1999, de esta Subsecretaría, autorízase a MARCELINO SIMON GONZALEZ RIVERA, para ampliar las actividades pesqueras extractivas con la nave ''Walrus'', matrícula 2643, en el litoral de la II, III y IV Regiones, por fuera del área de reserva artesanal, donde podrá capturar con red de arrastre el recurso hidrobiológico Langostino colorado.
