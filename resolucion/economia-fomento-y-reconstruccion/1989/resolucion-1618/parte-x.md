@@ -9,5 +9,4 @@ Ton. de Reg. Grueso 315,46 166,16 194,67
 Ton. de Reg. Neto 94,64 76,03 83,45
 Cap. de bodega 442,184 m3 295,14 m3 292,472 m2
 Arte de Pesca Cerco Cerco Cerco
-Amplíase la resolución No. 123 antes citada, en cuanto se autoriza a la interesada para extender la zona de operación al litoral de la III Región, donde podrá capturar los mismos recursos mencionados en el señalado instrumento.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones y reglamentarias vigentes o que se establezcan.
+Amplíase la resolución No. 123 antes citada, en cuanto se autoriza a la interesada para extender la zona de operación al litoral de la III Región, donde podrá capturar los mismos recursos mencionados en el señalado instrumento. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones y reglamentarias vigentes o que se establezcan.
