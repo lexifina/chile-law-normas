@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Gasoducto Atacama Compañía Limitada, Rol Unico Tributario 78.882.820-9, una concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta "Paso de Jama-Mejillones", en la Segunda Región.
