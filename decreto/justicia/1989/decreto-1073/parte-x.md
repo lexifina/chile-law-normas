@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia de Cristo Las Viñitas", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 25 de abril y 30 de diciembre de 1988 y 18 de abril de 1989, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
