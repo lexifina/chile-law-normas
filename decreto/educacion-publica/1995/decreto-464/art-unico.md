@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico los "cuatro cañones" fabricados por Johannes Espinossa en 1772, dos de los cuales se ubican en el Palacio de La Moneda y los otros dos en la Plaza de Armas de la ciudad de Lebu.
