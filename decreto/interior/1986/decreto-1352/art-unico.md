@@ -1,0 +1,1 @@
+Artículo único.- La calle denominada Transversal, ubicada en la comuna de Iquique, Gobernación Provincial del mismo nombre I Región de Tarapacá, pasará a denominarse "Oficina Mapocho", por ser continuación de aquella que recibe dicha denominación.
