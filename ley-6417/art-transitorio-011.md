@@ -1,0 +1,1 @@
+Art. 11. No gozarán de la gratificación del 25 por ciento sobre sus sueldos, de que actualmente disfrutan los empleados públicos, los funcionarios cuyas remuneraciones hayan sido aumentadas por la presente ley.
