@@ -1,0 +1,6 @@
+# Decreto 34 de 2004, Ministerio de Economía: OTORGA A EMPRESA ELECTRICA EMEC S.A. CONCESION DEFINITIVA DE SERVICIO PUBLICO DE DISTRIBUCION EN LA IV REGION
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=221833&idVersion=2004-02-28>
+- Date: 2004-02-28 (LeyChile (BCN), versión «Única» vigente desde el 28 de febrero de 2004 (2004-02-28); publicada en el Diario Oficial el 28 de febrero de 2004, promulgada el 16 de enero de 2004)
+- Text layer: html
+- Units: 14
