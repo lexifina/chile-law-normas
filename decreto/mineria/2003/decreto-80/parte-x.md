@@ -1,0 +1,2 @@
+1º Acéptase a contar del 1º de septiembre de 2003, la renuncia voluntaria presentada por el Sr. Ricardo Troncoso San Martín, RUT Nº5.052.582-1, al cargo de Director Nacional del Servicio Nacional de Geología y Minería.
+2º Nómbrase a contar del 1º de septiembre de 2003, en el cargo de Director Nacional del Servicio Nacional de Geología y Minería, al señor Luis Alberto Sougarret Seitz, RUT: 2.800.050-2 quien por impostergables razones de buen servicio, asumirá el cargo a contar de la fecha indicada, sin esperar la total tramitación del presente decreto.
