@@ -1,0 +1,1 @@
+Artículo 8º.- Los fondos del Servicio serán depositados en una Cuenta Corriente Subsidiaria de la Cuenta Unica Fiscal y contra ella sólo podrán girar conjuntamente el Jefe del Servicio y el funcionario designado por el Director Nacional, no pudiendo dicha designación recaer en el contador del Bienestar.

@@ -1,0 +1,1 @@
+Artículo 23º.- El derecho a impetrar los beneficios establecidos en el presente reglamento caducará luego de transcurridos seis meses desde la fecha en que haya ocurrido el hecho constitutivo de la causal que se invoque para solicitarlo.
