@@ -1,0 +1,2 @@
+Artículo único: Reemplázase la letra a) del número 3° de la resolución exenta N° 976 de 1992, por lo siguiente:
+"a) Buses y Taxibuses de empresas de transporte público de locomoción colectiva de pasajeros que realicen servicios combinados de Metrobús con la Empresa de Transporte de Pasajeros Metro S.A., que atienden las comunas de Colina, Lampa y Til-Til, Renca, Quilicura y Conchalí desde la estación Calicanto y; la comuna de La Reina desde la estación Salvador; siempre que mantengan sus convenios vigentes".
