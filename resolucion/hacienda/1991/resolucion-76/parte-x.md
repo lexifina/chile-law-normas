@@ -1,0 +1,2 @@
+1°.- Desígnase cuarto subrogante en el cargo de Director Regional de la V Dirección Regional Valparaíso, a don Héctor Salinas Matus, RUT. No. 4.747.083-8, Directivo grado 8°, Jefe del Departamento de Avaluaciones de la expresada Dirección Regional.
+2°.- Por razones impostergables de buen servicio, el señor Salinas Matus asumirá el cargo cuando las circunstancias lo requieran, sin esperar la total tramitación de la presente resolución
