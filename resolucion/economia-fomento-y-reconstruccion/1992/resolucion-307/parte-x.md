@@ -1,0 +1,2 @@
+Por resolución No. 307 de 06 de Abril de 1992 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a PESQUERA PETERSEO S.A., R.U.T.
+No. 79.978.070-4, domiciliada en la ciudad de Santiago para continuar desarrollando las actividades pesqueras que por resolución No. 1.448 de 1990, de esta Subsecretaría, tenía autorizadas su antecesora legal, Pesquera Peterseo Limitada.-
