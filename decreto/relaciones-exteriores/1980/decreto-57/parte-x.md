@@ -1,0 +1,3 @@
+Por cuanto, con fecha 19 de mayo de 1978, se suscribió en Washington D.C., el Protocolo sobre Privilegios, Exenciones e Inmunidades de INTELSAT.
+Y por cuanto, dicho Convenio ha sido aceptado por mí, previa aprobación de la Honorable Junta de Gobierno de la República, según consta en el decreto ley 2.940 de 6 de noviembre de 1979, y que con fecha 8 de enero de 1980, el Gobierno de la República de Chile, depositó ante el Director General de INTELSAT el Instrumento de Ratificación de dicho Convenio.
+Por tanto, y en uso de la facultad que me confiere el artículo 5° del decreto ley 247, de 17 de enero de 1974, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como Ley de la República, publicándose copia autorizada de su texto en el Diario Oficial.
