@@ -1,0 +1,3 @@
+III.- Deléguese en los Directores de los Hospitales "Claudio Vicuña" de San Antonio, "Hanga Roa" de Isla de Pascua y "San José" de Casablanca, la facultad de representar al Servicio de Salud Valparaíso-San Antonio, para efectos protocolares y cuando sean convocados por las autoridades provinciales y comunales para tratar problemas de salud, en el ámbito de sus respectivas competencias, en:
+A.- En los Directores de los Hospitales "Claudio Vicuña" y "Hanga Roa" ante las autoridades de Gobierno Interior y otras entidades provinciales, en las Provincias de San Antonio e Isla de Pascua, de la Región de Valparaíso, respectivamente; y,
+B.- En el de "San José" ante las autoridades de Gobierno Interior, comunales y otras entidades locales de la Comuna de Casablanca.
