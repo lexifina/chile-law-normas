@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Argentina sobre Coproducción de Unidades Navales, suscrito el 20 de agosto de 1999; cúmplase y llévese y publíquese copia autorizada de su texto en el Diario Oficial.
