@@ -1,0 +1,4 @@
+MODIFICA DECRETO No. 28, DE 1977
+Santiago, 29 de Noviembre de 1985.- Hoy se decretó lo que sigue:
+Núm. 374.- Visto: Lo establecido en el decreto ley No. 2763, de 1979; en el artículo 9° de la Ley No. 15.076 y en la letra E) del artículo 27 de su Reglamento, aprobado por decreto supremo No. 110, de 1963 del Ministerio de Salud Pública; en el inciso segundo del artículo 2° del decreto con fuerza de ley No. 68, de 1960 y en el decreto supremo No. 28, de 09 de Febrero de 1977, del Ministerio de Salud y sus modificaciones, que fija asignaciones de estímulo en los porcentajes que señala, para los Profesionales Funcionarios Generales de Zona en las localidades que indica, y Considerando: Lo informado por el Departamento de Recursos Humanos del Ministerio de Salud en su memor ndum No. 3E/255 de 22 de Noviembre de 1985,
+Decreto:
