@@ -1,0 +1,3 @@
+OTORGA A METROGAS S.A. CONCESION DEFINITIVA PARA DISTRIBUCION DE GAS NATURAL EN COMUNAS DE QUILICURA, CERRO NAVIA Y PUDAHUEL Y EXTENSION A COMUNAS DE RENCA Y QUINTA NORMAL EN REGION METROPOLITANA
+Núm. 484.- Santiago, 4 de Julio de 1996.- Vistos: Lo dispuesto en el Decreto con Fuerza de Ley N° 323, de 1931, del Ministerio del Interior; en los Decretos Supremos N°s. 263 y 254, ambos de 1995, del Ministerio de Economía, Fomento y Reconstrucción; en la Resolución N° 55, de 1992, de la Contraloría General de la República; y los oficios N°s. 2.186 y 2.187, ambos de 1996, de la Superintendencia de Electricidad y Combustibles.
+D e c r e t o:
