@@ -1,0 +1,3 @@
+1. Créase a partir del 15 de Marzo de 1988, en la Comuna de Tomé, localidad de Rafael, una Junta Inscriptora que tendrá como territorio jurisdiccional el que se establece en el número segundo.
+2. En mérito a lo resuelto, en la Comuna de Tomé funcionarán tres Juntas Inscriptoras con la jurisdicción que se indica:
+Una en Tomé con jurisdicción en todo el territorio comunal, excepto sobre el sector correspondiente a las Juntas de Dichato y Rafael; una en Dichato con el territorio jurisdiccional indicado en la Resolución Exenta No. 103 de fecha 10 de Noviembre de 1986 de este Servicio y una en Rafael con idéntico territorio a la Circunscripción Civil del mismo nombre.
