@@ -1,0 +1,3 @@
+MODIFICA DECRETOS Nºs. 511 DE 1997 Y 112 DE 1999 EXENTOS, QUE APRUEBAN NORMAS DE EVALUACION Y PROMOCION ESCOLAR PARA ENSEÑANZA BASICA Y 1º Y 2º AÑO DE ENSEÑANZA MEDIA, RESPECTIVAMENTE
+Núm. 158 exento.- Santiago, 21 de junio de 1999.- Visto: Lo dispuesto en las leyes Nºs. 16.526, 18.956 y 18.962, Orgánica Constitucional de Enseñanza; decretos supremos de Educación 9.555 de 1980, 40 de 1996 y sus modificaciones y complementaciones y 220 de 1998 y sus modificaciones y complementaciones; resolución Nº520 de 1996 de la Contraloría General de la República y en los artículos 32 Nº8 y 35 de la Constitución Política de la República de Chile.
+D e c r e t o:
