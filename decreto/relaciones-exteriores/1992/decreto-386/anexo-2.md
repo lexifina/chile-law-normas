@@ -1,0 +1,13 @@
+ACUERDO ENTRE EL GOBIERNO DE LA REPUBLICA DE CHILE Y EL GOBIERNO DE LA REPUBLICA DE NICARAGUA REFERENTE A LA EXENCION DEL REQUISITO DE VISA PARA PORTADORES DE PASAPORTES DIPLOMATICOS, OFICIALES Y ESPECIALES O DE SERVICIO
+El Gobierno de la República de Chile y el Gobierno de la República de Nicaragua deseosos de estrechar los lazos de amistad entre los dos países, est n dispuestos a celebrar un Acuerdo sobre la exención de visa para los titulares de pasaportes diplomáticos, oficiales y especiales o de servicio en los siguientes términos:
+1.- Los nacionales de la República de Chile y de la República de Nicaragua, titulares de pasaportes diplomáticos, oficiales y especiales o de servicio vigentes, estar n exentos del requisito de obtener visa para ingresar a la República de Chile y a la República de Nicaragua.
+2.- Los titulares de los pasaportes antes mencionados podrán permanecer hasta tres meses en el territorio chileno o nicaragüense, con reingresos múltiples. Este plazo podrá ser prorrogado por las autoridades competentes de cada país, por un período igual.
+3.- Los titulares de pasaportes diplomáticos, oficiales y especiales o de servicio que presten servicios en las correspondientes misiones diplomáticas o representaciones consulares que hayan sido acreditados como miembros de su personal, podrán ingresar, permanecer y salir libremente del país receptor durante el período que dure su misión.
+4.- La supresión del requisito de visa establecida por el presente Acuerdo no exime a los titulares de dichos pasaportes de la observancia de las leyes y reglamentos en vigor relativos a la entrada, permanencia y salida de los respectivos países.
+5.- Ambos Gobiernos se reservan el derecho de impedir el ingreso en forma discrecional, cuando consideren inconveniente la entrada al país de una persona determinada.
+6.- El presente Acuerdo tendrá duración indefinida. Podrá ser denunciado por cualquiera de las Partes mediante aviso previo de tres meses, por la vía diplomática.
+7.- Este Acuerdo entrará en vigencia en la fecha de la última notificación por la que una de las Partes comunique a la otra el término de los trámites internos correspondientes.
+En fe de lo cual, los infrascritos, siendo plenamente autorizados por sus correspondientes Gobiernos, suscriben este Acuerdo.
+Hecho en Managua a los veinte días del mes de marzo de mil novecientos noventa y uno, en dos originales en idioma español, siendo ambos textos igualmente auténticos.
+Por el Gobierno de la República de Nicaragua.- Ernesto Leal, Vice- Ministro del Exterior.
+Por el Gobierno de la República de Chile.- Edmundo Vargas Carreño, Subsecretario de Relaciones Exteriores. Conforme con su original.- Edmundo Vargas Carreño, Subsecretario de Relaciones Exteriores.
