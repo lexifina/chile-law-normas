@@ -1,1 +1,1 @@
-Artículo 5.o Facúltase al Presidente de la República para refundir en un solo texto definitivo la ley número 6,334, con las modificaciones que haya experimentado, y para dar al texto así refundido, el número correspondiente a una ley de la República.
+Artículo 5.° Facúltase al Presidente de la República para refundir en un solo texto definitivo la ley N° 6,334, con las modificaciones que haya experimentado, y para dar al texto así refundido, el número correspondiente a una ley de la República.
