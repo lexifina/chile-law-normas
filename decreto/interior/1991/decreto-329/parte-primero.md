@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase como Ministro de Estado Subrogante en la Cartera de Interior, a partir del día 06 y hasta el 26 de Abril de 1991, en que su titular ejercerá el cargo de Vicepresidente de la República al Sr. Ministro Secretario General de Gobierno don Enrique Correa Ríos, quien mantendrá la titularidad de su cargo en esta última Secretaría de Estado.
