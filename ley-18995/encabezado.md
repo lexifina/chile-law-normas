@@ -1,0 +1,3 @@
+ESTABLECE NORMAS SOBRE INGRESO DE TROPAS EXTRANJERAS AL TERRITORIO DE LA REPUBLICA Y DE SALIDA DE TROPAS NACIONALES FUERA DEL MISMO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
