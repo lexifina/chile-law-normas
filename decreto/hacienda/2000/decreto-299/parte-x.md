@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2000, a don Enrique Ignacio Marshall Rivera, RUT Nº 5.818.543-4, como Superintendente de Bancos e Instituciones Financieras, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
