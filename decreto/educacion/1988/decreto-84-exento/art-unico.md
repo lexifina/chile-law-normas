@@ -1,0 +1,1 @@
+Artículo único.- Denomínase "Berta Zamorano Lizana" al Liceo Politécnico C No. 40 de la localidad de Coltauco, Comuna de Coltauco, Provincia de Cachapoal, VI Región del Libertador General Bernardo O'Higgins.
