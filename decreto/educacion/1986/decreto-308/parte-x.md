@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período de dos años, como representante de la Fuerza Aérea de Chile ante el Consejo de Calificación Cinematográfica, el nombramiento del Coronel (A), señor Guillermo Palacios Aguirre.
