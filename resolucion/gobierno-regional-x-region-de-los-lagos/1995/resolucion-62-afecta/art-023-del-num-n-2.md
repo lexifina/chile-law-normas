@@ -1,0 +1,1 @@
+Artículo 23 Las avenidas, calles, pasajes y en general, todas las vías públicas del Plan Regulador Comunal de Lago Ranco son las actualmente existentes, manteniendo los anchos entre líneas oficiales, salvo en aquellos casos en que expresamente se dispongan ensanches o aperturas de nuevas vías.
