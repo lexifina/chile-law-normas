@@ -1,0 +1,1 @@
+Derógase la Resolución Exenta No. 887 de fecha 29 de agosto de 1986, publicada en el Diario Oficial de fecha 30 de agosto de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
