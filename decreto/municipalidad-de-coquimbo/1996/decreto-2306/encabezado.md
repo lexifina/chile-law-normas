@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA "DE CIERROS POBLACION ROMERAL" Coquimbo, 10 de octubre de 1996.-
+Núm. 2306.- Vistos: Las disposiciones de la Ley General de Urbanismo y Construcciones; Ordenanza General de Urbanismo y Construcciones, Título Segundo, Capítulo Quinto, relativo a cierros, líneas de edificación, ochavos y antejardines; artículos 10 y 58 letra f) de la Ley Orgánica Constitucional de Municipalidades; la petición de los vecinos del sector; los acuerdos N° 4 adoptado en la 174° Sesión Ordinaria del H. Concejo y N° 1 adoptado en la 196° Sesión Extraordinaria del H. Concejo; y las atribuciones inherentes a mi cargo:
+D e c r e t o:
