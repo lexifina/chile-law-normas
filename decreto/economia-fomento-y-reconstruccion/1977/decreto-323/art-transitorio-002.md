@@ -1,0 +1,1 @@
+Artículo 2°- De esta clasificación y calificación se podrá apelar ante una comisión integrada en la forma que se señala en el artículo siguiente, dentro del plazo de 15 días hábiles, contados desde la notificación de la resolución respectiva.
