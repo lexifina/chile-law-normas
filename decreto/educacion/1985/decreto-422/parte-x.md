@@ -1,0 +1,1 @@
+Por decreto N° 422, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica G-778, de Pucón, aprobado por decreto N° 8.891, de Educación, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
