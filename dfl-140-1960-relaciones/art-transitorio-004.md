@@ -1,1 +1,0 @@
-Artículo 4.o Los cambios de grados o categorías que se originen por la aplicación de las disposiciones del presente decreto con fuerza de ley, no importarán ascensos para los efectos del artículo 74 del Estatuto Administrativo.
