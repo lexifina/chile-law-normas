@@ -1,0 +1,8 @@
+REAJUSTA EL MONTO DE LOS IMPUESTOS EN ACTUACIONES DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACION
+Santiago, 30 de Diciembre de 1975.- Hoy se decretó lo que sigue:
+Núm. 1.437.- Teniendo presente:
+1º- Que en el número 7º del decreto Nº 1.282, de 17 de Octubre de 1975, del Ministerio de Hacienda, se establece que los impuestos que gravan las diferentes actuaciones del Servicio de Registro Civil e Identificación señaladas en el Nº 1 de dicho cuerpo legal y los valores adicionales mencionados en los Nºs. 3º, 4º y 5º del mismo, que no están fijados en porcentajes, podrán reajustarse semestralmente por medio de un decreto su- Precios al Consumidor en los períodos comprendidos entre el 1º de No- Precios al Consumidor en los períodos comprendidos entre el 1º de Noviembre y el 30 de Abril del año siguiente y entre el 1º de Mayo y el 31 de Octubre, con vigencia desde el 1º de Julio y desde el 1º de Enero del año que corresponda, respectivamente.
+2º- Que si bien es cierto, en el período comprendido entre el 1º de Mayo y el 31 de Octubre de 1975 el Indice de Precios al Consumidor llevado por el Instituto Nacional de Estadísticas registra un aumento de 95,8%, no es menos cierto que el decreto supremo Nº 1.282 fue dictado sólo el 17 de Octubre de 1975, y desde esa fecha se ha producido solamente un aumento de remuneraciones, ascendente al 28%.
+3º- Que en consecuencia el Supremo Gobierno está facultado para reajustar prudencialmente el valor del impuesto de cada una de las actuaciones gravadas del Servicio de Registro Civil e Identificación, dentro de la limitación porcentual antes indicada, y
+Visto además lo dispuesto en el Nº 8 del decreto Nº 1.282; señalado precedentemente,
+Decreto:
