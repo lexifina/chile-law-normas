@@ -1,0 +1,3 @@
+1.o Los aumentos de obra de los contratos de obras públicas cuyo monto exceda el 20% del valor inicial reajustado del contrato, deberán efectuarse, durante 1970, mediante propuesta pública.
+2.o- Para los efectos de calcular el reajuste a que se refiere el artículo anterior, se considerará la variación del índice de precios al consumidor determinado por la Dirección de Estadística y Censos para el departamento de Santiago, entre el mes de apertura de la propuesta respectiva o de celebración del convenio, según el caso, con relación al índice vigente en el mes anterior a aquél en que se autorice el aumento de obras.
+3.o- Atendida la urgencia del presente reglamento, fíjase un plazo de 5 días para el trámite de "toma de razón".
