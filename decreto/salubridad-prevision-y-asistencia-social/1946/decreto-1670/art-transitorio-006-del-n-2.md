@@ -1,0 +1,1 @@
+Art. 6.o Dentro de los 30 días siguientes a la publicación de estos estatutos en el Diario Oficial, el actual Consejo de la Caja organizará la elección de la quina que los empleados propondrán al Presidente de la República, y el Consejo actual terminará sus funciones 60 días después de esa misma fecha.
