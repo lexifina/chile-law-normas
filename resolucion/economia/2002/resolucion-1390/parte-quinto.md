@@ -1,0 +1,2 @@
+Quinto.- Para acceder al proceso de postulación, las entidades auditoras deben presentar y entregar los antecedentes requeridos, a más tardar el 4 de marzo de 2003, a las 12:00 hrs., en las oficinas de Partes de la Dirección Nacional de Pesca, ubicada en Av. Victoria 2832, Valparaíso, en la forma indicada en las bases.
+Sólo se recibirá a trámite de selección las solicitudes que acompañen todos los antecedentes y documentos requeridos en las Bases de Licitación.
