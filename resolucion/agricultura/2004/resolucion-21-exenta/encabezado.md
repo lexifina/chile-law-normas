@@ -1,0 +1,6 @@
+ESTABLECE CRITERIOS PARA LA DETERMINACION DE SUELOS DE ALTA PRIORIDAD AGRICOLA EN LAS AREAS DEFINIDAS COMO INTERES SILVOAGROPECUARIO EN EL PLAN REGULADOR METROPOLITANO DE SANTIAGO
+Núm. 21 exenta.- Santiago, 6 de febrero de 2004.- Visto: lo dispuesto en la letra a), del acápite A, del Art. 8.3.2.4 de la resolución N°20, de 1994, del Gobierno Regional Metropolitano de Santiago y sus modificaciones que aprobó el Plan Regulador Metropolitano de Santiago; en la resolución N°520, de 1996, de la Contraloría General de la República, y
+Considerando:
+Que por resolución N°107, de 2003, del Gobierno Regional Metropolitano de Santiago, se modificó el Plan Regulador Metropolitano de Santiago, con el propósito de permitir el establecimiento de Proyectos con Desarrollo Urbano Condicionado, en las áreas definidas como de Interés Silvoagropecuario.
+Que en el inciso tercero de la letra a), del acápite A, del nuevo Art. 8.3.2.4, incorporado por dicha resolución, se dispone que el Secretario Regional Ministerial de Agricultura de la Región Metropolitana, mediante resolución, deberá establecer los criterios para determinar los suelos de Alta Prioridad Agrícola de las áreas definidas en dicho instrumento de ordenamiento territorial como de Interés Silvoagropecuario,
+Resuelvo:
