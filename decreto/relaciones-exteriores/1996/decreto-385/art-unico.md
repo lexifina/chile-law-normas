@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile, el Reino de España y la Organización Internacional del Trabajo para la Realización de un Programa Multilateral de Cooperación Técnica, suscrito el 16 de noviembre de 1993; cúmplase y llévese a efecto como ley y publíquese en la forma establecida en la ley N° 18.158.
