@@ -1,0 +1,1 @@
+Fíjase, el 30 de abril de 2001, la entrada en vigencia en la Duodécima Región del D.S. N° 211/95, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes Reglamentario de los Servicios de Transporte Público Remunerado de Pasajeros, desde y hacia aeródromos y aeropuertos.
