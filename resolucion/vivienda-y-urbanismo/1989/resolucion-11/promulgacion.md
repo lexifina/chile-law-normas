@@ -1,0 +1,1 @@
+Tómese razón, anótese, comuníquese y publíquese.- Luis Gillmore Astorga, Secretario Regional Ministerial Vivienda y Urbanismo IV Región Coquimbo.- Clara Bonilla Maluenda, Ministro de Fe (S) SEREMI MINVU IV Región Coquimbo.
