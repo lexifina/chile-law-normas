@@ -1,0 +1,8 @@
+ASIGNA A SECRETARIAS REGIONALES MINISTERIALES DE EDUCACION QUE INDICA, VEHICULOS QUE SEÑALA Y DEROGA DECRETOS EXENTOS
+Núm. 873 exento.- Santiago, 15 de octubre de 2004.-
+Considerando:
+Que, las diversas autoridades del Ministerio de Educación, entre otras los funcionarios que se desempeñan en las Secretarías Regionales Ministeriales, desarrollan funciones de alta importancia funcionaria y de estrecha colaboración con la más alta autoridad de esta Secretaría de Estado;
+Que, el cumplimiento de sus múltiples tareas exige que dichas autoridades, en el ejercicio de las funciones inherentes a su cargo, que normalmente exceden la jornada diaria y semanal de trabajo, cuenten en forma permanente con un vehículo motorizado, permitiéndoles un desempeño eficiente y seguro, tanto para la respectiva autoridad y su conductor como para la integridad del vehículo.
+Que, la necesidad de contar con vehículo en forma permanente se justifica plenamente en la medida que una de sus funciones primordiales es visitar en su totalidad los establecimientos educacionales, centros educativos, artísticos, jardines infantiles, etc. ubicados en la región de su competencia; y,
+Visto: Lo dispuesto en el decreto ley Nº 799 de 1974; D.F.L. Nº 12-2345 de 1979; artículo 14º de la ley Nº 18.267; decreto supremo Nº 19 del Ministerio Secretaría General de la Presidencia, de 2002; decretos exentos de Educación Nºs. 213 y 268, ambos de 1996; artículo 2º del decreto exento de Educación Nº 474 de 25 de abril de 1997; Ord. Nº 469, de 24 de junio del 2004 de la Jefa del Departamento de Administración General; resolución Nº 520 de 1996, de la Contraloría General de la República y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
