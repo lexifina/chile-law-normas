@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTO A "CORPORACION OPERACION RALEIGH CHILE", DE SANTIAGO.
+Santiago, 13 de Julio de 1992.- Hoy se decretó lo que sigue:
+Núm. 881.- Vistos: estos antecedentes, lo dispuesto en el Decreto Supremo Nº110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de Marzo de 1979, y lo informado por el Sr. Intendente de la Región Metropolitana, por el Sr. Subsecretario del Interior, por el Sr. Subsecretario de Relaciones Exteriores y por el Consejo de Defensa del Estado, Considerando: Que forma parte del Directorio de la entidad una persona con rango diplomático de Embajador de su Majestad Británica en Chile, se le exime del trámite señalado en el artículo 8º inciso 1º del citado Decreto Supremo Nº110, de 1979,
+Decreto:
