@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Tratándose de la primera constitución de los comités regionales a que se refiere este reglamento, éstos deberán estar integrados a más tardar dentro de los cuarenta días siguientes a su publicación en el Diario Oficial.
