@@ -1,0 +1,1 @@
+Art. 2.° El Presidente de la República dictará los reglamentos necesarios para la ejecucion de esta lei, pudiendo fijar en ellos la forma en que debe pagarse el impuesto en los casos no determinados en ella.
