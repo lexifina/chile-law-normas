@@ -1,0 +1,1 @@
+Renuévase a contar desde el 25 de junio de 1988 y hasta que el Senado entre en funciones, la designación en el Consejo de Estado de don Eugenio Heiremans Despouy, en su calidad de persona representativa de la actividad empresarial en el Consejo de Estado, en conformidad a lo previsto en la disposición transitoria vigesimasexta de la Constitución Política de la República de Chile.
