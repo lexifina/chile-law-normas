@@ -1,0 +1,1 @@
+Artículo 3°- Lo dispuesto en el artículo 502 bis del Código Orgánico de Tribunales no afectará en modo alguno los derechos, incluso el de ascenso, de las personas que a la fecha de vigencia de la presente ley, se encuentren desempeñando tales funciones.
