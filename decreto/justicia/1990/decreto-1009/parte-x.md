@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Empleados Particulares Jubilados y Montepiados de Chillán", con domicilio en la provincia de Ñuble, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 01 de septiembre de 1989 y 27 de abril y 04 de julio de 1990, otorgadas ante el Notario Público de Chillán, don Manuel Martín Alamos.
