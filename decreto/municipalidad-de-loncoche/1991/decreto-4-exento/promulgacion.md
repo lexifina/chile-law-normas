@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República de Chile, transcríbase a Intendencia IX Región, unidades municipales y archívese.- Alejandro Quezada Bouey, Alcalde.- Ricardo Véjar Cortés, Secretario Municipal.
