@@ -1,0 +1,2 @@
+1.- Modifícase la Resolución Exenta No. 052 de fecha 07 de Noviembre de 1989 dictada por el Consejo Regional de Desarrollo de la Región del Maule, ya que por un error en ella se señala que al Alcalde Titular doña María Eugenia Hormazábal Carvajal, le asigna un grado 5, correspondiéndole realmente un grado 6° de la Escala Municipal.
+2.- Las demás consideraciones establecidas en la referida resolución se mantienen plenamente vigentes.
