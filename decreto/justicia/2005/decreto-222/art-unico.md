@@ -1,0 +1,1 @@
+Artículo único.- Modifíquese el artículo 6º transitorio del decreto supremo Nº 673 de 2004, del Ministerio de Justicia, que aprueba normas reglamentarias sobre matrimonio civil y registro de mediadores, reemplazando la palabra "marzo" en sus incisos primero y tercero por la palabra "octubre".
