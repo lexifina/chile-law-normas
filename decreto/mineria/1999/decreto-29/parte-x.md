@@ -1,0 +1,1 @@
+1.- Desígnase miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Comandante en Jefe de la Armada de Chile, al Capitán de Fragata don Julio Vergara Aimone, (Rut. Nº 7.848.769-0), por un período de tres años, a contar del 1 de abril de 1999.
