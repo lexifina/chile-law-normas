@@ -1,0 +1,2 @@
+Artículo único.- Autorízase, por gracia, a don Sergio Alberto del Campo Gana para que reintegre las imposiciones correspondientes a los períodos servidos entre el 1º de Abril y el 30 de Junio de 1967 y entre el 1º de Octubre de 1970 y el 30 de Junio de 1976.
+La Caja de Previsión de los Empleados Particulares procederá a recibir las imposiciones por dichos períodos, las que serán de cargo del interesado.
