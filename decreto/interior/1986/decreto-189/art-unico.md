@@ -1,0 +1,21 @@
+Artículo único.- Apruébanse los estatutos de los Clubes Deportivos que indica:
+- "Deportes Cadena", Unidad Vecinal N° a-13, comuna de Puente Alto, Expediente 6862, Región Metropolitana.
+- "Unión Bajos de Matte", Unidad Vecinal N° 15, comuna de Buin, Expediente 7090, Región Metropolitana.
+- "Julio Garrido Falcón", Unidad Vecinal N° 16, comuna de Buin, Expediente 7091, Región Metropolitana.
+- "Juventud Campanario", Unidad Vecinal N° 14, comuna de Conchalí, Expediente 7088, Región Metropolitana.
+- "Defensor Las Flores", Unidad Vecinal N° 11, comuna de La Granja, Expediente 7043, Región Metropolitana.
+- "Escudo de Chile", Unidad Vecinal N° 11, comuna de La Granja, Expediente 7087, Región Metropolitana.
+- "Peñarol de La Granja", Unidad Vecinal N° 12, comuna de La Granja, Expediente 7086, Región Metropolitana.
+- "Torres de Apoquindo", Unidad Vecinal N° C17, comuna de Las Condes, Expediente 7089, Región Metropolitana:
+- "Mario del Campo", Unidad Vecinal N° 9, comuna de Quinta Normal, Expediente 7041, Región Metropolitana.
+- "Luis de Cambiaire", Unidad Vecinal N° 34, comuna de Quinta Normal, Expediente 7042, Región Metropolitana.
+- "Lautaro", Unidad Vecinal N° 018, comuna de Vicuña, Expediente 7046, IV Región.
+- "Unión Rel mpago", Unidad Vecinal N° 30, comuna de Valparaíso, Expediente 7049, V Región.
+- "Malaquías Concha", Unidad Vecinal N° 19, comuna de Linares, Expediente 6866, VII Región.
+- "Andalién", Unidad Vecinal N° 6, comuna de Cauquenes, Expediente 6867, VII Región.
+- "Unión Periquillo", Unidad Vecinal N° 3, comuna de Hualqui, Expediente 7022, VIII Región.
+- "Escuela", Unidad Vecinal N° 2, comuna de Purén, Expediente 7048, IX Región.
+- "Escuela de Bío Bueno", Unidad Vecinal N° 1, comuna de Río Bueno, Expediente 7033, X Región.
+- "Eleuterio Ramírez", Unidad Vecinal N° 1, comuna de Maullín, Expediente 6864, X Región.
+- "Torito", Unidad Vecinal N° 3, comuna de Chaitén, Expediente 6865, X Región.
+Inscríbase en los registros correspondientes.
