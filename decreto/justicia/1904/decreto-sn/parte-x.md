@@ -1,0 +1,1 @@
+Apruébanse las reformas introducidas en los estatutos porque actualmente se rije la "Sociedad de Artesanos" de Ovalle, con declaración de que, en caso de disolución, los bienes de la corporación se distribuirán en la forma indicada en el artículo 561 del Código Civil.
