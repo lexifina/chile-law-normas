@@ -1,7 +1,5 @@
 Establécense para el año 2002 las siguientes
-normas sobre modificaciones presupuestarias, sin
-perjuicio de las limitaciones establecidas en el
-artículo 4º de la ley Nº 19.774 y de la autorización dispuesta en la glosa 09 del programa 03 de la Partida 50.
+normas sobre modificaciones presupuestarias, sin perjuicio de las limitaciones establecidas en el artículo 4º de la ley Nº 19.774 y de la autorización dispuesta en la glosa 09 del programa 03 de la Partida 50.
 I. PARTIDA 50 - TESORO PUBLICO
 1. Sólo por decreto del Ministerio de Hacienda, se efectuarán:
 1.1 Traspasos entre subtítulos e ítem de los programas 02, 03 y 04, del capítulo 01, y del 04 al 05 cuando su aplicación en ambos programas corresponda a un mismo organismo.
@@ -9,8 +7,7 @@ I. PARTIDA 50 - TESORO PUBLICO
 estimación de mayores rendimientos, incorporaciones no consideradas en el presupuesto inicial y/o por reducción de otros ingresos.
 1.3. Creación de nuevos subtítulos o ítem, por reducción de otros o con mayores ingresos.
 1.4 Traspasos internos, dentro de un mismo ítem, del programa 05.
-1.5 Incrementos, por estimación de mayores
-rendimientos o incorporaciones no consideradas en el presupuesto inicial, de ítem del subtítulo 80, del programa 05, para sustitución de ingresos por concepto de endeudamiento, o de gastos excedibles acorde con lo dispuesto en el inciso segundo del artículo 4º de la ley Nº 19.774.
+1.5 Incrementos, por estimación de mayores rendimientos o incorporaciones no consideradas en el presupuesto inicial, de ítem del subtítulo 80, del programa 05, para sustitución de ingresos por concepto de endeudamiento, o de gastos excedibles acorde con lo dispuesto en el inciso segundo del artículo 4º de la ley Nº 19.774.
 1.6 Traspasos desde ítem, del subtítulo 80, del programa 05 a subtítulos e ítem de los programas 02, 03 y 04.
 1.7 Incrementos de ítem del subtítulo 80 del programa 05 por reducciones de los ítem 50-01-03-25-33.104 y 50-01-03-33-87.003.
 1.8 Modificaciones del ítem 72 del subtítulo 07 del programa 01 con incrementos y reducciones de ítem de los programas 03, 04 y 05.
@@ -21,8 +18,7 @@ II. ORGANISMOS DEL SECTOR PUBLICO, excluidas las Municipalidades.
 2.1 Aplicación del artículo 21 del D.L. Nº 1.263, de 1975, por incrementos o reducciones en los presupuestos de los organismos del sector público, derivadas de modificaciones que se efectúen a los ítem del programa 05 de la Partida 50 Tesoro Público.
 2.2 Creación del subtítulo 90, o incrementos de éste, por reducción de otros subtítulos y/o ítem de gastos, por incorporaciones de disponibilidades del año anterior y/o de mayores ingresos.
 2.3 Incrementos o creaciones de subtítulos o ítem de gastos por reducción del subtítulo 90.
-2.4 Incorporaciones, en conformidad a lo dispuesto en el inciso segundo del artículo 18 del D.L.
-Nº 1.263, de 1975.
+2.4 Incorporaciones, en conformidad a lo dispuesto en el inciso segundo del artículo 18 del D.L. Nº 1.263, de 1975.
 2.5 Incrementos o reducciones en los presupuestos de los organismos del sector público derivados de otras modificaciones que se efectúen en los programas de la Partida 50 Tesoro Público.
 2.6 Incorporación de disponibilidades financieras reales al 1º de enero del año 2002 y su distribución presupuestaria o creaciones, cuando proceda. Con estos recursos se podrán crear programas especiales.
 2.7 Incrementos o reducciones del subtítulo 21, efectuándose los ajustes o traspasos presupuestarios.
@@ -31,7 +27,8 @@ Nº 1.263, de 1975.
 2.10 Creación de programas especiales, dentro de una misma partida o capítulo, con transferencia de recursos; incorporación de mayores ingresos y/o con reducciones de otro programa.
 2.11 Incrementos o reducciones de transferencias del ítem 25.32 o 33.86, según corresponda, aprobadas en la Ley de Presupuestos, con las modificaciones de ingresos y de gastos, que procedan, tanto en la entidad otorgante como en el organismo receptor.
 Las modificaciones a que se refieren las normas 2.1 al 2.11 precedentes, podrán incluir lo dispuesto en la norma 3.10 de este decreto, con excepción de las creaciones de asignaciones identificatorias de estudios y proyectos, de inversión.
-3. Por decretos del Ministerio de Hacienda, que deberá también suscribir el Ministro del ramo correspondiente, se efectuarán:
+3. Sólo por decreto del Ministerio de Hacienda, se
+efectuarán:
 a) TRASPASOS, en Gastos:
 3.1 De subtítulos a subtítulos, o a sus ítem cuando corresponda.
 3.2 Desde ítem de los diferentes subtítulos a otros subtítulos o a sus ítem, según corresponda. En todo caso no se podrán efectuar traspasos desde los ítem del subtítulo 50 cuando las disponibilidades provengan del Aporte Fiscal para el Servicio de la Deuda Pública.
@@ -48,6 +45,7 @@ b) OTRAS MODIFICACIONES:
 3.13 Modificaciones de la distribución del aporte fiscal libre entre los diferentes programas del mismo capítulo.
 No obstante, por aplicación de las normas señaladas en las letras a) y b) precedentes, el subtítulo 21 no podrá ser incrementado ni disminuido, debiendo éste regirse en materia de traspasos por la norma 2.7 de este decreto.
 Asimismo, las disposiciones a que se refieren las letras a) y b) tampoco se aplicarán al subtítulo 90 el cual se regirá por las normas 2.2 y 2.3 señaladas en el presente título.
+No obstante lo dispuesto precedentemente, los decretos que contengan creaciones de asignaciones identificatorias de estudios y proyectos de inversión, a que se refiere la norma 3.10, deberán ser suscritos, además, por el Ministro del ramo correspondiente.
 III. PROGRAMAS DE INVERSION REGIONAL DE LOS GOBIERNOS REGIONALES
 4. Por resolución del Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior, la que deberá ser visada por la Dirección de Presupuestos, y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
 4.1 Creaciones o supresiones, e incrementos o reducciones de asignaciones identificatorias de estudios del ítem 53 y de proyectos de inversión de los ítem 58, 59, 61 al 73, 79 y 81, de los Programas respectivos.
@@ -83,7 +81,10 @@ VI. SERVICIOS INCORPORADOS A LA GESTION MUNICIPAL
 8.1 Incrementos, reducciones y ajustes, de ingresos y gastos.
 VII. DETERMINASE que:
 a) Las normas del presente decreto que se refieren a los ítem comprenden, también, a las asignaciones en que están subdivididos o puedan subdividirse.
-b) Los decretos a que se refieren los Nºs. 1 y 2, de los Títulos I y II, respectivamente, sólo deberán ser firmados por el Ministro de Hacienda. En los casos que se incluyan materias no consideradas en dichos títulos deberán ser firmados además por el Ministro del ramo.
+b) Los decretos a que se refieren los Nºs. 1, 2 y 3,
+de los Títulos I y II, respectivamente, sólo
+deberán ser firmados por el Ministro de Hacienda.
+En los casos que se incluyan materias no consideradas en dichos títulos deberán ser firmados además por el Ministro del ramo.
 c) Los decretos Ministeriales, a que se refieren las disposiciones precedentes, serán firmados con la fórmula "Por Orden del Presidente de la República" y necesitarán la visación de la Dirección de Presupuestos.
 d) Los montos a que den lugar las modificaciones presupuestarias deberán incluirse con números enteros, en miles de $ y/o miles de US$, según corresponda.
 e) Las normas sobre traspasos a que se refiere el presente decreto podrán efectuarse, asimismo, por incrementos o reducciones presupuestarias.
