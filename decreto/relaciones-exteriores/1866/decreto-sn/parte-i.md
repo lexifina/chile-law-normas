@@ -1,0 +1,4 @@
+ARTÍCULO I.
+La línea de demarcacion de los límites entre Chile i Bolivia en el desierto de Atacama, será en adelante el paralelo 24 de latitud meridional desde el litoral del Pacífico hasta los límites orientales de Chile, de suerte que Chile por el sur i Bolivia por el norte tendrán la posesion i dominio de los territorios que se estienden hasta el mencionado paralelo 24, pudiendo ejercer en ellos todos los actos de jurisdiccion y soberanía correspondientes al señor del suelo.
+La fijacion exacta de la línea de demarcacion entre los dos paises se hará por una comision de personas idóneas i peritas, la mitad de cuyos miembros será nombrada por cada una de las Altas Partes contratantes.
+Fijada la línea divisoria, se marcará en el terreno por medio de señales visibles i permanentes, las cuales serán costeadas a prorrata por los Gobiernos de Chile i Bolivia.
