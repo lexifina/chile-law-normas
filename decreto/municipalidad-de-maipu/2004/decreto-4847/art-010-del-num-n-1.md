@@ -1,0 +1,1 @@
+Artículo 10: Los permisos otorgados son personales e intransferibles. Ellos serán otorgados por el Sr. Alcalde, conforme a las facultades contenidas en la Ley 18.695 Orgánica Constitucional de Municipalidades, y sus beneficiarios serán las personas que cumplan con los requisitos establecidos en el artículo siguiente.

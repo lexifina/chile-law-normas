@@ -1,0 +1,1 @@
+Artículo 19: El Departamento de Subsistencias llevará registro de los permisionarios de las Ferias de las Pulgas, el cual consignará los datos personales del beneficiario, ubicación autorizada y las observaciones y sanciones que le fueran cursadas en el ejercicio de su actividad.
