@@ -9,3 +9,4 @@ g) Indicar si los tripulantes bajaron a tierra con permiso o sin él, fecha y ho
 h) Indicar si las faltas que se pide sancionar constituyen incumplimiento a las estipulaciones del contrato;
 I) En general, incluir cualquier dato que pueda dar luz sobre los hechos que se mencionan, en forma que la nota del capitán al capitán de puerto constituya un parte sumario que pueda tomarse como base legal para administrar justicia;
 j) Cuando por alguna razón haya que desembarcar a un tripulante, junto con el parte, se acompañará su libreta de matrícula y demás antecedentes personales;
+Al tratarse de faltas de Oficiales o pasajeros, el Capitán de la Nave procederá en igual forma y según corresponda. En todo caso, acompañará el parte, información o investigación sumaria, según la naturaleza del hecho investigado, y los descargos por escrito de los afectados.
