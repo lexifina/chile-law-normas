@@ -1,0 +1,1 @@
+Núm. 276.- Santiago, 20 de Mayo de 1931.- Visto lo dispuesto en el artículo 7.o del decreto-ley número 191 de 15 del actual y en uso de las facultades que me confiere la ley número 4,945, de 6 de Febrero de 1931, Decreto:
