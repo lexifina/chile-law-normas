@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Asociación de Obreros Jubilados y Montepiadas Ilustre Municipalidad de Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso,
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 1.350, con fecha 19 de Noviembre de 1984, ante el Notario Público de Valparaíso, don Rafael L. Barahona Stahr.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974 y sus modificaciones.
