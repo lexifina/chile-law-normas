@@ -1,0 +1,1 @@
+Desígnase, a contar desde esta fecha, Subsecretario de Carabineros, en carácter de interino, al Teniente Coronel del Escalafón de Orden y Seguridad de Carabineros señor Hernández Cáceres, Ricardo, quien por razones de buen servicio, asumirá de inmediato sus funciones, sin esperar la total tramitación de este decreto.
