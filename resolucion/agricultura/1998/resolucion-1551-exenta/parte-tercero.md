@@ -1,0 +1,1 @@
+Artículo tercero: En el caso de los materiales de origen biológico no considerados en los artículos anteriores, deberá presentarse una Solicitud de Tránsito ante el Departamento de Protección Agrícola del Servicio, el cual establecerá las condiciones de tránsito mediante resolución fundada.
