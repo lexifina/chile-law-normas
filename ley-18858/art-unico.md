@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese el punto final (.) del inciso primero del artículo 1° del decreto ley N° 799, de 1974, por una coma (,) agregándose a continuación la frase "superiores al cincuenta por ciento.".
