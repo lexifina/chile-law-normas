@@ -1,0 +1,1 @@
+"Artículo único.- Concédese amnistía a don Carlos Germán Ossa Gamboa por el delito de malversación de caudales públicos por el que fuera condenado a las penas de sesenta y un días de suspensión del empleo y multa a beneficio fiscal, según sentencia de 14 de mayo de 1968 del Segundo Juzgado del Crimen de Antofagasta, recaída en la causa Nº 19.942 del referido Tribunal.".
