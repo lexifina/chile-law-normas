@@ -1,0 +1,1 @@
+Artículo 15º.- La Junta Ejecutiva podrá adoptar las medidas que estime convenientes relativas a la marcha y funcionamiento de la Cruz Roja Chilena, aun cuando no se encuentra facultada para ello, cuando la necesidad o urgencia del caso lo requiera, dando cuenta en la reunión más próxima al Comité Central.

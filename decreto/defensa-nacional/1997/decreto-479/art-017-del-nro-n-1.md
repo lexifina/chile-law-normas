@@ -1,0 +1,1 @@
+Artículo 17º.- Corresponde a los Vicepresidentes reemplazar al Presidente, en toda su gestión, cuando la situación lo requiera, por orden de precedencia y asesorarle en las materias que el Presidente determine. Uno de los Vicepresidentes debe ser obligatoriamente médico.

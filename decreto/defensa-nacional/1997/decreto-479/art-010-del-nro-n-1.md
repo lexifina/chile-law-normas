@@ -1,0 +1,3 @@
+Artículo 10º.- El Comité Central sesionará ordinariamente cada 3 (tres) meses debiendo el Presidente convocarlo para esos efectos y en forma extraordinaria cuando lo solicite el Presidente o la mayoría de los miembros del citado Comité.
+El quorum para sesionar será de la mayoría de sus integrantes, en primera citación, y con los que asistan para segunda citación. Los avisos a reuniones se entenderán hechos en primera y segunda citación, y deberán indicar: fecha, hora y lugar en que se realizará el primer llamado y la segunda citación.
+Los acuerdos del Comité Central se tomarán por mayoría de votos.
