@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Colegio Pumahue Temuco", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº3.737, con fecha 20 de noviembre de 2001 y la escritura pública de fecha 05 de septiembre de 2002, otorgados en la Notaría Pública de Temuco, de don Juan Antonio Loyola Opazo.
