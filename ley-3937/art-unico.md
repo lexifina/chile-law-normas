@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para intervenir hasta la suma de diez i seis mil pesos ($ 16,000) para atender al pago de pasajes i demas gastos que orijine el envío de Delegados al Congreso de Mutualidad i Prevision Social de Río Janeiro, designados por la Liga de Sociedades Obreras de Valparaiso, i tres más que designe el Congreso Social Obrero.
