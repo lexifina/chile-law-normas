@@ -1,0 +1,1 @@
+Delégase en el Jefe del Departamento de Catastro y Tasaciones, dependiente de la Subdirección de Avaluaciones, la facultad de certificar el avalúo de los bienes raíces, en documento adjunto al Aviso - Recibo de contribuciones que se utiliza para el pago del Impuesto Territorial.
