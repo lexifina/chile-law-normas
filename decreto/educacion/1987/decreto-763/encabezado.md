@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL DE EDUCACION 1987 A DON MARINO ALIRO PIZARRO PIZARRO
+Núm. 763.- Santiago, 10 de Septiembre de 1987.- Visto: Lo dispuesto en la letra b) del artículo 8 y el artículo 11, ambos del Decreto Ley N° 681, de 1974; los Decretos Leyes N° 2.396, de 1978, y N° 2.838, de 1979; las Leyes N° 18.541 y 18.580, de 1986; el Decreto Supremo N° 3.160, de 1979 del Ministerio de Educación Pública; las Resoluciones N° 600, de 1977, y 1.050, de 1980, ambas de la Contraloría General de la República; el acuerdo de la Sesión del 26 de agosto de 1987 del Jurado para otorgar el Premio Nacional de Educación 1987; y los artículos 32, N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
