@@ -1,6 +1,0 @@
-Por Resolución No. 1.666 de 06 de Noviembre de 1989 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Andrés José Luttecke Jurgens, R.U.T, No. 8.696.076-1, domiciliado en la ciudad de Puerto Montt, calle Dr. Martín No. 500, Población Modelo, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en Sector Piedra Azul, Comuna de Puerto Montt, X Región, en un área de 27.000 m2. Las coordenadas geográficas son las siguentes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1763 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice A Latitud 41°31'09,00"S Longitud 72°47'24,00"W
-Vértice B Latitud 41°31'14,00"S Longitud 72°47'14,00"W
-Vértice C Latitud 41°31'11,00"S Longitud 72°47'12.00"W
-Vértice D Latitud 41°31'06,00"S Longitud 72°47'21,00"W
-El alga será adquirida de centros de cultivo autorizados y/o de recolectores conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
