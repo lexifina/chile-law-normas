@@ -1,2 +1,0 @@
-Por resolución Nº 1.560, de 13 de noviembre de 1998, de esta Subsecretaría, modifícase la resolución Nº 1.032 de 1998, de esta Subsecretaría, que autorizó a JORGE ENRIQUE ROJO ACUÑA, para iniciar actividades pesqueras de transformación, en el sentido de agregar el siguiente numeral:
-''12.- Déjanse sin efecto las resoluciones Nº 944, de 1988, Nº 1.101, de 1991 y Nº 471, de 1996, de esta Subsecretaría, que autorizaron a Pesquera Vamar Limitada para operar la planta a que se refiere esta autorización, por renuncia de su titular.''.
