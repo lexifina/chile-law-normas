@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese el punto No. 2.3.4.6. del Capítulo II del Manual de Señalización de Tránsito, publicado junto al Decreto No. 20 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en el Diario Oficial de 12 de marzo de 1986, por el texto y señales que se indican en anexo al presente decreto.
