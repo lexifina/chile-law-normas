@@ -1,0 +1,1 @@
+Fíjanse en ochocientos (800) y diez mil (10.000), los números de mínimo y máximo, respectivamente, de habitantes que podran comprender las diversas unidades vecinales en que se divida el territorio de la comuna de San Joaquín, de la provincia de Santiago.
