@@ -1,0 +1,1 @@
+Artículo 5.- El Coordinador SITMA por Dirección será designado al interior de cada Dirección y tendrá la responsabilidad de desarrollar los productos cartográficos, usando los datos provenientes de cada departamento con la colaboración de los profesionales especialistas del laboratorio SIG del SITMA.
