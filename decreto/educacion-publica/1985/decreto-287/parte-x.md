@@ -1,0 +1,1 @@
+Por decreto No. 287, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica G-42, de Machalí, aprobado por decreto No. 8.324, de 1981, de Educación, que incide en la cláusula sexta, relativa al bien raíz.
