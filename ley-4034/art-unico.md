@@ -1,0 +1,1 @@
+Artículo único.- En los concursos a que citen los Tribunales de Justicia para proveer los cargos de secretarios, notarios, conservadores de bienes raices, archiveros, oficiales del registro civil y receptores de mayor cuantía, los abogados están exentos de rendir exámen de competencia.
