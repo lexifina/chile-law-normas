@@ -1,0 +1,6 @@
+# Decreto 292 de 1997, Ministerio de Minería: ESTABLECE REQUISITOS Y CONDICIONES DEL CONTRATO ESPECIAL DE OPERACION PARA LA EXPLORACION Y EXPLOTACION DE YACIMIENTOS QUE CONTENGAN SUSTANCIAS MINERALES METALICAS EXISTENTES EN AGUAS MARITIMAS SOMETIDAS A LA JURISDICCION NACIONAL QUE EL ESTADO DE CHILE SUSCRIBIRA CON MINERA MARES AUSTRALES S.A. AREA: ESTRECHO DE MAGALLANES, DUODECIMA REGION DE MAGALLANES Y DE LA ANTARTICA CHILENA.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=97176&idVersion=1998-03-07>
+- Date: 1998-03-07 (LeyChile (BCN), versión «Única» vigente desde el 7 de marzo de 1998 (1998-03-07); publicada en el Diario Oficial el 7 de marzo de 1998, promulgada el 3 de noviembre de 1997)
+- Text layer: html
+- Units: 19
