@@ -1,0 +1,1 @@
+Artículo 2.o- En el sector privado y hasta el 31 de Diciembre de 1974 se entenderá, en los contratos a plazo fijo no renovados, que el cumplimiento del término estipulado produce la terminación del mismo por causa ajena a la voluntad del trabajador.

@@ -1,0 +1,1 @@
+Artículo 3.o- Los subsidios de cesantía concedidos o devengados con anterioridad al 1.o de Agosto de 1974, continuarán tramitándose y pagándose en los mismos términos y condiciones que para su otorgamiento establecían las leyes vigentes a la sazón.
