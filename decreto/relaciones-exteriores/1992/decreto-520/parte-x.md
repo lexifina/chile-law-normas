@@ -1,0 +1,3 @@
+1.- Agrégase el siguiente número al Decreto No. 681 de 1979, modificado por Decreto No. 394 de 1990, ambos del Ministerio de Relaciones Exteriores que reglamentan el otorgamiento de la Asignación de Traslado de Menaje de casa y efectos personales a que alude el artículo 46 del Decreto con Fuerza de Ley No. 33 de 1979 sobre Estatuto del Personal de esta Secretaría de Estado.
+N° 3 Asimismo se conceder 1 metro cúbico adicional por cada quinquenio reconocido a los funcionarios destinados, siempre que ello no se exceda el máximo legal de 25 m3. Este volumen adicional no se suspender con ocasión del ascenso del funcionario beneficiado.
+2.- Los efectos del presente Decreto regirán a contar de esta fecha.
