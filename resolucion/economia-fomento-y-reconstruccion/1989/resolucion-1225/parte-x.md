@@ -1,7 +1,0 @@
-Por resolución No. 1.225, de 01 de Septiembre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Sociedad Productora de Algas Proalga S.A., R.U.T. No. 96.541.650-1, domiciliada en la ciudad de Puerto Montt, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso algas del género Gracilaria, ubicado en Estero Huito, Comuna de Calbuco, Provincia de Llanquihue, en la X Región, en un área de 301.600 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1305 y la Carta del Instituto Hidrográfico de la Armada No. 706:
-Vértice A Latitud 41° 42' 51,00" S Longitud 73° 09' 52,00" W
-Vértice B Latitud 41° 42' 51,00" S Longitud 73° 09' 33,00" W
-Vértice C Latitud 41° 43' 07,00" S Longitud 73° 09' 33,00" W
-Vértice D Latitud 41° 43' 07,00" S Longitud 73° 10' 05,00" W
-El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
-Se deroga la resolución No. 1.240, de 1988, de esta Subsecretaría, que autorizó a don Luis Gerardo Conejeros Abienzo, para desarrollar actividades pesqueras de cultivo en el establecimiento antes citado, por renuncia de su titular.
