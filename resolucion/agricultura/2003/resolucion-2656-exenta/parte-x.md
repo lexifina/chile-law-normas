@@ -1,0 +1,21 @@
+1. Autorízase el ingreso de cerezas (Prunus avium), provenientes de Estados Unidos de Norteamérica del Estado de California, y de aquellos condados aprobados anualmente por la autoridad fitosanitaria de Estados Unidos y autorizados por el SAG.
+2. Los condados aprobados deberán ser registrados, antes del inicio de cada temporada de exportación a Chile, y haber implementado el '' Plan Operacional para la Exportación de cerezas frescas (Prunus avium) desde el Estado de California '' .
+3. Para el ingreso al país las cerezas frescas (Prunus avium), producidas en el Estado de California de Estados Unidos de Norteamérica, deberán estar amparadas por un Certificado Fitosanitario Oficial del país de origen, en original, el cual deberá señalar el Condado de origen de la fruta y las siguientes declaraciones adicionales:
+a. El envío procede de un área oficialmente reconocida como libre de Ceratitis spp., Bactrocera spp., Dacus spp., Anastrepha spp. y Conotrachelus nenuphar.
+b. El envío procede de un área que es libre de Rhagoletis indifferens y R. fausta y que ha sido registrada de acuerdo a las especificaciones del Plan Operacional para la importación de frutos frescos de cerezas desde el Estado de California, entre el USDA/APHIS - SAG, el cual se considera parte de esta resolución.
+c. El envío se encuentra libre de Cydia packardii, Cydia prunivora y Anarsia lineatella.
+d. El envío ha sido sometido a un tratamiento fungicida de post cosecha contra Monilinia fructicola.
+4. El muestreo de las unidades de embalaje para la certificación fitosanitaria deberá ser realizado por inspectores del Departamento de Agricultura del Estado de California, sobre la base de una tabla hipergeométrica con un 95% de confianza, para detectar un nivel de infección de un 3%, y en el caso de detectar frutos sospechosos esta inspección deberá contemplar el corte y picado de ellos.
+5. Complementariamente cada partida de importación deberá cumplir con los siguientes requisitos fitosanitarios:
+a. La partida deberá encontrarse libre de suelo.
+b. Los envases deberán estar identificados con etiquetas en la cual se indique nombre o código del predio registrado, nombre de la empacadora en que fue procesada y de la ciudad o localidad de procedencia de la fruta.
+c. La partida deberá venir en envases y material de acomodación de primer uso, no permitiéndose el reenvase.
+d. El material de embalaje debe ser adecuado para acciones de tratamientos cuarentenarios de fumigación.
+e. La madera de los embalajes y los pallets deberá estar libre de corteza y de daños causados por insectos.
+f. En caso de transporte marítimo, los contenedores y las bodegas, cuando sean de uso exclusivo para transportar partidas de similar condición fitosanitaria, deberán venir selladas. Los números de los sellos deberán indicarse en el Certificado Fitosanitario.
+g. En caso de transporte aéreo, la partida deberá venir cubierta por plástico y debidamente empacada permitiendo la colocación segura del sello.
+6. El USDA/APHIS a través del Departamento de Agricultura del Estado de California, registrará anualmente las empacadoras aprobadas para exportar a Chile, información que deberá remitirse cada año al SAG, para ser autorizada mediante la emisión de una resolución.
+7. Los envíos de cerezas (Prunus avium), no pueden proceder de los condados de Siskiyou, Humboldt, Shasta y Trinity, ni de áreas reglamentadas o áreas en las cuales la autoridad fitosanitaria competente haya determinado que se encuentran bajo cuarentena por la presencia de Ceratitis spp, Bactrocera spp, Dacus spp, y Anastrepha spp, Conotrachelus nenuphar, Rhagoletis indifferens y R. fausta.
+8. El USDA/APHIS deberá comunicar al SAG la presencia en el Estado de California de cualquier brote de las plagas mencionadas en el punto precedente y el establecimiento de áreas reglamentadas o áreas bajo cuarentena, en un período no superior a las 96 horas de sucedido el evento.
+9. Al arribo al país las partidas serán inspeccionadas por los profesionales del Servicio Agrícola y Ganadero destacados en el puerto de ingreso, quienes verificarán el cumplimiento de los requisitos y condiciones fitosanitarias, y con la documentación adjunta, resolverán su internación.
+10. Esta resolución entrará en vigencia después de su publicación en el Diario Oficial.
