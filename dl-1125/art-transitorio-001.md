@@ -1,0 +1,1 @@
+Artículo 1°- Las modificaciones de los artículos 42 y 133 de la ley N° 16.640, dispuestas en virtud del presente decreto ley, regirán a contar del 28 de Julio de 1967, respecto de aquellas expropiaciones cuyas tasaciones no hubieren sido aceptadas por el propietario del predio expropiado o determinadas por sentencia judicial.
