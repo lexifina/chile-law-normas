@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Nacional de Ex - Servidores de las Aduanas de Chile", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de junio de 1988 y 31 de mayo y 23 de agosto de 1989, otorgadas ante los Notarios Públicos de Viña del Mar, doña Rosa Berríos Chamorro, suplente de don Gilberto Harris Dazarola, la primera y ante este último, las restantes.
