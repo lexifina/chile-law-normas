@@ -1,5 +1,0 @@
-Por Decreto Exento N° 293 de fecha 11 de Junio de 1993 del Ministerio de Educación, se modificó el plan y programas de estudio de la Carrera Administración de Empresas del Instituto Profesional "ITESA", inscrito en el Registro de Institutos Profesionales bajo el N° 47 del año 1990, según consta de Certificado N° 29 de fecha 28 de Abril de 1993, extendido por el Consejo Superior de Educación, en virtud de lo cual la carrera otorgará los siguientes títulos profesionales:
-- Ingeniero de Ejecución en Administración de Empresas mención Finanzas.
-- Ingeniero de Ejecución en Administración de Empresas mención Recursos Humanos.
-- Ingeniero de Ejecución en Administración de Empresas mención Procesos y Sistemas Tecnológicos.
-La modificación del plan y programas de estudio y títulos profesionales indicados se entienden referidos a la sede de dicho Instituto Profesional en la ciudad de Santiago y regirá a partir de la total tramitación del presente decreto, correspondiendo al Consejo Superior de Educación la verificación progresiva de su desarrollo.
