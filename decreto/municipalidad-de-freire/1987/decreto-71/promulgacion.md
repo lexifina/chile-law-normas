@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia IX Región, Gobernación Provincial de Cautín, publíquese en el Diario Oficial de la República, transcríbase a los departamentos municipales y archívese.- Alejandro Vergara Arjona, Alcalde.- Elías Yanine Kazaz, Secretario Municipal.
