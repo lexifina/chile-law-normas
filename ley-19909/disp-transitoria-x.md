@@ -1,0 +1,1 @@
+Artículo transitorio.- La presente ley entrará en vigencia en la fecha de publicación en el Diario Oficial del primero de los reglamentos que se dicte en virtud del nuevo texto del artículo 7º del decreto ley Nº 1.298, de 1975, que contempla el Nº 4 del artículo único.".
