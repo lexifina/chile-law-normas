@@ -1,0 +1,2 @@
+Reemplácese en resuelvo 8º de la resolución exenta Nº 207/99 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, según a continuación se indica:
+''La demora o no entrega del uniforme por parte del empresario en las fechas antes señaladas, será causal de inicio de proceso administrativo de sanción por incumplimiento de las Bases de Licitación, según lo dispuesto en el punto 3.15.2 letra a) de las Bases de Licitación''.
