@@ -1,0 +1,1 @@
+ARTICULO 4.o- El personal que, a la fecha de esta ley, se encuentre desempeñando algunos de los cargos que pasen a formar parte de la planta de los Tribunales de Justicia en virtud del artículo 7.o, continuará sirviéndolo sin necesidad de nueva designación.
