@@ -1,0 +1,3 @@
+Reemplázase por la siguiente la letra f-1 del
+artículo 21 del decreto Nº 259, de 5 de Mayo de 1937, del Ministerio de Salubridad, Previsión y Asistencia Social, que aprobó el reglamento de la ley 6,037, que creó la Caja de Previsión de la Marina Mercante Nacional:
+"f-1). El medio por ciento se cobrará sobre el valor del flete bruto de la carga que naves chilenas o extranjeras embarquen o desembarquen en puertos chilenos, y cuyo valor están obligados a anotar en los conocimientos. El flete sujeto a la contribución será el que efectivamente perciban en Chile o en el lugar de su destino, si fuere flete por pagar, o bien el que perciban en el lugar de origen del flete si fuere mercadería embarcada en el extranjero. Las mismas reglas se aplicarán a los pasajes".
