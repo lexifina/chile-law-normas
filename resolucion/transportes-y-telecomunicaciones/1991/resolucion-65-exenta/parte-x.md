@@ -1,0 +1,1 @@
+1. Solicítese a la Casa de Moneda de Chile un segundo aumento de tirada, de 5.000.000 de ejemplares del sello "Balsa Río Palena de $ 45" de la serie "Transportes Típicos", cuyas características han sido señaladas en la Resolución Exenta No. 535, de 1989.
