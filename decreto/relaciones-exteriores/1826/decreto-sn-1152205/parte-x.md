@@ -1,0 +1,3 @@
+1.° Todo comerciante, artesano u otro extranjero, sea de la clase que fuere, no siendo reconocido como ciudadano chileno, no podrá ser comprendido en el rateo de cantidades que se exijan a los hijos del pais, por via de empréstitos o donativos forzosos, con arreglo al derecho público.
+2.° En conformidad al artículo anterior se exime al artesano Teodoro Prunier del pago de los cien pesos que se le impusieron en el rateo de los cincuenta mil que, con arreglo a la resolucion del Congreso nacional, se mandaron levantar por via de empréstito forzoso.
+3.° El Ministro de Relaciones Exteriores queda encargado del cumplimiento de este decreto comuníquese a quienes corresponda e imprimase.
