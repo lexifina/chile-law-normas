@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro Riojano V Región'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de agosto de 1998, 15 de julio y 15 de noviembre de 1999, todas otorgadas en la Notaría Pública de Valparaíso de don Luis Enrique Fischer Yávar.
