@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de ochocientos mil pesos ($ 800,000) al ítem 12,945 de la partida 493 del presupuesto vijente del Ministerio de Marina, para la adquisicion de artículos navales destinados al consumo de los buques, arsenales i demas departamentos de la Armada.
