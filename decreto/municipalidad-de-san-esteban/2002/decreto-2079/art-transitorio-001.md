@@ -1,0 +1,1 @@
+Artículo 1º No obstante lo estipulado en el artículo 18 y 19 de la presente ordenanza, existirá un período especial de postulaciones a las exenciones o rebajas otorgadas, por única vez, el cual corresponderá al período de tiempo comprendido entre el 1 de enero de 2003 al 15 de febrero de 2003, manteniéndose los requisitos solicitados en los art. 18 y 19.
