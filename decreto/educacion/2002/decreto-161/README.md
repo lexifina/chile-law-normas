@@ -1,0 +1,6 @@
+# Decreto 161 de 2002, Ministerio de Educación: NOMBRA A DON LUIS RIVEROS CORNEJO COMO RECTOR DE LA UNIVERSIDAD DE CHILE
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=200907&idVersion=2002-07-31>
+- Date: 2002-07-31 (LeyChile (BCN), versión «Única» vigente desde el 31 de julio de 2002 (2002-07-31); publicada en el Diario Oficial el 31 de julio de 2002, promulgada el 20 de junio de 2002)
+- Text layer: html
+- Units: 3
