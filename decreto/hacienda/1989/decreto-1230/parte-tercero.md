@@ -523,3 +523,21 @@ Bahía Catalina de operaciones aduaneras.
 52°20' S operaciones de
 68°25' W importación de
 graneles gaseosos
+25. Muelle Capitán Permanente Paso de personas y
+operaciones
+Juan Guillermos de ingreso de
+Mercancías
+(Asmar-Magallanes) amparadas por
+reexpedición,
+ingreso de mercancías
+nacionales o
+nacionalizadas,
+ingreso de
+mercancías
+provenientes de zona
+franca,
+rancho de naves y
+salida de
+mercancías
+pertenecientes a los
+recintos de Asmar.
