@@ -1,1 +1,0 @@
-Artículo transitorio. Durante el período de tres años a contar desde la fecha de la promulgación de la ley Nº 5,092, la Empresa de los Ferrocarriles del Estado rebajará a la categoría inmediatamente inferior de la tarifa vigente para el transporte de envases desarmados de madera, a que se refiere esta ley.
