@@ -1,0 +1,3 @@
+1. Modifícase la concesión de Servicio Público de Repetidora Comunitaria del tipo Multi-RTA, otorgada mediante decreto supremo Nº 285 de 1994, del Ministerio de Transportes y Telecomunicaciones, a la empresa Multitek S.A., RUT Nº 78.027.100-0, en el sentido que su nuevo titular es la empresa Multikom S.A., RUT Nº 78.456.640-4, ambos con domicilio, para estos efectos, en Av. Eliodoro Yáñez Nº 1634, comuna de Providencia, Región Metropolitana.
+2. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+3. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
