@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, para todos los efectos legales, incluso los beneficios consultados en el artículo 56.o de la ley N.o 10.343, en la hoja de servicios de don Eligio Cárdenas Bárcena, 1 año y 9 meses que le fueron reconocidos para su retiro por aplicación de la ley N.o 6.934.
+El gasto que demande esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
