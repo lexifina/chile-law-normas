@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Juan Wacquez Mourfin" a la Escuela Básica F No. 280, ubicada en Cuesta Colorada No. 1600 Cerro Ramaditas, de la comuna de Valparaíso, provincia de Valparaíso, V Región de Valparaíso.
