@@ -1,0 +1,3 @@
+1- Prohíbese en las Regiones XI y XII, la aplicación de productos de acción tireostática, estrogénica, androgénica y gestágena, en ovinos de exportación a los paises que así lo exijan
+2.- La División de Protección Pecuaria del Servicio Agrícola y Ganadero, establecerá el sistema que permita el control de lo antes dispuesto.
+3.- Las Direcciones Regionales que corresponde de este Servicio, fiscalizarán el cumplimiento de estas normas, pudiendo suspender, mediante resolución fundada y por el periodo que proceda, la exportación de los productos cárneos ovinos provenientes de planteles que hayan incurrido en infracción a lo señalado en la presente resolución.
