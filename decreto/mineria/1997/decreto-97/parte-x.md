@@ -1,0 +1,1 @@
+1. Prorrógase a contar del 29 de abril de 1997 la designación como Directores de libre elección de S.E. el Presidente de la República, en el Directorio de la Empresa Nacional de Minería, de los señores Jaime Varela Chadwick, Rut. Nº 1.584.995-2, y Raúl Alvarez Cortés, Rut. Nº 9.292.835-7, por un período legal de 3 años.
