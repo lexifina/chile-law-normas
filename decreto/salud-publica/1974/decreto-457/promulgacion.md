@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Jefe del Estado.- Agustín Toro Dávila, General de Brigada, Ministro de Salud subrogante.- Jorge Cauas Lama, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Angel Guzmán Véliz, Comandante de Grupo (S), Subsecretario de Salud Pública.
