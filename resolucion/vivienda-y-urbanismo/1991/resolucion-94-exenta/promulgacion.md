@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial y en el periódico de circulación nacional o regional y archívese.- Joaquín Curtze Sancho, Secretario Regional Ministerial Vivienda y Urbanismo, Región de Magallanes de la Antártica Chilena.
