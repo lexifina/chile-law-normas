@@ -1,0 +1,1 @@
+Artículo 17º: Para hacer efecto el retiro de vehículos, a los que se refiere la presente ordenanza, la Municipalidad podrá contratar los servicios de grúas con terceros, los cuales actuarán sólo a petición expresa de un inspector municipal.

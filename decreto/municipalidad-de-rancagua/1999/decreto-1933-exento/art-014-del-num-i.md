@@ -1,0 +1,1 @@
+Artículo 14º: Antes de verificar la subasta pública, el infractor podrá recobrar su vehículo pagando los gastos que se hayan incurrido a quien corresponda, por concepto de traslado, bodegaje, publicación y cualquier otro.
