@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, al sarjento primero de Ejército, don Francisco Pérez, el abono del tiempo que ha servido en las oficinas militares, para los efectos que señala el título XIV de la Ordenanza Jeneral del Ejército, i la lei de 1.º de octubre de 1859, sobre premios de constancia."
