@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el ex teniente coronel graduado de Ejército don Manuel Romero Hodges concédese a sus hermanas doña Josefa, doña Margarita, doña Cármen i doña Zoila Rosa Romero una pension equivalente al montepío de sarjento mayor, la que disfrutarán con arreglo a la lei de montepío militar.
