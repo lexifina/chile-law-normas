@@ -1,0 +1,4 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de la Vivienda y Urbanismo y Obras Públicas y Transportes
+Cursa con alcance resolución No. 31, de 1986, del Ministerio de Transportes y Telecomunicaciones
+No. 10.908.- Santiago, 09 de Mayo de 1986.- Esta Contraloría General ha dado curso al documento del rubro, que aprueba el Gabinete Técnico y autoriza a la Municipalidad de Macul para otorgar licencias de conductor, por estimar que se ajusta a derecho. No obstante, debe hacer presente que los decretos que nombran al médico y psicólogo que efectuarán los exámenes correspondientes, deben cumplir a la brevedad con el trámite de registro ante este Organismo de Control.- Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Transportes y Telecomunicaciones, Presente
