@@ -1,0 +1,1 @@
+Artículo 2°: Los afiliados que estuvieren disfrutando de algún tipo de préstamos con saldos pendientes al entrar en vigencia el presente Reglamento, conservarán los plazos y condiciones que se les haya fijado inicialmente, o podrán repactar con las nuevas condiciones, si lo desean.
