@@ -1,0 +1,2 @@
+1.- Declárase Oficial la XXIX Feria Internacional Agrícola, Industrial, Minera y Artesanal de Los Andes, Filan' 2003, de la Quinta Región, organizada por la Asociación Gremial de Comerciantes e Industriales de Los Andes, que tendrá lugar en la ciudad de Los Andes entre los días 11 al 20 de abril de 2003, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
