@@ -1,0 +1,2 @@
+1.- Suprímese, a contar del día 1º de marzo de 2002, la Suboficina de Registro Civil e Identificación de La Huerta del Mataquito, situada en la comuna de Hualañé, provincia de Curicó, VII Región del Maule.
+2.- En consecuencia, a contar de esta fecha la Oficina de Hualañé tendrá jurisdicción sobre todo el territorio de la circunscripción del mismo nombre, determinado en el número 6 de la letra A, del artículo 7º del DFL Nº 3-18.715 del Ministerio del Interior, de fecha 9 de junio de 1989, publicado en el Diario Oficial del día 5 de diciembre del mismo año.
