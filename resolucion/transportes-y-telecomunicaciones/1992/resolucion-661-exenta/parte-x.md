@@ -1,0 +1,1 @@
+El horario de aplicación de la Restricción Vehicular a que alude la resolución exenta No.231, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana publicada en el D.O de 25 de Marzo de 1992, para los días 10 y 17 de Septiembre de 1992, será hasta las 17:00 hrs.
