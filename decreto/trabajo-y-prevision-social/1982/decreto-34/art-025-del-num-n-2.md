@@ -1,0 +1,1 @@
+Artículo 25º.- El Servicio de Bienestar podrá otorgar beneficios médicos a sus afiliados por las causales o conceptos enunciados en los artículos siguientes. Los montos señalados serán los máximos y se concederán en la medida que sus disponibilidades presupuestarias se lo permitan.

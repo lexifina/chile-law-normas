@@ -1,0 +1,1 @@
+Artículo 8º.- El Director General de Deportes y Recreación podrá delegar sus funciones como Presidente de la Junta Directiva, en cualquier Jefe de Departamento de la Dirección General de Deportes y Recreación. En caso de ausencia o impedimento de los mismos serán subrogados por el Jefe del Departamento que el primero designe.

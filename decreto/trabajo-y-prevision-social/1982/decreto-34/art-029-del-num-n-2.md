@@ -1,0 +1,1 @@
+Artículo 29º.- El Servicio concederá al afiliado una bonificación del 50% del valor total y hasta un 25% a los demás beneficiarios por la compra de lentes de contacto cuando su uso sea imprescindible, por órden médica y sólo por una vez al año.

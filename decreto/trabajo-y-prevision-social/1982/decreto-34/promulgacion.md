@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Miguel Kast Rist, Ministro del Trabajo y Previsión Social.- Washington Carrasco Fernández, Teniente General, Ministro de Defensa Nacional.
+Lo que transcribo a U. para su conocimiento.- Saluda a U., Alfonso Serrano Spoerer, Subsecretario de Previsión Social.
