@@ -1,0 +1,6 @@
+FACULTA AL PRESIDENTE DE LA REPUBLICA A DICTAR UN
+ESTATUTO DEL PERSONAL DE LAS FUERZAS ARMADAS; MODIFICAR
+LAS LEYES DE PLANTAS DE ESTAS INSTITUCIONES, Y EFECTUAR
+ENCASILLAMIENTOS DE PERSONAL
+Tengo a honra comunicar a V.E., que el Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+P r o y e c t o d e L e y:
