@@ -1,0 +1,3 @@
+Artículo único: Concédese permiso al señor Pedro Domingo Hormazábal Pastén, industrial minero, Rol Unico Tributario N° 3.734.816-3, domiciliado en la ciudad de Iquique, calle Isabel Bongard N° 2819, para ejecutar labores mineras de extracción de guano rojo fósil en la covadera "Palo de Buque", cubierta por las pertenencias mineras denominadas "Walter 1 al 5", ubicadas a 15 Kms. al sur de la ciudad de Iquique, Comuna de Iquique, I Región de Tarapacá.
+El área que encierran dichas pertenencias tiene una superficie de 50 hectáreas y sus coordenadas U.T.M. son:
+7.746.750 metros Norte, y 377.100 metros Este.
