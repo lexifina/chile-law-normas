@@ -1,0 +1,1 @@
+Acéptase la renuncia no voluntaria presentada, por don José Angel Avila Acevedo (RUN. 3.469.177-0), al cargo de Secretario Regional Ministerial de Bienes Nacionales de la Región Metropolitana de Santiago, Grado 4° EUR., de la Planta de Directivos de esta Repartición, a contar del 24 de marzo de 1992.
