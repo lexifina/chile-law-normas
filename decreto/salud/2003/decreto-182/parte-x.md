@@ -1,0 +1,1 @@
+Modifícase el decreto supremo Nº 100 de 30 de abril de 2003, que designa como Director del Servicio de Salud Atacama a D. Sonia Leonor Ibaceta Lorca, en el sentido de dejar establecido que el número de RUN de la funcionaria en referencia, es el 7.001.753-9 y no como el que se menciona en el decreto antes indicado.
