@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República, transcríbase a Intendencia Región del Bío Bío, dése copia al Juzgado Policía Local, 4ta. Comisaría Carabineros y Departamentos Municipales.- Fermín Fierro Luengo, Alcalde.- Aldo E. Sanhueza Aguayo, Secretario Municipal.
