@@ -1,0 +1,1 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación Oficial de Reglamentos de la Contraloría General de la República.- Germán García Arriagada, Teniente Coronel, Ministro de Obras Públicas, Subrogante.- Jorge Larroulet Vignau, Director Nacional SENDOS.
