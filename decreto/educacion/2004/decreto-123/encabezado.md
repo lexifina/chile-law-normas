@@ -1,0 +1,10 @@
+ESTABLECE CRITERIOS, CONDICIONES Y PROCEDIMIENTO DE SELECCION RESPECTO LOS PROGRAMAS REGIONALES DE INVESTIGACION CIENTIFICA Y TECNOLOGICA, AÑO 2004
+Núm. 123.- Santiago, 6 de mayo de 2004.- Visto: El artículo 35 de la Constitución Política de la República de Chile; artículo 6º de la ley Nº16.746; decreto supremo de Educación Nº491 de 1971; el ítem 09.08.01.25.33.166, Glosa 09 y 168 Glosa 10 de la ley Nº19.915 de Presupuestos del Sector Público y la resolución N°520 de 1996 de Contraloría General de la República, y
+Considerando:
+La existencia de los Programas Regionales de Investigación Científica y Tecnológica, en adelante Programas Regionales, que tienen como objetivo fundamental corregir las desigualdades existentes en el nivel de desarrollo científico y tecnológico regional y se espera expandir y descentralizar, desde una perspectiva geográfica e institucional, la distribución de los recursos humanos, financieros y materiales para la Investigación y Desarrollo;
+El apoyo a la conducción superior de los Programas Regionales y la selección de los proyectos que financia dicho fondo, institucionalizado en Conicyt mediante un Jurado Colegiado Especial integrado por personalidades de trayectoria y excelencia académica, experiencia en actividades de Investigación y Desarrollo tanto en el ámbito académico como empresarial y regional;
+La asignación de recursos a los Programas en todas las disciplinas a los cuales optan instituciones regionales, que cuenten con el auspicio del Gobierno Regional correspondiente, en condiciones de igualdad de oportunidades;
+El decreto (Hda.) Nº 408 del 2003, mediante el cual se autorizó al Ministerio de Hacienda la contratación de un préstamo con el Banco Internacional de Reconstrucción y Fomento (BIRF);
+El objeto que tiene el préstamo antes mencionado, en orden al financiamiento parcial del denominado "Proyecto de Ciencia para la Economía del Conocimiento", y
+La calidad de órgano ejecutor del Proyecto precedentemente citado que tiene Conicyt, de acuerdo al artículo 3º del decreto (Hda.) Nº408 del 2003.
+Decreto:
