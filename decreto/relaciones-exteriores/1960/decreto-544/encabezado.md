@@ -1,0 +1,4 @@
+PROMULGA EL ESTATUTO DEL ORGANISMO INTERNACIONAL DE ENERGIA ATOMICA
+Núm. 544.- Santiago, 24 de septiembre de 1960. -
+JORGE ALESSANDRI RODRIGUEZ,
+Presidente de la República, de Chile.
