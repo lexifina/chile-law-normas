@@ -1,0 +1,3 @@
+AUTORIZA A LA ENTIDAD DENOMINADA "COOPERACION TECNICA SUECA UBV", PARA DESARROLLAR ACTIVIDADES EN EL PAIS
+Santiago, 14 de Febrero de 1992.- Hoy se decretó lo que sigue:
+Núm. 246.- Vistos: Estos antecedentes, lo dispuesto en el artículo 32, N° 8 de la Constitución Política de la República; en el decreto supremo de Justicia N° 924, de 1981; en el artículo 34 del decreto reglamentario N° 110, publicado en el Diario Oficial de 20 de marzo de 1979 y lo informado por el Sr. intendente de la Región Metropolitana, por el Sr. Subsecretario de Relaciones Exteriores y por el Consejo de Defensa del Estado, Decreto:
