@@ -1,0 +1,2 @@
+Artículo 5º. La no observancia de las normas de la presente Ordenanza, será sancionada de acuerdo a lo previsto en los artículos 20 al 26 de la Ley General de Urbanismo y Construcciones.
+Refiérase para efectos de la aplicación de la presente Ordenanza Local a las definiciones y normas generales establecidas en los artículos 7, 8, 9, 10, 11, 12, 13, 14, 15 y 16 de la Ordenanza Local vigente del Plan Regulador Comunal de Puyehue.

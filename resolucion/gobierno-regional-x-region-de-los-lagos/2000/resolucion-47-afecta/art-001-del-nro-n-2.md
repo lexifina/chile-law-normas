@@ -1,0 +1,1 @@
+Artículo 1º. La presente Ordenanza es complementaria en todos sus aspectos de la Ordenanza Local del Plan Regulador Comunal de Puyehue aprobado por resolución Nº15 del 31 de diciembre de 1992 del Secretario Regional Ministerial de Vivienda y Urbanismo X Región, publicado en el Diario Oficial del 28 de enero de 1993.
