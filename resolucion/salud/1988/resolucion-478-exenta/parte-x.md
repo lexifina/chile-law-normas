@@ -1,11 +1,5 @@
-1°.- Toda serología que señale un resultado
-positivo para anticuerpos de virus de la
-inmunodeficiencia humana (VIH) deberá ser sometida
-obligatoriamente a un examen confirmatorio en el
-Instituto de Salud Pública, y, en caso que este
-Organismo ratifique su resultado, se procederá a
-efectuar la notificación correspondiente al Servicio de
-Salud competente, de acuerdo a lo establecido en el
-artículo 4° del decreto supremo No. 466 de 1987, de este Ministerio.
-2°.- La disposición precedente es de obligatorio cumplimiento para todos los laboratorios del país, tanto los pertenecientes al Sistema Nacional de Servicios de Salud o a otras instituciones públicas como los del sector privado. El examen confirmatorio será gratuito.
-3°.- El procedimiento de toma y envío de muestra de sangre al Instituto de Salud Pública, deberá realizarse de acuerdo a las normas técnicas de bioseguridad, las que se encuentran descritas en las Normas Técnicas y Administrativas para el Control y Manejo del Síndrome de Inmunodeficiencia Adquirida (Resolución Exenta No. 759 de 11 de agosto de 1987 del Ministerio de Salud).
+1.- Toda serología que señale un resultado positivo para anticuerpos contra el virus de la inmuno deficiencia humana (VIH) deberá ser sometida a un nuevo examen en duplicado, utilizando el mismo test de tamizaje.
+2.- En caso de obtener un resultado positivo en dos de los exámenes a que se refiere el punto anterior, deberá requerirse al Instituto de Salud Pública de Chile un examen confirmatorio.
+3.- Si el Instituto de Salud Pública de Chile ratifica el resultado positivo, el establecimiento requirente procederá a tomar una segunda muestra de sangre para realizar un nuevo examen con el mismo test de tamizaje originalmente efectuado. Sólo si este nuevo examen resultare positivo, se practicará la notificación obligatoria prevista en el artículo 4° del decreto supremo N° 466, de 1987, del Ministerio de Salud, y se procederá a informar al paciente, por intermedio de personal debidamente entrenado en consejería.
+Las normas contenidas en los numerandos anteriores, serán obligatorias para todas las instituciones de salud, sean ellas públicas o privadas.
+4.- El examen confirmatorio en el Instituto de Salud Pública de Chile será gratuito. El procedimiento toma de muestra y envío de la sangre a ese Instituto se realizará de acuerdo a las Normas Técnicas y Administrativas para el control y manejo del Síndrome de Imunodeficiencia Adquirida (SIDA), aprobado por la resolución exenta N° 759, de 11 de agosto de 1987, del Ministerio de Salud, publicada en el Diario Oficial de 29 de agosto de 1987.
