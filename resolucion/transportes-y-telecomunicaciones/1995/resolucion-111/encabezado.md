@@ -1,0 +1,4 @@
+PROHIBE CIRCULACION DE VEHICULOS MOTORIZADOS EN LOS DIAS VIERNES 28 Y SABADO 29 DE ABRIL Y 1° DE MAYO DE 1995, POR LA RUTA 68, EN LOS HORARIOS Y SENTIDOS QUE INDICA
+Núm. 111 exenta.- Santiago, 25 de Abril de 1995.- Visto: La Ley N° 18.059, Ley N° 18.290 artículo N° 118 y la Resolución N° 59/85 del Ministerio de Transportes y Telecomunicaciones; y
+Considerando: El Oficio N° 35/95 de la Oficina de Coordinación de Carabineros de Chile ante el Ministerio de Transportes y Telecomunicaciones, y el Fax N° 191/B/225/95 del Ministerio de Obras Públicas, Dirección General de Obras Públicas, Dirección de Vialidad, Subdirección de Mantenimiento, en los cuales se solicita autorización para suspender parcialmente el tránsito de vehículos motorizados por la Ruta 68, con motivo del masivo desplazamiento que se producirá a causa del fin de semana que tendrá lugar entre el día 29 de abril y el día 1 de mayo de 1995, a fin de dar mayor seguridad a los usuarios.
+R e s u e l v o:
