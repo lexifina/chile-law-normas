@@ -2,13 +2,15 @@
 Sin embargo, los buses y taxibuses de modelo 1974 o posterior que por causas ajenas a la voluntad de sus propietarios no hayan realizado su revisión técnica de reglamento en las plantas y período señalados primeramente, podrán requerirla siempre que acrediten documentalmente esas circunstancias ante el Ministerio de Transportes y Telecomunicaciones.
 2.- Los buses y taxibuses destinados al servicio de transporte público remunerado de pasajeros cuyo año de modelo sea 1973 o anteriores no podrán utilizarse para realizar ese tipo de servicio en todo el país, a contar de las fechas que se indican a continuación según las jurisdicciones territoriales que se señalan:
 a) En la provincia de Santiago y comunas de San Bernardo y Puente Alto, entendiéndose que lo son los que aprobaron su revisión técnica de reglamento en las plantas revisoras autorizadas en esa jurisdicción territorial entre el 01 de Enero y el 30 de Junio de 1990, después de 10 días contados desde la fecha de vigencia de esta resolución.
-b) En el resto del país, de acuerdo al siguiente programa:
-Año de Modelo Fecha de Retiro
-1965 o anteriores 01 de Enero de 1992
-1970 o anteriores 01 de Enero de 1993
-1973 o anteriores 01 de Enero de 1994
+b) En el resto del país de acuerdo al siguiente programa:
+Año de Modelo Fecha de retiro
+1965 o anteriores Desde el 1º de Abril de 1992
+1966 - 1967 Desde el 1° de Enero de 1993
+1968 - 1969 Desde el 1° de Enero de 1994
+1970 - 1971 Desde el 1° de Enero de 1995
+1972 - 1973 Desde el 1° de Enero de 1996.
 3.- Sin perjuicio de lo indicado en la letra a) anterior, los buses y taxibuses allí señalados podrán operar en el resto del país previa aprobación de una revisión técnica especial que determinará el Ministerio de Transportes y Telecomunicaciones. Los vehículos que aprueben esa revisión quedarán sometidos al programa de retiro señalado en la letra b) anterior.
-4.- Por año de modelo de los vehículos se entiende el año de su fabricación, anotado en el Registro Nacional de Vehículos Motorizados.
+4.- Por año de modelo de los vehículos se entiende el año de su fabricación, anotado en el Registro Nacional de Vehículos Motorizados o bien, tratándose de buses carrozados en el país a partir de chasís sin uso, el año más remoto entre el año en que se completó la fabricación del bus y el año en que se efectuó la primera inscripción en el correspondiente Registro de Vehículos Motorizados.
 5.- Las plantas revisoras de buses y taxibuses, sin perjuicio de otorgar el respectivo certificado para efectos del permiso de circulación que se obtenga a partir del 01 de Enero de 1991, deberán dejar constancia en el mismo documento y en forma destacada que esos vehículos no son aptos para efectuar servicio de locomoción colectiva en las áreas ya indicadas, según lo dispuesto en los números 2 y 3 de esta resolución.
 6.- Carabineros de Chile e Inspectores Municipales pondrán a disposición de los tribunales competentes los vehículos que infrinjan lo dispuesto en esta resolución, en los locales habilitados.
 7.- Derógase la resolución No. 23 de 06 de Marzo de 1990 tomada de razón por la Contraloría General de la República, sin publicar, y la resolución No. 131 de 31 de Octubre de 1990, sin tramitar, de este Ministerio.
