@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para la Asistencia del Anciano Fracturado", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de marzo y 31 de agosto de 1989, otorgadas ante el Notario Público de Santiago, don Félix Jara Cadot.
