@@ -1,4 +1,0 @@
-MODIFICA Y COMPLEMENTA LO ESTABLECIDO EN LA RESOLUCION N° 153 DE 1995
-Núm. 125.- Coyhaique, 21 de Marzo de 1995. Vistos estos antecedentes: Resolución N° 153 del 13 de Marzo de 1995, del Director del Servicio de Salud Aysén; Resolución N° 0392 del 16 de Marzo de 1995, del Director del Servicio de Salud Llanquihue, Chiloé y Palena; Protocolo de Análisis del Laboratorio de Marea Roja del Servicio de Salud Aysén, que arrojaron resultados negativos al Veneno Paralizante de los Mariscos (VPM); lo informado por el Departamento Programas Sobre el Ambiente; teniendo presente lo dispuesto en el Código Sanitario, Reglamento Sanitario de los Alimentos, Decreto Supremo N° 42/86 del Ministerio de Salud; Resolución N° 55/92 de la Contraloría General de la República, y en uso de las facultades que me confiere el Decreto Ley N° 2763/79,
-dictó la siguiente:
-Resolución:
