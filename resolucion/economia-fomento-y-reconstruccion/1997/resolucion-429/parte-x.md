@@ -1,0 +1,5 @@
+Por Resolución Nº 429, de 26 de marzo de 1997, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, otorgó a PESQUERA FRANCIS DRAKE S.A., permiso extraordinario de pesca unidad de pesquería Langostino amarillo, artículo 1º del D.S. Nº 787, de 1996, del Ministerio de Economía, con vigencia temporadas de pesca años 1997 a 2006, ambos inclusive; y faculta pescar anualmente porcentajes que indica de la cuota global anual de captura que se establezca: Año 1997: 10,00%; año 1998: 9,00%; Año 1999: 8,00%; Año 2000: 7,00%; Año 2001: 6,00%; Año 2002: 5,00%; Año 2003:
+4,00%; Año 2004: 3,00%; Año 2005: 2,00%; Año 2006:
+1,00%.
+El adjudicatario deberá pagar los montos en dinero en UTM que se señalan: Diciembre 1997: 212,73 UTM; Diciembre 1998: 189,09 UTM; Diciembre 1999: 165,45 UTM; Diciembre 2000: 141,82 UTM; Diciembre 2001: 118,18 UTM; Diciembre 2002: 94,55 UTM; Diciembre 2003: 70,91 UTM; Diciembre 2004: 47,27 UTM; Diciembre 2005: 23,64 UTM.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
