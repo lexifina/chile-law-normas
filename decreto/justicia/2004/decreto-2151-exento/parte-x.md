@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo de Padre Las Casas", pudiendo usar indistintamente el nombre de "Corporación de Padre Las Casas" con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de enero de 2003 y 5 de mayo de 2004, ambas otorgadas ante el Notario Público de Temuco, don Carlos Ramdohr Janssen.
