@@ -1,0 +1,1 @@
+Artículo único.- Reemplázase en el artículo 5° del decreto ley N° 258, de 1974, la expresión "Director de Informaciones de Gobierno", por la siguiente: "Director de la División de Comunicación Social de la Subsecretaría General de Gobierno.".
