@@ -1,0 +1,1 @@
+Artículo 6º- El Servicio Médico Nacional de Empleados, por resolución fundada, podrá delegar la autorización a que se refiere el artículo anterior en otras instituciones públicas, cuando por razones de distancia, alejamiento u otra circunstancia impida al empleado una tramitación expedita de la licencia médica.
