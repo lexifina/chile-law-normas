@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a los departamentos de Control, Finanzas, Subsistencias, y publíquese en el Diario Oficial.- Rafael Pino Villegas, Alcalde.-. Alejandro Robles Squella, Secretario Abogado Municipal.
