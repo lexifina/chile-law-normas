@@ -1,0 +1,3 @@
+Certifícase, por renuncia del titular, la extinción de la concesión de Servicio Público de Transmisión de Datos, otorgada a la empresa Interconexiones Multisistemas Limitada, RUT Nº77.509.590-3, con domicilio en calle Compañía Nº 1085, oficina 1301, comuna de Santiago, Región Metropolitana.
+1. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+2. La concesionaria deberá publicar en el Diario Oficial, a su costa, el presente decreto dentro de los 30 días hábiles siguientes de la correspondiente notificación, de acuerdo a lo dispuesto en el inciso final del artículo 23 de la Ley General de Telecomunicaciones.
