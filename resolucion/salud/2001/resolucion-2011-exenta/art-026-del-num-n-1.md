@@ -1,0 +1,1 @@
+Artículo 26º.- El patrimonio del Fondo estará conformado por los bienes muebles e inmuebles asignados en conformidad a lo prescrito por el artículo 34 del decreto ley Nº 2.763 de 1979, y el artículo 5º de la ley Nº 18.126, sin perjuicio de las transferencias gratuitas que procedan según lo dispuesto por la ley Nº 18.301.
