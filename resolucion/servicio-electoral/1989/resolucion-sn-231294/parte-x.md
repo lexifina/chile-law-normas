@@ -1,0 +1,1 @@
+Se rechaza en todas sus partes la oposición deducida por el partido "Socialista Chileno" en contra de la denominación y sigla del "Partido Socialista Histórico" en formación, por no considerarse que este último haya incurrido en infracción al artículo 8° inciso 1° de la Ley No. 18.603.
