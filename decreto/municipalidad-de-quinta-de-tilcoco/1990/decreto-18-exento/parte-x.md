@@ -1,0 +1,1 @@
+1.- Declárase vigente para el año 1990 la Ordenanza Local de Derechos Municipales por Servicios, Concesiones o Permisos de la Comuna de Quinta de Tilcoco, aprobado por los señores miembros del CODECO en reunión ordinaria No. 16 de fecha 10.01.90.
