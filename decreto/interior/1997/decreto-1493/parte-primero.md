@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a don Marcelo Eduardo Colomera Provoste, una pensión equivalente al 50% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
