@@ -1,0 +1,1 @@
+Artículo 5º.- La bonificación de E° 11 mensuales establecida por la ley número 14.688, no está incluida en los aumentos de la presente ley y, en consecuencia, seguirá percibiéndose en las mismas condiciones que dicha ley señala.
