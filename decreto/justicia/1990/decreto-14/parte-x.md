@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Post - Cosecha de Grano", que podrá usar la sigla "ACHIGRAN", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 24 de diciembre de 1988 y 26 de septiembre de 1989, otorgadas ante el Notario Público de San Bernardo, don Lionel Rojas Meneses.
