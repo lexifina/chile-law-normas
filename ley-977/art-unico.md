@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara comprendido al coronel graduado de Ejército don Federico Valenzuela, retirado absolutamente, en las disposiciones del inciso 1.° i número 3.° del artículo 1.° de la lei de 7 de Febrero de 1895, debiendo abonársele, en consecuencia, el sueldo íntegro fijado al empleado de teniente coronel por la lei de 1.° de Febrero de 1893.
