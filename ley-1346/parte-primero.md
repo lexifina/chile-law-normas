@@ -1,0 +1,1 @@
+Artículo primero. Concédese a don Norman Walker, o a quien sus derechos represente, permiso para construir i esplotar un ferrocarril a vapor desde el mineral de Chuquicamata hasta unirlo con la línea férrea de Antofagasta a Bolivia, en un punto situado entre los kilómetros 250 i 260 de la espresada línea.
