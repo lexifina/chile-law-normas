@@ -1,6 +1,6 @@
 Artículo primero: Apruébase el siguiente ''Reglamento sobre Servicios de Información Aeronáutica'', que se individualizará en la reglamentación aeronáutica como DAR-15, cuyo cumplimiento corresponde a la Dirección General de Aeronáutica Civil.
 Preámbulo
-De acuerdo al Convenio de Aviación Civil Internacional suscrito por el Estado de Chile en Chicago, en el año 1994, nuestro país, en su calidad de Estado Contratante, convino en adoptar, en lo posible, las normas y métodos recomendados por la Organización de Aviación Civil Internacional (OACI).
+De acuerdo al Convenio de Aviación Civil Internacional suscrito por el Estado de Chile en Chicago, en el año 1944, nuestro país, en su calidad de Estado Contratante, convino en adoptar, en lo posible, las normas y métodos recomendados por la Organización de Aviación Civil Internacional (OACI).
 El 15 de mayo de 1953, el Consejo de la OACI adoptó como Anexo 15 al Convenio la primera serie de normas y métodos recomendados referido a materias de los Servicios de Información Aeronáutica.
 Nuestro país, basado en dicho Anexo, elaboró el reglamento nacional sobre Servicios de Información Aeronáutica, que fue aprobado por decreto supremo Nº 836 de 2 de octubre de 1986 y posteriormente actualizado, incorporando por igual instrumento jurídico, las enmiendas internacionales aceptadas por Chile.
 Este Reglamento tiene como finalidad normalizar la diseminación de la información aeronáutica necesaria para la seguridad, regularidad y eficiencia de la Navegación Aérea. La información aeronáutica a que se refiere, trata de la disponibilidad de las instalaciones y servicios de navegación aérea y de los procedimientos relacionados con los mismos, que deben ser proporcionados a los usuarios por el Estado de Chile, a través de las dependencias responsables de los Servicios de Información Aeronáutica (AIS), de la Dirección General de Aeronáutica Civil.
@@ -26,8 +26,7 @@ Circular de Información Aeronáutica (AIC)
 Aviso que contiene información que no requiere la iniciación de un NOTAM ni la inclusión en las AIP, pero relacionada con la seguridad de vuelo, la navegación aérea, o asuntos de carácter técnico, administrativo o legislativo.
 Código NOTAM
 Código que permite el cifrado de informes relativos al establecimiento, estado o modificación de las radioayudas, aeródromos e instalaciones de iluminación, peligro a que están sujetas las aeronaves durante el vuelo y medios de búsqueda y salvamento.
-Documentación Integrada de Información Aeronáutica
-Un conjunto de documentos que comprende los siguientes elementos:
+Documentación Integrada de Información Aeronáutica Un conjunto de documentos que comprende los siguientes elementos:
 - Las Publicaciones de Información Aeronáutica (AIP-Chile), con las enmiendas correspondientes;
 - Suplementos a la Publicación de Información Aeronáutica;
 - NOTAM y Boletines de Información previa al vuelo (PIB);
@@ -63,12 +62,11 @@ Publicación de Información Aeronáutica (AIP)
 Publicación expedida por cualquier Estado, o con su autorización, que contiene información aeronáutica, de carácter duradero, indispensable para la navegación aérea.
 Publicación de Información Aeronáutica de Chile (AIP-Chile)
 Publicación expedida por Chile, que contiene información aeronáutica de carácter duradero, indispensable para la navegación aérea.
-Red de Telecomunicaciones Fijas Aeronáuticas (AFTN)
-Sistema completo y mundial de circuitos fijos aeronáuticos dispuestos como parte del Servicio Fijo Aeronáutico, para el intercambio de mensajes y/o de datos numéricos entre estaciones fijas aeronáuticas que posean características de comunicación idénticas o compatibles.
+Red de Telecomunicaciones Fijas Aeronáuticas (AFTN) Sistema completo y mundial de circuitos fijos aeronáuticos dispuestos como parte del Servicio Fijo Aeronáutico, para el intercambio de mensajes y/o de datos numéricos entre estaciones fijas aeronáuticas que posean características de comunicación idénticas o compatibles.
 Referencia Geodésica
 Conjunto mínimo de parámetros requeridos para definir la ubicación y orientación del sistema de referencia local con respecto al sistema/marco de referencia mundial.
 Región de Información de Vuelo
-Espacio aéreo de dimensiones indefinidas, dentro del cual se facilitan los servicios de información de vuelo y de alerta.
+Espacio aéreo de dimensiones definidas, dentro del cual se facilitan los servicios de información de vuelo y de alerta.
 Requisitos de Calidad
 Expresión de las necesidades o su traducción en un conjunto de requerimientos establecidos cuantitativa o cualitativamente de las características de una entidad que permitan su realización y examen.
 Resolución
@@ -186,7 +184,7 @@ CAPITULO 4
 NOTAM
 4.1 Iniciación.
 4.1.1 Se iniciará un NOTAM y se expedirá prontamente, cuando la información que se tenga que distribuir sea de carácter temporal y de corta duración o cuando se introduzcan con poco tiempo de preaviso cambios permanentes, o temporales de larga duración, que sean de importancia para las operaciones, salvo cuando el texto sea extenso o contenga gráficos.
-4.1.1.1 La información de corta duración que contenga texto extenso o gráficos, se publicará como Suplemento AIP. (Véase 3.4)
+4.1.1.1 La información de corta duración que contenga texto extenso o gráficos, se publicará como Suplemento AIP. (Véase 3.3)
 4.2 Fuentes originadoras de NOTAM.
 4.2.1 Las fuentes que originen NOTAM serán las siguientes:
 a) Los Servicios de Navegación Aérea;
@@ -194,7 +192,8 @@ b) Los Organismos encargados de fiscalizar y controlar la actividad aeronáutica
 c) Los Organismos responsables del suministro y mantención de instalaciones, servicios y procedimientos de navegación aérea;
 d) Los Jefes y encargados de los aeródromos administrados por la Dirección General de Aeronáutica Civil en cuanto tengan conocimiento de deficiencias operativas del aeródromo; y
 e) Los propietarios o administradores de aeródromos privados.
-4.3 Información de importancia a proveer mediante NOTAM. Para los efectos de proporcionar mediante NOTAM, información de importancia que pueda afectar las operaciones aéreas, las fuentes originadoras de NOTAM se remitirán a lo dispuesto en los Procedimientos Aeronáuticos (DAP) de los Servicios de Información Aeronáutica.
+4.3 Información de importancia a proveer mediante NOTAM.
+Para los efectos de proporcionar mediante NOTAM, información de importancia que pueda afectar las operaciones aéreas, las fuentes originadoras de NOTAM se remitirán a lo dispuesto en los Procedimientos Aeronáuticos (DAP) de los Servicios de Información Aeronáutica.
 4.4 Especificaciones generales.
 4.4.1 Los NOTAM se clasificarán mediante un sistema alfabético de serie más un número consecutivo basado en el año civil.
 4.4.1.1 Si los NOTAM distribuidos corresponden a más de una serie, cada una se identificará por separado mediante una letra.
@@ -228,7 +227,7 @@ CAPITULO 5
 Reglamentación y Control de Información Aeronáutica (AIRAC)
 5.1 Sistema reglamentado.
 5.1.1 La información relativa a las circunstancias mencionadas en los Procedimientos Aeronáuticos (DAP) de los Servicios de Información Aeronáutica correspondientes, se distribuirá mediante el sistema reglamentado (AIRAC), es decir, basando el establecimiento, suspensión o cambios importantes en una serie de fechas comunes de entrada en vigor a intervalos de 28 días.
-5.1.2 La información será distribuida por la dependencia ATS por lo menos con 42 días de antelación respecto a la fecha de entrada en vigor, de forma que los destinatarios puedan recibirla por lo menos 28 días antes de dicha fecha; y la información notificada no se modificará de nuevo por lo menos hasta 28 días después de la entrada en vigor, a menos que la circunstancia notificada sea de carácter temporal y no subsista por todo el período.
+5.1.2 La información será distribuida por la dependencia AIS por lo menos con 42 días de antelación respecto a la fecha de entrada en vigor, de forma que los destinatarios puedan recibirla por lo menos 28 días antes de dicha fecha; y la información notificada no se modificará de nuevo por lo menos hasta 28 días después de la entrada en vigor, a menos que la circunstancia notificada sea de carácter temporal y no subsista por todo el período.
 5.1.3 Cuando no se haya presentado ninguna información para ser publicada en la fecha AIRAC, se iniciará la notificación NIL y se distribuirá mediante NOTAM, no más tarde de un ciclo antes de la fecha de entrada en vigor del AIRAC de que se trate.
 5.1.4 Deberá evitarse utilizar la fecha del ciclo AIRAC comprendida entre el 21 de diciembre y el 17 de enero inclusive, como fecha de entrada en vigor para la introducción de modificaciones importantes según el sistema AIRAC.
 5.1.5 No se fijarán fechas de aplicación distintas a las fechas de entrada en vigor AIRAC respecto a modificaciones planeadas, importantes para las operaciones que exijan trabajos cartográficos ni para actualizar las bases de datos de navegación.
@@ -240,7 +239,7 @@ Circulares de Información Aeronáutica (AIC)
 a) las especificaciones de 3.1 para su inclusión en una AIP; o
 b) las especificaciones de 4.1 para iniciar un NOTAM.
 6.2 Plan para la nieve
-6.2.1 El plan para la nieve contendrá la información que se indica a continuación:
+6.2.1 El plan para la nieve se complementará. Mediante AIC, con la siguiente información estacional:
 a) lista de los aeródromos en los que se espera llevar a cabo la limpieza de la nieve durante el invierno;
 b) división de los aeródromos en listas de distribución SNOWTAM, a fin de evitar una distribución excesiva de los NOTAM; y
 c) enumeración descriptiva del equipo para la limpieza de nieve.
