@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE MOSTAZAL PARA CONTRATAR EL PRESTAMO QUE SEÑALA Y EXIME A LA MUNICIPALIDAD DE PEUMO DEL PAGO QUE INDICA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
