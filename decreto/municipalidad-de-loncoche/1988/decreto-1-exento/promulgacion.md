@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, transcríbase a Intendencia IX Región, Gobernación Provincial de Cautín, Departamentos Municipales, Juzgado de Policía Local y archívese.- Horst Krumbach Kroneberg, Alcalde.- Ricardo Véjar Cortés, Secretario Municipal.
