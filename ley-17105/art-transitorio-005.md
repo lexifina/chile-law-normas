@@ -1,0 +1,1 @@
+Artículo 5°.- Los interesados a que hace referencia el artículo 4° de esta Ley tendrán un plazo de 90 días, a contar del 15 de Abril de 1968, para cumplir con las exigencias que se señalan en el mismo artículo.
