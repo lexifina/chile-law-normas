@@ -10,5 +10,6 @@ Que, acorde con lo dispuesto en el art. 12º inciso segundo del DFL citado, las 
 Que, conforme con sus facultades interpretativas, la Superintendencia de Servicios Sanitarios dictaminó que la formulación del cargo fijo único dispuesto por la ley Nº 19.549, constituye un componente adicional de las tarifas.
 Que, la Superintendencia de Servicios Sanitarios efectuó el estudio de la modificación aditiva, consistente en la reasignación de cargos fijos, conforme al D.F.L. Nº 70/88.
 Que como consecuencia de la eliminación del cargo fijo de alcantarillado es preciso modificar el cargo por los controles de los residuos industriales líquidos establecido en el D.S. Nº 59/98.
-Que como consecuencia de la eliminación del cargo fijo de agua potable es preciso modificar el cargo por los grifos contra incendio ubicados en propiedades particulares establecido en el D.S. Nº 59/98. Que, atendido el tenor literal del artículo 7º del DFL MOP Nº 70/88, se hace necesario dictar el presente decreto complementario,
+Que como consecuencia de la eliminación del cargo fijo de agua potable es preciso modificar el cargo por los grifos contra incendio ubicados en propiedades particulares establecido en el D.S. Nº 59/98.
+Que, atendido el tenor literal del artículo 7º del DFL MOP Nº 70/88, se hace necesario dictar el presente decreto complementario,
 D e c r e t o:
