@@ -1,0 +1,3 @@
+Modifícase la Ordenanza Municipal para determinar Tarifas de Aseo, Cobro y Exenciones parciales o totales de éstas, en el sentido de agregar el siguiente artículo N° 28°:
+"Artículo 28°: Las infracciones a la presente Ordenanza y a los Artículos 6°, 7°, 8° y 9° del D.L. N° 3.063, de 1979, serán denunciadas al Juzgado de Policía Local correspondiente por funcionarios de los Departamentos de Inspección Comunal y de Cobranzas u otros que la autoridad comunal determine.
+Los Juzgados de Policía Local aplicarán multas a los infractores denunciados, las que no podrán exceder de cinco unidades tributarias mensuales".
