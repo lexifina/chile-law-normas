@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el artículo 1°, regirá a partir de la fecha de publicación del decreto con fuerza de ley que se dicte en virtud de la facultad concedida en el artículo precedente.
