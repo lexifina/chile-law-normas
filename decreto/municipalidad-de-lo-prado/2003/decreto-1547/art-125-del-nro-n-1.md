@@ -1,0 +1,1 @@
+ARTICULO 125°: La instalación, otorgamiento de patentes y funcionamiento de los locales comerciales destinados a la venta y exhibición de vehículos, se regirá además por las normas especiales contempladas en este título.

@@ -1,0 +1,1 @@
+ARTICULO 55°: Deberán contar con un mesón o tarimas adecuadas y que faciliten la venta de sus productos. Las tarimas deberán estar en una altura mínima del suelo de 60 cms. y de preferencia con una inclinación hacia el público.

@@ -1,0 +1,1 @@
+ARTICULO 137°: Se podrá autorizar la instalación de bombas de expendio de combustible o estaciones de servicio, cuando cumplan con las normas establecidas en la Ordenanza Local de Urbanismo y Construcciones, Código Sanitario y Ordenanza del Plan Intercomunal de Santiago, la presente Ordenanza y otros reglamentos sobre la materia.

@@ -1,0 +1,1 @@
+ARTICULO 42°: La Dirección de Tránsito dictará las medidas necesarias para el estacionamiento de vehículos en general, medidas de protección en las bocacalles y normas adecuadas para un expedito tránsito en las calles adyacentes. Dichas medidas serán hechas cumplir por Carabineros e Inspectores Municipales.

@@ -1,0 +1,1 @@
+ARTICULO 98°: La Junta de Vecinos requerida deberá evacuar su informe dentro del plazo de 10 días y de no hacerlo dentro de dicho plazo, se entenderá que no tiene objeción que formular a la solicitud de otorgamiento de patente.

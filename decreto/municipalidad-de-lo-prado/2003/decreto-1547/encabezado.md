@@ -1,0 +1,5 @@
+APRUEBA TEXTO REFUNDIDO DE LA ORDENANZA N°004 SOBRE ACTIVIDAD COMERCIAL, INDUSTRIAL Y DE SERVICIOS, DE 4 DE NOVIEMBRE DE 1987
+Lo Prado, 19 de diciembre de 2003- La Alcaldía decretó hoy:
+Núm. 1.547.- Vistos:La Ordenanza N°004 sobre Actividad Comercial, Industrial y de Servicios de fecha 4 de noviembre, texto que ha sufrido diversas modificaciones; lo que hace necesario contar con un texto refundido que considere las modificaciones introducidas por los decretos alcaldicios N°s 095 de fecha 18 de enero de 1991; N°109 de fecha 23 de enero de 1992; N°099 de fecha 23 de enero de 1995; N°017 de fecha 11 de diciembre de 1998; N°1310 de fecha 15 de diciembre de 1999; N°1377 de fecha 19 de octubre de 2001; N°1687 de fecha 24 de diciembre de 2002 y N°999 de fecha 31 de julio de 2003; el proyecto elaborado por la Secretaría Municipal y remitido para la aprobación del Sr. Alcalde a través del Memorándum N°445-2003 de fecha 03 de diciembre de 2003; el visto bueno anotado al margen de dicho documento; y
+Teniendo presente: Las facultades que me confiere la Ley N°18.695 de 1988, Orgánica Constitucional de Municipalidades,
+Decreto:
