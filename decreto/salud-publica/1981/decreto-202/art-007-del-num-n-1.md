@@ -1,0 +1,1 @@
+Artículo 7°.- Corresponderá al profesional certificar firmando el formulario respectivo, el diagnóstico de la elección del trabajador; establecer el pronóstico; fijar el período necesario para su recuperación, el lugar de tratamiento y el tipo de reposo. Asimismo, deberá dejarse constancia de los datos profesionales y personales del otorgante.

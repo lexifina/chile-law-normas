@@ -1,0 +1,1 @@
+Artículo 26°.- El dictamen del Director del establecimiento, del funcionario en quien se hayan delegado facultades, o de la Comisión de Medicina Preventiva e Invalidez, se estampará en el formulario de licencia, bajo la firma del profesional respectivo o del Presidente de la Comisión, según corresponda.

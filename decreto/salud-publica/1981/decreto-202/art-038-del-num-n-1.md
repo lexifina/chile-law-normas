@@ -1,0 +1,1 @@
+Artículo 38°.- La falsificación o adulteración de la licencia por parte del trabajador será motivo de su rechazo o invalidación por el Servicio de Salud, y dará lugar a la denuncia de los hechos a la Justicia Ordinaria, sin perjuicio de la comunicación de los antecedentes al empleador para los fines estatutarios o laborales a que haya lugar.

@@ -1,0 +1,1 @@
+Artículo 46°.- El pago de las remuneraciones o subsidios a que da origen la licencia médica, sólo podrá disponerse una vez que el Servicio de Salud respectivo haya autorizado la correspondiente solicitud de licencia, o haya transcurrido el plazo que tiene para hacerlo sin pronunciarse sobre ella.

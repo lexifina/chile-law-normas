@@ -1,0 +1,1 @@
+Artículo 6°.- La dolencia que afecte al trabajador y el reposo necesario para su recuperación deberán certificarse por un médico cirujano, cirujano dentista o matrona, ésta última en caso de embarazo y parto normal.

@@ -1,0 +1,1 @@
+Artículo 14°.- Es competencia privativa del Jefe Superior del Servicio de Salud o del funcionario en quien haya delegado estas funciones o de la Comisión de Medicina Preventiva e Invalidez, en su caso, ejercer el control técnico de las licencias médicas y autorizarlas.
