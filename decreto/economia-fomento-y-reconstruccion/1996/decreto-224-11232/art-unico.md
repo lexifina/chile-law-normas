@@ -1,0 +1,1 @@
+Artículo único.- Modifícase la cuota global anual de captura de la especie Langostino amarillo Cervimunida johni fijada para 1996 en 5.000 toneladas por el Decreto Exento N° 260, de 1995, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de aumentar la cuota antes señalada en 1.000 toneladas.
