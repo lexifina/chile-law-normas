@@ -1,0 +1,1 @@
+Desígnase tercer subrogante en el cargo de Director Regional de la XI Dirección Regional Coyhaique a doña Teresa Cristina Sáez Ruiz, RUT No. 8.092.851-0, Jefe del Departamento Regional Jurídico, grado 10°, de dicha Dirección Regional. Por razones impostergables de buen servicio, la presente resolución producirá sus efectos antes de su total tramitación.
