@@ -1,0 +1,1 @@
+Apruébase la reforma de estatutos de la Junta de Vigilancia del Estero Chimbarongo, domiciliada en la ciudad de Santa Cruz, provincia de Colchagua, VI Región, en la forma que da cuenta la escritura pública otorgada ante el Notario Público de Santiago, don Sergio Rodríguez Garcés, de fecha 8 de julio de 1999.
