@@ -1,0 +1,1 @@
+Artículo primero: Introdúcese la siguiente modificación en el artículo único del Decreto Exento Nº 629, de fecha 21 de agosto de 1996, del Ministerio del Interior, en el sentido que el móvil ahí individualizado puede circular exento de la obligación del uso del disco distintivo fiscal a que se refiere el artículo 3º del Decreto Ley Nº 799, de 1974.
