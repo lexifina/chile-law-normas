@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de Chile y la Comunidad Europea de Financiación del Programa de Modernización del Estado: Un Estado Participativo al Servicio de la Ciudadanía, suscrito el 24 de noviembre y el 10 de diciembre de 2004 en Bruselas; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
