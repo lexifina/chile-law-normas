@@ -1,0 +1,1 @@
+Tómese razón, comuníquese y publíquese en el "Diario Oficial" y Boletines Oficiales del Ejército, Armada, Fuerza Aérea y Carabineros.- C. IBAÑEZ C.- B. Videla V.- A. Schwerter G.- Osvaldo Koch.- Raúl Barrios O.- Oscar Herrera.
