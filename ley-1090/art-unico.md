@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase a las municipalidades de San Vicente, Cobquecura, Pocillas i Cañete, para que cobren en el presente año la contribucion de haberes con arreglo al avalúo que hizo en el año 1896.
