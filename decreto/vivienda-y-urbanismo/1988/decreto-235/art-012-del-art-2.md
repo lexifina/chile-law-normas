@@ -1,0 +1,2 @@
+Artículo 12 Equipamiento.
+Sin perjuicio de atender a las normas contenidas en la presente Ordenanza, en la Ley General de Urbanismo y Construcciones, y en la Ordenanza General de Construcciones y Urbanización, los proyectos y las construcciones destinadas a equipamiento de educación, salud, turismo, recreación, deportes, seguridad, justicia, culto e industrias, deberán observar, además, las disposiciones técnicas de los organismos o instituciones competentes, cuando corresponda.
