@@ -1,0 +1,1 @@
+Artículo transitorio.- Sin perjuicio de lo establecido en el artículo anterior, continuarán vigentes las franquicias establecidas en el decreto con fuerza de ley Nº 123, de 1953, y sus modificaciones para las ferias internacionales autorizadas por decreto de fecha anterior a la publicación de este decreto ley.
