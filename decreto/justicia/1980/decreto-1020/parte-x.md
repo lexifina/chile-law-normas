@@ -1,0 +1,1 @@
+Fusiónase el cargo de notario del departamento de Chañaral, con sede en la comuna de Diego de Almagro, creado por decreto supremo del Ministerio de Justicia Nº 813, de 18 de Junio de 1980, con el actual cargo de Secretario del Juzgado de Letras de El Salvador (Chañaral).
