@@ -1,0 +1,1 @@
+Artículo tercero: La infracción de las prohibiciones e incumplimiento de las obligaciones y medidas establecidas en el programa que por esta resolución se aprueban, será sancionado conforme a las normas de los Títulos IX y X de la Ley General de Pesca y Acuicultura.
