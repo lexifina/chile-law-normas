@@ -1,0 +1,1 @@
+Noveno: La apertura de las propuestas será pública y se llevará a efecto el día 11 de abril a las 12:00 hrs., en el auditórium del servicio, ubicado en calle Av. Victoria 2832, primer piso, Valparaíso. La apertura se realizará en presencia del Sr. Director Nacional de Pesca, la Comisión Licitadora, un notario público y las empresas postulantes que deseen asistir.

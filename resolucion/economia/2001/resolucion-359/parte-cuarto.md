@@ -1,0 +1,2 @@
+Cuarto: Llámese a licitación pública para atender el programa "Certificación de las capturas y desembarques industriales", en adelante "Programa C.C.D.".
+Podrán participar en la licitación pública las personas jurídicas que califiquen como "Entidades Auditoras", que cumplan con los requisitos y condiciones establecidos en Bases de Licitación Pública, documento que forma parte integrante de la presente resolución.
