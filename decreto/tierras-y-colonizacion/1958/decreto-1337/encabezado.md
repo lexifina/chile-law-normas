@@ -1,0 +1,3 @@
+ACEPTA LA RENUNCIA QUE DEL CARGO DE SUBSECRETARIO DE TIERRAS Y COLONIZACION HACE EL SEÑOR ADOLFO HOLLEY THIEL, Y NOMBRA EN SU REEMPLAZO AL SEÑOR PAULINO VARAS ALFONSO
+Núm. 1.337. - Santiago, 9 de Diciembre de 1958.- Vistos: lo dispuesto en el artículo 72, N.o 3.o, de la Constitución Política.
+Decreto:
