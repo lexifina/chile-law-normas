@@ -1,1 +1,3 @@
-(sin texto)
+MODIFICA DECRETO Nº 1.010, DE 1989
+Núm. 153.- Santiago, 20 de febrero de 1997.- Vistos: Lo dispuesto en el artículo 32, Nº 8 de la Constitución Política de la República y en el artículo 8º del Decreto Ley Nº 1.268, de 1975; lo informado por la Directora Nacional del Servicio de Registro Civil e Identificación en su oficio Ord. Nº 362, de fecha 23 de enero de 1997; lo establecido en la Resolución 520 de 1996, de la Contraloría General de la República, y Considerando: Que los pasaportes familiares que otorga el Servicio de Registro Civil e Identificación no permiten identificar inequívocamente a los miembros de menor edad del grupo familiar incluidos en él, ni se ajustan a las normas internacionales de seguridad recomendadas para estos documentos,
+D e c r e t o:
