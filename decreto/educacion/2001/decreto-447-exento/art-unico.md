@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el edificio de la ex Dirección General de Aprovisionamiento del Estado, ubicado en la manzana definida por las calles Matucana, Portales, Chacabuco y Moneda, de la comuna y provincia de Santiago, Región Metropolitana, cuyos límites están demarcados según polígono A, B, C, D, en plano adjunto que forma parte del presente decreto.
