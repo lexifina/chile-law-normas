@@ -1,0 +1,4 @@
+FIJA TEXTO REFUNDIDO DE LAS RESOLUCIONES EXENTAS N° 734, DE 1986; N° 512, de 1987, Y N° 1.133, DE 1988, POR LAS CUALES SE DETERMINAN LAS MENCIONES QUE DEBE CONTENER LA CEDULA DE IDENTIDAD
+Núm. 287 exenta.- Santiago, 4 de Abril de 1989.- Vistos: Lo dispuesto en el artículo 8° del D.L. N° 1.268, de 1975; las Resoluciones Exentas N°s. 734, de 1° de agosto de 1986; 512, de 8 de julio de 1987, y 1.133, de 2 de diciembre de 1988, todas de este Servicio; el DL. N° 26, de 1924; la Resolución N° 1.050, de 1980, de la Contraloría General de la República, y las conclusiones del DJ Ord. N° 164/1.465, de fecha 22 de junio de 1988, y
+Considerando: La necesidad de unificar la normativa existente que se relacione con la concesión de las cédulas de identidad que emite el Servicio de Registro Civil e Identificación.
+Resuelvo:
