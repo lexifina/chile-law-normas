@@ -1,0 +1,4 @@
+LEY NUM. 15.716
+DECLARA FERIADO LEGAL EL DIA 2 DE OCTUBRE DE 1964, EN LA CIUDAD DE RANCAGUA Y DISPONE FONDOS PARA HABILITAR EL HOSPITAL DE RANCAGUA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
