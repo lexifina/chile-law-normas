@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Contraloría Municipal, Secretaría Municipal para su publicación en el Diario Oficial y todas las reparticiones municipales, Juzgados de Policía Local, hecho, pase al Departamento de Inspección General para su conocimiento y fines procedentes.- Carlos Bombal Otaegui, Alcalde de Santiago.- Luis Manríquez Reyes, secretario abogado municipal
