@@ -1,0 +1,1 @@
+"Artículo único.- La elección extraordinaria de Senador, que corresponde realizar para llenar la vacante dejada por don Salvador Allende Gossens, en la Décima Agrupación Provincial "Chiloé, Aysen y Magallanes", se llevará a efecto conjuntamente con la próxima elección ordinaria de regidores.".
