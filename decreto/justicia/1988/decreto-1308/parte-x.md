@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Ovalle", con domicilio en la provincia de Limarí, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 16 de marzo y 26 de octubre de 1988, otorgadas ante los Notarios Públicos de Ovalle, don Waldo Patricio Domke Cádiz y don Héctor Manuel Ferrada Escobar, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
