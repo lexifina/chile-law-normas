@@ -1,0 +1,3 @@
+Artículo único: Modifícase el Reglamento Especial de Fuentes Probables de Energía Geotérmica, aprobado por decreto supremo Nº 142 de 28 de abril de 2000, del Ministerio de Minería, publicado en el Diario Oficial Nº36.699 de 28 de junio de 2000, en el sentido de rectificar en su numeral 1, los vértices UTM (metros) del Nº 89, denominada Palguin, IX Región, provincia de Cautín, comuna de Pucón, por los siguientes nuevos vértices UTM (metros), manteniéndose sin alteración el área geográfica de 100 hectáreas que comprende:
+N 5.634.000 E 260.000 N 5.634.000 E 261.000
+N 5.633.000 E 260.000 N 5.633.000 E 261.000
