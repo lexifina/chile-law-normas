@@ -1,2 +1,0 @@
-Artículo 3°.- Mientras se mantenga la vigencia del decreto ley N° 49, de 1973, no tendrán aplicación las disposiciones contenidas en los artículos 13°, 14° 15°, 16°, 17°, 18° y 19°.
-Durante dicho período las atribuciones y obligaciones que el artículo 19° u otras disposiciones del presente Reglamento otorgan a la Comisión Administrativa serán ejercidos por el Director del Servicio de Impuestos Internos, quien podrá delegar estas funciones en conformidad a las disposiciones legales vigentes.

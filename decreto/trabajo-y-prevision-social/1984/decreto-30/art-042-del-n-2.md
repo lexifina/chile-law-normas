@@ -1,1 +1,0 @@
-Artículo 42°.- El Servicio de Bienestar podrá celebrar las festividades de Navidad, Año Nuevo y 18 de Septiembre para los afiliados y sus cargas familiares, siempre que sus recursos presupuestarios lo permitan.

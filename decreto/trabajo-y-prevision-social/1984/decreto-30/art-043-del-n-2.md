@@ -1,1 +1,0 @@
-Artículo 43°.- El Servicio de Bienestar podrá prestar servicios médico-social y de asistencia jurídica a través de profesionales del Servicio, quienes deberán atender todas aquellas materias propias de su quehacer profesional.
