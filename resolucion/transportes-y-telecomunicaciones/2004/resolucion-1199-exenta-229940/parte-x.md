@@ -2,4 +2,4 @@
 - "Si un adulto te maltrata pide ayuda. Construyamos un futuro más sano y próspero. Cuidemos a los niños hoy".
 2º.- El aviso indicado precedentemente se acompañará de la expresión "147 Fono Niños", pudiendo incluirse los logotipos de la Federación Nacional de Empresas de Buses y Taxibuses F.G., del Instituto de Seguridad del Trabajo y de Carabineros de Chile.
 3º.- Los avisos que se instalen deberán cumplir con las exigencias establecidas en el artículo 4º de la resolución Nº 18, de 1997, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes.
-4º.- La presente resolución deberá ser publicada en el Diario Oficial con cargo a la referida institución policial.
+4º.- La presente resolución deberá ser publicada en el Diario Oficial con cargo al presupuesto vigente de la Subsecretaría de Transportes.
