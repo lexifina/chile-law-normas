@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese e insértese en el Boletín de las Leyes y Decretos del Gobierno.-CARLOS DAVILA. -Ernesto Barros J.- Joaquín Fernández. -A. Quijano.-Luis Barriga Errázuriz.- V. M. Navarrete.-M. Montalva.-Juan. B. Rosetti.-Arturo Riveros.- Pedro Lagos.- Luis D. Cruz Ocampo.-G. M. Bañados.
