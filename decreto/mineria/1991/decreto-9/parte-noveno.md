@@ -1,1 +1,0 @@
-Artículo Noveno: La Comisión Nacional de Energía podrá recabar de los productores, refinadores, importadores, exportadores y personas o empresas de la Marina Mercante y organismos del sector público y privado todos los antecedentes que estime pertinentes para los efectos de emitir sus informes respecto a los precios de paridad y de referencia.

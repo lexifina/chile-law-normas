@@ -1,1 +1,0 @@
-Artículo Tercero: El Ministerio de Hacienda se encontrará facultado para enterar en la cuenta especial creada por el Decreto Ley 3.653 de 1981, los recursos disponibles del Fondo que excedan de doscientos millones de dólares de los Estados Unidos de América, en cada oportunidad que ello ocurra, y hasta completar el monto transferido según el artículo 5° de la Ley.
