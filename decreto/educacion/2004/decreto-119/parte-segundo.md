@@ -1,0 +1,1 @@
+Artículo segundo: En lo no modificado, se mantienen vigentes las disposiciones del Reglamento del Programa de Informática Educativa en las Escuelas, aprobado por decreto supremo de Educación Nº 209 de 1995, y sus modificaciones posteriores.
