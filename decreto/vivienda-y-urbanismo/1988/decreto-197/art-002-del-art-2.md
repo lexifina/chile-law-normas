@@ -1,0 +1,1 @@
+ARTICULO 2.- El área territorial del Plan Regulador Comunal de Cauquenes queda determinada por el límite urbano, constituido por la línea poligonal cerrada entre los puntos 1 al 34, cuya descripción de puntos y tramos se incluye en el artículo 6 de esta Ordenanza.

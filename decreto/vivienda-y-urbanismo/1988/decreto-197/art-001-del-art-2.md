@@ -1,0 +1,1 @@
+ARTICULO 1.- La presente Ordenanza establece las normas referentes a límite urbano, zonificación, usos del suelo, condiciones de subdivisión predial, de edificación, urbanización y vialidad, las que regirán dentro del área territorial del Plan, graficada en el Plano PR.Ca 02, que complementa la información gráfica contenida en dicho Plano.
