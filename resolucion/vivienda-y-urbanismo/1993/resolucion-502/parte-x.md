@@ -1,3 +1,0 @@
-1°.- Modifícase la resolución N° 255, de 1984, modificada y complementada, respectivamente por las resoluciones N° 266, de 1986 y N° 192, de 1993, todas de este Ministerio, en el sentido de reemplazar en su texto la expresión "50 Unidades de Fomento" por "90 Unidades de Fomento".
-2°.- Suprímese el inciso segundo de la resolución N° 266, de 1986, agregado por la resoluión N° 103, de 1989, ambas de este Ministerio.
-3°.- Lo dispuesto en esta resolución se aplicará a las selecciones de postulantes que se efectúen en las regiones XI y XII y comunas de la Provincia de Palena de la X Región, a partir de la fecha de publicación de esta resolución en el Diario Oficial.
