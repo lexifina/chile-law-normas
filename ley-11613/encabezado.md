@@ -1,0 +1,4 @@
+Ley núm. 11.613
+LIBERA DE DERECHOS DE INTERNACION, DE ALMACENAJE, ETC., A UN ORGANO DESTINADO A LA CORPORACION IGLESIA EVANGELICA ALEMANA DE CONCEPCION
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
