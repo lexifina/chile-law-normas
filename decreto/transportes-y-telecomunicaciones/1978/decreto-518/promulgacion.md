@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- José Luis Federici Rojas, Ministro de Transportes y Telecomunicaciones.- Sergio de Castro Spikula, Ministro de Hacienda.- Pablo Baraona Urzúa, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Nelson López Quilodrán, Jefe Dpto. Administrativo.
