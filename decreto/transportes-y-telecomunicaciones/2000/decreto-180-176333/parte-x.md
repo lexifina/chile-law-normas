@@ -1,0 +1,2 @@
+1.- Desígnase a contar de la fecha del presente decreto, como Director de la Empresa Portuaria Valparaíso, a don Juan Ashley Walker Edwards, RUT 7.019.403-1, por el tiempo que reste para completar el período por el cual fue nombrado el señor Alfonso Gómez Morales.
+Por razones impostergables de buen servicio, la persona designada deberá asumir sus funciones, sin esperar la total tramitación del presente decreto.
