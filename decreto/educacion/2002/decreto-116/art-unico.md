@@ -1,0 +1,5 @@
+Artículo único: Introdúcense las siguientes modificaciones al decreto supremo de Educación Nº 128, de 1991:
+1.- Sustitúyese la letra e) del artículo 1º por la que se indica a continuación:
+"Número de publicaciones resultante de la suma del total de las publicaciones incorporadas a revistas científicas de reconocimiento internacional más un tercio del número de publicaciones incorporadas en revistas integrantes de la Biblioteca Científica-Scielo Chile, dividido por el número de jornadas académicas completas equivalentes totales."
+2.- Sustitúyese el tercer acápite de la letra a) del artículo 2º por el que se indica a continuación:
+"- "el número de proyectos financiados por el Fondecyt y otros organismos", "el número de publicaciones incorporadas a revistas científicas de reconocimiento internacional" y "el número de publicaciones incorporadas en revistas integrantes de la Biblioteca Científica-Scielo Chile" será dato disponible proporcionado por la Comisión Nacional de Investigación Científica y Tecnológica, Conicyt."
