@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo por el Ejercicio y Restitución de los Derechos Vulnerados de Niños y Jóvenes, CEDER'', que podrá usar también el nombre "O.N.G. CEDER'', con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1056, con fecha 29 de junio de 2004, y la escritura pública, de fecha 23 de julio de 2004, otorgados en la Notaría Pública de Valdivia, de doña Carmen Podlech Michaud.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
