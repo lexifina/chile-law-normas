@@ -1,0 +1,1 @@
+Artículo Transitorio 2º.- Declárase que la prohibición establecida en el artículo 3º del DL. Nº 1.056, de 1975, no es aplicable a los fondos que deban ser depositados en el extranjero por las Fuerzas Armadas y Carabineros de Chile, cualquiera que sea su procedencia.
