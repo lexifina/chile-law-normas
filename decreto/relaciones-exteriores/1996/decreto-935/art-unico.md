@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre los Gobiernos de las Repúblicas de Chile y Eslovenia para la Supresión del Requisito de Visa para los Titulares de Pasaportes Diplomáticos, Oficiales y Especiales, adoptado por Cambio de Notas de fechas 2 de junio y 14 de julio de 1994; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
