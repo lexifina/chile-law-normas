@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Federación Palestina de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 21 de diciembre de 2001, otorgada en la Notaría Pública de Santiago, de don Pedro Ricardo Reveco Hormazábal.
