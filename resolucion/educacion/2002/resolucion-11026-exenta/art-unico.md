@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al fotógrafo norteamericano don Louis Stettner, quien ha logrado, con su creación artística, despertar un gran interés por Chile a través de su magistral fotografía, en la que ha registrado importantes momentos de la fuerza y belleza de la cultura popular de nuestro pueblo.
