@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Sociedad Club Jimnástico Aleman el permiso requerido por el artículo 556 del Código Civil para que pueda conservar hasta por treinta años la posesion de un bien raiz situado en la calle de San Martin, número 841 de esta capital.
