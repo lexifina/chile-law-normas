@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese al Sr. Intendente de la VIII Región, publíquese en el Diario Oficial y archívese.- Patricia Muñoz Otárola, Alcaldesa (S).- Juan Matus Cisternas, Secretario Municipal (S).
