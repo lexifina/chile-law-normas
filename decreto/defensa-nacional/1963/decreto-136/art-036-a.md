@@ -1,0 +1,1 @@
+Artículo 36° a) El Director Administrativo subrogará DS 330, al Secretario General en caso de ausencia de éste y desempeñará, además, todas las funciones que le fije el Reglamento Interno del Comité Central.
