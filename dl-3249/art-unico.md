@@ -1,0 +1,2 @@
+Artículo único.- Otórgase, por gracia, a doña Yolanda Soto Altamirano, una pensión de viudez equivalente a catorce sueldos vitales mensuales de la Región Metropolitana de Santiago, en su calidad de cónyuge viuda de don Germán Monsalve Ahrens, ex Alcalde de Chaitén.
+La Caja de Previsión de los Empleados Municipales de la República, concurrirá al pago de este beneficio, en proporción a la afiliación que registraba en esa Institución el Sr. Monsalve Ahrens, y la diferencia será con cargo al ítem de pensiones del presupuesto del Ministerio de Hacienda.
