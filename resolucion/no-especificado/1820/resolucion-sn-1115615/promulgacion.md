@@ -1,0 +1,1 @@
+Insértese esta resolucion en la Gaceta Ministerial para que su cumplimiento obligue a todos en los casos que ocurran. Póngase en noticia de los individuos nombrados para la comision que debe conocer en segunda i tercera instancia, según está provenido en el acuerdo inserto.-Palacio Directorial de Santiago de Chile, Marzo 4 de 1820.- O'Higgins.-Echeverría.
