@@ -1,0 +1,5 @@
+PONE TERMINO Y CONCEDE USO GRATUITO DE INMUEBLE FISCAL A PARROQUIA SAN JUAN DE VITACURA
+Núm. 360 exenta.- Santiago, 2 de noviembre de 2000.- Vistos: La solicitud presentada por el Sr. Patricio Sagredo, Párroco de la Parroquia San Juan de Vitacura; la acogida del Gobierno Regional, en nuestro oficio Nº 1454/1204, de fecha 11 de abril de 2000, según lo dispuesto en la ley Nº 19.606.
+Considerando que la institución recurrente es una persona jurídica que no persigue fines de lucro y que tiene por objeto principal el cultivo y difusión de su culto religioso, y requiere el inmueble para continuar desarrollando actividades de dicha organización; considerándose las anteriores, fundadas razones para otorgar la presente concesión de uso en forma directa y gratuita.
+Teniendo presente, lo dispuesto en el párrafo I del título III del decreto ley Nº 1.939, de 1977; la resolución Nº 520, de la Contraloría General de la República, publicada en el Diario Oficial el 14 de diciembre de 1996, y la facultad que se me confiere mediante decreto supremo Nº 511, publicado en el Diario Oficial el día 5 de octubre de 1999, del Ministerio de Bienes Nacionales,
+R e s u e l v o:
