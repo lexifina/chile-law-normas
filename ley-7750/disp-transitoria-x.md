@@ -1,0 +1,1 @@
+Artículo transitorio. La exención establecida por los artículos 12 y 13 comprenderá también las contribuciones que se encuentren actualmente impagas que afecten a las propiedades a que los mismos artículos se refieren".
