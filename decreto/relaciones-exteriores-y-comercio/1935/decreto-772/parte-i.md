@@ -1,0 +1,2 @@
+Artículo I.
+Los dos Gobiernos, deseosos de asegurar mejor el mutuo conocimiento entre los dos países, proveerán a la regular observancia de los acuerdos por ellos subscritos sobre canje de publicaciones oficiales, especialmente en lo que respecta a los siguientes o sus similares que de común acuerdo consideren de interés especial para la finalidad buscada: Diario Oficial, Boletín de Leyes y Decretos y de Sesiones del Congreso Nacional, Gaceta de los Tribunales, Mensajes Presidenciales, Memorias Ministeriales, Anales Universitarios y Estadísticas.
