@@ -1,0 +1,1 @@
+Artículo 1º transitorio.- La resolución que de acuerdo con el artículo 4º debe dictar la Dirección del Presupuesto en el mes de Enero de cada año, para el presente año 1967 deberá dictarla dentro de los 30 días siguientes a la publicación de este Reglamento.
