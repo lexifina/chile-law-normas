@@ -1,0 +1,1 @@
+Artículo primero: El Consejo Económico y Social deberá quedar instalado dentro de los 60 días siguientes a la fecha de publicación del presente reglamento. El día de su instalación cesará en sus funciones el actual Consejo Económico y Social Comunal.
