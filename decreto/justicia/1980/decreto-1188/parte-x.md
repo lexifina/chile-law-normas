@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Facultad de Ciencias Económicas y Administrativas de la Universidad de Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse las estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 18 de Julio de 1980, otorgada ante el notario público de Concepción, don Humberto Faúndes Rivera.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974.
