@@ -1,0 +1,1 @@
+Créase una cuarta Notaría para el departamento Presidente Aguirre Cerda, la cual tendrá su sede en la comuna de La Granja, sin perjuicio de que extienda su jurisdicción a todo el resto del expresado departamento.
