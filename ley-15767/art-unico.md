@@ -1,0 +1,1 @@
+Artículo único.- Aclárase el texto de la ley número 14.226 en el sentido de que los beneficios en ella otorgados a don Raúl Barahona Galleguillos alcanzan al reajuste de su pensión de retiro y al goce de quinquenios a que se refiere la ley N.o 12.428.
