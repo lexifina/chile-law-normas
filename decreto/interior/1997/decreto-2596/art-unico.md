@@ -1,0 +1,2 @@
+Artículo único: Concédese, por gracia a don Santos Segundo Chávez Alister, Rut. 3.395.642-8, domiciliado en la comuna de Recoleta, una pensión equivalente a 1.5 ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la ley Nº18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al Item ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
