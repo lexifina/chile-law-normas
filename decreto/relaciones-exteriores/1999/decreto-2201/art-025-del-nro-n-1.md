@@ -1,2 +1,0 @@
-Artículo 25º.- El plan de estudios del curso regular tendrá una duración de cuatro semestres de actividades académicas y de práctica. Las calificaciones serán el resultado de los trabajos de investigación, participación en ejercicios y demás actividades similares, presentaciones orales y pruebas escritas.
-Las prácticas profesionales se llevarán a cabo en las direcciones del Ministerio de Relaciones Exteriores, en otras reparticiones públicas con las que exista convenio al respecto o en Embajadas y Consulados de Chile en países limítrofes.

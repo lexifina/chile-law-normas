@@ -1,1 +1,0 @@
-Articulo 55º.- La Academia podrá organizar, cada vez que lo estime necesario cursos especiales sobre materias concernientes a Relaciones Internacionales, Política Exterior, Comunicación Social, Políticas Culturales y otras afines. Estos cursos podrán ser abiertos al público en general y podrán admitir alumnos de otros países.

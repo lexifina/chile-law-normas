@@ -1,1 +1,0 @@
-Artículo 59º.- Si por razones de servicio calificadas por el señor Subsecretario, un consejero no puede viajar al país para dar cumplimiento a lo dispuesto en el artículo precedente, deberá presentar a la Academia una tesis escrita para cumplir, así, con lo dispuesto en el mismo. Esta tesis deberá ser aprobada por la Academia.
