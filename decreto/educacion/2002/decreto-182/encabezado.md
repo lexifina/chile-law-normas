@@ -1,0 +1,3 @@
+NOMBRA A DON PEDRO LUIS CORDOVA MENA COMO RECTOR DE LA UNIVERSIDAD DE ANTOFAGASTA
+Núm. 182.- Santiago, 25 de julio de 2002.- Visto: Lo dispuesto en el D.F.L. Nº 148, de 1981, de Educación; ley Nº 19.305; decreto supremo de Educación Nº 386 de 1998; lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política del Estado; oficios J.D. Nº C3/2002 J.D. Nº C4/2002, ambos de 8 de julio de 2002 suscritos por el Presidente de la Honorable Junta Directiva de la Universidad de Antofagasta y oficio del Tribunal Calificador de Elecciones de la Universidad de Antofagasta, Tricel Nº 018 de 4 de julio de 2002.
+D e c r e t o:
