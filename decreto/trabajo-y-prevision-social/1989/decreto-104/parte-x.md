@@ -1,0 +1,1 @@
+Nómbrase a don Héctor Santiago Plant Klapp, Constructor Civil, R.U.T. No. 5.204.251-8, en el cargo de Subsecretario de Previsión Social, a contar desde el 22 de Agosto de 1989. Se declara que por razones impostergables de buen servicio, el señor Plant Klapp deberá asumir de inmediato sus funciones, en la fecha indicada.
