@@ -1,0 +1,1 @@
+Artículo 10º.- El retiro o suspensión de los estudios por parte del becario deberá ser comunicado por escrito en el plazo máximo de 15 días, por el mismo alumno y por el encargado de becas del respectivo establecimiento educacional o institución de educación superior, al Secretario Regional Ministerial de Educación correspondiente.
