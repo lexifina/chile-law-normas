@@ -1,0 +1,4 @@
+DECLARA APLICABLE A LOS FUNCIONARIOS PROFESIONALES COLEGIADOS SIN TITULO DEL MINISTERIO DE LA VIVIENDA Y URBANISMO, SERVICIOS DEPENDIENTES E INSTITUCIONES DE LA VIVIENDA LO DISPUESTO EN EL ART. 63 DE LA LEY N.o 17.654
+Santiago, 8 de Junio de 1972.- Hoy se decretó lo que sigue:
+Núm. 287.- Vistos: lo dispuesto en el artículo 4.o transitorio de la ley número 16.391, y 8.o de la ley N.o 16.742,
+Decreto:
