@@ -1,0 +1,2 @@
+1.- Declárase la disolución de la Sociedad Cooperativa de Jardines Familiares Francisco de Aguirre Ltda., a contar de la fecha del cumplimiento del plazo previsto en sus estatutos para su duración.
+2.- La liquidación de la cooperativa queda a cargo de la comisión liquidora designada por la Junta General de Socios de la entidad, en conformidad a lo previsto en los estatutos de la cooperativa y del artículo 53º de la Ley General de Cooperativas.
