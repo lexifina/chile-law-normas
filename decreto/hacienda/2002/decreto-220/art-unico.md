@@ -1,1 +1,0 @@
-Artículo único: Ordénase al Servicio de Impuestos Internos tasar los bienes raíces No Agrícolas de todas las comunas del país, con vigencia a contar del 1º de julio del año 2003, con sujeción a las disposiciones de la ley Nº 17.235, sobre Impuesto Territorial.
