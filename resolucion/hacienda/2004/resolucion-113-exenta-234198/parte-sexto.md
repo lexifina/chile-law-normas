@@ -1,0 +1,1 @@
+Artículo sexto: Las excepciones al principio de publicidad de los actos de la Administración indicadas en la presente resolución deberán ser entendidas sin perjuicio de las atribuciones que sobre ellos correspondan a los organismos fiscalizadores del Estado, tanto políticos como jurisdiccionales.
