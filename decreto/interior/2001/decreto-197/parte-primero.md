@@ -1,0 +1,1 @@
+Artículo primero: Señálanse como afectadas por la catástrofe, derivada de las fuertes y persistentes lluvias ocurridas en la zona norte del país, originadas por el fenómeno conocido como invierno altiplánico a las comunas de Calama y San Pedro de Atacama, provincia de El Loa, II Región.
