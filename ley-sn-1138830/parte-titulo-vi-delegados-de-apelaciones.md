@@ -1,0 +1,6 @@
+TITULO VI.
+Delegados de Apelaciones.
+51. En cada Delegación [exclusa la de la residencia de la Corte de Apelaciones] existirá un Delegado de Apelaciones encargado de llevar la substanciacion de los recursos de esta clase hasta que se hallen en estado de pronunciarse sentencia, en cuyo caso remitirá el proceso cerrado y sellado a la Corte de Apelaciones.
+52. El Delegado decidirá por sí los artículos que se suscitaren durante la substanciacion; pero si ocurriese alguno cuya resolucion conceptuase grave y árdua, o se tratase de recibir nuevamente la causa a prueba, u otro de igual naturaleza, remitirá el proceso a la Corte de Apelaciones para que dicte la resolucion, y continúe conociendo hasta el fallo definitivo.
+53. Es oficialmente nombrado Delegado de Apelaciones el Alcalde que no habiendo entendido en la misma causa, ni como Conciliador, ni como Juez de primera instancia, tampoco tiene otra implicancia legal. En caso de implicancia les subrogan los funcionarios que señala esta lei para subrogarle en sus otras atenciones.
+La Corte de Apelaciones sin embargo puede cuando lo tuviere por conveniente nombrar para este cargo determinadas personas en aquellas Delegaciones que le pareciere.
