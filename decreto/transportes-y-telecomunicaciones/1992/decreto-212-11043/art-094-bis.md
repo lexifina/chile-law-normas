@@ -1,0 +1,1 @@
+Artículo 94º bis: La normativa que se contempla en este título será aplicable sólo a los servicios que hayan debido constituir garantías de correcta y fiel prestación del mismo, de conformidad con lo dispuesto por el artículo 4º, inciso segundo del presente reglamento.

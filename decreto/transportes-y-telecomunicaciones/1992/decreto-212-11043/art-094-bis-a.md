@@ -1,0 +1,1 @@
+Artículo 94º bis A: La aplicación de la sanción de cancelación del servicio, conforme a lo dispuesto por el artículo 92º precedente, dará lugar al cobro de todas las garantías de correcta y fiel prestación del servicio.
