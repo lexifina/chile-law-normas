@@ -1,0 +1,2 @@
+Anótese, regístrese en el Departamento de Abastecimiento y Remuneraciones, notifíquese, comuníquese, publíquese en el Diario Oficial y archívese.- Por orden del Presidente de la República, Claudio Orrego Larraín, Ministro de Bienes Nacionales.- José Miguel Insulza Salinas, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Paulina Saball Astaburuaga, Subsecretaria de Bienes Nacionales.
