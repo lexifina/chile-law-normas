@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Asamblea de Dios Internacional de Antofagasta'' con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de febrero de 1997, y 16 de marzo de 1998, otorgadas en la Notaría Pública de Antofagasta, de don Luis Horacio Chávez Zambrano.
