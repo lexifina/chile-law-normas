@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Económico y Social de Ranquil", que también podrá usar el nombre "Agencia de Desarrollo de Ranquil", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de noviembre de 2002 y 10 de septiembre de 2003, otorgadas en la Notaría Pública de Concepción, de don Enrique Herrera Silva.
