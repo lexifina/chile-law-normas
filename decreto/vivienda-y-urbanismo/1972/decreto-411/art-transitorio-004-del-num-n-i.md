@@ -1,0 +1,1 @@
+Artículo 4º.- El monto de la asignación de responsabilidad fijado por el presente Reglamento no será aumentado durante el año 1972, por aplicación de la ley Nº 17.654, de reajustes y remuneraciones del Sector Público.
