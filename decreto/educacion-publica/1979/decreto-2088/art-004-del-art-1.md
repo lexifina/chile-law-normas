@@ -1,0 +1,1 @@
+Artículo 4º- El profesor de curso o profesor jefe, deberá informar al Consejo de Profesores de Curso, a mediados y a fines de cada semestre, sobre el comportamiento y rendimiento de los alumnos de su curso, con el fin de que se analicen los casos especiales y se determine el tratamiento pedagógico que corresponda.

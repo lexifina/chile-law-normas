@@ -1,0 +1,2 @@
+Artículo 13º- Los profesores que asignen calificación semestral inferior a 4.0 deberán informar, por escrito, al profesor jefe respectivo, sobre los factores que, a su juicio, influyen en el bajo rendimiento de cada alumno afectado.
+Por su parte, el profesor jefe presentará al Orientador, si lo hubiere, y al Consejo de Profesores de Curso, una información de los casos a que se refiere el inciso precedente, con el objeto de que se adopten medidas pedagógicas que permitan una adecuada atención de los alumnos.
