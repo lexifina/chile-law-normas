@@ -1,0 +1,1 @@
+2.- Publíquese el presente Decreto en el Diario La Nación y Diario Oficial. Anótese, comuníquese, publíquese, regístrese y archívese.- Tulio Guevara Valle, Alcalde.- Erwin Saur Galindo, Secretario Municipal (I).
