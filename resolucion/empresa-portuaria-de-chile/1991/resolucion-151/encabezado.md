@@ -1,0 +1,4 @@
+FIJA TARIFAS DE ALMACENAMIENTO Y OTROS SERVICIOS (Resolución)
+Núm. 151.- Iquique, 20 de Marzo de 1991.- Vistos: Lo contemplado en el DS (TT. y TT.) No. 125 de fecha 01 de Agosto de 1990 publicado en el Diario Oficial del 11 de Enero de 1991; la Resolución No. 21 de 18.01.91, publicada en el Diario Oficial de 08.02.91; la facultad delegada por Resolución No. 250 de 21.12.81, de la Dirección del Servicio; las Resoluciones No. s. 0220, de 17.05.89; No. 0350 de 18.07.89; No. 0462 de 21.09.89; No. 4 de 08.01.90;
+No. 046 de 30.01.90; No. 0150 de 17.04.90; No. 0453 de 27.09.90, todas de la Administración del Puerto relacionadas con otros servicios y la necesidad de regular y optimizar la prestación de esos servicios; la conveniencia de refundir en un solo texto los valores tarifarios de la Administración del Puerto de Iquique, y en virtud de las atribuciones que me han sido conferidas en mi calidad de Administrador, dicto la siguiente
+Resolución:
