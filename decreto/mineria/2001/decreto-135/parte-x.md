@@ -1,0 +1,3 @@
+1º Acéptase, a contar del presente decreto supremo, la renuncia presentada por el Almirante don Miguel A. Vergara Villalobos, al cargo de Director de la Corporación Nacional del Cobre-Chile, en representación de la Armada de Chile, cargo que fue designado por decreto supremo Nº 114, de fecha 6 de abril de 2000.
+2º Desígnase, en su reemplazo, a contar de la fecha del presente decreto, al señor Contraalmirante AB don Alejandro Rosa Leighton, como Director de la Corporación Nacional del Cobre-Chile, en representación de la Armada de Chile por el período que resta al Director que reemplaza, es decir, hasta el 11 de marzo de 2002.
+3º El Contraalmirante, señor Rosa Leighton, debe asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
