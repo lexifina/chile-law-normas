@@ -1,0 +1,1 @@
+Artículo Nº 3: Todas las materias relativas al desarrollo urbano que no se encuentren normadas en ésta, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones y las demás disposiciones legales y reglamentarias vigentes sobre la materia.

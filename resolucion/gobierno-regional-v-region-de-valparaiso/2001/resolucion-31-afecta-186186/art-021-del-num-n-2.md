@@ -1,0 +1,2 @@
+Artículo Nº 21: De acuerdo a lo establecido en el artículo 2.4.1. de la Ordenanza de la Ley General de Urbanismo y Construcciones, los edificios que se construyan, amplíen o cambien de destino, deberán cumplir con la dotación mínima de estacionamientos que establece la presente Ordenanza Local, de acuerdo al destino de las edificaciones, considerando la superficie total del edificio.
+Las dimensiones libres mínimas de cada unidad de estacionamientos serán las determinadas en el artículo 4.11.9. de la Ordenanza General de Urbanismo y Construcciones.

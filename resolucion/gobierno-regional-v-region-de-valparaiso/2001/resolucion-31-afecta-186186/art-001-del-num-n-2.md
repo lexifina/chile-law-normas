@@ -1,0 +1,1 @@
+Artículo Nº 1: La presente ordenanza contiene normas referentes al uso del suelo, condiciones de subdivisión predial, de edificación y vialidad que se aplicarán dentro del área territorial del presente seccional graficado en el plano L.M. que se adjunta.

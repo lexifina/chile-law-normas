@@ -1,0 +1,1 @@
+Artículo Nº 7: Los términos empleados en la siguiente ordenanza corresponden a las definiciones expresadas en el artículo 1.1.2 del Capítulo 1 del Título 1 de la Ordenanza General de Urbanismo y Construcciones.
