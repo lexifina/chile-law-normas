@@ -1,0 +1,1 @@
+Artículo único: Elimínase en la Resolución Exenta N° 2.811 de 10 de junio de 1994, en el artículo 1° lebra B.-, la letra a), pasando a ser a), b), c), d), e) y f) las actuales b), c), d), e), f) y g).
