@@ -1,0 +1,2 @@
+Artículo 3º transitorio.- Durante el año 1930, del Fondo Común Municipal señalado en el inciso 2º del artículo 6º del presente Reglamento, se deducirá un tres por ciento que será destinado a financiar la aplicación de lo dispuesto en el artículo 2º transitorio del decreto ley Nº 2.868, de 1979.
+La distribución del monto total de dicho tres por ciento entre los Municipios creados por el citado decreto ley 2.868, se efectuará por el Ministerio del Interior, con informe del Intendente Regional respectivo.
