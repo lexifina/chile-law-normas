@@ -1,1 +1,0 @@
-Artículo 7°.- Los miembros de los Consejos de la Corporación de la Reforma Agraria y del Instituto de Desarrollo Agropecuario que tengan mandato vigente expirarán en sus funciones tan pronto como el Presidente de la República nombre a los Consejeros que le corresponde designar en dichas Instituciones de conformidad a la presente ley.
