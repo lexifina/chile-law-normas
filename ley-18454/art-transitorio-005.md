@@ -1,0 +1,1 @@
+Artículo 5°.- Las disposiciones contempladas en el artículo 14 B, nuevo, que se agrega al decreto ley N° 3.059, de 1979, mediante la letra l) del artículo 1°, no se aplicarán a las naves cuyos contratos de promesa u opción de compra se encontraren vigentes a la fecha de publicación de esta ley.
