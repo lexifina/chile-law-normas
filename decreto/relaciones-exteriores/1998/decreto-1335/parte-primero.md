@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de Chile decide dar el más estricto y fiel cumplimiento a la resolución Nº 1.160, de 31 de marzo de 1998, del Consejo de Seguridad de la Organización de las Naciones Unidas, que prohíbe a todos los Estados la venta o suministro de armamentos o material conexo a la República Federativa de Yugoslavia, incluida Kosovo.
