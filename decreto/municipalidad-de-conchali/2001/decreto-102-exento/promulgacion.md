@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese el presente decreto en el Diario Oficial, y transcríbase a los Departamentos Municipales, hecho, archívese.- Pilar Urrutia Aldunate, Alcaldesa.- Adela Fuentealba Labbé, Secretaria Municipal.
