@@ -1,0 +1,5 @@
+Cursa con alcance resolución Nº 46, de 2000, del Gobierno Regional Metropolitano
+Nº 8.746.- Santiago, 9 de marzo de 2001.
+La Contraloría General ha dado curso regular al instrumento del rubro, mediante el cual se modifica el Plan Regulador Metropolitano de Santiago en el sentido de incorporar al Sistema Vial Metropolitano la Autopista del Sol en la comuna de Maipú y establecer condiciones de ocupación de suelo en los sectores periféricos que indica, en el entendido de que respecto de lo dispuesto en su numeral 11, se cumplirá además de lo especificado, y en forma previa e integral las exigencias técnicas descritas en el informe de la Dirección de Obras Hidráulicas, remitido por Ord. SRM RM Nº 100, del año en curso, antecedente que no obstante haberse omitido en los vistos del acto en examen, se invoca como fundamento de la reconsideración requerida.
+Saluda atentamente a Ud., Arturo Aylwin Azócar, Contralor General de la República.
+Al señor Intendente y Presidente del Gobierno Regional Metropolitano de Santiago Presente
