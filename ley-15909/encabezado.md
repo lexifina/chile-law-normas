@@ -1,0 +1,4 @@
+LEY NUM. 15.909
+AUTORIZA LOS PRESTAMOS QUE SEÑALA A LA MUNICIPALIDAD DE TALCAHUANO Y A LA CORPORACION DE FOMENTO DE LA PRODUCCIÓN
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
