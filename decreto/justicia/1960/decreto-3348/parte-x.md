@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la Fundación Cultural y Agrícola de la Dehesa de Santiago, con domicilio en esta ciudad;
+2.o Apruébanse los estatutos por los cuales se ha de regir dicha Fundación, en los términos de que da constancia la escritura pública adjunta, otorgada ante el notario de Santiago don Enrique Morgan Torres, con fecha veintidós de Marzo de mil novecientos sesenta, y 3.o Se declara prohibido el expendio de bebidas alcohólicas en el local social.
