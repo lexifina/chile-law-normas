@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres Colegio Florida High School'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 39, de fecha 5 de noviembre de 1999, ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
