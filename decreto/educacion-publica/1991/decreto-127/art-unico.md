@@ -1,0 +1,1 @@
+Artículo único.- Decláranse Monumento Histórico los Castillo de Agüi y de San Carlos, ubicados en la península de Agüi, provincia de Chiloé y próximo a Amargos, provincia de Valdivia, respectivamente.
