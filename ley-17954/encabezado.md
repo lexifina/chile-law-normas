@@ -1,0 +1,3 @@
+AUTORIZA ERECCION, POR SUSCRIPCION POPULAR, DE UN MONUMENTO EN LA CIUDAD DE VALDIVIA AL PADRE DE LA PATRIA FRAY CAMILO HENRIQUEZ
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
