@@ -1,0 +1,2 @@
+1.- Aceptase a contar de la total tramitación del presente decreto, la renuncia voluntaria presentada por don Jaime Munro Pinochet, al cargo de Síndico Privado de Quiebras, para las Regiones V y Metropolitana.
+2.- Exclúyese de la Tercera Nómina Nacional de Síndicos, fijada por Decreto Supremo Nº 1.071, de 10 de noviembre de 1983, a don Jaime Munro Pinochet, por haber renunciado voluntariamente a su cargo.
