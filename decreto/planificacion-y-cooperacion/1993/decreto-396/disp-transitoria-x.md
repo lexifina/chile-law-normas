@@ -1,0 +1,1 @@
+Artículo transitorio.- Para la operación del Fondo de Desarrollo Indígena correspondiente al ejercicio presupuestario 1994, no regirá el plazo de seis meses a que se refiere el inciso segundo del artículo 3° del presente reglamento.
