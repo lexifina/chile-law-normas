@@ -1,0 +1,6 @@
+Artículo 16º.- Para la aplicación de normas sobre superficie de rasantes y distanciamiento, regirá lo dispuesto en el artículo N° 479 de la Ordenanza General de Construcciones y Urbanización, sin perjuicio de lo establecido sobre esta materia en el Capítulo IV de la presente ordenanza.
+En las zonas en que se permita la construcción continua hasta una altura determinada, las rasantes dentro de las cuales deberá inscribirse la construcción aislada que se levante sobre ella, se aplicará a partir de dicha altura máxima fijada para la continuidad.
+Cuando dos predios contiguos pertenezcan a zonas diferentes, en las fachadas que enfrenten al deslinde común se aplicará en ambos predios las normas más restrictivas en lo referente a la altura de la edificación continua y aplicación de rasantes.
+En las zonas en que se permite la edificación continua, la profundidad de ésta será libremente determinada por el propietario.
+Para la aplicación del Art. N° 479, cuando 2 predios o 1 predio y la calle se encuentren a distinto nivel, la rasante respectiva se aplicará en el promedio del desnivel producido en el eje del deslinde, medidos en todos y cada uno de los puntos que forman dicho deslinde.
+La altura de las edificaciones se medirá desde el nivel de solera, en el punto medio del frente predial.

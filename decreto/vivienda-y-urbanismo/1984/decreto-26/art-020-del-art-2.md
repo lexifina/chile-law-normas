@@ -1,0 +1,1 @@
+Artículo 20º.- La ejecución de obras de urbanización y de edificación deberán cumplir con lo establecido en el Cap. II, Título III del DFL N° 458 V. y U. de 1975, Ley General de Urbanismo y Construcciones.
