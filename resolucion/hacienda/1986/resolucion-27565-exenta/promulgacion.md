@@ -1,0 +1,1 @@
+Anótese, comuníquese y notifíquese.- Por orden del Director, Tom s Bravo Cuervo, Director Regional. Lo que transcribo a Ud. para su conocimiento y demás fines.- Saluda a Ud.- Myrelia Pérez Rodríguez, Secretaria Regional.
