@@ -1,0 +1,2 @@
+1.- Desígnase al Abogado don Claudio Alejandro Venegas Basualto, Rut. 10.274.333-4, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 15 de diciembre de 2003, con jurisdicción en todas las comunas de la III Región.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la III Región.
