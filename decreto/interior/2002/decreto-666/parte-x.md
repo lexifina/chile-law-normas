@@ -1,0 +1,1 @@
+Desde el 1º al 10 de octubre de 2002 y mientras permanezca ausente del territorio nacional, me sobrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior don José Miguel Insulza Salinas.
