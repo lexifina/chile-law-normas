@@ -1,0 +1,1 @@
+Artículo tres: Las especies arbóreas que se encuentran en predios eriazos particulares urbanos o rurales, abiertos e incultos, quedarán protegidos por las disposiciones de esta Ordenanza, mientras su dueño no proceda a cerrarlos.
