@@ -1,0 +1,1 @@
+Artículo único.- Concédese al administrador de la Quinta Normal de Agricultura, don Enrique Cousiño, el derecho de jubilar con el goce de una pension de siete mil pesos ($ 7,000) al año, igual al sueldo asignado a su empleo en la lei de presupuestos vijente.
