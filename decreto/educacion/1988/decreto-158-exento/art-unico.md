@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Exento de Educación No. 113 de 1987 en el sentido de autorizar al Instituto Profesional de la Araucanía ubicado en Avda. Alemania No. 0587, Temuco, para ofrecer a partir del segundo semestre académico de 1988 la carrera de Educación Parvularia conducente al título de Educador de Párvulos.
