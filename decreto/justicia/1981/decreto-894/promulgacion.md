@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Mónica Madariaga Gutiérrez, Ministro de Justicia.- Sergio Fernández Fernández, Ministro del Interior.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud.- Francisco José Folch Verdugo, Subsecretario de Justicia.
