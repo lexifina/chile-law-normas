@@ -1,0 +1,2 @@
+Acordada en Santiago, a 6 de Abril de 1973, por la unanimidad de los miembros de la Comisión Tripartita para la Industria Textil, señores Luis Navarro Vásquez, Joaquín Farías Aliste y Rubén Bravo Vera, en representación de los trabajadores; Víctor Valech Sarquis, Gonzalo López Samaniego y Daniel Sánchez Caballero, en representación de los empleadores, y Mario Yáñez Riffo, Duhamel Aravena Astudillo y Omer Williamson González, en representación del Gobierno.
+Comuníquese, archívese y publíquese.- Rafael Venegas Cortés, Secretario.
