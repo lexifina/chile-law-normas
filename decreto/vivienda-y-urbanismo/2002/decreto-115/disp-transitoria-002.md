@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Durante los primeros dos años de vigencia del presente decreto las construcciones a que se refieren los números 4 y 5 del artículo 5.1.25. no estarán sujetas a la obligación de contar con revisión de proyecto de cálculo estructural.
