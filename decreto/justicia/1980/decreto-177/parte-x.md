@@ -1,0 +1,4 @@
+1.- Déjase sin efecto el decreto supremo N° 93, de 16 de Enero de 1980, del Ministerio de Justicia.
+2.- Concédese personalidad jurídica a la corporación denominada "Federación de Clubes de Leones del Distrito T-Dos Chile- Centro", con domicilio en la ciudad de Santiago, Región Metropolitana.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 10 de Diciembre de 1976 y 24 de Enero de 1980, otorgadas ante los notarios de Santiago, don Víctor Bianchi Pacheco, suplente del titular don Andrés Rubio Flores y ante este último, respectivamente.
+4.- La corporación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
