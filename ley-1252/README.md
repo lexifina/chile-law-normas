@@ -1,0 +1,6 @@
+# Ley 1.252: BIBLIOTECA DEL CONGRESO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=22505&idVersion=1899-09-02>
+- Date: 1899-09-02 (LeyChile (BCN), versión «Única» vigente desde el 2 de septiembre de 1899 (1899-09-02); publicada en el Diario Oficial el 2 de septiembre de 1899, promulgada el 2 de septiembre de 1899)
+- Text layer: html
+- Units: 1
