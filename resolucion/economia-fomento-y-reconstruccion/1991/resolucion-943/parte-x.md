@@ -1,3 +1,0 @@
-Por resolución No. 943 de 14 de Agosto de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA DEL ESTRECHO S.A., R.U.T. No. 96.514.230-4, domiciliada en Moneda 856, Depto.
-No. 609, Santiago, para ampliar actividades pesqueras de transformación, en orden a incorporar a las líneas de procesos autorizadas por resolución No. 1.073, de 1987, los siguientes recursos hidrobiológicos: Caracol piquilhue, caracol trophon, caracol trumulco.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
