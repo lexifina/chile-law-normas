@@ -1,0 +1,1 @@
+"Artículo único. Autorízase la salida del territorio nacional, a contar desde el día 22 de mayo de 1960, y hasta por diez días de delegaciones de las Escuelas Militar, Naval y de Aviación, compuestas en total por 99 hombres, las que concurrirán a las festividades del sesquicentenario de la Independencia de la República Argentina".
