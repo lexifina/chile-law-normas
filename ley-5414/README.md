@@ -1,6 +1,6 @@
 # Ley 5.414: FIJA SUELDOS Y GRATIFICACIONES A FUNCIONARIOS Y EMPLEADOS DEL PODER JUDICIAL, INCLUYENDO EN EL AUMENTO AL PERSONAL DEL SERVICIO MEDICO LEGAL; ELEVA IMPUESTOS ESTABLECIDOS EN LETRA G) DEL ARTICULO 9.O DE LA LEY 4,565, DE 31 DE ENERO DE 1929, QUE AUMENTO AQUELLOS SUELDOS; ESTABLECE IMPUESTOS PARA ACTOS JURIDICOS Y CERTIFICADOS JUDICIALES; MULTAS, OTROS IMPUESTOS; SALAS DE QUE SE COMPONDRA LA CORTE DE APELACIONES DE SANTIAGO; AUMENTA EL NUMERO DE SUS MIEMBROS, Y CREA PLAZAS DE RELATOR Y DE OFICIAL DE SALA PARA LA MISMA CORTE.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25103&idVersion=1934-11-10>
-- Date: 1934-11-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de noviembre de 1934 (1934-11-10); publicada en el Diario Oficial el 12 de febrero de 1934, promulgada el 9 de febrero de 1934)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25103&idVersion=1934-12-29>
+- Date: 1934-12-29 (LeyChile (BCN), versión «Última Versión» vigente desde el 29 de diciembre de 1934 (1934-12-29))
 - Text layer: html
 - Units: 20
