@@ -1,0 +1,1 @@
+Anótese, infórmese a Intendencia Regional, VIII Región del Bío-Bío, a la Gobernación Provincial de Arauco-Lebu, transcríbase a los Departamentos Municipales, a la Tenencia de Carabineros de Los Alamos, publíquese en el Diario Oficial y archívese.- Patricio Pacheco Cabezas, Alcalde.- José Luis Vial González, Secretario Municipal.
