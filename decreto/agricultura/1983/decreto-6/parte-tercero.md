@@ -1,0 +1,1 @@
+Tercero: El mencionado instituto deberá enviar tres ejemplares de dichas normas, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y, además proporcionar gratuitamente la misma cantidad de ejemplares a los organismos fiscales y semifiscales que tengan relación con la materia de que se trata.
