@@ -1,0 +1,2 @@
+Artículo segundo.- El Director, como representante legal de los patrimonios, podrá celebrar y ejecutar todos los actos, contratos civiles, comerciales, administrativos o de cualquier otra naturaleza conducentes al cumplimiento de su cometido.
+La representación judicial y extrajudicial de los patrimonios corresponderá al Administrador, quien, para estos efectos, tendrá todas las facultades del artículo 7° del Código de Procedimiento Civil.
