@@ -1,1 +1,0 @@
-Artículo único.- Renuévanse las facultades conferidas a la Caja Central de Ahorros y Préstamos por el decreto ley Nº 974, de 1975, durante el año 1976, y respecto de las atribuciones que se señalan en el artículo 2º de dicho decreto ley entiéndanse referidas al período que finalizó el 31 de Diciembre de 1975.
