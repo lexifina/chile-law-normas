@@ -1,0 +1,1 @@
+Artículo ... Los fondos acumulados que existan actualmente por aplicación de la ley 13.333, de 16 de julio de 1959, serán destinados por la Municipalidad de Puchuncaví como aporte a la Dirección de Obras Sanitarias para la ejecución de la obras de instalación del servicio de agua potable en la comuna.
