@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 42 EXENTA, DE 1985
+Núm. 673 exenta.- Santiago, 17 de marzo de 1998.- Vistos: Lo dispuesto en los artículos 23 y 26 del decreto supremo Nº 404, de 2 de noviembre de 1983, del Ministerio de Salud y sus modificaciones, que aprueba el Reglamento de Estupefacientes; en los artículos 23 y 25 del decreto supremo Nº 405, de 2 de noviembre de 1983, del Ministerio de Salud y sus modificaciones, que aprueba el Reglamento de Productos Psicotrópicos; en la resolución Nº 520, de 1996, de la Contraloría General de la República y teniendo presente las facultades que me confiere el decreto ley Nº 2.763, de 1979, dicto la siguiente:
+R e s o l u c i ó n:
