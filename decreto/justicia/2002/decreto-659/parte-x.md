@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para la Rehabilitación, Integración y Desarrollo de Personas con Discapacidad Fe y Esperanza, "FUNFE" ", con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de diciembre de 2001 y 24 de junio de 2002, ambas otorgadas en la Notaría Pública de San Antonio, de doña Ximena Ricci Díaz.
