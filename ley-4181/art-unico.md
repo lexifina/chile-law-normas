@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que ratifique el Estatuto de la Corte Permanente de Justicia Internacional, subscrito en Ginebra, el 16 de Diciembre de 1920, por los Delegados de Chile a la Sociedad de las Naciones.
