@@ -1,0 +1,2 @@
+1.- Revócase la autorización otorgada por resolución exenta Nº 2.295 de 13 de marzo de 2001, a la sociedad "Centro de Educación y Capacitación Tecnológico Futuro Limitada", RUT Nº 77.545.030-4, para actuar como organismo técnico de capacitación, cancelándose su inscripción en el Registro Nacional pertinente.
+2.- Notifíquese la presente resolución al organismo sancionado mediante carta certificada y publíquese un extracto de la misma en el Diario Oficial, dentro del plazo de treinta días contados desde la fecha de su dictación.
