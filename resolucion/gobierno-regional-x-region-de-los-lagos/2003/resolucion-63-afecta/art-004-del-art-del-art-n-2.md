@@ -1,0 +1,1 @@
+ARTICULO 4 : De conformidad a la Ley General de Urbanismo y Construcciones, corresponde a la Dirección de Obras Municipales de Fresia la responsabilidad en la aplicación de las normas de la presente Ordenanza Local y a la Secretaría Ministerial de Vivienda y Urbanismo de la Xa. Región, de Los Lagos, la supervisión de su cumplimiento y la interpretación técnica de ellas.

@@ -1,0 +1,1 @@
+1.- Apruébase el Plan Regulador Comunal de Fresia, Comuna de Fresia, Provincia de Llanquihue, en conformidad a lo indicado en la Memoria Explicativa, el Estudio de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y el Plano Código PRC-FRE Nº 1, confeccionado a escala 1:2000, por la Dirección de Obras Municipales y el Asesor Técnico del municipio.
