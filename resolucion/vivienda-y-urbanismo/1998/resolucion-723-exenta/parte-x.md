@@ -20,14 +20,10 @@ Requisitos y condiciones generales y especiales para el llamado:
 ALTERNATIVAS OFRECIDAS
 Oferta Nº1:
 Programa de Vivienda Básica Serviu
-Comuna :Santa Bárbara
-Número de viviendas :141 Viviendas
-Modalidad :Serviu
-Alternativa de postulación :Individual - Colectiva
-Valor promedio vivienda :286 U.F.
-Monto subsidio habitacional :Hasta 140 U.F.
+Comuna :Santa Bárbara Número de viviendas :151 Viviendas Modalidad :Serviu Alternativa de postulación Valor promedio vivienda :312 U.F.
+Monto subsidio habitacional :180 U.F.
 Ahorro mínimo postulación :6 U.F.
-Ahorro mínimo asignación :11,5 U.F.
+Ahorro mínimo asignación :12,5 U.F.
 Fecha acreditación ahorro :30 de septiembre de 1998.
 Ubicación :Sector urbano de Santa
 Bárbara
@@ -51,14 +47,10 @@ madera forradas con
 internit, piso fléxit.
 Oferta Nº3:
 Programa de Vivienda Básica Serviu
-Comuna :Quilaco
-Número de viviendas :94 viviendas
-Modalidad :Serviu
-Alternativa de postulación :Individual - Colectiva
-Valor promedio vivienda :287 U.F.
-Monto subsidio habitacional :140 U.F.
+Comuna :Quilaco Número de viviendas :94 viviendas Modalidad :Serviu Alternativa de postulación Valor promedio vivienda :312 U.F.
+Monto subsidio habitacional :180 U.F.
 Ahorro mínimo postulación :6 U.F.
-Ahorro mínimo asignación :11,5 U.F.
+Ahorro mínimo asignación :12,5 U.F.
 Fecha acreditación ahorro :30 de septiembre de 1998
 Ubicación :Sector urbano Quilaco
 Características viviendas :Viviendas pareadas 2
