@@ -1,0 +1,1 @@
+Artículo transitorio. En las elecciones parlamentarias que se verifiquen en 1961, queda prohibida toda clase de propaganda por la prensa o radio antes del mes anterior al día de la elección. En caso de contravención se aplicará a los infractores la multa que se señala en el inciso final del artículo 7° de la ley 12.891."
