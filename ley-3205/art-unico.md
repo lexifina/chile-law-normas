@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir la suma de diez mil ochenta pesos ($ 10,080) en el pago de los sueldos devengados en 1915 por las clases que desempeñaron la directora i sub-directora de la Escuela Normal de Precetoras de La Serena, i la sub-directora de la Escuela Diurna de Aplicacion anexa al mismo Establecimiento.
