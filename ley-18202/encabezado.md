@@ -1,0 +1,3 @@
+AUTORIZA AL SUPERINTENDENTE DE BANCOS E INSTITUCIONES FINANCIERAS PARA SUSPENDER EL FUNCIONAMIENTO DE LAS ENTIDADES FINANCIERAS
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
