@@ -1,1 +1,0 @@
-Artículo 2°.- Si la propiedad arrendada hubiere sido destruida parcialmente por el terremoto del 24 de Enero, la rebaja de la renta a que se refiere el artículo anterior, se hará proporcionalmente, también, a la parte que hubiere quedado habitable.
