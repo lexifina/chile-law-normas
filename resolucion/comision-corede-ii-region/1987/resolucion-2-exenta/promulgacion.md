@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese.- Helmut Kraushaar Scheuch, Brigadier General, Intendente II Región, Presidente Comisión.- Julio Campo Herreros, Ministro I. Corte de Apelaciones Antofagasta.- Héctor Abasolo Navarro, Contralor Regional de Antofagasta, Contraloría General de la República.
