@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se declara que la suma de ciento sesenta mil pesos ($ 160,000), consignada en el ítem 3,746, partida 28 del Presupuesto del Ministerio del Interior, debe destinarse a la organizacion i esplotacion de los servicios de desagües de La Serena, Curico, Chillan u Valdivia.
