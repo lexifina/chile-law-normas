@@ -1,0 +1,1 @@
+1º Apruébanse los criterios y metodología de selección de grupos, requisitos y condiciones del Llamado para postular al Programa de Subsidios Entornos Año 2005, uno de cuyos ejemplares se acompaña y que se entenderá formar parte integrante de la presente resolución.
