@@ -1,0 +1,2 @@
+Artículo noveno: Las infracciones a las normas contenidas en la presente Ordenanza serán sancionadas con multa de hasta cinco unidades tributarias mensuales, cumpliendo su conocimiento al Juzgado de Policía Local competente, previa denuncia de Carabineros o Inspectores Municipales.
+Sin perjuicio de lo anterior, y a requerimiento de la Municipalidad, el Juzgado de Policía Local podrá decretar la clausura de un determinado establecimiento, de conformidad a lo señalado en su ley sobre Organización, Atribuciones y Funcionamiento.
