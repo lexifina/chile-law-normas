@@ -1,0 +1,2 @@
+Por resolución Nº2.359, de 23 de noviembre de
+2001, de esta Subsecretaría, apruébase el proyecto de manejo y explotación de recursos bentónicos del área de manejo correspondiente al sector denominado Marín Balmaceda Sector B, XI Región, individualizada en el artículo 1º) Nº5 del DS Nº264 de 2000 del Ministerio de Economía, Fomento y Reconstrucción, presentado por el SINDICATO DE TRABAJADORES INDEPENDIENTES DE LA PESCA ARTESANAL DE PUERTO RAUL MARIN BALMACEDA.
