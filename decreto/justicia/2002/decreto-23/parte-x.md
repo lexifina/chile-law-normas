@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Club de Yates Marina Pingueral", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 261, con fecha 3 de abril de 2001, ante el Notario Público de Talcahuano, don Juan Roberto Arias Garrido, y la escritura pública otorgada con fecha 18 de octubre de 2001, ante el Notario Público de Concepción don Jorge Condeza Vaccaro.
