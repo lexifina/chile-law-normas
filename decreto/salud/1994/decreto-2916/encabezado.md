@@ -1,0 +1,3 @@
+PONE TERMINO A NOMBRAMIENTO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA XI REGION
+Núm. 2.916.- Santiago, 28 de Noviembre de 1994.- Visto: Los antecedentes adjuntos, la Resolución N° 421 de 1990 del Ministerio de Salud, lo dispuesto en los Artículos 4° inciso séptimo, 14° y 75° letra a) de la Ley N° 18.834, 61° de la Ley N° 19.175, 14° del Decreto Ley 2.763 de 1979, 27° del Decreto Supremo N° 395 de 1979, aprobatorio del Reglamento Orgánico del Ministerio de Salud y teniendo presente las facultades que me confiere el Art. 32° N° 12 de la Constitución Política de la República de Chile;
+Decreto:
