@@ -1,0 +1,1 @@
+Segundo.- El propietario del predio individualizado en este decreto, sus administradores, arrendatarios, asentados o cualquier otra persona que lo explote por cualquier título, solamente podrán explotar sus árboles en la forma, lugar y condiciones que señale este Ministerio de Agricultura, a través del Servicio Agrícola y Ganadero.
