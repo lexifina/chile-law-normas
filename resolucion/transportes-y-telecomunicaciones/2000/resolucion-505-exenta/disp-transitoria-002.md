@@ -1,0 +1,1 @@
+Segunda: En los casos en que existieran antenas que no cumplan con lo dispuesto en el artículo tercero de la presente norma, las concesionarias dispondrán de un plazo máximo de 6 meses a contar de su entrada en vigencia para dar cumplimiento a lo estipulado.
