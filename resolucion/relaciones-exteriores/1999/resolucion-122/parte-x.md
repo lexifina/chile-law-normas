@@ -1,4 +1,0 @@
-1. Déjase sin efecto a contar de esta fecha la resolución Nº10 de 1998.
-1. Desígnase a contar de esta fecha en el siguiente orden de subrogancia a los funcionarios que actuarán como Director General Administrativo, en ausencia o impedimento del titular.
-- Señor Pedro Antonio Barros Urzúa (Run Nº 4.486.941-1), Ministro Consejero o Cónsul General de 1ª clase, 2ª categoría exterior, de la Planta de Servicio Exterior. - Señor Claudio Henríquez Arce (Run Nº 5.641.977-2), Directivo Jefe de Departamento grado 5 de la E.U.S. - Señora Rebeca Avilés Donoso (Run Nº 6.086.452-7), Directivo Jefe de Departamento grado 8 de la E.U.S.
-2. El Director General Administrativo Subrogante asumirá sus funciones, en caso de ser necesario, a contar de esta fecha, sin esperar la total tramitación de la presente resolución.
