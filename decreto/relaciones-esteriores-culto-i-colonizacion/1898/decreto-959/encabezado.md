@@ -1,0 +1,1 @@
+Núm. 959.- Santiago, 23 de setiembre de 1898.- Por cuanto entre el Ministro de Relaciones Esteriores de Chile i el Enviado Estraordinario i Ministro Plenipotenciario de la República Arjentina, debidamente autorizados por sus respectivos Gobiernos, se han suscrito las actas cuyo texto literal se copia en seguida:
