@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación de Leyes y Reglamentos de la Contraloría General de la República.- J. ALESSANDRI R._ Luis Mackenna S.- Sótero del Río G.- Carlos Martínez S.- Luis Escobar C.- Patricio Barros A.- Benjamín Cid Q.- Luis Pereira L.- Ernesto Pinto L.- Hugo Gálvez G.- Orlando Sandoval V.- Paulino Varas.- Joaquín Prieto C.- Enrique Ortúzar E.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- Carlos Reed Valenzuela, Subsecretario de Hacienda.
