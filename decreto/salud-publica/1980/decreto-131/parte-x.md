@@ -1,0 +1,4 @@
+Artículo 9º.- La Comisión contará con una Secretaria que estará a cargo de un funcionario de la Central que designe su Director, con la aprobación del Presidente.
+El Secretario de la Comisión será ministro de fe de sus acuerdos y resoluciones; deberá llevar actas de cada sesión ordinaria y extraordinaria que ella celebre, en las que se dejará constancia, en forma sucinta y clara, de sus determinaciones, así como de las razones y antecedentes en que éstas se funden.
+Dichas actas se transcribirán, dentro de los cuatro días posteriores a cada sesión, a cada uno de los integrantes de la Comisión y deberán aprobarse en la sesión ordinaria siguiente que ella celebre.
+Corresponderá, asimismo, a la secretaría despachar las citaciones a sesiones ordinarias o extraordinarias; prestar todo el apoyo administrativo inmediato que requiera la Comisión y, en general, desempeñar las demás funciones o tareas que ella le encomiende.
