@@ -1,2 +1,1 @@
-ARTICULO 5° El pasaporte ordinario es válido por cinco años y a su vencimiento sólo podrá otorgarse uno nuevo válido por el mismo período. No obstante, el pasaporte familiar tendrá su plazo de validez limitado, además, a la fecha en que el mayor de los hijos que figure en él cumpla dieciocho años.
-El Artículo 3° del Decreto Supremo N° 26, del Ministerio de Justicia, publicado en el "Diario Oficial" de 19 de Abril de 1995, ordenó su vigencia a contar de 30 días después de su publicación en el Diario Oficial.
+ARTICULO 5° El pasaporte ordinario es válido por cinco años y a su vencimiento sólo podrá otorgarse uno nuevo válido por el mismo período.
