@@ -1,0 +1,1 @@
+Segundo.- Establécese como Región de Producción Vitivinícola denominada Pisquera (Zona Pisquera), a que se refiere la letra a) del artículo 43º de la ley Nº 17.105, a todos los valles y sectores comprendidos dentro de las provincias de Atacama y Coquimbo.
