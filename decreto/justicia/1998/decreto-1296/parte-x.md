@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Sociedad Médica de Valdivia'', con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 7 de noviembre de 1996, y 24 de julio de 1998, otorgada ante los Notarios Públicos de Valdivia, doña Carmen Podlech Michaud, y don Conrado Zulch Herrmann, suplente de la anterior, respectivamente.
