@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación N° 460, de 1° de agosto de 1995, se ha modificado, a contar del presente año escolar, el decreto supremo exento de Educación N° 363 de 1994, que aprobó un plan y programa especial de estudio de educación media humanístico-científica de adultos al Centro Integral de Educación de Talca (C.I.E.T.).
