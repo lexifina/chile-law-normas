@@ -1,0 +1,1 @@
+1° Declárase libre de las enfermedades conocidas como "Nemátodo dorado de la papa" (Globodera rostochiensis, W ) y "marchitez bacteriana de la papa" (Pseudomonas solanacearum) a la X Región y a la Provincia de Cautín, en la IX Región.
