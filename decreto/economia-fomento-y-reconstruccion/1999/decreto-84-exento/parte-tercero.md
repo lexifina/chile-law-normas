@@ -1,0 +1,1 @@
+Artículo tercero.- Autorízase al vehículo señalado en el artículo anterior para circular durante los días sábado, domingo y festivos, exento de la obligación de usar el disco distintivo, en atención a lo expuesto en el segundo considerando del presente decreto.
