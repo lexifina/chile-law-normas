@@ -1,0 +1,5 @@
+INFORME DECRETO SUPREMO Nº855-99: CREA PRODUCTOS FARMACEUTICOS COMPLEMENTARIOS: PRORROGA PLAZO PUESTA EN VIGENCIA
+1. El decreto supremo Nº855 de 1999 del Ministerio de Salud, publicado en el Diario Oficial del 31 de julio del mismo año, creó los productos farmacéuticos complementarios. En sus dos artículos transitorios establece un plazo de seis meses, desde la fecha de publicación en el Diario Oficial, para la vigencia de las disposiciones relativas a la presentación del registro sanitario así como su importación, fabricación, distribución o expendio de dichos productos.
+2. El plazo vence el día 31 de enero del presente año y según lo dispuesto, estos productos farmacéuticos debían comercializarse en farmacias y almacenes farmacéuticos, lo cual no satisface a las partes interesadas.
+3. En este momento está en estudio una modificación al decreto supremo Nº466 de 1984 que amplía los canales de comercialización de estos productos farmacéuticos, por tal razón debería prorrogarse la vigencia del decreto supremo Nº855 de 1999, para ser consecuente con el control sanitario efectivo de los productos.
+Dr. Rodrigo Salinas Ríos, Subsecretario de Salud (S).
