@@ -1,0 +1,1 @@
+Artículo único.- Prorrogase la vigencia del mandato del Consejo Directivo Provisorio de la Caja de Previsión Social de los Comerciantes, Pequeños Industriales, Transportistas e Independientes hasta el 31 de Diciembre de 1974.
