@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Bienestar de los Trabajadores de Cobre Cerrillos S.A.'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de mayo de 2000 y 6 de febrero de 2001, ambas otorgadas en la Notaría Pública de Santiago de don Raúl Iván Perry Pefaur.
