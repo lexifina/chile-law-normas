@@ -1,0 +1,3 @@
+Modifícase el Decreto Supremo N° 466, del 28 de Abril de 1992, del Ministerio del Interior, que reglamenta el sistema de renegociación y de subvención para deudas provenientes de precios o saldos de precios de ventas o asignaciones de viviendas o infraestructuras sanitarias, adquiridas o construidas con recursos del Fondo Social Presidente de la República y del Fondo Nacional de Desarrollo Regional, en el siguiente sentido:
+a) En el artículo sexto, sustitúyase el guarismo "300" por "450".
+b) En el artículo noveno, reemplázase la frase "31 de Diciembre de 1992" por las expresiones "30 de Junio de 1993".
