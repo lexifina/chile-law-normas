@@ -1,0 +1,1 @@
+Artículo único: Prorrógase el plazo previsto en el artículo transitorio del decreto supremo Nº 67, de 2001, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, hasta el 30 de noviembre de 2001.
