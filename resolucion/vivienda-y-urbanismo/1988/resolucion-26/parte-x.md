@@ -1,0 +1,1 @@
+Apruébase la modificación del Plan Regulador Comunal de Nogales, contenido en el D.S. Nº 99 del 14 de Junio de 1984, en el sentido de establecer un nuevo límite urbano en el centro poblado de El Melón, de acuerdo a la Ordenanza, Memoria y plano gráfico escala 1:5.000 que se acompañan.
