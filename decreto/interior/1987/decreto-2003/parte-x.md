@@ -1,0 +1,1 @@
+Artículo único: El Programa "Becas Presidente de la República", contempla para el año 1987 un máximo de 12.000 Beneficios. La distribución de ellos entre los alumnos de la Enseñanza Media y Superior, se hizo conforme lo propuesto por el Consejo Central al Presidente de la República.
