@@ -1,0 +1,1 @@
+Artículo 5.o Para los efectos de la actual ley de retiro de Carabineros, que exige diez años de servicios en la institución para acogerse a sus beneficios, déjase sin efecto esta exigencia para aquellos que les falte menos de seis meses para cumplir los diez años, siempre que tengan otros servicios en las instituciones armadas.
