@@ -1,0 +1,1 @@
+Nómbrase, como titular y a contar desde el 11 de marzo de 2000, a don Alvaro Humberto Abel Díaz Pérez (RUN Nº6.109.841-0), en el cargo de Subsecretario de Economía, Fomento y Reconstrucción, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
