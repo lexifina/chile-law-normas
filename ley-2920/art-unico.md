@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para pagar al diario "La Union" la cantidad de dos mil dieciseis pesos, veintiocho centavos ($ 2,016.28) que se adeudan por la publicacion de las sesiones del Senado correspondientes a los meses de Enero i Febrero del año en curso.
