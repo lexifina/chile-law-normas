@@ -1,0 +1,1 @@
+ARTICULO SEGUNDO: La Ordenanza sobre derechos, permisos y concesiones, aprobada por Decreto Exento No. 432, de fecha 30 de Octubre de 1985, seguirá vigente durante el año 1987, en todas sus disposiciones que no hayan sido modificadas o derogadas por el presente Decreto.
