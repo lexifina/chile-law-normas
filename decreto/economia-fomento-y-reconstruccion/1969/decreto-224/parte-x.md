@@ -1,0 +1,2 @@
+Reemplázase el artículo 2.º del decreto de este Ministerio N.º 1.367, de 12 de Noviembre de 1968, por el siguiente:
+"Toda contratación de empréstitos o préstamos mediante emisiones de bonos o debentures, sólo podrá ser acordada por el Consejo de la Corporación con el voto favorable de la mayoría absoluta de los Consejeros en ejercicio, en sesión especialmente convocada al efecto y previo informe de la Comisión Nacional del Ahorro".
