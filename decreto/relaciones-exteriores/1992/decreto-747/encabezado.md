@@ -1,0 +1,6 @@
+PROMULGA EL PROTOCOLO FACULTATIVO DEL PACTO INTERNACIONAL DE DERECHOS CIVILES Y POLITICOS
+No 747.
+PATRICIO AYLWIN AZOCAR
+Presidente de la República de Chile
+POR TANTO, con fecha 16 de diciembre de 1966 la Asamblea General de la Organización de las Naciones Unidas, mediante la Resolución 2.200 A, adoptó el Protocolo Facultativo del Pacto Internacional de Derechos Civiles y Políticos, instrumento este último promulgado por Decreto Supremo No.778, de 1976, del Ministerio de Relaciones, y publicado en el Diario Oficial de 29 de abril de 1989 .
+Y POR CUANTO, dicho Protocolo Facultativo ha sido aceptado por mí, previa aprobación del Congreso Nacional, según consta en el Oficio No.1.979 del Honorable Senado, de 21 de enero de 1992; y el Instrumento de Adhesión se depositó con fecha 27 de mayo de 1992 ante el Secretario General de la Organización de las Naciones Unidas, con la siguiente Declaración: "La competencia que el Gobierno de Chile reconoce al Comité de Derechos Humanos para recibir y considerar comunicaciones de individuos se entiende conferida respecto a hechos posteriores a la entrada en vigencia del Protocolo Facultativo para este Estado o, en todo caso, a hechos cuyo principio de ejecución sea posterior al 11 de marzo de 1990".
