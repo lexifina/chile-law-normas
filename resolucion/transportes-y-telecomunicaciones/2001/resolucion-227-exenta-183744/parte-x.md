@@ -4,14 +4,16 @@ Por resolución exenta del Ministerio de Transportes y Telecomunicaciones Nº 22
 - Sistema radiante : Direccional con polarización
 vertical, 8 antenas dipolo
 abierto, de 8,8 dBd de
-ganancia máxima, con un azimut
-de radiación máxima en 905°, y
-una altura del centro de
-radiación de 39 m., montado
-sobre una torre de 48 m. de
-altura.
-- Diagrama de radiación horizontal, de acuerdo a la siguiente tabla:
-NOTA: VER TABLA EN DIARIO OFICIAL DE 07.04.2001, PAGINA 9
+ganancia máxima, con un
+azimut de radiación máxima
+en 90º, y una altura del
+centro de radiación de 39 m.,
+montado sobre una torre de
+48 m. de altura.
+- Diagrama de radiación horizontal, de acuerdo
+a la siguiente tabla:
+NOTA: VER TABLA EN DIARIO OFICIAL DE 07.04.2001,
+PAGINA 9
 - Ubicación del estudio : Antonio Bellet Nº 223,
 Providencia, Región
 Metropolitana.
@@ -24,6 +26,7 @@ Constitución, VII Región.
 - Coordenadas geográficas: 35º20'11" Latitud Sur
 72º24'56" Longitud Oeste.
 Los plazos serán los que se indican a continuación:
-Inicio de Obras: 5 días; Término de Obras: 25 días; Inicio de Servicio: 59 días.
+Inicio de Obras: 5 días; Término de Obras: 25 días;
+Inicio de Servicio: 59 días.
 Todo estos plazos se cuentan a partir de la fecha de publicación en el Diario Oficial del decreto que otorgue la concesión.
 La presente publicación se hace de acuerdo a lo dispuesto en el artículo 13A de la ley Nº 18.168 (Ley General de Telecomunicaciones), a objeto que quien tenga interés en ello pueda reclamar de la resolución exenta del Ministerio de Transportes y Telecomunicaciones Nº 227 de 16.02.2001, que se extracta, la cual asignó concesión, dentro del plazo de 10 días hábiles, contados desde la presente publicación. La reclamación deberá presentarse por escrito ante el Ministerio de Transportes y Telecomunicaciones, ser fundada, adjuntar todos los medios de prueba que acrediten los hechos que la fundamentan y fijar domicilio dentro del radio urbano de la comuna de Santiago.
