@@ -1,0 +1,2 @@
+Artículo único: Aclárase el Decreto Supremo Exento de Educación N° 133 de 1996, que aprobó plan y programas especiales de estudio al Colegio "Rubén Darío" en el siguiente sentido:
+En los cursos de 1° y 2° de Enseñanza Media los alumnos deberán escoger dos asignaturas artísticas, de las tres que ofrecerá el Colegio: Artes Plásticas, Artes Manuales y Educación Musical, debiendo consignarse sólo carga horaria para ellas: 4 clases. En consecuencia el total de clases semanales será de 37 clases y no 39 como aparece.
