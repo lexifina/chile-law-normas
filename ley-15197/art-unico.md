@@ -1,0 +1,2 @@
+Artículo único.- Reconócense, por gracia, para todos los efectos legales, en la hoja de servicios de doña Zaira Elliot Gómez, 6 años servidos como Juez de Subdelegación de la comuna de Frutillar, del departamento de Puerto Varas, desde el 10 de Noviembre de 1941 hasta el 11 de Noviembre de 1947.
+El gasto que demande el cumplimiento de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
