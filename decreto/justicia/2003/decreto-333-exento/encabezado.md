@@ -1,0 +1,6 @@
+APRUEBA REFORMAS DE ESTATUTOS A "FUNDACION ANDES", DE SANTIAGO
+Santiago, 26 de marzo de 2003.- Hoy se decretó lo que sigue:
+Núm. 333 exento.- Vistos: estos antecedentes, lo dispuesto en el decreto supremo Nº 110, de Justicia, de 1979, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979; y en la resolución Nº 520, de 1996, modificada por resolución Nº 661, publicada en el Diario Oficial de 31 de octubre de 2002, ambas de la Contraloría General de la República; y lo informado por la Intendencia de la Región Metropolitana,
+Considerando:
+Que de acuerdo a lo establecido en el artículo 23 del decreto supremo de Justicia Nº 110, de 1979, Reglamento sobre Concesión de Personalidad Jurídica, en casos calificados, el Presidente de la República podrá prescindir de uno o más de los requisitos y tramitaciones establecidas en dicho Reglamento para la concesión de personalidad jurídica, y teniendo presente que para el inmediato cumplimiento de sus fines la entidad denominada "Fundación Andes", requiere la inmediata entrada en vigencia de modificación de sus estatutos, fundamento suficiente y calificado para aprobar la reforma estatutaria sometida a la consideración de la autoridad.
+D e c r e t o:
