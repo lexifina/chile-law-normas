@@ -1,2 +1,0 @@
-Por resolución Nº854, de 7 de mayo de 2002, de esta Subsecretaría, autorízase a PESQUERA ITATA S.A. para continuar desarrollando actividades pesqueras extractivas autorizadas a Pesquera Atacama S.A., Oceánica 1 S.A., Pesquera Confish S.A., Pesquera Al-Mar S.A. y Pesquera Quellón S.A.
-Asimismo, autorízase a Pesquera Itata S.A. para continuar desarrollando actividades pesqueras de transformación autorizadas a Pesquera Atacama S.A. y Pesquera Confish S.A.
