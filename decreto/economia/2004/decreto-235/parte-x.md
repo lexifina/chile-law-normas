@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 1º de octubre de 2004, presentada por D. Ismael Toloza Bravo (RUT Nº 11.355.138-0), al cargo de Secretario Regional Ministerial de Economía en la IX Región, grado 5º EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Toloza Bravo no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
