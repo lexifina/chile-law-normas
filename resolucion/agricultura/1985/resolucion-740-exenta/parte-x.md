@@ -1,0 +1,1 @@
+1.- Autorízase la producción de semilla de papa corriente en las provincias de Arauco, en la VIII Región y Cautín en la IX Región, ampli ndose al efecto lo dispuesto en el Nº 1, inciso 1º, de la Res Nº 306 de 1984.
