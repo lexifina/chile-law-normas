@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Atención Integral del Síndrome de Inmuno Deficiencia Adquirida y de Capacitación del Personal de Salud", que también podrá usar el nombre de "Fundación Arriarán", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 23 de julio de 1990 y 15 de enero de 1991, otorgadas ante el Notario Público de Santiago, don Humberto Quezada Moreno.
