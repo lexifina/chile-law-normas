@@ -1,0 +1,3 @@
+Anótese, tómese razón, notifíquese y publíquese en el Diario Oficial.
+Por orden del Presidente de la República, Germán Molina Valdivieso, Ministro de Transportes y Telecomuniciones.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud.- Jorge Rosenblut Ratinoff, Subsecretario de Telecomunicaciones.
