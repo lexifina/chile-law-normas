@@ -1,0 +1,1 @@
+Artículo... Los servicios prestados en las notarias, Conservadores y Archivos se computarán, para todos los efectos legales, en los casos en que un empleado de estos oficios pase a desempeñar un cargo público, semifiscal o municipal.
