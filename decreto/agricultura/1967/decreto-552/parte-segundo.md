@@ -1,0 +1,1 @@
+Segundo.- El propietario del fundo "La Vacada de Huelquén", sus administradores, arrendatarios o concesionarios o quien lo explote, en su totalidad o en parte; solamente podrán explotar sus árboles en la forma y condiciones que señale este Ministerio de Agricultura, a través del Servicio Agrícola y Ganadero.
