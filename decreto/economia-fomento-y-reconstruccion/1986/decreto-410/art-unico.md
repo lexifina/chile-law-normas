@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el decreto N° 442, de 1975, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de agregar, en el N° 1 de su artículo lo la siguiente letra:
+h) Autorización para dar de baja, sin enajenación, los bienes muebles destruidos o irreparables que están asignados en las respectivas Secretarías Regionales, como también los bienes muebles ofrecidos en remate que no se hubieren enajenado por no existir interés en adquiridos.
