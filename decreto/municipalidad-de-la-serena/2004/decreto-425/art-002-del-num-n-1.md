@@ -1,0 +1,3 @@
+Artículo 2º: Las personas jurídicas mencionadas en el artículo 1º precedente, que postulen a fondos, aportes o subvenciones municipales deberán estar inscritas en el citado Registro de acuerdo a lo establecido en la Ley Nº 19.862 y su Reglamento.
+También deberán incorporarse al Registro las personas jurídicas o naturales que efectúen donaciones a la Municipalidad de La Serena, con derecho a alguna franquicia tributaria.
+En caso de las donaciones señaladas en el inciso precedente, las corporaciones municipales que las efectúen deberán registrarlas en el municipio, para ello, dichas Corporaciones deberán informarlas inmediatamente de haber sido aceptadas.
