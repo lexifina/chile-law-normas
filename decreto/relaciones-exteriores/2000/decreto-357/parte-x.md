@@ -1,0 +1,1 @@
+1. Acéptase a contar del 11 de marzo del año 2000, la renuncia no voluntaria presentada por el señor Francisco Mariano Fernández Amunátegui, (RUN Nº4.461.172-4), al cargo de Subsecretario de Relaciones Exteriores, de la Planta de Servicio Exterior del Ministerio de Relaciones Exteriores.
