@@ -1,0 +1,2 @@
+Artículo 99.- Las tablas de expectativas de vida que se utilizarán en el cálculo del complemento del Bono de Reconocimiento, serán las mismas que se apliquen al cálculo de los capitales necesarios a que se refiere el artículo 76.
+Para los hijos no inválidos, la tabla de expectativa de vida que deberá utilizarse en el cálculo del complemento del Bono de Reconocimiento será temporal hasta los 24 años.

@@ -1,0 +1,6 @@
+Artículo 19.- La Administración y financiamiento señalados en el artículo anterior, contemplará todo lo que dice relación con el funcionamiento propio de las Comisiones Médicas, a excepción de los gastos que se deriven de la contratación del personal médico, los que serán de cargo de la Superintendencia.
+Las Administradoras deberán velar por que los locales en que funcionen las Comisiones Médicas estén ubicados en lugares centrales de la región que corresponda, sean de fácil acceso para los afiliados y estén debidamente equipados, de acuerdo a lo siguiente;
+a. Personal de secretaría y administrativo que se requiera, el que deberá ser permanentemente capacitado;
+b) Equipamiento de mobiliario, instrumental y material médico, material de oficina y equipos técnicos adecuados, y
+c. Sistemas de archivos físicos y magnéticos.
+La Superintendencia tendrá la supervigilancia administrativa de estas Comisiones e impartirá las normas operativas que se requieran para calificar la invalidez. Asimismo, controlará que las Comisiones Médicas den debido cumplimiento a las funciones que les correspondan, pudiendo siempre determinar el número de Comisiones que debe funcionar en cada Región e impartir instrucciones acerca de su equipamiento.

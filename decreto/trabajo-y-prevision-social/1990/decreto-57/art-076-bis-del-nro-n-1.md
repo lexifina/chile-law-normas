@@ -1,0 +1,3 @@
+Artículo 76.- (bis) Las pensiones de referencia a utilizar en el cálculo del capital necesario, son las que señala la ley en sus artículos N° 56 y N° 58.
+Si al momento de producirse el fallecimiento de una afiliada ésta no tuviera un cónyuge con derecho a pensión de sobrevivencia, las pensiones de referencia de sus hijos se incrementarán distribuyéndose por partes iguales el 50% de la pensión de referencia de la afiliada.
+Igual tratamiento tendrán los hijos legítimos o naturales de un afiliado que al momento de su fallecimiento no tuviere una cónyuge con derecho a pensión, con excepción de aquellos hijos que tuvieren una madre natural con derecho a pensión.

@@ -1,0 +1,1 @@
+Artículo 56.- Las Aministradoras no podrán otorgar a sus afiliados, bajo ninguna circunstancia, otras pensiones, prestaciones o beneficios que los señalados en la Ley, ya sea en forma directa o indirecta, ni aún a título gratuito o de cualquier otro modo.

@@ -1,0 +1,1 @@
+Artículo 64.- El Fondo sólo tiene por objeto el financiamiento de las prestaciones, pensiones y retiros de las cuentas de ahorro voluntario que la Ley establece, sin perjuicio de que la Administradora pueda cobrar de él las comisiones legalmente establecidas a sus afiliados.

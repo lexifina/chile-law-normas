@@ -1,0 +1,2 @@
+Artículo 60.- Las Administradoras deducirán en pesos nominales, de las respectivas cuentas de capitalización individual, las comisiones que provengan del depósito de cotizaciones periódicas. No obstante lo anterior, si se tratase de pagos atrasados y la comisión fuere porcentual, ésta se deducirá con los reajustes e intereses proporcionales, y si fuere fija, a su valor del mes en que se efectúa la cotización.
+Se entenderá por depósito de cotizaciones periódicas el acto de abonar las cotizaciones en las cuentas de capitalización individual.

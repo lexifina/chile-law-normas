@@ -1,0 +1,1 @@
+Artículo 16.- El saldo de la cuenta respectiva y las menciones del contrato de ahorro relativas a monto, plazo y saldos medios convenidos, como asimismo la eventual modificación de éstos, se convertirán a Unidades de Fomento a la fecha de cada depósito o giro.
