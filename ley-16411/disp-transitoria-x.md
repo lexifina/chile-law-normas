@@ -1,0 +1,3 @@
+Artículo transitorio.- Concédese un plazo de sesenta días, contados desde la fecha de vigencia de la presente ley, para que los interesados que así lo deseen se desistan, ante la Contraloría General de la República, de las solicitudes de desahucio formuladas de acuerdo con el artículo 20.o de la ley número 15.386, y que se encuentran en tramitación en dicho organismo, o pendientes de pago en el Servicio de Tesorerías.
+Sin embargo aquellos funcionarios que no se desistan tendrán derecho a obtener el pago de su desahucio con arreglo al artículo 20 de la ley número 15.386, respetándose, si la hubiere, la fecha de pago fijada por la Tesorería General de la República.
+El mismo derecho que señala el inciso primero, tendrán los demás beneficiarios del artículo 20.o."
