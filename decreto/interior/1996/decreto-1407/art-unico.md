@@ -1,0 +1,2 @@
+Artículo único: Concédese, por gracia, una pensión equivalente al 50% de un ingreso mensual, a cada uno de ellos, don Ramón Torres López y doña Evila del Carmen Armaza Armaza, debiendo considerarse que el monto del ingreso mínimo para estos efectos es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
