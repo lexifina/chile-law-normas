@@ -1,0 +1,5 @@
+Primero.- Decláranse Parque Nacional de Turismo, los terrenos fiscales existentes en el lugar denominado 'Huerquehue', sector Caburga, ubicado en la comuna de Pucón, departamento de Villarrica, provincia de Cautín, cuya extensión es de más o menos 3.900 hectáreas y comprendido dentro de los siguientes deslindes, de acuerdo con los antecedentes y planos acompañados:
+NORTE: Fortunato Krausse; Sucesión Torres; Juan Paredes Quintunahuel; Bernabé Bustos; separados en parte por barrera de piedras y lotes pretendidos por Hermanos Muñoz y Vega.
+ESTE: Altas Cumbres que lo separa de terreno fiscal.
+SUR: Jorge Goicolea, separado por riscos; Laureano 2º Lagos; Florentino Zamorano y Guillermo 2º Soldán; Pío Castillo; José Barrera; Tomás Ñanco y José Basaul, y OESTE: Guillermo 2º Soldán; ribera oeste del Lago Tinquilco; Pío Castillo, José Basaúl; Germán Krausse y Fortunato Krausse.
+Declárase que dichos terrenos pasarán a denominarse 'Parque Nacional de Turismo 'Huerquehue', el que no podrá ser destinado a ningún otro objeto sino en virtud de una ley especial.
