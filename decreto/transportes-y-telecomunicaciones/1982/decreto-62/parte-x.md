@@ -1,0 +1,3 @@
+1.- Autorízase a la Empresa de los Ferrocarriles del Estado para construir un cruce público a nivel en el Km. 71,370 del Ramal San Fernando-Pichilemu.
+2.- Inclúyase el cruce indicado en el número anterior en la nómina del artículo 2º del decreto supremo N° 500, de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes.
+3.- La Empresa de los Ferrocarriles del Estado deberá dar cumplimiento a las normas de señalización que corresponden a la naturaleza del cruce, de conformidad con lo que establece el mencionado decreto supremo N° 500, de 1962, en relación con lo prescrito por el artículo 69º del D.F.L N° 94 de 1960.
