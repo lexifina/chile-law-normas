@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase el presente decreto a la Intendencia Región Metropolitana, a les departamentos municipales respectivos y publíquese en el Diario Oficial. Cúmplase y hecho archívese.- Patricio Cordero Barrera, Alcalde subrogante, Claudio Moran Acevedo, Secretario Municipal subrogante.
+Lo que comunico a Ud., para su conocimiento y cumplimiento. Claudio Moran Acevedo, Secretario Municipal.
