@@ -1,0 +1,1 @@
+Artículo 23: Los propietarios de perros y gatos y los responsables de sus cuidados, tendrán la obligación de someterlos a la vacunación antirrábica en los plazos y forma que determine la autoridad sanitaria, acreditándolo mediante el certificado pertinente.

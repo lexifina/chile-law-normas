@@ -1,0 +1,1 @@
+Artículo 18: Como medida preventiva para evitar la proliferación de animales abandonados y vagabundos como consecuencia principalmente de la natalidad incontrolada, la I. Municipalidad de Quillota promoverá campañas de educación sobre la tenencia responsable de animales y mascotas y esterilización de canes hembras.

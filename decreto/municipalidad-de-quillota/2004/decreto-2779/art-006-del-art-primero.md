@@ -1,0 +1,1 @@
+Artículo 6: Será obligación del propietario, arrendatario, administrador u ocupante a cualquier título de un inmueble de carácter industrial, comercial o habitacional, mantenerlo libre de insectos, roedores, o de cualquier otro animal capaz de transmitir algún tipo de enfermedad que constituya un riesgo para la salud de la comunidad.
