@@ -1,0 +1,3 @@
+DETERMINA VEHICULOS QUE CONFORMAN EL PATRIMONIO DE LA EMPRESA PORTUARIA PUERTO MONTT
+Núm. 245.- Santiago, 28 de septiembre de 1998.- Visto: La ley Nº19.542, que moderniza el sector Portuario Estatal, en particular sus artículos 6º y 7º transitorios; la resolución Nº3, de la Dirección de la Empresa Portuaria de Chile, de 28 de enero de 1997, que adjudicó la propuesta pública Dir 7/96, sobre Valorización de Activos Fijos a Inecon Ltda.; el D.S. Nº154 del Ministerio de Transportes y Telecomunicaciones de fecha 24 de junio de 1998, que designó Directorio de la Empresa Portuaria Puerto Montt, y lo dispuesto en artículo 32º Nº8 de la Constitución Política del Estado.
+D e c r e t o:
