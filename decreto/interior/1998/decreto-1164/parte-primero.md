@@ -1,0 +1,2 @@
+Artículo primero: Concédese, por gracia, a la menor Pamela Andrea de Jesús Cárcamo Echeverría, Rut.
+15.267.263-2, domiciliada en la comuna de Panguipulli, una pensión equivalente al 50% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia en el inciso 1º, del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
