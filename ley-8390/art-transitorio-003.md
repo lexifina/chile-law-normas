@@ -1,0 +1,1 @@
+Artículo 3.o Agrégase a la letra b) del inciso tercero del artículo 105 de la ley N.o 8,282, la siguiente frase: "... y de la disminución de horas de clases que sufra un profesor por causas ajenas a su voluntad."
