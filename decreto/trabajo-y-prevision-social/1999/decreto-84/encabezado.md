@@ -1,0 +1,8 @@
+APRUEBA CRITERIOS Y PROCEDIMIENTO PARA LA ASIGNACION DE BECAS PARA ESTUDIOS EN INSTITUCIONES DE EDUCACION SUPERIOR PARA FUNCIONARIOS PUBLICOS
+Núm. 84.- Santiago, 20 de agosto de 1999.- Vistos: Lo dispuesto en el artículo 6º de la ley Nº 19.618 de 4 de agosto de 1999; el decreto con fuerza de ley Nº1 de 1967, Orgánico del Ministerio del Trabajo y Previsión Social; el artículo 32 Nº 8 de la Constitución Política de la República; el acuerdo suscrito entre el Gobierno y la ANEF de 05.10.97, y resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+1. Que el artículo 6º de la ley Nº 19.618 contempla la creación de un fondo de becas concursable para el equivalente de 400 funcionarios que favorecerá a los de planta y contrata para financiar estudios de pre-grado en carreras pertinentes para la modernización de los servicios públicos en Instituciones de Educación Superior estatales o reconocidas por el Estado, que gocen de plena autonomía.
+2. Que dicho fondo se financiará con los recursos que anualmente contemple la ley de Presupuestos, y que durante el presente año, el mayor gasto que implique esta iniciativa se financiará mediante transferencias del ítem 50-01-03-25-33.104 de la partida del Tesoro Público del Presupuesto de la Nación correspondiente a este año.
+3. Que se hace necesario reglamentar los criterios y procedimiento para la asignación de las referidas becas.
+D e c r e t o:
+Apruébase el siguiente Reglamento que establece los criterios y procedimiento para la asignación de becas para estudios en instituciones de educación superior para funcionarios públicos:
