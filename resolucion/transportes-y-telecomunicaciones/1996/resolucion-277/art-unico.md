@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 1° de la Resolución Ex. N° 1.471/87 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones V Región, en orden a agregar en la categoría vial Servicio la calle Buenos Aires entre Patricio Lynch y Carmen.
