@@ -1,0 +1,3 @@
+DISPONE APLICABILIDAD DE MANUAL QUE INDICA, PARA LOS EFECTOS QUE SEÑALA Y FIJA MONTO DE CARGO A COBRAR POR ESE CONCEPTO
+Santiago, 5 de agosto de 1996.- Hoy se resolvió lo que sigue:
+Núm. 357.- Vistos: Lo dispuesto en los decretos supremos de Vivienda y Urbanismo N° 44, de 1988; N° 235, de 1985; N° 62, de 1984; N° 140, de 1990 y N° 167, de 1986, que reglamentan los diversos sistemas de subsidio habitacional, y en especial las modificaciones introducidas a los mismos por los decretos supremos de Vivienda y Urbanismo N° 68, N° 69, N° 70, N° 71 y N° 72, respectivamente, todos de 1995, dicto la siguiente R e s o l u c i ó n :
