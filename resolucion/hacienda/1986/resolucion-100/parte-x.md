@@ -1,0 +1,1 @@
+Desígnase Liquidador Delegado de Financiera Davens S.A. a don Julio Lagos Ffrench-Davis, quien tendrá las mismas facultades que el artículo 114, inciso tercero, de la Ley N° 18.046, sobre sociedades anónimas, señala al Superintendente.
