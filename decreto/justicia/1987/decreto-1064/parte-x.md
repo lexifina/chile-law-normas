@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Cristiana Femenina de Quillota", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 30 de enero y 13 de octubre de 1987, otorgadas ante los Notarios Públicos de Quillota, doña Sonia Angélica Lepe Plaza, suplente de don Eugenio Alberto Gaete González, y de Santiago, don Félix Jara Cadot, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto deber dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
