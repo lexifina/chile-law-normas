@@ -1,0 +1,4 @@
+Ley núm. 10,003
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA ENTREGAR A LAS INSTITUCIONES QUE INDICA UN APORTE FISCAL EXTRAORDINARIO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
