@@ -1,0 +1,2 @@
+1) Autorízase la existencia legal de la Cooperativa de Trabajo "Programa de Economía del Trabajo Limitada", a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2) Apruébanse los estatutos de la mencionada entidad, en los términos de que da cuenta el documento protocolizado en los registros de don Guillermo Parada Parada, Notario Público de Santiago, suplente del titular don Eduardo Pinto Peralta, con fecha 01 de Febrero de 1989, bajo el número 16.
