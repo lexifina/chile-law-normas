@@ -1,0 +1,3 @@
+ORDENA A LA TESORERIA PROVINCIAL DE VALPARAISO DEVOLVER LA SUMA QUE INDICA AL CUERPO DE BOMBEROS DE PAILLACO
+Por cuanto el Congreso ha dado su aprobación al siguiente
+Proyecto de ley:
