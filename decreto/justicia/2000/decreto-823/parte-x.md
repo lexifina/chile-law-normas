@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de la Corporación Colegio Alemán de Concepción'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 1.220, de fecha 20 de agosto de 1999, y la escritura pública otorgada con fecha 9 de junio de 2000, ambos ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
