@@ -1,0 +1,4 @@
+Cursa con alcance decreto con fuerza de ley N° 261/19.321, de 1994, del Ministerio del Interior CONTRALORIA GENERAL DE LA REPUBLICA División de Municipalidades Departamento Legal Núm. 31.298.- Santiago, 7 de Septiembre de 1994. Esta Contraloría General ha tomado razón del documento del rubro, el cual adecua, modifica y establece la planta de personal de la Municipalidad de Til-Til, haciendo presente, que en el artículo 1° del citado decreto con fuerza de ley -en la planta de técnicos-, al señalar el cargo de especializado, grado 12, que allí se indica, debe entenderse como técnico grado 12.
+Asimismo, el cargo de Asesor Jurídico, grado 10, establecido en el artículo 3° del decreto en estudio, corresponde al cargo de Directivo, grado 10, indicado en el artículo 1° del mismo texto, oportunidad en la cual debió nominarse dicho empleo.
+Saluda atentamente a US., Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro del Interior Presente.
