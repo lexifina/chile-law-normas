@@ -4,12 +4,10 @@ Plazo para formalizar la postulación para todos los inscritos al 30 de noviembr
 01 de diciembre del 2002 al 12 de diciembre del 2002
 ambas fechas inclusive
 Período de suspensión: 13 de diciembre 2002
-OFERTA 1
-Subsidio nueva básica para la compra de Viviendas
-Serviu en la Comuna de San Fernando
+OFERTA 1 Subsidio nueva básica para la compra de Viviendas Serviu en la Comuna de San Fernando
 Modalidad Serviu
 Postulación Individual y Colectiva
-Valor de la Vivienda 311 U.F.
+Valor de la Vivienda 306 U.F.
 Monto Subsidio Habitacional 140 U.F.
 Monto Ahorro Mínimo 20 U.F.
 Crédito Privado Entidad Crediticia
