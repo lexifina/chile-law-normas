@@ -1,0 +1,1 @@
+Artículo transitorio.- Suspéndese por el término de un año i a contar desde el 1.º de Enero último, los efectos del artículo 4.º de la lei núm. 3,046, de 22 de Diciembre de 1915, sobre retiro forzoso del personal de la Armada, respecto a la persona que servia el puesto de jefe del Servicio Sanitario.
