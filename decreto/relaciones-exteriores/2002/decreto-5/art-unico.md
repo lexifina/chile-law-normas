@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo, entre la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (Unesco), y el Gobierno de Chile para el Proyecto de Preservación del Patrimonio Cultural de Isla de Pascua (Chile), suscrito el 13 de julio y 10 de septiembre de 2001, respectivamente; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
