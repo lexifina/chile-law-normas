@@ -1,0 +1,3 @@
+MODIFICA LOS ESTATUTOS DE LAS UNIVERSIDADES QUE INDICA EN LA MATERIA DE ELECCION DE RECTOR Y ESTABLECE NORMAS PARA LA ADECUACION DE LOS MISMOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
