@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la cantidad de doscientos mil pesos ($ 200,000), en la atencion de los damnificados del terremoto ocurrido últimamente en el Norte del pais i de los gastos de reparacion de los edificios fiscales deteriorados por este motivo.
