@@ -1,0 +1,6 @@
+DEROGA DECRETO Nº 30 EXENTO, DE 1991, Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA DE LA COMISION NACIONAL DE RIEGO
+Núm. 137 exento.- Santiago, 5 de febrero de 1998.- Vistos: Los artículos Nºs 1º, 2º, 3º y 6º del decreto ley Nº 799 de 1974, modificado por el DFL Nº 12-2.345 de 1979, decreto Nº 654 de 1994 y sus modificaciones, todos del Interior; decreto Nº 30 de 1991, de Economía; resolución Nº CNR Nº 296 de 1997; circular Nº 035593 de 1995 y resolución Nº 520 de 1996, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55 de 1992, de la Contraloría General de la República; y oficio ord. Nº 181 de 1998, que se acompaña.
+Considerando:
+Que, en virtud del art. 2º del decreto de Economía Nº 30 de 1991, se autorizó la circulación de un vehículo de propiedad de la Comisión Nacional de Riego, durante los días sábado, domingo y festivos, el que por su estado de conservación ha sido dado de baja, según resolución Ex. CNR Nº 296 de 1997, y en su reemplazo se ha adquirido un nuevo vehículo.
+Que, por lo anteriormente expuesto se hace necesario derogar el decreto referido, y autorizar la circulación del mencionado vehículo, durante los días sábado, domingo y festivos, provisto con el correspondiente disco distintivo, en el cumplimiento de las funciones propias de la Comisión Nacional de Riego,
+D e c r e t o:
