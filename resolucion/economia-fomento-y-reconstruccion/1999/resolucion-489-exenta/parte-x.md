@@ -4,7 +4,7 @@ El presente procedimiento se aplicará a toda instalación de gas que de acuerdo
 2.- Periodicidad y Vigencia
 Las instalaciones de gas a que se refiere el presente procedimiento deberán ser sometidas a una inspección periódica cada 2 años según el siguiente calendario, el cual comenzará a regir a partir de abril de 1999:
 2.1. Instalaciones Nuevas:
-Al momento de ser declaradas ante SEC deberán presentar el Certificado de Aprobación de la inspección periódica, de acuerdo al formulario "Certificado de Aprobación o Informe de Rechazo o de Situación Pendiente" que se presenta en los anexos.
+Al momento de ser declaradas ante SEC deberán presentar su Certificado de Aprobación del proceso de certificación, emitido desde el Sistema de Certificaciones de Instalaciones Interiores de Gas, electrónico (CIIGe) de esta Superintendencia.
 2.2. Para Instalaciones en Uso:
 Años Pares Años Impares
 Nº Municipal Mes Nº Municipal Mes
@@ -27,7 +27,7 @@ Numeraciones Especiales:
 Aplicación Gradual:
 El calendario de inspección para instalaciones en uso se aplicará gradualmente:
 · Desde el 1 de abril de 1999 es obligatoria para edificios colectivos de habitación de 5 o más pisos, y en forma voluntaria para el resto de las instalaciones interiores.
-· Desde el 1 de enero de 2000 el calendario será obligatorio para todo tipo de instalaciones interiores.
+· Desde el 1 de enero de 2000 el calendario será obligatorio para todo tipo de instalaciones interiores, exceptuando las viviendas unifamiliares, para las cuales tendrá el carácter de voluntario.
 Para los plazos señalados anteriormente, se considerará lo dispuesto en el inciso 2º del artículo 3º del decreto Nº 78, de 1998, del Ministerio de Economía, Fomento y Reconstrucción.
 No obstante lo anterior, la Superintendencia de Electricidad y Combustibles podrá establecer períodos diferentes, si así lo estimase conveniente.
 3.- DE LOS INSPECTORES DE GAS, AYUDANTES DE INSPECTOR Y ENTIDADES DE CERTIFICACIÓN DE INSTALACIONES INTERIORES DE GAS.
@@ -42,12 +42,15 @@ b) Poseer la Licencia de Instalador de Gas vigente, de conformidad a lo establec
 c) Haber aprobado el proceso de evaluación de competencias ante la Superintendencia de Electricidad y Combustibles, respecto de las materias indicadas en las correspondientes normas de competencias laborales confeccionadas para estos efectos y de acuerdo al procedimiento técnico de evaluación y certificación de competencias y de control que definirá la Superintendencia.
 El postulante a Inspector de Gas deberá solicitar la autorización respectiva a la Superintendencia, proporcionando al menos la información señalada en el Anexo A, que forma parte de la presente resolución.
 Habiendo cumplido los requisitos anteriores, la Superintendencia otorgará la autorización que habilita al Inspector de Gas para efectuar, a través de una Entidad de Certificación de Instalaciones Interiores de Gas, la certificación e inspección periódica de las instalaciones interiores de gas.
+El Inspector de Gas autorizado tendrá la obligación de comunicar a esta Superintendencia todo cambio de información contenida en el Anexo A.
 3.1.3 Incompatibilidades de los Inspectores de Gas.
 Una vez obtenida la autorización de la Superintendencia, estos Inspectores estarán afectos a las siguientes prohibiciones:
 a) No podrán por sí o a través de interpósita persona, diseñar, proyectar, ejecutar, declarar, mantener o reparar instalaciones interiores de gas.
 Por lo tanto, al momento de recibir la credencial de Inspector de Gas, deberán entregar a la Superintendencia su Licencia de Instalador de Gas autorizado. Sin embargo, podrán volver a desempeñarse como Instalador de Gas autorizado una vez que hayan renunciado a su condición de Inspector de Gas. En ningún caso se podrá ser Instalador de Gas de una instalación inspeccionada por sí mismo y viceversa.
 b) No podrán ser representantes, propietarios, socios, accionistas, ni empleados de empresas instaladoras, distribuidoras, de transporte o de producción de gas, ni deberán tener participación a través de terceros en la propiedad de esas sociedades, ni ser socios ni representantes de ellas sus cónyuges, sus parientes hasta el tercer grado de consanguinidad y segundo de afinidad, o personas que estén ligadas a ellos por vínculos de adopción.
 c) No podrán recomendar, sugerir o encargar a personas o empresas para que diseñen, proyecten, ejecuten, declaren y/o reparen instalaciones interiores de gas.
+3.1.4 Cese de la Relación Contractual.
+El Inspector de Gas que deje de prestar servicios a una Entidad de Certificación de Instalaciones Interiores de Gas, deberá informar de tal hecho a la Superintendencia, dentro de los cinco (5) días hábiles siguientes. Desde la fecha que haya dejado de prestar servicios a una Entidad de Certificación de Instalaciones Interiores de Gas, quedará inhabilitado para ejercer como tal, hasta que nuevamente preste servicios a una de estas entidades.
 3.2 De los Ayudantes de Inspector
 3.2.1 Concepto
 Ayudante de Inspector es toda persona natural que, habiendo reunido los requisitos de la presente resolución, tiene por función asistir al Inspector de Gas en la certificación e inspección periódica de las instalaciones interiores de gas.
@@ -77,7 +80,7 @@ d) Contar con los servicios de, al menos, un Inspector de Gas, en calidad de pro
 e) Deberán contratar Ayudantes de Inspector autorizados, en número suficiente, a la certificación o inspección periódica a ejecutar según el Procedimiento establecido en la presente resolución.
 f) Contar en calidad de propietario, arrendatario, usufructuario u otro, con el instrumental y equipamiento necesario y suficiente para realizar la certificación e inspección de las instalaciones interiores de gas regulada por la presente resolución.
 Dicho instrumental y equipamiento deberá tener las características y presentar las condiciones mínimas establecidas por esta Superintendencia, proporcionando al menos la información señalada en el Anexo B, que forma parte de la presente resolución.
-El postulante a Entidad de Certificación de Instalaciones Interiores de Gas deberá solicitar la autorización respectiva a la Superintendencia, proporcionando al menos la información señalada en los Anexos B y C, que forman parte de la presente resolución.
+El postulante a Entidad de Certificación de Instalaciones Interiores de Gas deberá solicitar la autorización respectiva a la Superintendencia, proporcionando al menos la información señalada en los Anexos B, C y D que forman parte de la presente resolución.
 Habiendo cumplido los requisitos anteriores, la Superintendencia otorgará la autorización que habilita a la Entidad de Certificación de Instalaciones Interiores de Gas para efectuar, mediante un Inspector de Gas, la certificación e inspección periódica de las instalaciones interiores de gas.
 3.3.3 Incompatibilidad de la Entidad de Certificación de Instalaciones Interiores de Gas La Entidad de Certificación no podrá ser propietaria, filial o coligada de empresas cuyo giro sea la distribución, transporte o producción de gas. Asimismo, las instalaciones interiores de gas, no podrán ser diseñadas, proyectadas, ejecutadas, reparadas y declaradas por dichas entidades de certificación.
 Tratándose de sus socios y representantes legales, éstos no podrán ser representantes, propietarios, socios, accionistas ni empleados de dichas empresas, ni deberán tener participación a través de terceros en la propiedad de esas sociedades, ni ser socios ni representantes de ellas sus cónyuges, sus parientes hasta el tercer grado de consanguinidad y segundo de afinidad, o personas que estén ligadas a ellos por vínculos de adopción.
@@ -109,14 +112,15 @@ Si no fuera posible encontrar antecedentes del proyecto, la Entidad de Certifica
 2) Realizar una visita ocular a todas las dependencias existentes, indicando en el plano los arranques para artefactos de gas que observe.
 3) Informar, en el resumen mensual para la SEC, que se hizo un levantamiento para fines de inspección. Esta comunicación sólo tiene validez para efectos de inspección y no regulariza instalaciones que puedan encontrarse sin las declaraciones o autorizaciones correspondientes.
 c) Programación de la Inspección:
-Una vez que la Entidad de Certificación de Instalaciones Interiores de Gas ha recibido o generado los antecedentes, ésta deberá cuantificar el trabajo a realizar; estudiar la metodología a usar; y preparar un programa de trabajo, que contenga un cronograma estimativo, cantidad de Ayudantes de Inspector, equipamiento a utilizar, etc. Lo anterior, se deberá presentar por escrito a la Administración o a quien corresponda y se deberá comunicar a SEC una síntesis del programa (ver anexos, Formulario Nº 4).
+Una vez que la Entidad de Certificación de Instalaciones Interiores de Gas ha recibido o generado los antecedentes, deberá cuantificar el trabajo a realizar; estudiar la metodología a usar y preparar un programa de trabajo, que contenga un cronograma estimativo, cantidad de Ayudantes de Inspector, equipamiento a utilizar, etc. Lo anterior, deberá presentarlo por escrito a la Administración de la comunidad o a quien corresponda y deberá ingresarlo al Sistema de Certificaciones de Instalaciones Interiores de Gas electrónico (CIIGe), de esta Superintendencia, dentro de las 48 horas precedentes a la realización de la certificación o inspección periódica.
 d) Inspección del Proyecto (Planos y Documentos Relacionados):
 La inspección del proyecto consiste en verificar en terreno que la instalación de gas y el sistema de evacuación de gases producto de la combustión cumplen con dicho proyecto.
 En esta etapa de la inspección, se verificará la coincidencia y existencia de arranques, artefactos, conductos y cualquier elemento de la instalación de gas o del sistema de evacuación de los gases producto de la combustión.
 Dependiendo de la situación que a continuación se señala, el Inspector de Gas deberá cumplir lo siguiente:
 · Inexistencia de arranque declarado:
 Solicitar información por la modificación de la instalación y dejar constancia de esta situación en el plano de la planta correspondiente.
-· Existencia de arranque no declarado: Verificar que el arranque cumpla con las disposiciones vigentes al momento de realizar la inspección periódica. Indicar esta situación en el plano de la planta correspondiente y dejar constancia en el Formulario Nº 9: Informe de Inspección Periódica de Instalaciones de Gas.
+· Existencia de arranque no declarado:
+Verificar que el arranque cumpla con las disposiciones vigentes al momento de realizar la certificación o inspección periódica, indicando esta situación en el plano de la planta correspondiente.
 · Conductos en otra ubicación:
 Verificar el cumplimiento de las disposiciones vigentes. Verificar los antecedentes del cambio de proyecto.
 · Puntos inaccesibles:
@@ -125,7 +129,6 @@ La no verificación de la existencia de ciertos puntos por ser inaccesibles, deb
 Deberá verificarse que los tipos de artefactos instalados y su potencia corresponden con los del proyecto.
 Es responsabilidad de la Entidad de Certificación de Instalaciones Interiores de Gas verificar si las modificaciones al proyecto original cumplen con las disposiciones vigentes. Será responsabilidad del propietario, usuario y del administrador regularizar la instalación ante la Superintendencia.
 Las discrepancias entre el proyecto (declaración) y la realidad de la instalación constituye una irregularidad y, en consecuencia, la certificación quedará en calidad de pendiente (sello amarillo).
-Estas deberán informarse de acuerdo al Formulario Nº 5, presente en los anexos.
 4.2 Inspección de Conductos Colectivos de Evacuación:
 En lo que se refiere a conductos colectivos de evacuación de gases productos de la combustión, que sirvan a cualquier artefacto tipo B y C, conectados a conductos colectivos de evacuación de gases, es decir calefones, termos y estufas, se debe verificar lo siguiente:
 4.2.1 Inspección Visual:
@@ -271,8 +274,7 @@ Nota: Mientras se realizan las pruebas de tiro y CO corregido, el Ayudante de In
 "Procedimiento para artefactos tipo A."
 1.5.1 Verificación de volumen y ventilaciones.
 1.5.2 Inspección visual del artefacto.
-1.5.3 Inspección de las conexiones del artefacto
-al circuito de gas.
+1.5.3 Inspección de las conexiones del artefacto al circuito de gas.
 1.5.4 Prueba de funcionamiento: Determinación del monóxido de carbono (CO) ambiente, de acuerdo al siguiente procedimiento :
 a) Calibrar el instrumento, para la medición de concentraciones de CO ambiente, según las indicaciones del fabricante.
 b) Cerrar puertas y ventanas en el recinto bajo observación, manteniendo las ventilaciones sin alterar. En caso que existan extractores o ventiladores, éstos deberán ser operados.
@@ -284,11 +286,11 @@ f) Cualquier valor puntual mayor a 45 ppm de CO en el ambiente del recinto bajo 
 Para informar los resultados de la inspección de artefactos, la Entidad de Certificación de Instalaciones Interiores de Gas deberá utilizar el facsímil que se entrega en los anexos de esta Resolución, Formulario Nº 05 "Declaración de Inspección".
 4.4 Inspección de Tuberías:
 Con el objeto de verificar la hermeticidad de la instalación de gas, el Inspector de Gas deberá efectuar una prueba a la matriz interior y a la instalación interior, según corresponda.
-4.4.1 Prueba de hermeticidad de matriz interior
-a) Instalaciones nuevas
+4.4.1 Prueba de hermeticidad de matriz interior a) Instalaciones nuevas
 Esta prueba la realizará un Inspector de Gas autorizado por SEC. Previo a la prueba, la Entidad de Certificación de Instalaciones Interiores de Gas deberá solicitar a la empresa distribuidora los antecedentes relativos a la instalación de la matriz, tales como certificado de aprobación de los tubos, calificación de los soldadores, informes de radiografías de las soldaduras, etc. Copia de estos antecedentes se adjuntarán a los antecedentes de la inspección efectuada por las Entidades de Certificación de Instalaciones Interiores de Gas.
 Dependiendo del tipo de gas, esta prueba se realizará en baja o en media presión:
-a.1) Baja presión (gas de ciudad) Deberá realizarse conforme a lo dispuesto en el artículo 95 del decreto Nº 739, de 1993, del Ministerio de Economía, Fomento y Reconstrucción (D.O. de fecha 09.12.94).
+a.1) Baja presión (gas de ciudad)
+Deberá realizarse conforme a lo dispuesto en el artículo 95 del decreto Nº 739, de 1993, del Ministerio de Economía, Fomento y Reconstrucción (D.O. de fecha 09.12.94).
 a.2) Media presión
 · Gas de ciudad: Deberá realizarse conforme a lo dispuesto en el artículo 95 del decreto Nº 739, de 1993, del Ministerio de Economía, Fomento y Reconstrucción(D.O. de fecha 09.12.94).
 · Gas licuado de petróleo: Deberá realizarse conforme a lo dispuesto en el artículo 154 del decreto Nº 222, de 1995, del Ministerio de Economía, Fomento y Reconstrucción (D.O. de fecha 25.04.96).
@@ -340,63 +342,43 @@ Las pruebas de hermeticidad, tanto de baja como de media presión, la Entidad de
 5.1 Comunicación de Defectos a Usuarios:
 Al detectar deficiencias, el Inspector de Gas deberá informarlas a su Entidad de Certificación de Instalaciones Interiores de Gas, la que a su vez las comunicará por escrito a los usuarios y a la Administración, debiendo dejar un registro de los informes emitidos.
 Es responsabilidad de los propietarios reparar y regularizar las instalaciones, a través de los servicios de personal autorizado (instaladores autorizados por la Superintendencia, Servicios Técnicos Autorizados para los efectos de la reparación o mantención de los artefactos, o la Distribuidora, según corresponda).
-5.2 Comunicación de Defectos Críticos a la Autoridad:
-Las Entidades de Certificación de Instalaciones Interiores de Gas comunicarán de inmediato a la Superintendencia y a la empresa distribuidora correspondiente los defectos críticos, mediante el formulario "Comunicación de Defectos Críticos", que se acompaña en los anexos (Formulario Nº 7), además deberá dejar una copia en poder del administrador o propietario. Dicho comunicado no podrá sobrepasar las 24 horas de detectados los defectos. Se deberán tomar medidas para disminuir los riesgos a la comunidad (ventilar, cerrar llaves de paso de artefactos, señalizar el peligro y comunicar a la comunidad, etc.).
-Esta información deberá contener a lo menos lo siguiente:
-· Número de Declaración.
-· Dirección.
-· Nombre del Administrador y número de teléfono.
-· Cantidad de departamentos y pisos del edificio.
-· Cantidad de conductos colectivos.
-· Cantidad e identificación de artefactos por tipo.
-· Potencia instalada total.
-· Identificación de la Entidad de Certificación de Instalaciones Interiores de Gas que efectuó la inspección. (Nombre, Nº de Registro y teléfono).
-· Detalle de los defectos e informe.
-5.3 Informe Mensual a la Autoridad de las Inspecciones y Controles Realizados:
-Además de lo señalado en el punto 5.2, las Entidades de Certificación de Instalaciones Interiores de Gas remitirán a la Superintendencia un resumen mensual, en un medio computacional y en un formato que definirá la Superintendencia, del total de edificios inspeccionados, indicando la calidad de aprobados, rechazados o pendientes de certificación.
-El contenido del resumen es el señalado en el punto 5.2 anterior, exceptuando el punto de los detalles de los defectos.
-También, se deberá informar el resultado de los controles que la Entidad de Certificación de Instalaciones Interiores de Gas ha realizado durante el mes a trabajos de otra Entidad de Certificación de Instalaciones Interiores de Gas, indicando si la inspección tiene o no tiene observaciones e identificando la instalación respectiva.
-La estructura de este resumen se detalla en los anexos (Resumen Mensual de Inspecciones y Controles).
-5.4 Informe a la Autoridad de Soluciones a Defectos Críticos:
+5.2 Comunicación de Defectos Críticos:
+Las Entidades de Certificación de Instalaciones Interiores de Gas deberán comunicar, por escrito (fax, correo electrónico, etc.), los defectos críticos a la Superintendencia y a la empresa distribuidora de gas correspondiente, dentro de las 24 horas siguientes a que hayan sido detectados, dejando copia en poder del administrador o propietario de la instalación afectada. Asimismo, deberán tomar las medidas necesarias para disminuir los riesgos a la comunidad (ventilar, cerrar llaves de pasos de artefactos, señalizar el peligro, comunicar a la comunidad, etc.).
+Dicha comunicación deberá contener, a lo menos, la siguiente información:
+. Dirección del inmueble afectado.
+. Nombre del Administrador y número de teléfono.
+. Identificación de la Entidad de Certificación de Instalaciones Interiores de Gas que efectuó la inspección (Nombre, Nº de Registro y teléfono).
+. Informe con el detalle de los defectos críticos y los componentes involucrados (departamentos, conductos, artefactos, etc.).
+5.3 Informe a la Autoridad de Soluciones a Defectos Críticos:
 En caso de detectarse defectos críticos, los usuarios y la Administración deberán informar por escrito a la Superintendencia, dentro de un plazo que no exceda de 15 días de efectuada la inspección, la solución que adoptarán para corregir las deficiencias, identificando al instalador que ejecutará las obras, las actividades a realizar, los plazos asociados a cada actividad, el programa de trabajo y las medidas que se tomarán para evitar las condiciones críticas de riesgo durante los trabajos de reparación o regularización de la instalación.
 Producto de la evaluación correspondiente, la Superintendencia podrá ordenar la suspensión del suministro de gas para todo el edificio o para parte de él y la certificación estará en calidad de rechazada (sello rojo) mientras no se repare.
-5.5 Informe a la Autoridad de Soluciones a Defectos Mayores y Menores:
+5.4 Informe a la Autoridad de Soluciones a Defectos Mayores y Menores:
 Si los defectos detectados son mayores o menores, los usuarios y la Administración deberán comunicar a la Superintendencia dentro de un plazo de 15 días, contados desde la fecha de inspección, la solución que adoptarán para corregir las deficiencias, identificando al instalador que ejecutará las obras, las cuales deberán estar concluidas dentro de un plazo máximo de seis meses. Dentro de este plazo, el edificio se considerará con su certificación pendiente (sello amarillo).
 En caso de que se prevea incumplimiento de dicho plazo, los usuarios y la Administración, asesorados por un instalador, deberán comunicar anticipadamente el problema a la Superintendencia, solicitando una prórroga para poder realizar las reparaciones, justificándola y estableciendo una fecha de término de las reparaciones.
 Lo anterior será evaluado por la Superintendencia, quien adoptará las medidas que se estimen pertinentes, pudiendo ordenarse el corte de suministro si fuese necesario.
-5.6 Solicitud de Nueva Inspección -Certificación Post-Reparación:
+5.5 Solicitud de Nueva Inspección -Certificación Post-Reparación:
 Una vez reparada la instalación, se deberá solicitar una nueva certificación.
 La Entidad de Certificación podrá ofrecer conjuntamente, en un mismo contrato, sus servicios de inspección periódica y de reinspección post-reparación. En tal caso el contrato deberá señalar en forma separada los valores por la inspección y por la reinspección.
 La Entidad de Certificación de Instalaciones Interiores de Gas sólo podrá cobrar sus servicios una vez que, efectivamente, haya entregado el informe de la inspección periódica o la reinspección post-reparación, es decir, sólo podrá cobrar por los trabajos efectivamente realizados.
 La Entidad de Certificación de Instalaciones Interiores de Gas deberá comunicar lo anterior en forma escrita a los usuarios y a la Administración, distinguiendo claramente una inspección de otra y los costos asociados.
-5.7 Registro o Base de Datos Computacional de Inspecciones:
-Cada inspección será registrada computacionalmente, de acuerdo a la estructura, formato y software que defina la Superintendencia.
-La Entidad de Certificación de Instalaciones Interiores de Gas deberá declarar en la Superintendencia, bajo este sistema, cada inspección que finalice, en un plazo inferior a treinta días de terminada la inspección.
+5.6 Sistema de Certificaciones de Instalaciones Interiores de Gas, electrónico (CIIGe).
+La Entidad de Certificación de Instalaciones Interiores de Gas deberá ingresar al sistema CIIGe, conforme a lo establecido en el Oficio Circular SEC N° 5625 de fecha 01.10.2002 y disposiciones de la presente resolución, todos los antecedentes y programas de cada certificación e inspección periódica, con a lo menos 48 horas de anticipación a su ejecución. Asimismo, una vez finalizado el proceso de certificación e inspección periódica, deberá declarar el resultado en dicho sistema, dentro de los cinco (5) días hábiles siguientes.
 6.- Certificación
-Una vez realizadas las inspecciones, la Entidad de Certificación de Instalaciones Interiores de Gas deberá emitir un certificado de aceptación o rechazo de las instalaciones o de certificación pendiente, de acuerdo al facsímil que se acompaña en los anexos (Formulario Nº 08). Copia del certificado deberá ser entregada a la empresa distribuidora.
-La Entidad de Certificación de Instalaciones Interiores de Gas"deberá conservar en su poder, hasta que se efectúe una nueva inspección periódica, todo documento que respalde las verificaciones realizadas, tales como hoja de inspección de terreno, fotografías, videos, informes, evaluaciones de conductos colectivos, artefactos y detección de fugas, copias de los distintos formularios mencionados en esta resolución, etc., los cuales podrán ser requeridos por la Superintendencia cuando lo estime conveniente. Además, deberá dejar en poder de la comunidad una copia de los antecedentes antes mencionados.
+Una vez realizadas las inspecciones, la entidad de Certificación de Instalaciones Interiores de Gas deberá emitir desde el Sistema de Certificaciones de Instalaciones Interiores de Gas, electrónico (CIIGe), un certificado de aceptación, pendiente o rechazo de las instalaciones, copia del cual deberá ser entregado a la Empresa Distribuidora de Gas, usuarios e Instalador de Gas responsable de la instalación.
+La Entidad de Certificación de Instalaciones Interiores de Gas deberá conservar en su poder, durante el período de vigencia de la certificación o inspección periódica, un respaldo electrónico o documental de los antecedentes que respalden las verificaciones realizadas, entre otros, la hoja de inspección en terreno, fotografías, videos, informes, evaluaciones de conductos colectivos, artefactos, y detección de fugas, etc., los cuales podrán ser requeridos por la Superintendencia cuando lo estime conveniente.
 7.- Marcado
 Las instalaciones aprobadas, rechazadas o pendientes (sello verde, rojo o amarillo), ya sean las de uso común como las individuales, deberán ser identificadas con el sello autoadhesivo característico del resultado de la inspección.
-Los sellos asociados a las instalaciones interiores (sello de radio de 5 cm.) deberán ser colocados en un lugar de fácil acceso que identifique la instalación respectiva, por ejemplo en los medidores de gas de los departamentos inspeccionados. El sello que representa el conjunto de las instalaciones interiores y comunes (sello de radio de 10 cm.) deberá quedar en un lugar visible y de fácil acceso, por ejemplo en la entrada del edificio (puerta o ventanal de acceso).
+La Superintendencia determinará el formato de los sellos que identifiquen el resultado de la certificación o inspección realizada. Dichos sellos correspondientes a las instalaciones interiores de gas individual, es decir, casas y departamentos, deberán ser dispuestos por la Entidad de Certificación de Instalaciones Interiores de Gas en una ubicación fácilmente visible y accesible, que identifique la instalación respectiva, tales como medidores de gas, mientras que el sello asociado a las instalaciones interiores de gas colectiva, debe serlo en la puerta o ventanal de acceso al edificio.
 El marcado deberá permanecer en su lugar y no podrá ser removido, mientras no se realice una nueva inspección y persistan las condiciones que lo originaron.
 8.- Discrepancias Técnicas
 Las discrepancias que se produzcan entre las Entidades de Certificación de Instalaciones Interiores de Gas y los usuarios serán resueltas por la Superintendencia, en aquellas materias que sean de su competencia.
 9.- Control y Fiscalización del Sistema
-9.1 Control Recíproco de las Entidades de Certificación de Instalaciones Interiores de Gas:
-Cada veinte (20) trabajos de inspección realizados (independientemente del resultado), la Entidad de Certificación de Instalaciones Interiores de Gas deberá verificar o controlar un trabajo de inspección realizado por otro inspector.
-Los Controles:
-· Deberán seguir el procedimiento definido por la Superintendencia.
-· La Superintendencia podrá ordenar que se realicen en cualquier lugar del territorio nacional.
-· Serán costeados por la Entidad de Certificación de Instalaciones Interiores de Gas que los ejecuta.
-· Los resultados deberán ser comunicados a SEC mensualmente.
-· Se realizarán controles a instalaciones equivalentes en tamaño al promedio de las últimas 20 inspecciones realizadas por la Entidad de Certificación de Instalaciones Interiores de Gas que realiza el control. El tamaño promedio estará dado por las siguientes variables: Potencia Total, Cantidad de Conductos y Cantidad Departamentos.
-· Se realizarán a las instalaciones que la Superintendencia determine y el inspector deberá comunicar a la autoridad que ya ha completado las 20 inspecciones respectivas.
-Si en un lapso de 6 meses una Entidad de Certificación de Instalaciones Interiores de Gas ha revisado menos de 20 instalaciones, ésta deberá controlar una instalación equivalente en tamaño al 5% del total de las instalaciones inspeccionadas en los últimos 6 meses, después del último control.
-9.2 Control de las Empresas Distribuidoras de Gas:
 Las empresas distribuidoras de gas no podrán mantener el suministro de gas, ni entregar gas a aquellas instalaciones de gas que no estén con su inspección periódica vigente, salvo que existan situaciones que, fundadamente, así lo justifiquen.
 Para lo cual, se deberá presentar a la Superintendencia un informe con las razones para posponer la inspección, una nueva fecha de realización y las medidas de resguardo que se han adoptado.
 La Superintendencia fiscalizará el cumplimiento estricto de las instrucciones señaladas en esta resolución, particularmente las actividades de certificación (inspección periódica), como las de control. El incumplimiento de éstas será sancionado de acuerdo con la normativa legal y reglamentaria vigente.
-10.- Sanciones
+10.- RESPONSABILIDADES
+Las Entidades de Certificación de Instalaciones Interiores de Gas y los Inspectores de Gas serán responsables, según corresponda, de la aplicación del Procedimiento para la Inspección Periódica de Instalaciones de Gas, reglamentado por la Superintendencia y su incumplimiento será sancionado conforme a lo estipulado en las disposiciones legales y reglamentarias vigentes.
+11.- Sanciones
 Sin perjuicio de las responsabilidades que pesan sobre los Inspectores de Gas y las Entidades de Certificación de Instalaciones Interiores de Gas como de las sanciones que pudiesen ser aplicadas por infracción a la normativa vigente, la Entidad de Certificación que haya efectuado una certificación o inspección sin haber dado cumplimiento al procedimiento establecido para ello en la presente resolución, deberá realizar una nueva certificación o inspección, según corresponda, sin costo para el usuario.
 La Superintendencia fiscalizará el cumplimiento de estas disposiciones, haciendo valer la responsabilidad infraccional de los Comité de Administración, usuarios y propietarios, sin perjuicio de adoptar las medidas que estime procedentes en resguardo de la seguridad de las personas, como por ejemplo, ordenar la suspensión inmediata del suministro de gas a los edificios o condominios en que se constate un riesgo crítico e inminente para la salud de las personas.
 2º Déjanse sin efecto las resoluciones exentas de SEC Nº 768 de fecha 22 de septiembre de 1998 y Nº 1.001 de fecha 3 de diciembre de 1998.
