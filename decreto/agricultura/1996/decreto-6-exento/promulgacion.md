@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese por cuenta de la entidad interesada.- Por orden del Presidente de la República, Alejandro Gutiérrez Arteaga, Ministro de Agricultura Subrogante.- José Miguel Insulza Salinas, Ministro de Relaciones Exteriores.- Eduardo Aninat Ureta, Ministro de Hacienda.- Sergio Hernández Núñez, Ministro de Minería Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Carlos Furche Guajardo, Subsecretario de Agricultura Subrogante.
