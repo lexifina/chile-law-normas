@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los Artículos 1° y 4° de los Estatutos del Centro de Madres "Las Hermosas Orquídeas", Unidad Vecinal No. 2, Comuna de Cerro Navia (ex-Unidad Vecinal No. 22, Comuna de Pudahuel), aprobados por Decreto Supremo 1.456 de 1984, Diario Oficial No. 32.122 de 1985, Exp. 5580, Región Metropolitana.
