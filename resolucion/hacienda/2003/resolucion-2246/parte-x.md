@@ -1,0 +1,2 @@
+1.- Desígnase al abogado don Jorge Moisés Morales Molina, RUT 3.876.666-K, Planta de Profesionales grado 6° EU., para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 18 de noviembre de 2003, con jurisdicción en todas las comunas de la IV Región.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la IV Región.
