@@ -1,0 +1,1 @@
+Artículo tercero: La autorización que se otorga en el Artículo Primero de la presente Resolución tiene el carácter de transitoria, en tanto no se dé cumplimiento al mandato señalado en el Artículo Segundo precedente.
