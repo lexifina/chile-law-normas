@@ -1,0 +1,1 @@
+Amplíase la resolución interna N° 1.189 de 11 de julio de 1996 en el punto N° 2, en el sentido que don Fernando Aníbal Pinto Miranda, Rut. 8.386.170-3, se desempeñará además como Abogado Provincial de la provincia de San Antonio.
