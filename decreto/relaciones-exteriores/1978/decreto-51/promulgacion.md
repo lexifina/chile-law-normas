@@ -1,0 +1,2 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro del Estado en el Departamento de Relaciones Exteriores, en Santiago, Chile, a los dieciséis días del mes de Enero de mil novecientos setenta y ocho.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio carvajal Prado, Vicealmirante, Ministro de Relaciones Exteriores.
+Lo que transcribo a US. para su conocimiento. - Humberto Llanos Morales, Capitán de Fragata, Director General Administrativo interino.
