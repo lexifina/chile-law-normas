@@ -1,0 +1,2 @@
+Artículo Transitorio: Respecto de modelos ya homologados, podrá complementarse ese procedimiento en relación con los elementos de seguridad obligatorios con que cuenten, o sus equivalentes, lo que podrá solicitarse por los interesados al Centro de Control y Certificación Vehicular del Ministerio.
+El régimen del rótulo a que se refiere el artículo 8º del mismo decreto, podrá hacerse aplicable con anterioridad respecto de aquellos fabricantes, armadores, importadores o sus representantes que así lo soliciten.
