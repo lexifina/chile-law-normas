@@ -1,0 +1,1 @@
+Artículo 10º: Una vez recibida por el Alcalde la solicitud de otorgamiento, renovación o traslado de una patente de alcoholes, será enviada al Departamento de Rentas y Patentes para su estudio y/o tramitación.

@@ -1,0 +1,1 @@
+Artículo 20º: La reiteración de la infracción señalada en el artículo anterior, por más de tres veces en un año calendario, será sancionada con la caducidad de la patente, mediante decreto alcaldicio, previo acuerdo del Concejo Municipal.
