@@ -1,0 +1,3 @@
+TRASPASA LAS CANTIDADES QUE INDICA ENTRE LOS ITEM QUE SEÑALA DEL PRESUPUESTO DEL MINISTERIO DE DEFENSA NACIONAL, PARA 1953
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
