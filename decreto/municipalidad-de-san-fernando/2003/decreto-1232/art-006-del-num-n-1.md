@@ -1,0 +1,2 @@
+Artículo 6º: Los taxis-colectivos, minibuses, taxis básicos, taxibuses, que efectúen servicios fuera del radio urbano de la ciudad deberán iniciar y terminar sus recorridos en un recinto particular diseñado conforme a las normas que rigen para tal efecto. Les queda prohibido el estacionamiento en la vía pública, salvo los expresamente autorizados por la I. Municipalidad.
+Los taxis-colectivos urbanos en servicio no podrán estacionarse en el sector central y calles mencionadas en el artículo 4º inciso primero. Sólo podrán tomar o dejar pasajeros en las paradas autorizadas.
