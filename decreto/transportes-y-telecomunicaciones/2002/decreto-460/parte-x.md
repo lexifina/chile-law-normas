@@ -1,0 +1,9 @@
+Modifícase la concesión de servicio intermedio de telecomunicaciones, otorgada mediante decreto supremo Nº548 de 1995 del Ministerio de Transportes y Telecomunicaciones a la empresa MCI International (Chile) S.A., RUT Nº78.576.680-6, con domicilio en Gertrudis Echeñique Nº3, piso 13, comuna de Las Condes, Región Metropolitana, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para:
+1.1.- Eliminar el punto 3 del decreto supremo Nº548, de 1995, del Ministerio de Transportes y Telecomunicaciones, manteniendo la zona de servicio autorizada.
+1.2.- Instalar, operar y explotar un nodo de conmutación en calle Mariano Sánchez Fontecilla Nº310, oficina 902, comuna de Las Condes, Región Metropolitana, para proveer servicio intermedio de telecomunicaciones. Los equipos asociados al nodo, que utilicen la técnica paquetes X25 estarán ubicados en Amunátegui Nº20, comuna de Santiago, Región Metropolitana. La capacidad final del nodo es de 100 puertas E1.
+1.3.- Modificar los plazos para el término de las obras, así como para el inicio de los servicios, a 80 meses y 85 meses, respectivamente. Estos plazos están referidos desde la fecha de publicación en el Diario Oficial del decreto supremo Nº548 de 1995, esto es, el 4 de diciembre de 1995.
+1.4.- La concesionaria podrá además, utilizar medios de conmutación y de transmisión propios y/o de terceros debidamente autorizados.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. La concesionaria podrá prestar inmediatamente los servicios propios de su concesión, sólo si a la fecha de publicación la Subsecretaría hubiere recibido conforme las instalaciones y obras.
+4. Es obligación de la nueva concesionaria, el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
