@@ -1,0 +1,4 @@
+Ley núm. 5,755
+AUTORIZA A LA MUNICIPALIDAD DE VALPARAISO PARA CONCEDER AL "CLUB DEPORTIVO PLAYA ANCHA", EL USO Y GOCE DEL SITIO MUNICIPAL QUE SE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
