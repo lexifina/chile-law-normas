@@ -1,0 +1,1 @@
+Artículo 1°- La Comisión creada por la presente ley será para todos los efectos legales la continuadora de la Comisión Nacional de Energía Nuclear establecida por decreto supremo N° 432, de 16 de Abril de 1964.
