@@ -1,0 +1,3 @@
+1.- Declárase Internacional la 2ª Feria Internacional City Market 2000, organizada por la I. Municipalidad de La Calera, que se llevará a efecto entre los días 26 de abril y 1 de mayo del año 2000, ambas fechas inclusive.
+2.- Habilítase como Recinto Ferial para el desarrollo de la Feria a que se refiere este decreto, el Parque Urbano ''Alcalde Ramón Aravena Loborde'' ubicado en Avenida Gonzalo Lizasoaín S/Nº de La Calera, cuyos deslindes son:
+Al Norte : Con el río Aconcagua Al Sur : Avenida Gonzalo Lizasoaín S/Nº de La Calera Al Este : Población Las Compuertas Al Oeste : Con la Planta de Esval.
