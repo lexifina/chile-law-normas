@@ -1,0 +1,6 @@
+AUTORIZA CAMBIO DE SUJETO DE DERECHO DEL IVA, EN LAS VENTAS DE PRODUCTOS SILVESTRES A PERSONA QUE INDICA Concepción, 27 de Diciembre de 1993.- Hoy se ha resuelto lo que sigue:
+Núm. 7.318 exento.- Vistos: El escrito de fecha 19-10-93, presentado por el contribuyente Raúl Urzúa Cordero, en representación de la Sociedad Agrícola y Forestal Santa Margarita Ltda., RUT. 79.626.630-9, con domicilio en la Parcela El Refugio, de los Angeles, mediante el cual pide que se le autorice el cambio de sujeto de derecho del Impuesto al Valor Agregado, en las adquisiciones de productos silvestres, tales como Hoja de Mora, Tilo, Boldo, Fruto de la Mora, Rosa Mosqueta y otros, en conformidad con lo establecido en el dispositivo N° 3 de la Resolución N° Ex 4840, publicada en el D.O. de 28-08-93, para el período comprendido entre el 01.09.93 al 31.08.94.
+Con lo relacionado, y Considerando:
+1° Que, en el presente caso los argumentos, fundamentos y antecedentes proporcionados por la sociedad ocurrente, han sido estimados atendibles por esta Dirección Regional.
+Vistos, además, las disposiciones legales reglamentarias e instrucciones impartidas por el Servicio en circular N° 45-93, la facultad delegada en el dispositivo 5° de la Resolución N° 4840, de 1993, de la Dirección Nacional y lo establecido en el Art. 6°, letra B), N° 5 del Código Tributario.
+Se resuelve:
