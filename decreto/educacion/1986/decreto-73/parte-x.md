@@ -1,0 +1,1 @@
+1.- Rectifícase, el decreto No. 6.994 del 23 de Septiembre de 1981, en la parte que indica la nómina de personal docente a traspasar, en el sentido que debe entenderse que de acuerdo a la resolución regional exenta No. 1.852 del 18 de Mayo de 1981, correspondiente a don Eduardo Sixto Araya Cabrera, debe consignar 14 bienios.
