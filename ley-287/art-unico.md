@@ -1,0 +1,1 @@
+ARTICULO UNICO. En atencion a los servicios prestados al pais por el coronel de la Independencia don Santiago Bueras, muerto en la batalla de Maipú, i por el coronel graduado don Lorenzo de Luna, concédese a la hija de este último, doña Clara Luna i Buera, la pension de montepío correspondiente al coronel.
