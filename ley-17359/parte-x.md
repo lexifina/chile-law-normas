@@ -1,0 +1,1 @@
+"Artículo único.- Concédese amnistía para todos los efectos legales y especialmente para los del artículo 232 del Código de Justicia Militar, a don Valentín Alvarez López, por el delito de deserción simple en tiempo de paz a que fue condenado por sentencia dictada por el Juzgado Naval de Valparaíso, en la causa Rol Nº 780, de fecha 2 de abril de 1941.".
