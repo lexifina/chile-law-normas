@@ -27,10 +27,11 @@ El Canelo Canelillos y Avda. P 15 m.
 Marina
 Leoncillo Bahía Mansa y Punta P 15 m.
 Leoncillo
-La Cofradía Avda. Marina y Borde P 12 m.
-Costero
-Avda. Marina El Canelo y Avda. Carlos P 15 m.
-Alessandri
+La Cofradía ELIMINADA
+Avda. Marina El Canelo y Avda. Carlos P 15 m. la
+Alessandri calzada será
+de 7 m y las
+aceras de 4 m.
 Jorge Matte Bahía Mansa y Sta. E 20 m.
 Teresita
 Santa Teresita Bahía Mansa y Las Tinajas E 20 m.
@@ -49,6 +50,11 @@ La Loma Sta. Teresita y Los E 20 m.
 Claveles
 San Eugenio Pescadores Oriente y Avda. E 14 m.
 Carlos Alessandri
+Prolongación La Marina y
+Avda. Carlos Marina
+Alessandri. Cofradía
+Náutica. E 15 m.
+máx.
 Avda. Carlos Avda. Marina y San Eugenio E 16 m.
 Alessandri
 Avda. Carlos San Eugenio y J. Toribio E 25 m.
@@ -107,3 +113,13 @@ Miramar Manuel Marín y Avda. E 12 m.
 Mirasol
 Buenos Aires Avda. Mirasol y Camino al E 12 m.
 Yeco-Tunquén
+Los Claveles Brisas Algarrobinas
+y calle Angelmó P 20 m
+Angelmó Los Claveles y
+calle La Capilla P 20 m
+Acceso Zona El Canelo y la
+Mirador. Zona Mirador. P 10 m. Se
+accede
+desde El
+Canelo - La
+Marina.
