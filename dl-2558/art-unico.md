@@ -1,0 +1,1 @@
+Artículo único.- Exclúyense las Iglesias Evangélicas, Protestantes y Apostólicas de Chile, como asimismo, a cualquier otra que posea la calidad de corporación de carácter religioso, de la aplicación de las normas contenidas en el decreto ley Nº 349, de 1974 y sus modificaciones.
