@@ -1,0 +1,1 @@
+Artículo Segundo: En mérito de lo establecido en el artículo anterior, las Autoridades y Organos Públicos deberán adoptar todas las medidas necesarias para que, en el ámbito de su respectiva competencia, se dé cumplimiento a lo dispuesto en la Resolución N° 788.
