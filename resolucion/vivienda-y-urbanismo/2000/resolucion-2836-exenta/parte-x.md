@@ -1,4 +1,4 @@
-Res. exenta Nº 2.863, de fecha 13 de noviembre de 2000, dispone la inclusión de las ciento dos (102) personas que a continuación se indican, en las nóminas de postulantes seleccionados para el goce de Subsidio Habitacional correspondiente al primer llamado 2000 (Título I) del Sistema de Subsidio Habitacional para la Atención del Sector Rural:
+Res. exenta Nº 2.836, de fecha 13 de noviembre de 2000, dispone la inclusión de las ciento dos (102) personas que a continuación se indican, en las nóminas de postulantes seleccionados para el goce de Subsidio Habitacional correspondiente al primer llamado 2000 (Título I) del Sistema de Subsidio Habitacional para la Atención del Sector Rural:
 Nombre del Postulante Tipo de Región Provincia Monto
 Postulación Subsidio
 Otorgado
