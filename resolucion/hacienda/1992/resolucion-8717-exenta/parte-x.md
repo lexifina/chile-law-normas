@@ -1,0 +1,3 @@
+Ha lugar a lo solicitado.
+1.- Certifico que la empresa Indus Exportaciones S.A., RUT No. 96.594.100-2, domiciliada en Avda. Vicuña Mackenna No. 3600, comuna de Macul Santiago, tiene la calidad de agente retenedor del IVA en las compras de trigo que efectúe entre el 05 de junio y el 30 de noviembre de 1992, en los términos indicados en las resoluciones No. s. 3.381 y 3.593 emitidas por este Servicio y publicadas en el Diario Oficial los días 5 y 26 de noviembre de 1991, respectivamente.
+2.- La presente resolución deberá ser publicada en el Diario Oficial, por cuenta del peticionario y entrará en vigencia a partir de la fecha de su publicación.
