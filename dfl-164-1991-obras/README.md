@@ -1,6 +1,6 @@
 # DFL 164: FIJA EL TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DEL DECRETO CON FUERZA DE LEY N° 591, DE 1982, DEL MINISTERIO DE OBRAS PUBLICAS, Y DE LAS NORMAS RELATIVAS A LA EJECUCION, REPARACION, CONSERVACION Y EXPLOTACION DE OBRAS PUBLICAS FISCALES POR EL SISTEMA DE CONCESION, CONTENIDAS EN LA LEY N° 15.840 Y EL DECRETO CON FUERZA DE LEY N° 206, DE 1960, CUYO TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO FUE FIJADO POR DECRETO SUPREMO N° 294, DE 1984, DEL MINISTERIO DE OBRAS PUBLICAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4884&idVersion=1991-09-04>
-- Date: 1991-09-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de septiembre de 1991 (1991-09-04); publicada en el Diario Oficial el 4 de septiembre de 1991, promulgada el 22 de julio de 1991)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4884&idVersion=1996-12-19>
+- Date: 1996-12-19 (LeyChile (BCN), versión «Última Versión» vigente desde el 19 de diciembre de 1996 (1996-12-19))
 - Text layer: html
-- Units: 35
+- Units: 43
