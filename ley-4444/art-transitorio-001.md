@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-2} Artículo 1.o Mientras se instalan los servicios creados por esta ley, las funciones judiciales y del Conservador de Bienes Raíces, Comercio y Minas, continuarán atendidas por los respectivos funcionarios del departamento de Magallanes.
