@@ -1,0 +1,1 @@
+Artículo único: Compleméntese el Decreto Supremo Nº1.569, de 1991, del Ministerio de Relaciones Exteriores, en el sentido de que la publicación del Acuerdo se hará en la forma establecida en la ley Nº18.158.
