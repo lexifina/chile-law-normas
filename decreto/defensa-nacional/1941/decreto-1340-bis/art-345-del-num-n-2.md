@@ -1,0 +1,1 @@
+Art. 345.- Las disposiciones o instrucciones complementarias que por Ordenes Permanentes o Circulares emita el Director del Litoral y de Marina Mercante para ser cumplidas en su jurisdicción, regirán como adición al presente Reglamento.
