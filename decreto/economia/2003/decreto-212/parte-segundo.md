@@ -1,0 +1,3 @@
+Artículo segundo: Desígnanse, a contar desde el 17 de noviembre de 2003 como Subrogantes del Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, de la XI Región a los funcionarios que se señalan, quienes asumirán dicho cargo cada vez que no esté desempeñado efectivamente por su titular o suplente, en el siguiente orden:
+Primer Subrogante: Señor Fernando Johnson Durán, Director Regional de Corfo.
+Segundo Subrogante: Señor Mario Moreno Opazo, Director Regional del Instituto Nacional de Estadísticas. Tercer Subrogante: Señor Sergio Montecinos Soto, Director Regional de Turismo.

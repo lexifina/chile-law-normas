@@ -1,0 +1,1 @@
+Artículo primero: Déjase sin efecto, a contar desde el 17 de noviembre de 2003, el decreto Nº 41, de 17 de enero de 1995, de Economía, que nombró como Secretario Regional Ministerial-Subrogante de Economía, Fomento y Reconstrucción en la XI Región a don Aldo Signorelli Guerra (RUT Nº 5.068.583-7).
