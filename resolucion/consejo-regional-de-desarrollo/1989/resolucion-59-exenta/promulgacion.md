@@ -1,0 +1,1 @@
+Anótese, Regístrese en la Contraloría Regional, Publíquese, Comuníquese a la I. Municipalidad de San Javier y Archívese.- Manuel Gamboa Valenzuela, Presidente.- Juan Carlos Mosca González, Abogado, Secretario Ejecutivo.
