@@ -1,0 +1,1 @@
+Artículo segundo: Practíquese por el Conservador de Bienes Raíces de Coquimbo, con la sola presentación de este Decreto, la inscripción y anotaciones que corresponda, a nombre de la Empresa de Servicios Sanitarios de Coquimbo S.A., sobre el bien inmueble individualizado en el artículo precedente.
