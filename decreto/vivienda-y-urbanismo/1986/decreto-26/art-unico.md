@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 15° de la Ordenanza Local de Plan Regulador Comunal de Quintero, aprobado por DS No. 32 (V. y U.), de 20 de Febrero de 1984, publicado en el Diario Oficial de 08 de Mayo de 1984, en el sentido de agregar a los usos de suelo permitidos para la Zona ZRC, el uso de suelo "Equipamiento Institucional".
