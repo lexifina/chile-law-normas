@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha y por un período de dos años, a don Luis Oscar Risopatrón Renard, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación de Su Excelencia el Presidente de la República.
