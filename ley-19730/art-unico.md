@@ -1,0 +1,1 @@
+"Artículo único.- Sustitúyese en el artículo 3º de la ley Nº 11.564, sobre mataderos clandestinos, la expresión "multa de cinco a cien escudos" por "multa de once a quince unidades tributarias mensuales".".
