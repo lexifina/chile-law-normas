@@ -1,0 +1,1 @@
+Artículo transitorio.- Declárase que para ejercer el cargo de Oficial Primero se ha requerido tener el título de abogado, y que las actuaciones que dicho funcionario hubiere efectuado en su calidad de subrogante del Secretario relator están ajustadas a derecho.
