@@ -1,0 +1,3 @@
+Artículo único: Modifícase el D.S. Nº 27, (V. y U.), de 1994, en el sentido de agregar el siguiente inciso a su artículo 2º:
+"No obstante lo establecido en el inciso primero, lo dispuesto en este artículo se aplicará a los deudores del Programa de Viviendas Progresivas que hubieren obtenido crédito tanto para financiar la primera etapa de la vivienda como el anticipo de la construcción de la segunda etapa de la respectiva vivienda, conforme a lo previsto en el artículo 5º transitorio del D.S. Nº 140, (V. y U.), de 1990.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
