@@ -1,1 +1,1 @@
-Artículo 14º: Exímese del derecho de edificación a todos las viviendas sociales hasta 39 m2 como las del Subsidio Habitacional Rural, viviendas progresivas y viviendas acogidas al decreto Nº 140 de 1990 del Ministerio de Vivienda y Urbanismo.
+Artículo 14º: Exímase de la cancelación del permiso de edificación a todas las viviendas sociales, como los subsidios habitacionales rurales, progresivas PET, entorno, fondos solidarios concursables y en general a todas las viviendas sociales construidas con subsidios habitacionales, otorgados por el Estado o Municipalidad.
