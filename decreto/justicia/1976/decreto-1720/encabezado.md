@@ -1,6 +1,0 @@
-APRUEBA REGLAMENTO SOBRE LIBERTAD VIGILADA
-Santiago, 14 de Octubre de 1976.- Hoy se decretó lo que sigue:
-Núm. 1.720.- Considerando: la necesidad de hacer efectiva la medida contemplada en los Nºs. 2º y 4º del artículo 29 de la ley Nº 16.618, y de contar con un sistema que permita a los Tribunales de Menores su aplicación a los menores sometidos a su jurisdicción; la conveniencia de que la medida sea aplicada por un organismo y persona especializados en menores a fin de obtener su readaptación y rehabilitación; la importancia de incorporar a la comunidad en esta función y de que el Estado disponga de todos los medios a su alcance para la adecuada protección de los menores, teniendo presente las recomendaciones y acuerdos de organismos y conferencias especializados, en particular, las conclusiones del Seminario Internacional sobre Libertad Vigilada para Menores de Edad, celebrado en esta ciudad, en Abril del presente año, y
-Visto: lo dispuesto en el decreto ley Nº 1, de 11 de Septiembre de 1973, el decreto ley Nº 527, de 26 de Junio de 1974, y el artículo 72, Nº 2, de la Constitución Política del Estado.
-Decreto:
-Apruébase el siguiente Reglamento para la aplicación de los Nºs. 2º y 4º del artículo 29 de la ley Nº 16.618, publicado en el Diario Oficial de 8 de Marzo de 1967:
