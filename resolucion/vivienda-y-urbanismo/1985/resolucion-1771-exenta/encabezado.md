@@ -1,0 +1,4 @@
+APRUEBA NOMINA DE POSTULANTES SELECCIONADOS PARA EL TERCER LLAMADO A SUBSIDIO HABITACIONAL DEL SISTEMA DE AHORRO Y FINANCIAMIENTO DE LA VIVIENDA Y PARA EL LLAMADO EXTRAORDINARIO PARA LA ATENCION DE DAMNIFICADOS POR LOS SISMOS DE MARZO DE 1985 Y FIJA SU DISTRIBUCION REGIONAL POR TIPOS O TRAMOS DE CREDITO SOLICITADO EN CADA CASO.
+Santiago, 1º de Julio de 1985.- Hoy se resolvió lo que sigue:
+No. 1.771 exenta.- Visto: El DS No. 74, (V. y U.), de 1984, que reglamenta el Subsidio Habitacional para el Sistema de Ahorro y Financiamiento de la Vivienda, y sus modificaciones, y en especial lo previsto en sus artículos 7°, 8° y 1° y 3° transitorios; el DS No. 55, (V. y U.), de 1985, y la resolución exenta No. 1.081, de 11 de Abril de 1985, publicada en el Diario Oficial del 13 de Abril de 1985, modificada por la resolución exenta No. 1.341, de 8 de Mayo de 1985, publicada en el Diario Oficial del 11 de Mayo de 1985, dicto la siguiente,
+Resolución:
