@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región del Maule, anótese, publíquese en el Diario Oficial de la República, remítase copia a las Direcciones Municipales y archívese.- Nelson Ramírez Marchant, Alcalde. Emilia Ojeda Arcos, Secretario Municipal.
