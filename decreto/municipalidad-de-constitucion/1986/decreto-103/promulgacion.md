@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región del Maule, Gobernación Provincial de Talca.- Publíquese en el Diario Oficial de la República, transcríbase a las Reparticiones Municipales y Archívese,- Fernando E. Morelli Valdés, Alcalde.- Waldo A. Grez Torrealba, Secretario Municipal.
