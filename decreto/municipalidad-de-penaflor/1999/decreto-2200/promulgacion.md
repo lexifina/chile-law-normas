@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese, transcríbase, regístrese en la Contraloría General de la República y hecho, archívese.- Francisco Kellendonk Durán, Alcalde.- Arnaldo González de la Jara, Secretario Municipal.

@@ -1,0 +1,1 @@
+Artículo 30.- La I. Municipalidad de Peñaflor se reserva el derecho de poner en operación las disposiciones del presente Reglamento para llamado a propuestas con el Registro que se constituya según el artículo precedente, a partir del 3 de enero del 2000.
