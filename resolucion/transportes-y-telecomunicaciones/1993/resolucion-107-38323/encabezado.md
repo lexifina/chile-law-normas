@@ -1,0 +1,3 @@
+AUTORIZA SEGUNDO AUMENTO DE TIRADA PARCIAL DE SELLOS QUE INDICA
+Núm. 107 Exenta.- Santiago, Enero 29 de 1993.- Vistos y Considerando: El D.F.L. N° 10, de 1981, de Telecomunicaciones; La Resolución Exenta N° 698, del 1° de agosto de 1990, que autoriza la emisión postal ordinaria "PRESIDENTES DE CHILE"; la Resolución Exenta N° 1079, del 12 de agosto de 1992, que autoriza el primer aumento parcial de tirada; que se requiere contar con sellos postales ordinarios del valor facial que se indica y que resulta conveniente para los intereses de la Empresa; la Resolución N° 55, de 1992, de la Contraloría General de la República y en uso de las atribuciones que me confiere la Resolución N° 453, de 1985, de la Empresa, dicto la siguiente:
+Resolución:
