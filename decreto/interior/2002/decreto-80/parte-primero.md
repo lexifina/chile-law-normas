@@ -1,0 +1,1 @@
+Artículo primero: Fíjase la suma de M$463.745 (cuatrocientos sesenta y tres millones setecientos cuarenta y cinco mil pesos) para el año 2002, como compensación a los menores ingresos que la Municipalidad de Isla de Pascua deja de percibir por la aplicación del art. 41 de la ley Nº 16.441, por los conceptos de Impuesto Territorial, Permisos de Circulación y Patentes Municipales.
