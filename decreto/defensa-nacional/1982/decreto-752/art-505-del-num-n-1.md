@@ -1,0 +1,1 @@
+Artículo 505.- Las Comisiones tendrán la obligación de revisar el material de los contratistas y buzos por lo menos una vez al año. Esta revista se hará con notificación previa de la fecha en que se ejecutará. Sin perjuicio de lo anterior, las comisiones están autorizadas a pasar revistas intempestivas las veces que la Autoridad Marítima lo estime necesario.

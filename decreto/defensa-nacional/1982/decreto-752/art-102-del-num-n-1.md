@@ -1,0 +1,1 @@
+Artículo 102.- La fiscalización técnica de las disposiciones sobre seguridad aludidas como de responsabilidad de la Dirección General del Territorio Marítimo y de Marina Mercante que se refieran a la fabricación, reparación o mantención de equipos para buceo, son aplicables en cualquier lugar del territorio nacional.

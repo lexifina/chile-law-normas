@@ -1,0 +1,1 @@
+Artículo 507.- En caso que a juicio de la Comisión los equipos no reúnan las condiciones de calidad u operatividad mínimas para garantizar la seguridad de sus usuarios no se extenderán los Certificados de inspección y vigencia.

@@ -1,0 +1,1 @@
+Artículo 103.- A la actividad submarina que se realice permanentemente o temporalmente con fines deportivos o de recreación, le serán aplicables las disposiciones especiales que se contemplan en el Reglamento de Deportes Náuticos.

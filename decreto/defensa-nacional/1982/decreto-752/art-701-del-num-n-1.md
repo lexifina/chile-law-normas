@@ -1,0 +1,1 @@
+Artículo 701.- En lo referente al Orden, Seguridad y Disciplina y a las sanciones e investigaciones sumarias que procedan, se aplicará lo dispuesto por la Ley de Navegación y por el Reglamento General de Orden, Seguridad y Disciplina en las Naves y Litoral de la República.

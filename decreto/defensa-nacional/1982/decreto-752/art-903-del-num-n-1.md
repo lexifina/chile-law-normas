@@ -1,0 +1,1 @@
+Artículo 903.- La responsabilidad en lo que a seguridad de la vida humana en el mar se refiere, recae fundamentalmente en el Contratista de buceo. En el caso que no exista dicho contratista ésta recae fundamentalmente en el Supervisor de buceo.

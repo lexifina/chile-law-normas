@@ -1,0 +1,1 @@
+Artículo 605.- Los Buzos Mariscadores, solicitarán autorización diariamente al Alcalde Mar de su Caleta o Terminal Pesquero para realizar sus faenas e informarán el lugar exacto en donde las efectuarán, el cual quedará registrado en el Zarpe extendido a su embarcación.

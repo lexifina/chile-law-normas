@@ -1,0 +1,1 @@
+Artículo 502.- Para materializar lo anterior la Autoridad Marítima no autorizará la utilización de equipos y materiales de buceo que no estén con sus Certificados de inspección y vigencia del material al día.

@@ -1,0 +1,1 @@
+Artículo 301.- Podrán postular a obtención de matrícula de Asistente de Buzos, Buzo Profesional y Contratista de Buzos, los chilenos que cumplan con los requisitos indicados en el artículo 303 del presente Reglamento.
