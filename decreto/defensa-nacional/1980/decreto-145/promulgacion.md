@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Washington Carrasco Fernández, Teniente General, Ministro de Defensa Nacional subrogante.- Hernán Büchi Buc, Ministro de Economía, Fomento y Reconstrucción subrogante.- Caupolicán Boisset Mujica, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento.- Emilio Vivanco Miranda, Capitán de Fragata, Subsecretario de Marina subrogante.
