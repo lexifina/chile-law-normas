@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Formación Técnica Salesianos Don Bosco'', ''CFT Salesianos Don Bosco'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública, de fecha 25 de noviembre de 1999, otorgada en la Notaría Pública de Santiago de don Sergio Carmona Barrales.
