@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Cooperación Minera, Complementario del Convenio Básico de Cooperación Científica y Tecnológica, suscrito el 3 de septiembre de 1998 entre el Gobierno de la República de Chile y el Gobierno de la República de Panamá; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
