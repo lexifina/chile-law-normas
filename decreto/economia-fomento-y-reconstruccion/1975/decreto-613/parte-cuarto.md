@@ -1,0 +1,1 @@
+Artículo cuarto: Declárase que las disposiciones contenidas en los artículos 10, 21 y 27 del decreto ley 889, y las modificaciones introducidas por el presente decreto a estos artículos, han regido a contar del 21 de Febrero de 1975.

@@ -1,0 +1,2 @@
+Artículo quinto transitorio: La tasa adicional que se establece en el artículo 21 de la ley sobre Impuesto a la Renta, será de 10% el año tributario 1975 para los contribuyentes señalados en el artículo 9° del decreto ley 889, que practicaron balance al 30 de Junio de 1975.
+En los casos en que proceda aplicar la tasa indicada en el inciso anterior, el crédito que para el año tributario 1976 hace referencia el artículo 4° transitorio del decreto ley 910, de 1975, deberá entenderse en relación a la referida tasa de 10%.
