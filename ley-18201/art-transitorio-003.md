@@ -1,0 +1,1 @@
+Artículo 3°.- En tanto no se efectúen los encasillamientos a que se refiere el artículo anterior, el personal a que alude dicho artículo continuará en funciones, bajo la dependencia de la Secretaría General de la Presidencia de la República, sea de planta, a contrata o contratado sobre la base de honorarios.
