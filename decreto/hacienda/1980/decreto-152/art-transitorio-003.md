@@ -1,0 +1,1 @@
+Artículo 3°- Facúltase a Polla Chilena de Beneficencia para que, previa autorización de los Ministros de Hacienda y Defensa Nacional, proceda a contratar los créditos, nacionales o extranjeros que fueren necesarios par la puesta en marcha del sistema de pronósticos y apuestas.
