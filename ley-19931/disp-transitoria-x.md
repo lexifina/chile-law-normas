@@ -1,0 +1,1 @@
+Artículo transitorio.- Las ocupaciones irregulares del borde costero de la isla Robinson Crusoe deberán ser regularizadas en el plazo de un año contado desde la publicación de esta ley, para los efectos de lo dispuesto en el inciso segundo del artículo 2º."
