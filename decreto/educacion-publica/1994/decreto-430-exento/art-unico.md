@@ -1,0 +1,1 @@
+Artículo único: Derógase en el artículo único del Decreto Supremo Exento de Educación N° 675 de 16 de diciembre de 1993, el N° 1 correspondiente a la comuna Pedro Aguirre Cerda que otorgó la denominación de "Escuela Básica Andrés Jarlán", a la Escuela Básica D N° 473 de Santiago.
