@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Evangélica Templo La Nueva Jerusalén", con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 22 de noviembre de 1984 y 22 de agosto de 1985, otorgadas ante los Notarios Públicos de Arica, don Armando Sánchez Risi, y de Santiago, doña Elba Sanhueza Muñoz, respectivamente.
