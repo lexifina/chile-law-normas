@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la V Región, publíquese en el Diario Oficial de la República de Chile, y transcríbase a todas las reparticiones municipales.- Fernando Santa Cruz Medina, Alcalde.- Fernando Ponce Delgadillo, Secretario Municipal Subrogante.
