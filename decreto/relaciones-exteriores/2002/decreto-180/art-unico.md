@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y la Organización Internacional del Trabajo para la Ejecución de un Diagnóstico Nacional sobre Trabajo Infantil y Adolescente e Identificación de Casos de las Peores Formas, suscrito el 6 de mayo de 2002; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
