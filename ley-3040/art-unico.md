@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese un suplemento de treinta mil pesos ($ 30,000) al ítem 3,107 de la partida 14 del Presupuesto del Interior para costear la publicacion de Boletin de Sesiones de la Cámara de Diputados i las demas impresiones de esta misma Cámara.
