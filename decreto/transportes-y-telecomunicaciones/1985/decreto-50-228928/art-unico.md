@@ -1,0 +1,1 @@
+Artículo único.- Autorízase para que, en días sábados, domingos y festivos, se destinen a uso peatonal las calles Londres, entre Avenida Libertador General Bernardo O'Higgins y Alonso Ovalle, y París, entre Serrano y San Francisco, de la comuna de Santiago.
