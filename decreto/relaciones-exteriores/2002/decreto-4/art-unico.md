@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención sobre la Prohibición del Empleo, Almacenamiento, Producción y Transferencia de Minas Antipersonal y sobre su Destrucción, adoptada el 18 de septiembre de 1997; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
