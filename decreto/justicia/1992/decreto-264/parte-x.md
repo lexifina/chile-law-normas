@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Servicio Municipal de Educación", con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 590, con fecha 26 de diciembre de 1990, ante el Notario Público de Arica, don Armando Sánchez Risi y la escritura pública otorgada el 31 de agosto de 1991 ante el Notario Público de Arica, don Víctor Warner Sarria.
