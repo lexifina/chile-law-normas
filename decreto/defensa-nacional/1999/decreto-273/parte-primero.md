@@ -1,1 +1,0 @@
-Primero.- Línea de la Playa es aquella que de acuerdo con el artículo 594 del Código Civil, señala el deslinde superior de la playa hasta donde llegan las olas en las más altas mareas y que, por lo tanto, sobrepasa tierra adentro a la línea de la pleamar máxima.

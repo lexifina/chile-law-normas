@@ -1,3 +1,0 @@
-Séptimo.- La resolución de la Dirección que determine la línea de la playa se comunicará por carta certificada al o a los peticionarios.
-Dentro de los 60 días corridos siguientes a la fecha de publicación en el Diario Oficial, los interesados podrán reclamar de la resolución directamente ante el Subsecretario de Marina, del Ministerio de Defensa Nacional, quien fallará fundadamente, sin forma de juicio, manteniéndose vigente el deslinde fijado por la respectiva resolución durante la tramitación del reclamo. La resolución que establezca definitivamente la línea de la playa, se publicará en los términos previstos en el artículo sexto.
-Lo anterior, es sin perjuicio de los recursos administrativos y de las acciones judiciales que procedieren.
