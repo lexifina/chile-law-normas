@@ -1,0 +1,3 @@
+MODIFICACION AL PLAN REGULADOR DE CURICO PSCu N° 2 Artículo 1°. Modifícase el Plan Regulador de Curicó y su Ordenanza, en el sentido de crear dentro de la zona ZU6, ubicada al Poniente de la Línea Férrea, una nueva zona ZE 1a, de 200 por 125 metros, ubicada a partir de 100 metros del deslinde Sur de la Población Galvarino, por Camino Viejo Lontué, con una superficie de 25.000 metros cuadrados y que será destinada a conjunto habitacional, propuesto en el Plano Seccional.
+Artículo 2°. Remítanse todos los antecedentes a la Secretaría Regional Ministerial de Vivienda y Urbanismo VII Región, para la continuación del proceso aprobatorio correspondiente.
+Anótese y comuníquese.- Emiliano Rojas Rojas, Alcalde de Curicó.- Mario Yáñez Vásquez, Secretario Municipal.
