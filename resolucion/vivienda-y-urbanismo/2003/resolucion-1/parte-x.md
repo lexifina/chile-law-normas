@@ -1,0 +1,2 @@
+1º.- Prorrógase por un plazo de tres meses hasta el 01 de junio de 2003, inclusive, la postergación de los permisos de construcción para proyectos de edificación con cualquier destino, cuya altura supere los nueve pisos o 27 metros en el sector individualizado en el Vistos a) de la presente resolución.
+2º.- La presente resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación de la comuna.
