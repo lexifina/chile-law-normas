@@ -1,0 +1,1 @@
+Fíjase el 2 de abril de 2001 como fecha para la puesta en marcha de la planta revisora Clase AB de la Sociedad Revisiones Técnicas Centromotori Ltda., ubicada en calle Sargento Aldea Nº 30, San Felipe.
