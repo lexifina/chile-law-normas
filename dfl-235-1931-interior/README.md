@@ -1,6 +1,6 @@
 # DFL 235: APRUEBA LA ORGANIZACIÓN DE LOS SERVICIOS AGUA POTABLE Y ALCANTARILLADO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=258265&idVersion=1931-05-30>
-- Date: 1931-05-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de mayo de 1931 (1931-05-30); publicada en el Diario Oficial el 30 de mayo de 1931, promulgada el 15 de mayo de 1931)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=258265&idVersion=1989-06-21>
+- Date: 1989-06-21 (LeyChile (BCN), versión «Última Versión» vigente desde el 21 de junio de 1989 (1989-06-21))
 - Text layer: html
 - Units: 35
