@@ -1,0 +1,1 @@
+Modifícanse el Plano Regulador y la Ordenanza Local respectiva de Valdivia, aprobados por decreto N.º 519, de 13 de Abril de 1943, del Ministerio de Obras Públicas y Vias de Comunicación, en conformidad con el Plano y Ordenanza Local, que rolan en los antecedentes del presente decreto.
