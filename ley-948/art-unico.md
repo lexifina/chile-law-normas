@@ -1,0 +1,1 @@
+Artículo único.- Concédese a don Juan José Pozo Zúñiga, capitan del Batallon Santiago 5.º de línea, el abono de cuatro años nueve meses i tres dias que sirvió como individuo de tropa en el antiguo Batallon de Jendarmes de Santiago.
