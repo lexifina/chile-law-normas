@@ -1,0 +1,2 @@
+1º Acéptase la renuncia presentada por doña María Constanza Rivera Rivera, al cargo de Directora de la Dirección de Aprovisionamiento del Estado, a contar del 14 de septiembre de 1998.
+2º Nómbrase, a contar del 14 de septiembre de 1998, a don Luis Zaviezo Schwartzman, RUT Nº6.562.730-2, como Director de la Dirección de Aprovisionamiento del Estado, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
