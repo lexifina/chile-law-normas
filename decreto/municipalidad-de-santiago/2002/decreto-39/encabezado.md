@@ -1,0 +1,3 @@
+PROMULGA ACUERDO Nº 60, DE 2002, QUE MODIFICA ORDENANZA Nº 47, DE 1990
+Núm. 39.- Santiago, 11 de abril de 2002.
+D e c r e t o:
