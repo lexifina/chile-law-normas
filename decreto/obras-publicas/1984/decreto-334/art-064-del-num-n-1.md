@@ -1,0 +1,3 @@
+Artículo 64°.- Cuando el contrato así lo señale el consultor deberá presentar, al inspector, para su aprobación dentro de los pisos allí estipulados, las etapas parciales que hayan sido en él definidas.
+El consultor no tendrá derecho a ninguna reclamación de aumentos de costos o de plazo durante el tiempo que dure la revisión o si la etapa en revisión es rechazada.
+El inspector fiscal por su parte, deberá comunicar el resultado de la revisión dentro de los plazos establecidos en el contrato. Un mayor tiempo ocupado en la revisión, dará derecho al consultor a solicitar un aumento de plazo, siempre que éste afecte la continuación de los trabajos o al plazo total.

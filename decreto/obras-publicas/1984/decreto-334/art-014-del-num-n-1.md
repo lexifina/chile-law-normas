@@ -1,0 +1,3 @@
+Artículo 14°.- El consultor que solicite su inscripción en la categoría de una especialidad, deberá demostrar haber ejecutado trabajos de consultoría por montos iguales o superiores a las cifras que se indican en el Cuadro 2 A para cada especialidad y que se inserta al final de este título.
+El consultor que solicite su inscripción en la 2a categoría de una especialidad cualquiera, deberá demostrar haber ejecutado trabajos de consultoría por montos mínimos equivalentes al 50% de los referidos en el Cuadro 2 A del requisito experiencia.
+El consultor que solicite su inscripción en 3a categoría de una especialidad cualquiera, no necesitará acreditar experiencia previa.

@@ -1,0 +1,1 @@
+Artículo 73°.- Los depósitos en dinero que representan las garantías que se establezcan en el contrato serán inembargables y el consultor no podrá iniciar acción alguna que pueda llegar a entrabar el derecho del Ministerio de hacer efectivas las garantías en los casos que señale el contrato.
