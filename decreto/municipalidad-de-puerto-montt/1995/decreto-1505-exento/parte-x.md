@@ -1,0 +1,2 @@
+1) Adelántese la fecha de vigencia del reavalúo de los bienes raíces no agrícolas de la comuna de Puerto Montt, practicado por el Servicio de Impuestos Internos, a que se refiere el artículo 1°, de la Ley N° 19.380, de 1995, para el segundo semestre del año en curso.
+2) Publíquese el presente decreto en el Diario Oficial, de conformidad con lo señalado en el artículo 2°, de la Ley anteriormente citada.
