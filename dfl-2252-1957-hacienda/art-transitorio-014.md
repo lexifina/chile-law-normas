@@ -1,0 +1,1 @@
+Artículo 14. Lo dispuesto por la ley número 12,141, de 5 de Octubre de 1956, es aplicable a los ex imponentes que jubilaron con posterioridad al 1.° de Enero de 1954 y hasta el 1.° de Enero de 1955, en alguno de los organismos de previsión que se fusionan.
