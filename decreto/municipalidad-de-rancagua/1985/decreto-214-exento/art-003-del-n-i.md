@@ -1,0 +1,2 @@
+Artículo 3º.- Toda clase de propaganda requiere previamente de un permiso municipal,el cual se otorgará y controlará con arreglo a los requisitos y procedimientos establecidos en la presente ordenanza.
+El giro para el cobro del derecho de propaganda lo hará el Departamento de Subsistencias y Patentes, según lo contemplado en la Ley de Rentas Municipales, DL 3.063, de 1979, y la Ordenanza Local sobre Derechos Municipales por Servicios, Concesiones y Permisos, previo informe favorable de la Direccion de Obras. Se exceptúan de pago aquellas que promuevan campañas de bien común.
