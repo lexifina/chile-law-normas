@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Javiera Jerez Bravo, para todos los efectos legales, los períodos de tiempo servidos entre el 1º de Junio al 31 de Agosto de 1948; 1º de Noviembre al 31 de Diciembre de 1948; 1º de Marzo al 30 de Abril de 1949; 1º de Diciembre de 1952 al 31 de Enero de 1953 y 9 de Marzo al 25 de Marzo de 1953.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por los períodos señalados, las que serán de cargo de la interesada.
