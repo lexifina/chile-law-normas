@@ -1,0 +1,4 @@
+REGLAMENTA PROCEDIMIENTO PARA APLICACION DEL D.F.L.
+1.123/81, SOBRE EJECUCION DE OBRAS DE RIEGO POR EL ESTADO
+Núm. 285.- Santiago, 15 de Julio de 1994.- Vistos: El N° 8 del Artículo 32 de la Constitución Política de la República de Chile, lo dispuesto en el D.F.L. N° 1.123 de 1981, del Ministerio de Justicia, publicado en el Diario Oficial de 21 de diciembre de 1981 y, Considerando: La necesidad de aclarar y precisar las normas del D.S. MOP N° 6/91 que fijó la forma y condiciones de recuperación de los costos de construcción y explotación de las obras de riego que ejecute el Estado, de conformidad con lo señalado en los incisos 2 de los artículos 7 y 11 del D.F.L. N° 1.123 de 1981, sobre ejecución de obras de riego por el Estado como asimismo un procedimiento para la aplicación de dicho D.F.L. N° 1.123,
+Decreto:
