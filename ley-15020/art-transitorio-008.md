@@ -1,0 +1,1 @@
+Artículo 8°- Transfiérese al patrimonio del Instituto de Desarrollo Agropecuario, a que se refiere el inciso segundo del artículo 12°, la Planta Deshidratadora y Fábrica de Conservas de propiedad fiscal, ubicada en la Quinta Normal de Agricultura de Santiago, actualmente administrada por el Consejo de Fomento e Investigación Agrícolas."
