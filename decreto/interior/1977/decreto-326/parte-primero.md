@@ -1,8 +1,10 @@
-Artículo único.- Decláranse zona seca las siguientes comunas con ocasión de las festividades religiosas que en ellas se celebran, en las fechas de cada año que se señalan:
+Artículo primero.- Decláranse zona seca las siguientes comunas con ocasión de las festividades religiosas que en ellas se celebran, en las fechas de cada año que se señalan:
 Comuna de Arica: días 6, 7 y 8 de Octubre;
 Comuna de Pica: días 15, 16 y 17 de Julio;
 Comuna de Chiu-Chiu: días 7, 8 y 9 de Septiembre y 7, 8 y 9 de Diciembre;
 Comuna de Toco: días 1º, 2 y 3 de Febrero;
 Comuna de Andacollo: días 7, 8 y 9 de Octubre y 26 de Diciembre;
 Comuna de Sotaqui: días 5, 6 y 7 de Enero;
-Comuna de Casablanca: días 7, 8 y 9 de Diciembre, y Comuna de Pelequén: días 29 y 30 de Agosto y 1º de Septiembre.
+Comuna de Casablanca: días 7, 8 y 9 de Diciembre,
+y
+Comuna de Malloa, localidad de Pelequén, días 29, 30 y 31 de Agosto", y "Comuna de Yumbel, días 19, 20 y 21 de Enero y Marzo.
