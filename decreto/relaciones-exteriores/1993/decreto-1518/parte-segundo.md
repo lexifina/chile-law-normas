@@ -1,1 +1,0 @@
-Artículo Segundo: A los efectos de lo dispuesto en el artículo primero, las autoridades y órganos del Estado velarán por que, en el ámbito de sus atribuciones, se dé cumplimiento a lo dispuesto en la Resolución N° 883.
