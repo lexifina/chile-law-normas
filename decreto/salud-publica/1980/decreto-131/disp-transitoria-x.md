@@ -1,0 +1,2 @@
+Artículo transitorio.- En el período anterior a la vigencia de los Capítulos II y III del decreto ley número 2.763, de 1979, la Comisión de Adquisiciones estará integrada por los miembros indicados en las letras a) y b) del artículo 1º, por el Jefe del Departamento de Recursos Financieros del Ministerio de Salud y por dos Jefes de Areas Hospitalarias del Servicio Nacional de Salud en la Región Metropolitana, designados por el Ministro de Salud.
+El quórum para sesionar será de dos miembros.
