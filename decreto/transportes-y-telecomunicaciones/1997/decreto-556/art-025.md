@@ -1,0 +1,1 @@
+Artículo 25º: Los reclamos que se interpongan en contra de permisionarios de servicios limitados de televisión por sus usuarios, se tramitarán de conformidad con las normas contenidas en los Títulos II y IV del presente reglamento.
