@@ -1,0 +1,1 @@
+1° Derógase el Reglamento del Servicio de Bienestar del Personal de la Empresa de Abastecimiento de Zonas Aisladas, aprobado por el D.S. N° 33, de 10 de mayo de 1983, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
