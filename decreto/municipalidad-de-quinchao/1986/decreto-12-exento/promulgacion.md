@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional X Región, publíquese en el Diario Oficial de la República de Chile, transcríbase a los Departamentos Municipales y archívese.- Manuel F. Velásquez Díaz, Alcalde.- Erica Yáñez García, Secretaria Municipal.
