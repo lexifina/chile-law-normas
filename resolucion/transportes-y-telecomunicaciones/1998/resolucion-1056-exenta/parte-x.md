@@ -1,6 +1,7 @@
-Aplíquese la siguiente estructura tarifaria a las prestaciones que se señalan a continuación:
+Aplíquese la siguiente estructura tarifaria a las prestaciones que se señalan a continuación, a contar del 1° de agosto de 1998.
 TARIFAS CORRESPONDENCIA COMERCIAL
-Carta Comercial Ordinaria Carta hasta 50 gramos:
+Carta Comercial Ordinaria
+Carta hasta 50 gramos:
 Tipo de Tarifas 8.30 - 14 14 - 20
 Horas Horas
 Precio Base Carta Comercial $ 114 $ 115
