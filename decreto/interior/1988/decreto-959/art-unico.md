@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el artículo único del decreto supremo No. 1.127, de 14 de Agosto de 1987, de Interior, en el sentido de dejar establecido que el nombre del beneficiario es Román Enrique Jofré Francois.
