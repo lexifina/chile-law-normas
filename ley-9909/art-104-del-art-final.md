@@ -1,0 +1,1 @@
+Artículo 104. Las aguas de cualquier asociado podrán trasladarse de un canal a otro, o de un lugar a otro en un mismo acueducto sometido a la Asociación, a costa del accionista que solicite la traslación y en las épocas que fije el Directorio.
