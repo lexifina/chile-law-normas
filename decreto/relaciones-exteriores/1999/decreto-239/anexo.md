@@ -39,6 +39,14 @@ El Instituto de Normalización Previsional, para los afiliados del antiguo régi
 El Instituto de Normalización Previsional y las Mutuales de Empleadores en lo pertinente al pago de pensiones derivadas de accidentes laborales y enfermedades profesionales de sus afiliados.
 II - Calificación de Invalidez:
 Las Comisiones Médicas de la Superintendencia de Administradoras de Fondos de Pensiones, para los afiliados al Nuevo Sistema de Pensiones que residan en Chile.
+Las Comisiones de Medicina Preventiva e Invalidez del Servicio de Salud que corresponda, para los afiliados al antiguo régimen de previsión que residan en Chile y para aquellos trabajadores a los cuales Brasil les solicite nuevos exámenes que sean de su exclusivo interés, independientemente de su afiliación en Chile.
+La Comisión de Medicina Preventiva e Invalidez del Servicio de Salud Metropolitano Central, para los afiliados al antiguo régimen de previsión que no residan en Chile y para aquellos que no están afiliados en este país.
+III. Prestaciones de Salud y Maternidad:
+Los Servicios de Salud, en los aspectos relativos a asistencia médica y a prestaciones económicas por enfermedad y maternidad comprendidos en el Régimen de Prestaciones de Salud.
+El Instituto de Normalización Previsional y las Mutuales de Empleadores, las Empresas con Administración Delegada y los Servicios de Salud, en los aspectos relativos al pago de prestaciones de salud y subsidios por incapacidad, derivados de accidentes laborales o enfermedades profesionales, a los trabajadores que se encuentran en la situación establecida en el artículo 5º del Convenio.
+b) En Brasil:
+1) El Instituto Nacional de Seguro Social (INSS).
+2) El Ministerio de Salud.
 3. Son Organismos de Enlace:
 A) En Chile:
 La Superintendencia de Administradoras de Fondos de Pensiones, para los afiliados al Nuevo Sistema de Pensiones.
