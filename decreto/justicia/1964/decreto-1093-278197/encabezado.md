@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURÍDICA Y APRUEBA LOS ESTATUTOS A LA CORPORACION DENOMINADA "INSTITUTO DE INVESTIGACIONES AGROPECUARIAS"
+Santiago, 8 de Abril de 1964.- Hoy se decretó lo que sigue:
+Núm. 1.093.- Vistos estos antecedentes, lo informado por el Consejo de Defensa del Estado y lo dispuesto en el artículo 72 N.o 11 de la Constitución Política del Estado y en el decreto N.o 5.850, de 1952, Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
