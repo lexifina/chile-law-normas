@@ -1,0 +1,1 @@
+Sustitúyese en el inciso 1º del artículo 11 del decreto Nº 1.270 de 27 de Septiembre de 1966, Reglamento de la ley número 16.528, la frase "por el Subdirector Jurídico de la Dirección Nacional de Impuestos Internos" por la siguiente "por el Jefe del Departamento de Compraventas de la Dirección Nacional de Impuestos Internos".
