@@ -1,0 +1,2 @@
+Compleméntase en $4.000.000,- (cuatro millones de pesos) el aporte presupuestario para la construcción de Sede Vecinal Población Luis Cristain Martínez, en terreno de dominio de la Junta de Vecinos Luis Cristain Martínez, ubicado en la comuna de El Bosque, dispuesto por D.S. Nº 284 (V. y U.), de 2000, con cargo al Item 87.050 glosa 08 del Presupuesto del Ministerio de Vivienda y Urbanismo para el año 2001.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
