@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Asociación de Empleados Particulares Jubilados de Penco", que también podrá usar el nombre "Emparts-Jubilados de Penco", con domicilio en la ciudad de Penco, provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de Febrero y 10 de Noviembre de 1979, otorgadas ante los notarios públicos de Concepción, don Humberto Faúndez Rivera y don Jorge Condeza Vaccaro, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
