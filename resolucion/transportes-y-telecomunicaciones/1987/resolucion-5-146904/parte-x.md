@@ -1,0 +1,3 @@
+1.- Prorrogar, a contar del 1° de Enero de 1988, la suspensión establecida por resoluciones N°s. 3 y 4, de 31 de Marzo y 29 de Septiembre de 1987, respecto de los N°s. 1, 2 y 3 de la resolución No. 2 de 6 de Agosto de 1986.
+2.- De acuerdo a lo dispuesto en el número anterior, las naves de bandera peruana y las fletadas u operadas por empresas navieras de la República del Perú, continuarán teniendo libre acceso al transporte marítimo de las cargas de Chile, hacia o desde terceros paises a contar de la fecha indicada.
+3.- La conveniencia de poner término a la suspensión dispuesta en el punto 1) de esta resolución, será determinada en su debida oportunidad, por la Comisión.
