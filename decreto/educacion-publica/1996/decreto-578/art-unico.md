@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar desde el 10 de octubre de 1996 y hasta el 10 de octubre de 1997, a doña María Victoria Castro Rojas, en representación de la Sociedad Chilena de Arqueología, como miembro del Consejo de Monumentos Nacionales.
