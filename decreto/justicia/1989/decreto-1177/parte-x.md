@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia de Cristo Latinoamericana", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 04 de diciembre de 1987, 21 de enero de 1988 y 01 de febrero de 1989, otorgadas ante el Notario Público de Viña del Mar, doña Irma Naranjo Quaglia.
