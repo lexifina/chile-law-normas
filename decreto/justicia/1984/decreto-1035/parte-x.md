@@ -1,0 +1,1 @@
+Exclúyese de la Segunda Nómina Nacional de Síndicos, fijada por DS de Justicia N° 262, de 11 de Marzo de 1983, a don Rodolfo Morales Tallar, por haber renunciado voluntariamente, a contar del 03 de Diciembre de 1984.
