@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Canal Recreativo Nacional", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 08 de noviembre de 1989 y 15 de enero de 1990, otorgadas ante el Notario Público de Santiago, don Mario Baros González.
