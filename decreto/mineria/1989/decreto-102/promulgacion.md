@@ -1,0 +1,2 @@
+Regístrese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Jorge López Bain, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Nelson Ferrada Aroca, Capitán de Navío, Subsecretaría de Minería.
