@@ -1,1 +1,0 @@
-Artículo 10º.- Cuando un trabajador esté expuesto a una mezcla de substancias cuyos efectos sean totalmente independientes entre sí, se aplicará a cada una de ellas la concentración máxima permisible correspondiente.
