@@ -1,0 +1,2 @@
+ARTICULO II
+Las Altas Partes Contratantes ayudarán y facilitarán, sobre una base de reciprocidad, las labores de loe investigadores y científicos, así como el intercambio de las publicaciones y de los libros publicados en el territorio de la otra Parte Contratante y aquél de las obras de carácter artístico, de películas y de discos nacionales, reforzando el espíritu de colaboración y de amistad entre ambos países dentro de todos estos dominios.
