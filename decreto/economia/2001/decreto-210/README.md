@@ -1,6 +1,6 @@
 # Decreto 210 de 2001, Ministerio de Economía: ESTABLECE LIMITES MAXIMOS DE CAPTURA POR ARMADOR EN UNIDAD DE PESQUERIA NORTE EXTERIOR MERLUZA DEL SUR DISPUESTO EN LETRA H) DEL ARTICULO 2º DE LA LEY 19.713
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=184844&idVersion=2001-05-04>
-- Date: 2001-05-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de mayo de 2001 (2001-05-04); publicada en el Diario Oficial el 4 de mayo de 2001, promulgada el 19 de abril de 2001)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=184844&idVersion=2001-10-10>
+- Date: 2001-10-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de octubre de 2001 (2001-10-10))
 - Text layer: html
 - Units: 6
