@@ -1,0 +1,1 @@
+Artículo único: Introdúcese en el Decreto N° 714, de Interior, de fecha 17 de Noviembre de 1994, la siguiente rectificación en el sentido que el vehículo ahí mencionado pertenece a la I. Municipalidad de Chillán y no a la que menciona el considerando.
