@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros e Investigaciones.- Lo que se transcribe para su conocimiento.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Herman Brady Roche, General de División, Ministro de Defensa Nacional.
+Lo que transcribo para su conocimiento.- Roberto Guillard Marinot, Coronel, Subsecretario de Guerra.
