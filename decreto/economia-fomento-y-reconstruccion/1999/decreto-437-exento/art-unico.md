@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto exento Nº 239, de 1996, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la veda biológica anual de Anchoveta (Engraulis ringens) y Sardina común (Clupea bentincki), establecida en el litoral de la V a la X Regiones, comenzará a regir para la presente temporada a partir del día 15 de diciembre de 1999.
