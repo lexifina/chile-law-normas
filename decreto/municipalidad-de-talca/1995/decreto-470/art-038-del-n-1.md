@@ -1,0 +1,1 @@
+Artículo 38°: Las plantaciones que se efectúen a requerimiento de vecinos, sin encontrarse programadas, deberán ser costeadas por el requirente según valores que fijará la Dirección, o bien, aportando la o las especies que cumplan las exigencias técnicas de las mismas.

@@ -1,0 +1,3 @@
+Artículo 7°: Los vecinos tendrán la obligación de mantener permanentemente aseadas, veredas, bandejones o aceras de todo el frente de los predios que ocupan, incluyendo los espacios de tierra destinados a jardines, barriéndolos diariamente y lavándolos si fuere necesario.
+La operación deberá efectuarse de tal forma que sólo se produzcan el mínimo de molestias a los transeúntes, suspendiéndola ante su paso, humedeciendo la vereda previamente si fuere necesario y en un horario que fije la Inspección Municipal, sin perjuicio de repetir el aseo cada vez que, por circunstancias especiales, se acumule una cantidad apreciable de hojas o papeles, durante el transcurso del día.
+El producto del barrido deberá recogerse y almacenarse junto con la propia basura domiciliaria.

@@ -1,0 +1,1 @@
+Artículo 39°: Los vecinos podrán proponer a la Ilustre Municipalidad, la construcción de tazas para árboles en las veredas que carezcan de éstas, la que acogerá estas solicitudes en la medida que sus recursos lo permitan, sin perjuicio de que los vecinos puedan colaborar al financiamiento de la obra, prestando la Municipalidad de Talca su asistencia técnica.

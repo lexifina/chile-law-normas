@@ -1,0 +1,1 @@
+Artículo 32°: Será obligación de los vecinos de la Comuna, colaborar en el cuidado de las especies vegetales de ornato ubicadas en los Bienes Nacionales de Uso Público de la Comuna, que administra el Municipio, de acuerdo a las normas de la presente Ordenanza.
