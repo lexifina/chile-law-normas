@@ -1,0 +1,1 @@
+Por resolución Nº342, de 22 de febrero de 2001, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº99103249 presentada por VICTORIA EULOGIA CARCAMO GUERRERO, para instalar y operar el centro de cultivo ubicado en canal Queilén, sector sureste de islote Chagualín, comuna de Queilén, provincia de Chiloé, X Región.
