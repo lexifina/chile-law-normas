@@ -1,0 +1,1 @@
+Artículo primero: Concédese por Gracia, a cada una de las siguientes personas: Hermes del Carmen Contreras Verdugo, Rut. 8.800.639-9; María Elena Pivet Maldonado, Rut. 2.886.241-5; Juana Vidal Menco, Rut. 8.816.398-2; una pensión equivalente a un ingreso mínimo mensual.
