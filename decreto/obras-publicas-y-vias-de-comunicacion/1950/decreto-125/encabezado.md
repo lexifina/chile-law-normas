@@ -1,0 +1,3 @@
+MODIFICA DECRETOS REGLAMENTARIOS N.o 3,148, DE 23 DE OCTUBRE DE 1947, SOBRE EJECUCION DE OBRAS DE PAVIMENTACION, Y N.o 411, DE 26 DE FEBRERO DE 1948, SOBRE CONSERVACION DE PAVIMENTOS Y TRABAJOS POR CUENTA DE PARTICULARES
+Núm. 125.- Santiago, 20 de Enero de 1950.- Vistos estos antecedentes; el oficio N.o 11,691, de 30 de Noviembre de 1949, de la Dirección General de Pavimentación; lo informado por la Dirección General de Obras Públicas en oficio N.o 066, de 10 de Enero en curso, y en uso de las atribuciones que me confiere la parte segunda del artículo 72 de la Constitución Política del Estado,
+Decreto:
