@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el "Mandato del Grupo Internacional de Estudio sobre el Cobre", adoptado el 24 de febrero de 1989 por la conferencia de las Naciones Unidas sobre el Cobre; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
