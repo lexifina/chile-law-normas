@@ -1,0 +1,1 @@
+Artículo 3°.- No obstante lo dispuesto en el artículo N° 42 de ese cuerpo legal, mantendrán su vigencia los reglamentos aplicables a la Dirección mientras no se dicten otros que los reemplacen, en cuanto no fueren incompatibles con el presente decreto con fuerza de ley.
