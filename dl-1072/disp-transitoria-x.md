@@ -1,0 +1,1 @@
+Artículo transitorio.- La aplicación del artículo 1º del presente decreto ley no podrá significar la pérdida de derechos o beneficios ya adquiridos ni disminución de remuneraciones de carácter permanente, a los funcionarios que, aunque no poseían el título de Bibliotecarios, estaban nombrados en dichos cargos.
