@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los veintinueve días del mes de abril del año mil novecientos cincuenta y cuatro. - CARLOS IBAÑEZ DEL CAMPO. - Tobías Barros.
