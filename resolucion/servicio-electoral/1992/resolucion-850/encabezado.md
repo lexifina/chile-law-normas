@@ -1,0 +1,3 @@
+DETERMINA CANTIDAD DE CONCEJALES POR COMUNA Y MINIMO DE CIUDADANOS PATROCINANTES DE CANDIDATURAS INDEPENDIENTES
+Núm. 850.- Santiago, 19 de Marzo de 1992.- Visto: Lo dispuesto en los artículos 3° de la Ley N° 18.700, Orgánica Constitucional sobre Votaciones Populares y Escrutinios, 59 inciso tercero y disposición transitoria séptima de la Ley N° 19.130 que modifica la Ley N° 18.695 Orgánica Constitucional de Municipalidades, y las facultades que me confiere el artículo 93 letras b) e i) de la Ley N° 18.556 Orgánica Constitucional sobre Sistema de Inscripciones Electorales y Servicio Electoral,
+Resuelvo:
