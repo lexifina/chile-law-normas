@@ -1,0 +1,2 @@
+1. Reconócese como área libre de Moscas de la Fruta el territorio argentino, que se extiende al sur del paralelo 40° 30' latitud sur y al occidente del meridiano 71° longitud oeste, hasta el punto de encuentro de éste con el paralelo 52° latitud sur, como asimismo el territorio argentino de la isla de Tierra del Fuego.
+2. Esta resolución entrará en vigencia al momento de su publicación en el Diario Oficial.
