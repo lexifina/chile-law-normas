@@ -1,0 +1,3 @@
+Art. 13º.- Los fondos reglamentarios del Servicio de Bienestar serán depositados en una cuenta subsidiaria de la Cuenta Unica Fiscal, en el Banco del Estado de Chile, contra la cual podrán girar conjuntamente el Jefe del Servicio de Bienestar y el integrante del Consejo Administrativo designado al efecto.
+Los fondos de terceros serán depositados en una cuenta corriente especial, denominada Cuenta Corriente Nº 2, en el Banco del Estado de Chile, contra la cual podrán girar las mismas personas señaladas en el inciso precedente.
+En caso de ausencia o impedimento de los giradores mencionados anteriormente, éstos serán reemplazados por las personas que el Consejo Administrativo haya designado en calidad de giradores suplentes.
