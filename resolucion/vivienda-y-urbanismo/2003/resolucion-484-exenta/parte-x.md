@@ -1,0 +1,2 @@
+Modifica el proceso de selección de subsidios correspondiente al Programa Especial para Trabajadores (PET) del año 2003, en la Región Metropolitana, en el sentido de disminuir el total de recursos disponibles en 2880 UF, por lo tanto el total de recursos disponibles para este llamado es la suma de 162.000 UF.
+Se aclara que el ahorro de los postulantes podrá acreditarse en cualquiera de los instrumentos que señala el DS. Nº 235 (V. y U.), de 1985.
