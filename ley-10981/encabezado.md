@@ -1,0 +1,3 @@
+HACE EXTENSIVO LOS BENEFICIOS DE LA LEY N.o 8,762 A LAS HIJAS DE LOS OFICIALES GENERALES Y SUPERIORES DE LA DEFENSA NACIONAL QUE SEÑALA.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
