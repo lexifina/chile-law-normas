@@ -1,0 +1,1 @@
+Artículo Nº 10. En caso de incumplimiento grave o reiterativo de las disposiciones de la presente Ordenanza, el Alcalde podrá decretar la clausura del recinto, sin perjuicio de revocar la Autorización de Funcionamiento.
