@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Comunidad Cristiana Evangélica'' con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 30 de abril de 1998, 12 de abril y 5 de agosto de 1999, otorgadas ante el Notario Público de Concepción, don Mario Patricio Aburto Contardo.
