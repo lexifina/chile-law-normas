@@ -1,0 +1,3 @@
+AUTORIZA AL CLUB HIPICO DE SANTIAGO Y AL HIPODROMO CHILE PARA CELEBRAR DOS REUNIONES HIPICAS EXTRAORDINARIAS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
