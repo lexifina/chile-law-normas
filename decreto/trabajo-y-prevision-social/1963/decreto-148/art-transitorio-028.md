@@ -1,0 +1,2 @@
+Artículo 28° transitorio Reemplázase en el artículo 22° transitorio del presente Reglamento, agregado por el decreto 19, de 1979, del Ministerio del Trabajo y Previsión Social, la fecha 31 de diciembre de 1975, por 31 de diciembre de 1980. Agrégase a dicho artículo la siguiente frase final:
+Para los efectos de este artículo, se considerarán miembros del grupo familiar el cónyuge, los hijos legítimos, naturales o adoptivos y el padre o madre.
