@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Cooperación Turística entre el Gobierno de la República de Chile y el Gobierno del Reino de Tailandia, suscrito el 19 de octubre de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
