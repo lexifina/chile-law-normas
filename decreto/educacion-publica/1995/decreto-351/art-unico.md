@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico las Casas Patronales del Fundo Los Perales, que incluyen el parque, la llavería y la antigua casa de administración, ubicados en la comuna de Requínoa, provincia de Cachapoal, VI Región del Libertador General Bernardo O'Higgins.
