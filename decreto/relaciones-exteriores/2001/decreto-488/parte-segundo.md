@@ -1,0 +1,1 @@
+Artículo segundo.- A los efectos de lo dispuesto en el artículo anterior, las autoridades y organismos públicos velarán para que, en la esfera de sus atribuciones, se cumpla con lo dispuesto en la mencionada resolución.
