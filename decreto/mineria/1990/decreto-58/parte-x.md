@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de Marzo de 1990, la renuncia presentada por el señor Luis Eugenio Jaramillo Schwerter, a las funciones que como Secretario Regional Ministerial de Minería desempeñaba en la X Región Los Lagos, para las cuales fue designado por el Decreto Supremo No. 118 de 01 de Diciembre de 1986.
