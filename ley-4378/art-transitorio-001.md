@@ -1,0 +1,1 @@
+Artículo transitorio. Durante el año de 1928 y los siguientes, el Presidente de la República podrá anticipar a la Caja de Fomento Salitrero hasta el cincuenta por ciento ( 50%) de las entradas que se calcule corresponderán a dicha Caja en el año siguiente.
