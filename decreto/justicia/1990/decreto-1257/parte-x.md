@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fondo de Bienestar Social de los Trabajadores de la Empresa Embotelladora Viña del Mar Limitada", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de diciembre de 1989 y 30 de agosto de 1990, otorgadas ante los Notarios Públicos de Viña del Mar, doña Irma Naranjo Quaglia y de Santiago, don Eduardo Pinto Peralta, respectivamente.
