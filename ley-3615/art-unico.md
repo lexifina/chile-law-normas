@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al Administrador del Agua Potable de Santiago, don Alfredo Prieto Zenteno, derecho a jubilar con una pension igual al sueldo asignado a su empleo, cuyo monto se consultará anualmente en el presupuesto de dicha Empresa.
