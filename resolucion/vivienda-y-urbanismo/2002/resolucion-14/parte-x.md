@@ -1,0 +1,3 @@
+Trátandose de viviendas básicas emplazadas en las comunas de San Bernardo y Puente Alto, ambas de la Región Metropolitana, destinadas a la atención de las situaciones especiales que regula el Título VII del D.S.
+Nº62 (V. y U.), de 1984, el monto máximo del subsidio habitacional a que se refiere el artículo 30 del D.S.
+Nº62 (V. y U.), de 1984, ascenderá hasta el equivalente a 195 Unidades de Fomento y hasta el porcentaje del precio de la compraventa que resulte de aplicar a su precio, el monto máximo de 195 Unidades de Fomento determinado, siendo la diferencia, en que se incluye el ahorro, de cargo del beneficiario.
