@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Luterana de Los Angeles", con domicilio en la provincia de Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas, de fechas 25 de julio de 1989 y 27 de marzo de 1991, otorgadas ante el Notario Público de Los Angeles, don Raúl Hernán Morales Adriasola.
