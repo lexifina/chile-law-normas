@@ -1,0 +1,3 @@
+AGREGA INCISO 2° AL ARTICULO 44° DEL DECRETO 2.106, DE 15 DE MARZO DE 1954, DE HACIENDA, QUE FIJO EL TEXTO REFUNDIDO DE LA LEY DE IMPUESTO A LA RENTA.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
