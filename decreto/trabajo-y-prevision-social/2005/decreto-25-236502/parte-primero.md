@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del día 28 de enero de 2005, a don Marcelo Albornoz Serrano (Rut: 8.895.887-K), para que se desempeñe en el cargo de Director del Trabajo, grado 1º, Jefe Superior del Servicio, en calidad de titular.
