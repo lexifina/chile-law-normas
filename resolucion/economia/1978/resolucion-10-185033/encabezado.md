@@ -1,0 +1,4 @@
+AUTORIZA A LA EMPRESA ALMACENES GENERALES DE DEPOSITOS ALMACHILE S.A., PARA ESTABLECER ALMACEN GENERAL DE DEPOSITO QUE INDICA
+Núm. 10.- Santiago, 30 de Enero de 1978.- Visto: la solicitud de la empresa Almacenes Generales de Depósitos ALMACHILE S.A., representada por don Andrés Joannon Riesco, en la que pide autorización para establecer Almacén General de Depósito en 8 (ocho) Cámaras Frigoríficas, signadas con los números 2, 3, 6, 7, 8, 9, 12 y 17, ubicadas en la calle Bellavista números 0401 al 0481, de Santiago, arrendadas a la firma Frigorífico San Cristóbal S.A.
+Teniendo presente que los antecedentes acompañados no merecen objeciones de orden legal ni técnicos, y En conformidad a lo establecido en el artículo 4º del D.F.L. Nº 345, de 5 de Abril de 1960, y en el decreto ley Nº 1.818, de 15 de Junio de 1977, el Comité de Almacenes Generales de Depósitos, en sesión celebrada con fecha 26 de Enero de 1978,
+Resuelve:
