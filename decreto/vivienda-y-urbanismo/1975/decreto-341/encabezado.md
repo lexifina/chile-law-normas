@@ -1,0 +1,5 @@
+MODIFICA D.S. Nº 206, DE 1974, V. y U. EN EL SENTIDO DE AUTORIZAR AMPLIACION DE CONCESION DE SERVICIO PARTICULAR DE AGUA POTABLE CON EL OBJETO QUE INDICA, EN EL SECTOR "EL COLORADO", COMUNA DE LAS CONDES
+Santiago 23 de Septiembre de 1975.- Hoy se decretó lo que sigue:
+Núm. 341.- Vistos: Lo dispuesto en el D, F. L. Nº 235, de 1931, Orgánico de los Servicios Particulares de Agua Potable y Alcantarillado; el decreto supremo de Interior Nº 5.798, de 1948, Reglamentario de dichos Servicios, y sus modificaciones posteriores; lo expresado en oficio Ord. Nº 13.124, de 1º de Septiembre de 1975, de la Vicepresidencia Ejecutiva de la Corporación de Obras Urbanas, y demás antecedentes que se acompañan, y
+Considerando: Que por decreto, supremo Nº 206, de Vivienda y Urbanismo, de 15 de Abril de 1974, se autorizó a don Antonio Padrós B. para establecer un Servicio Particular de Agua Potable en el sector el Colorado, de la comuna de Las Condes, provincia de Santiago y que el plazo de la referida concesión se encuentra vigente,
+Discreto:
