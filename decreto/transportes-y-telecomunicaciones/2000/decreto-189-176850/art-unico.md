@@ -1,0 +1,1 @@
+Artículo único: Modifícase el inciso primero del artículo 6º del decreto supremo Nº 211, de 1991, del Ministerio de Transportes y Telecomunicaciones, eliminándose la expresión ''de modelos de los años 1992 y siguientes,''.
