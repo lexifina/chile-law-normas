@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Condónase la deuda por mil trescientos setenta i un pesos setenta i cinco centavos ($ 1,371,75) a favor del Fisco de la sucesion del colono holandes don Juan Gunther, de la colonia boer "Nueva Transvaal", situada en Gorbea de la provincia de Valdivia.
