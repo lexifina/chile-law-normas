@@ -1,3 +1,0 @@
-APRUEBA FORMULAS TARIFARIAS DE AGUA POTABLE Y ALCANTARILLADO DE AGUAS SERVIDAS PARA EL SERVICIO MUNICIPAL DE AGUA POTABLE Y ALCANTARILLADO DE MAIPU
-Núm. 309.- Santiago, 14 de mayo de 1996.- Visto: Lo dispuesto en el Decreto con Fuerza de Ley N° 70, de 1988, del Ministerio de Obras Públicas; el Decreto Supremo N° 453, del 12 de diciembre de 1989, del Ministerio de Economía, Fomento y Reconstrucción; el Decreto Supremo N° 182, del 31 de marzo de 1995 del Ministerio de Economía; la Ley N° 18.902, el Estudio Tarifario realizado por la Superintendencia de Servicios Sanitarios y estos antecedentes.
-D e c r e t o:
