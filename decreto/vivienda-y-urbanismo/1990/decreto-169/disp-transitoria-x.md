@@ -1,0 +1,2 @@
+Artículo transitorio.- Los deudores que a la fecha de publicación del presente decreto ya se hubieren acogido a las normas del DS No. 132 (V. y U.), de 1990, podrán solicitar, dentro del período de su vigencia, la revisión del cálculo del saldo de su deuda, y si procediere, su rectificación conforme a las modificaciones introducidas a aquel por el presente decreto.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de este decreto en el plazo de cinco días.
