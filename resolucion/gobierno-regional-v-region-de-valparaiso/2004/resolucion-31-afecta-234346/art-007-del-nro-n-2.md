@@ -1,0 +1,2 @@
+Artículo 7º. Agréguese al Art. Nº 17 del PIV el punto 1F.- Ruta Nacional 60 CH: Corresponde al trazado del Camino La Pólvora definido en el decreto Nº1.464/2002 del MOP tramo comprendido entre el nudo con Ruta 68 hasta la Quebrada Las Tortugas (según denominaciones MOP), el que considera un ancho de faja fiscal de 50 metros entre líneas oficiales y 30 metros a cada lado de las líneas oficiales de esta ruta nacional, para futuros ensanches.
+Se prohíbe expresamente el acceso directo a la Ruta 60CH. Las conexiones se harán en los puntos aprobados por el organismo competente.
