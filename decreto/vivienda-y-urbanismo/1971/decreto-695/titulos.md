@@ -1,0 +1,1 @@
+1° Fíjase como nuevo texto del Reglamento sobre Comunidades de Copropietarios de Edificios, que fue aprobado por el decreto supremo 748, de Vivienda y Urbanismo, de 27 de octubre de 1969, publicado en el Diario Oficial de 25 de septiembre de 1970, el siguiente: "REGLAMENTOS SOBRE COMUNIDADES DE COPROPIETARIOS DE EDIFICIOS"
