@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Damas Francesas de la Beneficencia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 23 de agosto de 1996 y 3 de enero de 1997, otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
