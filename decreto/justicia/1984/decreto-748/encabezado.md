@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION DE JARDINES INFANTILES Y NAVIDAD", DE SANTIAGO
+Santiago, 27 de Septiembre de 1984.- Hoy se decretó lo que sigue:
+Núm. 748.- Vistos: Estos antecedentes y lo dispuesto en el decreto reglamentario Nº 110, publicado en el Diario Oficial de 20 de Marzo de 1979, y
+Considerando: Que la entidad denominada "Fundación de Jardines Infantiles y Navidad", debe contar a la brevedad con el beneficio de la personaldad jurídica, para dar cumplimiento a sus finalidades, destinadas a crear y administrar Jardines Infantiles propios y colaborar en la atención de los niños que asisten a jardines de la Junta Nacional de Jardines Infantiles, proporcionar juguetes de navidad a menores de familias de escasos recursos, confeccionar y repartir ajuares a recién nacidos y, en general, realizar labores en beneficio de menores de 18 años, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso 3º del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
