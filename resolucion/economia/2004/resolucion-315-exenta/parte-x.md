@@ -1,7 +1,7 @@
 1º.- La distribución de la fracción artesanal de las pesquerías artesanales de Anchoveta Engraulis ringens, Sardina común Strangomera bentincki y Jurel Trachurus murphyi en la V Región para el periodo enero-diciembre de 2004 sometidas al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, se efectuará de la siguiente manera:
 1) Pesquería artesanal de Anchoveta
-a) Asociación Gremial de Armadores Artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº 2510-8: 12.888 toneladas anuales, fraccionadas de la siguiente manera:
-- 11.166 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
+a) Asociación Gremial de Armadores Artesanales del Puerto de San Antonio, Registro de Asociaciones Gremiales Nº 2510-8: 7.888 toneladas anuales de Anchoveta, fraccionadas de la siguiente manera:
+- 6.166 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2004.
 - 233 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2004.
 - 1.489 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2004.
 b) Sindicato de Trabajadores Independientes Pescadores Artesanales de Caleta Diego Portales de Valparaíso, Registro Sindical Unico: 05.01.37: 16 toneladas anuales, fraccionadas de la siguiente manera:
