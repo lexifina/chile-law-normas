@@ -1,0 +1,2 @@
+Rectifícase, el nombre de la beneficiaria de Pensión de Gracia y facultada para cobrar la pensión de su hijo, el menor Iván Enrique Briceño Aguilante, Rut.
+16.627.248-3, ambos beneficios otorgados por Gracia, mediante decreto supremo de Interior Nº507 de fecha 12 de abril de 1993, en el sentido de dejar establecido que su verdadero nombre es María Gracia Aguilante Muñoz, Rut. 7.310.952-3, y no María de Gracias Aguilante Muñoz, como se consignó en el citado documento.
