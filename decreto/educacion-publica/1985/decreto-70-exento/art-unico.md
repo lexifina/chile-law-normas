@@ -1,0 +1,3 @@
+Artículo único: Modifícase el inciso primero del artículo único del decreto exento No. 10 de 1982, por lo siguiente:
+Autorízase el funcionamiento al Instituto Profesional "Del Pacífico, ubicado en la ciudad de Santiago, calle Arturo Prat No. 386 de la Comuna de Santiago, cuyo fin es la docencia en todas las profesiones de las áreas de ciencias sociales, arte y administración, excepto aquellas que la ley reserva a las Universidades.
+A contar de 1985, se amplía su cobertura de acción a las profesiones relacionadas con el área de la educación, como asimismo a la Sede ubicada en la ciudad de Santiago, Avenida Los Leones No. 1326, Comuna de Providencia.
