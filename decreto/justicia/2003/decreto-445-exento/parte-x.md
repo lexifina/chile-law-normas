@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación María Medianera", con domicilio en la provincia del Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de julio de 2002 y 2 de abril de 2003, otorgadas ante los Notarios Públicos de Los Angeles, doña María Antonieta Carrillo Flores, la primera, y de Santiago, don Raúl Iván Perry Pefaur, la segunda.
