@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION N° 42 DE 1985, QUE DETERMINA EL FORMATO DE LAS RECETAS MEDICAS CHEQUE Y RETENIDA Y FIJA CLAVES DE IDENTIFICACION PARA ESTUPEFACIENTES Y PSICOTROPICOS
+Núm. 1.287 exenta.- Santiago, 1 de Julio de 1991.- Visto: Lo dispuesto en los artículos 23 y 26 del decreto supremo N° 404 de 1983, del Ministerio de Salud y sus modificaciones que aprueba el Reglamento de Estupefacientes; en los artículos 23 y 25 del decreto supremo N° 405 de 1983, del Ministerio de Salud, que aprueba el Reglamento de Productos Psicotrópicos; en la resolución N° 1050, de 1980, de la Contraloría General de la República y teniendo presente las facultades que me confiere el decreto ley N° 2763 de 1979, dicto la siguiente
+Resolución:
