@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 1990, a don José Pablo Arellano Marín, RUT. No. 6.066.460-9, como Director de Presupuestos, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
