@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Rosa del Carmen Vera, para todos los efectos legales, los períodos efectivamente trabajados desde el 1º al 17 de Marzo de 1949; 11 de Enero al 24 de Julio de 1950; 1º al 17 de Febrero de 1951; 15 de Marzo al 4 de Abril de 1951; 15 de Enero al 12 de Febrero de 1952; 14 al 21 de Abril de 1952; 28 de Abril al 20 de Mayo de 1952; 29 de Agosto de 1958 al 31 de Diciembre de 1964.
+Las imposiciones serán de cargo de la interesada e integradas a la Caja Nacional de Empleados Públicos y Periodistas.
