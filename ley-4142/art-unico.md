@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la Convención Internacional sobre Trata de Mujeres y Niños, subscrita Ginebra, el 30 de Septiembre de 1921, y cuyo texto, debidamente autorizado, se acompaña al mensaje de S. E. el Presidente de la República, el 28 de Agosto de 1922.
