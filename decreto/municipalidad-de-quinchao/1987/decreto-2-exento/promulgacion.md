@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional X Región, publíquese en el Diario Oficial de la República de Chile, transcríbase a los Departamentos Municipales y archívese.- Hernán Subiabre Sotomayor, Alcalde (S).- Luis A. Navarro San Martín, Secretario Municipal.
