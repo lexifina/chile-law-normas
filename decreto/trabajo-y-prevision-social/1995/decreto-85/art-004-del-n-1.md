@@ -1,0 +1,2 @@
+Artículo 4°.- Cada afiliado votará por una sola persona y se elegirá como representante el afiliado que obtenga la más alta mayoría. El suplente reemplazará al titular de acuerdo al orden que resulte de la votación obtenida. Cuando proceda, un representante titular y suplente de los afiliados será designado por la Asociación de Funcionarios.
+Los representantes titulares y suplentes de los afiliados durarán en sus funciones dos años no pudiendo ser reelegidos por períodos consecutivos.
