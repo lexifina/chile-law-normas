@@ -1,0 +1,1 @@
+Artículo 3: Desaféctanse de su calidad de Zona E-2, los terrenos delimitados por el polígono cerrado 1-2-3-4-1, asimilando a los terrenos desafectados los usos de suelo y normas específicas de subdivisión predial y edificación de la zona inmediatamente adyacente la Zona Z2, definida en el artículo 23 de la Ordenanza Local del Plan Regulador Comunal.
