@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la Corporación denominada "FERIA-EXPOSICION DE LA REGION DEL BIO-BIO", F.E.R.B.I.O., con domicilio en Concepción.
+2.o- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos en que dan testimonio las escrituras publicas de fechas veinticinco de Octubre de mil novecientos sesenta y nueve, otorgada ante el Notario de Concepción don Daniel Brieba Soffia, y de ocho de Enero de mil novecientos setenta, otorgada ante el Notario de Santiago don Sergio Rodríguez Garcés.
