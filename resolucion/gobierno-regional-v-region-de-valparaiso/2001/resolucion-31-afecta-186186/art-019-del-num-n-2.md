@@ -1,0 +1,1 @@
+Artículo Nº 19: Los perfiles geométricos de la vialidad local, así como el ancho definitivo de sus calzadas, la forma de sus empalmes y demás elementos de diseño, serán definidos en los respectivos proyectos de loteo o en proyectos de vialidad, según corresponda.
