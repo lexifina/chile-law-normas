@@ -1,0 +1,3 @@
+1.- Procédase a la postergación de los permisos de construcción de actividades relacionadas con terminales de Servicio de Transporte Público de Pasajeros, en sus distintas categorías, en las zonas: A, C, C1, C2, D, E, F, G y G2.
+2.- Procédase además a la postergación de los permisos de construcción en el sector comprendido entre los ejes de la Avda. Caupolicán, Avda. Barros Arana, calle Zenteno, y en línea quebrada por los ejes de las calles Claudio Vicuña, Rudecindo Ortega y Basilio Urrutia.
+3.- El período en que se aplicará esta restricción será de nueve meses a contar del 1 de abril de 1998 y hasta el 1 de enero de 1999.
