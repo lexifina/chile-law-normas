@@ -1,0 +1,1 @@
+1.- Agréguese un inciso en el artículo 1º de la Ordenanza Local Nº 002/97, sobre ocupación de bienes nacionales de uso público que corresponden a calles ciegas y pasajes en fondo de saco y que permite su cierro, del siguiente tenor: "Procederá también la solicitud de cierre de pasajes de uso predominantemente peatonal, cuando no converjan en una avenida o calle principal".
