@@ -1,0 +1,1 @@
+Artículo 4.11.5. Los centros de reparación automotor deben estar aislados de las propiedades vecinas en toda su extensión, por muros cortafuego y disponer de medios adecuados para combatir incendios, salvo que no haya edificios colindantes a una distancia de 6 m o menos. Si se edifica con posterioridad a menor distancia, se deberá cumplir con dicha exigencia.

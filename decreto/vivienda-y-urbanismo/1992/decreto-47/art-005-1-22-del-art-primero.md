@@ -1,0 +1,1 @@
+Artículo 5.1.22. No podrá iniciarse obra alguna antes de contar con el permiso correspondiente, salvo los trabajos contemplados en el artículo 5.1.16, los que se ejecutarán de acuerdo a las condiciones que dicho artículo señala.

@@ -1,0 +1,1 @@
+Artículo 2.7.10. La colocación de placas, tableros, insignias, carteles y anuncios de cualquier especie en las fachadas, muros medianeros, techos de los edificios, parques, jardines, u otros, se sujetará a las condiciones que exija la Dirección de Obras Municipales y no podrá perjudicar el aspecto decorativo o la estética de los edificios.

@@ -1,0 +1,5 @@
+Artículo 6.1.7. Las escaleras comunes, cuando sirvan una superficie no mayor de 2.000 m2, tendrán un ancho mínimo de 1,20 m. Este ancho se aumentará en 3 cm por cada 300 m2 o fracción de mayor superficie.
+Cuando la superficie útil total de los pisos superiores al primero, sobrepase los 5.000 m2, se dispondrán dos escaleras independientes, una de ellas separada de los vestíbulos o pasillos por puertas no combustibles. Los tramos de las escaleras comunes serán rectos con pasamanos en un costado a lo menos, y los peldaños tendrán un ancho no inferior a 28 cm en proyección horizontal y una altura no mayor de 18 cm.
+Los peldaños de escaleras interiores de viviendas o departamentos podrán tener un ancho mínimo de 25 cm en proyección horizontal.
+Las escaleras comunes interiores entregarán y terminarán en el primer piso en un vestíbulo, galería o pasillo de un ancho mínimo de 1,80 m. La distancia máxima desde la primera grada a la vía de uso público o espacio libre exterior no será mayor de 20 m.
+Las escaleras de uso común deberán asegurar una resistencia al fuego correspondiente a lo indicado en la tabla del artículo 4.3.3. de esta Ordenanza.

@@ -1,0 +1,2 @@
+Artículo 5.1.19. Concedido el permiso, un ejemplar del proyecto y de su respectivo legajo de antecedentes se archivará en la Dirección de Obras Municipales y otro similar, debidamente timbrado, se entregará al requirente del permiso, junto con la boleta de permiso.
+Será responsabilidad del constructor mantener un legajo de antecedentes y copia de la boleta de permiso en la obra durante todo el tiempo de su ejecución.

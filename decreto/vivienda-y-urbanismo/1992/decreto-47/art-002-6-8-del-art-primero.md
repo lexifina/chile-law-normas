@@ -1,0 +1,1 @@
+Artículo 2.6.8. Los edificios que forman parte de un Conjunto Armónico deberán respetar entre sí un distanciamiento que asegure a cada uno de ellos adecuadas condiciones de privacidad y asoleamiento, a juicio del Director de Obras Municipales.

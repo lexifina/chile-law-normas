@@ -1,0 +1,1 @@
+Artículo 4.6.2. Los departamentos anexos o los destinados al culto, tales como casas de habitaciones, conventos, salas de congregaciones, locales destinados a la enseñanza, deben cumplir con las condiciones de esta Ordenanza, en cuanto les sean aplicables.

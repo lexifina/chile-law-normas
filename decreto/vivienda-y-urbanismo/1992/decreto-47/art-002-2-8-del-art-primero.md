@@ -1,0 +1,4 @@
+Artículo 2.2.8. Con el objeto de facilitar el desplazamiento de personas discapacitadas en espacios de uso público, el instrumento de planificación territorial respectivo, determinará los sectores de la comuna en los cuales dichos espacios deberán cumplir, a lo menos, con las siguientes disposiciones mínimas:
+1. En las esquinas e intersecciones de vías en donde se consulte especialmente cruce peatonal, el desnivel de las aceras con las calzadas deberá ser salvado mediante rampas antideslizantes, las cuales no podrán exceder el 12% de pendiente con un desarrollo máximo de 2 m y un ancho mínimo de 0,90 m.
+2. En el espacio público se ubicará el mobiliario urbano adecuado a las necesidades de los discapacitados, tales como teléfonos, señalizaciones, protecciones.
+3. En los estacionamientos públicos, un estacionamiento de cada cien se destinará a personas discapacitadas, con un ancho mínimo de 3,30 m y un largo no inferior a 5 m, debidamente señalizado.

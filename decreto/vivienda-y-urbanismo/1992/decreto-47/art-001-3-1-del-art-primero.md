@@ -1,0 +1,1 @@
+Artículo 1.3.1. Las infracciones a las normas contenidas en la presente Ordenanza, quedarán sujetas a las disposiciones y multas previstas en el Capítulo IV del Título I, de la Ley General de Urbanismo y Construcciones.

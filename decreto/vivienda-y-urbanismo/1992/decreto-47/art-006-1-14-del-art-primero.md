@@ -1,0 +1,2 @@
+Artículo 6.1.14. Cumpliéndose las exigencias del presente Título, el Director de Obras Municipales recibirá el edificio, declarándolo acogido a la Ley de Propiedad Horizontal.
+Los edificios que no cumplan con las condiciones de este Título, o que se encuentren fuera de la línea de edificación establecida en el respectivo instrumento de planificación territorial, o que estén afectos a remodelación, o expropiación por causa de utilidad pública, no podrán acogerse a la Ley de Propiedad Horizontal.
