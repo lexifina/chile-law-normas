@@ -1,0 +1,6 @@
+# Resolución 414 EXENTA de 2004, Ministerio de Economía: PROCEDIMIENTO PARA DECLARAR ESTACIONES SURTIDORAS DE GAS NATURAL COMPRIMIDO (GNC) PARA USO AUTOMOTRIZ
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=223081&idVersion=2004-03-29>
+- Date: 2004-03-29 (LeyChile (BCN), versión «Única» vigente desde el 29 de marzo de 2004 (2004-03-29); publicada en el Diario Oficial el 29 de marzo de 2004, promulgada el 18 de marzo de 2004)
+- Text layer: html
+- Units: full text (no article headings found)
