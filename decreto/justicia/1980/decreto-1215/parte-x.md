@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Sub-Oficiales Mayores y Sub-Oficiales "(R)" de Carabineros", con domicilio en la provincia de Concepción, Octava Región del Bio-Bio.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 22 de Octubre de 1979 y 19 de Agosto de 1980, otorgadas ante los notarios públicos de Concepción don Andrés Urrejola del Río, Interino, por fallecimiento del titular don Daniel Brieba Soffia y don Carlos Larenas Munita, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
