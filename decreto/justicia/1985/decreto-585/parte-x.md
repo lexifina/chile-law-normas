@@ -1,0 +1,2 @@
+Acéptase la renuncia presentada a sus funciones como miembro del Consejo de Estado, por don Pedro Ibáñez Ojeda, designado en su calidad de persona representativa de la actividad empresarial, por decreto No. 1.035, de 1º de Junio de 1976, y renovado en su nombramiento por los decretos No. 852, de 1º de Junio de 1979, No. 449, de 12 Mayo de 1982, y No. 425, de 7 de Mayo de 1985, respectivamente.
+Desígnase en reemplazo de don Pedro Ibáñez Ojeda, a don Eugenio Heiremans Despouy, en su calidad de persona representativa de la actividad empresarial.-
