@@ -1,0 +1,1 @@
+Artículo 20º.- La presentación debe ingresarse en la Oficina de Partes y Reclamos de la Municipalidad. La distribución de las presentaciones y reclamos será hecha por el Administrador Municipal o la persona a quien éste designe.

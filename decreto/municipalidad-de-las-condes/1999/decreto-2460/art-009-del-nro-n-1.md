@@ -1,0 +1,1 @@
+Artículo 9º.- Las solicitudes para ser recibidos en audiencia por el Consejo Económico y Social deberán presentarse por escrito al Vicepresidente del Consejo Económico y Social, quien la pondrá en tabla para la siguiente sesión ordinaria del Consejo Económico y Social.
