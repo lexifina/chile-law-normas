@@ -1,0 +1,1 @@
+Artículo único.- Nómbrase en el cargo de Secretario Ejecutivo del Comité de Inversiones Extranjeras, a contar del 1° de Marzo de 1989, a don Jorge Valenzuela Cornejo, Ingeniero Comercial, R.U.T. No. 4 6.615.520-K.
