@@ -1,6 +1,0 @@
-Por resolución Nº1.944 de 12 de Diciembre de 1989, de esta Subsecretaría de Pesca del Ministerio de Econom,. Fomento y Reconstrucción, se modifica la resolución Nº365, de 1988, de esta Subsecretaria, que autorizó a don Juan Antonio Hernández, R.U.T. Nº3.306.071-8, domiciliado en la ciudad de Puerto Mont, Urmeneta No. 433, piso 2º, en orden a sustituir el numeral 2º por el que a continuación se indica: "2.- El interesado podrá instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en un sector de la localidad de Piedra Azul. Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 3.750 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal Nº1892 y la Carta del Instituto Hidrográfico de la Armada Nº704:
-Vértice A Latitud 41º 30' 43.00" S Longitud 72º 48' 56.00" W
-Vértice B Latitud 41º 30' 43,00" S Longitud 72º 48' 55,00" W
-Vértice C Latitud 41º 30' 53,00" S Longitud 72º 48' 56,00" W
-Vértice D Latitud 41º 30' 53,00" S Longitud 72º 48' 55,00" W
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
