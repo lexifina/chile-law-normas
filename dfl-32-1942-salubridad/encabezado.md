@@ -1,0 +1,3 @@
+REFUNDE EN EL "SERVICIO MEDICO NACIONAL DE EMPLEADOS", LOS SERVICIOS MEDICOS DE LAS INSTITUCIONES DE PREVISION SOCIAL QUE SE MENCIONAN
+Núm. 32/1.552.- Santiago, 14 de Noviembre de 1942.- Vistos lo dispuesto en el artículo 10 N.o 14 de la Constitución Política del Estado; en el decreto con fuerza de ley N.o 2,096, de 31 de Diciembre de 1927; en el decreto con fuerza de ley número 1,340 bis, de 6 de Agosto de 1930; en la ley N.o 6,037, de 5 de Marzo de 1937; en la ley N.o 6,174, de 9 de Febrero de 1938, y de acuerdo con las facultades que me confiere el artículo 5.o de la ley N.o 7,200, de 18 de Julio de 1942,
+Decreto:
