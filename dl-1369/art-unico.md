@@ -1,0 +1,1 @@
+Artículo único.- Declárase a todo el territorio de la República en Estado de Sitio en grado de Seguridad Interior, por el plazo de seis meses a contar de la publicación del presente decreto ley en el Diario Oficial.
