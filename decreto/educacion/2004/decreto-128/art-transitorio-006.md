@@ -1,0 +1,1 @@
+Artículo 6º Transitorio: Las Municipalidades o Corporaciones Municipales que tengan disponibilidad financiera inmediata para solventar íntegramente las bonificaciones que corresponda pagar por la aplicación de la ley, podrán proceder al pago de la bonificación sin que les sea aplicable lo dispuesto en el artículo primero transitorio.

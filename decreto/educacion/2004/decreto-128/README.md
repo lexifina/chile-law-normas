@@ -1,0 +1,6 @@
+# Decreto 128 de 2004, Ministerio de Educación: APRUEBA REGLAMENTO PARA LA APLICACION DE LA BONIFICACION POR RETIRO VOLUNTARIO QUE ESTABLECE LA LEY N°19.933
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=227548&idVersion=2004-07-14>
+- Date: 2004-07-14 (LeyChile (BCN), versión «Única» vigente desde el 14 de julio de 2004 (2004-07-14); publicada en el Diario Oficial el 14 de julio de 2004, promulgada el 14 de mayo de 2004)
+- Text layer: html
+- Units: 20

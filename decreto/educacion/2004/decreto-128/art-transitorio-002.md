@@ -1,0 +1,3 @@
+Artículo 2º Transitorio: En el caso que, durante el año 2004, exista exceso de postulantes en relación a los recursos disponibles, se priorizará el acceso de los profesionales de la educación a los beneficios de la ley, en el siguiente orden:
+- Los profesionales de la educación mayores de 66 años de edad, si son hombres, y de 61 años de edad si son mujeres, y
+- Los profesionales de la educación menores de 66 y mayores de 65 años de edad, si son hombres y menores de 61 y mayores de 60 años de edad si son mujeres, cuya remuneración sea inferior a $500.000 (quinientos mil pesos) al mes de febrero del año 2004, en orden decreciente de edad.
