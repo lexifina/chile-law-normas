@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante las derogaciones que establece el presente decreto ley, las importaciones de los bienes a que él se refiere, amparadas por registros o autorizaciones que hagan sus veces, de fecha anterior a la publicación de este decreto ley, podrán continuar la tramitación de las franquicias que les correspondan según los textos legales que se derogan.
