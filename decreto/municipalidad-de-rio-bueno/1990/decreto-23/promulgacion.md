@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia XIIª. Región, publíquese en el Diario Oficial de la República, transcríbase a los departamentos municipales y archívese.- Oscar Barría Santana, Alcalde Subrogante.- María E. Cárcamo Miranda, Secretaria Municipal Suplente.
