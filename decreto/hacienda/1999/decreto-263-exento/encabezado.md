@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL 36ª EDICION DE FERIA INTERNACIONAL DE LA REGION DEL MAULE ''FITAL 2000"; 9ª FERIA INTERNACIONAL AGROINDUSTRIAL DEL MAULE ''AGROINDUSTRIA 2000", Y 8ª FERIA INTERNACIONAL DE TECNOLOGIA PARA LA MADERA DE LA REGION DEL MAULE ''FITECMA 2000''
+Núm. 263 exento.- Santiago, 1 de septiembre de 1999.- Vistos: la solicitud de la Cámara de Comercio de Talca, Asociación Gremial, de 17 de agosto de 1999 y sus antecedentes, y lo dispuesto en la ley Nº11.534, en el decreto de Hacienda Nº159, de 1979, en el decreto de Interior Nº654, de 1994 y en la resolución Nº520, de 1996, de la Contraloría General de la República,
+D e c r e t o:
