@@ -1,0 +1,1 @@
+Nómbrase como agente oficial autorizado para la venta de boletos de los sorteos de Polla Chilena de Beneficencia, a doña Carmen Isabel Ciuffardi Herrera, domiciliada en calle Antonio Varas Nº 117, de Santiago.
