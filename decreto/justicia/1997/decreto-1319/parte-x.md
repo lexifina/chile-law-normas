@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Profesores en Retiro de la Escuela Naval", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de octubre de 1995 y 10 de septiembre de 1996, otorgadas ante el Notario Público de Viña del Mar, doña María Victoria Lucares Robledo.
