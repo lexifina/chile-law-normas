@@ -1,0 +1,3 @@
+ESTABLECE REQUISITOS PARA EL USO DE CAMPOS DE PASTOREO DE PRE Y ALTA CORDILLERA EN LA IX REGION Núm. 713 exenta.- Temuco, 13 de Noviembre de 1995.- Vistos: Lo dispuesto en los artículos 8° y siguientes del D.F.L. R.R.A. N° 16, de 1963, sobre Sanidad y Protección Animal; el artículo 12 del Decreto Supremo N° 142 del mismo origen, publicado en el Diario Oficial del día 4 de Febrero de 1985, y
+Considerando: 1.- Que por Resolución N° 700 de fecha 9 de Noviembre de 1995 de la IX Región de La Araucanía, se prohibió el uso de determinados campos de pastoreo, resultando procedente establecer los requisitos a que quedará sujeto el uso de los restantes campos de pastoreo de pre y alta cordillera de esta Región.
+R e s u e l v o :
