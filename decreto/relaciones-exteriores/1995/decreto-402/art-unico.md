@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Cooperación entre el Gobierno de la República de Chile y el Gobierno de la República Checa relativo a la Colaboración en las Areas de la Cultura, Educación, Ciencia y otras materias, suscrito el 22 de abril de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
