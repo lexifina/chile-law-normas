@@ -1,0 +1,1 @@
+Artículo Cuarto: De las audiencias publicas. Las Audiencias Públicas es aquel instrumento de participación ciudadana que permite al alcalde y al concejo conocer de las materias que estimen de interés comunal, como asimismo, las que no menos de cien ciudadanos de la comuna les planteen.

@@ -1,0 +1,1 @@
+Artículo Trigésimo Quinto: En todo lo no establecido expresamente por este Reglamento, se aplicarán las normas de la ley 18.695, Orgánica Constitucional de Municipalidades y demás legislación pertinente.

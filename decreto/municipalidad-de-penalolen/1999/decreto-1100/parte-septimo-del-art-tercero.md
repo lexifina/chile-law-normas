@@ -1,0 +1,9 @@
+Artículo Séptimo: De las funciones y atribuciones del consejo. El consejo económico y social comunal es un órgano asesor de la municipalidad y tendrá las siguientes funciones:
+a.- Asegurar la participación de las organizaciones comunitarias de carácter territorial y funcional, de actividades relevantes, y de otras organizaciones análogas en el progreso económico, social y cultural de la comuna.
+b.- Asesorar al Alcalde y al Concejo Municipal en aquellas materias de su competencia que se sometan a su consideración.
+c.- Pronunciarse respecto de la cuenta pública del Alcalde y sobre la cobertura y eficiencia de los servicios municipales de la comuna.
+d.- Interponer, a través de su Vicepresidente, el recurso de reclamación establecido en el Título final de la ley Nº18.695, Orgánica Constitucional de Municipalidades.
+e.- Ser informado por el Alcalde de los presupuestos de inversión, del plan de desarrollo comunal y del plan regulador. A dicho informe el Consejo podrá formularle observaciones en el plazo de quince días, contados desde que haya tomado conocimiento de éste.
+f.- Informar de la asignación y cambio de denominación de los bienes municipales y nacionales de uso público existentes en la comuna; asimismo, respecto de las poblaciones, barrios y conjuntos habitacionales, en el territorio bajo administración municipal, en los términos señalados en el artículo 5to. letra c), de la ley Nº18.695, Orgánica Constitucional de Municipalidades.
+g.- Formar Comisiones de Trabajo para estudiar y analizar materias de su competencia o que el Alcalde o el Concejo sometan a su consideración.
+h.- Reunirse, por su propia iniciativa, para estudiar y debatir materias generales de interés local y elevar sus opiniones, mediante informe escrito a conocimiento del Alcalde y del Concejo Municipal, en sesiones que se denominarán ''autoconvocadas''
