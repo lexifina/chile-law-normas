@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo San José de Curimón", con domicilio en la provincia de San Felipe, de Aconcagua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo los N° s. 99 y 100, con fecha 12 de diciembre de 1984, y la escritura pública. otorgada el 24 de marzo de 1986, ante los Notarios Públicos don Eduardo Pinto Peralta, de Los Andes y don Félix Jara Cadot, de Santiago, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
