@@ -1,0 +1,2 @@
+Nómbrase Subsecretario de Economía, Fomento y Reconstrucción en calidad de Subrogante, a partir del día 9 de febrero de 1998 y hasta el día 13 de febrero del mismo año, ambas fechas inclusive, a don Roberto Paiva Reinero, RUT Nº 7.254.592-3, Jefe del Departamento de Comercio Exterior.
+Por razones de buen servicio el señor Paiva asumirá sus funciones en la fecha señalada, sin esperar la total tramitación de este decreto.
