@@ -1,0 +1,2 @@
+Aclárase la Resolución Nº 48 de 1991, en orden a dejar establecido que la antigüedad máxima que se menciona en ella, está referida a los vehículos que especifica de servicios urbanos y rurales de transporte público remunerado de pasajeros, que se realizan al interior de la provincia y comunas que indica.
+Los servicios interurbanos quedan sometidos a la antigüedad inferior a 23 años establecida en la Resolución Nº 132 de 1994, citada.
