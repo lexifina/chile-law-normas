@@ -1,0 +1,1 @@
+Anótese, comuníquese y notifíquese, en el Diario Oficial de la República, transcríbase a Juzgado de Policía Policial Local, Carabineros de Chile y todas las Unidades Municipales; hecho, archívese.- Carlos Escobar Paredes, Alcalde.- José M. Yáñez Soto, Secretario Municipal (S).
