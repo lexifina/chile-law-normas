@@ -1,0 +1,2 @@
+Artículos transitorios {ARTS. 1-2}
+Artículo 1°.- Autorízase al Fisco para otorgar préstamos a las sociedades anónimas que se permite constituir por esta ley, con recursos provenientes de créditos contratados con el Banco Interamenicano de Desarrollo y que se encuentren en actual ejecución, en la forma y condiciones que determine, mediante uno o más decretos expedidos por el Ministerio de Hacienda bajo la fórmula "Por orden del Presidente de la República.".
