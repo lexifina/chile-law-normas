@@ -1,0 +1,2 @@
+1.- Apruébase la disolución de la Cooperativa Ferroviaria de Servicios Habitacionales, Médicos y Vacaciones La Fraternal Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Todas las autoridades de la cooperativa cesarán en sus cargos a contar de la fecha señalada en el número uno y deberán entregar mediante la suscripción de un acta ante Ministro de Fe, toda la documentación y demás bienes que se encuentren bajo su responsabilidad a la comisión liquidadora nominada en la Junta General Extraordinaria.
