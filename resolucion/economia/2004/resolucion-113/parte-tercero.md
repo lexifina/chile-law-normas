@@ -1,1 +1,0 @@
-Tercero: La Entidad deberá certificar las capturas y desembarques de origen artesanal, de los armadores pesqueros artesanales que desembarquen recursos pelágicos, en las regiones señaladas en el numeral anterior, servicio por el cual tendrá derecho a percibir ingresos de acuerdo al tarifado establecido en la presente Resolución.

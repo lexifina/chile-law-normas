@@ -1,1 +1,0 @@
-Décimo segundo La Entidad Auditora deberá consignar en la Factura, el número del FORM-DA, el nombre de la nave y el valor del servicio prestado, para lo cual al momento del pago, el armador deberá presentar su copia del FORM-DA certificado, el que deberá ser fotocopiado para incorporarlo a los archivos de la Entidad Auditora.

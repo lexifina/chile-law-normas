@@ -1,1 +1,0 @@
-Vigésimo: Cuando la información de los FORM RMC presente una grave inconsistencia respecto de la información entregada al Servicio por el armador en los FORM-DA, la Entidad Auditora será sancionada administrativamente con el cobro de 10 UF.
