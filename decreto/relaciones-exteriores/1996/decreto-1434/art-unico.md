@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio Básico de Cooperación Técnica y Científica, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Argentina el 26 de agosto de 1994; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
