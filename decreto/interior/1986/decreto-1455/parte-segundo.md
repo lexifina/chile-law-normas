@@ -1,0 +1,2 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1°, 4°' 45°' 46° y 50° del estatuto del Centro de Madres "Los Retamos" (cambió de nombre por Resolución 59 de 19 de Mayó de 1976, Diario Oficial 29.495 de 1976), Unidad Vecinal N° 10, Comuna de Pudahuel (ex-Unidad Vecinal N° 8, Comuna de Las Barrancas) aprobado por Decreto Supremo de Interior 1.898, de 20 de Noviembre de 1970, Diario Oficial 27.836 de 1971, Expediente 1932, Región Metropolitana.
+Inscríbase en los registros correspondientes.
