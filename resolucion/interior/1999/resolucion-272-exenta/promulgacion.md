@@ -1,0 +1,1 @@
+Anótese, comuníquese y públíquese.- Por orden de S.E. el Presidente de la República, Oscar Eltit Spielmann, Intendente IX Región de la Araucanía.- Alejandro Ottesen Lopetegui, Jefe Depto. Adm. y Finanzas, Intendencia IX Región.
