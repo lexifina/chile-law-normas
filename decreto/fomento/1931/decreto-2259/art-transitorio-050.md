@@ -1,0 +1,1 @@
+Art. 50. Las pensiones del personal ya jubilado por accidentes del servicio se pagarán aumentadas conforme a las disposiciones del artículo 15 y las pensiones de los deudos de los empleados muertos por igual causa, se pagarán aumentadas conforme a las normas del artículo 17.

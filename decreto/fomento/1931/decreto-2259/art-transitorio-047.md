@@ -1,0 +1,4 @@
+TITULO VIII
+Artículos transitorios
+Art. 47. El personal de la Sección Chilena del Ferrocarril de Arica a La Paz y los empleados y obreros chilenos de la Sección Boliviana del mismo Ferrocarril que quedaren cesantes con la reorganización originada por la entrega de la Sección Boliviana al Gobierno de Bolivia, tendrán derecho a una indemnización por desahucio de un mes de sueldo por cada año de servicios en reparticiones fiscales o empresas ferroviarias del Estado, salvo que hubiere servido veinte años o más y de ellos a lo menos cinco en el Ferrocarril de Arica a La Paz, en cuyo caso tendrán derecho a jubilar con arreglo a lo dispuesto en el Título I del presente texto, sin necesidad de acreditar imposibilidad física.
+Las jubilaciones se concederán tomando como base el término medio de los sueldos ganados por dichos empleados y obreros en los últimos cinco años.
