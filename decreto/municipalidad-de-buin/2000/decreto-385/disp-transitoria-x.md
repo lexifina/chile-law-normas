@@ -1,0 +1,1 @@
+Artículo transitorio: En caso de existir algún pozo de áridos de propiedad particular y que no se encuentre ajustado a las disposiciones contenidas en el articulado de la presente ordenanza, éste deberá adecuarse a lo dispuesto en ella, en el plazo no superior a un año contado a partir de la fecha de su publicación en el Diario Oficial.
