@@ -1,2 +1,1 @@
-Art. 187. Toda infracción a las presentes disposiciones será penada con una multa al capitán o a los representantes de la nave infractora de $1.000 oro a $1.000.000 oro, los que serán además, responsables de los perjuicios ocasionados, corriendo por su cuenta la total eliminación del elemento contaminador a entera satisfacción de la autoridad marítima, aunque la contaminación se haya producido por caso fortuito.
-Procederá la aplicación de la multa aunque el "derrame haya sido ocasionado por culpa o descuido levísimo.
+Artículo 187° (DEL NUM. Nº2).- Derogado.
