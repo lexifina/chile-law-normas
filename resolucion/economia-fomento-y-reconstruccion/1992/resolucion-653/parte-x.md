@@ -1,6 +1,0 @@
-Por Resolución No. 653 de 16 de Julio de 1992 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase el numeral 2° de la Resolución No. 1, de 1992, de esta Subsecretaría, que autorizó a PESQUERA SANTA LUCIA S.A., R.U.T. No.
-96.527.920-2, domiciliada en calle Prat No. 846, Piso 3°, Valparaíso, para operar una planta industrial, ubicada en la Comuna de Quintero, V Región, en el sentido de:
-a) Reemplazar el inciso 1° por el siguiente: "La peticionaria podrá operar una planta industrial ubicada en la Comuna de Quintero, en el sector ZH3, Camino a Quintero, Colindante con el Cementerio (Vía 2A2 P.I.V), V Región, donde procesará en las líneas de elaboración que se indican los siguientes recursos hidrobiológicos: " b) Agregar el recurso hidrobiológico Langostino colorado, (Pleuroncodes monodon), entre los que se le autoriza a elaborar en las líneas de proceso de congelado y fresco - enfriado.
-Reemplázase el numeral 12° de la Resolución No.
-1, de 1992, de esta Subsecretaría, por el siguiente:
-"12.- Deniégase la autorización solicitada para procesar el recurso loco (Concholepas concholepas), de conformidad con el DS No. 614, de 1991, del Ministerio de Economía, Fomento y Reconstrucción."
