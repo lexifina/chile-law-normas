@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Amigos del Teatro Regional del Maule" que podrá usar el nombre de fantasía "O.N.G. Corporación Cultural del Maule", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de junio de 2003, y 20 de julio de 2004, ambas otorgadas en la Notaría Pública de Talca, de don Mario Bravo Ramírez.
