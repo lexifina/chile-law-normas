@@ -1,0 +1,3 @@
+Tercero.- No obstante lo dispuesto en el artículo anterior, la Corporación Nacional Forestal podrá autorizar el aprovechamiento o tala de árboles y arbustos dentro del Area establecida en el artículo primero, cuando razones de orden técnico así lo aconsejen, debiéndose en tales casos impartir normas precisas sobre la forma y condiciones en que deberá realizarse el aprovechamiento.
+En uso de esta facultad, la Corporación Nacional Forestal podrá exigir la marcación de los árboles o arbustos a talar.
+En todo caso, cualquiera sea el carácter del aprovechamiento no podrá afectar los recursos naturales ni el paisaje del lugar.

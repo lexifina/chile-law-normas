@@ -1,0 +1,1 @@
+Quinto.- Las infracciones a las normas del presente decreto serán sancionadas administrativamente por el Servicio Agrícola y Ganadero, conforme a la legislación vigente, aplicándose la pena señalada en el artículo 249º de la ley 16.640, sin perjuicio de las sanciones establecidas en el decreto ley Nº 400, de 1974.
