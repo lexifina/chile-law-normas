@@ -1,0 +1,1 @@
+Reemplázase en la letra e) del artículo 28 del Decreto Supremo (M) Nº 223, de 1968, Reglamento General sobre Concesiones Marítimas, la expresión "Ingeniero de la Provincia" por la de "Secretario Regional Ministerial de Obras Públicas.
