@@ -79,9 +79,8 @@ en la Ley de Presupuestos, con las modificaciones
 de ingresos y de gastos, que procedan, tanto en la
 entidad otorgante como en el organismo receptor.
 Las modificaciones a que se refieren las normas 2.1 al 2.11 precedentes, podrán incluir lo dispuesto en la norma 3.10 de este decreto, con excepción de las creaciones de asignaciones identificatorias de estudios y proyectos, de inversión.
-3. Por decretos del Ministerio de Hacienda, que
-deberá también suscribir el Ministro del ramo
-correspondiente, se efectuarán:
+3. Sólo por decreto del Ministerio de Hacienda,se
+efectuarán:
 a) Traspasos, en Gastos:
 3.1 De subtítulos a subtítulos, o a sus ítem cuando
 corresponda.
@@ -130,12 +129,10 @@ ingresos.
 aporte fiscal libre entre los diferentes
 programas del mismo capítulo.
 No obstante, por aplicación de las normas señaladas en las letras a) y b) precedentes, el subtítulo 21 no podrá ser incrementado ni disminuido, debiendo éste regirse en materia de traspasos por la norma 2.7 de este decreto. Asimismo, las disposiciones a que se refieren las letras a) y b) tampoco se aplicarán al subtítulo 90 el cual se regirá por las normas 2.2 y 2.3 señaladas en el presente título.
+No obstante lo dispuesto precedentemente, los que contengan creacioned de asignaciones identifica- torias de estudios y proyectos de inversión, a que se refiere la norma 3.10, deberán ser suscritos, además, por el Ministro del ramo correspondiente.
 III. Normas Especiales para Servicios de Salud y Servicios Regionales de Vivienda y Urbanización
-4. Por Resolución del Ministerio de Salud, o del
-Ministerio
-de Vivienda y Urbanismo, según corresponda:
-a) Por Resolución del Ministerio de Salud, con visación
-de la Dirección de Presupuestos, se efectuarán:
+4. Por Resolución del Ministerio de Salud, o del Ministerio de Vivienda y Urbanismo, según corresponda:
+a) Por Resolución del Ministerio de Salud, con visación de la Dirección de Presupuestos, se efectuarán:
 4.1 Las modificaciones que afecten a los ingresos
 y a los gastos de los presupuestos de cada uno
 de los Servicios incluidos en este título,
@@ -173,18 +170,11 @@ Servicios Regionales de Vivienda y Urbanización,
 debiendo efectuarse, en la misma Resolución,
 el ajuste pertinente de los respectivos ítem de
 transferencias.
-4.4. Redistribución de los recursos de los ítem 80, 90, DTO 620, HACIENDA
-92, 93, 94 y 95 entre las asignaciones que los
-conforman, sin alterar el monto regional de cada uno de los referidos ítem.
+4.4. Redistribución de los recursos de los ítem 80, 90, DTO 620, HACIENDA 92, 93, 94 y 95 entre las asignaciones que los conforman, sin alterar el monto regional de cada
+uno de los referidos ítem.
 Las resoluciones relativas a la norma 4.3, serán dictadas por el Minvu con copia a la Dirección de Presupuestos y las redistribuciones a que se refiere la norma 4.4.- se realizarán mediante resolución del propio Servicio de Vivienda y Urbanización, visada por el Secretario Regional Ministerial respectivo, con copia al Ministerio del ramo y a la Dirección de Presupuestos, a excepción del ítem 95 en cuyo caso las resoluciones serán dictadas por el Minvu con copia a la Dirección de Presupuestos, requiriéndose visación de esta última para incrementar la línea de "Emergencia" del ítem 31.95.
 IV.Programas de Inversión Regional de los Gobiernos Regionales
-5.Por Resolución del Subsecretario de Desarrollo
-Regional y Administrativo del Ministerio del
-Interior, la que deberá ser visada por la
-Dirección de Presupuestos, y previa la
-aprobación que proceda por parte de la
-administración regional respectiva, se
-efectuarán:
+5.Por Resolución del Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior, la que deberá ser visada por la Dirección de Presupuestos, y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
 5.1 Incorporación de disponibilidades financieras
 reales al 1º de enero de 1997 y su
 distribución presupuestaria.
@@ -226,11 +216,16 @@ inversión del ítem 77 cuyo costo total por
 proyecto no sea superior a veinticinco millones
 de pesos.
 V. Tribunales Regidos por las Leyes Nº 18.460 y 18.593
-7. Por Resolución de la Dirección de Presupuestos se efectuarán:
+7. Por Resolución de la Dirección de Presupuestos se
+efectuarán:
 7.1 Creaciones, incrementos, reducciones y ajustes,
 de ingresos y gastos.
 VI. Municipalidades
-8. Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Subsecretaría de Desarrollo Regional y Administrativo y a la Dirección de Presupuestos, se efectuarán:
+8. Por decreto del Alcalde respectivo, con acuerdo
+del Concejo y con envío de copia a la
+Subsecretaría de Desarrollo Regional y
+Administrativo y a la Dirección de Presupuestos,
+se efectuarán:
 a) Traspasos, en Gastos:
 8.1 De subtítulos a subtítulos, o sus ítem cuando
 corresponda.
@@ -271,19 +266,21 @@ identificatorias de estudios del ítem 53, e
 incrementos o reducciones, en los casos en
 que éstas tengan asignadas cantidades.
 VII. Servicios Incorporados a la Gestión Municipal
-9. Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Dirección de Presupuestos, se efectuarán:
+9. Por decreto del Alcalde respectivo, con acuerdo
+del Concejo y con envío de copia a la Dirección
+de Presupuestos, se efectuarán:
 9.1 Incrementos, reducciones y ajustes, de
 ingresos y gastos.
 VIII. Determínase que:
 a) Las normas del presente decreto que se refieren a
 los ítem comprenden, también, a las asignaciones
 en que están subdivididos o puedan subdividirse.
-b) Los decretos a que se refieren los Nºs. 1 y 2, de
-los Títulos I y II, respectivamente, sólo deberán
-ser firmados por el Ministro de Hacienda. En los
-casos que se incluyan materias no consideradas en
-dichos títulos deberán ser firmados además por el
-Ministro del ramo.
+b) Los decretos a que se refieren los Nºs. 1, 2 y 3,
+de los Títulos I y II, respectivamente, sólo
+deberán ser firmados por el Ministro de Hacienda.
+En los casos que se incluyan materias no
+consideradas en dichos títulos deberán ser
+firmados además por el Ministro del ramo.
 c) Los decretos Ministeriales, a que se refieren las
 disposiciones precedentes, serán firmados con la
 fórmula "Por Orden del Presidente de la República"
