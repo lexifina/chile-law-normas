@@ -1,0 +1,1 @@
+Desígnase, a contar de la fecha de la presente resolución, a don Ramón Figueroa González en reemplazo de don Ramón Oviedo Godoy, como Representante Alterno de la Dirección de Presupuestos del Ministerio de Hacienda, ante el Comité Asesor de Créditos Externos (CACE).
