@@ -1,0 +1,2 @@
+Artículo único. Agrégase como inciso final del artículo 17 del decreto N.o 1,216 de 17 de Diciembre de 1942, el siguiente:
+"En casos calificados, el Vicepresidente Ejecutivo de la Caja de Previsión de Empleados Particulares podrá autorizar la entrega a los empleados de las cantidades acumuladas en el fondo de indemnización, antes de que haya transcurrido el plazo de sesenta días contemplado en el inciso primero".
