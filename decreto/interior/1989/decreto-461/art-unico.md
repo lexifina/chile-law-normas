@@ -1,0 +1,1 @@
+Artículo único: Apruébanse las Modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los Estatutos de la Junta Vecinal No. 4, Comuna de Limache, aprobada por Decreto Supremo de Interior No. 1065 de 1972, Diario Oficial No. 28.343 de 1972, Exp. 7349/72, V Región.
