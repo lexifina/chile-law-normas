@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Iglesias Evangélicas Ministerio Efesos'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de enero de 1998 y 30 de abril de 1999, otorgadas ante los Notarios Públicos de Santiago, don Héctor Bown Ortega y de Puente Alto, don Eugenio Camus Mesa, respectivamente.
