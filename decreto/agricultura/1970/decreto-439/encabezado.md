@@ -1,9 +1,0 @@
-APRUEBA NUEVO REGLAMENTO PARA LA EXPLOTACION DE MADERAS ARAUCARIA ARAUCANA Y DEROGA LOS DECRETOS SUPREMOS QUE SEÑALA
-Santiago, 24 de Noviembre de 1970.- Hoy se decretó lo que sigue:
-Núm. 439.- Vistos: lo manifestado por el Servicio Agrícola y Ganadero, en su oficio número 10.533, de 23 de Octubre último; lo dispuesto en los artículos 1º y 2º Nº 9), del decreto supremo Nº 4.363, de 30 de Junio de 1931 del Ministerio de Tierras y Colonización, Ley de Bosques, modificado por la ley Nº 15.066, de 14 de Diciembre de 1962; la ley Nº 16.640, de 28 de Julio de 1967; el decreto supremo Nº 94, modificado por el decreto Nº 157, ambos de este Ministerio, publicados en el Diario Oficial de 22 de Marzo y 23 de Mayo de 1969, respectivamente, el decreto Nº 392, de 27 de Octubre de este año, sin estar totalmente tramitado también de este Ministerio; lo manifestado por la Contraloría General de la República en oficio Nº 78.280, de 18 de Noviembre último, lo dispuesto en el artículo I del DFL. Nº 218, modificado por el artículo único el DFL. Nº 317, ambos de 1960, el DFL. Nº 294, de 5 de Abril de 1960; la facultad que me confiere el artículo 72 Nº 2), de la Constitución Política del Estado, y
-Considerando:
-Que, por decreto supremo Nº 94, modificado por el signado con el Nº 157, ambos ya citados, se reglamentó la explotación de maderas Araucaria araucana;
-Que dicha reglamentación se hizo con el objeto de proteger la mencionada especie de madera, sometida desde hace años a una explotación descontrolada;
-Que la aplicación del citado Reglamento por parte de las autoridades pertinentes del Servicio Agrícola y Ganadero, ha demostrado que es necesario introducirle modificaciones fundamentales, para cumplir debidamente el objeto mencionado y proteger en forma adecuada las reservas existentes especialmente en las provincias de Arauco, Bío-Bío, Malleco, Cautín y Valdivia.
-Decreto:
-Apruébase el siguiente Reglamento para la explotación de maderas Araucaria araucana:
