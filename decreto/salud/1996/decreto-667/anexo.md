@@ -1,0 +1,6 @@
+CONTRALORIA GENERAL DE LA REPUBLICA Division Jurídica Cursa con alcance Decreto N° 667, de 1996, del Ministerio de Salud
+N° 27.664.- Santiago, 29 de agosto de 1996.- Esta Contraloría General ha dado curso al documento del rubro, que declara obligatoria la vacunación de los niños de hasta siete años de edad contra las enfermedades inmunoprevenibles que se indican, y que, por otra parte, establece que para el ingreso de esos niños a los establecimientos educacionales que se señalan, los apoderados deberán acreditar ante la autoridad superior del establecimiento el cumplimiento del calendario de vacunación obligatoria y, en caso contrario, se les dará la información que expresa, por cuanto se ajusta a derecho.
+No obstante, hace presente que entiende que la falta de la acreditación mencionada ante un establecimiento educacional no puede obstar a su ingreso a dicho plantel, toda vez que la Carta Fundamental consagra, en su artículo 19, N° 10, el derecho a la educación, especificando que la educación básica es obligatoria y que el Estado tiene el deber de asegurar a toda la población el acceso a ella.
+Con el alcance que antecede se ha tomado razón del instrumento del epígrafe.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al Señor Ministro de Salud Presente
