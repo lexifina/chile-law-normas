@@ -1,0 +1,1 @@
+Artículo único.- Declárase de abono al sarjento-mayor graduado don Antonio María Torres, para los efectos de su retiro, el tiempo que estuvo separado del servicio desde el 31 de diciembre de 1890 hasta el 11 de marzo de 1895.
