@@ -1,0 +1,1 @@
+Apruébanse las segundas modificaciones a las Bases Técnicas y Administrativas y sus respectivos Anexos efectuadas en el proceso de Licitación Pública de uso de vías de la ciudad de Santiago para la prestación de servicios urbanos de transporte público remunerado de pasajeros mediante buses, en combinación con Metro (Licitación Metrobús 2002).
