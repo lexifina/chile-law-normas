@@ -1,0 +1,3 @@
+1.- Establécese que el transporte de concentrados de minerales provenientes del sitio de acopio de Portezuelo, con destino el recinto portuario de Antofagasta deberá efectuarse en envases o contenedores herméticamente cerrados, de tal manera de evitar la emisión y derrames de material particulado al ambiente. La adopción de cualquiera de los sistemas anteriormente indicados deberán contar con la aprobación del Servicio de Salud Antofagasta.
+2.- Establécese que la presente resolución entrará en vigencia 90 días después de publicada en el Diario Oficial.
+3.- Fiscalícese el cumplimiento de la presente resolución por funcionarios del Servicio de Salud Antofagasta.
