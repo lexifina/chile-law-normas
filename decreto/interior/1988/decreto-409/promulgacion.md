@@ -1,0 +1,2 @@
+Anótese, tómese razón y comuníquese a la Intendencia de la 5ª Región Valparaíso, a la Gobernación del mismo nombre, a la I. Municipalidad de Viña del Mar y publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio Fernández Fernández, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.
