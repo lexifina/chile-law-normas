@@ -1,0 +1,1 @@
+Artículo 10°- Autorízase al Presidente de la República para fijar el texto refundido de las disposiciones de la Ley N° 10.223 y sus modificaciones posteriores, inclusive las de la presente, el que deberá llevar número de ley.
