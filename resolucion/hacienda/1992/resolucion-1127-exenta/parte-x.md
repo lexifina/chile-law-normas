@@ -1,0 +1,5 @@
+1°.- Establécese para los contribuyentes afectos a los tributos establecidos en el DL No. 825, de 1974, Ley sobre impuesto a las Ventas y Servicios, la exigencia de estampar, en la primera hoja del Libro de Compras y Ventas, o en la del de Compras y en la del de Ventas, si se llevan separados, el nombre y RUT del representante del contribuyente.
+En caso que el referido libro auxiliar se lleve en hojas sueltas o formularios continuos, los antecedentes mencionados precedentemente deberán registrarse en la primera hoja del legajo que formará el registro que reemplazan.
+2°.- Los datos de identificación del representante del contribuyente que se exige consignar en los registros mencionados deberán mantenerse actualizados, registrándose oportunamente los cambios atinentes a la referida representación que se produzcan.
+3°.- La contravención o incumplimiento a lo dispuesto en esta resolución será sancionado en la forma prevista en el artículo 109° del Código Tributario.
+4°.- La presente resolución regirá a contar de la fecha de su publicación en el Diario Oficial.
