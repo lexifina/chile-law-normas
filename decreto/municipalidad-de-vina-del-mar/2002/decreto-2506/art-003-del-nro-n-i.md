@@ -1,0 +1,1 @@
+Artículo 3º.- Todas aquellas materias atingentes al desarrollo urbano que no se encuentran resueltas en la presente ordenanza se regirán por las normas de la Ley General de Urbanismo y Construcciones y demás disposiciones legales vigentes sobre la materia.
