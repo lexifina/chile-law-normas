@@ -1,0 +1,1 @@
+Artículo 2º: No obstante lo anterior, las instituciones a que alude el artículo precedente, dentro del plazo de 60 días de publicada la presente ordenanza, deberán completar los antecedentes señalados en el artículo 6º de la misma ordenanza.
