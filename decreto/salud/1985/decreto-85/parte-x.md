@@ -1,0 +1,1 @@
+Modifícase el decreto supremo No 415, de 20 de Diciembre de 1984, del Ministerio de Salud, publicado en el Diario Oficial del 28 de Febrero de 1985, que establece sede y territorio del Servicio de Salud Valparaiso-San Antonio, incluyéndose en su territorio de competencia, la provincia de Isla de Pascua y la comuna de Juan Fernández.
