@@ -1,0 +1,1 @@
+1) A contar de la fecha de la publicación del presente decreto en el "Diario Oficial", entrarán en vigor las siguientes "Normas y Métodos Recomendados para Búsqueda y Salvamento", contenidas en el Anexo 12 a la Convención de Aviación Civil Internacional:
