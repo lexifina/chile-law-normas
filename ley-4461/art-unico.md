@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por dos años, a contar desde la fecha de la promulgación de la presente ley, el plazo concedido a la Municipalidad de Antofagasta, para contratar un empréstito hasta por la suma de doscientas cincuenta mil libras esterlinas (L 250,000), autorizado por decreto-ley número 746, de 15 de Diciembre de 1925.
