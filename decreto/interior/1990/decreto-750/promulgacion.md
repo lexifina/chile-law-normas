@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Enrique Krauss Rusque, Ministro del Interior.- Alejandro Foxley Rioseco, Ministro de Hacienda.- Carlos Ominami Pascual, Ministro de Economía, Fomento y Reconstrucción.- Juan Agustín Figueroa Yávar, Ministro de Agricultura.- Carlos Hurtado Ruiz-Tagle, Ministro de Obras Públicas.- Juan Hamilton Depassier, Ministro de Minería.
+Lo que transcribo a Ud., para su conocimiento.- Saluda a Ud.- Belisario Velasco Baraona, Subsecretario del Interior.
