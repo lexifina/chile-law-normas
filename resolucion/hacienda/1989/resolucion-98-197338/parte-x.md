@@ -1,0 +1,2 @@
+1°.- Desígnase segundo subrogante en el cargo de Director Regional de la Dirección Regional Metropolitana Santiago Oriente a doña Juana Cabane Rafels, R.U.T. N° 3.920.256-5, Directivo grado 8°, Jefe de la División de Resoluciones de la expresada Dirección Regional.
+2°.- La presente Resolución modifica en la parte pertinente la Resolución N° 8, de 06 de Enero de 1984, de la Dirección Nacional y, por razones impostergables de buen servicio, producirá sus efectos antes de su total tramitación.
