@@ -1,0 +1,8 @@
+DECLARA BIEN PERCIBIDAS LAS SUMAS QUE INDICA POR LAS PERSONAS QUE SEÑALA E INCLUYE AL PERSONAL QUE MENCIONA EN DICHO BENEFICIO
+Decreto ley N° 59.- Santiago, 1° de Octubre de 1973.- Considerando:
+Que la ley N° 17.654, que fijó el reajuste de sueldos y salarios de diversos sectores de la Administración Pública, estableció en su Art. 19 una asignación imponible en la misma proporción en que lo fuera el sueldo, equivalente al 37% de los sueldos de las Categorías y Grados de la Escala del D.F.L. N° 40, de 1959, y sus modificaciones posteriores;
+Que dicho artículo indicó los Servicios a los cuales se aplicaría esta disposición y entre ellos incluyó a la Dirección General de Deportes y Recreación y la Corporación de Construcciones Deportivas, únicos organismos dependientes del Ministerio de Defensa Nacional a los cuales beneficiaba;
+Que, debido a una errónea interpretación de las instrucciones impartidas para la aplicación de este beneficio, éste se hizo extensivo a personal no contemplado en el Art. 19 de la ley 17.654;
+Que se ha estimado conveniente regularizar esta situación, en el sentido de condonar las sumas percibidas indebidamente por el personal afecto al sistema de remuneraciones del DFL. N° 40, de 1959, y sus modificaciones posteriores, dependientes del Ministerio de Defensa Nacional, dentro del período comprendido entre el 1° de Enero de 1972 al 31 de Enero de 1973, como asimismo incluir al personal dependiente del Ministerio de Defensa Nacional en las prescripciones del referido Art. 19 de la ley 17.654, modificado por el Art. 29 de la ley N° 17.940, por lo que
+la Junta de Gobierno de la República de Chile ha acordado dictar el siguiente
+Decreto ley:
