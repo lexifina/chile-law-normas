@@ -1,0 +1,3 @@
+MODIFICA LEY N° 7,161, SOBRE RECLUTAMIENTO, NOMBRAMIENTO Y ASCENSO DEL PERSONAL DE LAS INSTITUCIONES ARMADAS DE LA DEFENSA NACIONAL
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
