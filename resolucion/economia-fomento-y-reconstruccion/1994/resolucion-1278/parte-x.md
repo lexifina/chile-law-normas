@@ -1,4 +1,0 @@
-Por Resolución N° 1.278 de 29 de Diciembre de 1994 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a Pesquera Iquique-Guanaye S.A., R.U.T. N° 91.123.000-3, para sustituir la nave "Mar Báltico", autorizada para operar por la Resolución N° 752, de 1993, de esta Subsecretaría, por la nave "Limarí".
-La nave "Limarí", podrá capturar con cerco, en el área de pesca comprendida entre el límite norte de la I Región y el límite sur de la II, los siguientes recursos hidrobiológicos: Anchoa o anchoveta, Jurel y Sardina.
-Asimismo podrá capturar en el área de pesca comprendida en el litoral de la V Región el recurso Jurel Trachurus murphyi, con arte de cerco.
-Déjase sin efecto la Resolución N° 752, de 1993, de esta Subsecretaría, que autorizó la operación de la nave "Mar Báltico", en virtud de la sustitución a que se refiere esta Resolución.
