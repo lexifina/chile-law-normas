@@ -1,0 +1,1 @@
+Artículo 2º Los intereses que actualmente adeudan las Empresas Ferroviarias a la Caja de Retiros y de Previsión Social de los Ferrocarriles del Estado, por atraso en el cumplimiento de sus obligaciones, deberán ser pagados en el plazo de ciento ochenta días, contados desde la fecha del presente decreto con fuerza de ley.
