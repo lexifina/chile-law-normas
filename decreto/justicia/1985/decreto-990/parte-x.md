@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Misionera Pentecostal de Chile", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse les estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 24 de enero y 18 de julio de 1985, otorgadas ante los Notarios Públicos de Santiago, don Félix Jara Cadot y doña Gabriela Boza Cadot, suplente de este último, respectivamente.
