@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese al Departamento de Finanzas, Secretaría Municipal, Administración Feria Modelo, Dirección de Obras Municipales, Juzgado de Policía Local, archívese.- Hugo Pinto Reyes, Alcalde.- Pedro Santander Véliz, Secretario Municipal.
