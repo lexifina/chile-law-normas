@@ -1,0 +1,1 @@
+Artículo transitorio. La Junta Permanente de Aeródromos dará referencia para destinar los fondos necesarios con el objeto de pagar las expropiaciones decretadas para la ampliación del Aeródromo de Curicó".
