@@ -1,0 +1,7 @@
+REGLAMENTA LA INTERNACION DE NARANJAS Y LIMONES PROCEDIENTES DE ARGENTINA PARA LA ZONA NORTE DEL PAIS
+Núm. 925.- Santiago, 15 de Diciembre de 1959.- Vistos estos antecedentes: lo dispuesto en el Art. 2.o de la ley número 12,858, de 3 de Febrero de 1958; el Título IV de la ley N.o 9,006, sobre Sanidad Vegetal, de 9 de Octubre de 1948; los decretos N.os 728, de 28 de Septiembre de 1942, que aprueba la Convención Sanitaria Vegetal entre Chile y Argentina, y N.o 886, de 30 de Junio de 1949, que aprueba el Acta de la Comisión Mixta Chileno-Argentina de Sanidad Vegetal, ambos dictados por el Ministerio de Agricultura; el Acta suscrita en Salta, el 15 de Julio de 1959, por la Comisión Mixta de Intercambio Zonal Salta-Antofagasta, y la nota N.o 3,875, de 24 de Octubre de 1959, de la Dirección General de Producción Agraria y Pesquera, y
+Teniendo presente:
+Que es necesario resolver los problemas de Sanidad Vegetal que se plantean en relación con la importación de naranjas procedentes de la República Argentina y cuya internación está autorizada por el artículo 2.o de la ley 12,858;
+Que las fumigaciones con dibromuro de etileno en cámaras adecuadas técnicamente controlan las "moscas de las frutas", plagas cuya entrada al territorio se trata de evitar, y
+Que es preciso poner en práctica los acuerdos alcanzados por la Comisión Mixta de Intercambio Zonal Salta-Antofagasta, de fecha 15 de Julio de 1959,
+Decreto:
