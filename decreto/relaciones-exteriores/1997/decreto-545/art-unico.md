@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre los Gobiernos de la República de Chile y de la República de Cuba sobre Cooperación en Prevención del Uso Indebido y Represión del Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas, suscrito el 30 de julio de 1996; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
