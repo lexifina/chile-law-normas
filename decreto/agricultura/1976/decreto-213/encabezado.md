@@ -1,0 +1,9 @@
+MODIFICA LIMITE Y CAMBIA NOMBRE AL PARQUE NACIONAL ISLA DE PASCUA, EN ADELANTE PARQUE NACIONAL RAPA NUI. MODIFICA DECRETO SUPREMO N° 148, DE 1966, Y DEROGA Nºs. 2 Y 3 DEL DECRETO SUPREMO N° 520, DE 1968
+Santiago, 21 de Julio de 1976.- Hoy se decretó lo que sigue:
+Nº 213.- Vistos: Lo manifestado por la Corporación Nacional Forestal en oficio Nº 472, de 4 de Mayo de 1976; lo informado por el Servicio Agrícola y Ganadero en oficio Nº 6.007, de fecha 22 de Junio del presente año; lo dispuesto en el decreto supremo Nº 195, del 16 de Enero de 1935, del Ministerio de Tierras y Colonización; el decreto supremo Nº 531, de 1967, del Ministerio de Relaciones Exteriores, que aprueba la Convención Internacional para la Conservación de la Flora, la Fauna y las Bellezas Escénicas de las Américas; los decretos supremos de Agricultura Nºs. 148 y 285, de 1966, y 520 de 1968; el Estatuto Orgánico del Servicio Agrícola y Ganadero, cuyo texto definitivo fue fijado por decreto supremo de este Ministerio Nº 44, de 1968; el decreto con Fuerza de Ley Nº 294, de 1960, Orgánico de esta Secretaría de Estado; lo dispuesto en la ley de Bosques, cuyo texto refundido está contenido en el decreto supremo Nº 4.363, de 1931, del Ministerio de Tierras y Colonización; las leyes N°s. 16.640 y 17.286, y los decretos leyes Nºs 1, de 1973, 527 y 806, de 1974, y
+Considerando:
+Que es necesario asegurar la máxima protección y el adecuado manejo de los recursos culturales y naturales existentes en la Isla de Pascua;
+Que entre los objetivos de manejo del Parque se encuentra comprendida la mantención de la toponimia original dada por los habitantes polinésicos;
+Que el turismo hacia la Isla está basado en los atractivos de tipo cultural enmarcados dentro de un paisaje característico;
+Que los actuales límites del Parque Nacional Isla de Pascua no permiten cumplir adecuadamente los objetivos que se tuvieron en vista para su creación,
+Decreto:

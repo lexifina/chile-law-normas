@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese, publíquese y anótese en la Dirección de Tierras y Bienes Nacionales.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Mario Mac-Kay Jaraquemada, General Inspector de Carabineros, Ministro de Agricultura.- Lautaro Recabarren Hidalgo, General de Carabineros, Ministro de Tierras y Colonización.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Sergio Romero Pizarro, Subsecretario de Agricultura.
