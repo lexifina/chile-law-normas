@@ -1,0 +1,1 @@
+Déjase sin efecto la designación de don Jorge Castro Salas como miembro alterno del Comité Técnico Calificador de Semillas y Plantas Frutales, dispuesta por el decreto supremo No. 203, de 1981, del Ministerio de Agricultura.
