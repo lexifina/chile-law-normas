@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Corporación de Ayuda y Apoyo al Niño Hospitalizado "Tías Pinta Pinta", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de octubre de 2000 y 5 de septiembre de 2001, otorgadas en la Notaría Pública de Santiago de don Andrés Rubio Flores.
