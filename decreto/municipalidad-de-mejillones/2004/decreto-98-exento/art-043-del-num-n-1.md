@@ -1,0 +1,1 @@
+Artículo 43º: La Municipalidad deberá solicitar el estudio y calificación del ruido al Servicio de Salud de Antofagasta con instrumentos especializados a fin de evitar apreciaciones subjetivas o emocionales. Esta solicitud de informe de ruidos molestos se realizará previa denuncia al respecto.
