@@ -1,0 +1,1 @@
+Publíquese en el Diario Oficial, por cuenta de este Servicio, la Resolución Exenta No. 1.405, de 06 de Noviembre de 1990, que determina el porcentaje de captura del recurso merluza del sur como fauna acompañante, la cual será obligatoria a contar del día 08 de Noviembre de 1990.
