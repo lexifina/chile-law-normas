@@ -1,0 +1,1 @@
+Artículo Segundo: Modifícase el decreto No. 703, de 03 de junio de 1992 , de este Ministerio, por el que se dio cumplimiento a la citada Resolución No. 757, en el sentido que las autoridades y Organos Públicos del Estado, dentro de la órbita de sus atribuciones, velarán porque se acate lo dispuesto en la referida Resolución No. 760 del año 1992.
