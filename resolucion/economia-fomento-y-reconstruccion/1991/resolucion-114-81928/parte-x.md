@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales "Las Parinas" Ltda., a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, en los términos de que da testimonio la escritura pública suscrita con fecha 06 de Julio de 1991, ante el Notario Público de la ciudad de Iquique, don Ricardo Santolaya Biondi, suplente del titular don Manuel Schepeler Raveau.
