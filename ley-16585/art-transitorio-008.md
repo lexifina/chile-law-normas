@@ -1,0 +1,1 @@
+Artículo 8°.- Autorízase al Presidente de la República para fijar el texto refundido de las leyes números 10.383, 15.076 y 9.263 y sus modificaciones posteriores, inclusive las contenidas en el presente texto."
