@@ -1,0 +1,1 @@
+Por resolución Nº 137, de 25 de enero de 2001, de esta Subsecretaría, autorízase a PESQUERA EL GOLFO S.A., RUT Nº96.653.590-3, para continuar desarrollando las actividades pesqueras autorizadas a Pesquera Tripesca S.A., sociedad que en virtud de las escrituras públicas y disposiciones legales, absorbió por fusión a Pesquera El Golfo S.A., RUT Nº96.237.000-4.
