@@ -5,8 +5,8 @@
 4a.- PROGRAMA DE VIVIENDA PROGRESIVA
 - Comuna de Talca
 - Población Las Américas IV Etapa
-- Son 386 viviendas progresivas, primera etapa-programa
-SERVIU
+- Son 371 viviendas progresivas, primera
+etapa-programa SERVIU
 - Costo Unitario 155 U.F.
 - Superficie edificada 18,15 m2
 - Ahorro mínimo 8 U.F.
@@ -14,7 +14,7 @@ SERVIU
 4b.- PROGRAMA DE VIVIENDA BASICA
 - Comuna Cauquenes
 - Población - Porongo
-- Son 86 viviendas básicas, programa SERVIU
+- Son 83 viviendas básicas, programa SERVIU
 - Superficie edificada = 38,04 m2
 - Costo Unitario = 245 U.F.
 - Ahorro mínimo = 10 U.F.
@@ -22,7 +22,7 @@ SERVIU
 - Crédito Hipotecario SERVIU = 95 U.F.
 4c.- COMUNA SAN JAVIER
 - Población José Amigo
-- Son 64 viviendas básicas, programa SERVIU
+- Son 61 viviendas básicas, programa SERVIU
 - Superficie edificada = 38,27 m2
 - Costo Unitario = 245 U.F.
 - Ahorro mínimo = 10 U.F.
