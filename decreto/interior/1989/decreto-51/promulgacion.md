@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- P. Gualda T. Mayor General, Intendente XII Región "Magallanes y Antártica Chilena".- M.T. Kuzmanic P., Secretario Abogado Suplente. Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- María Teresa Kuzmanic Pinto, Secretario Abogado Suplente, Intendencia XII Región "Magallanes y Antártica Chilena".
