@@ -1,0 +1,1 @@
+Por Resolución Exenta N° 283, del 29 de Noviembre de 1985, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la IV Región de Coquimbo, se autoriza a don Homero Indalecio González Olivares para efectuar servicio de taxi colectivo No Urbano dentro del territorio nacional.
