@@ -1,0 +1,1 @@
+Cuarto, que conceptuando el Gobierno que las profesiones de medicina i cirujía deben reputarse de mas distinguidas por ser las mas útiles i por la ventajosa i elevada clase de estudios que se les proporciona, le proponga la comision los honores i distinciones que deban franquearse a esta apreciabilísima clase.
