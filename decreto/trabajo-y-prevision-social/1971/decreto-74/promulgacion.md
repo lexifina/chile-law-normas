@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- S. ALLENDE G.- José Oyarce Jara.- José Tohá González.- Clodomiro Almeyda Medina.- Pedro Vuskoviz Bravo.- Américo Zorrilla Rojas.- Mario Astorga Gutiérrez.- Lisandro Cruz Ponce.- Alejandro Ríos Valdivia.- Pascual Barraza Barraza.- Jacques Chonchol Chait.- Humberto Martones Morales.- Oscar Jiménez Pinochet.- Orlando Cantuarias Zepeda.- Carlos Cortés Díaz.
+Lo que transcribo a U. para su conociimiento.- Laureano León Morales, Subsecretario de Previsión Social.
