@@ -1,0 +1,18 @@
+Efectúanse las siguientes rectificaciones en la lista anexa que contiene la Resolución No. 191 Ex, de fecha 14 de Enero de 1987, publicada en el Diario Oficial del día 26 del mismo mes y año.
+1.- En la página 41, segunda columna del Diario Oficial
+DONDE DICE: PEUGEOT AUTOMOVIL 505 S
+2000 4 BENC MEC NORM A29013584 84 $ 2.800.000.-
+DEBE DECIR: PEUGEOT AUTOMOVIL 505 S
+2000 4 BENC MEC NORM A29013584 84 $ 2.100.000.-
+2.- En la página 48, primera columna del Diario Oficial
+DONDE DICE: SUZUKI JEEP SJ 408 TECHO METALICO, CHAS
+800 3 BENC MEC NORM A39507584 84 $ 1.400.000.-
+A39507585 85 $ 1.520.000.-
+DEBE DECIR: SUZUKI JEEP SJ 408 TECHO METALICO, CHASSIS CORTO
+800 3 BENC MEC NORM A39507584 84 $ 1.300.000.-
+A39507585 85 $ 1.400.000.-
+3, - En la página 50, segunda columna del Diario Oficial
+DONDE DICE: VOLKSWAGEN AUTOMOVIL AMAZON 4 CIL,
+4 BENC MEC NORM A42001586 86 $ 1.900.000.-
+DEBE DECIR: VOLKSWAGEN AUTOMOVIL AMAZON 4 CIL,
+4 BENC MEC NORM A42001586 86 $ 1.800.000.-
