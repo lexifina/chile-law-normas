@@ -1,0 +1,1 @@
+Artículo 5.- Remítanse todos los antecedentes a la Secretaría Regional Ministerial de Vivienda y Urbanismo X Región, para su revisión e informe técnico favorable de acuerdo a lo previsto en la letra c), artículo 36 de la ley Nº 19.175, ''Orgánica Constitucional sobre Gobierno y Administración Regional'', y la prosecución del proceso a nivel regional.
