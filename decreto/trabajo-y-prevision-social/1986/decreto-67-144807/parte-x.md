@@ -1,2 +1,0 @@
-1.- Derógase el Reglamento del Servicio de Bienestar de los empleados de la Caja Nacional de Empleados Públicos y Periodistas, aprobado por Decreto Supremo No. 1.123 de 06 de diciembre de 1956, del ex - Ministerio de Salud Pública y Previsión Social modificado por los decretos supremos N°s. 568 de 17 de agosto de 1961 y 558, de 05 de noviembre de 1963, del Ministerio del Trabajo y Previsión Social.
-2.- Apruébase el siguiente Reglamento para el Servicio de Bienestar de los Empleados de la Caja Nacional de Empleados Públicos y Periodistas.
