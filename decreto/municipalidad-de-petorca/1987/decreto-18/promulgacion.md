@@ -1,0 +1,1 @@
+Anótese, comuníquese al Sr. Intendente Regional, publíquese en el Diario Oficial, transcríbase a las unidades municipales y archívese.- Ricardo Santander Y. Alcalde. Ana Jorquera J. Secretario Municipal.
