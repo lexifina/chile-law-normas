@@ -1,0 +1,2 @@
+Artículo 7º.- Los fondos del Servicio de Bienestar serán depositados en cuentas corrientes bancarias y contra ellas podrán girar conjuntamente el Jefe del Servicio de Bienestar y el funcionario designado como cajero del mismo.
+En caso de ausencia o impedimento de alguno de los giradores mencionados en el inciso primero, éstos serán reemplazados por el Director de Administración y Finanzas, el Jefe del Departamento de Finanzas o el Jefe del Departamento de Personal de la Universidad Metropolitana de Ciencias de la Educación, indistintamente.

@@ -1,0 +1,2 @@
+Artículo 14º.- El reintegro de los préstamos señalados en el artículo 12º, deberá hacerse en cuotas mensuales iguales y sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
+La tasa de interés que devengarán los préstamos será fijada anualmente por el Consejo Administrativo, antes del inicio de cada ejercicio financiero, de acuerdo a lo dispuesto en la ley Nº 18.010.
