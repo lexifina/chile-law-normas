@@ -1,0 +1,1 @@
+"Artículo único.- Autorízase al Presidente de la República para invertir hasta la cantidad de doscientos mil pesos en la apertura de caminos en aquellas porciones del territorio nacional que se habiliten para la colonizacion, i en la adquisicion de los elementos necesarios para la navegacion de los rios i lagos de esas rejiones."
