@@ -1,0 +1,1 @@
+Artículos transitorios {Art. 1} Artículo 1.o La elección del primer Consejo General se hará por los colegiados inscritos en el Registro Provisional, confeccionado de acuerdo con el número 1 del artículo 1.o transitorio de la ley número 11,994 y de este reglamento.
