@@ -4,7 +4,7 @@
 Las características técnicas y ubicación de las instalaciones, incluida la modificación, quedarán en definitiva como sigue:
 De las Características Principales
 - Frecuencia : 106,3 MHz.
-- Potencia : 1.000 W.
+- Potencia : 10.000 Watts.
 - Tipo de emisión : 180KF8EHF
 - Desviación máxima : ± 75 KHz.
 Del Sistema Radiante
