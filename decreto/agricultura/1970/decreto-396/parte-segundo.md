@@ -1,0 +1,1 @@
+Segundo.- El Parque Nacional de Turismo "Laguna San Rafael" quedará bajo la tuición y administración del Servicio Agrícola y Ganadero, a través de su División Forestal y no podrá ser destinado a otro objeto sino en virtud de una ley.
