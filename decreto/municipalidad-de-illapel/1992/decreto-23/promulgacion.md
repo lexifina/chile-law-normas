@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, Infórmese al señor Intendente Regional, transcríbase a todas las direcciones municipales y archívese.- María N. Jorquera Valencia, Alcalde(s).- Zaida Dabed Portillo, Secretaria (s).
