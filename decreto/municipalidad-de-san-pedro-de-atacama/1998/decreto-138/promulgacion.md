@@ -1,0 +1,1 @@
+- Sandra Berna Martínez, Alcalde.- Manuel Escalante Pistán, Secretario Municipal.
