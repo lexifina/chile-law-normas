@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA COMUNAL SOBRE DERECHOS MUNICIPALES
+Núm. 115 exento.- Castro, 29 de Mayo de 1987.- Vistos: El DS 1.213 del 23 de Septiembre de 1985, del Ministerio del Interior; la Ordenanza N° 1, para regularizar forma de cobro y monto de Derechos Municipales, publicada en el DO de fecha 11.04.86, las Circulares N°s. L-17 de fecha 05.02.86 y L-37 del 22.09.86, ambas del Ministerio del Interior; lo dispuesto en el Decreto Ley N° 3.063 de 1979, que aprueba la Ley de Rentas Municipales; y, las facultades que me confiere el DL 1.289 de 1976, Orgánico de Municipios y Administración Comunal,
+Decreto:
