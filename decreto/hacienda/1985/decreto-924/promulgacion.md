@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hernán Büchi Buc, Ministro de Hacienda.- Enrique Escobar Rodríguez, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.- René Peri Fagerstrom, General Inspector de Carabineros, Ministro de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Manuel Concha Martínez, Coronel de Ejército, Subsecretario de Hacienda.
