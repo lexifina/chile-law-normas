@@ -1,0 +1,2 @@
+Artículo Nº 26: La Municipalidad podrá celebrar convenios de colaboración y apoyo mutuo con el Servicio de Salud Valdivia para el retiro de aquellos animales vagos o abandonados que se encuentren en calles y espacios de uso público, como igualmente establecer convenios con otros organismos e instituciones privadas o públicas para el control de la población canina callejera a través del control reproductivo
+(esterilización) y para la educación de la comunidad sobre la tenencia responsable de perros y animales en general, y su trato digno.
