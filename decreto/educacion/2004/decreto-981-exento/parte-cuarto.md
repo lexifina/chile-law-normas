@@ -1,0 +1,1 @@
+Artículo cuarto: Sin perjuicio de lo establecido en los artículos anteriores, los establecimientos educacionales precedentemente singularizados podrán, en casos especiales, establecer rebajas o exenciones de estos derechos.
