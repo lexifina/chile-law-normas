@@ -1,0 +1,3 @@
+APRUEBA FUSION DE A.F.P. ALAMEDA S.A. Y A.F.P. SAN CRISTOBAL S.A. Y NUEVOS ESTATUTOS DE ENTIDAD FUSIONADA, A.F.P. UNION ALAMEDA SAN CRISTOBAL S.A.
+No. E-042-85.- Santiago, 28 de Junio de 1985.- Vistos: La presentación conjunta de A.F.P. Alameda S.A. y A.F.P. San Cristóbal S.A., solicitando aprobación de la fusión de ambas Administradoras; lo informado por la Dirección Regional Metropolitana del Servicio de Impuestos Internos mediante resolución No. ex. 6.667 de 20 de Junio de 1985; las facultades que me confiere el DL 3.500, de 1980 y el DFL 101, de 1980, del Ministerio del Trabajo y Previsión Social y, lo dispuesto en la Ley No. 18.046,
+Resuelvo:
