@@ -1,0 +1,1 @@
+Artículo único.- Déjase constancia que a contar del día 14 del presente mes y año ha asumido el mando del Estado con el título de Vicepresidente de la República, el Ministro titular de la Cartera de Interior, don Enrique Krauss Rusque.
