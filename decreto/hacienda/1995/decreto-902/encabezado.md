@@ -1,0 +1,2 @@
+FIJA FECHA DE PAGO DEL ULTIMO CUATRIMESTRE DE 1995 PARA EL PERSONAL DEL SECTOR PUBLICO
+Núm. 902.- Santiago, 17 de Agosto de 1995.- Visto: la facultad que me otorga el N° 8 del artículo 32 de la Constitución Política de la República de Chile y lo dispuesto en el inciso primero del artículo 89 de la ley N° 18.834, y sin perjuicio de mantenerse la vigencia del decreto N° 159, de 1982, del Ministerio de Hacienda, D e c r e t o:
