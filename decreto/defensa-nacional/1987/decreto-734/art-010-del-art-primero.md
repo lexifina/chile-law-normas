@@ -1,0 +1,2 @@
+Artículo 10°.- Las exigencias o exenciones convenidas en acuerdos bilaterales o multilaterales, que comprendan las telecomunicaciones del Servicio Móvil Marítimo, se aplicarán por Resolución de la Dirección General para aquellas estaciones que resulten involucradas.
+Lo anterior, se hará constar en la Licencia para Estación de Barco y Certificado de Seguridad Radiotelegráfica/Radiotelefónica que extiende la Dirección General.

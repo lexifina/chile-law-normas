@@ -1,0 +1,1 @@
+Artículo 4°.- Las naves a las cuales les son aplicables las reglas del SOLAS, deberán llevar una estación radiotelegráfica o radiotelefónica según las especificaciones fijadas en los citados Convenios, sus enmiendas y las prescripciones del presente Reglamento.

@@ -1,0 +1,1 @@
+Artículo 62°.- Los símbolos que se utilizan internacionalmente para designar las clases de buques en los documentos de la Unión Internacional de Telecomunicaciones (UIT), son los que se indican en el Anexo N° 1 del presente reglamento.
