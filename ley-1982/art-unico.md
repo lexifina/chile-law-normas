@@ -1,0 +1,1 @@
+ARTICULO UNICO. Considérese, por gracia, en servicio activo al teniente-coronel de Ejército don Francisco Villagran hasta el 1.° de setiembre de 1891; i en re tiro, desde esa misma fecha, con la pension correspondiente a sus años de servicios i al sueldo de asamblea fijado por la lei de 22 de setiembre de 1882.
