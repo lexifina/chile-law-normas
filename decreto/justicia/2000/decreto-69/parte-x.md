@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Biblia Abierta Unida Pentecostal'' con domicilio en la provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 26 de noviembre de 1998 y 9 de septiembre de 1999, ambas otorgadas en la Notaría Pública de Santiago, de doña María Gloria Acharán Toledo.
