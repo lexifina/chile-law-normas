@@ -1,0 +1,8 @@
+1º.- Corresponderán a la Oficina de Planificación y Presupuestos, dependiente del Ministerio de Obras Públicas y Transportes, las siguientes funciones y atribuciones establecidas en los Nºs. 2 y 3 del artículo 6º del DFL. Nº 241, de 1960:
+a) Acordar, previo informe de la Dirección de Aeronáutica, el plan general de aeropuertos y aeródromos, y
+b) Distribuir y asignar, de acuerdo con el plan general aprobado, los fondos para construcción, conservación y modificación de aeropuertos y aeródromos y disponer de dichos fondos para los fines acordados.
+2º.- La Oficina de Planificación y Presupuestos a que se refiere el número anterior ejercerá dichas funciones y atribuciones de acuerdo con sus normas legales y reglamentarias.
+3º.- Corresponderán a la Dirección de Aeropuertos dependiente de la Dirección General de Obras Públicas, para dar cumplimiento al plan general elaborado por la Oficina de Planificación y Presupuestos y distribución y asignación de fondos que dicha Oficina efectúe en virtud de lo dispuesto en los Nºs. 1º y 2º de este decreto las siguientes funciones y atribuciones establecidas en el Nº 3º del artículo 6º del referido DFL. 241, de 1960:
+a) Proponer al Ministro de Obras Públicas y Transportes las expropiaciones a que haya lugar, de acuerdo a los procedimientos establecidos en la ley Nº 15.840, y
+b) Ordenar las obras y construcciones correspondientes, así como las adquisiciones que fueren necesarias.
+4º.- Declárase que el presente decreto es sin perjuicio del traspaso de otras funciones, atribuciones, derechos y obligaciones que puedan efectuarse en virtud de decretos que se dicten más adelante en uso de la facultad del artículo 10º de la ley Nº 16.725, antes citada.
