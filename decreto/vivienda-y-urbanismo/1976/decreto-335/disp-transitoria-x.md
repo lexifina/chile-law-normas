@@ -1,0 +1,1 @@
+Artículo transitorio.- Los nuevos requisitos establecidos en el presente decreto en lo relativo al entero de l.600 Cuotas de Ahorro para la Vivienda, para optar a "Viviendas clase B" y a acreditar una renta superior a dos "ingresos mensuales mínimos" para inscribirse y postular a "viviendas clase A", serán exigibles a quienes se inscriban a partir del 1° de Enero de 1977.
