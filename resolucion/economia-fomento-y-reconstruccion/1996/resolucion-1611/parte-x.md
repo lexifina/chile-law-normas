@@ -1,0 +1,1 @@
+Suspéndase en el litoral de la III y IV Regiones, la regulación del tamaño de malla de la red de cerco contenida en los artículos 1° y 2° del Decreto Supremo N° 408, de 1986, del Ministerio de Economía, Fomento y Reconstrucción, por el lapso de un año a contar de la fecha de publicación de la presente Resolución en el Diario Oficial.
