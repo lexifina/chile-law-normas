@@ -1,0 +1,1 @@
+Artículo 8° La Caja tendrá un plazo de cinco años, contados desde la fecha de promulgación de estos Estatutos, para ajustar el monto de sus inversiones a los porcentajes establecidos en el artículo 11.
