@@ -1,0 +1,1 @@
+Prorrógase, a contar del 21 de agosto de 1989, por un período de dos años, el nombramiento de don Eduardo Varas Videla, como representante del Poder Judicial ante el H. Consejo de Calificación Cinematográfica.
