@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Los Robles'', la que podrá usar también el nombre de ''O.N.G. Los Robles'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 482 de fecha 2 de junio de 1998, y escritura pública otorgada el 2 de diciembre de 1998, ambos ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
