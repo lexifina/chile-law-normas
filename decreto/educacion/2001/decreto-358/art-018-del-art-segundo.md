@@ -1,0 +1,1 @@
+Artículo 18º.- Un decreto del Ministerio de Educación indicará la nómina definitiva de los beneficiarios, el monto de cada beneficio y la institución de educación superior en que el alumno se encuentre matriculado.
