@@ -1,0 +1,1 @@
+Artículo 3º.- Cuando por cualquier causa correspondiera devolver todo a parte de algún derecho municipal cancelado, ello deberá ordenarse por decreto alcaldicio, previo informe del respectivo departamento.
