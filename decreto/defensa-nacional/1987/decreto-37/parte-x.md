@@ -1,0 +1,1 @@
+Nómbrase al Contraalmirante (R) Bilbao Mendezona, Julián, R.U.N. No. 2.166.974-1, integrante del Consejo de la Caja de Previsión de la Defensa Nacional, como Consejero de Libre Elección del Presidente de la República, en reemplazo del Contraalmirante (R) Allen Hahn, Eduardo.
