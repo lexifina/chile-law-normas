@@ -1,0 +1,1 @@
+1.- Modifíquese el inciso 1º del artículo 1º de la ordenanza local Nº 22/97, sobre Ocupación de Bienes Nacionales de Uso Público que corresponden a calles ciegas y pasajes en fondo de saco y que permiten su cierro, en el sentido de reemplazar el término "totalidad", por "mayoría".
