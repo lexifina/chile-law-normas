@@ -1,0 +1,1 @@
+Artículo primero transitorio: Los aportes fiscales y el crédito fiscal universitario que corresponderán al Instituto Profesional de Iquique se determinarán en conformidad a lo establecido en los Artículos 1°, 2°, 4° y 5° Transitorios del D.F.L. N° 4 de 1981.
