@@ -1,0 +1,1 @@
+Artículo 2º transitorio: Los comerciantes instalados en calle Infante entre calles Freire y Oñederra, deberán trasladarse dentro del plazo de 15 días a contar de la fecha de la publicación de estas modificaciones, a los espacios que se creen o queden disponibles del mismo rubro en calle Infante entre calles Blanco y Freire
