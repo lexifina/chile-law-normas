@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Terrasol'', con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de enero y 27 de mayo de 1998, ambas otorgadas en la Notaría Pública de Valdivia, de don Rafael Tejeda Naranjo.
