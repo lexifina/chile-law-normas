@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Mundo Ideal'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de noviembre de 1997, y 12 de mayo de 1998, otorgadas ante el Notario Público de Santiago, don Raúl Mella Santibáñez, suplente de don Gastón Iván Santibáñez Soto, y ante este último, respectivamente.
