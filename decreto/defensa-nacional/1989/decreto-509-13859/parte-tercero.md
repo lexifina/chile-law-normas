@@ -1,0 +1,1 @@
+Artículo tercero.- Para los efectos de este Reglamento, se entiende por imponente la persona acogida por ley al régimen previsional de la Dirección de Previsión de Carabineros de Chile, sea como funcionario activo o como beneficiario de una pensión de retiro o montepío. También se considerará imponente a aquéllos cuya pensión de retiro o montepío se encuentre en trámite.
