@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 393 EXENTA, DE 2001 QUE APRUEBA EL ARANCEL PARA LAS PRESTACIONES QUE OTORGA EL INSTITUTO DE SALUD PUBLICA DE CHILE
+Núm. 562 exenta.- Santiago, 16 de abril de 2004.- Vistos: estos antecedentes, la resolución exenta Nº 393, de 7 de marzo de 2001, del Ministerio de Salud, mediante la cual se aprueba el arancel para las prestaciones que otorga el Instituto de Salud Pública de Chile; el ordinario Nº 1.623, de 27 de noviembre de 2003, del Director del Instituto de Salud Pública de Chile; y teniendo presente lo dispuesto en los artículos 4º, 6º, 35, 37 y 39 letra g) del decreto ley Nº 2.763, de 1979, dicto la siguiente,
+R e s o l u c i ó n:
