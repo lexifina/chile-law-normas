@@ -1,0 +1,3 @@
+1.- Acéptase a contar de esta fecha la renuncia voluntaria al nombramiento como miembro del Directorio de la Empresa de Correos de Chile, presentada por don Cristián Larroulet Vignau, R.U.N. N° 4.687.837-K, en representación, del Ministerio de Economía, Fomento y Reconstrucción.
+2.- Nómbrase a contar de esta fecha, como miembro del Directorio de la Empresa de Correos de Chile a don Jorge Valenzuela Cornejo, R.U.N. N° 6.615.520-K, en representación del Ministerio de Economía, Fomento y Reconstrucción.
+3.- Por razones de buen servicio la persona designada asumirá de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
