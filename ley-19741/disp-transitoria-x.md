@@ -1,0 +1,1 @@
+Artículo transitorio.- Los juicios sobre alimentos que se hubieren iniciado antes de la vigencia de esta ley seguirán substanciándose, hasta la dictación de la sentencia definitiva, conforme al procedimiento en vigor en el momento de la notificación de la demanda.".
