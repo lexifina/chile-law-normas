@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase a todas las Unidades Municipales y a la Intendencia de la XII Región, publíquese en el Diario Oficial de la República y archívese.- Juan E. Torres Toro, Alcalde.- Heriberto A. Ojeda Aguila, Secretario Municipal (s).
