@@ -1,0 +1,2 @@
+Tómese razón, regístrese en el Diario Oficial e insértese en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea.- AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército y Presidente de la Junta de Gobierno.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- René C. Vidal Basauri, Teniente Coronel, Jefe Depto. Asuntos Especiales, Subsecretario de Guerra subrogante.
