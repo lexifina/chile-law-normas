@@ -1,0 +1,8 @@
+CREA COMISION CHILENA DEL DECENIO INTERNACIONAL PARA LA REDUCCION DE LOS EFECTOS DE LOS DESASTRES NATURALES Santiago, 9 de Mayo de 1991.- Hoy se decretó lo que sigue:
+Núm.- 412.- Vistos: La Constitución Política de la República de Chile, en especial su artículo 32 N° 8 y la Resolución N° 1.050, de 1980, de la Contraloría General de la República.
+Considerando:
+Que la Asamblea General de las Naciones Unidas en el Cuadragésimo Segundo período de Sesiones aprobó la resolución N° 42/169, de 11 de diciembre de 1987, a través de la cual decidió designar el Decenio 1990 como aquel en que la comunidad internacional, con los auspicios de las Naciones Unidas, prestará especial atención al fomento de la cooperación en la esfera de la reducción de los desastres naturales.
+Que el objetivo del Decenio es reducir, por medio de la acción internacional concertada, especialmente, en los países en desarrollo, la pérdida de vidas, los daños materiales y las perturbaciones sociales y económicas causadas por desastres naturales.
+Que se exhortó a todos los Gobiernos a que participen durante el Decenio para la acción internacional concertada en reducir los desastres naturales y establecer comités nacionales en colaboración con las comunidades científicas y tecnológicas pertinentes.
+Que el Consejo Directivo de la Organización Panamericana de la Salud/Organización Mundial de la Salud adoptó en su XXXIII reunión la Resolución IV que insta a los países miembros a que consideren los preparativos del sector salud para casos de emergencia como una prioridad del desarrollo a efectos de la asignación de recursos nacionales e internacionales en el marco del Decenio para la reducción de los efectos de los desastres naturales.
+Decreto:
