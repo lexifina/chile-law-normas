@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Seguridad Social, suscrito entre los Gobiernos de la República de Chile y del Reino de Noruega el 3 de abril de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
