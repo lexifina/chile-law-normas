@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO DEL CONSEJO ECONOMICO Y SOCIAL COMUNAL
+Núm. 2.- Coronel, 12 de noviembre de 1999.- Vistos: Que la Constitución Política de la República consagra y garantiza los principios de subsidiariedad y participación, y que la ley Nº 18.695 establece diversas modalidades de participación de la ciudadanía; en acuerdo del Concejo Municipal, adoptado en sesión ordinaria celebrada el 25 de octubre del presente año y, en uso de las atribuciones que me confieren los artículos 10º, 49º y 56º de la misma Ley Orgánica Constitucional de Municipalidades, vengo en dictar la siguiente resolución en carácter de Reglamento:
+REGLAMENTO DEL CONSEJO ECONOMICO Y SOCIAL COMUNAL
