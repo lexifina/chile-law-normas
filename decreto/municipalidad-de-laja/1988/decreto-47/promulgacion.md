@@ -1,0 +1,1 @@
+Publíquese en el Diario Oficial, anótese, infórmese a la Intendencia Regional, Gobernación Provincial, transcríbase a los departamentos municipales y archívese.- Artemio S nchez Núñez, Alcalde.- Richard Malig Sanhueza, Secretario Municipal.
