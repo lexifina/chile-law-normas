@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y archívese.- M. Olivia Gazmuri Schleyer, Alcaldesa.- Edison del Barrio Guerrero, Secretario Municipal subrogante. Lo que transcribo a Ud. conforme a su original.- Edison del Barrio Guerrero, Secretario Municipal subrogante.
