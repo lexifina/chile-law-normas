@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Alfonso Márquez de la Plata Yrarrázaval, Ministro del Trabajo y Previsión Social.- Enrique Escobar Rodríguez, General de Brigada Aérea, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a U.- para su conocimiento.- Saluda a U.- Guillermo Arthur Errázuriz, Subsecretario de Previsión Social subrogante.
