@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Ayuda y Protección al Animal Desvalido'', la cual podrá usar indistintamente el nombre de ''Cofauna'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas, de fechas 15 de junio de 1998, y 6 de enero de 1999, ambas otorgadas en la Notaría Pública de Santiago, de don Kamel Saquel Zaror, respectivamente.
