@@ -1,0 +1,1 @@
+1.- Modifícase el numeral Nº 1 de la Resolución Nº 83/97 de esta Secretaría Regional Ministerial, en el sentido de reemplazar la frase inicial, antes de la coma (,): "Prorrógase para el día 14 de abril de 1997", por la siguiente: "Prorrógase para el día 2 de mayo de 1997".
