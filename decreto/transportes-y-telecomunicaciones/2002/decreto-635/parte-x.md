@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada para la ciudad de Frutillar, señal distintiva XQD-139, individualizada en el acto administrativo señalado en la letra d) de los Vistos, cuyo titular es don Jorge Emilio Pérez Sánchez.
