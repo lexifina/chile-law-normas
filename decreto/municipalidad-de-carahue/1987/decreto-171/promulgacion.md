@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional y publíquese en el Diario Oficial de la República de Chile.- Mario Durán Artigas, Alcalde Subrogante.- Mario Ordenes Pfannschmidt, Secretario Municipal (S).
