@@ -1,0 +1,1 @@
+Artículo segundo.- Reemplázase la letra e), del número 1.- del artículo único del decreto supremo Nº 234, de 2000, del mismo Ministerio y Subsecretaría referidos, por: "e) Contar con espejos retrovisores en ambos costados."
