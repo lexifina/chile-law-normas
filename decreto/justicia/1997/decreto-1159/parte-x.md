@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Bautista El Retiro'' con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de enero de 1994, y 28 de agosto de 1997, otorgadas ante los Notarios Públicos de Coquimbo, don Alberto Mozó Aguilar y de La Serena, don Jaime Morandé Miranda, respectivamente.
