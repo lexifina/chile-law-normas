@@ -1,0 +1,1 @@
+Acéptase, a contar del 01 de Agosto de 1991, la renuncia presentada por el Sr. Eduardo Bobadilla López, al cargo de miembro del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Sr. Ministro de Salud, en el que fue designado por decreto supremo No. 71, de 27 de Abril de 1990.
