@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Fondo de Población de las Naciones Unidas sobre el proyecto del Gobierno de Chile, denominado "Apoyo a la Formación de Recursos Humanos en Salud Sexual y Reproductiva", suscrito con fechas 30 de enero y 11 de febrero de 2004; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
