@@ -1,0 +1,1 @@
+Artículo 1º transitorio: Las solicitudes de subvención para el año 2004 deberán ser presentadas en la Secretaría Comunal de Planificación antes del 30 de noviembre de 2003, para su estudio y evaluación.
