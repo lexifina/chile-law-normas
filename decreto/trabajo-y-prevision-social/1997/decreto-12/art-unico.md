@@ -1,0 +1,4 @@
+Artículo único.- Introdúcense las siguientes modificaciones al D.S. Nº 213, de 29 de noviembre de 1996, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social, que aprobó el presupuesto para la aplicación del Seguro Social contra Riesgos de Accidentes del Trabajo y Enfermedades Profesionales para el año 1997:
+1. Intercálese entre los actuales inciso primero y segundo de su número 1, el siguiente número 2:
+"2. El Instituto de Normalización Previsional, ex-Servicio de Seguro Social, aportará mensualmente al Fondo Nacional de Salud y de acuerdo con lo establecido en el artículo 21 de la Ley Nº 16.744, el 25% del producto de las cotizaciones que recaude en conformidad a las letras a) y b) del artículo 15 de la misma Ley."
+2. Suprímese el número 2 actual, contenido al final Decreto.
