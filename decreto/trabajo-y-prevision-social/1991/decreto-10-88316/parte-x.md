@@ -1,0 +1,3 @@
+1.- Establécese que el Directivo Superior, Nivel II, grado 3º de la Subsecretaría de Previsión Social, subrogará al Subsecretario de Previsión Social en caso de ausencia o impedimento de éste.
+2.- En caso de ausencia o impedimento del Directivo Superior, la subrogación del señor Subsecretario corresponderá al señor Superintendente de Seguridad Social y en caso de ausencia o impedimento de este último lo subrogará el Superintendente de Administradoras de Fondos de Pensiones.
+3. Por razones impostergables de buen servicio, el presente decreto surtirá su efecto antes de su total tramitación y será habilitante respecto del cargo en el que subroga.
