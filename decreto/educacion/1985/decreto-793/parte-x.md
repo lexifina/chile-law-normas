@@ -1,0 +1,1 @@
+Por Decreto N° 793, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica G-289, de Molina, aprobado por Decreto de Educación N° 8.514, de 1981, que incide en la cláusula sexta relativa al bien raíz.
