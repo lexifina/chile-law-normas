@@ -1,0 +1,1 @@
+Modifícase el numeral 1 de la resolución Nº 4.284, de esta Dirección Nacional de Aduanas, de fecha 30 de septiembre de 2004, en el sentido de que el plazo para convocar al proceso de asignación de contingentes de azúcar, establecidos en el artículo 1º de la ley 19.772, se prorroga hasta el próximo martes 2 de noviembre de 2004.
