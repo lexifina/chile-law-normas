@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.295, de 10 de diciembre de 2003, de esta Subsecretaría, modifícase la letra d) del numeral 2º de la resolución Nº 1.939, de 2003, de esta Subsecretaría, que autorizó a PESQUERA EL GOLFO S.A. para ampliar actividades pesqueras extractivas con la nave "Lonconao", en el sentido de cambiar la frase "con palangre" por "con arrastre de media agua".
