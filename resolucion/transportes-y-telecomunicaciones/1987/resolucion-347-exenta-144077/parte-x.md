@@ -1,0 +1,136 @@
+1°.- La Red Vial Básica de la ciudad de Santiago estará constituida por las vías que se detallan a continuación, las que se agruparán de acuerdo a las siguientes categorías viales:
+AUTOPISTAS:
+- Av. Norte - Sur y sus extensiones por Panamericana Norte y Carretera Pdte. José J. Prieto- Panamericana Sur.
+- Camino a Pudahuel (al poniente del cruce con Av. Pajaritos).
+AUTOVIAS:
+- Av. Presidente Kennedy
+- Av. Santa María, entre A.
+Vespucio y camino Lo Saldes.
+TRONCALES:
+- Anillo Américo Vespucio - Anillo Dorsal (M.A. Matta. Roma - Av. Dorsal - Av. Pedro Donoso - Colombia - H. de la Concepción - Av. Pedro de Valdivia - Av. Marathon -
+Av. Departamental - Av. Suiza - Av. Las Rejas - Sergio Valdovinos Jujuy - Av. Lo Espinoza - Av. Los Suspiros).
+- Av. Apoquindo
+- Av. Carlos Valdovinos
+- Av. Carrascal
+- Av. Domingo Santa María
+- Av. Isabel Riquelme
+- Av. José Joaquín Pérez
+- Av. La Feria
+- Av. Lo Ovalle
+- Av. Las Condes
+- Av. Las Industrias
+- Av. Salvador Gutiérrez
+- Av. Tobalaba
+- Av. Vivaceta
+- Costaneras del Río Mapocho: incluye ejes Borgoño Artesanos - Bellavista - Los Conquistadores; Av. Santa María (entre Av. Vivaceta y camino Lo Saldes y entre Av. Américo Vespucio y Camino el Canal); Balmaceda - Av. Cardenal José María Caro - Av. Tajamar - Nueva Costanera; Costaneras Norte y Sur.
+- Eje Av. P. Aguirre Cerda y su extensión por Exposición.
+- Eje Nueva Carretera Panamericana Sur - Av. Gral. Velásquez - Av. Joaquín Walker Martínez - Av. Apóstol Santiago.
+- Eje Av. Portales - Gran Avenida José Miguel Carrera - San Diego - Bandera - Av. Independencia - Carretera Gral. San Martín.
+- Eje Teatinos - Nataniel Cox
+- Eje Av. Santa Rosa - Mac Iver - Av. Recoleta.
+- Eje San Antonio - San Francisco.
+- Eje Av. Vicuña Mackenna Pío Nono (Purísima) - Dominica
+- Av. Perú - Av. El Salto.
+- Eje Av. Los Leones - Av. José Pedro Alessandri - Av. La Florida - Camilo Henríquez.
+- Eje Av. Vitacura - Tabancura.
+- Eje Av. Eliodoro Yáñez - Av. Cristóbal Colón.
+- Eje Carlos Antúnez - Martín de Zamora.
+- Eje Diagonal Paraguay - Rancagua - Alférez Real - Av. Pocuro - Av. Isabel La Católica.
+- Eje Av. Francisco Bilbao - Curicó - Tarapacá - Vidaurre.
+- Eje Ricardo Santa Cruz - Santa Isabel - Av. Diagonal Oriente - Presidente J. Battle y Ordóñez - Av. José Arrieta.
+- Eje Av. Lo Errázuriz - Av. 5 de Abril - Arica - Blanco Encalada - Av. Matta - Av. Grecia Av. Lo Hermida.
+-Eje Av. Ramón Subercaseaux - Av. Rondizzoni - Ñuble - Av. Carlos Dittborn.
+- Eje Salesianos - Vasconia.
+- Eje Av. Gral. Ramón Freire - Av. Pajaritos.
+- Eje Nueva Imperial - Av. Portales - Agustinas, hasta Av. Norte - Sur.
+- San Pablo desde Av. Norte Sur al poniente.
+- Los Morros.
+- Pintor Cicarelli
+- Rodrigo de Araya
+DE SERVICIOS:
+- Av. Concha y Toro (Puente Alto)
+- Av. Diez de Julio
+- Av. Franklin
+- Av. Irarrázaval, entre Plaza Ñuñoa y Bustamante.
+- Av. Providencia (Av. 11 de Septiembre), entre Av. José Miguel Claro y Av. Tobalaba.
+- Freire (San Bernardo).
+COLECTORAS DISTRIBUIDORAS:
+- Av. Alejandro Flemming
+- Av. América (San Bernardo)
+- Av. 5 de Abril (Maipú)
+- Av. Chesterton
+- Av. Dublé Almeyda
+- Av. Ecuador
+- Av. Einstein
+- Av. El Parrón
+- Av. Gabriela (Puente Alto, La Pintana)
+- Av. Gral. O. Bonilla
+- Av. Gral. Gambino
+- Av. Jorge Hirmas
+- Av. José Domingo Cañas
+- Av. José Miguel Claro
+- Av. José Miguel Infante
+- Av. La Estrella
+- Av. Larraín y su continuación por Av. Irarrázaval hasta Plaza Ñuñoa.
+- Av. Las Tranqueras.
+- Av. Lo Blanco (Camino Lo Blanco)
+- Av. Los Zapadores
+- Av. Luis Pasteur
+- Av. Manquehue
+- Av. Manuel Montt
+- Av. Matucana
+- Av. Padre Hurtado
+- Av. Portugal
+- Av. Príncipe de Gales
+- Av. Ricardo Cumming
+- Av. Hojas Magallanes
+- Av. Salvador
+- Av. San Nicolás
+- Av. Simón Bolívar
+- Av. Tomás Moro
+- Av. Valdivieso
+- Eje Av. Alonso de Córdova Av. Cuarto Centenario.
+- Eje Esperanza - Unión Americana - Abate Molina - Bascuñán Guerrero.
+- Eje Av. Brasil - Almirante Latorre - Av. Club Hípico.
+- Eje Av. Santos Dumont Gamero - Av. Salomón Sack.
+- Eje San Martín - San Ignacio.
+- Eje Amunátegui - Lord Cochrane
+- Eje Lira - Sierra Bella
+- Eje Av. Gral. Bustamante (Ramón Carnicer) - San Eugenio.
+- Eje Av. Colón - San Martín San José (San Bernardo). - Eje Manuel Rodríguez - Av. Trinidad - Av. Trinidad Oriente.
+- Eje Santa Ana - Av. Yungay - Lía Aguirre - Av. Walker Martínez.
+- Eje Av. Antonio Varas - Av. Campos de Deportes.
+- Eje Eduardo Castillo Velasco - Av. Los Orientales.
+- Eje Los Dominicos - Gral. Blanche.
+- Eje Av. Echeñique - Los Aguiluchos.
+- Eje Av. Suecia - Exequiel Fernández
+- Eje Av. Ricardo Lyon - Los Tres Antonios.
+- Eje Av. Lo Espejo Riquelme.
+- Alcalde Pedro Alarcón.
+- Andes, entre Almirante Barroso y Lo Arteaga.
+- Camino del Alba.;
+- Camino San Luis de Macul - Carmen
+- Catedral, entre Av. Norte Sur y Av. Matucana.
+- Compañía, entre Av. Norte Sur y Av. Matucana.
+- Chacabuco
+- Diego de Almagro
+- El Observatorio
+- Eyzaguirre (Puente Alto)
+- Gerónimo de Alderete
+- Hernando de Magallanes
+- Huelén (Pudahuel)
+- Isidora Goyenechea
+- Lo Martínez (La Pintana La Cisterna - San Bernardo).
+- Neptuno (Lo Prado - Cerro Navia)
+- Raúl Labbé
+- Rosas, entre Av. Norte - Sur y Av. Matucana.
+- Samuel Izquierdo
+- San Borja
+- Santa Elena
+- Sazie
+- Teniente Cruz.
+2°.- Asimismo, pertenecen a la Red Vial Básica compartiendo más de una de las funciones definidas en el Decreto Supremo No. 83/85, las siguientes vías:
+- Av. Libertador General Bernardo O'Higgins.
+- Av. Providencia entre Av. Vicuña Mackenna y Av. José Miguel Claro.
+- Eje Av. Vicuña Mackenna Pío Nono, entre Av. Matta y Domínica.
+- Todas las vías del área comprendida por el Río Mapocho - Av. Libertador Gral. Bernardo O'Higgins y Av. Norte- Sur.
