@@ -1,0 +1,1 @@
+Derogáse el decreto alcaldicio Nº 575 de fecha 24.06.1999, que aprobó la "Ordenanza que Regula el Horario de Funcionamiento de los Establecimientos de Expendio de Bebidas Alcohólicas" y sus modificaciones. El horario de funcionamiento de establecimientos que expenden bebidas alcohólicas en la comuna, se regirá por las normas establecidas en la ley Nº 19.925.
