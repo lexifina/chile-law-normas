@@ -1,0 +1,6 @@
+# Decreto 47 de 1979, Ministerio de Transportes y Telecomunicaciones: OTORGA CONCESION DE RADIODIFUSION EN FRECUENCIA MODULADA PARA LA CIUDAD DE CONCEPCION
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=281366&idVersion=1979-05-18>
+- Date: 1979-05-18 (LeyChile (BCN), versión «Única» vigente desde el 18 de mayo de 1979 (1979-05-18); publicada en el Diario Oficial el 18 de mayo de 1979, promulgada el 11 de abril de 1979)
+- Text layer: html
+- Units: full text (no article headings found)
