@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social Ecos", la cual podrá usar indistintamente el nombre de "O.N.G. Ecos", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.017, con fecha 22 de mayo de 2000, otorgado ante el Notario Público de Curicó, don René León.
