@@ -1,0 +1,1 @@
+Artículo décimo.- Queda estrictamente prohibido hacer uso de la zona de parquímetros y en particular del perímetro demarcado para uno o más aparatos, como paradero de taxis, venta de productos, exposiciones o similares y que se ofrezcan desde algún vehículo.

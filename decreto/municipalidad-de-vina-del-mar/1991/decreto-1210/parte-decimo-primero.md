@@ -1,0 +1,1 @@
+Artículo décimo primero.- El precio del estacionamiento será de $ 70.- (setenta pesos), la media hora. Las tarifas por horas serán proporcional al valor de la media hora. Previa autorización municipal, tales tarifas podrán reajustarse semestralmente, según la variación que haya experimentado el Indice de Precios al Consumidor.
