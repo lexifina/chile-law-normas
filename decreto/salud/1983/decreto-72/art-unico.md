@@ -1,0 +1,1 @@
+Artículo único.- Suprímase la letra a) del Nº 4 del artículo 5º del decreto supremo Nº 261, del 16 de Octubre de 1968, del Ministerio de Salud, que establecía el requisito de edad entre los 18 y 28 años para el ingreso a cursos de Auxiliares de Enfermería.
