@@ -1,0 +1,6 @@
+1.- A contar del 1 de enero del año 2000, los minibuses, de 12 o más asientos, incluido el del conductor, para realizar servicios de transporte remunerado de pasajeros, deberán tener una antigüedad inferior a 18 años.
+Para estos efectos, se calculará la antigüedad restando al año en que se realiza el cómputo el año de modelo del vehículo.
+Por modelo o año de modelo del vehículo se entiende el año de su fabricación, anotado en el Registro Nacional de Vehículos Motorizados.
+2.- Las plantas de revisión técnica, a contar de la fecha señalada en el número 1 anterior, sin perjuicio de otorgar el correspondiente certificado de revisión técnica, cuando procediere, deberán dejar constancia en el mismo documento y en forma claramente visible que los vehículos cuya antigüedad sea de 18 años o más no son aptos para realizar transporte público remunerado de pasajeros.
+3.- Los minibuses que realicen locomoción colectiva en la provincia de Santiago y en las comunas de San Bernardo y Puente Alto de las provincias de Maipo y Cordillera, se regirán en materia de antigüedad máxima por la resolución Nº 48 de 1991, de este Ministerio.
+4.- Facúltase a los Secretarios Regionales para fijar en su jurisdicción antigüedad a los minibuses inferior a la establecida en el numeral 1.-, siempre que medie una causa justificada que se explicite en la correspondiente resolución.
