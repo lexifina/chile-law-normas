@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Mutual La Serena", con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de septiembre de 1984, 11 de abril de 1987, 08 de septiembre de 1988 y 03 de febrero de 1989, otorgadas ante los Notarios Públicos de El Loa - Calama don Sergio Yáber Simon, la primera, doña Elena Leyton Carvajal, la segunda y don Luis Eduardo Alvarez Díaz, las restantes.
+3.- La corporación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
