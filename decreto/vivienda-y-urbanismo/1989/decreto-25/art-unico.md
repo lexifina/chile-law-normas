@@ -1,0 +1,2 @@
+Artículo único.- Compleméntase el DS N° 235 (V. y U.), de 1985, en el sentido de agregarle el siguiente artículo 21:
+"Artículo 21.- En los casos que el crédito hipotecario complementario a que se refiere el artículo 4°, no estuviere afecto al mismo sistema de reajuste que el precio del contrato de construcción o adquisición de las viviendas, y como consecuencia de ello se produjere una diferencia en contra de los beneficiarios del correspondiente programa, el Ministerio de Vivienda y Urbanismo o el SERVIU respectivo enterarán esa diferencia a titulo de subsidio.".
