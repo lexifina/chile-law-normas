@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 30.- La Reina, Enero 16 de 1995.-Vistos: La ordenanza sobre cobro de derechos municipales por concesiones, permisos y servicios fijada por Decreto Alcaldicio Nº 18, de 1992, modificada por Decreto Alcaldicio Nº 4, de 1993, la necesidad de actualizar y modificar su texto; los Memorandums de los distintos Departamentos Municipales, el Acuerdo Nº 214, de fecha 17 de Enero de 1995, del Concejo Municipal de la Reina; el Decreto Alcaldicio Nº 797, de fecha 28 de diciembre de 1988, sobre subrogancias; y en uso de las atribuciones que me confieren los artículos 17 y 56, de la Ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades.
+D e c r e t o:
