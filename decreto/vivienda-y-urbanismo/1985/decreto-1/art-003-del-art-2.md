@@ -1,0 +1,1 @@
+ART. 3°.- En todo lo no previsto expresamente en la presente Ordenanza, regirán las normas de la Ley General de Urbanismo y Construcciones, DS 458/MINVU/ 1975, de la Ordenanza General de Construcciones y Urbanización y demás disposiciones atingentes a la materia.

@@ -1,0 +1,2 @@
+ART. 1°.- La presente Ordenanza Local forma parte del Plan Regulador Comunal de Llay-Llay y establece las normas sobre uso de suelo, condiciones de subdivisión predial, de edificación, de urbanización y vialidad en las zonas urbanas definidas en el Plano Regulador Comunal de Llay-Llay, Plano PRC-2, en adelante el Plano, con el cual forma un solo cuerpo legal.
+Este cuerpo normativo complementa la disposición gráfica del plano.
