@@ -1,0 +1,1 @@
+Artículo único: Denominase "Luz María Crespo Ureta de Kerestegian" a la Escuela G N° 314 de la localidad de Las Arañas, comuna de Chépica, provincia de Colchagua, VI Región del Libertador General Bernardo O'Higgins.
