@@ -1,0 +1,1 @@
+3.- Infórmese a la Subsecretaría de Desarrollo Regional y Administrativo del Ministerio del Interior, Intendencia Regional del Maule, Gobernación Provincial de Talca. Publíquese en el Diario Oficial de la República. Transcríbase a las unidades municipales. Archívese.- Silvio Del Río Miño, Alcalde.- Luis E. Ilufi Vásquez, Secretario Municipal
