@@ -1,0 +1,2 @@
+Artículo 2º bis.- El Bienestar podrá financiar con cargo a sus propios recursos, de acuerdo a sus disponibilidades presupuestarias, y contratar seguros de vida para sus afiliados y/o seguros de salud, para solventar los gastos de salud de sus afiliados y/o cargas familiares no cubiertos por los sistemas de salud previsional, sin perjuicio de que los propios beneficiarios puedan concurrir a sufragar dichos seguros.
+Los contratos de seguro respectivos serán suscritos por el Director Nacional del Servicio Nacional de Turismo.
