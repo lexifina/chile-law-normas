@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a don Eduardo Pérez R., para los efectos de su jubilación, tres años ocho meses ventiseis dias que sirvio en la Guardia Nacional durante la guerra contra el Perú i Bolivia, i dos años cuatro meses veintiun dias que ha servido en los ferrocarriles del Estado.
+Concédesele, ademas, el derecho de gozar de los beneficios que acuerda el artículo 3.º de la lei de 22 de diciembre de 1881.
