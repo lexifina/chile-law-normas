@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, y para todos los efectos legales, a doña Angela Aguila Gallardo el tiempo servido como profesora de Economía Doméstica ad honorem (8 horas) en el Liceo Mixto de Aysen, desde el 15 de Marzo de 1955, hasta el 23 de Diciembre de 1957. Los servicios que se reconocen le servirán a la interesada para reliquidar su actual pensión de jubilación.
+El gasto que signifique el cumplimiento de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
