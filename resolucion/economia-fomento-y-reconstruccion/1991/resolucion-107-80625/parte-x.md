@@ -1,0 +1,1 @@
+Apruébase la Reforma de los estatutos de la Cooperativa de Servicios Educacionales Windsor School Limitada, cuya existencia fue autorizada por la resolución ministerial No.1-533, de 1973, de esta Subsecretaría, en los términos de que da testimonio la escritura pública suscrita con fecha 18 de junio de 1991, ante la Notario Público de Valdivia doña Carmen Podlech Michaud.
