@@ -1,0 +1,3 @@
+DENOMINA "AVENIDA RUDECINDO ORTEGA MASON" A LA AVENIDA ESPERANZA DE LA CIUDAD DE TEMUCO
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
