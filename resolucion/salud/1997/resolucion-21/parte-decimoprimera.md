@@ -1,0 +1,1 @@
+Decimoprimera.- Cuando se trate de un ingreso electivo a pensionado, el médico tratante confeccionará un "Programa de Gastos" aproximado, el cual será proporcionado al beneficiario convencional en forma previa a su hospitalización.
