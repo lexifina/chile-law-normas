@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Daimancito", que podrá usar también el nombre de "O.N.G. Daimancito", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 159, con fecha 27 de mayo de 1997, ante el Notario Público de Santiago, don Fernando Opazo Larraín.
