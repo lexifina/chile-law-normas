@@ -1,0 +1,1 @@
+Artículo 14: PROCEDIMIENTO DE PAGO. El pago del servicio se efectuará de acuerdo a la modalidad pactada con el beneficiario, debiendo hacerse efectivo en el plazo indicado en ella, en la Tesorería General de la República o en las instituciones a través de las cuales ésta recaude.
