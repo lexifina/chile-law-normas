@@ -1,0 +1,6 @@
+# Ley 15.579: DECLARA QUE LA EMPRESA DE AGUA POTABLE DE SANTIAGO CONTINUARA ADMINISTRANDO Y EXPLOTANDO EL SERVICIO DE AGUA POTABLE DE "EL CANELO"; CREA EL DEPARTAMENTO DE OBREROS EN LA CAJA DE PREVISION DE LOS EMPLEADOS DE LA EMPRESA DE AGUA POTABLE DE SANTIAGO, LA QUE SE DENOMINARA, EN LO SUCESIVO, CAJA DE PREVISION DE LOS EMPLEADOS Y OBREROS DE LA EMPRESA DE AGUA POTABLE DE SANTIAGO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28215&idVersion=1964-05-30>
+- Date: 1964-05-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de mayo de 1964 (1964-05-30); publicada en el Diario Oficial el 30 de mayo de 1964, promulgada el 19 de mayo de 1964)
+- Text layer: html
+- Units: 6
