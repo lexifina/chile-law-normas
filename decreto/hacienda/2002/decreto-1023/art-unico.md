@@ -1,0 +1,1 @@
+Artículo único: Suprímese en el inciso segundo del artículo primero, del decreto supremo de Hacienda Nº 1.312, de 1999, modificado por el decreto supremo de Hacienda Nº 826, de 2002, las expresiones: "las entidades a las que se aplica el decreto ley Nº 2.763 de 1979," y la coma (,) que le antecede.
