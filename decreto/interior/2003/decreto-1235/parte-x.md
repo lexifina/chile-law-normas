@@ -1,0 +1,1 @@
+Rectifícase el nombre de la beneficiaria de la Pensión otorgada por Gracia, mediante decreto supremo de Interior Nº 596, de 11 de junio de 2003, en el sentido de dejar establecido que la identificación correcta es Beatriz Alejandra Moraga León, RUT. 19.357.671-0, y no Beatriz Alejandra León León, como se consignó en el citado documento.
