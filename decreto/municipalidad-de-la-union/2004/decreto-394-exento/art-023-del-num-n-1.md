@@ -1,0 +1,1 @@
+Artículo 23º: Las rendiciones de cuenta deberán detallarse en un formulario especial otorgado por el municipio, al cual se le deberá adjuntar la documentación original que respalde los gastos efectuados, debidamente ordenados.
