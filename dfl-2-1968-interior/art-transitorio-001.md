@@ -1,0 +1,1 @@
+Artículo 1º.- Mientras se dicten los Reglamentos necesarios para la aplicación del presente Estatuto, se mantendrá vigente, en lo que no se contraponga a sus normas, la reglamentación en actual vigor.

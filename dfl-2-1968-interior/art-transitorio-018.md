@@ -1,0 +1,1 @@
+Artículo 18º.- El personal que se hallaba en retiro a la fecha de vigencia de la ley Nº 12.428, de 1957, continuará afecto al artículo 2º de dicha ley, con excepción de aquél a que se refiere el inciso final de su artículo 1º, que continuará rigiéndose por dicho precepto.

@@ -1,0 +1,1 @@
+Artículo 22º.- Las tres plazas de Oficiales Administrativos VI. Categoría que figuran en el rubro "Empleos Varios" del artículo 1º, serán ocupadas por los funcionarios de Secretaría de Carabineros que actualmente se desempeñan en comisión del servicio en el Ministerio del Interior.
