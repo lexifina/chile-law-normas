@@ -1,0 +1,1 @@
+Artículo único: Determínase que el plan de estudio que aplica la Fundación COANIL en sus establecimientos de educación especial o diferencial, se desarrollará en el Ciclo 1 a través de clases de 33 minutos de duración y en el Ciclo 2 a través de clases de 45 minutos de duración.
