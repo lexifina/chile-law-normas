@@ -1,0 +1,1 @@
+Cuarto: El transporte, tenencia y comercialización de las pieles fuera del territorio de la Provincia de Tierra del Fuego, sólo podrá ser autorizado en forma personal al titular registrado en la Oficina Provincial del Servicio en Tierra del Fuego mediante un certificado expedido por dicha Oficina Provincial.
