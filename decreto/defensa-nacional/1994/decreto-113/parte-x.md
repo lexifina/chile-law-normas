@@ -1,7 +1,7 @@
 Apruébase el siguiente "Reglamento sobre elaboración y publicación de Cartas Aeronáuticas".
 PREAMBULO
 Para que las operaciones aéreas se realicen en un marco de seguridad, es necesario disponer de una fuente completa y autorizada de datos de navegación aérea, y las cartas aeronáuticas son el medio necesario para proporcionar esta información de manera clara, fácil, detallada y coordinada para los fines de los servicios de tránsito aéreo, la planificación de vuelo, el movimiento de las aeronaves en superficie y las distintas fases de la navegación aérea desde el despegue al aterrizaje.
-Considerando que el Consejo de Organización Civil Internacional (OACI) adoptó por primera vez el 16 de Abril de 1948, las normas y métodos recomendados relativos a la publicación de cartas aeronáuticas y las designó como anexo 4 al Convenio de Aviación Civil Internacional, del cual Chile es signatario, nace la necesidad que en el país se regule esta materia, en base al citado documento internacional.
+Considerando que el Consejo de la Organización de Aviación Civil Internacional (OACI) adoptó por primera vez el 16 de Abril de 1948, las normas y métodos recomendados relativos a la publicación de cartas aeronáuticas y las designó como anexo 4 al Convenio de Aviación Civil Internacional, del cual Chile es signatario, nace la necesidad que en el país se regule esta materia, en base al citado documento internacional.
 Debido a la complejidad y especialización que trata el citado anexo, en el transcurso del tiempo se van incorporando una serie de modificaciones concernientes a aspectos generales de abreviaturas, símbolos, definiciones, representaciones, informaciones y formalidades de presentación, como también respecto a conceptos y variables específicas relativos a la elaboración de los diferentes tipos de cartas aeronáuticas.
 Las modificaciones propuestas por la OACI, son analizadas por la Dirección General de Aeronáutica Civil en coordinación con el Servicio Aerofotogramétrico de la Fuerza Aérea de Chile, especialmente cuando se refieren a las cartas para la navegación aérea visual planificada, proyectadas en escala de 1:1.000.000 y 1:500.000 que elabora dicho Servicio.
 El presente reglamento incorpora todas las enmiendas a la normativa internacional vigente adoptada en nuestro medio aeronáutico, y permitirá regular la elaboración, presentación, actualización y distribución de cartas aeronáuticas que se produzcan en Chile, y podrá ser complementado con disposiciones específicas que por su naturaleza puedan ser modificados con frecuencia y serán publicados por la Dirección General de Aeronáutica Civil en los procedimientos de los reglamentos aeronáuticos (DAP).
@@ -10,7 +10,8 @@ Definiciones
 1.1 En el presente Reglamento los términos indicados a continuación relativos a cartas aeronáuticas, tendrán el significado siguiente:
 AERODROMO
 Es toda área delimitada, terrestre o acuática habilitada por la autoridad aeronáutica destinada a la llegada, salida y maniobra de aeronaves en la superficie.
-AERODROMO DE ALTERNATIVA Aeródromo especificado en el plan de vuelo, al cual puede dirigirse una aeronave cuando no sea aconsejable aterrizar en el Aeródromo de aterrizaje previsto.
+AERODROMO DE ALTERNATIVA
+Aeródromo especificado en el plan de vuelo, al cual puede dirigirse una aeronave cuando no sea aconsejable aterrizar en el Aeródromo de aterrizaje previsto.
 Existen tres tipos de aeródromo de alternativa: Post-despegue, en ruta y de destino.
 El aeródromo de partida puede ser también aeródromo de alternativa.
 AEROVIA
