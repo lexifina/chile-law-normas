@@ -1,10 +1,8 @@
 I.- Adjudícase la concesión onerosa directa a la sociedad Nueva Almería S.A., RUT 96.956.300-2, los inmuebles fiscales ubicados en el lugar denominado La Huayca-Matilla, comuna de Pozo Almonte, provincia Iquique, I Región de Tarapacá, inscritos en mayor cabida a Fs. 1.388 vta. Nº 1.365, Registro de Propiedad de 1983, CBR de Pozo Almonte, de una superficie total de 1.668,38 Hás., Plano Nº I-2-5421-CR.
 Deslindes y superficies de cada lote:
 LOTE Nº 18 (Superf. 32,40 Hás.); NORTE, camino público a La Huayca y a Matilla, en 775,00 metros; ESTE, camino vecinal proyectado, en 416,00 metros; SUR, Lote Nº 40, en 775,00 metros; y, OESTE, Lote Nº 17, en 416,00 metros.
-LOTE Nº 19 (Superf. 39,65 Hás.); NORTE, camino público a La Huayca y a Matilla, en 650,00 metros; ESTE, Lote Nº 20, en 610,00 metros; SUR, Lote Nº 43, en 650,00 metros;
-y, OESTE, camino vecinal proyectado, en 610,00 metros.
-LOTE Nº 20 (Superf. 39,65 Hás.); NORTE, camino público a La Huayca y a Matilla, en 650,00 metros; ESTE, Lote Nº 21, en 610,00 metros; SUR, Lote Nº 44, en 650,00 metros;
-y, OESTE, Lote Nº 19, en 610,00 metros.
+LOTE Nº 19 (Superf. 39,65 Hás.); NORTE, camino público a La Huayca y a Matilla, en 650,00 metros; ESTE, Lote Nº 20, en 610,00 metros; SUR, Lote Nº 43, en 650,00 metros; y, OESTE, camino vecinal proyectado, en 610,00 metros.
+LOTE Nº 20 (Superf. 39,65 Hás.); NORTE, camino público a La Huayca y a Matilla, en 650,00 metros; ESTE, Lote Nº 21, en 610,00 metros; SUR, Lote Nº 44, en 650,00 metros; y, OESTE, Lote Nº 19, en 610,00 metros.
 LOTE Nº 21 (Superf. 40,87 Hás.); NORTE, camino público a La Huayca y a Matilla, en 670,00 metros; ESTE, camino vecinal proyectado, en 610,00 metros; SUR, Lote Nº 45, en 670,00 metros; y, OESTE, Lote Nº 20, en 610,00 metros.
 LOTE Nº 22 (Superf. 61,00 Hás.); NORTE, camino público a La Huayca y a Matilla, en 1.000,00 metros; ESTE, Lote Nº 23, en 610,00 metros; SUR, Lote Nº 46, en 1.000,00 metros; y, OESTE, camino vecinal proyectado, en 610,00 metros.
 LOTE Nº 23 (Superf. 61,00 Hás.); NORTE, camino público a La Huayca y a Matilla, en 1.000,00 metros; ESTE, camino vecinal proyectado, en 610,00 metros; SUR, Lote Nº 47, en 1.000,00 metros; y, OESTE, Lote Nº 22, en 610,00 metros.
@@ -21,7 +19,7 @@ LOTE Nº 49 (Superf. 61,00 Hás.); Lote Nº 25, en 1.000,00 metros; ESTE, Lote N
 LOTE Nº 53 (Superf. 48,44 Hás.); NORTE, Lote Nº 42, en 775,00 metros; ESTE, camino vecinal proyectado, en 625,00 metros; SUR, Lote Nº 64, en 775,00 metros; y, OESTE, Lote Nº 52, en 625,00 metros.
 LOTE Nº 57 (Superf. 62,50 Hás.); NORTE, camino vecinal proyectado, en 1.000,00 metros; ESTE, Lote Nº 58, en 625,00 metros; SUR, Lote Nº 68, en 1.000,00 metros; y, OESTE, camino vecinal proyectado, en 625,00 metros.
 LOTE Nº 56 (Superf. 41,88 Hás.); NORTE, camino vecinal proyectado, en 670,00 metros; ESTE, camino vecinal proyectado, en 625,00 metros; SUR, Lote Nº 67, en 670,00 metros; y, OESTE, Lote Nº 55, en 625,00 metros.
-LOTE Nº 54 (Superf. 40,63 Hás.); NORTE, camino vecinal proyectado, en 650,00 metros; ESTE, Lote Nº 55, en 625,00 metros; SUR, Lote Nº 65, en 650,00 metros; y, OESTE, camino vecinal proyectado, en 625,00 metros.
+LOTE Nº 54 (Superf. 40,63 Hás.); NORTE, camino vecinal proyectado, en 650,00 metros; ESTE, Lote Nº 55, en 625,00 metros; SUR, Lote Nº 65, en 650,00 metros; y, OESTE, camino vecinal proyectado, en 625,00 metros. LOTE Nº 55(superf. 40,63 Hás.); Norte, camino vecinal proyectado, en 650,00 metros; Este, lote Nº 56, en 625,00 metros; Sur, lote Nº66, en 650,00 metros; y Oeste: lote Nº54, en 625,00 metros.
 LOTE Nº 58 (Superf. 62,50 Hás.); NORTE, camino vecinal proyectado, en 1.000,00 metros; ESTE, camino vecinal proyectado, en 625,00 metros; SUR, Lote Nº 69, en 1.000,00 metros; y, OESTE, Lote Nº 57, en 625,00 metros.
 LOTE Nº 59 (Superf. 62,50 Hás.); NORTE, camino vecinal proyectado, en 1.000,00 metros; ESTE, Lote Nº 60, en 625,00 metros; SUR, Lote Nº 70, en 1.000,00 metros; y, OESTE, camino vecinal proyectado, en 625,00 metros.
 LOTE Nº 60 (Superf. 62,50 Hás.); NORTE, camino vecinal proyectado, en 1.000,00 metros; ESTE, Lote Nº 61, en 625,00 metros; SUR, Lote Nº 71, en 1.000,00 metros; y, OESTE, Lote Nº 59, en 625,00 metros.
@@ -37,3 +35,5 @@ II.- La concesión se otorga por un plazo de 30 años, contado desde la fecha de
 III.- La renta concesional anual será, para los años 1 al 3, el equivalente en m.n. a UF.340.-, y para los años 4 al 30, el equivalente en m.n. a UF. 1.200, al valor que ella tenga a la fecha de pago efectivo, que se efectuará dentro de los 10 primeros días del mes de enero del respectivo año contractual.
 IV.- La concesionaria se obliga a cumplir con el proyecto que consiste en la incorporación de una nueva área para la producción agrícola de exportación, a través del riego tecnificado, previa renovación de los suelos, que se protocolizará conjuntamente con la escritura de concesión.
 V.- El contrato de concesión deberá suscribirse dentro del plazo de 30 días contado desde la fecha de publicación en el Diario Oficial del extracto del decreto de concesión.
+NOTA: El DTO. 509 EXENTO , Bienes Nacionales, Publicado en el D.O. de fecha 23.08.2003 en su letra a) modifica el presente decreto en el siguiente sentido:
+"Que la superficie total del lote Nº 24 es de 61,00 Hás"
