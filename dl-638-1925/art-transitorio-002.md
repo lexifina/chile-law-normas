@@ -1,0 +1,1 @@
+Art. 2.o Los abogados que actualmente constituyen la defensa fiscal en el Consejo o en provincias, y restantes empleados, seguirán desempeñando sus funciones y podrán optar a los puestos superiores aunque no reunan los requisitos exijidos por esta lei.
