@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Cooperativa de Ahorro y Crédito Oriente Ltda.", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el Instrumento Protocolizado bajo el Nº 1.019, de fecha 31 de agosto de 2001, y la escritura pública de fecha 11 de diciembre de 2001, ambos otorgados ante el Notario Público de Talca, don Juan Bianchi Astaburuaga.
