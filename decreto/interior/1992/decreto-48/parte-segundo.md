@@ -1,1 +1,0 @@
-Segundo: Las funciones de coordinación que por el presente decreto se encomiendan son sin perjuicio de las atribuciones y responsabilidades que corresponden a los Ministros de Estado en el ejercicio de sus respectivas Carteras.
