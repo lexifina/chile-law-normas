@@ -1,0 +1,9 @@
+Artículo único.- Introdúcense las siguientes modificaciones en el Plan General de Uso del Espectro Radioeléctrico, aprobado por Decreto Supremo N° 15, de 1983, del Ministerio de Transportes y Telecomunicaciones:
+1. Reemplázase en el Artículo 4°, sección IV, "Cuadro de Atribución de Bandas de Frecuencias", la atribución de la banda 1710-2290 MHz, por la siguiente:
+"1710 - 2290 MOVIL (71a).
+Fijo (71),(71b),(71c),(73),(74)".
+2. Agrégase al artículo 4°, sección V, "Notas al Cuadro de Atribución de Bandas de Frecuencias", las siguientes notas:
+"71a.- Los servicios móviles deben cumplir las Normas Técnicas que dicte la Subsecretaría de Telecomunicaciones.
+71b.- Los enlaces fijos de las instituciones a que se refiere el artículo 11° de la Ley General de Telecomunicaciones, coordinados con anterioridad a la fecha de publicación del presente Decreto, continuarán en la categoría de servicio primario, de acuerdo a los plazos que se determinen en coordinación con la Subsecretaría de Telecomunicaciones.
+71c.- Los enlaces fijos, distintos de los especificados en la nota (71b), mantendrán la categoría de servicio primario hasta el treinta de Junio de 1996. Con posterioridad a esta fecha, y ante requerimiento de la Subsecretaría de Telecomunicaciones, en caso que el servicio fijo interfiera al servicio móvil, el servicio fijo está obligado a interrumpir sus transmisiones dentro del plazo que ésta fije para tal efecto, el que en ningún caso podrá ser inferior a seis ni superior a dieciocho meses.
+Será responsabilidad del concesionario o permisionario con enlaces fijos autorizados en esta banda, solicitar oportunamente las modificaciones pertinentes para asegurar el funcionamiento de los servicios autorizados. En caso que la referida modificación contemple el reemplazo de frecuencias, la Subsecretaría deberá disponer las correspondientes frecuencias de reemplazo.".
