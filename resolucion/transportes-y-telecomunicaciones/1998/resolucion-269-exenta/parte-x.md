@@ -1,0 +1,1 @@
+Déjese sin efecto la resolución exenta Nº 268/98, publicada en el Diario Oficial de fecha 21 de abril del presente año, en cuanto a la aplicación del estado de alerta ambiental, decretado para los días martes 21 y miércoles 22 de abril del año en curso.
