@@ -1,0 +1,1 @@
+Artículo transitorio.- Libérase del pago de la Contribución de Faros y Balizas y de todo derecho por servicios portuarios a la nave "Tarpoon Silver", que arribó al puerto de San Antonio en el mes de Noviembre de 1973, transportando 15.000 toneladas de trigo donado por el Gobierno de la República Federal Alemana y que fueron desembarcados en dicho puerto.
