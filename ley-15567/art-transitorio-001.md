@@ -1,0 +1,1 @@
+Artículos transitorios {Arts. 1-2} ARTICULO 1.o- El plazo establecido en el artículo 2.o regirá, respecto de la reconstitución de las inscripciones de los registros conservatorios de Florida y Maullín, a contar desde la fecha de la publicación de esta ley.
