@@ -1,0 +1,4 @@
+AUTORIZA A PRIMERA COMPAÑIA DE BOMBEROS ''CDTE. JUVENAL LEYTON'' PARA REALIZAR RIFA
+(Resolución)
+Núm. 156 exenta.- Coyhaique, 4 de julio de 2000.- Vistos: Los antecedentes adjuntos, la solicitud presentada por el Sr. Miguel Soto Martínez, Director de la Primera Compañía de Bomberos de Coyhaique ''Cdte. Juvenal Leyton'', RUT Nº 71.263.700-5; el informe favorable emitido por el Departamento Social de la Intendencia Regional de Aysén, a través del memo Nº 05 de fecha 03.07.2000; y teniendo presente lo dispuesto en la ley Nº19.175, Orgánica Constitucional sobre Gobierno y Administración Regional, artículo 2º, letra P; en el decreto Nº955 de 03.06.74, Interior y sus modificaciones, Reglamento sobre Rifas, Sorteos y Colectas; y lo dispuesto en la resolución Nº 520/96, de la Contraloría General de la República, que fija texto refundido, coordinado y sistematizado de la resolución C.G.R. Nº 55 de 1992,
+R e s u e l v o:
