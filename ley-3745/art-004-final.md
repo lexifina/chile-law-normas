@@ -1,0 +1,1 @@
+Artículo final.- Esta lei empezará a rejir dos meses despues de su publicacion en el Diario Oficial i en dicho tiempo el Presidente de la República dictará los reglamentos necesarios para su aplicacion.
