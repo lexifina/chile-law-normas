@@ -1,0 +1,4 @@
+CREA COMISION JURIDICA DEL COBRE
+Santiago, 9 de Octubre de 1972.- S. E. decretó lo que sigue:
+Núm. 58.- Considerando: que es necesario centralizar en un solo organismo consultivo todos los problemas jurídicos que derivan de los juicios iniciados o que puedan iniciarse en países extranjeros para impugnar o desconocer las disposiciones contenidas en la reforma constitucional que nacionalizó el cobre, a fin de que el criterio y soluciones, que se propongan tengan en cuenta una adecuada coordinación y sea posible en todo momento contar con asesoría legal que permita proporcionar a quienes asuman en el extranjero la defensa de los intereses nacionales, los argumentos y probanzas necesarios para lo cual debe constituirse una comisión asesora del más alto nivel jurídico, debidamente coordinada con los organismos que legalmente deben intervenir en esta clase de materia.
+Decreto:
