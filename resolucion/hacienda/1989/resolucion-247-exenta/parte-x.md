@@ -1,0 +1,1 @@
+Asignase las funciones de Jefe de la División de Fiscalización de la X Dirección Regional Puerto Montt, al Directivo IX grado 10° don Vicente Eduardo Salort Salort, RUT. N° 6.235.321-K, a contar desde el 27 de Febrero de 1989
