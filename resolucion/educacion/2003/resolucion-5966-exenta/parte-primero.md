@@ -1,0 +1,1 @@
+Artículo primero: Integra, a contar de esta fecha, el Consejo de Calificación Cinematográfica don Mariano Samuel Silva Silva (RUT Nº3.011.018-8) en representación de la Asociación Gremial Colegio de Periodistas de Chile, por reemplazo de doña Paula Leticia Aliste Corvalán, por el tiempo que faltare para completar el período de dos años, contado desde el 9 de enero de 2003.
