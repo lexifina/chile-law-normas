@@ -1,0 +1,1 @@
+Art. 31°.- La carga y descarga de provisiones de buques de guerra, de aeronaves y transportes de fuerzas armadas de potencias extranjeras, se harán en conformidad a los reglamentos que dicte la Junta General de Aduanas con aprobación del Presidente de la República, previa consulta al Ministerio de Defensa Nacional.

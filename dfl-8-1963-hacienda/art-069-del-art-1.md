@@ -1,0 +1,1 @@
+Art. 69°.- Las facultades y atribuciones conferidas y los deberes impuestos por esta Ordenanza u otras leyes a los funcionarios del Servicio de Aduanas, que desempeñen determinados cargos, quedan igualmente conferidos e impuestos a quienes los reemplazan.

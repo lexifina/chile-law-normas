@@ -1,0 +1,2 @@
+Tómese razón, regístrese, publíquese y comuníquese.- JORGE ALESSANDRI R.- Luis Mackenna S.- Carlos Martínez S.- Patricio Barros A.- Orlando Sandoval V., Ministro de Agricultura, subrogante de Defensa Nacional, Obras Públicas, Justicia, Tierras y Colonización.- Hugo Gálvez G.- Joaquin Prieto C.- Sótero del Río G.- Luis Escobar C.- Benjamín Cid Q.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- Carlos Reed Valenzuela, Subsecretario de Hacienda.
