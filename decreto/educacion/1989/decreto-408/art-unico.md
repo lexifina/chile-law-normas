@@ -1,0 +1,1 @@
+Artículo único: Renuévase, por un período de tres años la designación de don Manuel Antonio Riveros Izquierdo, como representante del Consejo de Defensa del Estado, ante el Consejo de Monumentos Nacionales.
