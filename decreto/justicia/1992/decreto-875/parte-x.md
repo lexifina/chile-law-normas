@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Children International Chile", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas, de fechas 28 de Septiembre de 1990 y 07 de Octubre de 1991, otorgadas ante los Notarios Públicos de Valparaíso, don Alfonso Díaz Sangüeza y Eduardo Bravo Ubilla, respectivamente.
