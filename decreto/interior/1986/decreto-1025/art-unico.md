@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el Decreto Supremo de Interior 1.030 de 1978, publicado en el Diario Oficial 30.220 de 1978, en el sentido que la Unidad Vecinal del Club Deportivo "Arturo Prat" de la comuna de Castro, X Región es, la Nº 28 y no la que en dicho Decreto se menciona.
