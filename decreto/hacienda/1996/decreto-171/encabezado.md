@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS DEL SERVICIO DE IMPUESTOS INTERNOS
+Núm. 171 exento.- Santiago, 31 de octubre de 1996.- Vistos: La Resolución de Hacienda N° 405, de 6 de julio de 1995, el acta de entrega de fecha 14 de julio de 1995, la Ley de Presupuestos vigente, la Resolución N° 55 de 1992 de la Contraloría General de la República, el D.F.L. N° 799 de 1974 y sus modificaciones posteriores, el N° 7 del Decreto de Interior N° 654 de 1994, el Oficio Ord. N° 1853, de 28 de junio de 1996 del Servicio de Impuestos Internos, y
+Considerando: Que, atendida la naturaleza de las funciones del Servicio de Impuestos Internos, es necesario que algunos de sus vehículos puedan mantenerse en funcionamiento los días sábados, domingos y festivos, como asimismo se les exceptúe de la obligación de llevar el distintivo fiscal,
+D e c r e t o:
