@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 569, de 6 de julio de 1994, del Ministerio del Interior, que autorizó al vehículo placa patente LH.8545-4, de la dotación del Servicio Electoral, para circular los días sábado en la tarde, domingo y festivos y que fuera dado de baja por resolución exenta Nº 417, de 27 de mayo de 2003, de ese Servicio.
