@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-3} Artículo 1.o Los nuevos sueldos correspondientes a los puestos de los ítem 313, 314, 321, 322 y 323 consúltanse solo por nueve meses del presente año, y el correspondiente al ítem 315 solo por los meses de enero, febrero y marzo.
