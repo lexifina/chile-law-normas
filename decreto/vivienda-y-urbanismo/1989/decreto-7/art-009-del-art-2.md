@@ -1,0 +1,2 @@
+ART. 9. Conforman el Area Urbana, los centros urbanos del sistema intercomunal graficados en el Plano P.R.I.- 1, y el resto de los centros urbanos de ambas comunas.
+Los centros urbanos que por sus relaciones se integran en el sistema intercomunal constituyendo sus áreas prioritarias de desarrollo urbano o turístico, corresponden a Colbún, Panimávida y sectores ribereños al Embalse Machicura y al Embalse Colbún, cuyos límites de extensión urbana se grafican en el Plano.

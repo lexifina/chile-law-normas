@@ -1,0 +1,3 @@
+ART. 2. La aplicación del Plan Regulador Intercomunal de los Embalses Colbún - Machicura, se efectuará en las áreas territoriales de las comunas de San Clemente y Colbún y sus disposiciones serán obligatorias en la elaboración de los respectivos instrumentos de planificación urbana de nivel local o comunal.
+Las disposiciones del presente Plan que constituyan alteraciones a las establecidas en los instrumentos de planificación local o comunal existentes, se entenderán automáticamente incorporadas a éstos como modificaciones.
+En las áreas comunales que carezcan de instrumentos de planificación urbana, harán los efectos de tales las disposiciones del presente Plan.
