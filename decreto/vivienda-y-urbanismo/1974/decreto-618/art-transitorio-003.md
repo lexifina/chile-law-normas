@@ -1,0 +1,2 @@
+Artículo 3º.- Los postulantes inscritos conforme a las normas del decreto supremo Nº 553, de 1967, de Vivienda, que no fueren favorecidos con una vivienda hasta 1975, deberán reinscribirse en los registros que establece este Reglamento, para los efectos de optar a la asignación y adquisición de una vivienda de conformidad a sus normas.
+La antigüedad que dichos postulantes tengan en los registros existentes, regidos por el citado decreto supremo Nº 553, les será reconocida mediante un puntaje adicional de 5 puntos por cada año completo de inscripción en tales registros.
