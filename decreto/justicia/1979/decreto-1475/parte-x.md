@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "CHICIER o Comité Nacional Chileno de la Comisión de Integración Eléctrica Regional", con domicilio en la ciudad de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 29 de Junio y 9 de Octubre de 1979, otorgadas ante el notario público de Santiago, don Enrique Morgan Torres.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de, 1974, y sus modificaciones.
