@@ -1,0 +1,2 @@
+1. Exceptúase al vehículo Peugeot 505 año 1993, N° motor 118505, N° chassis 1443-009, Inscripción en el Regístro de Vehículos Motorizados KS 8077-9, de propiedad de la Dirección del Trabajo y de uso exclusivo del señor Director de ese Servicio, de la obligación contenida en el artículo 3° del Decreto Ley N° 799, de 1974, sobre uso de disco distintivo.
+2. Autorízase la circulación del vehículo antes individualizado en los días sábado en la tarde, domingo y festivos, conforme se señala en el artículo 1° del Decreto Ley N° 799, de 1974.
