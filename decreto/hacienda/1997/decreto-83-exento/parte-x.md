@@ -1,5 +1,8 @@
 1.- Confiérese el Patrocinio del Gobierno y declárase Internacional la Exposición Internacional de Soluciones Técnicas para el Medio Ambiente, Expoambienta'97, organizada por la Sociedad Nacional de Agricultura -Federación Gremial- que se llevará a efecto en Santiago, entre los días 30 de septiembre y 4 de octubre de 1997, ambas fechas inclusive.
-2.- Habilítase como Recinto Ferial en Santiago, para el desarrollo de la Exposición a que se refiere este decreto, el denominado Centroriente Fisa, ubicado en Avenida Las Condes Nº 13451, comuna de Las Condes, cuyos deslindes son:
-a) Un lote de terreno de una parte del inmueble denominado Tercera Hijuela Sierra Bella de la Hacienda Las Condes, que deslinda: Al Norte, en cuarenta y siete metros con Avenida Las Condes; Al Sur, en cuarenta y siete metros con resto de la propiedad del señor Magofke; Al Oriente, en setenta y siete coma treinta metros con propiedad del señor Magofke, y al Poniente, en ochenta y ocho coma sesenta metros con propiedad actual de Comercial y Financiera Aconcagua S.A.C.
-b) Propiedad de Avenida Las Condes número trece mil cuatrocientos cincuenta y uno, que deslinda: Al Norte, en ciento treinta y ocho metros con Avenida Las Condes, y en treinta y cuatro coma quince metros con terrenos de la Municipalidad de Las Condes; Al Sur, en ciento sesenta y dos coma sesenta metros en parte con lote dieciséis y en parte con terreno de don Carlos Magofke; Al Oriente, en setenta y siete coma treinta metros con propiedad del señor Magofke, y al Poniente, en ciento uno coma cincuenta metros con Avenida Fernández Concha y en veinte metros con Consultorio Médico de la Municipalidad de Las Condes.
-c) Propiedad de Avenida Las Condes número trece mil cuatrocientos treinta y uno, que deslinda: Al Norte, en treinta y siete coma treinta metros con camino público de Santiago a Las Condes; Al Sur, en treinta y cinco metros con resto de la parcela trece; Al Oriente, treinta y siete coma ochenta metros con el resto de la parcela trece, y al Poniente, en cincuenta metros con camino de entrada a las casas de la antigua Hacienda Las Condes, hoy Avenida Fernández Concha.
+2.- Habilítase como recinto Ferial en Santiago, para el desarrollo de la Feria a que se refiere este Decreto, el denominado Fisa-Maipú, en la comuna de Maipú, cuyos deslindes son:
+Al Norte : en 150 metros con Avenida 5 de Abril.
+Al Sur : en 693,3 metros con Camino a Melipilla.
+Al Oriente : en 607,7 metros con propiedad de General
+Motors de Chile Ltda.
+Al Poniente : en 887,7 metros con propiedad de Industrias
+Pizarreño S.A.
