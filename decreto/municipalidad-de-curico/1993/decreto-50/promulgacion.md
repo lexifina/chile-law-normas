@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región del Amuela, anótese, publíquese en el Diario Oficial de la República, remítase copia a las Direcciones Municipales y archívese.- Eduardo Jara del Río, Alcalde de Curicó.- Carlos Figueroa Vega, Secretario Municipal (S).
