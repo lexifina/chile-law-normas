@@ -5,11 +5,11 @@ El Fondef podrá financiar proyectos de:
 a. Investigación y Desarrollo Científico-
 Tecnológico,
 b. Transferencia de Tecnología,
-c. Infraestructura Científica y Tecnológica, d. Divulgación y Valoración de la Ciencia y la Tecnología y de Mejoramiento de Gestión.
+c. Infraestructura Científica y Tecnológica,
+d. Divulgación y Valoración de la Ciencia y la Tecnología y de Mejoramiento de Gestión.
 e. Proyectos de Formación Científico-Tecnológica y de Gestión Tecnológica.
 f. Anteproyectos de Investigación y Desarrollo.
-g. Otros que incorporen Investigación y/o
-Desarrollo y/o Innovación Tecnológica.
+g. Otros que incorporen Investigación y/o Desarrollo y/o Innovación Tecnológica.
 1.2. BENEFICIARIOS
 Personas jurídicas nacionales sin fines de lucro, quedan incluidas universidades, institutos profesionales, institutos tecnológicos y de investigación y desarrollo, tanto públicos como privados, y otras instituciones, que cumplan los requisitos legales y de las bases concursables, que realicen actividades científico-tecnológicas;
 1.3. PARTICIPACION DE EMPRESAS U OTRAS ENTIDADES
@@ -32,7 +32,7 @@ La selección tomará en cuenta indicadores de índole económico y social, tale
 2. Procedimiento de Selección de los Proyectos de Investigación y Desarrollo, Transferencia de Tecnología e Infraestructura Científico-Tecnológica:
 2.1 Existirá el Comité Directivo Fondef cuya función será asesorar a Conicyt en la ejecución de los recursos que asigna directamente a dicho Fondo la Ley de Presupuestos;
 El Comité tendrá, en especial, las siguientes funciones y atribuciones: i) proponer medidas para la correcta aplicación por el Fondef de las políticas generales y específicas de desarrollo científico y tecnológico que defina Conicyt; ii) emitir opinión sobre las modificaciones que sean necesario introducir a la reglamentación del Fondo, y reglamentar su propio funcionamiento; iii) definir y proponer las bases y reglamentos de los concursos del Fondef; iv) recomendar los criterios y procedimientos de evaluación, selección y supervisión de proyectos, y de evaluación de sus resultados; v) seleccionar y proponer los proyectos que financiará el Fondef, y los montos y condiciones pertinentes; vi) proponer la suscripción de los contratos a que den lugar los proyectos aprobados; vii) recomendar las modificaciones, suspensiones y cancelaciones de proyectos en curso; viii) proponer la designación del Director Ejecutivo del Fondef, y ix) emitir opinión sobre los programas de trabajos y gastos de la Dirección Ejecutiva del Fondef.
-El Comité estará integrado por el Presidente de Conicyt y diez miembros designados según considerando ii del presente decreto. Integrará, con derecho a voz, dicho Comité el Director Ejecutivo de Conicyt y el Director Ejecutivo del Fondef, quien asimismo actuará como secretario y ministro de fe del cuerpo colegiado.
+El Comité estará integrado por el Presidente de CONICYT y once miembros designados según considerando Nº2 del presente decreto. Integrará, con derecho a voz, dicho Comité el Director Ejecutivo de CONICYT y el Director Ejecutivo del FONDEF, quien asimismo actuará como secretario y ministro de fe del cuerpo colegiado".
 2.2 Previo al proceso de selección, los proyectos serán objeto de una evaluación externa científico-tecnológica por dos o más especialistas en la materia de que traten, designados por un Comité de Area;
 2.3 El Comité de Area es un comité técnico de alta calificación, experiencia y reconocimiento en los ámbitos científico y tecnológico y de negocios, que tiene como objetivo contribuir a lograr la misión de Fondef, y estará compuesto por representantes de los sectores académicos y empresarial.
 Las funciones del Comité de Area son: i) Evaluar la elegibilidad de cada proyecto y expresar sus puntos de vista en relación a la elegibilidad; ii) nombrar evaluadores externos para cada proyecto; iii) recibir las evaluaciones y considerándolas, debe emitir un informe científico-tecnológico; iv) participar en el proceso de seguimiento y control, en las visitas a terreno, en las reuniones de Directorio del Proyecto y en la presentación de avances del proyecto; v) Analizar permanentemente la vigencia del proyecto; vi) en el proceso de término, le corresponde plantear sus puntos de vista respecto al cumplimiento de los compromisos, y vii) ayudar a posicionar al Fondef en las comunidades empresariales, académicas y de autoridades que adopten decisiones públicas.
