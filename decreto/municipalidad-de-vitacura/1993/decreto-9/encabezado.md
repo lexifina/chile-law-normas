@@ -1,0 +1,4 @@
+POSTERGA PLAZO DE OTORGAMIENTO DE PERMISOS DE SUBDIVISION, LOTEO O URBANIZACION PREDIAL Y DE CONSTRUCCION
+Núm. 9/1.060.- Vitacura, 30 de Julio de 1993.- Vistos y teniendo presente: El Ord. Alcaldicio N° 9/295 de 05 de Julio de 1993 mediante el cual se solicita la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones al Seremi de Vivienda y Urbanismo para el Sector Jardín del Este; El Ord. N° 2.076 del Secretario Ministerial Metropolitano, de fecha 26 de Julio de 1993, que acoge la solicitud de postergación referida.
+Lo dispuesto en el artículo 117 de la Ley General de Urbanismo y Construcción, y en uso de las facultades que me otorga la Ley N° 18.695 Orgánica Constitucional de Municipalidades cuyo texto refundido fue fijado por D.S. del Ministerio del Interior de fecha 26 de Agosto de 1992.
+Decreto:
