@@ -1,0 +1,11 @@
+1.- Derógase el decreto alcaldicio Sección 1º Nº 76 de fecha 6 de enero de 2005 publicado en el Diario Oficial de 14 de enero de 2005 y en el diario "El Mercurio" de la misma fecha, que fijó el Horario de Funcionamiento para los Establecimientos de Expendio de Bebidas Alcohólicas clasificadas con las letras E) y Ñ) del artículo 3º de la Ley Nº 19.925.
+2.- Fíjase el siguiente Horario de Funcionamiento para los Establecimientos de Bebidas Alcohólicas clasificados con las letras C), D), E), F), G), Ñ) y O) del artículo 3º de la Ley Nº 19.925.
+* Letra C) Restaurants Diurnos o Nocturnos * Letra D) Cabarés o Peñas Folclóricas, * Letra E) Cantinas, Bares, Pubs y Tabernas * Letra F) Establecimientos de Expendio de Cerveza o Sidra de Frutas
+* Letra G) Quintas de Recreo o Servicios al Auto * Letra Ñ) Salones de Té o Cafeterías,
+Ubicados en el área comprendida entre las calles Charles Hamilton, Paul Harris, El Alamein, Chesterton, Av. Apoquindo veredas norte y sur en el tramo comprendido entre las calles Gustavo V y Chesterton, Gustavo V, Estocolmo, Los Militares, Nuestra Señora del Rosario, García Pica, Las Tranqueras, Av. Presidente Kennedy y Av. Las Condes al oriente de calle Charles Hamilton, veredas norte y sur que corresponde a las Unidades Vecinales C-
+11, C-12, C-18, parte de la Unidad Vecinal C-17 y parte de la Unidad Vecinal C-19, sólo podrán funcionar entre las 10:00 horas y las 01:30 horas del día siguiente.
+El horario de funcionamiento se ampliará en una hora más, la madrugada de los días sábado y feriados. La restricción horaria no regirá los días primero de enero y los días de Fiestas Patrias, de conformidad con lo dispuesto en el artículo 21 de la Ley Nº 19.925
+* Letra O) Salones de Baile o Discotecas
+Ubicados en la misma área singularizada precedentemente que corresponde a las Unidades Vecinales C-11, C-12, C-18, parte de la Unidad Vecinal C-17 y parte de la Unidad Vecinal C-19, sólo podrán funcionar entre las 19:00 horas y las 01:30 horas del día siguiente.
+El horario de funcionamiento se ampliará en una hora más la madrugada de los días sábado y feriados. La restricción horaria no regirá los días primero de enero y los días de Fiestas Patrias, de conformidad con lo dispuesto en el artículo 21 de la Ley Nº 19.925
+3.- Publíquese en el Diario Oficial y en un diario de reconocida circulación en la comuna.
