@@ -1,1 +1,1 @@
-Artículo 4°- Mientras se dicta el Reglamento de la Comisión de Tarifas, el Presidente de la República designará a los representantes generales de las empresas y de los consumidores y usuarios a que se refieren las letras a) y b) del artículo 156°.
+Artículo 4.o- Mientras se dicta el Reglamento de la Comisión de Tarifas, el Presidente de la República designará a los representantes generales de las empresas y de los consumidores y usuarios a que se refieren las letras a) y b) del artículo 156.o.

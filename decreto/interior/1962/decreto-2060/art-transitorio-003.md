@@ -1,1 +1,1 @@
-Artículo 3°- Las remuneraciones fijadas en el artículo 156° a los miembros de la Comisión de Tarifas se pagarán a partir del 1° de Enero de 1960, con cargo al Presupuesto de la Nación. Durante el presente año no percibirán remuneraciones.
+Artículo 3.o- Las remuneraciones fijadas en el artículo 156.o a los miembros de la Comisión de Tarifas se pagarán a partir del 1.o de Enero de 1960, con cargo al Presupuesto de la Nación. Durante el presente año no percibirán remuneraciones.
