@@ -1,6 +1,0 @@
-Por resolución N°. 965 de 21 de Agosto de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don RICARDO GUSTAVO MERINO CUEVAS, R.U.T. N°. 5.317.689-5, domiciliado en la ciudad de Valdivia, camino Guacamayo s/n, dirección postal Casilla N°.
-15, Valdivia, iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en la ribera oeste del Río Tornagaleones, Comuna Corral, Provincia de Valdivia, X Región, en un área total de 40.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal N°. 2613 y la Carta del Instituto Hidrográfico de la Armada N°. 623:
-Vértice A Latitud 39° 54' 16,77" S Longitud 73° 21' 27,04" W
-Vértice B Latitud 39° 54' 16,77" S Longitud 73° 21' 18,59" W
-Vértice C Latitud 39° 54' 10,32" S Longitud 73° 21' 18,59" W
-Vértice D Latitud 39° 54' 10,32" S Longitud 73° 21' 27,04" W La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
