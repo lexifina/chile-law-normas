@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se prohibe, bajo las penas señaladas en los párrafos 2 i 3 del título IV, libro II del Código Penal, la fabricacion, venta o circulacion de objetos cuya forma se asemeje a estampillas, bonos, billetes o cualesquiera otros valores fiduciarios, de manera que sea fácil su aceptacion en lugar de los verdaderos.
