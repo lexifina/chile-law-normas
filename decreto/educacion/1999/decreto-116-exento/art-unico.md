@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar del 20 de julio de 1999, por el período legal de tres años, la designación de la arquitecto señora María Loreto Torres Alcoholado, como representante del Ministerio de Vivienda y Urbanismo, ante el Consejo de Monumentos Nacionales.
