@@ -1,0 +1,1 @@
+1.- Desígnase a don Jorge Antonio Gamboa Ríos, RUT 7.954.819-7, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías con jurisdicción en todas las comunas de la III Región.
