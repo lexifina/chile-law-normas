@@ -1,0 +1,2 @@
+1.- Declárase oficial la XXIV Feria Internacional de Santiago y Exposición Agrícola, Forestal y Ganadera, organizada por la Sociedad Nacional de Agricultura a efectuarse en el recinto del Parque Cerrillos, Santiago, entre los días 29 de Octubre y 09 de Noviembre de 1986, ambas fechas inclusive.
+2.- La Exposición y Feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales establecidos en la Ley N° 11.534.
