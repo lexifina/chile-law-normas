@@ -1,0 +1,1 @@
+1.- Desígnase miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del señor Ministro de Minería, a don Eric Goles Chacc (RUT Nº6.097.186-2), por un período de tres años, a contar del 22 de agosto de 2000.
