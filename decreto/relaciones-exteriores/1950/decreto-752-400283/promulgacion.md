@@ -1,0 +1,2 @@
+EN FE DE LO CUAL, los abajo firmantes, después de haber depositado sus respectivos plenos poderes, firman el presente Convenio.
+HECHO en Ginebra, el 12 de Agosto de 1949, en idiomas francés e inglés, debiendo quedar depositado el original en los archivos de la Confederación suiza. El Consejo federal suizo transmitirá una copia certificada conforme del Convenio, a cada uno de los Estados signatarios, así como a los Estados que se adhieren al mismo.
