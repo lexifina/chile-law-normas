@@ -1,0 +1,2 @@
+Artículo 6º.- Las áreas y las especialidades dentro de ellas en que se podrán inscribir los laboratorios serán determinadas mediante resoluciones del Ministro de Vivienda y Urbanismo.
+En las resoluciones a que se refiere el inciso anterior se determinarán los ensayos mínimos que deberán efectuar los laboratorios inscritos en el Registro en las distintas áreas y especialidades, su normativa y procedimientos de ensayo.

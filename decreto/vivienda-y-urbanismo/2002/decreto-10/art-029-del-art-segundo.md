@@ -1,0 +1,1 @@
+Artículo 29.- Las sanciones serán aplicadas por la Ditec y notificadas por escrito al laboratorio afectado, remitiéndose copia de la misma a los Serviu, a las Seremi y a las Municipalidades de todo el país. El plazo de las sanciones de suspensión se contará a partir del quinto día siguiente al de su notificación.

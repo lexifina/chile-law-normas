@@ -1,0 +1,1 @@
+Artículo 11.- El laboratorio será inscrito en el Registro si cumple con todos los requisitos y condiciones exigidos por el presente Reglamento y siempre que cuente con la acreditación a que se refiere el Título III del presente Reglamento.
