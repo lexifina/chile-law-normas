@@ -1,3 +1,0 @@
-Por decreto exento Nº 21 de fecha 9 de enero de 2003 del Ministerio de Educación, se rectificó el decreto exento de Educación Nº 1.109 del 11 de noviembre de 2002 correspondiente al Centro de Formación Técnica Santo Tomás, que modifica la aprobación de la carrera Técnico en Enfermería de Nivel Superior para impartir un Programa Especial en la Sede Nº 19 de Puerto Montt, en el sentido que se indica:
-a) Dice: Decreto exento de Educación Nº 466 de 21 de abril de 1997 Debe Decir: Decreto exento de Educación Nº 409 del 16 de abril de 1997
-b) Dice: Carrera: Técnico en Enfermería de Nivel Superior Debe Decir: Carrera: Técnico en Enfermería.
