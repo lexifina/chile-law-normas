@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse la Convención para Combatir el Cohecho a Funcionarios Públicos Extranjeros en Transacciones Comerciales Internacionales y su Anexo, adoptados el 17 de diciembre de 1997; cúmplanse y llévense a efecto como ley y publíquese copia autorizada de sus textos en el Diario Oficial.
