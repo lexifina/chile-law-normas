@@ -1,1 +1,0 @@
-Por resolución exenta No. 692 de fecha 24 de marzo de 1988, del Subsecretario de Educación Pública, se aprobaron las adecuaciones introducidas a la carrera de Análisis en Sistemas Micrográficos del Centro de Formación Técnica CECAM de Santiago, para aplicarse a contar del año 1988.
