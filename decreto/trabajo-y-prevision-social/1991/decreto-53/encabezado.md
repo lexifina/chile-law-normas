@@ -1,0 +1,7 @@
+CONTRATO ADSCRITO DE D. FERNANDO SUAREZ FERNANDEZ EN CARGO QUE SEÑALA
+Núm. 53.- Santiago, 11 de Junio de 1991.- Vistos: Ley N° 18.575, artículo 2° transitorio, art. 7° de la Ley N° 18.834, y art. 2° transitorio, inciso primero de la Ley N° 18.972, Resolución N° 056, de 30 de abril de 1991, del Servicio Nacional de Capacitación y Empleo; Oficio Circular N° 23/23 de 1991, del Ministerio de Hacienda.
+Considerando:
+Que, el Servicio Nacional de Capacitación y Empleo, mediante Resolución N° 056 de 1991, tramitada por la Contraloría General de la República, aceptó la renuncia no voluntaria presentada por don Fernando Suárez Fernández, al cargo de Directivo, Director Regional IX Región, sede Temuco, Grado 5° de la E.U.S., de ese Servicio, a contar desde el 2 de mayo de 1991, optando por continuar desempeñándose en un cargo adscrito del mismo grado.
+Que, ha cesado la facultad concedida al Presidente de la República, en la Ley N° 18.972, para crear cargos adscritos en extinción, en las plantas de directivos de los Servicios, en razón de haber transcurrido el plazo máximo establecido por el artículo 61 de la Constitución Política del Estado, para el ejercicio de esta facultad.
+Que, de conformidad a la legislación vigente y a las instrucciones impartidas por el Ministerio de Hacienda, en su Oficio Circular N° 23/23 de 29 de mayo del presente año, se debe cursar un contrato adscrito.
+Decreto:
