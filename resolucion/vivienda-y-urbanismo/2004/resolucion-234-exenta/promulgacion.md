@@ -1,0 +1,1 @@
+Anótese, comuníquse, publíquese en el Diario Oficial y un periódico de circulación nacional o regional ,y archívese.- Héctor Ramírez Figueroa, Secretario Regional Ministerial de Vivienda y Urbanismo IX Región.
