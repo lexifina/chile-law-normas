@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por don Julio Bañados Espinosa se concede a su viuda e hijas una pension de dos mil cuatrocientos pesos anuales, de la que gozarán con arreglo a la lei de montepío militar.
