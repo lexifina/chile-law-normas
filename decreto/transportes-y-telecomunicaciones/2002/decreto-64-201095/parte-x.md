@@ -1,0 +1,1 @@
+Nómbrase, a contar del 1 de julio de 2002, a don Guillermo Díaz Silva, RUT: 9.212.316-2, en el cargo de Subsecretario de Transportes, quien por razones impostergables de buen servicio asumirá sus funciones sin esperar la total tramitación del presente decreto.
