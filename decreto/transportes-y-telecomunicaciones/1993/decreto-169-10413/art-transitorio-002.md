@@ -1,0 +1,1 @@
+Artículo 2°: Durante el resto del presente año calendario 1993, los navieros o empresas navieras autorizadas, podrán hacer uso de tres fletamentos adicionales de naves extranjeras. Esto es, sin perjuicio de los fletamentos considerados en el Decreto Supremo 141 del año 1984, objeto de reemplazo.
