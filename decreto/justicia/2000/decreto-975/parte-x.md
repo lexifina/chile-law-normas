@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación de Desarrollo Campesino'', que podrá usar también la sigla ''Fundecam'', con domicilio en la provincia de Temuco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 25 de agosto de 1999 y 8 de junio y 28 de agosto de 2000, otorgadas en las Notarías Públicas de Temuco, de don Carlos Ramdohr Janssen, la primera y la tercera, y de don Humberto Toro Martínez-Conde, la segunda.
