@@ -1,0 +1,2 @@
+1.-Declárase Oficial la XXX Feria Internacional de Santiago, organizada por la Sociedad Nacional de Agricultura - Federación Gremial, a efectuarse en el recinto del Parque Cerrillos, Santiago, entre los días 28 de Octubre y 08 de Noviembre de 1992, ambas fechas inclusive.
+2.- La Exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales establecidos en la Ley No. 11.534.
