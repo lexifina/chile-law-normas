@@ -1,0 +1,3 @@
+Declárase que la sucursal chilena de "The Hongkong and Shanghai Banking Corporation" ha cumplido con la obligación de poner en conocimiento de esta Superintendencia el cambio de nombre de su casa matriz, la que en adelante se denominará: "The Hongkong and Shanghai Banking Corporation Limited".
+Lo anterior consta del documento protocolizado en la Notaría de Santiago de don Víctor Manuel Correa Valenzuela el 29 de noviembre de 1989.
+En conformidad al artículo 29 de la Ley General de Bancos, esta Resolución y el extracto de la modificación deben publicarse en el Diario Oficial e inscribirse en el Registro de Comercio dentro del plazo de sesenta días contado desde esta fecha.-
