@@ -1,0 +1,1 @@
+Artículo transitorio.- Mientras se constituya y organiza la secretaría ejecutiva de la Comisión Mixta de Graduados, hará las veces de tal la actual Dirección de la Escuela de Graduados de la Universidad de Chile.
