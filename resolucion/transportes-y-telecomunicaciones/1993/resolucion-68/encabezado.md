@@ -1,0 +1,2 @@
+PROHIBE TRANSITO DE CAMIONES POR VIA QUE SE INDICA Núm. 68 exenta.- Concepción, 23 de Julio de 1993.- Visto: El Artículo 118, de la Ley N° 18.290, la Resolución N° 59/1985, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, el Ord. N° 1.158 de fecha 1° de Junio de 1993, del Sr. Alcalde de la I. Municipalidad de Concepción , el Oficio N° 1.274 de fecha 13 de Julio de 1993, de la Prefectura de Carabineros de Concepción:
+Resuelvo:
