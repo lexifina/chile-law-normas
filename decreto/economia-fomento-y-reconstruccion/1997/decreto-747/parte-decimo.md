@@ -1,1 +1,1 @@
-Artículo décimo.- El área afecta a servidumbre, del predio señalado en el artículo cuarto de este decreto, de acuerdo a lo señalado en el artículo décimo, será de 1890 metros cuadrados, según lo indicado en el plano general indicado en el artículo tercero, de este decreto, el cual es expresamente aprobado.
+Artículo décimo.- El área afecta a servidumbre, del predio señalado en el artículo sexto de este decreto, será de 1890 metros cuadrados, según lo indicado en el plano general indicado en el artículo tercero, de este decreto, el cual es expresamente aprobado.
