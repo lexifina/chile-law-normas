@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase, publíquese en el Diario Oficial y dése cuenta a la Dirección de Administración y Finanzas, Departamento de Rentas y Patentes, Tesorería Municipal, Departamento de Finanzas, Sección Contabilidad, Dirección de Control, Secretaría Municipal.- Jaime Amar Amar, Alcalde.- Ema García Iturrieta, Secretario Municipal (S).
