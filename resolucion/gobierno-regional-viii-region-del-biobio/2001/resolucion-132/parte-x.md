@@ -1,0 +1,3 @@
+1.- Apruébase el "Plan Regulador Comunal de Cobquecura, Provincia de Ñuble", de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad Sanitaria, Ordenanza Local y Plano PRC-01 elaborado a escala 1:10.000 por la I. Municipalidad de Cobquecura, documentos que por la presente resolución se aprueban.
+2.- Publíquese la presente resolución y la Ordenanza Local en el Diario Oficial de la República y un extracto de ambos en el diario de mayor circulación de la comuna, en el Diario Oficial de la República y un extracto de la misma en algún diario de mayor circulación de la comuna.
+3.- Archívese el Plano PRC-01, denominado "Plan Comunal de Cobquecura", en el Conservador de Bienes Raíces respectivo.
