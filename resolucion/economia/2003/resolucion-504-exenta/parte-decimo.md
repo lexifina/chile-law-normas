@@ -1,0 +1,2 @@
+Décimo.- El cobro adicional por "Falsa Activación" establecido en las tablas tarifarias del artículo 4º es un valor fijo. Este podrá aplicarse cada vez que un usuario solicite el servicio, se presente el certificador y el usuario modifique el horario de recalada o desembarque o lo retarde en tiempos iguales o superiores a sesenta minutos.
+Sin perjuicio de lo antes expuesto, el Usuario podrá desactivar el servicio de certificación informándolo a la Entidad hasta 15 minutos antes de la hora de inicio del desembarque activado.
