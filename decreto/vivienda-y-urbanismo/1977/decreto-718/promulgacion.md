@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Edmundo Ruiz Undurraga, Ministro de Vivienda y Urbanismo.- Mario Mac Kay Jaraquemada, General Inspector de Carabineros, Ministro de Agricultura.
+Lo que comunico a US. para su conocimiento.- Dios guarde a US.- Arthur Clark Flores, Comandante de Grupo (I), Subsecretario de Vivienda y Urbanismo.
