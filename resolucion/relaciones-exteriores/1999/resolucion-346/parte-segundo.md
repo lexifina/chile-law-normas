@@ -1,0 +1,1 @@
+Artículo segundo: La presente delegación para suscribir que se confiere al señor Arancibia Urrutia, deja sin efecto la delegación efectuada a la señorita María Soledad Cabello Moscoso, dispuesta por resolución Nº 122, de 1995.
