@@ -1,0 +1,1 @@
+Nómbrase, a contar del 29 de Diciembre de 1989, Alcalde titular de la Municipalidad de O'Higgins, Provincia Capitán Prat, Undécima Región Aysén, grado 7 de la Escala Municipal, al Sr. José Claudio Fica Gómez, cédula nacional de identidad número 6.308.068-3.
