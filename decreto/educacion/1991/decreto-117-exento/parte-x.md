@@ -1,0 +1,1 @@
+Por decreto exento No. 117, de fecha 10 de junio de 1991 del Ministerio de Educación, se insertó en la resolución exenta No. 1.560 de 1988 del Centro de Formación Técnica Centro de Estudios Agrícolas CEA, las adecuaciones introducidas a la carrera de Administración Agrícola mención Ganadería y Fruticultura.
