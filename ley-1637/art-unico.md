@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por el paisano don Clemente Olivares, que guió al Ejército chileno al interior del Perú, se eleva a sesenta pesos mensuales la pension de que actualmente disfruta.
