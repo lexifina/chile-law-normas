@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de la República de Chile decide dar el más estricto y fiel cumplimiento a la resolución Nº 1.171, de 5 de junio de 1998, del Consejo de Seguridad de la Organización de las Naciones Unidas, que prohíbe la venta y el suministro de armamentos y material conexo a las fuerzas no gubernamentales en Sierra Leona.
