@@ -1,0 +1,1 @@
+Artículo Transitorio.- Los beneficios de la jubilación y del desahucio de los funcionarios que se acogieron a jubilación entre el 11 de Diciembre de 1963 y el 21 de Abril de 1965 y a quienes les sean aplicables las disposiciones de la ley y del presente reglamento, deberán ser reliquidados por la respectiva Institución de Previsión.
