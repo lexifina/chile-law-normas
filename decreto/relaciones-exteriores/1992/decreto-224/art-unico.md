@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo entre el Gobierno de la República de Chile y la Comisión Económica para América Latina y El Caribe (CEPAL), sobre la Celebración del Vigesimocuarto Período de Sesiones de dicho Organismo Internacional entre los días 8 al 15 de abril de 1992, suscrito en Santiago el 16 de enero del mismo año.
