@@ -1,0 +1,1 @@
+Artículo octavo transitorio.- Las personas que se vean afectadas por alguna incompatibilidad establecida en el artículo 11, deberán optar en el término de 60 días por uno de los cargos incompatibles. Si así no lo hicieren, cesarán de pleno derecho en todos los cargos incompatibles.
