@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA Y NOMBRA DIRECTOR DE LA DIRECCION DE APROVISIONAMIENTO DEL ESTADO A DON TOMAS CAMPERO FERNANDEZ
+Núm. 677.- Santiago, 23 de agosto de 2002.- Vistos: Lo dispuesto en el artículo 8º del decreto con fuerza de ley Nº 404, de 1978, que fija el texto refundido, coordinado y sistematizado del DFL 353, de 1960, Ley Orgánica de la Dirección de Aprovisionamiento del Estado, de 1980; los artículos 4º, 7º letra c), 14 inciso segundo y 141 de la ley Nº 18.834, que aprueba el estatuto administrativo; el decreto supremo de Hacienda Nº 1.268 de 1998; los artículos 24 y 32 Nº 12, de la Constitución Política de la República de Chile; y la resolución Nº 520, de la Contraloría General de la República, de 1996, dicto el siguiente:
+D e c r e t o:
