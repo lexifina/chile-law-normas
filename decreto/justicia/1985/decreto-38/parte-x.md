@@ -1,0 +1,1 @@
+Renuévase a contar desde el 14 de Enero de 1985, por un periodo de tres (3) años, el nombramiento como miembro del Consejo de Estado del General del Aire don Carlos Guerraty Villalobos, como ex Comandante en Jefe de la Fuerza Aérea de Chile, designado por decreto supremo de Justicia N° 53, de 14 de Enero de 1982.
