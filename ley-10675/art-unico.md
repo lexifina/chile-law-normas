@@ -1,0 +1,2 @@
+Artículo único. Reconócese al Coronel en retiro don Aníbal González González el tiempo que ha servido y que siga sirviendo, como Director ad honores del Hospital Militar del General don Luis F. Brieba Arán, para los efectos de tener derecho a computarlo para quinquenio y reliquidar su pensión de retiro.
+El mayor gasto que significa esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
