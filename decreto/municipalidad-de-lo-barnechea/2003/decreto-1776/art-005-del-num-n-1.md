@@ -1,0 +1,2 @@
+Artículo 5º: Corresponderá también a la Secretaría Comunal de Planificación, Secplan, remitir oportunamente a la Subsecretaría de Desarrollo Regional los antecedentes requeridos para la formación del Registro Central a cargo de esa Subsecretaría, de las personas jurídicas que reciben fondos de la Municipalidad de Lo Barnechea o que efectúen donaciones a ésta.
+Una vez formado el Registro Comunal, se deberán remitir a la Subdere, las nuevas incorporaciones, dentro de los diez días siguientes al acto de registro.
