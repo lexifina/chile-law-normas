@@ -1,0 +1,1 @@
+Quinto: Cancelarán la tarifa establecida, todos los vehículos, motorizados o no, que ocupen alguno de los lugares ubicados en el sector afecto al Sistema, durante las horas de su funcionamiento. Si el vehículo fuere de una longitud mayor que el espacio considerado y demarcado para una unidad, cancelará por cuantos espacios ocupe simultáneamente, sea la ocupación total o parcial.

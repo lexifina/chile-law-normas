@@ -1,0 +1,1 @@
+Décimo Tercero: Las infracciones a las disposiciones de la presente Ordenanza serán notificadas por Carabineros de Chile e Inspectores Municipales, conforme a lo dispuesto en el artículo 4º de la ley 18.290 de Tránsito.
