@@ -1,0 +1,4 @@
+NOMBRA COMO FISCAL A DON GUILLERMO LAURENT RONDA Núm. 38.- Santiago, 30 de Julio de 1993.- Vistos: Los antecedentes adjuntos, lo dispuesto en los artículos 21, inciso quinto, letra e), 22, letras a) y e), y 24 de la Ley N° 18.989 y 14 de la Ley N° 18.834, y Considerando:
+Que por la Resolución N° 35, de 1993, de esta dirección ejecutiva, se tuvo por aceptada la renuncia al cargo de Fiscal de esta Agencia, presentada por don Francisco Javier Fernández Fredes, quedando, por tanto, vacante este cargo;
+Que por la Resolución N° 36, de 1993, de esta dirección ejecutiva, se tuvo por aceptada la renuncia al cargo de Jefe del Departamento de Sectores de este servicio, presentada por don Guillermo Laurent Ronda, y Que el Consejo de esta Agencia, en su septuagésima sesión ordinaria, celebrada con fecha 26 de Julio de 1993, ha acordado nombrar a don Guillermo Laurent Ronda en la calidad y condiciones que se determinan a continuación,
+Resuelvo:
