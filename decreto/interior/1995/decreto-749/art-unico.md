@@ -1,0 +1,2 @@
+Artículo único: Elimínase del inciso primero del artículo 2° del Decreto Supremo N° 296 de 1995, del Ministerio del Interior, la frase que sigue al punto seguido, la que se reemplaza por la siguiente:
+"Dichos valores se pagarán en moneda nacional conforme al tipo de cambio establecido para el dólar norteamericano, que publique el Banco Central de Chile de acuerdo con el inciso segundo del artículo 44 de la Ley N° 18.840, para el penúltimo día hábil del mes calendario inmediatamente anterior a aquel en que se devenguen las referidas tasas o derechos."
