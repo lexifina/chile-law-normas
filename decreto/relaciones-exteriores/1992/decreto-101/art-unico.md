@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio sobre Prevención del Uso Indebido y Represión del Tráfico ilícito de Estupefacientes y Sustancias Sicotrópicas, suscrito en Santiago el 14 de Septiembre de 1990, entre los Gobiernos de la República de Chile y la República del Paraguay.
