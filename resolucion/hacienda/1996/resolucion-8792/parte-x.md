@@ -1,0 +1,1 @@
+Fíjase el período de funcionamiento del Paso Pehuenche (35° 58' ; 70° 23' W) dependiente de la jurisdicción de la Dirección Regional de Aduanas de Talcahuano, desde el 7 de diciembre de 1996 al 31 de mayo de 1997.
