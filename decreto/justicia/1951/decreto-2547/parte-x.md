@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la fundación denominada "Fundación Adolfo Ibáñez" con domicilio en la ciudad de Valparaíso.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que da testimonio la escritura pública otorgada ante el notario del departamento de Valparaíso don Jorge Alemparte, con fecha ocho de Enero de mil novecientos cincuenta y uno.
