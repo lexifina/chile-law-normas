@@ -1,0 +1,1 @@
+Artículo segundo.- Con la finalidad que oportunamente puedan cumplirse trabajos para instalaciones de agua potable y alcantarillado en localidades no comprendidas en el decreto supremo de Interior No. 447, de 1978, aludido, determínase para el presente decreto trámite extraordinario de urgencia.
