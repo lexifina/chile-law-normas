@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, y para todos los efectos legales, en la hoja de servicios de doña Rosa Artigas Soriano los dos años, tres meses y trece días que sirvió ad-honores las funciones de Oficial de Secretaría del Quinto Juzgado del Crimen de Santiago, desde el 1.o de Enero de 1936 hasta el 13 de Abril de 1939.
+El gasto que demande esta ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
