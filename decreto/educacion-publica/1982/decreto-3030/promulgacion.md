@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Alvaro Arriagada Norambuena, Ministro de Educación Pública.- Rolf Lüders Schwarzenberg, Ministro de Hacienda.
+Lo que transcribo a usted para su conocimiento. Saluda a usted.- Juan Enrique Froemel Andrade, Capitán de Corbeta, Subsecretario de Educación Pública.
