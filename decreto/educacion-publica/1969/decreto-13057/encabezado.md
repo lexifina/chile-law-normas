@@ -1,0 +1,3 @@
+MATERIAS QUE SERAN SUSCRITAS POR LAS AUTORIDADES QUE SE INDICAN CON LA FORMULA "POR ORDEN DEL PRESIDENTE"
+Núm. 13.057.- Santiago, 9 de Diciembre de 1969.- Vistos: Lo dispuesto en la ley Nº 16.436, de 1966; en el artículo 65º de la ley Nº 16.840, de 1968, y las atribuciones que me confieren los artículos 60º, 71º, 72º Nº 2 de la Constitución Política del Estado, y considerando la necesidad de hacer más expedito el despacho de la documentación correspondiente al Ministerio de Educación Pública y a los servicios de su dependencia, mediante nuevas delegaciones de la firma o redistribución de las materias que actualmente corresponden a las distintas autoridades o jefaturas dependientes de esa Secretaría de Estado, vengo en dictar el siguiente
+Decreto:
