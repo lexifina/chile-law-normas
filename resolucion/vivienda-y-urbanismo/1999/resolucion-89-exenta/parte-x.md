@@ -349,6 +349,7 @@ Yumbel 16
 Yungay 18
 Zapallar 50
 d) Presentación del proyecto de mejoramiento o seguridad, con su presupuesto respectivo y el plano de conjunto del condominio en el que se señalen claramente sus límites y la ubicación de las obras que se están postulando. Todos estos antecedentes deben estar visados por el Serviu respectivo.
+En casos especiales en que se requieran proyectos destinados a resolver problemas que pongan en riesgo la vida o la seguridad de los habitantes del condominio, se podrá incluir en el valor de la obra de mejoramiento del condominio el estudio técnico respectivo. Dicho estudio deberá ser debidamente valorizado, especificado y aprobado por el Servicio respectivo y su costo se cancelará con cargo a la obra.
 e) Documento que acredite que a lo menos el 80% de los copropietarios se encuentran al día en el pago de los gastos comunes.
 f) Documento que acredite que a lo menos el 80% de los copropietarios se encuentran al día en el pago de sus dividendos hipotecarios, entendiéndose para estos efectos que están al día cuando no tengan más de 3 dividendos impagos.
 El Director del Serviu podrá, mediante resolución fundada, eximir a determinados condominios para la postulación al llamado correspondiente, del cumplimiento del requisito exigido en el inciso anterior, cuando se acredite que se encuentran en alguna de las siguientes situaciones:
@@ -394,13 +395,13 @@ Si algún Municipio aporta más del mínimo que le corresponde conforme a la let
 7.4. Valor de los proyectos Este parámetro se valorará en forma inversa a su costo total, es decir, a menor costo, mayor puntaje.
 Los costos de los proyectos no podrán ser inferiores a 50 U.F. ni superiores a 5.000 U.F.
 El puntaje de este parámetro se calculará en forma lineal, obteniendo 0 punto el proyecto de 5.000 U.F. y 9 puntos, el proyecto de 50 U.F.
-7.5. Valor unitario del proyecto Se valorará calculando el valor del proyecto en relación al número de beneficiarios. Esto significa que mientras menor sea el índice costo/número de viviendas, mayor puntaje se otorgará. Este índice fluctuará entre valores de hasta 0,1 U.F./vivienda y valores de 15 U.F./vivienda y se calculará en forma lineal, como sigue:
+7.5. Valor unitario del proyecto Se valorará calculando el valor del proyecto en relación al número de beneficiarios. Esto significa que mientras menor sea el índice costo/número de viviendas, mayor puntaje se otorgará. Este índice fluctuará entre valores de hasta 0,1 U.F./vivienda y valores de 15 U.F./vivienda y se calculará en forma lineal, como
+sigue:
 Hasta 0,1 U.F./vivienda = 27 Puntos.
 15 U.F./vivienda = 0 Punto.
 7.6. Antigüedad de la postulación
 Aquellos proyectos que no resulten seleccionados, podrán repostular en el llamado siguiente, obteniendo 10 puntos por cada vez que se presenten.
-7.7. Cumplimiento del pago de la deuda de la vivienda
-El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
+7.7. Cumplimiento del pago de la deuda de la vivienda El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
 100% de deudores al día en su deuda: 15% incremento
 puntaje.
 80% de deudores al día en su deuda : 0% incremento
