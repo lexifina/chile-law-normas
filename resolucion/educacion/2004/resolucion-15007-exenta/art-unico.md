@@ -1,0 +1,19 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de "Lazo de Dama" y de "Caballero", según corresponde, a los destacados docentes que se indican a continuación, por su contribución a la educación chilena y por su enaltecimiento de la función docente:
+- Vilma Tapia Pizarro Lazo de Dama
+- Eliana del Carmen Enríquez Alfaro Lazo de Dama
+- Berenice Flores Olguín Lazo de Dama
+- Blanca Bernardita Gómez Zenteno Lazo de Dama
+- María Angélica Pino Hernández Lazo de Dama
+- Miryam López Melgarejo Lazo de Dama
+- Mariana Llovet Fernández Lazo de Dama
+- Elba Magali Núñez Prieto Lazo de Dama
+- Jaime Gabriel Ceballos Sanquea Caballero
+- Gabriel Carvajal Mardones Caballero
+- Faustino Villagra Cárcamo Caballero
+- Armando Alfredo Dufey Reyes Caballero
+- Hugo Antipani Oyarzo Caballero
+- Ulises Velásquez Arteaga Caballero
+- Osvaldo Vera Jaraquemada Caballero
+- José Avello Barra Caballero
+- David Catilao Rivero Caballero
+- Germán Chandía Olea Caballero
