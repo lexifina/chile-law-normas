@@ -1,0 +1,2 @@
+Apruébase como disposición complementaria obligatoria de seguridad en los puertos, naves y aguas de jurisdicción nacional, el siguiente instrumento de la Organización Marítima Internacional, cuyo texto se encuentra depositado en la Dirección General del Territorio Marítimo y de Marina Mercante:
+- Recomendaciones sobre el transporte, la manipulación y el almacenamiento sin riesgos de sustancias peligrosas en los Puertos.
