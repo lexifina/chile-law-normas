@@ -1,0 +1,2 @@
+Modifícase el decreto supremo N° 507, del 26 de octubre de 1990, del Ministerio de Salud que aprobó el Reglamento de Becarios, incorporando a su artículos 17 el siguiente inciso segundo:
+"Los Profesionales Funcionarios, que habiendo sido Generales de Zona, hayan finalizado una Beca de Perfeccionamiento en el Ciclo de Destinación, tendrán la facultad de elegir el lugar de desempeño de su práctica asistencial, entre aquellos que les proporcione el Ministerio de Salud y, en el caso de rechazarlos, serán liberados de su compromiso, sin sanción alguna.".
