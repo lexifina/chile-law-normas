@@ -3,7 +3,7 @@ Combustible Precios de referencia Precio de
 Inferior Intermedio Superior Paridad
 US$/m3 US$/m3 US$/m3 US$/m3
 Gasolina
-Automotriz 247,10 282,50 317.80 387,87
+Automotriz 247,10 282,50 317.80 409,96
 Kerosene
 Doméstico 227,9 260,5 293,0 331,15
 P. Diesel 218,3 249,5 280,6 305,45
