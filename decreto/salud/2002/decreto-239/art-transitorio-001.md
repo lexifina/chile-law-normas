@@ -1,0 +1,1 @@
+Artículo 1º: El presente reglamento regirá a partir de su publicación en el Diario Oficial. Sin embargo, las solicitudes de registro presentadas con anterioridad a la entrada en vigencia de este reglamento, continuarán tramitándose conforme a lo dispuesto en el decreto supremo Nº 1.876, de 1995, del Ministerio de Salud, salvo que el solicitante exprese su voluntad en contrario.
