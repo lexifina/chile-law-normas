@@ -1,0 +1,3 @@
+INCORPORA VIAS PARA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE COYHAIQUE
+Núm. 178 exenta.- Coyhaique, 8 de junio de 2004.- Visto: El artículo 3º de la ley Nº18.696, la resolución Nº36/91, complementada por la resolución Nº10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; lo informado por oficio Nº234 del 14 de julio de 2003 de la Dirección de Tránsito y Transporte Público de la I. Municipalidad de Coyhaique; y el oficio Nº896 del 24 de junio de 2003 de la Prefectura de Carabineros Aysén Nº27, 1ª Comisaría de Coyhaique,
+R e s u e l v o:
