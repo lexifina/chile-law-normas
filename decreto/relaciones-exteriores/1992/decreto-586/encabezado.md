@@ -1,0 +1,10 @@
+PROMULGA MEDIDAS DE CONSERVACION DE RECURSOS VIVOS MARINOS ANTARTICOS. ADOPTADAS EN LA DECIMA REUNION DE LA COMISION PARA LA CONSERVACION DE LOS RECURSOS VIVOS MARINOS ANTARTICOS, CELEBRADA EN EL MES DE OCTUBRE DE 1991, EN AUSTRALIA
+Núm. 586.- Santiago, 11 de Mayo de 1992.
+Vistos: Lo dispuesto en los artículos 32, números 8 y 17, y 50 Nº1, inciso segundo, de la Constitución Política de la República y el Decreto con Fuerza de Ley Nº161, de 1978, Estatuto Orgánico del Ministerio de Relaciones Exteriores.
+Considerando:
+1. Que la Convención sobre la Conservación de los Recursos Vivos Marinos Antárticos de Fecha 20 de mayo de 1980,ratificada por Chile el 22 de julio de 1981 y promulgada por Decreto Supremo Nº662 de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial del 13 de octubre de 1981 , tiene por objetivo la conservación de los recursos vivos marinos antárticos.
+2. Que dicho Tratado, en su artículo VII establece una Comisión para la Conservación de los Recursos Vivos Marinos Antárticos cuya función es llevar a efecto el objetivo antes indicado.
+3. Que el artículo IX letra f) de la referida Convención dispone que para el cumplimiento de ese propósito, la Comisión deberá formular, adoptar y revisar medidas de conservación sobre la base de los datos científicos más exactos disponibles.
+4. Que la Comisión para la Conservación de los Recursos Vivos Marinos Antárticos en su Décima Reunión celebrada en el mes de octubre de 1991 en Hobart, Australia, aprobó las Medidas de Conservación Nºs. 29/X; 30/X; 31/X; 32/X; 33/X; 34/X; 35/X; 36/X; 37/X; 38/X; 39/X; 40/X; 41/X; 42/X y 43/X, las cuales son obligatorias de conformidad con el artículo IX de la Convención.
+5. Que el artículo XXI del Tratado establece que cada una de las Partes Contratantes adoptar las medidas adecuadas, dentro de su competencia, para asegurar el cumplimiento de la Convención y de las medidas de conservación adoptadas por la Comisión que sean obligatorias para las Partes.
+Decreto:
