@@ -1,0 +1,2 @@
+Modifícase el decreto supremo Nº 1.085 (Subsecretaría de Guerra) de 12 de Julio de 1940, publicado en el Diario Oficial el 20-VIII-1940, en la siguiente forma:
+En el artículo 14, agrégase la siguiente letra f) "f).- Si la designación comprendiere una zona jurisdiccional en que existen fuerzas distribuidas en varias guarniciones puestas bajo su mando, delegar sus atribuciones en cada uno de los Comandantes de Unidades Bases o Reparticiones que se encuentran fuera del lugar asiento de la Comandancia General de Guarnición."
