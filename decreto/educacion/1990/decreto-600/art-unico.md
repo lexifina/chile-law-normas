@@ -1,0 +1,1 @@
+Artículo único: Remuévese de su cargo de Rector de la Universidad de Playa Ancha de Ciencias de la Educación a contar desde la total tramitación del presente decreto, a doña Mariana Marcela Martelli Ukrow.
