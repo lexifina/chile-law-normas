@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Elena Vicencio i Cabrera, hermana de los oficiales don Federico i don Enrique Vicencio, muerto este último a consecuencia de las heridas recibidas en la batalla de Miraflores, la pension que corresponde en conformidad al artículo 12 de la lei de 22 de diciembre de 1881 a la madre-viuda de un teniente.
