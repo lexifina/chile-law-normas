@@ -1,0 +1,1 @@
+Santiago, 19 de Junio de 1992.- Joyce Parker C., Secretario General Subrogante.
