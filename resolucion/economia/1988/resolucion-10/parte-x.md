@@ -1,0 +1,1 @@
+Modifícase la resolución No. 5, de 20 de Abril de 1988, de la Dirección de Industria y Comercio, en el sentido de sustituir en el número 9 de su artículo único la expresión "sesenta" por "doscientos cuarenta".
