@@ -1,4 +1,0 @@
-MODIFICA DFL. N° 2, DE 1971, DE LA SUBSECRETARIA DEL TRABAJO
-Núm. 3.- Santiago, 3 de Septiembre de 1971.- Vistos: lo solicitado por el Sindicato Profesional de Empleados y Obreros de la Locomoción Colectiva Particular; por el Sindicato Profesional de Choferes de Buses "Sol del Pacífico"; Lo expresado por la Confederación Nacional de Dueños de Autobuses de Chile; por la Federación Nacional Profesional de Sindicatos de Choferes de la Locomoción Colectiva Particular de las Provincias de Valparaíso y Aconcagua; por la Federación Nacional de Inspectores de la Locomoción Colectiva Particular de Chile; lo informado por la Dirección del Trabajo en oficio número 6.154, de 2 de Agosto del presente año, y
-Vistos, además, lo previsto en el artículo 31° de la ley N° 17.416, de 9 de Marzo, y el decreto con fuerza de ley N° 2, de 4 de Junio, ambos de 1971, y el informe de la Comisión referida en el inciso 2° del artículo 31° de la ley N° 17.416,
-Decreto con fuerza de ley:
