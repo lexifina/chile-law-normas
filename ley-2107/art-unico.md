@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Catalina Gutiérrez v. de Goetz, madre del arquitecto fiscal don Luis Goetz, muerto en actos del servicio, una pension anual de mil quinientos pesos, de que gozará con sus hijas solteras en conformidad a la lei de montepio militar.
