@@ -1,0 +1,1 @@
+Anótese, comuníquese, regístrese y una vez hecho, archívese.- Luis Antonio González Muñoz Alcalde subrogante. La Secretaria Municipal que suscribe, certifica que el presente extracto del decreto alcaldicio No.959 fue elaborado fielmente al original.- Silvia Alvarado Oyarzún, Secretaria Municipal II. Municipalidad de Punta Arenas.
