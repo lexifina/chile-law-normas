@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la "Cooperativa de Trabajo Talleres Solidarios de San Bernardo Limitada" a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva reducida a escritura pública suscrita con fecha 27 de Enero de 1992, ante el Notario Público de la Cuarta Notaría de Santiago, Eduardo Pinto Peralta.
