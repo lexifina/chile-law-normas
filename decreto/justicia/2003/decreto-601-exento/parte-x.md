@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto Tecnológico de las Carnes", que podrá identificarse además con el nombre abreviado "Intecar", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de octubre de 2001 y 10 de abril de 2003, otorgadas en la Notaría Pública de Santiago, de don Patricio Zaldívar Mackenna.
