@@ -1,0 +1,2 @@
+1.- Acéptase, a contar desde el 01 de Agosto de 1991, la renuncia presentada por el señor Sergio Lorenzini Correa, al cargo de Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en el que fue designado por decreto supremo Nº71 de 27 de Abril de 1990.
+2.- Desígnase Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, al señor Eduardo Bobadilla López, a contar desde el 01 de Agosto de 1991, por el período que resta hasta completar el plazo establecido en el Nº1 del decreto Nº71, de 1990, es decir, hasta el 31 de Marzo de 1993.
