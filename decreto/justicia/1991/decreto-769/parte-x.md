@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Corporación Nueva Esperanza para Chile", que también podrá usar el nombre de "Corporación CONECH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 26 de noviembre de 1990 y 02 de Julio de 1991, otorgadas ante los Notarios Públicos de Santiago, don Kamel Saquel Zaror y de Chillán, don Carlos Cervantes Lazo, respectivamente.
