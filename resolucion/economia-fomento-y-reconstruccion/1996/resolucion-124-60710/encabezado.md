@@ -1,0 +1,7 @@
+APRUEBA DISOLUCION DE COOPERATIVA DE VIVIENDAS Y SERVICIOS HABITACIONALES NUEVA ORIENTE LIMITADA
+(Resolución)
+Núm. 124.- Santiago, 26 de diciembre de 1996.- Visto: Los antecedentes adjuntos, lo informado por el Departamento de Cooperativas de esta Subsecretaría, lo dispuesto en los arts. 13 y 132 de la Ley General de Cooperativas, cuyo texto refundido, fue fijado por el D.S. Nº 502 de 1978, del Ministerio de Economía, Fomento y Reconstrucción, en la Ley Nº 16.436, y en el D.S. Nº 505, de 1966, del mismo Ministerio.
+Considerando:
+Que la Cooperativa de Viviendas y Servicios Habitacionales Nueva Oriente Limitada, fue autorizada por Resolución Nº 116, de 29 de julio de 1991, del Ministerio de Economía, Fomento y Reconstrucción, publicada en el Diario Oficial de 3 de septiembre de 1991.
+Que la mencionada entidad acordó su disolución en Junta General Extraordinaria de Socios celebrada el 28 de septiembre de 1996, según consta del acta reducida a escritura pública con fecha 5 de noviembre de 1996, ante el Notario Público de Talca, don Juan Bianchi Astaburuaga.
+R e s u e l v o:
