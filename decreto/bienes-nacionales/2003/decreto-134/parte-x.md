@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por los días 12 al 22 de septiembre de 2003, para que reemplace al Ministro de Bienes Nacionales don Jaime Ravinet de la Fuente, a don Javier Etcheberry Celhay, Ministro de Obras Públicas, Transportes y Telecomunicaciones.
