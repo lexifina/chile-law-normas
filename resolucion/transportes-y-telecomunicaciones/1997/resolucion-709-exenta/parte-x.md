@@ -1,0 +1,2 @@
+1.- Modifícase el numeral 1.- de la Resolución Exenta Nº 538, de 10 de junio de 1986, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a incorporar a Padre Las Casas en la nómina de comunas en que es obligatorio el uso del taxímetro como mecanismo de cobro tarifario en taxis básicos.
+2.- La obligación del uso de taxímetro para los taxis básicos que presten servicios en la comuna de Padre Las Casas se hará exigible a contar del 1 de julio de 1997.
