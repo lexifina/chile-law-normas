@@ -1,0 +1,1 @@
+Nómbrase a contar del 4 de junio de 1999, y por un período de dos años, a la Sra. Blanca Silvia Pérez Pizarro, Fiscal de la Segunda Fiscalía de la Corte de Apelaciones de Santiago, como representante del Poder Judicial ante el H. Consejo de Calificación Cinematográfica.
