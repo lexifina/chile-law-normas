@@ -1,1 +1,1 @@
-Artículo 1°.- Durante los seis primeros meses de vigencia de esta ley, corresponderá a la Superintendencia de Administradoras de Fondos de Pensiones confeccionar los proyectos a que se refiere el artículo 107 del decreto ley N° 3.500, de 1980, agregado por esta ley.
+ARTICULO 1° Durante los seis primeros meses de vigencia de esta ley, corresponderá a la Superintendencia de Administradoras de Fondos de Pensiones confeccionar los proyectos a que se refiere el artículo 107° del decreto ley 3.500, de 1980, agregado por esta ley.
