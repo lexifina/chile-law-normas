@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación N° 194, de 15 de diciembre de 1988, se ha aprobado a la Escuela Especial F N° 207 de Chillán, VIII Región del Bío-Bio, un plan de estudio especial de orientación laboral que se desarrollará con carácter experimental por un período de cuatro años a contar desde el año escolar 1989.
