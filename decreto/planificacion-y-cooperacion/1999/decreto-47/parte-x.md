@@ -1,0 +1,2 @@
+1º Acéptase, a contar del 7 de marzo de 1999, la renuncia voluntaria presentada por don Gonzalo Castillo Navasal (RUT. 9.095.726-0), Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación Región del Libertador General Bernardo O'Higgins (Rancagua).
+2º Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
