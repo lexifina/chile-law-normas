@@ -1,0 +1,2 @@
+Artículo transitorio.- El sistema de subsidio habitacional que regula el presente decreto se aplicará como programa piloto durante el año 2001, exclusivamente por los Serviu de las Regiones V de Valparaíso, VII del Maule, VIII del Bío Bío, IX de la Araucanía, X de Los Lagos y Metropolitana de Santiago.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
