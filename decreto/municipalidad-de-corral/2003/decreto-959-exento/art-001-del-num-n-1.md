@@ -1,0 +1,4 @@
+Artículo 1: Existirá en la Municipalidad de Corral un Registro Público de Personas Jurídicas receptoras de Fondos Públicos, a cargo de la Secretaría Municipal.
+Para estos efectos, se entenderá por transferencias de fondos públicos las subvenciones a personas jurídicas, sin prestación recíproca en bienes o servicios y todo subsidio que por cualquier motivo otorgue la Municipalidad de Corral para financiamiento de actividades específicas o programas especiales y los gastos inherentes o asociados a la realización de éstos.
+Las Personas Jurídicas que postulen a obtener fondos o subvenciones municipales deberán estar inscritas en el citado Registro con anterioridad a su solicitud, de conformidad a lo dispuesto en la ley Nº 19.862 y su Reglamento.
+Asimismo, deberán incorporarse al Registro aquellas personas jurídicas o naturales que efectúen donaciones a la Municipalidad de Corral, sujetas a algún beneficio tributario.
