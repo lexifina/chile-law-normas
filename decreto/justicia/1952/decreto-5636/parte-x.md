@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sociedad Sueca de Beneficencia'', con domicilio en la ciudad de Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da constancia la escritura pública otorgada ante don Juan de Dios Valenzuela del Río, suplente del notario titular del departamento de Santiago don Javier Echeverría Vial, con fecha veinticinco de Marzo de mil novecientos cincuenta y dos.
