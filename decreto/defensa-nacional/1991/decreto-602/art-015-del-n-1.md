@@ -1,0 +1,1 @@
+ART. 15 La Dirección General de Aeronáutica Civil es el organismo responsable de instruir y realizar la investigación de accidentes e incidentes de aviación, sin perjuicio de las facultades que corresponden a los tribunales competentes.
