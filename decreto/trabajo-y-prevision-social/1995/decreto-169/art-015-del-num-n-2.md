@@ -1,0 +1,2 @@
+Artículo 15°.- El reintegro de los préstamos señalados en el artículo 13°, deberá hacerse en cuotas mensuales, iguales y sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
+La tasa de interés será fijada anualmente por el Consejo en un porcentaje del interés corriente para operaciones no reajustables determinado por la Superintendencia de Bancos e Instituciones Financieras, vigente al día primero del mes en que se otorga el préstamo.
