@@ -1,0 +1,3 @@
+Artículo único.- Sustitúyese el artículo 4° del decreto supremo de Hacienda N° 255, de 1979, cuyo texto fue reemplazado por el artículo 1° del decreto supremo de Hacienda N° 668, de 1981, por el siguiente:
+"Artículo 4°.- El Tesorero General de la República impartirá las instrucciones generales para la ejecución del presente sistema de pago y recaudación de las obligaciones referidas en el artículo primero de este decreto.
+Se faculta al Tesorero General para convenir con las entidades señaladas en el artículo primero de este decreto las modalidades en que aquellas ejercerán la función delegada de recaudación de acuerdo a las instrucciones que les imparta sobre la materia, considerando, en especial, el debido resguardo de los intereses fiscales.".
