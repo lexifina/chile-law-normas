@@ -10,7 +10,7 @@ Oferta Nº 1:
 Comuna: Angol
 Localidad: Angol
 Sector: Final calle I. Riquelme
-Número de viviendas ofertadas: 40 viviendas básicas.
+Número de viviendas ofertadas: 53 viviendas básicas.
 Condiciones de la oferta:
 Valor viviendas y
 forma de pago:
@@ -37,7 +37,7 @@ Oferta Nº 2:
 Comuna: Collipulli
 Localidad: Collipulli.
 Sector: Final calle Marta González
-Número de viviendas ofertadas: 10 viviendas básicas.
+Número de viviendas ofertadas: 36 viviendas básicas.
 Condiciones de la oferta:
 Valor viviendas y
 formas de pago:
@@ -64,7 +64,7 @@ Oferta Nº 3:
 Comuna: Freire.
 Localidad: Freire.
 Sector: Población El Bosque.
-Número de viviendas ofertadas: 30 viviendas básicas.
+Número de viviendas ofertadas: 33 viviendas básicas.
 Condiciones de la oferta:
 Valor viviendas y
 forma de pago:
@@ -91,7 +91,7 @@ Oferta Nº 4:
 Comuna: Padre Las Casas.
 Localidad: Padre Las Casas.
 Sector: Pulmahue.
-Número de viviendas ofertadas: 100 viviendas básicas tipo
+Número de viviendas ofertadas: 87 viviendas básicas tipo
 C.
 Condiciones de la oferta:
 Valor viviendas y
