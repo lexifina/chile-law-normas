@@ -1,0 +1,2 @@
+Artículo 40°.- La presentación de la licencia por el trabajador, fuera del plazo a que se refiere el artículo 11°, habilitará al empleador para rechazarla.
+Sin embargo, el empleador podrá admitirla a tramitación, siempre que se acredite que no pudo presentarse dentro del término reglamentario por un evento de fuerza mayor. En todo caso, el atraso no podrá extenderse más allá del período de vigencia de la respectiva licencia.

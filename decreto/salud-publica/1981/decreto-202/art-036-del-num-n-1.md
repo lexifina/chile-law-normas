@@ -1,0 +1,1 @@
+Artículo 36°.- Los Servicios de Salud deberán investigar las denuncias que se les presenten acerca del otorgamiento o uso indebido de licencias médicas, sin perjuicio de las inspecciones que de oficio puedan ordenar con la misma facilidad.
