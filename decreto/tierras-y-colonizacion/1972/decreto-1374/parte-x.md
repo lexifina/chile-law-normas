@@ -1,0 +1,1 @@
+Apruébase el plano N° 94.359, confeccionado por el Departamento de Mensura de la Dirección de Tierras y Bienes Nacionales de este Ministerio, que se refiere a la Modificación y Loteo Sector Central Mejillones, de la comuna de Mejillones, departamento y provincia de Antofagasta.
