@@ -1,0 +1,1 @@
+Por decreto exento Nº 332, de fecha 14 de mayo de 2003, del Ministerio de Educación, se reemplaza a contar del año 2003, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Barros Arana, que fueran aprobadas por decreto exento Nº 330, de 18 de junio de 1996.
