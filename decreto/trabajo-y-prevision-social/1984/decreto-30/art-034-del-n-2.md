@@ -1,3 +1,0 @@
-Artículo 34°.- El Servicio de Bienestar propenderá hacia el progreso social, cultural, educacional, deportivo y artístico de sus afiliados y sus cargas familiares, utilizando al máximo los recursos y facilidades que le otorgue la Institución, otras entidades o la propia comunidad.
-Con este objeto el Servicio de Bienestar podrá administrar: Jardines Infantiles, Recintos de Veraneo, Hogares de Estudiantes, Casinos del Personal, Clubes Deportivos y en general otros recintos destinados al uso de sus afiliados. Quedando expresamente excluida de dicha facultad, la de contratar personal, la cual corresponderá al Servicio de Impuestos Internos.
-La Comisión Administrativa fijará el porcentaje y monto total del presupuesto que deberá destinarse para estos efectos.

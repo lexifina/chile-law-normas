@@ -1,1 +1,0 @@
-Artículo 8°.- El afiliado mientras mantenga su calidad de tal no podrá eximirse por causa alguna de la obligación de cancelar sus cuotas y cumplir con sus demás compromisos para con el Servicio de Bienestar.
