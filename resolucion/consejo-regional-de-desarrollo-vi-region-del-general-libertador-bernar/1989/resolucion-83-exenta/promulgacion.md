@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional de la República, publíquese, comuníquese por carta certificada a la I. Municipalidad de Coltauco y archívese.- Pedro Enrique Avilés Jasse, Intendente Regional y Presidente COREDE VI Región.- Carlos Rojas Labra, Secretario Ejecutivo. COREDE VI Región.
