@@ -1,0 +1,2 @@
+Artículo único.- Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de don José Aguirre Fariña el tiempo servido como Cónsul de Chile en los siguientes destinos: Comodoro Rivadavia, Argentina; Bahía Blanca, Argentina; Río Gallegos, Argentina; Tacna, Perú, y Oruro, Bolivia.
+El gasto que demande la aplicación de esta ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
