@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio Administrativo de Cooperación entre el Gobierno de la República de Chile y el Gobierno de la República del Ecuador para la Prevención del Uso Indebido, Combate a la Producción y al Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas suscrito en Quito, Ecuador, el 26 de Septiembre de 1990.
