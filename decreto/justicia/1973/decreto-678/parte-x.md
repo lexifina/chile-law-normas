@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la Fundación denominada "INSTITUTO NACIONAL DE NORMALIZACION", con domicilio en la ciudad de Santiago del Departamento del mismo nombre.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos que da testimonio la escritura pública de fecha ocho de Mayo de mil novecientos setenta y tres, otorgada ante el Notario de Santiago don Abraham Ulloa Carrasco.
