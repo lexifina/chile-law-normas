@@ -1,0 +1,1 @@
+Artículo 3º: El incumplimiento a lo prescrito en artículo 2º precedente, calificado por los Ministros de Agricultura y de Minería, previo informe de la Corporación Nacional Forestal, cuando proceda, constituirá causal suficiente para revocar el permiso otorgado en el presente decreto.
