@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 15 de Marzo próximo el plazo fijado por el artículo 22, de la ley 4,075, modificado por la ley número 4,106, para que la Comisión Mixta de Senadores y Diputados estudie e informe el proyecto de Estatuto Administrativo.
