@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo No. 442, de 02 de abril de 1992, que aprobó la reforma de estatutos de la entidad denominada "Escuela de Yoga Universal de Los Angeles", en el sentido que en lo sucesivo el nombre de dicha corporación será "Escuela de Yoga Universal".
