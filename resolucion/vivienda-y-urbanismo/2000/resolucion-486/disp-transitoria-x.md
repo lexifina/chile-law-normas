@@ -1,0 +1,2 @@
+Artículo transitorio.- Lo dispuesto en el número 15, agregado al artículo 1º de la resolución Nº 533 (V. y U.), de 1997, por la presente resolución, podrá ser aplicable asimismo a los contratos de prestación de servicios celebrados con anterioridad que estuvieren vigentes a la fecha de la resolución del Director del Serviu que disponga su prórroga.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
