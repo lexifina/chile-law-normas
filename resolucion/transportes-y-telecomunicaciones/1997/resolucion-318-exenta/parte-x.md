@@ -1,0 +1,12 @@
+Incorpóranse en la ciudad de Curicó, las siguientes vías por las cuales podrán circular los vehículos que prestan servicios de la locomoción colectiva urbana:
+- Calle 1 entre Mataquito y José Santos Martínez.
+- José Santos Martínez entre Calle 1 y Trapiche.
+- Calle 1 entre Calle 4 y El Boldo.
+- El Boldo entre Calle 2 y calle 5.
+- Calama entre Calle 5 y Giusepi Verdi.
+- Giuseppe Verdi entre Calama y Calle 4.
+- I. Santa María entre Santa Fe y Avda. Circunvalación Norte.
+- I. Australes entre A. de las Guaitecas y Tierra del Fuego.
+- Tierra del Fuego entre I. Australes e I. Victoria.
+- I. Diego Ramírez entre I. Quemada y Cruz del Sur.
+- Villota entre O'Higgins y Peña.
