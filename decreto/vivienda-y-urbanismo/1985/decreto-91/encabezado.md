@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE RANCAGUA
+Santiago, 17 de Junio de 1985.- Hoy se decretó lo siguiente:
+No. 91.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley No. 16.391 y 12° letra i) del DL No. 1.305 de 1976; los artículos 44°, 45° y 46° del DFL No 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el decreto alcaldicio No. 279, de 8 de Junio de 1984, de la I. Municipalidad de Rancagua; la resolución Ex. No. 140, de 4 de Abril de 1985, del Sr. Intendente VI Región del Libertador General Bernardo O'Higgins; el ordinario No. 0329, de 17 de Abril de 1985, de la Secretaría Ministerial de Vivienda y Urbanismo VI Región del Libertador General Bernardo O'Higgins; el ordinario No. 168, de 27 de Mayo de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
