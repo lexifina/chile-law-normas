@@ -1,0 +1,1 @@
+Desde el 16 al 17 de diciembre de 2004 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República, don José Miguel Insulza Salinas.
