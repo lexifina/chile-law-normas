@@ -1,0 +1,1 @@
+Artículo 1°- No obstante la prohibición establecida en esta ley, los sindicatos, organizaciones o asociaciones de trabajadores, podrán continuar recibiendo financiamiento de la empresa o empresas a que pertenezcan sus afiliados si dichos aportes estuvieren comprometidos en documentos colectivos vigentes y hasta la fecha de su vencimiento.
