@@ -1,0 +1,2 @@
+1. Suspéndase la internación al territorio nacional de aves y productos avícolas, procedentes desde el Estado de California de los Estados Unidos de Norteamérica, medida que se ampliará en forma automática a todo otro Estado de ese país donde se constate algún foco de la Enfermedad de Newcastle velogénico viscerotrópico.
+2. La suspensión se mantendrá vigente hasta que se recupere la condición de libre de la enfermedad y esta condición sea reconocida por Chile.
