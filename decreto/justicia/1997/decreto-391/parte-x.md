@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Mejor Alumno de Derecho Universidad Austral de Chile", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de junio de 1996 y 3 de enero de 1997, ambas otorgadas en la Notaría Pública de Puente Alto, de don Eugenio Camus Mesa.
