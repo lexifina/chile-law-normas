@@ -1,0 +1,2 @@
+Modifícase el acápite II "Ministerio del Interior'' del artículo 1º del decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia, en el sentido de agregar el siguiente número 10, nuevo:
+"10.- Los que modifican decretos supremos que conceden pensión de gracia de acuerdo a la ley Nº 18.056, sea en cuanto al monto de la pensión o en cuanto a la persona facultada para el cobro; y los que facultan a personas diferentes del beneficiario de una pensión de gracia concedida, para cobrarla en representación del titular.''.
