@@ -1,0 +1,7 @@
+ESTABLECE VEDA BIOLOGICA PARA EL RECURSO ANCHOVETA EN AREA Y PERIODO QUE INDICA
+Núm. 158 exento.- Santiago, 26 de enero de 2005.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca mediante Memorándum Técnico (R. Pesq.) Nº 11, de fecha 24 de enero de 2005; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el DFL Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 354 de 1993 y el decreto exento Nº 1014 de 2004, ambos del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 19 del 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520, de 1996, de la Contraloría General de la República; la comunicación previa al Consejo Zonal de Pesca de la I y II Regiones.
+Considerando:
+Que el artículo 3º letras a) y e) de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para fijar vedas biológicas por especie en un área determinada y para establecer porcentaje de desembarque de especies como fauna acompañante.
+Que resulta necesario establecer una veda biológica para la especie Anchoveta Engraulis ringens con el objeto proteger de proceso de reclutamiento de dicho recurso en el área marítima comprendida entre la I y II Regiones.
+Que se ha comunicado esta medida de conservación al Consejo Zonal citado en Visto.
+Decreto:
