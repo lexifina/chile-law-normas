@@ -1,0 +1,1 @@
+Artículo único.- Desígnase peritos mensuradores para que en tal calidad, efectúen mensuras de pertenencias mineras, durante el año 1986 en cada una de las Regiones Primera a Décimo Segunda y Región Metropolitana, a los señores Jaime Molina Seibt, Carlos Romo Tapia y Germán Gárate Ossandón.
