@@ -1,0 +1,1 @@
+Artículo 2°.- Mientras se mantenga en el Servicio de Tesorería el sistema de desfase de 60 días entre la ordenación del descuento por planilla y su pago efectivo al Servicio de Bienestar, no regirá el párrafo 1° del artículo 31°.
