@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Amelia López, madre del sarjento-mayor don Alfredo Soruco, el goce de la pension que la lei de 22 de setiembre de 1890, acuerda a la madre-viuda de un sarjento-mayor, de la que gozará con esclusion de cualquiera otra pension.
