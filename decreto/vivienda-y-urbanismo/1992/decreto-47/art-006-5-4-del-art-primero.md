@@ -1,3 +1,1 @@
-Artículo 6.5.4. Los edificios colectivos de viviendas sociales de hasta seis pisos desde el nivel de acceso vehicular, con un máximo de 25 unidades por cada acceso común, podrán consultar instalaciones individuales de gas, alimentadas desde cilindros de gas licuado de petróleo de 15 Kg. y tendrán calentador de agua instalado conectado al conducto de evacuación colectiva de gases, para la recepción definitiva.
-Los cilindros de gas de petróleo se instalarán en recintos ventilados directamente al exterior y deberán protegerse según las normas legales, reglamentarias y técnicas correspondientes.
-Deberá considerarse el espacio suficiente para la ubicación de una cantidad de cilindros que permita satisfacer la potencia instalada de los artefactos proyectados, debiendo considerarse al menos el espacio para dos cilindros de 15 Kg.
+Artículo 6.5.4. Derogado.

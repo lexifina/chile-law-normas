@@ -1,0 +1,11 @@
+Artículo 6.2.9. En áreas urbanas, los predios con una vivienda social o los lotes provenientes de Operaciones Sitio, que hayan sido construidas o urbanizados respectivamente, por los antecesores legales de los Servicios de Vivienda y Urbanización y cuya superficie no sea inferior a 100 metros cuadrados, podrán subdividirse en dos y/o contemplar la construcción de una segunda vivienda social sin que le sean aplicables las normas del Instrumento de Planificación Territorial, de igual forma, cuando los predios tengan una superficie no inferior a 150 metros cuadrados podrán subdividirse hasta tres y/o contemplar la construcción de hasta dos viviendas sociales más. Las condiciones de subdivisión predial, como asimismo, el distanciamiento entre las viviendas que se construyan en los sitios resultantes de la subdivisión o que sin mediar subdivisión se acojan al régimen de copropiedad inmobiliaria, serán de iniciativa del arquitecto autor del proyecto, sin perjuicio del cumplimiento de las condiciones de habitabilidad dispuestas en los artículos 4.1.1., 4.1.2. y 4.1.3. de esta Ordenanza.
+Las edificaciones que se acojan al presente artículo no podrán exceder la altura de edificación, ni la longitud total del deslinde común con el predio vecino al proyecto, que se indican en la siguiente tabla:
+ALTURA DE EDIFICACION PORCENTAJE MAXIMO
+DE ADOSAMIENTO
+Desde 2,0 y hasta 3,5 metros 70%
+Sobre 3,5 metros y hasta
+6,0 metros 60%
+Sin perjuicio de lo anterior, para la aplicación de la tabla contenida en este artículo, la suma de los adosamientos de distinta altura no podrá ser superior al 70% del deslinde común con el vecino.
+El porcentaje de adosamiento y la altura máxima de adosamiento podrá excederse, en este último caso, pudiendo llegar hasta los 7,5 metros de altura, previa autorización expresa del propietario del predio vecino, suscrita ante Notario.
+El adosamiento deberá inscribirse dentro de un ángulo no superior a 45 grados sexagesimales, aplicado en el deslinde, desde la altura máxima de adosamiento permitida.
+La tramitación del permiso y la recepción definitiva de las edificaciones a que se refiere este artículo, se efectuará conforme al procedimiento dispuesto para las obras menores de esta Ordenanza.

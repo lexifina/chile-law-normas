@@ -2,7 +2,18 @@ Artículo 2.4.2. Los estacionamientos subterráneos en predios de dominio privad
 Las exigencias de estacionamientos deberán cumplirse en el predio en que se emplaza el edificio que genera la obligación o en otros predios que consulten estacionamientos y que no hubieren sido destinados al cumplimiento de tales exigencias respecto de otro edificio. En este último caso, la distancia entre los accesos de uno y otro inmueble, medida a través de un recorrido peatonal por vías de tránsito público, no podrá superar los 300 m tratándose de edificios de vivienda y 600 m en caso de otros usos, debiendo el propietario acreditar, ante la Dirección de Obras Municipales, la compra, el arriendo o el título que le permite la ocupación de dichos estacionamientos.
 Los estacionamientos destinados al cumplimiento de esta exigencia, emplazados en un predio distinto al del edificio que generó la obligación, podrán dejar de estar adscritos a esta última en el evento que el Instrumento de Planificación Territorial que hizo exigible la obligación se modifique dejándola sin efecto.
 Los estacionamientos exigidos deberán tener un ancho mínimo de 2,5 m, un largo no inferior a 5 m y una altura libre mínima de 2 m bajo vigas o elementos horizontales. Dicho ancho mínimo podrá ser disminuido hasta en un 10% por elementos estructurales, siempre que no afecte a más de la mitad del largo requerido.
-De la dotación mínima de estacionamientos que deba proyectarse, al menos un 1% deberá destinarse a ser utilizado por personas con discapacidad, con un mínimo de un estacionamiento, salvo que se trate de viviendas unifamiliares o cambio de destino de las mismas. Estos estacionamientos tendrán un ancho mínimo de 3,3 m, deberán singularizarse en los planos del proyecto y su comunicación con el resto del edificio, así como el acceso al espacio público, deberá efectuarse en concordancia con lo establecido en el artículo 4.1.7. de esta Ordenanza.
+De la dotación mínima de estacionamientos que deba proyectarse, deberán habilitarse para el uso de personas con discapacidad, los estacionamientos resultantes de la aplicación de la tabla contenida en este inciso, con un mínimo de un estacionamiento, salvo que se trate de viviendas unifamiliares o cambio de destino de las mismas. Estos estacionamientos tendrán un ancho mínimo de 3,6 metros, de tal manera de permitir el descenso y ascenso a una zona de circulación libre y segura, la que se deberá demarcar de color amarillo de 1,10 metros de ancho. Esta zona podrá ser común para otros estacionamientos de personas con discapacidad y estará incluida en el ancho de 3,6 metros indicado en el presente inciso. Estos estacionamientos deberán singularizarse en los planos del proyecto y su comunicación con el resto del edificio, así como el acceso al espacio público, deberá efectuarse en concordancia con lo establecido en el artículo 4.1.7. de esta Ordenanza.
+Dotación de Estacionamientos para
+Estacionamientos Personas con Discapacidad
+Desde 1 hasta 20 1
+Sobre 20 hasta 50 2
+Sobre 50 hasta 200 3
+Sobre 200 hasta 400 4
+Sobre 400 hasta 500 5
+Sobre 500 1 % total, debiendo
+aproximarse las cifras
+decimales al número entero
+siguiente.
 En los edificios colectivos de vivienda deberá contemplarse al menos un estacionamiento, del tipo indicado en el inciso anterior, como parte de la exigencia de estacionamientos de visitas.
 Los estacionamientos requeridos podrán disponerse como estacionamientos dobles, esto es, uno detrás de otro dispuestos en forma perpendicular a la circulación vehicular, en hasta un 30% del total, salvo que el respectivo Instrumento de Planificación Territorial disponga una mayor restricción.
 Las características de los estacionamientos que excedan la cuota mínima exigida no estarán reguladas como las anteriores.
