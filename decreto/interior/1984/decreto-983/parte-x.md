@@ -1,0 +1,1 @@
+Prorrógase el plazo de pago del impuesto por permiso de circulación de camiones, tractores, carros o remolques de carga superior a 1.750 kilogramos, motonetas, bicimotos y bicicletas con motor, establecido en el artículo 15º, Nº 3, del decreto ley Nº 3.063, de 1979, hasta el 31 de Diciembre de 1984, inclusive.
