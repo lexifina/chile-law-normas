@@ -1,0 +1,1 @@
+Fíjese las 00:00 del día 19 de abril de 2000 la fecha de puesta en marcha del servicio de transporte público urbano remunerado de pasajeros en vías de la ciudad de Santiago Nº420 denominado ''Pudahuel Sur - Independencia'', en virtud de contratación directa suscrita con la empresa Transapal 80 S.A.
