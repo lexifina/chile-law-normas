@@ -21,17 +21,7 @@ Las declaraciones de existencia de producto, deberán señalar claramente las un
 La unidad de almacenamiento de los productos harina en estado granel, deberán dimensionarse, en volumen (m3) o peso (ton), a objeto de permitir la contabilización de los stock en existencia. Al respecto, en la verificación de los stock informados de harina a granel, se aplicará la metodología establecida por el Servicio, para la obtención de muestra con fines de certificación de calidad.
 8.- Con fines exclusivos de fiscalización y control el Servicio utilizará los siguientes rendimientos de materia prima a producto, factores de estiba de producto y coeficientes de densidad, los cuales corresponden al valor promedio de la información proporcionadas por las empresas en los últimos dos años.
 Recurso Coeficientes Tipo de Producto
-Harina Aceite Conserva Surimi Congelado
-Sardina Rendimiento (%) 22 3,5-4,5 45 c.e.c/ton - -
-Común Estiba (m3/ton) 1,63 1,1 - - 1,33
-Densidad(kg/m3) 630 910 - - 750
-Anchoveta Rendimiento(%) 22 3,5-4,5 45 c.e.c/ton - -
-Estiba (m3/ton) 1,63 1,1 - - 1,33
-Densidad (kg/m3) 630 910 - - 750
-Merluza de Rendimiento(%) 22 1,0-2,0 - 18 42,5
-Cola Estiba (m3/ton) 1,63 - - - 1,08
-Densidad (kg/m3) 630 - - - 930
-9.- Las personas naturales o jurídicas que cuenten con plantas, deberán certificar ante el Servicio, cuando éste lo solicite y a través de un organismo competente, autorizado por el Servicio, las siguientes capacidades de operación
+Harina Aceite Conserva Surimi Congelado Sardina Rendimiento (%) 22 3,5-4,5 45 c.e.c/ton - - Común Estiba (m3/ton) 1,63 1,1 - - 1,33 Densidad(kg/m3) 630 910 - - 750 Anchoveta Rendimiento(%) 22 3,5-4,5 45 c.e.c/ton - - Estiba (m3/ton) 1,63 1,1 - - 1,33 Densidad (kg/m3) 630 910 - - 750 Merluza de Rendimiento(%) 22 1,0-2,0 - 18 42,5 Cola Estiba (m3/ton) 1,63 - - - 1,08 Densidad (kg/m3) 630 - - - 930 9.- Las personas naturales o jurídicas que cuenten con plantas, deberán certificar ante el Servicio, cuando éste lo solicite y a través de un organismo competente, autorizado por el Servicio, las siguientes capacidades de operación
 a) Capacidad de descarga por hora y elaboración diaria de harina, expresado en toneladas de materia prima procesada por cada 8 horas.
 b) Capacidad de elaboración diaria de conserva, para los distintos formatos, medidos en turno de 8 horas.
 c) Capacidad de procesamiento de congelado, surimi y ahumado, en toneladas de materia prima cada 8 horas, cuando corresponda.
@@ -40,5 +30,5 @@ d) Nivel de precisión de cada uno de los sistemas de pesaje, señalando su tole
 El documento tributario utilizado para acreditar origen deberá incorporar una copia adicional, que llevará en su parte inferior una leyenda que diga ''Copia Sernapesca'', de un color diferente a las utilizadas para efectos tributarios. Si la empresa cuenta con documentación antigua, deberá sacar fotocopia del documento original utilizado.
 En el centro de almacenamiento, desde donde se originó el traslado de producto, se deberá mantener un sistema de archivo de los documentos tributarios visados, donde quedarán a disposición del Servicio, todas las copias de los documentos tributarios utilizados con la leyenda ''Copia Sernapesca'', o fotocopia según corresponda, en forma correlativa, considerando las anuladas y las utilizadas con fines distintos a los traslados de productos pesqueros.
 La visación, tendrá una duración máxima de 48 horas y sólo será válida para el trayecto entre el lugar de origen y el lugar de destino, ambos especificados en dicho documento.
-11.- El Servicio Nacional de Aduanas exigirá en puertos y aeropuertos la orden de embarque visada por el Servicio Nacional de Pesca. Esta visación sólo autorizará las cantidades señaladas en el anverso de ésta, previa presentación de la guía de despacho o Factura de exportación, debidamente visada por el Servicio y siempre que el exportador tenga stock declarado suficiente para cubrir la exportación.
+11.- Para efectos de exportación, la Orden de Embarque deberá ser visada por el Servicio Nacional de Pesca. Esta Visación sólo autorizará las cantidades señaladas en el anverso de la Orden de Embarque, previa presentación de la(s) guía(s) de despacho o factura(s) de exportación debidamente visada por el Sernapesca y siempre que el exportador tenga stock declarado suficiente para cubrir la exportación.
 12.- La infracción a lo dispuesto en la presente resolución será sancionada en conformidad con el procedimiento y las penas contempladas en la Ley General de Pesca y Acuicultura.
