@@ -1,0 +1,2 @@
+1.- Apruébase el documento denominado "Precisiones a algunos aspectos contenidos en la Política Nacional de Desarrollo Urbano", que se entenderá formar parte integrante del presente decreto.
+2.- Establécese gue se ha dado término a los estudios conducentes a la flexibilización de la Política Nacional de Desarrollo Urbano a que se refiere el acápite No. 5, letra b, del DS No. 1.160, de 21 de Octubre de 1986, del Ministerio del Interior.
