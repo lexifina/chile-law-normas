@@ -1,0 +1,2 @@
+Artículo único.- Agrégase a la letra d) del artículo 114 del decreto con fuerza de ley (G) N° 1, de 1968, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto N° 14, de 1977, de la Subsecretaría de Guerra, el siguiente número 5:
+"5.- El derecho a impetrar los beneficios de asignación por cambio de residencia y de anticipo de sueldo contemplados en este artículo prescribirá en el plazo de seis meses, contados desde la fecha en que el personal se presente a su nuevo destino.".
