@@ -1,0 +1,1 @@
+Artículo 2º- Sin perjuicio de lo dispuesto en el artículo 21º, el nombramiento inicial de los Gerentes de Especialidad podrá recaer en los Directores de Servicios Sanitarios y Pavimentación Urbana, respectivamente.
