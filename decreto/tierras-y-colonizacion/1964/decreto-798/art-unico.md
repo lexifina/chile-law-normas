@@ -1,0 +1,2 @@
+Artículo único.- En los decretos que conceden títulos gratuitos de dominio de sitios fiscales en las provincias de Tarapacá y Antofagasta en conformidad a lo dispuesto en el artículo 21 del decreto ley N.o 153, de 1932, se entenderá incorporada la siguiente cláusula.
+"El concesionario queda expresamente facultado para constituir en favor de la Corporación de Fomento de la Producción el gravamen a que se refiere el artículo 7.o de la ley N.o 14.682, con el objeto de garantizar los préstamos que se le otorguen en conformidad a la mencionada ley N.o 14.682".
