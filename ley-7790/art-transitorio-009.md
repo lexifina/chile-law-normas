@@ -1,0 +1,1 @@
+Artículo 9.°- Autorízase al Presidente de la República para refundir en un solo texto, con numeración de ley las disposiciones de la presente ley, del decreto ley N.° 767, de las demás leyes que se refiere a la previsión de los periodistas.
