@@ -1,0 +1,2 @@
+Santiago, 1º de junio de 1897.- Considerando que hai notoria conveniencia en someter, en cuanto sea posible, a reglas precisas i permanentes el Ceremonial a que debe ajustarse el Ministerio de Relaciones Esteriores en los actos de su incumbencia, que comprenden a los representantes diplomáticos acreditados en Chile; i regularizar en iguales condiciones la asistencia a los actos públicos a que aquéllos son invitados, de manera que no haya lugar a dificultades de precedencia o de otro jénero, he acordado i decreto el siguiente
+REGLAMENTO PARA EL CEREMONIAL DIPLOMATICO DE CHILE
