@@ -1,0 +1,1 @@
+Artículo único: Modifícase la resolución ministerial exenta Nº 45, de fecha 11 de junio de 2003, de este Ministerio, en el solo sentido de reemplazar la frase "doña María Eugenia Diez Valenzuela, ambas abogadas" por las expresiones "don Miguel Edwards Gana, ambos abogados".
