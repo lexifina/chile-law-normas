@@ -1,0 +1,1 @@
+"Artículo único. Declárase compatible, para todos los efectos legales, la pensión de retiro de que disfruta don Eleodoro Valdés Valenzuela, con los emolumentos a que tenga derecho como funcionario de la Cámara de Diputados."
