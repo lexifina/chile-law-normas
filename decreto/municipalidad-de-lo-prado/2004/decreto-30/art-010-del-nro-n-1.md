@@ -1,0 +1,2 @@
+Artículo 10° Los afiliados que dejen de pertenecer al Servicio de Bienestar por alguna de las causales señaladas en al artículo anterior, deberán pagar todas las deudas y liquidar todos los compromisos que tengan con el Servicio de Bienestar, además no se les devolverán los aportes que hayan enterado con anterioridad a la fecha de la renuncia.
+Asimismo, dejarán de percibir beneficios los motivos indicados en las letras a), b) y c) a partir de la fecha de renuncia. La cuota social mensual será descontada en forma proporcional a los días que correspondan

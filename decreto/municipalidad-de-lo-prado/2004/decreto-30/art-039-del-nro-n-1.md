@@ -1,0 +1,1 @@
+Artículo 39° Para estos efectos, se entenderá que es infracción al reglamento, realizar cualquier acto atentatorio contra los intereses y recursos del Servicio de Bienestar, así como cualquier infracción que signifique transgredir la probidad administrativa y el correcto comportamiento del funcionario.

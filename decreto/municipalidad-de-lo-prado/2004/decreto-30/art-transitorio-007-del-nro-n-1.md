@@ -1,0 +1,1 @@
+Artículo 7° Los tres representantes a que se refiere el artículo 24 letra a) serán los dirigentes de la Asociación de Funcionarios de Lo Prado, quienes podrán ser reemplazados en el evento de producirse cambio de directiva o renuncia al Comité de Bienestar.

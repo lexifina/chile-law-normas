@@ -1,0 +1,2 @@
+Artículo 27° En la reunión de constitución del Comité de Bienestar, en la que deberán estar presentes los 6 integrantes titulares, se elegirá al Presidente de este organismo, elección que se efectuará en votación secreta. En caso de producirse empate, se repetirá la votación entre las dos más altas mayorías. Si no se lograre generar por esta vía al cargo de Presidente, éste será designado directamente por el Alcalde, también de entre los miembros del Comité.
+Los acuerdos que se adopten requerirán mayoría simple; en caso de empate dirimirá el voto del Presidente del Comité.

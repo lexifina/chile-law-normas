@@ -1,0 +1,1 @@
+Artículo 6º El Comité de Bienestar podrá gestionar, con quien corresponda, la presentación de un proyecto para que funcione eventualmente el Jardín Infantil Municipal, en dependencia anexa a la Sala Cuna Municipal.
