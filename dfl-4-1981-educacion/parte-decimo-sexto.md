@@ -1,0 +1,1 @@
+Artículo décimo sexto: Para los fines previstos en este Título, se entenderá por alumno universitario aquel que hubiere cumplido los requisitos de ingreso a la universidad y se haya matriculado en ésta en una carrera que lo habilite para obtención de un título profesional o grado de licenciado.
