@@ -4,4 +4,4 @@ Corresponderá a dicha Secretaría desarrollar el procedimiento sumario y aplica
 a) Multa a beneficio fiscal de 3 a 20 unidades tributarias mensuales;
 b) Suspensión temporal del reconocimiento hasta por el plazo de 6 meses, y
 c) Pérdida del reconocimiento oficial.
-De la resolución que dicte el Secretario Regional Ministerial de Educación, podrá apelarse ante el Ministro de Educación dentro del plazo de 15 días hábiles contado desde la notificación de dicha resolución.
+De la resolución que dicte el Secretario Regional Ministerial de Educación, podrá apelarse ante el Subsecretario de Educación dentro del plazo de 15 días hábiles contado desde la notificación de dicha resolución.
