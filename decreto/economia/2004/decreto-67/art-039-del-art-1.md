@@ -1,0 +1,4 @@
+Artículo 39: Si del resultado de la verificación, solicitada por el cliente o consumidor o realizada según lo estipulado en el artículo 31, se comprueba que un medidor o sus equipos conexos registran con un error superior a la tolerancia establecida en las normas chilenas oficiales correspondientes, la empresa deberá proceder al inmediato reemplazo del medidor por otro que registre correctamente, mientras repara y calibra el medidor defectuoso.
+Una vez reparado el medidor deberá ser certificado por un organismo o laboratorio de certificación autorizado por la Superintendencia.
+Los costos asociados a la reparación, calibración y certificación del medidor serán de cargo de su propietario.
+Además, la empresa deberá recalcular y reliquidar los consumos anteriores de acuerdo a lo estipulado en los artículos 51 y 52.

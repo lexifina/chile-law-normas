@@ -1,0 +1,1 @@
+Artículo 94: Las empresas deberán informar en cualquier momento al reclamante o a su representante, previo requerimiento en tal sentido, del estado de los reclamos que éstos hubieren formulado, tanto en la oficina comercial en que se presentó el reclamo, como por vía telefónica. En todo caso, las empresas podrán establecer sistemas complementarios o alternativos de información.

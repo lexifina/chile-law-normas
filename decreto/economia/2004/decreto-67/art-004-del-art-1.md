@@ -1,0 +1,1 @@
+Artículo 4º: La Superintendencia será el organismo encargado de fiscalizar y supervigilar el correcto y oportuno cumplimiento del presente reglamento y de las resoluciones de carácter técnico y de seguridad que se dicten conforme a él.

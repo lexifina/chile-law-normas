@@ -1,0 +1,7 @@
+Artículo 9º: Las empresas concesionarias de servicio público de distribución de gas de red deberán conectar sus redes y prestar servicio de gas a las instalaciones del interesado, cuando éste lo solicite, siempre que se cumplan los siguientes requisitos, según corresponda:
+a) La solicitud cumpla con los términos de este reglamento;
+b) Los consumos previstos del interesado sean compatibles con la capacidad normal de la red de distribución de la empresa y no afecten negativamente las condiciones de seguridad de las instalaciones necesarias para prestar el suministro estipuladas en la normativa correspondiente;
+c) Las instalaciones del interesado se encuentren dentro de las zonas de servicio de la concesión; o bien se encuentren fuera de las zonas de servicio, pero dentro de las zonas de concesión, y corresponda una extensión de red según lo estipulado en la ley y en este reglamento;
+d) Las instalaciones del interesado se encuentren fuera de la zona de concesión, pero se conecten a las instalaciones de distribución del concesionario mediante redes propias o de terceros; y
+e) Las instalaciones del interesado y de los terceros propietarios de las redes de conexión, cuando corresponda, cumplan con las normas legales, reglamentarias y técnicas sobre la materia y con las instrucciones impartidas por la Superintendencia al respecto.
+Los requisitos señalados en este artículo serán también los exigibles para la modificación del servicio de gas.

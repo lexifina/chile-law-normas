@@ -1,0 +1,2 @@
+Artículo 72: Durante el período en que el servicio esté suspendido, serán de cargo del cliente o de quien haya suscrito la solicitud de servicio todas las obligaciones derivadas del servicio de gas, de acuerdo con el tipo de tarifa que tenga vigente la empresa para su servicio. Los demás cobros autorizados expresamente por el cliente o consumidor serán de cargo de quien los haya autorizado.
+Los cargos por corte y por reposición de servicio sólo procederán cuando éstos hayan sido efectivamente ejecutados por la empresa.

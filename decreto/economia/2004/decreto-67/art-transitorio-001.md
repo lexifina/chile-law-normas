@@ -1,0 +1,1 @@
+Artículo 1º: Los registros de empalmes y medidores y sus propietarios señalados en los artículos 24 y 28, respectivamente, serán exigibles a las empresas distribuidoras o suministradoras, sean o no concesionarias, dentro del plazo de un año contado desde la entrada en vigencia de este Reglamento.

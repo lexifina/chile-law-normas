@@ -1,0 +1,2 @@
+Artículo 99: La Superintendencia resolverá de conformidad con el mérito de los antecedentes, notificando su resolución al reclamante y la empresa, y conferirá un plazo para que ésta sea cumplida.
+La Superintendencia podrá disponer la acumulación de revisiones, a otras más antiguas con las que guarde identidad sustancial o íntima conexión, o su desacumulación, emitiendo una sola resolución al respecto.
