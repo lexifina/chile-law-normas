@@ -1,0 +1,3 @@
+PRORROGA EN LA FORMA Y CONDICIONES QUE INDICA LA FACULTAD CONCEDIDA EN EL ARTICULO 2° DE LA LEY 9,111 AL DIRECTOR GENERAL DE SANIDAD
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
