@@ -1,0 +1,6 @@
+Cursa con alcance decreto Nº 170, de 1977, del Ministerio del Trabajo y Previsión Social
+Nº 47.031.- Santiago, 1º de Agosto de 1977.
+La Contraloría General ha tomado razón del decreto del rubro, que fija la planta del personal de la Caja de Previsión Social de los Empleados Municipales de Santiago y su ubicación en la Escala Unica de Sueldos documento que no constituye un decreto supremo propiamente tal sino que un decreto con fuerza de ley, por haber sido dictado en virtud de la facultad que el inciso 2º del artículo 11 del D.L. Nº 1.605, de 1976, delegara en el Presidente de la República-, pero debe hacer presente, relativamente a la norma de su artículo 4º, que desde el momento en que esa institución previsional ha sido incorporada a la enumeración de entidades del artículo 1º del D.L. Nº 249, de 1973, su personal se encuentra sometido a todas las disposiciones de este ordenamiento, entre otras, a la del artículo 21, sobre jornada de trabajo.
+Con el alcance indicado se da curso al decreto Nº 170, de 1976, del Ministerio del Trabajo y Previsión Social.
+Dios guarde a US.- Héctor Humeres M., Contralor General de la República.
+Al señor Ministro del Trabajo y Previsión Social Presente.
