@@ -1,0 +1,2 @@
+APRUEBA REAVALUO DE BIENES RAICES NO AGRICOLAS Núm. 366.- Caldera, 22 de Mayo de 1995.- Vistos: Lo establecido en el Art. 2° de la Ley N° 19.380, que establece modalidades de aplicación de los Reavalúos de los Bienes Raíces no Agrícolas, el acuerdo del Concejo, adoptado en Sesión Ordinaria del 17 de Mayo de 1995, y conforme a las facultades que me confiere la Ley N° 18.695 de 1988, Orgánica Constitucional de Municipalidades.
+Decreto:
