@@ -1,0 +1,1 @@
+Artículo único: Prorrógase por un nuevo período de dos años, a contar del 23 de agosto de 1998, el nombramiento del señor Rodolfo Arenas Romero, como representante del Colegio de Periodistas de Chile A.G. ante el Consejo de Calificación Cinematográfica.
