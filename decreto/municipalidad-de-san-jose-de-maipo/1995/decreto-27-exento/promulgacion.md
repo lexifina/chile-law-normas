@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región Metropolitana, anótese, publíquese en el Diario Oficial de la República, comuníquese, transcríbase y archívese.- Miguel Márquez Olivares, Alcalde.- Alejandro Fuentes Galaz, Secretario Municipal Suplente.
