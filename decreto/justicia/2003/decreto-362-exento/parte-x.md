@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Coral Universitaria de Chile", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de junio de 2001 y 3 de enero de 2002, otorgadas en la Notaría Pública de Coquimbo de don Sergio Yáber Lozano.
