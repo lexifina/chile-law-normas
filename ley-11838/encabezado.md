@@ -1,0 +1,3 @@
+LIBERA DE DERECHOS DE INTERNACION, DE ALMACENAJE, ETC., AL CAMION QUE SEÑALA, DESTINADO A LOS SERVICIOS DE ASEO DE LA MUNICIPALIDAD DE IQUIQUE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
