@@ -15,8 +15,7 @@
 -Color : Blanco
 -Motor : 290899
 -R.N.V.M. : LE-5007-K
--Patente : LH-5007
--Sigla : 06-KDCH-466
+-Patente : LE-5007 -Sigla : 06-KDCH-466
 -Vehículo : Camioneta
 -Marca : Chevrolet
 -Modelo : Luv. 2.300
