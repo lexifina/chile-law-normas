@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que, sin aumentar la dotacion de planta, incorpore en el Ejército, en el empleo de sarjento mayor de infantería, a don Alfredo Schonnemayer.
