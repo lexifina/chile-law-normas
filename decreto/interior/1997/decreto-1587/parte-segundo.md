@@ -1,0 +1,1 @@
+Artículo segundo: Déjese establecido que la autorización para comprar que se otorga por el presente Decreto a la sociedad antes individualizada, sólo le habilitará para destinar el inmueble a las finalidades que se señalan.
