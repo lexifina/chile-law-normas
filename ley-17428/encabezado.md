@@ -1,0 +1,2 @@
+MODIFICA INCISO PRIMERO DEL ARTICULO PRIMERO DE LA LEY N° 17.415
+Por cuanto el Congreso Nacional ha dado su
