@@ -1,0 +1,3 @@
+APRUEBA "MODIFICACION Y PUBLICACION AL PROYECTO PLAN REGULADOR COMUNAL DE CALDERA, SECTOR PUNTA PESCADORES, BAHIA INGLESA, CALDERA"
+Núm. 297.- Caldera, 16 de julio de 2002.- Vistos: El Ord. Nº 005 de fecha 16.03.99 del Concejo Comunal en que se aprueba la tramitación legal del proyecto "Modificación al Plan Regulador de Caldera, Sector Punta Pescadores, Bahía Inglesa, Caldera", el Dto. Nº 863 de fecha 16.07.99 que aprueba Acta, el Ord. Nº 738 de fecha 26.06.02 del Minvu, y las atribuciones que me confiere la Ley Nº 18.695, Orgánica Constitucional de Municipalidades con sus modificaciones posteriores.
+D e c r e t o:
