@@ -1,0 +1,1 @@
+Modifíquese la ordenanza Municipal en su Art. No. 10 Punto No. 3 en el sentido de dejar exento de pago de permisos de edificaciones municipales a construcciones que se realicen a través del Subsidio Habitacional de superficie inferior a 52 m2. a contar de Diciembre de 1989.
