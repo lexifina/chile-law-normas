@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Sr. Ministro Secretario General de la Presidencia don Juan Villarzú Rohde, por el período comprendido entre el 9 al 14 de junio de 1998, ambas fechas inclusive.
