@@ -1,0 +1,1 @@
+Artículo 23: La elección de los consejeros se realizará en asambleas separadas por estamento. En cada estamento serán elegidos 3 consejeros titulares y 2 suplentes, según el orden de prelación que determine el número de votos obtenidos por cada uno de los candidatos.

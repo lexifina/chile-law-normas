@@ -1,0 +1,2 @@
+Artículo 18: El Alcalde deberá disponer la publicación en un diario de mayor circulación de la comuna, con la debida anticipación, el hecho de haberse abierto el registro, indicando las fechas en que éste permanecerá abierto con el objeto de permitir la inscripción del mayor número de organizaciones o actividades de la comuna.
+Sin perjuicio de lo anterior, el municipio podrá disponer la fijación de carteles en las sedes municipales y centros comunitarios, como asimismo utilizar cualquier otro medio de publicidad tendiente a este objeto.
