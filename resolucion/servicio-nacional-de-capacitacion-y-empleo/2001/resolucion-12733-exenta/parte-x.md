@@ -1,0 +1,2 @@
+1.- Revócase la autorización otorgada al organismo técnico de capacitación "Sindicato de Trabajadores de la Empresa Compañía Minera El Indio" S.T.I. Capacitación, RUT 70.722.000-7, para actuar como organismo técnico de capacitación, cancelándose su inscripción en el Registro Nacional pertinente.
+2.- Notifíquese la presente resolución al organismo sancionado mediante carta certificada y publíquese un extracto de la misma en el Diario Oficial, dentro del plazo de treinta días contados desde la fecha de su dictación.
