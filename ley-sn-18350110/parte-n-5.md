@@ -1,0 +1,1 @@
+5º El poseedor de un manuscrito póstumo que contenga correcciones de una obra del mismo autor, publicada en vida, gozará por diez años improrrogables de propiedad, siempre que presente dicho manuscrito a la justicia ordinaria dentro del año siguiente al fallecimiento del autor, y pruebe ser lejítimo.

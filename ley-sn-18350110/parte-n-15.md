@@ -1,0 +1,1 @@
+15. Si alguno reimprimiere, grabare, imitare una obra ajena, ó de cualquiera manera contraviniere a las disposiciones de esta lei, podrá el interesado denunciarle ante el juez quien le juzgará sumariamente con arreglo a las leyes vijentes sobre usurpación de propiedad ajena.
