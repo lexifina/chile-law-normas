@@ -1,0 +1,3 @@
+ARTICULOS TRANSITORIOS (ARTS. 1TRANS-3TRANS)
+ARTICULO 1° El Registro Nacional deberá destinar una parte fija de sus ingresos anuales con el objeto de crear un fondo para la construcción o adquisición de una sede social. Para tal efecto abrirá una cuenta especial en el Banco del Estado de Chile donde deberán depositarse los fondos a medida que se perciban.
+El Consejo Nacional podrá disponer una inversión de dichos fondos a fin de evitar su desvalorización. Asimismo y en la medida que los recursos lo permitan, el Consejo Nacional podrá acordar que tales ingresos puedan aplicarse a la construcción o adquisición de sedes sociales para provincias.
