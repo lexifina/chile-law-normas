@@ -1,0 +1,1 @@
+Artículo 1º transitorio.- Las disposiciones del presente reglamento regirán a partir de su publicación en el Diario Oficial, y no se aplicarán a los subsidios correspondientes a los llamados para la atención del sector rural efectuados con anterioridad a su vigencia, los que se regirán por las normas conforme a las cuales se efectuaron los llamados correspondientes.
