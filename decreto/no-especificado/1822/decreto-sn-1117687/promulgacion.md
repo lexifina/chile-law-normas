@@ -1,0 +1,1 @@
+Insértese este decreto en la Gaceta Ministerial, de que se pasará un ejemplar a cada uno de los individuos de la junta para que empiece a funcionar sin que sea necesario otro despacho.-O'Higgins.-Echeverría.
