@@ -1,0 +1,1 @@
+Artículo 1°. En el presente año, el plazo a que se refiere el artículo 6° de la ley 13.039, se entenderá cumplido siempre que la Junta de Adelanto de Arica someta a la aprobación del Presidente de la República, antes del 1° de diciembre de este año, los presupuestos a que se refiere dicho artículo.
