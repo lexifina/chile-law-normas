@@ -1,0 +1,3 @@
+Artículo único: Introdúcense las siguientes modificaciones al Decreto Supremo N° 1.167 de Hacienda, de 20 de Diciembre de 1990, que autoriza la contratación de una línea de crédito externa con un Consorcio de Bancos Suizos por la suma total de SFR 39.000.000.
+1. En el número 2 párrafo 1°, en lo referente al objetivo de la línea de crédito, agrégase, después de la expresión "financiar", la palabra "parcialmente".
+2. En el número 2, en lo referente al objetivo de la línea de crédito, agrégase un párrafo tercero, el cual expresará lo siguiente: "Lautilización de estos cursos se complementará con una donación de SFR 21.000.000, que para estos mismos fines efectuará el Gobierno Suizo".
