@@ -1,0 +1,1 @@
+- Jaime Gálvez Fuenza, Alcalde.- Catalina Chacón Espinoza, Secretaria Municipal.
