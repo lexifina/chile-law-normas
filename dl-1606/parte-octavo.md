@@ -1,0 +1,1 @@
+ARTICULO OCTAVO.- Las modificaciones al decreto ley N° 826, de 1974, contenidas en las letras c) y d) del artículo anterior, regirán a contar de la fecha de publicación del presente decreto ley, y la establecida en la letra e), regirá a contar del 1° de Enero de 1977.

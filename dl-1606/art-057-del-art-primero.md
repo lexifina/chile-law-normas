@@ -1,0 +1,4 @@
+Artículo 57°- Los vendedores y prestadores de servicios afectos al impuesto del Título II deberán emitir notas de crédito por los descuentos o bonificaciones otorgados con posterioridad a la facturación a sus compradores o beneficiarios de servicios, como, asimismo, por las devoluciones a que se refieren los números 2° y 3° del artículo N° 21°.
+Igualmente, los vendedores y prestadores de servicios deberán emitir notas de débito por aumentos del impuesto facturado.
+Las notas mencionadas en los incisos anteriores deberán ser extendidas con los mismos requisitos y formalidades que las facturas y boletas, y en ellas deberá indicarse separadamente, cuando proceda, el monto del impuesto del Título II que corresponda.
+Las notas de crédito y de débito estarán exentas de los tributos contenidos en el decreto ley N° 619, de 1974.

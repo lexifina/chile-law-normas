@@ -1,0 +1,6 @@
+Artículo 71°- Todo mandato que se otorgue entre particulares o entre un particular y un comerciante en vehículos motorizados para la venta, permuta o transferencia a cualquier título de esta clase de vehículos, deberá extenderse en formularios especiales.
+Dichos mandatos deberán ser autorizados por funcionario competente del Servicio de Impuestos Internos, en la forma que indique el Reglamento, y su vigencia será de 90 días.
+La delegación del mandato hecha por el mandatario o comisionista en favor de terceros deberá sujetarse a las mismas formalidades antes señaladas.
+En caso de revocación de los mandatos a que se refiere este artículo, deberá darse una comunicación escrita al Servicio de Impuestos Internos en la forma que establezca el Reglamento.
+Los comerciantes en vehículos motorizados que actúen como mandatarios en las ventas de dichos vehículos, serán responsables, solidariamente con sus mandantes, del pago del impuesto correspondiente.
+Las normas anteriores no se aplicarán a los mandatos que consten por escritura pública.

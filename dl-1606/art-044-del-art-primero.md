@@ -1,0 +1,1 @@
+Artículo 44°- Los suministros de gas combustible y energía eléctrica hechos a los consumidores, estarán afectos a un impuesto especial del 20%, que se aplicará sobre el precio de venta. Este impuesto no afectará a las ventas de gas licuado de petróleo, excepto en lo que se refiere en el inciso primero del artículo 43°.
