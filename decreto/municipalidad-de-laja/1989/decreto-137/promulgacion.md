@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial, infórmese a la Intendencia Regional, Gobernación Provincial, dése copia al Juzgado de Policía Local y Departamentos Municipales.- Joel Rosales Guzmán, Alcalde.- Leslie Smith Clavería, Secretaria Municipal.
