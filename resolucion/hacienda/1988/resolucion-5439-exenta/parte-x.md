@@ -1,0 +1,2 @@
+1.- Elimínase del Tercer Protocolo Modificatorio del Acuerdo de Alcance Parcial No. 3 el ítem 87.01.1.99 de la NABALALC.
+2.- Intercálase en el mismo Protocolo indicado, los ítems 87.01.2.01 comprensivo de los "Tractores de Carretera para semirremolques" y 87.01.2.99 "Los demás" con la observación "forestales de cuatro ruedas", ambos con una Preferencia Arancelaria de 30% sobre el Arancel general para terceros países.
