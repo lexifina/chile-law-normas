@@ -1,5 +1,4 @@
 COMPLEMENTA RES. N° 2.383 DE 1981, RESPECTO A CONTROL OBLIGATORIO DE "NEMATODO DORADO DE LA PAPA"
-(Resolución)
 Santiago, 14 de Enero de 1986.- Hoy se resolvió lo que sigue:
 Núm. 39 exenta.- Visto: Lo dispuesto en el Decreto Ley N° 3.557, de 1980 sobre Protección Agrícola; lo dispuesto en las Res. N° 2.383, de 1981 que establece el control obligatorio de la plaga "nematodo dorado"; la Res. N° 832, de 1985 y las facultades legales que invisto como Director Ejecutivo.
 Considerando:
