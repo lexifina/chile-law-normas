@@ -1,0 +1,2 @@
+1.- Créase a contar del día 19 de abril de 2004, en la comuna de Talcahuano una Junta Inscriptora permanente cuya circunscripción electoral se denominará "Medio Camino", cuyo territorio jurisdiccional será el comunal.
+2.- La Junta Inscriptora que se crea funcionará, en período ordinaria, los siete primeros días hábiles de los meses de junio, julio y agosto de cada año, y en los períodos extraordinarios que contempla la letra b) del inciso 1º del artículo 35 de la ley Nº18.556.
