@@ -1,0 +1,1 @@
+Pónese término, a contar del 0l de Noviembre de 1986, a la subrogancia de Director del Servicio de Salud Atacama del Dr. Alejandro Núñez Araya, RUN. 6.027.900-4, dispuesta por Decreto Supremo Nº 44, de 1986.
