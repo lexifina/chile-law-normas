@@ -1,0 +1,1 @@
+Artículo 16.- A los funcionarios o empleados del Servicio de Tesorería que intervengan en la recepción de las declaraciones, les serán aplicables las prohibiciones contendidas en el artículo 92º de la Ley de la Renta.
