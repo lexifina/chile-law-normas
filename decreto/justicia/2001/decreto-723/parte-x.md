@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Organilleros de Chile", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de diciembre de 2000 y 7 de junio de 2001, otorgadas ante los Notarios Públicos de Valparaíso, don Sergio Yáber Lozano y don Nazael Riquelme Espinoza, respectivamente.
