@@ -1,0 +1,1 @@
+Artículo 2°.- La promoción y publicidad de planes y forma de operar por parte de las Administradoras deberá ajustarse, a contar desde la fecha de publicación del presente decreto ley, a las normas de operación que éste señala.
