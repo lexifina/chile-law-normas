@@ -1,0 +1,2 @@
+Artículo único. Auméntase, por gracia, la pensión de que disfruta doña Rebeca Martínez viuda de Steck a la suma de $ 15.000 mensuales.
+El mayor gasto que demande 1a aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
