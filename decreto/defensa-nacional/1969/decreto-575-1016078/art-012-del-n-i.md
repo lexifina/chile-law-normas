@@ -1,0 +1,2 @@
+Artículo 12º.- En el mes de Septiembre de cada año, el Director designará una Comisión integrada por el Director de la Escuela Naval, un representante de los Armadores y uno del Sindicato Profesional de Oficiales para fijar las vacantes a los cursos de Oficiales de la Marina Mercante de la Escuela Naval.
+Esta Comisión resolverá además los concursos que deban realizarse para llenar las vacantes de las especialidades de Electricidad, Comunicaciones y Administración.

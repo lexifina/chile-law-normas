@@ -1,0 +1,1 @@
+Artículo 65.o- Los candidatos que fueren reprobados en requisitos, se considerarán rechazados del examen y deberán presentarse nuevamente a rendir las pruebas en el período siguiente. La Comisión que la facultada para fijarles un cierto número de cálculos que deberán presentar en reemplazo de los que fueron rechazados.

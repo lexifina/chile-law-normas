@@ -1,0 +1,1 @@
+Artículo 55.o- Los candidatos acreditarán que cumplen con los requisitos correspondientes antes de los días quince de Febrero, quince de Junio y quince de Octubre, respectivamente, de acuerdo al período de exámenes en que se presenten. La presentación de la Memoria Profesional se atendrá a lo dispuesto en el artículo 49.o.

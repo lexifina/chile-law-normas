@@ -1,0 +1,1 @@
+Artículo 37°- Los Oficiales de Naves Especiales para obtener los Títulos mencionados en el artículo anterior, deberán cumplir con los requisitos y exámenes que se establecen en los artículos pertinentes de este Reglamento.
