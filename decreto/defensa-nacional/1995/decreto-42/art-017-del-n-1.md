@@ -1,0 +1,1 @@
+Artículo 17. las garantías se ejecutarán y se harán efectivas toda vez que el proveedor o vendedor no dé cumplimiento a lo establecido en las Bases Administrativas Generales de Presentación a la Propuesta y de Especificaciones Técnicas, en los documentos que las reemplacen o modifiquen, y en los contratos que se celebren.
