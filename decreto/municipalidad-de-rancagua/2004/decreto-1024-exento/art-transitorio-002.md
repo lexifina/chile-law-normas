@@ -1,0 +1,12 @@
+Artículo 2º.- La I. Municipalidad de Rancagua, podrá otorgar permisos precarios, en forma temporal y para faena o extracción mecanizada, a personas naturales o jurídica, para extracción de áridos en los tramos determinados en el Plano de Zonificación destinados a Concesiones, siempre y cuando estos se muestren disponibles para tales efectos.
+Este Permiso será otorgado por el Alcalde previo informe favorable de la Dirección de Obras de la I. Municipalidad de Rancagua, este permiso no podrá extenderse por un período superior a seis meses. Para los efectos de la obtención del permiso respectivo temporal, los interesados deberán presentar los siguientes antecedentes:
+a) Solicitud por escrito para ocupar algún tramo de los contemplados en el Plano de Zonificación.
+b) Cantidad de m3. (metros cúbicos a extraer) c) Período o plazo del permiso
+d) Identificación de la maquinaria o equipo mecanizado que utilizará en la faena.
+e) Compromiso notarial de que en un plazo de 30 días corridos, a contar de la fecha del permiso, elaborará e iniciará los tramites de aprobación del proyecto de explotación de áridos ante la Dirección de Obras Hidráulicas, del Ministerio de Obras Públicas.
+f) Al momento de suscribir el contrato, presentar boleta bancaria para garantizar el fiel cumplimiento del contrato y la correcta ejecución de proyecto y la correcta restitución del Bien Nacional, extendida a nombre de la I. Municipalidad de Rancagua, por un monto equivalente a 50 U.T.M., que cubra el período del permiso, más 60 días.
+El permisionario deberá dar cumplimiento a todas las normas y condiciones relacionadas con la explotación mecanizada contenida en la presente Ordenanza.
+El permisionario deberá pagar los derechos municipales de extracción de áridos y de ocupación de Bienes Nacionales establecidos en la Ordenanza Local de Derechos Municipales por Permisos, Concesiones y Servicios.
+Si el Permiso tiene además por objeto el ejercicio de una actividad comercial, ésta estará gravada con el pago de contribución de patente municipal.
+El monto de los derechos, los períodos y forma de pago de los mismos, se establecerán en el respectivo decreto y el contrato que se suscriba al efecto.
+Si transcurrido el plazo señalado en la letra (e) de este artículo, no se hubiere realizado trámite alguno para obtener la aprobación del proyecto de explotación, la I. Municipalidad pondrá término al permiso otorgado y hará efectiva la boleta de garantía, ordenando la restitución del bien nacional respectivo.
