@@ -1,0 +1,1 @@
+Segundo: Corresponderá al Instituto Nacional de Normalización publicar una minuta de la presente resolución en el Diario Oficial y el texto íntegro de esta norma en la Revista Chilena de Racionalización, órgano oficial del citado Instituto.
