@@ -1,0 +1,2 @@
+Artículo 2.o La Jefatura de Unidades da Carabineros, en Lista de Revista de Comisario del personal, reconocerá el derecho a quinquenios, anotando la fecha desde la cual corresponde el goce del referido beneficio.
+Previa la documentación correspondiente, las Jefaturas de Unidades, en las Listas ya mencionadas, reconocerán el número de cargas de familia por las cuales el personal tiene derecho a la asignación estatuida por esta ley.
