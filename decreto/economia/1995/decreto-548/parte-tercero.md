@@ -1,0 +1,1 @@
+Artículo tercero: La presión de diseño para el gasoducto será de 9,93 Mpa, la cual también corresponde a la máxima presión operacional de diseño. La presión mínima de entrega en las puertas de la ciudad o city gate será de 3,45 Mpa.
