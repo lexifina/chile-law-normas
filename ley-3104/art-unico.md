@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Prorróganse por el plazo de un año, contado desde la fecha de la promulgacion de la presente lei, los efectos de las leyes números 2,913 i 3,064, de 3 de Agosto de 1914 i de 16 de Febrero del presente año, respectivamente.
