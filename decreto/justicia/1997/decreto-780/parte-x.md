@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "International Life Sciences Institute Sur-Andino" que podrá usar también el nombre de "Ilsi Sur-Andino", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de noviembre de 1996 y 22 de mayo de 1997, ambas otorgadas ante el Notario Público de Santiago, don Raúl Undurraga Laso.
