@@ -1,0 +1,4 @@
+CREA CONSEJO CONSULTIVO NACIONAL DE SALUD Núm. 5 exento.- Santiago, 30 de Abril de 1990.- Visto:
+Que es conveniente restablecer el Consejo Consultivo Nacional de Salud, como órgano asesor de este Ministerio, en la formulación de las políticas y planes nacionales de salud e instrumento de coordinación e integración con las actividades de otros sectores institucionales;
+-Que esta medida no se opone a lo dispuesto por el inciso final del artículo 28 de la ley N° 18.575, modificado por la ley N° 18.891, en cuanto se trata de un organismo superior de consulta y asesoría; y Teniendo presente: Lo prescrito en los artículos 4°, 6°, 9° y 15 del decreto ley N° 2.763, de 1979; 1°, 3°, 6°, 7°, 9°, 12, 30 y 31 del decreto supremo N° 395, de 1979, del Ministerio de Salud y 1°, párrafo I, N° 6 de la ley N° 16.436
+Decreto:
