@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios del señor Ricardo Boizard Bastidas, 8 años que sirvió el cargo de Diputado al Congreso Nacional, durante el período comprendido entre los años 1932 a 1941.
