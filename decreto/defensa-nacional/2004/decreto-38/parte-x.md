@@ -1,0 +1,1 @@
+Derógase el decreto supremo (Av.) Nº 359 de 06.May.1998, por el cual se aprobó Plano que determina Zonas de Protección para el aeródromo militar de "Colina", ubicado en la Comuna de Colina, Provincia de Chacabuco, Región Metropolitana, según Plano Nº PP-96-02, escala 1:10.000, y que definió las zonas de protección y restricción de altura para el mismo se indica.
