@@ -1,0 +1,1 @@
+Desígnase a don Andrés Bianchi Larré, Presidente del Consejo del Banco Central de Chile, como Gobernador Propietario, en representación del Gobierno de Chile, ante el Fondo Monetario Internacional, en reemplazo de don Manuel Concha Martínez.
