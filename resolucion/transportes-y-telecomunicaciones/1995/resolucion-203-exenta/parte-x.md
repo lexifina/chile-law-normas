@@ -1,0 +1,1 @@
+Suspéndase el día viernes 15 de septiembre de 1995, a partir de las 15:00 hrs., la restricción vehicular dispuesta por Resolución Exenta N° 197, publicada en el Diario Oficial de fecha 1 de septiembre de 1995.
