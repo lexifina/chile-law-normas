@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº 100, DE 1993
+Núm. 177.- Santiago, 8 de octubre de 2003.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 19.880; los D.S. Nº 455 y Nº 677, ambos de 1992, Nº 100 de 1993 y Nº 201 de 1998, todos del Ministerio de Economía, Fomento y Reconstrucción, en la resolución Nº 520 de 1996 de la Contraloría General de la República; el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; el Acta Nº 5 de fecha 5 de abril de 1993 y Nº 104 de fecha 18 de octubre de 2002, ambas del Consejo de Investigación Pesquera.
+Considerando:
+Que, es un deber del Estado adoptar las medidas necesarias a fin de lograr una efectiva protección y un aprovechamiento integral de los recursos hidrobiológicos.
+Que, conforme al artículo 3 de la Ley de Bases Generales de la Administración del Estado, los órganos de éste deberán observar, entre otros, los principios de eficiencia, coordinación e impulsión de oficio del procedimiento.
+Que, se ha constatado que es posible mejorar la gestión y el procedimiento de los llamados a concurso público de proyectos financiados por el Fondo de Investigación Pesquera, a través de incorporar nuevos instrumentos y modalidades de trabajo.
+Que, en el Acta Nº 104 del Consejo de Investigación Pesquera, de fecha 18 de octubre de 2002, se aprobó la modificación de las Bases Administrativas de los Concursos Públicos de Proyectos Financiados por el Fondo de Investigación Pesquera,
+D e c r e t o:
