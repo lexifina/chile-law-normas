@@ -1,0 +1,1 @@
+Artículo 6º.- Las Inspecciones de Impuestos Internos remitirán a la Tesorería Comunal respectiva, al día siguiente, los cheques y vales-vista recibidos, con el triplicado del comprobante de ingreso, junto a una nómina en duplicado en la que se especificará el número correlativo de ingreso, nombre del contribuyente, fecha y monto de la suma pagada.

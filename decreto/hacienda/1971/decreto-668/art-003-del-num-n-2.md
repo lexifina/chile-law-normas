@@ -1,0 +1,1 @@
+Artículo 3º.- Cuando la declaración y el pago lo efectúe el contribuyente en alguna Inspección de Impuestos Internos, la cancelación del impuesto deberá hacerse únicamente con cheque cruzado o vale-vista a la orden del Tesorero Comunal que corresponda. Cuando el pago se efectúe en la Tesorería, podrá hacerse, además, en dinero efectivo.

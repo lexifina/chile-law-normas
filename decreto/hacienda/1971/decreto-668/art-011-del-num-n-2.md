@@ -1,0 +1,1 @@
+Artículo 11º.- Los contribuyentes que soliciten prórroga para declarar, y aun cuando ésta les fuere concedida por motivos justificados, deberán cancelar la cuota o cuotas vencidas, al presentar la declaración conforme a lo establecido por el artículo 12º.
