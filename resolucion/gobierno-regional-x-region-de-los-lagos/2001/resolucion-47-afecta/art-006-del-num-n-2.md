@@ -1,0 +1,1 @@
+Artículo 6.- Modifíquese el trazado de Avenida Volcán Hornopirén en el sentido de desplazar su eje hacia el norte entre calle Sargento Silva y tramo J-K del Polígono de Estudio y aumentando su ancho a 40 m.

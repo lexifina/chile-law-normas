@@ -1,0 +1,9 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE PUERTO MONTT, SECTOR LA PALOMA PONIENTE
+Núm. 47 afecta.- Puerto Montt, 4 de julio de 2001.- Vistos:
+a) El decreto exento Nº 0306 de 18/01/2001, de la Y.
+Municipalidad de Puerto Montt, por el cual se aprueba la modificación al Plan Regulador Comunal de esta comuna, según el Plano Código PRC-PMO-M 03-2000, denominado "Modificación Plan Regulador Comunal de Puerto Montt, Sector La Paloma Poniente", elaborado a escala 1:500, por el Asesor Urbanista de la I. Municipalidad de Puerto Montt;
+b) La Res. Ex. Nº 098, de 01/02/01, de la Seremi de Vivienda y Urbanismo de esta región, la que aprueba el Informe Técnico del 31/01/01, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Puerto Montt, en el Sector La Paloma Poniente;
+c) El oficio Nº 0170 de 01/02/01, del Seremi de Vivienda y Urbanismo de esta región, por el que remite el Informe Técnico indicado en el Vistos b) de esta resolución;
+d) El certificado Nº 055, de 14/06/01 del Secretario Ejecutivo del Core, que informa que en la sesión ordinaria Nº 12, de 13/06/01, el Core aprobó la modificación al Plan Regulador Comunal de Puerto Montt;
+e) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº 47 (V y U) de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la Ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nº 520 de 1996, de la Contraloría General de la República y el D.S. 0547 del 19 de junio del 2001 de Interior, que me designa como Intendente Regional,
+R e s u e l v o:
