@@ -1,14 +1,18 @@
 ARTICULO 2° El encasillamiento de los profesores se
 regirá por las reglas que a continuación se señalan:
-1) El personal docente superior de la enseñanza prebásica, diferencial y media será encasillado discrecionalemnte en los escalafones a que se refiere el artículo 24, con la asignación de antigüedad que le corresponda a los años de servicios que tenga en el sector público, con un máximo de hasta 30 años.
+1) El personal docente superior de la enseñanza prebásica, básica, diferencial y media, será
+encasillado en el grado del artículo 24 que corresponda al cargo que sirve en los establecimientos ya reclasificados y gozará del derecho a reconocimiento de asignación bienal por los años de servicios que tenga en el sector público, con un máximo de hasta 30 años.
 2) El personal docente propiamente tal será encasillado según las reglas indicadas en los números
 siguientes, en un determinado grado y con el número de bienios que le corresponda.
 Los años de servicios computables para estos efectos son los efectivos que tenga en el sector público.
 La asignación de bienios se incrementará, desde la fecha del decreto de encasillamiento, de acuerdo con las reglas generales aplicables al personal afecto a la Escala Unica de Remuneraciones.
-3) Se considerará en este encasillamiento al personal que tenga nombramiento, ya sea en calidad de
-propietario, interino o suplente, y a aquel personal que haya asumido funciones según las normas legales
+3) Se considerará en este encasillamiento al
+personal que tenga nombramiento, ya sea en calidad de
+propietario, interino o suplente, y a aquel personal que
+haya asumido funciones según las normas legales
 vigentes.
-4) El personal docente titulado en la enseñanza básica, será encasillado:
+4) El personal docente titulado en la enseñanza
+básica, será encasillado:
 a) Con 0 a menos de 2 años de servicios, en grado 20
 y 0 bienio.
 b) Con 2 a menos de 4 años de servicios, en grado 20
