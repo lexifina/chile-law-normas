@@ -1,0 +1,1 @@
+Artículo 8°: Si las obras objeto de un Permiso, no se ejecutaren dentro del plazo determinado, la empresa contratista deberá solicitar ampliación de plazo, debiendo pagar por el mayor tiempo los derechos correspondientes.
