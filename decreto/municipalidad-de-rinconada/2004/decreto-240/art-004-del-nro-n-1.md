@@ -1,0 +1,1 @@
+Artículo Nº 4 Las instituciones registradas deberán mantener actualizados sus antecedentes e informar a la Municipalidad de Rinconada toda variación o modificación que se produzca en alguno de los datos contendidos en el Registro.
