@@ -1,0 +1,1 @@
+Apruébanse como Normas Generales de Certificación de Semillas las contenidas en el documento anexo, remitido por Ord. Nº 2.342, de 15 de Noviembre de 1978, de la División de Protección Agrícola del Servicio y suscrito por el Director de la citada División, cuyo texto se tendrá como parte integrante de esta resolución.
