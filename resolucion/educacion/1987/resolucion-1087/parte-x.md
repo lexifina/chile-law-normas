@@ -1,0 +1,2 @@
+1.- Autorízase la compra de un pasaje, vía aérea, de ida y regreso, Santiago - Lima - Santiago, a nombre de don César Octavio Muller Leiva.
+2.- El gasto que demande el cumplimiento de la presente resolución, se imputará al Subtítulo 22 "Bienes y Servicios de Consumo", Item 17 "Servicios Generales", Asignación 004 "Gastos de Representación", del Presupuesto de Secretaría y Administración General del Ministerio de Educación Pública.
