@@ -1,0 +1,2 @@
+Artículo único: Modifícase el Reglamento para Contratos de Obras Públicas en el sentido de sustituir el inciso segundo del artículo 145 por el seguiente:
+"Sin perjuicio de lo señalado en el inciso precedente, cuando circuntancias especiales lo requieran, y previa autorización del Director General de Obras Públicas, se podrá estipular en las bases administrativas especiales de los contratos, una forma de pago distinta" en conformidad a la legislación vigente.
