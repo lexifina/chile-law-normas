@@ -1,0 +1,1 @@
+Artículo 43º Las peticiones y reclamos serán hechos directamente por el interesado, por escrito, al Jefe directo del trabajador o al Jefe de Personal para el trámite necesario ante el Servicio, o bien a otra Jefatura del Servicio de superior jerarquía que las mencionadas, pero respetando el conducto regular en la medida que las circunstancias del caso lo permitan.

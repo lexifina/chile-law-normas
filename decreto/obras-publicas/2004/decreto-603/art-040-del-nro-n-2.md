@@ -1,0 +1,1 @@
+Artículo 40º Dicha constitución y/o afiliación a las Asociaciones de Funcionarios existentes en el interior del Ministerio de Obras Públicas, y la opción de ejercer cargos directivos dentro de ellas, se efectuará en conformidad a la ley Nº 19.296.

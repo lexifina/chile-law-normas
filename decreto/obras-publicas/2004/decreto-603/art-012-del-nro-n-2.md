@@ -1,0 +1,2 @@
+Artículo 12º La Jornada Ordinaria de Trabajo será de 45 horas semanales, a excepción de los trabajadores que se desempeñen en faenas, que será de 44 horas semanales, distribuida de lunes a viernes en conformidad al horario de trabajo fijado por la Subsecretaría de Obras Públicas.
+En los casos en los cuales se contraten trabajadores por jornadas parciales se estará a lo dispuesto en el artículo 40 bis y siguientes del D.F.L. Nº 1 de 31 de julio de 2002.

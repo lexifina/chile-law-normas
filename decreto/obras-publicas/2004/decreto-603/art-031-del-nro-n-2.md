@@ -1,0 +1,1 @@
+Artículo 31º Las licencias deberán ser presentadas dentro del plazo de tres días hábiles contados desde la fecha de iniciación de la licencia, y en su tramitación deberán ajustarse a las normas establecidas en el D.F.L. Nº 44, de 1978, del Ministerio del Trabajo y Previsión Social y posteriores modificaciones.
