@@ -1,0 +1,2 @@
+1.- Declárase Oficial e Internacional la Exposición Internacional de Maquinarias, Equipos e Insumos para el Sector Agropecuario, Agroindustrial, Horticultura, Fruticultura, Floricultura y Jardín Expoagro '2000, organizada por la Sociedad Nacional de Agricultura-Federación Gremial, a efectuarse en el recinto denominado Fisa-Maipú, entre los días 6 y 9 de septiembre de 2000, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº11.534.
