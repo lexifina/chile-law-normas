@@ -1,0 +1,1 @@
+1º.- Apruébase la modificación del Plan Regulador Comunal de Graneros y del Plan Regulador Intercomunal de Rancagua, referido a la Vialidad Interna del Sector Nor/Oriente de la Zona Urbana de Graneros, de acuerdo a los Planos 1/1, 2/2 y su correspondiente Ordenanza de fecha junio del 2000.
