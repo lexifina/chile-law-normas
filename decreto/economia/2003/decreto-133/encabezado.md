@@ -1,0 +1,7 @@
+DECLARA RESERVA MARINA PARA LA OSTRA CHILENA EN PULLINQUE X REGION
+Núm. 133.- Santiago, 31 de julio de 2003.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en informe técnico (R. Pesq.) Nº 78, de fecha 17 de noviembre de 2000; el oficio (D.D.P.) Nº 1.803, de fecha 27 de noviembre de 2000, de la Subsecretaría de Pesca; lo informado por el Consejo Zonal de Pesca, IV Zona, correspondiente a la X y XI Regiones, mediante Ord/Z4/Nº 012, de fecha 26 de marzo de 2001; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el DFL Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 10.336; lo informado por la División de Administración Pesquera de esta Subsecretaría en memorándum técnico (R. Pesq.) Nº 90, de fecha 16 de noviembre de 2004.
+Considerando:
+Que el artículo 48 letra b) de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para establecer reservas marinas.
+Que existe la necesidad de resguardar la especie nativa Ostra chilena Tiostrea chilensis, siendo el banco natural ubicado en el sector de Pullinque, X Región, uno de los últimos existentes.
+Que la Subsecretaría de Pesca y el Consejo Zonal de Pesca respectivo han emitido sus informes técnicos en los términos establecidos en el artículo 48 letra b) de la Ley General de Pesca y Acuicultura citada en Visto.
+D e c r e t o:
