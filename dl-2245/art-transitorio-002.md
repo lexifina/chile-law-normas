@@ -1,0 +1,1 @@
+Artículo 2°.- Dentro del plazo de 15 días de publicado el presente decreto ley en el Diario Oficial, el Intendente Regional respectivo procederá a designar la comisión médica a que se refiere el artículo 1° del decreto ley N° 1.757, de 1977.
