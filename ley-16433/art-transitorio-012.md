@@ -1,0 +1,1 @@
+Artículo 12.o- Otórganse E.o 20.000,00 a la Dirección de Deportes del Estado, para que los entregue al Club de Ajedrez "Lo Ovalle", de Santiago, para completar el financiamiento del Campeonato de Ajedrez "Fraternidad de los Pueblos", celebrado en Santiago, en 1965."
