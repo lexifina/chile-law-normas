@@ -1,0 +1,1 @@
+Por resolución Nº 1.967 de 7 de septiembre de 2000 de esta Subsecretaría, recházase la solicitud de concesión de acuicultura 97110515, presentada por PABLO ENRIQUE AGUILERA MARIN, para instalar y operar el centro de cultivo ubicado en Canal Simpson, Isla Johnson, comuna de Cisnes, provincia de Aysén, XI Región.
