@@ -1,0 +1,1 @@
+Artículo 3º: Los afiliados que estuvieren disfrutando de algún tipo de préstamo cuya amortización esté pendiente al entrar en vigencia el presente Reglamento, conservarán los plazos y condiciones que se hayan fijado inicialmente.

@@ -1,0 +1,1 @@
+Artículo 18º: Los afiliados tendrán derecho a percibir la totalidad de los beneficios médicos que otorgue el servicio a contar de la fecha de su ingreso, una vez aprobada la solicitud respectiva. Los demás beneficios podrán solicitarse seis meses después que el afiliado se incorpore al Servicio o dentro de los plazos especiales establecidos en el presente Reglamento.
