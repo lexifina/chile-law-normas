@@ -1,0 +1,1 @@
+Artículo 7º.- El mayor gasto fiscal que represente la aplicación de esta ley durante el año 2000, se financiará con los recursos que se contemplen en los respectivos presupuestos de las instituciones.''.
