@@ -1,1 +1,1 @@
-Artículo 2°.- Respecto de los municipios existentes que están excedidos a la fecha en una o ambas relaciones que rijan por aplicación de los incisos primero y segundo del artículo 1°, podrán no ajustarse desde luego a ellas pero no podrán incrementar los márgenes en que estén excedidos.
+ARTICULO 2° Respecto de los municipios existentes que están excedidos a la fecha en una o ambas relaciones que rijan por aplicación de los incisos primero y segundo del artículo 1°, podrán no ajustarse desde luego a ellas pero no podrán incrementar los márgenes en que estén excedidos.
