@@ -1,0 +1,2 @@
+1.- Autorízase a la Empresa de los Ferrocarriles del Estado para suprimir del artículo 1º del decreto 500, de 1962, de la Subsecretaría de Transportes, el cruce a nivel ubicado en el Km. 22.665, del Ramal Antilhue - Valdivia, ,entre las estaciones de Huellelhue y Valdivia
+2º.- Inclúyase el cruce a nivel del Km. 22.665, del Ramal Antilhue- Valdivia en la nómina de cruces públicos a nivel y su inscripción en el artículo 2º del decreto Nº 500, de 21 de Agosto de 1962, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Transportes.
