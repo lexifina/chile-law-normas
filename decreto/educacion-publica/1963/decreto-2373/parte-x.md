@@ -1,0 +1,1 @@
+Declárase Monumento Histórico el Fuerte de Tucapel, ubicado en el departamento de Cañete, manzana N.o 80 del plano de la ciudad de Cañete, y el terreno circundante hasta el foso de defensa del Fuerte, inclusive.
