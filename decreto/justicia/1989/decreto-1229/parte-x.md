@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Pensionados, Jubilados y Montepiados del Servicio de Seguro Social de Temuco", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de septiembre de 1987 y 27 de septiembre de 1989, otorgadas ante los Notarios Públicos de Temuco, don Raúl González Bécar y don Arturo Bustamante Vivanco, suplente del anterior, respectivamente.
