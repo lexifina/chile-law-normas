@@ -1,0 +1,1 @@
+Art. 5.° Entonces consignará la autoridad en los representantes de las provincias, si estuviesen reunidos, y sí no lo estuviesen, en los procuradores generales de los Cabildos que se habrán llamado oportunamente a este objeto.

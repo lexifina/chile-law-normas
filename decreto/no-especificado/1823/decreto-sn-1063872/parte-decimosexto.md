@@ -1,0 +1,1 @@
+Art. 16. Si sucediere que los tres de la Junta discorden en algún negocio, se resolverá aquello a que adhiriese el Ministro a cuyo Departamento pertenezca; y si aún éste difiere, se decidirá por la pluralidad del Consejo.

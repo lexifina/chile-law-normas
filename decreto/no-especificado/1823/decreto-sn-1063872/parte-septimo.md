@@ -1,0 +1,1 @@
+Art. 7.° A este propósito (que es el principal cargo del Gobierno) tiene la Junta el mando y disposición de las fuerzas y tesoros del Estado, y la facultad de imponer contribuciones, de la cual usará con acuerdo del Consejo de que se hablará en el artículo 17.
