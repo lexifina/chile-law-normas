@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese un suplemento de veinte mil pesos ($ 20.000) al ítem 888 partida 5 del Presupuesto de Justicia, que consulta fondos para compra i distribucion de libros i para impresiones i encuadernaciones del Rejistro Civil.
