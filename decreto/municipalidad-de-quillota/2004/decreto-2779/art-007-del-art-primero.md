@@ -1,0 +1,1 @@
+Artículo 7: En caso de detectarse la existencia de los mencionados vectores, la Municipalidad podrá exigir la desratización, desinsectación o desinfección del inmueble, por una empresa autorizada por el servicio competente, y la entrega del correspondiente certificado que especifique la acción realizada, la técnica utilizada y los productos químicos empleados para tales efectos.
