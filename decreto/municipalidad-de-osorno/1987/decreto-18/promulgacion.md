@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente Regional, publíquese en el Diario Oficial y transcríbase a los Deptos. Municipales.- Luis Urzúa Romero, Alcalde de Osorno.- María Cecilia Ubilla Pérez, Secretaria Municipal.
