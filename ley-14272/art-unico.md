@@ -1,0 +1,2 @@
+Artículo único. Reconócese, por gracia, y abónanse en su hoja de servicios, para todos los efectos legales, a doña Blanca Ramírez Ramírez, los 11 años, 2 meses y 12 días que sirvió el cargo de profesora en los colegios particulares María Auxiliadora, Hacienda "La Bodega" y Casa de Huérfanos de Talca.
+El mayor gasto que importe la aplicación de la presente ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
