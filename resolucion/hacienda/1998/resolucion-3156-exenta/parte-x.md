@@ -1,0 +1,2 @@
+A contar del 1ºde junio de 1998, la Dirección Nacional de este Servicio tendrá a su cargo la distribución del Formulario 29 de Declaración y Pago Simultáneo "Mensual" a las Direcciones Regionales y demás unidades dependientes de éstas.
+A su vez, desde esa misma fecha, las Direcciones Regionales y unidades de su dependencia, procederán a la entrega del citado Formulario 29 a los contribuyentes que lo soliciten.
