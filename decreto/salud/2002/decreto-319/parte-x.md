@@ -1,0 +1,3 @@
+Modifícase el decreto Nº 351 de 2001, del Ministerio de Salud, que determina el aporte estatal para las entidades administradoras de salud municipal por el período comprendido entre los meses de enero a diciembre de 2002, en la siguiente forma:
+1º.- Sustitúyese en su artículo 1º la cifra "$107.214.602.220 (Ciento siete mil doscientos catorce millones seiscientos dos mil doscientos veinte pesos)" por la siguiente: "$107.429.877.239 (Ciento siete mil cuatrocientos veintinueve millones ochocientos setenta y siete mil doscientos treinta y nueve pesos)".
+2º.- Sustitúyese en la letra a) de su artículo 2º la cifra "$922 (Novecientos veintidós pesos)" por la siguiente: "$944 (Novecientos cuarenta y cuatro pesos)".
