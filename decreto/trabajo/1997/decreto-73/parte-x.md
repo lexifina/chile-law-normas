@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del 1º de septiembre de 1997, a don Oscar Santelices Altamirano, Profesor de Estado, RUT Nº 7.976.014-5, en el cargo de Director General de la Dirección General del Crédito Prendario, grado 3º de la E.U.S., del Escalafón Superior del Servicio, en calidad de titular.
+2.- Por razones de buen servicio, la persona nombrada asumirá inmediatamente las funciones para las cuales se le designa, sin esperar la total tramitación del presente decreto.
