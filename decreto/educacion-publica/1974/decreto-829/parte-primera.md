@@ -1,0 +1,1 @@
+Primera.- Todos los establecimientos de cualquier tipo que a la fecha de plena vigencia el decreto ley Nº 456, cumplían los requisitos de la ley Nº 9.864, o la ley 12.875, podrán impetrar el pago de la subvención fiscal correspondiente a 1974.
