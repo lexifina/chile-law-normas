@@ -1,0 +1,1 @@
+Artículo sexto.- Sin perjuicio de lo dispuesto en el inciso 2° del artículo 4° de la Ordenanza de Aduanas, los puntos señalados en el artículos 3°, serán los únicos habilitado para el paso de personas y tráfico de mercancías.
