@@ -1,0 +1,4 @@
+DENOMINA ESTABLECIMIENTOS EDUCACIONALES QUE SE INDICAN DE LA X REGION DE LOS LAGOS
+Núm. 630 exento.- Santiago, 02 de Diciembre de 1993.- Considerando: Que, es interés del Supremo Gobierno honrar la memoria de aquellas personas nacionales y extranjeras que se hayan destacado en la esfera de sus actividades y constituyan un ejemplo para la comunidad nacional; y,
+Visto: Lo dispuesto en el Decreto Ley N° 736, de 1974; Decretos Supremos de Educación N°s. 1.673, de 1979; 10.274, de 1981; 632, de 1983; 760, de 1986 y 406, de 1992; Resolución N° 55, de 1992 de la Contraloría General de la República; acuerdo de sesión de 02 de noviembre de 1993 de la Comisión a que se refiere el Decreto Ley N° 736, de 1974; Ordinario N° 1.646 de 04 de junio de 1993, del Secretario Regional Ministerial de Educación de la X Región de Los Lagos y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
