@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República para que invierta hasta la suma de trescientos mil pesos ($ 300,000), en la adquisicion de obras artísticas que se destinarán al incremento del Museo Nacional de Bellas Artes.
