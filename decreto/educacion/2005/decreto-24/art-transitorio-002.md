@@ -1,0 +1,1 @@
+Artículo 2º transitorio: Los establecimientos educacionales que cuentan con un reglamento interno vigente antes de la publicación del presente reglamento, deberán ponerlo en conocimiento del Consejo durante el primer año de funcionamiento del mismo.
