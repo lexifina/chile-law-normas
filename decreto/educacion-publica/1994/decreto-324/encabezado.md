@@ -1,0 +1,2 @@
+ACEPTA RENUNCIA COMO REPRESENTANTE DEL PRESIDENTE DE LA REPUBLICA ANTE EL CONSEJO SUPERIOR DE LA UNIVERSIDAD TECNICA "FEDERICO SANTA MARIA" Y NOMBRA A PERSONA QUE INDICA
+Núm. 324.- Santiago, 1° de Julio de 1994.- Visto: Lo dispuesto en los artículos 32 letra b) y 33 de los Estatutos de la Universidad; Decreto Supremo de Educación N° 199, de 1993; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
