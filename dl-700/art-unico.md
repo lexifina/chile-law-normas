@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio Básico de Cooperación Técnica y Científica entre el Gobierno de la República Federativa del Brasil y el Gobierno de la República de Chile, suscrito en Santiago, con fecha 19 de Julio de 1974.
