@@ -1,0 +1,1 @@
+Anótese y transcríbase el presente Decreto a todas las Direcciones Municipales. Cúmplase y hecho, archívese.- Pablo Vergara Loyola, Alcalde.- Miguel Angel Ponce de León Gonzalez, Secretario Municipal.
