@@ -1,0 +1,2 @@
+1º: Acéptase la renuncia presentada por don Héctor Saavedra Saavedra al cargo de integrante del Consejo del Fondo Nacional de la Discapacidad, a contar del 1º de septiembre de 1997.
+2º: Desígnase a don Patricio Parada Ceballos (R.U.T. 7.061.749-0) como integrante del Consejo del Fondo Nacional de la Discapacidad en representación de la Corporación de Ayuda al Limitado Visual, a contar del 1º de septiembre de 1997 y por el plazo de cuatro años, acorde con lo señalado en la Ley Nº 19.284 artículo 57 inciso 2º.
