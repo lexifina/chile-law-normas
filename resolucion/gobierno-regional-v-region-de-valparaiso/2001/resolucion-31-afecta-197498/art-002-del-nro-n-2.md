@@ -1,0 +1,2 @@
+Artículo 2º.- El área urbana sobre la cual se aplican las presentes disposiciones, corresponde a la inscrita en la línea poligonal determinada por los números 1-2-3-4-5-6-7-8-9-10-11-12-13-1, para el Centro poblado de San Juan Bautista y 14-15-16-17-18-14 para el área Punta Isla.
+La descripción de los puntos y tramos de las poligonales descritas se indican en el artículo 6º de la presente ordenanza local.

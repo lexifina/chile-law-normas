@@ -1,0 +1,10 @@
+Artículo 34º.- Permisos:
+a) Por razones de pendiente del terreno de fundación se podrá levantar parte de una edificación sobre pilotes, debiendo tener en cuenta los procedimientos observados por los art. 5.7.1, 5.7.19, 5.7.20 y 5.7.21 de la Ordenanza General de Urbanismo y Construcciones.
+b) En las áreas de uso público, como son las vías, playas (DFL Nº 340/60) y áreas verdes existentes, o las que se formen en el futuro dentro del límite urbano, no podrán levantarse construcciones, salvo aquellas que sean necesariamente complementarias a su uso específico, tales como kioscos, embarcaderos, fuentes de agua, juegos infantiles y otros similares según corresponda.
+Las condiciones de edificación para estas construcciones serán determinadas en consideración a proyectos municipales específicos, los cuales deberán ser aprobados por la Dirección de Obras respectiva.
+c) Los proyectos que consideren recintos o locales comerciales o de servicio, deberán contemplar el letrero publicitario incorporado en el diseño de la edificación. No será permitido la instalación de afiches, propaganda o letreros publicitarios tipos o hechizos independientes o adosados, incluso pintados sobre la fachada.
+Todo letrero deberá ser previamente autorizado por la Dirección de Obras Municipales mediante el respectivo permiso de obra menor.
+d) La altura de las edificaciones en las propiedades que enfrentan el costado poniente de las avenidas Larraín Alcalde e Ignacio Carrera P., será medida desde el nivel de acera y calzada respectivamente, no pudiendo sobrepasar, en el caso de terrenos con pendiente, una mayor altura que la máxima permitida por esta Ordenanza, en todos sus puntos.
+Toda edificación deberá estar contenida en un plano inclinado, cuya altura será medida a contar del terreno natural.
+Asimismo y sin perjuicio de lo que pueda ascender el volumen proyectado por concepto de pendiente natural, aquellas propiedades que en su porción poniente enfrentan a las vías antes mencionadas, las construcciones no podrán elevarse a más de 8 m.
+e) A falta de acotamiento de medidas en el plano, se entiende que para el efecto prevalece la escala de este documento.

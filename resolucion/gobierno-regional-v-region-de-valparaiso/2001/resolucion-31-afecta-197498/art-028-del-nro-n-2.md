@@ -1,0 +1,2 @@
+Artículo 28º.- Emplazamiento de infraestructura comunal urbana: En todas las zonas del área urbana de Juan Fernández, se deberá autorizar el emplazamiento de obras de infraestructura energética y de comunicaciones que tengan como finalidad el servicio del área urbana comunal.
+Sin embargo, el almacenamiento de combustibles sólidos, líquidos y gaseosos queda supeditado a lo establecido por el art. 11 de la presente ordenanza.
