@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Seguridad Social, suscrito por la República de Chile y la República Francesa el 25 de junio de 1999; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
