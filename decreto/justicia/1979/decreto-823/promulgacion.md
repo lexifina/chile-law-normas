@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Mónica Madariaga Gutiérrez, Ministro de Justicia.- Sergio de Castro Spikula, Ministro de Hacienda.- Roberto Kelly Vásquez, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo para su conocimiento.- Le saluda atentamente.- Eduardo Avello Concha, Coronel (J), Subsecretario de Justicia.
