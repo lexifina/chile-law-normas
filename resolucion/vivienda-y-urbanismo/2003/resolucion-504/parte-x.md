@@ -1,0 +1,1 @@
+Limítase a los postulantes residentes en la comuna de Casablanca, de la V Región de Valparaíso, la participación en el proceso de selección a desarrollarse durante el presente año, para la asignación de 96 Viviendas Sociales Dinámicas sin Deuda emplazadas en esa comuna.
