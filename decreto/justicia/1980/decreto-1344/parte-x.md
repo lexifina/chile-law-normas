@@ -1,0 +1,1 @@
+Declárase que la Casa de Obsevación de Menores dependiente del Servicio Nacional de Menores, que se inaugurará próximamente en la Comuna de San Miguel, Región Metropolitana, se denominará "Doctor Hugo Lea Plaza".
