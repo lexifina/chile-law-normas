@@ -1,0 +1,4 @@
+SUSTITUYE ESCALAFONES QUE INDICA EN LA PLANTA DE PERSONAL QUE SENALA
+D.F.L. N° 17.- Santiago, 20 de Abril de 1981.- Vistos: lo establecido en el N° 3 del artículo 32° de la Constitución Política del Estado; la facultad que me otorga el inciso segundo del artículo 34° del D.L. N° 3551, de 1981, modificado por el artículo 15° del D.L.
+N° 3650, de 1981, los siguientes incisos agregados a dicho artículo por el D.L. N° 3628, del mismo año y el artículo 35° del primero de los D.L. mencionados, el artículo 1° del decreto supremo de Hacienda N° 1.172, de 1979; el artículo 9 del D.L. 2.879, de 1979; D.L. 3.499, de 1980, y
+Teniendo presente las modificaciones introducidas por el D.F.L. número 11.3551, de 1981, al D.F.L. N° 90, de Hacienda, de 1977, y lo dispuesto en el decreto supremo de Hacienda N° 90, de 3 de Febrero de 1981, dicto el siguiente, Decreto con Fuerza de ley:
