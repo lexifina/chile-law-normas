@@ -1,6 +1,0 @@
-Por Resolución No. 1.587, de 27 de Octubre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Jorge Alfonso Domke Reyes, R.U.T. No. 9.535.214-6, domiciliado en Domingo Robbe No. 2, Maullín, Comuna de Maullín, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en Río Cariquilda, Comuna de Maullín, X Región, en un área de 40,00 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1778 y la Carta del Instituto Hidrográfico de la Armada No. 702:
-Vértice: A Latitud: 41° 38' 49,00" S Longitud: 73° 34' 43,39" W
-Vértice: B Latitud: 41° 38' 51,30" S Longitud: 73° 34' 45,00" W
-Vértice: C Latitud: 41° 38' 39,48" S Longitud: 73° 34' 55,56" W
-Vértice: D Latitud: 41° 38' 42,19" S Longitud: 73° 34' 58,69" W
-El alga provendrá de centros de cultivo autorizados o de recolectores conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
