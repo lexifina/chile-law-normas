@@ -1,0 +1,2 @@
+1) Prohíbase la inscripción de vehículos en el Registro Nacional de Servicios de Transporte de Pasajeros en aquellas líneas de taxis colectivos urbanos de la Región del Maule que inicien y/o terminen sus servicios desde la vía pública; salvo aquellas inscripciones que procedan por la vía de reemplazo.
+2) La presente resolución entrará en vigencia al décimo día desde su publicación en el Diario Oficial.
