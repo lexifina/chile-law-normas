@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio Fernández Fernández, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Enrique Montero Marx, General de Brigada Aérea (J), Ministro Subsecretario del Interior.
