@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y en diario de circulación regional y transcríbase.- Claudio Salcedo Alemparte, Secretario Regional Ministerial, IV Región Coquimbo.- Pablo Saleh Halabí, Ministro de Fe.
