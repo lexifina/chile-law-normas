@@ -1,0 +1,1 @@
+Artículo 5.o. La rehabilitación a que se refiere el artículo 2.o transitorio y la que pueda concederse de acuerdo con las demás disposiciones de la presente ley, sólo podrá otorgarse después de transcurrido el plazo de un año, contado desde su publicación en el "Diario Oficial".
