@@ -1,0 +1,1 @@
+Rectifícase el nombre de la beneficiaria de la pensión otorgada por gracia, mediante Decreto Supremo Nº 1.211 de 27 de Noviembre de 1991, de Interior, en el sentido de dejar establecido que su verdadero nombre es Elvira Tapia Hopkins, y no como erróneamente, se consignó en el citado documento.
