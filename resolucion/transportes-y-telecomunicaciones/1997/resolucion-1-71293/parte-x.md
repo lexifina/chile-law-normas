@@ -1,0 +1,1 @@
+Autorízase a la Empresa "Radio Taxi Pool", para usar en los costados exteriores de la Puertas traseras de sus vehículos logotipo con la leyenda "Radio Taxi Pool" y número telefónico, donde puedan ser requeridos sus servicios.
