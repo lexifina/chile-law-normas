@@ -1,0 +1,1 @@
+Artículo único. Reconócense, por gracia, para todos los efectos legales, y abónanse en la hoja de servicios del señor Eduardo Coello Ruiz, 15 años, 8 meses, que sirvió como funcionario de las Municipalidades de Copiapó y de Tierra Amarilla, desde el 25 de Junio de 1935 a Octubre de 1949.
