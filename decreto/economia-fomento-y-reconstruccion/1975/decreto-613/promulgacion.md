@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio de Castro Spikula, Ministro de Economía, Fomento y Reconstrucción.- Pedro Larrondo Jara, Ministro de Hacienda subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Gastón Frez Arancibia, Teniente Coronel, Subsecretario de Economía, Fomento y Reconstrucción.
