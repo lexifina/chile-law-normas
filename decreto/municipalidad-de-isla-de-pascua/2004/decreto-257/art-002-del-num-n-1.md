@@ -1,0 +1,3 @@
+Artículo 2º: El presente Registro estará a cargo del Administrador Municipal, en cuanto a su elaboración, actualización y publicación a través de los medios electrónicos correspondientes.
+Corresponderá además al Administrador Municipal el envío de información de los registros a la Subsecretaría de Desarrollo Regional (Subdere) para la formación del Registro Central a cargo de esa Subsecretaría, dentro del plazo y en las formas fijadas por ésta.
+Los registros y sus antecedentes estarán a disposición de la Contraloría General de la República para su fiscalización y de los demás organismos competentes del Estado que así lo requieran.
