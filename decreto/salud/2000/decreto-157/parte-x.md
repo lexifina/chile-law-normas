@@ -1,0 +1,2 @@
+1.- Desígnase a don Ernesto Behnke Gutiérrez, RUN 4.467.123-9, como Subsecretario de Salud, en calidad de titular, en el Ministerio de Salud, a contar del 11 de marzo de 2000.
+2.- El Dr. Behnke Gutiérrez, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente decreto; se desempeñó como Director del Servicio de Salud Metropolitano Sur-Oriente, hasta el 10 de marzo de 2000.
