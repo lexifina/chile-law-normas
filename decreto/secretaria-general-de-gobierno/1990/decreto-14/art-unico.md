@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a don Edgardo Sebastián Riveros Marín en el cargo de Subsecretario General de Gobierno quien por razones de buen servicio deberá asumir de inmediato sus funciones.
