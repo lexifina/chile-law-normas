@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Federación de Aldeas Infantiles SOS de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 23 de abril y 16 de octubre de 1996, otorgadas ante los Notarios Públicos de Santiago, don Jaime Morandé Orrego y don Juan Pablo Urzúa Ortiz de Rozas, suplente del anterior, respectivamente.
