@@ -1,0 +1,1 @@
+Artículo 3.4.1.- Además de las zonas a las que se refiere el artículo 4.1.1 de esta Ordenanza, se consultan Áreas Especiales las que contemplan Monumentos Nacionales, Inmuebles o Zonas de Conservación Histórica y Sectores Especiales. Estas áreas especiales aparecen graficadas en el Plano PRR-04 de Patrimonio y están enumeradas en el Capítulo IV de la presente Ordenanza.
