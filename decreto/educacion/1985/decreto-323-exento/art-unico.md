@@ -1,0 +1,1 @@
+Artículo único: Renuévase, por un período de tres (3) años, la designación de don Roberto Montandón Paillard, como miembro del Consejo de Monumentos Nacionales, en calidad de experto en conservación y restauración de monumentos.
