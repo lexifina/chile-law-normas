@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 32, DE 1990
+Núm. 356.- Santiago, 6 de junio de 1997.- Visto: lo dispuesto en los artículos 67 y 89 letra a) del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud; en los artículos 4º y 6º del decreto ley Nº 2.763 de 1979; en el decreto Nº 144 de 1961, del Ministerio de Salud; en el decreto Nº 131 de 1996, del Ministerio Secretaría General de la Presidencia; en la resolución Nº 1.215 de 1978, del delegado de gobierno en el ex-Servicio Nacional de Salud y en la resolución exenta Nº 369, de 1988, del Ministerio de Salud, que establece el índice de calidad del aire para determinar la contaminación atmosférica de la Región Metropolitana, y
+Considerando:
+- La necesidad de permitir la modificación periódica de las estaciones de monitoreo de calidad del aire de la Región Metropolitana, que son calibradas y operadas por el Servicio de Salud del Ambiente de la Región Metropolitana, con el fin de mantenerlas actualizadas y ajustadas a las exigencias técnicas, para que exista una buena representatividad de las mediciones e información entregadas por las mismas, y
+- La necesidad de señalar la situación y número de las estaciones de monitoreo de contaminantes atmosféricos que operan en la Región Metropolitana.
+D e c r e t o:
