@@ -1,0 +1,3 @@
+1) Reemplázase el artículo 3.o del decreto supremo (Aviación) N.o 124, de 5 de Marzo de 1971 , modificado por el decreto supremo (Aviación) N.o 28, de 8 de Enero de 1973, por el siguiente:
+"Las tasas que se imponen a los vuelos internacionales en los Títulos I y II del Capítulo II del presente Reglamento se actualizarán mediante su reajuste el día 1.o de cada mes. Tal reajuste será igual al porcentaje de alza que haya experimentado, en el mes inmediatamente anterior, el tipo de cambio que el Banco Central fije a las Empresas Aéreas extranjeras para la liquidación de divisas con el objeto de atender sus gastos en el país."
+2) La disposición del párrafo anterior regirá a partir del l.o de Junio de 1973 (l.o. VI. 1973).
