@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS No. 168 (V. y U.), de 1984, en el sentido de reemplazar en su artículo 42 la locución "que se emplazará en un sitio de una superficie igual o superior a 100 metros cuadrados." por la expresión "que se emplazará en un sitio de una superficie mínima de 100 metros cuadrados si corresponde a un proyecto de vivienda en un piso, o de 60 metros cuadrados si corresponde a un proyecto de vivienda en dos o más pisos.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
