@@ -1,6 +1,6 @@
 APRUEBA PLAN TECNICO FUNDAMENTAL DE NUMERACION TELEFONICA
 Núm. 232.. Santiago. 13 de Diciembre de 1985. Vistos:
-a) La facultad establecida en el artículo 32° N° 8,de la Constitución Política del Estado.
+a) La facultad establecida en el artículo 32° N° 8, de la Constitución Política del Estado.
 b) La Lev Nº 18.168 de 1982.
 c) El Decreto Ley N° 1.762 de 1977.
 d) El Decreto Supremo N° 7 del Ministerio de Transportes y Telecomunicaciones del 06 de Enero de 1984, que aprueba el Plan Técnico Fundamental de Numeración Telefónica.
