@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada a sus funciones como miembro del Consejo de Estado, al General de Carabineros (R) don Vicente Huerta Celis, designado en su calidad de ex General Director de Carabineros, por Decreto No. 490, de 02 de mayo de 1988.
