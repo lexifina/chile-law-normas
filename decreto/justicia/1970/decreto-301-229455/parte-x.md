@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "FEDERACIÓN CHILENA DE BRIDGE", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas once de Julio y once de Diciembre de mil novecientos sesenta y nueve, otorgadas ante el Notario de Santiago don Eduardo González Abbott.
