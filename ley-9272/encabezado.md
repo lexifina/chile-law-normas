@@ -1,0 +1,3 @@
+INTRODUCE LAS MODIFICACIONES QUE SEÑALA A LA LEY N° 6,325, QUE CONCEDE FACILIDADES PARA LA EJECUCION DE OBRAS DE ALCANTARILLADO DOMICILIARIO
+Por cuanto el Honorable Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
