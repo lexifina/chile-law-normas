@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Kuyen Mapu", que podrá usar también el nombre "O.N.G. Kuyen Mapu", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de abril y 13 de septiembre de 2004, otorgadas ante los Notarios Públicos de Santiago, doña Nelly Dunlop Rudolffi, la primera, y doña Pamela Hernández Machuca, Notario Interino de la Sexta Notaría de Santiago, esta última.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
