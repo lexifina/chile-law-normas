@@ -1,0 +1,4 @@
+ASIGNA A PRESIDENTE DE COMISION NACIONAL DE INVESTIGACION CIENTIFICA Y TECNOLOGICA VEHICULO QUE SEÑALA
+Núm. 482 exento.- Santiago, 2 de noviembre de 2000.- Considerando: Que, las diversas autoridades del Ministerio de Educación, entre otras, el Presidente de la Comisión Nacional de Investigación Científica y Tecnológica, desarrolla funciones inherentes a su cargo, que hace indispensable que cuente con un vehículo motorizado que le permita un desempeño eficiente, oportuno y seguro; y,
+Visto: Lo dispuesto en el decreto ley Nº 799, de 1974; D.F.L. Nº 12-2345 de 1979; artículo 14º de la ley Nº 18.267; decretos supremos de Interior Nºs. 654 de 1994 y 976 de 1995; decreto exento de Educación Nº 721 de 1995; Ord. Nº 242 de Presidente de Conicyt, de 24 de octubre del 2000; resolución Nº 520 de 1996, de la Contraloría General de la República, y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
