@@ -1,0 +1,1 @@
+Art. 44° Los concesionarios no podrán ceder o transferir a ningún título la concesión, ampliar, modificar o reparar las obras o instalaciones o alterar su objeto sin la autorización de la Empresa Portuaria de Chile.

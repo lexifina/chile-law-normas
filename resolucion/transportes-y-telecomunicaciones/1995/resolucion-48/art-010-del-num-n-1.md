@@ -1,0 +1,1 @@
+Art. 10° Las concesiones serán de carácter precario, pudiendo la Empresa dejarlas sin efecto, cuando las necesidades del Servicio así lo requieran, previo el aviso correspondiente, sin derecho a reclamo ni indemnización por parte del usuario, salvo que, de común acuerdo, se determine un régimen especial en este aspecto.

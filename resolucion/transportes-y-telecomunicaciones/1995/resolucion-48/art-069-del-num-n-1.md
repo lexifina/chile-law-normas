@@ -1,0 +1,1 @@
+Art. 69° La Administración de Puerto evaluará la conveniencia de acceder a la solicitud de transferencia de concesión comunicando por escrito al concesionario actual su decisión. Si procede, en esta comunicación, la Administración de puerto establecer las condiciones en que se acepta dicha solicitud.

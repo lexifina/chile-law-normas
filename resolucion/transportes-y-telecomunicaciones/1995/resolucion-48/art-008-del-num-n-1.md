@@ -1,0 +1,1 @@
+Art. 8° Sin perjuicio del plazo establecido en el Artículo 4°, los Administradores de Puerto podrán otorgar la respectiva concesión por un plazo inferior, cuando el área de que se trate se encuentre afecta a planes de desarrollo.

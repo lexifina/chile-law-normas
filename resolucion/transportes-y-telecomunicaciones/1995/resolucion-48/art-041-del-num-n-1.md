@@ -1,0 +1,1 @@
+Art. 41° El Acta deberá ser firmada por el Administrador de Puerto o el funcionario que éste designe y el concesionario, o quien lo represente. Actuará en calidad de interventor, el Encargado de concesiones del Puerto. Una copia del Acta quedará en poder del cliente y otra en poder de la Administración de Puerto.

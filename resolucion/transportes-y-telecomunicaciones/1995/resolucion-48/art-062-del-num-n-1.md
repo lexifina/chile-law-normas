@@ -1,0 +1,1 @@
+Art. 62° A la fecha de término o caducidad de la concesión, el concesionario estará obligado a restituir el bien entregado en concesión libre de ocupación y en las mismas condiciones que lo recibiera, dentro del plazo que fije el Administrador del Puerto.
