@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don Rubén Antonio Flores Vásquez, domiciliado en Chacabuco N° 485, Linares, VII Región.
