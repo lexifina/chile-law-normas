@@ -1,0 +1,5 @@
+MODIFICA ORDENANZA SOBRE DERECHOS MUNICIPALES
+Lo Prado, 4 de diciembre de 2000.- La Alcaldía decretó hoy:
+Núm. 1.299.- Vistos: El decreto alcaldicio Nº 449 de fecha 10 de mayo de 1999 que aprueba texto refundido de la Ordenanza de Derechos Municipales; los decretos alcaldicios Nº 777, de 3 de agosto de 1999, Nº 1.309 de 15 de diciembre de 1999, documentos que modifican la mencionada ordenanza; el memorándum Nº 160/2000 de la Dirección de Tránsito y Transporte Público de 21 de noviembre de 2000; el memorándum Nº 222/00 de la Dirección de Obras Municipales de fecha 24 de octubre de 2000; los memorándum Nºs. 238/2000 y 241/2000 de la Secretaría Municipal mediante los cuales se informa las sugerencias del Comité Técnico Financiero sobre las modificaciones propuestas por las unidades técnicas; el acuerdo Nº 161 del Concejo Municipal de fecha 4 de diciembre de 2000, y
+Teniendo presente: Las facultades que me confiere la ley Nº 18.695 de 1988, Orgánica Constitucional de Municipalidades,
+D e c r e t o:
