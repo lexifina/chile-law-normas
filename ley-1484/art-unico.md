@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la viuda e hijas solteras del juez letrado de Osorno don Abelardo Contreras, una pension de mil doscientos pesos ($ 1,200) anuales, de que gozarán en conformidad a la lei de montepío militar.
