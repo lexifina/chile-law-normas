@@ -1,0 +1,3 @@
+Artículo 16°.- El Servicio de Bienestar procurará el progreso social, cultural, educacional, deportivo y artístico de sus afiliados y sus cargas familiares, utilizando al máximo sus recursos y facilidades que le otorgue la Superintendencia de Electricidad y Combustibles, otras entidades o la propia comunidad.
+El Consejo Administrativo fijará anualmente los porcentajes y el monto total de los recurss que deberán destinarse para estos efectos.
+El Servicio de Bienestar podrá administrar recintos de veraneo, jardines infantiles, casinos de personal, clubes deportivos y en general, otros recintos destinados al uso de sus afiliados.
