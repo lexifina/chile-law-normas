@@ -5,7 +5,32 @@ A continuación se detallan los precios base por potencia de punta y por energí
 Sistema Interconectado del Norte Grande
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 3
 Sistema Interconectado Central
-VER DIARIO OFICIAL DE 30.10.2002, PAGINA 3
+Subestación Tensión Precio Base Precio Potencia
+Troncal (KV) de la Base de
+Potencia de de la Influen-
+punta Energía cia
+($/KW/mes) ($/KWh) (MW)
+Diego de Almagro 220 3818,02 16,017 100
+Carrera Pinto 220 3917,91 16,290 100
+Cardones 220 3988,02 16,629 100
+Maitencillo 220 3918,28 16,444 100
+Pan de Azúcar 220 4009,88 16,757 100
+Quillota 220 3720,01 15,819 60
+Polpaico 220 3769,39 16,078 40
+Cerro Navia 220 3790,12 16,105 40
+Alto Jahuel 220 3770,52 16,001 40
+Rancagua 154 3928,84 16,358 40
+San Fernando 154 3848,93 16,284 20
+Itahue 154 3722,27 15,721 20
+Parral 154 3805,95 16,159 20
+Ancoa 220 3680,06 15,721 20
+Charrúa 220 3588,84 15,460 20
+Concepción 220 3759,21 15,351 150
+San Vicente 154 3812,36 16,279 150
+Temuco 220 3697,77 16,950 20
+Valdivia 220 3592,23 15,580 20
+Puerto Montt 220 3550,01 15,558 20
+Pugueñún 110 5660,12 24,806 3
 Sistema Coyhaique
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 3
 Sistema Punta Arenas
@@ -14,8 +39,7 @@ Sistema Puerto Natales
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 3
 Sistema Puerto Porvenir
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 3
-Los precios de nudo en las subestaciones de centrales generadoras cuya potencia instalada supere la potencia de influencia de la subestación troncal más cercana, serán iguales a los precios en dicha subestación troncal para el mismo nivel de tensión.
-Estas subestaciones de centrales generadoras, en conjunto con las subestaciones troncales, se denominarán subestaciones principales. Los precios de nudo para las subestaciones principales, en otros niveles de tensión, y para el resto de las subestaciones de generación-transporte, incluidas las subestaciones de centrales generadoras no principales, serán iguales a los que se determinen según lo señalado en 1.2.
+Los precios de nudo en las subestaciones de centrales generadoras cuya potencia instalada supere la potencia de influencia de la subestación troncal más cercana, serán iguales a los precios en dicha subestación troncal para el mismo nivel de tensión. Estas subestaciones de centrales generadoras, en conjunto con las subestaciones troncales, se denominarán subestaciones principales. Los precios de nudo para las subestaciones principales, en otros niveles de tensión, y para el resto de las subestaciones de generación-transporte, incluidas las subestaciones de centrales generadoras no principales, serán iguales a los que se determinen según lo señalado en 1.2.
 1.2 Precios base de nudo en subestaciones principales en niveles de tensión diferentes a los señalados en 1.1 y en subestaciones no principales.
 Los precios de nudo en subestaciones principales en niveles de tensión diferentes a los señalados en 1.1 y en subestaciones no principales, incluidas las subestaciones primarias de distribución, se determinarán incrementando los precios de la energía y de la potencia de punta de la subestación principal que corresponda conforme se establece en 2.1, en los cargos por concepto de transformación y de transporte que resulten de la aplicación de las fórmulas siguientes, y verificando que no se exceda los límites denominados costos de conexión directa, de acuerdo con las condiciones de aplicación que se establece en 2.
 Cargo por concepto de transformación y transporte de energía:
@@ -23,32 +47,14 @@ VER DIARIO OFICIAL DE 30.10.2002, PAGINA 3
 Cargo por concepto de transformación y transporte de potencia:
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 3
 donde:
-PBEP es el precio base de la energía en la
-subestación principal.
-CBTE es el cargo base por transformación de energía
-desde el nivel de tensión en que se dispone
-del precio base en la subestación principal al
-nivel de tensión en que se desea calcular el
-precio de nudo. Se expresa en (%).
-CBTP es el cargo base por transformación de potencia
-desde el nivel de tensión en que se dispone del
-precio base en la subestación principal al
-nivel de tensión en que se desea calcular el
-precio de nudo. Se expresa en ($/kW/mes).
-n es el número de tramos líneas de transmisión
-hasta el punto en que se desea calcular el
-precio de nudo, para un mismo nivel de tensión.
-CBLEi es el cargo base por transporte de energía,
-denominado CBLE, correspondiente al tramo i,
-expresado en (%/km).
-CBLPi es el cargo base por transporte de potencia,
-denominado CBLP, correspondiente al tramo i,
-expresado en ($/kW-mes/km)
-FE Parámetro de enmallamiento para ajuste de costo
-de inversión aplicable a tramo 'i'. (p.u.).
-kmi es la longitud de cada tramo i, calculada de
-acuerdo a lo indicado en 2.2 expresada en
-kilómetros.
+PBEP es el precio base de la energía en la subestación principal.
+CBTE es el cargo base por transformación de energía desde el nivel de tensión en que se dispone del precio base en la subestación principal al nivel de tensión en que se desea calcular el precio de nudo. Se expresa en (%).
+CBTP es el cargo base por transformación de potencia desde el nivel de tensión en que se dispone del precio base en la subestación principal al nivel de tensión en que se desea calcular el precio de nudo. Se expresa en ($/kW/mes).
+n es el número de tramos líneas de transmisión hasta el punto en que se desea calcular el precio de nudo, para un mismo nivel de tensión.
+CBLEi es el cargo base por transporte de energía, denominado CBLE, correspondiente al tramo i, expresado en (%/km).
+CBLPi es el cargo base por transporte de potencia, denominado CBLP, correspondiente al tramo i, expresado en ($/kW-mes/km)
+FE Parámetro de enmallamiento para ajuste de costo de inversión aplicable a tramo 'i'. (p.u.). kmi es la longitud de cada tramo i, calculada de
+acuerdo a lo indicado en 2.2 expresada en kilómetros.
 Estos cargos permiten obtener los factores de penalización de energía y de potencia en estos nudos e incorporan todos los costos de inversión, operación, mantenimiento, y pérdidas de potencia y energía en las instalaciones. Los valores para CBTE, CBLE, CBTP, y CBLP se indican a continuación. Por definición, los precios de nudo en subestaciones primarias de distribución no incluirán cargos por transporte de energía ni cargos por transporte de potencia en niveles de tensión de distribución.
 Valor de CBTE(%) desde la tensión señalada en 1.1:
 Sistema Interconectado del Norte Grande
@@ -85,7 +91,20 @@ VER DIARIO OFICIAL DE 30.10.2002, PAGINA 5
 Sistema Puerto Porvenir
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 5
 Valor de CBLP ($/kw/mes/km)
-VER DIARIO OFICIAL DE 30.10.2002, PAGINA 5
+Sistema en en en en A nivel
+220 KV 154 KV 110 KV menos de
+de 100 KV Dis-
+y más tribu-
+de ción
+30 KV
+Interconectado del
+Norte Grande 14,02 14,31 23,85 43,89 105,02
+Interconectado
+Central 13,20 13,56 22,74 41,25 99,43
+Coyhaique 13,52 13,84 23,05 42,42 101,49
+Punta Arenas 13,52 13,84 23,05 42,42 101,49
+Puerto Natales 13,52 13,84 23,05 42,42 101,49
+Puerto Porvenir 13,52 13,84 23,05 42,42 101,49
 En aquellas subestaciones de generación-transporte no principales, con niveles de tensión inferiores a 154 kV pero ubicadas en zonas geográficas en las cuales existan líneas de 154 kV ó de 220 kV, los precios de nudo estarán adicionalmente limitados a los valores máximos que resultan de evaluar a través del procedimiento señalado en el punto 2.3 de las Condiciones de Aplicación de dicha posibilidad de suministro, denominados costos de conexión directa.
 Coeficiente FE.
 El valor del parámetro FE a aplicar en un tramo de línea se obtendrá de la siguiente tabla, para cada uno de los tramos de las líneas de 110 kV que se indican en el cuadro a) y que forman parte de la ruta para la determinación del precio en los puntos de inyección a distribución que se indican en el cuadro b).
@@ -118,7 +137,13 @@ a) Subestaciones principales del Sistema Interconectado Central
 Precio por potencia en la más alta tensión de la subestación principal =
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 6
 Precio de la energía en la más alta tensión de la subestación principal =
-VER DIARIO OFICIAL DE 30.10.2002, PAGINA 6
+Precio base de
+energía x (0,939 x Precio dólar ($) x 1+d2 +
+---------------
+DOLo 1+d2o
++ 0,061 x PD + 0,000x PFO) x a
+-- ---
+Pdo PFOo
 b) Subestaciones principales del Sistema Interconectado del Norte Grande
 Precio por potencia en la más alta tensión de la subestación principal =
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 6
@@ -152,127 +177,46 @@ Cargo por transporte de potencia =
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 6
 En estas fórmulas:
 Precio
-Dólar: Valor promedio de los días hábiles de los
-últimos 30 días para el precio de referencia
-que determina el Banco Central para el dólar
-de los Estados Unidos de Norteamérica "Dólar
-Observado" o el que lo reemplace.
-DOLo: Promedio dólar observado de septiembre de 2002
-(726,98 $/US$)
-ISS: Índices general de remuneraciones publicado
-por el INE, para el tercer mes anterior al
-cual se aplique la indexación.
-ISSo: Valor de ISS correspondiente a julio de 2002
-(224,68)
-IPM: Indice de precios al por mayor publicados por
-el INE, para el tercer mes anterior al cual se
-aplique la indexación.
-IPMo: Valor de IPM correspondiente a julio de 2002
-(190,96)
-CHE: Chemical Equipment Plant Cost Index, publicado
-al quinto mes anterior al cual se aplique la
-indexación
-CHEo: Chemical Equipment Plant Cost Index
-correspondiente al mes de mayo de 2002 (433,50)
-IPC: Indice General de Precios al Consumidor
-correspondiente al mes anterior al cual se
-aplique la indexación
-IPCo: Indice General de Precios al Consumidor
-correspondiente al mes de septiembre de 2002
-(112,48)
-CPI: Consumer Price Index (USA), correspondiente
-al tercer mes anterior al cual se aplique la
-indexación
-CPIo: Consumer Price Index(USA) correspondiente al
-mes de julio de 2002 (180,1)
-d1: Tasa arancelaria aplicable a equipos
-electromecánicos en las zonas francas de
-extensión de Punta Arenas e Iquique.
+Dólar: Valor promedio de los días hábiles de los últimos 30 días para el precio de referencia que determina el Banco Central para el dólar de los Estados Unidos de Norteamérica "Dólar Observado" o el que lo reemplace.
+DOLo: Promedio dólar observado de septiembre de 2002 (726,98 $/US$)
+ISS: Índices general de remuneraciones publicado por el INE, para el tercer mes anterior al cual se aplique la indexación.
+ISSo: Valor de ISS correspondiente a julio de 2002 (224,68)
+IPM: Indice de precios al por mayor publicados por el INE, para el tercer mes anterior al cual se aplique la indexación.
+IPMo: Valor de IPM correspondiente a julio de 2002 (190,96)
+CHE: Chemical Equipment Plant Cost Index, publicado al quinto mes anterior al cual se aplique la indexación
+CHEo: Chemical Equipment Plant Cost Index correspondiente al mes de mayo de 2002 (433,50)
+IPC: Indice General de Precios al Consumidor correspondiente al mes anterior al cual se aplique la indexación
+IPCo: Indice General de Precios al Consumidor correspondiente al mes de septiembre de 2002 (112,48)
+CPI: Consumer Price Index (USA), correspondiente al tercer mes anterior al cual se aplique la indexación
+CPIo: Consumer Price Index(USA) correspondiente al mes de julio de 2002 (180,1)
+d1: Tasa arancelaria aplicable a equipos electromecánicos en las zonas francas de extensión de Punta Arenas e Iquique.
 d1o: Tasa arancelaria vigente aplicable a equipos
-electromecánicos en las zonas francas de
-extensión de Punta Arenas e Iquique (6%).
-d2: Tasa arancelaria aplicable a equipos
-electromecánicos en el resto del país.
-d2o: Tasa arancelaria vigente aplicable a equipos
-electromecánicos en el resto del país (7%).
-PD: Precio del petróleo diesel base ENAP Concón,
-en $/m3, incluidos los efectos del Fondo de
-Estabilización de Precios del Petróleo.
-PDo: Precio del petróleo diesel base ENAP Concón
-vigente, incluidos los efectos del Fondo de
-Estabilización de Precios del Petróleo (186.723
-$/ m3).
-PFO Precio del Fuel Oil Nº6 base ENAP Concón, en
-$/Ton, incluidos los efectos del Fondo de
-Estabilización de Precios del Petróleo.
-PFOo: Precio del Fuel Oil Nº6 base ENAP Concón
-vigente, incluidos los efectos del Fondo
-de Estabilización de Precios del Petróleo
-(152.052 $/Ton).
-PPDA: Precio del petróleo Diesel en Antofagasta,
-en $/m3, incluidos los efectos del Fondo de
-Estabilización de Precios del petróleo.
-PPDAo: Precio del petróleo Diesel en Antofagasta
-vigente, incluidos los efectos del Fondo
-de Estabilización de Precios del petróleo
-(170.044 $/ m3).
-PFOA: Precio del Fuel Oil Nº6 en Antofagasta, en
-$/Ton, incluidos los efectos del Fondo de
-Estabilización de Precios del petróleo.
-PFOAo: Precio del Fuel Oil Nº6 en Antofagasta
-vigente, incluidos los efectos del Fondo
-de Estabilización de Precios del petróleo
-(130.535 $/Ton).
-PPDC: Precio del petróleo Diesel en Coyhaique,
-en $/m3, incluidos los efectos del Fondo
-de Estabilización de Precios del petróleo.
-PPDCo: Precio del petróleo Diesel en Coyhaique
-vigente, incluidos los efectos del Fondo
-de Estabilización de Precios del petróleo
-(195.547 $/ m3).
-PIFOC: Precio del IFO180 en Coyhaique, en $/Ton,
-incluidos los efectos del Fondo de
-Estabilización de Precios del petróleo.
-PIFOCo: Precio del IFO 180 en Coyhaique vigente,
-incluidos los efectos del Fondo de
-Estabilización de Precios del petróleo
-(205.513 $/Ton).
-PPDPA: Precio del petróleo Diesel en Punta Arenas,
-en $/m3, incluidos los efectos del Fondo de
-Estabilización de Precios del petróleo.
-PPDPAo: Precio del petróleo Diesel en Punta Arenas
-vigente, incluidos los efectos del Fondo de
-Estabilización de Precios del petróleo
-(204.939 $/ m3).
-PPDPN: Precio del petróleo Diesel en Puerto Natales,
-en $/m3, incluidos los efectos del Fondo de
-Estabilización de Precios del petróleo.
-PPDPNo: Precio del petróleo Diesel en Puerto Natales
-vigente, incluidos los efectos del Fondo de
-Estabilización de Precios del petróleo (231.210
-$/ m3).
-PPDPP: Precio del petróleo Diesel en Puerto Porvenir,
-en $/m3, incluidos los efectos del Fondo de
-Estabilización de Precios del petróleo.
-PPDPPo: Precio del Petróleo Diesel en Puerto Porvenir
-vigente, incluidos los efectos del Fondo de
-Estabilización de Precios del petróleo (237.142
-$/ m3).
-GN: Precio del gas natural en Punta Arenas, Puerto
-Natales y Puerto Porvenir en $/m3
-GNo: Precio del gas natural en Punta Arenas, Puerto
-Natales y Puerto Porvenir vigente en $/m3
-(31,9642).
-a: Coeficiente que multiplica el precio de la
-energía para tomar en cuenta la desviación que
-presente la energía embalsada en el lago Laja
-más el embalse de central Colbún más el embalse
-del lago Chapo de central Canutillar, respecto
-de 4527,64 GWh, energía embalsada esperada al
-1º de enero de 2003.
+electromecánicos en las zonas francas de extensión de Punta Arenas e Iquique (6%).
+d2: Tasa arancelaria aplicable a equipos electromecánicos en el resto del país.
+d2o: Tasa arancelaria vigente aplicable a equipos electromecánicos en el resto del país (7%).
+PD: Precio del petróleo diesel base ENAP Concón, en $/m3, incluidos los efectos del Fondo de Estabilización de Precios del Petróleo.
+PDo: Precio del petróleo diesel base ENAP Concón vigente, incluidos los efectos del Fondo de Estabilización de Precios del Petróleo (182.351 $/m3).
+PFO Precio del Fuel Oil Nº6 base ENAP Concón, en $/Ton, incluidos los efectos del Fondo de Estabilización de Precios del Petróleo.
+PFOo: Precio del Fuel Oil Nº 6 base ENAP Concón vigente, incluidos los efectos del Fondo de Estabilización de Precios del Petróleo (135.370 $/Ton).
+PPDA: Precio del petróleo Diesel en Antofagasta, en $/m3, incluidos los efectos del Fondo de Estabilización de Precios del petróleo.
+PPDAo: Precio del petróleo Diesel en Antofagasta vigente, incluidos los efectos del Fondo de Estabilización de Precios del petróleo (170.044 $/ m3).
+PFOA: Precio del Fuel Oil Nº6 en Antofagasta, en $/Ton, incluidos los efectos del Fondo de Estabilización de Precios del petróleo.
+PFOAo: Precio del Fuel Oil Nº6 en Antofagasta vigente, incluidos los efectos del Fondo de Estabilización de Precios del petróleo (130.535 $/Ton).
+PPDC: Precio del petróleo Diesel en Coyhaique, en $/m3, incluidos los efectos del Fondo de Estabilización de Precios del petróleo.
+PPDCo: Precio del petróleo Diesel en Coyhaique vigente, incluidos los efectos del Fondo de Estabilización de Precios del petróleo (195.547 $/ m3).
+PIFOC: Precio del IFO180 en Coyhaique, en $/Ton, incluidos los efectos del Fondo de Estabilización de Precios del petróleo.
+PIFOCo: Precio del IFO 180 en Coyhaique vigente, incluidos los efectos del Fondo de Estabilización de Precios del petróleo (205.513 $/Ton).
+PPDPA: Precio del petróleo Diesel en Punta Arenas, en $/m3, incluidos los efectos del Fondo de Estabilización de Precios del petróleo.
+PPDPAo: Precio del petróleo Diesel en Punta Arenas vigente, incluidos los efectos del Fondo de Estabilización de Precios del petróleo (204.939 $/ m3).
+PPDPN: Precio del petróleo Diesel en Puerto Natales, en $/m3, incluidos los efectos del Fondo de Estabilización de Precios del petróleo.
+PPDPNo: Precio del petróleo Diesel en Puerto Natales vigente, incluidos los efectos del Fondo de Estabilización de Precios del petróleo (231.210 $/ m3).
+PPDPP: Precio del petróleo Diesel en Puerto Porvenir, en $/m3, incluidos los efectos del Fondo de Estabilización de Precios del petróleo.
+PPDPPo: Precio del Petróleo Diesel en Puerto Porvenir vigente, incluidos los efectos del Fondo de Estabilización de Precios del petróleo (237.142 $/ m3).
+GN: Precio del gas natural en Punta Arenas, Puerto Natales y Puerto Porvenir en $/m3
+GNo: Precio del gas natural en Punta Arenas, Puerto Natales y Puerto Porvenir vigente en $/m3 (31,9642).
+a: Coeficiente que multiplica el precio de la energía para tomar en cuenta la desviación que presente la energía embalsada en el lago Laja más el embalse de central Colbún más el embalse del lago Chapo de central Canutillar, respecto de 4527,64 GWh, energía embalsada esperada al 1º de enero de 2003.
 Valores de a:
-Período octubre a diciembre de 2002: 1,0
-Desde el 1º de enero de 2003 en adelante: 1,0137 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1º.01.2003 es inferior a 4021,294 GWh; 0,9877 si esa energía embalsada es superior a 5051,132 GWh; 1,0 si esa energía embalsada está en el rango intermedio.
+Período octubre a diciembre de 2002: 1,0 Desde el 1º de enero de 2003 en adelante: 1,0123 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1°.01.2003 es inferior a 4021,294 GWh; 0,9863 si esa energía embalsada es superior a 5051,132 GWh; 1,0 si esa energía embalsada está en el rango intermedio.
 Nota: Los precios de combustibles aplicables en las fórmulas de indexación del precio de energía, referidos a los Sistemas Interconectado del Norte Grande, Coyhaique, Punta Arenas, Puerto Natales y Puerto Porvenir, serán los pagados por las empresas eléctricas en los lugares señalados, sin incluir IVA.
 Las fórmulas de indexación se aplicarán según lo dispuesto en el artículo Nº 104 del DFL Nº1 de 1982, del Ministerio de Minería.
 2. CONDICIONES DE APLICACION
@@ -284,26 +228,13 @@ Para establecer la distancia entre una subestación principal y otra subestació
 2.3 Costos de conexión directa.
 Los precios de nudo en las subestaciones de generación-transporte no principales, aplicables a las ventas en nivel de voltaje de alta tensión de distribución, estarán limitados a valores máximos, que se determinan a través del procedimiento que se señala, considerando la alternativa de conexión directa a las líneas de 154 kV y de 220 kV que unan las subestaciones principales más cercanas.
 Estos precios máximos se determinarán comparando mensualmente, para un consumo con demanda máxima en horas de punta igual a la suma de todas las demandas máximas en horas de punta vigentes para fines de facturación en nivel de voltaje de alta tensión de distribución, y con un factor de carga mensual de 55%, el precio medio de la electricidad, en nivel de voltaje de alta tensión de distribución, que resultaría sin considerar esta opción de conexión directa, con el precio medio resultante para un consumo de las mismas características con los precios alternativos siguientes:
-Precio alternativo de la energía = PNET * (1+ µ)
-Precio alternativo de la potencia de punta = PNPT *
-(1+ µ)
-si DEM mayor que 20 MW: µ = 0,26 + 0,024 * KM
-si DEM menor o igual a 20 MW: µ =0,26 + 0,019 *
-(20-DEM) + 0,024 * KM
+Precio alternativo de la energía = PNET * (1+ µ) Precio alternativo de la potencia de punta = PNPT * (1+ µ)
+si DEM mayor que 20 MW: µ = 0,26 + 0,024 * KM si DEM menor o igual a 20 MW: µ =0,26 + 0,019 * (20-DEM) + 0,024 * KM
 en que:
-PNET: Precio de nudo de la energía en la subestación
-principal más cercana en nivel de voltaje igual
-o superior a 154 KV.
-PNPT: Precio de nudo de la potencia de punta en la
-subestación principal más cercana en nivel de
-voltaje igual o superior a 154 KV.
-DEM: Suma de todas las demandas máximas en horas
-de punta vigentes para fines de facturación
-en nivel de voltaje de alta tensión de
-distribución y superiores, expresados en MW.
-KM: Distancia en kilómetros, en línea recta desde
-la subestación en que se efectúa la venta a la
-línea de 154 kV o 220 kV según corresponda.
+PNET: Precio de nudo de la energía en la subestación principal más cercana en nivel de voltaje igual o superior a 154 KV.
+PNPT: Precio de nudo de la potencia de punta en la subestación principal más cercana en nivel de voltaje igual o superior a 154 KV.
+DEM: Suma de todas las demandas máximas en horas de punta vigentes para fines de facturación en nivel de voltaje de alta tensión de distribución y superiores, expresados en MW.
+KM: Distancia en kilómetros, en línea recta desde la subestación en que se efectúa la venta a la línea de 154 kV o 220 kV según corresponda.
 Si el precio medio de la electricidad en la alternativa de conexión directa resulta menor que el precio medio sin considerar dicha opción, se deberán reducir en la misma proporción los precios de energía y de potencia de punta correspondientes a la opción que no considera la conexión directa, hasta igualar ambos precios medios. En caso contrario, los precios correspondientes a la opción directa no serán considerados.
 Para el caso en que el nivel de voltaje de suministro sea superior al de alta tensión de distribución, el cliente podrá solicitar la aplicación de un coeficiente que refleje la alternativa de conexión directa. El valor de dicho coeficiente se establecerá de común acuerdo entre el vendedor y el cliente.
 2.4 Información
@@ -364,16 +295,11 @@ Se entenderá por exceso registrado a la diferencia entre la mayor demanda máxi
 3.1.1 Para el Sistema Interconectado del Norte Grande, durante las horas del día comprendidas entre las 18:00 y las 23:00 horas - mientras rija el horario oficial de invierno - y entre las 19:00 y 24:00 horas - mientras rija el horario oficial de verano - de cada día de todos los meses del año, se medirán la energía activa y reactiva, aplicándose los cargos a la energía reactiva consumida durante dicho período, conforme a la tabla 3.1.1.
 Para los Sistemas de Coyhaique, Punta Arenas, Puerto Natales y Puerto Porvenir, durante las horas del día comprendidas entre las 17:00 y las 22:00 horas durante los meses de Mayo, Junio, Julio, Agosto y Septiembre, se medirán la energía activa y reactiva, aplicándose los cargos a la energía reactiva consumida durante dicho período, conforme a la tabla 3.1.1.
 Tabla 3.1.1:
-Cargos aplicables a la energía reactiva por factor de
-potencia, para los Sistemas Interconectado del Norte
-Grande, Coyhaique, Punta Arenas, Puerto Natales y
-Puerto Porvenir
+Cargos aplicables a la energía reactiva por factor de potencia, para los Sistemas Interconectado del Norte Grande, Coyhaique, Punta Arenas, Puerto Natales y Puerto Porvenir
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 9
 3.1.2 Para el Sistema Interconectado Central, durante las horas del día comprendidas entre las 18:00 y las 23:00 horas - mientras rija el horario oficial de invierno - y entre las 19:00 y 24:00 horas - mientras rija el horario oficial de verano - de cada día de todos los meses del año, se medirán la energía activa y reactiva, aplicándose los cargos a la energía reactiva consumida durante dicho período, conforme a la tabla 3.1.2.
 Tabla 3.1.2:
-Cargos aplicables a la energía reactiva por factor
-de potencia, para el Sistema Interconectado
-Central
+Cargos aplicables a la energía reactiva por factor de potencia, para el Sistema Interconectado Central
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 9
 La disposición referida ene este número (3.1.2) entrará en vigencia a partir del día 2 de diciembre de 2002.
 3.1.3 El cómputo de las energías para los efectos del cobro por energía reactiva indicado en los números 3.1.1 y 3.1.2 se hará por días, excepto domingos y festivos.
@@ -381,61 +307,34 @@ La disposición referida ene este número (3.1.2) entrará en vigencia a partir 
 La facturación por consumos efectuados en instalaciones cuyo factor de potencia medio mensual sea inferior a 0,93, se recargará en un 1% por cada 0,01 en que dicho factor baje de 0,93.
 3.3 Facturación de la energía reactiva.
 El recargo por energía reactiva que se aplique a la facturación de un mes cualquiera, será el más alto que resulte de comparar los recargos calculados de acuerdo con los incisos 3.1 y 3.2 precedentes.
-4. Precios de Nudo Aplicables a Clientes Regulados
-en Zonas de Concesión de Empresas Distribuidoras
+4. Precios de Nudo Aplicables a Clientes Regulados en Zonas de Concesión de Empresas Distribuidoras
 Para efecto de la determinación de los precios de nudo a utilizar en las fórmulas tarifarias de concesionarios de servicio público de distribución, según dicha aplicación se establece en el decreto del Ministerio de Economía, Fomento y Reconstrucción correspondiente, se considerarán los precios que resultan de aplicar las siguientes fórmulas, para cada concesionario y sector de nudo en donde se ubica el cliente de la empresa concesionaria, considerando la siguiente clasificación:
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 9
 Para cada concesionario y sector de nudo los precios de nudo de energía y potencia se calcularán de la siguiente forma:
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 9
 en que:
-Pe: Precio de nudo de energía correspondiente al
-cliente de acuerdo al sector en que éste se
-ubica. ($/kWh)
-Pp: Precio de nudo de la potencia correspondiente
-al cliente de acuerdo al sector en que éste se
-ubica.($/kW/mes)
-PNPT: Precio de nudo de potencia en nivel troncal,
-correspondiente al cliente de acuerdo al sector
-en que éste se ubica. ($/kW/mes)
-PNEi: Precio de nudo de la energía para la subestación
-troncal de generación-transporte i, explicitado
-en 1.1. ($/kWh)
-PNPi: Precio de nudo de la potencia de punta para la
-subestación troncal de generación-transporte i,
-explicitado en 1.1.($/kW/mes)
-Ni: Proporción del aporte de electricidad
-considerado para la subestación principal de
-generación - transporte i.
-Ri: Factor de recargo en el precio de la energía por
-concepto de pérdidas de energía en transporte
-desde la subestación troncal de generación-
-transporte i.
-Ki: Cargo adicional, en $/kW/mes, en el precio de
-la potencia de punta por concepto de inversión,
-operación, mantenimiento y pérdidas de potencia
-en transporte desde la subestación troncal de
-generación-transporte i.
-CBTEi: Cargo por transformación de energía desde la
-subestación troncal de generación-transporte i
-hasta el nivel de distribución, explicitado en
-1.2. (%)
-CBTPi: Cargo por transformación de potencia de punta
-desde la subestación troncal de generación -
-transporte i hasta el nivel de distribución,
-explicitado en 1.2. ($/kW/mes)
-n: Número de subestaciones troncales de generación-
-transporte consideradas en la determinación de
-los precios Pe y Pp correspondientes al cliente
-de acuerdo al sector en que éste se encuentra.
-CBLP Cargo por transporte de potencia en nivel de
-distribución en el sistema eléctrico al cual
-pertenece el sector de nudo, explicitado en 1.2
-CBLPo Cargo por transporte de potencia en nivel de
-distribución en el sistema eléctrico al cual
-pertenece el sector de nudo, explicitado en la
-tabla siguiente:
+Pe: Precio de nudo de energía correspondiente al cliente de acuerdo al sector en que éste se ubica. ($/kWh)
+Pp: Precio de nudo de la potencia correspondiente al cliente de acuerdo al sector en que éste se ubica.($/kW/mes)
+PNPT: Precio de nudo de potencia en nivel troncal, correspondiente al cliente de acuerdo al sector en que éste se ubica. ($/kW/mes)
+PNEi: Precio de nudo de la energía para la subestación troncal de generación-transporte i, explicitado en 1.1. ($/kWh)
+PNPi: Precio de nudo de la potencia de punta para la subestación troncal de generación-transporte i, explicitado en 1.1.($/kW/mes)
+Ni: Proporción del aporte de electricidad considerado para la subestación principal de generación - transporte i.
+Ri: Factor de recargo en el precio de la energía por concepto de pérdidas de energía en transporte desde la subestación troncal de generación- transporte i.
+Ki: Cargo adicional, en $/kW/mes, en el precio de la potencia de punta por concepto de inversión, operación, mantenimiento y pérdidas de potencia en transporte desde la subestación troncal de generación-transporte i.
+CBTEi: Cargo por transformación de energía desde la subestación troncal de generación-transporte i hasta el nivel de distribución, explicitado en 1.2. (%)
+CBTPi: Cargo por transformación de potencia de punta desde la subestación troncal de generación - transporte i hasta el nivel de distribución, explicitado en 1.2. ($/kW/mes)
+n: Número de subestaciones troncales de generación- transporte consideradas en la determinación de los precios Pe y Pp correspondientes al cliente de acuerdo al sector en que éste se encuentra.
+CBLP Cargo por transporte de potencia en nivel de distribución en el sistema eléctrico al cual pertenece el sector de nudo, explicitado en 1.2
+CBLPo Cargo por transporte de potencia en nivel de distribución en el sistema eléctrico al cual pertenece el sector de nudo, explicitado en la tabla siguiente:
 Valor de CBLPo ($/KW/mes/km)
-VER DIARIO OFICIAL DE 30.10.2002, PAGINA 10
+Sistema a nivel de
+distribución
+Interconectado del Norte Grande 105,02
+Interconectado Central 99,43
+Coyhaique 101,49
+Punta Arenas 101,49
+Puerto Natales 101,49
+Puerto Porvenir 101,49
 Por sector de nudo en donde se ubica el cliente, se entenderá a aquellos sectores geográficos asociados a una o más subestaciones principales a partir de las cuales se determina un costo medio mínimo en los puntos de inyección al sistema de distribución desde el cual se abastece el cliente, considerando para la identificación de la subestación señalada los criterios señalados el punto 2.1 del presente decreto.
 A continuación se indican, para cada concesionario de servicio público de distribución y sector de nudo donde se ubica el cliente, los valores de los parámetros Ni, Ri, Ki en cada una de las subestaciones troncales de generación - transporte consideradas para efectos de representar los costos de generación - transporte en su estructura de precios a nivel de distribución.
 VER DIARIO OFICIAL DE 30.10.2002, PAGINA 10
