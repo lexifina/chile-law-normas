@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Familia Mundial de Radio María'', con domiciliio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de octubre de 1999 y 10 de agosto de 2000, ambas otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola, y escritura pública de 26 de octubre de 2000, otorgada ante el mismo Notario.
