@@ -1,0 +1,1 @@
+Artículo 1.o Los funcionarios que ocuparen cargos que no cambien de categoría o grado, que mantengan su denominación o que ésta fuere declarada equivalente al actual, no requerirán de decreto especial de nombramiento.
