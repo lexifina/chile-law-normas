@@ -1,0 +1,1 @@
+Artículo 4°: Los representantes titulares y suplentes de los afiliados serán elegidos en votación directa, secreta e informada y en un solo acto. Su elección se realizará cada dos años, con dos meses de anticipación a la fecha en que deban cesar su ejercicio.

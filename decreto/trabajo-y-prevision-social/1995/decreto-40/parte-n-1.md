@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar del Servicio Nacional de Aduanas, aprobado por D.S. N° 185, de 1981, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
