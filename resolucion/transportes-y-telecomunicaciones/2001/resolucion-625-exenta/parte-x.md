@@ -1,0 +1,1 @@
+Elimínase el punto de terminación de red fijado a Telesat Compañía de Teléfonos S.A., concesionaria de servicio público telefónico, por resolución exenta Nº 286 del 9 de marzo de 1999, para la zona primaria de Antofagasta.
