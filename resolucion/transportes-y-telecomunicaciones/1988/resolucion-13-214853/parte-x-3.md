@@ -1,0 +1,1 @@
+3.- Déjase constancia que de acuerdo al punto 2 del DS (TT y TT) Nº 153 del 09.12.87, a partir de la misma fecha señalada en el punto 2, queda derogado el DS (TT y TT) Nº 465, de 1974, publicado en el Diario Oficial del 17.01.75.
