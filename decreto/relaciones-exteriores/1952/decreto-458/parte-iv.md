@@ -1,0 +1,2 @@
+ARTICULO IV
+Los certificados de navegabilidad, certificados de competencia y licencias expedidos y validados por una de las Partes Contratantes y aún vigentes, serán reconocidos como válidos por la otra Parte Contratante para los fines de explotación de los servicios acordados. Las Partes Contratantes se reservan, sin embargo, el derecho de no reconocer, cuando se trate de vuelos sobre su propio territorio, los certificados de competencia y licencias otorgados a sus propios nacionales por la otra Parte Contratante o por un tercer Estado.
