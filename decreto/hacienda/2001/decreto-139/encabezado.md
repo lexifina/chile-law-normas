@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 1.015, DE 1994, QUE ESTABLECE NORMAS EN VIRTUD DE LAS CUALES EL DIRECTOR NACIONAL DE ADUANAS PODRA AUTORIZAR A LOS DESPACHADORES DE ADUANAS PARA FORMALIZAR SUS DECLARACIONES MEDIANTE UN SISTEMA DE TRANSMISION ELECTRONICA DE DATOS
+Núm. 139.- Santiago, 1 de febrero de 2001.- Vistos: Lo dispuesto en el inciso segundo del artículo 71 de la Ordenanza de Aduanas, cuyo texto refundido, coordinado y sistematizado está contenido en el DFL Nº 2, del Ministerio de Hacienda, de 1997, y las facultades que me confiere el Nº 8 del artículo 32 de la Constitución Política de la República de Chile, dicto el siguiente,
+D e c r e t o:
