@@ -1,0 +1,2 @@
+Agrégase al decreto supremo Nº 859, de 1955, del ex Ministerio de Economía, que aprobó el Reglamento del Personal de la Corporación de Fomento de la Producción, la siguiente disposición:
+"Artículo 72º- El artículo 7º, letra f) del presente Reglamento, no regirá para los naturales de Isla de Pascua contratados por la Corporación conforme al Art. 9º del DFL. 211, de 1960, para prestar servicios en ese Departamento."
