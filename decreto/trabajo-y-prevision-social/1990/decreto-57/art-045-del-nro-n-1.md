@@ -1,0 +1,1 @@
+Artículo 45.- Los exámenes o informes médicos necesarios para la calificación de la invalidez de un beneficiario de pensión de sobrevivencia serán financiados de acuerdo a lo señalado en el inciso cuarto y sexto del artículo 11 de la Ley. Para el efecto de determinar el monto a financiar por el interesado, éste se clasificará en el grupo que le habría correspondido al afiliado.

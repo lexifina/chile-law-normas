@@ -1,0 +1,1 @@
+Artículo 43.- Los afiliados deberán pagar directamente al momento de recibir la prestación, el porcentaje del valor del arancel aprobado por los Ministerios de Salud y de Hacienda de acuerdo a lo dispuesto en el artículo 28 de la Ley N° 18.469. Este porcentaje será 0% para los grupos A y B, 25% para el grupo C y 50% para el gruoo D.
