@@ -1,0 +1,1 @@
+Artículo 4.o La limitación a que se refiere la letra e) del artículo 8.o, no se aplicará a las contrataciones que sea menester efectuar, siempre que ellas se realicen dentro de los 90 días siguientes a la fecha de vigencia del presente decreto con fuerza de ley.
