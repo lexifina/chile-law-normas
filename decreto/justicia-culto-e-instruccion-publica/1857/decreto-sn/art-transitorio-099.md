@@ -1,0 +1,1 @@
+Art. 99. Los Registros actuales de hipotecas, aun cuando en ellos se hayan registrado los gravámenes constituidos sobre fundos situados en otro departamento, se entregarán en debida forma por el escribano al Conservador del departamento en que existen, tan luego como se haya establecido el Registro Conservatorio.
