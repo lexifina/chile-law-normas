@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Mutual de Parlamentarios al Congreso Nacional'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de julio, 23 de octubre y 11 de noviembre, otorgadas ante el Notario Público de Valparaíso, don Ricardo Maure Gallardo.
