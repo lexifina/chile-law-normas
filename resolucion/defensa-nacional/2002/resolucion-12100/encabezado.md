@@ -1,0 +1,4 @@
+AUTORIZA LA NAVEGACION POR RUTAS QUE SE INDICAN
+DGTM y MM ordinario Nº 12.100/35 VRS.- Valparaíso, 12 de noviembre de 2002.- Visto: Lo dispuesto por los artículos 3º, letra h), 7º y 10º del DFL Nº 292 de 1953; artículos 2º, 6º, 29º y demás pertinentes del D.L. Nº 2.222, de 1878, sobre Ley de Navegación, y las atribuciones que me confieren los artículos 7 y 45 inciso final D.S. (M) Nº 397 de 1985.
+Considerando: Las iniciativas de empresarios nacionales de la XII Región para desarrollar actividades de turismo marítimo en el área de Puerto Williams, canales y aguas interiores chilenas circundantes; los trabajos de señalización marítima ejecutados en el área y la existencia de adecuada cartografía de la zona, contenida en las cartas de navegación Nº 1.318, 13.600, 13.620, 1.206, 1.301 y 1.307 publicadas por el Servicio Hidrográfico y Oceanográfico de la Armada.
+R e s u e l v o:
