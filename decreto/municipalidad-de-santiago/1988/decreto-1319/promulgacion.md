@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Dirección de Control, Dirección Secretaría Municipal para su publicación en el Diario Oficial, y a todas las Reparticiones Municipales, y pase a la Sección de Urbanismo para su conocimiento y continuación del trámite.- Gustavo Alessandri V., Alcalde de Santiago.- Alfredo Egaña Respaldiza, Secretario Municipal.
