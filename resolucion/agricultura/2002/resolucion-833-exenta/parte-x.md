@@ -25,8 +25,10 @@ Cuando el país o la zona de origen se encuentra reconocida como libre de Fiebre
 1.5.3 Las cajas o bolsas deberán tener la siguiente rotulación, en a lo menos una de sus caras frontales, en términos claramente visibles, de acuerdo al decreto 239 de 1993, del Ministerio de Agricultura:
 * Categoría de la canal
 * Denominación del corte
-* Nombre, número oficial y domicilio del establecimiento procesador o envasador
-* Peso bruto, peso neto y cantidad de cortes por caja o bolsa
+* Nombre, número oficial y domicilio del
+establecimiento procesador o envasador
+* Peso bruto, peso neto y cantidad de cortes
+por caja o bolsa
 * Día, mes y año de beneficio.
 1.5.4 Las cajas o envases sólo podrán contener cortes provenientes de canales de una misma categoría, procesadas en el mismo establecimiento.
 1.5.5 En la etiqueta de cada corte, que deberá colocarse al interior del envase del mismo, se consignarán los mismos datos que en la caja, salvo en lo referente a peso bruto, peso neto y cantidad de cortes por caja.
@@ -51,8 +53,12 @@ Las carnes que provienen de países o zonas reconocidos por Chile como libres de
 2.3.3 La faena de exportación para Chile, debe efectuarse en primer término durante la jornada diaria de trabajo.
 2.3.4 Sólo podrán beneficiar animales y almacenar carne proveniente de zonas de igual condición sanitaria, en lo que respecta a las enfermedades mencionadas en el 2.1.1 de esta resolución.
 2.3.5 Deberán mantener por dos años, la siguiente documentación de origen del ganado:
-* Guía que autoriza el tránsito para faena en la cual se especifique la fecha de transporte y la identificación de la explotación de origen.
-* Certificado que los animales se encuentran sanos, aptos para su beneficio y no presentan signos de Fiebre Aftosa.
+* Guía que autoriza el tránsito para faena en la
+cual se especifique la fecha de transporte y
+la identificación de la explotación de origen.
+* Certificado que los animales se encuentran
+sanos, aptos para su beneficio y no presentan
+signos de Fiebre Aftosa.
 2.4 DE LAS CARNES
 2.4.1 Las carnes que se exporten a Chile deben cumplir con controles que garanticen su inocuidad.
 2.4.2 La carne para exportar a Chile, proviene de canales que han sido sometidas a un proceso de maduración a temperaturas entre 2º C y 7º C, a lo menos por 24 horas previas al desosado y alcanzaron un pH igual o inferior a 5.8 en el músculo longisimus dorsi al concluir el período de maduración. La carne de las canales que no alcancen este pH, no se podrá exportar a Chile.
@@ -65,7 +71,9 @@ Las carnes que provienen de países o zonas reconocidos por Chile como libres de
 2.6 CONTROLES
 2.6.1 Al arribo al país la carne será sometida a controles y exámenes que determine el Servicio.
 El costo de estos controles será de cargo de los interesados.
-3. PAISES O ZONAS QUE HAN PERDIDO EL RECONOCIMIENTO DE LIBRES DE FIEBRE AFTOSA CON O SIN VACUNACIÓN OTORGADO POR LA OIE O POR CHILE.
+3. PAISES O ZONAS QUE HAN PERDIDO EL RECONOCIMIENTO
+DE LIBRES DE FIEBRE AFTOSA CON O SIN VACUNACIÓN
+OTORGADO POR LA OIE O POR CHILE.
 Las carnes que provienen de países o zonas que han perdido el reconocimiento de libres de fiebre aftosa con o sin vacunación otorgado por la OIE o por Chile, sólo podrán ser importadas al país, si el análisis de riesgo país-producto efectuado por el Servicio Agrícola y Ganadero, de acuerdo a las recomendaciones de la OIE, indica como resultado una calificación de bajo a muy bajo riesgo de transmisión de Fiebre Aftosa.
 El Servicio Veterinario debe acreditar que el país o zona no registra focos de la enfermedad en los últimos 6 meses y que los productos autorizados estarán amparados por un certificado sanitario oficial del país exportador en que se haga constar el cumplimiento de los siguientes requisitos:
 3.1 DEL PAIS O ZONA
@@ -84,7 +92,8 @@ Cumple las condiciones del párrafo 2.3
 3.4 DE LAS CARNES
 3.4.1 Las carnes que se exporten a Chile deben cumplir con controles que garanticen su inocuidad.
 3.4.2 La carne para exportar a Chile, proviene de canales que han sido sometidas a un proceso de maduración a temperaturas entre 2º C y 7º C, a lo menos por 24 horas previas al desosado y alcanzaron un pH igual o inferior a 5.8 en el músculo longisimus dorsi al concluir el período de maduración. Las canales que no alcancen el pH de 5.8 o menos, la carne no se podrá exportar a Chile.
-3.4.3 Después de la maduración, la carne refrigerada será mantenida a temperaturas entre 0° y 4°C, no autorizándose el ingreso de carne congelada
+3.4.3 Después de la maduración, la carne refrigerada será mantenida a temperaturas entre 0º y 4ºC. En el caso de las carnes congeladas, éstas deberán tener un proceso de maduración como se indica en el punto 3.4.2, antes de ser congeladas; este proceso debe ser certificado por la autoridad sanitaria oficial, debiéndose disponer de los registros oficiales, elementos de trazabilidad y verificación correspondientes.
+Las carnes congeladas deberán ser mantenidas a temperaturas inferiores a -12ºC
 3.4.4 Sólo podrá importarse carnes en cortes sin hueso, excluyéndose carne picada, hamburguesas y carne molida en todas sus formas y despostes.
 3.4.5 Las carnes deben estar desprovistas de ganglios y grasa de cobertura, aceptándose un máximo de 3% de grasa visible recortable con una tolerancia de 2%. Sólo en el lomo liso y lomo vetado (músculo longisimus dorsi porción toráxica y lumbar) se aceptará un 5% de grasa visible recortable con una tolerancia de un 3%.
 3.4.6 Las carnes han permanecido almacenadas en cámaras separadas de otras carnes destinadas a países que tengan exigencias sanitarias inferiores a las de Chile.
@@ -92,7 +101,12 @@ Cumple las condiciones del párrafo 2.3
 Cumple las condiciones del párrafo 2.5.
 3.6 CONTROLES
 Al arribo al país la carne será sometida a controles del % de grasa visible, recortable, temperatura y medición de pH, u otros que determine el Servicio, de acuerdo a diseños pre-establecidos. El costo de estos controles será de cargo de los interesados.
-4. El Servicio Veterinario del país que exporta carne bovina a Chile deberá informar dentro de las 24 hrs., la aparición de un brote de algunas de las siguientes enfermedades: Fiebre Aftosa, Peste bovina, Pleuroneumonía Contagiosa Bovina, Encefalopatía Espongiforme Bovina y otras enfermedades de riesgo para la Salud Animal, y suspender de inmediato los despachos de carne hacia Chile.
-5. Confirmado un brote de alguna de las enfermedades mencionadas en el punto 4, quedará suspendida la exportación de carne a Chile desde el país o la zona afectada y suspendida la habilitación de los mataderos que se encuentren en dicho país o zona. La medida tendrá vigencia hasta que el país recupere su condición sanitaria y ésta sea reconocida por Chile.
-6. Deróganse las resoluciones exentas N° 2004 de 6 de noviembre de 1992, 2096 de 18 de agosto de 2000, 2167 de 29 de agosto de 2000, 2194 de 31 de agosto de 2000, y 579 de 8 de marzo de 2001, todas del Servicio Agrícola y Ganadero.
-7. Esta resolución entrará en vigencia una vez publicada en el Diario Oficial.
+4. El Servicio Veterinario del país que exporta
+carne bovina a Chile deberá informar dentro de las 24 hrs., la aparición de un brote de algunas de las siguientes enfermedades: Fiebre Aftosa, Peste bovina, Pleuroneumonía Contagiosa Bovina, Encefalopatía Espongiforme Bovina y otras enfermedades de riesgo para la Salud Animal, y suspender de inmediato los despachos de carne hacia Chile.
+5. Confirmado un brote de alguna de las enfermedades
+mencionadas en el punto 4, quedará suspendida la exportación de carne a Chile desde el país o la zona afectada y suspendida la habilitación de los mataderos que se encuentren en dicho país o zona.
+La medida tendrá vigencia hasta que el país recupere su condición sanitaria y ésta sea reconocida por Chile.
+6. Deróganse las resoluciones exentas N° 2004 de 6
+de noviembre de 1992, 2096 de 18 de agosto de 2000, 2167 de 29 de agosto de 2000, 2194 de 31 de agosto de 2000, y 579 de 8 de marzo de 2001, todas del Servicio Agrícola y Ganadero.
+7. Esta resolución entrará en vigencia una vez
+publicada en el Diario Oficial.
