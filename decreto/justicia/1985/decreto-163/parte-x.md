@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Ex-Alumnos del Colegio Duna-Lastair", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 13 de Julio y 14 de Diciembre de 1984 y 31 de Enero de 1985, otorgadas ante los Notarios Públicos de Santiago, don Alberto Herman Montauban, suplente de don Gonzalo de la Cuadra Fabres, las dos primeras, y ante este último, la tercera.
+3.- El Centro cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
