@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular, la extinción de la concesión de Servicio Público Buscapersonas Digital 900, otorgada mediante el decreto supremo señalado en la letra e) de los vistos, a la empresa Bellsouth Comunicaciones S.A., RUT 87.845.500-2, con domicilio en Avda. El Bosque Sur Nº90, piso 12, comuna de Las Condes, Región Metropolitana.
