@@ -1,0 +1,1 @@
+POR TANTO, en uso de la facultad que me confiere el artículo 32 N° 17 de la Constitución Política de la República, dispongo y mando que se cumpla y lleve a efecto como Ley dicho Pacto Internacional y que se publique copia autorizada de su texto en el Diario Oficial.
