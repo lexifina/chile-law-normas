@@ -1,0 +1,7 @@
+CONTRATO ADSCRITO EN SUBSECRETARIA DE JUSTICIA Santiago, 6 de agosto de 1991.- Hoy se decretó lo que sigue:
+Núm. 910.- Vistos: Ley N° 18.575, artículo 2° transitorio, arts. 7° de la Ley N° 18.834. y art. 2° transitorio, inciso primero de la Ley N° 18.972, Resolución N° 389, de 11 de julio de 1991, del Ministerio de Justicia; Oficio Circular N° 23/23 de 1991, del Ministerio de Hacienda.
+Considerando:
+Que, la Subsecretaria de Justicia, mediante Resolución N° 389 de 1991, tramitada por la Contraloría General de la República, aceptó la renuncia no voluntaria presentada por don Patricio Donoso Videla, al cargo de Directivo, Jefe de Departamento, Grado 4°, de la Escala Unica de Sueldos, de la Secretaría y Administración General del Ministerio de Justicia, a contar desde el 27 de junio de 1991, optando por continuar desempeñándose en un cargo adscrito del mismo grado.
+Que, ha cesado la facultad concedida al Presidente de la República, en la Ley N° 18.972, para crear cargos adscritos en extinción, en las plantas de directivos de los Servicios Públicos, en razón de haber transcurrido el plazo máximo establecido por el artículo 61 de la Constitución Política del Estado, para el ejercicio de esta facultad.
+Que, de conformidad a la legislación vigente y a las instrucciones impartidas por el Ministerio de Hacienda, en su Oficio Circular N° 23/23 de 29 de mayo del presente año, se debe cursar un contrato adscrito.
+Decreto:
