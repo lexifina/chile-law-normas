@@ -1,0 +1,1 @@
+Nuestro Señor guarde a V.P.R. muchos años.- Sala de Gobierno, i Diciembre 30 de 1812. - José Miguel Carrera.-José Santiago Portales.-Pedro Prado Jaraquemada. -M. R. P. M., Provincial de San Francisco.-M. R. M., Provincial de Nuestra Señora de las Mercedes.- M. R. P. M., Provincial de Hermanitos de San Agustín.-M. R. P. M., Provincial i Predicadores de Santo Domingo.
