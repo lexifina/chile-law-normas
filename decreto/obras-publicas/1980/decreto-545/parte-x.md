@@ -1,0 +1,2 @@
+1º.- Apruébanse las adjuntas Bases Administrativas Generales para Contratos de Obras Públicas que celebre el Ministerio de Obras Públicas, la Dirección General de Obras Públicas y sus Direcciones dependientes por el Sistema de Pago contra Recepción.
+2º.- En todos los contratos que los organismos indicados en el número anterior celebren por el Sistema de Pago contra Recepción, se entenderán incorporadas las bases administrativas generales que por el presente decreto se aprueban.
