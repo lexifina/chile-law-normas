@@ -1,5 +1,4 @@
 DISPONE CAMBIO DE SUJETO DE DERECHO DEL IMPUESTO A LOS TABACOS MANUFACTURADOS, EN OPERACIONES REALIZADAS EN ZONA FRANCA E IMPONE OBLIGACIONES QUE INDICA A CONTRIBUYENTES QUE SEÑALA
-(Resolución)
 Punta Arenas, 07 de Febrero de 1986.- Hoy se ha resuelto lo que sigue:
 Núm. 534 exenta.- Vistos: El inciso segundo del artículo 8° del Decreto Ley N° 828, de 1974, sobre Impuesto a los Tabacos Manufacturados, agregado por el artículo 11° de la Ley N° 18.489, publicada en el Diario Oficial del 04 de Enero de 1986, debidamente concatenado con lo dispuesto en el inciso sexto del artículo 3° del Decreto Ley N° 825, de 1974.
 La Resolución N° Ex. 435, del 03 de Febrero de 1986, de la Dirección Nacional del Servicio de Impuestos Internos, publicada en el Diario Oficial del día 05 de Febrero de 1986, sobre delegación de facultades.
