@@ -1,0 +1,1 @@
+Artículo tercero: Los directores de los establecimientos educacionales a los que pertenecen los postulantes, harán llegar las solicitudes a los Departamentos Provinciales de Educación, los que enviarán los antecedentes respectivos a las Secretarías Regionales Ministeriales de Educación.
