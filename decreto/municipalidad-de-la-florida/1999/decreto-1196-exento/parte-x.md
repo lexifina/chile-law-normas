@@ -1,0 +1,1 @@
+Ratifícase el acuerdo Nº 493 de fecha 12 de mayo de 1999, del Concejo Municipal que aprueba la Modificación al Plan Regulador Comunal consistente en la reducción del perfil de la calle Guindo Santo, Loteo Jardín Alto.
