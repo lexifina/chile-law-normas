@@ -1,0 +1,2 @@
+Artículo 19°. La concesionaria no podrá iniciar servicio, sin que sus obras e instalaciones hayan sido previamente autorizadas por Subtel. Esta autorización se otorgará al comprobarse que las obras e instalaciones se encuentran correctamente ejecutadas y corresponden al proyecto técnico aprobado.
+Subtel tendrá un plazo de 30 días hábiles, contados desde la fecha de presentación de la solicitud por el interesado, para ejecutar la recepción de obras e instalaciones.

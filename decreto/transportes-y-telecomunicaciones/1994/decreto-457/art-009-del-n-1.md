@@ -1,0 +1,1 @@
+Artículo 9°. Establecido el programa anual de proyectos subsidiables y sus prioridades, Subtel propondrá al Consejo, para su aprobación, las bases para llamar a concurso público y el calendario de concursos correspondientes.

@@ -1,0 +1,1 @@
+Artículo 11°. El Consejo, a través de Subtel, efectuará los llamados a concurso mediante avisos publicados en el Diario Oficial los días 1° o 15 del mes o al día siguiente hábil, en caso que alguno de éstos fuese feriado.
