@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago de Chile, a los dieciséis días del mes de Febrero de mil novecientos cincuenta y cinco.- C. IBAÑEZ C.- Osvaldo Koch.
