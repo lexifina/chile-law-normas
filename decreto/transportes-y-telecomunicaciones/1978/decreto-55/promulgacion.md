@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Raúl Vargas Miquel, General de Brigada Aérea (A), Ministro de Transportes y Telecomunicaciones.- César Raúl Benavides Escobar, General de División, Ministro del Interior.- Pedro Larrondo Jara, Capitán de Navío (AB), Ministro de Hacienda subrogante.
+Lo que transcribo para su conocimiento.- Saluda a Ud.- Hugo Moya Vásquez, Coronel (R), Jefe Depto. Administrativo.
