@@ -1,0 +1,1 @@
+Impútese el gasto al Subtítulo 22, Item 17, Asignación 002.01 "Publicidad y Difusión", del Presupuesto Municipal vigente.- Rubén Cavieres Araya, Alcalde.- M. Angélica Villarreal S., Secretario Municipal.
