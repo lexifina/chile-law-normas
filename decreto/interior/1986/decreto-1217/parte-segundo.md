@@ -1,0 +1,3 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos: 10, 30, 45°' 46° y 50° de los Estatutos de las siguientes Juntas de Vecinos:
+- "Los Prunos", (ex-4° Sector Villa La Bandera), Unidad Vecinal No. 3, (ex-41), Comuna de San Ramón (ex-La Granja), aprobados por Decreto Supremo de interior No. 1.806 de 1971, y publicados en el Diario Oficial No. 28.139 de 1972, Expediente 5596/71, Región Metropolitana.
+- "Población Nueva San Ramón", Unidad Vecinal No. 18 (ez-PA), Comuna de San Ramón, (ex-La Granja), aprobados por Decreto Supremo de Interior No. 596 de 1971, y publicarlos en el Diario Oficial No. 27.960 de 1971, Expediente 3420171, Región Metropolitana.
