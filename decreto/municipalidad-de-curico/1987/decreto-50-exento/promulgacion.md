@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región del Maule, anótese, publíquese en el Diario Oficial de la República y remítase copia a los departamentos municipales y archívese.- Carlos Guzmán Baigorría, Alcalde (S) de Curicó.- Carlos Figueroa Vega, Secretario Municipal (S).
