@@ -1,0 +1,1 @@
+Segundo.- Desígnase como Presidente, titular, en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, con jurisdicción en el Territorio de la Corte de Apelaciones de Copiapó, en reemplazo del Ministro don Pedro Shetzer Díaz, al Ministro de la Corte de Apelaciones de Copiapó don Francisco Fernando Sandoval Quappe.
