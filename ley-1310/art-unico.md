@@ -1,0 +1,1 @@
+Artículo único.- Concédese por gracia a don Agustin Eyzaguirre, para los efectos de su jubilacion los ocho años, dos meses i diez dias que sirvió el cargo de contador de la Caja de Crédito Hipotecario sin nombramiento del Presidente de la República.
