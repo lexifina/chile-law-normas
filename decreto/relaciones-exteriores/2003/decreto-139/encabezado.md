@@ -1,0 +1,10 @@
+PROMULGA EL TRATADO DE LA ORGANIZACION MUNDIAL DE LA PROPIEDAD INTELECTUAL SOBRE INTERPRETACION O EJECUCION Y FONOGRAMAS
+Núm. 139.- Santiago, 26 de mayo de 2003.- Vistos: Los artículos 32, Nº 17, y 50), Nº 1), de la Constitución Política de la República.
+Considerando:
+Que con fecha 20 de diciembre de 1996 la Conferencia Diplomática sobre Ciertas Cuestiones de Derecho de Autor y Derechos Conexos, celebrada en Ginebra, Suiza, del 2 al 20 de diciembre de 1996, adoptó el Tratado de la Organización Mundial de la Propiedad Intelectual (OMPI), sobre Interpretación o Ejecución y Fonogramas.
+Que dicho Tratado fue aprobado por el Congreso Nacional, según consta en el oficio Nº 3.213, de 24 de enero de 2001, de la Honorable Cámara de Diputados.
+Que el Instrumento de Ratificación del mencionado Tratado se depositó ante el Director General de la Organización Mundial de la Propiedad Intelectual con fecha 11 de abril de 2001.
+Que, de conformidad con lo dispuesto en el párrafo 3) del artículo 15 de dicho Tratado sobre Interpretación o Ejecución y Fonogramas, con fecha 1 de mayo de 2003 la República de Chile notificó al Director General de la Organización Mundial de la Propiedad Intelectual las siguientes Declaraciones:
+"1. De acuerdo con el Artículo 15, párrafo 3) del Tratado de la Organización Mundial de la Propiedad Intelectual sobre Interpretación o Ejecución y Fonogramas, la República de Chile aplicará las disposiciones del Artículo 15, párrafo 1) del Tratado sólo con respecto a las Utilizaciones Directas de los Fonogramas Publicados con fines Comerciales, para Radiodifusión o para otras comunicaciones al público.
+2. De acuerdo con el Artículo 15, párrafo 3) de dicho Tratado, en lo que se refiere a fonogramas cuyo productor o intérprete o ejecutante fijado sea un nacional de otra parte contratante que haya hecho una declaración de acuerdo con el Artículo 15, párrafo 3) del Tratado, la República de Chile aplicará, sin perjuicio de lo dispuesto en la declaración anterior, las disposiciones del Artículo 15, párrafo 1) del Tratado sólo hasta el nivel en que esa parte otorgue la protección dispuesta por el Artículo 15, párrafo 1)",
+D e c r e t o:
