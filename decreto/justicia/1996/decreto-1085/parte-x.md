@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro para el Progreso de la Provincia de El Loa, Calama", con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 5 de junio de 1995 y 22 de agosto de 1996, otorgadas ante el Notario Público de Calama, don Raúl Farren Paredes.
