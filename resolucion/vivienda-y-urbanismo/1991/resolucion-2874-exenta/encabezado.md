@@ -1,0 +1,4 @@
+LLAMA A INSCRIPCION DE POSTULANTES PARA EL LLAMADO EXTRAORDINARIO DIRIGIDO A LA ATENCION DE DAMNIFICADOS QUE INDICA, DE LAS COMUNAS DE ANTOFAGASTA Y TAL-TAL, CONFORME AL D.S. N° 87, (V. Y U.), DE 1991; FIJA EL MONTO DE LOS RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO Y SU FORMA DE DISTRIBUCION POR MONTO DE SUBSIDIO DIRECTO
+Santiago, 14 de Octubre de 1991.- Hoy se resolvió lo que sigue:
+Núm. 2.874 exenta.- Visto: El D.S. N° 44, (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional; el D.S. N° 87, (V. y U.), de 1991, que dispone se efectúe un llamado extraordinario dirigido a damnificados que indica, para postular al Sistema General Unificado de Subsidio Habitacional, en las condiciones que dicho decreto supremo señala; la resolución exenta N° 2.670, de fecha 24 de Septiembre de 1991, de los Ministerios de Hacienda y de Vivienda y Urbanismo, dicto la siguiente:
+Resolución:
