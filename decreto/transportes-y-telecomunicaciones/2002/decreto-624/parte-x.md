@@ -1,0 +1,27 @@
+Otórgase concesión de Servicio Público de Transmisión de Datos a la empresa Intertel S.A., RUT. Nº96.898.630-9, con domicilio en Avenida El Bosque Sur Nº90, piso 12, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para:
+1.1 Instalar, operar y explotar un sistema que le permita proveer un servicio público de transmisión de datos, cuyas principales características se detallan a continuación:
+La ubicación de los nodos de conmutación se indica en la siguiente tabla:
+Nombre Dirección Comuna Región
+Miguel Claro Sucre Nº1881 Ñuñoa Metropolitana
+Placilla Fundo Las
+Mercedes,
+Placilla Valparaíso V
+Cayumanque Cerro Cayumanque Quillón VIII
+Osorno Camino Pilauco
+S/N, Población
+Kolbe Osorno X
+Estos nodos se podrán interconectar con la red pública de transmisión de datos y con las redes de otros servicios públicos del mismo tipo, a nivel nacional e internacional.
+1.2 Los medios de transmisión y de conmutación, podrán ser propios o contratados a terceros debidamente autorizados.
+1.3 La zona de servicio del sistema será el territorio nacional.
+2. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+3. Los plazos del proyecto son los que se indican a continuación:
+Inicio Término Inicio
+obras obras servicio Observación
+1 11 12 Todos estos plazos
+[mes] [meses] [meses] están referidos a la fecha
+de publicación, en el Diario
+Oficial del presente
+decreto.
+4. El período de vigencia de la presente concesión será de 30 años, contados desde la publicación del presente decreto en el Diario Oficial.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
