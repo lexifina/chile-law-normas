@@ -1,0 +1,1 @@
+Artículo 2°.- No obstante lo dispuesto en el artículo 25 bis del decreto ley N° 1.446, de 1976, el decreto supremo a que se refiere su inciso tercero se dictará dentro de los treinta días siguientes a la publicación de esta ley; en él se fijará el monto total imputable a este beneficio y su distribución regional, por el cual haya de hacerse efectiva la franquicia en el año 1988.
