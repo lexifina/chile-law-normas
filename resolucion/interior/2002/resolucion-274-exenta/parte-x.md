@@ -1,0 +1,6 @@
+1º Autorízase a la Corporación Regional para la Integración Social del Limitado Visual-Crisolvi de Arica, para realizar una colecta el día martes 30 de julio de 2002 en la ciudad de Arica.
+2º Los fondos recaudados serán destinados a financiar la educación y rehabilitación que imparten en la Escuela Crisolvi a personas carentes de este valioso sentido, sin límite de edad, en la ciudad de Arica.
+3º Las personas que tendrán a su cargo la referida colecta serán la Presidenta de la Corporación Crisolvi, Arica, doña Jeannette Valdecchy Arancibia y don Walter Oscar Vildoso Rojas.
+4º Las erogaciones sólo podrán recibirse en las alcancías numeradas y controladas por la Gobernación Provincial de Arica.
+5º Los encargados de dicha colecta deberán remitir a la Intendencia Regional de Tarapacá el acta de apertura de las alcancías, su número y recaudación, conjuntamente con un informe de la inversión de los recursos dentro del plazo de 60 días, contados desde la fecha de la realización de la colecta.
+6º La autorización que se concede mediante la presente resolución a la entidad recurrente, los obliga a cumplir con las disposiciones que establece el D.S. Nº 955 de 1974 y sus modificaciones posteriores respecto de este tipo de eventos.
