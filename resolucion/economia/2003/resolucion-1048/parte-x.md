@@ -1,0 +1,2 @@
+Por resolución Nº 1.048, de 22 de mayo de 2003, de esta Subsecretaría, modifícanse las resoluciones Nº 1.541 de 1995, Nº 642 y Nº 643, ambas de 1997, y Nº 391 de 2001, todas de esta Subsecretaría, que autorizaron a PESQUERA BIO-BIO S.A., para desarrollar actividades pesqueras con la nave "Pehuenco", en el sentido de reemplazar la eslora de arqueo en ellas señaladas para la nave por la siguiente:
+Eslora de arqueo 56.55 m.
