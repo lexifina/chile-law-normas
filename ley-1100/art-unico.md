@@ -1,0 +1,1 @@
+Artículo único.- La Corte de Apelaciones de Santiago conocerá de las causas del territorio de la provincia de Aconcagua, salvo las que se encuentren actualmente pendientes del conocimiento de la Corte de Apelaciones de Valparaiso.
