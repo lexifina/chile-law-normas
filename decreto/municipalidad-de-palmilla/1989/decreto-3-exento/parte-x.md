@@ -1,0 +1,1 @@
+Prorrógase por un año a contar del 01.01.89, las ordenanzas municipales Nro. 1 de 04.01.88 y Nro. 116 de 27-0588, que fijan los derechos municipales que deben cancelar por convenios, permisos o servicios los particulares o instituciones que solicitan al municipio éstos.

@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente VI Región del Libertador General don Bernardo O'Higgins Riquelme, transcríbase a las direcciones pertinentes y archívese.- Osvaldo Berríos Balestra. Alcalde (S).- Leonel Littin Luengo. Secretario Municipal (S).
