@@ -1,0 +1,3 @@
+AUTORIZA AL CLUB HIPICO DE SANTIAGO Y A LA SOCIEDAD HIPODROMO CHILE PARA EFECTUAR REUNIONES EXTRAORDINARIAS DE CARRERAS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
