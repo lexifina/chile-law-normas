@@ -1,0 +1,4 @@
+A contar del 07 de Julio del año en curso, procédase a modificar la clasificación arancelaria de las mercancías que se indica correspondiente al Acuerdo de Alcance Parcial No. 28, suscrito en el marco de ALADI entre las Repúblicas de Chile y Perú:
+a) Al producto "Fibras textiles acrílicas discontinuas" cuya clasificación original se mantuvo en el ítem 56.01.1.03 cuando en realidad le correspondía el ítem NALADI 56.01.1.04.
+b) A que en el producto denominado "Cables para discontinuos de fibras acrílicas (TOM)" registrado en el ítem NABALALC 56.02.1.023, se omitió efectuar el ajuste de correlación derivado de la aplicación de la NALADI (le corresponde al ítem NALADI 56.02.1.04).
+c) A que en el producto "Tops de fibras acrílicas" registrado en el ítem NABALALC 56.04.1.03, se omitió efectuar el ajuste de correlación derivado de la aplicación de la NALADI (le corresponde el ítem NALADI 56.04.1.04).
