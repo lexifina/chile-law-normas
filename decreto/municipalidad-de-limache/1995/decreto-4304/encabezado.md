@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 4.304.- Limache, 26 de Diciembre de 1995.- Vistos: El acuerdo del Concejo en sesión ordinaria de fecha 20/12/95; la Ordenanza Municipal Decreto Alcaldicio N° 2.052 de f. 31/12/86 y sus modificaciones Decretos Alcaldicios N° 1.443 de fecha 01/09/88; 2.096 de f. 27.12.91; N° 3.081 de f. 26/11/93 y N° 3.764 de f.
+19.12.94 respectivamente "Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios" publicaciones en los Diarios Oficiales de fechas 16/01/87; 17/09/88; 30/01/92; 25/03/94 14/01/95 respectivamente; el D.L. N° 3.063, de 1979 Ley de Rentas Municipales y el uso de las atribuciones que me confiere la Ley N° 18.695, Ley Orgánica Constitucional de Municipalidades.
+D e c r e t o
