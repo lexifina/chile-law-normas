@@ -1,0 +1,1 @@
+Artículo único.- Modíficase el artículo 1° del decreto supremo N° 279, de 1985, de Interior, en el sentido de señalar, asimismo, como afectadas por la catástrofe, a la totalidad de las Comunas de la provincia de Curicó, VII Región del Maule.
