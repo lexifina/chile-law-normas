@@ -1,0 +1,3 @@
+APRUEBA REFORMAS DE ESTATUTOS A "CAJA DE AHORROS DE EMPLEADOS PUBLICOS", DE SANTIAGO
+Santiago, 25 de Abril de 1994.- Hoy se decretó lo que sigue:
+Núm. 647.-
