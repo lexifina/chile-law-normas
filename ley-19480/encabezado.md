@@ -1,0 +1,3 @@
+AUTORIZA INCREMENTO PARA FINES QUE INDICA DE LA GLOSA QUE SEÑALA DEL PRESUPUESTO VIGENTE DE LA CORPORACION DE FOMENTO DE LA PRODUCCION
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
