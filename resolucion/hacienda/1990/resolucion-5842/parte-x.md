@@ -1,0 +1,1 @@
+Desígnase como subrogante del Director Nacional de Aduanas, en la Comisión Nacional a que se refiere el artículo 11°, inciso primero, de la Ley No. 18.525, al Sr. Jorge Mura Montenegro, Jefe del Departamento de Valoración de la Dirección Nacional de Aduanas.
