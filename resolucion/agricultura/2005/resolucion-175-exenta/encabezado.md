@@ -1,0 +1,8 @@
+MODIFICA EL AREA REGULADA DE MOSCA DE LA FRUTA EN LA REGION METROPOLITANA
+Núm. 175 exenta.- Santiago, 22 de febrero de 2005.- Vistos: Lo dispuesto en el decreto ley Nº 3.557, de 1980, sobre Protección Agrícola; la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero, modificada por la ley Nº 19.283 y sus modificaciones posteriores; la resolución Nº 3.513 exenta del SAG del 7 de diciembre de 1995, publicada en el Diario Oficial del 13 de diciembre del mismo año; resolución Nº 01 del 4 de enero de 2005 y Res. 62 del 21 de enero de 2005, ambas de la Dirección Regional SAG de la Región Metropolitana.
+Considerando:
+1. Que, por resolución Nº 01 exenta del 4 de enero de 2005 de la Región Metropolitana, citada en los Vistos, se estableció un área regulada y regulaciones cuarentenarias para el control de "Mosca del Mediterráneo" (Ceratitis capitata W.) a partir de la detección de ejemplares del mencionado insecto en la comuna de Estación Central.
+2. Que, por resolución Nº 62 exenta del 21 de enero de 2005 de la Región Metropolitana, citada en los Vistos, se modifican los puntos del polígono, que establece el área regulada.
+3. Que, se ha detectado la presencia de nuevos ejemplares del insecto en el área urbana de la comuna de Estación Central.
+4. Que, por corresponder las detecciones a nuevas capturas en un área regulada, es necesario establecer una nueva área regulada de 7,2 Km. alrededor del brote considerando como tal la captura reiterada, captura múltiple, presencia de estados inmaduros o hembras inseminadas de la plaga, situación que requiere la ampliación del área regulada y las regulaciones cuarentenarias establecidas en resolución Nº 1 exenta de 4 de enero de 2005.
+Resuelvo:
