@@ -1,6 +1,6 @@
 # Resolución 519 de 1991, Ministerio de Economía, Fomento y Reconstrucción: EXTRACTOS DE RESOLUCIONES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=31490&idVersion=1991-05-24>
-- Date: 1991-05-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de mayo de 1991 (1991-05-24); publicada en el Diario Oficial el 24 de mayo de 1991, promulgada el 29 de abril de 1991)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=31490&idVersion=1999-09-14>
+- Date: 1999-09-14 (LeyChile (BCN), versión «Última Versión» vigente desde el 14 de septiembre de 1999 (1999-09-14))
 - Text layer: html
 - Units: full text (no article headings found)
