@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica de Chile, Jesús Luz del Mundo", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 5 de septiembre de 1991 y 18 de marzo, 9 de junio y 28 de agosto de 1992, otorgadas en la Notaría Pública de Valparaíso de don Alfonso Síaz Sangüeza.
