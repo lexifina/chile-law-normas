@@ -1,0 +1,1 @@
+Artículo quinto: Determínase que el presente decreto tendrá trámite extraordinario de urgencia atendida la necesidad de disponer la inmediata ejecución en la comuna mencionada de las medidas dispuestas por este acto administrativo.
