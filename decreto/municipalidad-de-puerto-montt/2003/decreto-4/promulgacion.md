@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y en diario de mayor circulación de la comuna y archívese.- Rabindranath Quinteros Lara, Alcalde de Puerto Montt.- Jorge Schmidt Billeke, Secretario Municipal.
