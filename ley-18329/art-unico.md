@@ -1,0 +1,1 @@
+Artículo único.- El título de profesor otorgado por el Ministerio de Educación Pública a quienes hubieren aprobado cursos regulares o extraordinarios en escuelas normales del Estado o particulares reconocidas por éste, será equivalente, para todos los efectos legales y académicos, al título de profesor de Enseñanza General Básica que otorgan las entidades de educación superior.
