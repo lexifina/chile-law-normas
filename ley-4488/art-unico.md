@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a don Victoriano Castro González, profesor del Instituto Superior de Comercio y de la Escuela Profesional de Niñas, una pensión anual de diez mil pesos ($ 10,000).
