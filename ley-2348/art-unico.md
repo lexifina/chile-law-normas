@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Eduvijis Ureta v. de Zegers, madre del subteniente de Ejército, don Eduardo 2.º Zegers, muerto a consecuencia de heridas que recibió en la batalla de Chorrillos, derecho a la pension que la lei de 22 de diciembre de 1881 acuerda a la madre-viuda de un subteniente de Ejército, muerto en acción de guerra.
