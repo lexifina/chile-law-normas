@@ -1,0 +1,1 @@
+Por decreto No. 1.032, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica E-766, de San Bernardo, aprobado por Decreto de Educación No. 946, de 1982, que incide en la cláusula sexta, relativa al bien raíz.
