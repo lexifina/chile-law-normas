@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a la Sociedad "Mahmud Merlez Mograbe e Hijos Ltda." domiciliada en Atacama N° 416, Copiapó.
