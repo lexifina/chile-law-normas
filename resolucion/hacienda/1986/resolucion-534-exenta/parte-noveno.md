@@ -1,0 +1,1 @@
+Noveno.- El tributo, de la venta de los productos señalados en esta resolución, que obliga a retener y declarar a los Usuarios de Zona Franca Primaria de Punta Arenas, deberá ser pagado y enterado en arcas fiscales en la forma y condiciones que disponen las normas legales citadas en el considerando 9°) de esta resolución.
