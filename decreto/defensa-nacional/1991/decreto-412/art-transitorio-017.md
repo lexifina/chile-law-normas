@@ -1,0 +1,1 @@
+Artículo 17°.- El personal en actual retiro, tendrá derecho a computar para los efectos del goce de quinquenios, el tiempo que con anterioridad a su ingreso a Carabineros sirviere en el Gabinete Central de Identificación y hasta por el máximo de un año.
