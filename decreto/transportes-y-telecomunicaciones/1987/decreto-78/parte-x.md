@@ -1,0 +1,3 @@
+1. Acéptase a contar de esta fecha la renuncia voluntaria al nombramiento como miembro del Directorio de la Empresa de Correos de Chile, presentada por: Don Pedro Lecaros Carrasco, R.U.N. No. 5.785.786-2, en representación del Ministerio de Transportes y Telecomunicaciones.
+2. Nómbrase a contar de esta fecha, como miembro del Directorio de la Empresa de Correos de Chile a don José Mella Segovia, R.U.N. No. 4.285.244-9, en representación del Ministerio de Transportes y Telecomunicaciones.
+3. Por razones de buen servicio la persona designada asumirá de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
