@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la Fundación denominada "Centro de Investigación y Desarrollo de la Educación "CIDE", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha Fundación en los términos en que da testimonio la escritura pública de fecha quince de Octubre de mil novecientos sesenta y cuatro, otorgada ante el notario de Santiago, don Andrés Rubio Flores.
