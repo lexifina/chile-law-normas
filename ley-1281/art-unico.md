@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados por el jeneral de brigada don Juan de Dios Rivera, durante la guerra de la independencia, concédese a su hija doña Elena Rivera, viuda de Correas, una pensión mensual de ciento cincuenta pesos, que gozará con arreglo a la lei de montepío militar.
