@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar de la fecha del presente Decreto la renuncia voluntaria presentada por don Herman Chadwick Piñera, como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Serena.
