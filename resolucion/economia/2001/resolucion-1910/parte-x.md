@@ -1,0 +1,3 @@
+Por resolución Nº 1.910, de 11 de septiembre de 2001, de esta Subsecretaría, autorízase a CORRETAJES Y ASESORIAS TRIGOMAR S.A. para ampliar las actividades pesqueras de transformación autorizadas por resolución Nº 563 de 2001, de esta Subsecretaría, en orden a incorporar a la planta ubicada en calle Villarrica Nº 311, Quilicura, Región Metropolitana, en la línea de elaboración de Ahumado, los siguientes recursos hidrobiológicos: Bacalao de profundidad, Bacalao o Mero, Reineta, Salmón plateado, Salmón del Atlántico y Trucha arcoiris.
+La materia prima deberá provenir de pescadores artesanales e industriales, debidamente autorizados.
+Los recursos Salmón plateado, Salmón del Atlántico y Trucha arcoiris, deberán provenir de centros de cultivos autorizados.
