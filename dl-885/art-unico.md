@@ -1,0 +1,1 @@
+Artículo único.- Declárase que el beneficio concedido por el decreto ley Nº 782, de 1974, no corresponde al personal cuyas remuneraciones están establecidas, convenidas o pagadas en moneda extranjera.
