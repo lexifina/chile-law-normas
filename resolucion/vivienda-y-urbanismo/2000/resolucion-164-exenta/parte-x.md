@@ -1,0 +1,1 @@
+I. Que se prorroga el plazo de postergación de los permisos de subdivisión, loteo o urbanización predial y de construcciones hasta el 29 de noviembre de 2001. Publíquese en el Diario Oficial y en un diario de circulación comunal.
