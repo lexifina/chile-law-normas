@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las enmiendas de 1998 al Convenio Internacional sobre Búsqueda y Salvamento Marítimos, 1979, adoptadas por el Comité de Seguridad Marítima de la Organización Marítima Internacional mediante la resolución MSC. 70 (69), de 18 de mayo de 1998; cúmplanse y llévense a efecto como ley y publíquese copia autorizada de sus textos en el Diario Oficial.
