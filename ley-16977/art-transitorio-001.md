@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en el artículo 1°, facúltase a los interesados que así lo deseen, para que limiten su acogimiento al régimen de previsión establecido por la ley N° 15.722, sólo a contar desde la publicación de la presente ley en el Diario Oficial. Este derecho opcional, deberá ejercerse en el mismo plazo señalado en el artículo 2°."
