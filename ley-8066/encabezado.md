@@ -1,0 +1,3 @@
+MODIFICA LA LEY N.° 7,874, QUE AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA SUSCRIBIR ACCIONES DE LA "SOCIEDAD CONSTRUCTORA DE ESTABLECIMIENTOS HOSPITALARIOS.
+Por cuanto el Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de ley:
