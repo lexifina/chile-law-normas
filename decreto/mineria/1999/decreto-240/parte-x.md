@@ -1,0 +1,1 @@
+Pónese término a contar del 13 de septiembre de 1999, a la designación del señor Patricio Alberto Cartagena Díaz, en el cargo de Vicepresidente Ejecutivo Suplente de la Comisión Chilena del Cobre, en el cual fuera desig-nado mediante decreto supremo Nº186, de fecha 20 de julio de 1999, del Ministerio de Minería.
