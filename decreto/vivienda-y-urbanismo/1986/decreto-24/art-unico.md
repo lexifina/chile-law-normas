@@ -1,0 +1,3 @@
+Artículo único.- Modifícase la Ordenanza del Plan Intercomunal de Santiago, aprobado por DS No. 2.387 (M.O.P.), de 10 de Noviembre de 1960, publicado en el Diario Oficial de 27 de Diciembre de 1960, en el sentido de reemplazar en el cuadro de "Normas Técnicas por Subsectores Geográficos", contenido en el artículo 16° del Título V "Normas Técnicas Aplicables en el Area de Expansión Urbana". Las normas técnicas referidas a "Coeficiente máximo de constructibilidad" y "Porcentaje máximo de ocupación de suelo", para el tramo B del Subsector Geográfico No. 3 "Lo Curro", por las siguientes:
+- Coeficiente máximo de constructibilidad: 0.12.
+- Coeficiente máximo de ocupación de suelo: 12%.
