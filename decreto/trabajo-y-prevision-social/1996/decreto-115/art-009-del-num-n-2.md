@@ -1,1 +1,0 @@
-Artículo 9°.- El Servicio podrá administrar, para goce de sus afiliados, lugares de vacaciones que sean de propiedad del Ministerio de Transportes y Telecomunicaciones, y su uso tendrá un valor que será de cargo del beneficiado. Las cantidades que por tal concepto se logren serán destinadas a solventar los gastos de mantención que estas propiedades demanden.
