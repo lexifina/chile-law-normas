@@ -1,0 +1,7 @@
+Artículo primero: Créase una Comisión Nacional de Verdad y Reconciliación que tendrá como objeto contribuir al esclarecimiento global de la verdad sobre las más graves violaciones a los derechos humanos cometidas en los últimos años, sea en el país o en el extranjero, si estas últimas tienen relación con el Estado de Chile o con la vida política nacional, con el fin de colaborar a la reconciliación de todos los chilenos y sin perjuicio de los procedimientos judiciales a que puedan dar lugar tales hechos.
+Para estos efectos se entenderá por graves violaciones las situaciones de detenidos desaparecidos, ejecutados y torturados con resultado de muerte, en que aparezca comprometida la responsabilidad moral del Estado por actos de sus agentes o de personas a su servicio, como asimismo los secuestros y los atentados contra la vida de personas cometidos por particulares bajo pretextos políticos.
+En cumplimiento de su cometido la Comisión procurará;
+a) Establecer un cuadro lo más completo posible sobre los graves hechos referidos, sus antecedentes y circunstancias;
+b) Reunir antecedentes que permitan individualizar a sus víctimas y establecer su suerte o paradero.
+c) Recomendar las medidas de reparación y reivindicación que crea de justicia; y
+d) Recomendar las medidas legales y administrativas que a su juicio deban adoptarse para impedir o prevenir la comisión de los hechos a que este artículo se refiere.
