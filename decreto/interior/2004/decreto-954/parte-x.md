@@ -1,0 +1,3 @@
+1º Reconócese como tradición nacional las "carreras a la chilena".
+2º Los órganos de la Administración del Estado, en el ámbito de sus respectivas funciones y atribuciones, asegurando la participación de la comunidad, otorgarán a las denominadas "carreras a la chilena" y al entorno que junto a ellas se produce, la atención que corresponda para preservar esta tradición en el tiempo y como aporte al progreso nacional, particularmente en las áreas culturales, recreativas, turísticas y deportivas.
+3º Lo dispuesto en el presente decreto, no obsta a la plena aplicación y respeto de las disposiciones legales y reglamentarias, tendientes al resguardo de la seguridad y el orden público en el territorio nacional.
