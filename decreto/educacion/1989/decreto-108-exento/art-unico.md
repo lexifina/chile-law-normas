@@ -1,0 +1,1 @@
+Artículo único: Prorrógase hasta el año escolar de 1995 la vigencia de los decretos supremos exentos de Educación Nºs. 158, de 1980 y 100, de 1981, que aprobaron el programa educativo de Sala Cuna y los programas de estudio para el nivel medio y el primer nivel de transición de la Educación Parvularia, respectivamente.
