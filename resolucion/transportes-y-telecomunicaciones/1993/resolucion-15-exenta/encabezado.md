@@ -1,6 +1,0 @@
-ESTABLECE SISTEMA DE PARADAS DIFERIDAS PARA LOS SERVICIOS DE TRANSPORTE PUBLICO
-Núm. 15 exenta.- Santiago, 15 de Junio de 1993.
-Vistos: Los artículos 90 y 101 de la Ley N° 18.290, el decreto N° 69 de Mayo de 1993; el punto 2.3.12 de las Bases para la licitación pública para la Prestación de Servicios de Transporte Público Remunerado de Pasajeros mediante Buses, Taxibuses y Trolebuses para el Centro de la ciudad de Santiago, y
-Considerando:
-1° Que la Municipalidad de Santiago, en conjunto con el Ministerio de Transportes y Telecomunicaciones, haciendo uso de sus facultades, han establecido un Sistema de Paradas Diferidas en la Avenida Libertador Bernardo O'Higgins entre las calles Miraflores y Amunátegui por el Norte, y Lord Cochrane y Carmen por el Sur, por lo que los buses y taxibuses que presten servicios de locomoción colectiva y cuyos recorridos circulen por dicha avenida, deberán efectuar sus detenciones en la Paradas que se indican más adelante, y 2° Que el objeto del sistema es disminuir la congestión y concentración de fuentes móviles contaminantes en la zona antedicha, conjuntamente con establecer un sistema más seguro y ordenado de acceso a los vehículos de transporte público de pasajeros por parte de los usuarios.
-Resuelvo:
