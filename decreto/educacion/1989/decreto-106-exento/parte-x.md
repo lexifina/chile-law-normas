@@ -1,1 +1,0 @@
-Por decreto supremo exento de Educación No. 106 de 01.06.89 se ha aprobado, al Colegio Saint Gabriel's School de Santiago, un plan especial de estudio para ser aplicado, a partir del año escolar 1989 en los cursos de 1° y 2° año de Educación. Media Humanístico- Científica y deroga decreto supremo exento de Educación No. 107, de 1983.
