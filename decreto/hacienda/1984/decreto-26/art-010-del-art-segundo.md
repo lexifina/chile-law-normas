@@ -1,0 +1,2 @@
+Artículo 10.- El transbordo directo será autorizado por el Director Regional o Administrador de la Aduana bajo cuya potestad se encuentre la mercancía o deba ser presentada, siempre que cumpla con las normas de este reglamento y demás disposiciones que regulan este tipo de destinaciones aduaneras
+El transbordo indirecto, como también aquellos transbordos directos terrestres, se autorizarán cuando existan causas justificadas, calificadas por el Director Nacional de Aduanas.
