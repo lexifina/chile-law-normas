@@ -1,0 +1,5 @@
+DECRETO SUPREMO N° 215, DE 1966 MINISTERIO DEL TRABAJO Y PREVISION SOCIAL Aprueba el reglamento para la aplicación de la ley 15.177, de 22 de marzo de 1963, que creó la Confederación Mutualista de Chile.
+(Publicado en el "Diario Oficial" N° 26.357, de 4 de febrero de 1966)
+Núm. 215.- Santiago, 10 de junio de 1965.- Vistos: estos antecedentes, el anteproyecto de reglamento para la aplicación de la ley 15.177, de 1963, que creó la Confederación Mutualista de Chile; lo informado por la Superintendencia de Seguridad Social en su oficio 3.079, de 28 de noviembre del año en curso y por la Comisión Especial designada por Orden Ministerial 16, de 30 de julio de 1963, del Ministerio del Trabajo y Previsión Social y visto, además, lo que se determina en los artículos 1°, 4° y demás pertinentes de la referida ley 15.177,
+DECRETO:
+Fíjase el siguiente Reglamento para la aplicación de la ley 15.177, publicada en el "Diario oficial" de 6 de marzo de 1963, que creó la Confederación Mutualista de Chile:
