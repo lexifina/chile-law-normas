@@ -1,0 +1,1 @@
+Nómbrase a contar del 06 de Diciembre de 1989, Alcalde titular de la Municipalidad de Lago Verde Provincia de Coyhaique, Undécima Región Aysén, grado 7 de la Escala Municipal; al Sr. Hernán Gastón Recabal Cárcamo cédula nacional de identidad número, 8.103.786-8.
