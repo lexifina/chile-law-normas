@@ -1,0 +1,2 @@
+Artículo 3º. Mientras no se dicte el reglamento a que alude el artículo 86 de la ley, la metodología utilizada para la desinfección de las ovas importadas será establecida anualmente por el Servicio conjuntamente con el formato-tipo de los certificados sanitarios.
+Asimismo, mientras no se dicte el reglamento a que alude el artículo 86 de la ley, deberán desinfectarse las ovas en el lugar de incubación de destino conforme a la metodología señalada en el inciso anterior.
