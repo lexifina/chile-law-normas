@@ -1,0 +1,6 @@
+ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS A EMPRESA ELECTRICA COLBUN MACHICURA S.A.
+Núm. 353.- Santiago, 29 de Octubre de 1986.- Visto: Artículo 3° del DL 799 de 1974, modificado por el DFL No. 12.2345 de 1979 del Ministerio del Interior; Circular No. 9.277 de 1975 y Resoluciones N°s. 600 de 1977 y 1050 de 1980, todos de la Contraloría General de la República; Cartas N°s. G.G. 35/86 y 36/86 de 08 de Octubre de 1986 de la Empresa Eléctrica Colbún Machicura S.A.,
+Considerando:
+Que, la Empresa Eléctrica Colbún Machicura. S.A., Organismo filial de CORFO, formada por la división de la Empresa Nacional de Electricidad S.A. ENDESA, se asignó bienes, entre los cuales se encuentra un número determinado de vehículos, contando sólo uno de ellos con la autorización señalada en el DL No. 799 de 1974, Que, la naturaleza de servicio público de las actividades de Colbún S.A. exige asistencia permanente del personal para solucionar emergencias, siendo muy importante la responsabilidad de los ejecutivos en el mantenimiento del servicio en este Complejo Hidroeléctrico,
+Que, la Empresa citada, para dar cumplimiento con sus funciones, requiere autorización para que sus vehículos puedan circular durante días Sábados en la tarde, Domingos y festivos, eximiéndolos por razones de seguridad, de la obligación de usar disco distintivo,
+Decreto:
