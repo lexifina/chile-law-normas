@@ -1,0 +1,5 @@
+JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada, Miembro de la Junta de Gobierno.- FERNANDO MATTHEI AUBEL, General del Aire, Comandante en Jefe de la Fuerza Aérea, Miembro de la Junta de Gobierno.- CESAR MENDOZA DURAN, General Director de Carabineros, Miembro de la Junta de Gobierno.- CESAR RAUL BENAVIDES ESCOBAR, Teniente General de Ejército, Miembro de la Junta de Gobierno.
+Habiéndose dado cumplimiento a lo dispuesto en el N° 1, del Art. 82 de la Constitución Política de la República, y por cuanto he tenido a bien aprobar la precedente ley, la sanciono y la firmo en señal de promulgación. Llévese a efecto como Ley de la República.
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.
+Santiago, 6 de mayo de 1985.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Hernán Büchi Buc, Ministro de Hacienda.- Modesto Collados Núñez, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Manuel Concha Martínez, Coronel de Ejército, Subsecretario de Hacienda.
