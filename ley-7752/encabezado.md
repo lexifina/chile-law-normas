@@ -1,0 +1,3 @@
+DISPONE QUE LA PLAZA DE CONTRAALMIRANTE (TECNICO) QUE EXISTE EN LA PLAZA DE OFICIALES DE LA ARMADA, PASARA A SER PLAZA DE CONTRAALMIRANTE EJECUTIVO
+Por cuanto el Congreso Nacional ha tenido a bien prestar su aprobación al siguiente
+Proyecto de Ley:
