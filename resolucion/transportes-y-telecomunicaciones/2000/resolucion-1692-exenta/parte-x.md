@@ -1,0 +1,3 @@
+1º Los buses que presten servicio de transporte público concesionado en la Región Metropolitana podrán portar en su costado derecho un autoadhesivo que proporcione la Subsecretaría de Transportes del Ministerio de Transportes y Telecomunicaciones, y que corresponda a reproducciones de las obras ganadoras del concurso aludido en Visto.
+2º Dichos autoadhesivos se encontrarán a disposición de los interesados a contar del 24 de septiembre de 2000, en dependencias del Ministerio de Transportes y Telecomunicaciones.
+3º Los vehículos mencionados podrán portar el referido autoadhesivo a partir del 24 de septiembre de 2000 y hasta el 31 de marzo de 2001.
