@@ -1,0 +1,1 @@
+Elimínase: en la resolución exenta de Hacienda No. 1.116, de 1989 la frase: "El informe técnico y opinión previa, referidos anteriormente, se efectuarán, respectivamente, a proposición de las Direcciones Regionales, de la I Región, de los Servicios aludidos".
