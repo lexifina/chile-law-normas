@@ -1,0 +1,2 @@
+Artículo 11º- Practicada la inscripción de dominio del inmueble en el Conservador de Bienes Raíces, se reputará, para pagar todos los efectos legales, que el prometiente comprador ha sido propietario de la vivienda a contar desde la fecha de la celebración de la promesa.
+De consiguiente, a partir de la fecha del contrato de promesa pesarán sobre el asignatario las obligaciones que afecten a la vivienda por impuestos o contribuciones y por concepto de gastos comunes.
