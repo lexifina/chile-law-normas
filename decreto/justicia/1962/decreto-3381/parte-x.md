@@ -1,0 +1,3 @@
+1°- Concédese personalidad jurídica a la corporación denominada "Asociación de Notarios de Chile", con domicilio en Santiago.
+2°- Apruébanse los estatutos por los cuales se ha de regir dicha Asociación, en los términos en que dan testimonio las escrituras públicas de veinticinco de Agosto de mil novecientos sesenta y dos otorgada ante el notario de Valparaíso don Carlos Calderón Cousiño, y de treinta y uno de Octubre último, otorgada ante el notario de Santiago don Andrés Rubio Flores, suplente del titular don Jaime García Palazuelos.
+3°- Se declara que podrá permitirse el expendio de bebidas alcohólicas dentro del recinto social únicamente a los socios de dicha Asociación.
