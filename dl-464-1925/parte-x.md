@@ -1,0 +1,1 @@
+Ratifícase el Convenio Internacional relacionado con la limitación, a ocho horas por día y a cuarenta y ocho horas por semana, del número de horas de trabajo en los establecimientos industriales; Convenio que fué aprobado en la I Conferencia Internacional del Trabajo, celebrada en Wáshington el 28 de noviembre de 1919.
