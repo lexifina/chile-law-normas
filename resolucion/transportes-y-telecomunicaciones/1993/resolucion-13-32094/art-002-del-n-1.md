@@ -1,0 +1,1 @@
+Art. 2° La tarifa de Uso de Muelle a la Carga se aplicará a todas las mercancías cuyos fletes hayan sido pactados en condiciones F.I.O. o bien, a las mercancías en que el pago del servicio de cargue y/o descargue sea de cargo del consignatario.
