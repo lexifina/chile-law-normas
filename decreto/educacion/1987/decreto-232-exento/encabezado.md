@@ -1,4 +1,6 @@
-DECLARA QUE LA EDUCACION DE ADULTOS NO ESTA AFECTA A NORMAS DEL DECRETO EXENTO No. 76, DE 1985, EN LO QUE SE REFIERE A EXAMENES DE FIN DE AÑO
+DECLARA QUE LA EDUCACION DE ADULTOS NO ESTA AFECTA A NORMAS
+DEL DECRETO EXENTO No. 76, DE 1985, EN LO QUE SE REFIERE
+A EXAMENES DE FIN DE AÑO
 Núm. 232 exento.- Santiago, 18 de Noviembre de 1987.-
 Considerando:
 Que el adulto posee características propias, un desarrollado grado de madurez, experiencias, conocimientos e intereses diferentes a los niños;
