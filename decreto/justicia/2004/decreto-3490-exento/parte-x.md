@@ -1,0 +1,1 @@
+1.- Fíjase el arancel máximo que pueden percibir los mediadores inscritos en el Registro de Mediadores que establece la ley Nº 19.947 y su reglamento, por cada proceso de mediación, en la suma de $80.000.- (ochenta mil pesos).
