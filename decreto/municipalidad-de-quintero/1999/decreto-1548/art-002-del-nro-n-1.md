@@ -1,0 +1,5 @@
+Artículo 2.- Consiste: El beneficio consiste en subvencionar en un 100% o en un 50% a las personas de escasos recursos según certificación CAS, emitido por el Departamento Social, a requerimiento del Departamento de Aseo y Ornato.
+Aquellas personas que presenten un puntaje CAS igual o inferior a 550, opta a un 100% de exención, y aquellas con un puntaje CAS superior a 550 e inferior a 601, serán subsidiados en un 50%, y aquellos que presenten un puntaje CAS superior a 601 deberán cancelar el total del derecho de Aseo.
+Los adultos mayores, jefes de hogar que perciban alguna pensión, jubilación o montepío, cuyo monto sea igual o inferior a 3 U.T.M. mensual quedarán exentos en un 100%.
+Aquellas personas adultos mayores, jefe de hogar que perciban una pensión mensual superior a 3 U.T.M. y hasta 5 U.T.M. optarán a un beneficio del 50%. Se entenderá por adulto mayor, a las personas jefe de hogar de 60 años o más.
+Esta situación deberá ser certificada por el Departamento Social del Municipio.

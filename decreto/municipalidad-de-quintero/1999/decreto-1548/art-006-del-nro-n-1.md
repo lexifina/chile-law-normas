@@ -1,0 +1,3 @@
+Artículo 6.- Subsidios Vencidos: Para aquellas personas con subsidio vencido podrán repostular a dicho beneficio en un plazo no mayor de 30 días de la fecha de vencimiento, cumpliendo con los requisitos establecidos en el Art. 3.
+Para estos efectos se dictará una resolución de Reactívese del beneficio a contar del mes siguiente del vencimiento, sin aplicar multa e interés, tendrá una duración de 3 años a contar del día siguiente del vencimiento del anterior subsidio, siempre y cuando mantenga la situación socioeconómica certificada por el CAS.
+Aquellas personas que pierdan el beneficio podrán cancelar las cuotas correspondientes sin multas e interés. Una vez notificada del resultado de la pérdida del beneficio se aplicará multa e interés.
