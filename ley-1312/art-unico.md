@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de cincuenta i cinco mil pesos al ítem 6 de la partida 13 del presupuesto del Ministerio de Relaciones Exteriores, que consulta fondos para gastos de espediciones i personal subalterno de las sub-comisiones de límites.
