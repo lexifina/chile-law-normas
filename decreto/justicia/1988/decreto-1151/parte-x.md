@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Corporación de Apoyo Familiar", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No.
+1.545 de fecha 15 de abril de 1902, en los términos de que da testimonio la escritura pública de fecha 01 de junio de 1988, otorgada ante el Notario Público de Santiago, don Enrique Morgan Torres.
