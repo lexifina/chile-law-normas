@@ -1,0 +1,5 @@
+Artículo primero: Agrégase un nuevo artículo, que pasará a ser Artículo 21, al texto del decreto supremo No.
+1.500, del Ministerio del Interior, de 1980, del tenor siguiente:
+"Aquellos estudiantes que estuvieran en posesión de la Beca Presidente de la República, cuyo padre o madre, en su caso, fallecieren, siendo el único sostén familiar tendrán derecho a que sus asignaciones sean inerementadas en el cien por ciento de su valor".
+"El fallecimiento de las personas antes citadas, deberá acreditarse con el certificado de defunción correspondiente al cual deberá acompañarse un informe emitido por una Asistente Social designada por el Consejo Central del Plan Nacional Beca Presidente de la República, quien verificará que la persona fallecida efectivamente era la responsable de la educación de el o los hijos becados presidenciales".
+"El mayor gasto que demande la ejecución de esta disposición, se financiará con el excedente que anualmente registra el presupuesto destinado a asignaciones "Beca Presidente de la República".
