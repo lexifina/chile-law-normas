@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Movimiento Espiritual Kabalístico para el Desarrollo del Hombre", que podrá usar también el nombre "O.N.G. Meskala", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº230, con fecha 26 de septiembre de 2002 y la escritura pública de fecha 8 de marzo de 2004, otorgados en la Notaría Pública de Talagante, de doña María Eugenia Le Bert Acheritogaray.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
