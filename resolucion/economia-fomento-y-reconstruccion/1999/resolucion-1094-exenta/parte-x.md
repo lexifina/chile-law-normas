@@ -1,0 +1,2 @@
+1º.- Déjase sin efecto las medidas de ahorro forzado establecidas en las resoluciones a que alude el considerando 1º.
+2º.- La presente resolución entrará en vigencia a partir de su dictación, sin perjuicio de su publicación en el Diario Oficial y regirá en tanto se mantengan las circunstancias que la han motivado, a juicio de esta Superintendencia, basada en los antecedentes e información que le proporcionen los demás organismos competentes en la materia.
