@@ -1,0 +1,4 @@
+Ley núm. 6.146
+COMPLEMENTA LA LEY N.o 5.966, QUE MODIFICA LA N.o 5.826, QUE CONCEDE JUBILACION A EMPLEADOS A CONTRATA Y A JORNAL DE LA EMPRESA DE LOS FERROCARRILES DEL ESTADO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
