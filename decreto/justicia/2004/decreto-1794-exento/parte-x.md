@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Padres y Amigos de los Autistas Cuarta Región", en adelante "ASPAUT IV Región", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de mayo de 2002 y 29 de marzo de 2004, otorgadas ante los notarios públicos de Coquimbo, don Oscar Suárez Alvarez, la primera, y de Santiago, don Humberto Santelices Narducci, la segunda.
