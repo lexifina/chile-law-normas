@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para invertir al suma de cien mil pesos ($ 100,000) en los gastos que demande la atencion oficial de la Embajada Especial de Su Majestad Británica que visitará próximamente el pais.
