@@ -1,0 +1,1 @@
+Prohíbese el tránsito de vehículos de carga de más de 2 ejes o cuyo peso total exceda de 15 toneladas, por la Ruta No. 148, Bulnes Concepción, en el tramo comprendido entre el cruce con la Ruta 5 y el cruce con el camino Cabrero - Concepción en el lugar llamado "Agua de la Gloria".
