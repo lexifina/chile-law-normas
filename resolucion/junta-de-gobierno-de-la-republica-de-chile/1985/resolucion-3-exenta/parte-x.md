@@ -1,0 +1,1 @@
+Acéptase, a contar de esta fecha, la renuncia voluntaria al cargo de Miembro de la Cuarta Comisión Legislativa presentada por don Sergio Gaete Rojas, quien fuera designado mediante resolución exenta N° 1, de 25 de Febrero de 1985.
