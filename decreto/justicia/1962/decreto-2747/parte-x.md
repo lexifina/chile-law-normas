@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Federación Industrial Ferroviaria de Chile "FIFCH", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos en que dan testimonio las escrituras públicas otorgadas ante los notarios de Santiago señores Fernando Escobar Vivian, con fechas veintiséis de Octubre de mil novecientos sesenta y uno y veintinueve de Mayo de mil novecientos sesenta y dos, y Raúl Pefaur Ojeda, suplente del titular antes mencionado, con fecha tres de Agosto último.
