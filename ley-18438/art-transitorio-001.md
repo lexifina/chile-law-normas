@@ -1,0 +1,1 @@
+Artículo 1°.- Los impuestos a la renta que se hayan pagado en exceso, por haberse calculado sin considerar la rebaja de avalúos contemplada en la presente ley, tendrán el carácter de los pagos provisionales voluntarios a que se refiere el artículo 88 de la Ley sobre Impuesto a la Renta.
