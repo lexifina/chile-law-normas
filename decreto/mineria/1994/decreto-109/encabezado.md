@@ -1,0 +1,3 @@
+NOMBRA SECRETARIO REGIONAL, MINISTERIAL DE MINERIA, EN LA NOVENA REGION, AL SEÑOR EDGARDO MELLA LAGOS Santiago, 10 de Mayo de 1994.- Hoy se decretó lo que sigue:
+Núm. 109.- Visto: Los antecedentes que se acompañan; el Decreto Ley N° 575, de 1974; el Artículo 11 y siguientes de la Ley N° 18.834 y sus modificaciones posteriores, el Artículo 61 y siguientes del Decreto N° 291, de 1993 del Ministerio del Interior; la Resolución N° 55, de 1992, de la Contraloría General de la República, y en uso de las facultades que me confiere el Artículo 32, N° 12, de la Constitución Política de la República,
+Decreto:
