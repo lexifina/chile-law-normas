@@ -1,0 +1,1 @@
+Artículo 1° transitorio: Los alumnos que iniciaron sus estudios bajo la vigencia del decreto supremo de Educación N°133, de 1999, continuarán rigiéndose por las disposiciones contenidas en el presente Reglamento.
