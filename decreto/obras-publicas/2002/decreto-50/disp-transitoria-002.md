@@ -1,0 +1,1 @@
+Artículo segundo: Se previene que las normas chilenas invocadas en los artículos 5º; 15º letras a y a.b; 20 inciso final; 49; 52 letra f; 63, 94 y 104 letra a.d., a la fecha detentan su vigencia desde los años que seguidamente se expresa: Nº 691/of. 1998; Nº 1.105/of. 1999; Nº 1.104/of. 1998; Nº 2.485/of. 2000; Nº 1.730/of. 2000; Nº 13/of. 1993; Nº 494/of. 1969 y Nº 170/of. 1985.
