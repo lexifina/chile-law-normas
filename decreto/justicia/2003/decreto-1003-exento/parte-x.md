@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la Corporación de derecho privado denominada "Prevención de la Violencia Social", que podrá actuar con el nombre de fantasía "Previso", con domicilio en la provincia del Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de abril, 19 de mayo y 21 de octubre de 2003, otorgadas ante el Notario Público de Los Angeles, doña María Antonieta Carrillo Flores.
