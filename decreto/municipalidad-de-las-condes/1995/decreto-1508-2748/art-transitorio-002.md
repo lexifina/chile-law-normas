@@ -1,0 +1,1 @@
+Artículo 2°: Las Formas Publicitarias que no están en concordancia con las disposiciones de la presente Ordenanza, al momento de renovar su autorización o de modificar elementos del sistema, deberán atenerse a las disposiciones de ésta. Las que se ubican en propiedad privada tendrán un plazo máximo de 180 días corridos para adecuarse a estas disposiciones.
