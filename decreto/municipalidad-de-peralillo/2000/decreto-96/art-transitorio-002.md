@@ -1,0 +1,1 @@
+Artículo 2°: En el primer semestre de funcionamiento con patente, ésta se podrá pagar en dos cuotas, la primera de las cuales deberá hacerse efectiva antes del 29 de febrero de 2000 y la segunda antes del 30 de junio de 2000.
