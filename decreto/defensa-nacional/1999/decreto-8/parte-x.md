@@ -1,0 +1,1 @@
+Modifícase el decreto supremo SSG. Depto. II/2 N°3 del 20 de enero de 1999 en el sentido de que el Ministro de Defensa Nacional don Jos‚ Florencio Guzmán Correa, será subrogado del 30 de enero al 5 de febrero de 1999 por el Sr. Ministro de Minería don Sergio Jiménez Moraga.
