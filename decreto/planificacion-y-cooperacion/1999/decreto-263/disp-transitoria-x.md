@@ -1,0 +1,1 @@
+Artículo transitorio.- Para los efectos del proceso de proposición que debe efectuarse durante el año 1999, el Director Nacional de la Corporación Nacional de Desarrollo Indígena lo convocará mediante resolución que dictará al efecto una vez que se publique en el Diario Oficial el presente decreto.
