@@ -1,0 +1,1 @@
+Artículo único: Autorízase la extracción desde el territorio nacional de la obra "La Huida de Egipto" del pintor Melchor Pérez de Holguín, de propiedad del Museo Nacional de Bellas Artes, para ser exhibida en la exposición sobre San José, organizada por el Museo Pedro de Osma, de Lima, Perú, que tendrá lugar en esa ciudad, entre los meses de mayo y junio de 2001.
