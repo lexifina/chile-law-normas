@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Julia Shanklin, viuda del capitan de fragata, don Florencio Dublé Alquízar, i a sus hijos menores don Edmundo, doña Raquel, doña María i doña Adriana Dublé Shanklin, la pension de montepío correspondiente al grado de capitan de navío.
