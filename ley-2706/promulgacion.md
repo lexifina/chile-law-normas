@@ -1,0 +1,2 @@
+I por cuanto, oido el Consejo de Estado, ha tenido a bien aprobarlo i sancionarlo; por tanto, promúlguese i llévese a efecto como lei de la República.
+Santiago, 11 de Setiembre de 1912.- RAMON BARROS LUCO.- Guillermo Barros.
