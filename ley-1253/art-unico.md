@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de cuatro mil trescientos sesenta pesos cuarenta i cuatro centavos en el pago de las deudas del Ministerio de Instruccion Pública (Seccion Universitaria.)
