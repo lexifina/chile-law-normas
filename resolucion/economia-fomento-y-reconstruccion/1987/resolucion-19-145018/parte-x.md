@@ -1,0 +1,1 @@
+Apruébase la reforma integral del estatuto de la Cooperativa de Ahorro y Crédito Liberación Limitada, de sigla CRECIDOS, en adelante de sigla CRECIDOS LTDA., en los términos de que da testimonio la escritura pública suscrita con fecha 24 de junio de 1986 ante don Gustavo Bopp Blu, Notario Público de Santiago, y anotada en su Repertorio bajo el número 2682 bis.
