@@ -1,0 +1,1 @@
+Artículo 2º: Establécese el siguiente texto refundido del decreto supremo de Educación Nº 52 de 1995 y su modificación contenida en el decreto supremo de Educación Nº 168 de 1996 y en el presente decreto.
