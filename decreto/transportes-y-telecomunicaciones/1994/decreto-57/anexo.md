@@ -1,0 +1,6 @@
+CONTRALORIA GENERAL DE LA REPUBLICA Division de la Vivienda y Urbanismo y Obras Públicas y Transportes
+Subdivisión Jurídica Cursa con alcance Decreto N° 57, de 1994, del Ministerio de Transportes y Telecomunicaciones N° 11.751.- Santiago, 4 de Abril de 1994.
+La Contraloría General ha dado curso al documento del rubro, que modifica el D.S. N° 212, de 1992, del Ministerio de Transportes y Telecomunicaciones, en el entendido de que la disposición del N° 2 de su artículo único, relativa al N° 8 del artículo 95°, que por el presente instrumento se agrega al cuerpo reglamentario citado, en orden a que "Los servicios de locomoción colectiva urbana inscritos en el Registro Nacional, cuyos terminales no cumplan con las normas del D.S. N° 47/92 del Ministerio de Vivienda y Urbanismo...", dice relación exclusivamente con el acatamiento de las características operacionales de los terminales de locomoción colectiva y de los servicios de transportes públicos de pasajeros a que se hace referencia el artículo 4.13.4 del D.S. N° 47, de 1992, del Ministerio de Vivienda y Urbanismo.
+Con el alcance que antecede se toma razón del decreto del epígrafe.
+Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Transportes y Telecomunicaciones Presente
