@@ -1,0 +1,4 @@
+FIJA VALORES TARIFARIOS PARA LOS APARTADOS POSTALES
+(Resolución)
+Núm. 2.715 exenta.- Santiago, diciembre 30 de 1997.- Vistos: El D.F.L. Nº 10, de 1981 y el artículo 5º del decreto Nº 21 de 1997 ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones, la necesidad de fjar tarifas a las prestaciones postales complementarias; la Resolución exenta Nº 227 de 1997 de Correos de Chile; la Resolución exenta Nº 2 de 1997 que contienen las tarifas de Apartados Postales y sus modificaciones posteriores; el Acuerdo de Directorio Nº 128 - 97 del Honorable Directorio de la Empresa, adoptado en la sesión décimo sexta extraordinaria del 16 de diciembre de 1997, la Resolución Nº 520 de 1996, de la Contraloría General de la República y, en uso de las atribuciones que me confieren las resoluciones Nº 233 de 1994 y Nº 1861 del 4 de diciembre de 1995, ambas de la Empresa de Correos de Chile, vengo en dictar la siguiente:
+R e s o l u c i ó n:
