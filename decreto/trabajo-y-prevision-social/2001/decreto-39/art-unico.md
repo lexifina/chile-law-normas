@@ -1,0 +1,5 @@
+Artículo único: Agréganse al Reglamento Particular del Servicio de Bienestar de la Dirección de Seguridad Pública e Informaciones, aprobado por el DS Nº68 de 1999 del Ministerio del Trabajo y Previsión Social, los siguientes artículos 9º Bis A y 9º Bis B:
+"9º Bis A El Servicio de Bienestar podrá financiar la festividad de Navidad para sus afiliados y cargas legalmente acreditadas.
+También podrá otorgar en el mes de diciembre de cada año un regalo de Navidad por afiliado que tenga mínimo 6 meses de antigüedad en el Servicio de Bienestar, o a sus cargas legalmente acreditadas, siempre que exista disponibilidad presupuestaria.
+9º Bis B El Servicio de Bienestar propenderá al progreso social, cultural, deportivo y artístico de sus afiliados y familiares. Con este objeto, el Servicio podrá financiar actividades, sociales, culturales, deportivas, artísticas y, en general, otras actividades que propendan a los fines señalados y que beneficien a sus afiliados.
+El Consejo Administrativo del Servicio fijará anualmente los montos a que ascenderán estas ayudas."
