@@ -1,0 +1,2 @@
+Por Resolución Exenta No. 348, de 29 de Octubre de 1985, la Subsecretaría de Telecomunicaciones estableció los canales radioeléctricos y los requisitos técnicos mínimos para la operación de las estaciones del Sistema de Radiocomunicaciones Personal, en la banda de frecuencias 903 a 905 MHz. La citada Resolución entrará en vigor el 01 de Enero de 1986.
+La Subsecretaría de Telecomunicaciones proporcionará ejemplares de dicha Resolución a los organismos fiscales, semifiscales y particulares, que tengan relación con la citada materia.
