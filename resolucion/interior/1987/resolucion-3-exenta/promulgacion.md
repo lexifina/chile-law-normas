@@ -1,0 +1,1 @@
+Anótese, regístrese, comuníquese y publíquese en el Diario de Aysén y en el Diario Oficial y archívese.- Rodrigo Sánchez Casillas, Brigadier General, Intendente XI Región Aysén.- José Miguel Varela Muñoz Ministro I. Corte de Apelaciones Puerto Montt.- Hernán Hernández Sánchez, Contralor Regional Aysén.
