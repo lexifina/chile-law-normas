@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese por tres días distintos en un Diario de la Región y transcríbase el presente decreto a los departamentos Municipales, hecho archívese.- Carlos Sottolichio Urquiza, Alcalde de Conchalí.- Adela Fuentealba Labbé, Abogada, Secretaria Municipal.
