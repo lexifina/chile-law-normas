@@ -1,0 +1,5 @@
+FIJA TARIFAS PORTUARIAS PARA LOS SERVICIOS QUE LA EMPRESA PORTUARIA DE CHILE PRESTA A LA CARGA EN TRANSITO PROCEDENTE DE O CON DESTINO A BOLIVIA
+Núm. 13.- Valparaíso, 15 de Marzo de 1993.- Vistos: Las recomendaciones de la delegación que representó a la Empresa Portuaria de Chile en las Reuniones Técnicas celebradas durante los días 2, 3, 4, 5 y 6 de Noviembre de 1992, en la ciudad de Arica, entre la Empresa Portuaria de Chile y la Administración Autónoma de Almacenes Aduaneros de Bolivia; el D.S. (TT.y TT.) N° 11, de 28 de Enero de 1993, T.R.C. el 12.03.93, que faculta al Director de la Empresa para fijar tarifas portuarias para los servicios que presta la Empresa a las mercancías en tránsito internacional hacia y desde Bolivia; la Resolución N° 199, de fecha 23.10.92, T.R.C. el 03.11.92, que establece el orden de subrogancia del Director, y lo dispuesto en el artículo 14 del D.F.L. N° 290, de 1960, cuyo texto refundido fue fijado por D.S.
+(TT. y TT.) N° 91, de 1978,
+dicto la siguiente:
+Resolución

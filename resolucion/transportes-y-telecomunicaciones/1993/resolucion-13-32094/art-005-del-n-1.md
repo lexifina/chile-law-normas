@@ -1,0 +1,1 @@
+Art. 5° La desestiba/estiba en los medios de transporte terrestre de las mercancías o cosas en tránsito hacia o desde Bolivia, que se desembarquen o embarquen en forma directa, deberá ser ejecutada en su totalidad con recursos del usuario.
