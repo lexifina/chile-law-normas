@@ -1,0 +1,1 @@
+Anótese, tómese razón y comuníquese y publíquese.- Por orden del Sr. Presidente de la República.- Ariel Duffau Gálvez, Intendente Región del Bío Bío (S).- Fernando Abatto Segura, Asesor Jurídico.- Saluda Atte. a Ud., Fernando Abatto Segura, Asesor Jurídico.
