@@ -1,0 +1,1 @@
+Apruébase la modificación de los Estatutos de la Caja de Compensación de Asignación Familiar Gabriela Mistral acordada en Sesión Extraordinaria de su Directorio celebrada con fecha 28 de abril de 2004, reducida a escritura pública con fecha de 27 de mayo del mismo año, ante el Notario Público de Santiago don Sergio Carmona Barrales.
