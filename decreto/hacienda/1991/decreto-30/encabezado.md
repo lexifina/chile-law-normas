@@ -1,0 +1,3 @@
+HABILITA RECINTO FERIAL PARA EL FUNCIONAMIENTO DE LA III FERIA INTERNACIONAL DE EXPOSICION Y DEMOSTRACION DE MAQUINARIA, EQUIPOS Y PRODUCTOS FORESTALES (EXPOCORMA 1991)
+Núm. 30.- Santiago, 21 de Enero de 1991.- Vistos: La solicitud de Gerente General de EXPOCORMA 1991 de fecha 28 de noviembre de 1990; el decreto No. 208, de 1990, del Ministerio de Agricultura, mediante el cual se declara Oficial la III Feria Internacional de Exposición y Demostración de Maquinaria; Equipos y Productos Forestales, EXPOCORMA 1991, que se efectuará del 25 de noviembre al 1º de diciembre de 1991, ambas fechas inclusive; y Teniendo presente, lo dispuesto en el decreto No. 159, de 1979, del Ministerio de Hacienda,
+Decreto:
