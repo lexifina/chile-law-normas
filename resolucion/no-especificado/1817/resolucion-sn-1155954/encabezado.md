@@ -1,0 +1,3 @@
+Derechos de Tajamares, de aduana i de papel sellado
+El Supremo Director Delegado, Coronel de los Ejércitos de la Patria, Superintendente Jeneral de Hacienda, don Hilarion de la Quintana.
+Por cuanto las graves urjencias, grandes atenciones e injentes erogaciones del erario, único que ha de afianzar la libertad, la seguridad pública e independencia nacional por medio de una fuerza respetable en que se entiende, obligar a cubrir el déficit, i balancear la entrada del numerario en el tesoro público con el gasto de la lista civil i militar i a adoptar, a ejemplo de otras naciones soberanas, i de nuestra hermana limítrofe, los arbitrios de llenarlo; he venido en dictar las resoluciones siguientes:
