@@ -1,0 +1,2 @@
+1.- El Ministerio de Vivienda y Urbanismo otorga su auspicio a través de un aporte por un total de $ 230.000, el cual será puesto a disposición de los Organizadores del Seminario "Prospectivas de la Madera en el Habitat" por la División de Finanzas del MINVU.
+2.- El gasto que demande el cumplimiento de la presente resolución, se imputará al Subtítulo 25, Item 25.31.004 "Premios y Otros" del presupuesto vigente de la Subsecretaría de Vivienda y Urbanismo.
