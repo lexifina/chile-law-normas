@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por D. José Pablo Gómez Meza, RUN 9.044.132-9, al cargo de Superintendente, grado 1° Escala de Organismos Fiscalizadores, titular de la Superintendencia de Instituciones de Salud Previsional, a contar del 12 de marzo de 2003.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo.
