@@ -1,0 +1,2 @@
+Art. 18º.- El personal que desee afiliarse al Bienestar deberá autorizar el descuento de las cuotas que este Reglamento establezca así como el de las sumas que sean necesarias para cubrir las obligaciones que contraiga con él o a través de él.
+El Bienestar deberá proporcionar a cada afiliado, dentro de los 10 días siguientes a la aprobación de su solicitud de incorporación, una copia del presente Reglamento.
