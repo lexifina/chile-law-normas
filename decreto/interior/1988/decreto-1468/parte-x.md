@@ -1,0 +1,1 @@
+Nómbrase, a contar del 15 de Noviembre de 1988, con el rango de Ministro de Estado, como Secretario General de la Presidencia, al señor Brigadier General don Jorge Ballerino Sandford en reemplazo del Brigadier General de Ejército, don Sergio Valenzuela Ramírez.
