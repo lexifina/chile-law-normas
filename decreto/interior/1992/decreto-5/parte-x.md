@@ -1,0 +1,1 @@
+Rectifícase el nombre de los beneficiarios de la pensión otorgada por gracia, mediante Decreto Supremo Nº 1.133 de 11 de Noviembre de 1991, de Interior, en el sentido de dejar establecido que sus verdaderos nombres son Greta Alejandra y Roberto Antonio Martínez González, y Luis Felipe Cisternas González, y no como erróneamente, se consignó en el citado documento.
