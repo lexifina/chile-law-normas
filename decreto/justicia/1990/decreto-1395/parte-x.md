@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Hermandad de la Costa Nao - Concepción", con domicilio en la Provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 23 de Enero y 18 de Octubre de 1990, otorgadas ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
