@@ -1,0 +1,1 @@
+Artículo transitorio: En tanto no sean aprobadas las normas chilenas aplicables, se fijan como normas técnicas para todos los fines previstos en este Reglamento, lo establecido en el CFR 14, FAR parte 21 de la FAA "Procedimiento de Certificación para Productos y Partes".
