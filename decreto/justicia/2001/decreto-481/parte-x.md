@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Tiempo de Gloria", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de octubre de 1999, 30 de noviembre de 2000 y 8 de marzo de 2001, otorgadas en la Notaría Pública de Santiago, de don Alberto Mozó Aguilar.
