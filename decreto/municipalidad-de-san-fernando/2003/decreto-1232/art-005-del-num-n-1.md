@@ -1,0 +1,3 @@
+Artículo 5º: Fuera de los horarios autorizados para la carga y descarga se prohíbe el estacionamiento de todo tipo de tracto-camión, camiones de cualquier tonelaje y estructura, remolques, semirremolque y cualquier implemento de éstos, dentro del sector central y las avenidas y calles, mencionadas en el artículo 4º.
+En los pasajes de poblaciones y conjuntos habitacionales queda prohibido el tránsito de los vehículos señalados en el párrafo precedente.
+Las prohibiciones señaladas regirán las 24:00 horas del día sean hábiles o festivos, quedando exentas de ellas camiones recolectores de basura, vehículos municipales y de servicio público.
