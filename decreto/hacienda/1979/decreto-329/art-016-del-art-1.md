@@ -1,2 +1,1 @@
-Artículo 16°.- Las Administraciones de Aduana se habilitarán o suprimirán por decreto supremo, en el que se señalará su ubicación, jurisdicción y dependencias y se determinará su categoría por el grado de capacidad que se le fije para realizar destinaciones de importación, exportación u otras.
-Las Administraciones de Aduana estarán a cargo de un funcionario que se denominará Administrador de Aduana.
+ARTICULO 16° Los Departamento Administraciones Aduanas y las Administraciones de Aduanas estarán a cargo de un funcionario que se denominará Jefe de Departamento Administración Aduana y Administrador Aduana, respectivamente.
