@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar de igual fecha, a Don Gonzalo García Balmaceda en el cargo de Subsecretario del Interior, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
