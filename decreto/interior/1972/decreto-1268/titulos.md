@@ -1,0 +1,1 @@
+Artículo 2º.- Los sobresueldos a que se refiere el artículo 4º antes señalado, en relación con el artículo 48º del D.F.L. Nº 2, de 1968, y con la reglamentación respectiva, son los siguientes: a) Especialista en paracaidismo; b) Especialista en Servicios de Montaña o Fronteras, y c) Pilotos de Carabineros.
