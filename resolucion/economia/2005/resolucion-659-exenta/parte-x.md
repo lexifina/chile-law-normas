@@ -1,0 +1,1 @@
+Por resolución Nº 659 exenta, de 8 de marzo de 2005, de esta Subsecretaría, autorízase a PESQUERA ITATA S.A. para continuar desarrollando las actividades pesqueras extractivas autorizadas a Qurbosa Uno S.A. con la nave "Rapanui", en virtud de las escrituras públicas y disposiciones legales citadas en Visto.
