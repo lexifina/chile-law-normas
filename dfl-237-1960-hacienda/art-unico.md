@@ -1,0 +1,1 @@
+Artículo único. La facultad de indultar las penas impuestas a los infractores de la Ley de Reclutamiento de las Fuerzas Armadas la ejercerá el Presidente de la República, en lo sucesivo, mediante decreto expedido por el Ministerio de Defensa Nacional.
