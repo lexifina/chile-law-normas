@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Deportes A.F.P. Cuprum S.A.'', el cual podrá usar indistintamente el nombre de ''Club de Deportes Cuprum'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de noviembre de 1997, y 6 de mayo y 9 de junio de 1998, otorgadas ante el Notario Público de Santiago, don Gonzalo de la Cuadra Fabres.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado Club.
