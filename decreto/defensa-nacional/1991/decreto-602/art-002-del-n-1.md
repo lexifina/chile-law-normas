@@ -1,0 +1,1 @@
+ART. 2 Las disposiciones del presente Reglamento se aplicarán a las actividades posteriores a los accidentes e incidentes de toda aeronave que se produzcan en el territorio nacional y las que ocurran a aeronaves chilenas en aguas o territorios no sujetos a la soberanía de otro Estado, con excepción de las aeronaves militares.

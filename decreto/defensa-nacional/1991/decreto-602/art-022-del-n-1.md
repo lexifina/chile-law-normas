@@ -1,0 +1,1 @@
+ART. 22 Será obligación de toda persona natural o jurídica, poner a disposición de la Dirección General de Aeronáutica Civil, cuando le sea requerido, todos los antecedentes necesarios para completar la investigación.

@@ -1,0 +1,1 @@
+ART. 39 Las disposiciones contenidas en este Reglamento deben entenderse sin perjuicio de las facultades jurisdiccionales de que están revestidos por la Constitución Política de la República y la Ley, los tribunales competentes cuando conozcan de estos mismos hechos.
