@@ -1,0 +1,1 @@
+"Artículo único.- Abónanse, por gracia, y para los efectos de su jubilación, a la profesora de preparatoria del Liceo de Niñas de Parral, doña Juana Zúñiga de Sepúlveda, los cinco años tres meses veinte días que sirvió en el referido establecimiento, cuando funcionaba como colegio particular."
