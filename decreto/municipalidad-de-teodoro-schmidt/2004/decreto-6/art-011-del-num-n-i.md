@@ -1,0 +1,1 @@
+Artículo 11: En lo no previsto por la presente Ordenanza de Registro de Personas Jurídicas Receptoras de Fondos Públicos y de Donaciones o Franquicias Tributarias de la Municipalidad de Teodoro Schmidt, la entrega y recepción de fondos se regirá por lo dispuesto en la ley Nº 19.862 y D.S. Nº 375, los que en caso de contraposición, primarán sobre ésta.
