@@ -1,1 +1,0 @@
-Artículo 5º- La Planta del personal del Centro de Rehabilitación Profesional se proveerá a medida que las acciones a desarrollar lo vayan requeriendo y previa autorización del Ministerio de Salud Pública.
