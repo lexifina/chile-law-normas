@@ -1,0 +1,1 @@
+Artículo transitorio.- Durante los dos primeros años de vigencia del presente decreto, contados desde su publicación en el Diario Oficial, el Ministerio de Vivienda y Urbanismo podrá destinar a los objetivos de este Programa un porcentaje distinto al señalado en el artículo 4°.
