@@ -1,0 +1,1 @@
+Artículo único.- Reliquídase, por gracia, la pensión de montepío de que goza actualmente doña María Cristina Mery Valdivia, en el sentido de que ese beneficio le sea otorgado en su calidad de viuda del Coronel de Ejército don Hernán Avaria Carmona.
