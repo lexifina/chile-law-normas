@@ -1,0 +1,2 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del Estatuto del Centro de Madres "Chile Lindo", Unidad Vecinal No. 1 (ex-21), de la Comuna de Cerro Navia, (ex-Pudahuel), aprobados por Decreto Supremo de Interior No. 305 de 1984, y publicados en el Diario Oficial No. 31.897 de 1984, Expediente 4925184, Región Metropolitana.
+Inscríbase en los registros correspondientes.
