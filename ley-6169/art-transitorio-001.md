@@ -1,0 +1,1 @@
+Artículo transitorio. Autorízase al Presidente de la República para que, previo informe de la Dirección General de Servicios Eléctricos y sin atenerse a los trámites que fija la presente ley, dicte el decreto que declare la caducidad de la concesión para el servicio público eléctrico de la ciudad de Ovalle.
