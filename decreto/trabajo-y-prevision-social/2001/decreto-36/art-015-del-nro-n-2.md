@@ -1,0 +1,3 @@
+Artículo 15º.- El reintegro de los préstamos señalados en el artículo 13º, deberá hacerse en cuotas mensuales, iguales y sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
+La tasa de interés que devengarán estos préstamos será determinada anualmente por el Consejo Administrativo, antes del inicio de cada ejercicio financiero que estará sujeta a las normas de la ley 18.010 sobre interés de las obligaciones contraídas en dinero.
+Anualmente en el año calendario, la suma de los préstamos otorgados por los conceptos señalados en las letras b, c y d, del artículo 13, no podrá ser superior al 250% del monto máximo fijado por el Consejo Administrativo para Préstamos de Auxilio.

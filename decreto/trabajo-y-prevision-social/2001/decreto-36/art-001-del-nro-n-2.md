@@ -1,0 +1,2 @@
+Artículo 1º.- El Servicio de Bienestar del Personal de la Universidad de Valparaíso, en adelante "El Servicio", tiene por objeto propender al mejoramiento de las condiciones de vida de sus afiliados y sus cargas familiares reconocidas.
+El referido Servicio se regirá por el artículo 134 de la ley Nº 11.764, la ley Nº 17.538, el Art. 24 de la ley Nº 16.395, el DS Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social, en adelante "El Reglamento General" y por el presente Reglamento.
