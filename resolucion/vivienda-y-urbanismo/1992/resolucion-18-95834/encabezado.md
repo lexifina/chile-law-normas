@@ -1,0 +1,8 @@
+APRUEBA PLAN REGULADOR DE LA LOCALIDAD DE LICAN RAY, COMUNA DE VILLARRICA.
+Núm.18.- Temuco, 12 de Mayo de 1992.- Vistos:
+1.- Lo dispuesto en los artículos 43°, 44° del DFL No. 458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones, modificados por la Ley No. 18.738 del 14.09.88; lo señalado en los artículos 447 y 550 de la Ordenanza General de Construcciones y Urbanización, modificados por el DS No. 224 de (V. y U.) de 1989; el DL No. 1305 de fecha 26.12.75 que reestructura y regionaliza el MINVU y sus corporaciones dependientes; el DS No. 397, (V. y U.), de 24.11.76, Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; la Resolución No. 1050 de 1980, de la Contraloría General de la República; y el DS No. 101, (V. y U.), de 1990, que designa al infrascrito en el cargo de Secretario Ministerial IX Región.
+2) El Certificado s/n de fecha 26.03.92 de la Ilustre Municipalidad de Villarrica que señala que en Sesión Ordinaria No. 71 del Consejo de Desarrollo Comunal, celebrada con fecha 14.01.92, se aprobó el "Plan Regulador de Lican Ray".
+3) El Certificado s/n de fecha 26.03.92 de la Secretaría Municipal de Villarrica, que señala que el Plan Regulador de Lican Ray fue expuesto al público desde el 27.11.91 al 11.12.91.
+4) El Ord. No. 06 del 27.03.92 del Sr. Alcalde de la Ilustre Municipalidad de Villarrica, mediante el cual remite a esta Secretaría Regional Ministerial de Vivienda y Urbanismo IX, Región los antecedentes relativos a la aprobación del Plan Regulador de Lican Ray.
+5) El Informe No. 07 de fecha 04.05.92 del Departamento de Desarrollo Urbano e Infraestructura que recomienda la aprobación del Plan Regulador Comunal de Lican Ray.
+Resolución:
