@@ -1,0 +1,5 @@
+MODIFICA LA LEY N° 18.695, ORGANICA CONSTITUCIONAL DE MUNICIPALIDADES, EL DECRETO LEY N° 3.063, DE 1979, SOBRE RENTAS MUNICIPALES, LA LEY N° 17.235, SOBRE IMPUESTO TERRITORIAL, Y OTROS CUERPOS LEGALES Teniendo presente que el H. Congreso Nacional ha dado su aprobación al proyecto de ley que modifica el Decreto Ley N° 3.063, de 1979, sobre Rentas Municipales y la Ley N° 17.235, sobre Impuesto Territorial;
+Considerando, que por oficio N° 968, de 9 de mayo de 1995, el Excmo. Tribunal Constitucional puso en conocimiento del Presidente de la República la existencia de un requerimiento presentado a ese Tribunal por 32 señores Diputados, en relación a la eventual inconstitucionalidad de los numerales 5 y 5 bis del artículo 2° del proyecto despachado por el Congreso Nacional;
+Visto, lo dispuesto en el inciso sexto del Artículo 82 de la Constitución Política de la República, y Habiéndose cumplido con lo establecido en el N° 1° del Artículo 82 de la Constitución Política de la República,
+Por tanto, promúlguese y llévese efecto como Ley de la República el siguiente
+Proyecto de Ley:
