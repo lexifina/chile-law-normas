@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Santa Luz", con domicilio en la provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 44, con fecha 14 de septiembre de 1990, ante el Notario Público de Santiago, don Iván Torrealba Acevedo.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del citado club.
