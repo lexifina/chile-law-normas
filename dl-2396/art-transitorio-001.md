@@ -1,0 +1,1 @@
+Artículo transitorio.- Para los efectos de lo establecido en el inciso tercero del número 5° del artículo 1° del presente decreto ley, el Presidente de la República dictará, dentro del plazo de ciento ochenta días a partir de la fecha de su publicación, un reglamento que determinará la forma y condiciones en que se otorgará el beneficio señalado.
