@@ -1,0 +1,3 @@
+1.- Concédese Personalidad Jurídica a la entidad denominada "Corporación de Jubilados y Montepiadas de la Caja de Previsión y Estímulo de los Empleados del Banco del Estado de Chile", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de Agosto de 1982 y 11 de Mayo de 1983, otorgadas ante el Notario Público de Concepción, don Humberto Enríquez Frödden.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
