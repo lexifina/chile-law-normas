@@ -1,0 +1,4 @@
+LEY NUM. 14,476
+DECLARA, POR GRACIA, QUE DON CARLOS WOLLERMANN SCHAEFFER, TIENE DERECHO A QUE SE LE EXTIENDA NUEVA CEDULA DE RETIRO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
