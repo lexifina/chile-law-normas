@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados al pais por don Valentin Letelier, concédesele el derecho de jubilar con los sueldos íntegros de Fiscal de la Corte de Cuentas i de Profesor de Derecho Administrativo de la Universidad del Estado.
