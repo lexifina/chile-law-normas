@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 293, de 1995, del Ministerio del Interior, que autorizó al vehículo placa patente LS.6793-6, del Gobierno Regional de la Región del Bío-Bío, recientemente dado de baja con enajenación, a circular en días sábados en la tarde, domingos y festivos, exento del uso de disco distintivo fiscal.
