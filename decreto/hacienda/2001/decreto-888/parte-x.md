@@ -1,0 +1,10 @@
+1º.- Déjanse sin efecto las designaciones de los Ministros señores Rodrigo Biel Melgarejo y Mario Aguila Benavides como Presidente, titular y suplente, respectivamente, del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Puerto Montt, efectuadas por decreto supremo de Hacienda Nº1.061, de 1º de diciembre de 1989, publicado en el Diario Oficial de 16 de enero de 1990 y la designación del Ministro señor Mario Aguila Benavides, como Presidente titular del Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Puerto Montt, realizada por decreto supremo de Hacienda Nº346, de 8 de mayo de 1980, publicado en el Diario Oficial de 4 de junio de 1980.
+2º.- Desígnase a los señores Ministros de la Ilustrísima Corte de Apelaciones de Puerto Montt que a continuación se indican, como Presidentes, en las calidades que se señalan, en los Tribunales Especiales de Alzada de los Bienes Raíces de la Primera y Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte mencionada:
+Presidente
+Titular : Don Manuel Agustín Barría Subiabre
+Suplente : Doña Sylvia Aguayo Vicencio
+3º.- Déjanse sin efecto las designaciones efectuadas por decreto supremo de Hacienda Nº346, de 8 de mayo de 1980, publicado en el Diario Oficial de 4 de junio del mismo año, de los señores Ministros, Edgardo Pineda Yunge y Nibaldo Segura Peña, como Presidente, titular y suplente, respectivamente, en el Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Valdivia.
+4º.- Desígnase a los señores Ministros de la Ilustrísima Corte de Apelaciones de Valdivia que a continuación se indican, como Presidente, en las calidades que se señalan, en el Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie, con jurisdicción en el territorio de la Ilustrísima Corte mencionada:
+Presidente
+Titular : Don Patricio Abrego Diamantti
+Suplente : Don Darío I. Carretta Navea
