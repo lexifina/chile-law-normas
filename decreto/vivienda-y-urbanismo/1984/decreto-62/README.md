@@ -1,6 +1,6 @@
 # Decreto 62 de 1984, Ministerio de Vivienda y Urbanismo: REGLAMENTA SISTEMA DE POSTULACION, ASIGNACION Y VENTA DE VIVIENDAS DESTINADAS A ATENDER SITUACIONES DE MARGINALIDAD HABITACIONAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=8484&idVersion=2002-05-08>
-- Date: 2002-05-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de mayo de 2002 (2002-05-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=8484&idVersion=2002-06-03>
+- Date: 2002-06-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de junio de 2002 (2002-06-03))
 - Text layer: html
 - Units: 60
