@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro Ballena Azul", que podrá usar también el nombre "O.N.G. CBA/BWC", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº672, con fecha 26 de junio de 2001 y la escritura pública de fecha 8 de agosto 2002, otorgados en la Notaría Pública de Valdivia, de doña Carmen Podlech Michaud.
