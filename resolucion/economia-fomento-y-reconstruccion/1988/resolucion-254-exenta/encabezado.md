@@ -1,0 +1,6 @@
+CONCEDE NUEVO PLAZO A LA COMISION LIQUIDADORA DE LA COOPERATIVA DE VIVIENDA Y SERVICIOS HABITACIONALES VILLA SANTA TERESITA LIMITADA
+Núm. 254 exenta.- Santiago, 30 de Diciembre de 1988.- Visto: lo dispuesto en los artículos 53 y 132, del decreto supremo N° 502, de 1978, del Ministerio de Economía, Fomento y Reconstrucción; en la ley N° 16.436, en los decretos supremos N°s. 505, de 1966 y 232, de 1982, ambos de este Ministerio; en la resolución exenta N° 1-767, de 1982, del Departamento de Cooperativas de la Subsecretaria de Economía, Fomento y Reconstrucción, y en la resolución N° 600 de 1977, de la Contraloría General de la República.
+Considerando:
+Que el Departamento de Cooperativas mediante la dictación de la resolución ministerial N° 1-39, de 10 de febrero de 1984, tomó a su cargo la liquidación de la Cooperativa de Vivienda y Servicios Habitacionales Santa Teresita Limitada, designándose una comisión liquidadora encargada de practicar el activo y pasivo de la entidad.
+Que el plazo que se otorgó para llevar a efecto la liquidación se encuentra vencido y es necesario conceder uno nuevo, con el objeto que se finiquiten los trámites pendientes y se concluya la liquidación.
+Resuelvo:
