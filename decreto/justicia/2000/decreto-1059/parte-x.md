@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Educacional El Olivar'', que también podrá usar el nombre ''Fundación El Olivar'' con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de mayo de 1999, 31 de mayo y 8 de agosto de 2000, otorgadas ante los Notarios Públicos de Santiago, don Rubén Galecio Gómez, las dos primeras y don Patricio Zaldívar Mackenna, la última.
