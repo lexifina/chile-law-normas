@@ -1,0 +1,1 @@
+Prorrógase, por un nuevo período de dos años, el nombramiento del Teniente Coronel de Ejército Sr. Samuel Loyola Meza, como representante del Ejército de Chile ante H. Consejo de Calificación Cinematográfica.
