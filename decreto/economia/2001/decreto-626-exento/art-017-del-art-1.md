@@ -1,0 +1,1 @@
+Artículo 17º. La importación de organismos planctónicos destinados a la alimentación de especies hidrobiológicas requerirá la presentación de certificados sanitarios emitidos por la Autoridad Oficial que acrediten su condición de cepa libre de las enfermedades de alto riesgo y de sus agentes causales, según corresponda.
