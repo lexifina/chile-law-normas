@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Montserrat", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 80, con fecha 23 de agosto de 1988 y la escritura pública otorgada el 21 de diciembre del mismo año, ante los Notarios Públicos de Santiago, don Julio Carvallo Muñoz, suplente de don Eduardo Pinto Peralta y ante este último, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
