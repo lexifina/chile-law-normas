@@ -1,0 +1,4 @@
+DESIGNA SUBROGANTES EN EL CARGO QUE INDICA Y DEJA SIN EFECTO RESOLUCION N° D-02, DE 1984
+Valdivia, 28 de Enero de 1985.- Hoy se ha resuelto lo que sigue:
+Núm. D-01.- Vistos: Las necesidades del Servicio, lo dispuesto en las letras i) y k) del Art. 7° de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el Art. 1° del DFL N° 7 de 1980 del Ministerio de Hacienda; la facultad conferida mediante resolución N° 158, de 14 de Agosto de 1981 del Servicio de Impuestos Internos; lo establecido en la resolución N° 600, de 1977, de la Contraloría General de la República según texto refundido y actualizado fijado por la Res. N° 1.050 de 1980, de la misma entidad de control, y Considerando: Que es necesario actualizar la designación de los funcionarios que subrogarán en el cargo de Jefe de la División de Resoluciones de esta X. Dirección Regional Puerto Montt, que más adelante se mencionan:
+Resuelvo:
