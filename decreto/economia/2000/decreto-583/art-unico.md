@@ -242,25 +242,14 @@ Para establecer la distancia entre una subestación principal y otra subestació
 Los precios de nudo en las subestaciones de generación-transporte no principales, aplicables a las ventas en nivel de voltaje de alta tensión de distribución, estarán limitados a valores máximos, que se determinan a través del procedimiento que se señala, considerando la alternativa de conexión directa a las líneas de 154 kV y de 220 kV que unan las subestaciones principales más cercanas.
 Estos precios máximos se determinarán comparando mensualmente, para un consumo con demanda máxima en horas de punta igual a la suma de todas las demandas máximas en horas de punta vigentes para fines de facturación en nivel de voltaje de alta tensión de distribución, y con un factor de carga mensual de 55%, el precio medio de la electricidad, en nivel de voltaje de alta tensión de distribución, que resultaría sin considerar esta opción de conexión directa, con el precio medio resultante para un consumo de las mismas características con los precios alternativos siguientes:
 Precio alternativo de la energía = PNET * (1+ µ )
-Precio alternativo de la potencia de punta = PNPT * (1+
-µ )
+Precio alternativo de la potencia de punta = PNPT * (1+ µ )
 si DEM mayor que 20 MW : µ = 0,15 + 0,014 * KM
-si DEM menor o igual a 20 MW: µ =0,15 + 0,011 * (20-DEM)
-+ 0,014 * KM
+si DEM menor o igual a 20 MW: µ =0,15 + 0,011 * (20-DEM) + 0,014 * KM
 en que:
-PNET: Precio de nudo de la energía en la subestación
-principal más cercana en nivel de voltaje igual o
-superior a 154 KV.
-PNPT: Precio de nudo de la potencia de punta en la
-subestación principal más cercana en nivel de voltaje
-igual o superior a 154 KV.
-DEM: Suma de todas las demandas máximas en horas de
-punta vigentes para fines de facturación en nivel de
-voltaje de alta tensión de distribución y superiores,
-expresados en MW.
-KM: Distancia en kilómetros, en línea recta desde la
-subestación en que se efectúa la venta a la línea de 154
-kV o 220 kV según corresponda.
+PNET: Precio de nudo de la energía en la subestación principal más cercana en nivel de voltaje igual o superior a 154 KV.
+PNPT: Precio de nudo de la potencia de punta en la subestación principal más cercana en nivel de voltaje igual o superior a 154 KV.
+DEM: Suma de todas las demandas máximas en horas de punta vigentes para fines de facturación en nivel de voltaje de alta tensión de distribución y superiores, expresados en MW.
+KM: Distancia en kilómetros, en línea recta desde la subestación en que se efectúa la venta a la línea de 154 kV o 220 kV según corresponda.
 Si el precio medio de la electricidad en la alternativa de conexión directa resulta menor que el precio medio sin considerar dicha opción, se deberán reducir en la misma proporción los precios de energía y de potencia de punta correspondientes a la opción que no considera la conexión directa, hasta igualar ambos precios medios. En caso contrario, los precios correspondientes a la opción directa no serán considerados.
 Para el caso en que el nivel de voltaje de suministro sea superior al de alta tensión de distribución, el cliente podrá solicitar la aplicación de un coeficiente que refleje la alternativa de conexión directa. El valor de dicho coeficiente se establecerá de común acuerdo entre el vendedor y el cliente.
 2.4 Información
@@ -337,30 +326,23 @@ se cobrará por cada kVArh.
 Precio
 $/kVArh
 a) La energía reactiva comprendida entre
-el 0% y el 10% de la energía activa
-0,000
+el 0% y el 10% de la energía activa 0,000
 estará libre de cargo.
 b) Energía reactiva comprendida entre
-el 10% y el 20% de la energía activa,
-1,679
+el 10% y el 20% de la energía activa, 1,679
 se cobrará por cada kVArh.
 c) Energía reactiva comprendida entre el
-20% y el 30% de la energía activa,
-3,213
+20% y el 30% de la energía activa, 3,213
 se cobrará por cada kVArh.
 d) Energía reactiva comprendida entre
-el 30% y el 50% de la energía activa,
-5,786
+el 30% y el 50% de la energía activa, 5,786
 se cobrará por cada kVArh.
 e) Energía reactiva comprendida entre
-el 50% y el 80% de la energía activa,
-7,710
+el 50% y el 80% de la energía activa, 7,710
 se cobrará por cada kVArh.
 f) Exceso de energía reactiva sobre
-el 80% de la energía activa,
-9,635
+el 80% de la energía activa, 9,635
 se cobrará por cada kVArh.
-%FIN_TABLA
 3.1.3 El cómputo de las energías para los efectos del cobro por energía reactiva indicado en los números 3.1.1 y 3.1.2 se hará por días, excepto domingos y festivos.
 3.2 Recargo por factor de potencia medio mensual.
 La facturación por consumos efectuados en instalaciones cuyo factor de potencia medio mensual sea inferior a 0,93, se recargará en un 1% por cada 0,01 en que dicho factor baje de 0,93.
@@ -371,45 +353,18 @@ Para efecto de la determinación de los precios de nudo a utilizar en las fórmu
 Para cada concesionario y sector de nudo los precios de nudo de energía y potencia se calcularán de la siguiente forma :
 VER D.O. 31.10.2000
 en que:
-Pe : Precio de nudo de energía correspondiente al
-cliente de acuerdo al sector en que éste se ubica.
-($/kWh)
-Pp : Precio de nudo de la potencia correspondiente al
-cliente de acuerdo al sector en que éste se
-ubica.($/kW/mes)
-PNEi : Precio de nudo de la energía para la subestación
-trocal de generación-transporte i, explicitado en 1.1.
-($/kWh)
-PNPi : Precio de nudo de la potencia de punta para la
-subestación trocal de generación-transporte i,
-explicitado en 1.1.($/kW/mes)
-Ni : Proporción del aporte de electricidad considerado
-para la subestación principal de generación - transporte
-i.
-Ri : Factor de recargo en el precio de la energía por
-concepto de pérdidas de energía en transporte desde la
-subestación troncal de generación-transporte i.
-Ki : Cargo adicional, en $/kW/mes, en el precio de la
-potencia de punta por concepto de inversión, operación,
-mantenimiento y pérdidas de potencia en transporte desde
-la subestación troncal de generación-transporte i.
-CBTEi :Cargo por transformación de energía desde la
-subestación troncal de generación-transporte i hasta el
-nivel de distribución, explicitado en 1.2. (%)
-CBTPi: Cargo por transformación de potencia de punta
-desde la subestación troncal de generación -transporte i
-hasta el nivel de distribución, explicitado en 1.2.
-($/kW/mes)
-n : Número de subestaciones troncales de
-generación-transporte consideradas en la determinación
-de los precios Pe y Pp correspondientes al cliente de
-acuerdo al sector en que éste se encuentra.
-CBLP Cargo por transporte de potencia en nivel de
-distribución en el sistema eléctrico al cual pertenece
-el sector de nudo, explicitado en 1.2
-CLBPo Cargo por transporte de potencia en nivel de
-distribución en el sistema eléctrico al cual pertenece
-el sector de nudo, explicitado en la tabla siguiente:
+Pe : Precio de nudo de energía correspondiente al cliente de acuerdo al sector en que éste se ubica. ($/kWh)
+Pp : Precio de nudo de la potencia correspondiente al cliente de acuerdo al sector en que éste se ubica.($/kW/mes)
+PNEi : Precio de nudo de la energía para la subestación trocal de generación-transporte i, explicitado en 1.1. ($/kWh)
+PNPi : Precio de nudo de la potencia de punta para la subestación trocal de generación-transporte i, explicitado en 1.1.($/kW/mes)
+Ni : Proporción del aporte de electricidad considerado para la subestación principal de generación - transporte i.
+Ri : Factor de recargo en el precio de la energía por concepto de pérdidas de energía en transporte desde la subestación troncal de generación-transporte i.
+Ki : Cargo adicional, en $/kW/mes, en el precio de la potencia de punta por concepto de inversión, operación, mantenimiento y pérdidas de potencia en transporte desde la subestación troncal de generación-transporte i.
+CBTEi :Cargo por transformación de energía desde la subestación troncal de generación-transporte i hasta el nivel de distribución, explicitado en 1.2. (%)
+CBTPi: Cargo por transformación de potencia de punta desde la subestación troncal de generación -transporte i hasta el nivel de distribución, explicitado en 1.2. ($/kW/mes)
+n : Número de subestaciones troncales de generación-transporte consideradas en la determinación de los precios Pe y Pp correspondientes al cliente de acuerdo al sector en que éste se encuentra.
+CBLP Cargo por transporte de potencia en nivel de distribución en el sistema eléctrico al cual pertenece el sector de nudo, explicitado en 1.2
+CLBPo Cargo por transporte de potencia en nivel de distribución en el sistema eléctrico al cual pertenece el sector de nudo, explicitado en la tabla siguiente:
 VER D.O.31.10.2000
 Por sector de nudo en donde se ubica el cliente, se entenderá a aquellos sectores geográficos asociados a una o más subestaciones principales a partir de las cuales se determina un costo medio mínimo en los puntos de inyección al sistema de distribución desde el cual se abastece el cliente, considerando para la identificación de la subestación señalada los criterios señalados el punto 2.1 del presente decreto.
 A continuación se indican, para cada concesionario de servicio público de distribución y sector de nudo donde se ubica el cliente, los valores de los parámetros Ni, Ri, Ki en cada una de las subestaciones troncales de generación - transporte consideradas para efectos de representar los costos de generación -transporte en su estructura de precios a nivel de distribución.
