@@ -1,0 +1,2 @@
+Apruébase la reforma a los estatutos de la Administradora de Fondos de Pensiones Magister S.A., y el texto refundido de los mismos, acordada en la Séptima Junta General Extraordinaria de Accionistas, celebrada el día 28 de abril de 1998, que consta del acta reducida a escritura pública con fecha 16 de junio de 1998, ante el Notario de Santiago, don Juan Ricardo San Martín Urrejola.
+Cúmplase con lo dispuesto en el artículo 131 de la ley Nº18.046.-
