@@ -1,0 +1,2 @@
+Sustitúyese el punto 2, del Decreto Supremo No. 167, de 28 de Enero de 1988, de Interior, por el siguiente:
+2. "Las funciones de asistencia social, materia de esta delegación, tendrán por objeto la atención de personas o grupos familiares en estado de indigencia o de necesidad manifiesta; y al efecto, la Municipalidad podrá entregar ayuda en alimentos, vivienda u hospedaje de emergencia, vestuario, remedios, menaje o materiales de construcción u otros elementos que se estimen idóneos para tal objetivo."
