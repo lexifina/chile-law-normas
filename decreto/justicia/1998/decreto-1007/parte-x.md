@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Evangélica Misionera Nueva Jerusalén'', con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de marzo, 28 de noviembre de 1997, 1 de junio y 4 de agosto de 1998, otorgadas en la Notaría Pública de Antofagasta, de doña Elvira Mary Brady Roche.
