@@ -1,0 +1,1 @@
+Art. 3.o Los sueldos del personal indicado en la planta fijada por el artículo 2.o se pagarán en la parte correspondiente a los cinco últimos meses de 1928, a excepción de los sueldos del director del departamento, que serán pagados a contar desde el 1.o de Junio de 1928.
