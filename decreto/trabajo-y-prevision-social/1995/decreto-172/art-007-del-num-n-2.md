@@ -1,0 +1,1 @@
+Artículo 7°.- El mecanismo de reajustabilidad que se aplicará y el interés que devengarán los préstamos, serán determinados anualmente por el Consejo Administrativo, antes del inicio de cada ejercicio financiero, en conformidad a lo dispuesto en la Ley N° 18.010.
