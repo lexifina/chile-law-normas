@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el número 4 del artículo 1º del decreto exento Nº 663 de 2003, del Ministerio de Economía, Fomento y Reconstrucción, que estableció un área de manejo y explotación de recursos bentónicos en el sector denominado Estero Huildad Sector D, de la X Región, en el sentido de eliminar los vértices G, H e I.
