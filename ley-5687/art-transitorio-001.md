@@ -1,0 +1,1 @@
+Artículo 1° Los actuales Consejeros representantes de las instituciones accionistas continuarán en sus funciones hasta la expiración del plazo que establece esta ley, eliminando, a indicación de la Caja Nacional de Ahorros, a uno de los tres representantes que tiene dicha entidad.
