@@ -1,0 +1,1 @@
+Los Ministros de los Tribunales de justicia y Jueces de letras podrán por ahora, e ínterin no cesen los motivos indicados, tener a su cargo solo dos compromisos, y en que las partes renuncien expresamente la alzada, prohibiéndoseles admitir otro hasta la conclusion de alguno de los dos.
