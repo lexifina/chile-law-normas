@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Lolol", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 170, con fecha 4 de mayo de 2001 y la escritura pública de fecha 18 de marzo de 2002, ambos otorgados ante el Notario Público de Santa Cruz, don Jorge Carvallo Velasco.
