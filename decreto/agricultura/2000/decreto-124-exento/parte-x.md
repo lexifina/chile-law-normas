@@ -1,0 +1,2 @@
+1. Declárase Oficial e Internacional la Exposición Salón Mundial de los Equipos y las Técnicas de la Vid, el Vino y los Destilados - Vinitech Mercosur 2001, organizada por la Sociedad Nacional de Agricultura - Federación Gremial, a efectuarse en el recinto denominado Fisa-Maipú, entre los días 12 y 14 de julio de 2001, ambas fechas inclusive.
+2. Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
