@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la "Asociación Atlética de Valparaíso", con domicilio en esa ciudad.
+2.o Apruébanse los estatutos por los cuales se ha de regir dicha corporación, en los términos de que da constancia la escritura pública otorgada ante el notario de Valparaíso don Rafael L. Barahona Stahr, con fecha treinta y uno de Marzo de mil novecientos cincuenta y nueve, y modifica por escritura otorgada ante el mismo funcionario, con fecha veintiocho de Agosto último, y 3.o Se declara prohibido el expendio de bebidas alcohólicas en el recinto social.
