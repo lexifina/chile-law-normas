@@ -1,0 +1,1 @@
+Artículo segundo: Los fondos necesarios para financiar los beneficios otorgados por el presente Decreto, se imputarán al Item respectivo de la Partida Tesoro Público y los administrará el Ministerio del Interior a través del "Programa Beca Presidente de la República".
