@@ -1,0 +1,1 @@
+Artículo transitorio.- El impuesto del 7,5% correspondiente a ejercicios anteriores a la vigencia del presente decreto y respecto de los cuales ya estuviera vencido el plazo para presentar la respectiva declaración anual a la renta, deberá ser declarado y pagado a más tardar dentro del mes calendario siguiente a la fecha de publicación de este decreto.
