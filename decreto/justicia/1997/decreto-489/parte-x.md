@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Municipal de Coyhaique", con domicilio en la provincia de Coyhaique, Undécima Región de Aysén.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 2 de diciembre de 1996 y 12 de mayo de 1997, ambas otorgadas ante los Notarios Públicos de Coyhaique, don Julio Mario Angulo Matamala y de Santiago don Francisco Rosas Villarroel.
