@@ -1,0 +1,2 @@
+PRORROGA DISPOSICIONES CONTENIDAS EN EL ARTICULO 79 DE LA LEY N° 16.617
+Por cuanto el Congreso Nacional ha dado su
