@@ -1,0 +1,2 @@
+Artículo 42.- Los gastos en que se incurra con motivo de la apertura y mantención de las cuentas corrientes a que se refiere el presente título serán de cargo exclusivo de la Administradora. Los intereses y cualquier otra ganancia que generen acrecerán al Fondo de Pensiones.
+El pago de intereses por mantención de saldos en cuenta corriente deberá ser estipulado claramente en el respectivo contrato de custodia.

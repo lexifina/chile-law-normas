@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO DE INVERSION DE LOS FONDOS DE PENSIONES EN EL EXTRANJERO
+Núm. 8.- Santiago, 5 de marzo de 2003.- Vistos: lo dispuesto en la k) del artículo 45 del decreto ley Nº 3.500, de 1980, modificado por las leyes Nºs 18.964, 19.301, 19.389, 19.415, 19.469, 19.601, 19.641, 19.707 y 19.795, y en los artículos 45, 46, 47, 99 y 104 del decreto ley citado, modificados por las mismas leyes; lo dispuesto en el artículo 18 transitorio del D.L. Nº 3.500, de 1980, incorporado por la ley Nº 18.964 y modificado por la ley Nº 19.301; y la facultad que me confiere el Nº 8 del artículo 32 de la Constitución Política de la República de Chile.
+D e c r e t o :
