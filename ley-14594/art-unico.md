@@ -1,0 +1,2 @@
+"Artículo único. Facúltase al Presidente de la República para que transfiera gratuitamente a don Pedro Benítez Benítez el predio que éste donó al Fisco por escritura pública de fecha 29 de marzo de 1928, otorgada en San Javier de Loncomilla, ante el notario de esa localidad, don Luis López L., e inscrita a fojas 90, N° 122, del Registro de Propiedad del año 1928, del Conservador de Bienes Raíces de San Javier.
+Se autoriza al Intendente de la Provincia de Linares para suscribir en representación del Fisco la escritura pública a que deberá reducirse esta transferencia."
