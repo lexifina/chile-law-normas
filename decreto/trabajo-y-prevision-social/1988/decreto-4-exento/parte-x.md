@@ -1,0 +1,1 @@
+Desígnase, a contar de la fecha del presente decreto, como representantes de los trabajadores ante el directorio del Banco de Chile, en las calidades que se señalan, a las personas que a continuación se indican: Director Titular: José Miguel Cabellos Dueñas Director Suplente: Carlos Alvarez Schneider.
