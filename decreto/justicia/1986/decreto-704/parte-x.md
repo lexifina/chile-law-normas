@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Deportiva de Caza y Pesca La Serena", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 19, con fecha 04 de diciembre de 1985, ante el Notario Público de La Serena, don Carlos Medina Fernández.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá velar por el estricto cumplimiento de las normas que regulan el ejercicio de la pesca y caza deportiva, como asimismo a las disposiciones sobre protección de la flora y fauna silvestre y del medio ambiente en general.
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
