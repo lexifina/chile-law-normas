@@ -1,0 +1,1 @@
+Designase, a contar de la fecha del presente decreto supremo, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear al señor Brigadier General don Rolando Ramos Muñoz, en representación del Ministerio de Minería por un período de tres años, de acuerdo a lo dispuesto en el artículo 9° de la ley N° 16.319.
