@@ -1,0 +1,1 @@
+Artículo 17º. Los establecimientos que realicen actividades sometidas a las disposiciones del presente reglamento deberán mantener manuales de operación elaborados a partir de los programas generales y específicos. Dichos manuales podrán ser requeridos por el Servicio para efectos de fiscalizar las actividades que se realizan en dichos establecimientos.

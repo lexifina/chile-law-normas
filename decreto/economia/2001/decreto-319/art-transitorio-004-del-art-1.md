@@ -1,0 +1,1 @@
+Artículo 4º. Quienes a la fecha de publicación del presente reglamento sean titulares de establecimientos que realicen las actividades señaladas en los Títulos V y VIII contarán con un plazo de dos años, contado desde dicha fecha, para dar cumplimiento a las disposiciones contenidas en los artículos 24 y 36.

@@ -1,0 +1,3 @@
+Artículo 11º. Los programas sanitarios generales serán aplicables a todas las actividades sometidas al presente reglamento. Los programas sanitarios específicos se aplicarán respecto de la especie hidrobiológica y zona afectas a ellos, según se determine en la resolución del Servicio que los establece, conforme al análisis de riesgo correspondiente.
+Los programas generales y los específicos deberán modificarse de acuerdo a la evolución del conocimiento científico-tecnológico, en el ámbito de las enfermedades de las especies hidrobiológicas.
+El cumplimiento de las medidas previstas en los programas sanitarios serán de cargo de los titulares de los establecimientos sometidos a ellos.
