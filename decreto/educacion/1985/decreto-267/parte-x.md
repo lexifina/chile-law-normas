@@ -1,0 +1,1 @@
+Por decreto No. 267, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica G-277, de Molina, aprobado por decreto No. 8.503, de Educación, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
