@@ -1,0 +1,1 @@
+Artículo sexto: Para aquellos casos en que por modificación en las regulaciones fitosanitarias de internación, éstas resulten ser menos exigentes que las establecidas para el tránsito de un producto determinado, la exigencia para dicho tránsito deberá ajustarse a los requisitos de internación, mientras se modifica la regulación de tránsito correspondiente.
