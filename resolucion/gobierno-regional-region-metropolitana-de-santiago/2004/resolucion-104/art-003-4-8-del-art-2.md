@@ -1,0 +1,2 @@
+Artículo 3.4.8.- Estacionamientos.
+Los proyectos a que se refiere éste párrafo deberán cumplir con los estándares de estacionamientos determinados de acuerdo al Capítulo V de la presente Ordenanza, los que podrán autorizarse en otro predio de acuerdo al Art. 2.4.2 de la OGU y C. Cuando la aplicación de los estándares genere una exigencia de hasta 10 estacionamientos, no será obligatoria la provisión de estos.

@@ -1,0 +1,2 @@
+Artículo 1.4.- Todas aquellas materias relativas al desarrollo urbano que no se encontraren normadas en esta Ordenanza, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones, la Ordenanza General de Urbanismo y Construcciones y demás disposiciones legales y reglamentarias vigentes sobre la materia.
+Los nuevos proyectos deberán dar cumplimiento a la normativa ambiental vigente y contar, cuando corresponda, con los Estudios de Impacto sobre el Sistema de Transporte Urbano, EISTU, aprobados por los organismos competentes.

@@ -1,0 +1,1 @@
+Artículo 5.3.3.- Las actividades de transporte dentro de la comuna se regirán, para efecto de su localización y condiciones de funcionamiento, por lo establecido en el Capítulo IV y en el presente párrafo de esta Ordenanza, además de las normas previstas en la Ordenanza General de Urbanismo y Construcciones, y por las disposiciones del artículo 7.1.3 y siguientes del P.R.M.S.

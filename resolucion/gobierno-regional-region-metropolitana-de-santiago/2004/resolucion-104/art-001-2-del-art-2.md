@@ -1,0 +1,1 @@
+Artículo 1.2.- Las disposiciones contenidas en esta Ordenanza se refieren a las siguientes materias: Límite Urbano, Zonificación, Usos de Suelo, Condiciones de Subdivisión Predial, de Edificación, de Urbanización y Vialidad, las que regirán dentro del área territorial del Plan, graficada en los Planos PRR-01, PRR-02, PRR-03 y PRR-04.
