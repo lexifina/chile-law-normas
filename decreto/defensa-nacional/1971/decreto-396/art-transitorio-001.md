@@ -1,0 +1,1 @@
+Artículo 1º.- Los Directorios de los Consejos Locales de Deportes que hayan sido elegidos con anterioridad a la fecha de entrada en vigencia de este Reglamento y durante el año 1971, continuarán en el ejercicio de sus funciones hasta Abril de 1972.
