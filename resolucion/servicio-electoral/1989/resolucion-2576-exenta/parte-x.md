@@ -1,0 +1,4 @@
+1°.- Acéptanse las declaraciones de candidaturas independientes a Presidente de la República de don Hernán Buchi Buc y de don Francisco Javier Errázuriz Talavera.
+2°. Acéptase la declaración de candidatura del Partido Demócrata Cristiano a Presidente de la República de don Patricio Aylwin Azócar.
+3°.- Recházase la declaración de candidatura independiente a Presidente de la República de don Fernando Monckeberg Barros, por ser no válida según inciso 3° artículo 17 de la Ley 18.700.
+4°.- Déjase establecido que de conformidad al artículo 15 transitorio letra a) de la Ley 18.700, las reclamaciones que partidos políticos y los candidatos independientes pueden deducir según lo dispuesto en el artículo 18, deberán interponerse dentro del tercer día hábil de la fecha de publicación de la presente resolución.
