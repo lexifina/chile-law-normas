@@ -1,0 +1,1 @@
+Artículo 12: Entiéndase derogada a partir de la fecha del decreto promulgatorio del presente reglamento, toda otra disposición que diga relación, o que contravenga, con las materias que en este texto se contemplan.
