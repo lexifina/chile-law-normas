@@ -1,0 +1,1 @@
+3.- Anótese, publíquese en el Diario Oficial de la República, transcríbase a la Intendencia XIª Región, Gobernación Provincial de Coyhaique, Secretaría Municipal, Departamentos Municipales y Juzgados de Policía Local.- Hernán Recabal Cárcamo, Alcalde.- Jorge Parra Marchant, Secretario Municipal.
