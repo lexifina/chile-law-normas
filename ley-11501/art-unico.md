@@ -1,0 +1,2 @@
+Artículo único.- Abónase para todos los efectos legales a los inspectores de la Municipalidad de Viña del Mar, que hayan prestado o presten servicios nocturnos como inspectores en el Casino Municipal, un año por cada cinco de servicios efectivamente prestados.
+El gasto que demande la aplicación de esta ley será de cargo de la Municipalidad de Viña del Mar, en la forma establecida en el inciso 2.o del artículo 7.o transitorio de la ley No 11.219.
