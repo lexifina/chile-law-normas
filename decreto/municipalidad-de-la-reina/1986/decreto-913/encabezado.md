@@ -1,0 +1,3 @@
+MODIFICA DECRETO ALCALDICIO No. 857, DE 1984
+Núm. 913.- La Reina, 23 de Diciembre de 1986.- Vistos: La Ordenanza Comunal sobre Derechos Municipales por concesiones, permisos y servicios contenida en el Decreto Alcaldicio No. 857, de 31 de Diciembre de 1984, publicado en el Diario Oficial de 14 de Enero de 1985; y sus modificacines contenidas en los Decretos Alcal dicios No. 22 y 870, ambos de 1985, y No. 420 de 1986; el artículo 43 del Decreto Ley No. 3.063, de 1979, sobre Rentas Municipales; y en uso de las facultades que me confieren los artículos 10, 12, 13 y 22 del Decreto Ley No. 1.289 de 1976, Ley Orgánica Municipal.-
+Decreto:
