@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Visión Pentecostal de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de abril y 12 de noviembre de 1996, otorgadas ante los Notarios Públicos de Santiago, don Raúl Fernando Mella Santibáñez, suplente del Titular, don Gastón Iván Santibáñez Soto, la primera y don Humberto Quezada Moreno, la segunda.
