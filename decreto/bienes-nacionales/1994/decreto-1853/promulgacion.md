@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese al H. Consejo de Defensa del Estado; al Banco del Estado de Chile y publíquese en el "Diario Oficial".- CARLOS FIGUEROA SERRANO, Vicepresidente de la República.- Adriana Delpiano Puelma, Ministra de Bienes Nacionales.- Eduardo Aninat Ureta, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Sergio Vergara Larraín, Subsecretario de Bienes Nacionales.
