@@ -1,0 +1,1 @@
+Artículo único.- Rehabilítase en su nacionalidad chilena a doña Francisca Teresa Lyon Valverde, quien deberá previamente renunciar por escritura pública a la nacionalidad adquirida, dentro del plazo de 120 días, contado desde la publicación del presente decreto ley.
