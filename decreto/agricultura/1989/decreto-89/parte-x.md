@@ -1,0 +1,4 @@
+1.- Créase el Monumento Natural "lsla Cachagua", en los terrenos del inmueble denominado "Isla de los Pájaros Niños" o "Isla de Cachagua", ubicado en la comuna de Zapallar, Provincia de Petorca, Quinta Región, inscrito a nombre del Fisco a fojas 298 vta. con el No. 330 en el Registro de Propiedades del año 1988, del Conservador de Bienes Raíces de La Ligua. El Monumento Natural que se crea por este decreto, tiene por función la protección del pingüino de Humboldt (Spheniscus humboldti) junto a las otras especies marinas que se reproducen o habitan en la Isla Cachagua.
+2.- El Monumento Natural "Isla Cachagua" tiene una superficie aproximada de 4,5 h s. y los siguientes deslindes:
+Norte: Terrenos de don Olegario Ovalle Este: Terrenos del mismo señor Ovalle Sur y Oeste: Con el mar.
+3.- El Monumento Natural "Isla Cachagua", quedará bajo la tuición y administración de la Corporación Nacional Forestal.
