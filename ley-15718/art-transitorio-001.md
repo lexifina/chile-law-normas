@@ -1,1 +1,1 @@
-Artículo transitorio.- Para la constitución de las Academias de Ciencia, de Ciencias Políticas, Sociales y Morales, de Bellas Artes y de Medicina, serán designados cinco miembros de número para cada una de ellas: uno por la Universidad de Chile, dos por el Consejo de Rectores y dos por el Presidente de la República. Esos miembros procederán a hacer las elecciones respectivas, de acuerdo con el Estatuto de Instituto del Chile."
+Artículo transitorio.- DEROGADO.
