@@ -1,6 +1,0 @@
-Por resolución No.764, de 15 de junio de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Hatfield International S.A., R.U.T. No.95.435.000-2, domiciliada en la ciudad de Santiago, para ampliar actividades pesqueras que tiene autorizadas por resolución No.104, de 1988, de esta Subsecretaría, en orden a instalar y operar un establecimiento de cultivo de los recursos Salmón plateado, Salmón rey, y Salmón del Atlántico, en Punta Chana (entre Río Negro y Río Blanco), Canal Desertores, comuna de Chaitén, Provincia de Palena, X Región, en un área de 711.559 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No.1613 y la Carta del Instituto Hidrográfico de la Armada No.716:
-Vértice: A Latitud: 42º 44' 10,00" S Longitud: 72º 51' 45,00" W
-Vértice: B Latitud: 42º 44' 40,00" S Longitud: 72º 51' 20,00" W
-Vértice: C Latitud: 42º 45' 20,00" S Longitud: 72º 51' 55,00" W
-Los smolts de los recursos salmonídeos serán adquiridos de centros de cultivo autorizados.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
