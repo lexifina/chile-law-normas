@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el proyecto del Gobierno de Chile, denominado "Apoyo a la Política y Proceso de Descentralización", suscrito con fechas 30 de agosto y 21 de septiembre de 2001; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
