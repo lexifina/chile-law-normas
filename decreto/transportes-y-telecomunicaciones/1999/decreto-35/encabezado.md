@@ -1,4 +1,0 @@
-APRUEBA SISTEMA TARIFARIO PARA SERVICIOS DE EMPRESA DE CORREOS DE CHILE Y FIJA VALORES QUE INDICA
-Santiago, 28 de enero de 1999.- Con esta fecha se ha decretado lo que sigue:
-Núm. 35.- Vistos y Considerando: El D.F.L. Nº 10 de 1981, de Telecomunicaciones, que establece que la Empresa de Correos de Chile es la sucesora del ex Servicio de Correos y Telégrafos en las materias relativas a la actividad postal; el decreto Nº 2.062, del Ministerio de Relaciones Exteriores del 20 de noviembre de 1997, que aprueba las Actas adoptadas por la Unión Postal Universal durante el XXI Congreso celebrado en Seúl, República de Corea, entre los días 22 de agosto al 14 de septiembre de 1994; el artículo 60 del decreto del Interior Nº 5.037, de 1960, que fija el texto refundido de la Ley Orgánica del Servicio de Correos y Telégrafos y lo informado por la señalada Empresa.
-D e c r e t o:
