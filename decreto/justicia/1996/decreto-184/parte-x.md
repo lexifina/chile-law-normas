@@ -1,0 +1,3 @@
+1.- Déjase sin efecto el Decreto Supremo N° 58, de Justicia, de fecha 11 de enero de 1996, aún sin publicar en el Diario Oficial, que concedió personalidad jurídica a la entidad denominada "Fundación San Alberto".
+2.- Concédese personalidad jurídica a la entidad denominada "Fundación Rodrigo Zaldívar Larraín", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+3.- Apruébanse los estatutos por los cuales se ha de regir la entidad citada en el número anterior, en los términos que dan testimonio las escrituras públicas de fechas 10 de julio, 27 de noviembre y 7 de diciembre de 1995, otorgadas ante los Notarios Públicos de Santiago, don Patricio Zaldívar Mackenna, la primera y don Jorge Zañartu Squella, suplente del anterior, las restantes.
