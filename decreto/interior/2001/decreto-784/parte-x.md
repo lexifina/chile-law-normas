@@ -1,0 +1,1 @@
+Rectifícase el nombre del beneficiario de la Pensión otorgada por Gracia, mediante decreto supremo de Interior Nº 1.322 de 6 de julio de 1998, en el sentido de dejar establecido que la identificación correcta es Benedicto Lefno Sabala, RUT. 6.155.470-K y no Benedicto Lefno Zavala, como se consignó en el citado documento.
