@@ -172,8 +172,6 @@ APENDICE A LA MEDIDA DE CONSERVACION 29/XI
 2. El cordel principal deberá tener aproximadamente 3 mm de diámetro, una longitud mínima de 150 m y un lastre de fondo en el extremo de manera que quede directamente detrás del barco aun cuando hubieran vientos cruzados.
 3. A intervalos de 5 m desde el punto de unión al barco, se colgarán 5 cuerdas secundarias dobles de aproximadamente 3 mm de diámetro. El largo de cada cuerda secundaria deberá fluctuar entre unos 3.5 m en el extremo más cercano al barco, y unos 1.25 m para el quinto cordel. Cuando se despliegue el "Cordel espantapájaros",
 LINEA ESPANTAPAJAROS
-Punto de remolque
-Destornillador Chicotes Línea principal Lastre
-las cuerdas secundarias deberán tocar la superficie del agua, y sumergir sus extremos en el agua en forma periódica, según sea el vaivén del barco. Se deberán fijar destorcedores en el cordel principal en el punto de remolque, antes y después del punto de unión de cada cuerda secundaria e inmediatamente antes de fijar cualquier peso al extremo del cordel principal.
+las cuerdas secundarias deberán tocar la superficie del agua y, sumergir sus extremos en el agua en forma periódica, según sea el vaivén del barco. Se deberán fijar destorcedores en el cordel principal en el punto de remolque, antes y después del punto de unión de cada cuerda secundaria e inmediatamente antes de fijar cualquier peso al extremo del cordel principal.
 Cada cuerda secundaria deberá tener también un destorcedor en su punto de unión al cordel principal.
 Conforme con su original.- Edmundo Vargas Carreño, Subsecretario de Relaciones Exteriores.
