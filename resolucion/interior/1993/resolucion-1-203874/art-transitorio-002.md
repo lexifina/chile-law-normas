@@ -1,0 +1,1 @@
+Artículo 2º.- Mientras el Secretario Ejecutivo no asuma sus funciones las resoluciones y actas del Gobierno Regional que él deberá autorizar como ministro de fe del Consejo, serán suscritas por el Intendente y un Consejero designado por el Consejo. El presente Reglamento y el acta de la sesión que lo aprueba lo suscribirá el Intendente y todos los Consejeros Regionales.
