@@ -1,0 +1,1 @@
+Art. 32º.- Se entenderán comprendidas en la presente ordenanza, todas las donaciones efectuadas al Municipio incluidas aquellas con fines culturales. Las personas naturales o jurídicas que efectúen donaciones deberán estar inscritas en el Registro citado, con anterioridad a la solicitud.
