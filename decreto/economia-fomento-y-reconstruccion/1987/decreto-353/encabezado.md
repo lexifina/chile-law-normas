@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULOS DE LA EMPRESA ELECTRICA DEL NORTE EDELNOR
+Núm. 353.- Santiago, 17 de Noviembre de 1987.- Visto: Artículos 1° y 3° del DL No. 799 de 1974, modificado por el DFL No. 12-2.345 de 1979, del Ministerio del Interior, Circular No. 9.277 de 1975, resoluciones N°s. 600 de 1977 y 1.050 de 1980, todos de la Contraloría General de la República; Oficio Ord. No. 2485 de 1987, de EDELNOR, y antecedentes que se acompañan:
+Considerando:
+Que, la Empresa Eléctrica del Norte Grande S.A., filial de ENDESA, Grupo de Empresas CORFO, tiene la responsabilidad de la generación, transmisión y distribución de la energía eléctrica en la Primera y Segunda Región del país. Que, para la adecuada atención a las actividades e instalaciones actuales, como las del Sistema Interconectado del Norte Grande (SING), es necesario conceder la autorización para que algunos de los vehículos de esta Empresa puedan circular sin restricción los días Sábados, Domingos y Festivos, con y sin el correspondiente disco estatal,
+Decreto:
