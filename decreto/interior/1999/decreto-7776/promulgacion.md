@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Raúl Troncoso Castillo, Ministro del Interior.- Mariano Fernández Amunátegui, Ministro de Relaciones Exteriores (S).- Edmundo Pérez Yoma, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Guillermo Pickering de la Fuente, Subsecretario del Interior.
