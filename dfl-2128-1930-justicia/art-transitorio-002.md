@@ -1,0 +1,1 @@
+Art. 2.o Los registros actualmente en uso continuarán siéndolo hasta el 31 de Diciembre del corriente año. Las designaciones de las respectivas partidas se ajustarán a estos registros hasta la fecha antes citada.
