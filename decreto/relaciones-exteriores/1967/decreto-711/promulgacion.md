@@ -1,0 +1,5 @@
+En fe de lo cual, los representantes que suscriben, debidamente autorizados por sus Gobiernos respectivos, firman el presente acuerdo.
+Hecho en la Ciudad de Río de Janeiro el 26 día de marzo de 1962, en un solo ejemplar en lenguas española, francesa y portuguesa, siendo los tres textos, igualmente auténticos.
+El ejemplar original será depositado en los archivos de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura y se remitirán copias debidamente autorizadas a todos los Estados mencionados en el artículo III, así como a la Organización de las Naciones Unidas y a la Organización de los Estados Americanos".
+Y por cuanto, el H. Congreso Nacional ha prestado su aprobación al mencionado Acuerdo según consta en el oficio 2.408, de 22 de septiembre de 1967 de la H. Cámara de Diputados, vengo en aceptarlo y ratificarlo.
+Y por tanto, y en uso de la facultad que me confiere el inciso 16° del artículo 72° de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el Diario Oficial.
