@@ -1,0 +1,1 @@
+Artículo 603.- La Autoridad Marítima exigirá la presentación de las matrículas de los buzos y los Certificados de inspección y vigencia del material a usar. Ambas documentaciones deben encontrarse vigentes.

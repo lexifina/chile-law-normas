@@ -1,0 +1,1 @@
+Artículo 907.- Cuando se ejecuten faenas de buceo sobre 40 metros de profundidad la Autoridad Marítima exigirá al Contratista o Supervisor de buceo contar con una Cámara de Descompresión y personal entrenado en su uso. En el caso de no cumplir con esta disposición la Autoridad Marítima negará la autorización para efectuar la faena.

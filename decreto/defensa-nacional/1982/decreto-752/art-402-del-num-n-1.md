@@ -1,0 +1,1 @@
+Artículo 402.- Para los exámenes a los postulantes a Buzo Especialista, Contratista de Buzos Especialistas y Buzos Comerciales, la Autoridad Marítima Local, solicitará al Departamento de Ingeniería de la Dirección General, la designación de la comisión y lugar en que se tomará examen.

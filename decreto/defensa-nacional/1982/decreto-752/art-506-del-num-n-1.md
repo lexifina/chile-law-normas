@@ -1,0 +1,1 @@
+Artículo 506.- Las comisiones extenderán Certificados de inspección y vigencia del material que acredite que los equipos del buzo o del contratista son de una calidad adecuada y se encuentran en buen estado de operación.

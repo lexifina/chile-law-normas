@@ -1,0 +1,1 @@
+Artículo 101.- El presente Reglamento es aplicable a toda la actividad submarina profesional con fines de lucro que se realiza en aguas de jurisdicción nacional, sean éstas marítimas, fluviales o lacustres.
