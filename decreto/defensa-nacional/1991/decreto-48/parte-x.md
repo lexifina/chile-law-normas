@@ -1,7 +1,7 @@
 Reemplázase el Anexo N° 1 del Reglamento Complementario del Decreto Ley N° 2.306 de 1978, aprobado por D.S. (G) N° 244 de fecha 1 de Marzo de 1979, por el texto siguiente en que se han incluido fusiones y nuevos Cantones de Reclutamiento impuestos por necesidad del correcto fucionamiento del servicio:
 ANEXO N° 1
-RELACION DE ZONAS Y CAMIONES DE RECLUTAMIENTO
-Cantón Comunas Sede Observaciones
+RELACION DE ZONAS Y CANTONES DE RECLUTAMIENTO RECTIF.D.OF.
+Cantón Comunas Sede Observaciones 16-OCT-91
 Zona Norte Reclutamiento (Antofagasta)
 ARICA Arica Arica
 General Lagos
@@ -21,7 +21,7 @@ San Pedro de Atacama
 ANTOFAGASTA Antofagasta Antofagasta
 Mejillones
 Sierra Gorda
-Chañaral Chañaral Chañaral
+CHAÑARAL Chañaral Chañaral
 Diego de Almagro
 Taltal
 COPIAPO Copiapó Copiapó
@@ -137,13 +137,13 @@ Estación Central
 MAIPU Maipú Maipú
 Cerrillos
 PROVIDENCIA Providencia Providencia
-Las Condes
-Vitacura
-Lo Barnechea
-LA REINA La Reina La Reina
 Ñuñoa
 Macul
-Peñalolen
+LA REINA La Reina La Reina
+Peñalolén
+LAS CONDES Las Condes Las Condes
+Vitacura
+Lo Barnechea
 SAN MIGUEL San Miguel San Miguel
 San Joaquín
 Pedro Aguirre Cerda
@@ -306,7 +306,7 @@ Puerto Varas
 Fresia
 Frutillar
 Llanquihue
-Maulín
+Maullín
 Los Muermos
 Calbuco
 ANCUD Ancud Ancud
