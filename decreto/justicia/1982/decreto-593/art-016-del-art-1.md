@@ -1,2 +1,0 @@
-Artículo 16.- Las citaciones a las Asambleas Generales Ordinarias y Extraordinarias se notificarán a los padres y apoderados por medio de la libreta de comunicaciones de su hijo o pupilo. La citación se hará, a los menos, con diez días de anticipación a la fecha de la respectiva asamblea y deberá contener la tabla de la reunión.
-El director del establecimiento colaborará con la máxima diligencia, a fin de que las citaciones sean despachadas oportunamente y los padres y apoderados tomen debido conocimiento de ellas.

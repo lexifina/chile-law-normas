@@ -1,2 +1,0 @@
-Artículo 46. Las cuotas extraordinarias serán fijadas por las asambleas generales extraordinarias en casos calificados y cuando sean precisas para el cumplimiento de los fines de la corporación.
-En todo caso, los fondos recaudados por concepto de cuotas extraordinarias no podrán ser destinados a otro fin que no sea el objeto para el cual fueron recaudados a menos que una Asamblea General convocada especialmente al efecto, resuelva darle otro destino.
