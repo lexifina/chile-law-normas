@@ -1,0 +1,1 @@
+Artículo Segundo.- Para los efectos contemplados en los incisos 1° y 3° del artículo precedente, el Ministerio del Interior pondrá fondos a disposición de la Dirección General de Crédito Prendario y de Martillo hasta por la suma de $ 15.000.000 previo envío de las nóminas de pólizas de créditos rescatados gratuitamente, que dicha Dirección emita.
