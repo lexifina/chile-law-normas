@@ -1,0 +1,1 @@
+Artículo 46.o- La inspección ocular se efectuará a cada una de las unidades de la muestra y tendrá por objeto verificar la ausencia de grietas, partiduras, perforaciones u otros defectos similares que hagan peligroso su uso.

@@ -1,0 +1,1 @@
+Artículo 21.o- Si las armas o cañones no obtienen resultados satisfactorios en las pruebas deberán ser rechazados por el B.P.Ch. y devueltas al fabricante o importador para su corrección. Aquellos elementos defectuosos que no admiten recuperación serán inutilizados por el B.P.Ch.

@@ -1,0 +1,1 @@
+Artículo 14.o- El trabajo desarrollado en el B.P.Ch. en el control de los materiales indicados en el artículo 2.o se considerará una labor que reviste peligrosidad para la seguridad del personal que se desempeñe en estas actividades.

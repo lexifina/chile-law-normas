@@ -1,0 +1,1 @@
+Artículo 76.o- De acuerdo con el artículo 10.o del D/S. Reservado S.1 N.o 241, las muestras de los productos internados por Puertos Libres serán considerados como mercaderías en tránsito cuando se remitan al B.P.Ch.; por lo tanto, estarán exentas de toda clase de impuestos o derechos aduaneros.

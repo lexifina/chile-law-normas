@@ -1,0 +1,1 @@
+Artículo 6.o- El control que efectúe el B.P.Ch. deberá estar de acuerdo con las Normas Oficiales dictadas por Inditecnor, con las Normas Internacionales vigentes, y a falta de ambas, por las normas que dicte el B.P.Ch. para cada caso particular.

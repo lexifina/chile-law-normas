@@ -1,0 +1,1 @@
+Artículo 36.o- La elección de la muestra será efectuada por un representante del B.P.Ch. o bien por Oficiales de Ejército delegados, nombrados en las distintas guarniciones y conforme a las instrucciones dadas por el B.P.Ch.

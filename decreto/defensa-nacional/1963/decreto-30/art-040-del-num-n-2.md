@@ -1,0 +1,1 @@
+Artículo 40.o- En el caso de las Fábricas Nacionales de Cartuchos cuya producción debe ser controlada por el B.P.Ch. será requisito previo la presentación de los planos de conjunto y de elementos componentes del cartucho y de las especificaciones de los materiales utilizados.
