@@ -1,0 +1,2 @@
+1.- Reemplázase en la comisión liquidadora de la Cooperativa Regional Minera de Atacama Rodesia Limitada, de Copiapó a don Carlos Darío Guerra Cuturrufo por doña Brenda Lorena Lillo Guerra, quedando en consecuencia integrada por los Srs. José Varo Recabarren, Rigoberto Plaza Oyanedel y la Sra. Brenda Lorena Lillo Guerra.
+2.- Concédese un nuevo plazo, a contar del 02 de mayo y hasta el 31 de diciembre de 1989, para que la comisión liquidadora cumpla su cometido en conformidad a las atribuciones y derechos señalados en la resolución ministerial No. 70 de 1986, ya citada.
