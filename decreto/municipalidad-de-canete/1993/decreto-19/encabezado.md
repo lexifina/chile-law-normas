@@ -1,0 +1,2 @@
+APRUEBA Y MODIFICA ORDENANZA LOCAL QUE INDICA Núm. 19.- Cañete, 12 de Enero de 1993.- Vistos: La necesidad de reajustar y establecer derechos municipales, lo dispuesto en el Art. N° 43 del D.L. N° 3.063 de 1979, sobre Ley de Rentas Municipales, el acuerdo del Concejo, adoptado en sesión ordinaria de fecha 11 de Enero de 1993 y las facultades que me confiere la Ley N° 18.695 Orgánica Constitucional de Municipalidades y sus modificaciones según la Ley N° 19.130.
+Decreto:
