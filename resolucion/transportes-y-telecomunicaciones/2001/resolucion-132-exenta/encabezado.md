@@ -1,0 +1,3 @@
+APRUEBA CONTRATO QUE INDICA
+Núm. 132 exenta.- Santiago, 25 de abril de 2001.- Visto: El artículo 4º de la ley Nº 18.696; el decreto supremo Nº 156/96 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; las Bases Técnicas y Administrativas para la Licitación Pública de tres (03) Concesiones para operar Establecimientos que practiquen Revisiones Técnicas de Buses en la Región Metropolitana con sus respectivos anexos, aprobadas por resolución Nº 51/2000, sus modificaciones aprobadas por resolución Nº 86/2000 y sus aclaraciones y respuestas aprobadas por resolución Nº 87/2000, todas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes.
+R e s u e l v o:
