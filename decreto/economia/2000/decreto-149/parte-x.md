@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 27 de marzo de 2000, presentada por D. Ricardo Jara Ramírez (RUT Nº 2.162.535-3), al cargo de Secretario Regional Ministerial de Economía en la VIII Región, grado 5º EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Jara Ramírez no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
