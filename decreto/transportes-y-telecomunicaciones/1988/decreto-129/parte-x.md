@@ -1,0 +1,2 @@
+Extíngase, de conformidad con lo dispuesto en el
+artículo 23°, letra g), de la Ley 18.168, de 1982, la concesión de Radiodifusión Sonora en onda larga, actual onda media, otorgada para la ciudad de Ancud al señor Rogelio Gómez Carpio, por Decreto Supremo No. 6.473 de 30 de Diciembre de 1957, modificado por el Decreto Supremo No. 866, de 30 de Abril de 1963; ambos del Ministerio del Interior, por fallecimiento de su titular, sin que la sucesión haya ejercido, dentro de término legal, el derecho contemplado en el artículo 21° de la mencionada ley.
