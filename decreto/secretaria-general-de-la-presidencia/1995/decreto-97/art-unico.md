@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia voluntaria presentada por don Angel Flisfisch Fernández, R.U.T. N° 4.491.995-8, al cargo de Subsecretario General de la Presidencia de la República, a contar desde el 1 de junio de 1995.
