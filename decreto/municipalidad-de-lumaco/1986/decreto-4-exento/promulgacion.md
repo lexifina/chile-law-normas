@@ -1,0 +1,2 @@
+Anótese, infórmese a Sr. intendente IX Región de La Araucanía, a Sr. Gobernador Provincial de Malleco, publíquese en el Diario Oficial de la República de Chile y transcríbase a todas las reparticiones Municipales para su aplicación y archívese.- Orosman Sepúlveda Vivanco, Alcalde (S).- Hugo Alejandro Parra Vira, secretario (S).
+Lo que me permito transcribir a US. (Ud) para su conocimiento y fines consiguientes.- Saluda atentamente a US. (Ud).- Hugo Alejandro Parra Vira, secretario (S)
