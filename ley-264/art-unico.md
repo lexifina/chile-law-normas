@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese por gracia a doña Rosa Ramos v. de Herrera, i en atencion a los servicios de su esposo don Primitivo Herrera, una pension anual vitalicia correspondiente al grado de teniente de Ejército muerto en accion de guerra i con arreglo a la lei vijente.
