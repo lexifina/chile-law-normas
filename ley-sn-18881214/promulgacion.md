@@ -1,0 +1,1 @@
+Por tanto, promúlguese como reforma constitucional, sometida a la ratificacion del Congreso inmediato.- José Manuel Balmaceda.- Ramon Barros Luco. (Boletin, libro LVII, pájinas 2,125 i 2.126, año 1888).
