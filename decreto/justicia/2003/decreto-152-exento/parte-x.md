@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Mujeres Profesionales y de Negocios de Arica", con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de diciembre de 2001 y 28 de octubre de 2002, otorgadas en las Notarías Públicas de Arica, de don Armando Sánchez Risi, la primera y de Santiago, de don Humberto Santelices Narducci, la segunda.
