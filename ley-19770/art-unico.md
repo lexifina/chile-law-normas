@@ -1,0 +1,1 @@
+"Artículo único.- Postérgase para el mes de diciembre del año 2002 la determinación de los coeficientes trienales de distribución de los recursos correspondientes al 90% del Fondo Común Municipal, consagrado en el artículo 38 del decreto ley Nº 3.063, de 1979, sobre Rentas Municipales.".
