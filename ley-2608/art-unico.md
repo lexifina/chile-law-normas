@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por el jeneral de brigada don José Ignacio García, servidor de la Independencia, concédese, por gracia, a su nieta lejítima doña Berta García Larenas, una pension mensual de sesenta pesos ($ 60), la que gozará con arreglo a la lei de montepío militar.
