@@ -72,8 +72,7 @@ La operación de este servicio se rige por el artículo S12 del Reglamento de Ra
 2.3.1 Frecuencia Modulada por Ondas Métricas, FM.
 La zona de servicio estará determinada por la zona alrededor de la planta transmisora, en que la intensidad de campo es mayor o igual a 500 µV/m (54 dB(µV/m)).
 Para las emisoras de mínima cobertura se define una zona de cobertura, que estará determinada por la zona alrededor de la planta transmisora en que la intensidad de campo es mayor a 10 µV/m (20 dB(µV/m)). La zona de cobertura no deberá sobrepasar los límites territoriales de la respectiva comuna.
-2.3.2 Amplitud Modulada por Ondas Hectométricas,
-AM.
+2.3.2 Amplitud Modulada por Ondas Hectométricas, AM.
 La zona de servicio estará determinada por la zona alrededor de la planta transmisora, en que la intensidad de campo es mayor o igual a la intensidad de campo nominal utilizable indicada en la tabla siguiente:
 Clase de Potencia Potencia Intensidad de Intensidad de Campo
 Estación Máxima Máxima Campo Nominal Nominal
@@ -109,9 +108,12 @@ Se aceptarán niveles de relación de protección inferiores a los indicados, si
 Los niveles de protección para este servicio, son aplicados por la Unión Internacional de Telecomunicaciones UIT, en conformidad a lo establecido en el procedimiento de Coordinación Internacional, artículo S12 del Reglamento de Radiocomunicaciones de la UIT.
 2.5 Modificación de ubicación planta transmisora y características técnicas del sistema radiante.
 Todo cambio de ubicación de la planta transmisora y la ubicación y características técnicas del sistema radiante, sólo podrá efectuarse previa modificación de la concesión mediante la dictación del decreto correspondiente.
-2.5.1 Frecuencia Modulada por Ondas Métricas, FM. (Excluidas las de Mínima Cobertura)
-El cálculo de la zona de servicio se realizará de acuerdo al procedimiento establecido en el Apéndice 1 y tendrá un tolerancia del 30%. Por consiguiente, el criterio de aceptación de las solicitudes de modificación de ubicación de planta transmisora y/o de las características técnicas del sistema radiante, tiene las siguientes condiciones:
-- Se establece un límite mínimo por radial, determinado por las distancias calculadas para la zona de servicio, menos el 30% de éstas. Para cualquier cambio de ubicación de la planta transmisora y/o características técnicas del sistema radiante, el contorno de 54 dB(uV/m) deberá contener siempre y en forma íntegra el área interna obtenida por la unión con líneas rectas de los límites mínimos determinados, considerando los parámetos técnicos y de ubicación establecidos en el decreto que otorgó la concesión.
+2.5.1. Frecuencia Modulada por Ondas Métricas, FM.
+(Excluidas las de Mínima Cobertura)
+El cálculo de la zona de servicio se realizará de acuerdo al procedimiento establecido en el apéndice 1 y tendrá una tolerancia del 30%. Por consiguiente el criterio de aceptación de las solicitudes de modificación de ubicación de planta transmisora y/o de las características técnicas del sistema radiante, tienen las siguientes condiciones.
+- Se establece un límite mínimo por radial, determinado por las distancias calculadas para la zona de servicio, menos el 30% de éstas. Para cualquier cambio de ubicación de la planta transmisora y/o características técnicas del sistema radiante, el contorno de 54 dB(uV/m), deberá contener siempre y en forma íntegra el área interna obtenida por la unión con líneas rectas de los límites mínimos determinados, considerando los parámetros técnicos y de ubicación establecidos en el decreto que otorgó la concesión.
+- Se establece un límite máximo por radial, determinado por las distancias calculadas para la zona de servicio, más el 30% de ésta. Para cualquier cambio de ubicación de la planta transmisora y/o características técnicas del sistema radiante, el contorno de 54 dB(uV/m), deberá estar siempre contenido dentro del área interna obtenida por la unión con líneas rectas de los límites máximos determinados, considerando los parámetros técnicos y de ubicación establecidos en el decreto que otorgó la concesión.
+- El límite máximo no se aplicará cuando el contorno de 54 dB(uV/m), cae en el mar.
 - El nuevo emplazamiento de la planta transmisora debe estar siempre al interior de la zona de servicio calculada con los parámetros técnicos y de ubicación establecidos en el decreto que otorgó la concesión.
 2.5.2 Frecuencia Modulada de Mínima Cobertura por Ondas Métricas, FM.
 Para emisoras con potencias hasta 1 W, el cálculo de la zona de servicio y zona de cobertura se realizará de acuerdo al procedimiento establecido en el Apéndice 2.
@@ -134,40 +136,6 @@ Diferencia de Frecuencia Señal Interferente
 ± 400 74
 Se aceptarán niveles de señal interferente mayores a los señalados, siempre y cuando no se demuestre interferencia perjudicial a la emisora en cuestión, dentro de los límites de su zona de servicio.
 Para el cálculo de la señal interferente deberá emplearse el método de cálculo indicado en la siguiente tabla:
-Radioemisora Radioemisora Método de Cálculo Método de
-Interferente Interferida Zona de Servicio Cálculo
-Señal
-Interferente
-Radiodifusión Radiodifusión Apéndice 1 Apéndice 1
-FM FM
-Radiodifusión FM Mínima
-FM Cobertura Apéndice 2 Apéndice 1
-potencia 1W
-Radiodifusión FM Mínima Apéndice 1 Apéndice 1
-FM Cobertura
-potencia >1W
-FM Mínima
-Cobertura Radiodifusión FM Apéndice 1 Apéndice 2
-potencia £1W
-FM Mínima
-Cobertura FM Mínima
-potencia £1W Cobertura Apéndice 2 Apéndice 2
-potencia £1W
-FM Mínima
-Cobertura FM Mínima
-potencia £1W Cobertura Apéndice 1 Apéndice 2
-potencia >1W
-FM Mínima
-Cobertura Radiodifusión FM Apéndice 1 Apéndice 1
-potencia >1W
-FM Mínima
-Cobertura FM Mínima
-potencia >1W Cobertura Apéndice 2 Apéndice 1
-potencia £1W
-FM Mínima
-Cobertura FM Mínima
-potencia >1W Cobertura Apéndice1 Apéndice 1
-potencia >1W
 2.7.2 Amplitud Modulada por Ondas Hectométricas, AM.
 Para el cálculo, se aplicará el procedimiento establecido en las Acta Finales de la Conferencia Administrativa Regional de radiodifusión por ondas hectométricas, Río de Janeiro, 1981.
 2.7.3 Amplitud Modulada por Ondas Decamétricas, OC.
