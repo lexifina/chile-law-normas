@@ -1,0 +1,3 @@
+1°- Reajustase en un 34% el valor de las prestaciones profesionales comprendidas en el Arancel del Colegio Médico de Chile, aprobado por decreto supremo N° 9, de 1974, previo descuento del anticipo de un 15% otorgado por decreto supremo N° 445, de 22 de Noviembre de 1974, de este Ministerio, porcentaje gue debe entenderse incorporado al 34% que actualmente se otorga.
+2°- El porcentaje de reajuste señalado se aplicará sobre las cantidades ya reajustadas por los decretos supremos N°s. 197, 236 y 383, de 1974, todos de este Ministerio.
+3°- Este reajuste constituye un anticipo del reajuste que corresponde al año 1975.
