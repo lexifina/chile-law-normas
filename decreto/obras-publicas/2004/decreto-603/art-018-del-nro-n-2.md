@@ -1,0 +1,3 @@
+Artículo 18º Las remuneraciones que percibirán los trabajadores afectos a este Reglamento, son aquellas que en cada caso particular se determinan en el respectivo contrato de trabajo, debiendo asimilarse a un grado de la Escala Unica de Sueldos en conformidad a lo establecido en el D.S. Nº 305, de 23 de abril de 1980, y sus modificaciones, tratándose de trabajadores con contrato indefinido.
+Para los trabajadores con contrato a plazo fijo o de faena, sus rentas serán aquellas que se pacten entre el trabajador y el Jefe del Servicio, la cual se fijará en una escala de remuneración por medio de resolución del Director General de Obras Públicas.
+En todo caso, el monto mensual de la remuneración no podrá ser inferior al ingreso mínimo mensual legal.

@@ -1,0 +1,2 @@
+Artículo 21º Gozarán de derecho a viático aquellos trabajadores que deban ausentarse del lugar habitual de sus funciones, determinadas en el respectivo contrato de trabajo. El viático se regulará en la forma establecida en el D.F.L. Nº 262, de 1977; y los D.S. Nº 393 de 1977 y Nº 115 de 1992, del Ministerio de Hacienda.
+El trabajador tendrá además derecho a que se le proporcione pasaje de ida y regreso cuando el Servicio no pueda facilitar un medio de transporte para dichos efectos.

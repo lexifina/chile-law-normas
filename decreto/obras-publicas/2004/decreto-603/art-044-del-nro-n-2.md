@@ -1,0 +1,1 @@
+Artículo 44º La Jefatura requerida deberá atender la petición o reclamo formulado, dando respuesta afirmativa o negativa, según procediere, en el plazo de diez (10) días hábiles, por escrito, siempre que la materia de la petición o reclamo sea de su competencia. En caso contrario deberá informar al peticionario o al reclamante que lo formalice ante quien corresponda.

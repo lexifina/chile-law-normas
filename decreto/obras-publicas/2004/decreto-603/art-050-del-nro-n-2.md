@@ -1,0 +1,2 @@
+Artículo 50º Para proceder a la terminación del contrato de trabajo de los trabajadores afectos a este reglamento se deberán observar las normas del D.F.L. Nº 1, de 31 de julio de 2002, del Ministerio del Trabajo y Previsión Social, que se consideran incorporadas en este reglamento.
+Conjuntamente con lo anterior se deberá estar a lo estipulado en la ley Nº 19.728, de 2001, sobre Seguro de Desempleo, en sus disposiciones transitorias, que establece el seguro de cesantía a todos los trabajadores que se regulan por el Código del Trabajo.
