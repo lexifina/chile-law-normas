@@ -1,0 +1,1 @@
+Artículo 6.o Los profesionales extranjeros o nacionalizados que no hayan revalidado su título en Chile, y que estén actualmente desempeñando el cargo de profesores especializados o como especialistas en alguna rama de la medicina, que no implique o no permita ejercicio de la medicina se considerarán incluídos en los preceptos de esta ley.
