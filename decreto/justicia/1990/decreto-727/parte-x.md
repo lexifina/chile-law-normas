@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Agencia Adventista de Desarrollo y Recursos Asistenciales", que podrá usar el nombre "ADRA-CHILE", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 10 de enero y 26 de abril de 1990, otorgadas ante los Notarios Públicos de Santiago, don Gonzalo Hurtado Morales y don Fernando Soffia Prieto, suplente del anterior, respectivamente.
