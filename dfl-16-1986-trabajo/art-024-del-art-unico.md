@@ -7,7 +7,7 @@ DFL. 33 de 1983.
 b) Del producto de los bienes
 indicados en la letra anterior.
 c) De los excedentes que originen
-las operaciones de crédito y
+las operaciones de crédito
 de martillo.
 d) De todo otro bien que pueda
 adquirir a cualquier título, y
