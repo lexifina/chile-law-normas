@@ -1,0 +1,5 @@
+1º.- Rectifícase la resolución Nº 2.529 de 2004, que modificó la resolución Nº 316 de 2004, ambas de esta Subsecretaría, en los siguientes términos:
+1.- En los Vistos, en el sentido de señalar que el memorándum del Departamento de Análisis Sectorial de fecha 7 de septiembre de 2004 es el Nº 341, y no como allí se indica.
+2.- En su numeral 1º Nº 2, en el sentido de indicar que la cuota de Anchoveta correspondiente a la Asociación Gremial de Pescadores Artesanales de San Vicente, Talcahuano, Registro de Asociaciones Gremiales Nº 18-8, corresponde a 1.324 toneladas, y no como allí se indica.
+3.- En su numeral 1º Nº 13, en el sentido de indicar que la cuota de Anchoveta correspondiente a la Asociación Gremial El Morro de Armadores Pelágicos Artesanales (Agemapar), Registro de Asociaciones Gremiales Nº 376-8, corresponde a 965 toneladas, y no como allí se indica.
+2º.- Transcríbase copia de esta resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
