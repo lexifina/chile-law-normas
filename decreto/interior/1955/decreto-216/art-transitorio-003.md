@@ -1,0 +1,1 @@
+Artículo 3.o Los Jueces de Policía Local de las Municipalidades a que se refiere el inciso 2.o del artículo 5.o de esta ley, que estaban en funciones el 3 de Octubre de 1952, no podrán ser obligados a desempeñar los cargos conjuntos en la forma, establecida en la disposición mencionada.

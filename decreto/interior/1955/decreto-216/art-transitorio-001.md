@@ -1,0 +1,1 @@
+Artículo 1.o No obstante lo dispuesto en los artículos 2.o y 12 de esta ley, se mantendrán los Jueces de Policía Local que existan en la actualidad, en comunas que tengan un presupuesto de entradas inferior a dos millones de pesos anuales.
