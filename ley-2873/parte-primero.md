@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- El personal del Ejército i de la Armada, a que se refieren los artículos 6.° i 35 de la lei número 2,614, de 23 de Febrero de 1912, gozará sólo de una gratificacion equivalente al diez por ciento del sueldo i viático que le corresponde.
