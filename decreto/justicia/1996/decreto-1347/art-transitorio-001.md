@@ -1,0 +1,14 @@
+Artículos Transitorios
+Artículo 1º.- Se elige como integrantes del Directorio provisorio de la Corporación a las siguientes personas:
+Nombre Cédula de Identidad N°-
+________________________________________________________
+________________________________________________________
+________________________________________________________
+________________________________________________________
+________________________________________________________
+________________________________________________________
+________________________________________________________
+________________________________________________________
+________________________________________________________
+________________________________________________________
+(señalar los nombres y apellidos, y cédula de identidad de los que se designen). Este Directorio permanecerá en funciones hasta la primera Asamblea Ordinaria de Socios, que deberá celebrarse dentro de los 90 días de publicado el Decreto Supremo que le concede personalidad jurídica a la Corporación.
