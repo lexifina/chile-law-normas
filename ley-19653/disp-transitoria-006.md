@@ -1,0 +1,1 @@
+Sexta. Los miembros del Consejo y el Gerente General del Banco Central de Chile en actual ejercicio de sus cargos, deberán complementar o efectuar sus declaraciones juradas, según corresponda, con una relación de las actividades profesionales y económicas en que tengan interés, dentro del plazo de 90 días contado desde la publicación de esta ley.''.
