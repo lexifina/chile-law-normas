@@ -1,0 +1,1 @@
+Art. 4°: Prohíbese la ejecución de trabajos de diversa naturaleza en los caminos que impliquen un daño a la conservación de las carpetas de los caminos públicos rurales de la comuna. La infracción ser sancionada con multas de 1/2 a 2 U.T.M.
