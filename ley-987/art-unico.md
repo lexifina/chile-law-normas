@@ -1,0 +1,1 @@
+Artículo único.- Declárase de abono al teniente-coronel retirado de Ejército, don Antonio R. González, los tres años once meses i quince dias que estuvo temporalmente separado del Ejército, desde el 24 de marzo de 1884 hasta el 9 de marzo de 1888.
