@@ -1,1 +1,1 @@
-Artículo 59.°- El Jefe que proponga las notas 1 ó 2 para calificar cualquier factor, deberá fundamentar esta propuesta y, en lo posible, hacer referencia a hechos concretos que sirvan de base a su apreciación.
+Artículo 59° El factor puntualidad, asistencia y presentación personal medirá la exactitud y regularidad con que el profesional funcionario ha cumplido su jornada y/o turnos de trabajo y la pulcritud manifestada Art. único, en su apariencia personal.

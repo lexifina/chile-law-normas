@@ -1,1 +1,1 @@
-Artículo 21.°- Los profesionales funcionarios tendrán derecho a un 10 %, 2,5 %, 2,5 % y 5 %, sucesivamente, del sueldo base del grado 5.° por las horas contratadas, en concepto de diferencia entre cada uno de los grados establecidos en el artículo 7.° de la ley.
+Artículo 21° Los profesionales funcionarios que sirvan cargos o contratos de 4 horas diarias en Servicios de Urgencia y Maternidades y deban trabajar los 7 días de la semana, tendrán un sueldo base mensual de E° 854.
