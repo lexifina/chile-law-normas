@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Jardín Infantil y Hogar Naciente", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública, de fecha 25 de abril de 1991, otorgada ante el Notario Público de Santiago (Las Condes), don Fernando Soffia Prieto, suplente de don Gonzalo Hurtado Morales.
