@@ -1,1 +1,0 @@
-Artículo 13°.- El personal que desee afiliarse al Servicio deberá autorizar por escrito el descuento de las cuotas que establece el artículo 5°, letra b) del presente Reglamento y el Consejo Administrativo fijará las normas necesarias para resguardar cabalmente los compromisos comerciales que contraiga con él o a través de él.
