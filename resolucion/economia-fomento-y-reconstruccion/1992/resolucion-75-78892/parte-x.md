@@ -1,0 +1,1 @@
+Apruébase la reforma de los estatutos de la Cooperativa Agrícola y Lechera de la Unión Limitada, en los términos que da testimonio el acta de la junta general extraordinaria de delegados, reducida a escritura pública con fecha 10 de Abril de 1992, en la Notaría de Boris Alejandro Osnovikoff Romero, Titular de la Unión.
