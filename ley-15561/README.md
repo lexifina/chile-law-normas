@@ -1,0 +1,6 @@
+# Ley 15.561: SUPLEMENTA LOS ITEM QUE INDICA DEL PRESUPUESTO CORRIENTE EN MONEDA NACIONAL PARA 1964 DEL MINISTERIO DE EDUCACION PUBLICA PARA ATENDER EL PAGO DEL REAJUSTE DEL PERSONAL DE LAS UNIVERSIDADES, DECLARA CONSTITUIDA LA UNIVERSIDAD DEL NORTE, MODIFICA LA PLANTA DE LA DIRECCION DE SERVICIOS ELECTRICOS Y DE GAS, AUMENTA LOS IMPUESTOS QUE INDICA Y MODIFICA LOS D.F.L. Y LAS LEYES QUE SEÑALA.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28206&idVersion=1964-02-04>
+- Date: 1964-02-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de febrero de 1964 (1964-02-04); publicada en el Diario Oficial el 4 de febrero de 1964, promulgada el 31 de enero de 1964)
+- Text layer: html
+- Units: 63
