@@ -1,0 +1,6 @@
+# DFL 94: TRASPASA PERSONAL DE INSTITUTO DE NORMALIZACION PREVISIONAL A LA MUNICIPALIDAD DE TOME
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4566&idVersion=1989-12-30>
+- Date: 1989-12-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de diciembre de 1989 (1989-12-30); publicada en el Diario Oficial el 30 de diciembre de 1989, promulgada el 17 de julio de 1989)
+- Text layer: html
+- Units: 1
