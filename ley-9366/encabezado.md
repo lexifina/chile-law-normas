@@ -1,0 +1,3 @@
+LIBERA DE TODO DERECHO LA INTERNACION DE LOS MATERIALES QUE INDICA, DESTINADOS A LA CONFEDERACION DEPORTIVA DE MAGALLANES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
