@@ -1,0 +1,1 @@
+Artículo 1.° Las obras de pavimentación ejecutadas en Nueva Imperial con recursos que proporcionó la ley 6,151, de 30 de Diciembre de 1937, se cobrarán al vecindario en la misma forma que las obras que se financien con fondos de pavimentación y el producto de las cuentas que según esta disposición se perciba se destinará a proseguir la pavimentación de dicha ciudad.
