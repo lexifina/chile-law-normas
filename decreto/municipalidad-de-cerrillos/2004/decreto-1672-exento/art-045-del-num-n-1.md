@@ -1,0 +1,1 @@
+Artículo 45º: En las edificaciones de condominios y edificios en que el inmueble se abre a un espacio común, el vehículo recolector deberá tener acceso a los mismos para realizar la recolección de los residuos sólidos domiciliarios. En todo caso, los contenedores deberán colocarse al paso del vehículo recolector.
