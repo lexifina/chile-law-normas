@@ -1,0 +1,1 @@
+Artículo cuarto.- Las propuestas que el Supremo Gobierno recomiende para su aceptación deberán ser aprobadas por el Congreso Nacional, de acuerdo con lo dispuesto en el artículo 10.o de la ley N.o 11.151.

@@ -1,0 +1,1 @@
+Artículo sexto.- La Empresa, de los Ferrocarriles del Estado permitirá que los trenes del Metropolitano prolonguen sus recorridos por las líneas de la Empresa, con el objeto de facilitar el acceso a la capital de las poblaciones vecinas.
