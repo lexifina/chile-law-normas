@@ -1,0 +1,5 @@
+DELEGA FACULTADES QUE INDICA Y AUTORIZA DELEGACION DE FUNCIONES QUE SEÑALA
+(Resolución)
+Núm. 227.- Santiago, 2 de mayo de 2000.- Vistos: Lo dispuesto en los artículos 5 y 43 de la ley 18.575, de Bases Generales de la Administración del Estado, la letra a), del artículo 55, de la ley 18.834, sobre Estatuto Administrativo; el DFL de Hacienda 1, de 1994, Orgánico del Servicio de Tesorerías, la resolución de Tesorerías 1.287, de 1998, de Organización Interna del Servicio y 220, de 1997, sobre delegación de funciones, los artículos 2º Nº 3 y 3º Nº 20, de la resolución 520, de 1996, de la Contraloría General de la República, sobre texto refundido de las normas sobre exención del trámite de toma de razón, y
+Considerando: La necesidad de entregar a las Tesorerías Regionales y Provinciales una mayor autonomía de gestión, confiar atribuciones menores del Jefe de Servicio en las jefaturas de departamentos y propender a una más efectiva descentralización de funciones del Servicio en materia de administración de recursos humanos y materiales, dicto la siguiente:
+R e s o l u c i ó n:
