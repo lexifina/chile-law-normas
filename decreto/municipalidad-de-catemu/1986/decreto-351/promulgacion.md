@@ -1,0 +1,1 @@
+Anótese, comuníquese a la Intendencia Regional V Región, Gobernación Provincial, Publíquese, Transcríbase a los Departamentos Municipales y Archívese.- Carlos Gazmuri Solo de Zaldívar, Alcalde.- Carlos Cordero Calderón, Secretario Municipal y Alcaldía.
