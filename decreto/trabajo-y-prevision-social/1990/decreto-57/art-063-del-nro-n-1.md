@@ -1,0 +1,2 @@
+Artículo 63.- El Fondo de Pensiones es un patrimonio independiente y distinto del patrimonio de la Sociedad Administradora. La Administradora no tiene derecho de dominio sobre el Fondo de Pensiones ni sobre los bienes que lo componen.
+El Fondo está formado por las cotizaciones de los afiliados, los depósitos, los aportes adicionales, la contribución, los Bonos de Reconocimiento y sus complementos que se hubieren hecho efectivos, sus inversiones y las rentabilidades de éstas, deducidas las comisiones de la Administradora.

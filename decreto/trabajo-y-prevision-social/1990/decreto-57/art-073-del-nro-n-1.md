@@ -1,0 +1,1 @@
+Artículo 73.- Las pensiones de sobrevivencia se devengarán desde la fecha de fallecimiento del afiliado, las pensiones transitorias de invalidez desde la fecha que señale el dictamen respectivo, y las pensiones definitivas de invalidez a contar de la fecha en que ejecutoriado el segundo dictamen, en su caso.

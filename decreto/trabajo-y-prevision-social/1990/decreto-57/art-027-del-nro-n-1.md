@@ -1,0 +1,1 @@
+Artículo 27.- Al término de cada exposición o relación del caso a estudiar, el Presidente abrirá debate. En situaciones especiales, de las que se dejará constancia en actas, el Presidente podrá poner término al debate y posponer la decisión hasta una próxima reunión.

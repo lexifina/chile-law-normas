@@ -1,0 +1,1 @@
+Artículo 95.- Las personas que opten por el sistema establecido en la Ley y que tengan cotizaciones en alguna Institución de Previsión, tendrán derecho a Bono de Reconocimiento y a su complemento en conformidad a lo dispuesto en los artículos 4° transitorio y siguientes de la Ley.

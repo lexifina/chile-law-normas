@@ -1,0 +1,2 @@
+Artículo 57.- Las Administradoras no podrán formarse con un capital inferior a cinco mil Unidades de Fomento, el que deberá encontrarse suscrito y pagado en dinero efectivo al otorgarse la escritura social. El valor de la Unidad de Fomento será el vigente a la fecha de otorgamiento de la escritura pública de formación de la sociedad.
+Si en el contrato de sociedad se pactare un capital superior al mínimo establecido, el exceso deberá enterarse en dinero efectivo a la sociedad, dentro de dos años contados desde la resolución que autorice la existencia y apruebe sus estatutos.

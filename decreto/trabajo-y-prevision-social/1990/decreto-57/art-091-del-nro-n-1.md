@@ -1,0 +1,1 @@
+Artículo 91.- Las cotizaciones que el afiliado inválido parcial efectuare con posterioridad a la fecha de declaración de la invalidez, incrementará el saldo retenido señalado en el artículo 65 bis de la Ley, el que se destinará a los fines establecidos en dicho artículo.

@@ -1,0 +1,2 @@
+Artículo 32.- La Comisión deberá mantener un archivo que contenga copia de los dictámenes acordados y suscritos por sus miembros. Mensualmente se enviará copia de todos los dictámenes a la Superintendencia.
+Igualmente la Comisión o las Administradoras, según sea el caso, deberán mantener un archivo de los expedientes de los casos estudiados, completados con los exámenes e informes realizados, a lo menos durante cinco años contados desde que quede ejecutoriado el correspondiente segundo dictamen de invalidez.

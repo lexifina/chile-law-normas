@@ -1,0 +1,1 @@
+Artículo 46.- Los peritajes médicos, informes psicológicos, psicopedagógicos y kinesiológicos solicitados por las Comisiones Médicas, no contemplados en la Ley N° 18.469, para los efectos de lo dispuesto en el inciso cuarto, sexto y séptimo del artículo 11 de la Ley, tendrán un valor equivalente a tres consultas médicas.

@@ -1,0 +1,1 @@
+Artículo 34.- Serán funciones del Secretario Médico firmar todos los dictámenes y acuerdos de la Comisión, levantar el Acta de cada sesión y dejar constancia escrita en las fichas clínicas de los casos tratados y de las resoluciones o acuerdos adoptados por ella.
