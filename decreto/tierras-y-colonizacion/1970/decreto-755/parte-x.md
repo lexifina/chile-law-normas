@@ -1,0 +1,2 @@
+Reemplázase el inciso 2º del artículo 1º del decreto reglamentario Nº 365, de 9 de Abril de 1969, por el siguiente:
+"Se entenderá por tierras fiscales disponibles aquellas que lo eran al momento de la promulgación de la ley Nº 16.813 y las que con posterioridad recupere el Fisco por resolución de los contratos de compraventa, caducidad o vencimiento de los contratos de arrendamiento o por cualquier otra causa".
