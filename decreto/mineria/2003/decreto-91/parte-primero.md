@@ -1,0 +1,1 @@
+Artículo primero: Acéptase a contar del 1º de octubre de 2003, la renuncia presentada por el Sr. Alejandro Vio Grossi al cargo de Secretario Ejecutivo de la Sección Chilena de la Comisión Administradora del Tratado de Integración y Complementación Minera entre las Repúblicas de Chile y Argentina.
