@@ -1,0 +1,2 @@
+Artículo tercero: Apruébanse las modificaciones introducidas en los Artículos 1º, 3º, 45º, 46º y 50º de los Estatutos de la Junta de Vecinos, "Villa Chacabuco", (ex - Villa Colina), Unidad Vecinal Nº 16 (ex - 13), Comuna de Colina, aprobado por Decreto Supremo de Interior Nº 346 de 1971, Diario Oficial Nº 27912 de 1971, Exp. 3039/71, Región Metropolitana.
+Inscríbase en los registros correspondientes.
