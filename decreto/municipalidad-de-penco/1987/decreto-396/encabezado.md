@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES
+Penco, 23 de diciembre de 1987.- La alcaldía municipal con esta fecha decreta lo que sigue:
+Núm. 396.- Vistos: el Decreto Alcaldicio Nº 099 de 20.04.82 publicado en el Diario Oficial de 11.05.82, que sancionó la Ordenanza Local sobre Derechos Municipales por servicios, concesiones y permisos; el Decreto Alcaldicio Nº 207/82 publicado en el Diario Oficial de 07.09.82; el Decreto Alcaldicio Nº 315/83 publicado en el Diario Oficial de 30.11.83; el Decreto Alcaldicio Nº 178/84, publicado en el Diario Oficial de 23.07.84; la necesidad de introducir nuevas modificaciones a la Ordenanza Local sobre Derechos Municipales; los Artículos 41, 42 y 43 del DL Nº 3.063/79 sobre Ley de Rentas Municipales; y, conforme a las facultades que me confiere el Decreto Ley Nº 1.289/75 sobre Ley Orgánica de Municipios y de Administración Comunal,
+Decreto:
