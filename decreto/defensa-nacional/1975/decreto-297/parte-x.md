@@ -1,0 +1,3 @@
+1.- La Secretaría Ejecutiva Nacional de Detenidos pasará a depender directamente del Ministerio del Interior, dejando de pertenecer al Ministerio de Defensa Nacional.
+2.- Las Instituciones de la Defensa Nacional adoptarán las medidas que correspondan, a fin de que el personal de su dependencia que se encuentra prestando servicios en SENDET, siga desempeñando sus funciones en dicho organismo, para lo cual deberán ser destinados en Comisión de Servicio al Ministerio del Interior.
+3.- A pesar del cambio de dependencia de la Secretaría Ejecutiva Nacional de Detenidos, se continuará manteniendo una estrecha coordinación entre ambos Ministerios, para los efectos del mantenimiento del personal de vigilancia i de los diferentes lugares de detención.
