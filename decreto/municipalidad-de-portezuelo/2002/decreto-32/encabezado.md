@@ -1,0 +1,4 @@
+DICTA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS, SERVICIOS Y PROHIBICIONES
+Núm. 32.- Portezuelo, 8 de enero de 2002.- Vistos: Lo dispuesto en el decreto ley Nº 3.063, de 1979, Ley de Rentas Municipales, texto refundido y sistematizado; las facultades que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades, texto refundido en el DFL Nº 2/19.602 de fecha 11/01/2000.
+Considerando: decreto alcaldicio Nº 49 del 9 de febrero de 1994, que dicta la Ordenanza Local sobre Derechos Municipales, por concesiones, permisos y servicios; certificado emitido por el Secretario Municipal que da cuenta del acuerdo del Concejo Comunal adoptado en Sesión Extraordinaria Nº 11 de fecha 7 enero de 2002, que aprueba la Ordenanza Local sobre Derechos Municipales por concesiones, permisos, servicios y prohibiciones.
+D e c r e t o :
