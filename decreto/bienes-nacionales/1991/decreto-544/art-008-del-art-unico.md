@@ -1,0 +1,10 @@
+Artículo 8°: Entre otras materias, a la Secretaría Técnica y Administrativa le corresponderán las siguientes funciones:
+a) Proponer al Comité de Ministros la conformación de Sub-Comisiones Ambientales sectoriales por Ministerios, las medidas de coordinación de tales Sub-Comisiones y evaluar sus resultados, materias todas que serán analizadas en el Comité Operativo con fines de información, consulta y generación de acuerdos interministeriales.
+b) Proponer al Comité de Ministros la legislación o resoluciones administrativas que se consideren necesarias en materia ambiental. Los acuerdos de la Comisión, tomados a nivel de dicho Comité se presentarán al Presidente de la República, previo informe del o de los Ministerios afectados por la legislación o medidas administrativas propuestas.
+c) Preparar programas de educación y difusión ambiental los que deberán ser propuestos para la consideración del comité de Ministros vinculados a los temas objeto de la propuesta.
+Del mismo modo, deberá informar sobre los resultados de tales programas.
+d) Preparar proyectos de inversión y programas de acción ambientales para su consideración por el Comité de Ministros de la Comisión, previo informe de los Ministerios que tengan competencia específica en las materias a que se refieren tales proyectos y programas.
+e) Proponer al Ministerio del Interior, previo acuerdo del Comité de Ministros, programas de actividades de las Comisiones Territoriales del Medio Ambiente.
+f) Asesorar al Presidente de la Comisión en lo relativo a las materias vinculadas con el apoyo internacional a proyectos ambientales.
+g) Establecer la vinculación técnica con los organismos internacionales dedicados al tema ambiental.
+h) Mantener la coordinación permanente de la Comisión con las Comisiones Territoriales del Medio Ambiente y con las Sub-Comisiones Ambientales de los Ministerios, y transmitirles los acuerdos del Comité de Ministros e informar a éste sobre sus actividades, planes y programas y sobre su evaluación.
