@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Leones San Felipe El Real" con domicilio en la provincia de San Felipe, Quinta Región de Valparaíso.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 21 de noviembre de 1986 y 15 de julio de 1988, otorgadas ante el Notario Público de San Felipe don Jaime Polloni Contardo.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
