@@ -17,6 +17,8 @@ TITULO VI Del plan de medidas de mitigación, reparación y compensación, del p
 Párrafo 1º Del Plan de Medidas de Mitigación, Reparación y Compensación
 Párrafo 2º Del Plan de Seguimiento Ambiental y de la Fiscalización
 TITULO VII De los permisos ambientales sectoriales
+De los permisos ambientales sectoriales Párrafo 1º
+Párrafo 2º De los requisitos y contenidos técnicos y formales de los permisos ambientales sectoriales
 TITULO VIII Del contrato de seguro por daño ambiental y de la autorización provisoria
 Párrafo 1º Del contenido y requisitos del seguro por riesgo por daño ambiental
 Párrafo 2º De la autorización provisoria
