@@ -1,0 +1,1 @@
+Artículo 3º. Todas las materias relativas al desarrollo urbano que no se encuentren reguladas en la presente Modificación, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones, de la Ordenanza General de la Ley General de Urbanismo y Construcciones y demás disposiciones reglamentarias vigentes sobre la materia.
