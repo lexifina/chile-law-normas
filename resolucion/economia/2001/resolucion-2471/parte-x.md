@@ -1,1 +1,0 @@
-Por resolución Nº 2.471, de 6 de diciembre de 2001, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 95106035, presentada por CARLOS LEONARDO POBLETE BARROS, para un centro de cultivo en Canal San Pedro, Isla San Pedro, X Región.
