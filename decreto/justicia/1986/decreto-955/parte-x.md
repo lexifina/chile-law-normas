@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Comunitaria José Miguel Carrera", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales, se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de noviembre de 1985 y 25 de junio de 1986, otorgadas ante los Notarios Públicos de Santiago, don Mario Baros González y don Juan Ricardo San Martín Urrejola, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley Nº 349, de 1974, y sus modificaciones:
