@@ -1,1 +1,0 @@
-Por resolución Nº 1.648, de 3 de agosto de 2001, de esta Subsecretaría, modifícase en su numeral 1º, la resolución Nº 1.548 del 2001, de esta Subsecretaría que autorizó a DOARCO CHILE S.A., para iniciar actividades pesqueras de transformación, en el sentido de reemplazar el nombre de "Doarco Chile S.A." por "Doarko Chile S.A.", para todos sus efectos legales.
