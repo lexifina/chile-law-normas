@@ -1,0 +1,2 @@
+Por Decreto Supremo exento de Educación Nº 233 de 18 de febrero de 1997, se ha modificado y complementado el Decreto Supremo exento de Educación Nº 46 de 1995 que aprobó plan especial de estudio para el Colegio "Hrvatska Skola", de Antofagasta, II Región para la Educación Básica y Media Humanístico-Científica.
+Además, se aprueba Programa de Estudio para Educación Básica y Media de la asignatura de Informática.
