@@ -1,0 +1,1 @@
+1.- Apruébase el adelanto de la vigencia del Reavalúo de los Bienes Raíces No Agrícolas de la Comuna de Contulmo, a partir del Segundo Semestre de 1997, de conformidad a lo dispuesto en el art. 2º de la Ley 19.380.
