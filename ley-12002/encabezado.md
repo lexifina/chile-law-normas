@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE COLLIPULLI PARA CONTRATAR DIRECTAMENTE CON EL BANCO DEL ESTADO DE CHILE EL PRESTAMO QUE INDICA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
