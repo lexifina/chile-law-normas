@@ -1,0 +1,2 @@
+Acordada en Stgo., a 7 de Junio de 1973 por la unanimidad de los miembros de la Comisión, señores: Sergio May Colvin, David Frías Donoso y Joaquín Díaz Quiroga, en representación de la organización de empleadores del sector privado; René Mora A., José Concha M., en representación de los trabajadores, y Pedro Moroni Bocca, Luis Díaz Buzeta y Duhamel Aravena Astudillo, en representación del Gobierno.
+Comuníquese, publíquese y archívese.- Lucy Montriou Munita, Secretaria.
