@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la fundación denominada "25 de Enero", con domicilio en la provincia de Iquique, Primera Región de Tarapac .
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 24 de enero de 1987 y 02 de enero de 1988, otorgadas ante los Notarios Públicos de Iquique, don José Tom s Agurto Chamorro y don Néstor Araya Blazina, respectivamente.
+3.- La fundación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
