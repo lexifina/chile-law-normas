@@ -1,0 +1,1 @@
+Artículo tercero.- Las modificaciones señaladas no varían los aspectos básicos de diseño establecidos para el proyecto original, como tampoco varía el monto de la inversión, ni el cronograma de trabajo definido en los decretos supremos Nº 95 y 454 de 1998, del Ministerio de Economía, Fomento y Reconstrucción.
