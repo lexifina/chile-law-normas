@@ -1,0 +1,1 @@
+1. Confiérese el Patrocinio del Gobierno y declárase oficial la Trigésima Segunda Reunión Ordinaria de la Asamblea General de la Asociación Latinoamericana de Instituciones Financieras para el Desarrollo (ALIDE XXXII), que se llevará a efecto en Santiago de Chile los días 16 y 17 de mayo de 2002.
