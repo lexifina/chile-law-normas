@@ -1,0 +1,1 @@
+Artículo 5°.- Mientras no se efectúen los escasillamientos que dispone el artículo 2° transitorio de esta ley, continuarán en vigor las plantas de personal actualmente vigentes, y las materias a que se refiere el artículo 1° de la presente ley continuarán regidas por las normas legales que actualmente las regulan.".
