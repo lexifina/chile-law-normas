@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de la Comuna de La Granja", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de abril de 2002 y 19 de agosto de 2004, ambas otorgadas en la Notaría Pública de San Miguel, de don Pablo Alberto González Caamaño.
