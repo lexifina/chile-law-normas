@@ -1,0 +1,1 @@
+Modifícase el Artículo 12 N° 6 de la Ordenanza Local de Derechos Municipales por Servicios, Concesiones y Permisos de la Municipalidad de Rancagua aprobado por el Decreto Exento N° 890, de 17 de Diciembre de 1985, en el sentido de que el suministro de agua potable para los sectores rurales de la comuna (constituye sólo un aporte) es de $ 10,00 por tambor de 200 litros c/u.
