@@ -1,0 +1,10 @@
+DENOMINA CALLE PINTOR ROBERTO MATTA A ANTIGUA CALLE NUEVA DE LA VILLA
+BARRIO ALTO
+Macul, 26 de septiembre de 2003.- La Alcaldía de Macul decretó
+hoy lo siguiente:
+Secc. 1ª Núm. 1.424.- Vistos:
+1) El oficio ordinario Nº 1.433 de fecha 16.09.2003 de la Dirección de Obras Municipales por medio del cual se remite proposición de decreto que asigna nombre a la Calle Nueva de la Villa Barrio Alto.
+2) El acuerdo Nº361/2003 adoptado por el Concejo Municipal de Macul en su sesión Nº 79 (extraordinaria), de fecha 02.09.2003 mediante el cual aprobó el cambio de nombre de la calle de la villa.
+3) La opinión favorable del Consejo Económico y Social, Cesco de fecha 15.04.2003 y 09.07.2003; y,
+Considerando: Las facultades que me confiere la ley Nº 18.695 Orgánica Constitucional de Municipalidades del año 1988 y sus modificaciones.
+D e c r e t o:
