@@ -1,0 +1,2 @@
+Artículo 5º. A petición de parte o de oficio, y con el objeto de fijar o modificar las normas técnicas establecidas por este Reglamento, la Entidad Acreditadora podrá iniciar el procedimiento para la elaboración y fijación de normas técnicas.
+De ser necesario, se podrá fijar conjuntos alternativos de normas técnicas para la prestación del servicio con el objeto de permitir el uso de diversas tecnologías y medios electrónicos, en conformidad a la Ley y el presente Reglamento.
