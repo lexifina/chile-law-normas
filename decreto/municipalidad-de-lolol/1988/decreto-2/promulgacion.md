@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Regional, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones Municipales, comuníquese y archivese.- Luis Fernando Rojas Cerda, Alcalde. - Claudio Zuloaga Gómez, Secretario Municipal.
