@@ -1,0 +1,2 @@
+Modifícase el Decreto Supremo No. 67 de fecha 23 de abril de 1980 del Ministerio de Defensa Nacional, Subsecretaría de Guerra, que aprobó el Reglamento de Créditos de la Caja de Previsión de la Defensa Nacional, como se indica.
+Sustitúyase en el artículo transitorio agregado por el Decreto Supremo (G) No. 26 de 23 de febrero de 1983, modificado por las disposiciones legales señaladas en la letra e) del Vistos la expresión "31 de diciembre de 1987", por "31 de diciembre de 1988".
