@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a doña Berta Huet viuda de Mackenney y a doña Berta Mackenney Huet, una pensión ascendente a la cantidad de setenta y cinco escudos mensuales para cada una, con derecho de acrecer entre ellas, y sin perjuicio de la de montepío que perciben.
+El gasto que demande el cumplimiento de la presente ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
