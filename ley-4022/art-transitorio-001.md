@@ -1,1 +1,0 @@
-Artículo 1.o transitorio.- Para computar las pensiones de retiro o de montepío de los que sirvieron como aspirantes de la Armada, se tomará como base el sueldo que fijan las leyes vijentes al grado de guardiamarina de segunda clase.
