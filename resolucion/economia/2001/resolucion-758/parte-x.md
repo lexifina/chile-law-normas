@@ -1,0 +1,1 @@
+Por resolución Nº 758, de 20 de abril de 2001, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 99103238, presentada por INVERTEC PESQUERA MAR DE CHILOE S.A., para instalar y operar el centro de cultivo ubicado al Este de Punta Chulín, Isla Chulín, Comuna Chaitén, Provincia de Palena, X Región.
