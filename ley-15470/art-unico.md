@@ -1,0 +1,1 @@
+"Artículo único. Corresponderá a la Braden Copper Co. resolver respecto a la nivelación de las pensiones que paga a las madres y viudas de los mineros que perdieron la vida en la catástrofe ocurrida en Sewell el 19 de junio de 1945".
