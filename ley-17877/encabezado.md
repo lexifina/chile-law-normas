@@ -1,0 +1,3 @@
+FIJA ESCALA DE SUELDOS Y PLANTA UNICA DEL PERSONAL SUBALTERNO DEL PODER JUDICIAL
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente:
+PROYECTO DE LEY:

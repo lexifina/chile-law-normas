@@ -1,0 +1,1 @@
+Artículo 5.- El Tesorero General de la República traspasará a Rentas Generales de la Nación, durante cada uno de los años 1972 y 1973, la suma de E° 7.800.000 y E° 7.000.000, respectivamente, de la Cuenta de Depósito F-10 "Editorial Jurídica de Chile".".
