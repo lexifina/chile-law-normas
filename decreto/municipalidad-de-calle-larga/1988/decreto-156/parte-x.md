@@ -1,0 +1,25 @@
+1.- Agréguese a la Ordenanza Local sobre Derechos Municipales, lo siguiente:
+1.1.- Al final del artículo 5°:
+17.- Certificado de Empadronamiento REMUCAR
+(incluye placa y certificado) 0,20 UTM
+18.- Duplicado Certificado de Empadronamiento 0,05 UTM
+19.- Certificado de Modificación en el Registro 0,10 UTM
+20.- Placa Provisoria (incluye costo Duplicado Placa) 0,20 UTM
+1.2- Al final del artículo 14°:
+12.- Estadio Municipal Adultos Niños
+a) Cancha de Fútbol. Valor por hora
+1) Org. Comunit. de la Comuna 0,135 UTM Exentos
+2) Establ. Educ. de la Comuna EXENTOS
+3) Establ. Educ. de otras Comunas 0,135 UTM 0,067 UTM
+4) Particulares, Empresas e Inst.
+de otras Comunas 0,027 UTM 0,135 UTM
+b) Multicancha, valor por hora 0,027 UTM 0,013 UTM
+c) Pista Atlética, valor por hora 0,027 UTM 0,013 UTM
+d) Piscina
+1) Público en general
+a.- Martes a Viernes 0,034 UTM 0,02 UTM
+b.- Sábados, Domingos y fest. 0,05 UTM 0,034 UTM
+2) Socios de Org. Comun. de la Comuna
+a.- Martes a Viernes 0,01 UTM 0,011 UTM
+b.- Sábados, Domingos y fest. 0,02 UTM 0,013 UTM
+2.- El presente Decreto se entenderá incorporado a la Ordenanza que modifica para todos los efectos legales y entrará en vigencia una vez publicado en el Diario Oficial.
