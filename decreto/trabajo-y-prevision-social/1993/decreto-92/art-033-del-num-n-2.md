@@ -1,1 +1,0 @@
-Artículo 33°: La Comisión Administrativa del Bienestar fijará el porcentaje que podrá destinarse a las actividades señaladas en el Artículo 32°, el cual no podrá exceder del 10% del presupuesto total del Servicio.

@@ -1,1 +1,0 @@
-Artículo 36°: Para solicitar los beneficios establecidos en el presente Reglamento, los afiliados deberán presentar los certificados y antecedentes necesarios que para cada caso establezca la Comisión.
