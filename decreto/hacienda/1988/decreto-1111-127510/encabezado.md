@@ -1,1 +1,7 @@
-(sin texto)
+REAJUSTA EN UN 4,6% LAS TASAS FIJAS DE IMPUESTOS
+CONTENIDAS EN EL DECRETO LEY No. 3.475, DE 1980
+Núm. 1.111.- Santiago, 06 de Diciembre de 1988.- Vistos: Lo dispuesto en los artículos 30° y 31° del decreto ley No. 3.475, de 04.09.80, sobre Impuesto de Timbres y Estampilla
+Considerando:
+1.- Que el inciso 1° del artículo 30°, del decreto ley No. 3.475, de 1980, faculta para que mediante la dictación de un decreto supremo se reajusten semestralmente las tasas fijas establecidas en dicho decreto ley, en hasta un 100% de la variación que experimente el Indice de Precios al Consumidor entre el 01 de noviembre y el 30 de abril y entre el 01 de mayo y el 31 de octubre, con vigencia a contar del 01 de julio y el 01 de enero del año que corresponda, respectivamente.
+2.- Que en el período comprendido entre el 01 de mayo y el 31 de octubre de 1988, el Indice de Precios al Consumidor llevado por el Instituto Nacional de Estadísticas registra un aumento de 4,6%.
+Decreto:
