@@ -1,0 +1,5 @@
+JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada, Miembro de la Junta de Gobierno.- CESAR MENDOZA DURAN, General Director de Carabineros, Miembro de la Junta de Gobierno.- CESAR RAUL BENAVIDES ESCOBAR, Teniente General de Ejército, Miembro de la Junta de Gobierno.- JAVIER LOPETEGUI TORRES, General de Aviación, Comandante en Jefe de la Fuerza Aérea y Miembro de la Junta de Gobierno subrogante.
+Por cuanto he tenido a bien aprobar la presente ley, la sanciono y la firmo en señal de promulgación. Llévese a afecto como Ley de la República.
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e Insértese en la Recopilación Oficial de dicha Contraloría.
+Santiago, veintiocho de Octubre de mil novecientos ochenta y uno.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Carlos Forestier Haensgen, Teniente General, Ministro de Defensa Nacional.
+Lo que transcribo para su conocimiento.- Mario Messen García, Coronel de Ejército, Subsecretario de Investigaciones.
