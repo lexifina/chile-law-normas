@@ -1,0 +1,4 @@
+LEY NUM. 16.580
+AUTORIZA A LA CORPORACION DE LA VIVIENDA PARA ENTREGAR A TITULO GRATUITO LOS SITIOS DE LA VILLA DE TIJERAL DE ANGOL
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
