@@ -1,0 +1,3 @@
+Artículo 18º.- Carabineros de Chile y los Inspectores Municipales que sorprendan en infracciones a esta Ordenanza, deberán denunciarlas al Juzgado de Policía Local que corresponda, de acuerdo al procedimiento ordinario de Título I de la ley 18.287, que establece procedimiento ante los Juzgados de Policía Local.
+En uso de la acción pública, cualquier persona que detecte una infracción de las señaladas en esta Ordenanza, la pondrán en conocimiento de Inspectores Municipales o Carabineros de Chile, quienes al comprobar su existencia, seguirán el procedimiento de rigor.
+En caso necesario y para el buen desempeño de su función de vigilancia, los Inspectores Municipales podrán solicitar el auxilio de la fuerza publica.

@@ -1,0 +1,1 @@
+Artículo 10º.- El conductor deberá pagar el valor determinado en la Tarjeta de Control respectiva a la persona encargada de su cobro, al momento de retirar su vehículo desde el lugar en que lo tenga aparcado, o bien, antes que el sistema de control señale infracción.

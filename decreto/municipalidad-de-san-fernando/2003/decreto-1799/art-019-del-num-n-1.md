@@ -1,0 +1,1 @@
+Artículo 19º.- Las denuncias formuladas por las autoridades señaladas en el artículo anterior, serán sancionadas por el Juzgado de Policía Local con multa de hasta 5 (cinco) Unidades Tributarias Mensuales (UTM).
