@@ -1,0 +1,4 @@
+1.- Renuévase a la Sociedad Radioemisoras Nuevo Mundo Limitada, la concesión de Radiodifusión Sonora en Amplitud Modulada por Ondas Medias, que le fuera otorgada por Decreto Supremo No. 1.103, de 22 de Mayo de 1962, del Ministerio del Interior y modificada por Decreto No. 206, de 29 de Noviembre de 1988, del Ministerio de Transportes y Telecomunicaciones.
+2.- El período de la presente renovación de concesión es de 20 años, contados desde el 29 de Mayo de 1992.
+3.- La renovación de concesión se otorga sin perjuicio del derecho de terceros, legalmente adquirido y en conformidad con lo dispuesto en la Ley General de Telecomunicaciones y con sujeción a las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
+4.- Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones de la Ley General de Telecomunicaciones, de sus Reglamentos y sus modificaciones, en lo que le sean aplicables.
