@@ -1,0 +1,1 @@
+Por decreto No. 289, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica E-468, de Nancagua, aprobado por decreto No. 5.464, de Educación, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
