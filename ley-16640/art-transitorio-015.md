@@ -1,1 +1,0 @@
-Artículo 15°.- Los miembros del Comité Ejecutivo Agrícola de la Corporación de Fomento de la Producción que tengan mandato vigente expirarán en sus funciones tan pronto como el Presidente de la República designe los nuevos miembros que corresponden de acuerdo a lo establecido en la presente ley.
