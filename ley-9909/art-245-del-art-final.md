@@ -1,0 +1,1 @@
+Artículo 245. Los derechos de aprovechamiento de aguas que no estén sujetos al régimen de la propiedad inscrita se transferirán y se transmitirán conjuntamente con el predio de que forma parte, y la tradición de esos mismos derechos cuando se haga separadamente del predio se efectuará por escritura pública.

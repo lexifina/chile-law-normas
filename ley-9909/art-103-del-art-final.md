@@ -1,0 +1,1 @@
+Artículo 103. El asociado que se considere perjudicado en la construcción o reparación de su dispositivo podrá reclamar al Directorio para que, con citación de los demás interesados, resuelva la cuestión en la forma dispuesta por los artículos 138 y siguientes.

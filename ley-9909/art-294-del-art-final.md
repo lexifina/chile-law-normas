@@ -1,0 +1,1 @@
+Artículo 294. No obstante lo dispuesto en el artículo anterior, los juicios ejecutivos y los relativos a acciones posesorias sobre aguas, se regirán por las disposiciones del Código de Procedimiento Civil.
