@@ -1,0 +1,4 @@
+Ley núm. 10,633
+AUMENTA EN LA SUMA QUE INDICA LAS PENSIONES DE QUE ACTUALMENTE DISFRUTAN DOÑA ROSA SILVA VALDENEGRO Y DOÑA SARA JIMENEZ CALDERON
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
