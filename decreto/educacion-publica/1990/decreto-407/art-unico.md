@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar de la fecha del presente Decreto la renuncia voluntaria presentada por don Gonzalo Rojas Sánchez, como representante del Presidente de la República ante la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación.
