@@ -1,0 +1,2 @@
+Modifícase la resolución Nº 224, de este Ministerio, de 1999, en el sentido de agregar el siguiente inciso segundo resolutivo:
+''Tratándose de viviendas básicas emplazadas en la comuna de Los Angeles de la VIII Región del Bío Bío (Programa Serviu), el monto máximo del Subsidio Habitacional, a que se refiere la letra b) del artículo 21 del D.S. Nº 62 (V. y U.), de 1984, ascenderá hasta el equivalente a 163 Unidades de Fomento (U.F.), siendo la diferencia en que se incluye el ahorro y el crédito hipotecario, de cargo del beneficiario.''.
