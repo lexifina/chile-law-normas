@@ -1,0 +1,3 @@
+PARA LOS EFECTOS QUE INDICA, AUTORIZA A THE BETHELEHEM CHILE IRON MINES COMPANY PARA QUE AMORTICE TOTALMENTE LA INVERSION QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
