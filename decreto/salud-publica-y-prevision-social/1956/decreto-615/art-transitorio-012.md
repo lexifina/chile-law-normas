@@ -1,0 +1,1 @@
+Artículo 12° Los asegurados que rescataron la pensión de vejez de la ley 4.054 y que hubieren cumplido o cumplieren sesenta y cinco años de edad o se encontraren inválidos tendrán derecho a una pensión de un mil pesos mensuales.
