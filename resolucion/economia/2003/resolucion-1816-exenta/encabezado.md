@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 1.750 EXENTA, DE 2003
+Núm. 1.816 exenta.- Valparaíso, 8 de agosto de 2003.- Visto: Lo informado por el Departamento de Coordinación Pesquera de esta Subsecretaría de Pesca en memorándum Nº 692 de fecha 8 de agosto de 2003; lo dispuesto en el D.F.L. N° 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 1.750 de 2003, de esta Subsecretaría de Pesca; la Carta del Sindicato de Trabajadores Independientes Pescadores Artesanales de Caleta Diego Portales de Valparaíso de fecha 6 de agosto de 2003,
+R e s u e l v o:
