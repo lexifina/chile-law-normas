@@ -1,0 +1,1 @@
+Artículo primero.- Modifícase el artículo 1° del decreto ley N° 249, de 5 de Enero de 1974, incorporando a contar del 1° de Enero de 1974, a la Fiscalía para la Defensa de la Libre Competencia creada por el decreto ley N° 211, de 22 de Diciembre de 1973.
