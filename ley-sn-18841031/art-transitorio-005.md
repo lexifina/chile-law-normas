@@ -1,0 +1,1 @@
+Art. 5.a Las disposiciones de la lei de 9 de enero de 1884 se aplicarán en las elecciones de la provincia de Tarapacá i territorio de Antofagasta, en todo aquello que no esté espresamente modificado por la presente lei".
