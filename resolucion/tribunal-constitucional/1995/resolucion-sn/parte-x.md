@@ -1,0 +1,2 @@
+1°. Rectifícase la sentencia de fecha 11 de abril de 1995, dictada por este Tribunal, en el sentido que la mención al "Decreto Supremo Promulgatorio de la Ley N° 19.369, de 23 de enero del año en curso", debe entenderse hecha al Decreto Supremo Promulgatorio de la Ley N° 19.369, de 20 de enero del año en curso.
+2°. La presente rectificación debe considerarse como parte integrante de la misma sentencia.
