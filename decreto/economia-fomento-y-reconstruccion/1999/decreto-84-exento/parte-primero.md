@@ -1,0 +1,3 @@
+Artículo primero.- Derógase el decreto de Economía Nº 319, de 1991, mediante el cual se autorizó la circulación en días sábado, domingo y festivos del vehículo: Camioneta marca Chevrolet, modelo Luv 2.3, año 1991, Nº motor 944373, Placa Unica DL.4285-0, de propiedad de la Comisión Nacional de Riego, por las razones indicadas en la parte considerativa del presente decreto.
+Las autorizaciones concedidas para circular, en el decreto antes citado, para los vehículos: Station Wagon - Peugeot -
+año 1991 - placa única DK.3403-0, y Jeep Trooper - Chevrolet - año 1991 - placa única DK.4596-2, se eliminaron mediante decretos Ex. de Economía Nºs. 219, de 1996 y 231, de 1998, respectivamente.
