@@ -1,0 +1,8 @@
+MODIFICA RESOLUCION Nº 1.750, DE 2003
+Núm. 2.876 exenta.- Valparaíso, 14 de noviembre de 2003.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en memorándum técnico (R. Pesq.) Nº 90 de fecha 23 de octubre de 2003; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822 y Nº 19.849; los decretos exentos Nº 1105 de 2002, Nº 154, Nº 241 y Nº 277, Nº 406, Nº 463, Nº 511, Nº 742 todos de 2003; las resoluciones Nº 1.750 y Nº 1.816, ambas de 2003, de esta Subsecretaría de Pesca.
+Considerando:
+Que mediante decreto exento Nº 742 de 2003, se incorporó al Sindicato de Trabajadores Independientes del Mar y Acuicultores de la Pesca Artesanal de la Caleta Dichato, al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, vigente en el Area Norte de la VIII Región.
+Que conforme lo dispuesto en el artículo 2º del mencionado decreto, la distribución de la fracción artesanal asignada a dicha área, deberá modificarse considerando la incorporación de la organización de pescadores artesanales antes señalada.
+Que el Departamento de Pesquerías de esta Subsecretaría, mediante memorándum técnico citado en visto, ha recomendado asimismo modificar la asignación efectuada a las organizaciones de pescadores artesanales sometidas al Régimen de Extracción Artesanal en el área antes señalada.
+Que el artículo 48 A de la Ley General de Pesca y Acuicultura, incorporado por la ley Nº 19.849, establece que la distribución de la fracción artesanal se efectuará por resolución del Subsecretario de Pesca.
+R e s u e l v o:
