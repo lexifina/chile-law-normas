@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Se autoriza la inversion de la suma de setenta i cinco mil pesos ($ 75,000), en el mantenimiento del servicio de publicacion de las sesiones de la Cámara de Diputados, hasta el término del actual período lejislativo.
