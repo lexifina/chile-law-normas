@@ -1,0 +1,1 @@
+Art. 2°.- Se condona a los funcionarios en actual servicio, a partir desde la fecha en que comience a surtir sus efectos la presente lei, la parte insoluta del anticipo que hubieren percibido de acuerdo con el artículo 10 de la lei número 3.004, de 9 de abril de 1915.
