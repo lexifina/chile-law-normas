@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese. RICARDO LAGOS ESCOBAR, Presidente de la República.- Carlos Cruz Lorenzen, Ministro de Obras Públicas.- Michelle Bachelet Jeria, Ministra de Salud.- Alvaro García Hurtado, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atte. a Ud., Aliro Verdugo Lay, Subsecretario de Obras Públicas Subrogante.
