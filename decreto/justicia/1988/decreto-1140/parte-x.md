@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Unión Deportiva Española de Temuco", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 401, con fecha 21 de diciembre de 1987 y la escritura pública otorgada el 18 de agosto de 1988, ante los Notarios Públicos de Temuco, don Raúl González Bécar y doña Karina Patricia Mora Carrera, suplente del anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
