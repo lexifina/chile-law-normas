@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y OTORGA CARACTER DE INTERNACIONAL A LA FERIA INTERNACIONAL DE ARICA, FIA'95
+Núm. 36 exento.- Santiago, 1 de Marzo de 1995.- Vistos: el Oficio N° 001, de 06.01.95, del Jefe de la Unidad Ferias y Exposiciones de la Corporación de Fomento de la Producción, el Oficio Ordinario N° 014/022, de 4 de Enero de 1995, de la Intendencia Regional de Tarapacá y sus antecedentes, lo dispuesto en la Ley N° 11.534, en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloría General de la República,
+Decreto:
