@@ -1,0 +1,2 @@
+Artículo único. Elévase, por gracia, en cinco mil pesos mensuales, la pensión de retiro del ex técnico electricista del Servicio de Explotación de Puertos de Valparaíso, don José A. Alarcón Burgos, debiendo considerarse también este aumento para los efectos del Montepío Militar, de acuerdo con el decreto ley N.o 3.743.
+El mayor gasto que importa esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
