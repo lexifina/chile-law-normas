@@ -1,2 +1,1 @@
-Tómese razón, regístrese, comuníquese, publíquese e insértese en la Recopilación de Leyes de la Contraloría General de la República.- E. FREI M.- Eugenio Celedón S., Ministro de Defensa Nacional subrogante.- Andrés Zaldívar L., Ministro de Hacienda.- Gustavo Lagos Matus, Ministro de Justicia.- Eduardo León Villarreal, Ministro del Trabajo y Previsión Social.
-Lo que se transcribe para su conocimiento.- Carlos Gardeweg Costa, Subsecretario de Guerra.
+Tómese razón, regístrese, comuníquese, publíquese e insértese en la Recopilación de Leyes de la Contraloría General de la República.- EDUARDO FREI MONTALVA.- Eugenio Celedón.- Andrés Zaldívar.- Gustavo Lagos.- Eduardo León.
