@@ -1,0 +1,1 @@
+Artículo Segundo: Para los efectos de esta Ordenanza se entenderá por vía pública a las calles, plazas, caminos y otros sitios por donde transite el público, que tengan el carácter de bienes nacionales de uso público.
