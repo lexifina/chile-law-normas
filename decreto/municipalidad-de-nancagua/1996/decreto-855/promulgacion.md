@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile para su aplicación y archívese.- Mario Bernardo Arenas Lizana, Alcalde.- Luis Aníbal Amaro Valenzuela, Secretario Municipal.
