@@ -1,0 +1,1 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos lo y 4o del estatuto del Centro de Madres "Jardín Las Camelias", Unidad Vecinal No. 7, Comuna de Lo Prado (ex Unidad Vecinal No. 14, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 1.353 de 29 de Noviembre de 1984, Diario Oficial 32.122, de 1985, Expediente 5.597, Región Metropolitana.
