@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio sobre Prevención de la Contaminación del Mar por Vertimiento de Desechos y otras materias, suscrito en Londres el 29 de Diciembre de 1972, y sus anexos I, II y III.
