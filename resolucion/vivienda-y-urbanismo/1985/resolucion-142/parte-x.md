@@ -1,0 +1,1 @@
+Limítase a los postulantes estratificados en los niveles socio económicos 3, 4 y 5, definidos por la Ficha CAS, la participación en el proceso de selección para la asignación y venta de las viviendas de la Población Pichi Pelluco de Puerto Montt.
