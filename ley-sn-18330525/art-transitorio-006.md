@@ -1,0 +1,1 @@
+Art. 6º En el año de 1834 se harán las elecciones constitucionales para renovar en su totalidad las Cámaras lejislativas i Municipalidades, i hasta entonces durarán los actuales individuos en sus funciones.
