@@ -1,0 +1,2 @@
+1°.- Autorízase el funcionamiento del Terminal de Buses No Urbano, de propiedad de la Sociedad Terminal de Buses Los Héroes S.A., ubicado en Avenida Libertador Bernardo O'Higgins No. 1573, comuna de Santiago.
+2°.- El propietario del terminal antes individualizado deberá dar cumplimiento a lo establecido en la Ordenanza Local publicada en el Diario Oficial de fecha 29.11.82 y que, conforme a lo señalado en el Artículo 3° transitorio del DS No. 94/84, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, dictó la Municipalidad de Santiago.
