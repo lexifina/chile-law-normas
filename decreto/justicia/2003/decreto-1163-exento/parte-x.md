@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Colaboradores en la Rehabilitación y Prevención de Drogadicción y Alcoholismo", que podrá usar también el nombre "O.N.G. Corporación Ascorp Liwen", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 35, con fecha 21 de enero de 2003, y las escrituras públicas de fechas 20 de febrero y 3 de junio de 2003, otorgados en la Notaría Pública de Santiago, de don Humberto Santelices Narducci.
+3.-Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
