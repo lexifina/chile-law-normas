@@ -1,0 +1,1 @@
+Artículo único: Desígnase por el período legal de tres años, a contar de la total tramitación de presente decreto, en el Consejo Superior de Ciencia de la Comisión Nacional de Investigación Científica y Tecnológica a doña Elisabeth Lira Kornfeld y don Patricio Alberto Reyes Núñez, en las vacantes dejadas por don Jorge Manzi Astudillo y don Bernabé Rivas Quiroz, respectivamente.
