@@ -3,4 +3,3 @@ Por cuanto he tenido a bien aprobar la precedente ley, la sanciono y la firmo en
 Llévese a efecto como Ley de la República.
 Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de dicha Contraloría.
 Santiago, veintinueve de diciembre de mil novecientos ochenta y dos.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Patricio Mardones Villarroel, Ministro del Trabajo y Previsión Social.
-Lo que transcribo a Ud. para su conocimiento.- Saluda a atentamente a Ud. Guillermo Arthur Errázuriz, Subsecretario del Trabajo.
