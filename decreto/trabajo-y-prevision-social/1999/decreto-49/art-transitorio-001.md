@@ -1,2 +1,2 @@
 Artículo 1º: Los trabajadores portuarios que a la entrada en vigencia de este reglamento acrediten, por los medios señalados en el inciso 2º del artículo 16 transitorio del Código del Trabajo, que a la fecha de septiembre de 1994 hubieren laborado dos turnos promedio mensuales, en los últimos doce meses calendarios anteriores a dicha fecha, podrán continuar ejerciendo sus funciones sin necesidad de realizar el curso a que se refiere el presente reglamento.
-Sin perjuicio de lo anterior no estarán eximidos de la obligación de efectuar el curso de actualización a que alude el artículo 13º precedente.
+Sin perjuicio de lo anterior, no estarán eximidos de cumplir con lo dispuesto en el artículo 13 de este decreto.
