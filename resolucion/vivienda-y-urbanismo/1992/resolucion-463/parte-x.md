@@ -1,0 +1,2 @@
+Fíjase para la IX Región la siguiente distribución de recursos para 250 subsidios habitacionales correspondientes a la primera etapa de viviendas progresivas, en la modalidad de Programa Privado, de un monto máximo equivalente, a 100 Unidades de Fomento cada uno:
+Para atender a postulación individual: 3 Subsidios Para atender a postulación colectiva: 247 Subsidios Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
