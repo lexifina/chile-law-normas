@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo con el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto denominado "Conservación de la Biodiversidad y Manejo Sustentable del Salar del Huasco", suscrito con fechas 14 y 15 de enero de 2002; cúmplase, publíquese en la forma establecida en la ley Nº 18.158.
