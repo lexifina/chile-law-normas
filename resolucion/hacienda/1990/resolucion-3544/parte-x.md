@@ -1,0 +1,1 @@
+Asígnase las funciones de Jefe del Departamento Regional de Fiscalización de la VI Dirección Regional Rancagua, al Jefe de Departamento Regional grado 10° señor Héctor Alejandro Fuenzalida Cordero, RUT No. 3.995.822-8, a contar desde el 1° de Enero de 1991.
