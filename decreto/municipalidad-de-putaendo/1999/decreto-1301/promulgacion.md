@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República de Chile, y transcríbase a las direcciones, departamentos y oficinas municipales, quedando una copia de éste en Secretaría Municipal a disposición del público.- Eduardo Muñoz Miranda, Alcalde Subrogante.- Patricia Sepúlveda Orbenes, Secretaria Municipal (S).
