@@ -1,0 +1,3 @@
+FIJA EL MONTO DE LA GRATIFICACION DE QUE GOZARA EL PERSONAL DE LA DEFENSA NACIONAL QUE SE DESEMPEñE COMO DOTACION EN LAS BASES ANTARTICAS
+Por cuanto el congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
