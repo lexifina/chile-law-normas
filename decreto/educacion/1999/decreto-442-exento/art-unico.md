@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Hospital San José, ubicado en calle San José Nº 1053, comuna de Independencia, provincia de Santiago, Región Metropolitana, cuyos límites están demarcados según polígono A, B, C, D, E, A, en plano adjunto que forma parte del presente decreto.
