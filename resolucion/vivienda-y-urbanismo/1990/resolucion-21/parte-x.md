@@ -1,0 +1,4 @@
+Limítase a los postulantes clasificados en el nivel socio económico definido por la ficha CAS - 1, la participación en los procesos de selección para la asignación y venta de viviendas correspondientes a los programas que a continuación se señalan, dispuestos para las localidades de Coyhaique y Puerto Chacabuco, en la XI Región de Aisén del General Carlos Ibáñez del Campo:
+- 40 viviendas básicas en Coyhaique, contratadas por resolución No. 76, de SERVIU XI Región de Aisén del General Carlos Ibáñez del Campo, de 1989; y,
+- 14 viviendas básicas en Puerto Chacabuco, contratadas por resolución No. 74, de SERVIU XI Región de Aisén del General Carlos Ibáñez del Campo, de 1989.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
