@@ -1,0 +1,2 @@
+Artículo único: Concédese por gracia, a doña Norma Sanllehi Vásquez, una pensión equivalente al 50% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso minimo para estos efectos, es aquél a que hace referencia el inciso 1º del artículo 5 de la Ley Nº18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepios", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
