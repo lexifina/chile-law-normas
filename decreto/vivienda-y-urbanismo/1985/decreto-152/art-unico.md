@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 18 de Noviembre de 1985 inclusive, la postergación de permisos de subdivisión, loreo, urbanización predial y construcción, dispuesta por decreto alcaldicio N° 036 de 13 de Febrero de 1985, de la Ilustre Municipalidad de Peñalolén.
