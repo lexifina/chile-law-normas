@@ -1,0 +1,6 @@
+MODIFICA DECRETO EXENTO N° 178, DE 1993
+Núm. 174 exento.- Santiago, 10 de Octubre de 1994.- Visto: Lo dispuesto en los artículos N°s. 1° y 3° del D.L. N° 799 de 1974, modificado por el DFL. N° 12-2.345 de 1979; Decreto N° 654 de 1994, del Interior; Decreto N° 178 de 1993, de Economía; Circular N° 9.277 de 1975 y Resolución N° 55 de 1992, de la Contraloría General de la República, y antecedentes que se acompañan.
+C o n s i d e r a n d o:
+Que, mediante Decreto Exento N° 178 de 1993, de Economía, se asignaron y autorizaron la circulación en días Sábados, Domingos y Festivos, a vehículos de propiedad del Centro de Información de Recursos Naturales - CIREN CORFO, en el cumplimiento de las funciones propias del Centro.
+Que, la Corporación de Fomento de la Producción, ha solicitado la modificación del Decreto antes citado, ya que por razones de organización interna algunos vehículos han cambiado la asignación allí establecida y que además, uno de éstos se utilizará en el cumplimiento de actividades de revisión y supervisión de proyectos aprobados, que realiza este Centro en las distintas regiones del país, por lo que se hace necesario exceptuarlo de la obligación de circular con el correspondiente disco distintivo.
+D e c r e t o:
