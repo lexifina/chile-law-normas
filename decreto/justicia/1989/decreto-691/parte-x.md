@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Fondo de Retiro de los Empleados de la Clínica Santa María S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por Decreto Supremo No.
+1.130 de fecha 8 de agosto de 1979, en los términos de que da testimonio la escritura pública de fecha 16 de enero de 1989, otorgada ante el Notario Público de Santiago, don Kamel Saquel Zaror.
