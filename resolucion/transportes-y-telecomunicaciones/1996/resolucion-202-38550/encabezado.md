@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE ARAUCO Núm. 202 exenta.- Concepción, 20 de agosto de 1996.- Vistos: El artículo 3° de la Ley N° 18.696, la Resolución N° 36/91, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio N° 752/26.07.96 de la I. Municipalidad de Arauco y el Oficio N° 495/26.07.96 de la Prefectura de Carabineros Arauco N° 19.
+R e s u e l v o:
