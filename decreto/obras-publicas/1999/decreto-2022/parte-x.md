@@ -1,0 +1,1 @@
+Por decreto MOP Nº2.022, de 30 de julio de 1999, se expropió el lote de terreno Nº19, superficie 54 m², rol de avalúo 614-47, comuna de Molina, para la obra Camino Ruta K-175, Molina-Siete Tazas, Sector Molina-Bifurcación Ruta K-179 y se acordó precio de indemnización con su propietario Daniel Barrera Reyes, ascendente a la cantidad de $336.126.-
