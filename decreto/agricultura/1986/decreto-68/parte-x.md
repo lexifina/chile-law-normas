@@ -1,0 +1,2 @@
+1.- Desígnase como miembro titular del Comité Técnico Calificador Alterno de Frutales, en reemplazo de don Julio Ernesto Saavedra Opazo, al Ingeniero Agrónomo señor Tomás Cooper Cortés, en representación del sector universitario.
+2.- Desígnase como miembro suplente del Comité Técnico Calificador Alterno de Frutales, en reemplazo de don Gines Reñasco Bustos, al Ingeniero Agrónomo señor Gregorio Rosenberg Melnick, en representación del sector privado.
