@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial y en el Boletín Oficial del Ejército.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Ramón Vega Hidalgo, General de Aviación, Ministro de Defensa Nacional Subrogante.- Carlos Francisco Cáceres C., Ministro del Interior.
+Lo que se transcribe para su conocimiento.- Ricardo Miranda Garbarini, Teniente Coronel, Subsecretario de Guerra Subrogante.
