@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados del Colegio Concepción de Talca", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 4.570, con fecha 26 de diciembre de 2001, ante el Notario Público de Talca, don Héctor Manuel Ferrada Escobar.
