@@ -1,0 +1,1 @@
+Artículo 2°.- El personal en retiro a la fecha de la vigencia de esta ley y que haya recibido el beneficio del desahucio, sólo efectuará imposiciones hasta su total reintegro. Si falleciere antes, su montepío quedará exento de esta obligación.
