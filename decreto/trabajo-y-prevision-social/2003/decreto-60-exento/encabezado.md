@@ -1,0 +1,3 @@
+AUTORIZA EXENCION DEL USO DE DISTINTIVO FISCAL Y CIRCULACION LOS DIAS SABADOS EN LA TARDE, DOMINGOS Y FESTIVOS DE VEHICULO ASIGNADO AL SR. SUPERINTENDENTE DE ADMINISTRADORAS DE FONDOS DE PENSIONES
+Núm. 60 exento.- Santiago, 8 de julio de 2003.- Vistos: los artículos 1º y 3º del D.L. Nº 799, de 1974, D.S. Nº 1.407, de 1991, del Ministerio del Interior; resolución Nº 520, de 1996, de la Contraloría General de la República, el D.S. Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; y oficio Nº 10.578, del 12 de junio de 2003, de la Superintendencia de Administradoras de Fondos de Pensiones,
+D e c r e t o:
