@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Corporación Metodista", con domicilio en la provincia de Santiago, Región Metropolitana y personalidad jurídica concedida por Decreto Supremo No.
+2.929, de fecha 15 de septiembre de 1906, en los términos de que dan testimonio las escrituras públicas de fechas 16 de febrero de 1988, 28 de abril de 1989, 23 de noviembre de 1990 y 05 de abril de 1991, otorgadas ante el Notario Público de Santiago, don Félix Jara Cadot.
