@@ -1,0 +1,3 @@
+Artículo 4º. Las instituciones registradas deberán mantener actualizados sus antecedentes e informar a la Municipalidad de El Quisco, de toda variación que se produzca en alguno de los datos contenidos en el Registro.
+En el evento de producirse un cambio o variación en la información incorporada al Registro, la institución afectada tendrá un plazo de 10 días hábiles para informarlo a la Municipalidad.
+El Departamento de Finanzas, por su parte, tendrá un plazo de 5 días hábiles para actualizar la información en el Registro y otorgar a la institución respectiva el comprobante de haberse efectuado la actualización.
