@@ -1,0 +1,2 @@
+1°.- Desígnase a contar de esta fecha, al Dr. Patricio Julio Silva Rojas, RUN: 4.898.178-K, en el cargo de Subsecretario de Salud, quien por razones impostergables de buen servicio, deberá asumir de inmediato sus funciones.
+2°.- Con la presente designación, el Dr. Silva Rojas mantendrá la propiedad de los cargos de Jefe 1° de Clínica, Grado 1°, 33 horas semanales y Ayudante 2°, Grado 4° 11 horas semanales, de que es titular en la Universidad de Chile.
