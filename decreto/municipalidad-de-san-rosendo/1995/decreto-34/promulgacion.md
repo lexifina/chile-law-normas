@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, transcríbase a Intendencia Regional del Bío Bío, Gobernación Provincial de Bío Bío, dése copia al Juzgado de Policía Local y Departamentos Municipales.- Alcalde (S).- Secretario Municipal (S).
