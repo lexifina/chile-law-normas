@@ -1,0 +1,3 @@
+FIJA NORMAS PARA ADQUIRIR VIVIENDAS POR INTERMEDIO DE LAS CAJAS DE PREVISION SOCIAL Y LA CORPORACION DE LA VIVIENDA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
