@@ -1,6 +1,6 @@
 # Decreto 148 de 1963, Ministerio del Trabajo y Previsión Social: APRUEBA EL REGLAMENTO GENERAL DE PRESTAMOS HIPOTECARIOS PARA LAS INSTITUCIONES DE PREVISION SOCIAL REGIDAS POR EL DECRETO CON FUERZA DE LEY 2, DE 1959; DEROGA LOS REGLAMENTOS VIGENTES, CON EXCEPCION DE LOS REFERENTES AL SERVICIO DE SEGURO SOCIAL Y CAJA DE PREVISION DE LA DEFENSA NACIONAL.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=10036&idVersion=1977-03-02>
-- Date: 1977-03-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de marzo de 1977 (1977-03-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=10036&idVersion=1978-01-02>
+- Date: 1978-01-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de enero de 1978 (1978-01-02))
 - Text layer: html
-- Units: 79
+- Units: 80
