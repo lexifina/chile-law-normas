@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Servicio de Cooperación Técnica Industrial", con domicilio en Santiago.
+2.o Apruébanse los estatutos por los cuales ha de regirse la referida corporación, en los términos en que da testimonio la escritura pública otorgada ante el notario del departamento de Santiago don Luis Azócar Alvarez, con fecha treinta y uno de agosto de mil novecientos cincuenta y tres, complementada por la escritura de fecha veinte de Junio de mil novecientos cincuenta y cinco, expedida ante el notario suplente de Santiago don Enrique Rodríguez Merino.
+3.o Se declara que queda prohibido el expendio de bebidas alcohólicas dentro del recinto social.
