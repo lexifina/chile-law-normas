@@ -1,0 +1,1 @@
+Artículo 6°: Las autoridades señaladas en el artículo 3° de este Reglamento, enviarán todos los antecedentes mencionados a la Dirección Nacional de Fronteras y Límites del Estado -en adelante DIFROL- Organismo que requerirá del solicitante y de las demás Instituciones de la Administración del Estado, los informes o antecedentes que estime necesarios.

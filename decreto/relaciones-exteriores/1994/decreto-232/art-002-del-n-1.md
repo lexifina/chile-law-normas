@@ -1,0 +1,1 @@
+Artículo 2°: La autorización de que trata el presente Reglamento se referirá a personas naturales o jurídicas determinadas y sólo les habilitará para adquirir los derechos que expresamente se indiquen en el correspondiente decreto, respecto de el o los inmuebles situados total o parcialmente en zonas fronterizas que en él se individualicen.
