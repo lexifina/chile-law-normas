@@ -1,0 +1,3 @@
+AUTORIZA SORTEO A BENEFICIO DE LOS HABITANTES DE LA SEXTA REGION QUE RESULTARON DAMNIFICADOS CON ULTIMOS TEMPORALES
+Núm. 504 exenta.- Concepción, 21 de Julio de 1987.- Considerando: La solicitud de fecha 20 de Julio de 1987, del Club de Leones de Concepción; y, Vistos: Lo dispuesto en el Decreto del Ministerio del Interior No. 955, publicado en el Diario Oficial de 24 de Junio de 1974, modificado por el Decreto del Ministerio del Interior No. 1.309, publicado en el Diario Oficial de 21 de Septiembre de 1974, y en el Decreto del Ministerio del Interior No. 969, publicado en el Diario Oficial de 22 de Agosto de 1975,
+Resuelvo:
