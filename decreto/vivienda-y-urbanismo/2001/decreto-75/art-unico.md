@@ -15,7 +15,8 @@ Al Ministerio de Vivienda y Urbanismo le corresponde estudiar las modificaciones
 "Edificio": toda edificación compuesta por uno o más recintos, cualquiera sea su destino.".
 "Espesor de un muro": la dimensión de la sección de un muro, medida en forma transversal al plano de éste.".
 "Estudio de riesgos": documento técnico elaborado por uno o más profesionales especialistas, cuyo objetivo es definir peligros reales o potenciales para el emplazamiento de asentamientos humanos.".
-"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente. Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.".
+"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente.
+Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.".
 "Libro de Obras": documento con páginas numeradas que forma parte del expediente oficial de la obra y que se mantiene en ésta durante su desarrollo, en el cual se consignan las instrucciones y observaciones a la obra formuladas por los profesionales competentes, los instaladores autorizados, el inspector técnico, el revisor independiente cuando corresponda, y los inspectores de la Dirección de Obras Municipales o de los Organismos que autorizan las instalaciones.".
 "Lote": superficie de terreno continua resultante del proceso de subdivisión del suelo o de la fusión de dos o más sitios o lotes.".
 "Muro cortafuego": aquel que cumple con el tiempo mínimo de resistencia al fuego requerido según el caso, que separa y aísla dos partes de un mismo edificio o de edificios contiguos.".
@@ -26,7 +27,8 @@ Al Ministerio de Vivienda y Urbanismo le corresponde estudiar las modificaciones
 "Pórtico": circulación cubierta o galería con arcadas o columnas a lo largo de un muro de fachada de una edificación.".
 "Profesional especialista": profesional competente o bien otros profesionales tales como ingenieros de tránsito, ingenieros mecánicos, ingenieros agrónomos, ingenieros químicos, ingenieros forestales, geógrafos, geólogos, u otros cuyas especialidades tengan directa relación con el estudio que suscriben.".
 "Rasante": recta imaginaria que, mediante un determinado ángulo de inclinación, define la envolvente teórica dentro de la cual puede desarrollarse un proyecto de edificación.".
-"Revisor independiente": profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que verifica e informa al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.".
+"Revisor independiente": profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que verifica e informa al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes.
+Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.".
 "Suelo natural": estado natural del terreno anterior a cualquier modificación artificial practicada en él.".
 "Supervisor": autor del proyecto de arquitectura de una obra o el profesional competente que lo reemplace, cuya misión es velar por que el proyecto de arquitectura se materialice en la forma concebida y de acuerdo con el correspondiente permiso de edificación.".
 "Taller": edificio o parte de él destinado a trabajos manufacturados o artesanales, que puede contemplar artefactos o máquinas de apoyo a dichas labores.".
@@ -81,7 +83,8 @@ Al Ministerio de Vivienda y Urbanismo le corresponde estudiar las modificaciones
 "Obra nueva": la que se construye sin utilizar partes o elementos de alguna construcción preexistente en el predio.".
 "Ochavo": chaflán que se aplica a un edificio o cierro situado en la esquina de vías de circulación vehicular o peatonal y que en los predios de esquinas rectangulares se constituye como servidumbre de vista.".
 "Patio de comidas": área de comedores al interior de un centro comercial cerrado, conectada directamente a dos o más locales destinados a la venta de productos alimenticios.".
-"Patrón Nacional de Información Territorial": Herramienta del Sistema de Información Territorial que sistematiza el manejo de información territorializable, identificando y perfeccionando aquella que se requiere en los distintos niveles de planificación.".
+"Patrón Nacional de Información Territorial":
+Herramienta del Sistema de Información Territorial que sistematiza el manejo de información territorializable, identificando y perfeccionando aquella que se requiere en los distintos niveles de planificación.".
 "Piso subterráneo": planta o nivel de un edificio cuyos paramentos que la definen exteriormente se encuentran bajo la superficie del terreno circundante con el que están en contacto, correspondiente al suelo natural o al suelo resultante del proyecto, en caso que éste fuere más bajo que el suelo natural. Se considerará también como subterráneo aquel piso que emerge del terreno circundante en un porcentaje inferior al 50% de la superficie total de sus paramentos exteriores, aun cuando una o más de sus fachadas queden al descubierto parcial o totalmente.".
 "Predio remanente": sitio cuya superficie es inferior a la subdivisión predial mínima establecida en el respectivo Instrumento de Planificación Territorial.".
 "Primer piso": planta o nivel de un edificio que está inmediatamente sobre el nivel del suelo natural o del suelo resultante del proyecto si fuere más bajo que el terreno natural o inmediatamente bajo éste si parte del piso está parcialmente enterrado en menos de un 50% de sus paramentos exteriores y no cumple las condiciones para ser considerado piso subterráneo.".
@@ -95,7 +98,8 @@ Al Ministerio de Vivienda y Urbanismo le corresponde estudiar las modificaciones
 "Saldo predial": sitio cuya superficie o frente, por efecto de una expropiación o cesión obligatoria, resulta menor a la subdivisión o frente predial mínimos establecidos en el Instrumento de Planificación Territorial respectivo.".
 "Sistema automático de extinción de incendio": conjunto formado por dispositivos y equipos capaces de detectar y descargar, en forma automática, un agente extintor de fuego en un área de incendio.".
 "Sistema de evacuación de personas": conjunto de elementos arquitectónicos y dispositivos de apoyo con que cuenta una edificación para la evacuación de personas desde su interior.".
-"Sistema de Información Geográfica" (SIG): Herramienta informática que permite el manejo de información planimétrica georeferenciada en interacción con bases de datos asociadas.".
+"Sistema de Información Geográfica" (SIG):
+Herramienta informática que permite el manejo de información planimétrica georeferenciada en interacción con bases de datos asociadas.".
 "Sistema de Información Territorial" (SIT): Sistema implementado como plataforma para el almacenamiento y difusión de información territorializable.".
 "Sistema de seguridad": conjunto de elementos de prevención, inhibición o mitigación de riesgos o siniestros en los edificios, tales como sistemas pasivos y activos de seguridad contra incendio, sistemas de evacuación, control de accesos, señalizaciones de seguridad e instalaciones de emergencia.".
 "Subdivisión de terrenos": proceso de división del suelo que no requiere la ejecución de obras de urbanización por ser suficientes las existentes, cualquiera sea el número de sitios resultantes.".
@@ -141,7 +145,8 @@ En el caso de anteproyectos, éstos deberán cumplir los requisitos indicados en
 No corresponderá al Director de Obras Municipales ni al Revisor Independiente estudiar los títulos de dominio de la propiedad.".
 9.- Agrégase el siguiente inciso segundo al artículo 1.2.4.:
 "El proyectista será responsable respecto de los cálculos de superficie edificada, de los coeficientes, porcentajes, superficies de sombra y demás antecedentes declarados cuyo cálculo no corresponderá verificar a las Direcciones de Obras Municipales.".
-10.- Sustitúyese el artículo 1.2.5., por el siguiente:
+10.- Sustitúyese el artículo 1.2.5., por el
+siguiente:
 "Artículo 1.2.5. Los Revisores Independientes serán subsidiariamente responsables con los proyectistas, en lo que dice relación con la aplicación de las normas pertinentes al respectivo proyecto de arquitectura, en los casos que a la solicitud de permiso y de recepción definitiva de las obras se acompañe informe favorable elaborado por dichos revisores.
 En los proyectos que consulten edificios de uso público conjuntamente con otras edificaciones de uso privado, el propietario podrá contratar los servicios de un Revisor Independiente para que éste informe sólo respecto de aquella parte que se relacione con los primeros, circunstancia que deberá consignarse en el informe correspondiente. En caso que nada se diga o que estas edificaciones constituyan una unidad estructural y funcional, se entenderá que el Revisor Independiente ha sido contratado para informar la totalidad del proyecto.
 Los Revisores Independientes no podrán actuar en tal calidad respecto del mismo proyecto en que les corresponda intervenir como arquitectos, ingenieros, constructores, inspectores técnicos o propietarios, excepto de proyectos referidos a una sola vivienda, o a una o más viviendas progresivas o infraestructuras sanitarias a que se refiere el artículo 116 bis A) de la Ley General de Urbanismo y Construcciones, en los que podrá actuar el arquitecto como Revisor Independiente.
@@ -150,23 +155,16 @@ Cuando para las recepciones de obras sean contratados los servicios de un Reviso
 12.- Reemplázase el inciso segundo del artículo 1.2.7. por el siguiente:
 "En la carátula o al inicio del Libro de Obras deberá estamparse o anotarse la siguiente información mínima:
 1. Individualización del proyecto.
-2. Número y fecha del permiso municipal
-respectivo.
+2. Número y fecha del permiso municipal respectivo.
 3. Nombre del propietario.
 4. Nombre del arquitecto.
 5. Nombre del calculista.
 6. Nombre del supervisor.
-7. Nombre del constructor a cargo de la obra
-cuando ésta se inicie.
+7. Nombre del constructor a cargo de la obra cuando ésta se inicie.
 8. Nombre del inspector técnico, si lo hubiere.
-9. Nombre del Revisor Independiente, si lo
-hubiere.
-10. Nombre de los profesionales proyectistas de
-instalaciones domiciliarias, urbanizaciones
-o de especialidades, según corresponda, al
-iniciarse las obras respectivas.
-11. Cambio de profesionales durante la ejecución
-de la obra.".
+9. Nombre del Revisor Independiente, si lo hubiere.
+10. Nombre de los profesionales proyectistas de instalaciones domiciliarias, urbanizaciones o de especialidades, según corresponda, al iniciarse las obras respectivas.
+11. Cambio de profesionales durante la ejecución de la obra.".
 13.- Agréganse a continuación del artículo 1.2.13. los siguientes nuevos artículos:
 "Artículo 1.2.14. Los planos de estructura y la memoria de cálculo, que incluirá, cuando corresponda, el estudio de mecánica de suelos, serán de exclusiva responsabilidad de los profesionales competentes que los suscriban.
 Corresponderá asimismo a dichos profesionales asistir al constructor para que las estructuras se ejecuten de acuerdo a los respectivos planos y especificaciones técnicas del permiso de edificación otorgado, dejando constancia en el Libro de Obras de su recepción conforme de las distintas etapas de ejecución de la estructura.
@@ -193,55 +191,32 @@ Al recibir un ingreso, la Dirección de Obras Municipales entregará un comproba
 El ingreso de solicitudes a la Dirección de Obras Municipales sólo podrá ser rechazado cuando falte alguno de los antecedentes exigidos para cada tipo de permiso en esta Ordenanza, en cuyo caso se debe emitir un comprobante de rechazo timbrado y fechado en el que se precise la causal en que se funda el rechazo.
 No podrá rechazarse el ingreso de una solicitud, si ésta cuenta con informe favorable de un Revisor Independiente.
 Artículo 1.4.3. Las Direcciones de Obras Municipales entregarán a los interesados que lo requieran el formulario único nacional de solicitud que corresponda, el que deberá contener un listado de todos los antecedentes que deben acompañarse en cada caso conforme a las normas legales y reglamentarias vigentes.
-Artículo 1.4.4. La Dirección de Obras Municipales, a petición del interesado, emitirá, en un plazo máximo de 7 días, un Certificado de Informaciones Previas, que contenga las condiciones aplicables al predio de que se trate, de acuerdo con las normas urbanísticas derivadas del Instrumento de Planificación Territorial respectivo. En caso que la citada Dirección no cuente con información catastral sobre el predio, el plazo máximo para emitir el certificado será de 15 días.
+Artículo 1.4.4. La Dirección de Obras Municipales, a petición del interesado, emitirá, en un plazo máximo de 7 días, un Certificado de Informaciones Previas, que contenga las condiciones aplicables al predio de que se trate, de acuerdo con las normas urbanísticas derivadas del Instrumento de Planificación Territorial respectivo.
+En caso que la citada Dirección no cuente con información catastral sobre el predio, el plazo máximo para emitir el certificado será de 15 días.
 El Certificado mantendrá su validez y vigencia mientras no se publiquen en el Diario Oficial las modificaciones a las normas urbanísticas, legales o reglamentarias pertinentes, que afecten la zona en que esté emplazado el predio.
 En la solicitud de Certificado de Informaciones Previas se identificará el predio de que se trata, su superficie aproximada, y se deberá incluir un croquis con su ubicación, indicando las calles circundantes y las medidas aproximadas de cada uno de los deslindes.
 El Certificado de Informaciones Previas deberá estar fechado y numerado correlativamente, además de indicar el número de rol de la propiedad que lo identificará para todos los efectos. El original se entregará al interesado y una copia se archivará en la Dirección de Obras Municipales.
 Cada Certificado de Informaciones Previas identificará la zona o subzona en que se emplace el predio y las normas que lo afecten, de acuerdo a lo señalado en el Instrumento de Planificación Territorial respectivo y proporcionará, entre otros y según corresponda, los antecedentes complementarios que se indican a continuación:
 1. Número municipal asignado al predio.
-2. Línea oficial, línea de edificación, anchos
-de vías que limiten o afecten al predio,
-ubicación del eje de la avenida, calle, o
-pasaje y su clasificación de acuerdo con el
-artículo 2.3.2. de la presente Ordenanza.
-3. Declaración de utilidad pública que afecta al
-predio, en su caso, derivada del Instrumento
-de Planificación Territorial.
-4. Indicación de los requisitos de urbanización,
-para los efectos de lo dispuesto en el
-artículo 65 de la Ley General de Urbanismo y
-Construcciones.
-5. Normas Urbanísticas aplicables al predio,
-tales como:
+2. Línea oficial, línea de edificación, anchos de vías que limiten o afecten al predio, ubicación del eje de la avenida, calle, o pasaje y su clasificación de acuerdo con el artículo 2.3.2. de la presente Ordenanza.
+3. Declaración de utilidad pública que afecta al predio, en su caso, derivada del Instrumento de Planificación Territorial.
+4. Indicación de los requisitos de urbanización, para los efectos de lo dispuesto en el artículo 65 de la Ley General de Urbanismo y Construcciones.
+5. Normas Urbanísticas aplicables al predio, tales como:
 a) Usos de suelo.
 b) Sistemas de agrupamiento.
 c) Coeficiente de constructibilidad.
 d) Coeficiente de ocupación del suelo.
-e) Alturas de edificación expresadas en
-metros o número de pisos.
-f) Adosamientos, distanciamientos,
-antejardines, ochavos y rasantes.
+e) Alturas de edificación expresadas en metros o número de pisos.
+f) Adosamientos, distanciamientos, antejardines, ochavos y rasantes.
 g) Superficie de subdivisión predial mínima.
 h) Densidades.
 i) Alturas de cierros.
-j) Exigencias de estacionamientos para cada
-uno de los usos permitidos.
-k) Areas de riesgo o de protección que
-pudieren afectarlo, contempladas en el
-Instrumento de Planificación Territorial,
-señalando las condiciones o prevenciones
-que se deberán cumplir en cada caso.
-l) Zonas o Construcciones de Conservación
-Histórica o Zonas Típicas y Monumentos
-Nacionales, con sus respectivas reglas
-urbanísticas especiales.
-m) Exigencias de plantaciones y obras de
-ornato en las áreas afectas a utilidad
-pública.
+j) Exigencias de estacionamientos para cada uno de los usos permitidos.
+k) Areas de riesgo o de protección que pudieren afectarlo, contempladas en el Instrumento de Planificación Territorial, señalando las condiciones o prevenciones que se deberán cumplir en cada caso.
+l) Zonas o Construcciones de Conservación Histórica o Zonas Típicas y Monumentos Nacionales, con sus respectivas reglas urbanísticas especiales.
+m) Exigencias de plantaciones y obras de ornato en las áreas afectas a utilidad pública.
 n) El límite urbano o de extensión urbana.
-o) Declaratoria de postergación de permisos,
-señalando el plazo de vigencia y el
-Decreto o Resolución correspondiente.
+o) Declaratoria de postergación de permisos, señalando el plazo de vigencia y el Decreto o Resolución correspondiente.
 En el Certificado de Informaciones Previas, el Director de Obras Municipales podrá exigir que se acompañe a la solicitud de permiso un informe sobre calidad del subsuelo, de acuerdo al artículo 5.1.15. de esta Ordenanza.
 El Certificado de Informaciones Previas servirá también como certificado de número y de afectación de utilidad pública del predio.
 En las comunas que no estén afectas a normas previstas por los Instrumentos de Planificación Territorial, en el Certificado de Informaciones Previas se deberá dejar constancia de dicha situación, indicando que en tales casos se aplican las normas urbanísticas de la presente Ordenanza, sin perjuicio de informar lo relativo a los números 1. y 4. precedentes, si corresponde.
@@ -278,11 +253,7 @@ En caso de edificios de uso público, a la solicitud de modificación de proyect
 Artículo 1.4.17. El permiso caducará automáticamente a los tres años de concedido si no se hubieren iniciado las obras correspondientes o si éstas hubieren permanecido paralizadas durante el mismo lapso.
 Una obra se entenderá iniciada una vez realizados los trazados y comenzadas las excavaciones contempladas en los planos del proyecto.
 Artículo 1.4.18. Las postergaciones de otorgamiento de permisos de subdivisión, loteo o urbanización predial y de edificaciones y sus prórrogas, a que se refiere el artículo 117 de la Ley General de Urbanismo y Construcciones, se regirán por el siguiente procedimiento:
-1. Se entenderá que un sector de la comuna está
-afectado por estudios sobre modificaciones
-del Plan Regulador Intercomunal o Comunal,
-cuando se dé alguna de las siguientes
-circunstancias:
+1. Se entenderá que un sector de la comuna está afectado por estudios sobre modificaciones del Plan Regulador Intercomunal o Comunal, cuando se dé alguna de las siguientes circunstancias:
 a) Que el Alcalde haya aprobado, por
 resolución, el estudio para la
 modificación del Plan Regulador Comunal
@@ -298,16 +269,20 @@ En todo caso un mismo predio no podrá estar afecto por un período superior a 1
 Artículo 1.4.19. Los estudios que, conforme a la Ley General de Urbanismo y Construcciones y a esta Ordenanza, deben presentarse acompañando solicitudes para la obtención de aprobaciones de anteproyecto o de permisos ante la Dirección de Obras Municipales, tales como estudios de tránsito, de seguridad, de evacuación, de riesgo, de carga combustible, de ascensores y similares, no requerirán aprobación de otros organismos para la obtención de permisos, aprobación de anteproyectos u otras solicitudes, siempre que estén debidamente suscritos por el profesional especialista, sin perjuicio de exigencias que en forma explícita y para los mismos efectos determinen otras leyes.".
 17.- Reemplázase en el TITULO 2 "DE LA PLANIFICACION" el CAPITULO 1 "DE LA PLANIFICACION URBANA Y SUS INSTRUMENTOS", por el siguiente:
 "CAPITULO 1
-DE LA PLANIFICACION URBANA Y SUS INSTRUMENTOS Disposiciones generales
+DE LA PLANIFICACION URBANA Y SUS INSTRUMENTOS
+Disposiciones generales
 Artículo 2.1.1. El proceso de Planificación Urbana orientará o regulará, según el caso, el desarrollo de los centros urbanos a través de los Instrumentos de Planificación Territorial que se señalan en este Capítulo. Cada uno de dichos instrumentos tendrá un ámbito de acción propio, tanto en relación a la superficie de territorio que abarcan como a las materias y disposiciones que contienen.
 Las normas de la Ley General de Urbanismo y Construcciones y de esta Ordenanza priman sobre las disposiciones contempladas en los Instrumentos de Planificación Territorial que traten las mismas materias. Asimismo, estos instrumentos constituyen un sistema en el cual las disposiciones del instrumento de mayor nivel, propias de su ámbito de acción, tienen primacía y son obligatorias para los de menor nivel.
 Artículo 2.1.2. Los Instrumentos de Planificación Territorial, ordenados según su ámbito de acción, son los siguientes:
 - Plan Regional de Desarrollo Urbano
 - Plan Regulador Intercomunal o Metropolitano
 - Plan Regulador Comunal con sus planos
-seccionales que lo detallen - Plan Seccional - Límite Urbano
+seccionales que lo detallen
+- Plan Seccional
+- Límite Urbano
 Las áreas no reguladas por Instrumentos de Planificación Territorial se regirán por las normas de la Ley General de Urbanismo y Construcciones y de esta Ordenanza.
-Artículo 2.1.3. La confección y aplicación de los Instrumentos de Planificación Territorial deberá realizarse, según el ámbito de acción propio de cada nivel, conforme a las disposiciones de este Capítulo. Sin embargo, los Planes Reguladores Intercomunales o Comunales, a falta del Instrumento de Planificación Territorial inmediatamente inferior o superior, respectivamente, podrán hacer las veces de tal, mientras éste no exista, incorporando normas provisorias sobre las materias propias del nivel faltante.
+Artículo 2.1.3. La confección y aplicación de los Instrumentos de Planificación Territorial deberá realizarse, según el ámbito de acción propio de cada nivel, conforme a las disposiciones de este Capítulo.
+Sin embargo, los Planes Reguladores Intercomunales o Comunales, a falta del Instrumento de Planificación Territorial inmediatamente inferior o superior, respectivamente, podrán hacer las veces de tal, mientras éste no exista, incorporando normas provisorias sobre las materias propias del nivel faltante.
 A partir de la fecha de entrada en vigencia del instrumento del nivel faltante, sus disposiciones reemplazarán automáticamente a aquellas que subsidiariamente se encontraren en el nivel inmediatamente inferior o superior, respectivamente.
 Artículo 2.1.4. Los Instrumentos de Planificación Territorial, sus modificaciones o enmiendas, entrarán en vigencia, previo cumplimiento de las condiciones que para cada caso se señalan en este Capítulo, a partir de la fecha de publicación en el Diario Oficial del decreto o resolución que los aprueba, a menos que en éste se consigne una vigencia diferida, debiendo incluirse en la publicación el texto íntegro de la respectiva Ordenanza, en los casos que corresponda. En la misma publicación deberán señalarse los lugares en que cualquier interesado podrá adquirir, a contar de esa misma fecha, la totalidad o algunos de los antecedentes que conforman el nuevo Instrumento de Planificación Territorial.
 A contar del inicio del proceso de aprobación de un proyecto de Instrumento de Planificación Territorial, o de modificación o enmienda del mismo, el organismo responsable de su confección deberá facilitar, a cualquier interesado, la adquisición a costa del requirente de todos o algunos de los antecedentes que conforman el expediente enviado a aprobación.
@@ -448,7 +423,8 @@ histórica, incluyendo la fundamentación de
 cada caso.
 2. Estudio de Factibilidad, para ampliar o dotar de agua potable y alcantarillado de aguas servidas y de aguas lluvias cuando corresponda, en relación con el crecimiento urbano proyectado.
 3. Ordenanza Local, que fijará las normas urbanísticas propias de este nivel de planificación territorial, relativas a:
-a) El límite urbano de sus centros poblados. b) Las vías estructurantes de la comuna en
+a) El límite urbano de sus centros poblados.
+b) Las vías estructurantes de la comuna en
 relación a las vías colectoras y de
 servicio, con sus respectivos anchos
 mínimos, líneas de edificación y franjas
@@ -528,9 +504,7 @@ De los planes seccionales
 Artículo 2.1.15. En los casos a que se refiere el inciso segundo del artículo 46 de la Ley General de Urbanismo y Construcciones, en que no exista Plan Regulador Comunal vigente, se podrán aprobar Planes Seccionales, utilizando el procedimiento establecido para la aprobación de los Planes Reguladores Comunales.
 Los Planes Seccionales de que trata este artículo consistirán en una memoria explicativa básica, en una ordenanza local que fije las condiciones mínimas de uso de suelo, de edificación y del trazado vial y en uno o más planos que grafiquen lo anterior.
 En los casos a que se refieren los incisos primero y segundo del artículo 72 de la Ley General de Urbanismo y Construcciones, deberá confeccionarse un Plan Seccional de Zona de Remodelación, el que constará de los siguientes antecedentes:
-1.- Catastro de la situación existente de la
-zona escogida en base a uno o más planos que
-grafiquen lo siguiente:
+1.- Catastro de la situación existente de la zona escogida en base a uno o más planos que grafiquen lo siguiente:
 a) Trazados viales, líneas oficiales y
 líneas de edificación existentes.
 b) Características de la edificación
@@ -548,21 +522,11 @@ edificación, sistemas de agrupamiento,
 coeficientes y alturas de edificación.
 - Planos, que grafiquen las nuevas
 condiciones de la zona.
-Los procedimientos de aprobación del Plan y la
-fijación de las zonas de remodelación serán los
-señalados en los artículos 2.1.39. y 2.1.40. de este
-mismo Capítulo.
+Los procedimientos de aprobación del Plan y la fijación de las zonas de remodelación serán los señalados en los artículos 2.1.39. y 2.1.40. de este mismo Capítulo.
 Del límite urbano
-Artículo 2.1.16. Para la aprobación de un límite
-urbano en comunas que no cuenten con él, o la
-modificación del límite existente, se requerirá la
-presentación de los siguientes documentos:
-1. Memoria Explicativa, que contenga los
-elementos técnicos necesarios para
-fundamentar su proposición.
-2. Descripción de los puntos y tramos de la
-poligonal que corresponda al nuevo límite
-urbano.
+Artículo 2.1.16. Para la aprobación de un límite urbano en comunas que no cuenten con él, o la modificación del límite existente, se requerirá la presentación de los siguientes documentos:
+1. Memoria Explicativa, que contenga los elementos técnicos necesarios para fundamentar su proposición.
+2. Descripción de los puntos y tramos de la poligonal que corresponda al nuevo límite urbano.
 3. Plano, que contenga su graficación.
 La proposición del nuevo límite urbano o la modificación del límite urbano existente, se someterá al mismo procedimiento contemplado para la tramitación y aprobación de un Plan Regulador Comunal, previo informe de la Secretaría Regional Ministerial de Agricultura, organismo que deberá emitirlo dentro del plazo de 15 días, contado desde que le sea requerido por la Municipalidad. Vencido dicho plazo, se tendrá por evacuado sin observaciones.
 Disposiciones complementarias
@@ -654,7 +618,8 @@ Artículo 2.1.37. Los Instrumentos de Planificación Territorial contemplarán p
 En predios que enfrenten vías expresas o troncales, los citados instrumentos preferentemente admitirán, dos o más tipos de uso de suelo, distintos del uso Espacio Público.
 Artículo 2.1.38. El Director de Obras Municipales podrá autorizar o aprobar cualquier solicitud referida a una o más edificaciones declaradas por la autoridad como de interés patrimonial cultural, tales como Monumentos Nacionales, inmuebles de conservación histórica y edificios pertenecientes a zonas típicas, sin que les sean aplicables las normas de seguridad contenidas en los Capítulos 2 y 3 del Título 4, siempre que se acompañe un estudio de seguridad que señale las condiciones contempladas para resguardar a los ocupantes.
 Asimismo, en estos casos el Director de Obras Municipales podrá autorizar excepciones a las disposiciones contenidas en el Capítulo 4 de este mismo Título.
-El propietario de una edificación que la considere de interés urbanístico para la Comuna donde ésta se emplaza, podrá solicitar al Concejo Municipal, mediante carta dirigida al Alcalde, la declaración de construcción de interés patrimonial cultural mediante su incorporación, como inmueble de conservación histórica, al Plan Regulador Comunal o Seccional correspondiente. Para tal efecto, el interesado deberá acompañar el informe de un arquitecto especificando las características de la edificación y las cualidades urbanísticas que respaldan la solicitud.
+El propietario de una edificación que la considere de interés urbanístico para la Comuna donde ésta se emplaza, podrá solicitar al Concejo Municipal, mediante carta dirigida al Alcalde, la declaración de construcción de interés patrimonial cultural mediante su incorporación, como inmueble de conservación histórica, al Plan Regulador Comunal o Seccional correspondiente.
+Para tal efecto, el interesado deberá acompañar el informe de un arquitecto especificando las características de la edificación y las cualidades urbanísticas que respaldan la solicitud.
 Artículo 2.1.39. La fijación de "Zonas de Remodelación" por los Municipios que tengan Plan Regulador Comunal, deberá ceñirse al procedimiento siguiente:
 1. Elaborar un Plan Seccional del área con los componentes que se señalan en el artículo 2.1.15. de la presente Ordenanza, que será propuesto para su aprobación por decreto supremo al Ministerio de Vivienda y Urbanismo, a través de la respectiva Secretaría Regional Ministerial, una vez informado por el Intendente e Instituciones Fiscales que se estime necesario. Las entidades consultadas tendrán un plazo máximo de 60 días para pronunciarse sobre dicho Plan Seccional, contados desde su recepción, vencido el cual, la falta de pronunciamiento será considerada como aprobación sin observaciones.
 2. En el decreto supremo se establecerán los plazos y demás condiciones que procedan, conforme al artículo 74 de la Ley General de Urbanismo y Construcciones.
@@ -731,7 +696,12 @@ ejecutar.".
 "Artículo 2.2.9. Las superficies destinadas a espacio público consultadas en los proyectos de loteo y demás casos contemplados en el artículo 2.2.4. anterior, pasarán a ser parte del Plan Regulador Comunal al cursarse la recepción definitiva de las obras de urbanización, momento en el cual se entenderá aprobado el plano de loteo para efectos de lo indicado en el artículo 69 de la Ley General de Urbanismo y Construcciones.
 En las comunas en que subsidiariamente cumplan la función de Plan Regulador Comunal las disposiciones del Plan Regulador Intercomunal o Metropolitano, los espacios públicos señalados en el inciso anterior pasarán a ser parte de dicho Plan, hasta que entre en vigencia el Plan Regulador Comunal, oportunidad en que se entenderán automáticamente incorporados a este último.
 Los originales de los planos de loteo o de subdivisión deberán archivarse en la Dirección de Obras Municipales y una copia oficial de los mismos en el Conservador de Bienes Raíces respectivo, enviándose además copias del mismo tenor, cuando no exista Plan Regulador Comunal, al Gobierno Regional, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y a la respectiva Secretaría Regional Ministerial del mismo Ministerio.".
-24.- Agrégase el siguiente nuevo artículo 2.3.1., pasando los actuales artículos 2.3.1., 2.3.2., 2.3.3., 2.3.4., 2.3.5., 2.3.6., 2.3.7., 2.3.8. y 2.3.9., a ser 2.3.2., 2.3.3., 2.3.4., 2.3.5., 2.3.6., 2.3.7., 2.3.8., 2.3.9. y 2.3.10., respectivamente:
+24.- Agrégase el siguiente nuevo artículo 2.3.1.,
+pasando los actuales artículos 2.3.1., 2.3.2.,
+2.3.3., 2.3.4., 2.3.5., 2.3.6., 2.3.7., 2.3.8. y
+2.3.9., a ser 2.3.2., 2.3.3., 2.3.4., 2.3.5.,
+2.3.6., 2.3.7., 2.3.8., 2.3.9. y 2.3.10.,
+respectivamente:
 "Artículo 2.3.1. La red vial pública será definida en los Instrumentos de Planificación Territorial correspondientes, fijando el trazado de las vías y su ancho, medido entre líneas oficiales, lo que se graficará en el plano respectivo.
 Para los fines previstos en el inciso anterior, los citados instrumentos definirán las vías conforme a la clasificación y a los criterios que disponen los artículos 2.3.2. y 2.3.3. de este mismo Capítulo, pudiendo asimilar las vías a las clases señaladas en dichos artículos aún cuando éstas no cumplan los anchos mínimos allí establecidos.
 En cada caso, los Planes Reguladores Comunales o Seccionales deberán considerar, además de las disposiciones técnicas propias de la ingeniería de tránsito, los conceptos urbanísticos que guían el desarrollo de los distintos sectores de las comunas y sus barrios, las características de las actividades urbanas que se emplazan en los bordes de las vías y la dotación de infraestructura prevista.".
@@ -780,12 +750,14 @@ En el fondo de los pasajes los sitios no requieren cumplir un frente predial mí
 La longitud de los pasajes se medirá en su eje, a partir de la línea oficial de la calle que les da acceso.
 La distancia desde el acceso a cualquier predio hasta la vía de circulación vehicular más próxima, no podrá ser superior a 100 m.
 Los pasajes peatonales exclusivos no deben constituirse como único acceso a las viviendas, salvo casos excepcionales.
-También como excepción, en los casos de construcciones interiores, los pasajes deben tener un ancho de hasta 3 m, o de hasta 2,5 m cuando sirven sólo a una vivienda interior. En estos casos, deberán contemplarse las servidumbres o servicios necesarios, según definición del arquitecto autor del proyecto o de las autoridades correspondientes, en su caso.
+También como excepción, en los casos de construcciones interiores, los pasajes deben tener un ancho de hasta 3 m, o de hasta 2,5 m cuando sirven sólo a una vivienda interior.
+En estos casos, deberán contemplarse las servidumbres o servicios necesarios, según definición del arquitecto autor del proyecto o de las autoridades correspondientes, en su caso.
 2. Pasajes en pendiente elevada: Son vías de uso público exclusivamente para la circulación peatonal ejecutadas en terrenos de pendiente promedio superior a 20%. Deben tener un ancho entre líneas oficiales no inferior a 4 m, con una faja pavimentada de un ancho no menor a 1,2 m dispuesta como escala, rampa o combinación de ambas.
 Deben tener pendientes no superiores a 60% para el caso de escaleras y de hasta 15% para las rampas.
 Donde se requiere encauzar aguas lluvias se deberá consultar badenes longitudinales para su encauzamiento.
 Artículo 2.3.4. El ancho mínimo entre líneas oficiales con que se deben proyectar los distintos tipos de vías públicas vehiculares y peatonales, con motivo de la urbanización de terrenos, será el que indique el respectivo Instrumento de Planificación Territorial o, en caso de no contemplarlo, el que se señala en la siguiente tabla:
-Desplazamiento Tipo Vía Bidireccional Unidireccional Vía expresa 50 m -
+Desplazamiento Tipo Vía Bidireccional Unidireccional
+Vía expresa 50 m .
 Vía troncal 30 m 20 m
 Vehicular Vía colectora 20 m 15 m
 Vía de servicio 15 m 15 m
@@ -824,7 +796,8 @@ Las disposiciones de este artículo son sin perjuicio de los requisitos especial
 29.- Reemplázase el artículo 2.5.1. por el siguiente:
 "Artículo 2.5.1. Los sitios eriazos al interior del área urbana deberán tener cierros levantados en su frente hacia espacios públicos, siendo responsabilidad de los propietarios mantenerlos en buen estado. Las características de los cierros podrán ser fijadas por el Plan Regulador Comunal o Seccional o por Ordenanzas Locales.".
 30.- Reemplázase el artículo 2.5.4. por el siguiente:
-"Artículo 2.5.4. La longitud de los ochavos podrá fijarse en cada caso por el Plan Regulador Comunal o Seccional. A falta de esta determinación, el Director de Obras Municipales podrá fijar la longitud del ochavo respectivo, la que podrá variar entre 4 m y 8 m y deberá consignarse en el Certificado de Informaciones Previas. En el caso que nada se diga, la longitud del ochavo será de 4 m.".
+"Artículo 2.5.4. La longitud de los ochavos podrá fijarse en cada caso por el Plan Regulador Comunal o Seccional. A falta de esta determinación, el Director de Obras Municipales podrá fijar la longitud del ochavo respectivo, la que podrá variar entre 4 m y 8 m y deberá consignarse en el Certificado de Informaciones Previas.
+En el caso que nada se diga, la longitud del ochavo será de 4 m.".
 31.- Reemplázase el artículo 2.5.6. por el siguiente:
 "Artículo 2.5.6. En la zona de aceras exteriores a un ochavo no podrá instalarse ningún elemento que obstruya la visual a nivel de primer piso.
 La citada zona comprende el área inscrita entre la línea de solera y la línea de ochavo definida conforme a esta Ordenanza, prolongada hasta las líneas de solera.
@@ -891,7 +864,8 @@ Artículo 2.6.12. Para los efectos de calcular la sombra proyectada sobre los pr
 2. Las sombras parciales podrán superar hasta en 100 m2 o hasta en 1/6 la cantidad de sombra proyectada por el volumen teórico en cada orientación, cuando en el predio vecino el citado instrumento admita edificaciones de hasta 5 pisos.
 En ningún caso el proyecto podrá superar la superficie de sombra total producida por el volumen teórico edificable en el predio, así como tampoco su altura.
 Artículo 2.6.13. La sombra proyectada, tanto del proyecto como del volumen teórico, podrá calcularse utilizando el siguiente procedimiento:
-1. En cada orientación, la sombra se proyectará sobre un plano horizontal imaginario ubicado en el nivel medio del propio terreno, siempre que su pendiente promedio no supere el 10%. El citado nivel medio corresponderá al suelo natural o a la altura máxima de la edificación continua, en su caso.
+1. En cada orientación, la sombra se proyectará sobre un plano horizontal imaginario ubicado en el nivel medio del propio terreno, siempre que su pendiente promedio no supere el 10%.
+El citado nivel medio corresponderá al suelo natural o a la altura máxima de la edificación continua, en su caso.
 2. En terrenos que tengan una pendiente promedio superior al 10% la sombra proyectada se calculará sobre un plano paralelo a la pendiente promedio para cada orientación.
 3. En edificios de planta ortogonal se podrá tomar la orientación predominante de cada fachada.
 4. Las superficies de sombra se trazarán sobre el plano sólo en las orientaciones sur, oriente y poniente, abatiendo los vértices superiores de los volúmenes según el ángulo, con respecto a la horizontal y expresado en grados sexagesimales, que para cada caso señala la siguiente tabla:
@@ -921,8 +895,7 @@ Artículo 2.6.17. Los proyectos acogidos a la ley Nº 19.537, sobre copropiedad 
 En estos casos, el proyecto deberá asimilar los anchos de las vías conforme a la tipología que establece el artículo 2.3.4. de este mismo Título y el pavimento de las mismas se ejecutará conforme a las especificaciones mínimas que señalan los incisos quinto y siguientes del artículo 3.2.5., las cuales podrán ser modificadas por el arquitecto del proyecto, siempre que se aseguren condiciones similares en cuanto a resistencia y durabilidad.
 Las obras de pavimentación señaladas no requerirán permisos especiales o la aprobación de un proyecto de las mismas, y serán recepcionadas por la Dirección de Obras Municipales bajo el carácter de obras complementarias.
 Artículo 2.6.18. En la tramitación de solicitudes de proyectos acogidos a Conjunto Armónico, sólo le corresponde intervenir al Director de Obras Municipales, quien verificará como parte del proceso normal de revisión que el proyecto cumple las condiciones para acogerse a tales disposiciones, todo ello sin perjuicio de las revisiones que, en su caso, correspondan a los revisores independientes.".
-38.- Reemplázase el artículo 2.7.2., por el
-siguiente:
+38.- Reemplázase el artículo 2.7.2., por el siguiente:
 "Artículo 2.7.2. Se podrá autorizar una construcción que comunique inmuebles que se enfrenten en ambos costados sobre una vía pública, previa concesión otorgada por la Municipalidad correspondiente, siempre que con ello no se afecte negativamente las condiciones físicas y ambientales del entorno, según lo defina el Plan Regulador Comunal o el Plan Seccional, cumpliendo además los siguientes requisitos técnicos:
 1. Que la altura libre bajo la construcción, en ninguno de sus puntos, sea inferior a 6m.
 2. Que la construcción no consulte apoyos intermedios en el espacio público, salvo que para dichos apoyos se cuente con una concesión de la Municipalidad.
@@ -981,8 +954,7 @@ plano indicando sus características.
 "En caso que el Director de Obras Municipales tuviere observaciones respecto a los anteproyectos o proyectos sometidos a su aprobación se estará al procedimiento previsto en el artículo 1.4.9. de esta Ordenanza.
 Si se hubiere aprobado previamente un anteproyecto y el revisor independiente declara en el informe favorable que el proyecto se ajusta íntegramente al anteproyecto, el Director de Obras Municipales omitirá la verificación de los antecedentes y otorgará el permiso sin más trámite, sin perjuicio de lo dispuesto en el inciso cuarto del artículo 116 Bis A) de la Ley General de Urbanismo y Construcciones.
 Para la determinación de los derechos municipales se estará al procedimiento indicado en el artículo 5.1.14.. En caso que el proyecto cuente con informe de revisor independiente los derechos municipales se rebajarán en un 30%.".
-49.- Reemplázase el artículo 3.1.9., por el
-siguiente:
+49.- Reemplázase el artículo 3.1.9., por el siguiente:
 "Artículo 3.1.9. Si después de concedido el permiso de loteo o urbanización, o con construcción simultánea, y antes de la recepción definitiva de las obras, hubiere necesidad de introducir modificaciones o variantes en el proyecto o en la ejecución de las obras, deberán presentarse ante el Director de Obras Municipales los siguientes antecedentes:
 1. Solicitud de modificación, firmada por el propietario y el arquitecto proyectista.
 2. Lista de los documentos que se agregan, se reemplazan o se eliminan con respecto al expediente original, firmada por el arquitecto.
@@ -992,8 +964,7 @@ siguiente:
 6. Presupuesto de las modificaciones, cuando proceda.
 7. Fotocopia de los permisos que se solicita modificar.
 Una vez aprobados, y para todos los efectos legales, los nuevos antecedentes reemplazarán a los documentos originales.".
-50.- Reemplázase el artículo 3.2.5., por el
-siguiente:
+50.- Reemplázase el artículo 3.2.5., por el siguiente:
 "Artículo 3.2.5. La pavimentación de las vías de tránsito público y sus obras complementarias vinculadas a la urbanización de un terreno, serán de cargo del urbanizador, conforme al artículo 2.2.4. de esta Ordenanza y se ejecutarán según las normas y especificaciones técnicas señaladas en este Capítulo, sin perjuicio del cumplimiento de las demás exigencias que sobre la misma materia se deriven de la aplicación de la Ley de Pavimentación Comunal.
 Las especificaciones de los pavimentos de las calzadas y veredas los determinará el Servicio Regional de Vivienda y Urbanización (Serviu) o la Municipalidad de Santiago en su territorio jurisdiccional.
 No obstante, el ancho mínimo exigible para los pavimentos de las calzadas y veredas de los distintos tipos de vías, no podrá ser inferior al que se indica para cada caso en la tabla siguiente:
@@ -1007,23 +978,21 @@ Pasajes 3 m
 Peatonal Pasajes en pendiente 1,2 m
 elevada
 El pavimento de las calzadas de las vías vehiculares y de los pasajes será de carácter definitivo y se ejecutará como mínimo de hormigón de cemento vibrado de 0,12 m de espesor o de concreto asfáltico en caliente de características tales que aseguren una vida útil equivalente a la solución en hormigón antes señalada.
-El perfil longitudinal de las soleras será por lo general paralelo al de la línea de edificación. La pendiente transversal de la vereda no será menor de 2%. Las dimensiones y pendientes de las rampas de transición para el paso de vehículos serán fijadas por los Instrumentos de Planificación Territorial en forma de prevenir posibles accidentes a los peatones.
+El perfil longitudinal de las soleras será por lo general paralelo al de la línea de edificación. La pendiente transversal de la vereda no será menor de 2%.
+Las dimensiones y pendientes de las rampas de transición para el paso de vehículos serán fijadas por los Instrumentos de Planificación Territorial en forma de prevenir posibles accidentes a los peatones.
 El pavimento de las veredas estará constituido por una carpeta, colocada sobre una base granular o de otro material de superior calidad. Dicha carpeta podrá ser ejecutada en alguna de las siguientes soluciones:
 - Baldosas confinadas por solerillas o soleras.
-- Hormigón de cemento vibrado de no menos de 0,07 m de espesor, ni de grado inferior a H-
-20.
+- Hormigón de cemento vibrado de no menos de 0,07 m de espesor, ni de grado inferior a H- 20.
 - Concreto asfáltico en caliente de 0,03 m de espesor mínimo, entre solerillas prefabricadas de hormigón o similares.
 - Adoquines trabados de hormigón compactado o vibrado de no menos de 0,06 m de espesor, con solerillas como restricción de borde.
 - En las secciones en que las veredas tengan que soportar el paso de vehículos, el pavimento deberá reforzarse por el propietario del predio respectivo en forma que asegure su duración y buena conservación.
 - Cuando hubiere diferencia de nivel entre dos partes de una vereda, la transición se hará por medio de un plano inclinado con pendientes máximas de 15%, salvo casos extraordinarios en que el Director de Obras Municipales podrá autorizar exceder ese límite y aún permitir el empleo de gradas.".
 51.- Reemplázase en el artículo 3.2.7. y en los números 1, 2 y 3 del artículo 3.2.8., la palabra "aceras" por "veredas".
-52.- Reemplázase el artículo 3.2.10. por el
-siguiente:
+52.- Reemplázase el artículo 3.2.10. por el siguiente:
 "Artículo 3.2.10. Cuando una zona urbanizada sea atravesada por acequias o canales de regadío, el urbanizador hará las canalizaciones necesarias en forma de alejar todo peligro para la salud y seguridad públicas.
 Sin perjuicio de lo expuesto en el inciso anterior, la autoridad sanitaria reglamentará la forma y condiciones en que los canales de regadío puedan atravesar sectores poblados.
 El riego de las plazas, jardines y huertos, se hará siempre usando aguas que no contravengan las disposiciones sanitarias vigentes.".
-53.- Reemplázase el artículo 3.2.11., por el
-siguiente:
+53.- Reemplázase el artículo 3.2.11., por el siguiente:
 "Artículo 3.2.11. El urbanizador deberá ejecutar a su costa las plantaciones y obras de ornato correspondientes, como parte de las obras de urbanización señaladas en el artículo 2.2.4. de esta Ordenanza, en conformidad a las disposiciones que al respecto establezca el Plan Regulador Comunal o Seccional, sin perjuicio de las normas complementarias que sobre mobiliario urbano y elementos similares puedan contener las ordenanzas locales.".
 54.- Agrégase al artículo 3.4.1. el inciso cuarto siguiente:
 "Los plazos dispuestos en el artículo 118 de la Ley General de Urbanismo y Construcciones serán aplicables al caso de las recepciones definitivas parciales o totales.".
@@ -1032,21 +1001,20 @@ siguiente:
 Si el proyecto de loteo permite la recepción por partes, el Director de Obras Municipales emitirá un certificado de recepción definitiva parcial de las obras efectivamente ejecutadas.
 Si la ejecución de las obras de urbanización hubiere sido garantizada, el Director de Obras Municipales postergará la emisión del certificado de recepción hasta su ejecución y entretanto emitirá un certificado de urbanización garantizada. Junto con la emisión de cualquiera de los certificados aludidos, el Director de Obras Municipales estampará, en el mismo plano de loteo aprobado, su autorización expresa para transferir el dominio de los lotes resultantes.
 Artículo 3.4.4. En igual forma que lo indicado en el artículo anterior se entenderá recibida la apertura de nuevas calles de tránsito público y cualquier otra gestión que requiera la ejecución de obras de urbanización.".
-56.- Reemplázase la numeración del artículo 3.4.6.
-por 3.4.5. y reemplázase el artículo 3.4.7. por el nuevo artículo 3.4.6. siguiente:
+56.- Reemplázase la numeración del artículo 3.4.6. por 3.4.5. y reemplázase el artículo 3.4.7. por el nuevo artículo 3.4.6. siguiente:
 "Artículo 3.4.6. Los Notarios no autorizarán escrituras de transferencias de dominio de todo o parte de un terreno loteado, ni los Conservadores de Bienes Raíces inscribirán transferencias de dominio de los lotes si en el plano general de loteo aprobado no figura la autorización expresa del Director de Obras Municipales para transferir el dominio de los lotes resultantes por encontrarse ejecutadas o garantizadas las obras de urbanización correspondientes.
 En caso de recepción definitiva parcial, la autorización para transferir podrá recaer sobre la parte cuyas obras de urbanización se han ejecutado o garantizado.
 La restricción indicada en el inciso primero de este artículo no afectará el archivo de planos de loteo o subdivisión. Tampoco afectará la inscripción de transferencias de dominio de lotes resultantes de subdivisiones, siempre que el plano aprobado especifique que se trata de una subdivisión y no de un loteo.".
 57.- Reemplázanse los artículos 4.1.1. al 4.1.3., por los siguientes:
 "Artículo 4.1.1. En las edificaciones o parte de ellas destinadas a vivienda, hospedaje, oficinas, y comercio, se considerarán:
-1. Locales habitables: los destinados a la permanencia de personas, tales como:
-dormitorios o habitaciones, comedores, salas de estar, oficinas, consultorios, salas de reunión y salas de venta.
+1. Locales habitables: los destinados a la permanencia de personas, tales como: dormitorios o habitaciones, comedores, salas de estar, oficinas, consultorios, salas de reunión y salas de venta.
 2. Locales no habitables : los destinados al tránsito o estadía esporádica de personas, tales como cuartos de baño, cocinas, salas de vestir, lavaderos, vestíbulos, galerías o pasillos.
 Los locales habitables tendrán una altura mínima de piso a cielo, medida en obra terminada, de 2,35 m, salvo bajo pasadas de vigas, instalaciones horizontales, y áreas menores de recintos ubicados directamente bajo techumbres inclinadas.
 La medida vertical mínima de obra terminada en pasadas peatonales bajo vigas o instalaciones horizontales será de 2 m.
 El estándar de terminaciones de las edificaciones que contemplen locales habitables no podrá ser inferior a las definidas en esta Ordenanza cómo obra gruesa habitable.
 Se exceptúan de las disposiciones de este artículo los recintos de cualquier tipo destinados a bodega o instalación de maquinaria y los lugares de registro o mantención de instalaciones.
-Artículo 4.1.2. Los locales habitables deberán tener, al menos, una ventana que permita la entrada de aire y luz del exterior. Sin embargo, se admitirán ventanas fijas selladas siempre que se contemplen ductos de ventilación adecuados o sistemas de aire acondicionado conectados a grupo electrógeno automático y que no se trate de dormitorios o recintos en los que se consulten artefactos de combustión de cualquier tipo. Asimismo, las salas de reunión o de venta y los locales de cualquier tipo pertenecientes a un centro comercial cerrado, podrán no consultar ventana siempre que dispongan de un sistema de climatización artificial.
+Artículo 4.1.2. Los locales habitables deberán tener, al menos, una ventana que permita la entrada de aire y luz del exterior. Sin embargo, se admitirán ventanas fijas selladas siempre que se contemplen ductos de ventilación adecuados o sistemas de aire acondicionado conectados a grupo electrógeno automático y que no se trate de dormitorios o recintos en los que se consulten artefactos de combustión de cualquier tipo.
+Asimismo, las salas de reunión o de venta y los locales de cualquier tipo pertenecientes a un centro comercial cerrado, podrán no consultar ventana siempre que dispongan de un sistema de climatización artificial.
 Los locales no habitables sin ventanas o con ventanas fijas deberán ventilarse a través de un local habitable, o bien contemplar algún sistema de renovación de aire.
 Artículo 4.1.3. No obstante lo dispuesto en el artículo anterior, los cuartos de baño y las cocinas, cuando no contemplen ventana al exterior que permita la renovación de aire, deberán ventilarse mediante un ducto, individual o colectivo, de sección libre no interrumpida de, al menos, 0,16 m2.
 Estos ductos serán exclusivos para ventilación, no podrán servir a baños y cocinas simultáneamente y deberán indicarse en los planos de planta de arquitectura y de estructura del proyecto.
@@ -1071,7 +1039,8 @@ d) Reemplázanse los números 9, 10 y 11, por los siguientes:
 61.- Agrégase a continuación del artículo 4.1.10., el siguiente nuevo artículo:
 "Artículo 4.1.11. Los requerimientos mínimos de ascensores para los edificios serán los siguientes:
 1. Dotación:
-a) Los edificios de 5 o más pisos de altura deberán contemplar al menos dos ascensores con parada y acceso para todos los usuarios en todos los pisos con acceso a unidades que contemplen recintos habitables, uno de los cuales deberá cumplir con las dimensiones de cabina establecidas en el número 2 de este artículo.
+a) Los edificios de 5 o más pisos de altura
+deberán contemplar al menos dos ascensores con parada y acceso para todos los usuarios en todos los pisos con acceso a unidades que contemplen recintos habitables, uno de los cuales deberá cumplir con las dimensiones de cabina establecidas en el número 2 de este artículo.
 En los edificios con dos o más subterráneos el ascensor de mayor capacidad deberá atender a cada uno de ellos.
 Tratándose de ampliaciones de un piso adicional se admitirá que dicho piso no contemple acceso a ascensores.
 b) Se exceptúan de lo indicado en la letra a) precedente los edificios de vivienda de hasta 8 pisos cuya superficie útil a servir por los ascensores, en cada piso, sea inferior a 250 m2, los que podrán consultar sólo un ascensor, el cual deberá cumplir con las dimensiones horizontales de cabina establecidas en el número 2. de este artículo.
@@ -1101,7 +1070,8 @@ a) El intervalo de tiempo medio de partida en el piso de acceso no podrá ser su
 b) El tiempo máximo de evacuación correspondiente a la capacidad de transporte de la instalación no podrá ser superior a 45 minutos.
 c) La capacidad de transporte de la instalación, medida según el porcentaje del total de usuarios que pueda transportar en un período de 5 minutos, no podrá ser inferior al 12%, sobre y bajo el acceso principal.
 Los planos y especificaciones técnicas de la instalación de ascensores, sean éstos requeridos o adicionales, suscritos por el fabricante o representante oficial, deberán incorporarse al expediente del proyecto con anterioridad a la recepción definitiva de las obras.
-La cantidad, disposición, capacidad y características de los ascensores que excedan la dotación mínima antes descrita, o los contemplados en edificios que no los requieran conforme a este artículo, serán las que determine el arquitecto del proyecto. Estas instalaciones deberán cumplir sólo con las especificaciones del fabricante.
+La cantidad, disposición, capacidad y características de los ascensores que excedan la dotación mínima antes descrita, o los contemplados en edificios que no los requieran conforme a este artículo, serán las que determine el arquitecto del proyecto.
+Estas instalaciones deberán cumplir sólo con las especificaciones del fabricante.
 Artículo 4.1.12. Todas las instalaciones mecánicas, cuyo funcionamiento pueda producir ruidos o vibraciones molestas a los moradores del edificio, deberán consultar la aislación acústica necesaria y los dispositivos especiales que impidan las trepidaciones.
 Artículo 4.1.13. Los edificios no contiguos que forman parte de un mismo proyecto, deberán contemplar una distancia mínima libre horizontal frente a las fachadas que contemplen vanos de recintos habitables, equivalente a 1/4, 1/3 o 1/2 de la altura del respectivo piso en relación al suelo natural, según se trate de edificaciones ubicadas en la zona norte, centro o sur, conforme se definen en la tabla de rasantes del artículo 2.6.3. de esta Ordenanza. Dicha distancia libre se medirá en forma perpendicular a la fachada respectiva.
 En el caso de fachadas que contemplen sectores con vanos de recintos habitables y otros sin ellos, la distancia mínima horizontal antes señalada deberá cumplirse sólo en el sector que contempla dichos vanos.
@@ -1115,8 +1085,7 @@ Sobre 7,0 m 8,0 m 4,0 m
 Los Planes Reguladores Comunales, según sean las características ambientales, topográficas o de asoleamiento, podrán disponer mayores exigencias que las señaladas en este artículo.
 Artículo 4.1.14. Las fachadas de un mismo edificio colectivo con vanos de recintos habitables deberán contemplar entre ellas una distancia mínima libre horizontal de 6 m, y las fachadas o sectores de ellas sin dichos vanos deberán conservar una distancia mínima libre horizontal de 3 m, en ambos casos medida en forma perpendicular a los vanos o la fachada respectiva.
 Se exceptúan de la distancia mínima indicada en el inciso anterior las fachadas sin vanos y las fachadas con vanos de recintos no habitables cuyos vanos estén ubicados a más de 1,60 m de altura con respecto al piso del recinto.".
-62.- Reemplázase el artículo 4.2.1., por los
-siguientes artículos, precedidos de los acápites que en cada caso se indica:
+62.- Reemplázase el artículo 4.2.1., por los siguientes artículos, precedidos de los acápites que en cada caso se indica:
 "Disposiciones generales
 Artículo 4.2.1. Las disposiciones de este Capítulo tendrán el siguiente ámbito de aplicación:
 1. Áreas de uso común de edificaciones colectivas.
@@ -1224,7 +1193,9 @@ Desde 301 hasta 400 2 1,30 m
 Desde 401 hasta 500 2 1,40 m
 Desde 501 hasta 700 2 1,50 m
 Desde 701 hasta 1.000 2 1,60 m
-Cuando la carga de ocupación de una edificación sea superior a 1.000 personas deberá adjuntarse al proyecto un Estudio de Evacuación que determine la cantidad, disposición y características de las escaleras necesarias sobre las requeridas según la tabla anterior. Cuando se requieran dos o más escaleras, estas deberán disponerse de manera tal que constituyan vías de evacuación independientes y aisladas entre sí. Tratándose de escaleras contiguas deberán estar separadas por muros con resistencia mínima al fuego según el artículo 4.3.3. de este mismo Título. Artículo 4.2.11. Las escaleras de evacuación deben consultar pasamanos en un costado a lo menos y cumplir además los siguientes requerimientos:
+Cuando la carga de ocupación de una edificación sea superior a 1.000 personas deberá adjuntarse al proyecto un Estudio de Evacuación que determine la cantidad, disposición y características de las escaleras necesarias sobre las requeridas según la tabla anterior.
+Cuando se requieran dos o más escaleras, estas deberán disponerse de manera tal que constituyan vías de evacuación independientes y aisladas entre sí. Tratándose de escaleras contiguas deberán estar separadas por muros con resistencia mínima al fuego según el artículo 4.3.3. de este mismo Título.
+Artículo 4.2.11. Las escaleras de evacuación deben consultar pasamanos en un costado a lo menos y cumplir además los siguientes requerimientos:
 1. En los tramos inclinados el pasamanos debe ubicarse a una altura de entre 0,85 m y 1,05 m y en los descansos o vestíbulos a una altura de entre 0,95 m y 1,05 m.
 2. Los peldaños tendrán un ancho de huella no inferior a 0,28 m en proyección horizontal y una altura de contrahuella no mayor a 0,18 m ni menor a 0,13 m. Esta norma deberá cumplirse en cualquier peldaño que forme parte de una vía de evacuación.
 3. En las escaleras que forman parte de una zona vertical de seguridad los tramos deben ser rectos y las huellas de los peldaños y descansos deben ser antideslizantes.
@@ -1314,8 +1285,7 @@ telas a la acción de una llama.
 - Normas sobre señalización en edificios:
 NCh 2111 Señales de seguridad.
 NCh 2189 Condiciones básicas.
-- Normas sobre elementos de protección y combate
-contra incendios:
+- Normas sobre elementos de protección y combate contra incendios:
 NCh 1429 Extintores portátiles - Terminología y
 definiciones.
 NCh 1430 Extintores portátiles - Características
@@ -1325,13 +1295,14 @@ extintores portátiles.
 NCh 1646 Grifo de incendio - Tipo columna de 100
 mm - Diámetro nominal.
 - Normas sobre rociadores automáticos:
-NCh 2095/1 Sistemas de rociadores -
+NCh 2095/1 Sistemas de rociadores .
 Parte 1: Terminología, características y
 clasificación.
 No obstante lo dispuesto en el inciso anterior, habrá un "Listado Oficial de Comportamiento al Fuego", confeccionado por el Ministerio de Vivienda y Urbanismo o por la entidad que éste determine, en el cual se registrarán, mediante valores representativos, las cualidades frente a la acción del fuego de los materiales, elementos y componentes utilizados en la actividad de la construcción.
 Las características de comportamiento al fuego de los materiales, elementos y componentes utilizados en la construcción, exigidas expresamente en esta Ordenanza, que no se encuentren incluidas en el Listado Oficial de Comportamiento al Fuego, deberán acreditarse mediante el certificado de ensaye correspondiente emitido por alguna Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción.
-Aquellos proyectos que cuenten con un Estudio de Seguridad podrán utilizar materiales, elementos y componentes cuyo comportamiento al fuego se acredite mediante certificado de ensayes expedido por entidades extranjeras, reconocidas internacionalmente y que efectúen los ensayes bajo normas de la Asociación Americana de Pruebas de Materiales - American Society for Testing and Materials (ASTM), de Laboratorios Aseguradores - Underwriter Laboratories (UL) o del Comité de Normas Alemán - Deutscher Normenausschuss (Normas DIN).
-Mientras no se dicten las demás Normas Técnicas Oficiales sobre sistemas de rociadores, los Estudios de Seguridad podrán utilizar las normas NFPA 13 de la Asociación Nacional de Protección contra el Fuego - National Fire Protection Association (N.F.P.A.).
+Aquellos proyectos que cuenten con un Estudio de Seguridad podrán utilizar materiales, elementos y componentes cuyo comportamiento al fuego se acredite mediante certificado de ensayes expedido por entidades extranjeras, reconocidas internacionalmente y que efectúen los ensayes bajo normas de la Asociación Americana de Pruebas de Materiales . American Society for Testing and Materials (ASTM), de Laboratorios Aseguradores . Underwriter Laboratories (UL) o del Comité de Normas Alemán . Deutscher Normenausschuss (Normas DIN).
+Mientras no se dicten las demás Normas Técnicas Oficiales sobre sistemas de rociadores, los Estudios de Seguridad podrán utilizar las normas NFPA 13 de la Asociación Nacional de Protección contra el Fuego .
+National Fire Protection Association (N.F.P.A.).
 Si al solicitarse la recepción definitiva de una edificación, alguno de los elementos, materiales o componentes utilizados en ésta no figura en el Listado Oficial de Comportamiento al Fuego y no cuenta con certificación oficial conforme a este artículo, se deberá presentar una certificación de un profesional especialista, asimilando el elemento, material o componente propuesto a alguno de los tipos que indica el artículo 4.3.3. de este mismo Capítulo y adjuntar la certificación de éstos en el país de origen. Si no fuere posible tal asimilación, el Director de Obras Municipales exigirá que se presente una certificación de ensaye de laboratorio emitido por una Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción.
 Para los efectos del presente Capítulo, se entenderá por componente, aquel producto destinado a la construcción que antes de su instalación presenta su forma definitiva, pero que sólo funciona conectado o formando parte de un elemento, tales como cerraduras, herrajes y rociadores.".
 64.- Reemplázase el inciso primero del artículo 4.3.3., por el siguiente:
@@ -1343,7 +1314,8 @@ edificio (m2) 1 2 3 4 5 6 7 o más
 Habitacional Cualquiera d d c c b a a
 66.- Reemplázase el inciso cuarto del artículo 4.3.4. por el siguiente:
 "Para los destinos indicados en la TABLA 3, cuando no se presente un Estudio de Carga Combustible, la edificación deberá proyectarse y construirse de acuerdo al tipo a.".
-67.- Elimínase el inciso quinto del artículo 4.3.4. 68.- Modifícase el artículo 4.3.5. de la siguiente forma:
+67.- Elimínase el inciso quinto del artículo 4.3.4.
+68.- Modifícase el artículo 4.3.5. de la siguiente forma:
 a) Agrégase en el número 1., en punto seguido, lo siguiente:
 "Se exceptúan de lo anterior las estructuras de un solo piso, cualquiera sea su altura, cuya densidad de carga combustible media sea inferior a 500 MJ/m2, las que se considerarán de 1 piso para los efectos de este Capítulo, siempre que no contemplen altillos o superficies intermedias entre el piso y el cielo.".
 b) Reemplázase en el número 6. la expresión:
@@ -1361,8 +1333,7 @@ Se exceptúan de lo indicado en el inciso anterior los edificios que cuenten con
 6. En los edificios que consulten zonas verticales de seguridad, tanto superiores como inferiores, éstas deberán evacuar hacia el nivel de acceso del edificio no teniendo continuidad entre ellas.
 7. Las zonas verticales de seguridad no deberán contener ningún tipo de instalaciones en su interior, tales como: cuarto de útiles de limpieza, ductos de basura, de aire acondicionado, de conducciones de gas o electricidad, gabinete con bocas de salidas de red húmeda o red seca y ascensores o montacargas. Se exceptúan las instalaciones selladas de agua y las instalaciones de emergencia propias de la caja de escalera, tales como presurización e iluminación, siempre que no afecten el ancho mínimo requerido.
 8. Los edificios con escaleras presurizadas que requieran red seca y red húmeda deberán disponer las conexiones de éstas, en cada piso, en un vestíbulo contiguo a la escalera presurizada y protegido contra el fuego, en los mismos términos que la caja de la escalera. Dicho vestíbulo tendrá un ancho no inferior a 1,10 m y un largo no inferior a 1,60 m, medido en el sentido del recorrido y su puerta de entrada deberá tener las mismas características que la puerta de entrada a la escalera, conforme al número 4. anterior.".
-74.- Reemplázase el artículo 4.3.8., por el
-siguiente:
+74.- Reemplázase el artículo 4.3.8., por el siguiente:
 "Artículo 4.3.8. En todo edificio de 5 o más pisos de altura cuya carga de ocupación sea superior a 200 personas, se deberá instalar un sistema automático que permita detectar oportunamente cualquier principio de incendio y un sistema de alarma que permita, en caso de emergencia, alertar a los usuarios en forma progresiva y zonificada según convenga.".
 75.- Reemplázanse los números 1. y 2. del artículo 4.3.9. por los siguientes números 1., 2., 3. y 4.:
 "1. Red Seca: Todo edificio de 5 o más pisos deberá contar con la instalación de una red metálica independiente para agua, con válvula de retención, de uso exclusivo del Cuerpo de Bomberos, de fácil acceso en la boca de la entrada, para conexión de los carros bomba. Las características técnicas de esta red serán las especificadas en el Manual de Normas Técnicas para la Realización de las Instalaciones de Agua Potable y Alcantarillado, aprobado por D.S.Nº 70, del Ministerio de Obras Públicas, de 1981, y sus modificaciones o complementaciones.
@@ -1374,12 +1345,10 @@ La primera tendrá color rojo y la segunda color azul.".
 "Se dispondrá, además, de un tablero de desconexión del sistema central de aire acondicionado ubicado adyacente al tablero general eléctrico.".
 77.- Reemplázase el inciso segundo del artículo 4.3.14., por el siguiente:
 "En los muros cortafuego no podrán traspasarse elementos ni empotrarse materiales que rebajen su resistencia al fuego a un valor menor al exigido en la tabla del artículo 4.3.3, salvo en el caso de los ductos de instalaciones que deberán cumplir, a lo menos, con la mitad de la resistencia al fuego requerida para los elementos que traspasan.".
-78.- Sustitúyase el artículo 4.3.15., por el
-siguiente:
+78.- Sustitúyase el artículo 4.3.15., por el siguiente:
 "Artículo 4.3.15. Todo ducto de humo deberá salir verticalmente al exterior y sobrepasar la cubierta en al menos 1,5 m, salvo que se trate de viviendas unifamiliares en las que dicha altura podrá ser menor.
 Los ductos de hornos, calderas o chimeneas de carácter industrial se construirán con elementos cuya resistencia mínima al fuego corresponda a la clase F-60, no permitiéndose la colocación de elementos de madera a una distancia menor de 0,20 m de dichos ductos y a menos de 0,60 m de cualquier hogar de chimenea.".
-79.- Reemplázase el artículo 4.3.19., por el
-siguiente:
+79.- Reemplázase el artículo 4.3.19., por el siguiente:
 "Artículo 4.3.19. Los ductos de ventilación ambiental, exceptuados los de aire acondicionado, serán de material con resistencia mínima a la acción del fuego correspondiente a la mitad de la requerida para el recinto en que se ubican, y no contendrán cañerías ni conducciones de instalaciones de ninguna especie.
 Los ductos colectivos de campanas de cocina, y aquellos de uso industrial, tales como los de cocinas de restaurantes, colegios, hoteles, y similares, deberán contemplar registros que permitan mantenerlos interiormente libres de adherencias grasas.".
 80.- En el artículo 4.3.21., reemplázanse las expresiones que a continuación se señalan, por las que en cada caso se indican:
@@ -1387,12 +1356,10 @@ a) En el inciso primero, la expresión "inciso quinto del artículo 2.6.3." por 
 b) En el inciso segundo, la expresión "los incisos quinto y séptimo del artículo 2.6.3." por "el artículo 2.6.3.".
 c) En el número 1. del inciso sexto, la expresión "inciso séptimo del artículo 2.6.3." por "artículo 2.6.3.".
 d) En el inciso séptimo, la expresión "los incisos séptimo y octavo del artículo 2.6.3." por "el artículo 2.6.3.".
-81.- Reemplázase el artículo 4.3.22., por el
-siguiente:
+81.- Reemplázase el artículo 4.3.22., por el siguiente:
 "Artículo 4.3.22. Será obligatorio el uso de sistemas de protección activa en las edificaciones de 3 o más pisos destinadas a la permanencia de personas, en los casos que no pueda garantizarse la evacuación de los ocupantes por sus propios medios o en los que por razones de seguridad se contemplen cierres no controlables por sus ocupantes, tales como sectores de enfermos no ambulatorios en hospitales, locales para el cuidado de personas con serias patologías mentales, lugares de detención o reclusión de personas, y similares.
 Se exceptúan de lo señalado en el inciso anterior las edificaciones cuya carga de ocupación sea inferior a 50 personas.".
-82.- Reemplázase el artículo 4.3.24., por el
-siguiente:
+82.- Reemplázase el artículo 4.3.24., por el siguiente:
 "Artículo 4.3.24. Toda edificación podrá ser subdividida en compartimentos independientes, mediante muros de compartimentación que cumplan con una resistencia al fuego F-120 o superior.
 En tales muros se admitirán puertas o tapas de registro, siempre que tengan una resistencia al fuego de a lo menos F-60 y, en el caso de las puertas, contemplen cierre automático.
 La compartimentación permitirá independizar áreas dentro de un mismo edificio con el fin de mejorar sus condiciones de seguridad y reducir la superficie de cálculo para los efectos de la aplicación de las tablas del artículo 4.3.4 de este mismo Capítulo.".
@@ -1419,8 +1386,7 @@ Artículo 4.3.28. Deben contar con un grifo de agua contra incendio conectado a 
 Artículo 4.3.29. Todo edificio o local de uso público, incluidas sus dependencias, instalaciones y equipos, podrá ser inspeccionado periódicamente por la Dirección de Obras Municipales después de haber sido recepcionado en forma definitiva total o parcial, con el propósito de verificar el cumplimiento de las normas sobre condiciones de seguridad general y de seguridad contra incendio contenidas en el presente Título.
 Los inspectores de la Dirección de Obras Municipales podrán ser acompañados por miembros designados por la Superintendencia del Cuerpo de Bomberos, debidamente acreditados. Será deber del propietario mantener el edificio o local accesible y expuesto a los propósitos de la inspección.
 El entorpecimiento de la labor de inspección periódica, el entrabamiento al libre acceso de los citados funcionarios y la constatación de infracciones a las normas contenidas en el presente Título que impliquen un riesgo no cubierto, será motivo suficiente para aplicar lo prescrito en el artículo 1.3.1. de la presente Ordenanza.".
-84.- Sustitúyese el artículo 4.4.1., por el
-siguiente:
+84.- Sustitúyese el artículo 4.4.1., por el siguiente:
 "Artículo 4.4.1. Los edificios que contemplen asistencia hospitalaria deberán cumplir para su funcionamiento, además de las normas que les sean aplicables de esta Ordenanza, con las disposiciones del Código Sanitario, en todo aquello que no se contravenga con ésta.
 Deberán contar con un recinto destinado a servicios higiénicos para personas con discapacidad, que permita el ingreso y circulación de una silla de ruedas, los siguientes establecimientos:
 1. Los consultorios y policlínicos.
@@ -1430,10 +1396,11 @@ Deberán contar con un recinto destinado a servicios higiénicos para personas c
 86.- Reemplázase el inciso primero del artículo 4.4.2. por el siguiente:
 "Los consultorios y policlínicos deberán tener salas de espera para el público; salas para la atención de pacientes, independientes de las primeras; salas para médicos, para personal auxiliar, para farmacia y servicios higiénicos independientes para el personal y para los pacientes.".
 87.- Elimínase el inciso segundo del artículo 4.4.2., pasando los actuales incisos tercero, cuarto y quinto, a ser incisos segundo, tercero y cuarto, respectivamente.
-88.- Reemplázase el artículo 4.6.1., por el
-siguiente:
+88.- Reemplázase el artículo 4.6.1., por el siguiente:
 "Artículo 4.6.1. Estos edificios deben cumplir, en cuanto les sean aplicables, las disposiciones generales de esta Ordenanza, en especial las relativas a edificios de uso público y las señaladas en los Capítulos 1, 2 y 3 de este mismo Título.".
-89.- Reemplázase en el Título 4 la denominación del CAPITULO 8 "BAÑOS, PISCINAS PUBLICAS Y LOCALES DESTINADOS A CULTURA FISICA", por la siguiente: "ESTABLECIMIENTOS DEPORTIVOS Y RECREATIVOS".
+89.- Reemplázase en el Título 4 la denominación del CAPITULO 8 "BAÑOS, PISCINAS PUBLICAS Y LOCALES
+DESTINADOS A CULTURA FISICA", por la siguiente:
+"ESTABLECIMIENTOS DEPORTIVOS Y RECREATIVOS".
 90.- Reemplázanse los artículos 4.8.1. al 4.8.6., por los siguientes:
 "Artículo 4.8.1. Los establecimientos deportivos y recreativos deberán cumplir, en cuanto les sean aplicables, las condiciones generales de diseño, seguridad y habitabilidad de esta Ordenanza.
 Además deberán consultar facilidades para el uso y desplazamiento de personas con discapacidad de acuerdo al artículo 4.1.7. de este mismo Título.
@@ -1535,8 +1502,7 @@ Artículo 4.10.9. Los cines y locales de reunión, distintos a los patios de com
 Artículo 4.10.10. Los centros comerciales cerrados, cuya carga de ocupación sea superior a 500 personas, deberán cumplir los siguientes requisitos :
 1. En la salida de cualquier local comercial hacia una galería debe existir un espacio mínimo de 2 m libre de obstáculos, en todas las direcciones.
 2. La distancia mínima entre un quiosco o máquina vendedora automática y la salida de un local comercial no debe ser inferior a 3 m.
-3. Deben disponer de señales indicativas de la salida a no más de 30 m de cualquier lugar accesible al público del centro comercial, pudiendo usarse a modo referencial las normas de señalética indicadas en el artículo 4.3.2.
-de este mismo Título.
+3. Deben disponer de señales indicativas de la salida a no más de 30 m de cualquier lugar accesible al público del centro comercial, pudiendo usarse a modo referencial las normas de señalética indicadas en el artículo 4.3.2. de este mismo Título.
 4. Estar provistos de una red de iluminación interior de emergencia conectada a un grupo electrógeno automático ubicado en una sala especial en el perímetro de la edificación o bien en el exterior.
 5. En los vestíbulos de escaleras y pasillos debe contemplarse señalización visible que indique la prohibición de almacenar, en ellos, productos o envases de cualquier tipo.
 Artículo 4.10.11. Los centros comerciales cerrados cuya carga de ocupación sea superior a 1.000 personas deben contemplar un sistema automático de extinción de incendio y un sistema de altavoces que permita ser operado por bomberos en caso de emergencia.
@@ -1557,8 +1523,7 @@ Sobre 400 m2 Previsto 4,0 m 1,8 m
 No previsto 1,6 m 1,4 m
 Artículo 4.10.14. En las áreas que esté prevista la utilización de carros debe disponerse un espacio suficiente para su almacenamiento, sin que se reduzcan los anchos mínimos requeridos para las vías de evacuación.".
 98.- Reemplázase la denominación del CAPITULO 12 del TITULO 4, "COCHERAS, CABALLERIZAS Y ESTABLOS", por "CABALLERIZAS Y ESTABLOS"
-99.- Reemplázase el artículo 4.12.1., por el
-siguiente artículo:
+99.- Reemplázase el artículo 4.12.1., por el siguiente artículo:
 "Artículo 4.12.1. Las caballerizas y establos sólo podrán construirse en las zonas y de acuerdo a las condiciones que determine el Instrumento de Planificación Territorial respectivo. En caso que dicho instrumento no contenga indicación al respecto, podrán instalarse en predios con uso de suelo de Equipamiento de las clases Deporte o Esparcimiento, o bien en áreas verdes de dominio privado reconocidas por el Instrumento de Planificación Territorial, cumpliendo las normas de higiene y salubridad correspondientes.".
 100.- Sustitúyese el artículo 4.12.3., por el siguiente artículo:
 "Artículo 4.12.3. La altura mínima libre de los establos y caballerizas será de 3 m.".
@@ -1571,20 +1536,23 @@ Artículo 5.1.2. El permiso no será necesario cuando se trate de:
 2. Elementos exteriores sobrepuestos que no requieran cimientos.
 3. Cierros interiores.
 4. Obras de mantención.
-5. Instalaciones interiores adicionales a las reglamentariamente requeridas, sin perjuicio del cumplimiento de las normas técnicas que en cada caso correspondan, tales como: instalaciones de computación, telefonía, música, iluminación decorativa, aire acondicionado, alarmas, controles de video, y otras.
+5. Instalaciones interiores adicionales a las reglamentariamente requeridas, sin perjuicio del cumplimiento de las normas técnicas que en cada caso correspondan, tales como:
+instalaciones de computación, telefonía, música, iluminación decorativa, aire acondicionado, alarmas, controles de video, y otras.
 6. Piscinas privadas a más de 1,5 m del deslinde con predios vecinos.
 7. Instalación de antenas de telecomunicaciones, de las características señaladas en el artículo 2.6.3.. En este caso el interesado deberá presentar a la respectiva Dirección de Obras Municipales, con una antelación de al menos 15 días, un aviso de instalación y un plano que grafique el cumplimiento de las disposiciones previstas en el citado precepto. Dicho plano deberá ser suscrito por el propietario del predio donde se efectuará la instalación y por el operador responsable de la antena.
 Artículo 5.1.3. Durante la tramitación de un permiso de edificación y con anterioridad a su obtención, podrán ejecutarse las obras preliminares necesarias, conforme a los procedimientos que señala este artículo. Para tal efecto, el propietario deberá solicitar autorización a la Dirección de Obras Municipales, acompañando una declaración de dominio del inmueble, fotocopia de la solicitud de permiso previamente ingresada y los antecedentes que en cada caso se señalan:
 1. Para instalación de faenas, conexiones provisorias a servicios públicos, colocación de cierros o andamios, preparación de canchas o instalaciones para confección de hormigón, bodegas y oficinas de obra u otros trabajos de naturaleza análoga, se adjuntará un plano de planta de las instalaciones que ilustre el emplazamiento de las construcciones provisorias y sus accesos, con indicación del área de carga y descarga de materiales.
 2. Para la instalación de grúa, se adjuntará un plano de emplazamiento, indicando los radios de giro de operación de la grúa y una carta de responsabilidad del profesional o empresa encargada de su montaje y operación, señalando las Normas Técnicas que regularán la actividad.
 3. Para la ejecución de excavaciones, entibaciones y socalzados, se adjuntará un plano de las excavaciones, con indicación de las condiciones de medianería y las medidas contempladas para resguardar la seguridad de los terrenos y edificaciones vecinas, si fuera el caso.
-Los planos consignados en los números anteriores deberán ser firmados por profesional competente que a su vez haya suscrito la solicitud de permiso de edificación. Sólo las entibaciones y socalzados requieren ser firmados por un arquitecto o ingeniero. Los demás planos pueden ser suscritos indistintamente por el arquitecto, el ingeniero o el constructor.
+Los planos consignados en los números anteriores deberán ser firmados por profesional competente que a su vez haya suscrito la solicitud de permiso de edificación. Sólo las entibaciones y socalzados requieren ser firmados por un arquitecto o ingeniero.
+Los demás planos pueden ser suscritos indistintamente por el arquitecto, el ingeniero o el constructor.
 En caso necesario, las instalaciones consignadas en el número 1. anterior podrán autorizarse en un predio distinto al de la obra, adjuntando la autorización notarial del propietario del predio.
 Artículo 5.1.4. Cuando los propietarios soliciten los permisos que a continuación se indican, el Director de Obras Municipales los concederá previa verificación que se acompañe una declaración simple de dominio del inmueble, además de los antecedentes que para cada caso se expresa, utilizando los procedimientos que contempla este artículo:
 1. Permiso de Obra Menor.
 Cuando las obras sean calificadas como obras menores, el permiso podrá ser otorgado por el Director de Obras Municipales contra la presentación de una declaración simple del profesional competente que las haya proyectado, en cuanto a que éstas cumplen con la normativa vigente, describiendo las obras, indicando el presupuesto y acompañando un croquis de su ubicación, todo lo cual se archivará conjuntamente con el respectivo expediente de edificación.
 2. Permiso de Alteración, Reparación o Reconstrucción.
-Se otorgará permiso para alterar, reparar o reconstruir un edificio, si la intervención aisladamente considerada cumple con todas las exigencias de la presente Ordenanza. Para estos efectos se deberá acompañar planos y especificaciones técnicas de aquellas partes del edificio que sufran cambios con respecto a los antecedentes primitivamente aprobados. Dichos planos diferenciarán con líneas convencionales las partes no afectadas, las partes nuevas y las que deben demolerse, a fin de poder verificar las condiciones proyectadas de seguridad y habitabilidad. Se acompañará también presupuesto informativo de las obras correspondientes. Si la intervención afectare la estructura de la edificación, se deberá acompañar la memoria de cálculo y planos de estructura, suscritos por el profesional competente.
+Se otorgará permiso para alterar, reparar o reconstruir un edificio, si la intervención aisladamente considerada cumple con todas las exigencias de la presente Ordenanza. Para estos efectos se deberá acompañar planos y especificaciones técnicas de aquellas partes del edificio que sufran cambios con respecto a los antecedentes primitivamente aprobados. Dichos planos diferenciarán con líneas convencionales las partes no afectadas, las partes nuevas y las que deben demolerse, a fin de poder verificar las condiciones proyectadas de seguridad y habitabilidad. Se acompañará también presupuesto informativo de las obras correspondientes.
+Si la intervención afectare la estructura de la edificación, se deberá acompañar la memoria de cálculo y planos de estructura, suscritos por el profesional competente.
 Tratándose de alteraciones consistentes en obras de restauración, rehabilitación o remodelación de edificios ligados a Monumentos Nacionales, inmuebles o zonas de conservación histórica, tal circunstancia deberá declararse en la solicitud, debiendo en estos casos, presentarse la autorización del Consejo de Monumentos Nacionales o de la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva, según corresponda.
 3. Permiso de Cambio de Destino.
 El propietario deberá indicar si la solicitud se refiere a toda o parte de una edificación existente, además de señalar el destino requerido y acompañar una declaración simple de dominio.
@@ -1599,7 +1567,8 @@ d) Fotocopia del permiso de la edificación a demoler.
 e) En caso de pareo, informe del profesional competente.
 f) Presupuesto de la demolición.
 Si las alteraciones, los cambios de destino o las demoliciones que se tratan en este artículo fueran parte de un proyecto mayor que contemplare obras nuevas o ampliaciones, la solicitud respectiva se podrá requerir conjuntamente con el permiso de edificación de dichas obras nuevas o ampliaciones.
-Tratándose de inmuebles de conservación histórica o emplazados en zonas con tal denominación, con anterioridad a la presentación de la solicitud a que se refiere este artículo, el propietario deberá presentar un informe suscrito por un arquitecto en el que se fundamenten las razones de seguridad o de fuerza mayor que harían recomendable la demolición de la edificación. En base a dicho informe el Director de Obras Municipales resolverá la procedencia o no de la demolición.
+Tratándose de inmuebles de conservación histórica o emplazados en zonas con tal denominación, con anterioridad a la presentación de la solicitud a que se refiere este artículo, el propietario deberá presentar un informe suscrito por un arquitecto en el que se fundamenten las razones de seguridad o de fuerza mayor que harían recomendable la demolición de la edificación.
+En base a dicho informe el Director de Obras Municipales resolverá la procedencia o no de la demolición.
 Si dicha resolución fuere favorable, el propietario deberá solicitar la autorización del Consejo de Monumentos Nacionales o de la Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva, según corresponda.
 Artículo 5.1.5. Para solicitar al Director de Obras Municipales la aprobación de anteproyectos de obras de edificación, deberán presentarse los siguientes antecedentes:
 1. Solicitud, firmada por el propietario y el arquitecto proyectista, en la cual se indicará si las edificaciones consultadas se acogen a determinadas disposiciones especiales o si se trata, en todo o parte, de un edificio de uso público, como asimismo si el expediente cuenta con informe favorable de un Revisor Independiente.
@@ -1724,7 +1693,8 @@ En el caso de edificios, la determinación de los pisos tipos que se repiten, se
 7. Una vez concluido el proceso de revisión del expediente por parte de la Dirección de Obras Municipales o cuando se trate de solicitudes que deban resolverse sin más trámite, dicha Dirección deberá emitir el Giro de Ingresos Municipales para el pago de los derechos respectivos.
 En los casos que un permiso cuente con informe favorable de un Revisor Independiente, los derechos municipales se reducirán en un 30%. Si la Dirección de Obras Municipales hubiere dispuesto la consignación de algún monto al momento de ingresar la solicitud de aprobación del anteproyecto o la solicitud de permiso, dicho monto se descontará del derecho municipal que corresponda por el permiso.
 Artículo 5.1.15. En la solicitud de permiso de edificación se incluirá un informe sobre la calidad del subsuelo o sobre posibles riesgos provenientes de las áreas circundantes y las medidas de protección que se adoptarán, en su caso, si lo hubiere requerido el Director de Obras Municipales en el Certificado de Informaciones Previas.
-Artículo 5.1.16. Una vez pagados los derechos determinados por el Director de Obras Municipales se entregará al interesado, dentro de los tres días hábiles siguientes a aquél en que se efectuó el pago, un cartón con la identificación del permiso y de los profesionales competentes, un ejemplar de la boleta del permiso, del proyecto y su respectivo legajo de antecedentes, sin perjuicio del timbraje de otras copias que se soliciten. Otro ejemplar similar se archivará en la Dirección de Obras Municipales. Se agregarán a este legajo, al momento de la recepción de las respectivas obras, los antecedentes y certificados a que se refiere el artículo 5.2.6.
+Artículo 5.1.16. Una vez pagados los derechos determinados por el Director de Obras Municipales se entregará al interesado, dentro de los tres días hábiles siguientes a aquél en que se efectuó el pago, un cartón con la identificación del permiso y de los profesionales competentes, un ejemplar de la boleta del permiso, del proyecto y su respectivo legajo de antecedentes, sin perjuicio del timbraje de otras copias que se soliciten.
+Otro ejemplar similar se archivará en la Dirección de Obras Municipales. Se agregarán a este legajo, al momento de la recepción de las respectivas obras, los antecedentes y certificados a que se refiere el artículo 5.2.6.
 El cartón identificatorio del permiso señalado en el inciso anterior deberá ubicarse, debidamente protegido, en lugar visible en el frente de la obra.
 Será responsabilidad del constructor mantener en el lugar de la obra, durante todo el tiempo de ejecución de ésta, a disposición de los profesionales competentes y de los inspectores de la Dirección de Obras Municipales, un legajo completo de antecedentes, la copia de la boleta de permiso, el Libro de Obras y el documento en que conste la formulación de las medidas de gestión y control de calidad que se adoptarán durante la construcción de la obra.
 Artículo 5.1.17. Si después de concedido un permiso y antes de la recepción de las obras, hubiere necesidad de modificar un proyecto aprobado, se deberán presentar ante el Director de Obras Municipales los siguientes antecedentes:
@@ -1744,7 +1714,8 @@ Artículo 5.1.19. No podrá iniciarse obra alguna antes de contar con el permiso
 106.- Sustitúyense los artículos 5.1.20., 5.1.21., 5.1.22., 5.1.23. y 5.1.24. por los siguientes:
 "Artículo 5.1.20. Si durante el curso de la ejecución de una obra cesare o desistiere en sus funciones alguno o algunos de los profesionales competentes que hayan suscrito el legajo de antecedentes sancionado por el permiso respectivo, el propietario estará obligado a informar de inmediato este hecho a la Dirección de Obras Municipales, indicando la fecha del cese o desistimiento de funciones. No se podrá proseguir la ejecución de la obra, en tanto no haya sido nominado el nuevo profesional responsable.
 El propietario tendrá un plazo de 15 días contados desde la fecha señalada en el inciso anterior, para comunicar a la Dirección de Obras Municipales el nombre del o de los nuevos profesionales responsables, quienes deberán suscribir la comunicación en señal de aceptación de los cargos que asumen.
-Conjuntamente con la comunicación a que se refiere el inciso anterior, el propietario acompañará un acta, donde conste el avance físico por partidas de la obra y las observaciones técnicas si las hubiere, suscrita tanto por los profesionales que cesaron o desistieron en sus funciones como por aquellos que asuman los cargos. Si en el acta no constaren las firmas de los profesionales que cesaron o desistieron, el Director de Obras Municipales procederá a citarlos por carta certificada, para que concurran a firmarla o presenten otra acta dentro del plazo de 15 días contados desde la fecha de emisión de la carta certificada.
+Conjuntamente con la comunicación a que se refiere el inciso anterior, el propietario acompañará un acta, donde conste el avance físico por partidas de la obra y las observaciones técnicas si las hubiere, suscrita tanto por los profesionales que cesaron o desistieron en sus funciones como por aquellos que asuman los cargos.
+Si en el acta no constaren las firmas de los profesionales que cesaron o desistieron, el Director de Obras Municipales procederá a citarlos por carta certificada, para que concurran a firmarla o presenten otra acta dentro del plazo de 15 días contados desde la fecha de emisión de la carta certificada.
 Si los profesionales citados, al concurrir ante la Dirección de Obras Municipales, discreparen del contenido del acta, como asimismo, si presentaren un acta que difiera de la adjuntada por el propietario, el Director de Obras Municipales, con los antecedentes que disponga, inspeccionará la obra y procederá a levantar un acta definitiva en la que conste el estado de avance físico por partidas de la obra y las observaciones técnicas si las hubiere. Si los profesionales citados no concurrieren ante la Dirección de Obras Municipales ni presentaren otra acta dentro del plazo indicado, se entenderá que aceptan el acta acompañada por el propietario.
 Si durante el curso de la ejecución de una obra ésta cambiare de propietario, el nuevo propietario deberá concurrir a la Dirección de Obras Municipales dentro del plazo de los 15 días siguientes de producido el cambio, a suscribir el permiso correspondiente.
 Si el propietario no diere cumplimiento a las obligaciones que le impone el presente artículo, el Director de Obras Municipales procederá a paralizar la obra, dictando la resolución correspondiente.".
@@ -1828,7 +1799,8 @@ Clase B: Construcciones con estructura soportante de hormigón armado o con estr
 Clase C: Construcciones con muros soportantes de albañilería de ladrillo confinado entre pilares y cadenas de hormigón armado. Entrepisos de losas de hormigón armado o entramados de madera.
 Clase D: Construcciones con muros soportantes de albañilería de bloques o de piedra, confinados entre pilares y cadenas de hormigón armado. Entrepisos de losas de hormigón armado o entramados de madera.
 Clase E: Construcciones con estructura soportante de madera. Paneles de madera, de fibrocemento, de yesocartón o similares, incluidas las tabiquerías de adobe. Entrepisos de madera.
-Clase F: Construcciones de adobe, tierra cemento u otros materiales livianos aglomerados con cemento. Entrepisos de madera.
+Clase F: Construcciones de adobe, tierra cemento u otros materiales livianos aglomerados con cemento.
+Entrepisos de madera.
 Clase G: Construcciones prefabricadas con estructura metálica. Paneles de madera, prefabricados de hormigón, yesocartón o similares.
 Clase H: Construcciones prefabricadas de madera. Paneles de madera, yesocartón, fibrocemento o similares.
 Clase I: Construcciones de placas o paneles prefabricados. Paneles de hormigón liviano, fibrocemento o paneles de poliestireno entre malla de acero para recibir mortero proyectado.
@@ -1855,8 +1827,7 @@ Bajo responsabilidad del profesional competente autor del proyecto estructural, 
 "Artículo 5.7.17. El relleno de las excavaciones practicadas fuera de la línea de edificación después de terminados los cimientos se efectuará con material adecuado para tal efecto, indicado por el profesional competente en el respectivo Libro de Obras.".
 118.- Reemplázase el artículo 5.7.18., por el siguiente:
 "Artículo 5.7.18. Cuando se ejecuten construcciones que no cuenten con proyecto de estructuras, en los términos previstos en el artículo 5.1.7. de esta Ordenanza, la Dirección de Obras Municipales podrá exigir un reconocimiento del suelo para determinar el tipo de fundación, la profundidad más conveniente y la carga unitaria admisible, en todos aquellos casos en que se desconozcan las condiciones geológicas e hidrológicas del subsuelo. Estos reconocimientos serán de cuenta exclusiva del propietario.".
-119.- Reemplázase el artículo 5.8.1. por el
-siguiente:
+119.- Reemplázase el artículo 5.8.1. por el siguiente:
 "Artículo 5.8.1. El propietario que se considere amenazado por la instalación en un sitio vecino de maquinarias, grúas o andamios en obras de construcción, reparación, modificación, alteración, reconstrucción o demolición, que amenacen caída o daño, podrá solicitar que dicho sitio sea inspeccionado por la Dirección de Obras Municipales correspondiente. Esta atenderá el reclamo en los términos previstos en el artículo 5.1.22.
 En los casos que se hubieren causado daños o perjuicios, se estará a lo dispuesto en los artículos 18 y 19 de la Ley General de Urbanismo y Construcciones.".
 120.- Agréganse los siguientes incisos segundo, tercero y cuarto al artículo 5.8.2.:
@@ -1868,16 +1839,13 @@ La información señalada en los incisos precedentes no requerirá aprobación o
 a) Horarios de funcionamiento de la obra.
 b) Lista de herramientas y equipos productores de ruidos molestos, con indicación de su horario de uso y las medidas consideradas.
 c) Nombre del constructor responsable y número telefónico de la obra, si lo hubiere.".
-122.- Reemplázase el inciso final del artículo 5.8.3.
-por el siguiente:
+122.- Reemplázase el inciso final del artículo 5.8.3. por el siguiente:
 "Estas exigencias serán registradas en el informe de las medidas de gestión y de control de calidad que debe presentar el constructor a cargo de la obra ante la Dirección de Obras Municipales correspondiente. ".
-123.- Reemplázase el artículo 5.8.4. por el
-siguiente:
+123.- Reemplázase el artículo 5.8.4. por el siguiente:
 "Artículo 5.8.4. En casos fundados, la Dirección de Obras Municipales, atendiendo a las características del entorno y tomando en cuenta el programa presentado por el constructor de las obras de construcción, reparación, modificación, alteración, reconstrucción o demolición, podrá ordenar:
 1. La realización de ciertas faenas ruidosas dentro de un recinto cerrado y la disposición de otras medidas de mitigación del impacto del ruido.
 2. Las horas del día en que podrán realizarse faenas de carga y descarga en el espacio público y la obligatoriedad de señalizar dichas faenas.".
-124.- Reemplázase el artículo 5.8.11. por el
-siguiente:
+124.- Reemplázase el artículo 5.8.11. por el siguiente:
 "Artículo 5.8.11. Antes de iniciarse las excavaciones para subterráneos adyacentes a la vía pública, el constructor dará cuenta a las empresas distribuidoras de gas, de electricidad, de agua potable, de alcantarillado, de teléfonos y demás que tengan servicios subterráneos, de los trabajos que va a ejecutar, a fin de que éstas tomen las precauciones necesarias para evitar entorpecimientos en sus servicios.
 El constructor a cargo de la obra deberá velar por que las excavaciones se realicen conforme al proyecto de estructuras correspondiente y tomar las medidas necesarias para evitar cualquier riesgo a los peatones, tales como cierros de resistencia adecuada, señalizaciones, iluminación de emergencia u otras.
 Cuando las excavaciones alcancen un nivel igual o inferior al de los cimientos de las propiedades vecinas, el constructor deberá adoptar las precauciones necesarias para evitar cualquier perjuicio.
@@ -1959,7 +1927,8 @@ La mantención y administración de estas obras será de cuenta y responsabilida
 129.- Elimínase el actual TITULO 6 "DE LOS EDIFICIOS Y VIVIENDAS ACOGIDOS A LA LEY DE PROPIEDAD HORIZONTAL" con su CAPITULO 1 "NORMAS TECNICAS" y sus artículos 6.1.1. a 6.1.15., ambos inclusive.
 130.- Reemplázase el actual "TITULO 7", por el siguiente:
 "TITULO 6
-REGLAMENTO ESPECIAL DE VIVIENDAS ECONOMICAS CAPITULO 1
+REGLAMENTO ESPECIAL DE VIVIENDAS ECONOMICAS
+CAPITULO 1
 DISPOSICIONES GENERALES Y DEFINICIONES
 Artículo 6.1.1. El presente Título fija el texto del Reglamento Especial de Viviendas Económicas a que se refieren el artículo 1º del D.F.L. Nº 2, de 1959 y el Título IV de la Ley General de Urbanismo y Construcciones, establece las condiciones que deberá cumplir una vivienda para que sea considerada vivienda económica, las normas por las cuales se regirá su urbanización y dispone los preceptos que se considerarán en la aprobación de los proyectos que las incluyen.
 En todo lo que no aparezca expresamente regulado en el presente Título, las viviendas económicas se regirán por lo dispuesto en la Ley General de Urbanismo y Construcciones, en la presente Ordenanza y en los Instrumentos de Planificación Territorial respectivos.
@@ -1968,8 +1937,7 @@ Artículo 6.1.2. Para los efectos del presente Título se entiende por:
 - Vivienda Social: la vivienda económica de carácter definitivo, cuyas características técnicas se señalan en este título, cuyo valor de tasación no sea superior a 400 unidades de fomento, salvo que se trate de condominios de viviendas sociales en cuyo caso podrá incrementarse dicho valor hasta en un 30%.
 - Vivienda progresiva: la definida en el D.S. Nº 140, del Ministerio de Vivienda y Urbanismo, de 1990.
 - Infraestructura sanitaria: La etapa inicial, que forma parte de un proyecto de vivienda social, constituida por una unidad sanitaria consistente en cocina y un baño con inodoro, lavamanos y ducha, emplazada en un sitio de una superficie mínima de 100 metros cuadrados si corresponde a un proyecto de vivienda en un piso, o de 60 metros cuadrados si corresponde a un proyecto de vivienda en dos o más pisos.
-Artículo 6.1.3. A la infraestructura sanitaria definida en el artículo anterior, por constituir obras que forman parte de un proyecto de vivienda económica de tipo social, le serán aplicables las normas del D.F.L.
-Nº 2, de 1959, y las del presente Título referidas a las viviendas sociales.
+Artículo 6.1.3. A la infraestructura sanitaria definida en el artículo anterior, por constituir obras que forman parte de un proyecto de vivienda económica de tipo social, le serán aplicables las normas del D.F.L. Nº 2, de 1959, y las del presente Título referidas a las viviendas sociales.
 Artículo 6.1.4. El carácter de vivienda social será certificado por el Director de Obras Municipales respectivo, quien la tasará considerando la suma de los siguientes factores:
 1. El valor del terreno, que será el del avalúo fiscal del inmueble.
 2. El valor de construcción de la vivienda según el proyecto presentado, que se evaluará conforme a la tabla de costos unitarios a que se refiere el artículo 127 de la Ley General de Urbanismo y Construcciones. Para ello, el Ministerio de Vivienda y Urbanismo elaborará dicha tabla y sus reajustes trimestrales, de acuerdo con las tablas de valores bases de construcción utilizadas por el Servicio de Impuestos Internos, excluyendo los factores relativos a clasificación comunal.
@@ -2047,8 +2015,10 @@ Artículo 6.3.4. La vivienda singular de que trata este Título, que se emplace 
 No se exigirá pavimentación ni electricidad.
 CAPITULO 4
 DE LA ARQUITECTURA
-Artículo 6.4.1. Las condiciones arquitectónicas de la vivienda de que trata este Título, tales como asoleamiento, ventilación, dimensionamiento de recintos y circulaciones, distribución de camas en dormitorios, o de artefactos en baño y cocina, serán de iniciativa del arquitecto autor del proyecto, sin perjuicio de cumplir con las condiciones de habitabilidad dispuestas en los artículos 4.1.1. al 4.1.4., ambos inclusive, de la Ordenanza General de Urbanismo y Construcciones. Tratándose de viviendas económicas obtenidas mediante obras de alteración de un inmueble existente, el Director de Obras Municipales podrá autorizar excepciones a las condiciones antes señaladas.
-El programa de la vivienda debe considerar al menos dos recintos: un baño con inodoro, lavamanos y ducha, con excepción de la vivienda progresiva en primera etapa y la infraestructura sanitaria, mencionadas en el artículo 6.1.2. de este Reglamento, y otro que permita disponer dos camas y lugar de estar, comedor, y cocina. Con todo, la vivienda social deberá tener a lo menos tres recintos: un dormitorio para dos camas, una sala de estar-comedor-cocina y un baño con inodoro, lavamanos y ducha.
+Artículo 6.4.1. Las condiciones arquitectónicas de la vivienda de que trata este Título, tales como asoleamiento, ventilación, dimensionamiento de recintos y circulaciones, distribución de camas en dormitorios, o de artefactos en baño y cocina, serán de iniciativa del arquitecto autor del proyecto, sin perjuicio de cumplir con las condiciones de habitabilidad dispuestas en los artículos 4.1.1. al 4.1.4., ambos inclusive, de la Ordenanza General de Urbanismo y Construcciones.
+Tratándose de viviendas económicas obtenidas mediante obras de alteración de un inmueble existente, el Director de Obras Municipales podrá autorizar excepciones a las condiciones antes señaladas.
+El programa de la vivienda debe considerar al menos dos recintos: un baño con inodoro, lavamanos y ducha, con excepción de la vivienda progresiva en primera etapa y la infraestructura sanitaria, mencionadas en el artículo 6.1.2. de este Reglamento, y otro que permita disponer dos camas y lugar de estar, comedor, y cocina.
+Con todo, la vivienda social deberá tener a lo menos tres recintos: un dormitorio para dos camas, una sala de estar-comedor-cocina y un baño con inodoro, lavamanos y ducha.
 Sin embargo, cuando se trate de conjuntos de viviendas económicas destinados a comunidades nativas, la respectiva Secretaría Regional Ministerial de Vivienda y Urbanismo podrá autorizar soluciones diferentes a las señaladas en el inciso anterior, previo informe favorable de la Corporación Nacional de Desarrollo Indígena.
 No obstante que la superficie máxima de una vivienda económica es de 140 m2 edificados, en las viviendas económicas que se construyan en las provincias de Chiloé y Palena de la X Región, y en las Regiones XI y XII, podrán agregarse construcciones exteriores a la vivienda, que no incluyan instalaciones para servicios higiénicos, y cuya superficie no sobrepase 16 m2. Esta construcción adicional exterior no será computable para los efectos de aplicar a dicha vivienda los beneficios, franquicias y exenciones que contempla el D.F.L. Nº 2, de 1959.
 CAPITULO 5
