@@ -1,0 +1,1 @@
+Artículo transitorio.- Para las calificaciones, correspondientes al año 1971, los plazos estipulados en el Título III regirán desde los 45 días siguientes a la publicación del presente decreto, en el Diario Oficial.
