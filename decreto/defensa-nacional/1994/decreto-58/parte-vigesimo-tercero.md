@@ -1,0 +1,1 @@
+Artículo vigésimo tercero: El Presidente del Comité Olímpico de Chile presidirá las reuniones del Consejo y la Comisión Ejecutiva; y tendrá la representación legal de la Corporación de todos sus actos, ya sean judiciales o extrajudiciales.

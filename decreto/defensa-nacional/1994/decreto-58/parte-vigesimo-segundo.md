@@ -1,0 +1,1 @@
+Artículo vigésimo segundo: La Comisión Ejecutiva sesionará por lo menos una vez al mes. El quórum para sesionar será la mayoría absoluta de sus miembros y las resoluciones que apruebe requerirán el voto de la mayoría absoluta de los asistentes. En caso de empate decidirá el Presidente.
