@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 1.094, de 14 de octubre de 1998, en el sentido de dejar establecido que don Carlos Heriberto Baeza Hidalgo (RUN Nº 5.228.344-2), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
