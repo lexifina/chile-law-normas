@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados al pais por el teniente-coronel de Ejército, don Ismael Guzman, elévase, por gracia, a ciento cincuenta pesos mensuales la pension de montepío militar de que actualmente disfrutan su viuda e hijos.
