@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Queremos Saludarte", que podrá usar el nombre de "O.N.G. Saludarte", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 116, con fecha 25 de abril de 2000, en la Notaría Pública de Santiago, de don Max Eduardo Ordóñez Urbina.
