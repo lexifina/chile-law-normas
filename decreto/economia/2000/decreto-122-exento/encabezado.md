@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 111 EXENTO, DE 1997
+Núm. 122 exento.- Santiago, 5 de abril de 2000.- Vistos: Artículos Nºs. 1º, 2º, 3º y 6º del DL Nº 799, de 1974, modificado por el DFL Nº 12-2.345, de 1979; artículo 1º número 7 del decreto supremo Nº 654, de 1994, del Interior y sus modificaciones; circular Nº 35.593, de 1995 y resolución Nº 520, de 1996, de la Contraloría General de la República; oficio Segpres (D. Ejec.) Nº 225, de 1994; oficio Nº 3.406, de 2000 del Sernac y decreto exento Nº111, de 1997, de Economía.
+Considerando:
+Que, por decreto exento Nº 111, de 1997, de Economía, se asignó para uso privativo del Director Nacional del Servicio Nacional del Consumidor el vehículo automóvil Subaru, año 1997, placa única RD.1176-5, autorizándolo para circular en días sábado, domingo y festivos, exento del uso del disco fiscal distintivo, sin restricción de horarios y además para ser estacionado en el domicilio particular del Director Nacional de ese Servicio.
+Que, por oficio Nº 3.406, de 2000, se solicita la modificación del decreto exento antes mencionado, en la parte relacionada con el domicilio particular de estacionamiento del vehículo asignado al Director Nacional del Sernac, en atención que asumió una nueva autoridad de Gobierno como Jefe Superior.
+D e c r e t o:
