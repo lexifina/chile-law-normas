@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Igualdad y Fraternidad", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 2.239, con fecha 02 de octubre de 1987, ante el Notario Público de Valparaíso, don Atilio Ramírez Alvarado y las escrituras públicas otorgadas el 20 de julio y 03 de noviembre de 1988, ambas ante el Notario Público de Viña del Mar, don Raúl Tavolari Vásquez.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
