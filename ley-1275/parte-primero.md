@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Concédese a los señores Javier Arlegui Rodríguez i Valentin Lambert, o a quien sus derechos represente, permiso para construir i esplotar un ferrocarril entre la estacion de Peumo i el punto denominado Las Cabras, de trocha igual a la del ramal de Pelequen a Peumo.
