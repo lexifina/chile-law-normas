@@ -1,0 +1,1 @@
+"Artículo único. Se concede a la sociedad anónima denominada "Hospital Purranque S.A.", autorizada por decreto supremo N° 409, del Ministerio de Hacienda, de 24 de Enero de 1947, un nuevo plazo de seis meses, a contar desde la vigencia de la presente ley, para cumplir y acreditar los requisitos necesarios para obtener su instalación legal"
