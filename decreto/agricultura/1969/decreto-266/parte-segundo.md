@@ -1,0 +1,2 @@
+Segundo.- El Instituto Nacional de Investigaciones Tecnológicas y Normalización (INDITECNOR) publicará, en la revista Chilena de Racionalización, el texto íntegro de las normas de calidad a se refiere el presente decreto, y proporcionará gratuitamente ejemplares que contengan dichas normas a las Instituciones Fiscales, Semifiscales y de Administración Autónoma, que tengan relación con esta materia.
+Además, el mencionado instituto deberá remitir a la Contraloría General de 1a República, tres copias de los aludidos ejemplares.
