@@ -1,0 +1,6 @@
+# Ley 13.641: LIBERA DE TODO DERECHO, IMPUESTO O CONTRIBUCION LA INTERNACION DE LAS ESPECIES QUE INDICA DESTINADAS AL FRIGORIFICO DE TOCOPILLA, MUNICIPALIDADES DE TALTAL Y LAS CONDES, LICEO JOSE VICTORINO LASTARRIA, DE SANTIAGO, HOSPITAL SANTO TOMAS, DE LIMACHE, FUNDACION HOGAR DE CRISTO, CAJA DE PREVISION DE CARABINEROS DE CHILE Y CLUB DE DEPORTES YUGOSLAVENSKY SOKOL, DE ANTOFAGASTA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27536&idVersion=1959-11-10>
+- Date: 1959-11-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de noviembre de 1959 (1959-11-10); publicada en el Diario Oficial el 10 de noviembre de 1959, promulgada el 22 de octubre de 1959)
+- Text layer: html
+- Units: 1
