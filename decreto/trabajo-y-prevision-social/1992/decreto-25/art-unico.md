@@ -1,0 +1,3 @@
+Artículo Unico: Modifícase el Reglamento del Servicio de Bienestar del Personal de la Academia Superior de Ciencias Pedagógicas de Valparaíso, hoy Universidad de Playa Ancha de Ciencias de la Educación, aprobado por Decreto Supremo No. 139, de fecha 11 de octubre de 1982, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social, en la forma que se indica:
+Reemplázase el contenido de la letra b) del artículo 26, por el siguiente:
+"b) En general, fomentar, organizar y financiar programas de acción social que contribuyan, directa o indirectamente, a satisfacer las necesidades culturales, educativas, de capacitación personal, recreativas, deportivas y sociales de sus afiliados y causantes de asignación familiar.".
