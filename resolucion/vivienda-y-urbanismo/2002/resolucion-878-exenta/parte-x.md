@@ -1,0 +1,1 @@
+Rectifícase en el Visto a) y en el Considerando de la resolución 860, de 25/11/2002, de esta Secretaría Ministerial, las referencias que se hacen a la resolución Nº4.686, de 21/11/02, del Sr. Ministro de Vivienda y Urbanismo, referencias que deben entenderse hechas a la resolución Nº4.586, de 22/11/02, del Sr. Ministro de Vivienda y Urbanismo.
