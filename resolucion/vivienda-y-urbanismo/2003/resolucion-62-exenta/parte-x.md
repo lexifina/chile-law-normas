@@ -1,0 +1,4 @@
+1.- Modifícase el resuelvo 1 letra a) de la resolución exenta Nº 39/2003 Seremi Minvu Región de Atacama, publicada en el Diario Oficial con fecha 4 de febrero de 2003, correspondiente al primer llamado a postulación al programa habitacional de viviendas sociales año 2003, en el sentido de reemplazar los cuadros de oferta, las restricciones a postulaciones de las ofertas Nº 1 y Nº 2, programa nueva básica y nueva básica discapacitados, por lo siguiente:
+Donde dice: inscritos en los registros Serviu al 31 de diciembre de 2001.
+Se modifica por: Inscritos en los registros Serviu al 28 de febrero de 2003.
+2.- La presente resolución, para todos los efectos legales se entiende que forma parte integrante de la resolución Ex. Nº 39/2003, Seremi Minvu Atacama, la que permanece inalterada en todas sus demás disposiciones.
