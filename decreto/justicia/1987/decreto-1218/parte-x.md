@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entided denominada "Rotary Club de Río Negro", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de gue dan testimonio las escrituras públicas de fechas 28 de abril, 22 de junio y 04 de noviembre de 1987, otorgada ante el Notario Público de Río Negro, doña María Lidia Díaz Díaz.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
