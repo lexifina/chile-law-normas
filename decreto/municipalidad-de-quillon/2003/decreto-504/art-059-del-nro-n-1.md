@@ -1,0 +1,1 @@
+ARTICULO Nº 59.- Los pescados y mariscos deberán exhibirse en bandejas metálicas perforadas e inoxidables, o plásticas, y mantenerse en hielo picado. Queda prohibido exhibir o mantener colgados los pescados o mariscos.

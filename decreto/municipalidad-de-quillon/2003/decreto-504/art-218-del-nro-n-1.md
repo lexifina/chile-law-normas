@@ -1,0 +1,1 @@
+ARTICULO Nº 218.- Se prohíbe a los talleres mecánicos de reparaciones de vehículos de cualquier tipo y servicentros arrojar o derramar aceites y combustibles en el suelo o en las redes de alcantarillados o de aguas lluvias. En caso de derrames accidentales se deberá dar aviso a la Dirección de Obras Municipales y/o al Cuerpo de Bomberos.

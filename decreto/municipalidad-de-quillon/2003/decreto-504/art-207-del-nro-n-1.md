@@ -1,0 +1,1 @@
+ARTICULO Nº 207.- Se prohíbe extraer aguas de lagunas y lagos para ningún uso. Se exceptúa de esta normativa y solo en casos de siniestros al Cuerpo de Bomberos, Brigadas de Corporación Nacional Forestal y Empresas Forestales.

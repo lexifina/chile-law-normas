@@ -1,0 +1,1 @@
+ARTICULO Nº 79.- La Junta de Vecinos tendrá un plazo no superior a 15 días corridos para dar respuesta al Informe solicitado por el Contribuyente y será refrendado por la Directiva de la Junta de Vecinos. En caso de no emitir respuesta, se tendrá por evacuado.

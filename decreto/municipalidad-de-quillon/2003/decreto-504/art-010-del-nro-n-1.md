@@ -1,0 +1,1 @@
+ARTICULO Nº 10.- Será obligación de los ocupantes de un inmueble a cualquier título que lo fuere, entregar los desechos, productos de alimentos, y en general, los residuos que éstos produzcan al servicio público de aseo para su transporte y disposición final.

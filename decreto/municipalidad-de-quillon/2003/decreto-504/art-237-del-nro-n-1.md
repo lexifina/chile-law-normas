@@ -1,0 +1,1 @@
+ARTICULO Nº 237.- En edificios o casas de hasta 3 pisos, la basura podrá disponerse en recipientes que cumplan las características establecidas en esta ordenanza. En edificios de 4 o más pisos y condominios se deberá contar con un lugar de almacenamiento preestablecido de acuerdo a la ley de copropiedad.

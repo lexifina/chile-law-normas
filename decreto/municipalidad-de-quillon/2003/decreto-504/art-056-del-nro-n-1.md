@@ -1,0 +1,1 @@
+ARTICULO Nº 56.- Los puestos deberán ser de estructura metálica, de igual altura, desarmables y transportables, la que se protegerá con carpas de lona de color uniforme, que deberán cubrir su parte superior y posterior.

@@ -1,0 +1,1 @@
+ARTICULO Nº 7.- Si un establecimiento inicia sus actividades sin obtener previamente la correspondiente patente, deberá cancelar ésta con intereses penales aplicados desde la fecha de inicio y/o según su iniciación de actividades registrada en el SII.
