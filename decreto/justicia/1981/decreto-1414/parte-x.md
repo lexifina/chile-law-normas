@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal Gabriel González Videla de La Serena", con domicilio en la comuna de La Serena, provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio el instrumento protocolizado con fecha 28 de Julio de 1981 bajo el N° 17 del Registro de instrumentos Públicos y la escritura pública de fecha 8 de Octubre de 1981, otorgados ante el notario público de La Serena, don Carlos Medina Fernández.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiones del decreto ley N° 349, de 1974, y sus modificaciones.
