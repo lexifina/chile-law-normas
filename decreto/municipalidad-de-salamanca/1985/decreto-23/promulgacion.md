@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente de la IV Región de Coquimbo y publíquese en el DO de la República.- Roberto Rondanelli Hidalgo, Alcalde de Salamanca.- Mariano Mesa Astudillo, Secretario Municipal.
