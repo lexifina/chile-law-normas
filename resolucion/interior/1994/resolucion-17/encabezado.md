@@ -1,0 +1,3 @@
+AUTORIZA A "UNION DE AMIGOS DE LOS ANIMALES, CONTRA LA CRUELDAD", PARA EFECTUAR COLECTA PUBLICA EL DIA 7 DE NOVIEMBRE DE 1994, EN LA REGION METROPOLITANA Santiago, 16 de Marzo de 1994.- Esta Intendencia resolvió hoy lo que sigue:
+Núm. 17/A exenta.- Vistos: estos antecedentes, lo solicitado por la entidad denominada "Unión de Amigos de los Animales, Contra la Crueldad", mediante presentaciones de 15.11.93 y 08.02.94, Ord. N° G-606 de 03.03.94 del Sr. Director de División de Gobierno Interior y, teniendo presente lo dispuesto en el D.S. N° 955 de 1974, modificado por el D.S. N° 1.309 del mismo año, en relación con el D.S. N° 969 de 1975, todos del Ministerio del Interior y art. 2° letra p) de la Ley N° 19.175,
+Resuelvo:
