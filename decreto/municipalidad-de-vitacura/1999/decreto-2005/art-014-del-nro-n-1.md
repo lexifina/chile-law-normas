@@ -1,0 +1,1 @@
+Artículo 14: Transcurrido el plazo para postular, se citará a todos los inscritos, por carta certificada, a una reunión, separada por cada estamento, en la cual se eligirán los consejeros que integrarán el Cesco. Los elegidos serán las primas mayorías de cada estamento en igual número de consejeros a llenar, según artículo 4 de este Reglamento.
