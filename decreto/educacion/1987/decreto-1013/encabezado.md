@@ -1,0 +1,3 @@
+PRORROGA NOMBRAMIENTO DE INTEGRANTE ANTE EL H. CONSEJO DE CALIFICACION CINEMATOGRAFICA
+Núm. 1.013.- Santiago, 25 de Noviembre de 1987.- Considerando: Que se ha cumplido el período de designación como integrante del H. Consejo de Calificación Cinematográfica del representante del Poder Judicial, dispuesto por Decreto No. 837, de 13 de noviembre de 1985, de este Ministerio, y Vistos: Los antecedentes; lo dispuesto en el Decreto Ley 679, de 1974, en su Artículo 2°; el Oficio No. 9.878, de 17 de noviembre de 1987, de la Excma. Corte Suprema; y la facultad que me confiere el Art. 32°, No. 12, de la Constitución Política de la República,
+Decreto:
