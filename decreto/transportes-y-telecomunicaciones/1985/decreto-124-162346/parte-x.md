@@ -1,0 +1,1 @@
+Déjase sin efecto, por renuncia voluntaria de su titular la concesión de radiodifusión sonora en Frecuencia Modulada otorgada para la ciudad de Los Angeles a don Francisco Gustavo Vergara Fricke por Decreto Supremo No. 126 de fecha 25 de Septiembre de 1984, del Ministerio de Transportes y Telecomunicaciones.
