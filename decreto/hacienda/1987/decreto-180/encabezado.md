@@ -1,0 +1,2 @@
+FIJA NORMA PARA LA PRESENTACION DE PRESUPUESTOS, BALANCE DE EJECUCION PRESUPUESTARIA E INFORMES DE GESTION DE LAS INSTITUCIONES DE EDUCACION SUPERIOR, QUE INDICA
+Núm. 180.- Santiago, 23 de Febrero de 1987.- Vistos: Lo dispuesto en el artículo 50 de la Ley N° 18.591 y el artículo 32 N° 8 de la Constitución Política, Decreto:
