@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ARTS. 1-3} Artículo 1°- Facúltase al Presidente de la República para fijar el texto de la Constitución Política del Estado de acuerdo con esta reforma y con las que anteriormente se le han introducido.
