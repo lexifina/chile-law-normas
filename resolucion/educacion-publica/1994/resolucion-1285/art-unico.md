@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en el grado de "Gran Oficial", a la escritora nacional señora Isabel Allende Llona, por su destacada y reconocida labor literaria, tanto a nivel nacional como internacional.
