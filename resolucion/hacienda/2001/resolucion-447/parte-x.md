@@ -1,0 +1,1 @@
+Desígnase a doña Viviana Isabel Salinas Delgado, RUT 9.175.166-6, Profesional grado 11º EU, a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana.
