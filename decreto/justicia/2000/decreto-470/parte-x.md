@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club de Buin", con domicilio en la provincia de Maipo, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de agosto de 1999 y 11 de abril de 2000, otorgadas ante el Notario Público de Santiago, don Gonzalo Hurtado Morales.
