@@ -1,0 +1,2 @@
+ARTICULO PRIMERO. Las personas que se crean con derecho a pertenencias salitrales en terrenos eriales del Estado o de las Municipalidades, deberán presentarse ante el Juzgado correspondiente, haciendo valer los títulos en que fundan su derecho dentro del plazo de cuatro meses, contados desde la vijencia de la presente lei.
+Lo establecido en el inciso anterior no hace revivir derechos que hayan prescrito o caducado en conformidad a las disposiciones que reglan la materia.
