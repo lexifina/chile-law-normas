@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Impedidos en Actos del Servicio de las Fuerzas Armadas", que podrá usar la sigla "CIASFA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 133, con fecha 16 de Enero de 1985, ante el Notario Público de Santiago, don Mario Baros González.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974 y sus modificaciones.
