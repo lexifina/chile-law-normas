@@ -1,0 +1,1 @@
+Artículo 3º transitorio.- Para los efectos de lo dispuesto en el inciso tercero del artículo 2º de esta ley, regirá el decreto supremo Nº 76, de 2003, del Ministerio de Minería, que aprobó la Política de Fomento para la Pequeña y Mediana Minería.".
