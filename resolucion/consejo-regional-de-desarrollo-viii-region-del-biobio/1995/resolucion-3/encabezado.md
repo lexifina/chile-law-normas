@@ -1,0 +1,7 @@
+PROMULGA APROBACION DEL PLAN SECCIONAL EX FUNDO MIRAMAR, COMUNA DE CONCEPCION
+Núm. 003.- Concepción, 18 de Abril de 1995.- Vistos:
+a) El Ord. N° 36 de 12 de Enero de 1995 del Secretario Regional Ministerial de la Vivienda y Urbanismo, Región del Bío Bío, mediante el cual propone al Intendente que suscribe la aprobación del Plan Seccional Ex Fundo Miramar, de Concepción.
+b) El Ord. Secrej. N° 147 de fecha 20 de Enero de 1995 del Sr. Intendente Regional a Secretario Ejecutivo del Consejo Regional de Gobierno Regional, mediante el cual hace llegar todos los antecedentes relativos a la aprobación propuesta para que éste tome conocimiento y se pronuncie en conformidad a derecho.
+c) Certificado N° 152, extendido el 27 de Marzo de 1995, por el Secretario Ejecutivo del Consejo de Gobierno de la Región del Bío Bío, de conformidad a lo previsto en el art. 43 de la ley N° 19.175, que da cuenta de la aprobación por parte de dicho órgano en Sesión Ordinaria N° 5, de 22.03.95, y por la unanimidad de sus integrantes de la modificación propuesta de "Plan Seccional Ex-Fundo Miramar de la Comuna de Concepción".
+d) Lo dispuesto en el art. 20, letra f) de la Ley Orgánica Constitucional de Gobierno y Administración Regional; el art. 24, letra o), en relación al art. 36, letra c) del D.S. N° 291 de 03.03.93 del Ministerio del Interior que fija texto refundido de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional.
+R e s u e l v o:
