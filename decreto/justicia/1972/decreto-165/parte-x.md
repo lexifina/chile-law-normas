@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la Corporación denominada "Centro de Padres y Apoderados del Liceo Leonardo Murialdo", con domicilio en la ciudad de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio la escritura pública de cinco de noviembre de mil novecientos setenta y uno, otorgada ante el Notario de Santiago, don Enrique Morgan Torres.
