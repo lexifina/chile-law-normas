@@ -17,8 +17,8 @@ Proyecto no seleccionado
 en Llamado anterior
 Lugar de recepción de nuevos antecedentes:
 ARICA:18 de Septiembre Nº 122; Fecha: 23 de Enero Hora: De 9:00 a 13:00 hrs.
-IQUIQUE, Remodelación Oscar Bonilla Block
-D-11 Hasta las 13:00 hrs. Lugar de postulación:
+IQUIQUE, Remodelación Oscar Bonilla Block D-11 Hasta las 13:00 hrs.
+Lugar de postulación:
 ARICA:18 de Septiembre Nº 122; Hora: De 9:00 a 13:00 hrs.
 IQUIQUE, Remodelación Oscar Bonilla Block D-11 Hasta las 13:00 hrs.
 II 563 Vulnerabilidad 20 55.440 UF
@@ -31,9 +31,9 @@ aportes de Terceros
 Puntaje Adicional al 20
 Proyecto no seleccionado
 en Llamado anterior
-Lugar de recepción de nuevos antecedentes:: SERVIU y Delegaciones Fecha: 23 de Enero, Hasta las 13:00 hrs.
-Lugar de postulación: SERVIU y
-Delegaciones Hasta las 13:00 hrs..
+Lugar de recepción de nuevos antecedentes:: SERVIU y Delegaciones
+Fecha: 23 de Enero, Hasta las 13:00 hrs.
+Lugar de postulación: SERVIU y Delegaciones Hasta las 13:00 hrs..
 III 554 Vulnerabilidad 10 84.000 U.F.
 Habilitación Social 20
 Condición de Pobreza 30
@@ -45,7 +45,8 @@ Puntaje Adicional al 10
 Proyecto no
 seleccionado en
 Llamado anterior
-Lugar de recepción de nuevos antecedentes: Chacabuco Nº 520 3ER piso) Fecha: 23 de Enero Hasta las 14:00 hrs.
+Lugar de recepción de nuevos antecedentes: Chacabuco Nº 520 3ER piso)
+Fecha: 23 de Enero Hasta las 14:00 hrs.
 Lugar de postulación: Chacabuco Nº 520 3 ER piso) Hasta las 14:00 hrs.
 IV 533 Vulnerabilidad 20 72.240 UF
 Habilitación Social 10
@@ -60,8 +61,8 @@ en Llamado anterior
 Lugar de recepción de nuevos antecedentes:
 SERVIU (Almagro Nº 372, La Serena) o en Delegaciones Provinciales
 Fecha: 23 de Enero Hasta las 13:30 hrs.
-Lugar de postulación: SERVIU
-(Almagro Nº 372, La Serena) o en Delegaciones Provinciales Hasta las 13:30 hrs.
+Lugar de postulación: SERVIU (Almagro Nº 372, La Serena) o en Delegaciones
+Provinciales Hasta las 13:30 hrs.
 V 555 Vulnerabilidad 20 33.040 UF
 Habilitación Social 15
 Condición de Pobreza 25
@@ -99,7 +100,7 @@ Lugar de recepción de nuevos antecedentes: SERVIU VI Región Of. 212
 Fecha: 23 de Enero Hasta las 13:30 hrs.
 Lugar de postulación: SERVIU VI
 Región Of. 212 Hasta las 18:00 hrs.
-VII 527 Vulnerabilidad 20 270.148 UF
+VII 527 Vulnerabilidad 20 334.922 UF
 Habilitación Social 10
 Condición de Pobreza 30
 Menor monto promedio 20
@@ -129,8 +130,7 @@ Lugar de recepción de nuevos antecedentes: Depto. Técnico- Sub Depto.-Estudios
 Región del BIO BIO Rengo Nº 476 -3er Piso Fecha: 23 de Enero Hasta las 16:00 hrs.
 Lugar de postulación: Depto.
 Operaciones Habitacionales SERVIU
-Región del BIO BIO
-O'higgins Nº 510-
+Región del BIO BIO O'higgins Nº 510-
 Concepción Hasta las 17:00 hrs.
 IX 543 Vulnerabilidad 25 39.200 UF
 Habilitación Social 25
@@ -167,9 +167,8 @@ Menor monto promedio 20
 subsidio
 Mayor monto promedio 20
 aportes de Terceros
-Lugar de recepción de nuevos antecedentes: SERVIU Aysén
-Dpto Operaciones Habitacionales
-Freire N° 5 Primer piso Coyhaique Fecha: 23 de Enero Hasta las 17:00 hrs.
+Lugar de recepción de nuevos antecedentes: SERVIU Aysén Dpto Operaciones Habitacionales Freire N° 5 Primer piso
+Coyhaique Fecha: 23 de Enero Hasta las 17:00 hrs.
 Lugar de postulación: SERVIU Aysén Depto Operaciones Habitacionales Freire N° 5
 Primer piso Coyhaique Hasta las 17:00 hrs.
 XII 543 Vulnerabilidad 20 44.494 UF
