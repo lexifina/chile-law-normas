@@ -1,0 +1,1 @@
+Artículo 14º Los Servicios correspondientes al Nivel Nacional, Regional y Provincial, para los efectos de fiscalizar el cumplimiento de la Jornada de Trabajo a que se refiere este Título, deberán mantener un sistema de control de asistencia.

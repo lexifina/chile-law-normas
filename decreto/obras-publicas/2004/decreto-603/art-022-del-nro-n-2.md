@@ -1,0 +1,1 @@
+Artículo 22º El derecho a la asignación familiar, maternal y subsidios de cesantía, se otorgarán en conformidad a lo preceptuado en el D.F.L. Nº 150, de 27 de agosto de 1981, del Ministerio del Trabajo y Previsión Social, publicado en el Diario Oficial de 25 de marzo de 1982, y la ley Nº 19.728.

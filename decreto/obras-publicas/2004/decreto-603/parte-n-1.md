@@ -1,0 +1,1 @@
+1.- Derógase el decreto Nº 300, de 15 de octubre de 1985, del Ministerio de Obras Públicas, que aprobó el Reglamento Interno de los Trabajadores de los Servicios Dependientes del Ministerio de Obras Públicas afectos al D.L. Nº 2.200, de 1978, y sus Normas Complementarias.
