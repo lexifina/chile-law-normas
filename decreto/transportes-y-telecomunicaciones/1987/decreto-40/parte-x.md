@@ -1,0 +1,2 @@
+1.- El valor máximo que la Casa de Moneda de Chile podrá cobrar por los rollos de boletos de 1.000 unidades será de $ 82.81 (incluido IVA) y $ 96.60 (incluido IVA) por cada 100 boletos tipo talonario.
+2.- Las disposiciones del Decreto Supremo No. 175/85 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, dictado el 27 de diciembre de 1985, continuarán vigentes en todo lo que no sean incompatibles con las del presente Decreto Supremo.
