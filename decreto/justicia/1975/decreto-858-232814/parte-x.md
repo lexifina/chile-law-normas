@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Asociación de Dializados", con domicilio en el departamento de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas trece de Diciembre de mil novecientos setenta y cuatro, y veintinueve de Mayo de mil novecientos setenta y cinco, otorgadas ante el notario de Santiago, don Andrés Rubio Flores.
+3.- La corporación cuya personalidad jurídica se concede por el presente decreto, deberá dar cumplimiento a las disposiciones del decreto ley N.o 349, de 4 de Marzo de 1975.
