@@ -1,0 +1,2 @@
+Artículo único.- Agrégase al artículo 57 del decreto con fuerza de ley N° 338, de 1960, el siguiente inciso:
+"Con todo, el Jefe del Servicio, a petición escrita del empleado, podrá autorizar que deduzcan de las remuneraciones de este último, sumas o porcentajes determinados, destinados a efectuar pagos de cualquier naturaleza, pero que no podrán exceder del quince por ciento de la remuneración total. Si existieren deducciones ordenadas por los Servicios de Bienestar, el límite indicado se reducirá en el monto que representen aquéllas."
