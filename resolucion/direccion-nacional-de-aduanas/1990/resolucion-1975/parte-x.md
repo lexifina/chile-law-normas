@@ -1,0 +1,1 @@
+Aplíquese a contar del 13 de Febrero de 1990 el Vigesimosegundo Protocolo Adicional del Acuerdo Comercial No. 16 y el Decimoquinto Protocolo Adicional del Acuerdo Comercial No. 21; y el Vigesimoséptimo Protocolo Adicional del Acuerdo de Alcance Parcial No. 26 desde el 21 de Febrero de 1990.
