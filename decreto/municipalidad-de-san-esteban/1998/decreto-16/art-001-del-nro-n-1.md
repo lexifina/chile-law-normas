@@ -1,0 +1,2 @@
+Artículo Nº 1.- La limpieza de cauces, canales, acequias, sumideros, sifones, veredas, cunetas, ya sea interiores o exterior, corresponderá a los propietarios u ocupantes, a cualquier título, de la propiedad que las enfrenten o atraviesan, sin perjuicio de la obligación municipal de concurrir a la limpieza de los mismos de conformidad a lo dispuesto en Código de Aguas.
+Asimismo deberán atender a la reposición de tubos de paso de aguas, cierros exteriores, roce de zarzamoras y malezas o elementos que obstaculicen el libre tránsito de las aguas.
