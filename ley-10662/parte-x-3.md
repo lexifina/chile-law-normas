@@ -1,0 +1,1 @@
+Artículo... Los reclamos a que den lugar las prestaciones establecidas por la presente ley, serán atendidos y resueltos en primera instancia por su Consejo de Administración, y en segunda y última, por el Superintendente de Seguridad Social.
