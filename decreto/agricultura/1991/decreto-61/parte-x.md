@@ -1,0 +1,4 @@
+1.- Acéptase, a contar del 20 de Junio de 1991, la renuncia voluntaria presentada por don Bolívar Leopoldo Sánchez Grunert al cargo de Jefe de Departamento de la Subsecretaría de Agricultura (planta de la División de Estudios y Presupuesto), grado 5° de la escala única de remuneraciones.
+2.- Desígnase, a contar del 20 de Junio de 1991, en el cargo de Director Nacional del Servicio Agrícola y Ganadero, a don Bolívar Leopoldo Sánchez Grunert, quien asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Declárase que el señor Sánchez deberá rendir fianza equivalente a dos años del sueldo que le corresponda.
+4.- La persona designada percibirá las remuneraciones que señala la ley con cargo al presupuesto del Servicio Agrícola y Ganadero para 1991, subtítulo 21, ítem 01, asignación 001.
