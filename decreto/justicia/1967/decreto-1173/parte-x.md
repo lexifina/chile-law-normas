@@ -1,0 +1,3 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "CLUB SOCIAL DE PENSIONADOS Y MONTEPIADOS DE LA CAJA DE PREVISION DE CARABINEROS DE VILLA ALEMANA", con domicilio en la localidad de Villa Alemana del departamento de Valparaíso.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas dieciséis de Febrero y veintiuno de Junio de mil novecientos sesenta y siete, otorgadas ante el Notario de Valparaíso don Rafael L. Barahona Stahr.
+3º.- Se declara que queda autorizado el expendio de bebidas alcohólicas dentro del recinto social únicamente a los socios de dicho Círculo.
