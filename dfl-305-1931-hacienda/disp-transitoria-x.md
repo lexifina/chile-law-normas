@@ -1,0 +1,1 @@
+Disposición transitoria.- Se faculta al Presidente de la República para refundir en un solo texto las disposiciones del presente decreto con las del decreto con fuerza de ley número 119 y 120, ordenándolas y dándoles la numeración correlativa.
