@@ -1,0 +1,1 @@
+Artículo 19: Al momento de formalizar la respectiva solicitud de inscripción, los interesados deberán acompañar los documentos que acrediten los requisitos señalados en los artículos 15 ó 16 del presente Reglamento.

@@ -1,0 +1,2 @@
+Artículo 49: La citación y tabla será despachada por el Secretario Municipal cuando proceda, con a lo menos cinco días corridos de anticipación al día de la reunión, al domicilio que cada consejero haya registrado en la Municipalidad.
+La citación se entenderá perfeccionada por la recepción del documento en el domicilio señalado. Junto a la citación se despachará el texto del acta de la sesión anterior, aún no aprobada, para la revisión de los señores consejeros.

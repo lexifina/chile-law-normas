@@ -1,0 +1,1 @@
+3.- Publíquese el texto íntegro de este Reglamento en el Diario Oficial y en extracto en uno de los diarios de mayor circulación en la comuna, en conformidad con lo establecido en el artículo 2º de la Ordenanza sobre Notificaciones y Publicaciones de Resoluciones Municipales.

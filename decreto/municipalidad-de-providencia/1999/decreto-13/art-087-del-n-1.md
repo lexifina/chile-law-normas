@@ -1,0 +1,1 @@
+Artículo 87: Si a las sesiones de las comisiones asistiera el Alcalde, será él quien presida la reunión. Las comisiones podrán celebrar sesiones extraordinarias, previa citación de su presidente hecha con 24 horas de anticipación a lo menos.

@@ -1,0 +1,1 @@
+Artículo 45: Las sesiones ordinarias se celebrarán a lo menos tres veces al año y serán citadas por el Alcalde para tratar algunas de las materias señaladas en los artículos 41 y 42 precedentes u otras que estime procedente.
