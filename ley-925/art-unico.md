@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza por seis meses, al Presidente de la República para invertir hasta doscientos mil pesos en la compra o espropiacion de los terrenos i aguas necesarias para mejorar la provision de agua potable de la ciudad de Concepcion.
