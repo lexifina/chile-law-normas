@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-3} Artículo 1.o Autorízase al Presidente de la República para que, durante el curso del año 1961, destine la suma de cien mil escudos para los fines a que se refiere el artículo 10.o de la presente ley.
