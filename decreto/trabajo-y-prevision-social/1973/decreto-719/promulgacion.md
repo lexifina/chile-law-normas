@@ -1,0 +1,2 @@
+Regístrese por la Contraloría General de la República, comuníquese y publíquese.- POR LA JUNTA DE GOBIERNO, AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército y Presidente de la Junta.- Mario Mac-Kay Jaraquemada, General de Carabineros, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Lamberto Cisternas Rocha, Subsecretario del Trabajo subrogante.
