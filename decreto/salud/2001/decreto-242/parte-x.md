@@ -1,0 +1,4 @@
+1.- Desígnase a doña Jeanette Vega Morales, RUN 6.441.949-8, en el cargo de Director del Instituto de Salud Pública, grado 2º EUS, 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente, de acuerdo al Art. 19º de la ley Nº 19.185, en calidad de titular, a contar del 1 de agosto de 2001.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que la Dra. Vega dio cumplimiento a lo dispuesto en el Art. 11 de la ley 18.834, en su primer nombramiento en la Universidad de Chile. Actualiza Certificado de Antecedentes, Salud y Declaración Jurada.
+4.- Impútese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-006 del Presupuesto del Instituto de Salud Pública.
