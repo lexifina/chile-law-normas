@@ -1,0 +1,6 @@
+MODIFICA ORDENANZA No. 2, DE 1984
+Núm. 66.- La Florida, 16.01.87.- Vistos: La necesidad de adecuar anualmente el monto de los derechos contemplados en la Ordenanza Local No. 2 del año 1984, referida a los Derechos Municipales; que resulta conveniente incorporar nuevas actividades que deben ser gravadas con derechos municipales por concesiones, permisos o servicios; lo dispuesto en el Decreto Ley No.
+3.063 del año 1979, en especial la del artículo 42 No.
+3; lo dispuesto en las Circulares L-17, de fecha 05 de febrero de 1986 y L-37 de fecha 22 de septiembre de 1986, ambas del Ministerio del Interior; el Oficio Circular No. 1100/239 de la Intendencia de la Región Metropolitana, de fecha 04 de febrero de 1986; la Circular No. 1500/180 de la referida Intendencia Regional, de fecha 11 de febrero de 1988; las modificaciones hechas a la mencionada Ordenanza Local mediante los Decretos Alcaldicios números 60 del año 1985, publicado en el Diario Oficial de fecha 28 de Enero de ese año, y 36 del año 1986, publicado en el Diario Oficial de fecha 23 de enero de dicho año; y las facultades que me confiere la Ley Orgánica de Municipios y Administración Comunal, DL No. 1.289 del año 1976,
+Decreto:
+Modifíquese la Ordenanza sobre Derechos Municipales No. 2 del año 1984, en la forma que indica:
