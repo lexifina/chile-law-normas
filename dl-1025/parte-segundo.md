@@ -1,0 +1,1 @@
+Artículo segundo.- Los Jefes Superiores de los Servicios afectos a la reducción de personal, para los efectos de la confección de las nóminas de eliminación no estarán sujetos a lo dispuesto en la letra D) del artículo 24º del decreto ley Nº 534, de 1974.
