@@ -1,0 +1,7 @@
+APRUEBA PLAN NACIONAL DE PROTECCION CIVIL, Y DEROGA DECRETO Nº 155, DE 1977, QUE APROBO EL PLAN NACIONAL DE EMERGENCIA
+Santiago, 12 de marzo de 2002.- Hoy se decretó lo que sigue:
+Núm. 156.- Visto: El artículo 32, Nº 8 de la Constitución Política de la República de Chile; el artículo 20 del Título I de la ley Nº 16.282, cuyo texto refundido, coordinado y sistematizado fue aprobado por decreto supremo de Interior Nº 104, de 1977; el decreto ley Nº 369, de 1974, Orgánico de la Oficina Nacional de Emergencia; y, los artículos 3º y 18º, letra b) del decreto supremo de Interior Nº 509, de 1983, reglamentario de dicho Servicio Público dependiente del Ministerio del Interior.
+Considerando:
+1. Que se hace necesario reemplazar el Plan Nacional de Emergencia por otro, que responda a los actuales requerimientos del país y al avance y desarrollo que han tenido las diversas actividades productivas y de servicios, como así también, se adecue a las iniciativas que se consultan en el proceso de modernidad y rediseño de la Administración Pública en que se encuentra empeñado el Supremo Gobierno.
+2. Que es de necesidad implementar un nuevo Plan que consulte los aspectos preventivos, de mitigación, de preparación y alertamiento temprano, respondiendo a los compromisos internacionales suscritos por Chile en la "Década Internacional de Reducción de Desastres Naturales" y a la modernización del propio Sistema Nacional de Protección Civil.
+D e c r e t o:
