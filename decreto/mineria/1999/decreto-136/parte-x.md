@@ -1,0 +1,1 @@
+1.- Desígnase miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Comandante en Jefe de la Armada de Chile, al Capitán de Navío don José Maldifassi Pohlhammer, (RUT Nº 6.866.663-5), durante la ausencia del titular Capitán de Fragata don Julio Vergara Aimone, entre el 12 de julio y el 12 de noviembre de 1999.
