@@ -1,0 +1,1 @@
+Artículo 2°.- Las Investigaciones Sumarias o Sumarios Administrativos que se hayan iniciado con anterioridad a la vigencia de este Reglamento seguirán instruyéndose en conformidad a las reglas generales.
