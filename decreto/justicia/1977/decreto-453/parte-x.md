@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Fundación Educacional La Maisonnette", con domicilio en la ciudad de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación en los términos de que dan testimonio las escrituras públicas de fechas 29 de Septiembre de 1976, y 31 de Marzo de 1977, otorgadas ante los notarios públicos de Santiago, don Raúl Undurraga Laso, suplente del titular don Luis Azócar Alvarez, la primera, y ante el notario titular don Luis Azócar Alvarez, la segunda.
+3.- La fundación, cuya personalidad jurídica se concede por el presente decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, modificado por el decreto ley N° 911, de 1975.
