@@ -1,0 +1,1 @@
+Artículo único.- Concédese un suplemento de veinte mil pesos ($ 20,000) al ítem 5 de la partida 20 del presupuesto del Ministerio de Industria y Obras Públicas á fin de atender á los gastos que demande la instalación definitiva de la Escuela de Artes y Oficios en su nuevo local.
