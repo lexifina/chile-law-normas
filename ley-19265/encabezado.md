@@ -1,0 +1,3 @@
+AUTORIZA A DIRECCION DE VIALIDAD DEL MINISTERIO DE OBRAS PUBLICAS PARA ADQUIRIR MAQUINARIA QUE SEÑALA Y DESTINARLA A FINES QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
