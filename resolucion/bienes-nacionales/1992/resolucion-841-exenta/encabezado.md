@@ -1,0 +1,4 @@
+COMPLEMENTA RESOLUCIONES EXENTAS Nos.654 Y 711, DE 1992
+Núm. 841 exenta.- Santiago, 29 de Septiembre de 1992.- Vistos estos antecedentes; lo solicitado por la Comisión Nacional del Medio Ambiente, en Minuta No. 247, de 26 de Agosto de 1992 y la Providencia No. 968, de 02 de Septiembre de 1992, del Jefe Gabinete de la Subsecretaría; Considerando: Que, mediante las resoluciones (exentas) N°s. 654 y 711, de fechas 04 y 21 de Agosto de 1992, respectivamente, por medio de las cuales se fija tarifa para la venta de documentos editado por la Comisión Nacional del Medio Ambiente;
+Teniendo presente: Lo dispuesto en el DL No. 2.136, de 1978; en el artículo 83° de la Ley No. 18.768; en el D.R. No. 333, de 1987, del Ministerio de Bienes Nacionales y la resolución No. 55, de 24 de Enero de 1992, de la Contraloría General de la República,
+Resuelvo:
