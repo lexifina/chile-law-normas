@@ -1,0 +1,2 @@
+Artículo primero: La presente Ordenanza regirá para todos los espectáculos públicos realizados en la vía pública, calles, plazas, paseos públicos, y peatonales; en el espacio aéreo comunal, en las salas y recintos de espectáculos, centro de reuniones, estadios y gimnasios y lugares en que se desarrollen actividades públicas.
+Se aplicará especialmente a estadios y recintos públicos o privados y a lugares de alta convocatoria de personas, que pueden afectar la seguridad de las personas convocadas.
