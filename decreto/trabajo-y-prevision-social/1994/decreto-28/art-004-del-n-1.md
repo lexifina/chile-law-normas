@@ -1,0 +1,1 @@
+Artículo 4°.- El personal necesario para el cumplimiento de las funciones de los Servicios de Bienestar que no tengan personalidad jurídica, será proporcionado por la respectiva institución empleadora.

@@ -1,0 +1,1 @@
+Artículo 27°.- Los acuerdos deberá ser ejecutados previa aprobación del acta correspondiente, sin embargo, el Consejo Administrativo podrá resolver la inmediata ejecución de los acuerdos sin sujeción a este requisito, cuando la naturaleza de los mismos así lo requiera.
