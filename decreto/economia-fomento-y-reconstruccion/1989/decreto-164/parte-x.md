@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar desde el 17 de Mayo de 1989, la renuncia voluntaria presentada por don Mario Ebner Pinochet, (RUT 1.171.307-8), al cargo de Director Nacional de Industria y Comercio, Nivel IV, grado 3° eus., del Escalafón Jefes Superiores de Servicio de la Dirección de Industria y Comercio.
+2°.- Nómbrase, a contar desde el 17 de Mayo de 1989, al Brigadier General de Ejército (R), don Luis Víctor Prussing Sehwartz, (RUT 2.320.424-K), como Director Nacional de Industria y Comercio, Nivel IV, grado 3° eus., del Escalafón Jefes Superiores de Servicio, de la Dirección de Industria y Comercio.
+3°.- Déjase constancia que por razones impostergables de buen servicio, el Brigadier General de Ejército (R), Sr. Prussing S., asumirá sus funciones en la fecha indicada.
