@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines del Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile. AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República. Sergio O. Jarpa Reyes, Ministro del Interior.- Carlos Desgroux Camus, General de Aviación, Ministro de Defensa Nacional, Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.
