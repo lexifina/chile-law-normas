@@ -1,0 +1,1 @@
+Anótese, comuníquese, remítase Copia a la Intendencia regiónal Metropolitana, publíquese en el Diario Oficial y archívese.- Walton Ojeda Vargas Alcalde.- Claudio Rivera Honorato, Secretario Abogado Municipal.
