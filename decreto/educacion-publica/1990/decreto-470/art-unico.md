@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar de esta fecha a Don Raúl Edgardo Allard Neumann en el cargo de Subsecretario de Educación Pública, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
