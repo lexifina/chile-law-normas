@@ -1,0 +1,1 @@
+Artículo único.- Apruébanse el Acuerdo Sudamericano sobre Estupefacientes y Psicotrópicos y sus dos Protocolos Adicionales, concertados en la Conferencia Sudamericana Plenipotenciaria sobre Estupefacientes y Psicotrópicos, reunida en la ciudad de Buenos Aires, República Argentina, entre los días 25 y 27 de Abril de 1973.
