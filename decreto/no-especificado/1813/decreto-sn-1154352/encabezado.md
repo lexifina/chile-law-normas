@@ -1,0 +1,1 @@
+Reglamento provisional para la tramitacion de los juicios en que tienen parte los individuos que gozan del fuero militar, dictado por la Junta de Gobierno, con acuerdo del Senado, en 9 de Julio de 1813.
