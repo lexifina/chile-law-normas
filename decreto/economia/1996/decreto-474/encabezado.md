@@ -1,0 +1,3 @@
+OTORGA A GASCO S.A. CONCESION DEFINITIVA PARA DISTRIBUCION DE GAS NATURAL EN LA COMUNA DE QUILICURA Y EXTENSIONES PREVISTAS A COMUNAS DE LAMPA Y PUDAHUEL, EN LA REGION METROPOLITANA
+Núm. 474.- Santiago, 3 de julio de 1996.- Vistos: Lo dispuesto en el Decreto con Fuerza de Ley N° 323, de 1931, del Ministerio de Interior; en los Decretos Supremos N°s. 263 y 254, ambos de 1995, del Ministerio de Economía, Fomento y Reconstrucción; en la Resolución N° 55, de 1992, de la Contraloría General de la República; y los oficios N°s. 2.182 y 2.183, ambos de 1996, de la Superintendencia de Electricidad y Combustibles.
+D e c r e t o:
