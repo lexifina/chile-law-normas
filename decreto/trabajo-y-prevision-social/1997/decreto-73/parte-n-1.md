@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar del Personal de la Dirección General de Deportes y Recreación, aprobado por el D.S. Nº 34, de 1982, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
