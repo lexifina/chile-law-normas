@@ -1,0 +1,1 @@
+Artículo 7.o.- Los descuentos que deberán hacerse a los empleados para la Caja Nacional de Empleados Públicos y Periodistas, de acuerdo con lo dispuesto en la letra e) del artículo 14 del D.F.L. número 1,340 bis, serán enterados en dicha Caja en seis mensualidades.
