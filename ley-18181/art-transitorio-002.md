@@ -1,0 +1,1 @@
+Artículo 2°.- Los notarios deberán empastar los protocolos al 31 de diciembre de 1982, y cumplir la obligación señalada en el inciso final del artículo 429, transcurridos dos meses desde la fecha de la última escritura agregada a éstos.
