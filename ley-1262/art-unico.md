@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de cuarenta i cinco mil pesos al ítem 6.° de la partida 13 del Presupuesto del Ministerio de Relaciones Exteriores, para gastos de espediciones i personal subalterno de las comisiones encargadas de la demarcacion de límites con la República Arjentina.
