@@ -13,7 +13,7 @@ Monto ahorro mínimo 20 U.F.
 Crédito Serviu Hasta 100 U.F.
 Fecha acreditación ahorro 31 de julio de 2001
 Localización Toda la región
-Recursos disponibles 44.400 U.F.
+Recursos disponibles 23.400 U.F.
 Oferta 2
 PROGRAMA DE VIVIENDA PROGRESIVA
 PRIMERA ETAPA
