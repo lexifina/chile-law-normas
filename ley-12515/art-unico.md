@@ -1,0 +1,3 @@
+Artículo único. Facúltase al Consejo de la Caja Nacional de Empleados Públicos y Periodistas para que, por una sola vez, celebre convenios con los imponentes abogados acogidos al régimen de la ley 10.627, para el pago de sus imposiciones insolutas hasta el 30 de mayo del presente año.
+Estos convenios otorgarán un plazo máximo de dos años, establecerán el pago de la deuda en cuotas mensuales; deberán ser garantizados a satisfacción de la Caja e incluirán el pago de intereses por los períodos de atrasos y de facilidades.
+Los interesados deberán acogerse a las facilidades que eatablece el inciso anterior en el plazo de 30 días, contados desde la fecha de publicación de la presente ley.
