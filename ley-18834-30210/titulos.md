@@ -2,7 +2,7 @@ TITULO I Normas Generales
 TITULO II De la Carrera Funcionaria
 Párrafo 1° del Ingreso
 Párrafo 2° de la Capacitación
-Párrafo 3° de las Calificaciones
+Párrafo 3 De las Calificaciones
 Párrafo 4° de las Promociones
 TITULO III De las Obligaciones Funcionarias
 Párrafo 1° Normas Generales
@@ -15,7 +15,7 @@ TITULO IV De los Derechos Funcionarios
 Párrafo 1° Normas Generales
 Párrafo 2°. de las Remuneraciones y Asignaciones
 Párrafo 3°. de los Feriados
-Párrafo 4°. de los Permisos
+Párrafo 4.° de los Permisos
 Párrafo 5°. de las Licencias Médicas
 Párrafo 6°. de las Prestaciones Sociales
 TITULO V De la Responsabilidad Administrativa
