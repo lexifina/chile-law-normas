@@ -1,0 +1,4 @@
+Compleméntanse las disposiciones del D/S Nº 6, de 11-I-1967, del Ministerio de Minería, con las siguientes:
+1.- Los interesados en preparar mezclas de nitrato de amonio con petróleo, deberán estar previamente inscritos, como fabricantes, en la Dirección General de Reclutamiento y Estadística de las Fuerzas Armadas.
+2.- Para poder hacer uso o transferir de dominio las mezclas preparadas, ellas deberán ser previamente controladas por el Banco de Pruebas de Chile, para lo cual los interesados deberán dar aviso oportuno a dicho organismo, y
+3.- La Sección Seguridad del Servicio de Minas del Estado, velará por el estricto cumplimiento de estas disposiciones, sin perjuicio de las atribuciones fiscalizadoras y de control de la Dirección General de Reclutamiento y Estadística de las Fuerzas Armadas, Sección Control de Armas y Explosivos, establecidas en el D/S. Nº 3.144, de 26-XI-1954.
