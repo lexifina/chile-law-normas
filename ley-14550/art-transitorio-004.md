@@ -1,1 +1,1 @@
-Artículo 4.o Facúltase al Presidente de la República para fijar los textos definitivos, que llevarán número de ley, de las disposiciones de las leyes N.os 4,447 y 5,750, sobre protección de menores y abandono de familia, respectivamente."
+Artículo 4° Facúltase el Presidente de la República para fijar los textos definitivos, que llevarán número de ley, de las disposiciones de las leyes 4.447 y 5.750, sobre protección de menores y abandono de familia, respectivamente".
