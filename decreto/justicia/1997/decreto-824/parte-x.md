@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asamblea de Dios Autónoma de San Nicolás", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de octubre de 1996 y 19 de agosto de 1997, otorgadas ante el Notario Público de Santiago, don Roberto Bennett Urzúa, suplente del titular don René Benavente Cash.
