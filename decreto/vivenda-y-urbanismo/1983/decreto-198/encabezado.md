@@ -1,0 +1,4 @@
+APRUEBA PLAN REGULADOR COMUNAL DE PITRUFQUEN
+Santiago, 25 de Noviembre de 1983.- Hoy se decretó lo siguiente:
+Núm. 198.- Visto: Lo dispuesto en los artículos 2o y 9o de la Ley N° 16.391, y 12°, letra i), del D.L. N° 1.305, de 1976; los artículos 41° al 44°, 48° y 54° del D.F.L. N° 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el decreto alcaldicio N° 124, de 23 de Junio de 1982, de la Ilustre Municipalidad de Pitrufquén; el ordinario N° 363, de 16 de Junio de 1983, del señor Subsecretario de Agricultura; el ordinario N° 258, de 19 de Abril de 1983, de la Secretaría Ministerial de Vivienda y Urbanismo IX Región de La Araucanía; el ordinario N° 266, de 8 de Septiembre de 1983, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y los demás antecedentes que se acompañan,
+D e c r e t o:
