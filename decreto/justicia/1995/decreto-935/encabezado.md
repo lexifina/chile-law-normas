@@ -1,0 +1,3 @@
+MODIFICA ESTATUTO TIPO DE CORPORACION MUTUAL Santiago, 14 de Septiembre de 1995.- Hoy se decretó lo que sigue:
+Núm. 935.- Vistos: estos antecedentes, lo dispuesto en el Decreto Ley N° 3.346, Ley Orgánica del Ministerio de Justicia, en el Decreto Supremo N° 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y lo informado por la Superintendencia de Seguridad Social, y Considerando: Que resulta del todo necesario actualizar el estatuto tipo fijado mediante el Decreto Supremo N° 766, de 1982, con la finalidad de precisar algunos conceptos y asegurar el oportuno otorgamiento de las prestaciones de salud,
+D e c r e t o:
