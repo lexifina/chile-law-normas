@@ -1,0 +1,3 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE SAN CARLOS Núm. 6 exenta.- Concepción, 23 de Enero de 1995.
+Vistos: El artículo 3° de la Ley N° 18.696, la Resolución N° 36/91, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; los Oficios N°s 1196/07.10.94, 04 y 07 ambos de fecha 04.01.95 correspondientes a la I. Municipalidad de San Carlos y los Oficios N°s 975/10.10.94, 27/07.01.95 y 39/11.01.95 correspondientes a la Prefectura de Carabineros de Ñuble N° 17.
+Resuelvo:
