@@ -1,0 +1,1 @@
+Artículo único: Desígnase, por el lapso de cuatro años, a contar de esta fecha, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación de una de las principales asociaciones de directores de cine existentes, a doña Tehani Staiger Pirazzoli, cédula nacional de identidad Nº 8.950.837-1, quien reemplaza a don Waldo Eugenio González Cofré.
