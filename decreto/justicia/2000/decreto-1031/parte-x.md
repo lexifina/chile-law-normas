@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Cristiana y Filosófica Umbanda'', que podrá usar el nombre ''Umbanda'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de octubre de 1999 y 6 de julio de 2000, otorgadas ante los Notarios Públicos de Santiago, don Raúl Iván Perry Pefaur y doña María Angélica Zagal Cisternas, respectivamente.
