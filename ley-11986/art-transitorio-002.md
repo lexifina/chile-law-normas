@@ -1,0 +1,1 @@
+Artículo 2° Suprímese en el Presupuesto del Ministerio de Justicia, la partida 08/04/04/b-1, destinada a remunerar al Portero encargado del aseo y conservación del local de los Juzgados de Letras de Menor Cuantía de Santiago.
