@@ -1,0 +1,1 @@
+Otórgase un nuevo plazo, hasta el 31 de Enero de 1987, para que Chile PAC S.A. inicie el Servicio Público de Transmisión de Datos en todo el territorio nacional, que le fuera concedido por decreto supremo No. 168, de fecha 04 de Diciembre de 1984 del Ministerio de Transportes y Telecomunicaciones.
