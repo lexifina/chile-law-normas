@@ -1,0 +1,2 @@
+Publíquese, tómese razón y comuníquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- José Federici Rojas, Ministro de Economía, Fomento y Reconstrucción.- Sergio de Castro Spikula, Ministro de Hacienda.- Carlos Quiñones López, Contralmirante, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Hernán Büchi Buc, Subsecretario de Economía, Fomento y Reconstrucción..
