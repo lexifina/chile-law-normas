@@ -1,0 +1,1 @@
+Artículo 9 Alturas de la edificación: Las alturas máximas de las edificaciones aisladas, continuas y pareadas estarán determinadas por la aplicación de las normas que, sobre rasantes y distanciamientos establece la presente Ordenanza Local.
