@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Servicio de Bienestar y Retiro del Sindicato Número Uno de Trabajadores de Empresa Machasa S.A., Planta Chiguayante", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de abril de 2002, 5 de diciembre de 2003 y 5 de abril de 2004, otorgadas en la Notaría Pública de Concepción de doña María Eugenia Rivera González.
