@@ -1,0 +1,1 @@
+Artículo 8°: Se prohíbe la colocación de bajadas de cables de antenas de radio y de televisión por las fachadas principales a la calle, por aquellas que tengan vista desde ésta y por la fachadas interiores.

@@ -1,0 +1,2 @@
+Artículo 28°: Los valores mensuales señalados anteriormente deberán ser pagados en la Tesorería Municipal, previo giro de la Orden de Pago por parte del Departamento de Rentas, dentro de los primeros cinco días corridos de cada mes.
+El atraso o mora en el pago de estos derechos, dará origen al pago de intereses, multas y reajustes legales, sin perjuicio de que la Municipalidad pueda invocar el término anticipado del contrato.
