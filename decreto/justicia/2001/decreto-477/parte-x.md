@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Palena", con domicilio en la provincia de Palena, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 218, con fecha 26 de diciembre de 2000, ante el Notario Público de Palena, doña María Teresa Subiabre Ruiz, suplente del titular doña Carmen Raquel Ojeda Cáceres.
