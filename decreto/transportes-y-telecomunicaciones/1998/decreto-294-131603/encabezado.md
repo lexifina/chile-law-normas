@@ -1,0 +1,3 @@
+DETERMINA VEHICULOS QUE CONFORMAN PATRIMONIO DE LA EMPRESA PORTUARIA COQUIMBO
+Núm. 294.- Santiago, 14 de diciembre de 1998.- Visto: La ley Nº 19.542, que moderniza el sector portuario estatal, en particular sus artículos 6º y 7º transitorios; la resolución Nº 3 de la Dirección de la Empresa Portuaria de Chile, de 28 de enero de 1997, que adjudicó la propuesta pública Dir 7/96, sobre Valorización de Activos Fijos a Inecon Ltda., el D.S. Nº 239, del Ministerio de Transportes y Telecomunicaciones, de 24 de septiembre de 1998, que designó Directorio de la Empresa Portuaria Coquimbo, y lo dispuesto en artículo 32º Nº 8 de la Constitución Política del Estado.
+D e c r e t o:
