@@ -1,0 +1,1 @@
+Por decreto MOP Nº 509, de 28 de febrero del 2000, se expropió el lote de terreno Nº 129-C superficie 2.766 m², rol de avalúo 160-196, comuna de Pemuco, para la obra Concesión Internacional Ruta 5 Tramo: Chillán - Collipulli, Octava Región y se acordó el valor de indemnización con su propietario Jacinto Flores, ascendente a la cantidad de $17.509.440.-
