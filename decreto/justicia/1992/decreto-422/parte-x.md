@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Derecho Privado Esto Fidelis", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruebánse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 11 de julio de 1991 y 18 de marzo de 1992, otorgadas ante el Notario Público de Temuco, don Claudio González Rosas.
