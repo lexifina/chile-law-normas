@@ -1,0 +1,3 @@
+APRUEBA USO DE TUBERIAS DE POLIETILENO DE MEDIA DENSIDAD PARA LOS EFECTOS QUE INDICA
+Núm. 378.- Santiago, 13 de julio de 1993.- Visto: Los oficios N°s. 0723 y 1.226, ambos de 1993, del señor Superintendente de Electricidad y Combustibles, y 153, de 1993, del señor Secretario Ejecutivo (S) de la Comisión Nacional de Energía, el decreto con fuerza de ley N° 323, de 1931, del Ministerio del Interior; el decreto con fuerza de ley N° 1, de 1978, del Ministerio de Minería; la Ley N° 18.410; el decreto supremo N° 3.952, de 1955, del Ministerio del Interior, y el artículo 32 N° 8 de la Constitución Política de la República de Chile.
+Decreto:
