@@ -1,0 +1,1 @@
+Artículo 3º.- Las Asistentes Sociales que actualmente pertenecen al Primer Juzgado de Letras de Puente Alto, pasarán a desempeñar sus funciones, sin necesidad de nuevos nombramientos, en el Juzgado de Letras de Menores de esa comuna, a partir de la fecha de su instalación.

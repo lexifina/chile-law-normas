@@ -1,0 +1,1 @@
+Artículo 5º.- Los jueces, secretarios y personal de empleados que en virtud de esta ley pasen a desempeñarse en tribunales de otra denominación o competencia, no requerirán de nuevos nombramientos, conservando sus grados y antigüedades en los escalafones respectivos.
