@@ -1,0 +1,5 @@
+Artículo único.- Modifícase el decreto exento Nº 427, de 2000, modificado mediante decretos exentos Nº 106 y Nº 116, ambos de 2001, todos del Ministerio de Economía, Fomento y Reconstrucción, que fijó la cuota global anual de captura de Merluza común (Merluccius Gayi), para el año 2001, a ser extraída en el área marítima comprendida entre la IV Región y el paralelo 41°28,6' L.S., en el sentido de sustituir el artículo 1º Nº 2 por el siguiente:
+"2) 22.800 toneladas para ser extraídas por la flota artesanal, en el área comprendida entre el límite norte de la IV Región y el paralelo 41°28,6' L.S., desde las líneas de base normales, hasta el límite oeste establecido para la unidad de pesquería de esta especie, fraccionada de la siguiente manera:
+9.839,6 toneladas para el período comprendido entre el 1º de enero y el 30 de abril de 2001, ambas fechas inclusive.
+8.000,0 toneladas para el período comprendido entre el 1º de mayo y el 31 de agosto de 2001, ambas fechas inclusive.
+4.960,4 toneladas para el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2001, ambas fechas inclusive.".
