@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Cuarto Protocolo Anexo al Acuerdo General sobre el Comercio de Servicios (Telecomunicaciones Básicas) de la Organización Mundial del Comercio, adoptado el 15 de abril de 1997; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
