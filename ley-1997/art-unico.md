@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, para los efectos de su retiro, al capitan de fragata don Alberto Fuentes M., los nueve años, dos meses i dieciocho dias que ha permanecido separado del servicio de la Armada.
