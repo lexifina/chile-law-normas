@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese por una vez en el Diario Oficial, a costa del interesado.- Por orden del Presidente de la República, Jorge Iturriaga Moreira, General de Brigada Aérea, Intendente X Región.- Marcia Yurgens Raimann, Secretario Abogado Intendencia Regional.
