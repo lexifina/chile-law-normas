@@ -1,0 +1,4 @@
+LEY NUM. 16.747
+RECONOCE, POR GRACIA, A DON FERNANDO CABEZON DIAZ LOS SERVICIOS PRESTADOS EN LOS LUGARES QUE INDICA POR EL TIEMPO QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
