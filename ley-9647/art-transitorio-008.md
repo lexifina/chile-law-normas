@@ -1,0 +1,1 @@
+Artículo 8º. El personal que a la fecha de la promulgación de esta ley estuviere gozando de una remuneración superior a la que le fija la presente ley, tendrá derecho a continuar percibiendo esa remuneración, aumentada en un 22,6%.
