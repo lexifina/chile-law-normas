@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Segundo Acuerdo Complementario del Acuerdo sobre Coordinación de Apertura y Cierre de Pasos Fronterizos, y su Anexo, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Argentina el 29 de octubre de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
