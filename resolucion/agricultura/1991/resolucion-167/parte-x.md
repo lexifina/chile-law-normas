@@ -3,7 +3,7 @@ Desígnase como Ministros de Fe para actuar en las localidades ubicadas en la X 
 - Héctor Manuel Aedo González
 - Juan Orlando Díaz Gallardo
 - Augusto Berger Wartenberg
-- Martín Ignacio Cox Fernández
+- ELIMINADO
 - Rodrigo Eugenio Saini Arévalo
 - Manuel Vivar Vivar Rubén
 - Enrique Alarcón Cartes
