@@ -1,0 +1,2 @@
+Artículo único: Las subvenciones a los establecimientos de enseñanza, dispuestas por el Decreto con Fuerza de Ley N°5, de 1992, de Educación, correspondientes al mes de diciembre de 1993, se pagarán a contar del día 22 de ese mes.
+Para el cumplimiento de lo señalado en el artículo anterior, la información que deban remitir los establecimientos en dicho mes, de acuerdo a lo dispuesto en el artículo 14 del Decreto Supremo de Educación N°8.144, de 1980, deberá entregarse a los respectivos Departamentos Provinciales de Educación antes del día 2 de diciembre de 1993.
