@@ -1,0 +1,2 @@
+Artículo 5°.- No obstante lo dispuesto en el artículo precedente, en zonas marítimas de jurisdicción nacional o para viajes de buques con propósitos específicos que no sean viajes internacionales, la Dirección General podrá aplicar las obligaciones o las exenciones contenidas en los Convenios citados en el Artículo 2° de este Reglamento.
+En estos casos el período de aplicación no podrá ser superior a cinco meses.
