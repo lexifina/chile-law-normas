@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se amplia por veinticinco años mas el plazo de la concesion hecha al Cuerpo de Bomberos de Santiago, por lei de 29 de Diciembre de 1892, del uso i goce del terreno i edificios fiscales situados en la calle del Puente, esquina de la de Santo Domingo, de esta ciudad, con facultad de hipotecar, en la forma i condiciones establecidas en la indicada lei.
