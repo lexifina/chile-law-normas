@@ -23,10 +23,10 @@ Nº de motor : BR3328711
 IV. Tipo de Vehículo : Mediano
 Marca : Chevrolet
 Modelo : Vanette
-Placa Patente : NA 4523
+Placa Patente : LE-4523
 Año : 1994
 Nº Vin : 1GBHP32K7R3328899
-Nº de motor : BR3328899
+Nº Motor : BR3328899
 V. Tipo de Vehículo : Mediano
 Marca : Chevrolet
 Modelo : Vanette
