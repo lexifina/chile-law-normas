@@ -1,0 +1,1 @@
+Artículo único.- Intercálase, en el N° 1 del artículo 191 del Código de Procedimiento Penal, la expresión "los Subsecretarios;" entre las frases "los Ministros de Estado;" y "los senadores y diputados;".
