@@ -1,0 +1,1 @@
+Artículo 9.° Los abogados actualmente imponentes comprendidos en el artículo 2.° de esta ley, serán considerados como voluntarios y deberán hacer una imposición personal del 15% de la renta declarada.
