@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyese el inciso segundo del artículo 9º del decreto Nº 132, de 1979, del Ministerio de Minería, por el siguiente:
+"Las empresas envasadoras de gas licuado estarán obligadas a incluir, en cada cilindro, información que contenga la fecha de la última reinspección, el peso del cilindro, el peso neto del gas contenido en él y los demás requisitos de rotulación que, para su comercialización, imparta la Superintendencia de Electricidad y Combustibles.".
