@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Leones Vilcún - San Patricio", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de octubre de 2002, 23 de junio y 26 de agosto de 2003, otorgadas en la Notaría Pública de Temuco, de don Carlos Ramdohr Jansen.
