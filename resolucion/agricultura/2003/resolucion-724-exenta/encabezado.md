@@ -1,0 +1,6 @@
+AUTORIZA Y REGULA USO DE CAMPOS DE PASTOREO CORDILLERANO Y MOVIMIENTO DE ANIMALES
+Núm. 724 exenta.- Quillota, 1 de diciembre de 2003.- Vistos: Lo dispuesto en los artículos 8 y siguientes del DFL RRA Nº 16 de 1963, sobre Sanidad y Protección Animal; lo dispuesto en el decreto supremo Nº 46, de 1948, del Ministerio de Agricultura, modificado por el decreto supremo Nº 142 del mismo origen; y lo dispuesto en el artículo 8º de la ley Nº 18.755, de 1989, Orgánica del Servicio Agrícola y Ganadero, modificada por la ley Nº 19.283 de 1994,
+Considerando:
+1. Que el uso de campos de pastoreo de pre y alta cordillera constituye un alto riesgo de introducción de Fiebre Aftosa y otras enfermedades exóticas al territorio nacional.
+2. Que el decreto de Agricultura Nº 142 de 1984, que modificó el artículo Nº 12 del decreto de Agricultura Nº 46 de 1978 y la ley Nº 18.755, que fijan normas sobre el Servicio Agrícola y Ganadero, facultan a los Directores Regionales del Servicio para disponer el despoblamiento de animales biungulados en las zonas de su jurisdicción que considere expuestas al riesgo de contagio y la prohibición de ingreso a ellas de estos animales, productos y especies que puedan ser vehículos de contagio de Fiebre Aftosa y establecer barreras sanitarias en los caminos y vías públicas.
+Resuelvo:
