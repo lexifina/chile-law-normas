@@ -1,0 +1,7 @@
+PROHIBE CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA EN PERIMETRO QUE INDICA DE LA COMUNA DE LOS ANDES Y EN LAS CONDICIONES QUE SEÑALA
+Núm. 1.220 exenta.- Valparaíso, 24 de mayo de 2004.- Visto: Lo dispuesto en los artículos 113º y 118º de la ley Nº 18.290, de Tránsito, ley Nº 18.059 en relación con el artículo 43º de la ley Nº 18.287, decreto Nº 255 de 1981 del Ministerio de Transportes y Telecomunicaciones y resoluciones Nº 59 de 1985 y Nº 39 de 1992 del Ministerio de Transportes y Telecomunicaciones.
+Considerando:
+1º La necesidad de adoptar medidas eficaces que permitan reducir la congestión vial en la ciudad de Los Andes, y contribuir con ello a una mejor calidad de vida de sus habitantes.
+2º Que el estudio realizado por la I. Municipalidad de Los Andes denominado "Estudio Diagnóstico Operación Vial Comuna de Los Andes", indica que uno de los principales problemas viales que presenta la comuna de Los Andes, es originado por la sobreoferta de vehículos de locomoción colectiva con una baja tasa de ocupación, significativamente superior al óptimo social; cuestión que incide en mayores tiempos globales de circulación, generándose con ello externalidades negativas para todo el sistema de transportes de la referida comuna.
+3º Que, asimismo, existen otros antecedentes que evidencian una importante reducción general de la demanda por los servicios de transporte colectivo durante los períodos fuera de punta, lo cual hace innecesaria e inconveniente la masiva circulación de los vehículos que prestan este tipo de servicio.
+R e s u e l v o:
