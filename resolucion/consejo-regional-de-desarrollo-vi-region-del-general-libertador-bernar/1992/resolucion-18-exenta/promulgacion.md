@@ -1,0 +1,1 @@
+Anótese, regístrese en Contraloría Regional; Notifíquese, publíquese en el Diario Oficial por el Municipio de Las Cabras.- Juan Ramón Núñez Valenzuela, Intendente Regional y Presidente COREDE VI Región.- Carlos Rojas Labra, Secretario Ejecutivo COREDE VI Región.
