@@ -1,0 +1,1 @@
+Anótese, comuníquese y tómese razón por la Contraloría Regional de la República.- Bernardo Francisco Zapata Abarca, Intendente y Presidente Gobierno Regional VI Región.- Jorge San Martín Leyton, Secretario Ejecutivo Consejo Regional VI Región.
