@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a doña Ana Fitz Henry, viuda de Donoso, i a sus hijas solteras Estela i Ana Fitz Henry una pension anual de dos mil cuatrocientos pesos ($ 2,400), de que gozarán con arreglo a la lei de montepío militar.
