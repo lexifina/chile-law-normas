@@ -1,0 +1,2 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Mutual de Empleados de la Compañía General de Electricidad Industrial", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas quince de Diciembre de mil novecientos sesenta y dos y dieciocho de Marzo y dos de Octubre de mil novecientos sesenta y tres, otorgadas ante el notario de Santiago don Javier Echeverría Vial.
