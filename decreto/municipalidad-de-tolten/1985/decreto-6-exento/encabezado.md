@@ -1,0 +1,4 @@
+DICTA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Num. 6 exento.- Nueva Toltén a 25 de Febrero de 1985.- Vistos: Artículo 43º y demás pertinentes del DL 3.063 de 1979 sobre Rentas Municipales y las facultades que me confiere el DL 1.289 de 1975 Orgánico de Municipalidades y Administración Comunal, y teniendo presente: La necesidad de modificar, agregar y eliminar algunos derechos determinados en la Ordenanza Local sobre Derechos Municipales por concesiones, permisos y servicios incluidos en el decreto exento Nº 48 de 22 de Enero de 1981, es necesario fijar un texto refundido de ella.
+Decreto:
+Díctase la siguiente Ordenanza para la Comuna de Toltén, sobre derechos Municipales, por concesiones, permisos y servicios, que regirán a contar de la fecha de publicación en el Diario Oficial.
