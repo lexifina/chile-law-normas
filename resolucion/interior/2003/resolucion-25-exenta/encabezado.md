@@ -1,0 +1,3 @@
+AUTORIZA A CORPORACION EDUCACIONAL JOTABECHE PARA REALIZAR RIFA
+Núm. 25 exenta.- Copiapó, 27 de mayo de 2003.- Vistos: Lo dispuesto en el decreto Nº955 de 03.04.74, del Ministerio del Interior, y sus posteriores modificaciones, reglamentario del Art. 1º de la ley Nº10.262 y del Art. 1º, párrafo IV de la ley Nº16.436 para la realización de Rifas, Sorteos y Colectas; las facultades que me confiere el D.S. Nº969 de 1975 del Ministerio del Interior; Art. 2, letra P de la ley Nº19.175; lo solicitado mediante Ord. Nº1 de la Corporación Jotabeche, de fecha 16.05.2003 y resolución Nº55 de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por resolución Nº520 de 1996, ambas de la Contraloría General de la República,
+R e s u e l v o:
