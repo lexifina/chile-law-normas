@@ -1,0 +1,1 @@
+Artículo 8° La compañía telefónica, dentro del plazo de dieciocho meses, contado desde la fecha de publicación de este Reglamento en el Diario Oficial, debe habilitar las facilidades necesarias para que el suscriptor pueda convenir el servicio de larga distancia nacional por separado del internacional, en el sistema de multiportador contratado.
