@@ -1,0 +1,1 @@
+Delégase a contar de esta fecha, en el Jefe de la División Judicial del Ministerio de Justicia, las atribuciones contenidas en las letras a) y b) del Art. 9° del DL. N° 3.346, de 1980, Ley Orgánica del Ministerio de Justicia.
