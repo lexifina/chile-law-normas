@@ -1,0 +1,2 @@
+"Artículo único.- Reincorpórase, por gracia, a contar del 1º de Diciembre de 1973, al servicio activo de la Institución al ex Capitán de Veterinaria de Carabineros don Pedro Unda Díaz, quien desde igual fecha prestará sus servicios en la Plana Mayor de la IVa. Zona de Inspección Concepción.
+El referido Oficial ocupará en el respectivo escalafón el lugar que le corresponda conforme a lo dispuesto en el artículo 30º del DFL. Nº 2, de 1968, que establece el Estatuto del Personal de Carabineros de Chile, para los que se reincorporen después de seis meses.
