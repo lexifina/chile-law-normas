@@ -1,0 +1,1 @@
+Artículo único.- Acéptanse, a contar de la fecha del presente decreto, las renuncias voluntarias presentadas por los señores Marcos Orellana Morales y Bruno Philippi Irarrázaval, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de La Serena.
