@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese, transcríbase a las Unidades Municipales y archívese.- Ricardo Carrasco Rojas, Alcalde Subrogante.- Edith González Escudero, Secretaria Municipal Subrogante.
