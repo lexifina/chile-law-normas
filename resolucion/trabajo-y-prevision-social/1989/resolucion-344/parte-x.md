@@ -1,0 +1,1 @@
+Por resolución No. 344 de 20 de Marzo de 1989, de este Servicio Nacional, se revocó la autorización otorgada a la Sociedad del Colegio Alemán de Santiago, para actuar como organismo técnico de ejecución al amparo del decreto ley 1.446 de 1976, y su Reglamento.
