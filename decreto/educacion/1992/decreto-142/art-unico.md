@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la total tramitación del presente decreto, la renuncia a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad de Antofagasta, presentada por don Aníbal Gálvez Zuleta.
