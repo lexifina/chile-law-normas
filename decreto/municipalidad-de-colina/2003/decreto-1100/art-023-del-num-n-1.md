@@ -1,0 +1,1 @@
+Artículo 23º: Si se incluyen boletas de honorarios en una rendición de cuentas, éstas deben rendirse por su monto bruto, adjuntando a dicho documento, cuando proceda, una copia del pago por impuesto correspondiente.
