@@ -1,0 +1,2 @@
+Por resolución exenta de Educación Nº 591 de 25 de enero del año 2001, se ha aprobado al Colegio de los Sagrados Corazones de Manquehue, comuna de Vitacura, de Santiago, un plan de estudio para 3º año de enseñanza media, el que se aplicará a partir del año escolar 2001.
+Además, se aprueban programas de estudio para los Subsectores de Doctrina Social de la Iglesia de la Formación General, Economía y Problemas Sociales Contemporáneos de la Formación Diferenciada, cuyos programas se aprueban por la presente resolución.
