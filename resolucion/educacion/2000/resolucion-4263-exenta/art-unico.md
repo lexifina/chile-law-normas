@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural ''Gabriela Mistral'' en grado de Gran Oficial a don Jorge Edwards Valdés, por su destacada y reconocida contribución a la literatura, tanto a nivel nacional como internacional.
