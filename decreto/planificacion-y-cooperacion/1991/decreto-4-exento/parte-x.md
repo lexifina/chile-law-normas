@@ -1,0 +1,1 @@
+1.- Modifícanse los vistos de los decretos exentos N°s. 1, 2 y 3 de 19 y 24 de junio y 29 de agosto, todos de 1991 y del Ministerio de Planificación y Cooperación, en el sentido de eliminar en dicha parte considerativa de ella la referencia efectuada al Art. 41°, N°s. 5 y 6 de la Constitución Política de la República.
