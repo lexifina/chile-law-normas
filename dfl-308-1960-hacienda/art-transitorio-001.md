@@ -1,1 +1,1 @@
-Artículo 1.o El ejercicio del control de las Sociedades Mutualistas y Gremiales se realizará de acuerdo con las posibilidades materiales y de funcionarios de la Dirección del Trabajo. La oportunidad y medida de tal control se determinará en el Reglamento.
+Artículo 1º El ejercicio del control de las Organizaciones Gremiales se realizará de acuerdo con las posibilidades materiales y de funcionarios de la Dirección del Trabajo. La oportunidad y medida de tal control se determinará en el reglamento.
