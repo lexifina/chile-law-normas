@@ -1,0 +1,2 @@
+Cuarto.- Toda infracción a lo dispuesto en el presente decreto, será sancionada de acuerdo con la Ley de Bosques y conforme a las disposiciones pertinentes de la ley Nº 16.640.
+Si los particulares autorizados para explotar árboles no cumplieren con las instrucciones generales y especiales que expediere el Servicio Agrícola y Ganadero, quedará sin efecto la autorización que se le otorgare, sin perjuicio de las demás medidas y sanciones legales que puedan adoptarse.
