@@ -1,0 +1,4 @@
+Ley núm. 10,749
+PRORROGA Y ELEVA A LA SUMA QUE INDICA LA PENSION DE QUE ACTUALMENTE DISFRUTA DOÑA LIZZIE MATTHEWS VIUDA DE MUNITA E HIJOS MENORES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
