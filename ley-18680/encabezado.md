@@ -1,0 +1,3 @@
+SUSTITUYE LIBRO III, "DEL COMERCIO MARITIMO", DEL CODIGO DE COMERCIO, MODIFICA EL D.L. N° 2.222, DE 1978, LOS CODIGOS DE COMERCIO Y DE PROCEDIMIENTO CIVIL Y DEROGA LA LEY N° 3.500
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
