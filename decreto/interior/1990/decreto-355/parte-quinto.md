@@ -1,0 +1,1 @@
+Artículo quinto: La Comisión tendrá un plazo de seis meses para cumplir su cometido. Si dentro de ese lapso no alcanzara a hacerlo podrá prorrogar ese plazo mediante resolución fundada por un máximo de tres meses más.
