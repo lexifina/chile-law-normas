@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Instructoras de Métodos Naturales de Regulación de la Fecundidad", que podrá usar también el nombre de "O.N.G. Cimenarf", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Aprúebanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº5, de fecha 21 de enero de 2000, ante el Notario Público de La Cisterna, don Juan Luis Sáiz del Campo.
