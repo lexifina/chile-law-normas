@@ -1,0 +1,2 @@
+Artículo transitorio.- Los derechos a que se refiere el inciso tercero del artículo 42° del decreto supremo N° 294, de 1984, del Ministerio de Obras Públicas, sólo serán exigibles respecto de aquellos permisos y contratos de concesión, otorgados con posterioridad a la publicación de esta ley.".
+Habiéndose cumplido con lo establecido en el N° 1° del Artículo 82 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
