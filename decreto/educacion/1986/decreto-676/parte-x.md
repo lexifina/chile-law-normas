@@ -1,0 +1,1 @@
+Por decreto No. 676, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela B sica G-274, de Punitaqui, aprobado por Decreto No. 4.939, de Educación, de 1981, que incide en la cl usula sexta, relativa al bien raíz.
