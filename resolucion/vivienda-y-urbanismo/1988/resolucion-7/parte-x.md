@@ -1,0 +1,1 @@
+1°.- Prorrógase por nueve meses, a contar del día 20 de Diciembre de 1988, la postergación de permisos de edificación de los proyectos que sobrepasen la altura de 4 pisos, en el área determinada en el plano E-109, escala 1:5.000 confeccionado por la I. Municipalidad de Las Condes, denominada "Parte del Sector de Densidad Alta Apoquindo-Américo Vespucio".
