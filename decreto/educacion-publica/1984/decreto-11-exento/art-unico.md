@@ -1,2 +1,0 @@
-Artículo único.- Autorízase el funcionamiento de la Sede Nº 1 del Registro Nº 11, en la ciudad de Santiago, del Centro de Formación Técnica, "ITESA", perteneciente a la Sociedad Instituto Técnico Superior de Administración Limitada, ITESA Ltda., cuyo fin es la docencia a nivel técnico para egresados de enseñanza media, en el Area de Servicios, a partir del año lectivo 1983.
-Las carreras que imparte, los títulos que otorgue y las normas de promoción, evaluación y titulación se autorizarán por resolución exenta del Subsecretario de Educación Pública.
