@@ -1,0 +1,1 @@
+ART. 46.- Corresponde a los Presidentes de Clubes disponer que el aseo y conservación del armamento de cargo de su Club, sea realizado minuciosamente al término de cada práctica de tiro; y al Inspector de Tiro disponer que su almacenamiento, revisión y reparación se efectúen de acuerdo a las normas reglamentarias.

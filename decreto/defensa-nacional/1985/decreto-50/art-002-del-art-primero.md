@@ -1,0 +1,1 @@
+ART. 2.- Para el desarrollo de sus actividades, los Clubes Nacionales de Tiro al Blanco estarán bajo la tuición y dependencia directa de los Inspectores de Tiro Local e Inspectores de Tiro que las distintas Unidades del Ejército, Armada, Fuerza Aérea y Carabineros de Chile, designen por intermedio de sus respectivos Comandantes.

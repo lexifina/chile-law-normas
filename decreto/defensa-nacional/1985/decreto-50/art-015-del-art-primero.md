@@ -1,0 +1,1 @@
+ART. 15.- Los Clubes, como células básicas del Tiro, además del fin fundamental indicado en el Art. 13, sirven a la constitución y desarrollo de las actividades competitivas del Tiro Ciudadano, a través de las Asociaciones y Federación en sus diferentes modalidades.
