@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Alcalde titular de la I. Municipalidad de La Estrella, grado 7 de la Escala Unica Municipal, a don Gastón Ponciano González González. La persona designada por razones de buen servicio deberá asumir sus funciones el día 16 de octubre de 1989.
