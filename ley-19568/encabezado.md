@@ -1,0 +1,3 @@
+DISPONE LA RESTITUCION O INDEMNIZACION POR BIENES CONFISCADOS Y ADQUIRIDOS POR EL ESTADO A TRAVES DE LOS DECRETOS LEYES Nºs 12, 77 y 133, DE 1973; 1.697, DE 1977, Y 2.346, DE 1978
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
