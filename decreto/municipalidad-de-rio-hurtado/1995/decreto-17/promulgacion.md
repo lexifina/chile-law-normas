@@ -1,0 +1,1 @@
+Anótese, remítase copia a la Intendencia IV Región Coquimbo, comuníquese a los diferentes Departamentos Municipales, publíquese en el Diario Oficial de la República, cúmplase y archívese.- Gary Valenzuela Rojas, Alcalde.- Victoria Díaz Araya, Secretaria Municipal (S).
