@@ -1,0 +1,1 @@
+Apruébase la Tabla de Desarrollo para Préstamos Hipotecarios Habitacionales, aplicable a los créditos que otorguen los Servicios de Vivienda y Urbanismo, en conformidad a lo establecido en el artículo 16º bis, del D.S. Nº 268 (V. y U.), de 1975, agregado por D.S. Nº 578 (V. y U.), de 1978, tabla que se entenderá formar parte integrante de la presente resolución.
