@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION N° 1.290 EXENTA DE 1994, DE LOS MINISTERIOS DE SALUD Y HACIENDA
+Núm. 791 exenta.- Santiago, 5 de Julio de 1995.- Visto: Lo propuesto por el Director del Fondo Nacional de Salud, mediante su oficio reservado 2C/N° 03, de 23 de mayo de 1995; lo establecido en el artículo 28 de la Ley N° 18.469 y lo dispuesto por dicha normativa para la determinación del valor de las prestaciones del Régimen de Salud que se otorguen por la Modalidad de Atención Institucional y Libre Elección que ella regula; lo prescrito en el artículo 4° letra b) del decreto ley N° 2763, de 1979, dicto la siguiente
+Resolución:
