@@ -1,0 +1,4 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE LA QUE INDICA
+Núm. 432 exento.- Santiago, 29 de noviembre de 1996.- Visto: lo solicitado en los oficios N°s.
+11.709-400 de 4 de enero de 1996 y 12.164-300, de 12 de septiembre de 1996, ambos del Instituto Nacional de Normalización; lo informado por el jefe de la División Programas de Salud a través de su memorándum N° 4B/203, de 9 de febrero de 1996 y por el Departamento de Programas sobre el Ambiente, en su memorándum N° 4B/74, de 16 de Octubre de 1996; lo establecido en el artículo 1° N° 30 del Decreto N° 654, de 1994, del Ministerio del Interior; en la Resolución N° 55, de 1992, de la Contraloría General de la República; las facultades que me confieren los artículos 4° y 6° del Decreto Ley N° 2.763, de 1979 y teniendo presente lo dispuesto en los artículos 24 y 32 N° 8 de la Constitución Política de la República,
+D e c r e t o:
