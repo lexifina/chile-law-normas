@@ -1,0 +1,2 @@
+Artículo 22 bis: No se exigirán las superficies mínimas señaladas en las letras a.1) y a.3) del artículo anterior, a aquellos locales que soliciten patentes de alcoholes y se encuentren ubicados dentro de centros de abastos, mercados y otros establecimientos de este tipo, a escala comunal o vecinal correspondiente a lo establecido en el plano regulador.
+En estos casos, la superficie mínima será de 70 mt2 para las patentes señaladas en las letras a.1 y a.3.
