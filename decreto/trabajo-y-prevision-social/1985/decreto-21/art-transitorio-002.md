@@ -1,0 +1,2 @@
+Artículo 2º.- Mientras se mantenga la vigencia del decreto ley Nº 49, de 1973, no tendrá aplicación las disposiciones contenidas en los artículos 12, 13, 14, 15, 16, 17, 18 y 19 del presente Reglamento.
+Durante dicho lapso, las atribuciones y obligaciones que el Art, 19º u otras disposiciones del presente Reglamento otorgan a la Directiva del Bienestar, serán ejercidas por el Vicepresidente Ejecutivo de la Caja de Previsión Social de los Obreros Municipales de la República, quien podrá delegar esas funciones en conformidad a la ley.
