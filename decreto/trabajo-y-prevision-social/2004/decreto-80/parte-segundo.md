@@ -1,0 +1,1 @@
+Segundo.- La Junta Calificadora Central regirá a partir de su constitución, el 21 de septiembre de 2004, y calificará el período de desempeño funcionario comprendido entre el 1 de septiembre de 2003 y el 31 de agosto de 2004, según las normas reglamentarias vigentes en dicho período.
