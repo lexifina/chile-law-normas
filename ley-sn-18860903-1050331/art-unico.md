@@ -1,0 +1,2 @@
+ARTÍCULO ÚNICO
+Concédese a la Gran Compañía Minera Arturo Prat i a la empresa del ferrocarril de Taltal, permiso para construir un ramal de ferrocarril de vapor que ponga en comunicacion la línea principal del ferrocarril de Taltal con el establecimiento de amalgamacion que la primera de estas compañías posee en la caleta norte del puerto de Taltal, i el uso gratuito de los terrenos baldíos fiscales necesarios para la construcción de la línea.
