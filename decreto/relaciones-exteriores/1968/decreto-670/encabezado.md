@@ -1,0 +1,6 @@
+PONE EN VIGENCIA EL "PROTOCOLO DE ACUERDO DE COMPLEMENTACION SOBRE LA INDUSTRIA PETROQUIMICA" SUSCRITO EL 25 DE JULIO DE 1968, POR LOS PLENIPOTENCIARIOS DEBIDAMENTE ACREDITADOS DE BOLIVIA, COLOMBIA, CHILE Y PERU
+Núm. 670.- Santiago, 5 de Noviembre de 1968.- Vistos y considerando: Lo dispuesto en los artículos 15°, 16° y 17° del Tratado de Montevideo; las resoluciones N°s. 71 (III), 74 (III), 99 (IV) y 175 (VI) de la Conferencia de las Partes Contratantes; la resolución 154 del Comité Ejecutivo Permanente de la Asociación Latinoamericana de Libre Comercio de 29 de Agosto de 1968; el oficio N° 18.359 de 10 de Septiembre de 1968 y el dictamen N° 14.339, de 19 de Marzo de 1962, de la Contraloría General de la República,
+Decreto:
+El "Protocolo de Acuerdo de Complementación sobre la Industria Petroquímica" suscrito el 25 de Julio de 1968, por los Plenipotenciarios debidamente acreditados de Bolivia, Colombia, Chile y Perú, cuyo texto y anexos se reproducen a continuación, entrará en vigor a contar desde el 26 de Noviembre de 1968:
+PROTOCOLO DE ACUERDO DE COMPLEMENTACION SOBRE LA INDUSTRIA PETROQUIMICA
+Los Plenipotenciarios debidamente autorizados por sus Gobiernos convienen en celebrar un acuerdo de complementación de conformidad con el Tratado de Montevideo y las resoluciones pertinentes, que se regirá por las disposiciones del presente Protocolo.
