@@ -1,0 +1,1 @@
+Derógase las resoluciones Nº 2.835 y 2.836 de 3 de noviembre de 2000, que imponían medidas adicionales provisorias a las importaciones de carne desde Uruguay y suspendía mataderos en dicho país, respectivamente.
