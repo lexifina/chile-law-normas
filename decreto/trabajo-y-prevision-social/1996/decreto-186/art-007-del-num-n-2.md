@@ -1,0 +1,2 @@
+Artículo 7.- Los fondos del Bienestar serán depositados en cuentas bancarias subsidiarias de la Cuenta Unica Fiscal, y contra ellas podrán girar conjuntamente el Jefe de Bienestar y las personas que el Director General del Servicio de Registro Civil e Identificación designe.
+En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, éstos serán reemplazados por los funcionarios que el Director General haya designado en calidad de suplentes.

@@ -1,0 +1,1 @@
+Artículo 11.- El Bienestar podrá destinar un porcentaje de dinero fijado por el Consejo Administrativo, mientras su presupuesto lo permita, para la adquisición a precio mayorista de bienes de consumo de primera necesidad, beneficiando así a los afiliados y su grupo familiar, especialmente a los de regiones extremas del país con costos inferiores a los de mercado.
