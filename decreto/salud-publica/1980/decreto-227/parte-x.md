@@ -1,0 +1,2 @@
+1.- Los capítulos II y III del decreto ley N° 2.763, de 1979, entrarán en vigencia a contar del día 1° de Agosto de 1980.
+2.- En consecuencia, a partir de esa fecha, iniciarán su funcionamiento como servicios públicos funcionalmente descentralizados los Servicios de Salud y el Fondo Nacional de Salud, sin perjuicio de su dependencia del Ministerio de Salud, en la forma prevista por el citado decreto ley, y les serán aplicables las disposiciones transitorias que contiene su capítulo VIII.
