@@ -1,0 +1,1 @@
+Artículo único: Fíjanse los límites que se indican para el Monumento Histórico Casas Prochelle I y II y Parque Prochelle, de la ciudad de Valdivia, declarado por decreto supremo de Educación Nº 918 de 1985, según polígono A, B, C, D, F, G, H, A, de conformidad al plano C.M.N. Nº 355 que se adjunta y que forma parte del presente decreto.
