@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de siete mil quinientos pesos al ítem 685 de la partida 56 del presupuesto del Interior, correspondiente al Telégrafo del Estado, para atender al pago de mayores cánones de arrendamientos de las oficinas, pago de empleados suplentes i otros gastos imprevistos.
