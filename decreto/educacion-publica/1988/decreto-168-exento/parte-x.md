@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 168, de 03.11.88, se ha aprobado a la Fundación DUOC de la Pontificia Universidad Católica de Chile, un plan especial de nivelación de estudios de Educación Media Humanistico-Científica de Adultos para efectos laborales, que se aplicar a contar de 1989.
