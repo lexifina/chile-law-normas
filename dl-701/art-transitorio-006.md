@@ -1,0 +1,1 @@
+Artículo 6°- Mientras se crea el Colegio de Ingenieros Forestales, las referencias que a él se hacen en el presente decreto ley se entenderán efectuadas a la Asociación Chilena de Ingenieros Forestales".
