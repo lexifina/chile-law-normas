@@ -1,0 +1,1 @@
+Publíquese en extracto en Diario Oficial de la República y en un diario o periódico de la Provincia de Choapa; Regístrese en la Contraloría Regional.- Jorge Villar Ibacache, Alcalde.- René Rojas Jaime, Secretario Municipal.
