@@ -1,0 +1,2 @@
+1.- Apruébase la disolución de la Cooperativa de Viviendo y Servicios Habitacionales Rodelillo Limitada, de Valparaíso, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Todas las autoridades de la cooperativa cesar n en sus funciones, a contar de la fecha señalada en el número uno y deberán entregar mediante Inventario ante Ministro de Fe, toda la documentación, bienes, útiles y enseres que se encuentren bajo su responsabilidad, a la comisión liquidadora nominada en la escritura pública aludido en el considerando segundo.
