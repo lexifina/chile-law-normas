@@ -1,0 +1,1 @@
+Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada ''Icasa'', representada por el Sr. Juan Carlos Muñoz Oruex, para impartir los cursos conducentes a la obtención de licencia profesional clases A1, A2 y A3, en la sede ubicada en calle Egaña Nº 538, comuna de Puerto Montt.
