@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y en el diario de mayor circulación en la Comuna. Cúmplase y hecho archívese.- Manuel José Ossandón I., Alcalde.- Ericka Molina García, Secretaria Municipal Subrogante.
