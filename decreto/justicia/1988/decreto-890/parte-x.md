@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Suboficiales en Retiro y Montepiadas de la Fuerza Aérea de Chile Araucanía", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado: bajo el No. 47, con fecha 18 de diciembre de 1986 y la escritura pública otorgada el 08 de julio de 1988, ante los Notarios Públicos de Temuco, don Juan Antonio Loyola Opazo y don José Peña Meza, suplente del anterior, respectivamente.
+3.- La entidad cuya penalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
