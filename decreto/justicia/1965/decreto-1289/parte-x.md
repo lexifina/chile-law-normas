@@ -1,0 +1,3 @@
+1.o- Concédese personalidad jurídica a la corporación denominada "Club de Deportes General Lagos", con domicilio en Valdivia.
+2.o- Apruébanse los estatutos por los cuales se ha de regir la citada Corporación, en los términos en que da testimonio la escritura pública de fecha veintiocho de Julio de mil novecientos sesenta y cuatro, otorgada ante el notario de Valdivia, don Abraham Ulloa Carrasco, modificada por escritura pública de fecha veintiséis de Marzo de mil novecientos sesenta y cinco, otorgada ante el notario del mismo departamento, don Roberto Goldberg Godoy.
+3.o- Se declara que queda prohibido el expendio de bebidas alcohólicas dentro del recinto social.
