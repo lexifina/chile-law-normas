@@ -1,0 +1,2 @@
+Apruébanse las reformas introducidas a los estatutos de la sociedad anónima denominada "Empresa Periodística La Nación S.A.", que constan de la escritura pública de fecha 2 de Agosto de 1955, otorgada ante el notario de Santiago don Jorge Gaete Rojas, complementada por escritura de fecha 28 de Diciembre de 1955, extendida ante el mismo notario.
+Dése cumplimiento a lo dispuesto en el artículo 440, del Código de Comercio.
