@@ -1,0 +1,2 @@
+Artículo 4°. La determinación del costo del servicio comprenderá los gastos reales y totales que se realicen a través del Departamento de Aseo y de otros Departamentos o Unidades Municipales, que estén relacionados con el cálculo, emisión y distribución de boletines, exenciones, cobro y control de pagos, correspondientes a las funciones de recolección, transporte, etapas intermedias y disposición final de la basura.
+Se excluirá del costo de servicio las siguientes funciones: a) construcción y mantención de jardines; b) labores de emergencia.
