@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Simón de Cirene", que podrá usar indistintamente el nombre de "O.N.G. de Cirene", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 198, con fecha 19 de agosto de 1996, ante el Notario Público de Santiago, don Eduardo Javier Diez Morello.
