@@ -1,0 +1,5 @@
+1°.- Prohíbese la circulación de vehículos de cuatro o más ruedas cuya placa patente termine en los dígitos 5 y 0, el día sábado 26 de mayo de 1990, entre las 10:00 y 17:00 hrs.
+2°.- La prohibición señalada en el punto 1° precedente, regirá en el área interior del perímetro determinado por las siguientes vías: Avda. Vivaceta - de Colón al Sur-, Avda. Norte Sur y sus accesos, Avda. Matta - Avda. Grecia - Avda. Matta Oriente - Avda. Salvador - Avda. Providencia - Eleodoro Yáñez - Puente del Arzobispo - Avda. Santa María -
+Pío Nono - Domínica - Olivos - Avda. lndependencia - Colón hasta Avda. Vivaceta.
+3°.- Respecto de los buses y taxibuses que efectúan servicio público de locomoción colectiva urbana, regirá lo establecido en la resolución exenta No. 311/90 de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, publicada en el Diario Oficial del día 25 de mayo de 1990.
+4°.- Quedan excluidos de la presente resolución, los vehículos contemplados en el art. 5° de la Resolución Exenta No. 249/90, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
