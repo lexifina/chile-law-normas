@@ -1,0 +1,1 @@
+Artículos Transitorios {ARTS. 1-3} Artículo 1.- Para los efectos de la aplicación de la presente Ordenanza que dice relación con la cancelación de la tercera y cuarta cuota del año 1996, la Municipalidad de Maullín remitirá a los usuarios los boletines de pago a más tardar en el mes de noviembre de 1996 y el plazo para su cancelación será el 31 de diciembre de 1996.
