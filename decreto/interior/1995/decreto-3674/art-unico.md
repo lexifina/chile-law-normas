@@ -1,0 +1,1 @@
+Artículo único: Las resoluciones relativas a los recursos de reposición que se interpongan en conformidad con lo dispuesto en el inciso tercero del artículo 3° de la Ley N° 19.303, sobre Seguridad Privada, serán firmadas por el Sr. Subsecretario del Interior bajo la fórmula "Por Orden del Presidente de la República".
