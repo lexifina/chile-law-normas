@@ -1,0 +1,9 @@
+MODIFICA REGLAMENTO DEL CEREMONIAL PUBLICO Y PROTOCOLO ESTABLECIENDO NUEVO ORDEN DE PRECEDENCIA DE AUTORIDADES QUE INDICA
+Núm. 241.- Santiago, 07 de marzo de 1994.- Vistos: El artículo 32 N° 8 de la Constitución Política de la República; el Decreto con Fuerza de Ley N° 161, de 1978, del Ministerio de Relaciones Exteriores; los Decretos Supremos N°s. 150, de 13 de febrero de 1990, 1.455, de 8 de noviembre de 1991 y 154, de 9 de febrero de 1994, todos del Ministerio de Relaciones Exteriores, publicados en los Diarios Oficiales de 10 de marzo de 1990, 3 de abril de 1992 y 21 de febrero de 1994, respectivamente.
+Considerando:
+1) Que el actual Reglamento de Ceremonial y Protocolo, contenido en el Decreto Supremo N° 150, de 1990, del Ministerio de Relaciones Exteriores, establece en su artículo 83 normas para determinar el orden de precedencia de funcionarios en los casos en que dicho Reglamento no considere la precedencia o rango de determinada persona o funcionario.
+2) Que el Decreto Supremo N° 154, de Relaciones Exteriores, publicado en el Diario Oficial de 21 de febrero de 1994, no establece expresamente la precedencia que debe existir entre los Ministros de Estado y Autoridades con Rango de Ministro.
+3) Que es importante que la precedencia de dichos funcionarios, para los efectos de las normas de Ceremonial y Protocolo, quede expresamente determinada y no entregada a criterios de interpretación analógica.
+4) Que dicho orden de precedencia debe reflejar la importancia de las funciones públicas que han adquirido algunos Ministerios a raíz de la aprobación de sus respectivos estatutos orgánicos y cuya actual ubicación en el Ceremonial y Protocolo no es concordante con ella.
+5) Que, además, es necesario efectuar algunas adecuaciones en el orden de precedencia que existe actualmente respecto de otras autoridades.
+Decreto:
