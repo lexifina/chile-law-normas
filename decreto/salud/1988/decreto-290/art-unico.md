@@ -1,0 +1,2 @@
+Artículo único.- Deróganse el Decreto Supremo No.
+54, de 20 de febrero de 1985, del Ministerio de Salud, que aprobó el Reglamento de Procedimientos Administrativos para la Atención de Pacientes en Establecimientos de los Servicios de Salud y la Resolución No. 42, de 09 de febrero de 1983, del Ministerio de Salud, que aprobó los Aranceles de Tarifas de Prestaciones Asistenciales otorgadas a particulares e instituciones por los Servicios de Salud.
