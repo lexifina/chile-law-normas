@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo de Comunidades en Acción ", que podrá usar también el nombre "ONG Conacción ", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 287-2001, con fecha 11 de enero de 2001 y la escritura pública de fecha 21 de febrero de 2003, otorgados en las Notarías Públicas de Santiago, de doña Nancy de la Fuente Hernández, el primero, y de don Arturo Carvajal Escobar, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
