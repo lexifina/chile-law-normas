@@ -1,0 +1,1 @@
+ARTICULO UNICO. El Presidente de la República fijará la cuota de los derechos de esportacion que se pagará en letras sobre Lóndres, con las cuales deberá efectuarse el servicio de la deuda esterna i los demas gastos de la República en el esterior.
