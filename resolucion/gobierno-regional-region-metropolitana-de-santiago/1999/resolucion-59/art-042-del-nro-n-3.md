@@ -1,33 +1,15 @@
-Artículo 42.- El presente artículo define el listado de obras generales que constituyen la factibilidad de infraestructura necesaria a ejecutar total o parcialmente para posibilitar el desarrollo de proyectos que se emplacen en las áreas denominadas EAm2, EAm3 y EAm6 de la presente Ordenanza y que optan a las tablas de Densificación de dichas Areas.
-Vialidad
-1) Vía Morada - Ejecución entre Vía Roja y Camino El Cóndor - Ejecución entre La Cumbre y Lo Recabarren
-2) La Vendimia
-- Ejecución entre Agua del Palo y Vía Morada
-3) El Colibrí
-- Ejecución entre La Vendimia y Camino El Cóndor
-4) Lo Recabarren
-- Ejecución entre Av. Agua del Palo y Vía Morada
-5) Av. Luis Carrera Norte (Ex. Vía Código 2)
-- Ejecución entre Av. Sta. María y Vía Morada
-6) El Atardecer
-- Ejecución entre El Crepúsculo y Av. Sta. Teresa de Los Andes
-7) Vía Escarlata - Ejecución entre límite oriente ejecutado y Camino El Cóndor
-8) Puente Tabancura - Ejecución entre Av. Tabancura y Av. Sta. María
-- Ejecución de una pista de la calzada oriente de Av. Tabancura entre Los Dragones y
-Av. Vitacura.
-9) Costanera Norte
-- Ejecución entre Puente Tabancura y Puente Nuevo
-10) Costanera Sur
-- Ejecución entre Rotonda Carol Urzúa y San Francisco de Asís - Ejecución entre Puente Lo Saldes y Puente Centenario 11) Puente Padre Hurtado - Ejecución entre Costanera Sur y Costanera Norte 12) El Mirador - Ejecución entre Taurus y Costanera Sur, lado poniente 13) Alejandro Serani - Ejecución entre El Mirador y Padre Damián de Veuster (Ex La Caridad)
-14) Las Tranqueras - Ejecución entre Monseñor Escrivá de Balaguer y Costanera Sur
-15) Puente Luis Carrera - Ejecución entre Costanera Sur y Costanera Norte 16) Av. Parque Las Américas - Ejecución entre Dag Hammarskjold y Espoz
-17) Av. Alonso de Córdova - Ejecución entre acceso ESO y Costanera Sur.
-Colectores:
-1.- Colector Tabancura
-- Ejecución entre Estoril/Río Mapocho
-2.- Colector Padre Hurtado
-- Ejecución entre calle Los Molinos/ Río Mapocho
-3.- Colector Luis Carrera
-- Ejecución entre calle E. de Balaguer/Río Mapocho
-4.- Colector Aurelio González
-- Ejecución entre límite sur Aurelio González/Rotonda Pérez Zujovic.
+Artículo 42.- Para efecto de las normas de urbanización señaladas en la Ley General de Urbanismo y Construcciones y en su Ordenanza, deberá respetarse las fajas necesarias para la ejecución de las siguientes obras:
+Puente (o túnel) Luis Carrera: Conexión vial de calle
+Luis Carrera con calle Luis Carrera Norte.
+Puente (o túnel) Manquehue: Conexión vial de calle
+Manquehue con Av. Costanera Norte.
+Puente (o túnel) Padre Hurtado: Conexión vial de Av.
+Padre Hurtado con Av. Costanera Norte - Gran Vía.
+Solución de acceso a sector calle El Crepúsculo:
+Conexión vial de calle El Crepúsculo con Av. Costanera
+Norte.
+Puente Tabancura: Conexión vial de Av. Costanera Norte
+Santa María y de Camino Santa Teresa de los Andes con
+Av. Tabancura.
+Para su materialización, estas conexiones viales deberán ser objeto de la ejecución de un Plano Seccional que fije con exactitud los trazados y anchos.
+En todos los casos, las obras que involucren intervenciones en la vialidad metropolitana establecida en el PRMS, deberán dar cumplimiento a lo dispuesto en el Artículo 7.1.1.3 de la Ordenanza del Plan Regulador Metropolitano de Santiago.
