@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 3°, 45°, 46° y 50° del estatuto de la Junta de Vecinos "Lo Arcaya", Unidad Vecinal No. 5, Comuna de Pirque, aprobado por Decreto Supremo de Interior 1454 de 28 de Diciembre de 1979, Diario Oficial 30.579 de 1980, Expediente 2576, Región Metropolitana.
