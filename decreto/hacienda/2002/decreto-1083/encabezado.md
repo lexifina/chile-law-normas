@@ -1,0 +1,3 @@
+OTORGA GARANTIA DEL ESTADO A OPERACION DE CREDITO EXTERNO A CONTRATAR POR LA EMPRESA NACIONAL DE MINERIA
+Núm. 1.083.- Santiago, 19 de diciembre de 2002.- Vistos: El artículo 32 número 8 de la Constitución Política de la República de Chile; el D.L. Nº 1.263 de 1975; el artículo 11 de la ley Nº 18.196; el D.S. Nº 1.009 de Hacienda de 1978; el D.S. Nº 1.273 de Hacienda de 2001; los artículos 1º y 2º de la ley Nº 19.847 y el Convenio de Programación Nº 1, de 2002, suscrito entre el Comité Sistema de Empresas de la Corporación de Fomento de la Producción y la Empresa Nacional de Minería,
+D e c r e t o
