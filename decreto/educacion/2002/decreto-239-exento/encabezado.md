@@ -1,0 +1,8 @@
+ESTABLECE NORMAS DE EXCEPCION PARA ESTABLECIMIENTOS EDUCACIONALES QUE PARTICIPAN EN EL PROGRAMA DE DESARROLLO INTEGRAL DE COMUNIDADES INDIGENAS - COMPONENTE EDUCACION Y CULTURA
+Núm. 239 exento.- Santiago, 22 de marzo de 2002.- Considerando:
+1.- Que el Ministerio de Educación participa en el "Programa de Desarrollo Integral de Comunidades Indígenas", teniendo bajo su responsabilidad el Componente "Educación y Cultura", en el cual se han fijado los siguientes objetivos:
+a).- Rescatar, fortalecer y desarrollar la cultura de las comunidades aymará, atacameña y mapuche promoviendo el reconocimiento de la diversidad cultural en la sociedad, y
+b).- Diseñar, implementar y evaluar una propuesta pedagógica para el mejoramiento en amplitud y calidad de los aprendizajes correspondientes al currículo nacional de enseñanza general básica que propone la Reforma de la Educación, en 150 escuelas donde estudian niños y niñas de las comunidades indígenas aymará, atacameña y mapuche.
+2.- Que es necesario establecer normas de excepción en el cumplimiento del Calendario Escolar, con el objeto de facilitar la asistencia de los profesores de las escuelas adscritas al mencionado Programa, a las actividades de capacitación y perfeccionamiento destinadas a lograr la incorporación de los objetivos, metodologías y líneas de trabajo que propone la Educación Intercultural Bilingüe, y
+Visto: Lo dispuesto en las leyes Nº 18.956 - Reestructura del Ministerio de Educación Pública y Nº 18.962- Orgánica Constitucional de Enseñanza; decreto supremo de Educación Nº 632, de 1983; decretos exentos Nº 225, de 1987; Nº 554 de 1995; 1.123 de 1997 y Nº 56 de 1999, todos de Educación, y resolución Nº 520 de 1996 de la Contraloría General de la República,
+D e c r e t o:
