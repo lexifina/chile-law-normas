@@ -1,0 +1,1 @@
+Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Eduardo Alberto Titelman Goren, RUT Nº6.094.449-0, al cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, cargo en que fue designado por decreto supremo Nº241, de 1999 del Ministerio de Minería.
