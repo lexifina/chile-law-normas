@@ -1,0 +1,1 @@
+Artículo único.- Renuévase, por un período de tres (3) años, la designación de don Fernando Riquelme Sepúlveda, como representante de la Facultad de Arquitectura y Urbanismo de la Universidad de Chile, ante el Consejo de Monumentos Nacionales.
