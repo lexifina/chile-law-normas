@@ -1,0 +1,1 @@
+Artículo 2.- Establécese para el área individualizada en el artículo 1 precedente dentro de los límites de la actual Zona H-4a la aplicación de las normas de "Usos de suelos permitidos", "Usos de suelos prohibidos" y "Normas Específicas" correspondientes a la Zona H-4, definidos en el artículo 26 de la Ordenanza Local del Plan Regulador Comunal de Puerto Montt.
