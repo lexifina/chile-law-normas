@@ -1,0 +1,3 @@
+1.- Asígnase al Jefe de la División de Estudios y Presupuesto del Ministerio de Agricultura, para usar en forma permanente y en las labores inherentes a su cargo, el automóvil marca Volvo, modelo 360 GL, año 1987, motor No. 00530, chassis No. XLB344203HC247469, Rol DAE e inscripción No. DN.7966-K y patente única DN.7966.
+2.- El vehículo individualizado, podrá circular los días Sábados en la tarde, Domingos y festivos, sin sujeción a la jornada ordinaria de trabajo y sin el distintivo estatal que dispone el artículo 3° del decreto Ley No. 799, de 1974.
+3.- Derógase el decreto supremo No. 84, de 1991, del Ministerio de Agricultura.
