@@ -1,0 +1,1 @@
+Los emolumentos del personal de la Armada de Chile, que según el No. 2 del decreto de Hacienda No. 159, de 1982, deben ajustarse el día 21 de cada mes, en lo que se refiere al mes de mayo de 1992, lo ser n el día 19 de dicho mes.
