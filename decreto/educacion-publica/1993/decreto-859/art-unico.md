@@ -1,0 +1,1 @@
+Artículo Unico: Desígnase a contar de la fecha del presente decreto, como representante del Presidente de la República ante la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación a don Raúl Allard Neumann, R.U.T. N° 3.959.458-7.
