@@ -1,0 +1,4 @@
+AUTORIZA LA EXISTENCIA Y APRUEBA LOS ESTATUTOS DE LA COOPERATIVA DE VIVIENDA Y SERVICIOS HABITACIONALES VILLA LOS EUCALIPTUS LIMITADA, DE SAN BERNARDO
+Santiago, 14 de Abril de 1969.- Hoy se decretó lo que sigue:
+Núm. 380.- Vistos, estos antecedentes, lo informado por la División de Cooperativas de la Dirección de Industria y Comercio de este Ministerio, y teniendo presente lo dispuesto en los Arts. 14 y 128 letra a) del decreto RRA. Nº 20, de 5 de Abril de 1963, que fijó el texto coordinado, sistematizado y refundido del DFL. Nº 326 de 6 de Abril de 1960, en el Art. 6º del DFL. Nº 242, de 30 de Marzo del mismo año, en el Art. 1º de la ley Nº 16.436, en el DS. Nº 387 de 26 de Febrero de 1966, del Ministerio del Interior y en el DS. Nº 387 de 26 de Mayo del mismo año, del Ministerio de Economía, Fomento y Reconstrucción,
+Decreto:
