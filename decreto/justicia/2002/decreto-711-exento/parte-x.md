@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Trapananda", que podrá usar también el nombre de "O.N.G. Trapananda", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 174, con fecha 23 de julio de 2001 y la escritura pública de fecha 2 de octubre de 2002, otorgados en la Notaría Pública de Santiago de doña Elena Torres Seguel.
