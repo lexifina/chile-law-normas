@@ -1,0 +1,1 @@
+Autorízase al automóvil Mazda, motor N° FE478971, Rol DAE N° 19651, de la Caja Nacional de Empleados Públicos y Periodistas y de uso del señor Vicepresidente Ejecutivo de la Institución para transitar sin el disco distintivo Estatal.
