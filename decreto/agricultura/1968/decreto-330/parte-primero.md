@@ -1,0 +1,6 @@
+Primero.- Decláranse Reserva Forestal los terrenos fiscales denominados "China Muerta"', ubicados en la comuna de Cuneo, departamento de Temuco, provincia de Cautín, los que comprenden una cabida aproximada de nueve mil ochocientas ochenta y siete hectáreas (9.887 Hás.) y que tienen los siguientes deslindes generales:
+Norte: Una línea imaginaria que se inicia en la alta cumbre del lugar Arenales, donde confluyen el predio "La Fusta" de Mosso S. A. C. y el predio perteneciente a la Comunidad María y Andrés Lamoliatte; esta línea continúa por el límite interprovincial Malleco-Cautín hacia el sureste, pasando por la cumbre situada al sur del malliu San Pedro, siguiendo por las altas cumbres del Este de la cuenca del estero Tracura;
+Este: Una línea imaginara que la separa del lote "El Marcial";
+Sur: Estero Tracura, siguiente por la faja deslinde norte de la Colonia Sahuelhue;
+Oeste: Deslinde oriente del fundo Casas de Agua, continuando por una recta hasta el río Indio; sigue paralelamente al estero Coyán, junta con el deslinde sur del predio de Mario Silva, pasando por el deslinde Este de los predios de Meza Quiroz, de Luis Lavanderos y de Carlos Massi enseguida, por una recta une el extremo norte del predio de Carlos Massi con la alta cumbre inicial señalada en el deslinde Norte.
+Esta reserva forestal se denominará "China Muerta".
