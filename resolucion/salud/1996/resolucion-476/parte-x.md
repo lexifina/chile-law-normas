@@ -1,0 +1,4 @@
+1.- Suspéndase la aplicación de los puntos 6 y 7 de la Resolución 0430 de 25.03.96 de esta Autoridad Sanitaria, y publicada en el Diario Oficial con fecha 30.03.96 y en consecuencia, para el transporte de mariscos se podrá utilizar todos los puertos de desembarco sin restricción horaria.
+2.- Derógase el punto 11 de la Resolución N° 0430/96 relacionada con la exigencia de obtención del documento "Autorización Sanitaria para Transportar Alimentos".
+3.- Manténgase en todo lo no modificado, la Resolución N° 0430 del 25.03.96.
+4.- Las presentes modificaciones regirán a contar del 09.04.96. Esta Resolución deberá publicarse en todos los medios de comunicación de la Jurisdicción de este Servicio, en el Servicio de Salud Aysén, Araucanía y en el Servicio Metropolitano del Ambiente, incluso en el Diario Oficial.
