@@ -1,0 +1,4 @@
+FIJA RENDIMIENTOS MINIMOS DE TRANSFERENCIA, A LA CARGA QUE INDICA
+(Resolución)
+Núm. 4.- Valparaíso, 3 de enero de 1997.- Vistos: La necesidad de incrementar la rotación de naves en sitios, como resultante de la menor oferta de muelles, producto del Plan de Reconstrucción del Puerto, la optimización del uso de las instalaciones portuarias, propendiendo a maximizar la eficiencia de la transferencia de carga, aminorando así el costo generalizado del sistema portuario, disminuyendo las naves días de espera a la gira; lo dispuesto en el Art. Nº 13 del D.S. 125, de fecha 03.08.1990, publicado en D.O. el 11.01.1991; lo establecido en la Res. 52, de fecha 17.08.1995, que reglamenta los servicios que presta la Empresa, las facultades delegadas por Res. Nº 250, del 21.12.1981, de la Dirección de la Empresa, y en virtud de las atribuciones que me han sido conferidas en mi calidad de Administrador del Puerto de Valparaíso, dicto la siguiente
+R e s o l u c i ó n:
