@@ -1,0 +1,4 @@
+LEY NUM. 16.628
+AUMENTA A CUATRO SUELDOS VITALES MENSUALES LA PENSION DE QUE ACTUALMENTE DISFRUTA DON FRANCISCO HINOJOSA ROBLES
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
