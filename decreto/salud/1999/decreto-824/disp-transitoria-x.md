@@ -1,0 +1,2 @@
+Artículo transitorio.- Los puestos, casetas y carros de expendio, que antes de la entrada en vigencia del decreto supremo Nº 977 de 1996, contaban con autorización sanitaria para ejercer su actividad, dispondrán de un plazo de tres años, a contar de la fecha de vigencia de este decreto para cumplir los requisitos exigidos en el artículo 74.a.
+Los lugares que a la fecha de vigencia de este decreto supremo se destinan al funcionamiento de ferias, deberán contar con las habilitaciones dispuestas en el artículo 74.b. dentro del plazo de tres años, a partir de dicha fecha.
