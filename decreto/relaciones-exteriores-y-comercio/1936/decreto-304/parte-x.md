@@ -1,0 +1,1 @@
+Y en uso de la facultad que me confiera el número 16 de] artículo 72 de la Constitución Política del Estado, dispongo y mando se cumplan y lleven a efecto en todas sus partes como Ley de la República, publicándose copias autorizadas de dicha Convención y su Protocolo Adicional en el Diario Oficial.
