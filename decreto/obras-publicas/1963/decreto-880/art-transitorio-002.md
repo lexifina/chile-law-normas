@@ -1,0 +1,1 @@
+Artículo 2°.- La Ordenanza General y las Ordenanzas Locales en vigor continuarán rigiendo hasta la dictación de las nuevas Ordenanzas, en lo que no se opongan a las disposiciones del presente decreto con fuerza de ley.
