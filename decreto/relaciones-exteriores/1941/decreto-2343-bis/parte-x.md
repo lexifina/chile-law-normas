@@ -1,0 +1,1 @@
+Por tanto, y en uso de la facultad que me confiere el N.o 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumplan y lleven a efecto en tocias sus partes como leyes de la República.
