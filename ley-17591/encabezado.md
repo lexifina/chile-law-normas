@@ -1,0 +1,4 @@
+Ley Num. 17.591
+INCLUYE EN EL SISTEMA DE PLANEAMIENTO, FINANCIAMIENTO Y CONSTRUCCION DE LA CARRETERA PANAMERICANA EL TRAMO CAMINERO QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de ley:
