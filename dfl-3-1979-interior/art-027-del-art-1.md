@@ -1,0 +1,1 @@
+Artículo 27°.- Los valores que contempla la declaración se expresarán en dólares de los Estados Unidos de América. La equivalencia entre esta moneda y otras monedas extranjeras será la que, para tal efecto, señale el Banco Central de Chile al momento de la aceptación de la respectiva declaración.
