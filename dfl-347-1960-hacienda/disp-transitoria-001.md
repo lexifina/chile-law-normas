@@ -1,0 +1,1 @@
+Artículo único transitorio. Para los efectos del artículo 1.o de este decreto con fuerza de ley, servirán también los títulos otorgados en las épocas en que las Universidades no exigían el grado de Bachiller en Matemáticas sino otros grados similares.
