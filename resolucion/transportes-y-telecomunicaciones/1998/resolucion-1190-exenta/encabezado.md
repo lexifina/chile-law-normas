@@ -1,0 +1,4 @@
+APRUEBA RESULTADO DEL CONCURSO PUBLICO DE DISEÑO PARA SELLOS POSTALES CHILENOS 1998
+(Resolución)
+Núm. 1.190 exenta.- Santiago, 29 de julio de 1998.- Vistos: El D.F.L. Nº 10, de 1981, de Telecomunicaciones; el decreto de Interior Nº 1.082, de 1971; el llamado a participar en el Concurso Público de Diseño para Sellos Postales Chilenos 1998, en ocho temas específicos, realizado entre el 15 de abril y el 15 de mayo de 1998; las Bases del citado Concurso; los resultados del mismo, presentados por la Gerencia Desarrollo Comercial mediante Memorándum Nº 1.484 del 14 de julio de 1998; la resolución Nº 520, de 1996, de la Contraloría General de la República de Chile, y las atribuciones que me confieren las resoluciones Nº 233, de 1994, y la Nº 1.861, de 1995, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+R e s o l u c i ó n:
