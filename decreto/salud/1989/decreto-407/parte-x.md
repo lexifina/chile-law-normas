@@ -1,0 +1,3 @@
+1. Pónese término, a contar del 01 de Diciembre de 1989, a la subrogancia de Secretario Ministerial de Salud de la Región Metropolitana, dispuesta por Decreto Supremo No. 144 de 1984,
+2. Desígnase al Dr. Mario González Rojas, Run. 568.026-3, Director del Servicio de Salud Metropolitano Occidente, como Secretario Ministerial de Salud de la Región Metropolita na, en primer orden de subrogancia, a contar del 01 de Diciembre de 1989.
+3.- El Secretario Regional subrogante asumirá sus funciones en caso de ser necesario a contar de la fecha indicada, sin esperar la total tramitación del presente decreto.
