@@ -1,0 +1,1 @@
+Artículo único: Amplía límites del Monumento Histórico Ex-Oficina Salitrera Santiago Humberstone, declarado por decretos supremos de Educación Nºs. 320 de 1970 y 536 de 1989, consistente en el desplazamiento de la línea A-B del polígono existente en 155 metros hacia el sur de la Carretera 5 Norte, como se indica en el plano que se adjunta y que forma parte del presente decreto.
