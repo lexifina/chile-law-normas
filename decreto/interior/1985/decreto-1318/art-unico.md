@@ -1,0 +1,2 @@
+Artículo único.- Apruébanse las modificaciones introducidas en los artículos: 1°, 3° 45° 46° y 50° del estatuto de la Junta de Vecinos "San Francisco" (ex Juan XXIII), Unidad Vecinal No. 1, comunal de La Serena, aprobado por decreto supremo de Interior No. 423, de fecha 19 de Marzo de 1971, y publicados en el Diario Oficial No. 27.912 de 01 de Abril de 1971, expediente 3.161/71, IV Región.
+Inscríbase en los registros correspondientes.
