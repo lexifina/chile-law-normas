@@ -6,7 +6,7 @@ Capítulo IV
 De la posesión efectiva
 Publicaciones e inscripciones
 De los inventarios
-De la posesión efectiva de herencias que no excedan de cinco sueldos vitales anuales
+De la posesión efectiva de herencias que no excedan de cincuenta unidades tributarias anuales
 Capítulo V De los valores en custodia y en depósito
 Capítulo VI De la tasación de bienes
 Capítulo VII De la determinación definitiva del monto imponible
