@@ -1,0 +1,2 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores en Santiago de Chile a los veintidós días del mes de Marzo de mil novecientos setenta y ocho. - AUGUSTO PINOCTET UGARTE, General de Ejército, Presidente de la República. - Enrique Valdés Puga, Ministro de Relaciones Exteriores.
+Lo que transcribo a US. para su conocimiento. - Humberto Llanos Morales, Capitán de Fragata, Director General Administrativo interino.
