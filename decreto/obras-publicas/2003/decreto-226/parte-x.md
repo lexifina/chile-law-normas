@@ -1,0 +1,1 @@
+Apruébase la reforma de estatutos de la Junta de Vigilancia del Río Tinguiririca, domiciliada en la ciudad de San Fernando, provincia de Colchagua, Sexta Región, en la forma que da cuenta la escritura pública otorgada ante el Notario Público de Santiago don Sergio Rodríguez Garcés, de fecha 24 de diciembre de 2002.
