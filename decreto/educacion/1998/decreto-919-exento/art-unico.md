@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico en Valparaíso (V Región) la Biblioteca Santiago Severín y su entorno según polígono A, B, C, D, A, del plano adjunto y que forma parte del presente decreto.
