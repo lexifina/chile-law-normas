@@ -1,0 +1,3 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los artículos; 1°, 4°, 44°, 45° y 49° de los Estatutos de los siguientes Clubes Deportivos: - "San Martín", Unidad Vecinal No. 1, (ex - 21), de la Comuna da Cerro Navia (ex - Pudahuel), aprobado por Decreto Supremo de Interior No. 851 de 1980, y publicado en el Diario Oficial No. 30.755 de 1980, Expediente 2931/80 Región Metropolitana.
+- "Juventud Olimpia", Unidad Vecinal No. 10, (ex - 8), de la Comuna de Pudahuel, (ex - Las Barrancas), aprobado por Decreto Supremo de Interior No. 1119 de 1971, y publicado en el Diario Oficial No. 28.039 de 1971, Expediente 4261/71, Región Metropolitana.
+Inscríbase en los registros correspondientes.
