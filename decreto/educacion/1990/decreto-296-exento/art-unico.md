@@ -1,0 +1,16 @@
+Artículo único: Autorízase a los siguientes colegios alemanes para aplicar el decreto supremo exento de Educación No. 49, de 1985:
+- Colegio Alemán, de Santiago;
+- Colegio Alemán St. Thomas Morus, de Santiago;
+- Colegio Chileno-Alemán de Macul, de Santiago;
+- Colegio Alemán de Valparaíso, sedes El Salto (Viña del Mar) y Quilpué;
+- Colegio Alemán, de Concepción;
+- Colegio Alemán, de Los Angeles;
+- Colegio Alemán, de Chillán;
+- Colegio Alemán, de Temuco;
+- Colegio Alemán, de Villarrica;
+- Instituto Alemán Carlos Anwandter, de Valdivia;
+- Instituto Alemán R.A. Philippi, de La Unión;
+- Instituto Alemán, de Osorno.
+- Colegio Alemán, de Purranque;
+- Colegio Alemán, de Puerto Montt, sedes Puerto Montt y Frutillar.
+- Colegio Alemán, de Punta Arenas.
