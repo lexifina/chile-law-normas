@@ -1,1 +1,0 @@
-Artículo 6°.- Los recursos que las actuales Cajas de Compensación estén destinando a beneficios sociales y a crédito social constituirán inicialmente el Fondo Social que establece el artículo 44°, y con cargo al cual pagarán dichas prestaciones.
