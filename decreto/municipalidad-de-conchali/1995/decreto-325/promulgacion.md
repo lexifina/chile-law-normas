@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese por una vez en el Diario Oficial un extracto del presente decreto; y transcríbase a los Sres. Integrantes de la Comisión Tasadora, Departamentos Municipales y Tesorería Municipal, hecho archívese.- Carlos Sottolichio Urquiza, Abogado.- Graciela Varas Arriaza, Secretaria Municipal.
