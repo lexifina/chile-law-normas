@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, desde la vijencia de la presente lei, a doña María Amelia Molina, viuda de Várgas, y a sus hijas doña Blanca, doña Mercedes y doña Valentina Várgas, una pension de mil pesos anuales de que disfrutarán con arreglo a la lei de montepío militar."
