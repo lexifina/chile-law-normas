@@ -1,0 +1,5 @@
+1.- Acéptase, a contar del 1 de enero de 2002, la renuncia voluntaria presentada por don Alberto Saini Baroni al cargo de Secretario Regional Ministerial de Agricultura de la XI Región de Aisén General Carlos Ibáñez del Campo, Directivo de grado 5º de la escala única de remuneraciones, para el cual fue nombrado por decreto Nº 177, de 2000, del Ministerio de Agricultura.
+2.- Nómbrase, a contar del 14 de enero de 2002, como titular en la planta de Directivos de la Subsecretaría de Agricultura, en el cargo de Secretario Regional Ministerial de Agricultura de la XI Región de Aisén General Carlos Ibáñez del Campo, de grado 5º de la escala única de remuneraciones, a don Cristián Alejandro Pualuan Jiménez.
+3.- Por necesidades de servicio, el funcionario nombrado asume sus funciones a contar del 14 de enero de 2002, sin esperar la total tramitación de este decreto.
+4.- El funcionario nombrado deberá rendir fianza conforme a la ley.
+5.- La persona designada percibirá las remuneraciones que correspondan con cargo al presupuesto vigente de la Subsecretaría de Agricultura, subtítulo 21, ítem 01, asignación 001.
