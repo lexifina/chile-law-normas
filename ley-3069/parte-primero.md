@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Se autoriza al Presidente de la República, por el término de tres años, para invertir hasta diez millones de pesos ($ 10.000,000) en la edificacion de Escuelas Públicas, en sitios que actualmente sean de propiedad del Estado i con arreglo a lo dispuesto en los artículos siguientes:
