@@ -1,0 +1,1 @@
+Artículo 13 transitorio.- Mantendrán su vigencia las disposiciones que regulan el cierre obligatorio en los días Sábados a las 13 horas, y las normas sobre libertad de horario de trabajo para los establecimientos comerciales, sin perjuicio de lo establecido en el Título IV de la presente ley.

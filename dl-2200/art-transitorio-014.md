@@ -1,0 +1,1 @@
+Artículo 14 transitorio.- Lo dispuesto en el inciso segundo del artículo 66 de esta ley no afectará a las deducciones que actualmente se practiquen, hasta el momento en que se complete el pago a que correspondan esos descuentos.
