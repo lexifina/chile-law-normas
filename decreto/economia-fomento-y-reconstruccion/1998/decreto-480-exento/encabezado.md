@@ -1,7 +1,0 @@
-ESTABLECE EXIGENCIAS COMPLEMENTARIAS DE CERTIFICACION SANITARIA PARA LA IMPORTACION DE OVAS DE ESPECIES SALMONIDAS
-Núm. 480 exento.- Santiago, 29 de octubre de 1998.- Visto: Lo informado por la Subsecretaría de Pesca; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; en el D.F.L. Nº 5 de 1983, y en el artículo 11 de la Ley General de Pesca y Acuicultura, Nº 18.892, cuyo texto refundido, coordinado y sistematizado fue fijado por D.S. Nº 430 de 1991; el decreto exento Nº 75, de 1996, del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 520 de 1996, de la Contraloría General de la República.
-Considerando:
-Que es un deber del Estado proteger el patrimonio fitosanitario del país, para lo cual debe, entre otras medidas, prevenir la introducción y/o propagación de enfermedades que puedan afectar a los recursos hidrobiológicos.
-Que el artículo 11 de la Ley General de Pesca y Acuicultura establece la facultad de determinar los certificados sanitarios exigidos para la importación de especies hidrobiológicas, los que con carácter general se encuentran regulados en el decreto exento Nº 75 de 1996 del Ministerio de Economía, Fomento y Reconstrucción.
-Que las enfermedades detectadas durante el año 1998 en el cultivo y manejo de especies hidrobiológicas en el extranjero, hacen necesaria la adopción de medidas inmediatas de prevención arriba indicada, consistentes en exigencias de certificación más estrictas que las actualmente en vigor con carácter general.
-D e c r e t o:

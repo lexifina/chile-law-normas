@@ -1,1 +1,0 @@
-Artículo segundo: El Servicio Nacional de Pesca, previa consulta a la Subsecretaría de Pesca, establecerá el formato tipo de los certificados sanitarios necesarios para dar cumplimiento a las exigencias anteriores.
