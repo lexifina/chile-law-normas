@@ -1,0 +1,2 @@
+Anótese, comuníquese y archívese.- Omar Saffie Lamas, Administrador Municipal (S).- Jorge Vergara Gómez, Secretario Municipal.
+Lo que comunicó a Ud. para su conocimiento y fines consiguientes.- Saluda atentamente a Ud. Jorge Vergara Gómez, Secretario Municipal.
