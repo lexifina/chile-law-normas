@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Federación de Rayuela de Tejo Plano de Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 7069/2000, con fecha 3 de noviembre de 2000, y las escrituras públicas de fechas 5 de junio y 9 de octubre de 2001, otorgadas ante el Notario Público de Concepción, don Mario Patricio Aburto Contardo.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada Federación.
