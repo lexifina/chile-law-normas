@@ -1,0 +1,1 @@
+Artículo tercero: Autorízase al Sr. Alcalde de la I. Municipalidad de San Felipe para usar privativamente en el desempeño de sus funciones el automóvil antes individualizado, el que podrá ser guardado en su domicilio una vez finalizada la jornada de trabajo.
