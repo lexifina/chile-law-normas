@@ -1,0 +1,1 @@
+Art. 3.o Los viñeros que no se hubieren inscrito en los roles de la Dirección General de Impuestos Internos, deberán hacerlo antes del 1.o de Febrero de 1929, bajo pena de las sanciones que esta ley contempla para los no inscritos.
