@@ -1,0 +1,2 @@
+Artículo único: Sustitúyese el artículo 4° del Decreto Supremo de Educación No. 5.077, de 1980, por el siguiente:
+"Artículo 4°.- El plazo por el cual se celebre el Convenio será por períodos no inferiores a tres años, renovables automáticamente si ninguna de las partes manifiesta intención de ponerle término mediante un aviso escrito, dado con un año de anticipación al vencimiento del período respectivo".
