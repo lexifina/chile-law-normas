@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese. - E. FREI M. - Tulio Marambio Marchant.
+Lo que transcribo a U. para su conocimiento. - Sergio Aguirre Mac-Kay.
