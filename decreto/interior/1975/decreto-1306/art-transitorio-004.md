@@ -1,0 +1,1 @@
+Artículo 4º.- En los lugares en donde no existan Intendentes Regionales o Gobernadores Provinciales, las funciones y atribuciones que el D.L. Nº 1.094, de 1975, y este Reglamento les otorgue, serán ejercidas provisionalmente por los respectivos Intendentes o Gobernadores.
