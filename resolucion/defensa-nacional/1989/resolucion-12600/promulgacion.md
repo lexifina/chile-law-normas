@@ -1,0 +1,1 @@
+3.- Anótese y comuníquese a quienes corresponda para su conocimiento y cumplimiento y publíquese la presente Resolución en el Diario Oficial de la República de Chile.- Fernando Lazcano Jiménez, Contraalmirante, Director General.
