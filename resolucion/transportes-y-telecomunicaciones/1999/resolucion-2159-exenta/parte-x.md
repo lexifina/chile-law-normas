@@ -5,34 +5,46 @@ Dirección : Rengo 538, Ñuñoa
 Teléfono : 2052115
 Marca del taxímetro : EKO MAIKO
 Modelo : EM-700
-Fabricante o proveedor : Electrónica SAM.
+Fabricante o prove
+edor : Electrónica SAM.
 Dirección : Fermín Vivaceta 467.
 Comuna : Santiago.
 Teléfono : 7322422.
 Marca del Taxímetro : SAM.
 Modelo : SC-12
-Fabricante o proveedor : Clinitaxi.
+Fabricante o prove
+edor : Clinitaxi.
 Dirección : Los Angeles 1749.
 Comuna : Independencia.
 Teléfono : 09-2371568.
 Marca del taxímetro : Clinitaxi.
 Modelo : Metrix FR.
-Fabricante o proveedor : ENAC (Electrónica
+Fabricante o prove
+edor : ENAC (Electrónica
 Nacional S.A.)
 Dirección : Lira 353
 Comuna : Santiago
 Teléfono : 2222222
 Marca del Taxímetro : ENAC
 Modelo : TM-1001
-Fabricante o proveedor : Instrumentos Coppola
+Fabricante o prove
+edor : Instrumentos Coppola
 Dirección : Santa Rosa 399
 Comuna : Santiago
 Teléfono : 6391905-6390543
 Marca del Taxímetro : Coppola
 Modelo : LK-93P
-Fabricante o proveedor : Taxicom Chile
+Fabricante o prove
+edor : Taxicom Chile
 Dirección : Pedro de Valdivia 5261
 Comuna : Ñuñoa
 Teléfono : 2372777
 Marca del taxímetro : Taxicom
 Modelo : TC-2000
+Fabricante o prove
+edor : Taxímetro Carca
+Dirección : Av. Cinco de Abril 3473
+Comuna : Estación Central
+Teléfono : 3109757
+Marca del Taxímetro : Carca
+Modelo : G-2000
