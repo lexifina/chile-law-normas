@@ -1,8 +1,0 @@
-Por resolución exenta Nº 2.228, de 12 de septiembre de 2003, de esta Subsecretaría, autorízase a INVERSIONES PESQUERAS S.A. para desarrollar actividades pesqueras con la nave "María Victoria II", cuyas características náuticas son las siguientes:
-Matrícula 2562
-Eslora de arqueo 40,22 m
-T.R.G. (Internacional) 464,70
-Capacidad de bodega 650,00 m3
-Arte de pesca Cerco
-La peticionaria podrá desarrollar actividades extractivas con la embarcación individualizada precedentemente en las áreas marítimas que a continuación se indica, por fuera del área de reserva artesanal, con red de cerco: a) En el área marítima de la III y IV Regiones: Jurel, Anchoveta y Sardina española; b) En el área marítima de la VII a IX Regiones: Jurel; c) En el área marítima de la X Región: Jurel; d) En el área marítima de la VII y X Regiones: Anchoveta; e) En el área marítima de la VII a X Regiones: Sardina común y Merluza de cola. Autorízase a Inversiones Pesqueras S.A. para ampliar actividades pesqueras con la nave "María Victoria II" en el área marítima que se indica, por fuera del área de reserva artesanal, donde podrá capturar los siguientes recursos hidrobiológicos, con red de cerco: a) Area marítima de la III y IV Regiones: Caballa, Sardina común; b) Area marítima de la VII a IX Regiones: Sardina española, Caballa y Agujilla.
-Déjanse sin efecto las resoluciones Nº 778, de 1987; Nº 86, de 1990; Nº 87, de 1992; Nº 758, de 1995, y Nº 920, de 1997, todas de esta Subsecretaría. Asimismo, déjanse sin efecto las resoluciones Nº 574, de 1998, y Nº 2.216, de 2003, sólo en lo relativo a la nave "María Victoria II".
