@@ -1,0 +1,1 @@
+Declárase monumento histórico el "Castillo de San José", de Valparaíso, ubicado en el Cerro Cordillera, calle Marlet número 195, de propiedad de la Caja de Previsión de la Marina Mercante, con una superficie total de 2.500 m2 y 470 m2 edificados.
