@@ -1,0 +1,6 @@
+# Ley 17.002: AUTORIZA A LA MUNICIPALIDAD DE QUINTA NORMAL PARA CONTRATAR EMPRESTITOS HASTA POR LA SUMA DE E° 1.700.000, CON EL FIN DE DESTINARLOS A LA EJECUCION DE DIVERSAS OBRAS DE ADELANTO LOCAL; PARA SU SERVICIO DESTINA EL RENDIMIENTO DE LA TASA PARCIAL QUE GRAVA EL AVALUO IMPONIBLE DE LOS BIENES RAICES DE ESA COMUNA, SEÑALADA EN LA LETRA e) DEL ARTICULO 2° DEL DECRETO 2.047, DE 29 DE JULIO DE 1965, DE HACIENDA, REGLAMENTARIO DE LA LEY 15.021
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28748&idVersion=1968-11-05>
+- Date: 1968-11-05 (LeyChile (BCN), versión «Única» vigente desde el 5 de noviembre de 1968 (1968-11-05); publicada en el Diario Oficial el 5 de noviembre de 1968, promulgada el 22 de octubre de 1968)
+- Text layer: html
+- Units: 10
