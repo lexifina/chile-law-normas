@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Arnoldo Mora Vásquez, Rut. 4.931.144-3, grado 9° EU. Nivel I del Escalafón de Jefaturas A, para que se desempeñe como Abogado Provincial en las provincias que comprende la jurisdicción de la IX Región.
