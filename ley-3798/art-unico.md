@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para conceder un ausilio estraordinario de quince mil pesos ($15,000) a la Junta de Beneficencia de Quillota para combatir la epidemia de viruela.
