@@ -1,0 +1,1 @@
+Artículo transitorio.- El inciso quinto del artículo 114 del Código de Minería regirá desde el 1º de Enero de 1971, y el Presidente de la República dictará el Reglamento a que se refiere dicho inciso, dentro del plazo de seis meses de la publicación de la presente ley".
