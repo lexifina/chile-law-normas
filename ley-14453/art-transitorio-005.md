@@ -1,0 +1,1 @@
+Artículo 5.o A los funcionarios que sean encasillados en las plantas administrativas y que actualmente sirvan más de ocho horas de clases semanales no les afectará, por el presente año, la incompatibilidad a que se hace referencia en el artículo 19.o.
