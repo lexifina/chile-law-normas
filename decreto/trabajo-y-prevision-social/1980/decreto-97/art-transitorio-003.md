@@ -1,0 +1,2 @@
+ARTICULO 4°- Mientras se mantenga la vigencia del D.L. N° 49 de 1973, no tendrá aplicación lo dispuesto en los artículos 9° al 14° de este Reglamento.
+Durante dicho plazo, las atribuciones y obligaciones que el artículo 12° u otras disposiciones del presente Reglamento confieren a la Comisión Directiva serán ejercidas por el Superintendente de Compañías de Seguros, Sociedades Anónimas y Bolsas de Comercio, quien podrá delegarlas.
