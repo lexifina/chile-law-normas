@@ -1,0 +1,1 @@
+Artículo único.- Apruébase la Convención sobre la Representación de los Estados en sus Relaciones con las Organizaciones Internacionales de Carácter Universal, suscrita en Viena el 14 de Marzo de 1975.
