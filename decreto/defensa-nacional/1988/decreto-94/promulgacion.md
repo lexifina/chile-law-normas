@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea de Chile.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Roberto Soto Mackenney, Mayor General, Ministro de Defensa Nacional subrogante.
+Lo que se transcribe para su conocimiento.- Jorge Román Fariña, Capitán de Navio, Subsecretario de Marina.
