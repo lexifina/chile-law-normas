@@ -14,3 +14,9 @@ c) Podrán delegarse en la autoridad sanitaria del país de procedencia, cuando 
 6. Los costos de las habilitaciones serán de cargo de los interesados.
 7. Las habilitaciones serán reglamentadas por tipo de establecimiento y producto, de acuerdo al manual respectivo y a las exigencias sanitarias específicas.
 8. Los establecimientos habilitados tendrán la obligación de reportar cualquier cambio sanitario o metodológico a las autoridades del SAG.
+9. No serán aplicables las disposiciones establecidas en la presente resolución, a los cueros, de cualquier especie animal que hayan sido sometidos a algunos de los procesos siguientes:
+- Curtidos Minerales al Cromo (Wet blue) y descarnes al Cromo.
+- Curtidos Vegetales, Suelas, Badanas y Descarnes Vegetales.
+- Semiterminados.
+- Terminados.
+10. Sin perjuicio de lo anterior, se faculta al Jefe del Departamento de Protección Pecuaria del Servicio, para establecer listas de productos pecuarios que pueden importarse sin la necesidad de presentación de la monografía señalada en el numeral 4 de la mencionada resolución.
