@@ -1,0 +1,6 @@
+1º.- Autorízase a Empresa Eléctrica Emec S.A. para transferir a la Compañía Nacional de Fuerza Eléctrica S.A., las concesiones de servicio público de distribución de energía eléctrica señaladas en su carta ingresada con fecha 9 de junio de 2003, a este Ministerio, incluidas las servidumbres definitivas, eléctricas y prediales señaladas en los respectivos decretos.
+2º.- Las concesiones cuya transferencia se autoriza son las que fueron otorgadas a EMEC por los siguientes decretos supremos del Ministerio de Economía, Fomento y Reconstrucción:
+VER TABLA EN DIARIO OFICIAL DE 06.11.2003, PÁGINAS 5 a 6.
+3º.- CONAFE, dentro del plazo de seis meses, contado desde la fecha de publicación en el Diario Oficial de la presente resolución, deberá cumplir con todas las condiciones que el D.F.L. Nº 1, ya citado, establece para ser concesionario en las zonas de concesión establecidas en los decretos señalados.
+4°.- Las concesiones indicadas continuarán sujetas al mismo régimen jurídico a que estaban sometidas con anterioridad al presente acto administrativo y su transferencia, salvo expresa autorización legal, no podrá significar alteración en las obligaciones de los usuarios.
+5º.- La presente resolución deberá ser reducida a escritura pública por el interesado, antes de 30 días contados desde su publicación en el Diario Oficial.
