@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para invertir la cantidad de veinte mil pesos ($ 20,000) en pagar a don Pedro Subercaseaux el valor del cuadro decorativo, "Llegada de Almagro a Chile", colocado en el Salon de Honor del Congreso Nacional.
