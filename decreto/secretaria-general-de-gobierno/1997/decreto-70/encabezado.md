@@ -1,0 +1,6 @@
+DESIGNA COORDINADOR GENERAL DE GOBIERNO PARA ACTIVIDADES QUE INDICA
+Núm. 70.- Santiago, 20 de octubre de 1997.- Vistos: Artículo 32 de la Constitución Política de la República; la Ley Nº 19.032 de 4 de febrero de 1991; art. 2 letra g); el Decreto con Fuerza de Ley Nº 1 del 12 de febrero de 1992, artículo 4 letra e); la Ley Nº 18.575 de 5 de febrero de 1986, Orgánica Constitucional de Bases Generales de la Administración del Estado; la Resolución Nº 55 de 1992, de la Contraloría General de la República.
+Considerando:
+Que corresponde al Gobierno y en particular a este Ministerio colaborar en la vinculación e inserción cultural de Chile a nivel internacional, propendiendo al fortalecimiento de relaciones culturales interregionales.
+Que el Encuentro Latinoamericano de Jóvenes a realizarse en Santiago durante la primera quincena del mes de octubre de 1998 requiere de una especial preocupacón y coordinación por parte del Supremo Gobierno.
+D e c r e t o:
