@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación Nº 168 de 2 de julio de 1999, se han modificado los decretos supremos exentos de Educación Nºs. 77 de 1993 y 252 de 1995, que aprobaron normas de evaluación y promoción escolar al ''Saint George's College'' de Santiago.
