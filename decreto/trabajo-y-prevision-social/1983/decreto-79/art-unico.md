@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 19º transitorio del decreto supremo Nº 101, de 1968, del Ministerio del Trabajo y Previsión Social, agregado por el decreto supremo Nº 85, de 1982, de esta misma Secretaría de Estado, en cuanto se sustituye la expresión "el año 1982" por la expresión "los años 1982 y 1983".
