@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese, archívese para control posterior de la Contraloría General de la República.- Por orden del Presidente de la República, Jorge Marshall Rivera, Ministro de Economía, Fomento y Reconstrucción (S).- Enrique Correa Ríos, Ministro del Interior (S).
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Jorge Marshall Rivera, Subsecretario de Economía, Fomento y Reconstrucción.
