@@ -1,0 +1,1 @@
+Artículo 3.- Establécese para la Zona ZR-2 un ancho de 40 m, en un primer tramo de 100 m, a contar del eje de la Av. Juan Soler Manfredini, y un ancho de 30 m. en el tramo restante incluido en el área individualizada en el artículo 1 precedente.
