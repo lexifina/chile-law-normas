@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional del Valle del Aconcagua", con domicilio en la provincia de San Felipe de Aconcagua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de febrero de 1984 y 13 de mayo de 1986, otorga ante los Notario Públicos de Santiago, don Diego Peralta Valenzuela, suplente de don Jaime Morandé Orrego y ante este último, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
