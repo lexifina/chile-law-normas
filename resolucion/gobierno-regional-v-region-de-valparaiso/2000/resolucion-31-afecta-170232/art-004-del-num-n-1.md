@@ -1,0 +1,1 @@
+Artículo 4. En tanto el Plan Regulador de Viña de Mar no establezca las normas de edificación y urbanización para las Areas de Extensión Urbana B14b, B14c y B14d, graficadas en el plano M-PIV-SSVN, no se podrá aprobar proyectos o anteproyectos de loteo ni otorgar permisos de edificación en dicha área.
