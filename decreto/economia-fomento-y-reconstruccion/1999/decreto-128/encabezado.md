@@ -1,4 +1,7 @@
-APRUEBA FORMULAS TARIFARIAS DE AGUA POTABLE Y ALCANTARILLADO DE AGUAS SERVIDAS PARA LA EMPRESA DE AGUA POTABLE Y ALCANTARILLADO SERVICOMUNAL S.A. PARA LAS LOCALIDADES DE COLINA, ESMERALDA Y LAMPA
+APRUEBA FORMULAS TARIFARIAS DE AGUA POTABLE Y
+ALCANTARILLADO DE AGUAS SERVIDAS PARA LA EMPRESA DE AGUA
+POTABLE Y ALCANTARILLADO SERVICOMUNAL S.A. PARA LAS
+LOCALIDADES DE COLINA, ESMERALDA Y LAMPA
 Núm. 128.- Santiago, 24 de marzo de 1999.- Visto: Lo dispuesto en el decreto con fuerza de ley Nº 70 de 1988 del Ministerio de Obras Públicas, en especial el artículo 12º, y sus modificaciones contenidas en la ley Nº 19.549; el decreto supremo Nº 453 del 12 de diciembre de 1989, modificado por decreto supremo Nº 109 del 10 de marzo de 1998; el decreto supremo Nº 182 del 31 de marzo de 1995; el decreto supremo Nº 701 del 9 de noviembre de 1996 todos ellos del Ministerio de Economía, Fomento y Reconstrucción; el Art. Nº 10 de la ley Nº 10.336, la ley Nº 18.902, cartas de Servicomunal Nº 205 del 29.04.97 y Nº 303 del 24.06.97; el ordinario SISS Nº 1.692 del 12.09.97; el Estudio Tarifario realizado por la Superintendencia de Servicios Sanitarios, el ordinario SISS Nº 1.524 del 22.07.98 y el acta de acuerdo del 04.09.98.
 Considerando:
 Que, por existir razones fundadas de cambios importantes en los supuestos hechos para el cálculo de las fórmulas tarifarias vigentes de Servicomunal S.A. según decreto Minecon Nº 701/96, se ha procedido a modificarlas en conformidad a lo establecido en el artículo Nº 12 del DFL MOP Nº 70/88.
