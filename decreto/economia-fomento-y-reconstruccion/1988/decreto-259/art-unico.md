@@ -1,0 +1,1 @@
+Artículo único.- Confiérese el Patrocinio Oficial del Gobierno a la Exposición Industrial Metalúrgica - Metalmecánica EXIMET - 4 organizada por la Asociación de Industrias Metalúrgicas y Metalmecánicas Asimet Asociación Gremial, que se realizará en recintos de la Estación Mapocho de Santiago entre los días 15 y 25 de Septiembre de 1988, ambas fechas inclusive.
