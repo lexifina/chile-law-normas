@@ -1,0 +1,3 @@
+Artículo único. Concédese, por gracia, y sin perjuicio del montepío que percibe, una pensión de $ 10.000 mensuales a doña María Cavada viuda de Vásquez.
+La beneficiaria perderá el derecho a esta pensión si sobreviene el caso a que se refiere el N.o 1.o del artículo 48 del DFL N.o 209, de 4 de Agosto de 1953.
+El mayor gasto, que importe la aplicación de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
