@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Agrupación de Comerciantes Callejeros Nocturnos'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 6, con fecha 5 de enero de 2000, ante el Notario Público de Valparaíso, don Julio Lavín Ahumada.
