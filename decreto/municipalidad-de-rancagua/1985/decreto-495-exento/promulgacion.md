@@ -1,0 +1,1 @@
+- Anótese, comuníquese y archívese.- Francisco Balart Páez, Alcalde.- Jorge Rosemary Chacón, Secretario Municipal.
