@@ -1,0 +1,2 @@
+1.- Extíngase, de conformidad a lo dispuesto en el
+Artículo 23º letra e), de la Ley General de Telecomunicaciones, la modificación de concesión autorizada a la Compañía de Teléfonos de Chile S.A. mediante Decreto Supremo Nº 59 de 1985, del Ministerio de Transportes y Telecomunicaciones, por no iniciar los servicios, del Centro Combinado Local/Primario de Quillota, dentro del plazo establecido. Lo anterior, sin perjuicio de continuar operando el Centro Local de Quillota, autorizado por el Decreto de Transportes y Telecomunicaciones Nº 106, de 1984.
