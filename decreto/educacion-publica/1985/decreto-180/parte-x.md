@@ -1,0 +1,1 @@
+Por decreto Nº 180, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Básica F-85 de Iquique, aprobado por decreto Nº 2.934 de Educación, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
