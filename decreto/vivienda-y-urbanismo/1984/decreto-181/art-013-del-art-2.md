@@ -1,0 +1,1 @@
+ARTICULO 13.- Antejardines: Las nuevas edificaciones que se emplacen en el Area Urbana, deberán contemplar antejardines de acuerdo a lo especificado, para cada zona, en la presente Ordenanza, pudiendo el propietario optar por uno mayor.

@@ -1,0 +1,1 @@
+ARTICULO 18.- En todas las edificaciones las instalaciones de servicios domiciliarios de agua potable, alcantarillado, electricidad, y gas, se regirán por las normas vigentes de los Servicios pertinentes.
