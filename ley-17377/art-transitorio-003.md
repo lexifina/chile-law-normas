@@ -1,3 +1,1 @@
-Artículo 3°.- Todo el personal que trabajaba como personal de planta de "Televisión Nacional de Chile Ltda." al 31 de Agosto de 1970, pasará por el solo ministerio de la ley a ocupar igual cargo, jerarquía y remuneración dentro de la empresa denominada "Televisión Nacional de Chile".
-El régimen de previsión a que se encuentra afecto el personal de Televisión Nacional de Chile Ltda., no sufrirá alteración por el hecho de pasar éstos a pertenecer a Televisión Nacional de Chile. En consecuencia, continuará como imponente de la Caja de Previsión de Empleados Particulares, salvo las excepciones legales.
-No será aplicable al personal de Televisión Nacional de Chile la limitación del artículo 368 del Código del Trabajo.
+Artículo 3° DEROGADO.-
