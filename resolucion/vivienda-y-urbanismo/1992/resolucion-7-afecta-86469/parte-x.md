@@ -1,0 +1,1 @@
+1°.- Apruébase la modificación del artículo 37° del Plan Regulador de Coyhaique DS No. 44/84 (V. y U.) cambiándose en el punto 8 el ancho de la calle Ignacio Serrano entre Avenida Simpson y Pasaje Chaura de 20 a 17 metros
