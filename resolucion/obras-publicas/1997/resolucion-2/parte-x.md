@@ -1,0 +1,4 @@
+1.- Desígnase a la Ingeniero Civil de este Servicio Srta. Cecilia Miralles Nercelles, para que actúe con todas las atribuciones que la ley confiere a los Directores de las organizaciones de usuarios de una corriente natural.
+2.- Para el ejercicio de las facultades que se le confieren en el presente acto administrativo, la Srta. Miralles será asesorada por los Sres. Jorge Chacón Barrios y Ricardo Astaburuaga Gutiérrez.
+3.- La presente Resolución, y las demás que se dicten en virtud de las facultades que se vienen confiriendo, se cumplirán de inmediato, sin perjuicio de su posterior toma de razón por Contraloría General de la República.
+4.- Comuníquese la presente Resolución a los interesados, Sra. Gobernadora Provincial de Melipilla, Sr. Secretario Regional Ministerial Metropolitana de Obras Públicas, Sr. Intendente Región Metropolitana, y remítase copia de ella por carta certificada a las organizaciones de usuarios que captan sus aguas de la referida sección.
