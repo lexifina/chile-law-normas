@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 16 de Octubre de 1992, la renuncia voluntaria presentada por D. Gabriel Inostroza Reyes, (RUT. No. 5.819.252-K), al cargo de Superintendente de Electricidad y Combustible, grado 2° EUS., Jefe Superior de Servicio, dispuesto por Decreto de Economía No. 103 de 1990.
