@@ -1,0 +1,1 @@
+Artículo 5.o Cada vez que las leyes o decretos mencionen el Consejo Nacional de Comercio Exterior o a su presidente se entenderá que se alude a la Comisión de Cambios Internacionales o a su presidente.

@@ -1,0 +1,1 @@
+Artículo 4.o Para los efectos de la aplicación del impuesto establecido en la presente ley, se considerarán sometidas al tributo de cifra de negocio y no al del presente título, las sumas obtenidas por suministro de gas y energía eléctrica efectuadas a los consumidores.
