@@ -1,0 +1,6 @@
+Artículo único: Modifícase el N° 5 del artículo 63 del decreto supremo N° 78, de 1986, del Ministerio de Agricultura, Reglamento de la Ley N° 18.455 sobre Producción, Elaboración y Comercialización de Alcoholes Etílicos, Bebidas Alcohólicas y Vinagres, en la siguiente forma:
+a) Sustitúyese el inciso cuarto, por el
+siguiente:
+"Las etiquetas de los envases de un litro o más en que se expendan vinos elaborados con uva de mesa deberán tener impresa dos franjas superpuestas incorporadas en el cuerpo de éstas, debiendo la franja superior contener la leyenda "Vino de Sobrantes" y la inferior la "De Uva de Mesa". Dichas franjas deberán comprender todo el ancho de la parte inferior de las etiquetas, estar marcadas con líneas negras, y tener un alto cada una de a lo menos 15 milímetros. Las leyendas en sus interiores deberán estar escritas con letras llenas de color rojo de a lo menos 7 milímetros de alto, con trazos no inferiores a 1 milímetro de ancho, sobre un fondo blanco, libre de todo dibujo. Tratándose de envases que tengan más de una etiqueta, las leyendas mencionadas deberán estamparse en todas aquellas en que se exprese la marca y naturaleza del producto.".
+b) Sustitúyese en el inciso quinto la
+expresión "de la franja" por "de las franjas".
