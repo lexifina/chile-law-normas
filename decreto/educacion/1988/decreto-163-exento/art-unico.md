@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Jorge Alessandri Rodríguez" a la Escuela Básica E No. 252 (Ex - Escuela de Adultos No. 023) ubicada en calle O'Higgins No. 1576, cerro San Roque; comuna y provincia de Valparaíso, V Región de Valparaíso.
