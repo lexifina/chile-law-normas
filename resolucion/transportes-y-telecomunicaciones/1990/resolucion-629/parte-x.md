@@ -1,0 +1,1 @@
+Suspéndese entre las 17.30 y 21.30 horas de los días 19 de Septiembre y 14 de Octubre de 1990, el tránsito de vehículos por los túneles Lo Prado y Zapata, desde Santiago a Valparaíso, Viña del Mar y lugares intermedios.
