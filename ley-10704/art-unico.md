@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios del señor Zenit Rojo Contreras, cinco años y diez meses que sirvió como inspector ad honorem, en la Escuela de Ciegos y Sordomudos, desde el 1.o de Marzo de 1929 hasta el 31 de Diciembre de 1934.
