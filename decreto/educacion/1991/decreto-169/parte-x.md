@@ -1,0 +1,1 @@
+Prorrógase, por un nuevo período legal de dos años, la designación de don Mario Andrés Salazar Castro, como representante del Ministerio de Educación ante el H. Consejo de Calificación Cinematográfica.
