@@ -232,11 +232,11 @@ Avenida San Rafael.
 que une los
 puntos 16 y 1
 (1) Terraplén Ferroviario:
-Se denomina Terraplén Ferroviario a un importante movimiento de tierra, ubicado en la localidad de El Sauce, efectuado para el futuro desvío de Ex Ferrocarril Transandino por el Proyecto del embalse de la Puntilla del Viento, de Propiedad del Ministerio de Obras Publicas, Dirección de Riego, hoy abandonado y sin uso, no siendo, por consiguiente, una franja de protección de ferrocarriles.
+Se denomina Terraplén Ferroviario a un importante
+movimiento de tierra, ubicado en la localidad de El Sauce, efectuado para el futuro desvío de Ex Ferrocarril Transandino por el Proyecto del embalse de la Puntilla del Viento, de Propiedad del Ministerio de Obras Publicas, Dirección de Riego, hoy abandonado y sin uso, no siendo, por consiguiente, una franja de protección de ferrocarriles.
 (2) Límite Comunal
 Se encuentra definido en el Diario Oficial de la República de Chile del día Miércoles 10 de Diciembre de 1980. La Avenida Pascual Baburizza de Los Andes es denominada Camino a San Vicente en Calle Larga.
-CAPITULO 1.
-Disposiciones Generales
+CAPITULO 1. Disposiciones Generales
 Artículo 1.- Las disposiciones de la presente ordenanza, contienen las normas referentes a límite urbano, zonificación, usos de suelo, condiciones de la subdivisión predial, de edificación, de urbanización y vialidad, las que regirán dentro del área territorial del Plan, graficada en los planos PRLA-01; PRLA-02; PRLA-03; PRLA-04; PRLA-05 y PRLA-06 en adelante el Plano, y que complementan la información gráfica contenida en ellos para la ciudad de Los Andes y la localidad de Río Blanco.
 Artículo 2.- El área de aplicación del Plan corresponde al área urbana comprendida y delimitada por la poligonal cerrada cuya descripción se encuentra en el Artículo 6 y Artículo 46 de esta Ordenanza y que constituye el límite urbano.
 Artículo 3.- Todas aquellas materias atingentes al desarrollo urbano, que no se encontraren normadas en esta Ordenanza, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones, la Ordenanza General de Urbanismo y Construcciones, y demás disposiciones legales y reglamentarias vigentes sobre la materia.
@@ -244,17 +244,18 @@ Artículo 4.- De conformidad con la Ley General de Urbanismo y Construcciones, c
 Artículo 5.- La inobservancia de las normas de esta Ordenanza será sancionada de acuerdo a la Ley General de Urbanismo y Construcciones.
 CAPITULO 2.
 Descripción del Límite Urbano de Los Andes
-Artículo 6.- El límite urbano del área de aplicación del Plan enunciado en el Artículo 2 de esta Ordenanza para la ciudad de Los Andes, se define de conformidad con la siguiente descripción: ... ''
+Artículo 6.- El límite urbano del área de
+aplicación del Plan enunciado en el Artículo 2 de esta
+Ordenanza para la ciudad de Los Andes, se define de conformidad con la siguiente descripción: ... ''
 CAPITULO 3
 Definiciones y normas generales
 T I T U L O 1º :
 Normas generales sobre loteamientos y urbanizaciones
 Artículo 7.- La aprobación de proyectos de urbanización producto de los proyectos de loteo o densificación, como asimismo, la ejecución y recepción de obras de alcantarillado, de aguas servidas y aguas lluvias; de agua potable, luz eléctrica, gas y pavimentación; defensa; servicio al terreno; y telecomunicaciones, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones; y, además, por las normas técnicas oficiales emanadas del Instituto Nacional de Normalización, de los Servicios respectivos, impacto ambiental y de la presente Ordenanza.
 Artículo 8.- Los antejardines mínimos serán los establecidos en el Plano PRLA-01; PRLA-03 y en los planos de loteos y/o seccionales.
-En aquellos casos en que los instrumentos señalados no se exija antejardín, éste será optativo debiendo tener un mínimo de 3m.
+EEn aquellos casos en que los instrumentos señalados no se exija antejardín, éste será optativo debiendo tener un mínimo de 3m.
 No se autorizarán antejardines en los tramos de la vialidad estructurante comunal en que se fije por el Plano, Línea Oficial coincidente con la Línea de edificación.
-Los planos de loteos superiores a 1 há. tendrán libertad para establecer o no antejardines cuando éstos no hayan sido establecidos en el Plan Regulador.
-Artículo 9.- Las obras de urbanización, destinadas al servicio de un determinado proyecto deberán contar, además de las aprobaciones de los Organismos Competentes, con la autorización del Director de Obras Municipales, de acuerdo con lo señalado en el Artículo 3.2.1. de la Ordenanza General de Urbanismo y Construcciones.
+Los planos de loteos superiores a 1 há. tendrán libertad para establecer o no antejardines cuando éstos no hayan sido establecidos en el Plan Regulador. Artículo 9.- Las obras de urbanización, destinadas al servicio de un determinado proyecto deberán contar, además de las aprobaciones de los Organismos Competentes, con la autorización del Director de Obras Municipales, de acuerdo con lo señalado en el Artículo 3.2.1. de la Ordenanza General de Urbanismo y Construcciones.
 Artículo 10.- En conformidad a lo establecido en los Artículos 2.2.2. , 2.2.3. y 2.2.4. de la Ordenanza General de Urbanismo y Construcciones, los proyectos de urbanización por extensión o por densificación sólo podrán desarrollarse en aquellas áreas en que las obras de urbanización del respectivo proyecto y las de vialidad, aguas lluvias, defensas y servicios sean suficientes o que el proyecto incluya las obras que resuelvan las insuficiencias en conformidad a lo establecido en la misma Ordenanza General de Urbanismo y Construcciones.
 Artículo 11.- Las áreas con insuficiencia de urbanización serán calificadas por el Director de Obras Municipales en conformidad a las disposiciones del Artículo 2.2.4 de la Ordenanza General de Urbanismo y Construcciones. Para tales efectos, se entenderán insuficientes obras tales como: las obras de urbanización en las áreas en que aún no se ha materializado la vialidad y sus ensanches, debidamente conectada a las vías de servicio, colectoras, troncales o expresas de la red vial estructurante de la Comuna, establecidas en el respectivo Plan Regulador; las obras de captación y aducción de aguas lluvias que no recogen la capacidad necesaria o que no estén conectadas a colectores que las lleven a la red general; las redes de agua potable y alcantarillado que no cuentan con factibilidad de las empresas de Servicio y las obras de defensa de cauces naturales que no hayan sido construidas de acuerdo a proyectos informados o aprobados por los Organismos de utilidad pública competentes.
 Artículo 12.- Si como resultado de la división del suelo o de los proyectos de densificación, resultan áreas verdes públicas de superficie inferior a 1.000 m2, éstas deberán concentrarse en un solo paño. Si superaren dicha dimensión, al menos el 70% deberá concentrarse en un paño de una superficie mínima de 1.000 m2.
@@ -278,13 +279,15 @@ Normas generales sobre uso del suelo
 Artículo 22.- Al evacuar el informe a que se refiere el Artículo 58 de la Ley General de Urbanismo y Construcciones, el Director de Obras verificará que las actividades desarrolladas en cada destino dado a la propiedad y su edificación sean efectivamente concordantes con los usos de suelo correspondiente en cuanto a sus características funcionales e impactos ambientales, urbanos y viales.
 Dicha verificación se practicará clasificando las actividades conforme al Artículo 23 siguiente y atendiendo a los usos de suelo permitidos, restringidos y prohibidos, que para cada zona establece esta Ordenanza en el Capítulo 4.
 Artículo 23.- Para clasificar las actividades, se tendrá en cuenta la tipología básica que se indica a continuación y la definición de actividades que corresponden a cada tipo y ámbito de acción que se indican en los cuadros que más adelante se incluyen. No obstante esta clasificación, para los efectos del otorgamiento de patentes municipales, se deberá tener presente el informe previo de la Dirección de Obras Municipales, quien verificará lo indicado en el Artículo 58 de la Ley General de Urbanismo y Construcciones.
-1. Los tipos básicos en que se clasifican las actividades son:
+1. Los tipos básicos en que se clasifican las
+actividades son:
 a) Vivienda.
 b) Equipamiento.
 c) Industria y almacenamiento.
 2. Las actividades que corresponden a equipamientos se clasifican en escalas conforme al siguiente cuadro:
 Cuadro Nº 1. -
-Actividades comprendidas en cada tipo y escala de equipamiento.
+Actividades comprendidas en cada tipo y escala de
+equipamiento.
 Tipo Escala regional Escala Escala
 e intercomunal comunal vecinal
 Salud Hospitales Clínicas Dispensarios
@@ -376,15 +379,7 @@ consultores, notarios, etc.)
 etc.) Bancos Bancos
 Servicios -- Garajes Lavanderías
 artesanales Talleres Peluquerías
-con más de Gasfiterías
-5 operarios
-Costurerías
-Modas
-Jardines de
-plantas
-Talleres con
-5 operarios o
-menos.
+con más de Gasfiterías 5 operarios Costurerías Modas Jardines de plantas Talleres con 5 operarios o menos.
 3. Se clasificarán como supermercados y/o autoservicios sólo aquellos establecimientos de venta directa al público que consideren una sala de ventas con una superficie mínima de 200 m2.
 4. Aquellos talleres que no resulten clasificados como de escala comunal o vecinal deberán ajustarse a la normativa que regula las actividades productivas industriales según el Artículo 24 siguiente.
 Artículo 24.- La clasificación de los establecimientos industriales o de bodegaje, se efectuará conforme a lo indicado en el Capítulo 14, Título 4, de la Ordenanza General de Urbanismo y Construcciones, incluyendo los Establecimientos de Impacto Similar al Industrial, que se encuentran definidos en el DS. No. 016 del 30 de Enero de 1992, de Vivienda y Urbanismo (D.O. 25.02.1992) y que son: Predios, recintos, construcciones y/o edificios donde se realizan actividades de venta de maquinarias, de materiales de construcción, de combustibles sólidos; depósitos de vehículos; terminales de transporte y distribución de todo tipo.
@@ -398,18 +393,14 @@ Artículo 30.- Todo espacio destinado a equipamiento deberá cumplir con las con
 El emplazamiento de edificios de equipamiento que provoque una afluencia masiva de público como supermercados, mercados, ferias, iglesias, colegios, etc., se permitirá sólo si cuentan con estudios de impactos vial y ambiental, que permita corregir dichos efectos negativos sobre el entorno.
 Artículo 31.- Los edificios o locales que se construyan o destinen a bombas de bencina y/o centros de servicio automotriz deben ceñirse a las normas que a continuación se señalan:
 1. Definiciones:
-Para los efectos de la aplicación del presente Artículo se entenderá por:
+Para los efectos de la aplicación del presente
+Artículo se entenderá por:
 Bomba de bencina: Local destinado principalmente al expendio de bencina, petróleo diesel, parafina, lubricantes y otros productos de similar naturaleza para vehículos motorizados, que genera desplazamiento de vehículos en el interior del predio.
 Centro de Servicio Automotriz: Local destinado al expendio de bencina, petróleo diesel, parafina, lubricantes y otros productos de similar naturaleza para vehículos motorizados, y que preste servicio de lavado, lubricación, revisión o mantención de vehículos; o local que sólo presente estos cuatro últimos servicios descritos en forma única.
 2. Restricciones:
-No se permitirá la localización de bombas de bencina ni centros de servicio automotriz en los siguientes casos:
-En los predios con acceso a calles con ancho menor a 15 m. medidos entre líneas oficiales.
-En terrenos que constituyen Bienes Nacionales de uso Público.
-En lugares ubicados a menos de 100m de equipamiento ya existentes de salud, educación y seguridad.
-3. Condiciones prediales:
-3.1 Los espacios destinados a las actividades propias de las bombas de bencina y centros de servicio automotriz que se definen en el punto (1) del presente Artículo, así como los espacios requeridos para la evolución de vehículos que permita salir y entrar del predio marcha adelante, no podrán ocupar antejardín determinado por la línea oficial de edificación, el cual deberá ser ocupado exclusivamente con jardines, exceptuándose solamente las pasadas de vehículos que se especifican en punto (4).
-3.2 La línea oficial de cierro deberá estar demarcada mediante soleras, jardineras, aposentadurías u otros elementos similares, en toda su extensión, con excepción de las pasadas vehiculares correspondientes a los atraviesos especificados en el punto (4).
-En los casos de terrenos ubicados en esquina o en punta de diamante, esta demarcación de la línea deberá formar el ochavo previsto en la Ordenanza de Urbanismo y Construcciones.
+No se permitirá la localización de bombas de bencina ni centros de servicio automotriz en los siguientes casos: En los predios con acceso a calles con ancho menor a 15 m. medidos entre líneas oficiales. En terrenos que constituyen Bienes Nacionales de uso Público. En lugares ubicados a menos de 100m de equipamiento ya existentes de salud, educación y seguridad.
+3. Condiciones prediales: 3.1 Los espacios destinados a las actividades propias de las bombas de bencina y centros de servicio automotriz que se definen en el punto (1) del presente Artículo, así como los espacios requeridos para la evolución de vehículos que permita salir y entrar del predio marcha adelante, no podrán ocupar antejardín determinado por la línea oficial de edificación, el cual deberá ser ocupado exclusivamente con jardines, exceptuándose solamente las pasadas de vehículos que se especifican en punto (4).
+3.2 La línea oficial de cierro deberá estar demarcada mediante soleras, jardineras, aposentadurías u otros elementos similares, en toda su extensión, con excepción de las pasadas vehiculares correspondientes a los atraviesos especificados en el punto (4). En los casos de terrenos ubicados en esquina o en punta de diamante, esta demarcación de la línea deberá formar el ochavo previsto en la Ordenanza de Urbanismo y Construcciones.
 3.3 Superficie predial mínima:
 Para bombas de bencina : 500 m2
 Para estaciones de servicio
@@ -417,15 +408,14 @@ automotriz : 1.000 m2
 Sistema de agrupamiento : Aislado.
 Distanciamiento mínimo a los
 medianeros : 3 m.
-La faja resultante de este distanciamiento deberá mantenerse con vegetación arbórea o arbustiva.
+La faja resultante de este distanciamiento deberá
+mantenerse con vegetación arbórea o arbustiva.
 4. Condiciones de los accesos:
 Para entrar o salir del recinto predial de las bombas de bencina y centros de servicio automotriz, los vehículos podrán cruzar la acera de la vía pública solamente a través de las pasadas o atraviesos que para tales fines se exigirá construir en los tramos correspondientes de dicha acera. Estos atraviesos deberán cumplir con las siguientes condiciones:
-4.1 Se dispondrá uno para el ingreso y otro para el egreso.
-Su forma geométrica en planta estará determinada por dos líneas paralelas, distante 5,5 m una de otra, las cuales interceptarán la línea de solera de la vía pública formando un ángulo de incidencia mayor igual a 30 grados, que será aplicado en el sentido de continuidad del tránsito de entrada y salida de vehículos con relación a la vía pública.
+4.1 Se dispondrá uno para el ingreso y otro para el egreso. Su forma geométrica en planta estará determinada por dos líneas paralelas, distante 5,5 m una de otra, las cuales interceptarán la línea de solera de la vía pública formando un ángulo de incidencia mayor igual a 30 grados, que será aplicado en el sentido de continuidad del tránsito de entrada y salida de vehículos con relación a la vía pública.
 4.2 El tramo de solera interceptado deberá estar comprendido totalmente dentro de la proyección del o de los frentes prediales correspondientes al local. Asimismo, el tramo de soleras interceptado deberá rebajarse hasta una altura no mayor a 0,04 m. para dar inicio a la subida vehicular que con una pendiente de 20% salvará la diferencia de nivel entre la calzada y la acera.
 La superficie del paralelógramo correspondiente al atravieso estará diferenciada con pavimento de baldosas microvibrada de color distinto al existente en sector. Deberá ubicarse una baliza de luz en el ingreso y/o en el egreso del local según lo determine la Dirección de Tránsito la cual a su vez controlará la buena mantención de dicho dispositivo.
-4.3 La ubicación de los atraviesos de acceso y egreso con relación a las vías públicas que conforman la manzana deberá atenerse a las siguientes normas:
-En caso de terrenos con acceso por una sola calle, se contará con un atravieso de entrada y otro de salida en que la menor distancia entre ellos no sea inferior a 2 m.
+4.3 La ubicación de los atraviesos de acceso y egreso con relación a las vías públicas que conforman la manzana deberá atenerse a las siguientes normas: En caso de terrenos con acceso por una sola calle, se contará con un atravieso de entrada y otro de salida en que la menor distancia entre ellos no sea inferior a 2 m.
 En caso de terrenos en esquina y punta de diamante, se dispondrá el acceso por una calle y el egreso por la otra, procurando que la distancia medida entre el eje de cada atravieso y la intersección de las líneas de solera en la esquina sea la mayor posible y en ningún caso inferior a 12 m. cuando la esquina cuente con semáforo, la distancia mínima entre el eje del atravieso y la línea de parada de vehículos será de 10 m. En ningún caso podrá ubicarse un atravieso en el ochavo de la esquina.
 Artículo 32.- Las actividades clasificadas como discotecas, cabaret, boites, quintas de recreo, restaurantes y todas aquellas de esparcimiento y turismo de escala comunal e intercomunal, deberán ajustarse a las siguientes normas generales, aplicables en todas las zonas del Plan Regulador en las cuales estos usos de suelo se permiten:
 Superficie predial mínima: 600 m2
@@ -433,57 +423,74 @@ Frente predial mínimo : 20 m.
 Ocupación mínima de suelo: 70%, incluida la superficie
 destinada a estacionamientos.
 Sistema de agrupamiento : aislado
-Rasantes : Según Art. 2.6.3 de la
-Ordenanza General de
-Urbanismo y Construcciones.
-Distancia mínima a
-medianeros : 5 m. Medidos en forma
-prevista en Art. 2.6.3
+Rasantes : Según Art. 2.6.3 de la Ordenanza General de Urbanismo y Construcciones. Distancia mínima a
+medianeros : 5 m. Medidos en forma prevista en Art. 2.6.3
 de la Ordenanza General de
-Urbanismo y Construcciones
-Las edificaciones destinadas a oficinas y sus servicios podrán adosarse de acuerdo a las disposiciones de la Ordenanza General de Urbanismo y Construcciones y del Plan Regulador vigente.
-Debe conservarse una franja arborizada mínima de 2 m. en el perímetro del predio.
-Artículo 33.- Los proyectos de supermercados, grandes almacenes y distribuidoras deberán cumplir, además de lo establecido para cada zona, con las siguientes condiciones especiales:
+Urbanismo y Construcciones Las edificaciones destinadas a oficinas y sus servicios podrán adosarse de acuerdo a las disposiciones de la
+Ordenanza General de Urbanismo y Construcciones y del
+Plan Regulador vigente.
+Debe conservarse una franja arborizada mínima de 2 m. en
+el perímetro del predio.
+Artículo 33.- Los proyectos de supermercados,
+grandes almacenes y distribuidoras deberán cumplir,
+además de lo establecido para cada zona, con las
+siguientes condiciones especiales:
 Superficie predial mínima: 600 m2
 Superficie edificada
 mínima : 250 m2
 Frente predial mínimo : 20 m
 Sistema de agrupamiento : aislado
-Altura máxima : Según rasante del Art. 2.6.3
-de la Ordenanza General de
-Urbanismo y Construcciones.
-Distancia mínima a
+Altura máxima : Según rasante del Art. 2.6.3 de la Ordenanza General de Urbanismo y Construcciones. Distancia mínima a
 medianeros : 5 m. medidos según el art.
-2.6.3. de la Ordenanza
-General de Urbanismo y
-Construcciones.
-Las oficinas de administración y sus servicios podrán adosarse de acuerdo a las disposiciones de la Ordenanza General de Urbanismo y Construcciones, y de la zonificación establecida por la presente Ordenanza.
-Artículo 34.- Terminales Rodoviarios Intercomunales: Los terminales Rodoviarios de transporte público no urbanos, definidos en el D.S. 94/84 y D.S. 212/92, deben localizarse en predios que enfrenten vías de perfil superior a 20 m. medido entre líneas oficiales y deben cumplir con la normativa establecida en el Capítulo 13 de la Ordenanza General de Urbanismo y Construcciones, como asimismo en todas las normas aplicables actualmente vigentes. Deben cumplir, además, de lo establecido para cada zona, con las siguientes condiciones especiales:
+2.6.3. de la Ordenanza General de Urbanismo y Construcciones. Las oficinas de administración y sus servicios podrán adosarse de acuerdo a las disposiciones de la Ordenanza General de Urbanismo y Construcciones, y de la zonificación establecida por la presente Ordenanza. Artículo 34.- Terminales Rodoviarios Intercomunales: Los terminales Rodoviarios de transporte
+público no urbanos, definidos en el D.S. 94/84 y D.S.
+212/92, deben localizarse en predios que enfrenten vías
+de perfil superior a 20 m. medido entre líneas oficiales
+y deben cumplir con la normativa establecida en el
+Capítulo 13 de la Ordenanza General de Urbanismo y
+Construcciones, como asimismo en todas las normas
+aplicables actualmente vigentes. Deben cumplir, además,
+de lo establecido para cada zona, con las siguientes
+condiciones especiales:
 Superficie predial mínima: 5.000 m2
 Frente predial mínimo : 50 m.
 Sistema de agrupamiento : aislado
 Altura máxima : Según rasante art. 2.6.3 de
-la Ordenanza General de
-Urbanismo y Construcciones.
-Distancia mínima a
-los medianeros : 10 m.
+la Ordenanza General de Urbanismo y Construcciones. Distancia mínima a los medianeros : 10 m.
 Debe conservarse una franja
-mínima destinada a
-arborización de 3 m. en todo
-el perímetro del predio.
+mínima destinada a arborización de 3 m. en todo el perímetro del predio.
 Para su aprobación por la Dirección de Obras Municipales estos proyectos deben acompañarse de un Estudio de Impacto Vial y un Estudio de Impacto Ambiental aprobado por los organismos competentes.
-Para definir los espacios públicos destinados a accesos se estará conforme a lo indicado en el punto 4 del Artículo 31 de la presente Ordenanza.
-En caso de adosarse a servicios de supermercados o centros comerciales, la cantidad de estacionamientos de automóviles particulares requeridos para cada uno de estos destinos se sumarán al requerido para cada uso de suelo.
-Artículo 35.- Los Terminales de locomoción colectiva y Terminales de locomoción colectiva urbana se rigen por lo establecido en el Capítulo 13 de la Ordenanza General de Urbanismo y Construcciones.
-En cualquier caso deben localizarse enfrentando calles de ancho superior a 12 m. y resolver los accesos como se indica en el Artículo 31 de la presente Ordenanza y la superficie del predio no será inferior a 600 m2, con prohibición de ocupar las calles adyacentes para estacionamiento de dicho tipo de vehículos.
+Para definir los espacios públicos destinados a accesos se estará conforme a lo indicado en el punto 4 del Artículo 31 de la presente Ordenanza. En caso de adosarse a servicios de supermercados o
+centros comerciales, la cantidad de estacionamientos de automóviles particulares requeridos para cada uno de estos destinos se sumarán al requerido para cada uso de suelo.
+Artículo 35.- Los Terminales de locomoción colectiva y Terminales de locomoción colectiva urbana se rigen por lo establecido en el Capítulo 13 de la Ordenanza General de Urbanismo y Construcciones. En cualquier caso deben localizarse enfrentando calles de ancho superior a 12 m. y resolver los accesos como se indica en el Artículo 31 de la presente Ordenanza y la superficie del predio no será inferior a 600 m2, con prohibición de ocupar las calles adyacentes para estacionamiento de dicho tipo de vehículos.
 Artículo 36.- No se aceptará en el área urbana la instalación de ferias de animales, industrias peligrosas e insalubres, plantas de tratamiento de aguas servidas, cementerios y botaderos de basura, salvo el actual emplazamiento del Cementerio Parroquial Los Andes.
 T I T U L O 4 º:
 Normas generales sobre estacionamientos
 Artículo 37.- Los estacionamientos se regirán, en general, por lo dispuesto en la Ordenanza General de Urbanismo y Construcciones.
 Deberán cumplir, además, con las siguientes condiciones:
-1. Los accesos y salidas de los estacionamientos deberán consultar un tramo horizontal dentro del predio de un largo no inferior a 5 metros y no podrán modificar las características peatonales de la acera, interrumpir su continuidad, disminuir su ancho, bajar su nivel o colocar pavimentos distintos de los aprobados por la Dirección de Obras Municipales. Igualmente no podrán eliminarse los árboles existentes en la acera, sin la autorización del municipio.
-2. En recintos al aire libre o construidos que consulten dos o más destinos de uso de suelo, se sumarán las exigencias mínimas de estacionamientos para cada uno de los usos.
-3. Tratándose de construcciones destinadas a uso industrial, bodegas, usos de impacto similar al industrial y/o equipamiento, deberán consultar, dentro de los predios, los espacios necesarios para efectuar las labores propias de los usos antes mencionados, como asimismo, los estacionamientos que deban ocupar los usuarios. Para tal objeto estos estándares serán determinados, conforme a disposiciones del Artículo 38 de esta Ordenanza.
+1. Los accesos y salidas de los estacionamientos
+deberán consultar un tramo horizontal dentro del
+predio de un largo no inferior a 5 metros y no
+podrán modificar las características peatonales de
+la acera, interrumpir su continuidad, disminuir su
+ancho, bajar su nivel o colocar pavimentos
+distintos de los aprobados por la Dirección de
+Obras Municipales. Igualmente no podrán eliminarse
+los árboles existentes en la acera, sin la
+autorización del municipio.
+2. En recintos al aire libre o construidos que
+consulten dos o más destinos de uso de suelo, se
+sumarán las exigencias mínimas de estacionamientos
+para cada uno de los usos.
+3. Tratándose de construcciones destinadas a uso
+industrial, bodegas, usos de impacto similar al
+industrial y/o equipamiento, deberán consultar,
+dentro de los predios, los espacios necesarios
+para efectuar las labores propias de los usos antes
+mencionados, como asimismo, los estacionamientos
+que deban ocupar los usuarios. Para tal objeto
+estos estándares serán determinados, conforme a
+disposiciones del Artículo 38 de esta Ordenanza.
 Artículo 38.- Dentro del predio en que se emplaza el proyecto deberá contemplarse, cuando corresponda, los espacios necesarios para el traslado de pasajeros, la carga, la descarga, evolución, mantención y detención de vehículos de mayor tamaño, tales como buses, camiones u otros similares, como también para el acceso y salida desde y hacia la vía pública, marcha adelante. Los espacios antes señalados deberán indicarse en un plano de planta escala 1:100, que se adjuntará a la respectiva solicitud de aprobación.
 Cuando el estándar se refiera a superficie útil construida, se entenderá por tal la que resulte de descontar, a la superficie total construida, un 10% por concepto de muros perimetrales y periféricos. En los casos de edificios acogidos a la Ley de Propiedad Horizontal se descontará previamente la superficie común destinada a circulaciones (accesos, halls, pasillos, rampas, escaleras, ascensores, montacargas, etc.) la ocupada por instalaciones (salas de máquinas, ductos, recintos de medidores, botaderos y receptores de basuras) y la superficie de las bodegas correspondientes a viviendas, cuando las hubiere.
 En todos los casos en que la aplicación de las tablas arrojen cifras con decimales, éstas siempre se aproximarán al entero superior.
@@ -576,8 +583,7 @@ o 1/500 m2 de
 superficie del
 recinto.
 Artículo 39.- Los Terminales de locomoción Colectiva Urbana y Rural, sólo podrán localizarse en las áreas que contemplen dicho destino en el Capítulo 4 de la presente Ordenanza. Además, deberán acogerse a las normas establecidas por la Ordenanza General de Urbanismo y Construcciones en su Capítulo 13 y en el Artículo 34 y 35 de la presente Ordenanza y la del Medio Ambiente.
-CAPITULO 4.
-Zonificación y Normas Específicas.
+CAPITULO 4. Zonificación y Normas Específicas.
 Título 1º:
 Zonificación
 Artículo 40.- Para los efectos de la Aplicación de la presente Ordenanza, las áreas urbanas y las áreas especiales, se dividen en las siguientes zonas:
@@ -620,70 +626,22 @@ Los proyectos de loteos, subdivisión predial y de edificación situados en las 
 ZONA C-1
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
-Equipamientos de Salud, Educación, Culto, Cultura,
-Organizaciones comunitarias, Servicios Públicos y
-Servicios Profesionales en todas sus escalas;
-Equipamientos de Seguridad y de Areas Verdes de
-escalas Comunal y Vecinal y Vialidad.
+Equipamientos de Salud, Educación, Culto, Cultura, Organizaciones comunitarias, Servicios Públicos y Servicios Profesionales en todas sus escalas; Equipamientos de Seguridad y de Areas Verdes de escalas Comunal y Vecinal y Vialidad.
 a.2 Usos restringidos:
-Equipamiento Deportivo de escalas Comunal y
-Vecinal: se autoriza sólo en recintos cerrados.
-Equipamientos de Esparcimiento y Turismo en todas
-sus escalas se autoriza sólo en recintos cerrados.
-Equipamiento de Servicios Artesanales se autoriza
-sólo aquellos de escala vecinal (según Artículo 23
-de la presente ordenanza) y en recintos cerrados de
-construcciones permanentes.
-Equipamiento de Comercio Minorista en todas sus
-escalas: se autoriza sólo en recintos cerrados con
-superficie mínima de los locales de 20 m2.
-Estacionamientos no se permiten a nivel natural del
-terreno.
+Equipamiento Deportivo de escalas Comunal y Vecinal: se autoriza sólo en recintos cerrados. Equipamientos de Esparcimiento y Turismo en todas sus escalas se autoriza sólo en recintos cerrados. Equipamiento de Servicios Artesanales se autoriza sólo aquellos de escala vecinal (según Artículo 23 de la presente ordenanza) y en recintos cerrados de construcciones permanentes.
+Equipamiento de Comercio Minorista en todas sus escalas: se autoriza sólo en recintos cerrados con superficie mínima de los locales de 20 m2. Estacionamientos no se permiten a nivel natural del terreno.
 a.3 Usos prohibidos:
-Bombas de Bencina, Discotecas, Cabaret y Quintas
-de Recreo; Equipamiento de Servicios Artesanales de
-escala comunal; Ferias Libres; Uso comercial
-exclusivo de estacionamientos a ras de piso, playas
-de estacionamiento, parqueaderos de camiones y
-todos los no indicados precedentemente como usos
-permitidos o los restringidos que no cumplan con
-las normas.
+Bombas de Bencina, Discotecas, Cabaret y Quintas de Recreo; Equipamiento de Servicios Artesanales de escala comunal; Ferias Libres; Uso comercial
+exclusivo de estacionamientos a ras de piso, playas de estacionamiento, parqueaderos de camiones y todos los no indicados precedentemente como usos permitidos o los restringidos que no cumplan con las normas.
 a.4 Uso especial:
-Las alturas máximas de fachadas de los edificios,
-establecidas en la presente Ordenanza, podrán
-excederse según las áreas que se detallan, siempre
-que cumplan con las condiciones que se señalan a
-continuación y no correspondan a sectores de
-conservación.
-Las Fachadas de la Zona C 1. que enfrenten la
-plaza, que correspondan a edificaciones emplazadas
-en terrenos de a lo menos 600 m2 con un frente
-predial de 24 m y consulten espacios libres a nivel
-de acera y adyacentes a ella equivalente al 10% de
-la superficie del terreno podrán tener una altura
-máxima de Edificación continua de 10,5 m. Estos
-proyectos sobre alturas máxima de Edificación
-continua podrán edificar cuerpos aislados
-distanciados 5 m de los deslindes y recogidos 5 m
-de la Línea oficial. En estos casos se aplicará un
-coeficiente de constructibilidad 5, y una Ocupación
-de suelo de 0.7.
+Las alturas máximas de fachadas de los edificios, establecidas en la presente Ordenanza, podrán excederse según las áreas que se detallan, siempre que cumplan con las condiciones que se señalan a continuación y no correspondan a sectores de conservación.
+Las Fachadas de la Zona C 1. que enfrenten la plaza, que correspondan a edificaciones emplazadas en terrenos de a lo menos 600 m2 con un frente predial de 24 m y consulten espacios libres a nivel de acera y adyacentes a ella equivalente al 10% de la superficie del terreno podrán tener una altura máxima de Edificación continua de 10,5 m. Estos proyectos sobre alturas máxima de Edificación continua podrán edificar cuerpos aislados distanciados 5 m de los deslindes y recogidos 5 m de la Línea oficial. En estos casos se aplicará un coeficiente de constructibilidad 5, y una Ocupación de suelo de 0.7.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial Mínima: 240 m2 con frente
 mínimo de 12m.
-b.2 Coeficiente de constructibilidad: 2,0; salvo que
-cumpla con las condiciones fijadas en el uso
-especial en cuyo caso será 5,0.
-b.3 Coeficiente de Ocupación de suelo: 0,5; salvo que
-el proyecto cumpla con las condiciones fijadas en
-el uso especial en cuyo caso será de 0,7.
-b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
-Continuo en la Línea oficial de Edificación con una
-altura obligatoria de 12 m. El cuerpo continuo
-tendrá una profundidad máxima equivalente al 50%
-del medianero lateral, y un Mínimo de 6 m. Se
-exigirá portal obligatorio de 3 m de ancho mínimo,
-frente a la Plaza de Armas.
+b.2 Coeficiente de constructibilidad: 2,0; salvo que cumpla con las condiciones fijadas en el uso especial en cuyo caso será 5,0.
+b.3 Coeficiente de Ocupación de suelo: 0,5; salvo que el proyecto cumpla con las condiciones fijadas en el uso especial en cuyo caso será de 0,7.
+b.4 Sistema de Agrupamiento, Alturas y Distanciamiento: Continuo en la Línea oficial de Edificación con una altura obligatoria de 12 m. El cuerpo continuo tendrá una profundidad máxima equivalente al 50% del medianero lateral, y un Mínimo de 6 m. Se exigirá portal obligatorio de 3 m de ancho mínimo, frente a la Plaza de Armas.
 b.5 Estacionamientos:
 Regirá lo dispuesto en los Artículos 37 y 38 de la
 presente Ordenanza.
@@ -692,182 +650,60 @@ b.6 Densidad Máxima:
 ZONA C-2
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
-Vivienda, Equipamientos de Salud, Educación, Culto,
-Cultura, Organizaciones comunitarias, Servicios
-Públicos y Servicios Profesionales en todas sus
-escalas; Equipamientos de Seguridad y de Areas
-Verdes de escalas Comunal y Vecinal y Vialidad.
+Vivienda, Equipamientos de Salud, Educación, Culto, Cultura, Organizaciones comunitarias, Servicios Públicos y Servicios Profesionales en todas sus escalas; Equipamientos de Seguridad y de Areas Verdes de escalas Comunal y Vecinal y Vialidad.
 a.2 Usos restringidos:
-Equipamiento Deportivo de escalas Comunal y
-Vecinal, se autoriza en recintos cerrados;
-Equipamiento de Esparcimiento y Turismo en todas
-sus escalas en recintos cerrados exceptuando
-aquellos expresamente prohibidos y Equipamiento de
-Servicios Artesanales de escala Vecinal: se
-autorizan sólo en recintos cerrados.
-Equipamiento de Comercio Minorista en todas sus
-escalas: se autoriza sólo en recintos cerrados,
-con superficie mínima de los locales de 20 m2.
-Las actividades de estacionamientos no se autorizan
-a nivel natural del terreno.
+Equipamiento Deportivo de escalas Comunal y Vecinal, se autoriza en recintos cerrados; Equipamiento de Esparcimiento y Turismo en todas sus escalas en recintos cerrados exceptuando aquellos expresamente prohibidos y Equipamiento de Servicios Artesanales de escala Vecinal: se autorizan sólo en recintos cerrados. Equipamiento de Comercio Minorista en todas sus escalas: se autoriza sólo en recintos cerrados, con superficie mínima de los locales de 20 m2. Las actividades de estacionamientos no se autorizan a nivel natural del terreno.
 a.3 Usos prohibidos:
-Bombas de Bencina, Discotecas, Cabaret y Quintas de
-Recreo; Equipamiento de Servicios Artesanales de
-escala comunal; Ferias Libres; Uso comercial
-exclusivo de estacionamientos a ras de piso, playas
-de estacionamiento, parqueaderos de camiones y
-todos los no indicados precedentemente como usos
-permitidos o los restringidos que no cumplan con
-las normas.
+Bombas de Bencina, Discotecas, Cabaret y Quintas de Recreo; Equipamiento de Servicios Artesanales de escala comunal; Ferias Libres; Uso comercial exclusivo de estacionamientos a ras de piso, playas de estacionamiento, parqueaderos de camiones y todos los no indicados precedentemente como usos permitidos o los restringidos que no cumplan con las normas.
 a.4 Usos especiales:
-Las Fachadas de la Zona C-2. que correspondan a
-edificaciones emplazadas en terrenos de a lo menos
-600 m2 con un frente predial de 25m y que consulten
-espacios libres a niveles de acera y adyacentes a
-ella equivalentes al 5% de la superficie del
-terreno, podrán aumentar la altura de la
-edificación aislada sobre la edificación continua
-hasta un máximo de 28 m. En estos casos se aplicará
-un coeficiente de constructibilidad de 3,5 y
-ocupación de suelo 0,7.
+Las Fachadas de la Zona C-2. que correspondan a edificaciones emplazadas en terrenos de a lo menos 600 m2 con un frente predial de 25m y que consulten espacios libres a niveles de acera y adyacentes a ella equivalentes al 5% de la superficie del terreno, podrán aumentar la altura de la edificación aislada sobre la edificación continua hasta un máximo de 28 m. En estos casos se aplicará un coeficiente de constructibilidad de 3,5 y ocupación de suelo 0,7.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
-b.1 Superficie predial mínima: 240 m2 con frente mínimo
-de 12 m.
-b.2 Coeficiente de constructibilidad: 1,0; salvo
-aquellos proyectos que cumplan con las condiciones
-fijadas en el uso especial C-2, en cuyo caso el
-coeficiente a aplicar es de 3,5.
-b.3 Coeficiente de ocupación de suelo: 0,5; salvo que
-cumpla con las condiciones fijadas en el uso
-especial C-2 de la presente ordenanza, en cuyo
-caso será de 0,7.
+b.1 Superficie predial mínima: 240 m2 con frente mínimo de 12 m.
+b.2 Coeficiente de constructibilidad: 1,0; salvo aquellos proyectos que cumplan con las condiciones fijadas en el uso especial C-2, en cuyo caso el coeficiente a aplicar es de 3,5.
+b.3 Coeficiente de ocupación de suelo: 0,5; salvo que cumpla con las condiciones fijadas en el uso especial C-2 de la presente ordenanza, en cuyo caso será de 0,7.
 b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
-Continuo y/o pareado en la línea oficial de
-edificación con una altura máxima de 7 m. El cuerpo
-continuo y/o el pareo tendrán una profundidad
-máxima equivalente al 50% del medianero lateral y
-un mínimo de 6 m.
-b.5 El primer piso deberá proyectarse con su nivel de
-piso terminado al mismo nivel de la acera que
-enfrenta.
-b.6 Estacionamientos: Regirá lo dispuesto en los
-Artículos 37 y 38 de la presente Ordenanza.
+Continuo y/o pareado en la línea oficial de edificación con una altura máxima de 7 m. El cuerpo continuo y/o el pareo tendrán una profundidad máxima equivalente al 50% del medianero lateral y un mínimo de 6 m.
+b.5 El primer piso deberá proyectarse con su nivel de piso terminado al mismo nivel de la acera que enfrenta.
+b.6 Estacionamientos: Regirá lo dispuesto en los Artículos 37 y 38 de la presente Ordenanza.
 b.7 Densidad Máxima:
 416 hab./há.
 ZONA C3
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
-Vivienda, Comercio, Equipamientos de Salud,
-educación, Culto, Cultura, Organizaciones
-Comunitarias, Servicios públicos y Servicios
-Profesionales en todas sus escalas; Equipamiento
-Deportivo de escalas Comunal y Vecinal;
-Equipamientos de Seguridad y de Areas Verdes de
-escalas Comunal, Vecinal y Vialidad.
+Vivienda, Comercio, Equipamientos de Salud, educación, Culto, Cultura, Organizaciones Comunitarias, Servicios públicos y Servicios Profesionales en todas sus escalas; Equipamiento Deportivo de escalas Comunal y Vecinal; Equipamientos de Seguridad y de Areas Verdes de escalas Comunal, Vecinal y Vialidad.
 a.2 Usos restringidos:
-Equipamiento Deportivo de escalas Regional: se
-autoriza sólo si el predio y/o las edificaciones
-enfrentan vías de a lo menos 20 m. de ancho.
-Equipamiento de Esparcimiento y Turismo en todas
-sus escalas; se autoriza sólo aquellos que no estén
-expresamente prohibidos y siempre que se localicen
-frente a calles de 20 m ancho mínimo y en predios
-de tamaño superior a 250 m2. Además, deben cumplir
-las condiciones del Artículo 32 de la presente
-Ordenanza.
-Equipamiento de Servicios Artesanales de escala
-Comunal: Sólo se autoriza si las edificaciones y
-los predios en que se desempeña enfrentan vías de
-a lo menos 15 m. de ancho.
-Bombas de bencina y establecimientos de servicio
-automotriz: Se autorizan sólo si enfrentan calles
-de ancho igual o superior a 20 m.
-Terminales de transporte público urbano: se
-autorizan sólo en predios de tamaño superior a 800
-m2 y siempre que cumplan con la normativa
-establecida específicamente para esta actividad en
-el Capítulo 13 de la Ordenanza General de Urbanismo
-y Construcciones.
-Terminales de transporte público interurbano: Sólo
-podrán localizarse en terrenos de tamaño superior
-a 5.000 m2, dejando una franja arborizada de 3 m
-de ancho a lo largo de los medianeros, mientras que
-el frente debe conservar la línea de edificación
-establecida para la zona. Estos terminales deben
-cumplir con las normas establecidas en los
-Artículos 34 y 35 de la presente Ordenanza, en el
-Capítulo 13 de la Ordenanza General de Urbanismo y
-Construcciones y toda la normativa ambiental
-aplicable.
+Equipamiento Deportivo de escalas Regional: se autoriza sólo si el predio y/o las edificaciones enfrentan vías de a lo menos 20 m. de ancho. Equipamiento de Esparcimiento y Turismo en todas sus escalas; se autoriza sólo aquellos que no estén expresamente prohibidos y siempre que se localicen frente a calles de 20 m ancho mínimo y en predios de tamaño superior a 250 m2. Además, deben cumplir las condiciones del Artículo 32 de la presente Ordenanza.
+Equipamiento de Servicios Artesanales de escala Comunal: Sólo se autoriza si las edificaciones y los predios en que se desempeña enfrentan vías de a lo menos 15 m. de ancho. Bombas de bencina y establecimientos de servicio automotriz: Se autorizan sólo si enfrentan calles de ancho igual o superior a 20 m. Terminales de transporte público urbano: se autorizan sólo en predios de tamaño superior a 800 m2 y siempre que cumplan con la normativa establecida específicamente para esta actividad en el Capítulo 13 de la Ordenanza General de Urbanismo y Construcciones.
+Terminales de transporte público interurbano: Sólo podrán localizarse en terrenos de tamaño superior a 5.000 m2, dejando una franja arborizada de 3 m de ancho a lo largo de los medianeros, mientras que el frente debe conservar la línea de edificación establecida para la zona. Estos terminales deben cumplir con las normas establecidas en los Artículos 34 y 35 de la presente Ordenanza, en el Capítulo 13 de la Ordenanza General de Urbanismo y Construcciones y toda la normativa ambiental aplicable.
 a.3 Usos prohibidos:
-Discotecas, Cabaret y Quintas de Recreo;
-Equipamiento de Servicios Artesanales de escala
-comunal; Ferias Libres; Uso comercial exclusivo
-de estacionamientos a ras de piso, playas de
-estacionamiento, parqueaderos de camiones y todos
-los no indicados precedentemente como permitidos
-y los restringidos que no cumplan con la normativa.
+Discotecas, Cabaret y Quintas de Recreo; Equipamiento de Servicios Artesanales de escala comunal; Ferias Libres; Uso comercial exclusivo de estacionamientos a ras de piso, playas de estacionamiento, parqueaderos de camiones y todos los no indicados precedentemente como permitidos y los restringidos que no cumplan con la normativa.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima: 240 m2 con frente mínimo
 de 12 m.
 b.2 Coeficiente de constructibilidad: 3,5.
 b.3 Coeficiente de ocupación de suelo: 0,7.
-b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
-Continuo y/o pareado en la línea oficial de
-edificación con una altura máxima de 7 m. El cuerpo
-continuo y/o el pareo tendrán una profundidad
-máxima equivalente al 70% del medianero lateral y
-un mínimo de 6 m.
-Sobre la altura máxima de la edificación continua
-y/o pareada, sólo se permitirá la edificación
-aislada, la que se distanciará de los medianeros
-un mínimo de 5 m. La altura máxima de la
-edificación aislada será determinada por las
-rasantes establecidas en la Ordenanza General
-de Urbanismo y Construcciones, aplicadas sobre
-la altura máxima de la edificación continua.
-Se permitirá edificación aislada sobre el nivel
-del terreno definitivo, en cuyo caso las rasantes
-que determinan la altura máxima se aplicarán
-conforme a la Ordenanza General de Urbanismo y
+b.4 Sistema de Agrupamiento, Alturas y Distanciamiento: Continuo y/o pareado en la línea oficial de edificación con una altura máxima de 7 m. El cuerpo continuo y/o el pareo tendrán una profundidad máxima equivalente al 70% del medianero lateral y un mínimo de 6 m.
+Sobre la altura máxima de la edificación continua y/o pareada, sólo se permitirá la edificación aislada, la que se distanciará de los medianeros un mínimo de 5 m. La altura máxima de la edificación aislada será determinada por las rasantes establecidas en la Ordenanza General de Urbanismo y Construcciones, aplicadas sobre la altura máxima de la edificación continua. Se permitirá edificación aislada sobre el nivel del terreno definitivo, en cuyo caso las rasantes que determinan la altura máxima se aplicarán conforme a la Ordenanza General de Urbanismo y
 Construcciones sobre el nivel de suelo natural.
 b.5 Estacionamientos:
-Regirá lo dispuesto en los Artículos 37 y 38 de
-la presente Ordenanza.
+Regirá lo dispuesto en los Artículos 37 y 38 de la presente Ordenanza.
 b.6 Densidad Máxima:
 1.250 hab./há.
 ZONA H-1 (EL SAUCE CENTRO)
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
-Vivienda, Equipamientos de Salud, Educación, Culto,
-Cultura, Esparcimiento, Turismo, Organizaciones
-Comunitarias, Areas Verdes, Comercio Minorista y
-Servicios Profesionales en todas sus escalas;
-Equipamientos Deportivos, de Seguridad, Servicios
-públicos y Servicios Artesanales de escala vecinal.
-a.2 La vivienda que es un uso permitido, sólo se
-aceptará en 2º piso y superiores. En primer piso se
-privilegiará el uso de los equipamientos permitidos
-o en su defecto, corredores abiertos - cubiertos.
+Vivienda, Equipamientos de Salud, Educación, Culto, Cultura, Esparcimiento, Turismo, Organizaciones Comunitarias, Areas Verdes, Comercio Minorista y Servicios Profesionales en todas sus escalas; Equipamientos Deportivos, de Seguridad, Servicios públicos y Servicios Artesanales de escala vecinal.
+a.2 La vivienda que es un uso permitido, sólo se aceptará en 2º piso y superiores. En primer piso se privilegiará el uso de los equipamientos permitidos o en su defecto, corredores abiertos - cubiertos.
 a.3 Usos prohibidos:
-Todos aquellos no mencionados en el acápite
-anterior.
-b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
+Todos aquellos no mencionados en el acápite anterior. b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima : 350 m2 con
 frente mínimo
 de 12 m.
 b.2 Coeficiente de constructibilidad : 1,5.
 b.3 Coeficiente de ocupación de suelo: 0,5.
-b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
-Aislado. Sobre los 7 m. de altura de edificación el
-distanciamiento mínimo de los medianeros será de
-5 m. La altura máxima de la edificación aislada
-será determinada por las rasantes establecidas en
-la Ordenanza General de Urbanismo y Construcciones,
-aplicadas sobre el terreno natural.
+b.4 Sistema de Agrupamiento, Alturas y Distanciamiento: Aislado. Sobre los 7 m. de altura de edificación el distanciamiento mínimo de los medianeros será de 5 m. La altura máxima de la edificación aislada será determinada por las rasantes establecidas en la Ordenanza General de Urbanismo y Construcciones, aplicadas sobre el terreno natural.
 b.5 Estacionamientos:
-Regirá lo dispuesto en los Artículos 37 y 38 de la
-Ordenanza del Plan Regulador de Los Andes.
+Regirá lo dispuesto en los Artículos 37 y 38 de la Ordenanza del Plan Regulador de Los Andes.
 b.6 Densidad Máxima:
 350 hab./há
 b.7 Antejardín:
@@ -892,74 +728,24 @@ frente Mínimo
 de 12 m.
 b.2 Coeficiente de constructibilidad : 1,0
 b.3 Coeficiente de Ocupación de suelo : 0,5.
-b.4 Sistema de Agrupamiento, Alturas y
-Distanciamiento:
-Aislado. Sobre los 7 m. de altura de Edificación el
-distanciamiento mínimo de los medianeros será de 5
-m. La altura máxima de la edificación aislada será
-determinada por las rasantes establecidas en la
-Ordenanza General de Urbanismo y Construcciones,
-aplicadas sobre el terreno natural.
+b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
+Aislado. Sobre los 7 m. de altura de Edificación el distanciamiento mínimo de los medianeros será de 5 m. La altura máxima de la edificación aislada será determinada por las rasantes establecidas en la Ordenanza General de Urbanismo y Construcciones, aplicadas sobre el terreno natural.
 b.5 Estacionamientos:
-Regirá lo dispuesto en los Artículos 37 y 38 de
-la Ordenanza.
+Regirá lo dispuesto en los Artículos 37 y 38 de la Ordenanza.
 b.6 Densidad Máxima:
 300 hab./há.
 ZONA H3
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
-Vivienda, Equipamientos de Salud, Educación, Culto,
-Cultura, Organizaciones Comunitarias, Areas Verdes,
-Comercio Minorista y Servicios Profesionales en
-todas sus escalas; Equipamientos Deportivos,
-Equipamientos de Seguridad y de Servicios públicos
-de escalas Comunal y Vecinal; Equipamiento de
-Servicios Artesanales de escala Vecinal; Vialidad.
+Vivienda, Equipamientos de Salud, Educación, Culto, Cultura, Organizaciones Comunitarias, Areas Verdes, Comercio Minorista y Servicios Profesionales en todas sus escalas; Equipamientos Deportivos, Equipamientos de Seguridad y de Servicios públicos de escalas Comunal y Vecinal; Equipamiento de Servicios Artesanales de escala Vecinal; Vialidad.
 a.2 Usos restringidos:
-Equipamiento Deportivo de escala Regional: se
-autoriza sólo si el predio y/o las edificaciones
-enfrentan vías de a lo menos 20 m. de ancho.
-Equipamiento de Esparcimiento y Turismo en todas
-sus escalas: se autoriza sólo aquellos que no estén
-expresamente prohibidos y siempre que se localicen
-tanto a calles de 20 m ancho mínimo y en predios
-de tamaño superior a 250 m2. Además, deben cumplir
-las condiciones del Artículo 32 de la presente
-Ordenanza.
-Equipamiento de Servicios Artesanales de escala
-Comunal: sólo se autoriza si las edificaciones y
-los predios en que se desempeña enfrentan vías de
-a lo menos 15 m. de ancho.
-Almacenamiento e Industria inofensiva: se autorizan
-en edificaciones aisladas distanciadas 5 m. a
-medianeros, con antejardines de 10 m. de
-profundidad y que enfrenten calles de a lo menos
-15 m. de ancho.
-Bombas de bencina y establecimientos de servicio
-automotriz: se autorizan sólo si enfrentan calles
-de ancho igual o superior a 20 m.
-Terminales de transporte público urbano: se
-autorizan sólo en predios de tamaño superior a 800
-m2 y siempre que cumplan con la normativa
-establecida específicamente para esta actividad en
-el Capítulo 13 de la Ordenanza General de Urbanismo
-y Construcciones.
-Terminales de transporte público interurbano: sólo
-podrán localizarse en terrenos de tamaño superior a
-5.000 m2, dejando una franja arborizada de 3 m de
-ancho a lo largo de los medianeros, mientras que
-el frente debe conservar la línea de edificación
-establecida para la zona. Estos terminales deben
-cumplir con las normas establecidas en el Artículo
-34 de la presente Ordenanza, en el Capítulo 13 de
-la Ordenanza General de Urbanismo y Construcciones
-y toda la normativa ambiental aplicable.
+Equipamiento Deportivo de escala Regional: se autoriza sólo si el predio y/o las edificaciones enfrentan vías de a lo menos 20 m. de ancho. Equipamiento de Esparcimiento y Turismo en todas sus escalas: se autoriza sólo aquellos que no estén expresamente prohibidos y siempre que se localicen tanto a calles de 20 m ancho mínimo y en predios de tamaño superior a 250 m2. Además, deben cumplir las condiciones del Artículo 32 de la presente Ordenanza.
+Equipamiento de Servicios Artesanales de escala Comunal: sólo se autoriza si las edificaciones y los predios en que se desempeña enfrentan vías de a lo menos 15 m. de ancho.
+Almacenamiento e Industria inofensiva: se autorizan en edificaciones aisladas distanciadas 5 m. a medianeros, con antejardines de 10 m. de profundidad y que enfrenten calles de a lo menos 15 m. de ancho.
+Bombas de bencina y establecimientos de servicio automotriz: se autorizan sólo si enfrentan calles de ancho igual o superior a 20 m. Terminales de transporte público urbano: se autorizan sólo en predios de tamaño superior a 800 m2 y siempre que cumplan con la normativa establecida específicamente para esta actividad en el Capítulo 13 de la Ordenanza General de Urbanismo y Construcciones.
+Terminales de transporte público interurbano: sólo podrán localizarse en terrenos de tamaño superior a 5.000 m2, dejando una franja arborizada de 3 m de ancho a lo largo de los medianeros, mientras que el frente debe conservar la línea de edificación establecida para la zona. Estos terminales deben cumplir con las normas establecidas en el Artículo 34 de la presente Ordenanza, en el Capítulo 13 de la Ordenanza General de Urbanismo y Construcciones y toda la normativa ambiental aplicable.
 a.3 Usos prohibidos:
-Discotecas, Cabaret, Quintas de Recreo, Moteles;
-uso exclusivo de estacionamientos a ras de piso,
-parqueaderos de camiones y todos los no indicados
-precedentemente, y los restringidos que no cumplen
-con las disposiciones señaladas.
+Discotecas, Cabaret, Quintas de Recreo, Moteles; uso exclusivo de estacionamientos a ras de piso, parqueaderos de camiones y todos los no indicados precedentemente, y los restringidos que no cumplen con las disposiciones señaladas.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima : 160 m2 con
 frente mínimo
@@ -972,83 +758,34 @@ m2 en cuyo caso
 será de 2,1.
 b.3 Coeficiente de ocupación de suelo: 0,7.
 b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
-Continuo y/o pareado en la línea oficial de
-edificación con una altura de 7 m. El cuerpo
-continuo y/o el pareado tendrán una profundidad
-máxima equivalente al 50% del medianero lateral y
-un mínimo de 4 m.
-Sobre la altura máxima de la edificación continua
-y/o pareada sólo se permitirá la edificación
-aislada, cuyas alturas máximas y distanciamiento
-se regularán por las rasantes establecidas en la
-Ordenanza General de Urbanismo y Construcciones,
-aplicadas sobre la altura máxima de edificación.
-Se permitirá edificación aislada sobre el nivel
-del terreno definitivo, en cuyo caso las rasantes
-que determinan la altura máxima se aplicarán
-conforme a la Ordenanza General de Urbanismo y
-Construcciones sobre el nivel de suelo natural.
+Continuo y/o pareado en la línea oficial de edificación con una altura de 7 m. El cuerpo continuo y/o el pareado tendrán una profundidad máxima equivalente al 50% del medianero lateral y un mínimo de 4 m.
+Sobre la altura máxima de la edificación continua y/o pareada sólo se permitirá la edificación aislada, cuyas alturas máximas y distanciamiento se regularán por las rasantes establecidas en la Ordenanza General de Urbanismo y Construcciones, aplicadas sobre la altura máxima de edificación. Se permitirá edificación aislada sobre el nivel del terreno definitivo, en cuyo caso las rasantes que determinan la altura máxima se aplicarán conforme a la Ordenanza General de Urbanismo y Construcciones sobre el nivel de suelo natural.
 b.5 Estacionamientos:
-Regirá lo dispuesto en los Artículos 37 y 38 de la
-presente Ordenanza.
+Regirá lo dispuesto en los Artículos 37 y 38 de la presente Ordenanza.
 b.6 Densidad Máxima:
 830 hab./há.
 ZONA H-4.
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
-Vivienda, Equipamientos de Salud, Educación,
-Seguridad, Culto, Cultura, Organizaciones
-Comunitarias, Areas Verdes, Comercio Minorista
-y Servicios Profesionales en todas sus escalas;
-Equipamientos de Seguridad, Deportivos y de
-Servicios públicos de escalas Comunal y Vecinal.
-Equipamiento de Servicios Artesanales de escala
-Vecinal. Vialidad.
+Vivienda, Equipamientos de Salud, Educación, Seguridad, Culto, Cultura, Organizaciones Comunitarias, Areas Verdes, Comercio Minorista y Servicios Profesionales en todas sus escalas; Equipamientos de Seguridad, Deportivos y de Servicios públicos de escalas Comunal y Vecinal. Equipamiento de Servicios Artesanales de escala Vecinal. Vialidad.
 a.2 Usos restringidos:
-Equipamiento Deportivo de escala Regional se
-autoriza sólo si el predio y/o las edificaciones
-enfrentan vías de a lo menos 20 m. de ancho.
-Equipamiento de Esparcimiento y Turismo en todas
-sus escalas; se autoriza sólo aquellos que no estén
-expresamente prohibidos y siempre que se localicen
-tanto a calles de 20 m ancho mínimo y en predios de
-tamaño superior a 250 m2. Además, deben cumplir las
-condiciones del Artículo 32 de la presente
-Ordenanza.
-Equipamiento de Servicios Artesanales de escala
-comunal. Sólo se autorizan si las edificaciones y
-los predios en que se desempeñan enfrentan vías de
-a lo menos 15 m. de ancho.
+Equipamiento Deportivo de escala Regional se autoriza sólo si el predio y/o las edificaciones enfrentan vías de a lo menos 20 m. de ancho.
+Equipamiento de Esparcimiento y Turismo en todas sus escalas; se autoriza sólo aquellos que no estén expresamente prohibidos y siempre que se localicen tanto a calles de 20 m ancho mínimo y en predios de tamaño superior a 250 m2. Además, deben cumplir las condiciones del Artículo 32 de la presente Ordenanza.
+Equipamiento de Servicios Artesanales de escala comunal. Sólo se autorizan si las edificaciones y los predios en que se desempeñan enfrentan vías de a lo menos 15 m. de ancho.
 a.3 Usos prohibidos:
-Discotecas, Cabaret, Quintas de Recreo, Moteles;
-uso exclusivo de estacionamientos a ras de piso,
-parqueaderos de camiones y todos los no indicados
-precedentemente, y los restringidos que no cumplen
-con las disposiciones señaladas.
+Discotecas, Cabaret, Quintas de Recreo, Moteles; uso exclusivo de estacionamientos a ras de piso, parqueaderos de camiones y todos los no indicados precedentemente, y los restringidos que no cumplen con las disposiciones señaladas.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima : 300 m2 con
 frente mínimo de
 12 m.
 b.2 Coeficiente de constructibilidad : 1,2.
 b.3 Coeficiente de ocupación de suelo: 0,4.
-b.4 Sistema de Agrupamiento, Alturas y Distanciamiento,
-aislada y pareada:
-La edificación pareada debe construirse en la línea
-oficial de edificación con una altura máxima de 7
-m. El cuerpo pareado tendrá una profundidad máxima
-equivalente al 50% del medianero lateral y un
-mínimo de 4 m.
-Se permitirá edificación aislada sobre el nivel
-de suelo natural, cuyas alturas máximas y
-distanciamiento se regularán por las rasantes
-establecidas en la Ordenanza General de Urbanismo
-y Construcciones, aplicadas sobre el nivel de suelo
-natural.
+b.4 Sistema de Agrupamiento, Alturas y Distanciamiento, aislada y pareada:
+La edificación pareada debe construirse en la línea oficial de edificación con una altura máxima de 7 m. El cuerpo pareado tendrá una profundidad máxima equivalente al 50% del medianero lateral y un mínimo de 4 m.
+Se permitirá edificación aislada sobre el nivel de suelo natural, cuyas alturas máximas y distanciamiento se regularán por las rasantes establecidas en la Ordenanza General de Urbanismo y Construcciones, aplicadas sobre el nivel de suelo natural.
 b.5 Estacionamientos:
-Regirá lo dispuesto en los Artículos 37 y 38 de
-la presente Ordenanza.
-b.6 Densidad Máxima:
-830 hab./há.
+Regirá lo dispuesto en los Artículos 37 y 38 de la presente Ordenanza.
+b.6 Densidad Máxima: 830 hab./há.
 ZONA H-5
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
@@ -1069,40 +806,21 @@ de 15 m.
 b.2 Coeficiente de constructibilidad : 1,0.
 b.3 Coeficiente de ocupación de suelo: 0,5.
 b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
-Se permitirá edificación aislada y/o pareada sobre
-el nivel de suelo natural, cuyas alturas máximas
-serán de 7 m. y su distanciamiento mínimo a
-medianeros será de 5 m. Con porcentaje máximo de
-adosamiento del 40%.
+Se permitirá edificación aislada y/o pareada sobre el nivel de suelo natural, cuyas alturas máximas serán de 7 m. y su distanciamiento mínimo a medianeros será de 5 m. Con porcentaje máximo de adosamiento del 40%.
 Antejardines: 5 m.
 b.5 Estacionamientos:
-Regirá lo dispuesto en los Artículos 37 y 38 de
-la presente Ordenanza.
-b.6 Densidad Máxima:
-200 hab./há.
+Regirá lo dispuesto en los Artículos 37 y 38 de la presente Ordenanza. b.6 Densidad Máxima: 200 hab./há.
 ZONA H-6
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
 Vivienda, Areas Verdes, Comercio Minorista y
 Servicios Artesanales de escala Vecinal. Vialidad.
 a.2 Usos restringidos:
-Equipamiento Deportivo en todas sus escalas: se
-autoriza sólo si el predio y/o las edificaciones
-enfrentan vías de a lo menos 30 m. de ancho.
-Equipamiento de Esparcimiento y Turismo en todas
-sus escalas: se autoriza sólo en horarios diurnos
-y en los predios que enfrenten vías de a lo menos
-30 m. de ancho. Deben cumplir, además, todas las
-condiciones establecidas en el Artículo 32 de la
-presente Ordenanza.
-Establecimientos de Venta Minorista de Combustibles
-y Centros de Servicio Automotriz: se autorizan sólo
-en edificaciones aisladas y que enfrenten calles de
-a lo menos 20 m. de ancho.
+Equipamiento Deportivo en todas sus escalas: se autoriza sólo si el predio y/o las edificaciones enfrentan vías de a lo menos 30 m. de ancho.
+Equipamiento de Esparcimiento y Turismo en todas sus escalas: se autoriza sólo en horarios diurnos y en los predios que enfrenten vías de a lo menos 30 m. de ancho. Deben cumplir, además, todas las condiciones establecidas en el Artículo 32 de la presente Ordenanza.
+Establecimientos de Venta Minorista de Combustibles y Centros de Servicio Automotriz: se autorizan sólo en edificaciones aisladas y que enfrenten calles de a lo menos 20 m. de ancho.
 a.3 Usos prohibidos:
-Todos los no indicados precedentemente y los
-restringidos que no cumplen con las disposiciones
-señaladas.
+Todos los no indicados precedentemente y los restringidos que no cumplen con las disposiciones señaladas.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima : 2.500 m2 con
 frente mínimo
@@ -1110,13 +828,9 @@ de 30 m.
 b.2 Coeficiente de constructibilidad : 0,3.
 b.3 Coeficiente de ocupación de suelo: 0,15
 b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
-Se permitirá edificación aislada sobre el nivel de
-suelo natural, cuyas alturas máximas serán de 10,5
-m. y su distanciamiento mínimo a medianeros será de
-5 m. Además se exigirá antejardines de 10 m.
+Se permitirá edificación aislada sobre el nivel de suelo natural, cuyas alturas máximas serán de 10,5 m. y su distanciamiento mínimo a medianeros será de 5 m. Además se exigirá antejardines de 10 m.
 b.5 Estacionamientos:
-Regirá lo dispuesto en los Artículos 37 y 38 de
-la presente Ordenanza.
+Regirá lo dispuesto en los Artículos 37 y 38 de la presente Ordenanza.
 b.6 Densidad Máxima:
 20 hab./há.
 ZONA I-1
@@ -1187,17 +901,10 @@ General de Urbanismo y Construcciones, para todas
 las edificaciones emplazadas en el perímetro.
 ZONA E-3
 a) Uso de suelo permitido:
-Equipamiento Institucional de las Fuerzas Armadas,
-Recreacional, Deportivo, Areas verdes y Vialidad.
-b) Condiciones de edificación:
-Tratándose de construcciones calificadas como
-Equipamiento Institucional de las Fuerzas Armadas,
-regirán las normas de dichas instituciones, además
-de las disposiciones de la Ley General de
-Construcciones.
+Equipamiento Institucional de las Fuerzas Armadas, Recreacional, Deportivo, Areas verdes y Vialidad.
+b) Condiciones de edificación: Tratándose de construcciones calificadas como Equipamiento Institucional de las Fuerzas Armadas, regirán las normas de dichas instituciones, además de las disposiciones de la Ley General de Construcciones.
 ZONA E-4
-Equipamiento Cultural y Culto. Convento del Espíritu
-Santo.
+Equipamiento Cultural y Culto. Convento del Espíritu Santo.
 Esta zona corresponde a la ubicación del Predio de propiedad del Obispado de San Felipe donde se emplaza actualmente el Antiguo Convento del Espíritu Santo o Ex-Convento de las Carmelitas Descalzas, limitando al Norte con calle Esmeralda y con Rol 166-32; al Sur con Prolongación Calle O'Higgins; Oriente con Avda. Santa Teresa de Los Andes y Rol 166-32; Poniente con actual cauce del Canal Rinconada, que corre de norte a sur.
 a) Uso de suelo permitido:
 Equipamiento de Culto, Educación, Cultura,
@@ -1216,12 +923,12 @@ calle Esmeralda.
 h) Rasante: de 70º medida de los deslindes de cada uno
 de los predios.
 ZONA E-5
-Preservación del medio ambiente natural.
-Son aquellas zonas cuya destrucción importa una pérdida irreparable, tanto para el equilibrio natural y la calidad del medio ambiente como para el patrimonio cultural. Los únicos usos de suelo permitidos en ellas serán aquellos que no produzcan menoscabo a sus valores y que, además, contribuyan a la protección y preservación de los mismos.
+Preservación del medio ambiente natural. Son aquellas zonas cuya destrucción importa una pérdida irreparable, tanto para el equilibrio natural y la calidad del medio ambiente como para el patrimonio cultural. Los únicos usos de suelo permitidos en ellas serán aquellos que no produzcan menoscabo a sus valores y que, además, contribuyan a la protección y preservación de los mismos.
 ZONA E-6
 Conservación histórica.
 Corresponde a áreas especiales que contemplan inmuebles y zonas de conservación histórica, las cuales por sus características es necesario mantener. Estos inmuebles están sujetos a las condiciones fijadas en el Artículo 17 de la presente Ordenanza.
-ZONA E-8 PARQUES URBANOS
+ZONA E-8
+PARQUES URBANOS
 a) Uso de suelo permitido:
 Equipamiento Recreacional, Cultural, Areas Verdes
 y Vialidad.
@@ -1265,7 +972,14 @@ Regulador, considerando el Recinto Aduana con
 carácter Industrial o de impacto similar y los
 recintos específicos, según su nominación.
 ZONA E-10
-Esta zona está destinada al establecimiento de una feria de venta mayorista de productos agropecuarios transportados hasta el lugar por camiones y camionetas. En esta superficie se permitirá la instalación de lugares de estacionamiento de camiones, de las instalaciones sanitarias correspondientes y de las instalaciones que permitan un buen desarrollo de la actividad.
+Esta zona está destinada al establecimiento de una feria
+de venta mayorista de productos agropecuarios
+transportados hasta el lugar por camiones y camionetas.
+En esta superficie se permitirá la instalación de
+lugares de estacionamiento de camiones, de las
+instalaciones sanitarias correspondientes y de las
+instalaciones que permitan un buen desarrollo de la
+actividad.
 a) Uso de suelo permitido:
 Estacionamiento de Camiones, Acopio y Bodegaje de
 mercaderías, Comercio Mayorista, Areas Verdes.
@@ -1284,7 +998,9 @@ Se atenderá a lo dispuesto en el presente Plan
 Regulador, considerando el recinto con carácter
 Industrial o de impacto similar al industrial.
 ZONA R-1
-Protección de cauces naturales del río Aconcagua: Estas zonas están constituidas por los terrenos colindantes con el cauce del río Aconcagua, cuya delimitación se encuentra sujeta a las normas previstas en el D.S. Nº 609, de 1978 (D.O. 24.01.79) del Ex-Ministerio de Tierras y Colonización, actual Ministerio de Bienes Nacionales, y el Código de Aguas. El Plan Regulador protege el cauce desde el Oriente hasta la Bocatoma del Canal Rinconada por una franja de protección determinada por la cota de referencia y desde el Canal San Miguel hasta el borde del río Aconcagua.
+Protección de cauces naturales del río Aconcagua:
+Estas zonas están constituidas por los terrenos colindantes con el cauce del río Aconcagua, cuya delimitación se encuentra sujeta a las normas previstas en el D.S. Nº 609, de 1978 (D.O. 24.01.79) del Ex-Ministerio de Tierras y Colonización, actual Ministerio de Bienes Nacionales, y el Código de Aguas.
+El Plan Regulador protege el cauce desde el Oriente hasta la Bocatoma del Canal Rinconada por una franja de protección determinada por la cota de referencia y desde el Canal San Miguel hasta el borde del río Aconcagua.
 a) Usos permitidos:
 Areas verdes y Equipamiento Recreacional Abiertos.
 b) Usos prohibidos:
@@ -1857,127 +1573,51 @@ Artículo 47.- El área urbana de Río Blanco, graficada en el Plano PRLA-03 se 
 ZONA H-4
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
-Vivienda, Equipamientos de Salud, Educación, Culto,
-Cultura, Organizaciones Comunitarias, Areas Verdes,
-Comercio Minorista y Servicios Profesionales en
-todas sus escalas; Equipamientos Deportivos,
-Equipamientos de Seguridad y de Servicios Públicos
-de escalas Comunal y Vecinal; Equipamiento de
-Servicios Artesanales de escala Vecinal; Vialidad.
+Vivienda, Equipamientos de Salud, Educación, Culto, Cultura, Organizaciones Comunitarias, Areas Verdes, Comercio Minorista y Servicios Profesionales en todas sus escalas; Equipamientos Deportivos, Equipamientos de Seguridad y de Servicios Públicos de escalas Comunal y Vecinal; Equipamiento de Servicios Artesanales de escala Vecinal; Vialidad.
 a.2 Usos restringidos:
-Equipamiento Deportivo de escala Regional: se
-autoriza sólo si el predio y/o las edificaciones
-enfrentan vías de a lo menos 20 m. de ancho.
-Equipamiento de Servicios Artesanales de escala
-Comunal: sólo se autoriza si las edificaciones y
-los predios en que se desempeña enfrentan vías de
-a lo menos 15 m. de ancho.
-Almacenamiento e Industria inofensiva: se autorizan
-en edificaciones aisladas distanciadas 5 m. a
-medianeros, con antejardines de 10 m. de
-profundidad y que enfrenten calles de a lo menos
-15 m. de ancho.
+Equipamiento Deportivo de escala Regional: se autoriza sólo si el predio y/o las edificaciones enfrentan vías de a lo menos 20 m. de ancho. Equipamiento de Servicios Artesanales de escala Comunal: sólo se autoriza si las edificaciones y los predios en que se desempeña enfrentan vías de a lo menos 15 m. de ancho.
+Almacenamiento e Industria inofensiva: se autorizan en edificaciones aisladas distanciadas 5 m. a medianeros, con antejardines de 10 m. de profundidad y que enfrenten calles de a lo menos 15 m. de ancho.
 a.3 Usos prohibidos:
-Todos los no indicados precedentemente, y los
-restringidos que no cumplen con las disposiciones
-señaladas.
-b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
-b.1 Superficie predial mínima: 160 m2 con frente mínimo
+Todos los no indicados precedentemente, y los restringidos que no cumplen con las disposiciones señaladas.
+b. CONDICIONES DE SUBDIVISION Y EDIFICACION: b.1 Superficie predial mínima: 160 m2 con frente mínimo
 de 8 m.
 b.2 Coeficiente de constructibilidad: 1,5.
 b.3 Coeficiente de ocupación de suelo: 0,5.
-b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
-Continuo y/o pareado en la línea oficial de
-edificación con una altura de 7 m. El cuerpo
-continuo y/o el pareado tendrán una profundidad
-máxima equivalente al 50% del medianero lateral y
-un mínimo de 4 m.
-Sobre la altura máxima de la edificación continua
-y/o pareada sólo se permitirá la edificación
-aislada, cuyas alturas máximas y distanciamiento se
-regularán por las rasantes establecidas en la
-Ordenanza General de Urbanismo y Construcciones,
-aplicadas sobre la altura máxima de edificación.
-Se permitirá edificación aislada sobre el nivel del
-terreno definitivo, en cuyo caso las rasantes que
-determinan la altura máxima se aplicarán conforme
-a la Ordenanza General de Urbanismo y
-Construcciones sobre el nivel de suelo natural.
+b.4 Sistema de Agrupamiento, Alturas y Distanciamiento: Continuo y/o pareado en la línea oficial de edificación con una altura de 7 m. El cuerpo continuo y/o el pareado tendrán una profundidad máxima equivalente al 50% del medianero lateral y un mínimo de 4 m.
+Sobre la altura máxima de la edificación continua y/o pareada sólo se permitirá la edificación aislada, cuyas alturas máximas y distanciamiento se regularán por las rasantes establecidas en la Ordenanza General de Urbanismo y Construcciones, aplicadas sobre la altura máxima de edificación.
+Se permitirá edificación aislada sobre el nivel del terreno definitivo, en cuyo caso las rasantes que determinan la altura máxima se aplicarán conforme a la Ordenanza General de Urbanismo y Construcciones sobre el nivel de suelo natural.
 b.5 Estacionamientos:
-Regirá lo dispuesto en los Artículos 37 y 38 de
-la presente Ordenanza.
+Regirá lo dispuesto en los Artículos 37 y 38 de la presente Ordenanza.
 b.6 Densidad Máxima:
 830 hab./há.
 ZONA H-5
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
-Vivienda, Equipamientos de Salud, Educación,
-Seguridad, Culto, Cultura, Organizaciones
-Comunitarias, Areas Verdes, Comercio Minorista y
-Servicios Profesionales en todas sus escalas;
-Equipamientos de Seguridad, Deportivos y de
-Servicios públicos de escalas Comunal y Vecinal.
-Equipamiento de Servicios Artesanales de escala
-Vecinal. Vialidad.
+Vivienda, Equipamientos de Salud, Educación, Seguridad, Culto, Cultura, Organizaciones Comunitarias, Areas Verdes, Comercio Minorista y Servicios Profesionales en todas sus escalas; Equipamientos de Seguridad, Deportivos y de Servicios públicos de escalas Comunal y Vecinal. Equipamiento de Servicios Artesanales de escala Vecinal. Vialidad.
 a.2 Usos restringidos:
-Equipamiento Deportivo de escala Regional se
-autoriza sólo si el predio y/o las edificaciones
-enfrentan vías de a lo menos 20 m. de ancho.
-Equipamiento de Esparcimiento y Turismo en todas
-sus escalas: se autoriza sólo en horarios diurnos y
-Equipamiento de Servicios Artesanales de escala
-Comunal sólo se autorizan si las edificaciones y
-los predios en que se desempeñan enfrentan vías de
-a lo menos 15 m. de ancho.
+Equipamiento Deportivo de escala Regional se autoriza sólo si el predio y/o las edificaciones enfrentan vías de a lo menos 20 m. de ancho.
+Equipamiento de Esparcimiento y Turismo en todas sus escalas: se autoriza sólo en horarios diurnos y Equipamiento de Servicios Artesanales de escala Comunal sólo se autorizan si las edificaciones y los predios en que se desempeñan enfrentan vías de a lo menos 15 m. de ancho.
 a.3 Usos prohibidos:
-Todos los no indicados precedentemente y los
-restringidos que no cumplen con las disposiciones
-señaladas.
+Todos los no indicados precedentemente y los restringidos que no cumplen con las disposiciones señaladas.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
-b.1 Superficie predial mínima: 300 m2 con frente mínimo
-de 12 m.
+b.1 Superficie predial mínima: 300 m2 con frente mínimo de 12 m.
 b.2 Coeficiente de constructibilidad: 1,5.
 b.3 Coeficiente de ocupación de suelo: 0,5.
 b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
-Continuo y/o pareado en la línea oficial de
-edificación con una altura de 7 m. El cuerpo
-continuo y/o el pareado tendrán una profundidad
-máxima equivalente al 50% del medianero lateral
-y un mínimo de 4 m.
-Sobre la altura máxima de la edificación continua
-y/o pareada sólo se permitirá la edificación
-aislada, cuyas alturas máximas y distanciamiento se
-regularán por las rasantes establecidas en la
-Ordenanza General de Urbanismo y Construcciones,
-aplicadas sobre la altura máxima de edificación.
-Se permitirá edificación aislada sobre el nivel del
-terreno definitivo, en cuyo caso las rasantes que
-determinan la altura máxima se aplicarán conforme a
-la Ordenanza General de Urbanismo y Construcciones
-sobre el nivel de suelo natural.
+Continuo y/o pareado en la línea oficial de edificación con una altura de 7 m. El cuerpo continuo y/o el pareado tendrán una profundidad máxima equivalente al 50% del medianero lateral y un mínimo de 4 m.
+Sobre la altura máxima de la edificación continua y/o pareada sólo se permitirá la edificación aislada, cuyas alturas máximas y distanciamiento se regularán por las rasantes establecidas en la Ordenanza General de Urbanismo y Construcciones, aplicadas sobre la altura máxima de edificación.
+Se permitirá edificación aislada sobre el nivel del terreno definitivo, en cuyo caso las rasantes que determinan la altura máxima se aplicarán conforme a la Ordenanza General de Urbanismo y Construcciones sobre el nivel de suelo natural.
 b.5 Estacionamientos:
-Regirá lo dispuesto en los Artículos 37 y 38 de la
-presente Ordenanza.
+Regirá lo dispuesto en los Artículos 37 y 38 de la presente Ordenanza.
 b.6 Densidad Máxima:
 830 hab./há.
 ZONA H-6
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
-Vivienda, Esparcimiento, Turismo y Areas Verdes en
-todas su escalas y Vialidad.
+Vivienda, Esparcimiento, Turismo y Areas Verdes en todas su escalas y Vialidad.
 a.2 Usos restringidos:
-Equipamiento Deportivo de escala Regional: se
-autoriza sólo si el predio y/o las edificaciones
-enfrentan vías de a lo menos 20 m. de ancho.
-Equipamiento de Esparcimiento y Turismo en todas
-sus escalas: se autorizan sólo aquellos no
-expresamente prohibidos y si cumplen las
-condiciones fijadas en el Artículo 32 de la
-presente Ordenanza.
-Equipamiento de Servicios Artesanales de escala
-Comunal sólo se autorizan si las edificaciones y
-los predios en que se desempeñan enfrentan vías de
-a lo menos 15 m. de ancho.
+Equipamiento Deportivo de escala Regional: se autoriza sólo si el predio y/o las edificaciones enfrentan vías de a lo menos 20 m. de ancho. Equipamiento de Esparcimiento y Turismo en todas sus escalas: se autorizan sólo aquellos no expresamente prohibidos y si cumplen las condiciones fijadas en el Artículo 32 de la presente Ordenanza.
+Equipamiento de Servicios Artesanales de escala Comunal sólo se autorizan si las edificaciones y los predios en que se desempeñan enfrentan vías de a lo menos 15 m. de ancho.
 a.3 Usos prohibidos:
 Todos los no indicados precedentemente.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
@@ -1986,32 +1626,21 @@ de 20 m.
 b.2 Coeficiente de constructibilidad: 0,4.
 b.3 Coeficiente de ocupación de suelo: 0,2.
 b.4 Sistema de Agrupamiento, Alturas y Distanciamiento:
-Sé permitirá edificación aislada y/o pareada sobre
-el nivel de suelo natural, cuyas alturas máximas
-serán de 10,5 m. y su distanciamiento mínimo a
-medianeros será de 5 m. Antejardines: 7m.
+Sé permitirá edificación aislada y/o pareada sobre el nivel de suelo natural, cuyas alturas máximas serán de 10,5 m. y su distanciamiento mínimo a medianeros será de 5 m. Antejardines: 7m.
 b.5 Estacionamientos:
-Regirá lo dispuesto en los Artículos 37 y 38 de
-la presente Ordenanza.
+Regirá lo dispuesto en los Artículos 37 y 38 de la presente Ordenanza.
 b.6 Densidad Máxima:
 50 hab./há.
 ZONA E-3
 a) Uso de suelo permitido:
-Equipamiento Institucional de las Fuerzas Armas,
-Recreacional, Deportivo, Areas Verdes y Vialidad.
+Equipamiento Institucional de las Fuerzas Armas, Recreacional, Deportivo, Areas Verdes y Vialidad.
 b) Condiciones de edificación :
-Tratándose de construcciones calificadas como
-Equipamiento Institucional de las Fuerzas Armadas,
-regirán las normas de dichas instituciones además
-de las disposiciones de la Ley General de Urbanismo
-y Construcciones
+Tratándose de construcciones calificadas como Equipamiento Institucional de las Fuerzas Armadas, regirán las normas de dichas instituciones además de las disposiciones de la Ley General de Urbanismo y Construcciones
 ZONA E-8
 a.- Uso de suelo permitido :
-Equipamiento Recreacional, Deportivo,Cultural,
-Areas Verdes y Vialidad.
+Equipamiento Recreacional, Deportivo,Cultural, Areas Verdes y Vialidad.
 b.- Uso de suelo prohibido :
-Todos los no indicados precedentemente, además
-de botaderos de basura y escombros.
+Todos los no indicados precedentemente, además de botaderos de basura y escombros.
 ZONA R-3
 Protección de Trazados Ferroviarios.
 Son las zonas que comprenden las franjas de terrenos situados a ambos lados de los trazados ferroviarios, destinados a proteger el normal funcionamiento de las vías, impedir obstáculos que los interfieran y evitar riesgos a las personas, de conformidad con lo establecido en los Artículos 31 y siguientes D.S. Nº1.157 de 1931 del Ministerio de Fomento, publicado en el Diario Oficial del 16 de Septiembre de 1931 (Ley General de Ferrocarriles).
@@ -2019,7 +1648,8 @@ ZONA R-5
 Protección de sub-estaciones eléctricas y trazados de líneas de alta tensión.
 Son las zonas que comprenden los terrenos ocupados por las plantas y sus instalaciones anexas, como asimismo, las franjas de terrenos destinados a proteger los tendidos de las redes eléctricas de alta tensión, en orden de asegurar su funcionamiento, impedir obstáculos que los interfieran y evitar riesgos a las personas, de acuerdo a los previsto en la Norma SEG 5 E. n.71 de la Superintendencia de Electricidad y Combustibles y de Gas (Reglamento de Instalaciones eléctricas de Corrientes Fuertes) y en el Manual ML-A 3.1, de 1977, de ENDESA que fija las distancias mínimas y Faja de Seguridad y Servidumbre en líneas de transmisión.
 ZONA R-6
-Zona de Avalanchas y Rodados Son las zonas donde habitualmente caen en épocas de invierno y primavera, importantes rodados, como el de la Muela del Diablo y otros de la ladera norte. Asimismo existen avalanchas que se desprenden de la ladera sur donde se fija una zona de restricción absoluta de cualquier tipo de construcción, incluyendo las construcciones provisorias.
+Zona de Avalanchas y Rodados
+Son las zonas donde habitualmente caen en épocas de invierno y primavera, importantes rodados, como el de la Muela del Diablo y otros de la ladera norte. Asimismo existen avalanchas que se desprenden de la ladera sur donde se fija una zona de restricción absoluta de cualquier tipo de construcción, incluyendo las construcciones provisorias.
 ZONA R-1
 Protección de Río Blanco, Juncal, acueductos y canales de regadío.
 Son las zonas que corresponden a las franjas de terrenos que colindan con los ríos, acueductos y canales de regadío y que constituyen servidumbres de los mismos. La utilización y delimitación de estos terrenos se encuentran sujetos a lo dispuesto en el D.F.L. Nº 1.122, de 1981, del Ministerio de Justicia, publicado en el Diario Oficial del 29 de octubre de 1981 (Código de Aguas).
