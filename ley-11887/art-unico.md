@@ -1,0 +1,1 @@
+"Artículo único.- Rehabilítase en su nacionalidad chilena a don Enrique Ortúzar Garrido, quien perdió su nacionalidad cuando, prestando servicios como soldado en el Ejército de los Estados Unidos de Norteamérica, adquirió la calidad de nacional de ese país."
