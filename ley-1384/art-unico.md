@@ -1,0 +1,1 @@
+ARTICULO UNICO. Cóncédese un suplemento de cuatrocientos cincuenta mil pesos al ítem 5 de la partida 24 del presupuesto del Ministerio de Industria i Obras Públicas, para construccion, conservacion i reparacion de puentes mayores con arreglo a las disposiciones del supremo decreto número 1.066, de 16 de Setiembre de 1897.
