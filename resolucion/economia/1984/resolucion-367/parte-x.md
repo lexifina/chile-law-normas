@@ -1,1 +1,0 @@
-Por resolución N° 367, de 1° de Agosto de 1984, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Salmones Antártica Ltda., domiciliada en Santiago, para instalar y operar un establecimiento de cultivo de salmón coho, en Valle Prat, ubicado a 34 kilómetros de Puerto Natales, XII Región.
