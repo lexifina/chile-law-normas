@@ -1,0 +1,1 @@
+Artículo Transitorio: No obstante lo dispuesto en el artículo 14°, los Centros de Alumnos constituidos con sujeción a las normas del decreto supremo de Educación N° 736 de 1985, tendrán un plazo de 90 días para adecuarse a las disposiciones de este Reglamento.
