@@ -1,0 +1,1 @@
+Artículo transitorio. En aquellos establecimientos carcelarios en donde no se hubieren creado escuelas dependientes del Ministerio de Educación, continuarán funcionando las que actualmente existen dependientes del Ministerio de Justicia, sujetas a las disposiciones este reglamento.
