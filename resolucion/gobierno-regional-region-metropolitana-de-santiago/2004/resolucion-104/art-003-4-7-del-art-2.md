@@ -1,0 +1,2 @@
+Artículo 3.4.7.- Resguardo al entorno de los monumentos nacionales e inmuebles de conservación.
+Los proyectos que se realicen en predios colindantes a monumentos nacionales o inmuebles de conservación deberán considerar en su diseño una relación armónica con éstos. Con este objetivo la DOM exigirá presentar planos que muestren la integración armónica del proyecto con su entorno, como son por ejemplo: fachadas con los edificios adyacentes; planta de conjunto con los edificios adyacentes y planta de 1 er piso con tratamiento de espacios públicos.

@@ -1,0 +1,2 @@
+Artículo 4.1.1.- Para los efectos de la aplicación de la presente Ordenanza, el territorio de la Comuna estará dividido en Zonas U, que indican los usos de suelo; y en Areas E, que establecen las condiciones de edificación, en conformidad a lo graficado en el Plano PRR01 y PRR02 respectivamente.
+Los proyectos de loteos, subdivisión predial y de edificación situados en las diferentes Zonas y Areas en que se divide la comuna, tendrán que cumplir con las normas que se indican a continuación para cada una de estas Zonas y Areas Normativas.

@@ -1,0 +1,2 @@
+Artículo 3.4.2.- Monumentos nacionales.
+Los Monumentos Nacionales graficados en el Plano PRR-04 son los declarados como tales de acuerdo a la Ley Nº17.288 de Monumentos Nacionales, debiendo por lo tanto aplicarse en ellos las normas de protección establecidas por dicha Ley. Los permisos para su rehabilitación, reconstrucción o modificación de cualquier índole sólo podrán ser otorgados por la Dirección de Obras Municipales con la autorización previa del Consejo de Monumentos Nacionales.

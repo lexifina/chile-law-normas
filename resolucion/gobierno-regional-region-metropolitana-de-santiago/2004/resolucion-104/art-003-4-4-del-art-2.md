@@ -1,0 +1,3 @@
+Artículo 3.4.4.- Sectores Especiales.
+Los edificios y conjuntos graficados en el Plano PRR-04 y detallados en la Zona Z-S5, corresponden a edificios, conjuntos o unidades morfológicas reconocibles que por sus características particulares es recomendable preservar, en forma complementaria a los Monumentos Nacionales e Inmuebles y Zonas de Conservación Histórica.
+Los permisos para su rehabilitación, reconstrucción o modificación de cualquier índole sólo podrán ser otorgados por la Dirección de Obras Municipales en base a un proyecto específico y de acuerdo a las condiciones especiales fijadas en la presente Ordenanza.
