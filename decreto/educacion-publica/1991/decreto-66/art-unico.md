@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Cerro Primo de Rivera o Los Pajaritos, de la comuna de Maipú, provincia de Santiago, Región Metropolitana, limitado al Norte con cota 474; al Sur con calle Anunciación; al Oriente con calle Cecilia y al Poniente con Avenida Ramón Freire.
