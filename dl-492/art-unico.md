@@ -1,0 +1,2 @@
+Artículo único.- Intercálase en el artículo 71 del decreto con fuerza de ley N° 2, de 1959, el siguiente inciso como inciso tercero:
+"Por excepción, cuando se produzca un desfinanciamiento de las obras provocado por un deterioro del valor de la "cuota de ahorro" en relación al costo de la construcción u otra circunstancia calificada por la Corporación de la Vivienda, podrá concederse un nuevo préstamo, por un plazo no superior a dos años, suficiente para la terminación de las obras e imputar al mismo el saldo deudor anterior."
