@@ -1,0 +1,3 @@
+DISPONE LA APLICACION DEL CUARTO PROTOCOLO MODIFICATORIO DEL ACUERDO DE ALCANCE PARCIAL SUSCRITO CON BRASIL (ACUERDO No. 3)
+Núm. 744.- Santiago, 23 de Agosto de 1985.- Vistos y Considerando: El Decreto No. 170 del Ministerio de Hacienda publicado en el Diario Oficial del día 15 de Mayo de 1984; el Cuarto Protocolo Modificatorio del Acuerdo de Alcance Parcial Suscrito entre Brasil y Chile (Acuerdo No. 3) el 20 de Mayo de 1985; las facultades que me confiere el Tratado de Montevideo de 1980 y el Oficio Reservado No. 4178 de fecha 23 de Julio de 1985, de la Dirección General de Relaciones Económicas Internacionales del Ministerio de Relaciones Exteriores.
+Decreto:
