@@ -1,0 +1,3 @@
+AUTORIZA A LA I. MUNICIPALIDAD DE VILLARRICA PARA ENTREGAR LA CANTIDAD QUE INDICA AL LICEO DE HUMANIDADES DE VILLARRICA.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
