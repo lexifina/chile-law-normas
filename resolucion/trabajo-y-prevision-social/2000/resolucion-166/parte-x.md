@@ -1,0 +1,2 @@
+Apruébase la reforma de estatutos de la Sociedad ''Provida Internacional S.A.'', filial de Administradora de Fondos de Pensiones Provida S.A., y el texto único y refundido de sus estatutos sociales, acordado en la junta general extraordinaria de accionistas, celebrada el día 4 de agosto de 2000, que consta del acta reducida a escritura pública con fecha 24 de agosto de 2000, ante el Notario de Santiago, don José Musalem Saffie.
+Cúmplase con lo dispuesto en el artículo 131 de la ley Nº 18.046.-
