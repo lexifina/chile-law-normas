@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 1° del decreto No. 239, de 1986, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de sustituir los guarismos "0,16" por "0,14" y "15,0" por "13,5".
