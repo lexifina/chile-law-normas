@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia, y para todos los efectos legales, en la hoja de servicios de don Humberto Moreno Saavedra, actual profesor de la Escuela de Artes y Oficios de Santiago, los dos años y veintiocho días que desempeñó el cargo de Inspector ad honorem en dicho establecimiento.
