@@ -1,0 +1,8 @@
+APRUEBA MODIFICACION CONVENIO EN VIRTUD DEL CUAL EL MINISTERIO DE EDUCACION ENTREGO A LA CORPORACION PRIVADA DE DESARROLLO, LA ADMINISTRACION DEL LICEO POLITECNICO "EGIDIO ROZZI SACHETTI" (EX B Nº 22) DE CONSTITUCION, DE ACUERDO AL DECRETO LEY Nº 3.166 DE 1980
+Núm. 1.231.- Santiago, 25 de noviembre de 1996.- Considerando:
+Que, el Supremo Gobierno suscribió un convenio con la Corporación Privada de Desarrollo el año recién pasado, para administrar el Liceo Politécnico "Egidio Rozzi Sachetti" (Ex B Nº 22) de Constitución, aprobado por Decreto Supremo de Educación Nº 978 de 6 de diciembre de 1995;
+Que, la Corporación Privada de Desarrollo ha suscrito convenios para la administración de los Liceos Comerciales A Nº 34 de Viña del Mar, A Nº 10 de Chillán, A Nº 29 de Santiago, A Nº 56 de Ñuñoa; Técnicos A Nº 19 de San Fernando, B Nº 9 de Chillán, A Nº 29 de Concepción; Industrial A Nº 11 de Chillán; y Politécnico A Nº 1 de Curicó;
+Que, la Corporación Privada de Desarrollo ha solicitado que los distintos convenios de administración tengan períodos de vigencia que terminen el mismo año;
+Que, con tal objeto ha sido necesario prolongar el período de vigencia del convenio suscrito para la administración del Liceo Politécnico "Egidio Rozzi Sachetti" (Ex B Nº 22) de Constitución; y
+Visto: Lo dispuesto en el Decreto Ley Nº 3.166, de 1980; Ley Nº 18.956; artículo 10, inciso 3º, de la Ley Nº 19.278; artículo 14 de la Ley Nº 19.410; artículos 10 y 11 de la Ley Nº 19.464; Decretos Supremos de Educación Nºs 5.077 de 1980; 632 de 1983, artículo 1º letra j); y 13 de 1991; y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
