@@ -1,0 +1,1 @@
+Artículo 1° Quien haya presentado solicitud de concesión para servicio público buscapersonas en la banda de 900 MHz, con anterioridad a la fecha de publicación de esta norma en el Diario Oficial y mantenga su interés, deberá reingresarla, adecuada a esta norma, para su tramitación en conformidad a lo dispuesto en los artículos 15° y 16° de la Ley General de Telecomunicaciones.
