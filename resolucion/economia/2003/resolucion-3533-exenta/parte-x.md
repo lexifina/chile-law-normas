@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.533, de 30 de diciembre de 2003, de esta Subsecretaría, autorízase a CORPESCA S.A. para ampliar actividades pesqueras de transformación, en orden a incorporar a la planta ubicada en Avenida Comandante San Martín Nº 3400, Arica I Región, en las líneas de elaboración harina y aceite, el recurso hidrobiológico individualizado en la resolución extractada.
