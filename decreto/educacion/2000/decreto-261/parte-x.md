@@ -1,0 +1,1 @@
+1.- Prorrógase, por un nuevo período de dos años, a contar del 28 de abril de 2000, el nombramiento del señor Humberto Zacarelli Sichel, como representante del Consejo de Rectores de las Universidades Chilenas ante el Consejo de Calificación Cinematográfica.
