@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Aymara Jach'a Marka Aru", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 15 de enero y 19 de junio de 1992, otorgadas ante los Notarios Públicos de Santiago, don Raúl Iván Perry Pefaur y don Eduardo Cruz Fernández, suplente del anterior, respectivamente.
