@@ -1,0 +1,4 @@
+Ha lugar a lo solicitado.
+Conforme a la facultad delegada en el dispositivo Nº 7 de la Res. Nº Ex. 328, de 04-03-1977, modificada por la resolución Nº Ex. 1.031, de 30-07-1979, excepciónase la retención del Impuesto al Valor Agregado en las operaciones que la misma resolución señala, a la empresa OMYA Chile S.A., RUT Nº 96.988.480-1, en conformidad con las normas establecidas en la citada resolución.
+La presente resolución debe ser publicada íntegramente en el Diario Oficial, por cuenta y costa de la empresa peticionaria, y entrará en vigencia a contar del día 1º del mes siguiente al de su publicación, y se mantendrá vigente mientras la interesada dé cabal cumplimiento a las obligaciones señaladas en la Res. 328, de 1977, modificada por la resolución Nº 1.031, de 30-07-1979.
+El incumplimiento de dichas obligaciones producirá la caducidad de esta resolución y la aplicación de las sanciones que fueren procedentes.
