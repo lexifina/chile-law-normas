@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- Enrique Krauss Rusque, Vicepresidente de la República.- René Cortazar Sanz, Ministro del Trabajo y Previsión Social.- Francisco Cumplido Cereceda, Ministro de Educación Subrogante.
+Lo que transcribo a Ud., para su conocimiento.- Saluda a Ud., Martín Manterola Urzúa, Subsecretario de Previsión Social.
