@@ -1,0 +1,1 @@
+Rectifícase el decreto N.o 3,016, de 21 de Junio de 1956, en el sentido de que se substituye la palabra "corporación" por "fundación", debiendo, en consecuencia, entenderse que se aprobó por dicho decreto la reforma de los estatutos de la fundación "Ropero del Pueblo Graciela Letelier de Ibáñez".
