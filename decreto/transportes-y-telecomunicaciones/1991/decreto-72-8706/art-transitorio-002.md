@@ -1,0 +1,1 @@
+Artículo 2°: Durante los 30 días siguientes a la publicación del presente reglamento la Secretaría Regional de Transportes y Telecomunicaciones, al recepcionar una solicitud de inscripción otorgará al interesado un certificado provisorio de inscripción, el que tendrá una vigencia de 30 días.
