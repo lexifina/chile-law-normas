@@ -1,0 +1,1 @@
+Artículo transitorio.- Para el solo efecto de la aplicación del artículo 5º de este DFL., se efectuará una calificación especial dentro del plazo de 30 días, contados desde la publicación del presente decreto con fuerza de ley.
