@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República, transcribase a las dependencias municipales y archívese.- Erwin Schalper Schwencke, Alcalde.- Walter Jacobi Baumann, Secretario Municipal.
