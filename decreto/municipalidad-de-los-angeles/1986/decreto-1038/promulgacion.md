@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, comuníquese al Ministerio de Transportes y Telecomunicaciones, cúmplase y archívese.- Víctor Pérez Varela, Alcaide.- Arnaldo Rossel Moreno, abogado, Secretario Municipal.- Lo que transcribe a Ud. para su conocimiento y fines pertinentes.- Arnaldo Rossel Moreno, Abogado, Secretario Municipal.
