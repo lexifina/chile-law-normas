@@ -1,0 +1,1 @@
+ARTICULO 4º.- Corresponderá a la Dirección de Obras Municipales de La Cisterna la responsabilidad en la aplicación y observancia de las normas del Plan Regulador. A la Secretaría Ministerial de Vivienda y Urbanismo de la Región Metropolitana le corresponde la supervigilancia de su cumplimiento y la interpretación técnica de las mismas.

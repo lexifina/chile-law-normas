@@ -1,0 +1,2 @@
+ARTICULO 18º.- Las áreas de restricción del Plan Regulador están constituidas por: las líneas de alta tensión eléctrica, la línea del ferrocarril, los canales de regadío, los ductos subterráneos, etc. cuyas restricciones serán determinadas por los servicios competentes.
+Las restricciones de los sectores afectados por las áreas de protección de aeropuertos, se determinarán de acuerdo a lo establecido en el Art. 7º, letra b, Nº 1 del Plan Intercomunal de Santiago.
