@@ -1,0 +1,2 @@
+TITULO I: NORMAS GENERALES
+Artículo No. 1: El objetivo de la presente Ordenanza es de terminar el procedimiento de cancelación y el monto, cobro, prohibiciones y sanciones de aquellos derechos que deben cancelar a la Municipalidad los contribuyentes, para obtener permiso, concesión, uso o servicios de ella y/o sus bienes. Las disposiciones de este instrumento legal dejan sin efecto las precedentes, indicadas en Decreto Municipal No. 2 de fecha 07.01.83 y tendrán vigencia desde su publicación en el Diario Oficial.
