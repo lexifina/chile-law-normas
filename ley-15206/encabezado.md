@@ -1,0 +1,4 @@
+LEY NUM. 15.206
+CONCEDE PENSION, POR GRACIA, A LOS EX EMPLEADOS QUE SEÑALA, DE LA EMPRESA NACIONAL DE TRANSPORTES COLECTIVOS DEL ESTADO S.A.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
