@@ -1,0 +1,1 @@
+Artículo Décimo Séptimo: Los Institutos Profesionales que se organicen en conformidad a la presente ley para otorgar títulos o grados de los referidos en el artículo 2° podrán emplear en su denominación las expresiones "Academia Superior de Estudios".
