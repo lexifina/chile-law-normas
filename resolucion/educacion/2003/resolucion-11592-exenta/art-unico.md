@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Caballero al folklorista nacional don Eduardo Parra Sandoval, por su extensa trayectoria artística y su contribución al enriquecimiento de nuestro patrimonio cultural, en especial a la difusión de nuestras tradiciones, en su calidad de músico y compositor.
