@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Educación Arte y Cultura de Concepción'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de diciembre de 1998 y 3 de mayo de 1999, todas otorgadas ante el Notario Público de Concepción, don Francisco Molina Valdés.
