@@ -1,0 +1,1 @@
+Artículo Unico.- Apruébase el Convenio Chileno-Argentino de Transporte Terrestre en Tránsito para vincular dos puntos de un mismo país utilizando el territorio del otro, suscrito en Buenos Aires, con fecha 17 de Mayo de 1974.
