@@ -1,0 +1,5 @@
+Nómbrase, a contar del 26 de diciembre de 2002, en carácter de Suplente, a don Pedro Fernando Orozco López, RUT 7.790.120-5, como Secretario Regional Ministerial de Transportes y Telecomunicaciones de la VII Región, grado 4º de la E.U.S., de la Planta Directiva de la Subsecretaría de Transportes.
+La persona señalada tendrá derecho a percibir la asignación profesional correspondiente al grado 4º de la E.U.S., y asumirá de inmediato sus funciones, sin esperar la total tramitación del presente decreto, por razones de buen servicio.
+El señor Orozco López, conservará su cargo en propiedad de Profesional, grado 7º de la E.U.S., de la Planta de la Subsecretaría de Transportes, y optó por las remuneraciones del cargo en que se nombra, de acuerdo a lo establecido en los artículos 80º, letra e), 81º y 82º de la ley Nº18.834, sobre Estatuto Administrativo.
+El presente nombramiento cesará automáticamente, en el caso que se provea, con un titular el cargo.
+El señor Orozco López, está obligado a rendir fianza equivalente a dos años de sueldo.
