@@ -1,1 +1,0 @@
-Art. 84. Auméntase de 4 por ciento a 6 por ciento y de 10 por ciento a 15 por ciento, los impuestos establecidos en el artículo 45 de esta ley, a las primas recibidas por las agencias de compañías extranjeras que continúen operando en el país.
