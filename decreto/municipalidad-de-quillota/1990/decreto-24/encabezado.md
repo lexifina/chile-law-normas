@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA SOBRE CONTROL DE ESTACIONAMIENTOS AREA URBANA
+Quillota, 04 de Enero de 1990.- La Alcaldía decretó hoy lo que sigue:
+Núm. 24.- Vistos: El decreto alcaldicio No. 428 de fecha 02 de Agosto de 1985 que aprobó la Ordenanza sobre "Control de Estacionamientos Area Urbana Comuna de Quillota"; artículo 4° de la Ley No. 18.695, en relación con el artículo 43° de la Ley No. 3.063 de 1979 que permite a las Municipalidades regular el monto de los derechos de nuevos servicios, que es el caso del Contrato de Estacionamiento Area Urbana de Quillota con el sistema de tarjetas; el Informe Jurídico No. 36 de fecha 28 de Diciembre de 1989; Decreto Alcaldicio No. 859 de 16 de Junio de 1988, y en uso de las facultades que me concede la Ley No. 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
