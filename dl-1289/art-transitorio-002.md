@@ -1,0 +1,1 @@
+Artículo 2º.- Mientras no entre en vigencia la Ley Orgánica de Administración Financiera del Estado, las normas para la elaboración, ejecución y supervisión de los planes financieros y presupuestos municipales se darán por la Dirección del Presupuesto del Ministerio de Hacienda.
