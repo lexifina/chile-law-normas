@@ -1,0 +1,2 @@
+Artículo Unico: Concédese, por Gracia, a Don Adolfo Julio Febres Iraola, una pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquél a que hace referencia el inciso 1° del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
