@@ -1,0 +1,3 @@
+DECLARA BIEN FISCAL EL BIEN NACIONAL DE USO PUBLICO CONSTITUIDO POR EL ACTUAL CALLEJON "BERNARDO O'HIGGINS" DE LA COMUNA DE PEÑAFLOR
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
