@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial en el mes de Enero de 1985, e infórmese al Sr. Intendente de la Región del Maule y archívese.- Alfonso Rodríguez del Río, Alcalde.- Verónica Pacheco Vera, Secretaria Municipal (I).
