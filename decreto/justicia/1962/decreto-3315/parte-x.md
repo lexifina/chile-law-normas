@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la "Corporación Educacional Femenina de Santiago", con domicilio en Santiago.
+2.o- Apruébanse los estatutos por los cuales se ha de regir la citada Corporación en los términos en que dan testimonio las escrituras públicas de fechas siete de Agosto y veintidos de Octubre de mil novecientos sesenta y dos, otorgadas ante el notario de Santiago, don Eliseo Peña Abos-Padilla.
