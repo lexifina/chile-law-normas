@@ -1,0 +1,1 @@
+ARTICULO 2 El área jurisdiccional del Plan Regulador Comunal de Collipulli queda determinada por el límite urbano constituido por una línea poligonal cerrada identificada por los puntos 1, 2, 3, 4, 5, 6, 7, 8, 9 y 1 , de acuerdo a la descripción de puntos y tramos contenidas en el artículo 6 de esta Ordenanza.

@@ -1,0 +1,3 @@
+ARTICULO 10 Cierros Exteriores: Los sitios eriazos deberán disponer de un cierro que no sea de carácter provisorio que evite que se utilicen como botaderos de basuras y escombros y cuyas características aprobará la Dirección de Obras Municipales. Los cierros exteriores en los sitios ya edificados o por edificar no podrán superar la altura de 2 metros medidos desde el nivel natural del terreno. En los sitios esquina, los cierros deberán formar ochavos previstos en los artículos 452, 453, 454 y 456 de la Ordenanza General de Construcciones y Urbanización.
+Las características de estos cierros deberán ser aprobados por la Dirección de Obras Municipales.
+Cierros Mediaderos: Su altura máxima permitida será de 2 metros medidos desde el nivel natural del terreno.

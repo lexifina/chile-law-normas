@@ -1,0 +1,1 @@
+1°.- Apruébase el Plan Regulador de Collipulli, en conformidad a lo indicado en la Memoria Explcativa, Los Estudios de Factibilidad de Agua Potable y Alcantarillado, la Ordenanza Local y el Plano PR-13, denominado "Plan Regulador Comunal de Collipulli" confeccionado a escala: 1:5.000 por el consultor Oscar Lara Velásquez; documentos que por la presente Resolución se aprueban.
