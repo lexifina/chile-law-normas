@@ -1,0 +1,2 @@
+DESIGNA INTEGRANTES DEL CONSEJO DEL MEDIO AMBIENTE Núm. 950.- Santiago, 24 de Septiembre de 1993.- Vistos: Lo dispuesto en el N° 8 del artículo 32 de la Constitución Política de la República de Chile; el Decreto Supremo de Hacienda N° 511, de 25 de junio de 1991, y el Acuerdo que en su virtud se suscribió entre los Gobiernos de Chile y de Estados Unidos de Norteamérica, con fecha 27 de febrero de 1992, referente a la Creación de un Fondo del Medio Ambiente y un Consejo para su administración; y el Decreto Supremo de Hacienda N° 1.164, de 18 de noviembre de 1992.
+Decreto:
