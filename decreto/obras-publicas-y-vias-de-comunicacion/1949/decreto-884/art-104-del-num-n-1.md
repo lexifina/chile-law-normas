@@ -1,0 +1,1 @@
+Artículo 104.- No se permite la colocación de vigas o tirantes de madera a una distancia menor de 0.20 m. de la superficie interior de los caños de chimeneas o conductos de humo y a menos de 0.60 m. de cualquier hogar.

@@ -1,0 +1,1 @@
+Artículo 159.- Los departamentos anexos a los destinados al culto, como casas de habitaciones, conventos, salas de congregaciones, locales destinados a la enseñanza, etc., deben cumplir con las condiciones de esta Ordenanza, en cuanto les sean aplicables.

@@ -1,0 +1,1 @@
+Artículo 230.- Los campos deportivos, gimnasios públicos, salas de box y otros locales similares destinados a educación física estarán dotados de baños de lluvia, bebederos, recintos de aseo y servicios higiénicos proporcionados a las cabidas de los respectivos locales.

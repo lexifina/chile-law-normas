@@ -1,0 +1,2 @@
+Artículo 130.- 1.- Los espacios libres o patios laterales a que se refieren los artículos anteriores podrán tener un ancho constante en toda su longitud o tener un ancho creciente desde la línea del muro de boca del proscenio o de los locales más lejanos destinados al público, hasta la calle, conservándose el ancho medio indicado.
+2.- Estos patios o espacios libres tendrán su piso o pavimento en un solo plano. Podrán tener rejas de todo su ancho en la línea de la calle, dispuestas de manera que puedan mantenerse abiertas durante los espectáculos o reuniones.

@@ -1,0 +1,1 @@
+Artículo 111.- Las tolvas para vaciado de basuras en los edificios deben ser construídas con material contra incendio en toda su altura, con puertas incombustibles en cada piso, ventilación adecuada en su parte superior y una lluvia de agua en la parte alta que pueda hacerse funcionar en los casos de incendio.

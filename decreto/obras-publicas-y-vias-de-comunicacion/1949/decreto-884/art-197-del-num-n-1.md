@@ -1,0 +1,1 @@
+Artículo 197.- Todo hotel, casa residencial o de pensión, de más de 18 dormitorios, que se construya en las zonas central o sur del país, debe tener un sistema de calefacción calculado de manera que pueda mantenerse una temperatura interior mínima de 16.o C.

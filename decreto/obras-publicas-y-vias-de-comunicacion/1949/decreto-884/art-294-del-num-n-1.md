@@ -1,0 +1,1 @@
+Artículo 294.- No se permitirá confeccionar pilotes de hormigón armado de más de 15 m. de longitud. En casos de requerirse pilotes de mayor longitud, se fabricarán por partes, pudiéndose hacer en cancha sólo el primer trozo. Los pilotes confeccionados no podrán trasladarse antes de 28 días al sitio de la obra.

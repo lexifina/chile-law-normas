@@ -1,0 +1,1 @@
+Artículo 33.- La Dirección de Obras Municipales concederá el permiso respectivo una vez que haya comprobado que la solicitud cumple con las exigencias de la presente Ordenanza y que los cálculos de estabilidad están conformes, en los casos en que deben presentarse.
