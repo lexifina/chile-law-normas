@@ -1,0 +1,1 @@
+Destínase la cantidad de 5 viviendas de la Población Los Aromos de la Comuna de Cauquenes, VII Región, para la atención de postulantes minusválidos que requieran para su desplazamiento la utilización de silla de ruedas, que acrediten esta circunstancia ante el SERVIU VII Región en el respectivo proceso de selección.

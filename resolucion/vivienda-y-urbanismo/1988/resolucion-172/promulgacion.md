@@ -1,0 +1,1 @@
+Anótese, tómese razón y publiquese.- Miguel A. Poduje Sapiain, Ministro de Vivienda y Urbanismo. Lo que transcribo para su conocimiento.- Blanca Sotomayor Pasche, Subsecretario de Vivienda y Urbanismo subrogante,.
