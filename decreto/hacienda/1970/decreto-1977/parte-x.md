@@ -1,0 +1,2 @@
+Agrégase como inciso 2º del artículo transitorio del DFL. N° 3 del Ministerio de Hacienda de 1967, el siguiente:
+"Para los fines del inciso anterior, se entenderá que la Compañía de Seguros se encuentra organizada cuando habiéndose autorizado su existencia, estando cumplidas las solemnidades del artículo 440 del Código de Comercio y encontrándose pagada la totalidad del capital social, su primer Directorio inicie las actividades del giro asegurador, previa autorización de la Superintendencia de Compañías de Seguros".
