@@ -1,0 +1,2 @@
+Los plazos establecidos para la cancelación de las contribuciones de los bienes raíces, se entenderán prorrogados hasta el período de pago siguiente, respecto de aquéllas que han sido modificadas o giradas suplementariamente y cuyos boletines sean recibidos en la Tesorería que corresponda, con posterioridad a la fecha en que se ha iniciado la recaudación general del tributo.
+Esta circunstancia se hará constar en los boletines correspondientes mediante certificación del Tesorero Provincial respectivo, que indicará el número y fecha de la nota de cargo.
