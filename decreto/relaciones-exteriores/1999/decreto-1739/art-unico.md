@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Transporte en Zonas Fronterizas y su Anexo, suscrito entre la República de Chile y la República de Argentina el 20 de agosto de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
