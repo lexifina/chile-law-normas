@@ -1,0 +1,6 @@
+# Ley 1.992: LEI NUM. 1,992 QUE ESTABLECE LA FORMA EN QUE PODRAN PAGARSE LOS DERECHOS DE INTERNACION I ALMACENAJE CREA LA CAJA DE CREDITO SALITRERO; SUSPENDE LA REMISION DE FONDOS AL ESTRANJERO AUTORIZA EL CANJE DE BILLETES FISCALES POR ORO SELLADO QUE SE DEPOSITE EN LA OFICINA DE EMISION, LA EMISION DE $ 30.000,000 EN BILLETES DE CURSO LEGAL, LA CONTRATACION DE EMPRESTITOS I LA INVERSION DE $ 300,000 EN EL CUMPLIMIENTO DE ESTA LEI.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=23054&idVersion=1931-02-12>
+- Date: 1931-02-12 (LeyChile (BCN), versión «Única» vigente desde el 12 de febrero de 1931 (1931-02-12); publicada en el Diario Oficial el 27 de agosto de 1907)
+- Text layer: html
+- Units: full text (no article headings found)
