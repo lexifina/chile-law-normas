@@ -1,0 +1,1 @@
+Artículo segundo: Apruébanse las modificaciones introducidas en los Artículos 1º y 4º de los estatutos del Centro de Madres "San Agustín", Unidad Vecinal Nº 22 (ex - 17), Comuna de Ñuñoa, aprobado por Decreto Supremo de Interior Nº 1.101 de 1982, Diario Oficial Nº 31.381 de 1982, Expediente 3938/82, Región Metropolitana.
