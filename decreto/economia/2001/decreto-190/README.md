@@ -1,6 +1,6 @@
 # Decreto 190 de 2001, Ministerio de Economía: OFICIALIZA NOMINACION DE LOS MIEMBROS DEL CONSEJO ZONAL DE PESCA DE LA III Y IV REGIONES. DEJA SIN EFECTO DECRETOS QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=184982&idVersion=2001-05-12>
-- Date: 2001-05-12 (LeyChile (BCN), versión «Texto Original» vigente desde el 12 de mayo de 2001 (2001-05-12); publicada en el Diario Oficial el 12 de mayo de 2001, promulgada el 16 de abril de 2001)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=184982&idVersion=2002-05-17>
+- Date: 2002-05-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de mayo de 2002 (2002-05-17))
 - Text layer: html
 - Units: 5
