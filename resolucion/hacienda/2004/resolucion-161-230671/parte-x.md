@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo de Hacienda Nº 644, de 12 de julio de 2004, publicado en la edición Nº 37.949, del Diario Oficial de fecha 30 de agosto de 2004, en el sentido de que la secuencia correcta de la escrituración de los nombres del Abogado integrante del Tribunal de Contratación Pública que por dicho decreto se nombra es Mauricio Roberto y no Roberto Mauricio.
