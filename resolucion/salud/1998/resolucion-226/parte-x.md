@@ -1,0 +1,3 @@
+1.- Prohíbase en todo el territorio de la jurisdicción del Servicio de Salud Viña del Mar-Quillota la recolección, venta y consumo de Berros, sin que se acredite ante este Servicio de Salud que su cultivo y posterior venta, cuenta con la autorización sanitaria respectiva por resolución expresa.
+2.- Requiérase de las autoridades comunales y de Carabineros de Chile dar las facilidades para que ante la detección de áreas de proliferación de Berros, venta de este vegetal, sin autorización sanitaria expresa en tal sentido, procedan a su extracción, decomiso y posterior destrucción, cuando proceda.
+3.- Fiscalícese el fiel cumplimiento de esta resolución por personal inspectivo del Servicio de Salud Viña del Mar-Quillota.
