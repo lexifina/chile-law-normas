@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, transcríbase a todas las Direcciones Municipales y al Retén de Carabineros de Queilén y archívese.- Queilén, 10 de junio de 1998.- Carlos H. Gómez Miranda, Alcalde.- René J. Cárcamo Andrade, Secretario Municipal.
