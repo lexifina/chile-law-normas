@@ -1,0 +1,3 @@
+1. Acéptase el uso de Pasaporte Equino, como medio de identificación y de certificación sanitarias de los equinos destinados a deportes ecuestres, para la salida de estos animales a competencias internacionales y para el regreso de las mismas.
+2. El pasaporte corresponderá al recomendado por la OIE y aceptado por la Federación Ecuestre Internacional, y podrá ser utilizado en todos los equinos que se encuentren adscritos al sistema Pabco Equino.
+3. Del mismo modo el pasaporte equino podrá amparar a los equinos que ingresen para participar en competencias, si en el país de origen este instrumento ha sido aceptado y existe un programa de control sanitario para este estrato de equinos.
