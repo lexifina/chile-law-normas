@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto lo señalado en el Decreto N° 2 de la Intendencia de la IV Región, de fecha 20 de Junio de 1988, que se refiere a autorización para circular en días y horas inhábiles además, exento de la obligación del uso del disco fiscal del móvil placa única AC 9858-4.
