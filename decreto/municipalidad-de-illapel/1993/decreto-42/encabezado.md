@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 42.- Illapel, Enero 27 de 1993.- Vistos: Lo dispuesto en el Art. 43° del D.F.L. N° 3.063 de 1979, sobre Rentas Municipales, el acuerdo del Concejo Municipal, adoptado en la sesión del día 26 de Enero de 1993 y las facultades que me confiere la Ley N° 18.695 Orgánica Constitucional de Municipalidades, modificada por la Ley N° 19.130.
