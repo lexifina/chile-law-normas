@@ -1,0 +1,1 @@
+Artículo segundo.- Para la más fácil aplicación del texto reglamentario y sus enmiendas posteriores que, a su vez, se modifican por el presente decreto, dispónese la elaboración de un texto refundido del mismo el que deberá contener todas las modificaciones que se le han introducido hasta esta fecha.
