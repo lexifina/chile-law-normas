@@ -1,0 +1,1 @@
+Artículo 2º bis F.- En todo lo que no aparezca modificado por los convenios que se suscriban conforme a los artículos precedentes, regirá en todas sus partes el contrato de mutuo primitivo, y se considerará, para todos los efectos, que el instrumento que se suscriba en virtud de las disposiciones de este reglamento, forma parte integrante de aquéllos.
