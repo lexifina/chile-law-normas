@@ -1,0 +1,1 @@
+Artículo transitorio. En los reclamos de ilegalidad actualmente pendientes, podrán hacerse parte la Municipalidad, el Alcalde, los Regidores y las personas que hubieren concurrido a la resolución reclamada, sin perjuicio de la facultad del Juez para exigir el nombramiento de un procurador común.
