@@ -1,8 +1,10 @@
 Artículo sexto.- El plazo total de la construcción de las obras será de treinta y ocho meses, de acuerdo al siguiente cronograma de trabajo:
-Etapa Tiempo a Partir de otorgada la concesión
-Inicio de la Construcción 2 meses
-Etapa Inicial (Industrias y 4000 Usuarios) 9 meses
-1/3 Avance 14 meses
-2/3 Avance 26 meses
-Fecha de Término 38 meses
-Fecha de Puesta en Servicio Etapa Inicial 9 meses
+Fecha de inicio : 21 de marzo de 2000.
+Fecha del pr imer tercio : 15 de octubre de 2001.
+Fecha del segundo tercio : 25 de noviembre de 2002.
+Fecha de término : 30 de noviembre de 2003.
+Fecha de inicio del sumi-
+nistro de gas propano
+diluido : 1 de mayo de 2001.
+Fecha de inicio del sumi-
+nistro de gas natural : 1 de mayo de 2003.
