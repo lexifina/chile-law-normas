@@ -1,0 +1,2 @@
+DECLARA EN SITUACION IRREGULAR POBLACION DENOMINADA "COMUNIDAD VILLA CATAMARCA" DE LA COMUNA DE EL TABO Santiago, 10 de Diciembre de 1992.- Hoy se decretó lo que sigue:
+Núm. 130.- Visto: La Ley N° 16.741, y sus modificaciones; el Oficio N° 00799, de 14 de Febrero de 1992, del Director del Servicio de Vivienda y Urbanización V Región; el Ordinario N° 4-363, de 19 de Marzo de 1992, del Intendente de la V Región de Valparaíso; y, los antecedentes que se acompañan, Decreto:
