@@ -1,0 +1,3 @@
+Artículo 6.-
+Remítanse todos los antecedentes a la Secretaría Regional Ministerial de Vivienda y Urbanismo X Región de Los Lagos, para su revisión e Informe Técnico de acuerdo a lo previsto en la letra c), artículo 36 de la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional.
+La I. Municipalidad de Puerto Varas, publicará en forma íntegra la presente resolución en el Diario Oficial y un extracto de la misma en algún periódico de los de mayor circulación en la comuna. Asimismo deberá archivar en el Conservador de Bienes Raíces de la comuna los planos que contienen la proposición aprobada.
