@@ -1,0 +1,1 @@
+Nómbrase, como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a don Raúl Oliverio Chevesich Santa María, con domicilio comercial en Avda. Apoquindo No. 5681, local No. 130, de la ciudad de Santiago.
