@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el convenio de Libre Tránsito de Turistas, sus Efectos Personales y Vehículos, suscrito entre la República de Chile y la República Oriental del Uruguay, en Santiago de Chile, el 19 de Julio de 1979.
