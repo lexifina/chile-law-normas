@@ -1,0 +1,1 @@
+Nómbrase, a contar del 21 de junio de 2004, como Presidente del Directorio de Televisión Nacional a don Carlos Mladinic Alonso, RUT Nº 6.100.558-7, quien, por razones de buen servicio, asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
