@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República, transcríbase a las reparticiones municipales y archívese.- Ramón Moya Lassalle, Alcalde de la Comuna de El Monte.- María Cecilia Cornejo Rojas, Secretaria Municipal.
