@@ -1,0 +1,2 @@
+1.- Declárase disuelta la corporación denominada ''Sociedad Mutual de Jefes de Taller, Técnicos y Administrativos de la Maestranza Central de San Bernardo-Somutar Mutual Somutar'', cuya personalidad jurídica fue concedida por decreto supremo Nº 1.564, del Ministerio de Justicia, de fecha 25 de septiembre de 1970, con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán al ''Consejo Obrero Ferroviario de la Maestranza Central de San Bernardo''.
