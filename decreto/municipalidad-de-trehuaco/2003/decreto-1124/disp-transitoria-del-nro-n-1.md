@@ -1,0 +1,1 @@
+Artículo Transitorio: El Registro Municipal de Personas Jurídicas Receptoras de Transferencias deberá establecerse en el transcurso del año 2003 sobre la base de las transferencias que se efectúen en dicho año y su aplicación para entregar recursos municipales regirá a partir del día 1º de Enero de 2004.
