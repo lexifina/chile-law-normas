@@ -1,0 +1,1 @@
+Derógase el artículo 3° del Decreto Supremo de Justicia N° 1.370, de 29 de diciembre de 1982, agregado por el N° 2, del artículo único del Decreto Supremo de Justicia N° 843, de 06 de septiembre de 1985.
