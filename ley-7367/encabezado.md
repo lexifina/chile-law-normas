@@ -1,0 +1,3 @@
+AUTORIZA CONMEMORAR EL PRIMER CENTENARIO DE LA MUERTE DE DON BERNARDO O'HIGGINS EN LA FORMA QUE SE INDICA
+El Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
