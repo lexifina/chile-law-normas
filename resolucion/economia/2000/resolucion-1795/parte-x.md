@@ -1,0 +1,1 @@
+Por resolución Nº 1.795, de 14 de agosto de 2000, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 97110406, presentada por PESCA CHILE S.A., para instalar y operar el centro de cultivo ubicado en Islas Canquenes, Paso Canquenes, Caleta Sirena, comuna de Aysén, provincia de Aysén, XI Región.
