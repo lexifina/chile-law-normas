@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente Regional Décima Región, publíquese en el Diario Oficial de la República de Chile y transcríbase a los diferentes departamentos municipales.- Adriana Kehr Fontannaz, Alcalde.- Hernán Sánchez Rojel, Secretario Municipal (S).
