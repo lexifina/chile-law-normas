@@ -1,0 +1,4 @@
+FIJA DISTRIBUCION PROVINCIAL DE RECURSOS ASIGNADOS A LA REGION DEL BIO BIO POR RESOLUCION Nº 2.930 EXENTA, DE 1997
+(Resolución)
+Núm. 49 exenta.- Concepción, 21 de enero de 1998.- Vistos: La Resolución exenta Nº 2.930 de fecha 12 de Diciembre de 1997 del Sr. Ministro de Vivienda y Urbanismo; el Decreto Supremo Nº 167 (V. y U.), de 1986 que reglamenta el Sistema de Subsidio Habitacional para la Atención del Sector Rural y sus modificaciones posteriores; el D.S. Nº 397 (V. y U.), de 1976 Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; la Resolución Nº 520 de fecha 15.11.96 de Contraloría General de la República publicada en el Diario Oficial de fecha 14.12.96, y el D.S. Nº 153 (V. y U.) de fecha 20.09.94 que me nombra Secretario Regional Ministerial Subrogante de Vivienda y Urbanismo de la Región del Bío Bío dicto la siguiente,
+R e s o l u c i ó n:
