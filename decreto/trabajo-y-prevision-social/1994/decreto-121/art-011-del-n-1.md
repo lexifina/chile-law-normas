@@ -1,1 +1,2 @@
 Artículo 11°.- El Servicio podrá celebrar y financiar la Navidad, para los afiliados y sus cargas familiares, siempre que sus recursos presupuestarios lo permitan.
+Asimismo, el Servicio de Bienestar podrá ayudar y financiar, en beneficio de los afiliados y sus cargas familiares, actividades culturales, tales como, grupos folklóricos y de danza, formación de coros, organización de bibliotecas y actividades deportivas y recreativas, en general.
