@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente de la V Región, publíquese en el Diario Oficial de la República de Chile, y trancríbase a todas las unidades municipales.- Raúl Bustamante Bertoglio, Alcalde.- Bernardo Bialostocki Díaz, Secretario Municipal.-
