@@ -1,0 +1,1 @@
+Reemplázanse en el enunciado del numeral 8, en su texto actual reemplazado por el resuelvo 2 de la resolución Nº1.732 Ex. de 17 de julio de 2000, publicada en el Diario Oficial de 22 de julio de 2000, las fechas ''10 de noviembre'' y ''15 de noviembre'' por ''25 de mayo'' y ''31 de mayo'', respectivamente.
