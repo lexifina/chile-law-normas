@@ -1,1 +1,0 @@
-Artículo transitorio.- La exhibición de los roles de avalúo a que se refiere el artículo 14 de la ley N° 17.235, deberá iniciarse a más tardar 120 días antes del vencimiento de pago de la primera cuota de contribuciones correspondiente a los reavalúos que se postergan mediante esta ley.".
