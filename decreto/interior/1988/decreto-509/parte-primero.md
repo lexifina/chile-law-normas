@@ -1,0 +1,1 @@
+Artículo primero: Concédese, por gracia, a cada uno de los menores, don Cristóbal Andrés y don Nicolás Antonio Salgado Rojas, una pensión equivalente al 50% de un ingreso mínimo mensual de la Región Metropolitana de Santiago.
