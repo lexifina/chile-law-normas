@@ -121,7 +121,8 @@ Producto Leche toda especie
 LMR 500µg/kg
 Producto Huevo gallina
 LMR 500µg/kg
-11. Bencilpenicilina/ Procainica
+11. Bencilpenicilina/
+Procainica
 Producto Músculo bovino
 LMR 50µg/kg
 Producto Hígado bovino
@@ -993,6 +994,7 @@ Producto Grasa toda especie
 LMR 100µg/kg
 Producto Leche toda especie
 LMR 25µg/kg
+(1) Suma de todas las sulfonamidas
 52. Tiabendazol
 Producto Músculo bovino
 LMR 100µg/kg
@@ -1201,4 +1203,8 @@ Producto Hígado ovino
 LMR 20µg/kg
 Producto Riñón ovino
 LMR 20µg/kg
-(1) Suma de todas las sulfonamidas
+63.- Verde de Malaquita
+Producto Carne y demás Salmón y demás
+tejidos peces cultivados
+comestibles
+LMR Cero
