@@ -1,0 +1,6 @@
+SEÑALA LA FORMA EN QUE HABRA DE INTEGRARSE EL CONSEJO DE ADMINISTRACION DE LA FUNDACION DE BENEFICENCIA HOGAR DE NIÑOS SAN JOSE
+Santiago, 2 de Enero de 1995.- Hoy se decretó lo que sigue:
+Núm. 5.- Vistos: los antecedentes adjuntos, lo dispuesto en los artículos 560 a 563 del Código Civil, lo prescrito en la letra o) del artículo 2° del Decreto Ley N° 3.346, de 1980, lo previsto en el Decreto Supremo N° 110, de 1979, Reglamento sobre Concesión de Personalidad Jurídica, y en el Decreto Supremo N° 924, de 1981, ambos del Ministerio de Justicia, y lo informado por el Consejo de Defensa del Estado, y C o n s i d e r a n d o:
+1.- Que con fecha 22 de Marzo de 1994, la totalidad de los Consejeros Laicos de la Fundación de Beneficencia Hogar de Niños San José, presentaron las renuncias indeclinables a sus cargos, sin que sea posible aplicar, en la especie, las normas estatutarias vigentes que regulan la sucesión de los mencionados consejeros laicos de la fundación.
+2.- Que, al no prever los estatutos el modo de integrar el Consejo, al faltar todos sus miembros laicos, corresponde a esta Secretaría de Estado dicte la forma de efectuar la integración, de conformidad con lo dispuesto en los artículos 560 a 563 del Título XXXIII del Libro I del Código Civil,
+D e c r e t o :
