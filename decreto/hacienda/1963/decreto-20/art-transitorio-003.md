@@ -1,0 +1,1 @@
+Artículo 3.o.- Las cooperativas de abastecimiento de energía eléctrica constituidas conforme al decreto N.o 579, de 4 de Julio de 1942, del Ministerio del Trabajo, se regirán por las disposiciones de este decreto, en especial, por los del Título IV del Capítulo II, y por el Reglamento que se dicte.
