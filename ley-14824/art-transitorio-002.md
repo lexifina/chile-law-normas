@@ -1,0 +1,1 @@
+Artículo 2.o Para los efectos de las bonificaciones a las exportaciones a que se refiere esta ley, la Tesorería General de la República mantendrá las actuales Cuentas Especiales, incrementando sus fondos con los nuevos recursos que destina la presente ley.
