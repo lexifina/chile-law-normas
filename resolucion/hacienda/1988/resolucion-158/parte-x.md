@@ -1,0 +1,3 @@
+1° Apruébase el aumento de capital de la agencia en Chile del Banco Real S.A. de $ 1.174.836.071 a $1.507.730.577. El referido aumento se efectuará mediante la conversión a moneda nacional de 1.349.882,43 dólares norteamericanos, mediante la capitalización de las utilidades remesables acumuladas hasta el ejercicio del año 1983. Cualquier cantidad adicional que resulte de la conversión referida deberá llevarse al Fondo de Reserva Legal.
+2° El aumento de capital deberá efectuarse dentro del plazo máximo de un año contado desde la fecha de esta resolución.
+Cúmplase con lo dispuesto en el Artículo 29 de la Ley General de Bancos.
