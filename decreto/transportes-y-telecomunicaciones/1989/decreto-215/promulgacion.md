@@ -1,0 +1,1 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese en el Diario Oficial.- Por orden el Presidente de la República.- Gustavo Arenas Corral, Ministro de Transportes y Telecomunicaciones Subrogante.- Jose Stella Segovia, Subsecretario de Telecomunicaciones Subrogante.
