@@ -1,0 +1,6 @@
+# Decreto 198 de 2004, Municipalidad de Victoria: APRUEBA ORDENANZA DE REGISTRO DE PERSONAS JURIDICAS RECEPTORAS DE FONDOS PUBLICOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=224131&idVersion=2004-04-22>
+- Date: 2004-04-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de abril de 2004 (2004-04-22); publicada en el Diario Oficial el 22 de abril de 2004, promulgada el 13 de abril de 2004)
+- Text layer: html
+- Units: 14
