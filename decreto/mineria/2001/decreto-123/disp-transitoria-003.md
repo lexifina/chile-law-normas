@@ -1,0 +1,1 @@
+Artículo tercero: El Servicio deberá denunciar a la Justicia todo hecho, de que tenga conocimiento, que pudiere ser constitutivo de delito en el aprovechamiento de los beneficios de condonación establecidos en el artículo segundo transitorio de la ley 19.719.

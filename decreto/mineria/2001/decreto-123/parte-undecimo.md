@@ -1,0 +1,1 @@
+Artículo undécimo: El plazo para otorgar o denegar la certificación solicitada al Servicio será de 90 días contados desde su presentación. La renovación o su denegación, cuando procediere, deberá ser resuelta dentro de 45 días contados de igual forma.
