@@ -1,0 +1,1 @@
+Artículo segundo.- Rectifíquese el decreto supremo 1.26l, de Interior, de fecha 28 de Octubre de 1983, publicado en el Diario Oficial de fecha lo de Diciembre de 1983, en el sentido que el Club Deportivo se denomina "América" y no "Unión Americana" como en dicho decreto se menciona.
