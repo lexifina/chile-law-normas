@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el conjunto arquitectónico compuesto por la Iglesia Santa Isabel de Hungría, la Casa Parroquial, el Liceo Felipe Cortés y el Hogar de Ancianos, ubicado en el pueblo de El Melón, comuna de Nogales, provincia de Quillota, V Región de Valparaíso, según polígono A, B, C, D, A, indicado en el plano que forma parte del presente decreto.
