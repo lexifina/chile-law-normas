@@ -1,0 +1,1 @@
+Artículo primero.- Concédese, por Gracia, al menor Jesús Rafael Figueroa Díaz, una pensión equivalente a un y medio ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínino para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
