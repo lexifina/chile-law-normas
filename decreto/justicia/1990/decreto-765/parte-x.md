@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Amigos de la Unidad de Emergencia del Hospital Doctor Ernesto Torres Galdames", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 11 de Noviembre de 1988 y 28 de Febrero de 1990, otorgadas ante los Notarios Públicos de Iquique, don Néstor Araya Blazina y don Raúl Arancibia Cerda, suplente del anterior, respectivamente.
