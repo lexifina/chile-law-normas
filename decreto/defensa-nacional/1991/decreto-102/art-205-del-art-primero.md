@@ -1,1 +1,0 @@
-ART. 205.- Los remolcadores y naves de bahía, que eventualmente salgan de puerto para efectuar navegaciones a caletas y puertos vecinos, deberán tener los elementos y publicaciones náuticas necesarios para el viaje proyectado.

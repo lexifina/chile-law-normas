@@ -1,1 +1,0 @@
-ART. 202.- Las naves que no cumplan con lo dispuesto en el presente Reglamento, quedarán con el zarpe suspendido hasta que sus armadores subsanen las deficiencias observadas por el inspector designado por la Autoridad Marítima.
