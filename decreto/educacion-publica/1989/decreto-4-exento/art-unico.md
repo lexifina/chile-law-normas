@@ -1,0 +1,1 @@
+Artículo único.- Denomínase Libertador de la Patria General Bernardo O'Higgins Riquelme a la Escuela Especial F No. 292 (Ex - Escuela No. 43) de la comuna y provincia de Valparaíso, V Región de Valparaíso.
