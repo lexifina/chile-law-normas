@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyese el artículo 58 del Reglamento de Farmacias, Droguerías y Botiquines, autorizado por decreto supremo Nº 773, de 1970, del Ministerio de Salud Pública, por el siguiente:
+"Artículo 58.- Las farmacias permanecerán abiertas y atenderán al público ocho horas diarias, de Lunes a Viernes, y de 9 a 13 horas, los días Sábado." "El horario de Lunes a Viernes se desarrollará en dos jornadas, según lo determine el Servicio Nacional de Salud, de acuerdo con las características de cada localidad.".
