@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45° 46° y 50° de los estatutos de la Junta de Vecinos "Consistorial", Unidad Vecinal No. 7, (ex-8), Comuna de Ñuñoa, aprobados por Decreto Supremo de Interior No. 1184, de 1970, y publicados en el Diario Oficial No. 27.737 de 1970, expediente 967/ 70, Región Metropolitana.
+Inscríbase en los registros correspondientes.
