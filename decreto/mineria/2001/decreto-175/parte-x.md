@@ -1,0 +1,4 @@
+1º Nómbrase, a contar de la fecha del presente decreto, en el cargo de Secretario Regional Ministerial de Minería, en la II Región de Antofagasta y en el grado que se señala en la Escala Unica de Remuneraciones, de la Planta Directiva de la Secretaría y Administración General del Ministerio al señor:
+Pablo A. Vásquez Tejos, II Región, grado 5º, RUT Nº10.967.027-8, Ingeniero Civil Químico.
+2º La persona antes individualizada, por razones de buen servicio, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto, y deberá rendir fianza para el cumplimiento de sus funciones, situación que será verificada por el Ministerio de Minería, de acuerdo a lo dispuesto en el artículo 68 de la ley Nº 10.336.
+3º Impútese el gasto correspondiente al Subtítulo 21, Item 01, Asignación 001, del presupuesto vigente de la Secretaría y Administración General del Ministerio de Minería.
