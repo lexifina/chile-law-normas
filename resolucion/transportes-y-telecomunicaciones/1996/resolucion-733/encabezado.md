@@ -1,0 +1,4 @@
+ESTABLECE SISTEMA DE PARADAS DIFERIDAS PARA LOS SERVICIOS DE TRANSPORTE PUBLICO QUE SE PRESTAN EN VIA QUE INDICA
+Núm. 733 exenta.- Santiago, 20 de diciembre de 1996.- Visto: Lo dispuesto en los artículos 90 y 101 de la Ley N° 18.290; el Decreto N° 69/93, del Ministerio de Transportes y Telecomunicaciones, y; lo contenido en las Bases de las Licitaciones Públicas para la Prestación de Servicios de Transporte Público Remunerado de Pasajeros Mediante Buses en Vías de la Ciudad de Santiago, denominadas "Centro II", "Centro III", "1995", "1995-II" y "1996".
+Considerando: Que a objeto de optimizar la operación de los servicios de transporte público y remunerado de pasajeros que se prestan en calle San Diego así como su utilización, a más de otorgar mayores condiciones de seguridad para los peatones y usuarios de los mismos servicios, se hace necesario implementar y sancionar debidamente un sistema de paradas diferidas.
+R e s u e l v o:
