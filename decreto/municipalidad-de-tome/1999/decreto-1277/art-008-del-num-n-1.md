@@ -1,0 +1,1 @@
+Artículo 8º: El horario de funcionamiento de los establecimientos de expendio de bebidas alcohólicas clasificadas con las letras A), C) y F), señaladas en el artículo 1º de la presente ordenanza, en la temporada de verano, comprendida entre el 1º de diciembre y el 31 de marzo, se entenderá ampliado en dos (2) horas.
