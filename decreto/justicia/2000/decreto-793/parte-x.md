@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Campo La Huayca'', con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de diciembre de 1998 y 22 de mayo de 2000, otorgadas ante los notarios públicos de Iquique, don Néstor Araya Blazina, y de Valparaíso, doña María Ester Astorga Lagos, respectivamente.
