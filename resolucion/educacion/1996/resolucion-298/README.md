@@ -1,6 +1,6 @@
 # Resolución 298 de 1996, Ministerio de Educación: DELEGA EN LAS AUTORIDADES QUE INDICA FACULTAD DE;SUSCRIBIR Y APROBAR CONVENIOS Y CONTRATOS RELATIVOS A;MATERIAS QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=34225&idVersion=1996-04-24>
-- Date: 1996-04-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de abril de 1996 (1996-04-24); publicada en el Diario Oficial el 24 de abril de 1996, promulgada el 19 de marzo de 1996)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=34225&idVersion=2001-12-12>
+- Date: 2001-12-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de diciembre de 2001 (2001-12-12))
 - Text layer: html
 - Units: full text (no article headings found)
