@@ -1,0 +1,1 @@
+ARTICULO 2.- La I. Municipalidad de Pirque fijará los plazos y condiciones para que los actuales concesionarios o permisionarios se sometan a las normas de la presente Ordenanza, bastando para ello la remisión de un oficio que los notifique de las resoluciones que al respecto se determinen.
