@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Instituto para la Investigación Astronómica Isaac Newton", con domicilio en Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 2 de Febrero y 29 de Marzo de 1978, otorgada ante el notario público de Santiago, don Víctor de la Fuente Otte, suplente del titular don Arturo Carvajal Escobar, la primera, y ante este último la segunda, respectivamente.
+3.- La corporación, cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
