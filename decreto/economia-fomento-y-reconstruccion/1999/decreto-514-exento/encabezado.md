@@ -1,0 +1,8 @@
+ESTABLECE CUOTA GLOBAL ANUAL DE CAPTURA PARA EL RECURSO CONGRIO DORADO EN LAS AGUAS INTERIORES Y PERIODOS QUE INDICA
+Núm. 514 exento.- Santiago, 30 de diciembre de 1999.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en memorándum técnico (R. Pesq.) Nº 85, de 30 de diciembre de 1999; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 445, de 1989, Nº 354 de 1993 y Nº 334, de 1999, todos del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 654 y Nº 2.012, ambos de 1994, del Ministerio del Interior; la resolución Nº 520, de la Contraloría General de la República; las comunicaciones previas a los Consejos Zonales de Pesca de la X y XI Regiones y XII Región y Antártica Chilena.
+Considerando:
+Que el artículo 1º letras h) e i) del D.S. Nº 354, de 1993, citado en Visto, declaró a las unidades de pesquería del recurso Congrio dorado en estado y régimen de plena explotación.
+Que el artículo 3º de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para fijar cuotas globales anuales de captura.
+Que de conformidad al artículo 11º transitorio de la Ley General de Pesca y Acuicultura corresponde establecer para el año 2000 una cuota global anual de captura para el recurso Congrio dorado Genypterus blacodes en el área de aguas interiores.
+Que se ha comunicado esta medida de administración a los Consejos Zonales correspondientes.
+D e c r e t o:
