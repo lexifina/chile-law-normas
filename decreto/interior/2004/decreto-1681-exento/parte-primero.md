@@ -1,0 +1,2 @@
+Artículo primero: Declárase Duelo Nacional en todo el territorio nacional, durante tres días, a contar del día 15 de octubre del presente año, con motivo del fallecimiento del señor Arzobispo Emérito de Santiago Cardenal don Juan Francisco Fresno Larraín.
+Durante estos días se izará el Pabellón Nacional a media asta en las sedes de Gobierno y en las oficinas y reparticiones públicas y en las Unidades de las Fuerzas Armadas y de Orden y Seguridad Pública, y se suspenderán los actos y ceremonias de Gobierno que revistan el carácter de festejo.
