@@ -1,0 +1,2 @@
+REINCORPORA A LA PLANTA DE CARABINEROS DE CHILE A LA PERSONA QUE INDICA
+Por cuanto el H. Congreso Nacional ha dado su
