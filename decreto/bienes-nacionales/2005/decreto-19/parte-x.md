@@ -1,0 +1,2 @@
+1.- Modifícase el decreto Nº 124, de fecha 27 de agosto de 2003, en el sentido que la tercera persona en orden de subrogancia, para el cargo de Secretario Regional Ministerial de Bienes Nacionales de la IX Región de la Araucanía, será doña Susana Janina de la Fuente Melivilu, RUT 8.022.859-7, actual Profesional, Grado 7º EUR., de la Planta de Profesionales de esta Secretaría de Estado.
+2.- La presente modificación pasará a formar parte integrante de la que se modifica para todos los efectos legales.
