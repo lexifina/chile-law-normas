@@ -1,0 +1,2 @@
+Artículo único.- Apruébase el Plan de Auditoría Interna General de Gobierno del año 1995, conformado por un Programa de Auditoría para cada Ministerio y Servicio Público dependiente o relacionado con el mismo, cuyo contenido, objetivo y acciones se adjuntan en documento anexo, que forma parte integrante de este decreto.
+Los programas de Auditoría Interna de cada Ministerio o Servicio deberán llevarse a cabo dentro del ámbito de su competencia y enmarcado en sus facultades legales. La responsabilidad de su ejecución corresponderá a la respectiva autoridad.
