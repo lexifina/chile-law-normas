@@ -1,0 +1,1 @@
+Renuévase el funcionamiento de la Comisión Técnica Asesora del Presidente de la República en las negociaciones con la Organización Mundial de la Salud (OMS) creada por decreto supremo Nº 296, de 1993 y prorrogada por los decretos supremos Nº 213, de 1995, Nº 215, de 1997, Nº 125, de 2000 y 48 de 2002, -todos del Ministerio de Minería-, por un nuevo período de dos (2) años.
