@@ -1,0 +1,1 @@
+Suprímese en el inciso final del artículo lº del decreto Nº 1,948, de 5 de Septiembre de 1941, del Ministerio de Fomento , que aprueba el Reglamento para la aplicación de la ley Nº 6,832, 14 de Febrero de 1941, la expresión "Ferrocarril de Arica a La Paz".
