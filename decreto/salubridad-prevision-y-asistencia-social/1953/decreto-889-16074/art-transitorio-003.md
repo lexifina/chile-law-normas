@@ -1,0 +1,6 @@
+Artículo 3°. El 1° del mes siguiente de la fecha que se publiquen en el Diario Oficial las presentes modificaciones, se reajustarán las pensiones de cargo de la Sección, de acuerdo con las siguientes normas:
+a) Las pensiones de jubilación se reajustarán en el 100% de los aumentos anuales del índice de precios al consumidor producidos desde el año de concesión, hasta el 31 de Diciembre de 1965, reputándose que toda pensión concedida en un año calendario ha sufrido la desvalorización completa correspondiente a este año;
+b) En los casos de montepíos se reliquidará la respectiva pensión aplicando la norma anterior, habida consideración a las modificaciones que haya experimentado la pensión desde su concesión;
+c) A los reajustes señalados en las letras a) y b) de este artículo, se le imputarán los reajustes legales;
+d) La pensión así reajustada no podrá exceder a doce sueldos vitales;
+e) La diferencia de reajuste será de cargo del Fondo Extraordinario, pero quedará limitada a la proporción de pensión que corresponda por el tiempo que el causante haya sido empleado particular de la Compañía, y f) La diferencia se deberá únicamente desde la fecha de vigencia de las presentes modificaciones.
