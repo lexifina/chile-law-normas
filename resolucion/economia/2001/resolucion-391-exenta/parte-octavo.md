@@ -1,0 +1,3 @@
+Octavo. Terminada la descarga, el representante del armador deberá llenar la parte superior del documento FORM-DI-01, consignando los datos finales de la captura desembarcada, por especie.
+El certificador completará sólo el apartado Nº 5 del FORM-DI-01, donde certificará el volumen desembarcado por cada especie y dejará constancia de aspectos operacionales tales como hora de inicio y término de la descarga, número de camiones utilizados, número de tolvas, peso registrado en la cinta de pesaje, número de cajas y peso promedio de las cajas, según corresponda a la especie desembarcada.
+La certificación debe estar refrendada por el nombre del certificador, número de la T.I.C., firma del certificador y timbre de la Entidad Auditora.

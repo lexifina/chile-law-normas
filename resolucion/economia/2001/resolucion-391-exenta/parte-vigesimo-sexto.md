@@ -1,0 +1,1 @@
+Vigésimo Sexto. El incumplimiento a lo establecido en la presente resolución será sancionado conforme a lo dispuesto en la Ley General de Pesca y Acuicultura y sus modificaciones y en la ley Nº 19.713.

@@ -1,0 +1,1 @@
+Décimo Sexto. Cada vez que la Entidad Auditora requiera de nuevos formularios FORM-RMC-02, la persona autorizada por la Entidad Auditora para dicho trámite se deberá presentar en la oficina de su jurisdicción, acompañando una solicitud de nuevos documentos, debidamente completada, que encontrará al final del talonario de FORM-RMC-02 en uso.

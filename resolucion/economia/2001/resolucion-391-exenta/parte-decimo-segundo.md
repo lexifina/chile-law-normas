@@ -1,0 +1,1 @@
+Décimo Segundo. El Servicio entregará a cada armador un talonario FORM-DI-01 por cada nave inscrita, debidamente foliado y de uso exclusivo en esa nave. El talonario de formularios, así como su uso y abastecimiento son de exclusiva responsabilidad del usuario.
