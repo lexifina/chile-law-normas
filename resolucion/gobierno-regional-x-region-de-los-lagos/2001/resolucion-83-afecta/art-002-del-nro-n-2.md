@@ -1,0 +1,1 @@
+Artículo 2º. El área territorial de la localidad de Alerce queda determinada por el límite urbano, constituido por una línea poligonal cerrada identificada por los puntos 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 1 de acuerdo a lo descrito en el Capítulo II de la presente Ordenanza Complementaria del Plan Regulador Comunal de Puerto Montt.
