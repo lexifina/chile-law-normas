@@ -1,0 +1,2 @@
+1.- Prohíbase dentro de la jurisdicción del Servicio de Salud Aconcagua, la comercialización, uso y mera tenencia de la mezcla vidrio molido y pegamento aplicada en el hilo usado para elevar volantín y sus similares.
+2.- Sanciónase al que infringe lo dispuesto en el punto anterior con las medidas contempladas en el Libro X del Código Sanitario, sin perjuicio de poder practicarse el decomiso de tales sustancias y productos.
