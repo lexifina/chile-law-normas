@@ -1,0 +1,1 @@
+Fíjase el 05 de febrero de 1996 para que entre en vigencia en la Décima Región el Decreto Supremo N° 211/95, del Ministerio de Transportes y Telecomunicaciones, que establece el Reglamento de los Servicios de Transporte Público Remunerado de Pasajeros desde y hacia los Aeródromos y Aeropuertos.-
