@@ -1,0 +1,1 @@
+Artículo único. Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Checa sobre Promoción y Protección Recíproca de las Inversiones, suscrito el 24 de abril de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
