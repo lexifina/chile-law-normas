@@ -1,0 +1,1 @@
+ARTICULO 18° El Presidente Ejecutivo presentará anualmente al Directorio, para su aprobación, una memoria razonada del estado de los negocios de la Empresa y el balance por el período comprendido entre el 1° de Enero y el 31 de Diciembre de cada año.
