@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Jorge Gerardo Bartolucci Johnston, RUN. 5.743.609-3, en el cargo de Secretario Ministerial de Salud de la V Región, grado 4° EUS., 80% de asignación profesional y 40% de asignación de responsabilidad superior, en calidad de titular en el Ministerio de Salud, a contar del 01 de Noviembre de 1987.
+2.- Declárase que el desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que con la presente designación el Dr. Bartolucci Johnston, cesa en el cargo de Director del Servicio de Salud Viña del Mar Quillota, grado 4° EUS. del cual es titular.
+4.- Cárguese el gasto correspondiente a los Items 21-01-001, 21-02-002 y 21-02-006 del Presupuesto del Ministerio de Salud.
