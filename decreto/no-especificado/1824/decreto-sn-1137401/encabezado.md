@@ -1,0 +1,2 @@
+NOMBRAMIENTO DEL CONSEJO DE ESTADO
+Concepcion, Febrero 2 de 1824.
