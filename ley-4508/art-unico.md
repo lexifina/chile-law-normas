@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Josefina Fuentes Toro, los derechos de madre legítima para los efectos del goce de la pensión de montepío a que hubiere lugar por la muerte de su hijo el ex fogonero de la Armada Nacional, don José Rosa Fuentes.
