@@ -1,0 +1,1 @@
+Artículo único.- Concédese por gracias y por el plazo de diez años, a doña Emilia Arellano, viuda del soldado Eleuterio Ortiz, y a sus hijos menores, el goce de una pensión mensual de treinta y cinco pesos, de que disfrutarán con las restricciones establecidas por la Ley de Montepío Militar.
