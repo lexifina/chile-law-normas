@@ -1,0 +1,1 @@
+Artículo 4.o transitorio.- Los contribuyentes que hubieren iniciado sus actividades con anterioridad a la fecha de vigencia de la presente ley deberán inscribirse en el registro de que trata el artículo 37, inciso segundo, dentro de los 120 días siguientes a dicha fecha.
