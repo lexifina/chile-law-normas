@@ -1,0 +1,1 @@
+Modifícase el numeral 1, letra "a" de la resolución exenta Nº 257/2000, de esta Secretaría Regional Ministerial para los servicios inscritos en el Registro Regional de Servicios de Transporte Público de Pasajeros, en el sentido de sustituir la fecha que en ella se señala, por el 30 de enero de 2004.
