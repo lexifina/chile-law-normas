@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Jubilados y Montepiadas de la Caja de Previsión de la Marina Mercante Nacional, CAPREMER", con domicilio en la provincia de Arica, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 568, con fecha 09 de mayo de 1986, y la escritura pública otorgada el 06 de mayo de 1988, ante los Notarios Públicos de Arica, don Víctor Warner Sarria y don Armando Sánchez Risi, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
