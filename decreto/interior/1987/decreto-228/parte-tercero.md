@@ -1,0 +1,2 @@
+Artículo Tercero: Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 44°, 45° y 49° del estatuto del Centro de Rehabilitador de Alcohólicos "El Nido de los Pájaros Alegres", Unidad Vecinal No. 9, Comuna de La Pintana (ex Unidad Vecinal No. 35, Comuna de La Granja), aprobado por Decreto Supremo de Interior 214 de 09 de Febrero de 1971, Diario Oficial 27.885 de 1971, Expediente 2.619, Región Metropolitana.
+Inscríbase en los registros correspondientes.
