@@ -1,0 +1,1 @@
+Artículo 1.o El pago de la cantidad con que el Estado contribuirá a la formacion de los capitales de la Caja con arreglo a lo dispuesto en el artículo 64, deberá iniciarse con los fondos que al efecto consulte la Lei Jeneral de Presupuestos para 1926 en cada uno de los Departamentos de Estado.
