@@ -1,0 +1,1 @@
+Décimo Noveno. Delégase en el Jefe de la Oficina de Partes, la facultad de suscribir o autorizar las guías de despacho, fechadas, numeradas y correlativas, de la correspondencia certificada que se entrega a la Oficina de Correos de Chile, según convenio de conducción de correspondencia.
