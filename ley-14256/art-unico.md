@@ -1,0 +1,1 @@
+Artículo único. Reconócense, por gracia, y abónense en la hoja de servicios de don Manuel Cádiz Lecaros el tiempo que sirvió como Practicante en el Hospital San Juan de Dios de Rengo, desde el 15 de Enero de 1925 al 25 de Diciembre de 1930."
