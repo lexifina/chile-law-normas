@@ -1,0 +1,1 @@
+ART. 5. Todas aquellas materias atingentes al Desarrollo Urbano que no se encontraren resueltas en esta Ordenanza, se regirán por las disposiciones del DFL No. 458, de V. y U., de 1975; Decreto Ley No. 3.516 de Agricultura, de 1980; Ordenanza General de Construcciones y Urbanización; DFL No. 2, y otras disposiciones legales pertinentes.
