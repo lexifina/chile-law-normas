@@ -1,0 +1,1 @@
+Determínase el radio urbano de la ciudad de Ovalle, exclusivamente para efectos de los servicios urbanos de transporte público de pasajeros, el área interior comprendida al Norte por Quebrada El Ingenio- al Oriente Puente Fiscal Los Peñones-al Poniente sector Puente la Chimba-al Sur ribera del Río Limarí, incluyendo las localidades de Huamalata y Los Leices.
