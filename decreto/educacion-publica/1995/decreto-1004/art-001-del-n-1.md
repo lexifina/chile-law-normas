@@ -1,0 +1,1 @@
+Artículo 1°: El Ministerio de Educación, a través de la División de Educación Superior, convocará, durante 1996, a uno o más concursos de proyectos de desarrollo institucional a las instituciones de Educación Superior.
