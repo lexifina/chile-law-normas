@@ -1,0 +1,1 @@
+Anótese, regístrese en el Ministerio Bienes Nacionales, publíquese en el Diario Oficial, comuníquese y archívese.- Por orden del Presidente de la República, Claudio Torres Rojas, Secretario Regional Ministerial de Bienes Nacionales de la X Región de Los Lagos.
