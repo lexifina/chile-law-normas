@@ -1,0 +1,1 @@
+Artículo 2°.- En la primera conformación del nuevo Consejo Nacional de Televisión, cinco de los diez Consejeros que se nombren de acuerdo con la letra b) del artículo 2°, durarán sólo cuatro años en sus funciones, circunstancias que determinará el Presidente de la República en el acto de su proposito al Senado.
