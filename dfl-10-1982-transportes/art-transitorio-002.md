@@ -1,0 +1,1 @@
+ARTICULO 2° Mediante decreto supremo expedido a través de los Ministerios de Hacienda y de Transportes y Telecomunicaciones se aprobará el presupuesto para el año 1982 de la Empresa de Correos de Chile, dentro del plazo de 30 días contados desde la fecha de publicación del presente decreto con fuerza de ley.
