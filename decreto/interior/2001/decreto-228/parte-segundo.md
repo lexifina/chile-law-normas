@@ -1,0 +1,1 @@
+Artículo segundo: Ratifícanse todas las medidas que con ocasión de la referida catástrofe hubieren podido adoptar las autoridades administrativas, regionales, provinciales o comunales, al margen de las normas legales y reglamentarias vigentes, que hayan requerido normas de excepción.
