@@ -1,0 +1,1 @@
+Artículo 34. Se entenderá por aumento de remuneración, para los efectos de lo dispuesto por el Art. 18 transitorio de la Ley, el primer aumento del volumen de las comisiones que perciban, con posterioridad a su vigencia, los empleados que gocen de sueldo y comisiones o de comisiones solamente.
