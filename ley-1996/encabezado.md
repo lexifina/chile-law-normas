@@ -1,0 +1,4 @@
+LEI NUM. 1,996 QUE AUTORIZA LA INVERSION DE $ 17,000 EN REPARACIONES DEL EDIFICIO DE LOS ARSENALES DE GUERRA:
+Lei núm 1,996.-
+Por cuanto el Congreso Nacional ha dado su aprobacion al siguiente
+PROYECTO DE LEI:
