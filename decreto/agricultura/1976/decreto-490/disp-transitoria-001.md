@@ -1,0 +1,1 @@
+Artículo único.- Lo dispuesto en el artículo segundo no será aplicable a los alerces ubicados en las áreas que se determinarán por una sola vez mediante decreto del Ministerio de Agricultura, el que deberá dictarse dentro del plazo de 90 días a contar de la publicación de este decreto en el Diario Oficial.
