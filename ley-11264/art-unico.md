@@ -1,0 +1,1 @@
+"Artículo único. Agrégase a la glosa del ítem 12|03|11-a-11) del Presupuesto del año 1952 (Cuenta de Reserva) del Ministerio de Obras Públicas y Vías de Comunicación, la siguiente frase; "incluyendo $ 2.700.000 para reposición de enrocados y bloques pele-mele en el Molo Sur del puerto de San Antonio".-".
