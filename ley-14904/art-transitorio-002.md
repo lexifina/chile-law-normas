@@ -1,0 +1,1 @@
+Artículo 2° Los funcionarios que se acojan a lo dispuesto en el artículo anterior y que, posteriormente, se incorporen al Servicio Nacional de Salud u otro del Estado, deberán reintegrar la indemnización que hayan recibido en el plazo máximo de un año y serán incorporados al último grado del escalafón correspondiente.
