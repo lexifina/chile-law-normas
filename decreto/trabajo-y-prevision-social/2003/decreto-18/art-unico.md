@@ -1,0 +1,4 @@
+Artículo único.- Modifícase el reglamento particular de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, aprobado por decreto supremo Nº 21 de 1998, del Ministerio del Trabajo y Previsión Social, en la forma que a continuación se señala:
+1.- Intercálase en el Título IV, denominado "De los beneficios", entre los artículos 15 y 16 el siguiente artículo 15 bis:
+"El Servicio de Bienestar, con cargo a sus propios recursos y de acuerdo a sus disponibilidades presupuestarias, podrá adquirir productos farmacéuticos e insumos de uso médico, tanto para el abastecimiento de las clínicas médicas o dentales que administre, de conformidad a lo dispuesto en el artículo 22 de este reglamento, como para su venta a sus afiliados y/o cargas familiares".
+2.- Agréguese en el artículo 17 letra h) a continuación de la frase "en el inciso 2º artículo 15º" la siguiente frase: "y en el artículo 15 bis de este reglamento".
