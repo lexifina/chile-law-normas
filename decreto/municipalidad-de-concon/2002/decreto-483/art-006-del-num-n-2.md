@@ -1,0 +1,1 @@
+Artículo 6º Se prohíbe la construcción o edificación de cualquier elemento señalado en el artículo 4º precedente, sobre lugares, edificios, construcciones, estructuras y otras declarados monumentos nacionales.
