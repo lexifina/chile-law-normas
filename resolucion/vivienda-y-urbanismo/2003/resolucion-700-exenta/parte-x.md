@@ -4,8 +4,8 @@ CONDICIONES GENERALES:
 2.- Ahorro Mínimo 20 UF.
 3.- Encuesta CAS (Optativa).
 4.- Crédito hipotecario: Tramitar Banca Privada.
-5.- Ahorro al 31 de octubre 2003.
-6.- Período de Postulación: 17 al 28 de noviembre de 2003.
+5.- Ahorro al 30 de noviembre 2003.
+6.- Período de Postulación: 1º al 15 de diciembre 2003.
 OFERTA 1.- Subsidio Habitacional Programa Vivienda Nueva Básica.
 Modalidad : Privada
 Comuna : Constitución
