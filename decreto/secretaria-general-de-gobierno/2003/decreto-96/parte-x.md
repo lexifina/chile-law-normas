@@ -1,0 +1,1 @@
+Modifíquese el decreto Nº 44 de 1º de abril de 2003, en el sentido que el nombramiento del Contraalmirante Gerardo Covacevich Castex, como Consejero del Instituto Nacional de Deportes debe ser a contar del día 7 de abril de 2003 y hasta el día 7 de abril de 2007.
