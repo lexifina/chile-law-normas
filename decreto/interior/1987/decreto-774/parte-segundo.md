@@ -1,0 +1,3 @@
+Artículo segundo.- Las pensiones de gracia que se conceden, se pagarán hasta que los beneficiarios cumplan 25 años de edad, siendo requisito indispensable para su cobro que al comienzo de cada año lectivo acrediten ser alumno regular de un plantel educacional.
+Facúltase a doña Jacqueline Chapiro García, madre de los menores, para cobrar la pensión de su hijo Tomás Arturo en su representación, hasta que el beneficiario cumpla 18 años de edad.
+El gasto que demande el presente Decreto Supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones complementarias del Presupuesto vigente del Tesoro Público.
