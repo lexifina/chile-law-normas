@@ -1,0 +1,1 @@
+Por resolución exenta N° 1.243, de fecha 08 de Septiembre de 1987, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, se autoriza a doña Uberlinda Hernández Valdés para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
