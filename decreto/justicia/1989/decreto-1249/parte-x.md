@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Instituto Chileno Norteamericano de Cultura de Valparaíso, con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso, y personalidad jurídica concedida por Decreto Supremo No.
+4.041 de fecha 13 de agosto de 1959, en los términos de que dan testimonio las escrituras públicas de fechas 18 de julio de 1988 y 26 de octubre de 1989, otorgadas ante los Notarios Públicos de Valparaíso, don Eduardo Bravo Ubilla y don Manuel Jordán López respectivamente.
