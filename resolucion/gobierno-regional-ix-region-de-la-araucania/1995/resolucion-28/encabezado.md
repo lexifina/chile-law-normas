@@ -1,0 +1,11 @@
+MODIFICA PLAN REGULADOR COMUNAL DE VICTORIA Núm. 28.- Temuco, 6 de julio de 1995.- Vistos:
+01) El Oficio Ord. N° 330, de 29 de marzo de 1995, del Sr. Secretario Regional Ministerial de Vivienda y Urbanismo IX Región, que aprueba modificaciones signadas en la Memoria explicativa con los N°s 1, 3, 4 y 6 del Plan Regulador y formula observaciones a las modificaciones N° 2 y 5.
+02) El Acuerdo N° 409 de fecha 01.06.95 adoptado en Sesión Ordinaria N° 50 del Consejo Regional IX Región. El cual no acoge las observaciones planteadas por la Seremi de Vivienda por no constituir éstas objeciones legales, según los fundamentos que en dicho acuerdo se expresan.
+03) El Acuerdo N° 222 de fecha 18 de julio de 1994, del Concejo Municipal de Victoria, y el Decreto N° 205 de fecha 17 de agosto de 1994 de la I. Municipalidad de Victoria.
+04) El Certificado S/N° de fecha 01.08.94 del Secretario Municipal de la Municipalidad de Victoria que acredita que el proyecto de modificaciones al Plan Regulador de la Comuna de Victoria, se expuso al público desde el 19 de mayo al 30 de junio de 1994 y su publicación se efectuó los días 18 y 24 de mayo en un diario de circulación regional y el día 18 de mayo en uno de circulación local.
+05) El Ord. 466 de 07.06.94 del Seremi de Agricultura IX Región a Ilustre Municipalidad de Victoria, en que señala que no existen observaciones que formular a las modificaciones propuestas.
+06) El Memorandum N° 47 del 13.06.95 del Secretario Ejecutivo del Consejo Regional del Gobierno Regional de la Araucanía, dirigido al señor Intendente de la IX Región y Ejecutivo del Gobierno Regional por el que adjunta un Certificado de igual fecha que acredita el acuerdo del Consejo Regional que aprobó la propuesta de modificaciones al Plan Regulador Comunal de Victoria.
+07) El artículo 20 letra "f", 36 letra "c" y 24 letra "o" de la Ley Orgánica Constitucional sobre Gobierno y Administración Regional.
+08) Lo dispuesto en los artículos 41, 42, 43, 44 y 45 de la Ley General de Urbanismo y Construcciones, Decreto Supremo N° 458 de 1976, y Ley N° 18.695 Orgánica Constitucional de Municipalidades.
+09) La Resolución 55 de 1992 de la Contraloría General de la República.
+R e s u e l v o:
