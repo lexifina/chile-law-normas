@@ -1,0 +1,5 @@
+LLAMA A POSTULAR EN PRIMER LLAMADO SERVIU AÑO 1998
+(Resolución)
+Temuco, 8 de abril de 1998.- Con esta fecha se ha dictado la siguiente:
+Núm. 215 exenta.- Vistos: Los D.S. Nº62 (V. y U.), de 1984, y Nº140 (V. y U.), de 1990, que reglamentan los sistemas habitacionales para Vivienda Básica y Progresiva, la resolución Nº055, de fecha 24/01/92, de la Contraloría General de la República, y el D.S. Nº397 (V. y U.), de 1976, que establece la forma de subrogar el cargo de Secretario Regional Ministerial de Vivienda y Urbanismo, dicto la siguiente:
+R e s o l u c i ó n:
