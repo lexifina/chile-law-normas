@@ -1,0 +1,2 @@
+Art. 22º Los comités señalados tendrán amplias facultades para verificar la autenticidad de los documentos y fidelidad de los antecedentes presentados por los postulantes.
+Podrán también, si lo estiman necesario, requerir mayores antecedentes y referencias de otras Instituciones o personas que las posean, las que serán consideradas en el concurso. La falsedad comprobada será causal suficiente para eliminar al afectado.

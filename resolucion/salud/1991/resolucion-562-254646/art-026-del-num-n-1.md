@@ -1,0 +1,3 @@
+Art. 26º El llamado a concurso deberá ser mediante aviso en el Diario Oficial, los días 1º o 15 de cada mes, o el primer día hábil siguiente, si aquellos fueren feriados, sin perjuicio de las medidas de difusión que el Director del Servicio de Salud estime conveniente.
+Entre la publicación en el Diario Oficial y el plazo de presentación de antecedentes, no podrá mediar un lapso inferior a ocho días.
+El aviso deberá contener a lo menos, la identificación del Servicio de Salud, el número de cargos por profesión y/o especialidad, los requisitos generales para su desempeño y la fecha y lugar de obtención de las bases del proceso de selección y recepción de antecedentes.
