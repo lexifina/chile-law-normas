@@ -1,0 +1,1 @@
+Prorrógase, a contar del 09 de abril de 1989, la designación, como representante del Consejo de Rectores de las Universidades Chilenas ante el H. Consejo de Calificación Cinematográfica, de don Isidoro Vásquez de Acuña.
