@@ -1,0 +1,6 @@
+AUTORIZA SORTEO QUE INDICA A BENEFICIO DEL INSTITUTO DON BOSCO DE PUNTA ARENAS
+Punta Arenas, 30 de Diciembre de 1987.- Con esta fecha, se ha decretado lo que sigue:
+Núm. 58.- Vistos:
+1.- Lo dispuesto en el Decreto del Ministerio del Interior Nº 955, publicado en el Diario Oficial de 24.06.74; modificado por el decreto del Ministerio del Interior Nº 1.309, publicado en el Diario Oficial de 21.09.74;
+2.- El Decreto del Ministerio del Interior Nº 969, publicado en el Diario Oficial de 22.08.75; y, 3.- El Oficio Ord. Nº 95/87 de 23.12.87 del Padre Director del Instituto Don Bosco, de Punta Arenas,
+Decreto:
