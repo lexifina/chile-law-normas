@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Investigación Tecnológica", que será también conocida por la sigla "INTEC-CHILE", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de enero y 30 de septiembre de 1993, otorgadas ante el Notario Público de Santiago, don Manuel Almarza Varas.
