@@ -1,0 +1,2 @@
+1º Agréguese a la citada resolución exenta Nº231/2000 la autorización a la empresa Sociedad de Transportes Los Halcones S.A., adjudicataria del servicio licitado Nº668, denominado Maipú-Américo Vespucio, representada por don Juan Pinto Zamorano para utilizar provisoriamente como terminal de buses el inmueble ubicado en Camino a Rinconada Nº5750, comuna de Maipú.
+2º En todo lo demás se aplicarán los mismos términos contenidos en la resolución exenta Nº231/2000 de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones.
