@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Evangélica Apostólica del Séptimo Día Espiritual", con domicilio en la provincia de Concepción Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 9 de Septiembre de 1980 y 18 de Junio de 1981, otorgadas ante el notario público de Concepción, don Jorge Condeza Vaccaro.
