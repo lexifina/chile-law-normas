@@ -1,0 +1,1 @@
+Publíquese el texto completo de esta resolución en el Diario Oficial, por cuenta y costo de la contribuyente.- Anótese, comuníquese y notifíquese, por carta certificada.- Norberto San Martín Soto, Director Regional.
