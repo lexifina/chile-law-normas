@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se cede a la Municipalidad de Coquimbo, para ensanche de la plaza pública de la ciudad, el sitio que el Fisco posee adyacente a dicha plaza i cuyos límites son los siguientes: por el Norte, con la plaza municipal; por el Sur, sitios i casas de la sucesion de don Tomas Millie; por el Oriente, con la calle Melgarejo; i por el Poniente, con la calle de Aldunate.
