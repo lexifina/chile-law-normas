@@ -1,0 +1,8 @@
+APRUEBA FIJACION LIMITE URBANO, VILLA PAJARITOS, PUYEHUE
+Núm. 88 afecta.- Puerto Montt, 8 de noviembre de 2001.- Vistos:
+a) El decreto exento Nº 860, de 07/05/2001, de la I. Municipalidad de Puyehue, por el cual se fija el límite urbano del Sector Pajaritos, comuna de Puyehue, que establece el área urbana en que funciona el Complejo Aduanero Fronterizo Cardenal Antonio Samoré, según el Plano Nº PA-01, denominado "Fijación Límite Urbano Villa Pajaritos", elaborado a escala 1:750, por la Dirección de Obras Municipales de la I.
+Municipalidad de Puyehue;
+b) La Res. Ex. Nº 669, de 02/08/01, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 25/07/01, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de fijación de límite urbano de Villa Pajaritos, comuna de Puyehue;
+c) El certificado Nº 101, de 26/10/01 del Secretario Ejecutivo del Core, que informa que en la sesión ordinaria Nº 23, de 25/10/01, el Core aprobó la fijación del límite urbano de la Villa Pajaritos, comuna de Puyehue;
+d) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por DS Nº 47 (V. y U.) de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nº 520 de 1996, de la Contraloría General de la República y el DS 547 del 19 de junio de 2001 de Interior, que me designa como Intendente Regional.
+R e s u e l v o:
