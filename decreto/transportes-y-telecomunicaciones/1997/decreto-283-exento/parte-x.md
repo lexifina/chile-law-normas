@@ -1,0 +1,1 @@
+Autorízase al Secretario Regional Ministerial de Transportes y Telecomunicaciones de la XI Región, para usar privativamente en el desempeño de sus funciones la camioneta Nissan, año 1995, patente única NG 5011-0, la cual podrá guardar en su domicilio particular ubicado en Villa San Ignacio, calle Don Bosco Nº 19 Coyhaique, adoptando los resguardos que procedan.
