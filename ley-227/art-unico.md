@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese al ítem 4.° de la partida 133 del presupuesto de Instruccion Pública, para adquisicion i publicacion de testos de instruccion primaria, un suplemento de la suma equivalente en moneda nacional, a sesenta i ocho mil quinientos francos.
