@@ -1,0 +1,1 @@
+Artículo único: Prohíbese el tránsito de todo tipo de vehículos por el puente Sifón Loncomilla, ubicado en el Camino Melozal a Linares, Rol L-32, desde la fecha de publicación en el Diario Oficial de la presente Resolución, hasta el 24 de Septiembre de 1994.
