@@ -1,0 +1,2 @@
+Tómese razón, regístrese y publíquese.- Jorge Valenzuela Durán, Coronel de Ejército, Ministro de Economía, Fomento y Reconstrucción, subrogante.- Patricio Carvajal Prado, Ministro de Defensa Nacional.- María Teresa Infante Barros, Ministro del Trabajo y Previsión Social, subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud..- Jorge Valenzuela Durán, Coronel de Ejército, Subsecretario de Economía, Fomento y Reconstrucción.
