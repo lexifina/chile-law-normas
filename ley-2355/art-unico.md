@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir la suma de quinientas libras esterlinas ( L 500) en los gastos que exija La concurrencia de Chile a los Congresos Internacionales de Riego, de Pueblo, Estado de Colorado; i de Secano, en Spocane, del Estado de Wáshington.
