@@ -375,16 +375,22 @@ operaciones aduaneras.
 4.Aeropuerto Permanente Paso de personas y todo tipo
 Internacional de operaciones aduaneras.
 El Tepual
-5.Paso Carirriñe Permanente Paso de personas y operaciones
-39°47'S de admisión y salida temporal
-71°40'W de mercancías por turistas,
-controladas en punto Panguipulli.
-6.Paso Huahum Permanente Paso de personas y todo tipo
-40°06'S de operaciones aduaneras,
-71°40'W controladas en punto Panguipulli.
-7. Paso Pérez Rosales Permanente Paso de personas y operaciones
-41°04'S de admisión y salida temporal
-71°49'W de mercancías por turistas.
+5.Paso Carirriñe Permanente Paso de personas y
+operaciones
+39°47'S de admisión y salida
+temporal
+71°40'W de mercancías por
+turistas.
+6.Paso Huahum Permanente Paso de personas
+y todo tipo
+40°06'S de operaciones aduaneras.
+71°40'W
+7. Paso Pérez Rosales Permanente Paso de personas y
+operaciones
+41°04'S de admisión y salida
+temporal
+71°49'W de mercancías por
+turistas.
 8. Paso Vuriloche Temporal Paso de personas y
 41°13'S operaciones de admisión y
 71°51'W salida temporal de mercancías
@@ -398,14 +404,17 @@ por turistas.
 11.Paso Futaleufú Permanente Paso de personas y todo tipo
 43°11'S de operaciones aduaneras.
 71°45'W
-12.Paso Río Encuentro Permanente Paso de personas y todo tipo
-43°35'S de operaciones aduaneras.
+12.Paso Río Encuentro Permanente Paso de personas y
+todo tipo
+43°35'S de operaciones
+aduaneras.
 71°45'W
-13.Panguipulli Permanente Paso de personas y todo tipo
-de operaciones aduaneras.
-14.Muelle en Permanente Paso de personas y
-Isla Quihua operaciones de exportación
-Comuna de Calbuco de astillas y rancho de naves.
+SUPRIMIDO
+13.Muelle en Permanente Paso de personas y
+Isla Quihua operaciones de
+exportación
+Comuna de Calbuco de astillas y rancho
+de naves.
 Ñ. SUJETOS A LA JURISDICCION DE LA ADUANA DE COIHAIQUE:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Las Pampas- Permanente Paso de personas y todo tipo
