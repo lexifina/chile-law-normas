@@ -1,0 +1,9 @@
+MODIFICA RESOLUCION Nº 909, DE 1996, EN EL SENTIDO DE ACTUALIZAR IDENTIFICACION Y DELIMITACION DE ACUIFEROS QUE ALIMENTAN VEGAS Y BOFEDALES DE LA II REGION DE ANTOFAGASTA
+Santiago, 8 de octubre de 2003.- Con esta fecha el Director General de Aguas ha resuelto lo que sigue:
+Núm. 529.- Vistos: Las resoluciones DGA Nº 909, de 28 de noviembre de 1996, y Nº 91, de 13 de febrero de 1997; el artículo 34 de la ley Nº 19.253; el estudio " Actualización Delimitación de Acuíferos que alimentan Vegas y Bofedales, Región de Antofagasta" , S.I.T. Nº 76, de diciembre de 2001; el Ord. DARH Nº 457 del 23 de junio de 2003; lo dispuesto en los artículos 58, 63 y 300, letra c) del Código de Aguas; y
+Considerando:
+Que, mediante resolución DGA Nº 909, de 1996, la Dirección General de Aguas identificó y delimitó las zonas que corresponden a acuíferos que alimentan áreas de vegas y de los llamados bofedales en las regiones de Tarapacá y Antofagasta, la que fue rectificada por la resolución DGA Nº 91 de 1997 en el sentido de precisar y aclarar que las coordenadas UTM Este y Norte de cada punto representativo a que se refiere ella, es en metros (Mts) y no en kilómetros (Kms);
+Que, en el Nº 3 de la citada resolución DGA Nº 909, se estableció que dicha identificación y delimitación era sin perjuicio de que en el futuro pudieran incorporarse nuevas zonas alimentadoras de vegas y bofedales ubicadas en dichas regiones;
+Que, este servicio suscribió un convenio con Conadi según resolución exenta DGA Nº 4.537 del 28 de diciembre de 2000 para la realización del proyecto " Actualización de acuíferos que alimentan vegas y bofedales, Región de Antofa-gasta" ;
+Que sobre la base del estudio referido y de las consultas realizadas, se procedió a actualizar la identificación y delimitación vigente.
+R e s u e l v o:
