@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia y para todos los efectos legales, en la Hoja de Servicios de doña Flor Acuña Riquelme, cinco años, un mes y veintiséis días, en que desempeñó ad honorem el cargo de Oficial Tercero del Segundo Juzgado de Mayor Cuantía de Santiago, desde el 2 de Enero de 1939 hasta el 28 de Febrero de 1944.
+Será de cargo de la beneficiaria el pago de las imposiciones correspondientes al tiempo que se reconoce en el inciso anterior y la Caja de Previsión respectiva deberá recibirlo, con un interés del 6% anual.
