@@ -10,6 +10,6 @@ Total 100
 Respecto de cada uno de estos criterios de selección, el proyecto que tenga la mejor calificación obtendrá como puntaje el valor máximo que se le ha asignado a ese criterio y el proyecto que tenga la menor calificación obtendrá cero punto. En cuanto a los proyectos con calificaciones intermedias, éstos obtendrán un puntaje producto de una relación lineal entre ambos extremos.
 A la suma de los puntajes obtenidos en estos cinco criterios se agregará un Puntaje asignado por el Jurado Regional, que no podrá ser superior a 20 puntos.
 La selección se efectuará por estricto orden de puntaje, escogiendo primeramente aquellos proyectos que cuenten con Certificado de Precalificación Definitiva y, de quedar recursos disponibles luego de seleccionar éstos, se elegirá también por estricto orden de puntaje, aquellos que cuenten con Certificado de Precalificación Condicionada.
-Recursos disponibles: 84.000 UF.
+Recursos disponibles: 105.000 UF.
 Proyectos ingresados al Banco de Proyectos: 4 de abril de 2003.
 Período de Postulación: Hasta el 30 de mayo de 2003.
