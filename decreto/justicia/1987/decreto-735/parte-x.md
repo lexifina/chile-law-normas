@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Recreativa y Deportiva Bellavista", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 26 de junio de 1986 y 30 de marzo de 1987, otorgadas ante los Notarios Públicos de Concepción, don Carlos Larenas Munita y don René Ramos Pazos, suplente del anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada entidad.
