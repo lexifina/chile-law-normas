@@ -1,0 +1,5 @@
+AGREGA DISPOSICION TRANSITORIA AL "MANUAL DE PROCEDIMIENTO DEL BANCO DE PROYECTOS DEL FONDO CONCURSABLE PARA PROYECTOS HABITACIONALES SOLIDARIOS"
+Santiago, 13 de junio de 2003.- Hoy se resolvió lo que sigue:
+Núm. 1.901 exenta.- Visto: El D.S. Nº 155 (V. y U.), de 2001 y sus modificaciones, que reglamenta el Otorgamiento de Subsidios Habitacionales mediante la Modalidad Fondo Concursable para Proyectos Habitacionales Solidarios; la resolución exenta Nº 2.587, de fecha 12 de julio de 2002, publicada en el Diario Oficial del 23 de julio de 2002 y sus modificaciones; y
+Considerando: La conveniencia de desarrollar un plan piloto para evaluar la operación de una modalidad que permita el endeudamiento por hasta el equivalente a 80 Unidades de Fomento en los proyectos a ser emplazados en comunas de características determinadas, como lo es por ejemplo, la comuna de Peñalolén en la Región Metropolitana, cuando dichos proyectos requieran de la adquisición de los terrenos necesarios para su desarrollo, dicto la siguiente
+R e s o l u c i ó n:
