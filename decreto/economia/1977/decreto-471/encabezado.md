@@ -1,0 +1,4 @@
+FIJA EL TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LA LEY SOBRE COMERCIO DE EXPORTACION Y DE IMPORTACION Y DE OPERACIONES DE CAMBIOS INTERNACIONALES
+Santiago, 17 de Octubre de 1977.- Hoy se decretó lo que sigue:
+Núm. 471.- En uso de las facultades que me confiere el decreto ley 1.327, de 1976, y teniendo presente lo dispuesto en el decreto 1.272, de 1961, del Ministerio de Economía, Fomento y Reconstrucción; en la ley 14.631; en el artículo 4º, de la ley 14.471; en los artículos 64 y 65, de la ley 15.020; en el artículo 1º de la ley 15.192; en el artículo 228, de la ley 16.640; en el decreto ley 326, de 1974; en el artículo 86, del decreto ley 825, de 1974; en los artículos 35 y 57, del decreto ley 1.078, de 1975; en el artículo 8º, del decreto ley 1.226, de 1975; en el decreto ley 1.349, de 1976; en el decreto ley 1.540, de 1976, y el decreto ley 1.675, de 1977,
+Decreto:
