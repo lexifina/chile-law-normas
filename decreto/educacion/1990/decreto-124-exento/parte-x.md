@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 124 de 09 de abril de 1990 se han aprobado, a contar del año escolar 1990, al Colegio de los Sagrados Corazones - Manquehue, programas especiales de estudio para las asignaturas y cursos que allí se señalan.
