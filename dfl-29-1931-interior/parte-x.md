@@ -1,0 +1,1 @@
+Apruébase el contrato celebrado entre el Gobierno de Chile, el Fisco, la Municipalidad de Santiago y las Compañías Chilenas de Electricidad Limitada y de Tracción y Alumbrado de Santiago, que consta de la escritura pública extendida con fecha 10 del actual, ante el Notario de Hacienda de Santiago, don Pedro N. Cruz.
