@@ -1,0 +1,1 @@
+Art. 2.o Los negocios que correspondan a la jurisdicción de los departamentos de Natales y Tierra del Fuego y que a la fecha de esta ley estuvieren radicados ante el Juez del departamento de Magallanes, y los que en éste interviniere a virtud de lo dispuesto en el artículo anterior, pasarán al conocimiento de los jueces de aquellos departamentos una vez que entren en funciones.
