@@ -1,6 +1,6 @@
 # Ley 7.868: DISPONE QUE A LOS EMPLEADOS DE NOTARIAS, CONSERVADORES DE BIENES RAICES, DE COMERCIO Y DE MINAS Y DE LOS ARCHIVOS JUDICIALES LES SERAN APLICABLES LAS DISPOSICIONES DEL CODIGO DEL TRABAJO Y LEYES COMPLEMENTARIAS RELATIVAS A LOS EMPLEADOS PARTICULARES CON LAS EXCEPCIONES QUE INDICA Y MODIFICA EL D. F. L. N.o 254 DE 1931
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25679&idVersion=1949-01-24>
-- Date: 1949-01-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de enero de 1949 (1949-01-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25679&idVersion=1981-08-14>
+- Date: 1981-08-14 (LeyChile (BCN), versión «Última Versión» vigente desde el 14 de agosto de 1981 (1981-08-14))
 - Text layer: html
 - Units: 26
