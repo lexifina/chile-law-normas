@@ -1,0 +1,1 @@
+Artículo 54.- Todo el material no aprovechado para su uso o comercialización, deberá destinarse al reforzamiento de las riberas, acordonándose paralelamente a éstas. La disposición de este material de rechazo deberá ser efectuada según las instrucciones del Departamento de Obras Fluviales de la Dirección Regional de Vialidad.
