@@ -1,0 +1,3 @@
+Artículo segundo.- Autorízase a los Ministerios del Interior y de Relaciones Exteriores para enviar a la República del Ecuador la ayuda que se indica:
+Ministerio del Interior: Enviará, a través de la Oficina Nacional de Emergencia, Onemi, una ayuda por un monto aproximado de $27.584.000.-, consistente en 60 carpas para seis personas cada una, 2.000 frazadas y 500 colchonetas, del stock de elementos de socorro que mantiene dicha Oficina.
+Ministerio de Relaciones Exteriores: Un aporte por un monto aproximado de $15.940.000.- (equivalentes a US$38.500 americanos), para los gastos propios del traslado y transporte de las especies mencionadas en la aeronave de la Fuerza Aérea de Chile.
