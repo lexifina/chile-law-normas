@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Industrial y Tecnológico de Valparaíso", que podrá usar la sigla "CORDIT" con domicilio en la provincia de Valparaíso Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 20 de noviembre de 1990 y 05 de agosto de 1991, otorgadas ante el Notario Público de Valparaíso, don Luis Enrique Fischer Yávar.
