@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO.- Para los efectos establecidos en los artículos 34 de este Reglamento y 8° letra b) de la Ley 17.383, se considerará que tienen la antigüedad de cinco años allí exigida los miembros de la actual Asociación de Laboratoristas Dentales, que a la fecha de promulgación de la referida ley, hayan cumplido este plazo, en calidad de socios activos.
