@@ -1,0 +1,1 @@
+Rectifíquese la resolución exenta Nº152, de 26 de marzo de 2003, en orden a que los recursos disponibles de dicho llamado son: 105.000 UF. Esta resolución se entenderá formar parte de la resolución que rectifica.
