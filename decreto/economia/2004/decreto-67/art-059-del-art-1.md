@@ -1,0 +1,1 @@
+Artículo 59: En caso que un consumidor que no es el cliente abandone el inmueble o instalación que recibe servicio y deje consumos y otras obligaciones derivadas del servicio de gas insolutos, la obligación morosa frente a la empresa de gas recaerá en el inmueble o instalación, salvo lo indicado en los artículos 13 y 70 de este reglamento.

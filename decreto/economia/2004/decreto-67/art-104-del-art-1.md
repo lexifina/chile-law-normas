@@ -1,0 +1,3 @@
+Artículo 104: Una copia del presente reglamento estará a disposición de los clientes y consumidores en las oficinas comerciales de las empresas y en su sitio en Internet, si lo tuviesen.
+Al momento de iniciar el servicio de gas o cada vez que un cliente o consumidor lo solicite, la empresa deberá informar al cliente o consumidor sobre dicha publicación y, si éste lo requiere, deberá entregarle sólo por una vez una copia impresa del presente reglamento.
+Las empresas estarán obligadas a entregar la información y respetar los plazos que la Superintendencia establezca para cumplir con esta disposición.".

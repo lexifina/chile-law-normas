@@ -1,0 +1,1 @@
+Artículo 58: Las concesionarias podrán aplicar, en los casos de mora en el pago de facturas o boletas de los servicios de gas por ella efectuados, el interés máximo convencional, definido en el artículo 6º de la ley Nº 18.010, vigente el día del vencimiento de la obligación respectiva y los gastos de cobranza de acuerdo a lo dispuesto por la ley Nº 19.496.
