@@ -1,0 +1,1 @@
+Anótese, comuníquese la presente Ordenanza a todos los Departamentos Municipales, a los Juzgados de Policía Local respectivos y a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República, cúmplase y hecho, archívese.- Patricio Cordero Barrera, Alcalde subrogante.- Alejandro Sánchez Magnoni, Secretario Municipal (S).
