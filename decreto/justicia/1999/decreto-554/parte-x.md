@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Padres y Amigos de Niños con Espina Bífida e Hidrocefalia de la Quinta Región'', la cual podrá usar también el nombre de ''Eben-Ezer'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de noviembre de 1997 y 22 de enero de 1999, ambas otorgadas en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
