@@ -1,0 +1,3 @@
+AUTORIZA A LA MUNICIPALIDAD DE PINTO, DEPARTAMENTO DE CHILLAN PARA TRANSFERIR GRATUITAMENTE AL FISCO EL TERRENO QUE SEÑALA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
