@@ -44,6 +44,7 @@ CAPITULO 3: PRECIOS
 Párrafo 1. Normas generales
 Párrafo 2. Transacciones entre Generadores
 Párrafo 3. Suministros de Empresas Generadoras a Empresas Distribuidoras y entre Empresas Distribuidoras
+Párrafo 4. Normas sobre Racionamiento.
 Párrafo 5. Ventas a Clientes Finales de Potencia Conectada Inferior a 2.000 Kw en Sistemas de más de 1500 Kw
 Párrafo 6. Ventas a Clientes Finales en Sistemas de tamaño igual o inferior a 1500 Kw
 TITULO VII MULTAS Y SANCIONES
