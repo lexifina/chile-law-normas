@@ -1,0 +1,3 @@
+1°.- Nómbrase, a contar del 19 de Julio de 1990, a doña Liliana Beatriz Mahn Schoepen, (RUT. 4.816.527-3), Administrador Público, en el cargo de Jefe de División, de la Planta de Directivos, grado 2° de la Escala Unica de Sueldos, en el Ministerio de Planificación y Cooperación.
+2°.- La persona antes mencionada por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada de conformidad con el artículo No. 14° de la ley No. 18.834, sin esperar la total tramitación de esta resolución.
+3°.- Impútese el gasto que demande la presente resolución a la Partida 010401, Subtítulo 2101001 "Personal de Planta", del Presupuesto vigente del Ministerio de Planificación y Cooperación.
