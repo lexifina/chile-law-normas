@@ -1,0 +1,2 @@
+1.- Dispónese la restitución administrativa a la Dirección General de Aeronáutica Civil, Jefatura Regional Austral, de la dependencia singularizada en la Letra a) de los Vistos, que ocupa la Sociedad "Transportes Aéreos Cabo de Hornos S.A.".
+2.- Publíquese el presente decreto, por una vez y a costa del organismo requirente, en el Diario Oficial de la República y en el Diario "La Prensa Austral" de Punta Arenas.-
