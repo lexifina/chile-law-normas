@@ -1,1 +1,1 @@
-Artículo quinto transitorio.- Facúltase al Director para que liquide los actuales negocios u operaciones comerciales de la Superintendencia de Abastecimientos y Precios, debiendo dar cuenta de su cometido a la Contraloría General de la República.
+Artículo 5° transitorio. Facúltase al Director para que liquide los actuales negocios u operaciones comerciales de la Superintendencia de Abastecimientos y Precios, debiendo dar cuenta de su cometido a la Contraloría General de la República.
