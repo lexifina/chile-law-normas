@@ -1,0 +1,3 @@
+1.- Derógase el decreto supremo N° 357, de 8 de Abril de 1983, del Ministerio de Justicia.
+2.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Santiago College Alumnae Association", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por decreto supremo N° 5.186, de fecha 20 de Octubre de 1955, en los términos de que dan testimonio las escrituras públicas de fechas 20 de Abril de 1981 y 10 de Marzo de 1983, otorgadas ante el Notario Público de Santiago, don Camilo Valenzuela Riveros.
+3.- Declárase que de conformidad a las reformas aprobadas por el presente decreto, en lo sucesivo la entidad se denominará "Santiago College Alumni Association".
