@@ -1,0 +1,1 @@
+Artículo 18°.- La Condecoración será otorgada por decreto supremo del Ministerio del Interior, el que será publicado en el Diario Oficial y en el que se expresarán los fundamentos por los cuales se otorga la distinción.
