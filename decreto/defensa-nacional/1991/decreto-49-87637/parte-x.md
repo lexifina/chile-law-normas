@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Sr. Ministro del Interior, don Enrique Krauss Rusque, RUN 2.932.994-K, por el período comprendido entre el 22 y el 27 de Agosto de 1991, ambas fechas inclusive.
