@@ -1,0 +1,1 @@
+Acéptase por parte de Chile las estipulaciones de la Convención Universal de Correos celebrada en Paris el 1.° de enero de 1878, i autorízase al Presidente de la República para que presta la adhesión definitiva de Chile a dicha Convención.
