@@ -1,0 +1,1 @@
+Décimo primero.- La selección de las Entidades Auditoras que ingresarán al registro y se les asignará la función de certificadores, se realizará en función de la mejor propuesta económica y de implementación técnica.
