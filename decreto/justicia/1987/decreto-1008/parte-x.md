@@ -1,0 +1,4 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Pesca y Caza Los Piuquenes de Saladillo", con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testirnonio el instrumento protocolizado bajo el No. 490, con fecha 22 de septiembre de 1986 y la escritura pública otorgada el 29 de septiembre de 1987, ambos ante el Notario Público de Santiago, don Humberto Quezada Moreno.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar estricto cumplimiento a las normas que regulan el ejercicio de la pesca y caza deportiva, como asimismo a las disposiciones sobre protección de la flora y fauna silvestre y del medio ambiente en general.
+4.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
