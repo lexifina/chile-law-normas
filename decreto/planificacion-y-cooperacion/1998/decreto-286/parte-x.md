@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Guillermo Vidal Hurtado, al cargo de integrante del Consejo del Fondo Nacional de la Discapacidad, en representación de la Corporación de Ayuda al Niño Limitado - Coanil.
