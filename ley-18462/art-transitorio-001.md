@@ -1,0 +1,1 @@
+Artículo transitorio.- Los empleadores que a la fecha de vigencia de esta ley contraten trabajadores portuarios eventuales, deberán acreditar ante la Autoridad Marítima el cumplimiento de los requisitos establecidos en el artículo 218-A del Código del Trabajo en el plazo de tres meses contados desde la fecha de dictación del reglamento a que se refiere dicha norma.
