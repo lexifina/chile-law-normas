@@ -1,0 +1,3 @@
+MODIFICA LA LEY N° 9,328, RELACIONADA CON LA TRANSFERENCIA A DIVERSAS INSTITUCIONES DE LOTES DE TERRENOS UBICADOS EN RETIRO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
