@@ -1,0 +1,1 @@
+Rectifícase la resolución exenta No. 19, de 28 de Octubre de 1986, en el sentido que en la comuna de Río Hurtado la Junta Inscriptora que se indicaba con sede en Pichasca, funcionará en la localidad de Samo Alto.
