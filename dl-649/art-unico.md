@@ -1,0 +1,3 @@
+Artículo único.- Reincorpórase al servicio activo de Carabineros de Chile al ex abogado Jefe de Sección (Va. Categoría) don Eliseo Rivera González, a contar desde el 1.o de Agosto de 1974.
+La reincorporación de este profesional, desde la fecha señalada, es en el empleo de Teniente Coronel de Justicia (Va. Categoría), grado equivalente al que desempeñó anteriormente en el Escalafón del Personal Letrado de Carabineros de Chile.
+El interesado ocupará en el respectivo escalafón el último lugar de los de su grado, conforme al artículo 30.o del decreto con fuerza de ley N.o 2, de 1968, del Ministerio del Interior, y sus modificaciones posteriores.
