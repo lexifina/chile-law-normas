@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador a la historiadora y académica italiana señora María Rosaria Stabili, por su destacada trayectoria y aporte a la historia y su significativo apoyo al intercambio cultural entre nuestro país e Italia.
