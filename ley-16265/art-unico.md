@@ -1,0 +1,1 @@
+Artículo único.- Concédese a don Juan Cifuentes Grez, para todos los efectos legales, amnistía por el delito a que fue condenado por sentencia de la Corte de Apelaciones de Talca, de fecha 21 de Diciembre de 1956, que revocó, en parte, y confirmó en otra, la sentencia dictada por el Juzgado de Lontué, con fecha 6 de Octubre de 1956.
