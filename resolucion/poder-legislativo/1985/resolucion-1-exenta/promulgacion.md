@@ -1,0 +1,1 @@
+Comuníquese a la Contraloría General de la República y publíquese en el Diario Oficial.- César Raúl Benavides Escobar, Teniente General de Ejército, Miembro de la Junta de Gobierno, Presidente IV Comisión Legislativa.
