@@ -1,0 +1,1 @@
+Artículo único: Amplíase Decreto Exento No. 121, de 1989, en el sentido de autorizar al Instituto Profesional AIEP para impartir docencia en las áreas de Tecnología, Arte y Ciencias Sociales, exceptuándose aquellas carreras que la Ley reserva exclusivamente a las Universidades. Lo anterior, sin perjuicio de la autorización otorgada por Decreto Exento No. 121, de 1989.
