@@ -1,0 +1,3 @@
+1.- Aclárase el Artículo 14 de la Ordenanza Municipal No. 2, sobre "Derechos Municipales por Concesiones, Permisos y Servicios" en el sentido de que al referirse esta norma a vehículos, debe entenderse como tales a los móviles motorizados de cuatro o más ruedas.
+2.- Fíjase los gastos de bodegaje de los vehículos que a continuación se indican, en los montos que se señalan:
+a) Bicicletas y Triciclos 0.07 UTM. Mensual b) Bicimotos, Motonetas y Motos 0.10 UTM. Mensual c) Carretones de Tracción Humana 0.05 UTM. Mensual 3.- Los gastos establecidos en el presente Decreto, se aplicarán a contar de su publicación en el Diario Oficial.
