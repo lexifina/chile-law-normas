@@ -1,0 +1,1 @@
+Artículo único. Declárase que el sentido de la ley 12,662, fue el de otorgar a la interesada el derecho a reliquidar su jubilación y desahucio y la clasificación por años de servicios que le correspondió mientras estuvo en funciones.
