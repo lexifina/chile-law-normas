@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 388, DE 1995
+Núm. 44.- Santiago, 13 de febrero de 2003.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 10.336, Nº 18.575, Nº 19.653, Nº 19.713, Nº 19.822, Nº 19.849, Nº 18.892 Ley General de Pesca y Acuicultura, cuyo texto refundido, coordinado y sistematizado fue fijado por D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 388 de 1995, del Ministerio de Economía, Fomento y Reconstrucción.
+D e c r e t o:
