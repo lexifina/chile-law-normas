@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Josefa Arancibia, viuda del cabo primero de Ejército, don Wenceslao Barrios, una pension mensual de diez pesos, que disfrutará con arreglo a la lei de montepío militar".
