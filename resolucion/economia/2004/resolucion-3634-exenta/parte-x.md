@@ -1,0 +1,2 @@
+Por resolución exenta Nº 3.634, de 23 de diciembre de 2004, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº 766 de 1993, de esta Subsecretaría, que autorizó a Pesquera Friosur S.A., hoy PESQUERA FRIOSUR VII S.A., para desarrollar actividades pesqueras extractivas con la nave "Friosur VII", en el sentido de incorporar la siguiente característica náutica:
+Capacidad de Bodega 476,63 m3
