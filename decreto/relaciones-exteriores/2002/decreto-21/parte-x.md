@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 8 días, a contar del 27 de enero y hasta el 3 de febrero del año 2002, para que reemplace a la señora María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores, a doña Michelle Bachelet Jeria, Ministra de Defensa Nacional.
