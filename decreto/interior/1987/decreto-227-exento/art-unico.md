@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese, en su artículo 1°, la designación del Mayor General Sr. Claudio López Silva, RUN No. 1.852.784, como Jefe Titular de la Defensa Nacional en la Región de Magallanes y Antártica Chilena, designándose en su reemplazo al Brigadier General don Mario Navarrete Barriga, RUN No. 2.711.310-9.
