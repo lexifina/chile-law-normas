@@ -1,2 +1,1 @@
-Artículo 2.o Si llamado a concurso, no se presentaren interesados para ocupar cualesquiera de los cargos que se declaren técnicos por la presente ley, podrá nombrarse en ellos, en calidad de interinos, aun cuando no reúnan los requisitos exigidos en el artículo 3.o de esta ley, a funcionarios del Servicio que posean las condiciones necesarias de experiencia e idoneidad que requiera el cargo.
-En estos casos el interinato será prorrogable siempre que subsistieren las causas que motivaron este nombramiento. Transcurridos dos años de interinato el funcionario podrá optar al concurso aun cuando no reúna los requisitos respectivos.
+Artículo 2.o DEROGADO

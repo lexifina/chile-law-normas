@@ -1,1 +1,1 @@
-Artículo 6.o Los encasillamientos originados por esta ley se harán efectivos a la fecha de su vigencia y deberán estar afinados dentro de un plazo de sesenta días, contados desde la publicación de esta ley en el "Diario Oficial".
+Artículo 6.o DEROGADO

@@ -1,1 +1,1 @@
-Artículo 9.o Las personas que actualmente ocupan los cargos de Jefe Administrativo y Jefe del Departamento Asesor de la Secretaría y Administración General del Ministerio de Justicia, continuarán desempeñándolos sin necesidad de nuevo nombramiento; pero, una vez que vaque el último de los cargos señalados, su provisión deberá recaer en un Abogado".
+Artículo 9.o DEROGADO
