@@ -1,0 +1,1 @@
+Artículo único: Decláranse rurales para efectos del servicio público telefónico, de acuerdo a lo establecido por el artículo 6º del decreto Nº 50 de 1987, del Ministerio de Transportes y Telecomunicaciones, las localidades de Vichuquén y Llico, pertenecientes a la comuna de Vichuquén, provincia de Curicó, VII Región.
