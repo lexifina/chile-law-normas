@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO LOS DIAS SABADO EN LA TARDE, DOMINGO Y FESTIVOS, EXENTO DE USAR EL DISCO DISTINTIVO
+Santiago, 15 de mayo de 2001.- Hoy se decretó lo que sigue:
+Núm. 611 exento.- Visto: El oficio ord. (ADM) Nº083/536 de fecha 18 de abril de 2001 de la Sra. Gobernadora Provincial de Bío Bío; lo dispuesto en el artículo 1º y 3º del decreto ley Nº 799, de 1974 y sus modificaciones; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia y en la resolución Nº 520, de 1996, que fijo el texto refundido de la resolución Nº 55 y sus modificaciones, de la Contraloría General de la República, y Considerando: Que para el mejor cumplimiento de las funciones inherentes al quehacer provincial y atendidas razones de seguridad propias del cargo de la Sra. Gobernadora Provincial de Bío Bío,
+D e c r e t o:
