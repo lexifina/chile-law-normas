@@ -1,0 +1,1 @@
+Por resolución exenta No. 56, de fecha 08 de Enero de 1988, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, se autoriza a don Edison Jorge Ponce Correa, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
