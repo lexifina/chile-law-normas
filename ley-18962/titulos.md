@@ -7,6 +7,6 @@ Párrafo 2° Del Consejo Superior de Educación y del Sistema de Acreditación
 Párrafo 3° Del reconocimiento oficial de las universidades
 Párrafo 4° Del reconocimiento oficial de los institutos profesionales
 Párrafo 5° Del reconocimiento oficial de los Centros de Formación Técnica
-Párrafo 6° Del reconocimiento oficial de los títulos y grados que otorgan los Establecimientos de Educación Superior de las Fuerzas Armadas y de Carabineros
+Párrafo 6° Del reconocimiento oficial de los títulos y grados que otorgan los establecimientos de educación superior de las Fuerzas dependientes del Ministerio de Defensa Nacional.
 TITULO IV Normas Finales
 Artículos Transitorios
