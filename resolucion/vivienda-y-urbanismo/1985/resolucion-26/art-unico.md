@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el DS N° 212, de Vivienda y Urbanismo, de 28 de Diciembre de 1984, publicado en el Diario Oficial de 02 de Febrero de 1985, en el sentido de corregir el error numérico manifiesto contenido en el primer Párrafo de su artículo único sustituyéndo el número "I" que sigue a la expresión Título, por el número "II".
