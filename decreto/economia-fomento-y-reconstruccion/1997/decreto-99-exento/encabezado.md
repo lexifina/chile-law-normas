@@ -1,0 +1,6 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA, DE EMPRESA METROPOLITANA DE OBRAS SANITARIAS
+Núm. 99 exento.- Santiago, 3 de marzo de 1997.- Visto: Artículos Nºs 1º y 3º del DL. Nº 799 de 1974, modificado por el DFL. Nº 12-2.345 de 1979; Artículo 1º Número 7 del Decreto Supremo Nº 654 de 1994, del Interior y sus modificaciones; Circular Nº 35.593 de 1995 y Resolución Nº 55 de 1992, y sus modificaciones, de la Contraloría General de la República; Oficio Segpres (D. Ejec.) Nº 225 de 1994; Ord. Nº 00265 de 1997, de Corfo, y antecedentes que se acompañan.
+Considerando:
+Que, la Empresa Metropolitana de Obras Sanitarias - EMOS S.A. - , filial de la Corporación de Fomento de la Producción, ha solicitado autorización para que varios vehículos de su propiedad puedan circular en días Sábados, Domingos y Festivos, exentos de usar el disco fiscal distintivo a que se refiere el artículo 3º del DL. Nº 799 de 1974, el cual será reemplazado por el logotipo de la Empresa - EMOS S.A.
+Que, lo antes solicitado se basa en la necesidad de generar una imagen corporativa más acorde con la calidad de Sociedad Anónima regida por las normas del derecho privado, y además con el fin de contribuir a una mejor atención e identificación ante situaciones de emergencias que se pudieran producir en la zona.
+D e c r e t o:
