@@ -1,0 +1,1 @@
+Artículo 17º.- En los demás aspectos, y en lo que resulten aplicables, el sistema se regirá por las disposiciones del DFL Nº 120, de 1960, Ley Orgánica de Polla Chilena de Beneficencia S.A., y del D.L. Nº 1.298, de 1975 y su Reglamento.".
