@@ -1,0 +1,2 @@
+Delégase en los Secretarios Regionales Ministeriales de Vivienda y Urbanismo la facultad de firmar, por orden del Ministro de Vivienda y Urbanismo, en los términos que señala el inciso tercero del artículo 43 de la ley N° 18.575, las resoluciones que aprueben las nóminas de beneficiarios de los Programas Especiales a que se refiere el DS N° 235 (V. y U) de 1985.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
