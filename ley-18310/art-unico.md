@@ -1,0 +1,1 @@
+Artículo único.- Intercálase, en el artículo 7° del decreto ley N° 249, de 1974, en la parte correspondiente a la asignación de zona de la provincia de Tarapacá, entre las expresiones "Putre" y "Alzérreca", la palabra "Pacollo", seguida de una coma.
