@@ -1,0 +1,6 @@
+# Decreto 187 de 1980, Ministerio de Defensa Nacional: DECLARA DIA NACIONAL DEL DEPORTE Y LA RECREACION
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=261640&idVersion=1980-11-04>
+- Date: 1980-11-04 (LeyChile (BCN), versión «Única» vigente desde el 4 de noviembre de 1980 (1980-11-04); publicada en el Diario Oficial el 4 de noviembre de 1980, promulgada el 8 de octubre de 1980)
+- Text layer: html
+- Units: 1
