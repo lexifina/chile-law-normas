@@ -1,0 +1,1 @@
+Déjase sin efecto las disposiciones municipales que hayan regulado el sentido de circulación en la calle Alessandri de la ciudad de Coquimbo la que, a contar de la fecha de vigencia de la presente resolución, tendrá sentido bidireccional entre las calles Darío Salas y Cardenal Caro.
