@@ -1,0 +1,2 @@
+Déjase sin efecto el decreto alcaldicio Nº 1.861 de fecha 8 de julio de 2004, estableciéndose doble sentido de tránsito para la calle Consistorial, de acuerdo a lo solicitado por el Director de Tránsito y Transporte Público, en su oficio ord. Nº 475, de fecha 19 de agosto del presente año.
+Publíquese un extracto del presente decreto en el Diario Oficial y en aquel de mayor circulación nacional, y remítase copia del mismo a la 13ª Comisaría de Carabineros.
