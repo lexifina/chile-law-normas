@@ -1,0 +1,2 @@
+Disposiciones transitorias
+Artículo 1°.- Los instaladores de gas inscritos en el Registro de Profesionales de la Superintendencia, en las Clases A y B, con anterioridad a la publicación en el Diario Oficial de este reglamento, serán asimilados a las Clases 1, 2 ó 3, según lo establecen los requisitos de titulación de este reglamento, con excepción de los profesionales con título de arquitecto o de constructor civil, quienes se regirán por lo establecido en el inciso segundo del artículo 1° de este reglamento.

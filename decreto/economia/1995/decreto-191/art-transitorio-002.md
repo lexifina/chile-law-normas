@@ -1,0 +1,1 @@
+Artículo 2°.- A los instaladores de gas que tengan licencia de primera o segunda categoría, les corresponderá obtener la licencia clase 2 o clase 3, respectivamente, en el momento de efectuar la renovación.
