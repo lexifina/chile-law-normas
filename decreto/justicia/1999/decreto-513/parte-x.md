@@ -1,1 +1,1 @@
-Fíjase en $2.000.- el valor que se cobrará por el documento denominado: ''Título de Viaje para Extranjero'', que otorga el Servicio de Registro Civil e Identificación, el que estará afecto a los reajustes contemplados en los procedimientos en vigencia.
+Fíjase en $2.050.- el valor que se cobrará por el documento denominado: ''Título de Viaje para Extranjero'', que otorga el Servicio de Registro Civil e Identificación, el que estará afecto a los reajustes contemplados en los procedimientos en vigencia.
