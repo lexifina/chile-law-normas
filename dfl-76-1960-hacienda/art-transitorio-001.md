@@ -1,0 +1,1 @@
+Artículo 1.o Mientras el Presidente de la República determine el precio máximo de las parcelas, en conformidad a lo dispuesto en el inciso penúltimo del artículo 41.o, continuarán en vigor los precios máximos actualmente vigentes.
