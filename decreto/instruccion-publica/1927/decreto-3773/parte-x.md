@@ -1,0 +1,1 @@
+Declárase que en lo sucesivo los establecimientos denominados: Observatorio Astronómico, Observatorio Sismolójico e Instituto de Meteorolojía i Jeofísica, pasarán a depender de la Facultad de Matemáticas ui Ciencias Naturales.
