@@ -1,0 +1,1 @@
+Artículo 19°.- Infórmese a la Intendencia Regional, publíquese en el Diario Oficial de la República, transcríbase a las diferentes reparticiones municipales y archívese.- Raúl Fuentealba González, Alcalde de Quillón.- Mario Osorio Merino, Secretario Municipal.
