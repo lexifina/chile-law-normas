@@ -408,8 +408,7 @@ calificados.
 5.- Los tratamientos de desinfección con sustancias fungicidas deberán realizarse por método Slurry o Nebulización.
 6.- Se aceptarán como tratamiento fumigatorio contra insectos de la familia Bruchidae las siguientes alternativas:
 a) Fumigación con Bromuro de Metilo en las siguientes dosis y tiempos de exposición.
-24 grs/m3/24 horas con temperaturas entre 10 y 19°C
-o
+24 grs/m3/24 horas con temperaturas entre 10 y 19°C o
 16 grs/m3/24 horas con temperaturas de 20°C
 b) Fumigación con fosfamina, en las siguientes dosis y tiempo de exposición según temperatura 2,5 grs. de PH3/m3 por:
 7 días 12 - 15°C
@@ -429,8 +428,7 @@ Dosis (Gr./m3) Tiempo de exposición Temperatura del
 Para los géneros Medicago y Sorghum, también se considera efectivo el tratamiento de fumigación con fosfamina en las siguientes dosis y tiempo de exposición:
 * 4,4 gr de PH3/m3 a 29,5°C por 72 horas.
 8.- En los casos, en los que se solicite tratamiento fumigatorio contra Trogoderma granarium y especies de insectos de la familia Bruchidae, es válido para estas últimas el que se efectúa contra Trogoderma granarium.
-9.- Los siguientes géneros de especies forrajeras o césped deberán ser regulados caso a caso, según especie: Agropyron (Poaceae), Atriplex (Chenopodiacea),
-Brachiaria (Poaceae), Digitaria (Poaceae), Eragrostis (Poaceae), Lespedeza (Fabaceae).
+9.- Los siguientes géneros de especies forrajeras o césped deberán ser regulados caso a caso, según especie: Agropyron (Poaceae), Atriplex (Chenopodiacea), Brachiaria (Poaceae), Digitaria (Poaceae), Eragrostis (Poaceae), Lespedeza (Fabaceae).
 Otras especies de géneros considerados en esta resolución también deberán ser regulados caso a caso, según especie.
 10.- Las semillas que presenten modificaciones o manipulaciones genéticas, deberán solicitar el permiso de internación respectivo en el Departamento de Protección Agrícola del Servicio.
 11.- Las muestras de semillas deberán someterse a los mismos requerimientos que los embarques comerciales. Podrá, excepcionalmente, estudiarse caso a caso la condición de ingreso para material de investigación y ante petición expresa de los interesados.
