@@ -1,0 +1,1 @@
+Artículo 1º: Delégase en los Secretarios Regionales Ministeriales de Educación, la facultad de aprobar, bajo la fórmula "Por Orden del Presidente de la República", los convenios para la ejecución de las Propuestas de Desarrollo Educativo e Institucional que se celebren durante el año 1997.
