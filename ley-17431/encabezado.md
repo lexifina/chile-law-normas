@@ -1,0 +1,3 @@
+AUTORIZA A LA UNIVERSIDAD AUSTRAL DE CHILE PARA ORGANIZAR EL CENTRO DE INVESTIGACIONES QUE INDICA Y MODIFICA LAS LEYES QUE SEÑALA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
