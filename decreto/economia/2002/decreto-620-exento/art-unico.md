@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el decreto exento Nº 944 de 2001, del Ministerio de Economía, Fomento y Reconstrucción, que estableció los límites máximos de captura por armador para la unidad de pesquería del recurso Merluza de cola Macruronus magellanicus, en el área marítima comprendida entre el límite norte de la V Región y el límite sur de la X Región, individualizada en la letra f) del artículo 2º de la ley Nº 19.713, conespondientes al año 2002, en el sentido de señalar que el límite máximo de captura del armador Pesquera Cazador S.A., expresado en toneladas, es el siguiente:
+Armador Ene-Jun Jul-Dic
+Cazador S.A. Pesq. 2.110,365 2.146,226 4.256,591
