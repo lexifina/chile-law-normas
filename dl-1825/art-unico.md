@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Delia Mercedes Urrutia Uribe el período comprendido entre el 1º de Septiembre de 1964 al 31 de Diciembre de 1973, en que se desempeñó como contratada a honorarios en la Central Odontológica del Ejército, para todos los efectos legales.
+El integro de las imposiciones correspondientes a dicho período serán de cargo de la interesada y la Caja de Previsión de la Defensa Nacional procederá a su recepción.
