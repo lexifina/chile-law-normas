@@ -1,1 +1,0 @@
-Artículo único.- Modificase el decreto exento N° 197/82 en el sentido de que el organizador del Instituto Profesional "Escuela de Comunicación" es la Sociedad "Mónica Herrera Cerda y Eliana Cantarero Aparicio Ltda. en vez de "Sociedad Mónica Herrera Cerda, y Jorge Cerveró Reyes Ltda."
