@@ -103,8 +103,7 @@ FE Parámetro de enmallamiento para ajuste de
 costo de inversión aplicable a tramo 'i'.
 (p.u.).
 kmi es la longitud de cada tramo i, calculada de
-acuerdo a lo indicado en 2.2 expresada en
-kilómetros.
+acuerdo a lo indicado en 2.2 expresada en kilómetros.
 Estos cargos permiten obtener los factores de penalización de energía y de potencia en estos nudos e incorporan todos los costos de inversión, operación, mantenimiento, y pérdidas de potencia y energía en las instalaciones. Los valores para CBTE, CBLE, CBTP, y CBLP se indican a continuación. Por definición, los precios de nudo en subestaciones primarias de distribución no incluirán cargos por transporte de energía ni cargos por transporte de potencia en niveles de tensión de distribución.
 Valor de CBTE(%) desde la tensión señalada en 1.1:
 Sistema Interconectado del Norte Grande
@@ -239,13 +238,15 @@ diente 30 KV
 Puerto 0 0 0 0
 Porvenir
 Valor de CBLP ( $/kw/mes/km)
-VER DIARIO OFICIAL DE 31.10.2001, PAGINA 3
-En aquellas subestaciones de generación-transporte no principales, con niveles de tensión inferiores a 154 kV pero ubicadas en zonas geográficas en las cuales existan líneas de 154 kV ó de 220 kV, los precios de nudo estarán adicionalmente limitados a los valores máximos que resultan de evaluar a través del procedimiento señalado en el punto 2.3 de las Condiciones de Aplicación de dicha posibilidad de suministro, denominados costos de conexión directa.
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 3 En aquellas subestaciones de generación-transporte no principales, con niveles de tensión inferiores a 154 kV pero ubicadas en zonas geográficas en las cuales existan líneas de 154 kV ó de 220 kV, los precios de nudo estarán adicionalmente limitados a los valores máximos que resultan de evaluar a través del procedimiento señalado en el punto 2.3 de las Condiciones de Aplicación de dicha posibilidad de suministro, denominados costos de conexión directa.
 Coeficiente FE.
 El valor del parámetro FE a aplicar en un tramo de línea se obtendrá de la siguiente tabla, para cada uno de los tramos de las líneas de 110 kV que se indican en el cuadro a) y que forman parte de la ruta para la determinación del precio en los puntos de inyección a distribución que se indican en el cuadro b).
 El valor del parámetro FE será igual a 1,0 en los siguientes casos:
-. Para el resto de las líneas de transmisión secundaria del sistema.
-. Para los tramos de líneas de 110 kV que se indican en a) pero que no forman parte de la ruta que determina el precio en los puntos del cuadro b).
+. Para el resto de las líneas de transmisión
+secundaria del sistema.
+. Para los tramos de líneas de 110 kV que se indican
+en a) pero que no forman parte de la ruta que
+determina el precio en los puntos del cuadro b).
 Cuadro a)
 Línea Factor FE
 Cerro Navia - San Cristóbal 110 Kv 1,707
@@ -256,8 +257,7 @@ Buin - Lo Espejo 110 kV 1,707
 Lo Espejo - Ochagavía 110 kV 1,707
 Ochagavía - Florida 110 kV 1,707
 Chena - Cerro Navia 110 kV 1,707
-Cuadro b)
-Punto Inyección a Distribución
+Cuadro b) Punto Inyección a Distribución
 S/E ALONSO DE CORDOVA
 S/E ANDES
 S/E APOQUINDO
@@ -330,10 +330,7 @@ Temuco 1,90 1,63 5,39 8,92
 Valdivia 1,90 1,63 7,71 11,24
 Puerto Montt 1,90 1,63 8,09 11,62
 Pugueñún 1,90 1,63 8,09 11,62
-(*) Se refiere a la indisponibilidad en puntos de
-retiro alimentados desde las líneas de transmisión
-detalladas en la tabla del Coeficiente FE en el
-punto 1.2
+(*) Se refiere a la indisponibilidad en puntos de retiro alimentados desde las líneas de transmisión detalladas en la tabla del Coeficiente FE en el punto 1.2
 Sistema Coyhaique
 Subestación Indispo- Indispo- Indispo- Indispo-
 Principal nibilidad nibilidad nibilidad nibilidad
@@ -369,28 +366,25 @@ horas/año horas/año
 Puerto 8,00 0,00 0,00 8,00
 Porvenir
 En los puntos de conexión a concesionarios de servicio público de distribución, la indisponibilidad aceptable en horas anuales será igual a la indicada en la columna denominada Indisponibilidad Total de los cuadros presentados en este punto 1.3.
-1.4 Fórmulas de indexación
-Las fórmulas de indexación aplicables a los precios de nudo son los siguientes:
-a) Subestaciones principales del Sistema Interconectado Central
-Precio por potencia en la más alta tensión de la subestación principal =
-VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4
-Precio de la energía en la más alta tensión de la subestación principal =
-VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4
-b) Subestaciones principales del Sistema Interconectado del Norte Grande
-Precio por potencia en la más alta tensión de la subestación principal =
-b.1) Subestaciones principales Crucero, Antofagasta y Mejillones
-VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4 b.2) Subestaciones principales Arica y Pozo Almonte VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4 b.3) Subestaciones principales Arica, Pozo Almonte, Crucero, Antofagasta y Mejillones.
-Precio de la energía en la más alta tensión de la subestación principal =
-VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4 c) Subestación principal del Sistema Coyhaique Precio por potencia en la más alta tensión de la subestación principal =
-VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4
-Precio de la energía en la más alta tensión de la subestación principal =
-VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4
-d) Subestación principal del Sistema Punta Arenas
+1.4 Fórmulas de indexación Las fórmulas de indexación aplicables a los precios de nudo son los siguientes:
+a) Subestaciones principales del Sistema
+Interconectado Central
 Precio por potencia en la más alta tensión de la subestación principal =
 VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4 Precio de la energía en la más alta tensión de la subestación principal =
-VER DIARIO OFICIAL DE 31.10.2001, PAGINA 5 e) Subestación principal del Sistema Puerto Natales Precio por potencia en la más alta tensión de la subestación principal =
-VER DIARIO OFICIAL DE 31.10.2001, PAGINA 5
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4 b) Subestaciones principales del Sistema Interconectado del Norte Grande
+Precio por potencia en la más alta tensión de la subestación principal =
+b.1) Subestaciones principales Crucero, Antofagasta y Mejillones
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4
+b.2) Subestaciones principales Arica y Pozo Almonte
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4
+b.3) Subestaciones principales Arica, Pozo Almonte, Crucero, Antofagasta y Mejillones.
 Precio de la energía en la más alta tensión de la subestación principal =
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4 c) Subestación principal del Sistema Coyhaique Precio por potencia en la más alta tensión de la subestación principal =
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4 Precio de la energía en la más alta tensión de la subestación principal =
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4 d) Subestación principal del Sistema Punta Arenas Precio por potencia en la más alta tensión de la subestación principal =
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 4 Precio de la energía en la más alta tensión de la subestación principal =
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 5 e) Subestación principal del Sistema Puerto Natales Precio por potencia en la más alta tensión de la subestación principal =
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 5 Precio de la energía en la más alta tensión de la subestación principal =
 VER DIARIO OFICIAL DE 31.10.2001, PAGINA 5 f) Subestación principal del Sistema Puerto Porvenir Precio por potencia en la más alta tensión de la subestación principal =
 VER DIARIO OFICIAL DE 31.10.2001, PAGINA 5 Precio de la energía en la más alta tensión de la subestación principal =
 VER DIARIO OFICIAL DE 31.10.2001, PAGINA 5 g) Cargo por transformación de potencia (CBTP):
@@ -530,7 +524,8 @@ de central Colbún más el embalse del lago
 Chapo de central Canutillar, respecto de
 4540,52 GWh, energía embalsada esperada
 al 1º de enero de 2002.
-Valores de a: Período octubre a diciembre de 2001: 1,0
+Valores de a:
+Período octubre a diciembre de 2001: 1,0
 Desde el 1º de enero de 2002 en adelante : 1,0177 si la energía embalsada en el lago Laja, en el lago Chapo y en el embalse Colbún al 1º.1.2002 es inferior a 4033,747 GWh; 0,9861 si esa energía embalsada es superior a 5064,444 GWh; 1,0 si esa energía embalsada está en el rango intermedio.
 Nota: Los precios de combustibles aplicables en las fórmulas de indexación del precio de energía serán los pagados por las empresas eléctricas en los lugares señalados, sin incluir IVA.
 Las fórmulas de indexación se aplicarán según lo dispuesto en el artículo Nº 104 del DFL Nº1 de 1982, del Ministerio de Minería.
@@ -605,23 +600,17 @@ Se entenderá por exceso registrado a la diferencia entre la mayor demanda máxi
 Precio
 $/kVArh
 a) La energía reactiva comprendida 0,000
-entre el 0% y el 10% de la energía
-activa estará libre de cargo.
+entre el 0% y el 10% de la energía activa estará libre de cargo.
 b) Energía reactiva comprendida entre 1,732
-el 10% y el 20% de la energía
-activa, se cobrará por cada kVArh.
+el 10% y el 20% de la energía activa, se cobrará por cada kVArh.
 c) Energía reactiva comprendida entre 3,317
-el 20% y el 30% de la energía
-activa, se cobrará por cada kVArh.
+el 20% y el 30% de la energía activa, se cobrará por cada kVArh.
 d) Energía reactiva comprendida entre 5,972
-el 30% y el 50% de la energía
-activa, se cobrará por cada kVArh.
+el 30% y el 50% de la energía activa, se cobrará por cada kVArh.
 e) Energía reactiva comprendida entre 7,957
-el 50% y el 80% de la energía
-activa, se cobrará por cada kVArh.
+el 50% y el 80% de la energía activa, se cobrará por cada kVArh.
 f) Exceso de energía reactiva sobre 9,943
-el 80% de la energía activa, se
-cobrará por cada kVArh.
+el 80% de la energía activa, se cobrará por cada kVArh.
 3.1.2 Durante las horas de punta, se medirán la energía activa y reactiva, aplicándose los siguientes cargos a la energía reactiva consumida durante dicho período en el Sistema Interconectado Central.
 Precio
 $/kVArh
@@ -660,26 +649,56 @@ CGE 4 IX REGION
 RESTO EMPRESAS
 CONCESIONARIAS 1 TODA SU ZONA DE CONCESION
 Para cada concesionario y sector de nudo los precios de nudo de energía y potencia se calcularán de la siguiente forma:
-VER DIARIO OFICIAL DE 31.10.2001, PAGINA 8 en que:
+VER DIARIO OFICIAL DE 31.10.2001, PAGINA 8
+en que:
 Pe : Precio de nudo de energía correspondiente al
-cliente de acuerdo al sector en que éste se ubica. ($/kWh)
+cliente de acuerdo al sector en que éste se
+ubica. ($/kWh)
 Pp : Precio de nudo de la potencia correspondiente
-al cliente de acuerdo al sector en que éste se ubica.($/kW/mes)
-PNPT : Precio de nudo de potencia en nivel troncal, correspondiente al cliente de acuerdo al sector en que éste se ubica. ($/kW/mes) PNEi : Precio de nudo de la energía para la subestación troncal de generación-transporte i, explicitado en 1.1. ($/kWh)
-PNPi : Precio de nudo de la potencia de punta para la subestación troncal de generación-transporte i, explicitado en 1.1.($/kW/mes)
+al cliente de acuerdo al sector en que éste
+se ubica.($/kW/mes)
+PNPT : Precio de nudo de potencia en nivel troncal,
+correspondiente al cliente de acuerdo al
+sector en que éste se ubica. ($/kW/mes)
+PNEi : Precio de nudo de la energía para la
+subestación troncal de generación-transporte
+i, explicitado en 1.1. ($/kWh)
+PNPi : Precio de nudo de la potencia de punta para
+la subestación troncal de generación-transporte
+i, explicitado en 1.1.($/kW/mes)
 Ni : Proporción del aporte de electricidad
-considerado para la subestación principal de generación - transporte i.
+considerado para la subestación principal
+de generación - transporte i.
 Ri : Factor de recargo en el precio de la energía
-por concepto de pérdidas de energía en transporte desde la subestación troncal de generación-transporte i.
+por concepto de pérdidas de energía en
+transporte desde la subestación troncal de
+generación-transporte i.
 Ki : Cargo adicional, en $/kW/mes, en el precio
-de la potencia de punta por concepto de inversión, operación, mantenimiento y pérdidas de potencia en transporte desde la subestación troncal de generación-transporte i.
-CBTEi : Cargo por transformación de energía desde la subestación troncal de generación-transporte i hasta el nivel de distribución, explicitado en 1.2. (%)
-CBTPi: Cargo por transformación de potencia de punta desde la subestación troncal de generación - transporte i hasta el nivel de distribución, explicitado en 1.2. ($/kW/mes)
+de la potencia de punta por concepto de
+inversión, operación, mantenimiento y pérdidas
+de potencia en transporte desde la subestación
+troncal de generación-transporte i.
+CBTEi : Cargo por transformación de energía desde la
+subestación troncal de generación-transporte
+i hasta el nivel de distribución, explicitado
+en 1.2. (%)
+CBTPi: Cargo por transformación de potencia de punta
+desde la subestación troncal de generación -
+transporte i hasta el nivel de distribución,
+explicitado en 1.2. ($/kW/mes)
 n : Número de subestaciones troncales de
-generación-transporte consideradas en la determinación de los precios Pe y Pp correspondientes al cliente de acuerdo al sector en que éste se encuentra.
+generación-transporte consideradas en la
+determinación de los precios Pe y Pp
+correspondientes al cliente de acuerdo al
+sector en que éste se encuentra.
 CBLP Cargo por transporte de potencia en nivel de
-distribución en el sistema eléctrico al cual pertenece el sector de nudo, explicitado en 1.2
-CLBPo Cargo por transporte de potencia en nivel de distribución en el sistema eléctrico al cual pertenece el sector de nudo, explicitado en la tabla siguiente:
+distribución en el sistema eléctrico al cual
+pertenece el sector de nudo, explicitado en
+1.2
+CLBPo Cargo por transporte de potencia en nivel de
+distribución en el sistema eléctrico al cual
+pertenece el sector de nudo, explicitado en
+la tabla siguiente:
 Valor de CBLPo ( $/KW/mes/km )
 Sistema a nivel de distribución
 Interconectado del 83,37
