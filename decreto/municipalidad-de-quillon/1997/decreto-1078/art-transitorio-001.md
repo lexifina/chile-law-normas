@@ -1,0 +1,2 @@
+Artículos Transitorios
+Artículo 1º.- El monto del Derecho por cobrar en el Primer cuatrimestre del año 1998, se determinará en base a la contabilidad de costos o simple planilla de ingresos y egresos, por el control de costo real del período comprendido entre el 1 de julio de 1996 al 30 de junio de 1997 el que se deberá informar al Sr. Alcalde y Concejo por las Unidades responsables, para su visación y acuerdo.
