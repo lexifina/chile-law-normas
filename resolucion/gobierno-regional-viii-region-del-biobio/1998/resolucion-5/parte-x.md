@@ -1,0 +1,3 @@
+1.- Apruébase el Plan Regulador de Yumbel, de conformidad a lo indicado en la memoria explicativa, el estudio de factibilidad de agua potable y de alcantarillado de aguas servidas, la ordenanza y el Plano PRY-01, confeccionado a escala 1:5.000 por la I. Municipalidad de Yumbel, documentos que se acompañan y se aprueban por la presente resolución.
+2.- Archívese el Plano PRY-01 denominado ''Plan Regulador Comunal de Yumbel'', en el Conservador de Bienes Raíces respectivo, según lo dispuesto en el Art. Nº43, inciso 1º de la Ley General de Urbanismo y Construcciones.
+3.- Publíquese la presente resolución y la Ordenanza Local en el Diario Oficial de la República y un extracto de ambos documentos en algún diario de mayor circulación de la comuna.
