@@ -506,3 +506,7 @@ Bahía Catalina de operaciones aduaneras.
 23.Paso Alfa Cullen Permanente Paso de personas e
 52°45'37,6'' S e importación de
 68°36'23,6'' W graneles gaseosos
+23.Paso Monte Dinero Permanente Paso de personas y
+52°20' S operaciones de
+68°25' W importación de
+graneles gaseosos
