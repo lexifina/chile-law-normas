@@ -1,0 +1,1 @@
+Suspéndese por el plazo de 180 días, a contar desde la fecha de publicación del presente decreto en el "Diario Oficial", los efectos del decreto N° 176, de 25 de Febrero de 1959, que aprobó el nuevo Reglamento de Alimentos.
