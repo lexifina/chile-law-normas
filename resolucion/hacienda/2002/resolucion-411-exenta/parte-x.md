@@ -1,0 +1,2 @@
+1. Certifícase: Que, entre el 1º de enero de 2001 y el 31 de diciembre de 2001, el Arancel Aduanero Medio ha resultado ser de 5,42% y que la disminución porcentual experimentada por el Arancel Aduanero Medio durante el período ya indicado, ha resultado ser de 14,38%.
+2. Fíjese, a contar del 1 de abril de 2002 en un 3,3% la tasa del impuesto establecido en el inciso primero del artículo 11º de la ley 18.211.
