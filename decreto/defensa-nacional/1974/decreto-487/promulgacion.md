@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y Boletines Oficiales del Ejército, Armada y Fuerza Aérea.- Por la Junta de Gobierno, AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la Junta de Gobierno.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.- Lorenzo Gotuzzo Borlando, Contralmirante, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.- Oscar Coddou Vivanco, Coronel, Subsecretario de Guerra.
