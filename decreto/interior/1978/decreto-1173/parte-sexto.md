@@ -1,0 +1,1 @@
+Artículo sexto: Lo dispuesto en este decreto no significará alteración alguna a la facultad de los Jefes Superiores de Servicios para ampliar el horario de atención al público a otras horas de las mínimas señaladas en los artículos anteriores.

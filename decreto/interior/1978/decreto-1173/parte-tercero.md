@@ -1,0 +1,1 @@
+Artículo tercero: Toda norma preexistente que establezca un horario de atención de público diverso en los Servicios señalados, se entenderá modificada en los términos establecidos en los artículos precedentes.
