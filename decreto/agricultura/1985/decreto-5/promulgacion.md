@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese por cuenta de la entidad interesada.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Jorge Prado Aránguiz, Ministro de Agricultura.- Humberto Julio Reyes, Teniente Coronel, Ministro de Relaciones Exteriores subrogante.- Luis Escobar Cerda, Ministro de Hacienda.- Alvaro Larenas Letelier, Capitán de Navío, Ministro de Minería subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Patricio Carvajal Avila, Subsecretario de Agricultura subrogante.
