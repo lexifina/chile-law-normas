@@ -1,0 +1,5 @@
+ESTABLECE CUOTA DE CAPTURA PARA EL RECURSO MERLUZA DEL SUR EN LA ZONA Y PERIODO QUE INDICA
+Núm. 22.- Santiago, 24 de Enero de 1985.- Visto: el informe de la Subsecretaría de Pesca; lo dispuesto en el DFL N° 34 de 1931, que legisla sobre la industria pesquera y sus derivados, cuyo texto refundido, coordinado y sistematizado fue fijado por el DFL N° 5 de 1983; en el decreto supremo N° 416, de 1977 del Ministerio de Relaciones Exteriores; en la Ley 10.336, y
+Considerando:
+Que la unidad de pesquería demersal austral ha sido regulada mediante la aplicación de medidas de administración, consistentes en la fijación de un ramario de malla en la red, a fin de evitar la sobrepesen por crecimiento y en la determinación de una cuota de captura anual, conforme a las características de la especie objetivo (merluza del sur) y a la biomasa total de su stock, Que los antecedentes técnicos disponibles permiten concluir, que para mantener un desarrollo integral de esta pesquería, se hace necesario establecer durante el año 1985, una cuota de captura permisible para el recurso merluza del Sur,
+Decreto:
