@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominado "Sociedad de Cirujanos de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por. Decreto Supremo No.
+4.039, de fecha 29 de agosto de 1949, en los términos de que dan testimonio las escrituras públicas de fechas 30 de noviembre de 1983, 31 de agosto de 1984 y 07 de abril y 09 de junio de 1986, otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
