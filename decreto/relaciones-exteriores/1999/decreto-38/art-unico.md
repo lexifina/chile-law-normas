@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese, en el número 1 del decreto supremo Nº 1.070, del Ministerio de Relaciones Exteriores, de 10 de octubre de 1990, la frase ''constando en ellas el Título de Cédula Nacional de Identidad para Chilenos residentes de el Extranjero'', por la siguiente: ''de acuerdo con el procedimiento utilizado en el país para otorgar este documento''.
