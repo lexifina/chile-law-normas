@@ -1,0 +1,1 @@
+Modifícase el decreto Nº 1.267, de 1968, en el sentido de que la sede del cargo de Subjefe de Oficina, de Oficina de Registro Civil e Identificación, de 6ª Categoría Directiva, actualmente en Recoleta, será Ñuñoa, a contar desde el 1º de Marzo de 1974.
