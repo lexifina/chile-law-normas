@@ -1,0 +1,1 @@
+Anótese, publíquese en el diario de circulación pública y transcríbase a las Direcciones y Departamentos Municipales y archívese.- Sandra Reyes Hetz, Alcaldesa (S).- Carlos Torres Benavides, Secretario Municipal (S).
