@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Carlos Figueroa Serrano, Ministro del Interior.- Mariano Fernández Amunátegui, Ministro de Relaciones Exteriores Subrogante.- Raúl Troncoso Castillo, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Marcelo Schilling Rodríguez, Subsecretario del Interior Subrogante.
