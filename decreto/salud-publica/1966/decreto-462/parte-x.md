@@ -1,0 +1,1 @@
+Apruébase una asignación de responsabilidad ascendente a un 40% del sueldo base por las horas contratadas para el cargo de Subjefe Regional y Tisiólogo de Valparaíso del Servicio Médico Nacional de Empleados. Impútase el gasto de Eº 439,20 mls., al ítem 03 Asig. Varias, 5. Otros, del presupuesto de dicho Servicio.
