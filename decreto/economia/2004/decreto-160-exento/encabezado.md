@@ -1,0 +1,6 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA DEL SERVICIO NACIONAL DE PESCA
+Núm. 160 exento.- Santiago, 11 de febrero de 2004.- Vistos: Artículos Nºs 1º, 2º, 3º y 6º del DL. Nº 799 de 1974 y sus modificaciones; decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; circular Nº 35.593, de 1995 y resoluciones Nºs 520, de 1996, 117 del 2001 y 470 del 2003, todos de la Contraloría General de la República; oficio circular Nº 26/2003 de los Ministros de Hacienda e Interior y oficio Segpres (D. Ejec.) Nº 225 de 1994 y antecedentes que se acompañan.
+Considerando:
+Que, el Servicio Nacional de Pesca debe efectuar labores de fiscalización, de acuerdo a lo establecido en la Ley de Pesca y Acuicultura, función que se debe realizar de lunes a domingo y en días festivos, en horario diurno y nocturno, en diferentes localidades del territorio nacional.
+Que, el Servicio Nacional de Pesca ha solicitado autorización para circular en días sábados, domingos y festivos, sin restricción de horarios a ocho vehículos de su propiedad, los cuales pasarán a formar parte de la dotación motorizada, los que deberán portar el disco fiscal distintivo y, además, una vez finalizadas las labores habituales de trabajo, deberán ser estacionados en los lugares asignados por este Servicio para tales efectos.
+Decreto:
