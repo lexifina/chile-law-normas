@@ -1,0 +1,2 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los estatutos de la Junta de Vecinos "El Abanico de Peñalolén", Unidad Vecinal No. 4 de la Comuna de Peñalolén (ex - Unidad Vecinal No. 22 de la Comuna de Ñuñoa), aprobados por Decreto Supremo de Interior 1.165 de 7 de Agosto de 1970, Diario Oficial 27.737 de 1970, Expediente 965/70, Región Metropolitana.
+Inscríbase en los registros correspondientes.
