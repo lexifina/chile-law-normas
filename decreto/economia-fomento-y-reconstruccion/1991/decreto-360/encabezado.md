@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA, A EMPRESA DE SERVICIOS SANITARIOS DEL LIBERTADOR
+Núm. 360.- Santiago, 02 de Septiembre de 1991.- Visto: Artículos 1° y 3° del Decreto Ley No. 799 de 1974, modificado por el DFL No. 12-2.345 de 1979, del Ministerio del Interior; Circular No. 9.277 de 1975 y Resoluciones No.
+s. 600 de 1977 y 1050 de 1980, todos de la Contraloría General de la República; lo solicitado por la Corporación de Fomento de la Producción en su Oficio Ord. No. 06580 de 1991 y antecedentes que se acompañan.
+Considerando: Que, la Subgerencia de Empresas de Servicios Sanitarios, de la Corporación de Fomento de la Producción, ha solicitado la autorización para que los vehículos del Servicio Sanitario del Libertador S.A., puedan circular los días sábados en la tarde, domingos y festivos y en horarios nocturnos, en cumplimiento de sus labores propias, tales como servicios de emergencia, con el correspondiente disco distintivo, con excepción del asignado a la Gerencia General, por razones de representatividad.
+Decreto:
