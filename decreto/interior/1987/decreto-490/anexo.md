@@ -1,0 +1,3 @@
+Cursa con alcance decreto No. 490, de 1987, del Ministerio del Interior No. 16.217.- Santiago, 09 de Junio de 1987.
+Esta Contratoría General ha tomado razón del decreto del epígrafe, que nombra Alcalde de la Municipalidad de San Pedro de Atacama a don Eric Alberto Bachler Beca, haciendo presente que le afecta la incompatibilidad establecida en el artículo 172 del Estatuto Administrativo, por cuanto percibe una pensión de retiro, en su calidad de ex - oficial del Ejército, de acuerdo con el artículo 29, letra h), del DFL 209 de 1953, de Guerra, Ley de Retiro y Montepío de las Fuerzas Armadas, vigente a la época de su jubilación.
+Saluda atentamente a Ud.- Osvaldo Iturriaga Ruiz, Contralor General de la República. Al señor Ministro del Interior Presente
