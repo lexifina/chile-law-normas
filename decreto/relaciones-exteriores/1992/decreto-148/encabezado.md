@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO CON CANADA POR EL CUAL SE AUTORIZA A LOS FAMILIARES DEPENDIENTES DEL PERSONAL DIPLOMATICO, CONSULAR, ADMINISTRATIVO Y TECNICO DE LAS MISIONES DIPLOMATICAS Y CONSULARES ACREDITADOS EN LOS RESPECTIVOS PAISES Y A FAMILIARES DEPENDIENTES DEL PERSONAL DE CUALQUIERA DE AMBOS GOBIERNOS ACREDITADOS ANTE UNA ORGANIZACION INTERNACIONAL CON SEDE EN EL OTRO PAIS, PARA DESEMPEÑAR ACTIVIDADES REMUNERADAS EN EL ESTADO RECEPTOR
+N° 148
+PATRICIO AYLWIN AZOCAR
+Presidente de la República de Chile
+POR CUANTO, el Gobierno de la Repúbica de Chile, por Cambio de Notas de fechas 17 de diciembre de 1990 y 21 de enero de 1991, concertó con el Gobierno de Canadá el Acuerdo por el cual se autoriza a familiares dependientes del personal diplomático, consular, administrativo y técnico de las Misiones Diplomáticas y Consulares acreditados en los respectivos países y a familiares dependientes del personal de cualquiera de ambos Gobiernos acreditados ante una Organización Internacional con Sede en el otro país, para desempeñar actividades remuneradas en el Estado receptor.
+Y POR CUANTO, dicho Acuerdo ha sido aceptado por mí, previa aprobación del Congreso Nacional, según consta en el Oficio N° 656 de la Honorable Cámara de Diputados, de 23 de enero de 1992.
