@@ -1,0 +1,1 @@
+Anótese, tómese razón comuníquese y publíquese. Por orden del Presidente de la República, Mario Ernest Frene, Intendente Regional (S), Xa. Regón "Los Lagos". Marcia Yurgens Raimann, Secretario Abogado, Intendencia Regional.
