@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional, Gobernación Provincial, publíquese en el Diario Oficial de la República, comuníquese y transcríbase a los departamentos pertinentes y archívese.- Jack Behar Saravia, Alcalde.- Idilio Gastón Soto Grossi, Secretario Municipal
