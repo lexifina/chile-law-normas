@@ -1,0 +1,1 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago a los 24 días del mes de enero de mil novecientos sesenta y seis. - EDUARDO FREI MONTALVA. - Gabriel Valdés.
