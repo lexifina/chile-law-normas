@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Red Solidaria de la Región del Bío Bío", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de agosto de 2002 y 22 de agosto de 2003, otorgadas en la Notaría Pública de Concepción, de don Juan Espinosa Bancalari.
