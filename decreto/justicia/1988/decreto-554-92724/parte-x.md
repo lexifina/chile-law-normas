@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Comunión Cristiana", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 13 de agosto de 1985, 18 de agosto de 1986 y 26 de noviembre de 1987, otorgadas ante los Notarios Públicos de Santiago, don Patricio Zaldívar Mackenna, don Eduardo Avello Orellana y don Mario Baros González, respectivamente.
