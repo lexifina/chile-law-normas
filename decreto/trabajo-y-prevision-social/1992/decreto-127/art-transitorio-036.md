@@ -1,0 +1,1 @@
+Artículo 1°: Mientras no se contemple en la planta de la Dirección Administrativa del Ministerio de Defensa Nacional el cargo de Jefe del Servicio de Bienestar, las referencias que este Reglamento hace a aquél se deberán entender efectuadas a quien se asignen dichas funciones.
