@@ -1,0 +1,1 @@
+1.- Prorrógase el plazo para el inicio del servicio, hasta el 02 de Diciembre de 1988, correspondiente a la concesión de Radiodifusión Sonora en Amplitud Modulada, para la ciudad de Temuco, otorgada a Radio Minería S.A., por Decreto Supremo No. 168, de 30 de Septiembre de 1986, del Ministerio de Transportes y Telecomunicaciones.
