@@ -1,0 +1,1 @@
+Fíjase en 2,54% el porcentaje en que deberán reajustarse, a contar del 01 de Mayo de 1985, las pensiones de los regímenes previsionales, incluidas las pensiones asistenciales, a que se refieren los artículos 14 del decreto ley Nº 2.448 y 2º del decreto ley Nº 2.547, ambos de 1979, por aplicación de lo ordenado por el artículo 1º de la Ley Nº 18.413.
