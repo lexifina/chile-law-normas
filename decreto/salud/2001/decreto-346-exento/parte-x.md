@@ -1,0 +1,1 @@
+Derógase el decreto exento Nº1.052, de 20 de diciembre de 2000, del Ministerio de Salud, que autoriza la guarda del vehículo asignado al Director de Presupuesto y Administración en su domicilio particular.
