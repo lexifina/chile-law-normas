@@ -1,0 +1,3 @@
+1.- Desígnase, a contar de la fecha del presente decreto, por un período de cuatro años, Director de la Corporación Nacional del Cobre de Chile, en representación de la Asociación Gremial Nacional de Supervisores del Cobre, al señor Luis Castelli Sandoval, quien cumple con el requisito de antigüedad exigido por la ley Nº 18.958.
+2.- Desígnase, a contar de la fecha del presente decreto, por un período de cuatro años, Director de la Corporación Nacional del Cobre de Chile, en representación de la Federación de Trabajadores del Cobre, al señor Raimundo Espinoza Concha, quien cumple con el requisito de antigüedad exigido por la ley Nº 18.958.
+3.- Las personas designadas deberán asumir sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
