@@ -1,0 +1,3 @@
+LLAMA EN LA II REGION A POSTULACION AÑO 2003, OCTAVO LLAMADO A SUBSIDIO HABITACIONAL NUEVA VIVIENDA BASICA
+Núm. 469 exenta.- Antofagasta, 11 de agosto de 2003.- Vistos: La resolución exenta Nº 253 (V. y U.) de 1997, publicada en el Diario Oficial de 17 de febrero de 1997 y sus modificaciones; la resolución exenta Nº 941 (V. y U.) de 2002; lo establecido en el decreto supremo Nº 62 (V. y U.) de 1984 y sus modificaciones posteriores, especialmente su título VIII; lo establecido en el decreto Nº 397 (V. y U.) de 1976, Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo y mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región.
+R e s u e l v o:
