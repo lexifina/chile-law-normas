@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo Nº 37, de 11 de enero de 2001, que aprobó concesión de personalidad jurídica a la entidad denominada "Fundación Educacional de San José de Chicureo", en el sentido de que el nombre correcto es "Fundación Educacional San José de Chicureo" y no, como erróneamente se señaló.
