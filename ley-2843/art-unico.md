@@ -1,0 +1,1 @@
+Artículo único.-El cargo de Director de Bandas del Ejército está comprendido en la escepcion que, respecto de los médicos cirujanos, establece el artículo 66 de la lei N.° 2,644 de 23 de Febrero de 1912.
