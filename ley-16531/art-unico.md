@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, en la hoja de servicios del Dr. José Melej Nazar, para todos los efectos legales inclusive para la reliquidación de la pensión de montepío por él causada, 2 años y 3 meses servidos como Médico Municipal de la Municipalidad de Placilla entre el 1º de Enero de 1935 y el 31 de Marzo de 1937.
+El gasto que demande la aplicación de esta ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
