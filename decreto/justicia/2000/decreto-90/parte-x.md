@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres y Apoderados del Colegio San Felipe Diácono ''Confe'''', con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 108, con fecha 28 de diciembre de 1998, y la escritura pública otorgada con fecha 24 de noviembre de 1999, ante los Notarios Públicos de Santiago, don Arturo Carvajal Escobar, y don Félix Jara Cadot, respectivamente.
