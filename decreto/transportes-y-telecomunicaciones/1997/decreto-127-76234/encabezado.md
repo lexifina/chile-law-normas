@@ -1,0 +1,4 @@
+AUTORIZA A VEHICULOS QUE SE INDICAN DE LA EMPRESA PORTUARIA DE CHILE PARA CIRCULAR EN DIAS SABADOS EN LA TARDE, DOMINGOS Y FESTIVOS
+Núm. 127.- Santiago, 29 de abril de 1997.- Vistos: Lo dispuesto en el artículo 1º del D.L. Nº 799/74, modificado por el D.F.L. Nº 12-2.345 de 1979; en el Decreto Nº 654/94 del Ministerio del Interior; en la Resolución Nº 55/92, de la Contraloría General de la República; en el Ord. Nº 282/97 del Director de la Empresa Portuaria de Chile.
+Considerando: Que, por oficio Ord. Nº 282, de fecha 18 de abril de 1997, el Director de la Empresa Portuaria de Chile, ha solicitado se exceptúe a vehículos de dotación de esa Empresa, de la prohibición establecida en el D.L. Nº 799, de 1974 y sus modificaciones, dada la naturaleza de las funciones que debe cumplir la Emporchi.
+D e c r e t o:
