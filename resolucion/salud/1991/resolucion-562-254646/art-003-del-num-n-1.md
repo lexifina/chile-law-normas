@@ -1,0 +1,1 @@
+Art. 3º Los requisitos generales para postular a los cargos que se van a proveer serán los establecidos en el Art. 11º de la Ley 18.834, y en las disposiciones sobre la materia de la ley 15.076, sin perjuicio de dar cumplimiento a los requisitos específicos, según la naturaleza de cada cargo indicados en las bases del proceso de selección que para cada concurso se elabore.

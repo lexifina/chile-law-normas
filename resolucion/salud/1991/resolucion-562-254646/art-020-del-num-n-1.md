@@ -1,0 +1,5 @@
+Art. 20º El comité de apelaciones sólo será constituido si se presenta un reclamo de algún postulante en relación a lo obrado por el comité de concurso.
+Este comité deberá revisar los antecedentes y puntajes del apelante, así como de los otros concursantes afectados por la reclamación y podrá asimismo, corregir de oficio los errores manifiestos, que constate en la calificación de los antecedentes, aún respecto de los concursantes que no han apelado. Deberá conocer y resolver las apelaciones en el plazo máximo de 15 días. Los acuerdos de este comité se tomarán por simple mayoría y se dejará constancia de ello mediante acta de cada reunión, debiendo al término del proceso de apelación, publicar un listado con el resultado definitivo de esta etapa.
+El comité de apelaciones será integrado por:
+a) Tres profesionales funcionarios de más alta jerarquía del Servicio de Salud.
+b) Un profesional funcionario de la especialidad, que será propuesto por la Asociación Gremial que sean sucesora de las entidades creadas por las Leyes Nº 9.263, 9.271 y 17.340, según corresponda.
