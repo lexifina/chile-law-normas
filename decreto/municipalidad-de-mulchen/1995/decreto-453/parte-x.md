@@ -1,0 +1,1 @@
+1.- Apruébase la puesta en vigencia, a contar del 2° Semestre de 1995 del Reavalúo de los Bienes Raíces No Agrícolas de la comuna de Mulchén, practicado por el Servicio de Impuestos Internos, conforme a lo dispuesto en el Art. 3° de la Ley N° 19.000.
