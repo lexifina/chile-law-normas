@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Acción Social, Evangelización y Protección Infantil Monte Redondo de Talcahuano", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 16 de diciembre de 1986 y 31 de agosto de 1988, otorgadas ante el Notario Público de Talcahuano, don Ernesto Valenzuela Norambuena.
+3.- La entidad cuya penalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349 de 1974 y sus modificaciones
