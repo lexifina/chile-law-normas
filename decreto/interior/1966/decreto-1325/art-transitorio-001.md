@@ -1,0 +1,2 @@
+Art. 1.o- Las modificaciones que se introducen por el presente decreto a los Arts. 30, letra f), 31, 32, 35, 58, 60, 64, 88, 91, 105, 109 y 119, regirán a contar del 1.o de Enero de 1967 y, lo previsto en el penúltimo inciso del artículo 118, a contar del 1.o de Septiembre del mismo año.
+No obstante, regirán a contar de la publicación del presente decreto, los nuevos incisos segundo y tercero del N.o 3 del artículo 31.o.
