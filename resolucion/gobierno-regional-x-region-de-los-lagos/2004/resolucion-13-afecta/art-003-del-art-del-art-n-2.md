@@ -1,0 +1,1 @@
+Artículo 3: Desagréguese de la Zona ZRQ e incorpórese a la Zona ZH2, los terrenos ubicados al interior del polígono de estudio A-B-C-D-A, que conforman una franja de 10 m. de ancho, ubicada al costado poniente de Quebrada Estadio y aquellos localizados al costado oriente de calle Kennedy.
