@@ -105,3 +105,4 @@ Exposición
 Bromuro de 40 grs/m3 2,5 horas 21°C o superior
 metilo
 3.- A su arribo al país la mercadería deberá someterse a la revisión de los inspectores del SAG destacados en el puerto de ingreso, quienes verificarán la condición fitosanitaria y la documentación correspondiente.
+NOTA: La RES 3607 Exenta, Agricultura, publicada en el D.O. del 27.12.2003, elimina de la presente resolución la especie zanahoria(Daucus carota), lo que entrará en vigencia 30 días después de su publicación en el Diario Oficial.
