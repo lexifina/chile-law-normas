@@ -1,0 +1,1 @@
+Artículo 27: Las personas naturales o jurídicas, que infrinjan alguna de las disposiciones de la presente ordenanza, serán notificadas por inspectores municipales o Carabineros, atendida la naturaleza de la infracción, a fin de que concurran al departamento municipal correspondiente para normalizar su situación y/o al Juzgado de Policía Local .
