@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el acuerdo entre la República de Chile y la República Federativa del Brasil por el cual se modifica el Convenio sobre Transporte Aéreo de 1947, suscrito por Cambio de Notas de fechas 5 de octubre y 3 de diciembre de 1998; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
