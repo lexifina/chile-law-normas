@@ -1,0 +1,1 @@
+Artículo segundo: Transfiérese gratuitamente a la Corporación de la Vivienda, en el estado que se encuentran, los edificios, obras de urbanización, materiales y demás construcciones y elementos existentes en los citados terrenos, que hayan sido financiados con fondos fiscales.
