@@ -1,0 +1,3 @@
+ART. 23 Retenciones
+En estos contratos no regirá lo dispuesto en el artículo 99° del Reglamento para Contratos de Obras Públicas. Sin embargo, para que el contratista pueda percibir el pago de un estado de pago, deberá presentar una boleta de garantía bancaria por el 5% del estado de pago, incluido el reajuste correspondiente si este procediera y con un plazo de vigencia equivalente al plazo pendiente del contrato, más 6 meses, salvo que en las bases administrativas especiales se señale una vigencia diferente.
+Estas boletas servirán como garantía de la correcta ejecución de los trabajos y del cumplimiento de todas las obligaciones del contrato hasta la recepción provisoria del total de la obra contratada.
