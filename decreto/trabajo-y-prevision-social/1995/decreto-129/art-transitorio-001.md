@@ -1,0 +1,1 @@
+Artículo 1°.- Mientras no se contemple en la planta del Servicio Nacional de la Mujer el cargo de Jefe/a del Servicio de Bienestar, las referencias que el Reglamento haga en este sentido, deberán entenderse efectuadas a quien se le asigne dicha función de conformidad a las normas vigentes.
