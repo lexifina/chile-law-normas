@@ -1,0 +1,3 @@
+1.- Apruébase el proyecto ''Plan Regulador Comunal de San Pedro de Atacama''.
+2.- Publíquese por la I. Municipalidad de San Pedro de Atacama, el texto íntegro de la presente resolución y la Ordenanza del Plan Seccional en mención, en el Diario Oficial y un extracto de ellos en el diario de mayor circulación de la comuna.
+3.- Archívese un ejemplar del Plano respectivo en el Conservador de Bienes Raíces de la provincia de El Loa, un ejemplar original en la Dirección de Obras de la I. Municipalidad de San Pedro de Atacama, uno de la División de Desarrollo Urbano del Ministerio de vivienda y Urbanismo, Consejo Regional y otro en el Gobierno Regional de Antofagasta.
