@@ -1,0 +1,1 @@
+Rancagua, 07 de Agosto de 1986.- Juan Latife Saadi, Secretario Regional Ministerial de Transportes y Telecomunicaciones VI Región subrogante.
