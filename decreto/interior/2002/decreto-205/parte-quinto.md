@@ -1,0 +1,1 @@
+Artículo Quinto: Serán funciones del Secretario Ejecutivo organizar y dirigir la Secretaría con el personal necesario para el cumplimiento de su cometido y desempeñar las demás funciones que le encomiende la Comisión.
