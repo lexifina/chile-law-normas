@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Renuévase por dos años la autorizacion concedida al Presidente de la República por la lei de 1.° de Febrero de 1888, para que proceda a vender en pública subasta los terrenos fiscales formados por la construccion del malecon en el puerto de Valparaiso.
