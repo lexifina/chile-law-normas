@@ -1,9 +1,0 @@
-EXTIENDE AREA DE OPERACIONES DE PESCADORES ARTESANALES DE LA X REGION AL AREA QUE INDICA
-Núm. 1.783.- Valparaíso, 24 de agosto de 2001.- Vistos: Lo informado por el Departamento de Pesquerías de esta Subsecretaría, mediante memorándum técnico (R. Pesq.) Nº 65, de fecha 24 de agosto de 2001; lo informado por el Consejo Zonal de Pesca de la X y XI Regiones, mediante oficio Nº Ord./Z4/Nº 76, de fecha 23 de julio de 2001; lo dispuesto en el D.F.L. Nº 5 de 1984; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
-Considerando:
-Que los pescadores artesanales de la X Región, cuya base de operaciones se encuentra desde Puerto Montt al sur, realizan frecuentemente actividades pesqueras extractivas respecto de recursos bentónicos en el área marítima comprendida entre el límite norte de la XI Región y el paralelo 44º10' L.S.
-Que el artículo 50, inciso 4º de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para extender el área de operaciones de los pescadores artesanales a la región contigua a la de su domicilio permanente y base de operaciones.
-Que el Consejo Zonal de Pesca de la X y XI Regiones ha emitido su informe técnico en los términos establecidos en la norma legal citada precedentemente.
-Que se hace necesario establecer procedimiento de control de las actividades extractivas, de transporte y proceso con el fin de lograr una efectiva fiscalización de la zona contigua y de las medidas de administración específicas de cada uno de los recursos autorizados.
-Que la información biológico-pesquera obtenida durante el período autorizado mediante la presente resolución servirá de base para iniciar la elaboración de un Plan de Manejo de conformidad con lo dispuesto en el artículo 9º de la Ley General de Pesca y Acuicultura.
-R e s u e l v o:
