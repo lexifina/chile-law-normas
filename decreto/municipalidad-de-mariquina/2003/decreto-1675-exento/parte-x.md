@@ -1,0 +1,1 @@
+1.- Fíjase el horario de plazo para inscribirse para solicitar Audiencias Públicas al Concejo Municipal, hasta las 11:00 horas A.M. del día de la Sesión de Audiencias Públicas, cuarto martes de cada mes.
