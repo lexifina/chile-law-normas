@@ -1,6 +1,6 @@
 # Resolución 26 de 1989, Ministerio de Vivienda y Urbanismo: ORDENANZA LOCAL DEL PLAN REGULADOR COMUNAL DE SANTIAGO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=120873&idVersion=2001-06-02>
-- Date: 2001-06-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de junio de 2001 (2001-06-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=120873&idVersion=2002-04-16>
+- Date: 2002-04-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de abril de 2002 (2002-04-16))
 - Text layer: html
 - Units: 30
