@@ -1,0 +1,6 @@
+# Ley S/N: ENAJENACION DE BIENES NACIONALES
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1152207&idVersion=1826-09-22>
+- Date: 1826-09-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de septiembre de 1826 (1826-09-22))
+- Text layer: html
+- Units: 18
