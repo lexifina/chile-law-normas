@@ -1,0 +1,6 @@
+Ministerio de Educación Pública ESTABLECE COMO OBLIGATORIA LA ENSEÑANZA DE NORMAS PRACTICAS Y PRINCIPIOS SOBRE PREVENCION DE RIESGOS (Publicado en el "Diario Oficial" N° 31.865, de 8 de mayo de 1984)
+NUM. 14 EXENTO.- Santiago, 18 de enero de 1984.- Considerando: Que las consecuencias adversas de los accidentes de todo tipo afectan cada vez con mayor frecuencia a los estudiantes;
+Que las acciones realizadas por las autoridades e instituciones que se dedican a la divulgación de normas sobre seguridad, sólo cubren un ámbito de la prevención de riesgos;
+Que es necesario crear conciencia sobre prevención y seguridad en las nuevas generaciones a través de una acción sostenida y una educación sistemática;
+Que el concepto de seguridad nacional subentiende el desarrollo integral de la Nación y ésta subentiende el desarrollo integral de cada habitante, para quienes es fundamental su propia seguridad individual, y Visto: Lo dispuesto en el decreto con fuerza de ley 7.912, de 1927; decreto de Educación N°s 2.039 y 4.002, de 1980; decreto exento de Educación N° 300, de 1981; resolución 1.050, de 1980, de la Contraloría General de la República, y en el artículo 32°, N° 8, de la Constitución Política de la República de Chile, DECRETO:
+DECRETO:
