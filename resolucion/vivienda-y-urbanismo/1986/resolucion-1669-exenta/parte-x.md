@@ -1,0 +1,8 @@
+Modifícase la resolución exenta N° 85, del Ministerio de Vivienda y Urbanismo, de 1986, publicada en el Diario Oficial de 30 de Enero de 1986, en la siguiente forma:
+1.- Sustitúyense las letras d), e) y f) del inciso primero de su número 1°, por las siguientes:
+"d) Para el primer, segundo, tercer y quinto llamados al Subsidio Habitacional, hasta un máximo equivalente a 620 Unidades de Fomento".
+"e) Para el sexto llamado, hasta un monto que corresponda a la diferencia que resulte de restar la suma del Subsidio más el ahorro previo, del "valor de la vivienda" determinado en la forma que señala el artículo 4° del DS N° 138 (V. y U.), de 1982, con un monto máximo equivalente a 620 Unidades de Fomento;"
+"f) Para el séptimo llamado, hasta un monto que corresponda a la diferencia que resulte de restar la suma del Subsidio m s el ahorro previo, del "monto de la operación", definido en el inciso tercero del artículo 5° del DS N° 86 (V. y U.), de 1983, con un monto máximo equivalente a 620 Unidades de Fomento;".
+2.- Reemplázase en el inciso segundo de la letra g) de su número 01 la locución "con un monto máximo de 620 Unidades de Fomento", por la expresión "con un monto máximo equivalente a 620 Unidades de Fomento,".
+3.- Agrégase a su número 2° el siguiente inciso:
+"No obstante lo anterior, podrán emitirse letras que devenguen un interés anual inferior al 7 %, pero en estos casos el Ministerio de Vivienda y Urbanismo sólo pagará la diferencia que se produzca de restar el producto de la venta de dichas letras, del Valor Actual Neto (VAN) que se obtendría a una Tasa Interna de Retorno (TIR) del 7% anual.".
