@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a los departamentos de Control, Dirección de Obras Municipales, Tesorería, Finanzas, Jurídico; y archívese.- Gonzalo Pérez Llona, Alcalde.- Alejandro Robles Squella, Secretario Municipal Suplente.
