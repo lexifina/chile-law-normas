@@ -1,0 +1,1 @@
+Artículo único.-Concédese al Secretario de la Corte de Apelaciones de Santiago don Osvaldo Vial Lastra derecho de jubilar con el sueldo íntegro que corresponda al empleo de Juez Letrado del departamento de Santiago.
