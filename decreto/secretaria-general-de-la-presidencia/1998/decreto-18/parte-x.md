@@ -1,0 +1,1 @@
+1. Desígnase a D. Eduardo Aninat Ureta, Ministro de Hacienda, para que a contar desde el 29 de enero y hasta el 1 de febrero de 1998, se desempeñe como Ministro Secretario General de la Presidencia de la República subrogante.
