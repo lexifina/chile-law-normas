@@ -1,0 +1,3 @@
+Artículo 3º. Los propietarios, poseedores o tenedores, de mascotas caninas serán los responsables de su bienestar, y tendrán la obligación de mantenerlos dentro de su domicilio o lugar destinado a su estadía, sin provocar molestias a sus vecinos.
+Lo establecido en la presente ordenanza se entiende, sin perjuicio de las responsabilidades civiles y penales contenidas en los artículos 2326 y 2327 del Código Civil y en los artículos 491 - 494 Nº 18 y 496 Nº 17 del Código Penal.
+Así mismo esta ordenanza se entiende complementaria al decreto supremo 89/02 del Ministerio de Salud que aprueba el reglamento de prevención de Rabia en el Hombre y en los Animales y demás normas ya dictadas, o que en el futuro se dicten sobre la materia.
