@@ -1,0 +1,1 @@
+Artículo Décimo: Toda modificación que se introduzca al reglamento en lo relativo a las materias indicadas en el artículo 6°, deberá someterse al mismo procedimiento señalado en los artículos 8° y 9°.
