@@ -1,0 +1,1 @@
+ARTICULO 3º Autorízase al Presidente de la República para entregar, durante el año 1972, a la Municipalidad de Santiago, la cantidad de Eº 250.000.000, para que atienda el mayor gasto que representará las remuneraciones de sus servidores.".
