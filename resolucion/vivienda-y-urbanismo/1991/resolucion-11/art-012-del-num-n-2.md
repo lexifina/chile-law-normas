@@ -1,0 +1,2 @@
+ARTICULO 12. Cierros Exteriores: Los cierros exteriores tendrán una altura máxima de 2,00 m. y sus características serán determinadas en los proyectos respectivos. Los cierros en esquinas, deberán formar los ochavos previstos en los artículos 452, 453 y 456 de la Ordenanza General de Construcciones y Urbanización.
+Los sitios eriazos, deberán disponer de un cierro que no sea de carácter provisorio que evite se utilicen como botaderos de basura y escombros y cuyas características aprobará la Dirección de Obras Municipales de la Ilustre Municipalidad de Castro.
