@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Eufemia Rodríguez Fontecilla, viuda de Rodríguez, nieta del coronel servidor de la Independencia, don Pedro Nolasco Fontecilla, el goce de una pension mensual de sesenta i cinco pesos ($ 65), de que disfrutará con arreglo a la lei jeneral de montepío militar.
