@@ -1,0 +1,4 @@
+Artículo 1º. Los Inspectores de Gas que a la fecha cuenten con la autorización de esta Superintendencia y que deseen seguir desempeñándose como tales, deberán :
+a) Constituirse como Entidades de Certificación de Instalaciones Interiores de Gas de conformidad a lo dispuesto en el número 3.3.2 de la presente resolución, en un plazo de 90 días contado desde su fecha de publicación en el Diario Oficial.
+Con todo, dispondrán de un plazo de seis meses para iniciar el proceso de acreditación ante el Sistema Nacional de Acreditación, contemplado en el párrafo 3.3.2.c), y de doce meses para obtener dicha acreditación, a contar de la misma fecha. Las anteriores circunstancias deberán ser acreditadas ante la Superintendencia; o
+b) Desempeñarse como Inspectores de Gas en calidad de dependientes de una Entidad de Certificación de Instalaciones Interiores de Gas.
