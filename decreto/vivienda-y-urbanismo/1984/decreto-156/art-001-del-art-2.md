@@ -1,0 +1,2 @@
+Artículo 1.- La presente ordenanza local contiene disposiciones sobre el Límite Urbano, Zonificación, Usos de Suelo, Condiciones de Subdivisión Predial, Edificación, Urbanización y Vialidad para la comuna de El Tabo, de conformidad a lo graficado en el Plano PRC-2, escala 1:5.000, denominado Plan Regulador Comunal de El Tabo, en adelante el Plano, y con el cual conforma un solo cuerpo legal.
+Este cuerpo normativo complementa las disposiciones gráficas del Plano.
