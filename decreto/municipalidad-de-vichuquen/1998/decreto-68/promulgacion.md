@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase la presente ordenanza a todos los departamentos municipales.- Publíquese en el Diario Oficial e infórmese al Intendente Regional del Maule y archívese.- Lautaro Calquín Hevia, Alcalde.- Rosmarie Katscher Unkelbach, Secretario Municipal.
