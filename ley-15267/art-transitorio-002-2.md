@@ -1,0 +1,1 @@
+Artículo 2º.- Sin perjuicio de lo establecido en la escala de sueldos del artículo 1º permanente, los Defensores Públicos de Santiago que, a la fecha de la presente ley, estén gozando del sueldo asignado a la 2ª. categoría del Personal Superior, continuarán percibiendo esta renta.

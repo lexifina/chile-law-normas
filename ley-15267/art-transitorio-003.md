@@ -1,0 +1,1 @@
+Artículo 3º.- La primera diferencia de sueldos que resulte de la aplicación de esta ley, no ingresará a la respectiva Caja de Previsión quedando, en consecuencia, a beneficio exclusivo de los funcionarios o empleados.
