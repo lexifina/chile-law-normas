@@ -1,0 +1,6 @@
+DA CUMPLIMIENTO A LA RESOLUCION N°864, DE 1993, DEL CONSEJO DE SEGURIDAD DE LA ORGANIZACION DE LAS NACIONES UNIDAS, QUE PROHIBE LA VENTA O SUMINISTROS DE ARMAS, PERTRECHOS MILITARES Y DE CUALQUIER TIPO DE ASISTENCIA MILITAR A LA UNION PARA LA INDEPENDENCIA TOTAL DE ANGOLA (UNITA)
+Núm. 1.358.- Santiago, 29 de octubre de 1993.- Vistos: Lo dispuesto en el artículo 32, N°s 8 y 17 de la Constitución Política de la República, y los artículos 39, 41 y 48 de la Carta de la Organización de las Naciones Unidas.
+Considerando:
+Que el Consejo de Seguridad de la Organización de las Naciones Unidas aprobó con fecha 15 de septiembre de 1993 la Resolución N° 864.
+Que en dicha Resolución el citado Consejo reitera una vez más su exigencia de que la Unión para la Independencia Total de Angola (UNITA) acepte sin reservas los resultados de las elecciones democráticas del 30 de septiembre de 1992 y cumpla plenamente los Acuerdos de Paz, y condena a la UNITA por la continuación de sus acciones militares y sus repetidos intentos de apoderarse de más territorio y por no haber retirado a sus tropas de los lugares que han ocupado desde el reinicio de las hostilidades, todo lo cual constituye una violación grave a los Acuerdos de Paz y es incompatible con el objetivo de lograr la paz mediante acuerdos y medidas de reconciliación.
+Decreto:
