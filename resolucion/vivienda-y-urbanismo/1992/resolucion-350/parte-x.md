@@ -11,8 +11,4 @@ Para atender a postulación individual 52 Unidades
 Comuna de Chanco
 Para atender a postulación individual 30 Unidades
 Comuna de Cauquenes
-Para atender a postulación individual 39 Unidades
-Para atender a postulación colectiva 11 Unidades
-Porárazones de urgencia, la Contraloría General de la
-República se servir tomar razón de la presente resolución
-en el plazo de cinco días.
+Para atender a postulación individual 50 Unidades Para atender a postulación colectiva 11 Unidades Por razones de urgencia, la Contraloría General de la República se servir tomar razón de la presente resolución en el plazo de cinco días.
