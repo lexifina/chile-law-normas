@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión Evangélica Pentecostal Monte de Los Olivos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de agosto de 1986, 24 de julio de 1987 y 01 de febrero de 1988 otorgadas ante los Notarios Públicos de Santiago, don Rubén Galecio Gómez las dos primeras, y don Jorge Arancibia Muñoz, suplente del anterior, la última.
