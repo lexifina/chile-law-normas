@@ -1,0 +1,1 @@
+Artículo tercero: Quedan expresamente excluidas de la prohibición indicada en el artículo 153°, de la Ley 17.105, los locales de expendio de bebidas alcohólicas que tengan patente de Hotel, Restaurant de Turismo y Fuente de Soda con Expendio de Cerveza.
