@@ -1,0 +1,7 @@
+PROMULGA EL CONVENIO CON PANAMA POR EL CUAL SE AUTORIZA A LOS FAMILIARES DEPENDIENTES DEL PERSONAL DIPLOMATICO, CONSULAR, ADMINISTRATIVO Y TECNICO DE LAS MISIONES DIPLOMATICAS Y CONSULARES DE CHILE EN PANAMA Y DE PANAMA EN CHILE, PARA EJERCER ACTIVIDADES REMUNERADAS EN EL ESTADO RECEPTOR EN LAS MISMAS CONDICIONES QUE LOS NACIONALES DE DICHO ESTADO
+Núm. 569.- Santiago, 11 de mayo de 1995.- Vistos: Lo dispuesto en los artículos 32, N° 17, y 50, N° 1), de la Constitución Política de la República.
+Considerando:
+Que por Cambio de Notas de fechas 29 de abril y 11 de mayo de 1994, se concertó entre los Gobiernos de las Repúblicas de Chile y Panamá el Convenio por el cual se autoriza a los familiares dependientes del personal diplomático, consular, administrativo y técnico de las Misiones Diplomáticas y Consulares de Chile en la República de Panamá y de la República de Panamá en Chile para ejercer actividades remuneradas en el Estado Receptor en las mismas condiciones que los nacionales de dicho Estado, beneficio que se hace extensivo a los familiares dependientes de nacionales chilenos o panameños acreditados ante Organizaciones Internacionales con sede en cualquiera de los dos países.
+Que dicho Convenio ha sido aprobado por el Congreso Nacional, según consta en el Oficio N° 525, de 7 de marzo de 1995, de la Honorable Cámara de Diputados.
+Que se ha dado cumplimiento a lo dispuesto en el inciso segundo de la cláusula 10. del mencionado Convenio.
+Decreto:
