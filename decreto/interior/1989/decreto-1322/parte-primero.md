@@ -1,0 +1,1 @@
+Artículo primero.- Concédese, por gracia, a cada uno de los menores, doña Johana del Carmen y don Pablo Andrés Silva González, una pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos es aquel a que hace referencia el inciso 1° del artículo 5 de la Ley No. 18.647, que se emplea para fines no remuneracionales.
