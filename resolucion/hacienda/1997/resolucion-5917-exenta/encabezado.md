@@ -1,0 +1,3 @@
+MODIFICA Y PRORROGA VIGENCIA DE LA RESOLUCION Nº 5.551 EXENTA, DE 1996, QUE DISPONE RETENCION QUE INDICA A LOS MOLINOS Y OTROS EN LAS VENTAS DE HARINA
+Núm. 5.917 exenta.- Santiago, 28 de noviembre de 1997.- Vistos: La facultad que me otorga los artículos 6º, letra A), Nº 1, y el artículo 88º del Código Tributario, contenido en el artículo 1º del D.L. Nº 830 de 1974 y lo dispuesto en el artículo 3º, incisos tercero, cuarto y final de la Ley sobre Impuesto a las Ventas y Servicios contenida en el D.L. 825 de 1974, y Considerando: Que, por razones de buen servicio se hace necesario prorrogar la vigencia de la Resolución Nº Ex. 5.551 de 1996, que dispone retención que indica a los molinos y otros en las ventas de harina.
+S e R e s u e l v e:
