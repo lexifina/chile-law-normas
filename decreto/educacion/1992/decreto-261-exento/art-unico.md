@@ -1,1 +1,0 @@
-Artículo único.- Denomínase "Julio Ramírez Fernández" a la Escuela Básica Municipal, ubicada en el sector Villa Las Nieves, de la comuna de Punta Arenas, provincia de Magallanes, XII Región de Magallanes y la Antártica Chilena.
