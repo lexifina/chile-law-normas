@@ -1,0 +1,2 @@
+1.- Otórgase reconocimiento oficial a la Sociedad de Servicios de Productividad y Desarrollo denominada Escuela de Conductores Profesionales Serprode Ltda., representada por don Luis Ramón Aliaga Castro, para impartir los cursos conducentes a la obtención de licencias profesionales Clase A-1; en la sede ubicada en calle Chacabuco Nº14, comuna de Curicó VII Región.
+2.- Publíquese en extracto por el interesado en el Diario Oficial.
