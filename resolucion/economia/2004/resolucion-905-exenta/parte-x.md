@@ -1,0 +1,2 @@
+Por resolución exenta Nº 905, de 31 de marzo de 2004, de esta Subsecretaría, autorízase a PESQUERA BIO BIO S.A., para ampliar actividades pesqueras extractivas con la nave "María Bernardita", en las áreas marítimas que se indican, donde podrá capturar, el recurso Jibia:
+a) En el área marítima de la V a VII y IX Regiones, con cerco, y b) En el área marítima de la V a VII y IX Regiones, por fuera de las 60 millas náuticas, con arrastre de media agua.
