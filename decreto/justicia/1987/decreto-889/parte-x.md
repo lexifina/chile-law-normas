@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Rescatada por Jesucristo", con domicilio en la provincia de Cautín, Novena Región La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de abril de 1986 y 03 de julio de 1987, otorgadas ante el Notario Público Temuco, don Venancio Lisboa Echeverría.
