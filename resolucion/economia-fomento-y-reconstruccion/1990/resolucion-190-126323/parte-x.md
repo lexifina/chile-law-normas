@@ -1,0 +1,2 @@
+1º.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Catorce de Diciembre Ltda. Covicadim Ltda., a contar de la fecha de publicación de la presente Resolución en el Diario Oficial.
+2º.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el Acta Constitutiva protocolizada al final de los Registros del Notario Público de la ciudad de Santiago, don Jaime Morandé Orrego, bajo los números 6, de fecha 8 de Noviembre y Nº 9, de fecha 5 de Diciembre, ambas de 1990.
