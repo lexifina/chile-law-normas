@@ -1,0 +1,2 @@
+Artículo 2º: Todo procedimiento de fijación tarifaria en trámite a la entrada en vigencia del presente reglamento, en el cual se hubiese constituido comisión pericial o se requiriese de su constitución, deberá sujetarse a las normas contenidas en el presente cuerpo reglamentario.
+Si a la entrada en vigencia del presente reglamento se hubiesen ya presentado controversias solicitando la constitución de la comisión pericial, el plazo contenido en el inciso 1º del artículo 7º se contará desde la publicación del presente cuerpo reglamentario en el Diario Oficial.
