@@ -1,0 +1,1 @@
+Declárase la disolución de la Sociedad Cooperativa de Edificación y Consumos de Obreros y Empleados de Chillán, a contar de la fecha del cumplimiento del plazo previsto en sus estatutos para su duración.
