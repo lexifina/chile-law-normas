@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Berta Belmar Ruiz, Intendente IX Región y Ejecutiva del Gobierno Regional de la Araucanía.- Adelmo Bórquez Macías, Secretario Ejecutivo del Consejo Regional del Gobierno Regional de La Araucanía.
