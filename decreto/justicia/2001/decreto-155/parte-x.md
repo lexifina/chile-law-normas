@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica concedida por decreto supremo Nº 01369, del Ministerio de Justicia, de fecha 21 de marzo de 1945, y con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad de acuerdo a lo dispuesto en el artículo 561 del Código Civil pasarán al Fisco, quien deberá destinarlos a fines análogos a los de la Sociedad Rosario Orrego.
+3.- La entrega de los bienes se hará por la Intendencia de la Región Metropolitana, bajo inventario valorado en acta triplicada, debiendo remitirse copia del inventario y del acta al Ministerio de Justicia.
