@@ -1,0 +1,1 @@
+Acéptase, a contar del 1° de mayo de 1992, la renuncia voluntaria presentada por don Luis Germán Cerda Allende, a su cargo de Secretario Regional Ministerial de la Secretaría y Administración General del Ministerio de Hacienda, grado 4° de la Escala Unica de Sueldos, destinado a la VIII Región de Concepción.
