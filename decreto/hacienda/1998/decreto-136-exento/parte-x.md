@@ -1,1 +1,0 @@
-Desígnase, por un nuevo período de dos años, a contar de la fecha del presente decreto, a don Enrique Fanta Ivanovic, Director del Servicio Nacional de Aduanas, como integrante de la Comisión Resolutiva creada por el decreto ley Nº211, de 1973.
