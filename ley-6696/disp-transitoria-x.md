@@ -1,0 +1,1 @@
+Artículo transitorio. El Consejo creado por esta ley se constituirá provisoriamente sin los Consejeros previstos en las letras d) y e) del artículo 2.o, los cuales se incorporarán al Consejo tan pronto sean nombrados.
