@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- E. PEREZ Z., Vicepresidente de la República.- Eduardo León Villarreal.- Juan de Dios Carmona Peralta.- Andrés Zaldívar Larraín.- Máximo Pacheco Gómez.- Tulio Marambio Marchant.- Alejandro Hales Jamarne.- Sergio Ossa Pretot.- Hugo Trivelli Franzolini.- Ramón Valdivieso Delaunay.- Juan Hamilton Depassier.- Víctor González Maertens.
+Lo que transcribo a U. para su conocimiento.- Saluda atentamente a U.- Alvaro Covarrubias B., Subsecretario de Previsión Social.
