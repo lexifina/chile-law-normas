@@ -1,0 +1,2 @@
+1º Créase en la comuna de Natales, una Junta Inscriptora temporal, con sede en la localidad de Puerto Edén, a partir del 1 de julio y hasta el 12 de agosto de 1997. Esta Junta se entenderá sucesora y tendrá idéntico territorio jurisdiccional a la que funcionó el año 1996.
+2º Esta Junta Inscriptora continuará las inscripciones electorales en los registros Nº 1 de Varones y Nº 1 de Mujeres de Puerto Edén, comenzando en las inscripciones Nº 150 y Nº 104, respectivamente.
