@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por un plazo de 6 meses el período de veda temporal establecido para el recurso anchoveta, el que empezará a regir una vez expirado el período en actual vigencia y en los mismos términos que contempla el decreto de Economía N° 78, de 1985.
