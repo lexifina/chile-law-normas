@@ -1,0 +1,2 @@
+Artículo I
+Ninguna persona será objeto de sanción, cambio de condición legal u otra pena en conformidad a las leyes de Chile, en razón de servicios prestados en las Fuerzas Armadas del Reino Unido a contar del día 3 de Septiembre de 1939 o después de ese día, y antes de la fecha de la firma del presente Convenio, o en conformidad a las leyes del Reino Unido, en razón de servicios prestados en las Fuerzas Armadas de Chile dentro del mismo período.
