@@ -1,0 +1,1 @@
+Artículo 9º. La operación de captura y/o recolección deberá hacerse por medios que garanticen un trato humanitario hacia estos animales, prevengan posibles riñas entre los mismos o daños, serán transportados en un camión o camioneta apropiada y conducidos a los caniles que la Municipalidad, o empresa o institución, tenga previamente instalados.
