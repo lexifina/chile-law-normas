@@ -1,0 +1,6 @@
+APRUEBA LA DISOLUCION DE LA COOPERATIVA DE VIVIENDA Y SERVICIOS HABITACIONALES MALLA DE ACERO LTDA., DE SANTIAGO
+Núm 20.- Santiago, 16.02.88.- Visto: Lo dispuesto en los artículos 50 y 132, del DS No. 502, de 1978, del Ministerio de Economía, Fomento y Reconstrucción; en el artículo 413, del Código de Comercio; en la ley No. 16.436; en el DS No. 505, de 1966, de este Ministerio; en la resolución No. 1-767, de 1982, del Departamento de Cooperativas de la Subsecretaría de Economía, Fomento y Reconstrucción, y en la resolución No. 600, de 1977, de la Contraloría General de la República.
+Considerando:
+Que la Cooperativa de Vivienda y Servicios Habitacionales Malla de Acero Ltda., de Santiago, fue autorizada por decreto No. 1.636, de 29 de diciembre de 1967, del Ministerio de Economía, Fomento y Reconstrucción, publicado en el Diario Oficial de 24 de enero de 1968.
+Que la mencionada entidad acordó su disolución en junta general extraordinaria de socios celebrada el 13 de diciembre de 1987, según consta del acta reducida a escritura pública con fecha 13 de enero de 1988, ante el Notario Público de Santiago don Clemente Silva Clares, la que se entiende formar parte de la presente resolución.
+Resuelvo:
