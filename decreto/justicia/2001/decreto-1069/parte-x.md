@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Red del Adulto Mayor Región del Bío Bío'', la que podrá usar también el nombre de ''Red Amor'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de enero y 24 de agosto de 2001, otorgadas en las Notarías Públicas de Concepción, de don Jorge Condeza Vaccaro y de don Mario Patricio Aburto Contardo, respectivamente.
