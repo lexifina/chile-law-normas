@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Eduvijis Carrasco v. de Soto Salas la cantidad de dos mil cuatrocientos pesos ($ 2,400), correspondiente al sueldo de dos años de que disfrutaba su esposo, don Manuel Soto Salas, conductor de trenes de los Ferrocarriles del Estado.
