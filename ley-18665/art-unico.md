@@ -1,0 +1,1 @@
+Artículo único.- Autorízase a la Universidad de Antofagasta para contratar créditos bancarios hasta por 86.957 unidades de fomento, a un plazo de pago que no exceda de seis años, el que se destinará a la ejecución del proyecto inicial denominado "Ciudad Universitaria". La Universidad financiará el pago de dichos créditos con sus propios recursos.
