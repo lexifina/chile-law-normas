@@ -1,0 +1,3 @@
+1 .- Compleméntese la Ordenanza Local, publicada en el Diario Oficial de fecha 12.01.84 en "Derechos por Construcción y Otros" agregándose el siguiente punto:
+N° 15.- Déjese sin efecto el cobro de derechos por ocupación del Bien Nacional de uso público, empresas de utilidad pública, cuyas obras ocupen efectivamente una superficie superior a 500 m2 y que tengan incidencia significativa en el desarrollo de la ciudad a la cual se le podrá disminuir hasta en un 90% Tratándose de Obras de infraestructura financiadas por el estado, tendrán una disminución de hasta 99,9%.
+Para optar a este beneficio las empresas deberán presentar los antecedentes que permitan al Alcalde determinar la procedencia y monto de la rebaja
