@@ -1,0 +1,1 @@
+Asígnase, a contar desde el 15 de Enero de 1987, las funciones de Director Regional de la I Dirección Regional Iquique, al Directivo grado 5° señor Bernardo Juan Gotschlich García, RUT. No. 2.769.909-K.
