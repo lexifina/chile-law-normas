@@ -1,0 +1,1 @@
+Artículo 5: En las zonas ZH-2.a, ZH-3.a, ZH-4.a y ZI.a no se permiten adosamientos; y todas las construcciones, tanto para fachadas con vanos como sin vanos, deberán respetar distanciamientos mínimos a medianeros de 4,01 m. para el nivel de 1er. piso y 6,01 m. para el nivel de 2° piso.
