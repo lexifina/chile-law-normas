@@ -1,0 +1,1 @@
+Prorrógase hasta el 20 de Junio de 1988, el plazo para el pago del impuesto por permiso de circulación del año 1988, que corresponde enterar por los vehículos señalados en el citado artículo 12°, letra b), N°s. 1 a 3, ambos inclusive, del Decreto Ley No. 3.063, de 1979.
