@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Cecinas San Jorge S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 5239, con fecha 31 de mayo de 1991, y la escritura pública otorgada el 20 de noviembre de 1991, ambos ante el Notario Público de Santiago, don Aliro Veloso Muñoz.
