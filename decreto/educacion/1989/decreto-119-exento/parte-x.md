@@ -1,0 +1,1 @@
+Modifícase el artículo único del decreto exento No.280 de 1º de Diciembre de 1981 del Ministerio de Educación Pública, en el sentido de que el nombre del Instituto Profesional organizado por la Fundación de Instrucción Agrícola Adolfo Matthei, es Instituto Profesional Agrario "Adolfo Matthei".
