@@ -1,0 +1,1 @@
+1º Créase y reglaméntase el Servicio de Mensajería de la Empresa de Correos de Chile, que consiste en el transporte rápido de envíos con certificación de entrega, tales como invitaciones, facturas, notificaciones,, encomiendas y demás envíos en general, de punto a punto, a través de mensajeros motorizados especialistas en la entrega a tiempo.
