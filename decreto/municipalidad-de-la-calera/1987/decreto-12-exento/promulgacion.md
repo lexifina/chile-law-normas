@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional de Valparaíso, a la Gobernación Provincial de Quillota. Publíquese en el Diario Oficial de la República.- Transcríbase a las reparticiones municipales y archívese.- Gonzalo Lizasoaín Mitrano, Coronel, Alcalde..- Juan Fco. Rivera Durán, Secretario Municipal y Alcaldía.
