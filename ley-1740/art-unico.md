@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza a la Municipalidad de Valparaíso para contratar con don Luis E. Pellé la reconstruccion del matadero de esa ciudad, en conformidad a las bases i condiciones establecida en la escritura otorgada ante notario don Julio Rivera Blin, con fecha 29 de Diciembre 1904.
