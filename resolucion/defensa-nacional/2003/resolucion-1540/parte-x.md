@@ -1,0 +1,7 @@
+1.- Resolución (M) 1.540, de 19 de agosto de 2003, Subsecretaría de Marina, Ministerio de Defensa Nacional, otorgó a Pesca Chile S.A., sociedad chilena, RUT. 95.023.000-2, con domicilio en Patricio Lynch 213, Puerto Chacabuco, Concesión de Acuicultura de Porción de Agua y Fondo de Mar, en Isla Salas, Canal Alejandro, Caleta Centolla, comuna de Aysén, provincia de Aysén, XI Región de Aysén del General Carlos Ibáñez del Campo, individualizada en los planos 497/2003-A y 498/2003-A, visados por la autoridad marítima de Puerto Chacabuco.
+2.- Superficie 4,00 hectáreas, delimitado por:
+Vértice A Lat. 45º46'50,00" S. Long.74º18'58,00 W.
+Vértice B Lat. 45º46'50,00" S. Long.74º18'52,00 W.
+Vértice C Lat. 45º47'00,00" S. Long.74º18'58,00 W.
+Vértice D Lat. 45º47'00,00" S. Long.74º18'52,00 W.
+3.- Objeto concesión, amparar la instalación y operación de un cultivo de los recursos Salmón Plateado, Salmón del Atlántico y Trucha Arcoiris.
