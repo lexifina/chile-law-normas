@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Pensionados y Montepiados ex Caja de Empleados Particulares de Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de junio y 31 de octubre de 2001, 18 de abril y 5 de julio de 2002, otorgadas en la Notaría Pública de Osorno, de don Cristián Sanhueza Pimentel.
