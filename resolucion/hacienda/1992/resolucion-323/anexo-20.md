@@ -1,0 +1,87 @@
+_____________________________________________________
+REMOLQUES
+(Carrocería Plana)
+TIPO TASACION
+12 Toneladas $ 2.400.000
+18 " 2.800.000
+20 " 2.900.000
+24 " 3.200.000
+30 " 3.500.000
+33 " 3.800.000
+SEMI - REMOLQUES
+(Carrocería Plana)
+TIPO TASACION
+12 Toneladas 2.300.000
+18 " 2.700.000
+24 " 2.800.000
+30 " 3.300.000
+32 " 3.500.000
+36 " 3.900.000
+42 " 4.100.000
+45 " 4.200.000
+48 " 4.500.000
+54 " 4.700.000
+CARROS DE ARRASTRE
+TIPO
+1 a 1,5 Ton. 270.000
+2 a 3 Ton. 340.000
+4 a 5 Ton. 450.000
+CAMARAS FRIGORIFICAS
+(con unidad refrigerante y sin chassis)
+TIPO
+5,50 mts. 2.700.000
+6,80 mts. 2.900.000
+7,40 mts. 3.400.000
+12,50 mts. 4.500.000
+CAMARAS TERMICAS
+(Sin unidad y sin chassis)
+TIPO TASACION
+Para montar en chassis $ 1.300.000
+C-30, F-350 o similar
+6,80 mts. 1.400.000
+7,40 mts. 1.600.000
+12,50 mts. 2.600.000
+FURGONES ENCOMIENDAS
+(Sin chassis)
+TIPO
+Para montar en chassi
+C-30, F-350 o similar 900.000
+7 mts. 1.300.000
+10 mts. 1.500.000
+11 mts. 1.900.000
+12 mts. 2.100.000
+15 mts. 2.700.000
+20 mts. 3.500.000
+ESTANQUES METALICOS FIERRO
+(Sin Chassis)
+TIPO
+7.000 Lts. 290.000
+8.000 Lts. 350.000
+9.000 Lts. 390.000
+10.000 Lts. 410.000
+11.000 Lts. 450.000
+12.000 Lts. 530.000
+15.000 Lts. 700.000
+20.000 Lts. 1.000.000
+25.000 Lts. 1.400.000
+30.000 Lts. 1.800.000
+ESTANQUES METALICOS DE ACERO INOXIDABLE
+(Sin chassis)
+TIPO TASACION
+16.000 Lts. 5.300.000
+25.000 Lts. 6.500.000
+30.000 Lts. 8.100.000
+32.000 Lts. 8.800.000
+TOLVAS HIDRAULICAS
+(Sin toma fuerza)
+TIPO TASACION
+Basculante 4 mts. 600.000
+" 5 mts. 700.000
+" 6 mts. 800.000
+" 7 mts. 1.300.000
+" 9 mts. 1.700.000
+" 10 mts. 2.200.000
+" 12 mts. 2.700.000
+" 16 mts. 3.000.000
+" 20 mts. 3.600.000
+" 25 mts. 4.000.000
