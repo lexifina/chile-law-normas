@@ -1,0 +1,7 @@
+Por resolución No. 1.436, de 19 de Noviembre de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a SOCIEDAD PRODUCTORA MAR LIMITADA, RUT No. 79.967.070-4, domiciliada en Arica, para continuar desarrollando actividades pesqueras autorizadas a Sociedad Salinas y González Limitada o Pesquera Concordia Limitada, RUT No.
+88.231.700-5, con domicilio en Arica, con la embarcación "Angol II" por resoluciones No. 352 y No. 715, ambas de 1986, de ésta Subsecretaría.
+Se concede la autorización solicitada por la peticionaria para sustituir la embarcación "Angol II", autorizada por las resoluciones citadas en el numeral precedente, por la nave "Don Andrés", autorizada por resolución No. 1799, de 1989, de esta Subsecretaría.
+La solicitante podrá operar la embarcación "Don Andrés", en las mismas áreas de pesca y en la extracción de iguales recursos hidrobiológicos, a los autorizados por las Resoluciones mencionadas en el numeral 1° de la presente resolución.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
+A partir del momento que la solicitante inicie operaciones con la embarcación "Don Andrés", la nave "Angol II" deberá paralizar sus actividades.
+Se deja sin efecto la resolución No. 1799, de 1989, de esta Subsecretaría, en virtud de la sustitución autorizada en el numeral 2 de la presente Resolución y por renuncia de su titular.
