@@ -266,6 +266,14 @@ Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capac
 Si la disposición se efectúa con tratamiento el costo de capacidad del sistema de disposición se incrementará en 512,74 pesos por metro cúbico para el grupo 1, en 220,87 pesos por metro cúbico en el grupo 2 y en 831,54 pesos por metro cúbico para las localidades del grupo 3.
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 3.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de la Araucanía S.A. en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
+4 bis Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán linealmente):
+Tasa de impuesto vigente Factores
+15% 1,0000
+16% 1,0034
+17% 1,0069
+18% 1,0105
+19% 1,0142
+20% 1,0179
 5. Los valores que resulten de la aplicación del presente decreto se reajustarán de acuerdo a lo dispuesto en el artículo 11 del DFL Nº 70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 3 de este decreto.
