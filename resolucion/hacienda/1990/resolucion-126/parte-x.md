@@ -1,0 +1,3 @@
+1º.- Desígnase segundo subrogante en el cargo de Director Regional de la XI Dirección Regional Coyhaique al Jefe de Departamento Regional grado 10º señor Waldo de la Cruz Silva Opazo. R.U.T. No. 3.986.222-0.
+2º.- Derógase la Resolución No.314, de 28 de Noviembre de 1984, en la parte que se refiere a la designación del señor Alfredo Arnoldo Beltrán Díaz como segundo subrogante del Director Regional de la XI Dirección Regional Coyhaique.
+3º.- La presente resolución será habilitante respecto del cargo en el que se subroga y, por razones impostergables de buen servicio, producirá sus efectos antes de su total tramitación.
