@@ -1,0 +1,3 @@
+MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LA COMISION NACIONAL DEL MEDIO AMBIENTE
+Núm. 24.- Santiago, 23 de abril de 2004.- Visto: lo dispuesto en la ley Nº 11.764 artículo 134; en la ley Nº 16.395 artículo 24; y en la ley Nº 17.538 artículo único; en el Reglamento General para los Servicios de Bienestar Fiscalizados por la Superintendencia de Seguridad Social, aprobado por el DS Nº 28 de 1994, del Ministerio del Trabajo y Previsión Social; el decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; y la facultad que me confiere el artículo 32, Nº 8, de la Constitución Política de la República de Chile,
+Decreto:
