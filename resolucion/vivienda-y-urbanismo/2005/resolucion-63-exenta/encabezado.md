@@ -1,0 +1,3 @@
+LLAMA A POSTULACION, AÑO 2006-2007, DE PROYECTOS DE DISEÑO Y EJECUCION O SOLO EJECUCION DE MEJORAMIENTO DEL ESPACIO PUBLICO, EN EL PROGRAMA CONCURSABLE DE ESPACIOS PUBLICOS
+Núm. 63 exenta.- Antofagasta, 31 de enero de 2005.- Vistos: El D.S. Nº 245 (V. y U.) de 2002 que Reglamenta Programa Concursable de Obras de Espacios Públicos; la resolución Nº 38 Ex. (V. y U.) de 2005, Diario Oficial de 13 enero 2005; Ord. Nº 106 Subsecretaría Minvu de 25.01.05; lo establecido en el decreto Nº 397 (V. y U.) de 1976 Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región.
+Resuelvo:
