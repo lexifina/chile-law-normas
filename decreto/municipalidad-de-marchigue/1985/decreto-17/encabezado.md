@@ -1,0 +1,3 @@
+PRORROGA POR PERIODO DE UN AÑO, LA ORDENANZA DE DERECHOS VARIOS
+Núm. 17.- Marchigüe, 28 de Enero de 1985.
+Decreto:
