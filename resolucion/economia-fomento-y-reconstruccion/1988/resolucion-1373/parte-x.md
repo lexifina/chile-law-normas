@@ -1,6 +1,0 @@
-Por resolución N° 1.373 de 19 de Diciembre de 1988, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Piscicultura Río Cautín S.A., domiciliada en Santiago, para iniciar actividades pesqueras de cultivo, en orden a instalar y operar un establecimiento de cultivo de los recursos Salmón plateado, salmón rey, salmón del atlántico y trucha arcoiris, en un predio de propiedad de la peticionaria denominada Los Gualles, Comuna de Victoria, IX Región, en un área de 30.000 m2. Las coordenadas geográficas son las siguientes de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el ordinal N° 878 y Carta del Instituto Geográfico Militar, Tres esquinas N° 382230-720730 Sección G N° 6250, son las siguientes:
-Vértice 1 Lat. 38° 25' 23,00" S Long. 72° 09' 06,00" W
-Vértice 2 Lat. 38° 25' 23,00" S Long. 72° 08' 55,00" W
-Vértice 3 Lat. 38° 25' 25,19" S Long. 72° 08' 55,00" W
-Vértice 4 Lat. 38° 25' 25,19" S Long. 72° 09' 06,00" W
-Los recursos serán adquiridos de centros de cultivo autorizados o importados de conformidad con la reglamentación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
