@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, al redactor 2.° Sesiones del Senado, don Carlos Muñoz Olave, el derecho a jubilar con una pensión anual de dieciocho mil quinientos veintidós pesos ($ 18,522), igual al sueldo asignado al cargo que actualmente desempeña".
