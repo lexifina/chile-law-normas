@@ -1,0 +1,1 @@
+Artículo 10.o- Dentro del plazo de 90 días de promulgada la presente ley, el Presidente de la República dictará el Reglamento que determine las normas de funcionamiento de la Escuela de Capacitación de Tesorerías.
