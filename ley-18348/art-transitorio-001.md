@@ -1,1 +1,1 @@
-Artículo 1°.- Sin perjuicio de lo dispuesto en el artículo 19, la planta que se fije y las designaciones, encasillamientos y adecuaciones presupuestarias que se realicen en conformidad a dicho precepto regirán a contar de la fecha en que entre en vigencia esta ley.
+ARTICULO 1° Sin perjuicio de lo dispuesto en el artículo 19°, la planta que se fije y las designaciones, encasillamientos y adecuaciones presupuestarias que se realicen en conformidad a dicho precepto regirán a contar de la fecha en que entre en vigencia esta ley.
