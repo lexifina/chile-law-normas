@@ -1,0 +1,2 @@
+1. Créase en la comuna de Hualañé una Junta Inscriptora con sede en La Huerta, la que tendrá idéntico territorio jurisdiccional a la existente.
+2. La Junta aludida funcionará en los períodos ordinarios de los meses de Junio, Julio y Agosto de cada año, como asimismo en los períodos extraordinarios que contempla la letra b) del inciso primero del artículo 35 de la Ley N°18.556, y comenzará la inscripción en los Registros Electorales a contar del registro dos de varones inscripción cinco y registro dos de mujeres inscripción treinta y siete.
