@@ -1,0 +1,1 @@
+Artículo 12. El Director General podrá otorgar las facultades de interventores a los Inspectores Técnicos que en visita los soliciten, o cuando el Jefe del Departamento Técnico lo estime conveniente, en conformidad con lo dispuesto en el artículo 72, letra f), de la ley N.o 10.383.
