@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese por cuenta de la entidad interesada.- AUGUSTO PINOCHET UGARTE, General de Ejercito, Presidente de la República.- Jaime de la Sotta Benavente, Ministro de Agricultura Subrogante.- Ricardo García Rodríguez, Ministro de Relaciones Exteriores.- Hernán Buchi Buc, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Arturo Venegas Palacios, Subsecretario de Agricultura Subrogante.
