@@ -1,0 +1,1 @@
+Déjase sin efecto a contar de la fecha de la publicación de esta Resolución en el Diario Oficial la delegación de atribuciones dispuesta por la Resolución No. 393 de fecha 16 de Abril de 1981 de esta Secretaria Ministerial.
