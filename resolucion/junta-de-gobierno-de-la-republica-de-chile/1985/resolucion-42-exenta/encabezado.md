@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA PRESENTADA POR DON EUGENIO HEIREMANS DESPOUY, A SU CARGO DE MIEMBRO DE LA SEGUNDA COMISION LEGISLATIVA
+No. 42 exenta.- Santiago, 28 de Junio de 1985.- Visto: Lo dispuesto en el artículo 12, de la Ley No.
+17.983,
+Resuelvo:
