@@ -1,0 +1,1 @@
+Artículo único.- Declárase, para todos los efectos legales, que el Acuerdo Sudamericano sobre Estupefacientes y Psicotrópicos, adoptado el 27 de abril de 1973 por la Conferencia Sudamericana sobre Estupefacientes y Psicotrópicos, fue denunciado por el Gobierno de Chile y cesará en su vigencia a contar del día 18 de octubre de 1994.
