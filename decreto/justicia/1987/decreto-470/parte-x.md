@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres del Colegio Alemán de Punta Arenas", con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 9, con fecha 20 de agosto de 1986, ante el Notario Público de Magallanes (Punta Arenas), don Ricardo Maure Gallardo.
+3.- La corporación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
