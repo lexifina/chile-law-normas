@@ -1,0 +1,1 @@
+Artículo 2.o El Presidente de la República fijará el texto del Reglamento de la Ley sobre Colonización Agrícola, contenido en el decreto N.o 1,184, del Ministerio de Tierras y Colonización, de 17 de Mayo de 1935, y sus modificaciones.
