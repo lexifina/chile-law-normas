@@ -1,0 +1,1 @@
+Artículo 17º: El plazo para entablar los reclamos será de 20 días contados desde la fecha en que el reclamante tomó conocimiento del hecho reclamado. Para estos efectos, cuando corresponda, la fecha máxima de pago de la boleta, factura, o cuenta que se reclama se presumirá como la fecha en que se tomó conocimiento.

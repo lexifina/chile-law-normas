@@ -1,0 +1,2 @@
+Artículo 3º: Corresponderá al Ministerio de Transportes y Telecomunicaciones, a través de la Subsecretaría, la aplicación y control de la ley y sus reglamentos.
+Le competerá además, exclusivamente, la interpretación técnica de las disposiciones legales y reglamentarias que rigen las telecomunicaciones, sin perjuicio de las facultades propias de los tribunales de justicia y de los organismos especiales creados por el decreto ley Nº211, de 1973.
