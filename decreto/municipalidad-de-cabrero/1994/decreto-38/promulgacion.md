@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, transcríbase a Intendencia Regional del Bío Bío y dése copia al Juzgado de Policía Local y Departamentos Municipales.- Hasan Sabag Castillo, Alcalde.- Sofía Reyes Pilser, Secretaria Municipal.
