@@ -1,0 +1,1 @@
+Artículo único.- Acéptanse, a contar del 11 de marzo de 1990, las renuncias voluntarias presentadas por don Ramón Gerardo Antonio Vidal Flores y don Manuel Pinochet Sepúlveda, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Santiago de Chile.
