@@ -1,0 +1,1 @@
+Prorrógase hasta el 31 de diciembre de 2000, el plazo establecido en la resolución exenta Nº 28, de fecha 6 de junio de 2000, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VI Región.
