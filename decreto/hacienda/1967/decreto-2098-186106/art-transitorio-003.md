@@ -1,0 +1,1 @@
+Art. 3.- Las personas jurídicas mercantiles actualmente autorizadas como productores de seguros, deberán conformar sus estatutos a las disposiciones del artículo 18, dentro del plazo de 180 días contados desde la publicación del presente Reglamento.
