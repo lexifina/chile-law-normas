@@ -1,0 +1,1 @@
+Delégase en el Ministro Secretario General de la Presidencia de la República la facultad de suscribir, bajo la fórmula ''Por orden del Presidente de la República'', los decretos supremos que dispongan Rehabilitaciones Administrativas en favor de ex funcionarios públicos que hayan cesado en su cargo, a consecuencia de la aplicación de una medida disciplinaria.
