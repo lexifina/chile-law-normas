@@ -1,0 +1,2 @@
+1.- Acógese la solicitud de inscripción de la entidad denominada "Partido Humanista" en las regiones I de Tarapacá, II de Antofagasta, III de Atacama, IV de Coquimbo, V de Valparaíso, Metropolitana de Santiago, VI del Libertador General Bernardo O'Higgins y VII del Maule.
+2.- Inscríbase al partido en el Registro de Partidos Políticos una vez transcurrido el plazo contemplado en el artículo 14 de la mencionada ley.
