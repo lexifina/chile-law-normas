@@ -1,0 +1,3 @@
+OTORGA AL RECTOR DELEGADO DE LA JUNTA DE GOBIERNO EN LA UNIVERSIDAD DE CHILE LAS ATRIBUCIONES QUE SEÑALA Decreto ley N° 111.- Santiago, 29 de Octubre de 1973.- Vistos:
+Lo dispuesto por los decretos leyes N° 1, de 11 de Septiembre de 1973, que constituye la Junta de Gobierno de la República de Chile, y N° 50, de 1° de Octubre de 1973, que nombra Rectores Delegados de la misma Junta en todas las Universidades del país, y teniendo presente la necesidad de dotar al Rector Delegado de la Universidad de Chile de recursos legales que le permitan adaptar sus estructuras y servicios a las nuevas condiciones de la realidad nacional y a los postulados de la Junta de Gobierno,
+ésta ha acordado y dicta el siguiente Decreto ley:
