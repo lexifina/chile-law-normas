@@ -1,0 +1,1 @@
+ARTICULO UNICO.- En atencion a los servicios prestados en la guerra del Pacífico por don Ricardo Ahumada Maturana, se le concede, por gracia, derecho a jubilar con una pension equivalente al setenta i cinco por ciento del sueldo asignado al empleo que actualmente desempeña.
