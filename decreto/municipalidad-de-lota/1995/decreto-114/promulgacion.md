@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese al señor Intendente de la VIII Región, publíquese en el Diario Oficial y archívese.- Jorge Venegas Troncoso, Alcalde.- José Miguel Arjona Ballesteros, Secretario Municipal.
