@@ -1,0 +1,4 @@
+LEY NUM. 9.574
+AUTORIZA A LA MUNICIPALIDAD DE CONCEPCION PARA CONTRATAR EMPRESTITOS EN LAS CONDICIONES Y HASTA POR LA SUMA QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
