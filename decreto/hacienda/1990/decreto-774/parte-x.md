@@ -1,0 +1,1 @@
+Establécese, por el período de un año, un Valor Aduanero Mínimo de US$ 1.800, por Tonelada Métrica Neta, en la importación de leche en polvo que se clasifica en las Subposiciones arancelarias 0402.1000 y 0402.2100.
