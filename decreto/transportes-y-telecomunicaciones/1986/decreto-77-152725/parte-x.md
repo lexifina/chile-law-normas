@@ -1,0 +1,1 @@
+Autorízase a la Empresa de los Ferrocarriles del Estado para que suprima y levante el ramal Parral - Cauquenes ubicado en el Km. 548 de la Línea Central Sur, que tiene una longitud aproximada de 48 Km. en trocha 1,676 m. y se extiende de oriente a poniente.
