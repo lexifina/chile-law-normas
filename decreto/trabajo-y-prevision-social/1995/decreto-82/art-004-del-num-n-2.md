@@ -1,0 +1,3 @@
+Artículo 4°.- Cada afiliado votará por una sola persona y se elegirán como representantes de los afiliados los que obtengan las más altas mayorías. Se entenderán elegidos suplentes los afiliados que tengan las siguientes mayorías. Cuando proceda, un representante titular y suplente de los afiliados, serán designados por la Asociación de Funcionarios.
+Los suplentes reemplazarán a los titulares de acuerdo al orden que resulte de las votaciones obtenidas por ellos.
+La votación directa para elegir a los representantes de los afiliados se efectuará dentro del mes anterior al de expiración del plazo establecido en la letra c) del artículo 2°, mediante convocatoria del Consejo Administrativo, en conformidad al reglamento interno de elecciones.
