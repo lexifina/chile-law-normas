@@ -1,0 +1,3 @@
+ARTICULO 13º: Contenido y entrega de las propuestas. Las propuestas deberán entregarse cumpliendo con los requisitos, formalidades y antecedentes que establezcan las bases. En todo caso se presentarán separadamente los aspectos técnicos de los económicos.
+Las ofertas deberán ser suscritas por el representante legal en el caso de las personas jurídicas y personalmente por el postulante en el caso de las personas naturales. Deberán contener una presentación clara y legible de los aspectos solicitados para el concurso respectivo acompañadas de todos los antecedentes que respalden la oferta.
+Las ofertas deberán señalar el porcentaje específico del total de casos al que se postula y el precio de los servicios ofrecidos.
