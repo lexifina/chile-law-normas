@@ -1,0 +1,1 @@
+Artículo 93º.- Derógase el decreto supremo Nº 40, de 14 de Enero de 1955, que contiene el Reglamento de Piscinas actualmente vigente y toda otra norma reglamentaria contraria a las que se disponen en el presente Reglamento.
