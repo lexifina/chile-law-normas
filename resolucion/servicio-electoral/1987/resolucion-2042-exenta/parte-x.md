@@ -1,0 +1,1 @@
+Inscríbase al Partido Nacional en el Registro de Partidos Políticos por haberse constituido legalmente en las Regiones Novena, de la Araucanía, Décima de Los Lagos y Undécima del General Carlos Ibáñez del Campo.
