@@ -1,0 +1,3 @@
+ESTABLECE PLANTA DEL PERSONAL DE LA CAJA CENTRAL DE AHORROS Y PRESTAMOS
+Núm. 164.- Santiago, 7 de Marzo de 1978.- Vistos: el DL. Nº 1.346, publicado en el Diario Oficial de 10 de Febrero de 1976, que estableció la ubicación de los cargos que ocupa el personal de la Caja Central de Ahorros y Préstamos, en la Escala Unica; el artículo 8º del DL. Nº 1.819, publicado en el Diario oficial de 11 de Junio de 1977, que redujo a 45 personas la dotación máxima del personal de la Caja Central de Ahorros y Préstamos, disponiendo que por decreto supremo, el Ministerio de Hacienda, debe modificar la planta de ese Organismo adecuándola a la dotación máxima antes indicada, y el oficio Nº 8.233, de 13 de Febrero de 1978, de la Contraloría General de la República,
+Decreto:
