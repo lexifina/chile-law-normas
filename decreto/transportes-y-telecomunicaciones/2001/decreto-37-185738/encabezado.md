@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº151, de 2000, QUE REGLAMENTA LOS ESTANDARES TECNICOS Y DE USO PARA EQUIPOS DE REGISTRO DE INFRACCIONES
+Núm. 37.- Santiago, 27 de marzo de 2001.- Visto: La ley Nº18.059 y el artículo 4º de la ley Nº18.290,
+D e c r e t o:
