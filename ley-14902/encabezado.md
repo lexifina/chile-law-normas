@@ -1,0 +1,3 @@
+AUTORIZA A LAS UNIDADES QUE INDICA DE LA FUERZA AEREA DE BRASIL PARA ENTRAR AL PAIS A PARTICIPAR EN LA CELEBRACION DE FIESTAS PATRIAS.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
