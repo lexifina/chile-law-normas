@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar de la fecha del presente decreto a don Hardy Knittel Villarroel, como miembro de la Junta de Vigilancia del Casino Municipal de Viña del Mar, cargo vacante por renuncia del Sr. Luciano Valle Acevedo que lo detentaba, la que se acepta por este acto.
