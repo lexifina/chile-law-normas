@@ -1,0 +1,1 @@
+Artículo único.- Apruébanse las enmiendas a la Convención relativa a la Organización Consultiva Marítima Intergubernamental, acordadas durante la décimoprimera Asamblea General de dicha Organización, por resolución A 450 (XI), de 15 de Noviembre de 1979.
