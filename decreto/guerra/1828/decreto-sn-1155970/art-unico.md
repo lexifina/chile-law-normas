@@ -1,0 +1,2 @@
+Art. único. Las Comisarías, Tesorerías y oficinas de cuenta y razon, suministrarán al Inspector jeneral las noticias que este pidiere por lo relativo a las solicitudes de los individuos del ejército con arreglo a lo prevenido en el art. 15 del tratado 3.° tit. 8.° de la ordenanza jeneral.
+El Ministro de la Guerra queda encargado de la ejecucion del presente decreto del que se tomará razon en las oficinas respectivas, comunicará a quien corresponda e imprimirá.
