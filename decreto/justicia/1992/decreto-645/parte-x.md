@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cultural Nordeste", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 09 de septiembre de 1991 y 16 de abril de 1992, otorgadas ante el Notario Público de Valparaíso, don Eduardo Gertosio Ramírez, suplente de don Ricardo Maure Gallardo, y ante este último respectivamente.
