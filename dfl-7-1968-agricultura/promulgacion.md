@@ -1,3 +1,1 @@
-Tómese razón, regístrese, comuníquese y publíquese.-
-E. FREI M.- Hugo Trivelli F.- Edmundo Pérez Z.
-Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Carlos Figueroa Serrano, Subsecretario de Agricultura.
+Tómese razón, regístrese, comuníquese y publíquese.- EDUARDO FREI MONTALVA.- Hugo Trivelli.
