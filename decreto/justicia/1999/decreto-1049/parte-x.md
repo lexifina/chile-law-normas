@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación para el Desarrollo del Lago Rapel'', con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de abril de 1997, 26 de abril y 26 de octubre de 1999, otorgadas ante el Notario Público de Santiago, don Mario Farren Cornejo.
