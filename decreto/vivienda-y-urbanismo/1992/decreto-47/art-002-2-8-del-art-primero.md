@@ -3,4 +3,4 @@ Artículo 2.2.8. Con el objeto de facilitar el desplazamiento de personas con di
 2. Las veredas deberán consultar espacios para el desplazamiento de personas con discapacidad en sillas de ruedas. Dichos espacios deberán ser de trazados preferentemente rectos; con pavimento liso; su recorrido deberá estar libre de entrabamientos y obstáculos, y las juntas de dilatación no podrán superar los dos centímetros de ancho.
 3. Los dispositivos de control de los semáforos de accionamiento manual, que se consulten en las veredas, en los cruces peatonales de vías de tránsito vehicular, deberán ubicarse a una altura máxima de 0,90 m respecto de la vereda.
 4. El mobiliario urbano ubicado en el espacio público, como ser teléfonos, señalizaciones y protecciones, deberá consultar condiciones adecuadas para las personas con discapacidad.
-5. En los estacionamientos de uso público, un estacionamiento de cada cien se destinará a personas con discapacidad, con un ancho mínimo de 3,30 m y un largo no inferior a 5 m debidamente señalizado.
+5. ELIMINADO.

@@ -1,4 +1,4 @@
-Artículo 3.1.6. Para la obtención del permiso para aperturas de nuevas vías de tránsito público en subdivisiones o loteos existentes, el Director de Obras Municipales exigirá que se acompañen los siguientes documentos:
+Artículo 3.1.6. Cuando se solicite autorización para la apertura de nuevas vías de tránsito público, el Director de Obras Municipales exigirá que se acompañen a la solicitud de permiso los siguientes documentos:
 1. Solicitud firmada por los propietarios de los terrenos afectados y los profesionales competentes.
 2. Declaración jurada de todos los propietarios de ser titulares del dominio del o de los predios.
 3. Certificado de informaciones previas.

@@ -1,36 +1,80 @@
-Artículo 5.1.6. Para la obtención del permiso de edificación, se deberán presentar al Director de Obras Municipales los siguientes documentos:
-1. Solicitud firmada por el propietario y el proyectista, indicando en ella o acompañando, según corresponda, los siguientes antecedentes mínimos:
-a) Declaración jurada simple del propietario de ser titular del dominio del predio. En caso que éste sea persona jurídica, bastará la declaración jurada del representante legal de ella.
-b) Indicar las disposiciones especiales a que se acoge el proyecto, en su caso.
-c) Lista de los profesionales competentes que intervienen en los proyectos.
-d) Señalar si el proyecto consulta, en todo o parte, edificios de uso público.
-e) Señalar si cuenta con informe favorable de un revisor independiente, y la individualización de éste.
-f) Consignar si cuenta con anteproyecto aprobado y vigente que haya servido de base para el desarrollo del proyecto, indicando fecha y número de su aprobación.
-g) Lista de todos los planos que conforman el expediente, debidamente numerados.
-2. Fotocopia del Certificado de Informaciones Previas, salvo que se indique su fecha y número en la solicitud.
-3. Hojas de estadísticas de la edificación.
-4. Informe del revisor independiente, cuando corresponda, o del proyectista bajo declaración jurada, en los casos de permisos de construcción de un proyecto referido a una sola vivienda, o a una o más viviendas progresivas o infraestructuras sanitarias.
-5. Certificado de factibilidad de dación de agua potable y alcantarillado, cuando corresponda, otorgado por el organismo competente.
-6. Planos de arquitectura, que deberán contener:
-a) Ubicación del terreno dentro de la manzana con indicación de las vías y espacios públicos existentes más próximos.
-b) Emplazamiento de la edificación dentro del predio, con las indicaciones necesarias que permitan verificar el cumplimiento de las disposiciones sobre distanciamientos, líneas oficiales y adosamientos. Se deberá indicar además los accesos peatonales y vehiculares desde la vía pública, y los accesos especiales para personas con discapacidad.
-c) Planta general de todos los pisos, con indicación del destino de los diferentes locales y recintos. En estos planos se indicará la ubicación de los distintos conductos colectivos, tales como de ventilación ambiental, de evacuación de gases de la combustión y de basura, cuando corresponda.
-d) Elevaciones.
-e) Cortes verticales principales; y
-f) Planta de cubiertas.
-7. Memoria de cálculo de superficies edificadas, en base a lo dispuesto en el artículo 5.1.11. de la presente Ordenanza. 8. Planos de estructura en duplicado y cálculos de estabilidad de la construcción, de acuerdo a lo señalado en el artículo 5.1.7. de la presente Ordenanza.
-9. Especificaciones técnicas que incluyan todas las partidas contempladas en el proyecto.
-10. Plano de cierro definitivo, cuando corresponda.
-11. Medidas de control y de gestión de calidad.
-12. Libro de Obras.
-En los dibujos de las plantas, secciones verticales y fachadas, se empleará la escala 1:50. Si la planta del edificio tiene una longitud mayor de 50 m dicha escala podrá ser 1:100. En caso justificado, cuando tenga dimensiones aún mayores, el Director de Obras Municipales podrá autorizar planos a otra escala.
-Los antecedentes identificados con los números 6, 7, 8, 9 y 10 de este artículo se presentarán en dos nuevas copias, una vez subsanadas en forma definitiva las observaciones y previamente al pago de los derechos municipales.
-Los planos señalarán el destino de cada local, las cotas de los distintos niveles y las medidas necesarias para definir los diversos elementos, tales como dimensiones del terreno y de los locales y patios, espesor de los muros, alturas, secciones de las vigas y de los pilares.
-Tratándose de alteraciones, reconstrucciones y reparaciones, los planos diferenciarán con líneas convencionales las partes no afectadas, las partes nuevas y las que deben demolerse, a fin de poder verificar las condiciones proyectadas de seguridad y habitabilidad. En lo demás, sólo deberá detallarse la parte que se propone alterar, reconstruir o reparar.
-Cuando se proyecte incrementar la densidad de ocupación de suelo mediante la ejecución de una obra nueva o ampliación de una existente, originando crecimiento urbano por densificación y, previa calificación del Director de Obras Municipales, fuere necesario reforzar la urbanización periférica existente para satisfacer los requerimientos de la nueva densidad propuesta, deberá agregarse a los antecedentes exigidos en este artículo, los planos de los proyectos de reforzamiento de la urbanización existente, firmados por proyectistas autorizados, los que deberán ser aprobados por los organismos competentes antes de la solicitud de recepción definitiva de la obra.
-Para solicitar la aprobación de proyectos de loteo con construcción simultánea, se presentará un solo expediente conformado por los antecedentes contemplados en este artículo y los correspondientes a los del loteo que consulta el artículo 3.1.5. de la presente Ordenanza.
-La Dirección de Obras Municipales tendrá un plazo de 30 días, contados desde la fecha de la solicitud, para pronunciarse sobre los permisos que trata este artículo en los cuales el Director de Obras Municipales concederá el permiso de urbanización y/o de edificación, en su caso, si los antecedentes acompañados cumplen con las normas previstas en los instrumentos de planificación territorial y en la presente Ordenanza.
-El plazo general de 30 días a que alude este artículo se reducirá a 15 días, si a la solicitud de permiso se acompaña informe favorable de un revisor independiente o del arquitecto proyectista, según corresponda, caso en el cual el Director de Obras Municipales otorgará el permiso previa verificación que el proyecto cumple con las disposiciones relativas a obras de urbanización, cesiones de terrenos, uso de suelo, superficie, forma y emplazamiento de las edificaciones y demás exigencias urbanísticas que determine la presente Ordenanza.
-Si se hubiere aprobado previamente un anteproyecto y el revisor independiente o el arquitecto proyectista, según corresponda, incluye en el informe favorable que ha servido de base para la solicitud de permiso, la circunstancia de que el proyecto se ajusta íntegramente al anteproyecto aprobado por el Director de Obras Municipales, este último omitirá la verificación de los antecedentes a que se alude en el inciso anterior y otorgará sin más trámite el permiso.
-Si la solicitud de permiso se refiere a edificios de uso público, el Director de Obras Municipales tendrá siempre la obligación de revisar todos los aspectos, aun cuando se acompañe al expediente informe favorable de un revisor independiente.
-Con todo, si el Director de Obras Municipales se percatare que un proyecto que cuenta con informe favorable de un revisor independiente o del arquitecto proyectista, en su caso, no cumple con las disposiciones legales y reglamentarias, denegará el permiso y pondrá los antecedentes en conocimiento del Juez de Policía Local y del Ministerio de Vivienda y Urbanismo para los efectos previstos en los artículos 20 y 116 Bis de la Ley General de Urbanismo y Construcciones.
+Artículo 5.1.6. Para la obtención del permiso de edificación de obra nueva se deberán presentar al Director de Obras Municipales los siguientes documentos, en un ejemplar:
+1. Solicitud firmada por el propietario y el arquitecto proyectista, indicando en ella o acompañando, según corresponda, los siguientes antecedentes:
+a) Lista de todos los documentos y planos
+numerados que conforman el expediente,
+firmada por el arquitecto proyectista.
+b) Declaración simple del propietario de ser
+titular del dominio del predio.
+c) Las disposiciones especiales a que se
+acoge el proyecto, en su caso.
+d) Los profesionales competentes que
+intervienen en los proyectos.
+e) Si el proyecto consulta, en todo o parte,
+edificios de uso público.
+f) Si cuenta con informe favorable de un
+Revisor Independiente y la
+individualización de éste.
+g) Si cuenta con anteproyecto aprobado y
+vigente que haya servido de base para el
+desarrollo del proyecto, acompañando
+fotocopia de la resolución de aprobación.
+2. Fotocopia del Certificado de Informaciones Previas vigente o bien del que sirvió de base para desarrollar el anteproyecto vigente y de la plancheta catastral si ésta hubiere sido proporcionada .
+3. Formulario único de estadísticas de edificación.
+4. Informe del Revisor Independiente, cuando corresponda, o del arquitecto proyectista, bajo declaración jurada, en los casos de permisos de construcción de un proyecto referido a una sola vivienda o a una o más viviendas progresivas o infraestructuras sanitarias.
+5. Certificado de factibilidad de dación de servicios de agua potable y alcantarillado, emitido por la empresa de servicios sanitarios correspondiente. De no existir empresa de servicios sanitarios en el área se deberá presentar un proyecto de agua potable y alcantarillado, aprobado por la autoridad respectiva.
+6. Planos de arquitectura numerados, que deberán contener :
+a) Ubicación del predio, señalando su
+posición relativa respecto de los terrenos
+colindantes y espacios de uso público.
+Esta información gráfica podrá consultarse
+dentro del plano de emplazamiento.
+b) Emplazamiento de el o los edificios, en
+que aparezca su silueta en sus partes más
+salientes, debidamente acotada y con
+indicación de sus distancias hacia los
+deslindes respectivos o entre edificios,
+si correspondiera, incluyendo los puntos
+de aplicación de rasantes y sus cotas con
+relación al nivel de suelo natural. En
+este plano se indicarán, además, los
+accesos peatonales y vehiculares desde la
+vía pública.
+c) Planta de todos los pisos, debidamente
+acotadas, señalando los accesos especiales
+para personas con discapacidad y el o los
+destinos contemplados.
+d) Cortes y elevaciones que ilustren los
+puntos más salientes de la edificación,
+sus pisos y niveles interiores, la línea
+de suelo natural y la rectificada del
+proyecto, las rasantes en sus puntos más
+críticos con indicación de sus cotas de
+nivel, salvo que se ilustren en plano
+anexo, sus distanciamientos y la altura de
+la edificación. En caso que haya
+diferencias de nivel con el terreno vecino
+o con el espacio público, se indicarán las
+cotas de éstos y el punto de aplicación de
+las rasantes. Si se tratare de edificación
+continua, se acotará la altura de ésta,
+sobre la cual se aplicarán las rasantes
+respectivas a la edificación aislada que
+se permita sobre ella. Los cortes
+incluirán las escaleras y ascensores si
+los hubiere, las cotas verticales
+principales y la altura libre bajo las
+vigas.
+e) Planta de cubiertas.
+f) Plano de cierro, cuando el proyecto lo
+consulte.
+7. Cuadro de superficies, indicando las superficies parciales necesarias según el tipo de proyecto.
+8. Plano comparativo de sombras, en caso de acogerse al artículo 2.6.11. de la presente Ordenanza.
+9. Planos de estructura, acompañados de los cálculos de estabilidad de la construcción cuando corresponda, de acuerdo a lo señalado en el artículo 5.1.7. de la presente Ordenanza.
+10.Especificaciones técnicas de las partidas contempladas en el proyecto, especialmente las que se refieran al cumplimiento de normas contra incendio o estándares previstos en esta Ordenanza.
+11.Levantamiento topográfico, debidamente acotado, con indicación de niveles, suscrito por un profesional o técnico competente y refrendado por el arquitecto proyectista, salvo que dicha información esté incorporada en las plantas de arquitectura.
+12.Estudio de Ascensores, cuando corresponda.
+Los niveles y superficies declaradas serán responsabilidad del profesional competente suscriptor del proyecto.
+En los dibujos de las plantas, cortes y elevaciones se empleará la escala 1:50. Si la planta del edificio tiene una longitud mayor de 50 m dicha escala podrá ser 1:100. En caso justificado se admitirán planos a otra escala.
+Respecto de los antecedentes identificados con los números 6., 7., 9. y 10. de este artículo, se agregarán dos nuevas copias, una vez que el expediente se encuentre apto para el otorgamiento del permiso.
+Las solicitudes de permiso de edificación de las construcciones industriales, de equipamiento, turismo y poblaciones, ubicadas fuera de los límites urbanos, deberán acompañar además de los antecedentes que señala este artículo, los informes favorables de la Secretaría Regional del Ministerio de Vivienda y Urbanismo y del Servicio Agrícola Ganadero.
+Se entienden incluidos en el permiso de edificación todas las autorizaciones o los permisos necesarios para la ejecución de una obra, tales como permisos de demolición, instalación de faenas, instalación de grúas y similares, cuando se hayan adjuntado los antecedentes respectivos.

@@ -1,0 +1,1 @@
+Artículo 4.10.14. En las áreas que esté prevista la utilización de carros debe disponerse un espacio suficiente para su almacenamiento, sin que se reduzcan los anchos mínimos requeridos para las vías de evacuación.

@@ -1,7 +1,21 @@
-Artículo 2.2.4. Corresponde al Director de Obras Municipales calificar la suficiencia de las obras de urbanización para las gestiones descritas en los artículos 2.2.2. y 2.2.3., pudiendo al efecto oír a los servicios de utilidad pública competentes.
-Para los efecos de calificar la suficiencia de las obras de urbanización en aquellos casos de proyectos que generan un crecimiento urbano por densificación, el Director de Obras Municipales deberá aplicar el siguiente procedimiento:
-1. Identificar aquellos sectores del área urbana comunal en que la infraestructura existente es insuficiente para satisfacer las condiciones de densidad habitacional y de edificación contempladas en el respectivo Plan Regulador o Seccional.
-2. Si el Plan Regulador o Seccional no contiene normas sobre densidad habitacional, se estará a la capacidad de edificación de los predios que resulte de aplicar el coeficiente de constructibilidad.
-3. Los sectores definidos conforme a los números 1.ó.2. se identificarán en un plano, copia del cual se remitirá a la respectiva Secretaría Regional Ministerial de Vivienda y Urbanismo.
-4. La calificación de la suficiencia de las obras de urbanización hecha por el Director de Obras Municipales deberá constar expresamente en los Certificados de Informaciones Previas.
-Tratándose de la ejecución de una obra de edificación o ampliación que origine crecimiento urbano por densificación, mientras no se dé cumplimiento a lo señalado en los números 1. ó 2. y 3. del inciso anterior, se entenderá que no es necesario reforzar la urbanización periférica existente y en consecuencia no podrá exigirse cesiones de terreno para área verde, equipamiento y circulación.
+Artículo 2.2.4. El propietario de un predio estará obligado a ejecutar obras de urbanización en los siguientes casos:
+1. Cuando se trata de un loteo, esto es, la división de un predio en nuevos lotes que contempla la apertura, ensanche o prolongación de vías públicas. En tales casos, el propietario estará obligado a urbanizar, a su costa, en los términos previstos en el artículo 134 de la Ley General de Urbanismo y Construcciones.
+Asimismo, la aprobación del loteo estará sujeta a las cesiones gratuitas de terreno dispuestas en el artículo 70 del mismo cuerpo legal y en el artículo 2.2.5. de este mismo Capítulo, las que se perfeccionarán al momento de la recepción definitiva de las obras de urbanización. En caso que el proyecto consulte recepciones parciales, el propietario deberá entregar, al menos, las superficies de cesión en forma proporcional a la superficie de terreno que represente cada una de dichas partes.
+Cuando se trate de "loteos con construcción simultánea", se seguirán las mismas reglas de este artículo. No obstante, para la recepción de las edificaciones deberán haberse recibido previamente las obras de urbanización, salvo que se solicite una recepción conjunta, en ambos casos de conformidad a los artículos 3.4.3. y 5.2.5. de esta Ordenanza.
+2. Cuando se trate de proyectos acogidos a la ley Nº 19.537, sobre copropiedad inmobiliaria, cuyo predio esté afecto a utilidad pública por el Instrumento de Planificación Territorial.
+En estos casos, el propietario estará obligado a urbanizar y ceder, únicamente, la superficie del predio afecta a utilidad pública indicada en el citado instrumento, con un máximo del 30% de la superficie de éste.
+3. Cuando se trate de la división de un predio que está afecto a utilidad pública por el Instrumento de Planificación Territorial.
+En tal caso, con anterioridad a que el Director de Obras Municipales autorice la enajenación de los sitios resultantes, el propietario deberá urbanizar y ceder, únicamente, la superficie del predio afecta a utilidad pública indicada en el citado instrumento, con un máximo del 30% de la superficie de éste.
+En los casos contemplados en los números 2. y 3. anteriores, para los efectos de exigir la ejecución de obras de urbanización, se deberá observar el siguiente procedimiento:
+a) La Dirección de Obras Municipales deberá
+incluir en el Certificado de Informaciones
+Previas el perfil del área afecta a la
+obligación de urbanizar, previamente
+definido por el Plan Regulador Comunal o
+Seccional.
+b) Cumplido el requisito precedente, la
+Dirección de Obras Municipales podrá
+exigir que en el expediente de permiso se
+incluyan los planos y especificaciones de
+las obras de urbanización que corresponda
+ejecutar.

@@ -1,112 +1,194 @@
 Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza el significado que se expresa:
 "Acera": parte de una vía destinada principalmente para circulación de peatones, separada de la circulación de vehículos.
-"Alteración": cualquier supresión o adición que afecte a un elemento de estructura de un edificio, como la supresión de un muro soportante, la apertura de nuevos vanos para puertas y ventanas en dichos muros, el ensanche de vanos existentes siempre que exijan cualquier cambio en el dintel, la ruptura de los cimientos, la construcción de sótanos, la supresión de pilares, la construcción de nuevas piezas o dependencias, la adición de elementos sobrepuestos a los existentes, como muros, chimeneas, torres, balcones, escaleras, ascensores, y la adición parcial o total de un nuevo piso o planta.
-"Altura de edificación": la distancia vertical entre el suelo natural y un plano paralelo al mismo.
+"Alteración": cualquier supresión o adición que afecte a un elemento de la estructura o de las fachadas de un edificio y las obras de restauración, rehabilitación o remodelación de edificaciones.
+"Altura de edificación": la distancia vertical, expresada en metros, entre el suelo natural y un plano paralelo superior al mismo.
+"Ampliación": aumentos de superficie edificada que se construyen con posterioridad a la recepción definitiva de las obras.
 "Antejardín": área entre la línea oficial y la línea de edificación, regulada en el instrumento de planificación territorial.
-"Arcada, Arquería": conjunto o serie de arcos.
-"Avenida": vía vehicular de tipo troncal o colectora que cuenta con mediana como refugio peatonal.
+"Antena": conjunto de elementos utilizados para emitir o recibir señales de comunicaciones, sean éstas de radio, televisión, telefonía celular o personal o cualquier otra onda o señal débil.
+"Arcada, Arquería": conjunto o serie de arcos de una construcción.
+"Area de extensión urbana": área territorial establecida en los Instrumentos de Planificación Territorial destinada a la extensión del área urbana.
+"Area rural": área territorial establecida en los Instrumentos de Planificación Territorial que está fuera de los límites urbanos o de extensión urbana en su caso.
+"Area urbana": área territorial destinada a acoger usos urbanos, comprendida dentro de los límites urbanos establecidos por los Instrumentos de Planificación Territorial.
+"Area verde": superficie de terreno destinada preferentemente al esparcimiento o circulación peatonal, conformada generalmente por especies vegetales y otros elementos complementarios.
+"Area verde pública": bien nacional de uso público que reúne las características de área verde.
+"Asentamiento humano": lugar donde habita en forma permanente un grupo de personas, generalmente conformado por viviendas y otras construcciones complementarias.
+"Avenida": DEROGADO.
+"Bandejón": superficie libre entre las calzadas, que forma parte de la vía a la que pertenece.
 "Barrio": área habitacional, industrial, comercial o mixta que forma parte de una ciudad, compuesta generalmente de un grupo de manzanas con características similares.
 "Calle":vía vehicular de cualquier tipo que comunica con otras vías y que comprende tanto las calzadas como las aceras entre dos propiedades privadas o dos espacios de uso público o entre una propiedad privada y un espacio de uso público.
 "Calle ciega": la que tiene acceso solamente a una vía.
 "Calzada": parte de una vía destinada al tránsito de vehículos.
-"Centro comercial": edificación en uno o más niveles, pisos o plantas, destinada a servir de mercado permanente para la compraventa de mercaderías diversas, que agrupa locales independientes, acogidos o no a la Ley de Propiedad Horizontal, y los, mercados de abasto, ferias persas, terminales agropecuarios, supermercados y otros similares.
-"Centro de reparación automotor": local destinado a reparar automóviles u otros vehículos.
+"Capacidad máxima de edificación": margen volumétrico máximo construible en cada predio, resultado de la aplicación de las normas sobre línea de edificación, rasantes, distanciamientos, alturas, coeficientes de ocupación de suelo, constructibilidad, densidad y demás normas urbanísticas, con sus respectivas normas de beneficios especiales en cada caso.
+"Carga de ocupación": relación del número máximo de personas por metro cuadrado de superficie útil, para los efectos del cálculo de los sistemas de evacuación, según el destino del edificio o de sus sectores si contiene diferentes usos.
+"Centro comercial": edificación en uno o más niveles, pisos o plantas, destinada a servir de mercado para la compraventa de mercaderías diversas o prestación de servicios, conformada por una agrupación de locales acogidos o no al régimen de copropiedad inmobiliaria y los mercados de abasto, ferias persas, terminales agropecuarios, supermercados y similares.
+"Centro comercial abierto": conjunto de locales comerciales conectados a un área de uso común, cubierta o descubierta, abierta lateralmente al exterior.
+"Centro comercial cerrado" (Mall) : edificación cerrada que contempla un conjunto de locales comerciales conectados a un área de uso común interior.
+"Centro de reparación automotor": DEROGADO.
+"Centro de servicio automotor": recinto destinado a la prestación de servicios para vehículos que no signifiquen labores de taller mecánico.
 "Ciclovía": vía destinada exclusivamente al tránsito de vehículos menores, tales como, bicicletas, motos de baja cilindrada, triciclos y otros, cuyas características pueden corresponder a las de ciclopistas o a las de ciclobandas.
-"Coeficiente de constructibilidad": número que multiplicado por la superficie total del predio, descontadas de esta última las áreas declaradas de utilidad pública, fija el máximo de metros cuadrados posibles de construir en él.
-"Coeficiente de ocupación del suelo": número que multiplicado por la superficie total del predio, descontadas de esta última las áreas declaradas de utilidad pública, fija el máximo de metros cuadrados posibles de construir en el nivel de piso terminado adyacente al terreno definitivo.
-"Cochera": local destinado a guardar vehículos para el transporte de personas.
+"Coeficiente de constructibilidad": número que multiplicado por la superficie total del predio, descontadas de esta última las áreas declaradas de utilidad pública, fija el máximo de metros cuadrados posibles de construir sobre el terreno.
+"Coeficiente de ocupación de los pisos superiores": número que multiplicado por la superficie total del predio, descontadas de ésta las áreas declaradas de utilidad pública, fija el máximo de superficie edificada posible de construir en cada uno de los pisos superiores al primero.
+"Coeficiente de ocupación del suelo": número que multiplicado por la superficie total del predio, descontadas de esta última las áreas declaradas de utilidad pública, fija el máximo de metros cuadrados posibles de construir en el nivel de primer piso.
+"Cochera": DEROGADO.
 "Columnata": conjunto de columnas que sostienen o adornan un edificio.
-"Construcción simultánea": edificación que se ejecuta conjuntamente con la subdivisión y urbanización del suelo, cuyos permisos para anteproyectos o proyectos y cuyas recepciones, se otorgan y cursan, respectivamente, en un solo acto.
+"Construcción": obras de edificación o de urbanización.
+"Construcción por partes": ejecución de las obras de edificación o urbanización de un proyecto por partes que pueden recepcionarse independientemente.
+"Construcción simultánea": obras de edificación que se ejecutan conjuntamente con la subdivisión y las obras de urbanización del suelo, cuyos permisos y recepciones definitivas parciales o totales se otorgan y cursan, respectivamente, en forma conjunta.
 "Constructor": profesional competente que tiene a su cargo la ejecución de una obra sometida a las disposiciones de la Ley General de Urbanismo y Construcciones. Se entenderá también por "Constructor", la persona jurídica en cuyo objetivo social esté comprendida la ejecución de obras de construcción y urbanización y que para estos efectos actúe a través de un profesional competente.
 "Crecimiento urbano por extensión": proceso de urbanización que incorpora nuevo suelo a un centro poblado.
 "Crecimiento urbano por densificación": proceso de urbanización que incrementa la densidad de ocupación del suelo originado por la subdivisión predial o por aumento de su población o edificación.
+"Cuadra": costado de una manzana medido entre líneas oficiales de vías vehiculares continuas.
 "Densidad": número de unidades (personas, familias, viviendas, locales, metros cuadrados construidos, etc.), por unidad de superficie (predio, lote, manzana, hectárea, etc.).
-"Densidad bruta": número de unidades por unidad de superficie, medida ésta a eje de vías incluidas los espacios de uso público y de equipamiento.
-"Densidad de construcción": número de metros cuadrados construidos por unidad de superficie.
-"Densidad de ocupación del suelo": grado de concentración de las actividades y edificaciones por unidad de superficie.
-"Densidad de población": número de habitantes por unidad de superficie.
-"Densidad habitacional": número de unidades de vivienda (casas, departamentos), por unidad de superficie.
-"Densidad neta": número de unidades por unidad de superficie, medida ésta descontando vías, espacios de uso público y de equipamiento.
-"Densidad predial": número de unidades en un predio singular.
-"Densificación": incremento del número de unidades por unidad de superficie.
+"Densidad bruta": Número de unidades por unidad de superficie, en que la superficie a considerar es la del predio en que se emplaza el proyecto, más la superficie exterior, hasta el eje del espacio público adyacente, sea éste existente o previsto en el Instrumento de Planificación Territorial, en una franja de un ancho máximo de 30 m.
+"Densidad de construcción": DEROGADO.
+"Densidad de ocupación del suelo": DEROGADO.
+"Densidad de población": DEROGADO.
+"Densidad habitacional": DEROGADO.
+"Densidad neta": Número de unidades por unidad de superficie, siendo esta última la del predio en que se emplaza el proyecto, descontada, en su caso, la parte afecta a declaración de utilidad pública establecida en el respectivo Instrumento de Planificación Territorial.
+"Densidad predial": DEROGADO.
+"Densificación": DEROGADO.
+"Desmonte":rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
+"Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.
+"Ducto" (Shaft) : conducto técnico generalmente destinado a contener las instalaciones de un edificio.
 "Edificación aislada": la separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de las normas sobre rasantes y distanciamientos que se determinen en el instrumento de planificación territorial o, en su defecto, las que establece la presente Ordenanza.
+"Edificación colectiva": la constituida por unidades funcionales independientes, tales como departamentos, oficinas y locales comerciales, esté o no acogida a la ley de copropiedad inmobiliaria o a otras leyes especiales.
 "Edificación continua": la emplazada a partir de los deslindes laterales opuestos o concurrente de un mismo predio y ocupando todo el frente de éste, manteniendo un mismo plano de fachada con la edificación colindante y con la altura que establece el instrumento de planificación territorial
 "Edificación pareada": la que corresponde a dos edificaciones emplazadas a partir de un deslinde común, manteniendo una misma línea de fachada, altura y longitud de pareo. Las fachadas no pareadas deberán cumplir con las normas previstas para la edificación aislada.
-"Edificio": toda construcción destinada a la habitación o en la cual una o más personas puedan desarrollar cualquiera labor, transitoria o permanente.
-"Edificio colectivo de habitaciones": el construido por departamentos independientes destinados cada uno a vivienda unifamiliar y con salida común a una vía de uso público.
+"Edificio": toda edificación compuesta por uno o más recintos, cualquiera sea su destino.
+"Edificio colectivo de habitaciones": DEROGADO.
+"Edificio con protección activa": aquel que cuenta con un sistema automático de extinción de incendio diseñado y recepcionado por un profesional competente.
 "Edificio comercial": el destinado principalmente al comercio de mercaderías.
 "Edificio de estacionamiento": el destinado a guardar uno o más automóviles u otros vehículos motorizados.
 "Edificio de oficinas": el conformado por recintos destinados a la prestación de servicios profesionales, administrativos, financieros, de seguros, intermediación de intangibles y otros análogos.
 "Edificio de uso público": aquel en donde se reúne o atiende habitualmente un gran número de personas, tales como: oficinas públicas, bancos, estadios, cines, centros comerciales, supermercados y otros análogos.
 "Edificio industrial": aquel en donde se fabrican o elaboran productos industriales.
-"Edificio nuevo": el que se construye desde sus fundaciones, sin utilizar ningún elemento de construcción existente.
+"Edificio nuevo": DEROGADO.
 "Elemento de estructura": todo elemento resistente u orgánico de una construcción, como cimientos, muros soportantes, suelos, pilares, techumbres, torres y otros análogos.
+"Elementos de construcción no combustibles": aquellos que no se encienden ni alimentan la combustión bajo la acción del fuego, o bien, tienen una base estructural incombustible cubierta por un revestimiento de menos de 3 mm de espesor en el cual la propagación de la llama tiene una velocidad inferior a 5 m/min.
 "Elementos industriales para la construcción": piezas preparadas en fábrica para ser empleadas en obras, como bloques de hormigón, de cal y arena, de yeso, u otros materiales, puertas y ventanas.
-"Espesor de un muro": grueso o la menor dimensión en la sección que se considere.
+"Equipamiento": construcciones destinadas a complementar las funciones básicas de habitar, producir y circular, cualquiera sea su clase o escala.
+"Espacio público": bien nacional de uso público, destinado a circulación y esparcimiento entre otros.
+"Espesor de un muro": la dimensión de la sección de un muro, medida en forma transversal al plano de éste.
 "Establecimiento de bodegaje": lugar destinado al acopio de insumos o productos.
-"Estación de servicio automotor": local destinado al expendio de gasolina, petróleo diesel, kerosene, lubricantes u otros productos de similar naturaleza para vehículos motorizados u otros usos sea que preste o no servicios tales como lavado, lubricación, revisión o mantención de vehículos.
-"Estudio de riesgos": documento técnico elaborado por un equipo interdisciplinario de profesionales especialistas, cuyo objetivo es advertir sobre los peligros reales o potenciales para el emplazamiento de los asentamientos humanos.
-"Informe de riesgos": documento técnico elaborado por profesionales especialistas, cuyo objetivo es constatar y advertir posibles riesgos yacentes sobre o bajo el terreno o provenientes de áreas colindantes.
-"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción aplicables en la materia y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente. Tratándose de obras públicas, corresponderá al inspector fiscal desempeñarse como inspector técnico.
-"Libro de obras": documento con páginas numeradas que se mantiene en una obra, en el cual se consignan las instrucciones y observaciones sobre el desarrollo de la obra formuladas por los profesionales proyectistas, el constructor, el inspector técnico y el revisor independiente cuando corresponda, y los inspectores municipales.
+"Estación de servicio automotor": lugar destinado a servicios de lavado y lubricación de automóviles, con o sin venta minorista de combustibles líquidos.
+"Estudio de ascensores": evaluación de cargas, flujos y demás aspectos técnicos que determinan las características de diseño de la instalación de ascensores, para satisfacer las necesidades de un proyecto de edificación, suscrito por un profesional especialista o por el fabricante.
+"Estudio de carga combustible": evaluación de los materiales, elementos, componentes, instalaciones y contenidos de un edificio, realizada conforme a la norma NCh 1916, suscrito por un profesional especialista.
+"Estudio de evacuación": evaluación de los sistemas de evacuación de una edificación en caso de emergencia, que garantice la salida de las personas, conforme a la carga de ocupación del proyecto, suscrito por un profesional especialista.
+"Estudio de riesgos": documento técnico elaborado por uno o más profesionales especialistas, cuyo objetivo es definir peligros reales o potenciales para el emplazamiento de asentamientos humanos.
+"Estudio de seguridad": evaluación de las condiciones de seguridad que ofrece una construcción o un proyecto de construcción a sus posibles ocupantes, suscrito por un profesional competente.
+"Fachada": cualquiera de los paramentos exteriores de un edificio.
+"Fachada con vano": paramento exterior de una edificación, desde el suelo natural hasta su punto más alto, que incluye entrantes y salientes, tales como puertas, ventanas, bow-windows, balcones, terrazas, azoteas, loggias, escaleras y pasillos exteriores.
+"Galería": espacio generalmente cubierto, horizontal o en rampa, destinado a la circulación de público, con locales comerciales a uno o ambos lados.
+Informe de riesgos": DEROGADO.
+"Inmueble de conservación histórica": el individualizado como tal en un Instrumento de Planificación Territorial dadas sus características arquitectónicas, históricas o de valor cultural, que no cuenta con declaratoria de Monumento Nacional.
+"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente.
+Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
+"Instrumento de Planificación Territorial": vocablo referido genérica e indistintamente al Plan Regional de Desarrollo Urbano, al Plan Regulador Intercomunal o Metropolitano, al Plan Regulador Comunal, al Plan Seccional y al Límite Urbano.
+"Libro de Obras": documento con páginas numeradas que forma parte del expediente oficial de la obra y que se mantiene en ésta durante su desarrollo, en el cual se consignan las instrucciones y observaciones a la obra formuladas por los profesionales competentes, los instaladores autorizados, el inspector técnico, el revisor independiente cuando corresponda, y los inspectores de la Dirección de Obras Municipales o de los Organismos que autorizan las instalaciones.
 "Línea de edificación": la señalada en el instrumento de planificación territorial, a partir de la cual se podrá levantar la edificación en un predio.
 "Línea de la playa": aquella que señala el deslinde superior de la playa hasta donde llegan las olas en las más altas mareas y, que, por lo tanto, sobrepasa tierra adentro a la línea de la pleamar máxima o línea de las más altas mareas.
 "Línea oficial": la indicada en el plano del instrumento de planificación territorial, como deslinde entre propiedades particulares y bienes de uso público o entre bienes de uso público.
-"Lote": superficie de terreno continua resultante del proceso de subdivisión del suelo o de la fusión de dos o más lotes.
+"Local": recinto cubierto, parcial o totalmente cerrado.
+"Lote": superficie de terreno continua resultante del proceso de subdivisión del suelo o de la fusión de dos o más sitios o lotes.
+"Loteo de terrenos": proceso de división del suelo, cualquiera sea el número de predios resultantes, cuyo proyecto contempla la apertura de nuevas vías públicas, y su correspondiente urbanización.
 "Maestranza": local industrial destinado a mantener, transformar, rehacer o construir cualquier clase de maquinaria, sea móvil, semifija o estacionaria, para transporte u otro fin.
+"Mansarda": espacio habitable bajo los planos inclinados de la techumbre de una edificación.
 "Manzana": predio o conjunto de predios rodeados de bienes nacionales de uso público.
 "Mediana": isla continua, realzada altimétricamente mediante soleras, que separa flujos vehiculares.
-"Muro cortafuego": el construido con estabilidad estructural, que cumple con el tiempo mínimo de resistencia al fuego señalado para él en la tabla del artículo 4.3.3. de esta Ordenanza, y que separa totalmente dos partes de un mismo edificio o dos edificios contiguos.
+"Modificación de proyecto": variantes, alteraciones o cambios que se solicite introducir a un proyecto o a una obra de construcción entre la fecha del permiso y la recepción definitiva de las obras, signifiquen o no un aumento de superficie, o cambios en la clasificación o destino de las construcciones.
+"Monumento Nacional": edificio, conjunto o área declarada como tal conforme a la ley Nº 17.288 sobre Monumentos Nacionales, mediante decreto del Ministerio de Educación.
+"Muro cortafuego": aquel que cumple con el tiempo mínimo de resistencia al fuego requerido según el caso, que separa y aísla dos partes de un mismo edificio o de edificios contiguos.
 "Muro de separación": el que divide un predio o un edificio de un mismo dueño.
 "Muro divisorio": el que separa dos propiedades distintas.
 "Muro exterior": el que limita exteriormente un edificio.
 "Muro medianero": el que pertenece en común a los dueños de dos predios colindantes.
-"Muro soportante": el que debe resistir cualquier carga, además de su propio peso, con un espesor mínimo de 14 cm.
-"Norma oficial": norma técnica preparada por el Instituto Nacional de Normalización (INN), y aprobada por decreto supremo del Ministerio de Vivienda y Urbanismo, dictado por orden del Presidente de la República.
-"Normas urbanísticas": todas aquellas normas de carácter técnico contenidas en los instrumentos de planificación territorial y en el Título 2 "De la Planificación" de esta Ordenanza.
+"Muro soportante": aquel que forma parte de la estructura de un edificio y resiste una carga determinada, además de su propio peso.
+"Norma oficial": DEROGADO.
+"Norma técnica": la que elabora el Instituto Nacional de Normalización (INN).
+"Norma Técnica Oficial": la elaborada por el Instituto Nacional de Normalización, aprobada por decreto supremo.
+"Normas urbanísticas": todas aquellas disposiciones de carácter técnico que determinen los usos de suelo, la capacidad máxima de edificación, las franjas afectas a utilidad pública o restricción, el estándar de estacionamientos y las demás que rigen a subdivisiones, loteos, urbanizaciones y edificaciones contempladas en la Ley General de Urbanismo y Construcciones, en esta Ordenanza, en los Instrumentos de Planificación Territorial o cualquier otra norma de este mismo carácter que afecte a un predio.
 "Obras de mantención": aquellas destinadas a conservar la calidad de las terminaciones y de las instalaciones de edificios existentes, tales como el cambio de hojas de puertas y ventanas, los estucos, los arreglos de pavimentos, cielos, cubiertas y canales de aguas lluvias, pintura, papeles y la colocación de cañerías o canalización de aguas, desagües, alumbrado y calefacción.
-"Obra gruesa": conjunto de elementos de estructura y muros de cualquiera naturaleza que forman parte del edificio.
-"Obras menores": modificaciones de obras existentes que no alteran la estructura de un edificio, tales como la supresión o cambio de tabiques no soportantes.
-"Ochavo de una edificación": chaflán hecho a un edificio o cierro en las esquinas de vías con desplazamiento vehicular o peatonal.
+"Obra gruesa": parte de una edificación que abarca desde los cimientos hasta la techumbre, incluida la totalidad de su estructura y muros divisorios, sin incluir las instalaciones, las terminaciones y cierres de vanos.
+"Obra gruesa habitable": construcción techada y lateralmente cerrada, con piso o radier afinado, dotada de, a lo menos, un recinto de baño habilitado, con puerta, y en el caso de viviendas, dotada, además, con un recinto de cocina habilitado.
+"Obra menor": modificaciones de edificios existentes que no alteran la estructura o las fachadas y ampliaciones de edificaciones cuando la superficie a ampliar no represente más de un 20% de la existente, no supere los 100 m2 y no comprometa construcciones vecinas.
+"Obra nueva": la que se construye sin utilizar partes o elementos de alguna construcción preexistente en el predio.
+"Ochavo": chaflán que se aplica a un edificio o cierro situado en la esquina de vías de circulación vehicular o peatonal y que en los predios de esquinas rectangulares se constituye como servidumbre de vista.
+"Ochavo de una edificación": DEROGADO.
 "Parque": espacio libre de uso público arborizado, eventualmente dotado de instalaciones para el esparcimiento, recreación, prácticas deportivas, cultura, u otros.
 "Pasaje": vía destinada al tránsito peatonal con circulación eventual de vehículos, con salida a otras vías o espacios de uso público, y edificada a uno o ambos costados.
 "Patio": superficie desprovista de toda construcción situada dentro de una propiedad y destinada al uso de sus ocupantes.
+"Patio de comidas": área de comedores al interior de un centro comercial cerrado, conectada directamente a dos o más locales destinados a la venta de productos alimenticios.
+"Patrón Nacional de Información Territorial": Herramienta del Sistema de Información Territorial que sistematiza el manejo de información territorializable, identificando y perfeccionando aquella que se requiere en los distintos niveles de planificación.
 "Persona con discapacidad": toda aquella que, como consecuencia de una o más deficiencias físicas, síquicas o sensoriales, congénitas o adquiridas, previsiblemente de carácter permanente y con independencia de la causa que las hubiera originado, vea obstaculizada, en a lo menos un tercio, su capacidad educativa, laboral o de integración social.
+"Piso subterráneo": planta o nivel de un edificio cuyos paramentos que la definen exteriormente se encuentran bajo la superficie del terreno circundante con el que están en contacto, correspondiente al suelo natural o al suelo resultante del proyecto, en caso que éste fuere más bajo que el suelo natural. Se considerará también como subterráneo aquel piso que emerge del terreno circundante en un porcentaje inferior al 50% de la superficie total de sus paramentos exteriores, aun cuando una o más de sus fachadas queden al descubierto parcial o totalmente.
 "Playa de mar": la extensión de tierra que las olas bañan y desocupan alternativamente hasta donde llegan en las más altas mareas.
 "Plaza": espacio libre de uso público destinado, entre otros, al esparcimiento y circulación peatonal.
-"Portal": circulación peatonal cubierta formada por una arcada o columnata
-"Pórtico": espacio cubierto delante de un edificio, con columnas o pilares.
+"Portal": espacio abierto y cubierto que antecede a los recintos interiores de una construcción.
+"Pórtico": circulación cubierta o galería con arcadas o columnas a lo largo de un muro de fachada de una edificación.
+"Predio remanente": sitio cuya superficie es inferior a la subdivisión predial mínima establecida en el respectivo Instrumento de Planificación Territorial.
+"Primer piso": planta o nivel de un edificio que está inmediatamente sobre el nivel del suelo natural o del suelo resultante del proyecto si fuere más bajo que el terreno natural o inmediatamente bajo éste si parte del piso está parcialmente enterrado en menos de un 50% de sus paramentos exteriores y no cumple las condiciones para ser considerado piso subterráneo.
 "Profesional competente": el arquitecto, ingeniero civil, ingeniero constructor o constructor civil, a quienes, dentro de sus respectivos ámbitos de competencia, les corresponda efectuar las tareas u obras a que se refiere la Ley General de Urbanismo y Construcciones y la presente Ordenanza.
-"Profesional especialista": profesionales universitarios tales como arquitectos, ingenieros civiles, ingenieros agrónomos, ingenieros forestales, geógrafos, geólogos, cuyas especialidades tengan directa relación con el estudio de riesgos o el informe de riesgos de que se trate.
+"Profesional especialista": profesional competente o bien otros profesionales tales como ingenieros de tránsito, ingenieros mecánicos, ingenieros agrónomos, ingenieros químicos, ingenieros forestales, geógrafos, geólogos, u otros cuyas especialidades tengan directa relación con el estudio que suscriben.
 "Propietario": persona natural o jurídica que declara, ante la Dirección de Obras Municipales o ante el servicio público que corresponda, ser titular del dominio del predio al que se refiere la actuación requerida.
 "Propietario primer vendedor": titular del dominio del inmueble en que se ejecutó una obra y que realiza, a cualquier título, después de su recepción definitiva, la primera enajenación de la totalidad o de cada una de las unidades vendibles.
 "Proyectista": profesional competente que tiene a su cargo la confección del proyecto de una obra sometida a las disposiciones de la Ley General de Urbanismo y Construcciones.
 "Proyecto": conjunto de antecedentes de una obra que incluye planos, memorias, especificaciones técnicas y, si correspondiere, presupuestos.
 "Publicidad": acción que se realiza a través de medios de difusión para promover la venta de inmuebles.
-"Rasante": recta inclinada con respecto al plano horizontal que se levanta en todos y cada uno de los puntos que forman los deslindes y el eje de la calle que enfrenta el predio.
-"Reconstrucción": volver a construir total o parcialmente un edificio.
+"Puerta de escape": puerta de salida que forma parte de un sistema de evacuación.
+"Rasante": recta imaginaria que, mediante un determinado ángulo de inclinación, define la envolvente teórica dentro de la cual puede desarrollarse un proyecto de edificación.
+"Recinto": espacio abierto o cerrado destinado a una o varias actividades.
+"Reconstrucción": DEROGADO.
+"Reconstrucción de un inmueble": volver a construir total o parcialmente un edificio o reproducir una construcción preexistente o parte de ella que formalmente retoma las características de la versión original.
 "Red vial básica": conjunto de vías existentes, que por su especial importancia para el transporte urbano, pueden ser reconocidas como tales en los instrumentos de planificación territorial.
 "Red vial estructurante": conjunto de vías existentes o proyectadas, que por su especial importancia para el desarrollo del correspondiente centro urbano, deben ser definidas por el respectivo instrumento de planificación territorial.
+"Rehabilitación de un inmueble": recuperación o puesta en valor de una construcción, mediante obras y modificaciones que, sin desvirtuar sus condiciones originales, mejoran sus cualidades funcionales, estéticas, estructurales, de habitabilidad o de confort.
+"Remodelación de un inmueble": modificación interior o exterior de una construcción para adecuarla a nuevas condiciones de uso mediante transformación, sustracción o adición de elementos constructivos o estructurales, conservando los aspectos sustanciales o las fachadas del inmueble original.
 "Reparación": renovación de cualquier parte de una obra que comprenda un elemento importante para dejarla en condiciones iguales o mejores que las primitivas, como la sustitución de cimientos, de un muro soportante, de un pilar, cambio de la techumbre.
-"Revisor independiente": profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, independiente del proyectista, que realiza el servicio de verificar e informar al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.
-"Sector": parte de un territorio delimitado por un instrumento de planificación territorial con fines de orientar procesos de urbanización.
-"Sistema urbano": conjunto de centros poblados de distintas características con áreas de influencia que generan vínculos que se manifiestan espacialmente en la ordenación física del territorio.
-"Suelo natural": estado en que se encuentra el terreno al momento de proponer una construcción en él, sin considerar las excavaciones, rellenos, desmontes u otras obras de carácter artificial practicadas en los últimos tres años, anteriores a la fecha de la solicitud del permiso correspondiente.
-"Suelo urbano": superficie territorial urbanizada o potencialmente urbanizable.
-"Supervisor": proyectista o a falta de éste, el profesional arquitecto o ingeniero civil cuya misión es velar porque el proyecto se materialice en la forma concebida por el proyectista, y de acuerdo al correspondiente permiso de edificación otorgado por la Dirección de Obras Municipales.
+"Restauración de un inmueble": trabajo destinado a restituir o devolver una edificación, generalmente de carácter patrimonial cultural, a su estado original, o a la conformación que tenía en una época determinada.
+"Retranqueo": escalonamiento vertical que adopta la fachada de un edificio hacia el interior del predio.
+"Revisor independiente": profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que verifica e informa al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes.
+Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.
+"Saldo predial": sitio cuya superficie o frente, por efecto de una expropiación o cesión obligatoria, resulta menor a la subdivisión o frente predial mínimos establecidos en el Instrumento de Planificación Territorial respectivo.
+"Sector": DEROGADO.
+"Sistema automático de extinción de incendio": conjunto formado por dispositivos y equipos capaces de detectar y descargar, en forma automática, un agente extintor de fuego en un área de incendio.
+"Sistema de evacuación de personas": conjunto de elementos arquitectónicos y dispositivos de apoyo con que cuenta una edificación para la evacuación de personas desde su interior.
+"Sistema de Información Geográfica" (SIG): Herramienta informática que permite el manejo de información planimétrica georeferenciada en interacción con bases de datos asociadas.
+"Sistema de Información Territorial" (SIT): Sistema implementado como plataforma para el almacenamiento y difusión de información territorializable.
+"Sistema de seguridad": conjunto de elementos de prevención, inhibición o mitigación de riesgos o siniestros en los edificios, tales como sistemas pasivos y activos de seguridad contra incendio, sistemas de evacuación, control de accesos, señalizaciones de seguridad e instalaciones de emergencia.
+"Sistema urbano": DEROGADO.
+"Subdivisión de terrenos": proceso de división del suelo que no requiere la ejecución de obras de urbanización por ser suficientes las existentes, cualquiera sea el número de sitios resultantes.
+"Suelo natural": estado natural del terreno anterior a cualquier modificación artificial practicada en él.
+"Suelo urbano": DEROGADO.
+"Superficie común": superficie edificada de uso común calculada hasta el eje de los muros o línea que la separa de la superficie útil.
+"Superficie edificada": superficie de una construcción calculada horizontalmente por pisos, sin incluir los vacíos, los ductos verticales y las escaleras de evacuación, medida hasta la cara exterior de los muros perimetrales.
+"Superficie servida": superficie útil que se sirve de los sistemas de evacuación.
+"Superficie útil": suma de la superficie edificada de las unidades que conforman un edificio, calculada hasta el eje de los muros o líneas divisorias entre ellas y la superficie común.
+"Supermercado": edificación cerrada destinada a la venta al público de productos diversos, mediante el sistema de autoservicio generalmente en una misma sala de venta.
+"Supervisor": autor del proyecto de arquitectura de una obra o el profesional competente que lo reemplace, cuya misión es velar por que el proyecto de arquitectura se materialice en la forma concebida y de acuerdo con el correspondiente permiso de edificación.
 "Tabique no soportante": elemento vertical de separación no estructural.
 "Tabique soportante": el que debe resistir cualquier carga, además de su propio peso.
-"Taller": todo o parte de un edificio destinado a trabajos industriales.
+"Taller": edificio o parte de él destinado a trabajos manufacturados o artesanales, que puede contemplar artefactos o máquinas de apoyo a dichas labores.
+"Taller mecánico": recinto destinado a la reparación y mantención de vehículos.
 "Teatro": local destinado a espectáculos públicos.
+"Techumbre": parte de una edificación que comprende desde el cielo del recinto más elevado hasta la cubierta.
 "Terminal de locomoción colectiva": recinto habilitado para la llegada y salida controlada de vehículos de locomoción colectiva.
 "Terminal de locomoción colectiva urbana": recinto habilitado para la llegada y salida controlada de vehículos de locomoción colectiva que prestan servicios urbanos de transporte público de pasajeros.
 "Terreno de playa": la faja de terreno de propiedad del Fisco de hasta 80 metros de ancho, medida desde la línea de la playa de la costa del litoral y desde la ribera en los ríos y lagos.
-"Urbanizar": dotar a una superficie territorial que experimenta crecimiento urbano por extensión o por densificación, de infraestructura vial, sanitaria y energética, con sus obras de alimentación y desagües; de plantaciones y obras de ornato; obras de defensa y servicio del terreno; equipamiento y áreas verdes, proporcionales a las densidades fijadas por el instrumento de planificación territorial.
+"Unidad funcional independiente": la que, formando parte de una edificación colectiva, permite su utilización en forma independiente del resto de la edificación, tales como departamentos, oficinas y locales comerciales, sin perjuicio de que se acceda a ella a través de espacios de uso común.
+"Urbanizar": ejecutar el pavimento de las calles y pasajes, las plantaciones y obras de ornato, las instalaciones sanitarias y energéticas, con sus obras de alimentación y desagües de aguas servidas y aguas lluvias, y las obras de defensa y de servicio del terreno.
+"Uso de suelo": conjunto genérico de actividades que el Instrumento de Planificación Territorial admite o restringe en un área predial, para autorizar los destinos de las construcciones o instalaciones.
 "Vereda": parte pavimentada de la acera.
 "Vía": espacio destinado al tránsito.
-"Vivienda": edificación destinada al uso habitacional o unidad destinada al uso habitacional que forma parte de un edificio acogido a la ley de Propiedad Horizontal.
+"Vía de evacuación": circulación horizontal y vertical de un edificio, que permite la salida fluida de personas en situaciones de emergencia, desde el acceso de cada unidad hasta un espacio exterior libre de riesgo, comunicado a la vía pública.
+"Vivienda": edificación o unidad destinada al uso habitacional.
 "Vivienda unifamiliar": la destinada a residencia de una familia con salida independiente a una vía de uso público.
+"Volumen de la edificación": volumen resultante de unir los planos exteriores de una edificación para los efectos de representar la sombra que proyecta sobre los predios vecinos.
+"Volumen teórico": volumen o envolvente máxima, expresado en metros cúbicos, resultante de la aplicación de las disposiciones sobre superficies de rasante, distanciamientos, antejardines, alturas máximas y retranqueos, cuando las hubiere, en un terreno determinado.
+"Zona": porción de territorio regulado por un Instrumento de Planificación Territorial con iguales condiciones de uso de suelo o de edificación.
 "Zona central": regiones V a VII y metropolitana.
+"Zona de conservación histórica": área o sector identificado como tal en un Instrumento de Planificación Territorial, conformado por uno o más conjuntos de inmuebles de valor urbanístico o cultural cuya asociación genera condiciones que se quieren preservar y que no cuenta con declaratoria de Monumento Nacional.
 "Zona de Protección Costera": área de tierra firme de ancho variable, de una extensión mínima de 80 metros medidos desde la línea de la playa, en la que se establecen condiciones especiales para el uso del suelo, con el objeto de asegurar el ecosistema de la zona costera y de prevenir y controlar su deterioro.
 "Zona norte": regiones I a IV.
 "Zona sur": regiones VIII a XII.
+"Zona vertical de seguridad": vía vertical de evacuación protegida de los efectos del fuego que, desde cualquier nivel hasta el de salida, permite a los usuarios evacuar el edificio sin ser afectados por el fuego, humo o gases.
+Las definiciones de los vocablos contenidos en este artículo prevalecerán sobre toda otra que contengan los Instrumentos de Planificación Territorial relativas a la misma materia.
