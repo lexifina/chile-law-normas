@@ -1,0 +1,4 @@
+MODIFICA REGLAMENTO DE LOS SERVICIOS DE TRANSITO AEREO, REGLAMENTO DEL AIRE Y REGLAMENTO SERVICIOS DE INFORMACION AERONAUTICA
+Núm. 761.- Santiago, 10 de Diciembre de 1991.- Vistos: La facultad que me confiere el artículo 32 N° 8 de la Constitución de la República; y
+Considerando: Que la Organización de Aviación Civil Internacional (O.A.C.I.), de la cual Chile es miembro, ha adoptado una nueva normativa respecto del Anexo 11, Anexo 2 y Anexo 15 al Convenio de Aviación Civil Internacional, mediante las enmiendas números 33; 29; 26 y 27 a dichos Anexos respectivamente; que Chile ha aceptado las normas contenidas en estas enmiendas, por lo que corresponde incorporar estas nuevas disposiciones al Reglamento de los Servicios de Tránsito Aéreo, Reglamento del Aire y Reglamento Servicios de Información Aeronáutica; y lo propuesto por la Dirección General de Aeronáutica Civil en Oficio N° 05/0/1127/4116 de fecha 25.Oct.991,
+Decreto:
