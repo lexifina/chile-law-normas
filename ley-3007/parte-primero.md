@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Prorrógase por todo el presente año los efectos de la lei número 2,914, de 3 de Agosto de 1914, en la forma i con las restricciones establecidas por la lei número 2,965, de 31 de Diciembre del año citado.
