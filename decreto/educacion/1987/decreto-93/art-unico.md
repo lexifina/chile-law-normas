@@ -1,0 +1,1 @@
+Artículo único: Aceptase, a contar desde el 01 de Abril de 1987, la renuncia voluntaria presentada por don Hugo Araneda Dorr, al cargo de Secretario General del Consejo de Rectores, en el que fue nombrado por decreto No. 10.210, del 21 de Diciembre de 1981.
