@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 8, de 25 de enero de 1988, se ha aprobado, a contar del año escolar 1988, al Liceo B No. 66 "Amanda Labarca", de Santiago, un plan de estudio especial para la Educación Media Humanístico - Científica, que será aplicado en forma simultánea en los cuatros cursos de este nivel.
