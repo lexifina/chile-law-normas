@@ -1,6 +1,0 @@
-Por Resolución No. 1.384, de 09 de Noviembre de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza al SINDICATO DE TRABAJADORES INDEPENDIENTES, MARISCADORES Y ALGUEROS "PUENTE MALDONADO" de Ancud, R.U.T. No. 71.595.100-2, domiciliado en Ancud, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en el Golfete de Quetalmahue, Comuna de Ancud- Provincia de Chiloé, X Región, en un área de 201.168 m2.. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2251 y la Carta del Instituto Hidrográfico de la Armada No. 703:
-Vértice A Lat. 41° 50' 58, 98" S Long. 73° 59' 41, 41" W
-Vértice B Lat. 41° 50' 58, 98" S Long. 73° 59' 26, 59" W
-Vértice C Lat. 41° 51' 17, 12" S Long. 73° 59' 26, 59" W
-Vértice D Lat. 41° 51' 12, 59" S Long. 73° 59' 41, 41" W
-El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
