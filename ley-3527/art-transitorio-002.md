@@ -1,0 +1,1 @@
+Art. 2.° El Presidente de la República hará reacuñar en la moneda de a peso, indicada en el artículo anterior, las monedas acuñadas en conformidad a las leyes anteriores; cuya lei sea distinta a la establecida en dicho artículo.

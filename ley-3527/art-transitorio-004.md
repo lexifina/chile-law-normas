@@ -1,0 +1,1 @@
+Art. 4.° Se autoriza al Presidente de la República para emitir, en cambio de billetes inutilizados por el uso, cuatro millones seiscientos mil pesos ($ 4.600,000) en billetes del tipo de un peso que existen en el Tesorillo de la Oficina de Emision de Billetes Fiscales.
