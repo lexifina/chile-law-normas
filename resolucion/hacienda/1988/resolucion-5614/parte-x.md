@@ -1,0 +1,3 @@
+Ha lugar a lo solicitado
+1.- Excepciónase a Auad y Compañía Ltda., del régimen normativo establecido en la resolución No. 1.086, publicada en el Diario Oficial del 29 de agosto de 1978 que dispone el cambio de sujeto del IVA en las operaciones que la misma señala.
+2.- La vigencia de esta autorización es a contar del día primero del mes siguiente al de su publicación en el Diario Oficial por cuenta y costa de la recurrente y se mantendrá mientras la interesada de cabal cumplimiento a las obligaciones señaladas en el No. 2.3 de la Res. No. Ex 2.301 de 1986. El incumplimiento de estas obligaciones producirá la caducidad de esta excepción y la aplicación de las sanciones que fueren precedentes.
