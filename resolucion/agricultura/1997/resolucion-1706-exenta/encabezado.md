@@ -1,5 +1,4 @@
-MODIFICA RESOLUCION N° 1.018 DE 1997 SOBRE CONTROL
-OBLIGATORIO ENFERMEDAD DE SHARKA (P.P.V.)
+MODIFICA RESOLUCION N° 1.018 DE 1997 SOBRE CONTROL OBLIGATORIO ENFERMEDAD DE SHARKA (P.P.V.)
 Santiago, 17 de junio de 1997.- Hoy se resolvió lo que sigue:
 Núm. 1.706 exenta.- Visto: Lo dispuesto en el Decreto Ley N° 3.557 de 1980, sobre Protección Agrícola y en la Ley N° 18.755 Orgánica del Servicio Agrícola y Ganadero; y las Resoluciones N°s. 796 de 1994 y 1.018 de 1997, de este origen, y
 Considerando:
