@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Panathlon Club de Santiago de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 26 de febrero y 28 de agosto de 1990, otorgadas ante los Notarios Públicos de Santiago, doña Cristina Reyes Donoso, suplente de don Kamel Saquel Zaror y ante este último respectivamente.
