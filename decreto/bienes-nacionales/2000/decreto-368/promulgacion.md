@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, comuníquese, tómese razón y publíquese en el Diario Oficial.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Claudio Orrego Larraín, Ministro de Bienes Nacionales.- Jaime Campos Quiroga, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Paulina Saball Astaburuaga, Subsecretaria de Bienes Nacionales.
