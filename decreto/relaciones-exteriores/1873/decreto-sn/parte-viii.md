@@ -1,0 +1,3 @@
+ARTÍCULO VIII.
+Para los productos de guano, metales y minerales de todo jénero que se esploten de territorios situados al norte de la línea del grado 23, i que se esporten por las aduanas establecidas dentro de dicho grado, el Gobierno boliviano llevará separadamente su cuenta de los rendimientos de los derechos que les imponga en su territorio sin que en nada tenga que intervenir en esta cuenta el comisionado fiscal de Chile en Mejillones.
+Igual derecho tendrá Chile respecto de los productos que esplotados al sur del grado 25, se esporten por las aduanas que se hallan establecidas al norte de dicho grado.
