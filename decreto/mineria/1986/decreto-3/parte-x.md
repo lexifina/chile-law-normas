@@ -1,0 +1,3 @@
+1.- Acéptase a contar desde el 15 de Enero de 1986, la renuncia presentada por el Capitán de Navío, señor Alvaro Larenas Letelier, al cargo de Subsecretario del Ministerio de Minería, en el que fue designado mediante el decreto supremo N° 153 de 30 de Noviembre de 1981.
+2.- Desígnase a contar del 15 de Enero de 1986 al Capitán de Navío, don Nelson Ferrada Aroca, R.U.T. N° 3.839.330-8, en el cargo de Subsecretario del Ministerio de Minería, en calidad de titular.
+3.- Por razones de buen servicio, el Sr. Ferrada Aroca asumirá de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
