@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la Municipalidad de Río Negro y archívese.- Enrique Larré Asenjo, Presidente, Consejo Regional de Desarrollo Xa. Región.- Alberto Berndt Bahamondes, Secretario Ejecutivo, Consejo Regional de Desarrollo Xa. Región.
