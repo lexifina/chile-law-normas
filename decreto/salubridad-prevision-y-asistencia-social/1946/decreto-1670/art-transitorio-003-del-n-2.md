@@ -1,0 +1,1 @@
+Art. 3.o Los empleados en actual servicio que estén en condiciones de acogerse a lo dispuesto en el artículo 37 tendrán un plazo de 90 días después de la publicación de estos estatutos en el Diario Oficial, para reintegrar los fondos que en su oportunidad recibieron.
