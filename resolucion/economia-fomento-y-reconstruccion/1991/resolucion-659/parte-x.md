@@ -1,0 +1,2 @@
+Por Resolución N° 659, de 11 de Junio de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modificase el numeral 3 de la Resolución N° 179, de 1991, de esta Subsecretaría, que autorizó a LITA DEL CARMEN VILLARROEL GUTIERREZ R:U.T.
+N° 4.967.975-0, domiciliada en Avda. El Dique N° 1584 Constitución, para ampliar actividades pesqueras, en el sentido de autorizar la extracción del recurso Albacora o pez espada, (Xiphias gladius), en el litoral de las Regiones a X, con el arte de pesca enmalle.
