@@ -1,0 +1,1 @@
+Artículo segundo: El gasto que podrá irrogar durante el presente año la ejecución del Programa de Reconversión Laboral a que alude este decreto supremo se imputará al subtítulo 25 Transferencias Corrientes; ítem 31 Transferencias al Sector Privado; asignación 448 Programas de Reconversión Laboral del Presupuesto vigente del Servicio Nacional de Capacitación y Empleo.
