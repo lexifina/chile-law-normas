@@ -1,0 +1,2 @@
+Anótese, publíquese y regístrese.- Carlos Figueroa Serrano, Vicepresidente de la República.- Marcelo Schilling Rodríguez, Ministro del Interior (S).- Eduardo Anitat Ureta, Ministro de Hacienda.- Ricardo Lagos Escobar, Ministro de Obras Públicas.- Carlos Mladinich Alonso, Ministro de Agricultura.- Benjamín Teplizky Lijavetzky, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento. Saluda a Ud., Francisco Javier Pinto Larenas, Subsecretario del Interior, Subrogante.
