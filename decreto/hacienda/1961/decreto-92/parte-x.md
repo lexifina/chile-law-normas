@@ -1,0 +1,1 @@
+Apruébase el Convenio de Préstamo N.o 134, celebrado entre el Gobierno de Chile y el Fondo de Préstamo para el Desarrollo, con fecha 7 de Diciembre de 1960, para la construcción del Aeropuerto de Pudahuel.
