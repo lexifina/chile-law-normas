@@ -1,0 +1,3 @@
+APRUEBA PUESTA EN VIGENCIA DE REAVALUO DE BIENES RAICES NO AGRICOLAS
+Núm. 107 exento.- Freire, 16 de mayo de 1996.- Vistos: Las facultades otorgadas por la Ley N° 18.695, de 1988, Orgánica Constitucional de Municipalidades, la Sesión Ordinaria N° 162, de fecha 15 de mayo de 1996, del Concejo Comunal de Freire, lo dispuesto en la Resolución Exenta N° 55, de fecha 24 de enero de 1992, de la Contraloría General de la República, que fija Normas sobre la Exención del Trámite de Toma de Razón, según lo dispuesto en la Ley N° 19.380 de Reavalúos de Bienes Raíces, publicado en el Diario Oficial el día 31 de marzo de 1995.
+Decreto:
