@@ -1,0 +1,4 @@
+LEY NUM. 19.868
+AUTORIZA ERIGIR UN MONUMENTO, EN LA CIUDAD DE COPIAPO, EN MEMORIA DEL EX PRESIDENTE DE LA REPUBLICA DON SALVADOR ALLENDE GOSSENS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
