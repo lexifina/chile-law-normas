@@ -1,0 +1,2 @@
+1º Prorróguese, por única vez, la concesión de la Sociedad de Transportes San Pablo Limitada, para gestionar el servicio Nº 666, por el plazo de seis (6) meses a contar de la fecha de término de la concesión original que es para estos efectos el día 15 de julio de 1997, dado que la fecha de Toma de Razón del acto administrativo que aprobó el contrato Ad Referéndum que se prorroga fue 15 de julio de 1994.
+2º La referida prórroga se entiende incorporada a la presente Resolución y al Contrato Ad Referéndum celebrado entre las partes.
