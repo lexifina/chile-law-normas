@@ -1,0 +1,2 @@
+Artículo 1º Transitorio.- El período de continuidad del Programa hasta el año 2005, en los términos de que da cuenta la presente resolución, está sujeto a los resultados de la evaluación a efectuarse el primer semestre del año 2005, de la aplicación de dicho Programa durante los años 2003 y 2004.
+Todas aquellas modificaciones que tengan impacto financiero o presupuestario, deberán contar con la visación del Ministerio de Hacienda.

@@ -5,20 +5,18 @@
 a) Individualización del postulante, antecedentes relativos a su constitución legal si es persona jurídica y documentos en que conste la personería de su representante legal.
 b) Informe municipal en que conste el carácter patrimonial del área o del barrio en el cual se construirán las obras, considerando las siguientes características:
 b.1.) Zonas de conservación histórica.
-b.2.) Zonas centrales consolidadas con evidencia
-de deterioro.
-b.3.) Areas que representan un momento histórico
-del desarrollo urbano de la comuna.
-b.4.) Areas reconocidas e identificadas por la
-comunidad.
+b.2.) Zonas centrales consolidadas con evidencia de deterioro.
+b.3.) Areas que representan un momento histórico del desarrollo urbano de la comuna.
+b.4.) Areas reconocidas e identificadas por la comunidad.
 En dicho informe se especificarán los beneficiarios directos e indirectos estimados del proyecto y en qué medida aquellas obras contribuyen a la consolidación del barrio, a la estructuración urbana del sector y a la superación en éste de carencias de espacios públicos seguros y adecuados .
 c) El total del proyecto a ejecutarse en una sola etapa, que no podrá exceder de 15.400 UF.
 d) Indicación del monto total del aporte que efectuará el Municipio, conforme a lo señalado en el punto 12. de esta resolución.
 e) Indicación del monto total del aporte que efectuará el postulante, en su caso.
 f) Contrato de comodato, si las obras se construirán en terrenos de dominio del Serviu o del Municipio o, en su defecto, declaración jurada en que conste el compromiso que asumen estos organismos en orden a entregar en comodato los terrenos en que se construirán las obras.
-g) Documento en que conste la calidad de concesionario del postulante, si las obras se construirán en un bien nacional de uso público o, en su defecto, declaración jurada en que conste el compromiso que asume el Municipio en orden a entregar en concesión los terrenos en que se construirán las obras.
+g) Documento en que conste la calidad de
+concesionario del postulante, si las obras se construirán en un bien nacional de uso público o, en su defecto, declaración jurada en que conste el compromiso que asume el Municipio en orden a entregar en concesión los terrenos en que se construirán las obras.
 h) Anteproyecto vigente de las obras de mejoramiento de espacios públicos que postulan creando impacto urbano en sectores de carácter patrimonial, aprobado por la Dirección de Obras Municipales respectiva.
-i) Declaración jurada del postulante en que se compromete a la administración, operación y mantenimiento de las obras en forma permanente y de acuerdo a las responsabilidades establecidas en el proyecto de operación a que se refiere la letra i) anterior.
+i) Declaración jurada del postulante en que se compromete a la administración, operación y mantenimiento de las obras en forma permanente y de acuerdo a las responsabilidades establecidas en el proyecto de operación.
 5.- Los montos de los aportes definidos en las letras d) y e), del número 4. anterior, se calcularán en base al valor total de la obra, sin considerar etapas, según el valor referencial del metro cuadrado de construcción a que se refiere el número 6 siguiente.
 6.- Para los efectos de las obras a que se refiere la presente resolución, anualmente, el Serviu correspondiente confeccionará una tabla donde se señalarán los valores referenciales de costos por metro cuadrado o unitario de construcción de las citadas obras, tales como plazas, plazoletas con o sin iluminación, mobiliario urbano, tratamiento de pavimentos, paseos peatonales, pistas de skate, conformación de áreas verdes en bandejones, etc. Esta tabla deberá estar a disposición de los interesados, en la Secretaría Regional Ministerial de Vivienda y Urbanismo, en el Serviu y en la Secplac del Municipio respectivo.
 7.- La Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva informará técnicamente los proyectos que postulen, previamente visados por el Serviu, con el propósito de verificar que los costos de ellos coincidan con lo señalado por los postulantes en su solicitud.
@@ -29,7 +27,7 @@ c) Monto de los aportes del Municipio por sobre el mínimo exigido a éste, conf
 d) Antigüedad en la participación en el Programa, considerando la participación en procesos de selección anteriores.
 e) Participación y organización de la comunidad, teniendo en cuenta el grado de viabilidad del proyecto, considerando como tal la factibilidad de una adecuada administración y operación posterior del mismo, lo que se evaluará de acuerdo a su proyecto de operación y al grado de organización de la comunidad, a través de la formación de comités o utilización de aquellos ya existentes.
 8.- Cumplido lo anterior, los proyectos se priorizarán por la Comisión Calificadora Regional, que estará integrada por el Secretario Regional Ministerial de Vivienda y Urbanismo, por el Director del Serviu, por el funcionario designado como responsable del programa por el Director del Serviu, por el funcionario designado como responsable del Programa por el Secretario Regional Ministerial de Vivienda y Urbanismo y por un representante de la Serplac regional.
-Los proyectos postulados deberán ser priorizados hasta el día 25 de mayo de cada año o el día hábil siguiente si éste fuere festivo. El listado priorizado de proyectos deberá ser enviado al nivel central hasta el día 31 de mayo de cada año o el día hábil siguiente si éste fuere festivo, para dar inicio a la distribución regional de los recursos.
+Los proyectos postulados deberán ser priorizados hasta el día 31 de marzo de cada año o el día hábil siguiente si éste fuere festivo. El listado priorizado de proyectos deberá ser enviado al nivel central hasta el día 11 de abril de cada año o el día hábil siguiente si éste fuere festivo, para dar inicio a la distribución regional de los recursos.
 La priorización de los proyectos deberá efectuarse teniendo en cuenta la prelación de los criterios señalada en el punto 7. anterior.
 Los proyectos postulados que no sean seleccionados quedarán en lista de espera, pudiendo cada Secretaría Regional Ministerial de Vivienda y Urbanismo conformar un Banco de Proyectos, los que podrán concursar en los años siguientes, obteniendo un mejor lugar en la lista priorizada, por concepto de antigüedad en la participación en el Programa. Será responsabilidad de cada Secretaría Regional Ministerial de Vivienda y Urbanismo mantener actualizado y vigente el Banco de Proyectos.
 9.- Para la materialización de las obras se deberá suscribir un convenio entre el Serviu y la Municipalidad respectiva, con anterioridad a la fecha del llamado a propuesta para su construcción. En el convenio se dejará constancia de los antecedentes que se señalan a continuación:
