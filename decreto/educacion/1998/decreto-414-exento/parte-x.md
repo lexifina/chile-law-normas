@@ -1,0 +1,1 @@
+Por decreto exento Nº 414, de fecha 23 de marzo de 1998, del Ministerio de Educación, se dejó sin efecto la autorización de funcionamiento de las sedes Nº 1 de Talca; Nº 2 de Temuco y Nº 4 de Valdivia del Centro de Formación Técnica Pitágoras, que no se encuentran funcionando y la aprobación de sus respectivas carreras que se señalan en el presente documento.
