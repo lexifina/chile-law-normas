@@ -1,0 +1,1 @@
+Artículo 3.o- La primera diferencia de sueldos resultante de la aplicación de la presente ley no ingresará a la respectiva institución de previsión, quedando, en consecuencia, a beneficio del personal.
