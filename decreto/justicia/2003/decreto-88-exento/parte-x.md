@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Evangélica Misionera de Poder", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de agosto de 2000, 26 de marzo y 29 de mayo de 2002, otorgadas en la Notaría Pública de Santiago, de don Eugenio Camus Mesa.
