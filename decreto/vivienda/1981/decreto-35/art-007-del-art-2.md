@@ -1,0 +1,1 @@
+Artículo 7º.- Los antejardines tendrán un ancho mínimo de 1,5 m. No obstante lo anterior será electivo del propietario dejar o no antejardines, o bien, disminuir este ancho. En estos casos, tendrá que justificarse técnicamente ante el Director de Obras Municipales, su disminución o eliminación.
