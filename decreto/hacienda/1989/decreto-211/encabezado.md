@@ -1,0 +1,4 @@
+AUTORIZA INSTALACIÓN DE RECINTOS UBICADOS FUERA DE LA ZONA FRANCA DE IQUIQUE PARA ALMACENAMIENTO DE LAS MERCANCÍAS QUE SE INDICAN
+Núm. 211.- Santiago, 22 de Febrero de 1989.- vistos: El oficio Ord. Nº 904-1929 de 21 de noviembre de 1988 del señor Intendente de la I Región de Tarapacá; y Teniendo presente lo dispuesto en el artículo 5º del decreto con fuerza de ley Nº 341, del Ministerio de Hacienda, de 1977, que aprobó el texto refundido y coordinado de los decretos leyes Nºs. 1.055 y 1.233, de 1975, 1.611, de 1976, y 1.698, de 1977, sobre Zonas Francas; y
+Considerando la necesidad de otorgar autorización de carácter general para la instalación de recintos ubicados fuera de la Zona Franca de Iquique y dentro de la Región respectiva, para el almacenamiento de mercancías que por su naturaleza se califiquen como de almacenamiento peligroso para la Zona Franca de Iquique como para los bienes depositados en ella,
+Decreto:
