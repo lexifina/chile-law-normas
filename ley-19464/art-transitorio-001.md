@@ -1,0 +1,1 @@
+Artículo transitorio.- Las exigencias establecidas en el artículo 2° de la presente ley para el ejercicio de las labores de paradocencia y de servicios auxiliares, no se aplicarán al personal que se encuentre en funciones a la fecha de su publicación.".
