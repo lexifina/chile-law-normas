@@ -1,0 +1,1 @@
+Artículo 6°- Las exenciones del impuesto habitacional de los contribuyentes agrícolas que aún tuvieren vigencia a la fecha de publicación del presente decreto ley, se mantendrán sólo hasta el término del plazo por el cual fueron otorgadas.
