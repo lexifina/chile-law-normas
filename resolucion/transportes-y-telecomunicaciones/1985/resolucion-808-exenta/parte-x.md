@@ -1,0 +1,2 @@
+1°.- Dispónese que los servicios de locomoción colectiva de pasajeros que transitan actualmente por Nueva Larraín y circunvalan en Las Perdices, deberán efectuar sus recorridos por Nueva Larraín, Julia Berstein hasta frente al No. 092, donde virarán en "U para continuar por Julia Berstein Nueva Larraín, a sus recorridos habituales.
+2°.- La presente Resolución regirá a contar de la fecha de su publicación en el Diario Oficial.
