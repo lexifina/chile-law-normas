@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio Administrativo sobre Estupefacientes y Sustancias Psicotrópicas, suscrito en Lima, Perú, el 19 de octubre de 1990, entre los Gobiernos de las Repúblicas de Chile y del Perú.

@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- ENRIQUE KRAUSS RUSQUE, Vicepresidente de la República.- Enrique Correa Ríos, Ministro del Interior Subrogante.- Edmundo Vargas Carreño, Ministro de Relaciones Exteriores Subrogante.- Francisco Cumplido Cereceda, Ministro de Justicia.- Jorge Jiménez de la Jara, Ministro de Salud.
+Lo que transcribo a US. para su conocimiento.- Aliro Verdugo Lay, Director General Administrativo.
