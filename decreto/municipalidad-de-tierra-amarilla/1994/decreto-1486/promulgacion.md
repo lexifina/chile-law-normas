@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase a todos los Departamentos Municipales, publíquese en el Diario Oficial, cúmplase y archívase.- Rafael Prohens Espinosa, Alcalde.- Oscar Villalobos Carmona, Secretario Municipal (S).
