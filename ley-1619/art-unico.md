@@ -1,0 +1,1 @@
+ARTICULO UNICO. Con la cantidad de treinta i siete mil seiscientos veinte pesos ($ 37,620) que se consulta en el ítem 11,835, de la partida 392, del presupuesto de Marina vijente, se atenderá tambien al pago de la racion de Armada que corresponde a los individuos que forman parte de la dotacion del Arsenal de Marina de Valparaiso.
