@@ -1,0 +1,1 @@
+Artículo 1°. transitorio.- A contar desde la fecha de vigencia del presente decreto ley se entendera modificada la Ley General de Presupuesto de la Nación constituyéndose la Partida Secretaría General de Gobierno, con los recursos actualmente consultados en el Capítulo Secretaría General de Gobierno.
