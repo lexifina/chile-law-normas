@@ -1,0 +1,1 @@
+Primero: Las normas establecidas en la presente Ordenanza, regirán el Sistema de Estacionamientos por tiempo limitado y de los Agentes que participen en él, sin perjuicio de las disposiciones legales vigentes, las que prevalecerán sobre ésta, de existir alguna controversia.
