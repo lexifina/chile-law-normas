@@ -1,0 +1,3 @@
+1.- Déjase sin efecto la Resolución No. 1.091, de 14 de septiembre de 1987, de esta Subsecretaria de Pesca , que autorizó a don Octavio Abarca Castelli, RUT No. 6.027.3146, domiciliado en Santiago, calle Roberto del Río No. 1222, Depto. 42, Providencia, para instalar y operar un establecimiento de cultivo de Salmón plateado, Oncorhynchus kisutch salmón del atlántico Salmo salar y trucha arcoiris Salmo gairdneri en dos sectores ubicados en Bahía Phillippi Lago Llanquihue, Comuna y Provincia de Llanquihue X Región.
+2.- Transcríbase copia de la presente Resolución a la Subsecretaria de Marina del Ministerio de Defensa Nacional.
+3.- La presente Resolución deberá publicarse en el Diario Oficial, por cuenta de la Subsecretaría de Pesca.
