@@ -1,0 +1,1 @@
+Artículo 1º.- Otórgase a la Compañía Minera Los Pelambres Ltda. concesión definitiva para establecer, en la Región de Coquimbo, provincia de Choapa, Comunas de Illapel y Salamanca, una línea de transporte de energía eléctrica de 1 x 110 kV denominada Illapel - El Chacay.
