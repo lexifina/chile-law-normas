@@ -1,0 +1,1 @@
+Artículo único: Aplícanse a todas las regiones del país las disposiciones sobre movilidad habitacional contenidas en los decretos supremos Nº 44, de 1988, Nº 235, de 1985, Nº 62, de 1984, Nº 140, de 1990 y Nº 167, de 1986, todos del Ministerio de Vivienda y Urbanismo.
