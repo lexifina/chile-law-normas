@@ -1,0 +1,1 @@
+Artículo transitorio.- Decláranse de utilidad pública y autorízase al Presidente de la República para que, previo informe de la Dirección Nacional de Fronteras y Límites del Estado, pueda expropiar los predios que a la fecha de vigencia de la presente ley sean objeto de dominio por parte de nacionales de los países a que se refiere el artículo 7°.
