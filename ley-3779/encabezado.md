@@ -1,0 +1,5 @@
+ARTURO ALESSANDRI, PRESIDENTE DE LA REPUBLICA DE CHILE
+Por cuanto entre la República de Chile y el Reino de Suecia se concluyó y firmó en Sfokolmo el 26 de mayo de 1920, por medio de Plenipotenciarios competentemente autorizados, una Convencion, cuya version literal es como sigue:
+Su Excelencia el Presidente de la República de Chile y Su Majestad el Rei de Suecia, en el deseo de afianzar las amistosas relaciones que unen a sus respectivos paises y de servir la causa de la paz jeneral, han acordado celebrar un tratado con estos fines y han nombrado, en consecuencia, a los Plenipotenciarios mas abajo mencionados, a saber:
+Su Excelencia, el Presidente de la República de Chile a don Agustin Edwards, su Enviado Estraordinario y Ministro Plenipotenciario en Stokolmo y Su Majestad el Rei de Suecia a Su Excelencia el señor baron E. Palmslierna, su Ministro de Relaciones Esteriores.
+Quienes, despues de haberse comunicado sus plenos poderes que hallaron estendidos en buena y debida forma, han convenido en los artículos siguientes:

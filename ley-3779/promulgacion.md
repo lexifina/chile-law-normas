@@ -1,0 +1,2 @@
+Y por cuanto la Convencion preinserta ha sido ratificada por mí, previa la aprobacion del Congreso Nacional y las respectivas ratificaciones han sido canjeadas en la ciudad de Stokolmo, el 3 de Mayo del presente año; por tanto, usando de la facultad que me confiere el artículo 73 número 19, de la Constitucion Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como lei de la República.
+Dada en la sala de mi despacho, en Santiago a quince de agosto de mil novecientos veintiuno.- Arturo Alessandri.-Jorje Matte G.

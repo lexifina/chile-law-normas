@@ -1,0 +1,10 @@
+Copia
+Legacion de Chile.-Stokolmo, 22 de abril de 1921.-Núm. 39.-Señor Ministro:
+Con relacion al próximo canje de las ratificaciones de la Convencion sobre establecimiento de una comision permanente de investigacion y conciliacion, suscrita por los delegados apoderados de Suecia y Chile, el 26 de marzo de 1920, tengo el honor de llamar la atencion de V. E. sobre una estipulacion de esa Convencion que podria prestarse a interpretaciones discrepantes en el futuro.
+La estipulacion a que aludo se encuentra comprendida en el artículo 18 de la Convencion y se refiere a la obligacion de pagar una remuneracion al presidente y a los miembros de la comision.
+Si bien es evidente que existe mui poca probabilidad de que jamas surjan interpretaciones diverjentes respecto a este detalle, seria sin embargo de desear que, para toda eventualidad, se tomasen medidas precautivas contra tales diverjencias de opinion.
+Con este motivo tengo el honor de proponer, que por medio de un cambio de notas aclaratorias entre la Legacion de Chile y ese Real Ministerio, se esplique el concepto que tengan los respectivos Gobiernos de la obligacion mencionada mas arriba.
+En la esperanza de que V. E. apruebe esta proposicion tengo el honor de declarar de parte de mi Gobierno, que el Gobierno de Chile entiende del modo siguiente la obligacion de remunerar al presidente y a los miembros de la Comision Permanente de Investigacion y Conciliacion que estatuye el artículo 18 de la Convencion:
+Que tal obligacion no puede existir, antes de que los miembros hayan sido convocados en forma que la Convencion prescribe, para conocer de una cuestion determinada y que dicha remuneracion se pagará, solo por el tiempo que dure el conocimiento de dicha cuestion.
+Esta Legacion recibiría con sumo agradecimiento una comunicacion de V. E. esponiendo el concepto que el Real Gobierno tenga de la mencionada obligacion.
+Aprovecho esta ocasion para ofrecer a V. E. las espresiones de mi mas alta consideracion. - (Firmado). - A. C. Schonmeyr.
