@@ -1,0 +1,1 @@
+Artículo único: Prorrógase la aplicación del Decreto Supremo Exento de Educación Nº 142 de 1990, que aprobó un plan y programas especiales de estudio de orientación laboral para educandos con deficiencia mental, a la Escuela Especial D Nº 76 de Santiago, Región Metropolitana, dependiente de la I. Municipalidad de Santiago, por el año escolar 1997.
