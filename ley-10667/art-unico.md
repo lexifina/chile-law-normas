@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia, y para todos los efectos legales, en la hoja de servicios de don Homero Retamal López, los tres años que sirvió como oficial de pluma en la notaría de Talca, servida por don Nicanor Silva Silva, y en la Secretaría del Juzgado de Letras en lo Civil de esa mima ciudad.
