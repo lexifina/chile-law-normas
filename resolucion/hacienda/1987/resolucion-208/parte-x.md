@@ -1,0 +1,5 @@
+A) Sin perjuicio de los premios que se fijan en la Resolución No. 93, modificada por la Resolución No. 139, ambas de 1986, de esta Dirección Nacional, se establecen dos premios adicionales, consistentes, cada uno de ellos, en un automóvil.
+El primero de estos premios se entregará en el programa de nominado "De Aniversario de la Tomboleta", que se transmitirá por televisión en el mes de septiembre o en el mes de octubre del presente año, y el segundo se otorgará en un programa que también se transmitirá por televisión a fines del año en curso.
+Se harán acreedores a estos premios, los respectivos concursantes que ganen, en cada oportunidad, el derecho a optar al "Gran Premio de una Casa".
+B) Establécense aproximadamente diez premios adicionales por programa semanal de televisión, consistentes en artículos para el hogar, alimentos y/o dinero efectivo, por un monto total, cada vez de $ 200.000.
+Estos premios se entregarán por el animador del programa de televisión al público y/o concursantes, a nombre de "La Tomboleta", según lo requiera la dinámica de cada concurso a juicio del propio animador y con la finalidad señalada en el Considerando 3° de esta resolución.
