@@ -1,0 +1,1 @@
+Segunda. Las autoridades y funcionarios en actual servicio deberán presentar las declaraciones juradas de intereses reguladas en esta ley, en el plazo de sesenta días contados desde la entrada en vigencia del reglamento previsto en el párrafo 3º del Título III de la ley Nº 18.575.
