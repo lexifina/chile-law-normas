@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase la corrección de la Ordenanza N° 5, de fecha 30 de Enero de 1995, a todos los Departamentos Municipales, publíquese en el Diario Oficial e infórmese al señor Intendente de la Quinta Región y archívese.- Jaime Amar Amar, Alcalde.- Luis Alfonso Foncea Eva, Abogado, Secretario Municipal.
