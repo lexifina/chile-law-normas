@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Supremo de Educación N° 22 de 1988, en el sentido de agregar en el N° 3 de la letra A del artículo 1° antes de la expresión "c/u", "(tamaño carta u oficio)" y a continuación lo siguiente: "(tamaño doble carta)" c/u 0,0030 U.T.M.".
