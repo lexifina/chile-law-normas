@@ -1,1 +1,0 @@
-Artículo 1°: Apruébase el plan de estudio flexible mínimo que podrán cumplir progresivamente, a partir del año escolar 1989, los planes y programas de estudio de educación media técnico - profesional.
