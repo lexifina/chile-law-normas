@@ -1,0 +1,1 @@
+Artículo 1°.- No obstante lo dispuesto en esta ley, continuarán radicadas en el mismo tribunal, hasta su total tramitación, las causas que, a la fecha de su entrada en vigencia, estuvieren sometidas a su conocimiento.
