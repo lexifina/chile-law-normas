@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden de S.E. el Presidente de la República, Claudio Hohmann Barrientos, Ministro de Transportes y Telecomunicaciones.- Carlos Figueroa Serrano, Ministro del Interior.
