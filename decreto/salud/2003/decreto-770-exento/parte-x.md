@@ -1,0 +1,1 @@
+1º.- Modifícase el decreto Nº 278 de 1997, del Ministerio de Salud, que declaró fuente curativa el agua mineral termal proveniente de la fuente denominada Mauco 2, sustituyendo en su punto 1º la frase ""Mauco 2", que surge en los terrenos de la sociedad Mauco S.A.", por la siguiente: "Origen 1", que surge en los terrenos de la sociedad Origen S.A."
