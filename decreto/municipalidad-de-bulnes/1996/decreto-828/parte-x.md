@@ -1,0 +1,1 @@
+Apruébase el adelanto de la vigencia del Reavalúo de los Bienes Raíces No Agrícolas de la Comuna de Bulnes, a partir del segundo semestre de 1996, de conformidad a lo dispuesto en el artículo 2 de la Ley N° 19.380.
