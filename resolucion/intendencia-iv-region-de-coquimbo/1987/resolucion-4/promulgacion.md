@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Hernán Reyes Santelices, Teniente Coronel, Intendente IV Región Coquimbo, Presidente.- Keryma Navia Pefaur, Ministro I. Corte de Apelaciones de La Serena.- Juan García Contu, Contralor Regional.
