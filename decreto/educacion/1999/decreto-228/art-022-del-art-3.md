@@ -1,0 +1,1 @@
+Artículo 22: Los Secretarios Regionales Ministeriales de Educación arbitrarán las medidas necesarias para que el proceso de selección, tanto a nivel comunal como regional, se realice adecuadamente. En su gestión podrán adoptar las decisiones administrativas que se requieran para resolver situaciones singulares y especiales relacionadas con dicha selección de postulantes.

@@ -1,0 +1,5 @@
+Artículo 8º: Los establecimientos educacionales uni, bi o tridocentes podrán presentar un candidato al Premio de Excelencia Docente, patrocinado por uno o más de los siguientes estamentos: docentes que participen en un microcentro rural, organismos de participación que reúne a todos los docentes de escuelas rurales cercanas uni, bi o tridocentes, a lo menos, una vez al mes; la Directiva del Centro de Padres y Apoderados si éste estuviere constituido o por la mayoría de ellos cuando no lo estuviere; o por los demás docentes del establecimiento si los hubiere.
+La Comisión de Postulación encargada de seleccionar al postulante y de preparar los antecedentes que deben acompañar a la postulación, estará integrada por:
+a) Un docente nombrado por la mayoría de los docentes del microcentro correspondiente;
+b) Un apoderado nombrado por la Directiva del Centro de Padres y Apoderados si éste estuviere constituido o elegido por la mayoría de ellos cuando no lo estuviere, de cada escuela.
+No podrán integrar estas Comisiones los docentes que estuvieren postulando al Premio o personas vinculadas a éstos por lazos de parentesco, afinidad o consanguinidad.
