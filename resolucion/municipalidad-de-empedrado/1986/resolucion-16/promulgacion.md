@@ -1,0 +1,1 @@
+Anótese, comuníquese a Intendencia Regional; Contraloría Región del Maule; Gobernación Provincial de Talca; publíquese en el Diario Oficial de la República de Chile; infórmese a los Departamentos Municipales y archivese.- Adolfo E. Valenzuela Díaz, Alcalde.- Manuel E. Rosales Ferrada, Secretario Municipal.
