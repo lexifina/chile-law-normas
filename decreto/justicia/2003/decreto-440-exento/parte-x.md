@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación por la Adopción y la Familia", con domicilio en la Provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de abril de 2002 y 22 de marzo de 2003, otorgadas ante los Notarios Públicos de Antofagasta, don Luis Horacio Chávez Zambrano, la primera, y doña María Angélica Rojas Ramos, la segunda.
