@@ -1,0 +1,6 @@
+# Decreto 353 de 1980, Ministerio de Vivienda y Urbanismo: MODIFICA LA ORDENANZA GENERAL DE CONSTRUCCIONES Y URBANIZACION
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=254921&idVersion=1981-01-12>
+- Date: 1981-01-12 (LeyChile (BCN), versión «Única» vigente desde el 12 de enero de 1981 (1981-01-12); publicada en el Diario Oficial el 12 de enero de 1981, promulgada el 22 de diciembre de 1980)
+- Text layer: html
+- Units: 2
