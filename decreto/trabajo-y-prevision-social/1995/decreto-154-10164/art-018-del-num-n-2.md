@@ -1,0 +1,1 @@
+Artículo 18°. El Servicio de Bienestar hará los estudios necesarios tendientes a la formación de colonias y refugios de descanso y veraneo, en lugares apropiados, a fin de que puedan concurrir a ellos los afiliados y sus familias. El Servicio de Bienestar estará facultado para administrar estos recintos.
