@@ -1,0 +1,3 @@
+CONCEDE ASIGNACION DE ANTIGÜEDAD QUE INDICA A FUNCIONARIOS DEL SERVICIO NACIONAL DE SALUD NO AFECTOS A DISPOSICIONES DE LA LEY N° 15.076
+Por cuanto el H. Congreso Nacional, ha dado su aprobación al siguiente,
+Proyecto de ley:
