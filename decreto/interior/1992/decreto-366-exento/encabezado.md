@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA Y EXIME USO DISCO DISTINTIVO
+Santiago, 9 de Junio de 1992.- Hoy se decretó lo que sigue:
+Núm. 366 exento.- Visto: Lo establecido en los artículos Nºs, 1º y 3º del Decreto Ley Nº799, de 1974, modificado por el DFL Nº12-2345, de 1979, lo dispuesto en el Decreto Supremo Nº1407, de 1991, de Interior, lo solicitado por el Gobernador Provincial de Chañaral en su Ordinario Nº335, del 20.05.92, lo previsto en la Resolución Nº55, de 24 de Enero de 1992, de la Contraloría General de la República, y Teniendo presente: Que atendida las funciones de variada índole que deben desempañarse por la Gobernación Provincial de Chañaral, dentro del territorio de su jurisdicción, hacen necesario que el vehículo asignado a esa Entidad pueda mantenerse en funcionamiento los días Sábados en la tarde, Domingos y festivos,
+Decreto:
