@@ -1,0 +1,1 @@
+Primero.- Desaféctanse de su calidad de Reserva Forestal y decláranse Parque Nacional de Turismo, los terrenos fiscales denominados 'Conguillío', creada por decreto supremo N.o 1.117, de 26 de Mayo de 1950, del Ministerio de Tierras y Colonización.
