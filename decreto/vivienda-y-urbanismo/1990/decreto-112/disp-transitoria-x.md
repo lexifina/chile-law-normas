@@ -1,0 +1,2 @@
+Artículo transitorio.- La modificación al D.S. No. 235. (V. y U.), de 1985, dispuesta por el presente decreto, no se aplicará a los programas especiales en los que, con anterioridad a su vigencia, se hubiere suscrito el convenio respectivo y/o contratado la construcción de las viviendas, los cuales se sujetarán a lo pactado en el convenio o contrato respectivo.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
