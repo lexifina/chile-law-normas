@@ -1,1 +1,0 @@
-Artículo 1.o Mientras se fija la planta definitiva del personal del Ministerio de Economía y de sus Servicios dependientes, la actual Subsecretaría de Economía y Comercio ejercerá las atribuciones que les corresponden a las Subsecretarías de Comercio e Industrias y de Transportes.
