@@ -1,0 +1,3 @@
+Artículo único: Introdúcese la siguiente modificación al DS N°168, de 1996 del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social, que aprueba el Reglamento del Servicio de Bienestar del Servicio de Salud de Bío-Bío:
+Intercálase, entre la letra g) y el último inciso del artículo 9°, la siguiente letra h):
+''h) Seguros: El Servicio de Bienestar podrá bonificar o subsidiar parcialmente el valor de la prima que el afiliado contrate voluntariamente con una compañía de seguros, con la cual se haya suscrito un convenio, por concepto de seguro de vida, por enfermedades catastróficas y de incendio''.
