@@ -1,0 +1,5 @@
+APRUEBA CARTA-CONVENIO DE COOPERACIÓN TÉCNICA PARA EL DESARROLLO DE UN PROGRAMA DE REHABILITACION EN CHILE, CELEBRADA ENTRE EL GOBIERNO DE CHILE Y LA ORGANIZACIÓN PANAMERICANA DE LA SALUD/ORGANIZACION MUNDIAL DE LA SALUD
+Num. 57.- Santiago, 18 de enero de 1978.- Visto: lo dispuesto en los decretos leyes 1 y 9, de 1973; 247 y 527, de 1974, y lo previsto en el Acuerdo Básico sobre Asistencia Técnica celebrado entre el Gobierno de la República de Chile y las Agencias Especializadas de Naciones Unidas de 1957, promulgado por decreto supremo 545, del Ministerio de Relaciones Exteriores, y publicado en el Diario Oficial de 24 de octubre de 1960, y
+Considerando: que el propósito de la Carta Convenio es el de lograr un mutuo acuerdo sobre el desarrollo de un programa de rehabilitación a nivel nacional, procurando impulsar y coordinar todos los esfuerzos y recursos existentes;
+Que para poder gozar de los beneficios previstos en el Acuerdo Básico sobre Asistencia Técnica antes mencionado, el Gobierno de Chile suscribió la correspondiente Carta-Convenio con el Director, de la Oficina Sanitaria Panamericana,
+Decreto:
