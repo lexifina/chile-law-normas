@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, al ex -soldado del rejimiento movilizado Concepcion, Leocadio Rivera, derecho a optar al beneficio que señala el artículo 6.º de la lei de 22 de dieciembre de 1881".
