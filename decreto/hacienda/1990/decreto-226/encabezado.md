@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA QUE INDICA Y NOMBRA A DOÑA VERONICA MONTELLANO CANTUARIAS, COMO DIRECTORA DE LA DIRECCION DE APROVISIONAMIENTO DEL ESTADO
+Núm. 226.- Santiago, 12 de Marzo de 1990.- Vistos: lo dispuesto en los artículos 24° y 32° número 12 de la Constitución Política de la República, la letra b) del artículo 7°, el inciso segundo del artículo 14°, la letra e) del artículo 81° y el inciso tercero del artículo 82° de la Ley No. 18.834 que aprueba el Estatuto Administrativo; el artículo 8° del Decreto con Fuerza de Ley No. 353, de 1960 y el Decreto Supremo No. 313, de 1979, ambos de Hacienda.
+Decreto:
