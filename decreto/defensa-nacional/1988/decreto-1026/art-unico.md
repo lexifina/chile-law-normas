@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de la fecha del presente decreto, al Gobernador Marítimo de Hanga Roa como representante de las Fuerzas Armadas ante la Comisión Especial de Radicaciones de la Isla de Pascua.
