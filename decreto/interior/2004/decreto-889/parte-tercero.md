@@ -1,0 +1,1 @@
+Artículo tercero: Déjase expresamente establecido que durante el plazo de prórroga previsto en el artículo anterior, continuarán vigentes la totalidad de las disposiciones contenidas en el decreto supremo Nº 1.040, de Interior, de 2003.
