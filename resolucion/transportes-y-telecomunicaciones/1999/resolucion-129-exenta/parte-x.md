@@ -1,0 +1,1 @@
+1º.- Prohíbese, desde el 1 de septiembre de 1999 hasta el 31 de diciembre de 1999, el tránsito de vehículos motorizados, sus remolques y semirremolques, por la ruta V-46, sector Fresia-Parga-Las Cañitas, tramo Km. 14,835 al Km. 34,000, de la comuna de Fresia.
