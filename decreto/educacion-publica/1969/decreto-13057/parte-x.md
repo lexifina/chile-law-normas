@@ -53,6 +53,7 @@ MATERIA:
 10.- Rectificación de los decretos de firmas del Presidente de la República y de sola firma del Ministro, para corregir errores de estructuración o numéricos manifiestos.
 11.- Reconocimiento y pago de asignación por cambio de residencia del personal dependiente de la Superintendencia de Educación Pública.
 12.- Designación de funcionarios alumnos de su dependencia para hacer cursos de perfeccionamiento y asistir a Seminarios.
+13.- Declaración de Material Didáctico auxiliar, complementario y/o de consulta para la educación chilena.
 DIRECTORES DE EDUCACION
 MATERIA
 1.- Nombramientos en cualquier calidad, reincorporaciones, contrataciones de funcionarios en empleos de la Planta Directiva, Profesional y Técnica y Administrativa, de la respectiva Dirección, con excepción de las categorías de la Planta Directiva.
