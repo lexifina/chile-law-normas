@@ -1,6 +1,6 @@
 # Resolución 906 EXENTA de 1997, Ministerio de Vivienda y Urbanismo: LLAMA A INSCRIPCION DE POSTULANTES AL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL (PRIMER LLAMADO 1997 I LLAMADO 1997 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES LLAMADO 1-97 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA Y LLAMADO A-97 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=70365&idVersion=1997-05-08>
-- Date: 1997-05-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de mayo de 1997 (1997-05-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=70365&idVersion=1997-08-07>
+- Date: 1997-08-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de agosto de 1997 (1997-08-07))
 - Text layer: html
 - Units: full text (no article headings found)
