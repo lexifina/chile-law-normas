@@ -1,0 +1,2 @@
+ARTICULO 13 En los pasaportes expedidos por el Servicio de Registro Civil e Identificación, deberá acreditarse el pago del impuesto establecido por las leyes que rijan al momento de su otorgamiento.
+El impuesto podrá ser adherido en estampillas o impreso por medio de un timbre o por otros mecanismos. Dicho impuesto no cubrirá el valor de la libreta o formulario, el cual se fijará por Decreto Supremo y se cobrará en dinero en forma separada.

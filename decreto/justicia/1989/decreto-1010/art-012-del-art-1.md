@@ -1,0 +1,1 @@
+ARTICULO 12 Como requisito previo al otorgamiento de un pasaporte en el territorio nacional, el interesado deberá presentar un certificado expedido por la Policía de Investigaciones de Chile, que acredite que no tiene impedimentos judiciales o policiales para salir del país.
