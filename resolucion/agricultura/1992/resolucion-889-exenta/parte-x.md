@@ -1,0 +1,2 @@
+1°.- Suspéndese hasta el 01 de Septiembre de 1992, la entrada en vigencia de la Resolución No. 512 de 31 de Marzo de 1992, de este Servicio, sólo en cuanto habilitó puertos en la Vª Región para el tránsito de mercaderías peligrosas para los vegetales. Durante dicho lapso regirá lo dispuesto en la Resolución No. 350 de 10 de Febrero de 1981 del mismo origen.
+2°.- Modifícase la citada Resolución No. 512 de 1992, en el sentido que el tránsito de madera regirá según lo dispuesto en la Resolución No. 1.564 de 30 de Octubre de 1990, de este Servicio.
