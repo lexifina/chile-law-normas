@@ -1,0 +1,1 @@
+1º Téngase por aprobada la modificación del Plan Regulador Intercomunal de Valparaíso, Sector Sur de la Comuna de Viña del Mar, aprobado mediante D.S. Nº30 (MOP) de 1965, y publicado en el Diario Oficial el 1 de marzo de 1965, en la siguiente forma:
