@@ -1,0 +1,1 @@
+Artículo único.- Declárase que el Consejo de la Orden al Mérito Docente y Cultural "Gabriela Mistral" ha concedido la condecoración Orden al Mérito Docente y Cultural "Gabriela Mistral" en el Grado de "Lazo de Dama" a la señora Yolanda Williams Rojas.
