@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Amigos de Colombia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de mayo de 2001, 15 y 15 de febrero de 2002, otorgadas en la Notaría Pública de Santiago, de doña Laura Andrea Galecio Pesse.
