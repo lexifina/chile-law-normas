@@ -1,0 +1,3 @@
+DICTA REGLAMENTO DE ADQUISICIONES
+Núm. 727.- Quillón, septiembre 28 de 1999.- Vistos: La necesidad de establecer los procedimientos de resguardos necesarios para la debida objetividad, transparencia y oportunidad en las adquisiciones que efectúe el Municipio y sus Unidades; las atribuciones que me confieren los art. 10°, 49° y 56° de la Ley Nº18.695; Orgánica Constitucional de Municipalidades y sus modificaciones; el acuerdo tomado en la sesión ordinaria Nº31 del Concejo Municipal, de fecha 27 de septiembre de 1999, vengo en dictar la siguiente resolución en el carácter de Reglamento.
+REGLAMENTO DE ADQUISICIONES
