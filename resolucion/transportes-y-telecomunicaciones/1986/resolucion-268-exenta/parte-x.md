@@ -1,0 +1,1 @@
+Por resolución exenta No. 268, del 09 de Julio de 1986, de la Secretaría Regional Ministerial de Transportes, Telecomunicaciones de la IV Región de Coquimbo, se autoriza a don Pedro Pablo Mondaca Contreras para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
