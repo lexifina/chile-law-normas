@@ -5,3 +5,4 @@ Artículo cuarto: El Consejo de Auditoría Interna General de Gobierno estará i
 7) Francisco Fernández Fredes.
 8) Julio Ruiz Fernández.
 9) Felipe Sandoval Precht.
+10) Jaime Arellano Quintana. 11) Carlos Mladinic Alonso. 12) Carlos Portales Cifuentes.
