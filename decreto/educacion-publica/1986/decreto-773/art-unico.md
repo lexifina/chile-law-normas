@@ -1,0 +1,1 @@
+Artículo único.- No obstante lo dispuesto en el inciso segundo del artículo 16º del decreto supremo del Ministerio de Educación Pública Nº 8.144, de 1980, las subvenciones a los establecimientos traspasados a las Municipalidades, en el transcurso del presente año, se podrán pagar a contar del día 18 de cada mes.
