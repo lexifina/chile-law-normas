@@ -1,0 +1,3 @@
+1.- Apruébase el Seccional para cambio de Uso de Suelo calles Enrique Abello - Uruguay de conformidad a lo indicado en el Plano PA-01-90 denominado "Seccional para cambio de Uso de Suelo calles Enrique Abello - Uruguay ", confeccionado a escala 1:200 que se aprueba por la presente Resolución.
+2.- Archívese el Plano PA-01-90 denominado "Seccional para cambio de Uso de Suelo calles Enrique Abello / Uruguay" en el Conservador de Bienes Raíces respectivo.
+3.- La presente Resolución deberá publicarse en el Diario Oficial de la República de Chile y en algún diario de los de mayor circulación en la Comuna.
