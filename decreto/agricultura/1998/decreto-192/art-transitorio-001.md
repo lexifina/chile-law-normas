@@ -1,0 +1,1 @@
+Artículo 1º transitorio: Quienes hubieren ejecutado actividades bonificables durante el período comprendido entre el 1º de enero de 1996 y la fecha de publicación de la ley Nº 19.561, deberán solicitar las respectivas bonificaciones, dentro del plazo de cuatro años contado desde la fecha de publicación del presente reglamento.
