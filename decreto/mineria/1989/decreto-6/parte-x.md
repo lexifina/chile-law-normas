@@ -1,0 +1,4 @@
+1°. Desígnase a contar desde el 01.02.89, a don Ernesto Luis Villagra Pizarro, R.U.T. No. 7.959.868-2, actual funcionario de SERPLAC en el cargo de Secretario Regional Ministerial de Minería de la Primera Región, Tarapacá, Grado 5°. de la E.U.S. del Escalafón Directivo de la Planta de la Secretaria y Administración General del Ministerio de Minería, con sede en la ciudad de Iquique.
+2°. Déjase establecido que con la presente designación el Sr. Ernesto Villagra Pizarro, cesa en el cargo que desempeña en SERPLAC.
+3°. El funcionario antes individualizado, deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto y deberá rendir fianza para el cumplimiento de ellas, situación que será verificada por el Ministerio de Minería, de acuerdo a lo dispuesto en el artículo 68°. de la Ley No.
+10.336.
