@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir hasta la suma de setecientos mil pesos ($ 700,000) en el pago de servicios i provision de artículos suministrados al Ministerio del Interior.
