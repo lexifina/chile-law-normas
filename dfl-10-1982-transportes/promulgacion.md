@@ -1,1 +1,2 @@
 Anótese, tómese razón y publíquese.- AUGUSTO PINOCHET UGARTE.- Gersón Echavarría, Ministro de Transportes y Telecomunicaciones subrogante.- Enrique Seguel, Ministro de Hacienda subrogante.- Roberto Verdugo, Ministro de Economía, Fomento y Reconstrucción subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Gerson Echavarría Mendoza, Subsecretario de Telecomunicaciones.
