@@ -1,0 +1,4 @@
+LLAMADO A POSTULACION SUBSIDIO HABITACIONAL PROGRAMA NUEVA VIVIENDA BASICA
+Núm. 148 exenta.- Antofagasta, 25 de marzo de 2003.- Vistos:
+La resolución exenta Nº253 (V. y U.) de 1997, publicada en el Diario Oficial de 17 de febrero de 1997; las modificaciones dispuestas por resolución Ex. 2.196 de 1997, por resolución Ex. 1.614 (V. y U.) de 1998, por resolución exenta Nº2.518 (V. y U.) de 1998 y por resolución exenta Nº1.767 Ex. de 1999, lo establecido en el decreto supremo Nº62 (V. y U.) de 1984 y sus modificaciones posteriores y decreto Nº5 (V. y U.) de 2002; el decreto Nº 169 (V. y U.) de 2001 modificatorio del D.S. 62 citado; lo establecido en el decreto Nº397 (V. y U.) de 1976 Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo y mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región, subrogante.
+R e s u e l v o:
