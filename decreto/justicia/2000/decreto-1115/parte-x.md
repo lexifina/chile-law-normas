@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Jubilados y Montepiadas ex Caja de Previsión de la Marina Mercante Nacional - Sección Triomar, Coronel", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de noviembre de 1998 y 25 de agosto de 2000, otorgadas en la Notaría Pública de Coronel, de don Nelson Gutiérrez González.
