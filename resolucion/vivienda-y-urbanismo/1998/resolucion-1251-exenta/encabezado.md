@@ -1,0 +1,5 @@
+LLAMA A INSCRIPCION DE POSTULANTES AL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL (PRIMER LLAMADO 1998; I LLAMADO 1998 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES; LLAMADO 1-98 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA Y LLAMADO A-98 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION
+Santiago, 12 de mayo de 1998.- Hoy se resolvió lo que sigue:
+Núm. 1.251 exenta.
+Visto: El D.S. Nº 44 (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional; la resolución exenta Nº 1.248, de fecha 12 de mayo de 1998, de los Ministerios de Hacienda y de Vivienda y Urbanismo; la resolución exenta Nº 852, de este Ministerio, de fecha 7 de abril de 1998, publicada en el Diario Oficial del 23 de abril de 1998, dicto la siguiente
+R e s o l u c i ó n:
