@@ -1,0 +1,1 @@
+Artículo único.- Renuévase, por un período de tres (3) años, la designación de don Hermelo Arabena Williams, como representante de la Sociedad de Escritores de Chile, ante el Consejo de Monumentos Nacionales.
