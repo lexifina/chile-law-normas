@@ -1,0 +1,3 @@
+Artículo 3°- La Corte de Apelaciones de Santiago y la Corte de Apelaciones de Rancagua continuarán conociendo de las causas ingresadas a la fecha de instalación de la Corte de Apelaciones Presidente Aguirre Cerda y que provengan de tribunales que quedarán bajo la jurisdicción de esta última, siempre que respecto de ellas se hubiere iniciado la vista de la causa.
+En los demás casos, las causas a que se refiere el inciso anterior se remitirán a la Corte de Apelaciones Presidente Aguirre Cerda, para su conocimiento y fallo.
+Las dudas que pudieran producirse en la aplicación de este artículo, serán resueltas por la Corte Suprema, la cual determinará las causas que deberán ser conocidas y falladas por una u otra Corte.
