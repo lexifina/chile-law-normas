@@ -1,0 +1,1 @@
+Elimínase del D. S. Nº 1.205, de este Ministerio, publicado en el Diario Oficial del 9 de Noviembre de 1944, que contiene el Reglamento de Corredores de Propiedades, las expresiones 'a cada parte', que aparecen en la letra a) de de su artículo 11º.
