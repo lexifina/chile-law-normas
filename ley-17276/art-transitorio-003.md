@@ -1,0 +1,1 @@
+Artículo 3°- Al personal señalado en la presente ley que sea encasillado en las Plantas de la Dirección General de Deportes y Recreación y de la Corporación de Construcciones Deportivas le será válido, para todos los efectos legales, el tiempo servido en sus actuales empleos.
