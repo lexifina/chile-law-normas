@@ -1,0 +1,1 @@
+Anótese, registrese en la Contraloría General de la República, publíquese comuníquese a la I. Municipalidad de San Joaquín y archívese. Carlos Carvallo Yáñez Brigadier General, Intendente Regional. Presidente del Corede Metropolitano. Magdalena Palumbo Ossa, Secretaria Ejecutiva Consejo Regional de Desarrollo, Región Metropolitana.
