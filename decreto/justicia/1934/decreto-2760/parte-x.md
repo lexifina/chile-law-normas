@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Club Social Progreso", con domicilio en Temuco;
+2.o Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública adjunta, otorgada ante el notario de Temuco, don Jorge Alemparte, con fecha 24 de Septiembre último, con declaración de que se elimina el art. 2.o transitorio de ellos: y
+3.o Queda prohibido en el recinto social todo juego de envite o azar, y la contravención a este precepto, como asimismo a las disposiciones de la Ley de Alcoholes, será motivo bastante para que el Gobierno declare disuelta la corporación en uso de la facultad que le confiere el inciso 2.o del art. 559 del Código Civil.
