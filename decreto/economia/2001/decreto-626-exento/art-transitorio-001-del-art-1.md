@@ -1,0 +1,3 @@
+Artículo 1º. Durante el período que medie entre la publicación del presente reglamento y la primera clasificación de las enfermedades de alto riesgo efectuada de conformidad con el reglamento a que alude el artículo 86 de la ley, se entenderá por enfermedades de alto riesgo clasificadas en Lista 1 y Lista 2 las siguientes:
+Lista 1: enfermedades de declaración obligatoria y otras enfermedades importantes incorporadas en los respectivos listados de la O.I.E., cuya presencia no hubiere sido oficialmente declarada en Chile.
+Lista 2: enfermedades incluidas en los listados de la O.I.E. y cuya presencia se hubiere declarado oficialmente en Chile.

@@ -1,0 +1,1 @@
+Artículo 7º. El embalaje utilizado durante el transporte de recursos importados deberá ser de primer uso, en todo el trayecto desde su lugar de origen hasta su destino. Todo tipo de embalaje deberá ser desinfectado o incinerado después de utilizado.

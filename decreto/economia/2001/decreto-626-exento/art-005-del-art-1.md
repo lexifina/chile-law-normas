@@ -1,0 +1,1 @@
+Artículo 5º. La fecha de emisión de los certificados no podrá ser superior en una semana a la del arribo de las especies al país. En casos calificados, el Servicio podrá autorizar certificados con fecha de emisión anterior a dicho término.

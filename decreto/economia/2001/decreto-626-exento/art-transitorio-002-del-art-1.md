@@ -1,0 +1,1 @@
+Artículo 2º. No se requerirá certificación complementaria para la importación de especies hidrobiológicas provenientes de centros de cultivo reconocidos por el Servicio conforme a la normativa vigente a la fecha de publicación del presente reglamento, mientras la Autoridad Oficial correspondiente no obtenga el reconocimiento indicado en el Título IV y hasta el plazo de dos años.
