@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el punto B7) del artículo 2° del presente decreto regirá a partir de la modificación del Plan Regulador Comunal de La Granja, conforme a lo previsto en el artículo 3° de este decreto.
