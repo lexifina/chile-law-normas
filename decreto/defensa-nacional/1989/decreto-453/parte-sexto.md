@@ -1,0 +1,1 @@
+Artículo sexto.- Las demás normas necesarias relativas al funcionamiento y organización de la Zona Naval que se crea, se emitirán mediante decreto supremo o resolución del Comandante en Jefe de la Armada, según corresponda.
