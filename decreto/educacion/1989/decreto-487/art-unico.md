@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico el edificio del Ex-Teatro Carrera, ubicado en la Avenida Libertador Bernardo O'Higgins entre las calles Maturana y Enrique Concha y Toro, de Santiago, Región Metropolitana.
