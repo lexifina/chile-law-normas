@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Laboratorio Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de octubre de 2002 y 23 de mayo de 2003, otorgadas en las Notarías Públicas de Santiago de don Patricio Zaldívar Mackenna, la primera, y de doña Antonieta Mendoza Escalas, la segunda.
