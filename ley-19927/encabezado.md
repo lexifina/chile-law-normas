@@ -1,0 +1,4 @@
+LEY NUM. 19.927
+MODIFICA EL CODIGO PENAL, EL CODIGO DE PROCEDIMIENTO PENAL Y EL CODIGO PROCESAL PENAL EN MATERIA DE DELITOS DE PORNOGRAFIA INFANTIL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
