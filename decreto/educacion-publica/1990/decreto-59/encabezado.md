@@ -1,4 +1,5 @@
-ESTABLECE NORMAS COMPLEMENTARIAS DE EVALUACION PARA ALUMNOS CON PROBLEMAS DE ADAPTABILIDAD ESCOLAR Núm. 59 exento.- Santiago, 14 de Febrero de 1990.- Considerando:
+ESTABLECE NORMAS COMPLEMENTARIAS DE EVALUACION PARA ALUMNOS CON PROBLEMAS DE ADAPTABILIDAD ESCOLAR
+Núm. 59 exento.- Santiago, 14 de Febrero de 1990.- Considerando:
 Que las políticas educacionales tienen por objeto lograr el desarrollo integral del alumno para que sea capaz de enfrentar con eficiencia su futura inserción en la vida ciudadana:
 Que la permanencia del alumno en el sistema educacional deberá asegurar su eficaz preparación integral para proseguir estudios y/o su ingreso al campo laboral:
 Que la evaluación como proceso continuo debe procurar un diagnóstico acabado y un pronóstico acertado de desenvolvimiento académico del alumno:
