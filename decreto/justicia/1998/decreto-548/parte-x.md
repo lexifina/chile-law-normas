@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Derecho Privado Patricio Lynch'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de julio de 1996, y 20 de abril de 1998, otorgadas ante los Notarios Públicos de Quilpué, don Carlos Montenegro Torres, y de Santiago, don Eduardo Pinto Peralta, respectivamente.
