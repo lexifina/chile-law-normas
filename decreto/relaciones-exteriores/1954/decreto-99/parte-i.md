@@ -1,0 +1,2 @@
+ARTICULO I
+Los Gobiernos de Chile y Panamá promoverán por todos los medios a su alcance, la aproximación y el intercambio cultural recíprocos, comprometiéndose, especialmente, a estimular la realización de viajes, visitas y cursos de profesares y estudiantes, canje de publicaciones y, en general, una intensa comunicación entre las asociaciones e instituciones científicas, literarias, artísticas y periodísticas de ambos países.
