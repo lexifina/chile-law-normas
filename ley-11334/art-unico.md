@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia, y para todos los efectos legales, en la hoja de servicios de don Guillermo Muñoz Cristi, cuatro años que sirvió en calidad de Relator de la Corte Marcial de la Marina de Guerra.
