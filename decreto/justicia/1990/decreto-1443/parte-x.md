@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Privada de Desarrollo de Talagante", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de abril y 17 de octubre de 1990, otorgadas ante el Notario Público de Talagante, don Ramón Peña Jensen.
