@@ -1,0 +1,1 @@
+Acéptase la renuncia no voluntaria de don Freddy Bonilla Torreblanca, RUT: 5.263.379-6, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la IV Región grado 4º de la E.U.S., a contar del 1 de abril de 2000.
