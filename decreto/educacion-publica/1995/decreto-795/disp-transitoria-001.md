@@ -1,0 +1,1 @@
+Artículo Primero Transitorio: Los plazos de postulación y de comunicación de resultados para aquellos establecimientos que sean seleccionados para el año 1996, serán el 15 y el 31 de marzo respectivamente.
