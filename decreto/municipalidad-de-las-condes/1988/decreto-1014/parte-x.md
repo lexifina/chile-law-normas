@@ -1,0 +1,2 @@
+1º.- La calle actualmente denominada "Dos Oriente", ubicada en el sector de Lo Barnechea de la Comuna de Las Condes, entre las calles "Nido de Aguilas y Raúl Labb‚, según Plano Regulador MR-83, Región Metropolitana de Santiago, pasará a denominarse "Los Quincheros".
+2º.- El Departamento de Relaciones Públicas publicará el presente Decreto por una vez en un periódico de reconocida circulación en el país y por una vez en el Diario Oficial.
