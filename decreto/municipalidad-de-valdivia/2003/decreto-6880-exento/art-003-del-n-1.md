@@ -1,0 +1,2 @@
+Artículo 3º: Podrán optar a una subvención municipal las personas jurídicas de carácter público o privado, sin fines de lucro, que colaboren directamente en el cumplimiento de las funciones del municipio y cuyas actividades beneficien a la comunidad de Valdivia.
+Deberán ser organizaciones dispuestas a apoyar y compartir responsabilidades sociales y estar inscritas en el Registro de Personas Jurídicas Receptoras de Subvenciones establecidos por la Municipalidad, en conformidad a lo dispuesto por la ley Nº 19.862, de 8 de febrero de 2003.
