@@ -1,0 +1,2 @@
+1.- Derógase el No.3 del Decreto Supremo del Ministerio de Hacienda No.27, publicado en el Diario Oficial de 15 de febrero de 1985, mediante el cual se designó a don Alfonso Serrano Spoerer como Gobernador Suplente, en representación de Chile, ante el Fondo Monetario Internacional.
+2.- Desígnase a don Roberto Zahler Mayanz, Vicepresidente del Consejo del Banco Central de Chile, como Gobernador Suplente, en representación del Gobierno de Chile ante el Fondo Monetario Internacional, en reemplazo de don Alfonso Serrano Spoerer.
