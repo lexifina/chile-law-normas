@@ -1,0 +1,3 @@
+LLAMA A POSTULACION AÑO 2001 PRIMER LLAMADO A SUBSIDIO HABITACIONAL
+Núm. 144 exenta.- Antofagasta, 29 de marzo de 2001.- Vistos: El D.S. Nº 235 (V. y U.) de 1985 y sus modificaciones, Reglamento de participación de las instituciones del sector vivienda en el desarrollo de programas especiales de construcción de viviendas sociales; la circular Nº 006 de 22 de enero de 2001, de la Subsecretaría de Vivienda y Urbanismo; lo establecido en el decreto Nº 397 (V. y U.) de 1976 Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; mi calidad de Secretaria Ministerial de Vivienda y Urbanismo II Región,
+R e s u e l v o:
