@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Rolando Ramos Muñoz, General de Brigada, Ministro de Economía, Fomento y Reconstrucción.- Sergio Fernández Fernández, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Francisco Ramírez Migliassi, Coronel de Ejército, Subsecretario de Economía, Fomento y Reconstrucción.
