@@ -1,0 +1,2 @@
+"Artículo único.- Reconócese, por gracia, para todos los efectos legales, incluso el goce de quinquenios de que disfrutan los miembros de las Fuerzas Armadas, en la Hoja de Servicios de don Francisco Frías Muñoz, el lapso comprendido entre el 1º de Julio de 1955, hasta el 12 de Julio de 1957, en que se desempeñó como dactilógrafo ad honorem de la Oficina de Reclutamiento Nº 20 "Santiago".
+El gasto que demande el cumplimiento de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda."
