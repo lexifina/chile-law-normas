@@ -1,0 +1,1 @@
+Artículo quinto: La pensión de gracia que se concede a los menores Mario Eduardo Ortiz Muñoz, Manuel Alejandro Ortiz Muñoz y Luis Felipe Ortiz Muñoz, se pagarán hasta los 18 o 23 años, siendo requisito indispensable para su cobro, que al comienzo de cada año lectivo acredite ser alumno regular de un plantel educacional.
