@@ -1,0 +1,3 @@
+1.- Autorízase el aumento de tirada, por Casa de Moneda de Chile, de los sellos ordinarios que se indican:
+- Juan Luis Sanfuentes $ 9, 3.000.000 de ejemplares. - Diego Portales DS $10, 500.000 de ejemplares.
+2.- Autorízase a la Gerencia de Finanzas para que cancele la factura correspondiente al trabajo indicado, según cotización contenida en Ord. 1.388 del 28 de Diciembre de 1982, cuyo monto asciende a la suma de $ 891.162 (ochocientos noventa y un mil ciento sesenta y dos pesos). Impútese al gasto del Item: 23-24-002, Bienes y Servicios para producción, Sellos, Folletos y Cupones Respuesta del presupuesto corriente en Moneda Nacional, de la Empresa de Correos de Chile.
