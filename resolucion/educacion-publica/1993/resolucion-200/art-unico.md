@@ -1,0 +1,1 @@
+Artículo único: Cancélase la personalidad jurídica a la Corporación Universidad Iberoamericana para el Desarrollo Tecnológico (en formación) y elimínase del Registro de Universidades, en el cual se encuentra inscrita bajo el Folio C-N° 64 de fecha 26 de Octubre de 1992.
