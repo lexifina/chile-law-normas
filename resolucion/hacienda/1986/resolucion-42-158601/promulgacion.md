@@ -1,0 +1,1 @@
+Cúmplase con los tramites de legalización de esta resolución dispuestos en el artículo 28 de la Ley General de Bancos.- Guillermo Ramírez Vilardell, Superintendente de Bancos e Instituciones Financieras.
