@@ -1,0 +1,16 @@
+MODIFICA PLAN REGULADOR COMUNAL DE VILLARRICA, "AMPLIACION LIMITES URBANOS Y ZONAS: Z-4; Z-4E; ZE-5; ZE-5A; ZR-1A;
+SZ-1b; Z-2; Z-3 y Z-2E"
+Núm. 47.- Temuco, 30 de octubre de 2002.- Vistos:
+1) El Oficio Ord. Nº001066 del 16 de agosto de 2002 del Sr. Secretario Regional Ministerial de Vivienda y Urbanismo IX Región e Informe Técnico Nº68 de 14 de agosto de 2002 de esa misma Secretaría que recomienda la aprobación de la modificación del Plan Regulador Comunal de Villarrica, "Ampliación Límites Urbanos y Zonas: Z-4; Z-4E; ZE-5; ZE-5A;
+ZR-1A; SZ-1b; Z-2; Z-3 y Z-2E", por la cual se amplía el límite urbano en los Sectores Norte y Sur-Oriente; se ajustan los límites de las Zonas Z-4; Z-4E; ZE-5; ZE-5A;
+ZR-1A; SZ-1b; Z-2; Z-3 y Z-2E; se genera una nueva Zona ZE-5A y se introducen cambios a la Ordenanza Local.
+2) El acuerdo Nº558 adoptado por el Consejo Regional de la Araucanía en la Sesión Extraordinaria Nº49 celebrada el 9 de octubre de 2002 que aprueba la modificación del Plan Regulador Comunal de Villarrica indicada en el punto anterior.
+3) El acuerdo del Concejo Municipal de Villarrica, de fecha 10 de julio de 2001, adoptado en Sesión Ordinaria Nº25, que aprueba la modificación del Plan Regulador Comunal de Villarrica señalada y el decreto alcaldicio Nº403 de 2 de agosto de 2002 que aprueba tal modificación.
+4) Los certificados Nº231 y Nº232, ambos de 26 de julio de 2002, del Secretario Municipal de la Municipalidad de Villarrica, que acreditan que el citado proyecto de modificación del Plan Regulador Comunal de Villarrica fue expuesto al público desde el 9 de octubre al 24 de octubre de 2001, en el hall de acceso de la Dirección de Obras de Villarrica, ubicado en calle Vicente Reyes Nº740 de Villarrica, y que dentro del plazo de quince días establecido para la formulación de observación y reclamos, no se presentaron reclamaciones ni observaciones a los antecedentes expuestos.
+5) Los avisos fueron publicados los días 2 y 9, ambos de octubre de 2001 en el "El Diario Austral" de Temuco, siendo éste uno de los diarios de mayor circulación en la comuna y, además, de circulación regional.
+6) El memorandum Nº153 del 10 de octubre de 2002 del Secretario Ejecutivo del Consejo Regional del Gobierno Regional de la Araucanía, dirigido al Sr. Intendente y Ejecutivo del Gobierno Regional por el que adjunta certificado de la misma fecha que acredita el acuerdo del Consejo Regional que aprobó la modificación del Plan Regulador Comunal de Villarrica indicada.
+7) La resolución exenta Nº 19, de 6 de febrero de 2002, de la Comisión Nacional del Medio Ambiente que califica favorablemente la modificación del Plan Regulador Comunal de Villarrica indicado, y certifica que no requiere de la presentación de un estudio de impacto ambiental.
+8) Los artículos 20, letra f), 36 letra c) y 24 letra o) de la Ley Orgánica Constitucional de Gobierno y Administración Regional Nº19.175.
+9) Lo dispuesto en el artículo 45 del D.F.L. Nº458 (V. y U.), de 1976, Ley General de Urbanismo y Construcciones y artículo 2.1.11 de la Ordenanza General de la citada ley contenida en el D.S. Nº47 de 1992 del Ministerio de Vivienda y Urbanismo y en la Ley Orgánica Constitucional de Municipalidades Nº18.695.
+10) La resolución Nº 520, de 1996, de la Contraloría General de la República,
+R e s u e l v o:
