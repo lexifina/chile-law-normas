@@ -1,0 +1,1 @@
+Quinto: La expresión numérica de la aplicación de las escalas de que tratan los artículos 2.o y 3.o, se fijará aproximando para los empleados el sueldo base mensual a la decena de escudos más próxima y para los obreros, el salario diario base al décimo de escudo más próximo.
