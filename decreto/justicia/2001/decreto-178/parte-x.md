@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Ministerio Evangelístico Iglesia Siglo de Oro'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de diciembre de 1999 y 9 de noviembre de 2000, otorgadas en la notaría pública de Santiago, de don Jaime Morandé Orrego.
