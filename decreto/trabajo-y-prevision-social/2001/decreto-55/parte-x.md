@@ -1,0 +1,4 @@
+Modifícase el Reglamento del Servicio de Bienestar del Personal de la Universidad Tecnológica Metropolitana, aprobado por DS Nº 137 de 21 de septiembre de 1995 del Ministerio del Trabajo y Previsión Social, publicado en el Diario Oficial de 9 de marzo de 1996, en la forma que a continuación se indica:
+Reemplázase el inciso 2º del artículo 3º que señala:
+"Asimismo, el Servicio podrá, en la medida que sus recursos lo permitan, contratar a través de la Universidad, un seguro de salud para el afiliado y sus cargas familiares,", por el siguiente:
+"Asimismo, el Servicio podrá contratar con cargo a sus propios recursos, de acuerdo con sus disponibilidades presupuestarias, seguros de vida para sus afiliados, como también seguros de salud para solventar los gastos de salud de sus afiliados y/o cargas familiares no cubiertos por los sistemas de salud previsional, sin perjuicio de que los propios beneficiarios puedan concurrir a sufragar dichos seguros."
