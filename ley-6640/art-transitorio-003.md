@@ -1,0 +1,1 @@
+Artículo 3.o La rebaja de interés y demás beneficios concedidos por la presente ley, se harán extensivos a las personas naturales o jurídicas que hubieren obtenido préstamos de la Corporación de Reconstrucción y Auxilio con posterioridad a la Ley N.o 6,334, de 18 de Abril de 1939.
