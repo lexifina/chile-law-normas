@@ -1,0 +1,1 @@
+Artículo segundo: Deróguese el decreto supremo Nº 286 de 1984 del Ministerio de Salud, que "Aprueba Reglamento Sobre Niveles Máximos Permisibles de Ruidos Molestos Generados por Fuentes Fijas", a contar de la entrada en vigencia de la norma de emisión establecida en el artículo precedente.
