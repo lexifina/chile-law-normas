@@ -1,0 +1,1 @@
+"Artículo único.- Créase la Comuna de San Pedro de la Paz, sede San Pedro de la Paz, en la Provincia de Concepción, Región del Bío Bío. Comprende la parte de la comuna de Concepción ubicada al sur y al poniente del río Bío Bío.
