@@ -1,0 +1,1 @@
+Artículo único: Modifícase la resolución exenta Nº 824/2005 que designa representantes ante el Consejo Directivo del Comité Innova Chile en el sentido de reemplazar en la letra d) el nombre de "Jenny Blamey Alegría" por "Patricio Velasco Sanhueza".
