@@ -1,0 +1,2 @@
+Agrégase al artículo 38º del Reglamento de Explotación de Servicios de Gas, aprobado por decreto de Interior Nº 3.707, del 18 de Agosto de 1955, el siguiente inciso:
+Las Empresas distribuidoras de gas licuado deberán obtener el visto bueno de la Dirección de Servicios Eléctricos y de Gas para la contratación de los empleados y obreros que deban trabajar en las Plantas de Almacenamiento de Gas Licuado y llenado de cilindros.
