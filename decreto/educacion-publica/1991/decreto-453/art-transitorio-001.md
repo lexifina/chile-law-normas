@@ -1,0 +1,1 @@
+Artículo transitorio La primera calificación que se practicará de acuerdo al procedimiento establecido en el Párrafo VII del Título III de este Reglamento abarcará el período comprendido entre el 1° de marzo de 1993 y el 28 de febrero de 1994.
