@@ -1,0 +1,9 @@
+MODIFICA DECRETO Nº 1.104 EXENTO, DE 2002
+Núm. 464 exento.- Santiago, 26 de junio de 2003.-
+Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en Informe Técnico (R. Pesq.) Nº 23/2003; por el Consejo Zonal de Pesca de la X y XI regiones mediante oficio ord./Z4/Nº 226 de fecha 17 de junio de 2003 y por el Consejo Zonal de Pesca de la XII Región y Antártica Chilena mediante oficio ord./Z5/03/Nº 27 de fecha 13 de junio de 2003; por el Consejo Nacional de Pesca mediante carta (CNP) Nº 40 de fecha 18 de junio de 2003; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822 y Nº 19.849; el decreto exento Nº 1.104 de 2002, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+Que mediante decreto exento Nº 1.104 de 2002, del Ministerio de Economía, Fomento y Reconstrucción, se fijó la cuota global anual de captura de la unidad de pesquería de Merluza de tres aletas (Micromesistius australis) comprendida desde el paralelo 41º28,6' L.S. al Sur, correspondiente al año 2003.
+Que el artículo 26 de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para modificar las cuotas globales anuales de captura.
+Que el informe técnico de la Subsecretaría de Pesca ha recomendado aumentar la cuota global anual de captura de señalada unidad de pesquería.
+Que se ha consultado previamente esta medida de administración a los Consejos Zonales de Pesca correspondientes y se ha obtenido la aprobación del Consejo Nacional de Pesca.
+D e c r e t o:
