@@ -1,0 +1,4 @@
+COMPLEMENTA DECRETO Nº 511, DE 1999
+Núm. 798.- Santiago, 14 de octubre de 1999.- Vistos estos antecedentes; lo señalado por la Jefa de Gabinete del señor Ministro de Bienes Nacionales y, por el Jefe de Gabinete (S) de la señora Subsecretaria de Bienes Nacionales, en documentos conductores Nºs. 12.266, de fecha 7 de octubre y 13.404, de fecha 11 de noviembre; y, por la División de Bienes Nacionales, en oficio Nº 655, de fecha 5 de noviembre, todos de 1999;
+Teniendo presente: lo dispuesto en el DL Nº 3.274, de 1980, Ley Orgánica del Ministerio de Bienes Nacionales; las leyes Nºs. 16.436, 16.840 y 19.606; el artículo 43° de la ley Nº 18.575 (Ley Orgánica Constitucional de Bases Generales de la Administración del Estado); y, la facultad que me confiere el artículo 32° Nº 8, de la Constitución Política de la República de Chile,
+D e c r e t o:
