@@ -1,0 +1,1 @@
+Por Resolución Exenta N° 542 de fecha 02 de Junio de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región se autoriza al señor Luis Díaz Vilches para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
