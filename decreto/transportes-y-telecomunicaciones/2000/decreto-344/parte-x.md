@@ -1,0 +1,1 @@
+1. Certíficase, por renuncia de su titular, la extinción de la concesión de Servicio Público Buscapersonas Digital 900, otorgada mediante decreto supremo Nº 437, de 1997, del Ministerio de Transportes y Telecomunicaciones, a la empresa Gallyas S.A., RUT Nº 88.179.500-0, con domicilio en Avenida Salvador Nº 1318, comuna de Providencia, Región Metropolitana.
