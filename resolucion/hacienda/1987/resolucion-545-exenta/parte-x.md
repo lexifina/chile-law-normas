@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Edmundo Arturo Ramírez Alvarez, RUT. 3.112.592-8, grado 10° EU. Nivel II del Escalafón de Jefaturas A, para que se desempeñe en el cargo de Abogado Provincial en todas las provincias que comprende la jurisdicción de la XI Región.
