@@ -31,5 +31,9 @@ k) Elija un Auto Seguro, volumen I, II y III
 l) Política Nacional de Seguridad de Tránsito UF 0,10
 m) Manual de Señalización de Tránsito
 Capítulo 2 UF 0,65
-2.- Para el cálculo en pesos de los valores expresados en UF se utilizará el valor registrado por ésta el primer día del mes en que se efectúe la venta.
+n) Manual de Señalización de Tránsito
+Capítulo 3 UF 0,65
+2.- Para el cálculo en pesos de los valores
+expresados en UF se utilizará el valor registrado
+por ésta el primer día del mes en que se efectúe la venta.
 3.- Deróganse las resoluciones exentas Nº 1.213 de 1992, Nº 501 de 1994, Nº 1.065 de 1994, Nº 294 de 1995 y Nº 910 de 1997.
