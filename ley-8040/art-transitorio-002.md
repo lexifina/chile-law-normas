@@ -1,0 +1,1 @@
+Artículo 2.o El reajuste de que trata el artículo 6.o se operará, en el caso de que el empleo respectivo hubiere sido suprimido, sobre la base del sueldo asignado a otro empleo de la misma renta y categoría del suprimido que subsista en el escalafón".
