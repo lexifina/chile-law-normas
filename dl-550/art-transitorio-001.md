@@ -1,0 +1,1 @@
+ARTICULO 1º TRANSITORIO Declárase que la imposición al Fondo de Desahucio establecida en los artículos 7º y 8º del presente decreto ley, no podrá aplicarse al personal cuya resolución o decreto de desahucio haya sido dictado con anterioridad a la fecha de vigencia de este decreto ley.
