@@ -1,0 +1,1 @@
+Por resolución exenta N° 958, de fecha 01 de Agosto de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región, se autoriza a Manuel Ortega Ahumada, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
