@@ -1,0 +1,2 @@
+1.- Desígnase a la abogada doña María Antonieta Varela Corvalán, RUT 10.544.329-3, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 1 de junio de 2003, con competencia en todas las comunas de las provincias de Concepción y Arauco, con asiento en la Tesorería Regional de Concepción.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la VIII Región.
