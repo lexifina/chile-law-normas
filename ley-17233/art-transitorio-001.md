@@ -1,0 +1,1 @@
+Artículo transitorio.- A fin de dar cumplimiento a las disposiciones de la presente ley, facúltase a la Municipalidad de Santiago para modificar su presupuesto y el de la Dirección de Pavimentación de Santiago, con el objeto de considerar los mayores gastos que le impone esta ley.
