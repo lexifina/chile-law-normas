@@ -1,0 +1,2 @@
+1.- Exceptúase al vehículo Renault 4S, año 1985, N° motor 52044929. N° chassis 54278, Rol Dae. N° 19.636, inscrito en el Registro de Vehículos Motorizados bajo el N° CA.5257-2 de propiedad de la Dirección del Trabajo, y de uso exclusivo del Subdirector de este Servicio, de la obligación contenida en el artículo 3° del DL N° 799 de 1974, sobre uso de disco distintivo.
+2.- Autorízase al vehículo antes individualizado, la circulación en días sábados en la tarde, Domingos y festivos a que se refiere el artículo lo del DL N° 799, de 1974.
