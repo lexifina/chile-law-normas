@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República de Chile, y transcríbase a las direcciones, departamentos y oficinas municipales, quedando una copia de ésta en Secretaría Municipal a disposición del público; hecho archívese.- Julio Calderón Cortés, Alcalde.- Eduardo A. Muñoz Miranda, Secretario Municipal.
