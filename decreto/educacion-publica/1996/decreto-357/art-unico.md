@@ -1,0 +1,1 @@
+Artículo único: Modifícase la letra c) del artículo único del decreto supremo de Educación N° 8.377 de 1980, que declaró Monumento Nacional dos chimeneas de la ex-fundición de cobre de Labrar, en el sentido de ampliar dicha declaración a la tercera chimenea, a los respectivos campos de escoria y a las ruinas del caserío, según plano que se incorpora al presente decreto.
