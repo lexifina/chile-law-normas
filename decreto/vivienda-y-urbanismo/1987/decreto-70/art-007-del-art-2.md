@@ -1,0 +1,2 @@
+ARTICULO 7. Los proyectos de obras nuevas, reconstrucciones, reparaciones, alteraciones y ampliaciones que se emplacen en predios existentes que no cumplan con las superficies y frentes prediales mínimos establecidos en esta Ordenanza, se aprobarán dándose cumplimiento, en todo caso, a las demás normas que se establecen en ella.
+Esta disposición no es aplicable en los casos que expresamente señala esta Ordenanza.
