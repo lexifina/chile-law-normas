@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar del 1 de abril del presente año, como Secretario Ejecutivo del Consejo Nacional para el Control de Estupefacientes a doña María Teresa Chadwick Piñera, RUT 5.197.775-0, actual Jefe de Departamento, Gr. 4 EUR, del Servicio de Secretaría y Administración General del Ministerio del Interior.
