@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio Constitutivo del Fondo para el Desarrollo de los Pueblos Indígenas de América Latina y El Caribe, suscrito en Madrid, España, el 24 de julio de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
