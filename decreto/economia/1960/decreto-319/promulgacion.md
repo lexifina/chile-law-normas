@@ -1,0 +1,1 @@
+Tómese razón, comuníquese y publíquese.- J. ALESSANDRI R.- Roberto Vergara Herrera, Ministro de Economía y Hacienda.- Soteró del Río Gundián, Ministro del Interior.- Francisco Cereceda Cisternas, Ministro de Educación.- Julio Philippi Izquierdo, Ministro de Justicia.- Carlos Vial Infante, Ministro de Defensa.- Jorge Saelzer Balde, Ministro de Agricultura.
