@@ -1,0 +1,1 @@
+3. IMPRIMASE la cantidad de ejemplares necesarios para el Servicio Oficial de la Armada, en tapas y hojas intercambiables y distribúyase conforme a las instrucciones que imparta el Estado Mayor General de la Armada.
