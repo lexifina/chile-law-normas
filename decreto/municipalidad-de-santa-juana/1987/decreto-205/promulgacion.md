@@ -1,0 +1,1 @@
+Anótese, publíquese en extracto y por una vez en el Diario Oficial, comuníquese mediante transcripción a Intendencia VIII Región del Biobío, Gobernación Provincial de Concepción, Oficina Regional Contraloría Región del Biobío, Juzgado de Policía Local, Departamentos Municipales y archívese.- Hernán Mosso Cruz, Alcalde.- Víctor Reyes González, Secretario Municipal.
