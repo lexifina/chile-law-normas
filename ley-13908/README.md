@@ -1,6 +1,6 @@
 # Ley 13.908: CREA LA CORPORACION DE MAGALLANES Y DISPONE QUE LAS TIERRAS FISCALES Y LAS DE LA CAJA DE COLONIZACION AGRICOLA UBICADAS EN LA PROVINCIA DE MAGALLANES, CON EXCLUSION DE LAS QUE INDICA, PODRAN SER TRANSFERIDAS EN PROPIEDAD POR EL PRESIDENTE DE LA REPUBLICA O POR LA CAJA, EN SU CASO, EN LA FORMA Y CONDICIONES QUE SEÑALA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27550&idVersion=1975-05-08>
-- Date: 1975-05-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de mayo de 1975 (1975-05-08))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27550&idVersion=1975-05-09>
+- Date: 1975-05-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de mayo de 1975 (1975-05-09))
 - Text layer: html
-- Units: 64
+- Units: 82
