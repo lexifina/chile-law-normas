@@ -1,0 +1,1 @@
+Artículo único. Reconócense y abónanse por gracia y para todos los efectos legales los ocho años que sirvió en el Hospital San Juan de Dios de Santiago, don José María Pérez Cáceres, entre los años 1898 e 1907.
