@@ -1,1 +1,0 @@
-Por resolución Nº1.092, de 31 de julio de 1998, de esta Subsecretaría, modifícase la resolución Nº894 de 1998, de esta Subsecretaría, que autorizó a PESQUERA CAZADOR S.A., para sustituir buques en construcción, en el sentido de indicar que el nombre de la nave sustituta es "El Cazador" y no "Cazador" como se señala en la resolución precedentemente citada.
