@@ -1,0 +1,4 @@
+1.- Suspéndese desde el 1º de enero del año 2000 hasta el 31 de diciembre del año 2004, ambas fechas inclusive, la inscripción en el Registro Artesanal de la I a la XI Regiones, en todas sus categorías, en la sección pesquería del recurso Pez Espada Xiphias gladius.
+2.- Suspéndese, por el mismo período previsto en el numeral precedente, el ingreso de nuevas solicitudes y el otorgamiento de autorizaciones para naves industriales, en relación a dicha pesquería.
+Asimismo, suspéndese por igual lapso de tiempo las inscripciones en el Registro Artesanal de la I a la XI Regiones de todas las especies respecto de las cuales, con palangre o red de enmalle, el Pez Espada constituya fauna acompañante.
+3.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
