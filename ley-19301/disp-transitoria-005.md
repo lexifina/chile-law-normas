@@ -1,0 +1,1 @@
+Artículo quinto.- El Presidente de la República dispondrá del plazo de un año para dictar las modificaciones del Reglamento de la Ley de Fondos Mutuos y del Reglamento de la Ley de Fondos de Inversión.

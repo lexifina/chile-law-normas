@@ -1,0 +1,1 @@
+Artículo séptimo.- Las modificaciones que por esta ley se introducen a la letra l) del artículo 45 del decreto ley N° 3.500, de 1980, comenzará a regir dentro del plazo de un año contado desde la fecha de su publicación.
