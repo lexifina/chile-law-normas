@@ -1,0 +1,1 @@
+Artículo único.- Requiérese a la Junta Directiva del Instituto Profesional de Santiago para que, en el plazo de 30 días contado desde la publicación de este decreto en el Diario Oficial, presente una terna de postulantes al cargo de Rector de la mencionada institución de educación superior.
