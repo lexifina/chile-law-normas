@@ -1,0 +1,7 @@
+CONCEDE USO GRATUITO DE INMUEBLE FISCAL A CLUB DEPORTIVO "CASABLANCA", DE VALDIVIA
+Núm. 21 exenta.- Valdivia, 3 de agosto de 2001.- Vistos: Estos antecedentes; la solicitud presentada por el Club Deportivo "Casablanca" en expediente Nº 200110050029 y consultada la opinión del Sr. Intendente Regional de Puerto Montt en su calidad de Presidente del Consejo Regional, mediante Ord. Nº 0285 de 6 de marzo del 2001 y que de acuerdo a lo establecido en la ley Nº 19.606 no presentó observaciones.
+Considerando:
+Que, la institución recurrente es una entidad que no persigue fines de lucro y que tiene por objeto promover la integración, participación y el desarrollo de los niños, jóvenes adultos y adultos mayores de la unidad vecinal. Formar íntegramente a sus miembros en los aspectos físico, intelectual, cultural y social. Promover el sentido de comunidad y solidaridad entre sus miembros, a través de la convivencia y de la realización de acciones comunes.
+Que, en su presentación ha manifestado que requiere el inmueble objeto de la presente resolución, para utilizar la sede emplazada en el terreno, la cancha de fútbol y demás instalaciones para la práctica de deportes, gimnasia, y para actividades sociales recreativas y de capacitación.
+Teniendo presente: Las normas contenidas en el D.L. Nº 1.939, de 1977, y sus modificaciones; la resolución Nº 520, de 1996, de la Contraloría General de la República; y, la facultad que se me confiere mediante D.S. Nº 511, de 20 de agosto de 1999, publicado en el Diario Oficial el 5 de octubre de 1999.
+R e s u e l v o:
