@@ -1,2 +1,0 @@
-Por Resolución No. 1.809, de 23 de Noviembre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica el numeral 1° de la Resolución No. 1.343, de 1989, de esta Subsecretaría, que autorizó a don Francisco Huenchuñir Díaz, RUT No.
-7.280.480-5, domiciliado en Puerto Montt, calle San Antonio No. 142, para iniciar actividades pesqueras de cultivo, en el sentido de indicar que el nombre correcto del solicitante es "Francisco Huenchuñir Díaz" no Francisco Huenchunir Díaz.
