@@ -1,0 +1,2 @@
+Dado en la Sala de mi despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, a los veintisiete días del mes de abril de mil novecientos ochenta y ocho.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Ricardo García Rodríguez, Ministro de Relaciones Exteriores.
+Lo que transcribo a Us. para su conocimiento.- Luis Winter Igualt, Embajador, Director General Administrativo.
