@@ -1,0 +1,1 @@
+1. Rectifícase, en el artículo 1º del Decreto Supremo del Ministerio de Transportes y Telecomunicaciones No.194, de 1991, los dígitos correspondientes al Rol Unico Tributario No.96.507.600-K por el siguiente: 96.584.930-0.
