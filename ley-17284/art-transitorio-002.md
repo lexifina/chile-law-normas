@@ -1,0 +1,1 @@
+Artículo 2°- Dentro del plazo de 180 días contado desde la publicación de esta reforma constitucional, una ley especial reglamentará la inscripción de los analfabetos en los registros electorales y la forma en que emitirán su sufragio.
