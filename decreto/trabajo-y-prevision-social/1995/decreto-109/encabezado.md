@@ -1,0 +1,3 @@
+MODIFICA REGLAMENTO DE INVERSION DE LOS FONDOS DE PENSIONES EN EL EXTRANJERO, APROBADO POR D.S. N° 141, DE 1994
+Núm. 109.- Santiago, 31 de Julio de 1995.- Vistos: lo dispuesto en la letra l) del artículo 45 del Decreto Ley N° 3.500, de 1980, incorporado por la Ley N° 18.964, de 1990, y en los artículos 45, 46, 47, 99 y 104 del Decreto Ley citado, modificado por la misma ley; lo dispuesto en el artículo 18 transitorio del D.L. N° 3.500, de 1980, incorporado por la Ley N° 18.964; lo dispuesto en el art. 2° de la Ley N° 18.964; lo dispuesto en la Ley N° 19.301, y la facultad que me confiere el N° 8 del art. 32° de la Constitución Política de la República de Chile,
+D e c r e t o:
