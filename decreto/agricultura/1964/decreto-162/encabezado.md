@@ -1,0 +1,9 @@
+DECLARA RESERVA FORESTAL LOS PREDIOS FISCALES QUE INDICA
+Santiago, 7 de Abril de 1964.- Hoy se decretó lo que sigue:
+Núm. 162.- Vistos: Lo manifestado por la Dirección de Agricultura y Pesca, en su oficio N° 658, de 19 de Marzo último; lo dispuesto en los artículos 10° y l1°, del decreto supremo N°4.363 de 30 de Junio de 1931, expedido por el Ministerio de Tierras y Colonización, que contiene el texto definitivo y refundido de la Ley de Bosques; los D.F.L. N°s. 294, de 5 de Abril de 1960 y 301, de 6 de Abril de 1960, orgánico del Ministerio de Agricultura y de la Dirección de Agricultura y Pesca, respectivamente; los demás antecedente y
+Considerando:
+Que, conforme al artículo 10°, de la Ley de Bosques, pueden establecerse Reservas Forestales en predios fiscales, con el objeto de garantizar la vida de determinadas especies arbóreas y conservar la belleza del paisaje;
+Que, a lo largo de nuestro territorio, existen terrenos fiscales que reúnen las características para ser declarados Reservas Forestales, por las razones ya señaladas;
+Que, entre dichos predios se encuentran seis pequeñas islas situadas a la entrada del Estuario de Aysen, de una extensión aproximada de 221 hectáreas y la parte Sur de la isla Ester, ubicada esta última entre los Canales Ferronave y Davis, también en la provincia de Aysen, de una extensión aproximada de 2.651 hectáreas, terrenos que de acuerdo con los informes técnicos acompañados, se encuentran cubiertos en su casi totalidad, de bosques de especies forestales autóctonas que es imprescindible proteger y defender, en especial de las ocupaciones ilegales, y
+Que, por otra parte, dichos terrenos representan un innegable valor turístico, en especial las islas situadas en la entrada del Estuario de Aysen, las que constituyen un hermoso panorama para las personas que llegan a la provincia por vía marítima,
+Decreto:
