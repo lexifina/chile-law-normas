@@ -1,0 +1,2 @@
+Artículo 28°- Cuando el favorecido con la compra de vivienda sea un pensionado, los dividendos y los cobros adicionales de seguros de incendio y desgravamen y de contribuciones de bienes raíces se descontarán mensualmente del monto de su pensión.
+En caso de que la pensión no fuere suficiente para cubrir el dividendo hipotecario y los cobros adicionales, el adquirente deberá pagar directamente la diferencia dentro de los 30 días siguientes a aquel en que se hizo el descuento.

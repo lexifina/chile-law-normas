@@ -1,0 +1,4 @@
+Artículo 17°- Los adquirentes deberán pagar en el Servicio de Seguro Social los dividendos antes mencionados dentro del curso de cada mes. En caso de mora, pagarán como pena y sin perjuicio de otros derechos de la Institución, un interés del 10% anual sobre el monto de los dividendos adeudados.
+El atraso en el pago de tres dividendos consecutivos dará derecho a la Institución para perseguir el cobro ejecutivo de la totalidad de la deuda, si así lo estimare el Servicio, o para pedir la resolución ipso facto del contrato de compraventa y la inmediata restitución del inmueble.
+El Director General estará facultado en casos calificados para conceder facilidades de pago a los imponentes que se encuentren atrasados en el pago de sus dividendos, siempre que éstos no sean superiores a 12 dividendos mensuales.
+Si dicho atraso es mayor que el indicado en el inciso anterior será necesaria, además, la ratificación del H. Consejo del Servicio.
