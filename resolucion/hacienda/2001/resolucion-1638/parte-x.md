@@ -1,0 +1,1 @@
+Desígnase a doña Francy Maibu Guerrero Jara, RUT 10.066.071-7, Profesional grado 11º EU., a contrata, para que se desempeñe como abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana, a contar del 12 de junio de 2001.
