@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS {ART. 1-4} Artículo 1.o- La primera diferencia de remuneraciones proveniente de la aplicación de la presente ley no ingresará a la Caja de Previsión, quedando, en consecuencia, a beneficio del personal.
