@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE LA NORMA TECNICA DE EMERGENCIA QUE INDICA
+Núm. 2.017.- Santiago, 10 de Noviembre de 1953.- Vistos estos antecedentes; los informes de la Dirección de Planeamiento en oficios N.os 28 y 267, de 19 de Agosto y 3 de Noviembre del año en curso; de la Dirección de Arquitectura, en oficio N.o 5,202, de 11 de Septiembre último; de la Dirección General del Trabajo, en oficio N.o 7,173, de 30 del mismo mes y año; lo dispuesto en los decretos N.os 8,019, de 15 de Septiembre de 1945, del Ministerio de Educación, y 729, de 9 de Mayo de 1949, del Ministerio de Obras Públicas,
+Decreto:
