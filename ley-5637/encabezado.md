@@ -1,0 +1,3 @@
+DECLARA QUE EL JUZGADO DE LETRAS DE MENOR CUANTIA CREADO POR LEY 5,272, TENDRA JURISDICCION EXCLUSIVA SOBRE LA COMUNA DE PUERTO VARAS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
