@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del estatuto del Club Deportivo "Unión Rivera", Unidad Vecinal No. 3, (ex-49), Comuna de Pudahuel, aprobados por Decreto Supremo de Interior No. 961 de 1983, y publicados en el Diario Oficial No. 31.772 de 1984, Expediente 4440/83, Región Metropolitana.
