@@ -1,0 +1,1 @@
+1º.- Compleméntanse las resoluciones exentas Nº1.574 y Nº 1.575, ambas de este Ministerio, de 1999, en el sentido de agregar a ellas, donde corresponda, la referencia a la comuna de Santa Bárbara de la VIII Región del Bío Bío, agregada al D.S. Nº 811, de Interior, de 1999, por el D.S. Nº 2.719, también de Interior, de 1999.
