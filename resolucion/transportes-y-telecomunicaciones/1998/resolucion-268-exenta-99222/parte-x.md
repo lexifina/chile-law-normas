@@ -37,4 +37,7 @@ Pablo Neruda Libertad hasta M. Mujica
 M. Mujica Pablo Neruda hasta Avda. A. Pinto
 Camino al Cementerio En toda su extensión.
 Victoria Delicias Norte- A. Pinto
+Buin Dos Sur - Delicias Sur
+O'Higgins Dos Sur - Delicias Sur
+Urrutia Cuatro Sur - Delicias Sur
 2º Déjanse sin efecto las resoluciones exentas Nº144 de 13 de septiembre de 1995, y Nº11 de 7 de marzo de 1990, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VII Región.
