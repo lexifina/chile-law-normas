@@ -1,0 +1,4 @@
+DISPONE ENTRADA EN VIGENCIA DEL REAVALUO DE LOS BIENES RAICES NO AGRICOLAS
+Núm. 103.- Tortel, 31 de Julio de 1996.- Vistos: Las atribuciones que me confiere la Ley N° 18.695 de 1988; El acta de la Sesión de Constitución del H. Concejo Municipal de la comuna de Tortel de fecha 26 de Septiembre de 1992; la Ley N° 19.380 de fecha 31 de marzo de 1995, que establece modalidades de aplicación de los reavalúos de bienes raíces no agrícolas y modificatoria de las Leyes N°s. 19.000; 19.034 y 19.339; el Acuerdo adoptado por el H. Concejo Municipal, en sesión extraordinaria citada para el efecto al día 31 de Julio de 1996; y
+Considerando: Que el adelanto de la fecha de entrada en vigencia del reavalúo de los bienes raíces no agrícolas en la comuna de Tortel, implicará mayores beneficios económicos al Municipio y contribuirá a disminuir las distorsiones existentes en el avalúo de los bienes, dicto el siguiente:
+D e c r e t o:
