@@ -1,0 +1,3 @@
+ARTICULO 7.- Rasantes y distanciamientos: En lo que respecta a rasantes y distanciamientos se estará en lo establecido en el Art. 479 de la Ordenanza General de Construcciones y Urbanización.
+Las Industrias deberán mantenerse siempre una distancia igual o mayor de 3,00 mts., respecto de los muros medianeros tanto laterales como posteriores.
+No obstante lo anterior en los deslindes de predios pertenecientes a la zona S.M. 6, y que constituyan, a su vez, límites de ésta con otra zona, las fachadas de las construcciones que enfrentan dichos deslindes, estarán afectadas por rasantes de 45° para las fachadas con vanos y de 60° para las fachadas sin vanos.

@@ -1,0 +1,1 @@
+ARTICULO 8.-Adosamientos: En materia de adosamientos, se estará a las normas establecidas en el Art. 478 de la Ordenanza General de Construcciones y Urbanización. La distancia mínima de éstos, respecto de la línea de edificación, será de 1,00 mt.

@@ -1,0 +1,1 @@
+ARTICULO 20.- En los casos en que un proyecto consulte distintos usos de suelo cuyas condiciones de subdivisión predial y de edificación sean diferentes, cada uno de los usos de suelo deberán cumplir con las normas específicas de subdivisión predial y edificación establecidas por esta Ordenanza.
