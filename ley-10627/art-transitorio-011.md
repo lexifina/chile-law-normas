@@ -1,0 +1,1 @@
+Artículo 11.° Las imposiciones a que se refieren los artículos transitorios de esta ley se integrarán por los interesados mediante documentos de crédito concedidos por la Caja Nacional de Empleados Públicos y Periodistas amortizables en 60 mensualidades y al interés del 6% anual.
