@@ -1,2 +1,0 @@
-Tómese razón, comuníquese y publíquese.- E. FREI M .- Andrés Zaldívar L.
-Lo que transcribo a Ud. para su conocimiento.- Dios guarde a Ud.- Odette Teuber Cárcamo.
