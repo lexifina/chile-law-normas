@@ -1,1 +1,0 @@
-Artículo 25°.- El uso de las instalaciones de los puertos de Emporchi y el requerimiento de servicios por parte de los usuarios, constituirá aceptación previa de las tarifas, reglamentos y demás disposiciones administrativas u operativas emanadas de la autoridad competente, las que deberán difundirse oportunamente.
