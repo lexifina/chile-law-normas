@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese e insértese en la Recopilación Oficial de Reglamentos de la Contraloría General de la República.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- María Soledad Alvear Valenzuela, Ministro de Justicia.- Carlos Figueroa Serrano, Ministro del Interior.- Carlos Figueroa Serrano, Ministro del Interior.- Carlos Massad Abud, Ministro de Salud.- Emiliano Ortega Riquelme, Ministro de Agricultura.
+Lo que transcribo para su conocimiento.- Le saluda atentamente, Eduardo Jara Miranda, Subsecretario de Justicia.
