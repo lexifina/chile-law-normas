@@ -1,0 +1,2 @@
+1° Póngase término a contar del 01 de mayo de 1990, a la designación del Sr. Pedro Romero Julio, como Representante Permanente del Gobierno de Chile ante el Scientific Committee on Antarctic Research.
+2° Nómbrase al Director del Instituto Antártico Chileno, Embajador Sr. Fernando Zegers Santa Cruz, como Representante Permanente del Gobierno de Chile ante el Scientific Committe on Antarctic Research, en calidad de Ad Honorem, a contar del 01 de mayo de 1990.
