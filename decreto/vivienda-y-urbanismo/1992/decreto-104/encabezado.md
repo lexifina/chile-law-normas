@@ -1,0 +1,3 @@
+MODIFICA PLAN INTERCOMUNAL DE SANTIAGO EN COMUNA DE MAIPU, CERRILLOS Y PARTE DE ESTACION CENTRAL
+Santiago, 9 de Octubre de 1992.- Hoy se decretó lo que sigue:
+Núm. 104.- Visto: Lo dispuesto en los artículos 2° y 9° de la ley N° 16.391 y 12 letra i) del D.L. N° 1.305, de 1976, los artículos 36 y 37 del D.F.L. N° 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones, el artículo 2.1.4. del D.S. N° 47, (V. y U.), de 1992, que fija nuevo texto de la Ordenanza General de la Ley General de Urbanismo y Construcciones; el ordinario N° 637, de 15 de Septiembre de 1992, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los antecedentes que se acompañan, Decreto:
