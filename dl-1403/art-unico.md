@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el inciso segundo del artículo 136 del DFL. RRA. N° 11, de 1963, en el sentido que se agrega la frase "y de las Sociedades de Cooperación Agrícola", entre las palabras "agraria" y "frente".
