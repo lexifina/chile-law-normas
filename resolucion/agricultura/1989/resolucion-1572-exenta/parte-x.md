@@ -1,0 +1,2 @@
+Incorpórase a la nómina de aditivos establecidos por resolución No. 1.764, de 10 de Agosto de 1981, los productos denominados Probióticos.
+En la elaboración y comercio de los productos referidos deberá cumplirse las exigencias establecidas en el decreto No. 307, de 1979 y en el decreto No. 302 de 1980, ambos del Ministerio de Agricultura y en la resolución Ex. No. 1.764 de 1981, del Servicio Agrícola y Ganadero.
