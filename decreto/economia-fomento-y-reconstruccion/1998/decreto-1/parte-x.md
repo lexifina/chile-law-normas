@@ -1,0 +1,2 @@
+Desígnanse como miembros del Consejo de la Corporación de Fomento de la Producción a don Pedro Calvo Martínez, RUT Nº 4.095.725-1, en quien concurre el requisito de disponer de destacada trayectoria en el ámbito financiero y a don Mariano Alfonso Pola Matte, RUT Nº 6.055.262-2, en quien concurre el requisito de disponer de destacada trayectoria en el ámbito tecnológico nacional, además de reconocida experiencia en actividades productivas empresariales.
+Los nombrados asumirán inmediatamente sus cargos sin esperar la total tramitación de este decreto.
