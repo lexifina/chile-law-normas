@@ -1,0 +1,2 @@
+DESIGNA SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA XI REGION EN CALIDAD DE SUPLENTE, AL DR. JORGE MONTECINOS SOTO
+Núm. 538.- Santiago, 31 de Diciembre de 1992.- Visto: Los antecedentes adjuntos, lo dispuesto en los Arts. 4° inciso tercero, 13°, 14° y 81 letra e) y 82° inciso cuarto de la Ley N° 18.834; 7° letra a) de la Ley N° 18.972; DFL. N° 34 de 1990 del Ministerio de Salud y teniendo presente las facultades que me confieren los Arts. 4° letra f) y 6° del Decreto N° 2763 de 1979, dicto la siguiente Resolución:
