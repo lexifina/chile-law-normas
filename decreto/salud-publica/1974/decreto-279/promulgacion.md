@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Jefe Supremo de la Nación.- Francisco Herrera Latoja, General de Brigada Aérea (T), Ministro de Salud.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Angel Guzmán Véliz, Comandante de Escuadrilla (S), Subsecretario de Salud Pública.
