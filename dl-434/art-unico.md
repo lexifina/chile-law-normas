@@ -1,0 +1,1 @@
+Artículo único: Aclárase la ley N.o 17.963, en el sentido de que el verdadero nombre del beneficiario de la pensión de gracia a que se refiere, es José Rubén Palma Miranda y el del causante del beneficio, es Héctor Gabriel Palma Monje.
