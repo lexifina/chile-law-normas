@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Juventud Parroquial Chilena", la cual podrá indistintamente usar la sigla "JUPACH", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas de fecha 28 de septiembre de 1995 y 30 de septiembre de 1996, otorgadas ante el Notario Público de Concepción, don Mario Patricio Aburto Contardo.
