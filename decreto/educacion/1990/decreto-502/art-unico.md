@@ -1,0 +1,1 @@
+Artículo único.- Acéptanse, a contar de la fecha del presente decreto, las renuncias voluntarias presentadas por los señores Alejandro Marty Calvo, Armin Lauterbach Rotach y Salvador Harambour Giner, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Magallanes.
