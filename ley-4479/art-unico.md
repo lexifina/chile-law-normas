@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados al país por don James William Hart, concédese, por gracia, a su viuda, doña Sara Fawcus, derecho a disfrutar de la pensión de montepío militar que corresponde al empleo de piloto segundo de la Armada Nacional.
