@@ -1,0 +1,1 @@
+Artículo Unico: Decláranse Monumento Histórico las construcciones y parque de la antigua Bodega de Vinos de la ex Viña San Carlos, de Puente Alto, provincia Cordillera, Región Metropolitana, definido en el plano de subdivisión adjunto como lotes 4B y 1D, asignado con las letras A, B, C, D, E, F, G y H del plano que forma parte del presente decreto.
