@@ -1,0 +1,2 @@
+Y por cuanto el Congreso Nacional ha desechado las observaciones formuladas por S. E. el Presidente de la República e insistido en el proyecto de ley que precede, de acuerdo con lo dispuesto en el artículo 54 de la Constitución Política del Estado, publíquese y llévese a efecto como ley de la República.
+Santiago, a siete de Diciembre de mil novecientos sesenta y uno.- JORGE ALESSANDRI RODRIGUEZ.- Luis Mackenna S.
