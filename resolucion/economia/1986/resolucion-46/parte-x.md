@@ -1,0 +1,2 @@
+1° Autorizase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales de los Trabajadores de la Empresa de Obras Sanitarias de la Quinta Región Limitada.
+2° Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta de la junta general constitutiva, la que fue reducida a escritura pública ante el Notario Público del Departamento de Valparaíso don Juan Carlos Contardo Hogtert, suplente del titular don Manuel Jordán López.
