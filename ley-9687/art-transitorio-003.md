@@ -1,0 +1,1 @@
+Artículo 3.o El encasillamiento que con la aplicación de esta ley debe hacerse del personal en actual servicio en la Contraloría General no se considerará ascenso, cambio de grado o categoría para los efectos del artículo 46 de la ley N.o 8,282.
