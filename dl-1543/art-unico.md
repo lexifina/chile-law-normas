@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo sobre Radioaficionados concertado entre los Gobiernos de Chile y de la República Federativa del Brasil, por Notas Diplomáticas Reversales de fechas 15 de Enero de 1975 y 12 de Febrero del mismo año, intercambiadas en Brasilia.
