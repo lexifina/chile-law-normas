@@ -1,0 +1,6 @@
+SEGUNDO LLAMADO 1998 A POSTULAR A INTERESADOS EN PROGRAMAS DESTINADOS A ATENDER SITUACIONES DE MARGINALIDAD HABITACIONAL EN LOS SISTEMAS DE SUBSIDIOS DE PROGRAMAS PRIVADOS QUE INDICA
+Puerto Montt, 16 de septiembre de 1998.- Con esta fecha se ha dictado lo siguiente:
+Núm. 617 exenta.- Vistos:
+a) El D.S. Nº 62 (V. y U.) de 1984, y sus modificaciones, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas destinadas a atender situaciones de marginalidad habitacional, el D.S. Nº 140 (V. y U.), y sus modificaciones, que reglamenta los Programas de Viviendas Progresivas, la resolución exenta Nº253, de 6 de febrero de 1997, del Sr. Ministro de Vivienda y Urbanismo, publicada en el Diario Oficial de 17.02.97, y sus modificaciones, el D.S. Nº 53 (V. y U.) de 9 de abril de 1998, que nombra al infrascrito Secretario Regional Ministerial de Vivienda y Urbanismo Región de Los Lagos, y el D.S. Nº 397 (V. y U.) de 1976.
+b) La resolución Nº 662, de 14 de agosto de 1998, del Sr. Ministro de Vivienda y Urbanismo, de la cual tomó razón Contraloría General el 31.08.98, que limita participación en proceso de selección que indica a los postulantes de la comuna de Purranque, dicto la siguiente:
+R e s o l u c i ó n:
