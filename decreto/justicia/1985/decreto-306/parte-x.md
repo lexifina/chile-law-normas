@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Unión Cáhuil", con domicilio en la provincia Cardenal Caro, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo el Nº 496, con fecha 24 de Diciembre de 1984 y el Nº 41, con fecha 01 de Febrero de 1985 ante los Notarios Públicos de Santa Cruz, don Pacífico Claudio Morales Avendaño suplente de don René Ernesto Pica Pemjean y ante este último, respectivamente.
+3.- Prohíbese el expendio de bebida alcohólicas en el recinto del citado club.
