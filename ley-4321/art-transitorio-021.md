@@ -1,1 +1,0 @@
-Art. 21. En la impresión oficial del presente Arancel, se incluirá la ley sobre protección al carbón nacional, en lo referente a los derechos de internación, como también las leyes que establecen derechos de exportación a productos nacionales".
