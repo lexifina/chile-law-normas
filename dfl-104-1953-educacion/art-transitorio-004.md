@@ -1,1 +1,0 @@
-Art. 4.o Transfórmase el cargo de Asesor Técnico encargado de la Coordinación del Perfeccionamiento del Profesorado, que figura en el decreto con fuerza de ley N.o 99, de fecha 28 de Mayo del presente año, en Asesor Coordinador de la Oficina Técnica de Investigaciones Educacionales y Servicios Especiales.
