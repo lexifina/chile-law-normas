@@ -1,0 +1,1 @@
+Entre el 29 de enero al 4 de febrero de 1998 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el Título de Vicepresidente de la República el señor Ministro del Interior don Carlos Figueroa Serrano.
