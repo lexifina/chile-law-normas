@@ -1,0 +1,1 @@
+"Artículo único.- Facúltase a la Municipalidad de Calle Larga para destinar el total del producto del o los empréstitos autorizados por la ley N° 11,814, de 4 de Mayo de 1955, a la ejecución de las obras determinadas en la letra a) del artículo 3° de la misma ley".
