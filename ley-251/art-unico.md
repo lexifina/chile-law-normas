@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la corporacion denominada "Cuerpo de Bomberos de San Felipe", el permiso requerido por el artículo 556 del Código Civil, para que pueda conservar por treinta años la propiedad de un bien raiz que ha adquirido, por compra hecha a don Hugo H. Parry, en la plaza de dicha ciudad.
