@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Misión Evangélica Cristo Vive'', con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 7 de julio de 1997 y 6 de marzo de 1998, ambas otorgadas ante el Notario Público de Copiapó, don Luis Alberto Contreras Fuentes.
