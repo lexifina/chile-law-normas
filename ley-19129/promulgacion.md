@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo dispuesto en el Artículo 82°, N° 1°, de la Constitución Política de la República, y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 14 de febrero de 1992.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Iván Valenzuela Rabi, Ministro de Minería Subrogante.- Eduardo Loyola Osorio, Ministro del Trabajo y Previsión Social Subrogante.- Jaime Tohá González, Ministro Presidente Comisión Nacional de Energía.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Iván Valenzuela Rabi, Subsecretario de Minería.
