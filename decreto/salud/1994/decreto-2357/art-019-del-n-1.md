@@ -1,0 +1,3 @@
+Artículo 19: En los casos en que el centro de diálisis autorizado, desee otorgar la prestación de diálisis peritoneal crónica deberá contar con una sala específica de diálisis peritoneal, independiente y especialmente habilitada con áreas separadas, sucia y limpia además de los implementos necesarios, tales como lavamanos, sillas, porta sueros y estantes.
+Las enfermeras que efectúen este procedimiento deberán acreditar su capacitación en un centro autorizado que efectúe este tipo de diálisis, de a lo menos 20 horas de actividad práctica con 5 pacientes en diálisis peritoneal crónica.
+Cada enfermera podrá estar a cargo de la atención de un máximo de 30 pacientes adultos o de 15 pediátricos, en dicho tratamiento.
