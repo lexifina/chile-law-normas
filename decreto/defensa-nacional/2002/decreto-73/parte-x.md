@@ -1,0 +1,1 @@
+Nómbrase, a contar desde esta fecha, Director de la Dirección de Previsión de Carabineros de Chile (Grado 3), de la EUS, al señor General Inspector (R) de Carabineros don Gustavo Adolfo Lagos Robles (RUN Nº 4.181.778-K), quien por razones impostergables del buen servicio, asumirá de inmediato sus funciones.
