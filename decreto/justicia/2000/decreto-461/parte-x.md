@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club Deportivo Agrupación de Pilotos de Motociclismo'' con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 6592, de fecha 8 de junio de 1999, y la escritura pública de fecha 22 de marzo de 2000, ambos otorgados en la Notaría Pública de Santiago, de don René Benavente Cash.
