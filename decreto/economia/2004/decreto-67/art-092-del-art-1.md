@@ -1,0 +1,2 @@
+Artículo 92: La Superintendencia podrá solicitar a la empresa copia de los registros de reclamos, la que deberá ser remitida en la forma y plazo que se solicite.
+La Superintendencia podrá publicar estadísticas comparativas sobre reclamos relacionados con el servicio de gas y servicios afines, utilizando para ello la información de los registros de reclamos y de las revisiones y reclamos presentadas directamente a ella.

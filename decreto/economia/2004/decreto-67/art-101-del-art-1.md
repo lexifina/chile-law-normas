@@ -1,0 +1,7 @@
+Artículo 101: Cada vez que la Superintendencia reciba un reclamo, enviará copia de éste a la empresa para que tome conocimiento de él y se pronuncie de conformidad a los artículos 93, 94, 95 y 96, debiendo en este caso enviar un informe con la respuesta directamente a la Superintendencia.
+La Superintendencia podrá prorrogar el plazo de respuesta por otros 15 días hábiles por una sola vez, y resolverá estos reclamos dentro de un plazo máximo de 30 días hábiles, a contar de la fecha de recepción del informe o del vencimiento del plazo.
+Si dentro del plazo fijado no se recibe el informe solicitado a la empresa, la Superintendencia podrá disponer que se instruya una investigación que le permita formar juicio completo para adoptar la resolución que proceda.
+Respecto de los reclamos o solicitudes de revisión carentes de fundamento plausible, o que se refieran a materias manifiestamente ajenas a la competencia de la Superintendencia, ésta podrá rechazarlos de plano, una vez oídos los afectados, notificando de ello al reclamante.
+En circunstancias especiales o cuando la complejidad del problema lo justifique, la Superintendencia podrá ampliar, hasta por otros 30 días hábiles, el plazo máximo para resolver.
+La Superintendencia notificará su resolución al reclamante y a la empresa y conferirá un plazo para su cumplimiento.
+El reclamo presentado directamente ante la Superintendencia no prorroga el plazo de pago de las cuentas reclamadas, las cuales deberán ser pagadas en su oportunidad a la empresa, en las mismas condiciones que las señaladas en el artículo 96.
