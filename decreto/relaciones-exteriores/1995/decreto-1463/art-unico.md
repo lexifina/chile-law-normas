@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Interpretativo del artículo 44 del Tratado de Montevideo 1980, suscrito por el Gobierno de la República de Chile en Cartagena de Indias, Colombia, el 13 de junio de 1994; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
