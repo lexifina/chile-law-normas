@@ -1,0 +1,9 @@
+APRUEBA DIAGRAMA DE INTERCAMBIABILIDAD DEL GAS DE CIUDAD A SUMINISTRAR POR LA COMPAÑIA DE CONSUMIDORES DE GAS DE SANTIAGO
+(Resolución)
+Núm. 154 exenta.- Santiago, 19 de Marzo de 1987. Vistos:
+1° Lo dispuesto en el numerando 5.1.3 del "Reglamento de Seguridad para la Distribución y Expendio de Gas de Ciudad", aprobado por el decreto No. 93, de 1984, del Ministerio de Economía, Fomento y Reconstrucción:
+2° Las facultades que confieren a esta Superintendencia los artículos 2°, 3° No. 4 y 9° de la Ley No. 18.410, y
+Considerando:
+1° Que mediante la carta No. 1000-1/19.87 de 16.01.87, la Compañía de Consumidores de Gas de Santiago declaró el diagrama de intercambiabilidad del gas de ciudad a suministrar, y
+2° Lo informado por la División Técnica de Combustibles, según Memorando No. DTC 42, de fecha 10 de Marzo de 1987,
+Resuelvo:
