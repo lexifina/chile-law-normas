@@ -1,0 +1,2 @@
+1°.- Concédese personalidad jurídica a la corporación denominada "INSTITUTO NACIONAL DE CAPACITACION PROFESIONAL- INACAP", con domicilio en Santiago.
+2°.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas cuatro de Agosto y veintinueve de Septiembre de mil novecientos sesenta y seis, otorgadas ante el Notario de Santiago don Luis Azócar Alvarez.
