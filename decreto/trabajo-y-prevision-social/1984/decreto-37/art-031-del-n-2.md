@@ -1,0 +1,1 @@
+Artículo 31°.- Para la concesión de un nuevo préstamo será indispensable que el afiliado haya pagado, a lo menos el 70% del préstamo anterior. El total del saldo insoluto se descontará del nuevo préstamo.

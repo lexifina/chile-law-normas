@@ -1,0 +1,1 @@
+Artículo 37°.- El Bienestar podrá celebrar convenios con instituciones asistenciales y empresas industriales o comerciales destinadas a obtener servicios y efectuar compras al contado o al crédito de toda clase de bienes y mercaderías para satisfacer necesidades de los afiliados o de sus cargas familiares.
