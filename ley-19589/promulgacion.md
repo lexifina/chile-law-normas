@@ -1,0 +1,3 @@
+Habiéndose rechazado un requerimiento presentado por un grupo de parlamentarios ante el Tribunal Constitucional mediante Sentencia Rol Nº 280, de 20 de octubre de 1998, y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 28 de octubre de 1998.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Eduardo Aninat Ureta, Ministro de Hacienda.- Jorge Leiva Lavalle, Ministro de Economía, Fomento y Reconstrucción.- Carlos Mladinic Alonso, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Manuel Marfán Lewis, Subsecretario de Hacienda.
