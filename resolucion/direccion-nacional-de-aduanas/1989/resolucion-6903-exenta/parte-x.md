@@ -1,0 +1,1 @@
+Los "amortiguadores hidráulicos para todo tipo de vehículos", procede clasificarlos en el ítem NALADI 87.06.0.02, en vez del ítem NALADI 87.06.0.01 registrado en el Octavo Protocolo Adicional del Acuerdo de Alcance Parcial No. 26, celebrado entre las Repúblicas de Chile y Argentina.
