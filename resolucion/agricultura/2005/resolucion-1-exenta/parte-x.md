@@ -1,25 +1,24 @@
 1. Establécese como área regulada el polígono de 14 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
-Datum: Psad 56 (Huso 19)
+DATUM: Psad 56 (huso 19)
 Vértice Coordenadas UTM
 Norte Este
-1 6302031 338755
-2 6302367 343052
-3 6301605 345703
-4 6299716 347836
-5 6297552 349176
-6 6293865 349207
-7 6290849 348171
-8 6288777 345886
-9 6287649 342778
-10 6288898 337140
-11 6290300 335556
-12 6292890 334032
-13 6298283 334307
-14 6300691 336592
+1 6302856 341111
+2 6302467 344529
+3 6300356 347973
+4 6295218 349862
+5 6291163 348639
+6 6287635 343668
+7 6287330 339807
+8 6289163 336557
+9 6292690 334057
+10 6296273 334002
+11 6299301 334863
+12 6301801 338057
 2. Dispónese la ejecución de las siguientes medidas fitosanitarias en cuanto fueren necesarias en el área regulada:
 a) Recolección y posterior destrucción por fuego o enterramiento de los frutos caídos.
 b) Descarga de los frutos de plantas hospedantes y destrucción de los mismos.
-c) Poda de los árboles para facilitar las pulverizaciones, o con fines de control fitosanitario.
+c) Poda de los árboles para facilitar las
+pulverizaciones, o con fines de control fitosanitario.
 d) Remoción del suelo bajo la proyección de la copa de los árboles y aplicación de insecticida al suelo.
 e) Inmovilización de frutos hospederos del área regulada definida en el número 1 de la presente resolución, salvo autorización expresa del Servicio, previo tratamiento cuarentenario para la destrucción de estados evolutivos del insecto, u otras condiciones fijadas.
 f) Aplicación de cebos tóxicos sobre el follaje, en la dosis, proporciones y frecuencia que este Servicio determine.
