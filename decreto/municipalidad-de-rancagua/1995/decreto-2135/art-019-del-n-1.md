@@ -1,0 +1,2 @@
+Artículo 19°: Cada arrendatario o usuario será responsable de pagar puntualmente y en forma separada de su renta de arrendamiento o de los derechos municipales, en su caso, los consumos de electricidad, agua potable, teléfono, gas u otros que se devenguen.
+El no pago oportuno de estos servicios, en dos meses consecutivos, dará derecho no sólo a la suspensión del suministro, sino que además a la terminación del contrato.

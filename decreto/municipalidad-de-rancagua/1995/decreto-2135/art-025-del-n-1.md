@@ -1,0 +1,1 @@
+Artículo 25°: Los permisos para ocupar los locales de uso municipal ubicados en el Hangar Comercial, se otorgarán mediante llamado a Propuesta Pública, fijándose en las respectivas bases administrativas y técnicas las condiciones, características, montos y plazos de los mismos.
