@@ -1,0 +1,4 @@
+Artículo 2º Transitorio Para la primera aplicación de la metodología de pronóstico contemplada en esta norma que se establezca para una zona determinada, se observarán las siguientes condiciones:
+a) se podrá utilizar una metodología de pronóstico cuya confiabilidad en al menos el 66% de las estaciones de monitoreo clasificadas como EMRP para material particulado respirable MP10 y a utilizar en la metodología de pronóstico, sea mayor que 65%, y
+b) que todas las estaciones de monitoreo clasificadas como EMRP para material particulado respirable MP10 y a utilizar en la metodología de pronóstico cumplan con una confiabilidad mayor que 50%.
+Las condiciones indicadas en este artículo sólo podrán utilizarse siempre que dicha aplicación sea implementada dentro de los 180 días siguientes a la entrada en vigencia de esta norma.
