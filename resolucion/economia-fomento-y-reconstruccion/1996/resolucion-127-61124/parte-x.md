@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Trabajo de Alimentos Artesanales de Limarí Limitada, de sigla Cooperativa Lima-Rico Ltda., de la ciudad de Ovalle, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva, protocolizada al final de los registros de don Oscar Fernández Mora, Notario Público de la ciudad de Ovalle, bajo el Nº 26, con fecha 20 de noviembre de 1996.
