@@ -32,36 +32,36 @@ Ruta Q-61-R, Cruce Longitudinal (Los Angeles) - Santa
 Bárbara - Ralco.
 3º Declárase Caminos Públicos en las áreas urbanas de la siguiente Metrópoli, dando continuidad a las rutas antes indicadas, a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Metrópoli de Concepción:
-* La vialidad que conecta el acceso a los puertos de Talcahuano y San Vicente con la Ruta 150; a través de: Gran Bretaña, Echeverría y Ruta Interportuaria.
-* El tramo urbano de la Ruta 152, Nuevo Acceso Norte a Concepción, desde la Ruta 150 hasta el límite urbano Metropolitano Oriente de Concepción, a través de Ruta del Itata.
-* El sistema vial que interconecta la Ruta 154, Autopista Concepción - Talcahuano, y la Ruta 148, Bulnes - Concepción, con la Ruta 160, Concepción - Tres Pinos- Lebu, a través de:
-* Autopista Talcahuano - Concepción - Colón 1, Av. Alonso de Rivera - J.M. García, Autopista General Bonilla y Acceso a Concepción, desde el Nudo O'Higgins hasta el límite urbano Metropolitano Oriente de Concepción.
-* Av. Jorge Alessandri y Puente Juan Pablo II, desde Ruta Interportuaria hasta la Ruta 160.
-* Puente Llacolén, desde Arturo Prat hasta Pedro Aguirre Cerda.
-* Puente Chacabuco, Pedro Aguirre Cerda, Ruta San Pedro - Coronel, By Pass Coronel, Acceso a Puerto de Coronel, By Pass Lota Ruta Patagual Sur y Ruta Lota- Arauco, desde Arturo Prat con Chacabuco hasta el límite urbano Metropolitano Sur de Concepción.
-* El tramo urbano de la Ruta 156, Ruta de la Madera, Concepción - Santa Juana - Coihue, desde el Puente Chacabuco hasta el límite urbano Metropolitano Sur de Concepción; a través de: Ernesto Pinto Lagarrigue, Ruta Santa Juana - Patagual, Lautaro, ex By Pass e Irarrázaval.
-* La vialidad que conecta el acceso al puerto de San Vicente con la Ruta O-60 y con la Ruta 154, a través de: Av. La Marina, Juan Antonio Ríos, Gran Bretaña, Acceso Norte a Puente Nº 4, Las Golondrinas, Costanera Ribera Norte 1 y Costanera Ribera Norte 2.
-* El tramo urbano de la Ruta O-60, Concepción - Hualqui- Rere, sector: Concepción - Hualqui, desde el Puente Chacabuco hasta la Ruta 156, a través de: Costanera Ribera Norte 3, Av. Ribera Norte, Costanera Ribera Norte 5, Camino Chiguayante - Hualqui, Camino Quilacoya, Camino a Talcamávida, Puente Santa Juana y Ruta Santa Juana - Laja.
-* El tramo urbano de la Ruta 150, Concepción - Tomé, desde el límite urbano Sur de Tomé hasta la Ruta 154, a través de: Ruta Tomé - Penco, By Pass Penco y Ruta Penco - Concepción.
-* El tramo urbano de la Ruta O-680, Agua de La Gloria - El Queule - Hualqui, desde el límite urbano Metropolitano Norte de Concepción hasta la Ruta O-60, a través de: Ruta Chaimávida - Hualqui.
+. La vialidad que conecta el acceso a los puertos de Talcahuano y San Vicente con la Ruta 150; a través de: Gran Bretaña, Echeverría y Ruta Interportuaria.
+. El tramo urbano de la Ruta 152, Nuevo Acceso Norte a Concepción, desde la Ruta 150 hasta el límite urbano Metropolitano Oriente de Concepción, a través de Ruta del Itata.
+. El sistema vial que interconecta la Ruta 154, Autopista Concepción - Talcahuano, y la Ruta 148, Bulnes - Concepción, con la Ruta 160, Concepción - Tres Pinos- Lebu, a través de:
+. Autopista Talcahuano - Concepción - Colón 1, Av. Alonso de Rivera - J.M. García, Autopista General Bonilla y Acceso a Concepción, desde el Nudo O'Higgins hasta el límite urbano Metropolitano Oriente de Concepción.
+. Av. Jorge Alessandri y Puente Juan Pablo II, desde Ruta Interportuaria hasta la Ruta 160.
+. Puente Llacolén, desde Arturo Prat hasta Pedro Aguirre Cerda.
+. Puente Chacabuco, Pedro Aguirre Cerda, Ruta San Pedro - Coronel, By Pass Coronel, Acceso a Puerto de Coronel, By Pass Lota Ruta Patagual Sur y Ruta Lota- Arauco, desde Arturo Prat con Chacabuco hasta el límite urbano Metropolitano Sur de Concepción.
+. El tramo urbano de la Ruta 156, Ruta de la Madera, Concepción - Santa Juana - Coihue, desde el Puente Chacabuco hasta el límite urbano Metropolitano Sur de Concepción; a través de: Ernesto Pinto Lagarrigue, Ruta Santa Juana - Patagual, Lautaro, ex By Pass e Irarrázaval.
+. La vialidad que conecta el acceso al puerto de San Vicente con la Ruta O-60 y con la Ruta 154, a través de: Av. La Marina, Juan Antonio Ríos, Gran Bretaña, Acceso Norte a Puente Nº 4, Las Golondrinas, Costanera Ribera Norte 1 y Costanera Ribera Norte 2.
+. El tramo urbano de la Ruta O-60, Concepción - Hualqui- Rere, sector: Concepción - Hualqui, desde el Puente Chacabuco hasta la Ruta 156, a través de: Costanera Ribera Norte 3, Av. Ribera Norte, Costanera Ribera Norte 5, Camino Chiguayante - Hualqui, Camino Quilacoya, Camino a Talcamávida, Puente Santa Juana y Ruta Santa Juana - Laja.
+. El tramo urbano de la Ruta 150, Concepción - Tomé, desde el límite urbano Sur de Tomé hasta la Ruta 154, a través de: Ruta Tomé - Penco, By Pass Penco y Ruta Penco - Concepción.
+. El tramo urbano de la Ruta O-680, Agua de La Gloria - El Queule - Hualqui, desde el límite urbano Metropolitano Norte de Concepción hasta la Ruta O-60, a través de: Ruta Chaimávida - Hualqui.
 4º Declárase Caminos Públicos en las áreas urbanas de las siguientes Capitales de Provincia, dando continuidad a las rutas antes indicadas, a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Chillán:
-* El tramo urbano de la Ruta 5, Longitudinal Sur, sector: Perquilauquén - Río Renaico, desde el límite urbano Norte hasta el límite urbano Surponiente, a través del By Pass Chillán.
+. El tramo urbano de la Ruta 5, Longitudinal Sur, sector: Perquilauquén - Río Renaico, desde el límite urbano Norte hasta el límite urbano Surponiente, a través del By Pass Chillán.
 Los Angeles:
-* El tramo urbano de la Ruta 5, Longitudinal Sur, sector: Perquilauquén - Río Renaico, desde el límite urbano Norte hasta el límite urbano Sur.
-* El tramo urbano de la Ruta Q-45, Los Angeles - Canteras - Laguna Laja, sector: Los Angeles - Canteras, desde la Ruta 5 hasta el límite urbano Oriente, a través de Camino a Antuco.
+. El tramo urbano de la Ruta 5, Longitudinal Sur, sector: Perquilauquén - Río Renaico, desde el límite urbano Norte hasta el límite urbano Sur.
+. El tramo urbano de la Ruta Q-45, Los Angeles - Canteras - Laguna Laja, sector: Los Angeles - Canteras, desde la Ruta 5 hasta el límite urbano Oriente, a través de Camino a Antuco.
 5º Declárase Caminos Públicos en las áreas urbanas de las ciudades que por la conformación de su trama requieran de esta especificidad, y dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Pinto:
-* El tramo urbano de la Ruta N-55, Chillán - Pinto - Termas de Chillán, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de: Camino a Chillán, Arturo Prat, Santa María y Camino a Recinto.
+. El tramo urbano de la Ruta N-55, Chillán - Pinto - Termas de Chillán, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de: Camino a Chillán, Arturo Prat, Santa María y Camino a Recinto.
 Yungay:
-* El tramo urbano de la Ruta N-59, Q-33-N, Chillán - Yungay - Huépil - Canteras, desde el límite urbano Norte hasta el límite urbano Sur, a través de Baquedano y Angeles.
-* El tramo urbano de la Ruta O-97-N, Cruce Longitudinal (Cabrero) - Cholguán - Yungay, desde el límite urbano Oriente hasta la Ruta N-59, Q-33-N; a través de Angamos.
+. El tramo urbano de la Ruta N-59, Q-33-N, Chillán - Yungay - Huépil - Canteras, desde el límite urbano Norte hasta el límite urbano Sur, a través de Baquedano y Angeles.
+. El tramo urbano de la Ruta O-97-N, Cruce Longitudinal (Cabrero) - Cholguán - Yungay, desde el límite urbano Oriente hasta la Ruta N-59, Q-33-N; a través de Angamos.
 Pemuco:
-* El tramo urbano de la Ruta N-59, Chillán - Yungay, desde el límite urbano Norte hasta el límite urbano Sur; a través de: Carrera, Colón, Pedro de Valdivia y Camino a Yungay.
+. El tramo urbano de la Ruta N-59, Chillán - Yungay, desde el límite urbano Norte hasta el límite urbano Sur; a través de: Carrera, Colón, Pedro de Valdivia y Camino a Yungay.
 Tucapel:
-* El tramo urbano de la Ruta Q-33-N, Yungay - Huépil - Canteras, desde el límite urbano Norte hasta el límite urbano Oriente, a través de: San Diego y Camino a Los Angeles.
+. El tramo urbano de la Ruta Q-33-N, Yungay - Huépil - Canteras, desde el límite urbano Norte hasta el límite urbano Oriente, a través de: San Diego y Camino a Los Angeles.
 Huépil:
-* El tramo urbano de la Ruta Q-33-N, Yungay - Huépil - Canteras, desde el límite urbano Norte hasta el límite urbano Sur, a través de: Yungay, Ecuador, San Francisco y Av. Tucapel.
+. El tramo urbano de la Ruta Q-33-N, Yungay - Huépil - Canteras, desde el límite urbano Norte hasta el límite urbano Sur, a través de: Yungay, Ecuador, San Francisco y Av. Tucapel.
 Antuco:
-* El tramo urbano de la Ruta Q-45, Los Angeles - Canteras - Laguna Laja, sector: Los Angeles - Canteras, desde el límite urbano Poniente hasta el límite urbano Oriente, a través de Los Carrera.
+. El tramo urbano de la Ruta Q-45, Los Angeles - Canteras - Laguna Laja, sector: Los Angeles - Canteras, desde el límite urbano Poniente hasta el límite urbano Oriente, a través de Los Carrera.
 6º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
