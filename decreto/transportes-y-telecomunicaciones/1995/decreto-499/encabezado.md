@@ -9,8 +9,10 @@ e) La Resolución Exenta N° 1.107, de 16.09.94, de la Subsecretaría de Telecom
 Considerando:
 a) El llamado a concurso público para optar a concesiones de Radiodifusión Sonora de Mínima Cobertura efectuado por el Ministerio de Transportes y Telecomunicaciones, publicado en el Diario Oficial N° 34.967, de 15.09.94.
 b) Lo solicitado por la interesada, mediante Ingreso Subtel N° 19.393, de 07.11.94.
-c) Lo informado por la Subsecretaría de Telecomunicaciones mediante Ord. N° 30.752/95, de 03.03.95.
+c) Lo informado por la Subsecretaría de
+Telecomunicaciones mediante Ord. N° 30.752/95, de 03.03.95.
 d) La Resolución Exenta N° 468, de 12.04.95 del Ministerio de Transportres y Telecomunicaciones, que asignó la concesión de Radiodifusión Sonora de Mínima Cobertura, publicada en extracto en el Diario Oficial N° 35.156, de 02.05.95.
 e) Que la Resolución exenta que asignó la concesión no fue reclamada.
-f) Lo propuesto por la Subsecretaria de Telecomunicaciones por oficio Ord. N° 33.653/814, de 05.10.95.
+f) Lo propuesto por la Subsecretaria de
+Telecomunicaciones por oficio Ord. N° 33.653/814, de 05.10.95.
 Decreto:
