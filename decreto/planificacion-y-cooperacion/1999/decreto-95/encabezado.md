@@ -1,0 +1,4 @@
+DETERMINA ORDEN DE SUBROGACION PARA EL DESEMPEÑO DEL CARGO DE DIRECTOR EJECUTIVO DEL FOSIS
+Núm. 95.- Santiago, 19 de abril de 1999.- Vistos: Lo dispuesto en el título II de la ley Nº 18.989; lo establecido en los artículos 73 y siguientes de la ley Nº 18.834, especialmente en su artículo 75; lo prescrito en la resolución Nº 55, de 1992, de la Contraloría General de la República; lo establecido en el decreto supremo Nº 654, de 1994, del Ministerio del Interior, modificado por los decretos supremos Nºs. 720, 1.633, 1.671 y 2.012, de 1994; 725 y 976, de 1995, todos del Ministerio del Interior, particularmente en el número 108 de su artículo primero; y lo dispuesto en el decreto supremo Nº 419, de 1994, del Ministerio de Planificación y Cooperación;
+Considerando: Lo resuelto por el Consejo del Fondo de Solidaridad e Inversión Social (FOSIS), en su sesión ordinaria número septuagésima sexta, de fecha 15 de marzo de 1999;
+D e c r e t o:
