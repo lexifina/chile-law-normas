@@ -1,0 +1,12 @@
+Artículo segundo: Decláranse como reservados en razón de la protección del interés público o privado, los siguientes actos o documentos de la Secretaría y Administración General y del Servicio de Gobierno Interior del Ministerio del Interior:
+a) La correspondencia y/o los oficios calificados como reservados por la autoridad responsable, de conformidad con lo dispuesto en D.S. Nº 291/1974, del Ministerio del Interior;
+b) Los informes de la Unidad de Auditoría Interna;
+c) Toda la documentación registrada y archivada en las carpetas del personal que se encuentre en custodia en el Departamento de Personal de la Secretaría y Administración General y en las unidades de personal del Servicio de Gobierno Interior, sin perjuicio de lo dispuesto por el artículo 13 de la ley Nº 18.575;
+d) Los antecedentes y documentos relativos de concursos públicos de selección de personal, hasta el momento de la notificación al interesado de la resolución de nombramiento o contratación;
+e) Toda la documentación personal y familiar registrada y archivada respecto de los afiliados al Servicio de Bienestar, o en el Departamento de Personal, cuya comunicación o conocimiento afecte la vida privada de una persona individualizada o identificable, sin perjuicio de lo dispuesto por el artículo 13 de la ley Nº 18.575;
+f) Los actos o documentos relacionados con el proceso de calificación de los funcionarios del Servicio;
+g) Toda documentación que respalde la evaluación de carácter socioeconómico realizada a personas en los distintos programas dependientes o relacionados con la Secretaría y Administración General o con el Servicio de Gobierno Interior del Ministerio del Interior;
+h) Todos aquellos actos o documentos que sirvan de sustento, respaldo o complemento a las ofertas presentadas en un proceso de licitación o contratación realizado por el Servicio, hasta su adjudicación o formalización del contrato;
+i) Los informes emitidos por los Departamentos o Unidades Jurídicas, de Auditoría y de Contabilidad;
+de Informática y de Planificación, o por funcionarios de dichos órganos así como todo tipo de documentación que sustente su trabajo, que no sirvan de fundamento para la dictación de un acto administrativo final y que no revistan el carácter de secretos, y
+j) Los oficios y documentos enviados desde o hacia la Agencia Nacional de Inteligencia, Carabineros de Chile o la Policía de Investigaciones de Chile, que no revistan el carácter de secretos.
