@@ -1,1 +1,0 @@
-Por resolución Nº 467, de 11 de Octubre de 1984 de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Pesquera Neptuno S.A., domiciliada en Iquique, para operar la embarcación "Pica" en el litoral comprendido entre la primera y la Segunda Región, en labores extractivas de jurel, sardina española, caballa y anchoa.
