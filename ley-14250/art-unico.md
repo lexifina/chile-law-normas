@@ -1,0 +1,2 @@
+Artículo único. Reconócense, por gracia, y para todos los efectos legales, en la hoja de servicios de doña Margarita Carrasco Barrios, dos años y diez meses servidos como profesora de la Escuela Anexa del Liceo de Hombres de San Bernardo, del Liceo de Niñas N.o 3 de Santiago y de la Escuela N.o 46 de Mataquito, desde el 1.o de Mayo de 1928 al 28 de Febrero de 1931.
+El gasto que demande la aplicación de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
