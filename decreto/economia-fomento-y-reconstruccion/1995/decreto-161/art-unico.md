@@ -1,0 +1,1 @@
+Artículo único.- Déjanse sin efecto los Decretos Exentos N° 132 y N° 143, ambos de 1995, del Ministerio de Economía, Fomento y Reconstrucción, que establecieron una veda biológica para las especies Anchoveta (Engraulis ringens) en la I y II Regiones y Sardina (Sardinops sagax) en la I, II y III Regiones.
