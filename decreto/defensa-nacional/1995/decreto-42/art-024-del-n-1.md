@@ -1,0 +1,1 @@
+Artículo 24. El llamado a Propuesta Pública se difundirá por lo menos en dos publicaciones de prensa, en diarios de la localidad, entre los de mayor circulación, de edición matinal, efectuadas con la debida anticipación, con indicación de bienes requeridos, fecha, hora y lugar de la apertura de la propuesta y demás antecedentes que se estime conveniente dar a conocer.
