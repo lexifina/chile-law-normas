@@ -1,2 +1,0 @@
-Artículo 37°.- El personal que tenga a su cargo el manejo de bienes o fondos del Servicio de Bienestar, deberá rendir caución suficiente, no inferior a un año de remuneración, cuyo monto será determinado por la Dirección de Servicio de Impuestos Internos.
-Los funcionarios de la Institución a quienes en razón del cargo que desempeñe, les corresponda dirigir o tener a su cargo la Administración del Servicio de Bienestar, estarán obligados a rendir caución, la que se regirá por las modalidades señaladas en la Ley N° 10.336.

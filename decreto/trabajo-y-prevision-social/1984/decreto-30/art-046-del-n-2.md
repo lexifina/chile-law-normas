@@ -1,1 +1,0 @@
-Artículo 46°.- Todo beneficio deberá solicitarse dentro del semestre calendario: 1° de Enero al 30 de Junio, y, 1° de Julio al 31 de Diciembre, en que se produzca la causal constitutiva del beneficio, con excepción de aquellas ocurridas en el último mes del semestre respectivo, en relación a los cuales dicho plazo será ampliado hasta el día 31 del mes siguiente.
