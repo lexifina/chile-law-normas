@@ -1,0 +1,1 @@
+Artículo transitorio.- El presente decreto entrará en vigencia sesenta días después de su publicación en el Diario Oficial, respecto de las Regiones I, II, VIII, XI y XII, y para las demás, una vez que el Supremo Gobierno las incorpore al régimen de regionalización.
