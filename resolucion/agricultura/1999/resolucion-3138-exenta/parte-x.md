@@ -1,4 +1,4 @@
-1. Se entenderá por habilitación la autorización específica otorgada por el Servicio Agrícola y Ganadero, a los establecimientos pecuarios de producción, reproducción, faena, elaboración y procesamiento de animales o productos de origen animal, para exportar sus animales o productos de origen animal a Chile.
+1. Se entenderá por habilitación la autorización específica otorgada por el Servicio Agrícola y Ganadero, a los establecimientos pecuarios de producción, reproducción, faena, elaboración y procesamiento de animales o productos de origen animal, para exportar sus animales o productos de origen animal a Chile. Se incluyen en esta definición los laboratorios farmacéuticos de producción de medicamentos veterinarios.
 2. La habilitación estará basada en la verificación y el análisis de la información técnica y científica y en el cumplimiento de las exigencias sanitarias específicas, en lo relacionado con la calidad sanitaria de los animales y la inocuidad de los productos.
 3. Declárase obligatoria la habilitación de los siguientes establecimientos productores, elaboradores o transformadores de animales y productos o subproductos de origen animal, para realizar exportaciones a Chile:
 - Planteles animales de reproducción
@@ -6,6 +6,7 @@
 - Plantas faenadoras
 - Plantas procesadoras de productos y subproductos pecuarios
 - Fábricas de alimentos para animales y de ingredientes para alimentos.
+- Laboratorios farmacéuticos de producción de medicamentos veterinarios.
 4. Quedan excluidos del requisito de habilitación los establecimientos elaboradores de productos industrializados de origen animal, que presenten sus monografías de proceso, cuyo análisis determine que no representan riesgo sanitario.
 5. Las habilitaciones:
 a) Se harán efectivas, mediante resolución por un plazo de dos años y podrán ser revocadas, si cambian las condiciones que le entregaron tal calidad.
