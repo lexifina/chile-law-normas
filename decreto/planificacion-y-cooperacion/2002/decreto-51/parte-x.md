@@ -1,0 +1,3 @@
+1º.- Acéptase, a contar del 15 de enero de 2002, la renuncia voluntaria presentada por don Ricardo Rodrigo Foretich Oyarzún (RUT Nº 10.112.820-2), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Magallanes y de la Antártica Chilena (Punta Arenas).
+2º.- Déjase constancia que el señor Foretich Oyarzún reasumirá su cargo grado 8º de la E.U.S., Planta de Profesionales de este Ministerio, a contar del 15 de enero de 2002.
+3º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
