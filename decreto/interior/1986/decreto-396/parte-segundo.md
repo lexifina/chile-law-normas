@@ -1,0 +1,1 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 3°, 45°, 46° y 50° de los estatutos de la Junta de Vecinos "Arauco", Unidad Vecinal No. 28, Comuna de Arica, aprobados por Decreto Supremo de Interior 2040, de 15 de Diciembre de 1970, Diario Oficial 27885, de 1971, Expediente 2235/70, I Región.
