@@ -1,0 +1,3 @@
+1º Aplícase la disminución de frecuencia establecida en el D.S. Nº 272/96 a los servicios concesionados a virtud de la Licitación de Vías 1998, en el período y porcentajes en él señalados correspondiente al 80% de la frecuencia máxima contratada para los períodos punta definidos en los respectivos contratos de concesión.
+Los días domingos y festivos la frecuencia de los servicios aludidos, durante las veinticuatro horas, no superior al 70% de la máxima contratada para los períodos de punta.
+2º El Departamento de Fiscalización del Ministerio de Transportes y Telecomunicaciones controlará el cumplimiento de lo dispuesto precedentemente.
