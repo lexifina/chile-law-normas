@@ -1,0 +1,3 @@
+Reemplázase el artículo 6.o del decreto N.o 1,216, de 17 de Diciembre de 1942, por el siguiente:
+"Artículo 6.o Para los efectos de determinar el monto de la asignación familiar por carga correspondiente a un determinado año, el Consejo de la Caja de Previsión de Empleados Particulares hará una estimación del número total de cargas por servir y que hubiere reconocido antes del 30 de Noviembre del año anterior.
+Las asignaciones familiares de los beneficiarios cuyos derechos no hubieren prescrito y que se hubieren invocado o reconocido después del 30 de Noviembre se pagarán desde el momento de su reconocimiento y el déficit presupuestario que se produzca se descontará previamente de la entrada probable del ejercicio próximo".
