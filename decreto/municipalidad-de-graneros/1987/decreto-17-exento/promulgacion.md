@@ -1,0 +1,1 @@
+Anótese, publíquese, comuníquese a Contraloría Regional VI Región, a los Departamentos Municipales pertinentes y archívese.- Sylvia Aravena Derpich, Alcaldesa.- 0scar L. Fuentes Román, Secretario Municipal.
