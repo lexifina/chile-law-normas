@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Educación Católica de Puerto Montt", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de agosto de 1996 y 10 de junio de 1997, ambas otorgadas ante el Notario Público de Puerto Montt, don Edwards Langlois Danks.
