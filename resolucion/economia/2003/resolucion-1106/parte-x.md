@@ -1,0 +1,2 @@
+1º.- Suspéndase transitoriamente por el período de un año, contado desde la fecha de término de vigencia del decreto exento Nº 348 de 2002, del Ministerio de Economía, Fomento y Reconstrucción, la inscripción en el Registro Artesanal de la I a la IV Regiones, en todas sus categorías, en la sección pesquería de la especie Langostino colorado (Pleuroncodes monodon).
+2º.- Asimismo suspéndase por el mismo período, las inscripciones en el Registro Artesanal de la I a la IV Regiones, de todas las especies que constituyan fauna acompañante del recurso Langostino colorado.
