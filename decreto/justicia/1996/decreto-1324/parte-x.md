@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Beneficencia Auxilio Maltes", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 12 de abril, 7 de noviembre y 2 de diciembre de 1996, otorgadas ante los Notarios Públicos de Santiago, don Patricio Raby Benavente y don Aliro Veloso Muñoz, la primera y las dos últimas, respectivamente.
