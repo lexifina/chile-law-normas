@@ -1,0 +1,1 @@
+Tómese razón, comuníquese y publíquese.- "Por orden del Director", Mario Reygadas Carvajal, Director Regional (S). Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Jacqueline Silva Gallegos, Secretaria Regional (S).
