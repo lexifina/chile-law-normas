@@ -1,0 +1,4 @@
+1.- Desígnase en el Ministerio de Salud a la Dra. Sylvia Paola Alarcón Villagrán, RUN. 11.354.440-6, en el cargo de Secretario Regional Ministerial de Salud de la XI Región, grado 2 EUS., 40% de asignación de responsabilidad superior más la asignación profesional correspondiente estipulada en el artículo 19º de la ley Nº 19.185, en calidad de titular, a contar del 1 de mayo del 2004.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que la Dra. Alarcón Villagrán se desempeñó hasta el 30 de abril del 2004 en el Consultorio General Rural Canela Baja.
+4.- Impútese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-007, del presupuesto del Ministerio de Salud.
