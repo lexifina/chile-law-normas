@@ -1,0 +1,23 @@
+2.- El texto de la Ordenanza Local del Plan Regulador Comunal de Puerto Montt que se aprueba en el punto anterior, es el siguiente: INDICE Pág. Capítulo I : Disposiciones Generales 1 Capítulo II : Descripciones del límite urbano 3 Capítulo III : Definiciones y normas generales 12 Capítulo IV : Descripción de Macro-Areas, Zonificación, uso de suelo y normas específicas 25 Capítulo V : Vialidad 90
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@
+@

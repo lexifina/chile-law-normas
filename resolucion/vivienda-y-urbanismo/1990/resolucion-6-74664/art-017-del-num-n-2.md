@@ -1,0 +1,2 @@
+Artículo 17 Urbanización.
+Los proyectos de urbanización, como asimismo la ejecución y recepción de las obras de alcantarillado de aguas servidas y aguas lluvias, de agua potable, luz eléctrica, gas, pavimentación, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones y Ordenanza General de Construcción y Urbanización y además, por las normas técnicas oficiales emanadas del Instituto Nacional de Normalización y de los servicios respectivos.
