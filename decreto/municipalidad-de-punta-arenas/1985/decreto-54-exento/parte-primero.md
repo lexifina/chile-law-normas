@@ -1,0 +1,1 @@
+Primero: Prorrógase por todo el año 1985, la vigencia del decreto acaldicio N° 61, del 26 de Enero de 1984, publicado en el Diario Oficial del día 31 de Enero, que contiene la ordenanza local sobre derechos por concesiones, permisos y servicios de la Municipalidad de Punta Arenas.
