@@ -1,0 +1,2 @@
+1º.- Nómbrase, en calidad de titular, a contar del 12 de marzo de 2002, como Director Nacional de la Corporación Nacional de Desarrollo Indígena (Conadi), grado 2° EUR, a don Aroldo José Cayún Anticura, RUT Nº 7.610.164-7.
+2º.- El funcionario indicado asumirá sus funciones de Director Nacional de inmediato, por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
