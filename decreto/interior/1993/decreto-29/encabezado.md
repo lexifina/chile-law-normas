@@ -1,0 +1,2 @@
+AUTORIZA CESO PRIVATIVO DE VEHICULO QUE INDICA Y EXIME USO DE DISCO FISCAL
+Núm 029 exento.- Puente Alto, 18 de febrero de 1993.- Visto: Lo solicitado por el Sr. Alcalde de la Ilustre Municipalidad de San José de Maipo, en su Oficio Ordinario N° 69 del 12 de febrero de 1993, lo previsto en los Artículos 2° y 6° del Decreto Ley 799/974, modificado por el D.F.L. N° 12-2345/975, en el Decreto Supremo N° 1407/991, de Interior, la Resolución N° 55, de la Contraloría General de la República, y en el Artículo 4°, inciso g), de la Ley 19.175/992, Decreto:
