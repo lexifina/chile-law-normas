@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Evangelística Impacto de Dios'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de diciembre de 1998 y 7 de abril de 2000, otorgadas ante los Notarios Públicos de Santiago doña Gloria Patricia Cortés Escaida, la primera, y de San Miguel, don Juan Eugenio del Real Armas, la segunda, respectivamente.
