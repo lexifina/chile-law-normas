@@ -1,1 +1,1 @@
-Artículo Cuarto: Determínase que el presente Decreto tendrá trámite extraordinario de urgencia atendida el pronto despacho que requieren las materias en que incide la delegación de firma dispuesta.
+Artículo cuarto: Dispónese que la facultad conferida al Sr. Subsecretario del Interior para firmar los Decretos sobre las materias a que se refieren los dos artículos anteriores, también se le confiere, y en la misma forma allí decretada, al Sr. Jefe de la División Económica del Servicio de Secretaría y Administración General del Ministerio del Interior.
