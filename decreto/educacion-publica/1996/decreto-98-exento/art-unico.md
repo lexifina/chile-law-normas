@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Supremo Exento de Educación N° 640 de 24 de noviembre de 1995, que fijó aranceles por los servicios que se indican durante el año 1996, en su artículo 1°, letras e) y f); en el sentido que se agrega entre las palabras "técnicas" y "liberadas", la conjunción "y".
