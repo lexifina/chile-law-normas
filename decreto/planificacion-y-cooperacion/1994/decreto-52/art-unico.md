@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 11 de Marzo de 1994, la renuncia presentada por la señora María Soledad Alvear Valenzuela, RUT.: 6.282.479-4, a su cargo de Directora del Servicio Nacional de la Mujer, SERNAM.
