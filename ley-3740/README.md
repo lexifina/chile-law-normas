@@ -1,0 +1,6 @@
+# Ley 3.740, de 22 de marzo de 1921
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=24217&idVersion=1921-03-22>
+- Date: 1921-03-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de marzo de 1921 (1921-03-22); publicada en el Diario Oficial el 22 de marzo de 1921, promulgada el 16 de marzo de 1921)
+- Text layer: html
+- Units: 2
