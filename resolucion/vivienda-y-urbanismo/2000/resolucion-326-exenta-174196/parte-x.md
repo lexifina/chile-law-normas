@@ -3,7 +3,8 @@ OFERTA 1
 PROGRAMA PRIVADO VIVIENDAS
 PROGRESIVAS PRIMERA ETAPA
 Monto de subsidio individual : Hasta 150 U.F.
-Alternativa de postulación : Individual o colectiva
+Alternativa de postulación : Individual o colectiva y
+del Programa Chile Barrio
 Localización : Regional
 Ahorro mínimo : Ahorro y disponibilidad de
 sitio propio
@@ -49,3 +50,4 @@ Mejillones : Municipalidad de Mejillones,
 Francisco Antonio Pinto 200
 Tocopilla : Manuel Rodríguez Nº 1212
 Calama : Madame Curie Nº 2324.
+10. Para los postulantes del Programa Chile Barrio, se considerarán como tales sólo a aquellos que estén incluidos en nómina específica confeccionada por la Oficina del Programa Chile Barrio y el período de vigencia de esta condicionante es desde el día 11 de septiembre de 2000 hasta 11 de noviembre de 2000.
