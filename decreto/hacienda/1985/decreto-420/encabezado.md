@@ -1,0 +1,3 @@
+DISPONE LA APLICACION DEL PROTOCOLO MODIFICATORIO DEL ACUERDO DE ALCANCE PARCIAL SUSCRITO CON BRASIL (ACUERDO No. 3) Y DEL ACTA DE RECTIFICACION
+No. 420.- Santiago, 2 Mayo 1985.- Vistos y Considerando: La Ley No. 18.168; el Decreto No. 170 del Ministerio de Hacienda publicado en el Diario Oficial del día 15 de Mayo de 1984; el Protocolo Modificatorio del Acuerdo de Alcance Parcial suscrito entre Brasil y Chile (Acuerdo No. 3) el 19 de Septiembre de 1984; el Acta de Rectificación de fecha 11 de Enero de 1985; las facultades que me confiere el Tratado de Montevideo 1980 y el Oficio Reservado No. 1569 de fecha 22 de Marzo de 1985, de la Dirección General de Relaciones Económicas Internacionales del Ministerio de Relaciones Exteriores,
+Decreto:
