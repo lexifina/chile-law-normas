@@ -1,0 +1,1 @@
+Artículo primero.- Dispónese la creación de una Comisión Especial para la Exposición Internacional "Cristóbal Colón, La Nave y el Mar" (Expo Génova `92), que se realizará en Génova, Italia, entre el 15 de mayo y 15 de agosto de 1992.
