@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Derecho Ambiental", que podrá usar la sigla "ACHIDAM", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de diciembre de 1984 y 14 de enero de 1986, otorgadas ante los Notarios Públicos de Valparaíso, don Roberto Fuentes Hurtado y de Santiago, don Humberto Quezada Moreno, respectivamente,
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
