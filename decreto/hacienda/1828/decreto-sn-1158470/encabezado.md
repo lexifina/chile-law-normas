@@ -1,0 +1,2 @@
+REBAJA DE DERECHOS AL AZÚCAR Y YERBA - MATE.
+Santiago, Febrero 5 de 1828.
