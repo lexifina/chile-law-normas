@@ -1,0 +1,1 @@
+Artículo primero. Autorizase al Presidente de la República para que invierta hasta la suma de doscientos veintiun mil doscientos setenta i cinco pesos cincuenta centavos ($ 221,275.50), oro de dieciocho peniques, en pagar a don Víctor Sotta Frost, la cantidad que se le adeuda por sesenta mil frazadas que ha suministrado al Ejército en los años de 1898 a 1899.
