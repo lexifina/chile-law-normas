@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 31 de agosto de 1999.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Eduardo Aninat Ureta, Ministro de Hacienda.- Juan Gabriel Valdés Soublette, Ministro de Relaciones Exteriores.- Edmundo Pérez Yoma, Ministro de Defensa Nacional.- José Miguel Insulza Salinas, Ministro Secretario General de la Presidencia.- Claudio Hohmann Barrientos, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Manuel Marfán Lewis, Subsecretario de Hacienda.
