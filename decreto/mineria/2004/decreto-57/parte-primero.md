@@ -1,0 +1,4 @@
+Artículo primero: Otórgase a la Cooperativa Eléctrica Isla Mocha, por un período de diez (10) años prorrogables, la concesión de explotación de hidrocarburos gaseosos (gas natural) solicitada en virtud de lo dispuesto en el artículo 19 Nº24 inciso 10º de la Constitución Política de la República, respecto de los Pozos Mocha Norte Nº3 y Mocha Sur Nº 2, Isla Mocha, comuna de Lebu, VIII Región del Bío-Bío, cuyas coordenadas geográficas y U.T.M. son las siguientes:
+. Pozo Mocha Norte Nº 3 ubicado en Latitud 38º 19'05.58", Longitud 73º 55'53.58" y sus coordenadas UTM son Norte 5.758.266,48 y Este 593.405,81. Su profundidad (m.b.m.r.) es de 649.
+. Pozo Mocha Sur Nº 2 ubicado en Latitud
+38º 24'44.48", Longitud 73º 53'15.47" y sus coordenadas UTM son Norte 5.747.775,01 y Este 597.119,46. Su profundidad (m.b.m.r.) es de 1.307.
