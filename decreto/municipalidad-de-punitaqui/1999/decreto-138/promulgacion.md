@@ -1,0 +1,1 @@
+Anótese, publíquese y comuníquese a: Secretaría Municipal, Gabinete Alcaldía, Departamento de Educación Municipal, Dirección de Tránsito, Dirección de Obras Municipales, Departamento de Salud, Departamento Social, Juzgado de Policía Local, Organizaciones Comunitarias y Departamento de Adquisiciones.- Blas Oscar Araya Rivera, Alcalde.- Sonia Pereira Olivares, Secretaria Municipal.
