@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación para la Educación y el Desarrollo Comunitario Sol", que podrá usar también el nombre de "O.N.G. Jardín Infantil Sol", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 144, con fecha 27 de agosto de 1996, en la Notaría Pública de Santiago, de don Fernando Opazo Larraín.
