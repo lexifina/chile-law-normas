@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Pedro Ibarra Léniz, a su cargo de Síndico Privado de Quiebras, a contar desde el 03 de septiembre de 1986.
+2.- Exclúyese de la Tercera Nómina Nacional de Síndicos fijada por Decreto Supremo Nº 1.071. de l0 de noviembre de 1983, a don Pedro Ibarra Léniz, por haber renunciado voluntariamente a contar de la fecha indicada en el párrafo Nº 1 precedente.
