@@ -1,0 +1,1 @@
+Artículo transitorio: Los establecimientos educacionales que hagan uso de lo dispuesto en el artículo 1º permanente de este decreto en el año escolar 1998, tendrán como plazo máximo para comunicarlo a la Secretaría Regional Ministerial de Educación correspondiente, el día 31 de enero de 1998.
