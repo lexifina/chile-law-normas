@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Cultural Chileno Austriaca'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de noviembre de 1997 y 10 de diciembre de 1998, otorgadas ambas ante el Notario Público de Santiago, doña Olimpia Schneider Moenne-Loccoz.
