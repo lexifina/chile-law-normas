@@ -1,2 +1,2 @@
 Artículo 15º bis: El Bienestar podrá patrocinar, asesorar y financiar, si los recursos económicos así lo permiten, actividades culturales, artísticas, deportivas y recreativas en general, en beneficio de sus afiliados y cargas familiares.
-Con el objeto de mejorar el nivel de atención a sus afiliados, el Bienestar podrá financiar con cargo a sus propios recursos, de acuerdo a sus disponibilidades presupuestarias, y contratar, a través del Secretario General del Servicio, seguros para solventar los gastos de enfermedad de sus afiliados y/o cargas familiares no cubiertos por sus sistemas de salud previsional, sin perjuicio de que los propios beneficiarios puedan concurrir a sufragar dichos seguros.
+INCISO DEROGADO
