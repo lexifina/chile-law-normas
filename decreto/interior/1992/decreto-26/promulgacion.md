@@ -1,0 +1,1 @@
+Anótese y comuníquese.- R. T. Scarpa M., Intendente XII Región "Magallanes y Antártica Chilena".- M. Salgado J., Secretario subrogante Intendencia XII Región. Lo que transcribo a Ud., para su conocimiento.- Saluda a Ud.- Mario Salgado Jiménez, Secretario subrogante Intendencia XII Región.
