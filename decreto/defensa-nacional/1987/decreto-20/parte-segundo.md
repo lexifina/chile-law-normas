@@ -1,0 +1,3 @@
+Artículo Segundo; Introdúcese al Decreto No. 29, de 1976, del Ministerio de Hacienda, que contiene el Reglamento del Sistema de Pronósticos Deportivos, las siguientes modificaciones:
+1.- Agrégase al inciso 1° del artículo 20°, la expresión "Salvo que se trate de Concursos extraordinarios", reemplazando el punto final (.) por una coma (,).
+2.- Agrégase en el inciso 1° del artículo 22° después de la palabra "programados" la expresión: "o en el día subsiguiente, a aquel en que primitivamente debía celebrarse, si se tratara de Concursos Extraordinarios" reemplazando el punto seguido (.) por una coma (,).
