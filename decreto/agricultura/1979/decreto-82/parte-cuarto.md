@@ -1,0 +1,1 @@
+Cuarto.- Carabineros de Chile, el Servicio Agrícola y Ganadero, el Servicio Nacional de Turismo y la Corporación Nacional Forestal arbitrarán las medidas necesarias para hacer respetar las normas contenidas en el presente decreto, fiscalizando su cumplimiento.
