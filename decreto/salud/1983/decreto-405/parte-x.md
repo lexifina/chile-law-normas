@@ -54,6 +54,13 @@ MMDA dl-5-metoxi-3,4-metilenedioxi
 -alfa-metil-fenil etilamina
 MDMA dl-3,4-metilenedioxi-N, alfa
 -dimetil-feniletilamina
+BROLAMFETAMINA DOB 2,5-Dimetoxi-4-br
+omoamfetamina
+MDA 3,4-metilenodio
+xiamfetamina
+TMA dl-3,4,5-trime
+toxi-a-metilfe
+niletilamina
 Las sales de las sustancias enumeradas en esta Lista y toda sustancia alucinógena o de efectos nocivos análogos
 DROGAS: LISTA II
 AMFETAMINA (+-) -2-amino-1-fenilpropano y
@@ -65,9 +72,6 @@ METAMFETAMINA
 METILFENIDATO Eter metílico del ácido
 alfa-fenil-(2-piperidil
 acético)
-MDA Metilendiozam
-fetamina
-TMA 3,4,5 Trimetoxiamfetamina
 CATINA d-treo-2-amino-1-
 hidroxi-1-(Norps
 eudoefedrina)
@@ -117,6 +121,13 @@ etilbarbitúrico
 SECOBARBITAL Acido 5-alil-5-
 (1-metilbutil)
 barbitúrico
+PENT
+AZOCINA 1,2,3,4,5,6-hexa
+hidro-6-11-dime
+til-3-(3-metil-
+2butanil) 2,6
+-metano-3-benza
+zocin-8-ol
 Las sales de las sustancias enumeradas en esta Lista.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE".
 DROGAS: LISTA IV
@@ -156,9 +167,6 @@ METILPENTINOL 3-metil-1-pentil-3-ol
 METIPRILONA 3,3-dietil-5-metil-2,4-piperidino-
 diona
 PEMOLINA 2-amino-5-fenil-oxazolina-4-ona
-PENTAZOCINA 1,2,3,4,5,6,-hexahidro-6,11-
-dimetil-3-(3-metil-2-butenil)-
-2,6-metano 3-benzazocina-8-ol
 PIPRADROL alfa, alfa-difenil-2-
 piperidinametanol
 PROBARBITAL Acido 5 etil-5-isopropil-barbitúrico
@@ -174,5 +182,8 @@ metilaminopropano
 PIROVALERONA: dl - 1 - (4 - metilfenil)
 - 2 - (1 - pirrolidinil)
 - 1 - pentatona
+VINILBITAL ácido 5-(1-meti
+lbutil)-5-vinilbar
+bitúrico.
 Las sales de las sustancias enumeradas en esta lista.
 La condición de venta de los productos farmacéuticos que contengan estas drogas y sus sales es mediante "RECETA MEDICA RETENIDA".
