@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el artículo único del Decreto Supremo de Interior No. 881, de 1986, en el sentido que el artículo que esa disposición reemplaza en el Decreto Supremo 1.500, de 1980, es el No. 8 y no el que en dicho Decreto se menciona.-
