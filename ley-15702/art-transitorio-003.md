@@ -1,0 +1,1 @@
+Artículo 3.o- Para ocupar el cargo de Jefe del Sub-Departamento de Fotografía la Dirección del Servicio de Registro Civil e Identificación procederá a llamar a concurso interno al que podrán postular todos los funcionarios de las categorías o grados inferiores.

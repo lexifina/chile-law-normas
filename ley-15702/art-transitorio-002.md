@@ -1,0 +1,1 @@
+Artículo 2.o- A todos los funcionarios de la Administración Pública del Estado que gocen de becas de estudios otorgadas por organismos internacionales con anterioridad al 1.o de Septiembre de 1964 no les afectarán las normas de la ley N.o 8.715.
