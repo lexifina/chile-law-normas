@@ -1,0 +1,2 @@
+"Artículo único. Modifícase en la siguiente forma la ley 11.936, publicada en el "Diario Oficial" de 10 de noviembre de 1955, sobre empréstito a la Municipalidad de Lota:
+Reemplázase en el artículo 1° la expresión "dieciocho millones de pesos ($ 18.000.000)", por la de "cuarenta y tres millones quinientos noventa y ocho mil cuatrocientos noventa y siete pesos ($ 43.598.497)" y la expresión "no superior" por "no inferior"."
