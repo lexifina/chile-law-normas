@@ -1,0 +1,13 @@
+AUTORIZA REVISIONES TECNICAS FUERA DEL RECINTO DE PLANTA REVISORA CLASE AB DE LA VIII REGION EN CONDICIONES QUE INDICA
+Núm. 275 exenta.- Concepción, 17 de agosto de 2004.- Vistos: Lo dispuesto en el decreto supremo Nº 156 del año 1990, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, resolución Nº 19 del año 1992 y circular Nº 8 del año 2004, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VIII Región, memorándum Nº 346 del Concesionario de la Planta de Revisión Técnica AB de Cañete.
+Considerando:
+1. La inexistencia, en la actualidad, de establecimientos autorizados que practiquen revisiones técnicas, en las comunas de Coronel y Lota, producto de la extinción de las concesiones de las Plantas Revisoras A 0810 y B 0804, en noviembre de 2002, a consecuencia del fallecimiento de su concesionario.
+2. Lo dispuesto en el inciso 3º del artículo 6 del DS 156 de 1990 del Ministerio de Transportes y Telecomunicaciones, que faculta a los Secretarios Regionales Ministeriales a autorizar excepcionalmente, y por resolución fundada, a una Planta Revisora para que practique revisiones en un lugar distinto al local autorizado durante el plazo que este indique.
+3. Lo expresado en la circular Nº 8 de 9 de febrero de 2004 de esta Secretaría Regional, en la cual se expone a los concesionarios de las Plantas de Revisión de la región la real necesidad de la Zona del Carbón, manifestada por las autoridades locales, organizaciones sociales, comunales y operadores de transporte público, de contar con este servicio y que, además, fijó las modalidades y condiciones para que los interesados presten el servicio.
+4. La falta de otras Plantas de Revisión Técnica en la Zona del Carbón para proveer el servicio.
+5. Que el proceso de licitación pública de las nuevas concesiones de las Plantas de Revisión Técnica de la región no se encuentra afinado y, por lo tanto, se hace necesaria una medida transitoria para otorgar el servicio en la comuna de Coronel.
+6. La solicitud del concesionario de la Planta AB de Cañete, para cubrir esta demanda y prestar el servicio en determinados días de la semana de cada mes en las condiciones que estableció esta Secretaría Regional en la citada circular Nº 8.
+7. Que frente a la situación descrita, esta autoridad se ve en la necesidad, por razones de buen servicio y atención de las necesidades públicas en forma continua y permanente, de acceder a la solicitud presentada, ejerciendo la potestad pública contenida en
+el artículo 6º mencionado, debiendo autorizar al
+concesionario solicitante la práctica de dichas revisiones en forma que se señala en la parte resolutiva.
+R e s u e l v o:
