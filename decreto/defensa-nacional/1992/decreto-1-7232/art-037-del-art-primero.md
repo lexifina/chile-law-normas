@@ -1,0 +1,1 @@
+Artículo 37.- Toda nave o artefacto naval que no pueda cumplir con lo dispuesto en el artículo anterior, deberá retener sus residuos a bordo y descargarlos en instalaciones de recepción aptas.- En caso que no las hubiere, la Dirección General podrá autorizar su eliminación de forma que no ocasionen daños o perjuicios en el medio ambiente marino.

@@ -1,0 +1,1 @@
+Artículo 3°.- Las excepciones a lo dispuesto en el artículo precedente, serán sólo las que expresamente se dispongan en el presente reglamento con el consentimiento previo de la Autoridad Marítima, quien designará y controlará, en todo caso, el lugar y forma como se procederá a efectuar alguna de dichas operaciones.

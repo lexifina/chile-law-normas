@@ -1,0 +1,1 @@
+Artículo 77.- La Dirección General estará facultada para eximir o modificar los requerimientos de equipos, dispositivos y sistemas obligatorios exigidos a las naves nacionales que trata el presente Capítulo, conforme a los Convenios Internacionales vigentes en Chile.

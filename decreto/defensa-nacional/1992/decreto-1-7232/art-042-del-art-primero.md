@@ -1,0 +1,1 @@
+Artículo 42.- Todo los buques y artefactos navales que naveguen o se encuentren en aguas sometidas a la jurisdicción nacional, estarán obligados a informar acerca de cualquier descarga de hidrocarburos que no se ajuste a las disposiciones del presente reglamento, y de toda falla o avería del buque o artefacto naval susceptible de provocar contaminación.

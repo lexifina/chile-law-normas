@@ -1,0 +1,1 @@
+Artículo 49.- Los petroleros nuevos para crudos, sólo podrán llevar el lastre adicional descrito en el artículo anterior, cuando los tanques de carga han sido lavados con crudos antes del zarpe de un puerto o terminal de descarga de hidrocarburos.

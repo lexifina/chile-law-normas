@@ -1,0 +1,1 @@
+Artículo 147.- La Dirección General podrá requerir de los establecimientos y faenas autorizadas para realizar descargas a las aguas sometidas a la jurisdicción nacional, toda la información que considere necesaria, durante la construcción o el funcionamiento de tales establecimientos o faenas.

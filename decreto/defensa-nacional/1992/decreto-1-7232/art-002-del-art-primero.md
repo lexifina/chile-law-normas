@@ -1,0 +1,1 @@
+Artículo 2°.- Se prohíbe absolutamente arrojar lastre, escombros o basuras y derramar petróleo o sus derivados o residuos, aguas de relaves de minerales u otras materias nocivas o peligrosas, de cualquier especie, que ocasionen o puedan ocasionar daños o perjuicios en las aguas sometidas a la jurisdicción nacional y en puertos, ríos y lagos.

@@ -1,0 +1,1 @@
+Artículo 89.- La inspección a que se refiere el artículo anterior deberá asegurar que los equipos e instalaciones, así como su distribución a bordo y los materiales empleados, cumplan plenamente con las prescripciones del presente reglamento.

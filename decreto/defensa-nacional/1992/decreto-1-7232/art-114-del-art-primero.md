@@ -1,0 +1,1 @@
+Artículo 114.- Las empresas que instalen o exploten instalaciones terrestre de recepción de mezclas oleosas en los puertos o terminales marítimos, o presten un servicio de recepción de mezclas o aguas contaminadas, deberán ser previamente autorizados por la Dirección General, para iniciar sus operaciones.
