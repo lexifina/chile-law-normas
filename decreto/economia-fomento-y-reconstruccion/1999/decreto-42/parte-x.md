@@ -1,17 +1,13 @@
 1. Prorrógase por otro período de cinco años las fórmulas tarifarias vigentes para obtener los precios unitarios y cargo fijo aplicables al suministro de agua potable y al servicio de alcantarillado de aguas servidas entregados por la Empresa de Servicios de Agua Valle Escondido S.A.
 1.1. Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF x IN1
-1.2. Cargo variable por consumo de agua potable en
-período no punta ($/m3): CVAP
+1.2. Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
 CVAP = CV1 x IN2 + CV4 x IN3
-1.3. Cargo variable por consumo de agua potable en
-período punta ($/m3): CVAPP
+1.3. Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
 CVAPP = CV2 x IN4 + CV5 x IN5
-1.4. Cargo variable por sobreconsumo de agua potable
-en período punta ($/m3): CVAPP2
+1.4. Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
 CVAPP2 = CV3 x IN6 + CV6 x IN7
-1.5. Cargo variable por servicio de alcantarillado
-de aguas servidas ($/m3): CVAL
+1.5. Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
 a) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, al 31 de diciembre de 1991, son los que a continuación se señalan:
 Variable Definición Valor
