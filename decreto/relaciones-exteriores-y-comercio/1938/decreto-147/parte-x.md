@@ -1,0 +1,3 @@
+Artículo X
+Se suprime en Chile para los tabacos, cigarros y cigarrillos importados de Cuba en conformidad a lo establecido en el artículo IV del presente Convenio, el recargo del 50 por ciento que grava los impuestos internos de los tabacos, cigarros y cigarrillos extranjeros respecto del impuesto interno, pagado por los mismos productos nacionales.
+Igualmente, se rebaja a 40 por ciento del precio de venta al consumidor el impuesto interno que pagará en Chile todo paquete de cigarros elaborados en Cuba, o en Chile con tabacos originarios de Cuba y cuyo precio de venta al consumidor en Chile, sea superior a dos pesos chilenos.
