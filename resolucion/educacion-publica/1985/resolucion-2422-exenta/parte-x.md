@@ -1,0 +1,4 @@
+Por Resolución Exenta Nº 2.422 de fecha 26 de Agosto de 1985 del Subsecretario de Educación Pública, se aprobaron las modificaciones a los planes y programas de estudios al Centro de Formación Técnica Instituto de Massachusets Limitada de Talca; de las carreras y títulos técnicos que se indican, para impartirse a contar de Agosto de 1985:
+Carrera: Secretariado Ejecutivo Bilingüe Título: Secretario (a) Ejecutivo (a) Bilingüe Carrera: Programación Computacional en Sistemas de Información
+Título: Técnico Programador Computacional en Sistemas de Información.
+Para optar al título correspondiente, los alumnos deberán aprobar todas las asignaturas del plan de estudio y cumplir con las normas de evaluación, promoción y titulación aprobadas por Resolución Exenta de Educación Nº 711 de 1983 modificada por Resolución Exenta de Educación Nº 1.615 de 1985, para el centro mencionado.-
