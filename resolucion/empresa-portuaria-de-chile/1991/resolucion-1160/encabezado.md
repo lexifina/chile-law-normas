@@ -1,3 +1,0 @@
-MODIFICA RESOLUCION N° 529 DEL 24.06.91 EN SU PUNTO 3
-Núm. 1.160.- Valparaíso, 25 de Noviembre de 1991.- Vistos: El D.S. (TT. y TT.) N° 125 de fecha 31.08.90, publicado en el Diario Oficial de fecha 11.01.91; los Artículos N°s. 4, 5, 6 y 12 del Decreto citado en el primer Visto; la Resolución N° 21 de fecha 18.01.91 que establece el Reglamento para los servicios que presta la Empresa; las facultades delegadas por Resolución N° 250 del 21.12.81, de la Dirección de la Empresa; y en virtud de las atribuciones que me han sido conferidas en mi calidad de Administrador de Puerto de Valparaíso, dicto la siguiente:
-Resolución:
