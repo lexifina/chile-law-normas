@@ -1,0 +1,2 @@
+Y POR CUANTO, el H. Congreso Nacional ha prestado su aprobación a la adhesión de Chile al mencionado Convenio, según consta en el oficio 2396, de 22 de septiembre de 1967;
+POR TANTO, vengo en aceptarlo y ratificarlo y en uso de la facultad que me confiere la Parte 16° del artículo 72° de la Constitución Política del Estado, dispongo y mando que se cumpla y se lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el Diario Oficial.
