@@ -1,0 +1,1 @@
+Artículo único: La calle denominada "Calle 1", ubicada en la Población Indus, entre Carrascal - Calle 7, en la comuna de Quinta Normal, Región Metropolitana de Santiago, pasará a denominarse "Doctor Héctor Lehuedé Alvarado".
