@@ -1,1 +1,1 @@
-Art. 35. Cada Director Provincial de Valparaíso, Santiago y Concepción, tendrá dos oficiales primeros y dos escribientes y un oficial primero y un escribiente los Directores Provinciales restantes del país.
+Art. 35. Cada Director Provincial de Valparaíso, Santiago y Concepción, tendrá dos Oficiales Primeros y dos Escribientes y un Oficial Primero y un Escribiente los Directores Provinciales restantes del país.

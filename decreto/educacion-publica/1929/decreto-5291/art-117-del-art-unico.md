@@ -1,1 +1,1 @@
-Art. 117. Los cursos de débiles mentales pasarán a integrar la Escuela Experimental de Desarrollo.
+Art. 117. Los Cursos débiles mentales pasarán a integrar la Escuela Experimental de Desarrollo.
