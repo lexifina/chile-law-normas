@@ -1,0 +1,1 @@
+1.- Prorrógase, a contar del 2 de mayo de 2002, por un período de dos años, los nombramientos de los señores Juan Barattini Carveli y Humberto Zaccarelli Sichel, como representantes del Consejo de Rectores de las Universidades Chilenas ante el Consejo de Calificación Cinematográfica.
