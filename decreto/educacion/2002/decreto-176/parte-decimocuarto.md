@@ -1,0 +1,2 @@
+Artículo Decimocuarto: Los gastos que se originen con ocasión de las labores del "Directorio de Ministros", serán de cargo del Presupuesto del Ministerio de Educación, hasta un máximo de $9.000.000.-
+(nueve millones de pesos), para el año 2002 y se imputarán al ítem: 09.01.09.22.17 de la ley Nº 19.774. Las gastos correspondientes a los siguientes años de funcionamiento se imputarán por acto administrativo posterior.
