@@ -1,0 +1,8 @@
+AUTORIZA CIRCULACION DE VEHICULOS EN LOS TERMINOS QUE SEÑALA
+Santiago, 18 de agosto de 2003.- Hoy se decretó lo que sigue:
+Núm. 704 exento.- Vistos: Los Oficios Ord. Nºs 86, 117 y 143, de 8 de abril, 8 de mayo y 30 de mayo, todos de 2003, del Sr. Defensor Nacional de la Defensoría Penal Pública; lo dispuesto en los artículos 1º y 3º del decreto ley Nº799, de 1974 y sus modificaciones; en el decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia; en el Oficio NºA779, de 5 de diciembre de 2001, del Ministerio del Interior; en el Oficio Circular Nº26, de 15 de abril de 2003, de los Ministerios de Hacienda e Interior y en la resolución Nº520, de 1996, de la Contraloría General de la República y sus modificaciones, y
+Considerando:
+Que las actuaciones del servicio de defensa penal pública se realizan en el marco del nuevo sistema de enjuiciamiento criminal que funciona de manera continua y permanente, la totalidad de los días del año, sin sujeción a horario formal, lo que implica que los servicios prestados adquieren la calidad de ininterrumpidos.
+Que con el objeto señalado, cada Defensoría Regional sólo cuenta con un solo vehículo fiscal para desarrollar la totalidad de las funciones asignadas, con la excepción de la Defensoría Nacional que dispone de dos vehículos, uno asignado al Jefe de Servicio y el otro a la Defensoría Nacional y sus unidades orgánicas.
+Que es necesario para el mejor cumplimiento de las funciones propias e inherentes al quehacer de la Defensoría Penal Pública, a nivel nacional y regional, como asimismo para mantener condiciones de seguridad y eficiencia en las diversas actuaciones de la prestación del servicio de defensa penal, contar con vehículos libres de restricciones.
+D e c r e t o:
