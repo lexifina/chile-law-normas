@@ -1,0 +1,6 @@
+# Ley 2.906: CONCEDE FONDOS PARA REPARAR LOS DAÑOS CAUSADOS POR EL ULTIMO TEMPORAL, DESTINANDO LA MAYOR PARTE A LA PROVINCA DE VALPARAISO, A LOS ESTABLECIMIENTOS DE BENEFICENCIA I A LOS DAMNIFICADOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=23583&idVersion=1914-07-30>
+- Date: 1914-07-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de julio de 1914 (1914-07-30); publicada en el Diario Oficial el 30 de julio de 1914, promulgada el 22 de julio de 1914)
+- Text layer: html
+- Units: 1
