@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA, EN CONDICIONES QUE SEÑALA, PERTENECIENTES AL INSTITUTO PROFESIONAL DE OSORNO
+Núm. 344 exento.- Santiago, 6 de Julio de 1993.-
+Considerando: Que, las autoridades del Instituto Profesional de Osorno requieren disponer en forma permanente de vehículos motorizados que les permita desempeñarse segura y oportunamente en las múltiples funciones docentes, administrativas, de extensión, difusión e investigación y en especial para todos los eventos regionales en que asiste el Rector en representación de dicho Instituto; y,
+Visto: Lo dispuesto en el Decreto Ley N° 799 de 1974; D.F.L. N° 12-2345 de 1979; Dictamen N° 36.835 de 1982 de la Contraloría General de la República; artículo 14° de la Ley N° 18.267; Decreto Supremo de Interior N° 1.407 de 1991; Ord. N° 690 de 1993 del Rector del Instituto Profesional de Osorno; Resolución N° 55, de 1992 de la Contraloría General de la República, y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
