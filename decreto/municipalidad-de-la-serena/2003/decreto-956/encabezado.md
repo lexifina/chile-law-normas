@@ -1,0 +1,6 @@
+MODIFICA ORDENANZA DE PARTICIPACION CIUDADANA
+Núm. 956.- La Serena, 11 de abril de 2003.- Vistos: La Constitución Política de Chile; lo establecido en los artículos 93, 63 letra i) y 65 letra j) del texto refundido de la ley Nº18.695, Orgánica Constitucional de Municipalidades; publicación en el Diario Oficial de fecha 6 de marzo del año 2000 de la Ordenanza de Participación Ciudadana, para la comuna de La Serena, aprobada mediante el decreto alcaldicio Nº291/00 de fecha 28 de enero del año 2000; el acuerdo unánime del Concejo Comunal obtenido en sesión ordinaria Nº485 de fecha 19 de marzo del año 2003.
+Considerando:
+1.- Que la I. Municipalidad de La Serena constantemente se encuentra desarrollando nuevas instancias de participación de la comunidad, siendo una de sus prioridades la de reafirmar al turismo como una actividad económica por excelencia para la comuna.
+2.- Decreto ley Nº889 de 17 de diciembre del año 2002 publicado en el Diario Oficial con fecha 27 de enero del año 2003, que nombra como "Comuna Turística" a la ciudad de La Serena, lo que significará un mayor flujo de recursos que irán en directo beneficio de la comunidad, y en uso de las facultades que me confiere la ley;
+D e c r e t o:
