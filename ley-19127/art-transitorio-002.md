@@ -1,0 +1,1 @@
+Artículo 2°.- Las disposiciones transitorias contenidas en la Ley N° 18.291 mantendrán plena vigencia hasta la fecha en que se produzca el ajuste total en la provisión y eliminación de plazas que en ellas se contempla.
