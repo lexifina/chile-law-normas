@@ -1,0 +1,1 @@
+Artículo 14º: Los propietarios, de propiedades ubicadas en pasajes sin salida que a la fecha de vigencia de esta ordenanza se encontraren cerrados, tendrán un plazo de treinta días, contados desde la fecha de publicación de la presente ordenanza, para regularizar su situación.
