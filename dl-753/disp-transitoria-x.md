@@ -1,0 +1,1 @@
+Artículo transitorio.- El presente decreto ley será aplicable a los conjuntos habitacionales que, a la fecha de su publicación, aún no hayan cumplido con los trámites prescritos en los artículos 1º, 2º y 3º de la ley Nº 6.977.
