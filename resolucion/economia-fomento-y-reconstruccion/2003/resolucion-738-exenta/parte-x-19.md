@@ -1,0 +1,1 @@
+Décimo noveno.- Una vez terminado el proceso de certificación del desembarque, el certificador se retirará del lugar de descarga, consignando en la agenda la hora de retiro, lo cual será ratificado por el usuario. Sin perjuicio de lo anterior, se deberá dar cumplimiento a los requerimientos vigentes en materia de egreso o salida de los recintos de descarga.
