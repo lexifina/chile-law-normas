@@ -1,0 +1,3 @@
+DELEGA ATRIBUCIONES QUE INDICA EN LOS SECRETARIOS REGIONALES MINISTERIALES DE BIENES NACIONALES
+Núm. 39.- Santiago, 20 de Diciembre de 1982.- Vistos: lo establecido en el D.L. N° 3.274, de 1980 y en el D.L. N° 1.028, de 1975,
+Resuelvo:
