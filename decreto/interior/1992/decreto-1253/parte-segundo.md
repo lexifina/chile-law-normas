@@ -1,0 +1,1 @@
+Artículo segundo: Nómbrase a don Hugo Fruhling Ehrlich, como integrante del Consejo Coordinador de Seguridad Pública, a contar de esta fecha, sin perjuicio de continuar desempeñándose en calidad de Secretario del mismo Consejo. El nuevo integrante del Consejo asumirá sus funciones de inmediato, sin esperar la total tramitación del presente decreto.
