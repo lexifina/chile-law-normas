@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA VOLUNTARIA A FUNCIONARIA QUE INDICA
+Santiago, 28 de noviembre de 2003.- Hoy se decretó lo que sigue:
+Núm. 259.- Vistos: Lo dispuesto en la ley 18.989, Orgánica del Ministerio de Planificación y Cooperación; la ley Nº 18.834, y las facultades que concede el artículo 32, de la Constitución Política de la República,
+D e c r e t o:
