@@ -1,0 +1,1 @@
+Artículo cuarto: Determínase que el presente decreto tendrá trámite extraordinario de urgencia, atendida la necesidad de disponer las medidas procedentes para acudir en auxilio de las personas y sectores damnificados.
