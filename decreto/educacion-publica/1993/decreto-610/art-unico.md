@@ -1,0 +1,1 @@
+Artículo único: Denomínanse "Escuela Básica Oscar Encalada Yovanovich", a la Escuela Básica D N° 567 de La Cisterna, comuna de La Cisterna; y "Escuela Básica Carlos Prats González", a la Escuela Básica D N° 141 de Huechuraba, comuna de Huechuraba, ambas de la provincia de Santiago, Región Metropolitana.
