@@ -1,0 +1,2 @@
+Segundo: Autorízase a la persona señalada en el numeral precedente para que, en el convenio que se suscriba en cumplimiento de lo dispuesto en el presente decreto, acepte estipulaciones en virtud de las cuales dicho convenio quede sometido al derecho o tribunales extranjeros.
+Igualmente, tales estipulaciones podrán disponer la renuncia a la inmunidad de ejecución, el señalamiento de domicilio y la designación de mandatario en el extranjero.
