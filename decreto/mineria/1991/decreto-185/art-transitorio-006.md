@@ -1,0 +1,1 @@
+Artículo 6°.- La División El Salvador de Codelco-Chile deberá instalar una red de monitoreo de calidad del aire para detectar y registrar las concentraciones ambientales de anhídrido sulfuroso y material particulado respirable en el Campamento de Potrerillos, 30 días después de la publicación de este Decreto.
