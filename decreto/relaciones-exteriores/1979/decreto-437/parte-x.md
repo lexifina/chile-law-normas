@@ -1,0 +1,1 @@
+Apruébese la Carta-Convenio suscrita por el Ministro de Relaciones Exteriores, Ministro de Salud Pública y la Organización Panamericana Mundial de la Salud, representada por el Director de la Oficina Sanitaria Panamericana, el 9 de Junio de 1979, para el Programa de Libros de Texto y Materiales de Instrucción (Ampliación del Programa de Libros de Texto de Medicina), Chile 8000.
