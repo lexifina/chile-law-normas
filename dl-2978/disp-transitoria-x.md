@@ -1,0 +1,2 @@
+Artículo transitorio.- Facúltase al Presidente de la República para que, dentro del plazo de un año, por decreto del Ministerio de Minería, el que deberá llevar además, la firma del Ministro de Hacienda, fije la Planta del Personal de la Comisión Nacional de Energía que regirá a contar del 1° de Julio de 1979.
+Corresponderá al Secretario Ejecutivo, mediante resolución y conforme a sus facultades del artículo 8° del D.L. No. 2.224, de 1978, encasillar discrecionalmente al personal de la Comisión en la Planta que se cree.
