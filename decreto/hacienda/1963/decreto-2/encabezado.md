@@ -1,0 +1,2 @@
+ESTATUTO ORGANICO DEL SERVICIO DE IMPUESTOS INTERNOS Decreto supremo Núm. 2.- Santiago, 15 de Febrero de 1963.- En uso de las facultades que me concede el artículo 1.o de la ley N.o 15.078, de 18 de Diciembre de 1962, y el artículo 72 de la Constitución Política del Estado, y teniendo presente las disposiciones contenidas en el D.F.L. N.o 190, de 25 de Marzo; D.F.L. N.o 338, de 6 de Abril, y D.S. N.o 7.297, de 15 de Julio, todos de 1960,
+apruebo el siguiente ESTATUTO ORGANICO DEL SERVICIO DE IMPUESTO INTERNOS
