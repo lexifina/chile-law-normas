@@ -1,0 +1,1 @@
+Artículo tercero: Diariamente, al mediodía oficial Continental, todos los medios de comunicación, difundirán la hora de la siguiente manera: 12.00 horas, Hora Oficial de Chile Continental y Antártica Chilena. 10.00 horas, Hora Oficial de Chile Insular Occidental.
