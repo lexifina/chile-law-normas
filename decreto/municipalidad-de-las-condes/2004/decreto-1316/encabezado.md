@@ -1,0 +1,3 @@
+APRUEBA LAS BASES ADMINISTRATIVAS Y TECNICAS DE LA LICITACION PUBLICA PARA LA CONTRATACION DEL DISEÑO Y DESARROLLO DE ESPECTACULOS PIROTECNICOS DE AÑO NUEVO
+Sección 1ª Nº 1.316.- Las Condes, 14 de abril de 2004.- Vistos y teniendo presente: La Municipalidad de Las Condes cada año realiza un espectáculo de juegos pirotécnicos el día 31 de diciembre con el fin de brindar a la comunidad un espacio para la celebración del nuevo año el que debe desarrollarse dentro de los más altos estándares de seguridad dado el gran número de personas que concurren; lo dispuesto en el decreto alcaldicio Sección 1ª Nº 3.228 de 2000 y en uso de las facultades que me han sido delegadas por decreto alcaldicio Sección 1ª Nº 3.257 del 15 de diciembre del 2000:
+D e c r e t o:
