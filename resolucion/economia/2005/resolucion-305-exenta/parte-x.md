@@ -3,12 +3,12 @@
 a) Sindicato de Trabajadores Independientes Buzos, Pescadores Artesanales, Algueros y Actividades Conexas de Tomé Quichiuto, Registro Sindical Unico: 08.06.043: 2.441 toneladas anuales, fraccionadas de la siguiente manera:
 - 2.319 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de agosto de 2005.
 - 122 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
-b) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines de la Caleta Puerto de Talcahuano (Hermandad Porteña), Registro Sindical Unico: 08.05.178: 251 toneladas anuales, fraccionadas de la siguiente manera:
-- 240 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de agosto de 2005.
-- 11 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
-c) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes (ITALMAR), Registro de Asociaciones Gremiales 392-8: 545 toneladas anuales, fraccionadas de la siguiente manera:
-- 518 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de agosto de 2005.
-- 27 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
+b) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines de la Caleta Puerto de Talcahuano (Hermandad Porteña), Registro Sindical Unico 08.05.178: 139,584 toneladas anuales de Anchoveta, fraccionadas de la siguiente manera:
+- 139,584 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de agosto de 2005;
+- 0 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
+c) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes (Italmar), Registro de Asociaciones Gremiales 392-8: 656,416 toneladas anuales de Anchoveta, fraccionadas de la siguiente manera:
+- 618,416 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de agosto de 2005;
+- 38 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
 d) Asociación Gremial de Productores Pelágicos, Armadores Artesanales (ARMAR), Registro de Asociaciones Gremiales 834-8: 2.307 toneladas anuales, fraccionadas de la siguiente manera:
 - 2.192 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de agosto de 2005.
 - 115 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
@@ -75,14 +75,14 @@ a) Sindicato de Trabajadores Independientes Buzos, Pescadores Artesanales, Algue
 - 2.814 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
 - 331 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
 - 166 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
-b) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines de la Caleta Puerto de Talcahuano (Hermandad Porteña), Registro Sindical Unico: 08.05.178: 341 toneladas anuales, fraccionadas de la siguiente manera:
-- 290 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
-- 34 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
-- 17 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
-c) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes (Italmar), Registro de Asociaciones Gremiales 392-8: 740 toneladas anuales, fraccionadas de la siguiente manera:
-- 629 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
-- 74 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
-- 37 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
+b) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines de la Caleta Puerto de Talcahuano (Hermandad Porteña), Registro Sindical Unico: 08.05.178: 140,469 toneladas anuales de Sardina común, fraccionadas de la siguiente manera:
+- 140,469 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
+- 0 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
+- 0 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
+c) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes (Italmar), Registro de Asociaciones Gremiales 392-8: 940,531 toneladas anuales de Sardina conún, fraccionadas de la siguiente manera:
+- 778,531 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
+- 108 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
+- 54 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
 d) Asociación Gremial de Productores Pelágicos, Armadores Artesanales (ARMAR), Registro de Asociaciones Gremiales 834-8: 3.129 toneladas anuales, fraccionadas de la siguiente manera:
 - 2.659 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
 - 313 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
