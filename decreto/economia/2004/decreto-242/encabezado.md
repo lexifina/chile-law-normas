@@ -1,0 +1,3 @@
+NOMBRA A DON LUIS ALFONSO MALLA GARATE COMO SECRETARIO REGIONAL MINISTERIAL DE ECONOMIA DE LA I REGION
+Núm. 242.- Santiago, 20 de septiembre de 2004.- Visto: Artículos Nºs. 3º, 7º, 14º de la ley Nº 18.834; Art. 19º de la ley Nº 19.185; artículo 61º de la ley Nº 19.175; DFL Nº 1/18.834 de 1990, de Economía; lo dispuesto en el artículo 62 del decreto supremo del Ministerio del Interior Nº 291, de 20 de marzo de 1993, que fija el texto refundido de la ley Nº 19.175, sobre Gobierno y Administración Regional; resolución Nº 520 de 1996, 117 de 2001 y 470 de 2003, todas de la Contraloría General de la República y antecedentes que se acompañan,
+Decreto:
