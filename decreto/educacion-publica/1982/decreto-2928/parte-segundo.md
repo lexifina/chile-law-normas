@@ -1,0 +1,1 @@
+Artículo segundo: El gasto que ocasiona el Convenio que se aprueba asciende al equivalente en moneda nacional de US$ 20.000 que se imputará al Item 09-13-00-25-31-001 del Presupuesto de la Junta Nacional de Jardines Infantiles, del año 1982.
