@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación de Reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Miguel A. Poduje Sapiaín, Ministro de Vivienda y Urbanismo.- Modesto Collados Núñez, Ministro de Economía, Fomento y Reconstrucción.- Luis Escobar Cerda, Ministro de Hacienda.
+Lo que transcribo a US. Para su conocimiento.- Dios guarde a US.- Luis Salas Romo, Subsecretario de Vivienda y Urbanismo.
