@@ -1,0 +1,4 @@
+1.- Sepárase el cargo de Secretario del Juzgado de Letras de Chanco, del de Notario - Conservador, servidos actualmente por doña Marta Gabriela Alvarado Agurto.
+2.- Otórgase a doña Marta Gabriela Alvarado Agurto un plazo de sesenta días a partir de la fecha de la total tramitación del presente decreto, para que opte ante la Corte de Apelaciones respectiva entre el cargo de Secretario y el de Notario - Conservador que se separan, continuando como titular del cargo elegido, sin necesidad de nuevo nombramiento.
+3.- Transcurrido el plazo de sesenta días, sin que el interesado haya ejercido el derecho de opción en la forma prescrita en el número anterior, se entenderá que continuará ejerciendo el cargo de Secretario del respectivo Juzgado de Letras, sin necesidad del nuevo nombramiento.
+4.- Ejercido el derecho de opción o vencido el plazo para hacerlo, la Corte de Apelaciones respectiva llamará a concurso para proveer el cargo vacante en la forma ordinaria.
