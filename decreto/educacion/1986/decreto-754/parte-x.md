@@ -1,0 +1,1 @@
+Desígnase, a contar desde el 1° de agosto del presente año, a don Héctor Herrera Cajas, Profesor de Estado, para que se desempeñe como Rector de la Universidad Metropolitana de Ciencias de la Educación, cargo vacante según lo señalado en el Decreto No. 753/86.
