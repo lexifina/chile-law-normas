@@ -1,0 +1,5 @@
+AUTORIZA A LA ENTIDAD DENOMINADA "DEUTSCHER ENTWICKLUNGSDIENST GEMEINNUTZIGE GESELLSCHAFT MIT BESCHRANKTER HAFTUNG (SERVICIO ALEMAN DE COOPERACION SOCIAL - TECNICA), PARA DESARROLLAR ACTIVIDADES EN EL PAIS
+Santiago, 28 de Julio de 1995.- Hoy se decretó lo que sigue:
+Núm. 776.- Vistos: estos antecedentes, lo dispuesto en el artículo 32, Nº 8 de la Constitución Política de la República; en el Decreto Supremo de Justicia Nº 924, de 1981; en el artículo 34 del Decreto Reglamentario Nº 110, publicado en el Diario Oficial de 20 de Marzo de 1979, y
+Considerando: Que la entidad denominada "Servicio Alemán de Cooperación Social-Técnica", debe contar a la brevedad con la autorización para desarrollar actividades en el país, para dar cumplimiento a sus fines destinados a contribuir a la cooperación entre la República Federal de Alemania y los países en desarrollo, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el artículo 23º inciso 3º del Reglamento sobre Concesión de Personalidad Jurídica,
+D e c r e t o:
