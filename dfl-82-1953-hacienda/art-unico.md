@@ -1,2 +1,1 @@
-Artículo único.- Suprímense los derechos de internación, de almacenaje, el impuesto de embarque y desembarque, los impuestos establecidos en el decreto de Hacienda N.° 2,772, de 18 de Agosto de 1943,- que fijó el texto refundido de las disposiciones sobre impuestos a la internación, producción y cifra de negocios, y en sus modificaciones posteriores y, en general, todo impuesto o derecho que se perciba por las Aduanas, que afecten a las mezclas vitamínicas destinadas a aumentar el valor nutritivo del pan, compuestas de Tiamina, riboflavina, niacina, fierro, calcio, etc.
-El presente decreto con fuerza de ley regirá desde la fecha de su publicación en el "Diario Oficial".
+Artículo único.- DEROGADO
