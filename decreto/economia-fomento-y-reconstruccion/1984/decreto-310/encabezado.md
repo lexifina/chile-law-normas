@@ -1,0 +1,6 @@
+ELIMINA Y ASIGNA VEHICULOS QUE INDICA A LA EMPRESA DE TRANSPORTE MARITIMO CHILOE - AYSEN LIMITADA
+Num. 310.- Santiago, 17 de Diciembre de 1984.- Visto: Decreto Ley Nº 799, de 1974, modificado por el DFL Nº 12-2.345 de 1979; circular Nº 9.277 de 1975, de la Contraloría General de la República; decreto de Economía Nº 38 de 1982, lo solicitado por la Corporación de Fomento de la Producción en su oficio Ord. Nº 6.864 de fecha 21 de Noviembre de 1984,
+Considerando:
+Que, la Empresa Filial de la Corporación de Fomento de la Producción, Transporte Marítimo Chiloé - Aysén Limitada, Transmarchilay Ltda, ha dado de baja algunos de los vehículos asignados para el cumplimiento de sus labores propias,
+Que, para la Empresa antes Citada, se hace necesario conceder la autorización para que otros vehículos puedan circular durante días de la semana, incluyendo Sábados en la tarde, Domingos y festivos, en atención a que es de vital importancia por el giro social de ella, como el desarrollo de las actividades productivas y de otro orden en las zonas en que actúa, presentándose por otra parte, constantemente, el requerimiento técnico para proveer de repuestos a las naves, atención de puertos de embarque y/o desembarque, efectuar visitas inspectivas a oficinas y agencias, traslado de funcionarios de la empresa o de inspectores navales o de seguros,
+Decreto:
