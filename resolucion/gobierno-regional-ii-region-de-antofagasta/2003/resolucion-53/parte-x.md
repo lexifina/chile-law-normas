@@ -1,0 +1,3 @@
+1. Promúlguese el "Plano Regulador de la comuna de Ollagüe" presentado por la I. Municipalidad de Ollagüe.
+2. Déjese sin efecto la resolución N° 007 de 21 enero de 2003.
+3. Archívense los originales de los Planos, Memoria Explicativa, Estudio de Factibilidad y Ordenanza Local correspondientes en el Gobierno Regional, una copia autorizada en el Conservador de Bienes Raíces de Calama, y una copia autorizada con planos aptos para ser reproducidos, en la Secretaría Regional Ministerial de Vivienda y Urbanismo y en la Dirección de Obras Municipales de Ollagüe, sin perjuicio de la venta de todos los antecedentes a cualquier interesado y efectúense las publicaciones legales.
