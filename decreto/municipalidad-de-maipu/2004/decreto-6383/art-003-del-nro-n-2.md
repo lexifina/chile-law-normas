@@ -1,0 +1,2 @@
+ARTÍCULO 3°.- Todas aquellas materias atingentes al desarrollo urbano que no se encontraren normadas en la presente Ordenanza se regirán por la normativa vigente (Ley General de Urbanismo y Construcciones, la Ordenanza General de Urbanismo y Construcciones, el Plan Regulador Metropolitano de Santiago y demás disposiciones legales y reglamentarias vigentes sobre la materia).
+Del mismo modo, en caso de conflicto entre las normas de la ordenanza local y la normativa vigente, primará esta última.

@@ -1,0 +1,1 @@
+ARTÍCULO 26º.- En la aplicación de los artículos 57° y 58° de la Ley General de Urbanismo y Construcciones, el Director de Obras Municipales verificará que las actividades desarrolladas en cada destino dado a la propiedad y su edificación sean efectivamente concordantes con los usos de suelo correspondientes.
