@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por el año 1985 el decretó supremo exento de Educación N° 77 de 1982, que aprobó planes y programas de estudio de Educación General Básica y programas de Educación Media modalidad humanístico-científica para adultos.
