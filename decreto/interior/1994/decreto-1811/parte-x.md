@@ -1,0 +1,1 @@
+Modifícase el Decreto N° 466, de 28 de Abril de 1992, del Ministerio del Interior, publicado en el Diario Oficial de 23 de septiembre de 1992, sustituyéndose, en el inciso cuarto del artículo segundo, la frase "equivalente de 100" por las expresiones "tope de 450".
