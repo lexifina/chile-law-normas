@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Mercedes Novoa, viuda del soldado de la Independencia don Diego Toro, una pension mensual de veinticinco pesos ($ 25), de la que disfrutará con arreglo a la lei de montepío militar i con esclusion de toda otra asignacion fiscal.
