@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Beneficencia y de Cultura Islámica", la que podrá usar también el nombre de "Centro de Cultura Islámica", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 24 de septiembre de 1997 y 26 de enero de 1998, otorgadas ante el Notario Público de Santiago, don Kamel Saquel Zaror.
