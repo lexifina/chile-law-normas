@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República de Chile, transcríbase a las Unidades Municipales que corresponda y archívese.- Manuel Rojas del Río, Alcalde.- Marcela Figueroa Astudillo, Secretaria Municipal (S).
