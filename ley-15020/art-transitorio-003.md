@@ -1,0 +1,1 @@
+Artículo 3°- El Vicepresidente Ejecutivo del Instituto de Desarrollo Agropecuario, hasta la fecha de vigencia de las nuevas Plantas de este organismo, tendrá la categoría y rentas de que disfrute el Vicepresidente Ejecutivo de la Corporación de la Reforma Agraria.
