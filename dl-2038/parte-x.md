@@ -1,0 +1,2 @@
+"Artículo único.- Autorízase, por gracia, a don Francisco Escudero Rondanelli para que reintegre imposiciones por los períodos 1º de Octubre de 1939 al 31 de Marzo de 1941, 1º de Mayo de 1941 al 31 de Diciembre de 1943 y desde el 16 de Abril de 1944 al 28 de Febrero de 1952.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por los períodos señalados, las que serán de cargo del interesado."
