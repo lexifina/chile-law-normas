@@ -1,0 +1,1 @@
+Artículo 2º.- Fíjase el plazo de doce meses, contados desde la fecha de vigencia de este Reglamento, para que los Viticultores Pisqueros que no se encuentren inscritos en el respectivo registro del Servicio Agrícola y Ganadero, se inscriban en él.
