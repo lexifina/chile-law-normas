@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar desde esta fecha, la renuncia al cargo, presentada por el Subsecretario de Carabineros señor Patricio Luis Cristián Morales Aguirre (RUN Nº 9.056.930-9).
+2º.- Nómbrase, a contar desde esta fecha, a don Felipe Harboe Bascuñán (RUN Nº 8.826.664-1), en el cargo de Subsecretario de Carabineros del Ministerio de Defensa Nacional, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
