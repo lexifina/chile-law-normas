@@ -1,0 +1,1 @@
+Por resolución Nº 1.081 de 8 de junio de 1999 de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 95110344, presentada por GONZALO ALEJANDRO CAMACHO SANTIBAÑEZ, para operar un centro de cultivo ubicado en Seno Aysén, comuna de Aysén, provincia de Aysén, XI Región.
