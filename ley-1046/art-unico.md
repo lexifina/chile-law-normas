@@ -1,0 +1,1 @@
+Artículo único. Concédese a la Sociedad denominada "Club Aleman de Valdivia" el permiso requerido por el artículo 556 del Código Civil para conservar, durante treinta años, la propiedad del bien raiz que posee en dicha ciudad.
