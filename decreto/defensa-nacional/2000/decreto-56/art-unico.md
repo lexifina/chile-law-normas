@@ -1,0 +1,2 @@
+Artículo único.- Intercálase en el artículo 43 del decreto (G) Nº77, de 1982, el siguiente inciso 4º, pasando los actuales incisos 4º y 5º a ser incisos 5º y 6º, respectivamente.
+''El Director General solicitará al Ministro de Defensa Nacional la convocatoria de la Comisión indicada en el inciso anterior, cuando deba resolver la exportación de material de uso bélico que al efecto se proponga efectuar por parte de personas naturales o jurídicas de carácter privada.''.
