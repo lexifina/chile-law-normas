@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el artículo 1º del D.S.
+Nº 105, de 1997, del Ministerio de Economía, Fomento y Reconstrucción, que fija la nominación de los miembros titulares y suplentes del Consejo Zonal de Pesca de la V, VI, VII, VIII y IX Regiones e Islas Oceánicas, de conformidad al artículo 152 de la Ley General de Pesca y Acuicultura, en el numeral que a continuación se indica:
+Numeral III Nº 4: El cargo de los representantes de los industriales de plantas procesadoras de productos pesqueros será ejercido por don Eric Peters Olhagaray, R.U.T. Nº 5.894.577-3, en calidad de titular y por don Víctor Mitrano Cabezas, R.U.T. Nº 6.027.270-0, en calidad de suplente.
