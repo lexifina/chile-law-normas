@@ -15,9 +15,9 @@ c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesa
 - 315 toneladas a ser capturadas en el período comprendido entre el 1º de abril y el 30 de junio de 2004.
 - 315 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2004.
 2. Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
-a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 3.200 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 2.560 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
-- 640 toneladas a ser capturadas en el periodo comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
+a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales Nº 156-10: 5.200 toneladas anuales, fraccionadas de la siguiente manera:
+- 4.560 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
+- 640 toneladas a ser capturadas en el período comprendido entre el 1º de agosto y el 31 de julio de 2004.
 b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Unico 10.04.214: 599 toneladas anuales las que se fraccionarán de la siguiente manera:
 - 479 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
 - 120 toneladas a ser capturadas en el período comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
@@ -68,11 +68,11 @@ c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesa
 - 46 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
 - 185 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
 2. Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
-a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 12.134 toneladas anuales.
-- 4.854 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
-- 1.213 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 30 de junio de 2004.
-- 1.213 toneladas a ser capturadas en el periodo comprendido entre el 1º de julio y el 30 de septiembre de 2004.
-- 4.854 toneladas a ser capturadas en el periodo comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
+a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales Nº 156-10: 10.134 toneladas anuales, fraccionadas de la siguiente manera:
+- 2.854 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
+- 1.213 toneladas a ser capturadas en el período comprendido entre el 1º de abril y el 30 de junio de 2004.
+- 1.213 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 30 de septiembre de 2004.
+- 4.854 toneladas a ser capturadas en el período comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
 b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Unico 10.04.214: 118 toneladas anuales.
 - 47 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
 - 12 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 30 de junio de 2004.
