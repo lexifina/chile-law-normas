@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA SOBRE CONDICIONES GENERALES PARA DETERMINAR TARIFAS DE ASEO, COBRO Y EXENCIONES Núm. 8.236.- Valparaíso, 29 de Diciembre de 1995.- Vistos: Lo dispuesto en los artículos 7 y siguientes del Decreto Ley N° 3.063 de 1974, Ley de Rentas Municipales, el Acuerdo N° 323 de 6 de Diciembre de 1995, del Concejo Municipal, la Resolución N° 55 de 1992 de la Contraloría General de la República; la Ley 18.695; el Decreto Alcaldicio N° 5710 de 26 de Septiembre de 1992, y en mi calidad de Alcalde de Valparaíso,
+D e c r e t o:
+Apruébase la siguiente "Ordenanza sobre Condiciones Generales para determinar Tarifas de Aseo, Cobro y Exenciones", en los términos que a continuación se indican:
