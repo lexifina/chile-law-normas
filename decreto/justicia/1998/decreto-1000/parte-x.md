@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de la Fundación Padre Alvaro Lavín'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 150-98 con fecha 10 de julio de 1998 y la escritura pública otorgada con fecha 28 de agosto de 1998, ante los Notarios Públicos de Santiago, don Rubén Galecio Gómez y don Raúl Iván Perry Pefaur, respectivamente.
