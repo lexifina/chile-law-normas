@@ -1,0 +1,1 @@
+Artículo 19º.- Los afiliados tendrán derecho a percibir la totalidad de los beneficios médicos que otorgue el Servicio, una vez aprobada la solicitud de incorporación y desde la fecha de afiliación. Los demás beneficios podrán solicitarse tres meses después de su ingreso al Servicio o dentro de los plazos establecidos en este reglamento.

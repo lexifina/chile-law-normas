@@ -1,0 +1,1 @@
+Artículo 18º.- Las cuotas que el afiliado adeude al Servicio por concepto de préstamos o créditos de casas comerciales no podrá exceder del 50% de la remuneración mensual imponible para pensiones del afiliado o de su pensión, según corresponda.

@@ -1,0 +1,1 @@
+Artículo 13º.- El Servicio, toda vez que sus recursos lo permitan, promoverá y financiará programas o actividades orientadas al desarrollo del perfil sociocultural, deportivo, recreativo y/o artístico de los afiliados y/o su grupo familiar.
