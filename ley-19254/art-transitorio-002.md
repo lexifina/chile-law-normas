@@ -1,0 +1,1 @@
+Artículo 2°.- A los funcionarios de planta, en actual servicio, no les serán exigibles los requisitos que establece el artículo 4°, para los efectos de ser encasillados en la misma planta a la cual pertenecen, en el respectivo servicio, ni para ser promovidos dentro de ella en el futuro.

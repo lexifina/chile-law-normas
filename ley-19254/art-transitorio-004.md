@@ -1,0 +1,1 @@
+Artículo 4°.- La fijación de las plantas y los encasillamientos que esteblece esta ley no serán considerados, en caso alguno, como causales de término de servicios, ni supresión o fusión de cargos ni, en general, cese de funciones o término de la relación laboral, para ningún efecto legal.
