@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1° y 4° del estatuto del Club Deportivo y Cultural "Universo", Unidad Vecinal N° 5, Comuna de Pudahuel, aprobados por Decreto Supremo de Interior N° 881 de 1984, y publicados en el Diario Oficial N° 32.047 de 1984, expediente 5374/84, Región Metropolitana.
