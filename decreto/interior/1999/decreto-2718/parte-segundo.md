@@ -1,0 +1,1 @@
+Artículo segundo: Concédese, por gracia, a cada una de las siguientes personas: Franco Andrés Gálvez Calderón, Rut 12.862.249-7; Luisa Noemí Riveros Varas, Rut 4.969.773-2, una pensión equivalente a un ingreso mínimo mensual.
