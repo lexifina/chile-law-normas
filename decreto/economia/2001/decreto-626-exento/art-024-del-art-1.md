@@ -1,0 +1,1 @@
+Artículo 24. El Servicio deberá, dentro de un plazo de 20 días de recibidos los antecedentes, requerir la información complementaria que estime necesaria. Esta exigencia se complementará con la realización de una visita para conocer en terreno los sistemas de vigilancia y control del país exportador, la que será de costo del interesado en el reconocimiento.

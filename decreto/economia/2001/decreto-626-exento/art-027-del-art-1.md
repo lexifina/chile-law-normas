@@ -1,0 +1,2 @@
+Artículo 27. El Servicio deberá revisar el reconocimiento de la Autoridad Oficial cada 2 años y, en todo caso, cuando se produzca un cambio en la condición epidemiológica en las enfermedades de alto riesgo. Para tales efectos, el Servicio requerirá la información adicional que estime necesaria.
+El Servicio podrá solicitar, anualmente, a la Autoridad Oficial, información actualizada de la condición sanitaria del país.

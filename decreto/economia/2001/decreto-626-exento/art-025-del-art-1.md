@@ -1,0 +1,2 @@
+Artículo 25. La resolución de reconocimiento o su rechazo se emitirá en el plazo de 60 días contados desde la recepción de la totalidad de los antecedentes requeridos y habiéndose efectuado la visita a que se refiere el artículo 24.
+El rechazo del reconocimiento será notificado por el Servicio, remitiendo a la Autoridad Oficial, conjuntamente con la resolución correspondiente, el informe técnico en que se fundamenta.

@@ -1,0 +1,1 @@
+Artículo 26. El Servicio mantendrá a disposición del público el listado actualizado de países cuya Autoridad Oficial ha sido reconocida y de los centros de cultivo acreditados por la Autoridad Oficial para la exportación de especies hidrobiológicas destinadas al territorio nacional.
