@@ -1,0 +1,28 @@
+1º.- Determínase, que los Servicios de Salud podrán autorizar sanitariamente a los establecimientos o actividades que a continuación se indican, sin practicar una inspección previa del establecimiento:
+- Almacén de abarrotes
+- Bares
+- Bodegas de frutos del país
+- Boites
+- Botillerías y depósitos de vinos y licores
+- Cafeterías
+- Discotheques
+- Drive-In
+- Envasadoras de alimentos y especias
+- Envasadoras de té y café
+- Fábricas de almidones y derivados
+- Fábricas de bebidas alcohólicas
+- Fábricas de churros
+- Fábricas deshidratadoras de vegetales
+- Fábricas de fideos y productos similares
+- Fábricas de galletas, queques, barquillos
+- Fábricas de harinas (molinos)
+- Fábricas de levaduras
+- Fábricas de mote
+- Fábricas de pan
+- Fábricas y refinadoras de azúcar
+- Frigoríficos
+- Puestos de mote, de pan, quioscos, puestos y casetas de
+- productos envasados
+- Tostadurías y venta de harina tostada
+- Verdulería y fruterías
+2º.- Declárase, que lo anterior no implica, en ningún caso, que dichos establecimientos o actividades queden marginados del control sanitario que deben ejercer a su respecto los Servicios de Salud, conforme a la normativa vigente en la materia.
