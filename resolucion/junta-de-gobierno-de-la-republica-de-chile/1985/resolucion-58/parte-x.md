@@ -1,0 +1,1 @@
+Pónese término a la designación del Coronel de Carabineros señor Jorge Portilla Carvajal como Miembro de la Tercera Comisión Legislativa, efectuada mediante resolución N° 47 Ex., de esta entidad, de fecha 19 de Marzo de 1984.
