@@ -1,0 +1,1 @@
+Primero: Autorízase la caza de liebre europea (Lepus capensis), en la Región de Aysén, y la caza de liebre europea (Lepus capensis) y conejo europeo (Oryctolagus cuniculus) en la XII Región, en y desde caminos públicos.
