@@ -1,0 +1,1 @@
+Articulo 5.o- La Corporación de la Vivienda informará a la Superintendencia de Compañías de Seguros, Sociedades Anónimas y Bolsas de Comercio y a la Superintendencia de Bancos, según corresponda en el mes de Abril de cada año, acerca de las sumas destinadas por cada institución a cumplir con esta obligación, el número de cuotas adquiridas y la fecha de cada inversión.
