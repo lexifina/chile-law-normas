@@ -1,0 +1,1 @@
+Artículo 1º.- Los profesionales actualmente en posesión del carnet profesional de pedicuros, otorgados en conformidad a la ley Nº 9.613 y Nº 10.143, para continuar ejerciendo deberán solicitar su inscripción en el Registro Nacional de Podologista del Servicio Nacional de Salud.
