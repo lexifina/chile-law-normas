@@ -1,0 +1,1 @@
+Art. 6.° El Presidente de la República dictará, con audiencia de la Corte Suprema un Reglamento para el correcto funcionamiento de este Tribunal i otro para el correcto funcionamiento de las Cortes de Apelaciones.

@@ -1,0 +1,1 @@
+Art. 3.° Miéntras se dicta la lei jeneral de aranceles judiciales, los derechos que perciben el secretario i los relatores de la Corte Suprema, conforme al arancel vijente, se cobrarán elevados al duplo desde la promulgacion de la presente lei.
