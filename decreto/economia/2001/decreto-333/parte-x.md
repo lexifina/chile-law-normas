@@ -68,10 +68,7 @@ aguas servidas. 152,12
 CV8 Cargo variable por disposición de
 aguas servidas, sin tratamiento 22,63
 c. Polinomios de indexación
-IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10,
-IN11, IN12, IN13, IN14, IN15, IN16: polinomios de
-indexación de tarifas. Se calculan utilizando la
-siguiente fórmula general:
+IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, IN15, IN16: polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
 INi = ai x IIPC + bi x IIPMN + ci x IIPMI
 donde:
 IIPC : Indice del Indice de Precios al Consumidor,
@@ -150,8 +147,7 @@ La definición de los grupos es la siguiente:
 Grupo 1: pH y temperatura.
 Grupo 2: Sólidos suspendidos y sólidos disueltos.
 Grupo 3: DBO5, aceites y grasas, Cn y B.
-Grupo 4: Cd, Ni, Pb, Cu, Al, Mn, Cr total, Cr+6,
-P total, nitrógeno amoniacal, sulfuros y sulfatos.
+Grupo 4: Cd, Ni, Pb, Cu, Al, Mn, Cr total, Cr+6, P total, nitrógeno amoniacal, sulfuros y sulfatos.
 Grupo 5: PE.
 Grupo 6 : As y Hg.
 Grupo 7 : HC
@@ -252,8 +248,7 @@ En caso que los sistemas de producción incorporen la fluoruración del agua pot
 Se podrá cobrar un aporte reembolsable de AFRD pesos por metro cúbico de capacidad de distribución de agua potable.
 4.3. Aporte de financiamiento reembolsable por capacidad de recolección de aguas servidas ($/m3).
 Se podrá cobrar un aporte reembolsable de AFRR pesos por metro cúbico de capacidad de recolección de aguas servidas.
-4.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3)
-Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
+4.4. Aporte de financiamiento reembolsable por capacidad de disposición de aguas servidas ($/m3) Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capacidad de disposición de aguas servidas.
 Si la disposición se efectúa con tratamiento, el costo de capacidad del sistema de disposición se incrementará en 1.472 pesos por metro cúbico para los sistemas de las localidades de Cabrero, Concepción, Coronel, Chiguayante, Dichato, Florida, Hualqui, Laja, Lirquén, Los Angeles, Lota, Monte Aguila, Mulchén, Nacimiento, Negrete, Penco, Quilaco, Quilleco, San Pedro, San Rosendo, Santa Bárbara, Santa Juana, Talcahuano, Tomé, Tucapel, Yumbel, Arauco, Carampangue, Cañete, Contulmo, Curanilahue, Ramadillas, Lebu, Los Alamos, Cerro Alto y Tres Pinos, y en 2.249 pesos por metro cúbico para los sistemas de las localidades de Bulnes, Cobquecura, Coelemu, Coihueco, Chillán, El Carmen, Huépil, Ninhue, Ñipas, Pemuco, Quillón, Quirihue, Rafael, San Carlos, Santa Clara, San Ignacio y Yungay.
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el período punta, por los montos de aporte establecidos en el punto 3.
 Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios del Bío Bío S.A. en la forma que establece el decreto supremo Nº453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
