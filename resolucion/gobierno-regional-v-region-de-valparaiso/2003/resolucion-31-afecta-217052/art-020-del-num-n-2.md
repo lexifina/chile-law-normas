@@ -1,0 +1,3 @@
+Artículo 20: En los terrenos cuya pendiente no supere el 30% en ninguna de sus partes, las rasantes se aplicarán en los deslindes con los predios vecinos y con las calles o espacios públicos que enfrenten.
+Cuando se trate de terrenos o espacios cuya pendiente sea superior a un 30%, y se encuentren bajo el nivel de la solera, se aplicará una rasante paralela al nivel de la misma de una altura de 1,50 metros, tomada en el punto medio del frente predial correspondiente.
+En cualquiera de los casos señalados, deberán respetarse las normas de distanciamiento establecidas para cada una de las zonas establecidas en la presente ordenanza.

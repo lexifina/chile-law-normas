@@ -1,0 +1,2 @@
+Artículo 13: Los proyectos de subdivisión, loteo y urbanización, deberán elaborarse sobre planos de levantamiento topográfico, de acuerdo a lo dispuesto en los artículos 3.1.2, 3.1.4 de la Ordenanza General de Urbanismo y Construcciones.
+Para permisos de edificación de obra nueva, se deberán presentar al Director de Obras los antecedentes, en conformidad a lo dispuesto en el artículo 5.1.6 de la Ordenanza General de Urbanismo y Construcciones.
