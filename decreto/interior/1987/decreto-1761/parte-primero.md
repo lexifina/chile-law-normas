@@ -1,0 +1,1 @@
+Artículo Primero: Apruébanse las modificaciones introducidas en los artículos 1º y 4º de los Estatutos del Club Deportivo "Juventud Unión Estrella Blanca", Unidad Vecinal Nº 4, (ex - Unidad Vecinal 48), de la Comuna de Pudahuel, aprobados por Decreto Supremo de Interior Nº 933 de 1982, y publicados en el Diario Oficial Nº 31.357 de 1982, Expediente 3.763/82, Región Metropolitana.
