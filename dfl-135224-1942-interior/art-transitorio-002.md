@@ -1,0 +1,1 @@
+Artículo 2.o Los consejeros designados por las Cámaras serán renovados dentro de un año. Si a la fecha de vigencia del presente decreto alguno de estos consejeros hubiere cumplido dos años o más en sus funciones, se comunicará este hecho a la Cámara respectiva para su pronunciamiento.

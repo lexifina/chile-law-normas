@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese e insértese en el Boletín de Leyes y Decretos del Gobierno.- J. A. RIOS M.- Raúl Morales.- Benjamín Matte. - Pedro Alvarez. - Alfredo Duhalde. - Fernardo Moller, por sí y por el Ministro de Obras Públicas y Vías de Comunicación. - Leonidas Leyton. - Dr. M. Etchebarne. - Pedro Poblete V.
