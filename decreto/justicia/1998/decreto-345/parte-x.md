@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Comedor Acogedor de la Mujer Trabajadora, Sector Patronato", la que podrá usar también el nombre de "O.N.G. Codemu", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Repertorio Nº 1001, con fecha 4 de marzo de 1998, ante el Notario Público de Santiago don Félix Jara Cadot.
