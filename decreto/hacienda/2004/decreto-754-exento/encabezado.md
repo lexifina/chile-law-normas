@@ -1,0 +1,4 @@
+ESTABLECE MEDIDA DE SALVAGUARDIA PROVISIONAL A LAS IMPORTACIONES DE MERCANCIA QUE SEÑALA
+Núm. 754 exento.- Santiago, 9 de diciembre de 2004.- Vistos: el oficio reservado Nº CD 128, de 7 de diciembre de 2004, del Presidente de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, el acta de la sesión Nº 268 de la misma Comisión celebrada con fecha 3 de diciembre de 2004, y sus antecedentes; y
+Teniendo presente: lo dispuesto en el artículo 9 de la ley Nº 18.525; en el decreto supremo Nº 909, del Ministerio de Hacienda, de 1999; en el Nº 1 de la Parte VI del artículo primero del decreto supremo Nº 19, del Ministerio Secretaría General de la Presidencia de la República, de 2001; y en la resolución Nº 520, de la Contraloría General de la República, dicto el siguiente:
+Decreto:
