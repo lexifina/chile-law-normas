@@ -1,0 +1,1 @@
+Artículo décimo quinto: La certificación de la concurrencia de circunstancias que ameriten la exención total o parcial de la tarifa, deberá basarse en las condiciones socioeconómicas de los solicitantes, tomando en consideración los indicadores nacionales de estratificación de la pobreza.

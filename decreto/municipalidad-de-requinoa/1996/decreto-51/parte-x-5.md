@@ -1,0 +1,3 @@
+Artículo quinto: La Dirección de Administración y Finanzas con el apoyo de otras direcciones, prepararán el estudio del costo real del servicio de aseo, indicando las tarifas respectivas y lo propondrán al Sr. Alcalde y al Honorable Concejo Municipal, dentro del mes de octubre de cada año.
+Para la determinación de las tarifas, se deberá considerar los costos directos e indirectos.
+Gastos en disposicion final de la basura: que comprenden los de relleno sanitario u otros sistemas; cualquier otro gasto o inversión no contemplado en los items anteriores y que sean necesarios para la adecuada marcha, mejoramiento y ampliación del servicio.

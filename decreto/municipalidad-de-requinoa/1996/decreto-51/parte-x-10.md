@@ -1,0 +1,1 @@
+Artículo décimo: Si la Municipalidad tuviese convenio con S.I.I., deberá comunicar a dicho servicio, antes del 15 de noviembre de cada año, las tarifas determinadas, como asimismo aquellos roles que estando afectos a impuesto territorial, deberán quedar exentas total o parcialmene del derecho de aseo domiciliario.
