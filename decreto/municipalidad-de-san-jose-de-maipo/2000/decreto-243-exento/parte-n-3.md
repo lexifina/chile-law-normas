@@ -1,0 +1,1 @@
+3.- La Dirección de Desarrollo Comunitario, una vez efectuada la publicación referida, deberá preparar los antecedentes que dicen relación con el artículo transitorio de la presente ordenanza y remitirá copia de la publicación a todos los establecimientos educacionales de la comuna.
