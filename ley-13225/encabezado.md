@@ -1,0 +1,3 @@
+DECLARA QUE LA ENFERMEDAD CONTRAIDA POR EL EX SARGENTO 1.O DON EUFRASIO CRUZ GONZÁLEZ, CONSTITUYE INUTILIDAD DE SEGUNDA CLASE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
