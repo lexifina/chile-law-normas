@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para que invierta hasta la cantidad de doscientos sesenta i cinco mil pesos ($ 265,000,) en atender al mayor gasto que se ocasione durante los meses de Noviembre i Diciembre de 1916 en el servicio de alimentacion de reos.
