@@ -1,0 +1,3 @@
+Apruébase en los términos y para los fines que se indican, las precisiones a las normas de los siguientes Planes Seccionales Reguladores de la Comuna de Villa Alemana:
+1.- Implementación del Uso de Suelo para equipamiento de nivel local y comunal en el área habitacional y uso de suelo habitacional en zona Planta de Tratamiento Esval, del Plan Seccional Norponiente ''El Mirador'', aprobado por D.S. 404 de 1972.
+2.- Se precisa en un 24% el equipamiento y emplazamiento comercial y comunitario en la esquina de Madrid y El Naranjo, quedando el resto del área destinado a habitación entre calles Madrid, Gruhne, Fabres y El Naranjo del Plan Seccional Norponiente ''Armat'', aprobado por D.S. 299 de 1978.
