@@ -1,0 +1,2 @@
+Anótose, tómese razón y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Juan Agustín Figueroa Yávar, Ministro de Agricultura.- Enrique Silva Cimma, Ministro de Relaciones Exteriores.- Patricio Rojas Saavedra, Ministro de Defensa Nacional.- Luis Alvarado Constela, Ministro de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Maximiliano Cox Balmaceda, Subsecretario de Agricultura.
