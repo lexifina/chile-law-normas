@@ -1,0 +1,1 @@
+Artículo transitorio.- El decreto supremo a que se refiere el nuevo inciso quinto del artículo 54 del decreto N° 294, de 1984, del Ministerio de Obras Públicas, que se intercala por la letra d) del artículo 1°, deberá dictarse dentro del plazo de 90 días, contado desde la fecha de publicación de esta ley.".
