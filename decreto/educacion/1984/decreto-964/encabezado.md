@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO QUE INDICA Y DESIGNA A LA PERSONA QUE SEÑALA, REPRESENTANTE DEL PRESIDENTE DE LA REPUBLICA ANTE JUNTA DIRECTIVA DE LA UNIVERSIDAD DE SANTIAGO DE CHILE
+N° 964.- Santiago, 28 de Noviembre de 1984.- Considerando: La renuncia voluntaria presentada por don José María Navasal González al cargo de representante del Presidente de la República ante la Junta Directiva de la Universidad de Santiago de Chile, y la necesidad de proceder a su reemplazo, y Visto: Lo dispuesto en los artículos 16° y 17° del DFL N° 149 de 1981 y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
