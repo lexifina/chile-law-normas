@@ -1,0 +1,1 @@
+FIJA NORMAS POR LAS QUE SE REGIRA EL DEPARTAMENTO DE INDEMNIZACIONES DE OBREROS MOLINEROS Y PANIFICADORES Núm. 310.- Santiago, 1.o de Abril de 1960.- En uso de las facultades que me confiere la ley N.o 13,305, de 6 de Abril de 1959, vengo en dictar el siguiente Decreto con fuerza de ley:
