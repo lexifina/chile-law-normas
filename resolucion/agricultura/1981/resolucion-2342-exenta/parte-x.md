@@ -1,0 +1,1 @@
+1.- Autorízase como método oficial en la determinación de sustancias colorantes para los productos afectos a la ley 17.105, además del método de Arata en uso, el procedimiento de adsorción mediante óxido de aluminio (alúmina).
