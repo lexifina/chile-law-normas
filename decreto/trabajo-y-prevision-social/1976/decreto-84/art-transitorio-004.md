@@ -1,0 +1,1 @@
+Artículo 4°- Los actuales afiliados a las comisiones citadas en el artículo anterior pasarán sin previo trámite a ser afiliados al Servicio de Bienestar de que trata el Reglamento, conservando, para todos los efectos reglamentarios, la antigüedad que tenían antes de la fusión.
