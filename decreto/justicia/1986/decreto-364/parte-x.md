@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Submarinistas Valparaíso, Quinta Región", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de septiembre de 1984 y 08 de abril de 1986, otorgadas ante los Notarios Públicos de Valparaíso, don Atilio Ramírez Alvarado y don Juan Carrasco Acuña, suplente de este último, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
