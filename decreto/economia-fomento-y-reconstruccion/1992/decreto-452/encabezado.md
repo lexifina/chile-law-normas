@@ -1,0 +1,8 @@
+AUTORIZA Y REGLAMENTA LA SUBASTA DE PERMISOS EXTRAORDINARIOS DE PESCA PARA LA UNIDAD DE PESQUERIA DEL RECURSO BACALAO DE PROFUNDIDAD, EN AREA DE PESCA SEÑALADA EN DS N° 328 DE 1992
+Núm. 452.- Santiago, 3 de Septiembre de 1992.- Visto: Lo solicitado por la Subsecretaría de Pesca; el artículo 32 N° 8 de la Constitución Política de la República; lo dispuesto en la Ley General de Pesca y Acuicultura N° 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por DS N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el DS N° 328, de 1992, del Ministerio de Economía, Fomento y Reconstrucción; la ley 19.106; el DFL N° 5, de 1983; el DFL N° 252, de 1960; la ley 10.336.
+Considerando:
+Que el DS N° 328, de 1992, del Ministerio de Economía, Fomento y Reconstrucción declaró a la unidad de pesquería del recurso Bacalao de profundidad (Dissostichus eleginoides) en el área de pesca que indica, en Régimen de Pesquería en Desarrollo Incipiente;
+Que de acuerdo a lo dispuesto en el artículo 40 de la Ley General de Pesca y Acuicultura, la aplicación del Régimen de Pesquería en Desarrollo Incipiente permite adjudicar en pública subasta el derecho a capturar el recurso bacalao de profundidad;
+Que la Ley General de Pesca y Acuicultura ha dispuesto que un reglamento determine los procedimientos de la subasta y el establecimiento de cortes en los derechos a subastar.
+Decreto:
+REGLAMENTO SUBASTA DE PERMISOS EXTRAORDINARIOS DE PESCA DEL RECURSO BACALAO DE PROFUNDIDAD EN EL AREA DE PESCA DE SU UNIDAD DE PESQUERIA, SEÑALADA EN EL DS N° 328, DE 1992 DEL MINISTERIO DE ECONOMIA, FOMENTO Y RECONSTRUCCION
