@@ -1,0 +1,5 @@
+1. Acéptase a contar del 10 de septiembre de 1988, la renuncia no voluntaria presentada por don Jorge Fernando Torres Rojas (RUN. No. 2.773.650-5), al cargo de Secretario Regional Ministerial de la III Región de Atacama, Nivel II, EUR. 6°, del Escalafón de Directivos de este Ministerio de Bienes Nacionales.
+2. Nómbrase a contar desde esta fecha, a don Roberto Omar Labra Campos (RUN No. 4.691.590-9), como Secretario Regional Ministerial de Bienes Nacionales de la III Región de Atacama, Nivel II, EUR. 6°, del Escalafón de Directivos de esta Repartición.
+3. La persona antes indicada, tendrá derecho a percibir un 80% de la asignación profesional establecida en el DL No. 479 de 1974, y sus modificaciones posteriores.
+4. El Sr. Labra Campos, asumirá sus funciones de inmediato, por razones impostergables de buen servicio y deberá rendir caución conforme a lo dispuesto en el artículo 68 de la Ley No. 10.336 de 1964.
+5. El gasto que demande este nombramiento, deberá imputarse al ITEM: 14 01 01 21 01 001 "Personal de Planta", del Presupuesto del Ministerio de Bienes Nacionales vigente para el año 1988.
