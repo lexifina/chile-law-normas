@@ -1,0 +1,2 @@
+1.- Desígnase al Dr. Claudio Farah Meza, Subdirector Médico del Servicio de Salud Araucanía, como Secretario Regional Ministerial de Salud de la IX Región, en tercer orden de subrogancia, a contar del 04 de Febrero de 1991, en ausencia o impedimento del titular o del primer o segundo subrogante.
+2.- El Secretario Regional Ministerial subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de esta resolución.
