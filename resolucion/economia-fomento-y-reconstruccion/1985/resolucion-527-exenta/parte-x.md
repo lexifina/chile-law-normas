@@ -72,24 +72,57 @@ En cada hoja del formulario debe estamparse el nombre o sigla del laboratorio o 
 4.3 De las solicitudes.
 4.3.1 Las solicitudes de certificación que los interesados presenten a los laboratorios o entidades de certificación, deberán contener al menos la información señalada en el facsímil del Anexo C, que forma parte de la presente resolución.
 4.3.2 La solicitud con sus antecedentes debe quedar archivada en el laboratorio o entidad de certificación, en carácter de reservado.
-5.- PROCEDIMIENTO ESPECIAL DE CERTIFICACION.
+5. PROCEDIMIENTO ESPECIAL DE CERTIFICACION
 5.1 Productos de gas con certificación de origen.
-Los productos de gas importados que cuentan con certificación de origen, de acuerdo a lo estipulado en el punto 5.2 de la presente resolución, deberán ser certificados por un laboratorio o entidad de certificación autorizado por SEC en Chile. A estos productos só1o se les efectuará los análisis y/o ensayos necesarios para verificar el cumplimiento de los defectos críticos que estipule la norma o especificación técnica respectiva, pero al menos se les efectuarán los análisis y/o ensayos básicos estipulados en 6, de la presente resolución.
-En este caso, antes de iniciar los trámites de importación, el interesado deberá entregar en la Superintendencia las normas o especificaciones técnicas de origen bajo las cuales se fabrica el producto de gas, e informará la procedencia del certificado y marca de conformidad.
-La Superintendencia, cuando corresponda, podrá aceptar dichas normas o especificaciones técnicas y el certificado de conformidad y marca de conformidad del organismo de certificación o entidad de certificación del país de origen, para lo cual dicho organismo o entidad previamente deberá ser reconocido por SEC, según lo indicado en 5.2 de la presente resolución.
+Los productos de gas importados que cuenten con certificación de origen, de acuerdo a lo estipulado en el punto 5.4, deberán ser certificados por un Laboratorio o Entidad de Certificación autorizado por SEC en Chile, según el procedimiento prescrito en el punto 5.5 de la presente resolución exenta. A estos productos, siempre y cuando las normas o especificaciones técnicas usadas para la certificación sean a lo menos equivalente a las establecidas por SEC, sólo se le efectuarán los siguientes análisis y/o ensayos, dependiendo del tipo de certificación de origen:
+5.1.1 Certificado de conformidad o marca de conformidad con norma.
+Los productos de gas que cuenten con certificado de conformidad o marca de conformidad con norma otorgado por un Organismo Nacional de Normalización que opera como Organismo de Certificación o a través de Laboratorios o Entidades de Certificación autorizados por éstos para emitir certificados de conformidad o marca de conformidad, se le efectuarán a lo menos los análisis y/o ensayos básicos estipulados en el punto 6 de la presente resolución.
+5.1.2 Sello de Calidad.
+Los productos de gas que cuenten con sello de calidad otorgado por un Laboratorio o Entidad de Certificación deberán ser sometidos a lo menos a los análisis y/o ensayos necesarios para verificar el cumplimiento de los defectos críticos contemplados en las normas o especificaciones técnicas respectivas y los análisis y/o ensayos básicos estipulados en el punto 6 de la presente resolución.
 5.2 Reconocimiento de la certificación de origen.
-Para su reconocimiento, los organismos de certificación o entidades de certificación extranjeros que emiten certificados de conformidad y marcas de conformidad, deberán presentar a la Superintendencia los antecedentes que se detallan a continuación:
-a) Reconocimiento de su actividad de certificación en el país de origen.
-b) Normas o especificaciones técnicas utilizadas para la certificación de cada producto de gas que se indique en e).
-c) Nómina de productos de gas a los cuales otorga certificado de conformidad y marca de conformidad, que interesa aprobar para su comercialización en el país.
-d) Procedimiento seguido para el otorgamiento de certificado de conformidad y marca de conformidad.
-e) Distintivo de la marca de conformidad.
+5.2.1 Organismos Nacionales de Normalización.
+Se reconocerá sin trámite previo a todos los Organismos Nacionales de Normalización, miembros de la Organización Internacional de Normalización, ISO. En esta caso, SEC a petición del interesado sólo procederá a homologar las normas y a notificar al organismo, de acuerdo a lo señalado en el punto 5.3 y 5.4 respectivamente.
+5.2.2 Laboratorios o Entidades de Certificación.
+Para su reconocimiento en Chile, éstos deberán presentar en SEC los antecedentes que se detallan a continuación:
+a) Reconocimiento de su actividad de certificación en el país de origen;
+b) Normas o especificaciones técnicas utilizadas para la certificación de cada producto de gas que se indique en c), las que serán homologadas según 5.3;
+c) Nómina de productos de gas a los cuales otorga sello de calidad, que interesa aprobar para su comercialización en el país;
+d) Procedimiento seguido para el otorgamiento del sello de calidad, y
+e) Distintivo del sello de calidad.
+5.3 Homologación de las normas.
+La homologación de las normas o especificaciones técnicas para la certificación de los productos de gas con certificación de origen será realizada por la Superintendencia. No obstante lo anterior, los Laboratorios o Entidades de Certificación autorizados por SEC en Chile, podrán proponer a SEC para su visación la homologación de dichas normas o especificaciones técnicas.
+Para la homologación, los interesados deberán entregar las normas o especificaciones técnicas respectivas en español, o en su defecto en inglés o francés.
+5.4 Autorización de la certificación de origen.
+5.4.1 Organismos Nacionales de Normalización.
+La certificación de origen otorgada por los Organismos Nacionales de Normalización serán autorizados, según lo soliciten, para uno o más productos de gas, mediante resolución exenta, la que deberá ser publicada en el Diario Oficial por cuenta del interesado. Posterior a dicha publicación SEC notificará tal autorización al organismo correspondiente.
+5.4.2 Laboratorios o Entidades de Certificación.
+En este caso, la autorización será otorgada mediante resolución exenta y su publicación en el Diario Oficial será de cargo del interesado.
+5.5 Procedimiento para la certificación en Chile.
+5.5.1 Verificación de la certificación de origen.
+La autenticidad de la certificación de origen deberá ser verificada por los Laboratorios o Entidades de Certificación autorizados por SEC en Chile mediante télex o algún otro medio que garantice esta alternativa.
+5.5.2 Planes de muestreo.
+Los planes de muestreo para el cumplimiento de los requisitos señalados en 5.1, serán los estipulados en la tabla siguiente:
+Tabla:Planes de muestreo para la certificación de productos de gas con certificación de origen.
+Tamaño Tipo de certificación de origen
+Lote Marca de Conformidad Sello de
+Calidad
+N n A R n A R
+2 - 5 2 0 1 2 0 1
+16 - 50 2 0 1 3 0 1
+51 - 150 3 0 1 5 0 1
+151 - 500 3 0 1 8 0 1
+501 - 3200 5 0 1 13 0 1
+3201 - 35000 5 0 1 20 0 1
+n = tamaño de muestra A = acepta R = rechaza
+No obstante lo anterior, deberá hacerse una inspección visual a una muestra representativa del lote para comprobar su correspondencia física con las muestras extraídas.
+5.5.3 Extracción de muestras.
+Las muestras que resulten de los planes de muestreo indicados en 5.5.2, deben ser extraídas al azar según NCh 43.
 6.- ANALISIS Y/O ENSAYOS BASICOS.
 Los análisis y/o ensayos básicos serán realizados por un laboratorio o entidad de certificación autorizado por SEC en Chile, y consistirán en verificar, según corresponda, que los productos de gas cumplen con:
 a) Las condiciones de suministro establecidas para cada tipo de gas en el país, con sus respectivas tolerancias.
 b) El ensayo de hermeticidad.
 c) El análisis de combustión.
-d) La verificación de consumo o flujo térmico.
+d) La verificación de consumo o flujo térmico para artefactos que utilicen gas de ciudad.
 7.- SANCIONES
 7.1 Las contravenciones en que incurran los laboratorios o entidades de certificación autorizados, por incumplimiento de esta Resolución, de las disposiciones que se dicten sobre la misma materia o de las normas técnicas a que deben someterse los mismos serán sancionados de acuerdo a lo establecido en el artículo 16 y siguientes de la Ley 18.410, sin perjuicio de lo dispuesto en el artículo 3º, No. 14, inciso segundo, de este mismo cuerpo legal.
 7.2 De la revocación de autorización.
@@ -116,7 +149,8 @@ SOLICITUD DE AUTORIZACION COMO LABORATORIO O ENTIDAD DE CERTIFICACION DE PRODUCT
 legal :.........................
 2.- RECONOCIMIENTO LEGAL
 Adjuntar a la presente solicitud, bajo el título de ANEXO No. l, los documentos necesarios que permitan acreditar su constitución legal y la personaría jurídica de su representante legal.
-3.- EXPERIENCIA DEL LABORATORIO O ENTIDAD DE CERTIFICACION EN EL AREA DE GAS
+3.- EXPERIENCIA DEL LABORATORIO O ENTIDAD DE CERTIFICACION
+EN EL AREA DE GAS
 3.1 Actividades anteriores y presentes relativas a análisis y/o ensayos de productos de gas.
 3.2 Actividades anteriores y presentes relativas a control estadístico de calidad
 3.3 Actividades anteriores y presentes relativas a verificación y calibración de instrumentos de medida.
