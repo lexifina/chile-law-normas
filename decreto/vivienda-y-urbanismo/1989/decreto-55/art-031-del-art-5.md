@@ -4,8 +4,7 @@ Zona R.1.
 USOS PERMITIDOS:
 - Vivienda.
 - Equipamiento, con la excepción de los expresamente excluidos.
-- Transporte con la excepción de los indicados en usos
-excluidos.
+- Transporte con la excepción de los indicados en usos excluidos.
 USOS EXCLUIDOS:
 - Equipamiento Escala
 Tipo Regional-Interurbana Comunal Vecinal
@@ -37,37 +36,43 @@ CONDICIONES DE SUBDIVISION PREDIAL Y DE EDIFICACION.
 - Para vivienda.
 Superficie predial minina: 200 m2.
 Frente predial mínimo: 8 m.
-Ocupación máxima del suelo: 40%.
-Coeficiente máximo de constructibilidad: 1.00. Densidad: 196 hab/há.
-Sistema de agrupamiento: aislado, pareado, continuo. Rasantes y distanciamiento: según Art. 4790.G.C. y U. Altura máxima de edificación
+Ocupación máxima del suelo: 60%. Coeficiente máximo de constructibilidad: 1.00. Densidad: 196 hab/há. Sistema de agrupamiento: aislado, pareado, continuo. Rasantes y distanciamiento: según Art. 4790.G.C. y U. Altura máxima de edificación
 aislado: según Art. 479 O. G.C. y U.
 pareado: según Art. 479 O.G.C. y U.
 consumo: 8 m.
-Antejardín minino: 3 m a calles y 2 m a pasajes. Estacionamientos: según Art. 17, pte. Ordenanza. - Para equipamiento.
+Antejardín minino: 3 m a calles y 2 m a pasajes.
+Estacionamientos: según Art. 17, pte. Ordenanza.
+- Para equipamiento.
 Escala Regional e Interurbana.
 Superficie predial mínima: 800 m2.
 Frente predial minino: 20 m.
-Ocupación máxima del suelo: 40%.
-Coeficiente máximo de constructibilidad: 0.80. Sistema de agrupamiento: aislado.
-Rasantes y distanciamiento: según Art. 479 O.G.C. y U. Altura máxima de edificación: según Art. 479 O.G.C. y U. Antejardín mínimo: 5 m.
+Ocupación máxima del suelo: 60%. Coeficiente máximo de constructibilidad: 0.80. Sistema de agrupamiento: aislado. Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
+Altura máxima de edificación: según Art. 479 O.G.C. y U.
+Antejardín mínimo: 5 m.
 Estacionamientos: según Art. 17, pte. Ordenanza.
 Escala Comunal.
 Superficie predial mínima: 400 m2.
 Frente predial minino: 15 m.
 Ocupación máxima del suelo: 70%.
-Coeficiente máximo de constructibilidad: 1.20. Sistema de agrupamiento: aislado.
-Rasantes y distanciamiento: según Art. 479 O.C.C. y U. Altura máxima de edificación aislado, pareado: según Art. 479 O.G.C. y U.
+Coeficiente máximo de constructibilidad: 1.20.
+Sistema de agrupamiento: aislado.
+Rasantes y distanciamiento: según Art. 479 O.C.C. y U.
+Altura máxima de edificación aislado, pareado: según Art. 479 O.G.C. y U.
 Antejardín mínimo: 3 m.
-Estacionamientos: según Art. 17, pte. Ordenanza. Escala Vecinal.
+Estacionamientos: según Art. 17, pte. Ordenanza.
+Escala Vecinal.
 Superficie predial mínima: 200 m2.
 Frente predial minino: 10 m.
 Ocupación máxima del suelo: 70%.
-Coeficiente máximo de constructibilidad: 1.20. Sistema de agrupamiento: aislado.
-Altura máxima de edificación: según Art. 479 O.G.C; y U. Antejardín minino: 3 m.
+Coeficiente máximo de constructibilidad: 1.20.
+Sistema de agrupamiento: aislado.
+Altura máxima de edificación: según Art. 479 O.G.C; y U.
+Antejardín minino: 3 m.
 Estacionamientos: según Art. 17 pte. Ordenanza.
 Zona R.2.
 USOS PERMITIDOS:
-- Vivienda - Equipamiento; con la excepción de los indicados en usos excluidos.
+- Vivienda
+- Equipamiento; con la excepción de los indicados en usos excluidos.
 - Transporte, con la excepción de los indicados en usos excluidos.
 USOS EXCLUIDOS:
 - Equipamiento Escala
@@ -100,8 +105,8 @@ CONDICIONES DE SUBDIVISION PREDIAL Y DE EDIFICACION.
 Superficie predial mínima: 100 m2.
 Frente predial mínimo: 8 m.
 Ocupación máxima del suelo: 70%.
-Coeficiente máximo de constructibilidad: 1.4. Densidad: 385 hab/há.
-Sistema de agrupamiento: aislado, pareado, continuo. Rasantes y distanciamiento: según Art. 4790.G.C. y U. Altura máxima de edificación
+Coeficiente máximo de constructibilidad: 1.4.
+Densidad: 450 hab/há. Sistema de agrupamiento: aislado, pareado, continuo. Rasantes y distanciamiento: según Art. 4790.G.C. y U. Altura máxima de edificación
 aislado: según Art. 479 O.G.C. y U.
 pareado: según Art. 479 O.G.C. y U.
 continuo: 8 m.
@@ -112,18 +117,33 @@ Escala Regional e Interurbana.
 Superficie predial minina: 600 m2.
 Frente predial mínimo: 20 m.
 Ocupación máxima del suelo: 711%.
-Coeficiente máximo de constructibilidad: 1.20 Sistema de agrupamiento: aislado.
-Rasantes y distanciamiento: según Art. 479 O.G.C. y U. Altura máxima de edificación: según Art. 479 O.G.C. y U. Antejardín minino: 5 m.
+Coeficiente máximo de constructibilidad: 1.20
+Sistema de agrupamiento: aislado.
+Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
+Altura máxima de edificación: según Art. 479 O.G.C. y U.
+Antejardín minino: 5 m.
 Estacionamientos: según Art. 17, pte. Ordenanza.
 Escala Comunal.
 Superficie predial mínima: 400 m2.
 Frente predial mínimo: 15 m.
 Ocupación máxima del suelo: 70%.
-Coeficiente máximo de constructibilidad: 190. Sistema de agrupamiento: aislado, pareado, continuo. Rasantes y distanciamiento: según Art. 479 O.G.C. y U. Altura máxima de edificación: según Art. 479 O.G.C. y U. Continua: 8 m.
+Coeficiente máximo de constructibilidad: 190.
+Sistema de agrupamiento: aislado, pareado, continuo.
+Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
+Altura máxima de edificación: según Art. 479 O.G.C. y U.
+Continua: 8 m.
 Antejardín mínimo: 5 m.
 Estacionamientos: según Art. 17, pte. Ordenanza.
 Escala Vecinal.
-Superficie predial mínima: 160 m2 Frente predial minino: 9 m Ocupación máxima del suelo: 70% Coeficiente máximo de constructibilidad: 1.20 Sistema de agrupamiento: aislado Rasantes y distanciamiento: según Art. 479 O.G.C. y U. Altura máxima de edificación: según Art. 479 O.G.C. y U. Antejardín mínimo: no se exige Estacionamientos: según Art. 17 pte. Ordenanza
+Superficie predial mínima: 160 m2
+Frente predial minino: 9 m
+Ocupación máxima del suelo: 70%
+Coeficiente máximo de constructibilidad: 1.20
+Sistema de agrupamiento: aislado
+Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
+Altura máxima de edificación: según Art. 479 O.G.C. y U.
+Antejardín mínimo: no se exige
+Estacionamientos: según Art. 17 pte. Ordenanza
 Zona R.3
 USOS PERMITIDOS:
 - Vivienda.
@@ -214,8 +234,7 @@ Antejardín mínimo: 5 m
 Estacionamientos: según Art. 17 pte. Ordenanza
 Zona CC
 USOS PERMITIDOS:
-- Equipamiento, con la excepción de los indicados
-en usos excluidos.
+- Equipamiento, con la excepción de los indicados en usos excluidos.
 USOS EXCLUIDOS:
 - Vivienda, salvo la del cuidador.
 - Equipamiento Escala
@@ -247,12 +266,19 @@ Artesanales Talleres. molestos
 agropecuarios.
 Terminales
 pesqueros.
-- Industria y Almacenamiento: inofensivos,
-molestos e insalubres.
+- Industria y Almacenamiento: inofensivos, molestos e insalubres.
 CONDICIONES DE SUBDIVISION PREDIAL Y DE EDIFICACION.
 - Para Equipamiento.
 Escala Regional e Interurbana.
-Superficie predial mínima: 5.000 m2 Frente predial mínimo: 25 m Ocupación máxima del suelo: 10% Coeficiente máximo de constructibilidad: 0.20 Sistema de agrupamiento: aislado Rasantes y distanciamiento: según Art. 479 O.G.C. y U. Altura máxima de edificación: según Art. 479 O.G.C. y U. Antejardín mínimo: 10 m Estacionamientos: según Art. 17 pte. Ordenanza
+Superficie predial mínima: 5.000 m2
+Frente predial mínimo: 25 m
+Ocupación máxima del suelo: 10%
+Coeficiente máximo de constructibilidad: 0.20
+Sistema de agrupamiento: aislado
+Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
+Altura máxima de edificación: según Art. 479 O.G.C. y U.
+Antejardín mínimo: 10 m
+Estacionamientos: según Art. 17 pte. Ordenanza
 Escala Comunal y Vecinal.
 Superficie predial mínima: 2.000 m2
 Frente predial mínimo: 25 m
@@ -294,25 +320,53 @@ Almacena- molestos,
 miento. insalubres.
 CONDICIONES DE SUBDIVISION PREDIAL Y DE EDIFICACION.
 - Para vivienda.
-Superficie predial mínima: 120 m2 Frente predial mínimo: 7 m Ocupación máxima del suelo: 70% Coeficiente máximo de constructibilidad: 2.8 Densidad: 385 hab/há.
-Sistema de agrupamiento: aislado, pareado, continuo Rasantes y distanciamiento: según Art. 479 O.C.C. y U. Altura máxima de edificación
+Superficie predial mínima: 120 m2
+Frente predial mínimo: 7 m
+Ocupación máxima del suelo: 70%
+Coeficiente máximo de constructibilidad: 2.8
+Densidad: 385 hab/há.
+Sistema de agrupamiento: aislado, pareado, continuo
+Rasantes y distanciamiento: según Art. 479 O.C.C. y U.
+Altura máxima de edificación
 aislado: según Art. 479 O.G.C. y U.
 pareado: según Art. 479 O.G.C. y U.
 continuo: 10 m
-Antejardín mínimo: no se exige Estacionamientos: según Art. 17 pte. Ordenanza
+Antejardín mínimo: no se exige
+Estacionamientos: según Art. 17 pte. Ordenanza
 - Para Equipamiento.
 Escala Regional e Interurbana.
-Superficie predial mínima: 600 m2 Frente predial mínimo: 20 m Ocupación máxima del suelo: 70% Coeficiente máximo de constructibilidad: 1.40 Sistema de agrupamiento: aislado, pareado, continuo Rasantes y distanciamiento: según Art. 479 O.G.C. y U. Altura máxima de edificación
+Superficie predial mínima: 600 m2
+Frente predial mínimo: 20 m
+Ocupación máxima del suelo: 70%
+Coeficiente máximo de constructibilidad: 1.40
+Sistema de agrupamiento: aislado, pareado, continuo
+Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
+Altura máxima de edificación
 aislado: según Art. 479 O.G.C. y U.
 pareado: según Art. 479 O.G.C. y U.
 continuo: 10 m
-Antejardín mínimo: no se exige Estacionamientos: según Art. 17 pte. Ordenanza
+Antejardín mínimo: no se exige
+Estacionamientos: según Art. 17 pte. Ordenanza
 Escala Comunal.
-Superficie predial mínima: 400 m2 Frente predial mínimo: 15 m Ocupación máxima del suelo: 70% Coeficiente máximo de constructibilidad: 1.20 Sistema de agrupamiento: aislado, pareado, continuo Rasantes y distanciamiento: según Art. 479 O.G.C. y U. Altura máxima de edificación
+Superficie predial mínima: 400 m2
+Frente predial mínimo: 15 m
+Ocupación máxima del suelo: 70%
+Coeficiente máximo de constructibilidad: 1.20
+Sistema de agrupamiento: aislado, pareado, continuo
+Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
+Altura máxima de edificación
 aislado: según Art. 479 O.G.C. y U.
 pareado: según Art. 479 O.G.C. y U.
 continuo: 10 m
-Antejardín mínimo: no se exige Estacionamientos: según Art. 17, pte. Ordenanza Escala Vecinal Superficie predial mínima: 120 m2 Frente predial mínimo: 8 m Ocupación máxima del suelo: 70% Coeficiente máximo de constructibilidad: 1.20 Sistema de agrupamiento: aislado, pareado, continuo Altura máxima de edificación
+Antejardín mínimo: no se exige
+Estacionamientos: según Art. 17, pte. Ordenanza
+Escala Vecinal
+Superficie predial mínima: 120 m2
+Frente predial mínimo: 8 m
+Ocupación máxima del suelo: 70%
+Coeficiente máximo de constructibilidad: 1.20
+Sistema de agrupamiento: aislado, pareado, continuo
+Altura máxima de edificación
 aislado: según Art. 479 O.G.C. y U.
 pareado: según Art. 479 O.G.C. y U.
 continuo: 10 m
@@ -357,8 +411,7 @@ Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
 Altura máxima de edificación
 aislado, pareado según Art. 479 O.G.C. y U.
 continuo: 10 m
-Antejardín mínimo: no se exige, salvo en Av. Tobalaba
-que será de 5 m.
+Antejardín mínimo: no se exige, salvo en Av. Tobalaba que será de 5 m.
 Estacionamientos: según Art. 17 pte. Ordenanza
 - Para Equipamiento
 Escala Regional e Interurbana:
@@ -371,8 +424,7 @@ Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
 Altura máxima de edificación
 aislado, pareado: según Art. 479 O.G.C. y U.
 continuo: 10 m.
-Antejardín mínimo: no se exige, salvo en Av. Tobalaba
-que será de 10 m.
+Antejardín mínimo: no se exige, salvo en Av. Tobalaba que será de 10 m.
 Estacionamientos: según Art. 17 pte. Ordenanza
 Escala Comunal.
 Superficie predial mínima: 400 m2
@@ -384,8 +436,7 @@ Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
 Altura máxima de edificación
 aislado y pareado: según Art. 479 O.G.C. y U.
 continuo: 10 m
-Antejardín mínimo: no se exige, salvo en Av. Tobalaba
-que será de 5. m.
+Antejardín mínimo: no se exige, salvo en Av. Tobalaba que será de 5. m.
 Estacionamientos: según Art. 17 pte. Ordenanza
 Escala Vecinal.
 Superficie predial mínima: 120 m2
@@ -397,8 +448,7 @@ Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
 Altura máxima de edificación
 aislado y pareado: según Art. 479 O.G.C. y U.
 continuo: 10 m
-Antejardín mínimo: no se exige, salvo en Av. Tobalaba
-que será de 5 m.
+Antejardín mínimo: no se exige, salvo en Av. Tobalaba que será de 5 m.
 Estacionamientos; según Art. 17 pte. Ordenanza
 - Para Industria y Almacenamiento, inofensivos
 Superficie predial mínima: 1.500 m2
@@ -413,8 +463,7 @@ Antejardín mínimo: 10 m
 Estacionamientos: según Art. 17 pte. Ordenanza
 Zona I.E.
 USOS PERMITIDOS:
-- Equipamiento, con la excepción de los indicados en
-usos excluidos.
+- Equipamiento, con la excepción de los indicados en usos excluidos.
 - Industria y almacenamiento, inofensivos
 - Transporte.
 USOS EXCLUIDOS:
@@ -435,7 +484,15 @@ Artesanales molestos
 CONDICIONES DE SUBDIVISION PREDIAL Y DE EDIFICACION.
 - Para equipamiento.
 Escala Regional e Interurbana.
-Superficie predial mínima: 2.000 m2 Frente predial mínimo: 50 m Ocupación máxima del suelo: 50% Coeficiente máximo de constructibilidad: 1.00 Sistema de, agrupamiento: aislado Rasantes y distanciamiento: según Art. 479 O.G.C. y U. Altura máxima de edificación: según Art. 479 O.G.C. y U. Antejardín mínimo: 5 m Estacionamientos: según Art. 17 pte. Ordenanza
+Superficie predial mínima: 2.000 m2
+Frente predial mínimo: 50 m
+Ocupación máxima del suelo: 50%
+Coeficiente máximo de constructibilidad: 1.00
+Sistema de, agrupamiento: aislado
+Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
+Altura máxima de edificación: según Art. 479 O.G.C. y U.
+Antejardín mínimo: 5 m
+Estacionamientos: según Art. 17 pte. Ordenanza
 Escala Comunal.
 Superficie predial mínima: 600 m2
 Frente predial mínimo: 20 m
@@ -488,8 +545,7 @@ Minorista distribución. libres.
 agropecuarios.
 Terminales
 pesqueros.
-- Industria y Almacenamiento: inofensivos, molestos
-o insalubres.
+- Industria y Almacenamiento: inofensivos, molestos o insalubres.
 CONDICIONES DE SUBDIVISION PREDIAL Y DE EDIFICACION.
 - Para Vivienda.
 Superficie predial mínima: 2.500 m2
@@ -529,10 +585,8 @@ Primera Prioridad.
 Zona Z.1
 USOS PERMITIDOS:
 - Vivienda.
-- Equipamientos con la excepción de los indicados
-en usos excluidos.
-- Transporte con la excepción de los indicados
-en usos excluidos.
+- Equipamientos con la excepción de los indicados en usos excluidos.
+- Transporte con la excepción de los indicados en usos excluidos.
 USOS EXCLUIDOS:
 - Equipamiento Escala
 Tipo Regional-Interurbana Comunal Vecinal
@@ -569,8 +623,7 @@ Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
 Altura máxima de edificación:
 aislado y pareado: según Art. 479 O.G.C. y U.
 continuo: 8 m
-Antejardín mínimo: no se exige, excepto con vías
-estructurantes que serán de 5 m.
+Antejardín mínimo: no se exige, excepto con vías estructurantes que serán de 5 m.
 Estacionamientos: según Art. 17 pte. Ordenanza
 - Para Equipamiento.
 Escala Regional e Interurbana.
@@ -640,8 +693,7 @@ Altura máxima de edificación
 aislado: según Art. 479 O.G.C. y U.
 pareado: según Art. 479 O.G.C. y U.
 continuo: 8 m
-Antejardín mínimo: no se exige, excepto frente a
-vías estructurantes que será de 5 m.
+Antejardín mínimo: no se exige, excepto frente a vías estructurantes que será de 5 m.
 Estacionamientos: según Art. 17 pte. Ordenanza
 - Para Equipamiento.
 Escala Regional e Interurbano
@@ -814,8 +866,7 @@ Estacionamientos: según Art. 17 pte. Ordenanza
 Zona A.R.2
 PRESERVACION DEL SUELO AGRICOLA
 USOS PERMITIDOS:
-- Esta Zona mantendrá su actual uso agrícola e
-instalaciones complementarias a su explotación.
+- Esta Zona mantendrá su actual uso agrícola e instalaciones complementarias a su explotación.
 - Vivienda.
 USOS EXCLUIDOS:
 Todos los no indicados como permitidos.
@@ -830,8 +881,7 @@ Antejardin mínimo: 10 m
 Zona A.R.3
 PRESERVACION DEL MEDIO AMBIENTE NATURAL Y CULTURAL
 USOS PERMITIDOS:
-Equipamiento de Escala Regional e Interurbano de áreas
-verdes con instalaciones complementarias al área verde.
+Equipamiento de Escala Regional e Interurbano de áreas verdes con instalaciones complementarias al área verde.
 USOS EXCLUIDOS:
 Todos los no indicados como permitidos.
 CONDICIONES DE SUBDIVISION PREDIAL Y DE EDIFICACION.
