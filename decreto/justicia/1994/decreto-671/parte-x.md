@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Ema Pérez Bravo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 27 de septiembre de 1993, y 18 de Abril de 1994, otorgadas antes el Notario Público de Santiago, doña Elena Torres Seguel.
