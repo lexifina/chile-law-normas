@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL DE PUBLICIDAD Y PROPAGANDA
+Núm. 308.- Las Condes, 28 de Febrero de 1989.- Vistos y teniendo presente: La necesidad de adaptar la Ordenanza Local de Publicidad y Propaganda, contenida en el Decreto Alcaldicio Secc. 1a. N° 619 de 22 de Mayo de 1981, complementada por el Reglamento del art. 14 de la citada Ordenanza, contenido en el Decreto Alcaldicio Secc. 1a. N° 939 de 21 de Julio de 1981; al desarrollo de nuevas formas publicitarias y a la inquietud de los vecinos para evitar contaminación visual; Informe N° 62 de 31 de Enero de 1989 de la Dirección Jurídica; y en uso de las facultades que me confieren los arts. 47 y 53 de la Ley 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
