@@ -1,0 +1,2 @@
+Agrégase un párrafo segundo al número 2° de la resolución No. 3688 de este Ministerio, pasando el punto final del precepto a ser punto seguido, del tenor siguiente:
+"Asimismo, no afectar a los vehículos que deban ser reexpedidos al extranjero desde zonas con regímenes aduaneros especiales, los que podrán circular sólo por las rutas y dentro de los horarios que señale el Secretario Regional Ministerial respectivo."
