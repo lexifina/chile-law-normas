@@ -1,0 +1,1 @@
+Artículo 45. Las normas del decreto con fuerza de ley N° 263, de 05 de Agosto de 1953, del Ministerio de Hacienda, sobre Martilleros Públicos, no tendrán carácter de obligatorio en la enajenación de bienes pertenecientes a las Fuerzas Armadas.

@@ -1,0 +1,1 @@
+Artículo 44. El producto de las enajenaciones ingresará a las cuentas de depósitos de Fondo Rotativo de Abastecimiento de la Institución respectiva, registrándose contablemente en las cuentas que corresponda.

@@ -1,0 +1,1 @@
+Artículo 28. La resolución de la Propuesta Pública, se efectuará de acuerdo con lo que se determine en las Bases Administrativas Generales de Presentación a la Propuesta y de Especificaciones Técnicas.
