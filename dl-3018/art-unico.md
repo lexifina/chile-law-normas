@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a don Omar Alarcón Faúndez, un nuevo plazo de ciento veinte días, para que impetre pensión de jubilación por invalidez en el Departamento de Periodistas de la Caja Nacional de Empleados Públicos y Periodistas, en conformidad a las disposiciones de la ley Nº 10.621.
