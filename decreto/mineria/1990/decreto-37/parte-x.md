@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de Marzo de 1990, la renuncia presentada por el señor Luis Valenzuela Muñoz, al cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería, en el que fue designado por Decreto Supremo No. 27, de 25 de Abril de 1989.
