@@ -1,0 +1,1 @@
+Acéptase, a contar del 01 de Abril de 1990, la renuncia presentada por don Jaime Urzúa Reveco, al cargo de Superintendente de Servicios Sanitarios para el cual fue nombrado por decreto No. 16, de 1990, del Ministerio de Obras Públicas.
