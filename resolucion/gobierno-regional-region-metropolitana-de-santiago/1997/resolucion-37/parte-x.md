@@ -1,0 +1,2 @@
+1º Apruébase la modificación del Plan Regulador Comunal de San Bernardo, sector Maestranza, de acuerdo al Plano SM 1-97, elaborado por la Municipalidad de San Bernardo e informado favorablemente por la Secretaría Ministerial Regional Metropolitana de Vivienda y Urbanismo, cuyo texto es el siguiente:
+2º La I. Municipalidad de San Bernardo publicará en forma íntegra la presente Resolución en el Diario Oficial y un extracto de la misma en un diario de los de mayor circulación en la comuna.
