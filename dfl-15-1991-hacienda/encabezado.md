@@ -1,0 +1,1 @@
+NORMAS SOBRE DEUDORES HABITACIONALES LEY N° 19.003 D.F.L. Núm. 15.- Santiago, 28 de Noviembre de 1990.- Vistos: La facultad que me confiere la ley N° 19.003, vengo en dictar el siguiente Decreto con fuerza de ley:
