@@ -1,0 +1,2 @@
+1. Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos de la entidad denominada "Partido de las Regiones", con fecha 10 de abril de 2001.
+2. Requiérase a don Jorge Tomás Agurto Chamorro, Notario Público Titular, de Iquique, para que haga constar la caducidad al margen de las escrituras de constitución y rectificación del Partido de las Regiones, de fecha 29 de junio y 21 de julio, ambas del año 2000, respectivamente.
