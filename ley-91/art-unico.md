@@ -1,0 +1,1 @@
+ARTICULO UNICO. Del producto de la próxima venta de los terrenos vacantes del malecon de Valparaiso, se destinará la suma de trescientos noventa i cuatro mil cuatrocientos cincuenta i un pesos ochenta i nueve centavos ($ 394,451.89) a saldar el déficit que arrojan las cuentas de la Junta de Beneficencia.
