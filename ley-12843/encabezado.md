@@ -1,0 +1,3 @@
+TRASPASA LAS CANTIDADES ENTRE LOS ITEM, LETRAS Y NUMEROS QUE SEÑALA, DEL PRESUPUESTO PARA 1957, APROBADO POR EL ARTICULO 1.o DE LA LEY NUMERO 12,417.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
