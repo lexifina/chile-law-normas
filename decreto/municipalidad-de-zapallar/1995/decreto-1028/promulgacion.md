@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase a las Direcciones y Departamentos que corresponda de este Municipio y, hecho, archívese.- Paulina Ruiz-Tagle Irarrázabal, Alcaldesa.- Antonio Molina Daine, Secretario Municipal.
