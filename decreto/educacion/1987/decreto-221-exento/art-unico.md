@@ -1,0 +1,1 @@
+Artículo único: Facúltase a los Secretarios Regionales Ministeriales de Educación para que en el presente año escolar, adopten todas las medidas necesarias tendientes a que el proceso de exámenes de fin de año se realice en el tiempo y condiciones que permitan su adecuado desarrollo.
