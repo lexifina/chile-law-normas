@@ -1,0 +1,1 @@
+A contar del 11 al 27 de Julio de 1992 y mientras permanezca ausente del territorio nacional, me subrogar en el Mando Supremo de la Nación con el título de Vicepresidente de la República, el señor Ministro del Interior don Enrique Krauss Rusque.
