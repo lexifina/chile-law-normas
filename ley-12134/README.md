@@ -1,0 +1,6 @@
+# Ley 12.134: ACLARA EL ARTICULO 4.° DE LA LEY 11.175, DE 8 DE JUNIO DE 1953, EN EL SENTIDO DE QUE TAMBIEN TENDRAN DERECHO A DISFRUTAR DE UNA PENSION EQUIVALENTE AL SUELDO BASE INTEGRO Y QUINQUENIOS DE QUE GOCEN SUS SIMILARES EN SERVICIO ACTIVO, LOS OFICIALES Y SUBOFICIALES QUE, CON POSTERIORIDAD A SU RETIRO DE LAS INSTITUCIONES ARMADAS, HAN PRESTADO SERVICIOS EN OTRAS REPARTICIONES DE LA ADMINISTRACION PUBLICA.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27037&idVersion=1956-09-28>
+- Date: 1956-09-28 (LeyChile (BCN), versión «Única» vigente desde el 28 de septiembre de 1956 (1956-09-28); publicada en el Diario Oficial el 28 de septiembre de 1956, promulgada el 15 de septiembre de 1956)
+- Text layer: html
+- Units: 1
