@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fondo Asistencial de Jefaturas de la Asociación Chilena de Seguridad", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 30 de mayo y 18 de diciembre de 1989, otorgadas ante el Notario Público de Santiago, don Jaime Morandé Orrego.
