@@ -1,0 +1,1 @@
+Prórrogase, para el año 1991 la vigencia de la Ordenanza Local sobre derechos Municipales por permisos, concesiones y servicios, aprobada por el decreto exento No. 5 de 1986 y modificada por el decreto exento No. 6 de 1988.
