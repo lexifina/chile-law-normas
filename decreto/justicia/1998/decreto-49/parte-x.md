@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cristiana Pentecostal Luz del Alba", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 11 de febrero y 10 de octubre de 1997, otorgadas en la Notaría Pública de Santiago, de doña María Gloria Acharán Toledo.
