@@ -1,0 +1,1 @@
+1º.- Modifícase la resolución exenta Nº 3.681, de este Ministerio, de 2003, en el sentido de sustituir en su número 6º resolutivo, la expresión "31 de octubre de 2003", por la locución "30 de noviembre de 2003".
