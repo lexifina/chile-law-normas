@@ -1,0 +1,5 @@
+ESTABLECE EL PRESUPUESTO PARA LA APLICACION DEL SEGURO CONTRA RIESGOS DE ACCIDENTES DEL TRABAJO Y ENFERMEDADES PROFESIONALES PARA EL AÑO 1993
+Núm. 135.- Santiago, 11 de diciembre de 1992.- Vistos: Lo dispuesto en la ley N° 16.744, sobre seguro social contra riesgos de accidentes del trabajo y enfermedades profesionales, especialmente en sus artículos N°s. 14, 15, 19, 21, 24, 72 y 1° transitorio, en los artículos N°s. 25 y 1° transitorio del D.L. N° 3.501, de 1980, en la ley N° 18.689, y en el D.S. N° 1.407, de 1991, del Ministerio del Interior, y Teniendo presente:
+Las disposiciones del Reglamento General de dicha ley, aprobado por decreto N° 101, de 1968, del Ministerio del Trabajo y Previsión Social, particularmente las consignadas en los artículos 25, 36, 37, 39, 41, 42, y 43 y el artículo 5° del decreto N° 313, de 1972, del Ministerio del Trabajo y Previsión Social.
+Los antecedentes proporcionados por la Superintendencia de Seguridad Social en su oficio N° 12.213, de 27 de noviembre de 1992,
+Decreto:
