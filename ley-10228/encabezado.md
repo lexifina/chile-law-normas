@@ -1,0 +1,4 @@
+Ley núm. 10,228
+TRANSFIERE GRATUITAMENTE A LA CONGREGACION DE LAS HERMANAS DE LA PROVIDENCIA DE CHILE UN TERRENO FISCAL UBICADO EN LA CIUDAD DE VICUÑA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
