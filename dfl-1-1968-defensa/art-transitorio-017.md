@@ -1,0 +1,1 @@
+Artículo 17º.- Los actuales Ingenieros de Faros (V Categoría), Técnicos de Faros (V Categoría) y Técnicos Cronometristas (V Categoría) ingresarán al Escalafón de Hidrógrafos como Hidrógrafos V. Categoría.

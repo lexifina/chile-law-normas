@@ -1,0 +1,1 @@
+Artículo 27º.- Al personal de la Policía y de la Artillería de Costa que haya prestado servicios, en calidad de Pilotos asimilados, se les computará el tiempo de dichos servicios para los efectos de su retiro.

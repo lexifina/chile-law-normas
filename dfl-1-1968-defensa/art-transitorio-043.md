@@ -1,0 +1,1 @@
+Artículo 43º.- Las actuales beneficiarias de montepío que se encuentren percibiéndolo por ser hermanas solteras huérfanas del personal de las Fuerzas Armadas y dependiente del Ministerio de Defensa Nacional, continuarán gozando de él hasta su muerte.

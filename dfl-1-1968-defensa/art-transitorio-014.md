@@ -1,0 +1,1 @@
+Artículo 14º.- Las vacantes que se produzcan en el Escalafón de Oficiales de Farmacia de la Armada (en extinción), una vez efectuados los ascensos correspondientes, no se llenarán y pasarán a incrementar el Escalafón de Empleados Civiles Farmacéuticos, en las categorías equivalentes.

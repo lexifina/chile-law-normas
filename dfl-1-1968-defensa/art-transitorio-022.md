@@ -1,0 +1,1 @@
+Artículo 22º.- En las condiciones señaladas en el artículo 47.o transitorio, inciso primero, el personal que a la fecha de su retiro acredite 24 o más años de servicios efectivos, tendrá derecho a gozar del máximo de desahucio señalado en el artículo 210.o del presente Estatuto.

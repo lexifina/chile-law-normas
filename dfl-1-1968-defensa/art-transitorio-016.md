@@ -1,0 +1,1 @@
+Artículo 16º.- Los Capitanes de Corbeta de Sanidad y de Sanidad Dental, ascendidos con anterioridad al 1º de Enero de 1959, deberán cumplir como requisito de ascenso al grado superior, un año de embarque efectivo o abonable.

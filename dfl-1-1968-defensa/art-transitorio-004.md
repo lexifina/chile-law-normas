@@ -1,0 +1,1 @@
+Artículo 4º.- En el cargo de "1 Administrativo Dirección del Personal (IV. Categoría)" - Nº 4. Personal que no forma Escalafón, c). Administrativos, deberá encasillarse al actual Oficial Civil Dir. Pers. Ejército (IV. Categoría), que figura en el Nº 7. Personal que no forma Escalafón, c).Administrativos, del D.F.L. Nº 6 de 1966.

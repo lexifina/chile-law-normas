@@ -1,0 +1,1 @@
+Artículo 38º.- El límite de edad para las hijas mujeres dispuesto en el N.o 2, del Artículo 202.o, sólo será aplicable a los asignatarios de montepío del personal que se encuentre en servicio a la fecha de publicación del presente Estatuto.

@@ -1,0 +1,1 @@
+Artículo 8º.- Uno de los dos cargos de Administrativos (Grado 3º) del Escalafón Administrativo Fábrica Militar, Nº 3, Administrativos, será llenada por el actual Jefe de Personal (Grado 3º), que figura en el Nº 6.- "Personal Administrativo-Escalafón Administrativo Fábrica Militar, del DFL. Nº 6, de 1966.
