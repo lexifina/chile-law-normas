@@ -1,0 +1,3 @@
+ART. 30.- En las Guarniciones en que no haya Unidad de Ejército, podrá ser designado como Inspector de Tiro un Oficial de la Armada, Fuerza Aérea o Carabineros en el mismo orden.
+En aquellas localidades menores que corresponda designar Inspector de Tiro y no existe Oficial de Carabineros en el lugar, podrá ser servido el cargo por un Suboficial de la misma Institución con el título de "Subinspector de Tiro".
+Cuando el nombramiento de Inspector o Subinspector de Tiro recaiga en Oficiales de la Armada, Fuerza Aérea o Carabineros, su nombramiento se hará por intermedio de los Organismos Superiores de las respectivas Instituciones, quienes propondrán su publicación en el Boletín Oficial que corresponda.

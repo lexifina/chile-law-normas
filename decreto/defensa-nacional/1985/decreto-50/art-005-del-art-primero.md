@@ -1,0 +1,1 @@
+ART. 5.- Las Fuerzas Armadas y Carabineros, y la Dirección General de Deportes y Recreación, serán los Organismos Directivos Superiores encargados del desarrollo y control del Tiro Nacional en el país.

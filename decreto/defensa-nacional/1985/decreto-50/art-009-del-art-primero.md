@@ -1,0 +1,1 @@
+ART. 9.- La Federación Nacional de Tiro al Blanco, en adelante la Federación, es el Organismo Directivo constituido por las Asociaciones Deportivas Regionales, y cuya finalidad es difundir el tiro en general, en sus diferentes modalidades dentro de la República, preferentemente en su forma de competición deportiva.

@@ -1,0 +1,1 @@
+ART. 26.- Constituirán las Jefaturas de Tiro, los Comandantes de Unidades de Armas Combinadas, Comandos y Brigadas, quienes podrán delegar sus funciones en un Oficial Superior integrante de su respectivo Cuartel General.

@@ -1,0 +1,1 @@
+ART. 44.- Cuando proceda efectuar devoluciones de material de guerra corresponderá a los Inspectores de Tiro tomar las medidas pertinentes para realizarlas e informar al Presidente del Club correspondiente.
