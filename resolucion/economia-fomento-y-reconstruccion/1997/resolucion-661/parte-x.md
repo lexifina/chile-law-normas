@@ -1,0 +1,4 @@
+1.- Los pescadores artesanales inscritos en el Registro Nacional de Pescadores Artesanales, sección Langostino amarillo, Cervimunida johni, de la V y VI Regiones, sólo podrán efectuar actividades extractivas sobre esta especie mediante el uso de artes de pesca cuyas características de diseño y construcción califiquen como trampas.
+2.- El Servicio Nacional de Pesca deberá adoptar las medidas y efectuar los controles necesarios para el cumplimiento de lo dispuesto en la presente Resolución, de conformidad con las disposiciones de la Ley Nº 18.892 y sus modificaciones.
+3.- La infracción a las disposiciones de la presente Resolución será sancionada de conformidad con el procedimiento y las penas contempladas en los títulos IX y X de la Ley Nº 18.892 y sus modificaciones.
+4.- Transcríbase copia de la presente Resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
