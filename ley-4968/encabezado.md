@@ -1,0 +1,4 @@
+Ley núm. 4.968
+DECLARA FERIADOS PARA LAS INSTITUCIONES BANCARIAS Y LA CAJA NACIONAL DE AHORROS, LOS DÍAS 27, 28, 29 Y 30 DE JULIO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY
