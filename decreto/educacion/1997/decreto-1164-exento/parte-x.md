@@ -1,0 +1,1 @@
+Por Decreto Supremo exento de Educación Nº 1.164, de 26 de noviembre de 1997, se ha aprobado a contar del año 1997, el plan y programa especial de estudio de educación media humanístico-científica para adultos, al "Instituto Norel Gavac", de Santiago, Región Metropolitana, que se desarrollará en cuatro semestres.
