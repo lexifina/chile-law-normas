@@ -1,0 +1,2 @@
+Artículo único: Modifícase el artículo único del decreto exento de Educación No. 2 de 1982, que autoriza el funcionamiento del Centro de Formación Técnica Instituto de Estudios Superiores de la Empresa - IESE de Concepción, en el sentido que a partir del año 1987 se denominará Centro de Formación Técnica PRODEM y su organizador será la Sociedad Compañía de Productividad y Desarrollo Empresarial Limitada o PRODEM Ltda.
+Téngase presente para todos los efectos legales y administrativos.
