@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las Enmiendas al Protocolo de Montreal, de 1977, Relativo a las Sustancias que Agotan la Capa de Ozono, adoptadas el 25 de noviembre de 1992 por los Estados Partes de dicho Protocolo; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
