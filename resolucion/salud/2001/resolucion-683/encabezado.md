@@ -1,0 +1,4 @@
+CONVOCA A CONCURSO PARA PROVISION DE CARGOS PROFESIONALES FUNCIONARIOS LEY Nº 19.664 DEL SERVICIO DE SALUD AYSEN
+Núm. 683.- Coyhaique, 30 de mayo de 2001.- Vistos: Estos antecedentes: Lo dispuesto por el decreto Nº 811 del 27.01.95, del Ministerio de Salud que aprueba el Reglamento de Concurso para la provisión de Cargos de Profesionales Funcionarios regidos por la ley Nº 19.664, publicado en el Diario Oficial de fecha 11.02.00; artículo Nº 11 de la ley Nº 18.834 de 1989; artículo 3º de la ley Nº 19.198; el DFL Nº 20/95, y además,
+Teniendo presente: Las resoluciones exentas Nºs. 1.637 del 07.11.96 y Nº 682 del 30.05.01; las facultades que me confiere el decreto ley Nº 2.763/79; el Reglamento Orgánico de los Servicios de Salud, aprobado por DS Nº 42/86 del Ministerio de Salud; las resoluciones Nºs 520/96 y 488/97, ambas de la Contraloría General de la República, dicto la siguiente,
+R e s o l u c i ó n:
