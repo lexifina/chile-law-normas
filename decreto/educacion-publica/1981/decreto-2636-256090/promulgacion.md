@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese e insértese en la Recopilación de Leyes y Reglamentos de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Alfredo Prieto Bafalluy, Ministro de Educación Pública.- Sergio de Castro Spikula, Ministro de Hacienda.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted.- Manuel J. Errázuriz Rozas, Subsecretario de Educación.
