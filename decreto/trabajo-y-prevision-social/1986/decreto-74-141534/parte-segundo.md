@@ -1,0 +1,1 @@
+Artículo segundo.- Las modificaciones que el presente Decreto Supremo introduce al Decreto Supremo N° 35, de 1985, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social, entrarán en vigencia treinta días después de su publicación en el Diario Oficial.
