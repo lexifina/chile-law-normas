@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS DE LA EMPRESA DE SERVICIOS SANITARIOS DE ANTOFAGASTA S.A.- ESSAN S.A.
+Núm. 18 exento.- Santiago, 06 de Mayo de 1992.- Visto: Artículos 1° y 3° del DFL No. 799 de 1974, modificado por el DFL No. 12-2.345 de 1979, del Ministerio del Interior; Circular No. 9.277 de 1975, y Resolución No. 55 de 1992, ambas de la Contraloría General de la República; lo solicitado por la Corporación de Fomento de la Producción, en su Oficio Ord. No. 03340 de 1992, y antecedentes que se acompañan.
+Considerando: Que, la Empresa de Servicios Sanitarios de Antofagasta S.A.- ESSAN S.A.-, filial de la Corporación de Fomento de la Producción, ha solicitado autorización para que vehículos de su propiedad puedan circular durante los días Sábados en la tarde y Domingos y Festivos, exentos de la obligación de usar disco fiscal ya que serán reemplazados por el logotipo que identifica a la Empresa.
+Decreto:
