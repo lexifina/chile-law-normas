@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES, CONCESIONES, PERMISOS Y SERVICIOS
+Limache, Diciembre 31 de 1985.- La Alcaldía decretó hoy, lo siguiente:
+Núm. 1.570.- Vistos: La necesidad de introducir modificaciones a los Decretos Alcaldicios N° 663 de 1981, N° 1.045 de 1982 y N° 1.371 de 1984 que fijan valores de la Ordenanza Municipal sobre Derechos Municipales por Concesiones, Permisos y Servicios; teniendo presente lo preceptuado en el Título VIII del Decreto Ley N° 3.063 de 1979 sobre Rentas Municipales; lo dispuesto en el Decreto Ley N° 25, modificado por el Decreto Ley N° 34, ambos de 1973 del Ministerio del Interior; el Decreto Supremo N° 616 de f/ 08.05.85 del ministerio del Interior; y el Decreto Ley N° 1.289 de 1975, sobre Organización de Municipios. y Administración Comunal.
+Decreto:
