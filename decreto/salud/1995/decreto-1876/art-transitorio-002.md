@@ -1,0 +1,6 @@
+Artículo 2º: Los titulares de los registros sanitarios deberán cancelar el correspondiente derecho arancelario de renovación de su registro en el Instituto a partir de la vigencia del presente reglamento. El pago del derecho arancelario de renovación de los registros sanitarios existentes hasta la fecha de entrada en vigencia de este reglamento será exigible de acuerdo al siguiente calendario:
+- Un año después de la entrada en vigencia del presente reglamento, los productos registrados hasta el 31 de diciembre de 1970;
+- Dos años después de la entrada en vigencia del presente reglamento, los productos registrados entre el 2 de enero de 1971 y el 31 de diciembre de 1979, ambas fechas inclusive;
+- Tres años después de la entrada en vigencia del presente reglamento, los productos registrados entre el 2 de enero de 1980 y el 31 de diciembre de 1989, ambas fechas inclusive;
+- Cuatro años después de la entrada en vigencia del presente reglamento, los productos registrados entre el 2 de enero de 1990 y la fecha de entrada en vigencia de este reglamento.
+Todo registro cuyo pago del derecho arancelario no se efectuare dentro de los plazos fijados, caducará sin más trámite, sin perjuicio de su cancelación formal mediante resolución, a contar de la fecha de vencimiento que se haya establecido en la disposición pertinente.
