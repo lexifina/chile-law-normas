@@ -1,0 +1,3 @@
+DISPONE QUE LOS BIENES DE LA "SOCIEDAD DE SOCORROS Y PROTECCION MUTUA LA COOPERATIVA" PASARAN A LA "SOCIEDAD DE ARTESANOS" DE LA SERENA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
