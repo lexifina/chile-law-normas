@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el párrafo 2.1.6 del Reglamento de Aeronavegabilidad (DAR 08), aprobado por decreto supremo Nº 270 del 12 de abril de 1996 del Ministerio de Defensa Nacional, Subsecretaría de Aviación.
