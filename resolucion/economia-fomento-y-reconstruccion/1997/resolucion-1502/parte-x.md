@@ -1,0 +1,3 @@
+Por Resolución Nº 1.502, de 11 de noviembre de 1997, de esta Subsecretaría de Pesca, del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA POLAR S.A., para ampliar las actividades pesqueras extractivas con la nave "Polar Mist".
+La interesada podrá realizar actividades pesqueras con la nave "Polar Mist" en el litoral de la X Región, por fuera del área de reserva artesanal, donde podrá capturar con red de cerco los siguientes recursos: Anchoveta, Caballa, Jurel y Sardina Común.
+Deniégase la autorización solicitada respecto de los recursos y áreas no mencionadas en la presente Resolución, en virtud de los informes y normas legales.
