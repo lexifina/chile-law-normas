@@ -1,0 +1,9 @@
+En desempeño de la comisión que, conforme á la ley de reforma constitucional promulgada el 10 del presente agosto , nos ha conferido el Congreso Nacional; en vista de lo dispuesto en las siguientes leyes de reforma: de 8 de agosto de 1871, que reformó los artículos 61 y 62; de 25 de septiembre de 1873, que reformó el 54; de 13 de agosto de 1874, que reformó el inciso 3.° del artículo 6.°, el artículo 7.° y el inciso 6.° del 12, y que suprimió el inciso 3.° del artículo 10 y el inciso 5.° del artículo 11; de 13 también de agosto de 1874, que reformó los artículos 19, 23, 24, 25, 26 y 27, y suprimió los artículos 28, 29, 30, 31, 33, 34 y 35; de 24 de octubre de 1874, que reformó la parte 6.° del artículo 36, el artículo 58, los incisos 3.° y 6.° del 82 y los artículos 92, 93, 94, 95, 96, 97, 98, 101, 102, la parte 6.° del 104, y el 161; de 12 de enero de 1882, que reformó los artículos 40, 165, 166, 167 y 168; y de la citada de 10 del presente mes, que suprimió los artículos 1.° y 9.°, y reformó el artículo 8.°, el inciso 4.° del artículo 11, y los artículos 19, 24, 25, 26, 27 y 73, y suprimió los antiguos artículos transitorios 2.° y 3.° y los nuevos transitorios 1.° y 2.°, agregados en 1874; y, después de haber modificado el orden de los capítulos, la numeración de los artículos é incisos, y las referencias que no guardaban conformidad con sus disposiciones vigentes, como lo ordena la recordada ley de reforma de 10 del actual; certificamos: que solo el que precede es el texto literal, hoy vigente, de la Constitución de la República, jurada y promulgada el 25 de mayo de 1833, cuya numeración primitiva se conserva en cada artículo á la derecha de la nueva.- Santiago, Sala de la Comisión del Senado, 20 de agosto de 1888.
+Jorge Huneeus,
+Senador por Atacama.
+Aniceto Vergara Albano,
+Senador por Malleco.
+Ventura Blanco V.,
+Diputado por Santiago.
+José Miguel Valdés Carrera,
+Diputado por Santiago.
