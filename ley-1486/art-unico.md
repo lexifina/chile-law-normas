@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese, por gracia, al señor don Fermin Montero R, la suma de cuatro mil quinientos pesos ($ 4,500), por una sola vez, como gratificacion por los servicios que ha prestado en el desempeño de secretario de comisiones de la Cámara de Diputados.
