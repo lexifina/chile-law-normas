@@ -1,0 +1,1 @@
+ARTICULO UNICO. Los inspectores de oficinas fiscales i los inspectores de tesorerías municipales gozarán de un viático de diez pesos diarios miéntras permanezcan fuera de la capital en el desempeño de sus funciones.
