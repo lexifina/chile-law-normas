@@ -1,0 +1,1 @@
+Por Resolución Exenta N° 945 de fecha 27 de Diciembre de 1985, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, de la Región Metropolitana, se autoriza a don Héctor René Araneda Cartes, para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
