@@ -1,0 +1,1 @@
+Artículo primero.- Modifícase el artículo 3° del decreto No. 453, de 1963, del Ministerio de Agricultura, en el sentido de sustituir en la frase final de dicho artículo la coordenada geográfica "43°" por la siguiente "44° 30'".

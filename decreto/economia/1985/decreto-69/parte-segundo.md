@@ -1,0 +1,1 @@
+Artículo segundo.- De acuerdo a lo prescrito en el presente decreto todas las autorizaciones vigentes otorgadas para operar barcos factoría pesqueros, se entenderán modificadas en cuanto a que el límite Norte del área de operaciones, será a partir de la entrada en vigencia de esta disposición, el paralelo 44° 30' de latitud Sur.
