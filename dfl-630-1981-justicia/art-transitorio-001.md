@@ -1,0 +1,1 @@
+Artículo transitorio.- Para hacer efectivo lo dispuesto en los incisos octavo y décimo del artículo 2° del presente decreto con fuerza de ley se requerirá del previo acuerdo de la Corte Suprema de Justicia.
