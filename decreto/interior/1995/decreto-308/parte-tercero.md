@@ -1,0 +1,1 @@
+Artículo tercero: Durante la permanencia en el extranjero de la persona antes individualizada, ésta conservará la propiedad de su respectivo cargo, y deberá dar cumplimiento a las comisiones dispuestas sin esperar la total tramitación del presente decreto.
