@@ -1,1 +1,0 @@
-Art. 6.o Para los efectos de su jubilacion, se computarán al actual Secretario, don Patricio Errázuriz, cuatro años y al portero don José Francisco Espinosa, ocho años, que respectivamente han servido en la administracion pública sin nombramiento del Gobierno.

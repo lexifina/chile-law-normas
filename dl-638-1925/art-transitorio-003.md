@@ -1,1 +1,0 @@
-Art. 3.o Miéntras el Gobierno no provea los cargos de Abogados-Procuradores fiscales, la defensa y representacion del Fisco en provincias seguirá a cargo de los funcionarios que actualmente la desempeñan.
