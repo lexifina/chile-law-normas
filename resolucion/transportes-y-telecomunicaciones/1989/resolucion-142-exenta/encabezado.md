@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION EXENTA N° 2.041, DE 1987 (Resolución)
+Núm. 142 exenta.- Santiago, 23.02.89.- Vistos: El decreto N° 34 del 26 de febrero de 1988, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales complementarias de que trata el artículo 5° del mismo decreto; la resolución exenta N° 2.041, de 1987, que contempla el sistema tarifario y fija los valores que indica, modificada por resoluciones exentas N° 385, 727, 855, 900, 1.332 todas de 1988, en las materias que señalan; el Acuerdo de Directorio N° 23/89 del 23 de febrero de 1989 y, las facultades que me otorga la resolución N° 453, de 1985, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
