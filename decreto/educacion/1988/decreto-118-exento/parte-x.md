@@ -1,1 +1,0 @@
-Por decreto supremo exento de Educación No. 118 de 30 de junio de 1988 se ha modificado el decreto supremo exento de Educación No. 147 de 1984 que aprobó planes y programas especiales de estudio para 3° y 4° año de Educación Media Humanístico - Científica, al Colegio Saint Gabriel's English School de Santiago, en la forma que indica el presente decreto.
