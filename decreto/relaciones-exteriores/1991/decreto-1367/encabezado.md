@@ -1,0 +1,3 @@
+EXCEPTUA A VEHICULO QUE SEÑALA DE LA OBLIGACION DE LLEVAR PINTADO DISCO DISTINTIVO
+Núm. 1.367.- Santiago, 23 de octubre de 1991.- Vistos: Los artículos 1° y 3° del decreto ley N°. 799 de 1974; el DFL N°. 122.345 de 1979, del Ministerio del Interior, la circular N°. 9.277 de 1975 de la Contraloría General de la República, y Considerando: Que por la naturaleza de las funciones propias de la Dirección General de Relaciones Económicas Internacionales, se hace necesario que el vehículo que más adelante se indica prescinda del uso del Disco Distintivo Estatal, y pueda mantenerse en funcionamiento en días sábados en la tardes, domingos y festivos,
+Decreto:
