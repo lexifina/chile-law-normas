@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Se autoriza a la Municipalidad de Chillan para que pueda arrendar hasta por treinta años los baños termales i terrenos adyacentes que posee en la Cordillera de los Andes, siendo condicion precisa del contrato de arrendamiento que se celebre, la construccion i esplotacion de un ferrocarril desde la ciudad de Chillan hasta las termas del mismo nombre.
