@@ -1,0 +1,2 @@
+1.- Denomínase como Presidente Gabriel González Videla, al pasaje ubicado entre Avenida Centenario y Avenida Alessandri, que separa la Población Manuel Rodríguez con la Centenario. Teniendo como calles perpendiculares, Manuel Montt, Pedro Aguirre Cerda y Avenida Alessandri con Diego Portales.
+2.- Nomínase y desígnase al nuevo Pasaje, en lo futuro, en todo acto o contrato y para todos los efectos legales como "Pasaje Presidente González Videla".
