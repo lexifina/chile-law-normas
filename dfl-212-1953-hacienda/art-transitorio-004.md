@@ -1,1 +1,0 @@
-Art. 4.o- El presente decreto con fuerza de ley regirá desde la fecha de su publicación en el Diario Oficial"; no obstante, las disposiciones de la Sección Segunda y del artículo 1.o Transitorio de este texto regirán a partir del 1.o de Enero de 1954.
