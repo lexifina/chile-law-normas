@@ -1,0 +1,1 @@
+Asígnase las funciones de Jefe Departamento Regional de Fiscalización de la Dirección Regional Metropolitana Santiago Oriente, a la Jefe de Departamento Regional grado 8º señora Juana Cabane Rafels, Rut. No.3.920.256-5, a contar del 1º de Abril de 1991
