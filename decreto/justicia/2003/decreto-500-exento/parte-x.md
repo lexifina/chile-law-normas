@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "El Zendo", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de noviembre de 2001 y 26 de marzo de 2003, otorgadas en la Notaría Pública de La Serena, de don Jaime Morandé Miranda.
