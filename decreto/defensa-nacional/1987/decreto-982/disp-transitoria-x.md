@@ -1,0 +1,2 @@
+ARTICULOS TRANSITORIOS:
+Artículo primero transitorio: Las tarifas de señalización marítima para las naves nacionales y extranjeras, de servicio exterior, no estarán afectas por el presente período comprendido entre el 1º de Diciembre de 1986 y el 30 de Noviembre de 1987, al reajuste que resulte de la aplicación del artículo 116 del D.S. (M) Nº 427 de 25 de Junio de 1979 que aprobó el Reglamento de Tarifas y Derechos de la Dirección General del Territorio Marítimo y de Marina Mercante.
