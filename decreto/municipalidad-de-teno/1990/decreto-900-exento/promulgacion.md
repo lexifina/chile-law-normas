@@ -1,0 +1,1 @@
+Anótese, comuníquese el presente Decreto a todas las Unidades Municipales.- Publíquese en el Diario Oficial, cúmplase y archívese.- Pedro Gerardo Maturana Salas, Alcalde.- Manuel E. Villar Fuentes. Secretario Municipal.
