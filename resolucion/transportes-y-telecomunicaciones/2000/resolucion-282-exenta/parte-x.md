@@ -1,7 +1,7 @@
 1º.- Fíjase la fecha de cumplimiento del Art. 45º del decreto supremo Nº 212/92 de este Ministerio, relacionado con la exigencia de contar con un terminal para los servicios de transporte público urbano de la comuna de Copiapó, III Región de Atacama, como se indica a continuación: a) Para los servicios inscritos al 15 de agosto
 de 2000, en el Registro Nacional de Servicios de
 Transporte Público de Pasajeros de la III Región,
-el 15 de agosto del 2002.
+el 15 de agosto del 2004.
 b) Para los servicios que se inscriban con
 posterioridad al 15 de agosto de 2000 en el Registro
 Nacional de Servicios de Transporte de la III Región,
