@@ -1,0 +1,2 @@
+Artículo único.- Sin perjuicio de lo establecido en los artículos 275 y 276 del decreto supremo Nº 42 de 1986, del Ministerio de Salud, se dispone que el Centro de Diagnóstico Terapéutico (CDT) denominado ''Dr. Rodolfo Armas Cruz'' del Servicio de Salud Metropolitano Occidente, dependerá directamente del Director del Hospital San Juan de Dios.
+Atendido lo anterior, las referencias efectuadas por las letras d), e) y g) del artículo 276 del citado decreto Nº42 deberán entenderse efectuadas, respectivamente, al Director y a la Dirección del Hospital San Juan de Dios.
