@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, y por el término de diez años, a la señorita Rosa Beatriz Robinet Lambarre, una pensión de tres mil pesos ($ 3,000) anuales, de la que disfrutará a contar desde el 1.o de Enero de 1929.
