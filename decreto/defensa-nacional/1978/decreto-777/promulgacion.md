@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- César Raúl Benavides Escobar, General de División, Ministro de Defensa Nacional.- Hernán Cubillos Sallato, Ministro de Relaciones Exteriores.
+Lo que se transcribe para su conocimiento.- Manuel de Sarratea Zolezzi, Capitán de Navío (RN), Subsecretario de Marina subrogante.
