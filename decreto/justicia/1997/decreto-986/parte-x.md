@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo de Curaumilla", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 23 de octubre de 1996, y 3 de junio de 1997, otorgadas ante los Notarios Públicos de Santiago, don Kamel Saquel Zaror y don Fernando Alzate Claro, suplente del anterior, respectivamente.
