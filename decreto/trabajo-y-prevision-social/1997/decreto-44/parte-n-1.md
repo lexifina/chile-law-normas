@@ -1,0 +1,1 @@
+1.- Derógase el reglamento del Servicio de Bienestar del Consejo de Defensa del Estado, aprobado por el D.S. Nº 74, de 1989, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
