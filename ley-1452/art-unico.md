@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la viuda del capitan de corbeta don Estanislao Lynch, señora Elena Canciani, i a sus menores hijos una pension anual de dos mil cuatrocientos pesos, de la que gozarán con arreglo a la lei de montepío militar.
