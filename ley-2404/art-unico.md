@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Permítese, por un período de treinta dias, la introduccion, en el territorio de la República, de las fuerzas de mar i tierra estranjeras que vengan a tomar parte en las fiestas del Centenario de la Independencia Nacional.
