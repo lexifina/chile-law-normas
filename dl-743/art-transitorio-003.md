@@ -1,0 +1,1 @@
+Artículo 3°- Los actuales agentes de cabotaje y exportación continuarán desempeñando sus funciones hasta la extinción legal de sus nombramientos, y les serán aplicables en lo que corresponda todas las disposiciones relativas a los agentes de aduana.
