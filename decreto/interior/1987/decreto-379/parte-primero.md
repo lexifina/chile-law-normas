@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 3°, inciso, 2°, 45°, 46° y 50° del estatuto de la Junta de Vecinos "La Puntilla", Unidad Vecinal No. 2, Comuna de Pirque, aprobado por Decreto Supremo de Interior 988 de 10 de Julio de 1970, Diario Oficial 27.712 de 1970, Expediente 422, Región Metropolitana.
