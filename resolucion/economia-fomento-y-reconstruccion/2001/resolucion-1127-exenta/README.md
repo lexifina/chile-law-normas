@@ -1,6 +1,0 @@
-# Resolución 1127 EXENTA de 2001, Ministerio de Economía, Fomento y Reconstrucción: IMPARTE INSTRUCCIONES A LOS FABRICANTES, IMPORTADORES Y ORGANISMOS DE CERTIFICACION DEL PRODUCTO A GAS DENOMINADO ESTUFAS DE LLAMA ABIERTA, NO CONECTADAS, TIPO MOVIL, PARA CILINDROS DE GLP INCORPORADOS
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=189197&idVersion=2004-05-06>
-- Date: 2004-05-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de mayo de 2004 (2004-05-06))
-- Text layer: html
-- Units: full text (no article headings found)
