@@ -1,0 +1,1 @@
+ARTICULO 5° A las viviendas que al 30 de junio de 1976 se encontraren en proceso de regularización, de acuerdo a lo dispuesto en el artículo 1° del decreto supremo 268 (V. y U.), de 1975, les serán aplicables todas las disposiciones del presente reglamento.
