@@ -1,0 +1,5 @@
+1.- Acéptanse, a contar desde el 07 de noviembre de 1988, las renuncias no voluntarias que presentan don Hernán Arze de Souza Ferreira y don Andrés Passicot Callier como miembros del Consejo Directivo del Banco del Estado de Chile y como Presidente y Vicepresidente, respectivamente, de dicha Entidad Bancaria.
+2.- Acéptase, a contar desde el 07 de noviembre de 1988, la renuncia que presenta don Osvaldo Ramón Palacios Mery como Gerente General Ejecutivo del Banco del Estado de Chile.
+3.- Nómbrase, a contar desde el 07 de noviembre de 1988, miembro del Consejo Directivo del Banco del Estado de Chile, a don Alvaro Bardón Muñoz, a quien se designa, además, a contar desde la misma fecha, Presidente de esa Entidad Bancaria.
+4.- Nómbrase, a contar desde el 07 de noviembre de 1988, miembro del Consejo Directivo del Banco del Estado de Chile, a don Osvaldo Ramón Palacios Mery, a quien se designa, además, a contar desde la misma fecha, Vicepresidente de esa Entidad Bancaria.
+5.- Nómbrase, a contar desde el 07 de noviembre de 1988, a don Osmán Flores Araya, como Gerente General Ejecutivo del Banco del Estado de Chile.
