@@ -1,0 +1,1 @@
+Déjase sin efecto, a contar desde el 1° de diciembre del año en curso, la designación del Coronel de Carabineros señor Sergio Contador Balmaceda como Consultor de la Tercera Comisión Legislativa, efectuada mediante resolución No. 112 Ex., de esta entidad, de fecha 29 de julio de 1987.
