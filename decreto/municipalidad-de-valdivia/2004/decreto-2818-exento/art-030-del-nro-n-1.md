@@ -1,0 +1,1 @@
+Artículo Nº 30: Los propietarios estarán obligados a entregar los datos correspondientes del animal agresor, tanto a la persona agredida, a sus representantes legales como, a la autoridad fiscalizadora.

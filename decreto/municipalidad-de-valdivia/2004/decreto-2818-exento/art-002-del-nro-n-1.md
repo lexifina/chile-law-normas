@@ -1,0 +1,1 @@
+Artículo Nº 2: Esta ordenanza se entiende complementaria al decreto supremo 89/02 del Ministerio de Salud que aprueba el Reglamento de Prevención de la Rabia en el Hombre y en los Animales y demás normas ya dictadas, o que en el futuro dicte sobre esta materia el Ministerio de Salud, el Servicio de Salud Valdivia u otro organismo con competencia en la materia.
