@@ -1,0 +1,3 @@
+AUTORIZA A VOLUNTARIADO PROVINCIAL DAMAS DE ONCOLOGIA DEL HOSPITAL REGIONAL DE IQUIQUE PARA REALIZAR COLECTA
+Núm. 83 exenta.- Iquique, 14 de febrero de 2002.- Vistos: Lo solicitado por el Voluntariado Provincial Damas de Oncología del Hospital Regional de Iquique, mediante carta fechada 11 de febrero de 2002; en uso de las facultades que me concede el decreto supremo de Interior Nº 955 de 3 de junio de 1974, en relación con el D.S. Nº 969 de 1975, ambos del Ministerio del Interior; el decreto con fuerza de ley Nº 22 de 1959, Ley de Régimen Interior; la ley Nº 19.175; lo informado por la División de Gobierno Interior, depto. Sorteos y Colectas y lo establecido en la resolución Nº 520 de 1996, de la Contraloría General de la República,
+R e s u e l v o:
