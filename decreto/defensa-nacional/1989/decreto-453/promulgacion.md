@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- Jorge Román Fariña, Capitán de Navío, Subsecretario de Marina.
