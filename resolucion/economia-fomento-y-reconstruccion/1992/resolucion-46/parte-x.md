@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Servicios Feria Persa del Bío - Bío Limitada, Cooseperbio, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada el día 02 de Marzo de 1992, ante doña Elba Sanhueza Muñoz, Notario Público de la Notaría número Trigésima Segunda de la ciudad de Santiago, y agregada al final del respectivo registro bajo el número 893.
