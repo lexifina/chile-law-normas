@@ -1,0 +1,1 @@
+Artículo único: Concédese el auspicio Oficial del Supremo Gobierno a la XI Reunión de las Jornadas Latinoamericanas de Seguridad e Higiene en el Trabajo, a realizarse en la ciudad de Santiago entre los días 6 y 10 de octubre de 1997, por ser un evento de interés nacional.
