@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios del señor Ernesto Prado Fernández, 4 años y 17 días servidos en la Secretaría del Segundo Juzgado del Crimen de Santiago, desde el 1.o de Abril de 1935 hasta el 18 de Abril de 1939.
