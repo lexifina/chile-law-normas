@@ -1,0 +1,4 @@
+Artículo 5.- En caso de instalarse una Antena sobre un edificio, además de las condiciones expresadas precedentemente, deben cumplirse las siguientes:
+a) Las Antenas no pueden obstruir accesos de servicios ni alterar la integridad arquitectónica y estructural del edificio, lo que será determinado por el Director de Obras Municipales, mediante resolución fundada técnicamente;
+b) Las Antenas no pueden tener una altura mayor que la equivalente al 25% de la altura del edificio, y hasta un máximo de 9 metros.
+De preferencia las Antenas que se instalen sobre azoteas o partes altas de edificios, deberán ser emplazadas sobre el mástil. Sólo cuando esto resulte impracticable por razones estructurales, se podrán utilizar estructuras de mayor dimensión, tales como torretas, las que deberán ser los más esbeltas posibles, con el fin de provocar un impacto mínimo en el edificio y su entorno.

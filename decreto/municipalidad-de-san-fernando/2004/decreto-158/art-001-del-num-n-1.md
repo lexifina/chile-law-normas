@@ -1,0 +1,1 @@
+Artículo 1º.- La presente Ordenanza regula la instalación de antenas correspondientes al servicio público de telefonía móvil, parábolas y torres, ya sean para el servicio de radio, televisión, telefonía ceclular o personal, y cualquier otro tipo de señales electromagnéticas en la comuna de San Fernando.
