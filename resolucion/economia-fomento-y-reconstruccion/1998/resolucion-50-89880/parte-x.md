@@ -1,0 +1,1 @@
+Por Resolución Nº 50, de 19 de enero de 1998, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, concédese ampliación de plazo solicitada por PESQUERA CENTAURUS S.A., para su nave "Centaurus", por el plazo de un año contado desde el día 28 de enero de 1998.
