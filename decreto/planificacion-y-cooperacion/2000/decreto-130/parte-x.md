@@ -1,0 +1,3 @@
+1º Acéptase, a contar del 1º de abril de 2000, la renuncia voluntaria presentada por don Francisco Sotomayor Elgueta (RUT 7.031.706-0), Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación XII Región de Magallanes y Antártica Chilena (Punta Arenas).
+2º El señor Sotomayor Elgueta reasumirá su cargo en el Servicio de Impuestos Internos, a contar de la fecha antes indicada.
+3º Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
