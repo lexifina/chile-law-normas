@@ -1,0 +1,4 @@
+ESTABLECE NORMAS CONTABLES PARA LOS CONTRIBUYENTES OBLIGADOS A DECLARAR LA RENTA EFECTIVA, O QUE OPTEN A ELLO, PARA LOS EFECTOS DE LA LEY SOBRE IMPUESTO A LA RENTA
+Núm. 1.139.- Santiago, 18 de Diciembre de 1990.- Vistos: Lo dispuesto en el artículo 5° de la Ley N° 18.985, y lo previsto en el artículo 32, N° 8, de la Constitución Política del Estado,
+Decreto:
+Apruébase el siguiente Reglamento sobre Contabilidad Agrícola aplicable en la determinación de la renta proveniente de la actividad agrícola, para aquellos contribuyentes que, de acuerdo con lo dispuesto en las letras a) y b), del N° 1, del artículo 20°, de la Ley sobre Impuesto a la Renta, queden obligados a declarar sus rentas efectivas según contabilidad completa u opten por ella, en virtud de los cambios introducidos a dicho cuerpo legal por la ley 18.985:
