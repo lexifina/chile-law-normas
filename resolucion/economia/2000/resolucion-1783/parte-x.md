@@ -1,0 +1,1 @@
+Por resolución Nº 1.783, de 14 de agosto de 2000, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 97110412, presentada por JOSE ALFONSO GOMEZ BUSTAMANTE, para instalar y operar el centro de cultivo ubicado en Canal Vicuña, sector sur este de Isla Luz, comuna de Aysén, provincia de Aysén, XI Región.
