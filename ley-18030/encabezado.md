@@ -1,0 +1,3 @@
+DEROGA DISPOSICIONES QUE OBLIGAN A LA EMPRESA DE LOS FERROCARRILES DEL ESTADO A CEDER O TRANSFERIR GRATUITAMENTE BIENES DE SU PATRIMONIO
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
