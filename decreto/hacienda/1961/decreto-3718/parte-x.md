@@ -1,0 +1,2 @@
+Suspéndese hasta el 30 de Junio de 1961 el derecho específico de internación y el impuesto de 3% establecido en el artículo 2.o del decreto de Hacienda número 2,772, de 1943, y sus modificaciones posteriores, que gravan la internación de carne de vacuno congelada, oreada y/o enfriada que se afora por la Partida 184 del Arancel Aduanero.
+El presente decreto empezará a regir treinta días después de su publicación en el "Diario Oficial".
