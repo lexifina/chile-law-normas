@@ -1,0 +1,1 @@
+Incorpórase a las Notas Explicativas del Arancel Aduanero hasta la actualización Nº 41 emitida por el Consejo de Cooperación Aduanera de Bruselas, conforme a las traducciones efectuadas por las autoridades de España.
