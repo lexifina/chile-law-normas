@@ -1,0 +1,1 @@
+1º Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por el señor Antonino Prado Castro, al cargo de Secretario Regional Ministerial de Minería, de la Tercera Región de Atacama, grado 4º de la Escala Unica de Remuneraciones.
