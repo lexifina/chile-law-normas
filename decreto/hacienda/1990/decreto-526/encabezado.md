@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO DEL ARTICULO 35 DE LA LEY N° 13.039
+Núm. 526.- Santiago, 5 de Julio de 1990.- Vistos: Las facultades que me confiere el N° 8, del artículo 32 de la Constitución Política de la República de Chile, lo dispuesto en el artículo 35 de la Ley N° 13.039; el artículo 2° transitorio del decreto con fuerza de ley de Hacienda N° 341, de 1977; la Ley N° 18.841; y el decreto supremo de Hacienda N° 481 de 1990, dicto el siguiente Decreto:
+Apruébase el siguiente reglamento del artículo 35 de la Ley N° 13.039, sobre la importación al resto del país de mercancías de propiedad de las personas procedentes de las zonas francas de extensión:
