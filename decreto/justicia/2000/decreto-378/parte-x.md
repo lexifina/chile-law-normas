@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Seguridad y Prevención de Accidentes del Tránsito'', que podrá usar también la sigla ''Copresat'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de agosto de 1999 y 29 de febrero de 2000, ambas otorgadas ante el Notario Público de Santiago, doña Elena Torres Seguel.
