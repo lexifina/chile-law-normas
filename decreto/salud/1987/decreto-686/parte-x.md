@@ -1,0 +1,1 @@
+Prorrógase hasta el 30 de junio de 1988, la vigencia del decreto supremo No. 231, de 13 de agosto de 1981, del Ministerio de Salud, que aprueba el Reglamento de Calificaciones para el Personal regido por el decreto con fuerza de ley No. 338, de 1960, de dicha Secretaría de Estado y de los Servicios e Instituciones dependientes de ésta.
