@@ -1,0 +1,1 @@
+Artículo 11º: Aprobada una inscripción en la forma señalada en el artículo 10º, la Secretaría Municipal procederá a anotar los antecedentes indicados en el artículo 4º, en el Registro computacional, sin perjuicio de lo cual abrirá una carpeta física individual para cada institución.
