@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en el artículo 4° del estatuto del Club Deportivo "Tricolor Barrancas", Unidad Vecinal No. 7, Comuna de Pudahuel, aprobado por Decreto Supremo de Interior 749, de 27 de Julio de 1984, Diario Oficial 31.974, de 1984, Expediente 5.325/84, Región Metropolitana.
