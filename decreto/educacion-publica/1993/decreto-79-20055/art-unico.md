@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de la total tramitación del presente decreto, por un período de tres (3) años a don Sergio Martínez Baeza, como representante del Instituto de Conmemoración Histórica de Chile ante el Consejo de Monumentos Nacionales.
