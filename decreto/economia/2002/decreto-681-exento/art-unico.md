@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el decreto exento Nº 21 de 2002, modificado por los decretos exentos Nº 238, Nº 287, Nº 300 y Nº 334, todos de 2002, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que las cuotas de captura del recurso Merluza del sur Merluccius australis, asignadas a la Zona Sur 1 y Zona Sur 2, para el período septiembre-diciembre, ascenderán a 198,8 toneladas, las que serán fraccionadas de la siguiente manera:
+Zona Sur 1: 65 toneladas para septiembre; 11,5 toneladas para octubre; 11,5 toneladas para noviembre y 11,5 toneladas para diciembre.
+Zona Sur 2: 65 toneladas para septiembre; 11,5 toneladas para octubre; 11,5 toneladas para noviembre y 11,5 toneladas para diciembre.
