@@ -1,0 +1,1 @@
+1°.- Por cada tasación que practique el SERVIU, para los efectos previstos en el inciso quinto del artículo 5° del DS No. 167 (V. y U.), de 1986, sea a solicitud del beneficiario del subsidio, o de cualquier persona natural o jurídica, cobrará un cargo o derecho equivalente a 0,5 UF (Unidades de Fomento).
