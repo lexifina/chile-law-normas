@@ -1,0 +1,1 @@
+ARTICULO 25. Las avenidas y calles y, en general todas las vías públicas del Plan Regulador Comunal de Castro, son las actualmente existentes y que en general se encuentran graficados en los planos, los cuales mantienen sus anchos entre líneas oficiales salvo en aquellos casos que expresamente se disponen ensanches o aperturas de nuevas vías.
