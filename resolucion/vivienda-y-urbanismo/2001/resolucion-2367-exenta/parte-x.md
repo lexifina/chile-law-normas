@@ -59,7 +59,7 @@ artículo 7º del DS Nº 167 (V. y U.), de 1986.
 7º del DS Nº 167 (V. y U.), de 1986, el "período de
 postulación" para este llamado extraordinario a
 subsidio habitacional se extenderá desde el 13 de
-septiembre de 2001, hasta el 19 de octubre de 2001,
+septiembre de 2001 hasta el 20 de noviembre de 2001,
 ambas fechas inclusive, período durante el cual el
 Serviu de la I Región de Tarapacá entregará a los
 interesados los formularios para la solicitud de
