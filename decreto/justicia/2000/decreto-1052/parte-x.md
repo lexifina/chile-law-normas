@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Evangélica Bautista Filadelfia, San Ramón'', que podrá usar también la sigla ''Corefil'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de junio de 1999 y 15 de mayo de 2000, otorgadas ante los Notarios Públicos de Santiago, don Hugo Leonardo Pérez Pousa, la primera, y doña Gladys Pizarro Pizarro, la segunda.
