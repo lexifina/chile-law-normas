@@ -1,0 +1,2 @@
+La subrogación del cargo de Secretario Regional Ministerial de Bienes Nacionales Región Metropolitana, será ejercida por don Felipe Meneses Sotelo (RUT 12.825.725-K), actual Jefe del Departamento de Adquisición y Administración de Bienes, Grado 6º EUR, de la Planta de Directivos del Ministerio de Bienes Nacionales.
+Se deja constancia que, por razones de buen servicio, el presente decreto regirá entre el 11 y el 15 de febrero de 2002, sin esperar la total tramitación del mismo.
