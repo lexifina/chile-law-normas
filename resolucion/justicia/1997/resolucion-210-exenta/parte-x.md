@@ -1,0 +1,2 @@
+1.- Créase, a contar del día 23 de diciembre de 1996, la Oficina de Registro Civil e Identificación de Macul, con jurisdicción sobre la circunscripción del mismo nombre, creada por Decreto Exento Nº 213 de 1992, del Ministerio de Justicia, la que en esa fecha se separará de la circunscripción de Ñuñoa, a la que estaba anexada.
+2.- Convalídanse todas las actuaciones efectuadas por el Oficial Civil de Macul entre el día 23 de diciembre de 1996 y la fecha de la presente Resolución.
