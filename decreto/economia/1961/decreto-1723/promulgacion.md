@@ -1,0 +1,1 @@
+Tómese razón, comuníquese y publíquese.- J. ALESSANDRI R.- Luis Escobar Cerda, Ministro de Economía, Fomento y Reconstrucción.- Sótero del Río G., Ministro del Interior.- Orlando Sandoval V., Ministro de Agricultura.- Luis Mackenna S., Ministro de Hacienda.- Benjamín Cid Q., Ministro de Salud Pública.
