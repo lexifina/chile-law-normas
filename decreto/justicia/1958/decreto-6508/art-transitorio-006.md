@@ -1,0 +1,1 @@
+Artículo 6° Cualquiera reclamación que se interponga con motivo de la inscripción de candidatos o del acto eleccionario será resuelta por el Comité Organizador del Colegio, el cual tendrá, para dichos efectos, las atribuciones fijadas a la Comisión Calificadora de Elecciones.
