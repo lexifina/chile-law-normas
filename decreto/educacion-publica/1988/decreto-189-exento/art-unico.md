@@ -1,0 +1,2 @@
+Artículo Unico: Amplíase la autorización de funcionamiento al "Instituto Profesional Vipro" otorgada por Decreto Exento No. 235 de 1987, a la sede que la sociedad organizadora mantiene en la ciudad de Valdivia, Isla Teja, calle Los Robles No. 04. Se hace extensivo para esta sede el reglamento y las condiciones para el otorgamiento de los títulos profesionales aprobados por el decreto ya mencionado.
+El funcionamiento académico en la sede mencionada se podrá iniciar una vez que la entidad examinadora apruebe los planes y programas de estudio de las carreras que se impartan.
