@@ -1,0 +1,1 @@
+Rectifícase el nombre de la beneficiaria mediante Decreto Supremo N° 193 de fecha 04 de febrero de 1993, de Interior, en el sentido de dejar establecido que su verdadero nombre es Elsa Edita Sáez, y no como erróneamente se consignó en el citado documento.
