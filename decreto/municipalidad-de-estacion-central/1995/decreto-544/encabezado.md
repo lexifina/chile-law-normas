@@ -1,0 +1,3 @@
+PROMULGA ACUERDO N° 122 QUE APRUEBA ORDENANZA SOBRE COBRO DE DERECHOS DE ASEO
+Núm. 544 exento.- Estación Central, 4 de Octubre de 1995.- Vistos: Estos antecedentes: Acuerdo N° 122 del Concejo Municipal de Estación Central de fecha 12.09.95; Proposición del señor Alcalde N° 65 de fecha 12.09.95; Citación a Sesión Ext. N° 10 de fecha 07.09.95; Análisis y Complementación Ordenanza sobre Derechos de Aseo; Fotocopia Diario Oficial de la República de Chile de fecha 30.05.95 antecedentes todos que rolan a fs. 14 y en virtud de las facultades que me confiere el artículo 56° de la Ley 18.695/88 Orgánica Constitucional de Municipalidades y sus modificaciones,
+Decreto:
