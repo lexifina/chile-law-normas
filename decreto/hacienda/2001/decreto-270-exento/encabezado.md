@@ -1,0 +1,4 @@
+AUTORIZA A VEHICULOS QUE INDICA DE LA SUPERINTENDENCIA DE VALORES Y SEGUROS PARA CIRCULAR EN DIAS SABADOS, DOMINGOS Y FESTIVOS Y EXCEPTUA DE LLEVAR DISCO DISTINTIVO ESTATAL
+Núm. 270 exento.- Santiago, 25 de junio de 2001.- Vistos: estos antecedentes; el decreto ley Nº 799, de 1974; la resolución Nº 520, de 1996, de la Contraloría General de la República; el decreto supremo de Interior Nº 654, de 17 de mayo de 1994; el oficio ord. Nº 03913 de 14 de junio de 2001, de la Superintendencia de Valores y Seguros, y
+Considerando: Que, en atención a los requerimientos del uso para lo cual son asignados, es necesario exceptuar a los automóviles a cargo del Intendente de Valores, Intendente de Seguros y Superintendente de Valores y Seguros de llevar pintado el distintivo estatal y autorizarlos para circular los días sábado en la tarde, domingo y festivos,
+D e c r e t o:
