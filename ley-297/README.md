@@ -1,0 +1,6 @@
+# Ley 297: PENSION
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=22148&idVersion=1895-09-10>
+- Date: 1895-09-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de septiembre de 1895 (1895-09-10); publicada en el Diario Oficial el 10 de septiembre de 1895, promulgada el 4 de septiembre de 1895)
+- Text layer: html
+- Units: 1
