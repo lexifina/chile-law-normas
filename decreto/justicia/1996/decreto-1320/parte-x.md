@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro Tecnológico del Hormigón", que podrá usar indistintamente la sigla "CTH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de enero y 4 de noviembre de 1996, otorgadas ante los Notarios Públicos de Santiago, doña Antonieta Mendoza Escalas y don Raúl Iván Perry Pefaur, respectivamente.
