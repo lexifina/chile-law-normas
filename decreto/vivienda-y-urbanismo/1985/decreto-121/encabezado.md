@@ -1,0 +1,5 @@
+MODIFICA PLAN INTERCOMUNAL DE SANTIAGO EN EL AREA DE EXPANSION URBANA DE LA COMUNA DE LAS CONDES SECTOR GEOGRAFICO NOR-ORIENTE
+Santiago, 01 de Agosto de 1985.- Hoy se decretó lo siguiente:
+Núm. 121.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley No. 16.391 y 12° letra i) del DL No.
+1.305 de 1976; los artículos 36° y 37° del DFL No. 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 557 de la Ordenanza General de Construcciones; y Urbanización; el DS No. 397 (V. y U.), de 1976; el Ordinario Alc. No. 4/950, de 27 de Mayo de 1985, de la Ilustre Municipalidad de Las Condes; el Ordinario Ale. No. 2.000/15, de 27 de Mayo de 1985, de la I. Municipalidad de Providencia; el Ordinario No. 0725, de 28 de Mayo de 1985, de la I. Manicipalidad de La Reina; el Ordinario No. 1.011, de 28 de Mayo de 1985, del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; el Ordinario No. 197, de 13 de Junio de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo: y los demás antecedentes que se acompañan,
+Decreto:
