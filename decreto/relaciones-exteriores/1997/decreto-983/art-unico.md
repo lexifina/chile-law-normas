@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Cooperación en Materia de Turismo, suscrito entre el Gobierno de Chile y el Gobierno de Francia el 27 de septiembre de 1991; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
