@@ -1,0 +1,1 @@
+Primero: Toda persona natural o jurídica que posea un permiso o concesión para extraer áridos dentro de los límites de la Comuna de Constitución, se encuentra obligada a pagar la totalidad de los Derechos Municipales relativos a extracción de áridos de bienes nacionales de uso público o pozos lastreros de propiedad particular.

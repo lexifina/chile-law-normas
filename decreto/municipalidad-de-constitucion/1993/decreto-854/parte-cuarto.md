@@ -1,0 +1,1 @@
+Cuarto : Con el objeto de realizar una real y efectiva fiscalización de áridos extraídos por los titulares de permisos y concesiones, estos deberán confeccionar mensualmente una guía municipal de transporte de áridos según formato que entregará el Municipio, las cuales deberán ser timbradas en la Tesorería Municipal.

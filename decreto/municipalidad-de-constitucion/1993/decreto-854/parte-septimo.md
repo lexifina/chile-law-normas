@@ -1,0 +1,1 @@
+Séptimo: En el evento que el titular de un permiso o concesión no entregue al momento de despachar un camión cargado la respectiva guía a pesar de ser exigida ésta por el conductor, éste deberá denunciar el hecho de inmediato al Municipio y abstenerse de transportar la carga.
