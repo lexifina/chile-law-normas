@@ -1,0 +1,1 @@
+Artículo único.- Concédese un suplemento de ocho mil pesos ($ 8 000) al ítem 1837 de la partida 22 del presupuesto de Justicia, que consulta fondos para atender al servicio de conduccion i aprehension de reos.
