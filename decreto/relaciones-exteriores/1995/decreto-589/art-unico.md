@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio para la Donación de un Fondo Fiduciario para Proyectos relativos a la Capa de Ozono, suscrito entre el Gobierno de la República de Chile y el Banco Internacional de Reconstrucción y Fomento el 7 de julio de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
