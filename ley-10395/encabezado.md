@@ -1,0 +1,3 @@
+RECTIFICA SUMA CONSULTADA EN EL ARTICULO 109 DE LA LEY N.o 10,343, RELATIVA A SUELDOS DEL PERSONAL DE LA BIBLIOTECA DEL CONGRESO NACIONAL
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
