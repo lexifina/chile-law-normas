@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a doña Laura Briceño, viuda del servidor público don Francisco Javier Concha, una pension anual de dos mil cuatrocientos pesos ($ 2,400), que se pagará desde la promulgacion de la presente lei.
