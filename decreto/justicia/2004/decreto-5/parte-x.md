@@ -1,0 +1,3 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la corporación de derecho privado denominada "Nuestra Casa - Paulina von Mallin-krodt", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 155, de fecha 2 de febrero de 1995, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Destínanse los bienes y el patrimonio de la entidad disuelta a la "Congregación de la Inmaculada Concepción".
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Intendente de la Región Metropolitana.
