@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, expóngase en el Hall Municipal, para conocimiento del público por espacio de 15 días, a contar desde su publicación, comuníquese y archívese.- René Maturana Maldonado, Alcalde.- Gustavo Parraguez Galarce, Secretario.
