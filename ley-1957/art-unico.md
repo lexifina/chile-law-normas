@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Mercedes Prieto v. de Villota, madre del sarjento-mayor graduado de Ejército don Caupolican Villota, derecho a disfrutar de la pension de montepío militar que corresponde a dicho empleo en vez de la de capitan que actualmente percibe.
