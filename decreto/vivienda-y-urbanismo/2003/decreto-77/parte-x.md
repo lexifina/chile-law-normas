@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del día 3 de marzo de 2003, la renuncia voluntaria presentada a su cargo de Director Ejecutivo del Programa Chile Barrio, por don Andrés Palma Irarrázaval.
+2º.- Desígnase Director Ejecutivo del Programa Chile Barrio al Sr. Gonzalo Duarte Leiva, sociólogo, quien desempeñará este rol ad honorem, a contar del día 13 de marzo de 2003, sin esperar la total tramitación de este decreto.
