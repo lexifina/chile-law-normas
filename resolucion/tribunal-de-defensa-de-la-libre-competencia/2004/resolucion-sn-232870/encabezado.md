@@ -1,0 +1,2 @@
+CONSULTA SOBRE BASES DE LICITACION DE SERVICIOS DE RECOLECCION, TRANSPORTE, LIMPIEZA Y DISPOSICION FINAL DE RESIDUOS SOLIDOS DOMICILIARIOS
+Santiago, trece de octubre de dos mil cuatro.- El Tribunal, con esta fecha, resolvió lo siguiente:
