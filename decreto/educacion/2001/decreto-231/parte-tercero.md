@@ -1,0 +1,1 @@
+Artículo tercero.- El financiamiento de los proyectos y actividades del Programa Explora quedará estrictamente subordinado a la existencia y disponibilidad de recursos de Conicyt consultados en la Ley de Presupuestos de la Nación, sin perjuicio de los aportes que reciba de terceros.
