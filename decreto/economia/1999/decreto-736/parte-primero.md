@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Distribuidora de Gas Enagas S.A., RUT 94.142.000-1, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red para gas propano vaporizado y gas natural, en la comuna de San Pedro de la Paz, en la zona definida más adelante, en la Octava Región.
