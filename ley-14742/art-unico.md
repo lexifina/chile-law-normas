@@ -1,0 +1,1 @@
+Artículo único. Abónese, por gracia y para todos los efectos legales, el tiempo servido desde el 16 de Noviembre de 1931 hasta el 24 de Febrero de 1936, por don Ramón Letelier Letelier, como Receptor de Menor Cuantía de Talca.
