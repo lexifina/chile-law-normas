@@ -1,0 +1,1 @@
+Infórmese a la Intendencia de la Región del Maule, anótese, publíquese en el Diario Oficial de la República, remítase copia a los departamentos municipales y archívese.- Sergio Correa de la Cerda, Alcalde.- Encarnación Avalos Cuenca, Abogado, Secretario Municipal (S).
