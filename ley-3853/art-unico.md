@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese liberacion de derechos de aduana a un camion automóvil que recibe por vapor "Essequibo" con marca R. C. núm. 10, el Cuerpo de Salvavidas de Valparaiso, destinado a la conduccion de sus voluntarios i de su equipo de salvataje.
