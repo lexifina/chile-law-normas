@@ -1,0 +1,1 @@
+Artículo 8.o La Tesorería General de la República, con cargo a esta ley, pondrá a disposición del Presidente de la República la cantidad de E° 300.000 para adquirir terrenos y construir inmuebles para el Fisco, destinados a Oficinas del Registro Civil e Identificación."

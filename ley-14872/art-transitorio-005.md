@@ -1,0 +1,1 @@
+Artículo 5.o Los funcionarios que no hubieren hecho uso de los beneficios a que se refiere el artículo 8.o de esta ley, podrán acogerse a ellos dentro del plazo de 90 días, contado desde la fecha de su publicación.
