@@ -1,0 +1,2 @@
+Agrégase el siguiente nuevo artículo transitorio al reglamento para la aplicación de la Ley No. 16.744, aprobado por Decreto Supremo No. 101, de 29 de Abril de 1968, del Ministerio del Trabajo y Previsión Social:
+"Artículo 20° transitorio.- El Supremo Gobierno, durante el año 1988, designará libre y directamente a los representantes médicos señalados en las letras b) y c) del artículo 78° de la Ley No. 16.744, sin sujeción al procedimiento contemplado en el artículo 82° del presente Decreto".
