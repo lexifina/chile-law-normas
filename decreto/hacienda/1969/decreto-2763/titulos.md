@@ -1,0 +1,39 @@
+TITULO PRELIMINAR
+Párrafo 1° Disposiciones generales
+Párrafo 2° De la fiscalización y aplicación de las disposiciones tributarias
+@
+LIBRO PRIMERO DE LA ADMINISTRACION, FISCALIZACION Y PAGO
+TITULO I NORMAS GENERALES
+Párrafo 1° De la comparecencia, actuaciones y notificaciones
+Párrafo 2° De algunas normas contables
+@
+TITULO II De la declaración y plazos de pago
+@
+@
+@
+@
+@
+@
+Párrafo 3° De otros medios de fiscalización
+LIBRO SEGUNDO DE LOS APREMIOS Y DE LAS INFRACCIONES Y SANCIONES
+TITULO I DE LOS APREMIOS
+@
+@
+@
+@
+LIBRO TERCERO DE LOS TRIBUNALES, DE LOS PROCEDIMIENTOS Y DE LA PRESCRIPCION
+TITULO I DE LOS TRIBUNALES
+TITULO II DEL PROCEDIMIENTO GENERAL DE LAS RECLAMACIONES
+@
+@
+@
+@
+@
+@
+@
+@
+@
+TITULO V DEL COBRO EJECUTIVO DE LAS OBLIGACIONES TRIBUTARIAS DE DINERO
+TITULO VI DE LA PRESCRIPCION
+TITULO FINAL
+ARTICULOS TRANSITORIOS
