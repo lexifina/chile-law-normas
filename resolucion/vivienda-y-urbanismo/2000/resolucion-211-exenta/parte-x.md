@@ -1,0 +1,49 @@
+1.- Llámase a postular a todo interesado que cumpla con los requisitos y exigencias establecidas en la resolución exenta Nº 253, mencionada en la letra b) de los vistos, de acuerdo a las siguientes condiciones y programas que a continuación se ofrece:
+CUARTO LLAMADO A POSTULACION AÑO 2000
+Período de información del llamado Desde el 2 de octubre de 2000, hasta el 7 de octubre de 2000, ambas fechas inclusive.
+Plazo para formalizar la postulación, complementación y/o actualización de la información Desde el 9 de octubre de 2000, hasta el 20 de octubre de 2000, ambas fechas inclusive.
+Inicio del período de postulación 9 de octubre de 2000.
+Término del período de postulación 20 de octubre de 2000.
+Período de suspensión para incorporarse al Registro de Inscritos No hay.
+Fecha de acreditación del ahorro 29 de septiembre de 2000.
+Deberán acompañar, además, los siguientes antecedentes:
+a) Comprobante de inscripción.
+b) Fotocopia de Cédula Nacional de Identidad.
+c) Encuesta CAS al día.
+d) Fotocopia de libreta de ahorro para la vivienda, con el saldo de ahorro a la fecha indicada (29.09.2000).
+e) Entrega de mandato notarial para solicitar la información, el bloqueo, saldo y giro del ahorro del Banco respectivo.
+f) Respecto de los hijos mayores de 18 años, deberán presentarse los correspondientes certificados de estudio y de nacimiento actualizados.
+g) Acreditar solvencia y capacidad de pago de crédito hipotecario si se solicita.
+OFERTA 1
+XII REGION
+PROGRAMA BASICO PRIVADO DE LIBRE ELECCION
+Modalidad Privada
+Alternativa de postulación Colectiva
+Monto de Subsidio Habitacional Hasta 240 U.F.
+Ahorro mínimo de postulación 20 U.F.
+Crédito Hipotecario Serviu Hasta 100 U.F.
+Forma de acreditar ahorro Libreta de ahorro para la
+vivienda
+Fecha de acreditación
+del ahorro 29 de septiembre de 2000
+Localización Para todas las comunas de
+la región
+Recursos disponibles 14.400 U.F. equivalente a
+60 certificados de
+subsidio.
+OFERTA 2
+COMUNA DE PUERTO NATALES
+PROGRAMA: SEGUNDA ETAPA DE VIVIENDA PROGRESIVA
+Modalidad Privada
+Alternativa de postulación Colectiva
+Monto de Subsidio Habitacional 55 U.F.
+Ahorro mínimo de postulación 5 U.F.
+Crédito Hipotecario Serviu 30 U.F.
+Forma de acreditar ahorro Libreta de ahorro para la
+vivienda
+Fecha de acreditación
+del ahorro 29 de septiembre de 2000
+Localización Comuna de Puerto Natales
+Recursos disponibles 1.650 U.F. equivalente a
+30 certificados de
+subsidio.
