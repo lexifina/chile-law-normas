@@ -1,0 +1,4 @@
+LEY NUM. 16.188
+CONCEDE PENSION, POR GRACIA, A DOÑA MARIA DOLORES PEREZ CASTRO (SOR CANDELARIA) Y A DOÑA LORENCIA MARTINI CABRERA (SOR LORENCIA)
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
