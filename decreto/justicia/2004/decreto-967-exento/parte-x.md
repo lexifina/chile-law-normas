@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Pocuro, Instituto de Cultura y Desarrollo Local", que podrá usar también el nombre "O.N.G. Pocuro", con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº8, con fecha 26 de septiembre de 2003, en la Notaría Pública de Los Andes, de don Fernando Igualt Ansted.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
