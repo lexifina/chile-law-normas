@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Petrox", con domicilio en la provincia de Concepción, Octava Región del Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de agosto de 1985 y 02 de septiembre de 1986, otorgadas ante los Notarios Públicos de Concepción, don Juan Enrique Faundes Sanhueza, suplente de don Humberto Faundes Rivera y ante este último, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicos en el recinto del citado club.
