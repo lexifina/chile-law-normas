@@ -1,0 +1,1 @@
+Artículo 2°.- El Segundo Juzgado del Trabajo de Concepción entrará en funcionamiento una vez que el Ministerio de Justicia haya puesto a disposición de la Corte del Trabajo de Concepción el local en que deba funcionar.
