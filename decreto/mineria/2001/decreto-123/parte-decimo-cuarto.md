@@ -1,0 +1,4 @@
+Artículo décimo cuarto: Corresponderá al Sernageomin la fiscalización del correcto aprovechamiento de la patente especial. Sobre la materia indicada, deberá en particular:
+a) Mantener los registros mencionados en el presente Reglamento en forma actualizada y de uso conjunto a través de todas sus Direcciones u Oficinas.
+b) Efectuar los controles que sean necesarios para garantizar el uso lícito del beneficio de la patente especial. Para estos efectos, podrá establecer los convenios que sean necesarios, con las diferentes instituciones del Estado, para obtener la debida información y el acceso a bases de datos que correspondan.
+c) Cuando lo estimare procedente, podrá efectuar las inspecciones en terreno que permitan verificar el cumplimiento de los requisitos para acceder y mantener la patente especial, en particular lo relativo a la obligación de explotación y a la ubicación de la faena minera.
