@@ -1,0 +1,1 @@
+Art. 18º.- Si por razones ajenas o de fuerza mayor a la institución beneficiada no pudo ocupar los fondos durante el periodo anual de vigencia, deberá hacer devolución de los fondos otorgados. El Concejo podrá autorizar el cambio de objetivo y uso de los fondos para una fecha distinta, siempre dentro del mismo año calendario.

@@ -1,0 +1,1 @@
+Art. 7º.- La Comisión Social deberá seleccionar aquellas peticiones ajustándose al presupuesto vigente y presentarlas al Alcalde para que éste requiera el acuerdo del Concejo. Para aquellas peticiones que se efectúen en otros períodos, deberá requerirse el respectivo informe de la SECPLAC sobre disponibilidades presupuestarias.

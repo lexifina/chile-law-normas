@@ -1,0 +1,2 @@
+Art. 27º.- En el evento de producirse una variación en la información incorporada al Registro, la Institución afectada deberá comunicarlo a la Dirección de Administración y Finanzas del Municipio, la que no entregará una nueva subvención si estos antecedentes no se encuentran actualizados.
+Una vez actualizados los datos, la Dirección de Administración y Finanzas, por su parte, tendrá un plazo de 5 días hábiles para otorgar a la Institución respectiva un nuevo certificado que acredite que los antecedentes están al día.
