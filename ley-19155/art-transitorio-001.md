@@ -1,0 +1,1 @@
+Artículo transitorio.- La modificación que se introduce por la letra e) del artículo 1° de la presente ley, regirá desde la fecha de vigencia del artículo 3° de la ley N° 18.454, que agregó el número 5 referido al artículo 59 de la Ley de la Renta.".
