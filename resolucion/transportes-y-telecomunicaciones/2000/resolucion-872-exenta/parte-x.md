@@ -1,0 +1,1 @@
+Modifícase el artículo 6º de la resolución exenta Nº 1.706 de 1995, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a suprimir el punto final (.) y agregar la siguiente frase: ''y cada vez que acceda al bus o descienda de éste una persona discapacitada''.
