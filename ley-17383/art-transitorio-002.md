@@ -1,0 +1,1 @@
+Artículo 2.°- Una vez constituido el Comité Organizador a que se refiere el artículo precedente, convocará a elecciones de Consejos Regionales y de Consejo General por medio de tres avisos publicados en los diarios de mayor circulación en la jurisdicción respectiva.
