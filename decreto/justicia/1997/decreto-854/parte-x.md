@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Promoción y Desarrollo Social y de la Familia", que podrá usar también el nombre de "O.N.G.
+"DEFAM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 2.366, con fecha 5 de septiembre de 1996 y la escritura pública otorgada con fecha 13 de agosto de 1997, ambos ante el Notario Público de Santiago, don Pedro Ricardo Reveco Hormazábal.
