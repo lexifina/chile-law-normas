@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Deportes Lozapenco", con domicilio en la provincia de Concepción, Octava Región del Bio-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 4.661, con fecha 02 de noviembre de 1989, ante el Notario Público de Concepción, don Mario Patricio Aburto Contador y las escrituras públicas otorgadas el 07 de diciembre de 1989 y 02 de enero de 1990, ante los Notarios Públicos de Concepción, don Mario Patricio Aburto Contador y don Jorge Condeza Vaccaro, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
