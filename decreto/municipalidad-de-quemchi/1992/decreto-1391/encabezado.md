@@ -1,0 +1,6 @@
+DICTA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES Núm. 1.391 exento.- Quemchi, diciembre 10, 1992.- Vistos: El acta de sesión constitutiva del Consejo Municipal de la Comuna de Quemchi, que designa Alcalde Titular, la resolución N° 1.050 de la Contraloría General de la República y las facultades que me confiere el texto refundido de la ley N° 18.695/88, Orgánica Constitucional de Municipalidades publicada en el Diario Oficial del 27.08.92.
+Considerando:
+1.- La necesidad de contar con normas de carácter general aplicable a toda la comunidad en cuanto al monto y forma de girar los derechos municipales que deben pagar las personas naturales o jurídicas, sean de derecho público o privado, que obtengan de la Municipaliad una concesión, un permiso o reciban un servicio.
+2.- El acuerdo N° 4 adoptado por el Concejo Municipal en reunión N° 08 de fecha 03.12.92 de modificar la ordenanza local vigente sobre derechos municipales por concesiones, permisos y servicios de fecha 08.01.85 según lo estipulado en decreto exento N° 006 estableciéndose lo siguiente:
+Decreto:
+A) Díctase la siguiente "Ordenanza local sobre derechos municipales por concesiones, permisos y servicios", de la I. Municipalidad de Quemchi, las que regirán a partir de la fecha de publicación en el Diario Oficial de la República.
