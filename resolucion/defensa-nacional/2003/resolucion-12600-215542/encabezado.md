@@ -1,0 +1,4 @@
+APRUEBA DIRECTIVA DE LA DIRECCION GENERAL DEL TERRITORIO MARITIMO Y DE MARINA MERCANTE ORDINARIO Nº O-71/018
+DGTM. y MM. Ordinario Nº 12.600/461 VRS.- Valparaíso, 15 de septiembre de 2003.- Visto: Lo señalado en los artículos 3º y 4º del D.F.L. Nº 292, de 1953, que aprueba la Ley Orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante; lo dispuesto en el D.L. Nº 2.222, de 1978, Ley de Navegación; lo establecido en el D.S. (M) Nº 1 de 1992, Reglamento para el Control de la Contaminación Acuática; lo establecido en el Reglamento del artículo Nº 137 de la Ley de Navegación, aprobado por D.S. (M) Nº 6, de 2001; lo señalado en el D.S. (M) Nº364 de 1980, que aprueba el Reglamento de Recepción y Despacho de Naves y, la facultad que me confiere el artículo 345º del D.S.
+(M) Nº 1.340 bis, de 1941, Reglamento General de Orden, Seguridad y Disciplina en las Naves y Litoral de la República,
+R e s u e l v o:
