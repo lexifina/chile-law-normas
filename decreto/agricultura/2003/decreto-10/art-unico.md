@@ -26,19 +26,6 @@ B) Valle del Rapel: comprende las provincias de Cachapoal, Colchagua y Cardenal 
 El Valle del Cachapoal comprende las provincias de igual nombre, y en él se encuentran las siguientes Areas:
 a) Rancagua, que incluye la comuna del mismo nombre y las de Graneros, Mostazal, Codegua y Olivar.
 b) Requínoa, que incluye la comuna del mismo nombre.
-3.- Artículo 3º bis.- Agrégase el siguiente inciso segundo nuevo:
-"El cepaje País tiene como sinónimos internacionalmente aceptados, los de Mission y Criolla.".
-4.- Artículo 6º.- Agrégase el siguiente inciso final.
-"La expresión "embotellado en origen", también podrá utilizarse en las etiquetas de los vinos a que se refiere el inciso primero, producidos en subregiones que no tengan establecida un área geográfica, siempre que se señale la subregión comprendida en la denominación de origen y se cumpla con los requisitos contemplados en las letras a) y b) de este artículo, entendiéndose que la referencia que la letra a) hace al Area Geográfica, corresponde a la Subregión.".
-5.- Artículo 8º.- Sustitúyese por el siguiente:
-"Artículo 8º.- Los vinos con denominación de origen incluirán en sus etiquetas la indicación geográfica que corresponda, precedida de la expresión "Denominación de Origen" o las iniciales "D.O.". Además se podrá incluir una de las siguientes menciones complementarias de calidad, o sus traducciones en un idioma extranjero, precedidas o no de la expresión "vino", sólo cuando éste proceda de alguna de las variedades indicadas en el artículo 3º de este decreto.
-Dichas menciones, ordenadas de menor a mayor categoría, son las siguientes:
-1. Superior: Mención reservada para vinos de características organolépticas distintivas y propias.
-2. Reserva o Reservas: Mención reservada para vinos, que tienen una graduación alcohólica de al menos 0,5 grado superior al mínimo legal, constituyendo un producto de características organolépticas distintivas y propias, que podrá ser objeto de tratamiento con madera.
-3. Reserva Especial: Mención reservada para vinos, que tienen una graduación alcohólica de al menos 0,5 grado superior al mínimo legal, constituyendo un producto de características organolépticas distintivas y propias, que ha sido objeto de tratamiento con madera.
-4. Reserva Privada: Mención reservada para vinos, que tienen una graduación alcohólica de al menos 1 grado superior al mínimo legal, constituyendo un producto de características organolépticas distintivas y propias, que podrá ser objeto de tratamiento con madera.
-5. Gran Reserva: Mención reservada para vinos, que tienen una graduación alcohólica de al menos 1 grado superior al mínimo legal, constituyendo un producto de características organolépticas distintivas y propias, que ha sido objeto de tratamiento con madera.
-También se podrá indicar una de las siguientes otras menciones complementarias de calidad, siempre y cuando, no se haya indicado ninguna del inciso anterior:
 c) Rengo, que incluye la comuna del mismo nombre y las de Malloa y Quinta de Tilcoco.
 d) Peumo, que incluye la comuna del mismo nombre y las de Pichidegua, Las Cabras y San Vicente.
 El Valle de Colchagua comprende la provincia de Colchagua y Cardenal Caro, y en él se encuentran las siguientes Areas:
@@ -189,6 +176,19 @@ Syrah Sirah, Shiraz
 Tempranillo
 Verdot
 Zinfandel
+3.- Artículo 3º bis.- Agrégase el siguiente inciso segundo nuevo:
+"El cepaje País tiene como sinónimos internacionalmente aceptados, los de Mission y Criolla.".
+4.- Artículo 6º.- Agrégase el siguiente inciso final.
+"La expresión "embotellado en origen", también podrá utilizarse en las etiquetas de los vinos a que se refiere el inciso primero, producidos en subregiones que no tengan establecida un área geográfica, siempre que se señale la subregión comprendida en la denominación de origen y se cumpla con los requisitos contemplados en las letras a) y b) de este artículo, entendiéndose que la referencia que la letra a) hace al Area Geográfica, corresponde a la Subregión.".
+5.- Artículo 8º.- Sustitúyese por el siguiente:
+"Artículo 8º.- Los vinos con denominación de origen incluirán en sus etiquetas la indicación geográfica que corresponda, precedida de la expresión "Denominación de Origen" o las iniciales "D.O.". Además se podrá incluir una de las siguientes menciones complementarias de calidad, o sus traducciones en un idioma extranjero, precedidas o no de la expresión "vino", sólo cuando éste proceda de alguna de las variedades indicadas en el artículo 3º de este decreto.
+Dichas menciones, ordenadas de menor a mayor categoría, son las siguientes:
+1. Superior: Mención reservada para vinos de características organolépticas distintivas y propias.
+2. Reserva o Reservas: Mención reservada para vinos, que tienen una graduación alcohólica de al menos 0,5 grado superior al mínimo legal, constituyendo un producto de características organolépticas distintivas y propias, que podrá ser objeto de tratamiento con madera.
+3. Reserva Especial: Mención reservada para vinos, que tienen una graduación alcohólica de al menos 0,5 grado superior al mínimo legal, constituyendo un producto de características organolépticas distintivas y propias, que ha sido objeto de tratamiento con madera.
+4. Reserva Privada: Mención reservada para vinos, que tienen una graduación alcohólica de al menos 1 grado superior al mínimo legal, constituyendo un producto de características organolépticas distintivas y propias, que podrá ser objeto de tratamiento con madera.
+5. Gran Reserva: Mención reservada para vinos, que tienen una graduación alcohólica de al menos 1 grado superior al mínimo legal, constituyendo un producto de características organolépticas distintivas y propias, que ha sido objeto de tratamiento con madera.
+También se podrá indicar una de las siguientes otras menciones complementarias de calidad, siempre y cuando, no se haya indicado ninguna del inciso anterior:
 a) Clásico: Mención reservada para vinos que proceden de algunas de las variedades tradicionales, Cabernet Sauvignon, Merlot, Carmenère, Chardonnay, Sauvignon Blanc, Sauvignon Gris y Sauvignon Vert que integren la mezcla al menos en un 85% de su composición total, dándole características organolépticas distintivas y propias.
 b) Noble: Mención reservada para vinos que tienen una graduación alcohólica de al menos 16 grados, los cuales han sido obtenidos de uvas afectadas por pudrición noble.
 c) Grand Cru: Mención que debe usarse conjuntamente con la Denominación de Origen que corresponda, tratándose de un vino de buena calidad.".
