@@ -1,0 +1,1 @@
+Artículo 11.- Los talleres y almacenamientos inofensivos podrán localizarse en las zonas cuyo uso de suelo se lo permita, siempre que obtenga la clasificación como tales por parte del Servicio de Salud correspondiente, en conformidad con la legislación vigente.

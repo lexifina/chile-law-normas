@@ -1,0 +1,1 @@
+Artículo 10.- Es obligatorio cercar los frentes de todos los terrenos eriazos, no construidos, y aquellos destinados a estacionamiento y camping. Sus propietarios tendrán un plazo de un año, a contar desde la aprobación del presente Plan Seccional, para ejecutar los cercos correspondientes según lo establecido en el artículo 9 anterior.
