@@ -1,0 +1,2 @@
+Artículo 7°.- Los fondos del Servicio serán depositados en cuentas corrientes bancarias subsidiarias de la cuenta única fiscal y contra ellas podrán girar conjuntamente el Jefe del Servicio y el funcionario designado como contador del mismo.
+En el caso de ausencia o impedimento de los giradores mencionados en el inciso primero, éstos serán reemplazados por los funcionarios que el Director Nacional del Instituto Nacional de la Juventud haya designado en calidad de suplentes.
