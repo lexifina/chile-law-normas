@@ -1,0 +1,1 @@
+1º.- Déjase sin efecto la expropiación de los terrenos necesarios para la construcción de los Servicios Públicos de San Vicente de Tagua-Tagua, cuyo plano y cuadro de expropiaciones fueron aprobados por decreto Nº 282, de 29 de Marzo de 1972.
