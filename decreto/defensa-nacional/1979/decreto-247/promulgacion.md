@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, regístrese en la Dirección de Tierras y Bienes Nacionales del Ministerio de Tierras y Colonización, y publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- César Raúl Benavides Escobar, Teniente General, Ministro de Defensa Nacional.- Sergio Pérez Hormazabal, Coronel de Ejército, Ministro de Economía, Fomento y Reconstrucción subrogante.-
+Lo que se transcribe para su conocimiento.- Carlos Acosta Ramirez, Capitán de Navío, Subsecretario de Marina.
