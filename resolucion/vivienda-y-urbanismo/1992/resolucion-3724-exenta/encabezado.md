@@ -1,0 +1,5 @@
+APRUEBA NOMINAS DE POSTULANTES SELECCIONADOS PARA EL SEGUNDO LLAMADO 1992 DEL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL; PARA EL LLAMADO A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES (LLAMADO 1992) Y PARA EL LLAMADO A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA (LLAMADO 2-92)
+Santiago, 27 de Noviembre de 1992.- Hoy se resolvió lo que sigue:
+Núm. 3.724 exenta.- Visto:
+El D.S. N° 44 (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional, y en especial lo dispuesto en sus artículos 15, 16, 17 y 35 números 5 y 11 y en sus Títulos II y III; las resoluciones exentas N° 1.946 y N° 1.947, ambas de este Ministerio, de fecha 27 de Julio de 1992, publicadas en el Diario Oficial del 31 de Julio de 1992, la segunda de ellas publicada incompleta en dicho Diario Oficial, por lo que se publicó su rectificación en el Diario Oficial del 4 de Agosto de 1992, resolución esta última que fue modificada por resolución exenta N° 3.640, también de este Ministerio, de fecha 18 de Noviembre de 1992, dicto la siguiente
+Resolución:
