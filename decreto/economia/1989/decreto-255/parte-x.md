@@ -1,7 +1,0 @@
-1°.- Elimínase de la flota motorizada del Centro de Información de Recursos Naturales, CIREN - CORFO, autorizados mediante decreto de Economía No. 209 de 1988, los vehículos que más adelante se indican, los cuales han sido dados de baja:
-NOTA: VER DIARIO OFICIAL DE 22.11.1989. PAGINA 2
-2°.- Incorpórase a la lista de vehículos del Centro de Información de Recursos Naturales, CIREN - CORFO, autorizados mediante decreto de Economía No. 209 de 1988, los que a continuación se detallan:
-NOTA: VER DIARIO OFICIAL DE 22.11.1989. PAGINA 2
-3°.- Asígnase al Director Ejecutivo del Centro de Información de Recursos Naturales, el automóvil marca Hyundai modelo Sonata 2.0, año 1989, motor G4CPK095492, chassis No. KMHBF31FPKU049147, placa única HR.7151-1 para el cumplimiento de las funciones propias de su cargo.
-4°.- Autorízase la circulación de los vehículos mencionados en el artículo 2° del presente decreto, para que puedan circular durante días Sábados en la tarde, Domingos y festivos, exentos de la obligación de usar el disco distintivo, a que se refiere el Art. 3° del DL 799 de 1974.
-5°.- Exclúyase de la excepción de usar el disco distintivo, dispuesto en el Art. 7° del decreto de Economía No. 209 de 1988, a la camioneta marca Nissan, modelo Pick Up 1800 año 1988, motor M8Z8J0301, chassis TL720MD99655, placa única HX.4479-K, la que deberá circular durante días Sábados en la tarde, Domingos y festivos provisto del correspondiente disco distintivo.
