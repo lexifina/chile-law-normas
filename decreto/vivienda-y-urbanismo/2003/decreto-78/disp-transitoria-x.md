@@ -1,0 +1,2 @@
+Artículo transitorio.- La modificación al D.S. Nº 62 (V. y U.), de 1984, dispuesta por el presente decreto, regirá a partir de la fecha de su publicación en el Diario Oficial, pudiendo aplicarse a llamados ya efectuados a esa fecha, por resultar más favorable para los postulantes a esos llamados, en cuyo caso se aplicará a las actuaciones aún no realizadas y/o a los efectos aún no producidos a la fecha de publicación de este decreto.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
