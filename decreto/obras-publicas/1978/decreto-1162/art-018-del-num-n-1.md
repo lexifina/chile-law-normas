@@ -1,0 +1,1 @@
+Art. 18.- Las solicitudes de inscripción serán resueltas, sin ulterior apelación, por una Comisión formada por el Secretario Regional Ministerial, que la presidirá, y por 3 Jefes Regionales de Servicio, designados por el Director General de Obras Públicas.
