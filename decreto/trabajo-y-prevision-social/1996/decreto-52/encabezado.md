@@ -1,0 +1,9 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA, DEL
+INSTITUTO DE NORMALIZACION PREVISIONAL, LOS DIAS
+SABADOS, DOMINGOS Y FESTIVOS Y EXIME USO DISCO
+DISTINTIVO
+Núm. 52 exento.- Santiago, mayo 6 de 1996.-
+_______________________________________________________
+| NOTA: VER DIARIO OFICIAL N° 35.556 DEL DIA SABADO |
+| 31 DE AGOSTO DE 1996, PAGINA 9 |
+|_____________________________________________________|
