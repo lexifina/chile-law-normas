@@ -1,0 +1,2 @@
+1) Pónese término, a contar del 14 de febrero de 1986, a la designación del Teniente 1° JT señor José Manuel Massa Barros, como Miembro de la Primera Comisión Legislativa, hecha mediante resolución exenta No. 8, de 06 de marzo de 1985, a fin de que cumpla la designación dispuesta por el señor Comandante en Jefe de la Armada.
+2) Nómbrase, a contar del 17 de febrero de 1986, Miembro de la Primera Comisión Legislativa al Capitán de Corbeta JT don Armando Sánchez Rodríguez.
