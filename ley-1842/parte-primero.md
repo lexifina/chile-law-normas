@@ -1,0 +1,2 @@
+ARTICULO PRIMERO. Los cuadernos para firmas, los formularios para actas i los sobres que deben repartir los presidentes i vice-presidentes de las Cámaras en el presente mes de Febrero, no llevarán impresos el número de la subdelegacion ni el de la seccion.
+El primer Alcalde de la respectiva Municipalidad les hará poner en letras i en cifras la numeracion correspondiente a la subdelegacion i a la seccion al tiempo de entregar los cuadernos, formularios i sobres a los comisarios de las juntas receptoras.
