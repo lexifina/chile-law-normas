@@ -1,0 +1,2 @@
+1° Autorízase la existencia legal de la "Cooperativa de Vivienda y Servicios Habitacionales Villa Los Robles Ltda.", a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2° Apruébanse los estatutos de la mencionada entidad, en los términos de que dan cuenta los documentos protocolizados en los registros del Notario Público Interino de Molina don Juan Herman Barrera y del Notario Público titular del mismo Departamento don Eduardo de Rodt Espinosa, con fechas 09 de septiembre y 10 de noviembre de 1988, bajo los números 567 y 990, respectivamente.
