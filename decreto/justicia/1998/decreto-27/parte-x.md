@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro Filatélico de Concepción, Chile'', con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fecha 13 de diciembre de 1995, 25 de junio y 13 de noviembre de 1997, otorgadas en las Notarías Públicas de Concepción, de don Jorge Condeza Vaccaro y de don Carlos Ramdohr Janssen, las dos primeras y la última respectivamente.
