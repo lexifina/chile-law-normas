@@ -1,0 +1,1 @@
+Artículo 4° transitorio.- Autorízase al Director del Personal del Ejército para reestructurar la ubicación del personal del Cuadro Permanente de los escalafones Auxiliares Femeninos, de acuerdo a sus años de servicios en la Institución, una vez producida la integración total de dichos escalafones.

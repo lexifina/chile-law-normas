@@ -1,0 +1,1 @@
+Artículo 3° transitorio.- El personal del Cuadro Permanente que efectúe cursos de integración para ingresar a los Escalafones del Servicio Auxiliar Femenino, teniendo a la fecha del llamado a dichos cursos un grado jerárquico superior al de CB2°, continuará en posesión de su grado al egresar.
