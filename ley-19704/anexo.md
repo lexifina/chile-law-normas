@@ -1,0 +1,5 @@
+Proyecto de ley que modifica la ley Nº 18.695, Orgánica Constitucional de Municipalidades; el decreto ley Nº 3.063, de 1979, sobre Rentas Municipales, y la ley Nº 17.235, sobre Impuesto Territorial
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de la constitucionalidad respecto del artículo 1º y el número 2 del artículo 2º del mismo, y que por sentencia de 4 de diciembre del 2000, declaró:
+1. Que, las modificaciones introducidas al artículo 14 de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, por el artículo 1º, y el nuevo artículo 7º del decreto ley Nº 3.063, de 1979, sobre Rentas Municipales, reemplazado por el numeral 2 del artículo 2º, del proyecto remitido, son constitucionales.
+2. Que, igualmente, la modificación al artículo 37 del decreto ley Nº 3.063, de 1979, sobre Rentas Municipales, introducida por la letra a), del numeral 8 del artículo 2º del proyecto, es constitucional.
+Santiago, diciembre 5 del 2000.- Rafael Larraín Cruz, Secretario.
