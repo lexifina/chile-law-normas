@@ -1,0 +1,3 @@
+1.- Los folletos de información al profesional y al paciente de los productos farmacéuticos que contengan como principio activo parecoxib o valdecoxib, deberán incluir la siguiente advertencia:
+"Debido a un mayor riesgo de reacciones adversas severas, no se recomienda el uso de este medicamento en procedimientos quirúrgicos de bypass coronario".
+2.- Esta resolución comenzará a regir 90 días después de su publicación en el Diario Oficial, plazo en el cual, los titulares de los productos farmacéuticos que contengan estos principios activos, deberán efectuar las modificaciones en los folletos de información al profesional y paciente en la forma que se indica en la presente resolución.
