@@ -330,8 +330,7 @@ a.- VIAS METROPOLITANAS
 VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
 b.- VIAS INTERCOMUNALES PRINCIPALES
 VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
-c.- VIAS INTERCOMUNALES
-VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
+c.- VIAS INTERCOMUNALES VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
 RED VIAL LOCAL
 VER DIARIO OFICIAL DE 05.09.2002, PAGINA 8
 ARTICULO 12º Todas las vías públicas existentes en la comuna se reconocen como bienes nacionales de uso público destinados a vialidad.
@@ -440,7 +439,10 @@ Cines, Teatros,
 Auditorios 1 / 10 espectadores
 Centros de Eventos 1 / 5 m2 de salones
 COMERCIO (**) A/B/C/D/F/G/J/M
-Supermercados, Mercados, Grandes tiendas, Centros Comerciales de todo tamaño, Agrupaciones Comerciales
+Supermercados, Mercados,
+Grandes tiendas, Centros
+Comerciales de todo tamaño,
+Agrupaciones Comerciales
 - Más de 1.000 m²
 edificados 1 / 15 m² sup. útil, mínimo
 3 estacionam.
@@ -493,7 +495,10 @@ Almacenamiento de mínimo de 3 estacionam.
 cualquier tamaño
 En el caso de los estándares de estacionamiento para eL destino de "Vialidad y Transporte" y "Residuos Sólidos Domiciliarios" se aplicará la tabla del Cuadro 10, para la zona A, del artículo 7.1.2.9 del PRMS.
 (*) Adicionalmente deberá calcularse un 20% para
-visitas con un acceso directo desde el espacio público y podrán emplazarse ocupando hasta un máximo de 30% de la superficie del respectivo antejardín.
+visitas con un acceso directo desde el espacio
+público y podrán emplazarse ocupando hasta un
+máximo de 30% de la superficie del respectivo
+antejardín.
 (**) Adicionalmente deberá consultarse un
 estacionamiento para buses, camiones de carga
 y descarga u otros similares conforme al
@@ -514,7 +519,8 @@ de sup. útil 4 estacionamientos de
 sup. útil 5 estacionamientos de
 30 m² c/u
 (***) Adicionalmente deberá consultarse
-estacionamiento para transporte escolar conforme al siguiente estándar:
+estacionamiento para transporte escolar
+conforme al siguiente estándar:
 - Enseñanza Básica/Media : 1 estacionamiento
 por cada 70 alumnos para las Zonas
 A/B/C/D/F/G/J/M y 1 por cada 55 alumnos para
@@ -765,14 +771,11 @@ ARTICULO 45º Los terminales de locomoción colectiva urbana, se permitirán exc
 ARTICULO 46º La instalación de terminales de locomoción colectiva, deben cumplir con lo dispuesto en el Título 4 Capítulo 13 de la Ordenanza General de Urbanismo y Construcciones y con las siguientes condiciones:
 a) En la Zona A, se permitirán las categorías A y B.
 Su acceso debe darse sólo por calles de un ancho mínimo de 15.0 mts., y sus condiciones de edificación se ajustarán a lo establecido para la Zona.
-b) En la Zona D, se permitirán las categorías A,
-B y C. Su acceso debe darse por calles de un ancho mínimo de 20.0 mts., y podrán desarrollarse sólo en nivel de subterráneo.
-c) En la Zona J, se permitirán las categorías A, B y
-C, exclusivamente en el sector de Equipamiento de Circunvalación. En la categoría C no se admitirá buses de un largo superior a 8.0 mts.
+b) En la Zona D, se permitirán las categorías A, B y C. Su acceso debe darse por calles de un ancho mínimo de 20.0 mts., y podrán desarrollarse sólo en nivel de subterráneo.
+c) En la Zona J, se permitirán las categorías A, B y C, exclusivamente en el sector de Equipamiento de Circunvalación. En la categoría C no se admitirá buses de un largo superior a 8.0 mts.
 Así mismo, en esta Zona se podrán considerar modos de transporte alternativos, como sistemas intermedios impulsados por otras energías.
 Igualmente los terminales que se emplacen en esta Zona, se considerarán como complementarios a las actividades de equipamiento que se desarrollan en terrenos de superficie mínima de 10.000 m².
-Para los efectos de la superficie a el programa a cumplir por ellos, se aplicará lo dispuesto en el artículo 4.13.8 de la Ordenanza General. En lo
-referido a las condiciones de edificación, se aplicarán aquellas establecidas para la Zona.
+Para los efectos de la superficie a el programa a cumplir por ellos, se aplicará lo dispuesto en el artículo 4.13.8 de la Ordenanza General. En lo referido a las condiciones de edificación, se aplicarán aquellas establecidas para la Zona.
 CAPITULO III ACTIVIDADES PRODUCTIVAS
 ARTICULO 47º En el territorio de este plan, las actividades definidas bajo el uso de actividad productiva, deberán ser de carácter inofensivo según clasificación del Servicio de Salud del Ambiente, y comprenderán las siguientes tipologías: talleres menores, almacenamiento ligado exclusivamente a actividades comerciales o de oficinas, y actividades de impacto similar al industrial.
 ARTICULO 48º Para los efectos señalados en el artículo anterior, se establecen las siguientes definiciones:
@@ -910,13 +913,14 @@ ARTICULO 52º La extracción de áridos sólo se autorizará en el Río Mapocho,
 CAPITULO V INFRAESTRUCTURA
 ARTICULO 53º Dentro del territorio regido por este instrumento sólo se aceptarán las instalaciones de uso "Infraestructura", correspondientes a:
 - Terminales de Transporte Terrestre
-- Tratamiento y/o distribución de Agua Potable y/o
-Aguas Servidas
+- Tratamiento y/o distribución de Agua Potable y/o Aguas Servidas
 - Colectores de Aguas Lluvias
 Todas aquellas no mencionadas en esta Ordenanza se entenderán expresamente prohibidas.
 TITULO IX ZONIFICACION, USOS DE SUELO Y NORMAS ESPECIFICAS
 PARRAFO 1º ZONIFICACION.
-ARTICULO 54º Para los efectos de aplicar la presente Ordenanza, el área urbana se divide en las Zonas que se definen a continuación, las cuales se encuentran graficadas en el Plano PRC-LB 1.
+ARTICULO 54º Para los efectos de aplicar la presente Ordenanza, el área urbana se divide en las Zonas que
+se definen a continuación, las cuales se encuentran
+graficadas en el Plano PRC-LB 1.
 ZONA A "PUEBLO LO BARNECHEA"
 ZONA B "RAUL LABBE"
 ZONA C "PUEBLO SAN ENRIQUE"
@@ -1651,14 +1655,10 @@ Rasante y Distanciamiento O. Gral. de U. y C.
 Adosamiento No
 a.2.2) Equipamiento de Circunvalación
 Se podrá construir equipamiento en los sitios que enfrentan la Circunvalación Vial formada por las siguientes vías:
-- Camino Los Trapenses, desde José Alcalde Délano
-hasta la Av. Paseo Pie Andino.
-- Av. Paseo Pie Andino, desde Camino Los Trapenses
-hasta calle El Rodeo.
-- El Rodeo, desde la Av. Paseo Pie Andino hasta José
-Alcalde Délano.
-- José Alcalde Délano, desde calle El Rodeo hasta
-Camino Los Trapenses.
+- Camino Los Trapenses, desde José Alcalde Délano hasta la Av. Paseo Pie Andino.
+- Av. Paseo Pie Andino, desde Camino Los Trapenses hasta calle El Rodeo.
+- El Rodeo, desde la Av. Paseo Pie Andino hasta José Alcalde Délano.
+- José Alcalde Délano, desde calle El Rodeo hasta Camino Los Trapenses.
 No podrán acogerse a los usos de suelo que más adelante se señalan los sitios que cumplan con las siguientes condiciones:
 - Se eximen de esta posibilidad aquellos sitios que, enfrentando la Circunvalación Vial indicada, se ubican en la vereda norte Avda. José Alcalde Délano entre el Estero Las Hualtatas y fondos de sitios de casas al poniente de la calle La Madrugada y los sitios en la cuadra oriente de Camino Los Trapenses entre esquina Parque Las Pataguas a el límite norte del loteo Las Pataguas.
 El equipamiento permitido con frente a la Circunvalación Vial será de los siguientes tipos:
