@@ -1,0 +1,1 @@
+Artículo 6.o De conformidad con el número sexto del artículo 26 del Código Sanitario, las Municipalidades no podrán otorgar patentes a los locales a que se refiere el citado número, sin previo informe favorable del Servicio Nacional de Salud.

@@ -1,0 +1,3 @@
+Artículo 44. El Reglamento de Finanzas deberá establecer una clasificación de las entradas y gastos, ciñéndose en cuanto sea posible y compatible con las finalidades del Servicio Nacional de Salud, a las disposiciones contenidas en la Ley Orgánica del Presupuesto de la Nación.
+Determinará, asimismo, la época y formalidades a que deberán someterse los traspasos y suplementaciones de los diferentes ítem del presupuesto.
+No podrán, por motivo alguno, figurar en el presupuesto para gastos ordinarios o extraordinarios los bienes que, como capital, constituyen patrimonio del Servicio Nacional de Salud.

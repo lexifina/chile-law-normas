@@ -1,0 +1,5 @@
+Artículo 3.o El Servicio Nacional de Salud tendrá derecho a cobrar hasta el valor de su costo por las atenciones médicas curativas que proporcione.
+Las atenciones médicas de los imponentes del Servicio de Seguro Social, serán canceladas por éste con los recursos que señala la letra b) del artículo 59 de la ley número 10.383.
+Los menesterosos, debidamente calificados por los organismos del Servicio recibirán atención gratuita, y los enfermos que sean atendidos en los pensionados o departamentos de atención privada de los establecimientos hospitalarios del Servicio pagarán la tarifa convencional que determina anualmente la Dirección General.
+Solamente a título excepcional y transitorio, el Servicio podrá cobrar algunas atenciones preventivas de carácter individual en los casos y por el monto que señale el Director General.
+De conformidad con lo dispuesto en el artículo 218 de la ley N.o 13.305, de Abril de 1959, el Servicio deberá atender a los imponentes del Servicio de Seguro Social, aun cuando no se encuentren al día en el pago de las imposiciones patronales correspondientes.

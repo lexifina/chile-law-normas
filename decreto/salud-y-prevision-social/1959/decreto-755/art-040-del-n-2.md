@@ -1,0 +1,1 @@
+Artículo 40. El movimiento anual coincidirá con el año calendario. El 31 de Diciembre de cada año se cerrarán todas las cuentas correspondientes al ejercicio presupuestario, a excepción del movimiento de las explotaciones agrícolas e industriales, cuyos períodos presupuestarios serán los que determine el Director General con acuerdo del Consejo respectivo.

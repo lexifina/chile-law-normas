@@ -1,0 +1,1 @@
+Artículo 26. El Consejo del Servicio Nacional de Salud, a propuesta del Director General y cuando las necesidades del Servicio lo requieran, podrá contratar Administradores de Hospitales, y en el caso de que fueran funcionarios del Servicio, conservarán la propiedad de sus cargos, los que reasumirán al término de los señalados contratos.
