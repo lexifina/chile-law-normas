@@ -1,0 +1,2 @@
+Artículo sexto: Facúltase, en el caso de Ramón Orlando Jacquez Badilla, a doña Nancy del Carmen Ahumada Aravena, Rut. 6.026.085-0, cónyuge del beneficiario; en el caso de la menor Andreina Fernanda Mardones Opazo, a doña Mayoly de las Mercedes Opazo González, Rut.
+14.285.299-3, madre de la beneficiaria; en el caso del menor Jonathan Alejandro Paillaguín Troncoso, a doña Flora María Maliqueo Ñanco, Rut. 7.989.842-2, abuela del beneficiario, para cobrar la pensión en su representación.
