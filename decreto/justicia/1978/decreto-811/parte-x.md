@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Corporación de Desarrollo Social de los Trabajadores de C.T.I, Compañía Tecno Industrial S.A". "CORDES", con domicilio en Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 30 de Septiembre de 1977, y 25 de Abril de 1978, otorgadas ante los notarios públicos de Santiago, don Jorge Zañartu Squella, suplente del titular don Patricio Zaldívar Mackenna, la primera y ante este último, la segunda.
+3.- La corporación, cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, de 1974, y sus modificaciones.
