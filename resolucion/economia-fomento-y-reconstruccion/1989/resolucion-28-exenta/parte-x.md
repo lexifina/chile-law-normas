@@ -1,0 +1,2 @@
+1.- Reemplázase en la comisión liquidadora de la Cooperativa de Vivienda y Servicios Habitacionales Los Loros Limitada, a los Srs. Rodrigo Caray Ruiz. Luis Tucapel Jara Farías v,Atilio Araya Navea, la que ahora quedará integrada por los Srs. Abraham Zett Urzúa, Jaime Reyes Cortés y la Sra. María Teresa Ojeda Ojeda.
+2.- Concédese a la comisión liquidadora un nuevo plazo para el cumplimiento de sus funciones. a contar de la fecha de publicación en el Diario Oficial de la presente resolución y hasta el 31 de mayo de 1989.
