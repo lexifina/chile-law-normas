@@ -1,0 +1,1 @@
+Artículo único.- Amplíase en dos años, contados desde la fecha de publicación del presente decreto en el Diario Oficial, el plazo a que se refiere el artículo 6º transitorio del DS No. 680 de 17 de Julio de 1985, del Ministerio de Defensa Nacional, Subsecretaría de Marina.
