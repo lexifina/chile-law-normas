@@ -1,0 +1,2 @@
+IMPARTE NORMAS SOBRE CALENDARIO ESCOLAR
+Núm. 554 exento.- Santiago, 4 de Octubre de 1995.- Visto: Lo dispuesto en las Leyes N°s. 18.956 y 18.962, Orgánica Constitucional de Enseñanza, artículo 17; Decreto Supremo de Educación N° 632, de 1983; Resolución N° 55, de 1992, de la Contraloría General de la República; y en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, Decreto:
