@@ -1,0 +1,1 @@
+Artículo Quinto: La condición de las plagas bajo control oficial de erradicación , una vez lograda ésta, implicará la reclasificación de dichas plagas como Plagas Cuarentenarias de la lista del Artículo vigésimo mediante la correspondiente Resolución Exenta de la Dirección Nacional.

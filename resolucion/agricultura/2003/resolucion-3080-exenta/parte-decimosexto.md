@@ -1,0 +1,1 @@
+Artículo Decimosexto: Toda detección de Plagas Cuarentenarias en envíos comerciales de artículos importados, incluyendo los embalajes de madera, deberá ser oficialmente notificada al país exportador, incluyendo en dicha notificación las medidas de emergencia adoptadas.

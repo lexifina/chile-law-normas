@@ -1,0 +1,1 @@
+Artículo Decimoquinto: Toda presencia de brote de Plagas Cuarentenarias estará sujeta al proceso de notificación oficial internacional, responsabilidad del Jefe del Departamento de Protección Agrícola en concordancia con la Dirección Nacional del Servicio.
