@@ -1,0 +1,2 @@
+Artículo 91º.- En los casos de comercio ambulante clandestino, el tribunal podrá aplicar además, la pena accesoria de decomiso de los instrumentos o efectos de la infracción.
+Si las especies decomisadas fueren perecibles el juez deberá remitirlas a una institución de beneficencia de la comuna, de aquellas patrocinadas por la Municipalidad. Si las mercaderías referidas se encontraren en estado de descomposición, serán inutilizadas. En ambos casos se dejará constancia de lo obrado en el proceso.

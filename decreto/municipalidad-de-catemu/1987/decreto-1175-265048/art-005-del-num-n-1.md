@@ -1,0 +1,1 @@
+Artículo 5º.- El otorgamiento de todo tipo de patentes y autorizaciones de funcionamiento en general, estará siempre subordinado a las exigencias del Código Sanitario y sus reglamentos, de la ordenanza local sobre condiciones sanitarias mínimas y del desarrollo armónico local de acuerdo al plan regulador comunal.

@@ -1,0 +1,8 @@
+Artículo 39º.- Las patentes estarán sujetas a las siguientes disposiciones:
+a) se otorgarán a nombre de la persona que lo solicite. Podrán otorgarse permisos especiales para ayudantes, mediante pago de un derecho equivalente al 25% del valor de la patente. Los ayudantes deberán cumplir todas las disposiciones de la presente ordenanza;
+b) los puestos deberán estar funcionando a las 8.00 horas durante los meses de noviembre a marzo, ambos inclusive, y a las 9.00 horas desde abril a octubre, ambos meses inclusive. En ambos casos deberán cerrar las ventas y levantar las instalaciones a las 15.00 horas en punto.
+No se podrá dejar ocupado el lugar con mercaderías, ni objeto alguno después de esta hora, ni podrán levantar el puesto antes de la hora de término, sin permiso especial, aun cuando se hayan agotado las mercaderías. En este caso, podrán hacerlo tomando las medidas necesarias para no entorpecer el libre tránsito.
+No podrán ingresar vehículos a cargar antes que se encuentren totalmente desarmados los puestos y guardadas las mercaderías;
+c) deberán instalarse obligatoriamente los días y horas de ferias. El incumplimiento de esta obligación dos veces seguidas o tres alternadas en un año calendario, será causal de caducidad del permiso. En caso de enfermedad deberá comunicarse a la inspección municipal dentro de las 48 horas de producida la inasistencia;
+d) las mercaderías se expondrán en kioskos o tableros tipo, cuyo diseño será aprobado por la Municipalidad
+e) cada puesto se identificará con una placa numerada que deberá ser mantenida en lugar visible, y f) los feriantes una vez instalados, deberán retirar sus vehículos de las inmediaciones de la feria y estacionarlos en lugares previamente autorizados por la Municipalidad.
