@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efecto legales, en aloja de servicios de don Oscar Cofré Mardones, 7 años, 5 meses y 7 días que prestó servicios en la Caja de Crédito Agrario, entre el 23 de Julio de 1940 y el 30 de Diciembre de 1947.
