@@ -1,0 +1,2 @@
+Santiago, a veintiocho de Diciembre de mil novecientos sesenta y cuatro.- EDUARDO FREI MONTALVA.- Sergio Molina S.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- Andrés Zaldívar Larraín, Subsecretario de Hacienda.
