@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese en los números 1 y 2 de la resolución N° 76 de 1988 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, la expresión "Región Metropolitana" por "Provincia de Santiago".
