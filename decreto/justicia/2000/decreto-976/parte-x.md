@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Sociedad Paleontológica de Chile Spach'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 30 de agosto de 1999 y 23 de junio de 2000, ambas otorgadas en la Notaría Pública de Santiago, de doña María Gloria Acharán Toledo.
