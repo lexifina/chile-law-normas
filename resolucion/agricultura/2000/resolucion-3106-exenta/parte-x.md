@@ -71,7 +71,7 @@ Asparagus officinalis Sin declaraciones adicionales.
 Artemisia absinthium Sin declaraciones adicionales.
 Artemisia dracunculus
 Artemisia nobilis
-Artemisia vulgaris
+ELIMINADO
 Atriplex hortensis Sin declaraciones adicionales.
 Barbarea verna
 (B. praecox) Sin declaraciones adicionales.
