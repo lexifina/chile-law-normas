@@ -1,0 +1,2 @@
+Artículo único:.- Reemplázase el numerando 4.1. del N° 4 del artículo 1° del decreto supremo de Educación N° 816, de 1983, por el siguiente:
+4.1. Contrataciones sobre la base de honorarios a músicos, expositores, actores, bailarines, diseñadores, coreógrafos, fotógrafos, y en general a aquellas personas especializadas que participan directamente en los programas y actividades que organiza el Departamento de Extensión Cultural, cuyo monto mensual no exceda de 3 sueldos vitales anuales.
