@@ -1,10 +1,10 @@
 Disposiciones Generales
 PARRAFO 1° Del Ministro y su Gabinete
-PARRAFO 2° Del Vice-Ministro y su Gabinete
+Párrafo 2° Del Viceministro y su Gabinete
 PARRAFO 3° Del Subsecretario y su Secretaría
 PARRAFO 4° Del Consejo de Política Exterior
 PARRAFO 5° Del Consejo de Política Antártica
-PARRAFO 6° De la Dirección de Asuntos Económicos Internacionales
+Párrafo 6° De la Dirección General de Relaciones Económicas Internacionales
 PARRAFO 7° De la Dirección Nacional de Fronteras y Límites del Estado
 PARRAFO 8° Del Instituto Antártico de Chile
 PARRAFO 9° De la Dirección de Planificación
