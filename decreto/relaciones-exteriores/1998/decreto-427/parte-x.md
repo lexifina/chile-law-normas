@@ -1,0 +1,1 @@
+Prorrógase para el año 1998 la vigencia del decreto Nº 313 de 1997 que estableció un factor adicional de incremento basado en indicadores de escolaridad, para el personal del Ministerio de Relaciones Exteriores.
