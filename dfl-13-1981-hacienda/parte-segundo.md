@@ -1,0 +1,1 @@
+Artículo segundo: El personal de la Superintendencia de Valores y Seguros tendrá la remuneración que señala el título primero del decreto ley 3.551 de 1980, para el respectivo escalafón y grado, y su dotación para el año 1981 será de 151 funcionarios.
