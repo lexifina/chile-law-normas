@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Cuerpo de Bomberos de Tirúa'', con domicilio en la provincia de Arauco, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.447, con fecha 3 de diciembre de 1999, ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
