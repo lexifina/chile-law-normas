@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército, Presidente de la República.- Luis Niemann Núñez, Contralmirante, Ministro de Educación Pública.- Sergio de Castro Spikula, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Alfredo Prieto Bafalluy, Subsecretario de Educación Pública.
