@@ -1,0 +1,1 @@
+Agrégase, a la letra k del Art. 6º capítulo II del decreto sección 1a. Nº 619 de 22 de Mayo de 1981, ordenanza de Propaganda de la Comuna, la siguiente frase: "No obstante, el Alcalde podrá, por decreto fundado, autorizar la instalación de propaganda oficial en lienzos en bienes nacionales de uso público".
