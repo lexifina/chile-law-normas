@@ -24,7 +24,7 @@ III.- CORTES MARITIMAS
 IV.- FALLO DEFINITIVO POR EL DIRECTOR DEL LITORAL Y DE MARINA MERCANTE.
 V.- NORMAS SOBRE AUXILIOS.
 CAPITULO XX Uso de banderas y silbatos
-CAPITULO XXI Prohibición de arrojar o derramar en las aguas jurisdiccionales de la República, petróleo y sus derivados, lastre, escombros, basura, etc.
+CAPITULO XXI Derogado Prohibición de arrojar o derramar en las aguas jurisdiccionales
 CAPITULO XXII Embarco y desembarco de navegantes
 CAPITULO XXIII Derogado Salida de buques
 CAPITULO XXIV Transporte de pasajeros

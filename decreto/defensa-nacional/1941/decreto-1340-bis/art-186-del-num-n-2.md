@@ -1,2 +1,1 @@
-Art. 186. Cuando debido a un siniestro marítimo o por otras causas se produzca la contaminación de las aguas por el efecto de derrames de hidrocarburos u otras substancias nocivas o peligrosas, la autoridad marítima respectiva adoptará todas las medidas que estime procedentes para evitar la destrucción de la flora y fauna marítima.
-Las medidas que en estos casos adopte la autoridad marítima, no serán susceptibles de reclamo o recurso alguno.
+Artículo 186° (DEL NUM. Nº2).- Derogado.
