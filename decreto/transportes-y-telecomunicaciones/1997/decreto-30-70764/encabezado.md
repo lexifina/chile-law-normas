@@ -1,0 +1,6 @@
+DISPONE TRANSITORIAMENTE SOBRE REVISIONES DE VEHICULOS QUE INDICA
+Núm. 30.- Santiago, 6 de marzo de 1997.- Visto: Lo dispuesto por el artículo 31 del D.S. Nº 212/92, del Ministerio de Transportes y Telecomunicaciones, y las facultades que me confiere la Constitución Política de la República de Chile, y
+Considerando:
+1.- Que los vehículos que prestan servicios de transporte de pasajeros en la Provincia de Melipilla deben recorrer grandes distancias para cumplir con el requisito de revisión técnica;
+2.- Que existiendo otras plantas revisoras de buses en la Quinta Región y que cumplen con los mismos objetivos de la revisión técnica, se hace innecesario que los buses que prestan servicio en Melipilla, concurran a efectuar revisión técnica a las plantas ubicadas en Santiago;
+D e c r e t o:
