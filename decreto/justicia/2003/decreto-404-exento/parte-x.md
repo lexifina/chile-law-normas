@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Colonia de Residentes Peruanos en Antofagasta", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de agosto de 2001 y 4 de noviembre de 2002, otorgadas en la Notaría Pública de Antofagasta, de don Vicente Castillo Fernández.
