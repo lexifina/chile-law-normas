@@ -1,0 +1,2 @@
+1.- Revócase la autorización otorgada al organismo técnico de capacitación "Riquelme y Riquelme-Progénesis Limitada", RUT Nº 77.456.980-4, para actuar como organismo técnico de capacitación, cancelándose su inscripción en el Registro Nacional.
+2.- Notifíquese la presente resolución al organismo sancionado mediante carta certificada y publíquese un extracto de la misma en el Diario Oficial, dentro del plazo de treinta días a contar de su dictación.
