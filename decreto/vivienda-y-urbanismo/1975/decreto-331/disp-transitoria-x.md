@@ -1,2 +1,2 @@
 Artículo transitorio
-En lo que no se opongan al presente Reglamento, regirán las bases administrativas generales para contratos a suma alzada 1974, o a las bases administrativas generales para la construcción de obras por mandato a costo real, según corresponda, ambas dictadas por la Corporación de la Vivienda, mientras cada Institución dicta sus propias normas para la aplicación de las disposiciones de este Reglamento.
+DEROGADO
