@@ -1,0 +1,3 @@
+1. Declárase que el Agente de la sucursal chilena del Banco Central S.A. ha puesto en conocimiento de esta Superintendencia la fusión de dicha empresa bancaria con el Banco Hispanoamericano S.A., con lo cual el banco resultante de la fusión pasa a denominarse Banco Central Hispanoamericano S.A.
+2. Apruébase el cambio de nombre de la sucursal chilena de dicho banco, actualmente denominada "Centrobanco Sucursal del Banco Central, Sociedad Anónima, Madrid, España"; por el de "Centrohispano Banco, Sucursal del Banco Central Hispanoamericano S.A., Madrid España".
+3. El cambio de nombre de la sucursal surtirá efecto desde que quede legalizada esta resolución conforme al artículo 29 de la Ley General de Bancos.

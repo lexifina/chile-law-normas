@@ -1,0 +1,1 @@
+Inscríbase en el Registro de Comercio de Santiago y publíquese en el Diario Oficial, todo ello dentro de sesenta días contados desde la fecha de la presente resolución.- José Florencio Guzmán C., Superintendente de Bancos e Instituciones Financieras.
