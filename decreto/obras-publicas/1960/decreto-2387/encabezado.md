@@ -1,3 +1,0 @@
-APRUEBA PLAN INTERCOMUNAL DE SANTIAGO Y LA ORDENANZA RESPECTIVA
-Núm. 2.387.- Santiago, 10 de Noviembre de 1960.- Vistos: estos antecedentes; lo informado por la Dirección de Arquitectura en oficio N.° 1,410, de 15 de Septiembre último; lo dispuesto en los artículos 12.° y 3.°, transitorio, del decreto número 1,050, de 31 de Mayo del presente año, que fija el texto definitivo del decreto con fuerza de ley N.° 224, de 1953; lo acordado por la H. Junta de Planeamiento y Coordinación de Obras Públicas en sesiones N.°s 150, de 24 de Octubre de 1958, y 152, de 19 de Marzo de 1959, y en uso de las atribuciones que me confiere el párrafo 3° del decreto con fuerza de ley N.° 150, de 1952, modificado por el decreto con fuerza de ley N.° 195, de 1960,
-Decreto:
