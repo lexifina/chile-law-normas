@@ -1,0 +1,3 @@
+Artículo único: Apruébanse las modificaciones introducidas en los artículos 1º, 3º 45, 46º y 50º de los estatutos de las Juntas de Vecinos que indica:
+- "Blanqueado", Unidad Vecinal Nº 10, Comuna de Lo Prado (ex-Unidad Vecinal Nº 15, Comuna de Pudahuel, ex Las Barrancas) aprobado por Decreto Supremo de Interior 1163 de 07 de Agosto de 1970, Diario Oficial 27.737, de 1970, expediente 492/70, Región Metropolitana.
+- "Lo Herminda La Victoria", Unidad Vecinal Nº 13, Comuna de Cerro Navia (ex-Unida, Vecinal) Nº 33, Comuna de Pudahuel, ex-Las Barrancas) aprobado por Decreto Supremo de Interior 841 de 15 de Junio de 1971, Diario Oficial 27.980 de 1971, Expediente 3743/71, Región Metropolitana.
