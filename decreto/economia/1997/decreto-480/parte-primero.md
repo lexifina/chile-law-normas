@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Electrogas S.A., Rol Unico Tributario 96.806.130-5, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta "Interconexión San Bernardo - Puntilla del Viento", en la Región Metropolitana.
