@@ -1,0 +1,2 @@
+1. Reemplácese el inciso tercero del artículo 2º transitorio del decreto Nº 100/99 de este Ministerio, por el siguiente:
+''Para todas las empresas, el cumplimiento de cada una de las obligaciones contenidas en los puntos i y ii, del artículo anterior, significará un incremento del 15% en su dieta, en tanto que para el cumplimiento de la obligación contenida en el punto iii, el incremento será del 20%''.
