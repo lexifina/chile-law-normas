@@ -1,0 +1,2 @@
+Artículo 1°.- El Servicio de Bienestar del Personal de la Universidad de Atacama, en adelante "El Servicio de Bienestar", tiene por objeto contribuir al bienestar del afiliado y sus causantes de asignación familiar, cooperando a su adaptación al medio y a la elevación de sus condiciones de vida.
+El referido Servicio se regirá por el artículo 134 de la ley N° 11.764, la ley N° 17.538, el Art. 24 de la ley N° 16.395, el D.S. N° 28, de 1994, del Ministerio del Trabajo y Previsión Social, en adelante "El Reglamento General" y por el presente Reglamento.

@@ -1,0 +1,1 @@
+Artículo 17°.- El profesional de la Clínica Dental que administra el Servicio de Bienestar, y el de otras que puedan implementarse, deberá solicitar al encargado de compras los materiales, medicamentos, instrumental o servicios respectivos, con indicación de cantidades, marcas, procedencias y otras indicaciones que sean necesarias.
