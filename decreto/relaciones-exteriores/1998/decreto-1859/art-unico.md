@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase la Convención Interamericana para el Cumplimiento de Condenas Penales en el Extranjero, adoptada el 9 de junio de 1993 por la Organización de los Estados Americanos; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
