@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Doctor Carlos Charlin Correa", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de junio de 2002 y 6 de julio de 2004, otorgadas ante los Notarios Públicos de La Cisterna, doña Valeria del Carmen Ronchera Flores, la primera y de Santiago, don Armando Ulloa Contreras, la segunda.
