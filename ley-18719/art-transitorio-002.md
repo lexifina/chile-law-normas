@@ -1,0 +1,1 @@
+Artículo 2°.- No obstante lo dispuesto en el número 2.-, letra b) del artículo único de esta ley, aquellos créditos fiscales que a la fecha de publicación de esta ley hubieren sido declarados como pagos provisionales voluntarios, podrán ser imputados de acuerdo a la modificación que se introduce por la referida letra.
