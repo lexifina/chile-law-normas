@@ -62,8 +62,9 @@ albañilería reforzada
 pino impregnado 2º
 piso. Sup. 44.92 m2.
 Localización Comuna de Graneros.
-Disponibilidad 34 viviendas.
+Disponibilidad 42 viviendas.
 Obras de Equipamiento Areas Verdes
-2.- En el evento de quedar ofertas sin asignatarios, se permitirá la participación de beneficiarios de subsidios para viviendas básica privadas y nueva básica.
+2.- En el evento de quedar ofertas sin
+asignatarios, se permitirá la participación de beneficiarios de subsidios para viviendas básica privadas y nueva básica.
 "En las oficinas de postulación, estará a disposición de los interesados la información respecto la documentación básica necesaria y los requisitos mínimos exigidos por las instituciones financieras adscritas al convenio con el Minvu, que estén operando en la región.
 Asimismo se entregarán simulaciones indicativas, a tasas de interés y comisiones vigentes en el mercado, con montos de dividendos mensuales a pagar y la renta familiar necesaria, para adquirir las viviendas ofrecidas en el llamado. En caso que el beneficiario no pudiere acreditar ante el Banco la renta necesaria, deberá presentar un codeudor solidario que sí cumpla con este requisito".
