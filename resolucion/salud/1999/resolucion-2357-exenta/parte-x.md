@@ -1,0 +1,2 @@
+1°.- Modifícase la resolución N°549, de 12 de febrero de 1998, de este Ministerio de Salud, que aprobó el enriquecimiento del producto alimenticio ''Mi Primer Soprole'', solicitado por la empresa Soprole S.A., en el sentido de especificar que el producto alimenticio corresponde a una ''Fórmula Láctea Infantil'' denominada ''Mi Primer Soprole'', además incorporar a la autorización de enriquecimiento que se aprobara en dicho instrumento lo siguiente:
+Vitamina E 2 mgET, por cada porción de 250 ml.
