@@ -20,7 +20,7 @@ Los subterráneos podrán ocupar hasta un 80% del terreno, para ser destinados a
 f.- Area E-Am2: Edificación Aislada media Nº 2
 VER DIARIO OFICIAL DE 30.12.1999
 Los subterráneos podrán ocupar hasta un 20% del terreno, para ser destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
-En esta área se permitirá proyectos de densificación que cumplan con las siguientes normas y condiciones especiales, sin perjuicios del cumplimiento de las disposiciones de la Ordenanza General de Urbanismo y Construcciones que le sean aplicables.
+En esta área se permitirá realizar proyectos de densificación conforme a las normas contenidas en las siguientes Tablas, sin perjuicio del cumplimiento de las disposiciones de la Ley General de Urbanismo y Construcciones y de su Ordenanza:
 1) Realizar un estudio de factibilidad, que señale el impacto sobre los proyectos deficitarios del área señalada en el Art. 42 de la presente Ordenanza, elaborado conforme a las disposiciones del artículo 2.2.4 de la Ordenanza General de Urbanismo y Construcciones. Este estudio deberá considerar lo señalado en la Ordenanza del Plan Regulador Metropolitano de Santiago, actuando como contraparte la Municipalidad a través del Director de Obras Municipales, quien se pronunciará respecto de la metodología y el estudio.
 2) Estar ejecutadas parcial o totalmente las obras que dan factibilidad de Urbanización y Vial al área, y que se definen en el artículo 42 de la presente Ordenanza. Se consideran ejecutadas parcialmente las obras, sólo en el momento en que se encuentran materializadas las siguientes obras:
 Vialidad
@@ -44,7 +44,7 @@ En los loteos y/o sectores en los cuales se proyecta concentrar densidades y con
 g.- Area E-Am3: Edificación Aislada media Nº 3
 VER DIARIO OFICIAL DE 30.12.1999
 Los subterráneos podrán ocupar hasta un 20% del suelo, para ser destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
-En esta área se permitirá proyectos de densificación que cumplan con las siguientes normas y condiciones especiales, sin perjuicio del cumplimiento de las disposiciones de la Ordenanza General de Urbanismo y Construcciones que le sean aplicables:
+En esta Area se permitirá realizar proyectos de densificación conforme a las normas contenidas en la siguiente Tabla, sin perjuicio del cumplimiento de las disposiciones de la Ley General de Urbanismo y Construcciones y de su Ordenanza:
 1) Realizar un estudio de factibilidad, que señale el impacto sobre proyectos deficitarios del área señalada en el Art. 42 de la presente Ordenanza, elaborado conforme a las disposiciones del artículo 2.2.4 de la Ordenanza General de Urbanismo y Construcciones. Este estudio deberá considerar lo señalado en la Ordenanza del Plan Regulador Metropolitano de Santiago, actuando como contraparte la Municipalidad a través del Director de Obras Municipales, quien se pronunciará respecto de la metodología y el estudio.
 2) Estar ejecutadas parcial o totalmente las obras que dan factibilidad de Urbanización y Vial al área, y que se definen en el artículo 42 de la presente Ordenanza. Se consideran ejecutadas parcialmente las obras sólo en el momento en que se encuentren materializadas las que se indican a continuación.
 Vialidad
@@ -83,7 +83,7 @@ En el primer piso no se autoriza la construcción de departamentos de uso reside
 j.- Area E-Am6: Edificación Aislada media Nº 6
 VER DIARIO OFICIAL DE 30.12.1999
 Los subterráneos podrán ocupar hasta 20% del terreno, para ser destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
-En esta área se permitirán proyectos de densificación que cumplan con las siguientes normas y condiciones especiales, sin perjuicio del cumplimiento de las disposiciones de la Ordenanza General de Urbanismo y Construcciones que le sean aplicables.
+En esta Area se permitirá realizar proyectos de densificación conforme a las normas contenidas en la siguiente Tabla, sin perjuicio del cumplimiento de las disposiciones de la Ley General de Urbanismo y Construcciones y de su Ordenanza:
 1) Realizar un estudio de factibilidad, que señale el impacto sobre los proyectos deficitarios del área señalada en el Art. 42 de la presente Ordenanza, elaborado conforme a las disposiciones del artículo 2.2.4 de la Ordenanza General de Urbanismo y Construcciones. Este estudio deberá considerar lo señalado en la Ordenanza del Plan Regulador Metropolitano de Santiago, actuando como contraparte la Municipalidad a través del Director de Obras Municipales, quien se pronunciará respecto de la metodología y el estudio.
 2) Estar ejecutadas parcial o totalmente las obras que dan factibilidad de Urbanización y Vial al área, y que se definen en el artículo 42 de la presente Ordenanza. Se consideran ejecutadas parcialmente las obras sólo en el momento en que se encuentren materializadas las que se indican a continuación:
 Vialidad:
@@ -206,8 +206,10 @@ Sport Francés Lo Beltrán Nº 2500
 - Casa de la Viña
 Manquehue Vía Blanca Nº 7000
 - Restaurant Baltazar Av. Las Condes Nº 10690
-q.- Area E e6, Edificación Especial Nº 6, calle El Mañío.
-El Area E-e6 comprende el entorno de calle El Mañío, la cual constituye un espacio público predominantemente peatonal con características de plazoleta, vinculado al sector comercial de Plaza Lo Castillo. Dentro del área E-e6 las normas de edificación serán las siguientes:
+q.- Area E e6, Edificación Especial Nº 6, calle El
+Mañío.
+El Area E-e6 comprende el entorno de calle El
+Mañío, la cual constituye un espacio público predominantemente peatonal con características de plazoleta, vinculado al sector comercial de Plaza Lo Castillo. Dentro del área E-e6 las normas de edificación serán las siguientes:
 En proyectos sin densificación:
 En los terrenos con frente a El Mañío que forman esquina con Av. Vitacura se aplicarán las normas del Area E-Aa1 y en los demás terrenos con frente a El Mañío las del Area E-Am5.
 En proyectos de densificación:
