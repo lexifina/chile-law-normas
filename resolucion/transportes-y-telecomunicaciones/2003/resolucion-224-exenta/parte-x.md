@@ -1,0 +1,1 @@
+Prorróguese hasta el 17 de abril de 2004, la vigencia del contrato de concesión para operar plantas de revisión técnica en la Región Metropolitana, celebrado con el concesionario Sociedad Touring Club-Tüv Rheinland Limitada.
