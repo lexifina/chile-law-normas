@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 33 exento.- Santiago, 19 de Enero de 1995.- Visto: Los antecedentes que se acompaña, lo informado por el Instituto Nacional de Normalización; lo señalado en el oficio N° 4.564, de 21 de noviembre de 1994, del señor Superintendente de Electricidad y Combustibles; lo dispuesto en el número 16 del artículo 4° del decreto con fuerza de ley N° 88, de 1953, del Ministerio de Hacienda, en el artículo 6° del decreto con fuerza de ley N° 1, de 1978, del Ministerio de Minería, el artículo 20 del decreto Ley N° 3.001, de 1979, y el decreto supremo N° 654, de 1994, del Ministerio del Interior.
+Decreto:
