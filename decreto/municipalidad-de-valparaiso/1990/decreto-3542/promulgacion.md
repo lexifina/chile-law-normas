@@ -1,0 +1,1 @@
+Regístrese, anótese, comuníquese y publíquese.- Hernán Pinto Miranda, Alcalde de Valparaíso.- Oscar Suárez Pizarro, Secretario Municipal (S). Lo que informo a Ud. para su conocimiento y fines.- Saluda a Ud., Secretario.

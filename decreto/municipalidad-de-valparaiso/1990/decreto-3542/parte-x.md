@@ -1,0 +1,1 @@
+Sustitúyese en el No. 7 "Derechos funcionamiento Circos" del Párrafo III del artículo 4° del Decreto Alcaldicio No. 5 de 04 de Enero de 1990, que aprobó la Ordenanza de Derechos Municipales por Concesiones, Permisos y Servicios; los guarismos "0,80" y 0.06" que allí se contemplan por "2" y "0.06", respectivamente.
