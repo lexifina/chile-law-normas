@@ -1,0 +1,1 @@
+Por resolución Nº 1.411, de 30 de septiembre de 1998, de esta Subsecretaría, deniégase la solicitud de concesión de acuicultura, Nº 95103096, presentada por CULTIVOS MARINOS CHILOE S.A., para operar un centro de cultivo ubicado en Puerto Voigue (Isla Taucolón), comuna de Quemchi, provincia de Chiloé, X Región.
