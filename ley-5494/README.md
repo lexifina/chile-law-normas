@@ -1,6 +1,6 @@
 # Ley 5.494: CREA PARA EL DEPARTAMENTO DE SANTIAGO UN VI Y UN VII JUZGADO DEL CRIMEN; CREA EN LA CIUDAD DE QUILLOTA UN JUZGADO DE LETRAS DE MENOR CUANTIA Y RESTABLECE EN EL DEPARTAMENTO DE CONCEPCION EL 2.O JUZGADO DE LETRAS DE MAYOR CUANTIA, SUPRIMIDO POR EL DECRETO CON FUERZA DE LEY 253, DE 20 DE MAYO DE 1931, QUE APLICA AL PODER JUDICIAL LA NUEVA DIVISION ADMINISTRATIVA DEL PAIS, Y LES FIJA PLANTA Y SUELDOS; Y MODIFICA ARTICULOS 111 Y 136 DE LA LEY 5,231, DE 25 DE AGOSTO DE 1933, SOBRE ALCOHOLES Y BEBIDAS ALCOHOLICAS.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25119&idVersion=1934-09-28>
-- Date: 1934-09-28 (LeyChile (BCN), versión «Texto Original» vigente desde el 28 de septiembre de 1934 (1934-09-28); publicada en el Diario Oficial el 28 de septiembre de 1934, promulgada el 25 de septiembre de 1934)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=25119&idVersion=1934-12-07>
+- Date: 1934-12-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de diciembre de 1934 (1934-12-07))
 - Text layer: html
 - Units: 6
