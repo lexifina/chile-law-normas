@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de esta fecha, la renuncia voluntaria a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación, presentada por don Ernesto Livacic Gazzano
