@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Campo Río Santa María'', con domicilio en la provincia de Magallanes, Duodécima Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de octubre de 1998 y 14 de enero de 2000, otorgadas ante el Notario Público de Punta Arenas, don Luis Enrique Tavolari Oliveros, y de Valparaíso, doña María Ester Astorga Lagos, respectivamente.
