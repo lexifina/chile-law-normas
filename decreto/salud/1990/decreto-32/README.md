@@ -1,6 +1,6 @@
 # Decreto 32 de 1990, Ministerio de Salud: REGLAMENTO DE FUNCIONAMIENTO DE FUENTES EMISORAS DE CONTAMINANTES ATMOSFERICOS QUE INDICA, EN SITUACIONES DE EMERGENCIA DE CONTAMINACION ATMOSFERICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=7871&idVersion=1990-05-24>
-- Date: 1990-05-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de mayo de 1990 (1990-05-24); publicada en el Diario Oficial el 24 de mayo de 1990, promulgada el 19 de febrero de 1990)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=7871&idVersion=1991-07-20>
+- Date: 1991-07-20 (LeyChile (BCN), versión «Intermedio» vigente desde el 20 de julio de 1991 (1991-07-20))
 - Text layer: html
 - Units: 1
