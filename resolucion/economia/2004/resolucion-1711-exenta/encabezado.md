@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 317, de 2004
+Núm. 1.711 exenta.- Valparaíso, 18 de junio de 2004.- Visto: lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría mediante memorándum Nº 200, de fecha 16 de junio de 2004; lo dispuesto en el D.F.L. Nº 5 de 1983, la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 354 de 1993 y Nº 545 de 1998, y los decretos exentos Nº 825 de 2003, y Nº 125, Nº 126, Nº 161, Nº 383 y Nº 394, todos de 2004, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº 317 y Nº 455, ambas de 2004, de esta Subsecretaría,
+R e s u e l v o:
