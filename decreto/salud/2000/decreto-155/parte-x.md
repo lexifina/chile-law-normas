@@ -1,0 +1,3 @@
+1.- Desígnase a D. José Pablo Gómez Meza, RUN 9.044.132-9, Superintendente de Instituciones de Salud Previsional, grado 1º Escala de Organismos Fiscalizadores, en calidad de titular, a contar del 11 de marzo de 2000.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto. Se desempeñó hasta el 10 de marzo de 2000, como Jefe de Departamento en el Ministerio de Salud.
+3.- Impútese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-006 del Presupuesto de la Superintendencia de Instituciones de Salud Previsional.
