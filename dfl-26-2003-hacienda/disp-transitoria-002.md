@@ -1,0 +1,1 @@
+Artículo segundo. Para los efectos del otorgamiento de la asignación por funciones críticas a que se refiere el artículo septuagésimo tercero de la ley Nº 19.882, fíjase para el año 2003 un máximo de cinco personas con derecho a percibirla y de hasta $19.125 miles los recursos que podrán destinarse para su pago.
