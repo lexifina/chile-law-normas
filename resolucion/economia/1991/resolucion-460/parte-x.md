@@ -1,0 +1,2 @@
+Por resolución No. 460, de 12 de Abril de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase el numeral 3 de la resolución No.
+1.565, de 1990, de esta Subsecretaría, que autorizó a don CRISTIAN KOLBACH FRUGONE, R.U.T. No. 6.752.994-1, domiciliado en Valdivia, para iniciar actividades pesqueras, en el sentido de autorizar la extracción del recurso Albacora o pez espada, con la nave "María Ignacia III" en el litoral de las Regiones I a X, con el arte de pesca enmalle.
