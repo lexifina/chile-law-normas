@@ -1,0 +1,1 @@
+Artículo único: Nómbrase como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear en representación del Ministro de Salud, al Dr. Pedro Pablo Gabriel Lobo Sotomayor (RUT Nº5.528.973-5).
