@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Computación El Teniente", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas de fechas 02 de septiembre de 1988 y 07 de septiembre de 1989, otorgadas ante el Notario Público de Rancagua, don Ricardo Valderrama Lathrop.
