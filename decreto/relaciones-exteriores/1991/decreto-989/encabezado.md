@@ -1,0 +1,3 @@
+APRUEBA ACUERDO ENTRE EL GOBIERNO DE LA REPUBLICA DE CHILE Y EL GOBIERNO DE LOS ESTADOS UNIDOS DE AMERICA PARA AYUDAR AL FINANCIAMIENTO DE LOS ESTUDIOS TECNICOS DEL PROYECTO DE MEJORAMIENTO DE LOS SERVICIOS DE SALUD EN CHILE
+Núm. 989.- Santiago, 5 de Agosto de 1991.- Visto: Lo dispuesto en los artículos 32 N° 17, y 50 N° 1) inciso segundo, de la Constitución Política de la República; el artículo 4° del Decreto Ley N° 2.763, de 1979; el Acuerdo Básico para Cooperación Técnica suscrito entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América el 16 de enero de 1951, publicado en el Diario Oficial de 27 de julio de 1951 y las facultades de que me encuentro investido, dicto el siguiente:
+Decreto:
