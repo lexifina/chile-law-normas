@@ -1,0 +1,4 @@
+LEY NUM. 15.712
+DECLARA DE UTILIDAD PUBLICA Y AUTORIZA LA EXPROPIACION DE LA PROPIEDAD QUE SEÑALA A FAVOR DE LA MUNICIPALIDAD DE MACHALI
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
