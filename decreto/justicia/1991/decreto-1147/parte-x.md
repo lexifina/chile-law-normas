@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Federación Mutualista de Talcahuano", con domicilio en la provincia de Concepción, Octava Región del Bío - Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 31 de mayo de 1990 y 26 de marzo y 12 de julio de 1991, otorgadas ante los Notarios Públicos de Talcahuano, doña Gladys González Alvial, suplente de don Ernesto Valenzuela Norambuena, la primera y la tercera, y ante este último, la segunda, respectivamente.
