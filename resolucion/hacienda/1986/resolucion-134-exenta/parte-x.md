@@ -1,0 +1,1 @@
+Nómbrase como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia, a doña Mirza Leonora Gómez Vallejos, RUT. N° 6.030.7776, domiciliada en Merino Jarpa N° 501, Chañaral, III Región.
