@@ -1,0 +1,7 @@
+DEJA SIN EFECTO DECRETO NUMERO 70 EXENTO, DE 1995
+Santiago, 15 de Enero de 1996.- Hoy se decretó lo que sigue:
+Núm. 28 exento.- Visto: El Oficio Ordinario N°
+_____________________________________________________
+| NOTA: VER DIARIO OFICIAL N° 35.372 DEL DIA LUNES |
+| 22 DE ENERO DE 1996, PAGINA 8 |
+|_____________________________________________________|
