@@ -1,0 +1,1 @@
+ARTÍCULO 29º .- Las actividades comerciales y de prestación de servicios de oficinas no podrán incluir en sus locales un área superior al 50% de la superficie edificada destinada al bodegaje de productos debiendo mantener la clasificación de la actividad principal.

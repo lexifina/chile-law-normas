@@ -1,0 +1,1 @@
+ARTÍCULO 24º.- Los proyectos de equipamiento y actividades productivas deberán considerar un recinto techado con condiciones y facilidades para el estacionamiento de bicicletas, con una superficie mínima de 4 m2. y capacidad de al menos 8 bicicletas.

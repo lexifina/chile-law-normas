@@ -1,0 +1,1 @@
+ARTÍCULO 2°.- El área de aplicación del presente Plan corresponde al área urbana, comprendida y delimitada por la poligonal cerrada cuya descripción de puntos y tramos se encuentra en el artículo 6° de esta Ordenanza.
