@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase como Ministro de Estado subrogante en la Cartera de Educación, a partir del día 06 y hasta el 14 de Abril de 1991, en que estará ausente su titular, al Sr. Ministro de Justicia don Francisco Cumplido Cereceda, quien mantendrá la titularidad de su cargo en esta última Secretaría de Estado.
