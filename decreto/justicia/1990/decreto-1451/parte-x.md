@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Ilustre Municipalidad de Graneros", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 95, de fecha 22 de mayo de 1990, y la escritura pública, de fecha 29 de Octubre de 1990, otorgadas ante el Notario Público de Rancagua, don Manuel Jenaro Aburto Contardo, respectivamente.
