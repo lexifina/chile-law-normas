@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia, y para todos los efectos legales, en la hoja de servicios de don Manuel Escobar, siete años y cuatro meses de servicios prestados en la Municipalidad de Vallenar.
