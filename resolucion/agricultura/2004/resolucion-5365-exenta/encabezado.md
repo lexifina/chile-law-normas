@@ -1,0 +1,4 @@
+DECLARA PROVISIONALMENTE LIBRE DE ABORTO ENZOOTICO OVINO AL TERRITORIO QUE INDICA
+Núm. 5.365 exenta.- 29 de diciembre de 2004.- Vistos: Lo dispuesto en el DFL RRA Nº 16 de 1963 y sus modificaciones posteriores; el decreto de Agricultura Nº 216 de 2000; y las facultades conferidas por la ley 18.755, Orgánica del Servicio Agrícola y Ganadero.
+Considerando: Que se han efectuado dos estudios serológicos en años consecutivos (2003 y 2004) de la masa ovina de la Décimo Segunda Región del país, comprobándose la ausencia de actividad bacteriana de la enfermedad denominada Aborto Enzoótico Ovino en dicha Región. Que, sin perjuicio de la utilidad de realizar actividades de vigilancia adicionales, existen directrices de la Oficina Mundial de la Salud Animal (OIE) que permiten se declare en forma provisional a una zona geográfica como libre de una determinada enfermedad.
+Resuelvo:
