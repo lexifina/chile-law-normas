@@ -1,0 +1,1 @@
+Pónese término a la designación del señor Osvaldo Luco Echeverría como Miembro de la Tercera Comisión Legislativa, efectuada mediante Resolución N° 1 Ex., de esta entidad, con fecha 01 de Abril de 1981,
