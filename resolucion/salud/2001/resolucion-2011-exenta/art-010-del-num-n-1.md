@@ -1,0 +1,2 @@
+Artículo 10º.- A la Oficina de Relaciones Institucionales le corresponderá proponer e implementar la política de comunicaciones del Fondo, y las estrategias y conceptos en que se basará la imagen corporativa.
+Asimismo, deberá mantener la vinculación del Fondo con los medios de comunicación social y de opinión pública, como también con los demás organismos, instituciones y empresas, sean públicos o privados, definidas de interés público por el Director.
