@@ -1,0 +1,1 @@
+Artículo 16º: Derógase a contar de la entrada en vigencia de este cuerpo normativo, la ordenanza sobre propaganda y publicidad de la comuna de Vitacura, y cualquier otra norma municipal que existiere y fuere contraria al mismo.

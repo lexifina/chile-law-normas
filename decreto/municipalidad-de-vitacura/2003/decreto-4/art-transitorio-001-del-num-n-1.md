@@ -1,0 +1,1 @@
+Artículo 1º: Los elementos publicitarios ya instalados que no cumplan con las disposiciones de la presente ordenanza deberán estar regularizados al 30 de junio de 2004, con la excepción de aquellos que cuenten con autorización anterior a la entrada en vigencia de esta ordenanza.
