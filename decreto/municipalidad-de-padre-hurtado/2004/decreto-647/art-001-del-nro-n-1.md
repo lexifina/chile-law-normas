@@ -1,0 +1,4 @@
+Artículo 1º: Créase en la Municipalidad de Padre Hurtado, de aquí en adelante simplemente la Municipalidad, un Registro Municipal de Entidades Receptoras de Fondos Públicos, a cargo de la Secretaría Municipal.
+Para estos efectos, se entenderá por transferencia de fondos públicos las subvenciones a personas jurídicas, sin prestación recíproca en bienes o servicios y todo subsidio que por cualquier causa o motivo otorgue la Municipalidad para el financiamiento de actividades específicas o programas especiales y los gastos inherentes o asociados a la realización de éstos.
+Las personas jurídicas que postulen a obtener fondos o subvenciones municipales deberán estar inscrita en el referido Registro, con anterioridad a la respectiva solicitud.
+Asimismo deberán incorporarse al Registro aquellas personas jurídicas o naturales que efectúen donaciones a la Municipalidad sujetas a algún beneficio tributario.
