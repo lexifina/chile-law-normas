@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese, publíquese e insér PROMULGACION - GABRIEL GONZALES V.- Guillermo Barrios T.- Por Ministro del Trabajo, José Santos Salas.- Por Ministro de Salubridad, José Santos Salas.
