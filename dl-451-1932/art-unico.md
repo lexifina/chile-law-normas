@@ -1,0 +1,1 @@
+Artículo único. Agrégase en el inciso segundo del artículo 7.o del decreto-ley número 48, modificado por el decreto-ley número 271, de 23 de Julio último, después de las palabras "y no impugnados", la frase "por el síndico".
