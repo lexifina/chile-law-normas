@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de 1 de junio de 2004 a don Samuel Alex Iván Fernando García Arancibia (cédula nacional de identidad Nº 2.284.213-7), como representante de S.E. el Presidente de la República ante el Consejo de Fomento de la Música Nacional.
