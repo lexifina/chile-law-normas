@@ -1,0 +1,15 @@
+Artículo único.- Introdúcense las siguientes modificaciones a la ley N° 18.415, Orgánica Constitucional de los Estados de Excepción:
+1.- Sustitúyese el artículo 1° por el siguiente:
+"Artículo 1°.- El ejercicio de los derechos y garantías que la Constitución Política asegura a todas las personas, sólo puede ser afectado en las situaciones en que ésta lo autoriza y siempre que se encuentren vigentes los estados de excepción que ella establece.";
+2.- Suprímese en el artículo 3°, la frase final "con excepción de las de prohibir el ingreso al país a determinadas personas o de expulsarlas del territorio", y la coma (,) que la antecede;
+3.- Elimínase en el artículo 4°, la frase final "salvo la de prohibir a determinadas personas la entrada o salida del territorio de la República", y la coma (,), que la precede;
+4.- Sustitúyese el inciso primero del artículo 8°, por el siguiente:
+"Los estados de excepción constitucional se declararán mediante decreto supremo firmado por el Presidente de la República y los Ministros del Interior y de Defensa Nacional, y comenzarán a regir desde la fecha de su publicación en el Diario Oficial. Los estados de asamblea y de catástrofe podrán declararse por un plazo máximo de noventa días, pero el Presidente de la Repúbica podrá solicitar nuevamente su prórroga o su nueva declaración si subsisten las circunstancias que lo motivan. Los estados de sitio y emergencia se declararán y prorrogarán en la forma que establecen las normas constitucionales pertinentes.";
+5.- Agrégase en el artículo 11, el siguiente inciso segundo:
+"En ningún caso esta difusión podrá implicar una discriminación entre medios de comunicación del mismo género.";
+6.- Reemplázase el inciso primero del artículo 13, por el siguiente:
+"Las medidas que se adopten durante, los estados de excepción en ningún caso podrán prolongarse más allá de la vigencia de dichos estados.";
+7.- Sustitúyese el artículo 14 por el siguiente:
+"Artículo 14.- La persona afectada con las medidas de expulsión del territorio de la República o de prohibición de ingreso al país durante el estado de asamblea, podrá solicitar la reconsideración de la respectiva medida, sin perjuicio de que la propia autoridad la deje sin efecto en la oportunidad que ella misma determine.", y
+8.- Reemplázase el inciso segundo del artículo 16, por el siguiente:
+"Para los efectos de esta ley, entiéndese por localidad urbana aquella que se encuentra dentro del radio urbano en que tenga su asiento una municipalidad.".
