@@ -1,0 +1,2 @@
+Artículo único: Agrégase al artículo 51 letra C. Disposiciones Generales, del Reglamento de Tasas y Derechos Aeronáuticos, aprobado por el Decreto Supremo (Av.) No. 172, del 05 de Marzo de 1974 y sus modificaciones posteriores, todas de la Subsecretaría de Aviación, el siguiente número 9:
+"El otorgamiento, modificación o término de una concesión, se notificará personalmente o por medio de carta certificada dirigida al domicilio que el concesionario haya registrado en la Dirección General de Aeronáutica Civil".
