@@ -1,4 +1,5 @@
-ESTABLECE OBLIGACION DE PRESENTAR DECLARACION JURADA ANUAL SOBRE GASTOS RECHAZADOS
+ESTABLECE OBLIGACION DE PRESENTAR DECLARACION JURADA
+ANUAL SOBRE GASTOS RECHAZADOS
 Núm. 4.845 exenta.- Santiago, 10 de Octubre de 1995.- Vistos: Lo dispuesto en los artículos 6°, letra A), N° 1 y 60 inciso 8° del Código Tributario, contenido en el artículo 1° del D.L. N° 830, de 1974, y en los artículos 1° y 7° de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el artículo 1° del D.F.L. N° 7, del Ministerio de Hacienda, publicado en el Diario Oficial el 15 de Octubre de 1980,
 Considerando:
 1°.- Que, conforme a las disposiciones contenidas en la Ley de Impuesto a la Renta, las sociedades de personas, sociedades en comandita por acciones y comunidades que declaran en la Primera Categoría mediante contabilidad completa, se afectan con el impuesto de dicha categoría por los gastos rechazados que generan, en tanto que los socios y comuneros de tales sociedades o comunidades, por esas mismas cantidades se gravan con los impuestos Global Complementario o Adicional o impuesto único del inciso tercero del artículo 21 de la Ley de la Renta, según corresponda, en el ejercicio en que dichas partidas se entienden retiradas por la ley.
