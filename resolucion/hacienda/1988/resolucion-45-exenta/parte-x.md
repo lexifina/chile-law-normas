@@ -1,0 +1,1 @@
+Desígnase a la Abogado doña Cristina del Rosario Cabello Muñoz, Rut. 9.222.399-K, grado 12º EU. Nivel I del Escalafón de Jefaturas B, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la XII Región.
