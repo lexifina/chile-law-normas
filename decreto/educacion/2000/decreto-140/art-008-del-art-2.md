@@ -1,1 +1,3 @@
-Artículo 8º: La ejecución del Programa comprende tanto la celebración de los actos jurídicos necesarios para la implementación de las acciones indicadas en el artículo 2º precedente, como la celebración de convenios que se requieran para la realización del mismo entre esta Secretaría de Estado y las personas naturales o jurídicas que correspondan.
+Artículo 8º: El Ministerio de Educación escogerá los establecimientos educacionales para la asignación de recursos a que se refiere la letra c) del artículo 2º del presente reglamento, considerando los siguientes criterios:
+a) Deben ser liceos beneficiarios del Programa.
+b) Se dará preferencia a los liceos beneficiarios de mayor riesgo social-educativo, con necesidades de ampliar sus recursos informáticos y que cuenten con la infraestructura y factibilidad técnica que les permita instalar y utilizar los servicios a contratar.
