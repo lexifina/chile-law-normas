@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Padres y Amigos de los Autistas de Copiapó, o Aspaut Copiapó", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de noviembre de 2000, 9 de julio de 2001 y 8 de enero de 2002, todas otorgadas en la Notaría Pública de Copiapó, de don Luis Alberto Contreras Fuentes.
