@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Deportes Instituto Profesional Educares de Santiago", que podrá usar el nombre de "Club Deportivo Educares", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de abril de 1986 y 26 de mayo de 1987, otorgadas ante los Notarios Públicos de Santiago, don Samuel Klecky Rapaport y don Martin Fuentes Hurtado, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada corporación.
