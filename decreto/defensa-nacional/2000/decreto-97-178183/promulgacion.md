@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines del Ejército, Armada, Fuerza Aérea, Carabineros y de la Policía de Investigaciones de Chile.- RICARDO LAGOS ESCOBAR, Presidente de la República.- José Miguel Insulza Salinas, Ministro de Defensa Nacional Subrogante.- José Miguel Insulza Salinas, Ministro del Interior.
+Lo que transcribo para su conocimiento.- Julio Fuentealba Rollat, Subsecretario de Guerra Subrogante.
