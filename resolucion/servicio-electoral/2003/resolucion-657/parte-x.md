@@ -31,7 +31,7 @@ Drpic Ivelich
 Ljubica Teresa 8.625.493-K Río Verde 1 M 28
 Alessandri Baker
 Fresia 2.689.357-7 Río Verde 1 M 29
-Cartwrigh Compton
+Cartwright Compton
 Ann 4.942.070-6 Río Verde 1 M 35
 Vidal Yáñez
 Alicia del Carmen 8.886.398-4 Río Verde 1 M 38
@@ -99,10 +99,10 @@ Hichins Escobar
 María Paulina 8.902.468-4 Río Verde 1 M 101
 Aguila Aguilar
 Jeannette del C 11.413.945-9 Río Verde 1 M 102
-Coop. Maxwell
+Coop Maxwell
 Catherine Molly 6.760.992-1 Río Verde 1 M 103
 Damianovic Camacho
-Kat Juska Ta 8.482.303-1 Río Verde 1 M 108
+KatJuska Ta 8.482.303-1 Río Verde 1 M 108
 Fuentes Mayorga
 Ximena Yolanda 6.735.690-K Río Verde 1 M 109
 Amarales Osorio
