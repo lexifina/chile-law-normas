@@ -1,0 +1,4 @@
+APRUEBA CONVENCION INTERNACIONAL SOBRE "ELIMINACION DE TODAS LAS FORMAS DE DISCRIMINACION RACIAL"
+Santiago, 26 de Octubre de 1971.- Hoy se decretó lo que sigue:
+Núm. 747.
+SALVADOR ALLENDE GOSSENS, Presidente de la República de Chile.
