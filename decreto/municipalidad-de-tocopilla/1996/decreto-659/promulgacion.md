@@ -1,0 +1,1 @@
+Anótese, comuníquese al Director del Servicio de Impuestos Internos II Región y publíquese en el Diario Oficial de la República.- Aleksander Kurtovic Ruiz, Alcalde.- Tomás Alberto Pozo Moreno. Secretario Municipal.
