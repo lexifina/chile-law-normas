@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase el presente Decreto a todos los Departamentos Municipales, a los Juzgados de Policía Local y a la Intendencia Región Metropolitana. Publíquese en el Diario Oficial. Cúmplase y hecho archívese.
+Lo que se comunica para su conocimiento y cumplimiento.- Pedro Sabat Pietracaprina, Alcalde I. Municipalidad de Ñuñoa.- Miguel Angel Ponce de León González, Secretario Municipal.
