@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Escuela Particular N° 1 Mater Dei", con domicilio en la provincia de Coyhaique, Décimo Primera Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 375, con fecha 04 de agosto de 1984, y la escritura pública otorgada el 29 de noviembre de 1984, ambos ante el Notario Público de Coyhaique, don Julio Angulo Matamala.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deber dar cumplimiento a las disposiciones del Decreto Ley N° 349, de 1974, y sus modificaciones.
