@@ -1,0 +1,3 @@
+1- Apruébanse las ocho Recomendaciones adoptadas en la Duodécima Reunión Consultiva del Tratado Antártico celebrada en Canberra, Australia, entre el 13 y 27 de Septiembre de 1983, y las Recomendaciones N°s. 1; 2; 3; 4; 5; 6; 7; 15 y 16 adoptadas en la Decimotercera Reunión Consultiva del Tratado Antártico celebrada en Bruselas, Bélgica, desde el 7 al 18 de octubre de 1985.
+2- El Ministerio de Relaciones Exteriores comunicará esta aprobación al Gobierno depositario del Tratado Antártico y a las demás Partes Consultivas.
+3. El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de las Recomendaciones a que se refiere el número 1 del presente Decreto.
