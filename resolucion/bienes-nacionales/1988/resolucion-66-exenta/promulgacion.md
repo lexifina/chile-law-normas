@@ -1,0 +1,1 @@
+Anótese, regístrese, publíquese en extracto en el Diario Oficial y comuníquese.- Patricio Jory Walker, Subsecretario de Bienes Nacionales subrogante. Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Pilar Gómez Traver, Jefe Departamento Administrativo subrogante.
