@@ -1,0 +1,1 @@
+Fíjase en $850 (ochocientos cincuenta pesos) el valor en moneda corriente que se cobrará por los Salvoconductos para la zona fronteriza Arica-Tacna, que expide la Oficina de Arica de este Servicio, por el período comprendido desde la entrada en vigencia de la presente Resolución, hasta el día 30 de junio de 1996.
