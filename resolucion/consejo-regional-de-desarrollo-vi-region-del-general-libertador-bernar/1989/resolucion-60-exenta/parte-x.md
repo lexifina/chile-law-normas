@@ -1,0 +1,1 @@
+Nómbrase a contar de esta fecha Alcalde titular de la I. Municipalidad de Nancagua, grado 7 de la Escala Unica Municipal, a doña Nieves Beatriz Cosmelli Pereira. La persona deberá asumir de inmediato sus funciones, por razones impostergables de buen servicio.
