@@ -1,0 +1,1 @@
+Artículo 9º bis: En situaciones determinadas que calificará de conducente el Consejo Administrativo, éste podrá autorizar, en caso de que el afiliado haya agotado los fondos que le corresponden en algún ítem determinado, el traspaso de fondos de otro ítem a aquel que se encuentre agotado.
