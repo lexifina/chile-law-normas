@@ -1,0 +1,4 @@
+1.- Contrátase en el Servicio de Gendarmería de Chile, a contar del 31 de mayo de 1991, prorrogándose automáticamente cada año, hasta que opere una causal de cesación de funciones, a don César Augusto Donoso Videla, como Directivo, grado 6° de la Escala Unica de Sueldos, contrato adscrito.
+2.- Este contrato se realiza en el mismo grado e igual remuneración que el cargo que ocupaba el Sr. Donoso Videla, al momento de optar por permanecer en un cargo adscrito; se garantizan todos los derechos que le correspondían al momento de dejar de pertenecer a la planta, como tope de escalafón, bienios y cualesquiera otros, que lo beneficien en razón de su pertenencia a tal planta.
+3.- El contrato señalado en el artículo 1° constituirá dotación adicional en el Servicio.
+4.- El gasto que represente la aplicación de los dispuesto en el presente decreto, se imputará al Item que corresponda del Presupuesto vigente de Gendarmería de Chile.
