@@ -1,0 +1,1 @@
+Artículo Decimosexto: Las infracciones a las normas contenidas en el título segundo de la presente Ordenanza, serán sancionadas con multa de hasta tres unidades tributarias mensuales, y serán de competencia del Juzgado de Policía Local.

@@ -1,0 +1,1 @@
+Artículo Decimoctavo: La presente Ordenanza será aplicable con sujeción a lo establecido en la Ley N° 19.300, sobre Bases Generales del Medio Ambiente y de sus normas reglamentarias complementarias, como asimismo a la legislación nacional existente en materia de ruidos molestos.
