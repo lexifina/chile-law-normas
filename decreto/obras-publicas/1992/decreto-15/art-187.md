@@ -1,0 +1,1 @@
+Artículo 187. En todas las circunstancias que de acuerdo con el presente reglamento, se ponga término anticipado a un contrato, la liquidación y demás trámites se harán administrativamente, sin forma de juicio.
