@@ -1,0 +1,1 @@
+Santiago, Febrero 16 de 1821. - Insértese todo en la Gaceta Ministerial: i téngase entendido que el Poder Ejecutivo protejerá cuantas providencias librare el Tribunal del Protomedicato, segun sus leyes municipales en favor d la salud pública i para el adelantamiento de las profesiones respectivas. - O'Higgins. - Echeverría.
