@@ -1,0 +1,10 @@
+INSTRUCCIONES Y NORMATIVA TECNICA PERICIAL SOBRE AGRESIONES SEXUALES
+(Resolución)
+Núm. 710 exenta.- Santiago, 13 de julio de 1999.- Vistos: Lo dispuesto en los artículos 3º letra e) 11º y 22º del decreto con fuerza de ley Nº 196, de 25 de marzo de 1960, que fija el texto de la Ley Orgánica del Servicio Médico Legal; lo preceptuado en el artículo 145º bis, inciso segundo del Código de Procedimiento Penal; la resolución Nº 520, de 1996, de la Contraloría General de la República, y
+Considerando:
+1º.- La necesidad de contar con una reglamentación uniforme para ser aplicada por todos los profesionales de la salud que practiquen pericias médico legales en casos de agresión sexual.
+2º.- Que los procedimientos técnicos practicados en dichas atenciones se deben ajustar a la normativa penal sustantiva y adjetiva vigente sobre delitos sexuales, atendida la importancia de los peritajes médico legales para garantizar la dignidad de la persona en cada uno de sus procedimientos, como asimismo el eficiente apoyo a la gestión judicial.
+3º.- Que el artículo 145º bis del Código de Procedimiento Penal, establece en su inciso 1º:
+''Tratándose de los delitos previstos en los artículos 361 a 367 bis y en el artículo 375 del Código Penal, los hospitales, clínicas y establecimientos de salud semejantes, sean públicos o privados, deberán practicar los reconocimientos, exámenes y pruebas biológicas conducentes a acreditar el cuerpo del delito y a identificar a los partícipes en su comisión, debiendo conservar las pruebas y muestras correspondientes''.
+4º.- Que el artículo 22º de la Ley Orgánica del Servicio Médico Legal, me confiere facultades para dictar instrucciones generales con la normativa técnica que deben contener los informes de pericias médico legales expedidos por cualquier profesional, pertenezca o no al Servicio Médico Legal, que practique atenciones respecto de las cuales haya intervenido la justicia o atienda este tipo de pericias en los hospitales u otros establecimientos públicos o privados o en residencias particulares y la facultad para velar por el cumplimiento de estas normas.
+R e s u e l v o:
