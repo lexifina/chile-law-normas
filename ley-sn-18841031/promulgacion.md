@@ -1,0 +1,1 @@
+I por cuanto, oido el Consejo de Estado, he tenido a bien aprobarlo i sancionarlo; por tanto, promúlguese i llévese a efecto como lei de la República.- Domingo Santa María.- José Manuel Balmaceda.- (Boletín, libro LIII, pájinas 1,130 a 1,139, año 1884).
