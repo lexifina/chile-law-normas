@@ -1,0 +1,4 @@
+LEI NUM. 2,007 QUE AUTORIZA LA INVERSION DE $ 2,000 PARA PAGAR CUENTAS PENDIENTES DEL AÑO 1906 DEL MINISTERIO DE JUSTICIA.
+Lei núm. 2,007.-
+Por cuanto el Congreso Nacional ha dado su aprobacion al siguiente
+PROYECTO DE LEI:
