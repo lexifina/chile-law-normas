@@ -1,5 +1,4 @@
-MODIFICA LA LEY ORGANICA DEL PRESUPUESTO
-Núm. 47.- Santiago, 27 de Noviembre de 1959.- Considerando:
+MODIFICA LA LEY ORGANICA DEL PRESUPUESTO Núm. 47.- Santiago, 27 de Noviembre de 1959.- Considerando:
 1° Que la legislación presupuestaria vigente data de 1929;
 2° Que se ha registrado en los últimos años un notable progreso técnico en materias presupuestarias;
 3° Que es necesario que los presupuestos del sector público sean un elemento útil para el análisis económico;
