@@ -1,0 +1,3 @@
+Artículo único.- Reconócense, por gracia y para todos los efectos legales, a doña Alicia Gabler Belloni, los servicios prestados en el Colegio British High School, entre el 1º de Octubre de 1960 y el 15 de Diciembre de 1963.
+Concédesele, asimismo, el derecho a reliquidar su actual pensión de retiro, debiéndosele computar los años reconocidos en el inciso anterior, también para ello.
+La interesada deberá efectuar el reintegro de las imposiciones correspondientes al mencionado lapso en la Caja de Previsión de la Defensa Nacional, en la forma que lo establece la legislación vigente, y calculadas sobre un sueldo vital, escala a), del departamento de Santiago.
