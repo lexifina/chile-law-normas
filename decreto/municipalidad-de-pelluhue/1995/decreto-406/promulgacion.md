@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile, destínase copia al Servicio de Impuestos Internos y archívese.- Benito Mancilla Pérez, Alcalde.- Guido Hernández Valdés, Secretario Municipal.
