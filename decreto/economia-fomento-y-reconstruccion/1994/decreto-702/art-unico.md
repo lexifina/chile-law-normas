@@ -1,4 +1,0 @@
-Artículo único.- Modifícase el artículo 1° del D.S.
-N° 680, de 1992, del Ministerio de Economía, Fomento y Reconstrucción, que fija la nominación de los miembros titulares y suplentes del Consejo Zonal de Pesca de la III y IV Regiones, de conformidad al artículo N° 152, de la Ley General de Pesca y Acuicultura, en los numerales de aquel que a continuación se señala:
-a) Numeral I. El cargo de Consejero titular que la Ley General de Pesca y Acuicultura asigna a uno de los Secretarios Regionales Ministeriales de Planificación y Cooperación, será ejercido por la persona que ocupa dicha calidad en la IV Región y suplido por el funcionario que según la ley corresponda.
-b) Numeral II. El cargo de Consejero titular que la Ley General de Pesca y Acuicultura asigna a uno de los Secretarios Regionales Ministeriales de Economía, Fomento y Reconstrucción, será ejercido por quien ocupa dicha calidad en la III Región y suplido por el funcionario que según la ley corresponda.
