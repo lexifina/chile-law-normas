@@ -1,0 +1,1 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de Ancud, comuna de Ancud, provincia de Chiloé, en conformidad a lo indicado en el plano PRC-ANC-M-01-98, denominado ''Modificación al Plan Regulador Comunal de Ancud, Sector Centro'', a escala 1:2000, documento elaborado por la Dirección de Obras de la I. Municipalidad de Ancud.
