@@ -1,1 +1,0 @@
-Anótese, comuníquese, infórmese a la Intendencia Regional y publíquese en el Diario 0ficial de la República, transcríbase a las Direcciones y Departamentos Municipales y archívese.- Leopoldo González Charpentier, Alcalde.- René Mieres Cáceres, Secretario Municipal.
