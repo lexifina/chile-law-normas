@@ -1,0 +1,3 @@
+Introdúcese la siguiente modificación al reglamento para la aplicación de la ley 10.475, sobre jubilación de empleados particulares, aprobado por decreto N.o 2,588, de 24 de Noviembre de 1952, del Ministerio de Salubridad, Previsión y Asistencia Social :
+Agrégase el siguiente nuevo inciso al artículo 14.o:
+"Con todo en los casos de imponentes empleados de empresas que por su "giro principal explotan servicios de utilidad pública mediante concesiones "o contratos con el Fisco o las Municipalidades y que están sujetas al cobro "de tarifas por dichos servicios y tengan un capital pagado de ochenta "millones de pesos o más, la gratificación se computará hasta concurrencia "de 6 sueldos vitales mensuales del departamento de Santiago y con ese mismo "máximum.".
