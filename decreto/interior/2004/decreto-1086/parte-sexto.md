@@ -1,0 +1,2 @@
+Artículo sexto: La Comisión deberá entregar al Presidente de la República un informe complementario que consigne la totalidad de los casos reconsiderados. Ese informe se entenderá formar parte, para todos los efectos, del Informe Final elaborado por la Comisión, denominado Informe Valech, que califica los casos de alrededor de 27.000 víctimas.
+Dicho informe deberá entregarse al Presidente de la República a más tardar el 31 de mayo de 2005. Entregado el informe la Comisión quedará disuelta automáticamente.
