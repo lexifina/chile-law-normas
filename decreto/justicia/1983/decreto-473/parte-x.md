@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundición de Asistencia Legal de la Familia", con domicilio en 1a provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundición, en los términos de queda testimonio la escritura pública de fecha 23 de Febrero de 1983, otorgada ante el Notario Público del departamento Presidente Aguirre Cerda, doña Susana Urbina Pinto, suplente del titular, don Bernardo Hojma Pezoa.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley No 349, de 1974, y sus modificaciones.
