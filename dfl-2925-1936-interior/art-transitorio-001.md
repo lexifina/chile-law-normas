@@ -1,0 +1,1 @@
+Artículo transitorio.- Durante el año 1928 la Dirección dispondrá de los fondos que se consultan en la Ley de Presupuestos para los servicios de aprovisionamiento, impresiones y fabricación de materiales y útiles destinados al uso de las diversas oficinas o reparticiones públicas.
