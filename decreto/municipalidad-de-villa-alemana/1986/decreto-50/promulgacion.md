@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente de la Va. Región, publíquese en el Diario Oficial de la República de Chile y transcríbase a las reparticiones municipales.- Raúl Bustamante Bertoglio, Alcalde.- Sonia Berger Castillo, Secretario Municipal Subrog.
