@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y transcríbase el presente Decreto a los Departamentos Municipales, Concejo Municipal, hecho archívese.- Carlos Tapia Sieglitz, Alcalde de Huechuraba (S).- Eduardo Navarro de la Paz, Secretario Municipal (S).
