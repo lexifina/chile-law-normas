@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Cuerpo de Bomberos de Sagrada Familia'', con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de noviembre de 1996, 23 de julio, 22 de octubre y 11 de diciembre de 1998, otorgadas ante los Notarios Públicos de Curicó, don René León Manieu, la primera, segunda y cuarta y de Santiago, don Félix Jara Cadot, la tercera, respectivamente.
