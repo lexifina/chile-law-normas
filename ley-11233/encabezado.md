@@ -1,0 +1,3 @@
+DISPONE QUE LAS PERSONAS QUE ACTUALMENTE DESEMPEÑAN LAS FUNCIONES DE MECANICOS DENTALES SE DENOMINARAN "LABORATORISTAS DENTALES"
+Por cuanto el Congreso Nacional ha prestado su aprobación al siguiente
+Proyecto de ley:
