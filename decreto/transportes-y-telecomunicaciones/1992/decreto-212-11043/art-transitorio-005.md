@@ -1,0 +1,1 @@
+Artículo 5°: Donde aún no sea exigible, los Secretarios Regionales fijarán por resolución la fecha a contar de la cual será obligatorio portar en el vehículo el certificado a que alude el artículo 14°.
