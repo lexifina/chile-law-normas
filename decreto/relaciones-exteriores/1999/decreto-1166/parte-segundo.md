@@ -1,0 +1,1 @@
+Artículo segundo: Desaféctanse del régimen legal de Zona Fronteriza los sectores sometidos actualmente a dicho régimen que se encuentran en el área urbana comprendida en el Plano Regulador Comunal vigente de la ciudad de Calama.
