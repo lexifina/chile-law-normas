@@ -1,0 +1,4 @@
+Artículo 8º.- La vialidad estructurante perimetral al área del Seccional está compuesta por las siguientes vías señaladas en el plano A.2 con las características que se indican.
+a) Vía 2-A-6 camino existente de interconexión Rodelillo-El Salto o Vía Las Palmas, que recorre el deslinde sur oriente del área, definida en el P.I.V. como vía de primer grado con un ancho de faja de 110 metros y faja de restricción de edificación de 35 metros a cada lado de ella.
+b) Vía 3-6 Variante Agua Santa, que corresponde al límite Sur-Poniente del área definida en el Plan Intercomunal de Valparaíso como vía de segundo grado con un ancho de faja de 30 metros y fajas de restricción de edificación de 35 metros a cada lado de ella.
+c) Vía 2-B-6 camino proyectado alto entre Viña del Mar y Valparaíso que recorre el deslinde norte del área, definida en el P.I.V. como vía de primer grado con un ancho de faja de 40 mts. y fajas de restricción de edificación de 8 mts. a cada lado de ella.
