@@ -1,1 +1,0 @@
-Artículo transitorio.- Mientras no se dicte la reglamentación especial que deberá aplicarse a su respecto, los pesticidas para uso sanitario y doméstico quedarán sometidos a las disposiciones del presente reglamento, en todo lo que les fuere pertinente.
