@@ -1,0 +1,1 @@
+Artículo Unico.- Mantiénese, durante el año 1970, la vigencia del decreto supremo Nº 581, de 11 de Marzo de 1969, del Ministerio de Hacienda, el que se aplicará en este año, en relación con el artículo 67º de la ley Nº 17.271.
