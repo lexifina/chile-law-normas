@@ -1,0 +1,1 @@
+2.- Anótese, regístrese, comuníquese y publíquese la presente resolución en el Diario Oficial de la República de Chile.- Camilo E. Pérez Vicencio, Alcalde.- O. Gastón Toyos García, Secretario Municipal.
