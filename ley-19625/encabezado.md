@@ -1,0 +1,6 @@
+AUTORIZA LA CONSTRUCCION DE UN MONUMENTO EN LA COMUNA DE
+SANTIAGO, Y OTRO EN LA COMUNA DE MARIA PINTO, REGION
+METROPOLITANA, EN MEMORIA DEL EDUCADOR DON CLAUDIO
+MATTE PEREZ
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o d e L e y:
