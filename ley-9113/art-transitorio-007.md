@@ -1,0 +1,1 @@
+Artículo 7.o La Corporación de Reconstrucción destinará la cantidad de $ 3.000.000 para la construcción de locales para los Cuerpos de Bomberos de Coquimbo, La Serena, Ovalle y Copiapó, sin cargo de devolución.
