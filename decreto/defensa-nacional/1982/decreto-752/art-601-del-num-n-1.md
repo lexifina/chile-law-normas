@@ -1,0 +1,1 @@
+Artículo 601.- Las personas que estén en posesión de alguna de las matrículas indicadas en el Título I, Artículo 104, acápites e) al acápite k), podrán ejecutar trabajos submarinos a lo largo de todo el litoral del país sin otra restricción que la de cumplir las disposiciones que se indican en los artículos siguientes.
