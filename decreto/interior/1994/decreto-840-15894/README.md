@@ -1,0 +1,6 @@
+# Decreto 840 de 1994, Ministerio del Interior: CONCEDE PENSION, POR GRACIA, A DOÑA MARIA MERCEDES ALVAREZ HORMAZABAL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=15894&idVersion=1994-08-06>
+- Date: 1994-08-06 (LeyChile (BCN), versión «Única» vigente desde el 6 de agosto de 1994 (1994-08-06); publicada en el Diario Oficial el 6 de agosto de 1994, promulgada el 10 de junio de 1994)
+- Text layer: html
+- Units: 1
