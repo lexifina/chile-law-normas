@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Sociedad Pro Ayuda al Niño Leucémico", con domicilio en la ciudad de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 26 de Octubre de 1976 y 14 de Junio de 1977, otorgadas ante los notarios públicos de Santiago don Jaime Morandé Orrego, la primera, y don Fernando Méndez Amunátegui, suplente del anterior, la segunda.
+3.- La fundación cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, modificado por el decreto ley N° 911, de 1975, y por el decreto ley N° 1.623, de 1976.
