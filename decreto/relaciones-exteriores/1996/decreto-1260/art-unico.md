@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la Federación de Rusia sobre Supresión de Visas para Portadores de Pasaportes Diplomáticos, suscrito en Moscú el 14 de febrero de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
