@@ -1,0 +1,1 @@
+Artículo 2.º- Los aumentos que el personal de la Caja Nacional de Empleados Públicos y Periodistas obtuvo por aplicación del artículo 21 de la ley N.º 16.723, se imputarán a las remuneraciones que les corresponda percibir por aplicación de los artículos 1.º y 3.º de la presente ley.
