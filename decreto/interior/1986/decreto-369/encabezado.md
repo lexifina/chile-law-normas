@@ -1,0 +1,7 @@
+APRUEBA PRORROGA Y MODIFICACION A CONVENIO ENTRE EL MINISTERIO DEL INTERIOR Y LAS AGENCIAS VOLUNTARIAS Y OBRA FILANTROPICA Y ASISTENCIA SOCIAL ADVENTISTA (ADRA/OFASA)
+Santiago, 21 de Febrero de 1986.- Hoy se decretó lo que sigue:
+Núm. 369.- Teniendo presente:
+Que con fecha 20 de Marzo de 1986, se ha suscrito un convenio entre el Ministerio de interior y las Agencias Voluntarias denominadas en conjunto ADRA/OFASA, en virtud del cual se formaliza, para el año 1986, la asistencia técnica alimentaria, con que las referidas Entidades apoyan el Programa de Centros Abiertos que lleva a cabo el Supremo Gobierno con la colaboración de la Fundación Nacional de Ayuda a la Comunidad, para la atención de hasta 42.000 pre-escolares que asisten a dichos Centros:
+Que para tal efecto, las partes contratantes han acordado prorrogar hasta el 31 de Diciembre de 1986 el convenio celebrado con fecha 09 de Abril de 1985, aprobado por Decreto Supremo No. 989, de 31 de Julio de ese mismo año, del Ministerio del Interior en los mismos términos estipulados, con la modificación que han convenido introducir a la cláusula 1ª del mismo;
+Que para perfeccionar ese acto, es necesario que se dicte el correspondiente Decreto Supremo aprobándolo, y Visto: Lo dispuesto en el Artículo 32 No. 8 de la Constitución de la República de Chile, en el Decreto Supremo No. 989, de 31 de Julio de 1985, del Ministerio del Interior y en el Artículo 10 de la Ley No. 10.336, Orgánica de la Contraloría General de la República,
+Decreto:
