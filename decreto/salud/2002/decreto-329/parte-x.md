@@ -1,0 +1,2 @@
+1.- Desígnase al Dr. Mauricio Osorio Ulloa, RUN 9.088.942-7, Director Hospital Regional de Temuco, 33 horas semanales titular, del Servicio de Salud Araucanía Sur, en primer orden de subrogancia del cargo de Director del Servicio antes señalado, a contar del 2 de diciembre de 2002.
+2.- Declárase que el Director del Servicio de Salud Araucanía Sur subrogante, asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
