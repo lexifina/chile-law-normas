@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Privada para la Educación y el Desarrollo Local El Canelo", con domicilio en la Provincia de Maipo, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 25 de mayo de 1990 y 10 de junio de 1991, otorgadas ante el Notario Público de La Cisterna, don Clovis Toro Campos.
