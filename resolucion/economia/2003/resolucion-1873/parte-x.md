@@ -1,0 +1,2 @@
+Por resolución Nº 1.873 de 14 de agosto de 2003 de esta Subsecretaría, modifícase el numeral 1º de las resoluciones Nº 680 de 1989, Nº 1.098 de 1990, Nº 493 y Nº 1.695, ambas de 2000, todas de esta Subsecretaría, que autorizaron a PESQUERA EL GOLFO S.A. a realizar actividades extractivas con la nave: "Southport", en el sentido de actualizar la siguiente característica náutica de dicha nave:
+Manga 9.28 m.
