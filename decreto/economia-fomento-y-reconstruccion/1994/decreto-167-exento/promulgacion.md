@@ -1,0 +1,2 @@
+Anótese y publíquese.- Por orden del Sr. Presidente de la República, Carlos Mladinic Alonso, Ministro de Economía, Fomento y Reconstrucción (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Carlos Mladinic Alonso, Subsecretario de Pesca (S).
