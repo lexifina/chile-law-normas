@@ -1,0 +1,1 @@
+Sustitúyese la letra c) del número 3.2. de la resolución exenta Nº 1.945 de fecha 12 de agosto de 2004 de este Servicio de Salud por la siguiente: "Todos los antecedentes y propuestas en procesos de licitación o contratación, con excepción de los que deriven de la aplicación de la ley 19.886 y su reglamento, mientras no culminen o se formalicen;".
