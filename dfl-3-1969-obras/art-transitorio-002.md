@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Con arreglo al procedimiento establecido por esta ley y sin sujección a normas limitativas, se fijarán para el año 1969 las nuevas escalas de remuneraciones para el personal de Línea Aérea Nacional-Chile, las que comenzarán a regir desde el 1° de Julio de 1969.
