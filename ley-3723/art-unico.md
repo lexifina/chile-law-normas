@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, y por el plazo de diez años, a la viuda e hijos menores del ex-sub-secretario de Relaciones Esteriores, don Francisco Donoso Carvallo, una pension anual de diez mil pesos ($ 10,000) de que gozarán con las restricciones establecidas por la Lei de Montepío Militar.
