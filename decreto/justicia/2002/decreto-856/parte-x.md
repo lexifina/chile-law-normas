@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de POCH y Asociados Sociedades Consultoras Integradas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de mayo y 17 de agosto de 2001 y 12 de abril de 2002, otorgadas en las notarías públicas de Santiago, de don Aliro Veloso Muñoz, la primera y la segunda, y de don Fernando Opazo Larraín, la tercera.
