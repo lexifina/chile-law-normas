@@ -1,0 +1,1 @@
+Artículo 19º.- Sólo se exigirán antejardines en los predios ubicados en calles en que a la fecha de solicitar la línea de edificación, ellos ya existan en una longitud superior al 50% de la cuadra y en la misma acera. En estos casos las nuevas construcciones deberán emplazarse a una distancia igual o superior que el menor de los antejardines existentes.
