@@ -1,0 +1,1 @@
+Artículo único.- Se autoriza al Presidente de la República para invertir hasta la cantidad de diez mil pesos ($ 10,000) en los gastos relativos al servicio de los carruajes de Gobierno i en la remonta de una parte de la caballada del mismo servicio.
