@@ -1,0 +1,3 @@
+CREA LA CAJA DE PREVISION Y ESTIMULO DE LOS EMPLEADOS DEL BANCO DEL ESTADO DE CHILE, FORMADA POR LA FUSION DE LAS INSTITUCIONES QUE INDICA, Y APRUEBA EL ESTATUTO POR EL QUE HA DE REGIRSE
+Núm. 2,252.- Santiago, 27 de Febrero de 1957.- En uso de las facultades que me confiere el artículo 98 de la ley N° 12,084, de fecha 18 de Agosto de 1956, y visto lo informado por el H. Directorio del Banco del Estado de Chile en nota del 10 de Enero de 1957; por la Superintendencia de Bancos en oficio N° 3,840, del 16 de Enero de 1957, y por la Dirección General de Impuestos Internos en oficio N° 908, de fecha 30 de Enero de 1957, dicto el siguiente
+Decreto con fuerza de ley
