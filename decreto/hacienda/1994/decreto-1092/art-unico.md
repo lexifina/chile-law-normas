@@ -1,0 +1,1 @@
+Artículo único: Modifícase en la forma que se indica el Decreto Supremo de Hacienda N° 263 de 1994: en el párrafo número 3, referente a la Amortización, reemplázase el numeral "40" por el numeral "41".
