@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Nacional del Deporte", que podrá usar también la denominación "Vidadeporte", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de julio y 25 de octubre de 2001, otorgadas ante el Notario Público de Santiago, don Juan Facuse Heresi.
