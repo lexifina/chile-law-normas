@@ -1,0 +1,1 @@
+Exclúyase a don Amos Luis Samaniego García de la Primera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 138, de 1 de febrero de 1983, tomado razón por la Contraloría General de la República el 8 de febrero del mismo año.
