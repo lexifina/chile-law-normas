@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Revelación de Jesucristo'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de diciembre de 1999 y 20 de octubre de 2000, ambas otorgadas en la Notaría Pública de Santiago, de doña María Gloria Acharán Toledo.
