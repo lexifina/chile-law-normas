@@ -40,8 +40,11 @@ R.N.V.M. : LC-6455-1
 Rol D.A.E. : LC-6455-1
 Placa patente : LC-6455
 2.- Autorízase a los funcionarios que a continuación se individualizan para usar privativamente, en el desempeño de sus funciones, los vehículos señalados en el artículo anterior:
-D. Carlos Vergara Doxrud, Jefe División de Relaciones Políticas e Institucionales.
-D. Eduardo Dockendorff Vallejos, Jefe División Estudios.
-D. Tegualda Peña Reyes, Jefe División Administración General
-D. Carla González Maier, Jefe División Coordinación Interministerial.
+Gonzalo Martner Fanta : Jefe División Coordinación
+Interministerial.
+Luis Sánchez Castellón: Jefe División de Relaciones
+Políticas e Institucionales.
+Eugenio Ortega Frei : Jefe División Estudios.
+Tegualda Peña Reyes . Jefe División Administración
+General
 3.- Los vehículos antes señalados podrán ser guardados en los domicilios particulares de los funcionarios ya mencionados, quienes adoptarán los resguardos que sean procedentes.
