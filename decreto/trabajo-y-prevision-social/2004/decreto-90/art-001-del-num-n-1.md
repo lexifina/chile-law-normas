@@ -1,0 +1,1 @@
+Artículo 1º. La Escuela de Tasadores de la Dirección General del Crédito Prendario, en adelante "la Escuela", tendrá por finalidad el perfeccionamiento técnico de los funcionarios del escalafón de Peritos Tasadores de la institución y la formación y preparación técnica del personal que opte a dicho escalafón.
