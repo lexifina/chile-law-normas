@@ -1,0 +1,1 @@
+Artículo segundo.- El requisito prevenido en el Título V, artículo 25º numerando 3º, del presente decreto con fuerza de ley, sólo será exigible una vez se encuentre debidamente aprobado y en aplicación el Sistema de Evaluación de Desempeño Docente.

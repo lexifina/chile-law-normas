@@ -1,0 +1,7 @@
+FIJA LAS NORMAS QUE ESTRUCTURAN Y ORGANIZAN EL FUNCIONAMIENTO Y OPERACION DE LA ASIGNACION DE EXCELENCIA PEDAGOGICA Y LA RED MAESTROS DE MAESTROS, A QUE SE REFIEREN LOS ARTICULOS 14 A 18 DE LA LEY Nº 19.715
+DFL. Núm. 1.- Santiago, 15 de enero de 2002.- Visto: Las facultades que me confiere el artículo decimonoveno de la ley Nº 19.715; y, teniendo presente lo dispuesto en la ley Nº 19.774, que aprueba el Presupuesto del Sector Público para el año 2002; y, los artículos treinta y dos numerando tercero y sesenta y uno de la Constitución Política de la República de Chile.
+Considerando:
+El requerimiento de dictar las normas necesarias para organizar y estructurar el adecuado funcionamiento, operación y desarrollo de la Asignación de Excelencia Pedagógica y de la Red Maestros de Maestros, establecidos en los artículos 14 a 18 de la ley Nº 19.715, de 2001, y
+Que el Ministerio de Educación ha oído a entidades relevantes y organismos representativos directamente vinculados al quehacer educacional, tales como el Colegio de Profesores, instituciones de educación superior y sostenedores de establecimientos de educación subvencionados, en forma previa al diseño del proceso de acreditación para la percepción de la Asignación de Excelencia Pedagógica y para la integración a la Red Maestros de Maestros, conforme a lo prevenido en los artículos 14 y 16 de la ley Nº 19.715.
+Dicto el siguiente:
+Decreto con Fuerza de Ley:

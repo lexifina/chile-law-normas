@@ -1,0 +1,2 @@
+Artículo primero.- En conformidad con la Glosa Nº 07, de la Partida 9, Capítulo 20, Programa 01, del presupuesto vigente del Ministerio de Educación, durante el año 2002 se podrán acreditar un máximo de 3.200 profesores de educación general básica de Primer Ciclo, para los efectos de percibir la Asignación de Excelencia Pedagógica.
+La incorporación de los profesores de los demás ciclos al proceso de acreditación para percibir la asignación de excelencia pedagógica, será progresiva y gradual, conforme lo dispongan las correspondientes leyes de presupuesto del Sector Público.
