@@ -1,6 +1,6 @@
 # DFL 266: AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA OTORGAR LAS FRANQUICIAS ADUANERAS Y TRIBUTARIAS QUE INDICA Y EN LAS CONDICIONES QUE SEÑALA, A LAS PERSONAS JURIDICAS QUE, DE MANERA EXCLUSIVA, SE DEDIQUEN AL FOMENTO DE LA ACTIVIDAD PESQUERA E INDUSTRIAS DERIVADAS, COMO CONGELACION, CONSERVACION, ELABORACION Y TRANSFORMACION DE LOS PRODUCTOS DE LA PESCA, Y A LA CONSTRUCCION O REPARACION DE EMBARCACIONES ADECUADAS PARA LA PESCA INDUSTRIAL O COMERCIAL.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5252&idVersion=1960-04-06>
-- Date: 1960-04-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de abril de 1960 (1960-04-06); publicada en el Diario Oficial el 6 de abril de 1960, promulgada el 31 de marzo de 1960)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5252&idVersion=1978-01-09>
+- Date: 1978-01-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de enero de 1978 (1978-01-09))
 - Text layer: html
 - Units: 10
