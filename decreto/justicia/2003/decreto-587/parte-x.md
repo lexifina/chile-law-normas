@@ -1,0 +1,3 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la institución denominada "Corporación de Investigación Tecnológica", que puede usar la sigla "Intec-Chile", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 1.286, de fecha 4 de noviembre de 1993, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Destínanse los bienes y el patrimonio de la entidad disuelta a la "Fundacion Chile".
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Intendente de la Región Metropolitana.
