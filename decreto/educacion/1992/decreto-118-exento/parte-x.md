@@ -1,0 +1,1 @@
+Por decreto exento No.118 de fecha 08 de Mayo de 1992 del Ministerio de Educación, se insertaron en el decreto exento de Educación No. 311 de 1991 del Centro de Formación Técnica INACAP, las adecuaciones introducidas a las carreras de Análisis de Sistemas y Construcciones Metálicas, las que podrán aplicarse a contar del año 1992.-
