@@ -1,1 +1,1 @@
-Artículo 69.- La rentabilidad de los instrumentos en que se encuentre invertido un Fondo incrementará su activo y en ningún caso podrá generar dividendos en efectivo ni en cuotas liberadas.
+Artículo 69.- La rentabilidad de los instrumentos en que se encuentren invertidos los recursos previsionales que componen cada Fondo, incrementará sus respectivos activos y en ningún caso podrá generar dividendos en efectivo ni en cuotas liberadas.
