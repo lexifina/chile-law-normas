@@ -1,0 +1,2 @@
+Fíjase en la V Región la siguiente distribución para 148 soluciones habitacionales correspondientes a la primera etapa de viviendas progresivas, en la modalidad de Programa SERVIU, para la atención de postulantes que han señalado como de su preferencia la Localidad de Concón, Comuna de Viña del Mar:
+Para atender a postulación individual 30 unidades Para atender a postulación colectiva 118 Unidades Por razones de urgencia, la Contraloría General de la República se servir tomar razón de la presente resolución en el plazo de cinco días.
