@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Ayuda a la Comunidad Escuela de Servicio de Manquehue'', que también podrá actuar con el nombre ''Schola Christi'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de julio de 1999 y 20 de junio de 2000, ambas otorgadas ante el Notario Público de Santiago, don René Benavente Cash.
