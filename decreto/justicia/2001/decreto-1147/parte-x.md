@@ -1,0 +1,3 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la institución denominada "Fundación Habitacional Arauco", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº616, de fecha 17 de abril de 1990, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán de acuerdo a lo dispuesto en sus estatutos a la Fundación Educacional Arauco, que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº1.121, de 5 de octubre de 1989.
+3.- Remítase copia del presente decreto al Sr. Intendente de la Región Metropolitana, en conformidad a lo dispuesto en el Art. 28 del decreto supremo de Justicia Nº110, de 1979.
