@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Club Deportivo Gobernación", con domicilio en San Antonio.
+2.o Apruébanse los estatutos por los cuales ha de regir la referida corporación, en los términos en que da testimonio la escritura pública otorgada ante el notario don Emilio Guerrero Salcedo, con fecha once de Junio de mil novecientos cincuenta y tres, complementada por la escritura de fecha veintiuno de Septiembre de mil novecientos cincuenta y cuatro expedida ante el mismo notario.
+3.o Se declara que queda prohibido el expendio de bebidas alcohólicas dentro del recinto social.
