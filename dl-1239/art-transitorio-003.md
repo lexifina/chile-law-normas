@@ -1,1 +1,0 @@
-Artículo 3° transitorio.- Las industrias terminales a que se refiere el Art. 1° del presente decreto ley podrán mantener el régimen de Almacén Particular de Aduana de que actualmente gocen o puedan llegar a gozar, conforme a los términos de los Arts. 144, de la Ordenanza General de Aduanas, y 15°, del decreto ley N° 1.055, de 1975.
