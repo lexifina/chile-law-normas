@@ -1,0 +1,2 @@
+Primero.- Sustitúyese la primera parte del dispositivo primero, hasta la expresión "se señalan" inclusive, de la Resolución N° 2.242, de 16-04-93, de la Dirección Nacional, por la siguiente:
+Primero: Autorizar a los Directores Regionales de todo el país, para delegar, mediante resolución, en los Jefes de los Departamentos de Resoluciones Regionales de su dependencia las facultades que a continuación se señalan:
