@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación La Granja", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 05 de septiembre de 1989 y 17 de abril de 1990, otorgadas ante los Notarios Públicos de Viña del Mar, don Gilberto Harris Dazarola, y de Valparaíso, doña María Ester Astorga Lagos respectivamente.
