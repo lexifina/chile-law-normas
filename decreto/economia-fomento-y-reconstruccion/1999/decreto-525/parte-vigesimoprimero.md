@@ -1,0 +1,1 @@
+Artículo vigesimoprimero.- Sin perjuicio de lo señalado en los artículos decimoctavo y decimonoveno anteriores, el titular de la concesión deberá, según lo dispuesto en el artículo 3º de la ley 18.410 de 1985, declarar las instalaciones de transporte, en forma previa a su puesta en servicio.
