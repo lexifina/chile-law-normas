@@ -1,0 +1,2 @@
+1) Modifícase el contrato Ad-Referéndum para la prestación de servicios de revisión técnica suscrito por el concesionario Benjamín Santis Pinto en el sentido de autorizar el alza de la tarifa de Revisión Técnica que quedará establecida en $3.559 (tres mil quinientos cincuenta y nueve pesos) y el servicio de Análisis de Gases que quedará en $1.559 (Mil quinientos cincuenta y nueve pesos).
+2) La modificación aprobada pasará a formar parte integrante del contrato Ad-Referéndum.
