@@ -1,0 +1,4 @@
+1º.- Reemplázase los dos primeros incisos del
+artículo Nº 10, del decreto Nº 497, de 1967, del Ministerio de Economía, Fomento y Reconstrucción, por los siguientes:
+"Las Cooperativas Mineras podrán importar a su nombre o en representación de los productores asociados, con las exenciones, franquicias y beneficios que establece el artículo Nº 11 de la ley número 11.828 y sus modificaciones posteriores; en este caso, las operaciones se efectuarán en conformidad a lo dispuesto en el decreto supremo Nº 95, del Ministerio de Minería, de 6 de Octubre de 1965, o las normas impartidas por el Banco Central de Chile, según sea el caso. Para estos efectos, las cooperativas mineras se considerarán como productores mineros.
+Los miembros de los consejos de administración tendrán igual responsabilidad que los asociados, respecto a la prohibición de ceder, transferir o destinar los bienes internados a otros fines que no sean los de la industria minera."
