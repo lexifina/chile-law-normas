@@ -1,0 +1,3 @@
+AUTORIZA A LOTERIA DE CONCEPCION PARA ADMINISTRAR EL SORTEO DE NUMEROS QUE INDICA
+Núm. 659.- Santiago, 17 de Agosto de 1990.- Visto: Lo dispuesto en la Ley Nº 18.568, que facultó a la Universidad de Concepción para mantener, realizar y administrar un sistema de sorteos, a través de una repartición que es parte integrante de ella denominada Lotería de Concepción; el artículo 90 de la Ley Nº 18.768; lo propuesto por el Sr. Rector de la Universidad de Concepción en Comunicación Rect. 63/90, de 11 de junio de 1990, y las facultades que me confiere el artículo 32, Nº 8, de la Constitución Política de la República de Chile, dicto el siguiente:
+Decreto:
