@@ -1,0 +1,1 @@
+ARTICULO 8: Adosamientos: Es esta materia se observarán las normas contenidas en el artículo 478 de la Ordenanza General de Construcciones y Urbanización, y las disposiciones que se establecen en la presente Ordenanza. Los adosamientos permitidos, podrán ser a partir de la línea oficial de edificación.

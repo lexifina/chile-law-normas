@@ -1,0 +1,1 @@
+ARTICULO 10: Rasantes y Distanciamientos: En todas las zonas del presente Seccional, las rasantes y distanciamientos serán en conformidad a lo establecido en el artículo 479 de la Ordenanza General de Construcciones y Urbanización.
