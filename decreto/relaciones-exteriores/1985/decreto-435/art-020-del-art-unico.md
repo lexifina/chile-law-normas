@@ -1,0 +1,1 @@
+Artículo 20°.- Un Reglamento especial determinará las normas de funcionamiento del Consejo, la forma de llevar el Registro, las características de las insignias de la Condecoración en sus distintos grados, el texto de los diplomas respectivos y los demás aspectos concernientes a aquélla".
