@@ -1,0 +1,2 @@
+Por resolución exenta Nº2.375, de 8 de octubre de 2003, de esta Subsecretaría, modifícase el numeral 2º de la resolución Nº835 de 1992 y el numeral 1º de la resolución Nº110 de 2000, ambas de esta Subsecretaría, y que autorizaron a PESQUERA EL GOLFO S.A. para realizar actividades pesqueras extractivas con la nave "Cristóbal Colón", en el sentido de modificar la siguiente característica náutica de ésta:
+Capacidad de bodega 174,29 m3
