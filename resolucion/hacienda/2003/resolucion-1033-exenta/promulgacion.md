@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase, publíquese en el Diario Oficial y en un diario de circulación regional y archívese.- Víctor Reyes Alvarado, Secretario Regional Ministerial Vivienda y Urbanismo Región de Los Lagos.-Isabel de la Vega Morales, Director Serviu Región de Los Lagos (S).
