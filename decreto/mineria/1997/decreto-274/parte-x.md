@@ -1,0 +1,2 @@
+1.- Desígnase miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Consejo de Rectores de las Universidades Chilenas, al señor Juan Music Tomicic (RUT. Nº 6.309.420-K), por un período de tres años, a contar del 1 de octubre de 1997.
+2.- El señor Consejero designado, asumirá sus funciones en la fecha indicada, por razones de buen servicio, sin esperar la total tramitación del presente Decreto.
