@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la Capilla Nuestra Señora del Trabajo, ubicada en calle Liray s/n, de la localidad de Batuco, comuna de Lampa, provincia de Chacabuco, Región Metropolitana, y el entorno demarcado en el polígono A, B, C, D, E, F, G, H, A, según plano que se adjunta, y que forma parte del presente decreto.
