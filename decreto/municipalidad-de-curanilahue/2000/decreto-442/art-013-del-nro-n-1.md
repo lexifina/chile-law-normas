@@ -1,0 +1,1 @@
+Artículo Nº13: Las infracciones por cambio de domicilio y no cumplimiento del Art. Nº6 letra d) de la presente ordenanza, serán sancionadas por el Juez de Policía Local, con multa de 1 a 5 Unidades Tributarias Mensuales.
