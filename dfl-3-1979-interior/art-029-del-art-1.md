@@ -1,0 +1,2 @@
+Artículo 29°.- El Servicio de Aduanas sólo aceptará a trámite las declaraciones que amparen mercancías que se encuentran presentadas en conformidad al Art. 5° del presente reglamento.
+Sin perjuicio de lo anterior, el Superintendente de Aduanas podrá autorizar, en casos calificados, a los Administradores para aceptar a trámite documentos de destinación que se refieran a mercancías no presentadas al Servicio. En este caso las mercancías estarán afectas a los impuestos, tasas y gravámenes vigentes al momento de la llegada al puerto de destino del vehículo que las transporte.
