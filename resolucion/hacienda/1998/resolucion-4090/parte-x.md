@@ -1,0 +1,9 @@
+1.- Para los efectos de la Partida 00.01 del Arancel Aduanero, se entiende como pertrechos, las municiones, armamentos, equipos y víveres destinados a las labores de defensa del territorio, resguardo del orden y seguridad pública y policial, de las Fuerzas Armadas, Carabineros de Chile y Policía de Investigaciones.
+2.- Luego, son considerados pertrechos los siguientes:
+a) Vehículos, tales como los terrestres, buques, embarcaciones y aeronaves, como asimismo, los vehículos para las Instituciones, siempre que pasen a formar parte de su patrimonio y concuerde con los respectivos reglamentos de uso de vehículos administrativos;
+b) Equipos, componentes, repuestos, consumos, accesorios, combustibles y lubricantes, estrictamente necesarios, destinados a los buques, embarcaciones, aeronaves y vehículos señalados en la letra a) precedentes;
+c) Equipo y aparatos médicos, medicamentos, material farmacéutico destinados a atender al personal en servicio;
+d) Equipos, aparatos, partes, piezas, repuestos, armamentos, municiones, componentes, accesorios y consumos que deben mantener las instituciones para cumplir su misión;
+e) Textos, Manuales y suscripciones de su especialidad que pasen a formar parte de patrimonio fiscal;
+f) Vestuario y víveres, sólo cuando sean internados por las respectivas Direcciones o Departamentos de Abastecimiento o Logística de las Instituciones, y para atender las actividades estrictamente logísticas.
+3.- En ningún caso podrán considerarse entre otros, como pertrechos, aquellos destinados a Clubes, Casinos o casas fiscales, los que importen los Bienestares para sus fines específicos, los que importen las farmacias de los Hospitales Institucionales para su uso general y los que importen las Escuelas y Direcciones de Instrucción institucionales para los fines docentes destinados finalmente a la propiedad privada de instructores, profesores, alumnos, etc.
