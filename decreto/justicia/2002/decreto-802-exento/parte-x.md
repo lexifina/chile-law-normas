@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Wilderness", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de junio de 2001, 25 de febrero y 19 de agosto de 2002, otorgadas en las Notarías Públicas de Viña del Mar, de don Raúl Tavolari Vásquez, la primera y de don Luis Enrique Tavolari Oliveros, la segunda y tercera.
