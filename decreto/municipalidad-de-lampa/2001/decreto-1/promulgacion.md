@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial de la República, transcríbase a Juzgado de Policía Local, Carabineros de Chile y todas las unidades municipales, hecho archívese.- Carlos Escobar Paredes, Alcalde.- Eduardo Araneda Muñoz, Secretario Municipal.
