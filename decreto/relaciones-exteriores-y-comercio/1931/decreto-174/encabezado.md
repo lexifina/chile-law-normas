@@ -1,0 +1,5 @@
+Núm. 174.- Santiago, 20 de Febrero de 1931.- Por cuanto entre la República de Chile, y el Gobierno del Perú se concluyó y firmó en Lima el 13 de Diciembre de 1930, por medio de Plenipotenciarios debidamente autorizados, un Convenio sobre Tránsito de Pasajeros entre Tacna y Arica cuyo texto literal dice:
+"Los Gobiernos de Chile y del Perú, con el propósito de armonizar las facilidades para el tránsito de pasajeros entre Tacna y Arica, a través de la frontera chileno-peruana, fijada en el tratado del 3 de Junio de 1929, con la vigilancia necesaria para la garantía del orden social, han acordado celebrar un Convenio al respecto; y para ello han nombrado sus Plenipotenciarios, a saber:
+El Excelentísimo señor Presidente de la República de Chile, al señor don Conrado Ríos Gallardo, su Embajador Extraordinario y Plenipotenciario en el Perú; y
+El Excelentísimo señor Presidente de la Junta de Gobierno del Perú, el señor Coronel don Ernesto Montagne, Ministro de Estado en el Despacho de Relaciones Exteriores.
+Los cuales, después de exhibidos sus correspondientes plenos poderes, hallados en buena y debida forma, han convenido en lo que sigue:
