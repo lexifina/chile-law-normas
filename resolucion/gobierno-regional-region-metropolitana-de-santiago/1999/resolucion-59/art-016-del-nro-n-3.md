@@ -1,0 +1,1 @@
+Artículo 16.- Los edificios deberán respetar en sus deslindes y a partir de los ejes de las calles la superficie de rasante y los distanciamientos a los medianeros indicados en la presente ordenanza, y lo establecido en el artículo 2.6.3 de la Ordenanza General de Urbanismo y Construcciones, cuando corresponda.

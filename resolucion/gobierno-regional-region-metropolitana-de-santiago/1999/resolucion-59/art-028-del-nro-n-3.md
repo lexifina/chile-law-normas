@@ -1,0 +1,1 @@
+Artículo 28.- Los coeficientes de constructibilidad indicados para las distintas áreas de edificación del artículo 41, serán aumentados en la proporción necesaria para incluir la construcción de subterráneos, no pudiendo sobrepasar el 70% del coeficiente indicado.
