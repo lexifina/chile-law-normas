@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente IX Región, al Sr. Gobernador Provincial de Malleco.- Publíquese en el Diario Oficial de la República de Chile, transcríbase a los departamentos de este Municipio.- Federico Van Weezel Tolhuijsen, Alcalde.- Florín Morales Muñoz, Secretario.
