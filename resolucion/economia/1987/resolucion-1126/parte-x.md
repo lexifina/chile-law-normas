@@ -1,1 +1,0 @@
-Por resolución No. 1.126, de 24 de Septiembre de 1987, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se sustituye en el numeral 2° de la resolución No. 210, de 05 de Marzo de 1986, de esta Subsecretaría, las características que se indican de la embarcación "Doña Aurora".
