@@ -1,0 +1,1 @@
+"Artículo único. Las viudas con derecho a montepío de ex imponentes del Departamento de Periodistas y Fotograbadores de la Caja de Empleados Públcos y Periodistas, no devolverán las sumas que por concepto de asignación familiar para si mismas les fueron indebidamente pagadas por aplicación de la ley 10.343."
