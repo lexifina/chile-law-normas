@@ -1,0 +1,1 @@
+Artículo primero. Habrá un juez mayor de alta policía i seguridad pública, superintendente i director de la policía económica, a cuya jurisdiccion e inspeccion estén sujetos los funcionarios i subalternos de policía en lo relativo a este ramo.
