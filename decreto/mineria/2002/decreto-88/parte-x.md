@@ -1,0 +1,2 @@
+1.- Desígnase al funcionario Contratado Asimilado al Grado 1° de la Planta Profesional de la Comisión Chilena del Cobre, actualmente en Comisión de Servicios en la Subsecretaría de Minería, para que asuma la función de Secretario Ejecutivo de la Sección Chilena de la Comisión Administradora del Tratado de Integración y Complementación Minera entre las Repúblicas de Chile y Argentina, Alejandro Vío Grossi.
+2.- El funcionario individualizado en el numeral anterior, asumirá su cometido de inmediato por razones de funcionamiento de la Secretaría Ejecutiva indicada anteriormente.
