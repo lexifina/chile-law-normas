@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese la denominación "Almirante Galvarino Riveros" que actualmente tiene el Liceo Municipalizado (Ex-Escuela D No. 135) de Conchalí provincia de Santiago, Región Metropolitana, por "Liceo Municipalizado Almirante Riveros".
