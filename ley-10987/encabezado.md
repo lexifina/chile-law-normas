@@ -1,0 +1,3 @@
+CONCEDE UNA INDEMNIZACION EXTRAORDINARIA A LOS EMPLEADOS QUE INDICA DE LAS FABRICAS Y MAESTRANZAS DEL EJERCITO "FAMAE".
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
