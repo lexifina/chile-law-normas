@@ -1,0 +1,1 @@
+"Artículo único. Estarán exentas del pago de contribuciones fiscales o municipales, durante el plazo de cinco años, a partir de la vigencia de esta Ley, las propiedades de comunidades indígenas sometidas a juicio de partición".
