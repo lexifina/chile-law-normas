@@ -1,0 +1,1 @@
+Artículo 4° transitorio: La primera diferencia mensual determinada por la aplicación del artículo 13º de este Reglamento, quedará a beneficio de los personales respectivos y no será depositada en las Cajas de Previsión correspondientes.
