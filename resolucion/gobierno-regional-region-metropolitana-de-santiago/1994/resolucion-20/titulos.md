@@ -1,0 +1,25 @@
+I. - Apruébase el Plan Regulador Metropolitano de Santiago, elaborado por la Secretaria Ministerial Metropolitana de Vivienda y Urbanismo, que establece las normas técnicas que se señalan en los Planos y Ordenanza que se acompañan, cuyo texto es el siguiente:
+ORDENANZA PLAN REGULADOR METROPOLITANO DE SANTIAGO
+TITULO 1°: DISPOSICIONES GENERALES
+TITULO 2° AMBITO TERRITORIAL DEL PLAN METROPOLITANO
+TITULO 3° AREA URBANA METROPOLITANA
+CAPITULO 3.1. ZONIFICACION
+CAPITULO 3.2. : RELACIONES ENTRE ZONAS HABITACIONALES Y OTROS USOS DE SUELO.
+CAPITULO 3.3 NORMAS GENERALES
+TITULO 4° INTENSIDAD DE UTILIZACION DEL SUELO METROPOLITANO
+TITULO 5° EQUIPAMIENTO METROPOLITANO El Equipamiento Metropolitano está constituído por los terrenos y edificios destinados a complementar las funciones básicas de habitar, producir y circular, cuyo ámbito de acción o impacto comprometa los territorios de dos o más comunas. En el territorio del Plan se establecen los siguientes: - Equipamiento Metropolitano e Intercomunal - Sistema Metropolitano de Areas Verdes y Recreación.
+CAPITULO 5.1. EQUIPAMIENTO METROPOLITANO E INTERCOMUNAL
+CAPITULO 5.2. SISTEMA METROPOLITANO DE AREAS VERDES Y RECREACION
+TITULO 6° ACTIVIDADES PRODUCTIVAS Y DE SERVICIO
+CAPITULO 6.1. ACTIVIDADES PRODUCTIVAS Y DE SERVICIO DE CARACTER INDUSTRIAL La clasificación, tipología, calificación, zonificación y normas que regirán para las actividades productivas y de servicio de carácter industrial, son las que se establecen en las normas que se indican en los artículos siguientes.
+CAPITULO 6.2. ACTIVIDADES EXTRACTIVAS
+TITULO 7° INFRAESTRUCTURA METROPOLITANA La Infraestructura Metropolitana se clasifica en las siguientes tres tipologías: - Infraestructura de Transporte. - Infraestructura Sanitaria. - Infraestructura de Aguas Lluvias.
+CAPITULO 7.1. INFRAESTRUCTURA DE TRANSPORTE. Esta Infraestructura comprende los siguientes temas, con las normas respectivas que se establecen a continuación: 1. Vialidad Metropolitana. 2. Estacionamientos. 3. Establecimientos de Venta Minorista de Combustibles Líquidos y Centros de Servicio Automotriz. 4. Localización de Terminales de Locomoción Colectiva Urbana. 5. Factibilidad de los Sistemas de Transporte.
+CAPITULO 7.2. INFRAESTRUCTURA SANITARIA METROPOLITANA La Infraestructura Sanitaria Metropolitana es un sistema destinado a dotar de Agua Potable, evacuar las Aguas Servidas y disponer de los Residuos Sólidos del Area Urbana Metropolitana. El desarrollo del sistema, su ampliación, modificación o alteración se regirá por las normas y reglamentos de los servicios u organismos competentes. Las exigencias de urbanización, en el territorio del Plan, se atendrán a lo dispuesto en la Ordenanza General de Urbanismo y Construcciones. Sus componentes son: - Agua Potable. - Alcantarillado de Aguas Servidas. - Disposición Transitoria o Final de Residuos Sólidos.
+CAPITULO 7.3. INFRAESTRUCTURA DE AGUAS LLUVIAS.
+TITULO 8° : AREA RESTRINGIDA O EXCLUIDA AL DESARROLLO URBANO
+CAPITULO 8.1. NORMAS GENERALES
+CAPITULO 8.2. AREAS DE ALTO RIESGO PARA LOS ASENTAMIENTOS HUMANOS Corresponden a los territorios, en los cuales el emplazamiento de asentamientos humanos se debe restringir en forma parcial o total, en consideración a las características que presentan. En esta tipología se establecen dos categorías: -De Riesgo de Origen Natural -De Riesgo por Actividades Peligrosas
+CAPITULO 8.3. AREAS DE VALOR NATURAL Y/O DE INTERES SILVOAGROPECUARIO. Corresponde al territorio emplazado fuera de las áreas urbanizadas y urbanizables, que comprende las áreas de interés natural o paisajístico y/o que presentan vegetación y fauna silvestre, cursos o vertientes naturales de agua y que constituyen un patrimonio natural o cultural que debe ser protegido o preservado. Se incluyen asimismo en esta categoría aquellos territorios que presentan suelos arables clase I, II y III de capacidad de uso, algunos suelos de clase IV y suelos de aptitud ganadera y/o forestal. En estas áreas se permitirá la construcción de instalaciones de apoyo a su destino de recurso agrícola y las mínimas para su valoración paisajística. Se consideran en esta categoría las siguientes áreas: - Areas de Valor Natural - Areas de Interés Silvoagropecuario
+CAPITULO 8.4. AREAS DE RESGUARDO DE INFRAESTRUCTURA METROPOLITANA Corresponden a aquellas zonas que cumplen la finalidad de proteger el funcionamiento de diversas obras, impedir obstáculos que las interfieran y a la vez minimizar riesgos potenciales a la población. Los Planes Reguladores Comunales deberán declarar siempre zona de restricción, los predios y recintos en que se emplacen elementos del Sistema de Infraestructura Metropolitana. Las normas que a continuación se establecen se complementan con lo señalado en el Título 7° de esta Ordenanza. Para los efectos de la aplicación del presente Plan se establecen las siguientes categorías: - De resguardo de Infraestructura de Transporte y Comunicaciones. - De resguardo de Infraestructura Sanitaria. - De resguardo de Infraestructura Energética
+ARTICULOS TRANSITORIOS
