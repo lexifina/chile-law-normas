@@ -11,211 +11,234 @@ ADMINISTRACION 1.681.000
 El total de aportes para gastos de administración corresponde al 0,87% de los beneficios que otorga el Fondo.
 5. El Presupuesto del Fondo Unico de Prestaciones Familiares y Subsidios de Cesantía y su Anexo, para el ejercicio del año 2002, será el siguiente:
 PRESUPUESTO
-(miles de pesos)
+(Miles de pesos)
 I. INGRESOS
-- Transferencias corrientes del Tesoro
-Público 194.174.862
-TOTAL DE INGRESOS 194.174.862
+1. Por mayores ingresos se aumentan:
+- Transferencias corrientes
+del Tesoro Público 2.600.000
+Subtotal de mayores ingresos 2.600.000
+2. Por menores ingresos se disminuyen:
+Créase el ítem que se señala
+con el monto que se indica:
+- Déficit al 31 de
+diciembre de 2001
+Sistema Unico de
+Prestaciones
+Familiares 914.230
+Sistema de Subsidios
+de Cesantía 104.263
+Sistema de Subsidios
+Maternales 346.585
+Subtotal de menores ingresos 1.365.078
+TOTAL DE MAYORES INGRESOS 1.234.922
 II. EGRESOS
-- Pagos de asignaciones familiares 90.038.970
-- Pagos de subsidios de cesantía 7.185.600
-- Pagos de indemnizaciones 3.744.640
-- Pagos de subsidios por reposo
-maternal y permiso por enfermedad
-grave del hijo menor de un año 67.914.600
-- Cotizaciones previsionales 20.628.690
-- Aportes para gastos de administración 1.681.000
-- Provisión mayores gastos en beneficios 2.981.362
-TOTAL DE EGRESOS 194.174.862
+1. Por mayores gastos se aumentan:
+- Pagos de asignaciones
+familiares 3.287.168
+- Pagos de indemnizaciones 381.007
+- Pagos de subsidios por
+reposo maternal y
+permiso por enfermedad
+grave del hijo
+menor de un año 3.364.122
+Subtotal mayores gastos 7.032.297
+Menos:
+2. Por menores gastos se disminuyen:
+- Pagos de subsidios de
+cesantía 875.760
+- Aportes para gastos
+de administración 284.045
+- Cotizaciones
+previsionales 1.656.208
+- Provisión mayores
+gastos en beneficios 2.981.362
+Subtotal menores gastos 5.797.375
+TOTAL DE MAYORES EGRESOS
+IGUAL A MAYORES INGRESOS 1.234.922
 ANEXO
-(miles de pesos)
-Instituto de Normalización Previsional 40.283.760
-Dirección de Previsión de Carabineros
-de Chile 418.000
-Caja de Previsión de la Defensa Nacional 764.000
-C.C.A.F. Los Héroes 10.184.930
-C.C.A.F. de Los Andes 25.565.560
-C.C.A.F. Gabriela Mistral 5.583.210
-C.C.A.F. 18 de Septiembre 15.253.370
-C.C.A.F. La Araucana 14.773.730
-Servicio de Tesorerías 957.000
-Servicio Nacional de Menores 15.120
-Servicio Hidrográfico y Oceanográfico
-de la Armada de Chile 720
-Instituto de Investigaciones y Control 60
-Fábricas y Maestranzas del Ejército 3.650
-Instituto Nacional de Deportes de Chile 490
-Servicio Aerofotogramétrico de la Fuerza
-Aérea de Chile 300
-Dirección General de Aeronáutica Civil 8.070
-Instituto Geográfico Militar 60
-Superintendencia de Electricidad y Combustibles 300
-Superintendencia de Valores y Seguros 180
-Servicio Nacional de Capacitación y Empleo 580
-Instituto Nacional de Hidráulica 280
-Junta Nacional de Auxilio Escolar y Becas 2.100
-Dirección General del Crédito Prendario 3.750
-Instituto Nacional de Estadísticas 4.070
-Instituto de Desarrollo Agropecuario 6.550
-Servicio Agrícola y Ganadero 6.070
-Comisión Nacional de Investigación
-Científica y Tecnológica 570
-Corporación de Fomento de la Producción 690
-Comisión Chilena de Energía Nuclear 1.020
-Contraloría General de la República 7.880
-Superintendencia de Seguridad Social 190
-Servicio Nacional de Turismo 800
-Instituto Antártico Chileno 240
-Parque Metropolitano de Santiago 1.800
-Comisión Chilena del Cobre 40
-Comisión Nacional de Energía 60
-Superintendencia de Servicios Sanitarios 300
-Servicio Nacional de la Mujer 190
-Superintendencia de Instituciones de
-Salud Previsional 120
-Fondo de Solidaridad e Inversión Social 770
-Instituto Nacional de la Juventud 60
-Fondo Nacional de Salud 4.480
-Servicio de Salud Metropolitano Sur 744.410
-Servicio de Salud del Ambiente 2.120
-Central de Abastecimiento del Sistema
-Nacional de Servicios de Salud 2.900
-Servicio de Salud Metropolitano Central 1.551.750
-Servicio de Salud Metropolitano Sur Oriente 700.100
-Servicio de Salud Metropolitano Oriente 2.021.120
-Servicio de Salud Metropolitano Norte 603.670
-Servicio de Salud Metropolitano Occidente 593.280
-Instituto de Salud Pública 8.900
-Servicio de Salud de Arica 157.180
-Servicio de Salud de Iquique 199.870
-Servicio de Salud de Antofagasta 242.400
-Servicio de Salud de Atacama 147.800
-Servicio de Salud de Coquimbo 432.840
-Servicio de Salud de Valparaíso-San Antonio 368.860
-Servicio de Salud de Viña del Mar-Quillota 625.420
-Servicio de Salud Aconcagua 251.260
-Servicio de Salud del Libertador General
-Bernardo O'Higgins 549.380
-Servicio de Salud del Maule 500.850
-Servicio de Salud Concepción 392.090
-Servicio de Salud Arauco 89.900
-Servicio de Salud de Talcahuano 148.240
-Servicio de Salud de Ñuble 206.020
-Servicio de Salud de Bío-Bío 242.990
-Servicio de Salud Araucanía Sur 406.380
-Servicio de Salud Araucanía Norte 86.860
-Servicio de Salud de Valdivia 165.500
-Servicio de Salud de Osorno 89.710
-Servicio de Salud de Llanquihue -
-Chiloé-Palena 291.910
-Servicio de Salud de Aysén del General
-Carlos Ibáñez del Campo 102.590
-Servicio de Salud de Magallanes 167.100
-Universidad de Chile 23.960
-Universidad de Santiago de Chile 6.680
-Universidad Tecnológica Metropolitana 2.650
-Universidad de Tarapacá 7.030
-Universidad Arturo Prat 6.050
-Universidad de Antofagasta 2.570
-Universidad de La Serena 8.820
-Universidad de Valparaíso 6.410
-Universidad de Atacama 2.790
-Universidad de Bío-Bío 6.280
-Universidad de la Frontera 12.290
-Universidad de los Lagos 6.670
-Universidad de Magallanes 2.120
-Universidad de Talca 1.930
-Universidad Metropolitana de
-Ciencias de la Educación 5.810
-Universidad Playa Ancha de
-Ciencias de la Educación 8.860
-Asociación Chilena de Seguridad 187.920
-Mutual de Seguridad de la Cámara
-Chilena de la Construcción 159.180
-Instituto de Seguridad del Trabajo 53.850
-A.F.P. Cuprum S.A. 62.530
-A.F.P. Habitat S.A. 390.350
-A.F.P. Magister S.A. 39.030
-A.F.P. Planvital S.A. 333.000
-A.F.P. Provida S.A. 1.334.930
-A.F.P. Santa María S.A. 312.280
-A.F.P. Summa-Bansander S.A. 205.200
-Compañía de Seguros de Vida La
-Construcción S.A. 317.180
-Compañía de Seguros de Vida
-Consorcio Nacional de Seguros S.A. 265.580
-Le Mans Desarrollo Compañía de
-Seguros de Vida S.A. 44.770
-Cigna Compañía de Seguros de
-Vida (Chile) S.A. 72.670
-Chilena Consolidada Seguros de
-Vida S.A. 222.980
-Compañía de Seguros de Vida
-Euroamérica S.A. 77.780
-Seguros Previsión Vida S.A. 30.050
-La Interamericana Compañía de
-Seguros de Vida S.A. 14.730
-Renta Nacional Compañía de Seguros
-de Vida S.A. 162.170
-I.S.E.- Las Américas Compañía
-de Seguros de Vida S.A. 109.710
-ING Seguros de Vida S.A. 391.520
-Compañía de Seguros de Vida
-Santander S.A. 524.610
-Compañía de Seguros de Vida
-Corp S.A. 187.470
-Axa Seguros de Vida S.A. 17.700
-CNA Chile, Compañía Seguros
-de Vida S.A. 110.460
-Compañía de Seguros de Vida
-Cruz del Sur S.A. 96.670
-Interamericana Rentas Seguros
-de Vida S.A. 128.220
-Principal Compañía de Seguros
-de Vida Chile S.A. 427.350
-Bice Vida Compañía de Seguros S.A. 100.160
-Ohio National Seguros de Vida S.A. 101.030
-Compañía de Seguros de Vida
-Vitalis S.A. 58.530
-ABN Amro (Chile) Seguros de
-Vida S.A. 1.200
-AGF Allianz Chile Compañía de
-Seguros de Vida S.A. 1.200
-Banedwards Compañía de
-Seguros de Vida S.A. 1.200
-BBVA Seguros de Vida S.A. 1.200
-Compañía de Seguros de Vida Cardif S.A. 1.200
-Compañía de Seguros de Vida Huelén S.A. 1.200
-Compañía de Seguros de Vida Santiago S.A. 1.200
-Mapfre Compañía de Seguros de Vida
-de Chile S.A. 1.200
-Isapre "Cruz Blanca S.A." 10.139.850
-"Isapre Banmédica S.A." 10.646.270
-Cooperativa de Servicios de
-Protección Médica Particular Ltda.
-Promepart 2.886.350
-Isapre San Lorenzo Ltda. 16.390
-Isapre Consalud S.A. 8.511.490
-Isapre Chuquicamata Ltda. 99.280
-Cigna Salud Isapre S.A. 4.476.210
-Isapre Río Blanco Ltda. 18.650
-Isapre Colmena Golden Cross S.A. 8.606.130
-Fundación de Salud El Teniente 517.770
-Isapre Normédica S.A. 470.640
-ING Salud Isapre S.A. 3.638.500
-Isapre "Ferrosalud S.A." 32.040
-Fundación Asistencial y de Salud
-Trabajadores del Banco del
-Estado de Chile 245.350
-Isapre "Vida Tres" S.A. 4.306.790
-Compañía de Telecomunicaciones
-de Chile - Isapre S.A. 370.270
-Isapre Linksalud S.A. 101.030
-Isapre Más Vida S.A. 2.625.640
-Isapre Cruz del Norte Ltda. 10.880
-Isapre Linksalud Vida S.A. 152.940
-Isapre Sfera S.A. 72.020
-Isapre La Araucana S.A. 633.750
-Isapre Alemana Salud S.A. 6.610
-Provisión mayor gasto en beneficios 2.981.362
-TOTAL 194.174.862
+(Miles de pesos) DTO 79, TRABAJO
+Nº 2
+INSTITUTO DE NORMALIZACION PREVISIONAL 44.083.237 D.O. 07.02.2003
+DIRECCION DE PREVISION DE
+CARABINEROS DE CHILE 381.334
+CAJA DE PREVISION DE LA DEFENSA NACIONAL 477.714
+C.C.A.F. LOS HEROES 10.040.441
+C.C.A.F. DE LOS ANDES 26.913.392
+C.C.A.F. GABRIELA MISTRAL 5.579.489
+C.C.A.F. 18 DE SEPTIEMBRE 13.825.408
+C.C.A.F. LA ARAUCANA 15.350.121
+SERVICIO DE TESORERIAS 831.604
+SERVICIO NACIONAL DE MENORES 14.988
+SERVICIO HIDROGRAFICO Y OCEANOGRAFICO
+DE LA ARMADA DE CHILE 753
+INSTITUTO DE INVESTIGACIONES Y CONTROL 0
+FABRICAS Y MAESTRANZAS DEL EJERCITO 3.510
+INSTITUTO NACIONAL DE DEPORTES DE CHILE 1.515
+SERVICIO AEROFOTOGRAMETRICO DE LA
+FUERZA AEREA DE CHILE 183
+DIRECCION GENERAL DE AERONAUTICA CIVIL 7.434
+INSTITUTO GEOGRAFICO MILITAR 26
+SUPERINTENDENCIA DE ELECTRICIDAD Y COMBUSTIBLES 339
+SUPERINTENDENCIA DE VALORES Y SEGUROS 190
+SERVICIO NACIONAL DE CAPACITACION Y EMPLEO 745
+INSTITUTO NACIONAL DE HIDRAULICA 299
+JUNTA NACIONAL DE AUXILIO ESCOLAR Y BECAS 2.071
+DIRECCION GENERAL DEL CREDITO PRENDARIO 3.790
+INSTITUTO NACIONAL DE ESTADISTICAS 4.398
+INSTITUTO DE DESARROLLO AGROPECUARIO 6.620
+SERVICIO AGRICOLA Y GANADERO 6.291
+COMISION NACIONAL DE INVESTIGACION
+CIENTIFICA Y TECNOLOGICA 375
+CORPORACION DE FOMENTO DE LA PRODUCCION 606
+COMISION CHILENA DE ENERGIA NUCLEAR 1.182
+CONTRALORIA GENERAL DE LA REPUBLICA 8.556
+SUPERINTENDENCIA DE SEGURIDAD SOCIAL 219
+SERVICIO NACIONAL DE TURISMO 678
+INSTITUTO ANTARTICO CHILENO 392
+PARQUE METROPOLITANO DE SANTIAGO 1.785
+COMISION CHILENA DEL COBRE 18
+COMISION NACIONAL DE ENERGIA 74
+SUPERINTENDENCIA DE SERVICIOS SANITARIOS 264
+SERVICIO NACIONAL DE LA MUJER 243
+SUPERINTENDENCIA DE INSTITUCIONES
+DE SALUD PREVISIONAL 120
+FONDO DE SOLIDARIDAD E INVERSION SOCIAL 932
+INSTITUTO NACIONAL DE LA JUVENTUD 10
+SUPERINTENDENCIA DE ADMINISTRADORAS
+DE FONDOS DE PENSIONES 50
+CENTRO DE REFERENCIA DE SALUD DE
+PEÑALOLEN CORDILLERA ORIENTE 1.942
+CENTRO DE REFERENCIA DE SALUD DE MAIPU 2.284
+HOSPITAL PADRE ALBERTO HURTADO 24.394
+FONDO NACIONAL DE SALUD 5.164
+SERVICIO DE SALUD METROPOLITANO SUR 752.348
+SERVICIO DE SALUD DEL AMBIENTE 2.332
+CENTRAL DE ABASTECIMIENTO DEL SISTEMA
+NACIONAL DE SERVICIOS DE SALUD 2.745
+SERVICIO DE SALUD METROPOLITANO CENTRAL 1.630.781
+SERVICIO DE SALUD METROPOLITANO SUR ORIENTE 507.299
+SERVICIO DE SALUD METROPOLITANO ORIENTE 2.049.460
+SERVICIO DE SALUD METROPOLITANO NORTE 662.265
+SERVICIO DE SALUD METROPOLITANO OCCIDENTE 821.047
+INSTITUTO DE SALUD PUBLICA 9.068
+SERVICIO DE SALUD DE ARICA 146.574
+SERVICIO DE SALUD DE IQUIQUE 182.365
+SERVICIO DE SALUD DE ANTOFAGASTA 250.944
+SERVICIO DE SALUD DE ATACAMA 177.620
+SERVICIO DE SALUD DE COQUIMBO 419.130
+SERVICIO DE SALUD DE VALPARAISO-SAN ANTONIO 328.613
+SERVICIO DE SALUD DE VIÑA DEL MAR-QUILLOTA 557.557
+SERVICIO DE SALUD DE ACONCAGUA 227.271
+SERVICIO DE SALUD DEL LIBERTADOR
+GENERAL BERNARDO O'HIGGINS 598.139
+SERVICIO DE SALUD DEL MAULE 528.837
+SERVICIO DE SALUD CONCEPCION 512.671
+SERVICIO DE SALUD ARAUCO 76.457
+SERVICIO DE SALUD DE TALCAHUANO 159.432
+SERVICIO DE SALUD DE ÑUBLE 218.547
+SERVICIO DE SALUD DE BIO-BIO 225.891
+SERVICIO DE SALUD ARAUCANIA SUR 420.325
+SERVICIO DE SALUD ARAUCANIA NORTE 84.940
+SERVICIO DE SALUD DE VALDIVIA 178.523
+SERVICIO DE SALUD DE OSORNO 103.932
+SERVICIO DE SALUD DE
+LLANQUIHUE-CHILOE-PALENA 312.181
+SERVICIO DE SALUD DE AYSEN DEL GENERAL
+CARLOS IBAÑEZ DEL CAMPO 106.495
+SERVICIO DE SALUD DE MAGALLANES 142.232
+UNIVERSIDAD DE CHILE 26.519
+UNIVERSIDAD DE SANTIAGO DE CHILE 7.342
+UNIVERSIDAD TECNOLOGICA METROPOLITANA 3.259
+UNIVERSIDAD DE TARAPACA 5.939
+UNIVERSIDAD ARTURO PRAT 5.597
+UNIVERSIDAD DE ANTOFAGASTA 2.780
+UNIVERSIDAD DE LA SERENA 8.129
+UNIVERSIDAD DE VALPARAISO 6.397
+UNIVERSIDAD DE ATACAMA 2.628
+UNIVERSIDAD DE BIO-BIO 6.703
+UNIVERSIDAD DE LA FRONTERA 12.107
+UNIVERSIDAD DE LOS LAGOS 6.857
+UNIVERSIDAD DE MAGALLANES 2.935
+UNIVERSIDAD DE TALCA 1.938
+UNIVERSIDAD METROPOLITANA DE
+CIENCIAS DE LA EDUCACION 5.188
+UNIVERSIDAD PLAYA ANCHA DE
+CIENCIAS DE LA EDUCACION 8.901
+ASOCIACION CHILENA DE SEGURIDAD 220.463
+MUTUAL DE SEGURIDAD DE LA CAMARA
+CHILENA DE LA CONSTRUCCION 189.296
+INSTITUTO DE SEGURIDAD DEL TRABAJO 55.327
+A.F.P. CUPRUM S.A. 74.460
+A.F.P. HABITAT S.A. 413.440
+A.F.P. MAGISTER S.A. 38.011
+A.F.P. PLANVITAL S.A. 315.386
+A.F.P. PROVIDA S.A. 1.370.489
+A.F.P. SANTA MARIA S.A. 318.388
+A.F.P. SUMMA - BANSANDER S.A. 218.027
+COMPAÑIA DE SEGUROS DE VIDA
+LA CONSTRUCCION S.A. 341.787
+COMPAÑIA DE SEGUROS DE VIDA
+CONSORCIO NACIONAL DE SEGUROS S.A. 286.851
+LE MANS DESARROLLO COMPAÑIA
+DE SEGUROS DE VIDA S.A. 51.254
+CIGNA COMPAÑIA DE SEGUROS
+DE VIDA (CHILE) S.A. 77.568
+CHILENA CONSOLIDADA SEGUROS DE VIDA S.A. 236.091
+COMPAÑIA DE SEGUROS DE VIDA EUROAMERICA S.A. 81.185
+SEGUROS VIDA SECURITY PREVISION S.A. 27.482
+LA INTERAMERICANA COMPAÑIA
+DE SEGUROS DE VIDA S.A. 15.086
+RENTA NACIONAL COMPAÑIA
+DE SEGUROS DE VIDA S.A. 178.002
+I.S.E.-LAS AMERICAS COMPAÑIA
+DE SEGUROS DE VIDA S.A. 119.143
+ING SEGUROS DE VIDA S.A. 519.121
+METLIFE CHILE SEGUROS DE VIDA S.A. 550.539
+COMPAÑIA DE SEGUROS DE VIDA CORP S.A. 193.910
+AXA SEGUROS DE VIDA S.A. 18.678
+CN LIFE COMPAÑIA DE SEGUROS DE VIDA S.A. 126.723
+COMPAÑIA DE SEGUROS DE VIDA CRUZ DEL SUR S.A. 99.786
+INTERAMERICANA RENTAS SEGUROS DE VIDA S.A. 130.161
+PRINCIPAL COMPAÑIA DE SEGUROS
+DE VIDA CHILE S.A. 443.433
+BICE VIDA COMPAÑIA DE SEGUROS S.A. 162.070
+OHIO NATIONAL SEGUROS DE VIDA S.A. 109.682
+COMPAÑIA DE SEGUROS DE VIDA VITALIS S.A. 68.684
+ABN AMRO (CHILE) SEGUROS DE VIDA S.A. 10
+AGF ALLIANZ CHILE COMPAÑIA
+DE SEGUROS DE VIDA S.A. 10
+BANCHILE SEGUROS DE VIDA S.A. 10
+BBVA SEGUROS DE VIDA S.A. 10
+COMPAÑIA DE SEGUROS DE VIDA CARDIF S.A. 10
+COMPAÑIA DE SEGUROS DE VIDA HUELEN S.A. 10
+ALTAVIDA COMPAÑIA DE SEGUROS DE VIDA S.A. 10
+MAPFRE COMPAÑIA DE SEGUROS
+DE VIDA DE CHILE S.A. 10
+ING SALUD S.A. 11.203.637
+"ISAPRE BANMEDICA S.A." 10.947.685
+COOPERATIVA DE SERVICIOS DE PROTECCION
+MEDICA PARTICULAR LTDA. PROMEPART 2.935.960
+ISAPRE SAN LORENZO LTDA. 6.080
+ISAPRE CONSALUD S.A. 6.565.255
+ISAPRE CHUQUICAMATA LTDA. 89.300
+CIGNA SALUD ISAPRE S.A. 3.616.752
+ISAPRE BIO BLANCO LTDA. 13.755
+ISAPRE COLMENA GOLDEN CROSS S.A. 9.502.696
+FUNDACION DE SALUD EL TENIENTE 479.434
+ISAPRE NORMEDICA S.A. 393.194
+ING SALUD ISAPRE S.A. 2.254.142
+ISAPRE "FERROSALUD S.A." 32.907
+FUNDACION ASISTENCIAL Y DE SALUD
+TRABAJADORES DEL BANCO DEL ESTADO DE CHILE 279.482
+ISAPRE "VIDA TRES" S.A. 4.117.862
+COMPAÑIA DE TELECOMUNICACIONES
+DE CHILE-ISAPRE S.A. 328.113
+ISAPRE LINKSALUD S.A. 51.621
+ISAPRE MAS VIDA S.A. 4.589.042
+ISAPRE CRUZ DEL NORTE LTDA. 6.533
+ISAPRE VIDA PLENA S.A. 388.301
+ISAPRE SFERA S.A. 31.002
+ISAPRE LA ARAUCANA S.A. 430.398
+ISAPRE ALEMANA SALUD S.A. 1.610
+PROVISION MAYOR GASTO EN BENEFICIOS 0
+TOTAL 195.409.784
