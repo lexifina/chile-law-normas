@@ -1,0 +1,1 @@
+Anótese, comuníquese al señor intendente regional, publíquese en el Diario Oficial de la República. Transcríbase a las unidades municipales a quienes corresponda y archívese.- Jaime Villouta Cardemil, Alcalde.- Gino Carpanetti Lanyon, Secretario Municipal.
