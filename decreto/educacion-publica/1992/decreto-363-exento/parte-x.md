@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación N° 363, de 28 de octubre de 1992, se ha autorizado al Colegio Alemán de La Serena para aplicar, a contar del año escolar 1993, el plan de estudio aprobado por decreto supremo exento de Educación N° 281, de 1981, para los Colegios Alemanes de Chile.
