@@ -1,0 +1,2 @@
+1.- Prorrógase a contar del 23 y hasta el 25 de noviembre de 1998, la subrogancia establecida mediante decreto Nº1.216, de 18 de noviembre de 1998, de don Jorge Arrate Mac-Niven, Ministro Secretario General de Gobierno, como Ministro de Justicia.
+2.- Déjase establecido que la persona designada en el Nº1 precedente, asumirá sus funciones en la fecha señalada, sin esperar la total tramitación de este decreto, teniendo presente para ello razones de buen servicio.
