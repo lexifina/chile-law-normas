@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, infórmese al Sr. Intendente Regional, transcríbase a todas las dependencias municipales y archívese.- Luis Gatica Polanco, Alcalde.- María Inés Villarroel Pacheco, Secretaria Municipal (S).
