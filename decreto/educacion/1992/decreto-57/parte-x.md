@@ -1,0 +1,1 @@
+Artículo único: Nómbrase a don Luis Alvarado Constenla, Ministro de Bienes Nacionales, como Ministro de Educación, en el carácter de subrogante , entre los días 10 y 12 de febrero de 1992, ambas fechas inclusive.
