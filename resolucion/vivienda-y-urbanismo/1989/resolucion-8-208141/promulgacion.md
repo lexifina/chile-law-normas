@@ -1,0 +1,1 @@
+Tómese razón, anótese y publíquese. Luis Gillmore Astorga, Secretario Regional Ministerial Vivienda y Urbanismo IV Región Coquimbo.- Norma Millas Riedemann, SEREMI MINVU IV Región.- Cecilia Videla Salinas, Secretario Municipal.
