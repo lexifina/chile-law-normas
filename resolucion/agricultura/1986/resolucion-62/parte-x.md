@@ -1,0 +1,1 @@
+Desígnase como Ministro de Fe para actuar en las localidades de la VIII Región en que haya Notarios ni Oficiales del Registro Civil, al funcionario del Instituto de Desarrollo Agropecuario don Víctor Soto Vega, Contador, grado 17° EUR., Rolín No. 811350-6 con residencia en la VIII Región.
