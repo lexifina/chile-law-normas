@@ -1,0 +1,1 @@
+Rectifícase la resolución exenta No. 9 de 1º de marzo de 1989, publicada en el Diario Oficial el 13 de Abril de 1989, en la categoría vía Colectora Distribuidora corresponde calle Peña entre Guaiquillo y San Martín.
