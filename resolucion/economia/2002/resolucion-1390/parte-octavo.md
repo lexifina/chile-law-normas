@@ -1,0 +1,2 @@
+Octavo.- Las entidades auditoras seleccionadas por la Comisión Licitadora serán presentadas al Director Nacional de Pesca, quien designará y acreditará por resolución del Servicio Nacional de Pesca.
+En caso de producirse las adjudicaciones, el Programa de Certificación de los Desembarques Industriales conforme a esta licitación comenzará a funcionar a partir de las 00:00 horas del día 1 de mayo de 2003.
