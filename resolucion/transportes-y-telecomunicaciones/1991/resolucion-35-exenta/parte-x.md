@@ -1,1 +1,0 @@
-Determínase, para los efectos del D.S. N° 72/91, del Ministerio de Transportes y Telecomunicaciones en las ciudades de la VII Región, que las variantes de los trazados troncales de los servicios urbanos de locomoción colectiva, deben coincidir con éstos en un porcentaje no inferior a un 30%.
