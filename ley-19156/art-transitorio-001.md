@@ -1,0 +1,1 @@
+Artículo 1°.- La instalación de los tribunales a que se refiere la presente ley, como asimismo, la presentación de las ternas correspondientes a su personal, se efectuarán una vez que la Corporación Administrativa del Poder Judicial ponga a disposición de las respectivas Cortes de Apelaciones, los locales destinados al funcionamiento de estos tribunales.
