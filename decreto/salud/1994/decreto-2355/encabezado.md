@@ -1,0 +1,3 @@
+PONE TERMINO A NOMBRAMIENTO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD REGION METROPOLITANA
+Núm. 2.355.- Santiago, 31 de Agosto de 1994.- Visto: los antecedentes adjuntos, las Resoluciones N°s 271 y 585 de 1990 del Ministerio de Salud, lo dispuesto en los Artículos 4° inciso 8°, 14° y 75° letra a) de la Ley N° 18.834, 61° de la Ley N° 19.175, 14° del Decreto Ley 2763 de 1979, 27° del Decreto Supremo N° 395 de 1979, aprobatorio del Reglamento Orgánico del Ministerio de Salud y teniendo presente las facultades que me confiere el Art. 32° N° 12 de la Constitución Política de la República de Chile;
+D e c r e t o:
