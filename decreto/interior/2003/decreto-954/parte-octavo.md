@@ -1,0 +1,1 @@
+Artículo octavo: El Ministro coordinador cumplirá las labores encomendadas sin perjuicio de las atribuciones legales de los respectivos Ministerios, Subsecretarías, instituciones policiales o servicios públicos.
