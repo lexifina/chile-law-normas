@@ -1,0 +1,1 @@
+Artículo 2º.- El mayor gasto fiscal que represente la aplicación de esta ley se financiará con los recursos que se contemplen en el presupuesto de la Contraloría General de la República y, en lo que no alcanzare, con cargo a aquellos que se consulten en la Partida Presupuestaria Tesoro Público del año correspondiente.".
