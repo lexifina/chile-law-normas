@@ -1,0 +1,1 @@
+Modifícase la resolución exenta No. 616, de este Ministerio, de 09 de Febrero de 1990, publicada en el Diario Oficial de 13 de Febrero de 1990, en el sentido de reemplazar en su número 5° resolutivo la expresión 23 de Marzo de 1990", por "06 de Abril de 1990".
