@@ -1,0 +1,1 @@
+Pónese término a la designación de don Miguel Buzeta Wachtendorff, Rut No. 5.057.325-5, como representante del Sr. Ministro de Educación en el Servicio de Bienestar del Magisterio Nacional, a contar desde esta fecha. El funcionario dejará de tener, desde igual fecha, la calidad de Vicepresidente Ejecutivo del Servicio de Bienestar del Magisterio Nacional.
