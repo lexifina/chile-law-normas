@@ -1,0 +1,1 @@
+Por orden del señor Presidente de la República.- Tómese razón, anótese y comuníquese.- Manuel Gamboa Valenzuela, Intendente Región del Maule.
