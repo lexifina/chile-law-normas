@@ -1,0 +1,1 @@
+Establécese una sobretasa arancelaria de 5% sobre el valor aduanero en la importación de fósforos de seguridad, que se clasifican en la posición arancelaria 36.06.00.00, por el plazo de un año a contar de la publicación del presente decreto en el Diario Oficial.
