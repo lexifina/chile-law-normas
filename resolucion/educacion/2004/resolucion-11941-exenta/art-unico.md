@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Caballero a don Andrónico Luksic Craig y a don Rodrigo Jordán Fuchs, por sus destacadas cualidades y valores personales, entre los que resaltan su espíritu deportivo y de superación, esfuerzo y tenacidad, atributos que constituyen un ejemplo para nuestros jóvenes.
