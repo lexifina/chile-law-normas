@@ -1,0 +1,4 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 1.078 exento.- Santiago, 17 de diciembre de 2002.- Visto: Estos antecedentes; los oficios Nº 17.349-300, de fecha 22.8.01; Nº 17570-300, de fecha 15.11.01; Nº 3000-0022-2002, de fecha 16.1.02 y Nº 3000-188-2002, de fecha 11.4.02, todos del Instituto Nacional de Normalización; el oficio Nº 5153, de fecha 4.9.02, de la Superintendencia de Electricidad y Combustibles; los memorándum del Departamento de Comercio Exterior Nº 20, 21, 119 y 126, de fecha 25.1.02, 30.4.02 y 07.5.02, respectivamente; lo dispuesto en el D.F.L. Nº 1, de 1982, del Ministerio de Minería y en el Nº 16 del artículo 4º, del D.F.L.
+Nº 88, de 1959, del Ministerio de Hacienda; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia y la resolución Nº 520, de 1996, de la Contraloría General de la República,
+D e c r e t o:
