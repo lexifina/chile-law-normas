@@ -1,1 +1,1 @@
-Anótese, comuníquese y publíquese.- Director Regional.
+Anótese, comuníquese y publíquese.- Director Nacional.
