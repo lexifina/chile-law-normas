@@ -1,0 +1,1 @@
+Artículo 9°- Autorízase al Presidente de la República para dictar, con númeror de ley, el texto refundido, coordinado y actualizado del D.F.L. N° 313, de 1960, y sus modificaciones, incluidas las que se introducen en esta ley.".
