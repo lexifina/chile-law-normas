@@ -1,0 +1,3 @@
+Artículo primero: Declárase Duelo Nacional en todo el territorio de la República durante tres días, a contar de la fecha de este decreto hasta el jueves 13 de septiembre del año en curso, ambas fechas inclusive, con motivo del ataque terrorista que ha afectado a Estados Unidos de Norteamérica, el día 11 de septiembre de 2001.
+Durante estos días se izará el Pabellón Nacional a media asta en la sede de Gobierno y en las oficinas y reparticiones públicas y en las Unidades de las Fuerzas Armadas y de Carabineros y se suspenden los actos y ceremonias de Gobierno que revistan el carácter de festejo.
+Se faculta además a las personas particulares para izar en igual forma el Pabellón Nacional en todos los edificios, residencias o establecimientos de carácter privado.
