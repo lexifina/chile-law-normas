@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Asociación Nacional de Consejeros de los Gobiernos Regionales de Chile'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos que dan testimonio las escrituras públicas de fechas 14 de diciembre de 1998 y 24 de agosto de 1999, otorgadas ante el Notario Público de Santiago, don René Benavente Cash.
