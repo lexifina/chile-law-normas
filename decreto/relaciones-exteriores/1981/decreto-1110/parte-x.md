@@ -1,0 +1,1 @@
+POR TANTO, en virtud de lo dispuesto en los artículos 32, N° 17, y 50 de la Constitución Política del Estado, dispongo y mando que se cumplan y lleven a efecto estas enmiendas en todas sus partes como Ley de la República y que se publique copia autorizada de su texto, que en copia íntegra y exacta se acompaña, en el Diario Oficial.
