@@ -1,0 +1,1 @@
+Art. 17.- La Inscripción será pedida al Secretario Regional Ministerial por medio de una solicitud a la cual se acompañará el Formulario de Inscripción con todos los datos, antecedentes y certificados en él requeridos.

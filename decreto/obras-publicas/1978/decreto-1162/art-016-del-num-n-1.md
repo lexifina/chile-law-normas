@@ -1,0 +1,1 @@
+Art. 16.- Los valores del Presupuesto Oficial indicados en los artículos 6 y 12 y los valores monetarios señalados en el Cuadro de Experiencia Mínima Acumulada serán reajustados en la misma forma y oportunidad que establece el Art. 5.10. del Reglamento para Contratos de Obras Públicas.

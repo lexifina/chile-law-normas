@@ -1,0 +1,1 @@
+Art. 5.- El Registro de Obras Menores se renovará anualmente en el mes de Junio, para lo cual los contratistas deberán, con anterioridad al día 30 de dicho mes, presentar la información correspondiente a las letras h), j), k) y l) del artículo 4, y aquellos otros antecedentes que estime la Secretaría Regional Ministerial.
