@@ -1,0 +1,1 @@
+Artículo 4º.- Serán excluidos de la calificación, el Director General de Obras Públicas, los Directores, el Fiscal, sus respectivos subrogantes legales inmediatos y los demás funcionarios que integren la Junta Calificadora.
