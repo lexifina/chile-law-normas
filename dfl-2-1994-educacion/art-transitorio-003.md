@@ -1,0 +1,1 @@
+Artículo 3°: En el término de ciento veinte días, contados desde la fecha de vigencia del presente Estatuto, deberán quedar constituidos el Consejo Superior y todas las autoridades unipersonales de gobierno universitario que en él se establecen.
