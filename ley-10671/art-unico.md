@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todo los efectos legales, en la hoja de servicios de don Víctor Garrido Arellano, tres años, dos meses y once días de servicios prestados como Inspector a mérito en el Liceo de Concepción.
