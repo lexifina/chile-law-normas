@@ -1,0 +1,2 @@
+Anótese y transcríbase a la Contraloría Municipal, a todas las reparticiones municipales. Intendencia Regional Metropolitana, Ministro del Interior, Secretario Municipal, para que se ordenen las publicaciones legales correspondientes y pase a la Dirección de Rentas y Finanzas para su conocimiento y fines consiguientes.
+Firmado: Carlos Bombal Otaegui, Alcalde de Santiago.- Luis Manríquez Reyes, Secretario Municipal.
