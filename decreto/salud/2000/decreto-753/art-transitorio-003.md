@@ -1,0 +1,1 @@
+Artículo 3. La distribución de los recursos contemplados en la ley de presupuestos del año 2001, para dar cumplimiento a lo dispuesto en el inciso 8º del artículo 24 de la ley, se efectuará mediante resolución del Ministerio de Salud visada por la Dirección de Presupuestos. Los convenios se sujetarán al mismo procedimiento establecido en el artículo anterior.
