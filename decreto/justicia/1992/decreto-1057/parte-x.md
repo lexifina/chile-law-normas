@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo No. 217, de 10 de febrero de 1992, que concedió personalidad jurídica a la entidad denominada "Club de Tiro Los Aguilas de Concepción", en el sentido que el nombre correcto de dicha corporación es "Club de Tiro Las Aguilas de La Concepción" y no como en dicho decreto se señala.
