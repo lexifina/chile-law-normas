@@ -1,0 +1,1 @@
+En cada año, la Hora Oficial se adelantará en 60 minutos, a contar desde las 24 horas del segundo Sábado del mes de Octubre, por un período comprendido entre tal fecha y las 24 horas del segundo Sábado del mes de Marzo inmediatamente siguiente.
