@@ -1,0 +1,1 @@
+Anótese, publíquese y transcríbase la presente Ordenanza a todos los Departamentos Municipales respectivos, cúmplase y, hecho, archívese.- María González Paublo, Alcalde.- Amelia del C. Viveros Fritz, Secretaría Municipal.
