@@ -1,0 +1,2 @@
+Modifícase la resolución exenta Nº 2.198, de 2000, modificada por resoluciones exentas Nº 978 y Nº 2.352, de 2001, todas de este Ministerio, en el sentido de agregar a su disposición transitoria el siguiente inciso:
+"No obstante lo dispuesto en el número 1º resolutivo, los interesados en participar en Programas Extraordinarios regulados por el DS Nº 235 (V. y U.), de 1985, en sus artículos 1º al 16, que se efectúen durante el año 2002, deberán acreditar haber enterado un ahorro mínimo equivalente a 20 unidades de fomento.".
