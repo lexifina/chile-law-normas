@@ -1,0 +1,3 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 1° y 3° de los estatutos de las Juntas de Vecinos que indica:
+- "Villa Mapocho", Unidad Vecinal No. 27, Comuna de Cerro Navia (ex-Unidad Vecinal No. 58, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 554 de 01 de Junio de 1984, Diario Oficial 31.923 de 1984, Expediente 5064/84, Región Metropolitana.
+- "Villa Alianza" Unidad Vecinal No. 29, Comuna de Cerro Navia (ex-Unidad Vecinal 66, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 883 de 31 de Agosto de 1984, Diario Oficial 31.996 de 1984, Expediente 5378/84, Región Metropolitana.
