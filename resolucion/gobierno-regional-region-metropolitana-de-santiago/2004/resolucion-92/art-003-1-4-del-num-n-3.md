@@ -1,0 +1,3 @@
+ARTICULO 3.1.4 Ocupación del suelo.
+La ocupación máxima del suelo en cada predio particular está precisada por el coeficiente de ocupación del suelo determinado por el número que multiplicado por la superficie total del predio, descontadas de esta última las áreas declaradas de utilidad pública, fija el máximo de metros cuadrados posibles de construir en el nivel de primer piso. Para la aplicación de este coeficiente, la superficie edificada se determina del modo que lo establece el artículo 5.1.10 y 5.1.11 de la Ordenanza General de Urbanismo y Construcciones.
+En las zonas afectadas por ensanche vial para cumplir las disposiciones establecidas en esta norma sobre red vial estructurante, la superficie edificable debe excluir el área afectada por el ensanche.

@@ -1,0 +1,2 @@
+ARTICULO 3.1.5 Rasantes y Distanciamientos.
+En materia de rasantes y distanciamientos se aplicará lo establecido en el artículo 2.6.3 de la Ordenanza General de Urbanismo y Construcciones, salvo las disposiciones que expresamente se establezcan en la presente Ordenanza y que se refieran a determinadas zonas normadas por el presente Plan. En materia de rasantes se establece una norma general de 70º. En los predios ubicados junto al límite entre dos zonas, se aplicará la rasante y distanciamiento más restrictivo.

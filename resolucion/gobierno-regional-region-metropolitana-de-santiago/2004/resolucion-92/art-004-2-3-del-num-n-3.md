@@ -1,0 +1,1 @@
+ARTICULO 4.2.3 En las áreas verdes identificadas como Bienes Nacionales de uso público no se permite ningún tipo de edificación, a excepción de lo indicado en el artículo 3.1.11 de la presente Ordenanza Local.
