@@ -1,0 +1,3 @@
+MODIFICA DECRETO (M) Nº 537 DE 1993, QUE FIJO AREAS APROPIADAS PARA EL EJERCICIO DE LA ACUICULTURA EN LA VIII REGION DEL BIO-BIO Y IX REGION DE LA ARAUCANIA
+Núm. 84.- Santiago, 14 de mayo de 1997.- Visto: lo dispuesto en el artículo 67 de la Ley Nº 18.892 de 1989, Ley General de Pesca y Acuicultura y sus modificaciones; el D.S. (M) Nº 537, de 22 de julio de 1993, la Resolución Nº 1.989, de 29 de noviembre de 1996, del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Pesca, lo solicitado por la Subsecretaría de Pesca mediante oficio (D.AC.) Ord. Nº 159, de 19 de febrero de 1997, y el D.S. Nº 654 de 1994, del Ministerio del Interior.
+D e c r e t o:
