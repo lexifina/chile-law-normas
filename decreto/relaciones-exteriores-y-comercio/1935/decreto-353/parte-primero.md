@@ -1,0 +1,4 @@
+Artículo primero
+Las Altas Partes contratantes se obligan a someter al procedimiento de conciliación todas las diferencias que llegaran a producirse entre ellas y que no hubiesen podido ser resueltas por la vía diplomática dentro de un plazo razonable.
+Sin embargo, la obligación precitada no se aplicará ni a las cuestionas que el derecho internacional deja a la competencia exclusiva de una parte, ni a las diferencias para cuya solución se haya prescrito o se prescriba un procedimiento especial por otras Convenciones que unan a las partes contratantes, ni a las diferencias que conciernan al estatuto territorial de las Altas Partes contratantes.
+En caso de que el informe elaborado por la Comisión de Conciliación instituída por el artículo 3 del presente Tratado no fuese aceptado por las dos partes, seguirá siendo aplicable, si hay lugar a ello, el artículo 15 del Pacto de la Sociedad de las Naciones.
