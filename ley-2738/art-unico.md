@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados a la instruccion pública por don Miguel Luis Amunátegui Reyes, concédesele, por gracia, una asignacion de tres mil quinientos pesos anuales, que gozará sin perjuicio de la pension que le corresponde por su jubilacion.
