@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese.- Gabriel Jíménez Moraga, Intendente Región del Maule, Presidente Comisión.- Humberto Urzúa Gamboa, Contralor Regional Miembro Comisión.- Hernán García Zavala, Ministro I. Corte Apelaciones de Talca, Miembro Comisión.
