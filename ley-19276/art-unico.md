@@ -1,0 +1,1 @@
+"Artículo único.- Reemplázase en el párrafo cuarto, de la letra d), del inciso tercero, del artículo 110 del decreto con fuerza de ley N°1, de la Subsecretaría de Guerra, de 1968, el guarismo "42" por "44"."
