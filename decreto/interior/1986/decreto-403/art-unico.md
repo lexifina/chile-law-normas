@@ -1,0 +1,1 @@
+Artículo único: El Parque denominado "Parque Bustamante", delimitado por las calles Ramón Garnicer y General Bustamante, ubicado en la comuna de Providencia, Región Metropolitana de Santiago, pasará a denominarse "Parque Manuel Rodríguez Erdoiza".
