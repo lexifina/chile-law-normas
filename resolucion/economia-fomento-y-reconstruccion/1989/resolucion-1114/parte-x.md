@@ -1,6 +1,0 @@
-Por Resolución No.1.114 de 23 de Agosto de 1989 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Jorge de Jesús Aránguiz Toro, R.U.T. No.9.062.956-5, domiciliado en calle Presidente Kennedy s/n, Queilén, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso Alga del género Gracilaria, en Caleta Pilar, Ensenada Quechu, Comuna de Queilén, Provincia de Chiloé, X Región, en un área de 30.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No.1.549 y la Carta del Instituto Hidrográfico de la Armada No.716:
-Vértice A Latitud 42º 53' 14,30" S Longitud 73º 33' 08,00" W
-Vértice B Latitud 42º 53' 14,30" S Longitud 73º 32' 54,60" W
-Vértice C Latitud 42º 53' 17,50" S Longitud 73º 32' 54,60" W
-Vértice D Latitud 42º 53' 17,50" S Longitud 73º 33' 08,00" W
-El Alga será adquirida de centros de cultivo autorizados o praderas naturales conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
