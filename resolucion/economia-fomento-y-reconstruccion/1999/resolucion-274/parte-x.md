@@ -1,0 +1,8 @@
+Por resolución Nº 274, de 3 de febrero de 1999, de esta Subsecretaría, autorízase a PESQUERA FRIOSUR S.A., para ampliar las actividades pesqueras extractivas con la nave ''Friosur VI'', matrícula 2812, en la forma y condiciones que a continuación se indican.
+La interesada podrá realizar actividades pesqueras con la nave ''Friosur VI'' en las áreas que a continuación se indican, donde podrá extraer con arrastre, los siguientes recursos hidrobiológicos:
+a) Litoral comprendido entre la VIII Región y el paralelo 41°28,6' L.S., por fuera del área de reserva artesanal:
+Alfonsino, Besugo, Calamar, Chancharro, Cojinoba del Sur, Congrio colorado, Congrio dorado, Congrio negro, Gamba, Jibia, Lenguado de ojos chicos, Lenguado de ojos grandes, Marrajo o tiburón, Merluza de cola, Pejerrata, Tollo de cachos, Merluza del sur.
+b) Litoral comprendido entre los paralelos 41°28,6' L.S. y el 47° L.S., al Oeste de las 60 millas marinas, medidas desde las líneas de base recta: Chancharro, Cojinoba del sur, Cojinoba moteada, Congrio colorado, Congrio negro, Fume, Merluza de cola, Merluza de tres aletas, Pejegallo, Pejerrata, Raya, Tollo de cachos, Merluza común.
+c) Litoral comprendido entre los paralelos 47° L.S. al 57° L.S., al Oeste de las 80 millas marinas, medidas desde las líneas de base recta: Chancharro, Cojinoba del sur, Cojinoba moteada, Congrio negro, Congrio colorado, Fume, Merluza de cola, Merluza de tres aletas, Pejegallo, Pejerrata, Raya, Tollo de cachos.
+d) Litoral comprendido entre los paralelos 41°28,6' L.S. y 57° L.S., por fuera de las líneas de base recta: Alfonsino.
+Deniégase la autorización solicitada respecto de los recursos y áreas no mencionados en la presente resolución, en virtud de los informes y normas legales señaladas en visto.
