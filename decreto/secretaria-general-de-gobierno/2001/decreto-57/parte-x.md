@@ -1,0 +1,1 @@
+Nómbrase a contar del 12 de octubre de 2001, a la Doctora Carmen Gloria Bezanilla Collell, ex atleta y campeona sudamericana, como integrante de la Comisión Nacional de Control de Dopaje del Instituto Nacional de Deportes de Chile.
