@@ -1,0 +1,1 @@
+1.- Desígnase como miembro alterno del Comité Técnico Calificador de Semillas y Plantas Frutales, en reemplazo de don Gregorio Rosenberg Melnick al Ingeniero Agrónomo señor Jorge Castro Salas, en representación del sector privado.
