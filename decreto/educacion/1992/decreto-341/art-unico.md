@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el inmueble donde funciona el Museo Nacional Benjamín Vicuña Mackenna, ubicado en Avda. Vicuña Mackenna No. 94 de la ciudad de Santiago, Región Metropolitana.
