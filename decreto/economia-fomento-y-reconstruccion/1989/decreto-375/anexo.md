@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica Cursa con alcance el decreto N° 375 de 1989, del Ministerio de Economía, Fomento y Reconstrucción N° 32.128.- Santiago, 30 de Noviembre de 1989.
+La Contraloría General ha tomado razón del documento de la suma que aprueba el balance de la Empresa Marítima del Estado al 15 de junio de 1989, determina su patrimonio y traspasa al Fisco y a la Corporación de Fomento de la Producción la diferencia patrimonial que indica, pero cumple con hacer presente en relación con lo dispuesto en su artículo 4°, que entiende que la derogación del DFL. N° 327, de 1960 y la disolución de la citada empresa estatal tendrán efecto desde la fecha de publicació del acto administrativo que se examina, en conformidad con lo previsto en el artículo 8° de la Ley 18.773.
+Con el alcance que precede se ha dado curso al acto administrativo del rubro.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Economía, Fomento y Reconstrucción Presente
