@@ -1,0 +1,2 @@
+1º.- Concédese personalidad jurídica a la corporación denominada "JUVENTUD PARA CRISTO", con domicilio en Valparaíso.
+2º.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas veinticuatro de Febrero de mil novecientos sesenta y nueve, y diez de Diciembre de mil novecientos setenta, otorgadas ante el Notario de Valparaíso don Carlos Calderón Cousiño.
