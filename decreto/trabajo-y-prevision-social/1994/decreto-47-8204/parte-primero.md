@@ -1,0 +1,1 @@
+Primero: Nómbrase a contar del día 11 de Marzo de 1994, a doña María Ester Feres Nazarala (RUT 4.832.615-3), para que se desempeñe en el cargo de Directora del Trabajo, Grado 1°, Jefe Superior del Servicio, en calidad de titular.
