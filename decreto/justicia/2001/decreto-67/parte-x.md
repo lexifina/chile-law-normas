@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo y Recreativo de Gendarmería de Chile, VII Región del Maule", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº3.099, con fecha 2 de noviembre de 1998, y la escritura pública otorgada con fecha 30 de julio de 1999, ante los Notarios Públicos de Talca, doña María Soledad Herrera Castillo, suplente de don Eduardo Ramírez Letelier, y don Héctor Manuel Ferrada Escobar, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
