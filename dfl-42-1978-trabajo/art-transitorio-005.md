@@ -1,1 +1,0 @@
-Artículo 5°.- Las actuales Cajas de Compensación continuarán aplicando las normas vigentes sobre el crédito social y beneficios sociales hasta que se dicten los reglamentos de los regímenes de prestaciones de crédito social y de prestaciones adicionales que las sustituirán.
