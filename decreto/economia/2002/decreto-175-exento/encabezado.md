@@ -1,0 +1,7 @@
+ELIMINA Y MODIFICA DEL DECRETO Nº310 EXENTO, DE 2000, LO QUE INDICA, ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO A EMPRESA DE SERVICIOS SANITARIOS DE AYSEN S.A.
+Núm. 175 exento.- Santiago, 1 de febrero de 2002.- Vistos: Artículos Nos 1º, 2º, 3º y 6º del DL Nº799 de 1974 y sus modificaciones; decreto Nº19 de la Secretaría General de la Presidencia; circular Nº35.593 de 1995; decreto Nº310 de 2000; resolución Nº520 de 1996, 117 de 2001, ambas de la Contraloría General de la República; oficio Segpres (D. Ejec.) Nº225 de 1994; oficio Nº52 de 2000, del SEP y antecedentes que se acompañan.
+Considerando:
+1º.- Que, la Empresa de Servicios Sanitarios de Aysén S.A. -EMSSA S.A.- ha solicitado eliminar del decreto exento Nº310 de 2000, el vehículo Camioneta Placa Unica LL.3405-3, por haber sido dado de baja.
+2º.- Que, además solicita modificar la asignación para uso privativo del Gerente General, el vehículo Camioneta Placa Unica PG.3988-2, que será asignado para uso del Departamento de Explotación de la Gerencia Técnica, sin restricción de horarios.
+3º.- Que, por otra parte, solicita la asignación para uso privativo, de un vehículo recientemente adquirido, destinado al Gerente General de dicha Empresa, autorizándolo a circular en días sábado, domingo y festivos, exento del uso del disco fiscal distintivo a que se refiere el artículo 3º del DL Nº799 de 1974, sin restricción de horarios y para ser estacionado en el domicilio particular de la autoridad antes mencionada.
+D e c r e t o:
