@@ -1,0 +1,1 @@
+Artículo 30º: Los funcionarios Municipales y Carabineros de Chile velarán por el fiel cumplimiento de esta Ordenanza y en caso de contravención los infractores serán denunciados y sancionados con multas por el Juzgado de Policía Local.
