@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Rodrigo Peña Bravo, de Ayuda a la Educación Diferenciada", que podrá usar la sigla "COREDIF", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 18 de enero, 26 de septiembre y 6 de noviembre de 1990, otorgadas ante el Notario Público de Valdivia, doña Carmen Podlech Michaud.
