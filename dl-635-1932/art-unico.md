@@ -1,0 +1,1 @@
+Artículo único. Déjase sin efecto el decreto-ley N.o 366 bis, de 3 de Agosto ppdo., del Ministerio de Marina, por el cual se concedía una nueva pensión de retiro al capitán de corbeta contador en retiro, señor Guillermo M. Bañados H.
