@@ -1,0 +1,2 @@
+Artículo Octavo: De las citaciones. Las citaciones, serán despachadas por el secretario municipal, con una anticipación al día de la reunión de, a lo menos, 48 horas, personalmente o por cédula, en el domicilio que, según corresponda, cada concejal, representante o invitado haya registrado en la municipalidad o que le sea conocido, indicando en forma precisa el día, hora y lugar de la reunión y las materias por las cuales se convoca.
+El secretario municipal llevará un registro de las audiencias.

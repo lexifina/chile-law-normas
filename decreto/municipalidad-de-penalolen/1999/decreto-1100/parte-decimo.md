@@ -1,0 +1,2 @@
+Artículo Décimo: De las actas. El secretario municipal levantará un acta que contendrá las conclusiones aprobadas en cada asamblea y que será firmada por el alcalde y el secretario municipal.
+Podrán también firmar el acta los concejales y los representantes participantes, según corresponda. Un ejemplar de cada acta de la asamblea, con sus hojas foliadas, se pegará en estricto orden de fecha, en un libro especial que pasará a considerarse Libro de Actas de Asambleas Públicas, el cual se mantendrá bajo la custodia del secretario municipal.

@@ -1,0 +1,2 @@
+Artículo Décimo Segundo: El secretario municipal será el encargado de informar a las unidades municipales, autoridades, personas naturales y jurídicas, sean de derecho público o privado, etc.; en caso que, los acuerdos, declaraciones o conclusiones, en los temas debatidos en una audiencia pública, sean de su competencia, de su interés o les afecten de cualquier manera.
+Aquellos temas que sean de competencia del Concejo, deberán ser puestos en tabla para la sesión más próxima que corresponda.
