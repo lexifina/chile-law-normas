@@ -1,0 +1,2 @@
+1º.- Nómbrase a contar de la fecha del presente decreto, como Jefe Subrogante de la División Constitución Propiedad Raíz, para el caso de ausencia o impedimento de la Jefatura de dicha División, a don César Talavera Gran, Directivo, Grado 6º E.U.R., de la Planta de Directivos, del Ministerio de Bienes Nacionales, con residencia en Santiago.
+2º.- Se deja constancia que, por razones de buen servicio, el presente decreto regirá a contar de la fecha de nombramiento de subrogación.
