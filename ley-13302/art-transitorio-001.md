@@ -1,0 +1,1 @@
+Artículo 1.o transitorio. Déjanse sin efecto los recargos establecidos en la ley N.o 10,309, en lo que se refiere a las multas contempladas en los Códigos Orgánicos de Tribunales y de Procedimiento Civil.
