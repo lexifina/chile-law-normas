@@ -1,0 +1,2 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos: 1° y 3°, de los Estatutos de la Junta de Vecinos "Villa Resbalón", Unidad Vecinal No. 23 (ex - 43), de la Comuna de Cerro Navia (ex - Pudahuel), aprobados por Decreto Supremo de Interior No. 879 de 1982 y publicados en el Diario Oficial No. 31.343, Expediente 3.843/82, Región Metropolitana.
+Inscríbase en los registros correspondientes.
