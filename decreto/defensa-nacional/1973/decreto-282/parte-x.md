@@ -1,0 +1,1 @@
+Reemplázase en el artículo 505, letra d), del Reglamento Complementario del DFL. 1, de 1968 -Estatuto del Personal de las Fuerzas Armadas-, aprobado por D/S Nº 204, de 1969, la frase "seis semanas después del parto", por "doce semanas después del parto" y la frase "seis semanas posteriores al parto", por "doce semanas posteriores al parto".
