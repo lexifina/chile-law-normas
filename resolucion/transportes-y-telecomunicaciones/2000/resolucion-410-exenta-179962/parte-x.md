@@ -1,0 +1,2 @@
+1º Fíjase en dos (2) el número máximo de variantes para cada recorrido troncal, para los buses que prestan servicio de locomoción colectiva urbana en las ciudades o conglomerados de ciudades de Concepción - Talcahuano - San Pedro - Chiguayante - Hualqui - Penco.
+2º Los servicios urbanos de buses que a la fecha de la presente resolución cuenten con un número superior de variantes por troncal, deberán ajustarse a lo dispuesto en el numeral 1 anterior, en un plazo de 6 meses a contar de la fecha de publicación de la presente resolución.
