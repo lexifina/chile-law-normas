@@ -1,0 +1,9 @@
+RECTIFICA Y COMPLEMENTA RESOLUCION Nº 240 EXENTA, DE 1999
+(Resolución)
+Núm. 299 exenta.- Concepción, 20 de abril de 1999.- Visto:
+a.- La resolución exenta Nº 240 de fecha 26.03.99 de esta Secretaría Regional Ministerial de Vivienda y Urbanismo, que llama a postular en el Segundo Llamado año 1999 del Sistema VBP, a los interesados que indica en Programas destinados a atender situaciones de marginalidad habitacional, publicada en el periódico de circulación nacional ''La Nación'', de fecha 30 de marzo de 1999, y en el Diario Oficial con fecha 6 de abril de 1999.
+b.- Que se ha detectado la necesidad de rectificar y complementar la información contenida en la citada resolución exenta, corrigiendo algunas menciones erróneas específicas y, además, separando ofertas que aparecían refundidas en una sola, todo ello para permitir el ingreso de la información al módulo computacional del Sistema VBP.
+c.- El Fax Nº 106 de fecha 31.03.99 del Jefe del Departamento de Planes y Programas de esta Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, dirigido a la Jefe del Departamento de Operaciones Habitacionales de Serviu Región del Bío Bío.
+d.- La respuesta a dicho Fax contenida en el Memorándum Nº 00596 de fecha 14.04.99 de la Jefe del Departamento de Operaciones Habitacionales de Serviu Región del Bío Bío, dirigido a la Jefe (S) del Departamento de Planes y Programas de la Seremi de Vivienda y Urbanismo.
+e.- Lo acordado con Serviu Región del Bío Bío, lo previsto en el D.S. Nº 62 (V. y U.) de 1984; lo dispuesto por el D.S. Nº 140 (V. y U.) de 1990; lo previsto en la resolución exenta Nº 253 de fecha 06.02.97 del Sr. Ministro de Vivienda y Urbanismo, y sus modificaciones posteriores; lo previsto en el D.S. Nº 107 (V. y U.) de fecha 28.07.97 que me nombra Secretario Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, dicto la siguiente,
+R e s o l u c i ó n:
