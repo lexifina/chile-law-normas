@@ -1,0 +1,2 @@
+1º Apruébase la resolución Nº 1.759, de 12 de Marzo de 1975, del Servicio Nacional de Salud, que fija los porcentajes de asignación de estímulo por trabajo en Consultorios, que tienen derecho a percibir los profesionales funcionarios de dicha Repartición.
+2º Estos porcentajes rigen a contar del 1º de Julio de 1974, si perjuicio que su pago sólo puede efectuarse desde la fecha de publicación del presente decreto en el Diario Oficial.
