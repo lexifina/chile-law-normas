@@ -1,0 +1,3 @@
+LEY NUM.17.050 CONCEDE AMNISTIA A LAS PERSONAS CONDENADAS POR DELITOS COMETIDOS CON OCASION DE LAS ELECCIONES DE MARZO DE 1961.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
