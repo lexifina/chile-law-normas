@@ -1,0 +1,1 @@
+Corresponderá subrogar al Ministro de Agricultura, cuando el Subsecretario de dicha Cartera se encuentre ausente o impedido de cumplir tal función, al Ministro de Vivienda y Urbanismo don Edmundo Sebastián Hermosilla Hermosilla.
