@@ -1,0 +1,1 @@
+Artículo único.- Sustituye en el artículo 7° del decreto ley N° 249, de 1973, reemplazado por el artículo 26 del decreto ley N° 450, de 1974, en la parte relativa a la provincia de Llanquihue, la expresión "los Retenes de Carabineros" por las palabras "las localidades".
