@@ -1,0 +1,1 @@
+Artículo Transitorio: Durante 1995, el año lectivo tendrá una duración de 39 semanas de clases y se destinarán, además, 3 semanas para vacaciones de invierno y de Fiestas Patrias y 2 semanas para actividades de finalización del año escolar.
