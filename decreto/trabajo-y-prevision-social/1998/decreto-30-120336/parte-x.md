@@ -1,0 +1,1 @@
+Apruébase la modificación introducida a los Estatutos de la Caja de Compensación de Asignación Familiar Los Héroes, reducida a escritura pública con fecha 11 de febrero de 1998, ante el Notario Público de Santiago don Raúl I. Perry Pefaur.
