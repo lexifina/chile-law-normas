@@ -1,0 +1,1 @@
+Artículo 6º: El Ministerio de Educación, dentro del marco del Programa, podrá celebrar convenios especiales con los Centros Zonales y Unidades Ejecutoras para el otorgamiento de equipamiento computacional, mobiliario, asistencia técnica pedagógica y conexión a la Red Enlaces a las escuelas de la Isla de Pascua y archipiélago Juan Fernández.
