@@ -1,0 +1,4 @@
+APRUEBA ORDENANZA PARA TERMINALES DE LOCOMOCION COLECTIVA NO URBANA
+Núm. 29.- Quintero, 12 de Enero de 1993.- Vistos: Lo dispuesto en los Decretos Supremos N° 94 del 19 de Julio de 1984, y N° 148 del 08 de Noviembre de 1985, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, que contiene la Política Nacional de Terminales para servicios públicos de Locomoción Colectiva no Urbana; lo acordado por el Concejo Municipal; las facultades que me confiere la Ley N° 18.695, del Ministerio del Interior, Orgánica Constitucional de Municipalidades; y teniendo presente la necesidad de regular el funcionamiento de los terminales para el servicio público de locomoción colectiva.
+Decreto:
+Apruébase la siguiente Ordenanza para Terminales de Locomoción Colectiva No Urbana para la comuna de Quintero.
