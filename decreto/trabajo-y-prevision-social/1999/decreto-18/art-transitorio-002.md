@@ -1,0 +1,1 @@
+Artículo 2º Para ser elegido representantes de los afiliados del primer Consejo Administrativo que se constituya de acuerdo a este reglamento, se exigirá como único requisito haberse afiliado al Servicio de Bienestar con anterioridad a la elección.
