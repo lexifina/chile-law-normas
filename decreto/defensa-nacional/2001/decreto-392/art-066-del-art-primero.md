@@ -1,0 +1,1 @@
+Artículo 66º.- Cuando una estación tenga necesidad de emitir señales de prueba para ajustes de un transmisor o un receptor, estas señales no durarán más de 10 segundos y comprenderán el distintivo de llamada u otra señal de identificación de la estación que efectúa las pruebas pronunciadas lenta y claramente.

@@ -1,0 +1,1 @@
+Artículo 67º.- Cuando una estación de barco tenga necesidad de emitir señales de prueba o de ajuste, que puedan causar interferencias a estaciones costeras vecinas, habrá de obtener el consentimiento de dichas estaciones antes de efectuar tales emisiones.
