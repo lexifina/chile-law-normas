@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN CIUDAD DE TALCAHUANO Núm. 179 exenta.- Concepción, 28 de Abril de 1994.- Visto: El artículo 3° de la Ley N° 18.696, la Resolución N° 36, del año 1991, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, el Oficio N° 1.039, de fecha 7.12.1993, de la Prefectura de Carabineros de Talcahuano y el Oficio N° 376, de fecha 14.3.1994, del Sr. Alcalde de la I. Municipalidad de Talcahuano:
+Resuelvo:
