@@ -1,1 +1,0 @@
-Artículo 29º.- Los alumnos del curso regular podrán convalidar ramos aprobados en una universidad hasta un máximo de dos, previa evaluación del coordinador de estudios y el profesor del ramo. En estos casos podrá exigirse al alumno la realización de un trabajo monográfico sobre un tema de la asignatura.
