@@ -1,0 +1,19 @@
+Artículo 21º bis C.- Sin perjuicio de las causales de suspensión establecidas en el presente decreto, la suspensión de la operación de una Planta Revisora procederá en los siguientes casos:
+a) Cuando el certificado de revisión técnica o de verificación de emisiones contenga afirmaciones contrarias a la verdad, que se refieran a aspectos del vehículo que no incidan en elementos fundamentales de seguridad del mismo;
+b) Cuando el certificado de revisión técnica estuviere firmado por persona no autorizada;
+c) Cuando en la Planta Revisora se encuentren funcionando más líneas de revisión que las autorizadas, o líneas de revisión correspondientes a un tipo (A o B) distinto de aquél para el cual fue concesionada;
+d) Cuando se hayan infringido las normas laborales, previsionales, de seguridad o de higiene y seguridad de los trabajadores de la Planta;
+e) Cuando la Planta mantenga certificados firmados en blanco;
+f) Cuando se hayan cursado tres censuras por escrito por una misma falta en un año calendario;
+g) Cuando falte o no esté en condiciones de uso normal algún elemento técnico de revisión incluido en la nómina del artículo 5º o especificado en las Bases de Licitación correspondiente;
+h) Cuando falte el personal calificado que permita la operación eficiente y adecuada de la Planta;
+i) Cuando no se realice la mantención adecuada y periódica de los equipos de la Planta, de acuerdo a la naturaleza de los mismos;
+j) Cuando no se hubiere repuesto o renovado alguna garantía de fiel cumplimiento del contrato de concesión;
+k) Cuando no se dé cumplimiento a las políticas de atención de usuarios propuesta y establecida en el contrato de concesión respectivo;
+l) Si la Planta no entrega la información requerida a través del sistema de transferencia electrónica de datos a que se refieren las Bases de Licitación respectivas, en la forma y periodicidad requerida, según dicha obligación resulte aplicable.
+La suspensión de la operación de una Planta Revisora implicará la paralización temporal de todas sus actividades y dará lugar al cobro de las garantías, en los términos que se señalan a continuación:
+A. Si la infracción corresponde a alguna de las señaladas en las letras a) a f) precedentes, ambas inclusive, la suspensión tendrá una duración de cuarenta días corridos y dará lugar al cobro de la segunda y tercera boletas de garantía, o parcialidad de póliza, según sea el caso.
+B. Si la infracción corresponde a alguna de las señaladas en las letras g) a j) precedentes, ambas inclusive, la suspensión será de veinte días corridos, procediéndose al cobro de la segunda boleta de garantía o parcialidad de póliza, según corresponda.
+C. Si la infracción corresponde a alguna de las señaladas en las letras k) y l) precedentes, la suspensión será de 10 días corridos, debiendo procederse al cobro de la tercera boleta de garantía o parcialidad de póliza, según corresponda.
+Sin perjuicio de lo anterior, el Secretario Regional respectivo, el personal que éste designe o los fiscalizadores del Ministerio de Transportes y Telecomunicaciones, podrán decretar la suspensión de una o más líneas de revisión de una Planta Revisora cuando se constate alguna de las faltas señaladas en las letras g) y h) precedentes, que afecten sólo a dichas líneas de revisión. Esta suspensión será indefinida y durará hasta que se acredite ante el Secretario Regional respectivo la completa subsanación de la falta que ameritó la aplicación de esta sanción.
+La sanción de suspensión de una Planta por períodos de 20 o 40 días será aplicable siempre y cuando en la zona donde ésta se ubique exista en funcionamiento más de una Planta Revisora de la misma clase. Por consiguiente, en las zonas en que se encuentre funcionando una sola de estas Plantas, los días de suspensión podrán fraccionarse y aplicarse diferidamente, en períodos de diez días, durante un máximo de 120, sin perjuicio del cobro de la garantía o parcialidad de la póliza que corresponda.
