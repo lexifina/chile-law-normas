@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante, por 6 días, del 26 y hasta el 31 de enero de 1998, para que reemplace al Ministro de Relaciones Exteriores don José Miguel Insulza Salinas a doña María Soledad Alvear Valenzuela, Ministro de Justicia.
