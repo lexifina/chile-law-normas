@@ -1,0 +1,2 @@
+1.- Fíjase para el año 1999, la tarifa por servicio de aseo domiciliario de retiro de basuras, en la suma de $13.630.- (trece mil seiscientos treinta pesos) por vivienda o unidad habitacional, local, oficina, quiosco, sitio eriazo y quellos usuarios que no paguen dicha tarifa a través de su patente comercial, industrial o profesional.
+2.- La tarifa señalada en el punto anterior se cobrará en cuatro cuotas parcializadas en el año calendario.
