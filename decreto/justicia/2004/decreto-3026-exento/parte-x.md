@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Indep", que podrá usar también el nombre "O.N.G. Indep", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 3502-2004, con fecha 10 de mayo de 2004, y la escritura pública de fecha 21 de julio de 2004, otorgados ante el Notario Público de Valparaíso, don Marco Andrés Díaz León.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
