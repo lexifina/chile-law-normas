@@ -1,0 +1,1 @@
+2.- Anótese, tómese razón y publíquese en el Diario Oficial y en el Boletín Oficial de la Armada.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- Jorge Middleton Barahona, Capit n de Fragata, Subsecretario de Marina subrogante.
