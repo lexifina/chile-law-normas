@@ -1,0 +1,3 @@
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA OTORGAR UN ANTICIPO DE E° 100 AL PERSONAL DE LA ADMINISTRACION PUBLICA QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
