@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Capítulo Chileno del Consejo Mundial de Educación", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 03 de octubre de 1988 y 05 de octubre de 1989, otorgadas ante los Notarios Públicos de Santiago, doña María Gloria Acharán Toledo y don Orlando Godoy Reyes, respectivamente.
