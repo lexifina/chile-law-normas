@@ -1,0 +1,3 @@
+Decláranse Santuarios de la Naturaleza los siguientes predios de la comuna de Las Condes, provincia de Santiago:
+Predio "Los Nogales", con una superficie aproximada de 11.025 hectáreas, de propiedad del Sr. Enrique Amunátegui Jonson y otros, e inscrito a fs. 7,992, N.o 10.515, del Registro de Propiedades del Conservador de Bienes Raíces de Santiago, del año 1972, y
+Predio "San Enrique", con una superficie aproximada de 10.000 hectáreas, de propiedad del Sr. Enrique Amunátegui Jonson, e inscrito a fs. 9.375, número 16.785, del Registro de Propiedades del Conservador de Bienes Raíces de Santiago, del año 1954.
