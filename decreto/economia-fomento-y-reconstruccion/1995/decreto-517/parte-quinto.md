@@ -1,0 +1,1 @@
+Artículo quinto: La Superintendencia de Electricidad y Combustibles deberá archivar una copia del plano de delimitación de la zona de concesión, de la memoria explicativa del proyecto y de los demás antecedentes técnicos.
