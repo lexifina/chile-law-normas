@@ -1,0 +1,1 @@
+"Artículo único. Reconócese, por gracia y para todos los efectos legales a doña María Sibila Guajardo Muñoz, 23 días de servicios que le faltan para acogerse a los beneficios del artículo 63 de la ley 10,343."
