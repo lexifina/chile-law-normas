@@ -1,1 +1,0 @@
-Modifícase el D.S. Nº 1.292 (V. y U.), de 1977, y apruébase el texto refundido y actualizado de las Bases Administrativas Generales Reglamentarias de Licitación Pública para la Adquisición de Viviendas Terminadas con Proyectos Precalificados que se acompaña, el cual se entenderá formar parte integrante del presente decreto.
