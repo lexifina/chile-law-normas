@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial y en el Períodico local El Labrador, comuníquese y archívese.- Alvaro Gutiérrez Rodríguez, Alcalde Municipalidad de Melipilla.- Hernán Gutiérrez Castillo, Secretario Municipal subrogante.
