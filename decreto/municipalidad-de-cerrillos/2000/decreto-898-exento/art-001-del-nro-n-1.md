@@ -1,0 +1,3 @@
+Artículo 1º.- Toda patente de alcoholes para los giros contemplados Ley Nº17.105, se otorgará por Decreto, previo cumplimiento de las exigencias establecidas en dicho cuerpo legal, en el D.L. Nº3063 de 1979, sobre Rentas Municipales; y en la presente Ordenanza.
+Las patentes limitadas sólo se otorgarán cuando exista el cupo correspondiente.
+La correspondiente patente de Alcoholes se girará por el valor determinado en el artículo 140 de la Ley de Alcoholes, sin perjuicio de los derechos municipales, cuando proceda, la que se regirá por el valor que resulte de aplicar el artículo 24 del Decreto Ley Nº3.063.
