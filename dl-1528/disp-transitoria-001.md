@@ -1,0 +1,1 @@
+Artículo primero transitorio.- La construcción de los edificios destinados al funcionamiento de las dependencias de la Fundación Chile y los permisos, autorizaciones y planos correspondientes, estarán exentos de los derechos establecidos en la Ley sobre Rentas Municipales.
