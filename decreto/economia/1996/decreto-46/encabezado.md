@@ -1,0 +1,3 @@
+OTORGA A GAS DE CHILE S.A. CONCESION DEFINITIVA PARA DISTRIBUCION DE GAS NATURAL
+Núm. 46.- Santiago, 23 de enero de 1996.- Vistos: Lo dispuesto en el Decreto con Fuerza de Ley N°323, de 1931, del Ministerio de Interior; en el Decreto Supremo N°263, de 1995, del Ministerio de Economía, Fomento y Reconstrucción, mediante el cual se aprobó el reglamento sobre Concesiones Provisionales y Definitivas para la Distribución y el Transporte de Gas Natural; en la resolución N°55, de 1992, de la Contraloría General de la República; los oficios N°s. 166 y 167, ambos de 1996, del señor Superintendente de Electricidad y Combustibles; y el decreto N°254, de 1995, del Ministerio de Economía, Fomento y Reconstrucción.
+D e c r e t o:
