@@ -1,0 +1,1 @@
+Artículo único: Modifícase los artículos 1 y 2 del Decreto Exento N° 50, de 1996, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la suspensión de la veda del recurso Langostino colorado Pleuroncodes monodon, se extenderá para las Regiones V, VI y VII, hasta el 15 de octubre de 1996.
