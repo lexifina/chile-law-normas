@@ -1,0 +1,3 @@
+ORDENANZA QUE FIJA HORARIO PARA FUNCIONAMIENTO DE ESTABLECIMIENTOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS
+Núm. 817/99.- Nacimiento, 28 de abril de 1999.- Vistos: La ley Nº 17.105 de Alcoholes, Bebidas Alcohólicas y Vinagres. El decreto ley Nº 3.063 de Rentas Municipales y sus modificaciones. El acuerdo de Concejo Municipal tomado en Sesión Extraordinaria de fecha 14 de abril de 1999. La aprobación del Concejo Municipal de la presente Ordenanza que consta en Acta de fecha 27 de abril de 1999 y las facultades que me confiere el Art. Nº 58 letra ñ) de la ley Nº 19.602, publicada en el Diario Oficial, de fecha 25 de marzo de 1999, que modifica la ley Nº 18.695 "Orgánica Constitucional de Municipalidades" en materia de gestión municipal.
+D e c r e t o:
