@@ -1,8 +1,0 @@
-ELIMINA, DEJA SIN EFECTO, ASIGNA Y AUTORIZA CIRCULACION DE VEHICULOS DEL CENTRO DE INFORMACION DE RECURSOS NATURALES, CIREN-CORFO
-Núm. 315.- Santiago, 26 de Julio de 1991.- Visto: Artículos 1° y 3° del Decreto Ley 799 de 1974 modificado por el DFL No. 12-2.345 de 1979, del Ministerio del Interior; Circular No. 9.277 de 1975 y Resoluciones N°s. 600 de 1977 y 1.050 de 1980, todas de la Contraloría General de la República; Decretos de Economía N°s. 209 de 1988 y 255 de 1989, lo solicitado por el Centro de Información de Recursos Naturales, CIREN - CORFO en su Oficio Ord. No. 04979 de 1991, y antecedentes que se acompañan.
-Considerando:
-Que, mediante Decretos de Economía N°s. 209 de 1988 y 255 de 1989, se autorizaron la circulación de vehículos del Centro de Información de Recursos Naturales, CIREN-CORFO, en días sábados en la tarde, domingos y festivos, con el correspondiente disco distintivo excluyéndose de esta obligación a los vehículos asignados al Director Ejecutivo, al Gerente del Centro y a los que efectúan trabajos de revisión y supervisión de terreno en las distintas regiones del país.
-Que, de los vehículos autorizados, en el citado Decreto, 3 de ellos fueron dados de baja, reemplazándolos por 1 furgón y 2 camionetas, adquiridos por CIREN, filial de CORFO, este año.
-Que, es necesario dejar sin efecto el vehículo asignado al Gerente, mediante el Art. 3° del Decreto 209 de 1988 y asignarlo al Secretario Técnico.
-Que, se hace necesario modificar el Decreto de Economía No. 255 de 1989, eliminando de la lista de vehículos, aquellos que han sido dados de baja y autorizar la circulación de los que han sido adquiridos por el Centro de Información de Recursos Naturales, CIREN - CORFO,
-Decreto:
