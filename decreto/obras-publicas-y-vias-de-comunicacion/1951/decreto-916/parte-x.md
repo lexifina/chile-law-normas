@@ -1,0 +1,1 @@
+Apruébase el Plano Oficial de Urbanización y Ordenanza Local de la comuna de San Miguel, a que se refiere el acuerdo municipal mencionado y el informe de la Dirección General de Obras Públicas número 1.803.
