@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto que irrogue esta ley durante el primer año de su aplicación se financiará con cargo a los recursos asignados al Poder Judicial en el presupuesto de dicho año, y, en lo que no alcanzare, con cargo a la Partida presupuestaria Tesoro Público del mismo año.".
