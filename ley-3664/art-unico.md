@@ -1,0 +1,2 @@
+Artículo único.- Autorízase al Presidente de la República para invertir hasta la suma de cien mil pesos ($ 100,000) en cubrir los gastos que demande el envío al Brasil de una Mision Especial Estraordinaria que retribuya las visitas del Ministro del Brasil, Excmo.
+señor Lauro Müller i del Embajador que concurrió a nuestra capital a las ceremonias de transmision del mando el 23 de Diciembre de 1915.
