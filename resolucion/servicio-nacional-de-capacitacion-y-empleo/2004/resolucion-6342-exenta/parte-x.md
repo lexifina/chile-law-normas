@@ -1,0 +1,3 @@
+1.- Créase en el Servicio Nacional de Capacitación y Empleo el Registro de las Entidades Receptoras de Fondos Públicos, en el que deberán registrarse las entidades que sean susceptibles de recibir recursos públicos contemplados anualmente en la Ley de Presupuestos, como también las entidades receptoras de transferencia de fondos públicos.
+2.- Déjase expresamente establecido que la inscripción en el registro creado en el número anterior, sólo habilita a la persona jurídica inscrita para operar al amparo de la ley Nº19.862 en este Servicio Nacional, no resultando suficiente para operar con otros organismos de la administración pública.
+3.- Publíquese la presente resolución exenta en el Diario Oficial, de conformidad al artículo 48 de la ley Nº 19.880.
