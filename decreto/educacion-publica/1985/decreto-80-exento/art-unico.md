@@ -1,0 +1,1 @@
+Artículo único.- Créase el Microcentro de Diagnóstico Nº 19 en la ciudad de Linares, provincia de Linares, VII Región del Maule, el que funcionará en el local de la Escuela F Nº 483 de dicha ciudad, provincia y Región.
