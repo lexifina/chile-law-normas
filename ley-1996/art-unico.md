@@ -1,0 +1,1 @@
+Artículo único. Autorízase al Presidente de la República para que invierta hasta la suma de diecisiete mil pesos en la ejecucion de los trabajos destinados a evitar desperfectos ocasionados por la humedad en el material de guerra i en los edificios de los Arsenales.
