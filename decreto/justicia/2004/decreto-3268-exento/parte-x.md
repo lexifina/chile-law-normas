@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo del Deporte y la Cultura Visión Emprendedora", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de mayo y el 30 de agosto de 2004, ambas otorgadas en la Notaría Pública de Santiago, de don Gabriel Ogalde Rodríguez.
