@@ -1,0 +1,1 @@
+Apruébase el acuerdo del Directorio del Banco, Central de Chile, por el que se fijan los siguientes cortes para los billetes que emite: $ 5, $ 10, $ 20, $ 50, $ 100, $ 500, $ 1.000, $ 5.000 y $ 10,000.
