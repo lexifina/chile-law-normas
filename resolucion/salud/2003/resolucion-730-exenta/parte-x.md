@@ -1,0 +1,4 @@
+1º.- Agrégase en el Nº5 de la resolución Nº393 de 2002, del Ministerio de Salud, publicada en el Diario Oficial del 1º de marzo de 2002, que Fija Directrices Nutricionales sobre uso de Vitaminas y Minerales en Alimentos, el siguiente párrafo:
+"Esta limitación no será aplicable a los Alimentos para Deportistas regulados en el título XXIX del decreto supremo Nº977 de 1996, del Ministerio de Salud, que aprobó el Reglamento Sanitario de los Alimentos."
+2º.- Agrégase en el Nº4 de la resolución Nº394 de 2002, del Ministerio de Salud, publicada en el Diario Oficial del 1º de marzo de 2002, que Fija Directrices Nutricionales sobre Suplementos Alimentarios y sus contenidos en Vitaminas y Minerales, el siguiente párrafo:
+"Los Alimentos para Deportistas cuyos contenidos de vitaminas y minerales queden comprendido en las dosis de referencia contenidas en el Nº2 de esta resolución, podrán presentarse como bebidas analcohólicas carbonatadas."
