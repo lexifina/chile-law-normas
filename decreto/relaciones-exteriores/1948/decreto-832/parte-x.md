@@ -1,0 +1,3 @@
+Por cuanto la República de Chile adhirió, con fecha quince de Octubre de mil novecientos cuarenta y cinco, a la Convención sobre Enmiendas a la Constitución de la Organización Internacional del Trabaja
+Y por cuanto la mencionada Convención ha sido ratificada por mí, previa aprobación del Congreso Nacional, y la ratificación ha sido depositada en la Secretaría de la Organización Internacional del Trabajo en Montreal, el día diecinueve de Octubre de mil novecientos cuarenta y ocho.
+Por tanto, y en uso de la facultad que me confiere la parte 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes cómo ley de la República, publicándose copia autorizada de su texto en el "Diario Oficial".
