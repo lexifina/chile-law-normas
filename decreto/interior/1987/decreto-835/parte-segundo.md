@@ -1,0 +1,2 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1°; 3°; 45°; 46° y 50° de los estatutos de la Junta de Vecinos "Parque San Eugenio" (ex "Unidad Territorial"), Unidad Vecinal 36 (ex-24), Comuna de Ñuñoa, aprobado por Decreto Supremo de Interior 215 de 9 Febrero 1971, Diario Oficial 27.885 de 1971, expediente 2.839, Región Metropolitana.
+Inscríbase en los registros correspondientes.
