@@ -1,0 +1,3 @@
+1º.- Desígnase a D. Manuel Adrián Inostroza Palma, RUN Nº9.231.042-6, Superintendente de Instituciones de Salud Previsional, Grado 1º Escala de Instituciones Fiscalizadoras, en calidad de titular, a contar del 12 de marzo de 2003.
+2º.- El desempeño de estas funciones está afecto a rendición de fianza y, por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3º.- Impútese el gasto que irroga el presente nombramiento a los Item respectivos del Sub Título 21, Gastos en Personal, del Presupuesto de la Superintendencia de Instituciones de Salud Previsional.
