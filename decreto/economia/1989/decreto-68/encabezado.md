@@ -1,0 +1,3 @@
+MODIFICA DECRETO No. 92, DE 1983, Y NOMINA TECNICA QUE INDICA
+Núm. 68.- Santiago, 28 de Febrero de 1989.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles: lo establecido en el artículo 32°, No. 8 de la Constitución Política de la República: lo dispuesto en el Decreto Supremo de Economía No. 92, de 1983, modificado por los Decretos Supremos de Economía N°s. 239, de 1983 y 258, de 1984, en el articulo 10° del D.F.L. No. 1, de 1982, del Ministerio de Minería y en el número 33 del artículo 3° de la Ley No. 18.410: y lo previsto en la Resolución No. 1.050 de la Contraloría General de la República,
+Decreto:
