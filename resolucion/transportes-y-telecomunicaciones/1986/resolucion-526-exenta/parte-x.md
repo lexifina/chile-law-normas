@@ -1,0 +1,1 @@
+Por Resolución Exenta N° 526.- de fecha 30 de Mayo de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la y Región se autoriza a Luis Torres Torres para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.-
