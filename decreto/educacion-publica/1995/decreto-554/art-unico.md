@@ -1,0 +1,2 @@
+Artículo único: Establécese que el año lectivo a que se refiere el artículo 3° del Decreto Supremo Exento de Educación N° 225, de 1987, a partir del año escolar 1996, tendrá una duración mínima de 40 semanas de clases.
+Las Secretarías Regionales Ministeriales de Educación deberán elaborar los Calendarios Escolares Regionales considerando las características y necesidades de su Región, comunicándolo a la Subsecretaría de Educación.
