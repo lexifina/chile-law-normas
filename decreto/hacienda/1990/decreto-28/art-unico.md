@@ -1,0 +1,1 @@
+Artículo único: Sustituyese el No. I del artículo 2° del Decreto de Hacienda No. 1 184, de 1989, por el siguiente: I Monto: Hasta Yenes Japoneses 218.000.000.- (doscientos diechiocho millones de Yenes Japoneses) o su equivalente en otras monedas extranjeras.
