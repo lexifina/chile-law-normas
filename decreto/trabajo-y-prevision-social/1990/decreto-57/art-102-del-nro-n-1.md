@@ -1,0 +1,5 @@
+Artículo 102.- Aquellos afiliados que se pensionen por vejez anticipada y que tengan derecho a complemento de Bono de Reconocimiento, una vez que este se encuentre emitido podrán ceder sus derechos sobre dicho documento en la misma forma que respecto del Bono de Reconocimiento.
+En este caso el precio mínimo del complemento, estará dado por lo siguiente, según sea el caso:
+a. Si el complemento Bono de Reconocimiento forma parte de la prima de una renta vitalicia, su precio mínimo estará dado por el afiliado no pudiendo ser menor al valor que el afiliado obtendría si endosara el documento a la Compañía de Seguros con la cual contrató la renta vitalicia.
+b. Si el afiliado ha cumplido los requisitos para pensionarse anticipadamente, el complemento Bono de Reconocimiento tendrá el precio mínimo que el afiliado determine.
+c. Si el afiliado optó por la modalidad de retiro programado sin liquidar su Bono de Reconocimiento, el precio mínimo del complemento estará dado por el afiliado no pudiendo ser éste menor al monto que necesita para que su saldo efectivo le permita financiar las pensiones hasta la fecha en que el Bono sea liquidable.

@@ -1,0 +1,1 @@
+Artículo 21.- La designación de médicos observadores a que se refiere el inciso tercero del artículo 11 de la Ley, deberá ser comunicada por la compañía de seguros respectiva a la Superintendencia, en la forma y plazos que ésta determine.

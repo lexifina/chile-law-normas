@@ -1,0 +1,3 @@
+Artículo 11.- Los trabajadores independientes deberán enterar las cotizaciones correspondientes a las rentas imponibles que mensualmente declaren, dentro de los 10 primeros días del mes siguiente al cual correspondan dichas rentas.
+Las cotizaciones que no fueren enteradas dentro de ese plazo por los trabajadores independientes, podrán efectuarse hasta el último día del mes calendario siguiente a aquél en que se devengaron dichas rentas.
+Queda prohibido a las Administradoras recibir las cotizaciones de los afiliados independientes que no fueren enteradas dentro de los plazos señalados en el inciso anterior.

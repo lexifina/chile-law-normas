@@ -1,0 +1,1 @@
+Artículo 65.- La Administradora deberá tener contabilidad separada de las operaciones sociales y de las del patrimonio del Fondo que administren, en conformidad a las instrucciones que al respecto dicte la Superintendencia.

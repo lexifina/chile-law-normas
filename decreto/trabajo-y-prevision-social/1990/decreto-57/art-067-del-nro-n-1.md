@@ -1,0 +1,4 @@
+Artículo 67.- La Administradora deberá determinar diariamente el valor de la cuota del Fondo de Pensiones que administre, informarlo y publicitarlo en la forma que determine la Superintendencia.
+Dicho valor será el resultado de dividir el valor total del activo del Fondo por el número neto de cuotas emitidas, todas referidas al cierre de ese día. Para estos efectos, al valor total del activo del Fondo debe deducirse el pasivo exigible, de acuerdo a las instrucciones que imparta la Superintendencia.
+Se entiende por "número neto de cuotas emitidas" la suma de las cuotas que se encuentren en ese día abonadas a las cuentas que componen el patrimonio del Fondo de Pensiones.
+Se entenderá por "Activo del Fondo", la suma de los saldos de sus cuentas corrientes bancarias, del saldo de las cuentas "valores por depositar" y del valor de la cartera de instrumentos financieros del Fondo, determinado sobre la base del valor económico o el de mercado de esas inversiones.
