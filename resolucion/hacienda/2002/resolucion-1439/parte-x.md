@@ -1,0 +1,2 @@
+1.- Desígnase a contar del 18 de marzo de 2002 al abogado don Eduardo Horacio Solís Grau, RUT 7.710.035-0, profesional grado 11° EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías con jurisdicción en todas las comunas de la Región Metropolitana.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados dependientes de la Tesorería Regional Metropolitana.
