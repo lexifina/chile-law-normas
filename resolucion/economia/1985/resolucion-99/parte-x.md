@@ -1,0 +1,2 @@
+1°.- Autorízase la existencia legal de la Cooperativa de Viviendas y Servicios Habitacionales Malloquito Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2° Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva reducida a escritura pública ante doña Linda Scarlett Bosch Jiménez, Notario Público de Peñaflor, bajo el N° 150, con fecha 0l de Julio de 1985.
