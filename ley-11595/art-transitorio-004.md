@@ -1,1 +1,1 @@
-"Artículo 4°.- El derecho a disfrutar del 25% de aumento a que se refiere la letra F del artículo 1° de la presente ley, se otorgará también a favor del Oficial de la Rama Auxiliar a que se refiere el Decreto Supremo (Aviación) N° 267, de 7 de mayo de 1948.
+Artículo 4° El derecho a disfrutar del 25% de aumento a que se refiere la letra F) del artículo 1° de la presente ley, se otorgará también a favor del Oficial de la Rama Auxiliar a que se refiere el decreto supremo (Aviación) 267, de 7 de mayo de 1948.

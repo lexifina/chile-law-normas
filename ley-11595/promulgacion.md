@@ -1,3 +1,2 @@
-Y, por cuanto, he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como ley de la República.
-Santiago, 1° de septiembre de 1954.
-Fdo.- C. Ibáñez C.- Tobías Barros O.- A. Parra U.- Jorge Prat E.
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como ley de la República.
+Santiago, primero de septiembre de mil novecientos cincuenta y cuatro.- CARLOS IBAñEZ DEL CAMPO.- Tobías Barros.- Abdón Parra.- Jorge Prat.

@@ -1,1 +1,1 @@
-"Artículo 6°.- Los Tenientes de Transportes, Tenientes 2°s, de Mar y Tenientes 2°s Auxiliares y grados equivalentes de las Fuerzas de la Defensa Nacional, en retiro, serán encasillados en el grado 1° del Estatuto Administrativo.
+Artículo 6° Los Tenientes de Transportes, Tenientes 2os, de Mar y Tenientes 2os Auxiliares y grados equivalentes de las Fuerzas de la Defensa Nacional, en retiro, serán encasillados en el grado 1° del Estatuto Administrativo.
