@@ -1,0 +1,2 @@
+1.- Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada Serprode, representada por don Luis Ramón Aliaga Castro para impartir cursos conducentes a la obtención de licencias profesionales Clase A1, A2, A3, A4 y A5 en sede de calle 5 Sur Nº 2115, comuna de Talca, Región del Maule.
+2.- Derógase la resolución exenta Nº 71 del 10.03.2000; la resolución exenta Nº 219 del 15.08.2000, ambas de la Seremi de Transportes y Telecomunicaciones Región del Maule.
