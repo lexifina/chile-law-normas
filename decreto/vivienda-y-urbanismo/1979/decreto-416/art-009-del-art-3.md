@@ -1,0 +1,1 @@
+Artículo 9º.- Las disposiciones sobre infraestructura sanitaria serán las que se establecen en la Ordenanza General de Construcciones y Urbanización, y las normas específicas de los servicios correspondientes.
