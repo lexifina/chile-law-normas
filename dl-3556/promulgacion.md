@@ -1,0 +1,1 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en la Recopilación oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE.- JOSÉ T. MERINO CASTRO.- CÉSAR MENDOZA DURÁN.- FERNANDO MATTHEI AUBEL.- Carlos Quiñones, Ministro de Minería.
