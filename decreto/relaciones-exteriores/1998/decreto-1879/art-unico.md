@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase la Convención Interamericana Contra la Corrupción, adoptada el 29 de marzo de 1996; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
