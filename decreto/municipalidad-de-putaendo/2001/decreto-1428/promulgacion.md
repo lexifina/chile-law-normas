@@ -1,0 +1,1 @@
+II. Anótese, comuníquese, y transcríbase a los Deptos. Municipales correspondientes, publíquese en el Diario Oficial de la República de acuerdo a la normativa vigente y archívese.- Roberto Martínez Jarufe, Alcalde.- Eduardo A. Muñoz Miranda, Secretario Municipal.
