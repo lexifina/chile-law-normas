@@ -6,53 +6,60 @@ Que, cuando se utilicen envases, éstos sean nuevos.
 3. Establécense las siguientes condiciones para la importación de los granos y de las procedencias que se señalan:
 Grano Origen Requisitos
 Algodón (Pepitas) Argentina, Libres de Anthonomus
-(Gossypium spp) Bolivia, grandis
+grandis
+(Gossypium spp) Bolivia,
 Paraguay (Col. Curculionidae).
 Alpiste Cualquier
-(Phalaris origen Sin declaraciones
-canariensis) adicionales
+origen Sin declaraciones
+adicionales
+(Phalaris canariensis)
 Anís Cualquier
-(Pimpinella origen Sin declaraciones
-anisum) adicionales
+origen Sin declaraciones
+adicionales
+(Pimpinella anisum)
 Arroz (paddy) Argentina, Sin declaraciones
-Oryza sativa Uruguay adicionales
+adicionales
+Oryza sativa Uruguay
 Arveja Argentina, Sin declaraciones
-(Pisum Canadá adicionales
-sativum)
+adicionales
+(Pisum sativum) Canadá
 Países con Fumigación contra
-Trogoderma Trogoderma granarium
-granarium y contra insectos
-de la Familia
-Bruchidae con los
-productos, dosis
+Trogoderma granarium
+Trogoderma y contra insectos de la
+Familia Bruchidae
+granarium con los productos, dosis
 y tiempo de exposición
 establecidos en el punto
 6 de esta resolución.
 Países
 libres de Fumigación contra
-Trogoderma insectos de la Familia
-granarium Bruchidae con producto,
+insectos de la Familia
+Trogoderma Bruchidae con producto,
 dosis y tiempo
-de exposición
+granarium de exposición
 establecidos en el punto
 6 de esta resolución.
 Avena Argentina, Sin declaraciones
-(Avena Canadá adicionales
-sativa)
+adicionales
+(Avena sativa) Canadá
 Cacao Cualquier
-(Theobroma origen Sin declaraciones
-cacao) adicionales
+origen Sin declaraciones
+adicionales
+(Theobroma cacao)
 Café sin tostar Cualquier
-(Coffea origen Sin declaraciones
-arabica) adicionales
-Libre de todo
-resto de pulpa.
+origen Sin declaraciones
+adicionales
+(Coffea arabica) Libre de todo resto de
+pulpa.
 Cardamomo Cualquier
-(Elettaria origen Sin declaraciones
-cardamomum) adicionales
+origen Sin declaraciones
+adicionales
+(Elettaria
+cardamomum)
 Cebada Argentina, Sin declaraciones
-(Hordeum Canadá, adicionales
-vulgare) Uruguay
+adicionales
+(Hordeum vulgare) Canadá,
+Uruguay
 Francia,
 Australia Los granos deben provenir
 de áreas dondeno haya
@@ -64,72 +71,74 @@ Cochlicella acuta,
 debiendo la partida venir
 libres de los mismos.
 Comino Cualquier origen Sin declaraciones
-(Cuminum adicionales
-cyminum)
+adicionales
+(Cuminum cyminum)
 Frejol Argentina, Canadá Sin declaraciones
-(Phaseolus adicionales
-vulgaris)
-Frejol Países con Fumigación contra
-Mungo Trogoderma Trogoderma granarium
-(Vigna granarium y contra insectos de
-radiata) la Familia Bruchidae
-con los productos,
-dosis y tiempo
-de exposición
-establecidos en el punto
-6 de esta resolución.
-Garbanzo Países libres Fumigados contra insectos
-(Cicerde T.granarium de la Familia
-arietinum) Bruchidae con producto,
-dosis y tiempo
-de exposición
-establecidos en el punto
-6 de esta
-resolución.
-Haba
-(Vicia faba)
-Lenteja
-(Lens culinaris)
-Linaza Cualquier origen Sin declaraciones
-(Linum adicionales
-usitati-
-ssimum)
-Maíz Argentina, Canadá Sin declaraciones
-(Zea adicionales
-mays)
-Brasil, Estados Fumigación contra
-Unidos, México Prostephanus trun-
-catus con producto,
-dosis y tiempo de
-exposición
-establecidos en punto
-6 de esta resolución.
-Maní Argentina Sin declaraciones
-(Arachis adicionales
-hypogaea)
+adicionales
+(Phaseolus vulgaris)
 Países con Fumigación contra
-Trogoderma Trogoderma grana-
-granarium rium y contra
-insectos de
+Trogoderma grana-
+Frejol
+Mungo Trogoderma rium y contra insectos de
 la Familia
-Bruchidae con los
-productos, dosis y
-tiempo de exposición
-establecidos en el
-punto 6 de esta
-resolución.
-Países libres de Fumigación contra
-Trogoderma insectos de la Familia
+(Vigna
+radiata) granarium Bruchidae con los
+productos, dosis y tiempo
+de exposición
+establecidos en el punto
+6 de esta resolución.
+Garbanzo
+(Cicer
+arietinum) Países libres de T. Fumigados contra insectos
+de la Familia
 granarium Bruchidae con producto,
 dosis y tiempo
 de exposición
 establecidos en el punto
+6 Haba de esta
+resolución.
+(Vicia faba)
+Lenteja
+(Lens culinaris)
+Linaza Cualquier origen Sin declaraciones
+adicionales
+(Linum
+usitatissimum)
+Maíz Argentina, Canadá Sin declaraciones
+adicionales
+(Zea mays)
+Brasil, Estados Fumigación contra
+Prostephanus trun-
+Unidos, México catus con producto, dosis
+y tiempo de exposición
+establecidos en punto 6
+de esta resolución.
+Maní Argentina Sin declaraciones
+adicionales
+(Arachis
+hypogaea)
+Países con Fumigación contra
+Trogoderma Trogoderma grana-
+rium y contra insectos de
+la Familia
+granarium Bruchidae con los
+productos, dosis y tiem-
+po de exposición
+establecidos en el punto
+6 de esta resolución.
+Países libres de Fumigación contra
+insectos de la Familia
+Trogoderma Bruchidae con producto,
+dosis y tiempo
+granarium de exposición
+establecidos en el punto
 6 de esta resolución.
 Maravilla Argentina, Canadá, Sin declaraciones
-(Helianthus Estados Unidos. adicionales
-annuus)
+adicionales
+(Helianthus annuus) Estados Unidos.
 Mijo Cualquier origen Sin declaraciones
-(Pennisetum adicionales
+adicionales
+(Pennisetum
 glaucum =
 P.
 americanum = P.
@@ -140,73 +149,69 @@ americanum,
 Setaria
 italica)
 Mostaza Cualquier origen Sin declaraciones
-(Sinapis adicionales
-alba,
-Brassica
-juncea,
-Brassica nigra)
+adicionales
+(Sinapis alba, Brassica
+juncea, Brassica nigra)
 Nuez
 Moscada Cualquier origen Sin declaraciones
-(Myristica adicionales
-fragans)
+adicionales
+(Myristica fragans)
 Pimienta Cualquier origen Sin declaraciones
-(Piper adicionales
-nigrum)
+adicionales
+(Piper nigrum)
 Quinoa Bolivia, Perú Sin declaraciones
-(Chenopodium adicionales
-quinoa)
+adicionales
+(Chenopodium quinoa)
 Sésamo Cualquier origen Sin declaraciones
-(Sesamun adicionales
-indicum)
+adicionales
+(Sesamun indicum)
 Sorgo Países con Fumigación contra
-(Sorghum Trogoderma. Trogoderma grana-
-bicolor granarium rium con producto,
-= S. dosis y tiempo de
-vulgare) exposición
-establecido en
+Trogoderma grana-
+(Sorghum
+bicolor = S.Trogoderma. rium con producto, dosis
+y tiempo de
+vulgare) granarium exposición establecido en
 el punto 6 de esta
 resolución.
 Países libres de Sin declaraciones
-Trogoderma adicionales
+adicionales
+Trogoderma
 granarium
 Soya Argentina, Canadá Sin declaraciones
-(Glycine adicionales
+adicionales
+(Glycine
 max)
 Países con Fumigación contra
-Trogoderma Trogoderma grana-
-granarium rium y contra insectos
-de la Familia
-Bruchidae con los
-productos, dosis y
-tiempo de exposición
-establecidos en el
-punto 6 de esta
-resolución.
+Trogoderma grana-
+Trogoderma rium y contra insectos de
+la Familia
+granarium Bruchidae con los
+productos, dosis y tiem-
+po de exposición
+establecidos en el punto
+6 de esta resolución.
 Países libres de Fumigación contra
-Trogoderma. insectos de la Familia
-granarium Bruchidae con producto,
+insectos de la Familia
+Trogoderma. Bruchidae con producto,
 dosis y tiempo
-de exposición
+granarium de exposición
 establecidos en el punto
 6 de esta resolución.
 Trigo Argentina, Canadá, Sin declaraciones
-(Triticum Paraguay, Uruguay adicionales
+adicionales
+(Triticum
 aestivum
-y
+y Paraguay, Uruguay
 Triticum
 durum)
 y Triticale
-(Tritico-
-secale
+(Triticosecale
 spp) Estados Unidos Provenir de un área que
-ha sido prospectada
-y encontrada libre de
+ha sido prospecta-
+da y encontrada libre de
 Tilletia indica (Karnal
 Bunt).
-4. Los siguientes productos, cualquiera sea su origen, no requieren de declaraciones adicionales en el Certificado Fitosanitario: Anís estrella (Illicium verum), canela (Cinnamomum camphora), clavo de olor
-(Syzygium aromaticum), hojas prensadas de tabaco
-(Nicotiana tabacum), fibras prensada de algodón
-(Gossypium spp) y vainilla (Vanilla planifolia).
+4. Los siguientes productos, cualquiera sea su origen, no requieren de declaraciones adicionales en el Certificado Fitosanitario: Anís estrella (Illicium verum), canela (Cinnamomum camphora), clavo de olor (Syzygium aromaticum), hojas prensadas de tabaco (Nicotiana tabacum), fibras prensada de algodón (Gossypium spp) y vainilla (Vanilla planifolia).
 5. Los tratamientos requeridos deberán estar detallados en la sección correspondiente del Certificado Fitosanitario, especificando el producto químico empleado, dosis, tiempo de exposición, temperatura y fecha de tratamiento.
 6. Se aceptarán como tratamientos de fumigación las siguientes alternativas:
 6.1 Para Trogoderma granarium (Coleoptera: Dermestidae)
