@@ -1,7 +1,0 @@
-DECLARA CAMINOS PUBLICOS EN LA IX REGION, DE LA ARAUCANIA, A LAS VIAS URBANAS QUE SE INDICAN
-Núm. 267.- Santiago, 13 de Octubre de 1986.- Visto: Estos antecedentes, lo dispuesto en el DS Nº 294, (M.O.P.), de 27 de Septiembre de 1984, que fija el texto actualizado del DFL Nº 206, de 1960, y de la Ley Nº 15.840; el Decreto Ley Nº 1.305, de 1976; el DFL Nº 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el DS Nº 173, (V. y U.), de 1976; el DS Nº 100, (V. y U.), de 1983; el DS Nº 605, (V. y U.), de 1978; el DS Nº 187, (V. y U.), de 1982; el DS Nº 337, (V. y U.), de 1980; el DS Nº 3.008, (Interior), de 1952; el DS Nº 255, (V. y U.), de 1966; el DS Nº 1.506, (M.O.P.), de 1965; el DS Nº 2.644, (Interior), de 1941; el DS Nº 540, (V. y U.), de 1966; el DS Nº 4.903, (Interior), de 1941 y el Oficio de Acuerdo Nº 795, de 29 de Junio de 1984, del Ministerio de Vivienda y Urbanismo.
-Considerando:
-La necesidad de coordinar las acciones de los Servicios responsables de la construcción y conservación de las obras de pavimentación de las calles o avenidas urbanas que unen caminos públicos.
-Que es necesario definir las calles o avenidas urbanas que serán administradas por la Dirección de Vialidad del Ministerio de Obras Públicas.
-Que el Decreto Supremo Nº 294, (M.O.P.), de 27 de Septiembre de 1984, que fija el texto actualizado del DFL Nº 206, de 1960, y de la Ley Nº 15.840, permite declarar caminos públicos a dichas calles o avenidas urbanas,
-Decreto:
