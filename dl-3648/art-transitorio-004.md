@@ -1,1 +1,1 @@
-Artículo 4°- Dentro del plazo de un año contado desde la publicación del presente decreto ley, se deberá llamar a concurso y proveer los cargos de secretarios y relatores de Corte de Apelaciones, así como los cargos de jueces y secretarios de juzgados de letras en lo civil, creados en el artículo 2° del presente decreto ley.
+Artículo 4° Antes del 1° de enero de 1982, se deberá LEY 17992 llamar a concurso y proveer los cargos de jueces y ART 7° h) secretarios de los Juzgados de letras en lo civil que se crean en el artículo 2°.
