@@ -1,0 +1,6 @@
+# Ley 2.525, de 7 de agosto de 1911
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=137458&idVersion=1911-08-07>
+- Date: 1911-08-07 (LeyChile (BCN), versión «Única» vigente desde el 7 de agosto de 1911 (1911-08-07); publicada en el Diario Oficial el 7 de agosto de 1911, promulgada el 5 de agosto de 1911)
+- Text layer: html
+- Units: 1
