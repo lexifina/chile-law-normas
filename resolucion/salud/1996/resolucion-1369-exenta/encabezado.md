@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION N° 9, DE 1996
+Núm. 1.369 exenta.- Santiago, 6 de septiembre de 1996.- Visto: Lo dispuesto en el artículo 68 del Decreto Supremo N° 435, de 1981, del Ministerio de Salud, que aprueba el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos Alimentos de Uso Médico y Cosméticos; en la Resolución N° 758, de 1995, de la misma Secretaría de Estado, publicada en el Diario Oficial de fecha 17 de junio de 1995, de la misma Secretaría de Estado, y teniendo presente las facultades que me confieren los artículos 4° y 6° del Decreto Ley N° 2.763, de 1979, dicto la siguiente
+R e s o l u c i ó n:
