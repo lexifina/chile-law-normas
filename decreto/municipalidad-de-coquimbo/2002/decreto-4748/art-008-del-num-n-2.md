@@ -1,0 +1,1 @@
+Artículo 8º: Toda infracción a las normas que regulan el funcionamiento de establecimientos que cuenten con patentes de alcoholes, la alteración del orden público y molestias a los vecinos, entre otras, será sancionada con multa de 1 a 5 U.T.M., la que será aplicada por el Juez de Policía Local, previa denuncia formulada por Carabineros de Chile o Inspectores Municipales.
