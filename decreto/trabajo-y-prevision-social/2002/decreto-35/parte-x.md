@@ -1,0 +1,1 @@
+Acéptase a contar desde el 1º de julio de 2002, la renuncia voluntaria que don Jorge Norambuena Hernández, RUT Nº 7.563.123-5, grado 1B E.U.S., formula al cargo de Director Nacional del Instituto de Normalización Previsional.
