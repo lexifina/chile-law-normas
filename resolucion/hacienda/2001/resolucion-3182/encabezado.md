@@ -1,4 +1,0 @@
-DESIGNA A DOÑA LINDA GEORGINA FUENTES VERGARA COMO ABOGADO DEL SERVICIO DE TESORERIAS PARA COBRANZA DE CHEQUES PROTESTADOS EN LA REGION METROPOLITANA
-Santiago, 2 de noviembre de 2001.- Hoy se resolvió lo que sigue:
-Núm. 3.182.- Vistos: El artículo 2º, Nº 2, letra d) del D.F.L. Nº 1, de 1994, del Ministerio de Hacienda, Estatuto Orgánico del Servicio de Tesorerías, modificado por el artículo 8º letra b) de la ley Nº 19.506, el artículo 5º letras g) y m) de este mismo D.F.L.; los artículos 55 letras e) y f), 73 y siguientes del Estatuto Administrativo; el título V del libro III del decreto ley Nº 830 de 1974, sobre Código Tributario; la resolución Nº 520 de 1996, de la Contraloría General de la República, y la resolución exenta Nº 3.401 de 24 de octubre de 2000, del Sr. Tesorero General de la República, dicto la siguiente:
-R e s o l u c i ó n:
