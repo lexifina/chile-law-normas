@@ -1,0 +1,1 @@
+MODIFICA ANEXO DEL DECRETO N° 20, DE 1986 Núm. 69.- Santiago, 23 de Abril de 1993.- Visto: Lo dispuesto en el artículo 99° de la Ley N° 18.290, Ley de Tránsito, en relación con la Ley N° 18.059, Decreto:
