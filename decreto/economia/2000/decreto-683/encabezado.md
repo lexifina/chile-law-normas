@@ -6,3 +6,5 @@ Que la pesquería de la especie Merluza de cola (Macruronus magellanicus) ha alc
 Que el artículo 21 del DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, citado en Visto, establece la facultad y el procedimiento para declarar una unidad de pesquería en estado de plena explotación;
 Que el Consejo Nacional de Pesca y los Consejos Zonales de Pesca correspondientes han aprobado la medida de administración antes señalada,
 D e c r e t o:
+NOTA:
+El artículo único del DTO 461 Exento, Economía, publicado el 05.07.2003, suspende la recepción de solicitudes y el otorgamiento de nuevas autorizaciones de pesca, referida a las unidad de pesquería individualizada en el presente decreto, por el término de un año contado desde 30 de julio 2003.
