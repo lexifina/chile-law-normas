@@ -1,0 +1,3 @@
+DISPONE QUE LA CORPORACION DE LA VIVIENDA CONSULTE EN EL PRESUPUESTO DE GASTOS DE 1955 LA SUMA DE $ 2.000.000 PARA LOS FINES QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
