@@ -1,0 +1,1 @@
+Artículo 3°.- Mientras no se designe el organismo colegiado superior de la Universidad de Concepción, las facultades que esta ley encomienda a dicha entidad, corresponderán al Rector de la Universidad de Concepción.
