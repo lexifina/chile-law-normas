@@ -1,0 +1,2 @@
+1º Nómbrase, a contar del 11 de marzo de 2000, en el cargo de Subsecretario del Ministerio de Planificación y Cooperación, a don Víctor Humberto Vega Fernández (RUT Nº4.645.374-3), quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
+2º Impútese el gasto que demande el presente decreto supremo a la Partida 21-01-01, Subtítulos 21-01 y 21-02, del Presupuesto del Ministerio de Planificación y Cooperación.
