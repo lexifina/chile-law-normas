@@ -1,0 +1,1 @@
+Artículo Transitorio.- Sin perjuicio de lo dispuesto en el artículo anterior, la autoridad sanitaria podrá, por resolución fundada, autorizar la comercialización de productos alimenticios que no cumplan con las disposiciones de este reglamento, por un plazo máximo de un año, contado desde la fecha de su publicación.
