@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el Decreto Exento N° 211, de 1994, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de reemplazar su actual artículo tercero por el siguiente:
+"Artículo 3°.- Una vez completada la cuota global anual de captura de Congrio dorado en las unidades de pesquería señaladas en el artículo 1° del presente decreto, sólo se permitirá la captura de esta especie como fauna acompañante de la pesca dirigida a Merluza del sur, en un porcentaje de hasta un 20%, medido en peso, por cada viaje de pesca".
