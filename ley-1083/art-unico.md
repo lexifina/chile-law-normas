@@ -1,0 +1,1 @@
+Artículo único.- Declárase, por gracia, que el coronel de Ejército, retirado, don Gabriel Alamos, tiene derecho a la pension de retiro del setenta i cinco por ciento del sueldo asignado a su empleo, como si hubiese servido cuarenta años en el Ejército.
