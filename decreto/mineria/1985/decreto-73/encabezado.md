@@ -1,0 +1,4 @@
+OTORGA PERMISO PARA EJECUTAR LABORES MINERAS EN COVADERAS MORRO 1 A 151, COMUNA DE MEJILLONES
+Santiago, 28 de Octubre de 1985.- Hoy se decretó lo que. sigue:
+Núm. 73.- Visto: La solicitud presentada por el señor Luis Papic Ramos para que se le permita ejecutar labores mineras en la covadera Morro 1 a 151, ubicada en la comuna de Mejillones, lo informado por el Ministerio de Agricultura, mediante oficio No. 516 de 26 de Septiembre de 1985, lo expuesto por el Servicio Nacional de Geología y Minería por oficio No. 3602, de 14 de Octubre del mismo año, lo dispuesto en el No. 6 del artículo 17 del Código de Minería y en la letra e) del artículo 3° del Decreto con Fuerza de Ley No. R.R.A. No. 25 de 1963 modificado por el Decreto Ley No. 3.557 y la facultad que me concede el No. 8 del artículo 32 de la Constitución Política de la República.
+Decreto:
