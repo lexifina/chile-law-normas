@@ -1,0 +1,6 @@
+# Resolución 1375 EXENTA de 1998, Ministerio de Transportes y Telecomunicaciones: COMPLEMENTA SISTEMA TARIFARIO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=127160&idVersion=1998-11-17>
+- Date: 1998-11-17 (LeyChile (BCN), versión «Única» vigente desde el 17 de noviembre de 1998 (1998-11-17); publicada en el Diario Oficial el 17 de noviembre de 1998, promulgada el 12 de noviembre de 1998)
+- Text layer: html
+- Units: full text (no article headings found)
