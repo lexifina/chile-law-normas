@@ -1,0 +1,3 @@
+Artículo único.- Derógase el artículo 13.o de la ley N.o 11,137, de fecha 27 de Diciembre de 1952, que dice como sigue:
+"Agrégase al inciso primero del artículo 7.o de la ley sobre impuesto a la internación, producción y cifra de negocios, cuyo texto fué fijado por D.S. N.o 2,772, de 18 de Agosto de 1943, la siguiente frase en punto seguido:
+"Este impuesto afectará también a los dueños de hoteles, bares, restaurantes, salones de té, clubes y demás establecimientos similares, sobre el monto de las ventas realizadas y servicios prestados en dichos establecimientos, con excepción de la propina legal. Quedarán exentos de este impuesto los negocios clasificados en las categorías cuarta e inferiores."
