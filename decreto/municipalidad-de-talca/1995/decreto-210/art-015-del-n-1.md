@@ -1,0 +1,1 @@
+Artículo 15°: El Municipio podrá suspender por días determinados los efectos de estas disposiciones reglamentarias por medio de Decretos, con motivos de Aniversarios Patrios, Fiestas o Celebraciones extraordinarias o tradicionales.

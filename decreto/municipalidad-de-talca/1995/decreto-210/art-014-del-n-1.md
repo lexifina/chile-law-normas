@@ -1,0 +1,1 @@
+Artículo 14°: Las ferias de diversiones, carruseles, ruedas giratorias o cualquier otro entretenimiento semejante, podrán usar aparatos musicales que produzcan sonidos suaves. Tales aparatos sólo podrán funcionar durante el tiempo comprendido entre las 10:00 y las 21:30 horas.

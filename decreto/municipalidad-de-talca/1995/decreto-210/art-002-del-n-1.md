@@ -1,0 +1,3 @@
+Artículo 2°: Queda prohibido en general causar, producir, estimular o provocar ruidos molestos, superfluos o extraordinarios, cualquiera sea su origen, cuando por razones de la hora y lugar o grado de intensidad perturben o puedan perturbar la tranquilidad o reposo de la población o causar cualquier perjuicio material o moral.
+La responsabilidad de los actos o hechos indicados en el inciso anterior se extiende a los dueños de casas, personas o animales que se sirvan de ellos o que los tengan a su cuidado.
+La responsabilidad emergente por la violación de cualquier precepto de este Reglamento recae solidariamente sobre el autor de la acción u omisión y sobre los Empleadores y Representantes Legales.
