@@ -1,0 +1,1 @@
+Por Decreto No. 650, de 1985, se aprobó una modificación al convenio de traspaso de la Escuela Diferencial F-840, de Quinta Normal, aprobado por Decreto No. 1.860, de Educación, de 1982, que incide en la cláusula sexta relativa al bien raíz.
