@@ -1,0 +1,1 @@
+Artículo sexto.- Copia de los planos de servidumbre señalados en el artículo cuarto de este decreto, los que son expresamente aprobados, como asimismo del plano general de las obras, de la memoria explicativa de las mismas y de los demás antecedentes técnicos, que pasan a formar parte del presente decreto, quedarán archivados en la Superintendencia de Electricidad y Combustibles.
