@@ -1,0 +1,1 @@
+1º Para el año 1998 el plazo para acogerse a las exenciones a que alude el artículo 17º vencerá impostergablemente el 10 de junio de 1998. Las boletas de cobro serán despachadas antes del 15 de mayo de 1998.
