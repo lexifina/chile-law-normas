@@ -1,0 +1,1 @@
+Artículo 3.o Una vez que hayan ascendido a Guardianes 1.os, los diez empleados que ocupen los cargos de Guardianes 2.os del Senado después de practicado el encasillamiento ordenado en el artículo 1.o transitorio, quedarán suprimidos, a medida que vayan vacando, cuatro de los diez cargos de Guardianes 1.os, del Escalafón de Servicio.
