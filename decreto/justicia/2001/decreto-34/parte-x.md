@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centre for Marine Mammals Research, Leviathan'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de diciembre de 1999 y 20 de noviembre de 2000, otorgadas ante los Notarios Públicos de Santiago, don Iván Torrealba Acevedo, la primera, y don Aliro Veloso Muñoz, la segunda.
