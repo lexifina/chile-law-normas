@@ -1,0 +1,1 @@
+Limítase a los postulantes estratificados en los niveles socio económicos 1, 2 y 3, definidos por la Ficha CAS, la participación en el proceso de selección para la asignación y venta de 45 viviendas básicas de la Población Andalicán de Mejillones, II Región.
