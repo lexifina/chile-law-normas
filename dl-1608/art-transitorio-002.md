@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- La provisión de los cargos directivos y de Jefaturas A de los grados 5° al 11°, que se encuentren vacantes a la fecha de publicación de este decreto ley, se ajustará a la norma del inciso segundo del artículo 3°.
