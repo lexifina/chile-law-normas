@@ -1,0 +1,1 @@
+Artículo transitorio.- Los procesos administrativos y causas incoados por infracciones a las disposiciones del Libro I de la ley número 17.105, que se encontraren pendientes a la fecha de vigencia del presente decreto ley, continuarán substanciándose conforme a las disposiciones vigentes a la fecha en que entre en vigor el presente decreto ley.

@@ -1,0 +1,1 @@
+Artículo 20.- Queda prohibido el uso del nombre de una viña en las etiquetas o marquillas de vinos envasados en botellas, chuicos y damajuanas u otros envases similares, cuando el producto no proceda realmente de la viña que está inscrita bajo el nombre indicado conforme a la ley.
