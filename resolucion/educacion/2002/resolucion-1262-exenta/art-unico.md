@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial a los señores Alejandro Jodorowsky y Darío Fo, por sus indiscutidas trayectorias artísticas y contribución al desarrollo de la cultura nacional y de otros países.
