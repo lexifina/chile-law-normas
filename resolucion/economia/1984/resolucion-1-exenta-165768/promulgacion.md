@@ -1,0 +1,1 @@
+Anótese y publíquse.- Por orden del Presidente de la República, Jorge Valenzuela Durán, Coronel de Ejército, Subsecretario de Economía, Fomento y Reconstrucción Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Rosa Feljoo Guzmán, Jefe Admistrativo
