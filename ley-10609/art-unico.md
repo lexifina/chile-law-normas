@@ -1,0 +1,1 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios del señor Joaquín Peragallo Rivera, 5 años servidos en la enseñanza particular, desde el año 1920 hasta el 1925.
