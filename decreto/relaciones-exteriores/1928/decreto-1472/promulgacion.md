@@ -1,0 +1,2 @@
+Y por cuanto, sometida dicha Convención al Congreso Nacional, fué debidamente aprobada y sus ratificaciones canjeadas en Bogotá el día 4 de Agosto de 1928. Por tanto, en virtud de lo dispuesto en el número 16 del artículo 72 de la Constitución Política del Estado, dispongo y mando que la Convención preinserta se cumpla y lleve a efecto en todas sus partes.
+Tómese razón, regístrese y publíquese en el Darío Oficial.- C. Ibáñez C.- Conrado Ríos Gallardo".
