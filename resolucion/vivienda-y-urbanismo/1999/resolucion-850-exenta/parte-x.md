@@ -4,13 +4,11 @@ Programa de Vivienda Básica de Libre Elección Regional
 Subsidios: 752
 Recursos disponibles: 105.360 U.F.
 Oferta Nº 2:
-Programa de Vivienda Básica de
-Libre Elección Provincia de Arauco
+Programa de Vivienda Básica de Libre Elección Provincia de Arauco
 Subsidios: 26
 Recursos disponibles: 4.680 U.F.
 Oferta Nº 3:
-Programa de Vivienda Progresiva
-Privada I Etapa Regional
+Programa de Vivienda Progresiva Privada I Etapa Regional
 Recursos disponibles: 95.322 U.F.
 Oferta Nº 5:
 Programa de Vivienda Progresiva II Etapa
