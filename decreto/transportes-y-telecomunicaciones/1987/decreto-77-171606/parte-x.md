@@ -1,0 +1,4 @@
+1°.- Reemplázase el número 8° del Decreto Supremo No. 135, de 1980 del Ministerio de Transportes y Telecomunicaciones, por el siguiente:
+"8°.- Los taxis que efectúen servicio entre el Aeropuerto Comodoro Arturo Merino Benítez y la ciudad de Santiago, deberán utilizar el taxímetro como mecanismo de cobro tarifario y les serán aplicables las normas generales del decreto de tarifas que esté vigente en la oportunidad.
+Sin perjuicio de lo establecido en la letra c) del número 2° del presente Decreto, en este servicio podrá cobrarse un recargo permanente de un 100% sobre el monto de la tarifa que registre el taxímetro, en los viajes tanto de ida como de regreso.".
+2°.- El presente Decreto regirá desde la fecha de publicación en el Diario Oficial, sin perjuicio de cumplirse con posterioridad con el trámite de Toma Razón por parte de la Contraloría General de la República.
