@@ -1,0 +1,1 @@
+Artículo único.- Compleméntase el Decreto Supremo Nº1.516 de 1991, del Ministerio de Relaciones Exteriores, en el sentido de agregar al final del párrafo tercero, suprimiendo el punto (.), después de la expresión "Decreto", la frase "en la forma establecida en la Ley Nº18.158".
