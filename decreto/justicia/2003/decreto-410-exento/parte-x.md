@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Monte Verde", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de febrero y 10 de diciembre de 2002 y 3 de febrero de 2003, otorgadas en las Notarías Públicas de Santiago, de doña Carmen Podlech Michaud, la primera y de don Jaime Morandé Orrego, la segunda y tercera.
