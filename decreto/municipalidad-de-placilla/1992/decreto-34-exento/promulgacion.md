@@ -1,0 +1,1 @@
+Anótese, Publíquese en el Diario Oficial, infórmese al Sr. Intendente Regional, Transcríbase a todas las direcciones municipales y archívese.- Mario Carvajal Correa, Alcalde (S).- Ema López Palma, Secretario Municipal (S).
