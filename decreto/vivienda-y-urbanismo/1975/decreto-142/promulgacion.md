@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese e insértese en la Recopilación de Reglamentos de la Contraloría General.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Arturo Troncoso Daroch, Contraalmirante, Ministro de la Vivienda y Urbanismo.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- Gastón Etcheverry Orthous, Subsecretario de Vivienda y Urbanismo.
