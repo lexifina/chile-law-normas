@@ -1,0 +1,1 @@
+Postérgase la fecha de apertura de la propuesta pública Nº6/2000 ''Programa de Mejoramiento de Barrios Población Gumercindo'', para el día viernes 2 de junio de 2000, a las 10:00 horas, en dependencias del Teatro Municipal ''Pompeya'', ubicado en el Paseo Los Héroes entre calle Santiago y Avda. Valparaíso, Villa Alemana.
