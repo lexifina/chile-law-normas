@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- JOSE MIGUEL INSULZA SALINAS, VICE-PRESIDENTE DE LA REPÚBLICA.- Alvaro Díaz Pérez, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Daniel Albarrán Ruiz-Clavijo, Subsecretario de Pesca.
