@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Mutualista Paleros y Anexos", con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de agosto de 1983, 22 de noviembre de 1985 y 23 de diciembre de 1986, otorgadas ante los Notarios Públicos de El Loa (Calama), don Sergio Yáber Simon, las dos primeras, y de Santiago, don Aliro Veloso Muñoz, la última, respectivamente.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
