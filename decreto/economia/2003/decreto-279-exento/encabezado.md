@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 1.125 EXENTO, DE 2002, QUE ESTABLECIO LIMITES MAXIMOS DE CAPTURA POR ARMADOR EN UNIDADES DE PESQUERIA DE SARDINA ESPAÑOLA Y ANCHOVETA, I Y II REGIONES, LETRA Q) DEL ARTICULO 2º DE LA LEY 19.713
+Núm. 279 exento.- Santiago, 14 de abril de 2003.- Visto: Lo informado por la División de Desarrollo Pesquero de la Subsecretaría de Pesca en memorándum Nº 219, de 12 de marzo de 2003; lo dispuesto en el D.F.L.
+Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822 y Nº 19.849; el decreto supremo Nº 286 de 2001 y los decretos exentos Nº 1.097 y Nº 1.125, ambos de 2002, y Nº 237 de 2003, todos del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+1.- Que mediante decreto exento Nº 1.125 de 2002 se fijaron los límites máximos de captura para las unidades de pesquería de Sardina española Sardinops sagax y Anchoveta Engraulis ringens, en el área marítima de la I y II regiones, individualizada en el artículo 2º letra q) de la ley Nº 19.713.
+2.- Que mediante decreto exento Nº 237 de 2003, se modificó la cuota global anual de captura de las unidades de pesquería antes señaladas, por lo que corresponde modificar el decreto que estableció los límites máximos de captura, de conformidad con lo dispuesto en el artículo 3 inciso 3º de la ley Nº 19.713,
+D e c r e t o:
