@@ -1,0 +1,1 @@
+Anótese en la Contraloría General, tómese razón, regístrese, comuníquese, publíquese en el Boletín Oficial del Ministerio de Guerra e insértese en el Boletín de Leyes y Decretos del Gobierno.- C. IBAÑEZ C.- Bartolomé Blanche E.- Pablo Ramírez.
