@@ -1,0 +1,1 @@
+Artículo 6.o- La obligación impuesta por el artículo 7.o de la ley número 15.228 no afectará a los derechos y obligaciones que el decreto con fuerza de ley N.o 2 y en el decreto con fuerza de ley número 285 confieren o imponen a las instituciones afectas a ella.

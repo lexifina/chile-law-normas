@@ -1,0 +1,1 @@
+Artículo transitorio.- Las instituciones a que se refiere el artículo 1.o invertirán en cuotas de ahorro el 5% de sus utilidades imponibles producidas a contar del 14 de Agosto de 1963, en conformidad a las normas del presente decreto, debiendo efectuar dicho depósito dentro de 30 días de su publicación.
