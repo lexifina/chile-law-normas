@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíques.- Por orden del Presidente de la República, José Antonio Gómez Urrutia, Ministro de Justicia.
+Lo que transcribo a Ud. para su conocimiento.- Le saluda atentamente, Jaime Arellano Quintana, Subsecretario de Justicia.
