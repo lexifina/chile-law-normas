@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ministerios Preceptos-Chile", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 14 de agosto de 1997 y 27 de febrero y 3 de marzo de 1998, otorgadas ante los Notarios Públicos de Santiago y Temuco, don Arturo Carvajal Escobar, las dos primeras y don Daniel Mackinnon Rohers, la última.
