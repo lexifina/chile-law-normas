@@ -1,6 +1,0 @@
-Por Resolución N° 1.185, de 14 de Diciembre de 1994, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a PESQUERA CATALINA S.A., R.U.T. N° 84.196.200-1, para efectuar una pesca de investigación dirigida al recurso Jurel.
-La pesca de investigación se efectuará de acuerdo con los Términos Técnicos de Referencia del estudio "Introducción de la Tecnología de Arrastre Pelágico en Pareja para la Captura de Jurel Oceánico", elaborados por la Pesquera Catalina S.A. y aprobados técnicamente por la Subsecretaría de Pesca, los que se consideran parte integrante de esta Resolución.
-La interesada realizará la pesca de investigación con las naves "Doña Mariana" y "Doña Claudina", en el litoral de la IV a V Región, al oeste de las 10 millas náuticas de la costa.
-La pesca de investigación tendrá una duración de cuatro meses, a contar de la fecha de publicación de la presente Resolución en el Diario Oficial.
-Pesquera Catalina S.A. designa como persona responsable de esta pesca de investigación, de conformidad a lo dispuesto en el artículo 102 del D.S.
-N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, a don Peter Wadsworth Thourot, representante legal de dicha empresa, Cédula de Identidad N° 6.251.365-9, domiciliado en Avenida Barros Luco N° 2082, San Antonio.
