@@ -1,0 +1,1 @@
+Artículo único: Apruébase el estatuto de la "Unión Comunal de Juntas de Vecinos de Lo Prado" de la Comuna del mismo nombre, Expediente 7883, Región Metropolitana. Inscríbase en los registros correspondientes.
