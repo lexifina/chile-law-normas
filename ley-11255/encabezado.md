@@ -1,0 +1,3 @@
+LIBERA DE TODO DERECHO LA INTERNACION DE LAS MERCADERIAS QUE DETALLA, DESTINADAS A LA UNION LECHERA DE ACONCAGUA S. A. VIÑA DEL MAR.
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
