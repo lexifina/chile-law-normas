@@ -1,0 +1,4 @@
+CONCEDE PENSION, POR GRACIA, A PERSONAS QUE SEÑALA
+Santiago, 13 de octubre de 1998.- Hoy se decretó lo que sigue:
+Núm. 2.077.- Visto: Lo dispuesto en el art. 32. Nº 13, de la Constitución Política de la República de Chile; en la ley Nº 18.056; el informe favorable emitido en reunión de fecha 10 de septiembre de 1998, de la Comisión Especial, creada por decreto supremo Nº 1.928, de 1981, de Interior, y Considerando: Que las siguientes personas: Lady Noris Campos Luengo, Enrique Jacinto Antonio Coll Soler, Zoraida del Carmen Gajardo Céspedes, Olga González Inostroza, Julia del Carmen Illanes Salcedo, María Justina Loaiza Vivar, Dulcelina Mardones Mardones, Julia del Carmen Medina Núñez, Marcelo Arturo Peñailillo Ponce, Liliana Soledad Pulgar Varas, Esteban Andrés Saavedra Aguilera, Silvia del Carmen Toro Pino, se encuentran en la situación prevista en el art. 2º, letra c), de la ley Nº 18.056,
+D e c r e t o:
