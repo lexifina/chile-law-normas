@@ -1,0 +1,1 @@
+Artículo tercero: Apruébanse las modificaciones introducidas en los artículos 1°, 4° 44° 45° y 49° del Estatuto del Club Deportivo "Juventud Atlético Mench". Unidad Vecinal N° 8, (ex-28), de la comuna de Cerro Navia, (ex-Pudahuel), aprobado por Decreto Supremo de Interior N° 851 de 1980, y publicado en el Diario Oficial N° 30.755 de 1980, Expediente 2933180, Región Metropolitana.
