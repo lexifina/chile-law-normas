@@ -1,0 +1,1 @@
+Artículo único: Apruébanse los estatutos de la "Unión Comunal de Juntas de Vecinos de Colina", de la Comuna del mismo nombre, Exp. 9685, Región Metropolitana. Inscríbase en los registros correspondientes.
