@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la Escuela Presidente José Manuel Balmaceda (D-2), ubicada en la esquina de calles Merced con O'Higgins, comuna de Curicó, provincia de Curicó, VII Región del Maule.
