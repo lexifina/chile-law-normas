@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese por gracia a las hermanas solteras del teniente de la Armada Nacional, muerto en servicio del pais, don Jorje Pacheco, el goce de la pension que señala la lei de 22 de Diciembre de 1881 para la viuda e hijos lejítimos de un capitan de corbeta muerto en accion de guerra.
