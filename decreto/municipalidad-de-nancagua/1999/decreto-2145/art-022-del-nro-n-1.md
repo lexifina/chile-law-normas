@@ -1,0 +1,1 @@
+Artículo 22º.- Además, la Municipalidad, de acuerdo a su disponibilidad de recursos, considerará la implementación de un fondo anual concursable para financiar proyectos de desarrollo social y cultural al cual podrán postular todas las organizaciones comunitarias de carácter funcional vigentes.

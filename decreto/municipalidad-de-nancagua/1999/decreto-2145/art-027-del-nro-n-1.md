@@ -1,0 +1,1 @@
+Artículo 27º.- Existirá en la Secretaría Municipal una oficina de partes y reclamaciones abierta a la comunidad en general, en la cual se informará al público de todos los servicios, planes, programas y datos de utilidad que presta la Municipalidad de Nancagua a la ciudadanía local.

@@ -1,0 +1,1 @@
+Artículo 29º.- La oficina de partes y reclamos recepcionará la presentación o reclamo, estampado con un timbre y fecha de la oficina y nombre del funcionario que la recibió; entregará una fotocopia timbrada al que la presenta, la que acredita la recepción.

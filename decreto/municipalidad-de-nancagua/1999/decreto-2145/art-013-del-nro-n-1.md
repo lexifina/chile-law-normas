@@ -1,0 +1,1 @@
+Artículo 13º.- El municipio tiene la obligación de contar con una estratificación social, para poder programar y ejecutar su labor de asistencia social. La herramienta regulada para llevar a cabo esta caracterización es la encuenta CAS II.
