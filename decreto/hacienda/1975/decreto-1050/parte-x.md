@@ -1,0 +1,2 @@
+Para los efectos de calcular el monto de los pagos provisionales a que se refiere el inciso segundo de la letra a), del artículo 84º, de la Ley Sobre Impuesto a la Renta, de los subdistribuidores de gas licuado de petróleo durante el primer ejercicio comercial o en los casos en que haya pérdida en los cinco ejercicios anteriores, el porcentaje del 2% establecido en esa disposición se aplicará sobre el margen de comercialización que hayan obtenido en el mes respectivo.
+Lo dispuesto en este decreto regirá a contar del 1º de Enero de 1975.
