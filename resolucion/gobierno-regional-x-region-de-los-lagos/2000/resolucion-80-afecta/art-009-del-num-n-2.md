@@ -1,0 +1,2 @@
+Artículo 9.- Los sitios eriazos deberán disponer de un cierro transparente hacia las calles con que colinde, que no sea de carácter provisorio, y que evite se utilicen de botaderos de basura y escombros. Las dimensiones, forma y los materiales de estos cercos deberán ser aprobados por la Dirección de Obras Municipales.
+La I. Municipalidad de Valdivia, a través de su Dirección de Obras o su Dirección de Aseo y Ornato, tendrá la facultad de exigir en los terrenos eriazos y con cargo a sus propietarios, el mantenimiento de los cierros perimetrales.

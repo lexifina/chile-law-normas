@@ -1,0 +1,5 @@
+Artículo 5.- Con el objeto de limitar los niveles de escorrentía de aguas lluvias y priorizar su absorción en el predio, se exigirá que cada predio conserve a lo menos:
+a) Un 30% del área libre de construcciones, destinada a área verde, en las edificaciones de hasta 3 pisos.
+b) En predios cuyas edificaciones alcancen 4 y 5 pisos, se podrá pavimentar sólo las áreas destinadas a circulación de vehículos del estacionamiento, o bajo la proyección de los cuerpos edificados, respetando una faja de 2 m. destinada a jardines libres de circulación en el perímetro del terreno.
+c) A las propiedades que consideren estacionamientos en el área libre se exigirá la colocación de pavimentos de hormigón permeables con césped que permitan el drenaje por absorción de aguas lluvias o, en su defecto, la construcción de un sistema de drenaje in-situ, como sistemas de drenes o pozos absorbentes.
+d) Los proyectos de pavimentación de calles y pasajes que consideren zonas destinadas a estacionamientos deberán especificar pavimentos de hormigón permeables con césped, manteniéndose los pavimentos impermeables sólo para las zonas de carreteo y circulación.
