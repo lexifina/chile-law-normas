@@ -1,0 +1,1 @@
+Artículo Nº 12 En lo no previsto por la presente ordenanza de Registro Municipal de Entidades Receptoras de Transferencias de la Municipalidad de Rinconada, la entrega y recepción de fondos se regirá por lo dispuesto en la ley Nº 19.862 y el decreto supremo Nº 375 del 2003 del Ministerio de Hacienda, los que en caso de contraposición primarán sobre ésta.

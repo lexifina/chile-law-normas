@@ -1,0 +1,2 @@
+Artículo Nº 6 Corresponderá también a la Secretaría Municipal remitir oportunamente a la Subsecretaría de Desarrollo Regional los antecedentes requeridos para la formación del Registro Central de Colaboradores de las Municipalidades a cargo de esa Subsecretaría, de las personas jurídicas que reciben transferencias de la Municipalidad de Rinconada o de las personas naturales y o jurídicas que efectúen donaciones a ésta.
+Una vez formado el Registro Comunal, se deberá remitir a la Subdere, las nuevas incorporaciones, dentro de los 10 días siguientes al acto de registro.
