@@ -1,0 +1,1 @@
+Artículo 3°- La exigencia de título universitario para ocupar los cargos que indica la planta de la Inspección Superior de Ferrocarriles, se hará efectiva a medida que vaquen los cargos respectivos servidos actualmente por personal sin dicho título.
