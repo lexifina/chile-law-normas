@@ -1,0 +1,1 @@
+Artículo único.- Declárase que el gasto a que se refiere el inciso segundo del artículo único del decreto ley N° 3.182, de 5 de Febrero de 1980, debe entenderse que se imputará, a contar desde esa misma fecha, a la Partida 50, Tesoro Público; Item 30, Prestaciones Previsionales, del Presupuesto del Sector Público para 1982.
