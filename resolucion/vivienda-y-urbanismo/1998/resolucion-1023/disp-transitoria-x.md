@@ -1,0 +1,1 @@
+Artículo transitorio: Lo dispuesto en la presente resolución podrá aplicarse a selecciones efectuadas en las mismas comunas con anterioridad a su vigencia, por ser más favorable para los beneficiarios, respecto de actuaciones aún no realizadas y/o efectos aún no producidos.
