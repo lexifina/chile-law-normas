@@ -1,0 +1,1 @@
+Artículo único: Cancélase la personalidad jurídica a la Universidad Santo Tomás, atributo adquirido con fecha 01 de febrero de 1988 y elimínese del Registro de Universidades en el cual se encuentra inscrita bajo el folio C No. 11.
