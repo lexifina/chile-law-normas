@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES Nuñoa, 22 de Enero de 1993.- La alcaldía de Ñuñoa decretó hoy lo siguiente:
+Núm. 63 exento.- Teniendo presente: La necesidad de ajustar el cobro de los derechos municipales que efectúan los Departamentos respectivos y modificar algunas materias relacionadas con dichos cobros, y Vistos: Lo dispuesto en el Art. 43 del D.L. N° 3.063 de 1979, sobre Rentas Municipales, lo acordado por el Concejo de Ñuñoa en Sesión Ordinaria N° 3 de fecha 18 de Enero de 1993 y en ejercicio de las atribuciones que me confiere la ley N° 18.695 de 1988, Orgánica Constitucional de Municipalidades.
+Decreto:
