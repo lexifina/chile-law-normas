@@ -1,0 +1,1 @@
+1. Incorpórase a las Notas Explicativas del Arancel Aduanero, las Actualizaciones Nºs.: 10 y 11 (junio 2000 y febrero 2001), a las Notas Explicativas del Sistema Armonizado de Designación y Codificación de Mercancías, emitidas por el Consejo de Cooperación Aduanera de Bruselas, conforme a la traducción efectuada por la Autoridad Aduanera de España.
