@@ -1,0 +1,4 @@
+OTORGA CALIDAD DE POSEEDORES REGULARES DE INMUEBLES FISCALES UBICADOS EN ISLA DE PASCUA A DOÑA MARGARITA MARIA PAKARATI HOTUS Y OTROS
+Núm. 156.- Santiago, 7 de octubre de 2003.- Vistos estos antecedentes, y teniendo presente lo informado por la Comisión de Desarrollo de Isla de Pascua (Codeipa), por Secretaría Regional Ministerial de Bienes Nacionales de la V Región de Valparaíso mediante oficio Nº 3.266 de fecha 26 de junio de 2003, por la Oficina Provincial de Isla de Pascua, por la Dirección Nacional de Fronteras y Límites del Estado mediante oficio Nº 299 de fecha 24 de febrero de 2003, y por oficio de la División Constitución Propiedad Raíz, que se adjunta;
+Teniendo presente, lo dispuesto en el DL Nº 2.885 de 1979 y sus modificaciones; en el DS Nº 269 de 1980, del Ministerio de Bienes Nacionales; en el DL Nº 1.939 de 1977; en la ley Nº 17.288, y en la ley Nº 19.253,
+Decreto:
