@@ -1,0 +1,3 @@
+ARTICULO 10.- Agrupamiento: El sistema de agrupamiento de las edificaciones podrá ser aislado y/o pareado, pudiendo además ser continuo en aquellas zonas en que esta misma Ordenanza lo señale expresamente. Se entenderá por construcción pareada aquella que cumpla con las siguientes características:
+A) La edificación deberá ser simultánea en dos sitios contiguos, compartiendo un muro medianero levantado en el eje del deslinde común.
+B) La altura y el porcentaje de longitud del muro medianero común, será definido libremente en el respectivo proyecto, sin perjuicio de cumplir con el porcentaje máximo de ocupación de suelo y las rasantes y distanciamientos que corresponda aplicar en la zona.
