@@ -1,0 +1,2 @@
+Apruébase la reforma de los estatutos de la Cooperativa Abierta de Vivienda Provicoop Limitada, cuya existencia legal fue autorizada por la resolución ministerial No.
+1-144, de fecha 03 de junio de 1977, del Ministerio de Economía, Fomento y Reconstrucción, en los términos de que da testimonio la escritura pública suscrita con fecha 18 de julio de 1989, ante el Notario Público de Santiago don Humberto Quezada Moreno, la que se encuentra anotada en el Repertorio bajo el No. 479.
