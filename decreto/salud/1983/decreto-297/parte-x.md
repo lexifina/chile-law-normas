@@ -1,0 +1,2 @@
+Reemplázase el inciso segundo del artículo 6º del decreto supremo Nº 281, de 1980, que aprobó el Reglamento Orgánico de los Servicios de Salud, por el siguiente:
+"Con todo, deberán velar por la capacitación y desarrollo de su personal, en las condiciones que se establezcan en las disposiciones que se dicten al efecto, y cooperar con las Universidades, organismos y otras entidades de formación de profesionales y técnicos, en las materias de su competencia institucional, en los términos que se estipulen en los convenios que, para estos fines, se celebren.".
