@@ -1,0 +1,2 @@
+FIJA CARACTERISTICAS DE TAXIMETRO QUE INDICA Y DE SU FUNCIONAMIENTO
+Núm. 46.- Santiago, 14 de Septiembre de 1993.- Visto: Lo dispuesto por las leyes números 15.722, 18.696 (19.011) y 19.040; por el artículo 55 letra k) del Estatuto Administrativo en relación con el artículo 88 del Código de Procedimiento Penal, y por el artículo 79 del D.S. N° 212/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, Resuelvo:
