@@ -1,0 +1,4 @@
+1. Modifícase la concesión de Servicio Público Telefónico otorgada al Complejo Manufacturero de Equipos Telefónicos S.A.C.I., RUT Nº 85.783.800-9, con domicilio en Avda. Los Leones Nº 1412, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, mediante el Decreto Supremo Nº 30 de 1983, del Ministerio de Transportes y Telecomunicaciones, en el sentido que se indica en los numerados siguientes.
+2. Autorízase a la concesionaria para eliminar el Centro Local Olmué, individualizado en el Decreto Supremo Nº 458 de 1995, del Ministerio de Transportes y Telecomunicaciones.
+3. Apruébase la solicitud (SP-97/30) presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
