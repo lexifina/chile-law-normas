@@ -1,0 +1,1 @@
+Artículo l°.- Para los efectos de lo dispuesto en el artículo 12 de la ley N° 18.695, y las disposiciones pertinentes del decreto ley N° 3.063, de 1979, Ley de Rentas Municipales, entiéndase incluida en los coeficientes de distribución la comuna de Padre Hurtado, a contar del 1 de enero de 1995.
