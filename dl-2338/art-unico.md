@@ -1,0 +1,1 @@
+Artículo único.- Concédese al señor Bruno Rychlowski Palczynki, la nacionalidad chilena, en reconocimiento a sus valiosos servicios prestados al país en el campo de la docencia media y universitaria, así como, en la formación de nuevos educadores a nivel de la juventud.
