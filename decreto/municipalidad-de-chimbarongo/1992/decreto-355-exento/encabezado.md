@@ -1,0 +1,4 @@
+DICTA ORDENANZA LOCAL SOBRE INSTALACION Y FUNCIONAMIENTO DE LOCALES DE ENTRETENIMIENTO QUE INDICA
+Núm. 355 exento.- Chimbarongo, 07 de Mayo de 1992.-Considerando: La necesidad de regular la Instalación y Funcionamiento de los locales de Entretenciones en la Comuna, a fin de resguardar y proteger el orden público; y Vistos: Lo dispuesto en el Art. 43 y demás pertinentes del DL No. 3.063 de 1979, sobre Rentas Municipales; el acuerdo de Sesión Ord. No. 58 de fecha 28.04.92 del Consejo de Desarrollo Comunal de Chimbarongo; las facultades que me confiere la Ley No. 18.695, Orgá nica Constitucional de Municipalidades publicada en el DO del día 31.03.88, modificada por la Ley No. 19.130 publicada en el DO del día 19.03.92,
+Decreto:
+1.- Díctase la siguiente "Ordenanza Local sobre Instalación y Funcionamiento de Locales de Entretenimiento" la cual regirá a contar desde el 01 de Junio de 1992, como sigue:
