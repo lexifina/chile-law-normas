@@ -1,0 +1,1 @@
+Artículo 22°.- El personal que al 17 de Octubre de 1968 se encontraba en retiro debió interponer el recurso a que se refiere el artículo 32° del presente decreto con fuerza de ley dentro del plazo fatal de un año, contado desde esa fecha.
