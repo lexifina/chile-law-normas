@@ -1,0 +1,1 @@
+Artículo único: Amplía los límites del Monumento Histórico Bodegas de la Viña Santa Carolina de la ciudad de Santiago, declarado por decreto supremo de Educación N° 936 de 1973, a la superficie indicada en el polígono formado por las letras A, B, C, D, E, F, G, H, I y A, del plano que se adjunta y que forma parte del presente decreto.
