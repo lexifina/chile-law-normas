@@ -1,0 +1,1 @@
+Artículo 2°- Las modificaciones introducidas al inciso quinto del artículo 294 del Código Orgánico de Tribunales no serán aplicables a los empleados que se encuentren sirviendo un cargo del Escalafón del Personal Subalterno a la fecha de vigencia de la presente ley.
