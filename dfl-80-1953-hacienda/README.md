@@ -1,0 +1,6 @@
+# DFL 80: APRUEBA EL PRESUPUESTO DE GASTOS DEL MINISTERIO DE MINAS CREA EL CARGO QUE INDICA EN LA PLANTA DEL PERSONAL DE LA OFICINA DEL PRESUPUESTO Y FINANZAS SUPRIME LOS CARGOS QUE INDICA EN LA PLANTA DEL PERSONAL DE LA DIRECCION GENERAL DE TIERRAS Y COLONIZACION MODIFICA EL PRESUPUESTO VIGENTE DE LOS MINISTERIOS DE HACIENDA Y TIERRAS Y COLONIZACION.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=4480&idVersion=1953-05-16>
+- Date: 1953-05-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de mayo de 1953 (1953-05-16); publicada en el Diario Oficial el 16 de mayo de 1953, promulgada el 6 de mayo de 1953)
+- Text layer: html
+- Units: 5
