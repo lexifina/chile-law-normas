@@ -1,0 +1,1 @@
+Artículo 11º: Las cuotas que el afiliado adeude al Servicio, por préstamos y por concepto de crédito en casas comerciales o de cualquier índole, no podrán exceder de 30% de la remuneración imponible para pensiones del afiliado, o de la pensión según corresponda.

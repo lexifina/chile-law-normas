@@ -1,0 +1,2 @@
+Artículo 15º: El Servicio de Bienestar podrá asumir la administración de todas aquellas instalaciones destinadas al uso de sus afiliados, para cumplir los fines indicados en el artículo precedente, tales como centros vacacionales, casinos, etc., quedando excluida de tal administración la facultad de contratar personal, la que corresponde a la autoridad superior del Consejo de Defensa del Estado.
+Las ganancias obtenidas en estas administraciones deberán ser utilizadas en las mismas instalaciones.
