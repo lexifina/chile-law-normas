@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 270, DE 1999
+Núm. 483.- Santiago, 3 de septiembre de 1999.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 355 de 1995 y Nº 270 de 1999, ambos del Ministerio de Economía, Fomento y Reconstrucción; lo informado por el Departamento de Coordinación Pesquera de la Subsecretaría de Pesca en memorándum Nº 489 de fecha 20 de julio de 1999,
+D e c r e t o:
