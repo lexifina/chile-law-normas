@@ -1,0 +1,1 @@
+Reemplázase el término "podologista" por el de "podólogo" en el decreto supremo No. 951, de 1968, del Ministerio de Salud, que aprobó el Reglamento para Ejercer la Profesión de Podologista, y en los decretos supremos N°s. 221, de 29 de agosto de 1978, 145, de 22 de mayo de 1981 y 199, de 17 de julio de 1981, todos del Ministerio de Salud, que lo modifican y complementan.
