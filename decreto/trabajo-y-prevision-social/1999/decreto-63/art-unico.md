@@ -1,0 +1,2 @@
+Artículo único: Sustitúyese el artículo 11 del decreto supremo Nº 179, de 1996, del Ministerio del Trabajo y Previsión Social, que aprobó el Reglamento del Servicio de Bienestar del Fondo Nacional de Salud, por el siguiente:
+Artículo 11º. El Servicio podrá celebrar y financiar las Fiestas Patrias y la Navidad, para los afiliados y sus cargas familiares, siempre que sus recursos presupuestarios lo permitan.
