@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Agrupación de Enfermos Insuficientes Respiratorios del Area Norte de Santiago", que podrá usar la sigla "ADEIR", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de octubre de 1990 y 05 de abril y 21 de junio de 1991, otorgadas ante el Notario Público de Santiago, don Patricio Zaldívar Mackenna.
