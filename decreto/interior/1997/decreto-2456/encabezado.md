@@ -1,0 +1,8 @@
+SEÑALA COMO ZONA AFECTADA POR LA CATASTROFE DERIVADA DEL TERREMOTO A LA IV REGION DE COQUIMBO Y DISPONE MEDIDAS PARA LA RECUPERACION DEL SECTOR GEOGRAFICO INDICADO
+Santiago, 16 de octubre de 1997.- Hoy se decretó lo que sigue:
+Núm. 2.456.- Vistos: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República de Chile, en el decreto supremo Nº 104, de 29 de enero de 1977, del Ministerio del Interior, que fijó el texto refundido, coordinado y sistematizado del Título I de la Ley Nº 16.282, sobre "Disposiciones Permanentes para Casos de Sismos o Catástrofes" y sus modificaciones; en el artículo 10 de la Ley Nº 10.336, Orgánica de la Contraloría General de la República; y los decretos supremos Nºs. 1.543 y 2.149, de 1997 ambos del Ministerio del Interior.
+Considerando:
+Que como es de conocimiento público, el día 14 de octubre de 1997 ha ocurrido un grave sismo que ha afectado a gran parte de la zona central del país y que revistió características de terremoto (magnitud 6,8 Escala de Richter) en toda la IV Región de Coquimbo.
+Que dicho fenómeno telúrico alcanzó gran intensidad en la región antes indicada, suscitándose hasta el día de hoy réplicas de menor intensidad, provocando víctimas humanas, daños a bienes públicos y privados, especialmente viviendas, e interrupción de caminos.
+Que sin perjuicio de los decretos dictados anteriormente con motivo de catástrofes derivadas de los fuertes temporales de lluvia también ocurridos en la IV Región de Coquimbo, se hace necesario dictar el presente decreto supremo para hacer frente a este nuevo fenómeno de la naturaleza.
+D e c r e t o:
