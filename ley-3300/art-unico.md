@@ -1,0 +1,1 @@
+"Artículo único.- Se concede, por gracia, una pension anual de seis mil pesos ($ 6,000), a las hijas del ex - Ministro de la Corte Suprema, don Luis Vial Ugarte, de que gozarán con arreglo a la lei de montepío militar".
