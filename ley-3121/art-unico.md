@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase al Presidente de la República para quie invierta hasta la suma de de cincuenta mil pesos ($ 50,000) en la construccion de un Pabellon de Anatomía para la Escuela de Medicina.
