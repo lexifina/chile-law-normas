@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA DE DERECHOS QUE INDICA
+Núm. 20.- Quinta Normal, 08 de Enero de 1990.- Vistos: El oficio Ord. No. 2 de 05.01.90, de la Dirección de Administración y Finanzas; los oficios ordinarios N°s. 292 de 28.11.89 de Dirección de Aseo y Ornato; 901 de 06.12.89 de Dirección de Tránsito y Transporte Público; 787 de 20.12.89 Dirección de Obras y Urbanismo; 263 de 29.12.89 Departamento de Patentes Comerciales; 01 de 02.01.90 de la Secretaria Municipal; y 22 de 10.01.90 de la Dirección de Obras Municipales; y en uso de las facultades que me confiere el Art. 53 letra i) de la Ley 18.695 Orgánica Constitucional de Municipalidades;
+Considerando: Lo dispuesto en el Art. 43 del DL No. 3.063 Ley de Rentas Municipales y en uso de las facultades que me confiere el Art. 53 de la Ley 18.695 Orgánica Constitucional de Municipalidades;
+Decreto:
