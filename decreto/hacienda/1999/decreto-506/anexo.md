@@ -2282,8 +2282,7 @@ no están comprendidos
 dentro del conjunto
 modular prefabricado.
 Las mercancías antes señaladas quedarán comprendidas en el sistema de pago previsto en el artículo 9º, letra c) de la Ley Nº 18.634, en los casos que concurran los requisitos que dicha letra establece. Los bienes de capital que por aplicación de las normas tributarias internas tengan un período de depreciación inferior a siete años deberán acogerse a la correspondiente modalidad de pago contenida en la letra d) de la citada norma legal.
-B) Bienes de Capital que pueden acogerse al sistema
-de pago previsto en la letra b) del artículo 9º de la Ley 18.634, de 1987.
+B) Bienes de Capital que pueden acogerse al sistema de pago previsto en la letra b) del artículo 9º de la Ley 18.634, de 1987.
 Partida Descripción
 Arancelaria de las mercancías Observaciones
 8701.2000 Tractores de carretera
@@ -2489,3 +2488,19 @@ para uso agrícola.
 8716.3900 Los demás.
 8716.4000 Los demás remolques
 y semirremolques.
+8805.2000 Aparatos de
+entrenamiento de nados electrónica-
+vuelo en tierra y mente. Las condicio-
+sus partes. nes de vuelo se
+simulan con
+aparatos electrónicos.
+Estos calculan y
+reproducen
+en los mandos e
+instrumentos de abordo de
+la cabina, las
+indicaciones
+que resultan de las
+maniobras del piloto para
+unas condiciones dadas de
+vuelo.
