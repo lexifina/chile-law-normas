@@ -1,0 +1,2 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de don Pedro Arellano Arellano, los 9 años y 5 meses en que prestó servicios como Inspector del Internado Barros Arana, Alcalde de la comuna de Nueva Imperial y juez de subdelegación de esa misma comuna.
+El mayor gasto que importe esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.
