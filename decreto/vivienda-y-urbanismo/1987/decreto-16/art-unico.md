@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el DS No. 235 (V. y U.), de 1985, en el sentido de agregar la siguiente expresión al inciso primero de su artículo 7°, suprimiendo previamente el signo punto con que finaliza dicho inciso: "y en ellos podrán estipularse condiciones diferentes a las previstas en el artículo anterior.".
