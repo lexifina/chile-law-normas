@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual Ferroviarios del Sur", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 532, con fecha 3 de noviembre de 1995 y la escritura pública de fecha 17 de abril de 1996, ambos otorgados ante el Notario Público de Concepción, don Manuel Córdova Salinas, suplente del Titular don Enrique Herrera Silva.
