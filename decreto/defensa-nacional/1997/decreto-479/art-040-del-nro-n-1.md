@@ -1,0 +1,1 @@
+Artículo 40º.- El Comité Central establece los Reglamentos precisos a los Organismos, Comités Regionales y Filiales de la Cruz Roja Chilena. Los modifica como sea necesario para la aplicación de los presentes Estatutos.
