@@ -1,0 +1,4 @@
+REGLAMENTA PRODUCTO DE LAS MULTAS PROVENIENTES DE LA APLICACIÓN DEL ARTICULO 60 INCISO 3º DEL CODIGO PENAL, REEMPLAZADO POR EL ARTICULO 13 DE LA LEY Nº 17.155
+Nº 1810.- SANTIAGO, 26 de Septiembre de 1969,- TENIENDO PRESENTE:
+La necesidad de crear nuevos tributos como asimismo instalar, mantener y desarrollar los Servicios Judiciales y poder contar con Establecimientos Penales adecuados que permitan la aplicación de una política penitenciaria destinada a la readaptación social del recluso y mantenimiento del Patronato Nacional de Reos; y, Vista la atribución 2a. que me confiere el artículo 72 de la Constitución Política del Estado y lo dispuesto en el artículo 60 inciso 3º del Código Penal, reemplazado por el artículo 13 de la Ley Nº 17.155, que contempla fondos especiales, para los fines señalados precedentemente,
+DECRETO:
