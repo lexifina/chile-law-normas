@@ -1,0 +1,2 @@
+PROHIBE CIRCULACION DE VEHICULOS QUE SEÑALA EN CIUDAD DE PANGUIPULLI, CON LAS EXCEPCIONES QUE INDICA Núm. 131 exenta.- Puerto Montt, 11 de Octubre de 1993.- Vistos: El artículo 118° de la Ley N° 18.290; la resolución N° 59/85 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio Ordinario N° 603 de 28.09.93 del Sr. Alcalde de la I. Municipalidad de Panguipulli;
+Resuelvo:
