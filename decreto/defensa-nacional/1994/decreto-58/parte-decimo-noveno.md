@@ -1,1 +1,0 @@
-Artículo décimo noveno: La Comisión Ejecutiva es la autoridad encargada de dirigir las actividades deportivas, administrativas y sociales del Comité Olímpico de Chile y de resolver todas aquellas otras materias que no estén encomendadas al Consejo.
