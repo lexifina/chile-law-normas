@@ -1,0 +1,3 @@
+Por Resolución Nº 912, de 1 de julio de 1997, de esta Subsecretaría de Pesca, del Ministerio de Economía, Fomento y Reconstrucción; autorízase a INDUSTRIAL SANTA TERESA S.A., para iniciar actividades de pesca extractiva, con la nave "Río Bueno".
+Fíjase como zona de operación de la nave individualizada en el numeral precedente el litoral de la X Región, por fuera de las líneas de base rectas, donde podrá capturar con cerco los siguientes recursos hidrobiológicos: Anchoveta, Caballa, Jurel, Merluza de cola, Sardina española y Sardina común.
+Deniégase la autorización solicitada por la peticionaria respecto de las áreas de pesca y recursos hidrobiológicos no contemplados en la presente Resolución, en virtud de los informes técnicos y normas legales y reglamentarias.
