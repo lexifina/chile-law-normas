@@ -1,0 +1,1 @@
+Artículo 13 B.- El fondo podrá contraer obligaciones hasta un 20% del patrimonio del fondo, con el fin de realizar las inversiones u operaciones a que se refiere el número 10) del artículo 13; pagar rescates de cuotas, y otras obligaciones necesarias para las actividades del fondo que la Superintendencia expresamente autorice.
