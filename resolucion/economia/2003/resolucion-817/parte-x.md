@@ -12,4 +12,4 @@ VIII Región, Zona Norte : 150 toneladas
 VIII Región Zona Centro : 150 toneladas
 VIII Región Zona Sur : 50 toneladas
 El área marítima comprendida entre la IX Región y el paralelo 41º28,6' L.S. se regirá por lo dispuesto en el artículo 2º del decreto exento Nº 277 de 2003, del Ministerio de Economía, Fomento y Reconstrucción que incrementa en 15 toneladas, la cuota a ser extraída durante el mes de abril.
-3º.- Los excesos en que se hubiere incurrido en las capturas efectuadas a la fecha de la presente resolución, en las áreas individualizadas en el numeral 2º, se descontarán a la respectiva área, a la fracción autorizada al mes de mayo.
+3º.- ELIMINADO
