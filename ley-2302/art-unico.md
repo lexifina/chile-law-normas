@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase a la Municipalidad de Melipilla para ceder a perpetuidad, a la Junta de Beneficencia de ese departamento, una manzana de terreno destinada a la construccion de habitaciones para obreros, cuyos cánones de arrendamiento se destinarán al sostenimiento del hospital de esa ciudad.
