@@ -1,0 +1,1 @@
+Artículo 48° Se prohíbe el funcionamiento de establecimientos docentes, comerciales, industriales, mineros o de otra índole en que se utilicen, manipulen o almacenen sustancias o materiales radioactivos o equipos que generen radiaciones ionizantes, sin previa autorización sanitaria competente.

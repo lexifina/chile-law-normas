@@ -1,0 +1,1 @@
+Artículo 34° Los locales en que se produzcan ruidos o trepidaciones, se someterán, con el fin de que éstos se eviten o aminoren y no se transmitan a las propiedades vecinas, adyacentes o hacia el exterior, a las disposiciones especiales que apruebe el municipio en coordinación con el Servicio de Salud.

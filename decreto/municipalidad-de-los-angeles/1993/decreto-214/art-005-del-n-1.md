@@ -1,0 +1,4 @@
+Artículo 5° Las personas que ordenen o hagan cargar o descargar cualquier clase de mercadería o materiales, deberán en forma inmediata, posterior a la acción de carga y/o descarga, hacer barrer y retirar los residuos que hayan caído a la vía pública.
+Si se desconociese la persona que dio la orden, la denuncia se formulará al conductor del vehículo, y a falta de éste, será responsable el ocupante a cualquier título de la propiedad donde se haya efectuado la carga o descarga.
+Durante el procedimiento de transporte a que hace alusión el presente artículo, el conductor del vehículo tomará las precauciones necesarias a fin de que no se produzcan derrames en el trayecto de recorrido, así como emisión de gases y/u olores molestos.
+Una vez efectuada la operación de descarga, las carrocerías deberán ser barridas para evitar el derrame posterior de partículas que ocasionense molestias y/o contaminación.

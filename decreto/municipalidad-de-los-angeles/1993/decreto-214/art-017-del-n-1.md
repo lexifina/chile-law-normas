@@ -1,0 +1,2 @@
+Artículo 17° En edificios o casas, la basura domiciliaria se podrá almacenar en recipientes o bolsas que cumplan con las características establecidas en el artículo 18° de la presente Ordenanza.
+Siempre que sea posible, de acuerdo a normas preestablecidas por el municipio, se deberá hacer separación limpia de materiales contenidos en la basura, como papeles, botellas u otros específicos, susceptibles de ser reutilizados y/o reciclados.

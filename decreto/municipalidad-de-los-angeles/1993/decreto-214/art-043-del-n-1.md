@@ -1,0 +1,1 @@
+Artículo 43° Se prohíbe el estacionamiento de vehículos, acoplados o colosos de carga superior a 1.750 Kg. y buses en las avenidas, calles, pasajes, plazas y aceras de poblaciones y en general en sectores residenciales.

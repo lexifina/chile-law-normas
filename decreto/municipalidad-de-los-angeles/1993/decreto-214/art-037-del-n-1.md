@@ -1,0 +1,1 @@
+Artículo 37° A los locales comerciales en general y en especial a los que expenden discos o cassetes, queda prohibido reproducir música de cualquier estilo a un volumen tal que trascienda hacia el exterior del establecimiento.

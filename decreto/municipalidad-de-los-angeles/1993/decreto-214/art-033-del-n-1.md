@@ -1,0 +1,2 @@
+Artículo 33° La Municipalidad podrá solicitar el estudio y calificación del ruido al Servicio de Salud u otro organismo competente debidamente autorizado, proceso que deberá ejecutarse instrumentalmente a objeto de evitar apreciaciones subjetivas o emocionales.
+El critero de calificación del ruido en relación con la reacción de la comunidad será el de la norma chilena oficial vigente del Ministerio de Salud o la que en el futuro la reemplace.
