@@ -8,5 +8,5 @@ a) El procedimiento para determinar los premios y su monto deberá quedar establ
 b) No podrán superar el 10% del valor inicial del contrato, incluidos sus reajustes.
 c) Deberán ser enterados por el Serviu mediante estados de pago especiales, cursados dentro de los 60 días siguientes al término del plazo contractual.
 d) Se calcularán en proporción al logro de la meta alcanzada.
-e) Su pago se dispondrá en la resolución del Serviu que aprueba la recepción de las obras.
+e) Su pago se dispondrá por resolución del SERVIU después de efectuada la recepción de las obras.
 El otorgamiento de premios será incompatible con la aplicación de cualquier multa.
