@@ -1,0 +1,1 @@
+Art. 2.o Autorízase al Presidente de la República para refundir en la Dirección de Aprovisionamiento las oficinas que desempeñen funciones análogas, pasando a dicha Dirección el personal de éstas que sea necesario.
