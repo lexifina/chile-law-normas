@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular, la extinción de la concesión de Servicio Público Buscapersonas Digital 900, otorgada mediante los decretos supremos señalados en la letra e) de los Vistos, a la empresa Comunicaciones Multisistemas Limitada, RUT 78.710.710-9, con domicilio en Avenida Eliodoro Yáñez Nº1634, comuna de Providencia, Región Metropolitana.
