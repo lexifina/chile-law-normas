@@ -75,8 +75,7 @@ Estas subestaciones de centrales generadoras, en conjunto con las subestaciones 
 1.2 Precios base de nudo en subestaciones principales en niveles de tensión diferentes a los señalados en 1.1 y en subestaciones no principales.
 Los precios de nudo en subestaciones principales en niveles de tensión diferentes a los señalados en 1.1 y en subestaciones no principales, incluidas las subestaciones primarias de distribución, se determinarán incrementando los precios de la energía y de la potencia de punta de la subestación principal que corresponda conforme se establece en 2.1, en los cargos por concepto de transformación y de transporte que resulten de la aplicación de las fórmulas siguientes, y verificando que no se exceda los límites denominados costos de conexión directa, de acuerdo con las condiciones de aplicación que se establece en 2.
 Cargo por concepto de transformación y transporte de energía:
-PBEP * ((1+ CBTE / 100)*(1+ (Ci * CBLEi * kmi /100 ))
--1)
+PBEP * ((1+ CBTE / 100)*(1+ (Ci * CBLEi * kmi /100 )) -1)
 Cargo por concepto de transformación y transporte de potencia:
 CBTP + (Ci * CBLPi * kmi)
 donde:
@@ -391,8 +390,8 @@ CHE: Chemical Equipment Plant Cost Index, publicado al
 quinto mes anterior al cual se aplique la
 indexación
 CHEo: Chemical Equipment Plant Cost Index
-correspondiente al mes de noviembre de 1999
-(436,50)
+correspondiente al mes de noviembre de
+1998 (436,50)
 IPC: Indice General de Precios al Consumidor
 correspondiente al mes anterior al cual se
 aplique la indexación
@@ -513,12 +512,8 @@ En caso que el punto de retiro pueda ser alimentado en condiciones normales de o
 2.4 Costos de conexión directa.
 Los precios de nudo en las subestaciones de generación-transporte no principales, aplicables a las ventas en nivel de voltaje de alta tensión de distribución, estarán limitados a valores máximos, que se determinan a través del procedimiento que se señala, considerando la alternativa de conexión directa a las líneas de 154 kV y de 220 kV que unan las subestaciones principales más cercanas.
 Estos precios máximos se determinarán comparando mensualmente, para un consumo con demanda máxima en horas de punta igual a la suma de todas las demandas máximas en horas de punta vigentes para fines de facturación en nivel de voltaje de alta tensión de distribución, y con un factor de carga mensual de 55%, el precio medio de la electricidad, en nivel de voltaje de alta tensión de distribución, que resultaría sin considerar esta opción de conexión directa, con el precio medio resultante para un consumo de las mismas características con los precios alternativos siguientes:
-Precio alternativo de la energía = PNET * (1 + µ )
-Precio alternativo de la potencia de punta = PNPT * (1 +
-µ )
-si DEM mayor que 20 MW: µ = 0,15 + 0,014 * KM
-si DEM menor o igual a 20 MW: µ =0,15 + 0,011 * (20-DEM)
-+0,014 * KM
+Precio alternativo de la energía = PNET * (1 + µ ) Precio alternativo de la potencia de punta = PNPT * (1 + µ )
+si DEM mayor que 20 MW: µ = 0,15 + 0,014 * KM si DEM menor o igual a 20 MW: µ =0,15 + 0,011 * (20-DEM) +0,014 * KM
 en que:
 PNET: Precio de nudo de la energía en la subestación principal
 más cercana en nivel de voltaje igual o superior a 154
@@ -553,18 +548,13 @@ En el caso que un cliente no opte por uno de los sistemas de facturación mencio
 Si un mismo cliente recibe energía en dos o más puntos de entrega, cuyos precios de nudo se calculan sobre la base de los precios de nudo en la misma subestación principal, los clientes podrán solicitar al vendedor, o a los vendedores, que para los fines de facturación, se consideren las demandas máximas de cada punto afectadas por un coeficiente, para compensar el posible efecto de diversidad. El valor de dicho coeficiente y demás normas de aplicación a este respecto se establecerán de común acuerdo entre el vendedor, o los vendedores, y el cliente.
 Los clientes tendrán el derecho de instalar a su cargo los equipos necesarios de medición y registro de demanda, en los grupos de puntos de suministro cuyos precios de nudo se calculen sobre la base de precios en la misma subestación principal, para establecer mensualmente el factor de diversidad del grupo correspondiente. En este caso, la demanda máxima en horas de punta a considerar en cada punto de entrega para fines de facturación será su aporte a la demanda máxima conjunta del grupo. Asimismo, la demanda máxima en horas fuera de punta a considerar en cada punto de entrega para fines de facturación será su aporte a la demanda máxima conjunta en horas fuera de punta del grupo. La empresa vendedora tendrá acceso a los equipos para su control e inspección. Lo anterior será igualmente aplicable en el caso de más de un suministrador.
 2.9.1 Demanda máxima leída
-En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega. Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora.
-En el caso que no existan o no hayan existido instrumentos que permitan obtener dichas demandas máximas directamente, la empresa vendedora las determinará mediante algún método adecuado Para los efectos de facturación se consideran los dos casos siguientes:
-Caso a): Empresas distribuidoras cuya mayor demanda
-máxima leída se produce en horas de punta.
-Caso b): Empresas distribuidoras cuya mayor demanda
-máxima leída se produce en horas fuera de punta.
-Para la clasificación de las empresas distribuidoras en los casos a) o b) señalados anteriormente se considerarán las demandas máximas leídas en los últimos 12 meses de consumo, incluido el mes que se factura. Se entenderá por demanda máxima leída al más alto valor de las demandas integradas en períodos sucesivos de 15 minutos.
+En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega. Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora. En el caso que no existan o no hayan existido instrumentos que permitan obtener dichas demandas máximas directamente, la empresa vendedora las determinará mediante algún método adecuado Para los efectos de facturación se consideran los dos casos siguientes:
+Caso a): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas de punta.
+Caso b): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas fuera de punta. Para la clasificación de las empresas distribuidoras en los casos a) o b) señalados anteriormente se considerarán las demandas máximas leídas en los últimos 12 meses de consumo, incluido el mes que se factura. Se entenderá por demanda máxima leída al más alto valor de las demandas integradas en períodos sucesivos de 15 minutos.
 Para las empresas distribuidoras clasificadas en el caso a), la demanda de facturación, en la cual se basa el cargo mensual por demanda máxima, será el promedio de las dos más altas demandas máximas leídas en las horas de punta de los últimos 12 meses, incluido el propio mes que se factura.
 Para las empresas distribuidoras clasificadas en el caso b), la facturación mensual de la demanda máxima incluirá los dos siguientes elementos que se sumarán en la factura:
 1. Cargo por demanda máxima de punta, y
-2. Cargo por demanda máxima fuera de punta
-La demanda de facturación, en la cual se basa el cargo por demanda máxima de punta, será el promedio de las dos más altas demandas máximas leídas en las horas de punta de los últimos 12 meses, incluido el propio mes que se factura.
+2. Cargo por demanda máxima fuera de punta La demanda de facturación, en la cual se basa el cargo por demanda máxima de punta, será el promedio de las dos más altas demandas máximas leídas en las horas de punta de los últimos 12 meses, incluido el propio mes que se factura.
 La demanda de facturación, en la cual se basa el cargo por demanda máxima fuera de punta, será el promedio de las dos más altas demandas máximas leídas en las horas fuera de punta de los últimos 12 meses, incluido el propio mes que se factura.
 El cargo por demanda máxima fuera de punta se aplicará a la diferencia entre la demanda de facturación fuera de punta y la demanda de facturación de punta. El precio que se aplicará a esta diferencia de demandas máximas será establecido de común acuerdo entre la empresa vendedora y la empresa compradora, y se basará en los costos adicionales en que incurra la empresa vendedora para suministrarla.
 Para cualquier empresa, ya sea clasificada en el caso a) o en el caso b), si la demanda de facturación, dentro o fuera de punta, sobrepasa la potencia conectada, cada kW de exceso sobre dicha potencia se cobrará al doble del precio establecido.
@@ -618,8 +608,7 @@ energía activa, se cobrará por cada kVArh.
 La facturación por consumos efectuados en instalaciones cuyo factor de potencia medio mensual sea inferior a 0,93, se recargará en un 1% por cada 0,01 en que dicho factor baje de 0,93.
 3.3 Facturación de la energía reactiva.
 El recargo por energía reactiva que se aplique a la facturación de un mes cualquiera, será el más alto que resulte de comparar los recargos calculados de acuerdo con los incisos 3.1 y 3.2 precedentes.
-4. Precios de Nudo Aplicables a Clientes Regulados
-en Zonas de Concesión de Empresas Distribuidoras
+4. Precios de Nudo Aplicables a Clientes Regulados en Zonas de Concesión de Empresas Distribuidoras
 Para efecto de la determinación de los precios de nudo a utilizar en las fórmulas tarifarias de concesionarios de servicio público de distribución, se entenderá que los precios de nudo en alta tensión de distribución, vigentes en la subestación primaria de distribución correspondiente al cliente, a que se refiere el numeral 7.1 del decreto Nº300 del Ministerio de Economía Fomento y Reconstrucción, publicado el 25 de junio de 1997, son los que resultan de aplicar las siguientes fórmulas, para cada concesionario y sector de distribución en donde se ubica el cliente:
 Para cada concesionario y sector de distribución los precios de nudo de energía y potencia se calcularán de la siguiente forma:
 Pe = Ni x Ri x PNEi x (1+ CBTEi / 100)
