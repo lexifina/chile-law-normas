@@ -1,0 +1,1 @@
+Artículo quinto.- La inversión comprometida por Abastible S.A. para desarrollar el proyecto total de distribución de gas de red en el área solicitada de la comuna de Los Angeles y que se materializará en el período de 20 años será de US$4.686.167.
