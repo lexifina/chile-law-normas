@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese al Instituto Aleman de la Union el permiso requerido por el art. 556 del Código Civil para conservar, durante treinta años, la propiedad del bien raiz que posee en dicha ciudad.
