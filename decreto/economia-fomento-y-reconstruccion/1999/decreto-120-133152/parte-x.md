@@ -1,0 +1,1 @@
+Otórgase el Patrocinio Oficial del Gobierno a la Octava Feria del Mueble, Hogar y Decoración '99, organizada por la Sociedad de Fomento Agrícola de Temuco A.G., que se llevará a efecto entre los días 29 de abril al 2 de mayo de 1999, ambas fechas inclusive, en el recinto de exposiciones que posee dicha entidad en la ciudad mencionada.
