@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo de Quellón", que podrá usar el nombre de "O.N.G. Isla del Sur", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº602, con fecha 18 de diciembre de 2000, en la Notaría Pública de Quellón, de don Pedro Hernán Larrere Castro.
