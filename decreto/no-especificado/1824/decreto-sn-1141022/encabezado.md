@@ -1,0 +1,2 @@
+ECLESIASTICOS.
+Santiago, Setiembre 13 de 1824. No solamente a los Seculares incumbe la sagrada obligacion de defender su Patria, sinó a todos los que participan de las ventajas que ofrece la sociedad. Si los Eclesiásticos por su elevado ministerio no son enrolados en las filas de los defensores de la independencia nacional, no pueden excusarse de defenderla por aquellos medios que les subministra la influencia del altar. Para estos fines he acordado y decreto lo siguiente:
