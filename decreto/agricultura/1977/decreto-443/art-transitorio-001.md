@@ -1,0 +1,2 @@
+1º.- Las funciones de Director del Registro de Propiedad de Variedades o Cultivares estarán provisoriamente a cargo del Ingeniero Agrónomo que se desempeñe como Jefe del Proyecto Nacional de Certificación de Semillas.
+Las funciones de Director subrogante del Registro estarán provisoriamente a cargo del Ingeniero Agrónomo que se desempeñe como Jefe de la Sección Semillas del Departamento de Laboratorio ambos de la División de Protección Agrícola del Servicio Agrícola y Ganadero.
