@@ -1,6 +1,6 @@
 1º.- Deléguese la facultad y atribución de destinar para estudio e investigación científica, cadáveres y partes de éstos que se encuentren en el Servicio Médico Legal, por tratarse de casos del artículo Nº 121 del Código de Procedimiento Penal de 1894, o casos del artículo Nº 201 del nuevo Código de Procedimiento Penal de 2000, según corresponda, en definitiva, por tratarse de casos médico legales, y que cumplan los requisitos legales y reglamentarios para proceder a su destinación, según lo dispuesto en el artículo 151 del Libro Noveno del Código Sanitario, en relación con el artículo 10º inciso tercero del reglamento del Libro Noveno del Código Sanitario, en las siguientes personas:
 I Región, Iquique : Dr. Pedro Iriondo Correa
-II Región, Antofagasta : Dr. Juan Cabanne González
+II Región, Antofagasta : Dr. Rodrigo Valdés Annunziata
 III Región, Copiapó : Dr. Carlos Silva Lazo
 IV Región, La Serena : Dra. Katia Cabrera Briceño
 V Región, Valparaíso : Dra. Aurelia Carrera Alvarez
