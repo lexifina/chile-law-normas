@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se declara que la falta de permiso para contraer matrimonio de los jefes i oficiales del Ejército i Armada hasta la fecha de la presente lei, no obsta para que sus familias puedan gozar del montepío militar con arreglo a las leyes.
