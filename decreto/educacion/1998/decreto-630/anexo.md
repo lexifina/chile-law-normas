@@ -1,0 +1,4 @@
+Cursa con alcance D.S. Nº 630, de 1998, del Ministerio de Educación
+Núm. 46.622.- Santiago, 16 de diciembre de 1998. Esta Contraloría General ha dado curso al decreto supremo del rubro, que delega la firma del Presidente de la República para las designaciones en comisión de servicios y de estudios en el extranjero o como beneficiario de becas del personal no académico de las universidades estatales en el Jefe de la División de Educación Superior del Ministerio de Educación, pero cumple con hacer presente que, dado que existe una delegación anterior a los señores Ministros de Estado, que incluye la materia en examen, otorgada mediante decreto supremo Nº 654, de 1994, debe entenderse que en lo particular tal delegación ha quedado sin efecto por el documento que en este acto se cursa.
+Saluda atentamente a US., Arturo Aylwin Azócar, Contralor General de la República.
+Al señor Ministro de Educación Presente
