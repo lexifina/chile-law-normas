@@ -1,0 +1,1 @@
+Artículo 12°.- La insignia y el diploma respectivo serán entregados al agraciado por el funcionario que designe el Ministro de Relaciones Exteriores, a menos que el propio Ministro estime del caso hacerlo por sí mismo.

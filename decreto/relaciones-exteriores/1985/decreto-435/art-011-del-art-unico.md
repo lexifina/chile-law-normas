@@ -1,0 +1,1 @@
+Artículo 11°.- Las solicitudes de concesión deberán llevar los siguientes datos: nombres y apellidos completos del candidato; nacionalidad; biografía resumida con indicación de los cargos o funciones que haya desempeñado, y relación detallada de los servicios prestados a la Nación.
