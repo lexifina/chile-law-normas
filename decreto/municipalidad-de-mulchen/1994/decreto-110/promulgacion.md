@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente de la VIII Región del Bío Bío, publíquese en el Diario Oficial de la República de Chile, transcríbase a todas las reparticiones municipales y archívese.- Emilio Quezada Salamanca, Alcalde Subrogante.- Fany Manríquez Daza, Secretario Municipal (S).
