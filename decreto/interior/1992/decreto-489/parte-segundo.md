@@ -1,0 +1,1 @@
+Artículo Segundo: Las Pensiones de Gracia que se conceden a los menores Marcelo Andrés, Cristián Hernán y Cinthia Vannessa Herrera Barria, se pagarán hasta que los beneficiarios cumplan 18 o 23 años de edad, siendo requisito indispensable para su cobro que al comienzo de cada año lectivo, acrediten ser alumno regular de un plantel educacional.
