@@ -1,0 +1,1 @@
+Artículo décimo segundo.- El conductor deberá retirar su vehículo del lugar en que lo tenga estacionado, antes que el parquímetro señale infracción, por haber transcurrido el tiempo cubierto por el número de fichas introducidas.
