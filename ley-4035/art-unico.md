@@ -1,0 +1,1 @@
+Artículo único.- Concédese su jubilación al profesor universitario del Instituto Pedagójico y de la Escuela de Bellas Artes don Enrique Nercaseaux y Moran, con mas de cincuenta años en la enseñanza nacional con una pension anual de veinticuatro mil pesos ($ 24,000).
