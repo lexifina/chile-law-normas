@@ -1,0 +1,1 @@
+Artículo 52.°- Las instituciones deberán comunicar a los Colegios Profesionales las normas sobre rendimiento exigido a los profesionales. Los Colegios podrán representar a las instituciones las normas que, a su juicio, no sean compatibles con la eficacia de las labores profesionales.

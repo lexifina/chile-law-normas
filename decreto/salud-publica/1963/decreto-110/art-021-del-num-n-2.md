@@ -1,0 +1,1 @@
+Artículo 21.°- Los profesionales funcionarios tendrán derecho a un 10 %, 2,5 %, 2,5 % y 5 %, sucesivamente, del sueldo base del grado 5.° por las horas contratadas, en concepto de diferencia entre cada uno de los grados establecidos en el artículo 7.° de la ley.

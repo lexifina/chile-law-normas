@@ -1,0 +1,1 @@
+Artículo 47.°- La precalificación, la calificación y la notificación de ésta se harán en un solo formulario cuyas características determinará cada Servicio Público, ajustándose a las normas del presente Reglamento.

@@ -1,0 +1,1 @@
+Artículo 66.°- En el caso de profesionales que por desempeñar diferentes cargos dentro de un mismo Servicio Público, tengan dos o más precalificaciones, la Comisión Calificadora deberá promediarlas en proporción al número de horas de cada cargo, con el fin de obtener una sola calificación que será válida para todos ellos.
