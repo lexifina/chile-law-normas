@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia de Dios en Concepción", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 07 de junio de 1983 y 13 de noviembre de 1984, otorgadas ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
