@@ -1,5 +1,0 @@
-Por decreto exento N° 73 de fecha 30 de abril de 1991 del Ministerio de Educación, se reconocío oficialmente al Centro de Formación Técnica Joaquín Edwards Bello, inscrito en el registro correspondiente bajo el N° 212 de fecha 25 de octubre de 1990, con domicilio en calle ganizado por la Sociedad Educacional Brunilda Briones y Compañía ltda. y representada legalmente por doña Margarita Silvia Benavides Villalón, cuyo fin es la docencia a nivel técnico para egresados de enseñanza media en el área de administración y comercio.
-Por este mismo cuerpo legal, se aprobó el proyecto institucional del Centro de Formación Técnica mencionado a que se refiere el artículo 65° de la Ley N° 18.962, con las siguientes carreras y títulos técnicos de nivel superior, las que podrán impartirse a contar del año 1991:
-Carrera: Secretario (a) Ejecutivo
-Título: Secretario(a) Ejecutivo(a) Carrera: Contabilidad
-Título: Contador General Para optar al título correspondiente, los alumnos deberán aprobar todas las asignaturas del plan de estudio y cumplir con las normas de evaluación, promoción y titulación aprobadas por el citado decreto para el Centro de Formación Técnica mencionado.
