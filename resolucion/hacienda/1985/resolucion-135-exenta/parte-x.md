@@ -1,0 +1,2 @@
+Modifícase la Resolución de Hacienda Nº 258, de 15 de Marzo de 1976, por la cual se nombró como Agente Oficial autorizado para la venta de Boletos de los Sorteos de Polla Chilena de Beneficencia, a doña María Isabel Claro Marchant; en el sentido que el nuevo nombramiento de este Agente es "Sociedad María I. Claro y Cía. Ltda.", domiciliada en San Diego Nº 935, de Santiago, cuyos socios son:
+Doña María Isabel Claro Marchant, RUT. Nº 2.129.928-6 y doña María Alicia Ossa Claro, RUT. Nº 7.012.979-5.
