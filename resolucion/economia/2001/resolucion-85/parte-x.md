@@ -13,6 +13,6 @@ Pesca Chile S.A. Cote Saint Jacques
 Pesca Chile S.A. Faro de Hércules
 Pesca Chile S.A. Puyuguapi
 Pesca Chile S.A. Tuamapu
-Pesca Chile S.A. Cisne Blanco
+Pesca Cisne S.A. Cisne Blanco
 Yelcho S.A. Pesquera Bec 2420/00
 Déjase sin efecto la resolución Nº 1.536 de 2000, de esta Subsecretaría, en virtud de lo dispuesto en la presente resolución.
