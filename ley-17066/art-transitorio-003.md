@@ -1,0 +1,1 @@
+Artículo 3°- Las causas en actual tramitación, a la fecha de publicación de la presente ley, en los Juzgados de Policía Local y relacionadas con las materias a que se refiere el N° 11 del artículo 13° de la ley N° 15.231, serán sustanciadas y resueltas por dichos Tribunales.
