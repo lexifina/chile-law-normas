@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Protocolo Adicional al Convenio "Hipólito Unanue" sobre Cooperación en Salud de los Países Miembros del Area Andina, suscrito el 5 de Abril de 1978, en Santa Cruz, Bolivia.
