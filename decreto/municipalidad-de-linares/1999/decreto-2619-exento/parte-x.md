@@ -1,0 +1,1 @@
+Déjese sin efecto en todas sus partes el decreto exento Nº 2.441 señalado en Vistos del presente decreto. Promúlgase la siguiente Ordenanza Municipal sobre patentes de alcoholes y horario de funcionamiento de establecimientos de expendio de bebidas alcohólicas.
