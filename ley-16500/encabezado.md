@@ -1,0 +1,3 @@
+LIBERA DE DEPOSITOS Y DE DERECHOS DE INTERNACION Y, EN GENERAL, DE TODO DERECHO O CONTRIBUCION LA INTERNACION DE LA MAQUINARIA QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
