@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyase la cifra "$8.900", por "$9.196" en la letra c), Artículo 3° del Decreto Supremo de Educación N° 15, de 1994, que establece el monto máximo de subsidio arancel Prueba de Aptitud Académica.
