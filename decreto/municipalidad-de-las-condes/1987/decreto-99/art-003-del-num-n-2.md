@@ -1,0 +1,3 @@
+Artículo 3°: Se entenderá para los efectos de esta Ordenanza:
+a) Espacio público: El área fuera de los límites de la propiedad privada que haya sido recibido por la Municipalidad como Bien Nacional de Uso Público, en virtud de la normativa vigente.
+b) Uso transitorio de espacio público: toda ocupación del mismo, con el objeto de ejecutar trabajos, rupturas y/o reparación de pavimentos de calzadas, aceras, jardines y sus restituciones, excavaciones, rellenos y acoplo de materiales, funcionamiento de maquinarias, etc. c) Restitución del Espacio Público: la acción de dejarlo en condiciones similares a la que tenía antes de su ocupación.
