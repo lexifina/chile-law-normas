@@ -1,0 +1,2 @@
+Artículo único.- Exonérase a la firma Du Pont Nitrate Company del pago de los derechos de internacion por la maquinaria que introduzca destinada a practicar en sus Oficinas ensayos de estraccion automática del caliche.
+Esta concesion durará por el término de dos años, contados desde la fecha de la presente lei, i el monto de los derechos no exederá de la cantidad de seis mil pesos ($ 6,000) oro de dieciocho peniques,.
