@@ -1,0 +1,1 @@
+ARTICULO TRANSITORIO.- Facúltase al Presidente de la República para dictar un nuevo texto coordinado y sistematizado del DFL. N° 9, de 1968, considerándose, en dicho texto, las modificaciones a que se refiere el artículo 1 de esta ley, así como cualesquiera otras modificaciones que se le hubieren introducido".
