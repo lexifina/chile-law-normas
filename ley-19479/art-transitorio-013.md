@@ -1,0 +1,1 @@
+Artículo 13.- Las concesiones vigentes para explotar recintos de depósito aduanero en terrenos de particulares continuarán sujetas a las disposiciones que actualmente las rigen, sin perjuicio del derecho de los concesionarios de solicitar la habilitación directa en los términos de esta ley.
