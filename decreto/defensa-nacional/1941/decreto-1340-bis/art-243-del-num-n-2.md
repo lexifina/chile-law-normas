@@ -1,9 +1,12 @@
-Art. 243. Los Armadores o Agentes de Naves que soliciten recibir o despachar sus naves en días domingos o festivos u horas extraordinarias, gratificarán al personal de Capitanías de Puerto en la siguiente forma:
-Días ordinarios:
-a) Cincuenta pesos ($ 50) por hora o fracción desde la hora del cierre del puerto hasta las 24.00 horas.
-b) Sesenta pesos ($ 60) por hora o fracción, desde las 00,00 horas hasta la hora de apertura del puerto.
-Días domingos o festivos:
-a) Cincuenta pesos ($ 50) por hora o fracción, desde la apertura del puerto hasta la hora del cierre del puerto.
-b) Setenta pesos ($ 70) por hora o fracción, desde la hora del cierre del puerto hasta las 24,00 horas.
-c) Ochenta pesos ($ 80) por hora o fracción, desde las 00,00 horas hasta la hora de apertura del puerto.
-Gozará, también, de esta gratificación y dentro de las mismas horas, el personal que a petición de los Armadores o Agentes sea apostado a bordo como vigilante y aquel personal de Oficinas que por turnos internos de cada Capitanía de Puerto deba atender efectivamente trabajos relacionados con el despacho o recepción de una nave (1).
+Art. 243. Los armadores o agentes de naves que soliciten recibir o despachar sus naves en días ordinarios, Domingos o festivos, gratificarán al personal que ejecuta esta labor de las Capitanías de Puerto y por intermedio de las planillas reglamentarias en la siguiente forma:
+Días ordinarios.
+a) Ochenta pesos ($ 80), por hora o fracción desde las horas del cierre del puerto hasta las 24.00 horas.
+b) Cien pesos ($ 100), por hora o fracción, desde las 0 horas hasta las hora de apertura del puerto.
+Días Domingos o festivos:
+a) Ochenta pesos ($ 80), por hora o fracción desde la apertura del puerto hasta la hora del cierre del puerto.
+b) Ciento veinte pesos ($ 120), por hora o fracción, desde la hora del cierre del puerto hasta las 24.00 horas.
+c) Ciento cincuenta pesos ($ 150), por hora o fracción, desde las 0 horas hasta la hora de apertura del puerto.
+Gozará, también, de esta gratificación y dentro de las mismas horas, el personal que, a petición de los armadores o agentes, sea apostado a bordo como vigilante y aquel personal de oficinas que por turnos internos de cada Capitanía de Puerto deba atender efectivamente trabajos relacionados con el despacho o recepción de una nave.
+La gratificación que indica el presente decreto se cobrará desde la hora que un armador o agente de nave solicita la recepción o despacho, hasta la hora que efectivamente ejecuta la labor el personal de la Capitanía de Puerto.
+En el horario nocturno, cuando un armador o agente no indique en la solicitud la hora de despacho o recepción de una nave, se cobrará la labor desde el cierre del puerto.
+Esta gratificación será reajustada anualmente en el porcentaje que fije el Banco Central de Chile con la información que le proporcione la Dirección General de Estadística, respecto al aumento del costo de la vida en el año inmediatamente anterior.
