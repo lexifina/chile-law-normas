@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada Club de Tenis Coyhaique", con domicilio en la provincia de Coyhaique, Undécima Región de Aysén del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 362 con fecha 24 de marzo de 1987 y la escritura pública otorgada el 25 de agosto del mismo año, ante los Notarios Públicos de Coyhaique, doña Ana María Sellán Rozas, suplente de don Julio Angalo Matamala y ante este último, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
