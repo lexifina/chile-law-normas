@@ -1,0 +1,2 @@
+1°.- Prohíbese la circulación de vehículos motorizados en la Avda. Presidente Errázuriz calzada norte, en el tramo comprendido entre calle Málaga y Avda. Américo Vespucio, entre las 22.00 hrs. P.M. y las 6.00 hrs. A.M.
+2°.- La I. Municipalidad de Las Condes deberá instalar las señalizaciones respectivas que indiquen la prohibición anterior, como asimismo las señales de velocidad máxima permitida para el tramo precedentemente indicado.
