@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Carlos Figueroa Serrano, Ministro del Interior.- Alvaro García Hurtado, Ministro de Economía.- Ricardo Lagos Escobar, Ministro de Obras Públicas.- Sergio Henríquez Díaz, Ministro Vivienda y Urbanismo.- Antonio Lara Bravo, Ministro de Planificación y Cooperación (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Marcelo Schilling Rodríguez, Subsecretario del Interior Subrogante.
