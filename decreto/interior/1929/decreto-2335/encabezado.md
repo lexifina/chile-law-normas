@@ -1,0 +1,6 @@
+Número 2.335.- Santiago, 22 de Mayo de 1929.- Teniendo presente:
+1.o Que el Decreto-Ley número 354, de 17 de marzo de 1925, tuvo por objeto uniformar y reducir a un solo cuerpo el estatuto territorial de la República por lo que respecta a las provincias y departamentos, cuyos límites, muchas veces simplemente tradicionales, y redactados en otros casos en forma vaga e incompleta, y sin un conocimiento suficiente del terreno, daban con frecuencia origen a dudas y conflictos administrativos o judiciales;
+2.o Que los decretos con fuerza de ley, números 8.582 y 8.583, de 30 de Diciembre de 1927, reformaron la antigua división administrativa de la República, a fin de ponerla más de acuerdo con las necesidades actuales, y de armonizar el buen servicio público con una prudente economía en la administración;
+3.o Que es de toda conveniencia reunir en un solo conjunto de fácil consulta, y con redacción clara y metódica, las disposiciones del decreto-ley 354, las alteraciones introducidas en el estatuto territorial por los decretos de Diciembre de 1927, y algunas nuevas modificaciones de la delimitación actual que la práctica hace considerar necesarias para el mejor servicio público, y
+4.o Considerando, además, la autorización que me confiere la ley número 4.544, de 21 de Enero próximo pasado,
+Decreto:
