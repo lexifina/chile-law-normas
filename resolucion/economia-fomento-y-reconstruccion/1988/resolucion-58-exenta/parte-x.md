@@ -1,0 +1,2 @@
+1.- Reemplázase en la comisión liquidadora de la Cooperativa de Vivienda y Servicios Habitacionales Peralillo Sur Ltda., de Peralillo, al señor Aquiles Cornejo Cornejo, por don Eugenio del Tránsito Contreras Zúñiga, quedando en adelante la comisión compuesta por el señor Eugenio del Tránsito Contreras Zúñiga y las señoras María Luisa Lorca Villalón y Elena Fernández Amigo.
+2.- Concédese un nuevo plazo, a contar de la fecha de publicación de la presente resolución en el Diario Oficial y hasta el 31 de diciembre de 1988, para que la comisión liquidadora cumpla su cometido.
