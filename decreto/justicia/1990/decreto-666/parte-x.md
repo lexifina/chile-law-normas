@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Bíblica Bautista El Bosque", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 08 de septiembre de 1989 y 15 de febrero y 06 de abril de 1990, otorgadas ante los Notarios Públicos de San Bernardo, don Lionel Rojas Meneses, las dos primeras y de Santiago, don Juan Ricardo San Martín Urrejola, la última, respectivamente.
