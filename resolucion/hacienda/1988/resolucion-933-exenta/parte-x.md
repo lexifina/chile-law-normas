@@ -1,0 +1,2 @@
+1.- Aplíquese a contar del 25 de Febrero de 1988, la Preferencia Arancelaria Regional del Acuerdo Regional Nº 4 a las importaciones originarias de la República de México.
+2.- A contar del 01 de Enero de 1980, se encuentra suspendida la PAR, respecto de Bolivia, Ecuador y Venezuela, hasta que tales países pongan en vigor las respectivas Listas de Excepciones ajustadas a los límites que a cada uno le corresponde.
