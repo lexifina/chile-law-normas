@@ -1,0 +1,1 @@
+Artículo transitorio: Los equipos detectores de velocidad en uso a la fecha de publicación del presente decreto, podrán continuar controlando el cumplimiento de las normas relativas a velocidad hasta el 30 de septiembre de 2001, sin someterse a lo dispuesto en los artículos segundo, tercero y cuarto precedentes de este decreto.
