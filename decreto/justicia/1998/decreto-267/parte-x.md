@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Ministerio Evangelístico Restaurando Vidas'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 22 de noviembre de 1996 y 3 de febrero de 1998, otorgadas ante los Notarios Públicos de Villa Alemana y Santiago, doña Ester Poloni Lagos, suplente de doña Marianne Hauser Soto y don Raúl Undurraga Laso, respectivamente.
