@@ -392,5 +392,6 @@ a) Título Técnico, otorgado por un establecimiento de Educación Superior del 
 b) Título de Técnico, otorgado por un establecimiento de Educación Media Técnico-Profesional.
 c) Haber aprobado a lo menos 4 semestres de una carrera impartida por una Universidad del Estado o reconocida por éste.
 IV Planta de Administrativos:
-- Licencia de Educación Media o equivalente V Planta de Auxiliares:
+- Licencia de Educación Media o equivalente
+V Planta de Auxiliares:
 - Haber aprobado la Educación Básica.
