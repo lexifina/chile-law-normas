@@ -1,0 +1,4 @@
+LEY NUM. 19.822
+MODIFICA LA LEY Nº 19.713, INCORPORANDO LAS UNIDADES DE PESQUERIA QUE INDICA EN LAS ZONAS QUE SEÑALA A LA MEDIDA DE ADMINISTRACION LIMITE MAXIMO DE CAPTURA POR ARMADOR
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o d e l e y:
