@@ -1,0 +1,1 @@
+Reemplázase, en el artículo transitorio de la Resolución Nº 1 de 1995, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, la expresión "31 de diciembre de 1996" por "31 de diciembre de 1998".
