@@ -1,0 +1,4 @@
+LEY NUM. 16.761
+CONCEDE, POR GRACIA, A DON RENE ARRAYET YRARRAZAVAL EL DERECHO A REJUBILAR Y RELIQUIDAR SU PENSION DE JUBILACIÓN QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
