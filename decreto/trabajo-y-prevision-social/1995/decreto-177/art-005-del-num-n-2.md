@@ -1,0 +1,3 @@
+Artículo 5°. A los efectos de la elección de sus representantes, cada afiliado votará por una sola persona y se elegirán como representantes los afiliados que obtengan las más altas mayorías. Ello es sin perjuicio de lo señalado en la parte final de la letra c) del artículo precedente respecto de la atribución de la asociación de funcionarios para designar, en su caso, un representante titular y uno suplente.
+En el caso de los representantes elegidos por los afiliados, los suplentes reemplazarán a los titulares de acuerdo al orden que resulte de las votaciones obtenidas.
+Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo durarán un año en sus funciones.
