@@ -1,0 +1,1 @@
+Anótese en la Contraloría General de la República, tómese razón, regístrese, comuníquese y publíquese en el Boletín Oficial y Boletín de Leyes y Decretos del Gobierno.-CARLOS DAVILA.- Nolasco Cárdenas.- J. E. Peña Villalón.- Enrique Zañartu P.-Arturo Puga.
