@@ -1,0 +1,3 @@
+NUEVO TITULO AL MINISTERIO DE GOBIERNO
+Santiago, Agosto 14 de 1824.
+Teniendo consideracion a que por un principio mal entendido se ha dado hasta ahora el nombre de Ministerio de Gobierno al que realmente debe titularse del Interior, pues sus atribuciones son relativas a todos los negocios peculiares al pais, y el título de Ministerio de Gobierno es un error aplicarlo especialmente a este, cuando todos los ministerios son propiamente de Gobierno mediante a que emanan de él: por tanto deseando dar a las cosas los nombres que realmente correspenden a su significacion, vengo en decretar lo siguiente:
