@@ -1,0 +1,6 @@
+# Decreto 486 de 1999, Ministerio de Relaciones Exteriores: PROMULGA EL DECIMOSEGUNDO PROTOCOLO ADICIONAL, SUSCRITO CON LOS ESTADOS PARTE DEL MERCOSUR, POR EL CUAL SE ESTABLECE QUE LA CERTIFICACION DE ORIGEN DE LOS PRODUCTOS DEL REINO MINERAL EXTRAIDOS DE YACIMIENTOS LOCALIZADOS EN EL TERRITORIO DE UNA DE LAS PARTES SIGNATARIAS Y QUE SE EXPORTEN AL TERRITORIO DE LA OTRA PARTE A TRAVES DE DUCTOS, SERA REALIZADA DE ACUERDO A LO DISPUESTO EN EL INSTRUCTIVO QUE SE INCLUYE EN ANEXO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=136039&idVersion=1999-05-07>
+- Date: 1999-05-07 (LeyChile (BCN), versión «Única» vigente desde el 7 de mayo de 1999 (1999-05-07); publicada en el Diario Oficial el 7 de mayo de 1999, promulgada el 7 de abril de 1999)
+- Text layer: html
+- Units: 1
