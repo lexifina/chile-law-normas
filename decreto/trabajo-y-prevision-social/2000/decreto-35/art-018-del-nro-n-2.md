@@ -1,0 +1,1 @@
+Artículo 18º: Para solicitar los beneficios establecidos en el presente Reglamento, los afiliados deberán presentar los antecedentes que contemplen las disposiciones que para cada caso imparta el Consejo Administrativo. Dichos antecedentes tendrán el carácter de estrictamente confidenciales.
