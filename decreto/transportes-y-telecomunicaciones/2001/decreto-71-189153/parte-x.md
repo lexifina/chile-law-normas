@@ -1,0 +1,1 @@
+Acéptase la renuncia voluntaria de don Rigoberto Sánchez Fuentes, RUT 9.247.738-K, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la I Región de Tarapacá, grado 4º de la EUS, de la Planta Directiva de la Subsecretaría de Transportes, a contar del 5 de julio de 2001.
