@@ -1,0 +1,2 @@
+Derógase el decreto supremo N.o 373, de 13 de Mayo de 1959, del Ministerio de Agricultura, que contiene las normas reglamentarias para la explotación de maderas en bosques fiscales.
+Declárase que esta derogación, es sin perjuicio de que sus normas, incorporadas a los contratos de concesión otorgadas con anterioridad al 27 de Enero de 1970, continuarán vigentes para los efectos de su aplicación, hasta el término de cada una de dichas concesiones.
