@@ -1,0 +1,3 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los estatutos de las Juntas de Vecinos que indica:
+-"Robert Kennedy", Unidad Vecinal No. 28, Comuna de Estación Central, (ex-Unidad Vecinal 5, Comuna de Maipú), aprobado por Decreto Supremo de Interior 831 de 12 de Junio de 1970, Diario Oficial 27.685 de 1970, Expediente 502, Región Metropolitana.
+-"Dr. Luis Bisquertt" (ex-"Exequiel González Cortés Sector Uno"), Unidad Vecinal No. 20, (ex-27), Comuna de Ñuñoa, aprobado por Decreto Supremo de Interior 1.924 de 24 de Noviembre de 1970, Diario Oficial 27.836 de 1971, Expediente 2.232, Región Metropolitana.
