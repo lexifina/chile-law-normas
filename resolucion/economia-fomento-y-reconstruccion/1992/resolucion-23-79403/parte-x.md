@@ -1,0 +1,2 @@
+1. Autorízase la existencia legal de la Cooperativa de Pescadores y Buzos Mariscadores Alcatraz Limitada, de Ventana, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2. Apruébase el estatuto de la mencionada entidad, que se contienen en el acta constitutiva protocolizada al final de los registros del notario público de la comuna de Santiago, don Félix Jara Cadot, bajo el número de Repertorio 858, con fecha 12 de Diciembre de 1991.
