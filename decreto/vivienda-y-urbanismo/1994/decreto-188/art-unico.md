@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyese en el inciso tercero del artículo 7° del D.S. N° 167, (V. y U.), de 1986, agregado por el número 2 del artículo único del D.S. N° 20, (V. y U.), de 1994, la expresión "el 31 de Diciembre del mismo año de la postulación", por la locución "el último día del período de postulación correspondiente al llamado siguiente a aquel en que hubiere participado el postulante".
+Por razones de urgencia la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
