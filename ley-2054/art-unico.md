@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese un suplemento de cien mil pesos ($ 100,000), al ítem 2,012, partida 23 del Presupuesto de Justicia, que consulta fondos para cubrir el mayor gasto que se ocasione en los diferentes servicios de los establecimientos penales.
