@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio sobre un Programa Integral para el Desarrollo de Actividades Científico Técnicas, Asistenciales y de Promoción de la Salud, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República del Perú el 23 de agosto de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
