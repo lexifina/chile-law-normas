@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo del Secano de Marchigüe", que podrá usar también el nombre "O.N.G. Expogama", con domicilio en la provincia de Cardenal Caro, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº484, con fecha 05 de noviembre de 2002, y la escritura pública de fecha 07 de julio de 2003, otorgados en la Notaría Pública de Santa Cruz, de don Jorge Carvallo Velasco y de Salamanca, de don Juan Pablo Urzúa Ortiz de Rozas, respectivamente.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
