@@ -1,0 +1,5 @@
+Artículo único: Modifícanse los artículos 11º y 12º del decreto supremo de Educación Nº216, de 2003, que reglamentó la subvención anual pro-retención a alumnos que se señalan de 7º año básico a 4º año medio humanístico-científico o técnico-profesional matriculados en establecimientos educacionales subvencionados y regidos por el decreto ley Nº3.166, de 1980, en el siguiente sentido:
+1.- Sustitúyase en el artículo 11º la frase "en el mes de enero de cada año", por la siguiente: "el último día hábil del mes de octubre de cada año".
+2.- Intercálese en el inciso 2º del artículo 12º:
+a) Entre la expresión "la solicitud a que se refiere la letra e) del artículo 7º anterior" y la expresión "ante el Secretario Regional Ministerial de Educación", la frase "con todos sus antecedentes completos".
+b) A continuación de la expresión "alumnos causantes de esta subvención", y antes de la expresión "acompañando los siguientes documentos" la frase "a más tardar el día 15 del mes de marzo, o el siguiente hábil si éste fuere inhábil, del año escolar siguiente a aquel en que dichos alumnos asistieron regularmente a clases,".
