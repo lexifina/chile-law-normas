@@ -1,0 +1,4 @@
+Artículo 1: Existirá en la Municipalidad de Pitrufquén un Registro Público de Personas Jurídicas Receptoras de Fondos Públicos, a cargo de la Secretaría de Planificación Secpla.
+Para estos efectos, se entenderán por transferencias de fondos públicos las subvenciones a personas jurídicas, sin prestación recíproca en bienes o servicios y todo subsidio que por cualquier motivo otorgue la Municipalidad de Pitrufquén para financiamiento de actividades específicas o programas especiales y los gastos inherentes o asociados a la realización de éstos.
+Las personas jurídicas que postulen a obtener fondos o subvenciones municipales deberán estar inscritas en el citado Registro con anterioridad a su solicitud, de conformidad a lo dispuesto en la ley Nº 19.862 y su reglamento.
+Asimismo, deberán incorporarse al Registro aquellas personas jurídicas que efectúen donaciones a la Municipalidad de Pitrufquén, sujetas a algún beneficio tributario.
