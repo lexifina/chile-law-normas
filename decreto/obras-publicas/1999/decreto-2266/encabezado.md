@@ -1,0 +1,11 @@
+MODIFICA REGIMEN JURIDICO DEL CONTRATO DE CONCESION DE
+LA OBRA PUBLICA FISCAL DENOMINADA ''AUTOPISTA
+SANTIAGO -SAN ANTONIO''
+Núm. 2.266.- Santiago, 20 de agosto de 1999.- Vistos:
+- El DFL MOP Nº 850, de 1997, que fija el texto refundido, coordinado y sistematizado de la ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, de 1960, Ley de Caminos.
+- El D.S. MOP Nº 900, de 1996, que fija el texto refundido, coordinado y sistematizado del DFL MOP Nº 164, de 1991, Ley de Concesiones de Obras Públicas.
+- El artículo 1º transitorio del D.S. MOP Nº 956, de 1997, Reglamento de la Ley de Concesiones de Obras Públicas.
+- El D.S. MOP Nº 322 de fecha 16 de junio de 1995, que adjudicó el contrato de concesión para la ejecución, conservación y explotación de la obra pública fiscal denominada ''Autopista Santiago-San Antonio''.
+- La carta de la sociedad concesionaria ''Autopista del Sol S.A.'', de fecha 17 de junio de 1999, en que solicita optar por la aplicación del nuevo Reglamento de la Ley de Concesiones de Obras Públicas contenido en el D.S. MOP Nº 956, de 1997, a su respectivo contrato.
+- La resolución Nº 520, de 1996, de la Contraloría General de la República, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55, de 1992.
+D e c r e t o:
