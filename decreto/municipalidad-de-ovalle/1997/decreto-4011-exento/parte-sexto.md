@@ -1,0 +1,1 @@
+Sexto: Para los efectos de la recolección de basura, ésta debe ser depositada en bolsas, en los receptáculos que al efecto se instalen en el respectivo frente de las propiedades o en la misma calle o pasaje, en los días y horas de recolección, debiendo otorgar las máximas facilidades a los camiones recolectores.
