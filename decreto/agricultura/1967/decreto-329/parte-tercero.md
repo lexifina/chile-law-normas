@@ -1,0 +1,1 @@
+Tercero.- Los terrenos del sector Río Cáceres que se anexan a la Reserva Forestal Lago Carlota, quedarán bajo la tuición y administración de la Dirección de Agricultura y Pesca, dependiente del Ministerio de Agricultura, facultades que ejercerá a través del Departamento Forestal.
