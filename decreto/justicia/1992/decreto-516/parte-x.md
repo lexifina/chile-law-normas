@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Trabajadores Municipales de Tomé", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas, de fechas 09 de octubre de 1990, 30 de agosto y 05 de diciembre de 1991 y 23 de marzo de 1992, otorgadas ante el Notario Público de Tomé, don Jorge Cerrutti Barberis.
