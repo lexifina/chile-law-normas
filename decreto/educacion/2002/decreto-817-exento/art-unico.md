@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la Iglesia de San Ignacio, ubicada en comuna y provincia de Santiago, Región Metropolitana, según área delimitada por el polígono A, B, C, D, A, que se indica en plano adjunto, que forma parte del presente decreto.
