@@ -1,0 +1,2 @@
+Artículo 3.- La Comisión Estratégica Territorial (CET) será la responsable de evaluar los proyectos, procesos, estructuras y reingeniería de la información territorial y los componentes del programa, en función de los objetivos municipales y por medio del Sistema de Información Geográfica (SIG) como instrumento de información para la toma de decisiones en el territorio comunal.
+Esta comisión la integrarán el Administrador Municipal, el Director de la Secretaría Comunal de Planificación, el Asesor Urbanista y un Concejal en representación del Concejo Municipal.
