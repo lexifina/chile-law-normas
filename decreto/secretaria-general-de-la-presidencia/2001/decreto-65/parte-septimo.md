@@ -1,0 +1,1 @@
+Artículo séptimo.- Para el buen funcionamiento de la Comisión, el Ministerio Secretaría General de la Presidencia proporcionará apoyo administrativo y de servicios, así como el personal que requiera para el desarrollo de sus funciones.
