@@ -35,5 +35,5 @@ ESTAN EN ESTE BUS
 _________________
 PAGUE CON SENCILLO
 4.- Los operadores que hayan optado por utilizar un cobrador, deberán disponer las medidas necesarias para el cobro de la tarifa en caso de habilitarse, en el futuro, otro sistema de cobro alternativo, como por ejemplo tarjetas de prepago u otras especies valoradas distintas del dinero propiamente tal.
-Adicionalmente, el vehículo podrá contar con un sistema de control de acceso al vehículo, ya sea físico o electrónico. En el caso de ser un dispositivo físico, deberá estar provisto de un mecanismo de desactivación (anulación del bloqueo), resguardado para ser usado sólo en caso de emergencia
+Adicionalmente, el vehículo podrá contar con un sistema de control de acceso al vehículo, ya sea físico o electrónico. En el caso de ser un dispositivo físico, deberá estar provisto de un mecanismo de desactivación (anulación del bloqueo), resguardado para ser usado sólo en caso de emergencia y cada vez que acceda al bus o descienda de este una persona discapacitada.
 5.- La presente resolución entrará en vigencia a los 45 días de la fecha de su publicación en el Diario Oficial.
