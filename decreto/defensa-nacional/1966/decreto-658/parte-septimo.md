@@ -1,0 +1,2 @@
+Séptimo: El personal de empleados contratados por la Empresa que desempeñe cargos directos, profesionales o técnicos, podrá percibir una bonificación especial que no podrá exceder del 50%, 40% y 25% respectivamente de los sueldos base correspondientes, y que se aprobará por resolución del Director.
+El personal que disfrute de pensión de la Defensa Nacional, no gozará de esta bonificación en la parte que exceda del tope máximo del DFL. N.o 68/60.
