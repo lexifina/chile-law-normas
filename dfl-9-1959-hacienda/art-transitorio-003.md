@@ -1,0 +1,1 @@
+Artículo 3.o El mayor gasto que demande la aplicación del presente decreto con fuerza de ley, se imputará a las economías del ítem 'Sueldos Fijos' del Presupuesto del Servicio Nacional de Salud, y, al ítem que se creará en dicho Presupuesto de acuerdo con el artículo 203, de la ley N.o 13,305.
