@@ -1,0 +1,1 @@
+Artículo 562.- Cuando se detona con máquina disparadora, ésta deberá estar localizada a una distancia determinada por el Supervisor. Los alambres de la línea de disparo deberán permanecer en cortocircuito hasta que la frente esté lista para detonarse, debiendo ser desconectados de ésta y puestos en cortocircuito tan pronto se haya efectuado el disparo.

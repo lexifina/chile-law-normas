@@ -1,0 +1,1 @@
+Artículo 8.- Titular o Propietario es la persona natural o jurídica a cuyo nombre se encuentra inscrita la concesión minera en el Registro de Descubrimiento o de Propiedad del Conservador de Minas respectivo, según corresponda.

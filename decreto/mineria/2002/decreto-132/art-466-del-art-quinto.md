@@ -1,0 +1,1 @@
+Artículo 466.- Los empalmes de los conductores deben ser asegurados por soldaduras o por conectores mecánicos, de modo que la unión a lo menos sea igual en conductividad y resistencia a la tracción del conductor. Tales empalmes deben ser adecuadamente cubiertos con una aislación equivalente a la del conductor de mayor aislación.

@@ -1,0 +1,1 @@
+Artículo 266.- Serán aplicables a las minas de carbón, todas las disposiciones del presente Reglamento, en especial las de los títulos III y IV, en todo lo pertinente y que no se oponga a las normas del presente título.

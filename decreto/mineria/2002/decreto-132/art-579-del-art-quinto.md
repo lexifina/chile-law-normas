@@ -1,0 +1,1 @@
+Artículo 579.- Las operaciones de la voladura deberán efectuarse con el menor número de personas que la práctica lo permita. Ninguna persona que no haya sido autorizada podrá estar presente, en o cerca del área de disparo.

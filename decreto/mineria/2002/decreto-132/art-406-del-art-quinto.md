@@ -1,0 +1,1 @@
+Artículo 406.- En plantas generadoras, subestaciones, centros de distribución y otros lugares en que exista el riesgo de contacto con equipos energizados, se deberá disponer de instrucciones escritas para el rescate de personas electrocutadas y su reanimación, así como de los medios necesarios para ello.

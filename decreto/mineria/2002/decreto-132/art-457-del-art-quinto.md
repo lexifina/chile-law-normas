@@ -1,0 +1,1 @@
+Artículo 457.- Las instalaciones de transformadores con devanados sumergidos en líquidos aislantes, deben regirse por las normas establecidas por la Superintendencia de Electricidad y Combustibles, además de las establecidas en este Reglamento.

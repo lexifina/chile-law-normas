@@ -1,0 +1,2 @@
+Artículo 241.- Toda mina a rajo abierto deberá estar a una distancia mínima de cien metros (100m) de carreteras de circulación habitual, tendidos eléctricos de alta tensión, vías de ferrocarril, líneas de suministro, que no tengan que ver con la explotación de la mina, como también de zonas urbanas, debidamente señalizada y/o cercada, para evitar que personas extrañas a la faena minera, accedan inadvertidamente a las zonas de trabajo.
+En casos especiales, el Servicio podrá exigir el cerco total o parcial de la faena, como de otras medidas que cumplan con igual propósito.

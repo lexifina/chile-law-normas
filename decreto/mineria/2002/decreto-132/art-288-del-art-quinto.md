@@ -1,0 +1,1 @@
+Artículo 288.- En el método de explotación por cámaras y pilares con recuperación de los pilares, el arranque de éstos debe emprenderse lo más rápidamente posible después de terminado el ciclo de trabajo.

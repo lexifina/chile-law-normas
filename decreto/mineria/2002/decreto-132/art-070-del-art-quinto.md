@@ -1,0 +1,1 @@
+Artículo 70.- El depósito y/o tratamiento de desechos de cualquier naturaleza, que se generen en los procesos mineros, deberá hacerse de acuerdo a compromisos ambientales y bajo las normas que para tal efecto dispongan los organismos nacionales competentes.

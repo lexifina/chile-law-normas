@@ -1,0 +1,1 @@
+Artículo 414.- Los equipos y aparatos móviles y portátiles deberán ser llevados al taller de mantención, para su revisión técnica después de cumplir, en cada tipo, con una cantidad preestablecida de horas o carga de trabajo.
