@@ -1,0 +1,1 @@
+Artículo 5° Los empleados a que se refiere el artículo 2° transitorio de este Estatuto conservarán los derechos que tenían en cuanto al reconocimiento de años para los efectos de su jubilación y montepío. Esta Caja aportará la cuota proporcional que le corresponda, en conformidad al acuerdo 35, de 14 de enero de 1941, adoptado por la I. Municipalidad de Santiago.
