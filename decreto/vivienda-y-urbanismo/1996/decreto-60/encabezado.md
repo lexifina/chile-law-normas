@@ -1,0 +1,16 @@
+APRUEBA DECLARACION DE ZONA DE CONSTRUCCION OBLIGATORIA Y PLAN SECCIONAL "ZONA DE CONSTRUCCION OBLIGATORIA SANTA ISABEL"
+Santiago, 15 de mayo de 1996.- Hoy se decretó lo que sigue:
+Núm. 60.- Visto: Los artículos 76 a 78, ambos inclusive, del Decreto con Fuerza de Ley N° 458, de Vivienda y Urbanismo, de 1975, Ley General de Urbanismo y Construcciones; el artículo 2.1.17. del Decreto Supremo N° 47, (V. y U.), de 1992, Ordenanza General de Urbanismo y Construcciones; la Resolución N° 2, del Consejo Regional del Gobierno Regional Metropolitano, de 1995, publicada en el Diario Oficial de 04 de Febrero de 1995; el artículo 32 número 8° de la Constitución Política de la República de Chile, y
+Considerando:
+a) El Acuerdo N° 72, de 17 de Mayo de 1995, del Concejo de la I. Municipalidad de Santiago, por el que se acordó aprobar la proposición de la Zona de Construcción Obligatoria Santa Isabel.
+b) El Decreto Alcaldicio Secc. 2da. N° 241, de 22 de Mayo de 1995, que promulga el Acuerdo N° 72, de 17 de Mayo de 1995, individualizado en la letra precedente.
+c) El Ord. N° 265/95, sin fecha, del Sr. Intendente Metropolitano y Presidente del Consejo Regional Metropolitano, por medio del cual se informa favorablemente la declaratoria de Zona de Construcción Obligatoria Santa Isabel.
+d) El Ord. N° 2685, de 31 de Agosto de 1995, del Director del Servicio de Impuestos Internos, que informa sobre la factibilidad técnica y legal del proyecto Zona de Construcción Obligatoria Santa Isabel.
+e) El Ord. N° 1001, de 24 de Mayo de 1995 y N° 1607, de 30 de Mayo de 1995, del Alcalde de la I.
+Municipalidad de Santiago, por los que se solicita del Ministro de Vivienda y Urbanismo la aprobación, por decreto supremo, de la Zona de Construcción Obligatoria Santa Isabel.
+f) El Ord. N° 2574, de 21 de Septiembre de 1995, del Secretario Ministerial Metropolitano de Vivienda y Urbanismo, que informa favorablemente el proyecto de Zona de Construcción Obligatoria Santa Isabel.
+g) El Ord. N° 894, de 8 de Noviembre de 1995, del Jefe de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo que solicita la tramitación del decreto supremo que apruebe la declaratoria de Zona de Construcción Obligatoria Santa Isabel.
+h) El Oficio N° 003456, de 29 de Enero de 1996, de la Contraloría General de la República, que devolvió sin tramitar el decreto N° 171, de 1995, del Ministerio de Vivienda y Urbanismo, mediante el cual se aprobaba la declaración de Zona de Construcción Obligatoria y Plan Seccional "Zona de Construcción Obligatoria Santa Isabel".
+i) El Acuerdo N° 32, de 20 de Marzo de 1996, del Concejo de la I. Municipalidad de Santiago, por el que se acordó insertar en el texto del Acuerdo N° 72, de 17 de mayo de 1995, a que alude el considerando a) del presente decreto, las modificaciones indicadas por la Contraloría General de la República en el Oficio identificado en el considerando h) precedente, en la forma que se señala en el anexo N° 1, del expediente administrativo, que forma parte integrante del Acuerdo N° 32 antes referido.
+j) El Decreto Alcaldicio Secc. 2da. N° 185, de 15 de Abril de 1996, que promulga el Acuerdo N° 32, de fecha 20 de Marzo de 1996, individualizado en la letra precedente,
+Decreto:
