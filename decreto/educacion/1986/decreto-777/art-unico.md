@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico las cuatro esculturas de mármol blanco que representan los continentes de Asia, Africa, Europa y América, y el espejo de agua en cuyas cuatro esquinas se encuentran dichas esculturas, ubicadas en la Plaza de Armas de Angol, provincia de Malleco, IX Región de La Araucanía.
