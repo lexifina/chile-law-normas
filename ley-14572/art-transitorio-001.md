@@ -1,0 +1,1 @@
+Artículos transitorios {ARTS. 1-2} Artículo 1.o Declárase válidamente pagado todo impuesto de cifra de negocios percibido por los Bancos y enterado en arcas fiscales como consecuencia de la aplicación del artículo 33.o de la ley número 14.171.
