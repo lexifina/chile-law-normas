@@ -1,0 +1,1 @@
+Artículo 2.o El personal del Juzgado de Letras de Menor Cuantía de Lota pasará a desempeñar los cargos respectivos de la planta fijada por el artículo 1.o. El Receptor del mismo Juzgado pasará a ser Receptor de Mayor Cuantía.
