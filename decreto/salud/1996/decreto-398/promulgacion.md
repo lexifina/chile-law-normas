@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Carlos Massad A., Ministro de Salud.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Fernando Muñoz Porras, Subsecretario de Salud.
