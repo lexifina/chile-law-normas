@@ -1,0 +1,1 @@
+Artículo 1º.- El actual Director General de Investigaciones, mientras mantenga su calidad de General de División, en servicio activo, continuará percibiendo exclusivamente las remuneraciones de dicho cargo.
