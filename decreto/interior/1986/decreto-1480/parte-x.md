@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 01 de Enero de 1987, la renuncia presentada por el Teniente General de Ejército Humberto Alfredo Guillermo Gordon Rubio, al cargo de Director de la Central Nacional de Informaciones (C.N.I).
+2.- Nómbrase, a contar de la misma fecha Director de la Central Nacional de Informaciones al Brigadier General Hugo Iván Salas Wenzel. Deja de ser Vice Director Nacional de la Central Nacional de Informaciones.
