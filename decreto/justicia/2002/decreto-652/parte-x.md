@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educativa de Desarrollo Económico y Social", pudiendo usar la denominación abreviada "Fundación Fedes", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 07 de septiembre de 2001, 28 de marzo y 11 de junio de 2002, otorgadas en la Notaría Pública de Santiago, de don Humberto Quezada Moreno,
