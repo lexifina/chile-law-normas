@@ -1,0 +1,4 @@
+1.- Declárase el sector de La Chimba como territorio objeto de estudio de un Plan Seccional definido por parte del actual Límite Urbano Norte, la Avenida Pedro Aguirre Cerda por el oriente, el deslinde norte del conjunto habitacional denominado ''Jardines del Norte'' por el sur y la Línea de la más alta marea por el poniente.
+2.- Postérgase en el sector antes definido y por el plazo de tres meses contados desde la fecha del presente decreto, todos los permisos de Subdivisión, Concesiones Marítimas, loteo o urbanización predial y de construcciones.
+3.- Publíquese el texto íntegro del presente decreto por una sola vez en el Diario Oficial y un extracto dos veces distintas en el diario comercial de mayor circulación en la comuna.
+4.- Encomiéndese a la Dirección de Obras Municipales adoptar las medidas necesarias para el fiel cumplimiento de lo dispuesto en este decreto.
