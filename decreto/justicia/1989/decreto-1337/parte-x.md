@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Social de Suboficiales Mayores y Suboficiales de Carabineros en Retiro de Puerto Montt", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de julio de 1988 y 28 de abril de 1989, otorgadas ante el Notario Público de Puerto Montt, don Julio O. Lara Suazola.
