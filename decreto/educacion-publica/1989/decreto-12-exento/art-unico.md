@@ -1,0 +1,1 @@
+Artículo único: Nómbrase, por un período de tres (3) años, a contar del 8 de enero de 1989 al arquitecto don Mario Paredes Gaete, como representante del Colegio de Arquitectos de Chile A.C. ante el Consejo de Monumentos Nacionales.
