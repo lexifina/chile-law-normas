@@ -1,0 +1,2 @@
+Artículo 21: Queda prohibido depositar en las bolsas y contenedores de basura, materiales incandescentes, escombros, materiales peligrosos, sean éstos explosivos, tóxicos, infecciosos, contaminantes, corrosivos o cualquier elemento o material que sea pernicioso para la salud humana, o que atente contra la integridad del medio ambiente y/o durabilidad del recipiente.
+Los elementos cortopunzantes tales como vidrios o espejos rotos, deben entregarse rotulados y separados del resto de los residuos domiciliarios.

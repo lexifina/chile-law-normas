@@ -1,0 +1,1 @@
+Artículo 15: Sin perjuicio de lo establecido en el artículo anterior, la municipalidad podrá retirar los residuos que excedan la cantidad señalada, previa solicitud y pago adicional por este servicio.

@@ -1,0 +1,1 @@
+Artículo 32: Sin perjuicio de lo establecido en el artículo 27, cualquier habitante o residente de la comuna podrá denunciar toda infracción a la presente ordenanza ante los Inspectores Municipales o Carabineros de Chile, quienes darán curso inmediato al procedimiento respectivo, o en su defecto podrán interponer la demanda respectiva ante el tribunal competente.

@@ -1,0 +1,1 @@
+Artículo 11: En las casas o inmuebles habitacionales, los residuos domiciliarios se deberán almacenar en contenedores o recipientes adecuados para este fin, en ningún caso éstos podrán estar fabricados con madera, papel o cartón.
