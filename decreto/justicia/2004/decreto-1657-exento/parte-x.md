@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Senda", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de octubre de 2000, 28 de diciembre de 2001 y 20 de enero de 2004, otorgadas en las Notarías Públicas de Iquique, de don Jorge Tomás Agurto Chamorro, la primera, de doña María Antonieta Niño de Zepeda Parra, la segunda, y de don Carlos Ernesto Vila Molina, la tercera.
