@@ -1,0 +1,1 @@
+Artículo cuarto: La postulación al presente Premio podrá presentarla cualquier persona de las señaladas en el artículo primero o institución vinculada a la Educación o a la Cultura entre los meses de septiembre y octubre de cada año.
