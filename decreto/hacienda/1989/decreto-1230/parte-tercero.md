@@ -130,13 +130,9 @@ Atacama.
 7.San Pedro Permanente Paso de personas y
 de Atacama todo tipo de opera-
 ciones aduaneras.
-8.Puerto de Permanente Paso de personas,
-Mejillones importación de
-amoníaco, ácido
-sulfúrico, carbón,
-trigo, ceniza de
-soda, exportación
-y rancho de naves.
+8. Puerto de Permanente Paso de personas y
+Mejillones todo tipo de
+operaciones.
 9.Aeropuerto Permanente Paso de personas y
 Internacional todo tipo de opera-
 Cerro Moreno ciones aduaneras.
