@@ -1,0 +1,3 @@
+APRUEBA BASES ADMINISTRATIVAS Y TECNICAS DE LICITACION QUE INDICA
+Núm. 2.114.- Las Condes, 17 de julio de 2003.- Vistos y teniendo presente: La necesidad de recuperar y remodelar el recinto del Parque Araucano donde se localiza la Piscina Municipal a fin de habilitarlo y destinarlo al uso de la comunidad; el Certificado de Informaciones Previas Nº 1.316 de 1 de julio de 2003 extendido por la Dirección de Obras Municipales; lo dispuesto en el decreto alcaldicio sección 1ª Nº 3.228 de 2000 y en uso de las facultades que me han sido delegadas por decreto alcaldicio sección 1ª Nº 3.257 del 15 de diciembre de 2000,
+D e c r e t o:
