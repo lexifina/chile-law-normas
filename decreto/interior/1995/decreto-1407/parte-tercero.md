@@ -1,0 +1,1 @@
+Artículo tercero: Para el cumplimiento de la función encomendada, se autoriza al Ministro del Interior para requerir de la autoridad competente, si fuera necesario, la asignación de mayores recursos presupuestarios de conformidad al ordenamiento legal vigente.
