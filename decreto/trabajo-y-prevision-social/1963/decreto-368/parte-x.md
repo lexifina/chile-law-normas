@@ -1,0 +1,2 @@
+"Declárase que los artículos del Reglamento Orgánico de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado, aprobado por decreto supremo número 1.416 de 19 de Julio de 1935, del ex Ministerio de Fomento que ordena reemplazar el decreto supremo N.o 182, de 18 de Abril último, son los N.os 72, 73 y 74 y no los artículos 71, 72 y 73."
+"Igualmente, la cita a los artículos 71 y 72 del mismo Reglamento que se hace en el artículo transitorio, se rectifica en el sentido de que ella es a los artículos 72 y 73."
