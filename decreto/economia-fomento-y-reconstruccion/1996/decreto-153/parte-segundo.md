@@ -1,1 +1,0 @@
-Artículo segundo: El señor Alen Cea Bascur expirará en sus funciones, en forma conjunta con las personas que fueron designadas como miembros titulares y suplentes del Consejo referido en el artículo precedente, en el decreto supremo N° 679, de 1992, del Ministerio de Economía, Fomento y Reconstrucción.
