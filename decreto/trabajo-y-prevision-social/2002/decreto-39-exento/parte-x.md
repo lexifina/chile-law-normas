@@ -1,0 +1,2 @@
+1.- Exceptúase el vehículo marca Samsung, modelo SQ5 2.0 AT año 2000, Nº de motor SR 20035572, Nº chasis MA4C2BMY, inscripción en el Registro de Vehículos Motorizados TV 6289-0, de propiedad de la Dirección del Trabajo y de uso exclusivo del Director de dicho Servicio, de la obligación contenida en el artículo Nº 3 del decreto ley Nº799 de 1974, sobre uso de disco distintivo;
+2.- Autorízase la circulación del vehículo individualizado anteriormente en días sábado, domingo y festivos.
