@@ -1,0 +1,1 @@
+1°.- Apruébese el adelanto de la vigencia de los Bienes Raíces no Agrícolas de la Comuna de Vallenar, a partir del Segundo Semestre de 1995, de conformidad con lo establecido en el artículo 2°, de la Ley N° 19.380.
