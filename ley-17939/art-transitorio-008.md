@@ -1,0 +1,1 @@
+Artículo 8°.- Las modificaciones de territorios que se produjeren en los Juzgados en lo Criminal, con motivo de la presente ley, serán fijadas por el Presidente de la República, de conformidad a lo dispuesto en los incisos segundo y tercero del artículo 43 del Codigo Orgánico de Tribunales.
