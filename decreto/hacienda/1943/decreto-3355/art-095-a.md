@@ -1,0 +1,2 @@
+Art. 95° A. Todo productor de vino o chichas, deberá presentar al Servicio antes del 15 de mayo una declaración detallada de su cosecha correspondiente al año en que la haya obtenido, en formulario que proporcionará la Dirección. Esta declaración podrá ser rectificada antes del 1° de junio, en caso de que la cosecha definitiva obtenida por el productor sea menor o mayor a la declarada primitivamente.
+Igual obligación tienen los viñateros cuyas viñas están inscritas en el Rol Especial de Uvas de Mesa, por las cosechas de uvas que obtengan.
