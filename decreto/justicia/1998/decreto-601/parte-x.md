@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad, ''Centro de Ex Alumnas de los SS.CC. Monjas Francesas de Valparaíso y Viña del Mar'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 17 de septiembre de 1996, y 5 de mayo de 1998, otorgadas ante el Notario Público de Viña del Mar, doña María Victoria Lucares Robledo.
