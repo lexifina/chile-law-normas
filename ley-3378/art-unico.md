@@ -1,0 +1,1 @@
+"Artículo único.- La Empresa de los Ferrocarriles permitirá el arrastre con los trenes de la Empresa, libre de todo pago, del coche-museo destinado por la Direccion Jeneral de los Servicios Agrícolas a las escursiones de estudio y propaganda de los establecimientos de enseñanza y fomento agrícolas."
