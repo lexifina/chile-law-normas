@@ -1,0 +1,1 @@
+Artículo 69.- No se podrán emplear términos, expresiones o gráficos con fines promocionales que contraríen la verdad científica o induzcan a confusión o engaño, como tampoco expresiones exageradas respecto a las propiedades o efectos de un producto.
