@@ -1,0 +1,1 @@
+Artículo 4.o Facúltase al Presidente de la República para refundir en un texto definitivo la ley 5.169, con las modificaciones que haya experimentado, y para dar al texto así refundido el número correspondiente a una ley de la República.
