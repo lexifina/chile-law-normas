@@ -1,0 +1,6 @@
+APRUEBA LA DISOLUCION DE LA COOPERATIVA DE VIVIENDA Y SERVICIOS HABITACIONALES PERSONAL SHYF CERRILLOS LTDA., DE SANTIAGO
+Núm. 1-72.- Santiago, 8 de Agosto de 1984.- Visto: Lo dispuesto en los artículos 50 y 132, del decreto supremo N° 502, de 1978, del Ministerio de Economía Fomento y Reconstrucción; en el artículo 413 del Código de, Comercio; en la Ley N° 16.436; en el decreto supremo N° 505, de 1966, de este Ministerio, y en la resolución N° 600, de 1977, de la Contraloría General de la República,
+Considerando:
+Que la Cooperativa de Vivienda y Servicios Habitacionales Personal Shyf Cerrillos Ltda., de Santiago, fue autorizada por decreto supremo N° 680, de 3 de Junio de 1966, del Ministerio de Economía, Fomento y Reconstrucción, publicado en el Diario Oficial de 2 de Julio de 1966.
+Que la mencionada entidad acordó su disolución en Junta General Extraordinaria de Socios celebrada el 5 de Febrero de 1984, según consta del acta reducida a escritura pública con fecha 20 de Febrero de 1984, ante el Notario de Maipú don Alberto Rodríguez Rodríguez, suplente del titular don Oscar A. Oyarzo Labra y que se entiende formar parte de la presente resolución,
+Resuelvo:
