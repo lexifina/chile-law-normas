@@ -1,0 +1,2 @@
+1.- En la letra a) del artículo 6° del decreto supremo No. 167, de 1984 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, sustitúyese el primer punto seguido por un punto y coma (;) y agrégase la siguiente frase:
+"en el caso de las Plantas Revisoras de la Clase B se aceptará en reemplazo del pozo de revisión una plataforma elevadora de capacidad adecuada al tipo de vehículos que se revisa."
