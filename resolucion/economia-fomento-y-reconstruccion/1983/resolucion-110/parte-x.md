@@ -1,0 +1,7 @@
+1.- Declárase disuelta, a contar de la fecha de publicación de la presente resolución en el Diario Oficial, la Cooperativa de Vivenda y Servicios Habitacionales Villa Comapu Ltda., de Santiago.
+2.- Desígnase una Comisión liquidadora, la que se desempeñará en calidad de mandataria de la cooperativa, integrada por las siguientes personas: María Teresa González Valdebenito, Joyce Brown Fernández y María Cristina Cardoch Zedan.
+3.- Concédese un plazo contado desde la fecha de publicación de la presente resolución en el Diario Oficial y hasta el 30 de Junio de 1983, fecha en la cual cesarán todas las facultades, para que la Comisión Liquidadora nominada cumpla su cometido.
+4.- La liquidación se practicará conforme a las normas establecidas en la resolución exenta Nº 1-767, de 1982, del Departamento de Cooperativas de la Subsecretaría de Economía, Fomento y Reconstrucción.
+5.- Los honorarios de la comisión liquidadora se determinarán en conformidad a las normas establecidas en el decreto supremo Nº 232, de este Ministerio.
+6.- Todas las autoridades de la cooperativa cesarán en sus funciones, en la fecha señalada en el número uno, debiendo poner a disposición de la comisión liquidadora toda la documentación, bienes, útiles y enseres que se encuentren a su cargo, mediante inventario practicado y suscrito ante un ministro de fe.
+7.- Los miembros de la comisión liquidadora estarán sujetos en el ejercicio de sus funciones, a las responsabilidades civiles y penales que legalmente correspondan.
