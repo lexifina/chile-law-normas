@@ -1,0 +1,1 @@
+Art. 2.o Los comerciantes que actualmente se encuentren en el caso a que se refiere el artículo 15, no podrán renovar su clasificación, y terminado el trienio para el cual se encuentran clasificados, deberán instalar sus negocios en conformidad a lo dispuesto en dicho artículo.
