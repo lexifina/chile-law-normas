@@ -1,0 +1,1 @@
+Artículo 83: El Consejo, por simple mayoría, podrá acordar que un asunto que requiera de su pronunciamiento sea estudiado e informado previamente por alguna comisión; en igual forma, podrá eximirlo de este trámite en el estado en que se encuentre.

@@ -1,0 +1,1 @@
+Artículo 75: Un ejemplar del acta, con sus hojas foliadas, se incorporará por estricto orden de fecha en el libro que al efecto llevará y custodiará el Secretario Municipal y que se denominará ''Libro de Actas del Consejo Económico y Social Comunal''.

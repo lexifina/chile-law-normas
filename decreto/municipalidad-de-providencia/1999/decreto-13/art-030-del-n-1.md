@@ -1,0 +1,1 @@
+Artículo 30: Notificado el fallo del Tribunal Electoral que acoge un reclamo el Secretario Municipal procederá a convocar dentro de los 5 días hábiles siguientes a una nueva asamblea del respectivo estamento, para la elección de sus representantes en el Consejo.

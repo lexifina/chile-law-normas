@@ -1,0 +1,1 @@
+Artículo 2: De acuerdo a lo dispuesto por el artículo 8º transitorio de la ley Nº19.602, el nuevo Consejo Económico y Social Comunal deberá quedar instalado dentro de los 60 días siguientes a la fecha de publicación del presente Reglamento. El día en que se instale el nuevo Consejo cesará en funciones el actual Consejo Económico y Social de Providencia.
