@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE DERECHOS MUNICIPALES
+Núm. 1.428.- Putaendo, 16 de noviembre de 2001.- Vistos: Estos antecedentes; la necesidad de modificar y complementar la Ordenanza Local sobre Derechos Municipales, Concesiones y Servicios fijados por decreto Alcaldicio Nº 55 de fecha 24 de enero de 1995, publicada en el Diario Oficial con fecha 9 de febrero del mismo año; el artículo 42º del decreto ley Nº 3.063 de 1979, sobre Rentas Municipales; el acuerdo de Concejo sesión Nº33 de fecha 12 de noviembre de 2001, y las atribuciones que me confiere el DFL Nº 2/19.602, texto refundido de la ley Nº 18.695, Orgánica Constitucional de Municipalidades,
+D e c r e t o:
