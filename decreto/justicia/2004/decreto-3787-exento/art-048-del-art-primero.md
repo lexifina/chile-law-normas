@@ -1,0 +1,2 @@
+Artículo 48: La Corporación podrá modificar sus Estatutos, sólo por acuerdo de una Asamblea General Extraordinaria, adoptado por los dos tercios de los socios activos presentes.
+La Asamblea deberá celebrarse con asistencia de un Notario, u otro Ministro de Fe legalmente facultado, quien certificará el hecho, de haberse cumplido con todas las formalidades que establecen estos Estatutos para su reforma.

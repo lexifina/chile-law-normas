@@ -1,0 +1,2 @@
+Artículo 1º: Constitúyese una Corporación de Derecho Privado, sin fin de lucro que se denominará, "Corporación del Adulto Mayor...................", que también podrá usar el nombre de.....................", en adelante la "Corporación".
+La Corporación se regirá por las normas del título XXXIII, del Libro Primero, del Código Civil, por el Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones del Ministerio de Justicia, y por los presentes Estatutos.
