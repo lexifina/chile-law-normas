@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación de Beneficencia Belén'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de diciembre de 1998, 4 de agosto y 17 de noviembre de 1999, otorgadas ante los Notarios Públicos de Santiago, don Pedro Ricardo Reveco Hormazábal, las dos primeras, y don Fernando Alzate Claro, suplente de doña Antonieta Mendoza Escalas, la última.
