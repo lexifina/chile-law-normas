@@ -1,0 +1,2 @@
+1.- Modifícase la Resolución No. 379, de 21 de Agosto de 1989, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en el sentido de excluir del sistema de operación de los automóviles de alquiler que en ella se establece, a la Región Metropolitana.
+2.-La presente Resolución entrará en vigencia en el plazo de 15 días contados desde la fecha de su publicación en el Diario Oficial.
