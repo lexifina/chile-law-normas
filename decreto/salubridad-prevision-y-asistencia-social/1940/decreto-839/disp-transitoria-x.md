@@ -1,0 +1,1 @@
+Art. transitorio. Las maternidades particulares actualmente autorizadas deberán solicitar, dentro del plazo de sesenta días, a contar desde la entrada en vigencia de este Reglamento, la renovación de su permiso. Se entenderá cancelada automáticamente la autorización de aquellas que no cumplan esta prescripción en el plazo fijado.
