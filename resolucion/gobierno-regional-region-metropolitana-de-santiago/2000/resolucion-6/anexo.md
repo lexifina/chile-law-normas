@@ -1,0 +1,5 @@
+Cursa con alcance resolución Nº6, de 2000, del Gobierno Regional Metropolitano
+Nº 41.417.- Santiago, 30 de octubre de 2000. La Contraloría General ha tomado razón del instrumento de la suma, a través del cual se modifica el Plan Regulador Metropolitano de Santiago, aprobado por resolución Nº20, de 1994, del Gobierno Regional Metropolitano, en cuya virtud se dispone la reincorporación de las Zonas Industriales Exclusivas con Actividaes Molestas de la comuna de Cerrillos, en el entendido que los distanciamientos de 40 y 20 mts. que se establecen en el punto 3.3 relativos a construcción de muros y barreras perimetrales de mayor altura, se deben medir desde la línea oficial o de cierro de la zona habitacional, respectivamente, hasta la edificación de la zona industrial y no como se grafica en los planos RM-PRM-ZIER-CER-99-1 y RM-PRM-ZIER-CER-99-2.
+Saluda atentamente a Ud., Arturo Aylwin Azócar, Contralor General de la República.
+Al señor Intendente y Presidente del Gobierno Regional Metropolitano Presente.
+Gobierno Regional de la Araucanía
