@@ -1,0 +1,1 @@
+Artículo transitorio.- Las autorizaciones otorgadas por la Dirección General para navegar sin práctico, de conformidad con el artículo 31, que se sustituye, otorgadas con anterioridad al 31 de Diciembre de 1996, continuarán vigentes.
