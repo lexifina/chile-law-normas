@@ -1,0 +1,3 @@
+MODIFICA DECRETO ALCALDICIO NUMERO 215, DE 1983
+Núm. 2 exento.- San José de Maipo, Enero 3 de 1986.- Vistos: el artículo 6° transitorio y demás pertinentes del decreto ley N° 3.063 de 1979, sobre rentas municipales; el decreto alcaldicio N° 215 de 30 de Diciembre de 1983 mediante el cual se dictó la ordenanza local sobre derechos municipales para el año 1984; el decreto alcaldicio N° 23 de 30 de Enero de 1985, mediante el cual se amplió el decreto alcaldicio N° 215 de 30.01.83 y se prorrogó su vigencia por el año 1984 y teniendo presente las facultades que me confiere el decreto ley N° 1.289 de 1976, Ley Orgánica de Municipios y Administración Comunal.
+Decreto:
