@@ -1,0 +1,1 @@
+Segundo: El sistema de Tarjeta de Estacionamiento de Tiempo Limitado, en adelante, el sistema, se aplicará principalmente en los lugares de mayor congestión vehicular, los que se determinarán mediante resolución Municipal.

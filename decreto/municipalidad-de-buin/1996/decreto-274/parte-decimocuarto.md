@@ -1,0 +1,1 @@
+Decimocuarto: Sin perjuicio de las prohibiciones establecidas en el presente título, en las zonas afectas al sistema deberán respetarse estrictamente todas y cada una de las prohibiciones de detención y/o estacionamiento contempladas en la Ley del Tránsito, como asimismo las contenidas en esta Ordenanza y en virtud de la señalización existente.

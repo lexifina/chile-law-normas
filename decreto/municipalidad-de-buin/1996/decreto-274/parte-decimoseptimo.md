@@ -1,0 +1,1 @@
+Decimoséptimo: Las infracciones a la Ley del Tránsito que cometan en la zona afecta al sistema tales como estacionarse en los 10 metros iniciales de esquinas, en doble fila, en aceras y en otros lugares prohibidos se sancionarán conforme a las disposiciones de esa Ley de Tránsito y de la Ley Orgánica de los Juzgados de Policía Local.
