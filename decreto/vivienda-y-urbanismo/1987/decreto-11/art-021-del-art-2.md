@@ -1,0 +1,1 @@
+Artículo 21.- Mediante resoluciones del Ministro de Vivienda y Urbanismo, publicadas en el Diario Oficial, se señalarán las menciones y datos que deberán contener las solicitudes de inscripción, su forma de presentación, documentos que deberán acompañarse a ellas y, en general, todas aquellas operaciones o actos que incidan en la aplicación práctica de este reglamento.
