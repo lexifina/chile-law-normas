@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales "Proa al Sol Limitada", a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, que se contienen en el acta constitutiva reducida a escritura pública ante la Notario Público de la ciudad de Valparaíso, doña Sonia Ravanal Toro, con fecha 27 de Noviembre de 1995 y anotada en el respectivo repertorio, bajo el N° 1391.
