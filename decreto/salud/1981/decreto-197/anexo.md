@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica Cursa con alcance decreto 197, de 1981, del Ministerio de Salud
+N° 34.482.- Santiago, 20 de Octubre de 1981 Esta Contraloría General ha tomado razón del decreto del epígrafe, mediante el cual se aprueba el reglamento de profesionales funcionarios generales de zona, en el entendido de que la frase "salvo los casos de excepción contemplados en el artículo 43, inciso segundo de la ley 15.076", agregada al inciso segundo de su artículo 4°, no tiene otro alcance que el de exceptuar del concurso para optar a becas de retorno a los profesionales generales de zona cuyos contratos les otorguen derecho a ellas, de acuerdo a lo que previene el precepto citado de la ley 15.076, y a lo que manifestare este Organismo de Control en su oficio 29.385, del presente año, por el cual devolvió sin tramitar el instrumento en examen.
+Con el alcance que antecede, esta Entidad Fiscalizadora ha dado curso al documento del rubro.
+Dios guarde a Ud.- Osvaldo Iturriaga Ruiz, Contralor General.
+Al señor Ministro de Salud Presente.
