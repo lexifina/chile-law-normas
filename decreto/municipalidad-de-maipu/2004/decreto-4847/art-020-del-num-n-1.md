@@ -1,0 +1,1 @@
+Artículo 20: Toda infracción denunciada por contravención a esta ordenanza, será sancionada por el Juez de Policía Local, quien podrá aplicar multas de hasta 5 (cinco) U.T.M., sin perjuicio de otras sanciones que pudiera aplicar la Municipalidad, y otros organismos fiscalizadores competentes.

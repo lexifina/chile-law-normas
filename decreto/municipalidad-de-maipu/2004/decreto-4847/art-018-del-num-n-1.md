@@ -1,0 +1,1 @@
+Artículo 18: Los Inspectores Municipales cursarán citaciones a los Juzgados de Policía Local a los Infractores de la presente Ordenanza. No obstante, la responsabilidad del decomiso de especies o productos será de Carabineros de Chile, quienes levantarán el acta correspondiente.
