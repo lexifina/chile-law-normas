@@ -1,0 +1,4 @@
+Artículo 1.-
+Apruébase la modificación al Plan Regulador Comunal de Puerto Varas, en el sentido de establecer una nueva sub zona T1 con sus usos de suelos y normas específicas a aplicar en las micro áreas 1-2-3-4-5-1; 5-6-7-1-5;
+6-7-8-9-10-11-6, insertas en el macro polígono delimitado por la línea poligonal cerrada A-B-C-D-E-A, como asimismo establecer normas especiales de aplicación en la plaza de armas y eliminar usos de suelos incompatibles en la Zona T, todo de acuerdo a lo graficado en el plano Código PRC - PVAR - M-01 - 99, denominado ''Modificación Plan Regulador Comunal de Puerto Varas, Sector Plaza de Armas'', confeccionado a escala 1:2000.
+Normas técnicas determinadas en el plano modificatorio y la Ordenanza Local del Plan Regulador Comunal en referencia, propuestas por la Ilustre Municipalidad de Puerto Varas a través de su Dirección de Obras, preceptos que por el presente decreto se aprueban y explicitan más adelante.
