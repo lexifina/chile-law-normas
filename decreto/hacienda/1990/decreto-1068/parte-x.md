@@ -1,0 +1,2 @@
+Establécese hasta el 17 de Julio de 1991, un derecho compensatorio de 5% sobre el y valor aduanero en la importación de creas de poliéster/algodón, originarias de Pakistán, que se clasifican en las subposiciones arancelarias 5513.1100; 5513.2100; 5513.3100 y 5513.4100.
+El derecho compensatorio provisorio establecido por el Decreto de Hacienda No. 707, de 1990, cesa en su vigencia, de conformidad a lo dispuesto en el inciso sexto del artículo 11 de la Ley No. 18.525.
