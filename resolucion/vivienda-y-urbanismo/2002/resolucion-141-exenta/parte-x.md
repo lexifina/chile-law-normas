@@ -13,4 +13,4 @@ Monto Subsidio Habitacional Precio de la Vivienda
 100 Más de 500 UF hasta 600 UF
 Fecha acreditación ahorro 31 de marzo de 2002
 Localización Toda la región
-Recursos disponibles 118.305 UF
+Recursos disponibles 175.665 U.F.
