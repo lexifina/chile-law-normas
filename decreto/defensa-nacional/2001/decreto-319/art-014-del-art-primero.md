@@ -1,0 +1,4 @@
+Artículo 14º.- En naves de eslora inferior a 30 metros, las cadenas podrán ser reemplazadas por cables de igual resistencia a la carga de ruptura de la cadena y de un largo no inferior a 1,5 veces la longitud de cadena exigida.
+En naves de eslora menor que 20 metros, se podrán reemplazar los cables, por espías de manila o fibra sintética de resistencia no inferior a la carga de ruptura de la cadena y de un largo no inferior a 1,5 veces la longitud de cadena exigida.
+En ambos casos, entre el ancla y la espía o cable, deberá haber un trozo de cadena de igual resistencia, de 12,5 metros de largo, a lo menos.
+Las naves menores deberán tener, como mínimo, un ancla o anclote provisto de cadena o cable de resistencia suficiente y un cabrestante o molinete o dispositivo similar para fondear o levar el ancla en cualquier condición de servicio.

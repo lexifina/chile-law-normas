@@ -1,0 +1,1 @@
+Artículo 16º.- El Capitán o Patrón, según corresponda, llevará un libro registro en el que se anotarán las fechas de cambio, recorrido, fallas, etc., de los elementos de fondeo y, en forma especial, de las cadenas de leva, en lo que respecta a su examen de desgaste y resistencia.

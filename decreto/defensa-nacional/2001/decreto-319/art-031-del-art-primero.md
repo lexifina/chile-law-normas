@@ -1,0 +1,1 @@
+Artículo 31º.- El plano de seguridad exigido en el artículo 19 del presente Reglamento, deberá también señalar los equipos de detección y de combate contra incendios y la ubicación que deben tener en la nave, con la respectiva simbología determinada por la O.M.I.

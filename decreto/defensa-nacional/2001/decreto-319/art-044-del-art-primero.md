@@ -1,0 +1,1 @@
+Artículo 44º.- Los cargos de cubierta de las naves, estarán sujetos a reconocimiento o inspección, por los Inspectores de la Dirección General, con el propósito de verificar el cumplimiento de las disposiciones del presente Reglamento, y que se encuentren en condiciones seguras para el servicio a que están destinadas.
