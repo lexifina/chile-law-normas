@@ -1,0 +1,8 @@
+PRORROGA POSTERGACION DE PERMISOS MUNICIPALES EN SECTORES QUE INDICA DE LA COMUNA DE VITACURA
+Núm. 51.- Santiago, 20 de noviembre de 1997.- Vistos:
+a) El Decreto Alcaldicio de la I. Municipalidad de Vitacura Nº 9/1.710 de fecha 28 de agosto de 1997 y publicado en el Diario Oficial el 1º de septiembre de 1997, que postergó por un plazo de tres meses, a partir de la fecha de la publicación de este Decreto, el otorgamiento de Permisos de Edificación para más de una vivienda por lote inscrita en el Conservador de Bienes Raíces de Santiago, antes de entrar en vigencia el Plan Regulador Metropolitano de Santiago; Permisos de Edificación de obras nuevas con destino no residencial y/o las obras que se deriven del cambio de destino de vivienda en las áreas que el mismo Decreto especifica.
+b) El Ordinario Alc. Nº 9/712 de fecha 2 de noviembre de 1997, del Sr. Alcalde de la I.
+Municipalidad de Vitacura, en el que solicita la prórroga por un plazo de nueve meses de la postergación de los permisos decretada para los casos y áreas de la comuna de Vitacura que indica el Decreto Alcaldicio individualizado en el punto anterior.
+c) El Oficio Ordinario Nº 1670 de fecha 17 noviembre de 1997, de la Unidad de Desarrollo Urbano de esta Secretaría Ministerial, en el cual ésta se pronuncia a favor de acoger la prórroga de los referidos permisos, pero sólo por un plazo de seis meses, por las razones técnicas que allí se mencionan.
+d) Lo dispuesto en el Art. 117 de la Ley General de Urbanismo y Construcciones, lo prescrito en la Ley Nº 16.391; en el D.L. Nº 1.305; y las facultades que me confiere el D.S. Nº 397 (V. y U.), de 1976, dicto la siguiente:
+R e s o l u c i ó n:
