@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la República de Panamá, para Evitar la Doble Tributación por los Ingresos que Perciban las Empresas de Navegación Aérea de Chile y Panamá que Operen en Ambos Países; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
