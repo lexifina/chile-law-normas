@@ -1,0 +1,1 @@
+Artículo único.- En atención a los servicios prestados por el servidor de la Independencia, don Juan Enrique González, concédese a sus nietas, señoritas Jertrúdis i Eujenia Rosales Valdovinos, una pensión anual de mil doscientos pesos, de que disfrutarán con arreglo a la lei de montepío militar.
