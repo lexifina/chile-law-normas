@@ -1,0 +1,3 @@
+APRUEBA BASES ADMINISTRATIVAS Y TECNICAS DE LICITACION PUBLICA PARA CONTRATAR SERVICIOS DE LIMPIEZA DE LOS ESPACIOS PUBLICOS
+Secc. Núm. 1.820.- Las Condes, 13 de mayo de 2004.- Vistos y teniendo presente: La necesidad de contratar servicios de limpieza en la comuna de Las Condes; el Certificado de Disponibilidad Presupuestaria Nº 23 de fecha 13 de mayo de 2004 de la Dirección de Administración y Finanzas; lo dispuesto en el decreto alcaldicio Sección 1ª Nº 128 del año 2001 y en uso de las facultades que me han sido delegadas por decreto alcaldicio sección 1ª Nº 3.257 del 15 de diciembre de 2000,
+D e c r e t o
