@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS DE EMPRESA DE SERVICIOS SANITARIOS DE ATACAMA S.A.
+Núm. 412 exento.- Santiago, 8 de noviembre de 1999.-Vistos: Artículos Nºs 1º y 3º del DL. Nº 799 de 1974 y sus modificaciones; decreto Nº 654 de 1994 del Interior y sus modificaciones; circular Nº 9.277 de 1975 y resolución Nº 520 de 1996, de la Contraloría General de la República; oficio Nº 07028 de 1999, del SAE; oficio Segpres (D. Ejec.) Nº 225 de 1994, y antecedentes que se acompañan.
+Considerando: Que, la Empresa de Servicios Sanitarios de Atacama S.A., -Emssat S.A.- ha solicitado la autorización para circular en días sábados, domingos y festivos, exentos del uso del disco fiscal distintivo a tres vehículos de su propiedad, el cual será reemplazado por el logotipo de la Empresa Emssat S.A., con el objeto de generar una imagen corporativa más acorde con la calidad de sociedad anónima regida por las normas de derecho privado que detenta la empresa.
+D e c r e t o:
