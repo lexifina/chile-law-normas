@@ -1,0 +1,1 @@
+Artículo 46° El Alcalde, previamente a formular al Concejo Municipal la proposición de Reglamento de Bienestar o la modificación del mismo, deberá solicitar la opinión de la o las Asociaciones de Funcionarios existentes en el municipio.

@@ -1,0 +1,2 @@
+Artículo 22° Los pagos de beneficios por Exámenes Especializados de Salud se liquidarán una vez al mes y su derecho a cobro tendrá una vigencia de 60 días corridos. Si transcurrido ese plazo, el afiliado no hace efectivo el cobro, prescribirá el beneficio.
+Todos los bonos de salud correspondientes a un determinado año y que excedan el aporte máximo tope por reembolsos, no podrán ser traspasados para el año siguiente, sólo se pagarán aquellos bonos que correspondan al mismo período en que debe hacerse efectivo el pago.

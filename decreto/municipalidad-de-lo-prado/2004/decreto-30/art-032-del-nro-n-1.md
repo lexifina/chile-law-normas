@@ -1,0 +1,1 @@
+Artículo 32° Los acuerdos que se adopten requerirán de mayoría simple. En caso de empate, dirimirá el voto el Presidente del Comité, excepto en la elección del Presidente del Comité y cuando persiste el empate, en este caso el Presidente es designado por el Alcalde entre los miembros del Comité.

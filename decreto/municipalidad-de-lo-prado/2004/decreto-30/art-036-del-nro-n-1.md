@@ -1,0 +1,4 @@
+Artículo 36° La asamblea general ordinaria de afiliados se realizará una vez al año, entre los meses de Septiembre a Diciembre de cada año, en ella el directorio dará cuenta de la administración, funcionamiento y proyecto de presupuesto para el año siguiente.
+El Presidente del Comité del Comité de Bienestar o quien lo subrogue, a solicitud de a lo menos 2/3 de los integrantes titulares, deberá convocar a una Asamblea Extraordinaria o bien a petición escrita de 1/3 de los afiliados, acompañando nómina con nombres y firmas de los afiliados que solicitan la celebración de la asamblea.
+En ella deberá tratarse solamente la o las materias indicadas en la solicitud.
+El quórum para sesionar en Asamblea Extraordinaria será de mayoría absoluta de los afiliados. En el evento de no existir quórum válido, la Asamblea Extraordinaria deberá convocarse a partir de los 30 días siguientes como plazo mínimo.
