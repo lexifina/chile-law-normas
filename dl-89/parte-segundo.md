@@ -1,0 +1,1 @@
+Artículo segundo.- La ejecución de cualquier facultad de los Consejos por parte de los Vicepresidentes Ejecutivos o Jefes de Servicios anotados en el artículo anterior, deberá contar con la visa del respectivo Fiscal o Asesor Jurídico de la institución.
