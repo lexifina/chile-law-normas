@@ -1,0 +1,1 @@
+Anótese y transcríbase el presente Decreto a todas las Direcciones Municipales.- Cúmplase y hecho archívese, Miguel Angel Ponce de León González, Alcalde (S).- María Cecilia Arratia Duque, Secretario Municipal (S).
