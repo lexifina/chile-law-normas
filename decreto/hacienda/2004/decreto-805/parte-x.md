@@ -1,0 +1,1 @@
+"Agrégase, en el inciso primero del numeral 4º del decreto supremo del Ministerio de Hacienda Nº 1.009, de 1978, y sus modificaciones, la siguiente frase final, reemplazándose el punto aparte (.) por una coma (,): "y a las transacciones que celebre dicha Corporación.".".
