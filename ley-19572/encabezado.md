@@ -1,0 +1,2 @@
+MODIFICA EL ARTICULO 1º TRANSITORIO DE LA LEY Nº 19.495, PARA ELIMINAR EL REQUISITO DE ENSEÑANZA BASICA RESPECTO DE LAS PERSONAS QUE RENUEVAN LA LICENCIA DE CONDUCIR Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o d e l e y:
