@@ -1,0 +1,1 @@
+ART. 6. La supervigilancia del cumplimiento de las presentes normas como asimismo la interpretación técnica de ellas, será de responsabilidad de la Secretaría Ministerial de Vivienda y Urbanismo VII Región, en conformidad a lo previsto en la Ley General de Urbanismo y Construcciones.
