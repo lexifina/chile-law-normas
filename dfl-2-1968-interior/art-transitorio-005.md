@@ -1,0 +1,1 @@
+Artículo 5º.- El personal en actual retiro y los beneficiarios de montepío que regulen sus rentas de acuerdo a las de sus similares en servicio activo, conservará este derecho dentro de los porcentajes correspondientes.
