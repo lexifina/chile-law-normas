@@ -1,0 +1,1 @@
+Artículo transitorio.- Facúltase al Presidente de la República para dictar el texto definitivo y refundido de la Ley N° 4.409, sobre Colegio de Abogados, con las modificaciones que ha tenido hasta la fecha y las de la presente ley, debiendo dar numeración a su titulación y articulado."
