@@ -25,5 +25,4 @@ a) En el caso que la fracción mensual sea extraída antes del período autoriza
 b) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados.
 c) Los excesos en la extracción de la fracción autorizada, se descontarán de la fracción autorizada para el período siguiente. Los remanentes no capturados acrecerán a la fracción autorizada para el período siguiente, salvo en el caso señalado en la letra siguiente.
 d) Si al vencimiento del período enero-marzo, los remanentes no capturados por una determinada área equivalen al 20% o más del total de la cuota asignada a ella para dicho período, se redistribuirá el 50% de dicho remanente.
-La regla antes señalada será aplicada, asimismo, al vencimiento de los períodos abril-
-junio y julio-septiembre.
+La regla antes señalada será aplicada, asimismo, al vencimiento de los períodos abril- junio y julio-septiembre.
