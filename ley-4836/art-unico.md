@@ -1,0 +1,1 @@
+Artículo único. Concédese por gracia y por el plazo de diez años, a doña Teódula Castro viuda de Cofré, una pensión anual de un mil doscientos pesos ($ 1,200), de la que disfrutará a contar desde el 1.o de Enero de 1930.
