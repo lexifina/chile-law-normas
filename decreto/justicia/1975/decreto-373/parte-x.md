@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Corporación Nacional Privada de Desarrollo Social", con domicilio en el departamento de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas 26 de Noviembre de 1974 y 17 de Marzo de 1975, otorgadas ante el notario de Santiago don Samuel Fuchs Brotfeld.
+3.- La corporación cuya personalidad jurídica se concede por el presente decreto, deberá dar cumplimiento a lo dispuesto en el inciso 2° del articulo 2° del decreto ley N° 349, de 1974, modificado por el decreto ley Nº 911, de 1975.
