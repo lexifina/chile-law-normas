@@ -1,0 +1,2 @@
+Incorpórese en los documentos acompañados a la resolución Nº305 de 30 de agosto de 2002 de esta Secretaría, decreto exento Nº1.068 de 27 de septiembre de 2002 de la I. Municipalidad de Curicó y que rectificó zona de exclusión.
+Publíquese de acuerdo lo previene el artículo 1.4.18 Nº2 de la Ordenanza General de Urbanismo y Construcciones por orden de la Secretaría Regional Ministerial de Vivienda y Urbanismo.
