@@ -1,0 +1,1 @@
+Artículo 1°: Autorízase al Secretario Ejecutivo para que durante el año 1977 pueda contratar, con asimilación a un grado de la Escala Unica, cincuenta empleados para que se desempeñen en la Secretaría Ejecutiva de la Gobernación Provincial de Arica.
