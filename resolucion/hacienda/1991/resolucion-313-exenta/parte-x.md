@@ -1,0 +1,3 @@
+1.- autorízase a los contribuyentes de la jurisdicción de la II Dirección Regional Antofagasta para llevar los libros de contabilidad y/o auxiliares en hojas sueltas, escritas a mano, o en otra forma.
+2.- Los contribuyentes que opten por acogerse al sistema que se autoriza en la presente Resolución, deberán dar cabal cumplimiento a las normas contables contenidas en el Párrafo II, artículos 16º al 20º, del Código Tributario, a las demás disposiciones vigentes sobre la materia y a las obligaciones establecidas en la Resolución No. Ex. 42 de 08 de Enero de 1992 del Director del Servicio, publicada en el Diario Oficial de 11 de Enero de 1992.
+3.- La presente resolución regirá a partir del día de su publicación en el Diario Oficial.
