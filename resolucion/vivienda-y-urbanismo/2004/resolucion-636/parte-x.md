@@ -1,0 +1,1 @@
+Modifícase la resolución Nº 424 (V. y U.), de 2004, que declaró Institución Oficial de Control Técnico de Calidad de los Materiales y Elementos Industriales para la Construcción al laboratorio Cesmec Limitada, en el sentido de incorporar a don Manuel Matamala Parra, constructor civil, como profesional responsable del Area Hormigón, Mecánica de Suelos y Aridos.
