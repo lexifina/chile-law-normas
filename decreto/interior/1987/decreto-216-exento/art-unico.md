@@ -1,0 +1,5 @@
+Artículo único: Introdúcense las siguientes modificaciones del artículo 1° del Decreto Supremo No. 307, de 1987, de Interior:
+a) Modifícase la designación de los siguientes Oficiales de las Fuerzas Armadas. como Jefes titulares y reemplazantes de la Defensa Nacional en la Va. Región del país con excepción de las Provincias de Valuaras, San Antonio e Isla de Pascua:
+Titular: Coronel de Ejército VILLARROEL Carmona, Rafael Enrique (RUN No. 3.639.487-0)
+Reemplazante: Teniente Coronel de Ejército HORTA Jhones, Fernando Atilio (RUN No. 4.635.487-0) b) Agrégase, en el carácter de reemplazante del Jefe titular de la Defensa Nacional, en la VIIa. Región del país, al Coronel de Ejército SANCHEZ Rojas, Guillermo Ricardo (RUN No. 4.324.088-9)
+c) Rectifícase el grado jerárquico señalado en el caso del Oficial Naval reemplazante del Jefe titular de la Defensa Nacional en la XIIa. Región del país, Sr. Alfredo Gallegos Villalobos, en el sentido que el mismo es de Contralmirante y no Capitán de Navío como se indicó en la norma que se modifica.
