@@ -1,2 +1,0 @@
-ARTICULO VIII
-Las Altas Partes Contratantes concederán en los almacenes fiscales o autorizados, las mayores franquicias que otorgue el régimen aduanero para el depósito en tránsito de productos originarios y embarcados por vía marítima o aérea, desde el territorio de cualquiera de las dos naciones, permitiéndose el fraccionamiento de las partidas o embarques, reembarques, y, en casos especiales autorizados, el despacho para consumo local de parte o del total, mediante el pago de los correspondientes derechos de aduana.
