@@ -1,0 +1,1 @@
+Artículo transitorio.- Las Comisiones Tripartitas Consultivas creadas por decreto ley N° 670, de 1974, y su reglamento continuarán desempeñando sus funciones hasta que se publique el reglamento de este decreto ley.
