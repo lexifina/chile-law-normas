@@ -1,0 +1,1 @@
+Art. 1º.- Mientras no exista un período o publicación de carácter comunal, propio de ésta, la disposición del inciso 2º del artículo 2º de la presente Ordenanza, deberá entenderse que ordena efectuar dicha publicación en cualquier diario o periódico de circulación intercomunal o regional.
