@@ -1,1 +1,1 @@
-EXTRACTO DE RESOLUCION
+(sin texto)
