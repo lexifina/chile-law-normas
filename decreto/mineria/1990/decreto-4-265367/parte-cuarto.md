@@ -1,0 +1,1 @@
+ARTICULO CUARTO: Para los efectos de lo dispuesto en el Artículo 17º del Código de Minería, decláranse "lugar de interés científico para efectos mineros" los terrenos fiscales que conforman la Reserva Nacional Pingüino de Humboldt, creada mediante el presente Decreto.
