@@ -1,5 +1,0 @@
-DEJA SIN EFECTO DECRETO Nº164 DE 1990 Y ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA AL COMITE DE INVERSIONES EXTRANJERAS.
-Núm. 628.- Santiago, 18 de Diciembre de 1991.- Visto: Artículos 1º y 3º del D.L. Nº799 de 1974, modificado por el DFL. Nº12-2.345 de 1977, del Ministerio del Interior; Circular Nº9.277 de 1975 y Resoluciones Nºs. 600 de 1977 y 1050 de 1980, todas de la Contraloría General de la República; Decreto de Economía Nº164 de 1990, y antecedentes que se acompañan.
-Considerando:
-Que, es necesario dejar sin efecto el Decreto de Economía Nº164 de 1990, que asignó un vehículo año 1985, al Secretario Ejecutivo del Comité de Inversiones Extranjeras, y además, autorizó su circulación en cumplimiento de labores propias del cargo en atención a que este ha sido dado de baja y reemplazado por un automóvil Peugeot 505, año 1992, el cual necesita circular durante los días sábados en la tarde, domingos y festivos, exento de la obligación de usar disco distintivo, por razones de representatividad.
-Decreto:
