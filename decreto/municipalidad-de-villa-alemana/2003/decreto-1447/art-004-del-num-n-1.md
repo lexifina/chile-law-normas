@@ -1,0 +1,1 @@
+Artículo 4º. Los perros que circulen o se mantengan sin cumplir con las exigencias anteriores, se considerarán vagos y/o abandonados por sus amos, tenedores o por quienes los alimenten o cobijen, para todos los efectos de esta Ordenanza, quedando expuestos a su captura y posterior disposición, sea ésta por la vía de la donación o eliminación.
