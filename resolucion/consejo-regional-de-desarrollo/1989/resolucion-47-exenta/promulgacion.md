@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la I. Municipalidad de Constitución y archívese.- Manuel Gamboa Valenzuela, Intendente Región del Maule, Presidente COREDE.- Juan Carlos Mosca González, Secretario Ejecutivo.
