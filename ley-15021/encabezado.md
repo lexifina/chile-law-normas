@@ -1,0 +1,3 @@
+MODIFICA EL ESTATUTO PARA LOS MEDICO - CIRUJANOS, FARMACEUTICOS O QUIMICO - FARMACEUTICOS, BIO - QUIMICOS Y CIRUJANOS DENTISTAS
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
