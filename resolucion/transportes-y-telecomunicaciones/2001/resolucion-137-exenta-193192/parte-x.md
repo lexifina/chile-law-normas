@@ -1,0 +1,1 @@
+Derógase a contar del 1 de enero de 2002, la resolución exenta Nº 1.057, de 15 de julio de 1998, de la Empresa de Correos de Chile, que fija la política de descuentos por grandes volúmenes para el Servicio de Franqueo Convenido y Máquina Franqueadora.
