@@ -1,0 +1,2 @@
+Modifícase el artículo 206 del decreto supremo Nº 281, de 30 de Julio de 1980 del Ministerio de Salud, agregándole el siguiente inciso segundo:
+"El Director del Servicio podrá asimismo delegar en las jefaturas de los Departamentos del Servicio, de los establecimientos o de unidades de estos establecimientos, la facultad de otorgar las certificaciones a que se refieren los artículos 2º y siguientes de la Ley Nº 18.164".
