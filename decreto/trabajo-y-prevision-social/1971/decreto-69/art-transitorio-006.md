@@ -1,0 +1,3 @@
+ARTICULO 6° TRANSITORIO Los Servicios médicos que se prestan por la Asociación Nacional de la Prensa al gremio de suplementeros, se mantendrán en los términos establecidos en el artículo 76° de la ley 10.383, siempre que se cumplan con las condiciones establecidas en dicha disposición legal.
+Para estos efectos deberá solicitarse la autorización al Servicio Nacional de Salud y celebrarse el convenio respectivo con el Servicio de Seguro Social, a partir de la fecha de vigencia de la ley 17.393.
+En ningún caso podrá suspenderse la consulta médica de primeros auxilios que actualmente se otorga a los suplementeros.
