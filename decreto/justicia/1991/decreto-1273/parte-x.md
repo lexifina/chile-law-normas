@@ -1,0 +1,1 @@
+Rectifícase el Decreto Supremo Nº1.107, de 23 de septiembre de 1991, aún no publicado en el Diario Oficial, que concedió personalidad jurídica a la entidad denominada "Corporación por el Niño no Nacido", en el sentido que su domicilio está en la provincia de Maipo, Región Metropolitana y no como en dicho decreto se señala.
