@@ -1,0 +1,2 @@
+Aclárese la resolución Nº 406 exenta de esta Secretaría Ministerial, mediante la que se efectuó el sexto llamado a postulación año 1999 a subsidio habitacional viviendas básicas D.S. 62 (V. y U.) de 1984, modalidad privada, alternativas individual y colectiva, en el sentido de establecer que los recursos disponibles para tales subsidios son 19.880 U.F.
+En todo lo demás la resolución citada se mantiene inalterable.
