@@ -1,0 +1,16 @@
+APRUEBA ORDENANZA PARA DETERMINAR TARIFAS DE ASEO, COBRO Y EXENCIONES
+Núm. 65.- Puerto Williams, 28 de julio de 1997.-
+Generalidades:
+Dentro de las funciones privativas de los municipios establecidas por Ley está el aseo de la ciudad, sus calles y sus espacios públicos, considerando todas sus etapas como la recolección, el transporte y la disposición final de los residuos domiciliarios. Para cumplir con la labor encomendada por la Ley, los municipios deben obtener recursos provenientes de la recaudación del cobro de los "Derechos de Aseo", los que siempre son deficitarios y deben ser complementados con recursos generales de los municipios.
+La nueva Ley de Rentas Municipales, aprobada en 1995, permite a los municipios fijar las distintas formas para el cobro de los derechos municipales por los servicios de aseo, disminuyendo o dejando a criterio de éstos, la base sobre la que se cobrarán los referidos derechos.
+Utilizando el estudio realizado por el Ministerio de Planificación y Cooperación, el cual es consciente de los esfuerzos que deben realizar los municipios pobres como éste para obtener financiamiento para cumplir sus funciones, se han tomado sus ejemplos prácticos y didácticos para el cálculo y forma de aplicación del cobro de la tarifa por los derechos de aseo.
+Esperando de esta manera poder contribuir no sólo a mejorar el deficitario financiamiento municipal, sino también a mejorar el sistema de aseo, de modo que permita efectivamente tener la ciudad más limpia, es que la administración comunal, en conjunto al Honorable Concejo, han llevado adelante esta iniciativa, apoyada en estudios y planes que permitirán desarrollar un manejo óptimo de los residuos sólidos de recolección domiciliaria en la comuna de Navarino.
+Es así, entonces, que el objetivo central de esta Ordenanza es dar forma a las normas y mecanismos para la correcta toma de decisiones del Municipio, en lo relativo a la formulación de tarifas del servicio ordinario y extraordinario de aseo, al establecimiento de exenciones, rebajas o subsidios y a la selección de las distintas modalidades de cobro de la tarifa, en el contexto de lo dispuesto por la Ley de Rentas Municipales de 1995 mediante la publicación y distribución de este manual a los diferentes entes y departamentos.
+Considerando:
+1.- Que, es necesario que la Ilustre Municipalidad de Navarino cuente con una Ordenanza Municipal para determinar tarifas de aseo, cobro y exenciones parciales o totales de éstas.
+2.- Que, en Sesión Ordinaria Nº 11 de fecha 27/05/97, del Honorable Concejo Municipal, mediante el acuerdo Nº 15 se aprobó por unanimidad de los Srs. Concejales asistentes la ordenanza para determinar la tarifa de aseo, cobro y exenciones, y;
+Vistos:
+1.- Las facultades que me confiere la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, refundida en el D.S. Nº 662 de fecha 27.08.92 y sus modificaciones posteriores; y la Resolución Nº 55, de 1992, de la Contraloría General de la República.
+2.- El Decreto Ley Nº 3.063, de 1979, con sus respectivas modificaciones previstas en la Ley Nº 19.388, sobre Rentas Municipales.
+D e c r e t o:
+1.- Apruébase la siguiente Ordenanza para determinar tarifas de aseo, cobro y exenciones parciales o totales de éstas.
