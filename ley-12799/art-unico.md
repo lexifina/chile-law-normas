@@ -1,0 +1,2 @@
+"Artículo único. Abonánse, por gracia, y para todos los efectos legales, en la hoja de servicios del ex Capitán de Ejército don Carlos Jarpa de la Cruz, tres meses y veintitrés días, debiendo concederse a su viuda, doña Elsa Krumm viuda de Jarpa, el montepío correspondiente a los años de servicios de su marido.
+El gasto que signifique esta ley se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda.
