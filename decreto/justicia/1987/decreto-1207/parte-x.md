@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Yo Ayudo a la Comunidad Anciana Desvalida", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 16 de abril y 27 de agosto de 1985 y 24 de abril de 1987, otorgadas ante el Notario Público de Santiago, don Jaime Morandé Orrego.
+3.- La fundación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposi ciones del Decreto Ley Nº 349, de 1974, y sus modificaciones.
