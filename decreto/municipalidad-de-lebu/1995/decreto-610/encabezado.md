@@ -1,0 +1,3 @@
+APRUEBA ADELANTO DE VIGENCIA DEL REAVALUO DE BIENES RAICES NO AGRICOLAS
+Núm. 610.- Lebu, 24 de Mayo de 1995.- Visto: La Ley 19.380, que establece modalidades de aplicación de los reavalúos de Bienes Raíces no agrícolas; carta de fecha 20 de Abril de 1995 emanada del Director del Servicio de Impuestos; Circular N° 026 de fecha 19 de Abril de 1995 emanada del Subsecretario de Desarrollo Regional y Administrativo; Acuerdo del Concejo Municipal en sesión N° 22 del 23 de Mayo de 1994 y en uso de las atribuciones que me confiere la Ley N° 18.695, de 1988, Orgánica Constitucional de Municipalidades.
+Decreto
