@@ -1,0 +1,7 @@
+MODIFICA REGLAMENTO DE LICENCIAS DEL PERSONAL AERONAUTICO DAR-01
+Núm. 566.- Santiago, 26 de julio de 1996.- Vistos: La facultad que me confiere el artículo 32 N° 8 de la Constitución Política de la República de Chile; y Considerando:
+Que, mediante Decreto Supremo (Av.) N° 624 de 19.Oct.994 se dictó el Reglamento de Licencias al Personal Aeronáutico DAR-01, texto reglamentario que reemplazó la normativa que regía sobre la materia, acorde con las nuevas regulaciones internacionales y con la realidad del medio aeronáutico nacional;
+Que, la aplicación práctica del Reglamento antes indicado ha puesto en evidencia la necesidad de corregir algunas de sus disposiciones;
+Que, para los fines del presente decreto, las correcciones al Reglamento dicen relación con la necesidad de distinguir las facultades y condiciones para desempeñar las funciones propias de las especialidades que requieren licencia aeronáutica, en los niveles de Ingeniero Civil o equivalente e Ingeniero de Ejecución, ambos en una especialidad afín con el mantenimiento de aeronaves, lo que debe reflejarse en el establecimiento de licencias específicas para dichos niveles;
+Que, asimismo, resulta necesario revisar las exigencias requeridas para otorgar la licencia de Ingeniero Aeronáutico, atendida la naturaleza de las facultades que dicha licencia confiere a su titular; y lo propuesto por la Dirección General de Aeronática Civil en oficio ordinario N° 05/0/841/3030 de 13.Jun.996,
+D e c r e t o:
