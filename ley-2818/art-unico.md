@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza al Presidente de la República, para invertir hasta la suma de cuatro mil doscientos pesos ($ 4,200) en la adquisicion de setecientos ejemplares de la obra que contiene los trabajos i actas del Primer Congreso Nacional de Proteccion a la Infancia.
