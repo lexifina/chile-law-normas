@@ -1,0 +1,2 @@
+Artículo quinto: Facúltase, en el caso de los menores Jimena Andrea y Giovanni Alexis Avila Meneses, a doña María Eliana Meneses Ortúzar, Rut. 7.192.213-8; en el caso de don Hermes del Carmen Contreras Verdugo, a doña Ismenia del Carmen Verdugo Verdugo, Rut.
+4.923.660-3; en el caso de los menores Sergio Antonio y Cristopher Andrés Montecinos Valdés, a doña Alejandra Benita Valdés Munizaga, Rut. 9.973.047-1; para cobrar la pensión en su representación.
