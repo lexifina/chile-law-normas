@@ -1,0 +1,2 @@
+Artículo 17: Los propietarios de perros registrados deberán obtener una licencia canina en la que consten los datos pertinentes del propietario y del animal. Al momento de recepción de la licencia se adjuntará un pendiente de identificación del perro, el que será de uso obligatorio junto al collar. El pendiente contendrá un número de registro, que permitirá identificar y avisar a su dueño en caso de pérdida o extravío, para realizar la reclamación de la mascota.
+La licencia canina tendrá una vigencia anual, debiéndose renovar con 30 días de anticipación a su vencimiento.

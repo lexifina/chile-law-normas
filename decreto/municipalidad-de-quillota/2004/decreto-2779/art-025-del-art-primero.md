@@ -1,0 +1,1 @@
+Artículo 25: Todo animal mordedor o sospechoso de ser portador de rabia no podrá ser retirado, sacrificado o trasladado sin la autorización del servicio de salud debiendo dar cumplimiento a las instrucciones que emanen de las autoridades sanitarias.
