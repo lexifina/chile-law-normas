@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional VIII Región, publíquese en el Diario Oficial de la República de Chile y transcríbase a los diferentes Departamentos Municipales.- Francisco Contreras Mora, Alcalde.- Francol Pedreros Guenante, Secretario Municipal.
