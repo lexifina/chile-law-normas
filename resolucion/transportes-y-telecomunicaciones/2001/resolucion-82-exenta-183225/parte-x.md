@@ -135,5 +135,5 @@ SALIDA: TERMINAL - TUCAPEL JIMENEZ - MANUEL RODRIGUEZ
 ORIENTE - PUENTE COMPAÑIA DE JESUS - MANUEL RODRIGUEZ
 PONIENTE - PANAMERICANA SUR -ISABEL RIQUELME - RUTA 78.
 2) Deróguese la resolución exenta Nº 34 de fecha
-24 de enero de 2000, de esta Secretaría Regional
+24 de enero de 2001, de esta Secretaría Regional
 Ministerial.
