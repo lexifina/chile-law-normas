@@ -1,0 +1,1 @@
+Autorízase para desarrollar actividades en el país, y acogerse al Acuerdo para facilitar en Chile las actividades de las Agencias Voluntarias de Ayuda y Rehabilitación, a la "Iglesia Metodista Pentecostal de Chile".
