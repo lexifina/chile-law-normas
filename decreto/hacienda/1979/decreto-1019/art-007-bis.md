@@ -1,0 +1,1 @@
+Artículo 7º bis.- Los directores y ejecutivos principales de la administradora, deberán acreditar ante la Superintendencia, que cumplen con todos los requisitos señalados en el artículo 229 de la ley Nº 18.045.
