@@ -1,1 +1,1 @@
-ARTICULO 19°.- DEROGADO.
+ARTICULO 19°.- Derogado.
