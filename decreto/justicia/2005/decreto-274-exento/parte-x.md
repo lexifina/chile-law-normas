@@ -1,0 +1,1 @@
+Rectifíquense los decretos supremos de Justicia Nºs 942, de 7 de septiembre de 1998, 245, de 23 de febrero de 1999 y decreto exento de Justicia Nº 3.865, de 15 de diciembre de 2004, que aprobó reforma de estatutos de la "Fundación para la Infancia Ronald MacDonald", en el sentido de establecer que dicha entidad se denomina "Fundación para la Infancia Ronald McDonald".
