@@ -1,4 +1,0 @@
-Por resolución No. 765, de 03 de Julio de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Pesquera Artesanal Quivolgo Limitada, R. U. T. No. 79.817.070-8, domiciliada en Santiago, para iniciar actividades pesqueras, en orden a operar tres embarcaciones en construcción, en el litoral comprendido entre la IV y IX Región, donde podrá extraer los siguientes recursos hidrobiológicos:
-Enmalle: Albacora o pez espada, Azulejo, Marrajo o tiburón y Pejezorro.
-Espinel: Bacalao de profundidad o Mero, Congrio colorado, Congrio dorado, congrio negro, Merluza común, Merluza del Sur, Pejegallo y Tollo.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
