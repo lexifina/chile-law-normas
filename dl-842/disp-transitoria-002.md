@@ -1,0 +1,1 @@
+Segundo.- Mientras se regula la estructura y funcionamiento definitivos de la Escuela de Gendarmería del General Manuel Bulnes, continuarán aplicándose las normas legales y reglamentarias por las cuales se rige actualmente la Escuela Técnica del Servicio de Prisiones.
