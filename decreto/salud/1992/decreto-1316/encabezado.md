@@ -1,0 +1,1 @@
+DESIGNA SUBROGANTE EN EL CARGO DE DIRECTOR DEL SERVICIO DE SALUD COQUIMBO A PROFESIONAL QUE INDICA Núm. 1.316.- Santiago, 3 de Diciembre de 1992.- Visto: Los antecedentes adjuntos, lo dispuesto en los Arts. 4°, 7°, 14° y 75° de la Ley N° 18.834 y las facultades que me confiere el Art. 32° N° 8 de la Constitución Política de la República de Chile Decreto:
