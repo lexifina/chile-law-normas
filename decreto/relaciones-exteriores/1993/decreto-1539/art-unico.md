@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Tratado sobre el Registro Internacional de Obras Audiovisuales y su Reglamento, Suscritos por el Gobierno de la República de Chile en Ginebra, Suiza, el 18 de abril de 1989; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
