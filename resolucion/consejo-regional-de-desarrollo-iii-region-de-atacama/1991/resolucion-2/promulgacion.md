@@ -1,0 +1,1 @@
+Comuníquese y publíquese.- Raúl Barrionuevo Barrionuevo, Intendente de la Región de Atacama.- Juan Manuel Muñoz Pardo, Ministro I. Corte de Apelaciones de Copiapó.- Hernán Hernández Sánchez Contralor Regional de Atacama.- Alberto Vidal Gaete, Secretario Comisión.
