@@ -1,0 +1,1 @@
+Por resolución Nº731, de 12 de abril de 2000, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº95110152, presentada por GONZALO ALEJANDRO CAMACHO SANTIBAÑEZ, para operar un centro de cultivo ubicado en Seno Gala, Punta Berisso, Península Melimoyu, comuna de Cisnes, provincia de Aysén, XI Región.
