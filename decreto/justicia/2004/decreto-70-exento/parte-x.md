@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Senderos por un Hijo", que podrá también usar el nombre de fantasía "Corporación Figlio", con domicilio la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de mayo de 2003 y 9 de agosto de 2004, ambas otorgadas en la Notaría Pública de Santiago, de don Gonzalo de la Cuadra Fabres.
