@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Empresa Frigorífico Temuco S.A.", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de julio y 24 de septiembre de 2002 y 29 de abril de 2003, otorgadas en la Notaría Pública de Temuco, de don Juan Antonio Loyola Opazo.
