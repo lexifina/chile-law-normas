@@ -1,0 +1,3 @@
+Artículo segundo.- Producto del cambio en el punto de origen, la ruta se modifica como se describe a continuación para empalmar con el trazado anteriormente concesionado en el D.S. 548/95, de Economía:
+El nuevo punto de origen se encuentra ubicado a unos 1.500 metros aproximadamente al noreste del punto de origen anterior, en la frontera chileno-argentina.
+Para empalmar la línea concesionada con el nuevo punto de origen, el trazado se desarrolla en dirección poniente por unos 800 metros aproximadamente, tomando luego una dirección sur poniente por unos 1.900 metros aproximadamente, uniéndose a la línea concesionada en un punto de coordenadas UTM aproximadas 6.212 km Norte y 424,3 km Este.
