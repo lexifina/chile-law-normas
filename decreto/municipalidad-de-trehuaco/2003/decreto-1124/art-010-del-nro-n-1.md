@@ -1,0 +1,2 @@
+Art.10º: La entidad receptora que no se encuentre debidamente inscrita en el Registro y que reciba fondos municipales, deberá restituir los valores percibidos reajustados conforme a la variación que haya experimentado el índice de Precios al Consumidor en el lapso que medie entre la recepción de los mismos y aquella en que se efectúe la devolución, más el interés máximo convencional.
+Sin perjuicio de lo anterior se aplicará a los funcionarios que otorgaren los recursos indebidamente, la sanción que corresponda de acuerdo al Estatuto Administrativo contenido en la Ley 18.883.

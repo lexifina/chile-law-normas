@@ -1,0 +1,3 @@
+Art.1º Establécese en la Municipalidad de Trehuaco el "Registro Municipal de Personas Jurídicas Receptoras de Transferencias", el que estará a cargo de la Secretaría Municipal.
+En dicho Registro deberán inscribirse las personas jurídicas que reciban transferencias de fondos municipales.
+Para dichos efectos se entenderá por transferencia las Subvenciones a personas jurídicas sin fines de lucro, sin prestación recíproca en bienes o servicios; los subsidios que otorgue la Municipalidad de Trehuaco para financiamiento de actividades específicas o programas especiales y los gastos inherentes o asociados a la realización de éstos, y los aportes para fines específicos a personas jurídicas de carácter público o privado.
