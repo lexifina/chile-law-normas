@@ -1,0 +1,1 @@
+ARTICULO 4° TRANSITORIO El anticipo del aporte anual al Fondo establecido en el artículo 15° de este reglamento, correspondiente al tercer trimestre, de 1974, podrá cancelarse conjuntamente con el del último trimestre calendario, en la fecha que corresponda el pago de éste.
