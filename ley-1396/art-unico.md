@@ -1,0 +1,1 @@
+Artículo único.- Concédese un suplemento de dieziseis mil cien pesos al ítem 44 de la partida 1.ª del presupuesto de Colonizacion para devolver a los subastadores de terrenos fiscales que no hubieran podido tomar posesion de sus respectivos lotes, los valores que hubieren pagado como parte de su precio.
