@@ -1,0 +1,3 @@
+OTORGA GARANTIA DEL ESTADO A OPERACION DE CREDITO A CONTRATAR POR LA EMPRESA DE TRANSPORTE DE PASAJEROS METRO S.A.
+Num. 1.175.- Santiago, 31 de Diciembre de 2002.- Vistos: el artículo 32 número 8 de la Constitución Política de la República de Chile; el D.L. N°1.263 de 1975; el D.L. N°2.349 de 1978; el artículo 11 de la ley N°18.196; los artículos 1° y 2° de la ley N°19.847; la ley N°18.550; el decreto exento conjunto N°565 de 2001 de los Ministerios de Hacienda y Economía, Fomento y Reconstrucción y sus modificaciones; el convenio de programación N°2, de 2002, suscrito entre el Comité Sistema de Empresas de la Corporación de Fomento de la Producción y la Empresa de Transporte de Pasajeros Metro S.A.,
+D e c r e t o:
