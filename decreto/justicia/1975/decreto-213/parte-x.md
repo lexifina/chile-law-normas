@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Corporación de Ayuda al Deficiente Mental", con domicilio en el departamento de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas 26 de Diciembre de 1974 y 13 de Febrero de 1975, otorgadas ante los notarios de Santiago don Rafael Zaldívar Díaz y don Pedro Antonio Silva Mackenna, suplente del titular don Rafael Zaldívar Díaz, respectivamente.
