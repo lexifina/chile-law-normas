@@ -1,0 +1,1 @@
+Acéptase la renuncia al cargo de Director General de la Defensa Civil de Chile, presentada por el Coronel (R) Grez González, Diego René, R.U.N. No. 1.498.647.2, quien fuera nombrado en dichas funciones por Decreto Supremo (G) No. 734, de 02.09.75, a contar de la fecha
