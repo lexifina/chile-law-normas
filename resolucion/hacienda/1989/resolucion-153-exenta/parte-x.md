@@ -1,0 +1,1 @@
+Déjase sin efecto el nombramiento como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficiencia de don Juan Jerman Hebel Weil, domiciliado en Avda. Pedro Aguirre Cerda No. 398 L/1, Localidad de Las Animas, ciudad de Valdivia, X Región.
