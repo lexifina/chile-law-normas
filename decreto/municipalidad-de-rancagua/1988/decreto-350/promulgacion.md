@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese por una sola vez en el Diario Oficial de la República de Chile y archívese.- Alfonso Orueta Ansoleaga, Alcalde de Rancagua.- Ricardo Sandoval Hernández, Abogado, Secretario Municipal.
