@@ -1,0 +1,4 @@
+MODIFICA PLANO OFICIAL DE URBANIZACION DE LA COMUNA DE SANTIAGO
+Santiago, 04 de Abril de 1985.- Hoy se decretó lo que sigue:
+Num. 59.- Visto: Lo dispuesto en los artículos 2º y 9º de la Ley Nº 16.391 y 12º letra i) del DL Nº 1.305, de 1976; los artículos 44 y 45 del DS Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el Decreto Alcaldicio Secc. 2ª Nº 1.878, de 07 de Diciembre de 1984, de la I. Municipalidad de Santiago; el Ordinario Nº 1.900, 1.413, de 01 de Octubre de 9844, del Sr. Intendente de la Región Metropolitana; el Ordinario Nº 367, de 06 de Febrero de 1985, del jefe del Departamento de Desarrollo Urbano e Infraestructura de la Secretaria Ministerial Metropolitana de Vivienda y Urbanismo; el Ordinario Nº 055, de 21 de Febrero de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
