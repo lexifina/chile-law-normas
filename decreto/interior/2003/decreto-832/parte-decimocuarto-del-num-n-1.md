@@ -1,0 +1,1 @@
+Artículo decimocuarto: El Programa Beca Presidente de la República será el encargado de pagar los beneficios señalados en los artículos 30, inciso segundo y 31 de la ley Nº 19.123 de conformidad con las disposiciones contenidas en el citado cuerpo legal.
