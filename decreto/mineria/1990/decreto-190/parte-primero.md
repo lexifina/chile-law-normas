@@ -1,1 +1,0 @@
-Artículo primero. Autorízase al Contratista Chile Hunt Oil Company y Empresa Nacional del Petróleo para realizar conjuntamente actividades de exploración y explotación de hidrocarburos en el sector de la Reserva Nacional Las Vicuñas, situada dentro del Area de Contrato, en el que se singulariza debidamente, ubicada en el Altiplano de Arica, Primera Región de Tarapacá.
