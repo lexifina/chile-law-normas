@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 4ø, 45ø, 46ø, y 50ø de los Estatutos del Centro de Madres "Santa Bernardita" Unidad Vecinal No. 4, Comuna de Ñuñoa, aprobados por Decreto Supremo de Interior No. 1.361 de 1971, Diario Oficial 28.064 de 1971, Expediente 4.633, Región Metropolitana.
