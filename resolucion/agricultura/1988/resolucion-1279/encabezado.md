@@ -1,4 +1,5 @@
-PROHIBE EL USO DE CAMPOS DE PASTOREO DE CORDILLERA POR EL PERIODO QUE INDICA
+PROHIBE EL USO DE CAMPOS DE PASTOREO DE CORDILLERA POR EL
+PERIODO QUE INDICA
 Temuco, 21 de Noviembre de 1988.- Hoy se resolvió lo que sigue:
 Núm. 1.279.- Vistos: Lo dispuesto en los artículos 8° y siguientes del DFL.- R. R.A. No. 16 de 1963, sobre Sanidad y Protección Animal; el artículo 12 del decreto supremo No. 46 de 1978, del Ministerio de Agricultura, modificado por el decreto supremo No. 142 del mismo origen, publicado en el Diario Of icial del día 04 de Febrero de 1985; y
 Considerando:
