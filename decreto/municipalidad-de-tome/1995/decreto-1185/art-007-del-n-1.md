@@ -1,0 +1,1 @@
+Artículo 7°: Concedido el correspondiente permiso, será responsabilidad del Contratista la presentación de una copia de éste a Carabineros de Chile. Todo tenedor de un permiso de rotura, reposición u ocupación de vía, deberá mantenerlo en su faena permanentemente, para poder exhibirlo cuando le sea solicitado por las autoridades pertinentes.
