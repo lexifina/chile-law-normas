@@ -1,0 +1,3 @@
+Y teniendo presente que el Congreso Nacional ha aprobado algunas y desechado otras de las observaciones formuladas por el Presidente de la República e insistido en varias de las disposiciones observadas, de acuerdo con el artículo 54 de la Constitución Política del Estado, promúlguese y llévese a efecto como ley de la República.
+Santiago, seis de Febrero de mil novecientos sesenta y nueve.- EDUARDO FREI MONTALVA.- Eduardo León V., Ministro del Trabajo y subrogante de Obras Públicas y Transportes.
+Lo que transcribo a U. para su conocimiento.- Dios guarde a U.- León González C., Subsecretario de Transportes subrogante.
