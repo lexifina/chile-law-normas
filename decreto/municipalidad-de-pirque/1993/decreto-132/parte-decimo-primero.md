@@ -1,0 +1,1 @@
+Artículo Décimo Primero: En el evento que el titular de un permiso o concesión sea sorprendido por segunda vez dentro de un mes no habiendo entregado la Guía Municipal de Transporte de Aridos, el Alcalde podrá decretar de inmediato la cancelación del permiso o la concesión respectiva.
