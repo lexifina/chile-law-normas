@@ -1,0 +1,4 @@
+1.- Fíjase un nuevo término de dos meses, a contar de la fecha de publicación de la presente resolución en el Diario Oficial, para que la Comisión Liquidadora de la Cooperativa de Viviendas y Servicios Habitacionales Magisterio de Los Andes Ltda., cumpla su cometido en las mismas condiciones y con iguales atribuciones y derechos señalados en la resolución número 1-257, ya citada.
+2.- Reemplázase los integrantes de la Comisión Liquidadora señores Juan Tobar Nanjarí y Eva Torres Vásquez, por los señores Alejandro Ortega Segovia y Pedro Quiroz Flores, quedando en consecuencia la referida Comisión integrada además por don Adriano Mendoza Fuenzalida.
+3.- Prorrógase por el plazo indicado en el Nº 1 el mandato de la Comisión Liquidadora designada.
+4.- Los integrantes de dicha Comisión estarán afectos a las responsabilidades civiles y penales que corresponden en conformidad con las disposiciones legales vigentes.
