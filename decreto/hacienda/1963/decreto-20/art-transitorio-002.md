@@ -1,0 +1,1 @@
+Artículo 2.o.- Las normas estatutarias de las cooperativas actualmente existentes, que para el caso de disolución contemplen un destino específico para los bienes que, según este decreto, son irrepartibles, prevalecerán sobre las del presente texto.
