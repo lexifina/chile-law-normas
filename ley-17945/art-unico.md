@@ -1,0 +1,2 @@
+"Artículo único.- Concédese, por gracia, a doña Rose Marie Campos Alvarez, una pensión mensual equivalente a tres sueldos vitales mensuales, escala A), del departamento de Santiago. Asimismo, concédese una pensión mensual de medio sueldo vital, escala A), del departamento de Santiago, a los menores Marta Victoria, María Paz, Gloria Cecilia y Francisco José Carrera Campos, hasta que cumplan 21 años de edad o 23 si siguieren estudios superiores.
+El mayor gasto que demande el cumplimiento de esta ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.".
