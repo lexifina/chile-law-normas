@@ -1,0 +1,1 @@
+Artículo 8: Créase un organismo consultor que estará compuesto por el representante legal de cada una de las líneas autorizadas para prestar servicios en la comuna, el Director de Tránsito y Transporte Públicos y el Asesor Jurídico de la Municipalidad.

@@ -1,0 +1,1 @@
+Artículo 7: Los letreros usados por servicios de variante, deberán conservar el color base de la línea troncal, y en ellos se destacará el número de la línea y la identificación de la variante. En todo caso, el color deberá registrarse en la Dirección de Tránsito y no podrá ser igual al usado por otra línea o variante.
