@@ -1,0 +1,3 @@
+SUSTITUYE EL INCISO PRIMERO DEL ARTICULO 228,DEL DECRETO CON FUERZA DE LEY (G) N° 1, DE 1968, Y AUMENTA LAS HORAS MEDICAS QUE INDICA EN LA PLANTA DEL PERSONAL DE LA ARMADA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley
