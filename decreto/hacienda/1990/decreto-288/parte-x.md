@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 16 de abril de 1990, la renuncia presentada por don Juan Hernández Montaner, a su cargo de Director de Casa de Moneda de Chile.
+2.- Nómbrase, a contar del 16 de abril de 1990, a don Juan Fernando Hernández Jara, RUT. No. 5.480.936-0, como Director de la Casa de Moneda de Chile, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
