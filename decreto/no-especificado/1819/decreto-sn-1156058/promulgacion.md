@@ -1,0 +1,1 @@
+Agréguese este decreto a los autos, dándose al interesado por la secretaría una copia de él para su satisfaccion. - O'Higgins. - Por implicancia del Señor Ministro de Estado en el departamento de Gobierno, Zenteno.
