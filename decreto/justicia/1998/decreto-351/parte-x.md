@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Económico Social Centro de Iniciativa Empresarial de Andacollo Elqui", la que podrá usar también el nombre de "O.N.G. CIEM Andacollo Elqui", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº554, con fecha 22 de diciembre de 1997, ante el Notario Público de La Serena, doña Elena Leyton Carvajal.
