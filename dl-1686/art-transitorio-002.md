@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- Facúltase al Vicepresidente Ejecutivo del Instituto de Seguros del Estado para encasillar al personal por esta única vez en las plantas que se fijen en virtud de lo dispuesto en el artículo transitorio anterior, sin sujeción al Escalafón vigente.
