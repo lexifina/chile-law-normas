@@ -1,0 +1,1 @@
+Artículo 1º.- Facúltase a las municipalidades originarias, para seguir financiando hasta el 31 de Diciembre de 1985 y después de establecidas las respectivas municipalidades derivadas, todos o algunos de los servicios y consumos de estas últimas.
