@@ -1,0 +1,2 @@
+Artículo único: Declárase Zona Típica el barrio histórico de la ciudad de Antofagasta, delimitado en el plano que se acompaña y que forma parte integrante de este decreto.
+Establécese que podrán desarrollarse las faenas de carga y descarga y otras funciones de la estación del ferrocarril que le son propias y que, quedan autorizadas la construcción de nuevas bodegas o supresión de otras, derivadas de requerimientos funcionales, debiendo informar al Consejo de Monumentos Nacionales tales cambios.
