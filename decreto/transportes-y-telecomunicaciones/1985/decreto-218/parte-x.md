@@ -1,0 +1,1 @@
+Prorrógase hasta el 05 de Mayo de 1986, el plazo para la iniciación del servicio señalado en el Artículo 10° del Decreto Supremo N° 110 de fecha 03 de Septiembre de 1984 del Ministerio de Transportes y Telecomunicaciones, que otorgó a Radiodifusora PAS Limitada concesión de radiodifusión sonora en Frecuencia Modulada, para la ciudad de Valparaíso.
