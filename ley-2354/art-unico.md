@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza la inversion de la suma de diez mil pesos ($ 10,000) que se destina a incrementar la suscricion popular iniciada en San Fernando con el objeto de erejir un monumento en dicha ciudad al prócer de la Independencia Manuel Rodriguez, debiendo colocarse la primera piedra del espresado monumento el 18 de Setiembre próximo.
