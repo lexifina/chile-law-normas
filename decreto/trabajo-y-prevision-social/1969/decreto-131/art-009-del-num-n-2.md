@@ -1,0 +1,1 @@
+Artículo 9º.- Los proyectos de urbanización o construcción necesitarán informe favorable de la Corporación de la Vivienda y aprobación de los respectivos presupuestos. En los proyectos se indicará la inversión del préstamo en cada uno de los inmuebles que se asignarán a los socios.

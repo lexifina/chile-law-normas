@@ -1,0 +1,1 @@
+Artículo 13º.- Cuando el cooperado hubiere pagado el total del préstamo que afectare al inmueble que se le transfiera o se la vaya a transferir, podrá pedir que se libere a su propiedad del gravamen hipotecario en la parte que le afectare, siempre que se hubiere pactado previamente división de la deuda hipotecaria.
