@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Felipe Herrera Lane", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 3 de marzo y 28 de abril de 1997, ambas otorgadas ante el Notario Público de Santiago, don René Benavente Cash.
