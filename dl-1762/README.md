@@ -1,6 +1,6 @@
 # Decreto Ley 1.762: CREA LA SUBSECRETARIA DE TELECOMUNICACIONES DEPENDIENTES DEL MINISTERIO DE TRANSPORTES Y ORGANIZA LA DIRECCION SUPERIOR DE LAS TELECOMUNICACIONES DEL PAIS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6732&idVersion=1978-11-30>
-- Date: 1978-11-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de noviembre de 1978 (1978-11-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=6732&idVersion=1982-10-21>
+- Date: 1982-10-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de octubre de 1982 (1982-10-21))
 - Text layer: html
 - Units: 23
