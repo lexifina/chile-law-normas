@@ -1,0 +1,2 @@
+Limítase a los postulantes de la comuna de Chillán Viejo, en la VIII Región del Bío Bío, la participación en el proceso de selección para la asignación de hasta 200 certificados de subsidio habitacional para vivienda social a que se refiere el Título VIII del D.S. Nº 62 (V. y U.), de 1984, los que se ofrecerán en uno o más llamados a postulación que formule durante el año 1998 el Secretario Regional Ministerial de Vivienda y Urbanismo de la VIII Región del Bío Bío, conforme lo previsto en el inciso segundo del artículo 9º del D.S.
+Nº 62 (V. y U.), de 1984.
