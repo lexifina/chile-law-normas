@@ -1,0 +1,1 @@
+Artículo 50°.- Para los efectos del cómputo de la duración de la licencia médica, los plazos que establece el presente Reglamento serán de días corridos, debiendo considerarse, por ende, los días Domingos y festivos. En los demás casos tratándose del requerimiento de beneficios, y cumplimiento de obligaciones y trámites, los plazos serán de días hábiles.

@@ -1,0 +1,2 @@
+Artículo 12°.- El empleador, en el acto de recepcionar el formulario de licencia, procederá a desprender la colilla de recepción, la que claramente fechada y firmada, se entregará al trabajador.
+La referida colilla de recepción servirá al trabajador para acreditar la entrega de la licencia dentro del plazo a que se refiere el artículo 11°, como también, para el cobro del subsidio a que de lugar la licencia médica autorizada.

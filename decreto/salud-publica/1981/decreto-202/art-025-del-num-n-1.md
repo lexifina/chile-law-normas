@@ -1,0 +1,2 @@
+Artículo 25°.- Transcurridos los términos indicados en el artículo precedente, sin que la autoridad y funcionario competente emita el dictamen respectivo sobre la licencia, ésta se entenderá autorizada y se procederá a su devolución a la Unidad de Licencias para su trámite posterior.
+Corresponde al Jefe Superior del Servicio y a los Directores de los establecimientos, en su caso, fiscalizar el cumplimiento de los plazos de autorización de las licencias.
