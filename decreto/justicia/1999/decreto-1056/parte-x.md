@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Mujeres por el Arte de Viña del Mar'' que podrá usar también la sigla ''Corarte'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de octubre de 1997, 5 de febrero y 11 de agosto de 1999, otorgadas en la Notaría Pública de Viña del Mar, de doña Eliana Gabriela Gervasio Zamudio.
