@@ -1,0 +1,4 @@
+Artículo Quinto: La Provincia Cordillera estará integrada por las siguientes comunas:
+1) COMUNA DE PUENTE ALTO. Comprende la actual comuna de Puente Alto excluida el área ubicada al norte del canal San Joaquín y de la calle Elisa Correa Sanfuentes, y al poniente de la avenida Vicuña Mackenna.
+2) COMUNA DE SAN JOSE DE MAIPO. Comprende la actual comuna de San José de Maipo, excluida el área ubicada al sur del río Maipo y al poniente del meridiano astronómico del trigonométrico El Litre y de la línea de cumbres de la loma El Litre Copado desde el río Maipo hasta el morro Purgatorio.
+3) COMUNA DE PIRQUE. Comprende la actual comuna de Pirque con la inclusión del área de la actual comuna de San José de Maipo ubicada al sur del río Maipo, y al poniente del meridiano astronómico del trigonométrico El Litre y la línea de cumbres de la loma El Litre Copado, desde el río Maipo hasta el morro Purgatorio.
