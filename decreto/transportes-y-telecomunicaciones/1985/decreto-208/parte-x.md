@@ -1,0 +1,1 @@
+Déjase sin efecto, por renuncia voluntaria de su titular, la concesión de radiodifusión sonora en Frecuencia Modulada otorgada para la ciudad de Viña del Mar a Radio Recreo S.A., por decreto supremo No. 1.930 de fecha 17 de Octubre de 1963, del Ministerio del Interior.
