@@ -1,0 +1,1 @@
+1. Modifícase la concesión de servicio de radiodifusión televisiva en la banda de UHF, otorgada a Audiovisión S.A., para la ciudad de Santiago, Región Metropolitana, mediante Resolución No. 15, de 1990, en el sentido de ampliar el plazo de inicio de servicio por un período de 18 meses, contados desde la fecha de la resolución que autorice la modificación.
