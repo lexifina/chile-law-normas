@@ -1,0 +1,1 @@
+Artículo vigésimo 5°: Serán responsables del cumplimiento de estas normas los propietarios, arrendatarios u ocupantes de los inmuebles. En caso de edificios que cuenten con un administrador, corresponderá a éste la responsabilidad, y, en caso de viviendas arrendadas por piezas, el encargado de la casa.
