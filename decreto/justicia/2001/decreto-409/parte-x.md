@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo Humano", que podrá usar el nombre de "O.N.G. CORDEH", con domicilio en la Provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 517, con fecha 23 de marzo de 2001, ante el Notario Público de Iquique, don Néstor Araya Blazina.
