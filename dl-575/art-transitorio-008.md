@@ -1,0 +1,1 @@
+Artículo 8.- Dentro del plazo de sesenta días, la Comisión Nacional de la Reforma Administrativa, en coordinación con el Ministerio del Interior, presentará al Supremo Gobierno el proyecto de nueva ley de Organización y Atribuciones de las Municipalidades.
