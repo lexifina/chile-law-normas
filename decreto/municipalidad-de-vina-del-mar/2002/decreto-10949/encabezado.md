@@ -1,0 +1,4 @@
+APRUEBA REFORMULACION DEL PLAN REGULADOR COMUNAL DE VIÑA DEL MAR
+Viña del Mar, 4 de Diciembre de 2002.- Esta Alcaldía decretó hoy lo que sigue:
+Núm. 10.949.- Vistos: estos antecedentes; el Ordinario SEREMI-MINVU Nº 1718/2002; el Ordinario Alcaldía Municipalidad de Viña del Mar Nº 884/2002; el Ordinario SEREMI-MINVU Nº 1646/2002; el Ordinario Alcaldia Nº 755/2002; los Decretos Alcaldicios Nºs 776/2001 y 8.178/2002; los Acuerdos del Concejo Municipal Nº 5528, Nº 5529, Nº 5530, Nº 5531 y Nº 5532, adoptados en sesión extraordinaria de fecha de 23 de Mayo del 2002 y el Acuerdo Nº5726, adoptado en sesión ordinaria de fecha 27 de Agosto del 2002; el Memorándum Externo Nº 385/2002, de la señora Directora del Departamento de Asesoría Urbana; lo dispuesto en la Ley y Ordenanza General de Urbanismo y
+D e c r e t o:
