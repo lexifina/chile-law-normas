@@ -1,0 +1,1 @@
+Artículo tercero: Déjese sin efecto el orden de subrogación especial, al cargo de Secretaria Ejecutiva de la Comisión Nacional de Energía, establecido por decreto supremo Nº 112 de fecha 5 de abril de 2000, del Ministerio de Minería, publicado en el Diario Oficial Nº 36.693, de fecha 26 de junio de 2000.
