@@ -1,0 +1,1 @@
+Artículo único.- Concédese amnistía al Médico Cirujano don Eduardo Valdés Rojas, condenado como cómplice del delito de suposición de parto por sentencia recaída en el proceso N.o 31.420, de 22 de Abril de 1967, del Segundo Juzgado de Letras de Mayor Cuantía de Talca.
