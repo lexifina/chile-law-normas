@@ -1,0 +1,1 @@
+Modifíquese el resuelvo Nº 2 de la resolución exenta Nº 82 de 22 de marzo de 2001 de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en la parte que señala "Resolución exenta Nº 34 de fecha 24 de enero 2000", ahora debe decir "Resolución exenta Nº 34 de fecha 24 de enero de 2001".
