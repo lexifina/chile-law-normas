@@ -1,0 +1,1 @@
+Artículo transitorio.- Por esta única vez, el escalafón del personal del Servicio Exterior correspondiente al proceso calificatorio 1º de Noviembre de 1973 al 31 de Octubre de 1974, entrará en vigencia el 1º de Abril de 1975 y regirá hasta el 30 de Junio de 1976.
