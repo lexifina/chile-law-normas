@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado sobre la No Proliferación de las Armas Nucleares, abierto a la firma de los Estados el 1° de julio de 1968; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
