@@ -1,0 +1,1 @@
+Déjanse sin efecto las resoluciones números 113 y 123, de fecha 30 de enero de 2004, ambas del Servicio Nacional de Pesca, relativas a la certificación de los desembarques pelágicos artesanales sujetos a sistema RAE.
