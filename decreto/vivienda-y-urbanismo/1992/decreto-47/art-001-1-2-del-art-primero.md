@@ -19,7 +19,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Calle ciega": la que tiene acceso solamente a una vía.
 "Calzada": parte de una vía destinada al tránsito de vehículos.
 "Capacidad máxima de edificación": margen volumétrico máximo construible en cada predio, resultado de la aplicación de las normas sobre línea de edificación, rasantes, distanciamientos, alturas, coeficientes de ocupación de suelo, constructibilidad, densidad y demás normas urbanísticas, con sus respectivas normas de beneficios especiales en cada caso.
-"Carga de ocupación": relación del número máximo de personas por metro cuadrado, para los efectos del cálculo de los sistemas de evacuación, según el destino del edificio o de sus sectores si contiene diferentes usos.
+"Carga de ocupación": relación del número máximo de personas por metro cuadrado, para los efectos previstos en la presente Ordenanza, entre otros, para el cálculo de los sistemas de evacuación según el destino del edificio o de sus sectores si contiene diferentes usos.
 "Centro comercial": edificación en uno o más niveles, pisos o plantas, destinada a servir de mercado para la compraventa de mercaderías diversas o prestación de servicios, conformada por una agrupación de locales acogidos o no al régimen de copropiedad inmobiliaria y los mercados de abasto, ferias persas, terminales agropecuarios, supermercados y similares.
 "Centro comercial abierto": conjunto de locales comerciales conectados a un área de uso común, cubierta o descubierta, abierta lateralmente al exterior.
 "Centro comercial cerrado" (Mall) : edificación cerrada que contempla un conjunto de locales comerciales conectados a un área de uso común interior.
@@ -48,8 +48,8 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Densidad predial": DEROGADO.
 "Densificación": DEROGADO.
 "Desmonte":rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
-"Distanciamiento": distancia mínima horizontal entre el deslinde del predio y el punto más cercano de la edificación, sin contar los elementos de techumbre en volado, aleros, vigas, jardineras o marquesinas.
-"Ducto" (Shaft): conducto técnico generalmente destinado a contener las instalaciones de un edificio.
+"Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.
+"Ducto" (Shaft) : conducto técnico generalmente destinado a contener las instalaciones de un edificio.
 "Edificación aislada": la separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de las normas sobre rasantes y distanciamientos que se determinen en el instrumento de planificación territorial o, en su defecto, las que establece la presente Ordenanza.
 "Edificación colectiva": la constituida por unidades funcionales independientes, tales como departamentos, oficinas y locales comerciales, esté o no acogida a la ley de copropiedad inmobiliaria o a otras leyes especiales.
 "Edificación continua": la emplazada a partir de los deslindes laterales opuestos o concurrente de un mismo predio y ocupando todo el frente de éste, manteniendo un mismo plano de fachada con la edificación colindante y con la altura que establece el instrumento de planificación territorial
@@ -79,9 +79,10 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Fachada": cualquiera de los paramentos exteriores de un edificio.
 "Fachada con vano": paramento exterior de una edificación, desde el suelo natural hasta su punto más alto, que incluye entrantes y salientes, tales como puertas, ventanas, bow-windows, balcones, terrazas, azoteas, loggias, escaleras y pasillos exteriores, salvo que los vanos se ubiquen a una altura superior a 1,8 m con respecto al nivel interior del piso que sirven.
 "Galería": espacio generalmente cubierto, horizontal o en rampa, destinado a la circulación de público, con locales comerciales a uno o ambos lados.
-"Informe de riesgos": DEROGADO.
+Informe de riesgos": DEROGADO.
 "Inmueble de conservación histórica": el individualizado como tal en un Instrumento de Planificación Territorial dadas sus características arquitectónicas, históricas o de valor cultural, que no cuenta con declaratoria de Monumento Nacional.
-"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente. Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
+"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente.
+Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
 "Instrumento de Planificación Territorial": vocablo referido genérica e indistintamente al Plan Regional de Desarrollo Urbano, al Plan Regulador Intercomunal o Metropolitano, al Plan Regulador Comunal, al Plan Seccional y al Límite Urbano.
 "Libro de Obras": documento con páginas numeradas que forma parte del expediente oficial de la obra y que se mantiene en ésta durante su desarrollo, en el cual se consignan las instrucciones y observaciones a la obra formuladas por los profesionales competentes, los instaladores autorizados, el inspector técnico, el revisor independiente cuando corresponda, y los inspectores de la Dirección de Obras Municipales o de los Organismos que autorizan las instalaciones.
 "Línea de edificación": la señalada en el instrumento de planificación territorial, a partir de la cual se podrá levantar la edificación en un predio.
@@ -109,7 +110,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Obras de mantención": aquellas destinadas a conservar la calidad de las terminaciones y de las instalaciones de edificios existentes, tales como el cambio de hojas de puertas y ventanas, los estucos, los arreglos de pavimentos, cielos, cubiertas y canales de aguas lluvias, pintura, papeles y la colocación de cañerías o canalización de aguas, desagües, alumbrado y calefacción.
 "Obra gruesa": parte de una edificación que abarca desde los cimientos hasta la techumbre, incluida la totalidad de su estructura y muros divisorios, sin incluir las instalaciones, las terminaciones y cierres de vanos.
 "Obra gruesa habitable": construcción techada y lateralmente cerrada, con piso o radier afinado, dotada de, a lo menos, un recinto de baño habilitado, con puerta, y en el caso de viviendas, dotada, además, con un recinto de cocina habilitado.
-"Obra menor": modificación de edificaciones existentes que no alteran su estructura o ampliaciones de hasta 100 m2.
+"Obra menor": modificaciones de edificios existentes que no alteran la estructura o las fachadas y ampliaciones de edificaciones cuando la superficie a ampliar no represente más de un 20% de la existente, no supere los 100 m2 y no comprometa construcciones vecinas .
 "Obra nueva": la que se construye sin utilizar partes o elementos de alguna construcción preexistente en el predio.
 "Ochavo": chaflán que se aplica a un edificio o cierro situado en la esquina de vías de circulación vehicular o peatonal y que en los predios de esquinas rectangulares se constituye como servidumbre de vista.
 "Ochavo de una edificación": DEROGADO.
@@ -148,12 +149,13 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Reparación": renovación de cualquier parte de una obra que comprenda un elemento importante para dejarla en condiciones iguales o mejores que las primitivas, como la sustitución de cimientos, de un muro soportante, de un pilar, cambio de la techumbre.
 "Restauración de un inmueble": trabajo destinado a restituir o devolver una edificación, generalmente de carácter patrimonial cultural, a su estado original, o a la conformación que tenía en una época determinada.
 "Retranqueo": escalonamiento vertical que adopta la fachada de un edificio hacia el interior del predio.
+"Revisor de Proyecto de Cálculo Estructural": ingeniero civil o arquitecto, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que efectúa la revisión del proyecto de cálculo estructural. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de uno de dichos profesionales.
 "Revisor independiente": profesional competente, con inscripción vigente en el correspondiente Registro del Ministerio de Vivienda y Urbanismo, que verifica e informa al respectivo Director de Obras Municipales que los anteproyectos, proyectos y obras cumplen con todas las disposiciones legales y reglamentarias pertinentes. Se entenderá también como tal, la persona jurídica en cuyo objetivo social esté comprendido dicho servicio y que para estos efectos actúe a través de un profesional competente.
 "Saldo predial": sitio cuya superficie o frente, por efecto de una expropiación o cesión obligatoria, resulta menor a la subdivisión o frente predial mínimos establecidos en el Instrumento de Planificación Territorial respectivo.
 "Sector": DEROGADO.
 "Sistema automático de extinción de incendio": conjunto formado por dispositivos y equipos capaces de detectar y descargar, en forma automática, un agente extintor de fuego en un área de incendio.
 "Sistema de evacuación de personas": conjunto de elementos arquitectónicos y dispositivos de apoyo con que cuenta una edificación para la evacuación de personas desde su interior.
-"Sistema de Información Geográfica" (SIG): herramienta informática que permite el manejo de información planimétrica georreferenciada en interacción con bases de datos asociadas.
+"Sistema de Información Geográfica" (SIG): Herramienta informática que permite el manejo de información planimétrica georreferenciada en interacción con bases de datos asociadas.
 "Sistema de Información Territorial" (SIT): Sistema implementado como plataforma para el almacenamiento y difusión de información territorializable.
 "Sistema de seguridad": conjunto de elementos de prevención, inhibición o mitigación de riesgos o siniestros en los edificios, tales como sistemas pasivos y activos de seguridad contra incendio, sistemas de evacuación, control de accesos, señalizaciones de seguridad e instalaciones de emergencia.
 "Sistema urbano": DEROGADO.
@@ -176,11 +178,11 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Terminal de locomoción colectiva urbana": recinto habilitado para la llegada y salida controlada de vehículos de locomoción colectiva que prestan servicios urbanos de transporte público de pasajeros.
 "Terreno de playa": la faja de terreno de propiedad del Fisco de hasta 80 metros de ancho, medida desde la línea de la playa de la costa del litoral y desde la ribera en los ríos y lagos.
 "Unidad funcional independiente": la que, formando parte de una edificación colectiva, permite su utilización en forma independiente del resto de la edificación, tales como departamentos, oficinas y locales comerciales, sin perjuicio de que se acceda a ella a través de espacios de uso común.
-"Urbanizar": ejecutar, ampliar o modificar cualquiera de las obras señaladas en el artículo 134 de la Ley General de Urbanismo y Construcciones que correspondan según el caso, en el espacio público o en el contemplado con tal destino en el respectivo Instrumento de Planificación Territorial o en un proyecto de loteo.
+"Urbanizar": ejecutar el pavimento de las calles y pasajes, las plantaciones y obras de ornato, las instalaciones sanitarias y energéticas, con sus obras de alimentación y desagües de aguas servidas y aguas lluvias, y las obras de defensa y de servicio del terreno.
 "Uso de suelo": conjunto genérico de actividades que el Instrumento de Planificación Territorial admite o restringe en un área predial, para autorizar los destinos de las construcciones o instalaciones.
 "Vereda": parte pavimentada de la acera.
 "Vía": espacio destinado al tránsito.
-"Vías de evacuación": circulación horizontal, inclinada o vertical de un edificio, que permita la salida fluida de personas en situaciones de emergencia, desde el acceso de cada unidad hasta un espacio exterior libre de riesgo, comunicado a la vía pública.
+"Vía de evacuación": circulación horizontal y vertical de un edificio, que permite la salida fluida de personas en situaciones de emergencia, desde el acceso de cada unidad hasta un espacio exterior libre de riesgo, comunicado a la vía pública.
 "Vivienda": edificación o unidad destinada al uso habitacional.
 "Vivienda unifamiliar": la destinada a residencia de una familia con salida independiente a una vía de uso público.
 "Volumen de la edificación": volumen resultante de unir los planos exteriores de una edificación para los efectos de representar la sombra que proyecta sobre los predios vecinos.
