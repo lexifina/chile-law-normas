@@ -1,0 +1,1 @@
+Artículo segundo: Las condiciones financieras de la Línea de Crédito serán las que se establecen en las Cartas Acuerdo para Operaciones Individuales que se suscriban con el BID con cargo a esta Línea de Crédito, de conformidad con las normas generales contenidas en el anexo C del proyecto de Convenio que se suscribirá con dicho Banco.

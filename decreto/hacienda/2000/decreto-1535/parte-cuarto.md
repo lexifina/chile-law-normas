@@ -1,0 +1,1 @@
+Artículo cuarto: Los documentos o títulos que, en representación de la República de Chile sean suscritos de conformidad a lo estipulado en el artículo primero del presente decreto deberán ser a su vez ser suscritos por el Tesorero General de la República y refrendados por el Contralor General de la República.
