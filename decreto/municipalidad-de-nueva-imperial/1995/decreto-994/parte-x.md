@@ -1,0 +1,1 @@
+1.- Apruébase el adelanto de la vigencia del reavalúo de los Bienes Raíces No Agrícolas de la Comuna de Nueva Imperial, a partir del Primer semestre de 1996, en conformidad a lo establecido en el artículo 2° de la Ley 19.380.
