@@ -1,0 +1,2 @@
+Anótese, comuníquese y transcríbase a todas las Direcciones, Departamentos y Secciones Municipales y al Juzgado de Policía Local de San Joaquín. Publíquese esta presente modificación en el Diario Oficial antes del 31 de enero de 1992.- Alberto Lira Moller, Alcalde.- Luz Eliana Ebensperger Orrego, Secretario Municipal Suplente.
+Lo que transcribo a usted para sus conocimientos y fines pertinentes.- Luz Eliana Ebensperger Orrego, Secretario Municipal Suplente.
