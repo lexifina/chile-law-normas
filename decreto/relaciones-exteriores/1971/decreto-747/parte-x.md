@@ -1,0 +1,3 @@
+POR CUANTO el Gobierno de la República de Chile suscribió la "Convención Internacional sobre la eliminación de todas las formas de discriminación racial", del año 1965.
+Y POR CUANTO dicha Convención ha sido ratificada por mí, previa aprobación del Honorable Congreso Nacional, según consta en el oficio número 10.907, de 15 de Julio de 1971, del Honorable Senado y cuya copia fotostática y autenticada por el Subsecretario de Relaciones Exteriores se acompaña, dándose así cumplimiento a los trámites legales.
+POR TANTO, y en uso de la facultad que me confiere el Nº 16 del Art. 72 de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como Ley de la República publicándose copia autorizada de su texto en el Diario Oficial.
