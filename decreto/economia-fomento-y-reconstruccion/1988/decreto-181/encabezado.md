@@ -1,0 +1,4 @@
+AUTORIZA - CIRCULACION DE VEHICULO QUE INDICA DE A EMPRESA ELECTRICA DEL NORTE GRANDE S.A.
+Núm. 181.- Santiago, 16 de Mayo de 1988.- Visto: Artículos 1° y 3° del DL 799 de 1974, modificado por el DFL No. 12-2.345 de 1979 del Ministerio del Interior Circular No. 9.277 de 1975 y resoluciones N°s. 600 de 1977 y 1.050 de 1980, de 1; Contraloría General de la República; oficio Ord. No. 0943 de 1988 de EDELNOR, y antecedentes que se acompañan,
+Considerando: Que, la Empresa Eléctrica del Norte Grande S.A., ha solicitado autorización para que el automóvil Peugeot 1.6 C17C, año 1988, No. motor 001115, No. chassis 70387 de su propiedad, asignado al Administrador de EDELNOR S.A. Antofagasta, pueda circular exento de la obligación de usar disco distintivo en las ciudades de Antofagasta, II Región del país, por la naturaleza de las funciones que debe desarrollar,
+Decreto:
