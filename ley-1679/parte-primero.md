@@ -1,0 +1,1 @@
+Artículo primero.- Apruébase el contrato celebrado el 3 de Agosto de 1904 por el Intendente de Talca i el primer alcalde de la Municipalidad de esa ciudad, autorizados debidamente el primero po4 el Supremo Gobierno i el segundo por la indicada Corporacion.
