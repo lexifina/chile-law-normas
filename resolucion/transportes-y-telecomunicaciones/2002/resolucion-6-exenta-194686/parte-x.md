@@ -1,0 +1,5 @@
+Por resolución exenta Nº6, de 1 de febrero de 2002, la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VI Región autorizó el funcionamiento del terminal de taxis colectivos urbanos ubicado en San Vicente, Papa León XIII Nº1817 Villa Cristóforo Colombo, propiedad de Mario Caro Pradenas, recinto clasificado en categoría "A", con una capacidad máxima de 10 vehículos, dejándose constancia que el funcionamiento del terminal que se autoriza, se mantendrá en la medida que el propietario o su representante legal cumpla con las siguientes especificaciones:
+Harán uso de este terminal las siguientes líneas:
+Sociedad de Transportes e Inversiones Cristóforo Colombo Ltda.
+El terminal podrá ser utilizado por una cantidad máxima de 10 vehículos usuarios, taxis colectivos, según lo dispuesto en Tablas 1 y 2 del DS Nº 47/92, modificado por DS Nº 67/93, ambos del Minvu.
+Funcionario encargado de la administración del terminal: el señor Mario Caro Pradenas, RUT Nº 4.004.058-7, domiciliado en Pasaje 17 de Marzo Nº419 Población Germán Riesco Sur, San Vicente.-
