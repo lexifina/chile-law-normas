@@ -1,0 +1,1 @@
+Concédese respectivamente a las Sociedades Peruana de Socorros Mútuos e Internacional de Artesanos de Iquique, el permiso requerido para que puedan conservar por treinta años las propiedades de los bienes raices que poseen en aquel puerto.
