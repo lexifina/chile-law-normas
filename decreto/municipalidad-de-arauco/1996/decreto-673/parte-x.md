@@ -1,0 +1,1 @@
+1.- Apruébase adelantar la fecha de vigencia del reavalúo de bienes raíces no agrícolas de la comuna de Arauco, a partir del primer semestre de 1997, en conformidad con lo establecido en el artículo 2° de la Ley 19.380.
