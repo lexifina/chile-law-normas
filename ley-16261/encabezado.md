@@ -1,0 +1,4 @@
+LEY NUM. 16.261
+CONCEDE PENSION, POR GRACIA, A DOÑA CATALINA DE LA ROSA, A DOÑA MARIA CONSTANCIA DE LAS MERCEDES Y A DOÑA GEORGINA AIDE VILLALOBOS NUÑEZ
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
