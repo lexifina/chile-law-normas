@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Atala Rosa i doña Ecilda Prat Chacon el goce de montepío militar que corresponde al empleo de capitan de navío, el que gozarán en conformidad a la lei de montepío militar.
