@@ -1,0 +1,6 @@
+CONCEDE USO GRATUITO DE INMUEBLE FISCAL EN LA COMUNA DE SANTIAGO A FUNDACION NACIONAL PARA LA DEFENSA ECOLOGICA DEL MENOR DE EDAD (FUNDACION D.E.M.), DE LA REGION METROPOLITANA
+(Resolución)
+Núm. 431 exenta.- Santiago, 18 de diciembre de 2000.- Vistos: La solicitud presentada por la representante legal de la Fundación Nacional para la Defensa Ecológica del Menor de Edad (Fundación D.E.M.); la acogida del Gobierno Regional, a nuestro oficio Nº 5047/4218 de fecha 16 de noviembre de 2000, según lo dispuesto en la ley Nº 19.606.
+Considerando que la institución recurrente es una persona jurídica de derecho privado sin fines de lucro, que tiene por objeto atender a menores en situación social irregular; y requiere el inmueble para continuar con la labor desarrollada en el sector; considerándose las anteriores, fundadas razones para otorgar la presente concesión de uso en forma directa y gratuita.
+Teniendo presente, lo dispuesto en el párrafo I del título III del decreto ley Nº 1.939, de 1977; la resolución Nº 520, de la Contraloría General de la República, publicada en el Diario Oficial el 14 de diciembre de 1996; y, la facultad que se me confiere mediante decreto supremo Nº 511, publicado en el Diario Oficial el día 5 de octubre de 1999, del Ministerio de Bienes Nacionales.
+R e s u e l v o:
