@@ -1,0 +1,1 @@
+1.- Agregánse en el punto lo de la resolución exenta N° 963/85, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, bajo el Subtítulo III Región, las Municipalidades de Vallenar y Huasco.
