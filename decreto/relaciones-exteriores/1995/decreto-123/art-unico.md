@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención Marco de las Naciones Unidas sobre el Cambio Climático, adoptada en Nueva York el 9 de mayo de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
