@@ -1,0 +1,14 @@
+DECRETO N° 734, DE 20 DE NOVIEMBRE DE 1965
+Ordena cumplir como ley de la República el Acuerdo para el Establecimiento con Carácter Permanente y bajo los auspicios de la Organización de las Naciones Unidas para la Agricultura y la Alimentación, de un Instituto Forestal Latinoamericano de Investigación y Capacitación, al cual adhirió el Gobierno de Chile el 20 de noviembre de 1959.
+Núm. 734.- Santiago, 20 de noviembre de 1965. - EDUARDO FREI MONTALVA, Presidente de La República de Chile,
+Por cuanto, el Gobierno de Chile adhirió en Roma, el 20 de noviembre de 1959, al Acuerdo para el Establecimiento con Carácter Permanente y bajo los auspicios de la Organización de las Naciones Unidas para la Agricultura y la Alimentación, de un Instituto Forestal Latinoamericano de Investigación y Capacitación, cuyo texto íntegro exacto es el siguiente:
+"ACUERDO PARA EL ESTABLECIMIENTO, CON CARACTER PERMANENTE Y BAJO LOS AUSPICIOS DE LA ORGANIZACION DE LAS NACIONES UNIDAS PARA LA AGRICULTURA Y LA ALIMENTACION, DE UN INSTITUTO FORESTAL LATINOAMERICANO DE INVESTIGACION Y CAPACITACION"
+P R E A M B U L O
+La Organización de las Naciones Unidas para la Agricultura y la Alimentación (en lo sucesivo denominada "la Organización"),
+El Gobierno de la República de Venezuela (en lo sucesivo denominado "el Gobierno de Venezuela"), y los demás Estados Miembros y Miembros Asociados de la Organización que participen en este acuerdo con arreglo a lo dispuesto en los Artículos II y XV del mismo,
+Teniendo en cuenta
+el establecimiento en 1956, con carácter temporal, por un período inicial de dos años, de un Instituto Forestal Latinoamericano de Investigación y Capacitación en virtud del acuerdo concertado entre el Gobierno de Venezuela y la Organización el 3 de mayo de 1956, en cumplimiento de la resolución 37/55 de la Conferencia de la Organización; acuerdo que se prorrogó primero, hasta el 31 de diciembre de 1958, en virtud de la resolución 50/57, también de la Conferencia y, de nuevo, hasta el 31 de diciembre de 1959, por canje de notas de 1° y 8 de diciembre de 1958 (Resolución 3/29 del Consejo de la Organización),
+la finalidad del Instituto, creado bajo los auspicios de la Organización para impulsar la ejecución de su programa forestal en la América Latina y para perseguir los objetivos enumerados en el Preámbulo del Acuerdo Provisional de 3 de mayo de 1956, la conveniencia de establecer el Instituto con carácter permanente, en ejecución de las precitadas resoluciones de la Conferencia de la Organización, y
+En aplicación de
+lo dispuesto en el Artículo XV de la Constitución de la Organización, respecto a los acuerdos entre ésta y los Estados Miembros, para el establecimiento de instituciones internacionales que se ocupen de los problemas relativos a la agricultura y la alimentación,
+Han convenido lo siguiente:
