@@ -1,1 +1,1 @@
-Artículo 3.o La persona que actualmente desempeña las funciones de Inspectora de Niñas en el Segundo Juzgado Especial de Menores de Santiago, continuará sirviendo, el empleo de Oficial 2.o de ese Tribunal, que se crea en el artículo 7.o de la presente ley.
+Artículo 3° La persona que actualmente desempeña las funciones de Inspectora de Niñas en el Segundo Juzgado Especial de Menores de Santiago, continuará sirviendo el empleo de Oficial 2° de ese Tribunal, que se crea en el artículo 7° de la presente ley.
