@@ -1,0 +1,1 @@
+Artículo tercero: Para los efectos de la entrega de la donación antes referida se comisiona al Director Nacional de la Oficina Nacional de Emergencia del Ministerio del Interior, Doctor Alberto Maturana Palacios y a la Jefe del Departamento de Coordinación y Difusión de ese Servicio Sra. Ximena Navasal Kunstmann, quienes viajarán el jueves 30 de abril a la República de Argentina.
