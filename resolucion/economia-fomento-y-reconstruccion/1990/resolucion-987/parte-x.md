@@ -1,5 +1,0 @@
-Por resolución No. 987, de 08 de Agosto de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a doña Loreto Isabel Hidalgo Vargas, RUT No. 10.696.812-8, domiciliada en calle Los Vilos No. 1215, Las Condes, Santiago, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo de los recursos Salmón del Atlántico, Salmón plateado, Salmón rey y Trucha arcoiris, en la ribera Norte del Estero La Poza de Contao, Comuna de Hualaihué, Provincia de Palena, X Región. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2175 y la Carta del Instituto Geográfico Militar No. 4145-7245:
-Latitud
-41° 50' 35,48" S Longitud
-72° 46' 51,42" W Las ovas provendrán de centros de cultivo autorizados o de importación directa, previa autorización de esta Subsecretaría.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
