@@ -4,10 +4,10 @@ b) Los sueldos del personal referido, del mes de abril de 1982, que debían ajus
 2.- A contar del 1º de Mayo de 1982, los sueldos del personal de la Administración Pública del Estado que a continuación se señala, se ajustara mensualmente en las siguientes fechas:
 Día 18: Servicios dependientes del Ministerio de Educación Pública.
 Día 19: Presidencia de la República, Poder Legislativo, Poder Judicial, Contraloría General de la República y Servicios dependientes de los Ministerios del Interior y de Hacienda y Secretaría General de Gobierno.
-Incluye, además al Ministerio de Planificación y Cooperación y al Ministerio Secretaría General de la Presidencia de la República.
+Incluye, además, al Ministerio de Planificación y Cooperación, al Ministerio Secretaría General de la Presidencia de la República y al Ministerio Público.
 Día 21: Servicios dependientes del Ministerio de Defensa Nacional.
 Día 22: Servicios dependientes de los Ministerios de Relaciones Exteriores, Economía, Fomento y Reconstrucción, de Justicia, de Bienes Nacionales y de Vivienda y Urbanismo.
 Tratándose del personal de los Centros de Administración Directa del Servicio Nacional de Menores, dependiente del Ministerio de Justicia, el ajuste mensual se efectuará el último día hábil del respectivo mes.
 Día 23: Servicios dependientes de los Ministerios de Obras Públicas, Agricultura, del Trabajo y Previsión Social, de Minería y de Transportes y Telecomunicaciones.
 Día 24: Servicios dependientes del Ministerio de Salud Pública.
-3.-Derógase, a contar del 1º de Mayo de 1982, el decreto supremo de Hacienda Nº 481, de 26 de Junio de 1981.
+3.-Derógase, a contar del 1º de Mayo de 1982, el decreto supremo de Hacienda Nº 481, de 26 de Junio de 1981 .
