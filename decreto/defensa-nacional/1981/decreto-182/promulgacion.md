@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Carlos Forestier Haensgen, Teniente General, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- César Manríquez Bravo, Brigadier General, Subsecretario de Guerra.
