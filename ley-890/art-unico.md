@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Junta de Beneficencia de Santiago un auxilio estraordinario de cincuenta mil pesos a fin de que termine los trabajos que se ejecutan en la Casa de Orates de esta ciudad.
