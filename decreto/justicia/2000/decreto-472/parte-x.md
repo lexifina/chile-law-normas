@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Asociación Deportiva Liga Comercial Laboral de La Serena'', con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 498, con fecha 7 de octubre de 1999, y la escritura pública de fecha 27 de enero de 2000, ambos otorgados ante el Notario Público de La Serena, doña Elena Leyton Carvajal.
