@@ -1,2 +1,0 @@
-Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
-Santiago, doce de Junio de mil novecientos cincuenta y nueve.- JORGE ALESSANDRI RODRIGUEZ.- Sótero del Río G.
