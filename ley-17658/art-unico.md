@@ -1,0 +1,1 @@
+"Artículo único.- Concédese amnistía a don Rodrigo Bustos Díaz por el delito de hurto de maderas fiscales por el que fue condenado por sentencias del Juzgado del Crimen de Villarrica y de la I. Corte de Apelaciones de Temuco, dictadas el 7 de febrero de 1967 y 28 de marzo de 1969, respectivamente, recaídas en la causa Nº 11.279.".
