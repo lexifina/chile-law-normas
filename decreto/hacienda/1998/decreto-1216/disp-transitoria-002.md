@@ -1,0 +1,1 @@
+Artículo Segundo: Para el cálculo de la bonificación del año 1996 se considerarán las calificaciones ejecutoriadas correspondientes al período calificatorio septiembre 1994 a agosto 1995. Para el cálculo de la bonificación del año 1997, se considerarán las calificaciones ejecutoriadas correspondientes al período calificatorio septiembre 1995 a agosto 1996.

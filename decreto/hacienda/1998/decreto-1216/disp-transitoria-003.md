@@ -1,0 +1,2 @@
+Artículo Tercero: El monto a pagar por la bonificación de estímulo por desempeño funcionario del año 1996 ascenderá al valor acumulado en los meses de enero a diciembre de 1996, como resultado de la aplicación de los porcentajes establecidos en el primitivo artículo 11 de la ley Nº19.479.
+El monto a pagar por la bonificación de estímulo por desempeño funcionario del año 1997 ascenderá al valor acumulado en los meses de enero a diciembre de 1997, como resultado de la aplicación de los porcentajes establecidos en el primitivo artículo 11 de la ley Nº 19.479.
