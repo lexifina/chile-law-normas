@@ -1,0 +1,3 @@
+Vigesimoprimera.- El presente Convenio se pacta por tres años contados desde la fecha de su vigencia, entendiéndose renovado por igual lapso en forma tácita, sucesiva y automática, si ninguna de las partes manifestare a la otra su voluntad de ponerle término, mediante comunicación escrita enviada con tres meses de anticipación a la fecha de expiración de su vigencia.
+Sin perjuicio de lo anterior, ambas partes se reservan el derecho de poner término al presente Convenio en cualquier momento, y sin expresión de causa, enviando una comunicación escrita a la otra parte con seis meses de anticipación.
+Con la celebración de este Convenio queda sin efecto, a contar de su vigencia, cualquier otro celebrado con anterioridad sobre la misma materia entre las partes.

@@ -1,0 +1,1 @@
+Primera.- Los establecimientos dependientes de los Servicios de Salud se comprometen a otorgar las prestaciones que se indican a los beneficiarios identificados en la cláusula segunda, en las condiciones que el presente convenio establece.
