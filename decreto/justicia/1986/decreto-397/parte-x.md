@@ -1,0 +1,3 @@
+1.- Coneédese personalidad jurídica a la entidad denominada "Club de Deportes Atlético Convento Viejo", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos protocolizados bajo los N°s 91 y 135, con fechas 25 de julio de 1984 y 24 de marzo de 1986, y la escritura pública otorgada el 12 de noviembre de 1985, todos ante el Notario Público de San Fernando, doña Ester Carmona Carvajal.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
