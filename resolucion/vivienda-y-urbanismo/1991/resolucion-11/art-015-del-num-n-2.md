@@ -1,0 +1,1 @@
+ARTICULO 15. Antejardines: Su disposición será opcional con una profundidad mínima de 3 m. no obstante este será obligatorio cuando existan antejardines a lo menos en un 50% de la longitud del costado de la cuadra y su profundidad mínima será de 3 m.
