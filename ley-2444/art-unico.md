@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese, por gracia, a doña Rosalía Rencoret v. de Guerrero, nieta del Sarjento Mayor de la Independencia don Manuel Rencoret Cienfuegos, una pension mensual de sesenta i cinco pesos ($ 65.00) de la que disfrutará con arreglo a la lei de montepío militar.
