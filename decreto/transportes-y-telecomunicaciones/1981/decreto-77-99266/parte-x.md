@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia presentada por el ingeniero señor Hernán Büchi Buc, RUN. 5.718.666-6, al cargo de Delegado de Gobierno ante la Empresa de los Ferrocarriles del Estado, en representación de S.E. el Presidente de la República.
+2.- Nómbrase Delegado de Gobierno ante la Empresa de los Ferrocarriles del Estado, representante de S.E. el Presidente de la República, al Coronel de Ejército señor Hugo Sepúlveda Fuentes, RUN. 1.976.897-K.
+3.- Por razones impostergables de buen servicio, el Coronel Sepúlveda Fuentes, asumirá sus funciones de inmediato, sin esperar la total tramitación de este decreto.
