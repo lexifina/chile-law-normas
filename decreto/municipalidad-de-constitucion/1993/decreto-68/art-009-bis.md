@@ -1,0 +1,1 @@
+Artículo 9 BIS: A partir de la publicación de esta Ordenanza en el Diario Oficial, no se autorizará la instalación de nuevos puestos de artesanía, feria, bazar o paquetería y no se otorgarán nuevos permisos para tal efecto
