@@ -1,0 +1,2 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores, en Santiago, a los dos días del mes de octubre del año mil novecientos setenta y cinco.- AUGUSTO PINOCHET UGARTE.- Enrique Valdés Puga, Ministro de Relaciones Exteriores subrogante.
+Lo que transcribo a US. para su conocimiento.- Rigoberto Torres Astorga. Director General Administrativo interino.
