@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Delmira Ramírez, hermana del teniente coronel don Eleuterio Ramírez, una pensión mensual de cuarenta pesos, de la cual disfrutará con arreglo a la lei de montepío militar.
