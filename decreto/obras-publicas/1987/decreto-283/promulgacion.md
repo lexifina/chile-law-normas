@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese y tómese razón.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Bruno Siebert Held, Mayor General, Ministro de Obras Públicas.- Manuel Concha Martínez, Brigadier General, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud.- para su conocimiento.- Saluda Atte. a Ud.- Osvaldo Muñoz Ruiz Tagle, Secretario General subrogante.
