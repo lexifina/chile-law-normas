@@ -1,0 +1,2 @@
+Artículo 32º: Sólo en casos calificados, en que no se pueda obtener factura o boleta, se podrá utilizar el recibo, en el cual se especificará el gasto, valor, motivo, fecha e identificación del proveedor o prestador de servicio, cuyo monto no podrá ser superior a 1 UTM.
+Para los gastos de locomoción se presentará una planilla que indique el tipo de movilización utilizado, valor pagado, fecha, nombre y firma de la persona que incurrió en el gasto.
