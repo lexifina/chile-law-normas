@@ -1,0 +1,2 @@
+1. Desígnase a contar de esta fecha, como Presidente del Directorio de la Empresa Portuaria Coquimbo, a don Raúl Saldívar Auger, RUT 5.842.069-7, por el tiempo que reste para completar el período por el cual fue nombrado el señor Armando Arancibia Calderón.
+Por razones impostergables de buen servicio, la persona designada deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
