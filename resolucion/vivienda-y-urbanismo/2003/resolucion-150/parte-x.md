@@ -16,5 +16,5 @@ Menor monto promedio de subsidio solicitado 5
 Mayor monto promedio de aporte de terceros 10
 Puntaje Jurado Regional 20
 Total Puntos: 120
-5. Los recursos disponibles para el presente llamado son: UF 567.560.
+5. Los recursos disponibles para el presente llamado son: UF 669.076.
 6. El período de postulación se extenderá entre el día de publicación de la presente resolución y hasta el día 30 de mayo de 2003, ambas fechas inclusive.
