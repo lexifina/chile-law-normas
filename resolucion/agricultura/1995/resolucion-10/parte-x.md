@@ -1,0 +1,108 @@
+Desígnase como Ministros de Fe para actuar en las localidades ubicadas en las Regiones que se indica, en que no hayan Notarios ni Oficiales del Registro Civil, a los siguientes funcionarios:
+II Región
+- Jorge Omar Latorre Fuentes
+III Región
+- Eduardo Germán Quiroz Fuenzalida
+- Jaime Arturo Muñoz Muñoz
+- Luis Carlos Bravo Camberes
+- Víctor Manuel Berríos Jeldes
+- Juan Carlos Rocha Pallauta
+IV Región
+- Roberto Juan José Camargo Grandón
+- Rodrigo Martín Leiva Lobos
+- Germán Rafael Araya Rodríguez
+- Francisco Antonio Cortés Cortés
+- Alex Daniel Alamo Tajmuch
+- Raúl del Rosario Gómez Arancibia
+- Jermán Arsenio Morales Arce
+- Juan Segundo Valdivia Montaño
+- Ninette Victoria Aro Gálvez
+- Roberto Alejandro Cerda Canobra
+- Carlos Alfredo Araya Araya
+- Lombardo Eugenio Araya Guzmán
+- César Segundo Díaz Jaime
+- Rafael Leopoldo Verdugo Verdugo
+- David Fernando Milla Aguilar
+- Luisa del Rosario Torres Cortés
+- Octavio de Dios Castillo Soto
+V Región
+- Pedro Araya Araya
+- Roberto Bravo Cid
+- Juvenal Barrera Muñoz
+- José Bustos Quiroz
+- José Covarrubias Meneses
+- Alvaro Díaz Barría
+- Dionisio Grandón Rojas
+- Hernán Henríquez Mendoza
+- Eric Jofré Villalobos
+- Margarita Muñoz Quiroz
+- Antonio Navia Parra
+- Graciela Rojas Faúndez
+- Fernando Torregrosa Alessandrini
+VI Región
+- Marcos Arévalo Parra
+- Samuel Morales Farías
+- Félix Avaria Salas
+- María Carolina Márquez Godail
+- Jorge Dintrans Schafer
+- José Guerra Zavala
+- Florencio Escandón Sarria
+- Magaly Cid Palma
+- Fernando Puelles Tapia
+- Gilberto Jiménez Navarrete
+- Mario Aranda Contreras
+- César Osorio Peña
+- Abraham Donoso Cañete
+- Luis Cortés Castañeda
+- Sergio Núñez Varas
+- Walter Núñez Oyarzún
+- Juan Pablo Torres Muñoz
+- Daniel Valenzuela Parga
+- Gerardo Salas Lineros
+- Emilio Vera Salinas
+- Benjamín Nenen Campos
+- Linny Farfán Rojas
+- Manuel Celis Arias
+- Ricardo Riveros Gaete
+- Osvaldo Cid Alfaro
+- Juan Carlos Donoso Román
+- Fabrizio Cáceres Abarca
+VII Región
+- Rodolfo Donoso Vásquez
+- Jerónimo Vargas Contreras
+- Gino Castañeda Crovetto
+- Víctor Gutiérrez Hernández
+- Narciso Valle Donoso
+- Ramón Ramírez Ortega
+- Sergio Casanova Hardy
+- Miguel A. Aldunate Hidalgo
+- Jaime Rodríguez Torres
+- Juvenal Peña Uval
+- Víctor Fuentealba Valdés
+- Alberto González Bravo
+- Hugo Lara López
+- Walter Pinochet Madariaga
+- Gustavo Moreno Valencia
+- Waldo Arancibia Orellana
+VIII Región
+- Fernando Bastidas Bufarul
+- Marcelo Jélvez Azócar
+- Nelson Pereira Sáez
+- José Francisco Astudillo Soto
+- José Nicanor Marchant Mora
+- Exequiel Arteaga Fagnilli
+- Alejandro Leñam Licancura
+- José Agustín Ramírez Pérez
+- Elena Sandoval Torres
+- Elena Victoria Sepúlveda Muñoz
+- Luis E. Vásquez González
+- Luis Armando Zapata Poblete
+- José Lorenzo Duhart Fica
+- Erick del Valle Arias
+- José Miguel Sepúlveda Mardones
+- Juan Benjamín Lavín Zúñiga
+- Juan Villa Baglietto
+- José Echeverría Zambrano
+- Héctor González Moreno
+- Vitecindo Caniuman Cheuquelao
+- Iván Segundo Correa González
