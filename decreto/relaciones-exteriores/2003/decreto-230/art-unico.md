@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo del Acuerdo Multilateral sobre Liberalización del Transporte Aéreo Internacional, adoptado el 1 de mayo de 2001; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
