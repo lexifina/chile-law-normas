@@ -1,0 +1,1 @@
+No ha lugar a la solicitud de concesión de personalidad jurídica impetrada por la entidad denominada "Centro de Rehabilitación El Lirio de Los Valles", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
