@@ -1,0 +1,2 @@
+Artículo único.- Autorízase, por gracia, a doña Mafalda Bianchi Tremolini, para que reintegre las imposiciones correspondientes a los períodos comprendidos entre el 30 de Noviembre de 1939 y el 3 de Julio de 1947 y entre el 1º de Agosto de 1957 y el 30 de Julio de 1961.
+La Caja Nacional de Empleados Públicos y Periodistas procederá a recibir las imposiciones por dichos períodos, las que serán de cargo de la interesada.
