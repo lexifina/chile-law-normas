@@ -1,0 +1,1 @@
+Artículo único.- Concédese al jefe de la oficina telegráfica de Peumo, don José Manuel Galafé, el derecho de jubilar con el sueldo íntegro asignado a su empleo, en compensacion de la cesion que hace al Estado de su invento del aparato denominado "Traslador automático."
