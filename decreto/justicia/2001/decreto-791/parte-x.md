@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organizaciones Campesinas de Paillaco", que podrá usar también el nombre de "Cege Paillaco", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de septiembre de 1999, 8 y 28 de junio de 2001, otorgadas en la Notaría Pública de Curicó, de don René León Manieu.
