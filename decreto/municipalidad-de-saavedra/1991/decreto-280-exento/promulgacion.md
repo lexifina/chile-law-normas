@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia IX Región publíquese en el Diario Oficial de la República, transcríbase a los departamentos municipales y archívese.- Sergio Urra Espinoza, Alcalde (S).- Jeannette Briones Gajardo, Secretario Municipal (S).
