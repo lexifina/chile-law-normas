@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República de Chile, infórmese a todos los establecimientos de la comuna y hecho, archívese.- Juan E. Cárcamo Cárcamo, Alcalde.- Adres Fdo. Barriga Quezada, Secretario Municipal.
