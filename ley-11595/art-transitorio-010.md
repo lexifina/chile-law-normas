@@ -1,0 +1,1 @@
+"Artículo 10.- El encasillamiento a que se refieren los artículos 1°, letra A y 19 de la presente ley, no constituirá ascenso o nuevo nombramiento, sin perjuicio de que deban ingresar la primera diferencia de sueldo a las respectivas Cajas de Retiro o Previsión.
