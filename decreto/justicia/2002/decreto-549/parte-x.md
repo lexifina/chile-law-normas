@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Club de Leones de Loncoche", con domicilio en la provincia de Temuco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de marzo y 13 de septiembre de 2001, otorgadas ante los Notarios Públicos de Loncoche, don Luis Eduardo Ortiz Bravo, la primera, y de Temuco, don Carlos Ramdohr Janssen, la última.
