@@ -1,0 +1,1 @@
+Artículo transitorio: Para aprobar Planes y Programas de Estudio y autorizar los cursos del año 1987, la Dirección de Educación correspondiente podrá modificar los plazos establecidos en el artículo 33° del presente decreto.
