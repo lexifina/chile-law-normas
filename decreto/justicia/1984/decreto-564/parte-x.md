@@ -1,0 +1,1 @@
+Rectifíquese el decreto supremo Nº 1.204 de 1982, que modificó el decreto supremo Nº 356, de 1980, ambos del Ministerio de Justicia, en el sentido de sustituir la frase .Artículo 40. por .Artículo 41. y en el artículo transitorio las palabras .artículo cuarenta. por .artículo cuarenta y uno..
