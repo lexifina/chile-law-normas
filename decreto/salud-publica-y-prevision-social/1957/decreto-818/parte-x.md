@@ -1,0 +1,1 @@
+Suspéndense, por el término de seis meses, a contar desde esta fecha, los efectos del decreto N.o 891, de 4 de Octubre de 1955 , de este Ministerio, que aprobó el Reglamento sobre Profilaxis de las Enfermedades Venéreas.
