@@ -1,0 +1,8 @@
+Artículo V Asamblea General.
+1. La Asamblea General está constituida por un representante, de preferencia calificado en las ciencias físicas, de cada uno de los Estados miembros del Centro y además, de un representante de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura, éste último sin derecho a voto. Cada representante puede tener un suplente.
+2. Cada Estado miembro del Centro tiene un voto en la Asamblea General.
+3. La Asamblea General es el órgano supremo del Centro. A ella corresponde determinar, en cada una de las reuniones ordinarias, las líneas generales del programa y las bases presupuestarias del Centro y además examinar el informe bienal de las actividades realizadas, que le será presentado por el Director del Centro acompañado de los comentarios del Consejo Directivo.
+4. La Asamblea General elige dicho Consejo Directivo.
+5. La Asamblea General es convocada en sesión ordinaria por el presidente del Consejo Directivo. La Asamblea General elige en cada reunión ordinaria su presidente y dos vicepresidentes. Al abrirse cada reunión ordinaria de la Asamblea General y hasta que la Asamblea haya elegido el presidente de la reunión, ocupará la presidencia el representante del Estado al que pertenecía la persona elegida como presidente de la reunión anterior.
+6. La Asamblea General determina su régimen interno. Sus decisiones son adoptadas por mayoría de los miembros presentes y votantes.
+7. La Asamblea General se reúne en sesión ordinaria cada dos años y en sesión extraordinaria cuando sea convocada por el Consejo Directivo o a petición de la mayoría de los Estados miembros.
