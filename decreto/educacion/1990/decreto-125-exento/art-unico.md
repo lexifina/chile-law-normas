@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase decreto exento No. 100 de 07 de Marzo de 1990 en su artículo único en el siguiente sentido: dice: ciudad de Talca, calle Uno Oriente No. 1372 debe decir: ciudad de Talca, calle Uno Oriente No. 1342
