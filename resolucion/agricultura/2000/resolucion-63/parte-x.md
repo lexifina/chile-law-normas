@@ -1,0 +1,1 @@
+Déjese sin efecto la resolución Nº217, de fecha 27 de octubre de 1998, que aprueba el Reglamento de los Servicios Financieros de Indap, y la resolución Nº331, de 8 de octubre de 1999, que extiende el plazo de entrada en vigencia de dicho Reglamento, de 180 días a 360 días.
