@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña Marta Yolanda Vidal Díaz para todos los efectos legales y en especial para su jubilación el tiempo servido entre el 14 de Enero y el 3 de Marzo de 1953; desde el 8 de Febrero al 2 de Marzo de 1954 y entre el 8 de Marzo y el 6 de Abril de 1954.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
