@@ -1,1 +1,0 @@
-Artículo 13º.- Los miembros que integren las Juntas Calificadoras cuyos cargos no estén contemplados como directivos en el artículo 38 de la ley 15.840, serán considerados con el puntaje máximo de calificación para el efecto de la fijación de la asignación de estímulo a que se refiere el artículo siguiente del presente Reglamento.
