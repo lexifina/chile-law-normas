@@ -1,0 +1,1 @@
+Art. 2.o Los funcionarios que prestan actualmente sus servicios en la Universidad, continuarán en sus puestos hasta el término del período fijado en las disposiciones con arreglo a las cuales fueron designados.
