@@ -1,6 +1,7 @@
 Modifícase la ordenanza de la comuna de La Reina sobre derechos, concesiones, permisos y servicios, de la siguiente manera:
 T I T U L O IV
-Derechos Municipales sobre Tránsito, Transporte y Vehículos
+Derechos Municipales sobre Tránsito, Transporte
+y Vehículos
 Artículo Noveno
 5. Duplicado de Licencia de Conductor de cualquier clase
 Dice: 0,3 U.T.M.
@@ -64,7 +65,8 @@ Debe decir: Letreros, carteles o avisos luminosos y no
 luminosos adosados en locales comerciales,
 por m², anual, deducido el tipo del
 negocio (sobre 2 m²) 2 U.T.M.
-Modifícase el nombre del ítem Nº 2 y fíjase los valores que se indican:
+Modifícase el nombre del ítem Nº 2 y fíjase los valores
+que se indican:
 Dice: Letreros, carteles o avisos luminosos, por
 m² o fracción ocupado, anual. Este cobro es
 sólo para patentes 0,15 U.T.M.
@@ -72,7 +74,8 @@ Debe decir: Elementos publicitarios de una cara, en
 espacios privados vistos desde la vía
 pública. Valor m² por espacio para
 publicidad. Anual 4,8 U.T.M.
-Modifícase el nombre del ítem Nº 3 y fíjase los valores que se indican:
+Modifícase el nombre del ítem Nº 3 y fíjase los valores
+que se indican:
 Dice: En paneles, papeleros y otros elementos de
 servicio público anual 0,4 U.T.M.
 Debe decir: Elementos publicitarios de una cara, en
@@ -86,6 +89,15 @@ Anual 10,8 U.T.M.
 sin soporte, sin altavoz, por día 0,1 U.T.M.
 11. En refugios peatonales, valor m²
 propaganda, anual 0,4 U.T.M.
+- Monumentales de una cara, en espacios
+privados vistos desde la vía pública.
+Valor por m2 por espacio para
+publicidad. anual. 1,5 U.T.M.
+- Monumentales de una cara, en espacios
+públicos o municipales. Valor m2
+por espacio para publicidad. Anual. 1,7 U.T.M.
+- Monumentales de más de una cara, en
+espacios privados o públicos. Valor m2 por espacio para publicidad. Anual. 2,6 U.T.M.
 T I T U L O VIII
 Derechos por Concesiones o Permisos relativos a la Urbanización y Construcción
 Artículo Decimoquinto
