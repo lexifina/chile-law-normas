@@ -1,0 +1,2 @@
+Artículo único: Reemplázase el Artículo 2° del Decreto N° 72 de 24 de marzo de 1994, por el siguiente:
+"Artículo 2°.- Con el presente Decreto se anulan y reemplazan las normas NCh1061.Of75, Cloro líquido - Carga, recepción y descarga - Condiciones de seguridad en los carros estanques de ferrocarril y NCh1062.Of75, Cloro líquido - Transporte por ferrocarril - Condiciones de seguridad en carros estanques, declaradas Oficiales de la República, por Decreto N° 265, de fecha 14 de marzo de 1975, por el Ministerio de Obras Públicas.".
