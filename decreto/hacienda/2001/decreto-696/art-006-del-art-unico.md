@@ -1,7 +1,7 @@
 Artículo 6º.- Para aquellos apostadores que participen en el sorteo en conformidad a la modalidad denominada "Pre-Impresos", regirán las normas especiales que a continuación se indican:
 1.- Los cartones que contienen las apuestas llevarán "Pre-Impresos" las menciones o datos que Polla Chilena de Beneficencia S.A. estime necesarias y, a lo menos, las siguientes:
-a) Combinación de números, sin repeticiones, comprendidos entre el 1 y el 36.
-b) Valor del cartón.
+a) Combinación de números, sin repeticiones,
+comprendidos entre el 1 y el 36 ó 37 ó 38 ó 39 ó 40 ó 41 ó 42. b) Valor del cartón.
 c) Número del sorteo.
 d) Número de control que identifique la apuesta.
 e) Nombre de los sorteos "Loto", "La Revancha" y "Siempre Sale" que acredite la participación del apostador, si correspondiera.
