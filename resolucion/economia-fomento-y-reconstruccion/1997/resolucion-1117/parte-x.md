@@ -1,0 +1,2 @@
+Suspéndase transitoriamente, por el período de un año, a contar del 14 de agosto de 1997, la inscripción en el Registro Artesanal de las III y IV Regiones, en todas sus categorías, en las secciones pesquerías de las especies Anchoveta Engraulis ringens y Sardina española Sardinops sagax.
+Asimismo suspéndase por igual período, las inscripciones en el Registro Artesanal de las III y IV Regiones, de todas las especies que constituyan fauna acompañante de los recursos Anchoveta y Sardina española, con red de cerco.
