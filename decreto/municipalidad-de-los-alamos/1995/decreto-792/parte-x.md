@@ -1,0 +1,2 @@
+1.- Promúlguese el Acuerdo N° 18 del Concejo Municipal Comunal, de fecha 6 de junio de 1995, que aprueba el adelantar la entrada en vigencia del reavalúo a que se refiere el artículo 1° de la Ley N° 19.380, conforme lo establece el artículo 2° del mismo cuerpo legal, a contar del primer semestre de 1996, en la Comuna de Los Alamos.
+2.- Publíquese el presente Decreto Alcaldicio en el Diario Oficial de la República de Chile.
