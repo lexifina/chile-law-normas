@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y archívese en el Conservador de Bienes Raíces de Rancagua y en la Secretaría Ministerial de Vivienda y Urbanismo de la Sexta Región.- Juan Pablo Díaz Burgos, Alcalde.- Eladio Gálvez Rodríguez, Secretario Municipal (S).
