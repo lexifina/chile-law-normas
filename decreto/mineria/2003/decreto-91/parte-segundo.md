@@ -1,0 +1,1 @@
+Artículo segundo: Nómbrase al Sr. Máximo Astorga Schneider, RUT Nº 3.110.236-7, profesional contratado por la Empresa Nacional de Minería, para que asuma la función de Secretario Ejecutivo de la Sección Chilena de la Comisión Administradora del Tratado de Integración y Complementación Minera entre las Repúblicas de Chile y Argentina, a contar del 1º de octubre de 2003.
