@@ -1,0 +1,7 @@
+ESTABLECE REQUISITOS QUE DEBEN CUMPLIR LAS ETIQUETAS DE LOS ENVASES DE PLAGUICIDAS DE USO AGRICOLA
+Núm. 2.195 exenta.- Santiago, 31 de agosto de 2000.- Vistos: El decreto ley Nº 3.557 de 1980 sobre Protección Agrícola, la ley Nº 18.755 Orgánica del Servicio modificada por la ley Nº 19.283, la resolución Nº 3.670 de 1999 del Servicio que establece normas para la evaluación y autorización de plaguicidas, y el Estándar Regional de Protección Fitosanitaria Sección VI Productos Fitosanitarios 6.4 Etiquetado de Productos Fitosanitarios del Comité de Sanidad Vegetal del Cono Sur, Cosave, y,
+Considerando:
+1.- Que la resolución Nº 3.670 dispone que, al solicitar la autorización de uso de un plaguicida, debe presentarse el proyecto de la etiqueta con que se expenderá en el país el plaguicida cuya autorización se solicita,
+2.- Que el Estándar Regional de Protección Fitosanitaria citado en los Vistos define el contenido y la disposición de la información que, de acuerdo con Cosave, y con fines de armonización entre los países miembros, deben contener las etiquetas de los plaguicidas de uso agrícola formulados,
+3.- Que el Servicio sometió a Consulta Pública un proyecto de resolución sobre etiquetado de plaguicidas basado en el Estándar mencionado en la consideración anterior y recibió observaciones que, en su mayoría, fueron consideradas en la presente resolución, 4.- Que, en consecuencia, es necesario establecer nuevos requisitos para el etiquetado de los plaguicidas de uso agrícola,
+R e s u e l v o:
