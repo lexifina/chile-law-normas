@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y tómese razón, por la Contraloría General de la República, Región del Maule.- Jorge Navarrete Bustamante, Intendente Región del Maule (S) Ejecutivo Gobierno Regional.
