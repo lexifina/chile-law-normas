@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Quillahua Limitada, de la ciudad de Valparaíso, a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva reducida a escritura pública de fecha 2 de octubre de 1998, ante la Notario de Valparaíso, doña Sonia Ravanal Toro.
