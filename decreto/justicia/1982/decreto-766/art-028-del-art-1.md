@@ -1,0 +1,2 @@
+Artículo 28.- En caso de fallecimiento, ausencia, renuncia o imposibilidad de un director para el desempeño de su cargo, el directorio le nombrará un reemplazante que durará en sus funciones sólo el tiempo que falte para completar su período al director reemplazado.
+Se entiende por ausencia o imposibilidad de un director para el desempeño de su cargo, la inasistencia a sesiones por un período de más de 3 meses consecutivos.

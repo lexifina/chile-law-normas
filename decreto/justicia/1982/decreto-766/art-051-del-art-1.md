@@ -1,0 +1,2 @@
+Artículo 51.- La disolución voluntaria de la corporación sólo podrá ser acordada por los dos tercios de los socios asistentes a la Asamblea General Extraordinaria citada solamente para pronunciarse acerca de la proposición de disolución acordada por el directorio, sobre la base exclusiva de no disponer de medios para cumplir las finalidades de la institución.
+Será también causal de disolución si el número de socios de la institución disminuye de 25 miembros.

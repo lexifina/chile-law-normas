@@ -1,0 +1,1 @@
+Artículo 18.- Los acuerdos en las Asambleas Generales se tomarán por mayoría absoluta de los socios activos presentes, salvo en los casos en que la Ley o los estatutos hayan fijado una mayoría especial.

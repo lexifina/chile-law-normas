@@ -1,0 +1,4 @@
+Artículo 12.- Las Asambleas Generales serán ordinarias y extraordinarias.
+Las Asambleas Generales Ordinarias se celebrarán dos veces en el año. Una en el mes de _ _ _ _ _ _ y la otra en el mes de _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ En la primera el directorio dará cuenta de su administración, y se procederá a la elección del nuevo directorio, cuando corresponda.
+En la segunda el directorio presentará el presupuesto de entradas y de gastos, y propondrá el monto de las cuotas y de los beneficios sociales que corresponderá otorgar en el año siguiente.
+Si por cualquier causa no se celebrase una Asamblea General Ordinaria en el tiempo estipulado, la Asamblea a que se cite posteriormente y que tenga por objeto conocer de las mismas materias, tendrá en todo, el carácter de Asamblea General Ordinaria.
