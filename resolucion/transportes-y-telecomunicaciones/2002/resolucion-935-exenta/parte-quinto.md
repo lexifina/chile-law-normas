@@ -1,0 +1,1 @@
+Quinto.- Atendido lo dispuesto en el artículo 83º de la ley Nº 18.768, la Subsecretaría podrá cobrar el valor de costo de los documentos o copias de éstos, que proporcionen a los particulares, con motivo de la aplicación de la presente resolución, recursos que constituirán ingresos propios del Servicio.
