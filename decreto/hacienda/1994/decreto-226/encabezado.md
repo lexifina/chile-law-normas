@@ -1,0 +1,2 @@
+ACEPTA RENUNCIA Y NOMBRA TESORERO GENERAL Núm. 226.- Santiago, 11 de Marzo de 1994.- Vistos: lo dispuesto en los artículos 24° y 32° número 12 de la Constitución Política de la República, la letra b) del artículo 7° y el inciso segundo del artículo 14° de la Ley N° 18.834, que aprueba el Estatuto Administrativo; el artículo 4° del Decreto con Fuerza de Ley N° 5 de 1967; el Decreto Supremo de Hacienda N° 229 de 1990; y la renuncia adjunta,
+Decreto:
