@@ -1,0 +1,3 @@
+C E R T I F I C A D O
+Certifico: Que por resolución exenta Nº 036, de 28 de enero de 1999, se aprobó reforma de estatutos de la sociedad anónima ''Compañía de Seguros CGS Vida S.A.'', acordada en junta extraordinaria de accionistas de 16 de diciembre de 1998, cuya acta consta de la escritura pública de 17 de diciembre de 1998 otorgada ante el Notario de Santiago don Jaime Morandé Orrego. La reforma consiste en aumentar el capital de $2.196.940.706.- dividido en 2.060 acciones sin valor nominal a $4.393.881.412.- dividido en 4.120 acciones sin valor nominal, el que ha quedado íntegramente suscrito y pagado.
+Santiago, 28 de enero de 1999.- Rodrigo Costa Aranda, Secretario General.
