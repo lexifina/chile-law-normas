@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el DS No. 104, (V. y U.), de 1984, en el sentido de sustituir en su artículo 18 y en el inciso primero de su artículo 21 la locución "1º de Enero de 1987", por "30 de Junio de 1987".
