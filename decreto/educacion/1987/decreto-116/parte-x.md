@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período de dos años, como representante del Ejército de Chile ante el H. Consejo de Calificación Cinematográfica, el nombramiento del Brigadier de Ejército, señor Gustavo Abarzúa Rivadeneira.
