@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Evangélica Interdenominacional", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 02 de enero de 1986, 16 de abril y 02 de junio de 1987, otorgadas ante los Notarios Públicos de Viña del Mar, don Raúl Tavolari V squez, la primera y don Gilberto Harris Dazarola, las restantes.
