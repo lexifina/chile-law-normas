@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Padres y Amigos de los Autistas, Octava Región", que también podrá usar el nombre "Aspaut Octava Región" con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de diciembre de 2001 y 7 de agosto de 2003, otorgadas en la Notaría Pública de Concepción, de doña María Eugenia Rivera González.
