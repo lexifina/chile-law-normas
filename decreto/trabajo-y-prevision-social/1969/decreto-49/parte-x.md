@@ -1,0 +1,1 @@
+Declárase legalmente constituido, concédese personalidad jurídica y apruébanse los estatutos del Sindicato Profesional de Empleados Particulares de Manufacturas de Muebles de Acero Sociedad Anónima", con domicilio en la comuna de Santiago, departamento del mismo nombre, en los términos de que da constancia el texto que se acompaña.
