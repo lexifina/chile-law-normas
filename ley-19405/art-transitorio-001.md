@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto que represente la aplicación de esta ley para el año 1995 se financiará con cargo al ítem 16.03.01.22 del Capítulo Servicios de Salud de la Ley de Presupuestos vigente del sector público.".
