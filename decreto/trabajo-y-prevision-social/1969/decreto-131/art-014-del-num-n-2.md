@@ -1,0 +1,2 @@
+Artículo 14º.- El Consejo de la institución de previsión respectiva, podrá pedir, cuando lo estime conveniente, la fianza de la Corporación de Servicios Habitacionales para conceder estos préstamos.
+La Corporación indicada sólo podrá otorgar la fianza cumpliendo los requisitos exigidos por el Nº 9 del artículo 8º del decreto Nº 485, de 1966, del Ministerio de la Vivienda y Urbanismo, que aprobó su Reglamento Orgánico.
