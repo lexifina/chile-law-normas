@@ -1,0 +1,2 @@
+1. Concédase personalidad jurídica a la entidad denominada "Centro de Padres Complejo Educacional La Reina", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 100, de fecha 15 de mayo de 2001, y la escritura pública otorgada con fecha 22 de agosto de 2001, ambos ante el Notario Público de Santiago don Raúl Iván Perry Pefaur.
