@@ -1,0 +1,1 @@
+Artículo único.- Se declaran de utilidad pública los terrenos necesarios para la via, estaciones i demas dependencias de los ferrocarriles de Inca a Copiapó i Rayado a Los Vilos i del túnel de la Gurupa, en conformidad a los planos aprobados por el Presidente de la República.
