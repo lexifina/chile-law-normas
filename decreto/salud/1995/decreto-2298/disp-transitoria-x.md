@@ -1,0 +1,1 @@
+Artículo transitorio: Las personas que en la actualidad efectúen actividades descritas en el artículo 12, que puedan ser enmarcadas de acuerdo al presente reglamento y que no cuenten con la acreditación a que se refiere el artículo 13, deberán normalizar su situación dentro del plazo de 6 meses contados desde la fecha de publicación en el Diario Oficial de este reglamento.
