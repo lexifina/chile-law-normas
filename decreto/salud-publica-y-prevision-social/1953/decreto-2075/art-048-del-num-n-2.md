@@ -1,2 +1,0 @@
-Artículo 48. Para los efectos del presente Reglamento se entenderá por subproductos de las aguas minerales las substancias sólidas o gaseosas contenidas en ellas y que se obtienen por sedimentación espontánea o por otros medios.
-Se considerarán, también, como subproductos, los productos elaborados que resulten de la mezcla o combinación de estos subproductos o de las aguas minerales naturales con otras substancias medicinales o no, previa aceptación y autorización del Servicio Nacional de Salud.

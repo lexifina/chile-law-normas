@@ -1,1 +1,0 @@
-Artículo 10. En los estudios para la fijación del perímetro de protección de una fuente hidromineral, el Servicio Nacional de Salud podrá requerir la colaboración de los técnicos que estime conveniente.
