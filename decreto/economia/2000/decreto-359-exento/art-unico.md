@@ -1,0 +1,4 @@
+Artículo único.- Modifíquese el artículo 1º del decreto exento Nº 214 de 2000, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la cuota global anual de captura de Langostino colorado (Pleuroncodes monodon) establecida para el año 2000 en el área marítima comprendida entre la I y la IV Regiones, asciende a 2.370 toneladas.
+El remanente de la señalada cuota, ascendente a 1.620 toneladas, se fraccionará de la siguiente manera:
+1) 1.134 toneladas para ser extraídas por la flota industrial en la unidad de pesquería señalada en el artículo 1º del D.S. Nº 245 de 2000, citado en visto.
+2) 486 toneladas para ser extraídas por la flota artesanal en el área marítima comprendida entre la I y la IV Región, desde las líneas de base normales hasta el límite Oeste establecido para la unidad de pesquería de esta especie.
