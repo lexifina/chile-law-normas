@@ -1,0 +1,3 @@
+REACTUALIZA CANTIDADES EN DOLARES SEÑALADAS EN EL ART. 35 DE LA LEY 13.039 Y SUS MODIFICACIONES Núm. 560.- Santiago, 26 de Junio de 1984.- Vistos: El oficio Ord. N° 39.919 de fecha 5 de Junio de 1984, del Banco Central de Chile, mediante el cual comunica que la variación del Indice Oficial de Precios al Por Mayor de los Estados Unidos de América en el período de doce meses comprendido entre el 1° de Mayo de 1983, y el 30 de Abril de 1984, es de 3,49%, y
+Teniendo presente: Lo dispuesto en el inciso final del Art. 35° de la Ley 13.039, agregado por el artículo 1° N° 4 del decreto ley N° 2.976, y el decreto de Hacienda N° 404, de 1983.
+Decreto:
