@@ -1,0 +1,2 @@
+ART. XVI
+El telégrafo del Estado de Chile trasmitirá, por intermedio del telégrafo de la Nacion Arjentina, todos los telegramas que se le presenten en sus oficinas dirigidos a la República Arjentina, que no tengan indicacion de via puesta por los remitentes i el de la República Arjentina procederá de la misma manera. Esceptúanse los casos de interrupcion de líneas, en que se utilizarán las vías mas convenientes.
