@@ -1,0 +1,3 @@
+MODIFICA EL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL PERSONAL DE LA UNIVERSIDAD DE VALPARAISO
+Núm. 5.- Santiago, 8 de enero de 2002. Vistos: Lo dispuesto en las leyes Nº 11.764, artículo 134, 16.395, artículo 24, y 17.538, artículo único; el D.S. Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social; el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia, lo informado por la Superintendencia de Seguridad Social, lo dispuesto en el D.S. Nº 36, de 20 de junio de 2001, del Ministerio del Trabajo y Previsión Social; el oficio ordinario Nº 25.006, de 12 de julio de 2001, de la Superintendencia de Seguridad Social y la facultad que me confiere el artículo 32, Nº 8, de la Constitución Política de la República de Chile.
+D e c r e t o :
