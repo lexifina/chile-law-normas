@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Acuerdo para la Supresión de Visas en Pasaportes Diplomáticos y Oficiales, concertado entre los Gobiernos de Chile y de la República Federativa del Brasil, por Notas Reversales de fecha 11 de Marzo de 1975, intercambiadas en Brasilia.
