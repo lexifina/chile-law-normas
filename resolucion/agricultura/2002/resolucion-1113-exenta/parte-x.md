@@ -1,0 +1,2 @@
+Modifícase la resolución Nº 53 de 8 de enero de 1999, en el sentido de disponer que:
+Las harinas de carne o hueso de origen rumiante, que incorporen en su fórmula, los alimentos para mascotas que se importen al país, deberán haber sido reducidas a un tamaño máximo de 50 mms.; y luego ser sometidas a tratamiento térmico en una atmósfera saturada de vapor, cuya temperatura ascienda a lo menos a 133°C, durante 20 minutos como mínimo, con una presión absoluta de tres bares.
