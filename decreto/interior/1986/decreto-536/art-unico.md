@@ -1,0 +1,6 @@
+Artículo único.- Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° de los estatutos de las Juntas de Vecinos que indica:
+- "Cordillera", Unidad Vecinal No. 3, Comuna de Peñalolén, (ex Unidad Vecinal No. 23, Comuna de Ñuñoa) aprobado por Decreto Supremo de Interior 1.163 de 07.08.70, Diario Oficial 27.737, de 1970, Expediente 831/70, Región Metropolitana.
+- "Héroes de la Patria", Unidad Vecinal No. 24, Comuna de Estación Central, (ex-Unidad Vecinal 6-a, Comuna de Maipú) aprobado por Decreto Supremo de Interior 1.189 de 03 de Noviembre de 1980, Diario Oficial 30.840, de 1980, Expediente 3.070/80, Región Metropolitana.
+- "Villa Esmeralda", (cambió nombre por Decreto No. 427 de 14.04.82, Diario Oficial 31.304 de 1982), Unidad Vecinal No. 30, Comuna de Estación Central (ex-Unidad Vecinal No. 6, Comuna de Maipú) aprobado por Decreto Supremo de Interior 1.307 de 1° de Septiembre de 1970, Diario Oficial 27.760, de 1970, Expediente 1.301/70, Región Metropolitana.
+- "Villa Manuel Rodríguez", Unidad Vecinal No. 13, Comuna de Lo Prado (ex-Unidad Vecinal No. 2, Comuna de Pudahuel, ex-Las Barrancas) aprobado por Decreto Supremo de Interior 987 de 10.07.70 Diario Oficial 27.712, de 1970, Expediente 606170, Región Metropolitana.
+Inscríbase en los registros correspondientes.
