@@ -1,0 +1,1 @@
+Artículo único: Decláranse Monumentos Históricos el Nguillatuwe, el Menoko y el Cementerio, situados en el Complejo Ceremonial y Religioso Mapuche de Monopaine, que se ubica en el sector Maquehue, comuna de Padre Las Casas, provincia de Cautín, IX Región de la Araucanía, cuyos respectivos límites se señalan en el plano adjunto y que forma parte del presente decreto.
