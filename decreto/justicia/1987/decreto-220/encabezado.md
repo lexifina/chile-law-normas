@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CORPORACION DE EDUCACION Y CULTURA", DE SANTIAGO
+Santiago, 06 de Octubre de 1987.- Hoy se decretó lo que sigue:
+Núm. 220.- Vistos: Estos antecedentes, lo dispuesto en el Decreto Supremo No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979, y lo informado por el señor Intendente de la Región Metropolitana, Considerando: Que la entidad denominada
+"Corporación de Educación y Cultura", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus finalidades, destinadas a coadyuvar, promover, impulsar, fomentar, patrocinar, auspiciar, y en general, emprender cualquier tipo de acciones que por su naturaleza u objetivos propendan al desarrollo de la educación en el país, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
