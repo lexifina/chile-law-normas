@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Estudios Culturales Roma", que también podrá usar el nombre "Fundación Roma", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que da testimonio la escritura pública de fecha 06 de febrero de 1990, otorgada ante el Notario Público de Santiago, don Fernando Alzate Claro, suplente de doña Antonieta Mendoza Escalas.
