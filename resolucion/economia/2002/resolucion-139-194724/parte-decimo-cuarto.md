@@ -1,0 +1,2 @@
+Décimo cuarto Cada vez que el Usuario requiera de nuevos formularios, la persona autorizada por el Usuario para dicho trámite se deberá presentar en la oficina del Servicio de su jurisdicción, acompañando una solicitud de nuevos documentos, debidamente completada, que encontrará al final del talonario de formulario en uso.
+Una vez utilizado al menos un 60% de los formularios, los Usuarios podrán solicitar nuevos talonarios. Será responsabilidad del Usuario no quedar desabastecido de los formularios para certificar.

@@ -1,0 +1,1 @@
+Décimo octavo Los costos por los servicios de certificación serán de cargo de los Usuarios y las tarifas de certificación y la periodicidad en los pagos serán establecidos por resolución del Servicio, en conformidad al resultado de la licitación a que se refiere la resolución N° 359, de 2001.
