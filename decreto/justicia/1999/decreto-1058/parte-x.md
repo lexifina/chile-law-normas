@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro Down de Viña del Mar'', con domicilio en la provincia de Valparaíso Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 28 de diciembre de 1998, otorgada ante el Notario Público de Valparaíso, don Luis Enrique Fischer Yávar.
