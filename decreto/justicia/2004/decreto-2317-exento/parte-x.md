@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro Regional de Derechos Humanos y Justicia de Género", pudiendo también ser denominada para todos los efectos "Corporación Humanas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de febrero y 4 de junio de 2004, ambas otorgadas en la Notaría Pública de Santiago, de don Pedro Sadá Azar.
