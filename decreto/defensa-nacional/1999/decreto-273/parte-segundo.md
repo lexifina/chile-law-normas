@@ -1,1 +1,0 @@
-Segundo.- La Dirección General del Territorio Marítimo y de Marina Mercante, en adelante la Dirección, es el órgano competente para determinar el deslinde superior de la playa, esto es, la línea de la playa en todo el litoral de la República, conforme al procedimiento que se señala en los artículos siguientes.
