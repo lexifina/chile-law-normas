@@ -1,0 +1,1 @@
+Artículo transitorio.- Dentro del plazo de sesenta días contado desde la publicación de esta ley, el Vicepresidente Ejecutivo de la Caja de Previsión de la Defensa Nacional procederá a nombrar y encasillar discrecionalmente al personal en la planta señalada en el artículo 5° de esta ley.
