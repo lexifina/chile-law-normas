@@ -1,0 +1,1 @@
+Modifícase el Nº 2 de la resolución exenta Nº 24, del 28 de enero del año 2000, en el sentido de reemplazar la expresión ''el 3 de abril del año 2000 como fecha de la'', por ''a más tardar el 15 de mayo de 2000 para la''.
