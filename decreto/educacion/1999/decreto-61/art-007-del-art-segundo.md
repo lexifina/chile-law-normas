@@ -1,0 +1,1 @@
+Artículo 7º.- El gasto que demanda al Ministerio de Educación para el año 1999 el programa de Becas Especiales para alumnos de Enseñanza Media, se imputará de la siguiente forma: 09.01.03.25.31.207 Ley Nº19.596, de Presupuestos del Sector Público para el año 1999.
