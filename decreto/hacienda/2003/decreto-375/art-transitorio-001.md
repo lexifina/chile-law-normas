@@ -1,0 +1,2 @@
+Artículo 1º transitorio. Las instituciones señaladas en el artículo 1º de este reglamento deberán establecer los registros correspondientes en el curso del año 2003, en base a las transferencias o donaciones con franquicias tributarias y que se efectúen en dicho año.
+Respecto de las entidades a que se refiere la ley que se reglamenta, sólo se les podrá entregar recursos públicos o conceder franquicias tributarias una vez que se encuentren inscritas en el Registro correspondiente y, en todo caso, únicamente a partir del 1 de enero de 2004.
