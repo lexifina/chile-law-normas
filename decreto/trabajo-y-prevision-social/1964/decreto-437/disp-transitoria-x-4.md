@@ -1,0 +1,1 @@
+Artículo transitorio. - Los plazos que establece este Reglamento para los efectos de la designación de Consejeros regirán para la Caja de Retiro y Previsión Social de los Ferrocarriles del Estado y para la Caja de Previsión Social de los Obreros Municipales de la República, por esta sola vez, a contar desde la fecha de publicación del presente decreto.
