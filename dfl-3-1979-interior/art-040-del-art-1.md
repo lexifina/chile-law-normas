@@ -1,0 +1,1 @@
+Artículo 40°.- Una vez legalizadas las declaraciones éstas no podrán ser modificadas por autoridad alguna sin perjuicio de lo que se resuelva en los reclamos interpuestos y las facultades que le correspondan a la Contraloría General de la República.

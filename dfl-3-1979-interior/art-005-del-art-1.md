@@ -1,0 +1,1 @@
+Artículo 5°.- Por la sola presentación de los documentos referidos en el artículo precedente a la Aduana respectiva se entenderá que el vehículo ha sido recibido por el Servicio de Aduanas y las mercancías presentadas a él.
