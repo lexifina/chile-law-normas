@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha y hasta el 22 de junio del año 2002 a don Alfredo Etcheverry Orthusteguy (cédula nacional de identidad Nº 2.926.560-7), como representante del Gobierno ante el Consejo de la Editorial Jurídica de Chile o Editorial "Andrés Bello".
