@@ -1,0 +1,2 @@
+Y teniendo presente que el Congreso Nacional ha desechado las observaciones formuladas por el Presidente de la República e insistido eh la aprobación del proyecto de ley que precede, de acuerdo con el artículo 54.o de la Constitución Política del Estado, publíquese y llévese a efecto como ley de la República.
+Santiago, a ocho de Octubre de mil novecientos cincuenta y ocho.- CARLOS IBAÑEZ DEL CAMPO.- Eduardo Urzúa Merino.
