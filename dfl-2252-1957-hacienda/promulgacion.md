@@ -1,2 +1,1 @@
-Tómese razón, regístrese, comuníquese y publíquese.-
-C. IBAÑEZ C.- Eduardo Urzúa Merino.
+Tómese razón, regístrese, comuníquese y publíquese.- CARLOS IBAñEZ DEL CAMPO.- Eduardo Urzúa Merino.
