@@ -1,5 +1,4 @@
 ESTABLECE MEDIDAS SANITARIAS PARA EL CONTROL DE MOSCA MEDITERRANEA (CERATITIS CAPITATA W. ) EN LUGARES QUE INDICA
-(Resolución)
 Santiago 17 de Enero de 1990.- Hoy se resolvió lo que sigue:
 Núm. 59 exenta.- Visto: Lo dispuesto en el Decreto Ley No.
 3.557 de 1980, sobre Protección Agrícola, la resolución No.
