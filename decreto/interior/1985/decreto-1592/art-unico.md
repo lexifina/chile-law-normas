@@ -1,0 +1,1 @@
+Articulo único.- La calle denominada "Los Aromos", ubicada en el Balneario Laguna de Zapallar, ubicado en la Comuna de Zapallar, Provincia de Petorca, V Región de Valparaíso, pasará a denominarse "Carlos León Briceño".
