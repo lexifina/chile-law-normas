@@ -64,8 +64,7 @@ Información que deberá entregar el propietario.
 Nombre.
 Domicilio.
 RUT.
-Profesión acreditada de acuerdo a la reglamentación vigente o, en su defecto adjuntar documento otorgado por SENDOS acreditando aprobación de examen de conocimientos para proyectistas y Contratistas no profesionales de
-IDAA.
+Profesión acreditada de acuerdo a la reglamentación vigente o, en su defecto adjuntar documento otorgado por SENDOS acreditando aprobación de examen de conocimientos para proyectistas y Contratistas no profesionales de IDAA.
 - Fecha de iniciación de obras.
 - Fecha estimada de término.
 Información que deberán entregar las Empresas.
@@ -88,27 +87,21 @@ Información que deberá entregar la Empresa al interesado.
 2.5. CERTIFICADO DE DOTACION DE SERVICIOS.
 Este certificado indicará la individualización de la propiedad y el nombre del propietario. Certificará solamente que cuenta con conexión de agua potable o empalme a red pública de alcantarillado. En el caso de Servicios Particulares se certificará solamente la existencia de éste.
 3. EXAMEN DE CONOCIMIENTO DE PROYECTISTAS Y CONTRATISTAS NO PROFESIONALES DE INSTALACIONES DOMICILIARIAS DE AGUA POTABLE Y ALCANTARILLADO ( IDAA ).
-3.1 Los especialistas no profesionales mencionados en el art. 4º del RIDAA deberán rendir un examen de conocimientos ante SENDOS, que los facultará para ejecutar proyectos y construcciones de IDAA en todo el territorio nacional.
-3.2. Los especialistas antes mencionados quedarán facultados para proyectar y construir IDAA en inmuebles de hasta dos pisos con 30 U.E.H. o menos y diámetro máximo de arranque y medidor de A.P de 19 mm. que no incluyan obras complementarias tales como estanques, sistemas de elevación u otros.
-3.3. El examen tendrá una fecha fija, cada seis meses, de acuerdo a calendario que se publicitará adecuadamente. Este podrá rendirse en cada capital de provincia.
-3.4. El interesado presentará una solicitud para rendir examen ante SENDOS. Adjuntará sus documentos que contendrán como mínimo.
-a) Nombre.
-b) RUT.
-c) Domicilio.
-3.5. El examen abarcará materias técnicas y administrativas propias de los proyectos y construcción de IDAA, de manera que los postulantes puedan acreditar idoneidad en éstas materias.
-3.6. La elaboración del examen en cada Región estará a cargo de una comisión formada por tres profesionales designados por SENDOS para el efecto, los cuales se regirán por la elaboración, ejecución y corrección por instructivos de la Dirección Nacional del SENDOS.
-3.7. La autorización al especialista se hará efectiva una vez aprobado el examen de conocimientos y se certificará mediante documento extendido por SENDOS, el cual estará redactado en términos de lo dispuesto en los Arts. 3.1. y 3.2.
-3.8. El especialista que acreditando experiencia satisfactoria de más de tres años quiera proyectar o construir cualquier tipo de instalaciones domiciliarias, podrá rendir un examen especial que lo habilitará para tal efecto.
-3.9. El proceso calificatorio del examen especial mencionado en los Arts. 3.5, 3.6, 3.7 y el examen deberá incluir entre otras las materias que se indican a continuación:
-- Diseño, cálculo y construcción de sistemas de elevación de A.P. y aguas servidas.
-- Sistema de distribución de A.P. y evacuación de aguas servidas.
-- Cálculo de instalaciones domiciliarias de A.P. fría y caliente, Alcantarillado y aguas lluvias.
-- Diseño y cálculo de Obras de Almacenamiento.
-- Construcción de instalaciones sanitarias.
-- Materiales y procedimientos constructivos.
-3.10. Una vez aprobado el examen a que se hace referencia en el Art. 8, SENDOS extenderá al especialista, un certificado que lo facultará para ejecutar proyectos y construcción de IDDA en inmuebles de más de dos pisos que incluyan o no obras complementarias, en todo el territorio nacional.
-3.11. El especialista que durante el desempeño de sus actividades cometa infracciones graves a las disposiciones del RIDAA, recibirá como sanción la revocación de su autorización por un plazo de tres años, transcurrido el cual podrá optar al proceso de examen en las condiciones de quien indica la actividad.
-3.12. De acuerdo a lo dispuesto en el inicio del Art. 4º del RIDAA, mediante resoluciones del Director Nacional de SENDOS podrán fijarse otros requisitos y disposiciones sobre la materia que trata este número, e incluso modificarse las condiciones precedentes establecidas.
+3.1. Los especialistas no profesionales deberán rendir un examen de conocimientos y capacidad que los facultará para ejecutar Proyectos y Construcciones de Instalaciones de Agua Potable y Alcantarillado (IDAA) en todo el territorio nacional Podrán rendir examen General de Proyectos y de Construcción todos los especialistas que lo deseen sin acreditar experiencia. Podrán rendir examen Especial de Construcción todos los especialistas que estén en posición a lo menos durante tres años del carné correspondiente en la categoría general, y que puedan en la categoría general, y que puedan acreditar una experiencia de más de tres años en la ejecución de construcciones de esta categoría.
+3.2 El examen general facultará a quien lo apruebe para ejecutar construcción y/o proyectos de IDAA en todo el territorio nacional para:
+Viviendas unifamiliares de hasta dos pisos con 75 UEH o menos y diámetros máximo de arranque y medidor de agua potable de 25 mm., que no incluyen obras complementarias como estanques, sistemas de elevación, u otros.
+El examen Especial de Construcción facultará a quien lo apruebe para ejecutar construcción de IDAA en todo el territorio nacional para todo tipo de viviendas y sus instalaciones complementarias.
+3.3 Los exámenes serán tomados a través de todo el país por la siguientes empresas:
+I Región ESSATS.A., II Región ESSANS.A., III Región EMSSATS.A., IV Región ESSCOS.A., V Región ESVALS.A., VI Región ESSELS.A., VII Región ESSAMS.A., VIII Región ESSBIOS.A., IX Región ESSARS.A., X Región ESSALS.A., XI Región EMSSA S.A., XII Región ESMAGS.A., Región Metropolitana EMOSS.A.
+3.4. La SISS mediante resoluciones exentas fijará los procedimientos administrativos y contenidos para la toma de estos exámenes por parte de las empresas señaladas en punto 3.3. anterior.
+3.5. Los exámenes de conocimientos de instalaciones domiciliarias de agua potable y alcantarillado a contratistas y proyectistas no profesionales, serán tomados en cada una de las regiones del país en fechas variables conforme a la demanda, con un tope de seis meses como máximo para cada examen.
+3.6. Los precedimientos administrativos y la toma de exámenes a los especialistas, podrán ser supervisados por funcionarios de la Superintendencia designados para tal efecto.
+3.7 La autorización de cada especialista se hará efectiva una vez aprobado el examen de conocimiento específico y se certificará mediante un carné extendido por la SISS, que será de duración definida.
+3.8 La SISS mediante resoluciones exentas establecerá los procedimientos administrativos que permitan tanto la emsión del carné respectivo como su renovación.
+3.9 Los carnés que acrediten la calidad de proyectista o contratista, serán confeccionados por la Superintendencia y distribuidos a los prestadores posteriormente a ser numerados e incluidos en el Listado Nacional de Proyectistas y Contratistas Autorizados.
+3.10 El carné deberá ser revalidado periódicamente conforme a las instrucciones que entregue la SISS, a fin de mantener actualizado el Listado Nacional de Proyectistas y Constratistas Autorizados. El período lo fijará la SISS, pasado el cual y mientras no se produzca la revalidación antes mencionada el especialista no podrá desempeñarse en el área.
+3.11 El especialista que durante el desempeño de sus actividades cometa infracciones graves a las disposiciones del RIDAA, recibirá como sanción la revocación de su autorización por un plazo de tres años, transcurrido el cual podrá optar al proceso de examen en las condiciones de quien indica la actividad.
+3.12 De acuerdo a lo dispuesto en el inicio del Art. 4º del RIDAA, mediante resoluciones del Director Nacional de SENDOS podrán fijarse otros requisitos y disposiciones sobre la materia que trata este número, e incluso modificarse las condiciones precedentes establecidas.
 4. REGISTRO PUBLICO DE CONTRATISTAS AUTORIZADOS PARA EJECUTAR CONEXIONES Y EMPALMES A LAS REDES EN USO.
 4.1 Los contratistas para ejecutar conexiones y empalmes a las redes de uso, de conformidad a lo dispuesto en el Art. 4º del RIDAA, deberán estar inscritos en un Registro Público Especial, que llevará cada Empresa, para actuar en el territorio operacional de esa entidad.
 4.2 Al solicitar su inscripción en el Registro Público, el contratista adjuntará los siguientes antecedentes personales y profesionales :
@@ -181,7 +174,8 @@ Se colocará el sello Neh. a cada unidad certificada acompañada del número de 
 PRESENTACION Y CONTENIDOS DE PROYECTOS DE INSTALACIONES DOMICILIARIAS
 3.1. PRESENTACION DE PROYECTOS.
 3.1.1. Memoria y Especificaciones Técnicas.
-Deberán presentarse los documentos mecanografiados en papel formato A4 de acuerdo a las Normas Chilenas NCH 13 y NCH 494 y los gráficos y las tablas correspondientes, en forma clara, concisa y completa.
+Deberán presentarse los documentos
+mecanografiados en papel formato A4 de acuerdo a las Normas Chilenas NCH 13 y NCH 494 y los gráficos y las tablas correspondientes, en forma clara, concisa y completa.
 Se debe usar un espacio, separándose los acápites con uno adicional. El margen izquierdo será como un mínimo de 30 mm. y el derecho como mínimo de 10 mm.
 3.1.2. Planos .
 Deberán seguirse las siguientes pautas:
@@ -191,11 +185,12 @@ La carátula deberá ir ubicada en la esquina inferior derecha tanto en los proy
 Las escalas se seleccionaran entre las siguientes:
 a) Planos de la propiedad, plantas de pisos:
 1 : 100; 1: 200; 1: 500.
-b) Planos de detalles y cortes:
-1: 1; 1: 5; 1: 10; 1: 20 o 1: 50.
-En general se usará la escala 1: 100: Cuando ésta no sea adecuada, se recurrirá a la más conveniente de las indicadas de modo de obtener una buena presentación y máxima calidad en la interpretación de los planos.
+b) Planos de detalles y cortes: 1: 1; 1: 5; 1: 10; 1: 20 o 1: 50.
+En general se usará la escala 1:
+100: Cuando ésta no sea adecuada, se recurrirá a la más conveniente de las indicadas de modo de obtener una buena presentación y máxima calidad en la interpretación de los planos.
 3.2. CONTENIDOS DE PROYECTOS.
-3.3. Los proyectos deberán contener memoria, Planos, y Especificaciones Técnicas, sin embargo en aquellos que correspondan a viviendas hasta de dos pisos, con 30 U.E.H. o menos y diámetro máximo de arranque y medidor de A.P. de 19 mm. y que no incluyan obras complementarias, tales como tanques, sistemas se elevación u otros, bastará con el plano, el cuál deberá contener las especificaciones técnicas mínimas.
+3.3.
+Los proyectos deberán contener memoria, Planos, y Especificaciones Técnicas, sin embargo en aquellos que correspondan a viviendas hasta de dos pisos, con 30 U.E.H. o menos y diámetro máximo de arranque y medidor de A.P. de 19 mm. y que no incluyan obras complementarias, tales como tanques, sistemas se elevación u otros, bastará con el plano, el cuál deberá contener las especificaciones técnicas mínimas.
 Los proyectos no contemplados en esta excepción se califican en este manual como proyectos de envergadura.
 3.2.1. Memoria.
 Es la exposición de los antecedentes, recursos, requerimientos, métodos de estudio y cálculo y las soluciones propuestas. Deberá contener una indicación si es proyecto de Agua Potable o Alcantarillado y las bases técnicas que corresponden para el diseño de los proyectos de conformidad a lo establecido en este manual.
@@ -237,8 +232,7 @@ Asimismo, el diseño y los materiales consultados deben asegurar el buen funcion
 4.1. CALCULOS BASICOS.
 El diámetro mínimo aceptable de cañería será de 13 mm. cuando sólo alimente un artefacto, y de 20 mm. cuando surta a dos o más artefactos de uso simultáneo, salvo justificación técnica en contrario.
 En proyectos de envergadura todos los diámetros deberán obtenerse mediante cálculo.
-La determinación de las pérdidas de carga de cañerías, piezas especiales y medidor, será efectuada por el proyectista de acuerdo a las fórmulas, tablas y ábacos correspondientes a cada material, no aceptándose una presión menor a 4 m. sobre el punto de salida del artefacto situado más desfavorablemente, ni una velocidad superior a 2,5 (m/seg.) en las cañerías.
-En el anexo Nº 2 figura el cuadro de gastos instalados artefactos, en agua fría y caliente, que debe utilizarse
+La determinación de las pérdidas de carga de cañerías, piezas especiales y medidor, será efectuada por el proyectista de acuerdo a las fórmulas, tablas y ábacos correspondientes a cada material, no aceptándose una presión menor a 4 m. sobre el punto de salida del artefacto situado más desfavorablemente, ni una velocidad superior a 2,5 (m/seg.) en las cañerías. En el anexo Nº 2 figura el cuadro de gastos instalados artefactos, en agua fría y caliente, que debe utilizarse
 para el cálculo de los diámetros de las cañerías.
 El gasto máximo probable se calculará a partir del gasto máximo instalado en base al Anexo Nº3 o mediante las fórmulas utilizadas corrientemente en Ingeniería Sanitaria.
 El cálculo de los diámetros, pérdidas de carga y presiones en cada punto, deberá resumirse en forma de cuadro ordenado según tramos de cañerías.
@@ -267,6 +261,9 @@ Las instalaciones sin estanque será necesario calcular además, el gasto máxim
 En caso de discordancia con el diámetro fijado por el consumo máximo diario, se adoptará el mayor.
 Los medidores deben ser colocados horizontalmente, salvo aquellos expresamente fabricados para ser colocados en otras posiciones, y los diámetros de las cañerías ubicados antes y después del medidor, deberán ser iguales a lo menos en una extensión de 20 diámetros.
 Los medidores se colocarán preferentemente a la entrada del inmueble y en todo caso, en un lugar fácil acceso y sin obstáculos para su lectura.
+En edificios y conjuntos habitacionales que tengan una conexión única a la matríz pública de agua potable, el proyecto de la instalación interior de agua potable del edificio o conjunto, deberá incluir la instalación de un medidor remarcador en los espacios comunes para cada departamento o vivienda, y un medidor remarcador para registrar los consumos comunes.
+La colocación, reparación o renovación de estos medidores, será de cargo del interesado.
+La instalación de estos medidores remarcadores no exime de la obligación de instalar un medidor en el arranque domiciliario del edificio o conjunto habitacional.
 Deberán ir instalados con protección adecuada, contra daños producidos por golpes y factores climáticos propios de la zona.
 Las pasadas de las cañerías de agua potable a los pisos superiores de los edificios, no podrán proyectarse por el interior de los departamentos, debiendo ubicarse en sitios comunes acondicionados para tal efecto.
 4.3. RED DE INCENDIO.
@@ -277,8 +274,7 @@ Tendrá llave de salida de 25 mm. a las que deberá poderse conectar una manguer
 Los arranques se distribuirán de manera que ningún punto del piso quede a una distancia mayor de 25 m. de ellos.
 Se deberá considerar la colocación de un nicho con puerta de vidrio en los espacios comunes en los cuales se encuentren el arranque y la manguera, salvo otra disposición autorizada por las Empresas en casos específicos.
 4.3.2. Red Seca.
-La cañería matriz de esta red tendrá un diámetro mínimo de 100 mm. No obstante, su capacidad deberá verificarse para un caudal total de 24 1 / seg., con una presión de 5 Kg / cm2. en la terraza del edificio y considerará una presión de entrada de acuerdo con las características del equipo de Bomberos existentes en la localidad. La red tendrá bocas de salidas piso por medio y estas deberán ubicarse, preferentemente, en las cajas de escaleras y en todo caso, en lugares de fácil acceso.
-Deberá cuidarse que ningún punto de cada piso quede a más de 40 m. de una boca de salida.
+La cañería matriz de esta red tendrá un diámetro mínimo de 100 mm. No obstante, su capacidad deberá verificarse para un caudal total de 24 1 / seg., con una presión de 5 Kg / cm2. en la terraza del edificio y considerará una presión de entrada de acuerdo con las características del equipo de Bomberos existentes en la localidad. La red tendrá bocas de salidas piso por medio y estas deberán ubicarse, preferentemente, en las cajas de escaleras y en todo caso, en lugares de fácil acceso. Deberá cuidarse que ningún punto de cada piso quede a más de 40 m. de una boca de salida.
 De existir varios subterráneos, también se considerará una red con salida nivel por medio.
 La cañería deberá tener en un lugar adecuado de la planta baja del edificio, una boca de entrada provista con tapa de protección. Todas las bocas deberán ser de tipo a las que se pueda conectar las mangueras usadas por el cuerpo de bomberos de la localidad correspondiente.
 La cañería principal de la red deberá ir ubicada en un ducto que permita su inspección, el cual no podrá contener además conductores eléctricos. Asimismo deberá poder vaciarse totalmente.
@@ -305,8 +301,10 @@ Los estanques de 30 m3. o más, deberán estar divididos en dos compartimientos 
 Se dispondrán las cañerías y accesorios en forma tal que puedan atenderse los consumos con cualquiera de las dos partes, en operación independiente.
 Deberá consultarse una ventilación de diámetro adecuado que termine en "U" invertida.
 Todos los estanques deberán tener una escotilla de acceso, con tapa estanca para evitar la entrada de agua exterior.
+Los edificios de viviendas sociales no requerirán estanques cuando así lo permitan las condiciones técnicas de la red, lo cual deberá señalarse en el respectivo certificado de factibilidad .
 4.5 " SISTEMAS DE ELEVACION DE AGUAS ".
 En edificios de más de dos pisos en los que por las condiciones favorables de la red pública no son necesario instalar un sistema de elevación de agua, de toda maneras se deberá confeccionar a lo menos el anteproyecto respectivo, el cual será ejecutado cuando las condiciones de abastecimiento así lo requieran. Esta condición será indicada por la Empresa en el respectivo certificado de factibilidad.
+Los edificios que correspondan a viviendas sociales no estarán obligados a confeccionar el referido anteproyecto ni a ejecutarlo cuando según el certificado de factibilidad, las condiciones técnicas de la red así lo permitan.
 Los equipos elevadores de agua, que sea necesario instalar, deberán cumplir con los requisitos que se indican a continuación:
 Los equipos de bombeo no podrán surtirse directamente de la cañería matriz de agua potable sino por intermedio de un depósito especial o estanque de acumulación, de manera que asegure completa independencia de la red pública.
 Los equipos de bombeo deberán ubicarse en ambientes que satisfagan, entre otros, los siguientes requisitos:
@@ -371,8 +369,7 @@ En instalaciones de edificios en altura, se colocarán registros en todos aquell
 Los ramales que sirvan cualquiera boca de admisión ubicada a una cota menor que la solera, en el punto de la unión domiciliaria, desaguarán independientemente del resto de las bocas de admisión del edificio. Estas aguas servidas se evacuarán gravitacionalmente, a puntos más bajos de la red pública cuando esta sea factible.
 En caso contrario, se descargarán gravitacionalmente a un estanque de acumulación. el que se evacuará por
 medio de plantas elevadoras o eyectoras, cuya impulsión descargará a una cámara de inspección o cañería principal, siempre que ésta última al menos en el punto de conexión de la descarga, sea de fundición de hierro, cobre o pvc. El punto de descarga de esta impulsión tendrá una cota tal, que permita el escurrimiento gravitacional al colector público.
-El período de retención máximo aceptable para el estanque de acumulación será de 12 horas y los equipos elevadores deberán tener una capacidad mínima para evacuar el estanque en 1 hora. Cuando la instalación de bombeo deba evacuar más de 30 U E H el diseño deberá contemplar un mínimo de dos bombas, provistas de dispositivos de control para funcionar alternadamente.
-Las plantas elevadoras deberán instalarse en recintos debidamente ventilados. Los depósitos de acumulación de las aguas servidas deberán tener ventilación directa a la techumbre o conectarce a la red de ventilación .
+El período de retención máximo aceptable para el estanque de acumulación será de 12 horas y los equipos elevadores deberán tener una capacidad mínima para evacuar el estanque en 1 hora. Cuando la instalación de bombeo deba evacuar más de 30 U E H el diseño deberá contemplar un mínimo de dos bombas, provistas de dispositivos de control para funcionar alternadamente. Las plantas elevadoras deberán instalarse en recintos debidamente ventilados. Los depósitos de acumulación de las aguas servidas deberán tener ventilación directa a la techumbre o conectarce a la red de ventilación .
 Las características, tipo y detalle de los grupos elevadores y sus obras complementarias deberán quedar establecidos en el proyecto.
 Igualmente, deberá constar con claridad la disposición total de la instalación, acompañándose los planos de detalles que sean necesarios.
 5.3. VENTILACION DE LAS INSTALACIONES.
@@ -396,8 +393,7 @@ se puede unir una o más ventilaciones por medio de piezas adecuadas, aumentánd
 5.4. DISPOSICION DE AGUAS LLUVIAS.
 Las aguas lluvias serán conducidas a la red pública construida para tal efecto, ya sea colector separado de aguas lluvias en cuyo caso no podrán disponerse a él las aguas servidas domiciliarias, o colector unitario. en el caso que el alcantarillado no haya sido proyectado para conducir las aguas lluvias, éstas serán llevadas a la cuneta a pozos absorbentes, o podrán ser recibidas en los patios que tengan la suficiente vegetación o permeabilidad o a otros puntos convenientes.
 Para justificar esta permeabilidad es necesario hacer un ensayo sobre la penetración de agua en el terreno. En todo caso, se aceptará desagüe de aguas lluvias a una fosa séptica.
-En general, en toda casa habitación deberá instalarse a lo menos un botaguas y pileta de aguas lluvias, desaguando en las condiciones antes indicadas.
-Las bocas de admisión que se hallaren a un nivel inferior al de las calzadas, como las destinadas a la introducción de aguas lluvias en patios bajos, tendrán obturadores de aguas altas que impidan el escurrimiento de las aguas introducidas por otras bocas de admisión, que por sí misma no necesitan obturadores y serán fácilmente accesibles para su revisión y limpieza.
+En general, en toda casa habitación deberá instalarse a lo menos un botaguas y pileta de aguas lluvias, desaguando en las condiciones antes indicadas. Las bocas de admisión que se hallaren a un nivel inferior al de las calzadas, como las destinadas a la introducción de aguas lluvias en patios bajos, tendrán obturadores de aguas altas que impidan el escurrimiento de las aguas introducidas por otras bocas de admisión, que por sí misma no necesitan obturadores y serán fácilmente accesibles para su revisión y limpieza.
 Con la debida justificación, podrá conducirse a pozos absorbentes las aguas lluvias cuyas bocas de admisión se hallaren a un nivel inferior al de las calzadas.
 El cálculo de los caudales de aguas lluvias y de las cañerías que las colectan, se realizará conforme al anexo Nº 8, salvo justificación técnica en contrario
 6. CONSTRUCCIÓN DE LAS INSTALACIONES DOMICILIARIAS DE AGUA POTABLE Y ALCANTARILLADO.
@@ -429,8 +425,7 @@ Las zanjas para colocar las tuberías se ejecutarán de acuerdo con los trazados
 Al efectuar la excavación de zanjas , se observarán las disposiciones correspondientes, en lo referente a ancho en el fondo, taludes y entibados que fuesen necesarios de acuerdo a la clase de terreno y profundidad, de manera que no se perjudique a propiedades vecinas y se resguarda la seguridad del personal que elabora en la faena.
 Las excavaciones se harán a tajo abierto hasta una profundidad de 1,5m. para profundidades mayores, podrá autorizarse la ejecución de túneles a los que deberá darse la sección suficiente para permitir el trabajo en condiciones de seguridad adecuadas para el personal.
 En caso de haberse excedido la excavación del sello indicado en el plano, las tuberías de hormigón simple deberán colocarse sobre un relleno de hormigón tipo B, según la clasificación establecida en Nch 170.
-Las tuberías se colocarán comenzando por la zona de menor cota en la zanja, y en sentido ascendente.
-S e cuidará que queden firmemente asentadas, bien alineados y que las juntas sean impermeables, lisas y continuas para no causar obstrucciones u otras irregularidades. las tuberías de hormigón simple se reforzarán con un dado de hormigón tipo a según clasificación de Nch 170 de 0. 10m. De espesor libre de recubrimiento del tubo, en los casos que se indican :
+Las tuberías se colocarán comenzando por la zona de menor cota en la zanja, y en sentido ascendente. S e cuidará que queden firmemente asentadas, bien alineados y que las juntas sean impermeables, lisas y continuas para no causar obstrucciones u otras irregularidades. las tuberías de hormigón simple se reforzarán con un dado de hormigón tipo a según clasificación de Nch 170 de 0. 10m. De espesor libre de recubrimiento del tubo, en los casos que se indican :
 1- En cruces de paredes.
 2- Cuando pasen bajo secciones edificadas.
 3- Cuando la clave se encuentre a 1 m.O menos bajo el nivel del terreno.
@@ -497,8 +492,7 @@ En estas pruebas se incluirán los ramales auxiliares que se consulten en el pla
 Prueba de humo
 Efectuada la prueba anterior, todas las cañerías de descarga, incluso los ramales que recibe, se someterán a una prueba de presión de humo , que se introducirá por la parte más alta de la canalización ,como ser por la cañería de ventilación, cuando, la haya , debiendo colocándose previamente un tapón en la cámara de inspección correspondiente al canal de esa descarga .
 Si el ramal mantiene ventilación , el humo se introducirá por la boca de comunicación de la cámara.
-Esta prueba , que es la última de las pruebas a que debe someterse la instalación domiciliaria de alcantarillado, tiene por objeto garantizar la estanqueidad delas junturas y el funcionamiento satisfactorio de los cierres hidráulicos y ventilaciones;
-por consiguiente, debe ejecutarse cuando estén colocados los artefactos en los ramales respectivos.
+Esta prueba , que es la última de las pruebas a que debe someterse la instalación domiciliaria de alcantarillado, tiene por objeto garantizar la estanqueidad delas junturas y el funcionamiento satisfactorio de los cierres hidráulicos y ventilaciones; por consiguiente, debe ejecutarse cuando estén colocados los artefactos en los ramales respectivos.
 Podrá admitirse la falta de uno o más artefactos que figuren como futuros en el plano; sin embargo, una vez que sean instalados deberán ser sometidos a la prueba respectiva.
 La prueba de humo será satisfactoria si durante cinco minutos no se observa desprendimiento de humo por las junturas, manteniendo una presión suficiente para hacer subir el agua de los sifones en 3 cm
 Pruebas de cámaras de inspección .
