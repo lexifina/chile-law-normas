@@ -1,0 +1,2 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial y comuníquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la Junta de Gobierno.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea.- CESAR MENDOZA DURAN, General, Director General de Carabineros.- Lorenzo Gotuzzo Borlando, Contraalmirante, Ministro de Hacienda.
+Lo que transcribo a U. para su conocimiento.- Saluda Atte. a U.- Victoria Arellano Stark, Subsecretario de Hacienda.
