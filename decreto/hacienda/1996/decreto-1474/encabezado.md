@@ -1,0 +1,3 @@
+AMPLIA LISTA DE PERITOS, EN MATERIA DE EXPROPIACIONES, PARA LA REGION METROPOLITANA
+Núm. 1.474.- Santiago, 29 de noviembre de 1996.- Vistos: estos antecedentes, lo dispuesto en el inciso segundo del artículo 4º del Decreto Ley Nº 2.186, de 1978, modificado por el artículo único de la Ley Nº 18.932; el Decreto Supremo de Hacienda Nº 540, de 1978; el Decreto Supremo de Interior Nº 976, de 1995, que modificó el Decreto Supremo Nº 654, de 1994, de ese mismo Ministerio; la Resolución Nº 55, de 1992, de la Contraloría General de la República; y los oficios Ords. Nºs. 1100/1640, 1100/1641, 1100/1642, 1100/1643, 1100/1644 y 1100/1645, de 30 de octubre de 1996, del señor Intendente de la Región Metropolitana.
+D e c r e t o:
