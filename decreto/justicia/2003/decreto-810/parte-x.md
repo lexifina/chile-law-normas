@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 271, de 4 de marzo de 1999, en el sentido de dejar establecido que doña Rosita Patricia Eugenia Acuña Valenzuela (RUN Nº 6.441.563-8), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
