@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese en el Diario Oficial e insértese en la Recopilación que corresponde de la Contraloría General de República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Guillermo Arthur Errázuriz, Ministro del Trabajo y Previsión Social.- Hugo Rosende Subiabre, Ministro de Justicia.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- María Teresa Infante Barros, Subsecretario de Previsión Social.
