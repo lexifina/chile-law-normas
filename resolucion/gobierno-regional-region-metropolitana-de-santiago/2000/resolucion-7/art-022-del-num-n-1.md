@@ -79,6 +79,89 @@ Superficie predial mínima : 200 m²
 Frente predial mínimo : 10 m.
 Densidad bruta mínima : 150 hab/há.
 Densidad bruta máxima : 900 hab/há.
+ZONA Z - 2B
+Tipo Residencial con densificación Alta
+Usos permitidos Residencial: de acuerdo a lo
+establecido en los art. 2.1.25 y
+2.1.26 O.G.U.C.
+Equipamiento de educación, salud,
+culto, cultura, organización
+comunitaria, áreas verdes,
+servicios profesionales y comercio
+minorista.
+Usos prohibidos Bares, botillerías, hoteles,
+moteles, aparhoteles, juegos
+electrónicos, quintas de recreo,
+teletrak y similares.
+Talleres Mecánicos
+Actividades Productivas
+Edificios y playas de
+estacionamientos
+Superficie predial
+mínima Vivienda: 600 m²
+Otros usos permitidos : 600 m2
+Coeficiente de
+ocupación del suelo Vivienda, comercio y servicios
+artesanales inofensivos
+anexos : 0,6
+Equipamiento : 0,7
+Otros usos permitidos : 0,7
+Coeficiente de
+constructibilidad Vivienda : según superficie del
+lote: Existente < 1.000
+m2
+coeficiente 2
+1.000 a 4.999 m2
+coeficiente 3
+5.000 a 9.999 m2
+coeficiente 5
+10.000 m2 y más
+coeficiente 7
+Otros usos permitidos: coeficiente
+2
+Sistema de
+agrupamiento
+Prof. Máx. cuerpo
+cont. Edificación aislada, pareada o
+continua
+70% del deslinde común
+Altura de la
+edificación
+Según lo dispuesto en el artículo
+2.6.3 de la Ordenanza General de
+Urbanismo y Construcciones
+Densidad neta máxima:
+Para predios que enfrenten
+avenidas expresas o troncales
+según el art. 2.3.4 de la
+O.G.U.C.: 2.000 hab/há
+Otros predios : 1.800 hab/há
+Antejardines Mínimo 3,00 m
+Estacionamientos
+mínimos exigidos Vivienda: Vivienda social: no
+se exige
+Vivienda menos de 50 m²: 1
+estacionamiento cada 4 viviendas
+Viviendas de 50 a menor de
+100 m²: 1 estacionamiento cada 3
+viviendas
+Viviendas de 100 m² y más: 1
+estacionamiento por vivienda.
+En los estacionamientos para
+vivienda se exigirá un 70% mínimo
+en subterráneo y uso máximo en
+superficie el 10% de la superficie
+del lote. En el caso de las
+edificaciones que utilicen menos
+de un 0.6 de Coeficiente de
+Ocupación de Suelo, podrán
+utilizar el remanente para
+estacionamientos.
+Otros usos: Según lo dispuesto en
+el Artículo 7.1.2.1 de la
+Ordenanza del Plan Regulador
+Metropolitano de Santiago (PRMS),
+zona D.
 ZONA Z-3. RESIDENCIAL Y TALLERES
 Usos permitidos:
 - Vivienda.
@@ -205,7 +288,7 @@ Ordenanza General de Urbanismo
 y Construcciones.
 Densidad bruta mínima : 150 hab/há.
 Densidad bruta máxima : 300 hab/há.
-ZONA Z-5.A. INDUSTRIAL MIXTA CON DENSIFICACION
+ZONA Z-5. A. INDUSTRIAL MIXTA CON DENSIFICACION
 Condiciones de edificación y uso del suelo similares a la Zona Z-5, más los siguientes incentivos a la densificación residencial:
 Porcentaje de ocupación
 de suelo : 72%
@@ -215,6 +298,65 @@ Superficie predial mínima : 128 m2
 Frente predial mínimo : 10 m
 Densidad bruta mínima : 150 hab/há.
 Densidad bruta máxima : 500 hab/há.
+ZONA Z - 5A
+Tipo Residencial Mixta y Talleres
+Usos permitidos Vivienda
+Equipamiento
+Actividades productivas de
+carácter industrial calificadas
+como inofensivas
+Usos prohibidos Actividades productivas de
+carácter industrial, no
+mencionadas como permitidas
+Terminales de transporte
+Superficie predial
+mínima 128 m²
+Coeficiente de
+ocupación
+del suelo Vivienda: 0.60
+Otros usos: 0,70
+Coeficiente de
+Constructibilidad
+Vivienda: 3
+Otros usos: 2
+Sistema de
+Agrupamiento
+Edificación aislada, pareada
+o continua
+Prof. máx. cuerpo
+cont. 70% del deslinde común
+Altura de la
+edificación Según lo dispuesto en el artículo
+2.6.3 de la Ordenanza General de
+Urbanismo y Construcciones
+Densidad neta máxima 1.200 hab/há
+Antejardines Mínimo 3,00 m.
+Estacionamientos
+mínimos exigidos
+Vivienda: Vivienda social: no se
+exige
+Vivienda menos de 50 m²: 1
+estacionamiento cada 4 viviendas
+Viviendas de 50 a menor de 100
+m²: 1 estacionamiento cada 3
+viviendas
+Viviendas de 100 m² y más: 1
+estacionamiento por vivienda.
+En los estacionamientos para
+vivienda se exigirá un 70% mínimo
+en subterráneo y uso máximo en
+superficie el 10% de la superficie
+del lote. En el caso de las
+edificaciones que utilicen menos
+de un 0.6 de Coeficiente de
+Ocupación de Suelo, podrán
+utilizar el remanente para
+estacionamientos.
+Otros usos: Según lo dispuesto en
+el Artículo 7.1.2.1 de la
+Ordenanza del Plan Regulador
+Metropolitano de Santiago (PRMS),
+zona D.
 ZONA Z-6. INDUSTRIAL EXCLUSIVA
 Usos permitidos:
 - Actividades productivas y de servicio de carácter industrial inofensivo.
@@ -309,8 +451,7 @@ ZONA Z-8. EQUIPAMIENTO DE NIVEL COMUNAL E INTERCOMUNAL
 Usos permitidos:
 - Vivienda.
 - Equipamiento de escala intercomunal, comunal y vecinal.
-- Actividad productiva de carácter industrial calificada
-como inofensiva.
+- Actividad productiva de carácter industrial calificada como inofensiva.
 - Terminales de locomoción colectiva.
 Usos prohibidos:
 - Actividades productivas de carácter industrial no mencionadas como permitidas.
@@ -354,6 +495,86 @@ General de Urbanismo y
 Construcciones.
 Densidad bruta mínima : 150 hab/há.
 Densidad bruta máxima : 300 hab/há.
+ZONA Z - 8A
+Tipo Equipamiento
+Usos permitidos Residencial: De acuerdo a lo
+establecido en los art. 2.1.25
+y 2.1.26 O.G.U.C.
+Equipamiento
+Servicios artesanales y talleres
+inofensivos calificados en
+categoría 1, excepto los indicados
+como prohibidos.
+Usos prohibidos Bares, botillerías, hoteles,
+moteles, apartoteles, juegos
+electrónicos, quintas de recreo
+y similares.
+Talleres mecánicos, reparación
+de neumáticos y vulcanización.
+Actividades productivas no
+mencionadas como permitidas
+Superficie predial
+mínima
+Vivienda : 500 m2
+Otros usos permitidos : 500 m2
+Coeficiente de
+ocupación del suelo Vivienda, comercio y servicios
+artesanales inofensivos anexos:
+0.6
+Equipamiento : 0.7
+Otros usos permitidos : 0.7
+Coeficiente de
+constructibilidad Vivienda : según superficie
+del lote: Existente < 1.000 m2
+coeficiente 2
+1.000 a 4.999 m2
+coeficiente 3
+5.000 a 9.999 m2
+coeficiente 5
+10.000 m2 y más
+coeficiente 7
+Otros usos permitidos coeficiente
+3
+Sistema de
+agrupamiento Edificación aislada pareada
+o continua.
+Prof. máx.
+cuerpo cont. 70% del deslinde común
+Altura de la
+edificación Según lo dispuesto en el artículo
+2.6.3 de la O.G.U.C.
+Densidad neta
+máxima Para predios que enfrenten
+avenidas expresas o troncales
+según el art. 2.3.4 de la
+O.G.U.C.: 2.000 hab/há / Otros
+predios: 1.800 hab/há
+Antejardines Mínimo 3.00 m
+Estacionamientos
+mínimos exigidos Vivienda: Vivienda social:
+no se exige
+Vivienda menos de 50 m²:
+1 estacionamiento cada 4 viviendas
+Viviendas de 50 a menor de
+100 m²: 1 estacionamiento
+cada 3 viviendas
+Viviendas de 100 m² y más:
+1 estacionamiento por vivienda
+En los estacionamientos para
+vivienda se exigirá un 70% mínimo
+en subterráneo y uso máximo en
+superficie el 10% de la superficie
+del lote. En el caso de las
+edificaciones que utilicen menos
+de un 0.6 de Coeficiente de
+Ocupación de Suelo, podrán
+utilizar el remanente para
+estacionamientos.
+Otros usos: Según lo dispuesto
+en el Artículo 7.1.2.1 de la
+Ordenanza del Plan Regulador
+Metropolitano de Santiago
+(PRMS) zona D.
 ZONA Z-9. LA CASTRINA
 Para el Parque La Castrina el uso y normas técnico- urbanísticas están sujetas al artículo 8.2.1.2. de la Ordenanza del Plan Regulador Metropolitano de Santiago, sin perjuicio de lo establecido se indica lo siguiente para el parque y para el área que lo rodea:
 Usos permitidos:
@@ -409,3 +630,319 @@ ZONA Z-10. PARQUE ISABEL RIQUELME
 Usos permitidos:
 - Equipamiento de áreas verdes, recreacional, de esparcimiento y cultura de escala: intercomunal, comunal y vecinal.
 Las condiciones técnico-urbanísticas para las instalaciones y edificaciones complementarias serán determinadas en los proyectos específicos según el artículo 5.2.3.4. de la Ordenanza del Plan Regulador Metropolitano que establece como parque adyacente a cauce, el Parque Isabel Riquelme.
+ZONA Z - 11
+Tipo Residencial Mixta
+Usos permitidos Residencial: de acuerdo a lo
+establecido en los art. 2.1.25
+y 2.1.26 O.G.U.C y siempre que en
+los predios colindantes de Zonas
+Industriales Exclusivas con
+Actividad Molesta, no exista
+actividad calificada como molesta
+por el Servicio de Salud del
+Ambiente (SESMA).
+Equipamiento
+Actividades productivas
+inofensivas existentes de
+productos lácteos
+Usos prohibidos Bares, botillerías, hoteles,
+moteles, apartoteles, juegos
+electrónicos, quintas de recreo,
+Teletrak y similares.
+Talleres mecánicos
+Actividad productiva no mencionada
+como permitida
+Superficie predial
+mínima Vivienda: 500 m²
+Otros usos permitidos: 500 m2
+Coeficiente de
+ocupación
+del suelo Vivienda, comercio y servicios
+artesanales inofensivos anexos:
+0.6
+Equipamiento : 0.7
+Otros usos permitidos : 0.7
+Coeficiente de
+constructibilidad Vivienda : según superficie del
+lote: Existente < 1.000 m²
+coeficiente 2
+1.000 a 4.999 m²
+coeficiente 3
+5.000 a 9.999 m²
+coeficiente 5
+10.000 m² y más
+coeficiente 7
+Otros usos permitidos coeficiente
+2
+Sistema de
+Agrupamiento Edificación aislada, pareada
+o continua
+Prof. máx. del
+cuerpo cont. 70 % del deslinde común
+Altura de la
+edificación Según lo dispuesto en el artículo
+2.6.3 de la O.G.U.C.
+Densidad neta
+máxima Para predios que enfrenten
+avenidas expresas troncales según
+art. 2.3.4 de la O.G.U. y C.:
+2.000 hab/há / Otros predios:
+1.800 hab/há
+Antejardines Mínimo 3.00 m
+Estacionamientos
+mínimos exigidos Vivienda: Vivienda social:
+no se exige
+Vivienda menos de 50 m²:
+1 estacionamiento cada 4 viviendas
+Viviendas de 50 a menor de 100 m2:
+1 estacionamiento cada 3 viviendas
+Viviendas de 100 m² y más:
+1 estacionamiento por vivienda
+En los estacionamientos para
+vivienda se exigirá un 70% mínimo
+en subterráneo y uso máximo en
+superficie el 10% de la superficie
+del lote. En el caso de las
+edificaciones que utilicen menos
+de un 0.6 de Coeficiente de
+Ocupación de Suelo, podrán utilizar
+el remanente para estacionamientos.
+Otros usos: Según lo dispuesto en
+el Artículo 7.1.2.1 de la Ordenanza
+del Plan Regulador Metropolitano
+de Santiago (PRMS) zona D.
+ZONA Z - 11A
+Tipo Residencial Mixto y Equipamiento
+Usos Permitidos Residencial: de acuerdo a lo
+establecido en los art. 2.1.25 y
+2.1.26 O.G.U.C, y siempre que en
+los predios colindantes de Zonas
+Industriales Exclusivas con
+Actividad Molesta, no exista
+actividad calificada como molesta
+por el Servicio de Salud del
+Ambiente (SESMA).
+Equipamiento
+Actividades de laboratorios
+inofensivos, distribuidoras de
+vinos y licores.
+Usos Prohibidos Bares, botillerías, hoteles,
+moteles, apartoteles, juegos
+electrónicos, quintas de recreo,
+Teletrak y similares.
+Talleres mecánicos
+Actividades productivas no
+mencionadas como permitidas
+Superficie predial
+mínima Vivienda: 500 m²
+Otros usos permitidos: 500 m²
+Coeficiente de
+ocupación
+del suelo Vivienda, comercio y servicios
+artesanales inofensivos anexos:
+0.6
+Equipamiento : 0.7
+Oros usos permitidos : 0.7
+Coeficiente de
+constructibilidad Vivienda : según superficie del
+lote: Existente < 1.000 m²
+coeficiente 2
+1.000 a 4.999 m²
+coeficiente 3
+5.000 a 9.999 m²
+coeficiente 5
+10.000 m² y más
+coeficiente 7
+Otros usos permitidos coeficiente
+2
+Sistema de
+Agrupamiento Edificación aislada, pareada o
+continua
+Prof máx. del
+cuerpo cont. 60 % del deslinde común
+Altura de la
+edificación Según lo dispuesto en el artículo
+2.6.3 de la O.G.U.C.
+Densidad neta máxima Para predios que enfrenten
+avenidas expresas o troncales
+según el art. 2.3.4 de la O.G.U.
+y C.: 2.000 hab/há
+Otros predios: 1.800 hab/há
+Antejardines Mínimo 3,00 m.
+Estacionamientos
+mínimos exigidos Vivienda: Vivienda social:
+no se exige
+Vivienda menos de 50 m²:
+1 estacionamiento cada 4 viviendas
+Viviendas de 50 a menor de
+100 m²: 1 estacionamiento
+cada 3 viviendas
+Viviendas de 100 m² y más:
+1 estacionamiento por vivienda
+En los estacionamientos para
+vivienda se exigirá un 70% mínimo
+en subterráneo y uso máximo en
+superficie el 10% de la superficie
+del lote. En el caso de las
+edificaciones que utilicen menos
+de un 0.6 de Coeficiente de
+Ocupación de Suelo, podrán
+utilizar el remanente para
+estacionamientos.
+Otros usos: Según lo dispuesto
+en el Artículo 7.1.2.1 de la
+Ordenanza del Plan Regulador
+Metropolitano de Santiago
+(PRMS) zona D.
+ZONA Z - 11B
+Tipo Residencial Equipamiento
+y Talleres
+Usos permitidos Residencial: De acuerdo a lo
+establecido en los art. 2.1.25
+y 2.1.26 O.G.U.C.
+Equipamiento
+Actividades productivas
+inofensivas y distribución de
+productos no peligrosos.
+Usos Prohibidos Bares, botillerías, hoteles,
+moteles, apartoteles, juegos
+electrónicos, quintas de recreo,
+teletrak y similares.
+Talleres mecánicos
+Actividades productivas no
+indicadas como permitidas
+Superficie
+predial mínima Vivienda: 500 m²
+Otros usos permitidos: 500 m²
+Coeficiente
+de ocupación
+del suelo Vivienda, comercio y servicios
+artesanales inofensivos anexos:
+0.6
+Equipamiento : 0.7
+Otros usos permitidos : 0.7
+Coeficiente de
+constructibilidad Vivienda : según superficie
+del lote: Existente < 1.000 m²
+coeficiente 2
+1.000 a 4.999 m²
+coeficiente 3
+5.000 a 9.999 m²
+coeficiente 5
+10.000 m² y más
+coeficiente 7
+Otros usos permitidos coeficiente
+2
+Sistema de
+Agrupamiento Edificación aislada pareada o
+continua. Sólo se permitirá
+adosamiento de recintos destinados
+a almacenaje y distribución de
+productos no peligrosos.
+Prof máx
+cuerpo cont. 70 % del deslinde común
+Altura de la
+edificación Según lo dispuesto en el artículo
+2.6.3 de la O.G.U.C.
+Densidad neta máxima Para predios que enfrenten
+avenidas expresas o troncales
+según el Art. 2.34 de la O.G.U.
+y C.: 2.000 hab/há
+Otros predios: 1.800 hab/há
+Antejardines Mínimo 3.00 m
+Estacionamientos
+Mínimos exigidos Vivienda: Vivienda social:
+no se exige
+Vivienda menos de 50 m²:
+1 estacionamiento cada 4 viviendas
+Viviendas de 50 a menor de 100 m²:
+1 estacionamiento cada 3 viviendas
+Viviendas de 100 m² y más:
+1 estacionamiento por vivienda
+En los estacionamientos para
+vivienda se exigirá un 70% mínimo
+en subterráneo y uso máximo en
+superficie el 10% de la superficie
+del lote. En el caso de las
+edificaciones que utilicen menos
+de un 0.6 de Coeficiente de
+Ocupación de Suelo, podrán
+utilizar el remanente para
+estacionamientos.
+Otros usos: Según lo dispuesto en
+el Artículo 7.1.2.1 de la
+Ordenanza del Plan Regulador
+Metropolitano de Santiago
+(PRMS) zona D.
+ZONA Z - 12
+Tipo Residencial y Equipamiento
+Usos Permitidos Residencial: De acuerdo a
+lo establecido en los art.
+2.1.25 y 2.1.26 O.G.U.C.
+Equipamiento: Con excepción
+de los prohibidos
+Usos Prohibidos Bares, botillerías, hoteles,
+moteles, aparthoteles, juegos
+electrónicos, quintas de recreo
+y similares.
+Talleres mecánicos
+Actividades productivas
+Superficie
+predial mínima Vivienda: 500 m²
+Otros usos permitidos: 500 m²
+Coeficiente de
+ocupación del suelo Vivienda, comercio y servicios
+artesanales inofensivos anexos:
+0.6
+Equipamiento : 0.7
+Otros usos permitidos : 0.7
+Coeficiente de
+constructibilidad Vivienda: según superficie del
+lote: Existente < 1.000 m²
+coeficiente 2
+1.000 a 4.999 m²
+coeficiente 3
+5.000 a 9.999 m²
+coeficiente 5
+10.000 m2 y más
+coeficiente 7
+Otros usos permitidos coeficiente
+3
+Sistema de
+Agrupamiento Edificación aislada pareada o
+continua.
+Prof máx.
+cuerpo cont 70 % del deslinde común
+Altura de la
+edificación Según lo dispuesto en el artículo
+2.6.3 de la O.G.U.C.
+Densidad neta máxima Para predios que enfrenten
+avenidas expresas o troncales
+según el art. 2.3.4 de la O.G.U.
+y C.: 2.000 hab/há
+Otros predios: 1.800 hab/há
+Antejardines Mínimo 3,00 m.
+Estacionamientos
+mínimos exigidos Vivienda: Vivienda social:
+no se exige
+Vivienda menos de 50 m²:
+1 estacionamiento cada 4 viviendas
+Viviendas de 50 a menor de 100 m²:
+1 estacionamiento cada 3 viviendas
+Viviendas de 100 m² y más: 1
+estacionamiento por vivienda
+En los estacionamientos para
+vivienda se exigirá un 70% mínimo
+en subterráneo y uso máximo en
+superficie el 10% de la superficie
+del lote. En el caso de las
+edificaciones que utilicen menos
+de un 0.6 de Coeficiente de
+Ocupación de Suelo, podrán
+utilizar el remanente para
+estacionamientos.
+Otros usos: Según lo dispuesto
+en el Artículo 7.1.2.1 de la
+Ordenanza del Plan Regulador
+Metropolitano de Santiago
+(PRMS) zona D.
