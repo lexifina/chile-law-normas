@@ -1,0 +1,1 @@
+Artículo sexto: La entrega del distintivo o galvano señalados la efectuará anualmente el Ministro del Interior en una ceremonia especial, quien podrá delegar estas funciones en otra autoridad que él determine, acreditando su concesión con un diploma firmado por el Ministro de la misma Cartera.
