@@ -1,0 +1,1 @@
+"Debiendo abrir sus sesiones el Congreso jeneral el día 1.° de junio conforme al art. 58 de la Constitución; los Senadores y Diputados se reunirán en sesion preparatoria el miércoles 30 del corriente a las siete de la noche, en sus respectivas Salas. Comuníquese a quienes corresponda e imprímase."
