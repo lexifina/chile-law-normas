@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS EN DIAS QUE INDICA
+Núm. 212.- Santiago, 21 de Septiembre de 1987.- Vistos: Las necesidades de la Empresa Metropolitana de Obras Sanitarias lo dispuesto en el Art. 32 número 8 de la Constitución Política del Estado, las disposiciones contenidas en el D.L. N° 799, modificado por el DFL N° 12-2345 de 1979, y
+Considerando: Que la naturaleza de las funciones que debe desempeñar la Empresa Metropolitana de Obras Sanitarias se caracterizan por su continuidad, lo que exige una supervisión y cumplimiento de las funciones que le son propias, con el fin de garantizar el normal suministro de Agua Potable y Alcantarillado; que lo anterior hace indispensable mantener disponibles en días Sábados en las tardes, Domingos y Festivos, los vehículos de la referida Empresa destinados a las finalidades indicadas,
+Decreto:
