@@ -1,0 +1,1 @@
+Artículo 13° El Servicio designará, en lo sucesivo, a sus representantes ante el Directorio de la Compañía de Seguros Generales "El Trabajo", S.A.C. Uno de ellos deberá ser el ex Vicepresidente de la Caja de Accidentes del Trabajo, mientras desempeñe el cargo de Jefe del Departamento.

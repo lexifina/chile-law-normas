@@ -1,0 +1,1 @@
+Artículo 36° bis. Los administradores del seguro y los administradores delegados estarán obligados a mantener las estadísticas y la contabilidad del sistema en la forma que determine la Superintendencia de Seguridad Social.
