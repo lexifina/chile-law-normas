@@ -1,3 +1,0 @@
-1°- "Apruébase el "Plan Nacional de Emergencia", que se adjunta el presente decreto".
-2°- Los Ministerios y los Servicios, instituciones y empresas dependientes o relacionadas con el Estado a través de ellos, conformarán su acción a las directrices que se imparten en el plan aprobado y darán estricto cumplimiento a las tareas que a ellos se les asignan, sin perjuicio de las que les corresponde ejecutar de acuerdo a sus funciones propias.
-3°- El Ministerio del Interior adoptará las medidas tendientes a obtener la integral y oportuna aplicación del Plan Nacional de Emergencia mediante la coordinación que conforme a la ley Orgánica, corresponde ejecutar a la Oficina Nacional de Emergencia.
