@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Agrupación de Ayuda a Niños con Enfermedades Respiratorias Quinta Región", la que también podrá usar el nombre "Corporación Respira", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de agosto de 2002 y 12 de abril de 2004, otorgadas en la Notaría Pública de Viña del Mar, de doña Eliana Gabriela Gervasio Zamudio.
