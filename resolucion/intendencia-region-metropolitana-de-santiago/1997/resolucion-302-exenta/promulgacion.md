@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden de S.E. el Presidente de la República.- Saluda atentamente a Ud., Germán Quintana Peña, Intendente Región Metropolitana.- María Paz Mir Brahm, abogado, Ministro de Fe.
