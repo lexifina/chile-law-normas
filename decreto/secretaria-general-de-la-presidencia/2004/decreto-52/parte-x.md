@@ -1,0 +1,1 @@
+Nómbrase, a partir de esta fecha y por lo que resta del período de dos años contado a partir del 1º de marzo de 2004, en calidad de miembro integrante del Consejo Consultivo de la Comisión Nacional del Medio Ambiente, en representación del Presidente de la República, a don Gianni López Ramírez, RUN 9.805.238-0.
