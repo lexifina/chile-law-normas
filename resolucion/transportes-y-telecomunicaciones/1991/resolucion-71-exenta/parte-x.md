@@ -1,0 +1,7 @@
+1.- Fíjase el siguiente calendario al que deberán ajustarse los empresarios nacionales autorizados para efectuar transporte internacional terrestre de carga, para acreditar en el Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, la información sobre el transporte efectuado, bajo apercibimiento de caducidad de la concesión si así no lo hicieren:
+a) Tráficos Autorizados al 31 de Diciembre de 1989: - En Marzo de 1991, la información correspondiente al período comprendido entre el 01 de julio y el 31 de diciembre de 1990.
+- En Febrero de 1992 y en el mismo mes de los años siguientes, la información correspondiente al período comprendido entre el 01 de enero y el 31 de diciembre del año inmediatamente anterior.
+b) Tráficos Autorizados en el Año Calendario 1990: - En Agosto de 1991, la información correspondiente al período comprendido entre la obtención del permiso complementario y el 30 de junio de 1991.
+- En Febrero de 1992, la información correspondiente al período comprendido entre el 01 de julio y el 31 de diciembre de 1991.
+- En Febrero de 1993 y en el mismo mes de los años siguientes, la información correspondiente al período comprendido entre el 01 de enero y el 31 de diciembre del año inmediatamente anterior.
+2.- Déjase sin efecto toda instrucción que por resolución u oficio circular se hubiere impartido sobre la materia, que no se ajuste al calendario a que se refiere el número anterior.
