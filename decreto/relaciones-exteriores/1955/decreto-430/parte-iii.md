@@ -1,0 +1,3 @@
+ARTICULO III
+Depósito de los pesos
+Los pesos que se depositen en la cuenta de los Estados Unidos serán los que correspondan al precio de venta, en dólares de los productos, incluso la parte de fletas de gastos de manipulación reembolsada o financiada por los Estados Unidos de América, convertido al tipo de cambio generalmente más aplicable a las transacciones de importación (excluidas las importaciones que gocen de un tipo de cambio preferencial) en la fecha especificada en la autorización de compra pero sin incluir el costo extra de cualquier flete marítimo que resulte del hecho de que los Estados Unidos exijan que los productos sean transportados en barcos de bandera norteamericana.
