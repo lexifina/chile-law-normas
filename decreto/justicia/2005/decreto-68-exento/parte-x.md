@@ -1,0 +1,2 @@
+1.- Concédese personalidad Jurídica a la entidad denominada "Fundación Innova para la Investigación y Desarrollo Científico y Tecnológico", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 2 de diciembre de 2004, otorgada ante el Notario Público de Santiago don Aníbal Opazo Callis, interino de la Novena Notaría Pública de Santiago.
