@@ -1,0 +1,1 @@
+Artículo único: Apruébase el Convenio de Cooperación Financiera, suscrito entre los Gobiernos de la República de Chile y de la República Federal de Alemania el 3 de agosto de 1990; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
