@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- L. Danús C., Mayor General, Intendente XII Región "Magallanes y Antártica Chilena".- M. Salgado J., Jefe Depto. Administración, Secretario subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte.- Mario Salgado Jiménez, Jefe Depto. Administración, Secretario subrogante.
