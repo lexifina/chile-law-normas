@@ -1,0 +1,1 @@
+Artículo 7º.- Corresponderá a la institución diseñar y aprobar por resolución del Jefe del Servicio los instrumentos auxiliares del proceso de calificaciones que se estimen necesarios para un adecuado cumplimiento de esta tarea.

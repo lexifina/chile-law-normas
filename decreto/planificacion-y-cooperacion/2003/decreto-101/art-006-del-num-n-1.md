@@ -1,0 +1,3 @@
+Artículo 6º.- Los elementos básicos de este Sistema de Calificaciones serán la Hoja de Vida Funcionaria y la Hoja de Calificaciones.
+Complementando los anteriores se dispondrá, como instrumento auxiliar un Informe de Desempeño que será realizado por el jefe directo y evaluará el período comprendido entre el 1º de septiembre y el 30 de abril del año siguiente.
+El Informe de Pre-calificación será realizado por el Jefe Directo, y estará constituido por las notas y conceptos contenidos en el artículo 4º, las cuales deberán ser debidamente fundamentadas, con los antecedentes que consten tanto en el Informe de Desempeño como en la Hoja de Vida de cada funcionario o funcionaria.
