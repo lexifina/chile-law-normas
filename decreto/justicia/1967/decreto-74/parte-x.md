@@ -1,0 +1,2 @@
+1°.- Concédese personalidad jurídica a la "FUNDACION PARA EL DESARROLLO", con domicilio en Santiago.
+2°.- Apruébanse los estatutos por los cuales se ha de regir dicha Fundación en los términos en que dan testimonio las escrituras públicas de fechas veinte de Septiembre de mil novecientos sesenta y seis, otorgada ante el Notario de Santiago don Herman Chadwick Valdés y nueve de Enero en curso, otorgada ante el Notario de esta ciudad don Rafael Rivera Sanhueza, suplente del funcionario antes mencionado.
