@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Estudios Tibetanos", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso, que también podrá usar la sigla "CET".
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de junio de 1986, 22 de septiembre de 1987 y 04 de julio de 1988, otorgadas ante el Notario Público de Valparaíso (Viña del Mar), doña Irma Naranjo Quaglia.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974 y sus modificaciones.
