@@ -1,6 +1,6 @@
 # Resolución 1491 EXENTA de 2000, Ministerio de Vivienda y Urbanismo: LLAMA A INSCRIPCION DE POSTULANTES AL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL (LLAMADO TITULO I 2000; LLAMADO TITULO II 2000 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES; LLAMADO TITULO III 2000 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA O EN ZONAS DE DESARROLLO PRIORITARIO Y LLAMADO TITULO II/III 2000 A POSTULACION COLECTIVA CON PROYECTOS HABITACIONALES EMPLAZADOS EN ZONAS DE RENOVACION URBANA O EN ZONAS DE DESARROLLO PRIORITARIO). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=171284&idVersion=2000-06-22>
-- Date: 2000-06-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de junio de 2000 (2000-06-22); publicada en el Diario Oficial el 22 de junio de 2000, promulgada el 16 de junio de 2000)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=171284&idVersion=2000-07-22>
+- Date: 2000-07-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de julio de 2000 (2000-07-22))
 - Text layer: html
 - Units: full text (no article headings found)
