@@ -1,0 +1,8 @@
+APRUEBA MODIFICACION PLAN REGULADOR COMUNAL DE ANGOL
+Núm. 19.- Temuco, 12 de Mayo de 1992.- Visto: La Ley General de Urbanismo y Construcciones, DFL No. 458, (V. y U.), de 1975, especialmente en los artículos 43° 44° y 45° inciso primero; y en su Ordenanza General en los artículos 447° y 550° modificados por DS No. 224, (V. y U.), de 1989; la Ley 18.738, que modifica la Ley General de Urbanismo y Construcciones; el DFL No. 1.305, de 1976; el DS No. 397, (V y U) de 1976, la Resolución No. 1.050 de 1980, de la Contraloría General de la República; y el DS No. 101, (V. y U.), de 1990, que designa al infrascrito en el cargo de Secretario Ministerial IX Región, y
+Considerando:
+a) El Informe No. 5, de 11 de Marzo de 1992, del Departamento de Desarrollo Urbano e Infraestructura de esta Secretaría, que recomienda aprobar las modificaciones al Plan Regulador Comunal de Angol, proyectadas por el Municipio
+b) Los antecedentes técnicos que componen la Modificación al Plan Regulador Comunal de Angol, remitidos a esta Secretaría para su revisión y aprobación por oficio Ordinario No. 382, de 03 de febrero de 1992, del Señor Alcalde de Angol.
+c) El certificado de la sesión del día 22 de enero de 1992, del Consejo de Desarrollo Comunal (CODECO), de Angol, en el cual se tomó conocimiento del Acta de Recepción de Observaciones al proyecto de Modificación al Plan Regulador Comunal de Angol, el que se aprobó por acuerdo del Consejo.
+d) El Decreto Alcaldicio No. 730, de 13 de diciembre de 1991, que ordena la exposición al público de las modificaciones a que se refieren los párrafos anteriores, dicto la siguiente:
+Resolución:
