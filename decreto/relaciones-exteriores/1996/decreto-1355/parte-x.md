@@ -1,0 +1,1 @@
+1.- Compleméntase a contar de esta fecha el Nº 4 del Decreto Supremo Nº 142 de 1996, en el sentido de incluir a Hong Kong entre aquellas destinaciones con condiciones difíciles en que el incremento de escolaridad se calculará considerando un 20% del sueldo base de la 6ª Categoría Exterior.
