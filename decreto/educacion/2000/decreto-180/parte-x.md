@@ -1,0 +1,1 @@
+Desígnase a contar del 1º de abril de 2000, y por un período de dos años, a la señora Marisa Blázquez Palma como representante del Ministerio de Educación ante el Consejo de Calificación Cinematográfica.
