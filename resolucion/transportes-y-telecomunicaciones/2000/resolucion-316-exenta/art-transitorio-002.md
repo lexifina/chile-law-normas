@@ -1,0 +1,1 @@
+Artículo 2º.- En todo caso, las tarifas máximas involucradas en la administración de teléfonos públicos aptos para personas discapacitadas, se entenderá que no están fijadas en los decretos tarifarios actualmente vigentes.
