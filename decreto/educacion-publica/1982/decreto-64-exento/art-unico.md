@@ -1,2 +1,0 @@
-Artículo único: Autorizase funcionamiento al Centro de Formación Técnica "Centro Técnico Superior de Capacitación y Cultura" (CAVER), de Concepción, cuyos fines son la docencia a nivel técnico para egresados de enseñanza medía, en el área tecnológica.
-Las carreras que imparte, los títulos que otorgue y las normas de promoción, evaluación y titulación se aprobarán por resolución exenta del Subsecretario de Educación.
