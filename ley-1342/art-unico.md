@@ -1,0 +1,1 @@
+Artículo único. Concédese al Club Aleman de Osorno el permiso especial, requerido por el artículo 556 del Código Civil, para que pueda conservar durante treinta años la propiedad de los terrenos i edificios que posee en la calle Figueroa, en la ciudad de Osorno.
