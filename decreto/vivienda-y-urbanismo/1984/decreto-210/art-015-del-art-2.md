@@ -1,0 +1,1 @@
+ARTICULO 15.- En la construcción pareada, la altura y el porcentaje de longitud del medianero común, será libremente definido en el respectivo proyecto, sin perjuicio de cumplir con el porcentaje máximo de ocupación de suelo y los rasantes que correspondan.
