@@ -1,0 +1,2 @@
+Artículo único.- Agrégase el siguiente inciso segundo al artículo 23 del D.S. Nº 120 (V. y U.) de 1995, pasando los actuales incisos segundo, tercero y cuarto a ser incisos tercero, cuarto y quinto, respectivamente:
+''Con todo, los montos máximos de subsidio indicados en las tablas insertas en las letras A, B y C del inciso anterior, podrán ser modificados por resoluciones fundadas del Ministro de Vivienda y Urbanismo, cuando existan razones calificadas que así lo justifiquen, resoluciones que deberán ser visadas por el Ministerio de Hacienda.''.
