@@ -1,0 +1,8 @@
+PROHIBE TRANSPORTE DE CARNE DE VACUNO FAENADA FUERA DE LA PROVINCIA DE AISEN
+Puerto Aisén, 17 de Agosto de 1971.- Hoy se resolvió lo que sigue:
+Núm. 119.- Teniendo presente:
+La necesidad manifiesta que existe de asegurar el normal abastecimiento interno de carne de vacuno en la provincia de Aisén, especialmente en los meses de Agosto a Diciembre, atendidas las dificultades de abastecimiento de otros productos que puedan reemplazar su consumo;
+Que este propósito sólo se puede conseguir exigiendo que el transporte de este artículo sea sometido a control de guías de libre tránsito;
+Que el transporte de carne de vacuno faenada adquirida en carnicerías, realizado por pasajeros y tripulantes de las empresas aéreas particulares y estatales hacia el resto del país, no sólo causa el desabastecimiento de la población sino que es motivo de especulación, constituyendo además, respecto de las provincias de Aconcagua, Valparaíso, Concepción y Santiago, una abierta contravención a los principios que determinaron la dictación del decreto supremo Nº 1.253, de 31 de Diciembre de 1970, y
+Vistos: además, las facultades que me confiere el Art. 23 del decreto supremo Nº 338, de 10 de Marzo de 1945; del decreto supremo Nº 1.262, de 30 de Diciembre de 1952, en relación con el DFL. Nº 242, de 6 de Abril de 1960, las disposiciones contenidas en el decreto supremo Nº 1.379, de 27 de Enero de 1968; el decreto supremo Nº 1.253, de 31 de Diciembre de 1970, todos de este Ministerio de Economía, Fomento y Reconstrucción; las atribuciones concedidas por la resolución Nº 1.461, de 29 de Agosto de 1964, de la Dirección de Industria y Comercio, y el Art. 158 de la ley Nº 16.464,
+Resuelvo:
