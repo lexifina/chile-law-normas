@@ -1,6 +1,0 @@
-Por Resolución Nº 1.249 de 29 de Diciembre de 1994 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a don CARLOS EMILIO GRIFFIN CASTAGNETO, R.U.T. Nº 3.185.661-2, y don Arnaldo Manuel Lizana Varas, R.U.T. Nº 2.526.797-4, para continuar desarrollando actividades pesqueras con la nave "Mar Blanco", en el litoral de la I y II Región, respecto de los recursos hidrobiológicos Sardina española, Anchoveta y Jurel.
-En consecuencia, don Carlos Emilio Griffin Castagneto y don Arnaldo Manuel Lizana Varas podrán capturar con cerco, con la nave individualizada precedentemente, en el área de pesca correspondiente al litoral de la I y II Región, los recurso hidrobiológicos Sardina española, Anchoveta y Jurel.
-Previo al inicio de las operaciones los interesados deberán inscribir la nave en el Registro Nacional Pesquero Industrial.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
-Déjase sin efecto las Resoluciones Nº 902, de 1991 y Nº 397, de 1994, ambas de esta Subsecretaría que autorizaron a Empresa Pesquera Rosa Náutica S.A., R.U.T.
-Nº 95.316.000-5, para operar la nave "Mar Blanco", en virtud de lo señalado en la escritura de transferencia indicada en Visto.
