@@ -1,0 +1,1 @@
+Art. 1.º Declárase, por gracia, que doña Amanda Goñi, viuda del capitán de navío don Emilio Valverde, tiene derecho a la pensión de montepío que le conceden las leyes, como si su marido hubiera obtenido el permiso necesario para contraer matrimonio.
