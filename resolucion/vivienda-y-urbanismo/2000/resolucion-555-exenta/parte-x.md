@@ -33,7 +33,8 @@ viviendas : Baterías de 6, 7 y 8
 viviendas en dos pisos,
 tipo B.
 Localización : Comuna Rengo. Pobl.
-Claudio Arrau.
+Claudio Arrau y Población
+Bernardo O'Higgins II
 Disponibilidad de viviendas : 155 viviendas.
 Obras de equipamiento : Sede Social.
 Oferta Nº3
@@ -64,8 +65,7 @@ Características de las
 viviendas : Vivienda progresiva 1ª
 etapa, pareadas de un piso.
 Localización : Comuna de Rengo. Pobl.
-Libertador Bernardo
-O'Higgins II.
+Claudio Arrau.
 Disponibilidad de viviendas : 50 viviendas.
 Obras de equipamiento : Sede comunitaria.
 Oferta Nº5
