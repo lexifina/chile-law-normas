@@ -1,0 +1,1 @@
+Artículo uno: La presente ordenanza tiene aplicación dentro de la comuna de Zapallar, respecto de todos los perros que circulen en las calles, plazas y demás lugares de uso público de sus distintas localidades o que se mantengan en ellos.

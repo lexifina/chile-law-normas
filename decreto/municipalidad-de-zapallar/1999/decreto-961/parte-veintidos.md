@@ -1,0 +1,1 @@
+Artículo veintidós: El único método que se utilizará para el sacrificio de los perros vagos será el que se menciona en el artículo diecinueve, o algún otro que se realice con el animal en un estado de inconciencia absoluta, permitido por la Sociedad Protectora de Animales.
