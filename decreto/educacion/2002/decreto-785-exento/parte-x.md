@@ -1,0 +1,1 @@
+Por decreto exento Nº 785 de fecha 29 de agosto de 2002 del Ministerio de Educación, se reemplaza a contar de agosto del año 2002, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Escuela Superior de Administración de Negocios - ESANE, que fueran aprobadas por resolución exenta Nº 3005 del 9 de noviembre de 1988.
