@@ -1,0 +1,1 @@
+Artículo Unico.- Asciéndese, por gracia, a contar del 11 de Septiembre de 1973, a Capitán de Carabineros (VII. Categoría) al Teniente (Grado 1º) don Ramón Angel Jiménez Cadieux, fallecido en actos propios del servicio, en los sucesos acaecidos en la fecha anteriormente señalada y como un homenaje póstumo a su acción distinguida en el cumplimiento del deber.
