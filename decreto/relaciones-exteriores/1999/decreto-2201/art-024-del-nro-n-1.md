@@ -1,1 +1,0 @@
-Artículo 24º.- El Director de la Academia sancionará anualmente los planes de estudio que preparará la Coordinación de Estudios, en el que se dará a conocer el programa adoptado, las actividades académicas para el período y las instrucciones generales que regulen la marcha del año lectivo.

@@ -1,1 +1,0 @@
-Artículo 48º.- Los postulantes que ingresen al curso regular y que acrediten dominio oral y escrito de algún idioma extranjero podrán ser eximidos de la obligación de cursarlo. En tal circunstancia deberán emplear el tiempo disponible en la forma que señale la Coordinación de Estudios.

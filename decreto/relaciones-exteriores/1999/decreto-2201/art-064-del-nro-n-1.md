@@ -1,1 +1,0 @@
-Artículo 64º.- Deróganse los decretos supremos Nºs. 1.000 del 26 de agosto de 1993 y 523 del 15 de abril de 1997, ambos del Ministerio de Relaciones Exteriores, publicados en el Diario Oficial del 23 de noviembre de 1993 y del 28 de agosto de 1997, respectivamente.
