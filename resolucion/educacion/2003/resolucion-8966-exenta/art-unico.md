@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador a don Eugenio Heiremans Despouy, por su permanente, significativo y trascendente apoyo al incremento, conservación y difusión de la cultura nacional.
