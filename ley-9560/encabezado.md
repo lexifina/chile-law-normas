@@ -1,0 +1,4 @@
+LEY NUM. 9.560
+AUMENTA A LA SUMA QUE INDICA LA AUTORIZACION CONFERIDA A LA MUNICIPALIDAD DE OSORNO PARA CONTRATAR UN EMPRESTITO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
