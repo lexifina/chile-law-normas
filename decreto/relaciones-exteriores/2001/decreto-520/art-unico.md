@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Colombia relativo al Establecimiento de una Comisión Binacional Permanente, adoptado por Intercambio de Notas Reversales de fecha 6 de diciembre de 1993; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
