@@ -1,0 +1,1 @@
+Artículo segundo.- Apruébanse las modificaciones introducidas en los artículos 1° y 3° del Estatuto de la Junta de Vecinos "Villa Santa Corina Oriente", Unidad Vecinal 1 (ex 50), Comuna de Pudahuel, aprobado por Decreto Supremo de Interior No. 313, de 03 de Marzo de 1983, Diario Oficial 31.556, de 1983, Exp. 4224, Región Metropolitana.
