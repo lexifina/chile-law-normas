@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 20 de mayo de 2004, a don Fernando Aurelio Alvarez Castillo (RUT 10.194.859-5), Ingeniero Comercial, en el cargo de Secretario Regional Ministerial de Bienes Nacionales, Grado 5º EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en Antofagasta.
+2. Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3. Asimismo, la persona ante señalada tendrá derecho a percibir el monto establecido en el artículo 19º de la ley Nº 19.185 de 1992.
+4. El gasto que demande este nombramiento deberá imputarse a la partida 14, capítulo 01, Programa 01 del Ministerio de Bienes Nacionales, Subtítulo 21, "gastos de personal", Item 01 "Personal de Planta", del presupuesto vigente para el año 2004.
