@@ -1,0 +1,1 @@
+Artículo 13º: Los decretos publicados en el Diario Oficial se tendrán como auténticos y oficialmente notificados, obligando desde esa fecha a su íntegro y cabal cumplimiento, salvo que se estableciere reglas diferentes sobre la fecha en que haya de entrar en vigencia.
