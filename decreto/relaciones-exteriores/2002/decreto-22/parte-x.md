@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 3 días, a contar del 4 y hasta el 6 de febrero del año 2002, para que reemplace a la señora María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores, a don Jaime Campos Quiroga, Ministro de Agricultura.
