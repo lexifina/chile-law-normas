@@ -1,0 +1,1 @@
+3.- Anótese, comuníquese a quien corresponda, infórmese a la Intendencia Regional XI Región Aysén, publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales correspondientes, Carabineros de Chile Retén Tortel, cúmplase y archívese.- José M. Vera Contreras, Alcalde.- Sergio Barría Chavarría, Secretario Municipal.
