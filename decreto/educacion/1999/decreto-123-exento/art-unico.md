@@ -1,0 +1,3 @@
+Artículo único: Autorízase la extracción desde el territorio nacional de dos piezas artísticas que se indican a continuación, de propiedad de la I. Municipalidad de Viña del Mar y entregadas en comodato al Ministerio de Relaciones Exteriores, para ser exhibidas en cinco ciudades de España, entre mayo de 1999 y febrero del 2000, en una muestra organizada por la Corporación Cultural 3C para el Arte, de España:
+1.- ''La Vendimia'', de Joaquín Sorolla y Bastidas, Inventario Nº53 de la Colección Permanente del Museo de Bellas Artes de Viña del Mar.
+2.- ''La Prensa'', de Joaquín Sorolla y Bastidas, de la Colección Permanente del Museo de Bellas Artes de Viña del Mar.
