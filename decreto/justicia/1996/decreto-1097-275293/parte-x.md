@@ -1,0 +1,3 @@
+1.- Declárase disuelta la entidad denominada "Manuel Egidio Ballesteros y Leocadia Barros de Ballesteros" y cancélese su personalidad jurídica concedida por Decreto Supremo N° 2.941, de 03 de agosto de 1942 , la que tiene domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Los bienes y el patrimonio de la entidad, de acuerdo a lo establecido en sus estatutos, pasarán a la Universidad de Chile, a fin de que los destine a fines análogos a los que tenía la Fundación disuelta.
+3.- La entrega de los bienes se hará por la Intendencia de la Región Metropolitana, bajo inventario valorado en acta triplicada, debiendo remitirse copia del inventario y del acta al Ministerio de Justicia.
