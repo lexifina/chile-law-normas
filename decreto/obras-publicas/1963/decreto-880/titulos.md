@@ -6,6 +6,7 @@ CAPITULO V De la venta por pisos Párrafo 1° Disposiciones generales
 CAPITULO V De la venta por pisos
 Párrafo 1° Disposiciones generales
 Párrafo 2° De la administración del edificio
+Párrafo 2° De la administración del edificio
 @
 Párrafo 3° De la destrucción total o parcial del edificio y del seguro
 @
