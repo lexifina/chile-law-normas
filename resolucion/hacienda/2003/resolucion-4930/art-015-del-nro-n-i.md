@@ -1,0 +1,1 @@
+Artículo 15.- La notificación de las denuncias se efectuará personalmente, por carta certificada o mediante su inclusión en el estado diario de la Aduana, indicando en todas ellas, la fecha, hora y lugar donde se realizará la audiencia si procediere.

@@ -1,0 +1,1 @@
+Artículo 12.- Emitida la denuncia, deberá ser remitida a la Unidad de Audiencias, donde se analizará su procedencia. Si fuere procedente, se aplicará una multa dentro del rango de la máxima legal y se notificará conforme a los artículos del párrafo siguiente. En el caso contrario, se dejará sin efecto y se archivará.
