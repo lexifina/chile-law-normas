@@ -1,0 +1,3 @@
+AUTORIZA PRIMER AUMENTO DE TIRADA DE SELLOS QUE INDICA
+Núm. 1.079 exenta.- Santiago, agosto 12 de 1992.- Vistos y considerando: el DFL No. 10, de Telecomunicaciones; la Resolución Exenta No. 698, del 01 de agosto de 1990, que autorizó la emisión postal ordinaria "Presidentes de Chile", que se requiere contar con sellos postales ordinarios de los valores faciales que se indican, que resulta conveniente para los intereses de la Empresa: la Resolución No. 55, de 1992, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la Resolución No. 453, de 1985, de la Empresa, dicto la siguiente:
+Resolución:
