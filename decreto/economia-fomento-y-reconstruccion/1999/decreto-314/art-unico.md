@@ -1,0 +1,2 @@
+Artículo único.- Las resoluciones del Subsecretario de Economía, Fomento y Reconstrucción que autoricen la existencia legal de las cooperativas, aprueben la reforma de sus estatutos o su disolución voluntaria, declaren su disolución forzada y declaren su disolución por el vencimiento del plazo de su existencia, podrán publicarse en extracto en el Diario Oficial.
+El señalado extracto deberá indicar el nombre de la cooperativa, la materia de la resolución y el número y fecha de la resolución respectiva.
