@@ -1,0 +1,9 @@
+Ejecutar el Acuerdo Nº 31, de 6 de junio de 1997, del Consejo Directivo de la Comisión Nacional del Medio Ambiente, en que se delegan facultades en el Director Ejecutivo de la Comisión Nacional del Medio Ambiente, dentro del sistema de recursos del Sistema de Evaluación de Impacto Ambiental, y que en su parte pertinente es del siguiente tenor:
+"Se acuerda (Acuerdo Nº 31/97, 06/06/97): 1.- Delegar en el Director Ejecutivo de la Comisión Nacional del Medio Ambiente las siguientes facultades, dentro del sistema de recursos del Sistema de Evaluación de Impacto Ambiental:
+a) Resolver sobre la admisibilidad y/o inadmisibilidad de las reclamaciones presentadas para ser resueltas por el Consejo Directivo, considerando lo dispuesto en el artículo 43, incisos 2 y 3, y artículo 47 inciso 1 del Reglamento del Sistema de Evaluación de Impacto Ambiental.
+b) Requerir de la autoridad que hubiere dictado la resolución impugnada, así como de los órganos de la administración del Estado competentes en la evaluación del estudio de impacto ambiental de que se trate, la información y antecedentes que estime necesarios para la adecuada resolución de la reclamación.
+c) Requerir del titular del proyecto o actividad la información y antecedentes que estime necesarios para la adecuada resolución de la reclamación.
+d) Remitir, cuando corresponda, los antecedentes relativos a la presentación al Consejo Consultivo de la Comisión Nacional del Medio Ambiente para que emita su opinión.
+e) Efectuar las notificaciones que sean necesarias respecto de las facultades que se le delegan.
+f) Efectuar las notificaciones por carta certificada de la resolución de este Consejo Directivo que resuelva las reclamaciones presentadas.
+2.- En caso de ausencia, por cualquier causa, del Director Ejecutivo en quien se delegan las facultades anteriores, éstas serán ejercidas por su subrogante legal".
