@@ -1,0 +1,2 @@
+1° Nómbrase, a contar del 01 de enero de 1991, en el cargo de Director Ejecutivo del Fondo de Solidaridad e Inversión Social (FOSIS), a don Patricio Fernández Seyler, ingeniero civil (RUT 3.695.993-2), quien por razones impostergables del servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2° Impútese el gasto que demande el presente Decreto Supremo a la partida 21, capítulo 02, programa 01, subtítulo 21-01-001 "Personal de Planta", del presupuesto del Fondo de Solidaridad e Inversión Social.
