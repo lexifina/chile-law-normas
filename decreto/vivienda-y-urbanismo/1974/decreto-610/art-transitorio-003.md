@@ -1,0 +1,2 @@
+ARTICULO 3° Si los actos o contratos a que se refiere el artículo precedente, no obstante haberse formalizado sin reajustabilidad, se hubiesen apartado del régimen no reajustable establecido en este reglamento, les será aplicable la modificación de pleno derecho establecida en dicho artículo.
+Los dividendos pagados hasta que empiece a regir el nuevo servicio no reajustable, lo destinarán las instituciones acreedoras a amortizar extraordinariamente la deuda conforme lo establecido en el artículo precedente.

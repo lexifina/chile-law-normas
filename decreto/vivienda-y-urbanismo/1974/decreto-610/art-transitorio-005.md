@@ -1,0 +1,1 @@
+ARTICULO 5° Las instituciones acreedoras podrán consolidar los dividendos en mora devengados hasta el mes anterior a aquel en que se inicie el cobro de las deudas conforme a las modalidades de este reglamento, o postergar su cobro hasta el final de la deuda.
