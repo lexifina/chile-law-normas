@@ -1,0 +1,7 @@
+CONCEDE PENSION, POR GRACIA, A PERSONAS QUE INDICA
+Santiago, 6 de enero de 1999.- Hoy se decretó lo que sigue:
+Núm. 25.- Visto: Lo dispuesto en el Art. 32, Nº 13, de la Constitución Política de la República de Chile, en la ley Nº 18.056, el Informe favorable emitido en reunión de fecha 3 de diciembre de 1998, de la Comisión Especial, creada por decreto supremo Nº 1.928, de 1981, de Interior, y
+Considerando:
+Que las siguientes personas: Fresia Cristina Astica Cisterna, María Cumiquir Ñancupán, Julio Heriberto Pizarro Fernández, Ana Irene Pizarro Vidal, Tabita Rosa Salazar Leiva, María Alicia Salazar Villanueva, Carlos Heriberto Reyes Caroca, Omar Augusto Sepúlveda Villacura, María Eliana Soto Soto, Rosa Amaya Téllez Gatica, Jacqueline de las Mercedes Vargas Quintanilla, Robert Mauricio Iturra Gaete, se encuentran en la situación prevista en el Art. 2º, letra c), de la ley Nº 18.056.
+Que las siguientes personas: Francisca de las Nieves Barra Concha, Sylvia Angélica Baronti Barella, Waldo Ulises Cortés Castro, Armando Ebensperger Garay, Iris del Carmen Gacitúa Escobar, Iris de las Mercedes Rebolledo Pérez, Luis Custodio Roga Domínguez, Constanza Teresa Téllez Téllez, Daniela Nicol Quintana Téllez, Bernardo Raúl Quintana Téllez, Romina Luiwina Quintana Téllez, Valeska Alondra Troncoso Alvarez, Adriana Josefina del Carmen Villegas Osorio, se encuentran en la situación prevista por el Art. 6º, de la ley Nº 18.056, la que ha sido debidamente calificada y en uso de la facultad privativa que la disposición citada me confiere,
+D e c r e t o:
