@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y Publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Mónica Madariaga Gutiérrez, Ministro de Justicia.- Sergio Fernández Fernández, Ministro del Interior.- Enrique Seguel Morel, Teniente Coronel, Ministro de Hacienda Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Le saluda atentamente.- Francisco José Folch Verdugo, Subsecretario de Justicia.
