@@ -6,7 +6,7 @@ PARRAFO III Del Personal, sus Obligaciones y Responsabilidades
 PARRAFO IV De la Preparación y Expendio de Productos Farmacéuticos
 PARRAFO V Del Horario de Atención y Turnos
 TITULO III De las Droguerías
-TITULO IV De los Almacenes Farmacéuticos
+TITULO IV De los Almacenes Farmacéuticos y de los Almacenes Farmacéuticos Complementarios
 PARRAFO I
 PARRAFO II Del Personal, sus Obligaciones y Responsabilidades
 TITULO V De los Botiquines
