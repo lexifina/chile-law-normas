@@ -1,0 +1,1 @@
+ARTICULO 60º: Tipos de faltas o infracciones. Las faltas o infracciones al contrato se clasificarán en menos graves, graves y gravísimas según determinen las bases respectivas. La aplicación de las sanciones por tales faltas se ajustará a la ley 19.718 y a las bases de licitación.
