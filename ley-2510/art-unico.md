@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Para el pago del impuesto de patentes, en conformidad a lo dispuesto en el art. 2º de la lei de 22 de Diciembre de 1866, el departamento de Temuco pertenecerá al segundo órden de los espresados en dicho artículo.
