@@ -1,0 +1,1 @@
+ARTICULO SEGUNDO: Apruébanse los planos de la Reserva Nacional Pingüino de Humboldt, los que quedarán archivados en las oficinas de la Corporación Nacional Forestal y en el Ministerio de Bienes Nacionales.
