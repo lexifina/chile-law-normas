@@ -1,1 +1,1 @@
-Art. 95. Las funciones de Director de Pavimentación Rural, serán desempeñadas por el Director del Alcantarillado de Santiago, mientras este último cargo sea servido por la persona que actualmente lo desempeña.
+Art. 95.o DEROGADO
