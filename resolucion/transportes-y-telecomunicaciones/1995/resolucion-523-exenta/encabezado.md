@@ -1,0 +1,4 @@
+PROHIBE CIRCULACION DE VEHICULOS MOTORIZADOS POR LA RUTA 68, ENTRE EL KM. 14 Y EL TUNEL ZAPATA, LOS DIAS, HORARIOS Y SENTIDOS QUE INDICA
+Núm. 523 exenta.- Santiago, 4 de diciembre de 1995.- Visto: Lo dispuesto en la Ley N° 18.059; la Ley N° 18.290, artículo 118°, y la Resolución N° 59/85, del Ministerio de Transportes y Telecomunicaciones.
+Considerando: El Oficio N° 88/95 de la Oficina de Coordinación del Ministerio de Transportes y Telecomunicaciones, en que se solicita autorización para suspender el tránsito de vehículos en la Ruta 68, los días 7 y 8 de diciembre de 1995, de acuerdo a una programación horaria, con motivo de la celebración de la festividad religiosa "Inmaculada Concepción de María", a efectuarse en el Santuario de Lo Vásquez, la que lleva consigo un masivo desplazamiento de peatones y ciclistas que peregrinarán por dicha vía.
+R e s u e l v o:
