@@ -1,0 +1,56 @@
+1.- Autorízase la circulación en los días sábado en las tardes, domingo y festivos a los vehículos asignados a la Dirección de Vialidad, que a continuación se individualizan:
+-Vehículo : Camioneta
+-Marca : Chevrolet
+-Modelo : Luv. 2.300
+-Año : 1994
+-Color : Blanco
+-Motor : 294687
+-R.N.V.M. : LE-5193-9
+-Patente : LE-5193
+-Sigla : 01-KDCH-449
+-Vehículo : Camioneta
+-Marca : Chevrolet
+-Modelo : Luv. 2.300
+-Año : 1994
+-Color : Blanco
+-Motor : 290899
+-R.N.V.M. : LE-5007-K
+-Patente : LH-5007
+-Sigla : 06-KDCH-466
+-Vehículo : Camioneta
+-Marca : Chevrolet
+-Modelo : Luv. 2.300
+-Año : 1994
+-Color : Blanco
+-Motor : 290893
+-R.N.V.M. : LE-5000-2
+-Patente : LE-5000
+-Sigla : 03-KDCH-454
+-Vehículo : Camioneta
+-Marca : Chevrolet
+-Modelo : Luv. 2.300
+-Año : 1994
+-Color : Blanco
+-Motor : 294692
+-R.N.V.M. : LE-5004-5
+-Patente : LE-5004
+-Sigla : 04-KDCH-472
+-Vehículo : Station Wagon
+-Marca : Ford
+-Modelo : Chateau Econoline C/Wagon
+-Año : 1994
+-Color : Azul Metálico
+-Motor : 32084
+-R.N.V.M. : LH-8412-1
+-Patente : LH-8412
+-Sigla : 00-KFFO-606
+-Vehículo : Camioneta
+-Marca : Chevrolet
+-Modelo : Luv. 2.300
+-Año : 1994
+-Color : Blanco
+-Motor : 290888
+-R.N.V.M. : LE-4982-9
+-Patente : LE-4982
+-Sigla : 05-KDCH-464
+2.- Exímese a los vehículos individualizados anteriormente de la obligación de llevar pintado el disco fiscal, a que se refiere el artículo Nº 3º del decreto ley Nº 799 de 1974.
