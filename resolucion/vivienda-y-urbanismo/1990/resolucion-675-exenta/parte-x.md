@@ -1,0 +1,2 @@
+Modifícase la resolución exenta No. 383, de este Ministerio, de 1990, en el sentido de sustituir la frase incluida en el cuerpo resolutivo: 2U, un total ascendente a 390 UF para la atención de reclamaciones interpuestas por postulantes del tercer llamado 1989", por la siguiente frase:
+"y, un total ascedente a 390 UF para la atención de reclamaciones interpuestas por postulanges del segundo llamado 1989".
