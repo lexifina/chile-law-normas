@@ -1,0 +1,3 @@
+ESTABLECE ATENCION PREFERENTE A DAMNIFICADOS QUE INDICA, PARA LA ASIGNACION Y VENTA DE VIVIENDAS QUE SEÑALA, EN LAS CONDICIONES QUE EXPRESA
+Santiago, 25 de Julio de 1991.- Hoy se decretó lo que sigue:
+Núm. 86.- Vistos: El D.S. N° 140, (V. y U.), de 1990, que reglamenta los Programas de Viviendas Progresivas; la Ley N° 16.282, cuyo texto refundido fue fijado por D.S. N° 104, de Interior, de 1977, y en especial lo dispuesto en su artículo 19°, en su texto reemplazado por el artículo 1° de la Ley N° 18.522; los decretos supremos N° 513 y N° 524, ambos de Interior, de 1991; el artículo 21 inciso cuarto de la Ley N° 16.391 y las facultades que me confiere el artículo 32 número 8° de la Constitución Política de la República de Chile, Decreto:
