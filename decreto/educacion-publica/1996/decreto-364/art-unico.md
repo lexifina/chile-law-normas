@@ -1,0 +1,1 @@
+Artículo único: Decláranse Monumento Histórico la Capilla y la Casa del Capataz del ex-fundo El Manzano, ubicado en la localidad del mismo nombre, comuna de San José de Maipo, Provincia Cordillera, Región Metropolitana.
