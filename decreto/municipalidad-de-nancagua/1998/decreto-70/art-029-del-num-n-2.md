@@ -1,0 +1,1 @@
+Art. 29º Sólo estarán exentas del pago de los derechos municipales por concesiones, permisos o servicios, las actividades o acciones de beneficencia, de culto religioso, de promoción de intereses comunitarios, de difusión cultural, artística o deportiva, previa autorización del Concejo Municipal.
