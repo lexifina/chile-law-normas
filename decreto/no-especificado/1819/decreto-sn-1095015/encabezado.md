@@ -1,0 +1,3 @@
+Clases i valores del papel sellado
+Nuevo reglamento de las clases i valores que debe tener en el Estado de Chile el papel sellado segun lo acordado por el Excmo. Senado.
+Convencido el Senado de que una de las principales obligaciones del Gobierno para con los pueblos es administrarles justicia, removiendo los obstáculos i trabas que pueden hacer difícil o penosa su administracion: deseando aliviar a la parte mas aflijida del Estado (que lo son los litigantes) de los gravámenes que recaen sobre la necesidad en que se ven de implorar la proteccion de los majistrados i tratando de conciliar en cuanto sea posible con estos principios el lucro que adquiere el Erario en el espendio del papel sellado, ordena se observen inviolablemente los artículos siguientes:
