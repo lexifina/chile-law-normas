@@ -1,0 +1,1 @@
+Por decreto exento Nº1.110, de fecha 23 de diciembre de 1998 del Ministerio de Educación, se reemplazaron a contar del año 1999, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Andrés Bello, que fueran aprobadas por decreto exento Nº427 del 28 de diciembre de 1990.
