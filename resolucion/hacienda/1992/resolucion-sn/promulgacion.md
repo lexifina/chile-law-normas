@@ -1,0 +1,1 @@
+Anótese, notifíquese y publíquese, la exención de don Tomás Orlando Valenzuela Basualto, respecto a la Retención del 1096 de Impuesto por las Ventas de Trigo, conforme al Nº 8 de la Res. Ex.3.381 de 05.11.91, y publicada en el D.O. el 11.11.91.- Pedro Carrión, Fiscalización.
