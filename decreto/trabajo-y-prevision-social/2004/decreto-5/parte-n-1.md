@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar del personal de la Empresa de los Ferrocarriles del Estado, aprobado por el D.S. Nº 68, de 1986, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
