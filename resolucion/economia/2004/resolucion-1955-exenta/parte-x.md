@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.955, de 21 de julio de 2004, de esta Subsecretaría, autorízase a PESQUERA QURBOSA UNO S.A., para continuar desarrollando las actividades pesqueras autorizadas mediante resoluciones citadas en visto a Pesquera Qurbosa S.A., con la nave "Rapa Nui", en virtud de la escritura pública y disposiciones legales citadas en visto.
