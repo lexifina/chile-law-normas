@@ -1,0 +1,7 @@
+CONCEDE PREMIOS A LA EXCELENCIA DOCENTE AÑO 2002 A PROFESIONALES DE LA EDUCACION QUE INDICA
+Núm. 14.361 exenta.- Santiago, 29 de noviembre de 2002.- Considerando:
+Que, de acuerdo a lo previsto en el Reglamento del Premio a la Excelencia Docente, aprobado por decreto supremo de Educación Nº445 de 1997, modificado por decreto supremo de Educación Nº156, de 2002, se ha dado cumplimiento al proceso de selección de postulantes a dicho Premio en todas las regiones del país;
+Que, las trece Comisiones Regionales de Evaluación han elevado a nuestra consideración los correspondientes Informes fundados recomendando la asignación del Premio a la Excelencia Docente año 2002 a determinados postulantes sobre la base de los antecedentes presentados, los criterios de selección establecidos y la cantidad de premios asignados a cada región;
+Que, conforme lo establecido en el señalado reglamento corresponde a la Ministro de Educación conceder los premios a 50 profesionales de la educación del país, sobre la base de las recomendaciones formuladas por las distintas comisiones de evaluación; y
+Visto: Lo dispuesto en las leyes Nº 18.956 y 19.774, ítem 09-01-02-25-31-201; decreto supremo de Educación Nº445 de 1997; modificado por decreto supremo de Educación Nº 156 de 2002, resolución exenta Nº6.315 de 1997 de Subsecretario de Educación; y en la resolución Nº520 de 1996 de la Contraloría General de la República y sus modificaciones,
+R e s u e l v o:
