@@ -1,0 +1,6 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA, DE PROPIEDAD DE LA UNIVERSIDAD DE TALCA
+Núm. 375 exento.- Santiago, 19 de junio de 2001.- Considerando:
+Que, las autoridades y las diversas Unidades de la Universidad de Talca requieren disponer en forma permanente de vehículos motorizados, sin restricciones, que les permitan cumplir con las funciones que les han sido encomendadas, tales como actividades de extensión, investigación, prácticas profesionales y otras similares con eficiencia, oportunidad y seguridad;
+Que, la Universidad de Talca desarrolla su labor principalmente en la Región del Maule y también en otras regiones del país, por lo que es necesario mantener vehículos en circulación durante los días sábado en la tarde, domingo y festivos, sin disco distintivo, y;
+Visto: Lo dispuesto en el decreto ley Nº 799 de 1974; D.F.L. Nº 12-2345 de 1979; artículo 14º de la ley Nº 18.267; decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19 de 2001; Ord. Ext. Nº 019/01, de 8 de junio de 2001, del Rector de Talca; Dictamen Nº 36.835 de 1982 y resolución Nº 520, de 1996, ambos de la Contraloría General de la República y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile;
+D e c r e t o:
