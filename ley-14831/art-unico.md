@@ -1,0 +1,1 @@
+"Artículo único. Condónanse los impuestos a las compraventas establecidos en la ley 12.120 y los respectivos intereses y multas, adeudados por los agricultores por las ventas de aceitunas efectuadas po ellos en los años 1960 y anteriores".
