@@ -1,0 +1,3 @@
+1.- Establécese, como medidas de salvaguardia, una sobretasa arancelaria ad-valorem provisional de 48% a la importación de mezclas de aceites comestibles, clasificadas en el código arancelario 1517.9000, del Sistema Armonizado Chileno.
+2.- Las medidas de salvaguardia provisional que se establecen mediante el presente decreto regirán desde la fecha de su publicación en el Diario Oficial y no excederán del término de doscientos días.
+3.- Corresponderá al Servicio Nacional de Aduanas adoptar las medidas conducentes a controlar la correcta aplicación de las medidas de salvaguardia establecidas por este decreto.
