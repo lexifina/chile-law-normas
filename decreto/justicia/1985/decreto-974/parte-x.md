@@ -1,0 +1,1 @@
+Declárase que de conformidad a las reformas de estatutos aprobadas por el Decreto No. 981, de 28 de septiembre de 1982, la entidad denominada "Sociedad Benéfica Provincia de Logroño", con domicilio en la provincia de Santiago y personalidad jurídica vigente concedida por decreto supremo No. 1.709, de 23 de agosto de 1920, pasó a denominarse "Sociedad Benéfica La Rioja".
