@@ -1,0 +1,1 @@
+Artículo 2°.- El decreto supremo que dicte el Presidente de la República declarará instalados los Tribunales Agrarios dentro de un plazo no inferior a 15 días, contado desde su publicación en el Diario Oficial.
