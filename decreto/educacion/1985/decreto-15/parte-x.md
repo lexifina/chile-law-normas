@@ -1,0 +1,2 @@
+Desígnase por un período de dos años a contar desde esta fecha como representante del Ejército de Chile ante el Consejo de Calificación Cinematográfica, al Coronel señor Gustavo Abarzúa Rivadeneira, en reemplazo del Brigadier señor René González Coderch, quien cesa a contar igual fecha por motivo de necesidades institucionales.
+Por razones de buen servicio el Coronel señor Abarzúa, asumirá de inmediato sus funciones.
