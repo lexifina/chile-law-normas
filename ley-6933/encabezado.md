@@ -1,0 +1,4 @@
+Ley núm. 6.933
+LIBERA DE LOS DERECHOS QUE SE INDICAN, LA INTERNACION DE DIVERSAS MERCADERIAS DESTINADAS AL SERVICIO DEL CUERPO DE BOMBEROS DE COQUIMBO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
