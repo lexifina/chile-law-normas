@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Padres y Amigos de Niños con Enfermedades Oncológicas", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 24 de junio de 1996 y 26 de febrero de 1997, ambas otorgadas en la Notaría Pública de Concepción, de don Juan Espinosa Bancalari.
