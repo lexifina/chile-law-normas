@@ -1,3 +1,1 @@
-Y teniendo presente que el H. Congreso Nacional ha desechado las observaciones formuladas por el Presidente de la República a los artículos 4°, 28°, 32° y 38° del proyecto de ley que precede e insistido en su aprobación, de acuerdo con el artículo 54° de la Constitución Política del Estado, promúlguese y llévese a efecto como ley de la República.
-Santiago, primero de Octubre de mil novecientos setenta.- EDUARDO FREI MONTALVA.- Eduardo León Villarreal.- Andrés Zaldívar Larraín.- Patricio Rojas Saavedra.- Alejandro Hales Jamarne.- Sergio Ossa Pretot.- Eugenio Celedón Silva.- Máximo Pacheco Gómez.
-Lo que transcribo a U. para su conocimiento.- Saluda a U.- Alvaro Covarrubias B., Subsecretario de Previsión Social.
+Santiago, primero de octubre de mil novecientos setenta.- EDUARDO FREI MONTALVA.- Eduardo León.- Andrés Zaldívar.- Patricio Rojas.- Alejandro Hales.- Sergio Ossa.- Eugenio Celedón.- Máximo Pacheco.
