@@ -1,0 +1,4 @@
+CONCEDE PENSION, POR GRACIA, A DOÑA ANGELA ANDREA, DON ALVARO LEONARDO, DOÑA NATALIA MONSERRAT Y DON SEBASTIAN ANDRES LABRAS LOPEZ
+Santiago, 10 de Agosto de 1989.- Hoy se decretó lo que sigue:
+Núm. 1.312.- Visto: Lo dispuesto en el Art. 32 No. 13, de la constitución Política de la República de Chile, en la Ley No. 18.056, el informe favorable emitido en reunión de fecha 12 de Julio de 1989, de la comisión Especial, creada por decreto Supremo No. 1.928, de 1981, de Interior, y Considerando: que los menores, doña Angela Andrea, don Alvaro Leonardo, doña Natalia Monserrat y don Sebastián Andrés Labra López, se encuentran en la situación prevista en el Art. 6°, de la Ley No. 18.056, la que ha sido debidamente calificada y en uso de la facultad primitiva que la disposición citada me confiere.
+Decreto:
