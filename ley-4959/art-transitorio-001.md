@@ -1,0 +1,1 @@
+Artículo 1.o Las disposiciones de la presente ley se aplicarán también a los deudores que hayan incurrido, con anterioridad a ella en las sanciones que establece el artículo 12, de la ley número 4.180, modificada por la ley número 4.523.
