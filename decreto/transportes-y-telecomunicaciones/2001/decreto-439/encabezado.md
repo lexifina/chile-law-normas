@@ -1,0 +1,12 @@
+MODIFICA CONCESION DE SERVICIO INTERMEDIO DE TELECOMUNICACIONES A CHILESAT REDES S.A.
+Santiago, 10 de septiembre de 2001.- Con esta fecha se ha decretado lo que sigue:
+Núm. 439.- Vistos:
+a) El decreto ley Nº 1.762 de 1977.
+b) La ley Nº 18.168 de 1982, Ley General de
+Telecomunicaciones.
+c) El artículo 1º de la ley Nº 16.436 de 1966.
+d) El Nº 1 del artículo 3º del párrafo III de la resolución Nº 55 de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución Nº 520, de 1996, ambas de la Contraloría General de la República.
+e) El decreto supremo Nº 255 de 1992, del Ministerio de Transportes y Telecomunicaciones.
+f) Resolución exenta Nº 263 de 23.02.2001, del Ministerio de Transportes y Telecomunicaciones.
+Considerando: La solicitud de modificación ingreso Subtel Nº 18.567 del 04.05.2001,
+D e c r e t o:
