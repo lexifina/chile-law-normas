@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los Artículos 1°, 3° 45° 46° y 50° del estatuto de la Junta de Vecinos "Villa Alessandri", Unidad Vecinal N° 16, (ex-1), Comuna de Estación Central, (ex Maipú), aprobados por Decreto Supremo de Interior N° 525 de 1970, y publicarlos en el Diario Oficial N° 27.685 de 1970, Expediente 330/70, Región Metropolitana.
