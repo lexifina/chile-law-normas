@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Típica la Plaza de Los Héroes de la ciudad de Rancagua, Provincia de Cachapoal, VI Región del Libertador Bernardo O'Higgins y su entorno, delimitado por el polígono A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, A, del plano que se adjunta y que forma parte del presente decreto.
