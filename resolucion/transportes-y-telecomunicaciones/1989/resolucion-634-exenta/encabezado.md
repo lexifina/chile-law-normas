@@ -1,0 +1,3 @@
+MODIFICA TARIFAS DE LA RESOLUCION No. 686, DE 1988, EN LO RELATIVO A VEHICULOS AUTOMOTRICES DE TRANSPORTE VIAL
+Núm. 634 exenta.- Valparaíso, 27 de Octubre de 1989.- Vistos: El Inciso 4° del Artículo 56, del DS No. 198 del 10.09.81, publicado en el Diario Oficial de fecha 23.11.81.- lo dispuesto en la Resolución No. 250 de fecha 21.12.81, del Sr. Director de la Empresa Portuaria de Chile; la conveniencia de agilizar, a través del incentivo tarifario, el retiro de automóviles que congestionen el recinto portuario; y en uso de las facultades que son propias en mi calidad de Administrador del Puerto de Valparaíso, dicto la siguiente
+Resolución:
