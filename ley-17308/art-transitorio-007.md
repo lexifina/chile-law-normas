@@ -1,0 +1,1 @@
+ARTICULO 7°.- Sin perjuicio de lo dispuesto en el artículo 113 del DFL. N° 251, de 1931, la Superintendencia podrá autorizar a las sociedades existentes a la fecha de vigencia de esta ley para que acuerden que la opción a que se refiere dicho artículo pueda recaer en acciones de otra sociedad que figuren en sus activos.

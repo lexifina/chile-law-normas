@@ -1,0 +1,1 @@
+ARTICULO 9°.- Las acciones que distribuyan las sociedades anónimas en cumplimiento de lo dispuesto en el inciso tercero del artículo 3° transitorio y que pertenezcan a otra sociedad anónima y figuren en sus activos, no formarán parte de la renta bruta global a que se refiere el artículo 45, N° 1, de la Ley sobre Impuesto a la Renta, respecto del accionista que las percibe.".
