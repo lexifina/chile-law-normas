@@ -1,0 +1,1 @@
+Artículo 2.- Las solicitudes para integrar imposiciones atrasadas en el Servicio de Seguro Social y en la Caja de Previsión de Empleados Particulares, presentadas con anterioridad a la vigencia de este decreto ley, continuarán tramitándose y serán resueltas en conformidad a la legislación vigente a la fecha de su presentación.
