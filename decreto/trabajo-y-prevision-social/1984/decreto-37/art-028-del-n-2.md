@@ -1,0 +1,1 @@
+Artículo 28°.- El monto de estos créditos, su tasa de interés y el plazo de amortización se ajustará a la Tabla que para tal efecto fije la Junta, sin perjuicio de lo expuesto en el Artículo 30 de este Reglamento.

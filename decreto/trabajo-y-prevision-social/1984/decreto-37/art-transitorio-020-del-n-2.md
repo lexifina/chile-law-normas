@@ -1,0 +1,1 @@
+Artículo 2°.- Los actuales afiliados al Servicio de Bienestar del Servicio de Registro Civil e Identificación, mantendrán su antigüedad y calidad como tales, para todos los efectos del presente Reglamento.

@@ -1,0 +1,1 @@
+Artículo 1°.- Mientras se mantenga la vigencia del decreto ley N° 49, de 1973, no tendrán aplicación las disposiciones contenidas en los artículos 14, 15, 16, 17 y 18 del presente Reglamento: Durante dicho lapso, las atribuciones y obligaciones que el presente Reglamento confiere a la Junta serán ejercidas por el Director del Servicio de Registro Civil e Identificación.
