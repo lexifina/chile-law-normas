@@ -1,0 +1,1 @@
+Por Decreto N° 1.131, de 1986, se aprobó una modificación al convenio de traspaso de la Escuela Básica D-611, de Puente Alto, aprobado por Decreto N° 4.798, de 1981, que incide en la cláusula sexta, relativa al bien raíz
