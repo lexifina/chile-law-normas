@@ -1,0 +1,3 @@
+Artículo 22º Son elementos de publicidad y/o propaganda emplazados al interior de propiedades privadas, visibles desde la vía pública:
+1.- Los letreros adosados luminosos, iluminados o no luminosos, emplazados al interior de galerías comerciales, dentro de los vanos o los espacios destinados a publicidad.
+2.- Los postes, totems, letreros adosados, monumentales, luminosos, iluminados o no luminosos, emplazados al interior de predios particulares, que sean visibles desde la vía pública, debiendo cumplir dichos elementos con lo establecido en la Ley y Ordenanza General de Urbanismo y Construcciones y en la Ordenanza del Plan Regulador Comunal.
