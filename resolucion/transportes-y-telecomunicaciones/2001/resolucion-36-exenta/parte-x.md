@@ -1,0 +1,3 @@
+1º Prohíbese la circulación de todo vehículo motorizado, por la Avda. Américo Vespucio entre las calles Forestal y Pedro Fontova, desde el día 29 de enero de 2001 y hasta la finalización de las obras de diseño que impidan la libre circulación de los vehículos motorizados por esa vía.
+2º El ejecutor de la obra deberá dar estricto cumplimiento a los planes de desvíos aprobados por las distintas instituciones, pudiendo únicamente modificarla con la autorización expresa de esta Secretaría Regional.
+3º Carabineros de Chile dispondrá de las medidas necesarias que aseguren el buen desplazamiento de peatones y vehículos, así como el cumplimiento de las disposiciones contenidas en la presente resolución.
