@@ -1,0 +1,1 @@
+El que suscribe al dirijirse al señor Presidente provisorio de la República, tiene la honra de saludarle con las consideraciones de su alto aprecio.- Fernando Errázuriz, presidente.- Ignacio Molina, secretario.
