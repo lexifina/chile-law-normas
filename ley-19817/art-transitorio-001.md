@@ -1,0 +1,1 @@
+Artículo 1º.- Mientras no se dicten las normas reglamentarias a que se refiere el nuevo texto del artículo 68 de la ley Nº 10.336, fijado por esta ley, continuarán aplicándose las disposiciones contenidas en el Título V del señalado cuerpo legal.
