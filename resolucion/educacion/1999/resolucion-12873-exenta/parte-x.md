@@ -1,0 +1,1 @@
+Por resolución exenta de Educación Nº12.873 de 29 de diciembre de 1999, se ha aprobado, al ''Saint George's College'', comuna de Vitacura, Región Metropolitana, plan de estudio para segundo año de Enseñanza Media, el que se aplicará a partir del año escolar 2000.
