@@ -1,0 +1,1 @@
+2.º Se declara que las mercaderías introducidas por la vía marítima en el departamento de Arica están afectas durante el presente año al pago de la contribucion de mojonazgo y sisa establedidas por las leyes números 1,738, de 26 de julio de 1905, i 1,910, de 16 de enero de 1907.
