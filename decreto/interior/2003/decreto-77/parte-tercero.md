@@ -1,0 +1,1 @@
+Artículo tercero: La Comisión deberá elaborar un informe anual público sobre las materias señaladas en el artículo anterior para su presentación al Presidente de la República, sin perjuicio de los informes, recomendaciones o indicaciones periódicas que formule la Comisión sobre las mismas materias.
