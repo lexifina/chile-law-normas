@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Casa Acogida CA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de enero y 18 de junio de 1990, otorgadas ante los Notarios Públicos de Santiago, don Víctor Manuel Correa Valenzuela y don Clemente Silva Clares, suplente del anterior, respectivamente.
