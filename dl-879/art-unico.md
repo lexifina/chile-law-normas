@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el acuerdo modificatorio al acuerdo sobre el Oleoducto de Yacimientos Fiscales Petrolíferos y Fiscales Bolivianos de Sica Sica-Arica, a su paso por territorio chileno, concertado por cambio de notas reversales en Santiago, con fecha 4 de Diciembre de 1974.
