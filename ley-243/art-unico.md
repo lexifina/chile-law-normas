@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Sociedad Musical de Ovalle el permiso requerido por el artículo 556 del Código Civil, para que pueda conservar por treinta años la propiedad de un bien raiz que posee en la calle Vicuña Mackenna de dicha ciudad.
