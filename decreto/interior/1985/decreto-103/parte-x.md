@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo N° 1.098, de 18 de Octubre de 1984, de Interior, que acepta la renuncia voluntaria al cargo de Alcalde de la Municipalidad de Andacollo, en el sentido que el nombre del Alcalde es "Renato Romero Gallegos".
