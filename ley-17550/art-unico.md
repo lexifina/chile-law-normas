@@ -1,0 +1,2 @@
+"Artículo único.- Autoriza a la Corporación de la Vivienda para transferir, a título gratuito, al Servicio Nacional de Salud los terrenos de su dominio en que está construida la Población "El Santo", de la ciudad de La Serena, para los efectos previstos en las leyes N.°s 16.702 y 16.908.
+La transferencia de dominio de los inmuebles a que se refiere el inciso precedente se efectuará mediante el procedimiento establecido en el artículo 46 de la ley N.° 16.742".
