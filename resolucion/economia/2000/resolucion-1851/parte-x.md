@@ -1,0 +1,1 @@
+Por resolución Nº 1.851, de 18 de agosto de 2000, de esta Subsecretaría, modifícase el numeral 3 de la resolución Nº 874 de 1993, de esta Subsecretaría, que autorizó a SOCIEDAD PESQUERA BIO BIO LIMITADA, para operar la nave ''Lascar'', en el sentido de eliminar en el inciso segundo la frase ''como fauna acompañante de la especie objetivo antes indicada''.
