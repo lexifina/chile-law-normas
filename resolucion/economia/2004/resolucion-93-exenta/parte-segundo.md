@@ -1,0 +1,1 @@
+Artículo segundo: Para los efectos previstos en el artículo anterior, el Departamento elaborará y proporcionará a los interesados a través de sus oficinas, y de su página web www.coopchile.cl, las minutas instructivas destinadas a facilitar la aplicación homogénea de la normativa del Banco Central y el llenado de los respectivos formularios.
