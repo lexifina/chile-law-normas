@@ -1,0 +1,2 @@
+Artículo primero: Concédese, por gracia, a doña Rosa Elena Cid Ramírez, Rut. 4.527.938-3, domiciliada en la comuna de La Pintana, una pensión equivalente a 1.25 ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al item ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
