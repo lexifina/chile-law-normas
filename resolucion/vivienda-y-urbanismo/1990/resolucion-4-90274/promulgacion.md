@@ -1,0 +1,1 @@
+Tómese razón, anótese, comuníquese, publíquese en el Diario Oficial y archivese en el Conservador de Bienes Raíces de Puerto Montt.- Humberto Yáñez Serrano, Secretario Regional Ministerial Vivienda y Urbanismo X Región.
