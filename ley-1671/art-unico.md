@@ -1,0 +1,1 @@
+"Artículo único.- A contar desde la fecha de la presente lei, auméntase a cien pesos ($ 100) mensuales la pension de cincuenta pesos ($ 50) que actualmente disfruta el soldado Francisco González Pacheco, servidor de la campaña Restauradora del Perú en los años 1838-1839.
