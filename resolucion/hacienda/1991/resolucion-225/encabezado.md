@@ -1,0 +1,4 @@
+NOMBRA SUBROGANTES DEL DIRECTOR DE LA DIRECCION REGIONAL METROPOLITANA SANTIAGO SUR
+Santiago, 28 de Junio de 1991.- Esta Dirección Nacional, con fecha de hoy, ha dictado la siguiente resolución:
+Núm. 225.- Vistos: Las necesidades del Servicio; lo dispuesto en el artículo 7°, letra k), de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el artículo primero del DFL. N° 7, de 1980, del Ministerio de Hacienda; lo preceptuado en el artículo 75°, letra a), de la Ley N° 18.834, de 1989, sobre Estatuto Administrativo; y lo establecido en la Resolución N° 600, de 1977, de la Contraloría General de la República, según texto refundido y actualizado por la Resolución N° 1.050, de 1980, del mismo Organismo, y Considerando: Que es necesario actualizar la subrogación para el cargo de Director Regional Metropolitano Santiago Sur,
+Resuelvo:
