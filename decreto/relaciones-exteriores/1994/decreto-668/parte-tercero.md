@@ -1,1 +1,0 @@
-Artículo tercero.- Una copia íntegra y autorizada de la Resolución N° 917, de 6 de Mayo de 1994, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial de la República de Chile.
