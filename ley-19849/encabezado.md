@@ -1,0 +1,3 @@
+PRORROGA LA VIGENCIA DE LA LEY Nº 19.713, ESTABLECE UN NUEVO NIVEL DE PATENTE PESQUERA INDUSTRIAL E INTRODUCE MODIFICACIONES A LA LEY GENERAL DE PESCA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
