@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Rehabilítase al capitan de navío, don Adolfo Rodríguez Reyes, en los derechos que perdió por haber contraido matrimonio sin obtener previamente el permiso requerido por el artículo 1.° del título 51 de la Ordenanza Jeneral del Ejército.
