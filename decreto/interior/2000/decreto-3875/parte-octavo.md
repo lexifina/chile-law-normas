@@ -1,0 +1,1 @@
+Artículo Octavo: Los proyectos podrán contemplar otras fuentes adicionales de financiamiento para su desarrollo. A los recursos económicos a los que opten, pueden sumarse recursos que aporten organizaciones públicas o privadas, personas naturales u otras fuentes.
