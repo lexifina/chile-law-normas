@@ -1,0 +1,2 @@
+''Artículo único.- Intercálese en el artículo 2º de la ley Nº 18.962, Orgánica Constitucional de Enseñanza, a continuación del inciso segundo, el siguiente inciso, nuevo, pasando el inciso tercero a ser cuarto:
+''El embarazo y la maternidad, no constituirán impedimento para ingresar y permanecer en los establecimientos de educación de cualquier nivel. Estos últimos deberán, además, otorgar las facilidades académicas del caso.''.''.
