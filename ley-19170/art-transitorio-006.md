@@ -1,0 +1,1 @@
+ARTICULO 6° TRANSITORIO.- El primer plan de desarrollo, a que se refiere el artículo 7° de esta ley, lo deberá presentar la Empresa dentro del plazo de 180 días contados desde la fecha de publicación de esta ley.
