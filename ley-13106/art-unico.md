@@ -1,0 +1,1 @@
+Artículo único.- Agrégase al final del inciso 1 primero del artículo único de la ley N.o 12,719, suprimiendo el punto la siguiente frase: "y en conformidad a lo dispuesto en el artículo 18 de la ley número 11,986".
