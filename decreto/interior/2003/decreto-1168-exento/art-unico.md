@@ -1,0 +1,1 @@
+Artículo único: Amplíase la autorización otorgada por decreto exento Nº 956, de 28 de mayo de 2003, al vehículo placa patente UY-7131-9, asignado al señor Gobernador Provincial de Chiloé, para que conforme con el artículo Nº 3 del DL 799 de 1974 circule sin disco fiscal.
