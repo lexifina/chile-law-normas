@@ -1,2 +1,0 @@
-Por resolución No. 609, de 12 de Agosto de 1986, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Mario Eugenio Volcke Alvarado, cédula de identidad No.
-10.479.774-1 de Puerto Montt, domiciliado en La Granja, Comuna de Los Muermos, X Región, para instalar y operar un establecimiento de cultivo de Alga Gracilaria sp., en un área de 65.314 m2. de fondo de río, ubicado en un sector de la localidad La Granja, Río Quehuir, Comuna Los Muermos, Provincia de Llanquihue, X Región.
