@@ -1,0 +1,1 @@
+Artículo único.- Abónanse, por gracia, y para el solo efecto de su jubilación, al profesor don Manuel Soto, el tiempo comprendido entre el 1.o de Noviembre de 1910 y el 31 de Marzo de 1913, durante el cual estuvo al servicio de la República en Honduras.
