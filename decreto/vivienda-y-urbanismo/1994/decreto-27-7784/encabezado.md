@@ -1,0 +1,2 @@
+MODIFICA DECRETO N° 27, DE 1994 Santiago, 27 de Diciembre de 1994.- Hoy se decretó lo que sigue:\
+Núm. 197.- Visto: El D.S. N° 27, modificado por los decretos supremos N° 88 y N° 151, todos de Vivienda y Urbanismo, de 1994; la ley N° 16.391, en especial lo previsto en su artículo 21, inciso cuarto, las facultades que me confiere el N° 8° del artículo 32 de la Constitución Política de la República de Chile, D e c r e t o:
