@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por el jefe de estación de San Bernardo, don Ramon Arístegui, se le concede, por gracia, derecho a jubilar con arreglo a la lei de 20 de agosto de 1857, tomando por base el setenta i cinco por ciento del sueldo de que disfruta.
