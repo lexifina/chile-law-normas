@@ -1,6 +1,6 @@
 # Ley 16.617: FIJA ESCALA DE CATEGORIAS, GRADOS Y SUELDOS DE LOS FUNCIONARIOS QUE INDICA. CREA LA CORPORACION DENOMINADA SERVICIO DE BIENESTAR DEL MAGISTERIO Y DE LOS FUNCIONARIOS DEPENDIENTES DEL MINISTERIO DE EDUCACION PUBLICA. DISPONE FONDOS PARA DIVERSAS INSTITUCIONES. MODIFICA IMPUESTOS. MODIFICA LEYES Y DECRETOS CON FUERZA DE LEY QUE SEÑALA. APRUEBA DISPOSICIONES VARIAS. OTRAS MATERIAS.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28580&idVersion=1967-08-12>
-- Date: 1967-08-12 (LeyChile (BCN), versión «Intermedio» vigente desde el 12 de agosto de 1967 (1967-08-12))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28580&idVersion=1968-05-24>
+- Date: 1968-05-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de mayo de 1968 (1968-05-24))
 - Text layer: html
 - Units: 261
