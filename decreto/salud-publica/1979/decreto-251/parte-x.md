@@ -1,0 +1,2 @@
+Modifícase el artículo 120º del Reglamento de Farmacias, Droguerías, Almacenes Farmacéuticos y Botiquines Autorizados, decreto supremo Nº 428/76, en cuanto a que a los Depósitos de Productos Farmacéuticos Veterinarios y a los Depósitos de Productos Farmacéuticos Dentales, no les será aplicable lo dispuesto en la letra C), del artículo 80º, del referido Reglamento.
+Sin embargo, los Directores Técnicos de estos establecimientos los atenderán con la prioridad y durante el tiempo que sea necesario, según las características y complejidad de cada establecimiento.
