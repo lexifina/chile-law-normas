@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Yávar Martin, Coronel de Ejército (R), Ministro de Transportes y Telecomunicaciones subrogante.- Carlos Cáceres Contreras, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Italo Seccatore Gómez, Teniente Coronel, Subsecretario de Telecomunicaciones.
