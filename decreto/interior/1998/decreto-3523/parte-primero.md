@@ -1,0 +1,1 @@
+Artículo primero: Fíjese para el período 1º de enero 1999 - 31 de diciembre 2001 los coeficientes de distribución del 90% del Fondo Común Municipal, y para el período 1º de enero 1999 -31 de diciembre de 1999 los coeficientes de distribución del 10% del Fondo Común Municipal que se indica.
