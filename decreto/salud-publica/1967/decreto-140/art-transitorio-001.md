@@ -1,0 +1,3 @@
+ARTICULOS TRANSITORIOS {Arts. 1-3}
+Artículo 1°- El Consejo General nombrará una Comisión de tres colegiados en cada una de las ciudades de Iquique, Rancagua y Puerto Montt para que proceda a formar el Registro de los nuevos Consejos Regionales que tendrán su sede en dichas ciudades, convoque a elecciones en la oportunidad determinada por el artículo 36° de este Reglamento, y organice y presida las mismas.
+Dichas Comisiones cesarán en sus funciones al proclamar a quienes resulten elegidos, los que pasarán a reemplazar al Comité hasta el momento de su constitución formal como Consejo en la oportunidad establecida por el artículo 49° de este Reglamento.
