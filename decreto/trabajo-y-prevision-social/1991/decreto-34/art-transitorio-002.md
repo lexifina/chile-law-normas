@@ -1,2 +1,0 @@
-ARTICULO 2°.- Al personal de los Centros de Salud y Rehabilitación que pertenezca a una organización de bienestar y que se afilie al Servicio de Bienestar, en un plazo no superior a tres (3) meses a contar de la entrada en vigencia de este Reglamento, se les reconocerá la antigüedad que hubieren tenido en tal organización.
-En todo caso, el personal a que se refiere el inciso anterior, deberá cumplir con los requisitos definidos en el artículo 2°, para poder pertenecer al Servicio.
