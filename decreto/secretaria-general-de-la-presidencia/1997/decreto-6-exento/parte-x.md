@@ -1,4 +1,4 @@
-1.- Autorízase la circulación en días sábados, domingos y festivos, de los siguientes vehículos de dotación del Ministerio Secretaría General de la Presidencia, los que quedarán exentos del uso del disc o distintivo a que se refiere el artículo 3º del D.L. Nº 799 y sus modificaciones:
+1.- Autorízase la circulación en días sábados, domingos y festivos, de los siguientes vehículos de dotación del Ministerio Secretaría General de la Presidencia, los que quedarán exentos del uso del disco distintivo a que se refiere el artículo 3º del D.L. Nº 799 y sus modificaciones:
 Tipo de vehículo : Automóvil
 Marca : Subaru
 Modelo : Legacy 2.2 4WD AT
@@ -39,11 +39,9 @@ Chasis Nº : 300967
 R.N.V.M. : LC-6455-1
 Rol D.A.E. : LC-6455-1
 Placa patente : LC-6455
-2.- Autorízase a los funcionarios que a continuación se individualizan para usar privativamente, en el desempeño de sus funciones, los vehículos señalados en artículo anterior:
-D. Carlos Vergara Doxrud Jefe División de Relaciones
-Políticas e Institucionales.
-D. Eduardo Dockendorff
-Vallejos Jefe División Estudios.
-D. Tegualda Peña Reyes Jefe División Administración
-General.
+2.- Autorízase a los funcionarios que a continuación se individualizan para usar privativamente, en el desempeño de sus funciones, los vehículos señalados en el artículo anterior:
+D. Carlos Vergara Doxrud, Jefe División de Relaciones Políticas e Institucionales.
+D. Eduardo Dockendorff Vallejos, Jefe División Estudios.
+D. Tegualda Peña Reyes, Jefe División Administración General
+D. Carla González Maier, Jefe División Coordinación Interministerial.
 3.- Los vehículos antes señalados podrán ser guardados en los domicilios particulares de los funcionarios ya mencionados, quienes adoptarán los resguardos que sean procedentes.
