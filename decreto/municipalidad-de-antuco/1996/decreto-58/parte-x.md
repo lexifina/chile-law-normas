@@ -1,0 +1,1 @@
+Apruébase el adelanto de la vigencia del reavalúo de los Bienes Raíces No Agrícolas de la Comuna de Antuco, a partir del Segundo Semestre de 1996, de conformidad a lo dispuesto en el Art. 2° de la Ley N° 19.380.
