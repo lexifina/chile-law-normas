@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Modificatorio del Convenio de Facilidades de Tránsito de Personas, Equipajes y Vehículos con Fines Turísticos, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República del Ecuador el 27 de agosto de 1997; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
