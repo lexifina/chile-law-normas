@@ -5,12 +5,10 @@ CAPITULO II
 La circulación vehicular y peatonal debe regularse a fin de que el tránsito se desarrolle en forma fluída, cómoda y segura. Bajo este concepto una de las formas de regulación se ejerce por medio de las señales verticales que, en términos generales, son medios físicos que se emplean para indicar a los usuarios de las vías la forma correcta y segura de transitar por ellas, con el objeto de evitar accidentes y demoras innecesarias.
 2.1.1.Requisitos de las señales
 Toda señal para que pueda cumplir integralmente su objetivo, debe satisfacer los siguientes requisitos mínimos:
-- Ser capaz de cumplir una función necesaria en el
-área donde se instala
+- Ser capaz de cumplir una función necesaria en el área donde se instala
 - debe llamar la atención
 - ser clara y sencilla
-- dar tiempo al usuario para responder a la
-información (u orden) que indica
+- dar tiempo al usuario para responder a la información (u orden) que indica
 - debe infundir respeto.
 2.1.2.Clasificación de las señales
 Se han dividido en tres grupos:
@@ -50,8 +48,7 @@ ii) Dimensiones
 Las siguientes dimensiones son válidas salvo para la señal PARE y la señal CEDA EL PASO.
 Unidades: centímetros (cm).
 Señales circulares
-Las dimensiones mínimas para las señales de forma
-circular son las siguientes:
+Las dimensiones mínimas para las señales de forma circular son las siguientes:
 Zona Urbana:
 Diámetro
 40 cm.
@@ -68,8 +65,7 @@ Cuando las señales circulares van acompañadas de texto dan origen a señales r
 Area Urbana:
 ancho 50 cm.
 altura 75 cm.
-Area Rural, camino pavimentado
-ancho 95 cm.
+Area Rural, camino pavimentado ancho 95 cm.
 altura 140 cm.
 Camino de grava:
 ancho 75 cm.
@@ -80,10 +76,8 @@ La prohibición será indicada con una diagonal, la cual formará un ángulo de 
 Zona Urbana:
 Ancho de la diagonal 4 cm.
 Zona Rural:
-Camino pavimentado
-Ancho de la diagonal 7 cm.
-Camino de grava
-Ancho de la diagonal 6 cm.
+Camino pavimentado Ancho de la diagonal 7 cm.
+Camino de grava Ancho de la diagonal 6 cm.
 iv) Colores
 Fondo blanco, anillo rojo, diagonal roja (cuando corresponda), símbolo y letras negras. El azul y amarillo se usarán en casos específicos.
 v) Leyendas
