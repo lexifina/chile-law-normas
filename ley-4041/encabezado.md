@@ -1,0 +1,3 @@
+LEI NUM. 4,041, QUE CONCEDE RECURSOS AL ERARIO NACIONAL PARA CANCELAR EL DEFICIT POR $ 110.000,000 LEI NUM. 4,041.-
+Por cuanto el Congreso Nacional ha dado su aprobacion al siguiente
+PROYECTO DE LEI:
