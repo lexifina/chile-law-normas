@@ -1,0 +1,1 @@
+Artículo único: Desígnase como representante del Ministro de Economía, Fomento y Reconstrucción en el Consejo de Desarrollo de las Telecomunicaciones a don Rodrigo Tabja Reyes, Rol Unico Tributario N° 8.351.820-0.
