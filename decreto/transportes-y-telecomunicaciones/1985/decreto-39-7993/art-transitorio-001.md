@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS (ARTS. PRI-SEG) PRIMERO Las Escuelas actualmente en funcionamiento deberán adecuarse a los anteriores requisitos en un plazo no superior a 6 meses contados desde la vigencia del presente reglamento.
