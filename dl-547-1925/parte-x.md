@@ -1,0 +1,1 @@
+Apruébase el Tratado para evitar o prevenir conflictos entre los Estados Americanos, fechado en Santiago el 23 de mayo de 1923, suscrito por el Gobierno de Chile, y estiéndase el correspondiente instrumento de ratificacion.
