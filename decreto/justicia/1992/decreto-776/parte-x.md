@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Pensionados del Servicio de Seguro Social de Nacimiento", con domicilio en la provincia de Bío-Bío, Octava Región del Bío-Bío.
+Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 30 de diciembre de 1987, 26 de febrero de 1991 y 19 de marzo de 1992, otorgadas ante el Notario Público de Nacimiento, don Mario Bustamante Pérez.
