@@ -1,0 +1,5 @@
+1º- Declárese norma oficial de la República de Chile, la siguiente norma técnica:
+NCh. 389n. 72. Sustancias peligrosas. Almacenamiento de sólidos, líquidos y gases inflamables. Medidas generales de seguridad.
+2º- Con el presente texto se anula y reemplaza a la norma NCh 56 5ch "Medidas de seguridad en el almacenamiento de materias inflamables", declarada oficial de la República de Chile por decreto Nº 1.314 del Ministerio de Economía, de fecha 30 de Noviembre de 1955.
+3º- Corresponderá, al expresado Instituto Nacional de Normalización publicar una minuta del presente decreto en el Diario Oficial, y el texto íntegro de esta norma en la Revista Chilena de Racionalización, órgano oficial del mencionado instituto.
+4º- El Instituto Nacional de Normalización, deberá enviar tres ejemplares de dicha norma debidamente certificada, su conformidad con el texto oficial a la Contraloría General de la República, y, además, proporcionarla gratuitamente a los organismos fiscales que tengan relación con la materia de que trate".
