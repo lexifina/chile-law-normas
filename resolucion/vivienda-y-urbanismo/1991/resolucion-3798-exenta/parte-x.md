@@ -1,0 +1,2 @@
+1°.- Modifícase la resolución exenta N° 3.500, de este Ministerio, de 1991, en el sentido de reemplazar en el enunciado del número 13 del numeral I; en la letra e) del número 14 del númeral I) y en la letra h) del número 6° del numeral II resolutivo de dicha resolución la expresión "17 de diciembre de 1991", por "27 de diciembre de 1991".
+2°.- Modifícase la resolución exenta N° 3.501, de este Ministerio, de 1991, en el sentido de reemplazar en su número 5° resolutivo la expresión "17 de diciembre de 1991", por "27 de diciembre de 1991".
