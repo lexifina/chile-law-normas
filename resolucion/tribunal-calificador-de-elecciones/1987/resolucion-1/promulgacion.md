@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese y publíquese.- Israel Bórquez Montero, Presidente.- Víctor Manuel Rivas del Canto, Ministro.- Emilio Ulloa Muñoz, Ministro.- Sergio Gutiérrez Olivos, Abogado Miembro.

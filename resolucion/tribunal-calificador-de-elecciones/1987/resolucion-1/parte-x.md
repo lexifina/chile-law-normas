@@ -1,0 +1,1 @@
+Nómbrase a contar desde esta fecha a don Gonzalo Terrazas González, para que sirva el cargo de Secretario Relator del Tribunal Calificador de Elecciones, con las remuneraciones equivalentes al grado 4° Directivo Superior Profesional de la Escala Unica de Sueldos de la Administración Pública.
