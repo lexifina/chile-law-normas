@@ -1,0 +1,8 @@
+CONTRALORIA GENERAL DE LA REPUBLICA CONTRALORIA REGIONAL TARAPACA Unidad Jurídica
+Cursa con alcance resolución afecta Nº 40, de 2001, del Gobierno Regional de Tarapacá
+Nº 2.769.- Iquique, 26 de diciembre de 2001.
+Esta Contraloría Regional ha tomado razón de la resolución del epígrafe, mediante la cual se aprueba el documento denominado "Plan Seccional Alto Hospicio - Alto Molle", por cuanto se han subsanado las observaciones planteadas por esta Entidad de Control en los dictámenes Nº 18.321 de 1999 y 38.872 de 2000.
+Sin perjuicio de lo anterior, se hace presente que, no obstante su denominación de Plan Seccional, el instrumento que se aprueba, corresponde a una modificación del Plan Regulador de Iquique, puesto que en conformidad al artículo 46, del D.F.L. Nº 458/75, del Ministerio de Vivienda y Urbanismo, Ley General de Urbanismo y Construcciones, el plan seccional tiene por objeto detallar lo establecido en un plan regulador comunal, a menos que se trate de una comuna que no cuente con ese instrumento de planificación, lo que no ocurre en la especie.
+De otra parte, en la página 24 de la Memoria se ha entendido como un mero error de transcripción, la falta de mención, entre los cinco sectores que se reconocen allí, del Sector de Desarrollo Habitacional, correspondiente al Plan Social del Ministerio de Vivienda y Urbanismo, puesto que el mismo se desarrolla en la página siguiente bajo el Nº 5.1.
+Con los alcances precedentes se ha tomado razón de la resolución en comento. Saluda atentamente a Ud., Mario Quezada Fonseca, Contralor Regional Tarapacá.
+Al señor Intendente Regional Gobierno Regional de Tarapacá Presente.
