@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el artículo 1º Nº 1 del decreto exento Nº 597, de 1998, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de aumentar en 600 toneladas la cuota global anual de captura de Merluza del sur (Merluccius australis) establecida para el área de pesca denominada Aguas Interiores Norte, la cual se fraccionará de la siguiente manera:
+a) Paralelo 41°28,6' L.S. al límite sur de la X Región: 300 toneladas, a ser extraídas entre el 27 y 30 de diciembre de 1999, ambas fechas inclusive.
+b) Límite norte de la XI Región al paralelo 47° L.S.: 300 toneladas, a ser extraídas entre el 27 y 30 de diciembre de 1999, ambas fechas inclusive.
