@@ -1,0 +1,1 @@
+Acéptase, al Mayor General de Ejército, don Luis Hernán Patricio Serre Ochsenius, la renuncia voluntaria presentada al cargo de Subsecretario de Desarrollo Regional y Administrativo, a contar del 11 de marzo de 1990.
