@@ -1,0 +1,1 @@
+Artículo octavo: Si la deuda se encontrara en cobranza judicial, el deudor podrá acogerse a las disposiciones de este Reglamento hasta antes de verificarse el remate del inmueble respectivo y en tal caso serán de su cargo las costas procesales y personales correspondientes, salvo que el Tribunal dispusiera lo contrario.
