@@ -1,0 +1,1 @@
+Artículo 10.o- Autorízase al Presidente de la República para suplementar hasta la suma de E° 3.000.000 los ítem del Presupuesto vigente con el fin de atender al mayor gasto que significa la aplicación del artículo 27.o de la ley N.o 13.305 y modificaciones posteriores.

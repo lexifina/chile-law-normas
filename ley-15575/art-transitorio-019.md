@@ -1,0 +1,1 @@
+Artículo 19.o- Condónanse las diferencias percibidas indebidamente por empleados y obreros de las Municipalidades, a contar del primer reajuste de sus asignaciones familiares practicado con infracción del artículo 11.o de la ley N.o 10.583.

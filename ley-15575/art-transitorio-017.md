@@ -1,0 +1,1 @@
+Artículo 17.o- Condónanse las multas, intereses y sanciones sobre impuestos que adeudan al Fisco las Municipalidades por la aplicación de la ley N.o 11.766 siempre que éstos sean cancelados dentro del plazo de 90 días contado desde la publicación de la presente ley.

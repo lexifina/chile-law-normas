@@ -1,0 +1,1 @@
+Artículo 32.o- En los casos a que se refiere el artículo anterior, cuando un contribuyente, habiéndosele imputado el exceso pagado en el año 1964, al año 1965, le quedare aún un saldo a su favor, éste se le imputará al pago de cualquier otro impuesto o contribución de ese año u otro posterior.
