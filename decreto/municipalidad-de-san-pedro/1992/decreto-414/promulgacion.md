@@ -1,0 +1,1 @@
+Infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República y transcríbase a las reparticiones Municipales, Regístrese y Archívese.- Florentino Flores Armijo, Alcalde I. Municipalidad de San Pedro.- Mónica Gómez Urra, Secretaria Municipal Subrogante.

@@ -1,0 +1,3 @@
+MODIFICA Y REVALIDA DECRETO N° 186, DE 1985 San Pedro, diciembre 24 de 1992.- La Alcadía decretó hoy lo siguiente:
+Núm. 414.- Vistos: La Ordenanza Comunal sobre Derechos Municipales por Concesiones, Permisos y Servicios contenidas en el Decreto Alcaldicio N° 186, de fecha 31 de Diciembre de 1985 y sus modificaciones contenidas en los Decretos Alcaldicios N° 207, de 1986, N° 116 y 316 de 1988, N° 396 de 1989, N° 411 de 1990 y N° 463 de 1991, el Artículo 43 de la Ley N° 3.063 de 1979, sobre Rentas Municipales, el Decreto Supremo N° 83 de Enero de 1988 del Ministerio del Interior; y en uso de las atribuciones que me confieren los artículos 16 y 53 de la Ley N° 18.695, Ley Orgánica Constitucional de Municipalidades.
+Decreto:
