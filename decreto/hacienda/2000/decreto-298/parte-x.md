@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2000, a don Alvaro Clarke de la Cerda, RUT Nº9.382.649-3, como Superintendente de Valores y Seguros, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
