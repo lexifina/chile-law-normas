@@ -1,0 +1,2 @@
+Artículo tercero: Facúltase a don Aníbal Enrique Maldonado Collao, Rut. 11.163.758-K, padre de las menores, para cobrar las pensiones en su representación hasta que las beneficiarias cumplan 18 años de edad.
+El gasto que demande el presente decreto supremo, se imputará al item ''Jubilaciones, Pensiones y Montepíos'', del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
