@@ -1,0 +1,1 @@
+Artículo 4.- Todas aquellas materias atingentes al desarrollo urbano que no se encuentren resueltas en esta Ordenanza se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones, la Ordenanza General de Urbanismo y Construcciones y otras disposiciones legales y reglamentarias pertinentes.
