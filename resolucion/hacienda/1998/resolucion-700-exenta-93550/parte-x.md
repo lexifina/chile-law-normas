@@ -1,2 +1,0 @@
-1.- Fíjase en la suma de $1.000.- (Un mil pesos) el valor que tendrá, para el contribuyente que lo solicita, cada "Copia Computacional de Declaración" del formulario 29, de Declaración y Pago Simultáneo "Mensual", y del formulario 22, de Impuestos Anuales a la Renta, y en $4.500.- (Cuatro mil quinientos pesos), cada copia autentificada de los referidos formularios 29 y 22.
-2.- No quedarán afectos al cobro de los valores antes mencionados los Tribunales de Justicia, el Servicio de Impuestos Internos y el Servicio de Tesorerías.
