@@ -1,0 +1,2 @@
+Artículo único: Concédese, por gracia, a don Carlos Segundo Rojas Polanco, Rut. 2.261.404-5, domiciliado en la comuna de Illapel, una pensión equivalente a un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1º del artículo 5 de la Ley Nº 18.647, que se emplea para fines no remuneracionales.
+El gasto que demande el presente decreto supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
