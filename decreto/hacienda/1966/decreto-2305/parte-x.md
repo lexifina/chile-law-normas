@@ -1,0 +1,2 @@
+Compleméntase el decreto de este Ministerio número 1.296, de 11 de Mayo de 1966, en el sentido que se incluyen en sus disposiciones las importaciones que realicen las empresas o instituciones que se indican:
+26.- Importaciones que realice la Caja Central de Ahorros y Préstamos, las Asociaciones de Ahorros y Préstamos del país y los Servicios del Ministerio de Vivienda y Urbanismo a que se refiere el Art. 3º de la ley Nº 16.391.
