@@ -1,0 +1,1 @@
+Desígnase a contar de esta fecha a doña Tamara N. Agnic Martínez, RUT Nº 7.849.807-2, como integrante de la Comisión de Lucha contra la Evasión y el Fraude Tributario y Aduanero, creada por resolución de Hacienda, exenta Nº 455, de 2002, en representación del Ministro de Hacienda, en reemplazo de don José Pablo Gómez Meza.
