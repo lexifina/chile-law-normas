@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, publíquese y comuníquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Patricio Rojas Saavedra, Ministro de Defensa Nacional, Enrique Krauss Rusque, Ministro del Interior, Alejandro Foxley Rioseco, Ministro de Hacienda.- Lo que se transcribe para su conocimiento.- Patricio Rojas Saavedra, Ministro de Defensa Nacional.
