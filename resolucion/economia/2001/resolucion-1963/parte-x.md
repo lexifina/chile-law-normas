@@ -1,0 +1,9 @@
+Por resolución Nº1.963 de 20 de septiembre de 2001 de esta Subsecretaría, autorízase a PESQUERA ISLADAMAS S.A., para sustituir la nave "Eicomar I", matrícula 2201, por una nave en construcción, cuyas características náuticas son las siguientes:
+Eslora arqueo 20,4 m.
+T.R.G. (Nacional) 85,9
+Potencia motor principal 370 Hp.
+Potencia motor auxiliar 4,25 Hp.
+Arte de pesca Arrastre
+Fíjase como zona de operación de la nave reemplazante, individualizada precedentemente, las áreas marítimas que se indican, por fuera del área de reserva artesanal, con red de arrastre, sobre los siguientes recursos hidrobiológicos: en la II, III y IV Regiones, sobre: Camarón nailon; en la III y IV Regiones, sobre: Langostino amarillo; y en la I a la IV Región, sobre: Langostino colorado.
+Además, autorízase a Pesquera Isladamas S.A. para ampliar actividades pesqueras con la nave en construcción individualizada en el numeral 1º, en las áreas marítimas que se indican, por fuera del área de reserva artesanal, donde podrá capturar con arrastre, los siguientes recursos hidrobiológicos: a) En el área marítima de la III Región, sobre: Merluza común; b) En el área marítima de la II, III y IV Regiones, sobre: Gamba, Besugo; c) En el área marítima de la I a IV Regiones, sobre: Centolla del norte, Centolla, Centolla del norte Lithodes wiracocha, Centolla del norte Lithodes panamensis. Centollón del norte Paralomis papillata, Centollón del norte Paralomis longipes, Camarón rojo de profundidad Pandalopsis sp., Langosta enana; d) En el área marítima de la I a la VIII Regiones, sobre Camarón verde Camarón verde.
+Déjase sin efecto las resoluciones Nº1.227 y Nº1.478, ambas de 1991, Nº403 de 1993, Nº259, Nº918 y Nº2.250 de 1999 y Nº121 de 2001, todas de esta Subsecretaría, en virtud de lo dispuesto en la presente resolución.
