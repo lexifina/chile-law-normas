@@ -1,0 +1,1 @@
+Artículo Primero.- Otórgase a Gasoducto del Pacífico S.A., Rol Unico Tributario 96.762.250-8, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta Paso Hondo - Nacimiento, en la Octava Región.

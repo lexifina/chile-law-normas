@@ -1,0 +1,2 @@
+Artículo Cuarto.- La inversión estimada para el proyecto del gasoducto es de MM U$ 21, monto que se encuentra incluido en los MM US$315.8 de la inversión estimada y aprobada por D.S. Nº 584, de 1998, de Economía, que autorizó la concesión definitiva de transporte de gas natural a través de la ruta Frontera - Talcahuano y La Leonera - Villa Mora, en la Octava Región.
+Nota: MM corresponde a millones.
