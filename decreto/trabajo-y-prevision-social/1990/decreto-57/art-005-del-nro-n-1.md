@@ -1,1 +1,1 @@
-Artículo 5°.- Un afiliado sólo puede cotizar en una Administradora y en un Tipo de Fondo, aunque preste servicios a varios empleadores o tenga simultáneamente la calidad de trabajador dependiente e independiente.
+Artículo 5: Un afiliado sólo puede efectuar cotizaciones obligatorias en una Administradora de acuerdo a lo establecido en el artículo 23 de la ley, aunque preste servicios a varios empleadores o tenga simultáneamente la calidad de trabajador dependiente e independiente."

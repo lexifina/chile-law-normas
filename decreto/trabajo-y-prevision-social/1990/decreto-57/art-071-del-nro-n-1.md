@@ -7,4 +7,3 @@ a. Que el afiliado ejerza su opción por otra modalidad si adquiere el derecho a
 b. Que el afiliado pierda el derecho a pensiones definitivas al quedar ejecutoriado el segundo dictamen que le rechace; o
 c. Al vencer el plazo de tres meses a que se refiere el inciso cuarto del artículo 4° de la Ley.
 El día siguiente a aquel en que venza el plazo de seis meses a que se refiere el inciso cuarto del artículo 4° de la Ley, el afiliado adquirirá la calidad de activo para todos los efectos legales.
-La revocación del primer dictamen de invalidez correspondiente a afiliados que hubieren optado por un Fondo Tipo 2, dará origen al retorno del valor de sus cuotas a un Fondo Tipo 1, a menos que se encuentren próximos a pensionarse por vejez, en cuyo caso, podrán optar por mantenerse en un Fondo Tipo 2.
