@@ -1,0 +1,1 @@
+Anótese, infórmese a Intendencia Regional, publíquese en el Diario Oficial de la República, comuníquese y archívese.- Leonel Vega Andrade, Alcalde de Arica.- Hans Schmauck Alarcón, Secretario Municipal subrogante.
