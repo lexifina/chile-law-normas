@@ -1,0 +1,4 @@
+1.- Adjudícase la Administración de los Fondos de Cesantía de la ley Nº 19.728, al Grupo Licitante Providencia, conformado por las Administradoras de Fondos de Pensiones AFP Cuprum S.A., AFP Habitat S.A., AFP Magister S.A., AFP Planvital S.A., AFP Provida S.A., AFP Santa María S.A. y AFP Summa Bansander S.A.
+2.- Declárese que forman parte integrante de este decreto supremo de adjudicación, las Bases de Licitación y sus circulares aclaratorias Nºs. 1 y 2, para la Administración del Seguro de Cesantía, y la oferta del adjudicatario.
+3.- El adjudicatario, dentro del término de 60 días contados desde la publicación en el Diario Oficial de la presente adjudicación, deberá cumplir con lo previsto en el inciso segundo del artículo 33 de la ley Nº 19.728.
+4.- El plazo de duración de los servicios de Administración del Seguro Obligatorio de Cesantía será de 10 años, a contar de la fecha de suscripción del respectivo contrato de administración.
