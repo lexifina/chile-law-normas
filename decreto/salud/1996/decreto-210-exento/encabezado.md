@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 124 EXENTO, DE 1996
+Núm. 210 exento.- Santiago, 5 de julio de 1996.- Visto: el oficio Ord. N° 0754, de 10 de abril de 1996, del Sr. Director del Servicio de Salud Viña del Mar Quillota; lo dispuesto en el decreto ley N° 799, de 1974 y sus modificaciones; el dictamen N° 33.955, de 13 de diciembre de 1993, de la Contraloría General de la República; lo establecido en el N° 107 del artículo 1° del decreto N° 654 de 1994, del Ministerio del Interior; la resolución N° 55, de 1992, de la Contraloría General de la República y teniendo presente las facultades que me confieren los artículos 32 N° 8 y 35 de la Constitución Política de la República,
+D e c r e t o:
