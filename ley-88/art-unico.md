@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para mantener, por lo que resta del presente año, créditos con los Bancos que no excedan de dos millones quinientos mil pesos ($ 2.500,000). El interes no será superior al seis por ciento anual.
