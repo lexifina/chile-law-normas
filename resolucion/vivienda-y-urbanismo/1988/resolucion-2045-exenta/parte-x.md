@@ -1,0 +1,1 @@
+1°.- Compleméntase la resolución exenta No. 1.839, de este Ministerio, de 1988, en el sentido de agregar en el cuadro inserto en la letra b) del número 2° de dicha resolución, entre las expresiones "Talagante;" y "Peñaflor", la siguiente expresión "Isla de Maipo;".
