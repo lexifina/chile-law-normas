@@ -1,0 +1,1 @@
+Artículo 2°.- El Departamento de Bienestar se regirá por lo dispuesto en el artículo 134 de la Ley N° 11.764, la Ley N° 17.538, el artículo 24 de la Ley N° 16.395, el artículo N° 13 de la Ley N° 17.590, el D.L. N° 1.438, el D.S. N° 28, de 1994, del Ministerio del Trabajo y Previsión Social, en adelante el Reglamento General y este Reglamento.
