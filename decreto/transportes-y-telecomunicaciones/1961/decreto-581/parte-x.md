@@ -1,0 +1,7 @@
+1.o Concédese a la empresa "Alitalia Linee Aeree Italiane" permiso para establecer un servicio aéreo de transporte público de pasajeros, carga y correspondencia entre Roma (Italia), Milán (Italia), Dakar (Africa), Río de Janeiro (Brasil), Sao Paulo (Brasil), Montevideo (Uruguay), Buenos Aires (Argentina) y Santiago (Chile).
+2.o El servicio aéreo autorizado será de carácter internacional, regular, entre puntos determinados.
+3.o El servicio aéreo autorizado deberá ser operado en las condiciones que haya fijado o fije más adelante la Junta de Aeronáutica Civil. Dicho organismo podrá modificar o autorizar la modificación de las condiciones del permiso en lo que se refiere a material de vuelo y su capacidad; frecuencia, escalas y demás características y condiciones del servicio en su aspecto comercial.
+4.o El incumplimiento o modificación de cualquiera de las características del servicio, sin previa autorización de la Junta de Aeronáutica Civil, será causal de caducidad del permiso en referencia.
+5.o La empresa quedará sujeta, en cuanto a la operación técnica de este servicio, a las normas, disposiciones e instrucciones que actualmente tenga vigentes o más adelante ponga en uso la Dirección de Aeronáutica.
+6.o El servicio aéreo autorizado deberá operarse con estricta sujeción a las leyes y reglamentos nacionales y a las convenciones internacionales que actualmente rijan en Chile o entren en vigor más adelante.
+7.o El plazo de duración del presente permiso de tráfico será de diez años, contados desde el 5 de Octubre de 1961.
