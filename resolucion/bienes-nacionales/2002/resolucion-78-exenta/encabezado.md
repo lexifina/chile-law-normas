@@ -1,0 +1,8 @@
+CONCEDE USO GRATUITO DE INMUEBLE FISCAL, EN PANGUILEMITO HOY DE LA COMUNA DE SAN RAFAEL, PROVINCIA DE TALCA, REGION DEL MAULE, A JUNTA DE VECINOS VILLA UNION EL ESFUERZO
+Núm. 78 exenta.- Talca, 9 de agosto de 2002.- Vistos y considerando:
+La solicitud presentada por la Junta de Vecinos Villa Unión El Esfuerzo de la comuna de San Rafael; según en expediente Nº072CU00000015 de fecha 2 de octubre de 2000; informe del Consejo Regional (Core) emitido por Ord. Nº548 de fecha 25 de septiembre de 2001 de Secretario Ejecutivo Consejo Regional del Maule, en el que informa que en sesión extraordinaria Nº172 de fecha 24/09/2001, acordó emitir opinión favorable para el otorgamiento de la concesión de uso gratuito, de acuerdo al artículo 58 de la ley Nº19.606.
+Que, mediante resolución Nº 68 de fecha 14 de junio de 1999 de esta Secretaría Regional Ministerial de Bienes Nacionales, Región del Maule, se concedió en uso gratuito por 2 años el inmueble de la referencia, la cual se encuentra de plazo vencido.
+Que, la junta de vecinos recurrente es una entidad que no persigue fines de lucro y que tiene por finalidad poder contar con una sede comunitaria donde se puedan reunir los socios de la junta de vecinos, Comité Agua Potable, club deportivo, jóvenes del sector, etc.
+Que, en atención a que esta entidad ha destinado el inmueble a los fines para los que fue entregado, ha construido la sede comunitaria, efectuando importantes inversiones.
+Teniendo presente: Las normas contenidas en el DL Nº1.939 de 1977 y sus modificaciones; la resolución Nº520, de 1996, de la Contraloría General de la República y la facultad que se me confiere mediante DS Nº511, de 20 de agosto de 1999, publicado en el Diario Oficial el 5 de octubre de 1999.
+R e s u e l v o:
