@@ -1,0 +1,5 @@
+AUTORIZA A EMPRESA PORTUARIA SAN ANTONIO PARA QUE CONSTITUYA SERVIDUMBRE EN EL RECINTO PORTUARIO DEL PUERTO DE SAN ANTONIO
+Núm. 115.- Santiago, 26 de noviembre de 2001.
+Vistos: Lo establecido en el artículo 32 número 8 de la Constitución Política del Estado; lo dispuesto en el inciso cuarto del artículo 11º de la ley Nº19.542; el DS Nº39/98 del Ministerio de Transportes y Telecomunicaciones; la inscripción de fs. 691 Nº713 del Registro de Propiedad del Conservador de Bienes Raíces de San Antonio correspondiente al año 1980; el acuerdo número 004.42.Ord/99 adoptado en sesión ordinaria del Directorio de la Empresa Portuaria San Antonio el 23.12.99; la carta Nº0505, de 25 de mayo de 2000, de la Empresa Portuaria San Antonio,
+Considerando: El carácter subterráneo del inmueble afectado, lo que implica que no es necesario para la operación portuaria, ni está destinado o puede destinarse al atraque de naves y a la movilización de sus cargas, pasajeros y/o tripulantes, cumpliéndose de esta forma los requisitos copulativos contemplados en el artículo 11º de la ley Nº19.542,
+D e c r e t o:
