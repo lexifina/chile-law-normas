@@ -1,0 +1,1 @@
+Nómbrase a contar del 17 de Marzo de 1990, Vicepresidente Ejecutivo de la Empresa de Abastecimiento de Zonas Aisladas, en el carácter de suplente, a don Juan Vadell Amión, Abogado, Rut. 3.311.574-1. Asimismo, asumirá en la fecha indicada por razones de buen servicio.
