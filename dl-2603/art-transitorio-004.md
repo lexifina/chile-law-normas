@@ -1,0 +1,1 @@
+Artículo 4°.- Las disposiciones del Código de Aguas continuarán vigentes hasta la dictación del Régimen General de las Aguas en todo aquello que no sean contrarias a las normas constitucionales contenidas en el artículo 1° o a las legales contenidas en los artículos 2° y siguientes del presente decreto ley.
