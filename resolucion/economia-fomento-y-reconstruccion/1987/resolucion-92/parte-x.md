@@ -1,0 +1,2 @@
+1º Autorízase la existencia legal de la Cooperativa de Vivienda y Servicios Habitacionales Mundo Nuevo Limitada, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2º Apruébanse los estatutos de la mencionada entidad, en los términos de que da cuenta el documento protocolizado en los registros del Notario Público de Santiago don Rubén Galecio Gómez, con fecha 15 de junio de 1987, bajo el No. 162.
