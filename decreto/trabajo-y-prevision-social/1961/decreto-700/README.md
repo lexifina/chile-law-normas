@@ -1,0 +1,6 @@
+# Decreto 700 de 1961, Ministerio del Trabajo y Previsión Social: APRUEBA EL REGLAMENTO DE CALIFICACIONES PARA EL PERSONAL DE LA DIRECCION DEL CREDITO PRENDARIO Y DE MARTILLO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1106748&idVersion=1962-01-06>
+- Date: 1962-01-06 (LeyChile (BCN), versión «Única» vigente desde el 6 de enero de 1962 (1962-01-06); publicada en el Diario Oficial el 6 de enero de 1962, promulgada el 19 de octubre de 1961)
+- Text layer: html
+- Units: 22
