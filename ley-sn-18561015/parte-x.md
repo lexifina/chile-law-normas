@@ -1,0 +1,1 @@
+Art. 36. Concluido el término de prueba, el juez de primera instancia citará las partes para sentencia ante el Juez de Letras, concediéndoles cinco dias para que aleguen por escrito, i pasado ese término remitirá el espediente al Juez de Letras en el estado en que se hallare.
