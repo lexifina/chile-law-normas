@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo de los Trabajadores del Banco del Desarrollo", con domicilio en la providencia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº343, con fecha 18 de Marzo de 1991, ante el Notario Público de Santiago, don Raúl Undurraga Laso.
