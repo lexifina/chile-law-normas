@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Humano", que podrá usar también el nombre de "O.N.G. Proyecta", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 136, con fecha 22 de octubre de 1996, ante el Notario Público de Concepción, don Juan Espinosa Bancalari.
