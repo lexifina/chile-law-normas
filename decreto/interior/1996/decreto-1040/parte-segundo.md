@@ -1,0 +1,1 @@
+Artículo segundo: Podrán presentar proyectos de ejecución al citado Fondo Nacional los ministerios, los organismos e instituciones públicos, las organizaciones sociales y las entidades privadas nacionales o extranjeras, dotadas de personalidad jurídica o autorizadas para operar en Chile en conformidad a la ley, según corresponda.

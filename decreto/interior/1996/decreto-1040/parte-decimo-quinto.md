@@ -1,0 +1,1 @@
+Artículo décimo quinto: Los proyectos deben contemplar un 30% de anticipo del presupuesto global, previo otorgamiento de la garantía correspondiente. Los recursos restantes se entregarán según el estado de avance de los proyectos, de acuerdo a los informes derivados de la supervisión respectiva.
