@@ -1,2 +1,0 @@
-Por resolución No. 526, de 14 de Julio de 1986, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a la Sociedad Comercial e Industrial de Productos del Mar Ltda.
-(Algasur Ltda.), domiciliada en Ancud, para instalar y operar un establecimiento de cultivo de alga Gracilaria sp. en un área de 120.000 m2., ubicada en un sector de Bahía de Caulín, Comuna de Ancud, Provincia de Chiloé, X Región.
