@@ -1,0 +1,1 @@
+Prorrógase la vigencia de las preferencias otorgadas en el Acuerdo de Alcance Parcial No. 28, para la importación de los productos que se consignan en el VII Protocolo Adicional, desde el 01 de Enero de 1990 hasta el 31 de Diciembre de 1990, entre las Repúblicas de Chile y Perú.
