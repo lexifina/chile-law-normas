@@ -1,0 +1,2 @@
+Destínase en la VII Región los recursos para 670 subsidios habitacionales correspondientes a la primera etapa de viviendas progresivas en la modalidad de Programa Privado, de un monto máximo de 100 Unidades de Fomento cada uno, para atender a postulación colectiva.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
