@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Supremo de Educación No. 3.245, de 1982, en el siguiente sentido: Agrégase en el inciso 1° del artículo 4° entre palabras "formado" y "por" la expresión "preferentemente" .
