@@ -1,0 +1,1 @@
+Artículo único. Concédese a don Luis Barriga la suma de tres mil pesos ($ 3,000) en remuneracion de los servicios que ha prestado como Secretario de la Comision Mista de ambas Cámaras encargada del estudio del Código Orgánico de los Tribunales.
