@@ -1,0 +1,1 @@
+1.- Desígnase en calidad de subrogante por el término de 2 días, a contar del 24 al 25 de abril del año 2003, para que reemplace a la señora María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores, a don Francisco Huenchumilla Jaramillo, Ministro Secretario General de la Presidencia.
