@@ -1,0 +1,1 @@
+Rectifícase el nombre de la beneficiaria de la pensión otorgada por gracia, mediante decreto supremo de Interior Nº810 de fecha 29 de junio de 1982, en el sentido de dejar establecido que su verdadero nombre es Carmen Cecilia Ubilla Labbé, y no Cecilia Ubilla Labbé, como se consignó en el citado documento.
