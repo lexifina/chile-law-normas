@@ -78,23 +78,21 @@ piso fléxit.
 PROGRAMAS PRIVADOS
 Oferta Nº5:
 Programa de Vivienda Básica de Libre Elección
+Comuna de Chillán Viejo
 Modalidad :Privada
 Alternativa de postulación :Individual - Colectiva
 Monto de subsidio habitacional :140 U.F.
-Recursos disponibles :2.100 U.F.
-Ahorro mínimo de postulación :20 U.F.
+Recursos disponibles :2.940 U.F. Ahorro mínimo de postulación :20 U.F.
 Crédito hipotecario Serviu :140 U.F.
 Fecha acreditación ahorro :30 de septiembre de 1998
 Condiciones :Residentes comuna de
 Chillán Viejo;
-Número de subsidios :15 subsidios de 140 U.F.
-disponibles cada uno.
+Número de subsidios :21 subsidios de 140 disponibles U.F. cada uno.
 Oferta Nº6:
 Programa Privado de Vivienda Progresiva II Etapa
 Modalidad :Privada
 Alternativa de postulación :Individual - Colectiva
-Recursos disponibles :17.154 U.F.
-Monto subsidio :18-25-35 U.F.
+Recursos disponibles :140 U.F. Monto subsidio :18-25-35 U.F.
 Crédito hipotecario :Hasta 47 U.F.
 Ahorro mínimo de postulación :5 U.F.
 Fecha acreditación ahorro :30 de septiembre de 1998.
