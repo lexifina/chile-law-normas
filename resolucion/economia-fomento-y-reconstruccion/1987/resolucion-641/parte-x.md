@@ -1,2 +1,0 @@
-Por resolución No. 641, de 24.06.87, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Juan Vera Muñoz, C.I.
-5.768.607-3, domiciliado en Iquique, calle Bolívar Viejo No. 1668, I Región, para ampliar la zona de operación de su embarcación "Don Francisco", autorizada por resolución No. 564, de 1985, de esta entidad, pudiendo en consecuencia operar en el litoral comprendido entre las Regiones I a IV.-
