@@ -1,0 +1,2 @@
+1.- Rectifícase el Decreto Alcaldicio Nº 58, de enero 16 de 1997, publicado en el Diario Oficial el 27 de enero de 1997, sólo en el sentido que el artículo 2º letra b) de la Ordenanza Local Nº 1 de enero 26 de 1990, sobre cierros, veredas y arborización queda redactado como sigue: "b) cierros con predios colindantes: Terrenos edificados: los propietarios deberán construir y mantener cierros opacos con altura no mayor de 2,50 m. ni menor a 1,60 m.".
+2.- Publíquese el presente Decreto en el Diario Oficial.
