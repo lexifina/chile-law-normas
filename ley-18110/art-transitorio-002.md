@@ -1,0 +1,4 @@
+Artículo 2°.- Los contribuyentes del impuesto global complementario deberán efectuar, durante el año 1982, pagos provisionales especiales a cuenta del impuesto que les corresponderá en el año tributario de 1983.
+El monto de dichos pagos provisionales será equivalente al 50% del monto del impuesto global complementario determinado en el año tributario de 1981 y se integrará en arcas fiscales en tres cuotas iguales en los meses de Agosto, Octubre y Diciembre de 1982.
+Si algún contribuyente no hubiere declarado en el año tributario de 1981 rentas afectas al impuesto global complementario, el monto de los pagos provisionales que establece este artículo se fijará en relación al impuesto que se determinerespecto del año tributario 1982.
+Se aplicará sobre estos pagos provisionales, en lo que sea pertinente, las normas del Párrafo 3° del Título V de la Ley de la Renta.
