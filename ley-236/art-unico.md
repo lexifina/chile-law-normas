@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese al ítem único de la partida 35 del presupuesto de Marina, para la terminacion del dique de Talcahuano, un suplemento de un millon trescientos veintiseis mil trescientos treinta i cuatro pesos veinticinco centavos ($ 1.326,334.25).
