@@ -1,0 +1,1 @@
+Apruébase la Modificación al Plan Regulador Comunal de Valparaíso, contenido en el DS No. 26 (V. y U.) del 08.02.84, la que consta en la Memoria Explicativa, Ordenanza Local y Planos P.R.V.- 01 y P.R.V.- 02 que se acompañan.
