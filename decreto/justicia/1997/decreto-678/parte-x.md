@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Amigos de Niños Oncológicos del Hospital San Juan de Dios", que podrá usar también el nombre de "Caminosan", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de octubre de 1996 y 4 de julio de 1997, ambas otorgadas en la Notaría Pública de Santiago, de don Andrés Rubio Flores.
