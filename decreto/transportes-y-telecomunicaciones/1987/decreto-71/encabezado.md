@@ -1,0 +1,3 @@
+ELIMINA DE LA NOMINA DEL ARTICULO 2° DEL DECRETO No. 500. DE 1962, CRUCE PUBLICO A NIVEL KM. 77,200 RAMAL DE SAN ROSENDO A TALCAHUANO
+Núm. 71.- Santiago, 15 de Mayo de 1987.- Vistos: Estos antecedentes, lo informado por la Empresa de los Ferrocarriles del Estado; lo acordado en el Convenio de fecha 10 de noviembre de 1986, suscrito entre la Empresa de los Ferrocarriles del Estado y la Dirección de Vialidad del Ministerio de Obras Públicas y aprobado por Resolución No. 589, del 22 de diciembre de 1986 del Ministerio de Obras Públicas; lo dispuesto en el DFL.
+No. 94 de 1960; en la Ley General de Ferrocarriles y en la Ley No. 16.436, Decreto:
