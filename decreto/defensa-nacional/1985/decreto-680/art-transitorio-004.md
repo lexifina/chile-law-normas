@@ -1,0 +1,2 @@
+ARTICULO 4° Los actuales títulos profesionales a que se refiere el artículo precedente, gozarán de las atribuciones señaladas en el presente reglamento, desde la fecha en que el Director General establezca tales equivalencias y se acredite, asimismo, haberse cumplido con los requisitos complementarios mencionados en el mismo artículo anterior, cuando ellos correspondieren.
+Mientras no ocurra, continuarán en el uso de las atribuciones que tienen conferidas, conforme al reglamento aprobado por el decreto supremo (M) N° 575 de 26 de junio de 1969, antes citado.
