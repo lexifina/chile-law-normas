@@ -1,0 +1,1 @@
+Artículo único.- Concédese por gracia, a don Bernardo Irarrázaval, el derecho de jubilar con una pension igual a la renta de seis mil pesos ($ 6,000) anuales de que goza como inspector del servicio de los Ferrocarriles del Estado.
