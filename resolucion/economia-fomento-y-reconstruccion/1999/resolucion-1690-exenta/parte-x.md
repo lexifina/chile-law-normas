@@ -1,13 +1,13 @@
 Apruébase el siguiente ''Reglamento que establece los procedimientos para el nombramiento de Inspectores Ad-Honorem de Pesca Deportiva''.
 TITULO I
 Disposiciones legales
-1º Para todos los efectos legales, se entenderá por ''Inspector Ad-Honorem de Pesca Deportiva, Categoría Fiscalización'' a la persona natural autorizada mediante resolución del Director Nacional de Pesca para realizar labores relacionadas con la protección de los recursos hidrobiológicos de interés deportivo y, en especial, fiscalizar el cumplimiento de las disposiciones legales y reglamentarias que rigen las actividades de pesca deportiva en el país.
-2º Asimismo, se entenderá por ''Inspector Ad-Honorem, Categoría Guía de Pesca'' a la persona natural, chilena o extranjera residente, que habiendo acreditado estudios o experiencia relacionada con la actividad de pesca deportiva, es autorizada mediante resolución del Director Nacional de Pesca para realizar labores relacionadas con la protección de los recursos hidrobiológicos de interés deportivo, específicamente a través del fomento de la actividad, la difusión de las normas que la regulan y el apoyo a expediciones de pesca deportiva.
+1º Para todos los efectos legales, se entenderá por ''Inspector Ad-Honorem de Pesca Deportiva, Categoría Fiscalización'' a la persona natural de nacionalidad chilena, autorizada mediante resolución del Director Nacional de Pesca para realizar labores relacionadas con la protección de los recursos hidrobiológicos de interés deportivo y, en especial, fiscalizar el cumplimiento de las disposiciones legales y reglamentarias que rigen las actividades de pesca deportiva en el país.
+2º Asimismo, se entenderá por ''Inspector Ad-Honorem, Categoría Guía de Pesca'' a la persona natural, de nacionalidad chilena, que habiendo acreditado estudios o experiencia relacionada con la actividad de pesca deportiva, es autorizada mediante resolución del Director Nacional de Pesca para realizar labores relacionadas con la protección de los recursos hidrobiológicos de interés deportivo, específicamente a través del fomento de la actividad, la difusión de las normas que la regulan y el apoyo a expediciones de pesca deportiva.
 TITULO II
 De los requisitos
 3º Los requisitos para postular a una de las Categorías de Inspector Ad-Honorem de Pesca Deportiva, serán los siguientes:
 a) Edad igual o superior a 21 años.
-b) Ser chileno o extranjero con residencia permanente.
+b) Ser chileno.
 c) Acreditar, al menos, educación media completa.
 d) Demostrar salud compatible con las funciones que deberá desarrollar.
 e) Acreditar idoneidad moral.
