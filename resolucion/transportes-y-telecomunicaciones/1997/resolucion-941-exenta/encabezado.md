@@ -1,0 +1,4 @@
+FIJA PARADAS PARA LOS SERVICIOS EXPRESOS QUE INDICA
+Núm. 941 exenta.- Santiago, 19 de noviembre de 1997.- Vistos: Lo dispuesto en el artículo 3º de la Ley Nº 18.696, modificado por la Ley Nº 19.011, la Resolución exenta Nº 188 de 1º de febrero de 1996, la Resolución Nº 9 de 8 de febrero de 1996, la Resolución Nº 124 de diciembre de 1996 y la Resolución Nº 56, todas del Ministerio de Transportes y Telecomunicaciones y el 2.5.8. de las Bases de Licitación para la Prestación de Servicios de Transporte Público Urbano Remunerado de Pasajeros mediante Buses en Vías de la ciudad de Santiago, Expresos (Licitación Expresos I).
+Considerando: Que el servicio Expresos debe tener un número no superior a 22 paradas, excluyendo los paraderos o terminales de origen o destino, al interior del perímetro conformado por la Av. Circunvalación Américo Vespucio.
+R e s u e l v o:
