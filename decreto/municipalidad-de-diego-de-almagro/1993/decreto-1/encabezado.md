@@ -1,0 +1,3 @@
+DICTA ORDENANZA LOCAL SOBRE DERECHOS, PERMISOS Y SERVICIOS MUNICIPALES
+Núm. 1.- Diego de Almagro, 29 Enero de 1993.- Vistos: La Sentencia de fecha 24 de Agosto de 1992, del Tribunal Electoral Regional y el Acta Constitutiva de fecha 26 de Septiembre de 1992, la Resolución N° 55, de 1992 de la Contraloría General de la República; la Ley N° 19.182, de 1992, Ley de Presupuesto del Sector Público para el año 1993; y las facultades del Sector Público para el Año 1993; y las facultades que me confiere la ley N° 18.695, de 1988, modificada por la ley N° 19.130, de 1992, Orgánica Constitucional de Municipalidades.
+Decreto:
