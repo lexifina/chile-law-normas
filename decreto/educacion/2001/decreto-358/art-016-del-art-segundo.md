@@ -1,0 +1,1 @@
+Artículo 16º.- El Ministerio de Educación recabará de las instituciones de educación superior, la nómina de los alumnos beneficiarios por primera vez, la de alumnos que cumplen los requisitos para mantener el beneficio obtenido en años anteriores, la de alumnos que incurren en causal de pérdida del beneficio, y su distribución por carreras y niveles.

@@ -1,0 +1,1 @@
+Artículo segundo: Fija el siguiente texto refundido del decreto supremo de Educación Nº 757, de 1998. Apruébanse las normas relativas a los criterios y procedimientos de asignación de las Becas para estudiantes destacados que ingresen a Pedagogía, financiadas con cargo a la partida 09-01-02-25-33-135, de la ley Nº 19.774, de Presupuestos del Sector Público para el año 2002.
