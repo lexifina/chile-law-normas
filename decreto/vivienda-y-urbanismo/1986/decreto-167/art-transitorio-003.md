@@ -1,1 +1,0 @@
-Artículo 3º Transitorio.- No obstante lo dispuesto en el artículo 23, los Certificados de Subsidio correspondientes al llamado a postulación que se efectúe durante el año 1986, tendrán vigencia para ser presentados a cobro, en la forma que dicho artículo señala, desde la fecha de su emisión y hasta el 31 de Octubre de 1988.
