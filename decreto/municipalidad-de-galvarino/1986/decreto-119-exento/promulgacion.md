@@ -1,1 +1,0 @@
-Anótese, infórmese a Intendencia Regional, Gobernación Provincial, publíquese en el Diario Oficial de la República, comuníquese y transcríbase a los departamentos pertinentes y archívese.- Marta Silvia Horn Lemp, Alcaldesa.- Clara Neculhueque Marín, Secretaria Municipal.
