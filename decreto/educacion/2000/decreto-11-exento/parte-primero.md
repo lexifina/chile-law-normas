@@ -1,0 +1,1 @@
+Artículo primero: Declárase Monumento Histórico el Puente Ferroviario Perquilauquén, ubicado en el kilómetro 22,9 del Ramal de Parral a Cauquenes, comuna de Parral, provincia de Linares, VII Región del Maule, graficado en el plano que se adjunta, y que forma parte del presente decreto.
