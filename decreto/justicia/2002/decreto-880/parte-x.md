@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Siemens S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de abril de 2001 y 29 de julio de 2002, otorgadas en las Notarías Públicas de Santiago, de don Eduardo Pinto Peralta, la primera y de don Sergio Carmona Barrales, la segunda.
