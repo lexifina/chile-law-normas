@@ -1,0 +1,1 @@
+Artículo tercero.- Las normas sobre limitación de la reserva de cuota global de captura para efectos de investigación que la letra b) del número 1) del artículo 2º de esta ley incorpora a la Ley General de Pesca y Acuicultura, entrarán en vigencia a contar del 31 de julio del año 2003.
