@@ -1,0 +1,6 @@
+# Resolución 3970 EXENTA de 1997, Ministerio de Agricultura: ESTABLECE AUTORIZACION PARA CONSUMO ANIMAL DE MAIZ TRANSGENICO CON MODIFICACION (BT) Y RESISTENTE A GLUFOSINATO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=96893&idVersion=1998-02-23>
+- Date: 1998-02-23 (LeyChile (BCN), versión «Única» vigente desde el 23 de febrero de 1998 (1998-02-23); publicada en el Diario Oficial el 23 de febrero de 1998, promulgada el 30 de diciembre de 1997)
+- Text layer: html
+- Units: full text (no article headings found)
