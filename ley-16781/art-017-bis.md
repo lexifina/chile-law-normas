@@ -1,0 +1,1 @@
+Art. 17 bis. El Servicio Médico Nacional de Empleados podrá convenir con empresas que ocupen habitualmente 25 o más empleados particulares, un sistema que permita a éstas pagar directamente a sus empleados los subsidios por enfermedad que se haya ordenado.
