@@ -1,0 +1,1 @@
+Artículo 5º: Una vez cumplidos los requisitos la Sección Patentes Comerciales solicitará informe a la Secretaría Comunal de Turismo, la que tendrá el plazo de dos días hábiles para evacuarlo. Con el informe favorable, se otorgará el permiso respectivo, previo pago de los derechos municipales.

@@ -1,0 +1,1 @@
+Artículo 8º: Para mantener su registro de autorización, los arrendadores deberán pagar regularmente los impuestos correspondientes y participar de los cursos de capacitación que otorga el Municipio en conjunto con otros servicios competentes, a no ser que exista una justificación por parte del interesado.
