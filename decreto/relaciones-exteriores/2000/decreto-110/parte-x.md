@@ -1,0 +1,1 @@
+1.- Desígnase en calidad de subrogante por 2 días, a contar del 1 y hasta el 2 de febrero del año 2000, para que reemplace al Ministro de Relaciones Exteriores don Juan Gabriel Valdés Soublette, a don Raúl Troncoso Castillo, Ministro del Interior.
