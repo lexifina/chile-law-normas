@@ -1,0 +1,1 @@
+Artículo segundo: Al Consejero designado en el artículo anterior corresponderá presidir el Consejo y por razones de buen servicio, asumirá de inmediato sus funciones, sin esperar la total tramitación del presente Decreto.
