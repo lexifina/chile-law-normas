@@ -4,7 +4,11 @@ Formando parte de las actividades de aplicación del Programa, las Secretarías 
 3º.- Las solicitudes de inscripción para postular obras de pavimentación conforme al Programa de Pavimentación Participativa, deberán contener las menciones y datos que se señalan a continuación, que deberán ser consignados por el representante legal o mandatario del Comité interesado, en el formulario correspondiente que proporcionará la Secretaría Regional Ministerial de Vivienda y Urbanismo, directamente o a través de la Municipalidad respectiva, debiendo acompañarse a dicha solicitud los documentos que en cada caso se indica:
 a) Nómina que incluya individualización completa de cada integrante del Comité, señalando sus nombres y apellidos, domicilios, su Cédula Nacional de Identidad, y firma de cada uno de ellos.
 b) Identificación de la comuna, calle o pasaje y el tramo.
-c) Oficio de aprobación del proyecto de pavimentación por el Serviu correspondiente a la Región en que se ubica la obra de pavimentación. El proyecto deberá contener al menos los siguientes antecedentes: memoria explicativa y de cálculos; informe de mecánica de suelos; topografía, catastro y levantamiento de obras y servicios que interfieren con las obras de pavimentación; especificaciones técnicas generales y específicas; cubicación y presupuesto; planos del proyecto; plano del loteo y/o perfiles tipos de las vías, aprobados por la respectiva Dirección de Obras Municipales; otros antecedentes técnicos que requiera el Serviu para el correcto diseño de las obras de pavimentación. Los ingenieros proyectistas deberán estar inscritos en el Registro Nacional de Consultores del Ministerio de Vivienda y Urbanismo.
+c) Oficio de aprobación del proyecto de pavimentación por el Serviu correspondiente a la Región en que se ubica la obra de pavimentación. El proyecto deberá contener al menos los siguientes antecedentes: memoria explicativa y de cálculos;
+informe de mecánica de suelos; topografía, catastro y levantamiento de obras y servicios que interfieren con las obras de pavimentación;
+especificaciones técnicas generales y específicas;
+cubicación y presupuesto; planos del proyecto;
+plano del loteo y/o perfiles tipos de las vías, aprobados por la respectiva Dirección de Obras Municipales; otros antecedentes técnicos que requiera el Serviu para el correcto diseño de las obras de pavimentación. Los ingenieros proyectistas deberán estar inscritos en el Registro Nacional de Consultores del Ministerio de Vivienda y Urbanismo.
 d) Indicación del monto total del aporte que efectuará el Comité, que deberá ser a lo menos el definido para las siguientes tres categorías:
 Categoría 1 Categoría 2 Categoría 3
 CALLE 5% 7% 15%
@@ -32,7 +36,9 @@ habitacionales particulares de
 personas de escasos recursos a la
 categoría 2, previo informe social
 de la Municipalidad.
-e) Indicación del monto total del aporte que efectuará el Municipio, que no podrá ser inferior al señalado a continuación:
+e) Indicación del monto total del aporte que efectuará
+el Municipio, que no podrá ser inferior al señalado
+a continuación:
 REGION
 Comuna Aporte Comuna Aporte
 comunal comunal
@@ -244,11 +250,13 @@ b) Nivel de Confiabilidad en el diseño de 70%, o índice equivalente.
 8º.- De los proyectos válidamente postulados, es decir, que cumplen con todos los requisitos del Programa, se priorizarán y seleccionarán por comuna aquéllos que obtengan el mayor puntaje al interior de cada comuna hasta completar los marcos presupuestarios correspondientes, como resultado de considerar los siguientes factores:
 a) Monto de los aportes del Comité y del Municipio, expresados en porcentajes con respecto al valor referencial del metro cuadrado de pavimentación de calle o pasaje, según corresponda.
 b) Magnitud del proyecto, entendiéndose por tal su importancia urbana, considerándose para estos efectos el ancho y la longitud de la vía a pavimentar.
-c) Antigüedad del conjunto habitacional, expresada en años, que se acreditará con certificado de la Dirección de Obras Municipales, considerándose para estos efectos un mínimo de 5 años y un máximo de 50 años.
+c) Antigüedad del conjunto habitacional, expresada en años, que se acreditará con certificado de la Dirección de Obras Municipales, considerándose para estos efectos un mínimo de 5 años y un máximo
+de 50 años.
 d) Grado de cobertura o eficacia del proyecto, expresado como la superficie de calzada a construir en m² por unidad de viviendas beneficiadas (M2/VIV.). e) Antigüedad de la postulación, expresada como el número de veces que un Comité ha participado válidamente en procesos de selección de proyectos.
 f) Costo del pavimento o eficiencia del proyecto, que relaciona el costo referencial del pavimento adoptado con el costo referencial del pavimento de menor valor de la misma comuna. 9º.- Para calcular el puntaje por concepto de cada uno de los factores definidos en el número anterior, se procederá de la siguiente forma:
 a) Corresponderá 1 punto de base, más 0,5 punto por cada 1% de aporte que exceda el aporte mínimo exigido. El porcentaje de aporte se calcula en base al valor referencial de la obra, con un límite máximo de un 50%. Si el proyecto de ingeniería fuere financiado por el Comité, se considerará como aporte adicional equivalente a un 3% del valor de la obra, calculado en base al valor referencial del metro cuadrado de pavimento, incluido en todo caso dentro del 50% antes señalado.
-b) Magnitud o importancia urbana del proyecto: corresponderá el puntaje que resulte de la aplicación de las siguientes fórmulas:
+b) Magnitud o importancia urbana del proyecto:
+corresponderá el puntaje que resulte de la aplicación de las siguientes fórmulas:
 PA = 1,5 + 0,5 x (A-6)
 donde:
 PA = Puntaje por ancho de la vía.
@@ -263,26 +271,27 @@ L = Largo de la vía en metros. Con una longitud
 máxima de L = 1.000 metros por postulación.
 El puntaje por magnitud o importancia urbana del proyecto será entonces el resultado de PA + PL.
 c) Antigüedad del conjunto habitacional: corresponderá 0,5 punto por cada año completo y fracción superior a nueve meses, con los límites que señala la letra c) del número 8º de la presente resolución.
-d) Grado de cobertura o eficacia del proyecto: corresponderá el puntaje que resulte de dividir la cantidad de viviendas beneficiadas, por los metros cuadrados de pavimento a construir, y multiplicar por quinientos el resultado obtenido. En caso de postulaciones que provengan de programas financiados o construidos por el Estado o por instituciones de ayuda social sin fines de lucro, el puntaje correspondiente al grado de cobertura será incrementado según la categoría en que se clasifica el proyecto, de la siguiente forma:
+d) Grado de cobertura o eficacia del proyecto: corresponderá el puntaje que resulte de dividir la cantidad de viviendas beneficiadas, por los metros cuadrados de pavimento a construir, y multiplicar por quinientos el resultado obtenido.
+En caso de postulaciones que provengan de programas financiados o construidos por el Estado o por instituciones de ayuda social sin fines de lucro, el puntaje correspondiente al grado de cobertura será incrementado según la categoría en que se clasifica el proyecto, de la siguiente forma:
 Categoría 1: Se multiplica el puntaje por el factor
 1,3.
 Categoría 2: Se multiplica el puntaje por el factor
 1,2.
 Las Categorías corresponden a las definidas en el artículo 3º letra d) de la presente resolución.
 e) Antigüedad de la postulación: Corresponderá 0 punto cuando participe por primera vez en un proceso de selección; cuando participe por segunda vez y las siguientes veces, el puntaje por este concepto será el que resulte de aplicar la siguiente formula:
-AP = 4n
-siendo, n : el número de veces que el proyecto ha
-postulado válidamente en un proceso de
+AP = 2n siendo, n : el número de veces que el proyecto ha postulado válidamente en un proceso de
 selección.
 AP: puntaje por antigüedad de la
 postulación.
-f) Costo del pavimento o eficiencia del proyecto: el puntaje por este factor se obtendrá de aplicar la siguiente fórmula: PC = 20 x (1- (CPA - CB) / CB)
+f) Costo del pavimento o eficiencia del proyecto: el
+puntaje por este factor se obtendrá de aplicar la
+siguiente fórmula:
+PC = 65 x (1- (CPA - CB) / CB)
 Donde:
 PC= Puntaje por costo de pavimento.
 CPA= Costo referencial por m² del pavimento adoptado.
 CB= Costo referencial por m² del pavimento base.
-Corresponde al pavimento de menor valor en cada
-comuna, distinguiéndose calles de pasajes.
+Corresponde al pavimento de menor valor en cada comuna, distinguiéndose calles de pasajes.
 Los costos referenciales por m² de pavimentos a utilizar en este cálculo corresponden a los determinados por el Serviu, según lo establecido en el número 7º precedente.
 Si el costo referencial por m² del pavimento adoptado duplica al costo referencial del m² del pavimento base, o es aún mayor dicho costo, el puntaje por este factor es cero (0).
 En los casos que la vía a pavimentar enfrente instalaciones destinadas a equipamiento público, sean fiscales o bienes nacionales de uso público, no siendo posible contabilizar viviendas beneficiadas, se procederá a descontar para todos los efectos de la postulación y del cálculo del puntaje la superficie de pavimentos en metros cuadrados correspondiente al frente de dicha instalación. La superficie de pavimentos descontada será financiada en su totalidad por el Sector hasta un máximo equivalente al 30% de la superficie total postulada.

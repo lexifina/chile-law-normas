@@ -1,0 +1,1 @@
+Artículo transitorio: Durante el año 2004 el proceso de selección de proyectos efectuado por las Secretarías Regionales Ministeriales de Vivienda y Urbanismo tendrá como fecha de cierre el día 31 de Julio de 2004.
