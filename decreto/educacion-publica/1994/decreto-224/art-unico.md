@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Fuerte denominado "Nuestra Señora de las Nives de Boroa", según plano que se adjunta, ubicado en la comuna de Nueva Imperial, provincia de Cautín, IX Región de la Araucanía.
