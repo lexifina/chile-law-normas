@@ -1,0 +1,1 @@
+Artículo 7°: Las medidas de seguridad que decidan adoptar las entidades obligadas, serán presentadas a las Prefecturas de Carabineros o a la autoridad institucional comprendida en el artículo 13 de la Ley N° 19.303 y contendrán la información necesaria dispuesta por la autoridad policial.
