@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Benjamín Teplizky'', con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Aprúebanse los estatutos por los cuales se ha de regir la citada entidad en los términos que dan testimonio las escrituras públicas de fechas 19 de junio y 21 de octubre de 1998, ambas otorgadas en la Notaría Pública de Santiago, de don Fernando Opazo Larraín.
