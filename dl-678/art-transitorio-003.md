@@ -1,0 +1,6 @@
+Artículo 3°- Los Consejos Regionales deberán autorizar el ejercicio de la profesión a aquellas personas que, sin estar en posesión del título respectivo, se encuentren, a la fecha de publicación de este decreto ley, en algunos de los casos siguientes:
+1.- Contar con 10 años efectivos de servicios docentes directivos o docente propiamente tales.
+2.- Haber impartido enseñanza por más de cinco años y menos de diez. Los profesores que se encuentren en esta situación deberán obtener el título habilitante que corresponda o aprobar los cursos especiales de regularización dentro de un plazo máximo de 8 años.
+3.- Haber ejercido funciones docentes por más de un año y menos de cinco, siempre que, además, estén cursando estudios regulares para obtener el título respectivo en Institutos del Estado o reconocidos por éste.
+Los estudiantes a que se refiere el número anterior deberán acompañar un certificado expedido por las autoridades competentes de los Institutos formadores en que conste la circunstancia de ser alumnos regulares y el curso en el cual están inscritos.
+Bastará para eliminarlos de la opción que otorga esta norma el hecho de no ser promovidos al curso inmediatamente superior, a menos que ello se deba a causas debidamente justificadas a juicio del Consejo.
