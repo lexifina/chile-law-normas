@@ -1,0 +1,1 @@
+ARTICULO 1º.- El presente Acuerdo tiene por objeto proseguir las negociaciones tendientes a incorporar productos negociados en las listas nacionales de los países que lo suscriben -en adelante denominados países miembros- y en el Acuerdo de Complementación Nº 6, al esquema de integración establecido por el Tratado de Montevideo 1980.
