@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 35 exenta.- Santiago, 24 de enero de 1997.- Visto: Estos antecedentes, el Oficio N° 12413-300 de 9 de diciembre de 1996 del Instituto Nacional de Normalización; lo informado por el Sr. Director Nacional del Servicio Nacional del Consumidor mediante los Oficios Ord. N° 82 y 83 de 7 de enero de 1991; lo dispuesto en el N° 16 del artículo 4° del D.F.L. N° 88 de 1953 del Ministerio de Hacienda; lo previsto en el artículo 1° de la Ley N° 16.436 de 1996 y en la Resolución N° 55 de 1992, de la Contraloría General de la República.
+Resuelvo
