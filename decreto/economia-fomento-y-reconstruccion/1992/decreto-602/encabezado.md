@@ -1,0 +1,2 @@
+PONE TERMINO Y DESIGNA NUEVO ORDEN DE SUBROGANCIA AL CARGO DE DIRECTOR NACIONAL DEL SERVICIO NACIONAL DEL CONSUMIDOR
+Núm. 602.- Santiago, 13 de noviembre de 1992.- Visto: estos antecedentes y lo dispuesto en el DFL. N° 242, de 1960; artículo 5° de la ley N° 18.959, artículo 75° de la ley N° 18.834, ley N° 18.757, decreto supremo N° 63, de 1992, del Ministerio de Economía, Fomento y Reconstrucción y artículo 32 de la Constitución Política de la República de Chile, dicto el siguiente Decreto:
