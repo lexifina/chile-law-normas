@@ -33,6 +33,8 @@ m) Manual de Señalización de Tránsito
 Capítulo 2 UF 0,65
 n) Manual de Señalización de Tránsito
 Capítulo 3 UF 0,65
+ñ) Manual de Señalización de Tránsito
+Capítulo 5 UF 0,65
 2.- Para el cálculo en pesos de los valores
 expresados en UF se utilizará el valor registrado
 por ésta el primer día del mes en que se efectúe la venta.
