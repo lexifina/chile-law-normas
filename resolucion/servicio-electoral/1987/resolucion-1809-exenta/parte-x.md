@@ -1,0 +1,3 @@
+1° Las Juntas Inscriptoras de todo el país funcionarán a contar del Lunes 02 de Noviembre de 1987 de Lunes a Sábado de 9 a 13 horas, salvo las situadas en las Provincias de Valparaíso, Santiago y Concepción que lo harán hasta las 14 horas.
+Sin embargo, si al término del horario de funcionamiento se encontraren aún presentes personas que requieren su inscripción, las Juntas continuarán funcionando pero no más allá de las 20 horas.
+2° Las Juntas Inscriptoras continuarán funcionando todos los días hábiles de cada mes, excepto aquellas a las cuales el Servicio Electoral ha suspendido el funcionamiento extraordinario, las que lo harán durante los siete primeros días de cada mes incluyendo el o los sábados.
