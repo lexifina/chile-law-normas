@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo Nº 800 de 25 de agosto de 2000, publicado en el Diario Oficial de 21 de septiembre de 2000, que aprobó reforma de estatutos a la entidad denominada ''Fundación Proyecto de Paz Mundial'', en el sentido de que el decreto que le concedió personalidad jurídica es del año 1994 y no del año 1944, como erróneamente se señaló.
