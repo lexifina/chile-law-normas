@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Envases Multipack S.A.'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumeto protocolizado bajo el Nº2.467, con fecha 12 de marzo de 1999, y las escrituras públicas otorgadas con fechas 13 de octubre de 1999 y 6 de enero de 2000, todos en la Notaría Pública de Santiago, de don Félix Jara Cadot.
