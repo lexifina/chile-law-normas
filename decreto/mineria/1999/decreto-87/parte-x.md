@@ -1,0 +1,1 @@
+Desígnase a contar del 6 de abril de 1999, en el cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, a don Christian Humberto Nicolai Orellana, (RUT Nº 6.069.948-8), Ingeniero Civil, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
