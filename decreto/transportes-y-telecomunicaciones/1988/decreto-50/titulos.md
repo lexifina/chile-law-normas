@@ -33,6 +33,8 @@ Señales Hacia Atrás - Grupo B.
 E. Equipo de Señalización Multifrecuencia.
 F. Liberación de Registradores.
 G. Procedimiento de Señalización.
+Título III: Señalización por Canal Común
+Título IV Gestión de la Señalización
 CAPITULO V De la Señalización para la Selección Directo de Anexos de PABX
 CAPITULO VI De la Modernización de los Sistemas de Señalización
 CAPITULO VII De las Disposiciones Transitorias
