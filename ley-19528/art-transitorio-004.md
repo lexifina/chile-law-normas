@@ -1,0 +1,1 @@
+Artículo 4º.- Los bancos y sociedades financieras en actual funcionamiento deberán completar el capital mínimo que les corresponda de acuerdo con los artículos 66 y 112 de la Ley General de Bancos, en el plazo de tres años contado desde la publicación de la presente ley.
