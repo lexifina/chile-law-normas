@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en el Artículo 4° del Estatuto del Club Deportivo "Juventud Serrano", Unidad Vecinal No. 7, Comuna de Pudahuel, aprobado por Decreto Supremo de Interior 323,de 27 de Marzo de 1984, Diario Oficial 31.911, de 1984, Expediente 4.944, Región Metropolitana.
