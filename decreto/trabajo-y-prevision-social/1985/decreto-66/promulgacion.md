@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Alfonso Márquez de la Plata Yrarrázaval, Ministro del Trabajo y Previsión Social.- Ricardo García Rodríguez, Ministro del Interior.- Winston Chinchón Bunting, Ministro de Salud.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- María Teresa Infante Barros, Subsecretario de Previsión Social.
