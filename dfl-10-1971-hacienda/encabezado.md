@@ -1,0 +1,8 @@
+REFUNDE TASAS DEL IMPUESTO DE COMPRAVENTAS QUE GRAVAN A LOS NEUMATICOS NACIONALES
+Santiago, 3 de Septiembre de 1971.- Hoy se decretó lo que sigue:
+Núm. 10.- Vistos: lo dispuesto en el artículo 77 de la ley N°. 17.416, de 9 de Marzo de 1971, y las facultades que me confiere el artículo 72 de la Constitución Política del Estado, y
+Considerando:
+1°. Que el artículo 77 de la ley N°. 17.416, publicada en el Diario Oficial de fecha 9 de Marzo de 1971, faculta al Presidente de la República para que, dentro del plazo de 180 días, refunda los diferentes impuestos o tasas que afecten a uno o más productos determinados en sus sucesivas etapas de producción o comercialización, sin más limitaciones que la de no aumentar el gravamen total que afecte al o a los productos respectivos ni de modificar la distribución del rendimiento de los impuestos, conforme se hallaba establecida en las leyes vigentes al 9 de Marzo de 1971;
+2°. Que de conformidad con la disposición legal citada en el considerando precedente, el tributo refundido que se establezca en uso de la facultad en referencia puede ser incorporado a cualquiera de las leyes que resulten afectadas pudiéndose, además, introducir en ellas las modificaciones que sean necesarias para armonizar sus disposiciones;
+3°. Que en la comercialización de los neumáticos nacionales se producen situaciones que entorpecen la normal percepción de los impuestos de compraventa de la ley N°. 12.120, que gravan las sucesivas transferencias de dichas especies, particularmente al nivel minorista, circunstancia que hace aconsejable refundir las diferentes tasas de la ley antes citada en un tributo único que grave la primera venta del producto.
+Decreto con fuerza de ley:
