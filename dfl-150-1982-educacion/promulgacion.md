@@ -1,0 +1,2 @@
+Tómese razón, publíquese en el Diario Oficial e insértese en la recopilación oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Alfredo Prieto Bafalluy, Ministro de Educación Pública.- Sergio Fernández Fernández, Ministro del Interior.
+Lo que transcribo para su conocimiento.-Saluda atentamente a Ud.- Alvaro Arriagada Norambuena, Subsecretario de Educación subrogante.
