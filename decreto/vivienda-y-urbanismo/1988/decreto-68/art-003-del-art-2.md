@@ -1,0 +1,1 @@
+Artículo 3°.- Todos los actos y obras relacionados con materias de construcción y Urbanismo que se lleven a cabo dentro del área descrita, no normados en la presente Ordenanza, deberán atenerse a las normas y disposiciones establecidas por el DFL No. 458 (V. y U.) de 1975, Ley general de Urbanismo y Construcciones y otras disposiciones legales atingentes a la materia.
