@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Organización No Gubernamental de Desarrollo Red de Difusión y Desarrollo Artístico Cultural'', que también podrá usar el nombre de ''O.N.G. Mapoche'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.827, con fecha 15 de junio de 1999, ante el Notario Público de Santiago, don Pedro Ricardo Reveco Hormazábal.
