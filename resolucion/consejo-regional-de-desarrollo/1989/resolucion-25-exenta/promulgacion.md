@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría General de la República, Regional de Tarapacá, comuníquese a la Ilustre Municipalidad de Putre y publíquese.- Dr. Hernán Sudy Pinto. Intendente Regional, Presidente del COREDE Primera Región Tarapacá.- Erika Briones Gálvez, Abogado, Secretaria Ejecutiva del Consejo de Desarrollo Primera Región Tarapacá.
