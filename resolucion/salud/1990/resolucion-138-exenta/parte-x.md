@@ -1,0 +1,2 @@
+Agrégase a la resolución exenta No. 1.115, de 14 de julio de 1989, modificada por la resolución exenta No. 1.418, de 22 de septiembre de 1989, del Ministerio de Salud, que aprueba el formulario de licencias médicas, el siguiente No. 3:
+"3°.- Sin perjuicio de lo anterior, las entidades mencionadas en el No. 1 deberán continuar tramitando las licencias médicas extendidas en el formulario vigente con anterioridad al 01 de diciembre de 1989 hasta el 31 de marzo de 1990.".
