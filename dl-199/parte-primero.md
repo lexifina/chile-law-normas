@@ -1,0 +1,1 @@
+Artículo primero.- Substitúyense los impuestos fijados en la letra A) del artículo 3º del decreto ley Nº 154, de 26 de Noviembre de 1973, a los automóviles Peugeot 404, Fiat 600 y Fiat 125 por aquellos que, para estos mismos vehículos, prevé la letra B del artículo citado.
