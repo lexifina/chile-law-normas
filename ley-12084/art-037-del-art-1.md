@@ -1,0 +1,1 @@
+Artículo 37. Todo funcionario que tome conocimiento de compraventas u otras convenciones gravadas por esta ley y de los contratos a que se refiere el artículo 21 deberá exigir previamente que se le exhiba el comprobante de pago del respectivo tributo, para dar curso o autorizar solicitudes, tramitaciones o actuaciones a que se hace referencia en dicha disposición.

@@ -1,0 +1,1 @@
+Artículo 49. Las personas que hagan uso de una boleta o factura utilizada en operaciones anteriores sufrirán las penas del artículo 467 del Código Penal, debiendo aplicarse las del N.o 3 de dicho precepto, aun cuando se trate de cantidades inferiores a las ahí indicadas.

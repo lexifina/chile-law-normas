@@ -1,0 +1,1 @@
+Artículo 33. Los Administradores de Zonas, Inspectores-Jefes, Inspectores, Contadores y aquellos funcionarios expresamente autorizados por el Director General de Impuestos Internos tendrán el carácter de Ministros de Fe para todos los efectos de esta ley y sus reglamentos.

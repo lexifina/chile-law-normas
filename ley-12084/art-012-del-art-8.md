@@ -1,0 +1,1 @@
+Artículo 12. La Comisión podrá crear agencias en provincias cuando lo estime necesario para el cumplimiento de las finalidades que le encomiende esta ley, las que podrán estar a cargo de funcionarios de ella o de otros organismos.

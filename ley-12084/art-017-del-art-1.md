@@ -1,0 +1,1 @@
+Artículo 17. Cuando el precio o valor de las especies sobre que verse la convención afecta a impuesto, se pacte en moneda extranjera, el impuesto que se devengue deberá ser enterado en arcas fiscales en la misma moneda.
