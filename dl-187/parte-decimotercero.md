@@ -1,1 +1,0 @@
-Artículo decimotercero.- Los reajustes que se otorguen de acuerdo con el presente decreto ley no serán considerados renta para los efectos de la ley 15.564 sobre impuesto a la renta, y sus modificaciones.
