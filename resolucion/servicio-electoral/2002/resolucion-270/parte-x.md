@@ -29,7 +29,7 @@ Alejandro Chaparro Cavada
 Juan Saavedra Gorriateguy
 Pía Castelli Fenick
 Waldo Sankan Martínez
-Marcelino Carvaja Ferreira
+Marcelino Carvajal Ferreira
 Osvaldo Avila Castro
 Miguel Angel Rebolledo González
 Adolfo Tannenbaum Ramírez
