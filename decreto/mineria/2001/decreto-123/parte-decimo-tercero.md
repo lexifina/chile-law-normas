@@ -1,0 +1,1 @@
+Artículo décimo tercero: Para los efectos de lo dispuesto en los artículos 146 y siguientes del Código de Minería, el Servicio informará al Tesorero General de la República, en forma separada, aquellas concesiones mineras con patentes impagas amparadas con la patente especial, de aquellas que se rigen por la norma general del inciso primero del artículo 142 del citado Código.

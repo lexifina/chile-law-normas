@@ -1,0 +1,1 @@
+Artículo primero: Para acceder a los beneficios de condonación establecidos en el artículo segundo transitorio de la ley 19.719, los interesados deberán presentar al Sernageomin una solicitud especial de reconocimiento de la calidad de pequeño minero o minero artesanal. Esta certificación los habilitará sólo para este efecto.
