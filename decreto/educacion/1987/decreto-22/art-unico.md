@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico la Basílica Corazón de María, situada en calle Gálvez No. 77 esquina de calle Copiapó, de la ciudad de Santiago, Región Metropolilana, actual calle Zenteno No. 77 esquina de calle Copiapó de la misma ciudad y región.
