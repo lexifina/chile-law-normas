@@ -1,0 +1,3 @@
+Autoriza a la Municipalidad de Ñuñoa para transferir gratuitamente al Fisco el terreno que indica y cuyos deslindes señala y destina al uso fiscal la Plazuela de Los Guindos de la comuna de Ñuñoa, a fin de proceder a la instalación de una prefectura y Cuartel Motorizado para la 13a. Comisaría de Carabineros; deroga los artículos 1.° y 3.° de la ley 11.202, de 9 de septiembre de 1953, que autorizó a la misma Municipalidad para transferir al Fisco una propiedad municipal y al Presidente de la República para expropiar el inmueble señalado.
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
