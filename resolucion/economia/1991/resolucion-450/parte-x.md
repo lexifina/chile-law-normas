@@ -1,2 +1,0 @@
-Por Resolución No. 450, de 12 de Abril de 1991, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se modifica el numeral 3° de la Resolución No. 1331, de 1990, de esta Subsecretaría, que autorizó a AGRICOLA Y FORESTAL Y PESQUERA IBAR Y ABAD, RUT No.
-79.504.690-9, domiciliada en Constitución, para iniciar actividades pesqueras, en el sentido de incluir la autorización para extraer con la nave "Brisa" el recurso Albacora o pez espada (Xiphias gladius), en el litoral de las Regiones I a X, con el arte de pesca enmalle.
