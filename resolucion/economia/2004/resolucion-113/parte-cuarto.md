@@ -1,1 +1,0 @@
-Cuarto: La Entidad deberá dar cumplimiento a las disposiciones establecidas en esta Resolución, referida a los procedimientos para las tarifas de certificación de los desembarques y sanciones respectivas.
