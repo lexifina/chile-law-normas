@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Canto de Agua'' con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 27 de julio y 16 de noviembre de 1998, otorgadas ante el Notario Público de Copiapó, don Luis Alberto Contreras Fuentes.
