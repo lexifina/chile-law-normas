@@ -13,52 +13,13 @@ c) El Presidente de la Corte Suprema.
 d) El Presidente de la Cámara de Diputados.
 e) El Contralor General de la República.
 f) El Jefe del Estado Mayor de la Defensa Nacional.
-g) El Presidente de la Asociación Chilena de
-Municipalidades.
+g) El Presidente de la Asociación Chilena de Municipalidades.
 h) El Presidente de la Conferencia Episcopal de Chile.
 i) El Presidente del Consejo de Pastores.
 j) El Rector de la Universidad de Chile.
-k) El Presidente de la Confederación de la Producción y
-del Comercio.
+k) El Presidente de la Confederación de la Producción y del Comercio.
 l) El Presidente de la Central Unitaria de Trabajadores.
-m) El Presidente de la Federación Social de los Medios
-de Comunicación.
+m) El Presidente de la Federación Social de los Medios de Comunicación.
+o) El Gran Maestro de la Logia de Chile
 La integración a esta Comisión de las personas que forman parte de órganos autónomos o de otros Poderes Independientes del Estado, es por especial invitación del Presidente de la República y no compromete a dichas instituciones.
 Sin perjuicio de lo anterior, la ''Comisión Bicentenario'' podrá invitar a otros funcionarios de la Administración del Estado así como a representantes del sector privado, si lo estimare conveniente, para su buen funcionamiento.
-4) La ''Comisión Bicentenario'' estará compuesta por un ''Comité Asesor Bicentenario'' integrado por diferentes personalidades del ámbito nacional, por un ''Comité de Participación Internacional'' compuesto por representantes chilenos que cumplen funciones destacadas en el extranjero y por una Secretaría Ejecutiva.
-5) El ''Comité Asesor Bicentenario'' tendrá como funciones conocer, estudiar y analizar las propuestas que la ''Comisión Bicentenario'' proponga al Presidente de la República, así como participar con su conocimiento y experiencia en el impulso y apoyo de nuevas iniciativas y en la complementación de aquellas que nazcan de la Comisión. El ''Comité Asesor Bicentenario'' estará integrado por las siguientes personas:
-1.- Andrés Allamand Zabala
-2.- José Bengoa Cabello
-3.- Cristina Bitar Maluk
-4.- Carlos Caszely Garrido
-5.- Elicura Chiquaillaf Nahuelpan
-6.- Gonzalo Cienfuegos Brown
-7.- León Cohen Delpiano
-8.- Claudia di Girólamo Quesmey
-9.- Julio Dittborn Cordúa
-10.- Jorge Edwards Valdés
-11.- Agustín Edwards del Río
-12.- Paula Escobar Chavarría
-13.- Roberto Fantuzzi Hernández
-14.- Cristián Gazmuri Riveros
-15.- Víctor Gubbins Browne
-16.- Alejandro Guillier Alvarez
-17.- Andrónico Luksic Craig
-18.- Gutemberg Martínez Ocamica
-19.- Humberto Maturana Romecin
-20.- Sonia Montecinos Aguirre
-21.- Carlos Montes Cisternas
-22.- Agustín Moreira Hudson
-23.- Andrés Navarro Haeussler
-24.- Sebastián Piñera Echenique
-25.- Rodrigo Roco Fossa
-26.- María Teresa Ruiz González
-27.- Horacio Salinas Alvarez
-28.- Cecilia Serrano Gildemeister
-29.- José Zalaquett Daher
-6) El ''Comité de Participación Internacional'' tendrá por objeto realizar propuestas a la ''Comisión Bicentenario'' respecto de políticas, planes, programas, proyectos y actividades para el bicentenario de la República de Chile, e involucrar en su implementación y promoción a las colonias de chilenos residentes en el extranjero. Los miembros del Comité serán designados oportunamente.
-7) La Secretaría Ejecutiva tendrá por objeto prestar el apoyo técnico y administrativo que sea necesario para el funcionamiento de la ''Comisión Bicentenario'', el ''Comité Asesor Bicentenario'' y el ''Comité de Participación Internacional'' y dependerá de la Presidencia de la República.
-8) Los miembros de la Comisión y de los Comités individualizados precedentemente desempeñarán sus funciones ad honórem.
-9) La ''Comisión Bicentenario'' fijará las normas para su funcionamiento.
-10) La ''Comisión Bicentenario'' informará periódicamente al Presidente de la República sobre el estado de avance de sus funciones.
-11) Los órganos de la Administración del Estado y sus funcionarios deberán prestar, dentro del ámbito de sus respectivas competencias y atribuciones, la colaboración que sea pertinente para el desarrollo del cometido de la ''Comisión Bicentenario''.
