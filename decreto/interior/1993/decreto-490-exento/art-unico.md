@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Decreto Exento N° 142, de 15 de Febrero de 1993, de Interior, en el sentido de dejar establecido que la fecha "06 de Mayo de 1993", fijada a la Corporación Nacional del Cáncer "CONAC", para efectuar una Colecta Pública en todo el territorio nacional -autorizada por dicho Decreto-, se sustituye por "30 de Septiembre de 1993".
