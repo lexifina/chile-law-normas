@@ -1,0 +1,1 @@
+Art. 2.o Las familias ilegalmente constituídas podrán acogerse a los beneficios de la Ley 6,815 y al presente Reglamento si declararen en al solicitud respectiva su voluntad de legalizarse y acreditaren haberlo realizado antes de la fecha en que la solicitud fuere aprobada.
