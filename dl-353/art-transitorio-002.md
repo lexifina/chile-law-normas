@@ -1,0 +1,1 @@
+Segunda.- Tales alumnos se harán acreedores a un cupo adquirido en la universidad a la cual presenten su solicitud de ingreso, la que deberá en base a ello convalidarles los estudios que hayan realizado en la Escuela Normal de procedencia en concordancia con la distribución local o zonas determinadas al respecto.
