@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar de la Dirección de Aprovisionamiento del Estado, aprobado por el D.S. N° 17, de 1978, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
