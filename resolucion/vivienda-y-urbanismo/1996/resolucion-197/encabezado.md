@@ -1,0 +1,3 @@
+DESTINA VIVIENDAS EN LA COMUNA DE TALCA, VII REGION DEL MAULE, PARA POSTULANTES EN CUYO GRUPO FAMILIAR ACREDITADO HAYA UNO O MAS MIEMBROS INSCRITOS EN EL REGISTRO NACIONAL DE LA DISCAPACIDAD, QUE REQUIERAN PARA SU DESPLAZAMIENTO DE UTILIZACION DE SILLAS DE RUEDAS Santiago, 2 de mayo de 1996.- Hoy se resolvió lo que sigue:
+Núm. 197.- Visto: Lo dispuesto en el inciso segundo del artículo 9° del D.S. N° 62 (V. y U.), de 1984 y sus modificaciones, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas destinadas a la atención de situaciones de marginalidad habitacional, dicto la siguiente
+R e s o l u c i ó n:
