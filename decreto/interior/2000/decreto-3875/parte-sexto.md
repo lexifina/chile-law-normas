@@ -1,8 +1,7 @@
 Artículo Sexto: Cada proyecto presentado deberá cumplir con los siguientes requisitos:
 - Las actividades sólo podrán desarrollarse en la comuna respectiva y se deberá cumplir con los requisitos establecidos en el presente reglamento.
 - Cada postulante deberá adjuntar, al momento de la presentación del proyecto, los siguientes documentos:
-a) Certificado de personalidad jurídica vigente, b) Certificado de vigencia del directorio de la organización;
-c) Autorización de uso de lugar para realización de actividades del proyecto, cuando corresponda;
+a) Certificado de personalidad jurídica vigente, b) Acta de Designación del directorio de la organización; c) Autorización de uso de lugar para realización de actividades del proyecto, cuando corresponda;
 d) Perfil y características de los recursos humanos a contratar;
 e) Acuerdo de la organización que decide presentar el proyecto; en caso de proyectos asociados entre dos o más organizaciones, acuerdo de los directorios de las organizaciones involucradas:
 f) Todos los antecedentes técnicos necesarios para presentar el proyecto;
