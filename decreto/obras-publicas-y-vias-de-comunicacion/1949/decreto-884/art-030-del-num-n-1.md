@@ -1,1 +1,0 @@
-Artículo 30.- La autoridad, antes de conceder el permiso de edificación, podrá ordenar al interesado efectúe el reconocimiento del subsuelo para determinar la calidad de éste, la existencia de aguas subterráneas, etc.

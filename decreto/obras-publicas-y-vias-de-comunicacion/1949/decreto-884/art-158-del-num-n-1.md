@@ -1,1 +1,0 @@
-Artículo 158.- No podrán efectuarse reuniones de fieles en locales situados bajo el nivel de las calles o patios de aislación, a menos que estos locales cumplan con las condiciones establecidas en el artículo 134.
