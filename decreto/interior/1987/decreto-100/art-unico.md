@@ -1,0 +1,1 @@
+Artículo único: La población denominada Granjas Antiguas, ubicada en la comuna de Puente Alto, Provincia Cordillera, Región Metropolitana de Santiago, pasará a denominarse "Villa Jorge Alessandri Rodríguez".
