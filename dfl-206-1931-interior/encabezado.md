@@ -1,0 +1,1 @@
+Núm. 206.-Santiago, 15 de Mayo de 1931.- Visto, las facultades que me confiere la ley número 4,945, de 6 de Febrero de 1931 y lo informado por la Contraloría General de la República, según oficio que se acompaña, Decreto:
