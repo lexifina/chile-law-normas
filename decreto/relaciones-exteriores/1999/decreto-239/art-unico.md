@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Administrativo para la Aplicación del Convenio de Seguridad Social, suscrito entre la República de Chile y la República Federativa del Brasil el 9 de diciembre de 1998; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
