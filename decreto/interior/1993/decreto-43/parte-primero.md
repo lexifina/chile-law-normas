@@ -1,0 +1,1 @@
+Artículo Primero: Concédese, por Gracia, a cada uno de los menores, don Pedro Antonio y don César Antonio Sepúlveda Escobar, una pensión equivalente al 50% de un ingreso mínimo mensual, debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso 1° del Art. 5 de la Ley N° 18.647, que se emplea para fines no remuneracionales.
