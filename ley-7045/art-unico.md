@@ -1,0 +1,2 @@
+"Artículo único. Libérase del derecho de estadística, almacenaje, del impuesto establecido en la ley N.o 5,786 y, en general, de todo derecho o gravamen, la internación de un chasis "Chevrolet", modelo 1941, motor N.o AF 823677, cajón N.o X-C-C 438662, llegado de Estados Unidos de Norte América a Valparaíso en el ex vapor "Santa Elena" y consignado al Cuerpo de Bomberos de Los Andes.
+Esta ley regirá desde la fecha de su publicación en el Diario Oficial".
