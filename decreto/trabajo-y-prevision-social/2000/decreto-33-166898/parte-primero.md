@@ -1,0 +1,1 @@
+Primero. Nómbrase a contar del día 11 de marzo de 2000, a don Daniel Farcas Guendelman, RUT Nº7.035.741-0, en el cargo de Director Nacional del Servicio Nacional de Capacitación y Empleo, grado 2 de la E.U.S. en carácter de titular.
