@@ -1,0 +1,6 @@
+MODIFICA DECRETO EXENTO N° 213, DE 1994
+Núm. 194 exento.- Santiago, 26 de Septiembre de 1995.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca en Memorándum Técnico N° 175, de 12 de septiembre de 1995; lo informado por los Consejos Zonales de Pesca de la III y IV Regiones, V a IX Regiones e Islas Oceánicas, X y XI Regiones y por el Consejo Nacional de Pesca; el D.S. N° 354, de 1993; los Decretos Exentos N° 213, de 1994 y N° 148, de 1995, todos del Ministerio de Economía, Fomento y Reconstrucción; el artículo 32 N° 8 de la Contraloría General de la República; los D.S. N° 654 y N° 2.012, ambos de 1994, del Ministerio del Interior; la Resolución N° 55, de 1992, de la Contraloría General de la República y sus modificaciones; el D.F.L. N° 5, de 1983; la Ley N° 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que el artículo 26 del D.S. N° 430, de 1991, citado en Visto establece la facultad y el procedimiento para modificar una vez al año las cuotas globales anuales de captura de los recursos declarados en régimen de plena explotación.
+Que se ha consultado previamente esta medida de administración a los Consejos Zonales de Pesca correspondientes y se ha obtenido la aprobación del Consejo Nacional de Pesca.
+Decreto:
