@@ -1,0 +1,1 @@
+Artículo 2°.- Las modificaciones en la organización y funcionamiento de la Corte Suprema, derivadas de la sustitución de los artículos 95 y 99 del Código Orgánico de Tribunales, entrarán en vigencia el día 1° de marzo siguiente a la fecha de publicación de esta ley.

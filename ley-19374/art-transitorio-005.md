@@ -1,0 +1,1 @@
+Artículo 5°.- La Corte Suprema deberá dictar, dentro del plazo de sesenta días, contado desde la fecha de publicación de esta ley, el auto acordado que regule las materias a que se refieren los artículos 95 y 99 del Código Orgánico de Tribunales.".
