@@ -1,0 +1,1 @@
+"Artículo único.- Créase la comuna de Padre Las Casas, Sede Padre Las Casas, en la Provincia de Cautín, Región de la Araucanía. Comprende la parte de la actual comuna de Temuco ubicada al sur del río Cautín.
