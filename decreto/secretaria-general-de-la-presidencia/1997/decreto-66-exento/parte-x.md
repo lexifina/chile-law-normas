@@ -1,0 +1,1 @@
+1.- Modifícase el Nº 2 del decreto exento Nº 06 de 1997, del Ministerio Secretaría General de la Presidencia de la República, en el sentido de dejar sin efecto la autorización otorgada a D. Rodrigo Egaña Baraona, para usar privativamente un vehículo de dotación de este Ministerio.
