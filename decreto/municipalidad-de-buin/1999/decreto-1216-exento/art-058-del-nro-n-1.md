@@ -1,0 +1,1 @@
+Artículo 58º. Será de cargo del contratista la provisión de materiales, maquinarias, elementos de seguridad y las herramientas necesarias para los trabajos, vehículos de transporte y en general, todos los gastos que originen las obras, a menos que en las Bases Especiales se estipule otra cosa.

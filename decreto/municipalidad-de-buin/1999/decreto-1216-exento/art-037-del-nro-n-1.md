@@ -1,0 +1,1 @@
+Artículo 37º. Toda solicitud de los contratistas, que se relacione con el cumplimiento de sus obligaciones, deberá anotarse en el Libro de Control de Actividades, o de Obras en su caso y presentarse por escrito, al Director competente para consideración y resolución del Alcalde o de él si contara con facultades delegadas.

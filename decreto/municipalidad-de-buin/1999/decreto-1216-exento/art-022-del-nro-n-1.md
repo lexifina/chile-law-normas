@@ -1,0 +1,1 @@
+Artículo 22º. Todo licitante debe garantizar la seriedad de su oferta en la forma y por el monto que en cada caso señalen las Bases de licitación. La garantía de seriedad del adjudicatario será devuelta una vez firmado el contrato. Las garantías de seriedad de las ofertas de los demás proponentes serán devueltas por el Municipio, cuando el adjudicatario haya firmado el contrato.

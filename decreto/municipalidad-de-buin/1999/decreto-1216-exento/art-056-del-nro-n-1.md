@@ -1,0 +1,1 @@
+Artículo 56º. Si hubiere atraso en la entrega de terreno por un hecho imputable a la Municipalidad, se aumentará el plazo de ejecución al contratista por el mismo tiempo de aquél, lo que deberá considerarse en las Bases Especiales.

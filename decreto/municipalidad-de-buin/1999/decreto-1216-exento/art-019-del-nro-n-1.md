@@ -1,0 +1,2 @@
+Artículo 19º. El adjudicatario, salvo que las Bases Especiales establezcan lo contrario, tendrá un plazo máximo de 10 días hábiles, a contar de la fecha de la notificación de la Municipalidad para tal efecto, para suscribir el contrato, previa entrega de la garantía de fiel cumplimiento, estimándose desistido si así no lo hiciere.
+Si el adjudicatario no cumpliere con esta obligación, la Municipalidad hará efectiva la garantía de seriedad de la oferta exigida.

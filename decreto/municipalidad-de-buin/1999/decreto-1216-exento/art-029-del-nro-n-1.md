@@ -1,0 +1,1 @@
+Artículo 29º. Los aumentos y disminuciones de las prestaciones y aquellas que sean extraordinarias, del objeto contratado y que se agreguen, no podrán sobrepasar el 30% del monto del contrato inicial, debiendo ser autorizados, o ratificados en su caso, por decreto alcaldicio, salvo que las Bases indiquen otro porcentaje.

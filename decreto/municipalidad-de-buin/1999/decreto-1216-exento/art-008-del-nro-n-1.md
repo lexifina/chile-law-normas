@@ -1,0 +1,2 @@
+Artículo 8º. Las propuestas se presentarán el día y la hora señalado en el decreto alcaldicio, en dos sobres cerrados caratulados ''Propuesta'' y ''Documentos Anexos''. En ambos sobres se indicará la materia de la licitación, y el nombre y domicilio del proponente.
+Las propuestas y documentos anexos deberán presentarse en idioma castellano, las medidas en unidades métricas y los valores en moneda nacional, salvo estipulación especial de las Bases.
