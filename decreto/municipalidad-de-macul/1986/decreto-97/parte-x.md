@@ -1,0 +1,4 @@
+1.- Modificase la Ordenanza No. 1, de 1985, sobre Derechos Municipales por concesiones, permisos y servicios, según se expresa a continuación:
+A) Agrégase al artículo 24 del título IX el siguiente inciso:
+"El monto que resulte de aplicar las disposiciones de este artículo, por permiso de ruptura y reposición correspondiente a proyectos de inversión de empresas de utilidad pública, cuyas obras ocupen efectivamente una superficie superior a 500 M2. de bien nacional de uso público, y que tengan incidencia significativa en el desarrollo de la ciudad, podrá disminuirse, hasta en un 90%. El mismo, tratándose de obras de infraestructura financiadas por el Estado, tendrán una disminución de hasta 99,9%".
+"Para optar a este beneficio las empresas deberán presentar los antecedentes que permitan al Alcaide determinar la procedencia y monto de la rebaja".
