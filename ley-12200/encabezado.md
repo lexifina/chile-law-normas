@@ -1,0 +1,3 @@
+DECLARA DE UTILIDAD PUBLICA Y AUTORIZA LA EXPROPIACION DE LOS TERRENOS QUE SEÑALA, UBICADOS EN EL DEPARTAMENTO DE COQUIMBO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
