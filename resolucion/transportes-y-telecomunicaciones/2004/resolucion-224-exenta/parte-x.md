@@ -1,0 +1,1 @@
+Fíjase para el año 2004 en quince mil minutos el nivel de consumo mensual promedio para los efectos de los planes de alto consumo definidos en el artículo 2º del decreto supremo Nº 742, de 24 de diciembre de 2003, del Ministerio de Transportes y Telecomunicaciones.
