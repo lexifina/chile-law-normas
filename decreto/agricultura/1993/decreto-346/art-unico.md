@@ -1,0 +1,6 @@
+Artículo único: Declárase zona saturada para anhídrido sulfuroso y material particulado respirable la zona circundante al Complejo Industrial Ventanas, en las áreas jurisdiccionales de las comunas de Puchuncaví y Quintero, de acuerdo a los siguientes límites:
+NORTE: Océano Pacífico a la latitud de la desembocadura del Estero Catapilco, continuando por este curso hasta su confluencia con el Estero La Canela, y tomando este curso hasta su nacimiento en la cumbre del Alto del Agua del Peumo.
+ORIENTE: Desde la cumbre del Alto del Agua del Peumo, siguiendo por la divisoria de las aguas hasta el Cerro Pucalán, continuando en línea recta hasta la cumbre del Cerro Piedra Trepada, de ésta en línea recta hasta la cumbre del Cerro Colorado.
+SUR: Desde la cumbre del Cerro Colorado en línea recta hasta la intersección del canal Mauco con el Estero Mantagua, siguiendo por este cauce hasta su desembocadura.
+PONIENTE: La línea de la costa del Océano Pacífico que va desde la desembocadura del Estaro Mantagua por el Sur, a la desembocadura del Estero Catapilco por el Norte.
+Estos límites se encuentran graficados en las cartas terrestres escala 1:50.000 correspondientes a: Papudo 3230-7115; Limache 3245-7115; Quintero 3245-7130 del Instituto Geográfico Militar, que se acompañan al presente Decreto.
