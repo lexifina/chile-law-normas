@@ -1,0 +1,1 @@
+Creáse una Notaría en Buin, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras de esta ciudad, la que deberá establecer su oficio en la comuna de Paine.
