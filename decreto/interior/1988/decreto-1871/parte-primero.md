@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 3º, 45º, 46º y 50º de los Estatutos de la Junta de Vecinos "Población Molineros", Unidad Vecinal Nº 48, Comuna de San Bernardo, aprobados por Decreto Supremo de Interior 2043 de 1970, Diario Oficial Nº 27.885 de 1971, Exp. 2234, Región Metropolitana.
