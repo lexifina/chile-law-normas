@@ -1,0 +1,3 @@
+CASAS EN VALPARAISO.
+Santiago, Noviembre 16 de 1830.
+El Vice-Presidente de la República, visto el espediente por el Comandante del Resguardo de Valparaiso a consecuencia de haberse construido algunas cosas de madera en la inmediacion del único desembarcadero destinado para la carga y descarga de buques; de lo cual no solo se sigue perjuicio al fisco por la facilidad de hacerse al contrabando, sinó también al comercio en jeneral por la estrechez a que queda reducido el punto por donde se internan y extraen los cargamentos, y por la facilidad de hacerse ocultaciones con detrimento de sus intereses; de acuerdo con el Congreso nacional de plenipotenciarios decreta:
