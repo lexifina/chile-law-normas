@@ -1,0 +1,1 @@
+Artículo Noveno: La Dirección de Aprovisionamiento del Estado deberá enviar al Servicio de Tesorerías toda información referente a los vehículos comprados bajo el sistema de la Ley N° 19.040, debiendo individualizarlos por su placa o patente única y demás antecedentes que se le requieran por el último.
