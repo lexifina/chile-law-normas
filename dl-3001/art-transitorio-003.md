@@ -1,0 +1,1 @@
+Artículo 3°- El beneficio que concede el decreto ley N° 2.968, de 1979, corresponderá también a los trabajadores de los Astilleros y Maestranzas de la Armada y de las Fábricas y Maestranzas del Ejército.
