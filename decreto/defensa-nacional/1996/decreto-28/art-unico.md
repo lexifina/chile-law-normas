@@ -1,0 +1,2 @@
+Artículo único.- Reemplázase el artículo 6° del Decreto Supremo (G) N° 91, de 30.DIC.1994, sustituido por el N° 3 del artículo único del Decreto Supremo (G) N° 35, de 13.JUL.1995, por el siguiente:
+"Artículo 6°.- La Comisión tendrá como plazo para cumplir su cometido y emitir los informes pertinentes hasta el día 30 de noviembre de 1996. Este plazo será prorrogable por tres meses, a contar de esa fecha, si por motivos fundados fuese necesario dicha prórroga.".
