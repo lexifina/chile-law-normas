@@ -1,0 +1,4 @@
+DENOMINA COMO SE INDICA ESTABLECIMIENTOS EDUCACIONALES QUE SEÑALA. UBICADOS EN LA VIII REGION DEL BIO BIO
+Núm. 26 exento.- Santiago. 19 de Enero de 1990.- Considerando: Que es interés del Supremo Cobierno honrar la memoria de aquellas personas chilenas o extranjeras que se hayan destacado en sus actividades y su vida constituya un ejemplo para la comunidad nacional:
+Visto: Lo dispuesto en el Decreto Ley No. 736, de 1974: Decretos Supremos de Educación No. 1.673, de 1979; 10.274, de 1981: 632, de 1983 y 760, de 1986: Resolución No. 1.050, de 1980, de la Contraloria General de la República: acuerdo de sesión de 18 de diciembre de 1989 de la Comisión creada por Decreto Ley No. 736, de 1974: Ordinarios N°s. 6.603 y 6.604, ambos de 1989, del Secretario Regional Ministerial de Educación de la VIII Región del Bío Bío y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile.
+Decreto:
