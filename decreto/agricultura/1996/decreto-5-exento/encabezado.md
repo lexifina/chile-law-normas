@@ -1,0 +1,3 @@
+MODIFICA ARTICULO 2 DEL DECRETO N° 77, DE 1992, QUE PROHIBE LA CAZA EN EL LAGO BUDI, ZONAS DE PUERTO SAAVEDRA, RIOS IMPERIAL Y MONCUL Y AREAS ADYACENTES Santiago, 18 de enero de 1996.- Hoy se decretó lo que sigue:
+Núm. 5 exento.- Visto: lo dispuesto en la ley de caza N° 4.601 y su reglamento contenido en el decreto supremo N° 133, de 1992; el decreto supremo N° 186, de 1994, del Ministerio de Agricultura; el DFL N° 294, de 1960, Ley Orgánica del Ministerio de Agricultura; lo establecido en el decreto ley N° 3.485, de 1980; el decreto supremo N° 868, de 1981, del Ministerio de Relaciones Exteriores; la ley N° 18.755, modificada por la ley N° 19.283; el artículo 32, N° 8 de la Constitución Política de la República, y
+Decreto:
