@@ -1,0 +1,1 @@
+1. Modifícase la concesión de servicio de radiodifusión televisiva en la banda de UHF, otorgada a Compañía de Televisión T.V. Net S.A., para la ciudad de Santiago, Región Metropolitana, mediante Resolución Nº 22, de 1990, en el sentido de ampliar el inicio de servicio por un período de 365 días, contados desde el término del plazo primitivo que venció el 13 de Octubre de 1991.
