@@ -1,0 +1,6 @@
+# Decreto 69 de 1997, Municipalidad de Alhue: APRUEBA ADELANTO DE VIGENCIA DEL REAVALUO DE BIENES RAICES NO AGRICOLAS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=79178&idVersion=1997-11-26>
+- Date: 1997-11-26 (LeyChile (BCN), versión «Única» vigente desde el 26 de noviembre de 1997 (1997-11-26); publicada en el Diario Oficial el 26 de noviembre de 1997, promulgada el 11 de noviembre de 1997)
+- Text layer: html
+- Units: full text (no article headings found)
