@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, anótese y publíquese en el Diario Oficial.- Por orden del Presidente de la República.- Martita Wörner Tapia, Ministro de Justicia Subrogante.- Belisario Velasco Baraona, Ministro del Interior Subrogante. Lo que transcribo para su conocimiento.- Le saluda atentamente.- Bernardo Espinosa Bancalari, Subsecretario de Justicia Subrogante.
