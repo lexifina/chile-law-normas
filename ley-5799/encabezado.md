@@ -1,0 +1,4 @@
+Ley núm. 5,799
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA INVERTIR HASTA LA SUMA DE $ 10.000.000, EN EL FOMENTO DE LA EDUCACION FISICA EN EL PAIS
+El Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
