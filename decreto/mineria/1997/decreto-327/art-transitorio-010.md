@@ -1,0 +1,1 @@
+Artículo 10º.- Las Direcciones de Peajes de los CDEC deberán dar cumplimiento a las funciones establecidas en las letras h) e i) del artículo 182, dentro del plazo de 180 días contado desde la vigencia del presente reglamento.

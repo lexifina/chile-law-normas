@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Sergio Jiménez Moraga, Ministro de Minería.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.- Alejandro Jadresic M., Ministro Presidente Comisión Nacional de Energía.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Gastón Fernández Montero, Subsecretario de Minería Subrogante.

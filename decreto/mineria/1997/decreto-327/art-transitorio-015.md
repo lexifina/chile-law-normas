@@ -1,0 +1,1 @@
+Artículo 15º.- Durante el período que medie entre la fecha de entrada en vigencia de este reglamento y el 31 de diciembre del mismo año calendario, se utilizará para el cálculo de potencia firme de las unidades generadoras, la metodología vigente a comienzos de dicho año en el CDEC correspondiente .
