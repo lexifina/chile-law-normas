@@ -1,0 +1,2 @@
+Artículo único. Abónanse, por gracia y para todos los efectos legales, en la hoja de servicios de don Raúl Alvarez Rivera, 4 años que sirvió como profesor de francés en el Liceo Nocturno "Federico Hanssen", de Santiago, desde el 1.o de Abril de 1930 hasta el 31 de Diciembre de 1934.
+El gasto que demande la aplicación de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
