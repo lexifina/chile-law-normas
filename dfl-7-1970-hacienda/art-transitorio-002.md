@@ -1,1 +1,1 @@
-2°.- El Comité de Empresa deberá constituirse por primera vez dentro del plazo de 30 días de promulgado este decreto para lo cual deberán realizarse las elecciones necesarias para elegir a los delegados del personal, dentro del mismo plazo.
+2° El Comité de Empresa deberá constituirse por primera vez dentro del plazo de 30 días de promulgado este decreto para lo cual deberán realizarse las elecciones necesarias para elegir a los delegados del personal, dentro del mismo plazo.
