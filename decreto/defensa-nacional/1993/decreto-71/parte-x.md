@@ -1,0 +1,2 @@
+1.- Modifícase el Decreto Supremo (G) N° 65, de 22 de octubre de 1993, que designó a los Jefes de Fuerzas, titulares y reemplazantes, en las circunscripciones del territorio nacional, en el sentido que el Jefe de Fuerza Titular de la Circunscripción Alto del Carmen, de la comuna del mismo nombre, de la Provincia de Huasco, es el Teniente de Carabineros Muñoz Durán, Marco Antonio, en lugar del Oficial que allí se consigna.
+El resto de los puntos del citado Decreto no sufrirá modificaciones.
