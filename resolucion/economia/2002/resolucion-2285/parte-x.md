@@ -1,0 +1,3 @@
+Por resolución Nº 2.285, de 21 de octubre de 2002, de esta Subsecretaría, modifícase el numeral 1º de la resolución Nº 1.453 de 2002, de esta Subsecretaría, que estableció la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería de Camarón nailon Heterocarpus reedi, declarada en estado de plena explotación y sometida a dicho régimen de administración, en el litoral de la II a la VIII Regiones, en el área señalada en sus respectivas autorizaciones, al 31 de diciembre de 2001, en el sentido de incorporar el siguiente armador y nave:
+Armador Nave
+González Rivera, Marcelino Walrus
