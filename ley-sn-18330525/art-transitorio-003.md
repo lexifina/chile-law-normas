@@ -1,1 +1,1 @@
-Art. 3º Interin no se dicte la lei de organización de tribunales i juzgados, subsistirá el actual orden de administración de justicia.
+Art. 3º Los actuales Consejeros de Estado cesarán en sus funciones desde que empiece a rejir esta reforma".
