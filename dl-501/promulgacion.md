@@ -1,0 +1,3 @@
+Regístrese en la Contraloría General de la República, publíquese en el Diario Oficial e insértese en el Boletín Oficial de Carabineros de Chile y en la Recopilación Oficial de dicha Contraloría.- AUGUSTO PINOCHET UGARTE, General de Ejército, Comandante en Jefe del Ejército, Presidente de la Junta de Gobierno.- JOSE T. MERINO CASTRO, Almirante, Comandante en Jefe de la Armada.- GUSTAVO LEIGH GUZMAN, General del Aire, Comandante en Jefe de la Fuerza Aérea de Chile.- CESAR MENDOZA DURAN, General Director de Carabineros.- Patricio Carvajal Prado, Vicealmirante, Ministro de Defensa Nacional.- Lorenzo Gotuzzo Borlando, Contralmirante, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Hosmán A.
+Pérez Sepúlveda, Subsecretario de Carabineros.
