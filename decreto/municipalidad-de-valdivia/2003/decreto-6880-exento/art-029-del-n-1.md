@@ -1,0 +1,1 @@
+Artículo 29º: La revisión de las rendiciones de cuenta estará a cargo de la Dirección de Administración y Finanzas, la cual deberá ser aprobada por la Dirección de Control, que además deberá fiscalizar el cumplimiento de la finalidad para la cual fue otorgada la subvención.
