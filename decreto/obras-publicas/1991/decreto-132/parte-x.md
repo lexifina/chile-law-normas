@@ -1,0 +1,2 @@
+1.- Pónese término a contar de esta fecha a los efectos del decreto MOP No. 42 del 10-03-87, vehículo asignado al Departamento de Emergencia y Coordinación de los Servicios de Seguridad del Ministerio de Obras Públicas.
+2.- Pónese término a las condiciones de uso excepcional de acuerdo a los Art. 1° y 3° del decreto ley No. 799/74, de la camioneta Datsun, modelo 1.8 año 1983, motor No. L18555700, chassis No. UP720929280, patente HH.3520-6, rol DAE No. 19026, autorizado por decreto MOP No. 42 del 10-03-87.
