@@ -1,0 +1,1 @@
+Declárase la disolución de la Sociedad Cooperativa de Edificación y Consumo de Obreros y Empleados de Imprenta o Sociedad Cooperativa de Edificaciones y Consumos de Obreros y Empleados de Imprentas, a contar de la fecha del cumplimiento del plazo previsto en sus estatutos para su duración.
