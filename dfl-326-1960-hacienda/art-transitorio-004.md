@@ -1,0 +1,1 @@
+Artículo 4º.- Las actuales cooperativas de vivienda deberán dar cumplimiento a lo dispuesto por el artículo 101 dentro del plazo de 90 días, contados desde la fecha de vigencia del presente decreto con fuerza de ley.
