@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Museo de Arte Moderno (Chiloé)", que puede usar también la sigla "MAM (CHILOE)", con domicilio en ha provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 30 de diciembre de 1991 y 12 de agosto de 1992, otorgadas ante los Notarios Públicos de Castro, don Arcadio Pérez Bórquez y de Santiago, don Enrique Morgan Torres, respectivamente.
