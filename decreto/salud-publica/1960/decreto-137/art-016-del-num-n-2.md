@@ -1,0 +1,2 @@
+Artículo 16.o Los estupefacientes serán guardados en las droguerías, farmacias y establecimientos similares que los posean, en estantes o recintos cerrados con llave.
+Prohíbese mantener, sin autorización de la Dirección General del Servicio Nacional de Salud, en domicilio particular, cualquiera cantidad de estupefacientes que forme parte de las existencias de los establecimientos indicados en el inciso anterior.

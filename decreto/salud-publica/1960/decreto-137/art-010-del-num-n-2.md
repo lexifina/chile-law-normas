@@ -1,0 +1,2 @@
+Artículo 10.o Las personas indicadas en el artículo anterior remitirán a la Dirección General del Servicio Nacional de Salud, dentro de los primeros sesenta días de cada año, por mano o por certificado de correo, los siguientes datos:
+a) Las cantidades totales de materias primas estupefacientes introducidas en el establecimiento y los saldos existentes en la fecha de la comunicación, y b) Las cantidades totales de cada estupefaciente extraído o fabricado durante el mismo lapso y los saldos en la fecha de la comunicación.

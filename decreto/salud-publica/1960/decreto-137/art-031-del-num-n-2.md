@@ -1,0 +1,1 @@
+Artículo 31.o Se permitirá, únicamente, la exportación de los estupefacientes que el país pudiera producir en exceso respecto de las necesidades médicas y científicas de su población, y de aquéllos que por cualquiera circunstancia imprevista fueren estimados innecesarios para el mismo objeto.
