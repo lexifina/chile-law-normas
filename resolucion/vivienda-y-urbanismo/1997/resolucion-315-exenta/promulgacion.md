@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y uno de circulación regional y transcríbase.- Carlos Leal Bilbao, Secretario Regional Ministerial Vivienda y Urbanismo Región de Magallanes y Antártica Chilena.
