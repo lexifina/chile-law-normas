@@ -1,0 +1,14 @@
+Artículo 8º: El Servicio podrá conceder préstamos no reajustables en las condiciones que a continuación se señalan, cuando sus recursos financieros lo permitan y se encuentren contemplados dentro del presupuesto anual.
+a) Préstamos asistenciales: Se otorgarán como complemento de las ayudas económicas a que se refiere el artículo 6º de este reglamento. Su monto máximo será determinado anualmente por el Consejo Administrativo. Su reintegro deberá efectuarse en un plazo no superior a 10 meses.
+b) Préstamos por Matrimonio: Se podrá otorgar un préstamo por matrimonio del afiliado, cuyo monto será fijado anualmente por el Consejo Administrativo. Si ambos contrayentes son afiliados al Servicio se podrá otorgar un préstamo a cada uno de ellos. El plazo para su devolución no podrá ser mayor a 10 meses.
+c) Préstamos Escolares: Se podrán otorgar una vez al año y estarán orientados a solventar gastos de matrícula, útiles y vestuario escolar de los hijos estudiantes que sean causantes de asignación familiar, o bien para solventar gastos de educación de los propios afiliados. Su reintegro deberá efectuarse en un plazo no superior a 10 meses, y su monto máximo se fijará por el Consejo Administrativo.
+d) Préstamos por Nacimiento: Se podrá otorgar un préstamo para atender los gastos que origine el nacimiento de un hijo del afiliado. Si ambos padres son afiliados al Servicio de Bienestar, se podrá otorgar un préstamo a cada uno de ellos.
+Su monto se fijará anualmente por el Consejo Administrativo, y su reintegro deberá efectuarse en un plazo no mayor a 10 meses.
+e) Préstamos Personales: Se otorgarán con el objeto de propender al mejoramiento de las condiciones familiares y/o de trabajo de los afiliados. Su monto máximo será fijado anualmente por el Consejo Administrativo. Su reintegro deberá efectuarse en un plazo no superior a 10 meses.
+f) Préstamos de Auxilio: Se otorgarán ante problemas económicos graves y otras causas justificadas, calificadas por el Consejo Administrativo. Su monto máximo será determinado anualmente por el Consejo Administrativo. Su reintegro deberá efectuarse en un plazo no superior a 10 meses.
+g) Préstamos Habitacionales: El Servicio otorgará préstamos habitacionales a sus afiliados, si sus disponibilidades presupuestarias lo permiten y exclusivamente para los siguientes fines:
+- Completar ahorros previos destinados a la adquisición de una vivienda o compra de sitio, para los afiliados.
+- Cancelar gastos notariales, inscripciones, impuestos de transferencias y comisiones por adquisición de inmuebles para el afiliado.
+- Pago de cuotas al contado o saldos de precios, en operaciones de compra de propiedad para el afiliado.
+- Ampliación o reparación de viviendas ocupadas por el afiliado, siempre que sean de su propiedad.
+El plazo para el pago de estos préstamos no podrá ser superior a 36 meses y su monto se determinará por el Consejo Administrativo.
