@@ -1,0 +1,4 @@
+Artículo 96-C.- En el Ejército, una vez finalizado el proceso de selección anual, el Comandante en Jefe convocará a una Junta de Selección para el Ascenso de Oficiales Superiores, la que tendrá las siguientes atribuciones:
+A) Establecer, por orden de antigüedad, cuando sea necesario proponer uno o más ascensos en determinado escalafón, los Oficiales Superiores o promociones de éstos que integrarán la base de la que se seleccionarán aquellos que serán propuestos para el ascenso al grado jerárquico superior, y
+b) Seleccionar, de entre los Oficiales que integren la base a que se refiere la letra anterior, los que serán propuestos para el ascenso al grado jerárquico superior.
+Los Oficiales Superiores que se encuentren en la situación descrita en el inciso quinto del artículo 32, podrán integrar la base de selección indicada en la letra a) precedente, hasta por un plazo máximo de tres años, contado desde la primera vez que integraron dicha base.
