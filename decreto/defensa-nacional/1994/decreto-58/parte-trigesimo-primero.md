@@ -1,0 +1,1 @@
+Artículo trigésimo primero: Aplicada una sanción disciplinaria y notificada por carta certificada, podrá apelarse de ella, dentro del plazo de quince días, ante el Consejo, el que conocerá del recurso en la primera Sesión Ordinaria o Extraordinaria que celebre con posterioridad a su presentación, debiendo adoptar su resolución con el voto de los dos tercios de sus miembros.

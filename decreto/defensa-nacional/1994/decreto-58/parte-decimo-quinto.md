@@ -1,0 +1,1 @@
+Artículo décimo quinto: Un Delegado Titular o Suplente del Consejo perderá su representación, declarándose vacante el cargo por resolución expresa de la Corporación, acordada en sesión ordinaria, cuando haya faltado a tres sesiones consecutivas o al mismo número, alternadas, dentro del año, sin causa justificada.
