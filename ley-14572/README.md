@@ -1,6 +1,6 @@
 # Ley 14.572: AUTORIZA AL PRESIDENTE DE LA REPUBLICA Y AL DIRECTOR;DE IMPUESTOS INTERNOS PARA QUE DISPONGAN DE LA SUMA QUE;SEÑALA, MODIFICA LAS LEYES Y DECRETOS CON FUERZA DE LEY;QUE INDICA Y CONDONA LAS MULTAS, INTERESES PENALES Y;SANCIONES QUE SE APLICAN POR ATRASO EN EL PAGO DE;IMPUESTOS Y CONTRIBUCIONES DE CUALQUIER NATURALEZA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27774&idVersion=1961-09-28>
-- Date: 1961-09-28 (LeyChile (BCN), versión «Intermedio» vigente desde el 28 de septiembre de 1961 (1961-09-28))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27774&idVersion=1973-01-20>
+- Date: 1973-01-20 (LeyChile (BCN), versión «Última Versión» vigente desde el 20 de enero de 1973 (1973-01-20))
 - Text layer: html
 - Units: 24
