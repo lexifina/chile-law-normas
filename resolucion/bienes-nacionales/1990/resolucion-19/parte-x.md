@@ -1,0 +1,4 @@
+1.- Nómbrase a contar del 27 de Abril de 1990, a don Fredy Villanueva Carrasco (Run No. 3.997.550-5), como Secretario Regional Ministerial de Bienes Nacionales de la IX Región, de la Araucanía, Grado 4° EUR., de la Planta de Directivos de este Ministerio de Bienes Nacionales.
+2.- La persona antes indicada, tendrá derecho a percibir un 80% de la asignación profesional establecida en el DL No. 479 de 1974, y sus modificaciones posteriores.
+3.- El Sr. Villanueva Carrasco, asumirá sus funciones de inmediato, por razones impostergables de buen servicio y deberá rendir caución conforme a lo dispuesto en el Artículo 68 de la Ley No. 10.336 de 1964.
+4.- El gasto que demande este nombramiento, deber imputarse al ITEM: 14 01 01 21 01 001 "Personal de Planta", del Presupuesto del Ministerio de Bienes Nacionales vigente para el año 1990.
