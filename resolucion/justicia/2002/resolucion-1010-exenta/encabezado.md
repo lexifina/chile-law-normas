@@ -1,0 +1,4 @@
+SEÑALA CARACTERISTICAS Y FIJA MENCIONES DE LOS PASAPORTES Y DOCUMENTOS DE VIAJE QUE EXPIDA EL SERVICIO DE REGISTRO CIVIL E IDENTIFICACION
+Núm. 1.010 exenta.- Santiago, 22 de abril de 2002.- Vistos: Lo dispuesto en el artículo 7º, letra n) y u) de la ley Nº 19.477, Orgánica del Servicio de Registro Civil e Identificación; el decreto supremo Nº 1.010, de 1989, del Ministerio de Justicia, que aprobó el Reglamento de Pasaportes Ordinarios y de Documentos y Títulos de Viaje para Extranjeros y la resolución Nº 520 de 1996, de la Contraloría General de la República,
+Considerando: La necesidad de adecuar las características y menciones de los pasaportes ordinarios como de los documentos de viaje que expide el Servicio de Registro Civil e Identificación, dando cumplimiento a los estándares internacionales e incorporando las innovaciones de orden técnico que aseguren al máximo su inviolabilidad,
+R e s u e l v o:
