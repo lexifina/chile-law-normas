@@ -1,0 +1,3 @@
+1.o- Autorízase la existencia legal de la Cooperativa Campesina de San Juan de la Costa Limitada, de San Juan de la Costa;
+2.o- Apruébanse los estatutos sociales por los cuales ha de regirse dicha cooperativa, en conformidad a los términos contenidos en el acta de constitución debidamente suscrita, de fecha 7 de Julio de 1963, según consta de instrumento privado presentado al Departamento de Cooperativas de la Dirección de Industria y Comercio; y
+3.o- Concédese un plazo de tres meses, contados desde la fecha de publicación del presente decreto, para que la Cooperativa Campesina de San Juan de la Costa Limitada, de San Juan, de la Costa, inicie sus operaciones sociales.
