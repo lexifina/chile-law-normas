@@ -5,7 +5,7 @@ Región Puntaje de Puntaje criterios Monto UF
 Corte Cas de Selección del Llamado
 Promedio
 Grupal
-I 553 Vulnerabilidad 20 128.520 UF
+I 553 Vulnerabilidad 20 200.760 UF
 Habilitación Social 20
 Condición de Pobreza 20
 Menor monto promedio 20
@@ -18,8 +18,7 @@ en Llamado anterior
 Lugar de recepción de nuevos antecedentes:
 ARICA:18 de Septiembre Nº 122; Fecha: 23 de Enero Hora: De 9:00 a 13:00 hrs.
 IQUIQUE, Remodelación Oscar Bonilla Block
-D-11 Hasta las 13:00 hrs.
-Lugar de postulación:
+D-11 Hasta las 13:00 hrs. Lugar de postulación:
 ARICA:18 de Septiembre Nº 122; Hora: De 9:00 a 13:00 hrs.
 IQUIQUE, Remodelación Oscar Bonilla Block D-11 Hasta las 13:00 hrs.
 II 563 Vulnerabilidad 20 55.440 UF
@@ -33,7 +32,8 @@ Puntaje Adicional al 20
 Proyecto no seleccionado
 en Llamado anterior
 Lugar de recepción de nuevos antecedentes:: SERVIU y Delegaciones Fecha: 23 de Enero, Hasta las 13:00 hrs.
-Lugar de postulación: SERVIU y Delegaciones Hasta las 13:00 hrs..
+Lugar de postulación: SERVIU y
+Delegaciones Hasta las 13:00 hrs..
 III 554 Vulnerabilidad 10 84.000 U.F.
 Habilitación Social 20
 Condición de Pobreza 30
@@ -45,12 +45,9 @@ Puntaje Adicional al 10
 Proyecto no
 seleccionado en
 Llamado anterior
-Lugar de recepción de nuevos
-antecedentes: Chacabuco Nº 520 3ER piso)
-Fecha: 23 de Enero Hasta las 14:00 hrs.
-Lugar de postulación: Chacabuco Nº 520
-3 ER piso) Hasta las 14:00 hrs.
-IV 533 Vulnerabilidad 20 100.240 UF
+Lugar de recepción de nuevos antecedentes: Chacabuco Nº 520 3ER piso) Fecha: 23 de Enero Hasta las 14:00 hrs.
+Lugar de postulación: Chacabuco Nº 520 3 ER piso) Hasta las 14:00 hrs.
+IV 533 Vulnerabilidad 20 72.240 UF
 Habilitación Social 10
 Condición de Pobreza 30
 Menor monto promedio 20
@@ -61,13 +58,10 @@ Puntaje Adicional al 15
 Proyecto no seleccionado
 en Llamado anterior
 Lugar de recepción de nuevos antecedentes:
-SERVIU (Almagro Nº 372, La Serena) o en
-Delegaciones Provinciales
+SERVIU (Almagro Nº 372, La Serena) o en Delegaciones Provinciales
 Fecha: 23 de Enero Hasta las 13:30 hrs.
 Lugar de postulación: SERVIU
-(Almagro Nº 372, La Serena)
-o en Delegaciones
-Provinciales Hasta las 13:30 hrs.
+(Almagro Nº 372, La Serena) o en Delegaciones Provinciales Hasta las 13:30 hrs.
 V 555 Vulnerabilidad 20 33.040 UF
 Habilitación Social 15
 Condición de Pobreza 25
@@ -90,9 +84,7 @@ Oficina Local de La Ligua:
 Vicuña Mackenna Nº198,
 La Ligua. Hasta las 14:00 hrs.
 Fecha: 23 de Enero Hasta 14:00 hrs.
-Lugar de postulación: Los
-mismos señalados para
-presentar los proyectos
+Lugar de postulación: Los mismos señalados para presentar los proyectos
 VI 532 Vulnerabilidad 15 70.606 UF
 Habilitación Social 15
 Condición de Pobreza 30
@@ -103,12 +95,11 @@ aportes de Terceros
 Puntaje Adicional al 20
 Proyecto no seleccionado
 en Llamado anterior
-Lugar de recepción de nuevos
-antecedentes: SERVIU VI Región Of. 212
+Lugar de recepción de nuevos antecedentes: SERVIU VI Región Of. 212
 Fecha: 23 de Enero Hasta las 13:30 hrs.
 Lugar de postulación: SERVIU VI
 Región Of. 212 Hasta las 18:00 hrs.
-VII 527 Vulnerabilidad 20 149.796 UF
+VII 527 Vulnerabilidad 20 270.148 UF
 Habilitación Social 10
 Condición de Pobreza 30
 Menor monto promedio 20
@@ -119,14 +110,12 @@ Puntaje Adicional 20
 al Proyecto no
 seleccionado en Llamado
 anterior
-Lugar de recepción de nuevos
-antecedentes: SERVIU VII Región 2
-Norte Nº 925
+Lugar de recepción de nuevos antecedentes: SERVIU VII Región 2 Norte Nº 925
 Fecha: 23 de Enero Hasta las
 18:00 hrs.
 Lugar de postulación: SERVIU VII
 Región 2 Norte Nº 925 Hasta las 13:00 hrs.
-VIII 529 Vulnerabilidad 15 272.060 U.F.
+VIII 529 Vulnerabilidad 15 365.640 U.F.
 Habilitación Social 5
 Condición de Pobreza 30
 Menor monto promedio
@@ -136,12 +125,8 @@ aportes de Terceros
 Puntaje Adicional al 10
 Proyecto no seleccionado
 en Llamado anterior
-Lugar de recepción de nuevos
-antecedentes: Depto. Técnico- Sub
-Depto.-Estudios y Proyectos SERVIU
-Región del BIO BIO Rengo Nº 476 -3er
-Piso Fecha: 23 de Enero Hasta las
-16:00 hrs.
+Lugar de recepción de nuevos antecedentes: Depto. Técnico- Sub Depto.-Estudios y Proyectos SERVIU
+Región del BIO BIO Rengo Nº 476 -3er Piso Fecha: 23 de Enero Hasta las 16:00 hrs.
 Lugar de postulación: Depto.
 Operaciones Habitacionales SERVIU
 Región del BIO BIO
@@ -172,14 +157,9 @@ aportes de Terceros
 Puntaje Adicional al 10
 Proyecto no seleccionado
 en Llamado anterior
-Lugar de recepción de nuevos
-antecedentes: Urmeneta N° 680,
-Puerto Montt.
-Fecha: 23 de Enero Hasta las
-12:00 hrs.
-Lugar de postulación: Urmeneta
-N° 680, Puerto Montt Hasta
-las 16:00 hrs.
+Lugar de recepción de nuevos antecedentes: Urmeneta N° 680, Puerto Montt.
+Fecha: 23 de Enero Hasta las 12:00 hrs.
+Lugar de postulación: Urmeneta N° 680, Puerto Montt Hasta las 16:00 hrs.
 XI 543 Vulnerabilidad 20 4.680 U.F.
 Habilitación Social 15
 Condición de Pobreza 25
@@ -187,15 +167,10 @@ Menor monto promedio 20
 subsidio
 Mayor monto promedio 20
 aportes de Terceros
-Lugar de recepción de nuevos
-antecedentes: SERVIU Aysén
+Lugar de recepción de nuevos antecedentes: SERVIU Aysén
 Dpto Operaciones Habitacionales
-Freire N° 5 Primer piso
-Coyhaique Fecha: 23 de Enero
-Hasta las 17:00 hrs.
-Lugar de postulación: SERVIU
-Aysén Depto Operaciones
-Habitacionales Freire N° 5
+Freire N° 5 Primer piso Coyhaique Fecha: 23 de Enero Hasta las 17:00 hrs.
+Lugar de postulación: SERVIU Aysén Depto Operaciones Habitacionales Freire N° 5
 Primer piso Coyhaique Hasta las 17:00 hrs.
 XII 543 Vulnerabilidad 20 44.494 UF
 Habilitación Social 20
@@ -207,8 +182,7 @@ aportes de Terceros
 Puntaje Adicional al 20
 Proyecto no seleccionado
 en Llamado anterior
-Lugar de recepción de nuevos
-antecedentes:
+Lugar de recepción de nuevos antecedentes:
 Punta Arenas: Croacia Nº 722
 Fecha: 23 de Enero Hasta las 17:00 hrs.
 Puerto Natales: Ladrilleros
@@ -217,7 +191,7 @@ Lugar de postulación: Punta
 Arenas: Croacia Nº 722 Hasta las 17:00 hrs.
 Puerto Natales: Ladrilleros
 Nº 516 Hasta las 17:00 hrs.
-RM 564 Vulnerabilidad 20 479.000 U.F.
+RM 564 Vulnerabilidad 20 220.828 U.F.
 Habilitación Social 20
 Condición de Pobreza 20
 Menor monto 20
@@ -227,12 +201,9 @@ aportes de Terceros
 Puntaje Adicional al 20
 Proyecto no seleccionado
 en Llamado anterior
-Lugar de recepción de nuevos
-antecedentes: Arturo Prat 48 -6º
-piso Santiago Centro
+Lugar de recepción de nuevos antecedentes: Arturo Prat 48 -6º piso Santiago Centro
 Fecha: 23 de Enero Hasta las 17:00 hrs.
-Lugar de postulación: Arturo
-Prat 48- 6º piso Santiago
+Lugar de postulación: Arturo Prat 48- 6º piso Santiago
 Centro Hasta las 17:00 hrs.
 3º.- A los criterios de selección antes señalados se agrega el puntaje correspondiente al Jurado Regional, el que no podrá ser superior a 20 puntos y cuyos criterios han sido definidos con anterioridad, sobre los cuales los interesado se podrán informar en las oficina del SERVIU respectivo.
 El número de postulantes seleccionados en cada región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos para el otorgamiento del subsidio directo que para cada caso se fija en la tabla anterior.
