@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, al Ministro de la Corte de Apelaciones de La Serena, don Miguel Carreño Gómez, para los efectos de su jubilacion, el tiempo comprendido entre el 24 de diciembre de 1887 i el 18 de mayo de 1891, en que desempeñó los cargos de procurador del número de la Corte de Apelaciones de Tacna i de abogado-procurador de la Municipalidad de Iquique.
