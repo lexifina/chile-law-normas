@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Karate-Do Tanaka y Gimnasia", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 173, con fecha 09 de febrero de 1988 y la escritura pública otorgada el 19 de julio de 1988, ante los Notarios Públicos de Osorno, don Oscar Aníbal Henríquez Marino y doña Patricia Arndt Herrero, suplente del anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
