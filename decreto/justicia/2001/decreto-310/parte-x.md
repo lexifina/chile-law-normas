@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Señoras de Oficiales de la Fuerza Aérea de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de julio de 2000 y 3 de enero de 2001, otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
