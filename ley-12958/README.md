@@ -1,0 +1,6 @@
+# Ley 12.958: AUTORIZA A LA MUNICIPALIDAD DE RAUCO PARA CONTRATAR UNO O MAS PRESTAMOS HASTA POR LA CANTIDAD DE $ 10.000.000, CON EL FIN DE DESTINARLOS A LA EJECUCION DE OBRAS DE ELECTRIFICACION; PARA SU SERVICIO ESTABLECE UNA CONTRIBUCION ADICIONAL DE UN DOS Y MEDIO POR MIL ANUAL SOBRE EL AVALUO DE LOS BIENES RAICES DE LA COMUNA, Y EL EXCEDENTE DEL IMPUESTO ADICIONAL ESTABLECIDO EN EL ARTICULO 3° DE LA LEY 11.228, DE 24 DE SEPTIEMBRE DE 1953.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27311&idVersion=1989-12-31>
+- Date: 1989-12-31 (LeyChile (BCN), versión «Única» vigente desde el 31 de diciembre de 1989 (1989-12-31); publicada en el Diario Oficial el 9 de septiembre de 1958)
+- Text layer: html
+- Units: full text (no article headings found)
