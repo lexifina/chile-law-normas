@@ -1,0 +1,4 @@
+Ley núm. 9,931
+LIBERA DE TODO DERECHO LA INTERNACION DE 2 CARROS FORD CUYAS CARACTERISTICAS SEÑALA, DESTINADOS A LA I. MUNICIPALIDAD DE LAS CONDES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
