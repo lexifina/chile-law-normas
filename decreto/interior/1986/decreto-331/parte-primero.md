@@ -1,0 +1,6 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 1°, 3° 45°, 46° y 50° de los estatutos de las Juntas de Vecinos que indica:
+- "Villa Santa Carolina", Unidad Vecinal N° 1 (ex-31 de Ñuñoa), Comuna de Macul, aprobado por Decreto Supremo de Interior 812 de 05 de Junio 1970, Diario Oficial 27.712 de 1970, Expediente 381/70, Región Metropolitana.
+- "Nonato Coo III" (ex-Población Nonato Coo III), Unidad Vecinal a-7 (ex-a-43), Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 669 de 02.06.83, Diario Oficial 31.619, de 1983, Expediente 4338/83, Región Metropolitana.
+- "Irarrázaval", Unidad Vecinal a-13 (ex-a-22), Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 885 de 22.06.71, Diario Oficial 27.986, de 1971, Expediente 3883/71, Región Metropolitana.
+- "Población Santa Marta", Unidad Vecinal a39 (ex-a-18), Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 66 de 09 de Enero de 1970, Diario Oficial 27.659 de 1970, Expediente 230/70, Región Metropolitana.
+- "Vicente Pérez Rosales", Unidad Vecinal a-41 (ex-a-19) Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 295 de 23 de Febrero de 1972, Diario Oficial 28.215 de 1972, Expediente 6263/72, Región Metropolitana.
