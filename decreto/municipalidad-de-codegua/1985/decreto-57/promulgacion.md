@@ -1,1 +1,0 @@
-Anótese, comuníquese, publíquese en el Diario Oficial en el mes de Febrero de 1985, e infórmese al Sr. Intendente de la VI Región y archívese.- José Luis Elorriaga Ochandian, Alcalde.- María Gioconda Aranís Rodríguez, Secretaria Municipal.
