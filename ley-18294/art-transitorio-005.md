@@ -1,0 +1,1 @@
+Artículo 5° La Municipalidad de origen continuará pagando las remuneraciones del personal que traspase hasta el mes siguiente de la aprobación del primer presupuesto de la Municipalidad en cuya planta éste se encasille, debiendo efectuarse posteriormente las compensaciones que procedan.
