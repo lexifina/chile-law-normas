@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación de Desarrollo de Huechuraba'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 3 de julio de 1998, 5 de agosto de 1999 y 20 de abril de 2000, otorgadas ante los Notarios Públicos de Santiago, doña Gloria Patricia Cortés Escaida, la primera, y don Max Ordóñez Urbina, interino de la anterior las restantes.
