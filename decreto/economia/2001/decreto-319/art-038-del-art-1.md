@@ -1,0 +1,1 @@
+Artículo 38º. Los reproductores que darán origen a las ovas producidas en el país deberán examinarse individualmente, inmediatamente después del desove, para certificar la ausencia de enfermedades de alto riesgo, respecto de las cuales exista un programa sanitario de vigilancia, control o erradicación, conforme a las normas de este reglamento.

@@ -1,0 +1,8 @@
+Artículo 66º. El Servicio acreditará como laboratorio, para realizar el diagnóstico de enfermedades de especies hidrobiológicas, a aquellos que cumplan con los requisitos siguientes:
+a) disponer de un espacio físico adecuado, delimitando en forma precisa al menos las siguientes áreas: almacenamiento, lavado y esterilización de material, áreas de necropsia o disección y zonas de experimentación.
+b) contar con una distribución apropiada de los espacios, equipos y personal, separando las áreas de Bacteriología, Virología, Histopatología, Parasitología y Biología Molecular, de modo de evitar contaminaciones o confusiones.
+c) contar con un profesional especialista en enfermedades de especies hidrobiológicas, con experiencia en microbiología, que se desempeñe como jefe de laboratorio.
+d) contar con personal técnico suficiente y con la debida titulación, capacitación y experiencia para desarrollar las actividades del laboratorio.
+e) disponer de equipos e instrumentos en cantidad suficiente y en buen estado de funcionamiento de acuerdo a las exigencias de las actividades a realizar.
+f) contar con un inventario del material de laboratorio, los reactivos químicos y los productos biológicos utilizados, los que deberán encontrarse etiquetados y almacenados correcta y sistemáticamente.
+g) disponer de sistemas de registro y archivo de información referente a recepción, manejo y datos de las muestras, antecedentes de las especies hidrobiológicas y de su centro de origen, signología y diagnóstico clínico, metodología y resultados de los diagnósticos presuntivos y confirmativos, antibiograma y profesional responsable del diagnóstico.

@@ -1,0 +1,3 @@
+Artículo 10º. El Servicio deberá, mediante resolución, previo informe del Comité Técnico, establecer programas sanitarios generales y específicos.
+Los programas generales determinarán las medidas sanitarias adecuadas de operación, según la especie hidrobiológica utilizada o cultivada, con el fin de promover un adecuado estado de salud de la misma, así como evitar la diseminación de las enfermedades.
+Los programas específicos estarán referidos a la vigilancia, control o erradicación de cada una de las enfermedades de alto riesgo de las especies hidrobiológicas en todos sus estados de desarrollo.

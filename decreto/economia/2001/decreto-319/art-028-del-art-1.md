@@ -1,0 +1,1 @@
+Artículo 28°. El Servicio fiscalizará que los bioensayos con agentes patógenos vivos o atenuados (bacterias, parásitos, hongos y virus) de especies hidrobiológicas se realicen conforme a la normativa vigente.
