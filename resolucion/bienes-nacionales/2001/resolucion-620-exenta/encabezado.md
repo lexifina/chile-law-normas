@@ -1,0 +1,6 @@
+CONCEDE A "CENTRAL UNITARIA DE JUBILADOS, PENSIONADOS Y MONTEPIADAS DE CHILE" INMUEBLE EN USO GRATUITO EN LA V REGION
+Núm. 620 exenta.- Valparaíso, 7 de mayo de 2001.- Vistos y considerando:
+Estos antecedentes; lo solicitado por la Central Unitaria de Jubilados, Pensionados y Montepiadas de Chile, en expediente Nº 057CU00000006 y consultada la opinión del Sr. Intendente Regional de Valparaíso, en su calidad de Presidente del Consejo Regional, mediante Ord. Nº 2.219, de fecha 22 de marzo del año 2001, Que la recurrente es una organización gremial sin fines de lucro, cuya finalidad es la de agrupar a quienes han cumplido su ciclo de trabajo para luchar en conjunto por mayores oportunidades de acceso a la salud, y a mejorar sus ingresos económicos, para obtener en definitiva una mejor calidad de vida para sus integrantes,
+Que en su presentación ha manifestado que requiere el inmueble para habilitarlo como sede social, que les permita la realización de diversas actividades en beneficio de sus socios,
+Teniendo presente: Las normas contenidas en el DL Nº 1.939, de 1977 y sus modificaciones; la resolución Nº 520, de 1996 de la Contraloría General de la República y el DS Nº 511, de 20 de agosto de 1999, publicado en el Diario Oficial, el 5 de octubre de 1999,
+R e s u e l v o:
