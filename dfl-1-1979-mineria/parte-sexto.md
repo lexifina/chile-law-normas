@@ -1,0 +1,2 @@
+Artículo sexto.- Por decreto conjunto de los Ministerio de Minería y de Economía, que deberá publicarse en el Diario Oficial, el Presidente de la República podrá declarar como normas oficiales nacionales, las normas técnicas y de Calidad Aplicables a los diversos tipos de petróleo, a los combustibles derivados de éste y a cualquiera otra clase de combustibles.
+En la misma forma señalada en el inciso anterior podrán dictarse normas sobre comercialización de los productos allí señalados.
