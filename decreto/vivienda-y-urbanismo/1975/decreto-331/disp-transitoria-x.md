@@ -1,2 +1,0 @@
-Artículo transitorio
-DEROGADO
