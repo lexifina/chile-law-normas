@@ -1,0 +1,1 @@
+Artículo 2.o La Contraloría General de la República hará entrega al Departamento de Deportes del Ministerio de Defensa Nacional, de los bienes que le correspondan en la distribución que ha hecho de los pertenecientes a la ex Dirección General de Informaciones y Cultura.

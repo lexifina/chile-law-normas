@@ -1,0 +1,1 @@
+Artículo 1.o Autorízase al Ministro de Defensa Nacional para designar al personal de los diferentes Servicios del Departamento de Deportes, entre los funcionarios de la planta suplementaria de la ex Dirección General de Informaciones y Cultura, que ha puesto a su disposición el Ministerio de Hacienda.

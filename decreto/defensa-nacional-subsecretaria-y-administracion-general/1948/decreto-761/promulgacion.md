@@ -1,0 +1,1 @@
+Tómese razón, comuníquese, publíquese e insértese en el Boletín de las Leyes y Decretos del Gobierno.- GABRIEL GONZALEZ V.- Guillermo Barrios Tirado.- I. Holger.- Ernesto Merino S.- Jorge Alessandri R.- Fidel Estay.
