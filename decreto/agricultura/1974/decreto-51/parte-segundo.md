@@ -1,0 +1,1 @@
+Segundo: Se declaran forestales los terrenos señalados en el artículo primero con el objeto de defender y proteger la hoya hidrográfica del Río Las Minas y la Laguna Lynch y de acuerdo con lo dispuesto en los Nºs. 2º, 5º y 6º de la letra c) del artículo 1º de la Ley de Bosques.

@@ -1,0 +1,1 @@
+Sexto: Los propietarios de los terrenos que se declaran forestales, podrán acogerse a las franquicias tributarias que contempla el artículo tercero de la Ley de Bosques, siempre que acrediten haber cumplido con el Plan de Trabajo indicado en el artículo cuarto.
