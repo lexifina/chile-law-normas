@@ -1,0 +1,1 @@
+Nómbrase Secretario Ejecutivo de la Comisión Asesora Presidencial para el Bicentenario de la República de Chile, creada por el decreto supremo Nº 176 de 2000, del Ministerio Secretaría General de la Presidencia, a doña Patricia Paola Roa Ramírez, cédula de identidad nacional número 10.381.131-7.
