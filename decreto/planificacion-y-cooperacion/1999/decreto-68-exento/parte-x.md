@@ -1,0 +1,2 @@
+1º Otórgase el patrocinio del Ministerio de Planificación y Cooperación al Primer Salón Internacional de Ayudas Técnicas (SIATEC 2000), para personas discapacitadas, organizado por el Fondo Nacional de la Discapacidad y la empresa Punto Diez S.A., a realizarse en Santiago, entre los días 20 al 24 de enero del 2000, en el recinto de la Estación Mapocho.
+2º Déjase constancia que el patrocinio que se otorga no irrogará gasto para el Ministerio de Planificación y Cooperación.
