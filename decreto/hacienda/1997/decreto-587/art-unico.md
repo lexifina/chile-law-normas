@@ -1,0 +1,5 @@
+Artículo único: Introdúcense las siguientes modificaciones al artículo transitorio del D.S. Nº 368, de 1987, del Ministerio de Hacienda:
+1.- En el inciso tercero suprímese el párrafo final que comienza con la frase: "El Alcalde que no cumpla...".
+2.- Agrégase como inciso final el siguiente:
+"Si al practicar la revisión el beneficiario no fuere habido y no fuere posible notificarlo personalmente para que proporcione los antecedentes relativos al beneficio, el Alcalde podrá notificarlo por carta certificada o citarlo por escrito a través de la entidad pagadora del subsidio para que concurra a proporcionar dichos antecedentes. Si transcurridos 30 días desde practicada la notificación, el beneficiario no se presentare con los antecedentes requeridos, el Alcalde podrá ordenar la suspensión del pago del beneficio, conforme al artículo 27 de este Reglamento.
+Lo anterior, es sin perjuicio de la facultad de extinguir el beneficio establecida en el artículo 9º de la Ley Nº 18.020 si dentro de los 3 meses calendario siguientes al requerimiento el beneficiario no proporcionare dichos antecedentes."
