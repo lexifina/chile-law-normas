@@ -1,0 +1,1 @@
+"Artículo único. Autorízase a la Polla Chilena de Beneficencia para efectuar, a contar del año 1952, un sorteo anual especial, cuyo producto se destinará a la Junta Central de Beneficencia, la cual subvencionará anualmente a la Sociedad "Pro Ayuda del Niño Lisiado" con el 60% de producto del dicho sorteo.
