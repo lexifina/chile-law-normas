@@ -1,3 +1,0 @@
-MODIFICA NOMINA DE ARMADORES INDUSTRIALES Y EMBARCACIONES HABILITADOS PARA REALIZAR ACTIVIDADES PESQUERAS EN UNIDAD DE PESQUERIA DE JUREL DEL ARTICULO 1º LETRA D) DEL DECRETO Nº 354, de 1993
-Núm. 1.465.- Valparaíso, 5 de noviembre de 1997.- Visto: Lo informado por la División de Desarrollo Pesquero de esta Subsecretaría en Memorándum Nº 481 de 2 de octubre de 1997; lo dispuesto en el D.F.L. Nº 5, de 1983; el D.S. Nº 354, de 1993, del Ministerio de Economía, Fomento y Reconstrucción; el artículo 22 del D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, que fijó el texto refundido de la Ley 18.892 sobre Pesca y Acuicultura; las Resoluciones Nº 902, Nº 1.292 y Nº 1.293, de 1997, todas de esta Subsecretaría.
-R e s u e l v o:
