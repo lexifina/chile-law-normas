@@ -1,0 +1,1 @@
+Aumentar el capital social de $ 1.013.891.482 dividido en 51.815.763 acciones sin valor nominal a $ 4.013.891.482 dividido en 127.287.461 acciones sin valor nominal, dentro del plazo de 3 años contado desde el 23 de abril de 1992.
