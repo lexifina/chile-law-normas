@@ -1,0 +1,4 @@
+AGREGA DISPOSICION TRANSITORIA AL MANUAL DE PROCEDIMIENTO DEL BANCO DE PROYECTOS DEL FONDO CONCURSABLE PARA PROYECTOS HABITACIONALES SOLIDARIOS
+Núm. 1.760 exenta.- Santiago, 2 de junio de 2003.- Visto: El D.S. N° 155 (V. y U.), de 2001 y sus modificaciones, que reglamenta el Otorgamiento de Subsidios Habitacionales mediante la Modalidad Fondo Concursable para Proyectos Habitacionales Solidarios; la resolución exenta N° 2.587, de fecha 12 de julio de 2002, publicada en el Diario Oficial del 23 de julio de 2002 y sus modificaciones; y,
+Considerando: La conveniencia de introducir una modificación transitoria al Manual aprobado por resolución exenta Nº 2.587, de los Ministerios de Hacienda y de Vivienda y Urbanismo, de modo de obtener una mayor flexibilidad inicial en su operación, dicto la siguiente,
+R e s o l u c i ó n:
