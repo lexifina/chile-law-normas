@@ -1,0 +1,4 @@
+1.- Prohíbese el uso de fármacos que contengan Cloranfenicol o cualquiera de sus sales, en animales cuyos productos y subproductos, con o sin industrialización, sean destinados a la alimentación humana.
+2.- Las prohibiciones dispuestas en la presente Resolución comenzarán a regir acontar de 180 días de la fecha de su publicación en el Diario Oficial.
+3.- Los usuarios podrán solicitar la modificación de los registros de los productos que contengan Cloranfenicol o cualquiera de sus sales, en cuanto a las indicaciones clínicas de uso en lo que a las especies se refiere, en un plazo que no exceda los 180 días.
+4.- Una vez transcurrido el plazo de 180 días, quedarán cancelados todos los registros sanitarios de los productos farmacéuticos de uso veterinario que contengan en su formulación el principio activo Cloranfenicol o cualquiera de sus sales, que no hayan sido modificados a través del número anterior.
