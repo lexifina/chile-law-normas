@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Pensionados y Montepiadas de la Ley Diez Mil Trescientos Ochenta y Tres, Ex S.S.S. y Otras", con domicilio en la provincia de Chañaral, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de marzo de 2002 y 29 de enero de 2004, ambas otorgadas en la Notaría Pública de Chañaral, de doña Irma Cáceres Peña.
