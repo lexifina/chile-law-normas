@@ -1,1 +1,0 @@
-Anótese e infórmese al señor Intendente Regional de la Octava Región del Bío Bío, publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales pertinentes y archívese.- Mario A. Urra Riquelme, Alcalde.- Ricardo E. Soto Torres, Secretario Municipal.
