@@ -1,0 +1,4 @@
+Ley núm. 11.612
+LIBERA DE DERECHOS DE INTERNACION, DE ALMACENAJE, ETC., AL EQUIPO QUE SEÑALA DE RAYOS X, DESTINADO AL SERVICIO MEDICO NACIONAL DE EMPLEADOS
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
