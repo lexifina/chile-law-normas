@@ -4,11 +4,12 @@ Lunes Martes Miércoles Jueves Viernes
 3-4 5-6 7-8 9-0 1-2
 2º Respecto de los vehículos y tipos de servicios que a continuación se indican, la restricción mencionada en el resuelvo Nº 1, se modificará en los siguientes aspectos:
 a) Transporte de carga: La restricción regirá en el área interior del perímetro delimitado por la circunvalación Américo Vespucio, entre las 10:00 y las 17:00 horas.
-b) Buses licitados: La restricción regirá entre las 10:00 y las 17:00 horas.
+b) Buses licitados: La restricción regirá entre las 10:00 horas y las 16 horas.
+Todos los buses licitados cuya salida se efectúe antes de las 10:00 horas AM, deberán completar su recorrido hasta llegar al terminal de destino; y los que circunvalen, deberán finalizarlo en el terminal de origen.
 c) Buses rurales: La restricción regirá entre las 10:00 y las 17:00 horas.
 d) Buses interurbanos: (según lo definido en el artículo 6º del DS Nº 212/92 del MTT): La restricción regirá entre las 10:00 y las 17:00 horas.
 e) Transporte escolar: La restricción regirá entre las 20:30 y las 06:00 horas del día siguiente.
-3º Los fines de semana tendrán prohibición de circulación todos los buses que presten servicio de transporte público de pasajeros (urbanos y rurales) y los servicios de transporte escolar, entre las 00:00 y las 24:00 horas, en toda la provincia de Santiago y en las comunas de San Bernardo y Puente Alto, de acuerdo al siguiente calendario:
+3º Los fines de semana tendrán prohibición de circulación los servicios de transporte escolar, entre las 00:00 y las 24:00 horas, en toda la provincia de Santiago y en las comunas de San Bernardo y Puente Alto, de acuerdo al siguiente calendario:
 ULTIMOS DIGITOS PLACA PATENTE UNICA
 Período Sábado Domingo
 Marzo a julio Pares (0-2-4-6-8) Impares (1-3-5-7-9)
