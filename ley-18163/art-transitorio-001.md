@@ -1,0 +1,1 @@
+Artículo transitorio.- Se entenderá que los bonos de la reforma agraria a que se refiere el artículo 132 de la Ley N° 16.640 ya emitidos tienen el carácter de bonos a la orden por el solo ministerio de la ley y para todos los efectos legales.
