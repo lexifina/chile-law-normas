@@ -1,0 +1,6 @@
+AUTORIZA A VEHICULOS DE EMPRESA DE SERVICIOS SANITARIOS DE LA ARAUCANIA S.A. QUE SEÑALA, PARA CIRCULAR EN CONDICIONES QUE INDICA
+Núm. 103 exento.- Santiago, 31 de mayo de 1996.- Visto: Artículo 3° del D.L. N° 799 de 1974, modificado por el DFL. N° 12-2.345 de 1979; Decreto N° 654 de 1994, en su artículo 1° N° 7, modificado por el Decreto N° 976 de 1995, ambos del Ministerio del Interior; Oficio Segpres (D. Ejec.) N° 225 de 1994; Circular N° 9.277 de 1975; Ordinario N° 02968 de 1996, de la Corporación de Fomento de la Producción; Resolución N° 55 de 1992, de la Contraloría General de República, y antecedentes que se acompañan.
+Considerando:
+Que, la Empresa de Servicios Sanitarios de la Araucanía S.A., ESSAR S.A., filial de la Corporación de Fomento de la Producción, ha solicitado la autorización para que los vehículos de su propiedad puedan circular sin el disco distintivo, a que se refiere el artículo 3° del DL. N° 799 de 1974, el cual será reemplazado por el logotipo de la Empresa.
+Que, lo anteriormente solicitado se fundamenta en la necesidad de generar una imagen corporativa más acorde con la calidad de Sociedad Anónima regida por las normas del derecho privado y además con el fin de contribuir a una mejor atención e identificación ante situaciones de emergencias que se pudieran producir en la zona.
+D e c r e t o:
