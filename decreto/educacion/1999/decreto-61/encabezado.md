@@ -1,0 +1,4 @@
+INTRODUCE MODIFICACIONES AL DECRETO Nº53, DE 1995, QUE REGLAMENTA PROGRAMA DE BECAS ESPECIALES PARA ALUMNOS DE ENSEÑANZA MEDIA Y FIJA TEXTO REFUNDIDO
+Núm. 61.- Santiago, 16 de febrero de 1999.- Considerando: Que, la ley Nº19.596, de Presupuestos del Sector Público para el año 1999 consigna un fondo destinado a financiar Becas Especiales para alumnos de Enseñanza Media, el que se entregará durante los meses del año lectivo de conformidad al decreto supremo Nº53 de 1995, del Ministerio de Educación y sus modificaciones, y
+Visto: Lo dispuesto en los artículos 32 Nº8 y 35 de la Constitución Política de la República de Chile, leyes Nº15.720 y 19.596 de Presupuestos del Sector Público para el año 1999; decreto supremo Nº53, de 1995, modificado por los decretos supremos Nºs. 169, de 1996, 311, de 1997 y 90, de 1998, todos de Educación y la resolución Nº520, de 1996, de la Contraloría General de la República.
+D e c r e t o:
