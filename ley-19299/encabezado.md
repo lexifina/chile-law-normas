@@ -1,0 +1,3 @@
+MODIFICA EL DECRETO CON FUERZA DE LEY N° 44, DE 1978, DEL MINISTERIO DEL TRABAJO Y PREVISION SOCIAL, Y LA LEY N° 18.867, EN LO RELATIVO A NORMAS SOBRE SUBSIDIOS MATERNALES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
