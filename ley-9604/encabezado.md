@@ -1,0 +1,3 @@
+AUTORIZA LA INVERSION DE LOS FONDOS QUE INDICA EN LA ADQUISICION DE UN BIEN RAIZ UBICADO EN VALPARAISO, CUYO DESTINO SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
