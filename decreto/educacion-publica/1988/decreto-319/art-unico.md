@@ -1,0 +1,1 @@
+Artículo único: Deróganse los Decretos Supremos de Educación N°s. 12 y 429, ambos de 1985. reglamentarios para la aplicación en Chile del Convenio Regional de Convalidación de Estudios, Títulos y Diplomas de Educación Superior en América Latina y el Caribe.
