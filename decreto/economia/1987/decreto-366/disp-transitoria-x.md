@@ -1,0 +1,1 @@
+Artículo Transitorio.- Las modificaciones establecidas por el presente decreto regirán a contar desde el 15 de Diciembre de 1987, con excepción de la contenida en el Nº 1, que entrará en vigencia a la fecha de su publicación en el Diario Oficial.
