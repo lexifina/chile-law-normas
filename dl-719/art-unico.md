@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio entre el Gobierno de Chile y el Gobierno de los Estados Unidos de América para la Venta de Productos Agrícolas, suscrito en Santiago, con fecha 25 de Octubre de 1974.
