@@ -1,0 +1,5 @@
+Artículo 24° La administración general del Servicio de Bienestar corresponderá al Comité de Bienestar, integrado por 6 miembros titulares, debiendo tener todos la calidad de funcionarios afiliados al Sistema de Bienestar.
+De acuerdo a la Ley de Bienestar, si en el Municipio hubiere más de una Asociación Gremial de Funcionarios, la representación de éstas en el Comité de Bienestar, en la parte correspondiente, será proporcional al número de afiliados. Por lo tanto, para la conformación del Comité de Bienestar, se considerará el total de socios de las Asociaciones, suma que será divisible por 3. Su resultado corresponderá a la cantidad mínima de socios que deben pertenecer a cada Asociación para que tengan representación en el Comité. La Asociación que no tenga el mínimo de socios que se indican en este artículo, no tendrá representación en el Comité de Bienestar.
+La composición o integración de dicho Comité se efectuará de la siguiente forma:
+a) La o las Asociaciones Gremiales de Funcionarios, con representación según cálculo proporcional, nombrará a sus 3 representantes.
+b) El Alcalde, con aprobación del Concejo Municipal, nombrará a sus 3 representantes.

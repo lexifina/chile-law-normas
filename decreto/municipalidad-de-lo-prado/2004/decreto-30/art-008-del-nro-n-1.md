@@ -1,0 +1,3 @@
+Artículo 8° Las solicitudes de afiliación al Servicio de Bienestar deberán remitirse por escrito al Comité de Bienestar, el que deberá pronunciarse al respecto en la sesión ordinaria siguiente a la fecha de la solicitud.
+La solicitud que se presente deberá dejar establecido expresamente que el afiliado conoce y acepta todas las disposiciones contenidas en el presente Reglamento y que acepta que se le descuenten, de sus remuneraciones, los aportes y deudas que contraiga con el Bienestar.
+Los jubilados que deseen afiliarse al Servicio de Bienestar también deberán efectuar por escrito su presentación, pagando de su cargo, la cuota de incorporación, las cotizaciones correspondientes a la cuota social y al aporte del empleador.

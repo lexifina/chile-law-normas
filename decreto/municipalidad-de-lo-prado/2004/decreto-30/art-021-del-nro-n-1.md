@@ -1,0 +1,4 @@
+Artículo 21° Los requisitos para el pago de las prestaciones pecuniarias serán los siguientes:
+a) La documentación de respaldo para solicitar el pago de bonificaciones, deberá enterarse al Servicio de Bienestar, dentro de los 30 días hábiles efectuado el gasto en salud sólo de aquellas subsidiadas y que se establecen en este Reglamento.
+b) El solicitante de pago de bonificación, deberá entregar los documentos originales o copias simples de éstos, sin enmendaduras, extendidos a nombre del causante de la prestación, en este caso del afiliado; boletas y facturas cuando corresponda, copia de órdenes de atención de salud, copia de programa médico u otros documentos que acrediten el gasto incurrido y su pago.
+c) Los beneficios sociales que no correspondan a salud, se deberán cancelar dentro de los 5 días hábiles de ocurrido el evento, contra presentación del documento original que corresponda, de acuerdo a la disponibilidad presupuestaria.
