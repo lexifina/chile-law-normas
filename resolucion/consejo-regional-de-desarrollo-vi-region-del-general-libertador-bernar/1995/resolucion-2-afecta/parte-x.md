@@ -1,0 +1,3 @@
+I.- Promúlgase el Plan Regulador Comunal de La Estrella, que consta en el correspondiente Plano y Ordenanza del Referido Plan Regulador Comunal.
+II.- Remítase copia autorizada, de la presente Resolución, a la Municipalidad La Estrella, para que junto con la Ordenanza Local modificatoria correspondiente, sea íntegramente publicada por una vez en el Diario Oficial de la República de Chile, además, igualmente publicada, en extracto en algún Diario de mayor circulación de la comuna.
+III.- Remítase el Plano correspondiente al Plan Regulador Comunal de La Estrella a la Municipalidad de La Estrella, a fin de que ésta proceda a archivarla en el Conservador de Bienes Raíces respectivo.
