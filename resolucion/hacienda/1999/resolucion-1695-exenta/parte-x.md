@@ -1,0 +1,1 @@
+1º.- Postérgase la obligación impuesta a los empleadores de informar la Base Imponible Tributable y el correspondiente Impuesto Unico de Segunda Categoría del afiliado o trabajador en las Planillas señaladas en el Vistos, la cual se hará exigible a partir de las remuneraciones del mes de mayo de 1999.
