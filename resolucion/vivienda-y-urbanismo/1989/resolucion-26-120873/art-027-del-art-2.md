@@ -1,10 +1,4 @@
-ARTICULO 27 Sin perjuicio de lo dispuesto en el Plan Intercomunal de Santiago, la instalación de bombas de bencina y centros de servicio automotriz en las Zonas B C, D y E establecidas en el Artículo 21 de la presente Ordenanza deberán cumplir con las normas de dichas zonas y además con las siguientes condiciones:
-a) Distancia Mínima entre dos bombas de bencina: 300 m.
-b) Distancia mínima desde la entrada y salida hasta la esquina más próxima:
-- en calles de la Red Vial Intercomunal: desde la entrada: 15 m; desde la salida: 30 m.
-- en calles de la Red Vial Comunal: desde la entrada:
-10 m.; desde la salida: 15 m.
-c) Ancho de los accesos: de 4 a 7.5 m. En caso que se consulten dos en una cuadra, la suma total de sus anchos no podrá ser superior a los 12 m.
-d) Angulo mínimo entre el eje de los accesos y el eje de la vía: 45 grados.
-Angulo máximo entre el eje de los accesos y el eje de la via: 70 grados.
-e) Distanciamiento mínimo de las edificaciones a los deslindes: 3 m. La faja de aislación resultante de este distanciamiento deberá ser arborizada.
+ARTICULO 27
+Las Academias, los Institutos de Formación Técnica y/o Profesional, los Centros de Formación de Adultos, las Universidades y Centros de Enseñanza Superior deberán contemplar patios y/o espacios abiertos, destinando para este efecto el 60% de la superficie destinada al área libre, según lo establecido para cada Zona en la presente Ordenanza.
+Deberán localizarse en vías de un ancho mínimo de 20 mts. entre líneas oficiales y en predios con una superficie mínima de 1500 mts.².
+Adicionalmente, en el caso de los inmuebles declarados Monumentos Históricos o de Conservación Histórica, los proyectos que se formulen para estos fines, deberán respetar las condiciones originales de dichos inmuebles, en términos de sus características arquitectónicas, estilísticas, volumétricas, de altura. En consecuencia, el tipo de intervención implica acciones que apuntan básicamente a revalorizar, recuperar o reutilizar el inmueble, admitiéndose transformaciones y alteraciones interiores siempre que se respeten la estructuración interior y los pisos o niveles existentes. En cuanto a las fachadas, sólo se admite su restauración. Los proyectos que se definan para este tipo de inmuebles, requerirán del V° B° previo del Consejo de Monumentos Nacionales o de la Secretaría Ministerial Metropolitana según corresponda.

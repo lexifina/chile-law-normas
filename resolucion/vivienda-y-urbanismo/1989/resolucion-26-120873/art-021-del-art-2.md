@@ -1,3 +1,3 @@
-ARTICULO 21 Para los efectos de aplicar la presente Ordenanza, la Comuna de Santiago se divide en las siguientes Zonas, las que se encuentran graficadas en los Planos PRS-01B y PRS-02:
-Zona A Zona B Zona C Zona D Zona F Zona G
-La fusión o subdivisión predial, producida con posterioridad a la aprobación del presente Plan Regulador, no alterará la zonificación existente. Un predio podrá quedar emplazado en más de una Zona
+ARTICULO 21
+No se permite la extracción de árboles en los lugares públicos salvo casos muy especiales calificados por la Dirección de Obras Municipales en conjunto con la Dirección de Ornato, Parques y Jardines. Los proyectos de edificación nueva deberán ubicar el acceso a los estacionamientos respetando la posición de los árboles existentes en el bandejón, y deberá disponerse la protección de los mismos durante el periodo de la construcción de la obra.
+No obstante lo anterior, si por razones de fuerza mayor fuese necesario extraer un árbol existente, deberá procederse a su reposición mediante una planta similar, que tenga un desarrollo mínimo de 3 metros de alto.
