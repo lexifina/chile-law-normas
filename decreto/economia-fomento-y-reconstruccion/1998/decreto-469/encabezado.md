@@ -1,0 +1,3 @@
+NOMBRA SECRETARIO REGIONAL MINISTERIAL DE ECONOMIA DE LA III REGION A DON MANUEL ANDRES AVALOS LUZ
+Núm. 469.- Santiago, 31 de agosto de 1998.- Visto: Artículos Nºs. 3º, 7º, 14º, de la ley Nº 18.834; DFL Nº 61 de 19 de abril de 1990, exceptúa de requisitos a los cargos de exclusiva confianza; Artículo 61º de la ley Nº 19.175; DFL. Nº 1/18.834 de 1994; lo dispuesto en el artículo Nº62 del decreto supremo del Ministerio del Interior Nº 291, de 20 de marzo de 1993, que fija el texto refundido de la ley Nº 19.175, sobre Gobierno y Administración Regional; resolución Nº 520 de 1996, de la Contraloría General de la República, y antecedentes que se acompañan.
+D e c r e t o:
