@@ -1,0 +1,1 @@
+Artículo 2.o- Los empleados que sean encasillados en un cargo profesional o técnico deberán acreditar los requisitos respectivos; asimismo, para ser encasillado en los cargos de Supervisor o de Procurador Judicial, deberán acreditarse los requisitos establecidos en la presente ley.
