@@ -1,0 +1,1 @@
+Artículo transitorio.- En los encasillamientos y nombramientos a que se refiere esta ley, en casos calificados en la misma resolución, podrá eximirse, por única vez, de algunos de los requisitos para ocupar determinados cargos.".
