@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo N° 594, de 14 de Junio de 1984, de Interior, en el sentido que se reemplaza la dependencia de la Central Nacional de Informaciones de la ciudad de Antofagasta por la de calle Eduardo Orchard N° 1351, de la misma ciudad.
