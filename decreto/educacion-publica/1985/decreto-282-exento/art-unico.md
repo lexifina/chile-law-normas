@@ -1,1 +1,0 @@
-Artículo único.- Modifícase a contar de la total tramitación del presente decreto, el artículo 3° del decreto exento de Educación No. 208, de 1980, en el sentido de eliminar la frase final "y en el resto del país, cuando así se solicite".
