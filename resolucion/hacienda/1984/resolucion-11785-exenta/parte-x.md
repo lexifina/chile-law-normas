@@ -1,0 +1,4 @@
+Ha lugar a lo solicitado.
+Autorízase a don Alfonso Lange Horn, Rut: 3.071.924-7, para acogerse el régimen de excepción establecido en el punto N° 7, de la parte expositiva de la resolución N° Ex 328, del 04 de Marzo de 1977, para los efectos de retener el Impuesto al Valor Agregado proveniente de comisiones pagadas desde el extranjero a través de instituciones bancarias, el que deberá declarar y pagar dentro de los plazos legales.
+La autorización que se concede tendrá vigencia a contar del día primero del mes siguiente a aquél en que sea publicada la presente resolución en el Diario Oficial y tendrá validez mientras, a juicio del Servicio, se cumplan las condiciones estipuladas, debiendo mantenerse copia autorizada en su establecimiento comercial, al mismo tiempo que deberá exhibirla a los funcionarios fiscalizadores, cada vez que lo requieran.
+Publíquese el texto completo de esta resolución en el Diario Oficial de cuenta y costo del ocurrente.
