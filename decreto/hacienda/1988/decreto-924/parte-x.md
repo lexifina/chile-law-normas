@@ -1,0 +1,1 @@
+Desígnase, a contar desde el 01 de Noviembre de 1988, como Secretario Regional Ministerial de Hacienda de la VIII Región, Bío-Bío, a don Erico Wolf Betancourt, sin perjuicio del desempeño de su actual cargo de Secretario Regional Ministerial de Economía, Fomento y Reconstrucción de dicha Región.
