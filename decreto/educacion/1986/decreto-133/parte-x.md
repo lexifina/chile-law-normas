@@ -1,0 +1,1 @@
+Por decreto N° 133, de 1986, se aprobó una modificación al convenio de traspaso de la Escuela Básica F - 129, de Conchalí, aprobado por decreto N°8.186, de Educación, de 1981, que incide en la cláusula sexta, relativa al bien raíz.
