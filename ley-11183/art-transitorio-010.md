@@ -1,0 +1,1 @@
+Artículo 10.o.- El inciso segundo que en virtud de lo dispuesto en el artículo 3.o de esta ley se agrega al artículo 499 del Código Orgánico de Tribunales, se aplicará a las designaciones que tengan lugar cuando vaquen los cargos actualmente servidos.

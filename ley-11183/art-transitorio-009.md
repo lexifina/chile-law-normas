@@ -1,0 +1,1 @@
+Artículo 9.o.- La Corte de Apelaciones de Santiago remitirá a las Cortes de Apelaciones respectivas las causas de hacienda cuya vista no se haya iniciado y que se han tramitado en primera instancia ante los Jueces de Letras de los territorios jurisdiccionales de esas Cortes.
