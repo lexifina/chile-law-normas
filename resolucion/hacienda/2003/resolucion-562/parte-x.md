@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 7 de abril de 2003 a don Juan Alfredo Santander Concha, RUT. 5.161.130-6, Planta de Directivos, Director Regional Tesorero grado 6º EU., para que desempeñe la función de Director Regional Tesorero de la Tesorería Regional de Rancagua.
