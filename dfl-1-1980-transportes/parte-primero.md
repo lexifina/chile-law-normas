@@ -1,0 +1,1 @@
+Artículo primero.- Los patrimonios a que se refiere el artículo 1° del decreto ley 2.878, de 1979, serán administrados por el Director de la Empresa Portuaria de Chile, quien podrá delegar todas o parte de sus facultades y será asesorado por una Comisión integrada por cinco obreros y otra por cinco empleados de su designación.
