@@ -1,4 +1,4 @@
-1º.- Declárase "fuente curativa" el agua mineral termal proveniente de las fuentes denominadas Pozo Ventana 1, Pozo Ventana 2 y Pozo Avellano, de las Termas de Puyehue, ubicadas en la comuna de Puyehue, provincia de Osorno, X Región, de propiedad de la sociedad Eurosüdamerikanische Dinanz Anstalt. Las fuentes se encuentran en el área contigua a la Ruta Internacional 215, que une a la ciudad de Osorno con la Aduana Cardenal Samoré, en el kilómetro 76, y tienen la siguiente ubicación:
+1º.- Declárase "fuente curativa" el agua mineral termal proveniente de las fuentes denominadas Pozo Ventana 1, Pozo Ventana 2 y Pozo Avellano, de las Termas de Puyehue, ubicadas en la comuna de Puyehue, provincia de Osorno, X Región, de propiedad de la sociedad Eurosüdamerikanische Finanz Anstalt. Las fuentes se encuentran en el área contigua a la Ruta Internacional 215, que une a la ciudad de Osorno con la Aduana Cardenal Samoré, en el kilómetro 76, y tienen la siguiente ubicación:
 Pozo Ventana 1
 UTM: 5.490.160 Norte
 726.070 Este
