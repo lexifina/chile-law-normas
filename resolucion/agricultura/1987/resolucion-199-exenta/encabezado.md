@@ -1,5 +1,4 @@
 MODIFICA ARTICULO 1 DE LA RESOLUCION N° 1,910, DE 1982, SOBRE INSPECCION DE CRIADEROS DE ESPARRAGOS
-(Resolución)
 Santiago, 11 de Febrero de 1987.- Hoy se resolvió lo que sigue:
 Núm. 199 exenta.- Visto:
 El Decreto Ley 3.557 de 1980, art. 14 - 15 - 16 -
