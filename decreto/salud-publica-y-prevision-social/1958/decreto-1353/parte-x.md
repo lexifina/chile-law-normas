@@ -1,0 +1,1 @@
+Derógase el artículo 77 del Reglamento Orgánico de la Caja de Retiros y Previsión Social de los Ferrocarriles del Estado, aprobado por decreto N.o 1,416, de 19 de Julio de 1935, del Ministerio de Fomento, y modificado por el decreto N.o 335, de 19 de Febrero de 1945, del Ministerio de Obras Públicas y Vías de Comunicación.
