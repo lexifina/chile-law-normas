@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a don Oscar Herrera Palacios, el derecho a que la pensión de jubilación que percibe por la Caja Nacional de Empleados Públicos y Periodistas le sea cancelada por la Caja de Previsión de la Defensa Nacional.
+La Caja Nacional de Empleados Públicos y Periodistas traspasará todas las imposiciones previsionales que registra el interesado en dicha Caja a la de Previsión de la Defensa Nacional.
