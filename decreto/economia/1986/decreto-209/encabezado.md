@@ -1,0 +1,4 @@
+ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO A LA COMPAÑIA CHILENA DE GENERACION ELECTRICA S.A.
+Núm. 209.- Santiago, 24 de Junio de 1986.- Visto: Artículo 3° del DL No. 799 de 1974, modificado por el DFL No. 12-2.345 de 1979 del Ministerio del Interior; Circular No. 9.277 de 1975 y Resoluciones N°s. 600 de 1977 y 1.050 de 1980, todos de la Contraloría General de la República; lo solicitada por la Compañía Chilena de Generación Eléctrica S.A., en su carta No. 01623 de 1986,
+Considerando: Que, la Compañía Chilena de Generación Eléctrica S.A., para poder prestar los servicios de utilidad pública que implica su giro, ha solicitado autorización para que un vehículo de su propiedad pueda circular durante días Sábados en la tarde, Domingos y Festivos, con la obligatoriedad de usar el disco distintivo,
+Decreto:
