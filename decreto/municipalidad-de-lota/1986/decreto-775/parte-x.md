@@ -1,0 +1,1 @@
+Modifícase la Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios aprobada por Decreto Alcaldicio No. 1.028, de 31 de Diciembre de 1984, publicada en el Diario Oficial de 31 de Enero de 1985, y sus modificaciones, en el sentido de que se agrega al No. 5 de su artículo 7° la siguiente frase: "Indigentes (con informe social) por dos años: Exento".
