@@ -1,3 +1,0 @@
-Por Resolución N° 1.366, de 23 de julio de 1996, de esta Subsecretaría de Pesca, del Ministerio de Economía, Fomento y Reconstrucción, autorízase a COMPAÑIA PESQUERA SAN BERNARDO S.A., para realizar actividades pesqueras con la nave "Ballestas", matrícula N° 2319, en la forma y bajo las condiciones que a continuación se expresan.
-Fíjase como zona de operación de la nave individualizada precedentemente el litoral de las III y IV Regiones, por fuera del área de reserva artesanal, donde podrá capturar con red de cerco los recursos Anchoveta, Jurel, Sardina común y Sardina.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
