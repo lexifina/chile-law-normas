@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 1º numeral V Nº 4 del D.S. Nº 679, de 1992, del Ministerio de Economía, Fomento y Reconstrucción, que fija la nominación de los miembros titulares y suplentes del Consejo Zonal de Pesca de la V, VI, VII, VIII y IX Regiones e Islas Oceánicas, en el siguiente sentido:
+Numeral V Nº 4: Los cargos de representantes titulares y suplentes de los pescadores artesanales se declaran vacantes.
