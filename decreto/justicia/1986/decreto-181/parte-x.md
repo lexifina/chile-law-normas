@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Curaco de Vélez para la Educación, Salud y Atención de Menores", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio los instrumentos públicos protocolizados bajo los números 23, 24, 25 y 25 bis, todos con fecha 12 de Septiembre de 1985, ante el Notario Público de Quinchao (Achao), doña Ana Onésima Andrade Agüero, suplente de don Humberto Bravo Navarrete.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349, de 1974, y sus modificaciones.
