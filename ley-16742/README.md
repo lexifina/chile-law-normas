@@ -1,6 +1,6 @@
 # Ley 16.742: AUTORIZA A MUNICIPALIDADES PARA PRESTAR DIVERSOS SERVICIOS, MODIFICA LEY GENERAL DE CONSTRUCCIONES Y URBANIZACION, LEY N° 5.604, LEY N° 8.946, DFL. N° 2, DE 1959, DFL. N° 205, DE 1960, Y DEMAS LEYES QUE SE SEÑALA, CREA LA CORPORACION DE OBRAS URBANAS; ESTABLECE NORMAS SOBRE AUTOCONSTRUCCION, IMPUESTO DEL 4 Y 5% SOBRE LAS UTILIDADES ESTABLECIDO EN FAVOR DE LA CORPORACION DE LA VIVIENDA, Y EN GENERAL, SOBRE DIVERSAS MATERIAS HABITACIONALES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28649&idVersion=1968-02-08>
-- Date: 1968-02-08 (LeyChile (BCN), versión «Texto Original» vigente desde el 8 de febrero de 1968 (1968-02-08); publicada en el Diario Oficial el 8 de febrero de 1968, promulgada el 19 de enero de 1968)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=28649&idVersion=1968-02-09>
+- Date: 1968-02-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de febrero de 1968 (1968-02-09))
 - Text layer: html
 - Units: 86
