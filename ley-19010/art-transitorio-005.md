@@ -1,0 +1,1 @@
+Artículo 5°.- Los anticipos sobre la indemnización por años de servicio convenidos o pagados con anterioridad a la vigencia de esta ley se regirán por las normas bajo cuyo imperio se convinieron o pagaron.
