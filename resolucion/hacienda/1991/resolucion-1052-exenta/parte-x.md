@@ -1,0 +1,3 @@
+1°.- Amplíase hasta el 31 de Octubre de 1991, el plazo establecido en la letra b) del No. 3 de los artículos 4° y 7° transitorios de la Ley No. 18.985, para que los contribuyentes agricultores, mineros y transportistas de carga ajena que, como consecuencia de las nuevas normas introducidas a los artículos 20, No. 1, letras a) y b), 34 y 34 bis, de la Ley sobre Impuesto a la Renta pasen a declarar sus impuestos a base de renta efectiva a contar del año comercial 1991, formulen el aviso y presenten el balance inicial exigidos por los artículos 3° y 4° de la Ley No.
+18.985.
+2°.- Lo dispuesto en la presente resolución regirá a contar de su fecha de publicación en el Diario Oficial.
