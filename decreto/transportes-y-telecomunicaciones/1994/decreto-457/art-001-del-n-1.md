@@ -1,0 +1,2 @@
+Artículo 1°. El Fondo de Desarrollo de las Telecomunicaciones, dependiente del Ministerio de Transportes y Telecomunicaciones, en adelante el Fondo, funcionará por un período de cuatro años, a contar del 10 de marzo de 1994, con el objeto de promover el aumento de la cobertura del servicio público telefónico en áreas rurales y urbanas de bajos ingresos, con baja densidad telefónica.
+El Fondo estará constituido por los aportes que se consignen anualmente en la Ley de Presupuestos de la Nación y otros aportes.
