@@ -1,0 +1,1 @@
+Decimoséptimo: Una copia del presente decreto, una vez que se encuentre totalmente tramitado, deberá ser enviada a la Dirección de Industria y Comercio del Ministerio de Economía, Fomento y Reconstrucción.

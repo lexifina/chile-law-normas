@@ -1,0 +1,1 @@
+Decimocuarto: La sociedad interesada deberá dar cumplimiento a las disposiciones legales y raglamentarias existentes sobre Pesca y estará especialmente obligada a proporcionar todos los datos e informaciones que les sean solicitados por el Servicio Agrícola y Ganadero.

@@ -1,0 +1,4 @@
+AUTORIZA A SOCIEDAD PESQUERA PALACIOS LTDA. PARA INICIAR ACTIVIDADES PEQUERAS QUE INDICA
+Santiago, 22 de Junio de 1977.- Hoy se decretó lo que sigue:
+Núm. 312.- Vistos: la solicitud adjunta: lo informado por el Servicio Agrícola y Ganadero en su oficio N° 4.314, de fecha 19 de Mayo de 1977; lo informado por la Dirección del Litoral y Marina Mercante; por la Corporación de Fomento de la Producción en su oficio N° 2.680, de 11 de Abril del año en curso; lo informado por el Sr. Subsecretario de Marina del Ministerio de Defensa Nacional en su Oficio Ord. N° 12.120/17, de 14 de Junio de 1977; lo dispuesto en el decreto de Agricultura N° 524, de 1964, modificado por los decretos N°s. 163, de 19770; y 327, de 1975, todos de esa misma Secretaría de Estado; ley N° 16.436 y decreto N° 526, de 1968; en el DFL. N° 34, de 1931; en el DFL. N° 294, de 1960, y en los decretos leyes N°s. 1, de 1973; 527 y 806, de 1974,
+Decreto:

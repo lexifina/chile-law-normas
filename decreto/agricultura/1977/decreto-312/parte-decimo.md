@@ -1,0 +1,1 @@
+Décimo: La solicitante deberá iniciar las faenas de instalación de su establecimiento y operación del mismo dentro del plazo de seis meses, contados desde la fecha de publicación del presente decreto en el Diario Oficial.

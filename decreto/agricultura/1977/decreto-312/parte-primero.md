@@ -1,0 +1,1 @@
+Primero: Autorízase a la Sociedad Pesquera Palacios Ltda. para iniciar actividades pesqueras consistentes en la extracción de especies marinas y en la instalación y operación de una Industria de Congelados, ubicada en la X Región, provincia de Chiloé, comuna de Quellón, calle Pedro Montt s/n.
