@@ -1,0 +1,1 @@
+Artículo 1°.- Los incentivos, que a la fecha de publicación de este decreto se encontraren en proceso de postulación o pendientes de pago, continuarán tramitándose de acuerdo a las normas vigentes a la fecha de su postulación.
