@@ -1,2 +1,0 @@
-Por Resolución N° 353, de 24 de Mayo de 1993, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase el numeral 1° de la Resolución N° 1118, de 1990, de esta Subsecretaría, que fijó las características náuticas de la nave "Vikingo", autorizada a COMPAÑIA PESQUERA CAMANCHACA S.A., R.U.T.
-N° 93.711.000-6, en el sentido de señalar que la capacidad de bodega de dicha embarcación es de 1.284,6 m3 y no como allí se indica.
