@@ -1,0 +1,1 @@
+Artículo segundo: Concédese por gracia, a cada una de las siguientes personas: Abel Bahamonde Muñoz, RUT 4.197.828-7; Felipe Andrés Guevara Contreras, RUT 17.410.227-9; Elga Leoncia Cristina Laborde Moreno, RUT 2.599.867-7, Rafael Soto Estay, RUT 2.779.328-2; Nora del Pilar Torres Torres, Rut: 5.705.156-6; una pensión equivalente al 75% de un ingreso mínimo mensual.
