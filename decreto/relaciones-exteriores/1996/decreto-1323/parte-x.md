@@ -1,0 +1,2 @@
+1. Modifícase el Nº 01 del Decreto Supremo de Relaciones Exteriores Nº 1.070, de 10 de octubre de 1990, en el sentido que podrán solicitar Cédula Nacional de Identidad para "Chilenos residentes en el Extranjero", no sólo los menores de 18 años, sino que también los mayores de esa edad, que no la hubieren obtenido con anterioridad.
+2. El presente Decreto entrará en vigencia 60 días después de su publicación en el Diario Oficial.
