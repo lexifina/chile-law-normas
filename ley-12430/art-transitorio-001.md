@@ -1,0 +1,1 @@
+Artículo transitorio. Los fondos acumulados en la Cuenta E-21 "Desahucio de los Empleados de Notarías ley N.o 7,868", serán traspasados a la Caja Nacional de Empleados Públicos y Periodistas, dentro del plazo de 90 días, contados desde la promulgación de esta ley."
