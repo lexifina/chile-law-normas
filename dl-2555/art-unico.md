@@ -1,0 +1,1 @@
+Artículo único.- No obstante lo dispuesto en el artículo 14° del decreto ley N° 2.448, de 1979, y artículo 2° del decreto ley N° 2.547, de 1979, se aplicará a las pensiones, durante el año 1979, el reajuste que establece el artículo 70° del decreto ley N° 670, de 1974, modificado por el artículo 13° del decreto ley N° 2.398, de 1978.
