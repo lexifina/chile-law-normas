@@ -1,0 +1,1 @@
+Modifícase la Resolución exenta Nº 281/96 modificada por las Resoluciones Nº(s) 295/96, y 16/97, citadas en Visto, en el sentido de reemplazar la fecha "15 de octubre de 1997" por "1 de febrero de 1998".
