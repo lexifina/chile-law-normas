@@ -1,0 +1,1 @@
+Articulo único: Promúlgase el Convenio de Seguridad Social entre el Gobierno de la República de Chile y el Gobierno de la República del Perú, suscrito el 23 de agosto de 2002; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
