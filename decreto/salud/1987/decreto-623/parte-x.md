@@ -1,0 +1,3 @@
+1°.- Déjase sin efecto los Decretos Supremos No. 211, de 1975 y 107, de 1978, del Ministerio de Salud.
+2°.- Asígnase al Sr. Director del Fondo Nacional de Salud, para el cumplimiento de las actividades propias de su cargo, el vehículo que a continuación se detalla: - Automóvil, marca Chevrolet; modelo Monza Sedán; color gris acero, año 1987; motor No. 18LVH31005201; chassis No. 9BGJK69VHHB052748; Inscripción Registro Vehículos Motorizados No. BN.9477-2.
+3°.- Autorízase para circular en días sábados, domingos y festivos, desprovisto del correspondiente disco distintivo a que se refiere el artículo 3° del decreto ley No. 799, de 1974, al vehículo señalado en el No. 2 del presente decreto.
