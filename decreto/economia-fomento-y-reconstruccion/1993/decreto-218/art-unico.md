@@ -1,0 +1,1 @@
+Artículo 1°.- Suspéndase temporalmente la veda biológica del recurso Locate (Thais chocolata) correspondiente al año 1994, establecida mediante Decreto Supremo N° 427, de 1985, del Ministerio de Economía, Fomento y Reconstrucción, sólo en el litoral de las Regiones I y II.
