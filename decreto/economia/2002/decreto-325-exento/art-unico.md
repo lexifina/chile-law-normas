@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto exento Nº 322 de 2002, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la fracción de la cuota de captura del recurso Merluza del sur de la Zona Hualaihue Norte se extraerá entre los días 18 y 20 de abril, ambas fechas inclusive.
