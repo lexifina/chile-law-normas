@@ -1,0 +1,1 @@
+Artículo 7: El comercio por este concepto será desarrollado en los lugares previamente autorizados de martes a viernes de 09:00 hrs a 14:00 hrs, y los días sábado, domingo y festivos de 09:00 hrs a 16:00 hrs.
