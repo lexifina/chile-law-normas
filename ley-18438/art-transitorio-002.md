@@ -1,0 +1,1 @@
+Artículo 2°.- El exceso del impuesto territorial correspondiente al año 1985, que resulte por efecto de la aplicación de la rebaja de avalúos establecida en la presente ley, se abonará en su valor nominal, a las dos últimas cuotas que corresponde pagar en el año 1985.
