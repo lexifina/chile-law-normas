@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a don Daniel Edmundo Vargas Carreño en el cargo de Subsecretario de Relaciones Exteriores, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
