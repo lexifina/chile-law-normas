@@ -1,0 +1,2 @@
+1.- Pónese término a la designación como Integrante de la Secretaría de Legislación de la H. Junta de Gobierno, a contar desde el 1° de Junio del presente año del Capitán de Carabineros (J) don Mario Guevara Pabst, efectuada mediante decreto de Justicia N° 443 , de 15 de Abril de 1977.
+2.- Nómbrase, en su reemplazo a contar de la misma fecha en que cesó en sus funciones la persona nombrada en el N° 1 precedente, al Capitán de Carabineros (J) don Carlos Gustavo Olguín Bahamonde.
