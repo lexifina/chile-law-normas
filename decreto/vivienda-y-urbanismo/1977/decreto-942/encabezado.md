@@ -1,0 +1,5 @@
+APRUEBA PLAN REGULADOR COMUNAL DE SAN FERNANDO Y SU CORRESPONDIENTE ORDENANZA LOCAL
+Santiago, 5 de Septiembre de 1977.- Hoy se decretó lo que sigue:
+Núm. 942.- Visto: lo dispuesto en los artículos 2º y 9º, de la ley Nº 16.391, y 12º, letra i), del decreto ley Nº 1.305, de 1976; artículos 41º, 42º, 43º, 44º y 52º y siguientes, del decreto supremo Nº 458, de Vivienda y Urbanismo, de 1975, Ley General de Urbanismo y Construcciones; artículo 550º, de la Ordenanza General de Construcciones y Urbanización, modificado por el DS.
+Nº 562 (V. y U.), de 28 de Octubre de 1974; decreto alcaldicio Nº 277, de 31 de Diciembre de 1976, de la I. Municipalidad de San Fernando; oficio Ord. Nº 12.279, de 1º de Diciembre de 1976, de la División de Protección de los Recursos Naturales Renovables del Servicio Agrícola Ganadero; oficio Ord. Nº 592, de 17 de Mayo de 1977, del Sr. Intendente de la VI Región; oficio Ord. Nº 273, de 6 de Junio de 1977, de la Secretaría Ministerial MINVU, VI Región; oficio Ord. Nº 327, de 4 de Julio de 1977, de la División de Desarrollo Urbano y demás antecedentes que se acompañan,
+Decreto:
