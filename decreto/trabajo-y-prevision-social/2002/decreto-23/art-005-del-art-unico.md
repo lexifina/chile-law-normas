@@ -1,0 +1,1 @@
+Artículo 5º.- El Consejo sesionará ordinariamente una vez al mes, en el día y hora que se fije en la primera reunión del año. Las sesiones, tanto ordinarias como extraordinarias, serán convocadas por el Presidente del Consejo mediante citación escrita.
