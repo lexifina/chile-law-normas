@@ -1,0 +1,9 @@
+CONTRALORIA GENERAL DE LA REPUBLICA Departamento Jurídico Cursa con alcances el decreto N° 96, de 1978, del Ministerio del Trabajo y Previsión Social, Subsecretaría del Trabajo
+N° 48.150.- Santiago, 25 de Agosto de 1978.
+Por el decreto de la suma se aprueba el Reglamento para la aplicación del decreto ley N° 2.239, de 1978, que establece normas sobre asignación por la contratación adicional de mano de obra.
+Esta Contraloría General ha procedido a dar curso regular a dicho documento por estimar que, en general, se encuentra ajustado a derecho.
+Ello, no obstante, hace presente que la denominación de "Cajas de Compensación de Asignación Familiar Obrera" que se contiene en la letra d) del artículo 2°, debe entenderse sustituida por la de "Cajas de Compensación de Asignación Familiar", atendido lo dispuesto por el artículo 1° del decreto ley N° 1.596, de 1976, y que el artículo "1°" que antecede a las expresiones "que se realice", en el primer inciso del artículo 6°, debe entenderse reemplazado por el artículo "el".
+Finalmente, este Organismo de Control entiende que la letra f) del citado artículo 2°, al definir el pago oportuno de imposiciones previsionales como "aquel que se efectúa dentro de los plazos señalados por las referidas instituciones", está haciendo alusión a los plazos que las instituciones de previsión señalen con arreglo a las normas legales en actual vigencia o que se establezcan en el futuro para ese efecto, en concordancia con con lo prevenido en el artículo 13 del mismo reglamento y en el inciso final del artículo 4° del decreto ley 2.239, de 1978.
+Con los alcances que anteceden, pues, esta Contraloría General ha tomado razón del documento individualizado en el epígrafe.
+Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General.
+Al señor Ministro del Trabajo y Previsión Social Subsecretaría del Trabajo Presente.
