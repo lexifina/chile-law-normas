@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto para El Nuevo Chile" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas. de fechas 6 de Junio de 1991, 7 de Febrero y 1º de Abril de 1992, otorgadas ante los Notarios Públicos de Santiago, don Enrique Morgan Torres, la primera y la última, y don Guillermo Le-Fort Campos. suplente del anterior, la segunda.
