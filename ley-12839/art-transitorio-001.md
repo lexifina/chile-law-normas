@@ -1,0 +1,3 @@
+Artículo transitorio. Los funcionarios que hayan obtenido menos de cuarenta puntos en la última calificación o menos de sesenta puntos en las dos últimas calificaciones ya efectuadas, tendrán derecho a pedir dentro del plazo de treinta días, una nueva calificación, de acuerdo con las normas establecidas en esta ley. Si así no lo hicieren, deberán presentar la renuncia de sus cargos inmediatamente de vencido ese plazo.
+Si en la nueva calificación los afectados quedaren incluidos en listas tres o cuatro, deberán presentar de inmediato su renuncia.
+En defecto de dichas renuncias, el Presidente de la República declarará la vacancia de sus cargos".
