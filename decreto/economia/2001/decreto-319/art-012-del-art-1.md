@@ -10,3 +10,4 @@ h) procedimiento de desinfección de ovas;
 i) procedimiento de transporte,
 j) sistema de registro de datos y,
 k) procedimiento para la investigación oficial de enfermedades de etiología desconocida.
+l) procedimiento de control de los tratamientos terapéuticos y profilácticos, incluyendo las respectivas metodologías de análisis."
