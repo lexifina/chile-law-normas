@@ -1,0 +1,1 @@
+Artículo 1.o- En los testamentos otorgados con anterioridad a la vigencia de la presente ley, las cuestiones sobre validez o nulidad de sus asignaciones que suscite la aplicación del artículo 1061 del Código Civil, se resolverá en conformidad al texto primitivo de dicha disposición.
