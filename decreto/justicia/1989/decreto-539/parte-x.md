@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educativa Providencia", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de diciembre de 1987, 29 de agosto y 13 de octubre de 1988 y 02 de febrero y 03 de abril de 1989, otorgadas ante los Notarios Públicos de Linares, don Hernán Cuadra Gazmuri, la primera, tercera, cuarta y quinta, y don Arturo Castro Salgado como suplente del anterior, la segunda.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley No. 349 de 1974, y sus modificaciones.
