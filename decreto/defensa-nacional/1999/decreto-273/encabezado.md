@@ -1,3 +1,0 @@
-FIJA PROCEDIMIENTO PARA DETERMINAR LA LINEA DE LA PLAYA DE MAR, O LA LINEA DE LAS MAS ALTAS MAREAS
-Núm. 273.- Santiago, 13 de agosto de 1999.- Vistos: Lo dispuesto en el artículo 32 Nº8 de la Constitución Política de Chile; el artículo 594 del Código Civil; el DFL Nº340, de 1960, sobre Concesiones Marítimas; el artículo 1º Nº25 y Nº34 del decreto supremo (M) Nº660, de 1988, del Ministerio de Defensa Nacional, Subsecretaría de Marina, Reglamento sobre Concesiones Marítimas; las atribuciones que el citado decreto supremo otorga a la Dirección General del Territorio Marítimo y de Marina Mercante; y lo dispuesto en la Ley Orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante aprobada por DFL Nº292, de 1953;
-D e c r e t o:
