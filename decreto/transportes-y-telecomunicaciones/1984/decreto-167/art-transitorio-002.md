@@ -1,1 +1,1 @@
-Artículo 2° Para los efectos de la puesta en marcha del nuevo sistema de revisiones técnicas, establécese un periodo extraordinario desde el 1º de Enero al 31 de Marzo de 1985, para que los interesados en operar Plantas Revisoras de las Clases A o B, soliciten la respectiva autorización.
+Artículo 2° Durante el año 1985 los interesados en operar Plantas Revisoras de las Clases A o B, podrán solicitar la autorización correspondiente en cualquier oportunidad; no rigiendo en consecuencia para dicho año, los períodos señalados en el artículo 7° de este decreto.
