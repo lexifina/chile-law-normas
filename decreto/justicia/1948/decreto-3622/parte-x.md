@@ -1,0 +1,2 @@
+1.º Concédese personalidad jurídica a la corporación denominada "Sociedad Pro-Ayuda del Niño Lisiado", con domicilio en Santiago, y
+2.º Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que dan testimonio las escrituras públicas adjuntas, otorgadas ante el notario público de Santiago don Jorge Maira Castellón, de fechas 17 de Septiembre de 1947 y 18 de Agosto de 1948.
