@@ -1,0 +1,31 @@
+Art. 29.- El error en que incurriere el minero al manifestar su pertenencia en un departamento distinto al de la ubicación de la mina, no afectará la validez de la manifestación, siempre que aparezca producido en razón de no estar clara y debidamente deslindados los departamentos por líneas naturales u ostensibles en el sitio a que se refiere el pedimento.
+Art. 30.- Se tendrá por descubridor al que primero se hubiere presentado a manifestar, salvo el caso en que se pruebe que hubo fuerza o dolo para anticiparse a hacer la manifestación, o para retardar la del que realmente descubrió primero.
+Art. 31.- No se tendrá por descubridor al que descubriere minas ejecutando trabajos de minería por orden o encargo de otro, sino a aquel en cuyo nombre se ejecutaren los trabajos.
+Art. 32.- En los casos de los dos artículos precedentes, los perjudicados deberán iniciar la acción que les corresponda dentro del plazo de ciento ochenta días, a contar desde la fecha de la resolución que ordene inscribir y publicar la manifestación.
+Art. 33.- El pedimento deberá contener las siguientes designaciones:
+1.°.- Nombre, estado civil, profesión, nacionalidad, y domicilio del peticionario o peticionarios;
+2.°.- Las señales más precisas y características del sitio o punto en que se hizo el hallazgo, y el nombre del predio o del asiento mineral en que se encuentre la mina;
+3.°.- La clase del mineral y la forma del yacimiento;
+4.°.- El número de pertenencias que se solicite, y el nombre que se dé a cada una de ellas; y
+5.°.- La extensión expresada en hectáreas que se desee comprenda cada pertenencia.
+Art. 34.- Si el hallazgo que se manifieste por otra persona que el dueño del suelo, se encuentra en alguno de los sitios a que se refieren los artículos 13 inciso 3.°. y 17, deberá acompañarse al pedimento el correspondiente permiso para investigar, o en subsidio para manifestar, so pena de nulidad de la concesión.
+Art. 35.- El secretario del juzgado pondrá en el pedimento certificado del día y hora de su presentación; tomará nota en un Registro numerado que llevará al efecto, y dará recibo al interesado, si lo pidiere.
+Art. 36.- El juez examinará la manifestación y mandará inscribirla y publicarla, si contiene las designaciones enumeradas en el artículo 33. En caso contrario, ordenará que en el plazo de ocho días, contado desde la fecha del decreto, se subsanen los defectos, subsistiendo para los efectos legales la fecha de la presentación primitiva.
+Subsanados los defectos, se mandará inscribir y publicar la manifestación. Si no se subsanaren se tendrá por no hecha la manifestación.
+Art. 37.- El secretario del juzgado dará al peticionario copia autorizada del pedimento y demás actuaciones pertinentes.
+La inscripción consistirá en la transcripción íntegra de dicha copia en el Registro de Descubrimientos del Conservador de Minas respectivo.
+Se hará una sola inscripción cualquiera que sea el número de pertenencias solicitadas en el mismo pedimento.
+Art. 38.- La publicación se hará insertando una copia de la inscripción, por tres veces, en el periódico que señale el Tribunal con arreglo a lo dispuesto en el artículo 22. Deberán mediar, entre cada dos publicaciones, a lo menos diez días.
+Art. 39.- La inscripción y publicación deberán hacerse dentro del plazo de sesenta días, contado desde la fecha de la resolución que las ordene.
+TITULO V.
+De la mensura Art. 40.- Dentro del plazo fatal de ciento ochenta días, contado desde la fecha de la resolución que ordene la inscripción del pedimento, el peticionario deberá construir, en el terreno solicitado, un hito de referencia, de material sólido, con una base no inferior a un metro cuadrado, y una altura mínima de dos metros que sirva para fijar la ubicación de la pertenencia o grupo de pertenencias contiguas que se pretenda mensurar.
+Los interesados podrán aprovechar como hitos de referencia los del Estado que se encuentren a una distancia no mayor de tres kilómetros.
+Art. 41.- Dentro del mismo plazo de ciento ochenta días, el peticionario, o cualquiera de ellos cuando fueren varios, deberá presentarse en el expediente de manifestación a pedir la mensura de su pertenencia o pertenencias.
+En la solicitud deberá indicarse el largo y ancho de cada pertenencia y los rumbos hacia los cuales deben ser medidas, relacionándolo todo con el hito de referencia, y pudiendo reducirse la extensión solicitada en la manifestación.
+Se indicará, además, el nombre de las minas conocidas que existan en la vecindad y, en lo posible, el nombre de los dueños de ellas.
+Se acompañará a la solicitud un plano catastral o topográfico fiscal de la región, o un plano esquemático en caso que no existan aquellos, en que se señale la ubicación de la pertenencia o pertenencias; un croquis en que se indique la configuración de estas pertenencias; la copia autorizada de la inscripción de la manifestación; un ejemplar de cada número del periódico en que ésta se hubiere publicado y los comprobantes de haberse pagado las patentes respectivas.
+El secretario deberá otorgar recibo de este escrito, cuando el interesado lo pidiere.
+Art. 42.- El juez examinará los antecedentes acompañados a la solicitud de mensura y, encontrándolos conformes, mandará fijarla en carteles y publicarla en el periódico que designe en conformidad al artículo 38. Para este fin, se dará al interesado copia de la solicitud y de su proveído.
+Si de este exámen apareciere que el peticionario ha dejado de cumplir cualquiera de las obligaciones cuya omisión o retardo acarrea la caducidad de la concesión, el juez desechará de plano la solicitud de mensura, y ordenará se cancele la inscripción de la manifestación, debiendo regir en este caso para los funcionarios respectivos lo dispuesto en el artículo 129.
+Si notare, en cambio, omisiones o defectos susceptibles de ser subsanados, ordenará que se salven dentro del plazo de ocho días, contado, desde la fecha del decreto que lo disponga; y cumplido esto, mandará hacer la fijación y la publicación a que se refiere el inciso 1.°. de este artículo. No cumpliéndose debidamente lo ordenado, el juez procederá en los términos del inciso precedente.
+El cartel se fijará por quince días en la secretaría del Juzgado dentro del plazo que se indica en el inciso siguiente.
