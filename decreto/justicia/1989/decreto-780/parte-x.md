@@ -1,0 +1,3 @@
+1.- Concédese personalidad Jurídica a la entidad denominada "Asociación Deportiva de Fútbol de Ancud", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad. en los términos de que dan testimonio el instrumento protocolizado bajo el No. 586, con fecha 27 de noviembre de 1987, y la escritura pública otorgada el 06 de mayo de 1988, ante los Notarios Públicos de Ancud. don César Octavio Gómez Andrade. suplente de don Juan Roberto Arias Garrido y ante este último. respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada asociación.
