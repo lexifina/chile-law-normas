@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia a doña Margarita Cabrera Negrete, hermana de don Desiderio i de don Temístocles Cabrera Negreta, muertos en servicio del pais, el goce del montepío que corresponde al empleo de teniente del Ejército.
