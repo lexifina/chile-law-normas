@@ -1,0 +1,5 @@
+MODIFICA LA LEY Nº 18.356, SOBRE CONTROL DE LAS ARTES
+MARCIALES, INCLUYENDO AL TAEKWONDO, AL KARATE Y AL KENDO
+EN LOS DEPORTES QUE NO SON CONSIDERADOS ARTES MARCIALES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+P r o y e c t o d e l e y :
