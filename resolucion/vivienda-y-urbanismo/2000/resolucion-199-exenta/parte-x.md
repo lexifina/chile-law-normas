@@ -8,23 +8,17 @@ Desde el 3 al 20 de abril de 2000 ambas fechas inclusive;
 Período de suspensión de la inscripción:
 Desde el 21 al 30 de abril de 2000 ambas fechas inclusive;
 Requisitos y condiciones generales y especiales para el llamado:
-1.- Acreditar inscripción en el Registro de Postulantes
-de Marginalidad Habitacional con colilla de
-inscripción. En caso de su extravío cartola de
-inscripción.
+1.- Acreditar inscripción en el Registro de Postulantes de Marginalidad Habitacional con colilla de inscripción. En caso de su extravío cartola de inscripción.
 2.- Encuesta CAS II al día;
 3.- Fotocopia de cédula de identidad del postulante;
 4.- Declarar renta compatible para crédito hipotecario;
 5.- Acreditar ahorro al 30 de marzo de 2000;
-- En Banco del Estado: con fotocopia actualizada de
-Libreta de Ahorro para la Vivienda;
-- En otros Bancos: Certificado de Mantención de
-Cuenta;
-6.- Acreditar entrega de mandato para solicitar la
-información, el bloqueo y giro del ahorro del Banco
-respectivo.
+- En Banco del Estado: con fotocopia actualizada de Libreta de Ahorro para la Vivienda;
+- En otros Bancos: Certificado de Mantención de Cuenta;
+6.- Acreditar entrega de mandato para solicitar la información, el bloqueo y giro del ahorro del Banco respectivo.
 ALTERNATIVAS OFRECIDAS
-Oferta Nº1 Programa de Vivienda Básica Serviu - San Pedro de la Paz
+Oferta Nº1
+Programa de Vivienda Básica Serviu - San Pedro de la Paz
 Comuna : San Pedro de la Paz
 Número de Viviendas : 673 Deptos.
 Modalidad : Serviu
@@ -47,7 +41,8 @@ muros interiores
 madera, ventanas
 aluminio, con calefont
 y lavaplatos.
-Oferta Nº2 Programa de Vivienda Básica Serviu - Adulto Mayor San Pedro de la Paz
+Oferta Nº2
+Programa de Vivienda Básica Serviu - Adulto Mayor San Pedro de la Paz
 Comuna : San Pedro de la Paz
 Número de Viviendas : 14 Deptos.
 Modalidad : Serviu
@@ -86,14 +81,16 @@ madera, ventanas
 aluminio, superficie
 49,23m2, con
 lavaplatos.
-Oferta Nº4 Programa de Vivienda Básica Serviu - Adulto Mayor - Coelemu
+Oferta Nº4
+Programa de Vivienda Básica Serviu - Adulto Mayor - Coelemu
 Comuna : Coelemu
 Número de Viviendas : 3 Viviendas
 Modalidad : Serviu
 Alternativa de Postulación : Individual
 Ubicación : Sector Cerro Mirador
 Características Viviendas : Idem Oferta 3
-Oferta Nº5 Programa de Vivienda Básica - Menor Costo -
+Oferta Nº5
+Programa de Vivienda Básica - Menor Costo -
 Serviu - Coelemu
 Comuna : Coelemu
 Número de Viviendas : 94 Viviendas
@@ -123,14 +120,16 @@ vinílico y entablado
 madera, mobiliario
 mueble lavaplatos,
 superficie 34,05m2.
-Oferta Nº6 Programa Adulto Mayor Vivienda Básica Menor Costo Serviu - Coelemu
+Oferta Nº6
+Programa Adulto Mayor Vivienda Básica Menor Costo Serviu - Coelemu
 Comuna : Coelemu
 Número de Viviendas : 2 Viviendas
 Modalidad : Serviu
 Alternativa de Postulación : Individual
 Ubicación : Sector Cerro Mirador
 Características Viviendas : Idem Oferta Nº5
-Oferta Nº7 Programa Vivienda Básica Serviu - Lebu
+Oferta Nº7
+Programa Vivienda Básica Serviu - Lebu
 Comuna : Lebu
 Número de Viviendas : 94 Viviendas
 Modalidad : Serviu
@@ -156,14 +155,16 @@ cubierta zincalum,
 piso flexit, ventanas
 aluminio, accesorios
 mueble lavaplatos.
-Oferta Nº8 Programa Vivienda Básica - Adulto Mayor- Serviu - Lebu
+Oferta Nº8
+Programa Vivienda Básica - Adulto Mayor- Serviu - Lebu
 Comuna : Lebu
 Número de Viviendas : 2 Viviendas
 Modalidad : Serviu
 Alternativa de Postulación : Individual
 Ubicación : Sector Millaneco
 Características Viviendas : Idem Oferta Nº 7
-Oferta Nº9 Programa de Vivienda Básica Serviu - Coronel
+Oferta Nº9
+Programa de Vivienda Básica Serviu - Coronel
 Comuna : Coronel
 Número de Viviendas : 47 Viviendas
 Modalidad : Serviu
@@ -193,7 +194,8 @@ pisos flexit, ventanas
 aluminio, accesorios
 calefont y mueble
 cocina con lavaplatos.
-Oferta Nº10 Programa Vivienda Básica -Adulto Mayor- Serviu - Coronel
+Oferta Nº10
+Programa Vivienda Básica -Adulto Mayor- Serviu - Coronel
 Comuna : Coronel
 Número de Viviendas : 1 Vivienda
 Modalidad : Serviu
@@ -202,9 +204,10 @@ Ubicación : Sector Lagunillas
 Coronel cerca del
 By Pass.
 Características Viviendas : Idem Oferta Nº 9
-Oferta Nº11 Programa Vivienda Básica Serviu - San Pedro de la Paz
+Oferta Nº11
+Programa Vivienda Básica Serviu - San Pedro de la Paz
 Comuna : San Pedro de la Paz
-Número de Viviendas : 53 Deptos.
+Número de Viviendas : 147 Deptos.
 Modalidad : Serviu
 Alternativa de Postulación : Individual-Colectiva
 Valor Promedio Aproximado
@@ -228,7 +231,8 @@ lavaplatos, sector
 residencial que cuenta
 con equipamiento y
 áreas verdes
-Oferta Nº12 Programa de Vivienda Progresiva I Etapa Serviu - Cañete
+Oferta Nº12
+Programa de Vivienda Progresiva I Etapa Serviu - Cañete
 Comuna : Cañete
 Número de Viviendas : 135 Viviendas.
 Modalidad : Serviu
