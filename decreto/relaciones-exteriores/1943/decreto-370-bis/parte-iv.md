@@ -1,0 +1,1 @@
+Artículo IV. El azufre de producción chilena será admitido en el Perú libre del derecho aduanero de importación y el azufre que se produzca en el Perú gozará de igual franquicia cuando sea internado en Chile.
