@@ -1,0 +1,4 @@
+Ley núm. 8,107
+ORDENA APLICAR A LA SOCIEDAD CONSTRUCTORA DE ESTABLECIMIENTOS HOSPITALARIOS EL ART. 18 DE LA LEY N.o 5,989, SUBSTITUIDO POR EL INCISO 3.o DEL ART. 1.o DE LA LEY N.o 7,061
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
