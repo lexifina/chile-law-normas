@@ -1,0 +1,1 @@
+Artículo primero.- Declárase que la situación de emergencia que está afectando a una zona de la República del Ecuador, derivada del terremoto recientemente allí ocurrido, reviste caracteres de catástrofe por lo que el Gobierno de Chile ha dispuesto el envío de ayuda a dicho país, como un acto humanitario de solidaridad internacional en auxilio de la población damnificada.
