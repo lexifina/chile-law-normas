@@ -1,0 +1,8 @@
+SUSPENDE POR PERIODO QUE INDICA RECEPCION DE SOLICITUDES Y EL OTORGAMIENTO DE AUTORIZACIONES DE PESCA PARA LAS UNIDADES DE PESQUERIA QUE SEÑALA
+Núm. 350.- Santiago, 2 de julio de 1998.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca; en memorandum técnico (R. Pesq.) Nº19 de 26 de mayo de 1998; por el Consejo Zonal de Pesca de las III y IV Regiones y el Consejo Nacional de Pesca; lo dispuesto en el artículo 32 Nº8 de la Constitución Política de la República; el D.F.L. Nº5, de 1983; la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la Ley Nº10.336; los D.S. Nº493, de 1996, y Nº351, de 1997, ambos del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que es un deber del Estado velar por la protección, conservación y uso racional de los recursos hidrobiológicos.
+Que las pesquerías de las especies Anchoveta, Engraulis ringens, y Sardina española, Sardinops sagax, han sido declaradas en estado y régimen de plena explotación en el litoral comprendido entre las III y IV Regiones, encontrándose asimismo suspendida la recepción de solicitudes y el otorgamiento de las autorizaciones de pesca relativas a dicha unidad de pesquería.
+Que los informes técnicos de la Subsecretaría de Pesca, recomiendan renovar por un año la medida contemplada en el D.S. Nº351, de 1997, citado en Visto, en virtud de lo dispuesto en el artículo 24 de la Ley General de Pesca y Acuicultura.
+Que el Consejo Nacional de Pesca y el Consejo Zonal de Pesca de las III y IV Regiones han aprobado la medida de administración antes señalada.
+D e c r e t o:
