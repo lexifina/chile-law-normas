@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República y transcríbase a todas las unidades municipales.- María Teresa Astorquiza Fabry, Alcaldesa de San Javier.- Fernando Cancino Alegría, Secretario Municipal.
