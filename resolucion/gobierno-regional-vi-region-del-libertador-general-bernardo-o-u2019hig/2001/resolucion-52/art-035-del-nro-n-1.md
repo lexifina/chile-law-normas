@@ -1,0 +1,1 @@
+Artículo 35. En el área Urbana, cuando existan equipamientos de escala mayor y mediano, deberán considerar los estandares de estacionamientos definidos en el artículo anterior, sin perjuicio que el Plan Regulador comunal pueda establecer mayores exigencias al respecto.
