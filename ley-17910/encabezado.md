@@ -1,0 +1,3 @@
+DECLARA TERMINADOS CONTRATOS ENTRE EL ESTADO DE CHILE Y LA COMPAÑIA DE TELEFONOS DE CHILE
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
