@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese. Por O. de S.E. el Presidente de la República. Pablo Wunderlich Piderit, Contraalmirante IM, Intendente Va. Región. Marcos Schmitt Magasich, Asesor Jurídico, Intendencia Va. Región.
