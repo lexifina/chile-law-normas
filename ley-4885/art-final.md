@@ -1,0 +1,1 @@
+Artículo final. La presente ley comenzará a regir desde el 1.o de Enero de 1931, y hasta esa fecha regirán las actuales disposiciones que han autorizado a la Universidad de Concepción para realizar operaciones públicas de sorteo.
