@@ -1,0 +1,1 @@
+Artículo único. Suspéndese, por el término de dos años, la aplicación del impuesto establecido en la ley N.o 3,852, de 10 de Febrero de 1922, modificado por las leyes N.os 6,602 y 8,903, de 29 de Junio de 1940 y del 21 de Octubre de 1947, respectivamente, que afecta a los embarques de sal y cemento nacionales con destino al extranjero.
