@@ -1,0 +1,2 @@
+I por cuanto la Convencion i el Reglamento de detalle preinsertos han sido ratificados por mí, previa aprobacion del Congreso Nacional; por tanto, en virtud de la facultad que me confiere la Constitucion Política del Estado, dispongo que se cumplan i lleven a efecto en todas sus partes como lei de la República.
+Dado en la sala de mi despacho, en Santiago de Chile, a los .... dias del mes de setiembre de mil ochocientos noventa i ocho.- FEDERICO ERRAZURIZ.- J. J. Latorre.
