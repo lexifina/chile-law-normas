@@ -1,0 +1,1 @@
+Artículo 2.o Facúltase al Presidente de la República para refundir el texto de la Ley de Venta por Pisos y su Reglamento, con la Ley y Ordenanza General de Construcciones y Urbanización, de tal modo que aquélla pase a ser un título de esta ley, y su Reglamento, un título de la Ordenanza General.
