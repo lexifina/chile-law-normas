@@ -1,0 +1,1 @@
+Fíjase las 00:00 del día 1 de febrero de 1999 como fecha de puesta en marcha de los servicios adjudicados en el proceso de Licitación para la Prestación de Servicios Urbanos de Transporte Público de Pasajeros en Vías de la ciudad de Santiago 1998-II (Licitación de Vías 1998-II)
