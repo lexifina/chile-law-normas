@@ -1,0 +1,1 @@
+EXPROPIA PARCIALMENTE INMUEBLE QUE INDICA Núm. 543 exento.- Providencia, 16 de Marzo de 1994.-
