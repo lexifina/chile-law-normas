@@ -1,0 +1,1 @@
+Desígnase a contar del 12 de mayo de 1999 a doña Mónica Astrid Badilla Vallejos, Rut. 5.710.978-9, Planta Directivos, Jefe Departamento grado 4º EU., para que se desempeñe como Director Regional Tesorero Metropolitano.
