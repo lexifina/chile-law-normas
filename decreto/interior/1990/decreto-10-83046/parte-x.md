@@ -1,0 +1,1 @@
+1.- Prorrógase el Sorteo denominado Telebingo, a beneficio de la Fundación de Ayuda a la Comunidad XII Región, autorizado para el día 29 de Mayo de 1990, el que por razones de la Situación de Emergencia que vive la ciudad de Punta Arenas se realizará el 12 de Junio de 1990.
