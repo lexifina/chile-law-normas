@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportes Corte Alto", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el No. 12, con fecha 26 de junio de 1984 y la escritura pública otorgada el 22 de noviembre de 1984, ante los Notarios Públicos de Río Negro, doña María Lidia Díaz Díaz y doña María Lourdes Gómez Soto, suplente de la anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto del mencionado club.
