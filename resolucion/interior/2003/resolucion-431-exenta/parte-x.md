@@ -1,0 +1,5 @@
+1.- Autorízase a la "Corporación de Ayuda al Cáncer Intantil-Amor y Vida" para realizar una Colecta pública en las comunas de Valparaíso y Viña del Mar, el día 8 de abril de 2003.
+2.- Las utilidades producto de esta Colecta deberán ser destinadas a obras sociales en ayuda a los niños enfermos de cáncer.
+3.- Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por la Intendencia, Gobernación Provincial o por las personas que sean designadas para que representen a dichas autoridades.
+4.- La Institución objeto de la presente autorización deberá acreditar la publicación de la presente resolución en el Diario Oficial con anterioridad a la fecha de la colecta, y remitir a esta Intendencia, dentro de los sesenta días siguientes a dicha fecha, un informe detallado del monto de lo recaudado y de su inversión.
+5.- El incumplimiento a lo dispuesto en el reglamento sobre realización de colectas, D.S. 955 (I) de 1974 y de sus modificaciones, será causal suficiente para denegar, a la persona jurídica infractora, en el futuro, otra autorización similar, sin perjuicio de la responsabilidad civil y penal en que pudiera incurrir.
