@@ -1,0 +1,4 @@
+CREA NOTARIA EN SANTIAGO CON ASIENTO EN LA COMUNA DE LA REINA
+Santiago, 26 de Octubre de 1994.- Hoy se decretó lo que sigue:
+Núm. 1.436.- Vistos: Los antecedentes adjuntos, lo dispuesto en el artículo 32 N° 8 de la Constitución Política de la República; en el artículo 400 del Código Orgánico de Tribunales; en el Decreto Supremo de Justicia N° 924, de 1981 y lo informado por la Ilma. Corte de Apelaciones de Santiago, mediante Oficio N° 1047-94, de 11 de Octubre de 1994,
+Decreto:
