@@ -58,7 +58,10 @@ Area: Estero Elefantes-Estero Cupquelán (Plano N° 22)
 Carta Shoa N° 812. Esc. 1:150.000.1a.Ed. 1950
 Area: Bahía Anna Pink a Canal Messier (Plano N° 23)
 Carta Shoa N° 815. Esc. 1:300.000. 1a. Ed. 1949
-Observación: El área que muestra esta carta náutica, en el sector correspondiente al Parque Nacional Laguna San Rafael (administrado por CONAF), esta excluido para la actividad de acuicultura
+Observación: El área que muestra esta carta náutica,
+en el sector correspondiente al Parque Nacional Laguna
+San Rafael (administrado por CONAF), esta excluido para
+la actividad de acuicultura
 Area: Bahía y Puerto Chacabuco (Plano N° 24)
 Carta Shoa N° 827. Esc. 1:20.000. 1a. Ed. Junio 1986
 Area: Este de Estero Elefantes (Plano N° 25)
@@ -81,6 +84,6 @@ Area: Puerto en la Zona del Baker (Plano N° 33)
 Carta Shoa N° 919. Esc. 1:20.000. 1a. Ed. 1971
 Area: Puerto en la Zona del Baker (Plano N° 34)
 Carta Shoa N° 919. Esc. 1:10.000. 1a. Ed. 1971
-2.- Se entenderan, asimismo, que estan operando en áreas apropiadas para el ejercicio de la acuicultura, de conformidad en lo establecido en el artículo 5° transitorio de la Ley N° 18.892, General de Pesca y Acuicultura, los titulares de Concesiones Marítimas que a la fecha de su entrada en vigencia, se encontraban debidamente autorizados para desarrollar actividades de acuicultura y que hicieron uso de la opción que la referida norma legal establece.
+2.- Se entenderán, asimismo, que están operando en áreas apropiadas para el ejercicio de la acuicultura, de conformidad en lo establecido en el artículo 5° transitorio de la Ley N° 18.892, General de Pesca y Acuicultura, los titulares de Concesiones Marítimas que a la fecha de su entrada en vigencia, se encontraban debidamente autorizados para desarrollar actividades de acuicultura y que hicieron uso de la opción que la referida norma legal establece.
 3.- Del mismo modo, se entenderán operando en áreas apropiadas para el ejercicio de la acuicultura, aquellas concesiones que se encontraban en tramitación a la fecha de publicación de la Ley N° 19.079, y contaban con Resolución vigente de la Subsecretaría de Pesca para desarrollar actividades de acuicultura y con permiso de ocupación anticipada otorgado por la Autoridad Marítima.
 4.- Déjase sin efecto el D.S. (M) N° 283 de 24 de agosto de 1994, sin tramitar.
