@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Concepción Sánchez Díaz", pudiendo usar también el nombre de fantasía "Madre Solidaria", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 19 de febrero de 2002 y 31 de diciembre de 2003, otorgadas en la Notaría Pública de La Cisterna, de don Juan Eugenio del Real Armas.
