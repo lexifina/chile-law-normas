@@ -1,0 +1,4 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA
+Santiago, 13 de abril de 1999.- Hoy se decretó lo que sigue:
+Núm. 64.- Visto: Lo solicitado por el Instituto Nacional de Normalización por cartas Nº 13.544-300, de 27 de marzo de 1998, Nº 13.578-300, de 14 de abril de 1998, Nº 13.664-300, de 19 de mayo de 1998, Nº 13.797-300, de 13 de julio de 1998, Nº 13.798-300, de 13 de julio de 1998, Nº 14.021-300, de 30 de septiembre de 1998, Nº 14.112-300, de 14 de octubre de 1998, Nº 14.210-300, de 12 de noviembre de 1998, Nº 14.391-300, de 21 de diciembre de 1998, y Nº 14.501-300, de 15 de enero de 1999, los oficios Ord. Nº 567 y Nº 568, ambos de 10 de febrero de 1999, del Subsecretario de Economía, Fomento y Reconstrucción; el artículo 13º letra c) del D.L. Nº 1.305, de 1976, y el artículo 3º, inciso quinto y sexto del D.F.L. Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones,
+D e c r e t o:
