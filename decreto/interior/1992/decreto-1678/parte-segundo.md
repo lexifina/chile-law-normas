@@ -1,0 +1,1 @@
+Artículo Segundo: El producto de las enajenaciones de tales especies se destinará a los damnificados por dichas catástrofes en los aspectos que el Ministerio del Interior considere que han sido mayormente afectados y que requieran de una particular atención.
