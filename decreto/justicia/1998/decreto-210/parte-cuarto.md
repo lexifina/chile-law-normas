@@ -1,0 +1,1 @@
+Artículo cuarto: El gasto que irrogue la implementación de la Unidad Coordinadora se imputará al Presupuesto de la Secretaría y Administración General del Ministerio de Justicia que llevará la siguiente imputación presupuestaria -25-33-210 denominada Unidad Coordinadora de Reformas Legales.
