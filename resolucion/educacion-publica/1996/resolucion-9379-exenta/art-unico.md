@@ -1,0 +1,1 @@
+Artículo único.- Declara cumplida por la Corporación de Actores de Chile (Chile-Actores) la obligación de reformar sus estatutos, dentro del plazo otorgado por Resolución Exenta N° 8.061, de 1995 del Ministro de Educación, al tenor de lo dispuesto en el artículo 93 letra d) de la Ley N° 17.336.
