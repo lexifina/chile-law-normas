@@ -1,0 +1,4 @@
+Primero.- Desígnase como Entidades Auditoras a las Empresas que se indican, en adelante "las Entidades", para prestar servicios de certificación en las regiones que se señala, en adelante "Macrozona", en concordancia con lo señalado en el inciso segundo del artículo 10 de la ley Nº 19.713 y conforme al llamado a Licitación Pública para la acreditación de Entidades Auditoras, establecido por resolución Nº 1.390, de 2002, de este Servicio.
+a) S.G.S CHILE LTDA., en la Macrozona Norte compuesta por las regiones I, II, III y IV.
+b) ALEX STEWART INTERCORP CHILE, en la Macrozona Centro Sur compuesta por las regiones V, VII, VIII y la provincia de Valdivia en la X Región.
+c) ALEX STEWART INTERCORP CHILE, en la Macrozona Austral compuesta por las regiones X, XI y XII, excluida la provincia de Valdivia en la X Región.
