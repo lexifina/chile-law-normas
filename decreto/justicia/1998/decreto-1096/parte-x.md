@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación El Pozo de Jacob'', con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 17 de septiembre de 1997 y 9 de septiembre de 1998, otorgadas ante los Notarios Públicos de Concepción, don Alvaro Sepúlveda Sanhueza, Suplente del Interino don Edmundo Sepúlveda Inostroza, y don José Gerardo Bambach Echazarreta, respectivamente.
