@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y Boletín Oficial del Ejército y regístrese en el Departamento de Bienes Nacionales del Ministerio de Tierras y Colonización.- S. ALLENDE G.- Alejandro Ríos Valdivia, Ministro de Defensa Nacional.- Humberto Martones Morales, Ministro de Tierras y Colonización.
+Lo que se transcribe para su conocimiento.- H. Maximiliano Lorca Cerda, Subsecretario de Guerra suplente.
