@@ -1,0 +1,8 @@
+PROHIBE CIRCULACION DE VEHICULOS QUE INDICA EN AREAS QUE SEÑALA
+Núm. 121 exenta.- Santiago, 28 de Febrero de 1991.- Visto: Lo dispuesto por el artículo 19 números 8 y 21 de la Constitución Política de la República de Chile; los artículos 113, 118 y 158 de la Ley No. 18.290, el artículo 3° de la Ley 18.696, y la resolución No. 59/85 del Ministerio de Transportes y Telecomunicaciones; y
+Considerando:
+1°.- Que la necesidad de racionalizar la circulación vehicular en la ciudad de Santiago hace necesario restringir la circulación de vehículos de locomoción colectiva en zonas de alta concentración de actividades a las que convergen un gran número de estos vehículos, como es el caso del centro de la ciudad;
+2°.- Que conforme al artículo 19 de la Constitución Política del Estado, que señala que la "ley podrá establecer restricciones específicas al ejercicio de determinados derechos o libertades para proteger el medio ambiente" (art. 19 número 8), la Ley 18.290 autoriza al Ministerio de Transportes y Telecomunicaciones para restringir la circulación de vehículos en ciertas vías con el fin de reducir la emisión de contaminantes;
+3°.- Que, en concordancia con las necesidades de reducción de la cantidad de vehículos de locomoción colectiva expuestas, es conveniente privilegiar la operación de los vehículos de mayor capacidad de transporte considerando el menor uso del espacio vial requerido por pasajero transportado, y las menores demoras en los procesos de subida y bajada de pasajeros; y
+4°.- Que la circulación de servicios de locomoción colectiva no urbana debe realizarse por zonas que no estén afectadas por altos niveles de congestión y contaminación, sin que ello constituya un perjuicio a los usuarios de estos servicios;
+Resuelvo:
