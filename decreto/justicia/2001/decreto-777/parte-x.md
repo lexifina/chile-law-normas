@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Administración Financiera y de Presupuesto Públicos", que podrá usar indistintamente la sigla "Achaf", con domicilio en la provincia de Santiago, Región Metropolitana de San-tiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 15 de enero y 23 de julio de 2001, otorgadas ante el Notario Público de Santiago, don Samuel Klecky Rapaport.
