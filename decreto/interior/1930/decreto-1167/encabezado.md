@@ -1,0 +1,9 @@
+Núm. 1,167.- Santiago, 21 de Marzo de 1930.- S.E. decretó lo que sigue:
+l.o Que hay conveniencia manifiesta en unificar los servicios de aviación dependientes de los Ministerios de Guerra y Marina, a fin de conseguir una mayor eficiencia y una mayor uniformidad en la organización y en la instrucción, con menor dispersión de esfuerzos y de gastos;
+2.o Que ya otros países más adelantados en la materia, como Gran Bretaña, Francia, Italia y Alemania, han entregado al conocimiento de un solo organismo del Estado, creado con ese exclusivo objeto, todos los delicados servicios y problemas aeronáuticos cada día más importantes y complejos;
+3.o Que nuestro territorio tan extenso, y cortado por obstáculos naturales que impiden el establecimiento de comunicaciones rápidas, exige el desenvolvimiento de líneas aéreas mixtas, sobre tierra y sobre mar;
+4.o Que estando llamada la aviación a tener importancia transcendental en el progreso nacional, conviene que las líneas y empresas aéreas se desarrollen bajo la inmediata tuición del Estado, siguiendo un plan armónico, cuya responsabilidad y dirección corresponda a un solo Departamento;
+5.o Que a más abundamiento, el primer ensayo en esta materia, la Línea Aérea Nacional entre Santiago y Arica, organizada en la forma dicha, ha constituído un éxito muy halagador que conviene asegurar y extender a la región sur para unir con el centro del país los territorios de Aysen, Río Baker y Magallanes;
+6.o Que, finalmente, la especial configuración geográfica del país, cuyo territorio limita con el mar en toda su extensión, exige el empleo combinado de elementos aéreos marítimos y terrestres para su mayor eficiencia.
+En mérito de los considerandos preinsertos y en uso de las facultadas que me confiere la ley número 4,795, de 24 de Enero de 1930,
+Decreto:
