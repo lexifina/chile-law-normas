@@ -1,0 +1,2 @@
+Artículo 1º.- El período de calificación comprenderá doce meses desempeño funcionario, desde el 1º de septiembre al 31 de agosto del año siguiente. El proceso de calificaciones deberá iniciarse el 1º de septiembre y quedar terminado a más tardar el 30 de noviembre de cada año.
+La calificación sólo podrá considerar la actividad desarrollada por el funcionario o funcionaria durante el respectivo período de calificaciones.

@@ -1,0 +1,1 @@
+Artículo 8º.- En todo lo no previsto en este reglamento será aplicable lo dispuesto en el Reglamento General de Calificaciones del personal afecto al Estatuto Administrativo, aprobado por decreto supremo Nº 1.825 de 1998, del Ministerio del Interior.
