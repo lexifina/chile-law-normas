@@ -1,0 +1,3 @@
+CONCEDE PERMISO PARA EJECUTAR LABORES DE EXPLOTACION MINERA EN LA ZONA DECLARADA DE INTERES CIENTIFICO EN EL PREDIO "HACIENDA AGUA AMARILLA", DE LOS VILOS Santiago, 1 de Diciembre de 1993.- Hoy se decretó lo que sigue:
+Num. 284.- Visto: la solicitud de la "Sociedad Minera San José Ltda."; el Decreto Supremo N° 36, de 26 de febrero de 1979, del Ministerio de Minería; el oficio ordinario N° 366, de 27 de noviembre de 1993 del Secretario Ejecutivo COREMA IV Región, Coquimbo; el oficio ordinario N° 105, de 22 de octubre de 1993 del señor Director de CONAF IV Región; lo preceptuado en el N° 6 del artículo 17 del Código de Minería y en el artículo 6 de su Reglamento, y la facultad contemplada en el N° 8 del artículo 32 de la Constitución Política de la República.
+Decreto:
