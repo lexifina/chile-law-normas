@@ -1,0 +1,1 @@
+Artículo transitorio.- Lo dispuesto en el artículo 2° del reglamento aprobado por el ARTICULO PRIMERO de este decreto, respecto del monto de los subsidios regulados en ese artículo, no se aplicará a las solicitudes de subsidios ingresadas a los SERVIU con anterioridad a la publicación del presente decreto, a menos que el contribuyente se desista de ellas por escrito.
