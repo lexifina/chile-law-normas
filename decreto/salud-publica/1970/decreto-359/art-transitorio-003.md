@@ -1,0 +1,1 @@
+Artículo 3.o.- El Consejo Directivo Nacional y los Consejos Regionales se renovarán íntegramente por primera vez en Abril de 1973, para continuar con la periodicidad de dos años establecidos en el presente Reglamento.
