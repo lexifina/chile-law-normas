@@ -1,0 +1,2 @@
+SECCION 21.
+Cualquiera controversia entre el Gobierno y la CEPAL sobre la interpretación o la aplicación del presente Convenio o de cualquier acuerdo suplementario o cualquiera cuestión relativa a la sede de la CEPAL o a las relaciones entre la CEPAL y el Gobierno, se resolverá de acuerdo con el procedimiento señalado en la Sección 30 del artículo VIII de la Convención sobre Prerrogativas e Inmunidades de las Naciones Unidas.
