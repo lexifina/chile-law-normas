@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha y por el período legal de cuatro años, como representante del Ministerio de Educación ante el Comité Central de la Cruz Roja Chilena, a doña Karen Ximena Castro Poulsen, RUT.: 6.616.565-5, funcionaria del Ministerio de Educación de la Planta de Escalafón Profesional.
