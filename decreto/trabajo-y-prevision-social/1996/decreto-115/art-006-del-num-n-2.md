@@ -1,1 +1,0 @@
-Artículo 6°.- Los fondos del Servicio se depositarán en la cuenta corriente subsidiaria de la Cuenta Unica Fiscal del Banco del Estado de Chile y podrán girar contra esta cuenta conjuntamente el Presidente del Consejo y su subrogante legal, como titulares o, conjuntamente, el Jefe del Servicio y el Contador del Servicio, como subrogantes.

@@ -1,1 +1,0 @@
-Artículo 11°.- Los préstamos a que se refiere el artículo precedente no serán reajustables y devengarán un interés anual fijado por el Consejo Administrativo, conforme las normas establecidas en la Ley N° 18.010, y su reintegro no podrá exceder del plazo de doce meses.

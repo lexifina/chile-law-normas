@@ -1,2 +1,0 @@
-Artículo 4°.- El Consejo Administrativo celebrará a lo menos una sesión ordinaria al mes, en el día y hora que fijen sus integrantes, y en forma extraordinaria, para tratar materias que por su importancia requieran una rápida solución, cuando proceda en conformidad a lo dispuesto en el artículo 23° del Reglamento General.
-Las citaciones, tanto para las sesiones ordinarias como extraordinarias, se harán por escrito y las practicará el Jefe del Servicio, con una antelación de tres y un día, respectivamente.
