@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese e insértese en la Recopilación de Leyes y Decretos de la Contraloría General de la República.- CARLOS IBAÑEZ DEL CAMPO.- Rafael Tarud Siwady.- Felipe Herrera.- Abdón Parra.
