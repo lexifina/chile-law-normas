@@ -1,0 +1,1 @@
+Artículo primero: Facúltase a la Policía de Investigaciones de Chile para que, en el otorgamiento de los documentos que emita la Jefatura Nacional de Extranjería y Policía Internacional, cobre los valores que se indican en el artículo siguiente:

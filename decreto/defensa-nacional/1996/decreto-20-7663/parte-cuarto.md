@@ -1,0 +1,1 @@
+Artículo cuarto: Los valores de los documentos indicados en el artículo 2°, se reajustarán anualmente de acuerdo a la variación que experimenten sus costos, y se aprobará por el acto administrativo correspondiente.
