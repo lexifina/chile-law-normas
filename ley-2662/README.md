@@ -1,0 +1,6 @@
+# Ley 2.662: DECLARA QUE LA GRATIFICACION A QUE SE REFIEREN LAS LEYES NUMS. 2,179 I 2,276, RELATIVAS A LOS EMPLEADOS DEL TRIBUNAL DE CUENTAS, DIRECCION DEL TESORO, CASA DE MONEDA, DIRECCION DE CONTABILIDAD I TESORERIAS FISCALES, ES LA MISMA QUE APARECE EN LA LEI DE PRESUPUESTOS DEL AÑO 1909 I ELIMINA DE LOS BENEFICIOS DE LA GRATIFICACION ESTABLECIDA EN LA LEI NUM 2,276, A LOS EMPLEADOS CUYA RENTA ESTE FIJADA EN ORO.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=23418&idVersion=1912-06-17>
+- Date: 1912-06-17 (LeyChile (BCN), versión «Única» vigente desde el 17 de junio de 1912 (1912-06-17); publicada en el Diario Oficial el 17 de junio de 1912, promulgada el 7 de junio de 1912)
+- Text layer: html
+- Units: 1
