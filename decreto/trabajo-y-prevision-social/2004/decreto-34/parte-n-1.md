@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar del Personal de la Caja de Previsión de la Defensa Nacional, aprobado por el DS Nº 72, de 1997, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
