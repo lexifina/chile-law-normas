@@ -1,0 +1,1 @@
+Artículo 15.- El indicador dispersión poblacional, por región, se refiere al valor inverso de la densidad poblacional, entendida como el número de habitantes por kilómetro cuadrado, de conformidad a la información del Instituto Nacional de Estadísticas.

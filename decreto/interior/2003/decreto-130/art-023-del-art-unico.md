@@ -1,0 +1,1 @@
+Artículo 23.- El valor p, a que se refiere el artículo anterior, será igual a 0,15. No obstante, por resolución fundada de la Subsecretaría de Desarrollo Regional y Administrativo, visada por la Dirección de Presupuestos del Ministerio de Hacienda, dicho valor podrá fijarse en un rango que varíe entre 0,10 y 0,20.
