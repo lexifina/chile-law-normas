@@ -1,9 +1,0 @@
-APRUEBA PROGRAMA DE VIVIENDAS SOCIALES
-Núm. 1.088.- Santiago, 3 de Julio de 1975.- Vistos: Lo dispuesto en los decretos leyes N°s. 1 y 128, de 1973, y en los decretos leyes N°s. 519 y 527, y
-Considerando:
-1.- Que la H. Junta de Gobierno con el fin de erradicar la extrema pobreza, en materia de infraestructura de servicios, de viviendas, de equipamiento comunitario social, dictó el decreto ley N° 519, de 1974, por el que encomendó a la Oficina Nacional de Emergencia del Ministerio del Interior y a las Municipalidades la solución de este problema;
-2.- Que la solución del déficit habitacional de los sectores de menores ingresos de la población no ha logrado obtenerse dentro de las estructuras, planificaciones y programaciones tradicionales existentes a la fecha, por cuanto no se ha obtenido una reducción real del problema, a pesar de los esfuerzos desplegados;
-3.- Que acorde con los planes de regionalización en que está empeñada la H. Junta de Gobierno y el Supremo Gobierno de la Nación, son los organismos de carácter comunal las entidades más apropiadas para atender y solucionar las necesidades que en materia habitacional afecta a los sectores de menores recursos del país, conforme a las directrices que les impartan las Intendencias Regionales y el Ministerio del Interior, en una función de integración local, zonal y nacional, y con la debida asesoría, colaboración y supervigilancia del Ministerio de la Vivienda y Urbanismo, de sus Servicios dependientes y de las Instituciones que se relacionan administrativamente con el Gobierno a través de él.
-4.- Que consecuente con lo expuesto, se hace necesario dictar un nuevo texto legal, conforme al cual se desarrolle una coordinada y efectiva labor en materia de soluciones habitacionales de interés social.
-La Junta de Gobierno ejerciendo la Potestad legislativa que le corresponde, ha acordado y dicta el siguiente,
-Decreto ley:
