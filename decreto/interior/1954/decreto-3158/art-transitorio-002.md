@@ -1,0 +1,1 @@
+Artículo 2.o Mientras se dictan los Reglamentos de Instalaciones de Gas, se faculta a la Dirección para fijar mediante resoluciones las normas técnicas a que deberán someterse dichas instalaciones de gas licuado o de gas de destilación.
