@@ -1,0 +1,1 @@
+Rectifícase la resolución Nº 21, de 21 de enero de 1997, del Ministerio de Salud, que aprueba convenio entre el Ejército de Chile y los Servicios de Salud que indica, para señalar que el trámite que debe cumplir no es comuníquese sino publíquese.
