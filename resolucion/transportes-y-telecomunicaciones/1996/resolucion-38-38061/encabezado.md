@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA URBANA EN LA CIUDAD DE CHILLAN Núm. 38 exenta.- Concepción, 13 de febrero de 1996.- Visto: El artículo 3° de la Ley N° 18.696, la Resolución N° 36/91, complementada por la Resolución N° 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio (DT) N° 199/02.02.96 de la I. Municipalidad de Chillán y los Oficios N°s 50/09.01.96 y 75/17.01.96, ambos de la Prefectura de Carabineros Ñuble N° 17.
+Resuelvo:
