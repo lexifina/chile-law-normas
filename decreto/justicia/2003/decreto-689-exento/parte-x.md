@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo Amigos del Ejército de Iquique", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de mayo de 2000 y 10 de marzo de 2003, otorgadas en la Notaría Pública de Iquique, de don Néstor Araya Blazina.
