@@ -1,0 +1,1 @@
+Fíjase el 1° de Mayo de 1996, para que entre en vigencia el D.S. N° 211/95, del Ministerio de Transportes y Telecomunicaciones que establece el Reglamento de Transporte Público de Pasajeros desde y hacia aeródromos y aeropuertos, en la V Región.

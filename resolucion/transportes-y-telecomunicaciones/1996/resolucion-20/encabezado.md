@@ -1,0 +1,1 @@
+FIJA VIGENCIA DE DECRETO N° 211, DE 1995 Núm. 20 exenta.- Valparaíso, 21 de Febrero de 1996.- Visto: el D.S. N° 211/95, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, Resuelvo:
