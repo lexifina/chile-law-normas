@@ -1,0 +1,3 @@
+Modifícase el decreto de Hacienda N.o 1.971, de 9 de Abril de 1945, en la siguiente forma:
+Agrégase como N.o 5.o de dicho decreto, el siguiente:
+"5.o- En la nómina de que trata el N.o 1.o, se incluirán también los cheques que el Banco librado no pague por cualquier causa que no sea la falta de fondos o el haber sido girados contra cuenta cerrada, debiendo indicarse determinadamente en ella la causa que motiva el no pago." "La Superintendencia de Bancos procederá a agrupar estos cheques según la clase de causal de que se trate, con el objeto de que sean publicados, bajo el epígrafe que corresponda, en forma separada de aquellos a que se refiere el N.o 1.o."
