@@ -1,0 +1,2 @@
+1.- Apruébase la Carta-Convenio suscrita por el Ministerio de Relaciones Exteriores, el Ministerio de Salud Pública y la Organización Panamericana de la Salud/Organización Mundial de la Salud, representada por el Director de la Oficina Sanitaria Panamericana, el 23 de septiembre de 1977, en Santiago, Chile, sobre Cooperación Técnica para un Programa de Nutrición en Chile. (Chile -1400).
+2.- El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de la Carta-Convenio a que se refiere en el número uno del presente decreto.
