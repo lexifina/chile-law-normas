@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Región Metropolitana, publíquese en el Diario Oficial de la República, comuníquese, transcríbase y archívese.- Miguel González Figueroa, Alcalde.- Guillermo Vásquez Garay, Secretario Municipal.
