@@ -1,0 +1,2 @@
+Limítase a los postulantes clasificados en los Indices 1, 2 y 3 de los niveles socioeconómicos definidos por la ficha CAS, la participación en el proceso de selección para la asignación y venta de 60 viviendas sociales en la Comuna de Zapallar, en la V Región de Valparaíso.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
