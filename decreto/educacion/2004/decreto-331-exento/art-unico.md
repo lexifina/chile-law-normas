@@ -1,0 +1,1 @@
+Artículo único: Decláranse Monumento Histórico los murales de David Alfaro Siqueiros y Xavier Guerrero que se ubican en la Biblioteca del segundo piso y en el hall de ingreso de la Escuela México, respectivamente, ubicada en la ciudad de Chillán, comuna de Chillán, provincia de Ñuble, VIII Región del Bío-Bío.
