@@ -1,0 +1,4 @@
+ESTABLECE EL COMITE ASESOR DE CREDITOS EXTERNOS CON NUEVAS DISPOSICIONES. SUSTITUYE DISPOSICIONES DE LOS DECRETOS SUPREMOS Nº 742 Y Nº 743 de 1976 Y DEROGA D.S.
+Nº 126 DE 1979 Y Nº 846 DE 1980
+Núm. 551.- Santiago, 20 de Julio de 1982.- Vistos: El artículo 32 Nº 8 de la Constitución Política de la República de Chile y el decreto ley Nº 1.263 de 1975,
+Decreto:
