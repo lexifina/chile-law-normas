@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 106, DE 1997, QUE APRUEBA EL REGLAMENTO DE AGUAS MINERALES
+Núm. 234.- Santiago, 4 de julio de 2001.- Visto: Lo dispuesto en el decreto con fuerza de ley Nº 237, de 15 de mayo de 1931; en los artículos 3º, 68, 76, 77 letra d) y 129 del Código Sanitario, aprobado por DFL Nº 725, de 1967, del Ministerio de Salud; en el decreto Nº 106, de 1997, del Ministerio de Salud, que aprueba el Reglamento de Aguas Minerales; en los artículos 4º, 8º, 16 y 20 del decreto ley Nº 2.763, de 1979 y teniendo presente las facultades que me concede el artículo 32 Nº 8 de la Constitución Política de la República, y
+Considerando: La necesidad de adecuar la normativa sobre aguas minerales para incluir los establecimientos que exploten estas aguas con fines de carácter exclusivamente recreativo,
+D e c r e t o:
