@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Laura i a doña Leonor Dueñas Latuz una pension mensual de ciento veinte pesos ($ 120.00) en atencion a los servicios prestados por su abuelo el Coronel de la Independencia don Manuel J. Latuz i por su hermano el Capitan don Pedro A. Dueñas.
