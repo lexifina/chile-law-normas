@@ -174,7 +174,7 @@ Maule 4
 3 Chillán y Los Angeles 2
 4 Concepción y Talcahuano 1
 5 Temuco 2
-6 Pitrufquén, Pucón ,Villarrica
+6 Pitrufquén, Pucón ,Villarrica DTO 708, ECONOMIA
 y Padre Las Casas 3
 Curarrehue 4
 7 Coronel 2
@@ -267,6 +267,6 @@ Socoepa 1 Futrono, La Unión y Los Lagos 3
 Máfil, Paillaco y Panguipulli 4
 Cooprel 1 La Unión y San Pablo 3
 Lago Ranco y Río Bueno 4
-Gedelsa 1 Frutillar, Osorno, Purranque y RECTIFICACION
+Gedelsa 1 Frutillar, Osorno, Purranque y DTO 708, ECONOMIA
 Río Negro 3
-La Unión y San Pablo
+La Unión y San Pablo 4
