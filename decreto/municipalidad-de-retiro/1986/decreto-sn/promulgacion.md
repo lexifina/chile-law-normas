@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República, transcríbase a los niveles superiores, a los departamentos pertinentes y archívese.- José Alfonso Rodríguez del Río, Alcalde de la Comuna de Retiro.- Juan Carlos Faúndez Nader, Secretario Municipal.
