@@ -1,0 +1,1 @@
+Artículo 6: Podrán solicitar su inscripción como socios, salvo en los meses de enero y febrero en que estará cerrado el registro, cualquier persona que tenga su residencia en la comuna o que estudie en algún establecimiento educacional de Maipú.

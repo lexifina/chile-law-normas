@@ -1,0 +1,1 @@
+Artículo 25: Para utilizar el servicio los usuarios deberán reservar hora, si no se presentare a la hora solicitada, luego de un tiempo de espera de 10 minutos perderá su derecho y este tiempo se entregará a otro solicitante.
