@@ -1,0 +1,4 @@
+Ley núm. 6.866
+AUTORIZA LA ERECCION EN ESTA CAPITAL DE UN MONUMENTO CONMEMORATIVO DE LOS FUNDADORES DEL CUERPO DE BOMBEROS DE SANTIAGO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
