@@ -1,0 +1,1 @@
+Déjase sin efecto el nombramiento como Agente Oficial autorizado para la venta de boletos de los Sorteos de Polla Chilena de Beneficencia a la Sociedad Selim Dabed y Cía., dispuesto en la resolución exenta No. 1 de 1983.
