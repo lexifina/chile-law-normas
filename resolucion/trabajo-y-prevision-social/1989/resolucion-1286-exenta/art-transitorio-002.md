@@ -1,1 +1,0 @@
-Artículo 2°.- Los empleadores que estuvieren utilizando sistemas de control que reúnan las condiciones previstas en la presente resolución dispondrán del plazo de 30 días corridos contados desde la vigencia de la misma, para solicitar autorización a fin de continuar con dichos sistemas.
