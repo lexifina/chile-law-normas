@@ -1,0 +1,1 @@
+ARTICULO 24.- En los subsectores donde se consulte como uso de suelo Equipamiento, podrán construirse los siguientes Equipamientos: Educacional, Cultural, Social, Religioso, Deportivo, de Servicio, Institucional y Turístico.
