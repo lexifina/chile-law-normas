@@ -1,0 +1,1 @@
+Rectifícase el nombre del beneficiario de la pensión otorgada por gracia mediante Decreto Supremo No. 1861, de 27 de Noviembre de 1989, de Interior, en el sentido de dejar establecido que su verdadero nombre es Miguel Muñoz Conolaf y no como erróneamente se consignó en el citado documento.
