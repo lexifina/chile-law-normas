@@ -1,0 +1,1 @@
+Artículo único.- Acéptase a contar de esta fecha las renuncias presentadas por don Rodrigo Moraga Guerrero, Luis Orlandini Molina, Carlos Carmona Santander, Enrique Fanta Ivanovic, Francisco Fernández Fredes, Jorge Morales Alliende y Javier Etcheberry Celhay a su calidad de integrantes del Consejo de Auditoría Interna General de Gobierno.
