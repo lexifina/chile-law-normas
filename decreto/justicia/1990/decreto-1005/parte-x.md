@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo y Energía" que podrá usar la sigla "Coderye", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de diciembre de 1989 y 08 de mayo de 1990, otorgadas ante los Notarios Públicos de Temuco, don Juan Antonio Loyola Opazo y de Santiago, don Orlando Godoy Reyes, respectivamente.
