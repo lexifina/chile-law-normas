@@ -1,0 +1,2 @@
+Artículo 4.o- El Servicio Médico Nacional de Empleados autorizará cada licencia médica, previa certificación de la enfermedad hecha por un médico cirujano o por un cirujano dentista.
+Tratándose de las enfermedades que el Servicio determine, la certificación deberá ser extendida por un especialista, de acuerdo con la naturaleza de ellas, para lo cual el empleado podrá hacer uso de lo establecido en el artículo 1.o de la ley N.o 16.781, sin perjuicio de las facultades que le confiere al Servicio el inciso 2.o del artículo 9º del presente Reglamento.
