@@ -1,0 +1,7 @@
+Por resolución N° 943, de 19 de Noviembre de 1993,
+de esta Subsecretaría de Pesca del Ministerio de
+Economía, Fomento y Reconstrucción, autorízase a don
+ARTURO MOLINA FOCACCI, R.U.T. N° 5.656.188-9, para desarollar actividades pesqueras extractivas con la nave "IKE II", en el área de pesca comprendida entre el límite norte de la I Región y el límite sur de la II Región respecto de las unidades de pesquería de la especie Sardina española, Sardinops sagax, Anchoa, Engraulis ringens y Jurel, Trachurus murphyi, definida y declaradas en estado de plena explotación en el artículo 1°, letra a), b) y c) del D.S. N° 354, de 1993, del Ministerio de Economía, Fomento y Reconstrucción, y asimilada a dicho régimen en el mismo artículo, fue transferida por la empresa titular de las Resoluciones N° 52, de 1983 y N° 797, de 1992, ambas de esta Subsecrearía, Sociedad Pesquera Humberto Aguirre Gamboa e Hijos y Cía. Ltda. o Mar Jordán Ltda., a don Arturo Molina Focacci, según consta de los documentos citados en Visto.
+El peticionario podrá extraer en consecuencia, en el litoral de la I y II Región, los siguientes recursos hidrobiológicos, con cerco: Sardina española, Anchoa, Jurel.
+Déjase sin efecto parcialmente la Resolución N° 52, de 1983, modificada por Resolución N° 797, de 1992, ambas de esta Subsecretaría, en cuanto se refiere a la autorización conferida a Sociedad Humberto Aguirre Gamboa e Hijos y Cía. Ltda. o Mar Jordán Ltda., R.U.T.
+N° 86.583.600-7, para operar la nave "IKE II", en virtud de la transferencia señalada en Visto.
