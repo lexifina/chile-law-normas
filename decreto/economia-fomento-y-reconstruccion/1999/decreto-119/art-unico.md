@@ -1,0 +1,1 @@
+Artículo Unico: Desígnase como representante del Ministro de Economía, Fomento y Reconstrucción en el Consejo de Desarrollo de las Telecomunicaciones, a contar del 3 de mayo de 1999, a don Pablo Bello Arellano, Rol Unico Tributario Nº 13.039.655-0, quien asumirá inmediatamente su cargo, sin esperar la total tramitación de este decreto.
