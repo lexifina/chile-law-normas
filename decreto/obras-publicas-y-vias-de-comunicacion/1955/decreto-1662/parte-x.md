@@ -1,0 +1,1 @@
+Modifícase el decreto N.º 411, de 7 de Abril de 1948, del Ministerio de Obras Públicas y Vías de Comunicación, en el sentido de suprimir la palabra "anualmente" en el inciso b) del artículo 26 del citado decreto.
