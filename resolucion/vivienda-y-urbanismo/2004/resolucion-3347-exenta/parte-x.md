@@ -4,19 +4,19 @@ corresponda, según el siguiente cuadro:
 En Unidades de Fomento
 Región Título I Título II Título III Total
 I 11.000 0 0 11.000
-II 11.000 3.000 0 14.000
+II 11.000 2.000 0 13.000
 III 11.000 2.800 0 13.800
 IV 20.000 0 0 20.000
-V 50.000 22.200 12.500 84.700
+V 50.000 32.200 4.000 86.200
 VI 35.000 2.600 0 37.600
 VII 35.000 0 0 35.000
-VIII 69.000 28.800 0 97.800
+VIII 69.000 17.000 0 86.000
 IX 40.000 0 0 40.000
 X 35.000 2.200 0 37.200
 XI 3.000 0 0 3.000
 XII 10.000 0 0 10.000
-R.M. 222.000 150.900 12.500 385.400
-Total 552.000 212.500 25.000 789.500
+R.M. 224.280 173.200 1.500 398.980
+Total 554.280 232.000 5.500 791.780
 2º.- Llámase a postulación nacional extraordinaria para el Sistema de Subsidio Habitacional en el Título I alternativa de postulación colectiva con proyectos, conforme a lo señalado en el artículo 13 del D.S. Nº 40 (V. y U.), de 2004, en especial a lo previsto en su letra b. y en su inciso segundo, por un monto de 660.000 UF, que se destinarán al financiamiento del subsidio directo, conforme a las disposiciones del D.S. Nº 40 aludido, recursos que se distribuirán regionalmente según el siguiente cuadro:
 Región En Unidades de Fomento
 I 5.744
