@@ -1,0 +1,1 @@
+Artículo único: Del‚gase en los Secretarios Regionales Ministeriales de Educación la facultad de aprobar los planes y programas de estudio de Educación Media Técnico - Profesional, de acuerdo al plan de estudio flexible mínimo.
