@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Convenio Básico de Cooperación Técnica y Científica entre el Gobierno de la República de Chile y el Gobierno de la República Dominicana, suscrito en Santo Domingo, capital de este último país, el 12 de Septiembre de 1975.
