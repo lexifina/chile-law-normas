@@ -1,0 +1,1 @@
+Palacio Directorial de Santiago de Chile, Mayo 24 de 1820.- O'Higgins.- Echeverría.
