@@ -1,0 +1,3 @@
+AMPLIA LISTA DE PERITOS PARA LA REGION METROPOLITANA
+Núm. 49 exento.- Santiago, 22 de febrero de 2001.- Vistos: estos antecedentes, lo dispuesto en el inciso segundo del artículo 4º del decreto ley Nº 2.186, de 1978, modificado por el artículo único de la ley Nº 18.932; el decreto supremo de Hacienda Nº 540, de 1978; el decreto supremo de Interior Nº 976, de 1995, que modificó el decreto supremo Nº 654, de 1994, de ese mismo Ministerio; la resolución Nº 520, de 1996, de la Contraloría General de la República, que fijó el texto refundido, coordinado y sistematizado de la resolución Nº 55, de 1992, de esa Contraloría General; y el oficio ord. Nº 1100/120, de 14 de febrero de 2001, del señor Intendente (S) de la Región Metropolitana.
+D e c r e t o:
