@@ -1,0 +1,2 @@
+Art. 9º: El Registro de Personas Jurídicas Receptoras de Fondos Públicos se llevará y estará disponible a través de medios electrónicos. No obstante, la citada información también podrá ser llevada y requerida en forma manual.
+Cualquier persona podrá solicitar a la Municipalidad la información contenida en el Registro, el cual tiene carácter de público, conforme a las normas generales sobre la materia. En todo caso, el Registro estará siempre a disposición de la Contraloría General de la República, con el propósito de facilitar su fiscalización.
