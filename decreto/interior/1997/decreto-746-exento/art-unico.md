@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto el Decreto Exento Nº 638, de fecha 11 de diciembre de 1995, de Interior, que se refiere a autorización para circular en días y horas inhábiles de los móviles ahí señalados.
