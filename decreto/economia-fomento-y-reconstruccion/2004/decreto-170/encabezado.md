@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 64, DE 1992
+Núm. 170.- Santiago, 21 de junio de 2004.- Visto: Lo informado por la División de Desarrollo Pesquero de la Subsecretaría de Pesca mediante memorándum Nº 152, de fecha 20 de mayo de 2004; por el Consejo Nacional de Pesca mediante carta (CNP) Nº 16, de fecha 29 de mayo de 2004; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el DFL Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el DS Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 10.336, Nº 18.575, Nº 19.653, Nº 19.713, Nº 19.822, Nº 19.849; los DS Nº 64 de 1992 y Nº 500 de 1994, ambos del Ministerio de Economía, Fomento y Reconstrucción.
+Decreto:
