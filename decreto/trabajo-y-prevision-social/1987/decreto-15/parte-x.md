@@ -1,0 +1,2 @@
+1. Exceptúase al vehículo Renault 18 GTX Berlina, año 1987, No. motor 4648727, No. de chassis 1486136, Inscripción en el Registro de Vehículos Motorizados bajo el No. CN.6811-3, de propiedad de la Dirección del Trabajo, y de uso exclusivo de la Directora de este Servicio, de la obligación contenida en el artículo 3° del Decreto Ley 799 de 1974, sobre uso de disco distintivo.
+2. Autorízase la circulación del vehículo antes individualizado a los días sábado en la tarde, domingo y festivos, conforme se señala en el artículo 1° del Decreto Ley No. 799, de 1974.
