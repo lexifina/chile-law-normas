@@ -1,0 +1,3 @@
+1.- Rectificase el N° 1 del decreto N° 65, de 1985, del Ministerio de. Agricultura, en el sentido de que las parcelas respecto de las cuales la Comisión Liquidadora de la Cooperativa de Reforma Agraria Asignatario "San Jorge de Romeral Ltda." debe otorgar título de dominio a las sucesiones de los socios fallecidos don Heriberto del Carmen Ruz Ruz, don Manuel Ruz Ruz y don Víctor Manuel Saavedra San Martín, se individualizan, respectivamente, como 38 A, 29 A y 30 A.
+2.- Otórgase a la Cooperativa indicada en el número precedente un nuevo plazo de sesenta dias para el cumplimiento de su cometido.
+Este plazo se contará desde la publicación de este decreto en el Diario Oficial.
