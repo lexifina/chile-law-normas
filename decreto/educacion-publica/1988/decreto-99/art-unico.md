@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Histórico el edificio Sociedad Protectora de Empleados de Tarapacá, colindante al poniente del Teatro Municipal de Iquique, Provincia de Iquique, I Región de Tarapacá.
