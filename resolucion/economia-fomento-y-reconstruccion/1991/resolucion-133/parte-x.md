@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa de Servicios de Veraneo Los Leales Ltda., a contar de la fecha de la publicación de la presente resolución en el Diario Oficial.
+2.- Apruébanse los estatutos de la mencionada entidad, en los términos de que da testimonio el documento protocolizado en los registros de la Notario Público de Santiago doña María Gloria Acharán Toledo, con fecha 13 de Agosto de 1991, bajo el número 29.
