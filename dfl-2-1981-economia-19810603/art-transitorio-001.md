@@ -1,0 +1,1 @@
+Artículo 1°- El encasillamiento del personal de los escalafones a que se refiere el artículo 32° del decreto ley N° 3.551, se hará sin sujeción a los requisitos exigidos por el decreto con fuerza de ley N° 90, de 1977, y sus modificaciones posteriores.
