@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm 1.493 exenta.- Santiago, noviembre 05 de 1992.- Vistos y Considerando: el DFL. N° 10, de 1981, de Telecomunicaciones, el Decreto de Interior N° 1.082, de 1971, la Resolución Exenta N° 586, de 1990, de esta Entidad; el Acuerdo de Directorio N° 119/91, adoptado en Sesión N° 21 del 18 de diciembre de 1991, que aprobó la emisión postal "150 Años Universidad de Chile", la resolución N°55, de 1992, de la Contraloría General de la República, y en uso de las atribuciones que me confiere la resolución N°453, de 1985, dicto la siguiente:
+Resolución:
