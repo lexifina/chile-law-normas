@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Iván Valenzuela Rabi, Ministro de Minería (S).- Andrés Couve Rioseco, Ministro de Economía, Fomento y Reconstrucción (S).- Patricio Silva Rojas, Ministro de Salud (S).- Juan Agustín Figueroa Yávar, Ministro de Agricultura.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Iván Valenzuela Rabi, Subsecretario de Minería.
