@@ -1,0 +1,1 @@
+Artículo quinto: Concédese por Gracia, a cada una de las siguientes personas: Constanza Teresa Téllez Téllez, RUT. 16.168.933-5; Daniela Nicol Quintana Téllez, RUT. 17.219.248-3; Bernardo Raúl Quintana Téllez, RUT. 18.321.237-0; Romina Luiwina Quintana Téllez, RUT. 19.750.728-4; una pensión equivalente al 25% de un ingreso mínimo mensual.
