@@ -1,0 +1,3 @@
+Artículo Primero.- Apruébanse las modificaciones introducidas en los artículos 1° y 4° de los estatutos de los Centros de Madres que indica:
+- "Paula Jaraquemada", Unidad Vecinal No. 3, Comuna de lo Prado (ex Unidad Vecinal No. 51, Comuna de Pudahuel) aprobado por Decreto Supremo de Interior 545 de 01 de Junio de 1984, Diario Oficial 31.996 de 1984, Expediente 5083, Región Metropolitana.
+- "La Rivera", Unidad Vecinal No. 5, Comuna de Lo Prado (ex-Unidad Vecinal No. 56, Comuna de Pudahuel) aprobado por Decreto Supremo de interior 550 de 01 de Junio de 1984, Diario Oficial 31.923, de 1984, expediente 5036, Región Metropolitana.
