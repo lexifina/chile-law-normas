@@ -1,0 +1,1 @@
+Designase a don Juan Sarraf Canessa, para que, a contar del 01 de Marzo de 1985, desempeñe el cargo de Director de la Caja de Compensación de Asignación Familiar Javiera Carrera, en representación de las empresas afiliadas.
