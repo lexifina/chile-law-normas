@@ -1,0 +1,1 @@
+Artículo único.- Corresponderá al Asesor Jurídico del Ministerio de Economía Fomento y Reconstrucción la firma de la resolución fundada que acepte o rechace la solicitud presentada por el interesado para inscribirse el Registro de Martilleros Públicos, de acuerdo a lo establecido en el artículo 8º de la Ley Nº18.118, anteponiendo la fórmula "Por orden del señor Subsecretario".
