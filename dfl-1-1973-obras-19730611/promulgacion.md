@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese, publíquese e insértese en la recopilación correspondiente de la Contraloría General de la República.- S. ALLENDE G.- Daniel Arellano M., Ministro de Obras Públicas y Transportes.- Fernando Flores L.- Antonio Zárate M., Subsecretario de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud.- Hernán Morales Garfias, Subsecretario de Transportes.
