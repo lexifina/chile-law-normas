@@ -1,0 +1,1 @@
+Artículo 7º: Con este propósito la Secretaría Comunal de Turismo llevará un registro de quienes se dediquen a esta actividad, asimismo la Dirección de Obras Municipales y la Sección Patentes Comerciales tendrá copia de este registro.
