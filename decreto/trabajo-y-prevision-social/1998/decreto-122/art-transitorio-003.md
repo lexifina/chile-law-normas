@@ -1,0 +1,6 @@
+Artículo 3º Transitorio: Sin perjuicio de lo establecido en el artículo 10 del presente reglamento, el porcentaje a que se refiere su inciso primero será del ochenta por ciento durante los tres primeros años de vigencia de este reglamento, y del ochenta y dos por ciento durante los dos años siguientes.
+Con todo, y tratándose de los aportes que reciban las nuevas oficinas o sedes regionales de los organismos, el Servicio Nacional podrá autorizar a que los porcentajes a que se refiere el inciso anterior se reduzcan al setenta y cinco por ciento, cuando se reúnan las siguientes condiciones:
+1.- Que se trate de aportes realizados exclusivamente durante el primer año de funcionamiento de dichas sedes u oficinas;
+2.- Que dichos aportes provengan de las nuevas empresas que se hayan afiliado al organismo a través de dichas sedes u oficinas, y
+3.- Que los organismos acrediten que dichas sedes u oficinas cumplen con los mismos requisitos que se establecen para el funcionamiento de los organismos técnicos de capacitación,
+El Servicio Nacional dispondrá de la facultad excepcional a que se refiere el inciso anterior exclusivamente por los primeros cinco años de vigencia del presente reglamento.
