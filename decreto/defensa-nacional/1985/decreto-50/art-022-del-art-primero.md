@@ -1,0 +1,1 @@
+ART. 22.- Entregas: En cada cambio del Directorio de un Club, la Directiva saliente deberá hacer entrega al nuevo Directorio del total de la documentación inherente al funcionamiento del Club, para lo cual se levantará el Acta correspondiente con el visto bueno del Inspector de Tiro, quien a su vez deberá enviar copia de ella al Departamento de Tiro Nacional.

@@ -1,0 +1,1 @@
+ART. 17.- Los Clubes gozarán de autonomía en su régimen interno. Sin perjuicio de lo dispuesto en el Art. 13, para designar sus autoridades, ejercer derechos y contraer obligaciones, los Clubes deberán obtener la correspondiente personalidad jurídica.

@@ -1,0 +1,1 @@
+ART. 42.- Cuando a un Club de Tiro le corresponda recibir armamento, deberá intervenir el Inspector respectivo a fin de controlar la recepción en presencia del Presidente y se procederá a la firma del Acta de Recepción correspondiente.

@@ -1,0 +1,1 @@
+ART. 7.- El Departamento de Tiro Nacional, como Organismo ejecutivo dependiente de la Dirección General de Deportes y Recreación, será el encargado de la dirección técnica, control y atención de todos los asuntos relacionados con dicha actividad, asesorado por los Inspectores de Tiro.
