@@ -1,0 +1,1 @@
+ARTICULO UNICO. En atencion a que el soldado de la Independencia, don Ramon Bruna, no ha percibido las pensiones que le corresponden segun lei de 26 de Noviembre de 1893, por no haberse presentado a cobrarlas, se le concede una pension vitalicia de cien pesos mensuales.
