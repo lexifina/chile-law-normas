@@ -1,0 +1,1 @@
+Artículo 4: Las personas jurídicas que postulen a obtener fondos o subvenciones municipales deberán estar inscritas en el citado Registro con anterioridad a su solicitud, de conformidad a lo dispuesto en las disposiciones pertinentes de la ley 19.862 y su correspondiente Reglamento.

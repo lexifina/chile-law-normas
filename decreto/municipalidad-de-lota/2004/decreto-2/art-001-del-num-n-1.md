@@ -1,0 +1,1 @@
+Artículo 1: Se establece en la Ilustre Municipalidad de Lota en conformidad a lo dispuesto en la ley Nº 19.862 un Registro Municipal de Personas Jurídicas Receptoras de Fondos Públicos y un Registro Público de Donaciones con Franquicias Tributarias. La creación y administración de ambos registros quedarán a cargo de la Secretaría Municipal.
