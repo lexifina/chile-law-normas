@@ -1,0 +1,1 @@
+Tercero.- Las resoluciones delegatorias de facultades que se dicten en virtud de la presente resolución deberán publicarse en el Diario Oficial, en extracto confeccionado por la Dirección Regional respectiva y así deberá ordenarse en las referidas resoluciones.
