@@ -1,0 +1,1 @@
+Por resolución Nº 1.021, de 29 de mayo de 2001, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 96105054 presentada por SINDICATO DE TRABAJADORES INDEPENDIENTES CULTIVADORES Y EXPLOTADORES DE ALGAS PUNTA CHILEN, para un centro de cultivo en Sector Bajo Cholche, Bahía Hueihue, X Región.
