@@ -1,0 +1,1 @@
+Artículo 3º: Las entidades que soliciten transferencias, deberán cumplir un rol en la comuna de Cerrillos y estar dispuestas a colaborar con el municipio en el cumplimiento de sus funciones y objetivos.
