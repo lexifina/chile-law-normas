@@ -1,0 +1,6 @@
+1°.- Modifícase la Ordenanza Local No. 2, sobre Derechos Municipales, de fecha 07 de Diciembre de 1983, publicada en el Diario Oficial del 25 de Enero de 1984, en la forma que a continuación se indica, modificación que regirá desde la fecha de su publicación en el Diario Oficial.
+2°.- Reemplácese el No. 1 del art. 18 de la Ordenanza señalada, por el siguiente:
+"1.- a) Subdivisiones: 1% del avalúo fiscal del terreno.
+b) Loteos: 1,5% del avalúo fiscal del terreno." 3°.- Agréguese al Art. No. 21 los siguientes incisos: "El monto que en definitiva resulte de aplicar las disposiciones de los incisos anteriores y que correspondan a permisos de ruptura y reposición en relación a proyectos de inversión de empresas de utilidad pública, cuyas obras ocupen efectivamente una superficie mayor a 500 m2 de bien nacional de uso público, y que tengan incidencia significativa en el desarrollo de la ciudad, podrá disminuirse, hasta en un 90%. Tratándose de obras de infraestructura financiadas por el Estado, tendrán una disminución de hasta 99,9%".
+"Para optar a este beneficio las empresas deberán presentar los antecedentes que permitan al Alcalde determinar la procedencia y monto de la rebaja".
+4° .- Infórmese de la presente modificación a la Intendencia Regional Metropolitana.
