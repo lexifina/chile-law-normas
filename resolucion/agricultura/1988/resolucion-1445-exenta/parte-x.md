@@ -1,0 +1,1 @@
+- El material vegetal producido a partir de ápices meristemáticos que se desea internar al país, deberá estar amparado por un Certificado Fitosanitario Oficial del país de origen, en cuyas declaraciones adicionales se consigne que ha sido producido a partir de tejido meristemático y que no ha tocado suelo; y, no quedará sujeto a cuarentena.
