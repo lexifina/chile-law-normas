@@ -1,0 +1,1 @@
+Artículo cuarto.- Las causas judiciales de que esté conociendo el Juzgado de la 1ra. Zona Naval al entrar en vigor el presente decreto supremo, continuarán siendo conocidas por aquél hasta su término.
