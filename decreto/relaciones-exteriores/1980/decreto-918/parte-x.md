@@ -1,0 +1,1 @@
+Apruébanse las resoluciones N.°s 1, 2, 3, 4, 5, 6, 7, 8 y 9, adoptadas por el Consejo de Ministros de Relaciones Exteriores de las Partes Contratantes de la Asociación Latinoamericana de Libre Comercio (ALALC), en Montevideo, Uruguay, con fecha 12 de Agosto de 1980.
