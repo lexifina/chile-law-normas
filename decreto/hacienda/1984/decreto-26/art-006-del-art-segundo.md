@@ -1,0 +1,3 @@
+Artículo 6º.- Transbordo de mercancías es su traslado directo o indirecto de un vehículo a otro, o al mismo en diverso viaje, incluso su descarga a tierra con el mismo fin de continuar a su destino, y aunque transcurra cierto plazo entre su llegada y su salida.
+El transbordo es directo cuando las mercancías se trasladan de un vehículo a otro de la misma naturaleza. Para estos efectos, tanto el transporte por ferrocarril como el rodoviario se considerarán como de la misma naturaleza.
+El transbordo es indirecto cuando las mercancías se trasladan de un vehículo a otro de distinta naturaleza, como sería el caso, de nave a camión o ferrocarril.
