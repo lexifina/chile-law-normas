@@ -1,0 +1,2 @@
+Artículo 3º: La opinión de la Junta de Vecinos, a que se refiere el artículo anterior, en ningún caso será vinculante para el otorgamiento de la patente. Este informe deberá ser emitido con acuerdo de la respectiva asamblea, en un plazo no superior a 20 (veinte) días corridos, contados desde la recepción del requerimiento municipal.
+En caso de no emitir respuesta dentro del plazo señalado, se tendrá por evacuado el informe.

@@ -1,0 +1,1 @@
+Artículo 14º: Los antecedentes de las patentes de alcoholes tratadas en el Concejo, serán devueltos al Jefe del Departamento de Rentas y Patentes, a fin de que proceda a la finalización del trámite, quien remitirá al Alcalde el expediente adjuntando la documentación respaldatoria para dictar el decreto correspondiente.

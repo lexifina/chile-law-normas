@@ -1,0 +1,1 @@
+Artículo 21º: El consumo de bebidas alcohólicas por menores de edad, dentro de cualquier establecimiento comercial que cuente con patente de alcohol, será sancionado con multas de 5 (cinco) Unidades Tributarias Mensuales (U.T.M.), aplicadas por el Juzgado de Policía Local.

@@ -1,0 +1,1 @@
+Artículo 23º: El Juzgado de Policía Local comunicará al Alcalde la aplicación de las sanciones por infracción a la presente ordenanza, a fin de posibilitar el ejercicio de las facultades establecidas en esta misma norma.
