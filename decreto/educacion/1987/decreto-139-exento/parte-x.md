@@ -1,0 +1,1 @@
+Por decreto de la referencia se han aprobado planes y programas especiales de estudio para Segundo Ciclo de Educación Media TécnicoProfesional, a contar del año escolar 1987 y hasta el año escolar 1992, inclusive, para el Centro de Educación "Lincoln College", comuna de La Cisterna, provincia de Santiago, Región Metropolitana. ESPECIALIDADES: - Contabilidad.
