@@ -1,0 +1,1 @@
+Artículo transitorio. Todas las disposiciones que afectan a la Universidad de Chile establecidas en la ley N° 10,223, afectarán también a la Universidad de Concepción desde las mismas fechas que establece la mencionada ley N° 10,223".
