@@ -1,0 +1,1 @@
+Artículo Transitorio: El Derecho de Aseo, correspondiente al cuarto trimestre del año 1995, deberá ser cancelado en dos cuotas iguales durante el curso de los meses de enero y febrero, respectivamente, del año 1996.
