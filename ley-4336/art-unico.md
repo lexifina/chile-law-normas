@@ -1,0 +1,1 @@
+Artículo único.- Concédese por gracia, a doña Rosario Díaz viuda del Inspector de Obras don Arturo Fuenzalida, muerto en actos del servicio, y a sus hijas solteras, una pensión anual de mil doscientos pesos ($ 1,200) de la que disfrutarán por partes iguales.
