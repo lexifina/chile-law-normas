@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto Chileno Arabe de Cultura Quinta Región "Elías Maluk Ostfan", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de agosto de 2000, 16 y 27 de marzo y 31 de agosto de 2001, otorgadas en la Notaría Pública de Santiago, de don Pedro Sadá Azar, y escritura pública de 26 de febrero de 2001, en la misma Notaría.
