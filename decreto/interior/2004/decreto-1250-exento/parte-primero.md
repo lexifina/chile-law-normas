@@ -1,0 +1,1 @@
+Artículo primero: Declárase Duelo Oficial en todo el territorio nacional durante dos días a contar de este medio día, con motivo del fallecimiento de don Christian Yuseff Marchant, de don Roberto Nieto Maturana, y de doña Rocío Sariego.
