@@ -1,0 +1,3 @@
+1º Nómbrase, a contar del 1º de abril de 2000, a don Fernando Alberto Cortez Guerra, RUT Nº 9.814.003-4, en el cargo de Secretario Regional Ministerial, grado 4º de la EUS, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, II Región Antofagasta (Antofagasta).
+2º El señor Cortez Guerra asumirá en la fecha señalada sus funciones por razones impostergables de buen servicio.
+3º Impútese el gasto que demande el presente decreto al ítem 21-01-01 Subtítulos 21-01 y 21-02, del Presupuesto del Ministerio de Planificación y Cooperación (Serplac II Región).
