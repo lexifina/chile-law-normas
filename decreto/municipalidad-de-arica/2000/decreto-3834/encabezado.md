@@ -1,0 +1,3 @@
+INCORPORA AL DECRETO ALCALDICIO Nº 2.001, DE 2000, ARTICULO 22 BIS
+Núm. 3.834.- Arica, 19 de octubre de 2000.
+D e c r e t o:
