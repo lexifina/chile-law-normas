@@ -1,0 +1,1 @@
+Artículo Decimoprimero: Las medidas fitosanitarias que se dispongan en las áreas reglamentadas, las áreas bajo cuarentena, las áreas tampón o las áreas en peligro serán de cargo de los usuarios, productores de cultivos y tenedores de terrenos afectados ubicados dentro de las áreas designadas oficialmente.

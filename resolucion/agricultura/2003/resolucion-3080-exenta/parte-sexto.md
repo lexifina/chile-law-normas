@@ -1,0 +1,1 @@
+Artículo Sexto: El control oficial de contención de las plagas Thecaphora(Angiosorus) solani, Ralstonia solanacearum, Globodera rostochiensis y Globodera pallida genera un área libre de plagas comprendida por la Provincia de Arauco, VIII Región y Regiones IX, X y XI, cuya reglamentación se regirá por las Resoluciones específicas en esta materia.
