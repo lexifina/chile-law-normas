@@ -23,7 +23,7 @@ e) Las equivalencias por Unidad Animal son las siguientes:
 1 Oveja - = 0.143 U.A.
 5 Cerdos = 1.0 U.A.
 1 Cerdo = 0.2 UA.
-f) La leña tendrá un valor mensual de E° 30 si ella se obtiene del respectivo predio. Cuando deba comprarse para su entrega, se imputará al valor de su adquisición.
+f) La leña tendrá un valor diario de E° 30, si ella se obtiene del respectivo predio. Cuando deba comprarse para su entrega, se imputará al valor de su adquisición.
 4.- Las regalías en especie tales como trigo, harina, pan, fideos, leche, porotos, papas, maíz y otros productos, se imputarán al valor puesto predio o comercial, según se produzcan en éste o se adquieran para entrega.
 5.- La luz y el gas licuado se imputarán al valor fijado en la respectiva localidad.
 6.- Los valores fijados en los números 2 y 3 de la presente resolución, son los vigentes al mes de Enero de 1974, los cuales deberán reajustarse de acuerdo con el porcentaje general de alzas que ha experimentado o experimenten las remuneraciones del sector privado.
