@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, remítase copia a los departamentos Municipales, Carabineros de Chile, Juzgado de Policía Local y Archívese.- Eduardo Laibe Vera, Alcalde.- Selim A. Muñoz Arias, Secretario Municipal.
