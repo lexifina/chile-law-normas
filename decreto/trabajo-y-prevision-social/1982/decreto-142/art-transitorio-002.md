@@ -1,0 +1,1 @@
+Artículo 2°.- Los actuales afiliados al Servicio de Bienestar del personal de la Junta Nacional de Auxilio Escolar y Becas conservarán su antigüedad para todos los efectos derivados de este Reglamento.
