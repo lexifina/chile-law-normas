@@ -1,0 +1,3 @@
+CREA CARGOS EN LA PLANTA DEL SERVICIO DE SALUD CONCEPCION E INCREMENTA SU DOTACION MAXIMA
+D.F.L. Núm. 11.- Santiago, 17 de octubre de 2003.- Visto: Lo dispuesto en el artículo 61 de la Constitución Política de la República; en el inciso primero del artículo 3 de la ley Nº 19.414; el decreto con fuerza de ley Nº 2, de fecha 30 de septiembre de 1996 del Ministerio de Salud, que fija la Planta para el Servicio de Salud Arauco; las facultades que me confiere el artículo septuagésimo de la ley Nº 19.882 y lo solicitado por el Director del Servicio de Salud Concepción, para los funcionarios que se mencionan en los antecedentes que se acompañan, dicto el siguiente,
+Decreto con fuerza de ley:
