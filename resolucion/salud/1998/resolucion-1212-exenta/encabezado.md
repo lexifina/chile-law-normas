@@ -5,5 +5,8 @@ Considerando:
 - Que el cambio en el perfil epidemiológico en el país en los últimos veinte años ha permitido observar una tendencia creciente en la prevalencia de enfermedades crónicas no transmisibles del adulto, donde los estilos de vida relacionados con alimentación y nutrición constituyen uno de los principales factores de riesgo.
 - Que las principales enfermedades de esa clase del país asociadas a problemas de alimentación y nutrición, son las siguientes: enfermedades cardiovasculares, obesidad, cáncer, hipertensión arterial, diabetes, osteoporosis y anemia.
 - Que la nómina anterior permitió definir nutrientes y otras sustancias que se asocian como protectores o como factores de riesgo para dichas enfermedades.
+- Que determinados nutrientes y componentes de
+los alimentos contribuyen a la protección de las Nº1, A)
+condiciones de la salud del organismo.
 - Que de acuerdo a lo antes expuesto y en consenso con los grupos de expertos consultados se han definido los siguientes mensajes como directrices nutricionales para aquellos alimentos que declaren propiedades saludables y en relación a los siguientes problemas de salud, teniendo presente lo cual dicto la siguiente:
 R e s o l u c i ó n:
