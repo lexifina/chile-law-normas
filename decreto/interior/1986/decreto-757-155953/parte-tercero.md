@@ -1,0 +1,1 @@
+Artículo tercero: Para el cumplimiento de los objetivos enumerados en el artículo l°, la Comisión podrá, a través del Subsecretario del Interior, requerir los antecedentes e informaciones que estimare necesarios a los organismos o reparticiones del Estado.
