@@ -1,0 +1,1 @@
+Artículo 31: Los perros guardianes de cualquier inmueble deberán estar bajo custodia de sus dueños o encargados, incurriendo en responsabilidad quienes los mantengan sedientos, desnutridos o en estado de suciedad debido al abandono o descuido a que puedan estar sometidos.

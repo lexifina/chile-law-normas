@@ -1,0 +1,1 @@
+Artículo 32: Queda prohibido amarrar animales en árboles, postaciones, rejas, pilares o cualquier elemento ubicado en espacios públicos, que impida el normal tránsito peatonal o ponga en riesgo la seguridad de los mismos.

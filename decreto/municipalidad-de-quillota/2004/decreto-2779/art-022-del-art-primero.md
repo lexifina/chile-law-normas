@@ -1,0 +1,1 @@
+Artículo 22: Todo perro cuya peligrosidad sea razonablemente previsible, por su naturaleza y características, deberá usar un bozal que garantice la imposibilidad de agresión en su circulación por espacios públicos.

@@ -1,0 +1,1 @@
+Artículo 39: Corresponderá a inspectores municipales y/o Carabineros de Chile, la fiscalización del cumplimiento de las disposiciones de la presente ordenanza. Los inspectores municipales actuarán de oficio o ante cualquier reclamo formulado por cualquier habitante de la comuna, para cuyo efecto llevarán un libro de denuncias, las que deberán ser suscritas por el reclamante.
