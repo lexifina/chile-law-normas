@@ -1,0 +1,1 @@
+Recházase la solicitud de inscripción del Partido "Los Verdes" en el Registro de Partidos Políticos en la Región Metropolitana de Santiago, por no haberse completado el mínimo de afiliados exigidos por la ley.
