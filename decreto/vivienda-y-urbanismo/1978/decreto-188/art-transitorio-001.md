@@ -1,0 +1,2 @@
+Artículo 1º transitorio.- Sm perjuicio de lo dispuesto en el D.S. Nº 1.170, de Vivienda y Urbanismo, publicado en el Diario Oficial de 30 de Noviembre de 1977, los postulantes inscritos en el Sistema Unico de Postulaciones estatuido por el D.S. Nº 268, de Vivienda y Urbanismo, de 1975, podrán inscribirse para solicitar el subsidio a que se refiere este Reglamento, siempre que cumplan con sus disposiciones.
+Si resultaren seleccionados y una vez otorgado el certificado de subsidio, los SERVIU procederán a cancelar su inscripción de las nóminas definitivas de prelación.
