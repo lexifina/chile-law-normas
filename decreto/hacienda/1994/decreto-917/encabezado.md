@@ -1,0 +1,1 @@
+REGLAMENTA CONCESION DE CREDITOS QUE INDICA Núm. 917.- Santiago, 23 de Septiembre 1994.- Vistos: Lo dispuesto en el inciso primero del N° 1, del artículo 84, del Decreto con Fuerza de Ley de Hacienda N° 252, de 1960, y el artículo 32 N° 8, de la Constitución Política de la República de Chile, dicto el siguiente, D e c r e t o:
