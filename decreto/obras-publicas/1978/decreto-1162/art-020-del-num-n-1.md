@@ -1,0 +1,3 @@
+Art. 20.- Las Secretarías Regionales Ministeriales podrán suspender o excluir de sus Registros para futuras licitaciones a aquellos contratistas que hayan cometido, a juicio de aquéllas, faltas graves o infracciones reiteradas a lo establecido en este Reglamento.
+Los antecedentes que motivan esta suspensión o exclusión deberán ser puestos a disposición del Director General de Obras Públicas, quien podrá extender la sanción a todos los Registros Regionales de Obras Menores del país, como también al Registro de Obras Mayores, si es el caso.
+NOTA: Ver Diario Oficial Nº 30.173, del día Lunes 25 de Septiembre de 1978, páginas cuatro y cinco.
