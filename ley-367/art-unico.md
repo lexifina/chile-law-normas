@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Municipalidad de Talca un auxilio estraordinario de veintitres mil pesos, que invertirá en el mantenimiento de la policía de seguridad durante los meses de Junio, Julio i Agosto del presente año.
