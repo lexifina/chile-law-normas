@@ -1,0 +1,1 @@
+Artículo 2°.- Mientras no sean creadas las Zonas Vitícolas, los trasplantes podrán hacerse dentro de la misma provincia o a una provincia colindante de aquella en que estaba situada la viña a trasplantarse.
