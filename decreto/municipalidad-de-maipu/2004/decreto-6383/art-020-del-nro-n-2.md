@@ -1,0 +1,1 @@
+ARTÍCULO 20º.- Las normas de estacionamientos incluidas en esta Ordenanza son complementarias a las de la Ordenanza General de Urbanismo y Construcciones y a las del Plan Regulador Metropolitano de Santiago.
