@@ -10,11 +10,11 @@ CAPITULO III Del Servicio Activo
 CAPITULO IV De las exclusiones
 TITULO QUINTO De la Reserva
 CAPITULO I Deberes y derechos de los reservistas
-CAPITULO II Del llamado al servicio activo del personal de la Reserva
+CAPITULO II Del llamado al servicio activo del personal de la Reserva.
 CAPITULO III Ascensos en la reserva
 TITULO SEXTO De la movilización del potencial humano
 TITULO SEPTIMO De la penalidad y procedimiento judicial
 CAPITULO I De la responsabilidad penal
 CAPITULO II Del procedimiento
-TITULO OCTAVO Del impuesto de reclutamiento
+TITULO OCTAVO De los derechos de reclutamiento
 Artículos transitorios (Arts. 1 - 3)
