@@ -1,1 +1,0 @@
-Artículo 2°.- El límite que establece el inciso primero del artículo 5° será, transitoriamente, de ciento cincuenta mil durante el plazo de dos años. El Ministerio del Trabajo y Previsión Social, mediante resolución fundada, podrá prorrogar este plazo.

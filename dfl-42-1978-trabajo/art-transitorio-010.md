@@ -1,1 +1,0 @@
-Artículo 10°.- No obstante lo dispuesto en el número 9 del artículo 40°, se mantendrán en vigor los regímenes indemnizatorios en él señalados, contenidos en convenios o actas de avenimiento vigentes, pero sólo respecto de los trabajadores en actividad a la fecha de publicación de este Estatuto.
