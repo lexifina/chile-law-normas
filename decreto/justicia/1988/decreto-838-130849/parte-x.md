@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo Social Sewell" con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 23 de diciembre de 1986, 06 de octubre de 1987 y 14 de junio de 1988, otorgadas ante el Notario Público de Rancagua, don Ricardo Valderrama Lathrop.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del DL No. 349 de 1974, y sus modificaciones.
