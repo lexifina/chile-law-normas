@@ -1,0 +1,1 @@
+Por resolución Nº 1.016, de esta Subsecretaría, autorízase a PESQUERA YELCHO S.A., para continuar desarrollando actividades pesqueras extrativas autorizadas a Pesquera Yelcho S.A, con naves Jin Yang Nº 1 y Gualas, en virtud de lo dispuesto en escritura pública de división de sociedad.
