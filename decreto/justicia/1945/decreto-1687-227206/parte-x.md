@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Sociedad de Deportes Villa Italia", con domicilio en Valparaíso, y
+2.o Apruébanse los estatutos por los cuales ha de regirse dicha corporación, en los términos de que da testimonio la escritura pública adjunta, otorgada ante notario público de Valparaíso don Jorge Alemparte, con fecha 15 de Noviembre de 1944, con declaración de que queda prohibido dentro del recinto social el expendio de bebidas alcohólicas y la práctica de juegos de azar.
