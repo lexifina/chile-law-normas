@@ -1,0 +1,3 @@
+1.- Apruébese la Ordenanza de Participación Ciudadana de la Municipalidad de Mejillones contenida en el anexo de esta Ordenanza Alcaldicia.
+2.- Entiéndase parte íntegra de la presente Ordenanza el anexo señalado en el punto anterior y que contiene en su totalidad la Ordenanza de Participación Ciudadana aprobada por el Honorable Concejo Municipal.
+3.- Notifíquese a las diversas organizaciones comunitarias de la comuna por intermedio de la Dirección de Desarrollo Comunitario; comuníquese a través de medios locales; dispóngase de un ejemplar oficial en Secretaría Municipal para quien lo solicite.
