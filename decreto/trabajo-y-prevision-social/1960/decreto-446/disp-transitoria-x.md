@@ -1,0 +1,2 @@
+Artículo transitorio.- Las ternas para la designación de los Consejeros representantes de los empleados, a que se refiere el artículo 2.o transitorio del decreto con fuerza de ley N.o 90, deberán ser presentadas al Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión, a más tardar, el 25 de Mayo en curso.
+Si estas ternas no fueren presentadas oportunamente, o no se presentare terna alguna, se procederá con arreglo a lo que dispone el artículo 6.o de este Reglamento.
