@@ -1,0 +1,1 @@
+Artículo 5°: Las medidas de seguridad que se adopten por las entidades obligadas, tendrán por finalidad colaborar con la actividad policial en la prevención de delitos y en la protección de la seguridad de las personas, especialmente de su personal, sus usuarios y clientes.
