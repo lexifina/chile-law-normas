@@ -1,0 +1,3 @@
+AUTORIZA A LA EMPRESA DE LOS FERROCARRILES DEL ESTADO PARA PROCEDER AL LEVANTE DE LAS VIAS FERREAS QUE INDICA SITUADAS EN LA PRIMERA REGION
+Núm. 124.- Santiago, 06 de Septiembre de 1985.- Vistos: Estos antecedentes, lo informado por la Empresa de los Ferrocarriles del Estado por Oficio FCN. DL. N° 354 de fecha 22 de agosto de 1985; el DFL. 831/2446, de 1942, del ex Ministerio de Fomento; lo prescrito por la Ley General de Ferrocarriles; el artículo 151 de la Ley N° 16.840 y, teniendo presente, las facultades que me confiere el artículo 32, N° 8, de la Constitución Política de la República de Chile,
+Decreto:
