@@ -1,0 +1,3 @@
+Devolucion de un convento a la Recoleccion de predicadores
+Hoi ha decretado esta Junta lo que sigue: - El Gobernador Intendente de Santiago dispondrá que a la mayor brevedad sea devuelto a los religiosos de la Recoleccion de Predicadores el Convento sito en la Chimba que en principios del año 1812 tomaron los jefes Militares para cuartel de Artillería. Lo copiamos a V. S. en contestacion, i para que así se practique. Dios guarde a V. S. muchos años. Talca i Febrero 20 de 1814.- Agustin de Eyzaguirre. - José Miguel Infante. - José Ignacio Cienfuegos.
+El Gobierno tiene singular complacencia al comunicar a V. P. que con esta fecha ha proveido el siguiente decreto:
