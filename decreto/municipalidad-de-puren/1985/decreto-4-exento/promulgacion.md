@@ -1,0 +1,2 @@
+Infórmese al Sr. Intendente de la IX Región.-
+Anótese, publíquese las modificaciones en extracto en el Diario Oficial de la República, transcríbase un ejemplar en texto completo, refundido y modificado a todos los Departamentos Municipales exhíbase un ejemplar en texto completo, refundido y modificado durante 30 días hábiles en el hall del Edificio Consistorial.- Gustavo Kausel Kroll, Alcalde de la Comuna.- Ida G. Fuentes Valenzuela, Secretaría Municipal.
