@@ -1,0 +1,2 @@
+Artículo único: Las Salas de Procedimientos y los Pabellones de Cirugía Menor que se encuentren legalmente funcionando a la fecha de entrada en vigencia del presente Reglamento, no requerirán de una nueva autorización.
+No obstante, los que en la actualidad no cumplan con todas las condiciones que se establecen, deberán satisfacer esas exigencias dentro del plazo de 180 días contados desde la fecha de publicación del presente reglamento.
