@@ -1,0 +1,1 @@
+Artículo tercero: Una copia íntegra y autorizada de la resolución Nº 1.160, de 31 de marzo de 1998, del Consejo de Seguridad de la Organizacion de las Naciones Unidas, se publicará en el Diario Oficial de la República de Chile.
