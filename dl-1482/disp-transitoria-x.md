@@ -1,0 +1,2 @@
+Artículo transitorio.- Exímese de las limitaciones impuestas en el inciso primero de la letra b) del artículo 44º del D.F.L. Nº 251, de 1960, la venta y cualquiera otra forma de disposición de los minerales de anhídridos fosfóricos y fertilizantes en general, que se hubieren importado o que se encuentren con Registro de Importación aprobado antes del 30 de Septiembre de 1975.
+Las mercaderías a que se refiere el presente artículo gozarán en todo caso de las franquicias a que tenían derecho a la fecha de aprobación del registro respectivo.
