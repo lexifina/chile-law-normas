@@ -1,0 +1,2 @@
+DECLARA FERIA INTERNACIONAL LA "II FERIA INTERNACIONAL DE LA MODA, INTERMODA-CHILE '95" Núm. 94 exento.- Santiago, 12 de Junio de 1995.- Visto: la solicitud de la sociedad Cheffco S.A., de fecha 2 de Junio de 1995, y sus antecedentes, y Teniendo presente: lo dispuesto en el Decreto de Hacienda N° 159, de 1979, en el Decreto de Interior N° 654, de 1994 y en la Resolución N° 55, de 1992, de la Contraloría General de la República,
+Decreto:
