@@ -1,0 +1,1 @@
+Modifícase el decreto No. 4, de 1983, del Ministerio de Agricultura, en el sentido de que, en caso de ausencia o impedimento transitorio del Fiscal Abogado del Servicio Agrícola y Ganadero, será subrogado por el abogado de más alto grado de la Fiscalía de dicha institución.
