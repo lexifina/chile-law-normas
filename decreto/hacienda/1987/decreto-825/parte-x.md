@@ -1,0 +1,1 @@
+Establécese por el plazo de un año, desde la publicación del presente decreto, una sobretasa arancelaria de 8% sobre el valor aduanero en la importación de las mercaderías que se clasifica en los ítem arancelarios 40.11.01.01 al 40.11.01.11 y a la subposición arancelaria 40.11.02.00.
