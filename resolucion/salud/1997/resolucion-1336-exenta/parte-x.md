@@ -1,44 +1,13 @@
 Apruébase el siguiente Arancel de Prestaciones de Salud Ambiental para su aplicación por los Servicios de Salud:
 ARANCEL DE PRESTACIONES DE SALUD AMBIENTAL
 I.- Normas Generales:
-a) En el caso de prestaciones que se otorguen fuera de la
-jornada ordinaria de trabajo, por causas no imputables al
-Servicio de Salud, el valor de la prestación u hora de
-trabajo en su caso según arancel se recargará en un 50%. La
-fracción de hora, cuando corresponda, se cobrará por hora
-completa cuando exceda de 30 minutos.
-b) Respecto de las prestaciones que requieran para su
-ejecución de apoyo de análisis de laboratorio, éstos se
-cobrarán aparte del valor de la prestación de acuerdo a su
-correspondiente arancel.
-c) El pago del correspondiente arancel deberá efectuarse por
-el interesado al momento de solicitar la prestación; en el
-caso que ésta deba cumplirse fuera de la jornada ordinaria
-de trabajo, deberá pagarse contra presentación de la
-respectiva liquidación.
-d) Toda prestación que no figure en el presente arancel será
-cobrada por los Servicios de Salud asimilándola a aquellas
-que se le asemejen en cuanto a recursos empleados y en el
-rubro que corresponda. En todo caso sólo podrán cobrarse
-aquellas prestaciones que tengan el debido respaldo legal o
-reglamentario sanitario.
-e) Los Directores de Servicios de Salud y el del Ambiente de
-la Región Metropolitana, en casos excepcionales, y por
-resolución fundada podrán rebajar los aranceles o eximir de
-su pago a determinadas personas naturales o jurídicas que
-ejecuten actividades de asistencia social, docencia o
-investigación científica.
-f) El presente arancel se reajustará anualmente y en forma
-automática, a contar del 10 de enero de cada año, conforme
-a la variación que haya experimentado el Indice de Precios
-al Consumidor, determinado por el Instituto Nacional de
-Estadísticas o por el organismo que lo reemplace, entre los
-meses de enero y diciembre de cada año.
-g) Cuando un establecimiento deba ser objeto de más de una
-autorización sanitaria procederá al cobro de un arancel
-único, correspondiente a la prestación que tenga asignado
-el mayor valor más el 50% de los aranceles de las otras
-autorizaciones.
+a) En el caso de prestaciones que se otorguen fuera de la jornada ordinaria de trabajo, por causas no imputables al Servicio de Salud, el valor de la prestación u hora de trabajo en su caso según arancel se recargará en un 50%. La fracción de hora, cuando corresponda, se cobrará por hora completa cuando exceda de 30 minutos. Tratándose de Inspección de Mataderos, el valor de estas prestaciones deberá calcularse en base a la opción -mensual, diaria o parcial- que haya escogido el propietario del matadero o su representante legal.
+b) Respecto de las prestaciones que requieran para su ejecución de apoyo de análisis de laboratorio, éstos se cobrarán aparte del valor de la prestación de acuerdo a su correspondiente arancel.
+c) El pago del correspondiente arancel deberá efectuarse por el interesado al momento de solicitar la prestación; en el caso que ésta deba cumplirse fuera de la jornada ordinaria de trabajo, deberá pagarse contra presentación de la respectiva liquidación.
+d) Toda prestación que no figure en el presente arancel será cobrada por los Servicios de Salud asimilándola a aquellas que se le asemejen en cuanto a recursos empleados y en el rubro que corresponda. En todo caso sólo podrán cobrarse aquellas prestaciones que tengan el debido respaldo legal o reglamentario sanitario.
+e) Los Directores de Servicios de Salud y el del Ambiente de la Región Metropolitana, en casos excepcionales, y por resolución fundada podrán rebajar los aranceles o eximir de su pago a determinadas personas naturales o jurídicas que ejecuten actividades de asistencia social, docencia o investigación científica.
+f) El presente arancel se reajustará anualmente y en forma automática, a contar del 10 de enero de cada año, conforme a la variación que haya experimentado el Indice de Precios al Consumidor, determinado por el Instituto Nacional de Estadísticas o por el organismo que lo reemplace, entre los meses de enero y diciembre de cada año.
+g) Cuando un establecimiento deba ser objeto de más de una autorización sanitaria procederá al cobro de un arancel único, correspondiente a la prestación que tenga asignado el mayor valor más el 50% de los aranceles de las otras autorizaciones.
 II.- Arancel de Prestaciones
 1.- APROBACION DE PROYECTOS Y AUTORIZACIONES Valor en
 Pesos
@@ -157,9 +126,7 @@ SALAS DE BAILE, DISCOTEQUES, CABARETS,
 PIANO-BAR, ETC.) 26,000
 1.4 CONTROL DE ALIMENTOS
 1.4.1 AUTORIZACION DE INSTALACION, FUNCIONAMIENTO,
-AMPLIACION O MODIFICACION DE LOCALES DESTINADOS
-A PRODUCCION, ELABORACION, ENVASE,
-ALMACENAMIENTO, DISTRIBUCION Y VENTA DE ALIMENTOS
+AMPLIACION O MODIFICACION DE LOCALES DESTINADOS A PRODUCCION, ELABORACION, ENVASE, ALMACENAMIENTO, DISTRIBUCION Y VENTA DE ALIMENTOS
 EL ARANCEL A COBRAR SERA EL VALOR BASE INDICADO
 PARA CADA ESTABLECIMIENTO MAS EL 0,5% DEL CAPITAL
 INICIAL DECLARADO ANTE EL SERVICIO DE SALUD
@@ -193,7 +160,8 @@ CARNE Y VEGETALES Y SUS SUBPRODUCTOS
 . FABRICAS DE PLATOS PREPARADOS
 . VIVEROS DE MARISCOS
 . ESTABLECIMIENTOS DESTINADOS A LA CRIANZA,
-CULTIVO, ENGORDA, PURIFICACION DE MARISCOS, PISCICULTURA
+CULTIVO, ENGORDA, PURIFICACION DE MARISCOS,
+PISCICULTURA
 1.4.1.2. ESTABLECIMIENTOS 28,890
 . FABRICAS O ELABORADORAS, PLANTAS
 EMBOTELLADORAS DE BEBIDAS ANALCOHOLICAS,
@@ -280,8 +248,16 @@ PROCEDENTES DE REZAGOS DE ADUANAS, DE LAS
 EMPRESAS DE TRANSPORTE O DE SALVATAJE
 DE INCENDIOS, CATASTROFES Y DESASTRES
 HASTA 2 TONELADAS 39,696
-POR CADA TONELADA O FRACCION SOBRE 2 TONELADAS 3,054
-CON UN MAXIMO DE 122,141
+POR CADA TONELADA O FRACCION SOBRE 2 3,054
+TONELADAS CON UN MAXIMO DE 122,141
+1.4.6. AUTORIZACIÓN DE VEHÍCULOS DE
+TRANSPORTE DE ALIMENTOS PERECIBLES CON
+CARROCERÍA CERRADA Y ADECUADO SISTEMA
+DE REFRIGERACIÓN.
+VEHÍCULOS SIN ACOPLADO
+(CAMIONETAS, CAMIONES
+INDEPENDIENTE DE LA TARA) 18.414
+POR CADA ACOPLADO 6.000
 1.5 SUSTANCIAS QUIMICAS Y RADIACTIVAS
 1.5.1 AUTORIZACION PARA INSTALACIONES RADIACTIVAS
 1.5.1.1 AUTORIZACION DE OPERACION DE INSTALACIONES
@@ -402,29 +378,37 @@ INTERNACIONES ENTRE 501 KG. Y 1000 KG. 16,537
 INTERNACIONES ENTRE 1001 KG. Y 2000 KG. 20,073
 POR CADA 2 TONELADAS ADICIONALES 1,730
 CON UN MAXIMO DE 103,807
-4.- INSPECCIONES DE CARNES EN MATADEROS Y RESES
-LOS PROPIETARIOS O REPRESENTANTES LEGALES DE LOS MATADEROS DEL PAIS PODRAN OPTAR PARA EL SERVICIO DE INSPECCION MEDICO VETERINARIA DE LOS ANIMALES QUE SE BENEFICIAN EN ELLOS Y DE LAS CARNES, POR ALGUNA DE LAS TARIFAS QUE A
-CONTINUACION SE INDICAN CON UN MINIMO DE: 23,036
-4.1 ARANCEL POR CADA ANIMAL INSPECCIONADO:
-. POR CADA ANIMAL BOVINO, EQUINO O AUQUENIDO,
-SE APLICARA UNA TARIFA DE 1,085
-. POR CADA ANIMAL PORCINO SE APLICARA UNA
-TARIFA DE 814
-. POR CADA ANIMAL OVINO, CAPRINO Y OTRAS
-ESPECIES CORRESPONDIENTES AL GANADO MENOR
-SE APLICARA UNA TARIFA DE 137
-4.2 ARANCEL POR CADA PROFESIONAL MEDICO VETERINARIO
-. ARANCEL MENSUAL POR CADA PROFESIONAL
-MEDICO-VETERINARIO EN JORNADA DIURNA NORMAL
-DE 8 HORAS DE TRABAJO EN EL MATADERO, SE
-APLICARA UNA TARIFA DE 474,266
-. ARANCEL DIARIO POR CADA PROFESIONAL
-MEDICO-VETERINARIO EN JORNADA DIURNA,
-NORMAL DE 8 HORAS O FRACCION DE TRABAJO
-EN EL MATADERO, SE APLICARA UNA TARIFA DE 23,036
-. ARANCEL MENSUAL CON 4 HORAS DE TRABAJO
-DIURNO EN MATADEROS POR PROFESIONALES
-MEDICOS VETERINARIOS 231,440
+4.- INSPECCIÓN DE MATADEROS
+LOS PROPIETARIOS O REPRESENTANTES LEGALES DE
+MATADEROS DEL PAÍS PODRÁN OPTAR PARA EL SERVICIO DE INSPECCIÓN MÉDICO-VETERINARIA DE LOS ANIMALES QUE SE BENEFICIAN EN ELLOS Y DE LAS CARNES, POR ALGUNA DE LAS TARIFAS QUE A CONTINUACIÓN SE
+INDICAN CON UN MÍNIMO DE: 44.422
+4.1. ARANCEL POR CADA ANIMAL INSPECCIONADO:
+POR CADA ANIMAL BOVINO, EQUINO O AUQUÉNIDO
+SE APLICARÁ UNA TARIFA DE: 2.092
+POR CADA ANIMAL POR-
+CINO SE APLICARÁ UNA 1.569
+TARIFA DE:
+POR CADA ANIMAL OVINO O CAPRINO SE
+APLICARÁ UNA TARIFA DE: 264
+POR CADA AVE, CONEJO U OTRA ESPECIE
+DE TALLA MENOR SE APLICARÁ UNA
+TARIFA DE: 123
+4.2. ARANCEL POR CADA PROFESIONAL MÉDICO-
+VETERINARIO:
+ARANCEL MENSUAL POR CADA PROFESIONAL
+MÉDICO-VETERINARIO EN JORNADA DIURNA
+NORMAL DE 8 HORAS DE TRABAJO EN EL
+MATADERO, SE APLICARÁ UNA
+TARIFA DE : 914.546
+ARANCEL DIARIO POR CADA PROFESIONAL
+MÉDICO-VETERINARIO EN JORNADA
+DIURNA, NORMAL DE 8 HORAS O FRACCIÓN
+DE TRABAJO EN EL MATADERO, SE
+APLICARÁ UNA TARIFA DE: 44.422
+ARANCEL MENSUAL CON 4 HORAS DE
+TRABAJO DIURNO EN MATADERO POR
+PROFESIONALES MÉDICO-
+VETERINARIOS : 446.295
 5.- ANALISIS DE LABORATORIO DE ALIMENTOS
 5.1 GENERALES
 5.1.1 ANALISIS PROXIMAL (NO INCLUYE FIBRA CRUDA)
