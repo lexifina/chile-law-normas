@@ -1,0 +1,8 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE PUERTO MONTT, SECTOR PELLUCO
+Núm. 46 afecta.- Puerto Montt, 12 de agosto de 2003.- Vistos:
+a) El decreto exento Nº 2.627, de 15/04/2003, de la I. Municipalidad de Puerto Montt, por el cual se aprueba la Modificación al Plan Regulador Comunal, de esa comuna, según el Plano Código PMO-M-04-97, denominado "Modificación al Plan Regulador de Puerto Montt, Sector Pelluco", elaborado a escala 1:5.000 por el Asesor Urbanista, Secplan, de la I. Municipalidad de Puerto Montt;
+b) La Res. Ex. Nº 907, de 22/07/03, de la Seremi de Vivienda y Urbanismo de esta región, la que aprueba el Informe Técnico del 14/07/03, del jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Puerto Montt, Sector Pelluco;
+c) El oficio Nº 1.158, de 23/07/03, del Seremi de Vivienda y Urbanismo de esta región, por el que remite el Informe Técnico indicado en el Vistos b) de esta resolución;
+d) El certificado Nº 88, de 04/08/03 del Secretario Ejecutivo del CORE, que informa que en la sesión ordinaria Nº 21, del día 29/07/03, el CORE aprobó la modificación al Plan Regulador Comunal de la Comuna de Puerto Montt, sector Pelluco, y
+e) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V y U), de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por DS Nº 47 (V y U), de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional, y en la Res. Nº 520/96, de la Contraloría General de la República,
+R e s u e l v o:
