@@ -1,0 +1,8 @@
+ESTABLECE PROCEDIMIENTO PARA EL CONTROL DE PESCA DE INVESTIGACION QUE INDICA
+Núm. 1.067 exenta.- Valparaíso, 14 de agosto de 2003.- Visto: Lo dispuesto en el D.S. 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción, que fijó el texto refundido, coordinado y sistematizado de la ley Nº18.892 y sus modificaciones, Ley General de Pesca y Acuicultura; la ley Nº19.713; el D.F.L. Nº5 de 1983; el decreto exento Nº464 de 1995, del Ministerio citado; la resolución Nº144 de 2001 del Servicio Nacional de Pesca; la resolución Nº969 de 2003 y su modificación Nº1.679 de 2003, ambas de la Subsecretaría de Pesca.
+Considerando:
+Que la resolución Nº969 de 2003 y su modificación, resolución Nº1.679 de 2003, ambas de la Subsecretaría de Pesca, autorizan al Instituto de Fomento Pesquero a realizar pesca de investigación en conformidad con los términos técnicos de referencia del proyecto denominado "Estudio biológico-pesquero de Cabinza, Machuelo, Cochinilla y otras especies pelágicas pequeñas en el área de la VIII Región".
+Que tratándose de una pesca de investigación deben adoptarse las medidas necesarias para su estricto control.
+Que corresponde al Servicio Nacional de Pesca ejecutar la política pesquera nacional y fiscalizar su cumplimiento y en especial velar por la debida aplicación de las normas legales y reglamentarias sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos.
+Que corresponde al Director Nacional de Pesca dictar resoluciones para la aplicación y fiscalización de las leyes y reglamentos sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos,
+R e s u e l v o:
