@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a doña Clarisa Silva, viuda de Didier i a sus hijas, una pension de montepío de cinco mil pesos ($ 5,000) anuales, de que disfrutarán por el término de diez años, con arreglo a la lei de montepío militar.
