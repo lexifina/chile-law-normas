@@ -1,0 +1,3 @@
+Artículo primero: Apruébanse las modificaciones introducidas en los artículos 1°, 4°, 45°, 46° y 50° de los estatutos de los Centros de Madres que indica:
+-"Las Violetas" (ex - "Elvira vda. de Matte" cambió de nombre por Resolución 189 de 1974, Diario Oficial 29.042, de 1975) Unidad Vecinal a-4 (ex-a-2), Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 214 de 09.02.71, Diario Oficial 27.885, de 1971, Expediente 2670, Región Metropolitana.
+-"El Esfuerzo" Unidad Vecinal No. a-17 (ex-a 8), Comuna de Puente Alto, aprobado por Decreto Supremo de Interior 1.211, de 14 de Agosto de 1970, Diario Oficial 27.760, de 1970, Expediente 1277, Región Metropolitana.
