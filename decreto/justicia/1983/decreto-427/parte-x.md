@@ -1,0 +1,1 @@
+Apruébase el acuerdo de disolución y cancélase la personalidad jurídica de la entidad denominada "Fondo de Retiro de los Empleados y Obreros de la Empresa El Mercurio S.A.P.", concedida por decreto supremo de Justicia N" 1.252, de 14 de Septiembre de 1971, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
