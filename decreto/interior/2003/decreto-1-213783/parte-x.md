@@ -1,0 +1,5 @@
+1. Autorízase a la entidad denominada Asociación de Dializados y Transplantados, ASODI, Filial Punta Arenas, para realizar una colecta pública en todo el territorio de la Región de Magallanes y Antártica Chilena, el día martes 26 de agosto de 2003.
+2. Las utilidades, producto de esta colecta, serán destinadas para apoyar a los pacientes con insuficiencia renal crónica.
+3. Las personas que tendrán a su cargo la referida colecta son la señora Jexssica Alejandra del Carmen Mancilla Valderrama, socia de la institución, RUT Nº7.637.455-4, domiciliada en calle Croacia Nº431, de esta ciudad, y la señora María Angélica Cerda Olivares, RUT Nº7.944.010-8, domiciliada en calle Bories Nº431, de esta ciudad.
+4. La referida Asociación deberá remitir a esta Intendencia Regional, dentro del plazo de sesenta días contados desde la fecha de realización de la colecta, un informe detallado y documentado de los ingresos obtenidos y de su inversión.
+5. La autorización que se concede mediante el presente decreto, obliga a ASODI a cumplir con las disposiciones que establece el decreto Nº955, de 03.06.74.
