@@ -1,0 +1,1 @@
+Prorróguese por el año 1989 la vigencia de la Ordenanza Local sobre Derechos Municipales, aprobado por Decreto Exento Municipal Nº 5 de 1986 y modificada por Decreto Exento Municipal Nº 6 de 1988, publicado en el Diario Oficial Nº 32.972 de fecha 18 de Enero de 1988.
