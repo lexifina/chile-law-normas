@@ -1,0 +1,1 @@
+Art. 12. Cualquier carnicero que faltare lo prevenido en los artículos anteriores incurrirá en la pena de veinticinco pesos aplicados al Hospicio, que entregará en el acto, y en caso de no, se le destinara a un mes de presidio.
