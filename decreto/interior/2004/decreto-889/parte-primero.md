@@ -1,0 +1,3 @@
+Artículo primero: Modifícase el Artículo Séptimo del decreto supremo Nº 1.040 citado en el sentido de ampliar por tres meses más el plazo del que dispondrá la Comisión Nacional sobre Prisión Política y Tortura para desarrollar su cometido.
+Del mismo modo, reemplázase el inciso tercero del Artículo Séptimo del decreto supremo Nº 1.040 indicado por el siguiente texto:
+"La Comisión quedará automáticamente disuelta una vez finalizadas las actividades administrativas necesarias para dar cumplimiento a su cometido y poner a resguardo los archivos e información que hubiera recabado en el ejercicio de sus funciones".
