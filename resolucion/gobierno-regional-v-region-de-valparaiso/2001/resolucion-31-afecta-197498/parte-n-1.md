@@ -1,0 +1,1 @@
+1º Téngase por aprobada Actualización del Plan Regulador Comunal de Juan Fernández, aprobado por decreto supremo Nº 172 Minvu, de fecha 10 de octubre de 1983, publicado en el Diario Oficial el 14 de noviembre de 1983.

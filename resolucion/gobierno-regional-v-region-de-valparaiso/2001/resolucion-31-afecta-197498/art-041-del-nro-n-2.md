@@ -1,0 +1,1 @@
+Artículo 41º. Las edificaciones que contando con su respectivo permiso de construcción, otorgado con anterioridad a la promulgación de la presente ordenanza en el Diario Oficial, conservarán su destino hasta su demolición, tal como se encuentran construidas no pudiendo ampliarse ni alterarse, salvo efectuar obras de mantención.
