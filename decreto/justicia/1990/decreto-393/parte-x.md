@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Asociación Nacional de Magistrados de Menores de Chile" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago y personalidad jurídica concedida por Decreto Supremo No.
+1.450 de fecha 18 de octubre de 1979, en los términos de que da testimonio la escritura pública de fecha 22 de agosto de 1989, otorgada ante el Notario Público de Santiago, don Kamel Saquel Zaror.
