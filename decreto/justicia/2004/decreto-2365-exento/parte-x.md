@@ -1,0 +1,17 @@
+1º Determínanse los siguientes centros y establecimientos para la atención de menores de edad de la Cuarta Región:
+a) Centros de Tránsito y Distribución (CTD)
+1. Oferta Ambulatoria
+- "CTD CEDOF - La Serena", dependiente de la Corporación Gabriela Mistral, ubicado en Matta Nº 309, piso 2º, Oficina D, comuna de La Serena, para niños, niñas y adolescentes, desde 0 y hasta menores de 18 años de edad, que se encuentren en situación de vulneración de derechos o de infracción a la ley penal.
+- "CTD CEDOF - Vicuña", dependiente de la Corporación Gabriela Mistral, ubicado en Los Carrera s/n, comuna de Vicuña, para niños, niñas y adolescentes, desde 0 y hasta menores de 18 años de edad, que se encuentren en situación de vulneración de derechos o de infracción a la ley penal.
+- "CTD Galileo Ovalle", dependiente de la O.N.G. Galileo, ubicado en Victoria Nº 781, Población Fray Jorge, comuna de Ovalle, para niños, niñas y adolescentes, desde 0 y hasta menores de 18 años de edad, que se encuentren en situación de vulneración de derechos o de infracción a la ley penal.
+2. Oferta Ambulatoria y Residencial
+- "CTD Coquimbo", dependiente de la Corporación Gabriela Mistral, ubicado en calle Guacolda s/n Sector La Pampilla, comuna de Coquimbo, para la atención ambulatoria de niños, niñas y adolescentes, desde 0 y hasta menores de 18 años de edad, que se encuentren en situación de vulneración de derechos o de infracción a la ley penal. Además, brinda atención residencial para el diagnóstico de niños, niñas y adolescentes, desde 6 años y hasta menores de 18 años, que se encuentran en situación de vulneración de derechos.
+3. Oferta Residencial
+- "CTD para Lactantes Santa María de la Infancia", dependiente de la Congregación Hermanas Misioneras de Jesús, ubicado en Parcela Vega Sur Nº 53, Sector Cuatro Esquinas, comuna de La Serena, para niños y niñas, desde 0 y hasta menores de 3 años de edad, derivados por los tribunales competentes, que se encuentren en situación de vulneración de derechos y con necesidad de diagnóstico, asistencia y protección.
+- "Talay", dependiente del Servicio Nacional de Menores, ubicado en Eduardo Sepúlveda Whittle Nº 4498, comuna de La Serena, para adolescentes de sexo masculino desde 14 y hasta menores de 16 años de edad, derivados por los tribunales competentes, inculpados de haber participado en hechos constitutivos de crimen o simple delito y para los efectos de lo dispuesto en el inciso 4º del artículo 16 bis de la ley 16.618.
+b) Centros de Observación y Diagnóstico (COD)
+- "Talay", dependiente del Servicio Nacional de Menores, ubicado en Eduardo Sepúlveda Whittle Nº 4498, comuna de La Serena, para adolescentes de sexo masculino desde 16 y hasta menores de 18 años de edad, inculpados de haber participado en hechos constitutivos de crimen o simple delito, mientras se resuelve acerca de su discernimiento. Este centro también podrá realizar dichos diagnósticos en forma ambulatoria.
+c) Establecimientos en que podrán ser internados los menores de edad que pudieren ser sometidos a examen de discernimiento, por no existir Centros de Observación y Diagnóstico en el lugar
+- Centro de Cumplimiento Penitenciario, dependiente de Gendarmería de Chile, ubicado en calle Anfión Muñoz Nº 751, comuna de La Serena, para adolescentes de sexo femenino.
+- Centro de Detención Preventiva, dependiente de Gendarmería de Chile, ubicado en calle Independencia Nº 135, comuna de Illapel, para adolescentes de sexo femenino.
+2º Derógase el decreto supremo del Ministerio de Justicia Nº 362, de 17 de junio de 2002.
