@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Las disposiciones del artículo 24 de la lei de 22 de Diciembre de 1881 se hacen estensivas a los individuos de tropa o a sus familias i a las familias de los oficiales que por cualquier título deban recibir gratificaciones o pensiones militares del Estado.
