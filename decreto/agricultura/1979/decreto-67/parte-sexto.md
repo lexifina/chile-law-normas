@@ -1,0 +1,1 @@
+Sexto: El incumplimiento de las condiciones estipuladas en la autorización referida en el artículo 3° del presente decreto, hará aplicable al infractor las sanciones señaladas en el artículo quinto precedente; sin perjuicio de la facultad de la autoridad respectiva para dejar de inmediato sin efecto la autorización correspondiente.

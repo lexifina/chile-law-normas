@@ -1,0 +1,1 @@
+Quinto: Las infracciones a las normas de este decreto serán sancionadas por el Servicio Agrícola y Ganadero en conformidad a las disposiciones contenidas en el párrafo II, capitulo IX, Título XI de la ley número 16.640.
