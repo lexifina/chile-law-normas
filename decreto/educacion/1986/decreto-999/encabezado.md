@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL DE ARTE AÑO 1986 EN LA MENCION MUSICA, A DON FEDERICO HEINLEIN FUNCKE
+Núm. 999.- Santiago, 1 de Septiembre de 1986.- Visto: Lo dispuesto en la letra c) del artículo 8° y el artículo 11° ambos del Decreto Ley N° 681, de 1974 y el Decreto Ley N° 2.396, de 1978, la Ley N° 18.473, de 1985, el Decreto Supremo N° 3.160, de 1979 del Ministerio de Educación Pública; las Resoluciones N° 600, de 1977 y 1.050, de 1980, ambas de la Contraloría General de la República; el acuerdo de la Sesión del 25 de agosto de 1986, del Jurado para otorgar el Premio Nacional de Arte 1986 en la mención Música y los artículos N° 32, 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
