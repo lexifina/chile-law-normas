@@ -1,0 +1,1 @@
+Acéptase, a contar del 1º de julio de 1999, la renuncia voluntaria presentada por don Jorge Precht Pizarro, R.U.T. Nº 4.437.912-0, a su cargo de Secretario Regional Ministerial de Hacienda, grado 4º de la Escala Unica de Sueldos, destinado en la V Región de Valparaíso.
