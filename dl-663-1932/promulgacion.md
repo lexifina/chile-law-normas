@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese, publíquese e insértese en el Boletín de Leyes y Decretos del Gobierno.- BARTOLOME BLANCHE E.- Ernesto Barros J.- Juan A. Ríos M.- Luis Barriga E.- F. Mardones.- Luis D. Cruz Ocampo.- Gustavo Lira.- Arturo Riveros.- J. M. Montalva B.- L. Otero M.- V. Morales.- Fidel Estay C.
