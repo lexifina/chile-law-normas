@@ -1,0 +1,3 @@
+APRUEBA SECCIONAL CORRESPONDIENTE AL PLANO No. 104
+Núm. 27.- Santiago, 13 de enero de 1987.
+Decreto:
