@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyese en el N° 1 del artículo 141° del decreto con fuerza de ley N° 2, de Interior, de 1968, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto supremo N° 12, de 1977, de la Subsecretaría de Carabineros del Ministerio de Defensa Nacional, la expresión "cinco" por "seis".
