@@ -1,0 +1,2 @@
+Artículo 2 El área de aplicación del presente Plan Regulador Comunal de Futrono, localidad de Futrono, corresponde al área urbana, entendiendo por ella la definida por la línea poligonal cerrada constituida por los puntos 1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16 y 1 que constituye el límite urbano de Futrono.
+La descripción de los puntos y tramos del límite urbano, se señalan en el Artículo 6 de la presente Ordenanza Local.
