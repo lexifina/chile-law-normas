@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el Protocolo Financiero de Donación suscrito entre los Gobiernos de las Repúblicas de Chile y Francia el 10 de Octubre de 1990, para financiar un estudio técnico sobre la renovación de la red ferroviaria de Chile.
