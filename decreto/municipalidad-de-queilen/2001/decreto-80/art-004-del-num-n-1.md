@@ -1,0 +1,2 @@
+Artículo 4º: No se otorgará patente de alcoholes para el funcionamiento de cantinas, bares, tabernas y cabarets, en los locales que se ubiquen a menos de cien metros de Establecimientos Educacionales, o de los señalados en los artículos 142º, 152º y 153º de la ley Nº 17.105.
+Conforme a lo estipulado en el Art. Nº 153 de la ley Nº 17.105, la distancia referida en el inciso anterior será medida entre los extremos exteriores más cercanos a los respectivos Establecimientos, tomando la línea recta más corta, ya sea por las aceras, calles y/o espacios de uso público.

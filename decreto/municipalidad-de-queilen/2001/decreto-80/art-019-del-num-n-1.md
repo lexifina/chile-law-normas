@@ -1,0 +1,2 @@
+Artículo 19º: Las infracciones al horario de funcionamiento de los establecimientos con expendio de bebidas alcohólicas, serán denunciadas al Juzgado de Policía Local y sancionadas con multas que fluctuarán entre 3 (tres) y 4 (cuatro) Unidades Tributarias Mensuales (U.T.M.), cuando se trate de la primera infracción.
+La reiteración de una infracción en un año calendario, será sancionada, además con la clausura por hasta 30 (treinta) días del local afectado.

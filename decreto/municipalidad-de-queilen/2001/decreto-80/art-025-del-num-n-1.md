@@ -1,0 +1,1 @@
+Artículo 25º: Tendrán presente este decreto alcaldicio la Dirección de Administración y Finanzas, la Dirección de Obras Municipales, la Secretaría Municipal, el Departamento de Rentas y Patentes y el Juzgado de Policía Local.
