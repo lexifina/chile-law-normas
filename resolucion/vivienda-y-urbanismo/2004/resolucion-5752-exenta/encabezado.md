@@ -1,0 +1,4 @@
+LLAMA A POSTULACION NACIONAL EXTRAORDINARIA 2005 DEL SISTEMA DE SUBSIDIO HABITACIONAL, EN SU CLASE REGULADA POR EL TITULO I, SUBSIDIO GENERAL, EN LA ALTERNATIVA DE POSTULACION COLECTIVA CON PROYECTOS; FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN DICHO LLAMADO Y SU FORMA DE DISTRIBUCION
+Santiago, 28 de diciembre de 2004.- Hoy se resolvió lo que sigue:
+Núm. 5.752 exenta.- Visto: El D.S. Nº40 (V. y U.), de 2004, que regula el Sistema Subsidio Habitacional; la resolución exenta Nº5.481, de este Ministerio, de fecha 14 de diciembre de 2004, dicto la siguiente,
+Resolución:
