@@ -1,0 +1,1 @@
+Autorízase a los servicios rurales de transporte público de pasajeros, efectuados con buses, para transportar entre las ciudades de Los Angeles y Chillán, y viceversa, hasta un máximo de diez (10) pasajeros de pie.
