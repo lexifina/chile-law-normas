@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- Alfonso Márquez de la Plata Yrarrázaval, Ministro del Trabajo y Previsión Social.- Hernán Büchi Buc, Ministro de Hacienda.
+Lo que transcribo a U.- para su conocimiento.- Saluda a U.- María Teresa Infante Barros, Subsecretario de Previsión Social.
