@@ -1,0 +1,4 @@
+CERTIFICADO
+Certifico: Que por Resolución Exenta Nº 040 de 31 de enero de 1997, se aprobó reforma de estatutos de la sociedad anónima "Interamericana Rentas Seguros de Vida S.A.", acordada en junta extraordinaria de accionistas de 18 de noviembre de 1996, cuya acta consta de la escritura pública de 26 de noviembre de 1996, otorgada ante el Notario de Santiago don Alvaro Bianchi Rosas.
+La reforma consiste en aumentar el capital de $12.986.972.727.- dividido en 9.851 acciones sin valor nominal, íntegramente suscrito y pagado en $10.614.989.184.- dividido en 8.057 acciones sin valor nominal, a $19.500.330.925.- dividido en 14.500 acciones sin valor nominal dentro del plazo de 3 años contado desde el 18 de noviembre de 1996. Capital pagado ha quedado en $10.638.424.205.- dividido en 8.057 acciones sin valor nominal.
+Santiago, 31 de enero de 1997.- Rodrigo O. Costa Aranda, Secretario General.
