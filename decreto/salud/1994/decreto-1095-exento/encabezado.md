@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 302, DE 1980, QUE DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE
+Núm. 1.095 exento.- Santiago, 20 de Abril de 1994.- Visto: lo solicitado por el Instituto Nacional de Normalización por oficio N° 10.592-400, de 4 de Marzo de 1994; lo informado por memorándum N° 4B/369, de 24 de Marzo de 1994, del Departamento de Programas sobre el Ambiente de este Ministerio y teniendo presente lo dispuesto en el decreto ley N° 2.763, de 1979, las facultades que me confieren los artículos 24 y 32 N° 8 de la Constitución Política del Estado y las facultades delegadas por el N° 10 del artículo 1° del Decreto N° 1.407, de 1991 del Ministerio del Interior,
+Decreto:
