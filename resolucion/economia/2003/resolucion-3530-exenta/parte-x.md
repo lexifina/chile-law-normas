@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.530, de 30 de diciembre de 2003, de esta Subsecretaría, autorízase a CORPESCA S.A. para ampliar actividades pesqueras de transformación, en orden a incorporar a la planta ubicada en Granaderos 85, Mejillones, II Región, en las líneas de elaboración Harina y Aceite el recurso hidrobiológico individualizado en la resolución extractada.
