@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Cultural Orquesta Sinfónica Amigos del Arte de Temuco'', con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de septiembre de 1998 y 23 de junio de 1999, otorgadas en la Notaría Pública de Temuco de don Carlos Ramdohr Janssen.
