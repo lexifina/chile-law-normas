@@ -1,1 +1,1 @@
-Artículo 9°- Todas las funciones portuarias a que se refiere el artículo 5° permanente de esta ley, que al 6 de Abril de 1960 hubieren estado a cargo de otros servicios, corresponderán a la Empresa Portuaria de Chile, con arreglo a las prescripciones de la presente ley.
+Artículo 9°.- Todas las funciones portuarias a que se refiere el artículo 5° permanente de esta ley, que al 6 de Abril de 1960 hubieren estado a cargo de otros servicios, corresponderán a la Empresa Portuaria de Chile, con arreglo a las prescripciones de la presente ley.
