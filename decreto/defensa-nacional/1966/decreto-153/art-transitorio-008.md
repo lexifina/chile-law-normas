@@ -1,0 +1,1 @@
+Artículo 8° Los pañoleros y timoneles actuales seguirán con la matrícula que poseen hasta su extinción, pero, podrán cambiar de plaza; los primeros a mecánicos-motoristas y los segundos a marineros previo el examen de rigor al que corresponda.
