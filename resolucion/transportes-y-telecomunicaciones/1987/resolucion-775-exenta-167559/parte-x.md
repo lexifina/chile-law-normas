@@ -1,0 +1,1 @@
+Por resolución exenta No. 775, de 25 de Agosto de 1987, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la VII Región, se autoriza a Sergio Patricio Rivera Salazar para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
