@@ -8,7 +8,7 @@ CAPITULO VI Carga y descarga.
 CAPITULO VII Conducción de animales
 CAPITULO VIII Tripulación de guardia y seguridad. En los buques, pontones o chatas.
 CAPITULO IX Amarras
-CAPITULO X Certificado sobre carga caída al mar u otros accidentes.
+CAPITULO X Accidentes en los puertos o en las nave
 CAPITULO XI Pertrechos de guerra
 CAPITULO XII Movilización de explosivos y materias inflamables
 CAPITULO XIII Construcción y reparación de naves
@@ -17,7 +17,7 @@ CAPITULO XV Entredicho y recalada forzosa
 CAPITULO XVI Conducción de enfermos de males epidémicos
 CAPITULO XVII Disparo y lanzamiento de materias explosivas
 CAPITULO XVIII Mal tiempo
-CAPITULO XIX Naufragios, varamientos y auxilios
+CAPITULO XIX SINIESTROS MARITIMOS
 CAPITULO XX Uso de banderas y silbatos
 CAPITULO XXI Lastres, piedras, basuras, etc.
 CAPITULO XXII Embarco y desembarco de navegantes
@@ -37,6 +37,13 @@ CAPITULO XXXV Playas balnearias.
 CAPITULO XXXVI Bañeros
 CAPITULO XXXVII Buzos
 CAPITULO XXXVIII Venteros y vendedores ambulantes
-CAPITULO XXXIX MULTAS
+CAPITULO XXXIX Orden y Disciplina
+I - SANCIONES A FALTAS LEVES, GRAVES Y GRAVISIMAS
+II - SANCIONES A OFICIALES, PARTICULARES O EXTRANJEROS
+III - SANCIONES IMPUESTAS POR CAPITANES DE NAVES
+IV. - MULTAS, PROCEDIMIENTO E INTEGRO
+V- RECLAMOS
+VI REHABILITACIONES
+VII - VARIOS
 CAPITULO XXXX Falta sin pena expresa y notificación de este Reglamento
-ARTÍCULO TRANSITORIO
+ARTÍCULO TRANSITORIO.- Derogado.
