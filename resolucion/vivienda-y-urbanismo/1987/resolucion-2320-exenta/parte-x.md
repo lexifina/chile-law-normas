@@ -1,0 +1,1 @@
+1°.- Compleméntase la resolución exenta No. 2.185, de este Ministerio, de 1987, en el sentido de agregar en el cuadro inserto en la letra b) del número 2° de dicha resolución, entre las expresiones "Pichidegua;" y "Quinta de Tilcoco", la siguiente expresión "Pichilemu;".
