@@ -1,0 +1,1 @@
+ARTICULO Nº 225.- Será responsabilidad de los vecinos el cuidado permanente de los árboles, arbustos y plantas de ornamentación plantados por el municipio en las veredas que correspondan al frente de sus propiedades.

@@ -1,0 +1,1 @@
+ARTICULO Nº 234.- La municipalidad podrá disponer de un Servicio de Aseo complementario del que podrán hacer uso los vecinos para el retiro de ramas, podas, pastos y malezas, comunicándose con la Dirección del Medio Ambiento o la Dirección de Obras Municipales.

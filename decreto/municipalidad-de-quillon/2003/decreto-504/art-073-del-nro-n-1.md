@@ -1,0 +1,1 @@
+ARTICULO Nº 73.- La no observancia por parte de los beneficiarios de cualquiera de las normas contenidas en esta Ordenanza, facultará al municipio para poner término al permiso concedido, procediéndose en la forma señalada en el artículo anterior.

@@ -1,0 +1,1 @@
+ARTICULO Nº 220.- Los propietarios, arrendatarios, herederos o beneficiarios de los Canales de Regadío, que crucen caminos públicos, deberán mantener en buenas condiciones de uso los puentes y/o alcantarillas, conforme a lo que establece el Código de Aguas y la Ley de Caminos.

@@ -1,0 +1,1 @@
+ARTICULO Nº 239.- Prohíbase depositar en los recipientes de basuras materiales peligrosos, sean éstos explosivos, inflamables, tóxicos, contaminados, infecciosos, corrosivos o cortantes, incurriendo en la máxima sanción a quien se sorprenda infringiendo esta disposición.

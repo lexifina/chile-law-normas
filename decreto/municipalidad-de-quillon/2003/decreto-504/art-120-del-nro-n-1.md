@@ -1,0 +1,1 @@
+ARTICULO Nº 120.- Será obligación del propietario, arrendatario o administrador u ocupante de los inmuebles desocupados, sitios eriazos, la de mantenerlos desinfectados, desratizados y debidamente cerrados, con cercos armónicos según la ubicación de éstos.

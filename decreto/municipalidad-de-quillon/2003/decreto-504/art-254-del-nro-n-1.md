@@ -1,0 +1,1 @@
+ARTICULO Nº 254.- Las Instituciones registradas deberán mantener actualizado sus antecedentes e informar a la Municipalidad de Quillón toda variación que se produzca en alguno de los datos ahí contenidos.
