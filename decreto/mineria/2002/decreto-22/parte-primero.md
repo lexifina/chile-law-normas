@@ -1,4 +1,4 @@
-Primero: Desígnase peritos para los efectos de que en tal calidad, además de los ingenieros civiles de minas, efectúen mensuras de pertenencias mineras durante el año 2001, a elección de los interesados, en cada una de las Regiones Primera a Décima Segunda y Región Metropolitana, a las siguientes personas.
+Primero: Desígnase peritos para los efectos de que en tal calidad, además de los ingenieros civiles de minas, efectúen mensuras de pertenencias mineras durante el año 2002, a elección de los interesados, en cada una de las Regiones Primera a Décima Segunda y Región Metropolitana, a las siguientes personas.
 1. Cecilia María Adasme Aguilera 9.796.851-9
 2. Peter Alejandro Alarcón Contreras 9.421.130-1
 3. Catalino Albanez Vergara 7.164.954-7
