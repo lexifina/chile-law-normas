@@ -1,0 +1,1 @@
+Artículo 10º.- Las actividades económicas y/o productivas de carácter industrial clasificadas como inofensivas y los talleres molestos, sólo podrán emplazarse en la zona industrial que establece el Estudio de actualización del Plan Regulador de Juan Fernández.

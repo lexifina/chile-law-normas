@@ -1,0 +1,2 @@
+Artículo 19º.- Antejardín mínimo: Las nuevas edificaciones que se emplacen en el área urbana, deberán contemplar antejardines de acuerdo a lo especificado para cada zona en la presente Ordenanza, pudiendo el propietario optar por uno mayor.
+Los antejardines deberán quedar libres de obras que cubran el suelo natural, salvo las necesarias para constituir, contener o aterrazar el terreno para su propia finalidad.

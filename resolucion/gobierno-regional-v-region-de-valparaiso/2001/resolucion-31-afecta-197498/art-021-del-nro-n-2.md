@@ -1,0 +1,5 @@
+Artículo 21º.- Densidades: Del art. 1.1.2. de la O.G.U. y C. Densidad bruta: número de unidades por unidad de superficie, medida ésta a eje de vías incluidos los espacios de uso público y de equipamiento.
+Las condiciones de edificación y urbanización que se fijan por esta Ordenanza, deberán tener presente además las disposiciones del art. 2.2.5 de la Ordenanza General de Urbanismo y Construcciones en lo que respecta a la cesión de Areas verdes, Equipamiento y Circulaciones.
+A) Densidad de construcción: Se entenderá por densidad de construcción a la relación entre la cabida máxima de superficie edificada o construida y la superficie predial neta, excluidas las superficies afectadas por declaratoria de utilidad pública: Nº m2 const./has., o Nº m2 const./m2 de terreno.
+B) Densidad habitacional: Se entenderá por densidad habitacional neta, a la relación entre la cantidad de viviendas y la superficie predial que ocupan: viviendas/has, o vivienda/m2 de terreno.
+Para estos fines previstos, la conversión de la densidad de población a densidad habitacional corresponderá a una vivienda por cada cinco habitantes.
