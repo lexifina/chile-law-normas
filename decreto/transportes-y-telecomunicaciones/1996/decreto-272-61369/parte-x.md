@@ -1,0 +1,3 @@
+1.- Fíjase, en un 80% de la frecuencia máxima contratada para los períodos punta, definidos en los respectivos contratos de concesión, la frecuencia máxima de los servicios de transporte público, urbano del tipo corriente y remunerado de pasajeros, mediante buses, que se presten en vías concesionadas de la ciudad de Santiago, en el período comprendido entre las 10:00 y 17.00 horas.
+Los días domingo y festivos, la frecuencia de los servicios aludidos, durante las veinticuatro horas, no será superior al 70% de la máxima contratada para los períodos punta.
+2.- El Departamento de Fiscalización controlará lo dispuesto en el número precedente.
