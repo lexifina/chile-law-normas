@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Jorge Abud Cuevas, con fecha 29 de diciembre de 1988; al cargo de miembro de la Tercera Comisión Legislativa para el cual fue designado mediante resolución No. 1 Ex., de 1º de abril de 1981.
