@@ -1,0 +1,4 @@
+MODIFICA DECRETO (M) Nº1.340 BIS, DE 1941, QUE APROBO EL REGLAMENTO GENERAL DE ORDEN, SEGURIDAD Y DISCIPLINA EN LAS NAVES Y LITORAL DE LA REPUBLICA
+Santiago, 5 de octubre de 1999.- Hoy se decretó lo que sigue:
+Núm. 464.- Vistos: lo solicitado por la Comandancia en Jefe de la Armada mediante oficio ordinario Nº12.600/42 de fecha 27 de septiembre de 1999; el decreto supremo (M) Nº1.340 bis, publicado en el Diario Oficial de la República con fecha 27 de agosto de 1941, que aprobó el Reglamento General de Orden, Seguridad y Disciplina en las Naves y Litoral de la República, denominación fijada por el artículo 2º del D.S. Nº359, de 1963, del Ministerio de Defensa Nacional, Subsecretaría de Marina; y las facultades que me confiere el artículo 32, número 8, de la Constitución Política de la República de Chile,
+D e c r e t o:
