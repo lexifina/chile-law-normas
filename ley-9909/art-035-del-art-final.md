@@ -1,0 +1,1 @@
+Artículo 35. Para los efectos de concesión de nuevas mercedes de regadío o usos que consuman agua, el Presidente de la República podrá declarar, previa audiencia de la Junta de Vigilancia respectiva, el agotamiento de las aguas que corren por cauces naturales y las de lagos que sean bienes nacionales de uso público.

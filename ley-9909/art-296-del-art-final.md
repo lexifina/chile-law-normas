@@ -1,0 +1,1 @@
+Artículo 296. Toda contravención que no esté especialmente sancionada será penada con multa que no podrá exceder de cinco mil pesos ni ser inferior a cien; todo sin perjuicio de las otras responsabilidades civiles y penales que procedan.

@@ -1,0 +1,1 @@
+Artículo 65. En los casos de aluvión, avenida, inundación, variación de curso de un río o división de éste en dos brazos, se estará a lo dispuesto sobre accesiones del suelo en el párrafo 2.o del Título V, Libro II, del Código Civil.

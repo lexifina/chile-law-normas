@@ -1,0 +1,1 @@
+Artículo 12. El derecho de aprovechamiento es un derecho real que recae sobre aguas de dominio público y que consiste en el uso, goce y disposición de ellas con los requisitos y en conformidad a las reglas que prescribe el presente Código.
