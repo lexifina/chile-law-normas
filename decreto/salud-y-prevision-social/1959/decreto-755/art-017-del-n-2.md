@@ -1,0 +1,1 @@
+Artículo 17. El Instituto Bacteriológico de Chile será el Laboratorio Central del Servicio Nacional de Salud, y se regirá por el reglamento que se dicte, en conformidad con lo dispuesto en el inciso final del artículo 84 de la ley N.o 10.383.

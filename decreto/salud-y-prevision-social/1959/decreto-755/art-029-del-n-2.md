@@ -1,0 +1,1 @@
+Artículo 29. El Consejo será presidido por el Ministro de Salud Pública, y en su ausencia lo presidirá el Director General de Salud. A falta de éste lo presidirá el Consejero que obtenga la mayoría de los miembros presentes.

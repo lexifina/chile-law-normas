@@ -1,0 +1,1 @@
+Artículo 35. Los recursos establecidos en la letra b) del artículo 65 de la mencionada ley, deberán ser incorporados al cálculo estimativo del presupuesto de entradas del Servicio Nacional de Salud e ingresarán a su patrimonio dentro de los períodos presupuestarios que señale el Director General de Salud con acuerdo del Consejo Nacional.
