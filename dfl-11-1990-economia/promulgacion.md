@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial de la República e insértese en la Recopilación de la Contraloría General de la República.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Carlos Ominami Pascual, Ministro de Economía, Fomento y Reconstrucción.- Enrique Krauss Rusque, Ministro del Interior.- Alejandro Foxley Rioseco, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Jorge Marshall Rivera, Subsecretario de Economía, Fomento y Reconstrucción.
