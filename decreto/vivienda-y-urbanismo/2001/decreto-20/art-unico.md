@@ -1,0 +1,2 @@
+Artículo único: Modifícase el D.S. Nº 127, de 1998, en el sentido de agregar al artículo 3º la siguiente oración:
+''El Ministro de Vivienda y Urbanismo podrá, en casos calificados derivados de incendios o de catástrofes naturales, mediante resoluciones fundadas, eximir a determinados condominios de viviendas sociales de la exigencia de concurrir con los aportes de los Municipios, de los copropietarios o de los terceros al financiamiento del programa.''.
