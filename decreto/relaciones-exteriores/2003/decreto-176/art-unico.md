@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y la Organización Europea para la Investigación Astronómica en el Hemisferio Austral relativo al Establecimiento de un nuevo Centro de Observación - Proyecto ALMA, suscrito el 21 de octubre de 2002; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
