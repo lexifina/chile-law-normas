@@ -1,0 +1,1 @@
+Artículo tercero: Autorízase igualmente y en virtud de la normativa referida en el artículo primero de este decreto, a la ciudadana argentina Lujan Susana Rodríguez Baumgartner, Documento Nacional de Identidad Argentino Nº 14.349.582, para adquirir mediante compra, y para sí, el inmueble individualizado como Parcela B-16 que se señaló en la parte dispositiva del presente decreto.
