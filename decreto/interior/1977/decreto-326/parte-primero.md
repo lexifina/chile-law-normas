@@ -7,4 +7,4 @@ Comuna de Andacollo: días 7, 8 y 9 de Octubre y 26 de Diciembre;
 Comuna de Sotaqui: días 5, 6 y 7 de Enero;
 Comuna de Casablanca: días 7, 8 y 9 de Diciembre,
 y
-Comuna de Malloa, localidad de Pelequén, días 29, 30 y 31 de Agosto", y "Comuna de Yumbel, días 19, 20 y 21 de Enero y Marzo.
+Comuna de Pelequén: días 29, 30 y 31 de Agosto.
