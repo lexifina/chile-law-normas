@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Mutual de Trabajadores, Pensionados y Montepiadas de la Compañía Minera del Pacífico S.A. - Valle del Huasco'', con domicilio en la provincia Huasco, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de febrero, 23 de febrero y 30 de junio de 1999, todas otorgadas en la Notaría Pública de Vallenar de don Daniel Raúl Zalduondo Maltés.
