@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría General de la República, Regional Tarapacá, Publíquese, Comuníquese a la Ilustre Municipalidad de Iquique, y archívese.- Dr. Hernán Sudy Pinto, Intendente Regional de Tarapacá y Presidente del Consejo Regional de Desarrollo 1ª Región.
