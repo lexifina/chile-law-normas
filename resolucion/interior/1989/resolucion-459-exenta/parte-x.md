@@ -1,0 +1,1 @@
+Modifícase Resolución Exenta No. 401, de fecha 10.08.89 en el siguiente sentido: se autoriza al Comité de Damas de la "Asociación Gremial de Industriales Pesqueros de la Región del Bío Bío" para que realice una Rifa el día Viernes 20 de Octubre de 1989.
