@@ -1,0 +1,1 @@
+Artículo 9.- Rasantes y distanciamientos La norma sobre rasantes y distanciamientos se aplicará a toda obra de edificación incluidos balcones, cornisas, antenas, etc.; debiendo darse total cumplimiento a lo dispuesto en el Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.

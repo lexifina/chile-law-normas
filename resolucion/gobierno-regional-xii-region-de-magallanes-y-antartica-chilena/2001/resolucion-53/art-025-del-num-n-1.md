@@ -1,0 +1,3 @@
+Artículo 25.- Usos de suelo prohibidos Conforme a lo dispuesto en el párrafo cuarto del punto 2.2.1 Destinos de Suelo, de la Circular DDU55, Minvu 1999, Plan Regulador Comunal, la presente Ordenanza sólo enuncia los usos permitidos y los usos específicamente excluidos.
+Sin perjuicio de lo anterior, quedan prohibidos dentro del área urbana de la Comuna de Porvenir, los siguientes usos de suelo:
+* Rellenos sanitarios y disposición final o transitoria de residuos sólidos y líquidos * Actividades productivas insalubres y peligrosas * Actividades extractivas y de procesamientos de material árido, en sus diferentes tipos.
