@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Colegio Almenar del Maipo", con domicilio en la provincia Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 3425, de fecha 21 de noviembre de 1997, ante el Notario Público de Puente Alto, don Eugenio Camus Mesa.
