@@ -1,0 +1,1 @@
+Anótese, publíquese por una sola vez en el Diario Oficial, comuníquese al Sr. Intendente, Sexta Región, al Sr. Gobernador Provincial de Colchagua, al Sr. Contralor Regional, Sexta Región, a los distintos departamentos municipales, para su conocimiento y aplicación.- Osvaldo Berríos Balestra, Alcalde Sbgte.- Eugenio A. León Pino, Secret. Munp. Sbgte.
