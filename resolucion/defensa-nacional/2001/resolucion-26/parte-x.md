@@ -1,0 +1,3 @@
+1. Nómbrase en calidad de suplente, a contar del 1 de agosto de 2001 y mientras dure la ausencia del Titular por licencia médica, a don Jorge Pantoja Bornand (RUN. Nº 3.302.946-2), como Secretario de los Consejos de Seguridad Nacional Superior de Defensa y Salud de las FF.AA. (Oficial Superior en retiro de Estado Mayor), quien por razones de buen servicio asumirá de inmediato sus funciones.
+2. El suplente percibirá la remuneración que le corresponda al Titular.
+3. El gasto que signifique la presente resolución se imputará al presupuesto de la Subsecretaría de Guerra "Conducción Superior año 2001", subtítulo 21-01- 001. Personal de Planta.
