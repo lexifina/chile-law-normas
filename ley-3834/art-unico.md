@@ -1,0 +1,1 @@
+Artículo único.- Abónase, por gracia, al Ministro de la Corte de Apelaciones de Santiago, don Juan Guillermo MacKai, para los efectos de su jubilacion, el tiempo que sirvió como secretario del Juzgado de Letras de Nacimiento.
