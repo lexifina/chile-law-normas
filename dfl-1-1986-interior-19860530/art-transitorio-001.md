@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS Artículo 1°.- Facúltase a la Municipalidad de Porvenir para seguir financiando hasta el 31 de Diciembre de 1986 y después de establecida la Municipalidad de Navarino, todos o algunos de los servicios y consumos de está última.
