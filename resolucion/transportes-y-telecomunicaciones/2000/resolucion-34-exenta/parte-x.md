@@ -1,0 +1,2 @@
+1.- Otórguese reconocimiento oficial a la Escuela Profesional de Conductores, denominada Panamericana Ltda., ubicada en calle Ascotan Nº2057, Villa Ayquina, de la ciudad de Calama, representada por don Waldo Enrique Saldaño Alegre y doña Angélica Ortiz Mujica, para impartir los cursos conducentes a la obtención de licencia profesional Clase A-1, A-2 y A-3.
+2.- Publíquese en extracto por el interesado en el Diario Oficial.
