@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Educacional Bosques del Maule'', con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de mayo y 22 de septiembre de 1999, otorgadas ante los Notarios Públicos de Constitución, don Alvaro Gonzalo Mera Correa y de Santiago, don Humberto Santelices Narducci, respectivamente.
