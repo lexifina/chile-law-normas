@@ -1,0 +1,2 @@
+DENOMINA "CARRETERA FERNANDO MAIRA" AL CAMINO QUE CONDUCE DESDE LA CIUDAD DE CONCEPCION A LA DE CAÑETE Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
