@@ -1,0 +1,2 @@
+Artículo 35: La solicitud deberá presentarse formalmente con indicación de las personas que representarán a los requirentes.
+Las solicitudes deberán hacerse en duplicado, a fin de que quien la presente conserve una copia con timbre de ingreso en un libro especial de ingreso de solicitudes de audiencias, para posteriormente hacerla llegar al alcalde con copia a cada uno de los concejales, para su información y posterior análisis en el Concejo próximo.
