@@ -1,0 +1,3 @@
+Artículo único: Introdúcense las siguientes modificaciones al Decreto Supremo de Justicia N° 561, de 31 de marzo de 1994, que fijó los montos de las asignaciones de responsabilidad y estímulo, para los profesionales de la Ley N° 15.076 del Servicio Médico Legal:
+1°.- Agrégase en el artículo 1°, en la columna correspondiente a cargos, entre "Químicos Farmacéuticos y Legistas" la palabra "Bioquímicos", quedando redactada dicha columna de la siguiente manera: "Químicos Farmacéuticos y Bioquímicos Legistas".
+2°.- Agrégase al final de la columna relativa a "Médicos Legistas Clínicos", la siguiente frase: "y Cirujanos Dentistas Legistas".
