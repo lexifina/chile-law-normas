@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones otorgada a la empresa Teleductos S.A., RUT Nº 88.983.600-8, con domicilio en calle Moneda Nº 920, piso 11, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1.- Dejar sin efecto la autorización para instalar, operar y explotar una Red de Cables de Fibra Optica entre la V Región y la Región Metropolitana, correspondiente a la etapa 2 del decreto supremo Nº 728 de 1999 del Ministerio de Transportes y Telecomunicaciones.
+2.- En lo no modificado, rige íntegramente el decreto supremo Nº 728 de 1999, del Ministerio de Transportes y Telecomunicaciones.
+3.- Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
