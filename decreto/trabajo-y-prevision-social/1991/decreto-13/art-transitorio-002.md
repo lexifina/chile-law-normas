@@ -1,0 +1,1 @@
+Artículo 2°.- Mientras no se contemple en la planta de la Superintendencia de Administradoras de Fondos de Pensiones el cargo de Jefe del Servicio de Bienestar, las referencias que este Reglamento haga a aquél se deberán entender efectuadas a quienes se asignen dichas funciones.
