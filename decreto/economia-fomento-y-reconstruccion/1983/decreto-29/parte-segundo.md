@@ -1,0 +1,1 @@
+Artículo segundo.- Corresponderá, asimismo, al referido funcionario, firmar los informes, certificaciones y medidas de fiscalización administrativa recaídos en las materias propias de los Registros señalados en el artículo precedente, y del Registro Nacional de Martilleros, anteponiendo la fórmula "Por orden del Subsecretario".
