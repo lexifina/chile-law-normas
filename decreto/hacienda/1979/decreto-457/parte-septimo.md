@@ -1,0 +1,1 @@
+Artículo séptimo.- Aceptada a trámite la declaración de importación acogida a pago diferido, de conformidad a las normas del presente Reglamento, su procedimiento se sujetará a las normas generales establecidas en el DFL. número 3-2.345/79.
