@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo de Justicia Nº 12, de 5 de enero de 2004, que aprobó reformas a los estatutos de la entidad nombrada como "Iglesia Abierta Misión Sudamericana en Chile", en el sentido de establecer que su denominación es "Iglesia Biblia Abierta Misión Sudamericana en Chile".
