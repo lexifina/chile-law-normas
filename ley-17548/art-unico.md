@@ -1,0 +1,1 @@
+"Artículo único.- Concédese amnistía a don Santiago Alberto Montt Ramírez por el delito de lesiones de mediana gravedad a que fue condenado por sentencia de 22 de marzo de 1968 del Primer Juzgado de Letras de Antofagasta, recaída en la causa Rol 344/67.".
