@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Grupo de Amigos de los Jueves", con domicilio en la provincia de Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de noviembre de 2003, 7 de julio y 21 de septiembre de 2004, otorgadas ante el Notario Público de Los Angeles, don Selim Parra Fuentealba.
