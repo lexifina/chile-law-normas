@@ -1,1 +1,0 @@
-Artículo 3.o- La mitad de la primera remuneración o la primera diferencia de remuneraciones, en su caso, que resulte de la aplicación del presente decreto con fuerza de ley se entenderá en las Cajas de Previsión respectiva en cinco cuotas iguales, que se descontarán mensualmente al personal.
