@@ -1,0 +1,2 @@
+1.o Concédese personalidad jurídica a la corporación denominada "Universidad Austral de Chile", con domicilio en Valdivia.
+2.o Apruébanse los estatutos por los cuales ha de regirse la referida corporación, en los términos en que da testimonio la escritura pública otorgada ante el notario de Valdivia don Roberto Goldenberg Godoy, con fecha quince de Abril de mil novecientos cincuenta y cuatro, complementada por las escrituras de fechas catorce de Mayo y veintisiete de Agosto de mil novecientos cincuenta y cuatro, expedidas ante el mismo notario.
