@@ -1,8 +1,8 @@
 Por resolución exenta del Ministerio de Transportes y Telecomunicaciones Nº 318 de 19.03.2003, que se extracta, se asignó en el concurso público correspondiente al segundo cuatrimestre de 2002 a la Sociedad de Inversiones y Servicios Generales Limitada, RUT Nº77.660.270-1, con domicilio en Carlos Marx Nº 3109, comuna de Pedro Aguirre Cerda, Región Metropolitana, una concesión de Radiodifusión Sonora en Mínima Cobertura, para la comuna de Cartagena, V Región, con las características técnicas siguientes:
 - Potencia máxima : 0,2 Watt.
-- Frecuencia : 100,5 MHz.
-- Sistema radiante : Omnidireccional con
-polarización vertical, 1
+- Frecuencia : 102,9 MHz. AVI-S/N,
+- Sistema radiante : Omnidireccional con TRANSPORTES
+polarización vertical, 1 D.O 26.06.2003
 antena dipolo 1/4 onda,
 de 0 dBd de ganancia
 máxima, y una altura del
