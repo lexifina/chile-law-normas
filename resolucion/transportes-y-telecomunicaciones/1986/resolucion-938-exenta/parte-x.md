@@ -1,0 +1,1 @@
+Por resolución exenta N° 938, de 03.09.86, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, Región Metropolitana, se autoriza a don Rafael Arturo Arenas González para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
