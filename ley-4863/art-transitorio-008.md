@@ -1,0 +1,1 @@
+Artículo 8º Los empleados que hubieren quedado cesantes, a contar del 1º de Mayo por la paralización de faenas, y los que quedaren cesantes a consecuencia de la aplicación de la presente ley, podrán exigir de la Caja de Previsión de Empleados Particulares, la devolución inmediata de sus fondos de retiro.
