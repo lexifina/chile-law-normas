@@ -1,0 +1,10 @@
+Por resolución exenta Nº 3.504, de 29 de diciembre de 2003, de esta Subsecretaría, autorízase a PESQUERA YELCHO S.A. para continuar desarrollando actividades pesqueras con la nave "Unionsur", cuyas características náuticas son las siguientes:
+Matrícula 2852
+Eslora de arqueo 103,68 m.
+T.R.G. (Internacional) 5202,00
+Potencia principal 5621,91 Hp.
+Potencia auxiliar 3313,98 Hp.
+Arte de pesca Arrastre.
+La peticionaria podrá desarrollar actividades extractivas por fuera del área de reserva artesanal, con arte de arrastre, donde podrá capturar, los siguientes recursos hidrobiológicos: a) Entre los paralelos 44°30' L.S. y 47º L.S.: Merluza del sur o austral, Congrio dorado, Merluza de cola, Merluza de tres aletas; b) Entre los paralelos 47° L.S. y 57° L.S.: Merluza del sur o austral, Congrio dorado; c) Entre los paralelos 44°30' L.S. y 57° L.S.: Merluza de cola, Merluza de tres aletas.
+Autorízase a la Pesquera Yelcho S.A. para ampliar actividades pesqueras con la nave "Unionsur", por fuera del área de reserva artesanal, con arrastre, donde podrá capturar los siguientes recursos hidrobiológicos, en calidad de fauna acompañante de las especies indicadas en el numeral 2º de la presente resolución: a) Entre los paralelos 44°30' L.S. y 47° L.S., por fuera de la línea de bases rectas y hasta las 60 millas náuticas: Cojinoba del norte Seriolella violacea, Cojinoba del sur, Cojinoba moteada, Sierra, Reineta, Calamar, Brótula, Caballa, Cabrilla española, Chancharro, Pejegallo, Pejerrata, Raya volantín, Róbalo, Tollo, Jibia, Calamar gigante o calamar rojo; b) Entre los paralelos 47° L.S. y 57° L.S., por fuera de la línea de bases rectas y hasta las 80 millas náuticas: Cojinoba del norte Seriolella violacea, Cojinoba del Sur, Cojinoba moteada, Sierra, Reineta, Calamar, Brótula, Caballa, Cabrilla española, Chancharro, Pejegallo, Pejerrata, Raya volantín, Róbalo, Tollo, Jibia, Calamar gigante o calamar rojo.
+Déjanse sin efecto las resoluciones Nº 942 de 1994, Nº 330 y Nº 1319, ambas de 1995, y Nº 2492 de 2003, de esta Subsecretaría.
