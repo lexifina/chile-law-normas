@@ -11,7 +11,7 @@ Párrafo 3° De la Unidad de Finanzas
 Párrafo 7° De la Unidad Jurídica
 Párrafo 8° De la Unidad de Administración
 Párrafo 9° De la Unidad de Programación Física y Control
-Párrafo 10° De la Unidad de Auditoría Interna
+Párrafo 10° De la Contraloría Interna Regional
 TITULO III De la contratación y ejecución de las obras
 TITULO IV De las expropiaciones y adquisiciones de inmuebles
 TITULO V de las exenciones tributarias
