@@ -1,0 +1,1 @@
+Fíjase las 00:00 hrs. del día 14 de noviembre de 1998 como fecha de puesta en marcha de la operación de las plantas de la concesión adjudicada a la Sociedad Touring Club Limitada, por resolución Nº490/98, publicada con fecha 17 de junio de 1998 del Diario Oficial.
