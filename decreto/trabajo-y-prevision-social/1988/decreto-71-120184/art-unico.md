@@ -1,0 +1,5 @@
+Artículo único.- Modifícase el Reglamento del Servicio de Bienestar del Servicio de Registro Civil e Identificación, del Servicio Médico Legal, del Servicio Nacional de Menores y de la Fiscalía Nacional de Quiebras, aprobado por Decreto Supremo No. 37, de 28 de junio de 1984, del Ministerio del Trabajo y Previsión Social, en la siguiente forma:
+1.- Recmplázase el artículo 29° por el siguiente:
+"Artículo 29°.- Para conceder un préstamo la Junta deberá considerar, especialmente, las posibilidades de recuperación de los dineros prestados. Además, será requisito indispensable la constitución de la garantía de dos codeudores solidarios, que sean afiliados al Bienestar y su solvencia será calificada por la Junta.
+2.- Agrégase al artículo 40°, el siguiente inciso:
+"En el caso de los funcionarios que se acogen a jubilación, este plazo comenzará a regir desde la fecha en que se declare la calidad de tal, para los beneficios causados en el período comprendido entre esta fecha y la del cese de sus funciones.".
