@@ -1,0 +1,1 @@
+Anótese, regístrase en la Contraloría General de la República comuníquese a la I. Municipalidad de Lo Prado y Publíquese.- Carlos Carvallo Yáñez, Brigadier General, Intendente Regional, Presidente del Corede Metropolitano.- Magdalena Palumbo Ossa, Secretaria Ejecutiva Consejo Regional de Desarrollo Región Metropolitana.
