@@ -1,0 +1,1 @@
+Artículo 64° bis.- La antigüedad para el nombramiento del personal del Cuadro Permanente del Servicio Femenino Militar se determinará por el resultado obtenido en el curso final de la Escuela de Servicio Femenino Militar, conforme al Reglamento Orgánico correspondiente.

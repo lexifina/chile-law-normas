@@ -1,0 +1,1 @@
+ARTICULO 21°.- El límite de edad para las hijas y hermanas solteras huérfanas dispuesto en el N° 2, del artículo 202°, sólo será aplicable a los asignatarios de montepío del personal que se encuentre en servicio a la fecha de publicación del presente Estatuto.
