@@ -1,0 +1,11 @@
+CREA COMISION NACIONAL DE ESTUDIO PARA COORDINAR LA POLITICA AGROPECUARIA DE CHILE CON LA QUE REALIZARAN LOS PAISES DE LA ALALC
+Santiago, 30 de Septiembre de 1966.- Hoy se decretó lo que sigue:
+Núm. 529.- Vistos, lo dispuesto en el Acta Final de las reuniones efectuadas en Santiago, entre el Ministro de Agricultura de la República de Chile y el Secretario de Estado de Agricultura y Ganadería de la República Argentina, con fecha 4 de Junio de 1966; el Acta Final de las reuniones sostenidas en la misma ciudad, entre el Ministro de Agricultura de Chile y el Ministro de Agricultura de Uruguay, el 28 de Septiembre del mismo año; el artículo 72 N.o 2 de la Constitución Política del Estado, y
+Considerando:
+Que en reiteradas oportunidades, el Gobierno de Chile ha puesto de manifiesto sus decididos propósitos de impulsar la Integración Latinoamericana como instrumento decisivo para el desarrollo económico-social de nuestro país y del continente;
+Que para materializar los propósitos antes mencionados, es necesaria la creación de los instrumentos institucionales acordados en los convenios suscritos entre Chile y los demás países miembros de la Asociación Latinoamericana de Libre Comercio, (ALALC), tales como comisiones bilaterales u otros organismos de similar naturaleza y objetivos;
+Que en el proceso de desarrollo de nuestro país y de los demás miembros de la ALALC, le corresponde un papel principal y especial al Sector Agropecuario tal cual ha sido reconocido expresamente por el Tratado de Montevideo;
+Que la primera y más urgente tarea que corresponde a nuestros países en el camino hacia el desarrollo económico y social, es la de procurar los alimentos necesarios para sus poblaciones cada día más crecientes;
+Que como ha sido demostrado en otras experiencias sobre integración multinacional, la realización de ésta en el sector agropecuario es un proceso más complejo y lleva más tiempo que la integración en otros sectores; y
+Que por las razones anteriores se hace indispensable constituir en forma inmediata los instrumentos institucionales que en nuestro país respondan a los convenios vigentes y, en general, a las necesidades de la Integración Latinoamericana en el sector agropecuario,
+Decreto:
