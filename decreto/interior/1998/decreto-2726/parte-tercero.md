@@ -1,0 +1,1 @@
+Artículo tercero: Para los efectos de la entrega de la donación antes referida se comisiona al Director Nacional de la Oficina Nacional de Emergencia del Ministerio del Interior, doctor Alberto Maturana Palacios y el jefe administrativo Sr. Víctor Hugo Saavedra Torres.
