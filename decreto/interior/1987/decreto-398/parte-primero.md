@@ -1,0 +1,1 @@
+Artículo primero: La calle denominada "Segunda Norte", en el tramo que se sitúa entre la Avenida Cardenal Antonio Samoré y calle Teniente Merino, ubicada en el sector de Placilla, comuna de Valparaíso, Gobernación Provincial del mismo nombre, V Región Valparaíso, pasará a denominarse "El Bosque".
