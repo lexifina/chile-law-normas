@@ -1,0 +1,8 @@
+REGLAMENTA REGIMEN BENTONICO DE EXTRACCION Y PROCESO DEL RECURSO LOCO Y REGULA SISTEMA DE ASIGNACION DE CUOTAS
+Núm. 574.- Santiago, 28 de Octubre de 1992.- Visto: Lo dispuesto en el Artículo 32 N° 8 de la Constitución Política de la República; la Ley 18.892 y sus modificaciones contenidas en las leyes N° 19.079 y N° 19.080, cuyo texto refundido, coordinado y sistematizado fue fijada por el DS N° 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los DS N° 126, de 1989 y N° 614, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el DFL N° 5, de 1983, el DFL N° 1, de 1989, del Ministerio del Interior; la Resolución (Ex) N° 2.053, de 1992, del Servicio de Impuestos Internos; la Resolución N° 694, de 1992, de la Subsecretaría de Pesca; el informe de la Comisión de Análisis del proyecto de reglamento del régimen bentónico de extracción y proceso del recurso loco y el sistema de asignación de cuotas, de septiembre de 1992.
+Considerando:
+Que es un deber del Estado velar por la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos que existen en el medio acuático de la Nación;
+Que la Ley General de Pesca y Acuicultura, en su artículo 48, letra e) establece que podrá aplicarse el régimen bentónico de extracción y proceso a las pesquerías de recursos bentónico que han alcanzado el estado de plena explotación;
+Que por Resolución N° 694, de 1992, de la Subsecretaría de Pesca, se estableció que el recurso loco (Concholepas spp) alcanzó el estado precitado;
+Que para la aplicación de este régimen de administración pesquera se requiere en forma previa regular el ámbito de su aplicación y el sistema de asignación de cuotas de extracción y proceso.
+Decreto:
