@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Familia y Vida", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de febrero de 2000 y 30 de agosto de 2001, otorgadas ante los Notarios Públicos de Concepción, don José Humberto Salazar Rivera, Suplente del Titular don Mario Patricio Aburto Contardo, la primera, y don José Gerardo Bambach Echazarreta, la última.
