@@ -1,0 +1,2 @@
+1.- Exclúyese del área de Postergación de Permisos de Edificación, Subdivisión, Loteo y Urbanización predial, establecido a través del Decreto Secc. 1a N° 9/1240 publicado en el Diario Oficial del 08 de junio de 1995, la totalidad de los terrenos correspondientes al Loteo Santa Teresa de Los Andes, determinados por el Plano de Loteo L - 838 A aprobado por Res. Secc. 2a N° 27 del 26 de septiembre de 1994.
+2.- Publíquese el presente Decreto en el Diario Oficial y en el periódico de mayor circulación por una sola vez.
