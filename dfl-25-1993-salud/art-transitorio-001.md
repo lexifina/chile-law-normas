@@ -1,4 +1,4 @@
-ARTICULO TRANSITORIO.- Establécese, para el sólo efecto del encasillamiento del personal en las plantas fijadas en el artículo 1° del presente decreto con fuerza de ley, el siguiente requisito de experiencia en la Administración del Estado al 30-03-1990 para el número de cargos que en cada grado se detalla, en reemplazo del que se fija para ellos en el artículo 2°:
+ARTICULO TRANSITORIO.- Establécese, para el sólo efecto del encasillamiento del personal en las plantas fijadas en el artículo 1° del presente decreto con fuerza de ley, el siguiente requisito de experiencia en la Administración del Estado al 30-07-1990 para el número de cargos que en cada grado se detalla, en reemplazo del que se fija para ellos en el artículo 2°:
 A) PLANTA DE PROFESIONALES
 EXPERIENCIA
 N° DE CARGOS GRADOS E.U. AÑOS-MESES
