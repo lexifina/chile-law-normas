@@ -1,0 +1,1 @@
+Artículo único transitorio.- El presente decreto rige desde su publicación en el Diario Oficial. A contar de dicha fecha, los fondos mutuos tendrán un plazo de seis meses para introducir las adecuaciones a sus reglamentos internos o a los textos de los contratos de suscripción de cuotas, que resulten necesarias, en virtud de lo dispuesto por este decreto supremo."
