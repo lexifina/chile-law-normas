@@ -1,6 +1,6 @@
 # Decreto 1218 de 1989, Ministerio del Interior: AUTORIZA CIRCULACION DE VEHICULO QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=91315&idVersion=1989-10-16>
-- Date: 1989-10-16 (LeyChile (BCN), versión «Texto Original» vigente desde el 16 de octubre de 1989 (1989-10-16); publicada en el Diario Oficial el 16 de octubre de 1989, promulgada el 1 de agosto de 1989)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=91315&idVersion=1991-11-08>
+- Date: 1991-11-08 (LeyChile (BCN), versión «Última Versión» vigente desde el 8 de noviembre de 1991 (1991-11-08))
 - Text layer: html
 - Units: 1
