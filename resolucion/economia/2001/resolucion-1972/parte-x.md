@@ -1,0 +1,1 @@
+Por resolución número 1.972 de 20 de septiembre de 2001 de esta Subsecretaría, autorízase a MARIO MOROZIN YURESIC para ampliar actividades con la nave "Cucaña", en el área marítima de la I a III Regiones, donde podrá capturar con espinel el recurso Reineta.
