@@ -1,0 +1,2 @@
+Artículo único.- Concédese, por gracia, a don Fernando Alejandro Olivares Vásquez, una pensión equivalente al 50% de un ingreso mínimo mensual de la Región Metropolitana de Santiago, hasta que cumpla 18 años de edad.
+El gasto que demande el presente decreto supremo, se imputará al Item "Jubilaciones, Pensiones y Montepíos" del Programa Operaciones Complementarias del Presupuesto vigente del Tesoro Público.
