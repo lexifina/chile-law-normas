@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES
+Núm. 64.- Talcahuano, 30 de Enero de 1985.- Vistos: Lo dispuesto en los Art. 41° y siguientes del decreto ley N° 3.063, de 1979, sobre Rentas Municipales; el Informe emitido por la Comisión Especial designada por decreto alcaldicio N° 1.070, de fecha 17.12.84, y las facultades que me confieren los Art. 12° y 13° del decreto ley N° 1.289, publicado en el Diario Oficial, de fecha 14.01.76, Ley Orgánica de Municipalidades y Administración Comunal; considerando: La necesidad de regular anualmente los Derechos Municipales por concesiones, permisos respecto de los cuales no se ha fijado un monto, se dicta el siguiente:
+Decreto:
