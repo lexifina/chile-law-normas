@@ -1,0 +1,4 @@
+CREA EL SERVICIO DE CORREO ACELERADO INTERNACIONAL PARA LOS ENVIOS DESTINADOS A GRAN BRETAÑA
+(Resolución)
+Núm. 41 exenta.- Santiago, 08.01.87.- Vistos y considerando: Las Actas del XVIII Congreso de la Unión Postal Universal, celebrado en Río de Janeiro en 1979 y aprobado por Ley N° 18.084; el DFL N° 10 de 1981 de Telecomunicaciones; el artículo 5° del decreto N° 231, de 1986, también de Telecomunicaciones; el Acuerdo N° 58/85 del Directorio de la Empresa de Correos de Chile, adoptado en la sesión séptima ordinaria de 02 de mayo de 1985; la resolución N° 321 de 30 de octubre de 1986, que aprobó el convenio celebrado con la Administración Postal de Gran Bretaña para el intercambio del servicio especial de Correos Acelerado Internacional, CAI; la resolución N° 1.050. de 1980, de la Contraloría General de la República; y, las facultades que me otorga la resolución Nº 453, de 1985, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución
