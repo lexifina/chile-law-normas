@@ -1,0 +1,3 @@
+DETERMINA PORCENTAJE DE CAPTURA DE MERLUZA DEL SUR COMO FAUNA ACOMPAÑANTE
+Núm. 1.405 exenta.- Valparaíso, 06 de Noviembre de 1990.- Visto: Lo dispuesto en el DFL No. 5, de 1983; el Decreto No. 257, de 31 de Julio de 1990, y el Artículo No. 19, letra d) del Decreto No. 175 de 1980, ambos del Ministerio de Economía, Fomento y Reconstrucción.
+Resuelvo:
