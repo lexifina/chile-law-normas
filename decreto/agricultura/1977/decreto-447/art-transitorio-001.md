@@ -1,0 +1,2 @@
+Artículo 1º.- Para los efectos de proceder a la designación de los primeros representantes titulares y suplentes que integrarán en forma permanente la Comisión, cada una de las entidades mencionadas en las letras a) y b) del artículo 3º deberá hacer llegar las propuestas dentro de los treinta días siguientes de publicado el presente decreto en el Diario Oficial.
+Transcurrido este lapso sin que se hubiere enviado la propuesta respectiva, el Ministro de Agricultura procederá en la forma señalada en el artículo 4º, inciso segundo, de este decreto.

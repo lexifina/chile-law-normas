@@ -1,0 +1,1 @@
+Artículo 2º.- Mientras no sean designados todos los miembros titulares y suplentes a que se refiere el artículo anterior, continuará desempeñando sus funciones la Comisión Nacional de Semillas, designada transitoriamente por decreto supremo Nº 283, de 23 de Mayo de 1977, expedido por el Ministerio de Agricultura y publicado en el Diario Oficial de 17 de Junio de ese mismo año.
