@@ -1,6 +1,0 @@
-Por Resolución No. 1.559, de 27 de Octubre de 1989 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Eduvino Tribiño Muñoz, RUT No. 5.612.520-5, domiciliado en la ciudad de Puerto Montt, Casilla No. 625 de Puerto Montt, para iniciar actividades pesqueras, en orden instalar y operar un establecimieto de cultivo del recurso alga del género Gracilaria, en Piedra Azul, Comina de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 3.750 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1657 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice A Latitud 41° 30' 42,00" S Longitud 72° 49' 01,00" W
-Vértice B Latitud 41° 30' 42,00" S Longitud 72° 49' 00,00" W
-Vértice C Latitud 41° 30' 52,00" S Longitud 72° 49' 01,0" W
-Vértice D Latitud 41° 30' 52,00" S Longitud 72° 49' 00,00" W El alga será adquirida de centros de cultivo autorizados o de praderas naturales de la zona conforme a la legislación vigente.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
