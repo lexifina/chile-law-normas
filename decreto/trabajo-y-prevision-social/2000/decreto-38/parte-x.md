@@ -1,0 +1,1 @@
+Apruébase la modificación introducida a los Estatutos de la Caja de Compensación de Asignación Familiar de Los Andes, aprobada en la sesión de Directorio Nº 775/09, celebrada con fecha 7 de septiembre de 1999, reducida a escritura pública con fecha 15 de diciembre de 1999, ante el Notario Público de Santiago don Enrique Morgan Torres.
