@@ -1,0 +1,1 @@
+Artículo 10°. Lo dispuesto en la letra e) del artículo 11° del presente reglamento no regirá para quienes se hallen inscritos en los Registros del Colegio por resolución del Comité y de acuerdo a lo dispuesto en el artículo 4° transitorio de la ley 12.045.
