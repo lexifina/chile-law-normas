@@ -1,0 +1,4 @@
+Artículo 8.o Las diferencias entre las rentas actualmente percibidas, y las que resulten de la aplicación de este Estatuto, serán pagadas desde el 1.o de Julio del presente año. Para estos fines, en el Ministerio de Hacienda se creará una cuenta especial.
+Los profesionales funcionarios que tengan actualmente contratadas más horas que el máximo establecido en la presente ley, recibirán estas diferencias sólo hasta ese máximo y cuando hayan ajustado sus horas a los límites establecidos.
+El Presidente de la República, a propuesta de las respectivas instituciones podrá ajustar a cifras enteras el tiempo de trabajo de los cargos de médicos, dentistas y farmacéuticos que hoy tengan horas fraccionarias.
+Los cargos que se consultan en las plantas de los distintos servicios tendrán, en los Presupuestos respectivos, desde 1952, las rentas establecidas en este Estatuto.
