@@ -1,0 +1,2 @@
+Fíjase en la V Región de Valparaíso la siguiente distribución para 45 soluciones habitacionales correspondientes a la primera etapa de viviendas progresivas, en la modalidad de Programa SERVIU, construidas en la comuna que se señala:
+Comuna de Hijuelas Para atender a postulación individual 31 Para atender a postulación colectiva 14 Por razones de urgencia, la Contraloría General de la República se servirá tomar razón de la presente resolución en el plazo de cinco días.
