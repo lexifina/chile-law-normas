@@ -1,0 +1,5 @@
+REEMPLAZA REGLAMENTO ESPECIAL DE CALIFICACIONES PARA EL PERSONAL DE LA DIRECCION DE PREVISION DE CARABINEROS DE CHILE REGIDOS POR LA LEY 18.834, ESTATUTO ADMINISTRATIVO
+Santiago, 27 de julio de 2004.- Hoy se ha decretado lo siguiente:
+Núm. 153.- Visto: a) Lo dispuesto en el decreto ley Nº844 de 1975; artículos 32 Nº 8 y 35, de la Constitución Política de la República de Chile; 47º del DFL Nº 1, 19.653 que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; y 27º al 47º de la ley Nº 18.834; y Considerando: La necesidad de establecer normas que regulen de manera especial la calificación del desempeño del Personal de la Dirección de Previsión de Carabineros de Chile,
+Decreto:
+Reemplázase el Reglamento Especial de Calificaciones del Personal de la Dirección de Previsión de Carabineros de Chile, contenido en el decreto Nº 672, de 30 de diciembre del 2001, del Ministerio de Defensa Nacional, Subsecretaría de Carabineros, por el siguiente:
