@@ -1,0 +1,3 @@
+1. Créase a contar del día 15 de mayo de 2001, en la comuna de Coquimbo una Junta Inscriptora permanente, que funcionará en la Circunscripción Electoral que se denominará "Tierras Blancas", la cual tendrá idéntico territorio jurisdiccional a las ya existentes, excepto el sector correspondiente a la circunscripción civil de Tongoy.
+2. La actual Junta Inscriptora con sede Coquimbo conservará su territorio jurisdiccional exceptuándose de él aquel que comprenda a la nueva Junta Inscriptora.
+3. La Junta Inscriptora que se crea funcionará los siete primeros días hábiles en período ordinario en los meses de junio, julio y agosto de cada año, y en los períodos extraordinarios que contempla la letra b) del inciso 1º del artículo 35 de la ley Nº 18.556.
