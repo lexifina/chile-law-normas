@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Radio Club Cachapoal", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el Nº 20, con fecha 10 de julio de 1985, y la escritura pública otorgada el 02 de septiembre de 1986, ante los Notarios Públicos de Rancagua, don Alberto Cortínez Bascuñán y don Manuel Genaro Aburto Contardo, respectivamente.
+3.- La entidad cuya personalidad jurídica se concede por este decreto deberá dar cumplimiento a las disposiciones del Decreto Ley Nº 349, de 1974, y sus modificaciones.
