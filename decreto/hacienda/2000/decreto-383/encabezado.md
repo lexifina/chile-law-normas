@@ -1,0 +1,3 @@
+NOMBRA A DON ROBERTO ANDRES GILLET BEBIN COMO SECRETARIO REGIONAL MINISTERIAL EN XII REGION
+Núm. 383.- Santiago, 3 de abril de 2000.- Vistos; el artículo 32° número 12 de la Constitución Política de la República; el inciso segundo del artículo 62° del decreto supremo del Ministerio del Interior N°291 de 1993, que fija el texto refundido, coordinado sistemático de la ley N°19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; lo dispuesto en la letra b) del artículo 7° y el inciso segundo del artículo 14° de la ley N°18.834, que aprueba el Estatuto Administrativo.
+D e c r e t o:
