@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a don Luis Alberto Madariaga Letelier, el derecho a solicitar de la Caja Nacional de Empleados Públicos y Periodistas, la reliquidación de su pensión en base a las 36 horas de clases mensuales que efectivamente sirvió en el Liceo de Hombres de Temuco.
+El mayor gasto que importe la aplicación del presente decreto ley se imputara al ítem de pensiones del presupuesto del Ministerio de Hacienda.
