@@ -1,0 +1,2 @@
+Suspéndese a contar del 17 de Agosto hasta el 17 de Diciembre de 1992 el tránsito en la Carretera Peumo Coltauco, a raíz del ensanche y pavimentación de dicha carretera.
+Esta suspensión se llevará a efecto los días, Lunes, Miércoles y Viernes, en el horario de 12 Hrs. a 13 Hrs. PM. La presente Resolución será fiscalizada por Carabineros de Chile y Dirección de Obras de la I. Municipalidad de Peumo. Esta Resolución regirá a contar de esta fecha.
