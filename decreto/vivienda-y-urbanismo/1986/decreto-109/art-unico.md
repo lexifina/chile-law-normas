@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS N° 62 (V. y U.), de 1984, en el sentido de sustituir en el artículo 2° de las disposiciones transitorias, en su texto modificado por DS N° 214 (V. y U.), de 1985, la locución "30 de Junio de 1986", por la expresión "31 de Diciembre de 1986".
+Por razones de urgencia, la Contraloría General de la República tomará razón del presente decreto en el plazo de cinco días.
