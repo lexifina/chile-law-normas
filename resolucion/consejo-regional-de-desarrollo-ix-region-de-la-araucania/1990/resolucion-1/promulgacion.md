@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la Municipalidad de Nueva Imperial y archívese.- Alejandro González Samohod, Mayor General Intendente Regional, Presidente Corede IX Región de la Araucanía. Eduardo Portilla Rodríguez Secretario Ejecutivo COREDE IX Región.
