@@ -1,0 +1,3 @@
+1º.- Concédese personalidad jurídica a la "FUNDACION EDUCACIONAL SANTIAGO COLLEGE", con domicilio en Santiago.
+2º.- Apruébanse los estatutos por los cuales se han de regir dicha Fundación, en los términos en que da testimonio la escritura pública de fecha veinticuatro de Mayo de mil novecientos sesenta y seis, otorgada ante el Notario de Santiago, don Javier Echeverría Vial.
+3º.- Se declara que la referida fundación deberá remitir, anualmente, al Ministerio de Justicia una memoria y balance sobre la marcha y situación financiera que contendrá, además, el nombre y apellidos de sus Directores o Consejeros Directivos, y el lugar preciso en que tenga su sede.
