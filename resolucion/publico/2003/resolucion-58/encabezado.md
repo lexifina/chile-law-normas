@@ -1,0 +1,3 @@
+NOMBRA A DON JOSE LUIS PEREZ CALAF COMO FISCAL REGIONAL DE LA VI REGION DEL LIBERTADOR BERNARDO O.HIGGINS
+DRH (T) Núm. 58.- Santiago, 13 de enero de 2003.- Considerando: La terna propuesta por la I. Corte de Apelaciones de Rancagua y el expediente sobre concurso público abierto por esa I. Corte para proveer el cargo de Fiscal Regional del Ministerio Público de la VI Región del Libertador Bernardo O'Higgins, remitido por oficio Nº 21-03 PL de 7 de enero de 2003 y Visto, además lo dispuesto en los artículos 29, 71 de la ley Nº 19.640, Orgánica Constitucional del Ministerio Público; y el artículo 92 letra e) del Reglamento de Personal para Fiscales del Ministerio Público,
+R e s u e l v o:
