@@ -1,0 +1,3 @@
+AUTORIZA CIRCULACION DE VEHICULOS QUE INDICA, PERTENECIENTES A LA UNIVERSIDAD DEL BIO-BIO
+Núm. 373.- Santiago, 07 de Octubre de 1991.- Considerando: Que, las autoridades de la Universidad del Bío-Bío requieren disponer en forma permanente de vehículos motorizados que les permita desempeñarse en sus múltiples funciones docentes, administrativas, culturales, deportivas, de difusión y de investigación; Y, Visto: Lo dispuesto en el Decreto Ley No. 799, de 1974; DFL No. 12-2345, de 1979; Dictamen No. 36.835, de 1982 de la Contraloría General de la República; Oficio RECT No. 2494 de 03.07.91 de Rector de la Universidad del Bío-Bío; y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
