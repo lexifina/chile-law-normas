@@ -1,0 +1,1 @@
+Artículo décimo quinto.- Para el otorgamiento de las diversas prestaciones contempladas en este Reglamento, especialmente en Provincias, se faculta a la Dirección de Previsión de Carabineros de Chile para celebrar los convenios que estime necesarios con personas naturales o jurídicas de Derecho Público o privado.
