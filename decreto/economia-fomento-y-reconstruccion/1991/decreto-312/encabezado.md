@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA DE SOCIEDAD AGRICOLA SACRO LTDA.
+Núm. 312.- Santiago, 26 de Julio de 1991.- Visto: Artículos 1° y 3° del Decreto Ley No. 799 de 1974, modificado por el DFL No. 12-2.345 de 1979, del Ministerio del Interior; Circular No. 9.277 de 1975 y Resoluciones N°s. 600 de 1977 y 1.050 de 1980, todas de la Contraloría General de la República, Oficio Ord. No. 05142 de 1991, de la Corporación de Fomento de la Producción, y antecedentes que se acompañan.
+Considerando:
+Que, la Sociedad Agrícola SACRO Ltda., filial de CORFO, ha adquirido un vehículo para ser destinado a prestar servicios indispensables en las actividades relativas al manejo y explotación del Banco Ganadero que SACRO Ltda. mantiene en la X y, especialmente en la XI Región del país. Que, es necesario autorizar la circulación del vehículo, en días inhábiles y liberado de la obligación de usar el disco distintivo, en atención a que este vehículo será destinado a la fiscalización y revisión de animales constituidos en garantía prendaria y en visitas destinadas a detectar desaparecimiento de ganado.
+Decreto:
