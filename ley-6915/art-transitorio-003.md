@@ -1,0 +1,1 @@
+Art. 3° Los jornales de empleados y obreros de la Superintendencia de la Casa de Moneda y Especies Valoradas se aumentarán con una gratificación anual de estímulo que determinará el Presidente de la República y que no excederá, en total, de 50 por ciento.

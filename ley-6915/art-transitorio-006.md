@@ -1,0 +1,1 @@
+Art. 6° Suprímense de la Ley de Presupuestos vigentes las cantidades que se consultan para atender a los gastos de representación de los Ministros y Subsecretarios de Estado; con excepción de las que se refieren al Ministro y Subsecretario de Relaciones Exteriores.
