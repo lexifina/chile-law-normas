@@ -1,0 +1,1 @@
+Artículo único.- En atencion a los servicios prestados por don Luis Bascuñan Santa María, como agregado a la policía de Valparriso, con ocasión de la catástrofe de 16 de agosto de 1916, se le abonan, por gracia, y para los efectos de su retiro, cinco años de servicios.
