@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Juan Hamilton Depassier, Ministro de Minería.- Maximiliano Cox Balmaceda, Ministro de Agricultura, subrogante.- Jorge Jiménez de la Jara, Ministro de Salud.- Carlos Ominami Pascual, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud.- Iván Valenzuela Rabi, Subsecretario de Minería.
