@@ -1,0 +1,2 @@
+1º. Prohíbese la circulación por calle Ejército entre las calles Pintora Elsa Martin y Padre Harter, de la ciudad de Puerto Montt, en el sentido sur norte (tránsito de subida) y en el período comprendido entre las 7:30 horas y las 19:30 horas, de todo vehículo, exceptuados aquellos que presten servicios de locomoción colectiva urbana, vehículos de emergencia, camiones recolectores de basura y vehículos destinados a las faenas que motivan esta prohibición.
+2º. La presente resolución regirá por un plazo de 45 días a contar de su publicación en el Diario Oficial.
