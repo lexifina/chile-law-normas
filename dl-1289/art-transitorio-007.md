@@ -1,1 +1,0 @@
-Artículo 7º.- Las normas sobre organización, funcionamiento, atribuciones y dependencia de los Juzgados de Policía Local continuarán vigentes mientras una ley no determine un nuevo régimen para estos tribunales.
