@@ -1,0 +1,1 @@
+Artículo único.- Declárase que los límites del Monumento Nacional Capilla con sus corredores adyacentes del Hospital San Juan de Dios, ubicado en la ciudad de Chillán, VIII Región del Bío-Bío, declarado tal por Ley N° 17.813, de 1972, son los siguientes: 53 metros de frente por Avenida Bernardo O'Higgins por 100 metros de fondo hacia el Oriente, formando un rectángulo.
