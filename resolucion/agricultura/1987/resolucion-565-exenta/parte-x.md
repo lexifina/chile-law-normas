@@ -1,3 +1,0 @@
-1.- Dispónese que los viveristas frutales deberán presentar una declaración de existencia de plantas frutales aptas para la venta dentro del año calendario. Esta declaración se presentará anualmente, hasta el 1° de Abril, en las Oficinas del Servicio Agrícola y Ganadero y en los formularios proporcionados por el mismo.
-2.- Los viveristas que utilicen sistemas de propagación de período corto, como es el caso de cultivo de meristemas, también deberán presentar una declaración de las plantas vendidas en la temporada anterior, desde el 1° de Abril del año anterior hasta igual fecha del año en que se presenta la declaración del número precedente.
-3.- En el caso de incumplimiento de esta norma se aplicarán las sanciones legales pertinentes.
