@@ -1,0 +1,2 @@
+Artículo único. Concédese, por gracia, a doña Ana María Elisa Martínez Ruiz, viuda del ex marinero de la Armada Nacional, don Mario Fernando Valenzuela Palomera, serie Q-4875, el derecho a obtener pensión de montepío en conformidad a lo dispuesto en los artículos 43 y 44 del D.F.L. Nº 209, de 1953.
+El gasto que demande el cumplimiento de esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.

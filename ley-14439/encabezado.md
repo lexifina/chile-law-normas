@@ -1,0 +1,4 @@
+Ley núm. 14,439
+CONCEDE, POR GRACIA, A DOÑA ANA MARIA ELISA MARTINEZ VIUDA DE VALENZUELA EL DERECHO A OBTENER PENSION DE MONTEPIO EN LAS CONDICIONES QUE INDICA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
