@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo para Prevenir y Tratar la Violencia Intrafamiliar y Consolidar la Familia", que podrá usar también el nombre "O.N.G. Valórate", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 361, con fecha 2 de agosto de 2002, en la Notaría Pública de Santiago, de don Humberto Santelices Narducci.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
