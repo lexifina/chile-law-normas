@@ -1,0 +1,1 @@
+Artículo segundo: Los contribuyentes constituidos en mora de pagar las prestaciones señaladas en el artículo anterior, quedarán obligados además, al pago de los reajustes e intereses en la forma señalada en los artículos siguientes, sin perjuicio de las sanciones que pueda aplicarles el Juzgado de Policía Local.
