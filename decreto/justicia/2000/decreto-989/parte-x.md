@@ -1,0 +1,1 @@
+1.- Rectifíquese el decreto supremo Nº 476, de 15 de mayo de 2000, aún sin publicar en el Diario Oficial, que concedió personalidad jurídica a la entidad denominada ''Instituto de Fomento Pesquero'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, en el sentido de que su domicilio será la provincia de Valparaíso, Quinta Región de Valparaíso.
