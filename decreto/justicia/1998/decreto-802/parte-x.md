@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Iglesia Biblíca Bautista de La Serena'', con domicilio en la provincia de Elqui, Cuarta Región de La Serena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de septiembre de 1997, y 1 de julio de 1998, otorgadas ante el Notario Público de La Serena, don Jaime Morandé Miranda.
