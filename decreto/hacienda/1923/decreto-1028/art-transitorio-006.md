@@ -1,0 +1,1 @@
+Art. 6.o Mientras se dicta la lei que organiza las rentas municipales, la contribución sobre valores mobiliarios establecida en el artículo 40, se aplicará a la atencion de los servicios municipales de las comunas en que dicha contribucion se devengue.
