@@ -1,0 +1,3 @@
+Modifícase el decreto supremo Nº 1.448, de 5 de Noviembre de 1981, del Ministerio de Justicia, que aprobó el texto del estatuto tipo al cual podrán ceñirse los Clubes Deportivos del país que soliciten el otorgamiento del beneficio de personalidad jurídica, en los siguientes términos:
+1.- Sustitúyese en el artículo 35, en su parte final, la expresión "tres años", por la de "cinco años".
+2.- Reemplázase el artículo 37 por el siguiente nuevo artículo 37: "El Directorio deberá sesionar por lo menos una vez al mes. El Directorio sesionará con la mayoría absoluta de sus miembros y sus acuerdos se adoptarán por la mayoría absoluta de los asistentes, decidiendo, en caso de empate, el voto del que preside".
