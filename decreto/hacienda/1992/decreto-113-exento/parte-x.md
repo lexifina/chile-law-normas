@@ -1,0 +1,1 @@
+Confiérese el Patrocinio del Gobierno a la Feria de Material Didáctico y Equipamiento Escolar, FERMADI '92, organizada por la Federación de Institutos de Educación, que se llevará a efecto en Santiago, entre los días 10 al 13 de septiembre de 1992, en el Gimnasio del Liceo Alemán (Pío Nono con Bellavista).
