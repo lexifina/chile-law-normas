@@ -1,0 +1,1 @@
+Artículo Segundo: Autorízase al Sr. Alcalde de la I. Municipalidad de Puerto Varas para usar privativamente en el desempeño de sus funciones el vehículo individualizado en el artículo anterior, el cual podrá guardar en su domicilio particular adoptando los resguardos correspondientes.
