@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULO EN TERMINOS QUE SEÑALA
+Santiago, 28 de mayo de 2003.- Hoy se decretó lo que sigue:
+Núm. 957 exento.- Visto: El oficio Ord. Nº 106, de 11 de febrero de 2003, del señor Gobernador Provincia de Huasco; lo dispuesto en los artículos 1º y 3º del decreto ley Nº 799, de 1974 y sus modificaciones, del Ministerio del Interior; el oficio Nº A 0779, de 5 de diciembre de 2001, del Sr. Ministro del Interior; el decreto supremo Nº 19, de 2001 del Ministerio Secretaría General de la Presidencia y la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55 y sus modificaciones, de la Contraloría General de la República, y
+Considerando: Que para el mejor cumplimiento de las funciones propias del señor Gobernador inherentes al quehacer del Gobierno Provincial de Huasco, en las tareas que le corresponde realizar dentro y fuera del área jurisdiccional de la provincia y en especial aquellas que se extienden más allá de las horas hábiles y en fines de semana o días festivos,
+D e c r e t o:
