@@ -1,0 +1,3 @@
+Artículo sexto: Facúltase, en el caso de los menores Joaquín Jesús Albarrán Fredes y Aillén Valeria Soto Soto, a doña Patricia de las Nieves Fredes Alvarado, Rut. 7.810.762-6; en el caso de la menor Javiera Ignacia Donoso Mallea, a doña Domitila de las Nieves Mallea Villarroel, Rut. 9.566.038-K, madre de la beneficiaria; en el caso de los menores Leonardo Andrés, Ricardo Adolfo y Boris Eugenio Durán Espinoza, a doña Marta Orlanda de Lourdes Espinoza Araya, Rut.
+7.871.295-3, madre de los beneficiarios; en el caso de los menores Francisco Ismael y Jorge Patricio Orellana Castillo, a doña Gladys Janet Castillo Castro, Rut.
+8.992.167-8, madre de los beneficiarios, para cobrar la pensión en su representación.

@@ -1,0 +1,1 @@
+Artículo tercero: Concédese, por gracia, a cada una de las siguientes personas: Rosa Aurora Bianchi Parraguez, Rut. 3.180.046-3; Gabriel Guido Bignami Rayo, Rut. 5.021.561-K, una pensión equivalente al 75% de un ingreso mínimo mensual.
