@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Apoyo y Ayuda al Enfermo Bipolar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de diciembre de 2002 y 2 de julio de 2003, otorgadas ante el Notario Público de Viña del Mar, don Luis Enrique Tavolari Oliveros.
