@@ -1,0 +1,1 @@
+Artículo 1°.- El personal en actividad o en retiro o las personas que gocen de montepío, que a la fecha de la promulgación de esta ley estuvieren gozando de una remuneración superior a la que ella fija, continuarán percibiéndola. La diferencia que resultare se pagará en planillas suplementarias.
