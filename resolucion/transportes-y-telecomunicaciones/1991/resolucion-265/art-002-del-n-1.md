@@ -1,0 +1,5 @@
+Artículo 2°.- Las operaciones de este servicio se clasifican en porteo de desembarque y porteo de embarque.
+1. Porteo de Desembarque:
+Este servicio incluye el recibo de las eslingas desde la nave en el gancho de la grúa, de la pluma o de otros elementos, el depósito de la carga en tierra, su movilización con elementos mecánicos o manuales hasta el lugar del almacenamiento para la mercancía en tránsito a Bolivia; su separación por marcas, su pesaje unitario si fuera procedente, su arrumaje y su entrega a la Agencia Aduanera de Bolivia y posteriormente, dejándola sobre la plataforma del carro, camión o vehículo que se haya dispuesto para el retiro definitivo de la carga.
+2. Porteo de Embarque:
+Este servicio incluye la desestiba de la carga desde los carros, camiones o vehículos que la han transportado hasta el lugar de depósito correspondiente al sitio de atraque de la nave, su paletización si procediere, su arrumaje, confección de las eslingas y su movilización hasta el gancho de la grúa para su entrega a bordo o hasta el pie de los elementos de la nave.
