@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la República del Paraguay para Evitar la Doble Tributación en Relación con el Transporte Internacional Aéreo y Terrestre, suscrito el 20 de octubre de 1992; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
