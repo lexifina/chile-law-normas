@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República para que invierta hasta la cantidad de ciento cuarenta y siete mil seiscientos pesos ($ 147,600) en la construccion total del primer pabellon del edificio destinado al funcionamiento de la Casa de Correccion de Mujeres de Santiago.
