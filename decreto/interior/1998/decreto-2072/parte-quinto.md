@@ -1,0 +1,1 @@
+Artículo quinto: La pensión de gracia que se concede a la menor Daniela Viviana Paredes González, se pagará hasta los 18 ó 23 años, siendo requisito indispensable para su cobro, que al comienzo de cada año lectivo acredite ser alumna regular de un plantel educacional.
