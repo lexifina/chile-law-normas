@@ -1,0 +1,1 @@
+1° Apruébase la modificación del Plan Regulador Comunal de La Florida, aprobado por D.S. N° 663 de fecha 20 septiembre de 1968, del Ministerio de Vivienda y Urbanismo en conformidad al Plano LF-PSO-95 confeccionado por la Dirección de Obras Municipales de La Florida y su Ordenanza, que por la presente Resolución se aprueba.
