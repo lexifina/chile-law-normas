@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Alvaro García Hurtado, Ministro Secretario General de la Presidencia.- Carlos Cruz Lorenzen, Ministro de Transportes y Telecomunicaciones.- Michelle Bachelet Jeria, Ministra de Salud.- Jaime Ravinet de la Fuente, Ministro de Vivienda y Urbanismo.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Eduardo Dockendorff Vallejos, Subsecretario General de la Presidencia.
