@@ -9,6 +9,7 @@ FORMACION DE LAS LEYES
 SESIONES DEL CONGRESO
 CAPITULO V Presidente de la República
 MINISTROS DE ESTADO
+CAPITULO VI Tribunal Constitucional y Tribunal Calificador de Elecciones
 CAPITULO VI Tribunal Calificador de Elecciones
 CAPITULO VII Poder Judicial
 CAPITULO VIII Gobierno Interior del Estado
