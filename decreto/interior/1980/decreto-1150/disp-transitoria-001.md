@@ -1,0 +1,1 @@
+DISPOSICIONES TRANSITORIAS {PRIMERA-VIGESIMANOVENA} PRIMERA.- Mientras se dictan las disposiciones que den cumplimiento a lo prescrito en el inciso tercero del número 1° del artículo 19 de esta Constitución, continuarán rigiendo los preceptos legales actualmente en vigor.
