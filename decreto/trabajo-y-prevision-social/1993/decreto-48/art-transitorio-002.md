@@ -1,0 +1,1 @@
+Artículo 2°.- Dentro del plazo de los 90 días, contados, desde la fecha de publicación de este decreto el Ministerio de Educación Pública deberá implementar las medidas a que se refiere el artículo 16 de este Reglamento.
