@@ -1,0 +1,1 @@
+Artículo único.- Declárase que doña Avelina i doña Amalia Ferreira, hijas del sarjento-mayor de la época de la Independencia, don Pablo Ferreira, han tenido derecho a gozar de los beneficios de la lei de 22 de setiembre de 1890, que mejoró las pensiones de montepío militar, desde la fecha en que aquella lei se puso en vijencia.
