@@ -1,0 +1,1 @@
+ARTICULO 2.o- Los interesados a que hace referencia el artículo 4.o de esta ley tendrán un plazo de 90 días, a contar de la publicación de ella en el Diario Oficial, para cumplir con las exigencias que se señalan en el mismo artículo.
