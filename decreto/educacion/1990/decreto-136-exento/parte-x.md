@@ -1,0 +1,2 @@
+Por decreto supremo exento de Educación No. 136 de 18 de abril de 1990, se ha aprobado, a contar del año escolar 1990, a la Escuela F No. 60 de Desarrollo Artístico de Antofagasta, un plan especial de estudio para el 1er. y 2° ciclo de Educación General Básica, el que se aplicará en todos los cursos simultáneamente.
+Además, se aprueban programa de estudio para las asignaturas que se señalan y cursos que se indican del Plan Complementario y del Plan Optativo.
