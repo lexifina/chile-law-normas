@@ -1,0 +1,1 @@
+Art. 5.o Los profesores que a la fecha de este decreto-lei desempeñaren un número de horas de clase superior a los máximum fijados en los artículos 6 y 15, solo gozarán de la actual remuneracion por las horas de exceso.
