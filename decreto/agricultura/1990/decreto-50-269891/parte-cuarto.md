@@ -1,0 +1,1 @@
+ARTICULO CUARTO: Apruébanse los planos en que se encuentran especificados los 7 sectores de la Reserva que se crea mediante el presente decreto, los que quedarán archivados en la Corporación Nacional Forestal y en el Ministerio de Bienes Nacionales.
