@@ -1,0 +1,1 @@
+Artículo segundo.- En los casos en que el capital de la feria disminuyere a una cantidad inferior al mínimo previsto por la ley, la Dirección General del Crédito Prendario y de Martillo cancelará el permiso de funcionamiento, sin perjuicio de que el Presidente de la República pueda otorgarlo nuevamente si el capital fuere repuesto a satisfacción de dicha Dirección General.

@@ -1,0 +1,1 @@
+Artículo séptimo.- Las ferias pondrán a la vista del público, con la debida anticipación, los productos destinados a subastarse, bien acondicionados, organizados por lotes y cada uno de éstos con sus respectivos números.
