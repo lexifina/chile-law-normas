@@ -1,1 +1,1 @@
-Artículo Transitorio.- Mientras se constituye el Consejo a que se refiere el artículo 5°, el Consejo del Servicio estará integrado por las mismas personas que actualmente forman parte del Directorio y sesionará con un quórum de cuatro de sus miembros.
+Artículo transitorio Mientras se constituye el Consejo a que se refiere el artículo 5°, el Consejo del Servicio estará integrado por las mismas personas que actualmente forman parte del Directorio y sesionará con un quórum de cuatro de sus miembros.
