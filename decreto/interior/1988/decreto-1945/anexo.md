@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de Municipalidades Departamento Legal Cursa con alcance decreto No. 1.945, de 1988, del Ministerio del Interior.
+N° 13.200.- Santiago, 22 de Mayo de 1989. Esta Contraloría General ha tomado razón del decreto del epígrafe, que nombra Alcalde de la Municipalidad de Litueche a don Venancio Echeverría Pino, haciendo presente que le afecta la incompatibilidad establecida en el artículo 172 del Estatuto Administrativo y por lo tanto deberá efectuar la opción que prevé ese precepto por cuanto consta en los Registros de esta Contraloría General que percibe una pensión de retiro, en su calidad de ex oficial de la Armada, de acuerdo con el artículo 166 letra g) del DFL 1 de 1968, de Guerra cuyo texto refundido, coordinado y sistematizado se encuentra en el decreto No. 148, de 1987, del Ministerio de Defensa, Subsecretaría de Guerra que fija el Estatuto del Personal de las Fuerzas Armadas.
+Transcríbase a la Contraloría Regional del Libertador General Bernardo O'Higgins.
+Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro del Interior Presente
