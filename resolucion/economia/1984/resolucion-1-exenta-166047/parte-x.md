@@ -1,0 +1,6 @@
+1.- Nómbrase como miembros de la comisión liquidadora de la Cooperativa de Vivienda y Servicios Habitacionales Los Loros Ltda., de La Ligua, a los señores Luis Tucapel Jara Farías, Martín Contreras Díaz y la señora Carmen Escobillana Surhoff, en reemplazo de los anteriores miembros de la citada comisión, los señores Reinaldo Calvo Apablaza, Julio René Sánchez Muñoz y Luis Alfredo Orrego Cabrera.
+2.- Concédese la comisión liquidadora como plazo para el cumplimiento de sus funciones el comprendido entre la publicación en el DO de esta resolución y hasta el 30 de junio de 1985.
+3.- Los honorarios de la comisión liquidadora se someterán a lo dispuesto en el DS N° 1-232, de 1982, de este Ministerio.
+4.- La liquidación se practicará conforme a las normas establecidas en la resolución exenta N° 1-767, de 1982, del Departamento de Cooperativas de la Subsecretaría de Economía, Fomento, y Reconstrucción.
+5.- Los miembros salientes deberán entregar a los nuevos integrantes de la comisión toda la documentación y bienes de la cooperativa y el estado de situación de la entidad a la fecha del reemplazo, mediante inventario levantado ante Notario.
+6.- Los miembros de la comisión liquidadora estarán sujetos en el ejercicio de sus mandatos a las responsabilidades civiles y penales que legalmente correspondan.
