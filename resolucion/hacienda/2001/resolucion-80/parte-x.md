@@ -1,0 +1,2 @@
+Modifícase, a contar del 8 de agosto de 2001, la tasa de interés corriente para operaciones reajustables en moneda nacional determinada en el Certificado Nº 2001/8, de esta Superintendencia, publicado en el Diario Oficial de 7 de agosto de 2001, en cuanto dicha tasa queda reemplazada por la de 6,59% anual.
+En consecuencia, desde la misma fecha la tasa de interés máximo convencional para operaciones reajustables en moneda nacional, es de 9,89% anual.-
