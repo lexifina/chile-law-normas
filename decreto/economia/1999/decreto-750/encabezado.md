@@ -1,0 +1,6 @@
+RECTIFICA DECRETO Nº 43/99, QUE PRORROGA LAS FORMULAS TARIFARIAS PARA LA EMPRESA DE SERVICIOS SANITARIOS LO PRADO S.A.
+Núm. 750.- Santiago, 22 de diciembre de 1999.- Visto: Lo dispuesto en el decreto con fuerza de ley Nº 70, de 1988, del Ministerio de Obras Públicas y sus modificaciones contenidas en la ley Nº 19.549; el decreto supremo Nº 453, del 12 de diciembre de 1989, modificado por decreto Nº 109, del 10 de marzo de 1998, ambos del Ministerio de Economía, Fomento y Reconstrucción; el artículo 10º de la ley Nº 10.336; la ley Nº 18.902, el decreto supremo del Ministerio de Economía, Fomento y Reconstrucción Nº 454/94 y el decreto del Ministerio de Economía, Fomento y Reconstrucción Nº 43/99.
+Considerando:
+Que, en el decreto Nº 43/99, que prorrogó las fórmulas tarifarias de la Empresa de Servicios Sanitarios Lo Prado S.A., se incurrió en un error de hecho, por una parte, al omitir el cargo fijo correspondiente a grifos contra incendio ubicados en propiedades particulares, sin derecho a consumo y, por otra, al considerarse como coeficiente a5 del polinomio de indexación IN5 el valor 0,33, en vez de considerar 0,32.
+Que, en estas circunstancias, se hace necesario rectificar en el decreto lo señalado anteriormente.
+D e c r e t o:
