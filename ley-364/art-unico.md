@@ -1,0 +1,1 @@
+ARTICULO UNICO. Renuévase por dos años la autorizacion conferida al Presidente de la República por lei del 1.° de Febrero de 1888 para que proceda a vender en pública subasta los terrenos fiscales formados por el nuevo malecon de Valparaiso.
