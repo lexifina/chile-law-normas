@@ -1,0 +1,3 @@
+1.- Rebájese a contar del primer semestre del año 2004 la tasa vigente que se aplica a las patentes municipales desde el 5 por mil al 2,5 por mil del capital propio a los contribuyentes cuyo capital propio sea superior a 67.000.- UTM y que tengan su casa matriz en la comuna de Cochamó.
+2.- Publíquese el presente decreto alcaldicio en el Diario Oficial con una anticipación de a lo menos seis meses del inicio del año calendario en que debe entrar en vigencia la nueva tasa.
+3.- Notifíquese el presente decreto alcaldicio a los jefes de los Departamentos de Administración y Finanzas y Rentas y Patentes comerciales del municipio por el Secretario Municipal.
