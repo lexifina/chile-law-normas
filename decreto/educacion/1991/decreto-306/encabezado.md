@@ -1,0 +1,3 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA, EN CONDICIONES QUE SEÑALA, PERTENECIENTE A LA SUBSECRETARIA DEL MINISTERIO DE EDUCACION
+Núm. 306.- Santiago, 26 de Agosto de 1991.- Considerando: Que, las autoridades del Ministerio de Educación deben desarrollar múltiples funciones de tipo administrativas, financieras, de control y tomar contacto permanente con las comunidades escolares, para lo cual necesitan contar con vehículos motorizados para el traslado en forma oportuna y expedita; y, Visto: Lo dispuesto en el Decreto Ley No. 799, de 1974; DFL No. 12-2345, de 1979; Dictamen No. 36.835, de 1982 de la Contraloría General de la República; y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
