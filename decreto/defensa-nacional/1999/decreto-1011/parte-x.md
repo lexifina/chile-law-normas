@@ -1,0 +1,3 @@
+Modifícase el decreto supremo (Av.) Nº 499, de 31.ago.1994, que aprobó el Reglamento de Almacenes de Venta Libre o Duty Free Shop, en los siguientes términos:
+Agrégase al artículo 6º el siguiente inciso segundo:
+''La modificación de los espacios ya concesionados, que afecte su ubicación dentro del Aeropuerto y la extensión de la superficie de los recintos destinados a los Almacenes de Venta Libre, será autorizada por resolución emitida conjuntamente por la Dirección General de Aeronáutica Civil y la Dirección Nacional de Aduanas. Dicha modificación no podrá disminuir las superficies concesionadas de conformidad a las bases de la propuesta''.
