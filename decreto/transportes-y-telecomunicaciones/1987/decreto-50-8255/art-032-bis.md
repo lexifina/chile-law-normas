@@ -1,0 +1,1 @@
+Artículo 32º bis Cuando se aplique lo establecido en el artículo 9º bis, la Subsecretaría de Telecomunicaciones podrá asignar numeración de la zona primaria en la que se encuentre ubicado el centro de conmutación asociado al equipo telefónico rural, para que la respectiva concesionaria los utilice dentro de su zona de servicio.
