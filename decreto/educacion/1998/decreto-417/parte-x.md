@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por un período de dos años, a contar del 23 de agosto de 1998 el nombramiento de la señora Ana Rosa Romo Ramírez, como representante del Colegio de Periodistas de Chile A.G. ante el Consejo de Calificación Cinematográfica.
