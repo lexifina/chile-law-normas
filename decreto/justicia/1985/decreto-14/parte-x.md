@@ -1,0 +1,2 @@
+Acéptase la renuncia presentada a sus funciones como miembro del Consejo de Estado, por don Francisco Bulnes Sanfuentes, designado en su calidad de ex Diplomático con categoría o rango de Embajador, por decreto N° 961, de 23 de septiembre de 1982.
+Desígnase en reemplazo de don Francisco Bulnes Sanfuentes, a don Enrique Valenzuela Blanquier, en su calidad de ex Diplomático con categoría o rango de Embajador.
