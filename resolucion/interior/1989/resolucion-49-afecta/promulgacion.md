@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden del Presidente de la República.- Dr. Hernán Sudy Pinto, Intendente Regional dé Tarapacá.- Rosa Amelia Theoduloz Dell'Aquila, Secretaria, Intendencia Regional de Tarapacá.
