@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo, Educación, Investigación y Cultura Ekosol", que podrá usar también el nombre, "O.N.G. Ekosol", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº1.800, con fecha 3 de julio de 2002, y las escrituras públicas de fechas 24 de octubre de 2002 y 11 de marzo de 2003, otorgados ante la Notario Público de Valparaíso, doña María Ester Astorga Lagos.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
