@@ -1,0 +1,2 @@
+Se declara disuelta la Cooperativa Agrícola de Colonización El Cisne Limitada, a contar del 24 de Septiembre de 1983, en atención a lo expuesto en el considerando 2° de la presente resolución.
+La comisión liquidadora nombrada por la Junta General Extraordinaria aludida en el considerando final, deberá hacerse cargo ante Ministro de Fe de toda la documentación, bienes, útiles y enseres con que cuenta la cooperativa.
