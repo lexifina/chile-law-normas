@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el diario de Aysén y en el Diario Oficial y archívese.- Mario J. Kompatzki Contreras, ministro Corte Apelaciones de Coyhaique.- Hernán Valencia Gutiérrez, Intendente XIa. Región Aysen.- Juan Araya vergara, Contralor Regional Aysén.
