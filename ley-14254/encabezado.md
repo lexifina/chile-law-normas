@@ -1,0 +1,4 @@
+Ley Núm. 14,254
+CONCEDE, POR GRACIA, AL EX CAPITAN DE CARABINEROS DE CHILE, SEÑOR SERGIO MASCAYANO CARVACHO, EL DERECHO DE REAJUSTAR SU PENSION DE JUBILACION
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
