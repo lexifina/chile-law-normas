@@ -1,0 +1,1 @@
+Prorrógase, para el año 1991 la vigencia de la Ordenanza Local sobre Derechos Municipales por permisos, concesiones y servicios, aprobada por el decreto exento No. 31-A de fecha 05 de Febrero de 1990.
