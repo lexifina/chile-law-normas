@@ -1,0 +1,1 @@
+Desígnase a contar desde esta fecha y por período de dos años, al señor Patricio Muñoz Paris, Coronel de Aviación, como representante de la Fuerza Aérea de Chile ante el H. Consejo de Calificación Cinematográfica.
