@@ -1,0 +1,8 @@
+APRUEBA TEXTO ACTUALIZADO DE ORDENANZA DE COBRO DE
+DERECHOS POR SERVICIO DOMICILIARIO DE RETIRO DE BASURAS
+Núm. 8.- Panquehue, 20 de enero de 1997.- Vistos: Estos antecedentes, las Actas del Concejo Municipal Nros. 009 del 15 de enero de 1997 y 010 del 16 de enero de 1997; en uso de las facultades y atribuciones que me confieren la Ley 18.695 Orgánica Constitucional de Municipalidades, lo dispuesto en la Ley 19.380 y los Artículos 7º, 8º y 9º del D.L. 3.063 modificado
+por la Ley Nº 19.388; la Primera Sentencia de Proclamación de fecha 15 de noviembre de 1996 del Tribunal Electoral Quinta Región Valparaíso, que declara Alcalde Definitivamente Electo al
+Sr. René Ahumada Ortega; el Acta de Constitución del Concejo Municipal de fecha 6 de diciembre de 1996; en uso de las facultades y atribuciones que me confiere la Ley 18.695, Orgánica Constitucional de Municipalidades, modificada por la Ley 19.130 y lo dispuesto en el Decreto Nº 314 de fecha 9 de diciembre de 1996, que nombra Alcalde.
+Considerando: 1. Que el Artículo 7º del D.L. 3.063, modificado por la Ley 19.388 publicada en el Diario Oficial de 30 de mayo que permite a los municipios cobrar un derecho trimestral por el servicio domiciliario de aseo por cada vivienda o unidad habitacional, local, oficina, quiosco y sitio eriazo. Que de conformidad a la citada disposición se faculta a los municipios para fijar tarifas diferencias, determinadas sobre bases generales y objetivas para ciertos usuarios que requieran mayor frecuencia en la extracción de basura.
+D e c r e t o:
+1º Apruébase, el siguiente texto actualizado de Ordenanza de Cobro de Derechos por Servicio Domiciliario de Retiro de Basuras:
