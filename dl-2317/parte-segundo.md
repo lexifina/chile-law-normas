@@ -1,0 +1,2 @@
+Artículo segundo.- Amplíase la jornada de trabajo de los trabajadores en general de los días 21, 22, 23, 24 y 25 de Agosto de 1978 en un quinto de la respectiva jornada diaria, ampliación que se hará efectiva inmediatamente después de la jornada ordinaria de trabajo de cada uno de los citados días.
+Esta ampliación de jornada sólo tendrá por objeto la recuperación del tiempo no trabajado correspondiente al feriado que aquí se dispone y no constituirá trabajo extraordinario para ningún efecto legal.
