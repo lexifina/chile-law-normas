@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Escuela Básica Vilma Aliaga Calderón", a la Escuela Básica G N° 101 de la localidad de El Durazno, comuna de Las Cabras, provincia de Cachapoal, VI Región del Libertador General Bernardo O'Higgins.
