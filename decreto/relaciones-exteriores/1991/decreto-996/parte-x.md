@@ -1,0 +1,2 @@
+1. Apruébase las Medidas de Conservación adoptadas por la Comisión para la Conservación de los Recursos Vivos Marinos Antárticos N°s. 2/III; 3/IV; 4/V; 5/V; 6/V; 7/V; 13/VIII; 14/VIII; 15/VIII; 16/VIII; 17/VIII; 18/IX; 19/IX; 20/IX; 21/IX; 22/IX; 23/IX; 24/IX; 25/IX; 26/IX; 27/IX y 28/IX.
+2. El Ministerio de Relaciones Exteriores dispondrá la publicación en el Diario Oficial de las Medidas de Conservación a que se refiere el número 1 del presente decreto.
