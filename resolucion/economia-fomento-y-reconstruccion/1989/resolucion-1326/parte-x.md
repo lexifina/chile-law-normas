@@ -1,0 +1,5 @@
+Por Resolución No. 1.326, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a Pesquera Iber Chile S.A.; R.U.T. No. 96.535.8706. domiciliada en Santiago para ampliar actividades pesqueras en orden a operar la nave Iber I.
+Se fija como área de operación de la nave individualizada precedentemente, las aguas interiores ubicadas al sur del paralelo 47° L.S.
+La nave Iber I en el área de pesca autorizada, podrá extraer los siguientes recursos hidrobiológicos: Cojinoba del sur, Congrio colorado, Congrio dorado, Congrio negro, Merluza del sur, Merluza de cola, Merluza de tres aletas, Raya, Brótula, Cabrilla española, Chancharro, Lenguado ojos chicos, Lenguado ojos grandes, Marrajo o tiburón, Pejegallo, Reineta, Róbalo, Tollo y Pulpo.
+La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales o reglamentarias vigentes o que se establezcan.
+Déjase sin efecto la Resolución Nº 1.004 de 09 de agosto de 1989, de esta Subsecretaría.
