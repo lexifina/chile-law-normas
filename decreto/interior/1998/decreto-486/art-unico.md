@@ -1,0 +1,1 @@
+Artículo único: Declárase Evento de Interés Nacional la IX Jornada Nacional de Prevención de Riesgos de Accidentes y Salud Ocupacional, IX Jornapraso 98, que organiza el Consejo Nacional de Seguridad, y que se realizará los días 7, 8 y 9 de octubre próximo, en el Centro de Convenciones Diego Portales de esta ciudad.
