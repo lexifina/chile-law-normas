@@ -1,0 +1,1 @@
+Artículo décimo.- Copia de los planos de servidumbre señalados en el artículo tercero de este decreto, los que son expresamente aprobados, como asimismo del plano general de obra, de la memoria explicativa de la misma y de los demás antecedentes técnicos, que pasan a formar parte del presente decreto, quedarán archivados en la Superintendencia de Electricidad y Combustibles.

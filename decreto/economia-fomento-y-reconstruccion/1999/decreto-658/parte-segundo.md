@@ -1,0 +1,1 @@
+Artículo segundo.- Las modificaciones señaladas no varían los aspectos básicos de diseño establecidos para el proyecto original, como tampoco varía el monto de la inversión, ni el cronograma de trabajo definido en el decreto supremo Nº 584 de 1998, del Ministerio de Economía, Fomento y Reconstrucción.
