@@ -1,1 +1,0 @@
-Artículo 16°.- Los Tribunales Especiales de Expropiaciones Agrarias creados por la ley N° 15.020, continuarán en sus funciones hasta que el Presidente de la República declare legalmente instalados los que se crean por la presente ley.
