@@ -1,0 +1,2 @@
+1.- Extíngase, conforme a lo dispuesto en el
+artículo 23°, letra e), de la Ley No. 18.168, de 1982, la Concesión de Servicio Público Telefónico otorgada a la Cooperativa de Consumo de Energía Eléctrica Osorno Limitada, para la Décima Región, mediante Decreto Supremo No. 3, de fecha 12 de Enero de 1983, del Ministerio de Transportes y Telecomunicaciones, por no iniciar los servicios dentro del plazo establecido en el decreto de concesión.
