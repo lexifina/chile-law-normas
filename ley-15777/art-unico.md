@@ -1,0 +1,2 @@
+Artículo único.- Auméntase, por gracia, a la suma de doscientos escudos mensuales, la pensión de que actualmente disfruta doña Vilma Scheggia viuda del ex parlamentario, don Andrés Walker Valdés, en virtud de la ley N.o 13.608, de fecha 17 de Noviembre de 1959.
+El mayor gasto que demande el cumplimiento de la presente ley, se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
