@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para permutar con la Municipalidad de Chillan la casa que actualmente ocupa la Intendencia con el predio que posee dicha corporacion en la Plaza de Armas de esa ciudad, con el objeto de construir en el solar indicado la Casa Consistorial de la provincia.
