@@ -1,0 +1,1 @@
+Artículo único: Delégase en el Ministro de Minería la facultad de suscribir bajo la fórmula "Por orden del Presidente de la República" los decretos supremos relativos a concesiones de energía geotérmica, regulados en la ley Nº 19.657.
