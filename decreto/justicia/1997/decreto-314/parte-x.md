@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para la Rehabilitación y Protección del Paciente Esquizofrénico de Valdivia" la que podrá usar también la sigla "Coresval", con domicilio en la provincia de Valdivia, Décima Región de los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de noviembre de 1995, 24 de enero y 6 de marzo de 1997, otorgadas ante el Notario Público de Valdivia, doña Carmen Podlech Michaud.
