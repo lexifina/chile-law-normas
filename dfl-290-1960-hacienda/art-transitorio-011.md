@@ -1,0 +1,1 @@
+Artículo 11.o No obstante lo establecido en el artículo 29.o, los empleados y obreros que, a la fecha de publicación de la presente ley, estén efectos a regímenes de previsión distintos al de la Caj Nacional de Empleados Públicos y Periodistas continuarán afectos al régimen de previsión que toman.
