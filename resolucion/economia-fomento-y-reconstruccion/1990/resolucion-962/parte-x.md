@@ -1,8 +1,0 @@
-Por Resolución No. 962 de 08 de Agosto de 1990 de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don Alejandro Jorge Feddersen Thomas, R.U.T. N°7.021.691-4, domiciliado en la ciudad de Puerto Montt, Angelmó No. 2148, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el sector denominado Pichiquillaipe, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 5.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 2129 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice A Latitud 41° 32' 51,00" S Longitud 72° 45' 21,00" W
-Vértice B Latitud 41° 32' 52,00" S Longitud 72° 45' 19,00" W
-Vértice C Latitud 41° 32' 54,00" S Longitud 72° 45' 22,00" W
-Vértice D Latitud 41° 32' 55,00" S Longitud 72° 45' 20,00" W
-El alga será adquirida de centros de cultivo autorizados.
-La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
-Declárase la caducidad de la Resolución No. 456, de 1990, de esta Subsecretaría, que autorizó al peticionario para desarrollar actividades pesqueras de cultivo de algas del género Gracilaria, en el mismo sector a que se refiere el presente Extracto, de conformidad a lo establecido en el artículo 6° del Decreto No. 175, de 1980, del Ministerio de Economía, Fomento y Reconstrucción
