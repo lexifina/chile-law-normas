@@ -1,0 +1,3 @@
+1º.- Amplíase la autorización para ejercer como Laboratorio o Entidad de Certificación de Productos de Gas, otorgada por Resolución Exenta de SEC Nº696 de fecha 04-12-85 al Centro de Estudios, Medición y Certificación de Calidad, CESMEC Ltda., para que mediante los procedimientos general o especial de certificación y en las direcciones acreditadas ante esta Superintendencia certifique "Conexiones metálicas flexibles".
+2º.- La presente autorización será válida para ejercer con la infraestructura humana y física evaluada por la Superintendencia y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes.
+3º.- La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
