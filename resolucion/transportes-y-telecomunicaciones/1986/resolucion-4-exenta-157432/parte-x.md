@@ -1,0 +1,1 @@
+Por Resolución Exenta N° 4 de fecha 03 de Enero de 1986, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la V Región se autoriza a Héctor Arroyo Sanhueza para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
