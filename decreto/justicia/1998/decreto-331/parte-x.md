@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Centro de Capacitación y Desarrollo Económico Social", la que podrá usar también el nombre de "O.N.G. Cecades", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 2423, con fecha 5 de noviembre de 1997, ante el Notario Público de Santiago, don Osvaldo Pereira González.
