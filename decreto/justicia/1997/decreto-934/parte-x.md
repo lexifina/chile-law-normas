@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Gestión de Derechos de Obras Audiovisuales y Teatrales de Chile", que también podrá usar la sigla de "GESATCH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 18 de marzo de 1996, 9 de junio y 22 de septiembre de 1997, otorgadas en la Notaría Pública de Santiago, de don Eduardo Pinto Peralta.
