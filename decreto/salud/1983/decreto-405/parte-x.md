@@ -61,6 +61,23 @@ xiamfetamina
 TMA dl-3,4,5-trime
 toxi-a-metilfe
 niletilamina
+4 - MTA -metil-4-metiltiofe
+etilamina
+ETRIPTAMINA 3-(2-aminobutil)
+indol
+N-hidroxi MDA (±) - N- [? -metil-
+3,4-(metilendioxi)
+fenetil]
+hidroxilamina
+MDE, N-etil MDA (±) - N-etil - -
+metil -3,4-
+(metilendioxi)
+fenetilamina
+METCATINONA 2-(metilamino)-1-
+fenilpropan-1-ona
+4-METILAMINOREX (±) -cis-2-amino-4-
+metil-5-fenil-2-
+oxazolina
 Las sales de las sustancias enumeradas en esta Lista y toda sustancia alucinógena o de efectos nocivos análogos
 DROGAS: LISTA II
 AMFETAMINA (+-) -2-amino-1-fenilpropano y
@@ -96,6 +113,13 @@ FENTERMINA &,&-dimetilfenetilamina
 MAZINDOL 5-(p-clorofenil)- 2,5 -
 dihidro-3H-imidazo
 {2,1-&} isoindol-5-ol
+2-CB 4-bromo-2,5 dimetoxi
+fenetilamina
+AMINEPTINA (ácido 7 - [(10,
+11-dihidro 5 H -
+dibenzo [a, d]
+ciclohepteno-5 il)
+amino] heptanoico)
 Las sales de las sustancias enumeradas en esta Lista, siempre que la existencia de esas sales sea posible.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE". \
 DROGAS: LISTA III
@@ -292,5 +316,16 @@ QUAZEPAM 7 - cloro - 5 -
 (2,2,2 - trifluoroetil)
 - 1,4 - benzodiazepina
 - 2 - tiona
+GHB Acido gama-hidroxibutirico
+ZOLPIDEM N,N,6- trimetil-2-p-
+tolilimidazol
+[1,2-alfa] piridina-
+3- acetamida
+AMINOREX 2-amino-5-fenil-2-
+oxazolina
+MESOCARBO (imina de 3-(alfa-
+metilfenetil)-N-
+(fenilcarbamoil)
+sidnona)
 Las sales de las sustancias enumeradas en esta lista.
 La condición de venta de los productos farmacéuticos que contengan estas drogas y sus sales es mediante "RECETA MEDICA RETENIDA".
