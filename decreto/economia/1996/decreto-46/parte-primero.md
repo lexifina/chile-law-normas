@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a la empresa Gas de Chile S.A., Rut: 96.694.400-5, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas natural de red, en la zona Sur-Oeste del Gran Santiago, definida más adelante, en las comunas de Peñaflor, Maipú, Cerrillos, Estación Central, Pedro Aguirre Cerda, Lo Espejo y San Bernardo.
