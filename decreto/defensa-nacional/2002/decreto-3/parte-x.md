@@ -1,0 +1,1 @@
+Acéptase la renuncia a contar desde el 11 de enero de 2002, a su cargo de Director de Previsión (Grado 3), de la E.U.S., de la Dirección de Previsión de Carabineros de Chile, presentada por el señor Coronel (R) de Carabineros don Lionel Nicomedes Acuña Faúndez (RUN Nº 4.470.072-7), en el carácter de no voluntaria.
