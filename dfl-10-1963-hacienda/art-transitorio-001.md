@@ -1,0 +1,1 @@
+Artículo 1.o transitorio. - Dentro del plazo de cuarenta y cinco días, contados desde la vigencia del presente decreto, las instituciones a que se refieren las letras e) y f) de su artículo 1.o deberán enviar las ternas para las designaciones pertinentes.
