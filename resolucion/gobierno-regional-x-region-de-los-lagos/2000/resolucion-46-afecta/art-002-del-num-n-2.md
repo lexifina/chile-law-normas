@@ -1,0 +1,2 @@
+Artículo 2: Incorpórese en la Ordenanza Local, Artículo 23, Zonas Z-2 y Z-5, punto C. "Normas específicas de subdivisión predial y edificación" a continuación de "Vivienda", lo siguiente:
+"En conformidad con lo dispuesto en el Artículo 7.2.6. de la Ordenanza General de Urbanismo y Construcciones DS. 47 (V. y U.) de 1992, podrán ejecutarse los loteos DFL Nº 2 en predios con una superficie mínima de 2.500 m²."
