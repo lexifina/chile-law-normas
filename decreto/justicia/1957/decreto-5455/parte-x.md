@@ -1,0 +1,1 @@
+1.o Concédese personalidad jurídica a la "Fundación Federico W. Schwager", con domicilio en Valparaíso, y 2.o Apruébanse los estatutos por los cuales se ha de regir dicha fundación, en los términos de que da testimonio la escritura pública otorgada ante el notario de Valparaíso don Carlos Calderón Cousiño, con fecha veintitrés de Septiembre de mil novecientos cincuenta y siete.
