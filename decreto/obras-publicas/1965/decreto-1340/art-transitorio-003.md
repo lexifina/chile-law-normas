@@ -1,1 +1,0 @@
-Art. 3°- Para los efectos de lo dispuesto en el artículo 18 se entenderá que, durante los primeros treinta días siguientes a la extinción del actual Registro General de Contratistas, los proponentes que se encontraban inscritos en él cumplen con la exigencia de dicho artículo.
