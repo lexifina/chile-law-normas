@@ -1,6 +1,6 @@
 1º Llámase en la Región de Tarapacá a postulación a subsidios para viviendas nueva básica, D.S. 62 (V. y U.) de 1984, y subsidios para viviendas progresivas, D.S. 140 (V. y U.) de 1990, I etapa modalidad privada, a todos aquellos interesados que reúnan los requisitos y acreditación exigidas por la resolución exenta Nº253 (V. y U.) publicada en el Diario Oficial del 17 de febrero de 1997, y sus posteriores modificaciones, en los programas, condiciones y plazos siguientes:
 Plazo para formalizar la postulación, complementación y/o actualización de la información desde el 1º de septiembre hasta el 12 de septiembre de 2003, ambas fechas inclusive.
-Cierre temporal de inscripciones en el Registro Unico: desde el 13 de agosto al 17 de agosto de 2003, ambas fechas inclusive.
+Cierre temporal de inscripciones en el Registro Unico: desde el 13 de septiembre al 17 de septiembre de 2003, ambas fechas inclusive.
 REQUISITOS Y CONDICIONES GENERALES PARA EL LLAMADO:
 a) Antecedentes personales del postulante y su grupo familiar (individual o colectivo).
 b) Ser postulante hábil (estar inscrito en el Registro Unico, con Encuesta CAS II vigente en el caso de postulación a Programa Subsidio Vivienda Progresiva I etapa modalidad privada).
