@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cultural y Científica Opus Humanitatis", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de febrero y 1º de septiembre de 1997, ambas otorgadas ante el Notario Público de Santiago, don Rubén Galecio Gómez.
