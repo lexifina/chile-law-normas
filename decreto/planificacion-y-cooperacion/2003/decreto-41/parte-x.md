@@ -1,0 +1,3 @@
+1°.- Nómbrase a contar del 8 de abril de 2003 a don Manuel Iván Gutiérrez Cortés (RUT N° 9.434.577-4), profesional, en el cargo de Secretario Regional Ministerial, grado 4° de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Antofagasta (Antofagasta).
+2°.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3°.- Impútese el gasto que demande este decreto a la partida 21-01-01, subtítulo 21-01, "Personal de Planta", y 21-02, "Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación y Cooperación (Serplac II Región).
