@@ -1,0 +1,2 @@
+Anótese, Regístrese, Tómese Razón, Comuníquese y Publíquese en el Diario Oficial.- Por Orden del Presidente de la República. Germán Molina Valdivieso, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo para su conocimiento, saluda atentamente Ud., Roberto Pliscoff Vásquez, Subsecretario de telecomunicaciones.
