@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto la resolución Afecta N° J-007, de fecha 26 de marzo de 1986, de la Intendencia de la X Región "Los Lagos", por haberse dado de baja el vehículo municipal al cual dicha Resolución se refiere.
