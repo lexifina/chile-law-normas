@@ -1,0 +1,1 @@
+1º.- Modifícase la resolución Nº 1.263 del 18 de junio de 1999, de este Ministerio de Salud, que aprobó el enriquecimiento del producto alimenticio cereal para el desayuno "Basisc 4" de Nestlé Chile S.A., en el sentido de reemplazar la cantidad de calcio autorizada, la cual era de "132 mg, por porción de 30 gramos", por "240 mg por porción de 30 gramos de producto".
