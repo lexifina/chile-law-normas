@@ -1,4 +1,0 @@
-MODIFICA DECRETO Nº 267, DE 1998, QUE ESTABLECE DISPOSICIONES SOBRE PLACAS PATENTES DE TAXIS
-Núm. 101.- Santiago, 23 de julio de 1999.- Visto: Lo dispuesto en el D.S. Nº267 de 1998, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, y del Ministerio de Justicia, modificado por el D.S. Nº25 de 1999, de los mismos Ministerios; los artículos 3º y 4º del D.S. Nº53 de 1984 y artículo 72 del D.S. Nº212 de 1992, ambos del Ministerio de Transportes y Telecomunicaciones; el artículo 46 de la ley Nº18.290; y lo establecido en el artículo 32 Nº8 de la Constitución Política de la República, y
-Considerando: Que, con motivo de la sustitución de las placas patentes de taxis a que se refieren los decretos supremos números 267 y 25 citados en el Visto, se hace necesario adecuar los procedimientos destinados a garantizar en esta materia una tramitación ágil y expedita a los usuarios,
-D e c r e t o:
