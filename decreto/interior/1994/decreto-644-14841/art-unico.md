@@ -1,0 +1,1 @@
+Artículo único.- Desígnase a contar de la fecha del presente decreto a don Luis Bork Vega, como miembro de la Junta de Vigilancia del Casino Municipal de Viña del Mar, cargo vacante por renuncia del Sr. Juan Andueza Silva que lo detentaba la que se acepta por este acto.
