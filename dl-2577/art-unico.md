@@ -1,0 +1,1 @@
+Artículo único.- Renuévase a contar del 5 de Abril del presente año, por 180 días, el plazo concedido al Presidente de la República por el artículo 45° del decreto ley N° 2.079, de 1977, renovado por el artículo 36° del decreto ley N° 2.341, de 1978.
