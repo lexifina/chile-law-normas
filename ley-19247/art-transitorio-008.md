@@ -1,0 +1,1 @@
+Artículo 8° Transitorio.- Para el año 1993, las fechas señaladas en los incisos primero y segundo del artículo 26 del decreto con fuerza de ley N° 5, de Educación, de 1992, serán el 30 de septiembre y el 25 de octubre, respectivamente.".
