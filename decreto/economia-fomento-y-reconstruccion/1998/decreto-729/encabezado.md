@@ -1,0 +1,4 @@
+PRORROGA VIGENCIA DE DECRETO Nº 640, DE 1998
+Núm. 729.- Santiago, 30 de diciembre de 1998.- Vistos: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República de Chile; los artículos 1º y 99º bis del D.F.L. Nº 1 de 1982 del Ministerio de Minería; el decreto supremo Nº 327 de 1997 del Ministerio de Minería, Reglamento de la Ley General de Servicios Eléctricos; el artículo 10 de la ley 10.336 y lo informado por la Comisión Nacional de Energía en el oficio Nº 1.141 del 29 de diciembre de 1998.
+Considerando: Que conforme a lo informado por la Comisión Nacional de Energía se mantienen las condiciones de abastecimiento en el Sistema Interconectado Central, que llevaron a la dictación del decreto supremo Nº 640 del 12 de noviembre de 1998, del Ministerio de Economía, Fomento y Reconstrucción.
+D e c r e t o:
