@@ -1,0 +1,2 @@
+FIJA VIAS DE ACCESO Y SALIDA A VEHICULOS QUE EFECTUAN SERVICIOS RURALES EN EL SECTOR URBANO DE GORBEA Núm. 253 exenta.- Temuco, 09 de Agosto de 1996.- Visto: El artículo 53° del D.S. N° 212/92, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio N° 490/96 de la I. Municipalidad de Gorbea, conductor del Oficio N° 424/96 de la Tenencia de Carabineros de Gorbea.
+R e s u e l v o:
