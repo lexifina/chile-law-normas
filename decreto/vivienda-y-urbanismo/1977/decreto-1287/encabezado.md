@@ -1,0 +1,4 @@
+APRUEBA PLANO SECCIONAL QUE MODIFICA EL PLAN REGULADOR COMUNAL DE QUILLOTA, EN EL SENTIDO DE CAMBIAR PARCIALMENTE EL DESTINO DE USO DE SUELO EN LA FORMA QUE SEÑALA
+Santiago, 15 de Diciembre de 1977.- Hoy se decretó lo que sigue:
+Núm. 1.287.- Visto: lo dispuesto en los artículos 2º y 9º de la ley N° 16.391, y 12º letra i), del decreto ley N° 1.305, de 1976; artículos 44º, 45º, 46º y 61º del D.S. N° 458, de Vivienda y Urbanismo, de 1975, Ley General de Urbanismo y Construcciones; artículo 550º, de la Ordenanza General de Construcciones y Urbanización, modificado por el D.S. N° 562, (V. y U.), de 28 de Octubre de 1976; decreto alcaldicio N° 94, de 30 de Marzo de 1976, de la I. Municipalidad de Quillota; oficio Ord. N° 293, de 31 de Diciembre de 1976, del Departamento de Desarrollo Urbano de la Secretaría Ministerial V Región; oficio Ord. N° 540, de 17 de Noviembre de 1977, de la División de Desarrollo Urbano, y demás antecedentes que se acompañan,
+Decreto:
