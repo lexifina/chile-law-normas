@@ -1,0 +1,1 @@
+Artículo 12. Cuando por razones de pendiente o diseño la edificación sea escalonada, la altura máxima de la edificación se medirá de acuerdo a lo establecido en los artículos 13 al 16 de la presente Ordenanza.

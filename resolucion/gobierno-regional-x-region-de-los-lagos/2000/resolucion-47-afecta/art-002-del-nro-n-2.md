@@ -1,0 +1,1 @@
+Artículo 2º. Las disposiciones contenidas en esta Ordenanza se refieren a las siguientes materias: - Límites urbanos; zonificación; usos de suelo; áreas de restricción; áreas de protección y resguardo; normas sobre urbanización y edificación; y vialidad estructurante.

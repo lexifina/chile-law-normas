@@ -1,0 +1,1 @@
+1. Apruébese la Modificación al Plan Regulador Comunal de Puyehue, Plan Seccional Bahía El Encanto, Lago Rupanco, en conformidad a lo indicado en la Memoria Explicativa, el Estudio de Factibilidad de Agua Potable y Alcantarillado, Ordenanza Complementaria y el Plano PRS-01/98 confeccionado a escala 1:2.000 por la I. Municipalidad de Puyehue.
