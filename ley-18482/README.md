@@ -1,6 +1,6 @@
 # Ley 18.482: NORMAS COMPLEMENTARIAS DE ADMINISTRACION FINANCIERA Y DE INCIDENCIA PRESUPUESTARIA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=29885&idVersion=1985-12-29>
-- Date: 1985-12-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de diciembre de 1985 (1985-12-29))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=29885&idVersion=1993-10-01>
+- Date: 1993-10-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de octubre de 1993 (1993-10-01))
 - Text layer: html
 - Units: 94
