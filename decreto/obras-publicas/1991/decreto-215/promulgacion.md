@@ -1,0 +1,2 @@
+Fiscal del Ministerio de Obras Públicas.
+DO 15.10.91 TEXTO DCTO 1991 MINISTERIO DE OBRAS PUBLICAS
