@@ -1,0 +1,3 @@
+Artículo 2° transitorio. Los Directores representantes de las Clases "B" y "C" terminarán en sus funciones el 31 de Diciembre de 1960.
+La primera elección conjunta para designarles reemplazantes, por el período comprendido entre el 1° de Enero de 1961 y el 31 de Diciembre de 1963 se efectuará antes del 15 de Diciembre de 1960, de acuerdo con las normas que se establezcan en los Estatutos.
+No obstante, si cualquiera de los Directores representantes de las acciones Clases "B" y "C" cesare en sus funciones por cualquier causa, antes de 31 de Diciembre de 1960, se le designará reemplazante hasta esa fecha por los mismos Bancos accionistas que, con su voto favorable, concurrieron a elegirlo.
