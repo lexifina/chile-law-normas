@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República, por el término de seis meses, para tomar a préstamo hasta la cantidad de quinientas mil libras esterlinas, por plazo que no exceda de un año.
