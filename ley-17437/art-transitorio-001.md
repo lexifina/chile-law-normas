@@ -1,0 +1,1 @@
+Artículo transitorio.- Las disposiciones de esta ley se aplicarán a los actualmente procesados, considerándose para ello el sueldo vital mensual, escala A), del departamento Santiago, vigente a la fecha de comisión del delito.".
