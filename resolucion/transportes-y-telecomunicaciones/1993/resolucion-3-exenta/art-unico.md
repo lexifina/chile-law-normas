@@ -1,0 +1,1 @@
+Artículo único: Prorrógase hasta el 15 de marzo de 1993, la obligación de portar el certificado de Inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros, para los buses y taxibuses que presten servicios de transporte de pasajeros en la Región Metropolitana a que alude la Resolución Exenta N° 975 de 1992 de esta Secretaría Regional.
