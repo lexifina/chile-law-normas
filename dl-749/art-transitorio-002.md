@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Las fechas desde las cuales se aplicará lo dispuesto en los incisos primero y segundo del artículo 1° y en el artículo 2° serán fijadas por resoluciones del Superintendente de Bancos, publicadas en el Diario Oficial.
