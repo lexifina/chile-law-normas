@@ -1,0 +1,1 @@
+ARTICULO UNICO. En atencion a los servicios prestados por el teniente coronel de ejército don Ambrosio Letelier, se le condonan las deudas que se han declarado en su contra por sentencias judiciales, en su carácter de jefe de la espedicion a Junin, hecha en el año 1881.
