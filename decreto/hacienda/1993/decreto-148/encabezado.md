@@ -1,0 +1,2 @@
+DECLARA INTERNACIONAL LA III EXPOSICION MUNDIAL PARA LA MINERIA LATINOAMERICANA, "EXPOMIN`94"
+Núm. 148 exento.- Santiago, 17 de Agosto de 1993.- Vistos: estos antecedentes; y teniendo presente: lo dispuesto en el Decreto N° 159, de 1979, del Ministerio de Hacienda, en los Decretos N°1.407, de 1991 y N°45, de 1992, del Ministerio del Interior y en la Resolución N° 55, de 1992, de la Contraloría General de la República, Decreto:
