@@ -1,0 +1,2 @@
+Anótese, tómese razón y comuníquese a la Intendencia Regional de Valparaíso, a la Gobernación Provincial del mismo nombre, a la I. Municipalidad de Viña del Mar, a la Unión Comunal de Juntas Vecinales de Viña del Mar y a la Asesoría Jurídica del Ministerio del Interior y publíquese en el Diario Oficial.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Ricardo García Rodríguez, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Alberto Cardemil Herrera, Subsecretario del Interior.

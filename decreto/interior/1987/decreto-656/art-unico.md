@@ -1,0 +1,1 @@
+Artículo único: La calle denominada "Subida el Niño", ubicada en la comuna de Viña del Mar, Gobernación Provincial de Valparaíso 5ª Región del mismo nombre, pasará a denominarse "14 Norte", por ser continuación de ésta, con lo cual dicha calle recibirá dicha denominación a lo largo de toda su extensión.
