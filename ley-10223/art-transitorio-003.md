@@ -1,0 +1,1 @@
+Artículo 3.o El Presidente de la República establecerá para cada cargo de profesional funcionario que preste servicios en las instituciones a que se refiere el inciso primero del artículo 2.o y que figuren en el Presupuesto de la Nación, el grado de acuerdo con la presente ley y el número de horas de trabajo que deberá cumplir.
