@@ -1,0 +1,1 @@
+Artículo quinto.- La inversión estimada por EcoGas S.A. para desarrollar el proyecto completo de Distribución de Gas Natural en la IX Región y que se materializará en el período señalado en el artículo siguiente, será de US$ 12.525.000.
