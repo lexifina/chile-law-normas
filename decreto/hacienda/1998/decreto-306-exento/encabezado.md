@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA ''PRIMERA EXPOSICION Y CONFERENCIA INTERNACIONAL DE DEFENSA NAVAL PARA LATINOAMERICA'', EXPONAVAL '98
+Núm. 306 exento.- Santiago, 7 de septiembre de 1998.- Vistos: la solicitud de la Sociedad Nacional de Agricultura-Federación Gremial- y sus antecedentes, y lo dispuesto en la ley Nº 11.534, en el decreto exento de Defensa Nº 17, de 1997, que otorga el Patrocinio del Ministerio de Defensa Nacional a la exposición Exponaval '98, a que se refiere el presente decreto, en el decreto de Hacienda Nº 159, de 1979, en el decreto de Interior Nº 654, de 1994 y en la resolución Nº 520, de 1996, de la Contraloría General de la República,
+D e c r e t o:
