@@ -1,0 +1,1 @@
+Tercero: La declaración de secreto o reserva efectuada precedentemente, producirá los efectos contemplados en el artículo 10 del D.S. Nº26, de 2001, del Ministerio Secretaría General de la Presidencia.
