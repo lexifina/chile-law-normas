@@ -1,0 +1,1 @@
+Artículo 4°.- Podrá descontarse de la remuneración de los funcionarios públicos la cuota ordinaria de la asociación que los agrupe y a la cual se encuentre afiliado. En todo caso, dichas asociaciones deberán ajustarse a lo dispuesto en el artículo 11, antes del 1° de Junio de 1979.
