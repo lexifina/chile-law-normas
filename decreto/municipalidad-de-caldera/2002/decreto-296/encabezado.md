@@ -1,0 +1,4 @@
+APRUEBA MODIFICACION Y PUBLICACION AL PROYECTO "MODIFICACION PLAN REGULADOR DE CALDERA, ZONAS U3ACB, R21A, R21B, R22, SECTOR PLAYA RAMADA"
+Núm. 296.- Caldera, 16 de julio de 2002.
+Vistos: El Dto. Nº 1.382 de fecha 24.08.01, publicaciones de fecha 27.08.01 y 04.09.01 Diario Chañarcillo, Ord. Nº 243 de Conama, Res. exenta Nº 82 de fecha 13.09.01, Ord. Nº 0077 de fecha 20.02.02, Conama, Res. exenta Nº 19 de fecha 06.02.02, memorándum Nº 70 Secretario Municipal en el cual se informa que se aprueba proyecto "Modificación Plan Regulador de Caldera, zonas, U3ACB, R21A, R21B, R22, Sector Ramada, Caldera", el Ord. Nº 801 de fecha 09.07.02 en el cual se informa favorablemente el plan en su versión actual y las atribuciones que me confiere la ley Nº 18.695 Orgánica Constitucional de Municipalidades, con sus modificaciones posteriores.
+D e c r e t o:
