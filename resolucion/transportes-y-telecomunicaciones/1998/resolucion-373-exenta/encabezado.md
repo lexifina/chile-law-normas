@@ -1,0 +1,3 @@
+AUTORIZA EMISION CONMEMORATIVA, CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y ESPECIES FILATELICAS QUE INDICA
+Núm. 373 exenta.- Santiago, 18 de marzo de 1998.- Visto y considerando: El DFL Nº10 de 1981, de Telecomunicaciones, el decreto de Interior Nº1.082 de 1971, la resolución exenta Nº1.279 de 1984, de esta entidad, la resolución exenta Nº520 de 1996, el Acuerdo de Directorio Nº114/97, que aprobó el Programa de la Emisión Postales para el año 1998 y entre otras, la emisión conmemorativa, ''150 años Natalicio Capitán Arturo Prat Chacón'' y en uso de las atribuciones que me confieren las resoluciones Nº233 de 1994 y Nº11 de 1996, ambas de la Empresa de Correos de Chile, dicto la siguiente,
+R e s o l u c i ó n:
