@@ -1,0 +1,1 @@
+Artículo único.- Modificase el artículo 1° del Decreto Exento N° 155, de 1997, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la cuota total de extracción que regirá durante 1997 para la pesquería del recurso Loco Concholepas concholedas de la V Región, ascenderá a la suma total de 605.000 unidades de la señalada especie.
