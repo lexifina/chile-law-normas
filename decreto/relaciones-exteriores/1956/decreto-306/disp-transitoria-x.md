@@ -1,0 +1,1 @@
+Artículo transitorio.- Mientras se organiza el Departamento de Soberanía y Límites del Ministerio de Relaciones Exteriores, la Comisión Chilena de Límites funcionará en el Instituto Geográfico Militar y los archivos y demás efectos de la Comisión, previo inventario, estarán a cargo de esta organización.
