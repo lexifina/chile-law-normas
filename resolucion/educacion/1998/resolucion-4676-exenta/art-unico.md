@@ -1,0 +1,11 @@
+Artículo único: Autorízase a la Corporación Privada de Desarrollo (Corpride) para que administre conjuntamente los aportes que recibe por los establecimientos que se indican a continuación, regidos en virtud del decreto ley Nº3.166 de 1980 y redistribuir los recursos entre ellos:
+- Instituto Superior de Comercio ''Alberto Blest Gana'' de Viña del Mar (Ex Liceo Comercial A Nº34).
+- Instituto Femenino Superior de Comercio ''Eliodoro Domínguez D.'' de Santiago (Ex Liceo Comercial A Nº29).
+- Instituto Superior de Comercio ''Diego Portales'' de Ñuñoa (Ex Liceo Comercial A Nº56).
+- Liceo Técnico ''Felisa Clara Tolup Zeiman'' de San Fernando (Ex A Nº19).
+- Liceo Politécnico ''Juan Terrier Dailly'' de Curicó (Ex A Nº1).
+- Liceo Politécnico ''Egidio Rozzi Sachetti'' de Constitución (Ex B Nº22).
+- Liceo Industrial ''San Agustín de Puñual'' de Chillán (Ex A Nº11).
+- Instituto Superior de Comercio ''Profesor Fernando Pérez Becerra'' de Chillán (Ex Liceo Comercial A Nº10).
+- Liceo Técnico de Chillán (Ex B Nº9).
+- Liceo Técnico de Concepción (Ex A Nº 29).
