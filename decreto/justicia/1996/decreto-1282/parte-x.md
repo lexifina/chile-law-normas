@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Rehabilitación Club de Leones Cruz del Sur", con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y la Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonios las escrituras públicas de fechas 14 de agosto de 1995 y 8 de octubre de 1996, otorgadas ante los Notarios Públicos de Punta Arenas, don Horacio Silva Reyes y don René Bobadilla López, Suplente del anterior, respectivamente.
