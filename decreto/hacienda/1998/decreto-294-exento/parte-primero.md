@@ -51,11 +51,7 @@ aduaneras.
 todo tipo de
 operaciones
 aduaneras.
-8.Puerto Patache Permanente
-todo tipo de
-operaciones
-aduaneras
-C. SUJETOS A LA JURISDICCION DE LA ADUANA DE TOCOPILLA:
+8.Puerto Patache Permanente todo tipo de operaciones aduaneras C. SUJETOS A LA JURISDICCION DE LA ADUANA DE TOCOPILLA:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Tocopilla Permanente Paso de personas y todo
 tipo de operaciones
@@ -120,11 +116,7 @@ de Atacama.
 15.Caleta Coloso Permanente Paso de personas y todo
 tipo de operaciones
 aduaneras.
-16. Sector Norte Permanente Paso de personas y
-Paso Jama
-23°13'20" S Operaciones de
-67°03'46" W importación de
-graneles gaseosos
+16. Sector Norte Permanente Paso de personas y Paso Jama 23°13'20" S Operaciones de 67°03'46" W importación de graneles gaseosos
 E. SUJETOS A LA JURISDICCION DE LA ADUANA DE CHAÑARAL:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Barquito Permanente Paso de personas y todo tipo
@@ -210,7 +202,7 @@ de Ventillo de admisión y salida temporal
 17.Paso Quebrada Fría Temporal Paso de personas y operaciones
 32°05'S de admisión y salida temporal
 70°21'W de ganado.
-G. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALPARAISO:
+18.Muelle Punta Chungo Permanente Paso de personas, Bahía de Conchalí Comuna de Los Vilos y rancho de naves G. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALPARAISO:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Quintero Permanente Paso de personas y
 operaciones de exportación
@@ -375,16 +367,9 @@ operaciones aduaneras.
 4.Aeropuerto Permanente Paso de personas y todo tipo
 Internacional de operaciones aduaneras.
 El Tepual
-5.Paso Carirriñe Permanente Paso de personas y
-operaciones
-39°47'S de admisión y salida
-temporal
-71°40'W de mercancías por
+5.Paso Carirriñe Permanente Paso de personas y operaciones 39°47'S de admisión y salida temporal 71°40'W de mercancías por
 turistas.
-6.Paso Huahum Permanente Paso de personas
-y todo tipo
-40°06'S de operaciones aduaneras.
-71°40'W
+6.Paso Huahum Permanente Paso de personas y todo tipo 40°06'S de operaciones aduaneras. 71°40'W
 7. Paso Pérez Rosales Permanente Paso de personas y
 operaciones
 41°04'S de admisión y salida
@@ -409,10 +394,7 @@ todo tipo
 43°35'S de operaciones
 aduaneras.
 71°45'W
-SUPRIMIDO
-13.Muelle en Permanente Paso de personas y
-Isla Quihua operaciones de
-exportación
+SUPRIMIDO 13.Muelle en Permanente Paso de personas y Isla Quihua operaciones de exportación
 Comuna de Calbuco de astillas y rancho
 de naves.
 Ñ. SUJETOS A LA JURISDICCION DE LA ADUANA DE COIHAIQUE:
@@ -458,11 +440,7 @@ Ribera Norte de operaciones aduaneras
 13.Paso Río Mosco Permanente Paso de personas y todo tipo
 48°29'S de operaciones aduaneras.
 72°33'W
-14.Paso Lago Permanente
-O'Higgins- tipo de operaciones
-San Martín aduaneras.
-48°31'S
-72°36'W
+14.Paso Lago Permanente O'Higgins- tipo de operaciones San Martín aduaneras. 48°31'S 72°36'W
 O. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO AYSEN:
 Punto Habilitado Habilitación Operaciones aduaneras
 1. Paso Chacabuco Permanente Paso de personas y todo tipo de
@@ -535,7 +513,4 @@ Antártico Chileno)
 21.Nuevo Puerto de Permanente Paso de personas y todo tipo
 Bahía Catalina de operaciones aduaneras.
 22.Isla Hornos Temporal Paso de personas''.
-23.Paso Monte Dinero Permanente Paso de personas y
-52°20'S operaciones de
-68°25'W importación de
-graneles gaseosos
+23.Paso Monte Dinero Permanente Paso de personas y 52°20'S operaciones de 68°25'W importación de graneles gaseosos
