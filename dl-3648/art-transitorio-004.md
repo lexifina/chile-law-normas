@@ -1,0 +1,1 @@
+Artículo 4°- Dentro del plazo de un año contado desde la publicación del presente decreto ley, se deberá llamar a concurso y proveer los cargos de secretarios y relatores de Corte de Apelaciones, así como los cargos de jueces y secretarios de juzgados de letras en lo civil, creados en el artículo 2° del presente decreto ley.
