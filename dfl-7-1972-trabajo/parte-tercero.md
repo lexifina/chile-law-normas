@@ -1,0 +1,1 @@
+Artículo tercero.- De acuerdo a lo dispuesto en el artículo 40º de la ley Nº 17.654 la fijación de esta nueva planta, para el personal en actual servicio, no hará perder las garantías establecidas en el inciso primero de la norma d) de dicho artículo.
