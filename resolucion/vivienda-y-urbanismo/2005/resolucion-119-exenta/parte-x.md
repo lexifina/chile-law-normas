@@ -7,8 +7,7 @@ Cierre Registro : del 26 al 31 de marzo
 2005.
 Modalidad : Arriendo o Comodato.
 1.B.- REQUISITOS DEL LLAMADO:
-1.- Acreditar inscripción Registro Serviu D.S.
-62/84, Título VI.
+1.- Acreditar inscripción Registro Serviu D.S. 62/84, Título VI.
 2.- Fotocopia Cédula de Identidad.
 3.- Podrán postular todos los inscritos en los Registros RUI.
 2.- Las soluciones habitacionales ofertadas son:
@@ -25,4 +24,7 @@ Avda. El 1 Entrega
 Arriendo o
 Comodato
 Esfuerzo Nº 0825
-Demás estipulaciones resolución extractada.-
+3 Linares Pobl. San Luis I, 1 Entrega
+Sor Odilia Martínez arriendo o
+Nº1062 comodato
+Demás estipulaciones resolución extractada.
