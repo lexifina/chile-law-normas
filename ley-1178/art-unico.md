@@ -1,0 +1,1 @@
+Artículo único.- Declárase, por gracia, que doña Adela Wood Arellano, hija del teniente-coronel de la independencia don Cárlos Wood, tiene derecho a percibir la pensión de montepío que le acordó la lei de 12 de agosto de 1875, en conformidad a la lei de 22 de setiembre de 1890.
