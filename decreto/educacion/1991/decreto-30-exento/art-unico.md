@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Lindorfo Montero Fuenzalida" a la Escuela Básica F No. 322 (Ex - Escuela No. 9) del Sector de La Orilla de Auquinco, comuna de Chépica, Provincia de Colchagua, VI Región del Libertador General Bernardo O'Higgins
