@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE LA SEÑORA JACQUELINE SAINTARD VERA Y DESIGNA EN EL CARGO DE SUBSECRETARIO DE MINERIA AL SEÑOR ISIDRO SOLIS PALMA
+Núm. 77.- Santiago, 1º de julio de 2002.- Visto: El decreto supremo Nº82 de 2000, del Ministerio de Minería; la renuncia presentada a S.E. el Presidente de la República, por la señora Jacqueline Saintard Vera, al cargo de Subsecretaria de Minería; lo dispuesto en el artículo 7º de la ley Nº18.834; en el artículo 32 Nº9 de la Constitución Política de la República de Chile; en la resolución Nº520 de 1996 y sus modificaciones posteriores, de la Contraloría General de la República,
+D e c r e t o:
