@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se rehabilita al ex-subteniente del batallon movilizado Maule, don Edelmiro de la Rosa, para que pueda tramitar su expediente de invalidez con arreglo a la lei de 22 de Diciembre de 1881.
