@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 757, DE 1998, MODIFICADO POR DECRETOS Nºs. 635, DE 1999 Y 747, DE 2000
+Núm. 358.- Santiago, 28 de diciembre de 2001.- Considerando:
+Que la ley Nº 19.774, de Presupuestos del Sector Público año 2002 que contempla la suma de $1.060.143.- miles, para la asignación de becas a estudiantes destacados que ingresen a carreras de Pedagogía, en la partida 09-01-02-25-33-135, glosa 08.
+Que, la ley establece que dicho programa deberá ejecutarse conforme al decreto supremo de Educación Nº 757 de 1998 y sus modificaciones.
+Que, para el desarrollo del Programa de Becas para alumnos destacados de Pedagogía durante el año 2002, se hace necesario modificar el decreto supremo de Educación referido en el considerando precedente, toda vez que el beneficio que se concede mediante el cuerpo legal antedicho está destinado a pagar aranceles, cuyos valores anualmente son modificados por las distintas instituciones de Educación Superior, considerando además, el ingreso de nuevos beneficiarios durante el año presupuestario a que se refiere la señalada ley, y Visto: Lo dispuesto en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile, la ley Nº19.774, glosa 08, de la partida
+09-01-02-25-33-135, decretos supremos de Educación Nºs. 757, 635 y 747 de 1998, 1999 y 2000, respectivamente, y la resolución Nº 520 de 1996 de la Contraloría General de la República, dicto el siguiente,
+D e c r e t o:
