@@ -1,0 +1,1 @@
+Anótese, comuníquese, infórmese a la Intendencia Regional y publíquese en el Diario Oficial de la República, transcríbase a las Direcciones y Departamentos Municipales y archívese.- Raúl B. Rojas Gutiérrez, Alcalde.- René Mieres Cáceres, Secretario Municipal.
