@@ -1,0 +1,3 @@
+1° Nómbrase, a contar del 1° de abril de 2000, a don Juan Carlos Torres Bustamante, RUT N°7.736.888-4, en el cargo de Secretario Regional Ministerial, grado 4° de la EUS, Planta de Directivos del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación, III Región Atacama (Copiapó).
+2° El señor Torres Bustamante asumirá en la fecha señalada sus funciones por razones impostergables de buen servicio.
+3° Impútese el gasto que demande el presente decreto al Item 21-01-01 Subtítulos 21-01 y 21-02, del Presupuesto del Ministerio de Planificación y Cooperación (Serplac III Región).
