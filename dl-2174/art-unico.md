@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el texto de la Declaración de Madrid, suscrita en esa ciudad el 19 de Septiembre de 1970, en la Conferencia de Ministros de Justicia de los países Hispano-Luso-Americanos y Filipinas.
