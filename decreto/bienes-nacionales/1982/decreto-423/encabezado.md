@@ -1,0 +1,8 @@
+DESAFECTA DE SU CALIDAD DE TAL A SECTOR QUE INDICA DE LA RESERVA FORESTAL "LAGUNA PARRILLAR", DE PUNTA ARENAS
+Núm. 423.- Santiago, 22 de Junio de 1982. Vistos: Estos antecedentes; lo informado por la División de Bienes Nacionales en oficio N° 824, de 26 de Mayo de 1982 y por el Ministerio de Agricultura, en oficio N° 200, de 12 de Mayo del mismo año;
+Teniendo presente:
+Que por D.S. N° 245, de 22 de Abril de 1977, del Ministerio de Agricultura, se creó en la comuna de Punta Arenas, XII Región de Magallanes y Antártica Chilena, la Reserva Forestal "Laguna Parrillar", de aproximadamente 20.814 hectáreas de superficie, con el objeto de preservar la flora y fauna autóctona de la zona;
+Que la Laguna Parrillar, ubicada dentro de la Reserva Forestal del mismo nombre, se ha constituido en la fuente de abastecimiento de agua potable para la industria y población de la ciudad de Punta Arenas, trabajándose actualmente en la conexión de dicha Laguna a la Planta de Filtros de la mencionada ciudad, solucionando así un problema que se arrastraba desde hacía varios años;
+Que dentro de la Reserva individualizada existe un sector denominado Tres Morros, de aproximadamente 2.400 hectáreas de superficie, el cual, en casi toda su extensión, pertenece a una subcuenca que no aporta aguas a la cuenca donde se encuentra, ubicada la Laguna Parrillar y cuyos recursos de flora y fauna se encuentran mejor representados en otras áreas de la unidad aludida;
+Que el Sector Tres Morros posee, por otra parte, un alto potencial de desarrollo turístico-deportivo de invierno;
+El Plano N° XII-R.F. 34, de la Corporación Nacional Forestal; y en virtud de lo dispuesto en el artículo 21° del D.L. N° 1.939, de 1977.
