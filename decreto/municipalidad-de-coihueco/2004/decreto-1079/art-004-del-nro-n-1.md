@@ -1,0 +1,2 @@
+Artículo 4º.- Queda estrictamente prohibido sacar árboles, efectuar podas y corte de ramas de todos los árboles y especies vegetales ubicados en lugares públicos de la comuna.
+Sólo por razones de seguridad sanitaria y otras que deberá calificar especialmente la Municipalidad, podrán hacerse podas, las que, en todo caso, serán ejecutadas o supervisadas exclusivamente por el departamento de aseo y ornato.

@@ -1,0 +1,2 @@
+Artículo 24º.- La Municipalidad podrá retirar la basura comercial o industrial que exceda de la cantidad señalada en el artículo 23º, previa solicitud de pago adicional de este servicio, por parte de los interesados.
+Los residuos industriales putrescibles, cuya recolección por el servicio municipal correspondiente que no sea sanitariamente objetable, deberán ser retirados desde el interior de los locales en que se producen.
