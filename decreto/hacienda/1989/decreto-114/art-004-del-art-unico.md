@@ -1,4 +1,3 @@
-ARTICULO 4°.- Cada Concurso comprenderá una serie de pronósticos sobre los resultados de no menos de trece eventos deportivos. La apuesta indicará, para cada uno de los eventos, los siguientes resultados posibles:
-a) triunfo de uno de los equipos;
-b) truunfo del otro; y
-c) empate.
+ARTICULO 4°.- Cada concurso comprenderá una serie de pronósticos sobre los resultados de eventos deportivos, los cuales podrán referirse a señalar: a) El triunfo de uno u otro de los participantes o empate, al término del primer tiempo o a la finalización del encuentro; b) El marcador final o resultado de los encuentros, y c) El participante que marque el primer tanto, de uno o varios encuentros. En esta alternativa se considerará como pronóstico válido que el encuentro termine empatado a "0", o sea que ninguno de los dos equipos anote gol alguno.
+Estas modalidades de pronósticos podrán aplicarse, conforme a la decisión de Polla Chilena de Beneficencia S.A., en forma separada o combinadamente, en los distintos concursos.
+Polla Chilena de Beneficencia S.A., determinará la modalidad con la cual se realizará cada concurso, dando a conocer las instrucciones que precisen la operatoria y frecuencia del juego, fijando el precio y las condiciones de la participación en él, y las demás que sean necesarias. En todo caso, cualquier modificación relacionada con las modalidades de pronósticos deberá ser informada y ampliamente divulgada con 30 días de anticipación a su aplicación y no podrá efectuarse más de dos modificaciones en un año calendario.
