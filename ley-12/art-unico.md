@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Los asignatarios forzosos del injeniero 1.° del blindado Blanco Encalda don Benjamin Trewhela serán considerados, por gracia, como si el citado injeniero hubiera muerto en el empleo de capitan de fragata.
