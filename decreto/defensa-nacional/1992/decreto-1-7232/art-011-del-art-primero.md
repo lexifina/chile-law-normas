@@ -1,0 +1,1 @@
+Artículo 11.- Cuando se ejecuten faenas de embarque o desembarque de materiales sólidos que se transporten a granel, se colocará entre la nave y el muelle o entre la nave y las embarcaciones que efectúen la carga o descarga, una planchada o encerado resistente de forma que impida la caída al agua del material desprendido durante la ejecución de la faena.

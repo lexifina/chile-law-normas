@@ -1,0 +1,1 @@
+Artículo 157.- El transporte de mercaderías conteniendo sustancias radiactivas, estará prohibido, a menos que se efectúe de conformidad con las disposiciones del Convenio Internacional para la Seguridad de la Vida Humana en el Mar y del Reglamento sobre Transporte de Mercaderías Peligrosas.

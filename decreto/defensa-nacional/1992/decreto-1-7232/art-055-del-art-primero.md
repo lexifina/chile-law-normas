@@ -1,0 +1,1 @@
+Artículo 55.- Los buques mencionados en el artículo anterior, deberán estar provistos de los medios adecuados para la limpieza de los tanques de carga y trasvase de lastre contaminado y de aguas de lavado de los tanques de carga a un tanque de decantación o una combinación de ellos, que cumpla con lo dispuesto en el artículo siguiente en cuanto a capacidad.

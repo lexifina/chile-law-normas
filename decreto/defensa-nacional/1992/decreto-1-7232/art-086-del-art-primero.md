@@ -1,0 +1,1 @@
+Artículo 86.- Las normas del presente capítulo se aplicarán a las naves y artefactos navales de pabellón nacional nuevos, de 200 toneladas de Registro Grueso o más, y a los de menos de 200 toneladas de Registro Grueso que transporten más de 10 personas, mientras naveguen en aguas sometidas a la jurisdicción nacional y en elta mar.

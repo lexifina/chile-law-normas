@@ -1,0 +1,1 @@
+Artículo 133.- Mientras opere una nave en un terminal marítimo, deberá haber entre ésta y el terminal un sistema de comunicaciones, con equipos de radiocomunicaciones independientes al equipo de la nave.

@@ -1,0 +1,1 @@
+Artículo 126.- Una vez realizadas las inspecciones y pruebas, a satisfacción de la Autoridad Marítima, se le expedirá un certificado de seguridad para operar dicho terminal, el cual se denominará "Certificado de Seguridad de Operación del Terminal".

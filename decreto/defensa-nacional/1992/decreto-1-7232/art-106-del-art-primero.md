@@ -1,0 +1,1 @@
+Artículo 106.- En las aguas sometidas a la jurisdicción nacional, se prohíbe el vertimiento de toda clase de desechos u otras materias en cualquier forma o condición, excepto en los casos expresamente autorizados por el Convenio sobre Prevención de la Contaminación del Mar por Vertimiento de Desechos y otras Materias, de 1972.

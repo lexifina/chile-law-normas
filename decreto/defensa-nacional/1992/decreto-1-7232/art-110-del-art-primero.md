@@ -1,0 +1,1 @@
+Artículo 110.- Los permisos para vertimiento sólo se concederán previo examen de todos los factores que figuren en el Anexo III, del "Convenio sobre Prevención de la Contaminación del Mar por Vertimiento de Desechos y otras Materias", de 1972, incluyendo los estudios previos de las características del lugar de vertimiento, según se estipula en las secciones B y C de dicho Anexo.

@@ -1,0 +1,1 @@
+Artículo 51.- Los petroleros existentes para productos petrolíferos, de 40.000 toneladas de peso muerto o más, podrán operar con tanques dedicados exclusivamente a lastre limpio, cuamdo no tengan instalados tanque de lastre separado. Los tanques dedicados a lastre limpio deberán cumplir con lo prescrito en el artículo 47.

@@ -1,0 +1,1 @@
+Artículo 122.- Todo material que se instale en el medio acuático, lecho o subsuelo marino, deberá tener protección a la corrosión. Cuando sea necesario protección catódica, ésta debe quedar colocada a más tardar 60 días después de la instalación de las cañerías conductoras.

@@ -1,0 +1,2 @@
+Artículo 103.- La Autoridad Marítima podrá autorizar la descarga de restos de comida previamente pasados por un desmenuzador o triturador, desde los artefactos navales dedicados a la exploración, explotación y tratamiento, en instalaciones costa afuera y desde toda nave que se encuentre atracada a éste, a menos de 500 mts. de distancia de las mismas.
+Para cualquier otro tipo de basura regirán las disposiciones del artículo 101.

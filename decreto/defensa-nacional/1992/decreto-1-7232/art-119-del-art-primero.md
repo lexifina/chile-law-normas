@@ -1,0 +1,1 @@
+Artículo 119.- Sin perjuicio de lo establecido en el artículo 117, la instalación del terminal marítimo deberá dar cumplimiento a las exigencias dispuestas por el Decreto Fuerza de Ley N° 340, de 1960, sobre Concesiones Marítimas y su reglamento.

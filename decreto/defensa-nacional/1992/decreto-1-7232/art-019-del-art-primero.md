@@ -1,0 +1,1 @@
+Artículo 19.- La Autoridad Marítima suspenderá la operación de toda nave o artefacto naval que ingrese o se encuentre en aguas sometidas a la jurisdicción nacional causando contaminación, o dispondrá el abandono de la nave o artefacto naval de dichas aguas hasta que se corrijan las causas que lo motivaron o cese el riesgo de contaminación.

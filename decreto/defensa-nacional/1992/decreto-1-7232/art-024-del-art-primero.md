@@ -1,0 +1,2 @@
+Artículo 24.- En aguas sometidas a la jurisdicción nacional, a las naves o artefactos navales extranjeros les serán aplicables las normas establecidas en los Capítulos 1°, 2°, 4°, 5° párrafo tercero, 6° y 7° de este título, en cuanto fueren pertinentes.
+Las naves, o artefactos navales extranjeros serán inspeccionados por la autoridad Marítima, cuando haya clara evidencia de deficiencias en su casco, estructura, máquinas o equipos destinados a evitar la contaminación de las aguas.

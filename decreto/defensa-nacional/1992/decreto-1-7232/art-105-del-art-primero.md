@@ -1,0 +1,1 @@
+Artículo 105.- Quedan también sometidas a las disposiciones del presente capítulo, las naves, artefactos navales y aeronaves extranjeras que carguen desechos con el fin de verterlos en aguas sometidas a la jurisdicción nacional.

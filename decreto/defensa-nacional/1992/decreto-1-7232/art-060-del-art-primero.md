@@ -1,0 +1,1 @@
+Artículo 60.- Cualquier avería en el dispositivo de vigilancia y control deberá detener en forma automática la descarga. Asimismo, el dispositivo deberá contar con un medio manual de detención de la descarga, para el caso de producirse averías. Tratándose de buques existentes, sólo les será exigible el medio manual de detención de la descarga.

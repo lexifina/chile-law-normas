@@ -1,0 +1,2 @@
+Artículo 12.- Toda nave o artefacto naval, nacional o extranjero, que ingrese a aguas sometidas a la jurisdicción nacional, deberá llevar a bordo un Plan de Emergencia de Lucha contra la Contaminación de las aguas por hidrocarburos, aprobado por la Administración.
+A solicitud de su armador o propietario, la Dirección General podrá aprobar los planes de emergencia de naves y artefactos navales extranjeros, si aquéllos no se encuentran aprobados por su Administración.

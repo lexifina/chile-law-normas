@@ -1,0 +1,2 @@
+Artículo 34.- Los residuos de hidrocarburos de toda nave o artefacto naval, cuya descarga no pueda efectuarse en conformidad con lo previsto en los artículos precedentes, serán retenidos a bordo y descargados en instalaciones de recepción aptas.
+En caso que no las hubiere, la Dirección General podrá autorizar su eliminación, por medios que no ocasionen daños o perjuicios o la contaminación de las aguas.

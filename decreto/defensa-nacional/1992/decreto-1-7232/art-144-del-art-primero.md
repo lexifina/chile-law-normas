@@ -1,0 +1,1 @@
+Artículo 144.- El Director General estará facultado para contratar los estudios necesarios para la prevención, control y eliminación de la contaminación de las aguas sometidas a la jurisdicción nacional.

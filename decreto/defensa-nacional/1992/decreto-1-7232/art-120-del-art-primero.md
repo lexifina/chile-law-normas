@@ -1,0 +1,1 @@
+Artículo 120.- El diseño, trazado y resistencia de las instalaciones de un terminal marítimo deberán ser proyectados en base a un estudio de ingeniería, realizado por un profesional especialista en tales construcciones.

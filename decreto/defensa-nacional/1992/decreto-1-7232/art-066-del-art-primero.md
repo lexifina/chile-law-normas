@@ -1,0 +1,1 @@
+Artículo 66.- Se exceptúan de lo dispuesto en el artículo anterior, aquellos buques provistos de tanques de lastre limpio o separado, en cuanto a las descargas provenientes de estos tanques, en los que se admitirán tuberías de descargas por debajo de la línea de flotación de acuerdo con el artículo 76.

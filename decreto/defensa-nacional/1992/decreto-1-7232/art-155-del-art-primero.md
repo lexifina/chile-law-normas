@@ -1,0 +1,1 @@
+Artículo 155.- El Capitán de la nave o artefacto naval nuclear, mientras dure su estadía en puerto, deberá vigilar permanentemente los niveles de actividad que deriven de los ingenios nucleares de a bordo. En caso de detectar niveles anormalmente altos, deberá comunicarlo de inmediato a la Autoridad Marítima, a fin de adoptar las medidas de emergencia adecuadas a la situación.
