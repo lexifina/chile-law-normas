@@ -1,0 +1,3 @@
+1.o Concédese personalidad jurídica al Club Radical Pedro Aguirre Cerda de Curepto", con domicilio en Curepto.
+2.o Apruébanse los estatutos por los cuales se h a de regir dicho club, en los términos de que dan testimonio las escrituras públicas otorgadas con fecha catorce de Octubre de mil novecientos cincuenta y cinco, ante el-notario de Curepto don Alberto Rodríguez Rodríguez, y con fecha veintidós de Febrero de mil novecientos cincuenta y seis, ante don Guillermo Ramírez Quintana, suplente del titular ya mencionado.
+3.o Se declara que dentro del local social podrá permitirse el expendio de bebidas alcohólicas únicamente a los socios del club.
