@@ -1,0 +1,1 @@
+Artículo 2°- La Dirección General de Aguas queda facultada para regularizar la situación de las obras de riego fiscales que no tengan reservas de agua vigentes a la fecha de promulgación del presente decreto con fuerza de ley, asimilándolas a las obras a que se refiere el artículo anterior.
