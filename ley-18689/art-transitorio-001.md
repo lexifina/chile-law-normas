@@ -1,0 +1,1 @@
+Artículo 1°.- Mientras no rija el nuevo Estatuto Orgánico del Instituto de Normalización Previsional, mantendrán su vigencia las normas aplicables a las instituciones previsionales fusionadas en todo lo que no se contrapongan con esta ley.
