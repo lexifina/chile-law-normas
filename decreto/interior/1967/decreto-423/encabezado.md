@@ -1,0 +1,4 @@
+MODIFICA EL DECRETO Nº 3.707, de 1955
+Santiago, 16 de Marzo de 1967.- S. E. el Presidente de la República decretó hoy lo que sigue:
+Núm. 423.- Considerando que la autoridad debe velar por la seguridad de los bienes y de la vida de los habitantes, tomando todas las disposiciones necesarias; siendo indispensable que el personal de empleados y obreros que prestan servicio en las Plantas de almacenamiento y llenado de cilindros con gas licuado, además de cumplir con las exigencias contenidas en las leyes del trabajo y reglamentos de aplicación, deben tener la aceptación previa de la Dirección de Servicios Eléctricos y de Gas, organismo técnico encargado por la Ley de Servicios de Gas de velar por la seguridad en las actividades de servicio público de distribución de gas y vista la atribución que me confiere el Nº 2 del artículo 72º de la Constitución Política del Estado.
+Decreto:
