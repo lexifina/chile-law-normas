@@ -1,0 +1,1 @@
+Decláranse Monumentos Históricos las ruinas de la fundición de metales de Huanchaca, provincia de Antofagasta, y la casa que fue del Sr. Mauricio Braun, ubicada en calle Magallanes N° 949, de la ciudad de Punta Arenas.
