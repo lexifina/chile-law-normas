@@ -1,0 +1,13 @@
+ESTABLECE PERIODO DE VEDA DE CONSERVACION EN LA ZONA DE LA DESEMBOCADURA DEL RIO HUASCO, PROVINCIA DE HUASCO, III REGION
+Santiago, 8 de Mayo de 1995.- Hoy se decretó lo que sigue:
+Núm. 27 exento.- Visto: Lo informado por el Director Regional del Servicio Agrícola y Ganadero III Región, mediante el Ordinario N° 850, de 1994 y lo dispuesto en la Ley de Caza N° 4.601; en el decreto supremo N° 133, de 1992, del Ministerio de Agricultura; en el DFL. N° 294, de 1960, Orgánico de esta Secretaría de Estado; en el decreto ley N° 3.485, de 1980, en el decreto supremo N° 868, de 1981, del Ministerio de Relaciones Exteriores; en la ley N° 18.755, modificada por la Ley N° 19.283; el decreto N° 186, de 1994, del Ministerio de Agricultura; el artículo 32°, N° 8, de la Constitución Política de la República, y
+Considerando:
+Que la zona de la desembocadura del río Huasco constituye uno de los escasos ambientes naturales para la reproducción y hábitat de numerosas especies de vida silvestre acuática de la III Región.
+Que existe gran interés por parte de la ciudadanía y de grupos con preocupación por la protección del medio ambiente de la III Región por conservar la fauna silvestre que habita las zonas acuáticas del delta del río Huasco.
+Que en la zona del delta del río Huasco han encontrado su hábitat numerosas especies de aves acuáticas migratorias, que deben ser protegidas en virtud de lo dispuesto en el "Convenio sobre la Conservación de Especies Migratorias de la Fauna Salvaje" y en la "Convención Relativa a las Zonas Húmedas de Importancia Internacional".
+Que en el cuerpo de agua del río Huasco encuentran su lugar de nidificación especies protegidas por la "Convención Relativa a las Zonas Húmedas de Importancia Internacional", y que dicho sitio se encuentra entre los lugares de preocupación del Buró Internacional para el Estudio de las Aves Acuáticas y los Humedales (IWRB).
+Que se ha detectado la extracción de aves y mamíferos en la zona, lo cual provoca una desvalorización de este hábitat natural, una disminución de la riqueza específica y un decrecimiento en las poblaciones silvestres.
+Que es deber del Estado velar por la conservación, protección y acrecentamiento de los recursos naturales.
+Que debido a la mantención de la temporada de caza en la zona, se pone en peligro a las poblaciones que presentan un alto grado de vulnerabilidad, cuya caza no está permitida, y que comparten el mismo hábitat, como son el Cisne de Cuello Negro, el Pitotoy, la Garza Cuca, el Huairavillo, Zambullidores y cinco especies de Taguas,
+Que un ambiente protegido de estas características se constituirá en un núcleo de reproducción de numerosas especies que se encuentran clasificadas bajo alguna categoría de amenaza a su supervivencia,
+Decreto:
