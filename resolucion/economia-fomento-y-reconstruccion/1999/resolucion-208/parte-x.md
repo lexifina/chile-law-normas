@@ -1,5 +1,0 @@
-Por resolución Nº 208, de 29 de enero de 1999, de esta Subsecretaría, autorízase a PESQUERA CORONEL S.A., para sustituir la nave ''Marnin'', autorizada para operar por resolución Nº 800 de 1996, por una nave en construcción, cuyas características náuticas son las siguientes: Eslora Total: 35.75; T.R.G. Internacional: 236.46; Cap. de bodega: 397.187 m3; Arte de pesca: Cerco.
-Fíjase como zona de operación de la nave reemplazante, individualizada precedentemente, el litoral de la III y IV regiones, donde podrá capturar con red de cerco, por fuera del área de reserva artesanal, el recurso Jurel Trachurus murphyi.
-Autorízase a la interesada la ampliación de actividades pesqueras con la nave reemplazante, con la cual podrá capturar en la misma área y con el mismo arte de pesca señalado, los siguientes recursos hidrobiológicos:
-Agujilla, Bacaladillo o mote, Bonito, Caballa, Cojinoba del norte, Sardina común.
-Déjase sin efecto la resolución Nº 800 de 1996 de esta Subsecretaría, que autorizó a la peticionaria para operar con la nave ''Marnin''.
