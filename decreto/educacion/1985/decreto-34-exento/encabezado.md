@@ -1,4 +1,4 @@
-AMPLIA DECRETO EXENTO N° 2, DE 1983, CORRESPONDIENTE AL CENTRO. DE FORMACION TECNICA "INSTITUTO JOHN KENNEDY, CENTRO DE ESTUDIOS Y CAPACITACION LIMITADA"
+AMPLIA DECRETO EXENTO N° 2, DE 1983, CORRESPONDIENTE AL CENTRO DE FORMACION TECNICA "INSTITUTO JOHN KENNEDY, CENTRO DE ESTUDIOS Y CAPACITACION LIMITADA"
 Núm. 34 exento.- Santiago, 08 de Febrero de 1985.- Considerando:
 Que el Centro de Formación Técnica "Instituto John Kennedy, Centro de Estudios y Capacitación Limitada" fue autorizado para funcionar por decreto exento de Educación N° 2, de 1983.
 Que el Centro de Formación Técnica "Instituto John Kennedy, Centro de Estudios y Capacitación Limitada", ha solicitado al Ministerio de Educación Pública, autorización de funcionamiento de nueva sede.
