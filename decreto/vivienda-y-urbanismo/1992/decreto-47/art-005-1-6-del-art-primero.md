@@ -14,12 +14,11 @@ g) Lista de todos los planos que conforman el expediente, debidamente numerados.
 6. Planos de arquitectura, que deberán contener:
 a) Ubicación del terreno dentro de la manzana con indicación de las vías y espacios públicos existentes más próximos.
 b) Emplazamiento de la edificación dentro del predio, con las indicaciones necesarias que permitan verificar el cumplimiento de las disposiciones sobre distanciamientos, líneas oficiales y adosamientos. Se deberá indicar además los accesos peatonales y vehiculares desde la vía pública, y los accesos especiales para personas con discapacidad.
-c) Planta general de todos los pisos, con indicación del destino de los diferentes locales y recintos.
+c) Planta general de todos los pisos, con indicación del destino de los diferentes locales y recintos. En estos planos se indicará la ubicación de los distintos conductos colectivos, tales como de ventilación ambiental, de evacuación de gases de la combustión y de basura, cuando corresponda.
 d) Elevaciones.
 e) Cortes verticales principales; y
 f) Planta de cubiertas.
-7. Memoria de cálculo de superficies edificadas, en base a lo dispuesto en el artículo 5.1.11. de la presente Ordenanza.
-8. Planos de estructura en duplicado y cálculos de estabilidad de la construcción, de acuerdo a lo señalado en el artículo 5.1.7. de la presente Ordenanza.
+7. Memoria de cálculo de superficies edificadas, en base a lo dispuesto en el artículo 5.1.11. de la presente Ordenanza. 8. Planos de estructura en duplicado y cálculos de estabilidad de la construcción, de acuerdo a lo señalado en el artículo 5.1.7. de la presente Ordenanza.
 9. Especificaciones técnicas que incluyan todas las partidas contempladas en el proyecto.
 10. Plano de cierro definitivo, cuando corresponda.
 11. Medidas de control y de gestión de calidad.
