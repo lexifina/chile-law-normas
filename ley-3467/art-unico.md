@@ -1,0 +1,1 @@
+Artículo único.- Las incompatibilidades establecidas en el artículo 3.° de la lei número 3,382, de 22 de Mayo del presente año, no rejirán para los empleados de la Intendencia i Gobernacion de la provincia de Tacna.
