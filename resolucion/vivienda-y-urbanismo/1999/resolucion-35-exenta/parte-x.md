@@ -38,7 +38,8 @@ estructura de acero, cubierta de
 acero, con instalaciones de agua
 potable, alcantarillado, gas y
 electricidad.
-OFERTA Nº 2 PROGRAMA DE VIVIENDA BASICA SERVIU ADULTO MAYOR
+OFERTA Nº 2
+PROGRAMA DE VIVIENDA BASICA SERVIU ADULTO MAYOR
 Comuna: Penco
 Número de Viviendas: 3 Deptos.
 Modalidad: Serviu
@@ -49,7 +50,8 @@ estructura de acero, cubierta de
 acero, con instalaciones de agua
 potable, alcantarillado,
 electricidad y gas.
-OFERTA Nº 3 PROGRAMA DE VIVIENDA BASICA SERVIU
+OFERTA Nº 3
+PROGRAMA DE VIVIENDA BASICA SERVIU
 Comuna: San Pedro de la Paz
 Número de Viviendas: 564 Departamentos
 Modalidad: Serviu
@@ -69,30 +71,36 @@ estructura de acero, cubierta de
 acero, con instalaciones de agua
 potable, alcantarillado,
 electricidad y gas.
-OFERTA Nº 4 PROGRAMA DE VIVIENDA BASICA ADULTO MAYOR
+OFERTA Nº 4
+PROGRAMA DE VIVIENDA BASICA ADULTO MAYOR
 Comuna: San Pedro de la Paz
 Número de Viviendas: 12 Departamentos
 Modalidad: Serviu
 Alternativa de Postulación: Individual
 Ubicación: Sector Michaihue
-Características Viviendas: Blocks Departamentos 4 pisos,
-estructura de acero, cubierta de
-acero, con instalaciones de agua
-potable, alcantarillado,
+Características Viviendas: Blocks Departamentos
+4 pisos, estructura de
+acero, cubierta de
+acero, con instalaciones
+de agua potable,
+alcantarillado,
 electricidad y gas.
-OFERTA Nº 5 PROGRAMA DE VIVIENDA BASICA SERVIU
+OFERTA Nº 5
+PROGRAMA DE VIVIENDA BASICA SERVIU
 Comuna: Quilaco
 Número de Viviendas: 14 Viviendas
 Modalidad: Serviu
 Alternativa Postulación: Individual-Colectiva
 Valor Promedio Vivienda: 312 U.F.
-Monto Subsidio: 140 U.F.
+Monto Subsidio: 180 U.F.
 Ahorro Mínimo Postulación: 6 U.F.
 Ahorro Mínimo Asignación: 12,5 U.F.
 Fecha de acreditación ahorro: 30 de diciembre de 1998
 Ubicación: Sector Urbano de Quilaco
-Características Viviendas: Viviendas pareadas de 2 pisos de
-madera forradas con Internit,
+Características Viviendas: Viviendas pareadas
+de 2 pisos de
+madera forradas con
+Internit,
 piso fléxit.
 OFERTA Nº 6:
 PROGRAMA VIVIENDA PROGRESIVA PRIMERA ETAPA SERVIU
