@@ -1,0 +1,4 @@
+PRORROGA PLAZO PARA EL PAGO DEL IMPUESTO DE CIRCULACION DE CAMIONES, TRACTORES, CARROS O REMOLQUES, MOTONETAS, BICIMOTOS Y BICICLETAS CON MOTOR
+Santiago, 26.09.85. Hoy se decretó lo que sigue:
+No. 1.227. Vistos: La facultad conferida por el artículo 14ø de la ley No. 7.200, de 1942, para fijar o modificar los plazos en que deben pagarse los diversos impuestos fiscales o municipales, y lo dispuesto en el artículo 32º, No. 8, de la Constitución Política de la República y, Considerando, que de acuerdo con lo dispuesto en el artículo 15º del decreto ley No. 3.063, de 1979, sobre Rentas Municipales, el impuesto por permiso de circulación que corresponde satisfacer por camiones, tractores, carros remolques, de carga superior a 1.750 kilogramos y motonetas, bicimotos y bicicletas con motor, se pagarán dentro del mes de Septiembre de cada año.
+Decreto:
