@@ -1,4 +1,2 @@
-Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como ley de la República.
-Santiago, a veintiuno de Octubre de mil novecientos setenta.- EDUARDO FREI MONTALVA.-
-Patricio Rojas S.
-Lo que transcribo a U. para su conocimiento.- Dios gue. a U.- Juan Achurra Larraín, Subsecretario del Interior.
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a afecto como ley de la República.
+Santiago, veintiuno de octubre de mil novecientos setenta.- Eduardo Frei Montalva.- Patricio Rojas.
