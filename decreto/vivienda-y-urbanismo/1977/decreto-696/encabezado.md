@@ -1,0 +1,5 @@
+APRUEBA MODIFICACION DEL PLAN REGULADOR COMUNAL DE QUILPUE Y SU CORRESPONDIENTE ORDENANZA LOCAL, MEDIANTE LA APROBACION DEL PLANO SECCIONAL "ZONA SUR-ORIENTE DE LA COMUNA DE QUILPUE" Y SU ORDENANZA LOCAL
+Santiago, 30 de Junio de 1977.- Hoy se decretó lo siguiente:
+Núm. 696.- Vistos: lo dispuesto en los artículos 2º y 9º de la ley Nº 16.391, y 12º, letra i), del D.L.
+Nº 1.305, de 1976; artículos 44º, 45º y 46º del D.S. Nº 458, de 1975, de Vivienda y Urbanismo, Ley General de Urbanismo y Construcciones; artículo 550º de la Ordenanza General de Construcciones y Urbanización, modificado por el D.S. Nº562 (V. y U.), de 28 de Octubre de 1974; decreto alcaldicio Nº 481, de 25 de Noviembre de 1976, de la I. Municipalidad de Quilpué; decreto alcaldicio Nº 464, de 13 de Diciembre de 1976, de la I. Municipalidad de Villa Alemana; oficio Nº 177, de 15 de Febrero de 1977, de la Secretaría Ministerial V Región; oficio Nº 274, de 30 de Mayo de 1977, de la División de Desarrollo Urbano, y demás antecedentes que se acompañan,
+Decreto:
