@@ -1,0 +1,2 @@
+Compleméntase la resolución exenta Nº 838, de 2 de junio de 1997, del Ministerio de Salud, publicada en el Diario Oficial del 25 de agosto de 1997, que aprobó el enriquecimiento de los productos Cereales para el desayuno Zucosos, Trix, Estrellitas, Milo, Chocapic y Gold, de la empresa Nestlé Chile S.A., en el sentido de aprobar la incorporación del elemento enriquecedor zinc, en la forma como, a continuación se indica, por cada 30 gramos del producto:
+Zinc, óxido de zinc: 2,25 mg.
