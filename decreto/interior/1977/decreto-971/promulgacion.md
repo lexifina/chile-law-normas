@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Raúl Benavides Escobar, General de División, Ministro del Interior.
+Lo que transcribo a U. para su conocimiento.- Saluda a U.- Enrique Montero Marx, Comandante de Grupo (J), Subsecretario del Interior.
