@@ -1,0 +1,1 @@
+Artículo único.- Suprímese en la Planta Permanente del Departamento Jurídico del Ministerio de Obras Públicas, un cargo de Procurador grado 1.o y en su reemplazo créase un cargo de Agente de Expropiaciones de igual grado.
