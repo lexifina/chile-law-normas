@@ -1,0 +1,2 @@
+Artículo Nº 12: Preservación Forestación. El Proyectista de cada lote deberá incorporar al expediente de Solicitud de Permiso de construcción y en el caso de eliminar especies importantes una proposición que deberá sugerir arborización o diseño paisajístico simple, con la incorporación de nuevas especies para compensar las pérdidas.
+En los casos de loteos deberá quedar establecida la variedad de especies arbóreas a incorporar en las diversas calles, con el fin de establecer homogeneidad en el diseño urbano.
