@@ -1,0 +1,1 @@
+Reconócese a los Estados de Yucatán, Campeche y Quintana Roo, de los Estados Unidos de México, como Zona Libre de la Enfermedad de Newcastle, para los efectos de intercambios comerciales de aves, productos y subproductos de origen avícola.
