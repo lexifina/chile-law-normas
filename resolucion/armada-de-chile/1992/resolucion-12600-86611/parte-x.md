@@ -1,0 +1,2 @@
+Apruébase como disposición complementaria obligatoria de seguridad en los puertos, naves y aguas de jurisdicción nacional, el siguiente suplemento del Código marítimo internacional de mercancías peligrosas (Código IMDG), edición 1990, de la Organización Marítima Internacional, cuyo texto se encuentra depositado en la Dirección General del Territorio Marítimo y de Marina Mercante:
+- Guía de primeros auxilios para uso en caso de accidentes relacionados con mercancías peligrosas.
