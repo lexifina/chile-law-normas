@@ -1,0 +1,1 @@
+Núm. 8,583.- Santiago, 30 de Diciembre de 1927.- Visto lo dispuesto en el decreto número 8,582, de esta fecha, que fija la división de la República en provincias, departamentos y territorios, con modificaciones que hacen indispensable la reorganización correlativa de las comunas, y teniendo además presente lo dispuesto por las leyes números 4,113 y 4,156, Decreto:
