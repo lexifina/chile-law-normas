@@ -1,0 +1,2 @@
+Artículo 19.- La red Vial Urbana de la comuna de El Tabo está conformada por las avenidas, calles, pasajes actualmente existentes y por las vías estructurantes proyectadas, todas las cuales aparecen graficadas en el Plano.
+La apertura de nuevas calles o pasajes que sea necesario habilitar, como aquellas que se originen de una subdivisión o loteo, deberán cumplir con las características que establece para cada categoría, la Ordenanza General de Construcciones y Urbanización.
