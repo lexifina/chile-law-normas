@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase la construccion, en el local que el Presidente de la República designe dentro de la ciudad de San Felipe, del monumento que se proyecta erijir, por suscripcion popular, en honor a la memoria del ex-párroco de dicha ciudad, don José Agustin Gómez.
