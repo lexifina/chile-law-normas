@@ -1,0 +1,1 @@
+Otórgase el Patrocinio Oficial de Gobierno a la "Feria Exposición 1985", a realizarse en la VIII Región del Bío-Bío, entre el 25 de Enero y el 10 de Febrero del año 1985, ambas fechas inclusive, la que será organizada por la Corporación FERBIO.
