@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Consejo Nacional de Protección a la Ancianidad", con domicilio en el departamento de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio la escritura pública de fecha 24 de Septiembre de 1974, otorgada ante el notario de Santiago, don Camilo Valenzuela Riveros.
