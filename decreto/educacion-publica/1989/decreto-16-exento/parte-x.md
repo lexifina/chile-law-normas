@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación No. 16, de 27 de enero de 1989, se ha aprobado al Colegio "Saint James", de Santiago, un plan especial de estudio para ser aplicado en forma simultánea, a partir de 1989, para los cursos de 3° y 4° año de Educación Media Humanístico - Científica.-
