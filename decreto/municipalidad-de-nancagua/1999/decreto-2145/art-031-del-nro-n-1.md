@@ -1,0 +1,1 @@
+Artículo 31º.- Los reclamos, en cambio, deberán dirigirse al Alcalde, el cual tomará conocimiento de su contenido y fundamento, ordenará una investigación informal del caso, y con cuyo resultado, responderá el reclamo o instruirá formalmente investigación sumaria o sumario administrativo, según exista mérito para ello.

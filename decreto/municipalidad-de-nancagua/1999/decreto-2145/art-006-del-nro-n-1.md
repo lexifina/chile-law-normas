@@ -1,0 +1,1 @@
+Artículo 6º.- Los ciudadanos de la comuna de Nancagua pueden organizarse y participar, bajo cualquier modalidad de acuerdo a lo estipulado en la ley Nº 19.418 sobre juntas de vecinos y demás organizaciones comunitarias.
