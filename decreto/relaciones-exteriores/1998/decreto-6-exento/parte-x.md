@@ -1,0 +1,1 @@
+Confiérese el patrocinio del Ministerio de Relaciones Exteriores de Chile a la realización del XI Congreso Nacional de la Federación Gremial de Cámaras de Turismo de Chile FEDECATUR que se llevará a efecto en Isla de Pascua del 11 al 15 de agosto de 1998.
