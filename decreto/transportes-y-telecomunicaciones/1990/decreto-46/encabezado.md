@@ -1,0 +1,16 @@
+OTORGA CONCESION DE SERVICIO PUBLICO DE REPETIDORA COMUNITARIA PARA LA VIII REGION
+Santiago, 27 de Febrero de 1990.- Con esta fecha se ha decretado lo que sigue:
+Núm 46.- Vistos
+a) La Ley N°. 18 168, de 1982, modificada por las Leyes N°.
+18.482, de 1985; N°. 18 591 y N°. 18 681, ambas de 1987; N°.
+18.838, de 1989, y por el DFL N°. 1, de 1987, del Ministerio de Transportes y Telecomunicaciones.
+b) El Decreto Ley N°. 1.762, de 1977.
+c) El artículo 1° de la Ley N°. 16.436
+d) El N°. 2, letra b) del párrafo II de la Resolución N°.
+1.050, de 1980 de la Contraloría General de la República.
+e) El Decreto Supremo N°. 71, de 1984, del Ministerio de Transportes y Telecomunica ciones
+f) Las Resoluciones Exentas N°. 185, de 1984 y N°. 195, de 1988, ambas de la Subsecretaría de Telecomunicaciones.
+Considerando:
+a) Lo solicitado por la interesada.
+b) Lo propuesto por la Subsecretaría de Telecomunicaciones por Oficio Ord. N°. 30.996, de 27.02.90,
+Decreto:
