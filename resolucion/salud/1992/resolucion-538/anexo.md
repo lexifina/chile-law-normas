@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de Toma de Razón y Registros Fiscales Cursa con alcance Resolución N° 538, de 1992, del Ministerio de Salud
+N° 7.118.- Santiago, 18 de Marzo de 1993.-
+Materia: Designa suplente Causales: Esta Contraloría General ha dado curso al documento del rubro, mediante el cual se designa en calidad de sumplente en el Ministerio de Salud al Dr. Jorge Montecinos Soto, en el cargo de Secretario Regional Ministerial de Salud; no obstante, cumple con señalar por una parte, que de los antecedentes que obran en poder de este Organismo Fiscalizador se pudo establecer que éste no ha rendido caución conforme a lo establecido en el artículo 68° de la Ley N° 10.336, y, por otra parte, que la asignación profesional que le corresponde percibir al funcionario en comento es el monto asignado al grado correspondiente contemplado en el artículo 19° de la Ley N° 19.185.
+Saluda atentamente a US.- Gastón Astorquiza Altaner, Contralor General Subrogante.
+Al señor Ministro de Salud Presente
