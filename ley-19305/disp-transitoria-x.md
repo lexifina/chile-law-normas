@@ -1,0 +1,1 @@
+Artículo transitorio.- Para la primera elección de rector que se realice en conformidad a esta ley, el reglamento a que se refiere el inciso cuarto del nuevo texto establecido en el artículo único, deberá ponerse en conocimiento de la comunidad universitaria a lo menos con treinta días de anticipación a la realización de aquélla.".
