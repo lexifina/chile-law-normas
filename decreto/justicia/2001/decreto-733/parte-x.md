@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo Estratégico de la provincia de San Antonio", con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de enero y 24 de mayo de 2001, otorgadas en la Notaría Pública de San Antonio de doña Ximena Ricci Díaz.
