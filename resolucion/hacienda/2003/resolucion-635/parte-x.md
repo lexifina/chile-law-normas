@@ -1,0 +1,7 @@
+1.- Las órdenes de compra de los instrumentos financieros sólo serán impartidas al Banco del Estado de Chile por los funcionarios del Departamento de Finanzas Públicas de esta Tesorería General de la República, que se indican a continuación, actuando indistinta y separadamente cualquiera de ellos:
+- Jorge López Miranda, RUT Nº 6.187.228-0
+- Pedro Huerta Lobos, RUT Nº 3.159.276-3
+- Lucy Castillo Barrientos, RUT Nº 5.407.495-6.
+2.- Los instrumentos financieros adquiridos serán mantenidos en custodia en el Banco del Estado de Chile o en BancoEstado S.A. Corredores de Bolsa hasta su vencimiento y los recursos recuperados, incluidos los intereses, serán depositados en la Cuenta Unica Fiscal, previa comunicación del Departamento de Finanzas Públicas.
+3.- No obstante lo anterior, de acuerdo a las necesidades de caja y por petición expresa de la Dirección de Presupuestos, dirigida al Tesorero General de la República o al Jefe del Departamento de Finanzas Públicas, estos instrumentos de inversión podrán ser transferidos antes de su vencimiento, a objeto de disponer de los recursos necesarios.
+4.- El Departamento de Finanzas Públicas informará diariamente a la Dirección de Presupuestos acerca de los montos invertidos y las condiciones financieras de estas inversiones, así como los montos recuperados y saldos vigentes por tipo de inversión y demás antecedentes que requiera esta Dirección.
