@@ -1,0 +1,1 @@
+Artículo 2°.: Mientras no se encuentren constituidos legalmente las Confederaciones Nacionales de Centros de Madres y Juntas de Vecinos la designación de los representantes de ellas la hará el Presidente de la República, directamente, debiendo recaer en dirigentes de Organizaciones comunitarias que representan a dichos sectores.

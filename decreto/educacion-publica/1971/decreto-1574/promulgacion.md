@@ -1,0 +1,1 @@
+Tómese razón, regístrese y publíquese.- SALVADOR ALLENDE GOSSENS.- Mario Astorga Gutiérrez, Ministro de Educación.- Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Carlos Valdeavellano Solís, Subsecretario de Educación Pública, subrogante.
