@@ -1,1 +1,0 @@
-Artículo único.- Declárase el día 28 de Julio de cada año, como el "Día Nacional del Campesino", con carácter de feriado legal para todo el personal de obreros y empleados que laboren en todas las actividades agrícolas, sean ellos del Sector Privado, Estatal, Mixto o de Reforma Agraría".
