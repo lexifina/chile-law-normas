@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 287, DE 1999, DEL PROGRAMA DE PERFECCIONAMIENTO FUNDAMENTAL PARA DOCENTES
+Núm. 209.- Santiago, 5 de junio de 2001.- Considerando: Que el Programa de Perfeccionamiento Fundamental de Docentes requiere actualizar sus objetivos según los requerimientos de los docentes de los distintos niveles y modalidades de enseñanza, para lo cual es preciso establecer procedimientos de contratación.
+Visto: Lo dispuesto en la ley Nº 18.956, sobre Reestructura del Ministerio de Educación Pública; ley Nº 18.575 Orgánica Constitucional de Bases de la Administración del Estado; ley Nº 19.702, Presupuesto del Sector Público para el año 2001; artículo 32º Nº 8 y 35 de la Constitución Política de la República y resolución Nº 520 de 1996, de la Contraloría General de la República; decreto supremo Nº 98 de 1976, de Hacienda; ley Nº 18.803; decreto supremo Nº 21, de Hacienda, de 1990 y artículo 10 de la ley Nº 18.834,
+D e c r e t o:
