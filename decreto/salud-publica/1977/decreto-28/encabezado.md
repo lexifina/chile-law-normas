@@ -1,0 +1,5 @@
+FIJA ASIGNACIONES DE ESTIMULO PARA PROFESIONALES FUNCIONARIOS GENERALES DE ZONA EN LOCALIDADES QUE INDICA Y DEROGA DECRETO SUPREMO Nº 11, DE 1976
+Santiago, 9 de Febrero de 1977.- Hoy se decretó lo que sigue:
+Núm. 28.- Vistos: Lo dispuesto en los decretos leyes Nºs. 1, de 1973, y 527, de 1974; en el artículo 9º de la ley Nº 15.076, modificado por el decreto ley Nº 1.631, de 1976; en la letra E) del artículo 27º del Reglamento de la ley Nº 15.076, aprobado por decreto supremo Nº 110, de 1963, del Ministerio de Salud, y sus modificaciones; lo solicitado por la Dirección General de Salud, y
+Considerando: Que se ha creado una nueva categoría de médicos, denominados Generales de Zona Urbanos, que se desempeñarán en Consultorios Periféricos de las ciudades de Santiago y Valparaíso, para más adelante extender este sistema a la atención periférica de todas las grandes ciudades del país. Que, en consecuencia, es necesario establecer asignaciones de estímulos en determinados Consultorios de las Areas Hospitalarias de la Región Metropolitana y de la V Región.
+Decreto:
