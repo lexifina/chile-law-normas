@@ -1,0 +1,1 @@
+Art. 2.o La destinación del saldo a que se refiere el artículo 1.o transitorio de la ley, para el rescate de las acciones de garantía, se hará después de separadas las sumas que deben pagarse a los accionistas de garantía a título de intereses convenidos en la fecha de su incorporación.
