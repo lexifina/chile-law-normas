@@ -1,1 +1,0 @@
-Anótese, comuníquese, transcríbase a la Intendencia de la IV Región Coquimbo, publíquese en el Diario Oficial, de la República.- Cúmplase y archívese.- Víctor Carvajal Villarroel, Alcalde subrogante.- Alfonso Vega Segovia, Secretario Municipal subrogante.
