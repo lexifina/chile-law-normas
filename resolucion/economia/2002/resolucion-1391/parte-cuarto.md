@@ -1,0 +1,1 @@
+Cuarto: Las Entidades Auditoras podrán aplicar el cobro de horas adicionales aplicando los procedimientos de cálculo establecido en la resolución Nº 832, de 2002, y el factor de tiempo de desembarque señalado en la resolución Nº 138, de 2002.
