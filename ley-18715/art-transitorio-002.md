@@ -1,0 +1,1 @@
+Artículo 2°.- Facúltase a las municipalidades, cuyos territorios comunales se modifican en virtud de la presente ley, para efectuar entre sí los traspasos de los recursos presupuestarios destinados a la administración de los territorios transferidos y de los bienes municipales existentes en ellos.
