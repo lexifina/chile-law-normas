@@ -1,0 +1,1 @@
+ARTICULO 1 .-La presente Ordenanza Local del "Seccional San Miguel", contiene las normas referentes a zonificación, usos del suelo, condiciones de subdivisión predial, de edificación, de urbanización y vialidad, las que regirán dentro del área territorial del Seccional graficada en el plano SSM. 87/1 en adelante "El Plano" y que complementa la información gráfica contenida en él.

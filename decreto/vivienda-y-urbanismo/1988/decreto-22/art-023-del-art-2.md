@@ -1,0 +1,1 @@
+ARTICULO 23.- Las avenidas, calles, pasajes y en general todas las vías públicas del presente seccional que modifica el Plan Regulador Comunal de San Miguel son las actualmente existentes, y mantendrán sus actuales anchos entre líneas oficiales con excepción de las vías estructurantes individualizadas en el Art. 25 de la presente Ordenanza.
