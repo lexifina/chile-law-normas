@@ -1,0 +1,2 @@
+Artículo 9º Bis B El Servicio de Bienestar propenderá al progreso social, cultural, deportivo y artístico de sus afiliados y familiares. Con este objeto, el Servicio podrá financiar actividades, sociales, culturales, deportivas, artísticas y, en general, otras actividades que propendan a los fines señalados y que beneficien a sus afiliados.
+El Consejo Administrativo del Servicio fijará anualmente los montos a que ascenderán estas ayudas.
