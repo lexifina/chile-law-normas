@@ -1,0 +1,1 @@
+Compleméntase la resolución exenta Nº 190, consignada en el Visto b) de la presente resolución, en el sentido de agregar en el Llamado 1/2000, en la Oferta Nº 2 Vivienda Progresiva I Etapa, modalidad privada, la frase siguiente: ''podrán participar los inscritos en el Programa Chile Barrio''.
