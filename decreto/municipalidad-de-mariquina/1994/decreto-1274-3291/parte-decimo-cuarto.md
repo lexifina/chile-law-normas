@@ -1,0 +1,1 @@
+Artículo Décimo Cuarto: En caso de ser sorprendido un conductor circulando con una misma guía más de una vez, la Municipalidad presumirá de inmediato dolo en el conductor y aplicar una multa de hasta 10 U.T.M., pasando los antecedentes al Juzgado de Policía Local respectivo.
