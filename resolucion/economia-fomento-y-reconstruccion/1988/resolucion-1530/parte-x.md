@@ -1,6 +1,0 @@
-Por resolución N° 1.530 de 30 de Diciembre de 1988 de esta Subsecretaría de Pesca del Ministerio de Economía, fomento y Reconstrucción, se autoriza a don Andrés E. Niklitschek Schwerter, R.U.T. N° 7.080.166-3, domiciliado en La Pasada, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo de pelillo Gracilaria sp., en la ribera Norte del Río Maullín, Provincia de Llanquihue, X Región, en un área de 3.000 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal N° 1061 y la Carta del Instituto Hidrográfico de la Armada N° 724; Parcela N° 8 lote N:
-Vértice A Latitud 41° 35' 33,68" S Longitud 73° 37' 01,25" W
-Vértice B Latitud 41° 35' 35,58" S Longitud 73° 37' 57,88" W
-Vértice C Latitud 41° 35' 43,32" S Longitud 73° 37' 05,70" W
-Vértice D Latitud 41° 35' 41,39" S Longitud 73° 37' 09,06" W
-El alga será adquirida de centros de cultivo autorizados o de praderas naturales conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo a las disposiciones legales y reglamentarias vigentes o que se establezcan.
