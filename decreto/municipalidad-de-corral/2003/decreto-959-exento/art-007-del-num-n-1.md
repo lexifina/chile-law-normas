@@ -1,0 +1,2 @@
+Artículo 7: En el evento de producirse una variación en la información incorporada al Registro, la institución afectada tendrá un plazo de 10 días hábiles para informarlo a la Municipalidad.
+La Secretaría Municipal, por su parte, tendrá un plazo de 10 días hábiles para actualizar la información en el Registro y otorgar a la Institución respectiva el comprobante de haberse efectuado tal actualización.
