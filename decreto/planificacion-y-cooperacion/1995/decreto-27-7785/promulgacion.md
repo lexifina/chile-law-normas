@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Pedro Goic Karmelic, Ministro de Planificación y Cooperación (S).- José Joaquín Brunner Ried, Ministro Secretario General de Gobierno.- Sergio Molina Silva, Ministro de Educación.- Guillermo Pérez Vega, Ministro del Trabajo y Previsión Social (S).- Fernando Muñoz Porras, Ministro de Salud (S).
+Lo que transcribo a Ud. para su conocimiento.- Alfonso Laso Barros, Subsecretario de Planificación y Cooperación (S).
