@@ -1,0 +1,6 @@
+OTORGA PREMIO SUBTENIENTE LUIS CRUZ MARTINEZ A ESTUDIANTES QUE INDICA
+Núm. 453.- Santiago, 14 de Septiembre de 1989.- Considerando:
+Que, por Decreto Ley No. 1.093, de 1975, fue instituido el premio "Subteniente Luis Cruz Martínez", que se otorga al estudiante egresado de educación media que haya obtenido el más alto promedio de notas en los tres últimos años escolares y al alumno que alcanzare el más alto puntaje en la Prueba de Aptitud Académica:
+Que, en caso que hubiere más de un alumno en igualdad de condiciones merecedor del Premio, se faculta a una Comisión para discernirlo a uno de ellos u otorgarlo simultáneamente a un máximo de dos estudiantes:
+Que, la Comisión ha resuelto designar a dos estudiantes para recibir el Premio por este año 1989. como mejores egresados de educación media:y, Visto: Lo dispuesto en los Decretos Leyes N°s. 1.093. de 1915 y 2.064. de 1977: Decreto Supremo de Interior y Educación No. 302, de 1976: el Oficio Ordinario No. 05/0997, de 01 de septiembre de 1989. Directora de Educación Secundaria y el Acta de designación de alumnos beneficiarios de la Comisión a que se refiere el artículo 4° del Decreto Supremo de Interior y Educación No. 302, de 1976: y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
