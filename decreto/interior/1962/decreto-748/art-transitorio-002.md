@@ -1,0 +1,1 @@
+Artículo 2°. El Presidente de la República podrá conceder liberación de porte postal y telegráfico hasta el 31 de Diciembre de 1962 a los servicios fiscales que, por insuficiencia de sus presupuestos, no dispongan de fondos para el pago de sus comunicaciones, previa certificación del hecho por el Oficial de Presupuesto del respectivo Servicio.
