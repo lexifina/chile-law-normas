@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial de la República, transcríbase al Juzgado de Policía Local, Cuarta Comisaría de Carabineros de Curanilahue y a los Departamentos Municipales.- Patricio Tapia Rodríguez, Alcalde.- Aldo E. Sanhueza Aguayo, Secretario Municipal.
