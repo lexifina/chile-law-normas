@@ -1,0 +1,1 @@
+Artículo transitorio. Autorízase al Presidente de la República para refundir en un solo texto la ley 7,874, de 23 de Septiembre de 1944, y las modificaciones que se le introducen en virtud de la presente ley y para proceder a darle la numeración correspondiente".
