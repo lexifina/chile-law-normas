@@ -1,0 +1,3 @@
+Décimo: Habiéndose sorprendido un camión circulando sin la Guía Municipal de Transporte de Áridos, el titular del permiso o concesión será citado de inmediato al Municipio para que acredite haber entregado la respectiva guía al conductor del camión sorprendido.
+En caso de que no comparezca dentro de las 72 horas siguientes a la citación, o si compareciendo se comprueba que este no entrego la respectiva guía, se le aplicara una multa de hasta 10 U.T.M.
+En caso de con probarse que no existe denuncia en el Municipio del conductor del camión por no haber recibido la guía, este hecho constituirá un agravante para la aplicación de la multa a éste.
