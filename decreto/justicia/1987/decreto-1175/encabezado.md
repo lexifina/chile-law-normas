@@ -1,0 +1,6 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CORPORACION DE DESARROLLO NACIONAL - CODEN", DE SANTIAGO
+Santiago, 30 de Noviembre de 1987.- Hoy se decretó lo que sigue:
+Núm. 1.175.- Vistos: Estos antecedentes, lo dispuesto en el DS Nº 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979 y lo informado por el señor Intendente de la Región Metropolitana, y
+Considerando: Que la entidad denominada
+"Corporación de Desarrollo Nacional CODEN", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus finalidades, destinadas especialmente a propender al desarrollo de la población en general, efectuando labores de prestación de servicios y asistencia, tales como las de capacitación, instrucción, recreación y bienestar; y a promover el mejoramiento Socio - económico y cultural de sectores de menos recursos, procurando satisfacer sus necesidades materiales, en el plano de la vivienda, del trabajo, de la educación y de la salud; lo que constituye un fundamento suficientes calificado para concedérsela en los términos previstos en el inciso 3º del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
