@@ -1,0 +1,1 @@
+Nelson Garrido Alvarez, Intendente Regional de Tarapacá, Presidente Comisión Renovación COREDE I Región.- Hernán Sánchez Marre, Ministro I. Corte de Apelaciones de Iquique.- Hugo Carmona Romo, Contralor Regional de Tarapacá, Contraloría General de la República.
