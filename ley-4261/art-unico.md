@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia, a doña Julia Ramírez, viuda del oficial de sala del Senado, don Luis Aguilera Leiva por una sola vez, la cantidad correspondiente a un año del sueldo que percibía este empleado.
