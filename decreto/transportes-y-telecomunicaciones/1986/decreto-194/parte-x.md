@@ -1,0 +1,2 @@
+1º Autorízase a la Empresa de Correos de Chile, por esta única vez, para que efectúe una emisión postal con la efigie de Su Santidad Juan Pablo II, con motivos o expresiones alusivas a la visita a Chile que efectuará esta máxima Autoridad Eclesiástica.
+2º Para los efectos de lo dispuesto en el inciso anterior, no regirán las prohibiciones contempladas en los incisos 2º y 3º del artículo 9º del Reglamento señalado en la letra a) de los Vistos.
