@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por un período de dos años, a contar del 18 de julio de 1998, el nombramiento del señor Mario Andrés Salazar Castro, como representante del Ministerio de Educación ante el Consejo de Calificación Cinematográfica.
