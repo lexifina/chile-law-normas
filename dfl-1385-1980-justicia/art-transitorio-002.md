@@ -1,0 +1,1 @@
+Artículo 2°.- En el período comprendido entre la publicación y entrada en vigencia del presente D.F.L. se mantendrá vigente el régimen actual de ayuda material y financiera que el Servicio Nacional de Menores otorga a las instituciones colaboradoras de dicho Servicio.
