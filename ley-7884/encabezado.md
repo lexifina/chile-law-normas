@@ -1,0 +1,3 @@
+ACUERDA, A LOS DEPORTISTAS, RABAJAS EN EL VALOR DE LOS PASAJES DE LOS FERROCARRILES DEL ESTADO Y DE LOS FERROCARRILES PARTICULARES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
