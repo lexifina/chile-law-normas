@@ -1,0 +1,2 @@
+1º Modifícase el Plan Regulador Comunal de Santiago, aprobado por Resolución Nº 26 del 7 de diciembre de 1989 del Ministerio de Vivienda y Urbanismo, en el sentido de rectificar la línea oficial de edificación en calle Baquedano, entre Catedral y Martínez de Rozas, de conformidad al Plano Nº 144 a escala 1:1000, elaborado por la Dirección de Obras Municipales de Santiago.
+2º La I. Municipalidad de Santiago publicará en forma íntegra la presente Resolución en el Diario Oficial y un extracto de la misma en un diario de los de mayor circulación en la comuna.
