@@ -1,0 +1,3 @@
+REACTUALIZA CANTIDADES EN DOLARES SEÑALADAS EN EL ARTICULO 35 DE LA LEY N° 13.039 Y SUS MODIFICACIONES Núm. 563.- Santiago, 18 de Junio de 1985.- Vistos: El oficio Ord. N° 7.172 de 27 de Mayo de 1985, del Banco Central de Chile, mediante el cual comunica que la variación del Indice de Precios al por Mayor de los Estados Unidos de América en el período de doce meses comprendido entre el 1° de Mayo de 1984 y el 30 de Abril de 1985, es de 0,67%; y
+Teniendo presente: Lo dispuesto en el inciso final del artículo 35 de la Ley 13.039, agregado por el artículo 1° N° 4° del decreto ley N° 2.976 y el decreto de Hacienda N° 560, de 1984,
+Decreto:
