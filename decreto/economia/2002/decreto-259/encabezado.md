@@ -1,0 +1,3 @@
+MODIFICA DECRETOS Nºs 585, 1.453, 865 Y 1.696, DE 1971, 1970, 1982 Y 1982, RESPECTIVAMENTE, TODOS DEL MINISTERIO DEL INTERIOR, QUE OTORGARON A ENDESA CONCESIONES DEFINITIVAS PARA ESTABLECER LA LINEA 2X220 KV, CHARRUA-ALTO JAHUEL, SECTOR CHARRUA-ANCOA
+Núm. 259.- Santiago, 13 de noviembre de 2002.- Visto: Estos antecedentes y lo dispuesto en los artículos 11º, 28º y 31º del D.F.L. Nº 1, de 1982, del Ministerio de Minería, y en la ley Nº 18.410.
+D e c r e t o:
