@@ -1,0 +1,2 @@
+Modifícase el artículo 35 del decreto supremo Nº 212, de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a sustituir en la letra d) la frase que sigue del punto seguido (.) por la siguiente:
+''Los extintores deberán contar con su correspondiente rótulo y con una certificación emitida por alguna entidad de certificación y verificación de calidad debidamente acreditada ante el Instituto Nacional de Normalización''.
