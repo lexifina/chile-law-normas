@@ -1,0 +1,1 @@
+Artículo 13.- Cierros. Los proyectos de cierro serán presentados conjuntamente con los proyectos de edificación para su aprobación y se regirán por lo dispuesto en la Ordenanza General de Construcciones y Urbanización.

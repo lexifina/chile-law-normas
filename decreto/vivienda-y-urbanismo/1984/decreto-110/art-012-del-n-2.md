@@ -1,0 +1,2 @@
+Artículo 12.- Antejardines. Para el cálculo del 60% de longitud de antejardines por cuadra, se sumarán los frentes con antejardín, ya sean continuos o alternados y se calculará su porcentaje respecto a la longitud total de un mismo costado de la cuadra, medido entre las líneas de cierro de las esquinas.
+Sin perjuicio de lo anterior, serán exigibles antejardines hacia aquellas vías que así lo establece el artículo 20° de la presente ordenanza local.
