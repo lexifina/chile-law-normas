@@ -3,7 +3,7 @@
 Planta Ubicación Desembarque Desembarque
 de proceso máximo máximo
 autorizado autorizado
-por semana por día
+por día por semana
 VIII Región
 Agromar Talcahuano 43,5 217,5
 Camanchaca Talcahuano 307,5 1537,5
@@ -21,7 +21,7 @@ Mar Profundo Coronel 420,0 2100,0
 San José Talcahuano 312,0 1560,0
 U. Canning Talcahuano 243,0 1215,0
 Frig. Toltén
-Ltda. San Vicente 50,0 500,0
+Ltda. San Vicente 50,0 250,0
 III y IV Región
 San José Coquimbo 535,5 2677,5
 Procomar Coquimbo 4,5 22,5
