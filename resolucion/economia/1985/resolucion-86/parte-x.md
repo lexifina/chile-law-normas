@@ -1,0 +1,2 @@
+1° Autorízase la existencia legal de la Cooperativa de Agua Potable Villa Paso El Roble Limitada, de sigla COOPAGUA El Roble, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2° Apruébase el estatuto de la mencionada entidad, que se contiene en el acta constitutiva protocolizada ante don Carlos Larenas Munita, Notario Público de Concepción, con fecha 25 de junio de 1985, bajo el número 1186.
