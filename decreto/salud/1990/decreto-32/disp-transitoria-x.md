@@ -1,0 +1,1 @@
+Artículo Transitorio. En el año 1990 no se aplicarán al Servicio de Salud del Ambiente de la Región Metropolitana ni al Ministerio de Salud los plazos que respectivamente le señalan los puntos 3°. y 7°. del presente decreto.
