@@ -1,0 +1,2 @@
+APRUEBA ORDENANZA LOCAL DE PROPAGANDA Y PUBLICIDAD Núm. 1.508.- Las Condes, 2 de Agosto de 1995. Vistos y teniendo presente: la necesidad de regular la propaganda y publicidad emplazada en propiedades privadas; los Acuerdos del Concejo Municipal N° 106 de la 133ª Sesión Ordinaria complementado con el N° 111 de la 134° Sesión Ordinaria de fechas 4 y 11 de Julio de 1995; y en uso de las facultades que me otorga la Ley Orgánica Constitucional de Municipalidades,
+D e c r e t o:
