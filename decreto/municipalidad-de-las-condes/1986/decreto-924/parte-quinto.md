@@ -1,0 +1,3 @@
+Artículo quinto: Sanciones.
+a) Las infracciones o contravenciones a las
+prohibiciones señaladas en el artículo 3° serán sancionadas por el Juzgado de Policía Local correspondiente con multa no inferiores a 1 ni superiores a 20 UTM b) El incumplimiento de las medidas a que se refiere el artículo 4° de la presente Ordenanza, en relación con los artículos 305 y 306 del Código de Aguas, será sancionado con multas no inferiores a 20 ni superiores a 100 UTM. En caso de no haberse adoptado las medidas de protección ordenadas por la Dirección General de Aguas y repetirse los desbordamientos, las multas podrán reiterarse.
