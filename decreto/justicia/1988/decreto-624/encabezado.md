@@ -1,0 +1,5 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "FUNDACION DE ASISTENCIA MEDICA ESPECIALIZADA", DE SANTIAGO
+Santiago, 26 de Mayo de 1988.- Hoy se decretó lo que sigue:
+Núm. 624.- Vistos: Estos antecedentes, lo dispuesto en el Decreto Supremo de Justicia No. 110, Reglamento sobre Concesión de Personalidad Jurídica, publicado en el Diario Oficial de 20 de marzo de 1979 y lo informado por el señor Intendente de la Región Metropolitana de Santiago y
+Considerando: Que la entidad denominada "Fundación de Asistencia Médica Especializada", debe contar a la brevedad con el beneficio de la personalidad jurídica, para dar cumplimiento a sus objetivos, destinados a desarrollar y prestar cooperación a la asistencia médica voluntaria especializada, ya sea en forma material, económica, profesional, docente, tecnológica o a través de la investigación, en favor de la comunidad en general y de las personas de menores recursos en particular, lo que constituye un fundamento suficiente y calificado para concedérsela en los términos previstos en el inciso tercero del artículo 23 del Reglamento sobre Concesión de Personalidad Jurídica,
+Decreto:
