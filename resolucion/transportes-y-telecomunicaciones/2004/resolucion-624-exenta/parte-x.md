@@ -1,0 +1,4 @@
+1.- Los taxis básicos que presten servicios en la Región Metropolitana deberán llevar pintadas o adheridas, en el exterior de sus puertas delanteras, las letras y números de la placa patente única del vehículo, en color amarillo, y cuyas dimensiones mínimas serán 10 cm. de alto, 5 cm. de ancho y 1,5 cm. de espesor de trazo.
+2.- En las ciudades de Santiago, Colina, Buin, Melipilla, Talagante y Peñaflor, los taxis básicos deberán llevar sobre el techo las letras y bajo éstas, los dígitos de su placa patente, en color negro, y cuyas dimensiones mínimas serán 30 cm. de alto, 15 cm. de ancho y 4 cm. de espesor de trazo.
+3.- Deróganse las resoluciones exentas Nº 530, de 1995 y Nº 214, de 2004, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
+4.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
