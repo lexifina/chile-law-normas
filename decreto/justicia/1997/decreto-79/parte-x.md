@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Gaudi de Triana", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 15 de abril de 1996 y 3 de enero de 1997, otorgadas ante los Notarios Públicos de Rancagua, don René Ernesto Pica Pemjean y don Sergio Alfonso Gana Rojas, suplente del anterior respectivamente.
