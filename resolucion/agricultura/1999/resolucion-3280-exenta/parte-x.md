@@ -107,8 +107,7 @@ Rhododendron
 spp. Rododendro 1 1
 Rosaceas - 2 2
 Rutaceae - 2 2
-Strelitzia spp. - 6 meses 0,5
-Yucca spp. Palo de agua 6 meses 0,5
+Strelitzia spp. - 6 meses 0,5 Yucca spp. Palo de agua 6 meses 0,5
 (*)Sólo cuando su origen sea países con presencia de Thrips palmi y Lyriomiza trifolii, la especie deberá someterse a un régimen de cuarentena de post-entrada.
 * HORTALIZAS
 Especies Nombre Períodos Equivalencia en
@@ -128,10 +127,8 @@ a) Estructura de confinamiento:
 . El tamaño de la instalación deberá permitir el establecimiento de la totalidad del material a internar, de manera tal que las unidades de material vegetal autorizadas se encuentren con el distanciamiento y distribución que faciliten las labores de inspección a realizar por el personal del Servicio.
 . Además, deberá considerarse en el tamaño de la estructura, la cantidad del material resultante de la multiplicación o ampliación del material importado a realizar durante su establecimiento. Esta situación debe previamente haber sido señalada en la Solicitud de Aprobación del Lugar de Cuarentena.
 . La(s) estructura(s) de confinamiento del material cuarentenado deberá estar ubicada a una distancia mínima de 30 metros de especies vegetales fitosanitariamente afines.
-b) Material de aislamiento de las estructuras:
-. Deberá corresponder a malla antiáfido, de una densidad de malla de 50 mesh como mínimo (20x10 hebras por cm²), el que puede combinarse con otro material como polietileno o vidrio.
-c) Accesos
-. Deberán estar dotados de doble puerta, la exterior con llave, distanciadas entre ellas a lo menos por un espacio de 1,5 metros y contar con pediluvio o sistema de desinfección para los calzados, que contenga una sustancia desinfectante la que debe mantenerse activa durante todo el período de la cuarentena.
+b) Material de aislamiento de las estructuras: . Deberá corresponder a malla antiáfido, de una densidad de malla de 50 mesh como mínimo (20x10 hebras por cm²), el que puede combinarse con otro material como polietileno o vidrio.
+c) Accesos . Deberán estar dotados de doble puerta, la exterior con llave, distanciadas entre ellas a lo menos por un espacio de 1,5 metros y contar con pediluvio o sistema de desinfección para los calzados, que contenga una sustancia desinfectante la que debe mantenerse activa durante todo el período de la cuarentena.
 d) Informe Fitosanitario:
 . Deberá contar con un informe fitosanitario oficial, que califique al suelo o sustrato como apto nematológicamente, de acuerdo a la legislación de viveros vigente.
 e) Accesorios:
@@ -160,17 +157,14 @@ El material rechazado será retenido en el puerto de ingreso y documentado por u
 . Solicitar la inspección del material al Servicio, en el puerto de ingreso;
 . Presentar copia del permiso de importación que autoriza la internación del material;
 . Retirar la documentación emitida por la Oficina del Servicio del puerto de ingreso, una vez aprobada la inspección;
-. Trasladar la partida al lugar autorizado bajo las condiciones de resguardo, manteniendo inalterados los sellos, los cuales deberán ser abiertos única y exclusivamente por profesionales del Servicio;
-. Dar aviso a la Oficina del Servicio correspondiente al lugar de la cuarentena de post-entrada predial, previo al arribo del envío, para la recepción oficial del material.
+. Trasladar la partida al lugar autorizado bajo las condiciones de resguardo, manteniendo inalterados los sellos, los cuales deberán ser abiertos única y exclusivamente por profesionales del Servicio; . Dar aviso a la Oficina del Servicio correspondiente al lugar de la cuarentena de post-entrada predial, previo al arribo del envío, para la recepción oficial del material.
 17. En el establecimiento de la cuarentena de post-entrada predial se debe cumplir con las siguientes exigencias:
 . La plantación del material vegetal deberá realizarse sólo en condiciones de plantación de vivero que permita la inspección, desplazamiento y observación del material vegetal al inspector del Servicio.
 . Uso exclusivo de herramientas e implementos, los que deben estar debidamente identificados, inventariados y almacenados dentro del recinto de cuarentena. Las herramientas e implementos deberán someterse a desinfecciones periódicas, con hipoclorito de sodio al 2 o 3%, u otro desinfectante calificado, de manera de disminuir el riesgo de dispersión de plagas en el lugar de cuarentena.
-. Control permanente de malezas dentro del lugar de cuarentena, y en el perímetro externo, considerando una distancia de 30 m. en el aislamiento artificial.
-. Contar con un sistema de riego tecnificado u otro que evite el derrame de agua fuera del recinto, de manera de evitar la dispersión de plagas transmisibles por el agua de riego desde el área de cuarentena/infraestructura de confinamiento.
+. Control permanente de malezas dentro del lugar de cuarentena, y en el perímetro externo, considerando una distancia de 30 m. en el aislamiento artificial. . Contar con un sistema de riego tecnificado u otro que evite el derrame de agua fuera del recinto, de manera de evitar la dispersión de plagas transmisibles por el agua de riego desde el área de cuarentena/infraestructura de confinamiento.
 18. La infraestructura de aislamiento, podrá estar dividida en unidades de cuarentena, siempre y cuando se cumpla con las condiciones de aislamiento que permitan mantener su independencia. Los materiales que deberán utilizarse en estas divisiones deben ser impermeables, como polietileno o vidrio.
 Dentro de una infraestructura/unidad de cuarentena sólo se autorizará establecer material vegetal proveniente del mismo país de origen. Dentro de ella podrán compartir el espacio:
-. Especies no relacionadas fitosanitariamente.
-. Especies relacionadas fitosanitariamente, en este caso la detección de una plaga cuarentenaria que afecte al resto de las especies, motivará el rechazo y destrucción de toda la unidad de cuarentena.
+. Especies no relacionadas fitosanitariamente. . Especies relacionadas fitosanitariamente, en este caso la detección de una plaga cuarentenaria que afecte al resto de las especies, motivará el rechazo y destrucción de toda la unidad de cuarentena.
 19. El importador no podrá efectuar tratamientos, podas, raleos, injertaciones, multiplicaciones u otras labores dentro del recinto de cuarentena sin la debida autorización del Servicio, para lo cual deberá avisar al mismo, con un mínimo de 24 horas de anticipación y con un máximo de 48 horas.
 La eliminación de material que proceda del manejo de la cuarentena, al igual que todo el material que por debilitamiento, no arraigamiento o muerte deba ser arrancado, deberá mantenerse dentro del recinto de cuarentena hasta que se realice su destrucción, bajo la supervisión del Servicio. Asimismo, el importador no podrá manipular o intervenir las trampas instaladas para la detección de insectos cuarentenarios.
 El importador y/o su representante, deberá contar con cuaderno de anotaciones donde lleve por fecha en forma clara y detallada, el desglose de todas las labores que se realizan en la cuarentena, así como el recuento del material por especie y variedad.
