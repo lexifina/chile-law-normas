@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que invierta hasta la suma de veintiocho mil pesos en atender al pago de la propiedad comprada para completar el edificio en que funciona el Liceo de Hombres de Concepcion.
