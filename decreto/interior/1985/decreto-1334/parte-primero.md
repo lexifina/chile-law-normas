@@ -1,0 +1,1 @@
+Artículo Primero.- Apruébanse las modificaciones introducidas en los artículos 3°. 45°, 46° y 50° de los estatutos de la Junta de Vecinos: "Chinchorro", Unidad Vecinal No. 8. Comuna de Arica, aprobados por Decreto Supremo de Interior No. 1730, de 30 de Octubre de 1970, publicado en el DO No. 27.811 de 01 de Diciembre de 1970. Expediente 1201/70, I Región.
