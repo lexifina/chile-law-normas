@@ -1,2 +1,0 @@
-Artículo 3°.- Mientras se mantenga la vigencia del DL No. 49, de 1973, no tendrán aplicación las disposiciones contenidas en los artículos 12, 13, 14, 15, 16, 17 y 18 del presente Reglamento.
-Durante dicho período las atribuciones y obligaciones que el Art. 18° u otras disposiciones del presente Reglamento otorgan al Directorio, serán ejercidas por el Jefe Superior del Consejo de Defensa del Estado, quien podrá delegar estas funciones en conformidad a las disposiciones legales vigentes.
