@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- María Sixtina Barriga Guzmán, Ministro de Educación Pública subrogante.- Carlos Francisco Cáceres C., Ministro del Interior.- Martín Costabal Llona, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Raúl Allard Neumann, Subsecretario de Educación.
