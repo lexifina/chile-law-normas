@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de AEG. Olympia Chile S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 34, con fecha 13 de marzo de 1991, y las escrituras públicas otorgadas con fecha 13 de diciembre de 1991 y 29 de mayo de 1992, todos en la Notaría de Santiago, de don Arturo Carvajal Escobar.
