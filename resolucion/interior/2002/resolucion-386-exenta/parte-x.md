@@ -1,0 +1,5 @@
+1.- Autorízase a la "Corporación Comunidad La Roca" para realizar una colecta pública a nivel regional, el día 4 de Junio del 2002.
+2.- Las utilidades producto de esta colecta deberán ser destinadas en beneficio directo de los jóvenes que se encuentran en proceso de rehabilitación para dejar las drogas y/o alcohol.
+3.- Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por la Intendencia, Gobernación Provincial o por las personas que sean designadas para que representen a dichas autoridades.
+4.- La institución objeto de la presente autorización deberá acreditar la publicación de la presente resolución en el Diario Oficial con anterioridad a la fecha de la colecta, y remitir a esta Intendencia, dentro de los sesenta días siguientes a dicha fecha, un informe detallado del monto de lo recaudado y de su inversión.
+5.- El incumplimiento a lo dispuesto en el Reglamento sobre realización de colectas, D.S. 955 (l) de 1974 y de sus modificaciones, será causal suficiente para denegar, a la persona jurídica infractora, en el futuro, otra autorización similar, sin perjuicio de la responsabilidad civil y penal en que pudiera incurrir.
