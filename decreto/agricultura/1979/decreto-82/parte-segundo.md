@@ -1,0 +1,1 @@
+Segundo.- Prohíbese dentro de los terrenos que conforman el Area de Protección señalada en el artículo precedente, la corta, destrucción o aprovechamiento en cualquier forma de los árboles y arbustos que allí vegeten.
