@@ -1,0 +1,1 @@
+3°.- Anótese. comuníquese a quien corresponda, publíquese, fíjese cartel en oficina de la Unión Comunal de Juntas de Vecinos y archívese.- Pablo Errázuriz Montes, Alcalde.- Andrés Dattwvler Chapuis, Secretario Municipal (S).
