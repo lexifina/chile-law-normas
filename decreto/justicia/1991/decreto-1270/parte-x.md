@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión para el Desarrollo de la Infancia y la Juventud de Chile", con domicilio en la Provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas, de 04 de octubre de 1990 y 04 de octubre de 1991, otorgadas ante el Notario Público de Puente Alto, don Jorge Rehbein Ohaco.
