@@ -1,0 +1,1 @@
+"Artículo 5º Los profesores de establecimientos de educación pagada, y los empleados en general, que sean remunerados por horas de clase o de trabajo, y no alcancen a percibir el sueldo vital, recibirán un aumento de 50 por ciento en el valor de cada hora de clase o de trabajo".
