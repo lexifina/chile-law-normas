@@ -1,0 +1,1 @@
+Artículo transitorio: Los titulares de fuentes estacionarias puntuales tendrán un plazo máximo de 60 días desde la entrada en vigencia del presente decreto para presentar la documentación señalada en el artículo 5° del mismo.
