@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a la señora Elena Fagalde Estévez viuda de don Edwin Moraga Kampf, ex-ingeniero de Lubricación de la Empresa de los Ferrocarriles del Estado, y a sus hijos menores, una pensión anual de seis mil pesos ($ 6,000), que le será pagado por la referida Empresa, y por mensualidades iguales y vencidas.
