@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase copia del presente decreto al Juzgado de Policía Local de Macul y a las Direcciones Municipales correspondientes, cúmplase y hecho, archívese.- Sergio Puyol Carreño, Alcalde.- Lucía Cornejo Salazar, Secretario Municipal (S).
