@@ -1,0 +1,1 @@
+Artículo noveno.- Dentro del ámbito de su competencia, la Comisión velará especialmente porque en las actividades y políticas que proyecten y desarrollen los subsectores de Transportes, Salud, Vivienda y Urbanismo, Obras Públicas, Energía e Industria en la Región Metropolitana se de cumplimiento a los Planes sobre descontaminación.
