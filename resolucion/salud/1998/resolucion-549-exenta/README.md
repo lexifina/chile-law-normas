@@ -1,6 +1,6 @@
 # Resolución 549 EXENTA de 1998, Ministerio de Salud: APRUEBA ENRIQUECIMIENTO O FORTIFICACION DEL PRODUCTO ALIMENTICIO LECHE MI PRIMER SOPROLE DE LA EMPRESA SOPROLE S.A.
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=96816&idVersion=1998-02-20>
-- Date: 1998-02-20 (LeyChile (BCN), versión «Texto Original» vigente desde el 20 de febrero de 1998 (1998-02-20); publicada en el Diario Oficial el 20 de febrero de 1998, promulgada el 12 de febrero de 1998)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=96816&idVersion=2000-03-16>
+- Date: 2000-03-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de marzo de 2000 (2000-03-16))
 - Text layer: html
 - Units: full text (no article headings found)

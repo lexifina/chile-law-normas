@@ -4,3 +4,5 @@ Vitamina C 8.8. mg.
 Zinc 1.3 mg.
 Hierro 2.5 mg.
 Cobre 125 mcg.
+Vitamina E 2 mgET por cada porción
+de 250 ml.
