@@ -1,0 +1,1 @@
+Noveno.- En aquellos desembarques que ocurran en horarios nocturnos y días domingos y festivos, las Entidades Auditoras podrán aplicar ambas recargas tarifarias señaladas en los artículos precedentes.
