@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, regístrese en la División de Bienes Nacionales del Ministerio de Bienes Nacionales y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Andrés Wallis Garcés, Ministro de Transportes y Telecomunicaciones Subrogante.- Eduardo Aninat Ureta, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Luis Silva Moya, Jefe Administrativo Subrogante.
