@@ -1,0 +1,1 @@
+Artículo cuarto.- La inversión estimada por Gas Sur S.A. para desarrollar el proyecto completo de distribución de gas natural en la comuna de Penco involucrará una inversión de M$265.500 en tuberías, más el punto de entrega que considera una inversión de M$47.000.
