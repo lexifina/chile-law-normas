@@ -8,11 +8,7 @@ CVAP = CV1 x IN2 + CV2 x IN3
 a.3 Cargo variable por servicio de alcantarillado
 de aguas servidas ($/m3): CVAL
 CVAL = CV3 x IN4 + CV4 x IN5
-b) La descripción de las variables incorporadas
-en las fórmulas tarifarias anteriores y sus
-respectivos valores, al 31 de diciembre de 1999,
-son los indicados a continuación, para los grupos
-de sistemas que se señalan:
+b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, al 31 de diciembre de 1999, son los indicados a continuación, para los grupos de sistemas que se señalan:
 b.1 Grupo 1: Comprende los sistemas de las localidades
 de: Coyhaique, Puerto Ibáñez y Balmaceda.
 Variable Definición Valor
@@ -39,34 +35,12 @@ de aguas servidas
 CV4 Cargo variable por disposición 0,00
 de aguas servidas
 c. Polinomios de indexación
-IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10,
-IN11, IN12: polinomios de indexación de tarifas.
-Se calculan utilizando la siguiente fórmula
-general:
-INi = ai x IIPC + bi x IIPMN + ci x IIPMI
-donde:
-IIPC : Indice del Indice de Precios al Consumidor,
-calculado como IPC/IPCo, en que IPC es el
-Indice de Precios al Consumidor, publicado
-por el INE e IPCo el correspondiente a
-diciembre de 1999 IPCo = 102,31
-IIPMN : Indice del Indice de Precios al por Mayor
-de Productos Nacionales, calculado como
-IPMN/IPMNo, en que IPMN es el Indice de
-Precios al por Mayor de Productos Nacionales
-publicado por el INE e IPMNo el
-correspondiente a diciembre de 1999 IPMNo =
-159,23
-IIPMI : Indice del Indice de Precios al por Mayor
-de Productos Importados calculado como
-IPMI/IPMIo, en que IPMI es el Indice de
-Precios al por Mayor de Productos Importados
-publicado por el INE e IPMIo el
-correspondiente a diciembre de 1999 IPMIo =
-159,78
+IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12: polinomios de indexación de tarifas.
+Se calculan utilizando la siguiente fórmula general:
+INi = ai x IIPC + bi x IIPMN + ci x IIPMI donde:
+IIPC : Indice del Indice de Precios al Consumidor, calculado como IPC/IPCo, en que IPC es el Indice de Precios al Consumidor, publicado por el INE e IPCo el correspondiente a diciembre de 1999 IPCo = 102,31 IIPMN : Indice del Indice de Precios al por Mayor de Productos Nacionales, calculado como IPMN/IPMNo, en que IPMN es el Indice de Precios al por Mayor de Productos Nacionales publicado por el INE e IPMNo el correspondiente a diciembre de 1999 IPMNo = 159,23 IIPMI : Indice del Indice de Precios al por Mayor de Productos Importados calculado como IPMI/IPMIo, en que IPMI es el Indice de Precios al por Mayor de Productos Importados publicado por el INE e IPMIo el correspondiente a diciembre de 1999 IPMIo = 159,78
 A continuación se indican los valores de ai, bi y ci, para el respectivo INi.
-VER DIARIO OFICIAL DE 29.11.2001, PAGINA 6
-2. Las tarifas a cobrar a los usuarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
+VER DIARIO OFICIAL DE 29.11.2001, PAGINA 6 2. Las tarifas a cobrar a los usuarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
 2.1 Cargo fijo mensual por cliente:
 Se cobrará CFCL pesos mensualmente por cliente, independientemente del consumo, incluso si no hubiere.
 2.2 Cargo variable por servicio de agua potable:
@@ -129,7 +103,8 @@ mayor a 200 M3/día)
 Los valores referidos a Riles se indexarán por el índice IN8, indicado en el punto 1 de este decreto.
 2.6. La facturación del consumo de agua potable correspondiente a pilones de cargo municipal, instalados para el abastecimiento de viviendas de campamentos de emergencia, se efectuará aplicando las fórmulas tarifarias establecidas en el punto 1 de este decreto, considerando un consumo estimado de acuerdo al determinado por resolución de la entidad normativa, y un cargo fijo cliente por pilón.
 2.7. La facturación a usuarios de los servicios de alcantarillado de aguas servidas que tengan fuente propia de agua, se efectuará aplicando el cargo fijo cliente y demás fórmulas tarifarias aplicables a los servicios de recolección y disposición de aguas servidas que correspondan, establecida en los puntos 1 y 2.3 de este decreto, las que se aplicarán a los volúmenes de descargas que se determinen por cualquiera de las formas que considera el artículo 54º del decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción.
-2.8. La facturación a edificios y conjuntos residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en los puntos 1, 2.2 y 2.3 de este decreto, en la forma que consideran los artículos 73º del decreto supremo MOP 121/91 o 55º del decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción, según el caso, considerando las instrucciones que al efecto ha emitido la Superintendencia de Servicios Sanitarios.
+2.8. La facturación a edificios y conjuntos
+residenciales con un arranque de agua potable común, se efectuará aplicando las fórmulas tarifarias establecidas en los puntos 1, 2.2 y 2.3 de este decreto, en la forma que consideran los artículos 73º del decreto supremo MOP 121/91 o 55º del decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción, según el caso, considerando las instrucciones que al efecto ha emitido la Superintendencia de Servicios Sanitarios.
 2.9. Los grifos contra incendio, ubicados en la vía pública, de cargo de las Municipalidades, pagarán $1.483,0 x IN6 pesos por grifo.
 El índice IN6 corresponde a lo definido en el punto 1 de este decreto.
 2.10.En caso que la facturación se realice en períodos distintos de un mes, el cargo fijo cliente descrito en el punto 1 de este decreto se ponderará de acuerdo al número de meses contenidos en el período de facturación.
@@ -212,7 +187,7 @@ Se podrá cobrar un aporte reembolsable de AFRT pesos por metro cúbico de capac
 Si la disposición se efectúa con tratamiento el costo de capacidad del sistema de disposición se incrementará en los siguientes valores:
 Grupo 1: 335,45 $/m3 Grupo 2: 441,11 $/m3
 4.5. El valor máximo a cobrar por concepto de aportes de financiamiento reembolsable por capacidad, será igual al producto de los metros cúbicos de capacidad, equivalentes a los consumos o descargas incurridos en el año, por los montos de aporte establecidos en el punto 3.
-Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de Aysén S.A. en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario punta del proyecto del interesado.
+Para determinar dichos metros cúbicos se considerará el proyecto presentado por el interesado y aprobado por la Empresa de Servicios Sanitarios de Aysén S.A. en la forma que establece el decreto supremo Nº 453, de 1989, del Ministerio de Economía, Fomento y Reconstrucción y las instrucciones dadas por la Superintendencia de Servicios Sanitarios. En todo caso, estos metros cúbicos no podrán exceder a los resultantes de considerar el consumo medio diario del proyecto del interesado.
 5. Los valores resultantes de la aplicación de los cargos anteriormente mencionados en este decreto, se incrementarán en función de la tasa de tributación relevante que grava las utilidades de las sociedades anónimas abiertas, considerando los factores para las tasas de tributación que se indican a continuación (tasas intermedias se interpolarán lineal-mente):
 Tasa de Impuesto Relevante Factores
 15 1,0000
