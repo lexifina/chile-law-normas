@@ -1,0 +1,1 @@
+Artículo único.- Delégase en los Ministros de Vivienda y Urbanismo y de Hacienda la facultad de suscribir, bajo la fórmula Por Orden del Presidente de la República, los decretos supremos que distribuyan los recursos del Capítulo 02 de la Partida 18 de la Ley de Presupuestos, a que se refiere la Glosa 01 del mismo Capítulo.
