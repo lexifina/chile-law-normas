@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Axel Max Schmidt Chepillo, RUN. 3.888.893-5, en el cargo de Secretario Ministerial de Salud de la Región de Coquimbo, grado 5° EUS, 80% de asignación profesional, correlativo No. 345, en calidad de interino en el Ministerio de Salud, a contar del 16 de Marzo de 1988.
+2.- Declárase que el desempeño de este cargo está afecto a rendición de fianza y por razones impostergables de buen servicio el profesional en referencia asumirá en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3.- Déjase establecido que con la presente designación el Dr. Schmidt Chepillo conserva la propiedad del cargo de Director de Hospital 33 horas que sirve en el Hospital de La Serena.
+4.- Cárguese el gasto correspondiente a los Items 21-01-001 y 21-02-002 del Presupuesto del Ministerio de Salud.
