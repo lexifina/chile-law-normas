@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Se autoriza a la Municipalidad de Antofagasta para que destine cinco mil metros cuadrados de la plaza denominada Sotomayor para que se construya en ese terreno el Mercado consultado en la lei número 2,881 sobre autorizacion para contratar un empréstito.
