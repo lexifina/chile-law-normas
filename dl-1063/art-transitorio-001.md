@@ -1,1 +1,1 @@
-Artículo 1° transitorio.- Decláranse ajustados a derecho las adquisiciones y los correspondientes pagos, efectuados por Carabineros de Chile, con cargo a los ítem respectivos a contar desde el 27 de Abril de 1974, y hasta la fecha de publicación del presente decreto ley.
+Artículo 1° transitorio.- Decláranse ajustadas a derecho las adquisiciones y los correspondientes pagos, efectuados por Carabineros de Chile, con cargo a los ítem respectivos, a contar desde el 27 de Abril de 1974, y hasta la fecha de publicación del presente decreto ley.
