@@ -1,0 +1,2 @@
+1.- Autorízase el funcionamiento del Terminal de Buses No Urbano, de propiedad de Soc. de Inversiones Carod Ltda., Rut. 78.644.570-1, ubicado en calle E. Ramírez Esq. Sto. Domingo, en la ciudad de Purranque.
+2.- El propietario del terminal antes individualizado deberá dar cumplimiento a lo establecido en la Ordenanza Local sobre Terminales de Buses No Urbano, publicado en el Diario Oficial de fecha 29 de diciembre de 1995.
