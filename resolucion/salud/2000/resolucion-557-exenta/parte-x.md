@@ -1,0 +1,1 @@
+1°.- Modifícase la resolución N°2.359 del 20 de diciembre de 1999, de este Ministerio de Salud, que aprobó el enriquecimiento del producto alimenticio ''Spot'' de Nestlé Chile S.A., en el sentido que manteniendo el perfil de nutriente autorizado se modifica el nombre del producto cambiando de ''Spot'' a ''Nesquik''.
