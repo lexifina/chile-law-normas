@@ -1,0 +1,3 @@
+Artículo XIV.- A nivel comunal se constituirán Consejos Comunales Campesinos, encargados de informar y representar ante el Consejo Provincial, los acuerdos del Consejo Comunal. Además tendrán atribuciones específicas en materias relacionadas directamente con su respectiva jurisdicción. A estos Consejos Comunales deberán integrarse todas las organizaciones campesinas existentes y que estén representadas en el Consejo Provincial Campesino.
+El Ministro de Agricultura nombrará su representante ante cada Consejo Comunal Campesino.
+Cada organización estudiará en forma separada los asuntos que sean del caso y por intermedio de sus representantes harán llegar sus conclusiones a los Consejos Campesinos Comunales.
