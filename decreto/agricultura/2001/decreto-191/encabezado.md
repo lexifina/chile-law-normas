@@ -1,0 +1,7 @@
+APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES PARA EL PERSONAL DEL SERVICIO AGRICOLA Y GANADERO
+Santiago, 26 de octubre de 2001.- Hoy se decretó lo que sigue:
+Núm. 191.- Visto: Lo dispuesto en los artículos 47º y 49º de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, y en el párrafo 3º del título II de la ley Nº 18.834, sustituido por la ley Nº 19.165; la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero, modificada por la ley Nº 19.283; DS Nº 324 de 1998, del Ministerio de Agricultura; el DS Nº 1.825 de 1998 del Ministerio del Interior, que aprueba Reglamento de Calificaciones del Personal afecto al Estatuto Administrativo; la circular Nº 84, de 1993, del Ministerio del Interior; el artículo 32º número 8, de la Constitución Política de la República, y
+Considerando: Que la aplicación del decreto supremo Nº 324 de 1998, del Ministerio de Agricultura, que aprobó el Reglamento Especial de Calificaciones del Personal del Servicio Agrícola y Ganadero, hizo necesaria su revisión y la fijación de un nuevo Reglamento,
+D e c r e t o:
+Apruébase el siguiente Reglamento Especial de Calificaciones para el personal del Servicio Agrícola y Ganadero, el cual tiene por objeto fijar los parámetros y criterios para evaluar el desempeño y las aptitudes de dicho personal:
+REGLAMENTO ESPECIAL DE CALIFICACIONES PARA EL PERSONAL DEL SERVICIO AGRICOLA Y GANADERO
