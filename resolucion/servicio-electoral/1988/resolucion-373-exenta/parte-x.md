@@ -1,0 +1,1 @@
+1.- Acógese la solicitud de inscripción del Partido "Social Democracia Chilena", en el Registro de Partidos Políticos por haberse constituido legalmente en las Regiones X "Los Lagos"; XI "Aysén del General Carlos Ibáñez del Campo"; y XII "Magallanes y Antártica Chilena".
