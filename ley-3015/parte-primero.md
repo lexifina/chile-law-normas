@@ -1,0 +1,1 @@
+ARTICULO PRIMERO.- Esceptúanse del pago del impuesto estraordinario de cuatro por mil establecido por la lei número 2,988, de fecha 1° de Marzo del presente año, a los indíjenas radicados en comunidad en el territorio de la República en conformidad a las leyes respectivas.
