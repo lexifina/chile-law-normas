@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el Convenio sobre la Promoción y Protección de las Inversiones y su Protocolo Anexo, suscritos entre el Gobierno de la República de Chile y el Gobierno de Malasia, en Kuala Lumpur, el 11 de noviembre de 1992; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de sus textos en el Diario Oficial.
