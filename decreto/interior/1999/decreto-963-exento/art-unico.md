@@ -1,0 +1,1 @@
+Artículo único: Confiérese Patrocinio Oficial del Supremo Gobierno a la Fiesta de la Primavera de la Región Metropolitana, a realizarse en la ciudad de Santiago entre los días 2 y 3 de octubre de 1999 por ser un evento de interés nacional.
