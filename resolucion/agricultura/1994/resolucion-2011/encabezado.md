@@ -1,4 +1,6 @@
-MODIFICA RESOLUCION N° 1.445, DE 1988, RESPECTO A INTERNACION DE MATERIAL VEGETAL DE PRODUCCION MERISTEMATICA
+MODIFICA RESOLUCION N° 1.445, DE 1988, RESPECTO A
+INTERNACION DE MATERIAL VEGETAL DE PRODUCCION
+MERISTEMATICA
 Santiago, 24 de Agosto de 1994.- Hoy se resolvió lo que sigue:
 Núm. 2.011 exenta.- Visto: Lo dispuesto en el Decreto Ley N° 3.557 de 1980, sobre Protección Agrícola, las Resoluciones N° 350 y 39 de 1981 y N° 1.445 de 1988, expedidas por este Servicio, los informes el Sub-Depto. de Diagnóstico y Vigilancia y la Dirección Regional SAG Región Metropolitana, y,
 Considerando:
