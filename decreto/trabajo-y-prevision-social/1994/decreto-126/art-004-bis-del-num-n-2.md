@@ -1,0 +1,1 @@
+Artículo 4º bis: El Servicio, dependiendo de su capacidad presupuestaria, podrá contratar seguros suplementarios o complementarios de salud, a través de Compañías de Seguros, con el fin de otorgar mayores beneficios a sus afiliados y además podrá incluir seguros que cubran enfermedades de alto costo, sin definición de patología y seguros de cobertura dental.
