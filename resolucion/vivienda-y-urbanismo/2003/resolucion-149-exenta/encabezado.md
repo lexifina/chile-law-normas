@@ -1,0 +1,3 @@
+LLAMA A POSTULACION AÑO 2003, PRIMER LLAMADO A SUBSIDIO HABITACIONAL D.S. Nº 235, DE 1985, PROGRAMA PET
+Núm. 149 exenta.- Antofagasta 25 de marzo de 2003.- Vistos: El D.S. Nº 235 (V y U) de 1985 y sus modificaciones, Reglamento de participación de las Instituciones del Sector Vivienda en el desarrollo de Programas Especiales de construcción de viviendas sociales y sus modificaciones posteriores; lo establecido en el decreto Nº 397 (V y U), de 1976 Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región, Subrogante.
+R e s u e l v o:
