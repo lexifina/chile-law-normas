@@ -1,0 +1,1 @@
+"Artículo único.- Rehabilítase, póstumamente a partir del 8 de junio de 1976 en su nacionalidad chilena de la que fue privado por Decreto Supremo del Ministerio del Interior N° 588, de 7 de junio de 1976, a don Orlando Letelier del Solar.".
