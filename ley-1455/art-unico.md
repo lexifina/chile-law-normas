@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se autoriza al Presidente de la República para que invierta hasta la suma de quinientos mil pesos en la construccion de un ferrocarril, de trocha de 1 metro, entre el puerto de Papudo i el punto denominado El Rayado en el ferrocarril de Calera a Cabildo.
