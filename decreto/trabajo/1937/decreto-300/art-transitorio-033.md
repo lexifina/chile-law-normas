@@ -1,0 +1,3 @@
+Art. 33. Para los efectos de la aplicación de los incisos a) y c) del Art. 7.o transitorio de la Ley, regirá lo dispuesto en el Art. 16 de este Reglamento.
+Los empleados a que se refieren los incisos a), b) y c) del Art. 7.o transitorio de la Ley, tendrán derecho al aumento que resulte de la aplicación del sueldo vital o de la escala, en su caso, si dicho aumento fuere igual o inferior al 40% de los sueldos de que disfrutaban el 1.o de Enero de 1937.
+Para calcular el aumento establecido en favor de los empleados y profesores de las escuelas primarias gratuitas, que gocen de trienios, no se considerará el exceso sobre $ 4,800 en los sueldos que pasen de esa suma.

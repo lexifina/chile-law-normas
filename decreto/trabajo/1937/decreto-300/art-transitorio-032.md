@@ -1,0 +1,1 @@
+Art. 32. Para los efectos del inciso 2.o del Art. 4.o transitorio de la Ley se considerarán como aumentos que empezaron a regir del 1.o de Enero de 1935, los que efectivamente se hubieren iniciado en esa fecha y aparecieren cancelados en el primer documento de pago correspondiente al indicado mes.
