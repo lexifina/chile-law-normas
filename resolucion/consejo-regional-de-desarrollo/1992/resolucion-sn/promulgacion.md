@@ -1,0 +1,1 @@
+Anótese y Comuníquese a los Organismos e Instituciones.- Juan Andueza Silva, Intendente de la V Región, Presidente del Consejo Regional de Desarrollo V Región.- Juan Ruiz Reyes, Contralor Regional, Valparaíso.- Hugo Fuenzalida Cerpa, Ministro I. Corte de Apelaciones Valparaíso.
