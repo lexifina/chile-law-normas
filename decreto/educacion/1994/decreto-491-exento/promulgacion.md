@@ -1,0 +1,2 @@
+Anótese, publíquese e insértese en la recopilación oficial de la Contraloría General de la República.- Por Orden del Presidente de la República, Sergio Molina Silva, Ministro de Educación.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted, Jaime Pérez de Arce Araya, Subsecretario de Educación.
