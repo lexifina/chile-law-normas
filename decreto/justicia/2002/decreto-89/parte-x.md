@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Estudios para el Desarrollo de una Minería Sustentable", la que podrá usar también la sigla o abreviatura, "CEMS", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de mayo de 2001 y 8 de enero de 2002, ambas otorgadas ante la Notario Público de Santiago, doña Nancy de la Fuente Hernández.
