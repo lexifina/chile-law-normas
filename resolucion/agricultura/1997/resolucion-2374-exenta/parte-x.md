@@ -24,7 +24,7 @@ Los Centros de Inseminación para exportar Semen a Chile deberán ser habilitado
 3. De la admisión de los toros en el Centro
 Sólo son admitidos en el Centro los animales que:
 3.1. Provienen de predios libres de Brucelosis, Tuberculosis y Leucosis.
-3.2. Han realizado una cuarentena de pre-entrada que cumple con lo establecido por las autoridades sanitarias del país, durante la cual han sido sometidos con resultados negativos a las pruebas diagnósticas de rutina que se efectúan en el Centro.
+3.2. Han realizado una cuarentena de pre-entrada que cumple con lo establecido por las autoridades sanitarias del país, durante la cual han sido sometidos con resultados negativos a las pruebas diagnósticas de rutina que se efectúan en el Centro. Entre las que debe encontrarse una prueba de Elisa de captura de antígeno para Diarrea Viral Bovina.
 3.3. No provienen de predios en los cuales se ha diagnosticado BSE, no son casos confirmados ni sospechosos de BSE, como tampoco tienen antecedentes familiares de esta enfermedad.
 4. De los animales residentes
 4.1. Los animales residentes en el Centro productor de semen son sometidos a inspección permanente de salud por el Médico Veterinario, y en ellos no se ha constatado signos clínicos de enfermedades infectocontagiosas susceptibles de ser transmitidas por el semen, en los 12 meses anteriores a la recolección de la partida de semen con destino a Chile.
@@ -33,7 +33,7 @@ Sólo son admitidos en el Centro los animales que:
 - IBR/IPV: Seroneutralización no presentando títulos iguales o superiores en dilución 1/4; o prueba de ELISA; o Aislamiento viral.
 - Campylobacteriosis fetal: Inmunofluorescencia Directa o cultivo de muestras prepuciales o de lavados de vagina artificial.
 - Tricomoniasis: Examen microscópico y cultivo de muestras prepuciales o de lavados de vagina artificial.
-- Diarrea Viral Bovina: Aislamiento viral, inmunofluorescencia o inmunoperoxidasa, o bien el Centro se encuentra libre.
+- Diarrea Viral Bovina: SUPRIMIDAS
 - Paratuberculosis: Prueba de ELISA o Fijación de Complemento o Cultivo de Fecas, o bien el Centro es reconocido libre.
 - Leucosis Bovina Enzoótica: Inmunodifusión en agar o prueba de ELISA.
 - Tuberculosis Bovina: Prueba de Intradermo-reacción simple con PPD mamífera de acuerdo a los estándares oficiales del país.
@@ -47,7 +47,8 @@ Sólo son admitidos en el Centro los animales que:
 - Leucosis Enzoótica Bovina: Inmunodifusión en agar gel (AGID), o test ELISA. Se exceptúan de esta exigencia, aquellos Centros que están libres de la enfermedad, de acuerdo al programa oficial del país para la Certificación de Plantel Libre de Leucosis Enzoótica Bovina.
 - IPV/IBR: Seroneutralización no presentando títulos iguales o superiores en dilución 1/8; o inmunodifusión en agar gel; o prueba de ELISA; o Aislamiento viral.
 - Campylobacteriosis (C. fetus): Inmunofluorescencia o cultivo de muestras prepuciales o de lavados de vagina artificial.
-- Leptospirosis: Prueba serológica de micro aglutinación presentando títulos inferiores a 50% en dilución 1/100; o tratamiento de 2 inyecciones de dihidroestreptomicina en dosis de 25 mg/kg. de peso vivo, con 14 días de intervalo, aplicando la segunda dosis dentro de los tres días previos a la extracción del semen para Chile.
+- Leptospirosis: Prueba serológica de micro
+aglutinación presentando títulos inferiores a 50% en dilución 1/100; o tratamiento de 2 inyecciones de dihidroestreptomicina en dosis de 25 mg/kg. de peso vivo, con 14 días de intervalo, aplicando la segunda dosis dentro de los tres días previos a la extracción del semen para Chile.
 - Tricomoniasis: Cultivo de Muestras Prepuciales.
 - Diarrea Viral Bovina: Aislamiento viral, inmunofluorescencia o inmunoperoxidasa.
 6. Del semen
