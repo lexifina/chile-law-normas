@@ -1,3 +1,0 @@
-Artículo 76°.- Cada trabajo de consultoría será objeto de una calificación dentro de los treinta días siguientes a su término oficial.
-La calificación será efectuada por una Comisión Calificadora integrada por el Jefe del Departamento correspondiente o Jefe Regional de la Dirección contratante, quien la presidirá y por dos profesionales universitarios designados por el Director Nacional o por el Secretario Regional Ministerial, en cuyo caso, podrá ser cualquiera de los radicados en su región, que deberán tener igual o superior grado al inspector fiscal. El inspector fiscal hará las veces de Secretario.
-Esta calificación no libera al consultor de la responsabilidad legal y reglamentaria que le cabe en la ejecución de un trabajo de consultoría.
