@@ -4,3 +4,4 @@ El Instituto determinará la cantidad de unidades posológicas y demás mencione
 La distribución de estas muestras, que efectúe el establecimiento a los médicos-cirujanos y cirujanos dentistas, se materializará mediante recibo que se otorgará en copia y original cuyo formato y contenido será aprobado por resolución del Ministerio de Salud.
 El original de dicho documento, suscrito por el profesional, será mantenido en custodia por el establecimiento durante el plazo de dos años contados desde su recepción y estará a disposición de la autoridad sanitaria. La copia quedará en poder del profesional.
 Los establecimientos podrán asimismo informar acerca de estos productos, en forma directa y personalizada, a los profesionales encargados de su prescripción y dispensación.
+El régimen aplicable en este artículo a las benzodiazepinas, con excepción de aquellas que contengan lorazepan, triazolam o flumitrazepan, será aplicable también el producto zolpidem.
