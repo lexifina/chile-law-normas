@@ -1,0 +1,3 @@
+AUTORIZA A "FUNDACION DE AYUDA AL NIÑO LIMITADO - COANIL" PARA EFECTUAR COLECTA PUBLICA
+Núm. 678 exento.- Santiago, 14 de mayo de 2004.- Visto: Los antecedentes adjuntos, el informe del Departamento de Pensiones de Gracia, Rifas, Sorteos y Colectas, y teniendo presente lo dispuesto en el artículo 1º, párrafo IV de la ley Nº16.436; el decreto supremo Nº 955, de 3 de junio de 1974, de Interior, y sus modificaciones, reglamento sobre Rifas, Sorteos y Colectas, y lo dispuesto en la resolución Nº 520, de 1996, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55, de 1992, ambas de la Contraloría General de la República,
+D e c r e t o:
