@@ -1,0 +1,1 @@
+Apruébase el adjunto Reglamento para el Servicio de Correspondencia presentado por la Dirección General de Correos y Telégrafos. Una copia de él, autorizada por el Subsecretario de Interior, se publicará en el 'Diario Oficial' conjuntamente con el presente decreto.
