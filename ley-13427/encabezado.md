@@ -1,0 +1,3 @@
+ACLARA LA LEY NUMERO 12,417, QUE AUTORIZO LA INTERNACION DE TRES STATIONS-WAGONS DESTINADOS A LA DIRECCION GENERAL DE PRISIONES
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
