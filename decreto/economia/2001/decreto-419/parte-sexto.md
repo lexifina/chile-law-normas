@@ -1,0 +1,1 @@
+Artículo sexto.- La inversión estimada por Progas S.A. para desarrollar el proyecto completo de distribución de gas natural en la comuna de Calama y que se materializará en el período 2002 - 2020, será de US$9.543.000.-
