@@ -1,0 +1,1 @@
+Artículo transitorio.- Mientras los estatutos del Instituto de Investigaciones Agropecuarias no establezcan la composición de su Consejo Directivo y éste no entre en funciones continuará siendo administrado por un delegado designado por el Gobierno para ello.
