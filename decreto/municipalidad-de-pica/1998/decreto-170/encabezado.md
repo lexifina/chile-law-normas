@@ -1,0 +1,4 @@
+DICTA ORDENANZA LOCAL SOBRE TARIFAS DEL SERVICIO DOMICILIARIO POR EXTRACCION DE BASURA Y EXENCIONES TOTALES Y PARCIALES
+Núm. 170.- Pica, 4 de mayo de 1998.- Vistos: Los artículos 6º, 7º y 9º del D.L. 3.063, de 1979, Ley de Rentas Municipales, modificada por la Ley Nº 19.388, publicada en el Diario Oficial de 30 de mayo de 1995; el acuerdo del Concejo Municipal adoptado en la sesión ordinaria Nº 04, de fecha 2 de enero de 1998, la necesidad de establecer las condiciones generales para determinar las tarifas para el cobro del servicio domiciliario de aseo, así como las condiciones necesarias para su exención parcial o total; y en uso de las facultades que me confiere el artículo 56 de la Ley Nº 18.695 Orgánica Constitucional de Municipalidades.
+D e c r e t o:
+Díctase la siguiente ''Ordenanza local sobre condiciones necesarias para la fijación de tarifas del servicio domiciliario por extracción de basura y exenciones totales y parciales''.
