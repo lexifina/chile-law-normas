@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Apoyo a la Niñez y Juventud en Riesgo Social", con domicilio en la provincia de Concepción, Octava Región, del Bio-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 25 de enero y 30 de octubre de 1991 otorgadas ante los Notarios Públicos de Temuco, don Ricardo Andrés Fonseca Gottschalt, y don Francisco Contreras Acuña, respectivamente, ambos suplentes de don Raúl González Bécar.
