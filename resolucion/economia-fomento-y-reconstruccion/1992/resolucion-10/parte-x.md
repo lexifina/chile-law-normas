@@ -1,0 +1,2 @@
+1.- Apruébase la disolución de la Cooperativa de Vivienda y Servicios Habitacionales Fermín García Valenzuela Limitada, de El Tabo, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Todas las autoridades de la cooperativa cesarán en su funciones, a contar de la fecha señalada en el número uno deberán entregar mediante inventario ante Ministro de Fe, toda la documentación, bienes, útiles y enseres que se encuentren bajo responsabilidad a la comisión liquidadora nominada en la escritura pública aludida en el considerando segundo.
