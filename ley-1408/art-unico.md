@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para contratar a precio alzado, hasta por la suma de cuatrocientos cincuenta mil pesos, la construccion de un hospital para niños, en la ciudad de Santiago, con capacidad para recibir, por lo ménos, doscientas cincuenta camas.
