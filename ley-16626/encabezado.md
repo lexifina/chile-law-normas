@@ -1,0 +1,3 @@
+CONCEDE FRANQUICIAS TRIBUTARIAS A LA SOCIEDAD PROTECTORA DE ANIMALES "BENJAMÍN VICUÑA MACKENNA".
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+PROYECTO DE LEY:
