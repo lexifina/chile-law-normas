@@ -1,0 +1,1 @@
+Artículo 3º.- Los Consejos Locales de Deportes que se encuentren reconocidos por la Dirección General de Deportes y Recreación a la fecha de entrada en vigencia del presente Reglamento, deberán, dentro del plazo de 180 días, acordar las modificaciones a las disposiciones de sus Estatutos, que sean necesarias para el cumplimiento de lo dispuesto en este Decreto Reglamento.
