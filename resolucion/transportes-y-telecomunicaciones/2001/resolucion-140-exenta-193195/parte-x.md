@@ -1,0 +1,1 @@
+Derógase, a contar del 2 de enero de 2002, la resolución exenta Nº 1.068, de 22 de mayo de 1997, de la Empresa de Correos de Chile, y todas sus modificaciones que crearon y reglamentaron el servicio postal denominado "Correo Expreso".
