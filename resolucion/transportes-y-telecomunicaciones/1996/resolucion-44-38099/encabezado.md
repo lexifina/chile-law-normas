@@ -1,0 +1,2 @@
+INCORPORA VIAS PARA LA CIRCULACION DE VEHICULOS DE LOCOMOCION COLECTIVA EN LA CIUDAD DE COYHAIQUE Núm. 44 exenta.- Coyhaique, 27 de mayo de 1996.- Visto: La Resolución N° 36/1991, complementada por la Resolución N° 10/1992, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; lo informado por la Prefectura de Carabineros Aysén N° 27, en oficio N° 252, de 12/04/96, y la opinión de la I. Municipalidad de Coyhaique, contenida en oficio N° 643, de 26/04/96.
+Resuelvo:
