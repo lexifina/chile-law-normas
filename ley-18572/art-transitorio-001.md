@@ -1,0 +1,1 @@
+Artículos Transitorios (arts. 1-5) Artículo 1°.- Mientras no se efectúe el encasillamiento a que se refiere el artículo 2° transitorio, el personal de la Comisión Chilena del Cobre continuará prestando servicios en las mismas condiciones en que se desempeña actualmente.
