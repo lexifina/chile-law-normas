@@ -1,0 +1,1 @@
+Artículo 1º Suspéndese para el Presupuesto del año 1927, las disposiciones de los incisos 2º y 3º del artículo 5º del decreto-ley número 718, de 13 de Noviembre de 1925, y, en consecuencia, el ejercicio de dicho presupuesto terminará el 31 de Diciembre del mismo año.
