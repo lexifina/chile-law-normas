@@ -1,4 +1,5 @@
-INTERPRETA INCISO 3° DEL ARTICULO 22° DE LA LEY N° 12.041, SOBRE FOMENTO DE LA MARINA MERCANTE NACIONAL Santiago, 23 de Diciembre de 1975.- La H. Junta de Gobierno decreto hoy lo que sigue:
+INTERPRETA INCISO 3° DEL ARTICULO 22° DE LA LEY N° 12.041, SOBRE FOMENTO DE LA MARINA MERCANTE NACIONAL
+Santiago, 23 de Diciembre de 1975.- La H. Junta de Gobierno decreto hoy lo que sigue:
 Núm. 1.297.- Vistos: Lo dispuesto en los decretos leyes N°s. 1 y 128, de 1973, y N° 527, de 1974, y Considerando:
 Que el inciso 3° del artículo 22° de la ley N° 12.041, mofificado por el decreto ley N° 466, de 1974, establece que las cargas reservadas de importación y exportación podrán ser transportadas hasta en un 50% por naves del país de origen o destino, siempre que dicho país reconozca igual derecho a las naves chilenas con respecto a cargas semejantes o, transitoriamente, en porcentajes inferiores, en las circunstancias y condiciones previstas en el artículo 37 de la indicada ley;
 Que lo expuesto precedentemente constituye el reconocimiento de un principio de reciprocidad que, como norma general, debe llevarse a la práctica a través de convenios de reserva o distribución de carga de importación o exportación sin perjuicio de que este principio opere al margen de convenios cuando la reciprocidad ha sido reiteradamente reconocida por otros países.
