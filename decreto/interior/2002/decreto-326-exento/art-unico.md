@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto lo dispuesto en el artículo único del decreto exento Nº 1.108, de fecha 13 de octubre de 1998, mediante el cual se autorizó la circulación en días sábado en la tarde, domingo y festivos del station wagon, Kia Motors, Placa Unica PS 7291-K.
