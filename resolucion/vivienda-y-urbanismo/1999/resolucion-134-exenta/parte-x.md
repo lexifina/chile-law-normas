@@ -11,9 +11,11 @@ Programas a los que se puede postular
 - Postulación individual y colectiva.
 VIVIENDAS BASICAS MODALIDAD SERVIU
 VER D.O DE 27.05.1999
-Nota: Para todos los cálculos, el valor de la unidad de fomento debe ser considerada al 31 de mayo de 1999.
+Nota: Para todos los cálculos, el valor de la unidad de
+fomento debe ser considerada al 31 de mayo de 1999.
 2.- Programa Adulto Mayor y Discapacitados
-- Coyhaique Adulto Mayor Oferta 9 : 4 viviendas
+- Coyhaique
+Adulto Mayor Oferta 9 : 4 viviendas
 Discapacitados en Silla
 de Ruedas Oferta 10 : 2 viviendas. Las exigencias
 corresponden a
@@ -22,7 +24,8 @@ las requeridas en la oferta 1.
 Adulto Mayor Oferta 11 : 1 Vivienda
 Adulto Mayor Oferta 12 : 1 Vivienda de recuperación
 Viviendas Tercera Edad o Adulto Mayor
-- No requiere ahorro al postular - Inmuebles se entregan en arriendo o comodato
+- No requiere ahorro al postular
+- Inmuebles se entregan en arriendo o comodato
 3.- Subsidios Básicos Privados o de Libre Elección, postulación individual y colectiva, toda la Región.
 Recursos comprometidos 24.000 UF.
 Totalidad subsidios 100: Postulación Individual
@@ -47,26 +50,3 @@ Oferta Localidad Nº de Cupos
 20 Chile Chico 27
 21 Tortel 15
 22 Cochrane 13
-5.- Subsidio Viviendas Progresivas II Etapa, toda la región, postulación individual y colectiva.
-Recursos comprometidos 2.820 UF.
-Cantidad subsidios 60
-Oferta Valor Monto Ahorro Ahorro Tipo
-Vivienda Subsidio Postular Total Postulante
-UF. UF. UF. UF.
-23 II Etapa 43 38 5 5 Benef. I
-Etapa
-24 II Etapa 60 55 5 5 Benef.
-Caseta
-Sanitaria.
-Fecha de acreditación del ahorro
-Para todos los programas que se señalan la exigencia de ahorro debe acreditarse al 31 de mayo de 1999.
-Ahorro a acreditar:
-Viviendas Básicas Serviu:
-Conforme a lo establecido en el D.S. 62/84 (V. y U.) y sus modificaciones posteriores, en especial el art. 11, fíjese en el 2% del valor de la vivienda, como mínimo, el ahorro que los interesados deben acreditar al momento de la postulación; y en 4% del valor de la vivienda, como mínimo, el valor que los seleccionados deben acreditar al momento de la asignación del inmueble.
-Subsidio de Viviendas Básicas Privadas: 20 Unidades de Fomento.
-Subsidio de Vivienda Progresiva I Etapa: 3 UF. para postular y 8 UF. a la entrega del Certificado.
-Postulación Subsidio de Vivienda Progresiva II Etapa: 5 UF. para postular.
-Postulación Subsidio de Vivienda Progresiva I Etapa con renuncia a II Etapa: 8 UF. para postular y 13 UF. para asignar.
-Valor Monto Ahorro al Ahorro al
-Vivienda Subsidio Postular Asignar
-269 UF. 256 UF. 8 UF. 13 UF.
