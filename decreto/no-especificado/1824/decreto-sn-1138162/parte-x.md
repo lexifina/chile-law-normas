@@ -1,0 +1,3 @@
+1.° Rehabilitese la casa fabrica de polvora para la elavoracion de la de minas, fabricándose tambien la que se necesite para la defensa nacional.
+2.° Póngase en remate, fijando los carteles de estilo, y ofreciendo dos mil quintales de salitre refinado que existen en los almacenes de Valparaiso.
+3.° El Ministro de Estado en el Departamento de Hacienda y encargado del despacho de Guerra y Marina lo queda igualmente de la ejecucion de este decreto, exijiendo del Tribunal de Minería y Comandante Jeneral de Artíllería que le presenten los inventarios de las maquinas y útiles de la casa. Imprímase en el Boletin.
