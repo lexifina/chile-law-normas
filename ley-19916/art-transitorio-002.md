@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- El primer llamado a concurso para proveer los cargos de promoción actualmente vacantes en las plantas de Directivos de Carrera, de Profesionales, de Fiscalizadores y de Técnicos, conforme a las reglas contenidas en el número 2) del artículo 1º, deberá efectuarse dentro del plazo de 90 días contados desde la publicación de la presente ley.
