@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación María Madre", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de agosto de 2002 y 28 de mayo de 2003, otorgadas en las Notarías Públicas de Santiago, de don Enrique Tornero Figueroa, la primera y de don Raúl Iván Perry Pefaur, la segunda.
