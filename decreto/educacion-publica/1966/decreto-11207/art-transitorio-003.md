@@ -1,0 +1,1 @@
+Artículo 3º.- Por el presente año, para los efectos del cálculo de la nota de promoción la fracción igual o superior a 0,5 de la nota final de cada asignatura se aproximará al entero superior. La fracción inferior a 0,5 se conservará.
