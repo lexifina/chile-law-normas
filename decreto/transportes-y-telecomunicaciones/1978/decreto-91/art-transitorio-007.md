@@ -1,1 +1,1 @@
-Artículo 7°- No obstante lo establecido en el artículo 29°, los empleados y obreros que al 5 de Abril de 1960 hubieren estado afectos a regímenes de previsión distintos al de la Caja Nacional de Empleados Públicos y Periodistas, han continuado afectos al régimen de previsión que tenían.
+Artículo 7°.- No obstante lo establecido en el artículo 29°, los empleados y obreros que al 5 de Abril de 1960 hubieren estado afectos a regímenes de previsión distintos al de la Caja Nacional de Empleados Públicos y Periodistas, han continuado afectos al régimen de previsión que tenían.
