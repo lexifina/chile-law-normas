@@ -1,0 +1,1 @@
+ARTICULO 11.- Los talleres artesanales molestos, industrias y/o almacenamientos inofensivas o molestas, y equipamiento a Escala Comunal y Regional e Interurbana, deberán emplazarse en calles de a lo menos 10 mts. de ancho y cumplir con las demás disposiciones de la presente Ordenanza.

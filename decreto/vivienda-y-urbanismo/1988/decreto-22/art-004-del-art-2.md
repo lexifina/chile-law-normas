@@ -1,0 +1,1 @@
+ARTICULO 4.- Corresponde a la Dirección de Obras Municipales de San Miguel la responsabilidad en la aplicación y observancia de las normas del presente Seccional y su Ordenanza Local, y a la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo la supervigilancia de su cumplimiento y la interpretación técnica de su contenido
