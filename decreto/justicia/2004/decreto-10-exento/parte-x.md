@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal del Centro Educacional de Alta Tecnología CEAT", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 143, con fecha 7 de mayo de 2003, ante el Notario Público de Concepción, don Jorge Condeza Vaccaro.
