@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Luxemburgo", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de febrero de 2001, y 16 de enero y 14 de mayo de 2002, otorgadas en las Notarías Públicas de Curicó, de don René León Manieu, la primera y la tercera y de Santiago, de don René Benavente Cash, la segunda.
