@@ -1,1 +1,0 @@
-Prorrógase hasta el 10 de junio del 2002, el plazo establecido en el numeral 1º de la resolución exenta Nº58 de 27 de mayo de 1997 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la XII Región.
