@@ -1,0 +1,1 @@
+Extíngase, de conformidad con lo dispuesto en los Artículos 14° y 23°, letra c) de la Ley No. 18.168, la concesión de Radiodifusión Sonora en Frecuencia Modulada, otorgada a la Sociedad Rojas y Uribe Compañía Limitada, para la ciudad de Caldera, por haberse alterado, sin permiso previo, la ubicación de los estudios, planta transmisora y potencia de transmisión de la radioemisora.
