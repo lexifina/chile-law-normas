@@ -1,0 +1,5 @@
+Artículo 6°: Para cada concurso, de acuerdo a la naturaleza de los cargos a proveer, se confeccionarán las Bases de Selección, las que deberán contener a lo menos la siguiente información:
+a) Descripción y especificación de los cargos llamados a Concurso: Se indicará el Nombre o Denominación y Especialidad de los cargos, horas semanales, lugar y condición de trabajo, instrucción y experiencia otro antecedente que se considere relevante para definir los cargos ofrecidos y las condiciones que deban reunir los postulantes.
+b) Plazo a contemplar en las diversas etapas del Concurso los cuales deberá ser un mínimo de 15 días para recepción de antecedentes y un máximo de 20 días hábiles en total para resolver el Concurso, para apelar de sus resultados y resolver los reclamos. Los plazos se contarán a partir del día siguiente al último de la etapa anterior.
+c) Factores y Puntajes a considerar y procedimientos para la evaluación de los antecedentes presentados.
+d) Instrucciones generales, formularios que se utilizarán en el proceso del Concurso y naturaleza y calidad de los antecedentes requeridos al postulante.

@@ -1,0 +1,1 @@
+Artículo 21°: Los funcionarios que de acuerdo a los Artículos 11° y 16°, se designen para participar en las Comisiones, podrán participar sólo en una de ellas y se entenderá en Comisión de Servicio para todos los efectos legales.

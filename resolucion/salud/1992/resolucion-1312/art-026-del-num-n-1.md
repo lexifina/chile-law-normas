@@ -1,0 +1,1 @@
+Artículo 26°: Si se declarase desierto el concurso, por falta de oponentes, el Director del Servicio podrá designar sin más trámite a cualquier nuevo interesado idóneo siempre y cuando no hubiere transcurrido más de seis meses desde la fecha de cierre de la recepción de antecedentes de dicho concurso.
