@@ -1,0 +1,1 @@
+"Artículo único.- Intercálase en el inciso tercero del artículo 124 de la Ley General de Pesca y Acuicultura contenida en el decreto supremo N° 430, del Ministerio de Economía, Fomento y Reconstrucción, de 1992, entre las palabras "de" e "Iquique", la expresión "Arica,".
