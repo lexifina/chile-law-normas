@@ -1,0 +1,3 @@
+Artículo segundo: La Presidencia de la República deberá disponer de la infraestructura adecuada y de personal calificado para la entrega de un adecuado servicio de alimentación.
+Para lo anterior, se deberá dar cumplimiento al "Reglamento sobre condiciones sanitarias y ambientales básicas en los lugares de trabajo", decreto Nº 594/1999 del Ministerio de Salud, y en especial al D.S. Nº 977, de 1996, del Ministerio de Salud.
+El servicio de alimentación, consistente en desayuno, almuerzo y cena, será prestado por la Presidencia de la República a través de personal calificado en la elaboración, preparación y manipulación de alimentos y proporcionado en un lugar cuya infraestructura se encuentre especialmente diseñada para ello.
