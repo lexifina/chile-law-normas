@@ -1,0 +1,4 @@
+DECLARA NORMA OFICIAL QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 146 exento.- Santiago, 31 de Julio de 1995.- Visto: Estos antecedentes, los Oficios N°s 11.242-400 y 11.318-401 de 9 de Mayo y 16 de Junio de 1995 respectivamente, del Instituto Nacional de Normalización; lo informado por el señor Superintendente de Electricidad y Combustibles mediante el Ord. N° 1.959, de 1° de Junio de 1995; lo informado por el señor Secretario Ejecutivo de la Comisión Nacional de Energía mediante los Ordinarios N° 441/95 y 621/95 de 24 de Mayo de 1995 y 14 de Julio de 1995 respectivamente; el D.F.L.
+N° 1, de 1982; lo dispuesto en los artículos 2° y 3° N° 14 y N° 26 de la Ley N° 18.410; el D.F.L. N° 88 de Hacienda, de 1953; lo previsto en el Decreto N° 654, de 1994, del Ministerio del Interior y en la Resolución N° 55, de 1992, de la Contraloría General de la República.
+D e c r e t o:
