@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados Colegio Francisco de Aguirre, de La Serena", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 79, con fecha 06 de Agosto de 1985, ante el Notario Público de La Serena, doña Luz Alvarez Madariaga.
+3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley 349, de 1974, y sus modificaciones.
