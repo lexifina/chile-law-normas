@@ -1,0 +1,1 @@
+Segundo: El Parque Nacional de Turismo a que se refiere el presente decreto quedará bajo la tuición y administración de la Dirección de Agricultura y Pesca, dependiente del Ministerio de Agricultura, facultades que se ejercerán a través del Departamento Forestal.
