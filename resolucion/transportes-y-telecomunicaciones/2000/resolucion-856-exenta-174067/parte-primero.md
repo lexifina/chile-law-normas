@@ -1,0 +1,1 @@
+Artículo primero: La presente norma establece el procedimiento para rendir los exámenes establecidos en los artículos 8º, 10º, 12º, 14º y 16º del Reglamento del Servicio de Aficionados a las Radiocomunicaciones, en adelante el Reglamento.
