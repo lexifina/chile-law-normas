@@ -1,0 +1,1 @@
+Apruébase el adelanto de la vigencia del reavalúo de los bienes raíces no agrícolas de la comuna de Placilla, a partir del segundo semestre de 1997, de conformidad a lo previsto en el artículo 2º de la Ley 19.380.
