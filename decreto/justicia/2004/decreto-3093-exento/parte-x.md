@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social, Cultural y Educacional Ngehuin", que podrá usar también el nombre "O.N.G. Corporación Ngehuin", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 423, con fecha 25 de abril de 2003, y la escritura pública de fecha 17 de agosto de 2004, otorgados ante los Notarios Públicos de Concepción, don Enrique Herrera Silva, la primera, y don Carlos Alvarez Núñez, Interino, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
