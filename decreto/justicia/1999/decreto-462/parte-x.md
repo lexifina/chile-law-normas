@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Asociación Deportiva Metropolitana de Ciclismo Laboral - Ancla'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 6.731, de fecha 29 de octubre de 1998, y la escritura pública de fecha 23 de marzo de 1999, ambas ante el Notario Público de Santiago, don José Musalem Saffie.
