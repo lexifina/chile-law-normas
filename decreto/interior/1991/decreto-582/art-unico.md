@@ -1,0 +1,1 @@
+Artículo único: Apruébase las Bases Administrativas Generales que se acompañan, las que se entenderán forman parte integrante del presente decreto, destinado a ser aplicadas a contrato de obras del Programa FNDR.- BID., Préstamo 578/OC-CH cuyo monto sea igual o superior a US$ 200.000.- (Doscientos mil Dólares).
