@@ -1,4 +1,4 @@
-Artículo tercero: Se podrán presentar proyectos que en el marco de la finalidad indicada en el Artículo 1°, esto es la prevención del consumo indebido de drogas y/o el tratamiento y rehabilitación de personas afectadas por la drogadicción, consideren además:
+Artículo tercero: Se podrán presentar proyectos que en el marco de la finalidad indicada en el Artículo Primero, consideren además:
 1. El interés de la comunidad con dicho propósito;
 2. Involucren a una o más instituciones, organizaciones y/o agrupaciones de la comunidad en la jurisdicción de una Municipalidad;
 3. Se encuadren dentro de los siguientes criterios:
