@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al profesor de Música señor Luis Vergara Quintero, por su valiosa trayectoria y aporte en el ámbito de la Música y la Educación, en Panamá otros países y latinoamericanos.
