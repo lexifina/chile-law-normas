@@ -1,0 +1,1 @@
+Artículo 3º. El monto de los derechos a cobrar en el segundo semestre de 2004, será aquel que se informó al Servicio de Impuestos Internos antes de 15 de diciembre del 2003, debidamente actualizado conforme a la variación experimentada por índice de precios al consumidor (IPC), en el primer semestre del año en curso.
