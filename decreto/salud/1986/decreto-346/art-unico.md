@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 31 de diciembre de 1987, la vigencia del decreto No. 231 de 1981, del Ministerio de Salud, que aprueba el Reglamento de Calificaciones del Personal de dicha Secretaría de Estado y de los Servicios e Instituciones dependientes de ésta.
