@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 25 de julio de 1994.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Emiliano Ortega Riquelme, Ministro de Agricultura.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.- Eduardo Aninat Ureta, Ministro de Hacienda.- Ricardo Lagos Escobar, Ministro de Obras Públicas.- Luis Maira Aguirre, Ministro de Planificación y Cooperación.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Alejandro Gutiérrez Arteaga, Subsecretario de Agricultura.
