@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a la doctora Lisbeth Hirsch Gartner, como servicios efectivamente prestados en la Administración Pública, para todos los efectos legales, en especial para los de jubilación y desahucio, el período comprendido entre los años 1950 y 1964, durante el cual ejerció gratuitamente su profesión de médico cirujano.
+El integro de las imposiciones por el tiempo indicado será de cargo de la interesada.
