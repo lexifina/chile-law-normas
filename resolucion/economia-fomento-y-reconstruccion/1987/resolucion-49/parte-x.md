@@ -1,0 +1,1 @@
+Apruébase la segunda reforma del estatuto de la Cooperativa Eléctrica Paillaco Limitada, de sigla SOCOEPA, en los términos de que da testimonio la escritura pública suscrita con fecha 22 de octubre de 1986 ante don Orlando Godoy Reyes, Notario Público de Santiago, y anotada en su Repertorio bajo el número 2220.
