@@ -1,0 +1,1 @@
+Prorróganse hasta el 22 de Marzo de 1987, las sobretasas arancelarias que afectan la importación de las mercancías que se clasifican en las posiciones arancelarias individualizadas en el Decreto de Hacienda No. 271, de 1985, publicado en el Diario Oficial del 28 de Marzo de 1985.
