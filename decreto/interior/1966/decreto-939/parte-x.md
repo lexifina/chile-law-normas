@@ -1,0 +1,1 @@
+Prorrógase hasta el 30 de Septiembre de 1966, el plazo para que el comercio mayorista y comercio detallista de expendio de bienes no alimenticios y de las fábricas, industrias y establecimientos conexos, se incorporen al sistema de jornada continua de trabajo en las ciudades a que se refiere el decreto reglamentario de Interior Nº 1.897, de 17 de Noviembre de 1965.
