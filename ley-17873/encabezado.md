@@ -1,0 +1,2 @@
+DESTINA AL OBISPADO DE SAN FELIPE LA SUMA QUE INDICA PARA LOS FINES QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su
