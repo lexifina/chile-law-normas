@@ -1,0 +1,2 @@
+Artículo único.- Auméntase, por gracia, la pensión de que actualmente disfrutan en conformidad a lo dispuesto en la ley N.o 13.812, doña Carmen Contreras viuda de Montero y doña Sara del Carmen y doña María Teresa Montero Contreras a la suma de Eº 200 y de Eº 50 a cada una de ellas, respectivamente.
+El gasto que demande esta ley se imputará al ítem de Pensiones del Presupuesto del Ministerio de Hacienda.
