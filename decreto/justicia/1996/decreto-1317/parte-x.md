@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Teatro Novedades", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 10 de octubre de 1995 y 28 de noviembre de 1996, otorgadas en la Notaría Pública de Santiago, de don Félix Jara Cadot.
