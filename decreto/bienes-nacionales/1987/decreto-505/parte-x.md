@@ -1,0 +1,1 @@
+Acéptase a contar del 01 de noviembre de 1987, la renuncia voluntaria de don Patricio Armando Manríquez Novoa (RUN. No. 5.998.093-9), al cargo de Secretario Regional Ministerial de Bienes Nacionales de la VII Región, del Maule, Nivel I, EUR. 5°, del Escalafón de Directivos de esta Repartición.
