@@ -1,0 +1,1 @@
+Artículo 11°.- Suspéndese por el término de dos años, a contar de la fecha de publicación de la presente ley, la vigencia de los incisos primero, tercero, cuarto y quinto del artículo 8° de la ley número 14.867, de fecha 4 de Julio de 1962.
