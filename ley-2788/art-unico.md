@@ -1,0 +1,1 @@
+Artículo único.- La cantidad de catorce mil pesos que consulta el item 4,140 de la partida 28 del Presupuesto del Ministerio del Interior, se invertirá en la construccion de una sala de maternidad en el Hospital de La Ligua; adquisicion de instrumentos, camas i otros elementos para la misma.
