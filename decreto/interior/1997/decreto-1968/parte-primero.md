@@ -1,0 +1,3 @@
+Artículo Primero: Declárese Duelo Oficial en todo el territorio de la República los días 25, 26 y 27 de Agosto del Presente año, con motivo del fallecimiento de don José Clodomiro Almeyda Medina.
+Durante estos días se izará el Pabellón Nacional a media asta en la sede de Gobierno, en las Oficinas y Reparticiones Públicas y en las Unidades de las Fuerzas Armadas y Carabineros, y se suspenderán los actos y ceremonias de Gobierno que revistan el carácter de festejo.
+Se faculta, además, a las personas y entidades particulares para izar en igual forma el Pabellón Nacional en todos los edificios, residencias o establecimiento de carácter privado.
