@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Sergio René Rivera Segovia, RUT 7.496.736-1, grado 8° EU. Nivel III del Escalafón de Directivos, para que se desempeñe como Abogado Provincial en las provincias de Llanquihue y Chiloé.
