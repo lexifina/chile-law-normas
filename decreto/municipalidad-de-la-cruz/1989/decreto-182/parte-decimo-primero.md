@@ -1,0 +1,1 @@
+DECIMO PRIMERO: La Municipalidad podrá suscribir Convenios, elaborados por el Departamento Legal de esta Corporación, otorgando facilidades de pago hasta de 1 año en consideración al monto, con aquellos deudores morosos que presenten una solicitud ante el Departamento que corresponda.

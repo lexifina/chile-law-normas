@@ -1,0 +1,1 @@
+TERCERO: No procederá reajuste ni se devengarán intereses penales cuando el atraso en el pago se haya debido a causas imputables a la Municipalidad, lo cual deberá ser declarado expresamente por el señor Alcalde.
