@@ -1,0 +1,2 @@
+AUTORIZA SALIDA DE TROPAS DE LA FUERZA AEREA DE CHILE DEL TERRITORIO DE LA REPUBLICA
+Núm. 572.- Santiago, 1 de agosto de 1996.- Vistos: Lo dispuesto en el artículo 4° de la Ley N° 19.067; el acuerdo del Senado comunicado por el oficio N° 10.161 de 31.Jul.996; lo informado por la Fuerza Aérea mediante oficio EMG.DIROPS (DIVPLA) (R) N° 13-2/350/3/EMDN de 05. Mar. 996 y las facultades que me confiere el artículo 32; N° 8, de la Constitución Política de la República, D e c r e t o:
