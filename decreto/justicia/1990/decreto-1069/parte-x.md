@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Manifestación de Pentecostés Una en Cristo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 28 de agosto de 1985, 29 de marzo de 1988 y 02 de agosto de 1990, otorgadas ante los Notarios Públicos de Santiago, don Martín Fuentes Hurtado, la primera y don Aliro Veloso Muñoz, las dos restantes, respectivamente.
