@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 1º transitorio del Reglamento para la elección de los consejeros titulares y suplentes del Consejo Nacional de Pesca, establecido por D.S. Nº 85 de 2003 del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de reemplazar la expresión "45 días" por "60 días".
