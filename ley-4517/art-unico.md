@@ -1,0 +1,1 @@
+"Artículo único.- Para que la señora María Golini v. de Betteo pueda acogerse a los beneficios del montepío militar, abónase, por gracia, al ex director de bandas del Ejército, don Juan Betteo, los once años que sirvió en la institución sin tener nombramiento supremo."
