@@ -1,0 +1,6 @@
+APRUEBA ARSENAL FARMACOLOGICO BASICO DE LOS CONSULTORIOS DE ATENCION PRIMARIA DEL SERVICIO DE SALUD METROPOLITANO OCCIDENTE
+(Resolución)
+Núm. G/005 exenta.- Santiago, 13 de octubre de 1997.
+- Vistos: Lo dispuesto en el Nº2, párrafo 2.1 de la resolución Nº1.717 de 1985, modificada por la resolución Nº1.005 de 4 de julio de 1997, del Ministerio de Salud, que determina entre otros aspectos que los medicamentos contenidos en el arsenal farmacológico de los Consultorios serán gratuitos en la atención que en ellos se proporcione a los beneficiarios; las facultades delegadas por resolución exenta Nº757 de 2 de mayo de 1997 del Sr. Ministro de Salud;
+Considerando: La necesidad de determinar los productos farmacéuticos que deben estar disponibles para las atenciones de salud que se otorgan en los Consultorios de Atención Primaria situados dentro del territorio de competencia del Servicio de Salud Metropolitano Occidente, y Teniendo presente: Lo propuesto en el oficio ordinario Nº2.136 del 8 de julio de 1997, del Director del Servicio de Salud Metropolitano Occidente y las facultades que establecen los artículos 4º y 6º, del decreto ley Nº2.763 de 1979, dicto la siguiente
+R e s o l u c i ó n:
