@@ -88,6 +88,14 @@ Río Claro Cumpeo
 Maule Maule
 Curepto Curepto
 Colbún Colbún
+VIII del Bío Bío Coelemu Coelemu
+Quillón Quillón
+Pemuco Pemuco
+Quirihue Quirihue
+San Nicolás San Nicolás
+San Rosendo San Rosendo
+Negrete Negrete
+Yumbel Yumbel Estación
 IX de la Araucanía Nueva Imperial Cholchol
 Lonquimay Lonquimay
 Lumaco Lumaco
