@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural y Ferro Turística de Colchagua", que también podrá usar el nombre de "Tren del Vino", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de enero, 10 de agosto y 21 de noviembre de 2001, todas otorgadas en la Notaría Pública de Santiago, de don Raúl Iván Perry Pefaur.
