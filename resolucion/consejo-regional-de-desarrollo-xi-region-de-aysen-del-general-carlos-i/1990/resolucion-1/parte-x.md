@@ -1,0 +1,1 @@
+Nómbrase a contar del 18 de Enero de 1990, Alcalde titular de la Municipalidad de Chile Chico, Provincia General Carrera, Undécima Región Aysén, grado 7 de la Escala Municipal, al Sr. Carlos Gabriel Trujillo Vergara, cédula de identidad número 5.716.843-9.
