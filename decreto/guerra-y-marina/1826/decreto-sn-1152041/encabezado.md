@@ -1,0 +1,8 @@
+TRIBUNAL MILITAR.
+EL DIRECTOR SUPREMO DE LA REPUBLICA.
+Considerando:
+1.° Que cuando las leyes no amparan en igual proporcion a todas las clases de la sociedad, o serán defectuosas, o amalgamando la libertad con la esclavitud, no podrà sobre tan monstruoso fundamento plantearse un sistema de igualdad, sin el que la República no será mas.
+2.° Que las mejores leyes imajinables estarían sujetas al error o el capricho, confiada esta y su interpretacion a un hombre solo.
+3.° Que la benemérita clase militar rejida hasta ahora por el código u ordenanza española se halla en el caso de reclamar los derechos que tienen como hombres, como ciudadanos y como creadores de la nacion a que su honor, vida y hacienda, cuando sean puestas ante la lei gozen todas las garantías judiciales, y consideraciones que por tantos títulos se les debe.
+4.° Que sería mui impropio que estando los derechos del ciudadano garantidos por multiplicadas instancias, solo la clase militar haya de vivir sujeta a que un solo pronunciamiento cause ejecutoria, de cuyo modo la citada ordenanza vijente en lo que se oponga al sistema de independencia queda ilusoria en la parte que detalla los remedios que el ciudadano armado debe consultar para proporcionarse el consuelo de que sus derechos sean examinados en apelacion.
+5.° Que finalmente el decreto de 4 de octubre de 825 con que se ha querido llenar este déficit, ni desempeña debidamente su objeto, ni guarda una estricta consonancia con las prevenciones jenerales de la misma ordenanza, pues, entre otras cosas arranca a la clase militar su propio fuero que mientras subsista debe arrastrar asi las causas de la milicia, ha venido en decretar:
