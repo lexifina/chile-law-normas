@@ -1,0 +1,4 @@
+OTORGA CALIDAD DE POSEEDORES REGULARES DE INMUEBLES FISCALES UBICADOS EN ISLA DE PASCUA A DOÑA ISABEL TEAO ARANCIBIA Y OTROS
+Núm 143.- Santiago, 11 de septiembre de 2003.- Vistos: Estos antedecentes y teniendo presente, lo informado por la Comisión de Desarrollo de Isla de Pascua (Codeipa), por la Secretaría Regional Ministerial de Bienes Nacionales de la V Región de Valparaíso mediante oficio Nº 3.266, de 26 de junio de 2003; por el Jefe de la Oficina Provincial de Bienes Nacionales de Isla de Pascua; por la Dirección Nacional de Fronteras y Límites del Estado en oficio Nº 299, de 24 de febrero de 2003, y oficio de la División Constitución Propiedad Raíz, que se adjunta;
+Teniendo presente, lo dispuesto en el D.L. Nº 2.885 de 1979 y sus modificaciones; en el D.S. Nº 269 de 1980, en el D.L. Nº 1.939 de 1977; en la ley Nº 17.288; y en la ley Nº 19.253.
+D e c r e t o:
