@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el "Convenio para la Cooperación en el Marco de la Conferencia Iberoamericana", firmado en la V Cumbre de la Conferencia Iberoamericana, en la ciudad de San Carlos de Bariloche, Argentina, el 15 de octubre de 1995; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
