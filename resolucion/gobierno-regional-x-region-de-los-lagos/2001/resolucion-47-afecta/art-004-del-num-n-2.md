@@ -1,0 +1,1 @@
+Artículo 4.- Modifíquese la Zona Zr-3 "Protección de Quebradas Naturales" por la Zona Zr-4 "Alto Riesgo para el Asentamiento Humano", con el fin de evitar todo tipo de construcción, subdivisión o urbanización para de esta forma mantener e incrementar la flora y fauna existente.
