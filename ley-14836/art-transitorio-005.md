@@ -1,0 +1,1 @@
+Artículo 5.o Los Licenciados de Escuelas Normales, con anterioridad a la vigencia de esta ley, recibirán, sin más requisito, el título de Profesor de Educación Primaria. A los alumnos que cursan actualmente el sexto año de Escuela Normal, se les otorgará el título al rendir satisfactoriamente este examen".
