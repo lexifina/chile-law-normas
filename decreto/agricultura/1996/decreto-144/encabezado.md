@@ -1,0 +1,6 @@
+ESTABLECE TRATAMIENTOS SANITARIOS PARA RESTOS DE ALIMENTOS DE LAS AERONAVES PROVENIENTES DEL EXTRANJERO Santiago, 10 de mayo de 1996.- Hoy se decretó lo que sigue:
+Núm. 144.- Visto: lo dispuesto en el N° 6, del artículo 2° del DFL. N° 294, de 1960, orgánico del Ministerio de Agricultura; en la ley N° 18.755, orgánica del Servicio Agrícola y Ganadero; en el D.L. N° 3.557, de 1980, sobre Protección Agrícola; en el DFL RRA. N° 16, de 1963, sobre Sanidad Animal; en la ley N° 18.164, sobre Destinaciones Aduaneras; en los artículos 32°, N° 8, y 35° de la Constitución Política de la República, y Considerando:
+Que los restos de los productos destinados a la alimentación de pasajeros y tripulantes de aeronaves procedentes del extranjero, que son descargados en los aeropuertos nacionales, constituyen un riesgo fito y zoosanitario, toda vez que pueden ser portadores de plagas peligrosas tanto para la agricultura como para la ganadería.
+Que en virtud de la consideración anterior y dada la necesidad que tienen las aerolíneas de descargar tales restos, resulta imperativo determinar las medidas sanitarias que deben aplicarse a los mismos.
+Que de acuerdo a las prácticas en uso, las empresas que abastecen a las aeronaves retiran de éstas los contenedores con restos de alimentos.
+D e c r e t o:
