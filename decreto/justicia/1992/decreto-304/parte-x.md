@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Pro Ayuda al Hospital de La Unión", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 27 de noviembre de 1989, 30 de octubre de 1991 y 31 de enero de 1992, otorgadas ante el Notario Público, de La Unión, don Boris Alejandro Osnovikoff Romero.
