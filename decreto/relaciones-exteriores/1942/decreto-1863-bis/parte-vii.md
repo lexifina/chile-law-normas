@@ -1,0 +1,5 @@
+Artículo VII
+Dentro del propósito de fomentar el comercio y la navegación entre Chile y Colombia y de facilitar la solución de cualquiera dificultad que pueda presentarse en la aplicación de este Convenio, se establecerá una Comisión Comercial Permanente, compuesta por seis miembros y divididas en dos Comisiones Locales de tres miembros cada una, con asiento en Santiago y Bogotá.
+El Comité de Santiago será constituido por dos representantes del Gobierno de Chile y uno del de Colombia y el Comité de Bogotá por dos representantes del Gobierno de Colombia y uno de Chile.
+Los dos Comités recibidos conjuntamente constituirán la Comisión Comercial Permanente que se reunirá por lo menos una vez cada año, alternativamente en Santiago o en Bogotá, bajo la Presidencia de la persona que designe el respectivo Presidente de la República.
+Los miembros de la Comisión Comercial Permanente, serán designados quince días después del canje de las ratificaciones del presente Convenio, y la primera sesión se efectuará en Bogotá en la fecha que convenga a ambos Gobiernos. Las fechas de la segunda reunión y de las siguientes serán fijadas por la propia Comisión.
