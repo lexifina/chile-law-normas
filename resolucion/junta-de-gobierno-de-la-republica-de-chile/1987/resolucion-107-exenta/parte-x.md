@@ -1,0 +1,1 @@
+Déjase sin efecto la designación del Coronel de Carabineros señor Ricardo Hernández Cáceres como Miembro de la Tercera Comisión Legislativa, efectuada mediante resolución No.81 Ex., de esta entidad, de fecha 4 de marzo de 1986.
