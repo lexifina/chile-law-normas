@@ -21,7 +21,7 @@ Postulación Individual y Colectiva
 Monto Subsidio Habitacional Hasta 150 U.F.
 Fecha acreditación ahorro 31 de marzo de 2000
 Localización: Toda la región.
-Recursos disponibles: 162.380 U.F.
+Recursos disponibles: 174.530 U.F.
 Oferta Nº3
 PROGRAMA DE VIVIENDA PROGRESIVA 2ª ETAPA
 Modalidad Privada
