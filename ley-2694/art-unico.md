@@ -1,0 +1,1 @@
+Artículo único.- Auméntase, por gracia, a cien pesos ($ 100) la pension mensual que actualmente percibe doña Martina Martínez, madre del subteniente del Chacabuco don Luis Cruz, muerto en el combate de la Concepción.
