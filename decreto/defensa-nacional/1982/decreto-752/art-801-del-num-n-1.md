@@ -1,1 +1,1 @@
-Artículo 801.- Las matrículas se renovarán cada año ante la misma Autoridad Marítima que lo emitió.
+Artículo 801.- Los buzos deberán pasar vigencia cada año ante la Autoridad Marítima, presentando un certificado médico en el formato que indique la resolución que dicte el Director General y que acredite que su salud es compatible con la actividad de buceo.
