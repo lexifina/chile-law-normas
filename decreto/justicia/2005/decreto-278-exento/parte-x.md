@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres, Apoderados y Amigos del Colegio República Argentina", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 14.145, con fecha 26 de octubre de 2004, ante el Notario Público de Santiago, don Gabriel Ogalde Rodríguez.
