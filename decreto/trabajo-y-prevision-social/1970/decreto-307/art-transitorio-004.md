@@ -1,2 +1,0 @@
-ARTICULO 4º.- Desde la fecha de vigencia del presente estatuto, los empleados y obreros de cada empresa, cuyos convenios vencieren en distintas fechas, no podrán presentar pliegos de peticiones sino con noventa días de anticipación al vencimiento del último convenio.
-En estos casos, los beneficios del acta de avenimiento o fallo arbitral deberán hacerse efectivos, retroactivamente, a la fecha en que hubieren vencido las actas o fallos anteriores respecto de los empleados y obreros, en su caso, a que se referían dichas actas.
