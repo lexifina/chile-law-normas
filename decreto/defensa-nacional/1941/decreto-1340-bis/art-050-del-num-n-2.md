@@ -1,2 +1,1 @@
-Art. 50. Si la nave no trae los documentos mencionados en los párrafos b) y c) o pasavante (Art. 20 Ley de Navegación) visados por el cónsul de Chile respectivo el capitán de puerto procederá a hacer efectivos los derechos consulares y la multa correspondiente, conforme al artículo 56 del decreto orgánico N.o 402 del Ministerio de Relaciones Exteriores y Comercio.
-A las naves que hacen el cabotaje, que están exentas de pagar los derechos consulares, en caso de no traer los documentos visados, se les hará efectiva sólo la multa.
+Artículo 50° (DEL NUM. Nº2).- Derogado.

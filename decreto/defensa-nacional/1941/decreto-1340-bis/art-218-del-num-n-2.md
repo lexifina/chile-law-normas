@@ -1,1 +1,1 @@
-Art. 218. El capitán de una nave que abandone el puerto sin permiso del capitán de puerto y sin causa justificada, será sancionado o suspendido de su título por el tiempo que acuerde la Dirección del Litoral y de Marina Mercante, según la gravedad de la falta.
+Artículo 218° (DEL NUM. Nº2).- Derogado.

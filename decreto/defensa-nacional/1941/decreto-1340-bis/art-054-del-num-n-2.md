@@ -1,1 +1,1 @@
-Art. 54. Si la persona o la nave fuera extranjera, lo resuelto se comunicará al cónsul del país a que pertenece la nave o al que tenga su representación consular para los efectos de la responsabilidad del capitán dentro de la prescripciones del artículo 2.o de la Ley de Residencia, ya citada, que prohibe la entrada al país de los extranjeros cuyas costumbres o doctrinas estén en pugna con nuestros principios constitucionales.
+Artículo 54° (DEL NUM. Nº2).- Derogado.

@@ -1,1 +1,1 @@
-Art. 47. La recepción de las correspondientes a la primera categoría, se hará en la forma siguiente: atracada la embarcación que conduce a la autoridad sanitaria, el capitán o el contador en su presentación y el médico de la nave procederán a entregarle los diferentes documentos de sanidad que trajeren consigo, correspondientes a cada uno de los puertos en que hubiere hecho escala y autorizados por el cónsul de Chile.
+Artículo 47° (DEL NUM. Nº2).- Derogado.

@@ -1,2 +1,1 @@
-Art. 202. Siendo la marca de franco bordo obligatoria para toda nave de más de 25 toneladas de registro neto, las Capitanías de Puerto no otorgarán el "zarpe", a las que carezcan de él, o teniéndolo, estén sobrecargadas según dicha marca, la época del año y el puerto. En el zarpe se estampará la distancia a que quedó la línea de flotación que lleva el buque de la línea oficial del máximum de carguío que le ha fijado la Dirección del Litoral y de Marina Mercante.
-En los casos de comprobarse que una nave iba a zarpar con exceso de carga, su capitán será sancionado con multa y obligado a descargar, por su propia cuenta, lo que fuere necesario, para ajustar su línea de flotación a su franco bordo.
+Artículo 202° (DEL NUM. Nº2).- Derogado.
