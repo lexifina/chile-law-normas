@@ -1,0 +1,1 @@
+ARTICULO Nº 106.- No podrán incorporarse a las aguas superficiales y/o subterráneas, los relaves industriales, mineros o aguas contaminadas, sin ser previamente tratadas y/o purificadas de acuerdo a lo determinado por la autoridad sanitaria.

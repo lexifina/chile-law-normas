@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA SOBRE ACTIVIDAD COMERCIAL, INDUSTRIAL, SERVICIOS, CONCESIONES, DERECHOS, ALCOHOLES, MEDIO AMBIENTE, OCUPACION DE BIENES NACIONALES DE USO PUBLICO Y OTROS
+Núm. 504/03.- Quillón, 30 de diciembre de 2003.- Vistos: Lo dispuesto en el decreto ley Nº 3.063, de 1979, sobre Rentas Municipales; la Ley de Alcoholes Nº 19.925, la ley Nº 19.300 sobre Bases Generales del Medio Ambiente, los acuerdos del Concejo Municipal Nºs 38 y 39, de 2003; ley Nº 19.862, decreto supremo Nº 26, de 2001, del Ministerio Secretaría General de la Presidencia, y teniendo en consideración las facultades que me otorgan los artículos 5º letras d) y e), artículos 12 y 65 letras c), g), j) de la ley 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:

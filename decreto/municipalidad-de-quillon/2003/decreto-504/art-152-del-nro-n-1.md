@@ -1,0 +1,2 @@
+ARTICULO Nº 152.- La instituciones que soliciten subvención deberán cumplir un rol en la Comuna de Quillón y estar dispuestas a colaborar con la Municipalidad de acuerdo con sus objetivos.
+A contar del 1º de enero de 2004 sólo se entregará subvenciones a aquellas instituciones inscritas en el Registro de Personas Jurídicas receptoras de Subvenciones que establecerá la Municipalidad, en conformidad a lo dispuesto por la Ley Nº 19.862.

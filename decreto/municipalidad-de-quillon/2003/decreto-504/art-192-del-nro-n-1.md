@@ -1,0 +1,1 @@
+ARTICULO Nº 192.- En todas aquellas materias que no se encuentren reguladas en la presente ordenanza, se estará a lo que resuelva el comité, cuya resolución podrá ser reclamada ente el Alcalde, dentro del 5º día, quien resolverá en definitiva.
