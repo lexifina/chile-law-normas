@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese a la Institucion denominada "Patronato de la Infancia de Santiago", liberacion de derechos de internacion hasta por la suma de tres mil pesos ($ 3,000), oro de dieciocho peniques para los aparatos esterelizadores de leche i sus anexos destinados a los establecimientos que mantiene en esta capital.
