@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a la Sociedad Protectora de la Infancia de Valparaiso una subvencion estraordinaria de cincuenta mil pesos para continuar la construccion de los edificios destinados a la instalacion de sus servicios.
