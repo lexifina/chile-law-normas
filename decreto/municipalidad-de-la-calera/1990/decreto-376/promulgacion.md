@@ -1,0 +1,1 @@
+Anótese comuníquese publíquese en el Diario Oficial transcríbase a las Unidades Municipales y a quien corresponda y archívese.- Ricardo Veas Pizarro Alcalde.- Pablo Solervicens Mortara, Secretario Municipal y Alcaldía.
