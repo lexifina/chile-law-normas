@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto Chileno-Argentino de Cultura de Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad en los términos de que dan testimonio las escrituras públicas de fechas 30 de diciembre de 1988 y 20 de octubre de 1989, otorgadas ante el Notario Público de Valparaíso, don Enrique Fischer Yávar.
