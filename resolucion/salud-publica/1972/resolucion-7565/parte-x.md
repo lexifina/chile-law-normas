@@ -1,0 +1,5 @@
+1º.- A contar de la fecha de la presente resolución, los productos farmacéuticos cuya autorización de venta es bajo receta médica, deberá efectuarse estrictamente cumpliendo esta exigencia y colocando en el envase del producto una marquilla o timbre que individualice el nombre de la farmacia.
+2º.- Las especialidades farmacéuticas constituidas por la droga activa "Pentazocina", cuyo uso es bajo prescripción médica y venta exclusivamente con receta médica, deberán expenderse sólo mediante este documento, el que quedará archivado en la farmacia y anotado en el Libro de Productos que Causan Dependencia. Igual anotación se efectuará con sus adquisiciones.
+3º.- Las farmacias del país deberán cumplir esta resolución, que se dicta en resguardo de la salud pública.
+4º.- Las infracciones a la presente disposición serán sancionadas de acuerdo al Título III del Libro IX del Código Sanitario.
+5º.- Encárguese del cumplimiento y de la notificación a las farmacias de esta resolución, las diferentes Direcciones Zonales del país, por intermedio de su Asesoría Farmacéutica.
