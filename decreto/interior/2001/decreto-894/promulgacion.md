@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- José Miguel Insulza Salinas, Ministro del Interior.- Soledad Alvear Valenzuela, Ministro de Relaciones Exteriores.- Mario Fernández Baeza, Ministro de Defensa Nacional.
