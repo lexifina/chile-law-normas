@@ -1,0 +1,2 @@
+Agrégase al artículo 2° del Decreto Supremo N° 211, de 18 de octubre de 1991, del Ministerio de Transportes y Telecomunicaciones, el siguiente inciso segundo:
+"Sin embargo, no se aplicará el inciso anterior tratándose de vehículos motorizados livianos a los que con anterioridad al 1° de septiembre de 1992 se les hubiese otorgado placa de gracia a que se refiere el Decreto Supremo N° 577 de 1984, del Ministerio de Relaciones Exteriores y así lo acredite dicha Secretaría de Estado mediante la certificación respectiva".
