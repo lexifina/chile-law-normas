@@ -1,0 +1,3 @@
+ESTABLECE NORMAS PARA COMPUTO DE AÑOS DE SERVICIOS DE FUNCIONARIOS O EMPLEADOS DE LA EMPRESA DE COMERCIO AGRICOLA
+Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
