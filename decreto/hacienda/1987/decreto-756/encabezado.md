@@ -1,0 +1,7 @@
+DESIGNA A PERSONAS QUE INDICA PARA QUE INTEGREN TRIBUNALES ESPECIALES DE ALZADA DE LOS BIENES RAICES DE LA SEGUNDA SERIE
+Núm. 756.- Santiago, 23 de Septiembre de 1987.- Vistos: Estos antecedentes; el Oficio Ord. N° 3.300, de 25 de Agosto de 1987, del Servicio de Impuestos Internos; el artículo 121° del Código Tributario; el artículo 4° del Decreto Ley N° 2.325, de 1978, y
+Considerando:
+1°.- Que por Decretos Supremos de esta Secretaría de Estado N° 864, de 20 de Septiembre de 1977 y N° 965, de 13.10.77, fueron designados integrantes y secretarios de los Tribunales Especiales de Alzada de los Bienes Raíces de la Segunda Serie (No Agrícolas), de que trata el artículo 121° del Código Tributario, entre otros, los correspondientes a las ciudades sedes de Cortes de Apelaciones de Antofagasta, La Serena, Temuco y Valdivia. Dichos decretos fueron objeto, posteriormente, de modificaciones para reemplazar a integrantes primitivamente nombrados.
+2°.- Que por Decreto Ley N° 2.145, de 1978, se creó la Corte de Apelaciones del Departamento Presidente Pedro Aguirre Cerda, en el cual, de acuerdo con la Ley, debe haber Tribunales Especiales de Alzada.
+3°.- Que con motivo del Reavalúo de los Bienes Raíces No Agrícolas previsto en el artículo 2° de la Ley N° 18.591, de 1987, es necesario efectuar nuevas designaciones para integrar los referidos Tribunales, de acuerdo con los antecedentes que se han tenido a la vista:
+Decreto:
