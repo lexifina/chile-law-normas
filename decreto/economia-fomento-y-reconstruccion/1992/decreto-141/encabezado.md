@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION Núm. 141 exento.- Santiago, 31 de Diciembre de 1992.-
+Visto: Los antecedentes que se acompaña, lo informado por el Instituto Nacional de Normalización, el oficio N° 1626, de 1992, del señor Superintendente de Electricidad y Combustibles; lo dispuesto en el 16 del artículo 4° del decreto con fuerza de ley N° 88, de 1953, del Ministerio de Hacienda, el número 14 del artículo 3° de la Ley 18.410, y el número 10 del artículo 1° del decreto supremo N° 1407, de 1991, del Ministerio del Interior.
+Decreto
