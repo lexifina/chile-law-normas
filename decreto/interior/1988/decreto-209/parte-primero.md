@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 1°, 3°, 45°, 46° y 50° del Estatuto de la Junta de Vecinos "Javiera Carrera", Unidad Vecinal 12 (ex 10) Comuna de Ñuñoa, aprobado por Decreto Supremo de Interior No. 1.435, de 03 de Octubre de 1972, Diario Oficial 28.417 de 1972, Exp. 1.977, Región Metropolitana.
