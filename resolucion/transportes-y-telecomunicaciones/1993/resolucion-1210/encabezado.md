@@ -1,0 +1,4 @@
+CREA EL "SERVICIO DE VALIJA ESPECIAL CON HABILITACION DE HORARIO"
+Núm. 1.210 exenta.- Santiago, Agosto 17 de 1993.- Vistos y Considerando: El artículo 2° del D.F.L. N°10, de 1981 y el artículo N°5 del Decreto N°07 de 1993, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones, Subsecretaría de Telecomunicaciones; los artículos N°s.
+32, 73, 78 del Decreto N°5.037, de 1960 y 176 del Decreto N°748 de 1962, ambos del Ministerio del Interior, el Acuerdo N°39/93 adoptado por el Directorio de la Empresa de Correos de Chile en Sesión Extraordinaria N°6, celebrada el 18 de Mayo de 1993, la Resolución N°55, de 1992 de la Contraloría General de la República; y, en uso de las facultades que me confiere la Resolución N°453 de 1985 de esta Empresa, dicto la siguiente:
+Resolución:
