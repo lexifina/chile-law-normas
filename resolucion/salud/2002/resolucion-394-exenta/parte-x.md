@@ -68,27 +68,24 @@ Molibdeno ug 50*
 Fósforo mg 800
 Zinc mg 15
 Selenio ug 70
-*: En estos casos no se cuenta con una DDR, pero se ha considerado como referencia el valor de ingesta adecuada (IA).
+*: En estos casos no se cuenta con una DDR, pero
+se ha considerado como referencia el valor de
+ingesta adecuada (IA).
 **: Betacaroteno no cuenta con DDR ni IA.
 3. Las vitaminas o minerales que no tengan límites definidos, para su uso en suplementos alimentarios, no podrán agregarse a este tipo de productos.
 4. Los suplementos alimentarios no podrán adoptar la forma de los siguientes tipos productos:
-- Fórmulas lácteas, postres de leche, bebidas
-lácteas y sustitutos lácteos con menos de 35%
-de proteínas de leche m/m en el extracto seco.
-- Productos de confitería y similares, tales como
-chocolates, bombones, caramelos, chicles,
-galletas, helados.
-- Confituras y similares, tales como mermeladas,
-dulces, jaleas y frutas confitadas.
+- Fórmulas lácteas, postres de leche, bebidas lácteas y sustitutos lácteos con menos de 35% de proteínas de leche m/m en el extracto seco.
+- Productos de confitería y similares, tales como chocolates, bombones, caramelos, chicles, galletas, helados.
+- Confituras y similares, tales como mermeladas, dulces, jaleas y frutas confitadas.
 - Azúcar, miel y jarabes.
 - Bebidas analcohólicas carbonatadas.
-- Té, café, hierba mate e infusiones de agrado
-en base a hierbas aromáticas.
+- Té, café, hierba mate e infusiones de agrado en base a hierbas aromáticas.
 - Especias, condimentos y salsas.
 - Encurtidos.
 - Farináceos para cóctel.
 - Frutas procesadas.
 - Carnes, productos cárnicos, pescados y mariscos.
+Los Alimentos para Deportistas cuyos contenidos de vitaminas y minerales queden comprendido en las dosis de referencia contenidas en el Nº2 de esta resolución, podrán presentarse como bebidas analcohólicas carbonatadas.
 5. Los límites indicados podrán excederse hasta 25% en el caso de los minerales y hasta 40% en las vitaminas, con el objeto de paliar la pérdida por degradación que ellos puedan sufrir, de modo de asegurar que hasta el término del plazo en que puede consumirse el suplemento alimentario, éste mantenga el nivel de vitaminas o minerales declarado en la respectiva etiqueta nutricional.
 Durante todo el período de vida útil del suplemento alimentario, éste deberá tener como mínimo el 100% del valor de vitaminas o minerales declarados en su etiqueta.
 6. La rotulación y publicidad de los suplementos alimentarios deberá cumplir con lo señalado en el Título II, Párrafo II y en los artículos 536 y 537, todos del decreto supremo Nº 977 de 1996.
