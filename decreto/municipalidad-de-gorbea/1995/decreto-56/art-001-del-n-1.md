@@ -1,0 +1,1 @@
+Art. 1°: Los vecinos del sector rural de la comuna deberán cortar los arbustos y malezas que existan entre su propiedad y el camino público, con la finalidad de mantener expedita y transitables las vías públicas.
