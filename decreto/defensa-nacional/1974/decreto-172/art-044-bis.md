@@ -1,0 +1,1 @@
+Artículo 44° bis. Todas las autorizaciones por vuelos ferry con certificados de aeronavegabilidad o equipo electrónico vencido, tiempo, horarios de inspección cumplido, fallas menores de aeronaves, por mantenimiento de aeronaves fuera de su base habitual de mantenimiento u otras razones que requieran esta autorización, estarán gravadas con un derecho de $ 20.
