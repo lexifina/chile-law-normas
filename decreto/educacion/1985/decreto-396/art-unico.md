@@ -1,1 +1,1 @@
-Artículo único.- Declárase Monumento Histórico los restos del Acorazado alemán DRESDEN que yacen hundidos frente a la playa de la bahía Cumberland de la Isla Robinson Crusoe del Archipiélago de Juan Fernández, provincia de Valparaíso, V Región de Valparaíso.
+Artículo único.- Decláranse Monumento Histórico los restos del Crucero alemán DRESDEN que yacen hundidos en la Bahía Cumberland de la Isla Robinson Crusoe del Archipiélago de Juan Fernández, provincia de Valparaíso, V Región de Valparaíso.
