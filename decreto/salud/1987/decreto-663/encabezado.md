@@ -1,0 +1,5 @@
+MODIFICA ASIGNACION Y AUTORIZACION DE VEHICULO DISPUESTA POR DECRETOS N°s 279, DE 1982 Y 307 DE 1985
+Santiago, 06 de Noviembre de 1987.- Hoy se decreto lo que sigue:
+Núm. 663.- Visto: Estos antecedentes; lo dispuesto en el decreto ley No. 799 de 1974, modificado por el decreto con fuerza de ley No. 12-2345 de 1979, del Ministerio del Interior; las instrucciones impartidas por la Contraloría General de la República en Oficio No.
+9.277, de 1975; la resolución exenta No. 155, de 1987, del Ministerio de Hacienda; las facultades que me confiere el artículo 32, No. 8 de la Constitución Política de la República de Chile, y Considerando: La necesidad de modificar los decretos supremos N°s.: 279, de fecha 01 de Diciembre de 1982 y 307 de 07 de Octubre de 1985, de este Ministerio mediante los cuales se asignó un vehículo marca Volkswagen al Sr. Jefe de Gabinete del Sr. Ministro y se autorizó su circulación en días sábados en la tarde, domingos y festivos, desprovistos del correspondiente disco distintivo, por cuanto este ha sido traspasado al Fondo Nacional de Salud,
+Decreto:
