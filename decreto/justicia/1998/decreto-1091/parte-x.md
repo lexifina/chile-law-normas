@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Red de Desarrollo Solidario Redesol'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+3.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de marzo, 15 de julio y 29 de julio de 1998, otorgadas ante el Notario Público de Santiago, don Humberto Quezada Moreno.
