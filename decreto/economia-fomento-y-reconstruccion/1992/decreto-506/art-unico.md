@@ -1,0 +1,1 @@
+Artículo único: Nómbrase, a contar de esta fecha a don Alvaro Briones Ramírez (RUT. No. 5.059.791-1), en el cargo de Subsecretario de Economía, Fomento y Reconstrucción, Grado C eus., quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
