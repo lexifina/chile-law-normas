@@ -1,0 +1,1 @@
+Artículo 21. Para el uso del agua al exterior habrá cabinas individuales y, para los baños de inmersión, habrá tinas individuales. Todo establecimiento hidroterápico tendrá baños de ducha o lluvia alimentados con la misma agua mineral.
