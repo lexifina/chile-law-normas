@@ -1,0 +1,1 @@
+Artículo Unico: Apruébase la enmienda N° 1 al Convenio entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América, suscrito el 11 de enero de 1991 y publicado en el Diario Oficial de 6 de noviembre del mismo año , acordada entre Ambos Gobiernos el 20 de septiembre de 1991.-
