@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Liceo Industrial "Oscar Corona Barahona", con domicilio en la Provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº192, con fecha 30 de julio de 2002, ante el Notario Público de La Calera, don Moisés Corvalán Vera.
