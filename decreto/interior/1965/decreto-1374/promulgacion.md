@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- E. FREI M.- Bernardo Leighton Guzmán.- Gabriel Valdés S.- Sergio Molina S.- Domingo Santa María S. C.- Juan Gómez M.- Pedro J. Rodríguez G.- Juan de D. Carmona P.- Modesto Collados N.- Hugo Trivelli F.- William Thayer A.- Ramón Valdivieso D.- Eduardo Simián G.
+Lo que transcribo a U. para su conocimiento.- Dios gue. a U.- Enrique Donoso Bañados, Subsecretario del Interior subrogante.
