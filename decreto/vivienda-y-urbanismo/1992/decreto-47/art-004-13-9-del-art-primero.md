@@ -1,0 +1,11 @@
+Artículo 4.13.9. Para el cumplimiento de las exigencias establecidas en las tablas del artículo 4.13.8., se estará a las siguientes normas:
+1. Cuando el terminal de locomoción colectiva urbana se destine para el uso de diferentes tipos de vehículos, se debe sumar previamente el número total de vehículos usuarios del terminal y a dicha cantidad se aplicarán las exigencias establecidas en las tablas 1 y 2. Tratándose de la tabla 1 para la determinación de la superficie de terreno mínima y del área de lavado, se debe cumplir con el estándar correspondiente al de los vehículos de mayor tamaño para el cual se destine dicho terminal.
+2. Las dimensiones mínimas del lugar de
+estacionamiento a considerar por tipo de vehículos serán las siguientes:
+- De 3,50 m de ancho por 13,50 m de largo, para buses sobre 8 m de largo.
+- De 3,50 m de ancho por 8,00 m de largo, para minibuses y buses hasta 8 m de largo.
+- De 3,00 de ancho por 5,00 m de largo, para taxis colectivos.
+3. La superficie de terreno mínima será la superficie operativa neta del predio y se determinará descontando a la superficie total del predio, la superficie de antejardines y la que pudiere estar afecta a expropiación, servidumbre u otras limitantes similares.
+4. La parte de la superficie operativa neta que se destine a maniobra y circulación deberá ser segregada del resto del área mediante soleras y pavimentarse de acuerdo con lo que determine la Secretaría Regional Ministerial de Transporte y Telecomunicaciones, respectiva.
+5. El área de lavado, destinada al aseo y limpieza de los vehículos, deberá ser independiente de las demás áreas, estar nivelada, contar con pavimento con tratamiento superficial simple, a lo menos, y tener canaletas que permitan el encauzamiento de las aguas hacia una cámara desgrasadora. En ningún caso las aguas provenientes del lavado de vehículo podrán descargar directamente en canales de regadío o alcantarillado de aguas servidas.
+6. El área total de recintos y sala de baño identificada en la tabla 2, corresponde a la mínima superficie construida que en suma debe destinarse a sala de alimentación, sala de descanso, sala multiuso, oficinas y sala de baños, debiendo a su vez las de alimentación, descanso, multiuso y oficinas cumplir con las superficies mínimas indicadas para cada una de ellas en la misma tabla 2.
