@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el numeral 1° de la Resolución Exenta Nº91/88 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en el sentido de sustituir bajo el título Troncales el tramo "S. Bolívar - Camino El Olivar", de calle Limache, por, "Av. Valparaíso - Camino El Olivar".
