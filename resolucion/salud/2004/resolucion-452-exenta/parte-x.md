@@ -1,0 +1,2 @@
+Modifícase la resolución Nº 1.336, de 26 de septiembre de 1997, del Ministerio de Salud, publicada en el Diario Oficial del 25 de octubre del mismo año, que aprueba el Arancel de Prestaciones de Salud Ambiental, agregándose el siguiente párrafo a la letra c) de sus Normas Generales:
+"Podrá también cobrarse el pago del arancel correspondiente con posterioridad a la prestación, cuando la ejecución efectiva de ésta dependa de factores ajenos a la voluntad del solicitante, cual es el caso de las prestaciones consignadas en los Nºs. 8.1 y 8.2."
