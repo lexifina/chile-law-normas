@@ -1,0 +1,1 @@
+Artículo único: Asimílase, por gracia, a don Jesús María Jiménez Ramírez, y para todos los efectos legales, al grado 19º de la Escala Unica de Sueldos, debiendo procederse a reliquidar su pensión conforme a este nuevo grado.
