@@ -1,0 +1,10 @@
+DECLARA COMO SECRETOS O RESERVADOS LOS ACTOS, ANTECEDENTES Y DOCUMENTOS QUE INDICA
+Núm. 1.161 exenta.- Santiago, 31 de diciembre de 2002.- Visto: El DFL 1, Ley 19.653, de 13 de abril de 2000, que Fija Texto Refundido, Coordinado y Sistematizado de la ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; El reglamento Nº 26 de 28 de enero de 2001, del Ministerio Secretaría General de la Presidencia, sobre el Secreto o Reserva de los Actos y Documentos de la Administración del Estado; el decreto 291 de 15 de febrero de 1974, que Establece Normas para la Elaboración de Documentos Oficiales; Lo dispuesto en el decreto con fuerza de ley Nº 302 de 1960, del Ministerio de Hacienda; la resolución Nº 520 de la Contraloría General de la República, y sus modificaciones posteriores, y
+Considerando:
+1) Que el artículo 13 del DFL 1/19.653, establece como principio rector de la Administración del Estado la probidad administrativa.
+2) Que la Función Pública debe ser ejercida con transparencia, de manera que permita y promueva el conocimiento de los procedimientos, contenidos y fundamentos de las decisiones que se adopten en ejercicio de ella.
+3) Que los actos administrativos de los Organos de la Administración del Estado son Públicos.
+4) Que las únicas causales en cuya virtud se podrá denegar la entrega de documentos o antecedentes requeridos son la reserva o Secreto establecidos en disposiciones legales o reglamentarias.
+5) Que el artículo 8º del reglamento 26 del Ministerio Secretaría General de la Presidencia dispone que la declaración de Secreto o Reserva sólo puede fundarse en la protección de intereses públicos o privados, señalando determinadamente su procedencia para los actos y documentos que en la misma norma se establecen.
+6) Que los órganos del Estado deberán clasificar los actos, documentos y antecedentes que revistan el carácter de secretos o reservados conforme los criterios que el referido Reglamento establece, se dicta la siguiente
+R e s o l u c i ó n:
