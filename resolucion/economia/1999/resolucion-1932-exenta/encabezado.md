@@ -1,0 +1,3 @@
+APRUEBA PROGRAMA DE ESTUDIOS PARA FINES QUE INDICA
+Núm. 1.932 exenta.- Santiago, 15 de diciembre de 1999.- Visto: Lo informado por el Departamento de Ingeniería de Electricidad, lo dispuesto en el artículo 131°, N°4 del DFL N°1 de 1982, del Ministerio de Minería; en el decreto supremo N°92, artículo 11°, de 1983, modificado por el decreto supremo N°239, de 1983, por el decreto supremo N°258, de 1984, y por el decreto supremo N°68, de 1989, todos del Ministerio de Economía, Fomento y Reconstrucción; en la ley N°18.410 y en la resolución exenta N°520, de la Contraloría General de la República.
+R e s u e l v o:
