@@ -1,0 +1,2 @@
+ARTICULO VIII
+Las divergencias entre las Partes Contratantes relativas a la interpretación o aplicación del presente Acuerdo y de su Anexo, que no estuvieren sujetas a las normas prescritas en el Capítulo XVIII de la Convención sobre Aviación Civil Internacional, celebrada en Chicago, el 7 de Diciembre de 1944, y que no pudieren ser resueltas por medio de consulta, serán sometidas al arbitraje de la Organización de Aviación Civil Internacional o de otro organismo designado de común acuerdo por las mismas Partes Contratantes.

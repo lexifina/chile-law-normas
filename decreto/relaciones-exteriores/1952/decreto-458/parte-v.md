@@ -1,0 +1,3 @@
+ARTICULO V
+1.- Las leyes y reglamentos de una de las Partes Contratantes relativos a la entrada o salida de su territorio de aeronaves dedicadas a la navegación aérea internacional o a la explotación y navegación de dichas aeronaves mientras se encuentran dentro de su territorio, se aplicarán a las aeronaves de las empresas aéreas designadas por la otra Parte Contratante.
+2.- Las leyes y reglamentos de cada una de las Partes Contratantes sobre entrada o salida de su territorio de pasajeros, tripulación o carga de aeronaves, tales como las disposiciones relativas a la entrada, despacho, inmigración, pasaportes, aduanas y cuarentena, se aplicarán a los pasajeros, tripulación y carga de las aeronaves dedicadas a los servicios acordados.
