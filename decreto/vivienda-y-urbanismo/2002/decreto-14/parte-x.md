@@ -1,0 +1,2 @@
+Modifícase el artículo 16 del DS. Nº 355, de 1976, Reglamento Orgánico de los Servicios de Vivienda y Urbanización, en el sentido de sustituir el texto de su inciso segundo por el siguiente:
+"En la Región Metropolitana el Director del Serviu Metropolitano, será subrogado en primer lugar por el Subdirector de Operaciones Habitacionales y en segundo lugar por el Subdirector de Pavimentación y Obras Viales".
