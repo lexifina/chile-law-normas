@@ -1,0 +1,3 @@
+OTORGA BONIFICACION COMPENSATORIA A TRABAJADORES QUE INDICA DE ESTABLECIMIENTOS MUNICIPALES DE ATENCION PRIMARIA DE SALUD
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
