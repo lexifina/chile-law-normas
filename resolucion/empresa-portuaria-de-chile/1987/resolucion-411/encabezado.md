@@ -1,0 +1,3 @@
+REGLAMENTA PROCEDIMIENTO PARA INTERPONER, SUBSTANCIAR Y FALLAR RECLAMACIONES POR PERDIDAS O DAÑOS EN MERCANCIAS RECIBIDAS EN DEPOSITO EN RECINTOS PORTUARIOS
+Núm. 411.- Valparaíso, 30 de Septiembre de 1987.- Vistos: La necesidad de reglamentar los procedimientos para interponer, substanciar y fallar las reclamaciones que se formulen en contra de la Empresa Portuaria de Chile, por pérdidas o daños en la carga, y en uso de las facultades que me confiere el artículo 13 N° 20 del DFL N° 290, de 1960, cuyo texto refundido, coordinado y sistematizado fue fijado por DS (TT y TT) N° 91, de 1978, dicto la siguiente,
+Resolución:
