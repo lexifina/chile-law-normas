@@ -1,0 +1,1 @@
+Anótese, Infórmese a la Intendencia IX región de la Araucanía, Publíquese en el Diario Oficial de la República, Transcríbase a los departamentos municipales y Archívese.- Eliana Mella Avila, Secretaria Municipal (s).- Juan Antonio Navarrete Suárez, Alcalde de la Comuna.
