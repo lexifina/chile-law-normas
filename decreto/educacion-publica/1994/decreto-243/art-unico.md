@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el "Sitio de Villa Rica", ubicado en la ciudad de Villarrica, comuna de Villarrica, provincia de Cautín, IX Región de la Araucanía, cuyas medidas son: Sur Oeste 78,8 mts.; Sur Este 65,6 mts.; Norte Oeste Este 70 mts., y Norte 85 mts., según plano que se adjunta.
