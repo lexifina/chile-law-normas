@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2000, a don Mario Marcel Cullel, RUT Nº7.012.402-5, como Director de Presupuestos, grado 1º B de la Escala Unica de Sueldos, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
