@@ -1,0 +1,10 @@
+ESTABLECE PROCEDIMIENTO PARA LA CERTIFICACION DE LAS CAPTURAS Y DESEMBARQUES PARA LA APLICACION DE LA LEY 19.713 Y SUS MODIFICACIONES
+Núm. 738 exenta.- Valparaíso, 23 de junio de 2003.- Vistos: El D.S. Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892, Ley General de Pesca y Acuicultura; El D.F.L. Nº 5 de 1983 del Ministerio de Economía, Fomento y Reconstrucción; el artículo 10º de la ley Nº 19.713 y la resolución 520 de 1996 de la Contraloría General de la República.
+Considerando:
+Que es un deber del Estado velar por la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos.
+Que corresponde al Servicio Nacional de Pesca ejecutar la política pesquera nacional y fiscalizar su cumplimiento y, en especial, velar por la debida aplicación de las normas legales y reglamentarias sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos.
+Que conforme a lo establecido en el artículo 10º de la ley Nº 19.713, los armadores pesqueros industriales o quienes éstos faculten, deberán entregar la información de captura por viaje de pesca a que se refiere el artículo 63 de la Ley General de Pesca y Acuicultura, certificada por una Entidad Auditora acreditada por el Servicio Nacional de Pesca.
+Que conforme al inciso segundo del artículo 10º de la ley Nº 19.713, el Servicio Nacional de Pesca por resolución debe establecer la forma, requisitos y condiciones de la certificación de los volúmenes y composición de especies de las capturas y desembarques, que efectúen las Entidades Auditoras.
+Que corresponde al Servicio Nacional de Pesca adoptar las medidas y efectuar los controles que sean necesarios, para lograr un efectivo cumplimiento de la normativa vigente, de conformidad a las atribuciones señaladas en el artículo 25 del D.F.L. Nº 5, de 1983.
+Que corresponde al Director Nacional de Pesca dictar resoluciones para la aplicación y fiscalización de las leyes y reglamentos sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos,
+R e s u e l v o:

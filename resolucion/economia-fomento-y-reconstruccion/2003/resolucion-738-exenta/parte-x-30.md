@@ -1,0 +1,1 @@
+Trigésimo.- La Entidad Auditora deberá declarar antes de 24 horas después de haber ocurrido, cualquier relación comercial distinta a la certificación que inicie con alguno de los Usuarios de cualquier macrozona.

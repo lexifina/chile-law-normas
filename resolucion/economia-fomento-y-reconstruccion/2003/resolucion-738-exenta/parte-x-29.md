@@ -1,0 +1,1 @@
+Vigésimo noveno.- Mensualmente se deberá incorporar a los archivos una copia de la relación de servicios señalada en el numeral 4.20 de las Bases Técnicas. Cada una de las Guías de Despacho o factura con la leyenda "COPIA SERNAPESCA", según corresponda, deberá ser archivada con la copia de FORM correspondiente, que queda en manos de la Entidad Auditora.

@@ -1,0 +1,2 @@
+Décimo sexto.- Finalizado el proceso anterior y sólo si el certificador se encuentra en condiciones de afirmar que la información proporcionada por el armador en cuanto a valores y volúmenes desembarcados por especie es correcta, procederá a estampar la certificación.
+La certificación consiste en consignar el nombre del certificador, número de la T.I.C., firma del certificador y timbre de la Entidad Auditora en el formulario correspondiente.
