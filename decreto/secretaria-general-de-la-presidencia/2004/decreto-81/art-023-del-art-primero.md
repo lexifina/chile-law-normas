@@ -1,0 +1,1 @@
+Artículo 23.- Los protocolos soportados por las implementaciones que utilicen el sobre electrónico, deberán ser estándares. Se fija como estándar mínimo del Estado uno de los siguientes: HTTP, SMTP, FTP.
