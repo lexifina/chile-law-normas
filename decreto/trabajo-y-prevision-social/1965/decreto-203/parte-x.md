@@ -1,0 +1,1 @@
+Suprímese en el artículo 4.o del Reglamento de la ley N.o 15.477, dictado en virtud del decreto supremo N.o 345 de este Ministerio, publicado en el "Diario Oficial" de 5 de Agosto de 1964, la frase final "o por médico funcionario de dicha Caja".
