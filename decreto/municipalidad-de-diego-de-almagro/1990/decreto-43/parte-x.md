@@ -1,0 +1,2 @@
+Modifíquese el art. 6° de la Ordenanza Municipal de procedimientos de cobros de patentes morosas; Decreto Alcaldicio No. 295 de fecha 25 de Noviembre de 1988 el inciso 3° en lo siguiente:
+- Estos convenios establecerán el pago del 20% inicial para aquellos contribuyentes que así deseen cancelar; para aquellas personas que presenten dificultad en cancelar dicha cuota inicial se le dará la facilidad que su deuda total incluyendo multas e intereses se divida en cuotas iguales hasta un período de un año.
