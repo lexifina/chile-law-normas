@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Ex-Alumnas del Liceo Número Uno de Niñas "María Frank de Mac Dougall" de Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escritura públicas de fechas 20 de diciembre de 1995 y 13 de agosto de 1997, otorgadas ante los Notarios Públicos de Valparaíso, don Alfonso Díaz Sangüeza y don Carlos Swett Muñoz.
