@@ -1,0 +1,1 @@
+Artículo 40.- Los formularios que contengan las calificaciones deberán ser firmados por el Secretario de la Junta, quedando uno de ellos en poder del interesado y el otro en el Servicio, con la firma del funcionario calificado. Si éste se negare a firmar, el Secretario dejará constancia de ello.
