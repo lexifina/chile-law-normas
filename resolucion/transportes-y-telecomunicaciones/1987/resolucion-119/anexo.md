@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de Municipalidades Departamento Legal Cursa con alcance resolución No. 119, de 1987, del Ministerio de Transportes y Telecomunicaciones N° 31.110.- Santiago, 26 de Noviembre de 1987.
+Esta Contraloría General ha tomado razón de la resolución individualizada en el epígrafe, que aprueba el gabinete técnico de la Municipalidad de Hualañé y la autoriza para otorgar licencias de conductor.
+Sin embargo, hace presente que el nombramiento de la médico del referido gabinete técnico, doña Carmen González Baquedano, emana del decreto alcaldicio No. 82 de 1987, cuya fotocopia se acompaña, y no del documento a que alude la pertinente solicitud de incorporación al proceso de otorgamiento de licencias de conductor, extendida por el Secretario Regional Ministerial de la VII Región.
+Con el alcance que antecede, se da curso regular al documento de la suma.
+Saluda atentamente a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República. Al señor Ministro de Transportes y Telecomunicaciones Presente.
