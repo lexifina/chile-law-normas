@@ -1,0 +1,2 @@
+Agrégase al inciso tercero del numeral 1.- del párrafo primero del decreto supremo Nº 45 de 1989, de los Ministerios de Economía, Fomento y Reconstrucción y de Transportes y Telecomunicaciones, después del punto que pasa a ser seguido, la siguiente oración:
+"Si el valor resultante fuere un número entero cuyo último dígito sea el 5, dicho valor se convertirá al múltiplo de 10 inmediatamente inferior.".
