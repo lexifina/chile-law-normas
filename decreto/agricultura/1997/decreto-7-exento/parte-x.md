@@ -1,0 +1,2 @@
+1.- Declárase oficial la 2ª Feria de las Tradiciones Chilenas, organizada por la Sociedad de Fomento Agrícola de Temuco Asociación Gremial, que tendrá lugar en la ciudad de Temuco desde el 17 al 21 de septiembre de 1997, ambas fechas inclusive.
+2.- Se deja constancia de que la Feria a que se refiere este Decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la Ley Nº 11.534.
