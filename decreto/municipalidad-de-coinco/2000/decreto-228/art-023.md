@@ -1,0 +1,2 @@
+Art. 23: El Secretario Municipal levantará acta de todo lo obrado en la asamblea como de los resultados obtenidos tanto para consejeros titulares como suplentes dejando constancia de los votos blancos y nulos. Del mismo modo quedarán bajo su custodia los votos emitidos.
+Será responsabilidad del Secretario Municipal cautelar la debida transparencia y formalidad del proceso electoral, debiendo asegurar que el voto sea secreto.
