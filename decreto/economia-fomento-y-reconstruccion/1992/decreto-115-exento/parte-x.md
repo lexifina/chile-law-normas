@@ -1,0 +1,1 @@
+Artículo 1°.- Prorrógase la vigencia del decreto supremo N° 126, de 1989, prorrogado por decreto supremo N° 614, de 1991, ambos del Ministerio de Economía, Fomento y Reconstrucción, desde el 1 de enero y hasta el 31 de diciembre de 1993.
