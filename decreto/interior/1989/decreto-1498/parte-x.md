@@ -1,0 +1,2 @@
+Sustitúyese la letra a) del artículo 2° del decreto supremo Nº 1.086, de 1983, de Interior, por la siguiente:
+"a) Los organizadores de toda reunión o manifestación pública deben dar aviso con dos días hábiles de anticipación, a lo menos, al Intendente o Gobernador respectivo. Las Fuerzas de Orden y Seguridad Pública pueden impedir o disolver cualquier manifestación que no haya sido avisada dentro del plazo fijado y con los requisitos de la letra b)."
