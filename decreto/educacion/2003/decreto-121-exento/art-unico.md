@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el inmueble denominado "Casa Stirling", ubicado en la Comuna de Navarino, Provincia Antártica Chilena, XII Región de Magallames y de la Antártica Chilena, según área delimitada por el polígono A, B, C, D, A, que se indica en plano adjunto y que forma parte del presente decreto.
