@@ -1,0 +1,1 @@
+Artículo 7°: En general se prohíbe todo ruido o sonido que por su duración e intensidad ocasione molestias al vecindario, tanto de día como de noche, ya sea que dichos ruidos o sonidos se produzcan o perciban en la Vía Pública o en Locales destinados a la habitación, al comercio, a la industria o diversiones.
