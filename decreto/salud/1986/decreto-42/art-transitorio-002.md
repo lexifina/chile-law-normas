@@ -1,0 +1,1 @@
+ARTICULO 2° Sin perjuicio de lo dispuesto en el inciso tercero del artículo 68°, los Consultorios Generales Urbanos que actualmente están instalados anexos a un establecimiento hospitalario, tipo 1 y 2, se mantendrán en funciones, dependiendo técnica y administrativamente de la Dirección de Atención Primaria.
