@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Fundación Educacional Obispo Enrique Alvear Urrutia", con domicilio en la provincia de San Felipe de Aconcagua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de enero y 24 de septiembre de 2001, otorgadas en la Notaría Pública de Santiago, de don Sergio Jara Catalán.
