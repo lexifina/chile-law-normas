@@ -1,0 +1,2 @@
+Artículo primero.- Otórgase a la empresa Compañía de Consumidores de Gas de Santiago S.A., Gasco S.A., Rut.:
+90.310.000-1, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas natural de red, en una zona de la Comuna de Puente Alto y franja para conexión de abastecimiento de dicha zona, desde el anillo de distribución principal de gas, en la Región Metropolitana.
