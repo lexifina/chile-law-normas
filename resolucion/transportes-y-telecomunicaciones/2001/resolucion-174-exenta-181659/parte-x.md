@@ -1,0 +1,2 @@
+Modifícase el punto 4 del Capítulo I de la resolución exenta Nº 352, de 30 de octubre de 1985, de la Subsecretaría de Telecomunicaciones, que aprueba el Instructivo relativo a los Servicios Limitados de Telecomunicaciones, en el sentido que se indica.
+- Agrégase, a continuación del punto, la siguiente frase: ''No obstante, el interesado dispondrá de un plazo máximo de 10 días hábiles, a contar de la fecha de presentación de la solicitud respectiva, para acompañar los antecedentes legales mencionados en los números 1, 2 y 3 del Apéndice 6, según corresponda''.
