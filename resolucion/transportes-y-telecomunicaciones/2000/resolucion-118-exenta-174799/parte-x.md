@@ -1,0 +1,2 @@
+1.- Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada Automóvil Club de Chile Ltda., ubicada en calle Avda. Ecuador 1901, de la ciudad de Calama, representada por don Fernando Araya Granifo y Fernando Gangas Muñoz, para impartir los cursos conducentes a la obtención de licencia profesional Clase A-1, A-2, A-3, A-4 y A-5.
+2.- Publíquese en extracto por el interesado en el Diario Oficial.
