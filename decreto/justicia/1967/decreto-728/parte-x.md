@@ -1,0 +1,2 @@
+1º Concédese personalidad jurídica a la corporación denominada "CASINO DE EMPLEADOS DE BRADEN COPPER COMPANY-RANCAGUA" con domicilio en la ciudad de Rancagua 2º Apruébanse los estatutos por los cuales se ha de regir dicha corporación en los términos en que dan testimonio las escrituras públicas de fechas dos de Diciembre de mil novecientos sesenta y seis y cinco de Abril de mil novecientos sesenta y siete otorgadas ante el Notario de Rancagua don Alberto Cortínez Bascuñan
+3º Se declara que queda prohibido el expendio de bebidas alcohólicas dentro del recinto social
