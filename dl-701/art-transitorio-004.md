@@ -1,0 +1,1 @@
+Artículo 4°- Mientras se dicten las normas a que se refiere el artículo 18 del presente decreto ley, regirán las disposiciones del decreto supremo N° 275, de 25 de Julio de 1969, del Ministerio de Agricultura.
