@@ -1,0 +1,5 @@
+Artículo primero: Créase una Comisión Asesora del Ministro del Interior, que tendrá por funciones conocer los antecedentes que se presenten a la Comisión que indiquen la existencia de atentados terroristas con resultados de lesiones o muerte, apremios ilegítimos con idénticos resultados o detenciones arbitrarias, que se produjeren durante la vigencia de este Decreto, y sin perjuicio de los procedimientos judiciales a que den lugar tales hechos.
+En conocimiento de las situaciones descritas la Comisión podrá:
+a) Proponer las medidas y recomendaciones que estime conducentes para prevenirlas;
+b) Formular proposiciones destinadas, tanto a orientar al afectado en el apoyo profesional con que debería contar en la acción judicial que correspondiere, como a cooperar en la forma que estime pertinente en tales acciones, y recomendará aquellos casos en que el Estado preste asistencia judicial gratuita de acuerdo a los mecanismos establecidos para estos efectos;
+c) En casos calificados, proponer la ayuda económica o social para las víctimas de las referidas situaciones, o de sus familiares.
