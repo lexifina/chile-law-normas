@@ -1,0 +1,3 @@
+APRUEBA CONSTITUCION Y ESTATUTOS DE LA JUNTA DE VIGILANCIA DEL RIO CHALINGA Y SUS AFLUENTES
+Núm. 275.- Santiago, 24 de Mayo de 1995.- Vistos: Lo dispuesto en los artículos 263, 266 y 269 del Código de Aguas; la sentencia de fecha 3 de Octubre de 1994 del Juzgado de Letras de Illapel que declaró constituida la Junta de Vigilancia del río Chalinga y sus afluentes; las escrituras públicas de fechas 30 de Diciembre de 1994 y 16 de Marzo de 1995, respectivamente otorgadas ante la señora Notario Público de Illapel, doña María Antonieta Niño de Zepeda Parra; el artículo 1°, Párrafo XI N°s 4 y 2 de la Ley N° 16.436 de 1966; el informe favorable de la Dirección General de Aguas emitido por oficio Ord. N° 392 de 22 de Mayo 1995, y los antecedentes adjuntos.
+Decreto:
