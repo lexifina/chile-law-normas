@@ -1,0 +1,12 @@
+ACUERDO DE COMPLEMENTACION ECONOMICA Nº22 CELEBRADO ENTRE BOLIVIA Y CHILE
+Decimoprimer Protocolo Adicional
+Los Plenipotenciarios de la República de Bolivia y de la República de Chile, acreditados por sus respectivos Gobiernos según poderes que fueron otorgados en buena y debida forma, depositados oportunamente en la Secretaría General de la Asociación Latinoamericana de Integración (Aladi),
+Visto la resolución 1/2000 de la Comisión Administradora del Acuerdo de Complementación Económica Nº 22, Considerando que la referida Comisión tiene competencia para negociar y acordar las medidas que sean pertinentes en todo lo relativo a la aplicación de las normas del indicado Acuerdo;
+Que de conformidad con el Acuerdo de Complementación Económica Nº 22, los acuerdos que resulten del ejercicio de las competencias y funciones atribuidas a la Comisión Administradora, se formalizarán mediante Protocolos Adicionales a éste y se entenderán amparados en el marco jurídico establecido en el mismo; y
+Que las disposiciones del Tratado de Montevideo 1980 reconocen a la República de Bolivia un tratamiento diferencial más favorable como país de menor desarrollo económico relativo,
+Convienen:
+Artículo 1º.- Los países signatarios, sin perjuicio de lo dispuesto en el Capítulo IV del Acuerdo de Complementación Económica Nº 22, no aplicarán medidas de salvaguardia globales a que se refiere el Artículo XIX del GATT y el Acuerdo sobre Salvaguardias de la OMC, a las importaciones de bienes originarios incluidos en el Anexo I del Acuerdo de Complementación Económica Nº 22 (Segundo Protocolo Adicional de fecha 15 de octubre de 1994), en los términos y condiciones preferenciales acordadas en el mismo y con las ampliaciones y modificaciones establecidas en el Séptimo y Décimo Protocolos Adicionales.
+Artículo 2º.- El presente Protocolo rige a partir del 31 de marzo de 2000.
+La Secretaría General de la Aladi será depositaria del presente Protocolo, del cual enviará copias debidamente autenticadas a los Gobiernos signatarios. En fe de lo cual, los respectivos Plenipotenciarios suscriben el presente Protocolo en la ciudad de Montevideo, a los quince días del mes de noviembre de dos mil en un original en idioma español.
+Por el Gobierno de la República de Bolivia, Willy Vargas Vacaflor.- Por el Gobierno de la República de Chile, Héctor Casanueva Ojeda.
+Santiago, 1 de diciembre de 2000.- Conforme con su original.- Alberto Yoacham Soffia, Embajador, Subsecretario de Relaciones Exteriores Subrogante.
