@@ -1,0 +1,1 @@
+Increméntase, en el Primer Llamado a Postulación del año 2002, efectuado mediante resolución (E) Nº 174, de fecha 22 de marzo del año 2002, la disponibilidad de recursos para la Oferta Nº 1, Subsidio Programa Nueva Básica, en UF 8.396, recursos que en definitiva quedan en UF 27.956.
