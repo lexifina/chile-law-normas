@@ -1,0 +1,1 @@
+Artículo único.- No son embargables, hasta la suma de diez mil pesos ($ 10,000), los socorros de dinero que las corporaciones civiles con personalidad jurídica otorguen a sus asociados o a las familias de éstos, i en especial las cuotas mortuorias i pensiones vitalicias que tales corporaciones consulten en sus estatutos.
