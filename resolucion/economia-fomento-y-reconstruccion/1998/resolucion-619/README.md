@@ -1,6 +1,6 @@
 # Resolución 619 de 1998, Ministerio de Economía, Fomento y Reconstrucción, publicado el 13 de mayo de 1998
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=98906&idVersion=1998-05-13>
-- Date: 1998-05-13 (LeyChile (BCN), versión «Texto Original» vigente desde el 13 de mayo de 1998 (1998-05-13); publicada en el Diario Oficial el 13 de mayo de 1998, promulgada el 30 de abril de 1998)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=98906&idVersion=2002-11-07>
+- Date: 2002-11-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de noviembre de 2002 (2002-11-07))
 - Text layer: html
 - Units: full text (no article headings found)
