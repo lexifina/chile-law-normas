@@ -1,0 +1,2 @@
+Elimínase del Registro Público de Consultores y Ejecutores del Fosis, a la sociedad "Centro Humanista para el Desarrollo Campesino Ltda., CATEV", en virtud de lo establecido en el considerando 2º precedente.
+Se deja constancia, para los fines que se estimen pertinentes, que los socios que integran esta sociedad son los señores: Jaime Iván Hermosilla Arévalo, Miguel Enrique Hermosilla Arévalo, Mario Fernando Ahumada Arenas y Eduardo Cornejo Vergara.
