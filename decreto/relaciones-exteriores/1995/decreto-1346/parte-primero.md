@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo, denominado "Diseño e Implementación de un Programa de Gestión de Proyectos Urbanos", suscrito el 7 y 21 de marzo y 6 de abril de 1995, respectivamente.
