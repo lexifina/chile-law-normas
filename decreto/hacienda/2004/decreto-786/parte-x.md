@@ -1,0 +1,4 @@
+1º.- Déjanse sin efecto las designaciones de don Alfredo Azancot Vallejo, RUT. Nº 2.649.032-4, como Presidente titular y de don Raúl Beltramí Lazo, RUT. Nº 4.404.505-5, como Presidente suplente, en el Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de La Serena, efectuadas por decreto supremo de Hacienda Nº 778, de 3 de agosto de 2001, publicado en el Diario Oficial de 28 de septiembre de 2001 y decreto supremo de Hacienda Nº 681, de 1º de agosto de 2003, publicado en el Diario Oficial de 12 de septiembre de 2003, respectivamente, designándose en su reemplazo, en las calidades que se indican a los señores Ministros de la Ilustrísima Corte de Apelaciones de La Serena que a continuación se señalan:
+Presidente:
+Titular: Don Raúl Beltramí Lazo RUT. Nº 4.404.505-5
+Suplente: Don Jaime Franco Ugarte RUT. Nº 5.567.981-9
