@@ -1,0 +1,1 @@
+Art. 9º El director de Servicio, seleccionará a una de las personas propuestas y notificará por carta certificada al interesado, quien deberá manifestar su aceptación del cargo por escrito, en un plazo no superior a 10 días. Si así no lo hiciere, la autoridad deberá nombrar a alguno de los otros postulantes propuestos.
