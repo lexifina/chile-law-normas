@@ -1,0 +1,1 @@
+Apruébanse los Estatutos de la Caja de Compensación de Asignación Familiar Valles de Chile, reducidos a escritura el 23 de noviembre de 1989, ante el Notario Público de Santiago don Patricio Raby Benavente.
