@@ -1,0 +1,1 @@
+Artículo sexto: Déjase establecido que en el transporte aéreo referido en el presente Decreto, se trasladará la ayuda al país dañado, de la Cruz Roja Chilena, consistente en 120 frazadas y 1.200 prendas de vestir varias.
