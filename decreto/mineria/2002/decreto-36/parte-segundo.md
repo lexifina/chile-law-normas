@@ -1,0 +1,2 @@
+Artículo segundo: La persona antes individualizada, por razones de buen servicio, deberá asumir sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto, y deberá rendir fianza para el cumplimiento de sus funciones, situación que será verificada por el Ministerio de Minería, conforme lo dispone el artículo 68 de la ley 10.336.
+Impútese el gasto correspondiente al Subtítulo 21, Item 01, Asignación 001, del Presupuesto vigente en la Secretaría y Administración General del Ministerio de Minería.
