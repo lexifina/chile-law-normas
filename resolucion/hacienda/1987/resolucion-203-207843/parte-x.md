@@ -1,0 +1,1 @@
+Desígnase a doña María Teresa Morales Adaro, Directivo grado 10º, RUT 5.192.234-4, como secretaria titular del Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie de La Serena, y como suplente, a don Hernán Carmona Alvarez, fiscalizador grado 13º, RUT 1.809.097-K.
