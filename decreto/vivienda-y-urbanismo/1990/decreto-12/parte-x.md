@@ -1,0 +1,1 @@
+Acéptanse las renuncias, no voluntaria al cargo de Subsecretario Interino y voluntaria al cargo de Subdirector SERVIU Metropolitano grado 4-EUR., formuladas por don Luis Salas Romo, ambas a contar del 11 de Marzo de 1990.
