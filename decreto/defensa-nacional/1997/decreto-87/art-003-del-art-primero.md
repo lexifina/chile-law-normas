@@ -1,0 +1,1 @@
+Art. 3º.- La Armada, a través de la Dirección General del Territorio Marítimo y de Marina Mercante, en la forma dispuesta por el artículo 5º del D.F.L. Nº 292, de 1953, es el organismo por el cual el Estado regula, controla y fiscaliza las actividades deportivas y recreativas náuticas del país.
