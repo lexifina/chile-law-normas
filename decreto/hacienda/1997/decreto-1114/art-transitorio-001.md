@@ -1,0 +1,1 @@
+Artículo 1º Transitorio: Derógase el decreto de Hacienda Nº 845 de 1986, sin perjuicio, de mantener su vigencia respecto de las concesiones existentes actualmente hasta su término o habilitación directa a solicitud de los interesados.
