@@ -1,0 +1,3 @@
+Modifícase la concesión de servicio móvil de radiocomunicaciones especializado, sistema Multi-RTA, otorgada mediante decreto supremo Nº62 de 1999 del Ministerio de Transportes y Telecomunicaciones a la empresa Gallyas S.A., RUT Nº88.179.500-0, en el sentido que su nuevo titular es la empresa Iceblink Comunicaciones S.A., RUT Nº96.960.660-7, ambas sociedades con domicilio en Av. Salvador Nº1318, comuna de Providencia, Región Metropolitana.
+1.- La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2.- Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
