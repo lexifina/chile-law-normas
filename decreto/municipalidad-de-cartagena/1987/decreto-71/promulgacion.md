@@ -1,0 +1,1 @@
+Anótese, dése cuenta, comuníquese y publíquese en el Diario Oficial, e infórmese a la Intendencia V Región y Gobernación Provincial San Antonio.- Luis D. García Montero, Alcalde de Cartagena.- Paz Angélica Vera Yung, Secretaria Municipal y Alcaldía.
