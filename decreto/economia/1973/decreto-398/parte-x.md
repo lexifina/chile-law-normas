@@ -1,0 +1,2 @@
+1.- Elimínase de la glosa "Cerdas de Porcino" contemplada en el artículo 1º del decreto 789, de 14 de Diciembre de 1972, de este Ministerio, las cerdas de largo inferior a 50 mm. y los pelos de porcino del mismo largo, denominados, respectivamente, "Desperdicios de cerda" y "Desperdicios de pelo".
+2.- La exportación de los productos antes señalados deberá contar con un certificado del Subprograma Nacional de Control Tecnológico y de Calidad de los Productos Agropecuarios del Servicio Agrícola y Ganadero.
