@@ -1,0 +1,3 @@
+1° Los Subdelegados, y demas ajentes subalternos, se dírijirán en todos los asuntos del servicio al Delegado o jefe político de la delegacion a que pertenezcan.
+2° Se prohibe absolutamente a dichos Delegados el entenderse directamente con el Gobierno Supremo, aunque sea sobre negocios personales que puedan ocurrirles, debiendo dirijir sus jestiones por el órgano de los Gobernadores de las respectivas provincias, los cuales serán responsables de la omision o negligencia que se notare en su mas pronta expedicion.
+3° El Ministro del Interior queda encargado de comunicar este decreto a quienes corresponda, haciéndolo imprimir y circular.
