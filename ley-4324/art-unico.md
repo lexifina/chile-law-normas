@@ -1,0 +1,1 @@
+Artículo único. Concédese, por gracia y por el término de diez años, a doña Carmen Rodríguez Rivero, una pensión mensual de cien pesos, en mérito de los servicios prestados por ella, en el ramo de la instrucción pública.
