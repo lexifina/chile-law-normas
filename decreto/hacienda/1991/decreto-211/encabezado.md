@@ -1,0 +1,3 @@
+EXCEPTUA USO DE DISCO DISTINTIVO FISCAL Y AUTORIZA CIRCULAR EN DIAS SABADOS, DOMINGOS Y FESTIVOS A VEHICULOS QUE INDICA
+Núm. 211.- Santiago, 25 de Marzo de 1991.- Vistos: Lo dispuesto en los artículos N°s. 1 y 3 del D.L. N° 799 de 1974 y el D.F.L. (I) N° 12 - 2.345 de 1979 Teniendo presente las funciones propias del Servicio de Impuestos Internos, en lo referente a la fiscalización que debe efectuar regularmente, es necesario que los vehículos de dicho Servicio, que más adelante se indican, puedan mantenerse en funcionamiento en días Sábados en la tarde, Domingos y Festivos, asimismo exceptuarlos de obligación de llevar pintado el respectivo disco distintivo estatal.
+Decreto:
