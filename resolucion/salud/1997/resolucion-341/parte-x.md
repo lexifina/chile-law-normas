@@ -1,0 +1,2 @@
+1.- Prohíbese estrictamente el aposamiento de mariscos bivalvos y del recurso loco provenientes de la XI Región, en las aguas jurisdiccionales del Servicio de Salud Osorno.
+2.- Dispónese que el cumplimiento de esta resolución será controlado por la Autoridad Sanitaria, Autoridad Marítima y Servicio Nacional de Pesca. Su infracción será objeto de sumario sanitario conforme al procedimiento establecido en el libro décimo del Código Sanitario, sin perjuicio de la responsabilidad penal que pudiera configurarse.
