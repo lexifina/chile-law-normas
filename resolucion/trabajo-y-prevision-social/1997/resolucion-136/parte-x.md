@@ -1,0 +1,2 @@
+Autorízase la reforma a los estutos de la Administradora de Fondos de Pensiones Unión S.A, acordada en la Sexta Junta General Extraordinaria de Accionistas de dicha sociedad, celebrada el día 18 de diciembre de 1996, que consta del acta reducida a escritura pública con fecha 19 de diciembre de 1996, ante el Notario Público de Santiago, don Alvaro Bianchi Rosas.
+Cúmplase con lo dispuesto en el artículo 131 de la Ley Nº 18.046.-
