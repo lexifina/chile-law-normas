@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para invertir la suma de cuatro mil doscientos dieziseis pesos cuarenta i cinco centavos en pagar los gastos ocurridos en los funerales del jeneral en jefe del Ejército don Manuel Baquedano.
