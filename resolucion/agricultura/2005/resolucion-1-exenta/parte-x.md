@@ -1,19 +1,29 @@
 1. Establécese como área regulada el polígono de 14 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
-DATUM: Psad 56 (huso 19)
-Vértice Coordenadas UTM
-Norte Este
-1 6302856 341111
-2 6302467 344529
-3 6300356 347973
-4 6295218 349862
-5 6291163 348639
-6 6287635 343668
+Datum: PSAD 56 (Huso 19)
+Coordenadas UTM
+Vértice Norte Este
+1 6301340 335671
+2 6303433 338623
+3 6304160 341075
+4 6295303 350491
+5 6290645 349397
+6 6287222 343610
 7 6287330 339807
-8 6289163 336557
-9 6292690 334057
-10 6296273 334002
-11 6299301 334863
-12 6301801 338057
+8 6307731 347012
+9 6293034 350189
+10 6295546 333530
+11 6297497 333828
+12 6299515 334588
+13 6302288 336724
+14 6293034 350189
+15 6288401 346894
+16 6289019 336152
+17 6292691 333681
+18 6304160 341012
+19 6303811 344726
+20 6300826 348632
+21 6298381 349711
+22 6302668 347076
 2. Dispónese la ejecución de las siguientes medidas fitosanitarias en cuanto fueren necesarias en el área regulada:
 a) Recolección y posterior destrucción por fuego o enterramiento de los frutos caídos.
 b) Descarga de los frutos de plantas hospedantes y destrucción de los mismos.
