@@ -1,0 +1,3 @@
+MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR SOCIAL DEL PERSONAL DE GENDARMERIA DE CHILE
+Núm. 40.- Santiago, 7 de abril de 2000.- Vistos: Los antecedentes adjuntos y lo señalado en las leyes Nºs. 11.764, artículo 134; 16.395, artículo 24º; ley 17.538, artículo único; ley 19.538; en el DS Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social; en el decreto ley Nº 2.859, Ley Orgánica de Gendarmería de Chile; en el DFL Nº 1.791, de 1979, del Ministerio de Justicia, Estatuto del Personal de Gendarmería de Chile, y de acuerdo con la facultad que me confiere el artículo 32º, Nº 8 de la Constitución Política de la República,
+D e c r e t o:
