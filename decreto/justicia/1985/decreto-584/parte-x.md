@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Colegio Mater Admirabilis", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 31 de Octubre de 1984 y 27 de Marzo de 1985, otorgadas ante el Notario Público de Santiago, don Jaime Morandé Orrego.
+3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley No. 349, de 1974, y sus modificaciones.
