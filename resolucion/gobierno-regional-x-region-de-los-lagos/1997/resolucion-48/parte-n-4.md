@@ -1,0 +1,1 @@
+4.- Se derogan expresamente los D.S. Nº 191 (V. y U.) del 5 de abril de 1974 por el que se aprobó el Plan Regulador Comunal de Calbuco y su Modificación aprobada por D.S. Nº 176 (V. y U.), del 9 de octubre de 1985, que rigen actualmente.

@@ -1,0 +1,1 @@
+Artículo 30º: Todas las vías públicas del Plan Regulador son las actualmente existentes, manteniendo los anchos entre líneas oficiales, salvo en aquellos casos en que expresamente se dispongan ensanches o aperturas de nuevas vías (Avenidas, calles, pasajes, escaleras, rampas).
