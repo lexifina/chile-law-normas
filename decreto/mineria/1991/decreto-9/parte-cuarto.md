@@ -1,1 +1,0 @@
-Artículo Cuarto: El Servicio de Tesorerías informará semanalmente a la Comisión Nacional de Energía de los recursos con los cuales cuenta el Fondo y las transferencias que se hubieren efectuado para reintegrar las sumas que se aportaron a éste según lo establecido en el artículo 5° de la Ley.

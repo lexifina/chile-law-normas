@@ -1,7 +1,0 @@
-Artículo Undécimo: La primera venta o importación de los combustibles derivados del petróleo a que se refiere la Ley estará gravada con un impuesto equivalente al 60% de la diferencia, cuando ella sea positiva, entre el precio de referencia inferior y el precio de paridad, el que se aplicará por cada metro cúbico de producto vendido o importado, según corresponda, en la semana respectiva.
-El monto del impuesto se expresará en dólares de los Estados Unidos de América y se pagará en la moneda de libre curso legal de acuerdo a la equivalencia de aquella moneda según el tipo de cambio observado, publicado por el Banco Central de Chile, vigente el último día hábil de la semana anterior a aquella en que se devenguen los impuestos correspondientes.
-El impuesto se deberá pagar por el productor o refinador dentro de los diez días hábiles siguientes a la semana en que hubiere efectuado las ventas.
-El importador deberá pagar el impuesto antes del retiro de las especies de aduana.
-El productor, refinador e importador deberá acompañar al formulario por el cual pague el impuesto una declaración jurada, por producto, que contenga las siguientes menciones y antecedentes:
-a) Nombre o razón social, Rol Unico Tributario y domicilio del sujeto que paga el impuesto y/o de su representante legal:
-b) Listado de las facturas o informes de importación, señalando la cantidad de metros cúbicos vendidos o importados del producto en el período semanal durante el cual se devengó el impuesto; número y fecha de cada una de las facturas o informes
