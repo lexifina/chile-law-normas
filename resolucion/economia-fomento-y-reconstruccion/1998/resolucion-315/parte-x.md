@@ -1,1 +1,0 @@
-Por resolución Nº 315, de 6 de marzo de 1998, de la Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, modifícase el numeral 1º de la resolución Nº 53 de 1998, de esta misma Subsecretaría, sustituyéndose la expresión ''1º de marzo de 1997'' por la frase ''13 de noviembre de 1997''.
