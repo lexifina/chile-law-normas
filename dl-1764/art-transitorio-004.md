@@ -1,0 +1,1 @@
+ARTICULO 4° Mientras no se dicte el reglamento de este decreto ley, el Ministerio de Agricultura designará, con el carácter de provisorios, a los integrantes de la Comisión Nacional de Semillas creada por el artículo 6° del presente decreto ley.
