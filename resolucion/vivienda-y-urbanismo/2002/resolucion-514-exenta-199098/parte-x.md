@@ -1,0 +1,3 @@
+Modifíquese la resolución exenta Nº 252, de fecha 21/03/02, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo, que llama a postular en la Región Metropolitana, a todo interesado que cumpla con los requisitos y exigencias establecidas en la resolución exenta Nº 253 V. y U., de 1997, citada en el visto b) de la presente, de acuerdo a las condiciones, basadas en el Título VIII, del decreto supremo Nº 62 (V. y U.) de 1984, en el sentido de sustituir los guarismos señalados en la Oferta Nº 1, por los siguientes:
+* Número de subsidios: de "4.479", por "6.460", y
+* Recursos Disponibles: de "537.500" por "775.200".
