@@ -1,0 +1,4 @@
+Por resolución Nº 3.007, de 21 de octubre de 2004, de esta Subsecretaría, otórgase a PESCA CHILE S.A. un permiso extraordinario de pesca para la unidad de pesquería del recurso hidrobiológico Orange roughy, fijada en el artículo 1º del D.S. Nº 538 de 1998, del Ministerio de Economía, Fomento y Reconstrucción.
+Este permiso extraordinario tendrá vigencia para las temporadas de pesca de la especie Orange roughy que se fijen en los años 2004 a 2013, ambos inclusive, y faculta a su titular para pescar anualmente el 0,20% de la cuota global anual de captura que se establezca.
+El titular deberá pagar, en las fechas que se indica, los montos en dinero expresados en UTM que se señala:
+Diciembre 2004: 11,11 UTM Diciembre 2009: 11,11 UTM Diciembre 2005: 11,11 UTM Diciembre 2010: 11,11 UTM Diciembre 2006: 11,11 UTM Diciembre 2011: 11,11 UTM Diciembre 2007: 11,11 UTM Diciembre 2012: 11,11 UTM Diciembre 2008: 11,11 UTM
