@@ -1,0 +1,1 @@
+Artículo octavo.- Se mantiene el cronograma de trabajo señalado en el DS. Nº 338, de 1997, de Economía, en lo relativo a la construcción de las obras. Por efecto de las modificaciones al proyecto, la fecha de inicio del suministro de gas corresponde al 1º de junio de 1998.
