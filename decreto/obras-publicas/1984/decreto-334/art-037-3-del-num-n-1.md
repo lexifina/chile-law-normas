@@ -1,0 +1,3 @@
+Artículo 37.3.- Cada miembro de la Comisión de Evaluación de Propuestas asignará a cada uno de los aspectos estipulados en el artículo 37.4, una nota de uno a siete, sin fraccionar, según su propio criterio y debidamente justificada, en un formulario especial el que deberá firmar.
+La nota final obtenida por un proponente en un aspecto determinado, corresponderá al promedio simple de las notas asignadas por cada miembro de la Comisión.
+Los cálculos que se efectúen en el proceso de Calificación de Antecedentes Generales hasta la determinación del Descuento Porcentual Total, considerarán un decimal.
