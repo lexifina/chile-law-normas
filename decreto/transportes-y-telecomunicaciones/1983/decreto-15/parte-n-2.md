@@ -1,0 +1,1 @@
+2º.- Para los términos no definidos en le presente decreto se hará uso de las definiciones contenidas en el Convenio Internacional de Telecomunicaciones y el Reglamento de Radiocomunicaciones de la Unión Internacional de Telecomunicaciones, Ginebra 1982.
