@@ -1,0 +1,1 @@
+Desígnase, a contar desde esta fecha, y por un período de dos años, al señor Juan Barattini Carvelli, como representante del Consejo de Rectores de las Universidades Chilenas ante el Consejo de Calificación Cinematográfica.
