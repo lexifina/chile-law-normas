@@ -1,0 +1,2 @@
+Artículo único.- A contar de la fecha que se indica, para prestar servicio público de transporte de pasajeros, será obligatorio portar el Certificado de Inscripción en el Registro Nacional de Servicios de Transportes de Pasajeros, en cada uno de los siguientes tipos de vehículos:
+Buses y taxibuses: 25 Noviembre de 1991 Taxis cualquiera sea la modalidad del servicio que presten: 15 Diciembre de 1991.
