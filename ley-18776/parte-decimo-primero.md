@@ -1,0 +1,1 @@
+Artículo décimo primero.- En los lugares en que no existan juzgados de letras de menores, desempeñará las funciones de tal el respectivo juez de letras y, en los territorios jurisdiccionales en que hubiere más de uno, el del tribunal de más antigua creación.
