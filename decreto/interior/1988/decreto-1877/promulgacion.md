@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Carlos Francisco Cáceres C., Ministro del Interior.- Hernán Büchi Buc, Ministro de Hacienda.- Manuel Concha Martínez, Brigadier General, Ministro de Economía, fomento y Reconstrucción.- Guillermo Arthur Errázuriz, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a usted, para su conocimiento.- Saluda atentamente a Ud.- José María Saavedra Viollier, Subsecretario de Desarrollo Regional y Administrativo Subrogante.
