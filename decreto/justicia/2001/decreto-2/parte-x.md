@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Chilena de Acción Social, Educacional y Cultural Altas Cumbres de La Reina", la que podrá usar también el nombre de "Corporación Altas Cumbres de La Reina", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de agosto de 1999 y 10 de julio de 2000, otorgadas ante el Notario Público de Santiago, don Jaime Morandé Orrego.
