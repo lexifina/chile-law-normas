@@ -1,0 +1,1 @@
+1.- Compleméntase el Decreto N° 388 de 16.09.88 que otorgó el Premio Nacional de Literatura año 1988, al señor Eduardo Anguita Cuéllar, en el sentido que el nombre completo del beneficiario es Pablo Eduardo Anguita Cuéllar.
