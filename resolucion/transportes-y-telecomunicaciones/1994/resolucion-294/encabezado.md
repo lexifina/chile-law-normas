@@ -1,0 +1,1 @@
+DISPONE INSTALACION DE LETRERO QUE INDICA EN VEHICULOS DE LOCOMOCION COLECTIVA QUE SEÑALA Núm. 294.- Santiago, 28 Octubre 1994.- Visto: El D.L. N° 557 de 1974, las leyes N°s 18.059, 18.290 artículos 56°, 88° y 89° y 18.696 artículo 3°, Resuelvo:
