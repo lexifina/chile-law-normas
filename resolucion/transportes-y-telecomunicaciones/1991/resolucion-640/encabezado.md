@@ -1,0 +1,3 @@
+AUTORIZA EMISION EXTRAORDINARIA CONFECCION Y PUESTA EN CIRCULACION DE SELLOS POSTALES Y CONFECCION DE ESPECIES FILATELICAS QUE INDICA
+Núm. 640 exenta.- Santiago, junio 17 de 1991.- Vistos y Considerando: El DFL. N° 10, de 1981, de Telecomunicaciones; el decreto de Interior N° 1.082, de 1971; la resolución exenta N° 586, de 1990, de esta Entidad, el Acuerdo de Directorio N° 115/90, adoptado en Sesión N° 15 del 7 de Noviembre de 1990, que aprobó la emisión postal "200 años Fundación de Los Andes", la resolución N° 1.050, de 1980, de la Contraloría General de la República; y en uso de las atribuciones que me confiere la resolución N° 453, de 1985, de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
