@@ -1,0 +1,1 @@
+Artículo único: Declárase que las sustancias denominadas Sen o Alejandría, Frangula, Valeriana, Passiflora, Tamarindo y Yohimbina constituyen sustancias de aplicación terapéutica de aquellas a que se refiere el artículo 219 del decreto supremo N° 60 de 1982, del Ministerio de Salud y, por consiguiente, se encuentran afectas a prohibición de ser adicionadas a los alimentos.
