@@ -1,0 +1,1 @@
+Habilítase como Recinto Ferial para el funcionamiento de la Exposición Industrial del Norte, EXPOIN '88, el recinto de propiedad de Manufacturas del Cobre MADECO S.A., ubicada en Avenida Pedro Aguirre Cerda Nº 6420 del Barrio Industrial de la ciudad de Antofagasta.
