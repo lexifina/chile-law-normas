@@ -1,0 +1,2 @@
+1.- Apruébase la disolución de la Cooperativa de Servicios de Transportes Araucanía Limitada, de Temuco, a contar de la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Todas las autoridades de la cooperativa cesarán en sus funciones, a contar de la fecha señalada en el número 1 y deberán entregar, mediante la subscripción de un acta ante Ministro de Fe, toda la documentación y demás bienes que se encuentren bajo su responsabilidad a la comisión liquidadora designada en la junta general de socios en que se acordó la disolución de la entidad.
