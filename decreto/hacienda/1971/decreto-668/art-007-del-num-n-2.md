@@ -1,0 +1,1 @@
+Artículo 7º.- La mora en el pago de cualesquiera de las cuotas a que se refiere el artículo 1º, hará incurrir al contribuyente en los intereses penales del 3%, por cada mes o fracción de mes, más el 20% de recargo que se establece en las leyes Nºs. 8.737 y 17.277.

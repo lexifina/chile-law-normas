@@ -1,0 +1,1 @@
+Artículo 8º.- El contribuyente que estando obligado a presentar declaración, no efectúe simultáneamente algún pago, deberá presentarla solamente en la Inspección de Impuestos Internos correspondiente a su domicilio.
