@@ -1,0 +1,6 @@
+FIJA CONDICIONES DE OTORGAMIENTO Y CARACTERISTICAS DE CERTIFICADOS DE HOMOLOGACION INDIVIDUAL Y MODIFICA LOS DECRETOS NUMEROS 156, DE 1990, Y 141, DE 1997
+Núm. 160.- Santiago, 25 de agosto de 1997.- Vistos: la ley 18.059; el artículo 94 de la Ley Nº 18.290 sustituido por la Ley Nº 19.495; las leyes números 18.483 y 18.696; los decretos supremos números 211, de 1991, y 54, de 1997, en adelante "el decreto supremo Nº 54-97", los decretos números 156/90 y 141/97, todos del Ministerio de Transportes y Telecomunicaciones y el número 72 del artículo 1º del decreto supremo Nº 654, de 1994, del Ministerio del Interior, y
+Considerando:
+Que el nuevo artículo 94 de la ley 18.290 considera como alternativa de la revisión técnica de los vehículos para efectos de la obtención de permiso de circulación, la homologación que se haya practicado del modelo al que pertenece el vehículo, según determinación del Ministerio de Transportes y Telecomunicaciones, en adelante "el Ministerio", y que la implementación de este sistema alternativo debe ser gradual a través del país y según tipos de vehículos, de acuerdo a las posibilidades de equipamiento, y
+Que los decretos 156/90 y 141/97 antes señalados, deben adaptarse a las disposiciones de la presente normativa.
+D e c r e t o:
