@@ -1,0 +1,1 @@
+Desígnase, por el plazo de tres años, miembro de la Comisión Permanente de Conciliación argentino-chilena prevista en el artículo 1° del Anexo 1 del Tratado de Paz y Amistad entre Chile y Argentina, suscrito en la Ciudad del Vaticano el 29 de noviembre de 1984 al Embajador señor Santiago Benadava Cattan.
