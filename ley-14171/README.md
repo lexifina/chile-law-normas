@@ -1,6 +1,6 @@
 # Ley 14.171: CAMBIA NOMBRE AL MINISTERIO DE ECONOMIA, MODIFICA LA LEYES QUE INDICA, ESTABLECE Y AUMENTA LOS IMPUESTOS QUE SEÑALA, CONCEDE AL PRESIDENTE DE LA REPUBLICA LAS FACULTADES QUE MENCIONA Y DISPONE COORDINAR LA INVERSION DE LOS RECURSOS FISCALES COMO TAMBIEN LOS RECURSOS DE LAS INSTITUCIONES SEMIFISCALES DE ADMINISTRACION AUTONOMA Y EMPRESAS DEL ESTADO ORIENTANDOLOS HACIA LOS FINES DE RECONSTRUCCION Y FOMENTO DE LA PRODUCCION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27714&idVersion=1960-10-26>
-- Date: 1960-10-26 (LeyChile (BCN), versión «Texto Original» vigente desde el 26 de octubre de 1960 (1960-10-26); publicada en el Diario Oficial el 26 de octubre de 1960, promulgada el 24 de octubre de 1960)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27714&idVersion=1996-11-22>
+- Date: 1996-11-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de noviembre de 1996 (1996-11-22))
 - Text layer: html
 - Units: 184
