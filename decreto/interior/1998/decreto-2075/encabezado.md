@@ -1,0 +1,5 @@
+CONCEDE PENSION, POR GRACIA, A PERSONAS QUE INDICA
+Santiago, 13 de octubre de 1998.- Hoy se decretó lo que sigue:
+Núm. 2.075.- Visto: Lo dispuesto en el Art. 32 Nº13, de la Constitución Política de la República de Chile, en la ley Nº 18.056, el informe favorable emitido en reunión de fecha 27 de agosto de 1998, de la Comisión Especial, creada por decreto supremo Nº 1.928, de 1981, de Interior, y Considerando: Que las siguientes personas: María Haydee Basualto Guzmán, Félix Huentelaf Alañanco, Heriberto Arnoldo Montes León, Mario Hugo Rolando Morales Lobos, José Rubén Parra Ferrada, Briza Irene Quezada Alarcón, Raquel Santos Carvajal, Raúl Humberto Sánchez, Elba Rosa Silva Velásquez, Romeo Onofre Valdés Guerra, se encuentran en la situación prevista en el Art. 2º, letra c), de la ley Nº 18.056.
+Que las siguientes personas: Makarena Andrea Flores Muñoz, Marco Gonzalo Flores Muñoz, Luis Jesús González Sánchez, Próspero Urrutia Torres, se encuentran en la situación prevista por el Art. 6º, de la ley Nº 18.056, la que sido debidamente calificada y en uso de la facultad privativa que la disposición citada me confiere,
+D e c r e t o:
