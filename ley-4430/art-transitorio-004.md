@@ -1,1 +1,0 @@
-Art. 4.o Autorízase al Presidente de la República para refundir en un solo texto las disposiciones del decreto-ley número 718, de 13 de Noviembre de 1925 y sus agregados, supresiones y modificaciones determinadas por leyes posteriores, incluso las relativas a la presente ley.
