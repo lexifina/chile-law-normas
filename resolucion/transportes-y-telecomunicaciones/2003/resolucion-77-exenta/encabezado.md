@@ -1,0 +1,4 @@
+CREA Y REGLAMENTA EL SERVICIO DE MENSAJERIA DE LA EMPRESA DE CORREOS DE CHILE
+Núm. 77 exenta.- Santiago, 3 de octubre de 2003.
+Vistos y considerando: El artículo 2º del decreto con fuerza de ley Nº 10, de 1981 y el artículo 5º del decreto Nº 615, de 2001, ambos del Ministerio de Transportes y Telecomunicaciones; los artículos 32º, 73º, 74º y 77º del decreto Nº 5.037, de 1960 y el decreto Nº 748, de 1962, ambos del Ministerio del Interior; el acuerdo de Directorio Nº 127/2003, adoptado en la Sesión Duodécima Ordinaria, de 11 de septiembre de 2003; la resolución Nº 520, de 1996, de la Contraloría General de la República y en uso de las facultades que me confieren la resolución exenta Nº 20, de 6 de marzo de 2001 y la resolución Nº 1, de 25 de marzo de 2002, dicto la siguiente:
+R e s o l u c i ó n:
