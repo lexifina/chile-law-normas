@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.513, de 1 de julio de 2003, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 201111464 presentada por GONZALO ALEJANDRO CAMACHO SANTIBAÑEZ, para un centro de cultivo ubicado en Estero Bután, Isla Veneria, costa este, XI Región.
