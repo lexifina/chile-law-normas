@@ -1,1 +1,0 @@
-Artículo 31°.- Las diferencias que se produzcan entre las ayudas a que se refiere el artículo precedente y el valor total de cargo del afiliado de las atenciones médico-asistenciales, podrán ser solventadas mediante el préstamo médico a que se refiere el artículo 36° N° 1).

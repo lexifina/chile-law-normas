@@ -1,1 +1,0 @@
-Artículo 2°.- La afiliación al Bienestar es voluntario y podrán solicitarla por escrito todos los funcionarios en servicio activo y los ex-funcionarios jubilados, cuyo último empleador hubiere sido la Empresa de los Ferrocarriles del Estado.
