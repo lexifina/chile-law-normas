@@ -1,0 +1,1 @@
+Asígnase, a contar desde el 12 de Enero de 1987, las funciones de Director Regional de la III Dirección Regional Copiapó, al Directivo grado 5° señor Alejandro Osvaldo Barría Naumann, Rut No. 4.693.053-3.
