@@ -1,0 +1,2 @@
+Artículo octavo.- No se proyecta afectar obras ni instalaciones existentes en el ejercicio de esta concesión.
+En los casos en que las tuberías deban cruzar caminos, vías férreas, líneas de alta tensión u otro tipo de línea, utilización de puentes, cruce de canales, etc., las obras se ejecutarán cumpliendo estrictamente todas y cada una de las normas e instructivos establecidos por cada servicio, repartición pública o privada de que se trate.

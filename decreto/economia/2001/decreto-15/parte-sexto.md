@@ -1,0 +1,1 @@
+Artículo sexto.- La inversión estimada por Energas S.A. para desarrollar el proyecto completo de Distribución de Gas Natural en los sectores de Placilla y Curauma, que se materializará en el período 2001 - 2025, será de US$ 9.200.000.-
