@@ -1,0 +1,1 @@
+Segundo.- Los propietarios de los terrenos individualizados en este decreto, sus administradores, arrendatarios, concesionarios o quienes los exploten a cualquier título, en su totalidad o parte, solamente podrán explotar sus árboles en la forma y condiciones que señale este Ministerio de Agricultura, a través del Servicio Agrícola y Ganadero.
