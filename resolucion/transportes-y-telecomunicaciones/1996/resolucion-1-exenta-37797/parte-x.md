@@ -1,0 +1,1 @@
+Fíjase el 1 de Febrero de 1996, como fecha a contar de la cual entrarán en vigencia en la Región de Tarapacá, las normas establecidas en el D.S. N° 211/95 del Ministerio de Transportes y Telecomunicaciones, que reglamenta los servicios de transporte público remunerado de pasajeros desde y hacia Aeródromos y Aeropuertos.
