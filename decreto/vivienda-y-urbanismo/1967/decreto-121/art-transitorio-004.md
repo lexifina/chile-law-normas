@@ -1,0 +1,2 @@
+Artículo 4° Si el contrato se hubiere perfeccionado mediante el instrumento correspondiente, se liquidará la deuda o crédito a la fecha de vigencia de la ley 16.392 y el saldo que resultare adeudándose a esa fecha, reajustado en conformidad al régimen que le hubiere correspondido, se seguirá sirviendo sin reajustabilidad.
+Para los efectos de este artículo, se deberán extender las respectivas escrituras de declaración, sin perjuicio de aplicarse de inmediato estas disposiciones.
