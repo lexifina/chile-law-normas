@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Red Universitaria Nacional", que podrá usar también la sigla "REUNA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 6 de diciembre de 1993 y 30 de mayo de 1994, otorgadas ante los Notarios Públicos de Santiago, doña Mercedes Moreno Guemes, suplente de don Camilo Valenzuela Riveros y ante este último, respectivamente.
