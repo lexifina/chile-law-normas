@@ -1,0 +1,2 @@
+Artículo quinto transitorio.- El aumento de dotación de personal de la Superintendencia de Valores y Seguros, por la modificación introducida por el artículo 13 de esta ley, se hará a contar del mes de enero del año 2000, incrementándose este aumento por el equivalente a 22 cargos, por el lapso de 2 años seguidos y según el cronograma fijado en dicha disposición.
+La primera provisión de los nuevos cargos, en los grados señalados, de las plantas Profesional y Técnica y de Fiscalizadores, se realizará mediante concurso público.
