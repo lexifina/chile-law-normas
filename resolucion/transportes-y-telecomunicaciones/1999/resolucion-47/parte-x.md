@@ -1,0 +1,2 @@
+Modifícase la resolución Nº19, de 1999, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, en orden a agregar después del punto final (.) que pasa a ser punto seguido (.) lo siguiente:
+''Se exceptúan de esta norma los buses que posean características de Pullman, los que para prestar los señalados servicios en la provincia y comunas mencionadas no podrán tener una antigüedad superior a 18 años''.
