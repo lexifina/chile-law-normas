@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Martín Manterola Urzúa, Ministro del Trabajo y Previsión Social Subrogante.- Ricardo Lagos Escobar, Ministro de Educación.
+Lo que transcribo a U., para su conocimiento.- Saluda a U.- Ramiro de Stefani Torres, Subsecretario de Previsión Social Subrogante.
