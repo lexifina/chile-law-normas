@@ -1,1 +1,0 @@
-Artículo 8°.- En cada sorteo actuará como Ministro de Fe un Notario Público, el que deberá intervenir, además, en las labores de supervisión previa a la realización del sorteo, tales como la revisión de las bolillas numeradas que correspondan y la colocación de ellas en la tómbola.
