@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Región del Bío-Bío, publíquese en el Diario Oficial, transcríbase y archívese.- Oscar San Martín Alvarez, Alcalde (S).- Iván Bizama Alarcón, Secretario Municipal (S).
