@@ -1,0 +1,1 @@
+Deróguese el decreto alcaldicio Nº 316/M de fecha 07/04/99 que dicta ordenanza que fija el horario de funcionamiento de los expendios de bebidas alcohólicas, rige a contar de su publicación en el Diario Oficial.
