@@ -1,0 +1,1 @@
+Artículo 2º.- Las disposiciones de la presente ley no afectarán las exenciones de impuestos que estuvieren vigentes en virtud de contratos celebrados con el Estado, de decretos supremos o de resoluciones de autoridad competente, las que regirán durante el plazo legal o reglamentario por el cual se hubieren concedido".
