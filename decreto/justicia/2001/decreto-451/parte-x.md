@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Región de la Minería", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de agosto y 29 de diciembre de 2000, y 2 de mayo de 2001, otorgadas en la Notaría Pública de Antofagasta, de don Vicente E. Castillo Fernández.
