@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el decreto supremo exento de Educación No. 54 de 23 de marzo de 1988, en el sentido que el nombre correcto que se otorga a la Biblioteca Pública No. 48 de la Comuna de Puerto Montt, Provincia de Llanquihue, X Región de Los Lagos, es: "SALVADOR ZURITA MELLA".
