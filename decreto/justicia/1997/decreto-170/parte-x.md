@@ -1,0 +1,3 @@
+.- Concédese personalidad jurídica a la entidad denominada "Asociación Nacional de Arbitros, Jueces y Cronometristas de Natación, Saltos Ornamentales, Nado Sincronizado y Polo Acuático de Chile", que podrá usar la sigla "AJUNACH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 16 de noviembre de 1995 y 26 de noviembre de 1996, otorgadas ante los Notarios Públicos de Santiago, don Pedro Sadá Azar y don Arturo Barrios Arriagada, suplente del anterior, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada Asociación.
