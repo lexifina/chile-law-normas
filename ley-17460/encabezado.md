@@ -1,0 +1,2 @@
+DENOMINA "LICEO DE HOMBRES DE RANCAGUA OSCAR CASTRO" AL LICEO QUE INDICA
+Por cuanto el H. Congreso Nacional ha dado su
