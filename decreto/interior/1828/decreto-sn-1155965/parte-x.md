@@ -1,0 +1,1 @@
+La Corte de Apelaciones queda encargada del restablecimiento de la Academia de leyes y práctica forense, proponiendo al Gobierno las reformas que estime convenientes en su nueva planta, y al Ministro del mismo tribunal que deba desempeñar el cargo de director de dicho establecimiento.
