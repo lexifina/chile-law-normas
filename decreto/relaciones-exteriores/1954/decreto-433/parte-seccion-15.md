@@ -1,0 +1,3 @@
+SECCION 15.
+El Gobierno concederá al Director Principal y a los demás funcionarios superiores permanentes de la CEPAL, reconocidos como tales por el Ministerio de Relaciones Exteriores, en la medida que lo permitan sus preceptos constitucionales, las imunidades y prerrogativas diplomáticas señalas en el párrafo 2 del artículo 105 de la Carta de las Naciones Unidas.
+Para este efecto, dichos funcionarios de CEPAL serán asimilados por el Ministerio de Relaciones Exteriores a las distintas categorías diplomáticas y gozarán de las franquicias aduaneras que determina la Partida 1,901 del Arancel Aduanero.
