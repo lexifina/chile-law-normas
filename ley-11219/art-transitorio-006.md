@@ -1,1 +1,1 @@
-Artículo 6.o.- Dentro del plazo de un año, la Caja practicará un balance actuarial, a fin de determinar las partidas fundamentales de las reservas matemáticas por beneficios y organizar técnicamente su contabilidad.
+Artículo 6° Dentro del plazo de un año, la Caja practicará un balance actuarial, a fin de determinar las partidas fundamentales de las reservas matemáticas por beneficios y organizar técnicamente su contabilidad.
