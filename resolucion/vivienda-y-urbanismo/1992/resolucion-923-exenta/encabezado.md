@@ -1,0 +1,3 @@
+LLAMA A INSCRIPCION DE POSTULANTES AL SISTEMA GENERAL UNIFICADO DE SUBSIDIO HABITACIONAL (PRIMER LLAMADO 1992 Y LLAMADO 1-92 A POSTULACION PARA LA ADQUISICION O CONSTRUCCION DE VIVIENDAS EMPLAZADAS EN ZONAS DE RENOVACION URBANA). FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION Y SU FORMA DE DISTRIBUCION Santiago, 31 de Marzo de 1992.- Hoy se resolvió lo que sigue:
+Núm. 923 exenta.- Visto: El D.S. N° 44, (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional, la resolución exenta N° 710, de fecha 9 de marzo de 1992, de los Ministerios de Hacienda y de Vivienda y Urbanismo,
+dicto la siguiente Resolución:
