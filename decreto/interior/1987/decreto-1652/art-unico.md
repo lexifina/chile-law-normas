@@ -1,0 +1,1 @@
+Artículo único.- Apruébanse las modificaciones introducidas en los artículos 1º, 3º, 45º, 46º, y 50º del Estatuto de la Junta de Vecinos "Altovalsol", Unidad Vecinal Nº 9 (ex-8-R), comuna de La Serena, aprobados por Decreto Supremo de Interior Nº 1.435 de 1972, y publicados en el Diario Oficial Nº 28.417 de 1972, expediente 7.879/72, IV Región.
