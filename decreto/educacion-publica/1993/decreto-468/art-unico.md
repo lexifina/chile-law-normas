@@ -1,0 +1,1 @@
+Artículo único: Denomínase "Escuela Azucena Diabuno Vásquez", a la Escuela Básica E N° 200 de Quintero, comuna de Quintero, provincia de Valparaíso, y "Colegio Municipal Irma Sapiain Sapiain", a la Escuela Básica D N° 235 de La Calera, comuna de La Calera, provincia de Quillota, ambas de la V Región de Valparaíso.
