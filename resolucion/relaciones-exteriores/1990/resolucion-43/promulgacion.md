@@ -1,0 +1,1 @@
+Anótese, regístrese, tómese razón y publíquese.- Enrique Silva Cimma, Ministro de Relaciones Exteriores. Lo que transcribo a US. para su conocimiento.- Mario Scheggia Oteíza, Ministro Consejero, Director General Administrativo Subrogante.
