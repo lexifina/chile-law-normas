@@ -1,0 +1,1 @@
+Artículo único: Declárase Santuario de la Naturaleza el predio denominado "Cascada de las Animas", con una superficie de 3.600 hectáreas, ubicado en la comuna de San José de Maipo, provincia Cordillera, Región Metropolitana.
