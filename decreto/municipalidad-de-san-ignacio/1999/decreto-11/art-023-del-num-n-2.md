@@ -1,0 +1,1 @@
+Artículo 23º: Prohíbese el cierre de los jardines, antejardines con alambres de púas, o de otro material que resultare igualmente peligroso dentro del radio urbano de las localidades de San Ignacio, Pueblo Seco, Quiriquina y San Miguel.
