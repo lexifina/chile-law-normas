@@ -1,0 +1,1 @@
+"Artículo único. El gasto que demande el cumplimiento de las leyes 9,200, de 21 de Octubre de 1948, y 11,356, de 23 de Octubre de 1953, que abona y reconoce tiempo servido a don Vasco Valdebenito García, se imputará al ítem respectivo de Pensiones del Presupuesto del Ministerio de Hacienda."
