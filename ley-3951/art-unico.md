@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, y por el plazo de diez años, a doña Victoria, doña Elvira y doña María Mercedes Magallánes Valderrama y doña Mercedes San Roman Magallánes Otero, el goce de una pension mensual de doscientos veinticinco pesos ($ 225), de la que gozarán en conformidad a la lei de montepío militar."
