@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a don Fernando Elizalde derecho de jubilar con arreglo a los años de servicio que tenia al dejar el empleo de teniente del Resguardo de la Aduana de Valparaiso i al sueldo de que entónces disfrutaba.
