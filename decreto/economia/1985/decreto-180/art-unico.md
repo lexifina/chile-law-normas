@@ -1,0 +1,1 @@
+Artículo único.- Modificase el decreto supremo N° 132, de 1979, conjunto de los Ministerios de Minería y de Economía, Fomento y Reconstrucción, modificado por el decreto supremo N° 541, de 1980, del Ministerio de Economía, Fomento y Reconstrucción, reemplazándose en su texto las palabras "Gas de Cañería" por "Gas de Ciudad".
