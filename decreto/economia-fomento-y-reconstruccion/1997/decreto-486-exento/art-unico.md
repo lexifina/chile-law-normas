@@ -1,0 +1,1 @@
+Artículo único.- Déjase sin efecto el Decreto exento Nº 464, de 1997, del Ministerio de Economía, Fomento y Reconstrucción, a partir de la fecha de publicación del presente Decreto en el Diario Oficial, en virtud del Informe Técnico de la Subsecretaría de Pesca y normas legales citadas en Visto.
