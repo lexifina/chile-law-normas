@@ -1,0 +1,1 @@
+1.- Suspéndese transitoriamente, a contar del 1 de enero y hasta el 31 de diciembre de 1993, la inscripción en el Registro Artesanal, categoría buzo mariscador, sección pesquería recurso loco (Concholepas concholepas), por haberse alcanzado el estado de plena explotación en todo el litoral del país.
