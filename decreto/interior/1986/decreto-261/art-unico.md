@@ -1,0 +1,2 @@
+Artículo único.- Apruébanse las modificaciones introducidas en los Artículos 1°, 4o, 45o, 46° y 50° del estatuto del Centro de Madres "Las Luciérnagas" (exIsabel Luarte), Unidad Vecinal No. 21 (ex-12), Comuna de Pudahuel (ex-Las Barrancas), aprobado por Decreto Supremo de Interior No. 689 de 18 de Mayo de 1972, publicado en el Diario Oficial 28.291 de 01 de Julio de 1972. Cambió de nombre por resolución No. 154, de 1974, Diario Oficial No. 28.966, de 01 de Octubre de 1974, expediente 6.907/72, Región Metropolitana.
+Inscríbase en los registros correspondientes.
