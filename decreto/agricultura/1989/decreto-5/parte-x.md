@@ -1,0 +1,2 @@
+1.- El Subsecretario de Agricultura, en caso de ausencia o impedimento transitorio, será subrogado por don Enrique Montero Contardo, Director de la División de Estudios y Presupuesto del Ministerio de Agricultura, grado 2° de la Escala única de remuneraciones (planta adjunta, artículo 31° de la Ley N° 18 755).
+2.- Déjase sin efecto los decretos N° 130, de 1985 y N° 71, de 1987, ambos del Ministerio de Agricultura.
