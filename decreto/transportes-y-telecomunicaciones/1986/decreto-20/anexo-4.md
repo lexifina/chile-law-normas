@@ -96,7 +96,7 @@ Se instalará para indicar a los usuarios la dirección de los destinos relevant
 Serán utilizadas para informar sobre las distancias desde el punto de colocación de la señal a los diferentes destinos. Normalmente, deberán colocarse antes de la intersección de manera de no ocasionar confusión. Color tipo (B)
 2.4.1.6. Uso de pistas y destino
 Se usarán para indicar los destinos que tienen las pistas en la vía. Color tipo (A).
-2.4.2. Señales de Servicio
+2.4.2. Señales de Servicio y de Atractivo Turístico.
 2.4.2.1. Transbordador (1-3)
 Indica la exixtencia de un servicio de transbordadores en la cercanía.
 2.4.2.2. Servicios para el Usuario (1-4 a y b)
@@ -118,6 +118,7 @@ Símbolo: Negro
 Letra y cuadrado interior:
 Blanco
 Su leyenda será "PARADA".
+No obstante, en los casos de implementación de sistemas de paradas diferidas, o cuando sea necesario señalizar diversas alternativas de servicios de tranporte público de pasajeros, podrá utilizarse una señalización especial para dichos efectos, la que deberá ser aprobada, mediante resolución, por el Ministerio de Transportes y Telecomunicaciones.
 2.4.3.3. Preseñalización
 Se usará para indicar la ruta que deben seguir los usuarios de la vía debido a una restricción de viraje en la intersección siguiente.
 Las señales pueden emplearse en todo tipo de vías, cualquiera sea su importancia.
@@ -133,66 +134,61 @@ Esta señal informa de la proximidad de pistas exclusivas para buses.
 Debe ser instalada de manera de indicar con la suficiente anticipación el inicio de tal modalidad.
 Fondo: Azul
 Símbolo: Blanco
-CAPITULO III
-3.- DEMARCACIONES
-3.1. GENERALIDADES
-El presente capítulo desarrolla los aspectos concernientes a demarcación de la vías. Estas son el complemento indispensable de la señal. En muchas ocasiones puede afirmarse que la señalización es la que refuerza la información que recibe el conductor a través de la demarcación, constituyéndose así, esta última, en un medio indispensable de regulación y gestión del tránsito. Sin embargo, para que ellas cumplan el papel que les corresponde, se requiere entre otros aspectos, uniformidad respecto a dimensiones, diseño, símbolos, caracteres, colores, frecuencia de uso, circunstancias en que se emplea, tipo de material de confección.
-Dado que éstas son aplicadas en la superficie de la calzada, se deterioran fácilmente limitando su vida útil, lo que impide una buena lectura o interpretación.
-El presente capítulo recomienda y propone una respuesta a los problemas anteriores.
-3.1.1. Tipos de Demarcaciones
-Las demarcaciones de calzadas en términos conceptuales comprenden cuatro grandes grupos:
-i) Líneas Longitudinales
-ii) Líneas Transversales
-iii) Símbolos y Leyendas
-iv) Otras Demarcaciones
-Las Líneas Longitudinales se emplean para la separación de pistas y de calzadas con dos sentidos, así como también para indicar posibilidades de adelantamiento. Se usan, además, para regular los estacionamientos sobre las vías.
-Las Líneas Transversales, como su nombre lo indica, se emplean normalmente en cruces y sirven para indicar ya sea la prioridad de una vía respecto a la otra o para indicar la prioridad de peatones sobre vehículos motorizados.
-Los Símbolos y Leyendas contienen información que permita a los conductores realizar a tiempo las maniobras necesarias para un desplazamiento más ordenado, económico y seguro. Comprende entre otros símbolos flechas direccionales, triángulos CEDA EL PASO y leyendas tales como PARE, PARADA BUSES, etc.
-En el grupo de Otras Demarcaciones se encuentran las demarcaciones oblicuas que se emplean para delimitar zonas de espera en virajes a la izquierda, de acercamiento a pistas de aceleración y desaceleración. Cuando son utilizadas en dos sentidos oblicuos formando un ángulo en "V" sirven para prohibir las detenciones o advertir el peligro de algún cruce a nivel.
-3.1.2. Clasificación
-Por razones operacionales en el presente Manual las demarcaciones se han clasificado en seis grupos:
-- Demarcaciones en cruces y/o intersecciones
-- Demarcaciones para virajes
-- Demarcaciones en pistas y curvas
-- Demarcaciones para estacionamientos
-- Demarcaciones para cruces peatonales
-- Otras demarcaciones.
-3.1.3. Materiales Empleados
-Los materiales que se utilicen en las demarcaciones serán pintura, material pástico y estoperoles. Los colores a emplearse en este tipo de señales son blanco y amarillo, de acuerdo a los que específicamente se detalle en cada caso, además se ha incluído el color rojo solamente cuando se empleen estoperoles.
-i) Pintura
-Se utilizará en calles de acceso o locales, donde no exista un tránsito muy intenso. Se recomienda también para las líneas de borde en caminos y calles y para las líneas amarillas que restringen la detención o estacionamiento. Asimismo, se puede emplear para delinear los lugares individuales de estacionamientos en las áreas de estacionamiento controlado o permitido.
-Es aconsejable de igual modo para demarcaciones temporales. Se debe tener cuidado de que las líneas no interfieran con la superficie de drenaje del agua.
-ii) Material Plástico
-Este tipo de material se utilizará pegándolo a la superficie de la vía por medio de un adhesivo.
-Las demarcaciones primero deben ser grabadas en el pavimento y posteriormente colocarse el material a fin de asegurar una buena resistencia al desplazamiento.
-Por sus especiales condiciones se recomienda el empleo de este tipo de material para situaciones de tránsito pesado.
-Se debe tener cuidado sobre las condiciones climáticas cuando se coloca este material para asegurar una buena adhesión en la superficie de rodado y a fin de prevenir su deterioro.
-Entre los materiales plásticos más usados, de acuerdo a su aplicación, se recomiendan:
-- Termoplásticos
-Este material se aplica en caliente. Tiene una gran durabilidad y es apropiado para usarlo en las áreas urbanas de tránsito más pesado.
-Se puede emplear sobrepuesto, es decir aplicado sobre la superficie del pavimento, e incrustado.
-- Plástico caliente esparcido (spray)
-Este material se coloca sobre la superficie de rodado a una temperatura alta en forma de pulverizado, su aplicación es muy rápida. Tiene una duración óptima y es apropiado para vías de un intenso volumen vehicular, especialmente cuando se desee realizar demarcaciones con un mínimo de interrupción del tránsito.
-iii) Estoperoles
-En cuanto a la demarcación de estoperoles, se
-tendrán tres colores:
-- Blanco
-- Rojo
-- Amarillo
-El significado de estos tres colores, se detalla a continuación:
-El blanco se emplea para indicar separaciones de pistas en una calzada así como las líneas centrales que pueden ser sobrepasadas.
-El rojo se emplea para indicar líneas continuas que no pueden ser sobrepasadas.
-El amarillo se emplea para prevenir la existencia de islas o reservas centrales.
-- Estoperoles no reflectantes
-Se usan preferentemente para delimitar cruces peatonales. Pueden ser de material plástico o de acero inoxidable.
-- Estoperoles reflectantes
-Se usan de preferencia en condiciones de escasa visibilidad, tales como túneles, zona de niebla, etc.
-3.1.4. Conceptos de aplicación de materiales
-Las demarcaciones pueden realizarse manualmente o a máquina. La elección depende de factores tales como el tipo de material a emplear, el diseño de la demarcación, la uniformidad de su repetición y la cantidad de demarcaciones a realizar.
-En general las marcas longitudinales como transversales se deben aplicar con máquina, los símbolos y leyendas manualmente.
-En ciudades importantes, y en áreas o vías congestionadas y/o de mucho flujo vehicular es recomendable operar de noche o en los fines de semana. En calles de acceso y en ciudades pequeñas, siempre que no se perturbe el tránsito, podrán efectuarse demarcaciones en horario diurno y en días hábiles.
-3.1.5. Calidad y Tolerancia
-3.1.5.1. Calidad de los materiales
-Es esencial que las demarcaciones de cualquier tipo sean resistentes al deslizamiento de los vehículos en condiciones de lluvia o de la superficie de rodado mojada (neblina, camanchaca, etc.). Especialmente importante es lo anterior en las curvas con peralte y en las intersecciones en que el tránsito que vira incluye un porcentaje significativo de vehículos de dos ruedas. Se recomienda que las especificaciones técnicas que se determinen para los materiales a utilizarse sean aquellas aprobadas por el Instituto Nacional de Normalización.
-3.1.5.2. Tolerancia en las dimensiones
-Como no es posible conseguir dimensiones precisas en la colocación de demarcaciones, se permitirán las siguientes tolerancias:
+2.4.3.6. Vía Perpendicular con Pista Sólo Bus
+Esta señal informa que en la vía perpendicular que se enfrenta existe pista sólo bus; su uso se justificará en aquellas calles que concurran a una vía con pista sólo bus y que presenten flujos vehiculares que se incorporan a ésta.
+2.4.4. Señales informativas para autopistas Estas señales están destinadas a informar a los usuarios de las autopistas. Para efectos de este punto, es necesario distinguir entre autopistas cuya velocidad de operación es inferior a 100 km/hr, y las que tienen velocidades de operación igual o superior a 100 km/hr, fijadas de acuerdo al artículo 151 de la ley 18.290.
+Las señales informativas para autopistas pueden clasificarse en dos categorías: de destino y de operación.
+2.4.4.1 Señales de destino
+Estas señales entregan información respecto a los diferentes destinos a los que puede optar el conductor que viaja por una autopista. Tal información dice relación con los lugares de destino, las rutas por las cuales alcanzarlos (código y tipo) y su distancia. El lenguaje utilizado para entregar tal información es una combinación de textos, códigos y colores. Sin perjuicio de las disposiciones presentes, el código o rol de la ruta es definido por el Ministerio de Obras de Públicas; para los ejemplos de señales en que se presenta el código o rol, se ha usado una combinación arbitraria de letras y números, las que no necesariamente coinciden con los códigos o roles correspondientes.
+El color de fondo de las señales, se asocia al tipo de vía por el cual se transita o se podría transitar para alcanzar un cierto destino. El azul se vincula a las autopistas cuya velocidad de operación es igual o superior a 100 km/hr; el verde para las autopistas cuya velocidad de operación es inferior a 100 km/hr; y el blanco para los caminos convencionales. Para estos efectos, se entiende por camino convencional a una vía de capacidad media o baja, pavimentada o no que permite una velocidad de operación de entre 50 km/hr y 70 km/hr, y que posee calzada única, sin segregación física y sin accesos controlados.
+Entre las señales de destino se distinguen las de anticipo, de refuerzo y de confirmación. A continuación se detalla la función, contenido y color de cada una de ellas, además de ejemplos gráficos.
+- Señales de anticipo
+Su función es proveer información al conductor sobre el uso de pistas asociadas a los destinos del enlace o cruce más cercano. Esta información anticipada permite realizar los movimientos de salida en forma segura y oportuna. Enlace es la intersección a desnivel de dos vías independientes que posee entradas controladas y segregación física.
+El contenido de estas señales comprende el nombre de destino para el movimiento principal y de salida y el código o rol de ruta.
+En materia de color se aplica el estándar de código de color correspondiente a la vía en que está ubicada la señal. Las excepciones y casos especiales se presentan a continuación, para cada tipo de señal.
+Arco de anticipo de salida
+Se instalan en secuencia de 2 Km. y 500 m para enlaces a desnivel, respectivamente. Su objetivo es informar anticipadamente respecto a la distancia del enlace de interés, y de los destinos a los cuales se puede acceder a través de él. El color de esta señal siempre deberá ser el correspondiente a la vía en la cual está situada.
+Arco para pista exclusiva
+Su instalación se ubica sobre el inicio de la primera pista de desaceleración del enlace a desnivel. En el caso del ejemplo, el panel de la pista de desaceleración adquiere el color de fondo correspondiente a la vía a la cual se accederá a través de dicha salida; en este caso corresponde a una autopista con velocidad de operación inferior a 100 km/hr.
+Bandera para pista exclusiva
+Su instalación se ubica sobre el inicio de la segunda pista de desaceleración del enlace a desnivel. En este caso el panel adquiere el color de fondo correspondiente a la vía a la cual se accederá a través de dicha salida; en este ejemplo corresponde a una autopista con velocidad de operación inferior a 100 km/hr.
+Señal tipo mapa para empalmes
+En el caso de empalmes simples a nivel, las señales de anticipación se sustituyen por una única señal tipo mapa ubicada a 500 m del cruce. El color de fondo corresponde a la vía principal. Sólo se admite recuadros de color distintos al fondo en el caso de vías distintas a la autopista con velocidad de operación igual o superior a 100 km/hr.
+Señal tipo mapa para rotondas
+Este ejemplo de señal tipo mapa se incluye para mostrar la solución en el caso de cruces del tipo rotonda. Su ubicación debe cumplir con anticipar la información, localizándose sobre la pista de desaceleración, entre los 50 m y 200 m. del ingreso de la rotonda.
+Señal tipo compuesta
+Esta señal de anticipo puede utilizarse en enlaces a nivel, en los que por geometría y cantidad de información sea preferible a la señal tipo mapa. Su uso está descartado en autopistas cuya velocidad de operación sea igual o superior a 100 km/hr.
+- Señales de refuerzo
+Su función es validar la elección de pista -y por ende la elección de destino y ruta- realizada por el conductor. Su instalación debe realizarse, idealmente, sobre el vértice de la segregación física de las pistas, de modo que una vez sobrepasada la línea de proyección en el lugar de su instalación no es posible regresar a la vía principal.
+La señal deberá incluir al menos la información contenida en la señal de anticipo, con el propósito de facilitar la lectura y comprensión de la información.
+En materia de color se aplica el correspondiente a la vía que indica la dirección. Posibles excepciones se presentan con la descripción de cada tipo de señal. No se admiten leyendas con recuadros de distinto color en el caso de autopista con velocidades de operación iguales o superiores a 100 km/hr, en las que impera el criterio general de señales con color de fondo completamente azul.
+Refuerzo tipo flecha
+Su instalación se realiza en el vértice de la separación entre la dirección principal y el destino que indica la flecha, quedando a la izquierda del conductor. En el caso de que alguno de los destinos reforzados sea reconocidamente turístico, se podrá utilizar el color café como fondo para dicho destino en particular.
+Refuerzo tipo flecha con indicación de distancia
+Su instalación se realiza en el vértice de la separación entre la dirección principal y el destino que indica la flecha, quedando a la izquierda del conductor. Además de contener la información de refuerzo para los destinos indicados en la señal de anticipación, es posible mostrar la distancia a la que se encuentran los destinos señalados. Esta señal puede ser empleada cuando la cantidad de información, el espacio disponible para la ubicación de la señal y las condiciones de operación de las vías así lo permitan.
+Refuerzo tipo compuesto
+Estas señales se emplean cuando la relación entre disponibilidad de espacio para su instalación y la cantidad de información de la señal tipo flecha, impide su ubicación en el vértice de segregación de las vías. Por esta razón, esta señal admite su instalación al costado derecho de la pista de desaceleración. A diferencia de la señal de anticipo compuesta esta señal no requiere indicar necesariamente el destino de la vía principal.
+Refuerzo tipo compuesto con indicación de distancia
+Esta señal se utiliza cuando el espacio físico para su instalación es reducido. Incorpora la indicación de distancia, por lo que hay que tener presente las mismas consideraciones hechas para el caso de la señal de refuerzo tipo flecha con indicación de distancia.
+- Señales de confirmación
+Su función es corroborar la elección de ruta después de la salida, del enlace e informar acerca de las distancias de los destinos de interés. Esta señal marca el término de la secuencia de señales asociadas al movimiento conducente a esos destinos en un enlace.
+La señal deberá contener al menos los destinos presentados en las señales de anticipación y refuerzo.
+Además se deben agregar las distancias a dichos destinos. Puede incorporarse el uso de otras señales para el apoyo de la información. Si la vía posee código o rol de ruta que la identifique, éste deberá encabezar la presentación de la señal.
+En materia de color se aplica el correspondiente a la vía en que se ubica la señal.
+Confirmación
+Su instalación se realiza en el costado derecho de la vía, una vez finalizada la pista de incorporación o aceleración del movimiento entrante. Esto último permite que la información presentada sea de utilidad tanto para los vehículos que se incorporan, como para los que ya circulaban por la vía.
+En el caso de que la vía a confirmar corresponda a una autopista cuya velocidad de operación sea inferior a 100 km/hr, o bien a un camino convencional, podrá emplearse el color café como fondo de la señal de confirmación, siempre y cuando los destinos asociados sean reconocidamente turísticos. En este caso se deberá mantener el color de la categoría en el recuadro del código de ruta.
+2.4.4.2 Señales de operación
+Este conjunto de señales abarca indicaciones de proximidad, inicio y fin de una vía de determinadas características; proximidad de salida y retorno; y distancia a enlaces. El color de fondo depende del tipo de autopista: azul para aquellas cuya velocidad de operación es igual o superior a 100 km/hr, y verde para las de menor velocidad de operación.
+Inicio autopista
+A partir de su indicación deben ser respetadas las reglas de este tipo de vías.
+Fin autopista
+A partir de su indicación dejan de ser aplicables las condiciones de servicio de este tipo de vías.
+Salida lateral derecha
+Señala la proximidad de una salida lateral derecha.
+Salida antes de ingresar a autopista
+Indica la presencia de la última salida, antes de ingresar a una autopista.
+Retorno en autopista
+Señala la posibilidad de realizar el movimiento de retorno a desnivel en la siguiente salida lateral.
+Balizas de acercamiento
+Permite indicar a los conductores la distancia al siguiente enlace.
