@@ -1,0 +1,1 @@
+Por resolución exenta No. 25 de fecha 11 de Enero de 1985, de la secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, se autoriza a don Luis Meneses Quiroz para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
