@@ -1,0 +1,6 @@
+Artículo segundo: Serán obligatorios para el concesionario la realización de los siguientes trabajos exploratorios e inversiones proyectadas, las que al tenor de la respectiva solicitud de concesión y según lo informado por la Comisión Nacional de Energía, son las siguientes:
+Antecedentes Técnicos: Estudios geológicos estructurales, volcanológicos, geoquímicos u otros para determinar la existencia de un reservorio, sus características y capacidades geotermales. Trabajos exploratorios para definir las características y extensión del sistema geotermal: Hidrogeología y estudio de Isótopos en aguas superficiales del área; Geología regional: Definición de unidades volcánicas; Fotointerpretación, geología estructural; Búsqueda y muestreo de manifestaciones termales en el área. Estudios ambientales preliminares.
+Inversiones proyectadas para el prospecto "Volcán San José" para el período de trabajos iniciales de exploración son los siguientes: Geología, trabajo de campo e interpretación: US$40.000.- Laboratorio:
+US$10.000.- Estudios ambientales preliminares:
+US$15.000.- Gastos directos de administración:
+US$8.000.-; Total de inversión proyectada para prospecto "Volcán San José": US$73.000.- (Setenta y tres mil dólares).
