@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Autorízase a la Municipalidad de Santiago para prorrogar, por un año, la cuenta corriente por un millon de pesos ($ 1.000,000) que contrató con el Banco de Chile en virtud de la lei número 2,817.
