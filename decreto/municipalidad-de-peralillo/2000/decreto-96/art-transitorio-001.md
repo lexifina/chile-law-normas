@@ -1,0 +1,1 @@
+Artículo 1º: Durante el primer semestre de 2000 y primero de funcionamiento de la Feria con patente municipal, se evaluará en una marcha blanca la efectividad de esta Ordenanza en cuanto a su repercusión en el funcionamiento del recinto, de manera de perfeccionarla en el segundo período.
