@@ -1,0 +1,1 @@
+1° Otórgase una concesión de Radiodifusión Sonora en Frecuencia Modulada a don Mario Alejandro Fernández Sánchez, chileno, soltero, técnico electrónico, cédula nacional de identidad y R.U.T. N° 7.047.868-4 con domicilio en la calle Balmaceda N° 836, comuna de la Serena, Provincia de Elqui, IV Región de Coquimbo, en adelante el concesionario, para la ciudad de La Serena.
