@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese por una vez, en el Diario Oficial, a costa del interesado.- Por orden del Presidente de la República, Jaime Lavín Fariña, General de Brigada Aérea, Intendente X Región.- Ricardo Fontecilla Gallardo, Secretario Abogado (S), Intendente Regional.
