@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador al experto en conservación y restauración de monumentos don Roberto Montandón Paillard, por su significativo y trascendente aporte a la preservación, conservación y restauración del patrimonio natural, arqueológico y arquitectónico de nuestro país.
