@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a la empresa Metrogas S.A., RUT: 96.722.460-K, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas natural de red, en las comunas de Quilicura, Cerro Navia y Pudahuel y extensión a las comunas de Renca y Quinta Normal, en la Región Metropolitana.
