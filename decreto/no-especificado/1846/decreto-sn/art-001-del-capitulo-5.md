@@ -1,0 +1,3 @@
+Art. 1.° El administrador no podrá imponer a los detenidos otras penas que prision solitaria, zepo o diminucion de alimento, siendo de su deber dar parte de ellas al superintendente ántes de veinticuatro horas, bajo la mas estricta responsabilidad.
+2.° Le será expresamente prohibido dar golpes de mano, ni usar de palo u otra arma para correjir a los presos, i solo le será lícito aplicar las penas referidas en el artículo anterior.
+3.° El superintendente podrá ordenar en casos de gravedad i que a su juicio requieran una severa reprension, se aplique a los reos desde uno hasta doce azotes, despues de averiguar escrupulosamente el delito que merezca tal castigo i convencerse de la criminalidad del culpable.
