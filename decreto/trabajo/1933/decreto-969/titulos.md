@@ -8,5 +8,5 @@ V.- Derechos especiales conferidos a los empleados
 3.o Del feriado:
 4.o De la licencia por enfermedad:
 5.o De la licencia por embarazo:
-6.o Del salario mínimo:
+6.o De las gratificaciones
 7.o Disposiciones generales:
