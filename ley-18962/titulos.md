@@ -1,6 +1,6 @@
 TITULO PRELIMINAR Normas Generales y Conceptos
 TITULO I Requisitos Mínimos de la Enseñanza Básica y Media y Normas Objetivas para velar por su cumplimiento
-TITULO II Reconocimiento Oficial del Estado a Establecimientos que impartan Enseñanza de los Niveles Básico y Medio
+TITULO II RECONOCIMIENTO OFICIAL DEL ESTADO A ESTABLECIMIENTOS QUE IMPARTAN ENSEÑANZA EN LOS NIVELES PARVULARIO, BASICO Y MEDIO
 TITULO III Reconocimiento Oficial del Estado a las Instituciones de Educación Superior.
 Párrafo 1° Normas Generales
 Párrafo 2° Del Consejo Superior de Educación y del Sistema de Acreditación
