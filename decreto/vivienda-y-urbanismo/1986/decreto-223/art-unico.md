@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 30 de Junio de 1987, inclusive, la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, en el área definida en el Decreto Alcaldicio No. 1191/86, de 22 de Septiembre de 1986, de la I. Municipalidad de Ronca.
