@@ -1,0 +1,1 @@
+Artículo transitorio: Los sostenedores deberán presentar los antecedentes requeridos en un plazo máximo de 45 días luego de la total tramitación del presente reglamento; y los Secretarios Regionales Ministeriales de Educación deberán dictar la resolución correspondiente en un plazo máximo de 45 días luego de transcurrido el plazo anterior.
