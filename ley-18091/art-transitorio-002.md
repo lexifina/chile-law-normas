@@ -1,18 +1,13 @@
 Artículo 2° transitorio.- Introdúcense las siguientes modificaciones al Presupuesto del Sector Público vigente:
-PART. CAP. PROG. SUBT. ITEM En miles de $
---------------------------- -------------
+PART. CAP. PROG. SUBT. ITEM. En Miles de $
 En la Partida 50 - 70
-TESORO PUBLICO :
+TESORO PUBLICO:
 SUPLEMENTASE:
 Ingresos Generales de
----------------------
 la Nación
-----------
 50 01 00 03 21.002 589.010
 Gastos - Aporte Fiscal
-----------------------
 Libre
------
 52 01 00 80 12.000
 55 22 00 80 47.000
 57 01 00 80 39.000
