@@ -1,0 +1,1 @@
+Artículo 1.° transitorio. Declárase que el personal de empleados y obreros de la Fábrica de Material de Guerra del Ejército tiene derecho a percibir los beneficios de quinquenios y reconocimiento de años de servicios que establece la ley N.° 7,167, de 2 de febrero de 1942.
