@@ -1,0 +1,1 @@
+Artículo único.- Créase en la Planta del Primer Juzgado de Letras de Menores del Departamento Presidente Aguirre Cerda, una tercera plaza de Asistente Social Judicial 6ª categoría, grado 12 de la Escala Unica de Sueldos.
