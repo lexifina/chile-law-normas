@@ -1,0 +1,1 @@
+Artículo transitorio.- No obstante lo dispuesto en el artículo 8.o, para el encasillamiento que se efectúe en virtud de lo establecido en el artículo 3.o, no regirán los requisitos de estudios referidos respecto de las personas que se encontraban en servicio al 31 de Diciembre de 1969 y que tenían más de seis meses de antigüedad.
