@@ -1,0 +1,1 @@
+Nómbrase, desde esta fecha y por un período de dos años al Ministro de la Excelentísima Corte Suprema Sr. Luis Correa Bulo en reemplazo del Ministro Sr. Leonel Beraud Poblete, quien cesa desde igual fecha en su designación.
