@@ -1,181 +1,54 @@
-1º Apruébase la modificación del Plan Regulador Metropolitano de Santiago, promulgado por la Resolución Nº 20, del 06.10.94, publicado en el D.O. del 04.11.1994, en el sentido de incorporar al territorio de dicho Plan las comunas de Colina, Lampa y Til-Til, según lo graficado en los Planos RM-PRM-95-CH.1A., RM-PRM-CH-1.B y RM-PRM-95-CH.1.C., como asimismo la Memoria y demás antecedentes técnicos que complementan la modificación elaborada por la Secretaría Ministerial de Vivienda y Urbanismo.
+1º Apruébase la modificación del Plan Regulador Metropolitano de Santiago, promulgado por la Resolución Nº 20, del 06.10.94, publicado en el D.O. del 04.11.1994, en el sentido de incorporar al territorio de dicho Plan las comunas de Colina, Lampa y Til-Til, según lo graficado en los Planos RM-PRM-95-CH.1A.,
+RM-PRM-CH-1.B y RM-PRM-95-CH.1.C., como asimismo la Memoria y demás antecedentes técnicos que complementan la modificación elaborada por la Secretaría Ministerial de Vivienda y Urbanismo.
 2º Apruébanse las modificaciones introducidas a la Ordenanza, Memoria y planos, elaboradas por la Secretaría Regional Ministerial de Vivienda y Urbanismo, que resuelven las observaciones formuladas por la Contraloría General de la República a la Resolución Nº 10 del Gobierno Regional Metropolitano.
 3º El texto de las modificaciones al Plan Regulador Metropolitano es el siguiente:
 Artículo 1º Modifícase el Plan Regulador Metropolitano de Santiago, promulgado por la Resolución Nº 20, del 6 de octubre de 1994, publicada en el Diario Oficial del 4 de noviembre de 1994, en el sentido de incorporar al territorio de dicho Plan las comunas de Colina, Lampa y Til-Til, según lo graficado en los Planos RM-PRM-95-CH.1.A, RM-PRM-95-CH.1.B y RM-PRM-95-CH.1.C., los que pasan a formar parte integrante del Plan Regulador Metropolitano de Santiago.
 Artículo 2º Modifícase la Ordenanza del Plan Regulador Metropolitano de Santiago en la siguiente forma:
-1. Reemplázase en el Artículo 1.1 la expresión "y Plano RM-PRM-
-93T", por "Plano RM-PRM-93-T, Plano RM-PRM-95-CH.1.A., Plano
-RM-PRM-95-CH.1.B. y Plano RM-PRM-95.CH.1.C.".
+1. Reemplázase en el Artículo 1.1 la expresión "y Plano RM-PRM- 93T", por "Plano RM-PRM-93-T, Plano RM-PRM-95-CH.1.A., Plano RM-PRM-95-CH.1.B. y Plano RM-PRM-95.CH.1.C.".
 2. Agrégase en el Artículo 2.1. las siguientes comunas:
 " 38.- Colina
 39.- Lampa
 40.- Til-Til"
-3. Reemplácese en el Artículo 2.2. la expresión "y RM-PRM-92-
-1.B." por la expresión ", RM-PRM-92-1.B., RM-PRM-95-CH.1.A.,
-RM-PRM-95-CH.1.B. y RM-PRM-95-CH.1.C.".
-4. Reemplázase la definición de áreas urbanizables, contenidas
-en el inciso segundo del Artículo 2.2.1. por la siguiente:
-"-Las áreas urbanizables, entendiéndose por tales las
-circunscritas por el Límite de Extensión Urbana, excluidas
-las Areas Urbanizadas."
-5. Agréguese al final del Artículo 3.1.1.1. Zonas Habitacionales
-Mixtas, el siguiente nuevo inciso:
-"Dentro de las Zonas Habitacionales Mixtas existirán Zonas
-Urbanizables con Desarrollo condicionado (ZUDC), que
-corresponderán a los territorios graficados en el plano RM-
-PRM-95-CH.1.A. y cuya ocupación se regirá por lo establecido
-en los artículos 3.3.1., 3.3.6., 4.3., 4.7. y 4.8. de esta
-Ordenanza.".
-6. Reemplázase en el inciso primero del artículo 3.1.1.2. Zonas
-de Equipamiento Metropolitano o Intercomunal, la expresión
-"el Plano RM-PRM-92-1.A." por la siguiente "los planos RM-
-PRM-92-1.A. y RM-PRM-95-CH.1.A".
-7. Modifíquese el Artículo 3.1.1.3. Zonas de Actividades
-Productivas y de Servicio de Carácter Industrial, de la
-siguiente forma:
-i. Reemplázase en el inciso primero la expresión "el Plano
-RM-PRM-92.1.A." por la siguiente "los planos RM-PRM-92-
-1.A. y RM-PRM-95-CH.1.A".
-ii. Agréguese a continuación del primer inciso de la letra a.
-Zonas de Actividades Molestas, el siguiente nuevo inciso:
-"Dentro de estas zonas existirán Zonas Industriales
-Exclusivas con Desarrollo Condicionado (ZIEDC), que
-corresponderán a los territorios graficados en el plano
-RM-PRM-95-CH.1.A y cuya ocupación se regirá por lo
-establecido en los artículos 3.3.7., y 6.1.3.1. de esta
-Ordenanza.".
-8. Modifíquese el Artículo 3.3.1. Intensidad de Ocupación del
-Suelo, de la siguiente forma:
-i. Intercálese en el primer inciso, a continuación de la
-expresión "desarrollado en el Título 4º de esta
-Ordenanza,", la siguiente expresión "excepto en las Zonas
-Urbanizables con Desarrollo Condicionado (ZUDC),"
-ii. Agréguese el siguiente nuevo inciso a continuación del
-último inciso:
-"En las Zonas Urbanizables con Desarrollo Condicionado
-(ZUDC), se aprobarán etapas de proyectos de loteos con
-densidades distintas a las establecidas en el Plan,
-siempre que esta acción sea parte de un Anteproyecto del
-predio total que cumpla con las densidades del Artículo
-4.3., en su numeral 4.2, para estas zonas, sin perjuicio
-de lo dispuesto en el Artículo 4.8., ambos de esta
-Ordenanza. Asimismo, se aprobarán proyectos de loteos con
-densidades distintas a las establecidas en el Plan,
-cuando se trate de aquellos a los que se refiere el
-inciso segundo del número 1, del Artículo 4.7. de esta
-Ordenanza y siempre que el anteproyecto a que se refiere
-dicha norma cumpla con las densidades señaladas en el
-caso anterior.
+3. Reemplácese en el Artículo 2.2. la expresión "y RM-PRM-92- 1.B." por la expresión ", RM-PRM-92-1.B., RM-PRM-95-CH.1.A., RM-PRM-95-CH.1.B. y RM-PRM-95-CH.1.C.".
+4. Reemplázase la definición de áreas urbanizables, contenidas en el inciso segundo del Artículo 2.2.1. por la siguiente:
+"-Las áreas urbanizables, entendiéndose por tales las circunscritas por el Límite de Extensión Urbana, excluidas las Areas Urbanizadas."
+5. Agréguese al final del Artículo 3.1.1.1. Zonas Habitacionales Mixtas, el siguiente nuevo inciso:
+"Dentro de las Zonas Habitacionales Mixtas existirán Zonas Urbanizables con Desarrollo condicionado (ZUDC), que corresponderán a los territorios graficados en el plano RM- PRM-95-CH.1.A. y cuya ocupación se regirá por lo establecido en los artículos 3.3.1., 3.3.6., 4.3., 4.7. y 4.8. de esta Ordenanza.".
+6. Reemplázase en el inciso primero del artículo 3.1.1.2. Zonas de Equipamiento Metropolitano o Intercomunal, la expresión "el Plano RM-PRM-92-1.A." por la siguiente "los planos RM- PRM-92-1.A. y RM-PRM-95-CH.1.A".
+7. Modifíquese el Artículo 3.1.1.3. Zonas de Actividades Productivas y de Servicio de Carácter Industrial, de la siguiente forma:
+i. Reemplázase en el inciso primero la expresión "el Plano RM-PRM-92.1.A." por la siguiente "los planos RM-PRM-92- 1.A. y RM-PRM-95-CH.1.A".
+ii. Agréguese a continuación del primer inciso de la letra a. Zonas de Actividades Molestas, el siguiente nuevo inciso:
+"Dentro de estas zonas existirán Zonas Industriales Exclusivas con Desarrollo Condicionado (ZIEDC), que corresponderán a los territorios graficados en el plano RM-PRM-95-CH.1.A y cuya ocupación se regirá por lo establecido en los artículos 3.3.7., y 6.1.3.1. de esta Ordenanza.".
+8. Modifíquese el Artículo 3.3.1. Intensidad de Ocupación del Suelo, de la siguiente forma:
+i. Intercálese en el primer inciso, a continuación de la expresión "desarrollado en el Título 4º de esta Ordenanza,", la siguiente expresión "excepto en las Zonas Urbanizables con Desarrollo Condicionado (ZUDC)," ii. Agréguese el siguiente nuevo inciso a continuación del último inciso:
+"En las Zonas Urbanizables con Desarrollo Condicionado (ZUDC), se aprobarán etapas de proyectos de loteos con densidades distintas a las establecidas en el Plan, siempre que esta acción sea parte de un Anteproyecto del predio total que cumpla con las densidades del Artículo 4.3., en su numeral 4.2, para estas zonas, sin perjuicio de lo dispuesto en el Artículo 4.8., ambos de esta Ordenanza. Asimismo, se aprobarán proyectos de loteos con densidades distintas a las establecidas en el Plan, cuando se trate de aquellos a los que se refiere el inciso segundo del número 1, del Artículo 4.7. de esta Ordenanza y siempre que el anteproyecto a que se refiere dicha norma cumpla con las densidades señaladas en el caso anterior.
 Estas etapas o proyectos deberán cumplir como mínimo con los siguientes requisitos:
-a. Contar con Anteproyecto del predio total aprobado en
-conformidad con el Artículo 3.1.3. de la Ordenanza General de
-Urbanismo y Construcciones y disposiciones de este Plan, con
-informe previo favorable de la Secretaría Ministerial
-Metropolitana de Vivienda y Urbanismo:
-b. Los proyectos o etapas de proyectos deberán cumplir con lo
-exigido en el Artículo 3.1.4. de la Ordenanza General de
-Urbanismo y Construcciones.
-c. En los casos de proyectos o etapas de proyectos con
-densidades brutas mayores a 85 Hab/Há, las cesiones que
-establece la Ordenanza General de Urbanismo y Construcciones
-y el Estudio de Impacto Urbano, incluyendo la aplicación del
-cuadro de estándares de equipamiento del artículo 5.3.1. de
-esta Ordenanza, se efectuarán considerando la densidad y
-población del proyecto o etapa respectiva.
-d. En los casos de proyectos o etapas de proyectos con
-densidades brutas menores a 85 Hab/Há, se aplicará lo
-dispuesto en el artículo 4.8. de esta Ordenanza.
-e. Sin perjuicio de lo señalado en el Artículo 3.4.1. de la
-Ordenanza General de Urbanismo y Construcciones, los
-proyectos y etapas de proyectos de loteo no podrán
-recepcionarse ni habilitarse independientemente, sin que
-previamente sean recibidas por los servicios u organismos
-competentes las obras de mitigación de impactos y/o
-cumplimiento de estándares, o los porcentajes de ellas que
-correspondan, de acuerdo al artículo 5.3.1. de esta Ordenanza
-y demás normativa pertinente.".
-9. Agréguese el siguiente nuevo artículo a continuación del
-Artículo 3.3.5. Areas Verdes:
-"Artículo 3.3.6. Zonas Urbanizables con Desarrollo
-Condicionado (ZUDC).
-Corresponden a territorios urbanizables según los sectores o
-cuencas graficados en el Plano RM-PRM-95-CH.1.A. y contenidas
-bajo la cota 700 msnm. En tanto estas zonas no sean
-incorporadas a los respectivos planes reguladores comunales,
-las normas técnico urbanísticas que la regirán serán las
-siguientes:
-- Uso de Suelo Permitido: Los usos de suelo serán los
-correspondientes a las Zonas Habitacionales Mixtas;
-Cementerios Parque; y Macroinfraestructura Sanitaria,
-Energética y de Telecomunicaciones, a que se refieren los
-artículos 3.1.1.1., 5.2.4.2. y los Capítulos 7.2 y 8.4. de
-esta Ordenanza, respectivamente. Los actuales usos de suelo
-de tipo agrícola, forestal o ganadero, se entenderán
-compatibles con las normas antes señaladas, permitiéndose
-edificaciones complementarias a dichas actividades.
+a. Contar con Anteproyecto del predio total aprobado en conformidad con el Artículo 3.1.3. de la Ordenanza General de Urbanismo y Construcciones y disposiciones de este Plan, con informe previo favorable de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo:
+b. Los proyectos o etapas de proyectos deberán cumplir con lo exigido en el Artículo 3.1.4. de la Ordenanza General de Urbanismo y Construcciones.
+c. En los casos de proyectos o etapas de proyectos con densidades brutas mayores a 85 Hab/Há, las cesiones que establece la Ordenanza General de Urbanismo y Construcciones y el Estudio de Impacto Urbano, incluyendo la aplicación del cuadro de estándares de equipamiento del artículo 5.3.1. de esta Ordenanza, se efectuarán considerando la densidad y población del proyecto o etapa respectiva.
+d. En los casos de proyectos o etapas de proyectos con densidades brutas menores a 85 Hab/Há, se aplicará lo dispuesto en el artículo 4.8. de esta Ordenanza.
+e. Sin perjuicio de lo señalado en el Artículo 3.4.1. de la Ordenanza General de Urbanismo y Construcciones, los proyectos y etapas de proyectos de loteo no podrán recepcionarse ni habilitarse independientemente, sin que previamente sean recibidas por los servicios u organismos competentes las obras de mitigación de impactos y/o cumplimiento de estándares, o los porcentajes de ellas que correspondan, de acuerdo al artículo 5.3.1. de esta Ordenanza y demás normativa pertinente.".
+9. Agréguese el siguiente nuevo artículo a continuación del Artículo 3.3.5. Areas Verdes:
+"Artículo 3.3.6. Zonas Urbanizables con Desarrollo Condicionado (ZUDC).
+Corresponden a territorios urbanizables según los sectores o cuencas graficados en el Plano RM-PRM-95-CH.1.A. y contenidas bajo la cota 700 msnm. En tanto estas zonas no sean incorporadas a los respectivos planes reguladores comunales, las normas técnico urbanísticas que la regirán serán las siguientes:
+- Uso de Suelo Permitido: Los usos de suelo serán los correspondientes a las Zonas Habitacionales Mixtas;
+Cementerios Parque; y Macroinfraestructura Sanitaria, Energética y de Telecomunicaciones, a que se refieren los artículos 3.1.1.1., 5.2.4.2. y los Capítulos 7.2 y 8.4. de esta Ordenanza, respectivamente. Los actuales usos de suelo de tipo agrícola, forestal o ganadero, se entenderán compatibles con las normas antes señaladas, permitiéndose edificaciones complementarias a dichas actividades.
 - Dens. Habitacional Bruta máxima : 10 Hab/há.
 - Coef. Máximo de Constructibilidad :
-- Habitacional : 1,15
+- Habitacional : O,15
 - Otros usos : 0,30
 - Superficie Predial Mínima en loteos
 no habitacionales: 4.000 m2
-Sin embargo, en estas zonas se permitirá intensificar el uso
-del suelo con el fin de desarrollar grandes proyectos,
-conforme al procedimiento y los requisitos establecidos en
-los artículos 4.7. y 4.8. de esta Ordenanza.
-Los Proyectos de Loteo para Equipamiento de escala
-metropolitana intercomunal y comunal, Actividades Productivas
-y de Servicio de Carácter Industrial o para instalaciones de
-Macroinfraestructura, que se emplacen en las Z.U.D.C.,
-deberán contar con un informe favorable de la Secretaría
-Ministerial Metropolitana de Vivienda y Urbanismo, previo al
-otorgamiento del permiso municipal. El informe deberá
-solicitarse acompañando la documentación indicada en el
-artículo 3.1.4. de la Ordenanza General de Urbanismo y
-Construcciones.
-Además, en este caso la Memoria Explicativa deberá incluir un
-Estudio de Impacto Urbano relativo al Proyecto,
-complementario a las exigencias que señala la Ley 19.300 y su
-Reglamento (aprobado por DS Nº 30/97, D.O. de 3/04/97). Los
-contenidos mínimos del estudio serán definidos por la
-Secretaría Ministerial Metropolitana de Vivienda y Urbanismo
-en un instructivo de aplicación general, que considerará los
-aspectos señalados en las letras a), b), d), e) y f) del
-número 2 del artículo 4.7. de esta Ordenanza. Se aplicará a
-estos Estudios lo previsto en los incisos tercero y cuarto de
-dicho número.
-Las Zonas Urbanizables con Desarrollo Condicionado (ZUDC)
-podrán modificarse en el sentido de incorporar nuevos
-territorios o disminuir los actuales, a petición de los
-municipios respectivos, basándose en estudios fundados de
-nivel comunal y conforme a lo establecido en las normas
-legales y reglamentarias que correspondan.".
-10. Agréguese el siguiente nuevo artículo a continuación del
-nuevo artículo 3.3.6.:
-"Artículo 3.3.7. Zonas Industriales Exclusivas con Desarrollo
-Condicionado (ZIEDC).
-Corresponden a los territorios graficados en el Plano RM-PRM-
-95-CH.1.A. En tanto estas zonas no sean incorporadas a los
-respectivos planes reguladores comunales, las normas técnico
-urbanísticas que las regirán serán las establecidas en el
-cuadro del primer inciso del artículo 6.1.3.1. de esta
-Ordenanza, tendrán además una superficie predial mínima de
-40.000 m2 y un antejardín mínimo de 15 m.
-Sin embargo, en estas zonas se permitirá intensificar el uso
-del suelo con el fin de desarrollar grandes proyectos
-industriales, conforme al procedimiento y los requisitos
-establecidos en el artículo 6.1.3.1. de esta Ordenanza.".
-11. Agréguese el siguiente nuevo artículo a continuación del
-nuevo artículo 3.3.7.:
-"Artículo 3.3.8. En las zonas en que el presente plan permite
-más de un uso de suelo, deberá especificarse en el respectivo
-plano de loteo o subdivisión los usos de suelo asignados a
-cada lote entre los permitidos por el plan. Estos usos
-pasarán a ser parte del Plan Regulador Metropolitano de
-Santiago o del respectivo Plan Regulador Comunal al aprobarse
-el respectivo plano de subdivisión o loteo, de conformidad a
-lo establecido en el Artículo 2.2.9. de la Ordenanza General
-de Urbanismo y Construcciones.".
+Sin embargo, en estas zonas se permitirá intensificar el uso del suelo con el fin de desarrollar grandes proyectos, conforme al procedimiento y los requisitos establecidos en los artículos 4.7. y 4.8. de esta Ordenanza.
+Los Proyectos de Loteo para Equipamiento de escala metropolitana intercomunal y comunal, Actividades Productivas y de Servicio de Carácter Industrial o para instalaciones de Macroinfraestructura, que se emplacen en las Z.U.D.C., deberán contar con un informe favorable de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo, previo al otorgamiento del permiso municipal. El informe deberá solicitarse acompañando la documentación indicada en el artículo 3.1.4. de la Ordenanza General de Urbanismo y Construcciones.
+Además, en este caso la Memoria Explicativa deberá incluir un Estudio de Impacto Urbano relativo al Proyecto, complementario a las exigencias que señala la Ley 19.300 y su Reglamento (aprobado por DS Nº 30/97, D.O. de 3/04/97). Los contenidos mínimos del estudio serán definidos por la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo en un instructivo de aplicación general, que considerará los aspectos señalados en las letras a), b), d), e) y f) del número 2 del artículo 4.7. de esta Ordenanza. Se aplicará a estos Estudios lo previsto en los incisos tercero y cuarto de dicho número.
+Las Zonas Urbanizables con Desarrollo Condicionado (ZUDC) podrán modificarse en el sentido de incorporar nuevos territorios o disminuir los actuales, a petición de los municipios respectivos, basándose en estudios fundados de nivel comunal y conforme a lo establecido en las normas legales y reglamentarias que correspondan.".
+10. Agréguese el siguiente nuevo artículo a continuación del nuevo artículo 3.3.6.:
+"Artículo 3.3.7. Zonas Industriales Exclusivas con Desarrollo Condicionado (ZIEDC).
+Corresponden a los territorios graficados en el Plano RM-PRM- 95-CH.1.A. En tanto estas zonas no sean incorporadas a los respectivos planes reguladores comunales, las normas técnico urbanísticas que las regirán serán las establecidas en el cuadro del primer inciso del artículo 6.1.3.1. de esta Ordenanza, tendrán además una superficie predial mínima de 40.000 m2 y un antejardín mínimo de 15 m.
+Sin embargo, en estas zonas se permitirá intensificar el uso del suelo con el fin de desarrollar grandes proyectos industriales, conforme al procedimiento y los requisitos establecidos en el artículo 6.1.3.1. de esta Ordenanza.".
+11. Agréguese el siguiente nuevo artículo a continuación del nuevo artículo 3.3.7.:
+"Artículo 3.3.8. En las zonas en que el presente plan permite más de un uso de suelo, deberá especificarse en el respectivo plano de loteo o subdivisión los usos de suelo asignados a cada lote entre los permitidos por el plan. Estos usos pasarán a ser parte del Plan Regulador Metropolitano de Santiago o del respectivo Plan Regulador Comunal al aprobarse el respectivo plano de subdivisión o loteo, de conformidad a lo establecido en el Artículo 2.2.9. de la Ordenanza General de Urbanismo y Construcciones.".
 12. Modifícase el Artículo 4.3. de la siguiente forma:
 i. Reemplázase en el inciso primero la expresión "y RM-PRM-
 92-1.B." por la siguiente ", RM-PRM-92-1.B. y RM-PRM-95-
@@ -206,219 +79,57 @@ Mínima será de 100 Hab/Há.
 PRM-92-1.A las densidades serán las siguientes:"
 iii. Agréguese al final del artículo 4.3. el siguiente
 numeral 4:
-"4. En las Areas Urbanizables de las Comunas de Colina, Lampa y
-Til-Til, graficadas en el Plano RM-PRM-95-CH.1.A.:
-4.1. Densidad Bruta Promedio de 85 Hab/Há con una tolerancia de 15
-Hab/Há. Densidad Bruta Mínima de Proyecto 70 Hab/Há y Máxima
-150 Hab/Há. Se exceptuarán de esta norma los proyectos de
-conjuntos de viviendas sociales que se emplacen en predios de
-superficie no superior a 5 Há., que podrán alcanzar una
-Densidad Bruta de proyecto de hasta 300 Hab/Há.
+"4. En las Areas Urbanizables de las Comunas de Colina, Lampa y Til-Til, graficadas en el Plano RM-PRM-95-CH.1.A.:
+4.1. Densidad Bruta Promedio de 85 Hab/Há con una tolerancia de 15 Hab/Há. Densidad Bruta Mínima de Proyecto 70 Hab/Há y Máxima 150 Hab/Há. Se exceptuarán de esta norma los proyectos de conjuntos de viviendas sociales que se emplacen en predios de superficie no superior a 5 Há., que podrán alcanzar una Densidad Bruta de proyecto de hasta 300 Hab/Há.
 Areas Urbanizables de Desarrollo Prioritario.
-Sector Comuna
-Colina-Esmeralda, Casas de Chacabuco, Colina
-Quilapilún y Las Canteras
-Lampa, Batuco y Estación Colina Lampa
-Til-Til, Huertos Familiares, Til-Til
-Montenegro, Rungue y Estación
-Polpaico
-En tanto no se aprueben los planes reguladores comunales, los
-proyectos de loteo o urbanización que se emplacen en las
-Areas Urbanizables de Desarrollo Prioritario deberán
-acompañar un Estudio de Impacto Urbano informado
-favorablemente por la Secretaría Ministerial Metropolitana de
-Vivienda y Urbanismo, previo al otorgamiento del permiso
-respectivo. Este estudio se incorporará a la Memoria
-Explicativa señalada en el Artículo 3.1.4., punto 6, de la
-Ordenanza General de Urbanismo y Construcciones.
-El ámbito de este estudio corresponderá al cuadrante definido
-por las vías intercomunales o metropolitanas que circundan el
-terreno en que se emplaza el proyecto y señalará los
-requisitos para permitir su factibilidad e insertarlo
-adecuadamente en la estructura urbana, definiendo:
-accesibilidad, equipamiento y riesgos. En loteos de
-superficie superior a 5 Hás. se deberá establecer la
-zonificación señalada en el Art. 4.7. número 3 de esta
-Ordenanza. La solución de los aspectos antes señalados deberá
-explicitarse en términos de obras específicas, indicando el
-financiamiento de ellas y los plazos de materialización de
-las mismas.
-En los casos de etapas de proyectos se aplicará lo dispuesto
-en la letra e, del último inciso del artículo 3.3.1. de esta
-Ordenanza.
-En estas zonas, y en tanto no se aprueben los nuevos planes
-reguladores comunales, la altura máxima de edificación de los
-conjuntos de viviendas sociales será de 7 m.
-4.2. Densidad Bruta Máxima de 10 Hab/Há o Densidad Bruta Promedio
-de 85 Hab/Há con una tolerancia de 15 Hab/Há.
+Sector Comuna Colina-Esmeralda, Casas de Chacabuco, Colina Quilapilún y Las Canteras
+Lampa, Batuco y Estación Colina Lampa Til-Til, Huertos Familiares, Til-Til Montenegro, Rungue y Estación Polpaico
+En tanto no se aprueben los planes reguladores comunales, los proyectos de loteo o urbanización que se emplacen en las Areas Urbanizables de Desarrollo Prioritario deberán acompañar un Estudio de Impacto Urbano informado favorablemente por la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo, previo al otorgamiento del permiso respectivo. Este estudio se incorporará a la Memoria Explicativa señalada en el Artículo 3.1.4., punto 6, de la Ordenanza General de Urbanismo y Construcciones.
+El ámbito de este estudio corresponderá al cuadrante definido por las vías intercomunales o metropolitanas que circundan el terreno en que se emplaza el proyecto y señalará los requisitos para permitir su factibilidad e insertarlo adecuadamente en la estructura urbana, definiendo:
+accesibilidad, equipamiento y riesgos. En loteos de superficie superior a 5 Hás. se deberá establecer la zonificación señalada en el Art. 4.7. número 3 de esta Ordenanza. La solución de los aspectos antes señalados deberá explicitarse en términos de obras específicas, indicando el financiamiento de ellas y los plazos de materialización de las mismas.
+En los casos de etapas de proyectos se aplicará lo dispuesto en la letra e, del último inciso del artículo 3.3.1. de esta Ordenanza.
+En estas zonas, y en tanto no se aprueben los nuevos planes reguladores comunales, la altura máxima de edificación de los conjuntos de viviendas sociales será de 7 m.
+4.2. Densidad Bruta Máxima de 10 Hab/Há o Densidad Bruta Promedio de 85 Hab/Há con una tolerancia de 15 Hab/Há.
 Zonas Urbanizables con Desarrollo Condicionado (ZUDC).
-Sector o Cuenca Comuna
-Santa Elena, Santa Filomena, Chicureo, Colina
-Chamicero y Pan de Azúcar.
-Lipangue y El Alfalfal. Lampa
-Tapihue, Estación Polpaico y San Isidro Til-Til
-13. Reemplácese el último inciso del Artículo 4.4. por el
-siguiente nuevo inciso:
-"De este modo, dichos Planes podrán fijar zonas de densidades
-diferenciadas iguales, superiores o inferiores a las
-definidas anteriormente. El promedio ponderado de tales
-densidades por zonas no podrá ser inferior a una densidad
-bruta promedio de:
-- 150 Hab/Há., en las comunas de la provincia de Santiago y
-las comunas de Puente Alto y San Bernardo;
-- 100 Hab/Há., en las comunas de San José de Maipo, Pirque y
-Calera de Tango; y
-- 85 Hab/Há., en las comunas de Colina, Lampa y Til-Til. En
-estas comunas las densidades promedio de cada sector o cuenca
-no podrán superar las 150 Hab/Há.
-Las densidades diferenciadas por zonas se deberán expresar
-además en normas técnico-urbanísticas que garanticen la
-capacidad de esos territorios para acoger la población y
-actividades urbanas resultantes.".
-14. Reemplácense los incisos primero y segundo del Artículo 4.6
-por el siguiente:
-"Las Densidades Brutas se calcularán sobre el total de los
-terrenos, descontando las Areas de Restricción y las
-destinadas a otros usos urbanos que excluyan el uso
-habitacional.".
-15. Agréguese el siguiente nuevo artículo a continuación del
-artículo 4.6:
-"Artículo 4.7.- En las Zonas Urbanizables con Desarrollo
-Condicionado (Z.U.D.C.) se aprobarán proyectos o
-anteproyectos de loteos habitacionales que contemplen una
-Densidad Bruta promedio de 85 Hab/Há con una tolerancia de 15
-Hab/Há, y un coeficiente máximo de constructibilidad de 1,20,
-aumentándose así los indicadores previstos en el Artículo
-3.3.6. de esta Ordenanza. Sin embargo, el otorgamiento de los
-respectivos permisos sólo podrá obtenerse si se cumplen las
-siguientes condiciones que justificarán dichos aumentos:
-1. Comprender terrenos que conformen un solo paño de
-superficie no inferior a 300 Hás., emplazados en una de
-las zonas o cuencas especificadas en el punto 4.2. del
-artículo 4.3. de esta Ordenanza.
-Se podrán desarrollar proyectos que comprendan una
-superficie menor de 300 hás., de acuerdo a lo dispuesto en
-el artículo 4.3. de esta Ordenanza.
-Se podrán desarrollar proyectos que comprendan una
-superficie menor de 300 Hás., de acuerdo a lo dispuesto en
-el artículo 3.3.1 de esta Ordenanza, siempre que el
-terreno en que se emplacen sea o haya sido parte de un
-paño, en que se hubiera aprobado con anterioridad un
-anteproyecto de loteo, conforme al inciso anterior.
-2. Contar con un informe previo favorable de la Secretaría
-Ministerial Metropolitana de Vivienda y Urbanismo. El
-informe deberá solicitarse acompañando la documentación
-indicada en el artículo 3.1.3. o 3.1.4. Nº 7 de la
-Ordenanza General de Urbanismo y Construcciones, según
-corresponda. En ambos casos la Memoria Explicativa deberá
-incluir un Estudio de Impacto Urbano complementario a las
-exigencias señaladas en la Ley 19.300 y su Reglamento
-(aprobado por DS Nº 30/97, D.O. de 3/04/97), relativo al
-Anteproyecto o Proyecto.
-Los contenidos mínimos de los Estudios de Impacto Urbano
-serán definidos, en un plazo máximo de 60 días corridos
-luego de publicada esta modificación en el Diario Oficial,
-por la Secretaría Ministerial Metropolitana de Vivienda y
-Urbanismo en un instructivo de aplicación general, que
-considerará lo siguiente:
-a) Factibilidad de mitigación de riesgos, en conformidad a
-lo establecido en el artículo 3.1.4., Nº 5 y Nº 7 de la
-Ordenanza General de Urbanismo y Construcciones, y a la
-Ley 19.300 y su Reglamento;
-b) Factibilidad del sistema de transporte y la capacidad
-vial, en conformidad a lo establecido en el artículo
-7.1.5. de esta Ordenanza;
-c) Factibilidad de suficiencia de equipamiento, de acuerdo
-a los estándares previstos en el art. 5.3.1. de esta
-Ordenanza;
-d) Factibilidad de dotación o ampliación del sistema de
-agua potable, en conformidad a lo establecido en el
-artículo 3.1.4. de la Ordenanza General de Urbanismo y
-Construcciones;
-e) Factibilidad de servicio o ampliación del sistema de
-alcantarillado de aguas servidas, en conformidad a lo
-establecido en el artículo 3.1.4. Nº 6 de la Ordenanza
-General de Urbanismo y Construcciones;
-f) Factibilidad de servicio o ampliación del sistema de
-alcantarillado de aguas lluvias, en conformidad a lo
-establecido en los artículos 3.1.5 Nº 3 ó 3.1.6. Nº 8 de
-la Ordenanza General de Urbanismo y Construcciones, según
-corresponda;
-g) Factibilidad de la zonificación propuesta, considerando
-la destinación de densidades y usos de suelo prevista en
-los números 3 y 4 siguientes.
-Los Estatutos de Impacto Urbano deberán desarrollarse
-considerando la potencial área de influencia del proyecto,
-acorde a la magnitud del mismo. Además, deberán ser
-informados favorablemente por los organismos técnicos
-competentes.
-Estos Estudios señalarán los requisitos para factibilizar
-el proyecto e insertarlo adecuadamente en la estructura
-urbana comunal e intercomunal. La mitigación de los
-impactos producidos deberá resolverse señalando los
-proyectos específicos que los mitigarán, con su
-financiamiento y plazo o etapas de materialización.
-Para los efectos de informar favorablemente los Proyectos
-a que se refiere el inciso segundo del número 1 de este
-artículo, la Secretaría Ministerial Metropolitana de
-Vivienda y Urbanismo deberá considerar el Estudio de
-Impacto Urbano que se presentó para la aprobación del
-Anteproyecto respectivo.
-3. Establecer que al menos el dos por ciento (2%) de la
-superficie total loteada o urbanizada tenga una densidad
-bruta de 300 a 400 Hab/Há., y al menos el tres por ciento
-(3%), una densidad bruta de entre 401 y 500 Hab./Há.
-La altura máxima de edificación en dichos sectores será de
-7 metros.
-4. Destinar un cinco por ciento (5%) de la superficie total
-loteada o urbanizada para localizar actividades
-productivas y/o de servicios, calificadas como inofensivas
-y generadoras de empleos. Se entenderán por tales, entre
-otras, las actividades industriales, las de
-almacenamiento, los talleres, los servicios artesanales,
-los servicios profesionales, los servicios públicos y el
-comercio.
-Las cifras decimales que se generen de la aplicación de los
-porcentajes establecidos en los números 3 y 4 se aproximarán
-al entero superior si son iguales o superiores a cinco
-décimos (0,5). En caso contrario, se aproximarán al entero
-inferior.
-Para los efectos de emitir su informe, la Secretaría
-Ministerial Metropolitana de Vivienda y Urbanismo dispondrá
-de un plazo de diez días corridos, contados desde la fecha de
-ingreso del expediente respectivo, para verificar que la
-documentación recibida se encuentra completa, informando por
-escrito al interesado. Recibida la documentación completa,
-la Secretaría Ministerial Metropolitana de Vivienda y
-Urbanismo tendrá un plazo de 35 días corridos para
-pronunciarse favorablemente o fundamentar su rechazo, el cual
-podrá extenderse 100 días corridos cuando deban consultarse
-otros servicios competentes.".
-16. Agréguese el siguiente nuevo artículo a continuación del
-nuevo artículo 4.7.:
-"Artículo 4.8. No obstante las densidades señaladas en el
-primer inciso del artículo 4.7. de esta Ordenanza, se
-aprobarán proyectos o anteproyectos con densidades
-inferiores, siempre y cuando estos cumplan con las
-destinaciones de usos de suelo y densidades señaladas en los
-número 3 y 4, del mismo artículo. Además, en dichos casos el
-Estudio de Impacto Urbano respectivo se efectuará sobre la
-base de una densidad bruta de 85 hab/há. Del mismo modo los
-estándares de equipamiento previstos en el artículo 5.3.1 de
-esta ordenanza, se aplicarán suponiendo un módulo de
-población correspondiente a la densidad antes señalada.".
-17. Modifícase el primer inciso del artículo 5.1.1. de la
-siguiente forma:
-i. Modifíquese la expresión "el Plano RM-PRM-92-1.A." por la
-siguiente expresión "los planos RM-PRM-92-1.A. y RM-PRM-
-95-CH.1.A.".
-ii. Agréguese al final del cuadro respectivo las siguientes
-comunas y ubicaciones:
+Sector o Cuenca Comuna Santa Elena, Santa Filomena, Chicureo, Colina Chamicero y Pan de Azúcar.
+Lipangue y El Alfalfal. Lampa Tapihue, Estación Polpaico y San Isidro Til-Til 13. Reemplácese el último inciso del Artículo 4.4. por el siguiente nuevo inciso:
+"De este modo, dichos Planes podrán fijar zonas de densidades diferenciadas iguales, superiores o inferiores a las definidas anteriormente. El promedio ponderado de tales densidades por zonas no podrá ser inferior a una densidad bruta promedio de:
+- 150 Hab/Há., en las comunas de la provincia de Santiago y las comunas de Puente Alto y San Bernardo;
+- 100 Hab/Há., en las comunas de San José de Maipo, Pirque y Calera de Tango; y
+- 85 Hab/Há., en las comunas de Colina, Lampa y Til-Til. En estas comunas las densidades promedio de cada sector o cuenca no podrán superar las 150 Hab/Há.
+Las densidades diferenciadas por zonas se deberán expresar además en normas técnico-urbanísticas que garanticen la capacidad de esos territorios para acoger la población y actividades urbanas resultantes.".
+14. Reemplácense los incisos primero y segundo del Artículo 4.6 por el siguiente:
+"Las Densidades Brutas se calcularán sobre el total de los terrenos, descontando las Areas de Restricción y las destinadas a otros usos urbanos que excluyan el uso habitacional.".
+15. Agréguese el siguiente nuevo artículo a continuación del artículo 4.6:
+"Artículo 4.7.- En las Zonas Urbanizables con Desarrollo Condicionado (Z.U.D.C.) se aprobarán proyectos o anteproyectos de loteos habitacionales que contemplen una Densidad Bruta promedio de 85 Hab/Há con una tolerancia de 15 Hab/Há, y un coeficiente máximo de constructibilidad de 1,20, aumentándose así los indicadores previstos en el Artículo 3.3.6. de esta Ordenanza. Sin embargo, el otorgamiento de los respectivos permisos sólo podrá obtenerse si se cumplen las siguientes condiciones que justificarán dichos aumentos:
+1. Comprender terrenos que conformen un solo paño de superficie no inferior a 300 Hás., emplazados en una de las zonas o cuencas especificadas en el punto 4.2. del artículo 4.3. de esta Ordenanza.
+Se podrán desarrollar proyectos que comprendan una superficie menor de 300 hás., de acuerdo a lo dispuesto en el artículo 4.3. de esta Ordenanza.
+Se podrán desarrollar proyectos que comprendan una superficie menor de 300 Hás., de acuerdo a lo dispuesto en el artículo 3.3.1 de esta Ordenanza, siempre que el terreno en que se emplacen sea o haya sido parte de un paño, en que se hubiera aprobado con anterioridad un anteproyecto de loteo, conforme al inciso anterior.
+2. Contar con un informe previo favorable de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo. El informe deberá solicitarse acompañando la documentación indicada en el artículo 3.1.3. o 3.1.4. Nº 7 de la Ordenanza General de Urbanismo y Construcciones, según corresponda. En ambos casos la Memoria Explicativa deberá incluir un Estudio de Impacto Urbano complementario a las exigencias señaladas en la Ley 19.300 y su Reglamento (aprobado por DS Nº 30/97, D.O. de 3/04/97), relativo al Anteproyecto o Proyecto.
+Los contenidos mínimos de los Estudios de Impacto Urbano serán definidos, en un plazo máximo de 60 días corridos luego de publicada esta modificación en el Diario Oficial, por la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo en un instructivo de aplicación general, que considerará lo siguiente:
+a) Factibilidad de mitigación de riesgos, en conformidad a lo establecido en el artículo 3.1.4., Nº 5 y Nº 7 de la Ordenanza General de Urbanismo y Construcciones, y a la Ley 19.300 y su Reglamento;
+b) Factibilidad del sistema de transporte y la capacidad vial, en conformidad a lo establecido en el artículo 7.1.5. de esta Ordenanza;
+c) Factibilidad de suficiencia de equipamiento, de acuerdo a los estándares previstos en el art. 5.3.1. de esta Ordenanza;
+d) Factibilidad de dotación o ampliación del sistema de agua potable, en conformidad a lo establecido en el artículo 3.1.4. de la Ordenanza General de Urbanismo y Construcciones;
+e) Factibilidad de servicio o ampliación del sistema de alcantarillado de aguas servidas, en conformidad a lo establecido en el artículo 3.1.4. Nº 6 de la Ordenanza General de Urbanismo y Construcciones;
+f) Factibilidad de servicio o ampliación del sistema de alcantarillado de aguas lluvias, en conformidad a lo establecido en los artículos 3.1.5 Nº 3 ó 3.1.6. Nº 8 de la Ordenanza General de Urbanismo y Construcciones, según corresponda;
+g) Factibilidad de la zonificación propuesta, considerando la destinación de densidades y usos de suelo prevista en los números 3 y 4 siguientes.
+Los Estatutos de Impacto Urbano deberán desarrollarse considerando la potencial área de influencia del proyecto, acorde a la magnitud del mismo. Además, deberán ser informados favorablemente por los organismos técnicos competentes.
+Estos Estudios señalarán los requisitos para factibilizar el proyecto e insertarlo adecuadamente en la estructura urbana comunal e intercomunal. La mitigación de los impactos producidos deberá resolverse señalando los proyectos específicos que los mitigarán, con su financiamiento y plazo o etapas de materialización.
+Para los efectos de informar favorablemente los Proyectos a que se refiere el inciso segundo del número 1 de este artículo, la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo deberá considerar el Estudio de Impacto Urbano que se presentó para la aprobación del Anteproyecto respectivo.
+3. Establecer que al menos el dos por ciento (2%) de la superficie total loteada o urbanizada tenga una densidad bruta de 300 a 400 Hab/Há., y al menos el tres por ciento (3%), una densidad bruta de entre 401 y 500 Hab./Há. La altura máxima de edificación en dichos sectores será de 7 metros.
+4. Destinar un cinco por ciento (5%) de la superficie total loteada o urbanizada para localizar actividades productivas y/o de servicios, calificadas como inofensivas y generadoras de empleos. Se entenderán por tales, entre otras, las actividades industriales, las de almacenamiento, los talleres, los servicios artesanales, los servicios profesionales, los servicios públicos y el comercio.
+Las cifras decimales que se generen de la aplicación de los porcentajes establecidos en los números 3 y 4 se aproximarán al entero superior si son iguales o superiores a cinco décimos (0,5). En caso contrario, se aproximarán al entero inferior.
+Para los efectos de emitir su informe, la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo dispondrá de un plazo de diez días corridos, contados desde la fecha de ingreso del expediente respectivo, para verificar que la documentación recibida se encuentra completa, informando por escrito al interesado. Recibida la documentación completa, la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo tendrá un plazo de 35 días corridos para pronunciarse favorablemente o fundamentar su rechazo, el cual podrá extenderse 100 días corridos cuando deban consultarse otros servicios competentes.".
+16. Agréguese el siguiente nuevo artículo a continuación del nuevo artículo 4.7.:
+"Artículo 4.8. No obstante las densidades señaladas en el primer inciso del artículo 4.7. de esta Ordenanza, se aprobarán proyectos o anteproyectos con densidades inferiores, siempre y cuando estos cumplan con las destinaciones de usos de suelo y densidades señaladas en los número 3 y 4, del mismo artículo. Además, en dichos casos el Estudio de Impacto Urbano respectivo se efectuará sobre la base de una densidad bruta de 85 hab/há. Del mismo modo los estándares de equipamiento previstos en el artículo 5.3.1 de esta ordenanza, se aplicarán suponiendo un módulo de población correspondiente a la densidad antes señalada.".
+17. Modifícase el primer inciso del artículo 5.1.1. de la siguiente forma:
+i. Modifíquese la expresión "el Plano RM-PRM-92-1.A." por la siguiente expresión "los planos RM-PRM-92-1.A. y RM-PRM- 95-CH.1.A.".
+ii. Agréguese al final del cuadro respectivo las siguientes comunas y ubicaciones:
 Comuna Ubicación (vías referenciales)
 Colina Camino San Miguel/Antigua Carretera
 General San Martín.
-18. Modifíquese el Artículo 5.2.2. Parques Metropolitanos, de la
-siguiente forma:
+18. Modifíquese el Artículo 5.2.2. Parques Metropolitanos, de la siguiente forma:
 Agréguese al final del cuadro lo siguiente:
 Comuna Nombre
 Colina Cº Esmeralda y Puntilla de la Cruz
@@ -434,8 +145,7 @@ Lampa Loma del Capataz
 Til-Til Cº San Isidro
 Cº Las Coralillas
 Puntilla del Cobre
-19. Agréguese al final del cuadro contenido en el artículo
-5.2.3.1. Parques Intercomunales, los siguientes parques:
+19. Agréguese al final del cuadro contenido en el artículo 5.2.3.1. Parques Intercomunales, los siguientes parques:
 Comuna Nombre
 Colina Estero Colina
 Pan de Azúcar
@@ -452,8 +162,7 @@ Estero Rungue
 Estero Montenegro
 El Sauce
 Las Bateas
-20. Agruéguese al final del cuadro del artículo 5.2.3.2. Cerros
-Islas, los siguientes cerros islas:
+20. Agruéguese al final del cuadro del artículo 5.2.3.2. Cerros Islas, los siguientes cerros islas:
 Comuna Nombre
 Colina Cº Catana
 Cº Comaico
@@ -464,10 +173,8 @@ Til-Til Cº Morro Redondo
 Cº La Capilla
 Cº Lo Grandón
 Cº Calvario
-21. Modifícase el Artículo 5.2.3.3. Parques Quebradas, de la
-siguiente forma:
-i. Agréguese al final del cuadro del artículo 5.2.3.3.
-Parques Quebradas, los siguientes parques:
+21. Modifícase el Artículo 5.2.3.3. Parques Quebradas, de la siguiente forma:
+i. Agréguese al final del cuadro del artículo 5.2.3.3. Parques Quebradas, los siguientes parques:
 Comuna Plano Código Nombre
 Colina RM-PRM-CH-1.C ON- 1 Qda. Campana Poniente
 ON- 2 " Campana Oriente
@@ -526,18 +233,9 @@ NN-39 " Los Maitenes Sur
 NN-40 " Polpaico 1 y 2
 NN-41 " Las Mesas
 NN-42 " Las Galerías
-ii. Agréguense al final del artículo el siguiente nuevo
-inciso:
-"En el territorio de las comunas de Colina, Lampa y Til-
-Til y en tanto no se realicen los estudios pertinentes,
-el ancho de estos parques será el definido para las áreas
-de restricción de la quebrada correspondiente. Dichos
-estudios podrán rebajar este ancho hasta un mínimo de 20m
-respecto de cada uno de sus bordes. En estas fajas se
-permitirá destinar hasta un 30% de su ancho para
-vialidad.".
-22. Modifíquese el Artículo 5.2.3.4. Avenidas Parques, de la
-siguiente forma:
+ii. Agréguense al final del artículo el siguiente nuevo inciso:
+"En el territorio de las comunas de Colina, Lampa y Til- Til y en tanto no se realicen los estudios pertinentes, el ancho de estos parques será el definido para las áreas de restricción de la quebrada correspondiente. Dichos estudios podrán rebajar este ancho hasta un mínimo de 20m respecto de cada uno de sus bordes. En estas fajas se permitirá destinar hasta un 30% de su ancho para vialidad.".
+22. Modifíquese el Artículo 5.2.3.4. Avenidas Parques, de la siguiente forma:
 i. Agréguense al final del cuadro 1. Parques adyacentes a
 cauces, los siguientes parques:
 Comuna Nombre
@@ -608,11 +306,8 @@ cuando separen zonas silvoagropecuarias de otras zonas,
 excepto Areas de Valor Natural, el ancho se incrementará en
 un 50%. En estos parques podrá destinarse hasta un 30% de su
 ancho para vialidad".
-23. Modifícase el Artículo 5.2.4.1. Equipamiento Recreacional y
-Deportivo de la siguiente forma:
-i. Agréguese al final del cuadro inserto en el Artículo
-5.2.4.1. Equipamiento Recreacional y Deportivo, las
-siguientes nuevas áreas:
+23. Modifícase el Artículo 5.2.4.1. Equipamiento Recreacional y Deportivo de la siguiente forma:
+i. Agréguese al final del cuadro inserto en el Artículo 5.2.4.1. Equipamiento Recreacional y Deportivo, las siguientes nuevas áreas:
 Comuna Nombre
 Colina Casas de Chacabuco
 Quilapilún
@@ -635,31 +330,11 @@ Cancha Municipal Huertos Familiares
 Los Maitenes
 Cerro Blanco
 Estero Polpaico
-ii. Agréguese a continuación del segundo inciso el siguiente
-nuevo inciso:
-"En las comunas de Colina, Lampa y Til-Til, el ancho de
-estas áreas será de 80 m. mínimo, cuando se emplazan
-paralelas a vías metropolitanas o intercomunales, los
-planes reguladores comunales no podrán disminuir esta
-dimensión.".
-24. Agréguese al final del Título 5º Equipamiento Metropolitano,
-el siguiente Capítulo:
+ii. Agréguese a continuación del segundo inciso el siguiente nuevo inciso:
+"En las comunas de Colina, Lampa y Til-Til, el ancho de estas áreas será de 80 m. mínimo, cuando se emplazan paralelas a vías metropolitanas o intercomunales, los planes reguladores comunales no podrán disminuir esta dimensión.".
+24. Agréguese al final del Título 5º Equipamiento Metropolitano, el siguiente Capítulo:
 "CAPITULO 5.3. ESTANDARES DE EQUIPAMIENTO.
-ARTICULO 5.3.1. Sin perjuicio del cumplimiento de los
-porcentajes de cesiones que establece el artículo 2.2.5. de
-la Ordenanza General de Urbanismo y Construcciones para Areas
-Verdes, Equipamiento y Circulaciones, en los casos de
-Proyectos de urbanización y/o loteo que se emplacen en las
-Areas Urbanizables de las comunas de Colina, Lampa y Til-
-Til, que requieran informe de la Secretaría Ministerial
-Metropolitana de Vivienda y Urbanismo previo al permiso
-municipal, ésta deberá tener en consideración al emitirlo que
-los equipamientos que consulten dichos proyectos satisfagan
-la atención de las necesidades básicas relativas a salud,
-educación, seguridad, áreas verdes, deportes y prestación de
-servicios, en relación a la cantidad de habitantes y al área
-de influencia respectiva. Para tal efecto se estará a los
-estándares mínimos previstos en el siguiente cuadro:
+ARTICULO 5.3.1. Sin perjuicio del cumplimiento de los porcentajes de cesiones que establece el artículo 2.2.5. de la Ordenanza General de Urbanismo y Construcciones para Areas Verdes, Equipamiento y Circulaciones, en los casos de Proyectos de urbanización y/o loteo que se emplacen en las Areas Urbanizables de las comunas de Colina, Lampa y Til- Til, que requieran informe de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo previo al permiso municipal, ésta deberá tener en consideración al emitirlo que los equipamientos que consulten dichos proyectos satisfagan la atención de las necesidades básicas relativas a salud, educación, seguridad, áreas verdes, deportes y prestación de servicios, en relación a la cantidad de habitantes y al área de influencia respectiva. Para tal efecto se estará a los estándares mínimos previstos en el siguiente cuadro:
 Estándares de Equipamiento.
 Equipamiento Estándar Mínimo
 Tipo Nombre Módulo de Terreno Coeficiente Radio
@@ -685,10 +360,7 @@ Multicancha 5.000 0,12 0,01 2
 SERVIC. Centro Local de
 Servicios 20.000 0,08 0,05 5
 (*) Programa mínimo definido por organismo competente.
-(**) Las áreas verdes resultantes deberán cumplir con lo
-dispuesto en el artículo 3.3.5 de la presente Ordenanza. Los
-porcentajes correspondientes a cesiones se distribuirán
-cumpliendo los siguientes estándares mínimos:
+(**) Las áreas verdes resultantes deberán cumplir con lo dispuesto en el artículo 3.3.5 de la presente Ordenanza. Los porcentajes correspondientes a cesiones se distribuirán cumpliendo los siguientes estándares mínimos:
 -Parque (sup. unit. mayor a 4 Hás.) : 20%
 -Plazas vecinales (sup. unit. mayor a 0,8 Há.) : 50%
 -De libre disposición del proyectista : 30%
@@ -698,58 +370,19 @@ artículo 2.2.5. de la Ordenanza General de Urbanismo y
 Construcciones, el exceso deberá destinarse a los fines
 señalados en el cuadro precedente, según corresponda.".
 25. Intercálese en el primer inciso del Artículo 6.1.3.
-Zonificación y Normas, a continuación de la expresión "...
-Plan Metropolitano.", lo siguiente:
-"No obstante, las Actividades Productivas Peligrosas
-debidamente autorizadas por los organismos competentes, sólo
-podrán emplazarse en el territorio de las comunas de Lampa y
-Til-Til, en las zonas graficadas como ISAM 6 en el plano RM-
-PRM-95-CH.1.A. Los riesgos que dichas actividades y sus
-instalaciones generen, deberán absorberse al interior del
-propio predio."
-26. Modifícase el Artículo 6.1.3.1. Zonas Exclusivas de
-Actividades Productivas y de Servicio de Carácter Industrial,
-de la siguiente forma:
+Zonificación y Normas, a continuación de la expresión "... Plan Metropolitano.", lo siguiente:
+"No obstante, las Actividades Productivas Peligrosas debidamente autorizadas por los organismos competentes, sólo podrán emplazarse en el territorio de las comunas de Lampa y Til-Til, en las zonas graficadas como ISAM 6 en el plano RM- PRM-95-CH.1.A. Los riesgos que dichas actividades y sus instalaciones generen, deberán absorberse al interior del propio predio."
+26. Modifícase el Artículo 6.1.3.1. Zonas Exclusivas de Actividades Productivas y de Servicio de Carácter Industrial, de la siguiente forma:
 i. Reemplácese en el primer inciso la expresión "Plano RM-
 PRM-92-1-A.", por la siguiente expresión "los planos RM-
 PRM-92-1.A. y RM-PRM-95-CH.1.A.".
 ii. Agréguese al final del Artículo los siguientes incisos:
-"En el territorio de las comunas de Colina, Lampa y Til-Til,
-las Zonas Exclusivas de Actividades Productivas y de Servicio
-de Carácter Industrial se regirán por las disposiciones
-establecidas en el cuadro del primer inciso de este artículo,
-tendrán además una superficie predial mínima de 4.000 m2 y un
-Antejardín Mínimo de 15 m. Asimismo, formarán parte de estas
-zonas los terrenos ocupados con actividades productivas
-autorizadas en conformidad con el procedimiento de cambio de
-uso de suelo establecido en el Artículo 55º de la Ley General
-de Urbanismo y Construcciones.
-También formarán parte de estas zonas, las Zonas Industriales
-Exclusivas con Desarrollo Condicionado (ZIEDC), en las cuales
-y en tanto no sean incorporadas a los Planes Reguladores
-Comunales respectivos, las Direcciones de Obras Municipales
-aprobarán proyectos de loteos industriales que disminuyan la
-superficie predial mínima señalada en el artículo 3.3.7. de
-esta Ordenanza, hasta alcanzar una superficie predial mínima
-de 4.000 m2. siempre que se justifique la disminución de
-tamaño predial cumpliendo los siguientes requisitos:
--el predio a lotear tenga una superficie no inferior a 40
-Hás.;
--se acompañen los Estudios de Factibilidad de: obras
-sanitarias, disposición de residuos, vialidad y transporte e
-impacto ambiental, previamente aprobados por los organismos
-competentes;
--cuenten con informe favorable de la Secretaría Ministerial
-Metropolitana de Vivienda y Urbanismo. Para ello se
-considerará un Estudio de Impacto Urbano, cuyos contenidos
-serán definidos en un instructivo de aplicación general el
-cual considerará a lo menos, factibilidad de suficiencia de
-equipamiento de: salud, seguridad y deportes y recreación.
-Para las Zonas Exclusivas de Actividades Productivas y de
-Servicio de Carácter Industrial de las comunas de Colina,
-Lampa y Til-Til y en tanto no sean incorporadas a los Planes
-Reguladores Comunales respectivos, se establecen las
-siguientes normas técnicas:
+"En el territorio de las comunas de Colina, Lampa y Til-Til, las Zonas Exclusivas de Actividades Productivas y de Servicio de Carácter Industrial se regirán por las disposiciones establecidas en el cuadro del primer inciso de este artículo, tendrán además una superficie predial mínima de 4.000 m2 y un Antejardín Mínimo de 15 m. Asimismo, formarán parte de estas zonas los terrenos ocupados con actividades productivas autorizadas en conformidad con el procedimiento de cambio de uso de suelo establecido en el Artículo 55º de la Ley General de Urbanismo y Construcciones.
+También formarán parte de estas zonas, las Zonas Industriales Exclusivas con Desarrollo Condicionado (ZIEDC), en las cuales y en tanto no sean incorporadas a los Planes Reguladores Comunales respectivos, las Direcciones de Obras Municipales aprobarán proyectos de loteos industriales que disminuyan la superficie predial mínima señalada en el artículo 3.3.7. de esta Ordenanza, hasta alcanzar una superficie predial mínima de 4.000 m2. siempre que se justifique la disminución de tamaño predial cumpliendo los siguientes requisitos:
+-el predio a lotear tenga una superficie no inferior a 40 Hás.;
+-se acompañen los Estudios de Factibilidad de: obras sanitarias, disposición de residuos, vialidad y transporte e impacto ambiental, previamente aprobados por los organismos competentes;
+-cuenten con informe favorable de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo. Para ello se considerará un Estudio de Impacto Urbano, cuyos contenidos serán definidos en un instructivo de aplicación general el cual considerará a lo menos, factibilidad de suficiencia de equipamiento de: salud, seguridad y deportes y recreación.
+Para las Zonas Exclusivas de Actividades Productivas y de Servicio de Carácter Industrial de las comunas de Colina, Lampa y Til-Til y en tanto no sean incorporadas a los Planes Reguladores Comunales respectivos, se establecen las siguientes normas técnicas:
 - coeficiente de constructibilidad : 1.2
 - porcentaje máximo de ocupación del suelo : 60%
 27. Modifíquese el Artículo 6.2.3.1. de la siguiente forma:
@@ -758,10 +391,8 @@ cauces establecidos, los siguientes nuevos cauces:
 "* Estero Colina * Estero Chacabuco
 "* Estero Peldehue * Estero Polpaico
 "* Estero Til-Til.".
-ii. Agrégase a continuación del último inciso, el siguiente
-nuevo inciso:
-"En el territorio de las comunas de Colina, Lampa y Til-Til
-se consideran las siguientes canteras:
+ii. Agrégase a continuación del último inciso, el siguiente nuevo inciso:
+"En el territorio de las comunas de Colina, Lampa y Til-Til se consideran las siguientes canteras:
 Nombre Sector Comuna
 Cº Portezuelo Pan de Azúcar Colina
 Quilicura
@@ -769,18 +400,11 @@ La Pedregosa Pan de Azúcar Colina
 San Antonio de Comaico Colina Colina
 Guayacanes El Colorado Colina
 28. Agréguese el siguiente inciso al Artículo 6.2.3.3.:
-"En el territorio de las comunas de Colina, Lampa y Til-Til
-los plazos a que se refiere el inciso precedente, se contarán
-a partir de la incorporación de dichas comunas al Plan
-Regulador Metropolitano.".
+"En el territorio de las comunas de Colina, Lampa y Til-Til los plazos a que se refiere el inciso precedente, se contarán a partir de la incorporación de dichas comunas al Plan Regulador Metropolitano.".
 29. Modifícase el Artículo 7.1.1. de la siguiente forma:
-i. Reemplázase en el primer inciso la expresión "el Plano
-RM-PRM-92-1.A.1" por la expresión "los planos RM-PRM-92-
-1.A.1. y RM-PRM-95-CH.1.B.".
+i. Reemplázase en el primer inciso la expresión "el Plano RM-PRM-92-1.A.1" por la expresión "los planos RM-PRM-92- 1.A.1. y RM-PRM-95-CH.1.B.".
 ii. Agrégase el segundo nuevo inciso:
-En tanto no existan planes reguladores comunales en las
-comunas de Colina, Lampa y Til-Til, se establecen los
-siguientes antejardines mínimos:
+En tanto no existan planes reguladores comunales en las comunas de Colina, Lampa y Til-Til, se establecen los siguientes antejardines mínimos:
 - En áreas urbanizadas.
 A Carreteras de Acceso al Gran Santiago : 25 m.
 A Vías Intercomunales Principales : 20 m.
@@ -791,16 +415,11 @@ A Vías Intercomunales Principales : 35 m.
 A Vías Intercomunales : 20 m.
 Estos antejardines deberán ser reconocidos como mínimos por
 los planes reguladores comunales.
-Dichos distanciamientos deberán arborizarse en un 30% mínimo,
-según proyecto aprobado por la Dirección de Obras Municipales
-respectiva.".
-30. Modifícase el Cuadro 1 del Artículo 7.1.1.1, en la siguiente
-forma:
-i. Modifícase en las vías que se indican, los tramos, las
-comunas y los anchos mínimos entre L.O. de la siguiente
-forma:
+Dichos distanciamientos deberán arborizarse en un 30% mínimo, según proyecto aprobado por la Dirección de Obras Municipales respectiva.".
+30. Modifícase el Cuadro 1 del Artículo 7.1.1.1, en la siguiente forma:
+i. Modifícase en las vías que se indican, los tramos, las comunas y los anchos mínimos entre L.O. de la siguiente forma:
 Nº de Nombre de la vía Comuna Ancho Mín.
-Cod. (tramo) L.O. (m)
+Cod. (tramo)
 M 1 N. Carretera Panamericana
 Norte Ruta 5
 L. Comunal Norte de Til-Til Til-Til
@@ -830,7 +449,7 @@ Lo Barnechea-Carretera Colina 80
 Gral. Sn. Martín
 ii. Agréguese según orden de código las siguientes vías:
 Nº de Nombre de la vía Comuna Ancho Mín.
-Cod. (tramo) L.O. (m)
+Cod. (tramo)
 M 21 N Av. Radial Nororiente
 Av. A. Vespucio-Camino La Huechuraba
 Dormida Colina
@@ -863,8 +482,7 @@ M 26 N Av. La Laguna
 Carretera Panamericana
 Norte Ruta 5-Radial Lampa 60
 NorOriente
-31. Modifícanse los Cuadros del Artículo 7.1.1.2, en la siguiente
-forma:
+31. Modifícanse los Cuadros del Artículo 7.1.1.2, en la siguiente forma:
 i. Agréguese en el título del Cuadro 5, a continuación de
 Recoleta, las siguientes comunas: Colina, Lampa, Til-
 Til.
@@ -872,7 +490,7 @@ ii. Agréguese en las vías que se indican en el Cuadro 5, los
 tramos, comunas y anchos mínimos entre líneas oficiales,
 de la siguiente forma:
 Nº de Nombre de la vía Comuna Ancho Mín.
-Cod. (tramo) L.O. (m)
+Cod. (tramo)
 T 2 N San Luis
 Av. El Alfalfal-Estero Lampa
 Las Cruces Quilicura 30
@@ -885,7 +503,7 @@ Estero Las Cruces Quilicura 30
 iii. Agréguese en el Cuadro 5 según orden de código las
 siguientes vías:
 Nº de Nombre de la vía Comuna Ancho Mín.
-Cod. (tramo) L.O. (m)
+Cod. (tramo)
 C 12 N Costaneras
 Ferrocarril al Norte
 (Oriente y Poniente)
@@ -1213,7 +831,7 @@ Estación Central, la siguiente comuna: "Lampa".
 v. Agréguese en el Cuadro 8 según orden de código las
 siguientes vías
 Nº de Nombre de la vía Comuna Ancho Mín.
-Cod. (tramo) L.O. (m)
+Cod. (tramo)
 T 1 P CAMINO NOVICIADO NORTE
 Camino Noviciado-Camino Pudahuel
 Lampa Lampa 30
@@ -1243,24 +861,10 @@ Familiares de la comuna de Til-Til.".
 33. Agréguese al final del Artículo 7.1.4. Localización de
 Terminales de Locomoción Colectiva Urbana, el siguiente nuevo
 inciso:
-"En las comunas de Colina, Lampa y Til-Til, se entenderá por
-servicio urbano de transporte público de pasajeros aquel
-que permite el transporte de pasajeros tanto al interior de
-los centros poblados de esas comunas, como entre éstos y
-otros del área del presente Plan.".
-34. Agrégase al final del Artículo 7.2.2.1. Plantas de
-ratamiento de Aguas Servidas, el siguiente inciso:
-"En las comunas de Colina, Lampa y Til-Til, sin perjuicio de
-lo señalado en el Artículo 8.3.2.2., estas Plantas podrán
-instalarse en las Zonas de Interés Silvoagropecuario
-Exclusivo y en las Zonas de Interés Silvoagropecuario Mixto
-ISAM-5, con un informe previo favorable de la Secretaría
-Regional Ministerial Metropolitana de Agricultura y en las
-Zonas Urbanizables con Desarrollo Condicionado. En todos los
-casos se deberá dar cumplimiento a las exigencias señaladas
-en la Ley 19.300 y su Reglamento.
-35. Modifícase el Artículo 8.2.1.1. De Inundación, de la
-siguiente forma:
+"En las comunas de Colina, Lampa y Til-Til, se entenderá por servicio urbano de transporte público de pasajeros aquel que permite el transporte de pasajeros tanto al interior de los centros poblados de esas comunas, como entre éstos y otros del área del presente Plan.".
+34. Agrégase al final del Artículo 7.2.2.1. Plantas de ratamiento de Aguas Servidas, el siguiente inciso:
+"En las comunas de Colina, Lampa y Til-Til, sin perjuicio de lo señalado en el Artículo 8.3.2.2., estas Plantas podrán instalarse en las Zonas de Interés Silvoagropecuario Exclusivo y en las Zonas de Interés Silvoagropecuario Mixto ISAM-5, con un informe previo favorable de la Secretaría Regional Ministerial Metropolitana de Agricultura y en las Zonas Urbanizables con Desarrollo Condicionado. En todos los casos se deberá dar cumplimiento a las exigencias señaladas en la Ley 19.300 y su Reglamento.
+35. Modifícase el Artículo 8.2.1.1. De Inundación, de la siguiente forma:
 i. Reemplácese en el punto a.1.1. Recurrentemente
 Inundables, la expresión "en el Plano RM.PRM-92-1.A.:",
 por la expresión siguiente "en los planos RM-PRM-92-1.A.
@@ -1449,37 +1053,16 @@ Recurrente, a continuación de "Estero Lampa", lo
 siguiente: "y ramales, Estero Colina y ramales, Estero
 Chacabuco, Estero Santa Margarita, Estero Til-Til,
 Estero Polpaico".
-37. Agréguese en el tercer inciso del Artículo 8.2.2. Areas de
-Riesgo por Actividades Peligrosas, a continuación de la
-nómina la siguiente área de riesgo:
-"De Actividades Peligrosas en las comunas de Lampa y Til-
-Til.".
+37. Agréguese en el tercer inciso del Artículo 8.2.2. Areas de Riesgo por Actividades Peligrosas, a continuación de la nómina la siguiente área de riesgo:
+"De Actividades Peligrosas en las comunas de Lampa y Til- Til.".
 38. Agrégase el siguiente nuevo artículo:
-"Artículo 8.2.2.4 De Actividades Peligrosas en las comunas
-de Lampa y Til-Til.
-Corresponde a las áreas graficadas en el plano RM-PRM-95-CH-
-1.A., que permiten el uso de suelo de Actividades Peligrosas
-(ISAM-6).
-Además de lo dispuesto en el Artículo 8.3.2.2., se deberá
-cumplir con las siguientes condiciones de seguridad: la
-dimensión mínima de los terrenos, en que se emplacen estas
-actividades, deberá asegurar el control de los riesgos
-potenciales que ellas generen, al interior de sus deslindes.
-Asimismo, el estudio de riesgos correspondiente deberá
-establecer los distanciamientos necesarios de las
-instalaciones que alberguen dichas actividades, tanto a los
-deslindes como a las obras de infraestructura existentes en
-el predio o su periferia.".
-39. Modifícase el Artículo 8.3.1.1. Areas de Preservación
-Ecológica, de la siguiente forma:
-i. Reemplácese en el inciso octavo la expresión "la
-Pintana", por la expresión "La Pintana, El Humedal de
-Batuco y Chicauma, ubicados en la comuna de Lampa, y Cº
-El Roble y Cuesta La Dormida, ubicados en la comuna de
-Til-Til.";
-ii. Agréguese al final del Artículo 8.3.1.2. Areas de
-Protección Ecológica con desarrollo controlado
-(P.E.D.C.), las siguientes nuevas áreas:
+"Artículo 8.2.2.4 De Actividades Peligrosas en las comunas de Lampa y Til-Til.
+Corresponde a las áreas graficadas en el plano RM-PRM-95-CH- 1.A., que permiten el uso de suelo de Actividades Peligrosas (ISAM-6).
+Además de lo dispuesto en el Artículo 8.3.2.2., se deberá cumplir con las siguientes condiciones de seguridad: la dimensión mínima de los terrenos, en que se emplacen estas actividades, deberá asegurar el control de los riesgos potenciales que ellas generen, al interior de sus deslindes.
+Asimismo, el estudio de riesgos correspondiente deberá establecer los distanciamientos necesarios de las instalaciones que alberguen dichas actividades, tanto a los deslindes como a las obras de infraestructura existentes en el predio o su periferia.".
+39. Modifícase el Artículo 8.3.1.1. Areas de Preservación Ecológica, de la siguiente forma:
+i. Reemplácese en el inciso octavo la expresión "la Pintana", por la expresión "La Pintana, El Humedal de Batuco y Chicauma, ubicados en la comuna de Lampa, y Cº El Roble y Cuesta La Dormida, ubicados en la comuna de Til-Til.";
+ii. Agréguese al final del Artículo 8.3.1.2. Areas de Protección Ecológica con desarrollo controlado (P.E.D.C.), las siguientes nuevas áreas:
 Sector P.E.D.C..- 4. Según Plano RM-PRM-95-CH-1.A.
 Nombre Ubicación Comuna
 Los Litres Sector Casas de Chacabuco Colina
@@ -1518,78 +1101,40 @@ Cultural, Esparci-
 miento y Turismo.
 - Parcelas Agrorresi- 1.50 0.05
 denciales
-40. Reemplácese en el artículo 8.3.2. Areas de Interés
-Silvoagropecuario la expresión "el Plano RM-PRM-92-1.A." por
-la expresión "los Planos RM-PRM-92-1.A. y RM-PRM-95-CH.1.A.".
-41. Modifíquese el artículo 8.3.2.2. De Interés Silvoagropecuario
-Mixto (I.S.A.M.) de la siguiente forma:
-i. Reemplácese en el primer inciso la expresión "tres
-sectores" por la expresión "siete sectores";
+40. Reemplácese en el artículo 8.3.2. Areas de Interés Silvoagropecuario la expresión "el Plano RM-PRM-92-1.A." por la expresión "los Planos RM-PRM-92-1.A. y RM-PRM-95-CH.1.A.".
+41. Modifíquese el artículo 8.3.2.2. De Interés Silvoagropecuario Mixto (I.S.A.M.) de la siguiente forma:
+i. Reemplácese en el primer inciso la expresión "tres sectores" por la expresión "siete sectores";
 ii. Agréguese al final del artículo los siguientes sectores:
-"I.S.A.M. - 4. Sector Estero Colina, Sector Camino
-Lampa/Batuco y Sector Humedal de Batuco, de la comuna de
-Lampa.
+"I.S.A.M. - 4. Sector Estero Colina, Sector Camino Lampa/Batuco y Sector Humedal de Batuco, de la comuna de Lampa.
 En estos sectores se permitirán los siguientes usos de suelo:
-- actividades silvoagropecuarias y agroindustrias que
-procesen productos frescos;
-- extracción y procesamiento de minerales no metálicos
-aplicables a la construcción, explotados conforme a un
-Plan de Recuperación de Suelo.
-- plantas de macroinfraestructura energética y de
-telecomunicaciones;
+- actividades silvoagropecuarias y agroindustrias que procesen productos frescos;
+- extracción y procesamiento de minerales no metálicos aplicables a la construcción, explotados conforme a un Plan de Recuperación de Suelo.
+- plantas de macroinfraestructura energética y de telecomunicaciones;
 - equipamiento de seguridad excepto cárceles.
-"I.S.A.M. - 5. Sector Montenegro y Rungue en la comuna de
-Til-Til. Sector Casas de Chacabuco en la comuna de Colina.
+"I.S.A.M. - 5. Sector Montenegro y Rungue en la comuna de Til-Til. Sector Casas de Chacabuco en la comuna de Colina.
 En estos sectores se permitirán los siguientes usos de suelo:
-- actividades silvoagropecuarias y agroindustrias que
-procesen productos frescos;
-- extracción y procesamiento de minerales no metálicos
-aplicables a la construcción, explotados conforme a un
-Plan de Recuperación de Suelo.
-- plantas de macroinfraestructura sanitaria, energética y de
-telecomunicaciones;
+- actividades silvoagropecuarias y agroindustrias que procesen productos frescos;
+- extracción y procesamiento de minerales no metálicos aplicables a la construcción, explotados conforme a un Plan de Recuperación de Suelo.
+- plantas de macroinfraestructura sanitaria, energética y de telecomunicaciones;
 - equipamiento de cementerios y seguridad excepto cárceles.
-- actividades productivas de carácter industrial calificadas
-como molestas e inofensivas.
-- terminales o centros de distribución mayoristas y en
-general actividades complementarias a la vialidad y al
-transporte.
-En estos sectores, no obstante lo señalado en el tercer
-inciso de este artículo, no se permitirá loteos de parcelas
-agrorresidenciales, ni los conjuntos de viviendas sociales
-para campesinos establecidos en el Artículo 8.3.2 de la
-presente Ordenanza.
-I.S.A.M. - 6. Sector El Noviciado en la comuna de Lampa y
-Sector Los Ciruelos en la comuna de Til-Til.
+- actividades productivas de carácter industrial calificadas como molestas e inofensivas.
+- terminales o centros de distribución mayoristas y en general actividades complementarias a la vialidad y al transporte.
+En estos sectores, no obstante lo señalado en el tercer inciso de este artículo, no se permitirá loteos de parcelas agrorresidenciales, ni los conjuntos de viviendas sociales para campesinos establecidos en el Artículo 8.3.2 de la presente Ordenanza.
+I.S.A.M. - 6. Sector El Noviciado en la comuna de Lampa y Sector Los Ciruelos en la comuna de Til-Til.
 En estos sectores se permitirán los siguientes usos de suelo:
-- actividades silvoagropecuarias y agroindustrias que
-procesen productos frescos;
+- actividades silvoagropecuarias y agroindustrias que procesen productos frescos;
 - actividades de carácter peligroso.
-En estos sectores, no obstante lo señalado en el tercer
-inciso de este artículo, no se permitirá loteos de parcelas
-agrorresidenciales, ni los conjuntos de viviendas sociales
-para campesinos establecidos en el Artículo 8.3.2. de la
-presente Ordenanza.
-I.S.A.M. - 7. Sector El Noviciado en la comuna de Lampa y
-Sector La Maraguta en la comuna de Til-Til.
+En estos sectores, no obstante lo señalado en el tercer inciso de este artículo, no se permitirá loteos de parcelas agrorresidenciales, ni los conjuntos de viviendas sociales para campesinos establecidos en el Artículo 8.3.2. de la presente Ordenanza.
+I.S.A.M. - 7. Sector El Noviciado en la comuna de Lampa y Sector La Maraguta en la comuna de Til-Til.
 En estos sectores se permitirán los siguientes usos de suelo:
-- actividades silvoagropecuarias y agroindustrias que
-procesen productos frescos;
-- actividades deportivas, recreativas y de esparcimiento y
-turismo.
-En estos sectores, no obstante lo señalado en el tercer
-inciso de este artículo, no se permitirá loteos de parcelas
-agrorresidenciales.".
-42. Agrégase en el tercer inciso del Artículo 8.4 Areas de
-Resguardo de Infraestructura Metropolitana, la siguiente
-categoría:
+- actividades silvoagropecuarias y agroindustrias que procesen productos frescos;
+- actividades deportivas, recreativas y de esparcimiento y turismo.
+En estos sectores, no obstante lo señalado en el tercer inciso de este artículo, no se permitirá loteos de parcelas agrorresidenciales.".
+42. Agrégase en el tercer inciso del Artículo 8.4 Areas de Resguardo de Infraestructura Metropolitana, la siguiente categoría:
 "De Resguardo de Infraestructura de la Gran Minería.".
-43. Agrégase al final del Artículo 8.4.1. Areas de Resguardo de
-Infraestructura de Transporte y Comunicaciones, la siguiente
-categoría:
+43. Agrégase al final del Artículo 8.4.1. Areas de Resguardo de Infraestructura de Transporte y Comunicaciones, la siguiente categoría:
 "De Resguardo de Infraestructura Vial Metropolitana.".
-44. Modifíquese el Artículo 8.4.1.3. De Aeropuertos, Aeródromos y
-Radioayudas, de la siguiente forma:
+44. Modifíquese el Artículo 8.4.1.3. De Aeropuertos, Aeródromos y Radioayudas, de la siguiente forma:
 i. Agréguese a continuación del cuadro del segundo inciso,
 el siguiente nuevo inciso:
 "Además de los anteriores se reconocen y grafican en los
@@ -1618,39 +1163,17 @@ iv. Intercálase en el actual inciso séptimo, que pasa a ser
 el inciso octavo, a continuación de la palabra "Civil",
 la siguiente expresión "o en el Plano RM-PRM-95-CH-
 1.B.".
-45. Agrégase a continuación del artículo 8.4.1.3., el siguiente
-nuevo artículo:
-"Artículo 8.4.1.4. De Resguardo de Infraestructura Vial
-Metropolitana.
-"En el Area Restringida o Excluida al Desarrollo Urbano, se
-prohíbe a los propietarios de los predios colindantes con
-las vías de la Vialidad Metropolitana de las comunas de
-Colina, Lampa y Til-Til, ocupar las fajas medidas a cada lado
-de los cierros actuales o proyectados con construcciones que
-a futuro perjudiquen el ensanche de dichas vías. Dichas fajas
-tendrán los siguientes anchos:
+45. Agrégase a continuación del artículo 8.4.1.3., el siguiente nuevo artículo:
+"Artículo 8.4.1.4. De Resguardo de Infraestructura Vial Metropolitana.
+"En el Area Restringida o Excluida al Desarrollo Urbano, se prohíbe a los propietarios de los predios colindantes con las vías de la Vialidad Metropolitana de las comunas de Colina, Lampa y Til-Til, ocupar las fajas medidas a cada lado de los cierros actuales o proyectados con construcciones que a futuro perjudiquen el ensanche de dichas vías. Dichas fajas tendrán los siguientes anchos:
 - A Carreteras de Acceso al Gran Santiago : 50 m.
 - A Vías Intercomunales Principales : 35 m.
 - A Vías Intercomunales : 20 m.
-46. Agréguese al final del primer inciso de la letra b., del
-artículo 8.4.2. Plantas de Tratamiento de Aguas Servidas, a
-continuación de la expresión "Comuna de Maipú" la expresión
-"y la Planta de Tratamiento de Aguas Servidas del
-Alcantarillado de Colina, Comuna de Lampa.".
-47. Reemplácese el encabezado del cuadro contenido en el artículo
-8.4.3. De Resguardo de Infraestructura Energética, letra c.
-Plantas Generadoras de Electricidad: Termoeléctricas e
-Hidroeléctricas, por el siguiente:
-"En el presente Plan Metropolitano se consideran entre otras,
-las siguientes:
+46. Agréguese al final del primer inciso de la letra b., del artículo 8.4.2. Plantas de Tratamiento de Aguas Servidas, a continuación de la expresión "Comuna de Maipú" la expresión "y la Planta de Tratamiento de Aguas Servidas del Alcantarillado de Colina, Comuna de Lampa.".
+47. Reemplácese el encabezado del cuadro contenido en el artículo 8.4.3. De Resguardo de Infraestructura Energética, letra c.
+Plantas Generadoras de Electricidad: Termoeléctricas e Hidroeléctricas, por el siguiente:
+"En el presente Plan Metropolitano se consideran entre otras, las siguientes:
 48. Agrégase el siguiente nuevo Artículo 8.4.4.:
-"Artículo 8.4.4. De resguardo de Infraestructura de la Gran
-Minería".
-Corresponden a los terrenos colindantes a los mineraloductos,
-tranques de relaves y otras instalaciones de la Gran Minería,
-en los cuales las construcciones y edificaciones que se
-ejecuten deberán atenerse a proyectos aprobados por los
-organismos competentes.".
-4º Déjase sin efecto la Resolución Nº 10/02.02.97, del
-Gobierno Regional Metropolitano, no tramitada por la
-Contraloría General de la República.
+"Artículo 8.4.4. De resguardo de Infraestructura de la Gran Minería".
+Corresponden a los terrenos colindantes a los mineraloductos, tranques de relaves y otras instalaciones de la Gran Minería, en los cuales las construcciones y edificaciones que se ejecuten deberán atenerse a proyectos aprobados por los organismos competentes.".
+4º Déjase sin efecto la Resolución Nº 10/02.02.97, del Gobierno Regional Metropolitano, no tramitada por la Contraloría General de la República.
