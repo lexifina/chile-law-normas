@@ -1,0 +1,2 @@
+MODIFICA ORDENANZA COMUNAL SOBRE DERECHOS MUNICIPALES POR PERMISOS, CONCESIONES Y SERVICIOS
+Conchalí, 07 de Septiembre de 1988.- La Alcaldía de Conchalí decreto lo siguiente:
