@@ -1,0 +1,1 @@
+Artículo 71°.- Todas las naves que posean una estación de cualquier tipo, estarán sujetas a reconocimiento por parte de la Dirección General, la cual, mediante Resolución, designará a los Oficiales competentes para practicarlo.

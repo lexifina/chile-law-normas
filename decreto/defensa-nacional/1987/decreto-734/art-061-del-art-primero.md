@@ -1,0 +1,1 @@
+Artículo 61°.- Todas las radioestaciones bases están obligadas a atender servicio de seguridad, siempre que éste se dé en la frecuencia normal que utilice, y darán cuenta de inmediato de toda emergencia, por cualquier vía, a la Autoridad Marítima más cercana para que asuma el control.

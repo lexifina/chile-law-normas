@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO GENERAL DE RADIOCOMUNICACIONES DEL SERVICIO MOVIL MARITIMO
+Santiago, 7 de Agosto de 1987.- Hoy se decretó lo que sigue:
+Núm. 734.- Visto: Lo manifestado por la Comandancia en Jefe de la Armada en su Oficio Ordinario N° 12.600/17 de fecha 24 de Julio de 1987; lo informado por la Dirección General del Territorio Marítimo y de Marina Mercante; lo dispuesto en el artículo 3° letras a) y h) del D.F.L. N° 292, de 1953, en el Decreto Ley N° 2.222, de 1978 "Ley de Navegación", en el artículo 11 de la Ley N° 18.168 de 1982 "Ley General de Telecomunicaciones", y la facultad que me confiere el N° 8 del artículo 32 de la Constitución Política de la República de Chile, Decreto:

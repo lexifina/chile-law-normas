@@ -1,0 +1,1 @@
+Artículo 43°.- Mientras esté en la mar, será obligatorio anotar en el registro radioeléctrico la posición diaria del buque, en latitud y longitud, rumbo, velocidad y destino, en los horarios de 0800 y 2000 hora local.

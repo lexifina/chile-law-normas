@@ -1,0 +1,1 @@
+Artículo 11°.- Las naves nacionales mercantes y especiales y los artefactos navales, se regirán por los Convenios conforme a lo establecido en el artículo 2° y por las disposiciones del presente Reglamento.

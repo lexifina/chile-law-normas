@@ -1,0 +1,1 @@
+Artículo 28°.- Todo armador a quien se le autorice una radioestación base de VHF, fluvial o lacustre, estará obligado a mantener la escucha en el canal de llamada y socorro internacional (C-16), y prestará a otras naves todo el apoyo que sea necesario en caso de emergencia, informando a la Autoridad Marítima más cercana de lo actuado.
