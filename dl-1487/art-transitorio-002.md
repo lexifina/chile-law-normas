@@ -1,1 +1,1 @@
-Artículo segundo transitorio.- Mientras no se llenen por ascenso las vacantes en los cargos de Empleados Civiles creados en el presente decreto ley para el año 1977, auméntase transitoriamente en el mismo número de esas vacantes, los cargos de Empleados Civiles grado 13.
+ARTICULO 2° Mientras no se llenen por ascenso las vacantes en los cargos de Empleados Civiles creados en el presente decreto ley para el año 1977, auméntase transitoriamente en el mismo número de esas vacantes, los cargos de Empleados Civiles grado 13.
