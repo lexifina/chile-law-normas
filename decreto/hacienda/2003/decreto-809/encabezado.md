@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 47, DE 1997
+Núm. 809.- Santiago, 15 de septiembre de 2003.- Vistos: Lo dispuesto en el artículo 90 de la ley Nº 18.768, modificado por el artículo 1º de la ley Nº 19.135, el decreto con fuerza de ley Nº 120, de 1960; el decreto ley Nº 1.298, de 1975, y la ley Nº18.851, el decreto supremo Nº 47, de Hacienda, de fecha 20 de enero de 1997; lo propuesto por Polla Chilena de Beneficencia S.A. en su oficio Nº 905, de fecha 30 de julio de 2003, y las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile, dicto el siguiente,
+D e c r e t o:
