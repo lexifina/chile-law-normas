@@ -1,0 +1,1 @@
+Artículo único. Se autoriza la inversion de la suma de cincuenta mil ochocientos cincuenta i dos pesos sesenta i siete centavos en la continuacion de los trabajos de reconstruccion del edificio del Congreso Nacional.
