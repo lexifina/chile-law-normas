@@ -1,0 +1,4 @@
+LEY NUM. 15.553
+CONCEDE A DON JUAN BAUTISTA PAREDES EL DERECHO A RELIQUIDAR SU ACTUAL PENSION DE RETIRO EN LAS CONDICIONES QUE SEÑALA
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
