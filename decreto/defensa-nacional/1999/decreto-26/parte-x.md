@@ -1,0 +1,1 @@
+Nómbrase, a contar del 13 de mayo de 1999, Subsecretario de Guerra, al Sr. Carlos Eugenio Oscar Mackenney Urzúa, RUN Nº 6.373.670-8, quien por razones de buen servicio asumirá de inmediato sus funciones.
