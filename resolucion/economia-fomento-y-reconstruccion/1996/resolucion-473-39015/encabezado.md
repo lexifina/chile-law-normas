@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 473 exento.- Santiago, 25 de septiembre de 1996.- Vistos: Estos antecedentes, el oficio N° 12062-400 de 06 de Agosto de 1996 del Instituto Nacional de Normalización; el oficio N° 5149 de 13 de Agosto de 1996 de esta Subsecretaría; lo informado por el señor Director Nacional del Servicio Nacional del Consumidor mediante el Ord.: N° 4287 de 13 de Septiembre de 1996; lo dispuesto en el D.F.L. N° 88 de Hacienda de 1953 y lo previsto en el párrafo VI del artículo 1° de la Ley N° 16.436 y en la Resolución N° 55 de la Contraloría General de la República.
+R e s u e l v o:
