@@ -1,32 +1,108 @@
-1º Fíjanse al interior de la zona urbana de la comuna de Viña del Mar, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural con destino a la comuna de Valparaíso:
-a) Servicios provenientes de las provincias de San Felipe, Los Andes y Quillota que utilizan la Ruta 60 CH (vía Camino Internacional o Ruta Torquemada):
+1º Fíjanse al interior de la zona urbana de la comuna de Viña del Mar, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural con destino a la comuna de Valparaíso: a) Servicios provenientes de las provincias de San
+Felipe, Los Andes y Quillota que utilizan la Ruta 60 CH
+(vía Camino Internacional o Ruta Torquemada):
 Ingreso:
-Ruta 60 CH - Rotonda Santa Julia - Camino Internacional - Av. Alessandri - Av. Benidorm - Av. Libertad - Av. 1 Norte - Puente Casino - Av. Marina - Caleta Abarca - Av. Escuadra Libertadora - Av. España (límite comunal).
+Ruta 60 CH - Rotonda Santa Julia - Camino Internacional
+- Av. Alessandri - Av. Benidorm - Av. Libertad - Av. 1
+Norte - Puente Casino - Av. Marina - Caleta Abarca - Av.
+Escuadra Libertadora - Av. España (límite comunal).
 Salida:
-Av. España (límite comunal) - Alvares - Quinta - Errázuriz - Plaza Grove - Plaza Sucre - Av. Valparaíso - Plaza J. Fco. Vergara - Arlegui - Latorre - Puente Libertad - Av. Benidorm - Av. Alessandri - Camino Internacional - Rotonda Santa Julia - Ruta 60 CH (límite comunal).
-b) Servicios provenientes de la provincia de Petorca y/o comunas de Quintero y Puchuncaví que utilizan la Ruta F-30E:
+Av. España (límite comunal) - Alvares - Quinta -
+Errázuriz - Plaza Grove - Plaza Sucre - Av. Valparaíso -
+Plaza J. Fco. Vergara - Arlegui - Latorre - Puente
+Libertad - Av. Benidorm - Av. Alessandri - Camino
+Internacional - Rotonda Santa Julia - Ruta 60 CH (límite
+comunal).
+b) Servicios provenientes de la provincia de Petorca y/o
+comunas de Quintero y Puchuncaví que utilizan la Ruta
+F-30E:
 Ingreso:
-Ruta F-30E (límite comunal) - Ruta 60 CH - Rotonda Santa Julia - Camino Internacional - Av. Alessandri - Av. Benidorm - Av. Libertad - Av. 1 Norte - Puente Casino -
+Ruta F-30E (límite comunal) - Ruta 60 CH - Rotonda Santa
+Julia - Camino Internacional - Av. Alessandri - Av.
+Benidorm - Av. Libertad - Av. 1 Norte - Puente Casino -
 Av. Marina - Caleta Abarca - Av. Escuadra Libertadora -
 Av. España (límite comunal).
 Salida:
-Av. España (límite comunal) - Alvares - Quinta - Errázuriz - Plaza Grove - Plaza Sucre - Av. Valparaíso - Plaza J. Fco. Vergara - Arlegui - Latorre - Puente Libertad - Av. Benidorm - Av. Alessandri - Camino Internacional - Rotonda Santa Julia - Ruta 60 CH (límite comunal).
-c) Servicios que ingresen desde la comuna de Quilpué utilizando la Ruta 62-CH (Camino Troncal):
+Av. España (límite comunal) - Alvares - Quinta -
+Errázuriz - Plaza Grove - Plaza Sucre - Av. Valparaíso -
+Plaza J. Fco. Vergara - Arlegui - Latorre - Puente
+Libertad - Av. Benidorm - Av. Alessandri - Camino
+Internacional - Rotonda Santa Julia - Ruta 60 CH (límite
+comunal).
+c) Servicios que ingresen desde la comuna de Quilpué
+utilizando la Ruta 62-CH (Camino Troncal):
 Ingreso:
-Camino Troncal (límite comunal) - Av. 1 Norte - Puente Casino - Av. Marina - Caleta Abarca - Av. Escuadra Libertadora - Av. España (límite comunal).
+Camino Troncal (límite comunal) - Av. 1 Norte - Puente
+Casino - Av. Marina - Caleta Abarca - Av. Escuadra
+Libertadora - Av. España (límite comunal).
 Salida:
-Av. España (límite comunal) - Puente Capuchinos - Caleta Abarca - Av. Marina - Puente Ecuador - 1 Norte - Camino Troncal (límite comunal).
-2º Fíjanse al interior de la zona urbana de la comuna de Viña del Mar, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural provenientes de la provincia de Petorca y/o comunas de Quintero y Puchuncaví, para ingresar o salir del terminal rodoviario ubicado en Av. Valparaíso Nº 1050 en la comuna de Viña del Mar:
+Av. España (límite comunal) - Puente Capuchinos - Caleta
+Abarca - Av. Marina - Puente Ecuador - 1 Norte - Camino
+Troncal (límite comunal).
+2º Fíjanse al interior de la zona urbana de la
+comuna de Viña del Mar, los siguientes trazados que
+deberán utilizar los servicios de locomoción colectiva
+rural provenientes de la provincia de Petorca y/o
+comunas de Quintero y Puchuncaví, para ingresar o salir
+del terminal rodoviario ubicado en Av. Valparaíso Nº
+1050 en la comuna de Viña del Mar:
 Ingreso:
-Ruta F-30E (límite comunal) - Ruta 60 CH - Rotonda Santa Julia - Camino Internacional - Av. Alessandri - Av. Benidorm - Av. Libertad - Puente Libertad - Plaza José Fco. Vergara - Av. Valparaíso - Terminal.
+Ruta F-30E (límite comunal) - Ruta 60 CH - Rotonda Santa
+Julia - Camino Internacional - Av. Alessandri - Av.
+Benidorm - Av. Libertad - Puente Libertad - Plaza José
+Fco. Vergara - Av. Valparaíso - Terminal.
 Salida:
-Terminal Rodoviario - Pasaje San Luis - Crucero - Av. Marina - Puente Mercado - Av. 1 Norte - Av. Libertad -
-Av. Benidorm - Subida Alessandri - Camino Internacional - Rotonda Santa Julia - Ruta 60 CH - Ruta - F 30E (límite comunal) o bien Terminal Rodoviario - Pasaje San Luis - Crucero - Av. Marina - Puente Mercado - 5 Oriente - Quillota - Calle Uno - Subida Santa Inés - Camino Internacional - Rotonda Santa Julia - Ruta 60 CH - Ruta F30-E (límite comunal).
-3º Fíjanse al interior de la zona urbana de la comuna de Viña del Mar, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural provenientes de las provincias de San Felipe, Los Andes y Quillota, para ingresar o salir del terminal rodoviario ubicado en Av. Valparaíso Nº 1050 en la comuna de Viña del Mar.
+Terminal Rodoviario - Pasaje San Luis - Crucero - Av.
+Marina - Puente Mercado - Av. 1 Norte - Av. Libertad -
+Av. Benidorm - Subida Alessandri - Camino Internacional
+- Rotonda Santa Julia - Ruta 60 CH - Ruta - F 30E
+(límite comunal) o bien Terminal Rodoviario - Pasaje San
+Luis - Crucero - Av. Marina - Puente Mercado - 5 Oriente
+- Quillota - Calle Uno - Subida Santa Inés - Camino
+Internacional - Rotonda Santa Julia - Ruta 60 CH - Ruta
+F30-E (límite comunal).
+3º Fíjanse al interior de la zona urbana de la
+comuna de Viña del Mar, los siguientes trazados que
+deberán utilizar los servicios de locomoción colectiva
+rural provenientes de las provincias de San Felipe, Los
+Andes y Quillota, para ingresar o salir del terminal
+rodoviario ubicado en Av. Valparaíso Nº 1050 en la
+comuna de Viña del Mar.
 Ingreso:
-Ruta 60 CH - Rotonda Santa Julia - Camino Internacional - Av. Alessandri - Av. Benidorm - Av. Libertad - Puente Libertad - Plaza José Fco. Vergara - Av. Valparaíso - Terminal Rodoviario.
+Ruta 60 CH - Rotonda Santa Julia - Camino Internacional
+- Av. Alessandri - Av. Benidorm - Av. Libertad - Puente
+Libertad - Plaza José Fco. Vergara - Av. Valparaíso -
+Terminal Rodoviario.
 Salida:
-Terminal Rodoviario - Pasaje San Luis - Crucero - Av. Marina - Puente Mercado - Av. 1 Norte - Av. Libertad -
-Av. Benidorm - Subida Alessandri - Camino Internacional - Rotonda Santa Julia - Ruta 60 CH, o bien Terminal - Pasaje San Luis - Crucero - Av. Marina - Puente Mercado - 5 Oriente - Quillota - Calle Uno - Subida Santa Inés - Camino Internacional - Rotonda Santa Julia - Ruta 60 CH.
-4º La presente resolución entrará en vigencia a partir del 1 de enero de 2003.
-5º Carabineros de Chile e inspectores fiscales y municipales fiscalizarán el fiel cumplimiento de la presente resolución.
+Terminal Rodoviario - Pasaje San Luis - Crucero - Av.
+Marina - Puente Mercado - Av. 1 Norte - Av. Libertad -
+Av. Benidorm - Subida Alessandri - Camino Internacional
+- Rotonda Santa Julia - Ruta 60 CH, o bien Terminal -
+Pasaje San Luis - Crucero - Av. Marina - Puente Mercado
+- 5 Oriente - Quillota - Calle Uno - Subida Santa Inés -
+Camino Internacional - Rotonda Santa Julia - Ruta 60 CH.
+4º.- Los servicios de locomoción colectiva rural
+provenientes de la provincia de Quillota, que inicien o
+terminen sus servicios desde el recinto ubicado en calle
+Alvares Nº1338 de Viña del Mar, deberán utilizar al
+interior de la zona urbana de la comuna de Viña del Mar,
+los siguientes trazados:
+Ingreso:
+Ruta 60 CH-Rotonda Santa Julia - Camino Internacional -
+Subida Alessandri - Av. Benidorm - Av. Libertad - Puente
+Libertad - Plaza Latorre - Pza. José Fco. Vergara
+- Av. Valparaíso - Simón Bolívar - Alvares - Recinto.
+Egreso:
+Recinto - Alvares - Sucre - Bohn - Quillota- Av. Marina
+- Puente Mercado - Av. 1 Norte - Av. Libertad - Av.
+Benidorm - Subida Alessandri - Camino Internacional -
+Rotonda Santa Julia - Ruta 60 CH; o bien, Recinto -
+Alvares - Sucre - Bohn - Quillota - Av. Marina
+- Puente Mercado - 5 Oriente - Quillota - Calle Uno -
+Subida Santa Inés - Camino Internacional- Rotonda Santa
+Julia - Ruta 60 CH.
+5º La presente resolución entrará en vigencia a
+partir del 1 de enero de 2003.
+6º Carabineros de Chile e inspectores fiscales y
+municipales fiscalizarán el fiel cumplimiento de la
+presente resolución.
