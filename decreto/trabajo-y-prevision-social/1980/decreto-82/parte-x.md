@@ -1,0 +1,3 @@
+Desígnase a don Sergio Pizarro Contreras, Secretario General de la Caja de previsión social de los Empleados Municipales de Santiago, como Fiscal de la Institución a contar del 5 de Septiembre de 1980, en carácter de suplente, mientras el titular, don Luis Guillermo Vásquez Ubeda, hace uso de su feriado legal.
+Impútese el mayor gasto que demanda el presente decreto al Item correspondiente del Presupuesto vigente de la Caja de Previsión Social de las Empleados Municipales de Santiago.
+Por razones de buen servicio, la persona designada asumirá sus funciones de inmediato a contar de la fecha que se indica.
