@@ -1,0 +1,1 @@
+Ordénase al Servicio de Salud del Ambiente de la Región Metropolitana emitir las Guías de Requerimientos a que se refiere el Art. 6.1.3. de la Ordenanza del Plan Regulador Metropolitano de Santiago, en su texto vigente, que regula el descongelamiento de industrias existentes, en un plazo no superior a 15 días hábiles contados desde la publicación de la presente resolución.
