@@ -1,0 +1,1 @@
+Llámase a licitación pública para el otorgamiento de una concesión para la operación de establecimientos de revisión técnica y verificación de emisiones contaminantes de vehículos motorizados en la Región Metropolitana, de acuerdo a las condiciones, plazos y requisitos que se especificarán en las Bases de Licitación respectivas.
