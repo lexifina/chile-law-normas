@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese a don Manuel Jesus Ramírez de Arellano, en atencion a los servicios que ha prestado a la administracion pública, el derecho para jubilar con una pension de tres mil setecientos cincuenta pesos ($ 3,750) anuales, equivalente al 75% del sueldo asignado al empleo de Intendente de Valdivia.
