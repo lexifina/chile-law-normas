@@ -1,4 +1,4 @@
-"Artículo único.- Reemplazase la ley 7.205, de 24 de julio de 1942, que creó el Colegio de Farmacéuticos de Chile, por la siguente:
+"ARTICULO UNICO Reemplázase la ley 7.205, de 24 de julio de 1942, que creó el Colegio de Farmacéuticos de Chile, por la siguiente:
 TITULO I De la Constitución, finalidades y patrimonio
 TITULO II Del Consejo General y de los Consejos Regionales
 TITULO III De las Funciones y Atribuciones de los Consejos
