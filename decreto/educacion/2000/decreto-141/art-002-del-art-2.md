@@ -17,3 +17,4 @@ d) Coordinar y supervisar la aplicación del Programa en las escuelas, a nivel n
 * supervisión y monitoreo de las actividades de capacitación y asistencia técnica;
 * diseño e implementación de estrategias y actividades para incentivar y facilitar la donación de recursos privados a escuelas que deseen incorporarse al Programa con equipamiento propio; y
 * administración y coordinación de los procesos de selección, incorporación y permanencia de las escuelas en el Programa.
+e) Proporcionar, a las escuelas beneficiarias, asistencia técnica pedagógica y en gestión, a objeto que éstas puedan ofrecer a la comunidad educativa, la capacitación necesaria para acceder y utilizar las tecnologías de información.
