@@ -1,0 +1,1 @@
+Artículo 3.- Desaféctase de su calidad de Declaratoria de Uso Público los terrenos que se señalan comprendidos en el polígono cerrado I-J-K-I; asimilando sus Usos de Suelos Permitidos y Prohibidos y Normas Específicas a la zona inmediatamente adyacente individualizada como M-1, definida en la Ordenanza Local del Plan Regulador Comunal de Puerto Montt.
