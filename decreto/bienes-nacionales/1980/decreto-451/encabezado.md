@@ -1,0 +1,4 @@
+ESTABLECE LIMITES DEL SECTOR "OCOA" DEL PARQUE NACIONAL LA CAMPANA
+Núm. 451.- Santiago, 7 de Noviembre de 1980.- Vistos estos antecedentes; lo informado por el Departamento de Bienes Nacionales en oficio Nº 2314, de 10 de Octubre y por el Ministerio de Agricultura en oficio Nº 597, de 22 de Julio, ambos de 1980; la ley número 16.699 de 1967 que declaró Parque Nacional el cerro denominado La Campana de la comuna de La Calera, provincia de Quillota, V Región de Valparaíso; en virtud de lo dispuesto en los artículos 1º y 21º del D.L. N° 1.939 de 1977; y
+Considerando: Que el "Parque Nacional La Campana" comprende dentro de su superficie el sector denominado "Ocoa", cuyos deslindes es necesario fijar, teniendo como referencia la Carta "La Calera" (3245-7100), Sección "E" Nº 42 del Levantamiento Aerofotogramétrico. Escala 1:50.000, elaborada por el Instituto Geográfico Militar,
+Decreto:
