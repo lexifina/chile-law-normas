@@ -1,1 +1,0 @@
-Artículo 185. El derecho que establece el inciso final del artículo anterior se concede también al dueño del predio superior dentro de éste, pero sin hacer más gravosa la servidumbre que puede soportar el predio inferior.
