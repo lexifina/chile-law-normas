@@ -1,0 +1,10 @@
+1º Autorízase provisionalmente el uso de sistemas modulares de cilindros de gas natural comprimido (GNC), como también sus sistemas de compresión, transporte por carretera y descompresión, para alimentación a pueblos o industrias, los que deberán cumplir con los siguientes requisitos:
+a) Tanto los módulos compuestos de cilindros de GNC, como los sistemas de compresión, transporte y descompresión de gas natural, deberán traer los certificados de conformidad respectivos del conjunto y de los equipos más importantes.
+b) El sistema modular de cilindros de GNC deberá
+cumplir con la norma argentina Enargas, ET-ENRG-GD-Nº3, del año 1999, Especificación técnica para equipos paquetizados y encasetados para compresión y almacenamiento de GNC, que no requieren muro perimetral, u otra norma internacional aprobada por SEC; como asimismo, los cilindros deberán ser certificados de acuerdo con los requisitos establecidos en los protocolos de análisis y ensayos respectivos.
+c) El sistema de compresión deberá cumplir con la norma NCh 2110 Of. 98, Gas natural comprimido. Estaciones surtidoras de GNC - Requisitos mínimos de seguridad.
+El sistema de descompresión, en lo que corresponda, deberá cumplir con esta misma norma de seguridad.
+d) El sistema de transporte de los módulos de GNC, cumplirá con el Proyecto de especificación técnica de sistemas de transporte de módulos contenedores de GNC, Nº ESPGNP 19/95, revisión del 20.11.98 del Instituto del Gas Argentino, u otra norma internacional aceptada por SEC.
+2º En una primera etapa, sólo podrán operar como propietario las empresas distribuidoras de gas natural, en las que quedará radicada exclusivamente la responsabilidad del uso de estos sistemas modulares.
+3º Además, la instalación de cualquier módulo o grupos de módulos para abastecer una red de distribución de un pueblo o ciudad, deberá contar con la concesión de distribución respectiva.
+4º La autorización que se otorga por este acto podrá ser modificada y tendrá vigencia transitoria hasta que se dicten las normas chilenas sobre la materia.
