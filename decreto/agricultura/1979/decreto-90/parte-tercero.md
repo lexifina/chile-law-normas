@@ -1,0 +1,1 @@
+Tercero: El Instituto Nacional de Normalización deberá enviar tres ejemplares de dichas normas debidamente certificada su conformidad con el texto Oficial, a la Contraloría General de la República, y además proporcionar gratuitamente el mismo número de ejemplares a los organismos fiscales y semifiscales que tengan relación con la materia de que se trata.
