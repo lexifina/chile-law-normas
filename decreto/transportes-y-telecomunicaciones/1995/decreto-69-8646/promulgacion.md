@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- CARLOS FIGUEROA SERRANO, Vicepresidente de la República.- Narciso Irureta Aburto, Ministro de Transportes y Telecomunicaciones.- Sergio Molina Silva, Ministro de Educación.- Carlos Mladinic Alonso, Ministro de Economía, Fomento y Reconstrucción subrogante.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Patricia Muñoz Villela, Jefe Depto. Administrativo.
