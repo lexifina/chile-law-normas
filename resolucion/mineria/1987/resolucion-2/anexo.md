@@ -1,0 +1,6 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica Cursa con alcance la resolución N° 2, de 1987, de la Subsecretaría de Minería
+N° 30.151.- Santiago, 17 de Noviembre de 1987.
+Esta Contraloría General ha tomado razón del documento de la suma, que delega en los Secretarios Regionales Ministeriales de Minería las facultades y atribuciones que indica, por cuanto se ajusta a derecho, sin perjuicio de lo cual cumple con hacer presente que como en virtud del artículo 91 del DFL N° 338, de 1960, los permisos sin goce de remuneraciones a que se refiere el artículo 1°, letra g), de este instrumento, corresponde resolverlos a la autoridad que deba hacer el nombramiento, en la especie es necesario entender que la facultad delegada sólo concierne a los permisos del personal cuya designación o contratación compete al Jefe Superior del Servicio, con arreglo al artículo 377 del citado ordenamiento, sin extenderse, por ende, a los de aquellos funcionarios que son nombrados por el Presidente de la República.
+Con el alcance que antecede se ha dado curso a la resolución del epígrafe.
+Transcríbase a la División de Toma de Razón y Registro.- Saluda atentamente a Ud.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Subsecretario de Minería Presente
