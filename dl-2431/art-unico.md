@@ -1,0 +1,2 @@
+Artículo único.- Reconócese, por gracia, a doña María Teresa Heuck Blanco, para todos los efectos legales, el tiempo servido entre el 5 de Enero y el 5 de Mayo de 1953; 16 de Junio y el 15 de Julio de 1953; 1º de Marzo y el 30 de Marzo de 1954, y entre el 1º de Junio de 1954 y el 31 de Mayo de 1955.
+Las imposiciones correspondientes a dichos períodos serán de cargo de la interesada y la Caja Nacional de Empleados Públicos y Periodistas procederá a recibirlas.
