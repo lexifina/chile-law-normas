@@ -1,0 +1,1 @@
+Artículo primero.- En atencion a los servicios prestados al país por el teniente-coronel asimilado don Erich Herrmann, concédese por gracia, a su viuda e hija, por una sola vez, una asignacion de diez mil marcos.
