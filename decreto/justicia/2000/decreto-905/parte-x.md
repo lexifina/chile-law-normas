@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Santuario San Sebastián de Talca", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 23 de noviembre de 1999, otorgada ante el Notario Público de Talca, don Ignacio Vidal Domínguez.
