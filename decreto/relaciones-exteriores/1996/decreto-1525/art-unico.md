@@ -1,0 +1,1 @@
+Artículo Unico.- Promúlgase el Acuerdo Complementario al Acuerdo Básico de Cooperación Económica, Industrial, Científico-Tecnológica, Técnica y Cultural, suscrito entre los gobiernos de la República de Chile y de la República Italiana el 17 de octubre de 1996; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
