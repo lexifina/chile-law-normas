@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente Reglamento a las Direcciones, Departamentos y Oficinas Municipales y, hecho, archívese.- Gonzalo Duarte Leiva, Alcalde.- Dina Castillo González, Secretaria Municipal.
