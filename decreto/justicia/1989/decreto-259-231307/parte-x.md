@@ -1,0 +1,1 @@
+Los notarios que al 1º de Marzo del presente año se desempeñen a la vez como Conservadores, por no existir estos últimos en la respectiva jurisdicción, continuarán cumpliendo estas funciones, considerándose ambos cargos como uno solo para todos los efectos legales.
