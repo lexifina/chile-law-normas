@@ -1,0 +1,5 @@
+DECLARA PROCEDENCIA DEL CREDITO FISCAL QUE INDICA Núm. 166.- Santiago, 10 de Marzo de 1992.- Vistos: lo dispuesto en el inciso segundo del artículo 21 del decreto ley N° 910, de 1975, modificado por el artículo 1° de la ley N° 18.768; lo informado por el Servicio de Impuestos Internos por oficio ORD. N° 533, de 6 de febrero de 1992, y demás antecedentes acompañados, y artículo 32, N° 8, de la Constitución Política de la República de Chile, y
+Considerando:
+Que el Cuerpo de Bomberos aparece expresamente nominado en el inciso segundo del artículo 21 del decreto ley N° 910, de 1975, entre las instituciones a las cuales se hace extensiva por la ley la aplicación del beneficio establecido en el inciso primero del aludido artículo;
+Que el inmueble cuya construcción se ha contratado sirve para cumplir los fines propios del Cuerpo de Bomberos, a que se atiene la norma legal invocada para determinar la procedencia del crédito especial que ella establece, y
+Que el contrato acompañado es un contrato de construcción a suma alzada, de aquellos a que se refiere el inciso segundo del artículo 21 del decreto ley N° 910, de 1975, para el otorgamiento del beneficio, Decreto:
