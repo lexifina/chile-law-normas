@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese por una vez en el Diario Oficial a costa del interesado.- Jaime Lavín Fariña, General de Brigada Aérea, Intendente Regional.- Ricardo Fontecilla Gallardo, Secretario Abogado Subrogante, Intendencia Regional Décima Región.
