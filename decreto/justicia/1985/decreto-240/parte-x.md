@@ -1,0 +1,1 @@
+Desígnase al señor Miguel Ibáñez Barceló, Abogado, como miembro del Tribunal Constitucional, a contar del 11 de Marzo de 1985, en reemplazo del Abogado señor José Vergara Vicuña, quien cesó en su cargo desde el 10 de Marzo del año en curso.
