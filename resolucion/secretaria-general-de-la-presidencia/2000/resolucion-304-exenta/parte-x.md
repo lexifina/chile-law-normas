@@ -1,0 +1,6 @@
+1.- Dése inicio al proceso de revisión, reformulación y actualización del Plan de Prevención y Descontaminación Atmosférica (PPDA) para la Región Metropolitana, contenido en el decreto supremo Nº 16 de 1998, del Ministerio Secretaría General de la Presidencia.
+La zona del territorio en el cual se aplicará el plan revisado corresponde la determinada en el decreto supremo Nº 131 de 1997, del Ministerio Secretaría General de la Presidencia.
+2.- Fíjase como fecha límite de recepción de antecedentes el día número 30 contado desde la publicación en el Diario Oficial de la presente resolución. Cualquier persona, hasta la fecha indicada, podrá aportar antecedentes técnicos, científicos, sociales y económicos respecto de la reformulación y actualización del PPDA. Dichos antecedentes deberán entregarse por escrito a la Comisión Nacional del Medio Ambiente o a la Comisión Regional del Medio Ambiente de la Región Metropolitana.
+3.- Solicítase informe sobre la revisión, reformulación y actualización del plan a la Comisión Regional del Medio Ambiente de la Región Metropolitana.
+4.- Fórmese un expediente para la tramitación del proceso de reformulación y actualización del PPDA.
+5.- Publíquese la presente resolución en el Diario Oficial, y además en un diario o periódico de circulación nacional y regional el día domingo siguiente a su publicación en el Diario Oficial.
