@@ -1,0 +1,3 @@
+Artículo 13°._ Los fondos del Servicio de Bienestar, deberán depositarse en una Cuenta Subsidiaria de la Cuenta Unica Fiscal en el Banco del Estado de Chile, y de ella sólo se podrá girar cuando la orden de pago lleva la firma del Jefe del Servicio de Bienestar y la de un Contador de la Junta.
+En ausencia de algunos de ellos firmarán sus reemplazantes.
+Las personas anteriormente señaladas, así como también, aquellos funcionarios de la Junta que en razón del cargo que desempeñan les corresponde dirigir o tener a su cargo la administración del Servicio de Bienestar, estarán obligados a rendir las cauciones que se indican en el artículo 7° del D.S. N° 722, de 1955, del ex-Ministerio de Salud Pública y Previsión Social.

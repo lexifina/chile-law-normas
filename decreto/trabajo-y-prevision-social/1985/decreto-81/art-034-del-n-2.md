@@ -1,0 +1,1 @@
+Artículo 34°._ En los casos que ambos cónyuges sean afiliados al Servicio, solamente uno de ellos podrá solicitar, respecto de los hijos comunes, los beneficios a que se refiere el presente Reglamento.
