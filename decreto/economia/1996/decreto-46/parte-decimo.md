@@ -1,0 +1,1 @@
+Artículo décimo.- La Superintendencia de Electricidad y Combustibles deberá archivar una copia de los planos de servidumbres señalados en el artículo 8° de este decreto, como asimismo de los planos generales de las obras, de las memorias explicativas de las mismas y de los demás antecedentes técnicos, que pasan a formar parte del presente decreto.
