@@ -1,0 +1,4 @@
+1º Nómbrase, en calidad de titular, a contar del 17 de septiembre de 1998, como Director Nacional de la Corporación Nacional de Desarrollo Indígena (Conadi), grado 2º EUR, a don Rodrigo Mario González López, Rut Nº 5.644.295-2.
+2º Sin perjuicio del nombramiento que por el presente decreto se dispone, Dn. Rodrigo Mario González López conservará el cargo de Directivo (subdirector), grado 4º EUR, del cual es titular en el Ministerio Secretaría General de la Presidencia, percibiendo sólo las remuneraciones correspondientes al de Director Nacional de Conadi.
+3º El funcionario indicado asumirá sus funciones de Director Nacional de inmediato, por razones de buen servicio.
+4º Impútese el gasto que demanda el presente decreto al Subtítulo 21-01-001 del presupuesto vigente de la Corporación Nacional de Desarrollo Indígena.
