@@ -1,0 +1,1 @@
+Créase en la comuna de Colina, provincia de Chacabuco, Región Metropolitana de Santiago, un establecimiento penal que se denominará "Centro de Readaptación Social de Colina", cuya dirección y administración corresponderá a Gendarmería de Chile.
