@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional para la Comunicación Integral", pudiendo emplear como denominación abreviada "Fundación FECI" o también la sigla "FECI", con domicilio en la provincia Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de julio de 2002 y 18 de febrero de 2003, otorgadas en la Notaría Pública de don Humberto Santelices Narducci, de Santiago.
