@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº268 EXENTO, DE 1995
+Núm. 509 exento.- Santiago, 27 de noviembre de 1998.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca; lo dispuesto en el artículo 32 Nº8 de la Constitución Política de la República; el D.F.L. Nº5; la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº654, de 1994, del Ministerio del Interior; la resolución Nº520, de 1996, de la Contraloría General de la República; el decreto exento Nº268 de 1995, del Ministerio de Economía, Fomento y Reconstrucción; la comunicación previa al Consejo Zonal de Pesca de la III y IV Regiones.
+D e c r e t o:
