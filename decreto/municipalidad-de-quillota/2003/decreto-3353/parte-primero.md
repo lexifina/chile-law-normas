@@ -1,0 +1,1 @@
+Primero: Déjase sin efecto el decreto alcaldicio Nº1.647 de fecha 5 junio de 2003, que aprueba el "Reglamento Regulatorio del Registro Público de Entidades que Reciben Transferencias, Subvenciones o Donaciones de la Ilustre Municipalidad de Quillota".

@@ -1,0 +1,1 @@
+Artículo 9º: La Dirección de Administración y Finanzas deberá efectuar la inscripción del municipio en todas las Entidades Fiscales que le aportan recursos para lo cual será asesorada por la Secretaría Comunal de Planificación, el Departamento de Salud Municipal, el Departamento de Educación Municipal y Dirección de Desarrollo Comunitario.

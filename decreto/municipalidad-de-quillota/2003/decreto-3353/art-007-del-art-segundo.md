@@ -1,0 +1,1 @@
+Artículo 7º: La información del "Registro Público de Entidades que reciben Transferencias, Subvenciones o Donaciones de la Municipalidad de Quillota", deberá ser remitida a la Subsecretaría de Desarrollo Regional y Administrativo del Ministerio de Interior, dentro del 1er trimestre de 2004 por primera vez, y durante el 1er trimestre de cada año en lo sucesivo.
