@@ -1,0 +1,1 @@
+Artículo primero.- En relación al personal docente y no docente que actualmente presta servicios para el Liceo Experimental Manuel de Salas, la Universidad de Chile dictará las normas necesarias para la contratación de dicho personal en iguales condiciones a las actualmente existentes, conservando dicho personal sus beneficios, antigüedad y remuneraciones actuales.
