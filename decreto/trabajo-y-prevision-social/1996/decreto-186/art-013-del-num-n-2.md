@@ -1,0 +1,1 @@
+Artículo 13.- El Bienestar podrá patrocinar, asesorar y financiar, en beneficio de los afiliados y/o de sus cargas familiares actividades culturales, tales como, grupos folclóricos y de danza, formación de coros, organización de bibliotecas y actividades deportivas y recreativas en general.

@@ -1,0 +1,1 @@
+Artículo 12.- El Bienestar podrá conceder ayudas a jardines infantiles, colonias de vacaciones, hogares sociales, casinos del personal y clubes deportivos, que beneficien directamente a sus afiliados.

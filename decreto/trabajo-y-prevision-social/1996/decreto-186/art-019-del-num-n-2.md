@@ -1,0 +1,1 @@
+Artículo 19.- Para conceder un préstamo, el Consejo Administrativo deberá considerar, especialmente, las posibilidades de recuperación de los dineros prestados. Será requisito para su otorgamiento la garantía de dos codeudores solidarios, afiliados activos al Bienestar al menos durante un año, cuya solvencia será calificada por el Jefe del Bienestar.

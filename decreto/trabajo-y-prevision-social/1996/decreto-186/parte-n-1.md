@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar de los funcionarios del Servicio de Registro Civil e Identificación, Servicio Nacional de Menores, Servicio Médico Legal y Fiscalía Nacional de Quiebras, aprobado por D.S. Nº 37, de 1984, y modificado mediante D.S. Nºs. 71, de 1988, y 141, de 1988, todos de la Subsecretaría de Previsión Social.
