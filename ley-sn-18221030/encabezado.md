@@ -1,0 +1,19 @@
+CONSTITUCION POLITICA DEL ESTADO DE CHILE SANCIONADA Y PROMULGADA EN 30 DE OCTUBRE DE 1822
+LA CONVENCION A LOS HABITANTES DE CHILE
+Ciudadanos:
+Veis aquí la ley fundamental de nuestra Patria, la Constitución que ha de regirnos, cuyas bases orgánicas hemos establecido en la forma que juzgamos más oportuna.
+El Código que os presentamos contiene dos partes. La una abraza los principios fundamentales e invariables, proclamados desde el nacimiento de la revolución, tal es: la división e independencia de los poderes políticos, el sistema representativo, la elección del primer Magistrado, la responsabilidad de los funcionarios, las garantías individuales.
+La segunda comprende la parte reglamentaria, de que no pudimos prescindir por las variaciones que indujo el tiempo en los Reglamentos provisorios anteriores, y que en lo sucesivo se podrá mejorar.
+En esta última parte es donde la Comisión de Legislación trabajó más, y donde la Convención ha pensado y meditado más seriamente. Tuvo a la vista los mejores modelos, principalmente los del país clásico de la libertad, los Estados Unidos, y juzgó que era de su deber modificarlos a las circunstancias actuales del país. Pesó con detención reflexiva este conjunto de circunstancias y halló que los planes más perfectos de legislación no podían transplantarse, sin inconveniente, a un país en que difieren tanto la población, la extensión, las opiniones, el clima, la cultura, las artes, las ciencias, el comercio, las habitudes y el carácter.
+No aspiramos a una perfección abstracta; preciso es unir la práctica a la teoría: ni cerramos la puerta a las mejoras sucesivas, que traerán los progresos de la civilización, el comercio con los pueblos cultos, la difusión de obras luminosas y los adelantos futuros en los estudios de la política, y en la riqueza nacional.
+El curso de estos manantiales de prosperidad y mejoramiento es lento, pero no demasiado tardío en un siglo en que marchan a su perfección las instituciones sociales, a la par de la razón humana.
+Las disposiciones reglamentarias y orgánicas aseguran convenientemente los derechos civiles y populares con firmes garantías.
+No echamos en olvido las garantías públicas en orden a afianzar por medios prudentes e indirectos la paz, la seguridad, la quietud interior.
+¡Ciudadanos! La felicidad general se cifra en la observancia de las leyes, y éstas son vanas sin costumbres y espíritu público. Las mejoras en la educación doméstica y en la moral, fundada en la base sólida de la pura religión, preparan la perfección ulterior de las leyes y de las instituciones.
+Santiago de Chile, octubre 23 de 1822.-
+FRANCISCO RUIZ TAGLE, Presidente.-JOSÉ ANTONIO BUSTAMANTE, Vice-Presidente.-Camilo Henríquez, Diputado Secretario. Dr. José Gabriel Palma, Secretario.
+LA CONVENCION PREPARATORIA
+Congregada para organizar la Corte de Representantes y para consultar y resolver en las mejoras y providencias que propusiese el Gobierno:
+Considerando que el fin de la sociedad es la felicidad común; que el gobierno se establece para garantir al hombre en el goce de sus derechos naturales e imprescriptibles, la igualdad, la libertad, la seguridad, la propiedad: ha formado y discutido la Constitución Política de Chile, poniendo a la vista de los hombres libres sus derechos, para que formen el justo concepto de su grandeza, Y resistan toda opresión y tiranía: al magistrado sus deberes para que, llenándolos, merezca el aprecio y consideración de sus conciudadanos: al legislador sus augustas atribuciones para que, dictando leyes justas y útiles a la Nación, le bendigan las generaciones futuras.
+En esta virtud, y consiguiente al voto de los pueblos, al objeto de su misión, y a las iniciativas del Poder Ejecutivo en la convocatoria y sus mensajes, la Convención decreta ante el SUPREMO LEGISLADOR DEL UNIVERSO La siguiente:
+CONSTITUCION POLITICA DEL ESTADO DE CHILE
