@@ -1,0 +1,4 @@
+LEY NUM. 19.195
+ADSCRIBE AL PERSONAL QUE INDICA DE GENDARMERIA DE CHILE AL REGIMEN PREVISIONAL DE LA DIRECCION DE PREVISION DE CARABINEROS DE CHILE
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
