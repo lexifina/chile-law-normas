@@ -1,0 +1,3 @@
+Artículos Transitorios {ARTS. 1TRANS-2TRANS}
+Artículo 1°.- Dentro del plazo de 120 días, contados desde la fecha de publicación de este Reglamento en el Diario Oficial, el Director Nacional y los Directores Regionales de INDAP procederán a designar los Secretarios del Consejo Nacional y de los Consejos Regionales y a abrir los registros a que se refiere el artículo 15 precedente.
+Dentro de ese mismo lapso se procederá a efectuar una publicación en un periódico de circulación nacional, invitando a las organizaciones de pequeños productores agrícolas y de campesinos de nivel nacional y regional con personalidad jurídica, a inscribirse en los registros señalados en el inciso anterior.
