@@ -1,0 +1,4 @@
+DESIGNA PRIMER SUBROGANTE EN EL CARGO DE DIRECTOR DE LA XII DIRECCION REGIONAL PUNTA ARENAS
+Santiago, 10 de Febrero de 1989.- Hoy se ha resuelto lo que sigue:
+Núm. 90.- Vistos: Las necesidades del Servicio; lo dispuesto en el Artículo 7°, letra k), de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el Artículo Primero del DFL. No. 7, de 1980, del Ministerio de Hacienda lo establecido en la resolución No. 600, de 1977, de la Contraloría General de la República, según texto refundido y actualizado por la resolución No. 1.050, de 1980, y Considerando: Que con motivo de la destinación del señor Francisco Rodríguez Fernández de la Dirección Regional Metropolitana Santiago Centro, es necesario modificar la resolución No. 274, de 22 de Octubre de 1974, en la parte que se refiere a la designación del primer subrogante del Director Regional de la XII Dirección Regional Punta Arenas,
+R e s u e l v o:
