@@ -1,0 +1,7 @@
+Artículo 6.-
+Modificación 96-5 Reemplácese en la zona ZR-3 definida en el artículo 21 de la Ordenanza Local del Plan Regulador Comunal vigente de Valdivia, el indicador sobre Norma Especial, por el siguiente nuevo texto:
+"Normas Especiales:
+a) Esta zona queda regulada además por las disposiciones contenidas en la Ley 11.402 de 1953 sobre normas para obras de defensa de las riberas y cauces de ríos.
+b) Sin perjuicio de lo dispuesto sobre usos de suelo permitidos o prohibidos y coeficiente máximo de ocupación de suelo, podrán autorizarse construcciones de embarcaderos, muelles y cualquier tipo de obras de defensa, previa autorización de la autoridad competente.
+c) Si como consecuencia de la aplicación de los incisos a) y b) de las Normas Especiales de la zona ZR-2, se hubiesen realizado obras de relleno, defensa e ingeniería sobre los terrenos afectados por las restricciones de la zona ZR-3, se permitirá sobre estos terrenos el desarrollo de actividades recreativas y deportivas al aire libre y sus instalaciones respectivas; así mismo dichos terrenos podrán ser admitidos a tramitación de cambio de uso de suelo por otros diferentes a los aquí mencionados, siempre y cuando se cumpla con las mismas exigencias que, en las citadas Normas Especiales para la zona ZR-2, se aplican para los terrenos con riesgo de inundación.
+d) No obstante lo anterior, se mantiene vigente lo establecido en el artículo 28 de la Ordenanza Local del Plan Regulador Comunal de Valdivia."
