@@ -1,0 +1,3 @@
+Por Decreto Exento Nº09 de fecha 13 de enero de 1992 del Ministerio de Educación, se aprobó al Centro de Formación Técnica Fundación DUOC, el plan y programas de estudio de la carrera y título técnico de nivel superior que se indica, para ser impartida a contar del año 1991, en la Sede Nº5 de Concepción:
+Carrera: Técnico Forestal con mención en Cosecha Forestal.
+Título: Técnico Forestal con mención en Cosecha Forestal. Por este mismo cuerpo legal, se autorizó a la Sede Nº4 de Valparaíso del Centro de Formación Técnica Fundación DUOC, el plan y programas de estudio aprobado para la institución de la carrera Técnico Forestal, para impartirse a contar del año 1991.
