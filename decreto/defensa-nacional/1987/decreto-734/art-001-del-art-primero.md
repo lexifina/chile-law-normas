@@ -20,3 +20,18 @@ n) T.R.G.: Tonelaje de Registro Grueso.
 ñ) SOLAS: Convenio internacional para la seguridad de la vida humana en el mar.
 o) Radioestación Base: Una radioestación costera autorizada por la Dirección General y Abierta a la correspondencia exclusiva de la empresa o agencia naviera.
 p) RR-UIT: Reglamento de Radiocomunicaciones de la Unión Internacional de Telecomunicaciones y anexo al convenio internacional de telecomunicaciones.
+q).- SARSAT/COSPAS : Sistema que utiliza satélites de órbita polar baja, equipados con receptores en frecuencias internacionales de socorro y que permiten detectar transmisiones de balizas de socorro en unidades móviles.
+r).- Unidad Móvil: Un buque, aeronave, vehículo o persona portadora de una RLS
+s).- RLS : Radiobaliza de localización de siniestro.
+t).- LUT : Estación terrena dedicada al sistema de SAR SAT/COSPAS (Local User Terminal).
+u).- MSI: Información sobre seguridad marítima.
+v).- MID: Cifra de identificación marítima
+w).- RCC: Centro de coordinación de salvamento.
+x).- RLS-INMARSAT: Radiobaliza de localización de siniestro del sistema Inmarsat.
+y).- SMSSM : Sistema mundial de seguridad y socorro marítimo.
+z).- NAVTEX : Sistema automático de impresión directa, con emisión por estación costera y recepción por unidad móvil.
+aa) Aprobado : Significa un equipo que cumpla las características y prescripciones técnicas fijadas por la Dirección General del Territorio Marítimo y de Marina Mercante.
+bb) EPROM: Circuito integrado que lleva almacenada información en forma digital en un equipo de radio y que puede ser reprogramado externamente (eraser programable read only memory.)
+cc) RLS-E: Radiobaliza de localización de siniestro que opera en la banda de 406 a 406,1 MHZ.
+dd) RLS-D/E : Radiobaliza de localización de siniestro que opera en la frecuencia de 156,525 MHZ y en la banda de 406 a 406,1 MHZ en forma alternada.
+ee) RLS-D: Radiobaliza de localización de siniestro que opera en la frecuencia de 156 525 MHZ.

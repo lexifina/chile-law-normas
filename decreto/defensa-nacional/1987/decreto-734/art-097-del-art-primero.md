@@ -1,0 +1,1 @@
+Artículo 97°.- El receptor NAVTEX, indicado en el artículo precedente, utilizará la frecuencia de 518 KHz para Servicio NAVTEX INTERNACIONAL y, optativamente, la frecuencia de 490 KHz para servicio NAVTEX NACIONAL.
