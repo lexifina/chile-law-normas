@@ -1,0 +1,1 @@
+"Artículo único.- Abónanse, por gracia, y para los efectos de su jubilación, a la profesora del Liceo de Niñas número 2 de Valparaíso, doña Josefina Jarabrán de Alfaro, los seis años que sirvió en el Liceo Fiscal de Niñas de Parral, cuando este establecimiento era particular."
