@@ -1,0 +1,3 @@
+CONVOCA A POSTULACION PARA LA ASISTENCIA FINANCIERA, EN EL AÑO 2005, A CONDOMINIOS DE VIVIENDAS SOCIALES QUE INDICA
+Núm. 125 exenta.- Antofagasta, 24 de marzo de 2004.- Vistos: El D.S. Nº 127 (V. y U.) de 1998 y sus modificaciones posteriores que Reglamenta Programa Participativo de Asistencia Financiera en Condominios de Viviendas Sociales; la resolución Nº 89 (V. y U.) de 1999; lo solicitado por la Jefa del Departamento de Planes y Programas de esta Secretaría; lo establecido en el decreto Nº 397 (V. y U.) de 1976, Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región,
+R e s u e l v o:
