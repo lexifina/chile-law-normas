@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Radio Club José Francisco Vergara de Viña del Mar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el No. 41 de Repertorio, con fecha 04 de noviembre de 1988, ante el Notario Público de Valparaíso, don Luis Enrique Fischer Yávar.
