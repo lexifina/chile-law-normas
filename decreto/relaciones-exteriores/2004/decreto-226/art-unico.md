@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Cooperación Científica en Materias Antárticas, suscrito entre la República de Chile y la República del Ecuador el 22 de abril de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
