@@ -1,0 +1,1 @@
+Artículo único. Atendidos los servicios prestados al pais por don Guillermo Blest Gana, se le concede el derecho de jubilar con el sueldo íntegro asignado a su empleo de Intendente de la provincia de Linares.
