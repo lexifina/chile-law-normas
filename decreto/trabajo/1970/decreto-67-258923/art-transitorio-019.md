@@ -1,0 +1,1 @@
+Artículo 19º- Para los efectos establecidos en el artículo 684 del Código de Procedimiento Civil, se entenderá existir fundamento plausible cuando la escritura de compraventa no se suscriba por causa imputable al prometiente comprador.
