@@ -1,0 +1,1 @@
+1º.- Téngase por parte integrante del Reglamento de la Cámara de Diputados, el Código de Conductas Parlamentarias aprobado por ésta en las sesiones previamente indicadas y cuyo texto es el siguiente: ''Código de Conductas Parlamentarias
