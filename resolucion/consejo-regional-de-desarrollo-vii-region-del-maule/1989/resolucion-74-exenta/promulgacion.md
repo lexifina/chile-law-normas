@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, comuníquese a la I. Municipalidad de Rauco y archívese.- Manuel Gamboa Valenzuela, Presidente.- Juan Carlos Mosca González, Abogado, Secretario Ejecutivo.
