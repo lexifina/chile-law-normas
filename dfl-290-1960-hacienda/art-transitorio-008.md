@@ -1,0 +1,2 @@
+Artículo 8.o Pasarán a incrementar el patrimonio de la Empresa desde la fecha de publicación de este decreto con fuerza de ley, los saldos de los fondos consultados en el Presupuesto de Gastos de la Nación de 1960 para el Servicio de Explotación de Puertos.
+Asimismo, la Empresa podrá disponer de inmediato de las entradas que les corresponda percibir de acuerdo con lo dispuesto en los artículos 17 y 35 de este decreto con fuerza de ley, que no estén taxativamente contempladas en los cálculos de entradas del Presupuesto de la Nación para el año 1960.
