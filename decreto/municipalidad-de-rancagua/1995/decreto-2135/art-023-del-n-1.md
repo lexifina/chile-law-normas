@@ -1,0 +1,2 @@
+Artículo 23°: Los trabajadores de cada arrendatario o usuario no tienen relación laboral alguna con el concesionario ni con la Municipalidad, en su caso.
+Es obligación de cada arrendatario u ocupantes de locales, cumplir estrictamente con las normas laborales, previsionales y de salud aplicables a su personal, reservándose el Concesionario y la Municipalidad el velar por dicho cumplimiento, sin perjuicio de las facultades que los servicios públicos pertinentes tengan sobre la materia.
