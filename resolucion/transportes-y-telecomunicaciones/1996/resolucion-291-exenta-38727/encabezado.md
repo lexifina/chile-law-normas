@@ -1,0 +1,4 @@
+PROHIBE CIRCULACION DE VEHICULOS MOTORIZADOS LOS DIAS 7 Y 8 DE DICIEMBRE POR LAS RUTAS N°s. 66 Y 68
+Núm. 291 exenta.- Valparaíso, 29 de Noviembre de 1996.-Visto: Lo dispuesto en la Ley N° 18.059, el artículo N° 118 de la Ley N° 18.290 y la Resolución N° 59 de 1985, del Ministerio de Transportes y Telecomunicaciones;
+Considerando: El Oficio N° 51 del 28 de noviembre de 1996 de la Oficina de Coordinación del Ministerio de Transportes y Telecomunicaciones, en que se solicita autorización para suspender el tránsito, los días 07 y 08 de Diciembre, de acuerdo a una programación horaria, con motivo de la celebración de la festividad religiosa "Inmaculada Concepción de María" a efectuarse en el Santuario de Lo Vásquez, la que lleva consigo un masivo desplazamiento de peatones y ciclistas que peregrinarán por dicha vía;
+R e s u e l v o:
