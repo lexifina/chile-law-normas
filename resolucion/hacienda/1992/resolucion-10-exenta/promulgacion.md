@@ -1,0 +1,1 @@
+Regístrese, anótese y publíquese, en el Diario Oficial.- Jorge A. de Calixto Bravo, Director Regional. Lo que transcribo a Ud., para su conocimiento y demás fines.- Zunilda Eriza Galdamez, Secretaría Regional.
