@@ -1,0 +1,7 @@
+AUTORIZA EXTRACCION DESDE EL TERRITORIO NACIONAL DE SIETE PIEZAS ARQUEOLOGICAS QUE INDICA, DE PROPIEDAD DEL MUSEO NACIONAL DE HISTORIA NATURAL
+Núm. 265 exento.- Santiago, 14 de julio de 2000.
+Considerando:
+Que, The Metropolitan Museum of Art of New York, de Estados Unidos de Norteamérica, ha solicitado el préstamo de la figurita de plata que forma parte de la ofrenda funeraria del Niño del Cerro El Plomo y su respectivo ajuar, para ser exhibidos en la exposición titulada ''Tears of the Moon: Silver from Ancient Peru'', que tendrá lugar entre el 3 de noviembre del año 2000 y el 22 de abril del 2001;
+Que, The Metropolitan Museum of Art of New York ha adoptado las medidas pertinentes para el transporte, seguridad y protección de dichas obras arqueológicas; y,
+Visto: Lo dispuesto en la ley Nº 17.288 de 1970; artículo 43 de la ley Nº 16.441, decreto supremo de Educación Nº 329 de 1997; acuerdo de sesión de 7 de junio del año 2000 del Consejo de Monumentos Nacionales; Ord. Nº 3.605 de Secretario del Consejo de Monumentos Nacionales, de 7 de julio de 2000; Ord. Nº 6 de Directora del Museo Nacional de Historia Natural, de 25 de abril de 2000; carta de la Jefe de Sección Antropología del Museo Nacional de Historia Natural, de 2 de febrero del 2000; carta de señora Heidi King, del Metropolitan Museum of Art of New York, de 8 de febrero de 2000; resolución Nº 520 de 1996 de la Contraloría General de la República y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+D e c r e t o:
