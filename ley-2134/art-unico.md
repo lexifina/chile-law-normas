@@ -1,0 +1,1 @@
+ARTICULO UNICO. El Coronel de Ejército e inválido absoluto de la Campaña del Pacífico, don José María Soto, gozará del rango, prerrogativas i sueldo correspondientes al empleo de Jeneral de Brigada en servicio activo.
