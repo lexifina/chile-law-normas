@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación para el Desarrollo Campesino'', la cual podrá usar también el nombre de ''Fundación Dar'', con domicilio en la provincia de Linares, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de octubre de 1997 y 5 de octubre de 1998, ambas otorgadas ante el Notario Público de Linares, don Bernardo Mellibosky Oyharcabal.
