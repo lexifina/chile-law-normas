@@ -1,0 +1,1 @@
+1.- Modifícase el numeral 4° de la Resolución No. 1397/91, en el sentido que la Junta Electoral de Concepción mantendrá jurisdicción sobre las Circunscripciones Electorales de Concepción, Andalién, San Pedro, Chiguayante y Santa Juana.
