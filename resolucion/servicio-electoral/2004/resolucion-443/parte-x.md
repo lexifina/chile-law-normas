@@ -1,0 +1,2 @@
+1.- Créase en la circunscripción electoral de Punta Arenas, una Junta Inscriptora de carácter temporal, con sede en la circunscripción señalada, que funcionará desde el 5 de abril y hasta el cierre del período extraordinario de inscripciones electorales del año 2004, y cuyo territorio jurisdiccional será el mismo de la Junta permanente ya existente.
+2.- La Junta que se crea atenderá la inscripción en los Registros Electorales de Mujeres mientras que la Junta Inscriptora permanente atenderá la inscripción en los Registros de Varones.
