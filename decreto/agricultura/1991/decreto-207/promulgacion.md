@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese por cuenta de la entidad interesada.- PATRICIO AYLWIN AZOCAR, Presidente de la República.- Maximiliano Cox Balmaceda, Ministro de Agricultura, Subrogante.- Alejandro Foxley Rioseco, Ministro de Hacienda.- Edmundo Vargas Carreño, Ministro de Relaciones Exteriores Subrogante.- Juan Hamilton Depassier, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud.- Maximialiano Cox Balmaceda, Subsecretario de Agricultura.
