@@ -1,0 +1,2 @@
+1) Prorróguese, la concesión otorgada a la empresa Transportes Victoria Sur S.A. para gestionar los servicios Nºs. 148 y 185, por otros 24 meses a contar de la fecha de término de la concesión original otorgada por 36 meses, que es para estos efectos el 29 de septiembre de 1997, dado que la toma de razón del acto administrativo aprobatorio de los respectivos contratos Ad Referéndum se verificó el 29 de septiembre de 1994.
+2) La referida prórroga se entiende incorporada a la presente Resolución y a los Contratos Ad Referéndum celebrados entre las partes.
