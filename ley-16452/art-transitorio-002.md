@@ -1,0 +1,1 @@
+Artículo 2º.- Lo dispuesto en el primero de los artículos del Título II, nuevo, que se agrega, sólo regirá respecto de las designaciones que se hicieren con posterioridad a la vigencia de la presente ley.
