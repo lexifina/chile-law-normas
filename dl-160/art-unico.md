@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase por un nuevo período, a contar desde el 28 de Noviembre de 1973, el mandato de los actuales Consejeros de elección que integran el Consejo de la Caja de Ahorros de Empleados Públicos.
