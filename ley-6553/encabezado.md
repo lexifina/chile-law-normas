@@ -1,0 +1,4 @@
+Ley núm. 6,553
+AUTORIZA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFERIR GRATUITAMENTE A LA MUNICIPALIDAD DE TALCA LAS PROPIEDADES QUE SE EXPRESAN
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente.
+Proyecto de ley:
