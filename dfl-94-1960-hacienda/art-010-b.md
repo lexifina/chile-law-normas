@@ -1,0 +1,1 @@
+Artículo 10° B.- El cargo de Gerente General es incompatible con el de Director de la Empresa. El Gerente General tendrá las mismas inhabilidades, responsabilidades, obligaciones y prohibiciones que los artículos 5° A, 5° B, 5° D, 5° E y 5° F contemplan para los Directores.
