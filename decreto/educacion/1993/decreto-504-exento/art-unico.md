@@ -1,0 +1,2 @@
+Artículo único: Establécese que el año lectivo a que se refiere el artículo 3° del Decreto Supremo Exento de Educación N° 225 de 1987, en el año escolar 1993, tendrá una duración mínima de 38 semanas y una duración máxima de 40 semanas.
+Las Secretarías Regionales Ministeriales de Educación deberán adecuar los Calendarios Escolares Regionales, a la realidad de cada establecimiento educacional según las normas del presente decreto antes del 10 de octubre próximo, comunicándolo a la Subsecretaría de Educación.
