@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la total tramitación del presente decreto, la renuncia presentada por doña Marina del Carmen Huerta Rosales, a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad de Valparaíso.
