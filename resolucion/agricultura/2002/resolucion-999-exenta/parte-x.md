@@ -1,0 +1,1 @@
+Autorízase, la internación de carnes bovinas al territorio nacional, procedentes de la República Oriental de Uruguay, de acuerdo a lo establecido en el párrafo 3 y siguientes de la resolución Nº 833 de 2002.
