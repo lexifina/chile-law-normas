@@ -1,0 +1,1 @@
+Artículo 3. La Dirección de Obras Municipales debe pronunciarse respecto del proyecto acompañado, dentro del plazo de 10 días, y si fuere procedente, informará favorablemente dichos antecedentes al Alcalde, solicitando la dictación del respectivo decreto de permiso precario.
