@@ -1,0 +1,1 @@
+POR TANTO, en uso de la facultad que me confieren los artículos 32°, N° 17 y 50, N° 17 y 50, N° 1) de la Constitución Política del Estado, dispongo y mando que se cumpla el referido Acuerdo y se lleve a efecto en todas sus partes como Ley de la República y que se publiquen copias autorizadas de ambas Notas Diplomáticas en el Diario Oficial.
