@@ -1,0 +1,2 @@
+Artículo 7°. El Consejo Administrativo celebrará sesiones ordinarias y extraordinarias. En las sesiones extraordinarias sólo podrán tratarse aquellas materias determinadas en la convocatoria o en el acuerdo que las origine.
+Las sesiones ordinarias se celebrarán mensualmente. Las sesiones extraordinarias, cada vez que las convoque el Presidente, de oficio o a petición escrita de la mayoría de los miembros en ejercicio del Consejo Administrativo, o por acuerdo de éste.

@@ -1,0 +1,1 @@
+Artículo 14°. Las cuotas que el afiliado adeude al Bienestar por préstamos o por concepto de crédito de casas comerciales, no podrán en ningún caso exceder del veinte por ciento de la remuneración imponible para pensiones del afiliado o de su pensión, según corresponda.
