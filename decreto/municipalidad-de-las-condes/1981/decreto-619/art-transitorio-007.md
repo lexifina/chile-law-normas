@@ -1,0 +1,1 @@
+Artículo 7º- Los letros que señalen nombre, ubicación y/o rubros de un establecimiento comercial podrán contener propaganda de productos o firmas relacionadas con el establecimiento hasta un 1/3 de su superficie total visible.
