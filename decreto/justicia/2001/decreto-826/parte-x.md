@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Escuela República Alemania Federal Nº 137 de La Cisterna", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 127, con fecha 4 de diciembre de 2000, y la escritura pública de fecha 13 de julio de 2001, ambos otorgados ante el Notario Público de Santiago, don Clovis Toro Campos.
