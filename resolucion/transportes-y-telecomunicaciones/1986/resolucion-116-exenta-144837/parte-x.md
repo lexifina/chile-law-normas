@@ -1,0 +1,1 @@
+Por resolución exenta N° 116, de 21.01.86, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones, Región Metropolitana, se autoriza a don Caupolicán León Cruz Díaz para efectuar servicio de taxi colectivo no urbano dentro del territorio nacional.
