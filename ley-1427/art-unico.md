@@ -1,0 +1,1 @@
+ARTICULO UNICO. Segrégase de la subdelegacion 5.a rural del departamento de Santiago, que forma parte del territorio de la Municipalidad Providencia, el distrito núm. 1 "Lo Pozo", i agrégase este distrito con el núm. 3 a la subdelegacion 17 urbana de la circunscripcion 7.a "Maestranza", de la Municipalidad de Santiago.
