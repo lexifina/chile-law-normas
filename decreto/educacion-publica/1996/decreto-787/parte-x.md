@@ -1,0 +1,1 @@
+Prorrógase por un nuevo período de dos años, el nombramiento de la señora Ana Rosa Romo, como representante del Colegio de Periodistas de Chile A.G., ante el H. Consejo de Calificación Cinematográfica.
