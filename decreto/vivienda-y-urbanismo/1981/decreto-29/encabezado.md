@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR DE ARICA
+Santiago, 18 de Febrero de 1981.- Hoy se decretó lo que sigue:
+Núm. 29.- Visto: Lo dispuesto en los artículos 2º y 9º de la ley Nº 16.391, y 12º letra i) del D.L. Nº 1.305, de 1976; los artículos 44º y 45º del D.F.L. Nº 458, (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; los decretos alcaldicios Nº 160 y 330, de 3 de Marzo y 22 de Mayo de 1980, respectivamente, de la I. Municipalidad de Arica; el ordinario Nº 35, de 14 de Enero de 1981, de la Secretaría Ministerial de Vivienda y Urbanismo I Región de Tarapacá; el ordinario Nº 37, de 11 de Febrero de 1981, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
+Decreto:
