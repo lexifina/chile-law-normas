@@ -1,0 +1,1 @@
+Artículo tercero: "Para los efectos de conexión a los sistemas públicos de los inmuebles que cuentan a la fecha de publicación de este decreto, con fuentes propias de agua potable y soluciones particulares de alcantarillado, no les será exigible lo dispuesto en la letra d) del artículo 22º del Reglamento (certificación de calidad de materiales)"
