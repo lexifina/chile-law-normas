@@ -1,0 +1,1 @@
+Anótese, infórmese al señor Intendente de la Novena Región, publíquese en el Diario Oficial, transcríbase a los diferentes Departamentos Municipales y archívese.- Claudio Morán Ibáñez, Alcalde.- Rodolfo Kremer Vera, Secretario Municipal (S.).
