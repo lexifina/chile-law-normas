@@ -1,0 +1,1 @@
+Prohíbese la instalación de plantas de tratamiento de residuos sólidos de origen domiciliario, rellenos sanitarios y sistema de tratamiento y disposición de residuos industriales líquidos o sólidos y la destinación de inmuebles de la Comuna de Til-Til para los mismos fines.
