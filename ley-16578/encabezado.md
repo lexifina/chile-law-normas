@@ -1,0 +1,2 @@
+FACULTA AL PRESIDENTE DE LA REPUBLICA PARA TRANSFERIR LOS TERRENOS Y CASAS DE LA POBLACION "CANTERA", UBICADA EN LA COMUNA DE SAN ANTONIO Por cuanto el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
