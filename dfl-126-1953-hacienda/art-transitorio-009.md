@@ -1,0 +1,1 @@
+Artículo 9.o.- Los miembros de las Directivas de los organismos de previsión de las instituciones fusionadas que cesen en sus cargos con motivo de esta fusión, serán reemplazados por las personas que designe el Directorio del Banco del Estado de Chile.
