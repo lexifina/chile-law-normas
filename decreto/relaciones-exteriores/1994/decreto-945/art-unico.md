@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre los Gobiernos de la República de Chile y de la República Federal de Alemania sobre el Proyecto "Ampliación del Liceo Chileno-Alemán de Ñuñoa", adoptado por Cambio de Notas de fechas 13 de noviembre de 1992 y 19 de febrero de 1993; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
