@@ -1,0 +1,1 @@
+Artículo único.- Autorízase al Presidente de la República, para invertir hasta la suma de cuatro millones de pesos en atender a las necesidades orijinadas por el terremoto ocurrido el 16 del presente.
