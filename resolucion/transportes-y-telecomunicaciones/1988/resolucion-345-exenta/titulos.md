@@ -50,3 +50,4 @@ Título 2: Categorías de Acceso para el ETD
 Título 3: Interfaz ETD/ETCD
 CAPITULO XII
 Título 1: Interfuncionamiento
+CAPITULO XIII Del uso de otras tecnologías y protocolos
