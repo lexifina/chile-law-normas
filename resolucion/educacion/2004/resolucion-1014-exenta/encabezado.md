@@ -1,0 +1,4 @@
+DELEGA EN FUNCIONARIO QUE INDICA PARTICIPACION EN DIRECTORIO DEL CONSEJO NACIONAL DE LA CULTURA Y LAS ARTES
+Núm. 1.014 exenta.- Santiago, 19 de enero de 2004.- Considerando: Que, de acuerdo con lo dispuesto en el inciso final del artículo 5º de la ley Nº 19.891 que creó el Consejo Nacional de la Cultura y las Artes, los Ministros de Estado que integran el Directorio de dicho Consejo podrán delegar su participación en representantes permanentes, sin perjuicio de reasumir cuando lo estimen conveniente, y
+Visto: Lo dispuesto en las leyes Nºs. 18.956 y 19.891; y resolución Nº 520, de 1996, de la Contraloría General de la República,
+Resuelvo:
