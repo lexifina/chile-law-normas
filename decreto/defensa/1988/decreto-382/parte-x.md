@@ -1,0 +1,1 @@
+2º.- Dejanse sin efecto los Decretos Supremos (C) No.s. 549, de 03 de octubre de 1986; 504, de 21 de octubre de 1987 y 44, de 12 de enero de 1988, todos del Ministerio de Defensa Nacional, sin tramitar.
