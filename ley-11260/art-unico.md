@@ -1,0 +1,1 @@
+"Artículo único. Autorízase al "Centre Catalá" de Santiago de Chile para erigir un monumento a la memoria del ex Presidente de la República, don Pedro Aguirre Cerda, el cual se ubicará en la plaza "Pedro Aguirre Cerda", de la población del mismo nombre de la ciudad de Santiago".
