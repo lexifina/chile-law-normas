@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Promoción y Defensa de los Derechos del Pueblo", que podrá usar también el nombre de "O.N.G. "Corporación Codepu", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 1065, con fecha 29 de marzo de 1996, ante el Notario Público de Santiago, de don José Musalem Saffie.
