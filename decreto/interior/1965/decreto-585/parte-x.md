@@ -1,0 +1,3 @@
+Reemplázase el inciso 2.º del artículo 131 del decreto de Interior número 3.707, de 18 de Agosto de 1955, por los siguientes:
+En relación con las cifras del pliego presentado por la Empresa, la Dirección podrá proponer o el Gobierno fijar, en definitiva, cifras correspondientes que sean superiores a aquéllas, siempre que el promedio de las cifras que se propongan o fijen no sea superior al promedio de las que aparezcan en el pliego de la Empresa.
+En todo caso, las cifras correspondientes a determinadas tarifas, cuyos montos máximos se regulan especialmente, en la Ley de Servicios de Gas o en este Reglamento, deberán calcularse de acuerdo con las disposiciones respectivas.
