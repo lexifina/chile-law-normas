@@ -1,0 +1,1 @@
+Declárase Monumento Histórico la Primera Gobernación Marítima de Antofagasta ubicada entre la calle Balmaceda y el mar; el Antiguo Resguardo Marítimo que se encuentra entre la calle Aníbal Pinto y el mar y el Antiguo Muelle Salitrero de la ex Compañía Melbourne Clark, con su maquinaria en desuso, todos ubicados en la Ciudad de Antofagasta, II Región.
