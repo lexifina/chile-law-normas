@@ -1,0 +1,1 @@
+Suspéndase la celebración de nuevos contratos de salud previsional con la Isapre Vida Plena S.A. y las desafiliaciones de ésta, hasta la total transferencia de su cartera de cotizantes y beneficiarios.
