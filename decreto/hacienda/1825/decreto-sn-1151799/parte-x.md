@@ -1,0 +1,1 @@
+Los jueces subalternos no permitirán en lo sucesivo, bajo la mas estrecha responsabilidad, la sepultacion de occiso alguno sin que ántes venga al patio principal de la cárcel para que allí sea reconocido por un facultativo a presencia del ministro de fé que se hallare de turno.
