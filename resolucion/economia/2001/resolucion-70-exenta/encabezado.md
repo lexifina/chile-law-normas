@@ -1,0 +1,6 @@
+OFICIALIZA DESIGNACION DE CONSEJEROS TITULARES Y SUPLENTES REPRESENTANTES DE LOS PESCADORES ARTESANALES DEL CONSEJO DE FOMENTO DE LA PESCA ARTESANAL
+Núm. 70 exenta.- Santiago, 2 de abril de 2001.- Visto: Lo dispuesto en la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones contenidas en las leyes Nº 19.079 y Nº 19.080 cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº 430, de 1991 y el D.S. Nº 456, de 1992, ambos del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 55, de 1992, de la Contraloría General de la República; el Informe de Cómputos de las votaciones efectuadas por el sector pesquero artesanal, emitido por el Servicio Nacional de Pesca, y
+Considerando:
+1.- Que, en virtud de lo dispuesto en el artículo 7º letra f) del D.S. Nº 456, de 1992, Reglamento del Fondo de Fomento para la Pesca Artesanal, el Ministerio de Economía, Fomento y Reconstrucción ha procedido a designar a los representantes de los pescadores artesanales del Consejo de Fomento de la Pesca Artesanal.
+2.- Que, de conformidad a lo señalado en el artículo 8º del citado D.S., esta designación debe oficializarse mediante una resolución del Ministerio de Economía, Fomento y Reconstrucción.
+R e s u e l v o:
