@@ -1,0 +1,2 @@
+Artículo 38º.- Para impetrar los beneficios señalados en los artículos 34º, 35º y 36º el beneficiario deberá presentar una solicitud de beneficio y el certificado respectivo emitido por la Oficina de Registro Civil e Identificación correspondiente.
+Para impetrar el beneficio establecido en el artículo 37º el afiliado, además de presentar la solicitud de beneficio, deberá anexar a ésta un certificado médico en el que acredite esta causal.

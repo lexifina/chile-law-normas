@@ -1,0 +1,1 @@
+Artículo 6º.- El afiliado que por cualquier causa dejare de pertenecer al Servicio no tendrá derecho a la restitución de los aportes que a la fecha hubiese efectuado, debiendo pagar el total de sus obligaciones, las que para estos efectos se considerarán de plazo vencido.

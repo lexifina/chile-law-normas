@@ -1,0 +1,1 @@
+Artículo 18º.- La Administración Financiera - Contable estará a cargo de una Unidad que tendrá la responsabilidad de efectuar la planificación y proyección presupuestaria y llevar la contabilidad del Servicio de acuerdo a las normas impartidas por la Superintendencia de Seguridad Social.
