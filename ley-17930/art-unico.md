@@ -1,0 +1,2 @@
+"Artículo único.- Concédese, por gracia, a doña Elsa Ester Ibarra García, en su calidad de viuda del ex cabo de Carabineros de Chile, don Blas Ernesto Tamburrini Mammetti, una pensión mensual equivalente a cuatro sueldos vitales, escala A), del departamento de Santiago.
+El gasto que signifique la aplicación de la presente ley se imputará al ítem de pensiones del Presupuesto del Ministerio de Hacienda.".
