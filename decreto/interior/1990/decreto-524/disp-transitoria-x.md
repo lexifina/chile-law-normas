@@ -1,0 +1,1 @@
+Artículo transitorio: Durante el año 1990, el Consejo Central estará facultado, actuando por la unanimidad de sus miembros presentes, para renovar las becas concedidas en años anteriores, sin más requisito que el cumplimiento por parte del becario, de las notas suficientes para ser promovido al siguiente año de estudios.
