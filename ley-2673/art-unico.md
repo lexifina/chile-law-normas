@@ -1,0 +1,1 @@
+Artículo único.- Se concede, por gracia, a don José Manuel Padilla Encina, empleado policial retirado, el derecho a que su pensión le sea computada sobre la base del sueldo asignado al empleo de inspector de la policía de Santiago.
