@@ -1,0 +1,1 @@
+ARTICULO 11.o- El procedimiento especial señalado en el artículo 176 a) para la investigación de los delitos de manejar en estado de ebriedad causando lesiones menos graves o graves, o la muerte, comenzará a regir 60 días después de la fecha de publicación de la presente ley.
