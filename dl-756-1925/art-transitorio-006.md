@@ -1,1 +1,0 @@
-Art. 6.o Créase en la Direccion de Impuestos Internos un nuevo puesto de jefe de seccion, que deberá ser desempeñado por un ingeniero civil, y que tendrá a su cargo la atencion de todos los servicios relacionados con los bienes raices. Su sueldo anual será de veinticuatro mil pesos.
