@@ -1,0 +1,2 @@
+1.- Créase la Oficina Provincial de San Antonio con jurisdicción sobre la provincia del mismo nombre y con sede en la ciudad de San Antonio, a contar desde el 19 de Agosto de 1985.
+2.- Desígnase como Jefe de la Oficina Provincial que se crea en el numerando anterior, a don José Ignacio Solazar Castillo, Abogado, Nivel II, Grado 9° E.U.S., con residencia en San Antonio, a contar desde el 19 de Agosto de 1985.
