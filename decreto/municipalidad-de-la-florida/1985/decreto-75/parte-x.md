@@ -1,0 +1,1 @@
+Reemplázase en el decreto alcaldicio N° 60 de 22 de Enero de 1985, la referencia que se hace al decreto ley N° 3.163 de 1979 en el visto del referido acto administrativo, por la de "decreto ley N° 3.063 de 1979".
