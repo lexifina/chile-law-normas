@@ -1,0 +1,1 @@
+Art. Veintidós: Transcurridas 48 horas del término del plazo señalado en el art. anterior, la Subsecretaría, notificará al proponente adjudicado, personalmente o por carta certificada al domicilio señalado, entendiéndose notificado para todos los efectos legales, transcurridos tres días hábiles desde que la carta haya sido entregada en la Oficina.
