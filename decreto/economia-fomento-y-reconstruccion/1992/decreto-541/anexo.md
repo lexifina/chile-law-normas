@@ -1,0 +1,4 @@
+Cursa con alcance decreto No. 541, de 1992, del Ministerio de Economía, Fomento y Reconstrucción
+N° 26.271.- Santiago, 27 de Octubre de 1992. La Contraloría General ha dado curso regular al documento del rubro, mediante el cual se otorga una concesión definitiva de servicio público de distribución de energía eléctrica en favor de la entidad que señala, pero cumple con hacer presente que entiende, de conformidad con los antecedentes adjuntos, que el punto No. 3 de la subpoligonal K - mencionado en su artículo 6° se ubica 500 metros al poniente del lugar que indica, y no como se expresa en su texto.
+Con el alcance que precede, se ha tomado razón del acto administrativo individualizado en el epígrafe. Dios guarde a US., Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al señor Ministro de Economía, Fomento y Reconstrucción Presente
