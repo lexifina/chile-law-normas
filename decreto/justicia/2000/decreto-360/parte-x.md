@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Servicio de Bienestar del Personal de Compañía Minera Zaldívar'', con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 17 de abril de 1997 y 29 de diciembre de 1999, ambas ante el Notario Público de Antofagasta, don Vicente E. Castillo Fernández.
