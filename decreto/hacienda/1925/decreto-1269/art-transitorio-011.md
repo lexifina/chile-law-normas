@@ -1,0 +1,2 @@
+Art. 11. (5º R) No se entenderán derogadas por la presente Lei, las leyes especiales que hayan aumentado la contribucion de haberes en algunas Municipalidades con el objeto de garantir empréstitos para atender servicios municipales.
+Para los efectos de contribuciones especiales, afectas al servicio de alcantarillado, pavimentacion, desagües y otras, que se han cobrado sobre el avalúo existente en la época de su establecimiento, se considerará subsistente el mismo avalúo.
