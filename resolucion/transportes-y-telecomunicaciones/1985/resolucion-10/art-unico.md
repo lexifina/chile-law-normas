@@ -1,0 +1,2 @@
+Artículo único.- Agrégase el siguiente inciso segundo (2°) al número 1.- de la resolución No. 471/77 del Ministerio de Transportes.
+Excepcionalmente y en casos calificados, previo informe favorable de la Superintendencia de Servicios Eléctricos y Gas, el Subsecretario de Transportes podrá autorizar que las Universidades, Institutos de Educación Superior, de Investigación u otros similares, con fines experimentales empleen gas licuado como combustible, por un determinado período, en los vehículos citados en el inciso precedente".
