@@ -1,0 +1,3 @@
+SUSPENDE POR UNA VEZ, PARA PEQUEÑOS MINEROS O MINEROS ARTESANALES, LA APLICACION DEL INCISO SEGUNDO DEL ARTICULO 149 DEL CODIGO DE MINERIA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
