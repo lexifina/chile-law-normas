@@ -1,0 +1,4 @@
+APRUEBA ORDENANZA LOCAL SOBRE MEDIO AMBIENTE HUMANO COMUNA DE COQUIMBO
+Vistos: La necesidad de contar con un instrumento legal que permita la regulación, intervención y control administrativo de todos aquellos bienes, recursos y actividades susceptibles de afectar la calidad ambiental, todo ello con prevenir los posibles daños que se puedan generar al entorno, lo dispuesto en el art. 4 letra b) de la ley Nº18.695 Orgánica Constitucional de Municipalidades, la cual prescribe que las Municipalidades, en el ámbito de su territorio podrán desarrollar funciones relacionadas con la salud pública y la protección del medio ambiente; el art.4 letra d); art. 63 letra j); todos del cuerpo legal ya citado; Acuerdo de Concejo Municipal Nº 6 en Sesión Ordinaria Nº3 del 29 de diciembre de 2004; y demás atribuciones de mi cargo
+D e c r e t o:
+1.- Apruébase la siguiente Ordenanza Local Sobre Medio Ambiente Humano Comuna de Coquimbo.
