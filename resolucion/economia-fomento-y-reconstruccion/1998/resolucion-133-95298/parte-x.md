@@ -1,0 +1,6 @@
+1.- En la captura dirigida a la especie Cojinoba del norte (Seriolella violacea), que se realice en el área marítima correspondiente a la I y II Regiones, sólo podrán utilizarse artes o aparejos de pesca cuyas características de diseño y construcción califiquen como redes de enmalle de un tamaño de malla mínimo de 4 pulgadas, líneas de mano y espinel.
+En consecuencia, prohíbese realizar actividades pesqueras extractivas en contravención a lo dispuesto en el presente numeral.
+2.- El Servicio Nacional de Pesca deberá adoptar las medidas y efectuar los controles que sean necesarios para lograr un efectivo cumplimiento de lo dispuesto en la presente Resolución, de conformidad con las disposiciones de la Ley Nº 18.892 y sus modificaciones.
+3.- La infracción a las disposiciones de la presente Resolución será sancionada de conformidad con el procedimiento y las penas contempladas en los Títulos IX y X de la Ley Nº 18.892 y sus modificaciones.
+4.- Transcríbase copia de la presente Resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
+5.- Déjase sin efecto la Resolución Nº 95, de 1993, de esta Subsecretaría, en virtud de lo dispuesto en la presente Resolución.
