@@ -1,0 +1,1 @@
+Segundo: Derógase el decreto supremo (V. y O.) N° 324, de 5 de Junio de 1874, publicado en el Diario Oficial de 13 de Julio del mismo año, que aprobó el Reglamento del Registro de Contratistas de la Dirección de Planificación de Equipamiento Comunitario.
