@@ -1,0 +1,3 @@
+Artículo Cuadragésimo Tercero: La cuota ordinaria mensual será determinada por la Asamblea General Ordinaria anual a propuesta del Directorio, y no podrá ser inferior a ________, ni superior a _______________ unidad(es) tributaria(s) mensual(es).
+Asimismo, la cuota de incorporación será determinada por la Asamblea General Ordinaria del año respectivo, a propuesta del Directorio y no podrá ser inferior a _______________, ni superior a ________________ unidad(es) tributaria(s) mensual(es).
+El Directorio estará autorizado para establecer que el pago y recaudación de las cuotas ordinarias, se haga mensual, trimestral o semestralmente.
