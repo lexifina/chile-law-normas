@@ -1,0 +1,1 @@
+ARTICULO UNICO. Se concede a la sociedad Musical i de Beneficencia Italiana de Copiapó el permiso requerido por el artículo 556 del Código Civil para conservar indefinidamente la propiedad del sitio i casa que posee en la calle Chañarcillo, número 58 de esa ciudad.
