@@ -1,0 +1,2 @@
+Por decreto MOP Nº4.538, de fecha 29 de septiembre de 2000, se expropió el lote de terreno Nº103, superficie 197 M2., rol de avalúo 8-8, comuna de Río Hurtado, para la obra ''Camino Ruta D-595 Ovalle - Hurtado, Sector Tranque Recoleta - Samo Alto, Km.
+9.780,00 a Km. 31.840,00, Etapa III'' y se acordó el valor de indemnización con su propietaria Raquel Gutiérrez Ordenes, ascendente a la cantidad de $5.651.276.-
