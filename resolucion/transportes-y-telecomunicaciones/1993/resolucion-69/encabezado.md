@@ -1,0 +1,2 @@
+PROHIBE CIRCULACION DE VEHICULOS QUE SEÑALA POR RUTA QUE INDICA
+Núm. 69 exenta.- Puerto Montt, 10 de Agosto de 1993.- Vistos: El artículo 118° de la Ley N° 18.290; la Resolución N° 59/85 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; los Oficios Ordinarios N° 1.171 de 03.06.93 y N° 1.454 de 28.07.93, del Sr. Alcalde I. Municipalidad de Valdivia y del Sr. Director de Vialidad Xa Región, respectivamente, Resuelvo:
