@@ -1,0 +1,1 @@
+Desígnase, a contar desde el 30 de Agosto del presente año, a don Arturo Carlos Niño de Zepeda Schele, Ingeniero Mecánico e Ingeniero Nuclear, como Rector Delegado en propiedad, de la Universidad Técnica Federico Santa María. A contar de la misma fecha deja de servir el cargo otorgado según Decreto No. 654/84.
