@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Fisicoculturismo Viña del Mar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 4 de octubre de 1988 y 26 de abril y 18 de octubre de 1990, otorgadas ante los Notarios Públicos de Viña del Mar, don Raúl Tavolari Vásquez, las dos primeras y de doña Ema Irene Bascuñán Núñez, suplente del anterior, la última, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la mencionada corporación.
