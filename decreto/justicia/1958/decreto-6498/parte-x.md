@@ -1,0 +1,2 @@
+Agrégase al N.o 1 del decreto número 185, de 12 de Enero de 1956, que autorizó el funcionamiento de economatos en las Prisiones del país, el siguiente inciso:
+"No obstante lo anterior, el Presidente de la República podrá otorgar en concesión dichos economatos a instituciones mutuales o cooperativas, formadas principalmente por personal de los Servicios de Prisiones, de acuerdo con las bases que se determinen en el respectivo decreto.".
