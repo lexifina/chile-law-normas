@@ -1,0 +1,1 @@
+Artículo único: Amplíase la declaración de Monumento Histórico de la Casa de Máquinas de Ferrocarriles del Estado, de Temuco, aprobada por decreto supremo de Educación N° 582 de 1989, a los límites signados con las letras A, B, C, D, E, F, G, H, I, J, K, L, M y N, conforme al plano que se agrega y que forma parte del presente decreto.
