@@ -1,0 +1,7 @@
+CREA CONSEJO TECNICO CONSULTIVO DE LA DIRECCION DEL TRABAJO Y FIJA SUS OBJETIVOS Y FUNCIONES
+Núm. 1.161 exenta.- Santiago, 7 de noviembre de 2001.- Vistos: Lo dispuesto en los artículos 1º, 7º y 19º de la Constitución Política de la República; los artículos 2º, 3º, 5º, 25 y 28 de la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado; y en el DFL Nº 2, de 1967, del Ministerio del Trabajo y Previsión Social, Ley Orgánica de la Dirección del Trabajo,
+Considerando:
+1.- Que, de acuerdo a la ley, a la Dirección del Trabajo compete, entre otras materias "la divulgación de los principios técnicos y sociales de la legislación laboral"; "la realización de toda acción tendiente a prevenir y resolver los conflictos del trabajo"; "velar por la correcta aplicación de las leyes del trabajo en todo el territorio de la República"; y "en general realizar cualquier gestión o actividad tendiente a una mejor aplicación de las facultades que esta ley u otras le otorgan".
+2.- Que los dinámicos cambios producidos en las relaciones de trabajo y en la organización de la producción, exigen generar espacios para recoger los aportes, especialmente de carácter técnico, de los ciudadanos y actores sociales, usuarios o interesados, en el devenir del mundo del trabajo.
+3.- Que resulta altamente conveniente para el órgano administrativo conocer y acoger -cuando corresponda- dichos aportes, para enriquecer su quehacer institucional.
+R e s u e l v o:
