@@ -1,0 +1,6 @@
+1.- Modifícase en el numeral N° 1, de la parte resolutiva, de la resolución N° 3381/91, el número de toneladas métricas objeto de las adquisiciones, sustituyéndose 20.000 por 5.000.
+2.- Para los efectos del cómputo de las 5.000 toneladas métricas exigidas al adquirente de trigo, en los años 1990 y 1991, se considerarán las adquisiciones efectuadas por empresas vinculadas a aquellas dedicadas preferentemente, a la compra de trigo. En tal circunstancia, las adquisiciones efectuadas se sumarán recíprocamente; esta sumatoria determinará el cumplimiento del requisito para la procedencia de la obligación legal.
+3.- Se establecen las obligaciones que se señalan más adelante, para aquellos contribuyentes individualizados en la presente resolución y la N° 3381/91, que realicen tareas de depósito y maquila de trigo los que deberán:
+a) Registrar en un Libro Auxiliar de "Control de depósito y maquila", debidamente registrado y timbrado en el Servicio, las entradas y salidas de trigo del establecimiento. En el caso de maquila, la cantidad de harina.
+b) Archivar cronológicamente las Guías de Despacho que amparan el traslado del trigo en depósito o maquila.
+c) Emitir Guía de Despacho por la salida desde el establecimiento, del trigo o harina en su caso, depósitada o en maquila.
