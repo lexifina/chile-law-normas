@@ -106,8 +106,13 @@ de Atacama.
 14.Paso Socompa Permanente Paso de personas y todo tipo
 24°27'S de operaciones aduaneras.
 68°17'W
-15.Caleta Coloso Permanente Paso de personas y todo tipo de
+15.Caleta Coloso Permanente Paso de personas y
+todo tipo de
 operaciones aduaneras.
+16.Sector Norte Permanente Paso de personas y
+Paso Jama Operaciones
+23°13'20"S de importeción
+67°03'46"w de graneles gaseosos
 E. SUJETOS A LA JURISDICCION DE LA ADUANA DE CHAÑARAL:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Barquito Permanente Paso de personas y todo tipo
