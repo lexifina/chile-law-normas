@@ -1,0 +1,2 @@
+Artículo segundo: Durante estos días se izará el Pabellón Nacional a media asta en las sedes de los Gobiernos Regional y Provinciales, en las oficinas y reparticiones públicas y en las Unidades de las Fuerzas Armadas y de Carabineros de la respectiva jurisdicción, y se suspenderán los actos y ceremonias de Gobierno que revistan el carácter de festejo.
+Se faculta, además, a las personas y entidades particulares para izar en igual forma el Pabellón Nacional en todos los edificios, residencias o establecimientos de carácter privado.
