@@ -1,0 +1,3 @@
+1º Fíjase una tarifa anual, que se cobrará a las Municipalidades del país por incluir el derecho de aseo en los boletines que emite el Servicio de Impuestos Internos para el cobro del Impuesto Territorial de las propiedades afectas: habitacionales, con destinos varios y sitios eriazos, en la cantidad de 8 UF por comuna más 0,06 UF por predio.
+2º El Servicio de Impuestos Internos se reserva el derecho de rebajar o eximir el pago de este servicio, en virtud de los costos operacionales que implique el cobro de este derecho para cada municipio y de los convenios que se celebren entre ambas instituciones.
+3º La presente resolución regirá a contar del 1 de julio de 2000.
