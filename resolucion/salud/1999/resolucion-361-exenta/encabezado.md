@@ -1,0 +1,5 @@
+APRUEBA ARSENAL FARMACOLOGICO BASICO DE CONSULTORIOS GENERALES DE ATENCION PRIMARIA UBICADOS EN TERRITORIO DE COMPETENCIA DEL SERVICIO DE SALUD ARAUCO
+(Resolución)
+Núm. 361 exenta.- Concepción, 27 de septiembre de 1999.- Vistos: Lo dispuesto en el art. 43 de ley 18.575, Orgánica Constitucional sobre Bases Generales de la Administración del Estado, en el art. 66 de la ley 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional, en los arts. 4, 6 y 14 letra j) del D.L. 2.763 de 1979, en el art. 27 del decreto 395 de 1979, en la resolución exenta Nº 757 del Ministerio de Salud, en el decreto supremo 736 del Ministerio de Salud de 1997 y en la resolución Nº 520 de 1996 de la Contraloría General de la República; y
+Considerando: La necesidad de determinar los productos farmacéuticos que deben ser incluidos en los Arsenales de los Consultorios de Atención Primaria ubicados en el territorio de competencia del Servicio de Salud Arauco y lo propuesto por el Sr. Director del Servicio de Salud Arauco, mediante oficio ordinario Nº 1.914 de 27 de agosto de 1999, dicto la siguiente,
+R e s o l u c i ó n:
