@@ -1,0 +1,6 @@
+Por resolución No. 262, de 14 de Febrero de 1990, de esta Subsecretaría de Pesca del Ministerio de Economía. Fomento y Reconstrucción, se autoriza a doña Soledad del Carmen Nilo Rojas. RUT No. 8.960.973-9. domiciliada en la ciudad de Puerto Montt. Población 22 de Mayo. calle 22 de Mayo No. 571, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria. en Río Maullín, Comuna de Maullín, Provincia de Llanquihue, X Región, en un área de 209.829 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1964 y la Carta del Instituto Hidrográfico de la Armada No. 702:
+Vértice A Latitud 41° 36' 11,00" S Longitud 73° 31' 26,00" W
+Vértice B Latitud 41° 36' 20,00" S Longitud 73° 31 26,00" W
+Vértice C Latitud 41° 36 20.00" S Longitud 73° 31' 14,00" W
+Vértice D Latitud 41° 36' 49.00" S Longitud 73° 31' 51.00' W
+El alga será adquirida de centros de cultivo autorizados. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades. de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
