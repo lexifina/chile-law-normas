@@ -1,0 +1,1 @@
+Apruébase la anulación del acuerdo Nº 251 del Concejo Municipal adoptado en Sesión Ordinaria Nº 62 de fecha 03/12/02 y el decreto alcaldicio exento Nº 1.430 de fecha 05.12.02 que aprobó el Plan Seccional Zona "F" del Cuadrante Avda. Independencia, Olivos, Avda. La Paz y Santos Dumont.
