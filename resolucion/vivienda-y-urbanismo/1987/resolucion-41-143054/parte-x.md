@@ -1,0 +1,1 @@
+Prorrógase a nivel nacional, por 90 días corridos, el plazo fijado por el artículo 18 del DS No. 156, de este Ministerio, de 1986, para acogerse al sistema de renegociación de los créditos hipotecarios a que se refiere el decreto antes mencionado.
