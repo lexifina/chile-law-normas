@@ -105,8 +105,13 @@ CAPITULO 2
 Aplicación, Conceptos y Normas Generales para el Otorgamiento de Licencia y Habilitaciones
 2.1 APLICACION.
 Las disposiciones del presente Reglamento se aplicarán:
-a) A todos los postulantes y titulares de licencia aeronáutica nacional y sus habilitaciones, para el ejercicio de las atribuciones que ellas les confieren; y
-b) a todo el personal aeronáutico extranjero que haya convalidado su licencia o habilitación aeronáutica en Chile.
+a) A todos los postulantes y titulares de
+licencia aeronáutica nacional y sus
+habilitaciones, para el ejercicio de las
+atribuciones que ellas les confieren; y
+b) a todo el personal aeronáutico extranjero que
+haya convalidado su licencia o habilitación
+aeronáutica en Chile.
 2.2 CONCEPTOS DE LICENCIA Y HABILITA-CIONES.
 2.2.1 La licencia aeronáutica está constituida por tres elementos que se refieren a las diversas facultades que la posesión de ésta le confiere a su titular:
 a) Indicativo de la Especialidad:
@@ -122,16 +127,23 @@ La variabilidad de este elemento reside en el hecho que se pueden consignar nuev
 2.3.2 Las licencias y habilitaciones aeronáuticas serán otorgadas y convalidada por la Dirección General de Aeronáutica Civil (DGAC).
 2.3.3 Para ejercer las funciones que acreditan las licencias y habilitaciones de que trata este Reglamento, es menester que los titulares las utilicen sólo mientras se encuentren en plena vigencia.
 2.3.4 La licencia es de carácter permanente, pero las habilitaciones para ejercer las atribuciones que la misma confiere, se suspenden cuando:
-a) Su titular no la haya revalidado en los plazos que se establecen en este Reglamento;
+a) Su titular no la haya revalidado en los plazos
+que se establecen en este Reglamento;
 b) se interrumpa o caduque el certificado médico;
-c) su titular haya sido inhabilitado temporal o definitivamente para la función aeronáutica;
-d) su titular haya cometido infracciones a las disposiciones legales, reglamentarias e instrucciones vigentes;
+c) su titular haya sido inhabilitado temporal o
+definitivamente para la función aeronáutica;
+d) su titular haya cometido infracciones a las
+disposiciones legales, reglamentarias e
+instrucciones vigentes;
 e) su titular no cumpla los requisitos de
 experiencia reciente; o
-f) su titular no apruebe el examen de vuelo periódico de verificación de competencia u otro examen de vuelo.
+f) su titular no apruebe el examen de vuelo
+periódico de verificación de competencia u otro
+examen de vuelo.
 2.3.5 La DGAC exigirá al titular de una licencia y de habilitaciones, siempre que existan razones justificadas, que acredite de nuevo alguno o todos los requisitos que dieron origen al otorgamiento de aquellas. El no cumplimiento de esta exigencia dará lugar a la suspensión de las atribuciones otorgadas.
 2.3.6 La DGAC otorgará una licencia provisional de vuelo a aquellos pilotos que por carecer de licencia vigente, requieran recuperar las capacidades exigidas y de esta forma cumplir con los requisitos inherentes a la licencia de que se trate. De igual forma se otorgará el mencionado documento a titulares de licencias extranjeras que postulen a licencias nacionales.
-2.3.7 Durante el desempeño de las atribuciones aeronáuticas que confieren las licencias y habilitaciones o mientras se realiza una tarea auxiliar, especial o suplementaria de aquellas, el titular de una licencia deberá llevarla consigo para exhibirla a las autoridades aeronáuticas, cuando le sea requerida.
+2.3.7 Durante el desempeño de las atribuciones
+aeronáuticas que confieren las licencias y habilitaciones o mientras se realiza una tarea auxiliar, especial o suplementaria de aquellas, el titular de una licencia deberá llevarla consigo para exhibirla a las autoridades aeronáuticas, cuando le sea requerida.
 2.3.8 La DGAC podrá otorgar duplicados de licencias o reponerlas, a solicitud justificada de los interesados, una vez que éstos hayan realizado los trámites pertinentes.
 2.3.9 La DGAC gravará el otorgamiento, reposición, renovación, convalidación y revalidación de las licencias con el valor fijado por el Reglamento de Tasas y Derecho Aeronáuticos.
 2.3.10 El Código Aeronáutico establece sanciones por incumplimiento de las disposiciones establecidas en este Reglamento.
@@ -155,10 +167,11 @@ a) Controlador de Tránsito Aéreo,
 b) Encargado de Operaciones de Vuelo,
 c) Operador de Servicios de Vuelo, y
 d) Personal de Mantenimiento.
-2.4.1.2.1 El Personal de Mantenimiento, a su vez, se clasifica en:
-a) Mecánico de Mantenimiento,
-b) Supervisor de Mantenimiento, y
-c) Ingeniero.
+2.4.1.2.1.El personal de mantenimiento, a su vez, se clasifican en:
+a) Ayudante de mecánico de mantenimiento;
+b) Mecánico de mantenimiento;
+c) Supervisor de Mantenimiento y
+d) Ingeniero
 2.5 AUTORIZACION PARA EJERCER FUNCIONES
 AERONAUTICAS DE VUELO Y DE TIERRA.
 2.5.1 El ejercicio de las funciones técnicas propias de la aeronáutica requerirá de las licencias y habilitaciones que determine la DGAC.
@@ -172,18 +185,33 @@ AERONAUTICAS DE VUELO Y DE TIERRA.
 2.7 APTITUD SICOFISICA.
 2.7.1 El aspirante que desee obtener o convalidar una licencia aeronáutica deberá cumplir los requisitos sicofísicos exigidos para cada clase de certificación médica, los que deberán mantenerse y ser demostrables durante todo el período de vigencia de la respectiva licencia.
 2.7.2 Los médicos examinadores que efectúen los reconocimientos a quienes soliciten el otorgamiento o revalidación de las licencias o habilitaciones de que trata este Reglamento, serán designados por la DGAC y:
-a) Deberán tener o recibir preparación necesaria en medicina aeronáutica; y
-b) Adquirir conocimientos prácticos y experiencia con respecto a las condiciones en las cuales los titulares de licencias y habilitaciones desempeñarán su función.
+a) Deberán tener o recibir preparación necesaria
+en medicina aeronáutica; y
+b) Adquirir conocimientos prácticos y experiencia
+con respecto a las condiciones en las cuales
+los titulares de licencias y habilitaciones
+desempeñarán su función.
 2.7.3 El aspirante a la obtención de una licencia deberá reunir los requisitos sicofísicos que para ello se establecen en el Capítulo 5 de este Reglamento.
 2.7.4 El reconocimiento incluirá exámenes sicofísicos complementados, según los casos, con exploraciones de laboratorio, radiológicas, electrocardiográficas y otros y se efectuará de acuerdo a los procedimientos especificados por la DGAC.
 2.7.5 Al momento del reconocimiento, el solicitante acreditará ante el médico examinador autorizado su identidad, y aquellos aspirantes que inicien este proceso presentarán además el documento que para este efecto entrega la DGAC. En caso de revalidaciones, sólo se presentará la licencia correspondiente.
 2.7.6 Al iniciar el reconocimiento médico, el solicitante presentará al examinador lo siguiente:
-a) una declaración firmada especificando si se ha sometido antes a este reconocimiento;
-b) en el caso específico del reconocimiento médico inicial la declaración comprenderá además, un historial lo más completo posible, sobre los antecedentes médicos, familiares y personales del candidato;
-c) los antecedentes aeronáuticos que interesen desde el punto de vista sicofísico;
-d) el número de horas voladas desde el último reconocimiento;
-e) información sobre toda la actividad aeronáutica realizada, según la especialidad desde el último reconocimiento;
-f) accidentes o inhabilitaciones sufridas; y g) otros datos que por circunstancias médicas especiales se consideren de interés.
+a) una declaración firmada especificando si se ha
+sometido antes a este reconocimiento;
+b) en el caso específico del reconocimiento
+médico inicial la declaración comprenderá
+además, un historial lo más completo posible,
+sobre los antecedentes médicos, familiares y
+personales del candidato;
+c) los antecedentes aeronáuticos que interesen
+desde el punto de vista sicofísico;
+d) el número de horas voladas desde el último
+reconocimiento;
+e) información sobre toda la actividad
+aeronáutica realizada, según la especialidad
+desde el último reconocimiento;
+f) accidentes o inhabilitaciones sufridas; y
+g) otros datos que por circunstancias médicas
+especiales se consideren de interés.
 2.7.7 El médico examinador autorizado que compruebe falta de veracidad en la declaración hecha por un solicitante, deberá comunicar este hecho a la DGAC. Si la situación detectada involucra a un extranjero, dicho organismo informará al Estado que le otorgó la licencia, para que se tomen las medidas que se estimen apropiadas.
 2.7.8 Los médicos examinadores autorizados informarán a la DGAC acerca de sus conclusiones, de conformidad con los requisitos establecidos por ésta, mediante la emisión del certificado médico correspondiente.
 2.7.9 Las conclusiones obtenidas por los médicos examinadores autorizados y por el Comité Mixto Médico-Operativo, serán remitidas a la DGAC, para su verificación y, si procede, para el otorgamiento de la certificación de salud respectiva.
@@ -233,7 +261,8 @@ Mecánico de Mantenimiento, y
 2.9.1 La vigencia de la licencia será coincidente con vigencia del respectivo certificado médico, de acuerdo a los plazos de duración contemplados en el párrafo 2.7.12, salvo los pilotos privados menores de 40 años cuya licencia será válida por un año y el certificado médico mantendrá la vigencia de veinticuatro meses.
 2.9.2 Para la revalidación de las licencias será necesario que los titulares:
 a) satisfagan los requisitos de experiencia reciente establecidos para cada una de ellas;
-b) mantengan su competencia a satisfacción de la DGAC. En el caso de los pilotos podrá ser demostrada, ya sea en vuelo o en entrenadores sintéticos de vuelo debidamente certificados; y c) se encuentren en posesión de un certificado médico vigente.
+b) mantengan su competencia a satisfacción de la DGAC. En el caso de los pilotos podrá ser demostrada, ya sea en vuelo o en entrenadores sintéticos de vuelo debidamente certificados; y
+c) se encuentren en posesión de un certificado médico vigente.
 2.9.3 Cuando no se satisfagan los requisitos para la revalidación de una determinada licencia, podrá concederse una licencia de grado inferior, si se cumplen los requisitos establecidos para la licencia respectiva.
 2.10 INSTRUCCION RECONOCIDA.
 La DGAC, mediante autorización expresa, podrá conceder los privilegios de instrucción reconocida a instituciones, organismos o empresas aéreas, cuando al visar los programas de instrucción presentados voluntariamente por éstas, resulten coincidentes con el plan de estudio elaborado por dicha autoridad y la instrucción se lleve a cabo bajo su supervisión, cuando así corresponda.
@@ -244,8 +273,18 @@ La DGAC, mediante autorización expresa, podrá conceder los privilegios de inst
 2.11.4 La DGAC otorgará una convalidación a titulares de licencias aeronáuticas de otro Estado cuando exista convenio internacional y de no existir convenio se efectuará bajo condiciones de reciprocidad.
 2.11.5 Toda licencia de piloto expedida por Estados contratantes al Convenio de Aviación Civil Internacional, podrá ser convalidada por la DGAC para los efectos que el personal aeronáutico procedente del extranjero pueda ejercer las siguientes actividades en Chile:
 a) Vuelos de carácter privado;
-b) funciones de asesoría o instrucción, pero sólo por un período determinado y mientras no se cuente en el país con personal calificado disponible para el desempeño de las funciones mencionadas; y
-c) cuando se deba realizar un trabajo aéreo y no exista en el país personal calificado y/o aeronaves para hacerlo, en cuyo caso la convalidación tendrá una validez de cuatro meses renovables a seis meses, de acuerdo a las circunstancias durante el período de doce meses.
+b) funciones de asesoría o instrucción, pero sólo
+por un período determinado y mientras no se
+cuente en el país con personal calificado
+disponible para el desempeño de las funciones
+mencionadas; y
+c) cuando se deba realizar un trabajo aéreo y no
+exista en el país personal calificado y/o
+aeronaves para hacerlo, en cuyo caso la
+convalidación tendrá una validez de cuatro
+meses renovables a seis meses, de acuerdo a las
+circunstancias durante el período de doce
+meses.
 2.11.6 El personal de vuelo extranjero que tripule una aeronave de matrícula chilena arrendada a una empresa extranjera que incluya el control operativo, deberá convalidar su licencia aeronáutica ante la DGAC.
 2.11.7 Los requisitos para convalidar son los siguientes:
 a) encontrarse en posesión de licencia y
@@ -284,10 +323,21 @@ Toda licencia de piloto llevará implícita la autorización para utilizar el eq
 3.1.1.6.2 Los titulares de licencia de piloto comercial y de transporte de línea aérea que hayan cumplido sesenta (60) años de edad, podrán ejercer las atribuciones que dicha licencia les otorga, en operaciones de transporte aéreo internacional, regular o no regular, por compensación ido arrendamiento, debiendo cumplir las limitaciones de edad establecidas por los Estados extranjeros en los que operen.
 3.1.1.7 Registro del tiempo de vuelo.
 El titular de licencia deberá poseer un registro o historial de su actividad aérea (bitácora personal de vuelo), actualizada, a efecto de disponer de la información para demostrar a la DGAC que:
-a) Se mantiene en actividad y cumple los requisitos de experiencia reciente que se establecen en este Reglamento para cada licencia o habilitación;
-b) ha sido recalificado para las funciones aeronáuticas que le corresponda, después de haber estado inactivo un tiempo mayor del que se establece en cada caso para la revalidación de las licencias o habilitaciones;
-c) ha completado la instrucción y adquirido la experiencia aeronáutica requerida para obtener una licencia de categoría superior, o una nueva habilitación; y
-d) ha realizado actividad aeronáutica reciente y cuenta con el registro total de esta actividad.
+a) Se mantiene en actividad y cumple los
+requisitos de experiencia reciente que se
+establecen en este Reglamento para cada
+licencia o habilitación;
+b) ha sido recalificado para las funciones
+aeronáuticas que le corresponda, después de
+haber estado inactivo un tiempo mayor del que
+se establece en cada caso para la revalidación
+de las licencias o habilitaciones;
+c) ha completado la instrucción y adquirido la
+experiencia aeronáutica requerida para obtener
+una licencia de categoría superior, o una nueva
+habilitación; y
+d) ha realizado actividad aeronáutica reciente y
+cuenta con el registro total de esta actividad.
 3.1.1.8 En la bitácora personal de vuelo asignada a cada titular de licencia que la requiera, aparecerá estampado en la tapa y contratapa el número de orden correlativo de la misma, como asimismo, en cada página el número de folio y timbre de la autoridad aeronáutica y contendrá los siguientes datos relativos a la especialidad:
 a) Iniciación del libro, que comprenderá:
 1.- Datos personales del titular, y
@@ -353,8 +403,7 @@ Documento que acredite su condición de alumno
 de un curso de vuelo.
 d) Certificación Médica. Clase Dos.
 3.1.2.2 La licencia de alumno piloto se otorgará para la categoría de la aeronave en que se efectuará la instrucción.
-3.1.2.3 Previo al otorgamiento de la licencia de alumno piloto, el postulante deberá rendir ante la DGAC un examen teórico relativo al material de vuelo en que será instruido.
-3.1.2.4 Atribuciones del titular de la licencia y condiciones que deben observarse para ejercerlas.
+3.1.2.3 Previo al otorgamiento de la Licencia de Alumno Piloto, el postulante deberá acreditar haber rendido y aprobado ante su instructor de vuelo, club aéreo o entidad de instrucción de vuelo, un examen teórico de conocimientos de la aeronave en la cual será instruido 3.1.2.4 Atribuciones del titular de la licencia y condiciones que deben observarse para ejercerlas.
 a) Tripular aeronaves destinadas especialmente a la
 instrucción de vuelo, en compañía de un piloto
 instructor; y
@@ -365,8 +414,15 @@ de un instructor de vuelo y bajo la dirección
 del mismo.
 3.1.2.5 El alumno piloto no está facultado para operar una aeronave en vuelos internacionales.
 3.1.2.6 No se exigirá licencia de alumno piloto:
-a) Cuando la persona que haya de recibir la instrucción de vuelo se halle en posesión de una licencia de piloto vigente; o
-b) cuando la persona que haya de recibir instrucción de vuelo posea una licencia de piloto y ésta se encuentre vencida, la DGAC otorgará una licencia provisional de vuelo sólo para efectos de recibir instrucción, pudiendo así el titular revalidar su licencia.
+a) Cuando la persona que haya de recibir la
+instrucción de vuelo se halle en posesión de
+una licencia de piloto vigente; o
+b) cuando la persona que haya de recibir
+instrucción de vuelo posea una licencia de
+piloto y ésta se encuentre vencida, la DGAC
+otorgará una licencia provisional de vuelo sólo
+para efectos de recibir instrucción, pudiendo
+así el titular revalidar su licencia.
 3.1.3 LICENCIA DE PILOTO PRIVADO DE AVION.
 3.1.3.1 Requisitos para el otorgamiento de la licencia:
 a) Edad:
@@ -412,8 +468,7 @@ los procedimientos de reglaje del altímetro
 y las operaciones en zonas de gran densidad
 de tránsito.
 4.- Actuación Humana.
-Actuación y limitaciones humanas
-correspondientes al piloto privado de avión.
+Actuación y limitaciones humanas correspondientes al piloto privado de avión.
 5.- Meteorología:
 - La aplicación de la meteorología
 aeronáutica elemental;
@@ -421,9 +476,7 @@ aeronáutica elemental;
 meteorológica y uso de la misma; y
 - altimetría.
 6.- Navegación.
-Los aspectos prácticos de la navegación aérea
-y las técnicas de navegación a estima y la
-utilización de cartas aeronáuticas.
+Los aspectos prácticos de la navegación aérea y las técnicas de navegación a estima y la utilización de cartas aeronáuticas.
 7.- Procedimientos operacionales.
 - La utilización de documentos aeronáuticos
 tales como la AIP, los NOTAM, los códigos y
@@ -437,17 +490,11 @@ turbulenta, y otros riesgos operacionales; y
 supervivencia en selva, mar, desierto y zonas
 frías.
 8.- Aerodinámica.
-Los principios de vuelo relativos a los
-aviones y su aplicación.
+Los principios de vuelo relativos a los aviones y su aplicación.
 9.- Radiotelefonía.
-Los procedimientos y fraseología
-radiotelefónicos aplicables a las
-operaciones bajo las reglas de vuelo visual
-y las medidas que deben tomarse en caso de
-falla de comunicaciones.
+Los procedimientos y fraseología radiotelefónicos aplicables a las operaciones bajo las reglas de vuelo visual y las medidas que deben tomarse en caso de falla de comunicaciones.
 10.- Equipo.
-Conocimientos y procedimientos de
-utilización del respondedor (transponder).
+Conocimientos y procedimientos de utilización del respondedor (transponder).
 d) Experiencia.
 1.- Haber realizado como mínimo cuarenta (40)
 horas de vuelo como piloto de avión. La DGAC
@@ -468,11 +515,9 @@ o más en helicóptero - diez (10) hrs;
 - cien (100) hrs o más en
 planeadores - diez (10) hrs.
 3.- La DGAC determinará las etapas del curso de
-vuelo que se reducirán en relación a la
-experiencia indicada en el punto 2 anterior.
+vuelo que se reducirán en relación a la experiencia indicada en el punto 2 anterior.
 4.- En la etapa de instrucción de vuelo
-contemplada en 1 anterior, deberá
-considerarse como mínimo lo siguiente:
+contemplada en 1 anterior, deberá considerarse como mínimo lo siguiente:
 - Diez (10) horas de vuelo " solo" , bajo la
 supervisión de un instructor de vuelo;
 - cinco (5) horas de vuelo de travesía " solo" ; y
@@ -480,11 +525,7 @@ supervisión de un instructor de vuelo;
 de 270 km (150 NM) con aterrizajes completos
 en dos aeródromos diferentes.
 e) Instrucción de vuelo:
-Haber recibido instrucción en aviones con doble comando.
-El instructor se asegurará de que la experiencia
-operacional del solicitante ha alcanzado el nivel de
-actuación exigido al piloto privado, como mínimo en los
-siguientes aspectos:
+Haber recibido instrucción en aviones con doble comando. El instructor se asegurará de que la experiencia operacional del solicitante ha alcanzado el nivel de actuación exigido al piloto privado, como mínimo en los siguientes aspectos:
 1.- Actividades previas al vuelo, incluyendo
 determinación de peso y estiba, inspección
 y servicios del avión;
@@ -542,35 +583,22 @@ doble mando en vuelo nocturno que incluya
 despegues, aterrizajes y navegación.
 3.1.3.3 Revalidación de la licencia.
 Será necesario demostrar ante la DGAC que posee la siguiente experiencia reciente:
-a) Haber efectuado en los últimos doce meses,
-como piloto al mando de una aeronave de la
-categoría y clase que figuran en su licencia,
-no menos de doce (12) horas de vuelo, de las
-cuales dos deberán ser de vuelo de travesía.
-Seis (6) de las doce horas exigidas deberán
-haber sido voladas en el último semestre
-efectuando 6 aterrizajes como mínimo; y
-b) si en la licencia figura alguna habilitación
-de tipo de aeronave, haber efectuado en una
-aeronave de ese tipo, ejerciendo las funciones
-que correspondan, no menos de cuatro (4) horas
-de vuelo en los últimos doce meses. Estas
-cuatro (4) horas de vuelo podrán formar parte
-del total anual y semestral exigidas.
-3.1.3.4 Cuando el titular de una licencia de piloto privado de avión posea la habilitación de vuelo por instrumentos, al revalidar su licencia, será preciso que se cumplan las siguientes condiciones:
-a) Haber efectuado en los últimos seis meses en
-una aeronave clase y tipo que figure en su
-licencia, seis (6) horas como piloto al mando o
-doce (12) horas como copiloto en operaciones
-bajo las reglas de vuelo por instrumentos; y
-b) aprobar ante la DGAC cada doce meses, un examen
-práctico de vuelo por instrumentos.
-3.1.3.5 Cuando no se cumpla totalmente el requisito de experiencia reciente, el piloto solicitará a la DGAC una licencia provisional de vuelo que le permita recibir instrucción de reentrenamiento y con este requisito cumplido deberá:
+a) Haber efectuado en los últimos doce meses, como piloto al mando de una aeronave de la categoría y clase que figuran en su licencia, no menos de doce (12) horas de vuelo, de las cuales dos deberán ser de vuelo de travesía.
+Seis (6) de las doce horas exigidas deberán haber sido voladas en el último semestre efectuando 6 aterrizajes como mínimo; y
+b) si en la licencia figura alguna habilitación de tipo de aeronave, haber efectuado en una aeronave de ese tipo, ejerciendo las funciones que correspondan, no menos de cuatro (4) horas de vuelo en los últimos doce meses. Estas cuatro (4) horas de vuelo podrán formar parte del total anual y semestral exigidas.
+3.1.3.4 Cuando el titular de una licencia de piloto
+privado de avión posea la habilitación de vuelo por instrumentos, al revalidar su licencia, será preciso que se cumplan las siguientes condiciones:
+a) Haber efectuado en los últimos seis meses en una aeronave clase y tipo que figure en su licencia, seis (6) horas como piloto al mando o doce (12) horas como copiloto en operaciones bajo las reglas de vuelo por instrumentos; y
+b) aprobar ante la DGAC cada doce meses, un examen práctico de vuelo por instrumentos.
+3.1.3.5 Cuando no se cumpla totalmente el requisito
+de experiencia reciente, el piloto solicitará a la DGAC una licencia provisional de vuelo que le permita recibir instrucción de reentrenamiento y con este requisito cumplido deberá:
 a) Someterse a reentrenamiento con instructor, el que emitirá un certificado acreditando que el titular de la licencia cumple con el nivel de eficiencia exigido para el desempeño de las atribuciones que su licencia le confiere;
 b) en todos aquellos casos en que el titular de licencia de piloto no acredite actividad de vuelo durante el período de vigencia de su licencia, deberá someterse a reentrenamiento con un instructor y rendir examen teórico y práctico ante la DGAC; y
 c) cuando no se cumplan los requisitos de 3.1.3.3 letra b), el piloto deberá someterse a las pruebas que para cada caso determine la DGAC.
-3.1.3.6 Para todos los efectos del proceso de revalidación será necesario presentar Certificación Médica Clase 2.
-3.1.3.7 El titular de una licencia de piloto privado de avión, cada cuatro años deberá someterse a un proceso de estandarización con un instructor de vuelo del material correspondiente.
+3.1.3.6 Para todos los efectos del proceso de
+revalidación será necesario presentar Certificación Médica Clase 2.
+3.1.3.7 El titular de una licencia de piloto privado de
+avión, cada cuatro años deberá someterse a un proceso de estandarización con un instructor de vuelo del material correspondiente.
 3.1.4 LICENCIA DE PILOTO PRIVADO DE HELICOPTERO.
 3.1.4.1 Requisitos para el otorgamiento de la
 licencia:
@@ -611,8 +639,7 @@ Los principios de vuelo relativos a los helicópteros.
 9.- Radiotelefonía.
 Los procedimientos y fraseología radiotelefónicos aplicables a las operaciones bajo reglas de vuelo visual y las medidas que deben tomarse en caso de falla de las comunicaciones.
 10.- Equipo.
-Conocimiento y utilización del respondedor
-(transponder).
+Conocimiento y utilización del respondedor (transponder).
 d) Experiencia:
 1.- Haber realizado como mínimo cuarenta (40) horas de vuelo como piloto de helicóptero. La DGAC determinará si la instrucción recibida por el piloto en un entrenador sintético de vuelo reconocido por dicha autoridad, es aceptable como parte del tiempo total de vuelo de cuarenta horas. El crédito por dicha experiencia se limitará a un máximo de cinco (5) horas.
 2.- Cuando el solicitante tenga tiempo de vuelo como piloto en aviones o en planeadores se aplicará la siguiente disminución para:
@@ -634,48 +661,70 @@ NM), con aterrizajes completos en dos
 aeródromos diferentes.
 e) Instrucción de vuelo.
 Haber realizado un mínimo de veinte (20) horas de instrucción en helicópteros con doble comando. El instructor se asegurará que la experiencia operacional del solicitante ha alcanzado el nivel de actuación exigido al piloto privado, como mínimo en los siguientes aspectos:
-1.- Actividades previas al vuelo, incluyendo determinación de peso y estiba, inspección y servicio del helicóptero;
-2.- operaciones en el aeródromo y en circuito de tránsito; precauciones y procedimientos en materia de prevención de colisiones;
-3.- recuperación en la etapa incipiente del descenso vertical lento con motor; técnicas de recuperación con el rotor a bajo régimen, dentro del régimen normal del motor;
-4.- maniobras y recorridos en tierra; vuelo estacionario; despegues y aterrizajes normales, fuera de la dirección del viento y en terreno desnivelado;
-5.- despegues y aterrizajes con la potencia mínima necesaria; técnicas de despegues y aterrizajes en condiciones de máxima performance, operaciones en emplazamientos restringidos; paradas rápidas;
-6.- vuelo de travesía por referencia visual, navegación a estima y, cuando las haya, con radioayudas para la navegación;
-7. operaciones de emergencia, incluyendo mal funcionamiento simulado del motor del helicóptero; aproximaciones y aterrizajes en autorrotación;
-8.- operaciones en tránsito desde y hacia aeródromos controlados, cumplimiento de los procedimientos de los servicios de tránsito aéreo, procedimientos y fraseología radiotelefónicos; y
-9.- instrucción de vuelo guiándose exclusivamente por instrumentos, incluyendo la ejecución de un viraje nivelado de 180º, en un helicóptero equipado con los instrumentos apropiados.
+1.- Actividades previas al vuelo, incluyendo
+determinación de peso y estiba, inspección y servicio
+del helicóptero;
+2.- operaciones en el aeródromo y en circuito de
+tránsito; precauciones y procedimientos en materia de
+prevención de colisiones;
+3.- recuperación en la etapa incipiente del descenso
+vertical lento con motor; técnicas de recuperación con
+el rotor a bajo régimen, dentro del régimen normal del
+motor;
+4.- maniobras y recorridos en tierra; vuelo
+estacionario; despegues y aterrizajes normales, fuera de
+la dirección del viento y en terreno desnivelado;
+5.- despegues y aterrizajes con la potencia mínima
+necesaria; técnicas de despegues y aterrizajes en
+condiciones de máxima performance, operaciones en
+emplazamientos restringidos; paradas rápidas;
+6.- vuelo de travesía por referencia visual, navegación
+a estima y, cuando las haya, con radioayudas para la
+navegación;
+7. operaciones de emergencia, incluyendo mal
+funcionamiento simulado del motor del helicóptero;
+aproximaciones y aterrizajes en autorrotación;
+8.- operaciones en tránsito desde y hacia aeródromos
+controlados, cumplimiento de los procedimientos de los
+servicios de tránsito aéreo, procedimientos y
+fraseología radiotelefónicos; y
+9.- instrucción de vuelo guiándose exclusivamente por
+instrumentos, incluyendo la ejecución de un viraje
+nivelado de 180º, en un helicóptero equipado con los
+instrumentos apropiados.
 f) Pericia.
 Haber demostrado su capacidad para ejecutar, como piloto al mando de un helicóptero, los procedimientos y maniobras descritos en letra e), anterior, con un grado de competencia apropiado a las atribuciones que la licencia de piloto privado de helicóptero confiere a su titular, debiendo:
-1.- Pilotar el helicóptero dentro de las limitaciones de éste.
-2.- ejecutar todas las maniobras con seguridad y precisión.
+1.- Pilotar el helicóptero dentro de las limitaciones de
+éste.
+2.- ejecutar todas las maniobras con seguridad y
+precisión.
 3.- demostrar buen juicio y aptitud para el vuelo.
 4.- aplicar los conocimientos aeronáuticos; y
-5.- dominar el helicóptero en todo momento de modo que nunca haya dudas en cuanto a la ejecución de algún procedimiento o maniobra.
+5.- dominar el helicóptero en todo momento de modo que
+nunca haya dudas en cuanto a la ejecución de algún
+procedimiento o maniobra.
 g) Certificación médica: Clase Dos.
 3.1.4.2 Atribuciones del titular de la licencia y condiciones que deben observarse para ejercerlas:
 a) Desempeñarse, pero sin remuneración, como piloto al mando o como copiloto de cualquier helicóptero que realice vuelos no remunerados.
 b) Para ejercer las atribuciones de noche, el solicitante deberá haber recibido instrucción en helicóptero con doble comando en vuelo nocturno que incluya despegues, aterrizajes y navegación.
 3.1.4.3 Revalidación de la licencia.
 Será necesario demostrar ante la DGAC que posee por lo menos, la siguiente experiencia reciente:
-a) Haber efectuado en un helicóptero del tipo que
-figura en la habilitación como piloto al mando,
-no menos de doce (12) horas de vuelo en los
-últimos doce meses. Seis (6) de estas horas
-deberán haber sido efectuadas en el último
-semestre.
-b) Cuando el titular de una licencia de piloto
-privado de helicóptero posea la habilitación de
-vuelo por instrumentos de helicóptero, al
-revalidar la licencia, será preciso que se
-cumplan las siguientes condiciones:
+a) Haber efectuado en un helicóptero del tipo que figura en la habilitación como piloto al mando, no menos de doce (12) horas de vuelo en los últimos doce meses. Seis (6) de estas horas deberán haber sido efectuadas en el último semestre.
+b) Cuando el titular de una licencia de piloto privado de helicóptero posea la habilitación de vuelo por instrumentos de helicóptero, al revalidar la licencia, será preciso que se cumplan las siguientes condiciones:
 1.- Haber efectuado en los últimos seis meses en un helicóptero clase y tipo que figure en su licencia, seis (6) horas como piloto al mando o doce (12) como copiloto en operaciones conducidas bajo reglas de vuelo por instrumentos; y
 2.- aprobar ante la DGAC, cada doce meses, un examen práctico de vuelo por instrumentos.
-3.1.4.4 Cuando no se cumpla totalmente el requisito de experiencia reciente, el piloto deberá someterse a reentrenamiento con instructor, el que emitirá un certificado acreditando que el titular de la licencia cumple con el nivel de eficiencia exigido para el desempeño de las atribuciones que ésta le confiere. Previamente, deberá solicitar a la DGAC una licencia provisional de vuelo que le permita recibir esta instrucción.
-3.1.4.5. En todos aquellos casos en que el titular de licencia de piloto no acredite actividad de vuelo durante el período de vigencia de su licencia, deberá solicitar una licencia provisional de vuelo para someterse a reentrenamiento con instructor y rendir examen teórico y práctico ante la DGAC.
-3.1.4.6. El titular de una licencia de piloto privado de helicóptero, cada cuatro años, deberá someterse a un proceso de estandarización con un instructor de vuelo del material correspondiente.
-3.1.4.7. Para todos los efectos del proceso de revalidación, será necesario presentar Certificación Médica Clase 2.
+3.1.4.4 Cuando no se cumpla totalmente el requisito
+de experiencia reciente, el piloto deberá someterse a reentrenamiento con instructor, el que emitirá un certificado acreditando que el titular de la licencia cumple con el nivel de eficiencia exigido para el desempeño de las atribuciones que ésta le confiere. Previamente, deberá solicitar a la DGAC una licencia provisional de vuelo que le permita recibir esta instrucción.
+3.1.4.5. En todos aquellos casos en que el titular de
+licencia de piloto no acredite actividad de vuelo durante el período de vigencia de su licencia, deberá solicitar una licencia provisional de vuelo para someterse a reentrenamiento con instructor y rendir examen teórico y práctico ante la DGAC.
+3.1.4.6. El titular de una licencia de piloto privado
+de helicóptero, cada cuatro años, deberá someterse a un proceso de estandarización con un instructor de vuelo del material correspondiente.
+3.1.4.7. Para todos los efectos del proceso de
+revalidación, será necesario presentar Certificación Médica Clase 2.
 3.1.5 LICENCIA DE PILOTO PRIVADO DE PLA-
 NEADOR.
-3.1.5.1 Requisitos para el otorgamiento de la licencia.
+3.1.5.1 Requisitos para el otorgamiento de la
+licencia.
 a) Edad: Mínima dieciséis (16) años.
 Cuando el solicitante sea menor de dieciocho
 (18) años, deberá demostrar que cuenta con el
@@ -736,38 +785,63 @@ Los principios de vuelo relativos a los planeadores y su aplicación.
 9.- Radiotelefonía.
 Los procedimientos y fraseología radiotelefónicos correspondientes a las operaciones bajo reglas de vuelo visual y las medidas que deben adoptarse en caso de falla de las comunicaciones.
 d) Experiencia.
-1.- Haber realizado como mínimo quince (15) horas de vuelo o sesenta lanzamientos y aterrizajes como piloto de planeador, que incluirán dos (2) horas de vuelo " solo" .
-2.- Cuando el solicitante posea más de cien (100) horas de vuelo como piloto de aviones o de helicópteros se aplicará una disminución del 50% de lo requerido en el párrafo anterior.
+1.- Haber realizado como mínimo quince (15) horas de
+vuelo o sesenta lanzamientos y aterrizajes como piloto
+de planeador, que incluirán dos (2) horas de vuelo "
+solo" .
+2.- Cuando el solicitante posea más de cien (100) horas
+de vuelo como piloto de aviones o de helicópteros se
+aplicará una disminución del 50% de lo requerido en el
+párrafo anterior.
 e) Instrucción de Vuelo.
 Haber adquirido experiencia operacional en planeadores como mínimo en los siguientes aspectos:
-1.- Actividades previas al vuelo, que incluirán enganche e inspección visual;
-2.- técnicas y procedimientos relativos al lanzamiento y al ascenso, que incluirán las limitaciones aplicables, los procedimientos de emergencia y las señales utilizadas;
-3.- circuitos de tránsito y precauciones en materia de prevención de colisiones;
+1.- Actividades previas al vuelo, que incluirán enganche
+e inspección visual;
+2.- técnicas y procedimientos relativos al lanzamiento y
+al ascenso, que incluirán las limitaciones aplicables,
+los procedimientos de emergencia y las señales
+utilizadas;
+3.- circuitos de tránsito y precauciones en materia de
+prevención de colisiones;
 4.- control del planeador por referencia visual externa;
 5.- el vuelo en toda la envolvente de vuelo;
-6.- reconocimiento y recuperación de descensos rápidos, de aproximación al stall y del stall;
+6.- reconocimiento y recuperación de descensos rápidos,
+de aproximación al stall y del stall;
 7.- vuelo de travesía por referencia visual y a estima;
-8.- lanzamiento, aproximaciones y aterrizajes normales con viento de costado; y
+8.- lanzamiento, aproximaciones y aterrizajes normales
+con viento de costado; y
 9.- procedimientos de emergencia.
 f) Pericia.
 Haber demostrado su capacidad para ejecutar, como piloto al mando de un planeador, con un grado de competencia apropiado a las atribuciones que la licencia de piloto de planeador confiere a su titular, debiendo:
-1.- Pilotar el planeador dentro de las limitaciones de éste;
-2.- ejecutar todas las maniobras con suavidad y precisión;
+1.- Pilotar el planeador dentro de las limitaciones de
+éste;
+2.- ejecutar todas las maniobras con suavidad y
+precisión;
 3.- demostrar buen juicio y aptitud para el vuelo;
 4.- aplicar los conocimientos aeronáuticos; y
-5.- dominar el planeador en todo momento, de modo que nunca haya dudas en cuanto a la ejecución de algún procedimiento o maniobra.
+5.- dominar el planeador en todo momento, de modo que
+nunca haya dudas en cuanto a la ejecución de algún
+procedimiento o maniobra.
 g) Certificación médica: Clase Dos.
-3.1.5.2 Atribuciones del titular de la licencia y condiciones que deben observarse para ejercerlas.
-- Actuar como piloto al mando de cualquier planeador, siempre y cuando tenga experiencia operacional en el método de lanzamiento utilizado.
+3.1.5.2 Atribuciones del titular de la licencia y
+condiciones que deben observarse para ejercerlas.
+- Actuar como piloto al mando de cualquier planeador,
+siempre y cuando tenga experiencia operacional en el
+método de lanzamiento utilizado.
 3.1.5.3 Revalidación de la licencia.
 Será necesario demostrar ante la DGAC que ha efectuado en planeador, en los últimos doce meses, nueve vuelos de una duración no inferior a quince (15) minutos cada uno. Cuatro de estos vuelos, deberán haber sido efectuados en el último se-mestre.
-3.1.5.4 Cuando no se cumpla totalmente el requisito de experiencia reciente, el piloto deberá someterse a reentrenamiento con instructor, el que emitirá un certificado acreditando que el titular de la licencia cumple con el nivel de eficiencia exigido para el desempeño de las atribuciones que su licencia le confiere. Previamente, solicitará a la DGAC una licencia provisional de vuelo que le permita recibir esta instrucción.
-3.1.5.5 En todos aquellos casos en que el titular de la licencia de piloto no acredite actividad de vuelo durante el período de vigencia de su licencia, deberá solicitar una licencia provisional de vuelo para someterse a reentrenamiento con instructor y rendir examen teórico y práctico ante la DGAC.
-3.1.5.6 El titular de una licencia de piloto privado de planeador, cada cuatro años deberá someterse a un proceso de estandarización con un instructor de vuelo del material correspondiente.
-3.1.5.7 Para todos los efectos del proceso de revalidación será necesario presentar Certificación Médica Clase 2.
+3.1.5.4 Cuando no se cumpla totalmente el requisito de
+experiencia reciente, el piloto deberá someterse a reentrenamiento con instructor, el que emitirá un certificado acreditando que el titular de la licencia cumple con el nivel de eficiencia exigido para el desempeño de las atribuciones que su licencia le confiere. Previamente, solicitará a la DGAC una licencia provisional de vuelo que le permita recibir esta instrucción.
+3.1.5.5 En todos aquellos casos en que el titular de
+la licencia de piloto no acredite actividad de vuelo durante el período de vigencia de su licencia, deberá solicitar una licencia provisional de vuelo para someterse a reentrenamiento con instructor y rendir examen teórico y práctico ante la DGAC.
+3.1.5.6 El titular de una licencia de piloto privado
+de planeador, cada cuatro años deberá someterse a un proceso de estandarización con un instructor de vuelo del material correspondiente.
+3.1.5.7 Para todos los efectos del proceso de
+revalidación será necesario presentar Certificación Médica Clase 2.
 3.1.6 LICENCIA DE PILOTO PRIVADO DE GLOBO.
 3.1.6.1 los requisitos que se establecen en este título, son los mismos exigidos para Globos Libres, Globos Cautivos o Dirigibles, según sea el aerostato al cual postula el Piloto Privado.
-3.1.6.2 Requisitos para el otorgamiento de la licencia:
+3.1.6.2 Requisitos para el otorgamiento de la
+licencia:
 a) Edad.: Mínima dieciocho (18) años.
 b) Nivel educacional: Enseñanza Media completa o
 estudios equivalentes.
@@ -824,21 +898,33 @@ d) Experiencia.
 Haber realizado como mínimo dieciséis (16) horas de vuelo como piloto de globo que incluirán por lo menos, ocho ascensiones y aterrizajes de las cuales una de estas horas debe ser de vuelo " solo" .
 e) Instrucción de Vuelo.
 Haber adquirido experiencia operacional en globos, como mínimo en los siguientes aspectos:
-1.- Actividades previas al vuelo, que incluirán el montaje, aparejo, inflado, amarre e inspección;
-2.- técnicas y procedimientos relativos al vuelo, que incluirán las limitaciones aplicables, los procedimientos de emergencia y las señales utilizadas;
-3.- precauciones en materia de prevención de colisiones;
+1.- Actividades previas al vuelo, que incluirán el
+montaje, aparejo, inflado, amarre e inspección;
+2.- técnicas y procedimientos relativos al vuelo,
+que incluirán las limitaciones aplicables, los
+procedimientos de emergencia y las señales
+utilizadas;
+3.- precauciones en materia de prevención de
+colisiones;
 4.- control del globo por referencia visual externa;
-5.- reconocimiento y recuperación de descensos rápidos;
-6.- vuelo de travesía por referencia visual y a estima;
-7.- aproximaciones y aterrizajes, incluido el manejo en tierra; y
+5.- reconocimiento y recuperación de descensos
+rápidos;
+6.- vuelo de travesía por referencia visual y a
+estima;
+7.- aproximaciones y aterrizajes, incluido el manejo
+en tierra; y
 8.- procedimientos de emergencia.
 f) Pericia.
 Haber demostrado su capacidad para ejecutar como piloto al mando de globo los procedimientos y maniobras indicados en letra e) anterior, con un grado de competencia apropiado a las atribuciones que la licencia de piloto privado de globo confiere a su titular, debiendo:
-1.-Pilotar el globo dentro de las limitaciones de éste;
-2.-ejecutar todas las maniobras con seguridad y precisión;
+1.-Pilotar el globo dentro de las limitaciones de
+éste;
+2.-ejecutar todas las maniobras con seguridad y
+precisión;
 3.-demostrar buen juicio y aptitud para el vuelo;
 4.-aplicar los conocimientos aeronáuticos; y
-5.-dominar el globo en todo momento, de modo que nunca haya dudas en la ejecución de algún procedimiento o maniobra.
+5.-dominar el globo en todo momento, de modo que
+nunca haya dudas en la ejecución de algún
+procedimiento o maniobra.
 g) Certificación médica: Clase Dos.
 3.1.6.3 Atribuciones del titular de la licencia y condiciones que deben observarse para ejercerlas: Actuar como piloto al mando de cualquier globo, siempre que tenga experiencia operacional en estas aeronaves, ya sea de aire caliente o de gas, según corresponda; y
 3.1.6.4 Para que las atribuciones de la licencia puedan ejercerse de noche el solicitante deberá contar con una autorización especial de la DGAC y poseer experiencia en este tipo de operación la que consistirá en dos ascensiones de noche, con un promedio de duración de dos (2) horas cada una, bajo la supervisión de un piloto de globo con experiencia en operaciones de vuelo nocturno.
@@ -851,7 +937,8 @@ Será necesario demostrar ante la DGAC, que se han efectuado en los últimos doc
 3.1.7 LICENCIA DE PILOTO COMERCIAL DE AVION.
 3.1.7.1 Requisitos para el otorgamiento de la licencia.
 a) Edad: Mínima dieciocho (18) años.
-b) Nivel educacional: Educación Media completa o estudios equivalentes.
+b) Nivel educacional: Educación Media completa o
+estudios equivalentes.
 c) Conocimientos.
 El postulante deberá demostrar ante la DGAC, mediante exámenes, sus conocimientos respecto a las siguientes materias:
 1.- Legislación y Reglamentación Aérea.
@@ -945,29 +1032,55 @@ instrumentos, de las cuales un máximo de cinco
 4.- Para actuar en operaciones de transporte público en aviones que requieran copiloto, el piloto comercial deberá poseer las habilitaciones de multimotor y de vuelo por instrumentos.
 e) Instrucción de vuelo.
 Haber recibido instrucción en aviones con doble comando. El instructor se asegurará que la experiencia operacional del solicitante ha alcanzado el nivel de actuación exigido al piloto comercial, como mínimo en los siguientes aspectos:
-1.- Actividades previas al vuelo, incluso determinación de peso y estiba, inspección y servicio del avión;
-2.- operaciones en el aeródromo y en el circuito de tránsito, precauciones y procedimientos en materia de prevención de colisiones;
+1.- Actividades previas al vuelo, incluso determinación
+de peso y estiba, inspección y servicio del avión;
+2.- operaciones en el aeródromo y en el circuito de
+tránsito, precauciones y procedimientos en materia de
+prevención de colisiones;
 3.- control del avión por referencia visual externa;
-4.- vuelo a velocidades aerodinámicas críticas, recuperación de descensos rápidos de proximidad al stall y de stall;
-5.- despegues y aterrizajes normales y con viento de costado;
-6.- despegues de máxima performance (pista corta y franqueamiento de obstáculos), aterrizajes en pista corta;
-7.- maniobras básicas de vuelo y restablecimiento de la línea de vuelo a partir de actitudes anormales, por referencia solamente a los instrumentos básicos de vuelo;
-8.- vuelo de travesía por referencia visual, navegación a estima y con radioayudas para la navegación, procedimientos en caso de desviación de ruta;
-9.- procedimientos y maniobras anormales y de emergencia; y
-10.- operaciones desde, hacia y en tránsito hacia y desde aeródromos controlados, cumplimiento de los procedimientos de los servicios de tránsito aéreo, procedimientos y fraseología radiotelefónicos.
+4.- vuelo a velocidades aerodinámicas críticas,
+recuperación de descensos rápidos de proximidad al stall
+y de stall;
+5.- despegues y aterrizajes normales y con viento de
+costado;
+6.- despegues de máxima performance (pista corta y
+franqueamiento de obstáculos), aterrizajes en pista
+corta;
+7.- maniobras básicas de vuelo y restablecimiento de la
+línea de vuelo a partir de actitudes anormales, por
+referencia solamente a los instrumentos básicos de
+vuelo;
+8.- vuelo de travesía por referencia visual, navegación
+a estima y con radioayudas para la navegación,
+procedimientos en caso de desviación de ruta;
+9.- procedimientos y maniobras anormales y de
+emergencia; y
+10.- operaciones desde, hacia y en tránsito hacia y
+desde aeródromos controlados, cumplimiento de los
+procedimientos de los servicios de tránsito aéreo,
+procedimientos y fraseología radiotelefónicos.
 f) Pericia.
 Haber demostrado su capacidad para ejecutar, como piloto al mando de un avión, los procedimientos y maniobras descritos en e) anterior, con un grado de competencia apropiado a las atribuciones que la licencia de piloto comercial de avión confiere a su titular, debiendo:
 1.- Pilotar el avión dentro de las limitaciones de éste;
-2.- ejecutar todas las maniobras con seguridad y precisión;
+2.- ejecutar todas las maniobras con seguridad y
+precisión;
 3.-demostrar buen juicio y aptitud para el vuelo;
 4.- aplicar los conocimientos aeronáuticos; y
-5.- dominar el avión en todo momento de modo que nunca haya dudas en cuanto a la ejecución de algún procedimiento o maniobra.
+5.- dominar el avión en todo momento de modo que nunca
+haya dudas en cuanto a la ejecución de algún
+procedimiento o maniobra.
 g) Certificación médica: Clase Uno.
 3.1.7.2 Atribuciones del titular de la licencia de piloto comercial de avión y condiciones que deben observarse:
-a) Ejercer todas las atribuciones del titular de una licencia de piloto privado de avión;
-b) actuar como piloto al mando en aviones dedicado a vuelos de trabajos aéreos;
-c) actuar como piloto al mando en servicios de transporte comercial, en aviones certificados para operaciones con un solo piloto; y
-d) actuar como copiloto en servicios de transporte comercial en aviones que requieran copiloto.
+a) Ejercer todas las atribuciones del titular de
+una licencia de piloto privado de avión;
+b) actuar como piloto al mando en aviones
+dedicado a vuelos de trabajos aéreos;
+c) actuar como piloto al mando en servicios de
+transporte comercial, en aviones certificados
+para operaciones con un solo piloto; y
+d) actuar como copiloto en servicios de
+transporte comercial en aviones que requieran
+copiloto.
 3.1.7.3 Para que las atribuciones de la licencia puedan ejercerse de noche, deberá haber realizado cinco (5) horas de vuelo nocturno que comprendan 5 despegues y 5 aterrizajes como piloto al mando, en aviones con doble mando.
 3.1.7.4 Revalidación de la licencia.
 Será necesario demostrar ante la DGAC que posee por lo menos la siguiente experiencia reciente:
@@ -1029,12 +1142,7 @@ información meteorológica, previo al vuelo y
 durante el vuelo y uso de la misma; y
 - altimetría.
 6.- Navegación.
-- Conceptos de navegación aérea, incluida la
-utilización de cartas aeronáuticas, instrumentos
-y ayudas para la navegación; la comprensión de
-los principios y características de los sistemas
-de navegación apropiados y el manejo del equipo
-de a bordo;
+- Conceptos de navegación aérea, incluida la utilización de cartas aeronáuticas, instrumentos y ayudas para la navegación; la comprensión de los principios y características de los sistemas de navegación apropiados y el manejo del equipo de a bordo;
 7.-Procedimientos operacionales.
 - La utilización de documentos aeronáuticos tales
 como la AIP, NOTAM, códigos y abreviaturas
@@ -1078,34 +1186,81 @@ podrán ser en entrenador.
 3.- Cuando el solicitante tenga tiempo de vuelo como piloto de aeronaves de otras categorías, la DGAC determinará si dicha experiencia es aceptable y, en tal caso, aplicará la consiguiente disminución de los tiempos de vuelo estipulados en d) 1 anterior.
 e) Instrucción de vuelo.
 Haber recibido instrucción en helicópteros con doble mando. El instructor se asegurará de que la experiencia operacional del solicitante ha alcanzado el nivel de actuación exigido al piloto comercial, como mínimo en los siguientes aspectos:
-1.- Actividades previas al vuelo, incluso determinación de peso y estiba, inspección y servicio del helicóptero;
-2.- operaciones en el aeródromo y en el circuito de tránsito, precauciones y procedimientos en materia de prevención de colisiones;
-3.- control del helicóptero por referencia visual externa;
-4.- recuperación en la etapa incipiente del descenso vertical lento con motor, técnica de recuperación con el rotor a bajo régimen dentro del rango normal del motor;
-5.- maniobras y recorridos en tierra, vuelo estacionario, despegues y aterrizajes en terreno desnivelado con viento de frente, de costado y a favor y aproximaciones con pendiente pronun-ciada.
-6.- despegues y aterrizajes con la potencia mínima necesaria, técnicas de despegue y aterrizaje en condiciones de máxima performance, operaciones en emplazamientos restringidos, paradas rápidas;
-7.- vuelo estacionario sin efecto suelo, operaciones con carga externa si corresponde, y vuelo a gran altitud;
-8.- maniobras básicas de vuelo y restablecimiento de la línea de vuelo a partir de actitudes anormales, por referencia solamente a los instrumentos básicos de vuelo;
-9.- vuelo de travesía por referencia visual, navegación a estima y con radioayudas para la navegación, procedimientos en caso de desviación de ruta;
-10.-procedimientos anormales y de emergencia, incluso mal funcionamiento simulado del equipo del helicóptero, aproximaciones y aterrizajes en autorrotación; y 11.-operaciones en tránsito hacia y desde aeródromos controlados, cumplimiento de los procedimientos de los servicios de tránsito aéreo, procedimientos y fraseología radiotelefónicos.
+1.- Actividades previas al vuelo, incluso determinación
+de peso y estiba, inspección y servicio del helicóptero;
+2.- operaciones en el aeródromo y en el circuito de
+tránsito, precauciones y procedimientos en materia de
+prevención de colisiones;
+3.- control del helicóptero por referencia visual
+externa;
+4.- recuperación en la etapa incipiente del descenso
+vertical lento con motor, técnica de recuperación con el
+rotor a bajo régimen dentro del rango normal del motor;
+5.- maniobras y recorridos en tierra, vuelo
+estacionario, despegues y aterrizajes en terreno
+desnivelado con viento de frente, de costado y a favor y
+aproximaciones con pendiente pronun-ciada.
+6.- despegues y aterrizajes con la potencia mínima
+necesaria, técnicas de despegue y aterrizaje en
+condiciones de máxima performance, operaciones en
+emplazamientos restringidos, paradas rápidas;
+7.- vuelo estacionario sin efecto suelo, operaciones con
+carga externa si corresponde, y vuelo a gran altitud;
+8.- maniobras básicas de vuelo y restablecimiento de la
+línea de vuelo a partir de actitudes anormales, por
+referencia solamente a los instrumentos básicos de
+vuelo;
+9.- vuelo de travesía por referencia visual, navegación
+a estima y con radioayudas para la navegación,
+procedimientos en caso de desviación de ruta;
+10.-procedimientos anormales y de emergencia, incluso
+mal funcionamiento simulado del equipo del helicóptero,
+aproximaciones y aterrizajes en autorrotación; y
+11.-operaciones en tránsito hacia y desde aeródromos
+controlados, cumplimiento de los procedimientos de los
+servicios de tránsito aéreo, procedimientos y
+fraseología radiotelefónicos.
 f) Pericia.
 Deberá demostrar su capacidad para ejecutar, como piloto al mando de un helicóptero, los procedimientos y maniobras descritos en e) anterior, con un grado de competencia apropiado a las atribuciones que la licencia de piloto comercial de helicóptero confiere a su titular, debiendo:
-1. - Pilotar el helicóptero dentro de las limitaciones de éste;
-2.- ejecutar todas las maniobras con seguridad y precisión;
+1. - Pilotar el helicóptero dentro de las limitaciones
+de éste;
+2.- ejecutar todas las maniobras con seguridad y
+precisión;
 3.- demostrar buen juicio y aptitudes para el vuelo;
 4.- aplicar los conocimientos aeronáuticos; y
-5.- dominar el helicóptero en todo momento, de modo que nunca haya dudas en cuanto a la ejecución de algún procedimiento o maniobra.
+5.- dominar el helicóptero en todo momento, de modo que
+nunca haya dudas en cuanto a la ejecución de algún
+procedimiento o maniobra.
 g) Certificación médica: Clase Uno.
 3.1.8.2 Atribuciones del titular de la licencia de piloto comercial de helicóptero y condiciones que deben observarse.
-a) Ejercer todas las atribuciones del titular de una licencia de piloto privado de helicóptero;
-b) actuar como piloto al mando en helicópteros dedicado a vuelos de trabajos aéreos;
-c) actuar como piloto al mando en servicios de transporte comercial, en helicópteros certificados para operaciones con un solo piloto; y
-d) actuar como copiloto en servicios de transporte comercial en helicópteros que requieran copiloto.
+a) Ejercer todas las atribuciones del titular de
+una licencia de piloto privado de helicóptero;
+b) actuar como piloto al mando en helicópteros
+dedicado a vuelos de trabajos aéreos;
+c) actuar como piloto al mando en servicios de
+transporte comercial, en helicópteros
+certificados para operaciones con un solo
+piloto; y
+d) actuar como copiloto en servicios de
+transporte comercial en helicópteros que
+requieran copiloto.
 3.1.8.3 Para que las atribuciones de la licencia puedan ejercerse de noche, deberá haber realizado cinco (5) horas de vuelo nocturno que comprendan cinco despegues y cinco aterrizajes como piloto al mando, en helicópteros con doble mando.
 3.1.8.4 Revalidación de la licencia.
 Será necesario demostrar ante la DGAC que posee, por lo menos, la siguiente experiencia reciente:
-a) Haber efectuado en los últimos doce meses en una aeronave de la categoría y clase que figuran en su licencia, no menos de veinte (20) horas como piloto al mando o cuarenta (40) horas como copiloto, la mitad de estas horas deberán haber sido efectuadas en cada se- mestre;
-b) cuando el titular de una licencia de piloto comercial de helicóptero posee la habilitación de vuelo por instrumentos de helicóptero, para conservar esta habilitación al revalidar la licencia, será preciso rendir y aprobar la prueba de pericia correspondiente a dicha habilitación, cada seis meses.
+a) Haber efectuado en los últimos doce meses en
+una aeronave de la categoría y clase que
+figuran en su licencia, no menos de veinte
+(20) horas como piloto al mando o cuarenta (40)
+horas como copiloto, la mitad de estas horas
+deberán haber sido efectuadas en cada se-
+mestre;
+b) cuando el titular de una licencia de piloto
+comercial de helicóptero posee la habilitación
+de vuelo por instrumentos de helicóptero, para
+conservar esta habilitación al revalidar la
+licencia, será preciso rendir y aprobar la
+prueba de pericia correspondiente a dicha
+habilitación, cada seis meses.
 3.1.8.5 Cuando no se cumpla totalmente el requisito de experiencia reciente, el piloto deberá someterse a reentrenamiento con instructor, el que emitirá un certificado acreditando que el titular de la licencia cumple con el nivel de eficiencia exigido para el desempeño de las atribuciones que su licencia le confiere. Previamente, deberá solicitar a la DGAC el otorgamiento de una licencia provisional de vuelo que le permita recibir esta instrucción;
 3.1.8.6 En todos aquellos casos en que el titular de licencia de piloto comercial de helicóptero no acredite actividad de vuelo durante el período de vigencia de la respectiva licencia, deberá solicitar una licencia provisional de vuelo para someterse a reentrenamiento con un instructor y rendir examen teórico y práctico ante la DGAC.
 3.1.8.7 Para los efectos del proceso de revalidación será necesario presentar Certificación Médica Clase 1
@@ -1218,24 +1373,27 @@ Deberá demostrar su capacidad para ejecutar, como piloto al mando de globo, los
 5- dominar la aeronave en todo momento, de modo que nunca haya dudas en cuanto a la ejecución de algún procedimiento o maniobra.
 g) Certificación médica: Clase Uno.
 3.1.9.2 Atribuciones del titular de la licencia de piloto comercial de globo y condiciones que deben observarse:
-a) Ejercer todas las atribuciones del titular de una licencia de piloto privado globo; y
-b) actuar como piloto al mando de cualquier globo libre, globo cautivo o dirigibles según corresponda que se halle dedicado a servicios de transporte aéreo comercial o trabajos aéreos.
+a) Ejercer todas las atribuciones del titular de
+una licencia de piloto privado globo; y
+b) actuar como piloto al mando de cualquier globo
+libre, globo cautivo o dirigibles según
+corresponda que se halle dedicado a servicios
+de transporte aéreo comercial o trabajos
+aéreos.
 3.1.9.3 Para que las atribuciones de la licencia puedan ejercerse de noche, deberá contar con autorización especial de la DGAC y haber realizado cinco (5) horas de vuelo nocturno y cinco aterrizajes como piloto al mando, bajo la supervisión de un piloto comercial de globo, con experiencia en operaciones de vuelo nocturno.
 3.1.9.4 Revalidación de la licencia.
 Será necesario demostrar ante la DGAC, que ha efectuado en los últimos doce meses en la aeronave de la categoría y clase que figuran en su licencia, no menos de seis (6) horas de vuelo como piloto al mando.
 3.1.9.5 Cuando no se cumpla totalmente el requisito de experiencia reciente, el piloto deberá someterse a reentrenamiento con instructor, el que emitirá un certificado acreditando que el titular de la licencia cumple con el nivel de eficiencia exigido para el desempeño de las atribuciones que su licencia le confiere. Previamente deberá solicitar a la DGAC una licencia provisional de vuelo que le permita recibir esta instrucción.
 3.1.9.6 En todos aquellos casos en que el titular de licencia de piloto comercial de globo no acredite actividad de vuelo durante el período de vigencia de la respectiva licencia, deberá solicitar a la DGAC una licencia provisional de vuelo para someterse a reentrenamiento con un instructor y rendir ante este organismo un examen teórico y práctico
 3.1.9.7 Para los efectos del proceso de revalidación, será necesario presentar el Certificación Médica Clase 1.
-3.1.10 LICENCIA DE PILOTO DE TRANSPORTE DE LINEA
-AEREA-AVION.
+3.1.10 LICENCIA DE PILOTO DE TRANSPORTE DE LINEA AEREA-AVION.
 3.1.10.1 Requisitos para el otorgamiento de la licencia:
 a) Edad: Mínimo veintiún (21) años.
 b) Nivel educacional: Enseñanza Media completa o estudios equivalentes.
 c) Conocimientos.
 El postulante deberá demostrar ante la DGAC, mediante exámenes, sus conocimientos respecto a las siguientes materias:
 1.- Legislación y Reglamentación Aérea.
-El Reglamento del Aire y las normas y procedimientos apropiados de los servicios de tránsito aéreo y las leyes y reglamentos pertinentes al titular de una licencia de piloto de transporte de línea aérea-avión
-2.- Conocimiento general de las aeronaves:
+El Reglamento del Aire y las normas y procedimientos apropiados de los servicios de tránsito aéreo y las leyes y reglamentos pertinentes al titular de una licencia de piloto de transporte de línea aérea-avión 2.- Conocimiento general de las aeronaves:
 - Las características generales y las
 limitaciones de los sistemas eléctricos,
 hidráulicos, de presurización y demás sistemas
@@ -1405,12 +1563,16 @@ instrumentos.
 6.- pilotar el avión dentro de sus limitaciones;
 7.- ejecutar todas las maniobras con suavidad y precisión;
 8.- aplicar los conocimientos aeronáuticos;
-9.- aplicar las técnicas de administración de recursos humanos en la cabina de pilotaje; y
-10.-demostrar criterio y capacidad para tomar decisiones operacionales.
+9.- aplicar las técnicas de administración de recursos humanos en la cabina de pilotaje; y 10.-demostrar criterio y capacidad para tomar decisiones operacionales.
 g) Certificación médica: Clase Uno.
 3.1.10.2 Atribuciones del titular de la Licencia de Piloto de Transporte de Línea Aérea-avión y condiciones que deben observarse:
-a) Desempeñarse como piloto al mando y de copiloto de aviones en servicio de transporte comercial, y
-b) ejercer todas las atribuciones del titular de una licencia de piloto privado y de piloto comercial-avión y de la habilitación de vuelo por instrumentos-avión.
+a) Desempeñarse como piloto al mando y de
+copiloto de aviones en servicio de transporte
+comercial, y
+b) ejercer todas las atribuciones del titular de
+una licencia de piloto privado y de piloto
+comercial-avión y de la habilitación de vuelo
+por instrumentos-avión.
 3.1.10.3 Revalidación de la licencia.
 3.1.10.3.1 Será necesario demostrar ante la DGAC que posee, por lo menos, la siguiente experiencia reciente:
 a) Haber efectuado en los últimos 6 meses en una aeronave de la categoría y clase que figure en su licencia, no menos de treinta (30) horas como piloto al mando o sesenta (60) horas como copiloto en operaciones de transporte comercial; y
@@ -1422,7 +1584,8 @@ b) tener vigente la habilitación de vuelo por instrumentos.
 3.1.11 LICENCIA DE PILOTO DE TRANSPORTE DE LINEA AEREA HELICOPTERO.
 3.1.11.1 Requisitos para el otorgamiento de la licencia..
 a) Edad: Mínima veintiún (21) años.
-b) Nivel educacional: Enseñanza Media completa o estudios equivalentes.
+b) Nivel educacional: Enseñanza Media completa o
+estudios equivalentes.
 c) Conocimientos:
 El postulante deberá demostrar ante la DGAC, mediante exámenes, sus conocimientos respecto a las siguientes materias:
 1.- Legislación y Reglamentación Aérea.
@@ -1584,12 +1747,22 @@ Haber demostrado capacidad para ejecutar como piloto al mando de helicópteros q
 10.- demostrar criterio y capacidad de tomar decisiones operacionales.
 g) Certificación Médica: Clase Uno.
 3.1.11.2 Atribuciones del titular de la licencia de piloto de transporte de línea aérea- helicóptero y condiciones que deben observarse:
-a) Desempeñarse como piloto al mando y de copiloto de helicópteros en servicio de transporte comercial, y
-b) ejercer todas las atribuciones del titular de una licencia de piloto privado helicóptero y de piloto comercial helicóptero.
+a) Desempeñarse como piloto al mando y de
+copiloto de helicópteros en servicio de
+transporte comercial, y
+b) ejercer todas las atribuciones del titular de
+una licencia de piloto privado helicóptero y
+de piloto comercial helicóptero.
 3.1.11.3 Revalidación de la licencia.
 Será necesario demostrar ante la DGAC que posee, por lo menos la siguiente experiencia reciente:
-a) Haber efectuado en los últimos 6 meses en una aeronave de la categoría y clase que figuran en su licencia, no menos de veinte (20) horas como piloto al mando o cuarenta (40) horas como copiloto en operaciones de transporte comercial; y
-b) tener vigente la habilitación de vuelo por instrumentos,.
+a) Haber efectuado en los últimos 6 meses en una
+aeronave de la categoría y clase que figuran
+en su licencia, no menos de veinte (20) horas
+como piloto al mando o cuarenta (40) horas
+como copiloto en operaciones de transporte
+comercial; y
+b) tener vigente la habilitación de vuelo por
+instrumentos,.
 3.1.11.4 Cuando no se cumpla totalmente el requisito de experiencia reciente, el piloto deberá:
 a) Someterse a reentrenamiento con un instructor, conforme a un programa aprobado por la DGAC, previamente deberá solicitar a este organismo la extensión de una licencia provisional de vuelo que le permita recibir esta instrucción.
 b) en todos aquellos casos en que el titular de licencia de piloto no acredite actividad de vuelo durante el período de vigencia de su licencia, deberá someterse a reentrenamiento con instructor y rendir el examen teórico y de pericia que la DGAC determine.
@@ -1661,10 +1834,8 @@ Los principios de mantenimiento, procedimientos para el mantenimiento de la aero
 Fundamentos de aerodinámica.
 7.- Radiotelefonía.
 Los principios y fraseología radiotelefónicos.
-8.- Navegación
-Principio de navegación; principios y funcionamiento de los sistemas autónomos.
-9.- Meteorología
-Aspectos operacionales de meteorología.
+8.- Navegación Principio de navegación; principios y funcionamiento de los sistemas autónomos.
+9.- Meteorología Aspectos operacionales de meteorología.
 d) Experiencia:
 1.- Haber realizado como mínimo cien (100) horas de vuelo desempeñando las funciones de operador de sistemas, bajo la supervisión de un instructor. La DGAC determinará si la instrucción recibida por el operador de sistemas en un entrenador sintético de vuelo, reconocido por dicha autoridad es aceptable como parte del tiempo total de vuelo de cien (100) horas. El crédito por dicha experiencia se limitará a un máximo de cincuenta (50) horas.
 2.- La utilización de un entrenador sintético de vuelo para la ejecución de las maniobras exigidas durante la demostración de la pericia, descrita en letra e), será aprobada por la DGAC, la cual se asegurará de que el entrenador sintético de vuelo utilizado es apropiado para tal fin.
@@ -1700,12 +1871,12 @@ f) Certificación médica: Clase Uno.
 Como experiencia reciente será necesario demostrar ante la DGAC que ha efectuado vuelos como operador de sistemas en los últimos doce meses, con una duración total no inferior a treinta horas.
 3.1.12.4 Cuando no se cumpla totalmente el requisito de experiencia reciente, será necesario someterse a reentrenamiento conforme a un programa aprobado por la DGAC.
 3.1.12.5 Para todos los efectos de proceso de revalidación será necesario presentar Certificación Médica Clase 1.
-3.1.13 LICENCIA DE TRIPULACION AUXILIAR (DE
-CABINA).
+3.1.13 LICENCIA DE TRIPULACION AUXILIAR (DE CABINA).
 3.1.13.1 Requisitos para el otorgamiento de la
 licencia.
 a) Edad: Mínima dieciocho (18) años.
-b) Nivel educacional: Enseñanza Media completa o estudios equivalentes.
+b) Nivel educacional: Enseñanza Media completa o
+estudios equivalentes.
 c) Conocimientos.
 El postulante deberá demostrar ante la DGAC, mediante exámenes, sus conocimientos respecto a las siguientes materias:
 1.- Generales y de procedimientos referidos a:
@@ -1718,7 +1889,8 @@ inmediaciones de la aeronave; y
 - los elementos básicos de navegación,
 meteorología aeronáutica y aerodinámica del
 vuelo.
-2.- Conceptos elementales de los siguientes documentos:
+2.- Conceptos elementales de los siguientes
+documentos:
 - Código Aeronáutico;
 - Reglamento "Licencias al Personal
 Aeronáutico", DAR-01; y
@@ -1850,20 +2022,25 @@ Título de Controlador de Tránsito Aéreo.
 c) Conocimientos.
 Los exigidos en el plan de estudio del curso de controlador de tránsito aéreo de la Escuela Técnica Aeronáutica, o similares.
 d) Pericia y práctica.
-La obtenida en simuladores y en la práctica en la dependencia de control de tránsito aéreo apropiada, de acuerdo a la normativa específica establecida por la DGAC.
-e) Certificación Médica: Clase Tres.
-3.2.3.2 Revalidación de la Licencia de Controlador de Tránsito Aéreo.
+La obtenida en simuladores y en la práctica en la dependencia de control de tránsito aéreo apropiada, de acuerdo a la normativa específica
+establecida por la DGAC.
+e) Certificación Médica: Clase Tres. 3.2.3.2 Revalidación de la Licencia de Controlador de Tránsito Aéreo.
 a) Haber ejercido las atribuciones propias de su habilitación en los últimos noventa (90) días.
 b) Disponer de un certificado de competencia local emitido por la autoridad ATS competente que acredite que el titular ha cumplido con las exigencias profesionales respectivas, cuyas disposiciones se encuentran establecidas en la normativa de detalle de los servicios de tránsito aéreo aprobados por la DGAC.
-c) Para todos los efectos del proceso de revalidación, será necesario presentar Certificación Médica Clase 3.
+c) Para todos los efectos del proceso de
+revalidación, será necesario presentar Certificación Médica Clase 3.
 3.2.3.3 Atribuciones del titular de la Licencia de Controlador de Tránsito Aéreo.
 Proporcionar los servicios de control de tránsito aéreo, en conformidad a la habilitación o a las habilitaciones que su titular posee.
-3.2.4 LICENCIA DE AYUDANTE DE ENCARGADO DE OPERACIONES DE VUELO.
+3.2.4 LICENCIA DE AYUDANTE DE ENCARGADO DE
+OPERACIONES DE VUELO.
 3.2.4.1 Requisitos para el otorgamiento de la licencia.
 a) Edad: Mínima dieciocho (18) años.
-b) Nivel educacional: Enseñanza media completa o estudios equivalentes.
+b) Nivel educacional: Enseñanza media completa o
+estudios equivalentes.
 c) Antecedente aeronáutico.
-Documento que acredite su condición de alumno de un curso de encargado de operaciones de vuelo.
+Documento que acredite su condición de alumno
+de un curso de encargado de operaciones de
+vuelo.
 d) Certificación Médica: Examen médico general.
 3.2.4.2 Atribuciones.
 Realizar actividades de encargado de operaciones de vuelo bajo la supervisión directa y permanente de un encargado de vuelo, con licencia y habilitación vigente.
@@ -1956,19 +2133,14 @@ f) Certificación Médica: Examen médico general
 3.2.5.2 Atribuciones del titular de la licencia. Prestar sus servicios en dependencias operativas para el despacho , recepción y control de las rutas correspondientes, en las que se encuentra habilitado.
 3.2.5.3 Revalidación de la licencia.
 La licencia de encargado de operaciones de vuelo deberá ser revalidada cada dos (2) años y para ello será necesario acreditar ante la DGAC, que posee la siguiente experiencia reciente:
-a) Haber desempeñado las funciones
-correspondientes a su licencia durante, por lo
-menos doce (12) meses en los últimos dos (2)
-años, lo que será certificado por la empresa
-aérea; y
-b) haber efectuado un vuelo de familiarización,
-en una aeronave, cuya habilitación de tipo
-figure en su licencia.
+a) Haber desempeñado las funciones correspondientes a su licencia durante, por lo menos doce (12) meses en los últimos dos (2) años, lo que será certificado por la empresa aérea; y
+b) haber efectuado un vuelo de familiarización, en una aeronave, cuya habilitación de tipo figure en su licencia.
 3.2.5.4 Cuando los requisitos precedentes no hayan sido cumplidos para revalidar la licencia, será necesario someterse a las prácticas o pruebas que la DGAC estime pertinentes.
 3.2.5.5 Para todos los efectos del proceso de revalidación será necesario presentar el examen médico general "Apto".
 3.2.6 LICENCIA DE AYUDANTE DE OPERADOR DE
 SERVICIOS DE VUELO.
-3.2.6.1 Requisitos para el otorgamiento de la licencia.
+3.2.6.1 Requisitos para el otorgamiento de la
+licencia.
 a) Edad: Mínimo dieciocho (18) años.
 b) Nivel educacional: Enseñanza media completa o estudios equivalentes.
 c) Antecedente aeronáutico
@@ -2036,7 +2208,7 @@ Deberá haber desempeñado total o parcialmente las funciones indicadas en 3.2.4
 3.2.8.1.1 El poseedor de una licencia de mantenimiento, realizará sus actividades de acuerdo a las atribuciones que ella le confiere, y si trabaja en aeronaves, motores, hélices o componentes las efectuará como parte de un Centro de Mantenimiento Aeronáutico autorizado por la DGAC, y en conformidad a los procedimientos aceptados para ese Centro.
 3.2.8.1.2 El personal de mantenimiento titular de una licencia extranjera que opte por trabajar en Chile en aeronaves de matrícula chilena o extranjera, deberá convalidar su licencia ante la DGAC. Los requisitos de convalidación se establecen en la normativa específica de la autoridad aeronáutica chilena.
 3.2.8.1.3 El personal de mantenimiento, titular de una licencia extranjera que opte por trabajar en aeronaves de matrícula chilena en su país de origen, deberá obtener previamente licencia chilena. Los requisitos de obtención se establecen la normativa específica de la DGAC.
-3.2.8.1.4 El personal que posea licencia aeronáutica de mecánico y de supervisor para ejercer sus funciones deberá optar por poner en práctica las atribuciones de una de ellas, cuando se desempeñe en un mismo centro de mantenimiento. Dicha elección deberá quedar consignada en el Manual de Procedimiento de Mantenimiento.
+3.2.8.1.4 El personal de mantenimiento que posea más de una licencia, al realizar un determinado trabajo sólo podrá ejercer las atribuciones de una de ellas
 3.2.8.1.5 Para realizar prácticas en actividades de mantenimiento aeronáutico, el postulante deberá obtener previamente la licencia de ayudante de mecánico de mantenimiento.
 3.2.8.2 LICENCIA DE AYUDANTE DE MECANICO DE MANTENIMIENTO.
 3.2.8.2.1 Requisitos para el otorgamiento de la licencia.
@@ -2078,11 +2250,43 @@ y accesorios.
 - Conocimientos propios de la habilitación a la
 cual postula.
 2.- El constructor o armador aficionado de aeronaves, deberá rendir examen sobre su aeronave específica, además demostrará conocimiento en la normativa aeronáutica nacional y en inglés técnico.
-d) Experiencia:
-1.- Con certificado de egreso de enseñanza media técnica-profesional afín, extendido por una entidad reconocida por el Estado, cuatro (4) años de práctica controlada y demostrada ante la DGAC en trabajos aeronáuticos como ayudante de mecánico; o
-2.- Con certificado de egreso de enseñanza media extendido por una entidad reconocida por el Estado, cinco (5) años de práctica controlada y demostrable ante la DGAC en trabajos aeronáuticos como ayudante de mecánico; o
-3.- Con título de técnico de nivel superior extendido por una entidad reconocida por el Estado, acreditar ante la DGAC que el curso efectuado (en la Universidad, Centro de Formación Técnica y Fuerzas Armadas) y su práctica sumen un total de tres (3) años.
-4.- Para "constructor o armador aficionado" de aeronave, se requerirá el período que emplea en construir su aeronave.
+d) Experiencia
+1.- Con certificado de egreso de Enseñanza Media
+Científico Humanista, extendido por una
+entidad reconocida por el Estado, dos (02)
+años de práctica controlada y demostrable
+ante la D.G.A.C. en trabajos técnicos
+aeronáuticos como ayudante de mecánico; o
+2.- Con certificado de egreso de Enseñanza Media
+Técnico Profesional o con Certificado de
+aprobación de un curso para mecánico de
+mantenimiento aeronáutico impartido por una
+institución de educación, sin que la
+instrucción sea reconocida por la D.G.A.C.,
+de acuerdo al párrafo 2.10 de este
+reglamento, un (01) año de práctica
+controlada y demostrable ante la D.G.A.C. en
+trabajos técnicos aeronáuticos como ayudante
+de mecánico; o
+3.- Con certificado de egreso de Enseñanza Media
+Técnico Profesional o con Certificado de
+aprobación de un curso para mecánico de
+mantenimiento aeronáutico impartido por una
+institución de educación, con instrucción
+reconocida por la D.G.A.C., de acuerdo al
+párrafo 2.10 de este reglamento, seis (06)
+meses de práctica controlada y demostrable
+ante la D.G.A.C. en trabajos técnicos
+aeronáuticos como ayudante de mecánico; o
+4.- Con título extendido por instituciones de
+educación superior relacionadas a la
+aeronáutica, seis (06) meses de práctica
+controlada y demostrable ante la D.G.A.C. en
+trabajos técnicos aeronáuticos como ayudante
+de mecánico.
+5.- Para constructor o armador aficionado de
+aeronave se requerirá el período que emplea
+en construir su aeronave
 e) Pericia.
 Demostrará ante la DGAC, su capacidad para desempeñarse en actividades de mantenimiento aeronáutico en un grado de competencia apropiado a la licencia, en particular desarrollando los siguientes aspectos:
 1.- Realizar inspecciones y otros trabajos técnicos aeronáuticos propios de la licencia a la cual postula, formando parte del centro de mantenimiento;
@@ -2090,8 +2294,7 @@ Demostrará ante la DGAC, su capacidad para desempeñarse en actividades de mant
 3.- determinar la conformidad técnica de trabajos, identificando los requisitos que debe cumplir y efectuar las verificaciones de su cumplimiento; y
 4.- aplicar correctamente las instrucciones técnicas de manuales y otros documentos del área que correspondan, demostrando además conocimiento de inglés técnico..
 f) Certificación Médica: Examen médico general "Apto".
-g) Habilitación
-Para obtener la licencia el interesado deberá cumplir con los requisitos de a lo menos una habilitación.
+g) Habilitación Para obtener la licencia el interesado deberá cumplir con los requisitos de a lo menos una habilitación.
 3.2.8.3.2 Revalidación.
 Será necesario demostrar ante la DGAC:
 a) mediante un certificado el haberse dedicado a actividades propias de su licencia por lo menos seis (6) meses en los últimos veinticuatro (24) meses;
@@ -2149,7 +2352,8 @@ Para obtener la licencia el interesado deberá cumplir con los requisitos de una
 3.2.8.4.2 Revalidación.
 Será necesario demostrar ante la DGAC:
 a) Haber desempeñado actividades propias de su licencia a lo menos doce (12) meses en los últimos veinticuatro (24) meses; y
-b) haber realizado un curso formal de actualización afín en su área, aceptado por la DGAC, cada veinticuatro (24) meses como mínimo
+b) haber realizado un curso formal de
+actualización afín en su área, aceptado por la DGAC, cada veinticuatro (24) meses como mínimo
 3.2.8.4.3. Renovación.
 a) Con vencimiento excedido en menos de doce (12) meses, deberá rendir un examen de reglamentación aeronáutica.
 b) Con vencimiento excedido en más de doce (12) meses, deberá rendir todos los exámenes que se exigen para la obtención de su licencia.
@@ -2207,13 +2411,14 @@ d) Hidroavión multimotor.
 e) Helicóptero monorrotor.
 f) Helicóptero multirrotor.
 4.2.2.1 Para pilotar aviones anfibios en operaciones terrestres y acuáticas, será necesario poseer las habilitaciones de aviones terrestres y de hidroaviones que correspondan.
-4.2.3 Habilitación de Tipo.
+4.2.3. Habilitación de Tipo
 Aquella que se otorga para operar:
-a) Aeronaves certificadas para volar con una tripulación mínima de dos pilotos.
-b) Todo modelo de helicóptero, cualquier peso.
-c) La siguientes aeronaves: Cessna Modelo C-337, todo turbohélice, todo turborreactor y girocóptero.
+a) Cada tipo de aeronave certificada para volar con una tripulación mínima de dos pilotos.
+b) Cada tipo de helicóptero certificado para volar con un solo piloto.
+c) Todos los turborreactores y turbohélices.
+d) Cualquier otro tipo de aeronave que la D.G.A.C. estime necesario, por sus características técnicas
 4.2.4 Habilitación de Función.
-Aquellas que se otorga para realizar una actividad que por sus características requiere un entrenamiento especial y com-prende:
+Aquellas que se otorga para realizar una actividad que por sus características requiere un entrenamiento especial y comprende:
 a) Vuelo por Instrumentos (avión-helicóptero).
 b) Vuelo agrícola.
 c) Vuelo de Prospección Pesquera.
@@ -2231,8 +2436,7 @@ h) Vuelo de remolcador.
 a) Poseer una licencia de piloto vigente.
 b) Conocimientos:
 El postulante deberá demostrar ante la DGAC, mediante exámenes conocimientos acerca de:
-- Características generales de la aeronave
-que incluyan como mínimo los sistemas de:
+- Características generales de la aeronave que incluyan como mínimo los sistemas de:
 . combustible
 . eléctrico,
 . aviónica,
@@ -2316,12 +2520,9 @@ Haber recibido instrucción de vuelo práctica con un instructor del material, q
 El titular de una licencia de piloto que posea las habilitaciones de mono y multimotores, para proceder a su revalidación, deberá haber efectuado como mínimo cuatro (4) hrs. de vuelo en cada una de las habilitaciones señaladas en los últimos doce (12) meses, de las cuales dos (2) hrs. a lo menos debe haberlas efectuado en el último semestre.
 4.4 HABILITACIONES DE TIPO.
 4.4.1 Esta habilitación se otorga para tripular aquellas aeronaves certificadas para ser operadas por dos pilotos, como mínimo. Consecuentemente, se otorgarán habilitaciones diferentes para pilotos y copilotos con requisitos distintos para cada caso.
-4.4.2 Esta habilitación se otorga también para todo modelo de helicóptero, independiente de su peso.
-4.4.3 Requerirán además habilitación de tipo las siguientes aeronaves:
-a) CESSNA, Modelo C-337, debido a la configuración de sus dos motores.
-b) Todo turbohélice, cualquier modelo, debido a que difiere significativamente en sus sistemas y operación de aquellas aeronaves equipadas con motores recíprocos.
-c) Todo turborreactores, cualquier modelo, debido a su diferencia en los sistemas y operación con los equipos y motores recíprocos y turbohélices.
-d) Girocóptero, debido a sus especiales características, el postulante a esta habilitación deberá poseer previamente licencia de piloto de avión o helicóptero.
+4.4.2 Esta habilitación se otorga para cada tipo de helicóptero certificado para volar con un solo piloto.
+Cuando los helicópteros hayan sido construidos por la misma fábrica, tengan performance similares y correspondan a la misma serie de producción, podrán ser operados con la misma habilitación de tipo, siempre que se demuestre haber realizado y aprobado el curso de diferencias, conforme al programa visado previamente por la D.G.A.C.
+4.4.3 Esta habilitación se otorga para todos los turborreactores y turbohélices. Cuando las aeronaves hayan sido construidas por la misma fábrica, tengan performance similares y correspondan a la misma serie de producción, podrán ser operadas con la misma habilitación de tipo, siempre que se demuestre haber realizado y aprobado el curso de diferencias, conforme al programa visado previamente por la D.G.A.C.
 4.5 HABILITACIONES DE FUNCION.
 4.5.1 Vuelo por instrumentos (avión o helicóptero).
 a) Conocimientos:
@@ -2430,7 +2631,8 @@ e) Atribuciones del titular de la habilitación y condiciones que deben observar
 Con sujeción al cumplimiento de todos los requisitos que van inscritos en la licencia, las atribuciones del titular de una habilitación de vuelo por instrumentos, en avión o helicóptero son, actuar como piloto al mando o copiloto de un avión o de un helicóptero, ateniéndose a las reglas de vuelo por instrumentos.
 f) Revalidación de la habilitación de vuelo por instrumentos avión o helicóptero:
 1.- Para la licencia de piloto comercial y piloto de transporte de línea aérea, la revalidación se efectuará al mismo tiempo que la licencia. Además de los requisitos que a la licencia corresponda, será necesario demostrar a satisfacción de la DGAC, la competencia del titular para realizar el vuelo por instrumento. Dicha competencia se demostrará mediante pruebas en vuelo o en entrenador sintético de vuelo aprobado, que se efectuarán dos veces cada doce meses consecutivos, a intervalos no mayores de ocho meses y menores de cuatro.
-2.- Para la licencia de piloto privado, la revalidación se efectuará cada doce (12) meses y será necesario demostrar a satisfacción de la DGAC, la competencia del titular mediante una prueba en vuelo o en un simulador de vuelo aprobado por la autoridad aeronáutica. Esta prueba de competencia, podrá realizarse los treinta (30) días anteriores a la fecha de vencimiento, pero condicionada a mantener la fecha establecida en ella. Previo a la revalidación de la licencia, el interesado deberá demostrar que el último semestre efectuó seis (6) horas de vuelo como piloto al mando o doce (12) horas como copiloto en vuelos conducidos conforme a las reglas de vuelo por instrumentos.
+2.- Para la licencia de piloto privado, la revalidación se efectuará cada doce (12) meses y será necesario demostrar a satisfacción de la DGAC, la competencia del titular mediante una prueba en vuelo o en un simulador de vuelo aprobado por la autoridad aeronáutica. Esta prueba de competencia, podrá realizarse los treinta (30) días anteriores a la fecha de vencimiento, pero condicionada a mantener la fecha establecida en ella.
+Previo a la revalidación de la licencia, el interesado deberá demostrar que el último semestre efectuó seis (6) horas de vuelo como piloto al mando o doce (12) horas como copiloto en vuelos conducidos conforme a las reglas de vuelo por instrumentos.
 3.- Cuando no se cumplan los requisitos indicados en los puntos 1 y 2 anteriores, el interesado deberá someterse al reentrenamiento o a las pruebas que para cada caso en particular, determine la DGAC.
 4.- Aquellos pilotos que posean licencia de categoría avión y helicóptero, podrán rendir su prueba de competencia semestral o anual según corresponda, en forma alternada en una u otra aeronave. En caso de rendir 2 pruebas consecutivas en una de las 2 aeronaves, no se cumplirá con el requisito de mantener la habilitación de vuelos por instrumento en ambas. En dicho caso sólo se mantendrá la habilitación en el material en que rindió la prueba.
 4.5.2 Vuelo Agrícola (avión o helicóptero).
@@ -2509,8 +2711,7 @@ La revalidación de la habilitación pesquera, se efectuará al mismo tiempo que
 a) Conocimientos:
 El solicitante demostrará a satisfacción de la DGAC, mediante exámenes, sus conocimientos en las siguientes materias:
 1.- Generales.
-Técnicas de instrucción práctica
-Evaluación de progreso de los alumnos en las asignaturas respecto a las cuales se imparte instrucción teórica. El proceso de aprendizaje.
+Técnicas de instrucción práctica Evaluación de progreso de los alumnos en las asignaturas respecto a las cuales se imparte instrucción teórica. El proceso de aprendizaje.
 Elementos de la enseñanza efectiva.
 Notas, exámenes y principios pedagógicos.
 Preparación del programa de instrucción.
@@ -2531,8 +2732,7 @@ anteriores, el piloto instructor deberá
 demostrar un dominio tal de los conocimientos
 que le permita transmitir y hacer comprender
 sus enseñanzas.
-b) Experiencia
-El solicitante de la habilitación de función de instructor de vuelo deberá según la actividad a desarrollar, tener la siguiente experiencia:
+b) Experiencia El solicitante de la habilitación de función de instructor de vuelo deberá según la actividad a desarrollar, tener la siguiente experiencia:
 1.- Aeronáutica comercial:
 - Ser titular de una licencia de piloto comercial
 o de piloto de transporte de línea aérea
@@ -2691,8 +2891,7 @@ precedentes, el interesado deberá someterse
 al reentrenamiento o a las pruebas que la DGAC
 estime convenientes.
 4.5.5 Combate de incendios forestales.
-a) Conocimientos
-El postulante demostrará ante la DGAC, mediante exámenes, sus conocimientos sobre las siguientes materias:
+a) Conocimientos El postulante demostrará ante la DGAC, mediante exámenes, sus conocimientos sobre las siguientes materias:
 1.- Reglamentos y normas aplicables a los trabajos de combate de incendios forestales (DAR-06 "Operaciones de Aeronaves" Volumen IV Trabajos Aéreos").
 2.- Tipos de operaciones aéreas que se realizan en la prevención, vigilancia, control, dirección y extinción de incendios forestales.
 3.- Cartografía y fotogrametría aplicada en la vigilancia, control y extinción de incendios forestales y en uso del "Sistema mundial de determinación de la posición" (GPS).
@@ -2789,8 +2988,7 @@ capacidad de rehusada, avisos (call-auts).
 b) Experiencia.
 El solicitante deberá estar en posesión de la habilitación de vuelo por instrumentos y de la habilitación de tipo de la aeronave y demostrar la siguiente experiencia:
 1.- Para CAT. II:
-- Haber realizado aproximaciones por instrumentos
-como se indica:
+- Haber realizado aproximaciones por instrumentos como se indica:
 . Con los motores funcionando y con un motor
 crítico inactivo, utilizando los sistemas de
 guía y mando de la aeronave, hasta alcanzar
@@ -2809,8 +3007,7 @@ exteriores.
 vuelo del avión, a lo que seguirá una
 transición al vuelo manual para el cambio
 de actitud y el aterrizaje.
-- Haber realizado las siguientes maniobras de
-vuelo:
+- Haber realizado las siguientes maniobras de vuelo:
 . Ejecución de procedimientos y técnicas para
 la transición al vuelo por instrumentos
 mediante la realización de un aterrizaje
@@ -2841,11 +3038,7 @@ aproximación.
 . Aterrizajes en condiciones meteorológicas
 mínimas para la Categoría III y aterrizaje
 con detención manual.
-- Para desempeñarse como piloto al mando deberá
-poseer un mínimo de trescientas (300) hrs. de
-vuelo en aviones turbo reactores como piloto
-al mando, que incluyan cien (100) en el tipo
-de avión en el que se habilitará.
+- Para desempeñarse como piloto al mando deberá poseer un mínimo de trescientas (300) hrs. de vuelo en aviones turbo reactores como piloto al mando, que incluyan cien (100) en el tipo de avión en el que se habilitará.
 c) Pericia.
 El postulante deberá demostrar ante la DGAC mediante exámenes, su pericia para efectuar:
 1.- En CAT II:
@@ -2895,7 +3088,7 @@ El postulante deberá:
 1.- Ser titular de una licencia de Piloto Privado como mínimo.
 2.- haber completado 50 horas de vuelo como mínimo al mando del tipo de aeronave a utilizar en la operación.
 3.- Haber completado a lo menos 5 horas de instrucción de vuelo en operaciones de remolque, con un mínimo de 10 remolques.
-c) Certificación Médica: Clase Uno.
+c) Certificación Médica: Clase Dos.
 d) Pericia.
 El solicitante demostrará mediante exámenes ante la DGAC, su pericia para efectuar:
 1.- Despegue con remolque.
@@ -2978,7 +3171,8 @@ Proporcionar el servicio de control de aproximación o área, con radares, dentr
 4.6.1.9 Ninguna habilitación de control de tránsito aéreo constituirá requisito previo para la obtención de otra; no obstante la DGAC podrá, si lo estima procedente, establecer un orden de prioridad en este sentido.
 4.6.1.10 Revalidación
 La revalidación se efectuará previa presentación del certificado de competencia local otorgado por la DGAC, el que identifica el tipo de habilitación correspondiente.
-4.6.1.11 Renovación El interesado deberá acreditar el cumplimiento de las exigencias definidas en los procedimientos de detalle aprobados por DGAC, que considerarán los conocimientos específicos, el adecuado entrenamiento y para su actualización el máximo de horas a las que deba someterse cada controlador de tránsito aéreo, que requiera renovar una habilitación.
+4.6.1.11 Renovación
+El interesado deberá acreditar el cumplimiento de las exigencias definidas en los procedimientos de detalle aprobados por DGAC, que considerarán los conocimientos específicos, el adecuado entrenamiento y para su actualización el máximo de horas a las que deba someterse cada controlador de tránsito aéreo, que requiera renovar una habilitación.
 4.6.2 Habilitación para el encargado de operaciones de vuelo.
 La licencia de encargado de operaciones de vuelo consignará una habilitación conforme al tipo de aeronave.
 4.6.2.1 Requisitos para el otorgamiento de la habilitación del encargado de operaciones de vuelo. Para el otorgamiento de la habilitación de encargado de operaciones de vuelo, el solicitante deberá:
@@ -3040,9 +3234,10 @@ vuelo involucrado.
 b) Para supervisores de mantenimiento.
 1. Certificar con su firma la vuelta al servicio de aviones pequeños propulsados con motores recíprocos.
 2. Certificar con su firma, la vuelta al servicio de aviones grandes sólo en trabajos o servicios de mantenimiento menor establecido en el MPM en el CMA en que de desempeña.
-3. Representar técnicamente a un CMA o empresa aérea que proporcione servicio de mantenimiento u opere aviones pequeños o giroaviones categoría normal o transporte, que no considere el traslado de pasajeros.
+3.- Representar técnicamente a un CMA o empresa aérea que proporcione servicio de mantenimiento u opere aviones y/o helicópteros de peso máximo de despegue certificado igual o inferior a 5700 kgs (12500 lbs).
 4.- Certificar con su firma la vuelta al servicio de aviones pequeños construidos o armados por aficionados con motor recíproco.
 5. Para ejercer funciones de instructor técnico de supervisores de mantenimiento, deberá presenta un documento que certifique haber aprobado un curso de capacitación pedagógica, en una institución acreditada ante el Ministerio de Educación o por un organismo internacional de comprobada trayectoria en el área e instrucción.
+6.- Certificar con su firma la vuelta al servicio de aviones de peso máximo de despegue certificado igual o inferior a 5700 kgs (12500 lbs) propulsados con motores de turbina a gas, siempre que previamente la empresa aérea o CMA lo califique en un avión de acuerdo a marca y modelo y sea aceptado por la D.G.A.C.
 4.6.3.6 Habilitación ala rotatoria a la licencia de mecánico de mantenimiento y a la licencia de supervisor de mantenimiento.
 4.6.3.6.1 Requisitos para el otorgamiento de la habilitación.
 a) Conocimientos.
@@ -3062,20 +3257,10 @@ b) Experiencia y Pericia.
 El postulante deberá demostrar la experiencia y pericia exigida para la obtención de la respectiva licencia de mecánico de mantenimiento o supervisor de mantenimiento, cuyos requisitos se encuentran estipulados en los párrafos 3.2.8.3.1 letras d) y e) y 3.2.8.4.1 letras d) y e), según corresponda.
 4.6.3.6.2 Atribuciones
 a) Para mecánico de mantenimiento.
-1. Ejecutar trabajos de mantenimiento basado en documentos técnicos, aprobados dentro de un CMA.
-2. Certificar con su firma el trabajo que se realiza en la base principal de mantenimiento, ya sea en aeronaves, rotores, motores, componentes o sistemas asociados.
-3. En postas o bases auxiliares, dar conformidad de mantenimiento y vuelta al servicio a aeronaves para las cuales posea capacitación después de ejecutar revisiones básicas, de nivel diarias o terminal, prevuelo, servicio de rampa y tránsito, siempre y cuando:
-- El CMA lo califique para ello y sea aceptado
-por la DGAC para efectuar dichos trabajos.
-- No se incluyan trabajos que, de acuerdo a lo
-establecido por el CMA en su MPM y aprobado
-por la DGAC requieran de certificación
-superior.
-- El interesado posea a lo menos cinco años de
-experiencia trabajando en el material de vuelo
-involucrado.
-4. Para constructor o armador aficionado, además de las atribuciones indicadas en los puntos anteriores, podrá dar el certificado de vuelta al servicio posterior a trabajos establecidos en su programa de mantenimiento.
-5. Para ejercer atribuciones de instructor técnico como mecánico, el interesado deberá tener a lo menos cinco años de experiencia en el área en que impartirá capacitación y presentar un certificado que acredite haber aprobado un curso de capacitación pedagógica impartido por una institución acreditada por el Ministerio de Educación o por un organismo internacional de comprobada trayectoria en el área de instrucción.
+1.- Certificar con su firma la vuelta al servicio de helicópteros de peso máximo de despegue certificado igual o inferior a 5700 kgs (12500 lbs), siempre que previamente la empresa aérea o CMA lo califique en el helicóptero de acuerdo a marca y modelo y sea aceptado por la D.G.A.C.
+2.- Certificar con su firma la conformidad de trabajo de mecánicos efectuados en helicópteros y vuelta al servicio de helicópteros de peso máximo de despegue certificado superior a 5700 kgs (12500 lbs) en trabajos de mantenimiento menor, siempre que previamente la empresa aérea o CMA lo califique en el helicóptero de acuerdo a marca y modelo y sea aceptado por la D.G.A.C.
+3.- Representar técnicamente un CMA o empresa aérea que proporcione servicios de mantenimiento u opere aviones y/o helicópteros de peso máximo de despegue certificado igual o inferior a 5700 kgs (12500 lbs).
+4.- Certificar con su firma la vuelta al servicio de gironaves o helicópteros construidos o armados por aficionados con motor recíproco 5. Para ejercer atribuciones de instructor técnico como mecánico, el interesado deberá tener a lo menos cinco años de experiencia en el área en que impartirá capacitación y presentar un certificado que acredite haber aprobado un curso de capacitación pedagógica impartido por una institución acreditada por el Ministerio de Educación o por un organismo internacional de comprobada trayectoria en el área de instrucción.
 b) Para supervisores de mantenimiento.
 1.- Certificar con su firma la vuelta al servicio de giroaviones de categoría normal.
 2.- Certificar con su firma, la vuelta al servicio de giroaviones de categoría transporte sólo en trabajos o servicios de mantenimiento menor establecido en el MPM del CMA en que se desempeña.
@@ -3110,8 +3295,7 @@ b) Experiencia y Pericia.
 Para los efectos de obtener la habilitación de especialista, se requerirá igual experiencia y pericia que aquella consignada para el otorgamiento de la respectiva licencia.
 4.6.3.8.2 Atribuciones.
 a) Para mecánicos de mantenimiento.
-1. Ejecutar trabajos de mantenimiento basado en documentos técnicos aprobados dentro de un CMA
-2. Certificar con su firma el trabajo que realiza en la base principal de mantenimiento, ya sea en aeronaves, hélices, motores, componentes o sistemas asociados.
+1. Ejecutar trabajos de mantenimiento basado en documentos técnicos aprobados dentro de un CMA 2. Certificar con su firma el trabajo que realiza en la base principal de mantenimiento, ya sea en aeronaves, hélices, motores, componentes o sistemas asociados.
 b) Para supervisores de mantenimiento.
 1.-Representar técnicamente un CMA de la especialidad registrada en su habilitación, exceptuando los CMA que realicen trabajos de overhaul en productos aeronáuticos Clase I y II.
 2.-Otorgar la conformidad de mantenimiento en aquellos trabajos de partes, componentes y sistemas de aeronave, excluidos los productos aeronáuticos Clase I y II.
@@ -3122,7 +3306,8 @@ Para los efectos de obtener la habilitación profesional para la licencia de sup
 b) Experiencia y pericia.
 Para los efectos de obtener la habilitación profesional para la licencia de supervisor de mantenimiento, se requerirá igual experiencia y pericia que aquella consignada en para el otorgamiento de la respectiva licencia.
 4.6.3.9.2 Atribuciones.
-a) Representar técnicamente a un CMA en la especialidad registrada en su licencia.
+a) Representar técnicamente a un CMA en la
+especialidad registrada en su licencia.
 b) Otorgar la conformidad de mantenimiento en aquellos trabajos de partes, componentes y sistemas de aeronaves, excluidos los productos aeronáuticos Clase I y II.
 c) Otorgar conformidad de mantenimiento a los trabajos de revisión general (overhaul) en partes, componentes y sistemas de la aeronave, excluyendo los productos aeronáuticos Clase I y II siempre y cuando haya efectuado un curso de nivel V Ata Spec 104.
 d) Podrá desempeñarse como supervisor profesional con habilitación adicional en ala fija si posee:
@@ -3153,16 +3338,36 @@ Los requisitos para obtención de la habilitación de las licencias de ingeniero
 4.6.3.10.2 Atribuciones
 a) Ingeniero especialista.
 El ingeniero especialista estará facultado para:
-1. Representar técnicamente ante la DGAC a un CMA que proporcione servicios respecto de su especialidad.
-2. Otorgar la conformidad de mantenimiento en aquellos trabajos o componentes, partes y sistemas de la aeronave relacionada con la especialidad que ostenta (se excluyen los productos Clase I y II).
-3. Presentar para su aprobación ante la DGAC, a través de un CMA autorizado, los estudios de alteración de accesorios, componentes y/o equipos relacionados con su especialidad. Posterior a la ejecución del trabajo deberá dar la conformidad técnica de éste mediante un certificado de conformidad técnica.
-b) Ingeniero aeronáutico.
-El ingeniero aeronáutico dispone de todas las atribuciones establecidas precedentemente para el supervisor de mantenimiento y para el ingeniero especialista, y además está facultado para:
-1. Certificar la vuelta al servicio de aviones pequeños y helicópteros categoría normal, motores, hélices, partes, componentes o sistemas de aeronaves luego de cualquier trabajo de mantenimiento, alteración, reparación o revisión general (overhaul).
-2. Certificar la vuelta al servicio de aviones grandes y giroaviones categoría transporte.
-3. Certificar la vuelta al servicio de aviones pequeños, giroaviones categoría normal que sean potenciados por turbinas.
-4. Presentar a la DGAC a través de un centro de mantenimiento solicitudes de alteración y reparaciones mayores de aeronaves, motores, hélices, partes, componentes y sistemas de aeronaves.
-5. Representar técnicamente un CMA ante la DGAC.
+1. Representar técnicamente ante la DGAC a un CMA que
+proporcione servicios respecto de su especialidad.
+2. Otorgar la conformidad de mantenimiento en aquellos
+trabajos o componentes, partes y sistemas de la aeronave
+relacionada con la especialidad que ostenta (se excluyen
+los productos Clase I y II).
+3. Presentar para su aprobación ante la DGAC, a través
+de un CMA autorizado, los estudios de alteración de
+accesorios, componentes y/o equipos relacionados con su
+especialidad. Posterior a la ejecución del trabajo
+deberá dar la conformidad técnica de éste mediante un
+certificado de conformidad técnica.
+b) Ingeniero Aeronáutico
+1.- Certificar con su firma el trabajo efectuado
+por mecánicos.
+2.- Certificar la declaración de conformidad de
+mantenimiento después de efectuados los
+trabajos a los productos aeronáuticos, sus
+componentes, partes y sistemas de aeronaves.
+3.- Certificar la vuelta al servicio de los
+productos aeronáuticos, sus componentes,
+partes y sistemas de aeronaves.
+4.- Presentar a la D.G.A.C. a través de un CMA
+solicitudes de alteración y reparaciones de
+aeronaves, motores, hélices, componentes,
+partes y sistemas de aeronaves y, al término
+del trabajo, certificar la declaración de
+conformidad de mantenimiento.
+5.- Representar técnicamente un CMA y/o empresa
+aérea.
 4.6.3.11 Revalidación de la habilitación y capacitación para mantener la habilitación del personal de mantenimiento.
 4.6.3.11.1 Las habilitaciones para el personal de mantenimiento se revalidarán conjuntamente con la fecha establecida en la licencia debiendo el postulante acreditar ante la DGAC que cuenta con la capacitación que se indica a continuación:
 a) Para mecánico de mantenimiento.
@@ -3189,7 +3394,8 @@ al Otorgamiento de Licencias
 5.1.6 La DGAC acreditará la salud de un postulante o titular cuando revise y apruebe el certificado médico que garantice el cumplimiento de los requisitos vigentes.
 5.2 EVALUACION MEDICA AERONAUTICA
 5.2.1 Clases de certificación médica.
-Se instituirán tres clases de certificación médica a saber:
+Se instituirán tres clases de certificación médica a
+saber:
 a) Certificación médica Clase 1;
 Aplicable a los solicitantes y titulares de:
 - Licencia de piloto comercial avión y
@@ -3221,8 +3427,7 @@ vuelo;
 5.2.4 El médico examinador autorizado informará a la DGAC de todo caso en que, a su juicio, el incumplimiento de cualquier requisito, numérico o no, por parte del solicitante, sea tal que no considere probable que el ejercicio de las atribuciones correspondientes a la licencia que solicite o ya posea, comprometa la seguridad de vuelo 2.7.8.
 5.2.5 Los requisitos que se han de cumplir para la revalidación de la certificación médica son los mismos que para la certificación inicial, excepto cuando se indique explícitamente de otro modo.
 5.3 REQUISITOS PARA LA CERTIFICACION MEDICA.
-5.3.1 Generalidades
-El solicitante de una certificación médica expendida de conformidad con lo que se indica en 2.7.3 se someterá a un examen médico basado en los siguientes requisitos.
+5.3.1 Generalidades El solicitante de una certificación médica expendida de conformidad con lo que se indica en 2.7.3 se someterá a un examen médico basado en los siguientes requisitos.
 a) Sicofísicos
 b) Visuales y relativos a la percepción de
 colores; y
@@ -3241,7 +3446,8 @@ La certificación de cualquiera de las calidades antes señaladas constituirá u
 5.3.3 Requisitos visuales
 5.3.3.1 Los métodos que se emplean para la medición de la agudeza visual tienen distinto grado de sensibilidad, lo que hace necesario normar las pruebas aceptables.
 5.3.3.2 Para las pruebas de agudeza visual deberían adoptarse las precauciones.
-a) Las pruebas de agudeza visual deberán realizarse en un ambiente con un nivel de iluminación que corresponda a la iluminación ordinaria de una oficina (30 - 60 cd/m2)
+a) Las pruebas de agudeza visual deberán
+realizarse en un ambiente con un nivel de iluminación que corresponda a la iluminación ordinaria de una oficina (30 - 60 cd/m2)
 b) La agudeza visual deberá medirse con un proyector de prototipos regulado a la distancia disponible.
 5.3.4 Requisitos aplicables a la percepción de colores.
 5.3.4.1 Se emplearán métodos de examen que garanticen la seguridad de la prueba de percepción de colores.
@@ -3266,35 +3472,15 @@ El reconocimiento médico se basará en los siguientes requisitos:
 a) Psicosis;
 b) alcoholismo;
 c) dependencia de fármacos;
-d) desórdenes de la personalidad, en particular
-cuando sean lo suficientemente graves como para
-haberse manifestado repentinamente por su
-comportamiento exagerado;
-e) anomalía mental o neurosis de grado
-considerado;
-La certificación de cualquiera de las calidades
-antes señalada constituirá un impedimento para
-obtener licencia aeronáutica, en la medida que
-puedan impedirle ejercer con seguridad las
-atribuciones correspondientes a la licencia que
-solicita o ya posee, a menos que el dictamen
-médico acreditado indique que, en
-circunstancias especiales, la falta de
-cumplimiento del requisito en cuestión, por
-parte del solicitante, sea tal que el ejercicio
-de las atribuciones de la licencia solicitada
-no afecte la seguridad de vuelo.
+d) desórdenes de la personalidad, en particular cuando sean lo suficientemente graves como para haberse manifestado repentinamente por su comportamiento exagerado;
+e) anomalía mental o neurosis de grado considerado;
+La certificación de cualquiera de las calidades antes señalada constituirá un impedimento para obtener licencia aeronáutica, en la medida que puedan impedirle ejercer con seguridad las atribuciones correspondientes a la licencia que solicita o ya posee, a menos que el dictamen médico acreditado indique que, en circunstancias especiales, la falta de cumplimiento del requisito en cuestión, por parte del solicitante, sea tal que el ejercicio de las atribuciones de la licencia solicitada no afecte la seguridad de vuelo.
 5.4.1.3 El solicitante no deberá tener historia clínica comprobada ni diagnóstico clínico de cualquier anomalía mental, trastorno de la personalidad o neurosis que, según dictamen del Comité Mixto Médico-Operativo, sea probable que dentro de los dos años siguientes al reconocimiento, le impidan ejercer con seguridad las atribuciones de la licencia solicitada o que ya posea.
 5.4.1.4 El solicitante no tendrá historia clínica comprobada ni diagnóstico clínico de:
-a) enfermedad progresiva o no progresiva del
-sistema nervioso, cuyos efectos, según dictamen
-médico acreditado, puedan interferir con el
-ejercicio de las atribuciones correspondientes
-a su licencia y habilitación;
+a) enfermedad progresiva o no progresiva del sistema nervioso, cuyos efectos, según dictamen médico acreditado, puedan interferir con el ejercicio de las atribuciones correspondientes a su licencia y habilitación;
 b) epilepsia;
 c) cualquier otro trastorno recurrente del
-conocimiento, sin explicación médica
-satisfactoria de su causa.
+conocimiento, sin explicación médica satisfactoria de su causa.
 5.4.1.5 Se considerará como causa de incapacidad los casos de traumatismo craneoencefálico, cuyos efectos, según dictamen médico acreditado, puedan afectar el ejercicio de las atribuciones correspondientes a la licencia y habilitación del solicitante.
 5.4.1.6 El solicitante no presentará ninguna anomalía del corazón, congénita o adquirida que pueda interferir con el ejercicio o las atribuciones correspondientes a la licencia y habilitación del solicitante. Una historia de infarto del miocardio comprobada será motivo de descalificación.
 5.4.1.7 La electrocardiografía formará parte del reconocimiento del corazón cuando se otorgue por primera vez una licencia, y se incluirá en los reconocimientos sucesivos de solicitantes cuya edad esté comprendida entre 30 o 40 años, por lo menos cada dos años, y a partir de esta última edad, anualmente.
@@ -3329,7 +3515,8 @@ satisfactoria de su causa.
 a) proceso patológico activo, agudo o crónico, ni en el oído interno ni en el oído medio;
 b) perforación sin cicatrizar (abierta) de las membranas del tímpano. Una perforación simple y seca no implica necesariamente que haya que considerarse como no apto al solicitante. En tales circunstancias no se otorgarán o revalidarán las licencias a no ser que se cumplan los requisitos auditivos estipulados en 5.4.4;
 c) obstrucción permanente en las trompas de Eustaquio;
-d) desordenes permanentes en los aparatos vestibulares. Las condiciones pasajeras pueden considerarse como incapacidad temporal.
+d) desordenes permanentes en los aparatos
+vestibulares. Las condiciones pasajeras pueden considerarse como incapacidad temporal.
 5.4.1.36 Ambos conductos nasales permitirán el libre paso del aire. No existirá ninguna deformidad grave, ni afección aguda o crónica de la cavidad bucal o de los conductos superiores respiratorios. Los defectos de articulación del lenguaje y la tartamudez se considerará como eliminatorios.
 5.4.2 Requisitos visuales
 El reconocimiento médico se basará en los siguientes requi-sitos.
@@ -3360,41 +3547,22 @@ y
 b) pueda oír una voz de intensidad normal en un cuarto silencioso, en ambos oídos, a una distancia de 2 mts del examinador y de espalda al mismo.
 5.4.3.2 Como alternativa, se emplearán métodos que proporcionen resultados equivalentes a los especificados en
 5.5 CERTIFICACION MEDICA CLASE 2
-5.5.1 Requisitos sicofísicos
-El reconocimiento se basará en los siguientes requisitos.
+5.5.1 Requisitos sicofísicos El reconocimiento se basará en los siguientes requisitos.
 5.5.1.1 El solicitante no padecerá de ninguna enfermedad o incapacidad que pueda impedirle repentinamente operar con seguridad una aeronave o desempeñar con seguridad sus funciones.
 5.5.1.2 El solicitante no tendrá historia clínica comprobada ni diagnóstico clínico de:
 a) sicosis;
 b) alcoholismo;
 c) dependencia de fármacos;
-d) desórdenes de la personalidad en particular
-cuando sean suficientemente graves como para
-haberse manifestado repetidamente por su
-comportamiento exagerado;
+d) desórdenes de la personalidad en particular cuando sean suficientemente graves como para haberse manifestado repetidamente por su comportamiento exagerado;
 e) anomalía mental o neurosis de grado
 considerable;
-que puedan impedirle ejercer con seguridad las
-atribuciones correspondientes a la licencia que
-solicite o ya posea, a menos que el dictamen
-del Comité Mixto Médico Operativo indique que
-en circunstancias especiales la falta de
-cumplimiento del requisito en cuestión, por
-parte del solicitante, sea tal que no es
-probable que el ejercicio de las atribuciones
-de la licencia solicitada afecte la seguridad
-de vuelo.
+que puedan impedirle ejercer con seguridad las atribuciones correspondientes a la licencia que solicite o ya posea, a menos que el dictamen del Comité Mixto Médico Operativo indique que en circunstancias especiales la falta de cumplimiento del requisito en cuestión, por parte del solicitante, sea tal que no es probable que el ejercicio de las atribuciones de la licencia solicitada afecte la seguridad de vuelo.
 5.5.1.3 El solicitante no deberá tener historia clínica comprobada ni diagnóstico clínico de cualquier anomalía mental, trastorno de la personalidad, o neurosis que según dictamen del Comité Mixto Médico-Operativo, sea probable que dentro de los dos años siguientes al reconocimiento le impida ejercer con seguridad las atribuciones de la licencia o habilitación solicitada o que ya posee.
 5.5.1.4 El solicitante no tendrá historia clínica comprobada ni diagnostico clínico de ninguna de las afecciones siguientes:
-a) Enfermedad progresiva o no progresiva del
-sistema nervioso, cuyos efectos, según dictamen
-del Comité Mixto Médico-Operativo, pueda
-interferir en el ejercicio de las atribuciones
-correspondientes a la licencia y habilitación
-del solicitante;
+a) Enfermedad progresiva o no progresiva del sistema nervioso, cuyos efectos, según dictamen del Comité Mixto Médico-Operativo, pueda interferir en el ejercicio de las atribuciones correspondientes a la licencia y habilitación del solicitante;
 b) Epilepsia;
 c) Cualquier otro trastorno recurrente del
-conocimiento, sin explicación médica
-satisfactoria de su causa.
+conocimiento, sin explicación médica satisfactoria de su causa.
 5.5.1.5 Se considerarán como causa de incapacidad los casos de traumatismo craneoencefálicos, cuyos efectos, según dictamen del Comité Mixto Médico-Operativo, puedan afectar el ejercicio de las atribuciones correspondientes a la licencia y habilitación del solicitante.
 5.5.1.6 El solicitante no presentará ninguna anomalía del corazón, congénita o adquirida, que pueda impedirle el ejercicio de las atribuciones correspondiente a la licencia y habilitación del solicitante. Una historia de infarto al miocardio comprobada será motivo de descalificación.
 5.5.1.7 La electrocardiografía deberá formar parte del reconocimiento cardiaco para el primer otorgamiento de la licencia y para el primer reconocimiento efectuado después de los 40 años de edad y a continuación por lo menos cada 5 años, y en los reconocimientos sucesivos en todos los casos dudosos.
@@ -3425,11 +3593,9 @@ satisfactoria de su causa.
 5.5.1.32 Después del parto o cesación del embarazo no se permitirá que la solicitante ejerza las atribuciones correspondientes a su licencia, hasta que no se haya sometido a un reconocimiento y se la considere apta.
 5.5.1.33 Toda afección de los huesos articulaciones, músculos o tendones y todas las secuelas funcionales graves de enfermedades congénitas o adquiridas, se considerarán como causa de incapacidad. Podrá considerarse que no son causa de incapacidad las consecuencias funcionales de lesiones en los huesos, articulaciones, músculos o tendones, y ciertos defectos anatómicos compatibles con el ejercicio de las atribuciones correspondientes a la licencia y habilitación del solicitante.
 5.5.1.34 No existirá:
-a) Proceso patológico activo, agudo o crónico
-ni en el oído interno ni en el oído medio;
+a) Proceso patológico activo, agudo o crónico ni en el oído interno ni en el oído medio;
 b) Desórdenes permanentes en los aparatos
-vestibulares. Las condiciones pasajeras
-pueden considerarse como incapacidad temporal.
+vestibulares. Las condiciones pasajeras pueden considerarse como incapacidad temporal.
 5.5.1.35 No existirá ninguna deformidad grave, o afección grave, aguda o crónica de la cavidad bucal o de los conductos respiratorios superiores.
 5.5.2 Requisitos visuales
 5.5.2.1 El solicitante o titular de una licencia no tendrá ninguna anomalía en cada ojo, en la función ocular o en sus anexos, o cualquier condicionante activo patológico, congénito o adquirido, agudo o crónico, o cualquier secuela de cirugía ocular o trauma, que pueda interferir en el ejercicio seguro de las atribuciones de la licencia o habilitación de que se trata.
@@ -3438,13 +3604,8 @@ pueden considerarse como incapacidad temporal.
 5.5.2.4 Los campos visuales deben ser normales para ser certificado apto.
 5.5.2.5 Agudeza visual lejana. La agudeza visual lejana, sin corrección, deberá ser por lo menos 20/200 (6/60 ó 0.1) en cada ojo por separado. El requisito visual con corrección deberá ser 20/40 o más
 5.5.2.6 Agudeza visual cercana.
-a) El aspirante o titular deberá ser capaz de
-leer en la cartilla de prueba hasta v1 (o
-equivalente) a 30 - 50 cm. con o sin lentes
-correctores si están prescritos.
-b) Se efectuará un seguimiento del desarrollo
-de la presbicie en todos los exámenes médicos
-posteriores al inicial.
+a) El aspirante o titular deberá ser capaz de leer en la cartilla de prueba hasta v1 (o equivalente) a 30 - 50 cm. con o sin lentes correctores si están prescritos.
+b) Se efectuará un seguimiento del desarrollo de la presbicie en todos los exámenes médicos posteriores al inicial.
 5.5.2.7 El solicitante o titular de licencia con visión monocular o con defectos significativos en la visión binocular será certificado como no apto.
 5.5.2.8 El solicitante o titular de licencia con diplopía será certificado como no apto.
 5.5.2.9 El solicitante o titular de licencia con anomalía en la convergencia deberá ser sometido a tratamiento y posteriormente deberá ser reevaluado.
@@ -3456,8 +3617,7 @@ posteriores al inicial.
 5.5.2.15 El solicitante o titular de una licencia tendrá una percepción normal de los colores o los distinguirá de forma segura en un tiempo apropiado (será considerado normal no ver hasta 4 láminas). Sin embargo aquellos que no hayan obtenido un resultado satisfactorio en el test de ishhara.s (entre 4 y 6 láminas) podrán ser declarados aptos a condición que dicho solicitante sea sometidos a pruebas que le permitan identificar con facilidad las luces usadas en aviación, mostradas por medios de una prueba práctica realizada en una pista por un inspector de la DGAC.
 5.5.2.16 El solicitante o titular de una licencia que no supere las pruebas de percepción de colores será considerado como que tiene la visión de colores insegura y será certificado como no apto.
 5.5.2.17 Sólo se aceptará cirugía refrectiva (fotorefractiva y lasik) siempre que los parámetros visuales obtenidos después de la intervención sean normales y que la persona no tenga deslumbramiento y/o baja visión de contraste.
-5.5.3 Requisitos Auditivos
-El reconocimiento médico se basará en los siguientes requisitos:
+5.5.3 Requisitos Auditivos El reconocimiento médico se basará en los siguientes requisitos:
 El solicitante deberá poder oír una voz de intensidad normal en un cuarto silencioso con ambos oídos a una distancia de dos metros del examinador y de espaldas a el mismo.
 5.6 CERTIFICACION MEDICA CLASE 3.
 5.6.1 Requisitos sicofísicos
@@ -3467,24 +3627,16 @@ El reconocimiento médico se basará en los siguientes requi-sitos:
 a) sicosis;
 b) alcoholismo;
 c) dependencia de fármacos;
-d) desórdenes de personalidad, en particular
-cuando sean lo suficientemente graves como
-para haberse manifestado repentinamente por
-su comportamiento exagerado;
+d) desórdenes de personalidad, en particular cuando sean lo suficientemente graves como para haberse manifestado repentinamente por su comportamiento exagerado;
 e) anomalía mental o neurosis, de grado
 considerable;
 que pueda impedirle ejercer con seguridad las atribuciones correspondiente a la licencia que solicite o ya posea, a menos de que el dictamen médico acreditado indique que en circunstancias especiales, la falta de cumplimiento del requisito en cuestión, por parte del solicitante, sea tal que no es probable que el ejercicio de las atribuciones de la licencia solicitada afecte la seguridad de vuelo.
 5.6.1.3 El solicitante no deberá tener historia clínica comprobada ni diagnóstico clínico de cualquier anomalía mental, desorden de la personalidad o neurosis que, según diagnóstico del Comité Mixto Médico-Operativo sea probable que en los dos años siguientes al reconocimiento le impidan ejercer con seguridad los atribuciones de la licencia o habilitación solicitada o que ya posee.
 5.6.1.4 El solicitante no tendrá historia clínica comprobada ni diagnóstico clínico de ninguna de las afecciones siguientes:
-a) Enfermedad progresiva o no progresiva del
-sistema nervioso cuyo efecto, según dictamen
-médico acreditado, pueda interferir en el
-ejercicio de las atribuciones correspondientes
-a la licencia del solicitante;
+a) Enfermedad progresiva o no progresiva del sistema nervioso cuyo efecto, según dictamen médico acreditado, pueda interferir en el ejercicio de las atribuciones correspondientes a la licencia del solicitante;
 b) epilepsia;
 c) cualquier otro trastorno recurrente del
-conocimiento sin explicación médica
-satisfactoria de su causa;
+conocimiento sin explicación médica satisfactoria de su causa;
 5.6.1.5 Se considerará como causa de incapacidad los casos de traumatismo craneoencefálicos, cuyos efectos según dictamen del Comité Mixto Médico-Operativo, puedan afectar el ejercicio de las atribuciones correspondientes a la licencia del solicitante.
 5.6.1.6 El solicitante no presentará ninguna anomalía del corazón, congénita o adquirida, que pueda impedirle el ejercicio de las atribuciones correspondiente a la licencia del solicitante. Puede considerarse como apto el solicitante que según el Comité Mixto Médico -Operativo se haya restablecido satisfactoriamente de un infarto al miocardio.
 5.6.1.7 La electrocardiografía deberá formar parte del reconocimiento cardiaco para el primer otorgamiento de licencia y para el reconocimiento efectuado después de los 40 años de edad, y a continuación por lo menos cada 5 años, y en los reconocimiento sucesivos en todos los casos dudosos.
@@ -3507,12 +3659,9 @@ satisfactoria de su causa;
 5.6.1.24 Las solicitantes que tengan un historial de grandes trastornos menstruales, que hayan demostrado ser incorregibles por tratamiento y que es probable que les impidan el ejercicio de las atribuciones correspondiente a su licencia y habilitación, se considerarán incapacitadas.
 5.6.1.25 Toda afección de los huesos, articulaciones, músculos o tendones y todas las secuelas funcionales graves de enfermedades congénitas o adquiridas, se considerarán como causa de incapacidad. Podrá considerarse que no son eliminatorias las consecuencias funcionales de lesiones en los huesos, articulaciones, músculos, o tendones y ciertos defectos anatómicos compatibles con el ejercicio de las atribuciones correspondiente a la licencia del solicitante.
 5.6.1.26 No existirá:
-a) proceso patológico activo, agudo o crónico, ni
-en el oído interno ni en el oído medio;
+a) proceso patológico activo, agudo o crónico, ni en el oído interno ni en el oído medio;
 b) desórdenes permanentes en los aparatos
-vestibulares. Las condiciones pasajeras pueden
-considerarse como causa de incapacidad
-temporal.
+vestibulares. Las condiciones pasajeras pueden considerarse como causa de incapacidad temporal.
 5.6.1.27 No existirá ninguna enfermedad ni afección aguda ni crónica de la cavidad bucal o de los conductos respiratorios superiores. Los defectos de articulación del lenguaje y el tartamudeo se considerará como eliminatorios.
 5.6.2 Requisitos visuales El reconocimiento médico se basará en los siguientes requi-sitos:
 5.6.2.1 El solicitante o titular de licencia no tendrá ninguna anomalía en cada ojo, en la función ocular o en sus anexos, o cualquier condicionante activo patológico, congénito o adquirido, agudo o crónico, o cualquier secuela de cirugía ocular o trauma, que pueda interferir en el ejercicio seguro de las atribuciones de la licencia o habilitación de que se trata.
@@ -3522,13 +3671,8 @@ temporal.
 5.6.2.5 Agudeza visual lejana.
 La agudeza visual lejana, sin corrección, deberá ser por lo menos 20/200 (6/60 ó 0.1) en cada ojo por separado. El requisito visual con corrección deberá ser 20/30 o más
 5.6.2.6 Agudeza visual cercana.
-a) El aspirante o titular deberá ser capaz de leer
-en la cartilla de prueba hasta V1 (o
-equivalente) a 30 - 50 cm. con o sin lentes
-correctores si están prescritos.
-b) Se efectuará un seguimiento del desarrollo de
-la presbicie en todos los exámenes médicos
-posteriores al inicial.
+a) El aspirante o titular deberá ser capaz de leer en la cartilla de prueba hasta V1 (o equivalente) a 30 - 50 cm. con o sin lentes correctores si están prescritos.
+b) Se efectuará un seguimiento del desarrollo de la presbicie en todos los exámenes médicos posteriores al inicial.
 5.6.2.7 El solicitante o titular de una licencia con visión monocular o con defectos significativos en la visión binocular será certificado como no apto.
 5.6.2.8 El solicitante o titular de una licencia con diplopía será certificado como no apto.
 5.6.2.9 El solicitante o titular de una licencia con anomalía en la convergencia deberá ser sometido a tratamiento y posteriormente deberá ser reevaluado.
@@ -3548,19 +3692,13 @@ b) Pueda oír una voz de intensidad normal en un cuarto silencioso en ambos oíd
 5.7 EXAMEN MEDICO GENERAL
 5.7.1 El examen médico general ha sido concebido para verificar la salud de aquellos especialistas que poseen licencia, pero que no necesitan para realizar su labor, una condición de salud como la exigida en la certificación médica Clase 1, 2 y 3 mencionadas anteriormente.
 5.7.2 Esta evaluación deberá incluir una revisión de los síntomas actuales del postulante, su estilo de vida, hábitos de salud, antecedentes médicos personales y familiares. Durante el examen médico específico se:
-a) Comprobará el peso, altura, presión arterial
-y frecuencia cardiaca.
+a) Comprobará el peso, altura, presión arterial y frecuencia cardiaca.
 b) Revisará el interior de la boca y garganta;
-c) Examinará los ojos, oídos, garganta, nariz y
-piel;
-d) Palpará el cuello, las axilas y las ingles
-en busca de anomalías;
-e) Escuchará el corazón, pulmones y abdomen en
-busca de ruidos anormales;
-f) Palpará el abdomen en busca de anomalías en
-hígado, bazo y riñones.
-g) Palpará y escuchará los pulsos del cuello
-ingles y pies.
+c) Examinará los ojos, oídos, garganta, nariz y piel;
+d) Palpará el cuello, las axilas y las ingles en busca de anomalías;
+e) Escuchará el corazón, pulmones y abdomen en busca de ruidos anormales;
+f) Palpará el abdomen en busca de anomalías en hígado, bazo y riñones.
+g) Palpará y escuchará los pulsos del cuello ingles y pies.
 h) Revisará los reflejos osteotendíneos.
 i) Examinará los genitales.
 5.7.3 Si el solicitante presenta algún problema específico que no es lo que normalmente se espera para su edad, se derivará al especialista, para pesquisar enfermedades agudas o crónicas y tomar con oportunidad medidas que prevean su agravamiento.
