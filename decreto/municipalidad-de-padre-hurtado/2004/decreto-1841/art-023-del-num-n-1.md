@@ -1,0 +1,1 @@
+Artículo 23º: El propietario o tenedor que solicite la entrega de un animal capturado en la forma señalada en el artículo precedente deberá pagar previamente la multa que le imponga el Juzgado de Policía Local y los costos de traslado y estadía correspondientes.
