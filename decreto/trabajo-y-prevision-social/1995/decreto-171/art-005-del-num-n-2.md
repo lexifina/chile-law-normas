@@ -1,0 +1,2 @@
+Artículo 5°.- El Consejo Administrativo sesionará ordinariamente una vez cada dos meses, en el día y hora que fijen sus miembros en la primera sesión del año, y se citará por escrito por el Jefe del Bienestar, con a lo menos cinco días de anticipación.
+Sesionará extraordinariamente cuando proceda en conformidad al artículo 23° del Reglamento General y también le será aplicable la forma de citación indicada en el inciso precedente, la que deberá efectuarse con una anticipación de a lo menos dos días.
