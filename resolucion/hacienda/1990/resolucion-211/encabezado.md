@@ -1,0 +1,7 @@
+DELEGA FACULTADES QUE INDICA
+Santiago, 16 de Agosto de 1990.- Hoy se ha resuelto lo que sigue:
+Núm. 211.- Vistos: Lo dispuesto en el Artículo 7°, letras c), i) y h) del Artículo 7° de la Ley Orgánica del Servicio de Impuestos Internos, contenida en el Artículo Primero del DFL No. 7 de 1980, del Ministerio de Hacienda; lo establecido en el No. 3 de la letra A) del Artículo 6° del Código Tributario; en el DS No. 30, de 1984, del Ministerio del Trabajo y Previsión Social; en el Reglamento de Bienestar del S.I.I.; en el DFL No. 1-18359, de 1985 del Ministerio del Interior; en la Resolución No. 335, de 28 de Diciembre de 1989, de esta Dirección Nacional; en las Resoluciones N°s. 64 y 120, de 1986, de la Dirección Nacional; lo establecido en la Resolución No. 600, de 1977, de la Contraloría General de la República, cuyo texto fue refundido y actualizado por Resolución No. 1050, de 1980, del mismo Organismo Contralor; las necesidades del Servicio; y
+Considerando:
+1°) Que a través de diversas Resoluciones se han delegado algunas de las atribuciones del Director, en determinados niveles jerárquicos de este Servicio, a fin agilizar el despacho de los trámites respectivos.
+2°) Que se ha hecho manifiesta la necesidad de refundir en un único documento las diversas normas existentes sobre la materia, para los efectos de facilitar su aplicación por las Unidades del Servicio encargadas de estas labores.
+Resuelvo:
