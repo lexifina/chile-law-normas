@@ -1,0 +1,1 @@
+Artículo 54º: Se exceptúan de la prohibición señalada en el artículo 51º, los camiones repartidores de combustibles, de gas, de servicios (comestibles, bebidas, etc.), cuerpo de bomberos y municipales.
