@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Centro de Padres y Apoderados Instituto Comercial Particular Profesor Guillermo González Heinrich Número Uno'', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 13.796-99, con fecha 15 de octubre de 1999, y la escritura pública otorgada con fecha 7 de enero de 2000, ambos ante el Notario Público de Santiago, don René Benavente Cash.
