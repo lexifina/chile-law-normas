@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros e Investigaciones de Chile.- AUGUSTO PINOCHET UGARTE, Capitán General, Presidente de la República.- Patricio Carvajal Prado, Ministro de Defensa Nacional.- Carlos Cáceres Contreras, Ministro del Interior.- Ramón Valdés Rosas, Coronel de Ejército, Ministro de Relaciones Exteriores.
+Lo que se transcribe para su conocimiento.- Alejandro Huerta Forch, Coronel de Aviación (A), Subsecretario de Aviación.
