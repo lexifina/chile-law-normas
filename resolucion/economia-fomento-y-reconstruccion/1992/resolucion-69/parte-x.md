@@ -1,0 +1,2 @@
+1.- Autorízase la existencia legal de la Cooperativa Regional de Pescadores Artesanales, Buzos Mariscadores y Acuicultores Regionalcoop Limitada, a contar de la fecha de publicación de la presente resolución en el Diario oficial.
+2.- Apruébanse los estatutos de la mencionada entidad que se contienen en el acta constitutiva protocolizada al final de los registros del Notario Público Juan Ricardo San Martín Urrejola titular de la Cuadragésima Tercera Notaría de Santiago, bajo el número 50, con fecha 13 Abril de 1992.
