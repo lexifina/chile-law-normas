@@ -1,0 +1,2 @@
+"Artículo único.- Concédese indulto general a Javier Yáñez Orellana, Eduardo Ipinza Geisse, Baltasar Godas Vidal, Alejandro Larraín Courtaine, Otilio Muñoz Figueroa, Samuel Troncoso Correa, Manuel Sánchez Ramos, Osvaldo Vásquez Puelma, Eugenio Silva Yoacham y René Riffo Céspedes: reos presos en la Cárcel de Temuco, cuyos procesos han sido acumulados por los delitos a que se refieren dichos procesos.
+Esta ley comenzará a regir desde la fecha de su publicación en el Diario Oficial".
