@@ -1,0 +1,2 @@
+1.- Apruébanse los contratos de concesión suscritos entre este Ministerio de Transportes y Telecomunicaciones y los proponentes adjudicados en el proceso de Licitación de Servicios de Taxis Colectivos en Vías de la Provincia de Santiago y las Comunas de Puente Alto y San Bernardo, Proceso 2003, los que se encuentran individualizados en los listados de adjudicación, publicados mediante la resolución exenta 80/2004, citada en el Visto.
+2.- Los contratos aludidos y sus anexos, que por este acto se aprueban, se entenderán que forman parte integrante de la presente resolución.
