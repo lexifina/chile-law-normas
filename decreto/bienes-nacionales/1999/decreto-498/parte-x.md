@@ -1,0 +1,3 @@
+1º.- Deróganse los D.S. Nºs. 1.682, de 14 de noviembre de 1995 y decreto (exento) Nº 8, de 15 de enero de 1997, ambos del Ministerio de Bienes Nacionales.
+2º.- Establécese que el Subsecretario de Bienes Nacionales, del Ministerio de Bienes Nacionales, para el caso de ausencia o impedimento, será subrogado por el Jefe de División de mayor antigüedad en el cargo dentro del Escalafón, y a falta o impedimento de éste, por los siguientes Jefes de División, atendido el mismo factor de antigüedad en el cargo.
+3º.- Se deja constancia que, por razones de buen servicio, este orden de subrogancia regirá a contar de la fecha del presente decreto.
