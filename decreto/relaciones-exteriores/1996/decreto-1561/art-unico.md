@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la República del Perú para la Lucha contra las Moscas de la Fruta en las Zonas Fronterizas de ambos Países, suscrito el 24 de octubre de 1996; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
