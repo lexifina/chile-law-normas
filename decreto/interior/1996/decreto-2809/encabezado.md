@@ -1,0 +1,3 @@
+REASUME MANDO DEL ESTADO Santiago, 25 de Junio de 1996.- Hoy se decretó lo que sigue:
+Núm. 2.809.- Visto: Lo dispuesto en los artículos 29° y 32°, N° 8 de la Constitución Política de la República de Chile,
+D e c r e t o:
