@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que invierta hasta la suma de cincuenta mil pesos en la adquisicion, por propuestas públicas, de trescientos carros para el servicio de los almacenes de la Aduana de Valparaiso.
