@@ -1,0 +1,1 @@
+En el inciso segundo del artículo 3º del decreto supremo de Hacienda Nº 98, de 1991, sustitúyese el punto (.) que sigue a la palabra "Estado" por una (,) y agrégase a continuación de ésta lo siguiente: o por organismos financieros multilaterales."
