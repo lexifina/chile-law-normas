@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Doctor Osvaldo Poblete Mardones'', con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de octubre de 1998 y 11 de noviembre de 1999, otorgadas ante el Notario Público de Rancagua, don Renato Astrosa Sotomayor, la primera, y de Santiago, don Fernando Opazo Larraín, respectivamente.
