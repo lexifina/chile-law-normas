@@ -1,0 +1,1 @@
+Artículo único transitorio: Las presentes modificaciones al Reglamento Especial de Calificaciones de la Conadi empezarán a regir a contar del período de desempeño funcionario que se inicia el día 1 de septiembre del año 2005.
