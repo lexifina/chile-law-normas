@@ -1,0 +1,1 @@
+1. Desígnase, en calidad de subrogante por 01 día, el 19 de mayo de 1992, para que reemplace al Ministro de Relaciones Exteriores don Enrique Silva Cimma, a don Enrique Krauss Rusque, Ministro del Interior.
