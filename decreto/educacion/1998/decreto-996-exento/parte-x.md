@@ -1,0 +1,1 @@
+Por decreto supremo exento de Educación Nº 996 de 20 de octubre de 1998, se ha modificado, a contar de su total tramitación, el decreto supremo exento de Educación Nº 320 de 1993, que aprobó un plan de estudio especial de educación comercial de adultos, en la forma que indica el presente decreto.
