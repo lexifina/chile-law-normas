@@ -1,0 +1,1 @@
+Artículo único: Modifícase la resolución exenta Nº 4.920 de Educación del año 1998, en el sentido de sustituir en su texto, donde se indica el nombre de la "Sociedad de Gestión de Derechos de Obras Audiovisuales y Teatrales de Chile" y su sigla (GESATACH), por el de "Sociedad de Autores Nacionales de Teatro, Cine y Audiovisuales" y (ATN), respectivamente.
