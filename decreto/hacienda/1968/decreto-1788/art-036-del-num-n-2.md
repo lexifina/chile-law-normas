@@ -1,0 +1,1 @@
+Artículo 36.- Habrá formularios para la precalificación y para la calificación definitiva, que contendrán los factores indicados en este Reglamento. Cada factor tendrá 4 conceptos que corresponderán a cada lista de calificación.

@@ -1,0 +1,1 @@
+Artículo 10- Los Jefes que dejaren el mando de una Oficina, harán entrega a sus sucesores de un informe del personal que haya trabajado a sus órdenes y durante un período superior a tres meses. Este informe se acompañará a la precalificación respectiva.

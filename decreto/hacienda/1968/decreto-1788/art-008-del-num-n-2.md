@@ -1,0 +1,1 @@
+Artículo 8º.- A más tardar el 15 de Enero de cada año, los Jefes directos deberán remitir el informe precalificatorio del personal de su dependencia, al Jefe de la Sección Personal y Bienestar. Este informe deberá llevar fecha 31 de Diciembre del período de trabajo cuya actuación se aprecia.

@@ -1,0 +1,6 @@
+Artículo 23.- Se entiende por capacidad funcionaria: los conocimientos para desempeñar el cargo; el interés por mejorar la cultura administrativa, profesional o técnica; los títulos obtenidos y estudios realizados. Este factor de calificación tendrá cuatro graduaciones, que corresponderán a los siguientes conceptos:
+MERITORIO.- Nota de calificación 7. Corresponderá a aquellos funcionarios de amplios conocimientos y con interés sobresaliente por mejorar su cultura administrativa, profesional o técnica.
+Se considerará como factor de mérito especial en este concepto, la posesión de algún título profesional relacionado con la función cuando se trata de cargos que no requieran de tal título para ser servidos.
+SATISFACTORIO.- Nota de calificación 5. Corresponderá a los funcionarios que tienen preparación para el cargo que desempeñan y tienen un normal interés por mejorar su cultura administrativa, profesional o técnica.
+CONDICIONAL.- Nota de calificación 3. Corresponderá a aquellos funcionarios que necesitan ampliar sus conocimientos y demostrar mayor interés.
+DEFICIENTE.- Nota de calificación 1. Corresponderá a los funcionarios que no tienen interés por perfeccionarse, necesitándolo para su desempeño.
