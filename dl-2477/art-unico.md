@@ -1,0 +1,3 @@
+Artículo único.- Reconócese, por gracia, a don Alfonso Ramírez de la Fuente para todos los efectos legales, los períodos servidos entre el 18 de Mayo de 1947 y el 20 de Mayo de 1961; el 16 de Mayo de 1971 y el 11 de Septiembre de 1973.
+Las imposiciones correspondientes a dichos períodos serán de cargo del interesado y la Caja Nacional de Empleados Públicos y Periodistas las recibirá y procederá a tramitar su jubilación en conformidad a las leyes Nºs. 11.745 y 12.566.
+Asimismo, reconócesele por gracia el período servido entre el 12 de Septiembre de 1973 y el 31 de Marzo de 1975 para todos los efectos legales, cuyas imposiciones serán de cargo del interesado y la Caja de Retiro y Previsión Social de los Empleados Municipales de la República procederá a recibirlas.
