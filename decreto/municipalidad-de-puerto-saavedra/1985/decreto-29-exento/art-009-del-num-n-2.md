@@ -1,0 +1,2 @@
+Artículo N° 9.- La ocupación temporal de espacio por faenas relacionadas con instalaciones de servicios públicos, agua, alcantarillados, electricidad, gas, teléfono y otros similares, pagarán un derecho municipal básico y uniforme equivalente al valor de tres cuotas de ahorro de vivienda más un 3% de cuota de ahorro para la vivienda por metro 2 diario ocupado.
+Para el conjunto de los metros cuadrados se considerara el largo total del tramo que se autoriza y el ancho total de ocupación del bien nacional de uso público que indique el permiso.
