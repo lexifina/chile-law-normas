@@ -1,0 +1,1 @@
+Artículo transitorio: Los egresados de las escuelas agrícolas que impartían estudios conducentes al título de Práctico Agrícola, que cumplan los otros requisitos señalados en el artículo permanente de este decreto, podrán, excepcionalmente y durante un plazo de 5 años, optar al Título de Técnico de Nivel Medio Agrícola, ante la autoridad regional respectiva.
