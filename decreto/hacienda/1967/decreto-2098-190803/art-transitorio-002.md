@@ -1,0 +1,1 @@
+Art. 2.- Los requisitos que, para ser autorizados como productor de seguros establece el artículo 16, serán exigidos a los postulantes, la contar desde la fecha de publicación del presente Reglamento.
