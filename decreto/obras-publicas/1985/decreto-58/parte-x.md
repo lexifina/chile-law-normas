@@ -1,0 +1,2 @@
+Sustitúyese el N° 12 del Art. 7 del Reglamento General de la Empresa Metropolitana de Obras Sanitarias, ex Empresa de Agua Potable de Santiago, aprobado por DS N° 301 de 1966 de Vivienda y Urbanismo, modificado por DS N° 370 de 1974 del mismo Ministerio, por el que sigue:
+"N° 12: Establecer normas generales para la condonación o rebaja de intereses a los deudores morosos de la Empresa, cuando ello sea necesario para la regularización de las cobranzas.
