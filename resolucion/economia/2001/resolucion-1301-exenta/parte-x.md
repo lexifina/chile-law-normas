@@ -1,0 +1,1 @@
+1º Renuévase, por un plazo de 180 días, contados desde la publicación de la presente resolución en el Diario Oficial, la autorización provisional otorgada mediante la resolución exenta Nº 27, de 1999, de este Servicio.
