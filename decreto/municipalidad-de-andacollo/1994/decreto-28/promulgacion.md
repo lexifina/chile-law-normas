@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional, publíquese en el Diario Oficial, comuníquese y archívese.- Marcelina Cortés Gallardo, Alcaldesa de Andacollo.- Raúl Arancibia Jedres, Secretario Municipal.
