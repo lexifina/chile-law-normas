@@ -1,0 +1,4 @@
+Ley núm. 6,285
+DECLARA DE UTILIDAD PUBLICA Y AUTORIZA LA EXPROPIACION A FAVOR DEL FISCO DE LAS FUENTES TERMOMINERALES DENOMINADAS "VEGAS DEL FLACO"
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
