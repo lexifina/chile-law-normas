@@ -1,0 +1,5 @@
+Artículo sexto.- El plazo total de la construcción de las obras, para un período de 20 años, se indica de acuerdo al siguiente cronograma de trabajo.
+Fecha de Inicio de las Obras : 7 de marzo de 2000
+Fecha de Inicio del Suministro : 7 de abril de 2000 Cumplimiento del Primer Tercio : 15 de enero de 2007 Cumplimiento del Segundo Tercio : 25 de noviembre de 2013 Cumplimiento del Tercer Tercio : 5 de octubre de 2020
+Sin perjuicio de lo anterior, estos plazos comenzarán a regir desde la fecha de la total tramitación de este decreto, debiéndose adecuar este cronograma a esta circunstancia si ello ocurriera con posterioridad a la fecha comprometida para el inicio de las obras.
+El criterio de cumplimiento del abastecimiento de la demanda en el área de concesión solicitada, se evaluará en términos de satisfacer un tercio de las solicitudes de suministro al final del período definido para el primer tercio, dos tercios de la demanda al final del período definido para el segundo tercio y tres tercios de la demanda al final del período definido para el tercer tercio.
