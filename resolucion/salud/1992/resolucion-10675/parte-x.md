@@ -1,0 +1,4 @@
+1°.- Prohíbase la tenencia, venta, distribución y transporte de globos de adorno o entretención que contengan gases u otro elemento que, aisladamente o en combinación con otros, sean o puedan transformarse en inflamables, explosivos o comburentes o que puedan constituir un riesgo para la salud o para la seguridad de la población, sólo se autoriza el uso de gases inertes v. gr. helio.
+2°.- La presente Resolución regirá en el territorio jurisdiccional de este Servicio, a contar de su publicación en el Diario Oficial.
+3°.- La infracción a la presente Resolución será sancionada en conformidad a lo dispuesto en los Art. 155, 156, 157, 158, 159, 160, 161, 162, 163, 164 y siguientes de los Títulos I,II y III del Libro Décimo del Código Sanitario.
+4°. - Facúltase a Carabineros de Chile para denunciar la infracción a esta Resolución, conforme al Código Sanitario.
