@@ -1,0 +1,3 @@
+MODIFICA EL INCISO 2° Y AGREGA INCISO FINAL AL ARTICULO 102°, Y AGREGA DISPOSICION TRANSITORIA A CONTINUACION DE LA DECIMA DE LA CONSTITUCION POLITICA DEL ESTADO
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de reforma constitucional:
