@@ -1,0 +1,1 @@
+1.- Fíjase el arancel máximo al cual se deben sujetar los jueces para fijar los honorarios que pueden percibir los peritos inscritos para actuar en los asuntos a que se refiere la ley Nº 19.947 de Matrimonio Civil, en la suma de $100.000.- (cien mil pesos).
