@@ -1,0 +1,6 @@
+# Ley 10.053: AUTORIZA A LA MUNICIPALIDAD DE CHIMBARONGO PARA CONTRATAR PRESTAMOS QUE PRODUZCAN HASTA $ 3.000.000 CON EL OBJETO DE REPARAR EL EDIFICIO MUNICIPAL, CONSTRUIR UN TEATRO MUNICIPAL Y EXTENDER EL SERVICIO DE ALUMBRADO A LOS SECTORES DEL CONVENTO VIEJO Y CODEGUA PARA SU SERVICIO ESTABLECE UNA CONTRIBUCION ADICIONAL DE UN UNO Y MEDIO POR MIL SOBRE EL AVALUO DE LOS BIENES RAICES DE LA COMUNA.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=26314&idVersion=1973-02-20>
+- Date: 1973-02-20 (LeyChile (BCN), versión «Única» vigente desde el 20 de febrero de 1973 (1973-02-20); publicada en el Diario Oficial el 10 de diciembre de 1951)
+- Text layer: html
+- Units: full text (no article headings found)
