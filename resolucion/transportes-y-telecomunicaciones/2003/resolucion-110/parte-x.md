@@ -1,0 +1,2 @@
+1. Apruébanse las Bases de Licitación denominadas "Bases de Licitación Complementaria de Servicios de Taxis Colectivos en Vías de la Provincia de Santiago y las Comunas de Puente Alto y San Bernardo Proceso 2003", las que se adjuntan y forman parte integrante de la presente resolución.
+2. Apruébanse conjuntamente con las bases ya señaladas, todos los anexos que se adjuntan a las mismas, los que se entienden parte integrante de las presentes bases.
