@@ -1,0 +1,10 @@
+ELIMINA OTORGAMIENTO DE BOLETAS DE HONORARIOS POR PROFESIONALES Y SOCIEDADES DE PROFESIONALES AL FONDO NACIONAL DE SALUD
+(Resolución)
+Santiago, 6 de octubre de 1998.- Hoy se ha resuelto lo siguiente:
+Núm. 5.856 exenta.- Vistos: Lo dispuesto en los artículos 6º letra A. Nº 1, del Código Tributario, contenido en el decreto 830, de 27 de diciembre de 1974, publicado en el Diario Oficial del mismo mes y año, y 7º letra b), de la Ley Orgánica del Servicio de Impuestos Internos, y
+Considerando:
+1º Que, de conformidad a lo dispuesto en las letras A. y C. del número 1º), de la parte resolutiva de la resolución Nº Ex. 1.414, de fecha 27-10-78, deben emitir boletas de honorarios, los profesionales liberales, y las sociedades de profesionales, por los ingresos que perciban.
+2º Que, las Boletas de Honorarios que emiten los prestadores de servicios de salud, profesionales liberales y sociedades de profesionales, estén o no acogidas a tributar en Primera Categoría de la Ley de la Renta, a los beneficiarios de las leyes 18.469, modalidad libre elección, son respaldadas por los ''Bonos de Atención de Salud''.
+3º Que, el Fondo Nacional de Salud (Fonasa), efectúa las retenciones de impuestos por los honorarios cobrados, a los contribuyentes que tributan de conformidad al Art. 42 Nº 2 de la Ley de la Renta, emitiéndoles una liquidación cada vez que se les cancelan los honorarios, como también a las sociedades de profesionales acogidas a tributar en la primera categoría de la Ley de la Renta cuando se les efectúan las cancelaciones por lo que, respecto de estos pagos, se encuentra resguardado el interés fiscal.
+4º Que, esta Dirección Nacional estima conveniente hacer uso de la facultad exclusiva que le ha sido conferida en el inciso 3º del artículo 88º, del D.L. 830, sobre Código Tributario, en actual vigencia, eliminando la obligatoriedad de emitir Boletas de Honorarios, a los Profesionales Liberales y Sociedades de profesionales, que presten servicios de salud a los beneficiarios de la ley Nº 18.469.
+S e r e s u e l v e:
