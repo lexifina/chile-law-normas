@@ -1,0 +1,2 @@
+CONCEDE NUEVO PLAZO PARA REGULARIZAR LAS INSCRIPCIONES DEL DOMINIO DE LOS VEHICULOS ACOGIDOS AL ARTICULO 6° TRANSITORIO DE LA LEY N° 18.290 La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de ley:
