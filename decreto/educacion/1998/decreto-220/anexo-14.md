@@ -1,4 +1,4 @@
-Arte, cultura y tecnología
+Arte, cultura y tecnologia
 Cuarto año
 Objetivos Fundamentales
 Los alumnos y las alumnas desarrollarán la capacidad de:
@@ -98,15 +98,27 @@ d. El medio musical. Actividades individuales y grupales de indagación en el me
 e. Cultivar la interpretación y la composición musical. Formulación y realización de proyectos de integración con otras expresiones artísticas, que promuevan la exploración y aplicación sistemática de los recursos computacionales y tecnológicos.
 Educación Física
 Sector curricular
+Primer Año Objetivos Fundamentales.
+Los alumnos y las alumnas desarrollarán la capacidad
+de:
+1) Ejecutar ejercicios y actividades tendientes a incrementar la aptitud física, conforme a sus posibilidades de superación personal y limitaciones físico-motoras, mediante diversos medios y métodos, indentificando además, algunas de las relaciones más significativas entre ejercicio físico, salud y calidad de vida.
+2) Ejecutar habilidades motoras adaptadas a las exigencias específicas impuestas por los diversos juegos deportivos, deportes y actividades expresivo-motrices más aceptadas por el entorno cultural regional.
+3) Demostrar habilidad para comunicarse motrizmente; realizar tareas de movimiento que impliquen utilización de creatividad personal, tanto en forma individual como en equipo.
+4) Seleccionar los niveles de esfuerzo y actividades deportivas más adecuados a sus necesidades motoras y de condición física.
+5) Comprender las consecuencias que decisiones sobre la alimentación, posibles adicciones y hábitos de vida sedentaria, pueden tener para la salud y calidad de vida personal.
+6) Valorar las actividades motrices de contacto con la naturaleza y de aventura, según las posibilidades de realización que ofrezca su respectiva unidad educativa y entornos naturales cercanos a ella.
 El currículum del Sector Educación Física contribuye a la formación integral de la persona, razón por la cual no sólo focaliza sus esfuerzos en el desarrollo del potencial motriz de los alumnos y alumnas, sino también se propone su desarrollo afectivo, social, cognitivo, moral y espiritual. En consecuencia, busca estimular en ellos el desarrollo de las capacidades reflexivas y críticas que les habiliten para analizar y discutir la finalidad, consecuencias biológicas, sociales y psicológicas de cada una de las prácticas educativo-físicas, deportivas y recreativas en las que ellos se verán implicados.
 Su orientación disciplinaria y fundamentos conceptuales están definidos a partir de los siguientes cuatro referentes claves:
 . Las necesidades del desarrollo motor, cognitivo, social y afectivo que condicionan y singularizan las posibilidades del desempeño físico y motriz de los alumnos y alumnas.
 . El concepto de aprendizaje motor asumido por la definición curricular del sector y el tipo de tareas motrices estimadas necesarias y sugeridas para estos grupos etáreos.
 . Las demandas de pertinencia social y cultural de los diversos entornos regionales en los que se insertan las respectivas unidades educativas.
 . La comprensión de la motricidad humana como una dimensión del comportamiento,que posibilita la satisfacción de las siguientes tres necesidades antropológicas que inducen al ser humano a realizar movimiento:
-1. La persona frente a su propia corporalidad. La necesidad que tiene todo ser humano de mantener vigente su potencial biológico y psíquico para generar acciones motrices y dar respuesta a las diversas demandas de movimiento impuestas por la vida diaria, laboral, deportiva y recreativa. Ello implica un buen funcionamiento del sistema cardio-vascular y respiratorio, de la capacidad muscular y osteo-articular.
-2. La persona frente a su entorno físico y natural. La necesidad de adquirir y mantener vigentes las habilidades motoras necesarias que le permiten explorar y adaptarse al medio, desarrollando capacidades tales como las de orientación temporal y espacial, dominio del propio cuerpo, control y regulación de movimientos para realizar acciones motoras específicas, y ejecución de otra diversidad de tareas que implican la movilización del propio cuerpo, tales como el transporte de carga, la manipulación, lanzamiento, el desvío de trayectorias y la recepción de objetos diversos. Todo esto, utilizando la más variada gama de acciones motrices en diferentes direcciones, planos y niveles.
-3. La persona frente a su sociedad y su cultura. La necesidad de expresarse cotidianamente en la interacción motriz con los pares, en la competición o cooperación para el logro de metas personales o colectivas y en la posibilidad de ejercer liderazgo deportivo incidental o regular. O bien, a través de la participación en alguno de los variados quehaceres educativo-físicos, deportivos y recreativos ofrecidos por la sociedad contemporánea, ya sea en los ámbitos familiares, educativos formales o en los de la vida comunitaria.
+1. La persona frente a su propia corporalidad.
+La necesidad que tiene todo ser humano de mantener vigente su potencial biológico y psíquico para generar acciones motrices y dar respuesta a las diversas demandas de movimiento impuestas por la vida diaria, laboral, deportiva y recreativa. Ello implica un buen funcionamiento del sistema cardio-vascular y respiratorio, de la capacidad muscular y osteo-articular.
+2. La persona frente a su entorno físico y natural.
+La necesidad de adquirir y mantener vigentes las habilidades motoras necesarias que le permiten explorar y adaptarse al medio, desarrollando capacidades tales como las de orientación temporal y espacial, dominio del propio cuerpo, control y regulación de movimientos para realizar acciones motoras específicas, y ejecución de otra diversidad de tareas que implican la movilización del propio cuerpo, tales como el transporte de carga, la manipulación, lanzamiento, el desvío de trayectorias y la recepción de objetos diversos. Todo esto, utilizando la más variada gama de acciones motrices en diferentes direcciones, planos y niveles.
+3. La persona frente a su sociedad y su cultura.
+La necesidad de expresarse cotidianamente en la interacción motriz con los pares, en la competición o cooperación para el logro de metas personales o colectivas y en la posibilidad de ejercer liderazgo deportivo incidental o regular. O bien, a través de la participación en alguno de los variados quehaceres educativo-físicos, deportivos y recreativos ofrecidos por la sociedad contemporánea, ya sea en los ámbitos familiares, educativos formales o en los de la vida comunitaria.
 La satisfacción de estas tres necesidades antropológicas de movimiento implica para el sector tener como propósito la adquisición por alumnos y alumnas de : hábitos de ejercicio y prácticas que promuevan el desarrollo de la eficiencia cardiovascular y respiratoria, físico-mecánica y osteo-articular; habilidades y actitudes que les posibiliten e inclinen al desarrollo habitual de actividades motrices en la naturaleza; habilidades y actitudes de competición deportiva sujeta a normas y valores.
 En forma consistente con las competencias fundamentales a ser inculcadas por el sector, éste está organizado en los siguientes tres ámbitos de objetivos y contenidos, a lo largo de los cuatro años de la Educación Media.
 . Aptitud física y motriz asociada a salud y calidad de vida.
@@ -226,7 +238,8 @@ Los OF-CMO de los diversos programas de Religión serán formulados por las auto
 En caso de que la asignatura de Religión no se dictase, las horas que a ella corresponden, serán distribuidas por el establecimiento dentro de los sectores de aprendizaje de la Formación General. Igualmente, en caso de que, por decisión familiar, uno o más alumnos de un determinado curso opten por no cursarla, el establecimiento deberá arbitrar medidas para que éste o estos alumnos o alumnas destinen el tiempo correspondiente en actividades sistemáticas y regulares de estudio personal o grupal, dirigido y supervisado.
 Los nuevos programas de Religión deberán ajustarse a la forma y criterios que el Ministerio de Educación establezca para oficializar planes y programas que elaboren los establecimientos. En todo caso, deberán ser presentados al nivel central del Ministerio de Educación y decretados por éste para efectos de su aplicación nacional.
 Capitulo V
-Objetivos Fundamentales y Contenidos Minimos para la Formacion Diferenciada Humanistico-Cientifica en
+Objetivos Fundamentales y Contenidos Minimos para
+la Formacion Diferenciada Humanistico-Cientifica en
 la Educacion Media
 En la Formación Diferenciada Humanístico-Científica de la Educación Media se ofrecerá a los alumnos y alumnas oportunidades de profundizar o ampliar los objetivos y contenidos de la Formación General, en un número reducido de sectores y subsectores. El establecimiento decidirá los canales específicos de diversificación que ofrecerá durante los dos últimos años de la Educación Media, tomando en cuenta uno o más de los siguientes criterios:
 . respuesta a los intereses y aptitudes de sus estudiantes;
