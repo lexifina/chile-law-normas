@@ -1,0 +1,4 @@
+1º.- Renuévase, por un período de tres años, la designación de los señores Mayor General don Orlando Urbina Herrera y don Jorge Selume Zaror, como Directores de la Corporación Nacional del Cobre de Chile, en representación de S.E. el Presidente de la República.
+2º.- Renuévase por un período de tres años, la designación del señor Roberto Lillo Vivero, como Director de la Corporación Nacional del Cobre de Chile, en representación de la Confederación de Trabajadores del Cobre.
+3º.- Desígnase por un periodo de tres años, al señor Patricio Salas Iribarnegaray, como Director de la Corporación Nacional del Cobre de Chile, en representación de la Asociación Gremial Nacional de Supervisores del Cobre.
+4º.- Las personas designadas deben asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
