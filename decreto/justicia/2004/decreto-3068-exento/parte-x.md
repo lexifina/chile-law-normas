@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ex-Alumnos del Colegio San Luis de Antofagasta, Generación Ochenta y Dos", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de octubre de 2002 y 4 de agosto de 2003, ambas otorgadas en la Notaría Pública de Antofagasta, de doña Elvira Mary Brady Roche.
