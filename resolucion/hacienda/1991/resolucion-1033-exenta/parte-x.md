@@ -1,0 +1,1 @@
+Desígnase a don Héctor Guillermo Vergara Villegas, Rut. 6.134.571-K Director Regional Tesorero grado 6° EU., de la Planta de Directivos, para que se desempeñe como Director Tesorero en la Tesorería Regional de Cautín Temuco.
