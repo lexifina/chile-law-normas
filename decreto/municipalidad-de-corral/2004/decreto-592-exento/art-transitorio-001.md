@@ -1,0 +1,1 @@
+Artículo 1º. Para los efectos de la publicación de la presente ordenanza durante el año 2004, la Municipalidad a través de las unidades municipales que correspondan, remitirá a los usuarios las boletas de pagos hasta el 31 de julio del mismo año.
