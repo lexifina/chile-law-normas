@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS. Nº 105 (V. y U.), de 1980, en el sentido de reeemplazar en el inciso primero de su artículo único, la oración final "o del derecho a ser beneficiarios del subsidio habitacional que regula el DS. Nº 188 (V. y U.), de 1978.", por la siguiente: "o del derecho a ser favorecido con el subsidio habitacional o con cualquier otro beneficio que conceda el Sector Vivienda.".
+Por razones de urgencia, la Contraloría General de la República tramitará el presente decreto en el plazo de cinco días.
