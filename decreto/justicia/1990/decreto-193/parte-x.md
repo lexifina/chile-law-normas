@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cultural de Vichuquén", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada fundación, en los términos de que dan testimonio las escrituras públicas de fechas 08 de junio y 27 de diciembre de 1989 otorgadas ante el Notario Público de Santiago, don Hernán Felipe Cornejo Loyola.
