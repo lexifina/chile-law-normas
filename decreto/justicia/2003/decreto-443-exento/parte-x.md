@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Patagonia", con domicilio en la Provincia de Ultima Esperanza, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de junio de 2002 y 13 de febrero de 2003, otorgadas en la Notaría Pública de Santiago, de doña Antonieta Mendoza Escalas.
