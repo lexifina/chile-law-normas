@@ -1,0 +1,3 @@
+INTRODUCE MODIFICACIONES AL DECRETO Nº 87, DE 1992
+Núm. 758.- Santiago, 4 de julio de 1997.- Vistos: Lo dispuesto en el artículo 90 de la ley Nº 18.768; el decreto con fuerza de ley Nº 120, de 1960, en su texto refundido, coordinado y sistematizado fijado por el decreto con fuerza de ley Nº 152, de Hacienda, de 1980; ley Nº 18.851; el decreto supremo Nº 87, de Hacienda, de 1992; lo propuesto por Polla Chilena de Beneficencia S.A., en su oficio Nº 0951, de 13 de junio de 1997, y las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política de la República de Chile, dicto el siguiente:
+D e c r e t o:
