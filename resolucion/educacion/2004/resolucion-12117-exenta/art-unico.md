@@ -1,0 +1,18 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial a los Ministros de Educación que se indican a continuación, por la contribución que han hecho a la educación, la cultura y al enaltecimiento de la función docente en cada uno de los países que representan y que participaron en la Primera Reunión de Ministros de Educación de América Latina, realizada en Santiago de Chile los días 26 y 27 de agosto de 2004:
+- Argentina Daniel Filmus
+- Bolivia María Soledad Quiroga Trigo
+- Brasil Tarso Genro
+- Colombia María Cecilia Velez White
+- Costa Rica Manuel Antonio Bolaños
+- Cuba Luis Ignacio Gómez Gutiérrez
+- Ecuador Roberto Passailaigue Baquerizo
+- El Salvador Darlyn Meza
+- Honduras Carlos Alberto Ávila Molina
+- México Reyes Tamez Guerra
+- Nicaragua Silvio De Franco Montalván
+- Panamá Doris Rosas De Mata
+- Paraguay Blanca Ovelar
+- Perú Javier Sota Nadal
+- Puerto Rico César Rey
+- Uruguay Leonardo Guzmán
+- Venezuela Aristóbulo Istúriz
