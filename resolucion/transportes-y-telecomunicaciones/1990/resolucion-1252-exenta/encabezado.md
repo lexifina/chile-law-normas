@@ -1,1 +1,4 @@
-(sin texto)
+MODIFICA RESOLUCION EXENTA No. 2041, DE 1987, QUE CONTEMPLA EL SISTEMA TARIFARIO DE LA EMPRESA DE CORREOS DE CHILE
+(Resolución)
+Núm. 1.252 exenta.- Santiago, diciembre 13 de 1990.- Vistos: El DFL No. 10 de 1981 y el artículo No. 5 del Decreto No. 146 de 1990, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales complementarias; la resolución exenta No. 2041, de 1987, que contempla el sistema tarifario y fija los valores que indica, modificada por resolución exenta No. 142 de 1989 en la materia que señala; el Acuerdo No. 133-90 del 05 de diciembre de 1990; la resolución No. 1050 de 1980, de la Contraloría General de la República y, en uso de las atribuciones que me confiere la resolución No. 231 de noviembre de 1990 de la Empresa de Correos de Chile, vengo en dictar la siguiente
+Resolución:
