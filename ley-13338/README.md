@@ -1,0 +1,6 @@
+# Ley 13.338: AUTORIZA A LA MUNICIPALIDAD DE TENO PARA CONTRATAR UNO O MAS EMPRESTITOS HASTA POR LA CANTIDAD DE $ 55.000.000 CON EL FIN DE DESTINARLOS A DIVERSAS OBRAS DE ADELANTO LOCAL PARA SU SERVICIO PRORROGA LA CONTRIBUCION ADICIONAL SOBRE EL AVALUO DE LOS BIENES RAICES DE LA COMUNA, ESTABLECIDA POR LAS LEYES 10.029, DE 7 DE NOVIEMBRE DE 1951, Y 11.559, DE 17 DE AGOSTO DE 1954, QUE SERA EN ADELANTE DE UN TRES POR MIL.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=27429&idVersion=1959-07-31>
+- Date: 1959-07-31 (LeyChile (BCN), versión «Única» vigente desde el 31 de julio de 1959 (1959-07-31); publicada en el Diario Oficial el 31 de julio de 1959, promulgada el 26 de junio de 1959)
+- Text layer: html
+- Units: 9
