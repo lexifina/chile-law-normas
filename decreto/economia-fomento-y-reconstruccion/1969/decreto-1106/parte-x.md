@@ -1,0 +1,5 @@
+"1º- Decláranse Normas Oficiales de la República de Chile, las siguientes normas técnicas aprobadas por el Consejo del Instituto Nacional de Investigaciones Tecnológicas y Normalización:
+NCh 306. 0f69, Electrodos revestidos para soldar al arco manual aceros al carbono y aceros de baja aleación. Especificaciones.
+NCh 307. 0f69, Electrodos revestidos para soldar al arco aceros al carbono y aceros de baja aleación. Preparación de probetas para realizar ensayos.
+2º.- Corresponderá al expresado Instituto Nacional de Investigaciones Tecnológicas y Normalización, publicar una minuta del presente decreto en el Diario 0ficial y el texto íntegro de estas normas en la revista Chilena de Racionalización, órgano oficial del mencionado Instituto.
+3º.- El Instituto Nacional de investigaciones Tecnológicas y Normalización deberá enviar tres ejemplares de dichas normas, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República, y además, proporcionarlas gratuitamente a los organismos fiscales y semifiscales que tengan relación con las materias de que tratan".
