@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 15 del decreto supremo Nº 202, de 6 de Julio de 1979, del Ministerio de Agricultura, que reglamenta el Libro I de la ley Nº 17.105, sobre Alcoholes, Bebidas Alcohólicas y Vinagres, en el sentido de que se sustituyen las expresiones "Quina 16º a 20º", por "Quina 16º a 34º".
