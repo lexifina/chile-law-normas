@@ -1,0 +1,1 @@
+Art. 24. Esta lei comenzará a rejir desde el primero de setiembre siguiente a su publicacion en el Diario Oficial, sin perjuicio de aplicarse las disposiciones transitorias desde la fecha de dicha publicacion.
