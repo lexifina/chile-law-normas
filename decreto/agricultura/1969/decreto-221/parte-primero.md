@@ -1,0 +1,1 @@
+Primero.- Prohíbese la corta de árboles existentes en quebradas u otras áreas no susceptibles de aprovechamiento agrícola o ganadero de los terrenos que forman la Quebrada "Las Peñas", de más o menos 120 hectáreas, situada en el "Valle del Encanto", de la comuna de Punitaqui, departamento de Ovalle, provincia de Coquimbo.
