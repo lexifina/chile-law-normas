@@ -1,0 +1,3 @@
+MODIFICA EL DECRETO CON FUERZA DE LEY N.o 70, DE 1960
+Núm. 319.- Santiago, 2 de Abril de 1960.- Vistas las facultades que me confiere la ley N.o 13,305, de 6 de Abril de 1959,
+vengo en dictar el siguiente Decreto con fuerza de ley:
