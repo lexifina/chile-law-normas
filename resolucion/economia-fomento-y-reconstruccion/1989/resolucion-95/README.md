@@ -1,6 +1,6 @@
 # Resolución 95 de 1989, Ministerio de Economía, Fomento y Reconstrucción: AUTORIZA A PATRICIO FUENTES LEON Y COMPAÑIA LIMITADA PARA INICIAR ACTIVIDADES PESQUERAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=95028&idVersion=1989-01-30>
-- Date: 1989-01-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de enero de 1989 (1989-01-30); publicada en el Diario Oficial el 30 de enero de 1989, promulgada el 19 de enero de 1989)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=95028&idVersion=1991-03-04>
+- Date: 1991-03-04 (LeyChile (BCN), versión «Última Versión» vigente desde el 4 de marzo de 1991 (1991-03-04))
 - Text layer: html
 - Units: full text (no article headings found)
