@@ -1,0 +1,1 @@
+Artículo único: Apruébanse el Convenio Constitutivo de la Organización Internacional de Telecomunicaciones Marítimas por Satélite, el Acuerdo de Explotación y el Anexo de Procedimientos para Solucionar las Controversias a que hace referencia el artículo 31 del Convenio y el artículo XVI del Acuerdo de Explotación, adoptados en Londres, el 3 de Septiembre de 1976.
