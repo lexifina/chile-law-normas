@@ -1,0 +1,5 @@
+1. Establécese que todas las partidas de carne que se importen al país provenientes de países clasificados por el Servicio Agrícola y Ganadero, como de alto riesgo con relación a Fiebre Aftosa, deben cumplir con el máximo de 3% de grasa de cobertura, de acuerdo a la resolución de este Servicio Nº 2.004 de 1992.
+2. La carne bovina desosada que se interne al territorio nacional, proveniente de países clasificados por el Servicio Agrícola y Ganadero, como de alto riesgo con relación a Fiebre Aftosa, deberá venir en cortes refrigerados.
+3. Prohíbase la importación de carne congelada, picada, y molida en todas sus formas, provenientes de países clasificados por el Servicio Agrícola y Ganadero, como de alto riesgo con relación a Fiebre Aftosa.
+4. Verifíquese en los controles fronterizos habilitados para la internación de carnes, en todas las partidas a internar, el cumplimiento del nivel de pH menor de 6, según lo indicado en la ficha técnica de OIE.
+5. Deróganse las resoluciones de este Servicio, exenta Nº 1.270 de 1997 y Nº 2.295 de 2000.
