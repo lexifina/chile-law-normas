@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 1°, 3° 45°, 46° y 50° del Estatuto de la Junta de Vecinos "Andrés Bello" Unidad Vecinal 8-R-II (ex 18-R-II), Comuna de Melipilla, aprobado por Decreto Supremo de Interior No. 536 de 1974, Diario Oficial 28.840 de 1974 Exp. 175, Región Metropolitana.
