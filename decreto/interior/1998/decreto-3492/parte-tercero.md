@@ -1,0 +1,1 @@
+Artículo tercero: Concédese por gracia, a cada una de las siguientes personas: Luciano Fabián Chávez Campos, Rut 3.164.131-4; Hugo Adelqui Leyton Delgadillo, Rut 2.949.078-3; Sergio Fernando Pereira Castillo, Rut 2.517.526-3, una pensión equivalente al 50% de un ingreso mínimo mensual.
