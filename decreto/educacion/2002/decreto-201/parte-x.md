@@ -1,0 +1,1 @@
+1.- Desígnase a contar de esta fecha, y por un período de dos años, a las señoras Ana Rosa Romo, Paulina Aliste Corvalán y Vivienne Barry Onfray, como representantes del Colegio de Periodistas de Chile A.G., ante el H. Consejo de Calificación Cinematográfica.
