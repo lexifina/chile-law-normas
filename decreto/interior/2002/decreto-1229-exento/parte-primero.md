@@ -1,0 +1,1 @@
+Artículo primero.- Declárase Duelo Nacional en todo el territorio de la República durante tres días a contar del día 24 de Noviembre del presente año, con motivo del fallecimiento del Sr. Roberto Sebastián Matta Echaurren.
