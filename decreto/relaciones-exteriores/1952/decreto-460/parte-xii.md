@@ -1,0 +1,2 @@
+Artículo XII
+Hasta la conclusión de un acuerdo especial sobre la materia --que deberá ser firmado en el plazo más Corto posible-- los nacionales de cada Alta Parte Contratante podrán inscribir marcas de comercio o fábrica en el territorio de la Otra Alta Parte Contratante, gozando de todos los derechos inherentes a tal inscripción, sin otra limitación que la observancia de las disposiciones y formalidades establecidas en las legislaciones particulares de cada una de las Partes Contratantes.
