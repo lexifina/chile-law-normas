@@ -1,0 +1,1 @@
+Modifícase la Resolución N° 8649 del 23 de Diciembre de 1994, de la Dirección Nacional de Aduanas, en cuanto a que el período de funcionamiento del Paso Pehuenche rige desde el 29 de Diciembre de 1994 al 6 de Mayo de 1995.
