@@ -1,0 +1,1 @@
+Segundo: La solicitud de cierro o permiso precario deberá presentarse ante la Dirección de Obras Municipales, señalando la calle ciega o pasaje en fondo de saco de que se trata, su ancho y largo, el número de viviendas o sitios, debiendo acompañarse una propuesta de cierro.
