@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Moreau", que también podrá usar la sigla "FUNDAMOR", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 30 de agosto y 21 de diciembre de 1990 y 8 de enero de 1991, otorgadas ante los Notarios Públicos de Santiago, don Andrés Rubio Flores, la primera y don Raúl Undurraga Laso, las dos restantes, respectivamente.
