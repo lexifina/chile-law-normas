@@ -1,0 +1,1 @@
+Artículo transitorio. El actual Directorio de la Sección de Previsión Social continuará en funciones, con todas las atribuciones que contemplan estos estatutos hasta el 31 de Diciembre de 1953, fecha en que deberá ser reemplazado por el nuevo Directorio que se designe.
