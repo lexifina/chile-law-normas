@@ -1,0 +1,3 @@
+DISPONE ERECCION DE MONUMENTOS EN MEMORIA DE DON CARLOS CONDELL DE LA HAZA, DE DON ELEUTERIO RAMIREZ MOLINA Y DE DON RAFAEL SOTOMAYOR BAEZA
+La Junta de Gobierno de la República de Chile ha dado su aprobación al siguiente
+Proyecto de Ley
