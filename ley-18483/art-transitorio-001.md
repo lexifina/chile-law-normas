@@ -1,0 +1,1 @@
+Artículo 1°.- Hasta el 31 de diciembre de 1986 el porcentaje mínimo de integración nacional a que se refiere el artículo 7° permanente de esta ley será de 4%, porcentaje que no podrá ser compensado en la forma señalada en el inciso final de dicho artículo.
