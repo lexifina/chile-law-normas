@@ -1,0 +1,1 @@
+Anótese, publíquese y transcríbase la presente ordenanza a las Direcciones, Departamentos y Oficinas Municipales, quedando una copia de ésta en Secretaría Municipal a disposición del público, hecho archívese.- José Figueroa Jorquera, Alcalde.- Jaime Oda Campla, Secretario Municipal (S).
