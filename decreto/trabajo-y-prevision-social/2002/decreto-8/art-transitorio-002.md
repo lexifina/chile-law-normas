@@ -1,0 +1,1 @@
+Artículo 2º: No se exigirá el requisito contemplado en la letra a) del artículo 3º del presente reglamento, respecto de los candidatos que se presenten a la primera elección de representantes de afiliados ante el Consejo.
