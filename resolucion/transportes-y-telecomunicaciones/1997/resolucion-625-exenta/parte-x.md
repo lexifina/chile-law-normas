@@ -1,0 +1,1 @@
+Autorízase a la Empresa de Radio Taxis "Reina Luisa" Ltda., de la ciudad de Parral, representada por el Sr. Luis González Norambuena, para usar en los costados exteriores de los vehículos adscritos al servicio, un logotipo con el nombre y número telefónico que los identifique.
