@@ -11,7 +11,7 @@ Camanchaca Talcahuano 307,5 1537,5
 Congelados
 Pacífico Talcahuano 100,5 502,5
 Coronel Coronel 366,0 1830,0
-Del Norte Coronel 256,5 1282,5
+Del Norte Coronel 342,8 1714,0
 El Golfo Talcahuano 288,0 1440,0
 Expomagro Concepción 120,0 600,0
 Frionatur Concepción 15,0 75,0
