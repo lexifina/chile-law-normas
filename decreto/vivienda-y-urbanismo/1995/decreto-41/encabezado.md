@@ -1,0 +1,5 @@
+MODIFICA DECRETOS N° 62, DE 1984; N° 167, DE 1986;
+N° 44, DE 1988 Y N° 140, DE 1990
+Santiago, 12 de abril de 1995.- Hoy se decretó lo que sigue:
+Núm. 41.- Visto: La Ley N° 19.284, que establece Normas para la Plena Integración Social de Personas con Discapacidad, y en especial lo previsto en su artículo 22; el D.S. N° 1.137 (de Justicia), de 1994, que aprueba el Reglamento del Registro Nacional de la Discapacidad; el D.S. N° 62 (V. y U.), de 1984, que reglamenta el Sistema de Postulación, Asignación y Venta de Viviendas Destinadas a la Atención de Situaciones de Marginalidad Habitacional; el D.S. N° 167 (V. y U.), de 1986, que reglamenta el Sistema de Subsidio Habitacional para la Atención del Sector Rural; el D.S. N° 44 (V. y U.), de 1988, que reglamenta el Sistema General Unificado de Subsidio Habitacional; el D.S. N° 140 (V. y U.), de 1990, que reglamenta Programas de Viviendas Progresivas, y las facultades que me confiere el número 8° del artículo 32 de la Constitución Política de la República de Chile,
+D e c r e t o:
