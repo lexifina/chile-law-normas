@@ -1,0 +1,8 @@
+MODIFICA TARIFAS DE LA COOPERATIVA DE SERVICIOS DE AGUA PICHIDANGUI LTDA. A PETICION DEL PRESTADOR Núm. 2.- Santiago, 4 de enero de 1996.- Visto: Lo dispuesto en el artículo 7° transitorio del decreto con fuerza de ley N° 70 de 1988 del Ministerio de Obras Públicas; el D.F.L. del Ministerio de Obras Públicas N° 382/88; la Ley N° 18.902; la proposición de la Cooperativa de Servicios de Agua Pichidangui Ltda. y lo informado por la Superintendencia de Servicios Sanitarios por Oficio N° 1643, de 13 de noviembre de 1995.
+Considerando:
+Que el prestador, la Cooperativa de Servicios de Agua Pichidangui Ltda., adquirió la calidad de concesionario sanitario por aplicación del artículo 1° transitorio del D.F.L. N° 382 de 1988 del Ministerio de Obras Públicas, "Ley General de Servicios Sanitarios".
+Que en razón de la condición de concesionario a la fecha de dictación de la legislación tarifaria, efectuaba cobros de esta naturaleza.
+Que hasta la fecha de la primera fijación de las fórmulas tarifarias, las tarifas máximas que se podrán cobrar por los servicios de agua potable, valores de incorporación y demás cobros sujetos a fijación de precio, de acuerdo con el D.F.L. N° 70, de 1988, del Ministerio de Obras Públicas, serán los vigentes a dicha fecha, con las modificaciones establecidas mediante decretos del Ministerio de Economía, Fomento y Reconstrucción, expedidos bajo la fórmula "Por Orden del Presidente de la República", a proposición de los prestadores.
+Que el prestador, mediante carta de fecha 10 de octubre de 1995 ha hecho una proposición de modificación tarifaria a su sistema de cobranza vigente.
+Que la situación se enmarca dentro de lo previsto en el artículo 7° transitorio del D.F.L. N° 70, de 1988, del Ministerio de Obras Públicas.
+D e c r e t o:
