@@ -1,2 +1,2 @@
-Establécese, a contar de esta fecha, que el primer orden de subrogancia del Director Ejecutivo de la Comisión Nacional del Medio Ambiente corresponderá a don Gianni César López Ramírez, RUT 9.805.238-0, Director Regional de la Región Metropolitana de la Comisión Nacional del Medio Ambiente, directivo grado 6º E.U.S. de la Planta de dicho organismo, quien podrá ejercer la subrogancia de inmediato, por razones de buen servicio.
+INCISO DEROGADO
 Déjase sin efecto el orden de subrogancia establecido en el decreto Nº 82 de 1998, de este Ministerio.
