@@ -1,0 +1,1 @@
+Artículo único.- Se declaran vijentes, a contar desde el 1.o del actual, ademas del Título V, Parte 1.a, del Decreto-Lei números 559, de 26 de septiembre último, las siguientes disposiciones de dicho Decreto-Lei: artículos 3.o, 4.o, 5.o, 7.o, 8.o, 9.o, 56, número 3.o; y 1.o y 2.o transitorios.
