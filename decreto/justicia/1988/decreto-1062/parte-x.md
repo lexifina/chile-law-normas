@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club del Rodeo Chileno de Calle Larga", con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 12 de septiembre de 1984, 07 de abril de 1987 y 04 de agosto de 1988, otorgadas ante los Notarios Públicos de Los Andes, don Eduardo Pinto Peralta, la primera y doña Marta Rivas Schulz, las dos restantes, respectivamente.
+3.- Prohíbese el expendio de bebidas alcohólicas en el recinto de la citada entidad.
