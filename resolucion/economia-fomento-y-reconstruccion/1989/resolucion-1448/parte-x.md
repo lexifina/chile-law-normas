@@ -1,6 +1,0 @@
-Por Resolución No. 1.448, de 13 de Octubre de 1989, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, se autoriza a don José Leonidas Contreras Silva, RUT No. 9.043.886-7, domiciliado en la ciudad de Puerto Montt, Chinquihue Alto, Villa Anef, Pasaje 2 No. 14, para iniciar actividades pesqueras, en orden a instalar y operar un establecimiento de cultivo del recurso alga del género Gracilaria, en el Sector Bahía Chincui, Comuna de Puerto Montt, Provincia de Llanquihue, X Región, en un área de 9.600 m2. Las coordenadas geográficas son las siguientes, de acuerdo con el plano que acompaña a la solicitud signado por el Servicio Nacional de Pesca con el Ordinal No. 1740 y la Carta del Instituto Hidrográfico de la Armada No. 704:
-Vértice: A Latitud: 41° 31' 44,50" S Longitud: 73° 02' 59,00" W
-Vértice: B Latitud: 41" 31' 41,80" S Longitud: 73° 02' 56,70"W
-Vértice: C Latitud: 41°31' 46,40" S Longitud: 73° 02' 57,20" W
-Vértice: D Latitud: 41° 31' 43,70" S Longitud: 73° 02' 53,10" W
-El alga será adquirida de centros de cultivo autorizados y/o compra a recolectores conforme a la legislación vigente. La presente autorización es sin perjuicio de las que corresponda conferir a otras autoridades, de acuerdo con las disposiciones legales y reglamentarias vigentes o que se establezcan.
