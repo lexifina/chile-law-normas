@@ -1,0 +1,1 @@
+Artículo transitorio.- Los actuales derechos específicos del Arancel Aduanero, expresados en pesos oro, se convertirán a dólares de los Estados Unidos de América, dividiendo la cifra en pesos oro por 4,024222. El resultado se expresará con cinco decimales.
