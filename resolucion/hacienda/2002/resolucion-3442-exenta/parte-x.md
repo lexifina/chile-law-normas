@@ -1,0 +1,6 @@
+Declárase instalada la Tesorería Regional Santiago Poniente, a contar de la total tramitación de la presente resolución, cuyo asiento será la ciudad de Santiago, con domicilio en Avenida Libertador Bernardo O'Higgins Nº 2632, comuna de Santiago.
+Su territorio jurisdiccional comprenderá las comunas de Cerro Navia, Colina, Conchalí, Curacaví, Estación Central, Huechuraba, Lampa, Lo Prado, Pudahuel, Quilicura, Quinta Normal, Renca y Til Til.
+Esta Tesorería Regional cumplirá con las funciones de Ingresos, Egresos, Cobranzas y de Administración y Finanzas.
+Los contribuyentes domiciliados en cualesquiera de las comunas antes indicadas, deberán concurrir a la Tesorería Regional Santiago Poniente para realizar todas sus gestiones relacionadas con el Servicio de Tesorerías.
+Las solicitudes presentadas por los contribuyentes ante la Tesorería Regional Metropolitana Santiago Centro, con anterioridad a la fecha de instalación de la Tesorería Regional Santiago Poniente, continuarán siendo conocidas hasta su total tramitación en la referida Tesorería Regional Metropolitana.
+El Jefe de la Tesorería Regional Santiago Poniente, cumplirá las funciones propias de Tesorero Regional y de Juez Sustanciador.
