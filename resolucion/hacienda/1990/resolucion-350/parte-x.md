@@ -1,0 +1,2 @@
+Nómbrase a contar desde el 01 de Enero de 1991, al señor Luis Roberto Contreras Villegas, RUT No. 4.693.187-4, en el cargo de Director Regional grado 4° de la planta del Servicio de Impuestos Internos, de la V Dirección Regional Valparaíso.
+Por razones impostergables de buen servicio, el señor Contreras Villegas asumirá sus funciones sin esperar la total tramitación de la presente resolución. Item: 08-03-01-21-01-001.
