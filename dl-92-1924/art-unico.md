@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el plano levantado por la Intendencia Municipal de Valparaiso, de los terrenos recuperados por la Junta de Vecinos de esa ciudad, al hacer la rectificacion del trazado del Pasaje Santiago, y autorizase a la espresada Junta de Vecinos para proceder a la venta de estos terrenos, en subasta pública, de acuerdo con el indicado plano.
