@@ -1,0 +1,2 @@
+Artículo único. Concédese, por gracia, a doña Laura Muñoz Andrade, nieta del coronel don Mauricio Muñoz, que participo en las Campañas de Perú y Bolivia, una pensión ascendente a la suma de tres mil pesos ($ 3.000) mensuales, de la que disfrutará en conformidad a las leyes sobre montepío militar.
+El gasto se imputará al respectivo ítem de pensiones del Presupuesto correspondiente al Ministerio de Hacienda.
