@@ -1,0 +1,24 @@
+FIJA LA ESTRUCTURA, NIVEL Y MECANISMO DE INDEXACION DE LOS PLANES TARIFARIOS ALTERNATIVOS A LAS TARIFAS FIJADAS MEDIANTE DECRETO Nº 187 DE 4 DE MAYO DE 1999, A LA COMPAÑIA DE TELECOMUNICACIONES DE CHILE S.A.
+Santiago, 12 de julio de 2002.- Con esta fecha se ha decretado lo que sigue:
+Núm. 455.- Vistos:
+a) Lo dispuesto en el artículo 32º Nº 8 de la Constitución Política de la República;
+b) Lo dispuesto en la ley Nº 18.168, General de Telecomunicaciones, en adelante la ley;
+c) Lo dispuesto por la ley Nº 19.302, de 10 de marzo de 1994;
+d) Lo dispuesto en el decreto supremo Nº 189, de 10 de junio de 1994, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, Reglamento para el Sistema de Multiportador Discado y Contratado del Servicio Telefónico de Larga Distancia Nacional e Internacional;
+e) Lo dispuesto en el decreto supremo Nº 425, de 27 de diciembre de 1996, del Ministerio de Transportes y Telecomunicaciones, Reglamento del Servicio Público Telefónico, modificado por decreto supremo Nº 697, de 2 de diciembre de 2000, del mismo Ministerio;
+f) Lo dispuesto en el decreto supremo Nº 556, de 30 de diciembre de 1997, del Ministerio de Transportes y Telecomunicaciones, Reglamento sobre Tramitación y Resolución de Reclamos de Servicios de Telecomunicaciones, modificado por decreto supremo Nº 533, de 2 de octubre de 2000, del mismo Ministerio;
+g) Lo dispuesto en las resoluciones exentas Nº 1.007, Nº 817 y Nº 188, de 26 de septiembre de 1995, de 31 de julio de 2000 y 29 de enero de 1999, respectivamente, todas de la Subsecretaría de Telecomunicaciones.
+h) Lo dispuesto en las resoluciones Nº 389, de 1993, Nº 515, de 1998 y Nº 611, de 2001, todas de la Honorable Comisión Resolutiva;
+i) El decreto supremo Nº 202, de 1992, del Ministerio de Transportes y Telecomunicaciones, que otorgó concesión de servicio público telefónico a Compañía de Teléfonos de Chile S.A., hoy Compañía de Telecomunicaciones de Chile S.A., y sus modificaciones;
+j) El decreto supremo Nº 187, de 1999, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, que fija la estructura, nivel y mecanismo de indexación de las tarifas de los servicios afectos a fijación tarifaria suministrados por la Compañía de Telecomunicaciones de Chile S.A.;
+k) Lo dispuesto en la resolución Nº 55, de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución Nº 520, de 1996, ambas de la Contraloría General de la República;
+Considerando:
+a) Que de acuerdo a lo previsto en la resolución Nº 611, de 2001, de la Honorable Comisión Resolutiva, "si se observan variaciones relevantes en el costo unitario del servicio en función del volumen demandado por el usuario, este hecho debería reflejarse en la adecuada definición de categorías de usuarios dentro de cada área tarifaria, a efectos de permitir la correspondiente diferenciación de las tarifas, sobre la base de descuentos por razón de volumen con fundamento de costos";
+b) La solicitud de aprobación de planes tarifarios alternativos al decreto supremo Nº 187, presentada por la Compañía de Telecomunicaciones de Chile S.A., mediante carta Nº 4761/GG/gr/2001, ingreso Subtel Nº 27.961, de 4 de septiembre de 2001;
+c) El pronunciamiento de la Subsecretaría de Telecomunicaciones a la solicitud precedentemente citada, mediante Ord. Nº 35.673/PRE-3 Nº 50, de 8 noviembre de 2001;
+d) La carta Nº 5.449/GG/gr/2001, ingreso Subtel Nº 37.484, de 21 de diciembre de 2001, que reingresa y rectifica la solicitud de aprobación de planes tarifarios alternativos señalada en el considerando b), complementada mediante carta Nº 6295/GG/gr/2002, ingreso Subtel Nº 20.292, de 8 de mayo de 2002;
+e) Lo señalado por la H. Comisión Resolutiva en la resolución Nº 515, de 22 de abril de 1998, en orden a hacer presente "la necesidad de que la autoridad establezca niveles, estructuras y fórmulas de indexación de las tarifas reguladas, que faciliten la libre competencia en el sector de telecomunicaciones y en ningún caso ni por cualquier vía tiendan a restringirla" y establecer que "por la vía de la fijación de tarifas según categoría de usuario de acuerdo a lo previsto en el artículo 30ºH de la ley, se debe contemplar en aquellos casos en que exista fundamento de costos, tarifas para los casos en que los servicios sean ofrecidos en grandes volúmenes";
+f) Que, de acuerdo a la resolución Nº 515 de la H.
+Comisión Resolutiva, antes citada, "las tarifas deben estar desprovistas de cualquier tipo de subsidio y en particular, de subsidios cruzados entre servicios o entre prestaciones pertenecientes a un mismo servicio";
+g) Que el período de vigencia de 5 años del decreto supremo Nº 187, de 4 de mayo de 1999, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, de conformidad al artículo 30ºJ de la ley, comenzó el 5 de mayo de 1999; y en uso de mis atribuciones:
+D e c r e t o:
