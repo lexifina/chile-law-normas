@@ -1,0 +1,2 @@
+Prorrógase por el término de seis años a contar del 01 de Febrero de 1991, las preferencias otorgadas por la República de Chile y la República Oriental del Uruguay para la importación de los productos que se registran en los Anexos I y II del Acuerdo, respectivamente, según consta en el II Protocolo Adicional del Acuerdo de Complementación Económica No. 4.
+Copia del Acta autenticada se encuentra depositada en la Dirección Económica de Asuntos Bilaterales del Ministerio de Relaciones Exteriores.
