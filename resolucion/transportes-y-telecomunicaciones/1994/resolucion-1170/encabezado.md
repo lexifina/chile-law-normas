@@ -1,0 +1,3 @@
+FIJA TARIFAS Y DEROGA RESOLUCIONES QUE INDICA
+Núm. 1.170.- Valparaíso, Diciembre 28 de 1994.- Vistos: El D.S. (TT y TT), N° 125 de fecha 03.08.90, publicado en el Diario Oficial el 11.01.91; la Resolución N° 21 de fecha 18.01.91, que establece el Reglamento para los servicios que presta la Empresa Portuaria; la Resolución N° 133 de fecha 04.02.93, que fija el valor de las tarifas de almacenamiento de los cinco primeros días y otros servicios; las facultades delegadas por Resolución N° 250 del 21.12.81 de la Dirección de la Empresa, y en virtud de las atribuciones que me han sido conferidas en mi calidad de Administrador del Puerto de Valparaíso, dicto la siguiente:
+R e s o l u c i ó n:
