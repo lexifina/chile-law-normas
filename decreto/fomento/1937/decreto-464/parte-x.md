@@ -1,0 +1,2 @@
+Reemplázase el inciso 2.o del artículo 88 del decreto N.o 1,584, de 30 de Abril de 1934, del Ministerio de Fomento, reglamentario del DFL. N.o 34, de 12 de Marzo de 1931, sobre Pesca, y modificado por decreto del mismo Ministerio N.o 790, de 17 de Abril de 1935, por el siguiente:
+"El Director General de Pesca y Caza podrá remover o separar de sus cargos a los Administradores de Caletas Pesqueras a que se refiere el inciso anterior".
