@@ -1,0 +1,1 @@
+Anótese, regístrese en la Contraloría Regional, publíquese, comuníquese a la I. Municipalidad de Molina y archívese.- Manuel Gamboa VaIenzuela, Presidente.- Juan Carlos Mosca González, Secretario Ejecutivo.
