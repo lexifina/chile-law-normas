@@ -1,0 +1,1 @@
+Artículo único.- Concédese amnistía a don Ricardo Isidoro Vásquez Echeverría por el cuasi-delito de homicidio de don Sergio Corrales Escandor, por el que fuera condenado a la pena de treinta días de prisión, según sentencia del Segundo Juzgado Militar de Santiago recaída en la causa rol Nº 2772-66, confirmada por la I. Corte Marcial.
