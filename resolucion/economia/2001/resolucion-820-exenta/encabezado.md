@@ -5,4 +5,4 @@ Que, mediante dec. ex. Nº 375/1997 de Minecon, se asigna y autoriza la circulac
 Que, a contar del 15 de marzo de 2000, asumió D. Karen Poniachik Pollak, como nuevo Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras.
 Que, a contar del 23 de julio de 2001, D. Juan Cartagena Villavicencio presentó su renuncia voluntaria a este servicio.
 Que, a fin de regularizar la autorización de estacionamiento del vehículo Mazda mencionado, es necesario modificar el dec. ex. Nº 375/1997 de Minecon, en sus artículos 4º y 6º.
-R e s u e l v o:
+Decreto:
