@@ -1,1 +1,0 @@
-Artículo 228.- Las calderas de calefacción, de provisión de agua caliente, carboneras, motores, etc., se ubicarán en recintos incombustibles, bien ventilados y separados de las salas destinadas al público.
