@@ -1,0 +1,1 @@
+1°.- Exceptúase de la restricción vehículo adicional establecida por Resolución Exenta No. 431, de la Secretaría Regional de Transportes y Telecomunicaciones de la Región Metropolitana, publicada en el Diario Oficial de fecha 7 de Julio de 1990, a los taxis cualquiera sea la modalidad del servicio que presten.
