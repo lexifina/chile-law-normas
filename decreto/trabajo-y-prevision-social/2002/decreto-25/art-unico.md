@@ -1,0 +1,3 @@
+Artículo único: Modifícase el decreto Supremo Nº 154, de 1995, del Ministerio del Trabajo y Previsión Social, que aprueba el Reglamento del Servicio de Bienestar del Personal de la Universidad del Bío-Bío, de la manera que se indica:
+Agrégase al Título IV el siguiente "Parrafo Sexto, Otros beneficios", con un artículo 15 bis.
+"El Servicio de Bienestar podrá contratar y financiar, con cargo a sus propios recursos y de acuerdo a sus disponibilidades presupuestarias, seguros de vida para sus afiliados y seguros de salud, a fin de solventar los gastos de salud de sus afiliados y/o cargas familiares no cubiertos por los sistemas de salud previsional, sin perjuicio de que los propios beneficiarios puedan concurrir a sufragar dichos seguros."
