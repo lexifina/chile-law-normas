@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto ley N° 2.683, de 18 de Mayo de 1979, que autoriza, por gracia, a don Rubén Efraín Benítez Gutiérrez para que reintegre imposiciones en la Caja de Previsión de Empleados Particulares, en el sentido que una vez integradas, la Caja Nacional de Empleados Públicos y Periodistas procederá a considerar dichos períodos en su jubilación.
