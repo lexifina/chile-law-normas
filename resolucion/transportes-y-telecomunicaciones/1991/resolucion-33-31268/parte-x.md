@@ -1,0 +1,1 @@
+Determínase, para los efectos del D.S. N° 72/91, del Ministerio de Transportes y Telecomunicaciones, en todas las ciudades de la Quinta Región, que las variantes de los trazados troncales deben coincidir con éstos en un porcentaje de un 60%.
