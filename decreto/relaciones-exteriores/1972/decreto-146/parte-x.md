@@ -1,0 +1,2 @@
+Por cuanto el Gobierno de la República de Chile suscribió, en Bruselas, el 2 de julio de 1969, el Convenio para el Reconocimiento Recíproco de los Cuños de Ensayos de las Armas de Fuego Portátiles;
+Y, por cuanto, el mencionado Convenio ha sido ratificado por mí, previa aprobación del Honorable Congreso Nacional, según consta en el oficio 1.510, de 27 de diciembre de 1971, de la Honorable Cámara de Diputados, y el Instrumento de Ratificación correspondiente ha sido depositado en el Ministerio de Asuntos Exteriores de Bélgica, el 28 de enero de 1972;
