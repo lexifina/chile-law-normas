@@ -41,6 +41,10 @@ Se agrega el siguiente Nº 11
 Tránsito por la comuna vehículos de Escuela de
 Conductores,
 Por vehículo, Anual 6 U.T.M.
+- Toda señalización informativa adicional
+solicitada, cuando incluya en su texto
+1/3 del área para servicio público y/o
+municipal, sin perjuicio del valor de la señal, cuya mantención será de cargo de la empresa. Valor por m² Anual. 3 U.T.M.
 T I T U L O VI
 Derechos por Concesiones y Permisos por Construcciones o Instalaciones en Bienes Nacionales de Uso Público
 Artículo Decimotercero
@@ -93,11 +97,16 @@ propaganda, anual 0,4 U.T.M.
 privados vistos desde la vía pública.
 Valor por m2 por espacio para
 publicidad. anual. 1,5 U.T.M.
-- Monumentales de una cara, en espacios
-públicos o municipales. Valor m2
+- Monumentales de una cara, en espacios públicos o municipales. Valor m2
 por espacio para publicidad. Anual. 1,7 U.T.M.
-- Monumentales de más de una cara, en
-espacios privados o públicos. Valor m2 por espacio para publicidad. Anual. 2,6 U.T.M.
+- Monumentales de más de una cara, en espacios privados o públicos. Valor m2 por espacio para publicidad. Anual. 2,6 U.T.M.
+- Gigantografía de una cara (cuya
+dimensión es igual o mayor a 15 m² y
+menor de 30 m²), en espacios
+privados vistos desde la vía pública.
+Valor por m² por espacio para publicidad. Anual 1.5 U.T.M.
+- Gigantografía de una cara (cuya dimensión es igual o mayor a 15 m² y menor de 30 m²), en espacios públicos o municipales. Valor por m² por espacio para publicidad. Anual 4 U.T.M.
+- Gigantografía de más de una cara (cuya dimensión es igual o mayor a 15 m² y menor de 30 m²), en espacios privados, públicos o municipales. Valor por m² por espacio para publicidad. Anual 7 U.T.M.
 T I T U L O VIII
 Derechos por Concesiones o Permisos relativos a la Urbanización y Construcción
 Artículo Decimoquinto
@@ -113,14 +122,16 @@ Debe decir: 1 U.T.M. por unidad a vender
 9. Certificado de número
 Dice: 1 cuota ahorro vivienda
 Debe decir: 0,05 U.T.M.
-Modifícase el nombre del ítem Nº 10 y fíjase los valores que se indican:
+Modifícase el nombre del ítem Nº 10 y fíjase los
+valores que se indican:
 Dice: Certificado de línea 0,1 U.T.M.
 Debe decir: Certificado de línea e informes
 previos 0,2 U.T.M.
 13. Certificado de Urbanización:
 Dice: 0,1 U.T.M.
 Debe decir: 0,2 U.T.M.
-15. Zonificación de servicio salud del ambiente Dice: 0,2 U.T.M.
+15. Zonificación de servicio salud del ambiente
+Dice: 0,2 U.T.M.
 Debe decir: 0,3 U.T.M.
 Se agrega un Nº 17:
 "Certificado perfil de calle" 0,1 U.T.M.
