@@ -1,1 +1,0 @@
-La I. Dirección Regional del Servicio de Impuestos Internos de Iquique, por Resolución Nº 07 de 19.01.98, certifica a contar de la fecha de esta publicación a Luis Muñoz Caball y Cía. Ltda., RUT. Nº 78.564.390-9, por cambio de Sujeto de Derecho del Impuesto al Valor Agregado, establecido en la Res. Ex. 3.173 de 27.06.97, publicada en el Diario Oficial de 04.07.97.-
