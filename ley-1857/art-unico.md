@@ -1,0 +1,1 @@
+ARTICULO UNICO.- Concédese, por gracia, a don José Vicente Varas, ex pesador de la Aduana de Pisagua, por una sola vez, la suma de mil ochocientos pesos como remuneracion de los servicios que prestó durante tres años en el desempeño del cargo de jefe de pesadores de aquella aduana.
