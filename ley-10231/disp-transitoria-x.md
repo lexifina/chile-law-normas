@@ -1,0 +1,1 @@
+Artículo transitorio. Mientras no se consulten en las leyes de Presupuesto de la Nación las partidas indicadas en el articulado, los gastos en que se incurra en el cumplimiento de esta ley se cargarán a los recursos que ella produzca, hasta la concurrencia de éstos".
