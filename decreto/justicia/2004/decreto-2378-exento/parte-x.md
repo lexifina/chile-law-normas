@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Red Chilena Contra la Violencia Doméstica y Sexual", que podrá usar también el nombre "O.N.G. Red Chilena Contra la Violencia Doméstica y Sexual", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 370, con fecha 15 de abril de 2004, y la escritura pública de fecha 8 de junio de 2004, otorgados ante el Notario Público de Santiago, don Sergio Henríquez Silva.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
