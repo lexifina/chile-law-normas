@@ -1,0 +1,1 @@
+Artículo primero transitorio: Los aportes fiscales y el crédito fiscal universitario que corresponderán a la Universidad de La Frontera, se determinarán en conformidad a lo establecido en los artículos 1°, 4° y 5° transitorios del D.F.L. número 4, de 1981.
