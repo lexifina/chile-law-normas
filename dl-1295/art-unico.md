@@ -1,0 +1,2 @@
+Artículo único.- Agrégase al decreto ley Nº 348, de 1974, el siguiente artículo nuevo:
+"De los vehículos a que se refiere el presente decreto ley, podrán ser destinados hasta treinta y tres (33) buses a Carabineros de Chile. Esta institución estará exenta de cumplir las disposiciones de los decretos supremos Nºs 196, de 1974, del Ministerio de Obras Públicas y Transportes, y 298, de 1975, del Ministerio de Transportes, y la asignación se hará por este último Ministerio sin más trámite.".
