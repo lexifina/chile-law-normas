@@ -1,0 +1,2 @@
+Las Juntas Inscriptoras de todo el país funcionarán a contar del día 1º y hasta el día 19 de julio de 1997, en horarios de 9:00 a 13:00 horas. A partir del día 21 de julio y hasta el cierre del período extraordinario de inscripciones electorales, el funcionamiento será en horarios de 9:00 a 14:00 horas.
+Sin embargo, si al término del horario de funcionamiento se encontraren aún presentes personas que requieran su inscripción, las juntas continuarán funcionando pero no más allá de las 20:00 horas, salvo el día sábado en que no excederá de las 14:00 horas.
