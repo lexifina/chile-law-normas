@@ -1,0 +1,4 @@
+INSPECCION DE POLICIA MEDICA EN LOS PUERTOS DE MAR
+Santiago, Marzo 24 de 1828
+EL VICE-PRESIDENTE DE LA REPUBLICA
+23 Siendo una practica establecida en casi todos los puertos marítimos de otras naciones, indagar por medio de facultativos el estado en que llega la salud de la jente y tripulacion de todo buque al momento de entrar a ellos, para que la autoridad pública cumpliendo con uno de sus mas importantes deberes tome en tiempo las medidas convenientes a evitar y precaver la introduccion de nuevas enfermedades, y la propagacion de males epidémicos que frecuentemente ocasionan las navegaciones prolongadas; atendiendo a que una parte de la poblacion del país ha sido víctima en varias épocas de pestes mortíferas y asoladoras, cuyo orijen no debe atribuirse sino a la falta de aquel establecimiento en los puntos mas frecuentados de sus costas; y deseando que en adelante no se deje sentir igual desgracia, ha venido en acordar y decreta:
