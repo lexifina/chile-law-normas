@@ -1,0 +1,1 @@
+Artículo 15. La excepción a que se refiere el artículo anterior no regirá respecto de las industrias y comercios anexos que tengan los agricultores, las que quedarán sometidas a los preceptos generales indicados en esta ley.

@@ -1,0 +1,1 @@
+Artículo 65. El feriado judicial a que se refiere el artículo 313 del Código Orgánico de Tribunales, no se aplicará a las actuaciones del Servicio de Impuestos Internos relacionadas con la presente ley.
