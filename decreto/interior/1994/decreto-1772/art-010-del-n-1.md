@@ -1,0 +1,1 @@
+Artículo 10°: El documento que contenga las medidas de seguridad, será de responsabilidad del Prefecto de Carabineros a cuya jurisdicción corresponda la entidad obligada, pudiendo mantenerlo en las Unidades Policiales respectivas, para poder dar cumplimiento al procedimiento señalado en el inciso 2° del artículo 10° de la Ley N° 19.303.

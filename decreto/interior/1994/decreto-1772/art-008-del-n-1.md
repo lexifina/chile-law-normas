@@ -1,0 +1,1 @@
+Artículo 8°: Para la confección de las Medidas de Seguridad, las entidades obligadas podrán hacerse asesorar por expertos en la materia debidamente autorizados por la Prefectura de Carabineros correspondiente.
