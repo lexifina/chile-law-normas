@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Rotary Club de Castro", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 20 de junio de 1991, 11 de agosto de 1994 y 12 de agosto de 1996, otorgadas ante el Notario Público de Castro, don Arcadio Pérez Bórquez.
