@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular, don Sante Giuseppe Bello Marcolin, RUT Nº 4.875.536-4, la extinción de la concesión de Radiodifusión Sonora en Frecuencia Modulada para la ciudad de Chile Chico, XI Región, señal distintiva XQD-138, de conformidad a lo dispuesto en el artículo 23º Nº 2 de la ley.
