@@ -1,0 +1,1 @@
+Artículo 1º.- Para los efectos de dar cumplimiento a lo dispuesto en el artículo 32º, los concesionarios o permisionarios que correspondan deberán informar a la Subsecretaría, en un plazo de 15 días hábiles a contar de la publicación del presente Reglamento, la cantidad de estaciones instaladas a esa fecha correspondientes a su sistema.
