@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 8 de marzo de 2004, a Víctor Manuel González Cisternas (RUT 10.634.702-6), Arquitecto, en el cargo de Secretario Regional Ministerial de Bienes Nacionales, Grado 4º EUR., de la Planta de Directivos de esta Secretaría de Estado, con residencia en Santiago.
+2. Asimismo, la persona antes señalada, tendrá derecho a percibir el monto establecido en el artículo 19º de la ley Nº 19.185 de 1992.
+3. Por razones impostergables de buen servicio, la persona antes individualizada, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+4. El gasto que demande este nombramiento, deberá imputarse a la partida 14, capítulo 01, Programa 01 del Ministerio de Bienes Nacionales, Subtítulo 21, "Gastos de Personal", del presupuesto vigente para el año 2004.
