@@ -1,0 +1,1 @@
+Establécese el 01 de Marzo de 1992, la fecha a contar de la cual se hará exigible en la IV Región de Coquimbo, la obligatoriedad de portar en el vehículo el Certificado de Inscripción del Registro Nacional de Servicios de Transporte de Pasajeros, a todo vehículo de la locomoción colectiva y taxis.
