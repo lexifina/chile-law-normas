@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 08 de Enero de 1989, inclusive, la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones en el área territorial de la zona de expansión urbana, definida en el Decreto Alcaldicio exento No. 240, de 08 de Julio de 1988, de la I. Municipalidad de San Bernardo, en los terminos en ‚l establecidos.
