@@ -1,0 +1,1 @@
+Derógase la Resolución No.1147, de fecha 1º de Agosto de 1991, de esta Dirección, que estableció requisitos de exigencia para la entrega de información de naves que operan en la pesquería demersal Sur Austral.
