@@ -1,0 +1,1 @@
+Artículo transitorio: No obstante lo dispuesto por el número 5º permanente, la certificación de convertidores de reposición del número 3º podrá solicitarse después de 90 días de la publicación de esta resolución.
