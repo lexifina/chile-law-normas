@@ -1,0 +1,2 @@
+1.- Desígnase a contar del 1 de marzo de 2002 a don Diego Lazen Jofré, RUT 7.048.335-1, profesional grado 9º EU, a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en las comunas de Las Condes, Providencia, Vitacura, La Reina, Lo Barnechea, Ñuñoa, Peñalolén, La Florida y Macul, con asiento en la Tesorería Regional Santiago Oriente.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la Tesorería Regional Santiago Oriente.
