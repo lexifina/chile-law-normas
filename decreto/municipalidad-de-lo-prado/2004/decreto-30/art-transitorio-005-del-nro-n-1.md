@@ -1,0 +1,3 @@
+Artículo 5° El Comité de Bienestar deberá administrar el Servicio de Casino Municipal a contar del 1° de abril de 2004, previo inventario practicado por la Asociación de Funcionarios.
+Esta administración deberá hacerse cargo de las compras de mercaderías y el pago a los proveedores. Además, de preparar las minutas alimenticias con la persona encargada del Casino Municipal, y fijar los precios de acuerdo a los grados de los funcionarios, considerando los bajos niveles de remuneraciones del personal municipal.
+El Comité de Bienestar tendrá las facultades para aplicar cualquier otra disposición referida a la Administración del Casino Municipal que ayude a mejorar la dieta alimenticia de los afiliados.

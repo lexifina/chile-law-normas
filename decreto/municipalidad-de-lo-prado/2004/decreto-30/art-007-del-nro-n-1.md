@@ -1,0 +1,2 @@
+Artículo 7° La afiliación al Servicio de Bienestar será de carácter voluntario. Asimismo cualquier afiliado podrá renunciar voluntariamente al Servicio de Bienestar, en cualquier momento, solicitud que no podrá ser denegada.
+El afiliado que renuncie al Servicio de Bienestar y que tenga deudas pendientes deberá cancelar el total de lo adeudado, de lo contrario será motivo de aplicación de sanciones administrativas por parte del Municipio.
