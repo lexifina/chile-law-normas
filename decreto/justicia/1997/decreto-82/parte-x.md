@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Ayuda a Tu Prójimo", con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el Nº 5, con fecha 6 de noviembre de 1996, en la Notaría Pública de Punta Arenas, de don Horacio Silva Reyes.
