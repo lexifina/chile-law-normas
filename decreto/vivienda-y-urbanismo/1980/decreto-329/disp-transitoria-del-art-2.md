@@ -1,0 +1,2 @@
+ARTICULO TRANSITORIO
+Los proyectos aprobados por la Dirección de Obras Municipales con anterioridad a la publicación del Decreto Supremo que apruebe el presente Plan Regulador, se regirán por las disposiciones vigentes a la fecha en que se hubiere otorgado el respectivo permiso, todo ello en conformidad con lo dispuesto en el D.F.L. Nº 458, de 1975, y en la Ordenanza General de Construcciones y Urbanización.
