@@ -1,0 +1,1 @@
+Anótese, comuníquese al Ministerio de Justicia, al Segundo Juzgado de Letras de Menores de Concepción y al representante de la Corporación Hogares en Tránsito para menores lactantes socio - económicamente irregulares con problemas familiares y publíquese en el Diario Oficial.- María Graciela Araneda Amigo,Directora Regional Servicio Nacional de Menores Octava Región del Biobío.
