@@ -1,0 +1,1 @@
+Artículo único.- Prorrógase hasta el 25 de Agosto de 1988, inclusive, la postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, en el área territorial definida en el Decreto Alcaldicio Nº 1.027, de 25 de Noviembre de 1987, de la I. Municipalidad de La Reina, en los términos en él establecidos.
