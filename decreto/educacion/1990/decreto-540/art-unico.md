@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 30 de abril de 1990, la renuncia voluntaria presentada a su cargo de Rector de la Universidad de Tarapacá, por don Juan José Valcarce Ortiz, R.U.T. No. 5.288.234-6.
