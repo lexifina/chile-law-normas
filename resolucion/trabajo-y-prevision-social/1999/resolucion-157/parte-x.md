@@ -1,0 +1,2 @@
+Autorízase la reforma a los estatutos de la sociedad Filial de A.F.P. Provida S.A., denominada ''Provida Internacional S.A.'', acordada en la Junta General Extraordinaria de Accionistas, celebrada el día 24 de abril de 1998, que consta del acta reducida a escritura pública con fecha 4 de enero de 1999, ante el Notario de Santiago, don Eduardo Avello Concha.
+Cúmplase con lo dispuesto en el artículo 5º de la ley Nº 18.046.
