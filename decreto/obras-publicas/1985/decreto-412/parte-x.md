@@ -9,6 +9,10 @@
 4.- Los siguientes tramos urbanos de la Ruta 150, Concepción - Tomé: -- Desde la Rotonda General Bonilla en Concepción hasta la entrada al Recinto CRAV, de Penco.
 - Desde la intersección de las calles Freire y Cochrane en Penco, hasta el puente Bellavista en Tomé.
 5.- El tramo urbano de la Ruta N-66-0, Chillán - Tomé, comprendido entre el puente California y el límite urbano oriente de la comuna de Tomé, a través de la Av. Manuel Montt.
+6.- La vialidad que da conectividad al nuevo Puente sobre el Bío-Bío con el Puerto de San Vicente, a través de:
+- Avenida Acceso a Puente Nº3, antiguo Camino a Ramuntcho, desde el sector Cuatro Esquinas hasta la proyectada Avenida Costanera.
+- Proyectada Avenida Costanera, desde Acceso a Puente Nº3 hasta la Ruta 160 (Puente Nº1, viejo).
+- La calle Pedro del Río Zañartu, desde Avenida Arturo Prat hasta la Ruta 160, a través del nuevo Puente sobre el Bío-Bío: Puente Llacolén (Reposición del Puente Bío-Bío antiguo), en proyecto.
 2° Decláranse Caminos Públicos en las áreas urbanas de las comunas de Chillán y de Los Angeles, las vías que a continuación se señalan en los tramos que se indican:
 A) CHILLAN
 - El tramo urbano de la Ruta 5. Longitudinal Sur, comprendido entre el límite urbano norte y el límite urbano sur de dicha ciudad, a través de la Av. Libertador General Bernardo O'Higgins.
