@@ -1,0 +1,9 @@
+DEROGA DECRETO Nº 688, DE 1981 Y REGLAMENTA ARTICULO 85º DEL DECRETO LEY Nº 1.939, DE 1977
+Núm. 27.- Santiago, 15 de marzo de 2001.- Vistos: Lo establecido en el artículo 32º Nº 8, de la Constitución Política de la República; en el D.L. Nº 1.939, de 1977, que establece normas sobre Adquisición, Administración y Disposición de Bienes del Estado; en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto con fuerza de ley Nº 291, de 1993, del Ministerio del Interior, que fija el texto refundido, coordinado y sistematizado de la ley Nº 19.175, Orgánica Constitucional de Gobierno y Administración Regional; y, lo dispuesto en la resolución Nº 520, de 1996 y sus modificaciones, de la Contraloría General de la República,
+Considerando:
+Que, es necesario apoyar el proceso de descentralización y desconcentración del Estado, que supone la transferencia de competencias desde el nivel central hacia las instancias regionales;
+Que, es necesario incentivar la participación regional con el fin de aprovechar integralmente sus capacidades, conocimientos y potencialidades;
+Que, es necesario agilizar los procesos asociados a la administración de la cartera fiscal;
+Que, es necesario apoyar el cumplimiento de los compromisos de este Ministerio, en orden a fortalecer las Secretarías Regionales Ministeriales, otorgándoles mayores niveles de decisión y acción; y,
+Que, de conformidad con lo que dispone la ley Nº 19.175, sobre Gobierno y Administración Regional, a los Intendentes, entre otras funciones, les corresponde dirigir las tareas de gobierno interior en la región y, además, coordinar, fiscalizar y supervigilar los servicios públicos que operen en ella, norma que justifica que dicha autoridad encabece la Comisión Especial de Enajenaciones a que se refiere este Reglamento,
+D e c r e t o:
