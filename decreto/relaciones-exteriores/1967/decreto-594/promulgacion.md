@@ -1,0 +1,3 @@
+Y por cuanto, los mencionados Protocolos han sido aprobados por el H. Congreso Nacional, según consta en el oficio 1.814, de 6 de septiembre de 1967, de la H. Cámara de Diputados.
+Y por tanto, y en uso de la facultad que me confiere el inciso 16° del artículo 72° de la Constitución Política del Estado, dispongo y mando que se cumpla y lleve a efecto en todas sus partes como ley de la República, publicándose copia autorizada de su texto en el Diario Oficial.
+Dado en la sala de mi despacho y refrendado por el Ministro de Relaciones Exteriores subrogante, en Santiago de Chile a los veintinueve días del mes de septiembre del año un mil novecientos sesenta y siete.-Eduardo Freí Montalva.-Pedro J. Rodríguez, Ministro de Relaciones Exteriores subrogante.
