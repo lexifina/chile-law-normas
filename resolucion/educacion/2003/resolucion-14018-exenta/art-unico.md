@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador al académico chileno residente en Oslo, Noruega, don Edward Pérez, por su brillante trayectoria universitaria, su contribución a la difusión de nuestra cultura y apoyo a la educación.
