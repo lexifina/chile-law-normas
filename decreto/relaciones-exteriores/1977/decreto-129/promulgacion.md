@@ -1,0 +1,2 @@
+Dado en la Sala de mi Despacho y refrendado por el Ministro de Estado en el Departamento de Relaciones Exteriores en Santiago de Chile a los veintiocho días del mes de Febrero de mil novecientos setenta y siete.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Enrique Valdés Puga, Ministro de Relaciones Exteriores subrogante.
+Lo que transcribo a US. para su conocimiento. - Héctor Vilches Torres, Teniente Coronel de Carabineros, Director General Administrativo subrogante.
