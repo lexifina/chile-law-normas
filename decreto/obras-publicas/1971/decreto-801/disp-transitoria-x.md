@@ -1,1 +1,0 @@
-Artículo transitorio: Las normas especiales que sobre adquisiciones contempla el artículo 75º de la ley Nº 17.399, o las que posteriormente se contemplen en futuras leyes sobre esta materia, primarán sobre las disposiciones de este Reglamento.
