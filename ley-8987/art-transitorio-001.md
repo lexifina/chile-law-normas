@@ -1,0 +1,1 @@
+Artículo 1º.- Dentro del plazo de diez días contados desde la vigencia de la presente ley, el Director del Registro Electoral procederá a cancelar sin más trámite la inscripción registrada de los Partidos Comunista de Chile y Progresista Nacional.
