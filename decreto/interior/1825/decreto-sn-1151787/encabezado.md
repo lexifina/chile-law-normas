@@ -1,0 +1,3 @@
+MINERIA.
+Santiago, Junio 6 de 1825.
+Considerando el Director Supremo de la República de Chile que la peticion y solicitud que se ha presentado por parte de D. E. S. Cameron, comisionado por la asociacion inglesa de minería, ha sido consultada con los Tribunales del Consulado y Minería; y habiendo sido examinada por los espresados Tribunales, resulta que dicha solicitud no contiene nada que sea contrario a las leyes y ordenanzas que en materia de minería rijen en esta República; en virtud de las facultades que nos pertenecen durante la ausencia del cuerpo Lejislativo, hemos venido en decretar, y decretamos lo siguiente:
