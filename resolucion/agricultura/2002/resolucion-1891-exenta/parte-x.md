@@ -1,0 +1,1 @@
+Autorízase, la internación al territorio nacional de carnes bovinas maduradas y desosadas, procedentes del Estado de Rio Grande do Sul, Brasil, de acuerdo a lo establecido en el punto 3 y siguientes de la resolución Nº 833 de 2002.
