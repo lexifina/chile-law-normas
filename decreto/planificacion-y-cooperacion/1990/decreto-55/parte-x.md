@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el siguiente Reglamento de Incorporación al Registro de Consultores y Ejecutores del Fondo de Solidaridad e Inversión Social (FOSIS), establecido en el artículo 10 de la Ley N° 18.989:
