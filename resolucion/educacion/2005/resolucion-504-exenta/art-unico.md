@@ -1,0 +1,1 @@
+Artículo único: Desígnase, por el lapso de cuatro años, a contar de esta fecha, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación del Colegio Médico de Chile, a la Dra. Carmen Paz Aguilera Araya, cédula nacional de identidad Nº 7.128.621-5.
