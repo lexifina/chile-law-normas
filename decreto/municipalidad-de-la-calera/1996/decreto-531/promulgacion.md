@@ -1,0 +1,1 @@
+Anótese, publíquese, transcríbase a todas las reparticiones municipales y pase a la Dirección de Aseo para su conocimiento y fines procedentes.- Víctor Aballay Araos, Alcalde.- Nora Gutiérrez Núñez, Secretaria Municipal.
