@@ -1,0 +1,8 @@
+RECLASIFICA PARQUE NACIONAL DE TURISMO "EL MORADO" E INCORPORA TERRENOS QUE INDICA.- DEROGA DECRETO N° 162, DE 1974, DEL MINISTERIO DE AGRICULTURA
+Núm. 2.581.- Santiago, 28 de Diciembre de 1994.- Vistos: Estos antecedentes; lo informado por la División de Bienes Nacionales, mediante Oficio N° 4552, de 29 de Noviembre de 1994; y por la Secretaría Regional Ministerial de Bienes Nacionales de la Región Metropolitana, mediante Oficio N° 1699, de 25 de Octubre de 1994.
+C o n s i d e r a n d o:
+Que, mediante D.S. N° 162, de fecha 19 de Julio de 1974, del Ministerio de Agricultura, se creó el "Parque Nacional de Turismo El Morado", en los terrenos fiscales que forman la cuenca hidrográfica del Río Morales, en las estribaciones del Cerro El Morado, comuna de San José de Maipo, provincia de Cordillera, Región Metropolitana de Santiago;
+Que, mediante oficio N° 232, de 27 de Julio de 1987, la Corporación Nacional Forestal (Conaf), solicita se incluyan los terrenos correspondientes a la Morrena que se ubican al Sureste de dicha área, atendido el alto valor científico de los mismos;
+Que, con la incorporación de la Morrena al Parque Nacional, es necesario reclasificar el mismo como Monumento Natural, a fin de darle a la totalidad de la Cuenca del Río Morales una mayor protección por ser uno de los escasos exponentes del proceso de glaciación originado en ese sector andino central.
+Teniendo presente: Lo dispuesto en el D.L. N° 1.939, de 1977, artículo 21; y el D.S. N° 531, de 1967, del Ministerio de Relaciones Exteriores, que ordenó cumplir como Ley de la República la Convención para la Protección de la Flora, la Fauna y las Bellezas Escénicas Naturales de América (Convención de Washington),
+D e c r e t o:
