@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Pentecostal Casa de Dios y Puerta del Cielo", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 26 de junio de 1984 y 10 de marzo de 1987, otorgadas ante el Notario Público de Rancagua, don Ricardo Valderrama Lathrop.
