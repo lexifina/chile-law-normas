@@ -1,0 +1,2 @@
+1º.- Apruébase la nómina de 18.000 postulantes seleccionados para el goce del Subsidio Habitacional, conforme al octavo llamado efectuado por resolución exenta Nº 1.607, de este Ministerio, de 1984, nómina que se entenderá formar parte integrante de la presente resolución.
+2º.- Publíquese la nómina completa que se aprueba por la presente resolución, en un periódico de circulación nacional y exhíbase dicha nómina en las oficinas de los SERVIU.
