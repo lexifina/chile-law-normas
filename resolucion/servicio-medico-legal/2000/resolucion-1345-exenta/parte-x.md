@@ -1,4 +1,10 @@
-1º.- Deléguese la facultad y atribución de otorgar la autorización para extraer y disponer con fines terapéuticos órganos y tejidos (incluyendo tejido corneal), de cadáveres que se encuentren en el Servicio Médico Legal por tratarse de casos del artículo Nº121 del Código de Procedimiento Penal de 1894, o casos del artículo Nº201 del nuevo Código de Procedimiento Penal de 2000, según corresponda, en definitiva, por tratarse de casos médico legales, según lo dispuesto en los artículos 12 de ley Nº19.451, 24 inciso segundo del Reglamento de la ley 19.451, artículo 151 del Libro Noveno del Código Sanitario, en las siguientes personas:
+1º.- Deléguese la facultad y atribución de otorgar
+la autorización para extraer y disponer con fines
+terapéuticos órganos y tejidos (incluyendo tejido
+corneal), de cadáveres que se encuentren en el Servicio
+Médico Legal por tratarse de casos del artículo Nº121
+del Código de Procedimiento Penal de 1894, o casos del
+artículo Nº201 del nuevo Código de Procedimiento Penal de 2000, según corresponda, en definitiva, por tratarse de casos médico legales, según lo dispuesto en los artículos 12 de ley Nº19.451, 24 inciso segundo del Reglamento de la ley 19.451, artículo 151 del Libro Noveno del Código Sanitario, en las siguientes personas:
 I Región, Iquique Dr. Pedro Iriondo Correa
 II Región, Antofagasta Dr. Rodrigo Valdés Annunziata
 III Región, Copiapó Dr. Carlos Silva Lazo
