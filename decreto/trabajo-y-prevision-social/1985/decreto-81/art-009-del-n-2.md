@@ -1,0 +1,5 @@
+Artículo 9°._ La Comisión podrá sancionar a todo afiliado que proporcione maliciosamente datos, antecedentes o documentos falsos para impetrar beneficios o haga uso indebido de ellos, con la suspensión de sus derechos hasta por el lapso de un año.
+En caso de reincidencia, incumplimiento de los compromisos contraídos u otros hechos graves que afecten al patrimonio o el prestigio del Bienestar, la Comisión podrá acordar la expulsión del afiliado.
+En ambos casos deberá proceder mediante acuerdo adoptado por los dos tercios de los integrantes de la Comisión. Los cargos serán formulados por escrito al afectado, quien tendrá un plazo de 15 días para hacer sus descargos, en forma oral o escrita, según lo requiera la Comisión.
+En todo caso, la sanción no exonera al infractor de la obligación de reembolsar en forma inmediata e íntegra las sumas indebidamente percibidas, reajustadas conforme a la variación experimentada por el índice de precios al consumidor.
+La reincorporación de quienes hayan sido expulsados conforme a la letra c) del artículo 8°, procederá por una sola vez y transcurridos dos años de la fecha de aplicación de la sanción, a solicitud del afectado.

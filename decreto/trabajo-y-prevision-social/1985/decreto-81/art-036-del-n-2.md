@@ -1,0 +1,1 @@
+Artículo 36°._ Para el otorgamiento de los préstamos será requisito indispensable, la constitución de la garantía de dos codeudores solidarios con una afiliación mínima de 3 meses al Servicio de Bienestar.

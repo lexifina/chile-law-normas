@@ -1,0 +1,1 @@
+Artículo 30°._ El Servicio de Bienestar podrá prestar servicios de asistencia social a través de las Asistentes Sociales de la Institución, quienes deberán atender todas aquellas materias propias de su quehacer profesional.

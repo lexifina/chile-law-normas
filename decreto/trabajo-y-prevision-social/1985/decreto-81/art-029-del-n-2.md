@@ -1,0 +1,1 @@
+Artículo 29°._ Para solicitar las prestaciones establecidas en el artículo 27°, los afiliados deberán cumplir un período mínimo de 3 meses de afiliación, exceptuando el caso de los préstamos por catástrofes, para los cuales el afiliado deberá tener a lo mínimo 6 meses de esta calidad. Estos préstamos son compatibles entre sí.

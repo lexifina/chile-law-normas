@@ -1,0 +1,1 @@
+Artículo 20°._ El Bienestar estará dirigido por un Jefe, designado por el Vicepresidente Ejecutivo de la Junta, quien deberá rendir cuenta de su gestión a la Comisión. En caso de ausencia o impedimento será reemplazado por su subrogante.
