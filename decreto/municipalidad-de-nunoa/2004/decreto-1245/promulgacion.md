@@ -1,0 +1,1 @@
+Anótese, comuníquese, notifíquese a los peritos por el Sr. Secretario Municipal, y transcríbase a las Direcciones Municipales correspondientes. Cúmplase y hecho, archívese.- Pedro Sabat Pietracaprina, Alcalde.- Miguel Angel Ponce de León González, Secretario Municipal.
