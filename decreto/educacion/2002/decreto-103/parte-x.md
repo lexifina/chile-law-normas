@@ -1,0 +1,2 @@
+1.- Pónese término al nombramiento como representante de la Fuerza Aérea de Chile ante el Consejo de Calificación Cinematográfica, al Comandante de Grupo (c) Sr. Francisco Javier Gárate Farías, debido a necesidades de carácter institucional.
+2.- Desígnase a contar desde esta fecha, al Comandante de Grupo (c) Sr. Mario Octavio Quiroz Castañeda, por un período de dos años como representante de la Fuerza Aérea ante el Consejo de Calificación Cinematográfica.
