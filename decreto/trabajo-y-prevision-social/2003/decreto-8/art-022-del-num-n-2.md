@@ -1,0 +1,3 @@
+Artículo 22.- Los instrumentos, operaciones y contratos a que se refiere la letra k) del artículo 45 del D.L. Nº 3.500 de 1980, se valorizarán según su valor económico o de mercado.
+La Superintendencia establecerá, mediante normas de aplicación general, las fuentes oficiales y los sistemas para la valorización periódica de dichos instrumentos, operaciones y contratos.
+Para convertir a moneda nacional los valores en moneda extranjera correspondientes a instrumentos, contratos u operaciones a que se refiere el presente reglamento, las Administradoras de Fondos de Pensiones deberán emplear el tipo de cambio que determine la Superintendencia a través de una norma de carácter general.
