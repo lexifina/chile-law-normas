@@ -1,0 +1,4 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica Cursa con alcance Decreto N° 34 de 1993, del Ministerio de Defensa Nacional, Subsecretaría de Guerra N° 17.168.- Santiago, 8 de Julio de 1993.-
+Esta Contraloría General ha procedido a tomar razón del decreto del epígrafe, mediante el cual se modifica el artículo 108 del decreto (G) N° 244, de 1979, que aprobó el reglamento complementario del decreto ley N° 2.306, de 1978, sobre Reclutamiento y Movilización de las Fuerzas Armadas, pero cumple con advertir que dicho documento deberá ser publicado en el Diario Oficial, al igual que lo fue el reglamento que modifica.
+Con el alcance aludido se ha dado curso al decreto en análisis.- Dios guarde a US., Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al Señor Ministro de Defensa Nacional Presente
