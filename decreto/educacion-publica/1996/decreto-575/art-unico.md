@@ -1,0 +1,2 @@
+Artículo único: Delégase en el Ministro de Educación la facultad de suscribir, bajo la fórmula, "Por Orden del Presidente de la República", los Decretos Supremos que aprueben los convenios celebrados entre el Ministerio de Educación y las Municipalidades, para los efectos de lo previsto en el artículo 12 transitorio de la Ley 19.410 y autoricen el traspaso de fondos correspondientes.
+Los decretos que se dicten en virtud de esta delegación deberán ser visados por el Ministerio de Hacienda.
