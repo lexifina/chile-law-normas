@@ -1,0 +1,1 @@
+ARTICULOS TRANSITORIOS (ARTS. 1-4) Artículo 1°.- Mientras el Presidente de la República no designe los dos Directores Jubilados de acuerdo con la ley N° 15.386, el quórum para sesionar será de tres directores. No obtante, cuando se constituya con tres miembros, los acuerdos deberán ser tomados por unanimidad.
