@@ -1,0 +1,1 @@
+Cuarto.- Las infracciones al presente decreto y las prohibiciones del artículo 5º de la Ley de Bosques, serán sancionadas administrativamente por el Servicio Agrícola y Ganadero, sin perjuicio de las sanciones penales que procedan y sean aplicadas por la Justicia Ordinaria.
