@@ -1,0 +1,1 @@
+Segundo.- Los árboles cuya corta se prohíbe en el número primero, sólo podrán ser explotados en la forma y condiciones que señale el Ministerio de Agricultura, a través del Servicio Agrícola y Ganadero.

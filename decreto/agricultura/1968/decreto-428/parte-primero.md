@@ -1,0 +1,1 @@
+Primero.- Prohíbese la corta de árboles situados a menos de cien metros del Camino Internacional por Puyehue, desde el límite de dicho camino con la República Argentina (Kilómetro 0,000) hasta el río P e s c a d e r o (Kilómetro 51.762).
