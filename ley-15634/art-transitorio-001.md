@@ -1,1 +1,1 @@
-Artículo transitorio.- La exigencia del título de abogado para el desempeño del cargo de Director y Secretario del Tribunal Calificador de Elecciones no será aplicable al funcionario que actualmente ocupa dicho cargo."
+Artículo transitorio. La exigencia del título de abogado para el desempeño del cargo de Director y Secretario del Tribunal Calificador de Elecciones no será aplicable al funcionario que actualmente ocupa dicho cargo".
