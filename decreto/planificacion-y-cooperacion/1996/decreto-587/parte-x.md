@@ -1,0 +1,2 @@
+1º Nómbrase, a contar del 1º de enero de 1997, en el cargo de Subsecretario del Ministerio de Planificación y Cooperación, a don Antonio Pedro Lara Bravo (Rut Nº 5.894.280-4), quien por razones impostergables de buen servicio, deberá asumir de inmediato sus funciones.
+2º Impútese el gasto que demande el presente decreto supremo a la Partida 01-04-01, subtítulo 21-01-001 "Personal de Planta", del Presupuesto del Ministerio de Planificación y Cooperación.
