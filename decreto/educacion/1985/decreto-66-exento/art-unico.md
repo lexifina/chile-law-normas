@@ -1,0 +1,1 @@
+Artículo único.- Establécese que, durante el año escolar 1985, los establecimientos educacionales ubicados en las zonas declaradas de catástrofe, que no pudieren iniciar el año lectivo el día 18 de Marzo, tendrán sólo una semana de vacaciones de invierno.
