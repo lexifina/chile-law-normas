@@ -1,0 +1,1 @@
+Apruébase el adjunto Acuerdo Fitosanitario chileno peruano suscrito en Lima el 19 de Diciembre de 1936 y, en consecuencia, se tomarán las medidas necesarias para poner en vigencia las conclusiones del referido Acuerdo.
