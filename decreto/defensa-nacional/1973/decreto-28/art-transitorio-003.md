@@ -1,0 +1,1 @@
+Artículo 3°.- El primer reajuste de las tasas y derechos a que se refiere el inciso primero del artículo 4° modificado en la forma dispuesta por el presente decreto se hará el 8 de Enero de 1973. El porcentaje de alza en este caso, será el que hubiere experimentado el índice de precios al consumidor entre el 1° de Junio y el 31 de Diciembre de 1972.
