@@ -1,0 +1,1 @@
+"Artículo único.- Concédese, por gracia, a doña Julia Morel Zegers, hermana del aspirante de la Armada Nacional don Juan Antonio Morel Zegers, muerto en accion de guerra, la pension asignada a dicho empleo en el artículo 11 de la lei de recompensas de 22 de diciembre de 1881".
