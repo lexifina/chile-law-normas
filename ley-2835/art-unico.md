@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, a don Diego A. Rodríguez, para los efectos de su jubilacion, el abono del tiempo que le falta para obtenerla con sueldo íntegro, segun los términos de la lei número 1,146, de 28 de diciembre de 1898.
