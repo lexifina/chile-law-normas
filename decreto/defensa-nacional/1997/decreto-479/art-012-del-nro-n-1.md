@@ -9,4 +9,4 @@ g) Designar al Asesor Jurídico, el que será requerido por el Comité Central y
 h) Otorgar distinciones a personas meritorias y a Socios de la Institución, de acuerdo con el Reglamento respectivo.
 i) Otorgar los Títulos a los Socios Honorarios y Benefactores, propuestos por la Junta Ejecutiva.
 j) Autorizar la creación de Comités Regionales según propuesta de la Junta Ejecutiva.
-k) Prestar autorización, previo acuerdo o beneplácito de la autoridad nacional correspondiente, para el establecimiento en el país de delegaciones del Comité Internacional de la Cruz Roja y de la Federación Internacional de la Cruz Roja y Media Luna Roja, la que funcionará de acuerdo a los Reglamentos del Movimiento Internacional de la Cruz Roja y Media Luna Roja.
+k) Prestar colaboración, previo acuerdo o beneplácito DTO 18, DEFENSA de la autoridad nacional correspondiente, para el D.O. 23.06.1998 establecimiento en el país de delegaciones del Comité Internacional de la Cruz Roja y de la Federación Internacional de la Cruz Roja y Media Luna Roja, la que funcionará de acuerdo a los Reglamentos del Movimiento Internacional de la Cruz Roja y Media Luna Roja.
