@@ -1,0 +1,1 @@
+Regístrese, tómese razón, comuníquese y publíquese en el Diario Oficial de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Sergio Covarrubias Sanhueza, Teniente General, Ministro de Relaciones Exteriores subrogante. Lo que transcribo a US. para su conocimiento.- Carlos Negri Chiorrini, Embajador, Director General Administrativo
