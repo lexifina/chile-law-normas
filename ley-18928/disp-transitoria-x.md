@@ -1,1 +1,0 @@
-Artículo transitorio.- En tanto no entre en vigencia el reglamento a que se refiere esta ley, regirán, en lo que no se opongan a ella, las disposiciones del decreto supremo (G) N° 159, de 11 de mayo de 1966.
