@@ -1,0 +1,4 @@
+RECTIFICA DS. N° 14, DE 1977, QUE FIJA TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DEL "ESTATUTO PARA EL PERSONAL DE LAS FUERZAS ARMADAS"
+Núm 199.- Santiago, 31 de Mayo de 1977.- Teniendo presente: 1) Que, por DS. N° 14, de 4 de Enero de 1977, Su Excelencia el Presidente de la República, en uso de las facultades conferidas por el DL. 1.675, de 1977, procedió a fijar el texto refundido, coordinado y sistematizado del "Estatuto para el Personal de las Fuerzas Armadas";
+2) Que, en la elaboración de dicho texto, se omitió incorporar algunas disposiciones legales referidas al DFL. 1, de 1968, y por otra parte, se hace necesario introducir algunas correcciones de tipo formal, con el objeto de obtener una mayor claridad en el mismo, y Visto, las facultades que me confiere el artículo 10°, N° 15, del DL. 527, de 1974,
+Decreto:
