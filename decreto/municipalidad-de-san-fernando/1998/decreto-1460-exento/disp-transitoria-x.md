@@ -1,0 +1,1 @@
+Artículo transitorio: La presente modificación a la Ordenanza Local de Derechos Municipales comienza a regir a contar del primero de enero de 1999, permaneciendo vigentes las normas de Ordenanza Local de Derechos Municipales aprobada mediante decreto exento Nº 1.574, de fecha 24 de diciembre de 1997, que no sean contrarias al presente decreto.
