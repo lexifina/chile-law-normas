@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio entre los Gobiernos de las Repúblicas de Chile y Argentina sobre Prevención del Uso Indebido y Represión del Tráfico Ilícito de Estupefacientes y Sustancias Sicotrópicas, suscrito el 29 de agosto de 1990; cúmplase y llévese a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
