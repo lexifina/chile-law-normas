@@ -15,21 +15,23 @@ Modifícase la resolución exenta Nº144 de 1979, de la Subsecretaría de Teleco
 La potencia máxima radiada de los equipos que operen en la banda 462,556 a 462,719 MHz no deberá exceder 500 mW y, además, los equipos no deberán poseer la capacidad de incremento de su potencia de transmisión a un valor superior al indicado.
 En las bandas de frecuencias 2.400 a 2.483,5 MHz y 5.725 a 5.875 MHz, los equipos deberán operar sólo al interior de inmuebles y la intensidad de campo de las emisiones de la frecuencia fundamental, a una distancia de 3 metros, no deberá exceder 50 mV/m. La intensidad de campo máxima de cualquier emisión no deberá exceder los límites promedios, antes señalados, en más de 20 dB bajo cualquier condición de modulación.''
 6. Reemplázase en el artículo 1º letra b), lo siguiente:
-- Donde dice: ''29.985 KHz'' - Debe decir: ''29.985 KHz, 315 MHz y 433,92 MHz,'' 7. Reemplázase en el artículo 1º letra d), lo siguiente:
+- Donde dice: ''29.985 KHz''
+- Debe decir: ''29.985 KHz, 315 MHz y 433,92 MHz,''
+7. Reemplázase en el artículo 1º letra d), lo siguiente:
 - Donde dice: ''que operen en alguna de las siguientes frecuencias: banda comprendida entre 1.620 a 1.790 KHz,''
 - Debe decir: ''que operen en alguna de las bandas comprendidas entre 1.620 a 1.790 KHz, 31 a 31,35 MHz, 39,9 a 40,25 MHz, 902 a 905 MHz, 914 a 915 MHz, 925 a 928 MHz, 959 a 960 MHz o en las frecuencias''
 8. Agrégase en el artículo 1º letra d), lo siguiente:
 ''d.6) La antena consistirá en un elemento simple y su base deberá estar permanentemente adherida a los respectivos equipos.
 d.7) Los aparatos telefónicos deben cumplir con las normas de homologación correspondientes.''
-9. Agrégase en el artículo 1º letra e.2), las siguientes banda de frecuencias:
+9. Agrégase en el artículo 1º letra e), las siguientes bandas de frecuencias:
 ''40,66-40,70 MHz, 433,05-434,79 MHz''
-10. Reemplázase en el artículo 1º letra e.2), lo
-siguiente:
+10. Reemplázase en el artículo 1º letra e.2), lo siguiente:
 - Donde dice: ''70 a 73''
 - Debe decir: ''40,66 a 40,70; 70 a 73'' y
 - Donde dice: ''335,4-400''
 - Debe decir: ''335,4-434,79''
-11. Agrégase en el artículo 1º, lo siguiente: ''g) Equipos que operen, al interior de inmuebles, con técnicas de modulación de espectro ensanchado con secuencia directa o con saltos de frecuencia, en las bandas de frecuencias comprendidas entre 2.400 a 2.483,5 MHz y 5.725 a 5.850 MHz, con una potencia máxima radiada que no exceda los 50 mW.''
+11. Agrégase en el artículo 1º, lo siguiente:
+''g) Equipos que operen, al interior de inmuebles, con técnicas de modulación de espectro ensanchado con secuencia directa o con saltos de frecuencia, en las bandas de frecuencias comprendidas entre 2.400 a 2.483,5 MHz y 5.725 a 5.850 MHz, con una potencia máxima radiada que no exceda los 50 mW.''
 12. Reemplázase el artículo 3º por el siguiente:
 ''3º La operación de los aparatos o equipos de telecomunicaciones, antes señalados, no deberá provocar interferencias a servicios de concesionarias de servicios de telecomunicaciones y no estarán protegidos respecto de interferencias que eventualmente puedan recibir. En caso que los aparatos o equipos de telecomunicaciones a que se refiere la presente norma provoquen interferencias a los servicios ya referidos, dichos aparatos o equipos deberán suspender inmediatamente las transmisiones, hasta subsanar dicha situación.
 Sin perjuicio de lo anterior, la Subsecretaría de Telecomunicaciones podrá ordenar la suspensión de las transmisiones de los equipos antes señalados, cuando sus emisiones interfieran perjudicialmente a cualquier otro servicio autorizado.''
