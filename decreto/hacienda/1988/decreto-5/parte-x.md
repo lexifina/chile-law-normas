@@ -7,4 +7,4 @@ e).- Estatutos y/o certificado del Servicio de Impuestos Internos en el sentido 
 f).- Declaración jurada de la institución interesada respecto de uso o destino que dará al inmueble materia del correspondiente contrato de construcción, y g).- Informe económico, evacuado por el Ministerio de Hacienda, en el sentido de que el otorgamiento del beneficio no implique discriminar respecto del mismo giro de empresas que no pueden acogerse a él;
 h) Certificado de la Dirección de Presupuestos que acredite que la institución no recibe subvención del Estado.
 2.- La aprobación del otorgamiento del beneficio será otorgada mediante decreto expedido a través del Ministerio de Hacienda.
-3.- Gozarán del beneficio a que se refiere el presente decreto los pagos que se efectúen desde la fecha de vigencia del decreto respectivo que apruebe el otorgamiento del mismo.
+3.- DEROGADO
