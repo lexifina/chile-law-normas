@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al teniente de guardias nacionales movilizadas, retirado absolutamente e inválido relativo de la campaña del Pacífico, don Eduardo Pérez R., derecho a gozar de su pension de retiro militar como inválido absoluto, en vez de la de relativo de que actualmente disfruta.
