@@ -1,0 +1,1 @@
+Déjase sin efecto la designación del Coronel de Carabineros señor Sergio Contador Balmaceda como Miembro de la Tercera Comisión Legislativa, efectuada mediante resolución No.97 Ex., de esta entidad, de fecha 5 de agosto de 1986.
