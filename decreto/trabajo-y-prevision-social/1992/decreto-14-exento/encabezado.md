@@ -1,0 +1,6 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA EN DIAS QUE SEÑALA Y EXIME DE LA OBLIGACION DE USAR DISCO DISTINTIVO
+Núm. 14 exento.- Santiago, 19 de Junio de 1992.- Visto: lo establecido en los artículos 1° y 3° del decreto ley No. 799, de 1974, modificado por el DFL No. 12 (3345) de 1979, del Ministerio del Interior, lo dispuesto en el decreto supremo No. 1.407, de 1991, de Interior, lo solicitado por el Sr. Director Nacional del Servicio Nacional de Capacitación y Empleo; lo previsto en la resolución No. 55, de 24 de Enero de 1992, de la Contraloría General de la República, y
+Teniendo Presente:
+Que, la necesidad de supervisar los lugares de práctica de los participantes en los cursos correspondientes al programa de capacitación laboral de jóvenes, lo que normalmente debe efectuarse en horario de Lunes a Sábado desde las 9 horas y hasta pasadas las 22 horas, en atención a que por lo general se desarrollan en sectores apartados del radio central.
+Que, por lo anterior, se hace aconsejable que el vehículo cuya individualización se indicará sea eximido de las obligaciones contempladas en los artículos 1° y 3° del decreto ley No. 799, de 1974, relativo al uso de disco distintivo y a la prohibición de circular en días Sábado en la tarde, Domingo y festivos.
+Decreto:
