@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 1 de mayo de 2003 a don Oscar Navia Mancilla, Rut 6.148.712-3, Profesional grado 8° EU., a contrata, para que desempeñe la función de Tesorero Provincial de la Tesorería Provincial de San Felipe.
