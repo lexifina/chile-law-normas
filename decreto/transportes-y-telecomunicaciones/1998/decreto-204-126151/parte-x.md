@@ -1,0 +1,2 @@
+Agrégase en los artículos 53 y 57 del decreto supremo Nº 212, de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, después del punto (.) final que pasa a ser punto (.) seguido, la siguiente frase:
+''También podrá la autoridad antes aludida, para un uso más racional de las vías, determinar horarios para la circulación de los vehículos con que se prestan los mencionados servicios en los trazados que fije''.
