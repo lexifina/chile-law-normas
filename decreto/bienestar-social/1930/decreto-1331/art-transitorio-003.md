@@ -1,0 +1,1 @@
+Art. 3.o La proporción en que cada Caja contribuirá al pago de las sumas indicadas en la letra b) del artículo 1.o transitorio y en el artículo 2.o transitorio, será determinada por el Consejo de Previsión.

@@ -1,0 +1,3 @@
+Art. 1.o La suma de un millón trescientos quince mil quinientos pesos (1.315,500) que representa el pago durante los cinco meses del presente año, de los sueldos del personal consultado en la planta a que se refiere el párrafo IV del presente decreto, se deducirá en la forma siguiente:
+a) Seiscientos diez mil doce pesos cincuenta centavos ($ 610,012,50) del ítem 12/04/01, de la Inspección General del Trabajo "Sueldos fijos del personal"; y
+b) Setecientos cinco mil cuatrocientos ochenta y siete pesos cincuenta centavos ($ 705,487,50) de la suma que, en conformidad del artículo 2.o del decreto número 991, de 5 de junio último, depositará el Consejo de Previsión Social en la Contaduría del Ministerio de Bienestar Social.

@@ -1,0 +1,11 @@
+Núm. 1,331.- Santiago, 5 de Agosto de 1930.
+Teniendo presente:
+Que la organización dada a la Inspección General del Trabajo por el decreto orgánico del Ministerio de Bienestar Social, número 2,024, de 10 de Diciembre de 1927, no corresponde en la actualidad a las verdaderas necesidades del servicio;
+Que el decreto supremo número 991, de 5 de Junio próximo pasado, determinó la fusión del personal inspectivo de las Cajas de Seguro Obligatorio y de Previsión de Empleados Particulares, con el de la Inspección General del Trabajo, y entregó a esta repartición, la fiscalización de las leyes respectivas;
+Que por las razones anteriores es indispensable dotar al organismo superior de los servicios del Trabajo, de una constitución adecuada a las necesidades sociales que debe atender, en forma de que su estructura responda a las exigencias de fiscalización de las leyes sociales y al estudio de las materias que dicen relación con la aplicación de éstas mismas;
+Que, por otra, parte, las cuestiones de indemnización por tiempo servido antes de la vigencia de la Ley de Empleados Particulares son de carácter judicial y, por consiguiente, deben ser resueltas por los Tribunales del Trabajo, sin intervención de otra autoridad;
+Que hay conveniencia en otorgar a los Tribunales de Alzada potestad disciplinaria sobre los Juzgados del Trabajo de su jurisdicción, para obtener una correcta administración de justicia;
+Que, el decreto número 2,100, de 31 de Diciembre de 1927, estableció Tribunales de Alzada en cada Corte de Apelaciones y Juzgados del Trabajo en distintos puntos del país, los que nos son necesarios mantener en su totalidad, por su escaso movimiento, pudiendo también suprimirse algunos Tribunales de Alzada, ampliando la jurisdicción de otros, sin desmedro del buen servicio; y
+Visto lo dispuesto en el artículo 3.o del decreto del Ministerio del Interior número 3,010, de 30 de Junio próximo pasado; artículo 15, inciso b) y artículo 17 del decreto número 3.175, de 11 de Julio en curso del mismo Ministerio; y en la ley 4,795, de 24 de Enero último,
+Decreto:
+La Inspección General del Trabajo tendrá la siguiente organización y las facultades que se establecen, por el presente decreto:
