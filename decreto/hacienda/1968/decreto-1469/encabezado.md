@@ -1,1 +1,2 @@
-(sin texto)
+DECRETO N° 1.469, DE 26 DE JULIO DE 1968 MINISTERIO DE HACIENDA APRUEBA REGLAMENTO DE LA CORPORACION DE MAGALLANES (Publicado en el "Diario Oficial" N° 27.125, de 22 de agosto de 1968)
+Núm. 1.469.- Santiago, 26 de julio de 1968.- Visto lo dispuesto en los artículos 1° y 26° del la ley 16.813 y en uso de la facultad que me confiere el artículo 72°, N° 2, de la Constitución Política del Estado, DECRETO:
