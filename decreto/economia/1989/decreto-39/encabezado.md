@@ -1,0 +1,2 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION Núm. 39.- Santiago, 01 de Febrero de 1989.- Visto: Estos antecedentes; el oficio N° 8536400, del Instituto Nacional de Normalización; el DFL N° 1, de 1978, de Minería; el artículo 20° del Decreto Ley 3.001, de 1979, el Decreto Reglamentario de Minería N° 132, de 1979; y el artículo 32 N° 8 de la Constitución Política de la República,
+Decreto:
