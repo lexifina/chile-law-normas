@@ -1,0 +1,1 @@
+Artículo único.- Declárase que para los efectos del nombramiento dispuesto mediante el decreto supremo N.o 1.690, de 1973, no ha regido ni regirá la incompatibilidad prevista en el artículo 247 de la Ordenanza de Aduanas, en relación con el artículo 68 del mismo cuerpo legal.
