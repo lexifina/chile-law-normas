@@ -1,0 +1,3 @@
+1.- Créase en Viña del Mar el cargo de Archivero Judicial, para el servicio de la comuna que constituye el territorio jurisdiccional de los Juzgados de Letras de esa ciudad.
+2.- Fusiónase el cargo de Archivero Judicial que se crea por el Nº1 anterior, con el de Conservador de Viña del Mar, creado por ley Nº 18.776 y servido actualmente por doña Ana María Letelier Pérez.
+3.- La Corte de Apelaciones de Valparaíso, en coordinación con los Archiveros Judiciales de Viña del Mar y de Valparaíso, y en un plazo máximo de seis meses, dispondrá el traslado de los expedientes afinados y protocolos que correspondan, desde este último oficio al que se crea por este decreto.
