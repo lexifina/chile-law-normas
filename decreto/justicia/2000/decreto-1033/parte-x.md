@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Club de Automóviles Antiguos V Región. Chile'', con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de diciembre de 1999 y 26 de julio de 2000, otorgadas ante los notarios públicos de Valparaíso, doña Marcela Tavolari Oliveros, y don Marcos Díaz León, respectivamente.
