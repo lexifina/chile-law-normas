@@ -1,0 +1,6 @@
+ESTABLECE VEDA BIOLOGICA PARA EL RECURSO ANCHOVETA EN AREA Y PERIODO QUE INDICA
+Núm. 384 exento.- Santiago, 21 de agosto de 1998.- Visto: Lo informado por el Departamento de Pesquerías de la Subsecretaría de Pesca, en Memorándum Técnico Nº 43 de 20 de agosto de 1998; la comunicación previa al Consejo Zonal de Pesca de las I y II Regiones; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 654, de 1994, del Ministerio del Interior; la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando:
+Que atendida la evolución del proceso reproductivo de la especie Anchoveta (Engraulis ringens), se hace necesario establecer una veda biológica con el objetivo de reducir la mortalidad por pesca sobre el stock parental de dicha especie, durante el período de máxima intensidad del desove, en el área marítima comprendida entre el límite norte de la República y el límite sur de la II Región.
+Que esta medida de conservación se ha comunicado previamente al Consejo Zonal de Pesca de las I y II Regiones.
+D e c r e t o:
