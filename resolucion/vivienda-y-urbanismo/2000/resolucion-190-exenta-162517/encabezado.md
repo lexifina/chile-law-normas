@@ -1,5 +1,4 @@
 LLAMA A POSTULAR AL SISTEMA DE ASIGNACION DE VIVIENDAS SEGUN RESOLUCION Nº253 EXENTA, DE 1997
-(Resolución)
 Rancagua, 6 de marzo de 2000.- Con esta fecha se ha dictado la siguiente resolución:
 Núm. 190 exenta.- Vistos:
 a) El D.S. Nº62 (V. y U.) de 1984 y sus modificaciones que reglamentan el Sistema de Postulación, Asignación y Ventas de Viviendas destinadas a atender situaciones de marginalidad habitacional.
