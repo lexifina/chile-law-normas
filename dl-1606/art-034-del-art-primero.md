@@ -1,0 +1,1 @@
+Artículo 34°- No podrán continuar acogidos al régimen de tributación simplificada los vendedores o prestadores de servicios que, en razón de los factores señalados en el artículo 29°, les corresponda quedar afectos al sistema general del Impuesto al Valor Agregado.

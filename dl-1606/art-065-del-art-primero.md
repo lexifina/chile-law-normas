@@ -1,0 +1,2 @@
+Artículo 65°- Los contribuyentes sujetos al impuesto al valor agregado deberán, además, indicar en su declaración el monto total del crédito fiscal que tengan derecho a deducir del impuesto adeudado sobre sus operaciones. Esta declaración deberá ser presentada aun cuando el contribuyente, por aplicación de dicho crédito, no deba pagar suma alguna, en conformidad a las disposiciones del Reglamento.
+Las infracciones a las obligaciones contenidas en este artículo se sancionarán con las penas establecidas en el N° 1 del artículo 97° del Código Tributario.

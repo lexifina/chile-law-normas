@@ -1,0 +1,1 @@
+Artículo 42°- Las ventas de gas licuado de petróleo que realicen las empresas productoras quedarán afectas a la tasa de impuesto establecida en el Título II.

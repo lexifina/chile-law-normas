@@ -1,0 +1,2 @@
+Artículo 24°- Del crédito calculado con arreglo a las normas del artículo anterior, deberán deducirse los impuestos correspondientes a las cantidades recibidas en el mismo período por concepto de bonificaciones, descuentos y devoluciones, que los vendedores y prestadores de servicios hubieren a su vez rebajado al efectuar las deducciones permitidas en el artículo 21°.
+Por otra parte, deberá sumarse al crédito fiscal el impuesto que conste en las notas de débito recibidas y registradas durante el mes, por aumentos del impuesto ya facturado.
