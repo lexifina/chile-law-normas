@@ -1,0 +1,3 @@
+AUMENTA LA PLANTA PERMANENTE DE OFICIALES Y REDUCE LA PLANTA DE ALFERECES, SUBALFERECES Y CADETES DE LA FUERZA AEREA DE CHILE
+Por cuanto el Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
