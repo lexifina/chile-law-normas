@@ -1,0 +1,1 @@
+Artículo 3º.- Si la nave se encuentra en puerto nacional o en aguas interiores, sin haber dado cumplimiento a la obligación anterior, deberá abandonar las aguas de la República en el plazo que se le fije para el efecto por la Autoridad Marítima nacional.
