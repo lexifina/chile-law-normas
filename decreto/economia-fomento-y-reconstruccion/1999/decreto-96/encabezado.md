@@ -1,9 +1,0 @@
-APRUEBA FORMULAS TARIFARIAS DE AGUA POTABLE PARA LA EMPRESA AGUACOR S.A. POR AMPLIACION DE CONCESION EN EL SECTOR DENOMINADO CAMINO SAN PEDRO - CORONEL, VIII REGION
-Núm. 96.- Santiago, 4 de marzo de 1999.- Visto: Lo dispuesto en el artículo 15° del decreto con fuerza de ley Nº 382 de 1988; en el artículo 23° del decreto MOP Nº 121 de 1991; el decreto con fuerza de ley Nº 70 de 1988 del Ministerio de Obras Públicas y sus modificaciones contenidas en la ley Nº 19.549; el decreto supremo Nº 453 del 12 de diciembre de 1989, modificado por decreto Nº 109 del 10 de marzo de 1998, y el decreto supremo Nº 182 del 31 de marzo de 1995 todos ellos del Ministerio de Economía, Fomento y Reconstrucción, el artículo 10° de la ley Nº 10.336; la ley Nº 18.902, el decreto supremo Minecon Nº 513, de 23/08/95, y el Estudio Tarifario realizado por la Superintendencia de Servicios Sanitarios y estos antecedentes.
-Considerando:
-Que la Empresa de Servicios Sanitarios Aguacor S.A. solicitó una ampliación de su concesión para el sector denominado Camino San Pedro - Coronel, VIII Región.
-Que dicho sector, que se solicita en ampliación, tiene características de abastecimiento distintas a las de su actual concesión, por lo que no son aplicables las mismas tarifas vigentes para éste, según decreto Minecon Nº 513/95, publicado en Diario Oficial de 6/12/95.
-Que la Empresa de Servicios Sanitarios Aguacor S.A. debe tener un solo régimen tarifario que incluya el total de sus áreas de concesión en la respectiva región.
-Que, la Superintendencia de Servicios Sanitarios efectuó el análisis de las tarifas propuestas por Aguacor S.A. para su área de ampliación denominada ''Camino San Pedro - Coronel'', VIII Región.
-Que, por tratarse de una misma concesión y con un período tarifario en curso, el nuevo cálculo correspondiente al sector de la ampliación, debe ser fijado en carácter de complementario.
-D e c r e t o:
