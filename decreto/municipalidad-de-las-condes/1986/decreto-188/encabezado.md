@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES
+Núm.- 188.- Las Condes, 14 de Febrero de 1986.- Vistos y teniendo presente: la Ordenanza Local sobre Derechos Municipales vigente para el año 1986, aprobada por el Decreto Alcaldicio Secc. 1a. N° 71 de 22 de Enero de 1986, publicada en el Diario Oficial del 31 de Enero del mismo año; la Circular N° 1.100/239 de 04 de Febrero de 1986 de Intendencia Región Metropolitana que imparte instrucciones sobre derechos municipales; el art. 43 y demás pertinentes del DL 3.063 de 1979, sobre Rentas Municipales; y en uso de las facultades que me otorgan los arts. 12 y 13 del DL 1.289 Ley Orgánica de Municipios y Administración Comunal,
+Decreto:
