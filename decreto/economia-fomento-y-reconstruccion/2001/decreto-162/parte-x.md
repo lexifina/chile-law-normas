@@ -2,13 +2,17 @@
 a) Usuarios Finales
 a.1 Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL= CF x IN1
-a.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
+a.2 Cargo variable por consumo de agua potable en
+período no punta ($/m3): CVAP
 CVAP= CV1 x IN2 + CV4 x IN5
-a.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
+a.3 Cargo variable por consumo de agua potable en
+período punta ($/m3): CVAPP
 CVAPP= CV2 x IN3 + CV5 x IN6
-a.4 Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
+a.4 Cargo variable por sobreconsumo de agua potable en
+período punta ($/m3): CVAPP2
 CVAPP2= CV3 x IN4 + CV6 x IN7
-a.5 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
+a.5 Cargo variable por servicio de alcantarillado de
+aguas servidas ($/m3): CVAL
 CVAL= CV7 x IN8 + CV8 x IN9
 b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, a diciembre de 1998, son los indicados a continuación:
 Variable Definición Valor
@@ -38,21 +42,23 @@ IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, IN15:
 INi= ai x IIPC + bi x IIPMI + ci x IIPMN
 donde:
 IIPC : Indice del Indice de Precios al Consumidor,
-calculado como IPC/IPCo, en que IPC es el Indice
-de Precios al Consumidor, publicado por el INE e
-IPCo es el correspondiente a diciembre de 1998
-IPCo= 100.
+calculado como IPC/IPCo, en que IPC es el
+Indice de Precios al Consumidor, publicado
+por el INE e IPCo el correspondiente a
+noviembre de 1998 IPCo = 99,49.
 IIPMI : Indice del Indice de Precios al por Mayor de
-Productos Importados, calculado como IPMI/IPMIo,
-en que IPMI es el Indice de Precios al por Mayor
-de Productos Importados publicado por el INE e
-IPMIo el correspondiente a diciembre de 1998
-IPMIo= 132,75.
+Productos Importados calculado como
+IPMI/IPMIo, en que IPMI es el Indice de
+Precios al por Mayor de Productos Importados
+publicado por el INE e IPMIo el
+correspondiente a noviembre de 1998
+IPMIo = 132,76.
 IIPMN : Indice del Indice de Precios al por Mayor de
-productos Nacionales, calculado como IPMN/IPMNo,
-en que IPMN es el Indice de Precios al por Mayor
-publicado por el INE e IPMNo el correspondiente
-a diciembre de 1998 IPMNo= 142,94.
+Productos Nacionales, calculado como
+IPMN/IPMNo, en que IPMN es el Indice de
+Precios al por Mayor publicado por el INE e
+IPMNo el correspondiente a noviembre de 1998
+IPMNo = 143,96.
 A continuación se indican los valores de ai, bi y ci, para el respectivo INi.
 i ai bi ci
 1 0,225 0,447 0,328
@@ -117,15 +123,42 @@ de aguas servidas.
 Se cobrará CVAL pesos por metro cúbico
 facturado de agua potable, a los usuarios del
 servicio de alcantarillado de aguas servidas.
-El cargo CV8 se incrementará en 127,44 pesos
-por metro cúbico cuando la SISS apruebe el
-tratamiento de las aguas servidas y autorice al
-prestador para incrementar el cargo indicado.
-Cuando entre en operación la planta de
-tratamiento correspondiente al siguiente
-interceptor, el cargo CV8 se incrementará en el
-siguiente monto:
-. Interceptor Maipo $0,48
+El cargo CV8 se incrementará en
+"127,44 pesos * CT" por metro cúbico.
+Donde "CT" se especifica como:
+CT: Factor de grado de tratamiento de aguas
+servidas para la cuenca, constituida con
+las localidades que se indican a
+continuación en este mismo punto.
+El factor CT se determinará considerando la
+siguiente fórmula:
+CT = Sumatoria de los ''Tti''.
+TTi = Factor de prorrateo por cuenca para
+cada localidad por tratamiento de aguas
+servidas.
+La sumatoria anterior sólo incluirá los
+valores donde se realice tratamiento de aguas
+servidas.
+A continuación se indican los valores de los
+factores de prorrateo por cuenca por
+tratamiento de aguas servidas, para las
+respectivas localidades:
+Localidad Tti
+Santiago Poniente 0,0225
+Resto del Gran Santiago 0,9579
+Padre Hurtado-Santa Rosa 0,0015
+Malloco-Peñaflor 0,0047
+Talagante 0,0024
+El Monte-Lo Cachón 0,0008
+Melipilla 0,0032
+Pomaire 0,0002
+Curacaví 0,0009
+Buin-Maipo-Paine-Linderos-Alto Jahuel 0,0055
+San José de Maipo 0,0004
+El factor para el "Resto del Gran Santiago"
+fue determinado bajo el supuesto de que se
+realiza tratamiento de aguas servidas solo
+en el sector de "Santiago Poniente".
 2.5 Residuos Líquidos Industriales:
 Cobro por cada control directo
 Los valores y número máximo de muestras a
