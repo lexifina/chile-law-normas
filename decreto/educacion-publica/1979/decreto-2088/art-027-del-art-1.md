@@ -1,0 +1,1 @@
+Artículo 27º- El Ministerio de Educación, de acuerdo con los convenios y leyes en vigencia, convalidará los estudios realizados en el extranjero. Para tal efecto, los interesados deberán presentar los certificados correspondientes, debidamente legalizados.
