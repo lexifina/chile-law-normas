@@ -1,0 +1,1 @@
+ARTICULO 17. En los proyectos de obras nuevas y/o cambio de uso de todo o parte de un edificio, será necesario considerar los espacios para estacionamiento de vehículos de acuerdo a los estándares establecidos por el Plan Intercomunal de Santiago, en el D. S. Nº 54 de fecha 19 de Mayo de 1987.
