@@ -1,0 +1,1 @@
+Artículo único.- Renuévanse las facultades otorgadas al Presidente de la República en virtud del artículo 9° de la ley N° 18.845, por el plazo de un año, contado desde la entrada en vigencia de esta ley.
