@@ -1,1 +1,1 @@
-Artículo 8°: El Estado Mayor de la Defensa Nacional y DIFROL emitirán sus informes al Presidente de la República, los que tendrán el carácter de reservados, sin perjuicio de proceder ambas Instituciones en interconsulta.
+Artículo 8°: Recepcionaods todos los antecedentes, el Estado Mayor de la Defensa Nacional y DIFROL emitirán 1994, Art. sus informes dentro del plazo de quince días. Dichos, informes tendrán el carácter de reservados, sin perjuicio de proceder ambas instituciones en interconsulta.
