@@ -1,4 +1,0 @@
-Por resolución exenta No. 1.945 de fecha 11 de julio de 1989, de la Subsecretaría de Educación Pública, se aprobaron a contar del año 1989 los planes y programas de estudios de las carreras que se señalan, al término de las cuales se otorgarán los títulos que se indican, del Centro de Formación Técnica ECOM de Santiago, cuyo funcionamiento fue autorizado por Decreto Exento de Educación No. 45 de 1989, inscrito en el registro correspondiente bajo el No. 182: Carrera: Secretariado Computacional
-Título: Secretario (a) Computacional Carrera: Programación de Microcomputadores
-Título: Técnico en Programación de Microcomputadores Carrera: Programación de Computadores
-Título: Técnico Programador de Computadores Para optar al título técnico, los alumnos deberán aprobar todas las asignaturas del plan de estudio y cumplir con las normas de evaluación, promoción y titulación aprobadas por la citada resolución, para el centro mencionado.
