@@ -1,0 +1,1 @@
+Artículo Transitorio.- Mientras dure el receso de la Junta establecida en el artículo 4° del presente Reglamento, según lo previsto en el D.L. N° 49, de 1973, todas sus atribuciones y deberes residirán en el Alcalde de la Municipalidad de Santiago; y, por tanto, todas las menciones de dicha Junta en este texto, se entenderán referidas al Alcalde.
