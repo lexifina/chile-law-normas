@@ -1,0 +1,2 @@
+Artículo único Concédese por gracia a don Alejandro Alfonso Francisco Bolelli Escobar, una pensíón equivalente a un ingreso mínimo mensual debiendo considerarse que el monto del ingreso mínimo para estos efectos, es aquel a que hace referencia el inciso primero del artículo 5, de la Ley No.
+18.847, que se emplea para fines no remuneracionales. El gasto que demande el presente Decreto Supremo se imputará al Item "Jubilaciones, Pensiones y Montepíos", del Programa Operaciones Complementarias del Presupuesto Vigente del Tesoro Público.
