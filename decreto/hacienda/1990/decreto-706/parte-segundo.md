@@ -1,0 +1,1 @@
+Artículo segundo.- Los lugares especiales de almacenamiento fiscal a que se refiere el artículo primero estarán sujetos a la jurisdicción de la Aduana de Los Andes y se someterán a las normas legales y reglamentarias vigentes.
