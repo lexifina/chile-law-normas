@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Económico Social", que podrá usar también el nombre "O.N.G. CORPADIN", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 313, con fecha 15 de abril de 2002, y la escritura pública de fecha 8 de julio de 2002, otorgados ante el Notario Público de La Serena, don Jaime Morandé Miranda.
