@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, regístrese, en el Ministerio de Bienes Nacionales y publíquese en el Diario Oficial.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Francisco Vidal Salinas, Ministro de Defensa Nacional Subrogante.- Eduardo Dockendorff Vallejos, Ministro Secretario General de la Presidencia.- Jorge Rodríguez Grossi, Ministro de Economía y Energía.
+Lo que se transcribe para su conocimiento, Carlos Mackenney Urzúa, Subsecretario de Marina.
