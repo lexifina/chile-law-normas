@@ -1,0 +1,3 @@
+MODIFICA DECRETO ALCALDICIO No. 8.984 DE 1990
+Núm. 7.052. Valparaíso, 14 de Noviembre de 1991. Vistos: El Decreto Alcaldicio No. 8984, que aprobó la Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios, el Oficio No. 656, de 27 de Septiembre de 1991 de Fiscalía Municipal; el Acuerdo No. 134 de fecha 13 de Noviembre de 1991, del Consejo de Desarrollo Comunal de Valparaíso; la Ley 18.695, la Resolución 1.050 de 1980 de la Contraloría General de la República, el Decreto Supremo No. 223 de 1990 del Ministerio del Interior; y en mi calidad de Alcalde de Valparaíso,
+Decreto:
