@@ -1,0 +1,1 @@
+Artículo único.- Declárase parcialmente destruido el siguiente Registro del Conservador de Bienes Raíces de Quillota, "Registro de Propiedad correspondiente al segundo semestre de 1943, fojas 461 y 461 vuelta." El Conservador de Bienes Raíces de Quillota deberá agregar copia del presente decreto al final del Registro que se indica en el inciso precedente.
