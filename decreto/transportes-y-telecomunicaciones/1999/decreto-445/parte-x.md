@@ -1,0 +1,5 @@
+1. Modifícase la concesión de servicio público telefónico otorgada a la empresa Global Village Telecom (Chile) S.A., RUT Nº 96.722.730-7, con domicilio en calle Málaga Nº 50, segundo piso, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2. Autorízase a la concesionaria para instalar, operar y explotar un teléfono público y líneas de abonado en la localidad de Cerro Negro Valle del Río de Los Angeles, en reemplazo de la localidad de Arilague, ubicada en la V Región.
+3. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. El plazo para iniciar la construcción de las obras, para su término y el plazo para iniciar el servicio será el considerado en el decreto supremo Nº 372 de 1997, contados desde la publicación del presente decreto.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
