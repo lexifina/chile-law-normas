@@ -1,0 +1,5 @@
+APRUEBA ACUERDO ENTRE CHILE Y BRASIL POR NOTAS REVERSALES, SUSCRITO EN MONTEVIDEO EL 12 DE AGOSTO DE 1980, SOBRE REVISION DE LOS COMPROMISOS DERIVADOS DEL PROGRAMA DE LIBERACION DEL TRATADO QUE INSTITUYO LA ASOCIACION LATINOAMERICANA DE LIBRE COMERCIO (ALALC)
+Núm. 921.- Santiago, 14 de Octubre de 1980.- Visto: Lo dispuesto en los decretos leyes N°s. 1, 9 y 128, de 1973; 247 y 527, de 1974; en el decreto supremo del Ministerio de Relaciones Exteriores N° 269, que promulgó el Tratado que establece una Zona de Libre Comercio e instituye la Asociación Latinoamericana de Libre Comercio (ALALC), publicado en el Diario Oficial de 24 de Mayo de 1961; en el Protocolo modificatorio del Tratado de Montevideo, suscrito el 12 de Diciembre de 1969, y publicado en el Diario Oficial de 24 de Julio de 1973, y
+Considerando:
+Lo dispuesto en la resolución N° 1, adoptada por el Consejo de Ministros de Relaciones Exteriores de las Partes Contratantes del Tratado que instituyó la Asociación Latinoamericana de Libre Comercio (ALALC), que determina las bases sobre las cuales debe efectuarse la revisión de los compromisos derivados del programa de liberación de dicho Tratado,
+Decreto:
