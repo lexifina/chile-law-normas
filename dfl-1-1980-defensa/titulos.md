@@ -15,12 +15,10 @@ Párrafo 1° Disposiciones Generales
 Párrafo 2° Causales de Retiro
 A) Del Personal de Nombramiento Supremo
 B) Del Personal de Nombramiento Institucional
-C) Del Personal Femenino
-D) De los Profesones
 TITULO II De los Derechos de los Funcionarios
 CAPITULO 1° Derechos Económicos
 Párrafo 1° Disposiciones Generales
-Párrafo 2° De las Remuneraciones y Otros Beneficios
+Párrafo 2° De las Remuneraciones y otros Beneficios
 Párrafo 3° Casas Fiscales.
 Párrafo 3° Casas Fiscales.
 CAPITULO 2° Derechos Funcionarios
