@@ -1,0 +1,1 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de Valdivia, comuna de Valdivia, provincia de Valdivia, en conformidad a lo indicado en el plan seccional, planos códigos SEC-BA 01 y SEC-BA 02, denominado "Plan Regulador Comunal de Valdivia, Seccional Barrios Bajos", a escala 1:1.000, documento elaborado por la Dirección de Obras de la I. Municipalidad de Valdivia.
