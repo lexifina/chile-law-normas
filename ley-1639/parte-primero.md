@@ -1,0 +1,1 @@
+Artículo primero. Autorízase a la Municipalidad de Santiago para contratar, en licitacion pública, un empréstito que no exceda de ochocientos veintiocho mil seiscientos noventa i ocho pesos setenta i un centavos ($ 828 698,71) emitiendo bonos que ganen hasta 8 por ciento de interes al año i dos por ciento de amortizacion acumulativa, tambien anual.
