@@ -1,0 +1,1 @@
+Anótese, infórmese al Sr. Intendente Regional, publíquese en el Diario Oficial de la República, transcríbase a los Departamentos Municipales, archívese.- René Maturana Maldonado, Alcalde.- Gustavo Parraguez Galarce, Secretario.
