@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese, transcríbase a los departamentos municipales, Carabineros de Chile, Juzgado de Policía Local, Intendencia IX Región, Gobernación Provincial y Secretaría Ministerial de Transportes y Telecomunicaciones.- Carlos R. Barra Matamala, Alcalde.- Gladiela E. Matus Panguilef, Secretaria Municipal.
