@@ -1,0 +1,1 @@
+Derógase en el artículo 157 del Reglamento Complementario del DFL. Nº 1 de 1968, el requisito de "un año de desempeño como Comandante en Jefe de Fuerza Operativa, Escuadra o Zona Naval, o Jefe del Estado Mayor General de la Armada", para el ascenso al grado de Vicealmirante.
