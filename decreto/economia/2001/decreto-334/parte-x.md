@@ -2,17 +2,13 @@
 a) Fórmulas Tarifarias
 a.1 Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF x IN1
-a.2 Cargo variable por consumo de agua potable en
-período no punta ($/m3): CVAP
+a.2 Cargo variable por consumo de agua potable en período no punta ($/m3): CVAP
 CVAP = CV1 x IN2 + CV4 x IN5
-a.3 Cargo variable por consumo de agua potable en
-período punta ($/m3): CVAPP
+a.3 Cargo variable por consumo de agua potable en período punta ($/m3): CVAPP
 CVAPP = CV2 x IN3 + CV5 x IN6
-a.4 Cargo variable por sobreconsumo de agua potable
-en período punta ($/m3): CVAPP2
+a.4 Cargo variable por sobreconsumo de agua potable en período punta ($/m3): CVAPP2
 CVAPP2 = CV3 x IN4 + CV6 x IN7
-a.5 Cargo variable por servicio de alcantarillado
-de aguas servidas ($/m3): CVAL
+a.5 Cargo variable por servicio de alcantarillado de aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
 b) La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, al 31 de diciembre de 1999, son los indicados a continuación, para los grupos de etapas y sistemas que se señalan:
 b.1 Cargo Fijo
@@ -101,10 +97,7 @@ Variable Definición Valor
 CV8 Cargo variable por disposición
 de aguas servidas sin tratamiento 25,63
 c. Polinomios de Indexación
-IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10,
-IN11, IN12, IN13, IN14, IN15, IN16, IN17:
-polinomios de indexación de tarifas. Se calculan
-utilizando la siguiente fórmula general:
+IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, IN15, IN16, IN17: polinomios de indexación de tarifas. Se calculan utilizando la siguiente fórmula general:
 INi = ai x IIPC + bi x IIPMN + ci x IIPMI
 donde:
 IIPC : Indice del Indice de Precios al
@@ -173,8 +166,8 @@ Los Vilos
 Andacollo
 El Peñón
 Tongoy
-2 Elqui Guanaqueros
-Vicuña
+Guanaqueros
+2 Elqui Vicuña
 Peralillo
 Paihuano
 3 Limarí Ovalle
@@ -240,10 +233,8 @@ El cobro a realizar por cada proyecto revisado por el prestador y su correspondi
 Rango $/Empresa
 Valor mínimo a cobrar (caudal
 menor o igual a 30 M3/día) 114.509
-Valor medio a cobrar (caudal
-mayor a 30 M3 día y menor o
-igual a 200 229.018
-M3/día)
+Valor medio a cobrar (caudal mayor a 30 M3/día y menor o
+igual a 200 M3/día) 229.018
 Valor máximo a cobrar (caudal
 mayor a 200 M3/día) 313.394
 Los valores referidos a revisión de proyectos de Riles se indexarán por IN12, que corresponderá al definido en el punto 1 de este decreto.
