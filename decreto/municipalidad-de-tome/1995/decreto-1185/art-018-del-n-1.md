@@ -1,0 +1,2 @@
+Artículo 18°: No se permitirá la acumulación de escombros o materiales áridos en la vía pública, en cantidades que a solo juicio de la Dirección de Obras Municipales sean innecesarios, siendo responsabilidad del Contratista su oportuno y diligente retiro. Se entenderá por lo tanto que no se permitirá el uso de estos materiales como elementos de contención o señalización de trabajos en la vía.
+En el intertanto deberá cuidar que el material esté siempre dentro de cercos rígidos y ciegos que eviten el esparcimiento del material fuera del área de trabajo.

@@ -1,0 +1,2 @@
+Artículo 12°: Toda ocupación de vía pública deberá contar con las señalizaciones, áreas restringidas, de seguridad y demás consideraciones que fija el Decreto Supremo N° 63 de 1986 del Ministerio de Transporte y Tránsito Público, "Señalización y medida de seguridad cuando se efectúen trabajos en la vía pública" y corresponderá al Contratista garantizar su correcto y permanente cumplimiento.
+Además, para los trabajadores se deberá considerar los elementos de seguridad y distintivos que corresponda para su protección personal.

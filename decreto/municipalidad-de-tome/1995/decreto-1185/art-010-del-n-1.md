@@ -1,0 +1,2 @@
+Artículo 10°: Quedarán exentos del pago de estos derechos las siguientes Instituciones: Cuerpo de Bomberos, Juntas de Vecinos, Clubes Deportivos, Carabineros de Chile, Investigaciones de Chile, Armada de Chile, Sindicatos, Asociaciones Gremiales, Cruz Roja, Asilos de Ancianos, Hogares de Menores e Iglesias.
+El Alcalde podrá eximir de estos pagos a particulares que lo soliciten, previo informe técnico y/o socioeconómico extendido por las Direcciones Municipales respectivas y a organizaciones sociales que lo soliciten, previa calificación y acuerdo del Concejo Municipal.
