@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar del 02 de Diciembre de 1991, la renuncia voluntaria presentada por don Pablo Piñera Echenique, a su cargo de Subsecretario de Hacienda.
+2°.- Nómbrase a contar del 02 de Diciembre de 1991, a don Jorge Horacio Rodríguez Grossi, en el cargo de Subsecretario de Hacienda, quien por razones impostergables de buen servicio deberá asumir sus funciones a contar de la fecha antes citada.
