@@ -1,1 +1,0 @@
-Artículo primero.- Durante los dos primeros años de vigencia del presente reglamento, los establecimientos mencionados deberán adecuarse a los nuevos requisitos que fueren exigibles en virtud de este decreto para efectos de su clasificación, calificación y registro.
