@@ -1,0 +1,2 @@
+Artículo 7°.- En tanto no se efectúe la modificación correspondiente al título final de la Ley N° 18.700, Orgánica Constitucional sobre Votaciones Populares y Escrutinios, y sus modificaciones, sobre distritos electorales y circunscripciones senatoriales, continuará vigente para todos los efectos legales su actual conformación territorial.".
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.

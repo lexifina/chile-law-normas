@@ -1,0 +1,1 @@
+Artículo 1°.- Para los efectos de lo dispuesto en el artículo 12 de la Ley N° 18.695, y las disposiciones pertinentes del decreto Ley N° 3.063, de 1979, Ley de Rentas Municipales, entiéndase incluida en los coeficientes de distribución la comuna de Concón, a contar del 1 de enero de 1996.
