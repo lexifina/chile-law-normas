@@ -1,0 +1,4 @@
+Establécese, por esta vez, el siguiente orden de subrogancia de la señora Subsecretaria de Bienes Nacionales, en los días que en cada uno de ellos se indica:
+- Sebastián Infante de Tezanos Pinto, Jefe de la División de Bienes Nacionales, Grado 3° E.U.R., de la Planta de Directivos, del Ministerio de Bienes Nacionales, con residencia en Santiago, a contar desde el 19 y hasta el 28 de enero de 2000.
+- Marisol Aravena Puelma, Jefe de la División de Constitución de la Propiedad Raíz, Grado 3° E.U.R., de la Planta de Directivos, del Ministerio de Bienes Nacionales, con residencia en Santiago, a contar desde el 1 y hasta el 14 de febrero de 2000, ambas fechas inclusive.
+Una vez cumplidas éstas, el D.S. N°498, de fecha 26 de julio de 1999, seguirá vigente en todas sus partes, para todos los efectos legales.
