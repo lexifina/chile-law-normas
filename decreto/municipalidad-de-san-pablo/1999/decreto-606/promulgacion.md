@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, archívese y transcríbase el presente decreto a los departamentos Municipales, Dirección de Administración y Finanzas, Tesorería Municipal.- Omar Alvarado Agüero, Alcalde.- José Solís González, Secretario Municipal.
