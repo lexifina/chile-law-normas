@@ -1,0 +1,1 @@
+Cuarto: La custodia de los actos, documentos y antecedentes señalados precedentemente será de responsabilidad de la Dirección o Unidad del Ministerio del cual hayan emanado o ante la cual hayan sido presentados, o bien de la Dirección o Unidad que esté a cargo de su tramitación.
