@@ -1,0 +1,1 @@
+Artículo 35º. El traslado de las especies hidrobiológicas y material de alto riesgo a las plantas de procesamiento o reductoras deberá realizarse según las disposiciones para el transporte que se señalan en este Reglamento.

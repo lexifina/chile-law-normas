@@ -1,0 +1,1 @@
+Artículo 16º. El Servicio deberá emitir informes semestrales en base al análisis de los datos y resultados obtenidos a través de la aplicación de los programas sanitarios específicos que se hubieren dictado, los que serán remitidos a la Subsecretaría.

@@ -1,0 +1,1 @@
+Artículo 46º. El Servicio podrá fiscalizar e inspeccionar la condición sanitaria de las especies hidrobiológicas importadas al momento de recepción. Asimismo, adoptará las medidas necesarias para asegurar la mantención de las condiciones sanitarias durante el transporte y a su llegada al destino final.

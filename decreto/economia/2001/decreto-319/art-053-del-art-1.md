@@ -1,0 +1,1 @@
+Artículo 53º. El Servicio podrá solicitar información respecto del transporte de especies hidrobiológicas vivas o muertas, de muestras, de material patológico o de productos biológicos que se realicen en el territorio nacional.
