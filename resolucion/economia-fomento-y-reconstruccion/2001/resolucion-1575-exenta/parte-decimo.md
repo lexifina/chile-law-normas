@@ -1,0 +1,2 @@
+Décimo.- La apertura se desarrollará en dos etapas; en primer término se procederá a la apertura del Sobre N°1 y se constatará la presencia de la documentación requerida. Corresponderá enseguida abrir el Sobre N°2, sólo de las Entidades Auditoras postulantes que hayan cumplido con la documentación exigida en el Sobre N°1.
+Las Entidades Auditoras que hayan cumplido con la presentación de los documentos y antecedentes solicitados en las Bases de la Licitación pasarán a la etapa de selección final.
