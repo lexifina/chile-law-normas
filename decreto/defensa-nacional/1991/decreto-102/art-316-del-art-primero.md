@@ -1,0 +1,1 @@
+ART. 316.- Para su construcción, cálculo de la capacidad cúbica, número de personas autorizadas y el equipo que deben poseer los botes salvavidas, se tendrán presente las disposiciones establecidas en el Convenio Para la Seguridad de la Vida Humana en el Mar, vigente en el país.

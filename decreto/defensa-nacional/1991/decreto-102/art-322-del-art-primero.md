@@ -1,0 +1,1 @@
+ART. 322.- En las naves de pasajeros se efectuarán llamadas a la tripulación, para realizar ejercicios relativos a los botes y de lucha contra incendios, una vez por semana. A lo menos, una de las llamadas deberá realizarse cuando el buque salga del primer puerto desde donde se inicie el viaje.
