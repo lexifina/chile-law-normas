@@ -1,5 +1,4 @@
-MODIFICA RESOLUCION N° 1465 DEL 29 DE JUNIO DE 1981 Y ESTABLECE REGULACIONES
-PARA LA INTERNACION DE ESTACAS DE SALIX SPP
+MODIFICA RESOLUCION N° 1465 DEL 29 DE JUNIO DE 1981 Y ESTABLECE REGULACIONES PARA LA INTERNACION DE ESTACAS DE SALIX SPP
 Santiago, 26 de Junio de 1992.- Hoy se resolvió lo que sigue:
 Núm. 1.142 exenta.- Visto: Lo dispuesto en el Decreto Ley No. 3.557 de 1980, sobre Protección Agrícola, la Resolución No. 39 de 1981, que delega facultades al Director de División de Protección Agrícola del Servicio Agrícola y Ganadero, la Resolución No. 350 de 1981 que establece normas para el ingreso de mercaderías peligrosas y la Resolución No. 1465 de 1981 que prohíbe la internación de mercaderías peligrosas para los vegetales que se indican, todas del Servicio Agrícola y Ganadero.
 Considerando:
