@@ -1,0 +1,2 @@
+Artículo único.- Apruébase, con carácter indicativo, el volumen 3, denominado "Recomendaciones para el Diseño de Elementos de Infraestructura Vial Urbana", del Manual de Vialidad Urbana.
+Las recomendaciones del texto que se aprueba deberán tenerse presente en tal carácter y si procedieren, en todas las obras viales urbanas que se contraten, aprueben, supervisen o ejecuten por el Ministerio de Vivienda y Urbanismo, los servicios de vivienda y urbanización, las municipalidades y, en general, por todo otro organismo público o privado que desarrolle alguna de dichas actuaciones.
