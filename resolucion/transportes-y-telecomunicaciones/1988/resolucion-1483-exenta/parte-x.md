@@ -1,0 +1,1 @@
+1. Solicítese a la Casa de Moneda de Chile, un tercer aumento de tirada de 4.000.000 sellos postales ordinarios "Isla de Pascua" de $ 20, conforme a las características señaladas en el punto 1 de la resolución exenta N° 400 de 1988, de la Empresa de Correos de Chile.
