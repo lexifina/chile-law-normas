@@ -1,0 +1,1 @@
+ARTICULO UNICO. Concédese a doña Carolina Larenas Pradel, hija de don Adolfo Larenas i nieta del teniente-coronel don Manuel Larenas, una pension de seiscientos pesos anuales, de que disfrutará en conformidad a la lei de montepío militar.
