@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a todas las Direcciones Municipales, remítase copia a la Intendencia Región Metropolitana, publíquese en el Diario Oficial y archívese.- Dr. Roberto Sepúlveda Hermosilla, Alcalde.- Alejandro Robles Squella, Secretario Municipal.
