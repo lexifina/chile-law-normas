@@ -1,0 +1,1 @@
+Artículo 5º.- Las normas generales sobre consolidación de estados financieros que corresponda dictar a la Superintendencia, en virtud de lo señalado en el artículo 81 de la Ley General de Bancos y en uso de sus facultades, deberán entrar en vigencia dentro del plazo de 180 días, contado desde la fecha de publicación de esta ley.
