@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Corporación Educacional Colegio Inglés", con domicilio en la provincia de Antofagasta, Segunda Región.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos de que dan testimonio las escrituras públicas de fechas 14 de Agosto de 1975 y 10 de Abril de 1978, otorgadas ante los notarios públicos de Antofagasta don Norman Cruz Barrios y don Juan Sigile Mazzalin, este ultimo interino.
+3.- La corporación, cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
