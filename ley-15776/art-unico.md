@@ -1,0 +1,2 @@
+Artículo único.- Auméntase, por gracia, a la suma de Eº 40 (cuarenta escudos) mensuales, la pensión de que actualmente disfrutan doña Blanca Turrieta Martínez viuda de Vega y doña Zulema Vega Turrieta, en virtud de la ley número 12.771, de 25 de Noviembre de 1957, con derecho de acrecer entre ellas.
+El mayor gasto que demande el cumplimiento de la presente ley se imputará al ítem de pensiones del presupuesto del Ministerio de Hacienda.
