@@ -1,0 +1,4 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA DE CHILE LA NORMA TECNICA QUE INDICA
+Santiago, 13 de febrero de 2004.- Hoy se decretó lo que sigue:
+Núm. 43.- Visto: Lo solicitado por el Instituto Nacional de Normalización por carta Nº 3000-0019-04, de 27 de enero de 2004; el oficio Ord. Nº 694, de 6 de marzo de 2003, del Jefe del Departamento de Comercio Exterior (S) del Ministerio de Economía, Fomento y Reconstrucción; el oficio SCT:462, de fecha 26 de agosto de 2003, de la Subdivisión Control Técnico de Obras de la Contraloría General de la República; el ordinario Nº 47, de 6 de febrero de 2004, del Jefe de la División Técnica de Estudio y Fomento Habitacional del Minvu; el artículo 13º, letra c), del DL Nº 1.305 de 1976, y el artículo 3º, incisos quinto y sexto del DFL Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones,
+Decreto:
