@@ -1,0 +1,1 @@
+Art. 7º Regirán en lo demás para la inscripción de la prenda industrial, todas las disposiciones del decreto supremo reglamentario del Conservador, de 24 de Junio de 1857, en cuanto no fueren contrarias a las del presente Reglamento.
