@@ -1,0 +1,6 @@
+Introdúcense las siguientes modificaciones al decreto supremo N° 173, de 1985, del Ministerio de Agricultura que fijó el reglamento de la Ley N° 18.450:
+1.- Reemplázase las letras d) y e) del artículo 1° por las siguientes:
+"d) Inversiones en equipos y elementos de riego mecánico son los desembolsos por concepto de adquisición de equipos y elementos de riego mecánico, su instalación y montaje. El valor de dichas inversiones incluirá los costos de preparación del proyecto, de supervisión de la ejecución de la obra y los gastos generales, costos que, en conjunto no podrán exceder del 20% del valor total de la inversión".
+"e) Obras de riego: son las obras necesarias para la captación, derivación, conducción, acumulación, regulación, puesta en riego, distribución y evacuación de excedentes de las aguas de regadío como asimismo, las destinadas a mejorar la eficiencia de riego".
+2.- Sustitúyese el inciso segundo del artículo 16 por el siguiente:
+"No obstante lo dispuesto en el artículo 15, quienes participen en los concursos a que llame la Comisión, podrán iniciar las obras proyectadas, con anterioridad a la conclusión de los mismos y de la fecha de emisión del certificado de bonificación, sin perjuicio de atenerse a los resultados del concurso".
