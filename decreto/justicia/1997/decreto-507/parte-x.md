@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Metalurgia y Materiales", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública de fecha 29 de octubre de 1996, otorgada ante el Notario Público de Santiago, don Hugo Bertolotto Norero, suplente de don Eduardo Pinto Peralta.
