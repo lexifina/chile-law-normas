@@ -1,0 +1,1 @@
+Artículo único . Concédese un suplemento de sesenta mil pesos ($ 60,000) al ítem 2,938 de la partida 81 del presupuesto del Interior, destinado a la compra de materiales telegráficos, fletes, construcciones i reparaciones de líneas i pago de jornales.
