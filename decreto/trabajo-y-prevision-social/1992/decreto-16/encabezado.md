@@ -1,0 +1,2 @@
+APRUEBA AMPLIACION Y RENOVACION DE CONVENIO ENTRE LA SUBSECRETARIA DEL TRABAJO Y EL SERVICIO NACIONAL DE CAPACITACION Y EMPLEO
+Núm. 16.- Santiago, 27 de enero de 1992.- Vistos: Lo dispuesto en los artículos 32 N° 8 y 35 de la Constitución Política de la República de Chile, en la Ley N° 18.575, en la Ley N° 19.103, en el Decreto con Fuerza de Ley N° 1 de 1989 y N° 1 de 196, y en el Decreto Supremo N° 146 de 1989, todos del Ministerio del Trabajo y Previsión Social, y Resolución N° 1.050 de 1980, de la Contraloría General de la República, Decreto:
