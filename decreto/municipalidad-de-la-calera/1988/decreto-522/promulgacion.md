@@ -1,0 +1,1 @@
+Anótese, infórmese a la Intendencia Regional de Valparaíso, a la Gobernación Provincial de Quillota. Publíquese en el Diario Oficial de la República. Transcríbase a los Departamentos de Finanzas, Control, Transito y Transporte Público y Jurídico y archívese.- Osvaldo R. Burgos Aguilera, Alcalde.- Juan Fco. Rivera Durán, Secretario Municipal y Alcaldia.
