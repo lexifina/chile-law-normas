@@ -1,0 +1,1 @@
+Art. 2.o Se autoriza al Presidente de la República para que invierta hasta la suma de cincuenta mil pesos ($ 50,000) en los gastos de instalación, arriendo de locales, etc.; de la Corte de Apelaciones de Valparaiso y de los Juzgados de Letras que se crean por la presente lei".
