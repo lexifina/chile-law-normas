@@ -1,0 +1,8 @@
+Artículo único.- Modifícase el artículo 1° del D.S.
+N° 683, de 1992, del Ministerio de Economía, Fomento y Reconstrucción, que fija la nominación de los miembros titulares y suplentes del Consejo Zonal de Pesca de la XII Región y Antártica Chilena, de conformidad al artículo N° 152, de la Ley General de Pesca y Acuicultura, en los numerales de aquél que a continuación se señala:
+a) Numeral I. El cargo de Consejero titular que la Ley General de Pesca y Acuicultura asigna al Secretario Regional Ministerial de Planificación y Cooperación, será ejercido por la persona que ocupe dicha calidad en la XII Región y suplido por el funcionario que según la ley corresponda.
+b) Numeral II. El cargo de Consejero titular que la Ley General de Pesca y Acuicultura asigna al Secretario Regional Ministerial de Economía, Fomento y Reconstrucción, será ejercido por quien ocupa dicha calidad en la XII Región y suplido por el funcionario que según la ley corresponda.
+c) Numeral IV N° 1. El cargo de los
+representantes de los Armadores Industriales, será ejercido en calidad de titular por don Jorge Baeza Concha y en calidad de suplente por don Salvador Villanueva Fernández.
+d) Numeral V N° 2. El cargo de representante de los tripulantes de naves especiales será ejercido por don Fernando Urrutia Bórquez en calidad de titular y por don José Hernández Villarroel en calidad de suplente.
+e) Numeral VI. El cargo de representante de las entidades jurídicas sin fines de lucro será ejercido en calidad de titular por don Eliecer Bahamóndez Mansilla y en calidad de suplente por don Juan Manuel Draguicevic Pérez.
