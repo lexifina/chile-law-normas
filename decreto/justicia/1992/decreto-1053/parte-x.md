@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Comunidad de Propietarios del Conjunto Habitacional Siete Hermanas", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio la escritura pública, de fecha 29 de abril de 1991, otorgada ante el Notario Público de Viña del Mar, doña María Soledad Parra Aspee, suplente de doña Eliana Gervasio Zamudio.
