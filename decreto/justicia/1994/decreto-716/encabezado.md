@@ -1,0 +1,8 @@
+APRUEBA ACUERDO DE DISOLUCION Y CANCELA PERSONALIDAD
+JURIDICA A "CORPORACION DE CLUB ESPAÑOL DE VALPARAISO"
+Santiago, 6 de Mayo de 1994.- Hoy se decretó lo que sigue:
+Núm. 716.-
+_______________________________________________________
+| NOTA: VER DIARIO OFICIAL N° 34.904 DEL DIA SABADO |
+| 02 DE JULIO DE 1994, PAGINA 3. |
+|_____________________________________________________|
