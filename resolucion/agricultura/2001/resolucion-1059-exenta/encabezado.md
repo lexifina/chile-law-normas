@@ -1,0 +1,7 @@
+PROHIBE EL USO DE CAMPOS DE PASTOREO DE CORDILLERA POR EL PERIODO QUE INDICA
+Núm. 1.059 exenta.- Temuco, 14 de septiembre de 2001.- Vistos: Lo dispuesto en los artículos 8º y siguientes del DFLRRA Nº 16 de 1963, sobre Sanidad y Protección Animal; el artículo 12 del decreto supremo Nº 46 de 1978, del Ministerio de Agricultura, modificado por el decreto supremo Nº 142 del mismo origen; artículo 8º de la ley Nº 18.755 de 1989, Orgánica del Servicio Agrícola y Ganadero;
+Considerando:
+1.- Que el uso indiscriminado de campos de pastoreo de cordillera, constituye un alto riesgo de introducción de enfermedades exóticas y emergentes al territorio nacional.
+2.- Que el decreto de Agricultura Nº 142 de 1984, que modificó el art. 12 del decreto de Agricultura Nº 46 de 1978, y el art. 8º de la ley Nº 18.755, faculta a los Directores Regionales del Servicio para disponer el despoblamiento de animales biungulados en las zonas de su jurisdicción que considere expuestas a riesgo de contagio y la prohibición de ingreso en ellas de tales animales, sin perjuicio de prohibir o restringir el transporte de animales, productos y especies que puedan ser vehículo de contagio de la fiebre aftosa y establecer barreras en caminos y vías públicas.
+3.- Que atendida la situación epizootiológica que presentan los países limítrofes, resulta del todo conveniente hacer uso de las facultades señaladas en el considerando anterior.
+R e s u e l v o:
