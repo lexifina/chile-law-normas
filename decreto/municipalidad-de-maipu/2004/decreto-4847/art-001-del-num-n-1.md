@@ -1,0 +1,1 @@
+Artículo 1: Se entenderá por Feria de las Pulgas de la Comuna de Maipú al pequeño comercio ejercido generalmente a continuación o anexa a una Feria Libre, debidamente autorizada en Bien Nacional de Uso Público, que cumpla con las características y obligaciones establecidas en la presente Ordenanza.

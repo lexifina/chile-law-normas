@@ -1,0 +1,1 @@
+Artículo 9: La mantención y aseo del lugar de funcionamiento de este tipo de feria, será de responsabilidad de los permisionarios, los cuales a través de sus organismos de representación deberán organizarse para cumplir con esta obligación.
