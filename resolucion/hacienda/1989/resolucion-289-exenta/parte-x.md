@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Manuel Fernando Allendes Pulgar, RUT: 7.845.170-K, grado 10 EU., Nivel II Escalafón de Abogados, para que se desempeñe como Abogado Provincial en las Provincias de Linares y Cauquenes, pertenecientes a la VII Región.
