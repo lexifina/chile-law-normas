@@ -1,0 +1,1 @@
+Acéptase, a contar del 19 de Marzo de 1990, la renuncia voluntaria presentada por don Sergio Antonio Espinaza Urriola (RUT No. 6.021.888-9) al cargo de Secretario Regional Ministerial, Nivel II, Grado 6° E.U.R. del Escalafón de Directivos del Ministerio de Bienes Nacionales, con residencia en Punta Arenas.
