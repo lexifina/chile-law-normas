@@ -1,0 +1,1 @@
+Artículo único.- Asciéndese, por gracia, en la Reserva de la Fuerza Aérea de Chile, al Teniente de Reserva, de Armas, Técnico, don Roberto Fuentes Morrison, al grado de Comandante de Escuadrilla, en mérito de los relevantes servicios prestados a la Institución.
