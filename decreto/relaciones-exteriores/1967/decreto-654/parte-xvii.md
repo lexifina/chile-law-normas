@@ -1,0 +1,5 @@
+Artículo XVII Denuncias
+1.-Cualquiera de los Gobiernos contratantes podrá denunciar la presente Convención en todo momento, dando aviso por escrito al Gobierno de los Estados Unidos Mexicanos. La denuncia tendrá efecto, inclusive por lo que a las cuotas se refiere, un año después del recibo de la notificación respectiva por el Gobierno de México.
+2.-Si como resultado de denuncias simultáneas o sucesivas el número de Gobiernos Contratantes se reduce a tres, la Convención dejará de tener efecto desde la fecha en que, de acuerdo con las disposiciones del párrafo precedente, la última de dichas denuncias tenga efecto.
+3.-El Gobierno de los Estados Unidos Mexicanos notificará a todos los Gobiernos Americanos las renuncias y las fechas en que comiencen a tener efecto.
+4.-Si la Convención dejare de tener vigencia según lo dispuesto en el párrafo segundo del presente artículo el Gobierno de los Estados Unidos Mexicanos notificará a todos los Gobiernos Americanos la fecha en que la misma cese en sus efectos.
