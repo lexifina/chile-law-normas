@@ -1,0 +1,2 @@
+ARTICULO V
+El presente Tratado será ratificado según las prescripciones legales de cada Alta Parte Contratante y entrará en vigor quince días después de la fecha del canje de las ratificaciones. Regirá por el plazo de un año, contado desde la fecha de su entrada en vigencia, y se entenderá prorrogado por períodos iguales, a menos que sea denunciado por una de las Altas Partes Contratantes tres meses antes de su expiración.
