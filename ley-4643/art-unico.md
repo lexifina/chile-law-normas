@@ -1,0 +1,2 @@
+Artículo único. Concédese, por el plazo de diez años, a la señora María Isabel Gabler de Fox, madre política del teniente en el arma de aviación, don Carlos Fox Stevens, muerto en acto del servicio el 8 de Septiembre de 1928, una pensión de gracia de diez mil pesos ($ 10,000) anuales.
+El gasto que demanda la aplicación de la presente ley, se cargará a la partida 09-21/04 del Presupuesto de Guerra vigente.
