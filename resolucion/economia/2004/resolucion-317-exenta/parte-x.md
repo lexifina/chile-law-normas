@@ -18,13 +18,12 @@ c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesa
 a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 3.200 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 2.560 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
 - 640 toneladas a ser capturadas en el periodo comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
-b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Unico 10.04.214: 398 toneladas anuales las que se fraccionarán de la siguiente manera:
-- 318 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
-- 80 toneladas a ser capturadas en el periodo comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
-c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-230 toneladas anuales las que se fraccionarán de la siguiente manera:
-- 184 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
-- 46 toneladas a ser capturadas en el periodo comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
+b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Unico 10.04.214: 599 toneladas anuales las que se fraccionarán de la siguiente manera:
+- 479 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
+- 120 toneladas a ser capturadas en el período comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
+c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 29 toneladas anuales las que se fraccionarán de la siguiente manera:
+- 23 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
+- 6 toneladas a ser capturadas en el período comprendido entre el 1º de agosto y el 31 de diciembre de 2004".
 B) Pesquería artesanal de Sardina común
 1. Area Norte de la X Región, comprendida entre el límite norte de la X Región y el paralelo 40º 14' L.S.:
 a) Asociación de Armadores Cerqueros de Valdivia Acerva A.G., Registro de Asociaciones Gremiales 207-10: 27.640 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -44,13 +43,12 @@ c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesa
 a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 5.912 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 4.730 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
 - 1.182 toneladas a ser capturadas en el periodo comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
-b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Unico 10.04.214: 949 toneladas anuales.
-- 759 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
-- 190 toneladas a ser capturadas en el periodo comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
-c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-246 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 197 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
-- 49 toneladas a ser capturadas en el periodo comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
+b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Único 10.04.214: 1.163 toneladas anuales.
+- 931 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
+- 232 toneladas a ser capturadas en el período comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
+c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 32 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 25 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de julio de 2004.
+- 7 toneladas a ser capturadas en el período comprendido entre el 1º de agosto y el 31 de diciembre de 2004.
 C) Pesquería artesanal de Jurel
 1. Area Norte de la X Región, comprendida entre el límite norte de la X Región y el paralelo 40º14' L.S.:
 a) Asociación de Armadores Cerqueros de Valdivia Acerval A.G., Registro de Asociaciones Gremiales 207-10: 1.305 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -80,8 +78,7 @@ b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registr
 - 12 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 30 de junio de 2004.
 - 12 toneladas a ser capturadas en el periodo comprendido entre el 1º de julio y el 30 de septiembre de 2004.
 - 47 toneladas a ser capturadas en el periodo comprendido entre el 1º de octubre y el 31 de diciembre de 2004.
-c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-702 toneladas anuales.
+c) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 702 toneladas anuales.
 - 281 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2004.
 - 70 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 30 de junio de 2004.
 - 70 toneladas a ser capturadas en el periodo comprendido entre el 1º de julio y el 30 de septiembre de 2004.
