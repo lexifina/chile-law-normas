@@ -1,0 +1,1 @@
+Artículo único.- Deróganse a contar del 18 de Marzo de 1985 las resoluciones ministeriales de Educación No. s 400 y 531 ambas de 1983, que delegaron diversas funciones y materias respectivamente, en el Jefe de la Oficina de Racionalización y Computación Electrónica de la Secretaría y Administración General del Ministerio de Educación Pública.
