@@ -1,0 +1,1 @@
+Artículo 2º.- El interesado en obtener patente de alcoholes deberá cumplir, además con las normas sanitarias que para cada caso indique el Servicio de Salud Metropolitano del Ambiente y las normas de la Ordenanza Local sobre Plan Regulador.
