@@ -1,0 +1,1 @@
+Artículo l°.- En las provincias afectadas por el terremoto del 24 de Enero de 1939, las rentas de arrendamiento de propiedades o locales destinados también a la industria y al comercio, se sujetarán a las disposiciones de esta ley.
