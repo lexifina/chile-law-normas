@@ -1,0 +1,1 @@
+Artículo 24º.- En las embarcaciones de supervivencia y en las áreas cercanas a ellas, deberá haber carteles o información respecto al modo de operar las embarcaciones y sus dispositivos, para lo cual se deben utilizar los signos recomendados por la O.M.I.

@@ -1,0 +1,1 @@
+Artículo 48º.- Salvo disposición expresa en contrario, las exigencias del presente Reglamento se aplicarán a todas las naves cuya construcción se inicie a contar de la fecha de vigencia del presente Reglamento o con posterioridad.

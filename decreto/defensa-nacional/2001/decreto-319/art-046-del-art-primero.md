@@ -1,0 +1,1 @@
+Artículo 46º.- Las naves que no cumplan con lo dispuesto en el presente Reglamento, y por ende no aprueben la inspección de cargos, quedarán con el zarpe suspendido, hasta que sus propietarios, armadores o agentes, subsanen las deficiencias observadas por el inspector designado por la Autoridad Marítima.
