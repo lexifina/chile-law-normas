@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Parques para Chile" que podrá usar también el nombre "Parques para Chile-Red Centro-Norte-Sur", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de diciembre de 2002 y 13 de octubre de 2003, otorgadas en la Notaría Pública de Valdivia, de doña Carmen Podlech Michaud.
