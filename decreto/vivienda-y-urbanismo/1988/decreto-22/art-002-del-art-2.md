@@ -1,0 +1,1 @@
+ARTICULO 2 .-El área territorial del "Seccional San Miguel" está definida por la poligonal cerrada que une los puntos 1-2-3-4-1 graficados en el Plano SSM 87/1 correspondiente al área comprendida entre el FF.CC. de Circunvalación por el Norte, la Avda. Santa Rosa por el Oriente, el Callejón Lo Ovalle por el Sur y Avda. José Joaquín Prieto por el Poniente.

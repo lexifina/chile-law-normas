@@ -1,0 +1,2 @@
+ARTICULO 19.-Los límites de las zonas son los graficados en el plano S.S.M. 87/1.
+Cuando una zona corresponda a una franja que enfrente a una o más vías, se entenderá que ésta se conforma por los predios que a la fecha de vigencia del presente Plan Regulador enfrentan a la o las vías indicadas, en los costados y tramos que se grafican en el Plano Regulador, de acuerdo a los títulos de dominio vigente, y a los planos aprobados por la Municipalidad e inscritos en el respectivo Conservador de Bienes Raíces
