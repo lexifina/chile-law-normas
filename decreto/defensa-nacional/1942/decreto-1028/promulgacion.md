@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese, publíquese en el Diario Oficial y en los Boletines del Ejército, de la Armada y de la Fuerza Aérea, e insértese en el Boletín de Leyes y Decretos del Gobierno.- J. A. RIOS M.- A. Duhalde V.
