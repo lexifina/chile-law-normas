@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el D.S. N° 47 (V. y U.), de 1992, en el sentido de reemplazar el número 14, de su artículo 4.3.5. por el siguiente:
+"14. Las viviendas aisladas, pareadas o continuas, de hasta 2 pisos, cuya superficie edificada sea inferior o igual a 140 m2, tendrán una resistencia al fuego a lo menos F-15 en todos sus elementos y componentes soportantes, siempre que el muro de adosamiento o muro divisorio, según corresponda, cumpla con las exigencias de muros divisorios entre unidades establecidas en la columna signada con el número (4) en la Tabla del artículo 4.3.3.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
