@@ -1,0 +1,1 @@
+Art. 2.° transitorio. Autorízase al Presidente de la República para otorgar durante el presente año y con cargo a fondos generales de la Nación, una gratificación especial al personal de "Vigilancia de Prisiones".
