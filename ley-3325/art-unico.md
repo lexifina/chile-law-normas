@@ -1,0 +1,1 @@
+Artículo único.- Concédese, por gracia, al Secretario de la Cámara de Senadores, don Daniel Valenzuela Pérez, el derecho a jubilar con una pension equivalente al sueldo íntegro del empleo que actualmente desempeña.
