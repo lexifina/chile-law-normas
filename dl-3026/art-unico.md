@@ -1,0 +1,2 @@
+Artículo único.- Autorízase, por gracia, a doña Edith Schonherr Kaschel, para que reintegre las imposiciones correspondientes a los períodos comprendidos entre el 1º de Marzo de 1938 y el 30 de Junio de 1941 y desde el 1º de Noviembre de 1947 al 31 de Diciembre de 1950.
+La Caja de Previsión de Empleados Particulares procederá a recibir las imposiciones por dichos períodos, las que serán de cargo de la interesada.
