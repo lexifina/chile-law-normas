@@ -27,3 +27,4 @@ f) Vehículos pertenecientes a Carabineros, Investigaciones, Cuerpo de Bomberos 
 g) Ambulancias de las instituciones fiscales o de los establecimientos particulares.
 h) Vehículos de centros de rehabilitación, hospitales, clínicas y consultorios destinados al transporte de enfermos minusválidos y vehículos acondicionados para personas lisiadas a que se refiere el art. 6º de la ley 17.238.
 i) Vehículos destinados al transporte de personal, debidamente identificados, y que porten la autorización de esta Secretaría Regional Ministerial.
+j) Vehículos de transporte escolar gratuito, que porten la autorización de esta Secretaría Regional Ministerial, y de transporte escolar remunerado, que cumplan con la normativa establecida en el D.S. Nº38/92, del Ministerio de Transportes y Telecomunicaciones.
