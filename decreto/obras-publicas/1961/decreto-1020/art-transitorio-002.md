@@ -1,0 +1,1 @@
+Artículo 2º Las Sociedades de Viviendas Económicas que ya se hubieren constituido para los fines señalados en el artículo 14, deberán adaptar sus estatutos sociales a las disposiciones de este reglamento, dentro del plazo de seis meses, a contar de la fecha de publicación del mismo en el "Diario Oficial".
