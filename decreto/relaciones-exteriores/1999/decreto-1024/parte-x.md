@@ -1,0 +1,1 @@
+1. Desígnase, en calidad de subrogante por 4 días, a contar del 26 y hasta el 29 de junio de 1999, para que reemplace al Ministro de Relaciones Exteriores don Juan Gabriel Valdés Soublette a don Jorge Heine Lorenzen, Ministro de Bienes Nacionales.
