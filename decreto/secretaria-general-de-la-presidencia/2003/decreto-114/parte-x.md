@@ -1,0 +1,2 @@
+1º Acéptase la renuncia presentada por don Carlos Klein Koch a la calidad de integrante del Consejo Consultivo de la Comisión Nacional del Medio Ambiente.
+2º Nómbrase, a contar de esta fecha, como integrante del Consejo Consultivo de la Comisión Nacional del Medio Ambiente, en la vacante generada por renuncia del Dr. Carlos Klein Koch y por el período que restaba a dicho consejero, a don Raúl O'Ryan Gallardo, RUT 8.047.056-8.
