@@ -1,0 +1,9 @@
+PROMULGA EL VIGESIMOTERCER PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA CON ARGENTINA Nº 16, RELATIVO AL PROYECTO MINERO "PASCUA LAMA"
+Núm. 760.- Santiago, 13 de mayo de 1998.- Vistos: Los artículos 32, Nº 17, y 50, Nº1), inciso segundo, de la Constitución Política de la República.
+Considerando:
+Que por decreto supremo Nº 568, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 24 de agosto de 1981, fue promulgado el Tratado de Montevideo 1980, que creó la Asociación Latinoamericana de Integración (ALADI).
+Que la resolución Nº 2, de 12 de agosto de 1980, del Consejo de Ministros de Relaciones Exteriores de ALADI, publicada en el Diario Oficial de 23 de febrero de 1981, estableció normas básicas y de procedimiento que regulan la celebración de acuerdos de alcance parcial en los que no participa la totalidad de los miembros del Tratado de Montevideo 1980.
+Que con fecha 2 de agosto de 1991 los Gobiernos de las Repúblicas de Chile y Argentina suscribieron el Acuerdo de Complementación Económica Nº 16, del que forma parte el Protocolo Nº 3 sobre Cooperación e Integración Minera, publicado en el Diario Oficial de 4 de abril de 1992 .
+Que con fecha 29 de enero de 1997 las Repúblicas de Chile y Argentina suscribier on el Vigésimo Protocolo Adi cional al Acuerdo de Complementación Económica Nº 16, publicado en el Diario Oficial de 4 de abril de 1992, para facilitar la Ejecución del Proyecto Minero "Pascua Lama".
+Que con fecha 30 de marzo de 1998 las Repúblicas de Chile y Argentina suscribieron el Vigesimotercer Protocolo Adicional, que consta de dos apéndices, al Acuerdo de Complementación Económica Nº 16, para reglamentar el Vigésimo Protocolo Adicional a dicho Acuerdo de Complementación Económica sobre las Facilitaciones establecidas para el Proyecto Minero "Pascua Lama".
+D e c r e t o:
