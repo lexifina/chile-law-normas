@@ -1,0 +1,1 @@
+ARTICULO PRIMERO. Autorízase al Presidente de la República, por el término de tres años, para invertir en la construccion de las obras conocidas con el nombre de "Lagunas de huasco" Hasta la suma de ciento ochenta i dos mil pesos.
