@@ -1,0 +1,1 @@
+Los vehículos de instrucción utilizados por las Escuelas de Conductores Profesionales, deberán cumplir con las características gráficas, especificadas en el manual anexo, que por este instrumento se aprueba, denominado ''Manual para Señalética de las Escuelas de Conductores Profesionales'', el que se entiende formar parte de la presente resolución.
