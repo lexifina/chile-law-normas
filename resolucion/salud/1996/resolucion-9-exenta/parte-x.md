@@ -1,1 +1,0 @@
-1°.- Determínase que el régimen de control a aplicar a todos los productos que contengan cromo en cualquiera de sus sales, solo o asociado, será el propio de un producto farmacéutico, regulado por el decreto supremo N° 435, de 1981, de este Ministerio de Salud, y sus modificaciones.
