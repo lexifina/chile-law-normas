@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese, publíquese e insértese en el Boletín de las Leyes y Decretos del Gobierno.- P. AGUIRRE CERDA.- R. Wachholtz.
