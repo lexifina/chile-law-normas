@@ -1,0 +1,1 @@
+Art.3°. Los antejardines deberán constituir áreas verdes y de acuerdo a ello, sólo se permitirá la plantación de especies vegetales, fuentes de agua y otros elementos de ornato que no constituyan construcciones.
