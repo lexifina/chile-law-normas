@@ -3,44 +3,33 @@ a) Vehículos de transporte público de pasajeros urbanos, servicios de transpor
 b) Vehículos de transporte público de pasajeros rurales, sólo respecto de aquellas vías exclusivas para el transporte público que se encuentren expresamente contempladas en las resoluciones exentas Nº 81/2001 y Nº 253/2000, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana;
 c) Vehículos de transporte público de pasajeros interurbanos, sólo respecto de aquellas vías exclusivas para el transporte público que se encuentren expresamente contempladas en la resolución exenta Nº 82/2001 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana;
 d) Vehículos de emergencia, de Gendarmería de Chile y diplomáticos debidamente identificados;
-e) Vehículos acondicionados, para personas discapacitadas a que se refiere el artículo 6º de la ley Nº 17.238 y la ley 19.284;
+e) Vehículos acondicionados, para personas
+discapacitadas a que se refiere el artículo 6º de la ley Nº 17.238 y la ley 19.284;
 f) Vehículos de servicios funerarios, y
 g) Vehículos de carga cuyo peso bruto vehicular sea mayor a 3.860 kilos y que circulen con su respectiva guía de despacho.
 Los vehículos no contemplados en la nómina precedente, y que deban obligatoriamente utilizar vías exclusivas para el transporte público, con el único objetivo de ingresar o egresar desde sus lugares de residencia o estacionamiento, podrán circular por dichas vías siempre que acrediten la circunstancia antes indicada. Sin embargo, estos vehículos deberán abandonar las vías de restricción en el cruce más próximo al lugar en que se ubique la respectiva residencia o estacionamiento.
 2. La medida aludida en el numeral 1 anterior, operará para el año 2002 a contar del 18 de marzo, en los días, vías, sentidos, horarios, y demás condiciones que a continuación se indican:
-2.1 Estas vías funcionarán de lunes a viernes, excepto festivos y el día 24 de diciembre de cada año, entre las 7:30 A.M. y las 10:00 A.M., según sentidos de tránsito que se indican en los cuadros siguientes, para los cinco ejes que a continuación se detallan:
+2.1 Estas vías funcionarán de lunes a viernes, excepto festivos y el día 24 de diciembre de cada año, entre las 7:30 A.M. y las 10:00 A.M., según sentidos de tránsito que se indican en los cuadros siguientes,
+para los tres ejes que a continuación se detallan:
 EJE INDEPENDENCIA - GRAN AVENIDA
 SUPRIMIDO
 EJE VICUÑA MACKENNA
-Vía Desde Hasta Sentido Vía
-Exclusiva
-Vicuña Av. Depar- Alameda Sólo calzada
-Mackenna tamental Libertador de S - N
-Bernardo
-O'Higgins
-EJE RECOLETA - SANTA ROSA
+SUPRIMIDO
+EJE RECOLETA - SAN ANTONIO
 Vías Desde Hasta Sentido Vía
 Exclusiva
 Recoleta Urmeneta Santa María Ambas calzadas
-San Antonio Cardenal Alameda Habitual
-Caro Libertador N - S
-Bernardo
+San Antonio Av. Cardenal Av.Libertador Habitual
+Caro Bernardo N - S
 O'Higgins
-San Francisco Alameda Placer Habitual
-N - S
-Santa Rosa Alameda Av. Depar- Ambas calzadas
-tamental
-Mac Iver Alameda Cardenal Habitual
-Caro S - N
+(Alameda)
 EJE LOS PAJARITOS
 Vía Desde Hasta Sentido Vía
 Exclusiva
 Ramón Freire Américo Ruta 68 Sólo calzada
 (Los Pajaritos) Vespucio de S - N
 EJE SAN PABLO
-Vía Desde Hasta Sentido Vía
-Exclusiva
-San Pablo La Estrella Av. Brasil Ambas calzadas
+SUPRIMIDO
 EJE IRARRAZAVAL
 Vías Desde Hasta Sentido Vía
 Exclusiva
@@ -54,23 +43,30 @@ Mackenna de O - P
 3. En el evento que, de acuerdo a mediciones efectuadas por el Servicio de Salud Metropolitano del Ambiente, sea procedente establecer estados de preemergencia o emergencia ambiental, entrarán a operar las siguientes medidas especiales:
 3.1 Las Vías Exclusivas detalladas en el numeral 2.1, operarán adicionalmente, de lunes a viernes (excepto festivos), en ambos sentidos del tránsito, cuando corresponda, tanto en los períodos punta mañana, de 07:30 a 10:00 horas, como punta tarde, de 17:00 a 21:00 horas.
 3.2 Operarán adicionalmente como Vías Exclusivas de transporte público en punta mañana (7:30 a 10:00 hrs.) y en punta tarde (17:00 a 21:00 hrs.), las siguientes arterias de la capital:
-Vías Desde Hasta Sentido
-Exclusividad
-Gertrudis
-Echeñique
-por el Sur
-Av. Apoquindo Av. Tobalaba Av. El Golf Ambas
-por el calzadas
-Norte
-Av. Providencia Av. Tobabala Av. Eliodoro Habitual
-Yañez O - P
-Av. Providencia Huelén Av. José Habitual
-Miguel Claro P - O
-Av. 11 de Av. José Av. Los Leones Habitual
-Septiembre Miguel Claro P - O
-Av. Providencia Av. Los Leones Av. Tobalaba Habitual
-P - O
-Av. Irarrázaval Vicuña Diagonal Ambas
-Oriente calzadas
+Vías Desde Hasta Sentido Vía
+Exclusiva
+Av. Av. Vicuña Diagonal Ambas calzadas
+Irarrázaval Mackenna Oriente
+Nataniel Av. Libertador Bío-Bío Habitual N - S
+Bernardo
+O'Higgins
+(Alameda)
+Av. Vicuña Av. Av. Libertador Sólo calzada
+Mackenna Departamental Bernardo de S - N
+OHiggins
+(Alameda)
+San Av. Placer Habitual N - S
+Francisco Libertador
+Bernardo
+O'Higgins
+(Alameda)
+Santa Rosa Av. Libertador Av. Ambas calzadas
+Bernardo Departamental
+O'Higgins
+(Alameda)
+Mac Iver Av. Libertador Av.Cardenal Habitual S - N
+Bernardo Caro
+O'Higgins
+(Alameda)
 4. Déjase sin efecto la resolución exenta Nº 83, del 22 de marzo de 2001, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana y todas sus modificaciones.
 5. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
