@@ -1,0 +1,1 @@
+Artículo 13º: El Servicio podrá, cuando sus recursos económicos lo permitan, financiar y organizar la celebración de Fiestas Patrias, de Navidad y de Año Nuevo, para los afiliados y sus causantes de asignación familiar.
