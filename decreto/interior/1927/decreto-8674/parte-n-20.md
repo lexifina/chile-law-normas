@@ -1,0 +1,2 @@
+20. Los reglamentos especiales de cada servicio fijarán el número de horas de asistencia de los empleados, las cuales no podrán exceder de 9 horas, ni bajar de siete.
+El jefe de la oficina hará anotar las inasistencias de los empleados, y, por oficio al tesorero fiscal respectivo, podrá imponer al fin de cada mes a los inasistentes, una rebaja de un día de sueldo por cada cuatro horas de ausencia.

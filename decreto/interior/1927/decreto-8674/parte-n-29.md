@@ -1,0 +1,1 @@
+29. Los funcionarios públicos de orden civil, de Carabineros o de las oficinas militares y navales cuyo sueldo sea inferior a $ 8,000 anuales y que sean jubilados de las instituciones armadas, tendrán derecho a percibir el total de su sueldo y de su pensión, siempre que ésta no exceda tampoco de dicha suma.
