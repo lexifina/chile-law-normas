@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese, difúndase, cúmplase, sanciónese y archívese.- Marta R. Vargas Millán, Secretaria Municipal, Alcalde Subrogante.- Víctor L. Díaz Vergara, Tesorero Municipal, Secretario Subrgte.
