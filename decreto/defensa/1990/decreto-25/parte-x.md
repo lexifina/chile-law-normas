@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 1990, la renuncia al cargo de Director General de Deportes y Recreación presentada por el Brigadier General (R) Sr. Carlos Meirelles Muller, R.U.N. No. 3.259.933-8.
