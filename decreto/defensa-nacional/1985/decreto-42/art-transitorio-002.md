@@ -1,0 +1,2 @@
+Artículo 2°.- La Dirección General, podrá dispensar el cumplimiento del requisito de estudios mínimos, establecido en letra a) del artículo 27° del presente Reglamento, a las personas que, cumpliendo los demás requisitos, acrediten fehacientemente, con documentos fidedignos, el haber ejercido como instructores, en forma regular, a lo menos los últimos cinco años.
+La oportunidad de impetrar este beneficio será única y su vigencia se extinguirá el día 31 de Diciembre de 1985.
