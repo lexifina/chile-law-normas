@@ -1,0 +1,1 @@
+Artículo 6°.- Sin perjuicio de lo dispuesto en los artículos precedentes, previo al zarpe de la nave o artefacto naval enarbolando pabellón nacional, deberá contar con la asignación de la característica internacional de llamada, y su propietario o armador proponer a la autoridad marítima nacional la dotación mínima de seguridad, para ser aprobada en forma provisoria.
