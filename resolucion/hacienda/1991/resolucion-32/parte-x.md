@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar desde el 01 de Febrero de 1991, la renuncia voluntaria presentada por el señor Ramón Enrique Concha Velis, RUT No. 5.535.064-7, al cargo de Jefe de Departamento Regional grado 10° de la planta de Directivos del Servicio de Impuestos Internos.
+2°.- Nómbrase, a contar desde el 01 de Febrero de 1991, al señor Ramón Enrique Concha Velis, RUT No. 5.535.064-7 en el cargo de Director Regional grado 5° de la planta de Directivos de esta Repartición, con las funciones de Director Regional de la III Dirección Regional Copiapó.
+3°.- Por razones impostergables de buen servicio, el señor Concha Velis asumirá sus nuevas funciones sin esperar la total tramitación de la presente resolución. Item: 08-03-01-21-01-001.
