@@ -1,0 +1,1 @@
+Limítase a los postulantes residentes en las comunas de la provincia de Quillota, de la V Región de Valparaíso, la participación en el proceso de selección para la asignación de las 195 Viviendas Sociales Dinámicas sin Deuda de la comuna de Limache.
