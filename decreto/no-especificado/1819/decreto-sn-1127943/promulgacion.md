@@ -1,0 +1,1 @@
+Santiago, i Octubre 12 de 1819.- Se declara completamente calificada la conducta política de don Tomas Henríquez. Dése noticia en la Gaceta Ministerial, por un estracto de las justificaciones que ha dado para satisfaccion del interesado. Bernardo O'Higgins.- Echeverría.
