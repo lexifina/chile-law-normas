@@ -1,0 +1,4 @@
+AUTORIZA AL COMITE DE DAMAS CIUDAD DEL NIÑO RICARDO ESPINOZA PARA REALIZAR COLECTA PUBLICA
+Núm. 641 exenta.- Concepción, 10 de octubre de 1996.- Considerando: Carta de 20 de agosto de 1996, de la Sra. Presidenta del Comité de Damas Ciudad del Niño, Concepción.
+Vistos: Lo dispuesto en la Ley N° 10.262 de 1952; Ley N° 16.436 de 1966; Decreto del Ministerio del Interior N° 955 publicado en el Diario Oficial del 24 de junio de 1974; modificado por el Decreto Supremo del Ministerio del Interior N° 1.309, publicado en el Diario Oficial de 21 de septiembre de 1974; la facultad que me otorga el Decreto Supremo del Ministerio del Interior N° 969; publicado en el Diario Oficial de 22 de agosto de 1975; y lo señalado en la Resolución N° 55 de 1992, modificada por la Resolución N° 568 de 1993, ambas de la Contraloría General de la República.
+R e s u e l v o:
