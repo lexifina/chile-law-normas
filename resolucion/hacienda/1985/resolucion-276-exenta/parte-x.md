@@ -1,0 +1,1 @@
+Desígnase al Abogado señor Edmundo Vicente Santibáñez Pezoa, RUT Nº 5.163.642-6, grado 11º E.U., Nivel II, del Escalafón de Jefaturas "A", para que se desempeñe como Abogado Provincial en la provincia de Osorno
