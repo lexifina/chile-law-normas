@@ -1,0 +1,2 @@
+Introdúcese la siguiente modificación al Reglamento General de Préstamos Hipotecarios para las Instituciones de Previsión Social, aprobado por decreto N° 148, de 29 de Marzo de 1963, de este Ministerio.
+Agrégase a la letra c) del artículo 4º, sustituyendo el punto (.) colocado después de las expresiones "del D.F.L. N° 2, de 1959", por punto y como (;) lo siguiente: "o viviendas económicas construidas por sociedades en las que las Instituciones de Previsión tengan el carácter de principales accionistas, constituidas con anterioridad al DFL. N° 2 anteriormente citado".
