@@ -1,0 +1,1 @@
+Artículo 16°.- El Consejo Administrativo del Bienestar fijará el porcentaje que podrá destinarse a los beneficios a que se refieren los artículos 14° y 15°, el que no podrá exceder del 10% del presupuesto del Bienestar.
