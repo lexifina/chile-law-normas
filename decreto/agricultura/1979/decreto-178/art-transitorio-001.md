@@ -1,0 +1,2 @@
+Artículo 1º.- En tanto las normas técnicas elaboradas por el Instituto Nacional de Normalización que se mencionan en el presente Reglamento no sean aprobadas como Normas Oficiales de la República de Chile y publicadas como tales, podrán aplicarse los correspondientes proyectos norma o normas chilenas.
+El cumplimiento de las citadas normas técnicas y la obligación que el artículo 4º impone a las Plantas, se hará exigible una vez vencido el plazo de 120 días, a contar desde la fecha de publicación del presente Reglamento.
