@@ -1,0 +1,1 @@
+Artículo único: Créase un "Centro de Reinserción Social", en la Novena Región de la Araucanía, Provincia de Malleco, Comuna de Angol, cuya dirección y administración le corresponde a Gendarmería de Chile.
