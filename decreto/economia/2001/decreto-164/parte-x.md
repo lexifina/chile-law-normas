@@ -1,0 +1,2 @@
+Agrégase el siguiente artículo 5º, al decreto supremo de Economía Nº 426, de 1999, modificado por decreto supremo de Economía Nº 290 de 2000:
+"Dentro del monto a que se refiere el artículo 1º, Corfo podrá otorgar cobertura para cubrir el riesgo de no-pago de créditos que bancos otorguen a exportadores privados, la que podrá ser bajo la modalidad de bonificación contingente en los términos y condiciones que se establezcan en el respectivo reglamento.
