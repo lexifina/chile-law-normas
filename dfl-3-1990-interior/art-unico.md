@@ -59,8 +59,8 @@ DIRECTIVOS
 Jefes de Departamentos 4 2
 Jefes de Departamentos 6 6
 Jefe de Departamento 7 1
-Jefes Subdepartamentos 8 4
-Jefes de Sección 9 7
+Jefes de Departamento 8 4
+Jefes de Sección 9 7 Art. único b)
 Jefes de Sección 10 3
 Jefes de Sección 11 6
 Jefes de Oficina 12 7
