@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el siguiente "Reglamento de Unidades de Medidas que se emplearán en las operaciones aéreas y terrestres de la aviación civil" que se individualizará en la reglamentación aeronáutica como DAR-05, por cuyo cumplimiento corresponde velar a la Dirección General de Aeronáutica Civil.
