@@ -1,0 +1,1 @@
+Art. 2.° Los documentos que haya depositados en los archivos particulares, hasta que se haga la apertura del Nacional, continuarán en ellos hasta que se arreglen en la forma conveniente para pasar a éste i lo determine el Presidente de la República.
