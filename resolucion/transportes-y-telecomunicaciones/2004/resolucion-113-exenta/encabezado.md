@@ -1,0 +1,4 @@
+REINCORPORA EL SERVICIO POSTAL DE PEQUEÑO PAQUETE INTERNACIONAL Y FIJA TARIFAS
+Núm. 113 exenta.- Santiago, 27 de diciembre de 2004.
+Vistos: El D.F.L. Nº10, de 1981 y el artículo 5º del decreto Nº615, de 2001, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el decreto Nº2062, de 1997, del Ministerio de Relaciones Exteriores; la necesidad de reincorporar el pequeño paquete internacional en las condiciones que se indican, para poder satisfacer los requerimientos del mercado; el acuerdo Nº185/2004, del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Décimo Séptima Ordinaria, de 25 de noviembre de 2004; y en uso de las facultades que me confieren la resolución exenta Nº1, de 2002 y la resolución exenta Nº20, de 2001, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución
