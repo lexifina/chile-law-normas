@@ -1,0 +1,2 @@
+Artículo cuatro: Las especies arbóreas situadas en predios particulares urbanos cerrados, no quedan incluidas en esta Ordenanza, a menos que se encuentren en los deslindes con otros predios y sea de temer que puedan desplomarse sobre los muros o techos vecinos o sus ramas causar daños a éstos.
+En estos casos la situación será resuelta por la autoridad judicial mencionada en el artículo veinte, previa la respectiva denuncia del afectado.

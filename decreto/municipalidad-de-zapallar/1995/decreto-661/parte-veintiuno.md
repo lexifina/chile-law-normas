@@ -1,0 +1,1 @@
+Artículo veintiuno: Las denuncias serán efectuadas por Carabineros de Chile, Inspectores Municipales, Directores de Obras Públicas y por toda persona mayor de 18 años que haya presenciado o le conste alguna acción especialmente prohibida por esta Ordenanza.

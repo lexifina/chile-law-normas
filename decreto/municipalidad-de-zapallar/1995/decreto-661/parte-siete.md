@@ -1,0 +1,1 @@
+Artículo siete: Se prohíbe la corta, mutilación y poda excesiva e inadecuada de las especies arbóreas indicadas en los artículos anteriores, y, en general, cualquiera acción que dé por resultado la eliminación total de la estructura aérea de esas especies.
