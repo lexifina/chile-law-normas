@@ -1,0 +1,1 @@
+Art. 2.o No podrán acojerse a las disposiciones del presente decreto-lei los profesores que, con anterioridad a su vijencia, hubieren debido iniciar, en conformidad al decreto-lei número 337, de marzo de 1925, su espediente de jubilacion.
