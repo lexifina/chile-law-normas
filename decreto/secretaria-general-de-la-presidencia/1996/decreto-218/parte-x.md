@@ -8,3 +8,15 @@ SEGUNDO SUBROGANTE:
 Nombre : Patricia Matus Correa
 RUT. : 6.753.731-9
 Grado : 3° E.U.R.
+Tercer Subrogante:
+Nombre : Pablo Daud Miranda
+Rut : 10.496.751-5
+Grado : 4º
+Planta : Directivo
+Cargo : Jefe de Subdepartamento
+Cuarto Subrogante:
+Nombre : Zvonimir Koporcic Alfaro
+Rut : 12.071.564-K
+Grado : 4º
+Planta : Directivo Suplente
+Cargo : Jefe de Subdepartamento.
