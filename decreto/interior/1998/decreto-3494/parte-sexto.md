@@ -1,0 +1,2 @@
+Artículo sexto: Facúltase, en el caso de Ximena Yolanda Chaparro Rivas, a doña Laura Rosa Rivas Pinto, Rut. 5.858.002-3, madre de la beneficiaria; en el caso de la menor Claudia Karina González Cid, a doña María Magdalena Cid Alegría, Rut. 9.532.699-4, madre de la beneficiaria; en el caso de los menores Karina Denise, Raúl Eduardo, Tamara del Pilar y Pablo Andrés Luna Cortés, a doña Magaly de las Mercedes Cortés Meza, Rut.
+7.679.486-3, madre de los beneficiarios, para cobrar la pensión en su representación.

@@ -1,0 +1,1 @@
+Artículo segundo: Concédese, por gracia, a cada una de las siguientes personas: Manuela Oscarinda Huerta Olivares, Rut. 10.119.455-8; María Otilia Vera Maturana, Rut. 3.601.429-6; una pensión equivalente al 75% de un ingreso mínimo mensual.
