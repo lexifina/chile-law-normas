@@ -1,0 +1,4 @@
+1.- Derógase la resolución N° 1174 del 09 de septiembre de 1985, expedida por el Servicio Agrícola y Ganadero.
+2.- Autorizase el ingreso a la X, XI y XII Regiones, de semilla de papa como también de papa para consumo producida en las provincias de Arauco, VIII Región y Cautín, IX Región, siempre que procedan de predios inscritos y cuenten con una autorización del Servicio Agrícola y Ganadero previo a la cosecha de las papas producidas.- En ambos casos cada partida deber viajar amparada de su guía de libre tránsito.
+3.- Prohíbese el ingreso de papa y sus envases a las provincias de Arauco y Cautín en la VIII y IX Región respectivamente, a excepción de este producto cuando provenga de la X - XI y XII Región.
+4.- Las infracciones a esta norma se sancionarán con el decomiso de los productos afectados, sin perjuicio de las multas que para este efecto establece el Decreto Ley N° 3.557 de 1980.
