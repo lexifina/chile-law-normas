@@ -1,0 +1,2 @@
+Apruébase la modificación a la Norma Técnica NCH1432/1 .Of80 Extintores clase A- Parte 1: Pruebas de fuego, en los términos que se señala en el oficio Ord.
+No. 7772-400 de 13 de octubre de 1986 del Instituto Nacional de Normalización. Dicha Norma Técnica fue declarada Norma Oficial de la República de Chile por decreto No. 302 de 1980, del Ministerio de Salud, publicado en el Diario Oficial de 2 de septiembre de 1980.
