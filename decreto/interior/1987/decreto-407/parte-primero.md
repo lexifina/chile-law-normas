@@ -1,0 +1,1 @@
+Artículo primero.- Apruébanse las modificaciones introducidas en los artículos 1° y 4° del estatuto del Club Deportivo "Real Estrella", Unidad Vecinal No. 17 (ex-11), Comuna de Pudahuel, aprobado por Decreto Supremo de Interior 1.171 de 11 de Octubre de 1983, Diario Oficial 31.720 de 1983, Expediente 4.567, Región Metropolitana.
