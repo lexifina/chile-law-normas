@@ -1,1 +1,0 @@
-Tercero.- La Dirección determinará la línea de la playa por resolución, a petición de parte o de oficio, cuando las circunstancias así lo exigieren. Fijada la línea de la playa, la Dirección podrá, de la misma manera, determinar la faja de terreno de playa de propiedad del Fisco de 80 metros de ancho.
