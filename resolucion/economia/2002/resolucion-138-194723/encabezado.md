@@ -1,0 +1,10 @@
+DESIGNA ENTIDADES AUDITORAS PARA LA CERTIFICACION DE DESEMBARQUES Y CAPTURAS, ESTABLECE TARIFAS DE CERTIFICACION
+Núm. 138.- Valparaíso, 13 de febrero de 2002.- Vistos: Lo dispuesto en el D. S. N° 430 del 28 de Septiembre de 1991 del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.892 y sus modificaciones, Ley General de Pesca y Acuicultura; el D.F.L. N° 5 de 1983; la Ley N° 19.713; las Resoluciones Exentas N° 144, N° 391 y 1575 de 2001 todas del Servicio Nacional de Pesca; la Resolución 520 de 1996, de la Contraloría General de la República.
+Considerando
+Que es un deber del Estado velar por la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos.
+Que corresponde al Servicio Nacional de Pesca ejecutar la política pesquera nacional, y fiscalizar su cumplimiento y, en especial, velar por la debida aplicación de las normas legales y reglamentarias sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos.
+Que conforme a lo establecido en el artículo 10° de la Ley N° 19.713, los armadores pesqueros industriales o quienes éstos faculten, deberán entregar la información de captura por viaje de pesca a que se refiere el artículo 63 de la Ley General de Pesca y Acuicultura, certificada por una Entidad Auditora acreditada por el Servicio Nacional de Pesca.
+Que conforme al inciso segundo del artículo 10 de la Ley N° 19.713, el Servicio Nacional de Pesca estableció por Resolución N° 1575, de 2001, la forma, requisitos y condiciones de la acreditación de las Entidades Auditoras que certificarán las capturas y desembarques.
+Que conforme a la citada Resolución N° 1575 y las Bases de Licitación, se seleccionaron las Entidades Auditoras que certificarán las capturas y desembarques.
+Que corresponde al Director Nacional de Pesca dictar resoluciones para la aplicación y fiscalización de las leyes y reglamentos sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos.
+R e s u e l v o:
