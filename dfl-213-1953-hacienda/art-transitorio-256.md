@@ -1,0 +1,1 @@
+Artículo 256. Los Despachadores de Aduana y los Agentes Especiales cuyas licencias estuvieren vigentes a la fecha en que esta Ordenanza deroga la anterior, continuarán en el desempeño de sus funciones, sin necesidad de nueva designación.
