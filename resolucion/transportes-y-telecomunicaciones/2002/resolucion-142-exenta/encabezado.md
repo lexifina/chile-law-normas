@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION N°782 EXENTA, DE 1997
+Núm. 142 exenta.- Santiago, 10 de octubre de 2002.- Vistos: El DFL N°10, de 1981 y el artículo N°5 del Decreto N°615, de 2001, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de modificar el servicio postal de encomienda expresa nacional y paquetería denominado "Ultracom"; el Acuerdo N° 160/2002, del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Décimo Tercera Ordinaria, del 10 de Octubre del 2002; la resolución N°520/1996 de la Contraloría General de la República; y en uso de las facultades que me confieren la Resolución N°1 del 2002, y la Resolución Exenta N°20 del 2001, de la Empresa de Correos de Chile, dicto lo siguiente,
+R e s o l u c i ó n :
