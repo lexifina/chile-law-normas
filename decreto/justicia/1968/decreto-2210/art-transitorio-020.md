@@ -1,0 +1,1 @@
+Artículo 20º.- Dentro de los 15 días siguientes a la elección de Decanos, se constituirá el Consejo Superior sin el Coordinador General, para designar a los Directores de las Escuelas del área Técnico-Profesional en base a las ternas presentadas por los Consejos de las respectivas Escuelas.
