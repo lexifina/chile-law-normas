@@ -1,0 +1,4 @@
+DISPOSICIONES TRANSITORIAS (ARTS. 1-10)
+Artículo 1°. Dentro del plazo de diez días, contados desde que se publique el presente reglamento en el "Diario Oficial", el Comité Organizador del Colegio de Periodistas, contemplado en el artículo 1° transitorio de la ley 12.045, publicará por una vez en los diarios de mayor circulación de las ciudades sedes de los Consejo Regionales la lista completa de los periodistas registrados provisoriamente y de las personas a quienes les fueron rechazadas sus solicitudes de inscripción.
+La publicación de los periodistas registrados provisoriamente se hará en tantos grupos como Consejos Regionales contempla la ley 12.045, incluyéndoseles en la jurisdicción regional correspondiente según su domicilio, que será el declarado en la respectiva solicitud, o, en subsidio, el que se desprenda de los antecedentes de que dispone el Comité.
+Estas agrupaciones constituirán las nóminas provisorias de los integrantes de cada Consejo Regional.
