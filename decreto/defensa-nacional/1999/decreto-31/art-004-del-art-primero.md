@@ -1,0 +1,1 @@
+Artículo 4º.- Las dotaciones mínimas de seguridad se circunscriben a los capitanes o patrones, en su caso, y a los oficiales y tripulantes, de las secciones de puente y máquinas, incluyendo al personal asignado para atender las telecomunicaciones a bordo.

@@ -1,0 +1,3 @@
+Artículo 9º.- Las dotaciones mínimas de seguridad de las naves y artefactos navales mayores seán fijadas por el Director General o el Oficial Superior que aquél designe.
+Las dotaciones mínimas de seguridad de las naves y artefactos navales menores serán fijadas por el Gobernador Marítimo o el Capitán de Puerto respectivo, de la jurisdicción en que operen habitualmente.
+Sin perjuicio de lo dispuesto en el inciso anterior, el Director General podrá modificar las dotaciones mínimas de seguridad así fijadas, si ellas no se hubieren ajustado a la escala de referencia, aprobada de conformidad con lo establecido en el arículo 11 del presente Reglamento.
