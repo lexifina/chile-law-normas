@@ -1,0 +1,2 @@
+Artículo 1º Las autorizaciones del servicio de banda local otorgadas al amparo del decreto supremo Nº425 de 1969, del Ministerio del Interior, mantendrán las características técnicas y el plazo de vigencia por el cual fueron otorgadas, pero su renovación, en caso de ser procedente, deberá ajustarse al presente Reglamento.
+Las solicitudes de licencia del servicio de banda local que a la fecha de entrada en vigencia del presente Reglamento se encuentren pendientes en la Subsecretaría, se tramitarán conforme a las disposiciones de éste y a la norma técnica respectiva.
