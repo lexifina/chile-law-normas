@@ -1,0 +1,6 @@
+DETERMINA ZONAS DE RENOVACION URBANA PARA LOS LLAMADOS QUE SE EFECTUEN DURANTE EL AÑO 1993, EN CONFORMIDAD A LO DISPUESTO EN EL TITULO III DEL D.S. N° 44, DE 1988
+Santiago, 23 de Marzo de 1993.- Hoy se resolvió lo que sigue:
+Núm. 605 exenta.- Visto: El D.S. N° 44, (V. y U.), de 1988, y sus modificaciones, que regula el Sistema General Unificado de Subsidio Habitacional, y en especial lo dispuesto en su Título III; la resolución exenta N° 0130, de fecha 20 de enero de 1993, de los Ministerios de Hacienda y de Vivienda y Urbanismo; y, Considerando:
+a) Que el artículo 48 del D.S. N° 44 (V. y U.), de 1988, establece que mediante resoluciones del Ministro de Vivienda y Urbanismo se determinarán las zonas de renovación urbana en que los postulantes que resulten seleccionados en los llamados que se efectúen conforme al Título III del D.S. N° 44, (V. y U.), de 1988, podrán adquirir o construir una vivienda, en las condiciones que establece dicho Título III;
+b) La conveniencia de determinar con anticipación a los llamados respectivos, las zonas de renovación urbana que se aplicarán a los llamados que se efectúen durante el año 1993, en conformidad a lo dispuesto en el Título III del D.S. N° 44, (V. y U.), de 1988, dicto la siguiente.
+Resolución:
