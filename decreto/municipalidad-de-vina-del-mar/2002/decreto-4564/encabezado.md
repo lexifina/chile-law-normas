@@ -1,0 +1,7 @@
+POSTERGA PERMISOS QUE INDICA POR PERIODOS QUE SEÑALA
+Viña del Mar, 17 de mayo de 2002.- Esta Alcaldía decretó hoy lo que sigue:
+Núm. 4.564.- Vistos: estos antecedentes; el ordinario Nº 744/2002 del señor Director de Obras Municipales (S); el ingreso alcaldía Nº 2768/2002; el ordinario de alcaldía Nº 374/2002; el ordinario Nº 736/2002 del señor Secretario Regional Ministerial de Vivienda y Urbanismo V Región; la decisión alcaldicia, de fecha 17 de mayo de 2002; el Art. Nº 117 del D.F.L. 458/76 Ley General de Urbanismo y Construcciones; el ingreso secretaría abogado Nº 1043/2002 y lo dispuesto en los artículos 56 y 63 de la ley Nº 18.695;
+Considerando:
+I.- Que próximamente se iniciará la ejecución del proyecto denominado "IV Etapa", cuyas obras consolidarán nuevas características geométricas y físicas del par constituido por las calles Alvares - Viana de esta ciudad, haciendo desaparecer las referencias físicas con que se certifican actualmente las características de las citadas calles. Por lo anterior, este Municipio ha iniciado un Estudio Seccional de Modificación del Plan Regulador, que establecerá criterios básicos y referencias desde las cuales se certificarán a futuro las líneas oficiales de dichas vías.
+II.- Que el art. Nº 117 de la Ley General de Urbanismo y Construcciones faculta para postergar, entre otros, los permisos de construcción cuando el sector de ubicación del terreno esté afectado por estudios sobre modificaciones del Plan Regulador Comunal.
+D e c r e t o:
