@@ -1,1 +1,0 @@
-Anótese, publíquese en el Diario Oficial de la República, transcríbase a las Direcciones y Departamentos Municipales y archívese.- Héctor Raúl Carrasco Jara, Alcalde.- Mario Osoria Merino, Secretario Municipal.
