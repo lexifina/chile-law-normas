@@ -1,0 +1,6 @@
+1.- Promúlgase la modificación al Plan Regulador Comunal de Santiago, en lo relativo al Proyecto Ajuste y Revisión de las Actividades Productivas de la Comuna, que introduce cambios en la zonificación del plan, tanto en la denominación y definición de las distintas Zonas que lo conforman como en la fijación de sus límites y de sus normas técnicas, específicamente las relativas a las actividades productivas. Asimismo, modifica diversas definiciones y normas generales sobre usos de suelo, ocupación y edificación y reemplaza el Plano PRS-01B, por el nuevo Plano PRS-01C.
+La modificación al texto de la Ordenanza local se realiza de la siguiente forma:
+a) Modificando el Capítulo I de las disposiciones generales, específicamente los artículos 1º, 2º y 6º.
+b) Modificando el Capítulo II de las definiciones y normas generales sobre usos de suelo, Sudivisión y Ocupación del Suelo y sobre Edificación específicamente los artículos 7º, 8º y 19º.
+c) Modificando el Capítulo IV de la Zonificación, Usos de Suelo y Normas específicamente los artículos 21º y 22º.
+d) Agregando al final del Capítulo V de la Vialidad, Estacionamientos y Terminales, las tablas e giros correspondientes al Sistema de Clasificación Industrial Internacional Uniforme de todas las actividades económicas (C.I.I.U.).
