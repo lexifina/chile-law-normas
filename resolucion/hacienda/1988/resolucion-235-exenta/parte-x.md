@@ -1,0 +1,1 @@
+Desígnase a la Abogado doña Norma Elena Carvajal Godoy, Rut. 7.431.452-K, grado 8° EU. Nivel III del Escalafón de Directivos, para que se desempeñe como Abogado Provincial en todas las provincias que comprende la jurisdicción de la II Región.
