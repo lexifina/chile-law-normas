@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Funcionarios de la Ilustre Municipalidad de Constitución", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas, de fechas 31 de enero de 1991, 22 de enero, 01 de junio y 30 de julio de 1992, otorgadas en la Notaría Pública de Constitución, de doña María Andrea Vega Faúndez.
