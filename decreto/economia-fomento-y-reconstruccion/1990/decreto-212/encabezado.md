@@ -1,0 +1,6 @@
+ELIMINA, DEROGA AUTORIZACION QUE INDICA Y AUTORIZA CIRCULACION DE VEHICULOS DE LA EMPRESA ELECTRICA DE AYSEN S.A.
+Núm. 212.- Santiago, 25 de Junio de 1990.- Visto: Artículos 1° y 3° del DL 799 de 1974, modificado por el DFL No. 122.345 de 1979 del Ministerio del Interior; Circular No.
+9.277 de 1975 y Resoluciones N°s. 600 de 1977 y 1050 de 1980, todas de la Contraloría General de la República; lo solicitado por la Empresa Eléctrica de Aisén S.A. en su carta No. 592 de 1990, Decretos de Economía N°s. 386 de 1985 y 289 de 1986; y antecedentes que se acompañan: Considerando:
+Que, la Empresa Eléctrica de Aisén S.A. ha dado de baja dos vehículos de su propiedad, autorizados para circular, por lo que se hace necesario eliminar uno de los vehículos del Decreto No. 386 de 1985, y por otra parte derogar el Decreto No. 289 de 1986, ambos de Economía.
+Que, la Empresa antes citada, solicita autorización para la circulación durante Sábados en la tarde, Domingos y Festivos de vehículos que en cumplimiento de labores de emergencia en el servicio de suministro de energía eléctrica y necesidades de traslados de trabajadores, equipos y materiales que realiza esa Empresa en la XI Región del país,
+Decreto:
