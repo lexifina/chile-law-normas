@@ -1,0 +1,7 @@
+1. Modifícase la concesión de Servicio Público Telefónico a la Compañía de Telecomunicaciones de Chile S.A., RUT. Nº 90.635.000-9, con domicilio en calle San Martín Nº 50, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+2. Autorízase a la concesionaria para: Modificar los plazos de término de la construcción de las obras y para el inicio del servicio de un radioenlace digital entre la ciudad de Los Angeles y el cerro Los Guanacos en la VIII Región, individualizado en el decreto supremo Nº 666 de 1998, del Ministerio de Transportes y Telecomunicaciones, según se indica:
+Término de obras Inicio de los servicios
+11 12
+Todos estos plazos están expresados en meses, son máximos y serán contados a partir de la publicación en el Diario Oficial del presente decreto supremo.
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
