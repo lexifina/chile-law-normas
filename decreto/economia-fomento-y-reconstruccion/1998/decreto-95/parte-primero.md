@@ -1,0 +1,1 @@
+Artículo primero.- Otórgase a Gasoducto Nor Andino S.A., Rol Unico Tributario 78.974.730-K, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas natural a través de la ruta Paso de Jama - Tocopilla, Mejillones y La Negra, en la Segunda Región.
