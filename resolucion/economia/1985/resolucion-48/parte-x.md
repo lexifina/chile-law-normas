@@ -1,0 +1,1 @@
+Apruébase la reforma del estatuto de la Cooperativa Cultural de Santiago Limitada, cuya existencia fue autorizada mediante resolución Nº 1-75, de 1983, de esta Subsecretaría, en los términos de que dan testimonio las escrituras públicas otorgadas ante don Sergio Rodríguez Garcés, Notario Público de Santiago, con fechas 14 de Agosto de 1984 y 22 de Enero de 1985.
