@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Pentecostal El Buen Pastor", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 9 de julio de 1991 y 8 de julio de 1993, otorgadas ante el Notario Público de Santiago, don Fernando Opazo Larraín.
