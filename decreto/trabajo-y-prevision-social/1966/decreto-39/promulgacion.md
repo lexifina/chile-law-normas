@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- E. FREI M.- William Thayer Arteaga.
+Lo que transcribo a U. para su conocimiento.- Raúl Medel Baldeig, Subsecretario de Previsión subrogante.
