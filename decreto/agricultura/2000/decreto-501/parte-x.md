@@ -1,1 +1,0 @@
-Modifícase el Nº 2 del decreto supremo Nº 33, de 1999, del Ministerio de Agricultura que crea el Consejo del Fondo de Promoción de Exportaciones Agropecuarias, en el sentido de sustituir en su letra f) el numeral ''Cuatro'' por ''Cinco''.
