@@ -1,0 +1,2 @@
+Por decreto MOP Nº1.107 de fecha 28 de junio del 2002, se expropió el lote de terreno Nº25, superficie 330 m2, Rol Nº281-26, comuna de Pelluhue, VII Región, para la obra ''Camino Chovellen - Cobquecura, Sector: Chovellen - Límite Regional, Tramo 18,260.00 a Km.
+35,158.60'' y se acordó el valor de indemnización con su propietaria Gina Isabel Fernández López, ascendente a la cantidad de $5.535.002.-
