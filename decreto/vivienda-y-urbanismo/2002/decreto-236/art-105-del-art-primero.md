@@ -1,0 +1,1 @@
+Artículo 105.- La constitución de servidumbres, concesiones o la celebración de contratos destinados a permitir la provisión y/o almacenamiento de materiales de construcción y la obtención de licencias o permisos que se requieran para la ejecución de las obras, serán de responsabilidad y cargo del contratista.

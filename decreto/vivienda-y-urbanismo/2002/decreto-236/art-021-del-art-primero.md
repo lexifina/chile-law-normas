@@ -1,0 +1,1 @@
+Artículo 21.- La adquisición de materiales y el arrendamiento de maquinarias y vehículos deberán ser autorizados por la I.T.O. y se regirán por las normas pertinentes de los artículos 140 y siguientes de este reglamento.
