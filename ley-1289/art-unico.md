@@ -1,0 +1,1 @@
+ARTICULO UNICO. Autorízase al Presidente de la República para que invierta la suma de cuatrocientos veinte mil pesos en la instalacion del alumbrado eléctrico i reparacion de los deterioros sufridos en el malecon de Valparaiso.
