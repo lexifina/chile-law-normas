@@ -1,0 +1,1 @@
+Artículo sexto transitorio: Lo dispuesto en la oración final del inciso 2° del N° 1 del artículo 84 de la Ley General de Bancos, modificado por el presente decreto ley, regirá seis meses después de su publicación.
