@@ -1,0 +1,4 @@
+Contraloria General de la Republica División de la Vivienda y Urbanismo y Obras Públicas y Transportes Subdivisión Jurídica Cursa con alcance resoluciones N°s. 18 y 19, de 1995, del Ministerio de Transportes y Telecomunicaciones N° 14.424.- Santiago, 11 de Mayo de 1995.
+La Contraloría General ha dado curso regular a los documentos del epígrafe, en el entendido que los contratos que aprueban corresponden a los de concesión para la prestación de los servicios de transporte "Avenida Matta - Lo Sierra N° 690" y "Pablo de Rokha - Vitacura N° 330", respectivamente, celebrados entre el Ministerio de Transportes y Telecomunicaciones y las empresas que señalan, antecedente que resulta preciso consignar, en lo sucesivo, en el texto de los pertinentes actos administrativos que se expidan.
+Saluda atentamente a US., Osvaldo Iturriaga Ruiz, Contralor General de la República.
+Al Señor Ministro de Transportes y Telecomunicaciones P r e s e n t e
