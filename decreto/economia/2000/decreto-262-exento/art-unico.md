@@ -1,1 +1,0 @@
-Artículo único: Se modifica el número 2) del decreto exento Nº 5, de fecha 5 de enero de 1999, de esta Secretaría de Estado, en el sentido de reemplazar el domicilio indicado en el mismo por la calle Padre Román Nº 5211, de la comuna de Vitacura.
