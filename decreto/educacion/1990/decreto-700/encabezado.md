@@ -1,0 +1,3 @@
+AUTORIZA CIRCULACION DE VEHICULO QUE INDICA, EN CONDICIONES QUE SEÑALA, PERTENECIENTE A LA SUBSECRETARIA DEL MINISTERIO DE EDUCACION
+Núm. 700.- Santiago, 05 de Octubre de 1990.- Considerando: Que, las autoridades del Ministerio de Educación deben entre otras funciones tomar contacto permanente con las diferentes comunidades escolares del país, para lo cual necesitan contar con vehículos motorizados para el traslado en forma oportuna y expedita; y, Visto: Lo dispuesto en el decreto ley No. 799 de 1974; DFL No. 12-2345 de 1979; Ords. N°s. 2610 y 2868, ambos de 1990 de Secretario Regional Ministerial de Educación de la Xª Región de Los Lagos y en los artículos 32 No. 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
