@@ -1,4 +1,6 @@
-DECLARA MONUMENTO HISTORICO LAS COLECCIONES DE LIBROS, OLEOS Y BIENES MUEBLES QUE INDICA PERTENECIENTES AL INSTITUTO NACIONAL JOSE MIGUEL CARRERA
+DECLARA MONUMENTO HISTORICO LAS COLECCIONES DE LIBROS,
+OLEOS Y BIENES MUEBLES QUE INDICA PERTENECIENTES AL
+INSTITUTO NACIONAL JOSE MIGUEL CARRERA
 Núm. 337 exento.- Santiago, 25 de mayo de 2004.-
 Considerando:
 Que el Instituto Nacional es un importante establecimiento educacional, ubicado en Arturo Prat Nº 33 de la comuna de Santiago, Región Metropolitana, cuyo decreto de fundación data del 27 de julio de 1813, como resultado de la fusión de la Academia de San Luis, el Convictorio Carolino, la Real Universidad de San Felipe y el Seminario Conciliar. Concebido por Juan Egaña en su Plan de Gobierno de 1810 e impulsado por Manuel de Salas y Fray Camilo Henríquez en 1811 y 1812, fue emplazado en el lugar que hasta hoy día ocupa por gestión de los institutanos Manuel Bulnes, Manuel Montt y Antonio Varas.
