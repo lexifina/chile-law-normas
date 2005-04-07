@@ -1,0 +1,1 @@
+Artículo 16°: Cerrado el respectivo registro, el Secretario Municipal procederá a convocar por escrito y con una anticipación no inferior a 10 días, a las organizaciones o actividades inscritas a la asamblea en que se elegirán los miembros del Consejo. El Secretario Municipal procurará emplear los medios más idóneos para asegurar la convocatoria.

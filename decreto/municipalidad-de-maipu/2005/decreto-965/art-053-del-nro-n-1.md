@@ -1,0 +1,1 @@
+Artículo 53°: El Alcalde o el Vicepresidente en caso de ausencia del primero abrirá la sesión ocupando la formula: "En nombre de Dios se abre la sesión". Abierta la sesión, quien la preside someterá a la aprobación del Consejo, el acta de la sesión anterior o de aquellas que se encuentren pendientes, y se proseguirá en el orden establecido o acordado para la tabla.

@@ -1,0 +1,2 @@
+Artículo 35°: El Consejo deberá contar con el debido financiamiento para su funcionamiento, el cual se establecerá anualmente en el presupuesto municipal. El Consejo se relacionará con la Dirección de Desarrollo Comunitario para los efectos de programar y coordinar la ejecución del presupuesto aprobado para su funcionamiento, la que actuará en coordinación, a su vez, con la Dirección de Administración y Finanzas.
+En todo caso, los cargos de consejeros no darán lugar a ningún tipo de estipendio por su desempeño.
