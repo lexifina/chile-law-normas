@@ -1,5 +1,4 @@
-1. Modifícase la resolución Nº 197 de 2005, en el
-sentido que se establece como nueva área regulada el polígono de 14 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
+1. Modifícase la resolución Nº 197 de 2005, en el sentido que se establece como nueva área regulada el polígono de 14 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
 Datum: Psad 56 (Huso 19)
 Coordenadas UTM
 Vértice Norte Este
@@ -17,5 +16,5 @@ Vértice Norte Este
 12 6219340 334616
 13 6221372 335092
 14 6224261 337537
-2. Amplíase la aplicación de las regulaciones cuarentenarias establecidas en resolución Nº 197, a la nueva área definida en la presente
-resolución. 3. Esta nueva área regulada se considera como tal desde el 18 de marzo de 2005, fecha de la detección que modificó las coordenadas UTM.
+2. Amplíase la aplicación de las regulaciones cuarentenarias establecidas en resolución Nº 197, a la nueva área definida en la presente resolución.
+3. Esta nueva área regulada se considera como tal desde el 18 de marzo de 2005, fecha de la detección que modificó las coordenadas UTM.
