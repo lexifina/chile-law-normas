@@ -1,0 +1,1 @@
+Artículo 27°: El Consejo Económico y Social Comunal estará constituido por su Asamblea general, por su Presidente, Vicepresidente y Secretario. Asimismo, existirá un Comité Ejecutivo integrado por el Vicepresidente, el Secretario y otros tres miembros en calidad de Directores.

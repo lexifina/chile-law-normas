@@ -1,0 +1,2 @@
+Artículo 22°: El secretario municipal levantará acta de todo lo obrado en la asamblea como los resultados obtenidos tanto para consejeros titulares como suplentes dejando constancia de los votos blancos y nulos. Del mismo modo quedarán bajo custodia los votos emitidos.
+Será responsabilidad del secretario municipal cautelar la debida transparencia y formalidad del proceso electoral, debiendo asegurar que el voto sea secreto.
