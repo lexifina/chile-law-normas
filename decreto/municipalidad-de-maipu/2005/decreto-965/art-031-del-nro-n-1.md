@@ -1,0 +1,2 @@
+Artículo 31°: El Comité Ejecutivo será integrado por el Vicepresidente, el Secretario y por tres consejeros en calidad de Directores. Cada estamento estará representado por el miembro titular con mayor votación obtenida en la Asamblea Constitutiva del Cesco.
+El Comité Ejecutivo tendrá a su cargo la labor de propender y velar por el cumplimiento de los acuerdos del Consejo, y efectuar las gestiones necesarias para el adecuado ejercicio de sus atribuciones.

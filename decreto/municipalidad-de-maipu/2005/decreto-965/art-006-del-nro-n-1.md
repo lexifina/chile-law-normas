@@ -1,0 +1,2 @@
+Artículo 6°: Serán aplicables a los miembros del Consejo Económico y Social Comunal las mismas causales de inhabilidad e incompatibilidad establecidas para los miembros del Concejo Municipal en los artículos 74 y 75 letra B) de la ley 18.695.
+Asimismo, el cargo de Consejero del Consejo Económico y Social Comunal será incompatible con los cargos de consejero regional, concejal y consejero del Consejo Económico y Social Provincial.

@@ -1,0 +1,1 @@
+Artículo 23°: Elegidos los consejeros por los respectivos estamentos, el Secretario Municipal procederá a convocar por escrito a la asamblea constitutiva del Consejo Económico y Social Comunal, señalando en la notificación el día, hora y lugar de su realización, así como objeto de la misma.
