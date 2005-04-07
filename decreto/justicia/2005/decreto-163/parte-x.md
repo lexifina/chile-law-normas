@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 155, de 5 de febrero de 2004, en el sentido de dejar establecido que don Marcelo Alberto Morales Torres (RUN Nº 7.683.811-9), Síndico Privado de Quiebras, ejercerá sus funciones en las Regiones Metropolitana, Primera, Cuarta, Quinta, Sexta, Séptima y Octava.
