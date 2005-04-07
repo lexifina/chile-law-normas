@@ -1,0 +1,1 @@
+Por decreto exento Nº 43 de fecha 13 de enero de 2005, del Ministerio de Educación, se reemplazan a contar del año 2004, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Salesianos Don Bosco, que fueran aprobadas por decreto exento de Educación Nº 639 del 11 de septiembre de 2001.
