@@ -1,0 +1,1 @@
+Artículo 11°: Para efectos de determinar la representación de las organizaciones y actividades en los estamentos respectivos, se abrirá en la Secretaría Municipal un registro público a cargo del Secretario Municipal. En dicho registro se inscribirán separadamente y en el estamento correspondiente, las organizaciones y actividades interesadas en participar en el Consejo.
