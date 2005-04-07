@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el decreto exento de Educación Nº 337, de 25 de mayo de 2004, que declaró Monumento Histórico las colecciones de libros, óleos y bienes muebles que se indican, en el sentido que el nombre correcto del establecimiento educacional es "Instituto Nacional General José Miguel Carrera".
