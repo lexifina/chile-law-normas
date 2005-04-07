@@ -1,0 +1,2 @@
+Artículo 7°: Los Consejeros serán elegidos en asambleas separadas por estamento, previa citación por escrito del secretario municipal a las organizaciones y personas naturales o jurídicas inscritas en el Registro Público que al efecto se abrirá en la Secretaría Municipal.
+En cada estamento serán electos Consejeros Titulares y Suplentes, de acuerdo a las proporciones establecidas en el Art. 10, según el orden de prelación que determine el número de votos obtenidos por cada uno de los candidatos.
