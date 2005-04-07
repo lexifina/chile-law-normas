@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Lazo de Dama a la señora Noeline Mary Gentle, profesora distinguida por su contribución a la enseñanza y promoción del idioma inglés en Chile a través del Programa "Chile: País Bilingüe" y por su aporte en el fortalecimiento de los vínculos en materia educacional entre Chile y Australia.
