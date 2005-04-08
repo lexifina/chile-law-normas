@@ -1,0 +1,1 @@
+Delégase en el Subsecretario de Guerra, bajo la fórmula "Por Orden del Ministro", la facultad para efectuar empleos a contrata y contratar personal a honorarios asimilados a grado, para satisfacer las necesidades propias del servicio.
