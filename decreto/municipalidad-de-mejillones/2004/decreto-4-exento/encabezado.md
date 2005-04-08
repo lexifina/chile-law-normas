@@ -1,0 +1,3 @@
+PLAN SECCIONAL BALNEARIOS PUNTA ITATA - HORNITOS, MEJILLONES
+Núm. 2001/04 exento.- Mejillones, 29 de diciembre de 2004.- Vistos: El decreto alcaldicio Nº26/04-R, de fecha 06.12.2004; el proyecto de Plan Seccional Balneario Punta Itata - Hornitos, de Mejillones; el Plan Regulador Intercomunal del Borde Costero de la II Región; el Plan Regulador del Puerto y Bahía de Mejillones; el acuerdo Nº03/04 del Concejo Municipal de Mejillones, adoptado en Sesión Nº04/2004 Extraordinaria, el 20 de diciembre de 2004; lo establecido en el artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones, y lo previsto en el artículo Nº65 letra b) de la Ley 18.695, Orgánica Constitucional de Municipalidades y sus modificaciones posteriores:
+O r d e n a n z a
