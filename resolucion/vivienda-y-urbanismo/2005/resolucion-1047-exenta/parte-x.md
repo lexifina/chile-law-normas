@@ -1,0 +1,2 @@
+1º.- Suspéndese a partir de la fecha de publicación de la presente resolución y hasta el 1º de octubre de 2005, la aplicación de la resolución exenta Nº 534 (V. y U), de 2005, que aprueba Itemizado Técnico de Construcción para la Exigencia de Proyectos del Fondo Concursable para Proyectos Habitacionales Solidarios.
+2º.- La presente resolución no afectará los actos válidamente ejecutados durante el período de vigencia de la resolución exenta Nº 534 (V. y U.), de 2005, cuya aplicación se suspende en el número anterior.
