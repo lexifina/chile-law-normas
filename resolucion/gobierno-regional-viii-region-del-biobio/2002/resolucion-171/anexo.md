@@ -22,7 +22,7 @@ En el Area de Planificación Metropolitana los instrumentos de planificación lo
 ARTICULO 2.0.2.- Para los efectos de regular el desarrollo físico y orientar el proceso de desarrollo urbano, el Area de Planificación Metropolitana se dividirá en las siguientes macro áreas, graficadas en el plano PRMC-01: Area Urbana Metropolitana, Areas de Protección y de Riesgo y Area Rural Metropolitana.
 ARTICULO 2.0.3 .- El Area Urbana Metropolitana es aquella comprendida por el Límite Urbano de Extensión Metropolitana y se divide en Area Urbana Consolidada y Area de Extensión Urbana. El Límite Urbano de Extensión Metropolitana del Plan Regulador Metropolitano de Concepción es la línea imaginaria que se grafica en el plano PRMC - 01.
 ARTICULO 2.0.4.- Se entenderá por Area Urbana Consolidada a aquella que por sus condiciones naturales y antrópicas acoge el crecimiento de la población urbana y sus actividades. Esta área conforma el territorio urbano consolidado de las 10 comunas que integran el Area de Planificación Metropolitana.
-ARTICULO 2.0.5.- Se entenderá por Area de Extensión Urbana aquella que por sus condiciones naturales y antrópicas está destinada a acoger el crecimiento futuro del Area Urbana Consolidada. Esta Area se emplaza entre el límite urbano del plan regulador comunal y el límite urbano de extensión metropolitana de este plan regulador metropolitano.
+ARTICULO 2.0.5.- Se entenderá por Area de Extensión Urbana aquella que por sus condiciones naturales y antrópicas está destinada a acoger el crecimiento futuro del Area Urbana Consolidada. Esta Area se emplaza de preferencia y mayoritariamente entre el límite urbano del plan regulador comunal y el límite urbano de extensión metropolitana de este plan regulador metropolitano.
 ARTICULO 2.0.6.- Se entenderá por Area Rural Metropolitana aquella área ubicada fuera del Límite Urbano de Extensión Metropolitana del PRMC y que representa el territorio rural de las comunas que integran el Area de Planificación Metropolitana, que en razón de sus condiciones naturales y antrópicas, está destinada preferentemente al desarrollo de actividades agrícolas, forestales, mineras y turísticas.
 El Area Rural Metropolitana es un territorio habitado por agrupaciones menores de población, cuya tipología de asentamientos humanos está constituida por aldeas, caseríos, villorrios campesinos, asentamientos mineros, fundos - estancias - haciendas, parcelas - hijuelas, comunidades agrícolas, campamentos, y otros no clasificables en una categoría censal rural.
 ARTICULO 2.0.7.- Se entenderá por Areas de Protección y de Riesgo aquellas áreas ubicadas indistintamente en el Area Urbana Metropolitana o en el Area Rural Metropolitana, que en razón de sus especiales condiciones de valor natural y/o antrópicas, y/o de riesgo para el asentamiento humano, requieren de normas especiales de protección y/o resguardo para ser ocupadas, o no se recomienda su ocupación.
@@ -30,7 +30,7 @@ ARTICULO 2.0.8.- Se entenderá por Sistema Metropolitano de Areas Verdes y Zonas
 ARTICULO 2.0.9.- Para los efectos de la aplicación del presente PRMC se entenderá por destinos o usos del suelo a las actividades que se desarrollan en territorios o áreas, predios, recintos, instalaciones, construcciones o edificios, y que se agrupan en las siguientes categorías:
 Habitacional: Es aquel que concentra la actividad básica de habitar, cuya expresión física está constituida por la vivienda, la que puede ser de baja altura, de media altura o en altura, pudiendo también clasificarse en vivienda unifamiliar y colectiva. De acuerdo a sus diferentes formas de agrupamiento, se clasifican en viviendas aisladas, pareadas o continuas.
 En este destino, denominado también Residencial, se incluye, además, hogares de acogida y hospedaje sin servicios comerciales adjuntos.
-Las viviendas podrán consultar el funcionamiento de pequeño comercio, industrias artesanales o el ejercicio de una actividad profesional, en tanto su principal destino subsista como habitacional y no supere el 50% de su superficie. Con todo, cuando estas actividades complementarias a la vivienda sobrepasen la mitad de la superficie edificada de la misma, dichas actividades deberán cumplir con los usos de suelo permitidos para la zona donde se emplazan.
+ELIMINADO
 Equipamiento: Es aquel que complementa las funciones básicas de habitar y además presta servicios a otras actividades, como las funciones productivas y de circulación. Con objeto de armonizar los diversos equipamientos entre sí y con otros destinos, se clasifica en: Comercio, Culto, Cultura, Deportes, Educación, Esparcimiento y Turismo, Salud, Seguridad, Servicios y Organizaciones Sociales.
 Los servicios artesanales y profesionales, se entenderán siempre incluidos en cualquier uso de suelo destinado a equipamiento. Asimismo, los demás servicios se entenderán también incluidos en cualquier tipo de equipamiento, salvo prohibición expresa en el plan regulador comunal.
 Infraestructura de Transporte: Es aquel que corresponde al desarrollo de actividades orientadas al transporte marítimo, fluvial, terrestre (ferroviario y rodoviario) y aéreo, cuya función principal es el transporte de pasajeros y la transferencia y almacenamiento de carga. Se incluyen en este destino los terminales de transporte aéreos, marítimos, ferroviarios y rodoviarios, de carga y descarga, la vialidad y otras actividades complementarias al uso transporte.
@@ -42,11 +42,12 @@ Areas Verdes: Este destino se refiere a las plazas, parques y áreas libres dest
 El destino Area Verde se entenderá siempre permitido en todas las zonas del presente PRMC, por lo que no es necesario mencionarlo cada vez, salvo que expresamente se prohíba.
 Agropecuario: Es aquel que corresponde al desarrollo de actividades productivas propias de la agricultura y ganadería. Estas actividades son eminentemente rurales y se relacionan directamente con la calidad de los recursos naturales.
 Silvícola: Es aquel que corresponde al desarrollo de actividades forestales tanto de protección como productivas. Las primeras, referidas a bosques nativos sin fines de explotación comercial, y las segundas, a plantaciones, labores de manejo y explotación de bosques con fines comerciales y sus actividades complementarias.
-Minero: Es aquel que corresponde al desarrollo de actividades productivas de tipo extractivas, propias de las explotaciones mineras metálicas y no metálicas. Se incluyen, además en este destino, para los efectos de la presente Ordenanza, las faenas de extracción de áridos de los cauces de ríos, de arcillas destinadas a la fabricación de ladrillos y las labores de transformación y molienda de productos mineros metálicos y no metálicos.
+Minero: Es aquel que corresponde al desarrollo de actividades productivas propias de las explotaciones mineras metálicas y no metálicas y sus labores de transformación y molienda.
 ARTICULO 2.0.10.- La referencia a un determinado destino, en forma genérica, se entenderá hecha a todas las actividades comprendidas en su definición, salvo que se señalen o exceptúen expresamente algunas de ellas.
 Con excepción de los destinos Area Verde y Vialidad, aquellos expresamente no permitidos para cada zona, se entenderán prohibidos en ella.
 ARTICULO 2.0.11.- Se entenderá por Estudio de Prefactibilidad Urbana al instrumento de ordenamiento espacial que defina los aspectos físicos del área donde se emplaza, sus conexiones viales y accesibilidad, sus dotaciones de infraestructura y las compatibilidades de uso de suelo, que permitan insertar armónicamente un proyecto, en la zona de extensión urbana en que se localiza.
 ARTICULO 2.0.12.- Se entenderá por Estudio de Impacto Urbano a aquel que identifica los efectos territoriales de un proyecto en el entorno urbano donde se emplaza, definiendo las medidas y acciones que se requieran para su adecuada inserción en el funcionamiento de la ciudad. Estos efectos se refieren a aquellos que pudieran incidir en el sistema de transporte; en la ocupación y uso del suelo; en las demandas de equipamiento, áreas verdes e infraestructura; en el paisaje urbano, y en los patrimonios que existan en el lugar.
+ARTÍCULO 2.0.13.- Los usos de suelo o destinos permitidos en las zonas definidas en el presente Plan Regulador Metropolitano de Concepción podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar dichos destinos al interior de cada zona respectivamente.
 T I T U L O III
 ZONIFICACION GENERAL DEL AREA URBANA CONSOLIDADA
 ARTICULO 3.0.1.- El Area Urbana Consolidada, definida en el artículo 2.0.4. del Título II de la presente Ordenanza, forma parte del Area Urbana Metropolitana y se divide en las siguientes zonas de nivel metropolitano:
@@ -112,14 +113,12 @@ ZHM - 37 COLCURA LOTA
 ARTICULO 3.1.3.- Los destinos permitidos en la ZHM son los siguientes:
 . Habitacional.
 . Equipamiento.
-. Infraestructura de Transporte terrestre
-(ferroviario y rodoviario) y fluvial.
-. Industrial: Industria y almacenamiento inofensivo
-y talleres inofensivos o molestos, calificados
-por la autoridad competente.
+. Infraestructura de Transporte terrestre (ferroviario y rodoviario) y fluvial.
+. Industrial: Industria y almacenamiento inofensivo y talleres inofensivos o molestos, calificados por la autoridad competente.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
 ARTICULO 3.1.4.- En la ZHM se permitirán, además, en forma excepcional, siempre que el plan regulador comunal o seccional así lo establezca, las actividades de industria y almacenamiento, calificadas como molestas, e informadas favorablemente por el Servicio de Salud respectivo, es decir, con sus impactos mitigados o riesgos controlados, de acuerdo con lo señalado en el Capítulo VIII.2 de la presente Ordenanza. Sin perjuicio de lo anterior, dichas actividades deberán optimizar sus procesos productivos con el fin de mejorar su calificación ambiental.
 ARTICULO 3.1.5.- Los proyectos de urbanización con destino habitacional que se emplacen en la ZHM deberán respetar la densidad habitacional bruta establecida por los planes reguladores comunales o seccionales para dicha zona o sector, o en su defecto, contemplar una densidad habitacional bruta mínima igual o superior a la densidad promedio real existente en la zona o barrio donde se emplacen.
-ARTICULO 3.1.6.- En los sectores de la ZHM que no disponen de planes reguladores o seccionales, y mientras éstos no se confeccionen o modifiquen, las condiciones de subdivisión predial y de edificación serán las siguientes:
+ARTICULO 3.1.6.- En los sectores de la ZHM que no disponen de planes reguladores o seccionales, y mientras éstos no se confeccionen o amplíen sus limites urbanos vigentes, las condiciones de subdivisión predial y de edificación serán las siguientes:
 . Subdivisión predial mínima = 200 m2
 . Coeficiente máximo de ocupación de suelo = 0,6
 . Coeficiente máximo de constructibilidad = 1
@@ -147,15 +146,13 @@ ZI - 14 SCHWAGER CORONEL
 ZI - 15 MANCO PONIENTE CORONEL
 ZI - 16 COLCURA LOTA
 ARTICULO 3.2.3.- Los destinos permitidos en la ZI son los siguientes:
-. Industrial: calificado como inofensivo o molesto
-por la autoridad competente.
-. Infraestructura de Transporte de apoyo a la actividad
-industrial.
+. Industrial: calificado como inofensivo o molesto por la autoridad competente.
+. Infraestructura de Transporte de apoyo a la actividad industrial.
 . Equipamiento asociado a la actividad industrial.
-. Habitacional: Sólo vivienda unifamiliar necesaria
-para el funcionamiento de la actividad industrial.
+. Habitacional: Sólo vivienda unifamiliar necesaria para el funcionamiento de la actividad industrial.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
 ARTICULO 3.2.4.- En la zona ZI-8 San Vicente, ZI-12 Escuadrón y ZI-16 Colcura, se permitirá, además, la industria y almacenamiento peligroso, previo cumplimiento de las exigencias establecidas en la Ley 19.300 sobre Bases Generales del Medio Ambiente, de la normativa que precise el plan regulador comunal o seccional respectivo, y siempre que cuente con el informe favorable del Servicio de Salud correspondiente, es decir, con sus impactos mitigados o riesgos controlados.
-ARTICULO 3.2.5.- En los sectores de la ZI que no disponen de planes reguladores o seccionales, y mientras éstos no se confeccionen o modifiquen, las condiciones de subdivisión predial y de edificación serán las siguientes:
+ARTICULO 3.2.5.- En los sectores de la ZI que no disponen de planes reguladores o seccionales, y mientras éstos no se confeccionen o amplíen sus limites urbanos vigentes, las condiciones de subdivisión predial y de edificación serán las siguientes:
 Para Industria, Almacenamiento, Bodegaje y Transporte:
 . Subdivisión predial mínima = 2.000 m2
 . Coeficiente máximo de ocupación de suelo = 0,7
@@ -163,8 +160,7 @@ Para Talleres, Equipamiento y Vivienda necesaria para el funcionamiento de la ac
 . Subdivisión predial mínima = 300 m2
 . Coeficiente máximo de ocupación de suelo = 0,8
 ARTICULO 3.2.6.- En la ZI, con excepción de las señaladas en el artículo 3.2.4 precedente, se permitirá, además, en forma excepcional sólo las instalaciones existentes de industria y almacenamiento calificadas como peligrosas, e informadas favorablemente por el Servicio de Salud, es decir, con sus impactos mitigados o riesgos controlados. Dichas instalaciones podrán continuar desarrollándose sin aumentar su superficie predial con actividades peligrosas, y deberán optimizar sus procesos productivos con el fin de mejorar su calificación ambiental.
-CAPITULO III. 3 ZONA DE ALMACENAMIENTO, ACOPIO Y
-BODEGAJE
+CAPITULO III. 3 ZONA DE ALMACENAMIENTO, ACOPIO Y BODEGAJE
 ARTICULO 3.3.1.- La Zona de Almacenamiento, Acopio y Bodegaje, ZAB, corresponde a aquellas áreas destinadas a concentrar la infraestructura de apoyo a la actividad productiva de nivel metropolitano.
 ARTICULO 3.3.2.- Las ZAB establecidas y graficadas en el plano PRMC-01, son las siguientes:
 ZONA DE ALMACENAMIENTO ACOPIO Y BODEGAJE
@@ -176,20 +172,18 @@ ZAB - 4 PETROX SUR TALCAHUANO
 ZAB - 5 EL MANCO CORONEL
 ZAB - 6 PATAGUAL CORONEL
 ARTICULO 3.3.3 .- Los destinos permitidos en la ZAB son los siguientes:
-. Industrial: Industria inofensiva, almacenamiento,
-acopio y bodegaje, calificado como inofensivo y/o
-molesto, informado favorablemente por el Servicio
-de Salud respectivo, es decir, con sus impactos
-mitigados o riesgos controlados.
+. Industrial: Industria inofensiva, almacenamiento, acopio y bodegaje, calificado como inofensivo y/o molesto, informado favorablemente por el Servicio de Salud respectivo, es decir, con sus impactos mitigados o riesgos controlados.
 . Equipamiento: Asociado a la actividad referida
 . Infraestructura de Transporte.
-. Habitacional: Sólo vivienda unifamiliar necesaria
-para el funcionamiento de la actividad.
+. Habitacional: Sólo vivienda unifamiliar necesaria para el funcionamiento de la actividad.
 Excepcionalmente en las zonas ZAB-2 Isla Rocuant, ZAB-3 Carriel Norte y ZAB-6 Patagual, se permitirá el uso de industria molesta, informada favorablemente por el Servicio de Salud respectivo, es decir, con sus impactos mitigados o riesgos controlados.
 En la parte de la zona ZAB-2 Isla Rocuant que se encuentra afectada por la restricción del cono de aproximación del aeródromo Carriel Sur, se aplicará lo dispuesto en el artículo 7.2.8 de la presente Ordenanza.
 En las zonas ZAB-2 Isla Rocuant y ZAB-3 Carriel Norte se deberá considerar una faja de separación y amortiguación de 50 m. de ancho, localizada en el borde de contacto con la zona ZVN-6. Esta faja podrá ser destinada a áreas verdes, recreación, esparcimiento, vialidad, casetas de vigilancia y espacios de exhibición.
+Excepcionalmente en la parte de la zona ZAB-5 El Manco emplazada al norte del estero del mismo nombre, se prohíbe el destino de almacenamiento, acopio y bodegaje molesto y se permite el destino habitacional de loteos y conjuntos habitacionales y su equipamiento, debiendo cumplir, según corresponda, lo señalado en el artículo 8.2.4 de la presente Ordenanza.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
 ARTICULO 3.3.4.- Los predios destinados a industria, almacenamiento, acopio y bodegaje, que se emplacen en estas zonas, calificados como molestos y que colinden con zonas de destino habitacional, deberán cumplir con lo establecido en el artículo 8.2.4 de la presente Ordenanza.
-ARTICULO 3.3.5 .- Las condiciones de ocupación de suelo, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son las siguientes:
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 3.3.5 .- Las condiciones de ocupación de suelo, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
 Para Industria, almacenamiento, bodegaje y transporte:
 . Subdivisión predial mínima = 2.000 m2
 . Coeficiente máximo de ocupación de suelo = 0,7
@@ -239,28 +233,18 @@ JUANA
 ARTICULO 3.4.3.- La delimitación y extensión del área involucrada en los CCE y su normativa específica, serán definidas en los planes reguladores comunales respectivos, debiendo propiciar su reforzamiento como centros de equipamiento y servicios.
 ARTICULO 3.4.4.- Los destinos permitidos en los CCE son los siguientes:
 . Habitacional.
-. Equipamiento asociado a las actividades señaladas
-en el Artículo 3.4.1 de la presente Ordenanza.
-. Industrial: Sólo talleres inofensivos y molestos
-con impactos mitigados, asociados a la actividad
-comercial.
+. Equipamiento asociado a las actividades señaladas en el Artículo 3.4.1 de la presente Ordenanza.
+. Industrial: Sólo talleres inofensivos y molestos con impactos mitigados, asociados a la actividad comercial.
 ARTICULO 3.4.5.- Las Zonas de Equipamiento Metropolitano, ZEM, están constituidas por territorios o predios donde se emplazan instalaciones, construcciones o edificios, cuyo uso exclusivo corresponde a equipamientos de nivel metropolitano, es decir, aquellos cuyo ámbito de acción o área de influencia involucra a dos o más comunas.
 En las ZEM sólo se autorizarán construcciones complementarias a su uso.
 ARTICULO 3.4.6..- Las categorías de ZEM definidas en el PRMC son las siguientes:
-. ZEMC: Zona de Equipamiento Metropolitano de
-Cementerio
-. ZEMD: Zona de Equipamiento Metropolitano de
-Deportes
-. ZEMJ: Zona de Equipamiento Metropolitano de
-Cárcel
-. ZEMU: Zona de Equipamiento Metropolitano de
-Campus Educacional
-. ZEMR: Zona de Equipamiento Metropolitano de
-Recreación
-. ZEMS: Zona de Equipamiento Metropolitano de
-Comercio y Servicios
-. ZEPM: Zona de Equipamiento de Parques
-Metropolitanos
+. ZEMC: Zona de Equipamiento Metropolitano de Cementerio
+. ZEMD: Zona de Equipamiento Metropolitano de Deportes
+. ZEMJ: Zona de Equipamiento Metropolitano de Cárcel
+. ZEMU: Zona de Equipamiento Metropolitano de Campus Educacional
+. ZEMR: Zona de Equipamiento Metropolitano de Recreación
+. ZEMS: Zona de Equipamiento Metropolitano de Comercio y Servicios
+. ZEPM: Zona de Equipamiento de Parques Metropolitanos
 ARTICULO 3.4.7.- Sin perjuicio de las zonas ZEM identificadas en el artículo anterior, los nuevos equipamientos de nivel metropolitano se podrán localizar en todas aquellas zonas del Area de Planificación Metropolitana, donde el destino se permita, para lo cual, el Director de Obras Municipales exigirá que las condiciones de urbanización sean definidas mediante un proyecto específico que contenga planos, memoria explicativa, estudios técnicos, de impacto urbano y/o de riesgos cuando corresponda, y deberá contar, además, con informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, previo a la obtención del permiso municipal correspondiente.
 Corresponderá a las Direcciones de Obras Municipales calificar el nivel metropolitano de estos proyectos, conforme al criterio establecido en el artículo 3.4.5. de la presente Ordenanza.
 ARTICULO 3.4.8.- La Zona de Equipamiento Metropolitano de Cementerio, ZEMC, será destinada exclusivamente a ese uso, y en ella sólo se autorizará la construcción de edificios que lo complementen.
@@ -335,7 +319,7 @@ ZEMU - 4 C. UNIVERSIDAD SAN CONCEPCION
 SEBASTIAN
 ZEMU - 5 C. UNIVERSIDAD SANTA TALCAHUANO
 MARIA
-ARTICULO 3.4.19 .- Las normas de ocupación de suelo y construcción de la ZEMU serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza, y mientras estos planes no se elaboren o modifiquen, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
+ARTICULO 3.4.19 .- Las normas de ocupación de suelo y construcción de la ZEMU serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza, y mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
 ARTICULO 3.4.20.- Las Zonas de Equipamiento Metropolitano Recreacional, ZEMR, forman parte del Sistema Metropolitano de Areas Verdes y Zonas Protegidas, y corresponden a las áreas donde se concentran aquellas actividades de recreación, descanso y esparcimiento de la población. En ellas sólo se permitirán las construcciones complementarias a su uso.
 ARTICULO 3.4.21.- Las ZEMR establecidas y graficadas en el plano PRMC-01 son las siguientes:
 ZONA DE EQUIPAMIENTO RECREACIONAL
@@ -350,7 +334,8 @@ ZEMR - 5 BALNEARIOS LAGUNA SAN PEDRO DE LA
 CHICA PAZ
 ZEMR - 6 BALNEARIOS LAG. LA CORONEL
 POSADA
-ARTICULO 3.4.22.- Los equipamientos recreacionales y sus instalaciones se regirán por las disposiciones legales y reglamentarias vigentes, sobre la materia. Sus normas de ocupación de suelo y construcción serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza, y mientras estos planes no se elaboren o modifiquen, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
+ARTICULO 3.4.22.- Los equipamientos recreacionales y sus instalaciones se regirán por las disposiciones legales y reglamentarias vigentes, sobre la materia. Sus normas de ocupación de suelo y construcción serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza, y mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
+Sin perjuicio de lo anterior, en los terrenos que forman parte de la zona ZEMR-2 Club Hípico que enfrentan la Avda. Las Golondrinas se permitirá el destino habitacional y de equipamiento, siendo sus condiciones de subdivisión predial y edificación las indicadas en el artículo 3.1.6 para la zona ZHM, mientras no se actualice el plan regulador comunal.
 ARTICULO 3.4.23.- Las Zonas de Equipamiento Metropolitano de Comercio y Servicios, ZEMS, corresponden a las áreas donde se concentran principalmente actividades comerciales y de servicios que, por su trascendencia e impacto urbano, requieren ser reconocidas como zonas específicas.
 ARTICULO 3.4.24.- Las ZEMS establecidas y graficadas en el plano PRMC-01 son las siguientes:
 CENTRO COMERCIAL Y DE SERVICIOS
@@ -366,14 +351,11 @@ ZEMS - 7 SECTOR LA POSADA CORONEL
 ARTICULO 3.4.25.- Los destinos permitidos en la ZEMS son los siguientes:
 . Equipamiento.
 . Infraestructura de Transporte terrestre.
-. Industrial: Sólo almacenamiento, acopio y talleres,
-inofensivos y molestos con impactos mitigados.
-. Habitacional: vivienda unifamiliar necesaria para
-el funcionamiento de las actividades descritas y
-eventualmente conjuntos habitacionales
+. Industrial: Sólo almacenamiento, acopio y talleres, inofensivos y molestos con impactos mitigados.
+. Habitacional: vivienda unifamiliar necesaria para el funcionamiento de las actividades descritas y eventualmente conjuntos habitacionales
 En la ZEMS-1 Andalién y ZEMS-2 Palomares se permitirá, además, la industria inofensiva y molesta con impactos mitigados.
-En la parte de las ZEMS que se encuentran afectadas por la restricción del cono de aproximación del aeródromo Carriel Sur, sólo se aplicará lo dispuesto en el artículo 7.2.9 de la presente Ordenanza.
-ARTICULO 3.4.26.- Las condiciones de ocupación de suelo, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son las siguientes:
+En la parte de las ZEMS que se encuentran afectadas por la restricción del cono de aproximación del aeródromo Carriel Sur, sólo se aplicará lo dispuesto en el artículo 7.2.9 de la presente Ordenanza. Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 3.4.26.- Las condiciones de ocupación de suelo, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
 . Subdivisión predial mínima = 500 m2
 . Coeficiente máximo de ocupación de suelo = 0,7
 ARTICULO 3.4.27.- Las Zonas de Equipamiento de Parques Metropolitanos, ZEPM, forman parte del Sistema Metropolitano de Areas Verdes y Zonas Protegidas, y corresponden a las grandes áreas verdes, públicas o privadas, del Area de Planificación Metropolitana, que por su jerarquía, localización y uso de esparcimiento y recreación, prestan un servicio que trasciende el nivel local.
@@ -392,7 +374,8 @@ PAZ
 ZEPM - 7 PARQUE J. ALESSANDRI CORONEL
 ZEPM - 8 PARQUE DE LOTA LOTA
 ARTICULO 3.4.29.- Los destinos permitidos en las ZEPM son Area Verde y su equipamiento complementario, tales como comercio, culto, cultura, deportes, esparcimiento y turismo y servicios afines con la función de parque metropolitano.
-ARTICULO 3.4.30.- Las normas de ocupación de suelo y construcción de la ZEPM serán definidas en los respectivos planes reguladores comunales o seccionales, debiendo cumplir con las normas de la Ordenanza General de Urbanismo y Construcciones, como asimismo, incorporar lo señalado en el artículo 8.1.2 de la presente Ordenanza. Mientras estos planes no se elaboren o modifiquen, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 3.4.30.- Las normas de ocupación de suelo y construcción de la ZEPM serán definidas en los respectivos planes reguladores comunales o seccionales, debiendo cumplir con las normas de la Ordenanza General de Urbanismo y Construcciones, como asimismo, incorporar lo señalado en el artículo 8.1.2 de la presente Ordenanza. Mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
 CAPITULO III. 5 ZONA DE ASENTAMIENTOS COSTEROS
 ARTICULO 3.5.1.- La Zona de Asentamientos Costeros, ZAC, corresponde a los territorios costeros ocupados por caletas de pescadores que, por el grado de consolidación y proyecciones que presentan, es necesario reconocerlas en forma específica.
 ARTICULO 3.5.2.- Las ZAC establecidas y graficadas en el plano PRMC-01, son las siguientes:
@@ -422,13 +405,12 @@ ZAC - 21 CALETA PUERTO NUEVO LOTA
 ZAC - 22 CALETA COLCURA LOTA
 ARTICULO 3.5.3.- Los destinos permitidos en las ZAC son los siguientes:
 . Habitacional.
-. Equipamiento complementario a la habitación, al
-esparcimiento y turismo y a la pesca artesanal.
-. Infraestructura de Transporte asociado a la pesca
-artesanal.
-. Industrial: inofensivo y molesto, asociado a la
-pesca artesanal.
-ARTICULO 3.5.4.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son las siguientes:
+. Equipamiento complementario a la habitación, al esparcimiento y turismo y a la pesca artesanal.
+. Infraestructura de Transporte asociado a la pesca artesanal.
+. Industrial: inofensivo y molesto, asociado a la pesca artesanal.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 3.5.4.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las
+siguientes:
 . Subdivisión predial mínima = 100 m2.
 . Coeficiente máximo de ocupación de suelo = 0,8
 . Altura máxima de construcciones = 7 m.
@@ -452,12 +434,11 @@ ZTBC - 9 PLAYA BLANCA CORONEL- LOTA
 ZTBC - 10 CHIVILINGO LOTA
 ARTICULO 3.6.3.- Los destinos permitidos en la ZTBC son los siguientes:
 . Habitacional.
-. Equipamiento complementario a la habitación y al
-turismo.
-. Infraestructura de Transporte terrestre y marítimo
-de pasajeros.
+. Equipamiento complementario a la habitación y al turismo.
+. Infraestructura de Transporte terrestre y marítimo de pasajeros.
 . Industrial: Sólo talleres inofensivos.
-ARTICULO 3.6.4.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son las siguientes:
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 3.6.4.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
 . Subdivisión predial mínima = 200 m2
 . Coeficiente máximo de ocupación de suelo = 0,6
 . Altura máxima de construcciones = 20 m
@@ -474,8 +455,8 @@ ARTICULO 3.7.3.- Los destinos permitidos en la ZII son los siguientes:
 . Habitacional.
 . Equipamiento.
 . Infraestructura de Transporte.
-. Industrial inofensivo y molesto, sólo para fines
-institucionales de la Armada.
+. Industrial inofensivo y molesto, sólo para fines institucionales de la Armada.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
 ARTICULO 3.7.4.- Los terrenos de más de 5 hectáreas emplazados en la ZII, que dejen de estar bajo la tuición de la Armada, requerirán de un plan seccional para su integración al desarrollo urbano, cuando no exista un instrumento de nivel comunal que los regule.
 CAPITULO III. 8 ZONAS DE INTERES PATRIMONIAL
 ARTICULO 3.8.1.- La Zona de Interés Patrimonial, ZIP, forma parte del Sistema Metropolitano de Areas Verdes y Zonas Protegidas, y corresponde a aquellas zonas que en razón de sus características de valor histórico, cultural, científico o arquitectónico deben ser especialmente reguladas en los instrumentos de planificación territorial de nivel local, a objeto de mantener y conservar sus condiciones de valor patrimonial. Se incluyen en esta categoría, además, las Plazas de Armas o plazas principales de las ciudades y pueblos que integran el Area de Planificación Metropolitana.
@@ -497,7 +478,7 @@ ZIP - 9 CENTRAL CHIVILINGO LOTA
 ZIP - 10 FUERTE DE TALCAMAVIDA HUALQUI
 ZIP - 11 FUERTE DE SANTA SANTA JUANA
 JUANA
-ARTICULO 3.8.3.- La delimitación, zonificación detallada, normas de ocupación de suelo y de construcción de la ZIP serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza. Mientras estos planes no se elaboren o modifiquen, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente y con la autorización del Consejo de Monumentos Nacionales, cuando corresponda de acuerdo con la Ley Nº 17.288 sobre Monumentos Nacionales.
+ARTICULO 3.8.3.- La delimitación, zonificación detallada, normas de ocupación de suelo y de construcción de la ZIP serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza. Mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente y con la autorización del Consejo de Monumentos Nacionales, cuando corresponda de acuerdo con la Ley Nº 17.288 sobre Monumentos Nacionales.
 Los destinos permitidos en la ZIP serán aquellos acordes con el carácter de la zona, en el sentido que no alteren su estado de conservación y permitan su realce y valoración.
 ARTICULO 3.8.4.- Las ZIP que estén declaradas o reconocidas por la Ley Nº 17.288 sobre Monumentos Nacionales, deberán, además de cumplir con las disposiciones de la presente Ordenanza, atenerse a lo establecido en dicha Ley.
 ARTICULO 3.8.5.- Los siguientes Monumentos Nacionales deberán ser incorporados en los respectivos planes reguladores comunales y/o seccionales, con objeto de reconocer y realzar su valor patrimonial:
@@ -531,14 +512,12 @@ MARIA
 ZTT - 13 PUERTO DE LOTA LOTA
 ARTICULO 3.9.3.- Los destinos permitidos en esta zona son los siguientes:
 . Infraestructura de Transporte.
-. Equipamiento asociado a las actividades de
-transferencia y almacenaje.
-. Industrial: Sólo almacenamiento inofensivo,
-molesto y eventualmente peligroso
-. Habitacional: Vivienda necesaria para el
-funcionamiento de la actividad.
+. Equipamiento asociado a las actividades de transferencia y almacenaje.
+. Industrial: Sólo almacenamiento inofensivo, molesto y eventualmente peligroso
+. Habitacional: Vivienda necesaria para el funcionamiento de la actividad.
 En la Zona ZTT-4 Puerto Naval de Talcahuano se permitirá además, los usos de suelo permitidos para la Zona de Interés Institucional señalados en el artículo 3.7.3 de la presente Ordenanza.
-ARTICULO 3.9.4.- Las condiciones de ocupación de suelo, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son las siguientes:
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 3.9.4.- Las condiciones de ocupación de suelo, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
 . Subdivisión predial mínima = 3.000 m2
 . Coeficiente máximo de ocupación de suelo = 0,6
 En la zona ZTT-7 Puerto Isla Rocuant se deberá considerar una faja de separación y amortiguación de 50 m. de ancho, localizada en el borde de contacto con la zona ZVN-6. Esta faja podrá ser destinada a áreas verdes, recreación, esparcimiento, vialidad, casetas de vigilancia y espacios de exhibición.
@@ -548,16 +527,15 @@ T I T U L O IV
 ZONIFICACION GENERAL DEL AREA DE EXTENSION URBANA
 ARTICULO 4.0.1.- El Area de Extensión Urbana definida en el artículo 2.0.5. del Título II de la presente Ordenanza, forma parte del Area Urbana Metropolitana y se divide en las siguientes zonas de nivel metropolitano:
 . ZEHM: Zona de Extensión Habitacional Mixta
-. ZEHP: Zona de Extensión Habitacional
-Preferente
+. ZEHP: Zona de Extensión Habitacional Preferente
 . ZEP : Zona de Extensión en Pendiente
 . ZDC : Zona de Desarrollo Condicionado
 . ZEI : Zona de Extensión Industrial
 ARTICULO 4.0.2 .- La consolidación del Area de Extensión Urbana se producirá en la medida que ésta se incorpore al Area Urbana Consolidada, a través de la confección o modificación de los instrumentos de planificación territorial de nivel local, que establezca la zonificación detallada de los usos de suelo, su normativa específica de urbanización y construcción y demás condiciones acordes con las características del terreno. Las disposiciones de estos instrumentos deben ser concordantes con las normas establecidas en la presente Ordenanza y en la Ordenanza General de Urbanismo y Construcciones.
 ARTICULO 4.0.3.- Sin perjuicio de lo señalado en el artículo anterior, y mientras no se hayan elaborado o modificado los referidos instrumentos de planificación, las Direcciones de Obras Municipales otorgarán los permisos y/o aprobaciones, dando cumplimiento a las normas establecidas en la Ordenanza General de Urbanismo y Construcciones y en la presente Ordenanza. Para las subdivisiones, loteos y/o urbanizaciones, de todo tipo, se requerirá en forma previa un informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, en el cual se fijarán las condiciones de urbanización.
-ARTICULO 4.0.4.- Los proyectos de loteos y/o urbanizaciones, de todo tipo, que se localicen en el Area de Extensión Urbana deberán contemplar las obras de infraestructura, de habilitación y servicio del terreno, necesarias para su adecuada integración y saneamiento, en relación con la zona donde se emplacen. Estos proyectos deberán presentarse acompañados de planos, memoria explicativa, estudios técnicos, de impacto urbano y/o de riesgo cuando corresponda, necesarios para definir dichas obras.
-ARTICULO 4.0.5.- En los proyectos de loteos y/o urbanizaciones, de todo tipo, cuya superficie sea igual o superior a 10 ha, mientras no se hayan elaborado o modificado los referidos instrumentos de planificación de nivel local, se deberá presentar además de lo exigido en el artículo anterior, un estudio de prefactibilidad urbana, referido a su inserción en la zona de extensión urbana en que se emplacen, de acuerdo a lo definido en el artículo 2.0.11 de la presente Ordenanza.
-ARTICULO 4.0.6.- Los proyectos de equipamiento de nivel metropolitano que se emplacen en el Area de Extensión Urbana deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 de la presente Ordenanza.
+ARTICULO 4.0.4.- Los anteproyectos y proyectos de loteos y/o urbanizaciones, de todo tipo, que se localicen en el Area de Extensión Urbana deberán contemplar las obras de infraestructura, de habilitación y servicio del terreno, necesarias para su adecuada integración y saneamiento, en relación con la zona donde se emplacen. Estos proyectos deberán presentarse acompañados de planos, memoria explicativa, estudios técnicos, de impacto urbano y/o de riesgo cuando corresponda, necesarios para definir dichas obras.
+ARTICULO 4.0.5.- En los anteproyectos y proyectos de loteos y/o urbanizaciones, de todo tipo, cuya superficie sea igual o superior a 10 ha, mientras no se hayan elaborado o modificado los referidos instrumentos de planificación de nivel local, se deberá presentar además de lo exigido en el artículo anterior, un estudio de prefactibilidad urbana, referido a su inserción en la zona de extensión urbana en que se emplacen, de acuerdo a lo definido en el artículo 2.0.11 de la presente Ordenanza.
+ARTICULO 4.0.6.- Los proyectos de equipamiento de nivel metropolitano que se emplacen en el Area de Extensión Urbana deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 de la presente Ordenanza. Lo anterior es sin perjuicio de las condiciones establecidas en la Ordenanza General de Urbanismo y Construcciones.
 ARTICULO 4.0.7.- Sin perjuicio de las normas definidas para cada zona, señaladas en el presente Título, el Area de Extensión Urbana se complementa, además, con las disposiciones establecidas en el Título VIII Normas Especiales de Aplicación General, de la presente Ordenanza.
 ARTICULO 4.0.8.- La zonificación en detalle de los usos de suelo y la normativa específica de urbanización y construcción de las zonas que integran el Area de Extensión Urbana, será establecida en los respectivos planes reguladores comunales y/o seccionales, no pudiendo contravenir las disposiciones señaladas en este PRMC, de acuerdo con lo indicado en el artículo 4.0.2 precedente.
 CAPITULO IV. 1 ZONA DE EXTENSION HABITACIONAL MIXTA
@@ -587,7 +565,7 @@ DE LA PAZ
 ZEHM - 17 MICHAIHUE ORIENTE SAN PEDRO MEDIA
 DE LA PAZ
 ZEHM - 18 ESCUADRON NORTE SAN PEDRO MEDIA
-- CORONEL
+ELIMINADO
 ZEHM - 19 LAGUNILLAS CORONEL BAJA
 ZEHM - 20 VILLA MORA CORONEL ALTA
 ZEHM - 21 YOBILO CORONEL ALTA
@@ -600,21 +578,20 @@ ARTICULO 4.1.3.- Para efectos de definir la intensidad de ocupación del suelo d
 . Densidad Baja: 125 hab/ha. máxima
 . Densidad Media: 400 hab/ha. máxima
 . Densidad Alta: 125 hab/ha. mínima
-Estas densidades serán aplicables a proyectos de loteos y/o conjuntos habitacionales.
+Estas densidades serán aplicables a proyectos de loteos y/o conjuntos habitacionales, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel comunal.
 ARTICULO 4.1.4.- Los destinos permitidos en esta zona son los siguientes:
 . Habitacional.
 . Equipamiento.
-. Industrial: calificado como inofensivo por la
-autoridad competente.
+. Industrial: calificado como inofensivo por la autoridad competente.
 . Infraestructura de Transporte.
 También se permitirán las actividades de industria, almacenamiento y talleres, calificadas como molestas e informadas favorablemente por el Servicio de Salud, es decir, con sus impactos mitigados o riesgos controlados, de acuerdo con lo señalado en el Capítulo VIII.2 de la presente Ordenanza. Sin perjuicio de lo anterior, dichas actividades deberán optimizar sus procesos productivos con el fin de mejorar su calificación ambiental.
-ARTICULO 4.1.5.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son las siguientes:
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 4.1.5.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
 Para el destino habitacional:
 . Subdivisión predial mínima = según la resultante de
 la aplicación de la
 densidad
-. Coeficiente máximo de ocupación de suelo = 0,8
-. Coeficiente máximo de constructibilidad = 1,2
+. Coeficiente máximo de ocupación de suelo = 0,8 . Coeficiente máximo de constructibilidad = 1,2
 Para el destino equipamiento:
 . Subdivisión predial mínima = 250 m2
 . Coeficiente máximo de ocupación de suelo = 0,8
@@ -623,8 +600,7 @@ Para los destinos industrial y transporte:
 . Subdivisión predial mínima = 1.000 m2
 . Coeficiente máximo de ocupación de suelo = 0,6
 . Coeficiente máximo de constructibilidad = 1,0
-CAPITULO IV. 2 ZONA DE EXTENSION HABITACIONAL
-PREFERENTE
+CAPITULO IV. 2 ZONA DE EXTENSION HABITACIONAL PREFERENTE
 ARTICULO 4.2.1.- La Zona de Extensión Habitacional Preferente, ZEHP, corresponde a las áreas destinadas a absorber el crecimiento urbano de nivel metropolitano, con uso habitacional predominante.
 ARTICULO 4.2.2.- Las ZEHP establecidas y graficadas en el plano PRMC-01, son las siguientes:
 ZONA DE EXTENSION HABITACIONAL PREFERENTE
@@ -666,20 +642,18 @@ ARTICULO 4.2.3.- Para efectos de definir la intensidad de ocupación del suelo d
 . Densidad Baja: 125 hab/ha máxima
 . Densidad Media: 400 hab/ha máxima
 . Densidad Alta: 125 hab/ha mínima
-Estas densidades serán aplicables a proyectos de loteos y/o conjuntos habitacionales.
+Estas densidades serán aplicables a proyectos de loteos y/o conjuntos habitacionales, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel comunal.
 ARTICULO 4.2.4.- Los destinos permitidos en esta zona son los siguientes:
 . Habitacional.
-. Equipamiento: Excepto centros de reclusión y
-estadios.
-. Industrial: Sólo Talleres inofensivos calificados
-por la autoridad competente.
-ARTICULO 4.2.5.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son las siguientes:
+. Equipamiento: Excepto centros de reclusión y estadios.
+. Industrial: Sólo Talleres inofensivos calificados por la autoridad competente.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 4.2.5.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
 Para el destino habitacional.
 . Subdivisión predial mínima = según la resultante de
 la aplicación de la
 densidad
-. Coeficiente máximo de ocupación de suelo = 0,5
-. Coeficiente máximo de constructibilidad = 0,8
+. Coeficiente máximo de ocupación de suelo = 0,5 . Coeficiente máximo de constructibilidad = 0,8
 Para los otros usos:
 . Subdivisión predial mínima = 1.000 m2
 . Coeficiente máximo de ocupación de suelo = 0,3
@@ -688,28 +662,18 @@ CAPITULO IV. 3 ZONA DE EXTENSION EN PENDIENTE
 ARTICULO 4.3.1.- La Zona de Extensión en Pendiente, ZEP, corresponde a las laderas de cerros, en las que, por su topografía y pendientes, valor paisajístico, importancia estructural en la definición de las áreas urbanizables e identidad propia del área metropolitana, no se permite el desarrollo urbano intensivo, con el fin de preservar sus atributos. Estos atributos son la morfología del terreno, los riesgos naturales asociados, la vegetación existente y el marco paisajístico, que posee esta zona.
 ARTICULO 4.3.2.- Las ZEP se grafican en el plano PRMC-01 y sus destinos permitidos son los siguientes:
 . Habitacional.
-. Equipamiento de esparcimiento y turismo, cultura,
-educacional, salud, deportivo y comercio.
+. Equipamiento de esparcimiento y turismo, cultura, educacional, salud, deportivo y comercio.
 . Silvícola: Sólo de protección
 La ocupación y uso del suelo de esta zona deberá contemplar las siguientes condiciones especiales:
 . Arborización con especies ornamentales y/o nativas.
-. Prohibición de movimientos de tierra que alteren
-significativamente las características topográficas
-del terreno, debiendo velar por la mantención del
-valor paisajístico del sector. Para los proyectos
-viales los taludes que se generen deberán considerar
-las obras de protección necesarias para evitar sus
-derrumbes o deslizamientos.
-. Los sectores de los predios no ocupados por
-construcciones, deberán mantenerse arborizados.
-. En las áreas con pendientes superiores a 35% será
-exigible lo indicado en el artículo 8.4.3 cuarto
-punto, de la presente Ordenanza.
-ARTICULO 4.3.3.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son las establecidas en el siguiente cuadro:
+. Prohibición de movimientos de tierra que alteren significativamente las características topográficas del terreno, debiendo velar por la mantención del valor paisajístico del sector. Para los proyectos viales los taludes que se generen deberán considerar las obras de protección necesarias para evitar sus derrumbes o deslizamientos.
+. Los sectores de los predios no ocupados por construcciones, deberán mantenerse arborizados. . En las áreas con pendientes superiores a 35% será exigible lo indicado en el artículo 8.4.3 cuarto punto, de la presente Ordenanza.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 4.3.3.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las establecidas en el siguiente cuadro:
 (a) (b) (c) (d)
 QUEBRADAS Y
 PENDIENTES
-MAYORES A 60,1% ( 1) (1) (1) (1)
+MAYORES A 60,1% 5000 (1) (1) (1)
 LADERAS DE CERRO
 (PENDIENTES ENTRE
 45,1% Y 60%) 3.000 0,2 1,0 AISLADO
@@ -749,7 +713,7 @@ ARTICULO 4.4.3.- Para efectos de definir la intensidad de ocupación del suelo d
 . Densidad Baja: 125 hab/ha máxima
 . Densidad Media: 400 hab/ha máxima
 . Densidad Alta : 125 hab/ha mínima
-Estas densidades serán aplicables a proyectos de loteos y/o conjuntos habitacionales.
+Estas densidades serán aplicables a proyectos de loteos y/o conjuntos habitacionales, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel comunal.
 ARTICULO 4.4.4..- Los destinos permitidos en esta zona son los siguientes:
 . Habitacional.
 . Equipamiento.
@@ -758,140 +722,57 @@ En las zonas ZDC-1 Peñuelas y ZDC-2 Los Budes se prohíbe el destino habitacion
 Se exceptúa de lo anterior la parte de esta zona ZDC-2 que se encuentra afecta por la restricción del cono de aproximación del aeródromo Carriel Sur, donde sólo se aplicará lo dispuesto en el artículo 7.2.8 de la presente Ordenanza.
 En la zona ZDC -3 Las Salinas se permite, además, almacenamiento, acopio y bodegaje, inofensivo y molesto, informado favorablemente por el Servicio de Salud respectivo, es decir, con sus impactos mitigados o riesgos controlados.
 En la ZDC- 8 Nahuelbuta se prohíbe el destino de infraestructura de transporte, excepto vialidad, de acuerdo a lo señalado en el artículo 2.0.9 de la presente Ordenanza.
-ARTICULO 4.4.5.- Las condiciones de ocupación de suelo para la ZDC, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, serán las establecidas para la Zona de Extensión Habitacional Mixta en el artículo 4.1.5. de la presente Ordenanza, y se deberá cumplir con lo dispuesto en los artículos 4.0.3 y 4.0.4 de este instrumento.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona. ARTICULO 4.4.5.- Las condiciones de ocupación de suelo para la ZDC, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, serán las establecidas para la Zona de Extensión Habitacional Mixta en el artículo 4.1.5. de la presente Ordenanza, y se deberá cumplir con lo dispuesto en los artículos 4.0.3 y 4.0.4 de este instrumento.
 ARTICULO 4.4.6..- Los proyectos de loteos y/o urbanización, de todo tipo, que se emplacen en las ZDC que a continuación se indican, deberán cumplir con las siguientes condiciones especiales de ocupación de suelo:
 En las zonas ZDC colindantes con Zonas de Valor Natural:
-. Se deberá considerar una faja de separación y
-amortiguación de 50 m. de ancho destinada a área
-verde, recreación, esparcimiento, vialidad,
-casetas de vigilancia y espacios de exhibición,
-localizada en el borde de contacto con la zona
-ZVN.
+. Se deberá considerar una faja de separación y amortiguación de 50 m. de ancho destinada a área verde, recreación, esparcimiento, vialidad, casetas de vigilancia y espacios de exhibición, localizada en el borde de contacto con la zona ZVN.
 En las zonas ZDC-1 Peñuelas y ZDC-11 Hualqui Bajo:
-. Se deberá construir la defensa del río Bío Bío,
-los rellenos y mejoramiento de suelo, para impedir
-todo riesgo de inundación por crecidas del río y
-anegamiento, previo a la ocupación de dichas zonas.
-. Se deberán contemplar las obras de ingeniería de
-evacuación de aguas lluvias o drenaje de las zonas.
-. Se deberán efectuar las obras de ingeniería sanitaria
-necesarias para evitar la contaminación del suelo y
-del agua.
+. Se deberá construir la defensa del río Bío Bío, los rellenos y mejoramiento de suelo, para impedir todo riesgo de inundación por crecidas del río y anegamiento, previo a la ocupación de dichas zonas. . Se deberán contemplar las obras de ingeniería de evacuación de aguas lluvias o drenaje de las zonas. . Se deberán efectuar las obras de ingeniería sanitaria necesarias para evitar la contaminación del suelo y del agua.
 En la zona ZDC-2 Los Budes:
-. Se deberán ejecutar las obras que mitiguen los
-riesgos de anegamiento e inundaciones, que pueden
-afectar a esta zona.
-. Se deberán realizar obras de mejoramiento de la
-calidad del suelo y subsuelo.
-. En las obras de infraestructura se deberá considerar
-el diseño necesario para permitir el normal
-escurrimiento y evacuación de las aguas de los
-sistemas hídricos existentes.
-. Se deberán efectuar las obras de ingeniería sanitaria
-necesarias para evitar la contaminación del suelo y
-del agua.
-. Se deberá considerar una franja de 100 m. de ancho,
-adyacente a la ribera del río Andalién, la que se
-podrá ocupar previo estudio de riesgo de inundación
-fluvial que demuestre la factibilidad de eliminación
-de ese riesgo. Esta faja podrá ser destinada a áreas
-verdes, recreación, esparcimiento, vialidad, casetas
-de vigilancia y espacios de exhibición. A
-continuación de esta faja se deberá considerar
-además, la faja de separación y amortiguación de 50
-m. de ancho, la que podrá ser destinada a los mismos
-usos de suelo de la zona ZDC-2, previo estudio de
-riesgo de inundación fluvial que demuestre la
-factibilidad de eliminación de ese riesgo.
+. Se deberán ejecutar las obras que mitiguen los riesgos de anegamiento e inundaciones, que pueden afectar a esta zona.
+. Se deberán realizar obras de mejoramiento de la calidad del suelo y subsuelo.
+. En las obras de infraestructura se deberá considerar el diseño necesario para permitir el normal escurrimiento y evacuación de las aguas de los sistemas hídricos existentes.
+. Se deberán efectuar las obras de ingeniería sanitaria necesarias para evitar la contaminación del suelo y del agua.
+. Se deberá considerar una franja de 100 m. de ancho, adyacente a la ribera del río Andalién, la que se podrá ocupar previo estudio de riesgo de inundación fluvial que demuestre la factibilidad de eliminación de ese riesgo. Esta faja podrá ser destinada a áreas verdes, recreación, esparcimiento, vialidad, casetas de vigilancia y espacios de exhibición. A continuación de esta faja se deberá considerar además, la faja de separación y amortiguación de 50 m. de ancho, la que podrá ser destinada a los mismos usos de suelo de la zona ZDC-2, previo estudio de riesgo de inundación fluvial que demuestre la factibilidad de eliminación de ese riesgo.
 En la zona ZDC-3 Las Salinas:
-. Para el uso de suelo habitacional se requiere la
-presentación de estudios de riesgo de anegamiento,
-inundaciones y tsunami. Estos estudios deberán
-proponer las obras necesarias para mitigar los
-riesgos señalados y evitar el daño a la salud de
-las personas y/o a la propiedad.
+. Para el uso de suelo habitacional se requiere la presentación de estudios de riesgo de anegamiento, inundaciones y tsunami. Estos estudios deberán proponer las obras necesarias para mitigar los riesgos señalados y evitar el daño a la salud de las personas y/o a la propiedad.
 . Las obras mínimas requeridas para mitigar los riesgos de esta zona son las siguientes:
 - Mejoramiento del suelo y subsuelo.
-- Rellenos a cotas de seguridad sobre la base de
-estudios de ingeniería.
-- Confinamiento de los rellenos con pendientes del
-orden del 25%, forestadas y que en su parte
-superior contemplen barreras de contención
-equivalentes a muros de hormigón.
-- Se deberán considerar puentes sobre el canal Ifarle
-que permitan un fácil y fluido acceso desde y hacia
-el sector.
+- Rellenos a cotas de seguridad sobre la base de estudios de ingeniería.
+- Confinamiento de los rellenos con pendientes del orden del 25%, forestadas y que en su parte superior contemplen barreras de contención equivalentes a muros de hormigón.
+- Se deberán considerar puentes sobre el canal Ifarle que permitan un fácil y fluido acceso desde y hacia el sector.
 En las zonas ZDC-4 Andalién 1, ZDC -5 Andalién 2 y ZDC- 6 San Valentín:
-. Se deberá construir la defensa del río Andalién y los
-rellenos, para impedir todo riesgo de inundación por
-crecidas del río y anegamiento, previo a la ocupación
-de dichas zonas.
-. Se deberán contemplar las obras de ingeniería de
-evacuación de aguas lluvias o drenaje de las zonas.
-. Se deberán efectuar las obras de ingeniería sanitaria
-necesarias para evitar la contaminación del suelo y
-del agua
+. Se deberá construir la defensa del río Andalién y los rellenos, para impedir todo riesgo de inundación por crecidas del río y anegamiento, previo a la ocupación de dichas zonas.
+. Se deberán contemplar las obras de ingeniería de evacuación de aguas lluvias o drenaje de las zonas.
+. Se deberán efectuar las obras de ingeniería sanitaria necesarias para evitar la contaminación del suelo y del agua
 En la zona ZDC-7 Cantera Lonco:
-. Se deberán contemplar las obras de accesibilidad
-adecuadas en función de las densidades proyectadas,
-las que deberán incorporar a lo menos dos accesos
-distantes entre sí.
-. Se deberán contemplar las obras de ingeniería de
-evacuación de aguas lluvias y drenaje de las zonas.
-. Deberá cumplir lo señalado en el artículo 8.9.5.
-de esta Ordenanza.
-. Se deberán efectuar obras de contención y
-recuperación de la capa vegetal.
+. Se deberán contemplar las obras de accesibilidad adecuadas en función de las densidades proyectadas, las que deberán incorporar a lo menos dos accesos distantes entre sí.
+. Se deberán contemplar las obras de ingeniería de evacuación de aguas lluvias y drenaje de las zonas.
+. Deberá cumplir lo señalado en el artículo 8.9.5. de esta Ordenanza.
+. Se deberán efectuar obras de contención y recuperación de la capa vegetal.
 En la zona ZDC- 8 Nahuelbuta:
-. Se deberán sustituir las plantaciones forestales
-de especies introducidas con fines de explotación
-comercial por especies nativas de protección de
-laderas y quebradas, en todo el territorio superior
-a ocupar con fines urbanos.
-. Se deberán contemplar las obras de ingeniería de
-evacuación de aguas lluvias o drenaje de las zonas.
-. Se deberán efectuar las obras de ingeniería sanitaria
-necesarias para evitar la contaminación del suelo y
-del agua.
-. Se deberá contemplar la accesibilidad adecuada a
-través de una vialidad acorde con las densidades
-proyectadas, la que deberá incorporar a lo menos
-dos accesos distantes entre sí.
+. Se deberán sustituir las plantaciones forestales de especies introducidas con fines de explotación comercial por especies nativas de protección de laderas y quebradas, en todo el territorio superior a ocupar con fines urbanos.
+. Se deberán contemplar las obras de ingeniería de evacuación de aguas lluvias o drenaje de las zonas.
+. Se deberán efectuar las obras de ingeniería sanitaria necesarias para evitar la contaminación del suelo y del agua.
+. Se deberá contemplar la accesibilidad adecuada a través de una vialidad acorde con las densidades proyectadas, la que deberá incorporar a lo menos dos accesos distantes entre sí.
 En las zonas ZDC-9 Lagunillas, ZDC-10 Calabozo y ZDC-14 Lota Norte
-. Se deberán efectuar en forma previa a su ocupación,
-los rellenos y las obras de evacuación de aguas
-lluvias, requeridas para estas zonas.
-. Se deberán efectuar las obras de ingeniería sanitaria
-necesarias para evitar la contaminación del suelo y
-del agua.
-. Se deberá contemplar la accesibilidad adecuada a
-través de una vialidad acorde con las densidades
-proyectadas.
+. Se deberán efectuar en forma previa a su ocupación, los rellenos y las obras de evacuación de aguas lluvias, requeridas para estas zonas.
+. Se deberán efectuar las obras de ingeniería sanitaria necesarias para evitar la contaminación del suelo y del agua.
+. Se deberá contemplar la accesibilidad adecuada a través de una vialidad acorde con las densidades proyectadas.
 En las zonas ZDC-12 Quilacoya y ZDC-13 Talcamávida:
-. Se deberán contemplar las obras de ingeniería de
-evacuación de aguas lluvias o drenaje de las zonas.
-. Se deberán efectuar las obras de ingeniería sanitaria
-necesarias para evitar la contaminación del suelo y
-del agua.
-. Se deberá contemplar la accesibilidad adecuada a
-través de una vialidad acorde con las densidades
-proyectadas.
+. Se deberán contemplar las obras de ingeniería de evacuación de aguas lluvias o drenaje de las zonas.
+. Se deberán efectuar las obras de ingeniería sanitaria necesarias para evitar la contaminación del suelo y del agua.
+. Se deberá contemplar la accesibilidad adecuada a través de una vialidad acorde con las densidades proyectadas.
 CAPITULO IV. 5 ZONA DE EXTENSION INDUSTRIAL
 ARTICULO 4.5.1.- La Zona de Extensión Industrial, ZEI, corresponde a las áreas destinadas a absorber el futuro crecimiento de las actividades con destino industrial definidas en el artículo 2.0.9 de la presente Ordenanza.
 La incorporación de estas zonas al Area de Extensión Urbana, se efectuará mediante un estudio de modificación del presente PRMC, confeccionado de acuerdo con la legislación vigente sobre la materia, conforme a lo señalado en el artículo 1.0.7 de la presente Ordenanza.
 ARTICULO 4.5.2 .- Los destinos permitidos en esta zona, serán los siguientes:
-. Industrial calificado como inofensivo y/o molesto,
-informado favorablemente por el Servicio de Salud
-respectivo, es decir, con sus impactos mitigados o
-riesgos controlados.
-. Infraestructura de Transporte de apoyo a la actividad
-industrial
+. Industrial calificado como inofensivo y/o molesto, informado favorablemente por el Servicio de Salud respectivo, es decir, con sus impactos mitigados o riesgos controlados.
+. Infraestructura de Transporte de apoyo a la actividad industrial
 . Equipamiento asociado a la actividad industrial
-. Habitacional: Sólo vivienda unifamiliar necesaria
-para el funcionamiento de la industria.
-T I T U L O V
-ZONIFICACION GENERAL DE LAS AREAS DE PROTECCION
-Y DE RIESGO
+. Habitacional: Sólo vivienda unifamiliar necesaria para el funcionamiento de la industria.
+Los destinos permitidos en esta zona podrán ser RES 8, precisados en los planes reguladores comunales y G. REG. DEL BIO BIO seccionales, pudiendo detallar, distribuir o localizar Art. primero estos destinos al interior de la zona. D.O. 08.04.2005 T I T U L O V
+ZONIFICACION GENERAL DE LAS AREAS DE PROTECCION Y DE RIESGO
 ARTICULO 5.0.1.- Las Areas de Protección y de Riesgo definidas en el Artículo 2.0.7 del Título II de la presente Ordenanza, se dividen en las siguientes zonas de nivel metropolitano:
 . ZVN: Zona de Valor Natural
 . ZAM: Zona de Acantilados Marinos
@@ -951,40 +832,18 @@ NORTE
 ZVN - 37 SAN JERONIMO SANTA JUANA B. NATIVO
 ARTICULO 5.1.3- Los destinos permitidos en esta zona son los siguientes:
 . Equipamiento de cultura, esparcimiento y turismo
-. Habitacional: complementario al funcionamiento y
-mantención del recurso.
+. Habitacional: complementario al funcionamiento y mantención del recurso.
 . Silvícola: Sólo de protección.
 Se exceptúa de lo anterior la ZVN correspondiente a marismas y humedales, donde sólo se permitirán actividades de recuperación y protección de los ecosistemas.
-ARTICULO 5.1.4.- En el caso de los acuíferos o fuentes de agua (cursos y cuerpos de agua) que forman parte de esta zona y que estén destinados al abastecimiento de agua potable, se permitirán sólo instalaciones complementarias a dicho recurso, debiendo cumplir con las siguientes restricciones a su ocupación, aguas arriba de sus captaciones:
-. Sus riberas no podrán ser intervenidas, ocupadas o
-explotadas sin previa autorización del Servicio de
-Salud respectivo, considerándose para estos efectos
-dos franjas de terreno ubicadas a cada lado del
-curso de agua, de 100 m. lineales de ancho constante
-cada una y perpendicular al eje principal de éste,
-medidas a partir de la altura máxima alcanzada por
-el nivel del agua en un año normal.
-. Se prohíbe verter residuos sólidos y/o líquidos de
-cualquier naturaleza a dichos cursos de agua.
-. No se podrá realizar faenas o actividades que puedan
-causar un impacto negativo en la escorrentía
-superficial de las franjas, que puedan afectar
-negativamente la calidad del agua para el consumo
-humano.
-. Cualquier faena o proyecto cuyos objetivos sean
-mejorar las características hidromorfológicas del
-curso de agua o del suelo de dichas franjas, como
-por ejemplo, la plantación de especies arbóreas
-para la estabilización de riberas, etc., deberá
-contar con la autorización previa de CONAF y del
-Servicio de Salud respectivo.
-. Se prohíbe dentro de las franjas de 100 m. señaladas
-anteriormente, las construcciones de cualquier tipo
-sin previa autorización de la Municipalidad y del
-servicio de Salud respectivo.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona. ARTICULO 5.1.4.- En el caso de los acuíferos o fuentes de agua (cursos y cuerpos de agua) que forman parte de esta zona y que estén destinados al abastecimiento de agua potable, se permitirán sólo instalaciones complementarias a dicho recurso, debiendo cumplir con las siguientes restricciones a su ocupación, aguas arriba de sus captaciones:
+. Sus riberas no podrán ser intervenidas, ocupadas o explotadas sin previa autorización del Servicio de Salud respectivo, considerándose para estos efectos dos franjas de terreno ubicadas a cada lado del curso de agua, de 100 m. lineales de ancho constante cada una y perpendicular al eje principal de éste, medidas a partir de la altura máxima alcanzada por el nivel del agua en un año normal.
+. Se prohíbe verter residuos sólidos y/o líquidos de cualquier naturaleza a dichos cursos de agua.
+. No se podrá realizar faenas o actividades que puedan causar un impacto negativo en la escorrentía superficial de las franjas, que puedan afectar negativamente la calidad del agua para el consumo humano.
+. Cualquier faena o proyecto cuyos objetivos sean mejorar las características hidromorfológicas del curso de agua o del suelo de dichas franjas, como por ejemplo, la plantación de especies arbóreas para la estabilización de riberas, etc., deberá contar con la autorización previa de CONAF y del Servicio de Salud respectivo.
+. Se prohíbe dentro de las franjas de 100 m. señaladas anteriormente, las construcciones de cualquier tipo sin previa autorización de la Municipalidad y del servicio de Salud respectivo.
 Los cuerpos de agua tributarios de los cursos principales de abastecimiento de agua potable, tendrán las mismas restricciones que éstos y dos franjas adyacentes a sus riberas, de un ancho mínimo de 50 m. La Dirección General de Aguas del Ministerio de Obras Públicas deberá definir los tributarios considerados según corresponda.
 ARTICULO 5.1.5.- Las ZVN que estén declaradas o reconocidas por la Ley Nº 17.288 de Monumentos Nacionales, deberán, además de cumplir con las disposiciones de la presente Ordenanza, atenerse a lo establecido en dicha Ley.
-ARTICULO 5.1.6.- Las normas de ocupación de suelo y construcción de la ZVN serán definidas en los respectivos planes reguladores comunales o seccionales, y mientras estos instrumentos no se elaboren o modifiquen, los proyectos que en ella se emplacen, se regirán por las disposiciones establecidas en la Ordenanza General de Urbanismo y Construcciones, y en toda otra legislación vigente sobre la materia, debiendo cumplir, además, con el informe favorable señalado en el artículo 4.0.3, con las exigencias del artículo 4.0.4 y con lo indicado en el artículo 8.1.2, de la presente Ordenanza.
+ARTICULO 5.1.6.- Las normas de ocupación de suelo y construcción de la ZVN serán definidas en los respectivos planes reguladores comunales o seccionales, y mientras estos instrumentos no se elaboren o amplíen sus limites urbanos vigentes, los proyectos que en ella se emplacen, se regirán por las disposiciones establecidas en la Ordenanza General de Urbanismo y Construcciones, y en toda otra legislación vigente sobre la materia, debiendo cumplir, además, con el informe favorable señalado en el artículo 4.0.3, con las exigencias del artículo 4.0.4 y con lo indicado en el artículo 8.1.2, de la presente Ordenanza.
 Las obras de infraestructura que se emplacen en estas zonas deberán considerar el diseño necesario para mantener y resguardar sus características naturales de paisaje, vegetación, hidrológicas y de valor ambiental, como por ejemplo, la morfología del terreno, la presencia de bosques nativos, el normal escurrimiento de las aguas lluvias de los sistemas hídricos y las riberas de cuerpos de agua.
 ARTICULO 5.1.7.- Las ZVN se podrán modificar, de acuerdo con lo señalado en el artículo 1.0.7 de la presente Ordenanza, sobre la base de planes de manejo, que proporcionen los antecedentes fundados para elaborar una propuesta de modificación al presente PRMC, tendiente a redefinir la ocupación y el uso del suelo de estas zonas. Lo anterior, es sin perjuicio de las exigencias establecidas en la Ley Nº 19.300 sobre Bases Generales del Medio Ambiente.
 Por otra parte, también se podrán modificar estas zonas, de acuerdo con lo indicado en el artículo 1.0.6 de esta Ordenanza y conforme a lo señalado en el artículo 2.1.7 de la Ordenanza General de Urbanismo y Construcciones, procediendo que en los planes reguladores comunales y seccionales se pueda precisar o disminuir estas zonas, mediante estudios de mayor detalle
@@ -994,10 +853,11 @@ ARTICULO 5.2.2.- Las ZAM se grafican en el plano PRMC- 01 y sus destinos permiti
 . Equipamiento de esparcimiento y turismo
 . Habitacional.
 . Silvícola: Sólo de protección.
-ARTICULO 5.2.3.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son las siguientes:
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 5.2.3.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
 . Subdivisión predial mínima = 5.000 m2
 . Coeficiente máximo de ocupación de suelo = 0,1
-ARTICULO 5.2.4.- Los proyectos que se emplacen en la ZAM, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, se regirán por las disposiciones establecidas en la Ordenanza General de Urbanismo y Construcciones, y en toda otra legislación vigente sobre la materia, debiendo cumplir, además, con lo dispuesto en los artículos del 4.0.3 al 4.0.6 y 8.1.2, de la presente Ordenanza. Asimismo, los proyectos con destino habitacional que se localicen en esta zona, deberán cumplir también con las exigencias señaladas en el inciso primero del artículo 3.4.7 de la presente Ordenanza.
+ARTICULO 5.2.4.- Los proyectos que se emplacen en la ZAM, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, se regirán por las disposiciones establecidas en la Ordenanza General de Urbanismo y Construcciones, y en toda otra legislación vigente sobre la materia, debiendo cumplir, además, con lo dispuesto en los artículos del 4.0.3 al 4.0.6 y 8.1.2, de la presente Ordenanza. Asimismo, los proyectos con destino habitacional que se localicen en esta zona, deberán cumplir también con las exigencias señaladas en el inciso primero del artículo 3.4.7 de la presente Ordenanza.
 ARTICULO 5.2.5.- Las ZAM que estén declaradas o reconocidas por la Ley Nº 17.288 de Monumentos Nacionales, deberán, además de cumplir con las disposiciones de la presente Ordenanza, atenerse a lo establecido en dicha Ley.
 CAPITULO V. 3 ZONA DE PLAYA
 ARTICULO 5.3.1.- La Zona de Playa, ZP, forma parte del Sistema Metropolitano de Areas Verdes y Zonas Protegidas y corresponde a las unidades geográficas denominadas playas de mar y terrenos de playa, presentes en el litoral metropolitano, las que por su valor paisajístico, potencial de uso e importancia ambiental, requieren ser reguladas en forma especial.
@@ -1043,8 +903,7 @@ ZP - 34 COLCURA LOTA
 ZP - 35 CHIVILINGO LOTA
 ARTICULO 5.3.3.- En las áreas que constituyen bienes nacionales de uso público, que forman parte de esta zona, esto es, playas de mar delimitadas entre la línea de más baja y de más alta marea, no se permitirán construcciones de ningún tipo, salvo aquellas que sean complementarias a su uso específico, tales como: embarcaderos y otras similares.
 ARTICULO 5.3.4.- En las áreas que constituyen terrenos de playa fiscal, esto es, en una franja de 80 metros medidos a continuación de la playa de mar, los destinos permitidos, son los siguientes:
-. Equipamiento de esparcimiento y turismo, cultura y
-comercio complementario.
+. Equipamiento de esparcimiento y turismo, cultura y comercio complementario.
 . Silvícola: Sólo de protección.
 Las condiciones de ocupación de suelo para estos terrenos, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son los siguientes:
 . Subdivisión predial mínima = 3.000 m2
@@ -1055,9 +914,7 @@ CAPITULO V.4 ZONA DE DRENAJE
 ARTICULO 5.4.1.- La Zona de Drenaje, ZD, forma parte del Sistema Metropolitano de Areas Verdes y Zonas Protegidas y corresponde a aquellos terrenos excluidos del desarrollo urbano, destinados a proteger el normal escurrimiento de las aguas superficiales, en razón de su carácter de áreas de escurrimiento, absorción y regulación de las aguas lluvias. Se incluyen en esta zona los lechos de ríos, esteros, fondos y laderas inferiores de quebradas.
 ARTICULO 5.4.2.- Las ZD se grafican en el plano PRMC-01 y sus destinos permitidos son los siguientes:
 . Silvícola: Sólo de protección.
-. Minería: Sólo extracción de áridos de lechos de
-cursos de agua, autorizadas por los servicios
-competentes.
+. Minería: Sólo extracción de áridos de lechos de cursos de agua, autorizadas por los servicios competentes.
 ARTICULO 5.4.3.- Las ZD ubicadas dentro del límite urbano de extensión metropolitana, deberán contemplar un borde de protección en ambas riberas, destinado a áreas verdes, paseos y parques, el que será definido a través de proyectos específicos.
 ARTICULO 5.4.4.- Las obras de infraestructura que atraviesen estas zonas deberán considerar el diseño necesario para permitir el normal escurrimiento de las aguas lluvias de sus sistemas hídricos.
 T I T U L O VI
@@ -1072,20 +929,16 @@ ARTICULO 6.0.4.- Sin perjuicio de las normas definidas para cada zona, indicadas
 CAPITULO VI.1 ZONA DE INTERES SILVOAGROPECUARIO
 ARTICULO 6.1.1.- La Zona de Interés Silvoagropecuario, ZIS, corresponde a los territorios cuyas características de suelo de aptitud silvoagropecuaria, hacen necesaria su regulación.
 ARTICULO 6.1.2- Las ZIS se grafican en el plano PRMC-01 y sus destinos permitidos son los siguientes:
-. Habitacional: complementario al desarrollo de la
-actividad.
+. Habitacional: complementario al desarrollo de la actividad.
 . Agropecuario
 . Silvícola.
 . Minero.
 Además, en esta zona se podrán autorizar, con informes favorables de los organismos competentes, los siguientes destinos:
-. Habitacional: Sólo conjuntos de viviendas con
-subsidio estatal.
+. Habitacional: Sólo conjuntos de viviendas con subsidio estatal.
 . Equipamiento.
-. Industrial: calificado como inofensivo, molesto y/o
-peligroso por la autoridad competente
+. Industrial: calificado como inofensivo, molesto y/o peligroso por la autoridad competente
 . Infraestructura de Transporte.
-. Depósitos y/o plantas de tratamiento de residuos
-sólidos
+. Depósitos y/o plantas de tratamiento de residuos sólidos
 ARTICULO 6.1.3.- Las condiciones de ocupación de suelo para esta zona son las siguientes:
 . Subdivisión predial mínima
 = para el uso habitacional
@@ -1101,7 +954,11 @@ de la actividad 0,1
 = para conjuntos de viviendas con
 subsidio estatal 0,7
 = para otros usos 0,2
-CAPITULO VI. 2 ZONA DE ASENTAMIENTO AGRICOLA
+= para depósitos y/o plantas de
+tratamientos de residuos sólidos
+(relleno sanitario) 30.000 m2.
+Sin perjuicio de lo anterior, para aquellos proyectos habitacionales y de equipamiento que se emplacen en sectores poblados o caseríos al interior de esta zona, les serán aplicables las condiciones de ocupación de suelo de la Zona de Asentamiento Agrícola establecidas en el artículo 6.2.4.
+Los proyectos de relleno sanitario que se emplacen en la zona ZIS correspondiente al territorio insular metropolitano podrán disminuir la superficie predial mínima definida en el presente artículo. CAPITULO VI. 2 ZONA DE ASENTAMIENTO AGRICOLA
 ARTICULO 6.2.1.- La Zona de Asentamiento Agrícola, ZAA, corresponde a las áreas con asentamientos humanos de baja densidad, que se caracterizan por el desarrollo predominante de actividades agropecuarias.
 ARTICULO 6.2.2.- Las ZAA establecidas y graficadas en el plano PRMC-01, son las siguientes:
 ZONA DE ASENTAMIENTO AGRICOLA
@@ -1143,12 +1000,8 @@ ARTICULO 6,2.3.- Los destinos permitidos en esta zona son los siguientes:
 . Infraestructura de Transporte.
 . Agropecuario
 Además, en esta zona se podrán autorizar, con informes favorables de los organismos competentes, los siguientes destinos:
-. Industrial calificado como inofensivo y molesto,
-informado favorablemente por la autoridad competente,
-es decir, con sus impactos mitigados o riesgos
-controlados.
-. Depósitos y/o plantas de tratamiento de residuos
-sólidos
+. Industrial calificado como inofensivo y molesto, informado favorablemente por la autoridad competente, es decir, con sus impactos mitigados o riesgos controlados.
+. Depósitos y/o plantas de tratamiento de residuos sólidos
 . Silvícola.
 ARTICULO 6.2.4.- Las condiciones de ocupación de suelo para esta zona son las siguientes:
 . Subdivisión predial mínima
@@ -1160,7 +1013,10 @@ con subsidio estatal 100 m2
 = para uso habitacional 0,3
 = para conjuntos de viviendas con
 subsidio estatal 0,7
-= para otros usos 0,3
+= para otros usos
+= para depósitos y/o plantas de
+tratamientos de residuos sólidos
+(relleno sanitario) 30.000 m2.
 ARTICULO 6.2.5.- Los predios que se emplacen en estas zonas, destinados a actividades calificadas como molestas y que colinden con zonas de destino habitacional, deberán cumplir con lo establecido en el artículo 8.2.4 de la presente Ordenanza.
 T I T U L O VII
 INFRAESTRUCTURA METROPOLITANA
@@ -1168,15 +1024,13 @@ ARTICULO 7.0.1.- Para los efectos de aplicación del presente PRMC, se entender�
 CAPITULO VII. 1 VIALIDAD ESTRUCTURANTE METROPOLITANA
 ARTICULO 7.1.1.- La vialidad estructurante del presente plan regulador metropolitano corresponde a la red de vías metropolitanas expresas, troncales y colectoras que se consignan en el plano PRMC-02, y representa una estructura general, cuya ubicación y características definitivas deberá ser ratificada, detallada y precisada en los planes reguladores comunales o seccionales.
 ARTICULO 7.1.2.- Sin perjuicio de lo indicado en el artículo anterior, los tramos y anchos mínimos entre líneas oficiales de las vías estructurantes metropolitanas expresas y troncales, los que deberán ser ratificados en los planes reguladores comunales o seccionales, son los que se indican en el siguiente cuadro:
-.
-.
+VER DIARIO OFICIAL DE 28.01.2003, PAGINAS 26 - 27
 ARTICULO 7.1.3.- Las características definitivas, tramos, ubicación, anchos mínimos entre líneas oficiales, de las vías estructurantes metropolitanas colectoras, que se indican en el cuadro siguiente, deberán ser definidas y precisadas en los planes reguladores comunales o seccionales. Se incluyen en esta categoría a los caminos públicos estructurantes del Area Rural Metropolitana, sólo para efectos de fijar sus anchos mínimos.
-Los anchos entre líneas oficiales, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local señalados, serán los establecidos en la Ordenanza General de Urbanismo y Construcciones.
-.
-.
+Los anchos entre líneas oficiales, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local señalados, serán los establecidos en la Ordenanza General de Urbanismo y Construcciones. Asimismo, los trazados de las vías colectoras propuestas serán los definidos en el presente PRMC, sólo en aquellos territorios donde no existe plan regulador comunal o seccional.
+VER DIARIO OFICIAL DE 28.01.2003, PAGINAS 27 - 28
 ARTICULO 7.1.4.- Los perfiles geométricos de las vías metropolitanas, sus anchos de calzadas, empalmes, etc., así como las áreas y diseño geométrico necesario para el desarrollo de intersecciones y enlaces de la red vial definitiva del plan, serán definidos en los respectivos proyectos o estudios de vialidad, atendiendo a lo indicado en el Manual de Vialidad Urbana Volumen III REDEVU y en el Volumen III del Manual de Carreteras del MOP, y deberán contar con un informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío.
 ARTICULO 7.1.5.- Sin perjuicio de lo dispuesto en los artículos anteriores, en los perfiles de las vías que se indican en el cuadro siguiente y que corresponden a vías corredores verdes del área metropolitana, se deberá considerar franjas destinadas a áreas verdes y ciclovías, debiendo, sus diseños y anchos, ser definidos en los planes reguladores comunales y seccionales, previendo la mantención de la continuidad funcional en sus trazados.
-.
+VER DIARIO OFICIAL DE 28.01.2003, PAGINA 29
 CAPITULO VII. 2 REDES DE INFRAESTRUCTURA
 ARTICULO 7.2.1- Las redes de infraestructura contenidas en este capítulo, se refieren a redes ferroviarias y sus estaciones, líneas de alta tensión, ductos subterráneos, canales de drenaje, aeródromo Carriel Sur y demás infraestructura de importancia metropolitana, que deberán ser consideradas en los proyectos que se desarrollen en los predios afectados por sus respectivos trazados y/o restricciones, conforme a la normativa específica que las regula.
 Los planes reguladores comunales o seccionales deberán establecer zonas de restricción en los terrenos donde se emplacen redes e instalaciones de infraestructura.
@@ -1194,7 +1048,7 @@ ARTICULO 7.2.8.- En los terrenos emplazados hacia el cabezal norte del Aeródrom
 ARTICULO 7.2.9.- En los terrenos emplazados hacia el cabezal sur del Aeródromo Carriel Sur, que se encuentran afectados por el Area "a" de alto riesgo de restricción del cono de aproximación del mismo, no se permite ningún tipo de construcciones y bajo el Area "b" de mediano riesgo, sólo se permitirán construcciones que no consideren la presencia permanente y/o la concentración de personas, cuya calificación corresponderá a la Comisión Coordinadora de Aeródromos y Desarrollo Urbano, a requerimiento de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío.
 ARTICULO 7.2.10.- Para las nuevas construcciones que se emplacen en los sectores adyacentes al Aeródromo Carriel Sur, es decir, hasta una distancia de 500 m. de ancho medidos a ambos costados del eje de la pista y 2.400 m de los cabezales norte y sur, se deberá exigir un estudio de ruidos que proponga las medidas de protección acústica que permitan mitigar adecuadamente dicho impacto, en función de la normativa vigente sobre ruidos. Las medidas de protección acústica indicadas se refieren tanto a las construcciones como al entorno de las mismas, como por ejemplo, doble vidrio en ventanas, barreras acústicas, entre otras.
 ARTICULO 7.2.11.- En el área adyacente al Aeródromo Carriel Sur, definida en el artículo anterior, no se permitirá la localización de instalaciones que produzcan emisiones de humo, polvo, olores, señales de telecomunicaciones o cualquier otro elemento que pueda alterar el normal funcionamiento del Aeródromo Carriel Sur. La calificación de estas instalaciones corresponderá efectuarla a la Comisión Coordinadora de Aeródromos y Desarrollo Urbano, a requerimiento de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío.
-ARTICULO 7.2.12.- Las construcciones que se emplacen en la Zona ZEMS-5 adyacentes al deslinde oriente de la propiedad del Aeródromo Carriel Sur, sin perjuicio de lo establecido en los artículos anteriores, deberán respetar un distanciamiento de 50 m y una altura máxima en ese punto de 15 m. y desde allí aplicar una rasante de 14,3% hasta interceptar con el "Area d" Superficie Horizontal Interna, definida en el D.S. Nº 924 de 1995 y en el Plano Nº PP-95-01, antes citados.
+ARTICULO 7.2.12.- Los proyectos que se emplacen en zonas adyacentes a los costados oriente y poniente del Aeródromo Carriel Sur, sin perjuicio de lo establecido en los artículos anteriores, deberán respetar un distanciamiento libre de construcciones de 50m medidos desde el deslinde predial de éste, y su altura no podrá sobrepasar la rasante establecida por el "Area f" Superficie de Transición, definida en el D.S. Nº 924 de 1995 y en el Plano Nº PP-95-01, antes citados.
 T I T U L O VIII
 NORMAS ESPECIALES DE APLICACION GENERAL
 ARTICULO 8.0.1.- El presente Título se refiere a normas que contienen exigencias mínimas que permiten regular y mitigar impactos producidos por la localización, uso del suelo y funcionamiento de algunos proyectos y/o actividades que se desarrollen en el área de planificación metropolitana, susceptibles de causar impacto o molestias territoriales en su área de influencia directa. Asimismo, se establecen normas de aplicación general sobre riesgo de incendios forestales y riesgos naturales.
@@ -1211,9 +1065,8 @@ ARTICULO 8.1.1.- Forman parte del Sistema Metropolitano de Areas Verdes y Zonas 
 . Zonas de Acantilados Marinos
 . Zona de Playa
 . Zona de Drenaje
-. Areas Verdes y de Separación
-. Corredores Verdes
-ARTICULO 8.1.2.- Las municipalidades deberán definir los límites precisos de las zonas que forman parte del SMAVZP, ubicadas en el Area Urbana Metropolitana, y establecer su normativa específica. Para ello se deberá considerar su área de influencia recíproca tendiente a lograr una efectiva valoración e integración del recurso involucrado; el diseño de los espacios públicos de vinculación con el entorno y definirlos en caso que no los hubiere; considerar aspectos de diseño que realcen de manera especial los valores naturales, urbanos y/o patrimoniales que posea la zona, e incluir propuestas de gestión para la mantención de los espacios públicos asociados.
+. Areas Verdes
+. Corredores Verdes ARTICULO 8.1.2.- Las municipalidades deberán definir los límites precisos de las zonas que forman parte del SMAVZP, ubicadas en el Area Urbana Metropolitana, y establecer su normativa específica. Para ello se deberá considerar su área de influencia recíproca tendiente a lograr una efectiva valoración e integración del recurso involucrado; el diseño de los espacios públicos de vinculación con el entorno y definirlos en caso que no los hubiere; considerar aspectos de diseño que realcen de manera especial los valores naturales, urbanos y/o patrimoniales que posea la zona, e incluir propuestas de gestión para la mantención de los espacios públicos asociados.
 Mientras no se cumpla lo señalado en el inciso anterior, las zonas que forman parte del SMAVZP se regularán por las disposiciones que la presente Ordenanza define para cada una de ellas.
 CAPITULO VIII. 2 NORMAS SOBRE ACTIVIDADES
 INDUSTRIALES
@@ -1225,6 +1078,7 @@ ARTICULO 8.2.2.- Para los efectos de establecer si las industrias cumplen con el
 La Municipalidad correspondiente deberá fijar los plazos para el traslado de las industrias mal emplazadas, que causen molestias o daños al vecindario, conforme a lo dispuesto en la Ley General de Urbanismo y Construcciones.
 ARTICULO 8.2.3.- Las instalaciones industriales calificadas como peligrosas no podrán emplazarse en el Area Urbana Metropolitana, con excepción de las señaladas en los artículos 3.2.4. y 3.2.6. de la presente Ordenanza, debiendo ubicarse en las zonas del área rural cuyo destino lo permita, previo cumplimiento de las exigencias establecidas en la Ley 19.300 sobre Bases Generales del Medio Ambiente.
 ARTICULO 8.2.4.- Los predios industriales cuyas instalaciones sean calificadas como molestas, colindantes a zonas con destino habitacional, deberán contemplar en su borde de contacto, una faja de separación o protección de 40 m. de ancho mínimo, tendiente a mitigar sus impactos. En estas fajas sólo se aceptará una ocupación máxima de suelo de hasta un 30% de su superficie, destinada a circulación interior, estacionamientos, vivienda cuidador, caseta para vigilante, oficina y/o local de venta. Para las instalaciones peligrosas esta faja de protección será de un mínimo de 70 m. En casos fundados el plan regulador comunal o seccional podrá modificar el ancho de las fajas de separación.
+Las Areas de Separación graficadas en el plano PRMC-01 se asimilan a esta faja, siendo sus condiciones y anchos los señalados en este artículo.
 En caso de existir vías o áreas verdes que separen el predio industrial del habitacional, las fajas de separación o protección señaladas en el inciso anterior se podrán reducir en la misma cantidad de metros de ancho entre líneas oficiales, que tengan aquéllas.
 Las fajas referidas en este artículo también deberán contemplarse en los proyectos de loteo y urbanización habitacionales cuando éstos se emplacen colindantes con instalaciones industriales ya existentes, que no la contemplen, en los mismos términos indicados en los incisos anteriores, pudiendo concentrar las áreas verdes y los equipamientos en dicha faja. En estos casos se requerirá en forma previa a la obtención del permiso, un pronunciamiento del Servicio de Salud respectivo.
 ARTICULO 8.2.5.- Las Municipalidades respectivas deberán establecer en los planes reguladores comunales y/o seccionales, zonas de transición o amortiguación entre zonas de uso industrial molesto y/o peligroso y uso habitacional, a objeto de mitigar posibles impactos ambientales negativos en sectores habitacionales. Asimismo, se podrán contemplar estas zonas de transición o amortiguación entre zonas de uso industrial molesto y/o peligroso y zonas de valor natural con objeto de mitigar posibles impactos ambientales que puedan afectar al recurso de valor natural.
@@ -1235,30 +1089,12 @@ ARTICULO 8.3.2.- Las construcciones colindantes con áreas de bosques artificial
 Las fajas resultantes del distanciamiento descrito anteriormente deberán presentar una adecuada accesibilidad, estar libres de obstáculos, residuos y/o elementos combustibles y contar con suministro de agua. Estas fajas podrán además, incorporar especies vegetales irrigadas.
 ARTICULO 8.3.3.- Las urbanizaciones colindantes con áreas de bosques deberán distanciarse de éstos a lo menos 25 metros de ancho, conformando una faja de terreno, en la cual no se permitirán edificaciones. Dicha faja deberá considerar una accesibilidad adecuada y/o una vía de borde aptas para el tránsito vehicular, según lo permitan las condiciones topográficas, y una red hídrica que contemple grifos emplazados a no más de 100 m de esta faja.
 ARTICULO 8.3.4.- Los costados de las calzadas de las vías estructurantes de nivel metropolitano, colindantes con áreas de bosques, deberán contemplar tres fajas consecutivas de seguridad:
-. Berma o faja de a lo menos 3 metros de ancho, sin
-vegetación.,
-. Faja cortafuego de a lo menos 5 metros de ancho,
-libre de bosque.
-. Faja de a lo menos 5 metros de ancho, de bosque
-podado y libre de residuos.
+. Berma o faja de a lo menos 3 metros de ancho, sin vegetación.,
+. Faja cortafuego de a lo menos 5 metros de ancho, libre de bosque.
+. Faja de a lo menos 5 metros de ancho, de bosque podado y libre de residuos.
 ARTICULO 8.3.5.- Las Municipalidades, dentro del ámbito de sus atribuciones, establecerán normas de prevención de incendios forestales, a través de ordenanzas municipales. Mientras éstas no se dicten, se aplicarán las siguientes normas mínimas para el área urbana de contacto y para el área silvícola de interfase:
-. En las áreas urbanas de contacto se deberá considerar
-una faja de 100 m. de ancho que contemple la
-reducción del combustible seco en áreas exteriores,
-la eliminación de fuentes generadoras de incendios
-forestales, y la implementación de planes vecinales
-de emergencia.
-. En las áreas silvícolas de interfase, que
-corresponden a los primeros 4.000 metros de terreno
-medidos desde el límite con el área urbana, se
-deberán formular planes de protección predial contra
-incendios forestales, prohibir el uso de fuego para
-la eliminación de desechos agrícolas y forestales,
-implementar cortafuegos perimetrales y poda de
-vegetación circundante en todos los caminos y
-senderos comprendidos en esta área y formular planes
-especiales de protección de incendios forestales para
-aquellas áreas de mayor riesgo, definidas por CONAF.
+. En las áreas urbanas de contacto se deberá considerar una faja de 100 m. de ancho que contemple la reducción del combustible seco en áreas exteriores, la eliminación de fuentes generadoras de incendios forestales, y la implementación de planes vecinales de emergencia.
+. En las áreas silvícolas de interfase, que corresponden a los primeros 4.000 metros de terreno medidos desde el límite con el área urbana, se deberán formular planes de protección predial contra incendios forestales, prohibir el uso de fuego para la eliminación de desechos agrícolas y forestales, implementar cortafuegos perimetrales y poda de vegetación circundante en todos los caminos y senderos comprendidos en esta área y formular planes especiales de protección de incendios forestales para aquellas áreas de mayor riesgo, definidas por CONAF.
 ARTICULO 8.3.6.- Sin perjuicio de las normas mínimas establecidas precedentemente, las municipalidades en conjunto con la CONAF, deberán establecer exigencias adicionales de construcción, urbanización y de cumplimiento de las disposiciones de manejo y resguardo de las áreas de mayor riesgo de incendio forestal. Estas normas deberán incluirse en las ordenanzas locales aludidas en el inciso primero del artículo anterior.
 CAPITULO VIII.4 NORMAS SOBRE RIESGOS NATURALES
 ARTICULO 8.4.1.- Las áreas de riesgo natural corresponden a los territorios del Area de Planificación Metropolitana en los que se inhibe en forma parcial o total la instalación de asentamientos humanos, debido a diversas causas naturales. Estas áreas son las siguientes:
@@ -1268,53 +1104,15 @@ c) Areas de riesgo por remoción en masa: Se incluyen en esta categoría las ár
 d) Areas de riesgo por tsunamis.- Se consideran en esta categoría todos aquellos territorios litorales conformados por costas bajas, de playas y llanuras costeras, que poseen riesgo potencial de marejadas y tsunamis.
 ARTICULO 8.4.2.- Corresponde a los planes reguladores comunales y seccionales reconocer estas áreas e incorporar las normas que se indican en el artículo siguiente, fundándose en estudios de riesgo, estudios técnicos y proyectos específicos, que contemplen condiciones para mitigar los riesgos y para que la provisión de espacios urbanizables se genere con los debidos resguardos y seguridad para los asentamientos humanos.
 ARTICULO 8.4.3.- Las normas generales sobre riesgos naturales aplicables en las áreas de riesgo definidas en el artículo 8.4.1. precedente, son las siguientes:
-. En aquellas áreas de riesgo natural señaladas en las
-letras a, b, y c del artículo 8.4.1 precedente, cuya
-mitigación no garantice la seguridad de las personas,
-se permitirá sólo instalaciones mínimas,
-prohibiéndose expresamente todo tipo de edificaciones
-y construcciones que impliquen la presencia
-permanente de personas, o la concentración de ellas
-sin posibilidad de evacuación expedita.
-. En los proyectos de urbanización, de edificación y/o
-destinados al acondicionamiento y explotación de los
-terrenos colindantes a las áreas de riesgo natural
-definidas en las letras a y c del artículo 8.4.1, se
-deberá presentar un informe de riesgo, elaborado por
-profesionales competentes, en el cual, se determine
-en detalle los límites del área de riesgo que afecta
-a su predio, como asimismo, las obras que deben
-realizarse para protegerlo y mitigar los efectos
-ocasionados por el riesgo. Dichos proyectos deberán
-contar con informe favorable previo de la Secretaría
-Regional Ministerial de Vivienda y Urbanismo, Región
-del Bío Bío.
-. Los proyectos de urbanización que se emplacen en
-áreas que presenten riesgo de inundación y/o
-anegamiento a que se refiere la letra a del artículo
-8.4.1, deberán disponer las medidas de mitigación que
-permitan asegurar el control de sus posibles efectos,
-fundadas y establecidas en el respectivo informe de
-riesgo, elaborado por profesionales competentes.
-. Los proyectos de urbanización y edificación
-emplazados en terrenos de pendientes superiores a
-35%, correspondientes a las áreas de riesgo señaladas
-en la letra c del artículo 8.4.1, deberán disponer
-las medidas de mitigación tendientes a evitar la
-erosión, derrumbes y deslizamientos en laderas y
-taludes naturales y artificiales, fundadas y
-establecidas en los respectivos informes de riesgo,
-elaborados por profesionales competentes.
-. En las áreas expuestas a riesgos de tsunami referidas
-en la letra d del artículo 8.4.1, la municipalidad
-respectiva deberá contemplar planes de emergencia
-y exigencias de obras en los proyectos que se
-presenten, destinados a facilitar la evacuación de
-las personas, y mitigar los efectos de estos eventos.
+. En aquellas áreas de riesgo natural señaladas en las letras a, b, y c del artículo 8.4.1 precedente, cuya mitigación no garantice la seguridad de las personas, se permitirá sólo instalaciones mínimas, prohibiéndose expresamente todo tipo de edificaciones y construcciones que impliquen la presencia permanente de personas, o la concentración de ellas sin posibilidad de evacuación expedita.
+. En los proyectos de urbanización colindantes a las áreas de riesgo natural definidas en las letras a y c del artículo 8.4.1, se deberá presentar un informe de riesgo, elaborado por profesionales especialistas, en el cual, se determine en detalle los límites del área de riesgo que afecta a su predio, como asimismo, las obras que deben realizarse para protegerlo y mitigar los efectos ocasionados por el riesgo. Dichos proyectos deberán contar con informe favorable previo de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío.
+. Los proyectos de urbanización que se emplacen en áreas que presenten riesgo de inundación y/o anegamiento a que se refiere la letra a del artículo 8.4.1, deberán disponer las medidas de mitigación que permitan asegurar el control de sus posibles efectos, fundadas y establecidas en el respectivo informe de riesgo, elaborado por profesionales especialistas.
+. Los proyectos de urbanización y edificación emplazados en terrenos de pendientes superiores a 35%, correspondientes a las áreas de riesgo señaladas en la letra c del artículo 8.4.1, deberán disponer las medidas de mitigación tendientes a evitar la erosión, derrumbes y deslizamientos en laderas y taludes naturales y artificiales, fundadas y establecidas en los respectivos informes de riesgo, elaborados por profesionales especialistas.
+. En las áreas expuestas a riesgos de tsunami referidas en la letra d del artículo 8.4.1, la municipalidad respectiva deberá contemplar planes de emergencia y exigencias de obras en los proyectos que se presenten, destinados a facilitar la evacuación de las personas, y mitigar los efectos de estos eventos.
 CAPITULO VIII.5 NORMAS SOBRE PROYECTOS QUE GENERAN
 IMPACTO SOBRE EL SISTEMA DE
 TRANSPORTE URBANO
-ARTICULO 8.5.1.- Aquellos proyectos que se emplacen en el Area de Planificación Metropolitana y que generen impacto sobre el sistema vial urbano de acuerdo a la normativa vigente, deberán ser objeto de un estudio de impacto sobre el sistema de transporte urbano, elaborado por un profesional competente.
+ARTICULO 8.5.1.- Aquellos proyectos que se emplacen en el Area de Planificación Metropolitana y que generen impacto sobre el sistema vial urbano de acuerdo a la normativa vigente, deberán ser objeto de un estudio de impacto sobre el sistema de transporte urbano, elaborado por un profesional especialista.
 ARTICULO 8.5.2.- El estudio de impacto sobre el sistema de transporte urbano señalado en el artículo anterior, tiene por objeto determinar el impacto del proyecto sobre la capacidad de la red vial y sobre la circulación vehicular en general, y deberá estar constituido por la identificación de sus efectos, y en consecuencia, de las obras viales y medidas de mitigación a que hubiere lugar, incluyendo la factibilidad técnica y económica de materializar dichas obras y medidas.
 ARTICULO 8.5.3.- Cuando estos estudios de impacto sobre el sistema de transporte urbano, determinen un área de influencia que exceda el límite comunal, deberán ser informados previamente, por la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Bío Bío.
 CAPITULO VIII.6 NORMAS SOBRE ESTACIONAMIENTOS
@@ -1341,8 +1139,9 @@ DE SERVICIO AUTOMOTRIZ
 ARTICULO 8.8.1.- Además de cumplir con los usos de suelo permitidos para cada zona en los planes reguladores comunales y seccionales y en el presente plan regulador metropolitano, y de otras exigencias específicas establecidas en ellos, los establecimientos de venta de combustibles y centros de servicio automotriz, clasificados como equipamiento de comercio según la Ordenanza General de Urbanismo y Construcciones, sólo podrán localizarse en predios que tengan acceso directo a vías estructurantes intercomunales o comunales, cuyo ancho entre líneas oficiales sea igual o superior a 14 metros.
 CAPITULO VIII.9 NORMAS SOBRE ACTIVIDAD EXTRACTIVA
 MINERA
-ARTICULO 8.9.1 .- Las actividades extractivas de tipo minera, definidas en el artículo 2.0.9 de la presente Ordenanza, se regirán por las disposiciones del Código de Minería, de la Ley Nº19.300 sobre Bases Generales del Medio Ambiente, y de toda otra legislación vigente sobre la materia. Las construcciones y edificaciones que se consulten en ellas, deberán atenerse a lo dispuesto en la Ley General de Urbanismo y Construcciones y su Ordenanza.
-ARTICULO 8.9.2.- Las instalaciones mineras extractivas no se podrán emplazar en el Area Urbana Metropolitana ni en las Areas de Protección y de Riesgo. Sólo se permitirá la extracción de áridos de lechos de cursos de agua, autorizadas por los servicios competentes. Asimismo, esta actividad sólo se permite en la Zona de Interés Silvoagropecuario del Area Rural Metropolitana.
+ARTICULO 8.9.1 .- Las actividades mineras y de extracción de áridos y arcillas, se regirán por las disposiciones del Código de Minería, de la Ley Nº19.300 sobre Bases Generales del Medio Ambiente, y de toda otra legislación vigente sobre la materia. Las construcciones y edificaciones que se consulten en ellas, deberán atenerse a lo dispuesto en la Ley General de Urbanismo y Construcciones y su Ordenanza.
+ARTICULO 8.9.2.- Las actividades mineras no se podrán emplazar en el Area Urbana Metropolitana ni en las Areas de Protección y Riesgo y sólo se permiten en la Zona de Interés Silvoagropecuario del Area Rural Metropolitana.
+Sin perjuicio de lo establecido en el artículo 5.3.6 de la presente Ordenanza, las actividades de extracción de áridos y arcillas no se podrán emplazar en las zonas del Area Urbana Consolidada, ni en las Zonas de Valor Natural ZVN tipificadas en la presente Ordenanza como bosque nativo, marismas, humedales, acuíferos y lagunas, ni en las zonas de Acantilados Marinos ZAM. En las áreas bajo protección oficial dichas actividades se podrán emplazar sólo si están en concordancia con lo establecido en el respectivo plan de manejo vigente. En el resto del Area de Planificación Metropolitana dichas actividades se podrán emplazar, de acuerdo a lo dispuesto en la Ley Nº 19.300 y en otras leyes especiales sobre la materia. En los lechos de cursos de agua se permitirá la extracción de áridos, autorizada por los servicios competentes.
 ARTICULO 8.9.3.- Las Municipalidades deberán condicionar el otorgamiento de las patentes de actividad extractiva minera, a la presentación previa de estudios ambientales, de impacto vial, u otros que estime necesarios, para definir la incidencia del proyecto en el sector de emplazamiento.
 ARTICULO 8.9.4.- Las actuales explotaciones mineras que no cumplan con el destino de la zona en que se emplazan, quedarán congeladas, es decir, no podrán aumentar su volumen de extracción, rehacer instalaciones existentes, ni otorgar patente a un nuevo propietario o concesionario, debiendo la Municipalidad respectiva fijarle un plazo para su clausura, el que no excederá de 3 años.
 ARTICULO 8.9.5.- En aquellos sectores donde se hayan realizado faenas de extracción minera, autorizadas o no, que se encuentren abandonadas o programadas para etapas de abandono, se exigirá al propietario un plan de manejo destinado a la reinserción del predio en su medio de emplazamiento, debiendo cumplir con el destino de la zona donde se ubica. Este plan deberá contener, entre otros, un estudio especial de riesgo y mecánica de suelos, como condición previa a su ocupación con otros usos de suelo.
@@ -1356,7 +1155,7 @@ ARTICULO 8.10.3.- Las normas de seguridad establecidas por la Superintendencia d
 CAPITULO VIII. 11 NORMAS SOBRE VERTEDEROS
 ARTICULO 8.11.1 .- Los predios o recintos de vertederos, depósitos de residuos sólidos domiciliarios o rellenos sanitarios, serán destinados exclusivamente a este uso, y en ellos sólo se autorizará la construcción de edificios e instalaciones que lo complementen.
 ARTICULO 8.11.2.- Las medidas de mitigación y otras acciones de tipo ambiental, destinadas a disminuir los efectos de contaminación y molestias que originen dichas instalaciones, deberán cumplirse y ser resueltas dentro del propio predio, no pudiendo afectar a propiedades vecinas. Dichas medidas deberán contemplar, entre otras, fajas de amortiguación de los impactos.
-ARTICULO 8.11.3.- Estas instalaciones no se podrán emplazar en el Area Urbana Metropolitana, ni en las Areas de Protección y de Riesgo, y sólo se podrán emplazar en sectores de la Zona de Interés Silvoagropecuario y Zonas de Asentamiento Agrícolas del Area Rural Metropolitana, que cumplan condiciones como las siguientes:
+ARTICULO 8.11.3.- Estas instalaciones no se podrán emplazar en el Area Urbana Metropolitana, ni en las Areas de Protección y de Riesgo, y sólo se podrán emplazar en sectores de la Zona de Interés Silvoagropecuario y Zonas de Asentamiento Agrícolas del Area Rural Metropolitana, que cumplan las siguientes condiciones:
 . alejados de cursos de agua y napas subterráneas
 . que no presenten riesgo de remoción en masa
 . dotados de infraestructura vial y acceso adecuado
