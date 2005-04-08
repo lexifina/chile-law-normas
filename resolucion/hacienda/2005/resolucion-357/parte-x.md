@@ -1,0 +1,2 @@
+Desígnase a la abogada doña Francy Maibu Guerrero Jara, RUT 10.066.071-7, Profesional grado 9° EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 28 de marzo de 2005, con jurisdicción en todas las comunas de la III Región.
+2.- Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional de Atacama.
