@@ -1,0 +1,1 @@
+Tercero: Los interesados podrán consultar y/o adquirir los antecedentes que conforman la presente modificación en el Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío.
