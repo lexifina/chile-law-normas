@@ -1,0 +1,1 @@
+1.- Apruébase el Plan Regulador Comunal de Quellón, Comuna de Quellón, Provincia de Chiloé, en conformidad a lo indicado en la Memoria Explicativa, el Estudio de Factibilidad de Agua Potable y Alcantarillado de Aguas Servidas y el Plano Código QUE-PRC01, confeccionado a escala 1:5000, por la I. Municipalidad de Quellón.
