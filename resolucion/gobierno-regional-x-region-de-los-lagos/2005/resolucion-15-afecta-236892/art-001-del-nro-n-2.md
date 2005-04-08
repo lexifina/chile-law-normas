@@ -1,0 +1,1 @@
+Artículo 1.- Apruébese el plan Regulador Comunal de Quellón, en conformidad a lo indicado en su Memoria Explicativa, Estudio de Factibilidad de Agua Potable y Alcantarillado de Aguas Servidas y planos QUE-PRC01, confeccionados a escala 1:5000 por la Dirección de Obras de la I. Municipalidad de Quellón, documentos que por el presente decreto se aprueban.

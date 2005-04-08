@@ -1,0 +1,1 @@
+3.- La I. Municipalidad de Quellón, una vez publicada la presente resolución en el Diario Oficial, deberá publicar un extracto de la misma en algún periódico de los de mayor circulación en la comuna, e inscribir los planos indicados en el Conservador de Bienes Raíces respectivo.
