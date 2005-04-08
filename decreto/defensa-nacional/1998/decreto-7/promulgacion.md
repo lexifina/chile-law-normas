@@ -1,1 +1,0 @@
-Tómese razón, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea.- Raúl Troncoso Castillo, Ministro de Defensa Nacional.- Eduardo Aninat Ureta, Ministro de Hacienda. Lo que se transcribe para su conocimiento.- Mario Fernández Baeza, Subsecretario de Guerra.
