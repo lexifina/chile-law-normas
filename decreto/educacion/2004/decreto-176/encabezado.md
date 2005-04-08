@@ -1,0 +1,9 @@
+APRUEBA REGLAMENTO SOBRE ASIGNACION DE DESEMPEÑO COLECTIVO
+Núm. 176.- Santiago, 6 de agosto de 2004.-
+Considerando:
+Que, el artículo 18 de la Ley Nº 19.933 estableció una asignación de desempeño colectivo que se pagará a los profesionales de la educación que estén designados o contratados para ejercer funciones docente-directivas en establecimientos educacionales pertenecientes al sector municipal y al sector particular subvencionado que tengan más de 250 alumnos y den cumplimiento a las metas fijadas en el convenio de desempeño colectivo suscrito con el sostenedor;
+Que, esta asignación puede alcanzar un monto equivalente a un 7.5% o a un 15% de la Remuneración Básica Mínima Nacional, dependiendo del grado de cumplimiento de las metas fijadas en el convenio de desempeño colectivo;
+Que, es necesario establecer los requisitos mínimos que deberán cumplir los convenios de desempeño colectivo en conformidad al sistema de aseguramiento de la calidad de los establecimientos educacionales, el procedimiento y calendario de elaboración y suscripción y fijación de las metas anuales de los mismos, los mecanismos de control y evaluación de las metas fijadas en ellos, la forma de medir y ponderar los respectivos indicadores y la manera de determinar los porcentajes de cumplimiento de este incentivo;
+Que, además, es preciso establecer la forma de traspaso de los recursos a los sostenedores y de pago y de resguardo de su aplicación al pago; y Visto: Lo dispuesto en las leyes Nºs. 18.956 que reestructura el Ministerio de Educación y 19.933; decreto con fuerza de ley Nº 1 de 1996 de Educación y decreto con fuerza de ley Nº 2 de 1998 de Educación y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
+Apruébase el siguiente reglamento del artículo 18 de la Ley Nº 19.933 que regula la asignación de desempeño colectivo para los profesionales de la educación docentes-directivos que indica:
