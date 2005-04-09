@@ -1,0 +1,1 @@
+Artículo primero: Modifícase el decreto supremo Nº 904 de 25 de agosto de 2003, de Interior, en el sentido de precisar que la superficie total de las parcelas que por el citado decreto se autoriza a adquirir a los citados ciudadanos argentinos, es de 12.918 m2, de los cuales 5.135 m2 corresponden al Lote D-13 y 7.783 m2 al lote D-14, del proyecto Loteo Trancura.
