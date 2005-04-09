@@ -1,0 +1,1 @@
+Artículo 2º transitorio: A contar desde la vigencia del presente Reglamento entrará a regir en toda su plenitud el artículo 238 del Código de Minería, debiéndose efectuar, en adelante, todas las publicaciones en la forma señalada en el presente Reglamento.
