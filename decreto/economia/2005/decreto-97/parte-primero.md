@@ -1,0 +1,1 @@
+Artículo primero. Otórgase a Innergy Transportes S.A., R.U.T. Nº 96.856.700-4, concesión definitiva para establecer, operar y explotar el servicio público, bajo el sistema de acceso abierto, de transporte de gas natural en las comunas de Pemuco, Bulnes, Chillán y Ránquil en la Octava Región.
