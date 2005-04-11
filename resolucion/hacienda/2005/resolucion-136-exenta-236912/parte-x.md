@@ -1,0 +1,1 @@
+Delégase en los Jefes de Grupo de IVA -Renta y Riac- Timbraje de la Unidad de La Florida la facultad de citar a los contribuyentes de acuerdo a lo que prescribe el inciso 2º del artículo 63 del Código Tributario, y asimismo de conceder las prórrogas que se les soliciten hasta por un mes de plazo contenido en la norma citada.
