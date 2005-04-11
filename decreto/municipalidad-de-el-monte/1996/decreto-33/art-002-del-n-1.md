@@ -1,1 +1,2 @@
-Artículo 2°: Para los efectos de la presente Ordenanza, se entenderá sin necesidad de mención expresa, que toda referencia a la Ley o a número de los artículos corresponde al Decreto Ley 3.063, de 1979 y a sus modificaciones, y por la expresión "Servicio" el servicio domiciliario de aseo.
+Artículo 2º: Las Solicitudes de Exención y Rebajas, deberán presentarse en la Dirección de Desarrollo Comunitario del Municipio, hasta el día 31 de marzo, las que de ser aprobadas tendrán una vigencia señalada en el artículo 11 letra e inciso tercero de esta ordenanza.
+Vencido el plazo anterior, la Asistente Social en jefe, podrá aceptar la presentación de solicitudes de exención y rebajas, en casos debidamente calificados.
