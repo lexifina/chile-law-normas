@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº1.069, de 22 de noviembre de 2002, en el sentido de dejar establecido que don Roberto Eduardo Vergara González (RUN Nº 8.867.490-1), Síndico Privado de Quiebras, ejercerá sus funciones en las Regiones Metropolitana, Segunda, Quinta, Sexta, Octava, Novena y Duodécima.
