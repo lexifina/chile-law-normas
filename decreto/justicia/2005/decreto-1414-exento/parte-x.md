@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para la Esquizofrenia y Trastornos Relacionados, Chile", que podrá también usar el nombre de fantasía "Corporación Fe, Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de junio y 21 de diciembre de 2004, ambas otorgadas en la Notaría Pública de Santiago, de don Eduardo Avello Concha.
