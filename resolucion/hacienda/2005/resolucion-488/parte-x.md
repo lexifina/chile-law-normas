@@ -1,0 +1,2 @@
+Desígnase a la abogada doña Cecilia Ernestina Arriagada Nova, RUT 6.753.322-4, Planta de Directivos, Jefe Sección grado 7º EU., para que ejerza la función de abogado del Servicio de Tesorerías a contar del 22 de marzo de 2005, con jurisdicción en todas las comunas de la Región Metropolitana.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional Metropolitana.
