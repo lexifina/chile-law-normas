@@ -1,5 +1,0 @@
-1.- Fíjanse las características del letrero que identifica el servicio troncal y variante(s) atendido por un mismo responsable de un servicio urbano prestado con taxis colectivos.
-Dicha identificación se ubicará en el costado izquierdo del letrero a que hace mención el art. 48º del D.S. Nº 212/92 del Mintratel, de dimensiones mínimas de 60 cm de ancho por 25 cm de alto, debiendo cumplir además con las siguientes especificaciones.
-a) La tipografía que se utilice en la identificación del servicio troncal y variante(s) deberá ser confeccionada con material retrorreflectante. El ancho del rasgo de los caracteres será de 3 cm.
-b) La identificación del servicio troncal se hará mediante caracteres numéricos, de alto 20 cm como mínimo, en tanto la identificación de (el) o lo(s) servicios variantes se realizará mediante la combinación del carácter indicado precedentemente, seguido de un carácter alfabético 15 cm de alto como máximo y 10 cm como mínimo, ambos del tipo arial black.
-2.- La presente resolución entrará en vigencia 120 días contados desde la publicación en el Diario Oficial de la presente resolución.
