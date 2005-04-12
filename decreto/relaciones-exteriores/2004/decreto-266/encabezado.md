@@ -1,0 +1,8 @@
+PROMULGA EL DECIMO CUARTO PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA Nº 22 CON BOLIVIA, POR EL CUAL SE INCORPORA A DICHO ACUERDO DE COMPLEMENTACION ECONOMICA EL ACUERDO DE COOPERACION E INTERCAMBIO DE INFORMACION EN MATERIA ADUANERA
+Núm. 266.- Santiago, 26 de noviembre de 2004.- Vistos: El artículo 32, Nº 17, y 50, Nº 1, inciso segundo, de la Constitución Política de la República.
+Considerando:
+Que por decreto supremo Nº 568, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 24 de agosto de 1981, fue promulgado el Tratado de Montevideo 1980, que creó la Asociación Latinoamericana de Integración (Aladi).
+Que la resolución Nº 2, de 12 de agosto de 1980, del Consejo de Ministros de Relaciones Exteriores de Aladi, publicada en el Diario Oficial de 23 de febrero de 1981, estableció normas básicas y de procedimiento que regulan la celebración de Acuerdos de Alcance Parcial en las que no participa la totalidad de los miembros del Tratado de Montevideo 1980.
+Que con fecha 17 de febrero de 2004 la República de Chile y la República de Bolivia suscribieron, en Santiago, el Décimo Cuarto Protocolo Adicional al Acuerdo de Complementación Económica Nº 22, publicado en el Diario Oficial de 30 de junio de 1993 , por el cual se incorpora al Acuerdo de Complementación Económica Nº 22 el Acuerdo de Cooperación e Intercambio de Información en Materia Aduanera, cuyo texto figura en anexo y forma parte de este Protocolo.
+Que se dio cumplimiento a lo dispuesto en el numeral 1. del artículo octavo del mencionado Protocolo y, en consecuencia, éste entró en vigor internacional el 15 de noviembre de 2004,
+Decreto:
