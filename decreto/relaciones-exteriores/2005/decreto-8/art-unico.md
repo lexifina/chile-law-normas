@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención sobre Asistencia en Caso de Accidente Nuclear o Emergencia Radiológica, adoptada en Viena, Austria, el 26 de septiembre de 1986; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
