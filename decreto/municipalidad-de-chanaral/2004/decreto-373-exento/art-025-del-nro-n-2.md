@@ -1,0 +1,1 @@
+Artículo 25 Administración y mantenimiento Las avenidas o caminos que se encuentran consignadas como vías regionales (Ruta 5 Norte, por ejemplo) son administradas por la Dirección Regional de Vialidad del Ministerio de Obras Públicas, quedando su trazado, ejecución de obras y mantención sujetas a las disposiciones normativas de este organismo.

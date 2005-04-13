@@ -1,0 +1,1 @@
+Artículo 3 Competencias Las materias no consideradas por esta Ordenanza, se encuentran afectas a las disposiciones contenidas en la Ley General de Urbanismo y Construcciones (LGUC) (D.F.L. 458 del MINVU), y en la Ordenanza General de Urbanismo y Construcciones (OGUC) (D.S. 47 del MINVU).

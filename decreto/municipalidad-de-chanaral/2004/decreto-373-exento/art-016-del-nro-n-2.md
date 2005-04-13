@@ -1,0 +1,5 @@
+Artículos 16 Edificios de interés patrimonial e histórico Con el fin de cautelar la identidad y proteger el patrimonio histórico de la comuna de Chañaral, la Dirección de Obras Municipales arbitrará las medidas necesarias para proponer al Consejo de Monumentos Nacionales la declaración de los edificios que por su valor patrimonial merezcan ser declarados monumentos nacionales de acuerdo a las disposiciones de la Ley 17.288. Los edificios declarados monumentos nacionales no podrán ser transformados o demolidos sin previa autorización del Consejo de Monumentos Nacionales. De conformidad a lo dispuesto en el artículo 60 de la Ley General de Urbanismo y Construcciones se declaran de interés histórico los siguientes edificios:
+* Iglesia Parroquial Nuestra Señora del Carmen.
+* ex-Iglesia Anglicana, hoy Iglesia Evangélica
+* Casa Molina (plaza de armas), c. 1904
+Los inmuebles citados, para el efecto de ser refaccionados o demolidos requerirán, además del permiso de la Dirección de Obras Municipales, la autorización previa de la Secretaría Regional de Vivienda y Urbanismo.
