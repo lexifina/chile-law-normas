@@ -1,0 +1,1 @@
+Artículo 26 Características mínimas Las vías que se generen a través de un acto de división predial o aprobación de loteo, tendrán las características mínimas a que se refiere el artículo 3.2.5 y siguientes de la Ordenanza General de Urbanismo y Construcciones.
