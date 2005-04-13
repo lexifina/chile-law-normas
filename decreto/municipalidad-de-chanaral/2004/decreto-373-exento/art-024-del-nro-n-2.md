@@ -1,0 +1,1 @@
+Artículo 24 Diseño Los perfiles geométricos y estructurales de estas vías (incluido el ancho y ubicación de sus calzadas, el diseño de los empalmes o cruces, etc.), se definirán a través de los respectivos proyectos de loteo, planos seccionales o proyectos de vialidad que aprueben el SERVIU y la Municipalidad de Chañaral.
