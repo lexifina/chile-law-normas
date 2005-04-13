@@ -1,0 +1,1 @@
+1.- Promúlguese la aprobación de la Actualización del Plan Regulador de la Ciudad de Chañaral, los Seccionales de Flamenco, Portofino y El Salado, de acuerdo con la Ordenanza Local y Memoria Explicativa, respectiva.
