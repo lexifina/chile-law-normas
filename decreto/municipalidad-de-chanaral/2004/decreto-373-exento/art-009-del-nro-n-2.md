@@ -1,0 +1,47 @@
+Artículo 9 Normas
+a) Antejardín
+El antejardín es el espacio que media entre el cierro exterior y la línea de edificación. En cada caso, tendrá una profundidad definida.
+b) Anteproyecto y proyecto
+Todo proyecto de nueva edificación tiene la posibilidad de ser presentado en la etapa de anteproyecto a la aprobación de la Dirección de Obras, en los términos definidos por el artículo 22 de la OGUC. Obtenida la aprobación, el interesado presentará el proyecto definitivo acompañado de una copia del anteproyecto ya aprobado.
+c) Areas libres en edificación colectiva
+Este plan define un porcentaje fijo y máximo de edificación de 50% del área de los predios. Sin embargo, los edificios colectivos que consulten viviendas deberán disponer de áreas libres comunes de una superficie no menor a 1 m2 por cada 3,50 m2 útiles construidos destinados a vivienda. Se computarán como áreas libres: las superficies comunes no ocupadas por construcciones, las terrazas de libre acceso a cualquier nivel, el 50% de la superficie de estacionamiento, abierto, con o sin cubierta.
+Entre las dos normas, la general o la específica, los proyectos deberán respetar la norma más restrictiva. En edificios de más de 4 pisos no se permitirá la asignación de uso exclusivo de una parte del terreno común a un departamento o local comercial, salvo para los estacionamientos.
+d) Armonía en la edificación continua
+Con el fin de lograr una solución armoniosa en el encuentro de edificaciones continuas de distintas alturas, se resolverán estos encuentros conforme a las siguientes normas y alternativas:
+a) dentro del área correspondiente al 20% o al 50%, según los regímenes de continuidad impuestos, se puede adoptar para la edificación nueva una altura análoga a la de la edificación contigua existente, aun cuando esta altura sea inferior al mínimo definido por la cinta continua.
+b) mantener el nuevo volumen en su mayor altura y compensar esta disparidad con una continuidad horizontal (fenestramiento, prolongación de líneas horizontales, cornisas, etc.). Esta continuidad deberá ser aprobada por la DOM.
+Los encuentros de edificaciones que no puedan resolverse de acuerdo a lo señalado, deberán ser solucionados técnicamente por el Director de Obras Municipales, conforme a la disposición del artículo 2.6.2 de la OGUC.
+e) Cierros exteriores
+Los cierros exteriores de los proyectos de edificación colectiva de más de 4 plantas, si los hubiere, tendrán una altura máxima de 2 metros y serán transparentes en el 100% de su extensión. Los cierros exteriores de las viviendas con antejardín tendrán una altura máxima de 2 metros y serán transparentes hasta un mínimo del 50% de su superficie.
+f) Cierros medianeros
+Cuando en una línea medianera convergen espacios comunes abiertos de dos o más propiedades dependientes de régimen de venta por pisos, se permitirá el uso de cierros medianeros transparentes.
+Los cierros medianeros entre dos propiedades serán de ladrillo de arcilla u otro material similar y de una altura máxima de 2 metros. Sobre la base de un acuerdo entre los propietarios respectivos, será posible según acuerdo entre los propietarios, el uso de cierro transparente o semitransparente.
+En los sitios de esquina, los cierros deberán seguir el trazado de los ochavos, conforme con los artículos 2.5.4. y siguientes de la OGUC.
+Con el fin de asegurar el sentido de los muros medianeros, en los casos que se produzcan situaciones de terrenos en pendiente o terrenos en distinto nivel, la altura de éstos se medirá desde el nivel de suelo del terreno de mayor elevación.
+g) Excepciones en Edificaciones
+El Director de Obras Municipales, a requerimiento expreso del interesado y mediante resolución fundamentada, podrá autorizar que la altura de la continuidad se realice en el mismo deslinde, con la misma extensión, hasta la altura de la construcción existente. En todos los casos, la extensión de estos no podrá sobrepasar el 30% del largo de la medianera.
+h) Molestias y Peligrosidad
+La ubicación, emplazamiento, control de molestias y peligrosidad, así como las características de los locales en que se desarrollen las actividades de los usos permitidos, se regirán por lo dispuesto en la presente Ordenanza, la OGUC y la LGUC y por las normas contenidas en las Ordenanzas locales, si ellas fuesen aplicables.
+i) Patentes
+El otorgamiento de patentes para el desarrollo de las actividades económicas, deberá ser compatible y concordante con el destino de la edificación y con el uso del suelo, requiriendo un informe favorable del Director de Obras Municipales, conforme a lo que señala el artículo 58 de la LGUC.
+Con este fin, el Director de Obras Municipales deberá guiarse por las siguientes normas:
+a) Las actividades que incluyan la mayor superficie destinada a bodega de productos, serán clasificadas como uso de almacenamiento.
+Las actividades comerciales restantes serán clasificadas como equipamiento de comercio minorista cuando involucren la venta de productos, o como equipamiento recreativo y turístico cuando involucren la prestación de servicios comerciales de alojamiento, alimentación y diversión.
+b) Las actividades clasificadas como uso industrial comprenderán tanto las industrias manufactureras, de montaje, de acopio de mineral, actividades pesqueras y la producción de electricidad, gas y agua potable.
+c) Las actividades destinadas a prestar servicios de artesanía y oficios menores, sin perjuicio del uso residencial, serán clasificadas como servicios artesanales dentro del uso de equipamiento de escala local o vecinal. Estos servicios deberán realizarse con un proceso predominantemente manual, individualmente o por un máximo de 3 personas. Su instalación puede ser complementaria con la vivienda, o realizarse en un local que permita la atención del público.
+Dentro de estos servicios artesanales se consideran los siguientes usos: amasandería, peluquería, gasfitería, lavandería, talleres de fotografía, fotocopia, reparadora de calzado, ropa, artículos electrónicos, electrodomésticos, bicicletas, joyerías, grabados, relojerías, óptica, sastrería, costura y copia de llaves.
+Cuando estas actividades incluyan proceso de elaboración, instalaciones o productos que puedan causar daños o molestias a personas o propiedades vecinas, serán clasificadas de igual forma que los usos de industria, talleres y almacenamiento. En estos casos, deberán someterse a las normas de emplazamiento y de control de molestias o peligrosidad que se determinen para estos usos.
+Las actividades que incluyan procesos de manufactura y/o de reparación serán clasificadas como uso de taller o industria, según tengan a lo menos 10 trabajadores respectivamente y/u otras condiciones establecidas.
+d) Las actividades destinadas a la prestación de servicios en Oficinas que incluyan en sus locales un área mayoritaria destinada a bodega de productos, serán clasificadas como uso de almacenamiento. Las restantes actividades serán clasificadas como equipamiento de servicios públicos o profesionales.
+j) Rasantes y distanciamientos
+Los volúmenes de los edificios de cualquier altura y sus distanciamiento medianeros, se determinarán por la aplicación de las disposiciones definidas por los artículos 2.6.1 al 2.6.3 de la OGUC, con una distancia mínima entre la construcción y los medianeros de 3 metros. Cuando dos predios contiguos por su fachada pertenezcan a áreas de edificación diferentes, con excepción de los predios que forman esquina entre dos vías públicas, en ambos predios se aplicarán las normas más restrictivas en cuanto a altura de edificación continua y la aplicación de las rasantes. En lo referente al porcentaje de continuidad permitido o de la longitud máxima de adosamiento permitida a lo largo del deslinde de dos predios contiguos perteneciente a áreas diferentes, regirá la norma menos restrictiva.
+k) Sitios eriazos y vacíos
+Los sitios eriazos deberán cerrarse con un enrejado transparente permanente, para evitar que se utilicen como depósitos de basuras y chatarra.
+La aplicación de este artículo regirá a partir de los dos años posteriores a la publicación de este Plan Regulador Comunal en el Diario Oficial.
+l) Tratamiento de espacios libres
+Los espacios libres en el nivel de terreno generados por la aplicación de disposiciones acerca de antejardines, distanciamiento o coeficiente reductor de la ocupación del suelo, deberán acogerse obligatoriamente a un tratamiento de jardín con una proporción de al menos 1 árbol de tronco alto por cada 25 m2 de terreno. El jardín primará sobre otro uso.
+m) Vegetación existente
+Los árboles de valor existentes en un terreno edificable deberán permanecer después de terminadas la obras de construcción. La DOM podrá exigir la modificación del proyecto a fin de satisfacer este objetivo. Los anteproyectos y proyectos deberán contemplar un catastro de la vegetación de importancia existentes sobre el predio.
+n) Voladizos sobre espacios libres
+La edificación deberá respetar la línea oficial como límite extremo de construcción. En las fachadas que enfrentan a calles, en predios que se reglamenta un espacio de antejardín, el plano inferior de los balcones y cuerpos salientes deberá situarse a una altura mínima de 2,50 m.
+respecto al nivel del primer piso. Igual condición deberán cumplir los espacios cubiertos que no constituyen superficies edificadas en el primer piso. La medida de los voladizos correspondientes no podrá avanzarse en el antejardín en más de la mitad del ancho de este con un máximo de 2m.
