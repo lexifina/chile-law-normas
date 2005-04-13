@@ -1,0 +1,1 @@
+Anótese, publíquese por una sola vez en el Diario Oficial, comuníquese a las Direcciones, Departamentos y Secciones Municipales y al señor Contralor Regional, y archívese.- Nelson Cabrera Marambio, Alcalde.- Mario Peña Pérez, Secretario Municipal.
