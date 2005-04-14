@@ -1,0 +1,10 @@
+Artículo primero: Fíjase para el año 2005 los valores adicionales que en cada caso se indican para las cédulas de identidad y los pasaportes que otorgue el Servicio de Registro Civil e Identificación a los chilenos residentes en el exterior por intermedio de los respectivos Consulados de Chile:
+a) Cédula de Identidad: US$0,50 de los Estados Unidos de América por los siguientes conceptos:
+US$0.40 por costo medio de transferencia bancaria.
+US$0.10 por costos administrativos, tales como gastos de transporte diario entre este Ministerio y el Servicio de Registro Civil e Identificación y en la adquisición de papel para los equipos de captura de antecedentes. Asimismo, el costo de impresión de comprobantes de depósitos en que conste el número de cuenta corriente bancaria del respectivo Consulado, para ser llenados por los interesados al efectuar el pago correspondiente.
+b) Pasaporte de 32 páginas: US$3 de los Estados Unidos de América por los siguientes conceptos:
+US$2 por costo medio de transferencia bancaria.
+US$1 por costos administrativos, tales como gastos de transporte diario entre este Ministerio y el Servicio de Registro Civil e Identificación y en la adquisición de papel para los equipos de captura de antecedentes. Asimismo, el costo de impresión de comprobantes de depósitos en que conste el número de cuenta corriente bancaria del respectivo Consulado, para ser llenados por los interesados al efectuar el pago correspondiente.
+c) Pasaporte de 64 páginas: US$4,30 de los Estados Unidos de América por los siguientes conceptos:
+US$3 por costo medio de transferencia bancaria.
+US$1.30 por costos administrativos, tales como gastos de transporte diario entre este Ministerio y el Servicio de Registro Civil e Identificación y en la adquisición de papel para los equipos de captura de antecedentes. Asimismo, el costo de impresión de comprobantes de depósito en que conste el número de cuenta corriente bancaria del respectivo Consulado, para ser llenados por los interesados al efectuar el pago correspondiente.
