@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULO EN LOS TERMINOS QUE SEÑALA
+Santiago, 28 de marzo de 2005.- Hoy se decretó lo que sigue:
+Núm. 690 exento.- Visto: El oficio ordinario Nº 213, de fecha 25 de febrero de 2005, de la señora Gobernadora Provincial de Curicó; lo dispuesto en el artículo 1º y 3º del decreto ley Nº 799, de 1974 y sus modificaciones; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el oficio circular Nº 26, de 15 de abril de 2003, del Ministro de Hacienda e Interior, y en la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55, y sus modificaciones, de la Contraloría General de la República, y
+Considerando: Que para el mejor cumplimiento de las diversas tareas de servicio en terreno propias del quehacer provincial para el cumplimiento de los objetivos institucionales, las que se extienden frecuentemente más allá de los horarios y días hábiles y atendidas razones relativas al desempeño de dichas funciones,
+Decreto:
