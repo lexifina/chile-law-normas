@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA CONTRATO DE SUMINISTRO "SERVICIO DE ARRIENDO DE VEHICULOS PARA LA MUNICIPALIDAD DE LO PRADO"
+Lo Prado, 11 de abril de 2005.- La Alcaldía decretó hoy:
+Núm. 466.- Vistos: Las bases administrativas especiales y especificaciones técnicas correspondientes a la propuesta pública denominada Contrato de Suministro "Servicio de Arriendo de Vehículos para la Municipalidad de Lo Prado"; el memorándum Nº 097-05, de 7 de abril de 2005, de Director de Secplac; memorándum Nº 159 de Dirección de Asesoría Jurídica de fecha 7 de abril de 2005, que solicita decreto alcaldicio que apruebe bases y disponga el llamado a propuesta respectivo; el visto bueno anotado por el Sr. Alcalde al margen de este último documento; y Teniendo presente: Las facultades que me confiere la ley Nº 18.695, de 1988, Orgánica Constitucional de Municipalidades,
+Decreto:
