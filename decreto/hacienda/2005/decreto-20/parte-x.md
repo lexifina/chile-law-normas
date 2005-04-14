@@ -1,0 +1,3 @@
+1.- Acéptase, a contar del 3 de enero de 2005, la renuncia presentada por don Jaime Luis Estévez Valencia, RUT Nº4.774.243-9, al cargo de Director del Consejo Directivo del Banco del Estado de Chile y Presidente de esa Entidad Bancaria.
+2.- Nómbrase, a contar del 13 de enero de 2005, a don Javier Etcheberry Celhay, RUT Nº 4.891.404-7, en el cargo de Director del Consejo Directivo del Banco del Estado de Chile y Presidente de esa Entidad Bancaria.
+3.- El señor Javier Etcheberry Celhay, por razones impostergables de buen servicio, asumirá sus funciones en la fecha a contar de la cual se le nombra, sin esperar la total tramitación del presente decreto.
