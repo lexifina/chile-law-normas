@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 646, de 12 de septiembre de 1994, de Interior, que autorizó al vehículo placa patente LG 7898-4, propiedad del Servicio Electoral, para circular en días sábados en la tarde, domingos y festivos, el que fuera dado de baja por resolución exenta Nº220/05, de ese Servicio.
