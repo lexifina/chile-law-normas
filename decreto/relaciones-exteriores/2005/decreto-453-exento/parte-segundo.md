@@ -1,0 +1,1 @@
+Artículo segundo: Los montos recaudados por los conceptos señalados en el artículo primero ingresarán al Presupuesto del Ministerio de Relaciones Exteriores, Moneda Extranjera, Subtítulo 08, otros Ingresos Corrientes, Item 99, Otros, Asignación 999, Otros.
