@@ -1,0 +1,3 @@
+ESTABLECE SENTIDO UNICO DE TRANSITO, DE PONIENTE A ORIENTE, EN CALLE PATRICIA ISIDORA, ENTRE LAS CALLES PADRE HURTADO Y PAUL HARRIS
+Secc. 1ª Núm 1.104.- Las Condes, 24 de marzo de 2005.- Vistos y teniendo presente; Las disposiciones del Plan Regulador de Las Condes para el Uso de Suelo Educacional en zona UC3, la construcción del Colegio Darío Villalón, el decreto alcaldicio Secc. 1ª Nº 2.726 de fecha 5 de julio de 2004 que fijó la modificación del texto refundido de la Ordenanza sobre Derechos Municipales, lo dispuesto en el decreto alcaldicio sección 1ª Nº 15 de fecha 3 de enero de 2005, y en uso de las facultades que me confieren el decreto sección 1ª Nº 4.117 de fecha 21 de diciembre de 2004,
+Decreto:
