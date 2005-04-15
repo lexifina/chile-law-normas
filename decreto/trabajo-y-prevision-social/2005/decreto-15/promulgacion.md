@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- Por orden del Presidente de la República, Yerko Ljubetic Godoy, Ministro del Trabajo y Previsión Social Subrogante.- Jaime Andrade Guenchocoy, Ministro de Planificación Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Marisol Aravena Puelma, Subsecretaria de Previsión Social.
