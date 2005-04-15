@@ -1,0 +1,3 @@
+NOMBRA A DON FRANCISCO JAVIER POLIDORI VENEGAS SECRETARIO REGIONAL MINISTERIAL DE ECONOMIA DE LA VI REGION
+Núm. 87.- Santiago, 24 de febrero de 2005.- Visto: Lo dispuesto en la ley Nº 19.986, en los artículos 3º, 7º y 14 de la ley Nº 18.834, Estatuto Administrativo; en el artículo 19 de la ley Nº 19.185, en el artículo 61 de la ley Nº 19.175, en el D.F.L. Nº 1/18.834, de 1990, de Economía; en el art. 62 decreto supremo del Ministerio del Interior Nº 291, de 1993, que fija el texto refundido de la ley Nº 19.175, sobre Gobierno y Administración Regional; resolución Nº 520, de 1996, modificada por la resolución Nº 117, de 2001, ambas de la Contraloría General de la República, y antecedentes que se acompañan,
+Decreto:
