@@ -1,0 +1,1 @@
+1. Nómbrase Ministro de Relaciones Exteriores Subrogante, al señor Francisco Vidal Salinas, Ministro Secretario General de Gobierno, por el término de 4 días, a contar del 17 al 20 de febrero de 2005.
