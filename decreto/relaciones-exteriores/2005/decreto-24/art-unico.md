@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Seguridad Social, suscrito entre la República de Chile y la República Bolivariana de Venezuela el 20 de agosto de 2001; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
