@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Nacional Cubano Chilena", que podrá usar la sigla "FNCC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de octubre de 2004 y 11 de marzo de 2005, otorgadas en las Notarías Públicas de Santiago, de don Manuel Almarza Varas, la primera y de don Juan Ricardo San Martín Urrejola, la segunda.
