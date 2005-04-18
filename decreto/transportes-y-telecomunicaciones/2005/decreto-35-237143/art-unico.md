@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto supremo Nº212, de 1992, del Ministerio de Transportes y Telecomunicaciones, en lo siguiente:
+Agrégase el siguiente inciso final al artículo 73º bis: "Adicionalmente, el Ministerio de Transportes y Telecomunicaciones, como parte de un proceso de licitación de vías, efectuado en virtud del inciso segundo del artículo 3º de la ley Nº18.696, podrá establecer otras condiciones y requisitos de reemplazo en las respectivas Bases de la Licitación.".
