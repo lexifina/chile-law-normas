@@ -1,0 +1,1 @@
+Artículo único.- Reajústase, a contar del 1 de febrero de 2005, en 2,4% las multas expresadas en pesos que corresponde aplicar a los Juzgados de Policía Local, debiendo aproximarse su monto a la centena.
