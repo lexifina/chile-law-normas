@@ -1,0 +1,3 @@
+1.- Desígnase a la Dra. Graciela Cecilia Villavicencio Rosas, RUN 5.951.670-1, como Subsecretario de Salud Pública, grado C EUS, en calidad de titular, en el Ministerio de Salud, a contar del 14 de marzo de 2005.
+2.- La Dra. Villavicencio Rosas, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Déjase establecido que la Dra. Villavicencio Rosas se desempeñó hasta el 13 de marzo de 2005 como Secretario Regional Ministerial de Salud de la VIII Región, conserva el cargo de profesional grado 5° que sirve en calidad de titular en esta Subsecretaría de Salud Pública y acepta renuncia voluntaria al cargo de Seremi de Salud VIII Región.
