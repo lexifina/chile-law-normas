@@ -1,0 +1,1 @@
+Artículo 46°.- Los legados, herencias, donaciones y cualquier otro beneficio que se instituya u otorgue a cualquier Ente, Organismo, Comité o Filial de la Cruz Roja Chilena, cualquiera que fuera la donación o lugar que se utilizara, se entenderá hecha a favor de la Cruz Roja Chilena.
