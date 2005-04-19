@@ -1,0 +1,5 @@
+Artículo 2º.- La Cruz Roja Chilena tiene por misión especial:
+a. Contribuir al cumplimiento de los Convenios de Ginebra de 1949 y a los Protocolos Adicionales de 1977, ratificados por el Gobierno de Chile; a los acuerdos de las Conferencias Internacionales de la Cruz Roja y de la Media Luna Roja de las Asambleas Generales de la Federación Internacional de Sociedades de la Cruz Roja y de la Media Luna Roja del Consejo de Delegados y otras reuniones adicionales del Movimiento Internacional de la Cruz Roja y de la Media Luna.
+b. Mejorar la calidad de vida de las personas más vulnerables, movilizando el poder de la humanidad a través de la acción planificada sistemática e integrada del trabajo voluntario de las filiales de todo el país, como organización no gubernamental, auxiliar de los poderes públicos y complementaria de las políticas sociales encaminadas a superar la pobreza y la vulnerabilidad en el país.
+c. Aplicar los principios fundamentales en todos los ámbitos de acción.
+d. Fomentar las iniciativas de paz, amistad, solidaridad y confianza en el ámbito nacional e internacional.
