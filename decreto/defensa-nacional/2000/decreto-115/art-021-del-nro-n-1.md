@@ -1,1 +1,0 @@
-Artículo 21º.- La Subsecretaría General estará a cargo del Subsecretario General, como colaborador del Secretario General. Desempeñará sus actividades en forma complementaria en la gestión del Secretario General, de acuerdo a sus instrucciones. En ausencia del Secretario General será el encargado de elaborar las actas de Asamblea Nacional, Comité Central y Junta Ejecutiva.
