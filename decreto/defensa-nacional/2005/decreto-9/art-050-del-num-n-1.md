@@ -1,0 +1,1 @@
+Artículo 50°.- Para el cumplimiento de la misión de la Cruz Roja Chilena, las autoridades civiles y militares podrán prestar a la institución la cooperación que sea requerida y le otorgarán las facilidades tendientes a este fin, si las disposiciones así lo permiten.

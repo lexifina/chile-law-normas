@@ -1,0 +1,1 @@
+Artículo 24°.- La Junta de Gobierno adoptará las medidas relativas a la marcha y funcionamiento de la Cruz Roja Chilena, cuando la necesidad o urgencia del caso lo requiera, dando cuenta en la reunión más próxima al Comité Central.

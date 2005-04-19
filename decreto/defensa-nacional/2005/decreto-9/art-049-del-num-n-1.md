@@ -1,0 +1,1 @@
+Artículo 49°.- El Comité Central establece el Reglamento Interno para su propio funcionamiento, el de los Comités Regionales y Filiales de la Cruz Roja Chilena y los modifica cuando sea necesario, para la aplicación de los presentes Estatutos.
