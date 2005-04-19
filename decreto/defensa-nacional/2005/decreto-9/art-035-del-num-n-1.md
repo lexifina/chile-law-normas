@@ -1,0 +1,1 @@
+Artículo 35°.- Las Asambleas Regionales se reunirán en forma ordinaria dos veces al año debiendo ser convocada por el Presidente en ejercicio. Se reunirán en forma extraordinaria cuando sea convocada por su Presidente y/o a petición de la mayoría de los miembros del Comité Regional, oportunidad en que sólo se podrán tratar las materias indicadas en la convocatoria.

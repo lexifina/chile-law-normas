@@ -1,0 +1,1 @@
+Artículo 36°.- Las Asambleas Regionales ya sea en reuniones ordinarias o extraordinarias se constituirán con la mayoría y/o la mitad más uno de sus miembros y sus acuerdos se adoptarán por la mayoría de los sufragios emitidos.
