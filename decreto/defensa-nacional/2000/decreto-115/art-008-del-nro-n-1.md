@@ -1,1 +1,0 @@
-Artículo 8º.- El Comité Central tendrá un Secretario General, quién también será Secretario General de la Cruz Roja Chilena, que será elegido por este Comité Central a proposición del Presidente Nacional.
