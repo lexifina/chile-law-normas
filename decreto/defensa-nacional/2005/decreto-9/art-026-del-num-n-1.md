@@ -1,0 +1,2 @@
+Artículo 26º.- En el Comité Central habrá dos Vicepresidencias a cargo del Primer Vicepresidente y Segundo Vicepresidente. Corresponde a los Vicepresidentes reemplazar al Presidente, en toda su gestión, cuando la situación lo requiera, por orden de precedencia, y asesorarle en las materias que el Presidente determine.
+El Presidente podrá encomendar misiones especiales a cada Vicepresidente, de acuerdo a la marcha de la Institución.
