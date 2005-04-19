@@ -1,0 +1,1 @@
+Artículo 1º.- Se fija con exactitud parte la vialidad estructurante del Plan Regulador Comunal de Viña del Mar (D.A. Nº 10949/02), en los términos expresados en el texto y plano siguientes. Se precisa la declaratoria de utilidad pública indicada en el Plan Regulador Comunal Viña del Mar, vigente, según lo estipulado en la Ley y Ordenanza General de Urbanismo y Construcciones.
