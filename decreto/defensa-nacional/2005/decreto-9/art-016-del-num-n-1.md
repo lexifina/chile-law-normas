@@ -1,0 +1,1 @@
+Artículo 16º.- El Comité Central tendrá un Secretario General, quien también será el Secretario General de la Cruz Roja Chilena, que será ratificado por este Comité Central a proposición del Presidente Nacional.
