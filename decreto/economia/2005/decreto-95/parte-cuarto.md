@@ -1,0 +1,6 @@
+Artículo cuarto. Con el objeto de efectuar un control adecuado de las obras a ejecutar, el titular de la concesión deberá:
+a) Informar a la Superintendencia de Electricidad y Combustibles del inicio de la construcción de las obras de la red de distribución, en forma previa a su ejecución, acompañando un cronograma detallado de los trabajos a realizar.
+b) Comunicar mensualmente a la Superintendencia de Electricidad y Combustibles el grado de avance y desviaciones del proyecto original.
+c) Cumplir, para efectos de la conversión de los artefactos para gas natural, con lo señalado en el oficio circular SEC Nº07253 de 1998 y sus modificaciones, emitido por esta Superintendencia.
+d) Contar con un informe de auditoría técnica independiente referente a la ejecución de las obras, de acuerdo a lo señalado en el decreto supremo Nº254 de 1995, del Ministerio de Economía, Fomento y Reconstrucción, de las redes de distribución de acero que operen a presiones mayores de 1 MPa.
+e) Informar a la Superintendencia de Electricidad y Combustibles, según lo dispuesto en el artículo 3º de la ley Nº18.410, mediante una comunicación previa, de la puesta en servicio de la red primaria de distribución, acompañando el informe de auditoría técnica independiente, señalado en la letra c) anterior.
