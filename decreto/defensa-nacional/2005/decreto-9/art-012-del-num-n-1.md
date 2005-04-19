@@ -1,0 +1,1 @@
+Artículo 12º.- La Asamblea Nacional órgano máximo de gobierno de la Cruz Roja Chilena, con atribuciones destinadas a mantener las directivas, objetivos y planes estratégicos en el ámbito nacional y aprobar las políticas para la acción de la Institución.
