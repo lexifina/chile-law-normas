@@ -1,1 +1,0 @@
-Artículo 39º.- Para el cumplimiento de la misión de la Cruz Roja Chilena, las autoridades Civiles y Militares podrán prestar a la Institución la cooperación que sea requerida y le otorgarán las facilidades tendientes a este fin, si las disposiciones así lo permiten.
