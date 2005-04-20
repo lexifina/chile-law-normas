@@ -1,0 +1,2 @@
+Desígnase al Abogado don Carlos Alberto Sanhueza Rojas, RUT 10.854.823-1, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 28 de marzo de 2005, con jurisdicción en las comunas de San Bernardo, Buin, Calera de Tango y Paine de la provincia del Maipo.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías dependientes de la Tesorería Provincial del Maipo.
