@@ -1,0 +1,1 @@
+Artículo único: Desígnase al Ministro de Agricultura, entre los días 1 de febrero y 6 de febrero de 2005, ambos inclusive, en calidad de subrogante del Ministro de Economía, Fomento y Reconstrucción, y entre los días 2 al 6 de febrero de 2005, ambos inclusive, en calidad de subrogante del Ministro Presidente de la Comisión Nacional de Energía.
