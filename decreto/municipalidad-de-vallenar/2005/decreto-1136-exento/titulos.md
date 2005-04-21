@@ -1,0 +1,1 @@
+1.- Apruébase la Ordenanza de Horario de Funcionamiento de Establecimientos de Expendio de Bebidas Alcohólicas, cuyo texto es el siguiente: ORDENANZA DE HORARIO DE FUNCIONAMIENTO DE ESTABLECIMIENTOS DE EXPENDIO DE BEBIDAS ALCOHOLICAS Los establecimientos de expendio de bebidas alcohólicas deberán funcionar con arreglo a los siguientes horarios:
