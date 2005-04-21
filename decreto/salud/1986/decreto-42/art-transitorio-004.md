@@ -1,1 +1,0 @@
-ARTICULO 4° Las Comisiones de Medicina Preventiva e Invalidez continuarán pronunciándose sobre los reposos preventivos y sus beneficios anexos, de los trabajadores acogidos a dicho reposo, de acuerdo a lo establecido en el artículo 2° transitorio de la ley 18.469.
