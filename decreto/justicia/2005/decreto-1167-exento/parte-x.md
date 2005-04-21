@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Coro Polifónico Evangélico de Concepción "Voces de Gloria", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de abril de 2004 y 31 de enero de 2005, otorgadas ante los Notarios Públicos de Chiguayante, doña Guacolda Elizabeth Aedo Ormeño, la primera, y de Concepción, don Juan Espinosa Bancalari, la última.
