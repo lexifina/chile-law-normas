@@ -1,0 +1,1 @@
+Art. 4º: Asimismo se prohíbe el traslado de los establecimientos de alcoholes a los cuales se le ha fijado un horario diferente en el perímetro señalado en el art. 2º, incluyendo en la prohibición la calle Ochandía.
