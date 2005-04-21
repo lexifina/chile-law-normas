@@ -1,0 +1,1 @@
+Art. 3º: Exceptúense de la limitación horaria fijada en el artículo anterior los locales clasificados como hoteles, anexos de hoteles, casas de pensión o residencias y los supermercados de bebidas alcohólicas o minimercados de bebidas alcohólicas y las botillerías.
