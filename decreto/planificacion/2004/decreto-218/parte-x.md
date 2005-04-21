@@ -1,0 +1,4 @@
+1º. Nómbrase a contar del 8 de noviembre de 2004, a don Oliver Marcelo Varela Madariaga (Rut Nº
+11.934.540-5), profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación y Cooperación, en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región de Atacama (Copiapó).
+2º. La persona individualizada por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, de conformidad con el artículo 14º de la ley Nº 18.834, sin esperar la total tramitación de este decreto.
+3º. Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01, "Personal de Planta" y 21-02, "Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación y Cooperación (Serplac III Región).
