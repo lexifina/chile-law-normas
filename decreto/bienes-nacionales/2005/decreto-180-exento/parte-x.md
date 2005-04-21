@@ -1,0 +1,1 @@
+Otórguese un nuevo plazo de 30 días contado desde la fecha de publicación en el Diario Oficial del presente decreto para suscribir el contrato de concesión gratuita del terreno situado en Campos de Pastoreo de Ollagüe, II Región a favor de la Comunidad Quechua de Ollagüe.
