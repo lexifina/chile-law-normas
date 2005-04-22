@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Danilo Núñez Izquierdo, Presidente (S) Consejo Regional Metropolitano de Santiago.- Francisco Fernández Muena, Secretario Ejecutivo Consejo Regional Metropolitano.
