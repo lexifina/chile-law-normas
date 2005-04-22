@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 854, de 19 de noviembre de 2003, en el sentido de dejar establecido que el verdadero nombre del síndico privado de quiebras es Eugenio Benítez Ramírez (RUN Nº4.559.006-2) y no como se indica.
