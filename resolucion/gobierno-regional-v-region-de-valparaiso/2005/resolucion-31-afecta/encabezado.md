@@ -1,0 +1,9 @@
+PROMULGA MODIFICACION AL PLAN REGULADOR COMUNAL DE CARTAGENA SECTOR ANTIGUA ESTACION
+Núm. 31-4-01 afecta.- Valparaíso, 6 de enero de 2005.- Vistos:
+1.- Oficio de la Contraloría Regional Valparaíso Nº 005364 de 25 de noviembre de 2003, por medio del cual se devuelve sin cursar resolución número 31-4-285 del año 2003 del Gobierno Regional de Valparaíso que promulga la modificación al Plan Regulador Comunal de Cartagena Sector Antigua Estación.
+2.- Ordinario número 316 de 10 de agosto de 2004 del Alcalde de la I. Municipalidad de Cartagena dirigido al Sr. Secretario Ministerial de Vivienda y Urbanismo de la V Región en el cual se solicita informe técnico referido a los aspectos observados por el ente contralor.
+3.- Informe técnico favorable emitido por la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso, contenido en ordinario número 1436 de 25 de julio de 2002 y ordinario Nº 1273 de 5 de agosto de 2003.
+4.- Decreto Nº 700 del Alcalde (S) de la I. Municipalidad de Cartagena Sr. José Dionisio Fernández Fuentes en virtud del cual se aprueba el conjunto de cambios a la ordenanza y plano, observados por la Contraloría Regional Valparaíso mediante oficio referido en el Vistos Nº 2, a la modificación del Plan Regulador Comunal de Cartagena Sector Antigua Estación.
+5.- El acuerdo del Consejo Regional de Valparaíso Nº4239/09/03, adoptado en su 347º sesión ordinaria de fecha 25 de septiembre de 2003, en la cual dio por aprobada la modificación al Plan Regulador Comunal de Cartagena Sector Antigua Estación, con las observaciones representadas por la Contraloría Regional de la República.
+6.- Lo dispuesto en los artículos 41, 42, 43, 44 y 45 de la Ley General de Urbanismo y Construcciones, decreto supremo Nº458 de 1976, artículo 20 letra f), 24 letra o) y 36 letra c) de la ley 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional.
+Resuelvo:
