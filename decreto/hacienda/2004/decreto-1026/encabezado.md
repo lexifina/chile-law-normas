@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº819, DE 2001
+Núm. 1.026.- Santiago, 29 de noviembre de 2004.- Vistos: Lo dispuesto en el DFL Nº 1/19.653, de 2000 del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley 18.875, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo 30 inciso séptimo de la ley 18.834, sobre Estatuto Administrativo; los artículos 1º y 3º del D.F.L. Nº1, del Ministerio de Hacienda, de 1994, Orgánico del Servicio de Tesorerías; el decreto supremo Nº1.825, del Ministerio del Interior, de 1998, y la facultad conferida por el artículo 32 Nº8 de la Constitución Política de la República de Chile,
+Decreto:
