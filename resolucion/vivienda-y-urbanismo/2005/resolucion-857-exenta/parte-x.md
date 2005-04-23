@@ -1,0 +1,1 @@
+Abrase a contar de la fecha de la presente resolución, el ingreso al Banco de Proyectos del Fondo Concursable para Proyectos Habitacionales Solidarios, de proyectos de Construcción de Viviendas en Nuevos Terrenos, de Construcción de Viviendas en Sitio del Residente y de Densificación Predial.
