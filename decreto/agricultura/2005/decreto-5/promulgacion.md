@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- JOSE MIGUEL INSULZA SALINAS, Vicepresidente de la República.- Arturo Barrera Miranda, Ministro de Agricultura (S).- Pedro García Aspillaga, Ministro de Salud.- Jaime Estévez Valencia, Ministro de Transporte y Telecomunicaciones.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Arturo Barrera Miranda, Subsecretario de Agricultura.
