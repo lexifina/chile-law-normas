@@ -1,0 +1,1 @@
+Artículo 4 En conformidad a la Ley General de Urbanismo y Construcciones, corresponderá a la Dirección de Obras Municipales de El Tabo, la responsabilidad en la aplicación de las normas de la presente Ordenanza y a la Secretaría Regional Ministerial de Vivienda y Urbanismo V Región la supervigilancia de su cumplimiento y la interpretación técnica de ellas.

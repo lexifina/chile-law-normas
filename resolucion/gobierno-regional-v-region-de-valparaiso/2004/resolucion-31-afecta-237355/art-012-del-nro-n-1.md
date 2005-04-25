@@ -1,0 +1,1 @@
+Artículo 12 En el caso de construcciones continuas o pareadas, donde ellas se permitan, la longitud del pareo será libre, debiendo las restantes fachadas respetar las normas de la presente Ordenanza, la O.G.U.C. y L.G.U.C.

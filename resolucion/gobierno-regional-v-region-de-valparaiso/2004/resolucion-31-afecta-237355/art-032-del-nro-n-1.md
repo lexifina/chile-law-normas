@@ -1,0 +1,4 @@
+Artículo 32
+Protección ambiental del área urbana:
+Las industrias y bodegas, que se encuentren en zonas en que no sean permitidas, que sean inofensivas y no contaminantes, existentes a la fecha de aprobación del presente Plan Regulador, se entenderán congeladas en los términos previstos en el artículo 62º de la Ley General de Urbanismo y Construcciones.
+Prohíbese en el área urbana de El Tabo y Las Cruces, la instalación de Vertederos de Basura, Ferias de Animales, Caballerizas y Establos, Canteras y Pozos de Extracción de ripio, arena, tierra y similares, mataderos, aserraderos, acopio de materiales de construcción y aserrín, así como Industrias y Almacenamiento Peligroso, Insalubre o Contaminante y molestos, y edificaciones de impacto similar. La Municipalidad ha dotado de receptáculos para basura en comunidades y calles. Los vertederos clandestinos serán denunciados al Juez de Policía Local.
