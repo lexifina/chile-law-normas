@@ -1,0 +1,4 @@
+Artículo 35
+Bienes Nacionales de Uso Público. Calles y Áreas Verdes.
+En las áreas de uso público, como son las vías y áreas verdes existentes o que se formen en el futuro, por nuevos loteos, donaciones, cesiones y las propuestas en el Plan Regulador, no podrán realizarse construcciones de ningún tipo, salvo aquellas que sean complementarias a su uso específico, tales como miradores, fuentes de agua, juegos infantiles, guardaparques y otros similares, según corresponda, salvo expresa excepción establecida en la presente Ordenanza Local.
+Las veredas urbanas serán forestadas con especies nativas, de crecimiento y colorido compatibles con el paisaje urbano. Se plantarán en calles sin tendidos de servicios de utilidad pública aéreos. Las veredas arborizadas y los antejardines contribuyen a mitigar el impacto sonoro.

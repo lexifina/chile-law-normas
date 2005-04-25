@@ -1,0 +1,1 @@
+Artículo 18 Techumbres. Protección contra Incendio. Todo edificio deberá cumplir, según su destino, con las normas mínimas de seguridad contra incendio contenidas en el Título 4, Capítulo 3 de la O.G.U.C., como asimismo, con las demás disposiciones sobre la materia contenidas en dicha Ordenanza.

@@ -1,0 +1,4 @@
+Artículo 30
+Resguardo y protección ambiental de quebradas, cauces naturales de agua, vertientes y bordes fluviales.
+Estas zonas están constituidas por los terrenos colindantes con los cauces de los ríos y esteros, y con las quebradas, cuya delimitación se encuentra sujeta a las normas previstas en el D.S. Nº 609 de 1978, publicado en el Diario Oficial de 24 de enero de 1979 del Ministerio de Bienes Nacionales y en el Código de Aguas, sin perjuicio de su incorporación al Reglamento del Sistema de Evaluación de Impacto Ambiental (D.S. Nº 30 de 27.03.1997).
+Los cursos y cuerpos de agua naturales y vertientes que no aparezcan expresamente indicados en el Plan Regulador, deberán ser respetados de acuerdo al D.S. Nº 609 antes citado, y a la presente Ordenanza y figurar en los proyectos respectivos.
