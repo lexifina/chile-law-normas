@@ -1,0 +1,1 @@
+Suspéndese preventivamente y hasta el 31 de diciembre de 2005, la fabricación e importación de plaguicidas formulados a base a bromuro de metilo y autorizados para uso como desinfectantes de suelo en distintas concentraciones menores al 100%.
