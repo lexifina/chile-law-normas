@@ -1,0 +1,4 @@
+Artículo 23 Letreros y avisaje comercial. Protección del paisaje.
+No se autoriza instalar en la vía pública, plazas ni playas, avisos de propaganda comercial ni de cualquier tipo, que interfiera la visual en los Bienes Nacionales de Uso Público. Sólo serán autorizados, como complemento de las fachadas y adosados a ella, como también sobre la techumbre y retirada al interior de la línea de edificación, en especial si se trata de avisaje con volúmenes. Los letreros a que se refiere este artículo, deberán ser aprobados por la Dirección de Obras Municipales para considerar principalmente la protección del paisaje.
+Se exceptúa de esta norma, la señalización de tránsito y los avisos municipales.
+Los letreros existentes en la vía pública, tendrán un plazo de dos años para su retiro, mientras resuelve otra forma de avisaje.
