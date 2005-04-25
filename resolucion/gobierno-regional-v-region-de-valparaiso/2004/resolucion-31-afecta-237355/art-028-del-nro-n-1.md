@@ -1,0 +1,4 @@
+Artículo 28
+Sin perjuicio de lo señalado en el artículo anterior, todo establecimiento que requiera abastecimiento de mercaderías, tales como establecimientos de salud, educación, seguridad, culto, cultura, deportes, esparcimiento, turismo, centros comerciales, supermercados, mercados, servicentros, bancos, garages, talleres, jardines de plantas, industrias y almacenamiento, carga o descarga de materias primas, productos elaborados, movimiento de buses y camiones, combustibles, etc., deberá contar, dentro del predio, con un espacio específicamente dedicado a estacionamiento de camión.
+Del mismo modo, los establecimientos existentes, que no cumplan con las normas de uso de suelo, tendrán un plazo de dos años para adecuarlos a las exigencias de la Ordenanza Local.
+En el Plano de Vialidad, se indican los estacionamientos en los Bienes Nacionales de Uso Público de sectores de playas urbanas, pudiendo estos ser concesionados.
