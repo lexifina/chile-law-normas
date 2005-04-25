@@ -1,0 +1,6 @@
+Artículo 44 La vialidad de los Balnearios de El Tabo y Las Cruces se establece en los Planos y se divide en vías estructurantes y no estructurantes, siendo las primeras de acuerdo a la O.G. vigente, las Vías Troncales y Colectoras y, las no estructurantes, las Vías de Servicios, Locales y Pasajes.
+Las Vías Estructurantes se enumeran en la presente Ordenanza, con sus anchos respectivos, estén o no afectadas por operaciones de ensanche o aperturas; las Vías no Estructurantes, se mencionan en la Ordenanza con sus anchos definitivos, sólo si están afectadas por operaciones de ensanches o aperturas.
+En esta Ordenanza Local, se describe el sentido Norte-Sur, para aquellas vías que son semejantes a la dirección de la Ruta G-98-F y, el sentido Oriente-Poniente para aquellas que van de cordillera a mar.
+Con este criterio convencional, se busca mayor facilidad de la lectura y ubicación. Este procedimiento debe ser utilizado también para interpretar el artículo 7 de la presente Ordenanza, referido a la descripción del Límite Urbano.
+La vialidad del Balneario El Tabo se refiere a la comprendida entre el límite urbano norte y el Estero Santa Margarita.
+La vialidad del Balneario Las Cruces, por su parte, se refiere a la comprendida entre el Estero Santa Margarita y el límite urbano sur.
