@@ -1,0 +1,3 @@
+Artículo 29
+Restricción y resguardo de playas y roqueríos del borde marino, de ríos y lagos. Impacto Ambiental. Estas zonas se establecen como Zona de Restricción en el Plan Regulador, en las cuales está prohibida toda clase de edificaciones, salvo las áreas de concesión otorgadas por la Gobernación Marítima de la Provincia de San Antonio, con informe de la Dirección de Obras Municipales de la I.Municipalidad de El Tabo. El ancho del área de restricción antes aludida es de 80 metros, medido desde la línea de más alta marea.
+Los propietarios de concesiones vigentes deberán restituir, a su término, la topografía original del suelo.
