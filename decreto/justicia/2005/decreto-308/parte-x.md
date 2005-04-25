@@ -1,0 +1,1 @@
+Desígnase como integrante del Consejo del Patronato Nacional de Reos, en el carácter de Juez del Crimen de Santiago, a don Jaime Balmaceda Errázuriz, actual Juez Interino del Trigésimo Primer Juzgado del Crimen de esta ciudad.
