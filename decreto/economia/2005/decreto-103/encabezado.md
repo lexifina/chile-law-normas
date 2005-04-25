@@ -1,0 +1,3 @@
+NOMBRA A DON HERNAN ACUÑA LOPEZ COMO SECRETARIO REGIONAL MINISTERIAL DE ECONOMIA DE LA IV REGION
+Núm. 103.- Santiago, 15 de marzo de 2005.- Visto: Artículos Nºs. 3º, 7º, 14º, 81º letra e) y 82º de la ley Nº 18.834; art. 19º de la ley Nº 19.185; artículo 61º de la ley Nº 19.175; ley Nº 19.986; DFL Nº 1/18.834 de 1990, de Economía; lo dispuesto en el artículo Nº 62 del decreto supremo del Ministerio del Interior Nº 291, de 20 de marzo de 1993, que fija el texto refundido de la ley Nº 19.175, sobre Gobierno y Administración Regional; resolución Nº 520 de 1996, 117 de 2001 y 470 de 2003, todas de la Contraloría General de la República y antecedentes que se acompañan,
+Decreto:
