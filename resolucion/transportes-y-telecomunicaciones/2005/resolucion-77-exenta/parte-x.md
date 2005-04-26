@@ -1,0 +1,2 @@
+1º Prohíbese la circulación de todo vehículo por el Puente Juan Pablo II, ambos sentidos de tránsito, entre las 00:00 a las 06.00 horas de los días martes 26, miércoles 27 y jueves 28 de abril de 2005.
+2º La Dirección de Vialidad y Carabineros de Chile, en orden de sus competencias, dispondrán de las medidas de cierre correspondientes y demás necesarias que aseguren el buen desplazamiento de peatones y vehículos, así como del cumplimiento de la presente resolución.
