@@ -1,0 +1,1 @@
+Acéptase a contar del 15 de febrero de 2005, la renuncia voluntaria que doña Ximena Cecilia Rincón González, RUT Nº 8.905.786-8, Grado 1º E.O.F., formula a su cargo de Superintendenta de Seguridad Social.
