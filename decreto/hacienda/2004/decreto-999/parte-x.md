@@ -3,8 +3,8 @@
 3.- El Organismo Ejecutor del Programa será la Subsecretaría de Economía del Ministerio de Economía, Fomento y Reconstrucción, el que para los fines del Contrato de Préstamo será denominado "Organismo Ejecutor".
 4.- Las Condiciones financieras del préstamo serán las siguientes :
 Monto : Hasta US$13.233.000.-
-Plazo Total : No menos de 20 años, a partir de
-la fecha de vigencia del contrato
+Plazo Total : No más de 20 años, a partir de
+la fecha de suscripción del contrato
 de préstamo.
 Período de Gracia : No menos de tres y medio años a
 partir de la entrada en vigencia
