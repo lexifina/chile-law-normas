@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por el señor José Valencia Díaz al cargo de Representante Permanente de Chile ante el Comité Científico de Investigaciones Antárticas (SCAR), como al de Presidente del Comité Nacional de Investigaciones Antárticas.
+2º Desígnase al señor José Retamales Espinoza (RUN Nº 5.651.242-K), como Representante Permanente de Chile ante el Comité Científico de Investigaciones Antárticas (SCAR), quien además en tal calidad presidirá el Comité Nacional de Investigaciones Antárticas, desempeñando funciones ad-honorem, a partir de esta fecha.
