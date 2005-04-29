@@ -1,0 +1,2 @@
+Rectifícase la parte dispositiva del decreto (exento) Nº 156, de 2 de marzo de 2005, del Ministerio de Bienes Nacionales, en el sentido que el inmueble que se transfiere deslinda al Sur: Ruta 27 CH, Paso de Jama, en línea de 9.197,56 metros.
+La presente resolución debe entenderse parte integrante del decreto (exento) que parcialmente se rectifica, para todos los efectos legales, el que mantendrá su vigencia en todo lo demás.
