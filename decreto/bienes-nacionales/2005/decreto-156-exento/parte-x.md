@@ -5,9 +5,8 @@ de 15.914,65 metros;
 Este : Terrenos fiscales vacuos, en línea quebrada
 de dos parcialidades de 8.069,56 metros y
 14.705,80 metros, respectivamente;
-Sur : Ruta 27 CH, Paso de Jama, en línea recta de
-9.197,56 metros; y Oeste: Terrenos fiscales
-vacuos, en línea recta de 10.143,74 metros.
+Sur: Ruta 27 CH, Paso de Jama,
+en línea de 9.197,56 metros.
 II.- La concesión se otorga por un plazo de 25 años contado desde la fecha de suscripción de la escritura pública de concesión gratuita.
 III.- La beneficiaria se obliga a destinar el inmueble para el aprovechamiento de los recursos inmersos en el campo de pastoreo, asegurando el sustento de la masa ganadera de la comunidad, además de la utilización de diversos recursos existentes en el sector, en la forma, condiciones y plazos que se convengan en el contrato de concesión.
 IV.- El contrato de concesión deberá suscribirse dentro del plazo de 30 días contado desde la fecha de publicación en el Diario Oficial del extracto del decreto de concesión.
