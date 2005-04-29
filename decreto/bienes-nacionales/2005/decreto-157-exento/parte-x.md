@@ -1,12 +1,14 @@
 I.- Otórgase en concesión gratuita a la Comunidad Atacameña de Toconce, RUT Nº 72.845.400-8, el inmueble fiscal ubicado en el lugar denominado Campo de Pastoreo Toconce, comuna de Calama, provincia de El Loa, II Región de Antofagasta, inscrito en mayor cabida a Fs. 49 vta. Nº 57, Registro de Propiedad de 1928, Conservador de Bienes Raíces de El Loa-Calama, de una superficie de 10.171,79 has. Plano Nº II-3-6252 C.R.
 Deslinda:
-Norte : Demanda Comunidad Indígena de Toconce -
-Cerro Echado, Demanda Indígena Comunidad de
-Toconce - Cerro Toconce y terrenos fiscales
+Norte : Demanda Indígena
+Comunidad de Toconce - Cerro Echado, Demanda
+Indígena Comunidad de Toconce - Cerro
+Toconce y terrenos fiscales
 vacuos, en línea quebrada de cuatro
-parcialidades de 12.926,43 metros; 7.317,10
-metros; 1.828,99 metros y 5.579,70 metros,
-respectivamente;
+parcialidades de
+12.926,43 metros; 7.317,10 metros;
+1.828,99 metros y
+5.579,70 metros, respectivamente.
 Este : Terrenos fiscales vacuos, en línea recta
 de 14.959,57 metros;
 Sur : Demanda Indígena Comunidad de Toconce -
