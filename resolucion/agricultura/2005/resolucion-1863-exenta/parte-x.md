@@ -1,0 +1,2 @@
+1. Valídase la habilitación de la cámara Nº 1, equivalente a 121,87 m³, para la aplicación de tratamientos cuarentenarios de fumigación con Bromuro de Metilo o frío; cámaras Nº 2 y 3, equivalente a 115 m³ cada una, para la aplicación de tratamientos cuarentenarios de frío, de propiedad de Guayal S.A., ubicada en la localidad de Sauce Huacho, Departamento de Famaillá, provincia de Tucumán, República de Argentina.
+2. El período de vigencia de la habilitación será por un año, a contar de su publicación en el Diario Oficial.
