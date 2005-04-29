@@ -1,0 +1,12 @@
+REAJUSTA EL MONTO DE LOS IMPUESTOS Y VALORES ADICIONALES EN LAS ACTUACIONES DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACION
+Santiago, 12 de abril de 2005.- Hoy se decretó lo que sigue:
+Núm. 1.545 exento.- Vistos: Lo dispuesto en el Nº7 del decreto con fuerza de ley Nº1.282, de 1975, del Ministerio de Hacienda; en el artículo 7 del decreto ley Nº1.268, de 1975, del Ministerio de Justicia; en el artículo 34 de la Ley Nº18.681; en el decreto supremo Nº421, de 1977, del Ministerio de Hacienda; en los decretos supremos Nº929, de 1987; Nº87, de 1988;
+Nº1.003, de 1989; Nº1.004, de 1989; Nº1.219, de 1990;
+Nº852, de 1991; Nº561, de 1992; Nº1.169, de 1992; Nº320, de 1993; Nº483, de 1994; Nº253, de 1995; Nº270, de 1996;
+Nº169, de 1997; Nº404, de 1998; Nº393, de 1999; Nº 408, de 2000; Nº 309, de 2001; y Nº 266, Nº 160, Nº506, de 2002; y Nº 407, de 2003, todos del Ministerio de Justicia; en el artículo 83 de la Ley Nº18.768; en el Nº10 del artículo 1º del decreto supremo Nº 19, del Ministerio Secretaría General de la Presidencia, de fecha 22 de enero de 2001; y lo establecido en la resolución Nº520, de 1996, y sus modificaciones, de la Contraloría General de la República; y
+Considerando:
+a) Que el Nº7 del decreto con fuerza de ley Nº1.282, de 1975, del Ministerio de Hacienda, sustituido por el artículo Nº9 de la Ley Nº18.091, prescribe que los impuestos señalados en el Nº1 de ese decreto y los valores adicionales establecidos en los Nºs. 3, 4 y 5 del mismo que no estén fijados en porcentajes, podrán reajustarse conforme al mecanismo que dicho precepto contempla.
+b) Que el artículo Nº7 del decreto ley Nº1.268, de 1975, modificado por el artículo 57 de la Ley Nº18.899, dispone que los precios de las fotocopias y fotografías que otorga el Servicio de Registro Civil e Identificación y los precios de los formularios que utilice el mismo se reajustarán según lo dispuesto en el Nº7 del decreto con fuerza de ley Nº1.282, de 1975, modificado por el artículo 9º de la Ley Nº18.091.
+c) Que de conformidad a la información oficial del Instituto Nacional de Estadísticas, el Indice de Precios al Consumidor en el período comprendido entre el 1º de marzo de 2003 y el 28 de febrero de 2005 varió en un 2,2%.
+d) Que de acuerdo a lo establecido en los considerandos anteriores, el Supremo Gobierno está facultado para reajustar prudencialmente el monto de los impuestos y de los valores adicionales de cada una de las actuaciones gravadas del referido Servicio, dentro de la limitación porcentual antes indicada.
+Decreto:
