@@ -1,0 +1,3 @@
+PONE TERMINO A ORDEN DE SUBROGANCIA Y ESTABLECE NUEVA SUBROGANCIA DEL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE LA VII REGION
+Núm. 72.- Santiago, 14 de marzo de 2005.- Visto: Ordinario Nº 238 del 10 de marzo de 2005, del Intendente de la Región del Maule; lo dispuesto en el artículo 75 de la ley 18.834, y lo señalado en el Nº I, 22 del artículo 1º del decreto supremo Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24, 32, Nº 8 y Nº 12 y 35º de la Constitución Política de la República de Chile:
+Decreto:
