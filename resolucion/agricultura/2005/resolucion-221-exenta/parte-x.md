@@ -1,13 +1,13 @@
 1. Modifícase la resolución Nº 210 de fecha 29 de marzo de 2005, en el sentido que se establece como nueva área regulada el polígono de 28 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
-Datum: PSAD 56 (Huso 19)
-Vértice Coordenadas UTM
-Norte Este
+DATUM: Psad 56 (huso 19)
+VERTICE COORDENADAS UTM
+NORTE ESTE
 1 6225846 343645
 2 6224978 345726
 3 6223363 348037
-4 6220098 349530
-5 6218534 350035
-6 6215122 350636
+4 6222750 348481
+5 6221054 350562
+6 6216944 351512
 7 6211244 350462
 8 6209945 348979
 9 6208239 347292
