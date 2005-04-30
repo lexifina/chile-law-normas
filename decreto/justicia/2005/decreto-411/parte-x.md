@@ -1,0 +1,2 @@
+1.- Fusiónanse los cargos de Notario y Conservador de Minas de Tocopilla con el de Conservador de Bienes Raíces, Comercio y Archivero de la misma comuna.
+2.- El cargo de Notario y Conservador de Tocopilla, fusionado en virtud de lo dispuesto en el número anterior se entenderá como un solo oficio judicial para todos los efectos legales, tendrá a su cargo todos los registros a que se refiere el artículo 446 del Código Orgánico de Tribunales y será desempeñado por don Juan Ulises Siglic Mazzalin, actual Conservador de Bienes Raíces, Comercio y Archivero de esa comuna.
