@@ -15,16 +15,16 @@ IV Región
 - Alex Daniel Alamo Tajmuch
 - Raúl del Rosario Gómez Arancibia
 - Jermán Arsenio Morales Arce
-- Juan Segundo Valdivia Montaño
+- ELIMINADO
 - Ninette Victoria Aro Gálvez
 - Roberto Alejandro Cerda Canobra
 - Carlos Alfredo Araya Araya
 - Lombardo Eugenio Araya Guzmán
 - César Segundo Díaz Jaime
 - Rafael Leopoldo Verdugo Verdugo
-- David Fernando Milla Aguilar
+- ELIMINADO
 - Luisa del Rosario Torres Cortés
-- Octavio de Dios Castillo Soto
+- ELIMINADO
 V Región
 - Pedro Araya Araya
 - Roberto Bravo Cid
@@ -72,12 +72,12 @@ VII Región
 - Jerónimo Vargas Contreras
 - Gino Castañeda Crovetto
 - Víctor Gutiérrez Hernández
-- Narciso Valle Donoso
+- ELIMINADO
 - Ramón Ramírez Ortega
 - Sergio Casanova Hardy
 - Miguel A. Aldunate Hidalgo
 - Jaime Rodríguez Torres
-- Juvenal Peña Uval
+- ELIMINADO
 - Víctor Fuentealba Valdés
 - Alberto González Bravo
 - Hugo Lara López
@@ -85,13 +85,13 @@ VII Región
 - Gustavo Moreno Valencia
 - Waldo Arancibia Orellana
 VIII Región
-- Fernando Bastidas Bufarul
+- ELIMINADO
 - Marcelo Jélvez Azócar
 - Nelson Pereira Sáez
 - José Francisco Astudillo Soto
-- José Nicanor Marchant Mora
-- Exequiel Arteaga Fagnilli
-- Alejandro Leñam Licancura
+- ELIMINADO
+- ELIMINADO
+- ELIMINADO
 - José Agustín Ramírez Pérez
 - Elena Sandoval Torres
 - Elena Victoria Sepúlveda Muñoz
@@ -101,7 +101,7 @@ VIII Región
 - Erick del Valle Arias
 - José Miguel Sepúlveda Mardones
 - Juan Benjamín Lavín Zúñiga
-- Juan Villa Baglietto
+- ELIMINADO
 - José Echeverría Zambrano
 - Héctor González Moreno
 - Vitecindo Caniuman Cheuquelao
