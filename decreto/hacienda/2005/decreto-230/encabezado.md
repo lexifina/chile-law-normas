@@ -1,0 +1,3 @@
+DISPONE EMISION DE PAGARES DEL INSTITUTO DE NORMALIZACION PREVISIONAL REFERIDOS EN EL ARTICULO 5º DE LA LEY Nº19.980 Y EN EL ARTICULO 16 DE LA LEY Nº19.992, DE ACUERDO CON EL ARTICULO 47 BIS DEL DECRETO LEY Nº1.263, DE 1975
+Núm. 230.- Santiago, 9 de marzo de 2005.- Vistos: El artículo 32 número 8 de la Constitución Política de la República de Chile; el artículo 47 bis del decreto ley Nº1.263, de 1975, en adelante el "DL 1.263"; el artículo 165 del Código de Comercio; la ley Nº18.010; la ley Nº18.092; la ley Nº18.552; la ley Nº18.876, en adelante la "LDCV"; la ley Nº18.045; la ley Nº19.980; la ley Nº19.992 y el decreto supremo Nº 29 de 2005, del Ministerio de Hacienda, dicto el siguiente:
+Decreto:
