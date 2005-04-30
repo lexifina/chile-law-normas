@@ -32,8 +32,7 @@ ELIMINADO.
 René Ledermann Mayeur.
 Enrique Vidal Zbinden.
 Juan Gatica Balboa.
-Rolando Urrea Faúndez.
-Roberto Zenteno Ramírez.
+ELIMINADO Roberto Zenteno Ramírez.
 ELIMINADO.
 ELIMINADO.
 Juan C. Toloza Villagrán.
@@ -44,7 +43,7 @@ Luis Figueroa Zavala.
 Miguel Parra Villagra.
 X REGION:
 Alberto Matzner Kaschel.
-Luis Segundo Torres Mansilla.
+ELIMINADO
 Silverio Diez Carrasco.
 Alfredo Galdames Zárate.
 Sebastián Pilquil Curitol.
