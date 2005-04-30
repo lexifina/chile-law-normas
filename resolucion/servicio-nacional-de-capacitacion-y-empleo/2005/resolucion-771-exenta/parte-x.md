@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 771, de 19 de abril de 2005, del Servicio Nacional de Capacitación y Empleo, cancelación de inscripción en el Registro Nacional del organismo técnico de capacitación "Instituto Palmmer Limitada",*RUT 77.823.230-8, contenida en resolución exenta Nº 14.304, de 27 de noviembre de 2002.
