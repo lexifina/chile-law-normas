@@ -1,0 +1,3 @@
+OTORGA A SAESA CONCESION DEFINITIVA DE SERVICIO PUBLICO DE DISTRIBUCION EN LA X REGION
+Núm. 130.- Santiago, 11 de abril de 2005.- Visto: Estos antecedentes y lo dispuesto en los artículos 11º y 28º del DFL Nº1, de 1982, del Ministerio de Minería, y en la ley Nº18.410.
+Decreto:
