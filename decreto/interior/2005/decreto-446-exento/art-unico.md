@@ -9,3 +9,4 @@ Nº Chassis : 3N6CD13S0ZK850394
 I.R.N.V.M. : YS.4551-5
 Placa
 Unica : YS.4551-5
+Déjase sin efecto la letra B) del decreto exento Nº 246, de 25 de mayo de 1995, del Ministerio del Interior.
