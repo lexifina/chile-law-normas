@@ -1,0 +1,1 @@
+Apruébanse las Bases de Licitación Pública del Contrato de Prestación de los Servicios de Información y Atención a Usuarios de Transantiago (Licitación Transantiago 2005) y sus anexos, los cuales forman parte integrante de la presente resolución.
