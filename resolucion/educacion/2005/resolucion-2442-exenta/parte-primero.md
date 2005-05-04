@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica don Douglas Mac Arthur Ernesto Hübner Vidal, RUT Nº 3.401.850-2, en representación de la Federación de Medios de Comunicación Social y Colegio de Periodistas de Chile, en reemplazo de doña Claudia Ramírez Hein, por el período que le restaba a ésta, es decir, hasta el 9 de enero de 2007.
