@@ -1,6 +1,8 @@
-Artículo Primero: Fíjanse a continuación las fórmulas tarifarias aplicables a los suministros de precio regulado que se señalan, efectuados por las empresas concesionarias de distribución que se indican. Las fórmulas tarifarias y sus condiciones de aplicación comenzarán a regir a partir del tercer día hábil siguiente a la fecha de publicación de este decreto, sin perjuicio de lo dispuesto en el Artículo Nº115 del DFL Nº 1 de 1982 del Ministerio de Minería.
+Artículo Primero: Fíjanse a continuación las fórmulas tarifarias aplicables a los suministros de precio regulado que se señalan, efectuados por las empresas concesionarias de distribución que se indican.
+Las fórmulas tarifarias y sus condiciones de aplicación comenzarán a regir a partir del tercer día hábil siguiente a la fecha de publicación de este decreto, sin perjuicio de lo dispuesto en el Artículo Nº115 del DFL Nº 1 de 1982 del Ministerio de Minería.
 1. EMPRESAS CONCESIONARIAS DE DISTRIBUCION
-1.1 Nómina de empresas concesionarias de distribución EMPRESA SIGLA REGION
+1.1 Nómina de empresas concesionarias de distribución
+EMPRESA SIGLA REGION
 ADMINISTRATIVA
 Empresa Eléctrica
 de Arica S.A. EMELARI I
@@ -41,9 +43,9 @@ Melipilla, Colchagua
 y Maule S.A. EMELECTRIC V,
 Metropolitana,
 VI, VII y VIII
-Compañía General de
-Electricidad S.A. CGE
-Metropolitana,
+CGE
+Distribución. CGE
+S.A,
 VI, VII, VIII y
 IX
 Empresa Eléctrica
@@ -128,7 +130,9 @@ COELCHA 6
 SOCOEPA 6
 COOPREL 6
 LUZOSORNO 5
-2. CLIENTES CON SUMINISTROS DE PRECIO REGULADO 2.1 Suministros sujetos a regulación de precios Las fórmulas tarifarias que se fijan en el presente decreto se aplicarán a los siguientes suministros de energía eléctrica, indicados en el Nº 1 y el Nº 2 del artículo 90º del DFL 1 de 1982, del Ministerio de Minería, y con las excepciones que indica el inciso segundo del mismo artículo del referido cuerpo legal:
+2. CLIENTES CON SUMINISTROS DE PRECIO REGULADO
+2.1 Suministros sujetos a regulación de precios
+Las fórmulas tarifarias que se fijan en el presente decreto se aplicarán a los siguientes suministros de energía eléctrica, indicados en el Nº 1 y el Nº 2 del artículo 90º del DFL 1 de 1982, del Ministerio de Minería, y con las excepciones que indica el inciso segundo del mismo artículo del referido cuerpo legal:
 1. Los suministros a usuarios finales cuya potencia conectada es inferior o igual a 2.000 kilowatts, ubicados en zonas de concesión de servicio público de distribución o que se conecten mediante líneas de su propiedad o de terceros a las instalaciones de distribución de la respectiva concesionaria;
 2. Los suministros a usuarios finales de potencia conectada inferior o igual a 2.000 kilowatts, efectuados desde instalaciones de generación o transporte de una empresa eléctrica, en sistemas eléctricos de tamaño superior a 1.500 kilowatts en capacidad instalada de generación;
 A los suministros indicados en el punto 2 anterior, se les aplicarán las fórmulas tarifarias correspondientes al sector de distribución que se encuentre geográficamente más próximo al punto de suministro, y en las condiciones que se establecen en el presente decreto.
@@ -141,7 +145,8 @@ Son clientes en alta tensión aquellos que están conectados con su empalme a l�
 Son clientes en baja tensión aquellos que están conectados con su empalme a líneas cuyo voltaje es igual o inferior a 400 volts.
 3. OPCIONES TARIFARIAS
 Los clientes podrán elegir libremente una de las siguientes opciones tarifarias, con las limitaciones establecidas en cada caso.
-- Tarifa BT1 Opción de tarifa simple en baja tensión. Para clientes con medidor simple de energía.
+- Tarifa BT1
+Opción de tarifa simple en baja tensión. Para clientes con medidor simple de energía.
 Sólo podrán optar a esta tarifa los clientes alimentados en baja tensión cuya potencia conectada sea inferior a 10 kW y aquellos clientes que instalen un limitador de potencia para cumplir esta condición.
 Se considerarán los siguientes casos:
 Caso a:
@@ -149,29 +154,52 @@ Caso a:
 2) Aplicable a los clientes abastecidos por empresas cuya demanda máxima anual de consumos en esta opción (BT1) se produce en meses en que no se hayan definido horas de punta y cuyo Factor de Clasificación, calculado según se indica más adelante, sea igual o inferior a dos.
 Caso b:
 Aplicable a los clientes abastecidos por empresas cuya demanda máxima anual de consumos en esta opción (BT1) se produce en meses en que no se han definido horas de punta, y cuyo Factor de Clasificación, calculado según se indica más adelante, sea superior a dos.
-- Tarifa BT2 Opción de tarifa en baja tensión con potencia contratada. Para clientes con medidor simple de energía y potencia contratada.
+- Tarifa BT2
+Opción de tarifa en baja tensión con potencia contratada. Para clientes con medidor simple de energía y potencia contratada.
 Los clientes que decidan optar por la presente tarifa podrán contratar libremente una potencia máxima con la respectiva distribuidora, la que regirá por un plazo de 12 meses. Durante dicho período los consumidores no podrán disminuir ni aumentar su potencia contratada sin el acuerdo de la distribuidora. Al término de la vigencia anual de la potencia contratada los clientes podrán contratar una nueva potencia.
 Los consumidores podrán utilizar la potencia contratada sin restricción en cualquier momento durante el período de vigencia de dicha potencia contratada.
 La potencia contratada que solicite el cliente deberá ceñirse a las capacidades de limitadores disponibles en el mercado.
-- Tarifa BT3 Opción de tarifa en baja tensión con demanda máxima leída. Para clientes con medidor simple de energía y demanda máxima leída.
+- Tarifa BT3
+Opción de tarifa en baja tensión con demanda máxima leída. Para clientes con medidor simple de energía y demanda máxima leída.
 Se entenderá por demanda máxima leída del mes, el más alto valor de las demandas integradas en períodos sucesivos de 15 minutos.
-- Tarifa BT4 Opción de tarifa horaria en baja tensión. Para clientes con medidor simple de energía y demanda máxima contratada o leída, y demanda máxima contratada o leída en horas de punta del sistema eléctrico.
+- Tarifa BT4
+Opción de tarifa horaria en baja tensión. Para clientes con medidor simple de energía y demanda máxima contratada o leída, y demanda máxima contratada o leída en horas de punta del sistema eléctrico.
 En esta opción existirán las siguientes tres modalidades de medición:
-BT4.1 Medición de la energía mensual total consumida, y contratación de la demanda máxima de potencia en horas de punta y de la demanda máxima de potencia. BT4.2 Medición de la energía mensual total consumida y de la demanda máxima de potencia en horas de punta, y contratación de la demanda máxima de potencia.
-BT4.3 Medición de la energía mensual total consumida, de la demanda máxima de potencia en horas de punta y de la demanda máxima de potencia suministrada.
+BT4.1 Medición de la energía mensual total consumida, y
+contratación de la demanda máxima de potencia en
+horas de punta y de la demanda máxima de potencia.
+BT4.2 Medición de la energía mensual total consumida y
+de la demanda máxima de potencia en horas de
+punta, y contratación de la demanda máxima de
+potencia.
+BT4.3 Medición de la energía mensual total consumida, de
+la demanda máxima de potencia en horas de punta y
+de la demanda máxima de potencia suministrada.
 La demanda máxima de potencia que contrate el cliente deberá ceñirse a las capacidades de limitadores disponibles en el mercado.
-- Tarifa AT2 Opción de tarifa en alta tensión con potencia contratada. Para clientes con medidor simple de energía y potencia contratada.
+- Tarifa AT2
+Opción de tarifa en alta tensión con potencia contratada. Para clientes con medidor simple de energía y potencia contratada.
 Los clientes que decidan optar por la presente tarifa podrán contratar libremente una potencia máxima con la respectiva distribuidora, la que regirá por un plazo de 12 meses. Durante dicho período los consumidores no podrán disminuir ni aumentar su potencia contratada sin el acuerdo de la distribuidora. Al término de la vigencia anual de la potencia contratada los clientes podrán contratar una nueva potencia.
 Los consumidores podrán utilizar la potencia contratada sin restricción en cualquier momento durante el período de la vigencia de dicha potencia contratada.
 La potencia contratada que solicite el cliente deberá ceñirse a las capacidades de limitadores disponibles en el mercado.
-- Tarifa AT3 Opción de tarifa en alta tensión con demanda máxima leída. Para clientes con medidor simple de energía y demanda máxima leída.
+- Tarifa AT3
+Opción de tarifa en alta tensión con demanda máxima leída. Para clientes con medidor simple de energía y demanda máxima leída.
 Se entenderá por demanda máxima del mes, el más alto valor de las demandas integradas en períodos sucesivos de 15 minutos.
-- Tarifa AT4 Opción de tarifa horaria en alta tensión. Para clientes con medidor simple de energía y demanda máxima contratada o leída, y demanda máxima contratada o leída en horas de punta del sistema eléctrico.
+- Tarifa AT4
+Opción de tarifa horaria en alta tensión. Para clientes con medidor simple de energía y demanda máxima contratada o leída, y demanda máxima contratada o leída en horas de punta del sistema eléctrico.
 En esta opción existirán las siguientes tres modalidades de medición:
-AT4.1 Medición de la energía mensual total consumida, y contratación de la demanda máxima de potencia en horas de punta y de la demanda máxima de potencia.
-AT4.2 Medición de la energía mensual total consumida y de la demanda máxima de potencia en horas de punta, y contratación de la demanda máxima de potencia.
-AT4.3 Medición de la energía mensual total consumida, de la demanda máxima de potencia en horas de punta y de la demanda máxima de potencia suministrada.
-La demanda máxima de potencia que contrate el cliente deberá ceñirse a las capacidades de limitadores disponibles en el mercado.
+AT4.1 Medición de la energía mensual total consumida, y
+contratación de la demanda máxima de potencia en
+horas de punta y de la demanda máxima de potencia.
+AT4.2 Medición de la energía mensual total consumida y
+de la demanda máxima de potencia en horas de
+punta, y contratación de la demanda máxima de
+potencia.
+AT4.3 Medición de la energía mensual total consumida, de
+la demanda máxima de potencia en horas de punta y
+de la demanda máxima de potencia suministrada.
+La demanda máxima de potencia que contrate el
+cliente deberá ceñirse a las capacidades de
+limitadores disponibles en el mercado.
 4. CARGOS TARIFARIOS
 4.1 Tarifa BT1
 4.1.1 Caso a
@@ -226,22 +254,27 @@ La facturación mensual del cargo por demanda máxima del mes corresponderá al 
 Se considera como demanda máxima de facturación del mes, la más alta que resulte de comparar la demanda máxima leída del mes con el promedio de las dos más altas demandas registradas en aquellos meses que contengan horas de punta, dentro de los últimos 12 meses, incluido el mes que se factura. El cargo por demanda máxima resulta de multiplicar la demanda máxima de facturación por el precio unitario correspondiente.
 - 40% del mayor de los cargos por demanda máxima registrado en los últimos 12 meses.
 4.4 Tarifa BT4
-- Tarifa BT4.1 Esta tarifa comprende los siguientes cargos que se sumarán en la factura o boleta:
-a) Cargo fijo mensual
-b) Cargo único por uso del sistema troncal c) Cargo por energía
-d) Cargo mensual por demanda máxima contratada en horas de punta.
-e) Cargo mensual por demanda máxima contratada - Tarifa BT4.2 Esta tarifa comprende los siguientes cargos que se sumarán en la factura o boleta:
-a) Cargo fijo mensual
-b) Cargo único por uso del sistema troncal c) Cargo por energía
-d) Cargo mensual por demanda máxima leída de potencia en horas de punta.
-e)Cargo mensual por demanda máxima contratada - Tarifa BT4.3 Esta tarifa comprende los siguientes cargos que se sumarán en la factura o boleta:
+- Tarifa BT4.1
+Esta tarifa comprende los siguientes cargos que se sumarán en la factura o boleta:
 a) Cargo fijo mensual
 b) Cargo único por uso del sistema troncal
 c) Cargo por energía
-d) Cargo mensual por demanda máxima leída de
-potencia en horas de punta.
-e) Cargo mensual por demanda máxima de potencia
-suministrada.
+d) Cargo mensual por demanda máxima contratada en horas de punta.
+e) Cargo mensual por demanda máxima contratada
+- Tarifa BT4.2
+Esta tarifa comprende los siguientes cargos que se sumarán en la factura o boleta:
+a) Cargo fijo mensual
+b) Cargo único por uso del sistema troncal
+c) Cargo por energía
+d) Cargo mensual por demanda máxima leída de potencia en horas de punta.
+e)Cargo mensual por demanda máxima contratada
+- Tarifa BT4.3
+Esta tarifa comprende los siguientes cargos que se sumarán en la factura o boleta:
+a) Cargo fijo mensual
+b) Cargo único por uso del sistema troncal
+c) Cargo por energía
+d) Cargo mensual por demanda máxima leída de potencia en horas de punta.
+e) Cargo mensual por demanda máxima de potencia suministrada.
 El cargo fijo mensual es independiente del consumo y se aplicará incluso si éste es nulo.
 El cargo único, por concepto de uso del sistema troncal, se determinará en proporción a los consumos de energía conforme se establezca en la normativa reglamentaria correspondiente.
 El cargo por energía se obtendrá multiplicando los kWh de consumo por su precio unitario.
@@ -254,7 +287,8 @@ El cargo mensual por demanda máxima de potencia suministrada de la tarifa BT4.3
 En alta tensión las tarifas AT2, AT3, AT4.1, AT4.2 y AT4.3, comprenderán los mismos cargos y se facturarán de la misma forma que las tarifas BT2, BT3, BT4.1, BT4.2 y BT4.3, respectivamente, difiriendo sólo en los precios unitarios correspondientes.
 4.6 Recargos tarifarios
 4.6.1 Recargo por consumo reactivo
-Las empresas concesionarias aplicarán mensualmente un cargo determinado en función de la relación de consumo activo y reactivo en el punto de suministro de los clientes, conforme el monto y condiciones de aplicación que se establecen en el decreto de precios de nudo vigente. 4.6.2. Recargo por lectura en baja tensión de consumos de clientes de alta tensión
+Las empresas concesionarias aplicarán mensualmente un cargo determinado en función de la relación de consumo activo y reactivo en el punto de suministro de los clientes, conforme el monto y condiciones de aplicación que se establecen en el decreto de precios de nudo vigente.
+4.6.2. Recargo por lectura en baja tensión de consumos de clientes de alta tensión
 Los consumos correspondientes a clientes de alta tensión podrán ser medidos tanto en alta como en baja tensión. En este último caso, se considerará un recargo por pérdidas de transformación equivalente a un 3,5%, tanto en los cargos de energía como de potencia.
 4.7 Descuentos
 Aquellos clientes cuyos suministros se efectúen en voltajes de 44 ó 66 KV tendrán una rebaja de las tarifas aplicables en alta tensión igual a 7%. Aquellos cuyo voltaje de suministro sea 110 KV tendrán una rebaja de las tarifas aplicables en alta tensión de 9%.
@@ -281,7 +315,8 @@ Se entenderá que la potencia contratada o leída está siendo usada manifiestam
 b) Cuando la potencia contratada o demanda leída está siendo usada parcialmente durante las horas de punta del sistema eléctrico, independientemente de si dicha potencia es o no utilizada en el resto de las horas del año, el consumo será calificado como "parcialmente presente en punta", y se le aplicará el precio unitario correspondiente.
 Se entenderá que la potencia está siendo usada parcialmente durante las horas de punta, cuando el cuociente entre la demanda media del cliente en dichas horas y su potencia contratada, en el caso de las opciones BT2 y AT2, o su demanda máxima leída, en el caso de las opciones BT3 y AT3, es inferior a 0,5.
 No obstante lo anterior, si en períodos de 60 minutos consecutivos en las horas de punta, el cuociente entre la potencia media utilizada por el cliente y su potencia contratada, en el caso de las opciones BT2 y AT2, o su demanda máxima leída, en el caso de las opciones BT3 y AT3, supera 0,85 y este hecho se produce frecuentemente, el consumo será clasificado como "presente en punta". Se entenderá como frecuente la ocurrencia del suceso durante por lo menos 5 días hábiles del mes.
-La empresa calificará al consumo del cliente como "presente en punta" o "parcialmente presente en punta". Cuando la empresa califique al consumo del cliente como "presente en punta" deberá informarle por escrito las razones que tuvo para ello. No obstante, el cliente podrá reclamar ante la Superintendencia, aportando antecedentes y medidas de consumo en horas de punta efectuadas directamente y en conjunto con la empresa, o por un organismo autorizado por la Superintendencia contratado por el cliente, durante al menos 30 días seguidos del período de punta. La Superintendencia oyendo a las partes, resolverá fundadamente sobre la materia. En caso que la resolución sea favorable al cliente el costo de las mediciones será de cargo de la empresa quien, en este mismo caso, no podrá recalificar el consumo del cliente, salvo autorización expresa de la Superintendencia, una vez aportados los antecedentes que respalden dicha recalificación.
+La empresa calificará al consumo del cliente como "presente en punta" o "parcialmente presente en punta".
+Cuando la empresa califique al consumo del cliente como "presente en punta" deberá informarle por escrito las razones que tuvo para ello. No obstante, el cliente podrá reclamar ante la Superintendencia, aportando antecedentes y medidas de consumo en horas de punta efectuadas directamente y en conjunto con la empresa, o por un organismo autorizado por la Superintendencia contratado por el cliente, durante al menos 30 días seguidos del período de punta. La Superintendencia oyendo a las partes, resolverá fundadamente sobre la materia. En caso que la resolución sea favorable al cliente el costo de las mediciones será de cargo de la empresa quien, en este mismo caso, no podrá recalificar el consumo del cliente, salvo autorización expresa de la Superintendencia, una vez aportados los antecedentes que respalden dicha recalificación.
 5.5 Determinación de la potencia contratada
 En las opciones tarifarias que incluyen cargo por potencia contratada, la magnitud de ésta será establecida por el cliente. En este caso la empresa distribuidora podrá exigir la instalación de un limitador de potencia que cumpla con las normas técnicas vigentes, el que será de cargo del cliente.
 Alternativamente, y con la excepción de la contratación de la demanda máxima de potencia en horas de punta de las tarifas BT4.1 y AT 4.1, la potencia contratada se podrá establecer mediante la medición de la demanda máxima con instrumentos apropiados calificados por la Superintendencia, cuando la empresa lo estime conveniente. El costo de la medición será de cargo de la empresa. Cuando la potencia contratada no sea establecida por el cliente y no se mida la demanda máxima, la potencia contratada se determinará como sigue:
@@ -297,19 +332,22 @@ Cada aparato de calefacción se considerará como motor para los efectos de apli
 Se entenderá como carga conectada en motores y artefactos la potencia nominal de placa.
 En las opciones tarifarias horarias BT4.1, AT4.1, la empresa podrá exigir que el cliente instale un reloj que asegure que el monto de potencia contratada en horas de punta no sea sobrepasado en dichas horas.
 En el caso de que la potencia contratada no sea establecida por el cliente, no será de cargo de éste el limitador de potencia, en la eventualidad que la empresa lo exija.
-5.6 Condición de aplicación de las tarifas subterráneas 5.6.1 Condición de aplicación para clientes con suministro subterráneo a la fecha de entrada en vigencia del presente decreto
+5.6 Condición de aplicación de las tarifas subterráneas
+5.6.1 Condición de aplicación para clientes con suministro subterráneo a la fecha de entrada en vigencia del presente decreto
 Se aplicará a los clientes ubicados en áreas típicas 1, 2 y 3, que a la fecha de entrada en vigencia del presente decreto se encontraban abastecidos total o parcialmente por tendidos subterráneos, dependiendo de las siguientes condiciones:
 a) Condición de clasificación para clientes de alta tensión de distribución
 El cliente en alta tensión de distribución será clasificado como alimentado por redes de alta tensión subterráneas si a la fecha de entrada en vigencia de este decreto cumple cualquiera de las tres condiciones siguientes :
 1. El alimentador de alta tensión de distribución que lo abastece se encuentra canalizado en forma subterránea en el punto de conexión con el empalme del cliente, en virtud de una disposición municipal.
-2. El alimentador de alta tensión de distribución que lo abastece se encuentra canalizado subterráneamente, en virtud una la disposición municipal, en más de un 50% de su longitud en la comuna. Para la contabilización de este porcentaje se considerará, adicionalmente a los tramos que debieron canalizarse subterráneamente en virtud de la referida disposición municipal, aquellos tramos que a la fecha de entrada en vigencia de este decreto se encontraban canalizados en forma subterránea dentro de los límites comunales.
+2. El alimentador de alta tensión de distribución que lo abastece se encuentra canalizado subterráneamente, en virtud una la disposición municipal, en más de un 50% de su longitud en la comuna.
+Para la contabilización de este porcentaje se considerará, adicionalmente a los tramos que debieron canalizarse subterráneamente en virtud de la referida disposición municipal, aquellos tramos que a la fecha de entrada en vigencia de este decreto se encontraban canalizados en forma subterránea dentro de los límites comunales.
 3. El alimentador de alta tensión de distribución que lo abastece se encuentra canalizado subterráneamente en más de un 50% de su longitud total.
 Si ninguna de estas tres condiciones se cumple, el cliente será clasificado como alimentado por redes de alta tensión aéreas.
 b) Condición de clasificación para clientes de baja tensión
 Condición AT :
 El cliente en baja tensión será clasificado como alimentado por redes de alta tensión subterráneas si a la fecha de entrada en vigencia de este decreto se cumple cualquiera de las siguientes tres condiciones:
 1. El transformador de distribución asociado al cliente se encuentra abastecido desde un alimentador de alta tensión de distribución que, en virtud de una disposición municipal, se encuentra canalizado subterráneamente en el punto de conexión con el referido transformador de distribución.
-2. El transformador de distribución asociado al cliente está siendo abastecido desde un alimentador de alta tensión de distribución que se encuentra canalizado subterráneamente, en virtud una la disposición municipal, en más de un 50% de su longitud en la comuna. Para la contabilización de este porcentaje se considerará, adicionalmente a los tramos que debieron canalizarse subterráneamente en virtud de la referida disposición municipal, aquellos tramos que a la fecha de entrada en vigencia de este decreto se encontraban canalizados en forma subterránea dentro de los límites comunales.
+2. El transformador de distribución asociado al cliente está siendo abastecido desde un alimentador de alta tensión de distribución que se encuentra canalizado subterráneamente, en virtud una la disposición municipal, en más de un 50% de su longitud en la comuna.
+Para la contabilización de este porcentaje se considerará, adicionalmente a los tramos que debieron canalizarse subterráneamente en virtud de la referida disposición municipal, aquellos tramos que a la fecha de entrada en vigencia de este decreto se encontraban canalizados en forma subterránea dentro de los límites comunales.
 3. El transformador de distribución asociado al cliente está siendo abastecido desde un alimentador de alta tensión de distribución que se encuentra canalizado subterráneamente en más de un 50% de su longitud total.
 Si ninguna de estas tres condiciones se cumple, el cliente será clasificado como alimentado por redes de alta tensión aéreas.
 Condición BT :
@@ -319,74 +357,138 @@ El cliente en baja tensión será clasificado como alimentado por redes de baja 
 Si ninguna de estas dos condiciones se cumple, el cliente será clasificado como alimentado por redes de baja tensión aéreas.
 Se entenderá para los efectos señalados, que el transformador de distribución asociado al cliente es el que se encuentra más próximo a su punto de suministro considerando la distancia medida a través de la red de baja tensión.
 Se considerarán tres casos de aplicación de la tarifa subterránea según la clasificación del cliente BT:
-Caso 1: Red de Baja Tensión Aérea y Red de Alta Tensión Subterránea
-Caso 2: Red de Baja Tensión Subterránea y Red de Alta Tensión Aérea.
-Caso 3: Red de Baja Tensión Subterránea y Red de Alta Tensión Subterránea
+Caso 1: Red de Baja Tensión Aérea y Red de Alta Tensión
+Subterránea
+Caso 2: Red de Baja Tensión Subterránea y Red de Alta
+Tensión Aérea.
+Caso 3: Red de Baja Tensión Subterránea y Red de Alta
+Tensión Subterránea
 A los nuevos clientes que con posterioridad a la fecha de entrada en vigencia de este decreto, se conecten a las redes que alimentan a los clientes que cumplen las condiciones a) y b) señaladas, y que a su vez cumplan las condiciones de suministro descritas en este punto, se les aplicará la tarifa que corresponda de acuerdo a las mismas condiciones anteriores.
-5.6.2 Condición de aplicación para clientes con suministro subterráneo provisto por nuevos desarrollos Se aplicará a los clientes con suministro subterráneo conforme a las condiciones físicas de suministro establecidas en el punto 5.6.1 precedente, que adquirieran la condición de tales en virtud del desarrollo de redes subterráneas habilitadas con posterioridad a la fecha de entrada en vigencia de este decreto, por efecto de disposiciones municipales o de nuevos desarrollos inmobiliarios, independientemente del Area Típica en que los clientes se ubiquen.
+5.6.2 Condición de aplicación para clientes con suministro subterráneo provisto por nuevos desarrollos
+Se aplicará a los clientes con suministro subterráneo conforme a las condiciones físicas de suministro establecidas en el punto 5.6.1 precedente, que adquirieran la condición de tales en virtud del desarrollo de redes subterráneas habilitadas con posterioridad a la fecha de entrada en vigencia de este decreto, por efecto de disposiciones municipales o de nuevos desarrollos inmobiliarios, independientemente del Area Típica en que los clientes se ubiquen.
 La tarifa para estos clientes se estructurará de la misma forma que para el resto de los clientes conforme a las condiciones de clasificación definidas en 5.6.1.
 Con treinta días de anticipación a la aplicación de las tarifas asociadas a los nuevos desarrollos, los concesionarios deberán enviar a la Superintendencia el listado de las obras ejecutadas, una copia de la disposición municipal que les dio origen cuando corresponda, y la nómina de los clientes a los que se les aplicará la tarifa.
 6. FÓRMULAS TARIFARIAS
 A continuación se indican las fórmulas para obtener los precios unitarios en las distintas opciones tarifarias.
 6.1.- Tarifa BT1
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 7 6.2.- Tarifa BT2
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 7 6.3.- Tarifa BT3
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 7 6.4.- Tarifa BT4
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 8 6.5.- Tarifa AT2
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 8 6.6.- Tarifa AT3
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 8 6.7.- Tarifa AT4
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 8 6.8.- Definición de términos
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 7
+6.2.- Tarifa BT2
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 7
+6.3.- Tarifa BT3
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 7
+6.4.- Tarifa BT4
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 8
+6.5.- Tarifa AT2
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 8
+6.6.- Tarifa AT3
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 8
+6.7.- Tarifa AT4
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 8
+6.8.- Definición de términos
 6.8.1 Precios de nudo
 Pe: Precio de nudo de energía en nivel de
 distribución. Se expresa en $/kWh.
 Pp: Precio de nudo de potencia en nivel de
 distribución. Se expresa en $/kW/mes.
-PNPT: Precio de nudo de potencia en nivel troncal. Se expresa en $/kW/mes
+PNPT: Precio de nudo de potencia en nivel troncal. Se
+expresa en $/kW/mes
 Estos precios se determinan según lo establecido en el punto 7.1.
 6.8.2 Cargo único por uso de sistema troncal
-CU: Cargo único por concepto de uso del sistema troncal, al que se refieren los Artículos 71º-30, 96º y 105º del DFL Nº1/82. Este cargo se determinará en proporción a los consumos de energía conforme se establezca en la normativa reglamentaria correspondiente.
+CU: Cargo único por concepto de uso del sistema
+troncal, al que se refieren los Artículos 71º-30,
+96º y 105º del DFL Nº1/82. Este cargo se
+determinará en proporción a los consumos de energía
+conforme se establezca en la normativa
+reglamentaria correspondiente.
 La aplicación de este cargo está sujeta a lo dispuesto en el Artículo 3º transitorio de la Ley 19.940 del Ministerio de Economía, Fomento y Reconstrucción, publicada en el Diario Oficial con fecha 13 de marzo de 2004.
 Estos precios se determinan según lo establecido en el punto 7.2.
 6.8.3 Costos de distribución
-CDAT : Costo de distribución en alta tensión. Se expresa en $/kW/mes.
-CDBT : Costo de distribución en baja tensión. Se expresa en $/kW/mes.
-Estos costos se especifican para cada empresa según su área típica en el punto 7.3.
+CDAT : Costo de distribución en alta tensión. Se expresa
+en $/kW/mes.
+CDBT : Costo de distribución en baja tensión. Se expresa
+en $/kW/mes.
+Estos costos se especifican para cada empresa
+según su área típica en el punto 7.3.
 6.8.4 Cargos fijos
-CFES : Cargo fijo sectorizado cliente con medidor de energía. Se expresa $/cliente
-CFDS : Cargo fijo sectorizado cliente con medidor de energía y medidor de demanda. Se expresa en $/cliente
-CFHS : Cargo fijo sectorizado con medidor de energía y medidor horario. Se expresa en $/cliente
+CFES : Cargo fijo sectorizado cliente con medidor de
+energía. Se expresa $/cliente
+CFDS : Cargo fijo sectorizado cliente con medidor de
+energía y medidor de demanda. Se expresa en
+$/cliente
+CFHS : Cargo fijo sectorizado con medidor de energía y
+medidor horario. Se expresa en $/cliente
 Estos valores se especifican en el punto 7.4.
-6.8.5 Horas de uso y factores de coincidencia NHUNB : Número de horas de uso para el cálculo de la potencia base coincidente con la punta del sistema.
-NHUDB : Número de horas de uso para el cálculo de la potencia base coincidente con la punta del sistema de distribución.
-NHUNI : Número de horas de uso para el cálculo de la potencia adicional de invierno coincidente con la punta del sistema
-NHUDI : Número de horas de uso para el cálculo de la potencia adicional de invierno coincidente con la punta del sistema de distribución.
-NHUDV : Número de horas de uso para el cálculo de la potencia base adicional de verano coincidente con la punta del sistema de distribución según la opción BT1b.
-FNPPB : Factor de coincidencia en baja tensión de las demandas presentes en la punta del sistema. FDPPB : Factor de coincidencia en baja tensión de las demandas presentes en la punta del sistema de distribución.
-FNDPB : Factor de coincidencia en baja tensión de las demandas parcialmente presentes en la punta del sistema.
-FDDPB : Factor de coincidencia en baja tensión de las demandas parcialmente presentes en la punta del sistema de distribución.
-FDFPB : Factor de coincidencia en baja tensión de las demandas consumidas fuera de las horas de punta.
-FNPPA : Factor de coincidencia en alta tensión de las demandas presentes en la punta del sistema.
-FDPPA : Factor de coincidencia en alta tensión de las demandas presentes en la punta del sistema de distribución.
-FNDPA : Factor de coincidencia en alta tensión de las demandas parcialmente presentes en la punta del sistema.
-FDDPA : Factor de coincidencia en alta tensión de las demandas parcialmente presentes en la punta del sistema de distribución.
-FDFPA : Factor de coincidencia en alta tensión de las demandas consumidas fuera de las horas de punta.
+6.8.5 Horas de uso y factores de coincidencia
+NHUNB : Número de horas de uso para el cálculo de la
+potencia base coincidente con la punta del
+sistema.
+NHUDB : Número de horas de uso para el cálculo de la
+potencia base coincidente con la punta del
+sistema de distribución.
+NHUNI : Número de horas de uso para el cálculo de la
+potencia adicional de invierno coincidente con la
+punta del sistema
+NHUDI : Número de horas de uso para el cálculo de la
+potencia adicional de invierno coincidente con la
+punta del sistema de distribución.
+NHUDV : Número de horas de uso para el cálculo de la
+potencia base adicional de verano coincidente con
+la punta del sistema de distribución según la
+opción BT1b.
+FNPPB : Factor de coincidencia en baja tensión de las
+demandas presentes en la punta del sistema.
+FDPPB : Factor de coincidencia en baja tensión de las
+demandas presentes en la punta del sistema de
+distribución.
+FNDPB : Factor de coincidencia en baja tensión de las
+demandas parcialmente presentes en la punta del
+sistema.
+FDDPB : Factor de coincidencia en baja tensión de las
+demandas parcialmente presentes en la punta del
+sistema de distribución.
+FDFPB : Factor de coincidencia en baja tensión de las
+demandas consumidas fuera de las horas de punta.
+FNPPA : Factor de coincidencia en alta tensión de las
+demandas presentes en la punta del sistema.
+FDPPA : Factor de coincidencia en alta tensión de las
+demandas presentes en la punta del sistema de
+distribución.
+FNDPA : Factor de coincidencia en alta tensión de las
+demandas parcialmente presentes en la punta del
+sistema.
+FDDPA : Factor de coincidencia en alta tensión de las
+demandas parcialmente presentes en la punta del
+sistema de distribución.
+FDFPA : Factor de coincidencia en alta tensión de las
+demandas consumidas fuera de las horas de punta.
 Estos valores se especifican en el punto 7.5.
 6.8.6 Factores de expansión de pérdidas
-PPAT : Factor de expansión de pérdidas de potencia en alta tensión, en horas de punta del sistema eléctrico.
-PEAT : Factor de expansión de pérdidas de energía en alta tensión
-PPBT : Factor de expansión de pérdidas de potencia en baja tensión, en horas de punta del sistema eléctrico.
-PEBT : Factor de expansión de pérdidas de energía en baja tensión
-PMPBT : Factor de expansión de pérdidas de potencia en baja tensión en horas de máxima utilización del sistema de distribución
+PPAT : Factor de expansión de pérdidas de potencia en
+alta tensión, en horas de punta del sistema
+eléctrico.
+PEAT : Factor de expansión de pérdidas de energía en
+alta tensión
+PPBT : Factor de expansión de pérdidas de potencia en
+baja tensión, en horas de punta del sistema
+eléctrico.
+PEBT : Factor de expansión de pérdidas de energía en
+baja tensión
+PMPBT : Factor de expansión de pérdidas de potencia en
+baja tensión en horas de máxima utilización del
+sistema de distribución
 Estos valores se especifican en el punto 7.6.
-7. DETERMINACION DE LOS PARAMETROS DE LAS FORMULAS TARIFARIAS
+7. DETERMINACION DE LOS PARAMETROS DE LAS FORMULAS
+TARIFARIAS
 7.1 Precios de nudo de energía y potencia (Pe, Pp y PNPT)
 Los precios de nudo Pe, Pp y PNPT a que se refieren las fórmulas tarifarias señaladas en el punto 6, aplicables a clientes regulados en zonas de concesión de empresas distribuidoras, corresponderán a los precios que para estos efectos se establecen en el decreto de precios de nudo vigente, y conforme a los sectores de nudo definidos en el decreto señalado.
-7.2 Cargo único por concepto de uso del sistema troncal (CU)
+7.2 Cargo único por concepto de uso del sistema troncal
+(CU)
 El cargo único por uso del sistema troncal será el que se determine conforme a la normativa reglamentaria respectiva.
 7.3 Costos de distribución
 7.3.1 Fórmulas de costos de distribución
 Los costos de distribución en alta y baja tensión, CDAT y CDBT, respectivamente, se calcularán de la siguiente forma:
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9 Los factores FSTCD para cada empresa concesionaria y sector de distribución se señalan en el punto 7.7.
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9
+Los factores FSTCD para cada empresa concesionaria y sector de distribución se señalan en el punto 7.7.
 Los factores FVAD para cada empresa concesionaria se señalan en el punto 7.8.
 Los valores de los parámetros CDATo y CDBTo se señalan a continuación para cada Area Típica:
 AREA TIPICA CDATo CDBTo
@@ -419,12 +521,16 @@ Las condiciones de determinación de los valores de IPMN, IPC, IPCu y D, así co
 El valor del factor B, factor de corrección por aporte de terceros, se especifica en el punto 7.10 para cada empresa concesionaria.
 7.3.2 Factor de economías de escala
 Los valores de CDAT y CDBT deberán ser multiplicados por los factores que se señalan, en los períodos que se indican:
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9 7.4 Cargos fijos
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9
+7.4 Cargos fijos
 7.4.1 Fórmulas de cargos fijos
 Medidor de energía:
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9 Medidor de demanda:
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9 Medidor horario:
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9 Los valores de los parámetros CFEo, CFDo y CFHo se muestran a continuación para cada Area Típica:
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9
+Medidor de demanda:
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9
+Medidor horario:
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9
+Los valores de los parámetros CFEo, CFDo y CFHo se muestran a continuación para cada Area Típica:
 AREA CFEo CFDo CFHo
 TIPICA $/cl/mes $/cl/mes $/cl/mes
 1 546,64 734,22 768,78
@@ -448,8 +554,10 @@ CFE1 CFE2 CFD1 CFD2 CFH1 CFH2
 Las condiciones de determinación de los valores de IPMN y IPC, así como los valores de IPMNo, IPCo, se señalan en el punto 7.9.
 7.4.2 Factor de economías de escala
 Los valores de CFES, CFDS y CFHS deberán ser multiplicados por los factores que se señalan, en los períodos que se indican:
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9 7.5 Horas de uso y factores de coincidencia
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 10 7.6 Factores de expansión de pérdidas
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 9
+7.5 Horas de uso y factores de coincidencia
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 10
+7.6 Factores de expansión de pérdidas
 AREA
 TIPICA PMPBT PPBT PPAT PEBT PEAT
 1 1,0479 1,0450 1,0088 1,0427 1,0063
@@ -458,7 +566,10 @@ TIPICA PMPBT PPBT PPAT PEBT PEAT
 4 1,0477 1,0456 1,0015 1,0431 1,0010
 5 1,1049 1,0924 1,0166 1,0685 1,0151
 6 1,1228 1,1199 1,0404 1,1061 1,0241
-7.7 Factores de asignación de costos sectorizados FSTCF: Factor de asignación de costos fijos sectorizados. FSTCD: Factor de asignación de valores agregados de distribución sectorizados
+7.7 Factores de asignación de costos sectorizados
+FSTCF: Factor de asignación de costos fijos sectorizados.
+FSTCD: Factor de asignación de valores agregados de
+distribución sectorizados
 A continuación se indican los factores de asignación de costos sectorizados FSTCF y FSTCD para cada empresa y comuna:
 EMPRESA COMUNA FSTCF FSTCD
 EMELARI ARICA 1,000 1,000
@@ -1001,8 +1112,12 @@ Cliente BT Caso 2 1,2066 1,2066 1,2066
 Cliente BT Caso 3 1,4238 1,4238 1,4238
 La aplicación de los factores señalados en el cuadro anterior se mantendrá durante toda la vigencia del presente decreto con la excepción de la aplicación que deba efectuarse a clientes que adquieran la condición de clientes con suministro subterráneo conforme a las condiciones de aplicación establecidas en el punto 5.6.2.
 Para clientes con suministro subterráneo, que se identifiquen como tales producto de las condiciones establecidas en el punto 5.6.2, esto es, asociados a nuevos desarrollos subterráneos habilitados con posterioridad a la entrada en vigencia del presente decreto, los factores FSTCD que conforman la tarifa de estos clientes, deberán ser multiplicados por los factores que se señalan, y en las áreas típicas que se indican, según el tipo de alimentación que estos clientes reciban conforme los criterios de clasificación establecidos en el punto 5.6.1.
-NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 13 7.8 Factores de reasignación de cargos fijos FCFE : Factor de reasignación de cargos fijos de cliente con medidor de energía.
-FVAD : Factor de corrección por reasignación de cargos fijos de cliente con medidor de energía.
+NOTA: VER DIARIO OFICIAL DE 11.02.2005. PAGINA 13
+7.8 Factores de reasignación de cargos fijos
+FCFE : Factor de reasignación de cargos fijos de cliente
+con medidor de energía.
+FVAD : Factor de corrección por reasignación de cargos
+fijos de cliente con medidor de energía.
 A continuación se indican los factores FCFE y FVAD para cada empresa:
 EMPRESA FCFE FVAD
 EMELARI 1,0000 1,0000
@@ -1041,11 +1156,40 @@ COELCHA 0,9617 1,0085
 SOCOEPA 0,6723 1,0317
 COOPREL 0,6723 1,0349
 LUZ OSORNO 0,7957 1,0213
-7.9 Definición de los parámetros y valores base D : Indice de productos importados calculado como D = Tc x (1 + Ta); con : Tc : Tipo de cambio observado para el dólar de los Estados Unidos de Norteamérica, publicado por el Banco Central de Chile, "Dolar Observado", o el que lo reemplace. Se utilizará el valor promedio del segundo mes anterior a aquél en que las tarifas serán aplicadas.
-Ta : Tasa arancelaria vigente para la importación de equipo electromecánico. Se utilizará el valor vigente el último día hábil del segundo mes anterior a aquél en que las tarifas serán aplicadas.
-IPC : Indice de precios al consumidor, índice general, publicado por el Instituto Nacional de Estadísticas (INE). Se utilizará el valor correspondiente al segundo mes anterior a aquél en que las tarifas serán aplicadas.
-IPMN : Indice de precios al por mayor, total productos nacionales, publicado por el INE. Se utilizará el valor correspondiente al segundo mes anterior a aquél en que las tarifas serán aplicadas. IPCu : Indice de precio del cobre calculado como el promedio del precio medio mensual de los últimos 12 meses de la libra de cobre en la Bolsa de Valores de Londres; precio que calcula la Comisión Chilena del Cobre y que se publica mensualmente en el "Boletín del Banco Central".
-Para estos efectos se considerará los 12 meses que terminan con el tercer mes anterior a aquél en que las tarifas resultantes serán aplicadas y se referirán a moneda nacional utilizando el valor de Tc indicado en el punto anterior.
+7.9 Definición de los parámetros y valores base
+D : Indice de productos importados calculado como D
+= Tc x (1 + Ta); con :
+Tc : Tipo de cambio observado para el dólar de los
+Estados Unidos de Norteamérica, publicado por el
+Banco Central de Chile, "Dolar Observado", o el
+que lo reemplace. Se utilizará el valor promedio
+del segundo mes anterior a aquél en que las
+tarifas serán aplicadas.
+Ta : Tasa arancelaria vigente para la importación de
+equipo electromecánico. Se utilizará el valor
+vigente el último día hábil del segundo mes
+anterior a aquél en que las tarifas serán
+aplicadas.
+IPC : Indice de precios al consumidor, índice general,
+publicado por el Instituto Nacional de
+Estadísticas (INE). Se utilizará el valor
+correspondiente al segundo mes anterior a aquél
+en que las tarifas serán aplicadas.
+IPMN : Indice de precios al por mayor, total productos
+nacionales, publicado por el INE. Se utilizará
+el valor correspondiente al segundo mes anterior
+a aquél en que las tarifas serán aplicadas.
+IPCu : Indice de precio del cobre calculado como el
+promedio del precio medio mensual de los últimos
+12 meses de la libra de cobre en la Bolsa de
+Valores de Londres; precio que calcula la
+Comisión Chilena del Cobre y que se publica
+mensualmente en el "Boletín del Banco Central".
+Para estos efectos se considerará los 12 meses
+que terminan con el tercer mes anterior a aquél
+en que las tarifas resultantes serán aplicadas y
+se referirán a moneda nacional utilizando el
+valor de Tc indicado en el punto anterior.
 Valores Base :
 Indice Valor Base Mes
 Do 663,00 Noviembre 2003
@@ -1053,7 +1197,8 @@ IPCo 114,44 Noviembre 2003
 IPMNo 197,31 Noviembre 2003
 IPCuo 47.925,44 Octubre 2003
 Las empresas deberán aplicar los índices D, IPCu, IPC, e IPMN en las condiciones establecidas en el artículo 114º del DFL Nº 1 de 1982 del Ministerio de Minería.
-7.10 Factor de corrección por aportes de terceros EMPRESA B
+7.10 Factor de corrección por aportes de terceros
+EMPRESA B
 EMELARI 0,978
 ELIQSA 0,970
 ELECDA 0,978
