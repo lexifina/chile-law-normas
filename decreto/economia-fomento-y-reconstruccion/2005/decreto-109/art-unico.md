@@ -1,0 +1,3 @@
+Artículo único.- Incorpórase las siguientes modificaciones al decreto supremo Nº 276, del Ministerio de Economía, Fomento y Reconstrucción, de 4 de noviembre de 2004, que fija fórmulas tarifarias aplicables a los suministros sujetos a precios regulados que se señalan, efectuados por las empresas concesionarias de distribución que se indican:
+1.- Sustitúyase, en el Artículo Primero, numeral 1, punto 1.1, nómina de empresas concesionarias de distribución, la Compañía General de Electricidad S.A. por CGE Distribución S.A.
+2.- Sustitúyase, en las tablas del Artículo Primero, numeral 1, puntos 1.1, 1.2, 7.5, 7.7, 7.8 y 7.10, la Sigla "CGE", por la denominación "CGE DISTRIBUCION".
