@@ -1,1 +1,0 @@
-Por resolución exenta Nº 2.585, de 9 de septiembre de 2004 de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 203101180 presentada por ALFREDO JULIO AVALOS ESCUDERO, para instalar y operar un centro de cultivo ubicado en bahía Ilque, al noreste de punta Capacho, sector 3, X Región.
