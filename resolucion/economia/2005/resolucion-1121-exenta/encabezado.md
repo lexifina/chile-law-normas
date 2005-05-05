@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 305, DE 2005
+Núm. 1.121 exenta.- Valparaíso, 22 de abril de 2005.- Visto: Lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría mediante Memorándum (DDP) Nº196, de fecha 17 de marzo de 2005; lo dispuesto en el D.F.L. Nº5 de 1983, la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los decretos exentos Nº1.016 de 2004, Nº245, Nº328 y Nº550, todos de 2005, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº305, Nº425, Nº446, Nº626, Nº636 y Nº722, todas de 2005, de esta Subsecretaría,
+Resuelvo:
