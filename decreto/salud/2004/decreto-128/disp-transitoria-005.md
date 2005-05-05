@@ -1,0 +1,1 @@
+Artículo quinto. Sin perjuicio de lo dispuesto en el inciso tercero del artículo 29 de este reglamento, el Director del Servicio de Salud podrá establecer una fecha distinta y un plazo mayor para la constitución y funcionamiento de la Comisión de Acreditación para el primer proceso de acreditación que se efectúe.
