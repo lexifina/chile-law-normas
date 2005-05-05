@@ -1,0 +1,2 @@
+Artículo primero. Las Bases por las que se rija el primer proceso de acreditación deberán dictarse dentro de los 60 días corridos siguientes a la fecha de publicación de este reglamento en el Diario Oficial.
+Para los efectos del primer proceso de acreditación se postergarán todos los plazos que establece este reglamento, debiendo aplicarse y computarse a contar de los 60 días corridos siguientes a la fecha o época que fijan las normas permanentes respectivas.
