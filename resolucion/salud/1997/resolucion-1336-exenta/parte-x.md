@@ -81,7 +81,9 @@ CON UN MAXIMO DE 458,028
 1.3.1.4 APROBACION DE PROYECTO, INSTALACION Y
 RECEPCION DE OBRAS DE SEPULTURAS Y CRIPTAS 54,889
 1.3.2 AUTORIZACION PARA EXHUMACION, TRASLADO DENTRO
-DEL TERRITORIO NACIONAL DE CADAVERES O RESTOS HUMANOS, REEMPLAZO O CAMBIOS DE URNAS Y REDUCCIONES 5,778
+DEL TERRITORIO NACIONAL DE CADAVERES O RESTOS
+HUMANOS, REEMPLAZO O CAMBIOS DE URNAS Y
+REDUCCIONES 5,778
 1.3.3 INTERNACION Y/O TRANSPORTE INTERNACIONAL DE
 CADAVERES O RESTOS HUMANOS 11,554
 1.3.4 AUTORIZACION DE FUNCIONAMIENTO, DE INSTALACION,
@@ -99,7 +101,8 @@ CON UN MAXIMO DE 231,109
 1.3.6 AUTORIZACION DE INSTALACION Y FUNCIONAMIENTO
 DE HOSPEDERIAS Y HOGARES DE MENORES 7,221
 1.3.7 AUTORIZACION DE FUNCIONAMIENTO DE CAMPING O
-CAMPAMENTOS DE TURISMO Y ZONAS DE PICNIC ARANCEL BASE HASTA 2 HECTAREAS: 23,255
+CAMPAMENTOS DE TURISMO Y ZONAS DE PICNIC
+ARANCEL BASE HASTA 2 HECTAREAS: 23,255
 MAS UN ADICIONAL POR 1/2 HECTAREA DE 14,444
 CON UN MAXIMO DE 86,669
 1.3.8 AUTORIZACION DE INSTALACION Y FUNCIONAMIENTO
@@ -132,12 +135,11 @@ PARA CADA ESTABLECIMIENTO MAS EL 0,5% DEL CAPITAL
 INICIAL DECLARADO ANTE EL SERVICIO DE SALUD
 CORRESPONDIENTE EN EL MOMENTO DE INICIAR LOS
 TRAMITES ARANCEL MAXIMO DE 346,674
-Respecto de los locales en que funcionen las
-microempresas familiares definidas en el artículo 26 del
-decreto ley 3.063 de 1979, el Arancel será la suma de
-$15.000 por concepto de valor base, cualquiera que sea
-la clase o tipo de establecimiento, más un 0,5% aplicado sobre el capital inicial declarado en el Servicio de Salud. Sin embargo, las microempresas familiares cuyo capital declarado sea igual o inferior a 60 Unidades de Fomento, sólo pagarán el expresado valor base de $15.000.
-EL VALOR DE CAPITAL INICIAL QUE SE CONSIDERE, CUANDO CORRESPONDA, SERA DEBIDAMENTE ACTUALIZADO DE ACUERDO A LAS VARIACIONES DEL INDICE DE PRECIOS AL CONSUMIDOR (IPC) 1.4.1.1 ESTABLECIMIENTOS 43,334
+Respecto de los locales en que funcionen las microempresas familiares definidas en el artículo 26 del decreto ley 3.063 de 1979, el Arancel será la suma de $15.000 por concepto de valor base, cualquiera que sea la clase o tipo de establecimiento, más un 0,5% aplicado sobre el capital inicial declarado en el Servicio de Salud. Sin embargo, las microempresas familiares cuyo capital declarado sea igual o inferior a 60 Unidades de Fomento, sólo pagarán el expresado valor base de $15.000.
+EL VALOR DE CAPITAL INICIAL QUE SE CONSIDERE, CUANDO CORRESPONDA, SERA DEBIDAMENTE
+ACTUALIZADO DE ACUERDO A LAS VARIACIONES
+DEL INDICE DE PRECIOS AL CONSUMIDOR (IPC)
+1.4.1.1 ESTABLECIMIENTOS 43,334
 PLANTAS PASTEURIZADORAS Y PROCESADORAS DE
 LECHE (FLUIDA, EN POLVO)
 FABRICAS DE PRODUCTOS LACTEOS
@@ -345,12 +347,9 @@ INFORMACION COMPUTARIZADA ($/HOJA) 89
 3.1 DESTINACIONES ADUANERAS
 3.1.1 CERTIFICADO DE DESTINACION ADUANERA DE
 PRODUCTOS ALIMENTICIOS, SUSTANCIAS TOXICAS
-O PELIGROSAS PARA LA SALUD, PRODUCTOS
-FARMACEUTICOS, ALIMENTOS DE USO MEDICO,
-COSMETICOS, ESTUPEFACIENTES, SUSTANCIAS
-PSICOTROPICAS QUE CAUSAN DEPENDENCIA,
-PESTICIDAS DE USO SANITARIO Y DOMESTICO,
-PRODUCTOS O SUBPRODUCTOS ALIMENTICIOS DE ORIGEN
+O PELIGROSAS PARA LA SALUD, PESTICIDAS DE USO
+SANITARIO Y DOMESTICO, PRODUCTOS O
+SUBPRODUCTOS ALIMENTICIOS DE ORIGEN
 ANIMAL O VEGETAL O FORMULADOS Y DE LAS MATERIAS
 PRIMAS O SEMIELABORADAS PARA LA ELABORACION DE
 LOS PRODUCTOS MENCIONADOS EN ESTE PUNTO 3.1.1
@@ -384,7 +383,8 @@ Los propietarios o representantes legales
 de mataderos del país podrán optar para el
 servicio de inspección médico veterinaria
 de los animales que se benefician en ellos
-y de las carnes, por alguna de las tarifas indicadas en los puntos 4.1 y 4.2, con un
+y de las carnes, por alguna de las tarifas
+indicadas en los puntos 4.1 y 4.2, con un
 mínimo de 22.211
 4.1. ARANCEL POR CADA ANIMAL INSPECCIONADO:
 POR CADA ANIMAL BOVINO, EQUINO O AUQUÉNIDO
@@ -394,11 +394,14 @@ CINO SE APLICARÁ UNA 1.569
 TARIFA DE:
 POR CADA ANIMAL OVINO O CAPRINO SE
 APLICARÁ UNA TARIFA DE: 264
-POR CADA AVE, CONEJO U OTRA ESPECIE DE TALLA MENOR SE APLICARÁ UNA TARIFA DE: 123
+POR CADA AVE, CONEJO U OTRA ESPECIE
+DE TALLA MENOR SE APLICARÁ UNA
+TARIFA DE: 123
 4.2. Arancel por cada profesional médico-
 veterinario.
 . Arancel mensual por cada profesional
-médico-veterinario en jornada diurna normal de 8 horas de trabajo en el
+médico-veterinario en jornada diurna
+normal de 8 horas de trabajo en el
 matadero, se aplicará una tarifa de:
 914.546
 . Arancel mensual por cada profesional
@@ -419,7 +422,8 @@ tarifa de: 22.211
 4.3. Arancel por cada técnico de apoyo:
 Los propietarios o representantes
 legales de mataderos del país
-habilitados para la exportación de sus productos, podrán solicitar
+habilitados para la exportación de
+sus productos, podrán solicitar
 la participación en la referida
 inspección médico veterinaria de
 técnicos de apoyo de dicho proceso
@@ -454,7 +458,7 @@ SUSTANCIAS EXTRAÑAS MACROSCOPICAS) 2,386
 5.2.1.1 B.H.A. 10,876
 5.2.1.2 B.H.T. 11,844
 5.2.1.3 T.B.H.Q. 11,844
-5.2.2 CUANTIFICACION DE BLANQUEADORES Y MEJORADORES
+5.2.2 CUANTIFICACION DE BLANQUEADORES Y MEJORADORES 11,844
 5.2.2.1 BROMATO DE POTASIO 6,656
 5.2.3 CUANTIFICACION DE CONSERVANTES 12,474
 5.2.3.1 ACIDO BENZONICO 12,359
@@ -686,8 +690,4 @@ PARA DEMOLICION 13,276
 9.3 ELIMINACION CANINA A SOLICITUD DEL INTERESADO 100
 (MAS EL COSTO DE LA DROGA) (POR HORA)
 III.- Vigencia y Derogación:
-El presente arancel entrará en vigencia a
-contar de su publicación en el Diario Oficial,
-fecha en que quedará derogada la resolución exenta
-Nº 558, de 30 de septiembre de 1993, del Ministerio
-de Salud.
+El presente arancel entrará en vigencia a contar de su publicación en el Diario Oficial, fecha en que quedará derogada la resolución exenta Nº 558, de 30 de septiembre de 1993, del Ministerio de Salud.
