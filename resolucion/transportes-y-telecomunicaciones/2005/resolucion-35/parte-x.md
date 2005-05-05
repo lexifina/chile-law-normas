@@ -1,0 +1,1 @@
+Apruébanse las Bases Técnicas y Administrativas y sus Anexos, que forman parte integrante de esta resolución, sobre "Licitación de vías de la ciudad de Antofagasta a servicios de transporte público urbano remunerado de pasajeros prestado con buses".
