@@ -1,0 +1,1 @@
+Artículo transitorio: Las modificaciones introducidas por el presente decreto al DS Nº 135, (V. y U.), de 1978, regirán para las inscripciones o reinscripciones que se soliciten a partir de la fecha de publicación de este decreto en el Diario Oficial.
