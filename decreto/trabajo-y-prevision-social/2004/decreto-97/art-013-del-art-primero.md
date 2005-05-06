@@ -1,0 +1,1 @@
+Artículo 13º: Todas aquellas materias no previstas en el presente Reglamento, se regularán según lo dispuesto en el Reglamento General de Calificaciones afecto a la ley Nº 18.834, contenido en el decreto supremo Nº 1.825, del 7 de septiembre de 1998, del Ministerio del Interior."
