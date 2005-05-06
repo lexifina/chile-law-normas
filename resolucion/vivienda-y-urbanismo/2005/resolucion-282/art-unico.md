@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el "Listado Oficial de Soluciones Constructivas para Acondicionamiento Térmico" aprobado por el artículo 1º de la resolución Nº 496 (V. y U.), de 2004, en el sentido de fijar hasta el 31 de diciembre de 2007, el plazo de Vigencia de la Inscripción para las Soluciones Constructivas para Acondicionamiento Térmico contempladas en dicho documento.
