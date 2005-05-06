@@ -1,0 +1,2 @@
+1º Prorrógase hasta el 29 de abril de 2005, la vigencia de la concesión correspondiente a la Licitación Pública citada en el Visto, respecto de los servicios pertenecientes a la Unidad de Negocios Nº 3, Lo Ovalle Oriente, otorgada a la empresa Alsa Metropolitano S.A.
+2º La presente prórroga se entenderá incorporada al contrato de concesión respectivo, el que seguirá vigente en los mismos términos estipulados, hasta el término de la misma.
