@@ -1,0 +1,2 @@
+Artículo 12º: Los funcionarios(as) que intervengan en el proceso calificatorio serán instruidos y capacitados, oportunamente, sobre la finalidad, contenido, procedimientos, plazos establecidos, criterios, efectos y políticas de la institución en materia de calificaciones.
+Estas actividades se deberán realizar durante el transcurso del mes de agosto y serán consideradas en el respectivo programa de calificación.
