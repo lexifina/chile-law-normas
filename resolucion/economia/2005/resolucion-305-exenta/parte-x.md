@@ -1,6 +1,4 @@
-1º.- La distribución de la fracción artesanal de la
-cuota global anual de captura de las pesquerías
-artesanales de Anchoveta Engraulis ringens y Sardina común Strangomera bentincki en la VIII Región, sometidas al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el período enero-diciembre de 2005, se efectuará de la siguiente manera:
+1º.- La distribución de la fracción artesanal de la cuota global anual de captura de las pesquerías artesanales de Anchoveta Engraulis ringens y Sardina común Strangomera bentincki en la VIII Región, sometidas al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el período enero-diciembre de 2005, se efectuará de la siguiente manera:
 1) Pesquería artesanal de Anchoveta
 a) Sindicato de Trabajadores Independientes Buzos, Pescadores Artesanales, Algueros y Actividades Conexas de Tomé Quichiuto, Registro Sindical Unico: 08.06.043: 3.307 toneladas anuales, fraccionadas de la siguiente manera:
 - 3.185 toneladas a ser capturadas en el
@@ -10,8 +8,7 @@ presente resolución y el 31 de agosto de
 - 122 toneladas a ser capturadas en el
 período comprendido entre el 1º de
 septiembre y el 31 de diciembre de 2005.
-b) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines de la Caleta Puerto de Talcahuano (Hermandad Porteña), Registro Sindical Unico: 08.05.178:
-229,584 toneladas anuales, fraccionadas de la siguiente manera:
+b) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines de la Caleta Puerto de Talcahuano (Hermandad Porteña), Registro Sindical Unico: 08.05.178: 229,584 toneladas anuales, fraccionadas de la siguiente manera:
 - 227,584 toneladas a ser capturadas en el
 período comprendido entre la fecha de la
 presente resolución y el 31 de agosto de
@@ -96,8 +93,7 @@ presente resolución y el 31 de agosto de
 - 0,1 tonelada a ser capturada en el período
 comprendido entre el 1º de septiembre y el
 31 de diciembre de 2005.
-m) Asociación de Armadores y Productores Pelágicos Artesanales VIII Región, ARPROPELAR A.G., Registro de Asociaciones Gremiales Nº 353-8:
-52.069 toneladas anuales, fraccionadas de la siguiente manera:
+m) Asociación de Armadores y Productores Pelágicos Artesanales VIII Región, ARPROPELAR A.G., Registro de Asociaciones Gremiales Nº 353-8: 52.069 toneladas anuales, fraccionadas de la siguiente manera:
 - 50.147 toneladas a ser capturadas en el
 período comprendido entre la fecha de la
 presente resolución y el 31 de agosto de
@@ -105,14 +101,9 @@ presente resolución y el 31 de agosto de
 - 1.922 toneladas a ser capturadas en el
 período comprendido entre el 1º de
 septiembre y el 31 de diciembre de 2005.
-n) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras, AGREMAR A.G., Registro de Asociaciones Gremiales Nº 373-8: 50.576 toneladas anuales, fraccionadas de la siguiente manera:
-- 48.709 toneladas a ser capturadas en el
-período comprendido entre la fecha de la
-presente resolución y el 31 de agosto de
-2005.
-- 1.867 toneladas a ser capturadas en el
-período comprendido entre el 1º de
-septiembre y el 31 de diciembre de 2005.
+n) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras, AGREMAR A.G., Registro de Asociaciones Gremiales Nº373-8: 56.844 toneladas anuales, fraccionadas de la siguiente manera:
+- 56.644 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº245 de 2005, citado en Visto, y el 31 de agosto de 2005.
+- 200 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005."
 o) Sindicato de Trabajadores Independientes de Pescadores de Caleta Coliumo, Registro Sindical Unico: 08.06.27: 9.402 toneladas anuales, fraccionadas de la siguiente manera:
 - 9.055 toneladas a ser capturadas en el
 período comprendido entre la fecha de la
