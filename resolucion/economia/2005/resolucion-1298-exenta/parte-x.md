@@ -1,0 +1,1 @@
+Déjase sin efecto la resolución Nº2.481, de 2004, de esta Subsecretaría, en virtud de la sentencia de la Excma. Corte Suprema de fecha 30 de diciembre de 2004 recaída en recurso de protección rol Nº5827 de 2004.
