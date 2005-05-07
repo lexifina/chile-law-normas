@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION QUE INDICA
+Núm. 1.297 exenta.- Valparaíso, 2 de mayo de 2005.- Visto: Lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría mediante memorándum (DDP) Nº213, de fecha 2 de mayo de 2005; lo dispuesto en el D.F.L. Nº5 de 1983, la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los decretos exentos Nº1.016 de 2004, Nº245, Nº328 y Nº550, todos de 2005, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº305, Nº425, Nº446, Nº626, Nº636, Nº722 y Nº1.121, todas de 2005, de esta Subsecretaría.
+Resuelvo:
