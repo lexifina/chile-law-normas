@@ -34,14 +34,11 @@ Selenio mcg 25 17,5
 5º.- Los siguientes productos no podrán fortificarse o enriquecerse con vitaminas y minerales:
 .- Fórmulas lácteas, postres de leche, bebidas lácteas y sustitutos lácteos en los que las proteínas de leche representen menos del 35% de las proteínas totales del extracto seco.
 .- Productos de confitería y similares, tales como chocolates, bombones, caramelos, chicles, galletas y helados.
-.- Confituras y similares tales como dulces, jaleas
-y frutas confitadas.
+.- Confituras y similares tales como dulces, jaleas y frutas confitadas.
 .- Azúcar, miel, jarabe.
 .- Bebidas analcohólicas carbonatadas.
-.- Té, café, hierba mate e infusiones de agrado en
-base a hierbas aromáticas.
-.- Especias, condimentos y salsas.
-.- Encurtidos.
+.- Té, café, hierba mate e infusiones de agrado en base a hierbas aromáticas.
+.- Especias, condimentos y salsas. .- Encurtidos.
 .- Farináceos para cóctel.
 .- Frutas procesadas.
 .- Carnes, productos cárnicos, pescados y mariscos.
@@ -85,12 +82,17 @@ Zinc mg 15
 Cobre mg* 2
 Selenio mcg* 70
 Cromo+3 mcg** 35
-1 ER = Equivalente de retinol 2 Expresado como mcg de tocoferol 3 ET = Equivalente de alfa tocoferol 4 EN = Equivalentes de niacina Ref. Directrices del Codex sobre etiquetado
+1 ER = Equivalente de retinol
+2 Expresado como mcg de tocoferol
+3 ET = Equivalente de alfa tocoferol
+4 EN = Equivalentes de niacina
+Ref. Directrices del Codex sobre etiquetado
 nutricional. Rev 1 (1993), excepto en
 aquellos nutrientes que muestran
 asteriscos: *, **
 * Valores RDI, obtenidos de la FDA
 ** Valores de ingesta adecuada, IA
-11º.- Deróganse las resoluciones exentas Nº 1.844/98 y sus modificaciones y Nº 9/96, todas del Ministerio de Salud.
-12º.- Las resoluciones ministeriales a través de las cuales se haya autorizado individualmente el enriquecimiento de determinados productos alimenticios con elementos no contemplados o cuyos porcentajes exceden los márgenes que por este acto administrativo se aprueban, permanecerán en rigor hasta seis meses después de la vigencia de esta resolución, al cabo de los cuales tales productos deberán adecuar sus contenidos en la forma que se indica en los párrafos anteriores.
-13º.- La presente resolución entrará en vigencia 30 días después de su publicación en el Diario Oficial.
+11º.- Establécese el Valor de Referencia Diario (VRD) para consumo de fibra dietética, en 25 gramos diarios.
+12º.- Deróganse las resoluciones exentas Nº 1.844/98 y sus modificaciones y Nº 9/96, todas del Ministerio de Salud.
+13º.- Las resoluciones ministeriales a través de las cuales se haya autorizado individualmente el enriquecimiento de determinados productos alimenticios con elementos no contemplados o cuyos porcentajes exceden los márgenes que por este acto administrativo se aprueban, permanecerán en rigor hasta seis meses después de la vigencia de esta resolución, al cabo de los cuales tales productos deberán adecuar sus contenidos en la forma que se indica en los párrafos anteriores.
+14º.- La presente resolución entrará en vigencia 30 días después de su publicación en el Diario Oficial.
