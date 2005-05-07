@@ -1,0 +1,7 @@
+RECTIFICA DECRETO Nº 398, DE 1998
+Núm. 598 exento.- Santiago, 28 de abril de 2005.- Visto: Lo dispuesto en el artículo 32 Nº8 de la Constitución Política de la República; el D.F.L. Nº5, de 1983; la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº19.492; los D.S.
+Nº355 de 1995, Nº398 de 1998, Nº572 de 2000 y Nº253 de 2002, todos del Ministerio de Economía, Fomento y Reconstrucción; lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en memorándum técnico Amerb Nº 7, de 31 de marzo de 2005; el D.S. Nº19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº520 de 1996 de la Contraloría General de la República.
+Considerando:
+Que el artículo 1º número 1) del D.S. Nº398 de 1998, del Ministerio de Economía, Fomento y Reconstrucción, aprobó el establecimiento de un área de manejo y explotación de recursos bentónicos denominada Chungungo Sector B, en la IV Región, de conformidad con la facultad y el procedimiento establecido en el artículo 48 letra d) de la Ley General de Pesca y Acuicultura;
+Que mediante Informe Técnico contenido en memorándum citado en Visto, la División de Administración Pesquera de la Subsecretaría de Pesca recomienda rectificar las coordenadas geográficas del área de manejo y explotación de recursos bentónicos antes individualizada, con el objeto de regularizar la cartografía base del área, manteniendo su superficie y ubicación.
+Decreto:
