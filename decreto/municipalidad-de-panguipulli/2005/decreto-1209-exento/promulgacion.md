@@ -1,0 +1,1 @@
+Anótese, comuníquese a las entidades públicas, entidades privadas, unidades municipales, y medios de comunicación local, publíquese y archívese.- Alejandro Kohler Vargas, Alcalde.- Juan Angel Eugenin Eugenin, Secretario Municipal.
