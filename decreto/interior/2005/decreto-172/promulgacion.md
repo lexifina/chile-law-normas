@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- José Miguel Insulza Salinas, Ministro del Interior.- Cristián Barros Melet, Ministro de Relaciones Exteriores Subrogante.- Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Carlos Varas González, Subsecretario del Interior Subrogante.
