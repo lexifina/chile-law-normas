@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo Nº135, de Hacienda, de 11 de febrero de 2005, tomado de razón por la Contraloría General de la República con fecha 22 de febrero de 2005, en su parte dispositiva, en el sentido de que el verdadero y real nombre de la Institución beneficiaria es: "Fundación para la Infancia Ronald McDonald" y no como allí erróneamente se expresa.
