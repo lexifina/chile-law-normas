@@ -1,0 +1,2 @@
+Artículo segundo: Sustitúyese el numeral 4 del artículo 12º por el siguiente:
+"4.- Los alumnos con más de tres semestres de permanencia en la carrera deberán acreditar un avance curricular progresivo. Ello implica, salvo que la Universidad haya previsto una exigencia académica mayor, la aprobación de a lo menos un 50% del total de las asignaturas cursadas o créditos inscritos, correspondientes al plan de estudios del año o semestre que el alumno está cursando, según corresponda."
