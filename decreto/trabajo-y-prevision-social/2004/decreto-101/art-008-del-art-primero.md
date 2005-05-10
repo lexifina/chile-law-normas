@@ -1,0 +1,2 @@
+Artículo 8.- La dotación de una nave de pesca estará constituida por el Patrón o Capitán, los oficiales de cubierta y de máquinas, y los tripulantes de cubierta y de máquinas, cuyos contratos de embarco hayan sido registrados ante la Autoridad Marítima.
+El Patrón o Capitán, los oficiales y tripulantes deberán estar en posesión de Título y Matrícula respectivamente, otorgados por la Autoridad Marítima.

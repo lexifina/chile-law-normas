@@ -1,0 +1,1 @@
+Artículo 56.- Los camarotes, entrepuentes y otros lugares de habitabilidad deberán contar con un sistema de ventilación que permita mantener el aire en condiciones atmosféricas y climáticas adecuadas.

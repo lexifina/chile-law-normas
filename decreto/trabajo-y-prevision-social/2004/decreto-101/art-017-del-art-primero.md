@@ -1,0 +1,1 @@
+Artículo 17.- Un miembro de la tripulación, designado por el Patrón o Capitán, y que para el solo efecto del presente reglamento se denominará contramaestre, dirigirá las funciones de los demás tripulantes o marineros, debiendo obrar en todo caso de acuerdo a las órdenes del Patrón o Capitán y oficiales de cubierta.
