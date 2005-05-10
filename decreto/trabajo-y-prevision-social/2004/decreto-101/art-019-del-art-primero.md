@@ -1,0 +1,1 @@
+Artículo 19.- Para los efectos de que los trabajadores a bordo de naves de pesca ejerzan su derecho a descanso contemplado en el artículo 23 del Código del Trabajo, se considerará todo el tiempo que transcurra entre el embarco y el desembarco efectivo.

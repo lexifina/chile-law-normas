@@ -1,0 +1,1 @@
+Artículo 61.- Cualquier miembro de la dotación que detecte una infestación parasitaria o dermatológica entre la dotación, deberá informarlo al Patrón o Capitán con el fin de que éste adopte e inicie los tratamientos adecuados, tanto para el ambiente cuanto para los miembros de la dotación afectados.
