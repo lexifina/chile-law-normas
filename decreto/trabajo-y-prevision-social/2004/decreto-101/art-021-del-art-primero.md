@@ -1,0 +1,1 @@
+Artículo 21.- Por razones de seguridad y de conformidad a la Ley de Navegación, la Autoridad Marítima podrá suspender el zarpe de la nave de pesca o el embarco de parte de su tripulación si ésta no ha efectuado los descansos que le corresponden, previa certificación sobre el particular de la Autoridad Laboral competente.

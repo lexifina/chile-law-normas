@@ -1,0 +1,1 @@
+Artículo 48.- Cuando se utilice gas licuado como combustible para la preparación de alimentos, los cilindros, válvulas y cañerías deberán ser instaladas por personal debidamente calificado por la autoridad competente y bajo normas de seguridad fijadas por ella.

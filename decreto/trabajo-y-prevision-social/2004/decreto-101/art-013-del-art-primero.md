@@ -1,0 +1,1 @@
+Artículo 13.- El Patrón o Capitán deberá estar en posesión del Título respectivo otorgado por la Autoridad Marítima. Deberá observar y hacer cumplir los reglamentos vigentes y ordenanzas de la Autoridad Marítima, las disposiciones legales y reglamentarias, las instrucciones del armador, y las disposiciones contenidas en instrumentos individuales o colectivos de trabajo.

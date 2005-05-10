@@ -1,0 +1,1 @@
+Artículo 64.- La fiscalización y la aplicación de sanciones por infracciones al presente Reglamento, corresponderán a la Dirección del Trabajo y a la Autoridad Marítima de acuerdo con sus respectivas atribuciones y competencias.

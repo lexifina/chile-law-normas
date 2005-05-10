@@ -1,0 +1,1 @@
+Artículo 52.- El Patrón o Capitán tomará todas las medidas necesarias para evitar que quienes padezcan o sean portadores de enfermedades susceptibles de transmitirse a los alimentos realicen labores de preparación o de manipulación de los mismos.

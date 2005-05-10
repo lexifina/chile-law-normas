@@ -1,0 +1,1 @@
+Artículo 24.- La distribución de los puestos de trabajo a bordo deberá efectuarse con arreglo a las atribuciones que otorgan los títulos profesionales y matrículas de oficiales y tripulantes, respectivamente, y a lo establecido en el contrato de embarco y el contrato de trabajo.
