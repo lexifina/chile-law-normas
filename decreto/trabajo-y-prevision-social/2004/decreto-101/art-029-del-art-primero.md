@@ -1,0 +1,1 @@
+Artículo 29.- Los armadores estarán obligados a tomar todas las medidas necesarias para proteger eficazmente la vida y la salud de las dotaciones que se desempeñen a bordo de sus naves, manteniendo las condiciones adecuadas de higiene y seguridad en las faenas, como también los implementos necesarios para prevenir accidentes y enfermedades profesionales.

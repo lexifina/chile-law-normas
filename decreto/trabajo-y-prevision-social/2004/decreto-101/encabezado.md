@@ -1,0 +1,7 @@
+APRUEBA "REGLAMENTO DE TRABAJO A BORDO DE NAVES DE PESCA"
+Núm. 101.- Santiago, 21 de julio de 2004.- Vistos: Lo dispuesto en el decreto supremo Nº214 de 1965 que aprueba el Reglamento para el Trabajo a Bordo de Naves de Pesca; decreto con fuerza de ley Nº1 de 1967, Orgánico del Ministerio del Trabajo y Previsión Social; el D.F.L. Nº292 de 1953, que aprueba la Ley Orgánica de la Dirección General del Territorio Marítimo y la Marina Mercante; el artículo 82 del Código Sanitario; los artículos 65 y 68 de la ley 16.744, Ley de Accidentes del Trabajo y Enfermedades Profesionales; las disposiciones pertinentes del Código del Trabajo, la ley Nº18.892 de 1989, que fija el texto refundido, coordinado y sistematizado de la Ley General de Pesca y Acuicultura y el artículo 32 Nº8 de la Constitución Política de la República. Decreto ley Nº2.222 de 1978, que aprueba la Ley de Navegación.
+Considerando:
+La necesidad de regular el trabajo a bordo de naves de pesca a fin de contar con una normativa reglamentaria acorde a las exigencias del desarrollo y evolución de la actividad pesquera en los últimos años.
+La necesidad de contar con una regulación que sea compatible con lo dispuesto en los artículos 22, 23 y 38 Nº5 del Código del Trabajo.
+El imperativo de regular las condiciones de prevención, higiene y seguridad a bordo de las naves de pesca de una manera educativa que contribuya a mejorar las condiciones trabajo a bordo,
+Decreto:

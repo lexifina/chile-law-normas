@@ -1,0 +1,1 @@
+Artículo segundo: Las disposiciones del "Reglamento de Trabajo a Bordo de Naves de Pesca" que se contienen en el artículo precedente entrarán en vigor a partir del mes subsiguiente al de la publicación en el Diario Oficial de este decreto.
