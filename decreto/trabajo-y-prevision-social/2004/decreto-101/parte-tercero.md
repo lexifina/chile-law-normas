@@ -1,0 +1,1 @@
+Artículo tercero: Las normas contenidas en el "Reglamento de Trabajo a Bordo de Naves de Pesca" que se contienen en el artículo 1º, derogan las disposiciones contenidas en el decreto supremo 214 de 1965 que aprobó el "Reglamento de Trabajo a Bordo de Naves de Pesca".

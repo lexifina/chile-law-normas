@@ -1,0 +1,2 @@
+Artículo 26.- El Patrón o Capitán tomará las medidas adecuadas para mantener una guardia de navegación segura. Durante los períodos en que estén de guardia los oficiales encargados de este servicio, serán responsables de que la nave navegue con seguridad, velando especialmente por que no sufra abordaje ni varada. Lo anterior, sin perjuicio de la responsabilidad del Patrón o Capitán.
+La composición de la guardia será en todo momento suficiente y adecuada a las circunstancias reinantes.

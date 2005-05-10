@@ -1,0 +1,1 @@
+Artículo 47.- Los alimentos deberán ser conservados en un lugar ventilado, el que se mantendrá seco y fresco para evitar su deterioro. En caso necesario, se instalarán refrigeradores u otros medios de almacenamiento de baja temperatura.

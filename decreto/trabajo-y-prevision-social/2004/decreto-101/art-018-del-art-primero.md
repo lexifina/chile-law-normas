@@ -1,0 +1,1 @@
+Artículo 18.- Al solicitar el zarpe de la nave a la Autoridad Marítima todo Patrón o Capitán o, en su caso, el agente general o de naves, deberá presentar el rol de la tripulación de la nave de pesca y los certificados vigentes de ésta.

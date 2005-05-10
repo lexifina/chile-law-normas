@@ -1,0 +1,1 @@
+Artículo 2.- Para los efectos de este Reglamento, se entiende por nave de pesca aquella nave especial, embarcación de más de 50 toneladas de registro grueso o de más de 18 metros de eslora, que autorizada legalmente, se dedique a la extracción o pesca de recursos hidrobiológicos que tienen en el mar su medio natural de vida.
