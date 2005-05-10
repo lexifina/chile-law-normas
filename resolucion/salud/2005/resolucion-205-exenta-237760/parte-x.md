@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº166 de esta Seremi de Salud, de fecha 4 de marzo de 2005, publicada en el Diario Oficial con fecha 15/04/2005, ampliándose en el punto 1.2, el límite Sur del área autorizada en el sector de Puerto Edén hasta el sector de Canal Paso del Abismo, en la Latitud 49°37'00" Sur.
