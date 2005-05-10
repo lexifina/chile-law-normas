@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el D.S. Nº10 (V. y U.), de 2002, en el sentido de agregar el siguiente inciso a su artículo transitorio:
+"Aquellos laboratorios que hasta el 30 de abril de 2005 hubieren presentado al organismo acreditador sus antecedentes completos que cumplan con los requisitos exigidos por éste y se les hubiere notificado fecha para realizar la auditoría correspondiente, podrán inscribirse provisoriamente en el Registro regulado por el presente decreto. Esta inscripción provisoria caducará el 30 de diciembre de 2005.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
