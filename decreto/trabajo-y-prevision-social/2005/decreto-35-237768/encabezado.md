@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO PARA LA APLICACION DE LA ASIGNACION DE ESTIMULO Y DESEMPEÑO ESTABLECIDA EN EL TITULO I DE LA LEY Nº19.994
+Núm. 35.- Santiago, 21 de febrero de 2005.- Vistos: El artículo 32 Nº8 de la Constitución Política de la República, el Título I y los artículos Primero y Segundo Transitorios de la ley Nº19.994.
+Considerando: La necesidad de dotar al Jefe Superior de la Dirección del Trabajo de herramientas destinadas a mejorar la gestión y la calidad de los servicios prestados a los usuarios de dicha entidad en su condición de servicio fiscalizador, contribuyendo a la necesaria descentralización de la gestión e incentivando, además, el cumplimiento de metas institucionales o por equipos de trabajo o considerando ambas modalidades, orientadas a brindar un mejor servicio a las personas,
+Decreto:
+Apruébase el siguiente reglamento para la aplicación de la asignación de estímulo y desempeño, establecida en el Título I y en los artículos Primero y Segundo Transitorios, de la ley Nº19.994.
