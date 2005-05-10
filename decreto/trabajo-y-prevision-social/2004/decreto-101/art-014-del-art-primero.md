@@ -1,0 +1,1 @@
+Artículo 14.- Los oficiales de cubierta serán los encargados de la guardia de navegación y de supervisar las faenas de cubierta. Operarán los sistemas y equipos de maniobras, pesca, navegación y radiocomunicaciones y deberán tener el título correspondiente otorgado por la Autoridad Marítima. Estarán bajo las órdenes directas del Patrón o Capitán.

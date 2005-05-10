@@ -1,0 +1,1 @@
+Artículo 33.- En toda nave de pesca un miembro de la dotación deberá estar en posesión de un certificado vigente que le acredite como encargado de primeros auxilios, otorgado por la autoridad competente.
