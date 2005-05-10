@@ -1,0 +1,2 @@
+Artículo 25.- El servicio de guardia en el puerto deberá realizarse por una dotación de seguridad, según lo que disponga la Capitanía de Puerto respectiva. El Patrón o armador en su caso no podrá destinar a guardia de puerto a un miembro de la dotación que no hubiere hecho uso de sus descansos legales.
+Cuando la nave se encuentre en puerto, la jornada de trabajo de la dotación de seguridad que efectúe el servicio de guardia se regirá por los artículos 22º y 28º del Código del Trabajo y el exceso de la jornada se regirá por el artículo 32º del mismo Código.

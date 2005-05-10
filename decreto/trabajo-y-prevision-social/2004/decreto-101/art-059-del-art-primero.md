@@ -1,0 +1,2 @@
+Artículo 59.- Toda nave de pesca deberá disponer de tantas literas como dotación tenga a bordo, las cuales deberán estar provistas de almohadas, colchones, sábanas, frazadas y demás elementos necesarios, que serán provistos por el armador, en cantidad tal que permita su recambio.
+El mobiliario deberá incluir para cada ocupante un mueble provisto de candado y de una barra con ganchos para colgar ropas.
