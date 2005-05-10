@@ -1,0 +1,1 @@
+Artículo único.- Modifícase la Política de Fomento para la Pequeña y Mediana Minería, aprobado por decreto Nº76 de 24 de julio del 2003, reemplazando en la letra b), inciso 2º, del Nº1, del cápitulo II, el guarismo "50%" por "100%" y agregando, a continuación de la palabra "fondo", la frase "hasta por un máximo de 10 centavos de dólar por libra".
