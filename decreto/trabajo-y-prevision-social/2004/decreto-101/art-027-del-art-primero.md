@@ -1,0 +1,1 @@
+Artículo 27.- El sistema de guardias será tal que la eficiencia del personal asignado a ellas no disminuya por fatiga. Las tareas se organizarán de modo que los que deban tomar la primera guardia al comenzar el viaje y los que deban tomar las siguientes hayan tenido descanso suficiente y estén, por lo demás, en perfectas condiciones de servicio.

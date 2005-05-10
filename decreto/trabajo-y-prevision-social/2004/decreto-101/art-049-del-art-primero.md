@@ -1,0 +1,1 @@
+Artículo 49.- El armador deberá velar porque existan a bordo las vituallas necesarias para la adecuada sustentación de la dotación durante el viaje, considerando las reservas de alimentos y aguada suficiente, los que deberán conservarse de forma tal que puedan ser consumidos sin riesgo para la salud de la dotación.

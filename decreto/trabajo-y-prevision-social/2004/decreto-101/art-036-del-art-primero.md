@@ -1,0 +1,2 @@
+Artículo 36.- Los miembros de la dotación de una nave de pesca estarán organizados para enfrentar emergencias. A cada uno de ellos le estará asignado un puesto y labores que deben asumir ante tales situaciones, los cuales estarán indicados en un cuadro general de zafarranchos, el que permanecerá actualizado y a la vista de ellos.
+El cuadro de zafarranchos indicará claramente el tipo de señales que se utilizarán para alertar a la tripulación, debiendo éstas escucharse en toda la nave.
