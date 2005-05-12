@@ -1,0 +1,3 @@
+FIJA TRAZADOS A LOS SERVICIOS DE LOCOMOCION COLECTIVA RURAL E INTERURBANA AL INTERIOR DE LA ZONA URBANA DE LA COMUNA DE CHILLAN
+Núm. 65 exenta.- Concepción, 5 de abril de 2005.- Visto: Las facultades que me confieren los artículos 53° y 57º del D.S. Nº212/92, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio Nº 1870/12.11.2003 de la I. Municipalidad de Chillán, los Oficios 1150/16.09.2003 y 1384/11.11.2003 ambos de la Prefectura de Carabineros Ñuble Nº 17 y Oficio sin número de la Asociación de Empresarios de Locomoción Colectiva Rural de Ñuble, ingreso Seremitt 46-33/05.03.2004,
+Resuelvo:
