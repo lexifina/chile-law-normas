@@ -1,0 +1,2 @@
+Incorpórese el siguiente inciso al numeral 5 de la resolución Nº 4.780 de fecha 3 de noviembre de 2004, de esta Dirección Nacional:
+No obstante lo anterior, en casos debidamente calificados, tales como vehículos de utilidad pública, cargas perecibles, agotamiento temporal de stock de PPU, el Director Regional o Administrador de Aduana respectivo podrá autorizar, después de la fecha antes señalada, de modo excepcional y por una sola vez, la salida de vehículos amparados por pasavantes sin contar con la PPU a que se refiere la presente resolución.
