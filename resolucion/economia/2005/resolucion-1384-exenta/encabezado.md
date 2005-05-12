@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 180, DE 2005
+Núm. 1.384 exenta.- Valparaíso, 5 de mayo de 2005.- Visto: Lo dispuesto en el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822, Nº 19.849, Nº 19.880; los decretos exentos Nº 1.067 de 2004, Nº 114, Nº 392, Nº 471, todos de 2005, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº 180, Nº 673, Nº 742, Nº 773, Nº 859, Nº1.063, Nº 1.079, Nº 1.246, todas de 2005, de la Subsecretaría de Pesca,
+Resuelvo:
