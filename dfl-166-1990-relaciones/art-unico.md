@@ -73,23 +73,24 @@ Profesionales 10° 2
 Profesional 12° 1
 Técnicos
 --------
-Técnico 12° 1
+Técnico 11° 1
 Administrativos
 ---------------
-Administrativo 16° 1
-Administrativo 17° 1
-Administrativos 18° 2
-Administrativo 19° 1
-Administrativo 20° 1
-Administrativo 21° 1
-Administrativos 23° 2
+Administrativos 15° 2
+Administrativos 16° 2
+Administrativos 17° 2
+Administrativos 18° 1
+Administrativos 19° 1
+Administrativos 21° 1
+Total: 9
 Auxiliares
 ----------
-Auxiliar 19° 1
-Auxiliar 22° 1
-Auxiliares 23° 2
-Auxiliar 24° 1
-Auxiliar 26° 1
+Auxiliares 18° 1
+Auxiliares 20° 1
+Auxiliares 21° 2
+Auxiliares 23° 1
+Auxiliares 25° 1
+Total: 6
 Establécense los siguientes requisitos para el ingreso y promoción en las plantas y cargos que se indican:
 1. Planta de Directivos:
 Título Profesional de una carrera de a lo menos nueve semestres de duración, otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste, y acreditar experiencia en materias de la especialidad.
@@ -97,7 +98,8 @@ Título Profesional de una carrera de a lo menos nueve semestres de duración, o
 Título profesional de una carrera de a lo menos 8 semestres de duración, otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste, y acreditar experiencia en materias de la especialidad.
 Sin perjuicio de lo anterior, un Profesional grado 5° requerirá título de Abogado.
 3. Planta de Técnicos:
-Título de Técnico, otorgado por un Instituto o establecimiento de Educación Superior del Estado o reconocido por éste, de Educación Media Técnico- Profesional del Estado o reconocido por éste.
+Título de Técnico, otorgado por un Instituto o establecimiento de Educación Superior del Estado o reconocido por éste, de Educación Media Técnico-
+Profesional del Estado o reconocido por éste.
 4. Planta de Administrativos:
 Licencia de Educación Media o equivalente.
 5. Planta de Auxiliares:
