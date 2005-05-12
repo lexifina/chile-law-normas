@@ -1,0 +1,3 @@
+MODIFICA LAS PLANTAS Y ESCALAFONES QUE SE INDICAN DEL PERSONAL DE SECRETARIA Y ADMINISTRACION GENERAL DEL MINISTERIO DE RELACIONES EXTERIORES CONTENIDOS EN EL DFL N° 75, DE 1990
+D.F.L. Nº 106.- Santiago, 2 de mayo de 2005.- Vistos: Lo dispuesto en el artículo 61 de la Constitución Política de la República, la facultad que me ha conferido el artículo segundo transitorio de la Ley N° 19.999, los Decretos con Fuerza de Ley N° 161, de 1978; N° 33, de 1979, y N° 75, de 1990, todos del Ministerio de Relaciones Exteriores y el Decreto con Fuerza de Ley N° 36, de 2004, del Ministerio de Hacienda, dicto el siguiente,
+Decreto con fuerza de ley:
