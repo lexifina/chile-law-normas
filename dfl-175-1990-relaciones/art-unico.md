@@ -97,38 +97,40 @@ Profesionales 8° 3
 Profesionales 9° 2
 Profesionales 11° 2
 Profesionales 12° 4
-Profesionales 14° 5
+Profesionales 13° 5
 ----
 17
 ADMINISTRATIVOS
-Administrativo 12° 1
-Administrativo 13° 1
-Administrativos 14° 2
-Administrativos 15° 3
-Administrativos 16° 4
+Administrativos 10° 1
+Administrativos 11° 1
+Administrativos 12° 2
+Administrativos 13° 3
+Administrativos 14° 4
+Administrativos 15° 2
 Administrativos 17° 2
-Administrativos 19° 2
-Administrativo 20° 1
+Administrativos 18° 1
 ----
 16
 AUXILIARES
-Auxiliar 19° 1
-Auxiliar 20° 2
-Auxiliar 21° 3
-Auxiliares 22° 4
+Auxiliares 18° 3
+Auxiliares 19° 3
+Auxiliares 20° 2
+Auxiliares 22° 2
 Auxiliares 23° 2
-Auxiliar 25° 1
+Auxiliares 25° 1
 ----
 13
 Establécense los siguientes requisitos para el ingreso y promoción en las plantas y cargos que se indican:
 1. Planta de Directivos:
 Título profesional de una carrera de a lo menos 9 semestres de duración, otorgado por un establecimiento de Educación Superior del Estado o reconocido por éste y acreditar experiencia en materias de la especialidad.
-2. Planta de Profesionales
-Título profesional de una carrera de a lo menos 8 semestres de duración, otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste, y acreditar experiencia en materias de la especialidad.
-Sin perjuicio de lo anterior, el Profesional grado 5°, requerirá título de Abogado.
-3. Planta de Administrativos
-Licencia de Educación Media o equivalente.
-4. Planta de Auxiliares
-Haber aprobado la Educación Básica.
-El cargo de Auxiliar grado 19°, deberá acreditar una experiencia en materias de la especialidad.
-Los cargos de Auxiliares grados 20°, 22° y dos cargos de auxiliares grado 21°, requerirán de licencia de conducir Clase A, y deberán acreditar una experiencia en materias de la especialidad.
+Planta de Profesionales:
+1. Título profesional de una carrera de a lo menos 8 semestres, otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste; o
+2. Estar designado en un cargo en la Planta de Profesionales, en el carácter de titular a la fecha de publicación de la Ley Nº 19.999.
+3. Para ocupar el cargo de grado 5º se requerirá estar en posesión de título profesional de Abogado.
+Planta de Administrativos:
+1. Licencia de educación media o equivalente y contar con un curso de secretariado u otro que habilite para cumplir funciones administrativas requeridas por la Dirección Nacional de Fronteras y Límites del Estado, de a lo menos 360 horas de duración, debidamente acreditado; o estar designado en un cargo en la Planta de Administrativos, en el carácter de titular, a la fecha de publicación de la Ley Nº 19.999.
+2. Para ocupar los grados 10º y 11º se requerirá contar, además, con uno o más cursos de capacitación que habilite cumplir funciones administrativas requeridas por la Dirección Nacional de Fronteras y Límites del Estado, por un total de 80 horas, o encontrarse designado en un cargo en la Planta de Administrativos en el carácter de titular, a la fecha de publicación de la Ley Nº 19.999.
+Planta de Auxiliares:
+1. Licencia de educación Media o equivalente, o
+2. Estar designado en un cargo en la Planta de Auxiliares, en el carácter de titular, a la fecha de publicación de la ley 19.999.
+3. Para desempeñar funciones de chofer se requerirá adicionalmente estar en posesión de la licencia de conducir profesional correspondiente y acreditar experiencia en materias de la especialidad.
