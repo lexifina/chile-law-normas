@@ -1,0 +1,3 @@
+Artículo único: Mientras los decretos de precios de nudo no establezcan el monto y condiciones de aplicación del recargo por consumo reactivo a que se refiere el numeral 7.6.1 de este decreto, éste se aplicará del siguiente modo:
+La facturación por consumos efectuados en instalaciones cuyo factor de potencia medio mensual sea inferior a 0,93 se recargará en 1% por cada 0,01 en que dicho factor baje de 0,93.
+Cuando no haya medidores permanentemente instalados que permitan determinar el factor de potencia la empresa concesionaria lo determinará. El cliente de peaje de distribución podrá apelar a la Superintendencia, quien resolverá oyendo a las partes.
