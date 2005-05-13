@@ -1,0 +1,2 @@
+Desígnase al abogado don Francisco de Borja Izquierdo Parga, RUT 13.067.416-K, profesional grado 11º EU, a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 1 de mayo de 2005, con jurisdicción en todas las comunas pertenecientes a la IV Región.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías dependientes de la Tesorería Regional de Coquimbo.
