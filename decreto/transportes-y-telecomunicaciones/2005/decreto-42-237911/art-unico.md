@@ -1,0 +1,3 @@
+Artículo único: Reemplázase el número 1º del decreto supremo Nº38 de 1999, del Ministerio de Transportes y Telecomunicaciones por el siguiente:
+"1º.- El proceso de Verificación de Conformidad del decreto supremo Nº165 de 1996, de este Ministerio, respecto del cumplimiento de las normas de emisiones de los decretos supremos números 211 de 1991, 54 de 1994 y 104 de 2000, se realizará de acuerdo a las normas del decreto primeramente referido.
+Para los efectos de este decreto, los resultados de medición corresponderán al resultado de los ensayos aplicando su correspondiente factor de deterioro. Este factor de deterioro no será aplicable a los vehículos regulados en el decreto supremo Nº104 de 2000, del Ministerio de Transportes y Telecomunicaciones".
