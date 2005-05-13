@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fidecap", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de diciembre de 2004 y 14 de abril de 2005, ambas otorgadas en la Notaría Pública de Santiago de don Iván Torrealba Acevedo.
