@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- Las personas que a la fecha de publicación de esta ley posean o tengan armas de fuego inscritas, no estarán sujetas al cumplimiento del requisito establecido en el inciso cuarto del artículo 5º A, que por la presente ley se incorpora a la Ley sobre Control de Armas.
