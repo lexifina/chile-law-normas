@@ -1,0 +1,1 @@
+Artículo 6º transitorio.- Facúltase al Presidente de la República para que, dentro del plazo de ciento ochenta días, contado desde la fecha de publicación de esta ley, fije el texto refundido y actualizado de la ley Nº 17.798, sobre Control de Armas.".
