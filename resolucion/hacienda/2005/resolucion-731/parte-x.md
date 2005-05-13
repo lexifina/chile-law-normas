@@ -1,0 +1,2 @@
+Desígnase a la Abogado doña Alejandra Paola Jara Medina, RUT 12.097.812-8, profesional grado 11º EU, a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 1 de mayo de 2005, con jurisdicción en todas las comunas pertenecientes a la III Región.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías dependientes de la Tesorería Regional de Atacama.
