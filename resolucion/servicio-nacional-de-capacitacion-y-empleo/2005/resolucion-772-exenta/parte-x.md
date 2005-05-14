@@ -21,9 +21,8 @@ Rehue Ltda.
 Limitada.
 78.071.090-K Cecal Consultores Limitada
 78.130.670-3 Bio Infor Limitada
-78.179.710-3 Instituto de Investigación, Desarrollo
-y Capacitación Limitada.
-78.793.240-1 Servicio y Eventos de Capacitación y
-Desarrollo Limitada.
+ELIMINADO
+78.793.240-1 Servicio y Eventos de Capacitación
+y Desarrollo Limitada.
 83.182.000-4 Centro de Formación Técnica
 International House
