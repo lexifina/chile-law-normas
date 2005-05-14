@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el decreto exento Nº 358 de 2005, de este Ministerio, que estableció la cuota total de extracción del recurso Loco Concholepas concholepas de la XII Región para el año 2005, en el sentido de sustituir el guarismo "537.000" por "411.000".
