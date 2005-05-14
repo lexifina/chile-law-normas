@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social y Cultural", que podrá usar también el nombre "O.N.G. Initium", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 3.831-03, con fecha 6 de octubre de 2003, y la escritura pública de fecha 7 de julio de 2004, otorgados ante los Notarios Públicos de Valparaíso, don Manuel Jordán López, el primero, y doña Sonia Ravanal Toro, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
