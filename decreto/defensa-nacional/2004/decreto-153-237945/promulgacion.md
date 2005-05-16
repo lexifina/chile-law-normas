@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, regístrese en el Ministerio de Bienes Nacionales y publíquese en el Diario Oficial.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Michelle Bachelet Jeria, Ministra de Defensa Nacional.- José Miguel Insulza Salinas, Ministro del Interior.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- Jaime Ravinet de la Fuente, Ministro de Vivienda, Urbanismo y Bienes Nacionales.
+Lo que se transcribe para su conocimiento.- Carlos Mackenney Urzúa, Subsecretario de Marina.
