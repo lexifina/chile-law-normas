@@ -1,1 +1,0 @@
-Artículo 15: RECALIFICACION. El Defensor Regional respectivo, en razón de circunstancias especiales debidamente acreditadas, podrá al terminar la prestación, recalificar la situación socioeconómica del beneficiario, en relación al pago del arancel, mediante resolución fundada.

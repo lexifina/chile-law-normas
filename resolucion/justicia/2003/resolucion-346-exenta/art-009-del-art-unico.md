@@ -1,1 +1,0 @@
-Artículo 9: COMUNICACION. Analizados los antecedentes del beneficiario, y establecido por la Defensoría Regional respectiva que le corresponderá quedar afecto al pago del servicio, se le informará de ello en cuanto se dé inicio a las gestiones en su favor, entregándole copia del arancel y de las modalidades de pago del servicio.
