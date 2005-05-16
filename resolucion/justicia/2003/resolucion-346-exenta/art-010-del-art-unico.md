@@ -1,2 +1,0 @@
-Artículo 10: DETERMINACION DEL MONTO DE PAGO DEL BENEFICIARIO. Una vez determinado el Ingreso Individual Ajustado del Beneficiario (IIAB), se identificará el tramo de ingreso individual ajustado (TIIA) que le corresponde y por ende la tasa de copago a la cual quedará afecto.
-Sólo una vez que los servicios finalicen por alguna de las modalidades del artículo 2 o se homologuen conforme al artículo 3 de esta Resolución, se procederá a la determinación del monto sujeto a co-pago.
