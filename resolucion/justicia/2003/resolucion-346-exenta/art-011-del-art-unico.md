@@ -1,2 +1,0 @@
-Artículo 11: NOTIFICACION DE LOS MONTOS. Al momento de finalizar la prestación del servicio de defensa, de acuerdo al artículo 2 o 3 de la presente Resolución, el Defensor Regional respectivo determinará, a través de una resolución, el monto que el beneficiario deberá pagar por el servicio recibido de acuerdo a la tasa de copago aplicada. Tratándose del pago en cuotas, la resolución se dictará al momento de aprobar el convenio respectivo.
-La notificación en uno y otro caso se hará personalmente o por carta certificada al domicilio registrado en la Ficha Unica de Ingreso.
