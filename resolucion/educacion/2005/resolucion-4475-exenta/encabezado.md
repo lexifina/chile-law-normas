@@ -1,0 +1,5 @@
+FIJA LA INTEGRACION DE SALAS DEL CONSEJO DE CALIFICACION CINEMATOGRAFICA PARA EL PERIODO 2005
+Núm. 4.475 exenta.- Santiago, 6 de mayo de 2005.- Considerando:
+Que, el artículo 9º del Reglamento de la ley Nº 19.846, sobre Calificación de la Producción Cinematográfica, aprobado por el decreto supremo Nº 18 de 2003, del Ministerio de Educación, establece que las salas de calificación las conformará anualmente el Presidente del Consejo de Calificación Cinematográfica, previo informe del Secretario. Asimismo, señala que para realizar la integración, se deberá precaver que cada sala esté conformada por profesionales en distintas especialidades.
+Que, al efecto, en Sesión Plenaria del 22 de abril de 2005, del mencionado Consejo, el Secretario Abogado ha evacuado el informe correspondiente, siendo aprobada por su Presidente la integración de las Salas de Calificación para el presente período 2005; y, Visto: Lo dispuesto en las leyes Nºs. 18.956 y 19.846; decreto supremo Nº 18, de 6 de enero de 2003, del Ministerio de Educación; y resolución Nº 520 de 1996, de la Contraloría General de la República,
+Resuelvo:
