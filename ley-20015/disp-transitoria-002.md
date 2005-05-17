@@ -1,0 +1,1 @@
+Artículo segundo.- La relación máxima a que alude el numeral 4 del inciso tercero del artículo 38 ter que se agrega a la ley Nº18.933 será, para el primer decenio contado desde la vigencia de la presente ley, de hasta 9 veces, en el caso de las mujeres, y de hasta 14 veces, en el caso de los hombres.
