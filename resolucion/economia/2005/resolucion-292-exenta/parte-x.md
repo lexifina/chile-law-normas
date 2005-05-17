@@ -20,10 +20,10 @@ presente resolución y el 30 de junio de
 - 61 toneladas a ser capturadas en el período
 comprendido entre el 1º de julio y el 31
 de diciembre de 2005.
-2. Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región: ECONOMIA
-Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 9.326 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 6.965 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº241 de 2005, citado en Visto, y el 31 de julio de 2005.
-- 2.361 toneladas a ser capturadas en el período comprendido entre el 1º de agosto y el 31 de diciembre de 2005.
+2. Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
+Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 4.930 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 3.668 toneladas a ser capturadas en el periodo comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº 241 de 2005, citado en Visto, y el 31 de julio de 2005.
+- 1.262 toneladas a ser capturadas en el periodo comprendido entre el 1º de agosto y el 31 de diciembre de 2005.
 b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Único 10.04.214: 996 toneladas anuales las que se fraccionarán de la siguiente manera:
 - 745 toneladas a ser capturadas en el
 período comprendido entre la fecha de la
@@ -75,8 +75,8 @@ junio de 2005.
 comprendido entre el 1º de julio y el 31 de
 diciembre de 2005.
 2. Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
-Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 13.051 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 10.888 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº241 de 2005, citado en Visto, y el 31 de julio de 2005.
+Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 19.645 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 17.482 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº 241 de 2005, citado en Visto, y el 31 de julio de 2005.
 - 2.163 toneladas a ser capturadas en el período comprendido entre el 1º de agosto y el 31 de diciembre de 2005.
 b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Unico 10.04.214: 1.027 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 822 toneladas a ser capturadas en el período
