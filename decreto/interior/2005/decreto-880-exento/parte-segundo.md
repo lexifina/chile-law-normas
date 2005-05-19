@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento del Ministerio del Interior Nº 287/92, que autorizó el uso y circulación del vehículo placa patente DZ 6912-4, el que fue dado de baja por resolución exenta Nº 219, de 2005, del señor Director del Servicio Electoral.
