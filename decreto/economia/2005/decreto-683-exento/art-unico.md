@@ -1,0 +1,1 @@
+Artículo único.- Suspéndase la recepción de solicitudes y el otorgamiento de nuevas autorizaciones de pesca, referidas a la unidad de pesquería de la especie Langostino colorado (Pleuroncodes monodon) individualizada en el D.S. Nº 245 de 2000, del Ministerio de Economía, Fomento y Reconstrucción, por el lapso de un año, contado desde el 28 de mayo de 2005.
