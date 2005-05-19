@@ -1,0 +1,3 @@
+PONE TERMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DE SERVICIO DE SALUD DE MAGALLANES
+Núm. 21.- Santiago, 14 de marzo de 2005.- Visto: Ordinario Nº 726, del 16 de marzo de 2005, del Director del Servicio de Salud de Magallanes; lo dispuesto en el artículo 75 de la ley 18.834; lo establecido en el artículo 18º del decreto supremo Nº 42, de 1986, del Ministerio de Salud, y lo señalado en el Nº I., 22 del artículo 1º del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24, 32, Nº 8 y Nº 12 y 35º de la Constitución Política de la República de Chile,
+Decreto:
