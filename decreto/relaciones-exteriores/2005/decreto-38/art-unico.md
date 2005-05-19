@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el Convenio de Estocolmo sobre Contaminantes Orgánicos Persistentes y sus Anexos A, B, C, D, E y F, suscritos el 22 de mayo de 2001; cúmplanse y llévense a efecto como Ley y publíquese copia autorizada de su texto en el Diario Oficial.
