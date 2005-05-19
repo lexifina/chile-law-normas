@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo sobre los Privilegios e Inmunidades de la Autoridad Internacional de los Fondos Marinos, adoptado en Kingston, Jamaica, el 27 de marzo de 1998; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
