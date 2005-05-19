@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tercer Protocolo Adicional al Tratado de Libre Comercio, suscrito entre el Gobierno de la República de Chile y el Gobierno de Canadá el 8 de noviembre de 2004 por el cual se enmienda la Lista de Desgravación Arancelaria de Chile; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
