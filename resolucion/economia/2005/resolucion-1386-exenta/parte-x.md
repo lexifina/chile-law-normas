@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.386 de 6 de mayo de 2005 de esta Subsecretaría, autorízase a COMPAÑIA PESQUERA CAMANCHACA S.A., para ampliar actividades pesqueras extractivas con la nave "Ralun", en el área marítima correspondiente a la I y II regiones, por fuera del área de reserva artesanal, donde poderá capturar, con cerco: Pampanito.
