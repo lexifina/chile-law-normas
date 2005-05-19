@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Protocolo relativo a las Inmunidades del Banco de Pagos Internacionales, adoptado el 30 de julio de 1936, en Bruselas, Bélgica, y suscrito por la República de Chile el 2 de septiembre de 2003; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
