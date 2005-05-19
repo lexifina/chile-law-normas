@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.371 de 5 de mayo de 2005 de esta Subsecretaría, autorízase a COMPAÑIA PESQUERA CAMANCHACA S.A., para ampliar actividades pesqueras extractivas con la nave "Atacama II", en el área marítima correspondiente a la I y II Regiones, por fuera del área de reserva artesanal, donde podrá capturar con cerco: Pampanito.
