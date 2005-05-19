@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.343 de 5 de mayo de 2005 de esta Subsecretaría, autorízase a COMPAÑIA PESQUERA CAMANCHACA S.A., para ampliar actividades pesqueras extractivas con la nave "Costa Grande 4", en el área marítima correspondiente a la I y II Regiones, por fuera del área de reserva artesanal, donde podrá capturar, con cerco: Pampanito.
