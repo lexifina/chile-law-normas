@@ -1,0 +1,1 @@
+Apruébase el texto del documento denominado "Respuestas a las consultas, aclaraciones y modificaciones a las bases", correspondiente a las Bases de Licitación Pública de Taxis Básicos, Taxis Ejecutivos y Taxis Turismo en Vías de la Región Metropolitana, 2005, el que se adjunta y forma parte integrante de la presente resolución.
