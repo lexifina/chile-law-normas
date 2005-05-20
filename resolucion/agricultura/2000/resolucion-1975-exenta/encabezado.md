@@ -1,5 +1,4 @@
 APRUEBA REGLAMENTO ESPECIFICO PARA LA ACREDITACION DE EMPRESAS DE TRATAMIENTO CUARENTENARIO Y FIJA PLAZO QUE SEÑALA
-(Resolución)
 Núm. 1.975 exenta.- Santiago, 4 de agosto de 2000.- Vistos: La ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero, de 1989, modificada por ley Nº 19.283 de 1994; el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola; la resolución exenta del Servicio Agrícola y Ganadero Nº 3.142 de 29 de septiembre de 1998, que aprueba el Reglamento General del Sistema Nacional de Acreditación de Terceros; y,
 Considerando:
 1. Que es función del Servicio evitar la introducción al país de las plagas de los vegetales que puedan ser transportadas en material que porten pasajeros y tripulantes, medios de transporte y cargas comerciales provenientes del extranjero.
