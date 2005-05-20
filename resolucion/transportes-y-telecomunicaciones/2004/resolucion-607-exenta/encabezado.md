@@ -1,0 +1,4 @@
+AUTORIZA FUNCIONAMIENTO DE TERMINAL DE BUSES PARA SERVICIO NO URBANO EN CIUDAD DE CURICO
+Núm. 607 exenta.- 20 de diciembre de 2004.- Visto: Lo dispuesto en el DS Nº 94/84, y por la resolución Nº 12/87, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Acta de Recepción Definitiva de Obras de Edificación Nº 234 de fecha 02.12.2004, y el Certificado de Recepción Definitiva de Obras de Edificación Nº 234 de 02.12.2004, ambos emitidos por la I. Municipalidad de Curicó.
+Considerando: Que corresponde emitir un pronunciamiento acerca de si se aprueba el funcionamiento de un terminal de servicios no urbano de buses de propiedad de Empresa de Ferrocarriles del Estado, RUT 61.216.000-7, quien arrienda este mismo al Sindicato de Trabajadores Independientes Taxis Colectivos, Mini Buses, Buses "Aquelarre" representado por el Sr. Daniel Enrique Quiñones Guerra RUT 4.952.538-9,
+Resuelvo:
