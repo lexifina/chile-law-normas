@@ -1,0 +1,5 @@
+Artículo único. Modifícase el decreto exento Nº 1.020 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la fracción de la cuota global anual de captura de Merluza común (Merluccius gayi) autorizada a ser extraída por la flota artesanal, se redistribuirá de la siguiente manera:
+a) En el artículo 1º Nº 2) inciso 1º, en el sentido de señalar que la fracción ascendente a 9.370 toneladas autorizada a ser extraída a partir del mes de mayo, se disminuirá a 9.330 toneladas las cuales podrán ser extraídas a partir del mes de septiembre.
+b) En el artículo 1º Nº 2) inciso 2º letra g), en el sentido de señalar que la fracción asignada a ser extraída por la flota artesanal en el área marítima comprendida entre el límite norte de la X Región y el paralelo 41º28,6' L.S., ascenderá a 63,160 toneladas, las que se fraccionarán de la siguiente manera:
+1,930 toneladas mensuales para el período enero-marzo;
+21,930 toneladas para el mes de abril; 4,430 toneladas mensuales para el período mayo - diciembre.
