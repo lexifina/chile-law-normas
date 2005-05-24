@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Teléfono de la Esperanza", que podrá usar también el nombre "O.N.G. Teléfono de la Esperanza", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 155, con fecha 25 de enero de 2002 y las escrituras públicas de fechas 29 de mayo y 5 de junio de 2003, otorgados en la Notaría Pública de Chillán, de don Manuel Bravo Bravo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
