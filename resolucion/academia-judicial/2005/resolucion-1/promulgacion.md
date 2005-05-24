@@ -1,0 +1,1 @@
+Lo que se transcribe para su conocimiento.- Sr. Ricardo Gálvez B., Sr. Luis Bates H., Sra. Mónica Maldonado C., Sr. Gonzalo Morales H., Sr. Mario Gómez M., Sr. Sergio Urrejola M., Sr. Miguel Luis Amunátegui M.
