@@ -1,0 +1,3 @@
+Aprobar la modificación del artículo 35º inciso 1º del Reglamento General de la Academia Judicial, en los términos que se indican a continuación y disponer su publicación en el Diario Oficial:
+Sustitúyese el inciso 1º del artículo 35º del Reglamento de la Academia Judicial por el siguiente:
+"Los postulantes que no fueren seleccionados podrán presentarse a las futuras convocatorias, debiendo, en tal caso, rendir nuevamente los exámenes que la Academia determine. Sin perjuicio de lo anterior, el postulante que hubiere rendido los exámenes de conocimientos y/o psicológicos en dos procesos de selección, sean consecutivos o no, en un año calendario, sólo podrá volver a postular al año subsiguiente".
