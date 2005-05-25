@@ -1,1 +1,0 @@
-Por resolución exenta Nº 580, de 2 de marzo de 2005, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 201031012 presentada por NOVAMAR S.A., para instalar y operar un centro de cultivo ubicado en Bahía Salado, sector Caleta de Las Losas, III Región.
