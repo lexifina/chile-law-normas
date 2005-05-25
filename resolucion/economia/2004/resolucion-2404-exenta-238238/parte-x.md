@@ -1,0 +1,3 @@
+I.- Autorízase como Organismo de Inspección de Instalaciones de Gas a la sociedad Gamboa y Compañía Ltda. Rut 78.867.720-0, domiciliada en 6 Norte Nº 690 comuna de Talca representada legalmente por el Sr. Domingo Herrera Sánchez, Rut 6.538.232-6 para que mediante la normativa vigente certifique instalaciones de gas hasta el 26 de abril de 2007.
+II.- La entidad autorizada deberá dar cumplimiento a todas las disposiciones de la R.E. Nº 489/99 y sus modificaciones, en especial a lo establecido por el punto 3.3.3. de la R.E. Nº 1.073 del 12 de julio de 2002 "Incompatibilidad de las Entidades de Certificación de Instalaciones Interiores de Gas".
+III.- La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial, por cuenta del interesado.
