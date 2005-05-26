@@ -1,0 +1,1 @@
+Por decreto exento Nº303 de fecha 30 de marzo de 2005, del Ministerio de Educación, se reemplazan a contar del año 2005, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Firenze, que fueran aprobadas por decreto exento de Educación Nº226 de fecha 10 de septiembre de 1990.
