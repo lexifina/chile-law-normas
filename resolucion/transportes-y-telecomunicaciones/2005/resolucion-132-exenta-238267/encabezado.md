@@ -1,0 +1,8 @@
+SUSPENDE AUTORIZACION A MUNICIPALIDAD DE LONQUIMAY PARA OTORGAR LICENCIAS DE CONDUCTOR Y FUNCIONAMIENTO DE GABINETE PSICOTECNICO, POR RAZONES QUE INDICA
+Núm. 132 exenta.- Temuco, 11 de mayo de 2005.- Vistos: Lo dispuesto en el artículo 9º de la ley 18.290, de Tránsito; el DS Nº 97/85 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, resolución exenta Nº 450/2004, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la IX Región de la Araucanía.
+Considerando:
+a) Que, mediante resolución exenta Nº 450, de fecha 27 de septiembre de 2004, de esta Secretaría Regional Ministerial, se aprobó el Gabinete Psicotécnico y se autorizó a la Municipalidad de Lonquimay para otorgar licencias de conductor.
+b) Que, con fecha 2 de febrero de 2005, personal fiscalizador de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones, efectuó una inspección a la Dirección de Tránsito y Transporte Público de la Municipalidad de Lonquimay, verificando que dicho Gabinete no cuenta con un examinador práctico.
+c) Que, en el numeral 3º del Resuelvo, de la resolución exenta Nº 450/2004, se deja claramente establecido que la falta de algunos de los requisitos que hicieron posible la autorización a la citada Municipalidad, implicará la suspensión del otorgamiento de licencias de conductor.
+d) Que, mediante oficio Nº 109, de fecha 17.02.05, el Sr. Alcalde de la Municipalidad de Lonquimay informa a esta Seremitt que: "Deberá paralizar temporalmente el Gabinete Psicotécnico, por no contar en este momento con un examinador práctico...", señalando además que tal medida se hará efectiva a contar del 1º de marzo de 2005,
+Resuelvo:
