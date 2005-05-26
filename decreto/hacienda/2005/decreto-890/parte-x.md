@@ -1,0 +1,2 @@
+Desígnase al abogado don Jaime Andrés González Orrico, RUT 14.108.558-1, Profesional grado 11º EU., a contrata, para que ejerza la función de abogado del Servicio de Tesorerías a contar del 1 de mayo de 2005, con jurisdicción en todas las comunas de la VIII Región, con asiento en la Tesorería Provincial de Ñuble.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional VIII Región.
