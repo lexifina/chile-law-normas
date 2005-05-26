@@ -1,0 +1,2 @@
+Artículo primero: Declárase Duelo Nacional, en todo el territorio de la República, durante tres días a contar del 21 de mayo de 2005, con motivo del fallecimiento del personal del Ejército de Chile caído en la localidad de Antuco.
+Durante estos días se izará el Pabellón Nacional a media asta en las sedes de Gobierno y en las oficinas y reparticiones públicas y en las Unidades de las Fuerzas Armadas y de Orden y Seguridad Pública, y se suspenderán los actos y ceremonias de Gobierno que revistan el carácter de festejo.
