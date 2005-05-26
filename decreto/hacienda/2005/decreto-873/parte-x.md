@@ -1,0 +1,2 @@
+Desígnase a la abogado doña Andrea Carolina Arévalo Pomodoro, RUT 13.194.011-4, Profesional grado 11º EU., a contrata, para que ejerza la función de abogado del Servicio de Tesorerías a contar del 1 de mayo de 2005, con jurisdicción en todas las comunas de la Región Metropolitana.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional Metropolitana.
