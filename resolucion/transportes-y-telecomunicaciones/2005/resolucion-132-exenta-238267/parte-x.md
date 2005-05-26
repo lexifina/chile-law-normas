@@ -1,0 +1,3 @@
+1º Suspéndase la autorización dada a la Municipalidad de Lonquimay, mediante resolución exenta Nº 450 de fecha 27 de septiembre de 2004, de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones, para otorgar licencias de conductor.
+2º Suspéndase el funcionamiento del Gabinete Psicotécnico de la Municipalidad de Lonquimay, aprobado en su oportunidad por resolución exenta Nº 450/2004, de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones.
+3º Las suspensiones señaladas en los numerales precedentes, regirán a contar de la fecha de publicación en el Diario Oficial de la presente resolución exenta.
