@@ -1,0 +1,2 @@
+1º.- Déjase sin efecto, a contar del 13 de mayo de 2005, la prohibición de circulación de vehículos de carga, dispuesta por resoluciones exentas señaladas en Visto, por término de los trabajos correspondientes a la etapa de pavimentación interior del Túnel Las Raíces.
+2º.- Rija la presente resolución desde la fecha de su dictación sin necesidad de esperar su completa tramitación, por razones de buen servicio.
