@@ -1,5 +1,0 @@
-1º.- Prohíbese la circulación de vehículos de carga de 2 ejes o superior cuyo peso bruto vehicular sea igual o superior a 15.000 Kg., además de la circulación de cualquier camión que transite con carga peligrosa o sustancias peligrosas en la Ruta R-89, entre la Ruta R-95 Camino a Icalma y el Túnel Las Raíces, mientras duren las obras a que se refiere el considerando 2º de esta resolución, vehículos que deberán utilizar como vía alternativa el Paso Cardenal Samoré.
-2º.- La implementación práctica de esta medida será sometida a evaluaciones técnicas periódicas que permitan su mayor y más eficaz control, a fin de efectuar, si fuere pertinente, las correcciones que eventualmente resulten necesarias.
-3º.- Se permitirá el tránsito por la Cuesta Las Raíces de camiones menores que transporten gas y combustible para abastecimiento de la comuna de Lonquimay, previa coordinación con Carabineros de Chile y en horarios diurnos.
-4º.- Corresponderá a la Dirección de Vialidad la instalación de la señalización correspondiente.
-5º.- Carabineros de Chile, inspectores fiscales y municipales fiscalizarán el cumplimiento de la presente resolución.
