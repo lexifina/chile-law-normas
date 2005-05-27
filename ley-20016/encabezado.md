@@ -1,0 +1,4 @@
+LEY NUM. 20.016
+MODIFICA NORMAS DEL DECRETO CON FUERZA DE LEY Nº 458, DE 1975, LEY GENERAL DE URBANISMO Y CONSTRUCCIONES, RELATIVAS A LA CALIDAD DE LA CONSTRUCCION
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
