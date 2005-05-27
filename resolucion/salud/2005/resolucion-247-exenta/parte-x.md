@@ -1,0 +1,1 @@
+Corrígese la numeración del articulado del decreto supremo Nº 158 de 2004, del Ministerio de Salud, que aprueba el Reglamento sobre Notificación de Enfermedades Transmisibles de Declaración Obligatoria, sustituyéndose los números de sus dos últimos artículos por los números 13 y 14.
