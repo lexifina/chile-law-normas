@@ -1,0 +1,2 @@
+Anótese, publíquese en el Diario Oficial y notifíquese al Presidente del Directorio del CDEC-SING, al Presidente del Directorio del CDEC-SIC, a la Comisión Nacional de Energía y a la Superintendencia de Electricidad y Combustibles.- Felipe Sandoval Precht, Ministro de Economía, Fomento y Reconstrucción (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Carlos Alvarez Voullieme, Subsecretario de Economía, Fomento y Reconstrucción.
