@@ -1,0 +1,1 @@
+Artículo transitorio.- La "Norma Técnica de Seguridad y Calidad de Servicio" aprobada por la presente resolución entrará en vigencia 3 días después de la publicación de esta resolución en el Diario Oficial, sin perjuicio de las disposiciones transitorias que aquella incluye.
