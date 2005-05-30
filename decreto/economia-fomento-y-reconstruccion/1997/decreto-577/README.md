@@ -1,6 +1,6 @@
 # Decreto 577 de 1997, Ministerio de Economía, Fomento y Reconstrucción: DECLARA A LA UNIDAD DE PESQUERIA DE LA ESPECIE RAYA VOLANTIN EN ESTADO Y REGIMEN DE PLENA EXPLOTACION. DEJA SIN EFECTO DECRETO QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=77294&idVersion=2004-07-09>
-- Date: 2004-07-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de julio de 2004 (2004-07-09))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=77294&idVersion=2005-05-30>
+- Date: 2005-05-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de mayo de 2005 (2005-05-30))
 - Text layer: html
 - Units: 3
