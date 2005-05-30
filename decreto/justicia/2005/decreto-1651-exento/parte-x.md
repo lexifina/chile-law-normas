@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo y Conservación de Mamíferos Acuáticos", que podrá usar también el nombre "O.N.G. Centro de Conservación Cetácea", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 166, con fecha 20 de agosto de 2004, ante la Notario Público de Santiago doña Margarita Moreno Zambrano, suplente del titular don Eduardo Avello Concha.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
