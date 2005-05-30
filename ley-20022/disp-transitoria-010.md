@@ -1,0 +1,1 @@
+Artículo décimo.- El mayor gasto que represente la aplicación de esta ley en el primer año de su vigencia se financiará con cargo a los presupuestos de los Ministerios de Justicia y de Trabajo y Previsión Social.".
