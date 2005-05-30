@@ -1,0 +1,4 @@
+Artículo único.- Modifícase el reglamento particular del Servicio de Bienestar de los Funcionarios del Gobierno Regional del Maule, aprobado por D.S. Nº 38 de 2001, del Ministerio del Trabajo y Previsión Social, en los siguientes términos:
+En el título III "Del Financiamiento" , "Artículo 6º sustitúyense las letras a) y c) por las siguientes":
+"a) Con una cuota de incorporación cuyo monto fijará el Consejo Administrativo la cual no podrá ser superior al 4% de la remuneración mensual imponible para pensiones de los funcionarios activos y del 1,5% de la pensión en el caso de los pensionados".
+"c) Con el aporte mensual de sus afiliados pensionados que no exceda del 0,5% de sus pensiones, debiendo aportar además el afiliado pasivo, el monto que corresponda, igualando la cuota mensual que la Institución Empleadora contempla para cada afiliado activo".
