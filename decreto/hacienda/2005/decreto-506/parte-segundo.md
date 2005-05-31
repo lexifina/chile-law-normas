@@ -1,0 +1,1 @@
+Segundo.- Desígnase en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de San Miguel, a don Boris Eduardo Rodríguez Aguilera, RUT.Nº5.541.055-0, como suplente del primer Representante del Presidente de la República, en reemplazo de don Enrique Traverso Fulle.
