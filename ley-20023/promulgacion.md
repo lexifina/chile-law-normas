@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del artículo 82 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 16 de mayo de 2005.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Yerko Ljubetic Godoy, Ministro del Trabajo y Previsión Social.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Luis Bates Hidalgo, Ministro de Justicia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Edgard Faure Bastías, Subsecretario de Previsión Social Subrogante.
