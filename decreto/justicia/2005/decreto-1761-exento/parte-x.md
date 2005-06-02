@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Estudios de Transformaciones Sociales", que podrá usar también el nombre "O.N.G. Centro de Estudios de Transformaciones Sociales (CETS)", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 589, con fecha 18 de octubre de 2004, y la escritura pública de fecha 7 de febrero de 2005, ambos otorgados en la Notaría Pública de Concepción de don Jorge Condeza Vaccaro.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
