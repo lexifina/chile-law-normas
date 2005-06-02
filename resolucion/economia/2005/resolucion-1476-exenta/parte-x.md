@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.476, de 18 de mayo de 2005, de esta Subsecretaría, autorízase a COMPAÑIA PESQUERA CAMANCHACA S.A. para ampliar actividades pesqueras extractivas con la nave "Oficina San José" en el área marítima correspondiente a la I y II Regiones, por fuera del área de reserva artesanal, donde podrá capturar, con cerco: Pampanito.
