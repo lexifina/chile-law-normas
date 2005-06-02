@@ -1,0 +1,1 @@
+Por resolución exenta Nº1.361, de 5 de mayo de 2005, de esta Subsecretaría, autorízase a CONSERVERA SACRAMENTO S.A. para ampliar actividades pesqueras de transformación en orden a incorporar a la planta ubicada en Eulogio Goycolea Nº720, Calbuco, X Región, en la línea de proceso de Conserva, los recursos hidrobiológicos indicados en la resolución extractada.
