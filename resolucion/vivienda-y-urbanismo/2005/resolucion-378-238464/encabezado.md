@@ -1,0 +1,4 @@
+DETERMINA PROCEDIMIENTO PARA OPERAR EN EL SISTEMA DE SUBSIDIO HABITACIONAL RURAL, REGULADO POR DS Nº 117, DE 2002, EN LA ALTERNATIVA DE POSTULACION A AMPLIACIONES EN CASO DE HACINAMIENTO, CONTEMPLADA EN SU TITULO III
+Santiago, 18 de mayo de 2005.- Hoy se resolvió lo que sigue:
+Núm. 378.- Visto: El DS Nº 117 (V. y U.), de 2002 y sus modificaciones, que reglamenta el Sistema de Subsidio Habitacional Rural, y en especial lo previsto en la letra c) del artículo 38 de su Título III, y Considerando: La conveniencia de determinar los procedimientos que permitan calificar hacinamiento en las postulaciones a la modalidad de ampliaciones en caso de hacinamiento del Título III de la postulación individual o colectiva para el mejoramiento de la vivienda rural existente, del Sistema de Subsidio Habitacional Rural, regulado por DS Nº 117 (V. y U.), de 2002, dicto la siguiente,
+Resolución:
