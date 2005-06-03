@@ -1,0 +1,1 @@
+En los autos Rol NC Nº65-05, caratulados "Consulta de la Fiscalía Nacional Económica sobre aplicación del Dictamen Nº1.014 de la Comisión Preventiva Central", el Tribunal, con fecha cuatro de mayo de dos mil cinco, ha ordenado publicar la siguiente resolución:
