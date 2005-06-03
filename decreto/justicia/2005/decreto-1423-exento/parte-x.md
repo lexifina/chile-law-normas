@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Comunica", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de octubre de 2003, 1 de octubre de 2004 y 10 de enero de 2005, otorgadas en las notarías públicas de Santiago, de doña Nancy de la Fuente Hernández, la primera y la segunda, y de don Andrés Rubio Flores, la tercera.
