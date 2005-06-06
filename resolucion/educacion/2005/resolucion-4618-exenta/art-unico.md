@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador a don Carlos Remigio Cardoen Cornejo por su relevante actividad en las áreas del patrimonio cultural y educacional en nuestro país y en especial en la zona de Colchagua.
