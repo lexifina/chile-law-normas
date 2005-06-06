@@ -1,0 +1,1 @@
+Artículo tercero: Fíjase como texto refundido, sistematizado y coordinado de la resolución Nº 210 de 1988 de este Servicio Nacional, que establece categorías de contravenciones al Reglamento de Seguridad Minera y señala multas, el siguiente:
