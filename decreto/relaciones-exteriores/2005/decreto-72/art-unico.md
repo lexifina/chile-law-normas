@@ -1,0 +1,1 @@
+Artículo único:- Promúlguese el Acuerdo Básico de Cooperación Técnica, Científica y Tecnológica, suscrito entre el Gobierno de la República de Chile y el Gobierno de Rumanía el 20 de noviembre de 1998; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
