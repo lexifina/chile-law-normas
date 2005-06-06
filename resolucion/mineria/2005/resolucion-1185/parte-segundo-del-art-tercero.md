@@ -1,0 +1,1 @@
+Segundo: Se considerarán contravenciones gravísimas aquellas que en general entraban o paralizan la ejecución de las tareas del Servicio, el incumplimiento de las resoluciones que imponen sanciones de cierre, o aquellas que pongan en inminente peligro la vida de los trabajadores.
