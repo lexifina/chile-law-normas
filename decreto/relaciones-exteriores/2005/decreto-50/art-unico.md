@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto del Gobierno de Chile, denominado "Foro Iberoamericano sobre Acceso a la Justicia", suscrito con fechas 1 y 16 de febrero de 2005; cúmplase y publíquese en la forma establecida en la ley Nº18.158.
