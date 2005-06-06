@@ -1,0 +1,1 @@
+Artículo único: Promulga el Acta de Corrección de Errores del Acuerdo por el que se establece una Asociación entre la República de Chile, por una parte, y la Comunidad Europea y sus Estados Miembros, por la otra, de 2002, elaborada en Bruselas, Bélgica, el 4 de noviembre de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
