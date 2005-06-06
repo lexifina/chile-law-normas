@@ -189,7 +189,8 @@ b) transferencia de tecnología;
 c) estudios de diagnóstico, análisis comparativos y ejecución de programas por instituciones de ambas Partes;
 d) participación de operadores privados y públicos de ambas regiones en proyectos de desarrollo tecnológico e infraestructuras comunes, incluidas las redes con otros países de la región;
 e) celebración de acuerdos específicos en ámbitos clave de interés mutuo, cuando proceda; y
-f) asistencia a las instituciones chilenas encargadas de los temas energéticos y de la formulación de la política energética.
+f) asistencia a las instituciones chilenas
+encargadas de los temas energéticos y de la formulación de la política energética.
 ARTICULO 23
 Transporte
 1. La cooperación se concentrará, en particular, en la reestructuración y modernización de los sistemas de transporte de Chile, en la mejora de la circulación de personas y mercancías y en un mejor acceso a los mercados del transporte urbano, aéreo, marítimo, ferroviario y por carretera, mediante una mejor gestión operativa y administrativa del transporte y la promoción de normas de operación.
@@ -501,7 +502,7 @@ Disposiciones generales
 ARTICULO 58
 Ambito de aplicación
 1. Las disposiciones del presente Capítulo relativas a la eliminación de los derechos de aduana (o aranceles aduaneros) sobre las importaciones se aplicarán a los productos originarios de una de las Partes exportados a la otra Parte. A efectos del presente Capítulo, "originario" significa que cumple con las reglas de origen establecidas en el Anexo III.
-2. Las disposiciones del presente Capítulo relativas a la eliminación de los derechos de aduana sobre las exportaciones se aplicarán a los productos originarios de una de las Partes exportados a la otra Parte.
+2. Las disposiciones del presente Capítulo relativas a la eliminación de los derechos de aduana sobre las exportaciones se aplicarán a los productos de una de las Partes exportados a la otra Parte.
 ARTICULO 59
 Derechos de aduana/aranceles aduaneros
 Un derecho de aduana/arancel aduanero incluye cualquier impuesto o carga de cualquier tipo aplicado en relación con la importación o la exportación de una mercancía, incluyendo cualquier forma de sobretasa o carga adicional en relación con tal importación o exportación, pero no incluye:
@@ -1864,7 +1865,7 @@ Firma ilegible
 Timbre: Consejo de la Unión Europea - Secretaría General
 ARTICULO 40
 Disposición transitoria para las mercancías en tránsito o depósito
-Las disposiciones del presente Acuerdo podrán ser aplicadas a las mercancías que cumplan con las disposiciones de este Anexo y que, a la fecha de entrada en vigor del presente Acuerdo, se encuentren en tránsito o almacenadas temporalmente en depósito aduanero o en zonas francas dentro de la Comunidad o de Chile, a reserva de la presentación a las autoridades aduaneras del país importador, dentro de los cuatro meses siguientes a dicha fecha, de un certificado de circulación EIJR. 1 expedido con posterioridad por las autoridades aduaneras o las autoridades gubernamentales competentes del país exportador, junto con los documentos que demuestren que las mercancías han sido transportadas directamente de conformidad con lo dispuesto en el artículo 12.
+Las disposiciones del presente Acuerdo podrán ser aplicadas a las mercancías que cumplan con las disposiciones de este Anexo y que, a la fecha de entrada en vigor del presente Acuerdo, se encuentren en tránsito o almacenadas temporalmente en depósito aduanero o en zonas francas, dentro de la Comunidad o de Chile a reserva de la presentación a las autoridades aduaneras del país importador, dentro de los cuatro meses siguientes a dicha fecha, de un certificado de circulación EUR.1 expedido con posterioridad por las autoridades aduaneras o las autoridades gubernamentales competentes del país exportador, junto con los documentos que demuestren que las mercancías han sido transportadas directamente de conformidad con lo dispuesto en el artículo 12.
 Certified True Copy
 Santiago, 22 de enero de 2003.- Conforme con su original, Carlos Portales Cifuentes, Embajador, Subsecretario de Relaciones Exteriores Subrogante.
 MISION DE CHILE ANTE LA UNION EUROPEA
