@@ -1,0 +1,1 @@
+1. Toda planta faenadora de carnes de exportación inscrita en el Servicio Agrícola y Ganadero deberá contar con inspector permanente del Servicio. Las plantas que a esta fecha no cuenten con dicha inspección, tendrán un plazo de 60 días para cumplir el requisito referido.
