@@ -1,0 +1,1 @@
+Traspásase al Ministerio de Obras Públicas, Transportes y Telecomunicaciones las funciones, obligaciones y responsabilidades derivadas de la aplicación de la ley 19.525, en cuanto a la planificación, estudio, proyección, construcción, reparación, mantención y mejoramiento de la red primaria del sistema de evacuación y drenaje de aguas lluvia existente en la comuna de Valparaíso.
