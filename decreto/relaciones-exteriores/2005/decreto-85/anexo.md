@@ -1,0 +1,14 @@
+El Ministerio de Relaciones Exteriores de Chile saluda atentamente a la Honorable Embajada de la República de Corea, y tiene el honor de referirse al Acuerdo de Libre Comercio entre la República de Corea y la República de Chile, firmado el 15 de febrero de 2003.
+Un examen del texto en español del Acuerdo revela que el uso de la palabra "importador" en la primera línea del párrafo 5 del artículo 5.4 (obligaciones respecto de las exportaciones) no es consistente con el lenguaje de los textos en Inglés y en Coreano, en los que se utiliza la palabra "exportador". El Gobierno de la República de Chile estima que el uso de la palabra "importador" constituye un error y que debe ser substituido.
+En el particular, el Ministerio tiene el honor de proponer que la palabra "importador" sea substituida por "exportador", y que el texto en español se estime corregido de la siguiente forma:
+"5. Cada Parte dispondrá que un exportador o productor localizado en su territorio que llene y firme un certificado o declaración de origen conserve en dicho territorio, por un período de cinco años a contar de la fecha de la firma del certificado o declaración de origen o por un plazo mayor que pudiere establecer la Parte, los registros relativos al origen del bien respecto del cual se solicitó trato arancelario preferencial en el territorio de la otra Parte, incluyendo los referentes a:
+(a) la adquisición, los costos, el valor y el pago del bien que se exporta de su territorio;
+(b) la adquisición, los costos, el valor y el pago de todos los materiales, incluyendo los materiales indirectos utilizados en la producción del bien que se exporte de su territorio, y
+(c) la producción del bien en la forma en que dicho bien se exporta de su territorio".
+El Ministerio de Relaciones Exteriores de Chile se vale de esta oportunidad para reiterar a la Honorable Embajada de la República de Corea las seguridades de su más alta consideración.
+Santiago, 9 de marzo de 2005.- A la Honorable Embajada de la República de Corea.
+EMBAJADA DE LA REPUBLICA DE COREA
+La Embajada de la República de Corea saluda atentamente al Ministerio de Relaciones Exteriores de la República de Chile y tiene el honor de referirse a su Nota Nº 0901, de 11 de marzo de 2005, relativa a la corrección de un error en la primera línea del párrafo 5 del artículo 5.4 (obligaciones respecto de las exportaciones) del Tratado de Libre Comercio entre el Gobierno de la República de Corea y el Gobierno de la República de Chile.
+La Embajada tiene asimismo el honor de confirmar que la proposición incluida en la citada nota es aceptable para el Gobierno de la República de Corea y que el texto en español se considerará corregido conforme a lo señalado en la Nota.
+La Embajada de la República de Corea se vale de esta oportunidad para reiterar al Ministerio de Relaciones Exteriores de la República de Chile las seguridades de su más alta consideración.
+Santiago, 15 de marzo de 2005.
