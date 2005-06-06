@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION Nº 210, DE 1988, QUE ESTABLECE CATEGORIAS DE CONTRAVENCIONES AL REGLAMENTO DE SEGURIDAD MINERA Y SEÑALA MULTAS, EN EL SENTIDO QUE EXPRESA
+Núm. 1.185.- Santiago, 13 de mayo de 2005.- Visto: Las facultades que me otorga el decreto ley Nº 3.525 de 1980 y el decreto supremo Nº 80, de 2003, del Ministerio de Minería; el decreto supremo Nº 72, de 1985, cuyo texto refundido, coordinado y sistematizado, fue fijado mediante DS Nº 132, de 2002, del Ministerio de Minería, el inciso segundo del artículo 16, de la ley Nº 10.336, los dictámenes Nº 04881, de 1982, y Nº 58060, de 2004, ambos de la Contraloría General de la República, y
+Considerando: Que, habida consideración a las modificaciones experimentadas por el Reglamento de Seguridad Minera desde su dictación hasta esta fecha, se hace necesario actualizar las disposiciones que se establece, de acuerdo a la normativa vigente,
+Resuelvo:
