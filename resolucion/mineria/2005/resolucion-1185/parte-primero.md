@@ -1,0 +1,1 @@
+Artículo primero: Déjase sin efecto la resolución Nº 2.498, de 9 de diciembre de 2004, de la Dirección Nacional del Servicio Nacional de Geología y Minería, que modificó la resolución Nº 210, de fecha 9 de febrero de 1988, por adolecer de errores de transcripción.
