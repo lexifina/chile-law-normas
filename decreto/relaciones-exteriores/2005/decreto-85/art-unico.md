@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse los instrumentos canjeados entre la República de Chile y la República de Corea de fechas 9 y 15 de marzo de 2005, por el que se corrige el párrafo 5 del artículo 5.4 del texto en español del Tratado de Libre Comercio entre ambos países; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
