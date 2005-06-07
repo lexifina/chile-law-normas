@@ -12,10 +12,8 @@ de los bienes nacionales de uso público;
 b) La de destinar o conceder el uso, para
 finalidades de conservación y protección del medio
 ambiente, a organismos del Estado o personas jurídicas
-que no persigan fines de lucro, las Reservas Forestales,
-Parques Nacionales y los terrenos fiscales cuya
-ocupación y trabajo comprometan en cualquier forma el
-equilibrio ecológico;
+que no persigan fines de lucro, las Reservas Forestales
+y Parques Nacionales;
 c) La de otorgar o denegar el galardón por denuncia
 de herencias u otros bienes, y disponer su pago cuando
 correspondiere. Asimismo, la de pagar las deudas
@@ -27,7 +25,10 @@ del Estado, el Poder Judicial, los servicios
 dependientes del Congreso Nacional y la Contraloría
 General de la República. La de derogar o dejar sin
 efecto destinaciones, en los casos establecidos en la
-ley;
+ley. Se excluye de la citada facultad, la de destinar
+inmuebles fiscales para fines de conservación ambiental,
+protección del patrimonio y/o planificación, gestión y
+manejo sustentable de sus recursos.
 e) DEROGADO
 f) DEROGADO
 g) La de adquirir bienes inventariables;
