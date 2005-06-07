@@ -1,0 +1,1 @@
+Acéptase a contar desde el 1º de mayo de 2005, la renuncia voluntaria que don Ernesto Evans Espiñeira, RUT Nº7.047.052-7, grado 1B E.U.S., formula al cargo de Director Nacional del Instituto de Normalización Previsional.
