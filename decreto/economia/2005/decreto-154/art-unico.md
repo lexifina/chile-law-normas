@@ -1,0 +1,1 @@
+Artículo único.- Acéptase, a contar del día 21 de mayo de 2005, la renuncia de don Sergio Espejo Yaksic al cargo de Superintendente de Electricidad y Combustibles, que fuera dispuesto por decreto Nº732, de 18 de diciembre de 2000, del Ministerio de Economía, Fomento y Reconstrucción.
