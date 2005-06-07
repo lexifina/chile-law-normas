@@ -1,0 +1,1 @@
+Artículo 1.- Apruébese la Modificación Nº 01/2003, al Plan Regulador Comunal de Osorno, denominada Equipamiento y Otros, que afecta al Plano y su Ordenanza en el sentido de adecuar los usos de suelo y otras materias, de acuerdo a lo señalado en la Memoria Explicativa, elaborada por el Asesor Urbanista de la Secplan, que por el presente decreto se aprueba y explicita más adelante.
