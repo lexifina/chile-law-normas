@@ -1,0 +1,2 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de Osorno, comuna de Osorno, provincia de Osorno, en el sentido de adecuar los usos de suelo y otras materias, de acuerdo a lo expuesto en la Memoria Explicativa y en el Plano Código PRC-OSO-M 01-2003, denominado "Modificación Plan Regulador Comunal de Osorno, Equipamiento y Otros" a escala 1:5.000, documento elaborado por el asesor urbanista de Secplan de la I.
+Municipalidad de Osorno.
