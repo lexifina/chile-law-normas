@@ -1,0 +1,1 @@
+Segundo: Que, reuniendo los requisitos exigidos por la ley, nómbrase como Consejero del Consejo Nacional de Televisión al señor Mauricio Tolosa Soza, RUT Nº 8.072.568-K, por el período que concluye el 17 de octubre de 2008.
