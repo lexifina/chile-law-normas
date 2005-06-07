@@ -1,0 +1,1 @@
+Artículo 3.- Modifícase el Plano Regulador en conformidad a lo indicado en el Plano Código PRC-OSO-M 01/2003, denominado "Modificación al Plan Regulador Comunal de Osorno-Equipamiento y Otros", elaborado a escala 1:5.000, por la I. Municipalidad de Osorno.
