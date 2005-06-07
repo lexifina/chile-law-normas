@@ -1,0 +1,3 @@
+1º.- Autorízase el funcionamiento del Terminal de Buses No Urbanos, de propiedad de la Sociedad Comercial Angol Ltda., ubicado en calle Coronel Ilabaca Nº 422, de la comuna de Angol.
+2º.- La propietaria del terminal individualizado deberá dar cumplimiento a lo establecido en la Ordenanza Local dictada por la I. Municipalidad de Angol, conforme a lo señalado en el Art. 3º Transitorio del D.S. 94/84 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes.
+3º.- Manténgase el presente documento en un lugar visible en el establecimiento, para cuando sea requerido por las autoridades competentes.
