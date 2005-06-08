@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico el Palacio Presidencial de Cerro Castillo, ubicado en calle Callao Nº 398, del Cerro Castillo, comuna de Viña del Mar, provincia de Valparaíso, V Región de Valparaíso.
+El área protegida se delimita por el polígono 1-2-3-4- 5- 6-7-8-9-10-11-12-13-14-15-16-17-18-19-1, marcado en plano adjunto y que forma parte del presente decreto.
