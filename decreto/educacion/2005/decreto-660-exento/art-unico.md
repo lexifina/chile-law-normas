@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico el Castillo Brunet, ubicado en calle Iberia Nº 104, del Cerro Castillo, comuna de Viña del Mar, provincia de Valparaíso, V Región de Valparaíso.
