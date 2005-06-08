@@ -1,0 +1,4 @@
+REACTUALIZA CANTIDADES EN DOLARES DE LA VARIACION DEL INDICE DE PRECIOS AL POR MAYOR DE LOS ESTADOS UNIDOS DE AMERICA EN PERIODO QUE INDICA
+Núm. 404 exento.- Santiago, 25 de mayo de 2005.- Vistos: Lo dispuesto en el artículo 6º, 7º y 13º de la ley Nº18.634, en el artículo 35º de la ley Nº13.039, y en el decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia de la República y en la resolución Nº520, de 1996, de la Contraloría General de la República, y
+Teniendo presente: el Oficio Ord.Nº122, de 17 de mayo de 2005, de la Gerente de Cambios Internacionales y Política Comercial del Banco Central de Chile, mediante el cual se comunica que la variación del Indice de Precios al Por Mayor de los Estados Unidos de América, en el período comprendido entre 1º de mayo de 2004 y el 30 de abril de 2005, fue de 7,04%,
+Decreto:
