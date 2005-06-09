@@ -1,0 +1,1 @@
+Artículo único: La cantidad de nuevos cupos de alumnos internos que podrá incrementarse a través de los proyectos de construcción o reposición de internados que se ejecuten durante el año 2005, que actualmente asciende a 60.352 alumnos, no podrá superar los 1.500, a nivel nacional.
