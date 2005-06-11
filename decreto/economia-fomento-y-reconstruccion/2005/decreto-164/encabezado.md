@@ -1,0 +1,3 @@
+AJUSTENSE LOS PRECIOS DE NUDO PARA SUMINISTROS DE ELECTRICIDAD, REEMPLACENSE LAS FORMULAS QUE SE INDICAN Y REEMPLACENSE LOS FACTORES N, R Y K QUE SE INDICAN, FIJADOS POR EL DECRETO Nº 152, de 28 de Abril de 2005
+Núm. 164.- Santiago, 20 de mayo de 2005.- Visto: Lo dispuesto en el artículo 103 del DFL Nº 1, de 1982, del Ministerio de Minería; en el art. 79 - 5, 1ª transitorio, 3ª transitorio y 4ª transitorio de la Ley Nº.20.018 publicada el 19 de mayo de 2005; lo dispuesto en el Decreto Supremo Nº 152 de 28 de Abril de 2005 y lo informado por la Comisión Nacional de Energía, en su Oficio ORD. CNE Nº 00687, de fecha 19 de mayo de 2005,
+Decreto:
