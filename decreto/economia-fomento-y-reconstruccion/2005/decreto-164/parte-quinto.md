@@ -1,0 +1,1 @@
+Artículo quinto: Los precios fijados mediante el presente decreto, han sido ajustados a la banda de clientes libres, incluyendo en la misma costos de transmisión. Este efecto será considerado en la aplicación de la Ley Nº 19.940, publicada el día 13 de marzo de 2004, específicamente en lo relativo al cargo único a clientes finales.
