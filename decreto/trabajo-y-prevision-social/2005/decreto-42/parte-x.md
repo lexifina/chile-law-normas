@@ -1,0 +1,2 @@
+1. Acéptase a contar del 31 de diciembre de 2004, la renuncia voluntaria de don Juan Patricio Corail Bravo, RUT Nº 7.145.377-4, como Presidente de la Comisión Ergonómica Nacional, dispuesto por decreto exento Nº 89, del 18 de octubre de 1996.
+2. Desígnase a contar del 15 de marzo de 2005, como miembro Titular y Presidente de la Comisión Ergonómica Nacional, a don Gustavo Ernesto Molina Martínez, RUT Nº 3.189.614-2, Médico Cirujano, especialista en Salud Ocupacional.
