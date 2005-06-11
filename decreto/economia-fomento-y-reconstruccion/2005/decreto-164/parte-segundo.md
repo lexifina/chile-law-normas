@@ -1,0 +1,1 @@
+Artículo segundo: Con la excepción de los precios, fórmulas y parámetros señalados en el presente decreto, continúan vigentes las demás disposiciones establecidas en el decreto N° 152 de 28 de Abril de 2005.
