@@ -1,9 +1,11 @@
-Artículo uno: Fíjanse los siguientes precios de nudo, sus fórmulas de indexación y las condiciones de aplicación de los mismos, para los suministros de electricidad a que se refiere el número 3 del artículo 90º del DFL Nº 1, de 1982, de Minería, modificado mediante Ley Nº 19.940 del 13 de marzo de 2004, que se efectúen desde las subestaciones de generación- transporte que se señalan. Estos precios podrán ser aplicados a más tardar dentro de tercer día hábil siguiente a la fecha de la publicación de este Decreto. No obstante, los nuevos precios de nudo entrarán en vigencia a contar del 1° de mayo de 2005, conforme a lo dispuesto en el artículo 103° del DFL N° 1, de 1982, modificado por la ley antes mencionada.
+Artículo uno: Fíjanse los siguientes precios de nudo, sus fórmulas de indexación y las condiciones de aplicación de los mismos, para los suministros de electricidad a que se refiere el número 3 del artículo 90º del DFL Nº 1, de 1982, de Minería, modificado mediante Ley Nº 19.940 del 13 de marzo de 2004, que se efectúen desde las subestaciones de generación- transporte que se señalan. Estos precios podrán ser aplicados a más tardar dentro de tercer día hábil siguiente a la fecha de la publicación de este Decreto.
+No obstante, los nuevos precios de nudo entrarán en vigencia a contar del 1° de mayo de 2005, conforme a lo dispuesto en el artículo 103° del DFL N° 1, de 1982, modificado por la ley antes mencionada.
 1. PRECIOS DE NUDO
 1.1 Precios base de nudo en subestaciones troncales.
 A continuación se detallan los precios base por potencia de punta y por energía que se aplicarán a los suministros servidos en las subestaciones denominadas troncales, y para los niveles de tensión que se indican.
 VER DIARIO OFICIAL DE 20.05.2005, PÁGINAS 4 Y 5
-Los precios de nudo en las subestaciones de centrales generadoras cuya potencia instalada supere la potencia de influencia de la subestación troncal más cercana, serán iguales a los precios en dicha subestación troncal para el mismo nivel de tensión. Estas subestaciones de centrales generadoras, en conjunto con las subestaciones troncales, se denominarán subestaciones principales. Los precios de nudo para las subestaciones principales, en otros niveles de tensión, y para el resto de las subestaciones de generación-transporte, incluidas las subestaciones de centrales generadoras no principales, serán iguales a los que se determinen según lo señalado en 1.2.
+Los precios de nudo en las subestaciones de centrales generadoras cuya potencia instalada supere la potencia de influencia de la subestación troncal más cercana, serán iguales a los precios en dicha subestación troncal para el mismo nivel de tensión.
+Estas subestaciones de centrales generadoras, en conjunto con las subestaciones troncales, se denominarán subestaciones principales. Los precios de nudo para las subestaciones principales, en otros niveles de tensión, y para el resto de las subestaciones de generación-transporte, incluidas las subestaciones de centrales generadoras no principales, serán iguales a los que se determinen según lo señalado en 1.2.
 1.2 Precios base de nudo en subestaciones principales en niveles de tensión diferentes a los señalados en 1.1 y en subestaciones no principales.
 Los precios de nudo en subestaciones principales en niveles de tensión diferentes a los señalados en 1.1 y en subestaciones no principales, incluidas las subestaciones primarias de distribución, se determinarán incrementando los precios de la energía y de la potencia de punta de la subestación principal que corresponda conforme se establece en 2.1, en los cargos por concepto de transformación y de transporte que resulten de la aplicación de las fórmulas siguientes, y verificando que no se exceda los límites denominados costos de conexión directa, de acuerdo con las condiciones de aplicación que se establece en 2.
 Cargo por concepto de transformación y transporte de energía:
@@ -226,7 +228,8 @@ Precio alternativo de la energía = PNET . (1+ µ )
 Precio alternativo de la potencia de punta = PNPT . (1+
 µ )
 si DEM mayor que 20 [MW]: µ = 0,19 + 0,017 . KM
-si DEM menor o igual a 20 [MW]: µ = 0,19 + 0,014 . (20- DEM) + 0,017 . KM
+si DEM menor o igual a 20 [MW]: µ = 0,19 + 0,014 . (20-
+DEM) + 0,017 . KM
 en que:
 PNET: Precio de nudo de la energía en la subestación
 principal más cercana en nivel de voltaje igual
@@ -266,8 +269,7 @@ En el caso que un cliente no opte por uno de los sistemas de facturación mencio
 Si un mismo cliente recibe energía en dos o más puntos de entrega, cuyos precios de nudo se calculan sobre la base de los precios de nudo en la misma subestación principal, los clientes podrán solicitar al vendedor, o a los vendedores, que para los fines de facturación, se consideren las demandas máximas de cada punto afectadas por un coeficiente, para compensar el posible efecto de diversidad. El valor de dicho coeficiente y demás normas de aplicación a este respecto se establecerán de común acuerdo entre el vendedor, o los vendedores, y el cliente.
 Los clientes tendrán el derecho de instalar a su cargo los equipos necesarios de medición y registro de demanda, en los grupos de puntos de suministro cuyos precios de nudo se calculen sobre la base de precios en la misma subestación principal, para establecer mensualmente el factor de diversidad del grupo correspondiente. En este caso, la demanda máxima en horas de punta a considerar en cada punto de entrega para fines de facturación será su aporte a la demanda máxima conjunta del grupo. Asimismo, la demanda máxima en horas fuera de punta a considerar en cada punto de entrega para fines de facturación será su aporte a la demanda máxima conjunta en horas fuera de punta del grupo. La empresa vendedora tendrá acceso a los equipos para su control e inspección. Lo anterior será igualmente aplicable en el caso de más de un suministrador.
 2.8.1 Demanda máxima leída
-En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega.
-Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora.
+En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega. Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora.
 En el caso que no existan o no hayan existido instrumentos que permitan obtener dichas demandas máximas directamente, la empresa vendedora las determinará mediante algún método adecuado.
 Para los efectos de facturación se consideran los dos casos siguientes:
 Caso a): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas de punta.
@@ -304,10 +306,15 @@ a) Medir y registrar energía activa, reactiva inductiva y reactiva capacitiva.
 b) Calcular el cuociente entre energía reactiva inductiva y energía activa.
 c) Conforme al cuociente anterior y de acuerdo al nivel de tensión del punto de compra, aplicar los cargos por energía reactiva inductiva presentados en las tablas 3.1 y 3.2, según corresponda.
 Tabla 3.1:
-Cargos aplicables a la Energía Reactiva Inductiva para los Sistemas Interconectados del Norte Grande, Coyhaique, Punta Arenas, Puerto Natales y Puerto Porvenir según Nivel de Tensión de Punto de Compra
+Cargos aplicables a la Energía Reactiva Inductiva
+para los Sistemas Interconectados del Norte Grande,
+Coyhaique, Punta Arenas, Puerto Natales y Puerto
+Porvenir según Nivel de Tensión de Punto de Compra
 VER DIARIO OFICIAL DE 20.05.2005, PÁGINA 10.
 Tabla 3.2:
-Cargos aplicables a la Energía Reactiva Inductiva para el Sistema Interconectado Central según Nivel de Tensión de Punto de Compra
+Cargos aplicables a la Energía Reactiva Inductiva
+para el Sistema Interconectado Central
+según Nivel de Tensión de Punto de Compra
 3.1.2 Se exceptúa la aplicación de los cargos definidos en 3.1.1 para:
 a) Las horas del período comprendido entre las 00:00 y 08:00 hrs. de cada día, y
 b) Todas las horas de los días domingos o festivos.
