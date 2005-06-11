@@ -1,0 +1,3 @@
+1. Apruébanse como las áreas geográficas que delimitan la zona de concesión o territorio operacional de la Empresa Servicios Sanitarios de Antofagasta S.A.
+(ex. Essat S.A.) en las localidades de Pica - Matilla y Huara, todas de la I Región, las que son identificadas en los planos que forman parte del presente decreto.
+2. Las áreas que se definen en los planos señalados en el numeral anterior forman parte de las concesiones de distribución de agua potable y recolección de aguas servidas que, respecto de las localidades ya reseñadas, adquirió de pleno derecho la empresa sanitaria de Antofagasta S.A., por aplicación del artículo primero transitorio del DFL MOP Nº 382/88, según da cuenta el decreto de este Ministerio Nº 957/97.
