@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Ciudad y Derechos", que podrá usar también el nombre "O.N.G. Ciudad y Derechos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 312, con fecha 29 de enero de 2003 y la escritura pública de fecha 27 de enero de 2005, ambos otorgados en la Notaría Pública de Santiago, de don Clovis Toro Campos.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
