@@ -1,0 +1,7 @@
+APRUEBA MODIFICACION DE CONVENIO CELEBRADO ENTRE EL MINISTERIO DE EDUCACION Y LA CORPORACION DE DESARROLLO SOCIAL DEL SECTOR RURAL CODESSER
+Núm. 104.- Santiago, 13 de mayo de 2005.- Considerando:
+Que, por decreto de Educación Nº 26, de 15 de febrero de 1997, se aprobó Convenio en virtud del cual el Ministerio de Educación entregó a la Corporación de Desarrollo Social del Sector Rural la administración del Liceo Agrícola A Nº 10 de la ciudad de Ovalle, en conformidad a lo dispuesto en el decreto ley Nº 3.166 de 1980 y al Reglamento aprobado por decreto supremo de Educación Nº 5.077, de 1980.
+Que, el Ministerio de Bienes Nacionales (Secretaría Regional Ministerial de Coquimbo), ha solicitado la segregación de 100.000 mts.2 (10 Há) de la superficie total ocupada por el Liceo Agrícola A Nº 10 de Ovalle, en atención a que la ciudad presenta escasez de terrenos para viviendas sociales, especialmente en el sector urbano.
+Que, en consecuencia, ha sido necesario celebrar un nuevo convenio, modificando la cláusula quinta, en el sentido de segregar de la superficie total, que asciende a una extensión aproximada de 110,85 hectáreas, un retazo de 100.000 mts.2.
+Visto: Lo dispuesto en la Ley Nº 18.956; decreto ley Nº3.166 de 1980; artículos 31 Nº 8 y 35 de Constitución Política de la República de Chile y la resolución Nº 520 de la Contraloría General de la República de 1996 y sus modifica-ciones,
+Decreto:
