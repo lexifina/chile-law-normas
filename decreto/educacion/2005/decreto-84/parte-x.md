@@ -1,0 +1,1 @@
+Desígnase, a contar del 20 de abril de 2005, a don Pedro Nolasco Montt Leiva, RUT Nº6.590.034-3, para que desempeñe el cargo de Subsecretario de Educación. Por razones impostergables de buen servicio asume funciones a partir de la fecha indicada, sin esperar la tramitación total de este decreto.
