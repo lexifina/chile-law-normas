@@ -1,0 +1,2 @@
+Con fecha 6 de junio de 2005, se dictó resolución Nº Ex. 2.115 por la Directora Regional de la V Dirección Regional Valparaíso, por la cual se deja sin efecto delegación de facultades efectuada en el funcionario Patricio Domínguez Figueroa mediante Res. Ex. 540 de 25-
+10-2004. La misma resolución delega dichas facultades en la funcionaria Yolanda Campuzano Toro, técnico fiscalizador grado 15°, RUT Nº 7.054.777-5.
