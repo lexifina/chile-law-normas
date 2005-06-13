@@ -151,16 +151,16 @@ Puntaje Calificación Final
 Puntaje Calificación Final (con apelación si la hubiere)
 Integrantes de la Comisión
 Evaluadora. Firma.
-1. * .
-2. * .
-3. * .
-4. * .
-5. * .
+1. . .
+2. . .
+3. . .
+4. . .
+5. . .
 Nombre Presidente Comisión.
-. * .
+. . .
 Nombre representante Prestador de Servicio
 de Asistencia Técnica
-* .
+. .
 Definiciones:
 a. Calidad
 a.1. Se entiende por "Cumplimiento de objetivos por área", la efectiva realización de las tareas encomendadas a los consultores y el cumplimiento de los propósitos para cada área de asistencia técnica.
