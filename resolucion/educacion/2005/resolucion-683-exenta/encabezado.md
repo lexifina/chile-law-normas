@@ -1,0 +1,8 @@
+APRUEBA BASES PARA EL PROCESO DE POSTULACION 2005, A LA ACREDITACION PARA PERCEPCION DE LA ASIGNACION DE EXCELENCIA PEDAGOGICA LEY Nº 19.715
+Núm. 683 exenta.- Santiago, 4 de febrero de 2005.- Considerando:
+Que, la ley Nº 19.715 otorgó un mejoramiento especial de remuneraciones para los profesionales de la educación, siendo parte de él la creación de una Asignación de Excelencia Pedagógica para fortalecer la calidad de la educación y reconocer y destacar el mérito de los docentes de aula.
+Que, la Asignación de Excelencia Pedagógica se encuentra reglada en el decreto con fuerza de ley Nº 1, de Educación de 2002.
+Que, durante el año 2005 se otorgará la acreditación mencionada a un máximo de 6.000 docentes, de educación parvularia, básica y media, que podrán ser seleccionados para obtener la Asignación de Excelencia Pedagógica correspondiente al año 2005, cuyo pago podrá efectuarse el año 2006.
+Que, mediante resolución exenta de Educación Nº 3.225, de 2002, el Ministerio de Educación aprobó los estándares de desempeño profesional para percibir la Asignación de Excelencia Pedagógica, cuyo cumplimiento se evaluará en el proceso de postulación a que se convoca.
+Visto: Lo dispuesto en la ley Nº 18.962 Orgánica Constitucional de Enseñanza; artículo 4º de la ley Nº 18.956 que Reestructura el Ministerio de Educación; ley Nº 19.715 que Otorga un Mejoramiento Especial de Remuneraciones para los Profesionales de la Educación; ley Nº 19.986, que aprueba el Presupuesto del Sector Público para el año 2005; el decreto con fuerza de ley Nº 1 de Educación, de 2002; la resolución exenta Nº 3.225, de 2002; y la resolución Nº 520 de 1996 de la Contraloría General de la República y sus modificaciones.
+Resuelvo:
