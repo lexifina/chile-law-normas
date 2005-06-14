@@ -1,0 +1,4 @@
+LEY 20021
+MODIFICA LA LEY Nº 17.288, SOBRE MONUMENTOS NACIONALES, CON EL OBJETO DE CREAR UNA NUEVA FIGURA PENAL Y SUSTITUIR LA UNIDAD EN QUE SE EXPRESAN SUS MULTAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
