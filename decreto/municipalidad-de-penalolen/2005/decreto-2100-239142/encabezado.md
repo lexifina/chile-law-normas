@@ -1,0 +1,5 @@
+POSTERGA PERMISOS DE SUBDIVISION, LOTEO O URBANIZACION PREDIAL Y DE CONSTRUCCIONES
+Peñalolén, 1 de junio de 2005.- Hoy se ha decretado lo siguiente:
+Núm. 2.100/2.364.- Vistos: El Ord. alcaldicio Nº 2.100/130 de fecha 24.05.2005 dirigido al Secretario Ministerial Metropolitano de Vivienda y Urbanismo, por el cual se solicita aplicar el artículo 117 de la Ley General de Urbanismo y Construcciones; el Ord. Nº 1.776 de fecha 31.05.2005 del Secretario Ministerial Metropolitano de Vivienda y Urbanismo; mediante el cual se informa favorablemente la solicitud de postergación de permisos requerida; el decreto alcaldicio Nº 110/1.242, de fecha 17.03.2005, que promulga el acuerdo Nº 013.01.05, del Concejo Municipal de Peñalolén, que aprobó dar inicio al proceso de modificación al PRC en el sector Avenida José Arrieta/Sánchez Fontecilla; lo dispuesto por esta Alcaldía.
+Teniendo presente: Lo dispuesto en el artículo 117 de la Ley General de Urbanismo y Construcciones y en el artículo 1.4.18 de la Ordenanza General de Urbanismo y Construcciones y las facultades que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
