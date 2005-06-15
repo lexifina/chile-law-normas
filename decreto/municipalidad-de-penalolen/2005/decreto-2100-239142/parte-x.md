@@ -1,0 +1,2 @@
+1.- Postérguense los permisos de subdivisión, loteo o urbanización predial y de construcciones, por un período de tres meses, a contar de la fecha de publicación del presente decreto en el Diario Oficial, en el sector definido por Avenida José Arrieta, calle Sánchez Fontecilla, calle Volcán Antuco y Avenida Consistorial, en el área urbana de la comuna de Peñalolén.
+2.- Publíquese el presente decreto en el Diario Oficial y en algún diario de los de mayor circulación en la comuna de Peñalolén.
