@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Promoción de la Identidad y Diversidad Cultural, Comunidad Ser Indígena", que podrá usar también el nombre "O.N.G. Comunidad Ser Indígena", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.625, con fecha 27 de septiembre de 2004, ante la Notario Público de Valdivia, doña Carmen Podlech Michaud.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
