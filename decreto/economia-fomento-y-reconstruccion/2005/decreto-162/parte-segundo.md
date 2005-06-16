@@ -1,0 +1,11 @@
+Artículo segundo: Fíjase condiciones y términos adicionales para la correcta ejecución del Proyecto.
+1. Hitos Relevantes del Proyecto.
+Los hitos relevantes que deberá cumplir la Empresa Adjudicataria para la correcta ejecución del Proyecto, son los siguientes:
+a) Hito 1: Orden de Proceder Contratista, a más tardar 1 mes después de la publicación del presente decreto en el Diario Oficial;
+b) Hito 2: Orden de compra equipos CER y de A.T., a más tardar 9 meses después de la publicación del presente decreto en el Diario Oficial;
+c) Hito 3: Documentos de embarque de equipos principales, a más tardar 17 meses después de la publicación del presente decreto en el Diario Oficial;
+d) Hito 4: Puesta en Servicio, a más tardar 25 meses después de la publicación del presente decreto en el Diario Oficial.
+2. Garantía de Constitución.
+En el evento de que la Empresa Adjudicataria identificada en el presente decreto no se haya constituido como Sociedad Anónima Abierta de giro exclusivo de Transmisión como establece el presente decreto, antes del vencimiento de la boleta de garantía entregada en el Proceso de Licitación a la DP del CDEC- SIC y que compromete dicha constitución, la Empresa Adjudicataria deberá entregar a la DP del CDEC-SIC una nueva boleta de garantía por el período faltante, tal que se asegure que dicha constitución está garantizada durante los 120 días siguientes a la publicación del presente decreto en el Diario Oficial. La glosa, el monto y demás condiciones de esta boleta, a excepción de la fecha de vencimiento, serán las mismas que rigieron para la boleta original.
+3. Auditoría Técnica del Proyecto.
+La DP del CDEC-SIC, mediante auditorías técnicas de la ejecución del Proyecto, deberá supervisar el avance y cumplimiento de los hitos relevantes antes identificados, aprobar el cumplimiento de los mismos, e informará los eventuales incumplimientos de plazos y condiciones técnicas al Ministerio, para efecto de que se hagan efectivas las garantías correspondientes. La Empresa Adjudicataria deberá otorgar libre acceso al personal encargado de la auditoría técnica y la DP del CDEC-SIC, a las instalaciones del Proyecto y a los antecedentes que se requieran y consideren necesarios para el monitoreo, certificación y control del cumplimiento de las obligaciones establecidas en el presente decreto.
