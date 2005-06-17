@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular, la extinción de la concesión de Servicio Público de Radiocomunicación Buscapersona, otorgada por decreto supremo Nº 79 de 1981, del Ministerio de Transportes y Telecomunicaciones, a la empresa Comunicaciones Nicoletti S.A., RUT Nº 96.360.000-3, con domicilio en calle Moneda Nº 812, oficina 1105, comuna de Santiago, Región Metropolitana.
