@@ -1,0 +1,1 @@
+Artículo 2º: El tiempo de duración de dichos trabajos estará determinado por la reducción del monto de multa a días de trabajos comunitarios, a razón de un día por cada quinto de Unidad Tributaria Mensual, los que podrán fraccionarse en horas con el objeto de completar una o media jornada laboral, entendiéndose que la jornada completa comprende un total de ocho horas.
