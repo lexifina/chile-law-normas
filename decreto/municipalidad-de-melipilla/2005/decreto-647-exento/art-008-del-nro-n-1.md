@@ -1,0 +1,1 @@
+Artículo 8º: La Secretaría del Tribunal informará por escrito a la Dirección Supervisora el nombre, cédula de identidad, domicilio del infractor, tipo de trabajo a realizar, duración de éste y el rol de la causa correspondiente. Dicha información deberá ser entregada con, a lo menos, dos días de anticipación a la fecha de inicio de los trabajos.
