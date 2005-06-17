@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. Nº 320, de 2001, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de agregar en su artículo 4º el siguiente inciso final:
+"Las condiciones particulares que se requieran para el cultivo de las especies que sean incorporadas en la nómina de especies hidrobiológicas vivas de importación autorizada, fijada en conformidad al artículo 13 de la Ley General de Pesca y Acuicultura, serán establecidas mediante decreto del Ministerio de Economía, Fomento y Reconstrucción, previa aprobación del Consejo Nacional de Pesca".
