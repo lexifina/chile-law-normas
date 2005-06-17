@@ -1,5 +1,4 @@
 APRUEBA PLAN SECCIONAL Nº 8 REPLANTEO VIALIDAD ESTRUCTURANTE, MODIFICACION DE ZONIFICACION, MODIFICACION A LA ORDENANZA LOCAL, INCORPORACION NORMATIVA USOS DE SUELO
-(Resolución)
 1º Lo dispuesto en los artículos 2º y 3º de la Ley Nº 16.391 y 12º del Decreto Ley Nº 1.305; Decreto Supremo Nº 397 (V. y U.) de 1976; los artículos 43, 44 y 45 del Decreto Supremo Nº 458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones, modificado por la Ley Nº18.738; los Artículos 2.1.7. de la Ordenanza General de Urbanismo y Construcciones.
 2º El Decreto Alcaldicio Nº 1.825 de fecha 12 de septiembre de 1996, de la Ilustre Municipalidad de Rancagua, que aprobó el Plan Seccional Nº 8 "Modificación Plan Regulador Comunal de Rancagua".
 3º El Informe Técnico favorable, de fecha Abril de 1997, de la Unidad de Desarrollo Urbano e Infraestructura de la Secretaría Regional Ministerial de Vivienda y Urbanismo, VI Región.
