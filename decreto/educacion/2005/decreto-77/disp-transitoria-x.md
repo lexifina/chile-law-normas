@@ -1,0 +1,1 @@
+Artículo transitorio: La Junta Calificadora de la Secretaría Regional Ministerial de Educación de la Región Metropolitana entrará en funcionamiento para el proceso calificatorio correspondiente al periodo septiembre 2004 y agosto 2005 y se constituirá el 21 de septiembre del 2005 según las normas reglamentarias aplicables.
