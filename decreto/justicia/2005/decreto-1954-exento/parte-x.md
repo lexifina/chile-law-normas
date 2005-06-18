@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Automóviles Sport Vitacura", con domicilio en la Provincia de Santiago, Región Metropolitana de Santigo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2601-2005 de fecha 21 de marzo de 2005, en la Notaría Pública de Santiago de don Patricio Raby Benavente.
