@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto supremo de Educación Nº 308, de 1998, que estableció normas especiales sobre calificaciones del personal del Ministerio de Educación, en el sentido de agregar, a continuación del artículo 6º, el siguiente artículo 7º:
+"Créase una Junta Calificadora Regional Metropolitana para efectuar la evaluación del personal de la Secretaría Regional Ministerial de Educación de la Región Metropolitana".
