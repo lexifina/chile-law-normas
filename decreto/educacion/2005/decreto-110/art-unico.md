@@ -1,0 +1,1 @@
+Artículo único: Renuévase la designación, a contar del 23 de abril de 2005, por el período legal de tres años, al arquitecto y académico don Juan Benavides Courtois, como representante de la Facultad de Arquitectura y Urbanismo de la Universidad de Chile ante el Consejo de Monumentos Nacionales.
