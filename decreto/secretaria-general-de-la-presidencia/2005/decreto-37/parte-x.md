@@ -1,0 +1,2 @@
+1º Apruébase el Convenio de colaboración entre el Ministerio Secretaría General de la Presidencia y la Pontificia Universidad Católica de Valparaíso, el que forma parte integrante de este decreto y comenzará a regir desde la total tramitación de éste.
+2º Desígnase como responsable de supervisar el fiel cumplimiento del convenio, a la Sra. María Alejandra Sepúlveda, Directora del Proyecto de Reforma y Modernización del Estado, quien reportará directamente al Subsecretario General de la Presidencia.
