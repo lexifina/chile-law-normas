@@ -1,0 +1,1 @@
+Modifícase el decreto de Justicia Nº 548, de 6 de junio de 2002, en el sentido de dejar establecido que don José Manuel Edwards Edwards (RUN Nº4.774.114-9), Síndico Privado de Quiebras, ejercerá sus funciones únicamente en la Región Metropolitana.
