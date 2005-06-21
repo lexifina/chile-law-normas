@@ -1,0 +1,8 @@
+Artículo cuarto.- Modifícase el DS Nº 40 (V. y U.), de 2004, en el siguiente sentido:
+1.- Agrégase a su artículo 5 la siguiente letra g:
+"g. Otro tipo de cuentas de ahorro regidas por las normas dictadas al efecto por la Superintendencia de Bancos e Instituciones Financieras, que contemplen la facultad de suspender el giro del ahorro, en las condiciones que señala el artículo 8 de este Reglamento.".
+2.- Reemplázase su artículo 6, por el siguiente:
+"Artículo 6.- Las cuentas de ahorro referidas en el artículo anterior, para los efectos de permitir que se asigne puntaje a los postulantes por concepto de saldos medios de ahorro a que se refiere la letra d. del artículo 15 de este Reglamento, deberán guardar la información de los saldos medios semestrales mantenidos por el ahorrante, durante los dos últimos semestres cumplidos. Estos saldos medios se calcularán sumando los saldos diarios del período y dividiendo la suma por el número total de días del semestre. El primer semestre se empezará a contabilizar desde el día primero del mes siguiente al de la apertura de la cuenta de ahorro. En caso que la entidad captadora del ahorro no esté en condiciones de informar los saldos medios referidos, el postulante no obtendrá puntaje por este concepto.".
+3.- Sustitúyese en el inciso segundo de su artículo 8 la expresión "la facultad de girar los ahorros quedará suspendida.", por la locución "la facultad de girar los ahorros quedará automáticamente suspendida.".
+4.- Agrégase a la letra d. de su artículo 15, el siguiente nuevo inciso:
+"En caso que la entidad captadora del ahorro no informe los saldos medios referidos, el postulante no obtendrá puntaje por este concepto.".
