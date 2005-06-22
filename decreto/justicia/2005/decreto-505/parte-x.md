@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 336, de 8 de mayo de 2003, en el sentido de dejar establecido que don Eric Pablo Chait Ahumada (RUN Nº 4.646.093-6), Síndico Privado de Quiebras, ejercerá sus funciones en las regiones Metropolitana, Primera, Tercera, Cuarta, Quinta y Novena.
