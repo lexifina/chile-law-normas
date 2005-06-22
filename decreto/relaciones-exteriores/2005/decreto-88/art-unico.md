@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio de Transporte Aéreo y su Anexo, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de Guatemala el 28 de abril de 2003; cúmplanse y llévense a efecto como ley y publíquese copia autorizada de sus textos en el Diario Oficial.
