@@ -1,0 +1,2 @@
+1º.- Acéptase a contar del 11 de abril del 2005, la renuncia voluntaria presentada por don Luis Monsalve González (RUT Nº 8.651.698-5), profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación Región de Tarapacá (Iquique).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
