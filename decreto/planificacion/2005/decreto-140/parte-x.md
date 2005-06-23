@@ -1,0 +1,3 @@
+1º.- Nómbrase a contar del 11 de abril de 2005, a doña Blanca Maritza Yáñez Berríos (RUT Nº 7.448.441-7), profesional, en el cargo de Secretario Regional Ministerial, grado 4° de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Tarapacá (Iquique).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01-001, ''Sueldos y Sobresueldos del Personal de Planta'', del presupuesto del Ministerio de Planificación (Serplac I Región).
