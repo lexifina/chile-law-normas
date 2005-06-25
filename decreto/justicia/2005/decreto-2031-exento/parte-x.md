@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Raimapu", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de diciembre de 1999 y 9 de septiembre de 2003, otorgadas ante los Notarios Públicos de Santiago, don Max Eduardo Ordóñez Urbina, interino de la Décima Tercera Notaría de Santiago, la primera, y don Clovis Toro Campos, la segunda.
