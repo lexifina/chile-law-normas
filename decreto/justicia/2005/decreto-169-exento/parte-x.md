@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica de la entidad denominada "Asociación Chilena del Bachillerato Internacional - ACHBI", pudiendo usar el nombre de fantasía "ACHBI", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de diciembre de 2003 y 3 de noviembre de 2004, otorgadas en la Notaría Pública de Santiago, de don Eduardo Avello Concha.
