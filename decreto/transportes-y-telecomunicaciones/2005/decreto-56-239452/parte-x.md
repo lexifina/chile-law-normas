@@ -1,0 +1,3 @@
+Modifícase el decreto supremo Nº 212, de 1992, del Ministerio de Transportes y Telecomunicaciones, en lo siguiente:
+1. Reemplázase en el inciso tercero del artículo 72º, la expresión: "deberán ser nuevos, en los términos señalados en el inciso segundo del artículo 73º bis," por la siguiente: "deberán ser nuevos, entendiéndose por tales aquellos cuyo modelo corresponda al mismo año o al posterior a aquel en que se realice la solicitud,".
+2. Reemplázase el inciso segundo del artículo 73º bis por el siguiente: "Los taxis inscritos en el Registro de la Región Metropolitana, en cualquiera de sus modalidades, sólo podrán reemplazarse por automóviles que tengan una antigüedad no superior a tres años.".
