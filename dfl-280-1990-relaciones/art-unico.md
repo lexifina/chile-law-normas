@@ -70,42 +70,33 @@ Auxiliar 22 1
 Auxiliar 25 5
 Auxiliar 26 1
 Establécense los siguientes requisitos para el ingreso y promoción en las plantas y cargos que se indican:
-1.- Planta de Directivos:
-1.1.- Directores Grados 3° y 4°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de una carrera de a lo menos 9 semestres.
-1.2.- Un cargo de Jefe de Departamento Grado 5°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de Abogado.
-Un Cargo de Jefe de Departamento Grado 5°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de una carrera de a lo menos 9 semestres.
-Siete Cargos de Jefe de Departamento Grado 5°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de una carrera de a lo menos 9 semestres.
-1.3.- Jefes de Departamento Grado 7°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de una carrera de a lo menos 8 semestres.
-1.4.- Un Cargo de Jefe Sección grado 10°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de Bibliotecario.
-Dos Cargos de Jefes de Sección Grado 10°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de una carrera de a lo menos 8 semestres.
-1.5.- Jefes de Sección grado 13°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de una carrera de a lo menos 8 semestres.
-2.- Planta Profesional:
-2.1.- Profesionales Grado 5°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de una carrera de a lo menos 9 semestres.
-2.2.- Profesionales Grado 7° y 10°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de una carrera de a lo menos 8 semestres.
-2.3.- Profesionales Grados 10° y 13°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de una carrera de a lo menos 8 semestres.
-2.4.- Profesionales Grados 14° y 15°:
-- Título profesional, otorgado por una Universidad del Estado o reconocida por éste, de una carrera de a lo menos 8 semestres.
-3.- Planta de Técnicos:
-3.1.- Técnico Grado 15°, alternativamente:
-a) Título de técnico o equivalente de una carrera con un Curriculum inferior a 6 semestres de duración, otorgado por un Instituto o Establecimiento de Educación Superior del Estado o reconocido por éste.
-b) Título de técnico otorgado por un establecimiento de Educación Media Técnico Profesional.
-4.- Planta de Administrativos:
-4.1.- Administrativos Grados 15°; 16°; y 19°:
-- Licencia de Educación Media o Equivalente
-- Curso de Secretariado.
-4.2.- Administrativos Grado 20°:
-- Licencia de Educación Media o Equivalente.
-- Curso de Secretariado.
-5.- Planta de Auxiliares:
-- Haber aprobado la Educación Básica.
+Planta Directivos
+1. Directores y Jefes de Departamento,
+alternativamente,
+a) Título profesional de una carrera de a lo menos 10 semestres otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste; o
+b) Título profesional de una carrera de a lo menos 8 semestres otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste y grado académico de magíster o experiencia profesional de a lo menos 2 años en la Administración del Estado; o
+c) Encontrarse nombrado en un cargo de Director o Jefe de Departamento de la Planta Directivos de la Dirección General de Relaciones Económicas Internacionales a la fecha de la publicación de la Ley Nº 19.999.
+2. Jefes de Sección, alternativamente,
+a) Título profesional de una carrera de a lo menos 8 semestres otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste; o
+b) Encontrarse nombrado en un cargo de Jefe de Sección de la Planta de Directivos de la Dirección General de Relaciones Económicas Internacionales a la fecha de la publicación de la Ley Nº 19.999.
+Planta Profesionales
+1. Profesionales grados 4º, 5º y 7º EUS, alternativamente,
+a) Título profesional de una carrera de a lo menos 8 semestres otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste; o
+b) Encontrarse nombrado en cargos de grados 5º, 7º y 10º E.U.S. de la Planta de Profesionales de la Dirección General de Relaciones Económicas Internacionales a la fecha de la publicación de la Ley Nº 19.999.
+2. Profesionales grados 9º, 11º y 13º EUS, alternativamente,
+a) Título profesional de una carrera de a lo menos 8 semestres otorgado por una Universidad o Instituto Profesional del Estado o reconocido por éste; o
+b) Encontrarse nombrado en cargos de grados 13º, 14º o 15º EUS de la Planta de Profesionales de la Dirección General de Relaciones Económicas Internacionales a la fecha de la publicación de la Ley Nº 19.999.
+Planta Técnicos, alternativamente,
+a) Título de Técnico de nivel superior otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste; o
+b) Título de Técnico de nivel medio otorgado por un Establecimiento de Educación Media Técnico Profesional del Estado o reconocido por éste y curso de perfeccionamiento de a lo menos 800 horas de duración, debidamente acreditado, que habilite para cumplir funciones como técnico en la Dirección General de Relaciones Económicas Internacionales o experiencia laboral como técnico de nivel medio, de a lo menos 2 años en la Administración del Estado; o
+c) Encontrarse nombrado en un cargo de la Planta de Técnicos de la Dirección General de Relaciones Económicas Internacionales a la fecha de publicación de la Ley Nº 19.999.
+Planta Administrativos
+1. Administrativos grados 10º, 12º y 15º EUS, alternativamente,
+a) Licencia de Educación Media o equivalente y contar con curso de secretariado u otro afín, de a lo menos 300 horas de duración, debidamente acreditado, que habilite para cumplir funciones administrativas requeridas por la Dirección General de Relaciones Económicas Internacionales; o
+b) Licencia de Educación Media o equivalente y experiencia mínima de a lo menos 2 años en la Administración del Estado; o
+c) Encontrarse nombrado en un cargo de la Planta de Administrativos de la Dirección General de Relaciones Económicas Internacionales a la fecha de publicación de la Ley Nº 19.999.
+2. Administrativos grados 17º y 20º EUS.
+- Licencia de Educación Media o equivalente
+Planta Auxiliares, alternativamente,
+a) Licencia de Educación Media o equivalente; o
+b) Encontrarse nombrado en un cargo de la Planta Auxiliares de la Dirección General de Relaciones Económicas Internacionales a la fecha de publicación de la Ley Nº 19.999.
