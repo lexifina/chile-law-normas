@@ -1,1 +1,1 @@
-ARTICULO 52°: El permiso y los documentos estarán siempre en poder del comerciante, quien deberá exhibirlo cada vez que lo pida la autoridad competente.
+ARTICULO 52°: El permiso y los documentos estarán siempre en poder del comerciante, quien deberá exhibirlo cada vez que lo pida la autoridad competente. Los feriantes deberán mantener en lugar visible para el público el comprobante de pago de la patente correspondiente al último semestre.
