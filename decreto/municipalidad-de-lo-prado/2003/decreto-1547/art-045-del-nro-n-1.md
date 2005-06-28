@@ -14,5 +14,5 @@ l) Derogado
 m) La venta de ensaladas preparadas, excepto aquellas expresamente autorizadas por el Servicio de Salud respectivo.
 n) El ejercicio del comercio ambulante, en un radio de 200 mts. de distancia de la feria.
 ñ) La venta de detergentes e insecticidas en el mismo local donde se venden productos alimenticios.
-o) La venta de bebidas alcohólicas.
+o) La venta y consumo de bebidas alcohólicas.
 p) La instalación y funcionamiento de cafeterías o locales donde se preparen alimentos o refrigerios para ser consumidos en el mismo lugar.

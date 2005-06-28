@@ -1,2 +1,3 @@
-ARTICULO 47°: Los permisos para el comercio en las ferias son personales, intransferibles e intransmisibles.
-Serán concedidos por la Alcaldía y otorgados por la Dirección de Subsistencias y Patentes y para ello se preferirá a los comerciantes que sean productores de los artículos que expenden o que acrediten representar directamente a un productor.
+ARTICULO 47°: Los permisos para el comercio en las ferias son personales, no se pueden arrendar, subarrendar o enajenar a cualquier título.
+Serán otorgados por el Alcalde mediante decreto alcaldicio. Para ello se preferirá a los comerciantes definidos en el artículo 38 de esta ordenanza.
+En caso de fallecimiento del titular de un permiso, el Alcalde quedará facultado para aceptar que la sucesión completa o un miembro de ésta, que ellos mismos determinen, pueda optar en forma prioritaria a un nuevo permiso en las condiciones que el Departamento de Rentas determine, respetando la postura y lo dispuesto en el artículo 82º bis.
