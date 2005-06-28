@@ -3,3 +3,4 @@ a) En caso de que el lugar no sea pavimentado deberá humedecerse el terreno ant
 b) Asear y lavar el lugar al término de la jornada de atención de público, de acuerdo a las normas de la Ordenanza de Aseo.
 c) Retirar las basuras una vez levantada la feria.
 Este servicio podrá convenirse con la Municipalidad, previo pago de los derechos extraordinarios de aseo.
+e) Observar en toda ocasión buena conducta.

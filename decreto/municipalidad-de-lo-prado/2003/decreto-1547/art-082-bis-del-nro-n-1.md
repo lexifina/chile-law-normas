@@ -1,0 +1,1 @@
+Artículo 82 bis: Se establecerán ejes en cada una de las ferias y los comerciantes deberán seguir el orden fijado para estos efectos por el municipio. No correrán los puestos cuyo giro comercial sea la venta de ropa importada usada y dos de venta de pescado y mariscos, aves y huevos.
