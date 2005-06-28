@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase la suma del decreto exento de Educación Nº 561 de 9 de mayo de 2005, que declaró Santuario de la Naturaleza el Salar de Huasco, humedal, ubicado en la I Región de Tarapacá, en el sentido de reemplazar la expresión "comuna y provincia de Iquique" por "comuna de Pica, provincia de Iquique".
