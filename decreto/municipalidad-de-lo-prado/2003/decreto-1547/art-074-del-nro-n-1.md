@@ -1,1 +1,2 @@
 ARTICULO 74°: En cada feria existirá un cuerpo de delegados cuya función será la de colaborar con la autoridad municipal para el correcto funcionamiento de las mismas.
+Los candidatos a delegados serán elegidos por votación al interior de los sindicatos y propuestos al municipio, el que nombrará de entre los candidatos propuestos, 4 para las ferias grandes (Las Torres, Neptuno y Santa Marta) y dos para las ferias chicas (Paula Jaraquemada, Las Torres, Kennedy e Ibis). Para ser elegido candidato deberá tener una antigüedad mínima de 5 años de trabajo en la feria respectiva.
