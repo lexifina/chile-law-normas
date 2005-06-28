@@ -2,6 +2,7 @@ ARTICULO 73°: Todo comerciante en artículos alimenticios deberá acreditar, cu
 Serán consideradas faltas graves:
 a) Mal estado o mala calidad sanitaria de los artículos en venta.
 b) Engañar en el peso.
-c) Desobedecer las órdenes de los funcionarios municipales.
+c) Desobedecer las instrucciones de los funcionarios municipales.
 d) Infracciones al artículo 43° de esta Ordenanza.
 e) Insultos, amenazas y agresiones físicas a los funcionarios municipales.
+f) Ejercer un rubro distinto al autorizado por el municipio.

@@ -1,1 +1,1 @@
-ARTICULO 51°: Los ferieros pagarán los derechos que señala la Ordenanza Local sobre derechos municipales por concesiones, permisos y servicios; y el Impuesto a la Renta.
+ARTICULO 51°: Los feriantes o comerciantes pagarán los derechos municipales que correspondan de acuerdo a las Ordenanzas Municipales vigentes por el permiso de uso de bien nacional de uso público, la patente comercial y los demás que la ley establezca para el ejercicio de esta actividad.
