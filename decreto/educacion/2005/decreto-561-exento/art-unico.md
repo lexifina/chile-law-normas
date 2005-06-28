@@ -1,4 +1,4 @@
-Artículo único: Declárase Santuario de la Naturaleza el Salar de Huasco, humedal ubicado en la estepa altoandina, a 180 Km. al este de la ciudad de Iquique, Comuna y Provincia de Iquique, I Región de Tarapacá.
+Artículo único: Declárase Santuario de la Naturaleza el Salar de Huasco, humedal ubicado en la estepa altoandina, a 180 Km. al este de la ciudad de Iquique, comuna de Pica, provincia de Iquique, I Región de Tarapacá.
 Las coordenadas U.T.M. de puntos representativos que determinan la línea que delimita el área declarada como Santuario de la Naturaleza son las que se indican y comprenden una superficie aproximada de 9.950 hectáreas.
 Vértice Este Norte
 1 509.711,00 7.756.561,87
