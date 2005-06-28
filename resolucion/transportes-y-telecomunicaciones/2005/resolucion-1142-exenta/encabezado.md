@@ -1,0 +1,3 @@
+AUTORIZA FUNCIONAMIENTO DE TERMINAL QUE INDICA PARA SERVICIO NO URBANO
+Núm. 1.142 exenta.- Valparaíso, 6 de junio de 2005.- Visto: Lo dispuesto en el decreto supremo Nº 94/84 del Ministerio de Transportes y Telecomunicaciones, la resolución Nº 12/87 de la Subsecretaría de Transportes, el decreto supremo Nº 212/92 del Ministerio de Transportes y Telecomunicaciones, el Certificado de Recepción Final Definitiva Nº 105/2004 de la Dirección de Obras Municipales de la Ilustre Municipalidad de Cartagena, el Ordinario Nº 211/2004 del Departamento de Tránsito y Transporte Público de la Ilustre Municipalidad de Cartagena,
+Resuelvo:
