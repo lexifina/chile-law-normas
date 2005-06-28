@@ -1,1 +1,2 @@
 ARTICULO 38°: Se entenderá por feria libre el comercio que se ejerza en días, horas y lugares o locales de la vía pública, que la Municipalidad autorice, para el expendio de artículos alimenticios de origen animal, vegetal o mineral, entre productores o intermediarios y consumidores.
+Se entenderá por feriante o comerciante la persona natural que amparada por correspondiente patente y permiso municipal ejerce el comercio en alguno de los lugares señalados en el inciso anterior.
