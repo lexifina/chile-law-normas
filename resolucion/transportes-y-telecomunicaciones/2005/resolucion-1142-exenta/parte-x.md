@@ -1,0 +1,2 @@
+1º Autorízase a contar de la fecha de publicación en el Diario Oficial, el funcionamiento del Terminal de Buses No Urbano, de propiedad de la Inmobiliaria y Prestadora de Servicios Pullman Bus Costa Central S.A., RUT Nº 96.713.220-9, ubicado en Avenida Capitán Ignacio Carrera Pinto Nº 540, comuna de Cartagena.
+2º El propietario del terminal antes individualizado deberá dar cumplimiento a lo establecido en el decreto supremo Nº 94/84. Lo anterior sin perjuicio de la normativa que a futuro pueda dictar la Subsecretaría de Transportes para este tipo de terminal.
