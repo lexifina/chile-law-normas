@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 1.153, de 16 de junio de 2005, del Servicio Nacional de Capacitación y Empleo, deja sin efecto la cancelación de inscripción en el Registro Nacional del organismo técnico de capacitación "Corporación Internacional de Extensión Cultura CIEC S.A." RUT. 96.667.500-4, contenida en resolución exenta de 2005.
