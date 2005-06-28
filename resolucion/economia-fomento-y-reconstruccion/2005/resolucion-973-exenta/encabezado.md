@@ -1,0 +1,6 @@
+ESTABLECE PROTOCOLO DE CERTIFICACION E INSPECCION DE ESTACIONES SURTIDORAS DE GLP PARA USO DE VEHICULOS MOTORIZADOS
+Núm. 973 exenta.- Santiago, 3 de junio de 2005.- Visto: Las facultades que confiere a la Superintendencia los artículos 2º y 3º de la Ley Nº 18.410 de 1985, modificada por la Ley Nº 19.613 de 1999, la Norma Chilena NCh 2103.Of2001, la resolución exenta SEC Nº 415 de 2004, y sus modificaciones, la resolución exenta SEC Nº 527 de 1985, y sus modificaciones, y la resolución Nº 520 de 1996, de la Contraloría General de la República, y
+Considerando:
+1º.- Que es necesario establecer mecanismos de control para verificar que el diseño, construcción, instalación y operación de las estaciones surtidoras de GLP para uso de vehículos motorizados cumplan con requisitos y estándares mínimos de tal forma que no constituyan peligro para las personas o cosas.
+2º.- Que considerando lo anterior, esta Superintendencia ha desarrollado un protocolo de análisis y/o ensayos que establece los métodos y requisitos que deben cumplir las estaciones surtidoras de GLP a vehículos motorizados, y además indica las directrices básicas que deben observar los Organismos de Certificación e Inspección autorizados para aplicar el protocolo antes citado, según la reglamentación vigente,
+Resuelvo:
