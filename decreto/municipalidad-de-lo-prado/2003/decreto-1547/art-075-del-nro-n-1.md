@@ -1,1 +1,1 @@
-ARTICULO 75°: En las ferias grandes (Las Torres, Neptuno y Santa Marta) los titulares de los puestos elegirán 6 candidatos a delegados y en las ferias chicas (Paula Jaraquemada, Las Torres, Kennedy e Ibis) 4 candidatos. Para ser elegido candidato deberá tener una antigüedad mínima de 5 años de trabajo en la feria respectiva.
+ARTICULO 75°: DEROGADO
