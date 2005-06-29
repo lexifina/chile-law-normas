@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Clima de Emprendimiento Organizado" que también podrá usar el nombre de "C.E.O.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de julio de 2002 y 10 de noviembre de 2004, ambas otorgadas en la Notaría Pública de Santiago, de doña María Gloria Acharán Toledo.
