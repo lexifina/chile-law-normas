@@ -1,0 +1,1 @@
+Artículo Primero: Señálase como afectadas por la catástrofe derivada del terremoto acaecido en la I Región de Tarapacá, las siguientes comunas de esta región pertenecientes a las Provincias que se indican a continuación: Provincia de Arica, comuna de Camarones y Provincia de Iquique, comunas de Alto Hospicio, Iquique, Huara, Camiña, Colchane, Pica y Pozo Almonte.
