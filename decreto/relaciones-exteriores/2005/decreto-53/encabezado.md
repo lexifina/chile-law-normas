@@ -1,0 +1,6 @@
+PROMULGA LA DECISION Nº 1/2003, DEL CONSEJO DE ASOCIACION UE-CHILE, RELATIVA A LA ADOPCION DE LOS REGLAMENTOS INTERNOS DEL CONSEJO DE ASOCIACION, DEL COMITE DE ASOCIACION Y DE LOS COMITES ESPECIALES PREVISTOS EN EL ACUERDO POR EL QUE SE ESTABLECE UNA ASOCIACION ENTRE LA REPUBLICA DE CHILE, POR UNA PARTE, Y LA COMUNIDAD EUROPEA Y SUS ESTADOS MIEMBROS, POR OTRA, DE 2002, SU ANEXO Y APENDICES I Y II
+Núm. 53.- Santiago, 15 de marzo de 2005.- Vistos: Los artículos 32, Nº 17, y 50, Nº 1), inciso segundo, de la Constitución Política de la República.
+Considerando:
+Que con fecha 27 de marzo de 2003 el Consejo de Asociación UE-Chile adoptó la Decisión Nº 1/2003, relativa a los Reglamentos Internos del Consejo de Asociación, del Comité de Asociación y de los Comités Especiales, su Anexo y sus Apéndices I y II.
+Que dicha Decisión fue adoptada en virtud de lo dispuesto en el Acuerdo por el que se Establece una Asociación entre la República de Chile, por una parte, y la Comunidad Europea y sus Estados Miembros, por la otra, suscrito el 18 de noviembre de 2002, y publicado en el Diario Oficial de 1º de febrero de 2003 , en especial en el apartado 2 de su artículo 4, el apartado 3 de su artículo 6 y el apartado 3 de su artículo 7.
+Decreto:
