@@ -1,0 +1,1 @@
+Nómbrase, a contar desde la fecha de total tramitación del presente decreto y por el plazo de cinco años, a don Francisco Javier Alsina Urzúa, Cédula Nacional de Identidadd Nº5.136.174-1, en el cargo de abogado integrante del Tribunal de Contratación Pública, creado por el artículo 22 de la ley Nº19.886, en calidad de suplente.
