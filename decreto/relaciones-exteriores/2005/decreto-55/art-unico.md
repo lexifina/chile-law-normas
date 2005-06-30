@@ -1,0 +1,1 @@
+Artículo único:.- Promúlgase el Tratado sobre Traslado de Nacionales Condenados y Cumplimiento de Sentencias Penales entre la República de Chile y la República Argentina, suscrito el 29 de octubre de 2002; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
