@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 305, DE 2005
+Núm. 1.913 exenta.- Valparaíso, 20 de junio de 2005.- Visto: Lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría mediante memorándum (DDP) Nº 242, de fecha 20 de mayo de 2005; lo dispuesto en el D.F.L. Nº 5 de 1983, la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los decretos exentos Nº 1.016, de 2004, Nº 328, Nº550 y Nº 693, todos de 2005 del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº 305, Nº 425, Nº 446, Nº 626, Nº 636, Nº 722, Nº 1.121, Nº 1.297 y Nº 1.408, todas de 2005, de esta Subsecretaría,
+Resuelvo:
