@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 82 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 23 de junio de 2005.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Francisco Vidal Salinas, Ministro del Interior.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Luis Bates Hidalgo, Ministro de Justicia.- Sonia Tschorne Berestesky, Ministra de Vivienda y Urbanismo.
+Lo que transcribo a usted para su conocimiento.- Saluda a Ud., Adriana Delpiano Puelma, Subsecretaria de Desarrollo Regional y Administrativo.
