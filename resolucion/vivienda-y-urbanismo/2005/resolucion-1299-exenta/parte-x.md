@@ -7,7 +7,7 @@ de Selección Monto UF del
 Corte Cas Llamado
 Promedio
 Grupal
-V 555 Vulnerabilidad 20 24.360 UF
+V 555 Vulnerabilidad 20 21.280 UF
 Habilitación
 Social 15
 Condición de
@@ -31,9 +31,8 @@ San Felipe. Hasta las 14:00 hrs.
 Oficina Local de La Ligua:
 Vicuña Mackenna Nº198, La Ligua. Hasta las 14:00 hrs.
 Fecha: 9 de mayo Hasta 14:00 hrs.
-Lugar de postulación: Los mismos
-señalados para presentar los proyectos
-VIII 529 Vulnerabilidad 15 30.500 UF
+Lugar de postulación: Los mismos señalados para presentar los proyectos
+VIII 529 Vulnerabilidad 15 7560 UF
 Habilitación Social 5
 Condición de Pobreza 30
 Menor monto promedio
@@ -46,15 +45,16 @@ seleccionado en 10
 Llamado anterior
 Lugar de recepción de nuevos antecedentes: Depto. Técnico- Sub Depto.- Estudios y Proyectos SERVIU Región del Bío Bío Rengo Nº 476 - 3er Piso Fecha: 11 de mayo Hasta las 16:00 hrs.
 Lugar de postulación: Depto. Operaciones Habitacionales SERVIU Región del Bío Bío O'Higgins Nº 510- Concepción Hasta las 17:00 hrs.
-RM 564 Vulnerabilidad 20 420.000 UF
+RM 564 Vulnerabilidad 20 422.800 UF
 Habilitación Social 20
 Condición de Pobreza 20
 Menor monto promedio
 subsidio 20
 Mayor monto promedio
 aportes de Terceros 20
-Lugar de recepción de nuevos antecedentes: Arturo Prat 48 - 6º piso Santiago Centro Fecha: 9 de mayo Hasta las 17:00 hrs.
+Lugar de recepción de nuevos antecedentes: Arturo Prat 48 - 6º piso Santiago Centro
+Fecha: 9 de mayo Hasta las 17:00 hrs.
 Lugar de postulación: Arturo Prat 48 - 6º piso Santiago Centro Hasta las 17:00 hrs.
 3º.- A los criterios de selección antes señalados se agrega el puntaje correspondiente al Jurado Regional, el que no podrá ser superior a 20 puntos y cuyos criterios han sido definidos con anterioridad, sobre los cuales los interesados se podrán informar en las oficinas del SERVIU respectivo.
 El número de postulantes seleccionados en cada región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos para el otorgamiento del subsidio directo que, para cada caso se fija en la tabla anterior.
-4º.- Mediante resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de los grupos y de miembros seleccionados, nóminas que no serán objeto de revisión por reclamaciones o apelaciones de los postulantes que no resultaren seleccionados en el respectivo proceso. La difusión de dichas nóminas se realizará en un periódico de circulación regional o nacional.
+4º.- Mediante resoluciones de la Ministra de Vivienda y Urbanismo publicadas en el Diario Oficial, se aprobarán las nóminas de los grupos y miembros seleccionados. Las nóminas no serán objeto de revisión por reclamaciones o apelaciones por parte de los postulantes que no resultaren seleccionados en el respectivo proceso. La difusión de dichas nóminas se realizará en un periódico de circulación regional o nacional. Mediante resoluciones fundadas del Director del Serviu correspondiente se podrá modificar la lista de beneficiarios con objeto de acoger renuncias y reemplazos en los proyectos seleccionados
