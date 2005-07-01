@@ -1,4 +1,9 @@
-1º.- Deléguese la facultad y atribución de destinar para estudio e investigación científica, cadáveres y partes de éstos que se encuentran en el Servicio Médico Legal, por tratarse de casos del artículo Nº 121 del Código de Procedimiento Penal de 1894, o casos del artículo Nº 201 del nuevo Código Procesal Penal de 2000, según corresponda, en definitiva, por tratarse de casos médicos legales, y que cumplan los requisitos legales y reglamentarios para proceder a su destinación, según lo dispuesto en el artículo 151 del Libro Noveno del Código Sanitario, en relación con el artículo 10º inciso tercero del reglamento del Libro Noveno del Código Sanitario, en las siguientes personas:
+1º.- Deléguese la facultad y atribución de destinar
+para estudio e investigación científica, cadáveres y
+partes de éstos que se encuentran en el Servicio Médico
+Legal, por tratarse de casos del artículo Nº 121 del
+Código de Procedimiento Penal de 1894, o casos del
+artículo Nº 201 del nuevo Código Procesal Penal de 2000, según corresponda, en definitiva, por tratarse de casos médicos legales, y que cumplan los requisitos legales y reglamentarios para proceder a su destinación, según lo dispuesto en el artículo 151 del Libro Noveno del Código Sanitario, en relación con el artículo 10º inciso tercero del reglamento del Libro Noveno del Código Sanitario, en las siguientes personas:
 Región Titular
 Primera Dr. Pedro Iriondo Correa
 Segunda Dr. Martín Romero Marsilli
