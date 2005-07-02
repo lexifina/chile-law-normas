@@ -1,0 +1,3 @@
+1. Téngase por aprobada la Modificación del Plan Regulador Comunal de Peumo.
+2. Promúlgase y llévese a efecto la Modificación del Plan Regulador Comunal de Peumo.
+3. Remítase la Ordenanza Local de la Modificación del Plan Regulador Comunal de Peumo y la Resolución aprobatoria del Gobierno Regional para su publicación en el Diario Oficial. Una copia oficial de dichos documentos y Plano Regulador Comunal de Peumo Nº PRPE-1, serán archivados en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; en la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de O'Higgins, en el Conservador de Bienes Raíces correspondiente y en la Ilustre Municipalidad de Peumo.
