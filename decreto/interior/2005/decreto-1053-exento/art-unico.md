@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto exento Nº 864/05, de Interior donde se individualiza el vehículo fiscal propiedad del Ministerio Público asignado a la Dirección Ejecutiva Nacional, que debe decir: Automóvil, Peugeot, Modelo 407 SR
+2.0 Aut, Color Gris Fer, año 2005, Motor 10LH2Z1235553, Chasis 5L002886, Placa Unica YP-1744-K, y donde se individualiza el vehículo asignado a la Fiscalía Regional VI Región, que debe decir: Camioneta, Chevrolet, Astro Van 4.3 AT, año 2005, Motor C5B102298, Chasis 1GNDM19X25B102298, color azul metálico/beige, placa patente YL-9823-K.
