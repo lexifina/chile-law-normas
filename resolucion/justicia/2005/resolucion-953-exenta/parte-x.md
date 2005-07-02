@@ -1,0 +1,3 @@
+1.- Suprímese, a contar del día 9 de mayo de 2005, la Suboficina de Registro Civil e Identificación de Parral y la Circunscripción de Registro Civil de Catillo, ambas situadas en la comuna de Parral, provincia de Linares, VII Región del Maule, y anéxase su territorio jurisdiccional a la Circunscripción de Registro Civil de Parral.
+2.- Los nuevos límites de la Circunscripción de Parral serán los mismos establecidos para la comuna del mismo nombre en el decreto con fuerza de ley Nº 3-18715, de fecha 9 de junio de 1989.
+3.- Los Registros de la Suboficina que se suprime serán trasladados a la Oficina de Registro Civil e Identificación de Parral.
