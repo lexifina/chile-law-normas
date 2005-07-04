@@ -1,0 +1,1 @@
+Artículo único.- Para el primer mes de funcionamiento de los nuevos casinos de juego que se autoricen, el valor de la reserva diaria será equivalente a 2.000 unidades tributarias mensuales. En los meses siguientes se aplicará el procedimiento contemplado en el artículo 23 del presente reglamento.
