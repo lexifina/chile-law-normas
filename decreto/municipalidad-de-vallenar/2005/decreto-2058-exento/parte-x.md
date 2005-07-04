@@ -1,0 +1,1 @@
+Modifíquese la Ordenanza de Horario de Funcionamiento de Establecimientos de Expendio de Bebidas Alcohólicas, excluyendo de la restricción de horario el tramo comprendido en la calle Brasil entre Sargento Aldea y Faez de la ciudad de Vallenar.
