@@ -1,0 +1,1 @@
+Artículo transitorio: Para el año 2005 no se aplicará el plazo para acogerse a la exención a que alude el artículo 17 de la presente ordenanza y, por ende, podrá ser solicitada en cualquier época previa al vencimiento del pago correspondiente.
