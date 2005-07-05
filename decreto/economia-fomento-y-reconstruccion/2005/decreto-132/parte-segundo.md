@@ -1,0 +1,1 @@
+Artículo segundo.- En lo restante, se mantiene lo establecido en el decreto Nº 307, de 2001, en su texto vigente según la modificación que le fuera introducida por decreto Nº 156, de 2003, ambos de este Ministerio.
