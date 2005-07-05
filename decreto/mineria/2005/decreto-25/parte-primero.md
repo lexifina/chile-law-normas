@@ -1,0 +1,1 @@
+Artículo primero: Prorrógase por un período de dos años la concesión de exploración "Puyehue-Carrán 1", otorgada a la Universidad de Chile por decreto exento Nº 117, publicado en el Diario Oficial con fecha 25 de julio de 2003, a contar del término del período original de exploración, esto es, desde el día 25 de julio de 2005.
