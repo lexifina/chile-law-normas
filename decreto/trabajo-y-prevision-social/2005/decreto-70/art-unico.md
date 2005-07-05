@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar del 25 de abril del 2005 a don Cristóbal Pascal Cheetham, RUT.10.649.449-5, abogado, en el cargo de Subsecretario del Trabajo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
