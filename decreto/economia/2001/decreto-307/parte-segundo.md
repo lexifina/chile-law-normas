@@ -26,7 +26,8 @@ VIII - (Estación
 Chillán) 5.946,3 762,2 18
 Nota: En el artículo octavo se detallan otros
 puntos de la red primaria.
-Ubicación Estación Reductora de Chillán
-Sistema de Coordenadas PSAD 56
-Punto Norte (Km.) Este (Km.) Huso
-Estación Pinto 5.946,3 762,2 18
+Ubicación de Coordenadas ¹)
+Punto Norte (km) Este (km) Huso
+Estación Pinto 5929,9 248,0 19
+Estación Chillán 5946,6 763,4 18
+Nota: (1) Basadas en el Datum Geodésico Provisorio Sudamericano de 1956 (PSAD 56)
