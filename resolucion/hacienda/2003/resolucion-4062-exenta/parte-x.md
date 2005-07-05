@@ -47,12 +47,21 @@ superior a 30 días corridos.
 4. Las postulaciones se harán llegar ante la Dirección Nacional de Aduanas hasta el 15 de octubre de cada año, o al día hábil siguiente, por medio de un formulario que será proporcionado por el Servicio Nacional de Aduanas.
 5. Para los efectos del número 3.3, se considerará que existe dicha relación en los siguientes casos:
 a. Si una de ellas ocupa cargos de responsabilidad o dirección en una empresa de la otra;
-b. Si están legalmente reconocidas como asociadas en negocios;
+b. Si están legalmente reconocidas como asociadas
+en negocios;
 c. Si están en relación de empleador y empleado;
-d. Si una persona tiene, directa o indirectamente, la propiedad, el control o la posesión del 5% o más de las acciones o títulos en circulación de otro postulante.
-e. Si una de ellas controla directa o indirectamente a la otra;
-f. Si entre ellas existe vínculo familiar de parentesco hasta el tercer grado de consanguinidad y segundo de afinidad inclusive.
-g. Si ambas son controladas, directa o indirectamente, por una tercera persona. Existiendo dicho vínculo, dos o más productores podrán postular siempre que en conjunto no superen el límite máximo de 20 % establecido por el inciso cuarto del artículo 1º de la ley Nº 19.772, pudiendo hacer la petición en conjunto en una misma solicitud.
+d. Si una persona tiene, directa o
+indirectamente, la propiedad, el control o la
+posesión del 5% o más de las acciones o títulos
+en circulación de otro postulante.
+e. Si una de ellas controla directa o
+indirectamente a la otra;
+f. Si entre ellas existe vínculo familiar de
+parentesco hasta el tercer grado de
+consanguinidad y segundo de afinidad inclusive.
+g. Si ambas son controladas, directa o
+indirectamente, por una tercera persona.
+Existiendo dicho vínculo, dos o más productores podrán postular siempre que en conjunto no superen el límite máximo de 20 % establecido por el inciso cuarto del artículo 1º de la ley Nº 19.772, pudiendo hacer la petición en conjunto en una misma solicitud.
 6. Los representantes deberán estar premunidos de mandato constituido por escrito y autorizado ante Notario de cada productor que representen. Además, deberán acompañar los antecedentes de todos y cada uno de sus representados y copia de los contratos o precontratos donde conste que sus mandantes son los adquirentes de los contingentes, indicándose el destino de elaboración industrial de productos alimenticios clasificados en una posición arancelaria diferente que le darán a los insumos.
 7. Para los efectos de acreditar tanto el cumplimiento de los requisitos establecidos precedentemente como la limitación en el uso y cantidad del contingente, a que se refiere el artículo 1° de la ley N° 19.772, el productor y el representante - cuando proceda - deberán suscribir la declaración jurada contenida en el formulario.
 ASIGNACION DE CONTINGENTES
@@ -66,7 +75,8 @@ VER FORMULA EN DIARIO OFICIAL DE 31.10.2003, PÁGINA 5.
 donde:
 Pi = Proporción del productor i
 Ui = Utilización de azúcar del productor i
-(Ui = Suma de utilizaciones de azúcar de todos los productores
+(Ui = Suma de utilizaciones de azúcar de todos los
+productores
 12. Los productores, individualmente considerados, que representen una proporción superior al 20% en la utilización total del azúcar tendrán una asignación igual al 20%, valor límite de asignación individual según establece la ley. La diferencia que se genere, será distribuida proporcionalmente entre todos los demás productores cuya participación sea inferior a dicho valor.
 VER FORMULA EN DIARIO OFICIAL DE 31.10.2003, PÁGINA 5.
 donde:
@@ -148,9 +158,11 @@ Esta resolución no constituirá un título de valor y, por consiguiente, no pod
 28. Será responsabilidad de los productores prever que su declaración de ingreso para la importación del cupo asignado cumpla con los límites señalados en la asignación definitiva.
 IMPORTACION Y UTILIZACION DE LOS CONTINGENTES ASIGNADOS
 29. Las cuotas asignadas podrán ser importadas dentro del período indicado en el número 27, oportunidad en que las declaraciones de importación deberán encontrarse totalmente tramitadas y las mercancías nacionalizadas. En casos debidamente justificados, el Director Nacional de Aduanas podrá prorrogar la fecha máxima de importación del contingente asignado, hasta por un plazo de 30 días hábiles, previa solicitud del productor beneficiado efectuada antes del vencimiento del plazo.
-30. Los contingentes asignados y no importados a la
-fecha de vencimiento del plazo o de su prórroga si la hubiere, quedarán a la libre disposición de los productores interesados, con la limitación a que se refiere el número 12. Dichos saldos serán asignados de acuerdo al orden cronológico en que se acepten las declaraciones de importación.
-31. Si el productor beneficiado no importare la totalidad del contingente asignado, en el período previsto o su prórroga, o le diere un destino diferente, total o parcialmente, al señalado en el artículo 3º de la ley o de la presente resolución, no podrá postular en el proceso de asignación para el período siguiente.
+30. El productor beneficiado podrá renunciar libremente y en forma expresa, a la totalidad o a una parte de su asignación, hasta el 31 de julio de cada año.
+El Servicio publicará en su página Web, el segundo día hábil del mes de agosto, la totalidad de los contingentes renunciados. Si los contingentes renunciados representaren una cantidad superior al 10% del total de los contingentes asignados en el proceso, ellos serán distribuidos en partes iguales entre los productores beneficiados que no hubieren renunciado y que manifiesten expresamente su interés dentro de los 5 días hábiles siguientes a la publicación de los contingentes renunciados.
+El proceso de esta asignación finalizará a más tardar el 16 de agosto del mismo año o el día hábil siguiente. Estas nuevas asignaciones deberán importarse dentro del plazo previsto en el número 29."
+31. Los contingentes asignados y no importados, a la fecha de vencimiento del plazo o de su prórroga si la hubiere, quedarán a la libre disposición de los productores interesados, con la limitación a que se refiere el número 12. Dichos saldos serán asignados de acuerdo al orden cronológico en que se acepten las declaraciones de importación.
+El productor beneficiado, que al término del período previsto o su prórroga quedare con un saldo sin importar superior al 10% del total de su asignación, o le diere un destino diferente, total o parcialmente, al señalado en el artículo 3º de la ley o de la presente resolución, no podrá postular en el proceso de asignación para el período siguiente.
 DIFUSION DE LA INFORMACION
 32. El Servicio Nacional de Aduanas mantendrá un sistema de información a través de su página web, indicando los saldos disponibles por contingente, subpartida y país de origen.
 PARRAFO ELIMINADO
@@ -158,6 +170,7 @@ PARRAFO ELIMINADO
 En el caso del número 30, la publicación se hará l día hábil siguiente al vencimiento de la prórroga.
 FISCALIZACION
 34. Los beneficiarios deberán mantener un sistema de control simple y expedito que permita a la Aduana verificar - cuando lo estime conveniente - el uso del contingente asignado. Los antecedentes deberán mantenerse en la dirección indicada en la solicitud, siendo obligación del productor comunicar a la Dirección Nacional de Aduanas, cualquier cambio de domicilio.
+Si el contingente asignado tiene país de origen asociado, el importador beneficiario deberá estar en condiciones de acreditar el origen mediante documentos que se consideren idóneos para tal fin, tales como certificados de origen, factura del proveedor extranjero, documentos de transporte u otros."
 OBLIGACION DE INFORMAR
 35. El Servicio Nacional de Aduanas informará, en el primer trimestre de cada año - respecto del año inmediatamente anterior - a las Comisiones de Hacienda y de Agricultura de la Cámara de Diputados, acerca de la utilización de estos contingentes, así como respecto del comportamiento de las importaciones de los productos afectos al Sistema de Bandas de Precio y aquéllos de los capítulos 10, 11, 17, 18, 19, 20 y 21 del Arancel Aduanero.
 DEROGACION
