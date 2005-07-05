@@ -1,0 +1,1 @@
+Artículo tercero.- Producto de la modificación que considera este decreto, copia de los planos de servidumbres contemplados en el proyecto, en su nueva denominación y revisión, conforman lo que reemplaza, en lo que corresponde, a los contemplados originalmente en el decreto que se modifica.
