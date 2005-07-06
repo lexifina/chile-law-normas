@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Promoción y Prevención Bonifacia Rodríguez", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 28 de mayo de 2004, otorgada ante la Notario Público de Santiago, doña María Isabel Zagal Cisternas.
