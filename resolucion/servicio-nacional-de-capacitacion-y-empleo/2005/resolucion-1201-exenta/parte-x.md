@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 1.201, de 24 de junio de 2005, del Servicio Nacional de Capacitación y Empleo, deja sin efecto la cancelación de inscripción en el Registro Nacional del organismo técnico de capacitación "Centro Internacional Personalizado de Extensión Cultural S.A." RUT. 96.716.470-4, contenida en resolución exenta Nº 01056, de 3 de marzo de 1995.
