@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Corporación de Desarrollo Maule Sur - Chile", que podrá usar también el nombre "O.N.G. Maule Sur - Chile", con domicilio en la provincia de Cauquenes, Séptima Región del Maule.
+2 - Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 606, con fecha 12 de noviembre de 2002, ante el Notario Público de Cauquenes don José Joaquín Tejos Henríquez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
