@@ -7,7 +7,7 @@ Promedio
 Grupal Puntaje criterios
 de Selección Monto UF del
 Llamado
-I 553 Vulnerabilidad 20 133.152 UF
+I 553 Vulnerabilidad 20 71.248 UF
 Habilitación Social 20
 Condición de Pobreza 20
 Menor monto 20
@@ -25,7 +25,7 @@ IQUIQUE, Remodelación Oscar Bonilla Block D-11 Hasta las 13:00 hrs.
 Lugar de postulación:
 ARICA:18 de Septiembre Nº 122; Hora: De 9:00 a 13:00 hrs.
 IQUIQUE, Remodelación Oscar Bonilla Block D-11 Hasta las 13:00 hrs.
-II 563 Vulnerabilidad 20 139.868 UF
+II 563 Vulnerabilidad 20 133.968 UF
 Habilitación Social 10
 Condición de Pobreza 30
 Menor monto 20
@@ -39,7 +39,7 @@ seleccionado
 en Llamado anterior
 Lugar de recepción de nuevos antecedentes: SERVIU y Delegaciones Fecha: 08 de Junio , Hasta las 13:00 hrs.
 Lugar de postulación: SERVIU y Delegaciones Hasta las 13:00 hrs.
-IV 533 Vulnerabilidad 20 301.812 UF
+IV 533 Vulnerabilidad 20 342.828 UF
 Habilitación Social 10
 Condición de Pobreza 30
 Menor monto promedio 20
@@ -50,9 +50,10 @@ Puntaje Adicional 15
 al Proyecto no
 seleccionado en
 Llamado anterior
-Lugar de recepción de nuevos antecedentes: SERVIU (Almagro Nº 372, La Serena) o en Delegaciones Provinciales Fecha: 08 de Junio Hasta las 13:30 hrs.
+Lugar de recepción de nuevos antecedentes: SERVIU (Almagro Nº 372, La Serena) o en Delegaciones Provinciales
+Fecha: 08 de Junio Hasta las 13:30 hrs.
 Lugar de postulación: SERVIU (Almagro Nº 372, La Serena) o en Delegaciones Provinciales Hasta las 13:30 hrs.
-V 555 Vulnerabilidad 20 490.688 UF
+V 555 Vulnerabilidad 20 537.660 UF
 Habilitación Social 15
 Condición de Pobreza 25
 Menor monto 20
@@ -61,7 +62,8 @@ Mayor monto
 promedio aportes
 de Terceros 20
 Lugar de recepción de nuevos antecedentes:
-SERVIU: Bellavista Nº 168, entrepiso, Valparaíso. Delegación de Quillota: San Martín Nº 50, Quillota.
+SERVIU: Bellavista Nº 168, entrepiso, Valparaíso.
+Delegación de Quillota: San Martín Nº 50, Quillota.
 Delegación San Antonio: Hasta las 14:00 hrs
 Barros Luco Nº 1490,
 San Antonio.
@@ -75,7 +77,7 @@ Mackenna Nº 198,
 La Ligua.
 Fecha: 08 de Junio Hasta 14:00 hrs.
 Lugar de postulación: Los mismos señalados para presentar los proyectos
-VI 532 Vulnerabilidad 15 70.664 UF
+VI 532 Vulnerabilidad 15 72.736 UF
 Habilitación Social 15
 Condición de Pobreza 30
 Menor monto 20
@@ -88,9 +90,10 @@ al Proyecto no
 seleccionado en
 Llamado
 anterior
-Lugar de recepción de nuevos antecedentes: SERVIU VI Región Of. 212 Fecha: 08 de Junio Hasta las 13:30 hrs.
+Lugar de recepción de nuevos antecedentes: SERVIU VI Región Of. 212
+Fecha: 08 de Junio Hasta las 13:30 hrs.
 Lugar de postulación: SERVIU VI Región Of. 212 Hasta las 18:00 hrs.
-VII 527 Vulnerabilidad 20 165.732 UF
+VII 527 Vulnerabilidad 20 165.752 UF
 Habilitación Social 10
 Condición de Pobreza 30
 Menor monto 20
@@ -101,7 +104,8 @@ Puntaje Adicional 20
 al Proyecto no
 seleccionado en Llamado
 anterior
-Lugar de recepción de nuevos antecedentes: SERVIU VII Región 2 Norte Nº 925 Fecha: 08 de Junio Hasta las 18:00 hrs.
+Lugar de recepción de nuevos antecedentes: SERVIU VII Región 2 Norte Nº 925
+Fecha: 08 de Junio Hasta las 18:00 hrs.
 Lugar de postulación: SERVIU VII Región 2 Norte Nº 925 Hasta las 13:00 hrs.
 VIII 529 Vulnerabilidad 15 335.500 U.F.
 Habilitación Social 5
@@ -129,12 +133,11 @@ Puntaje Adicional 20
 al Proyecto no
 seleccionado en Llamado
 anterior
-Lugar de recepción de nuevos antecedentes: SERVIU IX
-Región
+Lugar de recepción de nuevos antecedentes: SERVIU IX Región
 Fecha: 08 de Junio Hasta las 14:00 hrs.
 Lugar de postulación:
 SERVIU IX Región Hora: 9:30 a 14:00 hrs.
-X 543 Vulnerabilidad 25 335.861U.F.
+X 543 Vulnerabilidad 25 332.752 U.F.
 Habilitación Social 10
 Condición de Pobreza 25
 Menor monto 20
@@ -146,9 +149,12 @@ Puntaje Adicional 10
 al Proyecto no
 seleccionado en Llamado
 anterior
-Lugar de recepción de nuevos antecedentes: Urmeneta N° 680, Puerto Montt.
-Fecha: 08 de Junio Hasta las 12:00 hrs. Lugar de postulación: Urmeneta N° 680, Puerto Montt Hasta las 16:00 hrs.
-XI 543 Vulnerabilidad 20 72.288 U.F.
+Lugar de recepción de
+nuevos antecedentes: Urmeneta N° 680, Puerto Montt.
+Fecha: 08 de Junio Hasta las 12:00 hrs.
+Lugar de postulación: Urmeneta N° 680, Puerto Montt
+Hasta las 16:00 hrs.
+XI 543 Vulnerabilidad 20 73.728 U.F.
 Habilitación Social 15
 Condición de Pobreza 25
 Menor monto 20
@@ -156,9 +162,12 @@ promedio subsidio
 Mayor monto 20
 promedio aportes
 de Terceros
-Lugar de recepción de nuevos antecedentes: SERVIU Aysén Dpto. Operaciones Habitacionales Freire N° 5
-Primer piso Coyhaique Fecha: 08 de Junio Hasta las 17:00 hrs. Lugar de postulación: SERVIU Aysén Depto Operaciones Habitacionales Freire N° 5 Primer piso Coyhaique Hasta las 17:00 hrs.
-XII 543 Vulnerabilidad 20 44.494 UF
+Lugar de recepción de nuevos antecedentes: SERVIU Aysén Dpto. Operaciones Habitacionales Freire N° 5 Primer piso Coyhaique Fecha: 08 de Junio Hasta las 17:00 hrs.
+Lugar de postulación: SERVIU Aysén Depto Operaciones
+Habitacionales Freire N° 5 Primer
+piso Coyhaique Hasta las 17:00
+hrs.
+XII 543 Vulnerabilidad 20 20.304 UF
 Habilitación Social 20
 Condición de Pobreza 20
 Menor monto 20
@@ -178,7 +187,7 @@ Lugar de postulación: Punta Arenas: Croacia Nº 722
 Hasta las 17:00 hrs.
 Puerto Natales: Ladrilleros Nº 516 Hasta las 17:00
 hrs.
-RM 564 Vulnerabilidad 20 752.040 U.F.
+RM 564 Vulnerabilidad 20 746.848 U.F.
 Habilitación Social 20
 Condición de Pobreza 20
 Menor monto 20
@@ -190,11 +199,8 @@ Puntaje Adicional 20
 al Proyecto no
 seleccionado en Llamado
 anterior
-Lugar de recepción de nuevos antecedentes: Arturo
-Prat 48 -6º piso Santiago Centro Fecha: 08 de Junio
-Hasta las 17:00 hrs.
-Lugar de postulación: Arturo Prat 48- 6º piso Santiago
-Centro Hasta las 17:00 hrs.
+Lugar de recepción de nuevos antecedentes: Arturo Prat 48 -6º piso Santiago Centro Fecha: 08 de Junio Hasta las 17:00 hrs.
+Lugar de postulación: Arturo Prat 48- 6º piso Santiago Centro Hasta las 17:00 hrs.
 3º.- A los criterios de selección antes señalados se agrega el puntaje correspondiente al Jurado Regional, el que no podrá ser superior a 20 puntos y cuyos criterios han sido definidos con anterioridad, sobre los cuales los interesados se podrán informar en las oficinas del SERVIU respectivo.
 El número de postulantes seleccionados en cada región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos para el otorgamiento del subsidio directo que, para cada caso se fija en la tabla anterior.
 4º.- Mediante resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de los grupos y de miembros seleccionados, nóminas que no serán objeto de revisión por reclamaciones o apelaciones de los postulantes que no resultaren seleccionados en el respectivo proceso. La difusión de dichas nóminas se realizará en un periódico de circulación regional o nacional.
