@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Segundo Protocolo Adicional y su Anexo al Acuerdo de Complementación Económica Nº 38 entre la República de Chile y la República del Perú, suscrito el 17 de febrero de 2005; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
