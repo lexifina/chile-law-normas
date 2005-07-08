@@ -1,0 +1,2 @@
+1º.- Restitúyase al Serviu IV Región de Coquimbo, por parte de la beneficiaria individualizada en el considerando b) de esta resolución, tanto el subsidio directo como el subsidio implícito recibidos al valor de la Unidad de Fomento vigente a la fecha de la restitución, aplicados a la compra de una vivienda en la IV Región de Coquimbo.
+2º.- El Serviu IV Región de Coquimbo arbitrará las medidas necesarias para obtener la restitución de los subsidios aludidos en el número anterior.
