@@ -1,0 +1,2 @@
+Artículo 42º: La citación y tabla de la sesión serán remitidas por el Secretario del Consejo con una anticipación de a lo menos 48 horas a la sesión respectiva mediante carta certificada (u otro medio, atendida las características geográficas de la comuna) y al domicilio que cada Consejero haya registrado en el municipio.
+Sin perjuicio de lo anterior, el Secretario procurará medios idóneos para asegurar la asistencia y debida información de cada Consejero previa a la sesión correspondiente.
