@@ -1,0 +1,4 @@
+LEY NUM. 20.031
+INTERPRETA EL ARTICULO 26 DEL DECRETO LEY Nº 3.063, DE 1979, CON EL PROPOSITO DE FACILITAR EL FUNCIONAMIENTO DE MICROEMPRESAS FAMILIARES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
