@@ -1,0 +1,2 @@
+Artículo 6º: El señor Juez de Policía Local al conceder la conmutación de la multa por la realización de trabajos en beneficio de la comunidad establecerá en su resolución el número de días por los cuales deban efectuarse dichos trabajos, así como la fecha en que el infractor deberá dar inicio al cumplimiento de dicha sanción. Esta resolución deberá ser comunicada por escrito al jefe del Departamento de Aseo.
+Además, en su resolución el señor Juez deberá ordenar al infractor presentarse en la unidad señalada a objeto de que éste dé inicio al cumplimiento de la sanción.
