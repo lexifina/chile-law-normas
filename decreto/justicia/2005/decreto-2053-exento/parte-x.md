@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de la Sociedad Chilena de Cardiología y Cirugía Cardiovascular", pudiendo emplear para todos los efectos el nombre "Fundación Sochicar", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de julio y 23 de septiembre de 2004, ambas otorgadas en la Notaría Pública de Santiago, de don Jaime Morandé Orrego.
