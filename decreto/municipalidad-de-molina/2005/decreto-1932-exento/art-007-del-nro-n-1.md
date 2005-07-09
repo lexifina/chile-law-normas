@@ -1,0 +1,1 @@
+Artículo 7º: El jefe del Departamento de Aseo deberá llevar un libro de asistencia de las personas que realicen trabajos comunitarios ordenados por el señor Juez de Policía Local y registrará las observaciones que correspondan.
