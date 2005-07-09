@@ -1,0 +1,1 @@
+Artículo 8º: El Secretario del Juzgado de Policía Local comunicará por escrito al jefe del Departamento de Aseo el nombre, cédula de identidad y domicilio del infractor condenado, así como el trabajo a realizar y rol de la causa correspondiente.
