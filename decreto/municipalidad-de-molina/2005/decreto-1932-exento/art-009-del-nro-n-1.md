@@ -1,0 +1,1 @@
+Artículo 9º: El jefe del Departamento de Aseo informará al señor Juez de Policía Local respectivo el cumplimiento de los trabajos en los días ordenados por el magistrado. El informe señalado deberá efectuarse dentro de los tres días hábiles siguientes a la ejecución de la última jornada de trabajo realizado por la persona beneficiada con la conmutación.
