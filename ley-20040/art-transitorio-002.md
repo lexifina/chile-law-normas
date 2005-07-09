@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- El mayor gasto que demande la aplicación de la presente ley durante el año 2005, se financiará con cargo al ítem 50-01-02-24-01.020 de la Partida Tesoro Público de la Ley de Presupuestos vigente.".
