@@ -1,0 +1,1 @@
+Artículo 10º: El jefe del Departamento de Aseo informará al señor Juez de Policía Local correspondiente cualquier situación de incumplimiento por parte de las personas que deban realizar trabajos en beneficio de la comunidad, al término del período fijado por el tribunal.
