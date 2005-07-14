@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de Chile y el Gobierno de la República de Rumania en Materia de Cooperación en la Prevención y Lucha contra el Consumo Indebido y el Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas, suscrito el 11 de octubre de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
