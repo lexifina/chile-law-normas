@@ -1,0 +1,3 @@
+MODIFICA LEY GENERAL DE SERVICIOS SANITARIOS (DFL MOP Nº 382), EN MATERIA DE LICITACION DE LA PROVISION DEL SERVICIO SANITARIO DENTRO DEL LIMITE URBANO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
