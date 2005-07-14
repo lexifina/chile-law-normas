@@ -1,0 +1,1 @@
+Artículo único.- Modifícase la resolución exenta Nº 469 (V. y U), de 2005, que fija el valor de las solicitudes de inscripción y de los certificados de inscripción que indica, en el sentido de reemplazar en su número 1º la expresión "$10.000 (Diez mil pesos), IVA incluido," por la expresión "$10.000 (Diez mil pesos),".
