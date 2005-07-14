@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Federación de Juntas de Vigilancia de la VI Región", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de marzo y 1 de junio de 2005, ambas otorgadas en la Notaría Pública de Santiago de don Sergio Rodríguez Garcés.
