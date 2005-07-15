@@ -1,0 +1,1 @@
+Artículo 3º transitorio.- La modificación que se contempla en el artículo 6º no será aplicable a las Oficiales del Escalafón Femenino de Orden y Seguridad (E.F.), declarado en extinción, mientras permanezcan en éste.
