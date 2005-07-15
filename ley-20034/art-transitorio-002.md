@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- El encasillamiento del personal a que se refiere el artículo 3º, en el Escalafón de Orden y Seguridad, se hará a proposición de la Dirección General de Carabineros y se materializará mediante decretos supremos suscritos por el Ministro de Defensa Nacional, con la fórmula "Por orden del Presidente de la República".
