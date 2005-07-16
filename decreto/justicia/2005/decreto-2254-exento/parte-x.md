@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional y para el Mantenimiento del Culto", que también podrá usar para todos los efectos legales, el nombre de "Fundación Feculto", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de enero y 11 de mayo de 2005, otorgadas en la Notaría Pública de Santiago, de don Sergio Rodríguez Garcés.
