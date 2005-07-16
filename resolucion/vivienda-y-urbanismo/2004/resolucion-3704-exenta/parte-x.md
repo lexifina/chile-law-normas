@@ -10,25 +10,19 @@ PVC
 - Determinación resistencia al impacto NCh815.Of1995 Tubos de poli (cloruro de vinilo) (PVC) rígido - Método de ensayo
 - Determinación a la calidad de la extrusión NCh815.Of1995 Tubos de poli (cloruro de vinilo) (PVC) rígido - Métodos de ensayo
 - Determinación de Determinación de agua NCh769.Of1996 Plásticos - Determinación de absorción de agua y de las materias solubles en agua
-- Determinación de Determinación por efecto del calor NCh1649.Of1996 Tubos plásticos -
-Determinación de la contracción longitudinal por efecto del calor
+- Determinación de Determinación por efecto del calor NCh1649.Of1996 Tubos plásticos - Determinación de la contracción longitudinal por efecto del calor
 Polipropileno
 - Impacto según NCh2089.Of1999 Tubos de propileno copolímero de impacto para conducción de agua fría y caliente bajo presión
 - Resistencia a la tracción, según NCh2089.Of1999 Tubos de propileno copolímero de impacto para conducción de agua fría y caliente bajo presión
-- Resistencia a la presión hidrostática interior, según NCh814.EOf1972 Tubos de material plástico -
-Resistencia a la presión hidrostática interior
+- Resistencia a la presión hidrostática interior, según NCh814.EOf1972 Tubos de material plástico - Resistencia a la presión hidrostática interior
 - Impacto según NCh2556.Of2000 Tubos de propileno copolímero random para conducción de agua fría y caliente bajo presión
-- Contracción longitudinal por efecto del calor, según NCh1649.Of1996 Tubos plásticos -
-Determinación de la contracción longitudinal por efecto del calor
+- Contracción longitudinal por efecto del calor, según NCh1649.Of1996 Tubos plásticos - Determinación de la contracción longitudinal por efecto del calor
 Polietileno
 - Resistencia a la tracción, según ISO6259-1:1997 Thermoplastics pipes - Determination of tensile properties - Part 1: General test method
-- Contracción longitudinal por efecto del calor, según NCh1649.Of1996 Tubos plásticos -
-Determinación de la contracción longitudinal por efecto del calor
-- Resistencia a la presión hidrostática interior, según NCh814.EOf1972 Tubos de material plástico -
-Resistencia a la presión hidrostática interior
+- Contracción longitudinal por efecto del calor, según NCh1649.Of1996 Tubos plásticos - Determinación de la contracción longitudinal por efecto del calor
+- Resistencia a la presión hidrostática interior, según NCh814.EOf1972 Tubos de material plástico - Resistencia a la presión hidrostática interior
 a.2) Baldosas:
-- Ensayos, según NCh873.Of1999 Construcción -
-Baldosas plásticas - Métodos de ensayo
+- Ensayos, según NCh873.Of1999 Construcción - Baldosas plásticas - Métodos de ensayo
 b) PLANCHAS Y TEJAS DE FIBROCEMENTOS
 - Ensayos de planchas planas, planchas onduladas y tejuelas planas, según NCh1909.Of1982 Fibro- cemento - Planchas planas, planchas onduladas y tejuelas planas - Ensayos
 c) PREFABRICADOS DE HORMIGON
@@ -49,9 +43,12 @@ c.5) Pastelones
 c.6) Tejas planas
 - Ensayos tejas planas, según NCh189.Of1961 Tejas planas de hormigón simple - Ensayos
 d) LADRILLOS CERAMICOS
-- Ensayos de ladrillos arcillosos, según NCh167.Of2001 Construcción - Ladrillos cerámicos - Ensayos
-- Verificación y dimensiones, según NCh168.Of2001 Construcción - Ladrillos cerámicos - Verificación dimensional y geométrica
-- Ensayos, según NCh2123.Of1997 Mod 2003 Albañilería confinada - Requisitos de diseño y cálculo
+d) Ladrillos Cerámicos
+d.1) Ensayos Generales
+- Ensayos de ladrillos arcillosos, según NCh167.Of2001 Construcción - Ladrillos cerámicos - Ensayos.
+- Verificación y dimensiones, según NCh168.Of2001 Construcción - Ladrillos cerámicos - Verificación dimensional y geométrica.
+d.2) Ensayos Especiales
+- Ensayos, según NCh2123.Of1997 Mod 2003 Albañilería confinada - Requisitos de diseño y cálculo.".
 e) PUERTAS
 e.1) Puertas de madera:
 - Hojas de puertas lisas de madera, según NCh723.Of1987 Hojas de puertas lisas de madera - Métodos de ensayos generales
