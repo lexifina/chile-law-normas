@@ -1,6 +1,6 @@
 # Resolución 801 de 1996, Ministerio de Economía, Fomento y Reconstrucción, publicado el 4 de junio de 1996
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=35607&idVersion=1996-06-04>
-- Date: 1996-06-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de junio de 1996 (1996-06-04); publicada en el Diario Oficial el 4 de junio de 1996, promulgada el 6 de mayo de 1996)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=35607&idVersion=2005-07-16>
+- Date: 2005-07-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de julio de 2005 (2005-07-16))
 - Text layer: html
 - Units: 1
