@@ -1,0 +1,1 @@
+Anótese, publíquese en el diario local, y transcríbase a Carabineros de Chile, Juzgado de Policía Local y Unidades Municipales Correspondientes.- José Manuel Morales Espinoza, Alcalde.- Luis Rubén Reyes Adasme, Secretario Municipal.
