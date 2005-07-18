@@ -9,8 +9,7 @@ Sistema Punto-Multipunto
 Estación origen Frecuencia Tx de Estación destino
 Estación Tipo A " B
 Pomaire Base 5.725,00 - 5.850,00 MHz Terminales
-Tecnología: Espectro ensanchado de secuencia directa.
-Características técnicas comunes
+Tecnología: Espectro ensanchado de secuencia directa. Características técnicas comunes
 Radioenlace Punto-Punto
 VER DIARIO OFICIAL DE 14.07.2005, PÁGINA 11.
 Sistema Punto-Multipunto
