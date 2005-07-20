@@ -1,0 +1,9 @@
+Por resolución exenta Nº 2.033, de 5 de julio de 2005, de esta Subsecretaría, autorízase a SOCIEDAD PESQUERA SAN FELIX S.A., para continuar desarrollando actividades pesqueras con la nave "Pacific Sea", cuyas características náuticas son las siguientes:
+Matrícula 2115
+Eslora de arqueo 19,34 m
+TRG (Nacional) 68,46
+Manga 5,53 m
+Arte de pesca Palangre, enmalle, trampas.
+La peticionaria podrá desarrollar actividades pesqueras extractivas con la embarcación individualizada precedentemente, en el área marítima comprendida entre la I a la X regiones, por fuera del área de reserva artesanal, donde podrá capturar con palangre y enmalle, el recurso hidrobiológico Albacora o Pez espada.
+Autorízase a Sociedad Pesquera San Félix S.A. para ampliar actividades extractivas con la nave "Pacific Sea", en las áreas marítimas que se indica, donde podrá capturar los siguientes recursos hidrobiológicos: a) En el área marítima comprendida entre la I a la V Región, por fuera del área de reserva artesanal, con palangre: Atún de aleta amarilla y Atún de aleta larga; b) En el área marítima comprendida entre la I a la X Región, por fuera del área de reserva artesanal, con palangre: Marrajo o tiburón, Atún de ojos grandes, Azulejo, Atún de aleta azul amarilla, Atún chauchera, Marlín rayado y Barrilete; c) En el área marítima comprendida entre la I a la III Región, por fuera del área de reserva artesanal, con palangre: Bonito y Dorado; d) En el área marítima comprendida entre la I a la XI regiones, por fuera del área de reserva artesanal, con trampas: Langosta enana; e) En el área marítima correspondiente a la XI Región, por fuera del área de reserva artesanal, con trampas: Centolla.
+Déjanse sin efecto las resoluciones Nº 324, Nº 429 y Nº 1.017, todas de 1998 y Nº 1.466 de 2001, todas de esta Subsecretaría.
