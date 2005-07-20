@@ -1,0 +1,1 @@
+Artículo 4º.- Durante el año 2005 y en caso que los servicios de asistencia técnica sean contratados con un municipio, a éstos no se les exigirá el requisito de estar inscritos en el Registro señalado en el artículo 30 de este reglamento.
