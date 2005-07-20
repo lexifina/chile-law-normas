@@ -1,1 +1,0 @@
-Artículo 3º Transitorio.- Una vez aplicado el programa piloto, el Minvu deberá efectuar una evaluación de sus resultados, la que incluirá, a lo menos, una comparación de los requerimientos señalados en el artículo 8º en relación con los resultados efectivos.
