@@ -1,0 +1,1 @@
+Artículo 1º.- No obstante lo dispuesto en la letra b) del artículo 7º, durante el año 2005, el Ministro de Vivienda y Urbanismo, mediante resoluciones fundadas, podrá autorizar que en determinadas regiones, provincias o comunas del país se pueda participar en este Programa con viviendas cuya antigüedad mínima sea de 10 años.
