@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Jubilados, Pensionados y Montepiadas del Ex-Servicio Seguro Social, Ley Nº 10.383, de Copiapó", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 31, con fecha 15 de octubre de 2003 y la escritura pública de 23 de septiembre de 2004, ambos otorgados en la Notaría Pública de Copiapó de don Hernán Cañas Valdés.
