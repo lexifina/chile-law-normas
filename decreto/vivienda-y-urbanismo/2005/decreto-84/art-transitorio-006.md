@@ -1,0 +1,1 @@
+Artículo 6º.- En el mes de diciembre de 2005, el Minvu iniciará la evaluación de los postulantes seleccionados durante ese año, que postularon acreditando Ficha CAS, evaluación que se efectuará en relación a su calificación socioeconómica expresada en la señalada Ficha.
