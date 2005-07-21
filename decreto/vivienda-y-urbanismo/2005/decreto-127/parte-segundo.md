@@ -1,0 +1,1 @@
+Artículo segundo.- Modifícase el D.S. N°152 (V. y U.), de 2003, en el sentido de reemplazar en el artículo 1° inciso tercero, en el artículo 3° inciso primero y en el artículo 4° inciso primero, la expresión "marzo de 2007" por "diciembre de 2007".
