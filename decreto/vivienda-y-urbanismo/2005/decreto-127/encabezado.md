@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 96, DE 2005, QUE DISPUSO BENEFICIOS PARA DEUDORES HABITACIONALES DE LOS SERVICIOS DE VIVIENDA Y URBANIZACION QUE SE ENCUENTREN EN LAS CONDICIONES QUE INDICA Y DECRETO N°152, DE 2003
+Núm. 127.- Santiago, 8 de julio de 2005.- Visto: El D.L. Nº 539, de 1974; el D.L. Nº 1.305, de 1975; la Ley Nº 16.391 y en especial lo previsto en su artículo 21, inciso cuarto; los decretos supremos N°96 y N°152, ambos de Vivienda y Urbanismo de 2005 y 2003, respectivamente; las facultades que me confiere el número 8º del artículo 32 de la Constitución Política de la República de Chile, y
+Decreto:
