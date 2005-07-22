@@ -1,0 +1,5 @@
+1º.- Autorízase el funcionamiento del Terminal de Buses Urbanos de propiedad de la Empresa de Transportes Línea Nº 9 S.A., ubicado en calle Pedro de Valdivia Nº 02750, destinado al uso de los buses de la línea de locomoción colectiva urbana Nº 9, de la ciudad de Temuco, siendo su responsable ante esta Secretaría Regional Ministerial el representante legal de dicha línea.
+2º.- El terminal antes señalado tendrá una capacidad de hasta cien (100) vehículos usuarios, y satisface los requisitos mínimos de infraestructura física que establece la O.G.U.C.
+3º.- Se establece en este documento que la persona encargada de la administración del terminal es don José Ernesto Fuentes Castillo, cédula identidad Nº 3.827.319-1.
+4º.- Esta autorización es sin perjuicio del total cumplimiento de toda la normativa legal y reglamentaria, aplicable por parte de la empresa autorizada, que será la única y exclusiva responsable del cumplimiento de dicha obligación.
+5º.- Manténgase esta documentación en un lugar visible en el establecimiento, para cuando sea requerida por las autoridades competentes.
