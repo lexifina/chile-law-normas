@@ -1,0 +1,3 @@
+1. Declárase que el agente de la sucursal chilena de Fleet National Bank ha puesto en conocimiento de esta Superintendencia la fusión de dicha empresa bancaria con Bank of America, National Association, con lo cual el banco resultante de la fusión pasa a denominarse Bank of America, National Association.
+2. Apruébase el aumento de capital de BankBoston, N.A. agencia en Chile de Bank of America, National Association de $113.859.179.578 a $161.845.253.837.
+Inscríbase esta resolución en el Registro de Comercio del Conservador de Bienes Raíces de Santiago y publíquese en el Diario Oficial, todo ello dentro de sesenta días contados desde la fecha de esta resolución.-
