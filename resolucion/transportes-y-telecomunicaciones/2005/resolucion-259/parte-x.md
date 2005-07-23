@@ -1,0 +1,1 @@
+Resolución Nº 259, de 15 de junio de 2005, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones VII Región, dispuso inicio marcha blanca Concesión Uno adjudicada a Middleton y Compañía Limitada en Constitución y Curicó. Revisiones durante período serán gratuitas.
