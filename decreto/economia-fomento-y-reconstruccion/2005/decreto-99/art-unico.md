@@ -81,57 +81,13 @@ La clasificación de área típica correspondiente a cada empresa concesionaria 
 Para los efectos de la aplicación del presente decreto se entenderá por usuario o cliente a la persona natural o jurídica que acredite dominio sobre un inmueble o instalaciones que reciben suministro eléctrico en carácter de usuario no sometido a regulación de precios, haciendo uso de instalaciones de distribución. En este inmueble o instalación quedarán radicadas todas las obligaciones derivadas del servicio de transporte para con la empresa concesionaria conforme se establece en el presente decreto y en las disposiciones reglamentarias correspondientes.
 2.1 USUARIO O CLIENTE NO SOMETIDO A REGULACION DE PRECIOS
 Para efectos de lo dispuesto en el presente decreto, son usuarios o clientes no sometidos a regulación de precios los siguientes:
-1. Los usuarios finales cuya potencia conectada
-es superior a 2.000 kilowatts, ubicados en
-zonas de concesión de servicio público de
-distribución o que se conecten mediante
-líneas de su propiedad o de terceros a las
-instalaciones de distribución de la
-respectiva concesionaria;
-2. Los usuarios finales cuya potencia conectada
-es inferior o igual a 2.000 kilowatts,
-ubicados en zonas de concesión de servicio
-público de distribución o que se conecten
-mediante líneas de su propiedad o de
-terceros a las instalaciones de distribución
-de la respectiva concesionaria, cuando
-ocurra alguna de las circunstancias
-siguientes:
-a) Cuando se trate de servicio por menos de
-doce meses;
-b) Cuando se trate de calidades especiales
-de servicio a que se refiere el inciso
-segundo del artículo 79º del DFL Nº1 de
-1982 de Minería;
-c) Cuando el momento de carga del cliente
-respecto de la subestación de
-distribución primaria que alimenta al
-cliente sea superior a 20 megawatts
-kilómetro;
-d) Cuando la potencia conectada del usuario
-final sea superior a 500 kilowatts, o sea
-superior al límite que el Ministerio de
-Economía, Fomento y Reconstrucción
-determine, conforme se establece en la
-letra d) del inciso final del Artículo
-90º del DFL Nº1, y Artículo 8º
-transitorio de la ley 19.940 de 2004. En
-este caso, el usuario final tendrá
-derecho a optar por un régimen de tarifa
-regulada o de precio libre, por un
-período mínimo de cuatro años de
-permanencia en cada régimen. El cambio de
-opción deberá ser comunicado a la
-concesionaria de distribución con una
-antelación de, al menos, 12 meses.
-3. Empresas eléctricas que no dispongan de
-generación propia, en la proporción del
-suministro que estas últimas efectúen a su
-vez a usuarios no sometidos a fijación de
-precios. Lo anterior cuando se trate de
-sistemas eléctricos de tamaño superior a
-1.500 kilowatts en capacidad instalada de
-generación.
+1. Los usuarios finales cuya potencia conectada es superior a 2.000 kilowatts, ubicados en zonas de concesión de servicio público de distribución o que se conecten mediante líneas de su propiedad o de terceros a las instalaciones de distribución de la respectiva concesionaria;
+2. Los usuarios finales cuya potencia conectada es inferior o igual a 2.000 kilowatts, ubicados en zonas de concesión de servicio público de distribución o que se conecten mediante líneas de su propiedad o de terceros a las instalaciones de distribución de la respectiva concesionaria, cuando ocurra alguna de las circunstancias siguientes:
+a) Cuando se trate de servicio por menos de doce meses;
+b) Cuando se trate de calidades especiales de servicio a que se refiere el inciso segundo del artículo 79º del DFL Nº1 de 1982 de Minería;
+c) Cuando el momento de carga del cliente respecto de la subestación de distribución primaria que alimenta al cliente sea superior a 20 megawatts kilómetro;
+d) Cuando la potencia conectada del usuario final sea superior a 500 kilowatts, o sea superior al límite que el Ministerio de Economía, Fomento y Reconstrucción determine, conforme se establece en la letra d) del inciso final del Artículo 90º del DFL Nº1, y Artículo 8º transitorio de la ley 19.940 de 2004. En este caso, el usuario final tendrá derecho a optar por un régimen de tarifa regulada o de precio libre, por un período mínimo de cuatro años de permanencia en cada régimen. El cambio de opción deberá ser comunicado a la concesionaria de distribución con una antelación de, al menos, 12 meses.
+3. Empresas eléctricas que no dispongan de generación propia, en la proporción del suministro que estas últimas efectúen a su vez a usuarios no sometidos a fijación de precios. Lo anterior cuando se trate de sistemas eléctricos de tamaño superior a 1.500 kilowatts en capacidad instalada de generación.
 La circunstancia establecida en el número 2, letra d) entrará en vigencia el 13 de marzo de 2006.
 2.2 CLIENTES EN ALTA Y BAJA DE TENSION
 Son clientes en alta tensión aquellos que están conectados con su empalme a líneas cuyo voltaje es superior a 400 volts.
@@ -145,8 +101,7 @@ El peaje de distribución aplicable al suministro de cada cliente se determinar�
 El peaje determinado conforme el presente decreto tendrá el carácter de máximo, sin perjuicio de las condiciones establecidas más adelante, cuando se trate de suministros con calidades especiales de servicio.
 5. GARANTIA DE USO DE POTENCIA
 Por la prestación del servicio de transporte, y adicionalmente al peaje de distribución, la concesionaria de distribución podrá exigir a los usuarios que soliciten o amplíen su servicio en potencias conectadas superiores a 10 kilowatts, una garantía suficiente para caucionar que la potencia solicitada por éstos será usada por el tiempo adecuado, conforme se establece en el artículo 75º del DFL Nº1 de 1982 de Minería.
-6. FORMULAS DE DETERMINACION DEL PEAJE DE
-DISTRIBUCION
+6. FORMULAS DE DETERMINACION DEL PEAJE DE DISTRIBUCION
 6.1 OPCIONES TARIFARIAS DE PEAJE DE DISTRIBUCION
 Los clientes podrán elegir libremente una de las siguientes opciones tarifarias de peaje, con las limitaciones establecidas en cada caso.
 6.1.1 Peaje BT2
@@ -220,30 +175,16 @@ c) Cargo por demanda máxima
 El cargo fijo mensual es independiente del consumo y se aplicará incluso si éste es nulo.
 El cargo por energía se obtendrá multiplicando los kWh de consumo por su precio unitario.
 La facturación mensual del cargo por demanda máxima del mes corresponderá al mayor de los dos valores siguientes:
-- Cargo por demanda máxima determinada de
-acuerdo al procedimiento siguiente:
-Se considera como demanda máxima de
-facturación del mes, la más alta que
-resulte de comparar la demanda máxima leída
-del mes con el promedio de las dos más
-altas demandas registradas en aquellos
-meses que contengan horas de punta, dentro
-de los últimos 12 meses, incluido el mes
-que se factura. El cargo por demanda máxima
-resulta de multiplicar la demanda máxima de
-facturación por el precio unitario
-correspondiente.
-- 40% del mayor de los cargos por demanda
-máxima registrado en los últimos 12 meses.
+- Cargo por demanda máxima determinada de acuerdo al procedimiento siguiente:
+Se considera como demanda máxima de facturación del mes, la más alta que resulte de comparar la demanda máxima leída del mes con el promedio de las dos más altas demandas registradas en aquellos meses que contengan horas de punta, dentro de los últimos 12 meses, incluido el mes que se factura. El cargo por demanda máxima resulta de multiplicar la demanda máxima de facturación por el precio unitario correspondiente.
+- 40% del mayor de los cargos por demanda máxima registrado en los últimos 12 meses.
 6.2.3 Peaje BT4
 - Peaje BT4.1
 Este peaje comprende los siguientes cargos que se sumarán en la factura o boleta:
 a) Cargo fijo mensual
 b) Cargo por energía
-c) Cargo mensual por demanda máxima
-contratada en horas de punta.
-d) Cargo mensual por demanda máxima
-contratada
+c) Cargo mensual por demanda máxima contratada en horas de punta.
+d) Cargo mensual por demanda máxima contratada
 - Peaje BT4.2
 Este peaje comprende los siguientes cargos que se sumarán en la factura o boleta:
 a) Cargo fijo mensual
@@ -260,24 +201,9 @@ El cargo fijo mensual es independiente del consumo y se aplicará incluso si és
 El cargo por energía se obtendrá multiplicando los kWh de consumo por su precio unitario.
 Los cargos por demanda máxima contratada en horas de punta y por demanda máxima contratada de la opción tarifaria de peaje BT4.1, así como el cargo por demanda máxima contratada de la opción tarifaria de peaje BT4.2 se facturarán incluso si el consumo de energía es nulo. Ellos se obtendrán multiplicando los kW de potencia contratada por el precio unitario correspondiente.
 Los cargos mensuales por demanda máxima leída de potencia en horas de punta de las opciones tarifarias de peaje BT4.2 y BT4.3 se facturarán de la siguiente manera:
-- Durante los meses que contengan horas de
-punta, se aplicará a la demanda máxima en
-horas de punta efectivamente leída en cada
-mes el precio unitario correspondiente,
-excepto en las empresas concesionarias
-abastecidas por el Sistema Interconectado
-del Norte Grande en que se aplicará al
-promedio de las dos demandas máximas
-leídas en las horas de punta de los
-últimos 12 meses, incluido el propio mes
+- Durante los meses que contengan horas de punta, se aplicará a la demanda máxima en horas de punta efectivamente leída en cada mes el precio unitario correspondiente, excepto en las empresas concesionarias abastecidas por el Sistema Interconectado del Norte Grande en que se aplicará al promedio de las dos demandas máximas leídas en las horas de punta de los últimos 12 meses, incluido el propio mes
 que se factura.
-- Durante los meses que no contengan horas
-de punta se aplicará al promedio de las
-dos mayores demandas máximas en horas de
-punta registradas durante los meses del
-período de punta inmediatamente
-anteriores, al precio unitario
-correspondiente.
+- Durante los meses que no contengan horas de punta se aplicará al promedio de las dos mayores demandas máximas en horas de punta registradas durante los meses del período de punta inmediatamente anteriores, al precio unitario correspondiente.
 El cargo mensual por demanda máxima de potencia suministrada de la opción tarifaria de peaje BT4.3 se facturará aplicando al promedio de las dos más altas demandas máximas registradas en los últimos 12 meses, incluido el mes que se facture, al precio unitario correspondiente.
 6.2.4 Peajes de alta tensión
 En alta tensión los peajes AT2, AT3, AT4.1, AT4.2 y AT4.3, comprenderán los mismos cargos y se facturarán de la misma forma que los peajes BT2, BT3, BT4.1, BT4.2 y BT4.3, respectivamente, difiriendo sólo en los precios unitarios correspondientes.
@@ -294,57 +220,14 @@ Todos los equipos de medida y otros dispositivos de control serán de cargo del 
 La definición de horas de punta de cada empresa concesionaria o sector de distribución dependerá del sistema eléctrico del cual sean abastecidos, quedando éstas establecidas en el decreto de precios de nudo vigente.
 7.3 PRECIOS A APLICAR PARA LA POTENCIA CONTRATADA Y LA DEMANDA LEIDA
 Las opciones tarifarias BT2 y AT2 de peaje con potencia contratada, como asimismo las opciones tarifarias BT3 y AT3 de peaje con demanda máxima leída, serán aplicadas , en lo que se refiere al cargo por potencia, según el grado de utilización de la potencia en horas de punta, de acuerdo al siguiente criterio:
-a) Cuando la potencia contratada o demanda
-máxima leída está siendo usada
-manifiestamente durante las horas de punta
-del sistema eléctrico, independientemente de
-si dicha potencia es o no utilizada en el
-resto de las horas del año, el consumo será
-calificado como "presente en punta" y se le
-aplicará el precio unitario correspondiente.
-Se entenderá que la potencia contratada o la
-demanda máxima leída está siendo usada
-manifiestamente durante las horas de punta,
-cuando el cuociente entre la demanda media
-del cliente en horas de punta y su potencia
-contratada, en el caso de las opciones
-tarifarias de peaje BT2 y AT2, o su demanda
-máxima leída, en el caso de las opciones BT3
-y AT3, es mayor o igual a 0,5. Por demanda
-media en horas de punta se entenderá al
-consumo de energía durante dichas horas
-dividido por el número de horas de punta.
-b) Cuando la potencia contratada o la demanda
-máxima leída está siendo usada parcialmente
-durante las horas de punta del sistema
-eléctrico, independientemente de si dicha
-potencia es o no utilizada en el resto de
-las horas del año, el consumo será
-calificado como "parcialmente presente en
-punta", y se le aplicará el precio unitario
-correspondiente.
-Se entenderá que la potencia contratada o la
-demanda máxima leída está siendo usada
-parcialmente durante las horas de punta,
-cuando el cuociente entre la demanda media
-del cliente en dichas horas y su potencia
-contratada, en el caso de las opciones
-tarifarias de peaje BT2 y AT2, o su demanda
-máxima leída, en el caso de las opciones BT3
-y AT3, es inferior a 0,5.
-No obstante lo anterior, si en períodos de
-60 minutos consecutivos en las horas de
-punta, el cuociente entre la potencia media
-utilizada por el cliente y su potencia
-contratada, en el caso de las opciones
-tarifarias de peaje BT2 y AT2, o su demanda
-máxima leída, en el caso de las opciones BT3
-y AT3, supera 0,85 y este hecho se produce
-frecuentemente, el consumo será clasificado
-como "presente en punta". Se entenderá como
-frecuente la ocurrencia del suceso durante
-por lo menos 5 días hábiles del mes.
-La empresa concesionaria calificará al consumo del cliente como "presente en punta" o "parcialmente presente en punta". Cuando la empresa califique al consumo del cliente como "presente en punta" deberá informarle por escrito las razones que tuvo para ello. No obstante, el cliente podrá reclamar ante la Superintendencia, aportando antecedentes y medidas de consumo en horas de punta efectuadas directamente y en conjunto con la empresa, o por un organismo autorizado por la Superintendencia contratado por el cliente, durante al menos 30 días seguidos del período de punta. La Superintendencia, oyendo a las partes, resolverá fundadamente sobre la materia. En caso que la resolución sea favorable al cliente el costo de las mediciones será de cargo de la empresa quien, en este mismo caso, no podrá recalificar el consumo del cliente, salvo autorización expresa de la Superintendencia, una vez aportados los antecedentes que respalden dicha recalificación.
+a) Cuando la potencia contratada o demanda máxima leída está siendo usada manifiestamente durante las horas de punta del sistema eléctrico, independientemente de si dicha potencia es o no utilizada en el resto de las horas del año, el consumo será calificado como "presente en punta" y se le aplicará el precio unitario correspondiente.
+Se entenderá que la potencia contratada o la demanda máxima leída está siendo usada manifiestamente durante las horas de punta, cuando el cuociente entre la demanda media del cliente en horas de punta y su potencia contratada, en el caso de las opciones tarifarias de peaje BT2 y AT2, o su demanda máxima leída, en el caso de las opciones BT3 y AT3, es mayor o igual a 0,5. Por demanda media en horas de punta se entenderá al consumo de energía durante dichas horas dividido por el número de horas de punta.
+b) Cuando la potencia contratada o la demanda máxima leída está siendo usada parcialmente durante las horas de punta del sistema eléctrico, independientemente de si dicha potencia es o no utilizada en el resto de las horas del año, el consumo será calificado como "parcialmente presente en punta", y se le aplicará el precio unitario correspondiente.
+Se entenderá que la potencia contratada o la demanda máxima leída está siendo usada parcialmente durante las horas de punta, cuando el cuociente entre la demanda media del cliente en dichas horas y su potencia contratada, en el caso de las opciones tarifarias de peaje BT2 y AT2, o su demanda máxima leída, en el caso de las opciones BT3 y AT3, es inferior a 0,5.
+No obstante lo anterior, si en períodos de 60 minutos consecutivos en las horas de punta, el cuociente entre la potencia media utilizada por el cliente y su potencia contratada, en el caso de las opciones tarifarias de peaje BT2 y AT2, o su demanda máxima leída, en el caso de las opciones BT3 y AT3, supera 0,85 y este hecho se produce frecuentemente, el consumo será clasificado como "presente en punta". Se entenderá como frecuente la ocurrencia del suceso durante por lo menos 5 días hábiles del mes.
+La empresa concesionaria calificará al consumo del cliente como "presente en punta" o "parcialmente presente en punta". Cuando la empresa califique al consumo del cliente como "presente en punta" deberá informarle por escrito las razones que tuvo para ello.
+No obstante, el cliente podrá reclamar ante la Superintendencia, aportando antecedentes y medidas de consumo en horas de punta efectuadas directamente y en conjunto con la empresa, o por un organismo autorizado por la Superintendencia contratado por el cliente, durante al menos 30 días seguidos del período de punta.
+La Superintendencia, oyendo a las partes, resolverá fundadamente sobre la materia. En caso que la resolución sea favorable al cliente el costo de las mediciones será de cargo de la empresa quien, en este mismo caso, no podrá recalificar el consumo del cliente, salvo autorización expresa de la Superintendencia, una vez aportados los antecedentes que respalden dicha recalificación.
 7.4 DETERMINACION DE LA POTENCIA CONTRATADA
 En las opciones tarifarias de peaje que incluyen cargo por potencia contratada, la magnitud de ésta será establecida por el cliente. En este caso la empresa distribuidora podrá exigir la instalación de un limitador de potencia que cumpla con las normas técnicas vigentes, el que será de cargo del cliente.
 Alternativamente, y con la excepción de la contratación de la demanda máxima de potencia en horas de punta de las opciones tarifarias de peaje BT4.1 y AT 4.1, la potencia contratada se podrá establecer mediante la medición de la demanda máxima con instrumentos apropiados calificados por la Superintendencia, cuando la empresa concesionaria lo estime conveniente. El costo de la medición será de cargo de la empresa. Cuando la potencia contratada no sea establecida por el cliente y no se mida la demanda máxima, la potencia contratada se determinará como sigue:
@@ -364,136 +247,32 @@ En el caso de que la potencia contratada no sea establecida por el cliente, no s
 7.5 CONDICION DE APLICACION DE LAS TARIFAS SUBTERRANEAS
 7.5.1 Condición de aplicación para clientes con suministro subterráneo a la fecha de entrada en vigencia del presente decreto
 Se aplicará a los clientes ubicados en áreas típicas 1, 2 y 3, que a la fecha de entrada en vigencia del presente decreto se encontraban abastecidos total o parcialmente por tendidos subterráneos, dependiendo de las siguientes condiciones:
-a) Condición de clasificación clientes de
-alta tensión de distribución
-El cliente en alta tensión de distribución
-será clasificado como alimentado por redes
-de alta tensión subterráneas si a la fecha
-de entrada en vigencia de este decreto
-cumple cualquiera de las tres condiciones
-siguientes:
-1. El alimentador de alta tensión de
-distribución que lo abastece se
-encuentra canalizado en forma
-subterránea en el punto de conexión
-con el empalme del cliente, en virtud
-de una disposición municipal.
-2. El alimentador de alta tensión de
-distribución que lo abastece se
-encuentra canalizado subterráneamente,
-en virtud una la disposición
-municipal, en más de un 50% de su
-longitud en la comuna. Para la
-contabilización de este porcentaje se
-considerará, adicionalmente a los
-tramos que debieron canalizarse
-subterráneamente en virtud de la
-referida disposición municipal,
-aquellos tramos que a la fecha de
-entrada en vigencia de este decreto se
-encontraban canalizados en forma
-subterránea dentro de los límites
-comunales.
-3. El alimentador de alta tensión de
-distribución que lo abastece se
-encuentra canalizado subterráneamente
-en más de un 50% de su longitud total.
-Si ninguna de estas tres condiciones
-se cumple, el cliente será clasificado
-como alimentado por redes de alta
-tensión aéreas.
-b) Condición de clasificación clientes de
-baja tensión de distribución
+a) Condición de clasificación clientes de alta tensión de distribución El cliente en alta tensión de distribución será clasificado como alimentado por redes de alta tensión subterráneas si a la fecha de entrada en vigencia de este decreto cumple cualquiera de las tres condiciones siguientes:
+1. El alimentador de alta tensión de distribución que lo abastece se encuentra canalizado en forma subterránea en el punto de conexión con el empalme del cliente, en virtud de una disposición municipal.
+2. El alimentador de alta tensión de distribución que lo abastece se encuentra canalizado subterráneamente, en virtud una la disposición municipal, en más de un 50% de su longitud en la comuna. Para la contabilización de este porcentaje se considerará, adicionalmente a los tramos que debieron canalizarse subterráneamente en virtud de la referida disposición municipal, aquellos tramos que a la fecha de entrada en vigencia de este decreto se encontraban canalizados en forma subterránea dentro de los límites comunales.
+3. El alimentador de alta tensión de distribución que lo abastece se encuentra canalizado subterráneamente en más de un 50% de su longitud total. Si ninguna de estas tres condiciones se cumple, el cliente será clasificado como alimentado por redes de alta tensión aéreas.
+b) Condición de clasificación clientes de baja tensión de distribución
 Condición AT :
 El cliente en baja tensión será clasificado como alimentado por redes de alta tensión subterráneas si a la fecha de entrada en vigencia de este decreto se cumple cualquiera de las siguientes tres condiciones:
-1. El transformador de distribución
-asociado al cliente se encuentra
-abastecido desde un alimentador de
-alta tensión de distribución que, en
-virtud de una disposición municipal,
-se encuentra canalizado
-subterráneamente en el punto de
-conexión con el referido transformador
-de distribución.
-2. El transformador de distribución
-asociado al cliente está siendo
-abastecido desde un alimentador de
-alta tensión de distribución que se
-encuentra canalizado subterráneamente,
-en virtud una la disposición
-municipal, en más de un 50% de su
-longitud en la comuna. Para la
-contabilización de este porcentaje se
-considerará, adicionalmente a los
-tramos que debieron canalizarse
-subterráneamente en virtud de la
-referida disposición municipal,
-aquellos tramos que a la fecha de
-entrada en vigencia de este decreto se
-encontraban canalizados en forma
-subterránea dentro de los límites
-comunales.
-3. El transformador de distribución
-asociado al cliente está siendo
-abastecido desde un alimentador de
-alta tensión de distribución que se
-encuentra canalizado subterráneamente
-en más de un 50% de su longitud total.
+1. El transformador de distribución asociado al cliente se encuentra abastecido desde un alimentador de alta tensión de distribución que, en virtud de una disposición municipal, se encuentra canalizado subterráneamente en el punto de conexión con el referido transformador de distribución.
+2. El transformador de distribución asociado al cliente está siendo abastecido desde un alimentador de alta tensión de distribución que se encuentra canalizado subterráneamente, en virtud una la disposición municipal, en más de un 50% de su longitud en la comuna. Para la contabilización de este porcentaje se considerará, adicionalmente a los tramos que debieron canalizarse subterráneamente en virtud de la referida disposición municipal, aquellos tramos que a la fecha de entrada en vigencia de este decreto se encontraban canalizados en forma subterránea dentro de los límites comunales.
+3. El transformador de distribución asociado al cliente está siendo abastecido desde un alimentador de alta tensión de distribución que se encuentra canalizado subterráneamente en más de un 50% de su longitud total.
 Si ninguna de estas tres condiciones se cumple, el cliente será clasificado como alimentado por redes de alta tensión aéreas.
 Condición BT :
 El cliente en baja tensión será clasificado como alimentado por redes de baja tensión subterráneas si a la fecha de entrada en vigencia de este decreto se cumple alguna de las siguientes dos condiciones:
-1. El transformador de distribución
-asociado al cliente es subterráneo; la
-red de distribución de baja tensión
-que abastece al cliente es subterránea
-en el punto de conexión con el empalme
-del cliente, estando además esta red
-completamente canalizada en forma
-subterránea en el frontis de la
-propiedad del cliente, todo lo
-anterior, en virtud de una disposición
-municipal.
-2. El transformador de distribución
-asociado al cliente es subterráneo; la
-red de distribución de baja tensión
-que abastece al cliente es subterránea
-en el punto de conexión con el empalme
-del cliente, estando además esta red
-completamente canalizada en forma
-subterránea en el frontis de la
-propiedad del cliente.
-Si ninguna de estas dos condiciones se
-cumple, el cliente será clasificado
-como alimentado por redes de baja
-tensión aéreas.
-Se entenderá para los efectos
-señalados, que el transformador de
-distribución asociado al cliente es el
-que se encuentra más próximo a su
-punto de suministro considerando la
-distancia medida a través de la red de
-baja tensión.
-Se considerarán tres casos de
-aplicación de la tarifa subterránea
-según la clasificación del cliente BT:
+1. El transformador de distribución asociado al cliente es subterráneo; la red de distribución de baja tensión que abastece al cliente es subterránea en el punto de conexión con el empalme del cliente, estando además esta red completamente canalizada en forma subterránea en el frontis de la propiedad del cliente, todo lo anterior, en virtud de una disposición municipal.
+2. El transformador de distribución asociado al cliente es subterráneo; la red de distribución de baja tensión que abastece al cliente es subterránea en el punto de conexión con el empalme del cliente, estando además esta red completamente canalizada en forma subterránea en el frontis de la propiedad del cliente.
+Si ninguna de estas dos condiciones se cumple, el cliente será clasificado como alimentado por redes de baja tensión aéreas.
+Se entenderá para los efectos señalados, que el transformador de distribución asociado al cliente es el que se encuentra más próximo a su punto de suministro considerando la distancia medida a través de la red de baja tensión.
+Se considerarán tres casos de aplicación de la tarifa subterránea según la clasificación del cliente BT:
 Caso 1: Red de Baja Tensión Aérea y Red de
 Alta Tensión Subterránea.
 Caso 2: Red de Baja Tensión Subterránea y
 Red de Alta Tensión Aérea.
 Caso 3: Red de Baja Tensión Subterránea y
 Red de Alta Tensión Subterránea.
-A los nuevos clientes que con posterioridad
-a la fecha de entrada en vigencia de este
-decreto, se conecten a las redes que
-alimentan a los clientes que cumplen las
-condiciones a) y b) señaladas, y que a su
-vez cumplan las condiciones de suministro
-descritas en este numeral, se les aplicará
-la tarifa que corresponda de acuerdo a las
-mismas condiciones anteriores.
-7.5.2 Condición de aplicación para clientes con
-suministro subterráneo provisto por
-nuevos desarrollos
+A los nuevos clientes que con posterioridad a la fecha de entrada en vigencia de este decreto, se conecten a las redes que alimentan a los clientes que cumplen las condiciones a) y b) señaladas, y que a su vez cumplan las condiciones de suministro descritas en este numeral, se les aplicará la tarifa que corresponda de acuerdo a las mismas condiciones anteriores.
+7.5.2 Condición de aplicación para clientes con suministro subterráneo provisto por nuevos desarrollos
 Se aplicará a los clientes con suministro subterráneo conforme a las condiciones físicas de suministro establecidas en el numeral 7.5.1 precedente, que adquirieran la condición de tales en virtud del desarrollo de redes subterráneas habilitadas con posterioridad a la fecha de entrada en vigencia de este decreto, por efecto de disposiciones municipales o de nuevos desarrollos inmobiliarios, independientemente del Area Típica en que los clientes se ubiquen.
 La tarifa para estos clientes se estructurará de la misma forma que para el resto de los clientes conforme a las condiciones de clasificación definidas en el numeral 7.5.1.
 Con 30 días de anticipación a la aplicación de las tarifas asociadas a los nuevos desarrollos, los concesionarios deberán enviar a la Superintendencia el listado de las obras ejecutadas, una copia de la disposición municipal que les dio origen cuando corresponda, y la nómina de los clientes a los que se les aplicará la tarifa.
@@ -514,14 +293,16 @@ PEBT x PEAT x( Pe - Pe s/e)
 Potencia
 presente
 en punta $/kW/mes FNPPB x ( PPBT x PPAT - 1) x
-Pp s/e + FDPPB x CDBT FNPPB+
+Pp s/e + FDPPB x CDBT
+FNPPB
 x PPBT x PPAT x ( Pp -
 Pp s/e)
 Potencia
 parcialmente
 presente
 en punta $/kW/mes FNDPB x ( PPBT x PPAT - 1) x
-Pp s/e + FDDPB x CDBT FNDPB+
+Pp s/e + FDDPB x CDBT
+FNDPB
 x PPBT x PPAT x ( Pp -
 Pp s/e )
 8.2 PEAJE BT3
@@ -532,14 +313,16 @@ PEBT x PEAT x( Pe - Pe s/e)
 Potencia
 presente en punta
 $/kW/mes FNPPB x ( PPBT x PPAT - 1) x
-Pp s/e + FDPPB x CDBT FNPPB x+
+Pp s/e + FDPPB x CDBT FNPPB
+x
 PPBT x PPAT x ( Pp -
 Pp s/e)
 Potencia
 parcialmente
 presente en
 punta $/kW/mes FNDPB x ( PPBT x PPAT - 1) x
-Pp s/e + FDDPB x CDBT FNDPB x+
+Pp s/e + FDDPB x CDBT FNDPB
+x
 PPBT x PPAT x ( Pp -
 Pp s/e )
 8.3 PEAJE BT4
@@ -592,13 +375,14 @@ Energía $/kWh (PEAT - 1) x Pe s/e + PEAT x (Pe
 - Pe s/e)
 Potencia presente
 en punta $/kW/mes FNPPA x (PPAT -1) x Pp s/e +
-FDPPA x CDAT PPAT x FNPPA x (Pp+
+FDPPA x CDAT PPAT x FNPPA x
+(Pp
 - Pp s/e)
 Potencia
 Parcialmente
 presente en
 punta $/kW/mes FNDPA x (PPAT -1) x Pp s/e +
-FDDPA x CDAT PPAT x FNDPA x (Pp +
+FDDPA x CDAT PPAT x FNDPA x (Pp
 - Pp s/e)
 8.5 PEAJE AT3
 CARGO UNIDAD FÓRMULA
@@ -613,7 +397,7 @@ Potencia
 parcialmente
 presente en
 punta $/kW/mes FNDPA x (PPAT -1) x Pp s/e +
-FDDPA x CDAT PPAT x FNDPA x (Pp +
+FDDPA x CDAT PPAT x FNDPA x (Pp
 - Pp s/e)
 8.6 PEAJE AT4
 8.6.1 Peaje AT4.1
@@ -627,7 +411,7 @@ Potencia
 contratada
 en horas
 de punta $/kW/mes FNPPA x (PPAT-1) x Pp s/e +
-FDPPA x CDAT - FDFPA x CDAT PPAT +
+FDPPA x CDAT - FDFPA x CDAT PPAT
 x FNPPA x (Pp - Pp s/e)
 8.6.2 Peaje AT4.2
 CARGO UNIDAD FÓRMULA
@@ -638,7 +422,7 @@ Potencia contratada $/kW/mes FDFPA x CDAT
 Demanda máxima leída de potencia
 en horas de punta $/kW/mes
 FNPPA x (PPAT-1) x Pp s/e + FDPPA
-x CDAT - FDFPA x CDAT PPAT x FNPPA +
+x CDAT - FDFPA x CDAT PPAT x FNPPA
 x (Pp - Pp s/e)
 8.6.3 Peaje AT4.3
 CARGO UNIDAD FÓRMULA
@@ -654,15 +438,31 @@ leída de
 potencia
 en horas
 de punta $/kW/mes FNPPA x (PPAT-1) x Pp s/e + FDPPA
-x CDAT - FDFPA x CDAT PPAT x FNPPA +
+x CDAT - FDFPA x CDAT PPAT x FNPPA
 x (Pp - Pp s/e)
 8.7 DEFINICION DE TERMINOS
 Los términos establecidos en estas fórmulas son los siguientes:
 8.7.1 Precios de nudo
-Pe : Precio de nudo de energía en nivel de distribución aplicable a clientes regulados de la empresa concesionaria en la zona que se ubica el cliente no sometido a regulación de precios. Se expresa en $/kWh.
-Pp : Precio de nudo de potencia en nivel de distribución aplicable a clientes regulados de la empresa concesionaria en la zona que se ubica el cliente no sometido a regulación de precios. Se expresa en $/kW/mes.
-Pe s/e : Precio de nudo de energía en nivel de distribución, vigente en la subestación de distribución primaria que alimenta al cliente no sometido a regulación de precios. Se expresa en $/kWh.
-Pp s/e : Precio de nudo de potencia en nivel de distribución, vigente en la subestación de distribución primaria que alimenta al cliente no sometido a regulación de precios. Se expresa en $/kW/mes.
+Pe : Precio de nudo de energía en nivel de
+distribución aplicable a clientes regulados de
+la empresa concesionaria en la zona que se
+ubica el cliente no sometido a regulación de
+precios. Se expresa en $/kWh.
+Pp : Precio de nudo de potencia en nivel de
+distribución aplicable a clientes regulados de
+la empresa concesionaria en la zona que se
+ubica el cliente no sometido a regulación de
+precios. Se expresa en $/kW/mes.
+Pe s/e : Precio de nudo de energía en nivel de
+distribución, vigente en la subestación de
+distribución primaria que alimenta al cliente
+no sometido a regulación de precios. Se
+expresa en $/kWh.
+Pp s/e : Precio de nudo de potencia en nivel de
+distribución, vigente en la subestación de
+distribución primaria que alimenta al cliente
+no sometido a regulación de precios. Se
+expresa en $/kW/mes.
 8.7.2 Costos de distribución
 CDAT : Costo de distribución sectorizado, en alta
 tensión aplicable a clientes regulados de la
@@ -763,6 +563,14 @@ La solicitud del cliente deberá especificar las características técnicas y/o 
 La concesionaria deberá responder la solicitud del cliente dentro del plazo de 15 días de recibida ésta. La respuesta de la concesionaria deberá especificar la subestación de distribución primaria que abastece al usuario y el valor de los cargos que componen cada una de las opciones tarifarias de peaje de distribución aplicables, así como su vigencia. El costo de atender la solicitud será de cargo de la empresa concesionaria.
 El cliente podrá recurrir a la Superintendencia si estima que la información remitida por la concesionaria no se adecua a las disposiciones de este decreto o demás normativa aplicable.
 Sin perjuicio de lo señalado, la concesionaria deberá mantener a disposición de los interesados información mensualmente actualizada de los cargos aplicables a cada opción tarifaria de peaje, asociados a cada subestación de distribución primaria que alimenta su zona de concesión. Tal información podrá ponerse a disposición del público a través de medios electrónicos de amplio acceso.
+Para efectos de dar cumplimiento a lo indicado en este punto, la Comisión Nacional de Energía, en adelante e indistintamente, la Comisión, deberá elaborar un listado de subestaciones de distribución primarias consideradas en el proceso de determinación de los precios de nudos aplicables a clientes regulados en zonas de concesión de empresas distribuidoras, identificando al menos los siguientes aspectos de cada subestación:
+. Nombre de la empresa concesionaria de distribución que utiliza la subestación como punto de inyección a su sistema de distribución.
+. Nombre de la subestación de distribución primaria.
+. Nombre de la subestación troncal a la que se asocia la subestación primaria.
+. Precio de energía en nivel de distribución determinados por la Comisión.
+. Precio de potencia en nivel de distribución determinados por la Comisión.
+Dicho listado deberá estar disponible a más tardar el tercer día hábil después de publicado el decreto que fija los precios de nudo para suministros de electricidad, conforme lo dispuesto en el artículo 103º del D.F.L. Nº 1, de 1982, del Ministerio de Minería, en forma permanente y gratuita para todos los interesados, en formato digital, en el sitio de dominio electrónico de la Comisión Nacional de Energía, www.cne.cl. Asimismo, la Comisión deberá comunicar a las empresas concesionarias de distribución la mencionada publicación.
+Las mismas condiciones del inciso anterior serán aplicables con ocasión de la comunicación de los nuevos valores de precios de nudo, resultantes de la aplicación de las fórmulas de indexación determinadas en la fijación semestral de tarifas que efectúe la Comisión, conforme se establece en los artículos 98º y 104 del D.F.L. Nº 1, de 1982.
 11. MEDICION Y FACTURACION
 Corresponderá a la empresa concesionaria efectuar a su costo las mediciones del consumo de energía y de potencia del cliente conforme la opción tarifaria de peaje que corresponda, procediendo a la emisión de la factura o boleta de peajes respectiva.
 La factura o boleta deberá identificar separadamente:
@@ -771,15 +579,15 @@ b) La energía activa y reactiva consumida;
 c) Los cargos respectivos, y
 d) Los descuentos y recargos aplicables conforme a este decreto.
 Con ocasión de la emisión de la facturación por el servicio de peaje de distribución, la concesionaria deberá enviar a la empresa suministradora del cliente o usuario y a la Dirección de Peajes del Centro de Despacho Económico de Carga (CDEC) del sistema eléctrico correspondiente lo siguiente:
-* Un registro de las unidades físicas (energía, potencia contratada, demanda máxima leída y facturada) y
-* La identificación de la subestación de distribución primaria que alimenta al cliente.
+. Un registro de las unidades físicas (energía, potencia contratada, demanda máxima leída y facturada) y
+. La identificación de la subestación de distribución primaria que alimenta al cliente.
 Lo anterior será enviado a efectos de lo señalado en el numeral 12.
 12. DESCUENTO DE COMPRA Y BALANCES
 Para efectos de los balances de inyecciones y retiros que debe efectuar el Centro de Despacho Económico de Carga (CDEC), la potencia y la energía activa facturada al cliente, así como la energía reactiva que se registre, sin consideración de pérdidas de distribución, se entenderá, en el período correspondiente, como un retiro de la empresa suministradora que mantiene un contrato de suministro con el cliente. El retiro se entenderá efectuado, conforme las magnitudes señaladas, en la subestación de distribución primaria que abastece al cliente, y en la barra de tensión de distribución, en adelante barra de retiro de distribución.
 La Dirección de Peajes (DP) del CDEC correspondiente deberá referir el retiro señalado en el párrafo anterior al o los puntos de compra de la empresa concesionaria de distribución, en adelante denominadas barra o barras de retiro asignadas. Para ello la DP deberá aplicar procedimientos basados en condiciones consistentes con la configuración topológica de alimentación y utilizando pérdidas medias de abastecimiento.
 Los balances de inyecciones y retiros que deba efectuar el CDEC deberán considerar lo siguiente:
-* Como barras de retiro, las barras de retiro asignadas, y
-* Las magnitudes de energías y potencias que resulten de aplicar los procedimientos y parámetros señalados.
+. Como barras de retiro, las barras de retiro asignadas, y
+. Las magnitudes de energías y potencias que resulten de aplicar los procedimientos y parámetros señalados.
 Los antecedentes necesarios para la aplicación de los procedimientos establecidos serán informados por los propietarios de las instalaciones de transmisión involucradas a la DP del CDEC correspondiente, a solicitud de ésta. Sobre la base de estos antecedentes y lo dispuesto en el presente decreto, dicha DP informará, tanto a la concesionaria como a la empresa suministradora del cliente, las barras de retiro asignadas y los montos de energía y potencia determinados.
 Las magnitudes de potencia y energía, que conforme a los procedimientos señalados, retira la empresa suministradora en la o las barras de retiro asignadas, serán descontadas de las respectivas magnitudes de potencia y energía computadas para determinar la compra que la empresa concesionaria efectúa para abastecer la totalidad de los consumos conectados a sus instalaciones de distribución.
 Se entenderá que la empresa suministradora del cliente de peajes de distribución hace uso de las instalaciones ubicadas entre la barra de retiro de distribución y las barras de retiro asignadas y, por lo tanto, debe concurrir al pago correspondiente conforme a la normativa vigente.
@@ -807,30 +615,18 @@ Energía : Qe
 Potencia de Punta : Qp x FNPPA
 Donde FNPPB, FNDPB, FNPPA y FNDPA corresponden a los factores de coincidencia de las demandas a que se refiere el numeral 8.7.4 de este decreto.
 Adicionalmente, Qe corresponderá al consumo de energía mensual facturado al cliente, mientras que Qp será la demanda de potencia en horas de punta, determinada de la siguiente manera:
-* Opciones de Peaje BT2 y AT2: Potencia contratada por el cliente;
-* Opciones de Peaje BT3 y AT3: Demanda máxima del mes, igual a la más alta que resulte de comparar la demanda máxima leída del mes con el promedio de las dos más altas demandas registradas en aquellos meses que contengan horas de punta, dentro de los últimos 12 meses, incluido el mes que se factura;
-* Opciones de Peaje BT4.1 y AT4.1: Demanda máxima contratada por el cliente en horas de punta; y
-* Opciones de Peaje BT4.2, BT4.3, AT4.2 y AT4.3: Demanda máxima leída de potencia en horas de punta, determinada de la siguiente manera:
-- Durante los meses que contengan horas de
-punta, será la demanda máxima en horas de
-punta efectivamente leída en cada mes,
-excepto en las empresas concesionarias
-abastecidas por el Sistema Interconectado del
-Norte Grande en que será igual al promedio de
-las dos demandas máximas leídas en las horas
-de punta de los últimos 12 meses, incluido el
-propio mes que se factura.
-- Durante los meses que no contengan horas de
-punta será igual al promedio de las dos
-mayores demandas máximas en horas de punta
-registradas durante los meses del período de
-punta inmediatamente anteriores.
+. Opciones de Peaje BT2 y AT2: Potencia contratada por el cliente;
+. Opciones de Peaje BT3 y AT3: Demanda máxima del mes, igual a la más alta que resulte de comparar la demanda máxima leída del mes con el promedio de las dos más altas demandas registradas en aquellos meses que contengan horas de punta, dentro de los últimos 12 meses, incluido el mes que se factura;
+. Opciones de Peaje BT4.1 y AT4.1: Demanda máxima contratada por el cliente en horas de punta; y
+. Opciones de Peaje BT4.2, BT4.3, AT4.2 y AT4.3: Demanda máxima leída de potencia en horas de punta, determinada de la siguiente manera:
+- Durante los meses que contengan horas de punta, será la demanda máxima en horas de punta efectivamente leída en cada mes, excepto en las empresas concesionarias abastecidas por el Sistema Interconectado del Norte Grande en que será igual al promedio de las dos demandas máximas leídas en las horas de punta de los últimos 12 meses, incluido el propio mes que se factura.
+- Durante los meses que no contengan horas de punta será igual al promedio de las dos mayores demandas máximas en horas de punta registradas durante los meses del período de punta inmediatamente anteriores.
 Corresponderá a la empresa concesionaria ajustar los antecedentes de facturación a efectos de ponerlos en consistencia con los períodos de facturación utilizados por el CDEC en sus balances de inyecciones y retiros, considerando además los formatos y plazos de entrega de información empleados por el mismo CDEC.
 13. CARGOS POR POTENCIA REMANENTE
 Deberá aplicarse cargos por potencia remanente a aquellos clientes que se encuentren en alguna de las situaciones siguientes:
-* El cliente que se retira antes de la fecha de vencimiento de la opción tarifaria de peaje de distribución que contrató;
-* El cliente disminuye los montos de potencia contratada de la opción tarifaria de peaje de distribución que contrató; o bien,
-* El cliente cambia de opción tarifaria de peaje de distribución modificando su facturación por concepto de potencia contratada.
+. El cliente que se retira antes de la fecha de vencimiento de la opción tarifaria de peaje de distribución que contrató;
+. El cliente disminuye los montos de potencia contratada de la opción tarifaria de peaje de distribución que contrató; o bien,
+. El cliente cambia de opción tarifaria de peaje de distribución modificando su facturación por concepto de potencia contratada.
 En cualquiera de los tres casos, el cliente se obligará con la empresa concesionaria por el pago del remanente que tuviere por concepto de potencia contratada o demandas máximas leídas, de la opción tarifaria de peaje de distribución establecida previa modificación del contrato o retiro del cliente, según los numerales anteriores.
 El período que debe considerarse para la determinación y facturación por concepto de potencia remanente comienza el primer mes en que se concreta el retiro anticipado del cliente, la modificación del monto de potencia contratada o el cambio de la opción tarifaria, según corresponda, y se extiende hasta la fecha en la que vencía el monto de potencia contratada o la opción tarifaria de peaje de distribución que el cliente cambia o deja, según corresponda. En todo caso, dicho período no podrá exceder los doce meses.
 El cargo mensual por potencia remanente aplicable por el período indicado anteriormente, se determinará estimando la diferencia entre el o los cargos de potencia que se habrían facturado de no haberse modificado la relación contractual entre el cliente y la concesionaria de distribución, descontando el cargo mensual aplicable bajo el régimen contractual modificado. Para aquellos clientes que se retiren, se les considerará una demanda nula a partir del momento en que se retira en adelante.
