@@ -15,8 +15,8 @@ baja presión
 SKG-004010-0201 Mapa de ruta Km. 0+000 Plano de
 a 7+200 Escala 1:5.000 servidumbre
 aprox.
-SKG-004010-0202 Mapa de ruta Km. Plano de
-7+200 a 14+000 servidumbre
+SKG-004010-0202 Plano de ruta Km. Plano de
+7+000 a 14+000 servidumbre
 Escala 1:5.000
 aprox
 SKG-004010-0203 Mapa de ruta Km. Plano de
