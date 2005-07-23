@@ -1,0 +1,3 @@
+Artículo 5º: La Administración Municipal recibirá la solicitud del Tribunal y la remitirá junto con los antecedentes necesarios referidos en el artículo siguiente al Departamento de Emergencia Municipal, para el cumplimiento de la resolución adoptada por el Juez de Policía Local, de acuerdo al Plan de Trabajo y Ordenanza.
+El Departamento de Emergencia será el encargado de supervisar la efectiva realización de los trabajos comunitarios por los infractores, que el Tribunal remita e informar a la Administración Municipal el cumplimiento de la sentencia.
+El Departamento de Emergencia tendrá un libro especial para el registro de estas causas y su cumplimiento.

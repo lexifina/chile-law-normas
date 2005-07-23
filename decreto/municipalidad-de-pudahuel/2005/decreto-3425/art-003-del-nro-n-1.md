@@ -1,0 +1,1 @@
+Artículo 3º: Los trabajos señalados podrán efectuarse de Lunes a Sábado, e incluir feriados, con un máximo de 8 horas a la semana en conformidad a la ley. La jornada que deberá cumplir el infractor será fijada por el Sr. Juez de Policía Local en su resolución.
