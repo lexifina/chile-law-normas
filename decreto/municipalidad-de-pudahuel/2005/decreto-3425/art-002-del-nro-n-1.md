@@ -1,0 +1,1 @@
+Artículo 2º: El tiempo de duración de los trabajos estará determinado por la reducción del monto de la multa a días, a razón de un día por cada quinto de Unidad Tributaria Mensual, los que se fraccionarán en horas para no afectar la jornada laboral o escolar del infractor, entendiéndose que el día comprende ocho horas laborales.
