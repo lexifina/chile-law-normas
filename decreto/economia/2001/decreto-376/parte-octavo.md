@@ -1,34 +1,42 @@
 Artículo octavo.- Las instalaciones de la red de distribución ocuparán los bienes nacionales de uso público y afectarán las obras e instalaciones existentes que se detallan a continuación:
-1.- Bienes nacionales de uso público (esteros, rutas y caminos) ocupados con la Red de Distribución Primaria
-Nº Nombre de la Propietario Coordenadas
-Instalación PSAD 56
-(Km.)
+Nº Nombre de la Instalación Propietario Ubicación Coordenadas(1)
 Norte Este
 BP-01 Camino al Río
-Bío Bío Vialidad Regional 5850.4 712.8
-BP-02 Ferrocarril Santa
-Fe - Coihue EFE 5850.3 714.0
+Bío Bío Vialidad Regional 5850,4 712,8
+BP-02 Ferrocarril
+Santa
+Fe - Coihue EFE 5850,3 714,0
 BP-03 Camino al
-Cementerio Vialidad Regional 5850.3 714.0
-BP-04 Estero Calbureo DGA 5850.3 714.4
-BP-05 Camino Vecinal Vialidad Regional 5850.3 714.7
-BP-06 Ruta Q-296 Vialidad Regional 5850.3 716.6
-BP-07 Camino Vecinal Vialidad Regional 5850.4 718.0
-BP-08 Ruta 180 Angol -
-Los Angeles
-(1º cruce) Vialidad Regional 5848.9 724.7
-BP-09 Camino Vecinal Vialidad Regional 5848.9 725.5
-BP-10 Ruta 180 Angol
-- Los Angeles
-(2º cruce) Vialidad Regional 5848.9 726.7
-BP-11 Camino Vecinal Vialidad Regional 5848.8 728.1
-BP-12 Ruta 5 Sur Vialidad Regional 5848.8 729.7
-BP-13 Ruta 180 Angol -
-Los Angeles
-(3º cruce) Vialidad Regional 5848.6 732.0
-BP-14 Camino Vecinal Vialidad Regional 5848.8 732.5
-2.- Bienes Nacionales de uso público (calles y
-avenidas) ocupados con la Red de Distribución Terciaria.
+Cementerio Vialidad Regional 5850,3 714,0
+BP-04 Estero
+Calbureo DGA 5850,3 714,4
+BP-05 Camino
+Vecinal Vialidad
+Regional 5850,3 714,7
+BP-06 Ruta Q-296 Vialidad Regional 5850,4 716,6
+BP-07 Camino
+Vecinal Vialidad Regional 5850,3 718,0
+BP-08 Ruta 180
+Angol - Los
+Angeles Vialidad Regional 5849,1 724,6
+(1er Cruce)
+BP-09 Camino
+Vecinal Vialidad Regional 5849,0 725,4
+BP-10 Ruta 180
+Angol - Los
+Angeles Vialidad Regional 5849,0 726,6
+(2do Cruce)
+BP-11 Camino
+Vecinal Vialidad Regional 5848,9 728,0
+BP-12 Ruta 5 Sur Vialidad Regional 5848,8 729,7
+BP-13 Ruta 180
+Angol - Los
+Angeles Vialidad Regional 5848,6 732,0
+(3er Cruce)
+BP-14 Camino
+Vecinal Vialidad Regional 5848,8 732,5
+Nota: (1) Basadas en el Datum Geodésico Provisorio Sudamericano de 1956 (PSAD 56).
+2.- Bienes Nacionales de uso público (calles y avenidas) ocupados con la Red de Distribución Terciaria.
 VER DIARIO OFICIAL DE 24.05.2002, PÁGINA 5.
 3.- Obras e instalaciones existentes afectadas
 Correlativo Nombre de la Propietario Coordenadas
