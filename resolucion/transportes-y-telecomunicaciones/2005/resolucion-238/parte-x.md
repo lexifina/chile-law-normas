@@ -1,0 +1,1 @@
+Resolución Nº 238, de 8 de junio de 2005, de Secretaría Regional Ministerial de Transportes y Telecomunicaciones VII Región, dispuso inicio marcha blanca Concesión Uno adjudicada a Middleton y Compañía Limitada en Linares. Revisiones durante período serán gratuitas.-
