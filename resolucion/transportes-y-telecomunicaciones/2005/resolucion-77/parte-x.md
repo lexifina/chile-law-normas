@@ -1,0 +1,1 @@
+Apruébanse las Bases de Licitación denominadas "Bases de Segunda Licitación Pública de Taxis Básicos, Taxis Ejecutivos y Taxis Turismo en Vías de la Región Metropolitana, 2005", las que se adjuntan y forman parte integrante de la presente resolución.
