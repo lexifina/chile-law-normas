@@ -1,0 +1,1 @@
+Artículo único: Modifícase la resolución Nº 32, de 1998, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la XII Región, en los siguientes términos: En el numeral 1º, reemplázase la frase "diez (10)" por "quince (15)".
