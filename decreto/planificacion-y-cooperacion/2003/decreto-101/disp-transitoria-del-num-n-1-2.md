@@ -1,0 +1,1 @@
+Artículo transitorio: En el primer año de aplicación del presente reglamento, el período de calificación se iniciará el 1º de septiembre de 2004 y terminará el 31 de julio de 2005, evaluando el desempeño efectivo de once meses, por única vez. A partir del segundo año de aplicación, el período de calificación se ajustará a lo establecido en el artículo 1º de este Reglamento.
