@@ -1,0 +1,9 @@
+AUTORIZA LA COMERCIALIZACION DE LOS PRODUCTOS DE TABACO QUE INDICA
+Núm. 407 exenta.- Santiago, 21 de julio de 2005.- Visto: Lo dispuesto en el decreto ley Nº 2.763, de 1979; en el decreto supremo Nº 136 del 2004, del Ministerio de Salud, Reglamento Orgánico de esta Secretaría de Estado; en el artículo 17 del decreto ley Nº 828 de 1974; en el artículo 2º números 4) y 5) de la ley Nº 19.888; en la ley Nº 19.419; en el artículo 90 del Código Sanitario aprobado por decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud y la resolución Nº 520, de 1996, de la Contraloría General de la República y sus modificaciones, y
+Considerando:
+1º Que mediante resolución exenta Nº 689 de 2004, del Ministerio de Salud, se procedió a autorizar la comercialización de los productos de tabaco indicados, de acuerdo a lo establecido en la letra d) del artículo 17 del decreto ley Nº 828 de 1974.
+2º Que, de acuerdo a lo solicitado por el Servicio de Impuestos Internos, mediante oficio reservado Nº 189/254, del Subdirector de Fiscalización, es necesario modificar la mencionada resolución exenta Nº 689 del Ministerio de Salud para facilitar las labores de fiscalización de dicho Servicio.
+3º Que mediante presentación de 4 de abril de 2005 la empresa Tabacos Apolo S.A. solicitó la autorización para comercializar las marcas de cigarrillos Latino Box y Latino Box Lights.
+4º Que mediante solicitud de 7 de junio de 2005 la empresa Chiletabacos S.A. solicitó la autorización para comercializar la marca de cigarrillos Pall Mall, en sus variedades "Corriente", "Light" y "Ultra Light".
+5º Que el Director del Servicio de Impuestos Internos, mediante oficio reservado Nº 129/540 ha informado a este Ministerio que no existen inconvenientes para que el Ministerio de Salud incluya en la lista de cigarrillos que pueden ser comercializados en el país las marcas "Latino" y "Pall Mall", vengo en dictar la siguiente,
+Resolución:
