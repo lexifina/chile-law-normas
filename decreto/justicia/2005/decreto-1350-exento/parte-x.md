@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo para la Evolución Integral", que podrá usar también el nombre "O.N.G. Asombro", con domicilio en la provincia de Magallanes, Décima Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.433, con fecha 17 de diciembre de 2004, ante el Notario Público de Magallanes, don José Vergara V.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
