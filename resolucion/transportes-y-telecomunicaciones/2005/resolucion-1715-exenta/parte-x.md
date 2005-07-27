@@ -1,0 +1,1 @@
+1.- Postérgase en cincuenta y seis (56) días la fecha de inicio de la puesta en marcha de los servicios de la Etapa de Implementación establecida en el artículo 4.3.4 de las Bases de Licitación Transantiago 2003, quedando como nueva fecha de puesta en marcha de dicha etapa el día 22 de octubre de 2005.
