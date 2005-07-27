@@ -1,0 +1,4 @@
+1.- Postérgase los permisos de subdivisión, loteo o urbanización predial y de construcciones en el sector comprendido en el Instrumento de Planificación Territorial tramitado por este municipio y denominado "Plan Seccional Zona de Desarrollo Industrial Portuario Condicionado Zodic Cabo Negro Laredo".
+2.- Déjase establecido que dicha postergación recaerá sobre aquellos permisos solicitados para predios ubicados en las Areas Especiales o Areas de Extensión descritas en el Plan Seccional y que no concilien con las disposiciones contenidas en dicho instrumento.
+3.- Publíquese en el Diario Oficial y en la Prensa Austral el presente decreto, el mismo día.
+4.- Dicha postergación entrará en vigencia a contar de la publicación en el Diario Oficial y se prolongará por 3 meses a contar de su entrada en vigencia.
