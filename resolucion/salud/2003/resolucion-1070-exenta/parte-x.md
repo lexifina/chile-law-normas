@@ -72,6 +72,8 @@ de Piscinas $2.000
 Infantil $2.500
 36.- Texto Guía para Prevención Bajo
 Peso al Nacer $2.000
+37.- Norma de Servicios de Alimentación
+y Nutrición 3.500.
 II FOTOCOPIAS
 1.- Blanco y negro por página $30
 2.- Color por página $265
