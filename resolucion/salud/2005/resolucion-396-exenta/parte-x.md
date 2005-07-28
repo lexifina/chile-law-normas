@@ -1,0 +1,3 @@
+1.- Modifícase resolución exenta Nº 166 de esta Seremi de Salud, de 24/03/2005, D.O. 15/04/2005, en sentido que se autoriza extracción, transporte, procesamiento, tenencia, comercialización, distribución, venta y consumo, productos del mar susceptibles de ser contaminados por marea roja tóxica, Veneno Paralizante de los Mariscos (VPM), provenientes del Estrecho de Magallanes desde Cabo Negro, incluye lugares como Isla Isabel, Isla Contramaestre, hasta desembocadura río San Juan como límite Sur, que fija línea imaginaria hacia Punta Santa Ana.
+2.- Rija plenamente en lo no modificado resolución exenta Nº 166 de 24/03/2005, de esta Seremi de Salud.
+3.- Transcríbase resolución a medios comunicación Región para difusión y publíquese extracto Diario Oficial.
