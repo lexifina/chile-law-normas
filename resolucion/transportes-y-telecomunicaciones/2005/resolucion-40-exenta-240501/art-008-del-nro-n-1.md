@@ -1,0 +1,3 @@
+Artículo 8º: Indemnizaciones En caso de pérdida, extravío o faltante se aplicará la indemnización establecida para la encomienda nacional o el producto que la reemplace.
+La Empresa de Correos Chile no pagará las indemnizaciones antes indicadas cuando el extravío, avería o despojo sea consecuencia de un hecho de fuerza mayor. La reclamación del envío podrá realizarse dentro de 6 meses contados desde la fecha de admisión del envío, registrada en el formulario de admisión.
+CorreosChile, no se hace responsable de la pérdida, daño o expoliación de aquella encomienda prepagada y su contenido, que no haya sido depositada en el mismo lugar en que se depositó la copia del formulario de envío que indica "Copia Punto de Entrega".
