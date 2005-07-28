@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Misión La Voz de Cristo", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de noviembre de 2001, 5 de febrero, 7 de julio de 2004 y 12 de mayo de 2005, otorgadas en la Notaría Pública de Temuco, de don Carlos Ramdhor Janssen.
