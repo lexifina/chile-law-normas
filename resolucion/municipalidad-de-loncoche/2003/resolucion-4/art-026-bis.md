@@ -1,0 +1,1 @@
+Artículo 26 Bis: Las organizaciones deportivas con personalidad jurídica vigente conforme a la ley Nº 19.712, Ley del Deporte, quedarán exentas del pago de todos los derechos municipales contemplados en la presente Ordenanza.
