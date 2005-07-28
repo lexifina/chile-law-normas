@@ -3,7 +3,8 @@
 1.2. Provincia de Ultima Esperanza: Sector Puerto Natales, desde Canal Morla Vicuña, 73° 10'W., y todo interior Golfo Almirante Montt, incluye entre otros Estero Worsley; Estero de las Montañas, desde 52°05'S, hacia interior estero; Sector Puerto Edén, Canal Messier desde límite XI Región, hasta Bahía Liberta, en 48°30'S., como límite sur.
 Toda otra área fuera de esta ruta de navegación se entiende cerrada. Todo lo desembarcado en Puerto Edén, debe ser destinado sólo para producto deshidratado.
 1.3. Provincia de Tierra del Fuego.
-- Estrecho de Magallanes boca oriental toda extensión, hasta Cabo Negro como límite Sur, en línea imaginaria hacia Isla Tierra del Fuego, incluye lugares como Bahía Gente Grande.
+- Estrecho de Magallanes boca oriental toda
+extensión, hasta Cabo Negro como límite Sur, en línea imaginaria hacia Isla Tierra del Fuego, incluye lugares como Bahía Gente Grande.
 - Seno Almirantazgo, desde 70°30' hacia Sureste, incluye lugares como Bahía Broockes, Bahía Parry, otros como Puerto Yartou, Puerto Arturo, Seno Owen, Bahía Filton, Bahía Inútil, Canal Whiteside, Santa María, entre otros.
 1.4. Provincia Antártica: No hay áreas autorizadas.
 2. Totalidad recursos extraídos sector Puerto Edén, serán destinados sólo elaborar producto deshidratado (seco), deberá permanecer almacenado, separado y correctamente identificado en bodega Localidad, en espera resultados análisis respectivos, muestras deberán ser remitidas Laboratorio Puerto Natales Seremi Salud, para determinar aptitud consumo, y autorizar comercialización, distribución y consumo.
