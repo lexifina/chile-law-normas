@@ -1,0 +1,2 @@
+1.- Modifícase el numeral 3º de la resolución Nº 1.337 de 2005, de esta Subsecretaría de Pesca, que regula las redes de arrastre que se utilicen en la pesca industrial dirigida al recurso Merluza común en el área marítima comprendida entre el límite norte de la República y el paralelo 43°00' L.S., en el sentido de señalar que dicha resolución comenzará a regir a partir del 01 de septiembre de 2005.
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
