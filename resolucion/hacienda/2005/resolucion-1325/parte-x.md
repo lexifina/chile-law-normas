@@ -1,0 +1,2 @@
+Desígnase a contar del 29 de junio de 2005, a don Pedro Ricardo Gajardo Reyes, RUT. 9.097.391-6, suplente Planta de Profesionales grado 8º EU., para que ejerza la función de Tesorero Provincial en calidad de Subrogante, en la Tesorería Provincial de San Felipe.
+Déjase sin efecto a contar del 29/06/05 la resolución interna Nº 996 de 30/04/03, sobre designación de Tesorero Provincial de San Felipe de don Oscar Navia Mancilla.
