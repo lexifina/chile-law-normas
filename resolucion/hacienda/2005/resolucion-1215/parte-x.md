@@ -1,0 +1,1 @@
+Desígnase a contar del 1 de julio de 2005 a don Bernardo Gaete Ahumada, RUT 6.429.971-9, Planta de Profesionales grado 5º EU., para que ejerza la función de Director Regional Tesorero en la Tesorería Regional de la VIII Región.
