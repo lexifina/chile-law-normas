@@ -12,16 +12,21 @@ Ruta S-10, Cruce Longitudinal - Galvarino.
 Ruta S-11-R, Lautaro - Curacautín.
 Ruta S-30, S-40, Temuco - Nueva Imperial - Puerto Saavedra.
 Ruta S-31, Cruce Longitudinal (Cajón) - Vilcún - Refugio Llaima, sector: Cajón - Cherquenco.
-Ruta S-51, S-61, Temuco - Cunco - Paso Icalma. Ruta S-542, Cruce Ruta S-52 - Almagro - Teodoro Schmidt. Ruta S-60, Freire - Gualpín - Río Toltén.
+Ruta S-51, S-61, Temuco - Cunco - Paso Icalma.
+Ruta S-542, Cruce Ruta S-52 - Almagro - Teodoro Schmidt.
+Ruta S-60, Freire - Gualpín - Río Toltén.
 Ruta S-61, Cruce Ruta 199 CH (Allipén) - Cruce Ruta S-61 (Cunco).
-Ruta S-91, Cruce Longitudinal (Loncoche) - Villarrica. Ruta Costera, desde Límite Regional Norte hasta Límite Regional Sur, a través de:
+Ruta S-91, Cruce Longitudinal (Loncoche) - Villarrica.
+Ruta Costera, desde Límite Regional Norte hasta Límite Regional Sur, a través de:
 Costera, Límite Regional (VIII) - El Plomo.
 Ruta S-138, Cruce Ruta S-36 - El Plomo.
 Ruta S-46, Carahue - Puerto Domínguez - Bifurcación a Gualpín.
 Ruta S-620, Cruce Ruta S-60 - Chelle.
-Ruta S-790, Nueva Toltén - Límite Regional (X). Ruta Interlagos, desde Ruta 5 hasta Límite Regional Sur, a través de:
+Ruta S-790, Nueva Toltén - Límite Regional (X).
+Ruta Interlagos, desde Ruta 5 hasta Límite Regional Sur, a través de:
 Ruta R-71, Cruce Longitudinal (Victoria) - Termas de Tol-huaca.
-Ruta R-755, Curacautín - Termas de Tolhuaca. Ruta R-925, Curacautín - Conguillío - Límite Provincial, sector: Curacautín - Conguillío.
+Ruta R-755, Curacautín - Termas de Tolhuaca.
+Ruta R-925, Curacautín - Conguillío - Límite Provincial, sector: Curacautín - Conguillío.
 Ruta S-263, Cherquenco - Límite Provincial - Cruce Ruta R-925-S.
 Ruta S-335, Cherquenco - Volcán Llaima.
 Ruta S-355, Cruce Ruta S-61 - Parcelas.
@@ -29,17 +34,15 @@ Ruta S-75, Cunco - Lago Caburga, sector: Cunco - San Pedro.
 Ruta S/R, Tralihue - Paso Pino Solo.
 Ruta S-553, Cruce Ruta 199 CH - Estero Pedregoso, sector S-69 - Estero Pedregoso.
 Ruta S-69, Los Laureles - Pedregoso - Villarrica, sector: Pedregoso - Villarrica.
-Ruta S-95-T, T-241, T-243, T-95-S, Villarrica - Licán Ray - Coñaripe - Cruce Ruta 201 CH, sector: Villarrica -
-Límite Regional.
+Ruta S-95-T, T-241, T-243, T-95-S, Villarrica - Licán Ray - Coñaripe - Cruce Ruta 201 CH, sector: Villarrica - Límite Regional.
 3º Declárase Caminos Públicos en las áreas urbanas de la Intercomuna de Villarrica-Pucón, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Villarrica:
-. El tramo urbano de la Ruta 199 CH, desde el límite urbano Norte hasta el límite urbano Oriente; a través de: Camino a Freire, Carrera y Epulef, y:
-Urrutia y Costanera.
-. El tramo urbano de la Ruta S-91, desde el límite urbano Norponiente hasta Carrera, a través de Pedro de Valdivia.
+. SUPRIMIDO . El tramo urbano de la Ruta S-91, desde el límite urbano Norponiente hasta Carrera, a través de Pedro de Valdivia.
 . El tramo urbano de la Ruta S-95-T, T-241, T-243, T-95-S, desde el límite urbano Surponiente hasta Epulef; a través de: Colo-Colo, Av. Juan Antonio Ríos y Aviador Acevedo.
+. El tramo urbano de la Ruta 199 CH, desde el límite urbano Norte hasta el límite urbano Oriente, a través del sistema vial conformado por las calles Camino a Freire, J.M. Carrera y Epulef; Urrutia y Costanera; y Valentín Letelier, desde su intersección con J.M. Carrera hasta su intersección con Costanera.
+. El enlace vial que conecta la Ruta 199 CH con la intersección de las calles Urrutia y J.M. Carrera, a través del Nuevo Puente Rodrigo de Bastidas y sus Accesos.
 Pucón:
-. El tramo urbano de la Ruta 199 CH, desde el límite urbano Surponiente hasta el límite urbano Oriente;
-a través de Variante Camino Internacional.
+. El tramo urbano de la Ruta 199 CH, desde el límite urbano Surponiente hasta el límite urbano Oriente; a través de Variante Camino Internacional.
 4º Declárase Caminos Públicos en las áreas urbanas de las siguientes Capitales de Provincia, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Angol:
 . El tramo urbano de la Ruta 180, desde el límite urbano Norte hasta Rotonda Huequén; a través de Camino a Renaico.
@@ -69,8 +72,7 @@ Cunco:
 . El tramo urbano de la Ruta S-75, desde su intersección con Av. Llaima hasta el límite urbano Sur; a través de: La Concepción y Colico.
 Curacautín:
 . El tramo urbano de la Ruta 181 CH, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de Av. Manuel Rodríguez.
-. El tramo urbano de la Ruta S-11-R, desde Av.
-Manuel Rodríguez hasta el límite urbano Sur; a través de: Camino a Lautaro, Av. General Carrera y Av. Pérez Canto.
+. El tramo urbano de la Ruta S-11-R, desde Av. Manuel Rodríguez hasta el límite urbano Sur; a través de: Camino a Lautaro, Av. General Carrera y Av. Pérez Canto.
 . El tramo urbano de la Ruta R-755, desde el límite urbano Norte hasta Manuel Rodríguez; a través de Camino a Tolhuaca.
 Freire:
 . El tramo urbano de la Ruta 5, desde el límite urbano Norte hasta el límite urbano Sur; a través de Carretera Longitudinal Sur.
@@ -87,8 +89,7 @@ Las Hortensias:
 Lautaro:
 . El tramo urbano de la Ruta S-11-R, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de: Jequier, O'Higgins, Carrera, Barros Arana y San Patricio.
 Lican Ray:
-. El tramo urbano de la Ruta T-243, desde el límite urbano Norponiente hasta el límite urbano Oriente;
-a través de Camino a Coñaripe.
+. El tramo urbano de la Ruta T-243, desde el límite urbano Norponiente hasta el límite urbano Oriente; a través de Camino a Coñaripe.
 Los Laureles:
 . El tramo urbano de la Ruta S-61, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de Av. Freire.
 Los Sauces:
