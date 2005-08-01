@@ -1,0 +1,2 @@
+1.- Créase en la ciudad de Chile Chico, un Centro de Educación y Trabajo que funcionará en las dependencias del Centro de Detención Preventiva de dicha ciudad, ubicado en calle Portales Nº 700.
+2.- El Centro de Educación y Trabajo que se crea por este acto administrativo, funcionará de conformidad al artículo 16 del Reglamento de Establecimientos Penitenciarios, bajo la modalidad de régimen cerrado y estará sujeto a la dirección y administración directa del Jefe del Establecimiento y secundariamente del Director Regional de XI Región.
