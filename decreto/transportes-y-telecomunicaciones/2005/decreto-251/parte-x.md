@@ -1,0 +1,2 @@
+Certifícase, de conformidad con lo dispuesto en el
+artículo 23º, número 4, de la ley, la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQD-362, para la comuna de Padre Las Casas, IX Región, otorgada a Sociedad de Comunicaciones Mapuche Pelom Limitada, RUT Nº 77.378.150-8, mediante el decreto supremo citado en la letra e) de los Vistos, por vencimiento del plazo.
