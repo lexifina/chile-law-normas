@@ -1,1 +1,9 @@
-(sin texto)
+REGULA REDES DE ARRASTRE EN LA PESCA INDUSTRIAL DIRIGIDA A MERLUZA COMUN EN AREA QUE INDICA
+Núm. 1.337 exenta.- Valparaíso, 5 de mayo de 2005.- Visto: Lo informado por la División de Administración Pesquera de esta Subsecretaría de Pesca en su Informe Técnico (R. Pesq.) Nº002/2005; por los Consejos Zonales de Pesca de la I y II Regiones mediante oficio Ord./ZI/ Nº380003005 de fecha 21 de febrero de 2005; de la III y IV Regiones mediante oficio Ord./Z2/ Nº450004805 de fecha 24 de febrero de 2005; de la V a IX Regiones e Islas Oceánicas mediante oficio Ord. Nº430010205 de fecha 11 de abril de 20005; de la X y XI Regiones mediante oficio Ord./Z4/ Nº054 de fecha 17 de marzo de 2005; el D.F.L. Nº5 de 1983; la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº238 de 1982, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº1.557 de 1995, Nº119 y Nº120, ambas de 1996, todas de esta Subsecretaría de Pesca.
+Considerando:
+Que mediante decreto supremo Nº238 de 1982, del Ministerio de Economía, Fomento y Reconstrucción, se establecieron medidas de regulación para las artes de pesca que se utilizan en la captura del recurso Merluza común.
+Que conforme con los antecedentes técnicos disponibles se estima conveniente modificar la mencionada regulación con el fin de proteger la fracción inmadura de este recurso y lograr mayores rendimientos por recluta en el mediano plazo.
+Que la presente regulación se aplicará a la pesca industrial dirigida al recurso Merluza común con redes de arrastre, en el área marítima comprendida entre el límite norte de la República y el paralelo 43°00' L.S.
+Que la Ley General de Pesca y Acuicultura establece en su artículo 4º letra b) la facultad y el procedimiento para regular las dimensiones y características de las artes y los aparejos de pesca.
+Que los Consejos Zonales de Pesca han aprobado la adopción de la medida de administración antes señalada,
+Resuelvo:
