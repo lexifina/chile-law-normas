@@ -1,0 +1,2 @@
+1.- Créase en la ciudad y comuna de Puente Alto, un Centro de Educación y Trabajo, que funcionará en las dependencias del Centro de Detención Preventiva de Puente Alto, ubicado en calle Irarrázabal Nº 0991, de dicha ciudad.
+2.- El Centro de Educación y Trabajo que se crea por este acto administrativo, funcionará de conformidad al artículo 16 del Reglamento de Establecimientos Penitenciarios, bajo la modalidad de régimen cerrado y estará sujeto a la dirección y administración de Gendarmería de Chile.
