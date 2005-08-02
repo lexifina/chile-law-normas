@@ -1,0 +1,1 @@
+Artículo 6: Se entenderá por plebiscito: la manifestación de la voluntad soberana de la ciudadanía local, mediante la cual ésta manifiesta su opinión en relación con materias determinadas de interés comunal.

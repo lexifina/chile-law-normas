@@ -1,0 +1,1 @@
+Artículo 43: Estas no pueden perseguir fines de lucro. Las organizaciones comunitarias son organizaciones de cooperación entre los vecinos y entre éstos con la Municipalidad para resolver problemas comunes de la unidad vecinal o de la comuna, con total gratuidad por esta gestión.

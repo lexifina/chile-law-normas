@@ -1,0 +1,3 @@
+Artículo 51: Las encuestas o sondeos de opinión tendrán por objeto explorar las percepciones y proposiciones de la comunidad hacia la gestión municipal, como asimismo sobre materias e intereses comunales, con el objeto de definir la acción municipal correspondiente.
+Las encuestas o sondeos de opinión podrán ir dirigidas a la comunidad local en general o a sectores específicos de ellos. Del mismo modo, estas encuestas podrán dirigirse a territorios, zonas o barrios de la comuna.
+El resultado de las encuestas o sondeos de opinión no serán vinculantes para el municipio y sólo constituyen un elemento de apoyo para la toma de decisiones.
