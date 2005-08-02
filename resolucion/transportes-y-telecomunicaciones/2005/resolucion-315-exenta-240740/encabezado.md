@@ -1,0 +1,7 @@
+PROHIBE CIRCULACION DE VEHICULOS QUE INDICA EN CONDICIONES QUE SEÑALA
+Núm. 315 exenta.- Rancagua, 23 de junio de 2005.- Visto: Lo dispuesto en el artículo 1º de la Constitución Política de la República de Chile, artículo 3º de la ley Nº 18.575 de Bases Generales de la Administración del Estado; los artículos 113º y 118º de la ley Nº 18.290; la ley Nº 18.059; el decreto Nº 255, de 1981 del Ministerio de Transportes y Telecomunicaciones; las resoluciones Nº 59, de 1985 y Nº 39, de 1992, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; y el ordinario Nº 2285, de 15 de junio de 2005, de la Ilustre Municipalidad de Rancagua.
+Considerando:
+1. Que, la Ilustre Municipalidad de Rancagua ha solicitado a esta Secretaría Regional se dicte resolución para prohibir el ingreso de vehículos de carga al sector céntrico de la ciudad de Rancagua, adjuntando a su solicitud los fundamentos técnicos pertinentes que dicen relación con problemas de congestión vehicular de las vías del sector céntrico de la ciudad.
+2. Que la medida solicitada por el municipio, viene a complementar la Ordenanza Municipal sobre Carga y Descarga en la vía pública para la ciudad de Rancagua, medida de gestión que se encuentra en etapa de redacción de sus fundamentos y conclusiones y en cuya discusión técnica participó activamente esta Secretaría Regional.
+3. La necesidad de adoptar medidas que permitan hacer un uso más racional de las vías de la ciudad de Rancagua, y contribuir con ello a una mejor calidad de vida de sus habitantes.
+Resuelvo:
