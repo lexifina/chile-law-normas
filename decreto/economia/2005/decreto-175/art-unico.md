@@ -1,0 +1,1 @@
+Artículo único: Modifícase el decreto supremo Nº 67, de 1994, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de agregar al final de la letra c) de su artículo 1º la siguiente frase "Sin embargo, los certificados relativos al Registro Nacional de Martilleros, que se extiendan electrónicamente, estarán exentos de todo cobro.".
