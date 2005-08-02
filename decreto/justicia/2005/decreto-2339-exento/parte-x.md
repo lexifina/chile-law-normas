@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Espacio de Mujer", que podrá usar también el nombre "O.N.G. Espacio de Mujer", con domicilio en la provincia del Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 110, con fecha 28 de febrero de 2005, y la escritura pública de fecha 14 de junio de 2005, ambas ante la Notario Público de Santiago doña Paola Andreoli Biondi, Suplente del Titular don Arturo Carvajal Escobar.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
