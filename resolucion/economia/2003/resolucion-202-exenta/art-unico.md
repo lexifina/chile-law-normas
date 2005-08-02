@@ -1,4 +1,4 @@
-Artículo único: Delégase en doña Francisca Javiera Estrada Quezada y en caso de ausencia de ésta, a don Miguel Edwards Gana, ambas abogados de la Subsecretaría, la facultad de firmar, bajo la fórmula "Por Orden del Subsecretario", los actos que a continuación se indican:
+Artículo único: Delégase en doña Francisca Javiera Estrada Quezada y en caso de ausencia de ésta, a don Juan Patricio Silva Pedreros, rol único tributario Nº 12.026.697-7, ambas abogados de la Subsecretaría, la facultad de firmar, bajo la fórmula "Por Orden del Subsecretario", los actos que a continuación se indican:
 a) Informes, certificaciones y medidas de fiscalización administrativa recaídos en materias propias del Registro Nacional de Martilleros;
 b) Resoluciones fundadas que acepten o rechacen la solicitud formulada por el interesado para inscribirse en el Registro Nacional de Martilleros, de conformidad a lo dispuesto en el artículo 8º de la ley Nº 18.118;
 c) Resoluciones que acepten o rechacen la solicitud formulada por martilleros personas jurídicas de que se inscriba a personas naturales en el Registro Nacional de Martilleros en la calidad de martilleros dependientes.
