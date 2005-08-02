@@ -1,0 +1,1 @@
+Artículo 48: Se constituyen a través de un procedimiento simplificado y obtienen su personalidad jurídica con el solo depósito del acta constitutiva en la Secretaría Municipal, de conformidad a lo establecido en la ley Nº 19.418, sobre Juntas de Vecinos y demás Organizaciones Comunitarias.
