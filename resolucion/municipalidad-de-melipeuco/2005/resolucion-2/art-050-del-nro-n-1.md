@@ -1,0 +1,1 @@
+Artículo 50: Según lo dispuesto en el artículo 65 letra n) de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, éstas deberán consultar a las juntas de vecinos acerca del otorgamiento, renovación, caducidad y traslado de las patentes de alcoholes.
