@@ -1,4 +1,4 @@
-Artículo único: Delégase en doña Francisca Javiera Estrada Quezada y, en caso de ausencia de ésta, a don Miguel Edwards Gana, ambos abogados del Ministerio, la facultad de firmar, bajo la fórmula "Por Orden del Ministro", los actos que a continuación se indican:
+Artículo único: Delégase en doña Francisca Javiera Estrada Quezada y, en caso de ausencia de ésta, a don Juan Patricio Silva Pedreros, rol único tributario Nº 12.026.697-7, ambos abogados del Ministerio, la facultad de firmar, bajo la fórmula "Por Orden del Ministro", los actos que a continuación se indican:
 a) Objeciones a la constitución o a las reformas de los estatutos de las asociaciones gremiales, de conformidad a lo dispuesto en los artículos 5º y 6º del decreto ley Nº 2.757, de 1979;
 b) Ejercicio de medidas de fiscalización de las asociaciones gremiales, en mérito a lo dispuesto en los artículos 16 y 21 del decreto ley Nº 2.757, de 1979;
 c) Denunciar a la justicia ordinaria las irregularidades constitutivas de delito, de que tome conocimiento en ejercicio de sus facultades de fiscalización de las asociaciones gremiales;
