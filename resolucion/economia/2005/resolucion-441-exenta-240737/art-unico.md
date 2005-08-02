@@ -1,0 +1,1 @@
+Artículo único: Modifícase la resolución administrativa exenta Nº 202, de fecha 4 de junio de 2003, la que fue modificada por la resolución administrativa exenta Nº 45, de fecha 7 de enero de 2004, ambas de esta Subsecretaría, en el solo sentido de reemplazar las expresiones "Miguel Edwards Gana" por "Juan Patricio Silva Pedreros, rol único tributario Nº 12.026.697-7".
