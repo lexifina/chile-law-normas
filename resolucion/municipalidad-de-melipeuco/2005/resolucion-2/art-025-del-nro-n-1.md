@@ -1,0 +1,1 @@
+Artículo 25: Los plebiscitos comunales se realizarán, preferentemente, en días domingos y en lugares de fácil acceso al público, debidamente determinados en el decreto alcaldicio que llama a plebiscito.
