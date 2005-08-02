@@ -1,0 +1,3 @@
+AUTORIZA AL CENTRO DE AMIGOS DEL HOSPITAL DE NIÑOS EXEQUIEL GONZALEZ CORTES PARA EFECTUAR COLECTA PUBLICA
+Núm. 1.157 exenta.- Santiago, 4 de julio de 2005.- Vistos: Lo solicitado por la entidad denominada Centro de Amigos del Hospital de Niños Exequiel González Cortés, mediante presentaciones de 24.11.05. y 16.05.05.; lo dispuesto en el D.S. Nº 955 de 1974 de Interior, y sus modificaciones, la ley Nº 19.880, sobre nuevo procedimiento administrativo; Art. 2º de la ley Nº 19.175 y resolución Nº 520/96 de la Contraloría General de la República, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55/92.
+Resuelvo:
