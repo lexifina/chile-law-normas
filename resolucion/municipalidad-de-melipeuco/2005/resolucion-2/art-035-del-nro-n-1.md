@@ -1,0 +1,2 @@
+Artículo 35: La solicitud deberá presentarse formalmente con indicación de las personas que representarán a los requirentes, las que no podrán exceder de cinco.
+La solicitud deberá presentarse en duplicado, con copia para el solicitante. La solicitud deberá ser ingresada en el libro de audiencias públicas que llevará el Secretario Municipal, para posteriormente hacerla llegar al alcalde con copia a cada uno de los concejales. La audiencia solicitada será votada en la sesión ordinaria siguiente del Concejo Municipal.
