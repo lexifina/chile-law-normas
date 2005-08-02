@@ -1,0 +1,1 @@
+Artículo único: Modifícase la resolución ministerial exenta Nº 45, de fecha 11 de junio de 2003, la que fue modificada por la resolución ministerial exenta Nº 1, de fecha 14 de enero de 2004, ambas de esta Secretaría de Estado, en el solo sentido de reemplazar las expresiones "Miguel Edwards Gana" por "Juan Patricio Silva Pedreros, rol único tributario Nº 12.026.697-7".
