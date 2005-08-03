@@ -1,0 +1,1 @@
+Art. 8º: El Secretario del Tribunal comunicará por escrito al Director de Obras Municipales el nombre, cédula de identidad y domicilio del infractor condenado, así como el trabajo a realizar y rol de la causa correspondiente.
