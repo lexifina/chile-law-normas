@@ -1,0 +1,1 @@
+Artículo 14.- En los parques marinos no podrá efectuarse ninguna actividad, salvo aquellas que se autoricen con propósitos de observación, investigación o estudio en los sectores previamente determinados en el programa de manejo, de conformidad con lo establecido en los artículos 9º y 11.
