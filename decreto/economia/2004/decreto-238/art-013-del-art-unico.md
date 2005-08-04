@@ -1,0 +1,1 @@
+Artículo 13.- La ejecución de cualquier obra, programa y/o actividad no prevista en el Plan a que alude el artículo 8º anterior deberá someterse separadamente al Sistema de Evaluación de Impacto Ambiental.
