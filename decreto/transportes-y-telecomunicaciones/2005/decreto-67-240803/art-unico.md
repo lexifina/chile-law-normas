@@ -1,0 +1,2 @@
+Artículo único.- Sustitúyase el inciso 3º del artículo 4º del decreto supremo Nº 20, de 1982, de los Ministerios de Transportes y Telecomunicaciones, Educación y Economía, Fomento y Reconstrucción, por el siguiente:
+"El Pase Escolar para los estudiantes de la enseñanza diurna regirá de lunes a viernes de 6:00 a 23:00 hrs. y los sábados de 6:00 a 18:00 hrs. Para los estudiantes vespertinos y nocturnos este horario será de 16:00 a 24:00 hrs. de lunes a viernes, y los sábados de 6:00 a 20:00 hrs.".
