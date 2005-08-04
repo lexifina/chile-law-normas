@@ -1,0 +1,7 @@
+APRUEBA DOCUMENTO "PLAN NACIONAL DE RECOPILACION ESTADISTICA DEL AÑO 2005"
+Núm. 187.- Santiago, 16 de junio de 2005.- Vistos: Estos antecedentes; el oficio Nº 975 del Instituto Nacional de Estadísticas, INE, de fecha 19.05.05; la ley Nº 17.374 , y la facultad que me conceden los artículos 24º y 32º de la Constitución Política.
+Considerando:
+Que al Instituto Nacional de Estadísticas le corresponde, en conformidad con su Ley Orgánica, someter anualmente a la aprobación del Presidente de la República el Plan Nacional de Recopilación Estadística, el que debe contener las obligaciones de las entidades públicas y privadas relativas a la información que deberán proporcionar o recopilar o compilar estadísticas;
+Que la elaboración del referido Plan tiene por objeto establecer las orientaciones básicas del proceso de recopilación, clasificación y publicación de las estadísticas que se precisan para la formulación de los planes y programas de desarrollo económico y social del país, destinadas a obtener un funcionamiento coordinado en las labores que en este campo realizan los diversos organismos del sector público con las del INE;
+Que, por otra parte, la formulación del Plan de Recopilación Estadística permite evitar la duplicidad de esfuerzos y recursos; a la vez que simplifica y agiliza los procedimientos utilizados en la obtención de datos estadísticos; mejorando la calidad de la información.
+Decreto:
