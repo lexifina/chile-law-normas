@@ -1,0 +1,1 @@
+Artículo 17.- La autorización para desarrollar actividades en parques marinos y reservas marinas colindantes con otras áreas objeto de protección oficial deberá ser comunicada al organismo público que tenga a su cargo la tuición o administración de estas áreas.

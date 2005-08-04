@@ -1,0 +1,1 @@
+Artículo 5º.- Los decretos de declaración de parques y reservas indicarán las coordenadas geográficas y la superficie aproximada de cada área protegida, así como los objetivos concebidos para la misma, en los términos indicados en el artículo anterior.
