@@ -1,0 +1,1 @@
+Artículo tercero.- Fíjase, para el año 2005, la dotación máxima de personal en 129 cupos, sin perjuicio de las variaciones de dotación que autorice la Ley de Presupuestos del Sector Público para dicho año.
