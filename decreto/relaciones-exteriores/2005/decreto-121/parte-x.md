@@ -1,0 +1,1 @@
+1.- Nómbrase Ministro de Relaciones Exteriores Subrogante, a don Eduardo Dockendorff Vallejos, Ministro Secretario General de la Presidencia, por el término de 5 días, a contar del 25 al 29 de mayo del año 2005.
