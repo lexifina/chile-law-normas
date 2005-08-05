@@ -1,7 +1,26 @@
+1.- Introdúcese al decreto supremo Nº 763, de 1º de agosto de 2001, del Ministerio de Justicia, que aprobó el Reglamento Especial de Calificaciones de los funcionarios del Servicio Nacional de Menores, las siguientes modificaciones:
+1.- En el artículo segundo:
+En el subfactor c), del factor número cuatro, se reemplaza la Tabla de Minutos de Atrasos por la siguiente:
+Primer informe de desempeño:
+(Período del 01 de septiembre de un año al último día de
+febrero del año siguiente)
+Minutos 0-60 61-120 121-180 181-240 241 y más
+Nota 7 6 5 4 3
+Segundo informe de desempeño:
+(Período del 01 de marzo al 31 de mayo del mismo año)
+Minutos 0-30 31-60 61-90 91-120 121 y más
+Nota 7 6 5 4 3
+Informe de Precalificación:
+(Período 01 de septiembre de un año al 31 de agosto del
+año siguiente)
+Minutos 0-120 121-240 241-360 361-480 481 y más
+Nota 7 6 5 4 3
+2.- En el artículo 3º reemplácese la tabla de ponderación asignada a los factores y subfactores por la siguiente:
 "TABLA DE PONDERACIONES DE SUBFACTORES Y FACTORES
 NOTA: VER D.O. 16.07.2005, PAGINA 3
 3. Sustitúyase el actual artículo 6º, por el que sigue:
-"Artículo 6º: Se efectuarán dos Informes de Desempeño en cada período de calificación: El primer Informe de Desempeño deberá considerar el período comprendido entre el 1º de septiembre de un año y el último día de febrero del año siguiente; y, el segundo, el período comprendido entre el 1º de marzo y el 31 de mayo del mismo año.
+"Artículo 6º: Se efectuarán dos Informes de Desempeño en cada período de calificación:
+El primer Informe de Desempeño deberá considerar el período comprendido entre el 1º de septiembre de un año y el último día de febrero del año siguiente; y, el segundo, el período comprendido entre el 1º de marzo y el 31 de mayo del mismo año.
 La Precalificación deberá considerar el período comprendido entre el 1º de septiembre de un año al 31 de agosto del año siguiente.
 El sistema de cálculo para los Informes de Desempeño y Precalificación será el siguiente:
 a) Se evaluará a los funcionarios a través de los indicadores señalados en el artículo 2º de este Reglamento, asignándole a cada indicador una nota entera de acuerdo a lo establecido en el artículo 1º del mismo. El promedio de las notas de los indicadores dará la nota para el Subfactor.
