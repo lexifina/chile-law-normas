@@ -1,0 +1,8 @@
+Artículo 2º: Para los efectos del presente reglamento se entenderá por:
+a) Licitación Pública: El procedimiento de carácter concursal mediante el cual se realiza un llamado público, convocando a los proveedores o interesados que corresponda para que, según las bases fijadas, formulen propuestas, de entre las cuales se seleccionará y aceptará la más conveniente para el licitante.
+b) Licitante: El prestador de servicios sanitarios que, por sí o a través de terceros, por mandato del Art. 67 de la ley, requiere llamar a un proceso de licitación pública.
+c) Proponente u oferente: La persona natural o jurídica que participa en el proceso de licitación, presentando oferta técnica y económica.
+d) Bases: El conjunto de normas que regulan una licitación, describiendo los bienes y servicios a contratar, rigen el proceso de licitación y el contrato definitivo en lo pertinente, incluyendo las bases administrativas y técnicas a las que deben ceñirse todas las partes interesadas.
+e) Aclaración: Toda aquella comunicación entregada por el licitante a los proponentes, tendiente a explicar, poner en claro o hacer más legible el sentido y alcance de algún requerimiento contenido en las Bases de Licitación.
+f) Rectificación: Toda aquella corrección efectuada por el licitante a las Bases de Licitación, para salvar las imperfecciones, errores o defectos contenidos en ésta, con el objeto de delimitarlas a la exactitud y certeza que el proceso de licitación requiera.
+g) Modificación: Todo cambio realizado por el licitante al proceso de licitación pública, con anterioridad a la apertura de las ofertas.
