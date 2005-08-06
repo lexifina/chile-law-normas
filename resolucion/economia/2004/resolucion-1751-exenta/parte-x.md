@@ -1,3 +1,0 @@
-Por resolución exenta Nº 1.751, de 1 de julio de 2004 de esta Subsecretaría, autorízase a ACUARIOS DE CHILE LIMITADA, para capturar y mantener en cautiverio seis ejemplares juveniles de Lobo marino común con fines de educación, de entretención familiar y atracción turística, de conformidad con los Términos Técnicos de Referencia del Proyecto denominado "Aquazoo", elaborados por la peticionaria y aprobados por esta Subsecretaría.
-La captura de los ejemplares antes indicados se efectuará en forma manual en tierra, y mediante lazos y redes, en el litoral de Punta Curaumilla, V Región.
-La peticionaria designa como persona responsable a su representante legal, don Guillermo Maturana Bravo.
