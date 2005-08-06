@@ -1,0 +1,1 @@
+Artículo 9º: Deberá mediar, entre la publicación de la licitación y la recepción de las ofertas, un plazo adecuado a la complejidad propia de la prestación del servicio o adquisición del bien que se trate.

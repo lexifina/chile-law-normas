@@ -1,0 +1,2 @@
+Artículo 14º: Concluida la evaluación de las ofertas, los resultados finales del proceso de licitación serán formalmente comunicados a todos los proponentes, con indicación del proponente a quien se adjudicará el contrato a que se ha referido el proceso de licitación, si lo hubiere.
+La licitante no podrá adjudicar la licitación a una oferta que no cumpla con las condiciones y requisitos establecidos en las Bases y podrá rechazar todas las ofertas si así se contempla en las mismas Bases.
