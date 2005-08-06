@@ -1,0 +1,3 @@
+Artículo 10º: Las Bases podrán establecer la posibilidad de efectuar aclaraciones, rectificaciones o modificaciones, dentro del período establecido en las mismas.
+Toda aclaración, rectificación o modificación que se introduzca a las Bases de la licitación, deberá ser previamente informada a todos y cada uno de los interesados, no pudiendo significar una discriminación arbitraria a favor o en perjuicio de uno u otro proponente.
+En ningún caso, las aclaraciones y rectificaciones a las Bases de licitación una vez recibidas las propuestas, podrán significar la presentación de nuevos antecedentes que modifiquen la oferta.
