@@ -1,0 +1,1 @@
+Artículo 16º: Las infracciones a las normas contenidas en este reglamento, que regula de lo prescrito en el artículo 67º de la ley, serán sancionadas de acuerdo con el artículo 11º letra d) de la ley Nº 18.902.
