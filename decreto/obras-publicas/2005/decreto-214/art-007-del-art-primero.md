@@ -1,0 +1,8 @@
+Artículo 7º: La licitación pública a que se refiere el presente reglamento, deberá contar con bases previamente establecidas, que reúnan los caracteres de coherencia y autosuficiencia de modo que contengan las condiciones jurídicas, técnicas y económicas a las cuales deba ajustarse el proceso de licitación y el desarrollo de los contratos que de ella deriven.
+Las Bases deberán contener a lo menos las siguientes materias:
+a) Los requisitos y condiciones que deben cumplir los oferentes para que sus ofertas sean consideradas.
+b) Las especificaciones de los bienes, obras y servicios a contratar, sin hacer referencia a marcas específicas, salvo razones fundadas.
+c) Las etapas y plazos de la licitación, y los plazos y demás modalidades del contrato respectivo, incluida la forma de pago del contrato.
+d) El plazo de entrega del bien, obra o servicio adjudicado. La naturaleza y el monto de las garantías que se exijan para asegurar la seriedad de las ofertas y el fiel y oportuno cumplimiento del contrato, así como la forma y oportunidad en que serán restituidas.
+e) Los criterios que, atendiendo a la naturaleza del contrato y de los bienes, obras o servicios que se licitan, serán considerados para decidir la adjudicación.
+Con todo, tratándose de contratos que no se adjudiquen a personas relacionadas, la enunciación anterior no podrá significar restricción o menoscabo a la libre adjudicación de la licitación al oferente que cumpliendo los requisitos de admisibilidad establecidos en las bases ofrezca la mejor oferta aunque ella no sea la de menor precio, sin perjuicio de dar razón de la decisión adoptada en el documento de adjudicación.
