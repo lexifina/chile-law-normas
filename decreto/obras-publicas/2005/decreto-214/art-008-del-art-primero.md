@@ -1,0 +1,1 @@
+Artículo 8º: El llamado a licitación deberá publicarse a través de un aviso destacado en un periódico de circulación nacional, sin perjuicio de poder utilizar adicionalmente otros medios de comunicación, tales como los de carácter electrónico, garantizando el libre acceso de los oferentes al llamado respectivo.

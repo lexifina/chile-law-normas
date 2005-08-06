@@ -1,0 +1,1 @@
+Artículo 18º: Las concesionarias sanitarias deberán mantener a disposición de la Superintendencia de Servicios Sanitarios, para los fines de fiscalización, todos los antecedentes de los procedimientos de licitación pública a que se encuentran obligados en conformidad a la ley.
