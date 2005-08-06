@@ -1,0 +1,1 @@
+Artículo 12º: El licitante podrá requerir a los oferentes complementos formales, precisiones o aclaraciones específicas de su oferta siempre que no signifique una modificación del precio de la misma y tal requerimiento sea conocido por los demás proponentes, y no afecte el principio de igualdad y los elementos de la esencia de la oferta.

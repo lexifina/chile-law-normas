@@ -1,0 +1,1 @@
+Artículo 1º: El presente reglamento establece los requisitos a que deben sujetarse los procesos de licitación pública a que están obligados los prestadores sanitarios, en virtud de lo dispuesto en el artículo 67 de la Ley General de Servicios Sanitarios, DFL Nº 382/88, en adelante la ley.
