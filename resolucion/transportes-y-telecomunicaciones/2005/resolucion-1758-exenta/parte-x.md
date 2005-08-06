@@ -1,0 +1,2 @@
+1º Apruébase el Acta de Calificación de Ofertas Técnicas presentadas en la Licitación Pública para el Contrato de Prestación de Servicios de Información y Atención a Usuarios de Transantiago (Licitación Transantiago 2005), de fecha 18 de julio de 2005, la que se adjunta a la presente resolución y forma parte integrante de la misma.
+2º Declárase desierta la Licitación Pública para el Contrato de Prestación de Servicios de Información y Atención a Usuarios de Transantiago (Licitación Transantiago 2005).
