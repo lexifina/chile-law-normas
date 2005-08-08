@@ -1,0 +1,3 @@
+LLAMA A LICITACION PUBLICA PARA LA CONCESION DE LA ADMINISTRACION E I NSTALACIONES DE LA "FERIA JUAN PINTO DURAN"
+Sección 1ra. Núm. 942.- Macul, 2 de agosto de 2005.- Vistos: Que es necesario entregar en concesión el terreno, ubicado en calle El Líbano entre calles Armando Pesantes y Avenida Dr. Amador Neghme de esta comuna, con todas sus construcciones, estructura e implementación, para la administración de la "Feria Juan Pinto Durán", cuyo objetivo es recuperar el espacio público para incorporarlo al uso de la comunidad; y Considerando: Las facultades que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades, en especial el artículo 36,
+Decreto:
