@@ -1,0 +1,1 @@
+Desde el 11 al 16 de julio de 2005 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior, don Francisco Vidal Salinas.
