@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO SOBRE EL USO DE INMUEBLES MUNICIPALES ENTREGADOS EN COMODATO A DOS O MAS ORGANIZACIONES COMUNITARIAS Y ESTABLECE NORMAS SOBRE EL FUNCIONAMIENTO DE LAS COMUNIDADES DE COMODATARIOS
+Lo Prado, 1 de agosto de 2005.- La alcaldía decretó hoy:
+Núm. 1.064.- Vistos: La necesidad de reglamentar el uso de los inmuebles municipales entregados en comodato a dos o más organizaciones comunitarias y de dictar normas de funcionamiento de las comunidades de comodatarios; el proyecto de texto refundido elaborado por la Dirección de Asesoría Jurídica, remitido a través del memorándum Nº 317, de 11 de julio de 2005, el visto bueno y la orden de dictar decreto anotada por el Sr. Alcalde al margen de dicho documento, y Teniendo presente: Las facultades que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:

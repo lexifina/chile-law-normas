@@ -1,0 +1,1 @@
+Primero: El presente reglamento regirá el uso de los inmuebles municipales que se entreguen en comodato a una o más organizaciones comunitarias, de manera que existan normas de administración conjunta de los espacios comunes y bienes que deban compartir como comunidades de comodatarios.
