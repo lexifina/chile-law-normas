@@ -1,0 +1,2 @@
+Décimo: Responsabilidad de los comuneros El principio básico es que cada comodatario responde del pago de las deudas que afectan al bien entregado en comodato, en iguales partes, y tendrán las mismas responsabilidades por los daños causados en la cosa entregada en comodato.
+Cada comodatario tendrá obligación de trabajar por el bien común, aceptar los acuerdos y cumplir estrictamente todas las normas establecidas en el presente Reglamento.
