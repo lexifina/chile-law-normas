@@ -1,4 +1,0 @@
-SEGUNDO: Se entenderá por comodato o préstamo de uso el contrato en que una de las partes, el municipio, entrega a la otra gratuitamente una especie, mueble o raíz, para que haga uso de ella, y con cargo de restituir la misma especie después de terminado el uso.
-Comunidad: cuando un mismo derecho pertenece a dos o más personas o instituciones, es decir cuando varias personas o instituciones tienen sobre la totalidad de una misma cosa y sobre cada una de sus partes derechos de idéntica naturaleza jurídica.
-Diferencias entre comodato y comodato "precario". El comodato toma el nombre de "precario" si el comodante, es decir el municipio, se reserva la facultad de pedir la restitución de la cosa prestada en cualquier tiempo.
-Se entiende precario cuando no se presta la cosa para un servicio particular ni se fija tiempo para su restitución. Constituye también precario la tenencia de una cosa ajena, sin previo contrato y por ignorancia o mera tolerancia del dueño.
