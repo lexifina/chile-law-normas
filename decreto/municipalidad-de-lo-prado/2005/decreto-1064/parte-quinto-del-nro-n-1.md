@@ -1,0 +1,3 @@
+Quinto: Corresponderá al Presidente el cuidado y vigilancia de los bienes comunes, la ejecución de los actos urgentes de administración y conservación, disponer la recaudación de cada uno de los comodatarios lo que a cada uno corresponda en las expensas o gastos comunes, y la programación del uso del bien común.
+Será obligación del Presidente del Consejo de Administración adoptar todas las medidas tendientes a lograr el adecuado uso de los recintos comunes, aplicando criterios de equidad que sean debidamente concordados con el Consejo de Administración.
+En caso que el Presidente del Consejo deje el cargo de Presidente de la junta de vecinos, cesará de inmediato en esta función, debiendo asumir quien resulte elegido como presidente de la correspondiente junta de vecinos.
