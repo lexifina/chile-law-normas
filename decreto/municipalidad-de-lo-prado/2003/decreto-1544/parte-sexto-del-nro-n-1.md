@@ -1,3 +1,0 @@
-SEXTO: Prohíbese arrendar el bien entregado en comodato. No obstante, en caso de autorizar el uso por un tercero para algún fin deportivo, de beneficencia u otro se podrá solicitar un aporte que cubra los gastos en que se incurra por concepto de consumos básicos, aseo u otro, aporte que no podrá en caso alguno exceder del 100% del valor de los consumos básicos.
-Facúltase al Consejo de Administración para eximir o rebajar el valor del aporte en caso que sean calificados como actos de solidaridad.
-Si el uso del bien común es solicitado por un particular, el Consejo de Administración estará facultado para determinar el monto del aporte, el que no podrá ser superior al doble de los aportes máximos de las organizaciones comunitarias.
