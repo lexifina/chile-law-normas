@@ -1,0 +1,1 @@
+Artículo único: Apruébense las Bases Administrativas y Bases Técnicas de Licitación Pública, que establecen los requisitos y procedimientos para la adquisición de un software para el sistema de monitoreo de naves pesqueras, las que se consideran parte integrante de la presente resolución. Las bases estarán disponibles en sitio www.chilecompra.cl, a partir de esta fecha.
