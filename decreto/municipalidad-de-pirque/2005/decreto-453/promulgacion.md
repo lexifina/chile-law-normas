@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese un extracto en el Diario Oficial y en la página web de Pirque, quedando una copia en la Secretaría Municipal a disposición del público, cúmplase y hecho archívese.- Jaime Escudero Ramos, Alcalde.- Karem Neubauer Rojas, Secretaria Municipal.
