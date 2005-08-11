@@ -1,0 +1,9 @@
+REGULA APAREJOS DE PESCA DEPORTIVA PARA CURSOS Y CUERPOS DE AGUA DE LA X REGION. PROHIBE ARTE DE PESCA QUE INDICA
+Núm. 2.472 exenta.- Valparaíso, 3 de agosto de 2005.- Visto: Lo informado por el Departamento de Acuicultura de la Subsecretaría de Pesca mediante memorándum (D. Ac.) Nº 332, de 20 de julio de 2005; por el Consejo Zonal de Pesca de la X y XI Regiones mediante oficio Ord./Z4 Nº 178, de fecha 8 de julio de 2005; lo dispuesto en el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones; los D.S. Nº 320 de 1981, Nº 452 de 1985, Nº 149 de 1986 y Nº 539 de 1995, todos del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que el artículo 5º del D.S. Nº 539 de 1995, del Ministerio de Economía, Fomento y Reconstrucción, establece que los aparejos habilitados para efectuar pesca deportiva deben emplearse mediante una determinada modalidad de pesca, entre las cuales se encuentra la pesca con devolución.
+Que de acuerdo a lo informado en memorándum citado en Visto, es necesario autorizar exclusivamente la pesca con devolución obligatoria de los ejemplares que se capturen en el río Petrohué y sus afluentes, todos de la X Región, con el fin de proteger las especies presentes en dichos cuerpos y cursos de agua.
+Que, con el mismo objeto, es necesario prohibir el uso de redes de pared en la Bahía Ralún del Estuario de Reloncaví durante el período de retorno de la masa desovante de salmónidos al río Petrohué.
+Que el artículo 4º de la Ley General de Pesca establece la facultad y el procedimiento para establecer prohibiciones o medidas de administración de los recursos hidrobiológicos, entre las cuales se encuentra la regulación de los artes y aparejos de pesca.
+Que se ha evacuado el informe del Consejo Zonal de Pesca de la X y XI Región, el cual aprueba la adopción de medidas de conservación para los cursos y cuerpos de agua señalados.
+Resuelvo :
