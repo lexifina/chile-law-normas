@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, regístrese en el Ministerio de Bienes Nacionales y publíquese en el Diario Oficial.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.- Jorge Rodríguez Grossi, Ministro de Economía y Energía.- Eduardo Dockendorff Vallejos, Ministro Secretario General de la Presidencia.
+Lo que se transcribe para su conocimiento.- Carlos Mackenney Urzúa, Subsecretario de Marina.
