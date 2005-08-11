@@ -1,1 +1,0 @@
-Por resolución exenta Nº 508, de 24 de febrero de 2005, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 203101268, presentada por HERNAN EUGENIO CONTRERAS VARGAS, para instalar y operar un centro de cultivo ubicado en Paso Maillén, al norte de Punta Puchegui, Isla Maillén, X Región.
