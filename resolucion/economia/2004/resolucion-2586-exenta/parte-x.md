@@ -1,1 +1,0 @@
-Por resolución exenta Nº 2.586, de 9 de septiembre de 2004, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº203101177 presentada por LORENA DEL CARMEN VERGARA DIAZ, para instalar y operar un centro de cultivo ubicado en seno Reloncaví, al sur de punta Quillaipe, sector 4, X Región.
