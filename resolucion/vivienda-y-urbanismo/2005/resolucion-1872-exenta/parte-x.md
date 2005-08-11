@@ -25,7 +25,7 @@ IQUIQUE, Remodelación Oscar Bonilla Block D-11 Hasta las 13:00 hrs.
 Lugar de postulación:
 ARICA:18 de Septiembre Nº 122; Hora: De 9:00 a 13:00 hrs.
 IQUIQUE, Remodelación Oscar Bonilla Block D-11 Hasta las 13:00 hrs.
-II 563 Vulnerabilidad 20 133.968 UF
+II 563 Vulnerabilidad 20 138.728 UF
 Habilitación Social 10
 Condición de Pobreza 30
 Menor monto 20
@@ -62,8 +62,7 @@ Mayor monto
 promedio aportes
 de Terceros 20
 Lugar de recepción de nuevos antecedentes:
-SERVIU: Bellavista Nº 168, entrepiso, Valparaíso.
-Delegación de Quillota: San Martín Nº 50, Quillota.
+SERVIU: Bellavista Nº 168, entrepiso, Valparaíso. Delegación de Quillota: San Martín Nº 50, Quillota.
 Delegación San Antonio: Hasta las 14:00 hrs
 Barros Luco Nº 1490,
 San Antonio.
@@ -107,7 +106,7 @@ anterior
 Lugar de recepción de nuevos antecedentes: SERVIU VII Región 2 Norte Nº 925
 Fecha: 08 de Junio Hasta las 18:00 hrs.
 Lugar de postulación: SERVIU VII Región 2 Norte Nº 925 Hasta las 13:00 hrs.
-VIII 529 Vulnerabilidad 15 335.500 U.F.
+VIII 529 Vulnerabilidad 15 335.921 U.F.
 Habilitación Social 5
 Condición de Pobreza 30
 Menor monto promedio 20
@@ -122,7 +121,7 @@ en Llamado
 anterior
 Lugar de recepción de nuevos antecedentes: Depto. Técnico- Sub Depto.-Estudios y Proyectos SERVIU Región del Bío Bío Rengo Nº 476 -3er Piso Fecha: 08 de Junio Hasta las 16:00 hrs.
 Lugar de postulación: Depto. Operaciones Habitacionales SERVIU Región del Bío Bío O'Higgins Nº 510- Concepción Hasta las 17:00 hrs.
-IX 543 Vulnerabilidad 25 481.800 UF
+IX 543 Vulnerabilidad 25 656.260 UF
 Habilitación Social 25
 Condición de Pobreza 10
 Menor monto 20
@@ -135,8 +134,7 @@ seleccionado en Llamado
 anterior
 Lugar de recepción de nuevos antecedentes: SERVIU IX Región
 Fecha: 08 de Junio Hasta las 14:00 hrs.
-Lugar de postulación:
-SERVIU IX Región Hora: 9:30 a 14:00 hrs.
+Lugar de postulación: SERVIU IX Región Hora: 9:30 a 14:00 hrs.
 X 543 Vulnerabilidad 25 332.752 U.F.
 Habilitación Social 10
 Condición de Pobreza 25
@@ -149,8 +147,7 @@ Puntaje Adicional 10
 al Proyecto no
 seleccionado en Llamado
 anterior
-Lugar de recepción de
-nuevos antecedentes: Urmeneta N° 680, Puerto Montt.
+Lugar de recepción de nuevos antecedentes: Urmeneta N° 680, Puerto Montt.
 Fecha: 08 de Junio Hasta las 12:00 hrs.
 Lugar de postulación: Urmeneta N° 680, Puerto Montt
 Hasta las 16:00 hrs.
