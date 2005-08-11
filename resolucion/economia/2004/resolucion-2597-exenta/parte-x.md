@@ -1,1 +1,0 @@
-Por resolución exenta Nº 2.597, de 9 de septiembre de 2004, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº203101167 presentada por LORENA DEL CARMEN VERGARA DIAZ para instalar y operar un centro de cultivo ubicado en seno Reloncaví, ensenada Raliguao, al suroeste de Isla Quillaipe, setor 3, X Región.
