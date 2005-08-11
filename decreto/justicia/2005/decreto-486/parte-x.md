@@ -1,0 +1,2 @@
+1.- Modifícase el decreto supremo de Justicia Nº 1.398, de 31 de diciembre de 1998, en el sentido que el C.E.T. creado por el referido decreto, a contar de esta fecha se denominará: "Centro de Educación y Trabajo Camino La Pólvora".
+2.- El Centro de Educación y Trabajo aludido en el número anterior, tendrá como domicilio el ubicado en Camino La Pólvora Nº 665, Cerro Florida, Valparaíso, y operará con el RUT Nº 61.969.000-1.
