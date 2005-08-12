@@ -1,0 +1,1 @@
+Segundo: Fíjese como zona geográfica del territorio en la cual se aplicará el Plan de Descontaminación, aquella establecida en el artículo único del decreto supremo Nº 35, de 2005, del Ministerio Secretaría General de la Presidencia, que declara Zona Saturada por Material Paticulado Respirable MP10, a las comunas de Temuco y Padre Las Casas.
