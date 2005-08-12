@@ -1,1 +1,0 @@
-Quinto: La custodia de los documentos calificados como secretos o reservados que posteriormente a su uso requieran ser mantenidos en un lugar especial, quedarán a cargo del Director correspondiente, sin perjuicio de las facultades que correspondan al Secretario Municipal.
