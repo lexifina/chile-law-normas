@@ -201,10 +201,9 @@ granarium de exposición
 establecidos en el punto
 6 de esta resolución.
 Trigo Argentina, Canadá, Sin declaraciones
-adicionales
+y araguay, Uruguay adicionales
 (Triticum
 aestivum
-y Paraguay, Uruguay
 Triticum
 durum)
 y Triticale
@@ -214,6 +213,16 @@ ha sido prospecta-
 da y encontrada libre de
 Tilletia indica (Karnal
 Bunt).
+México En el Certificado
+Fitosanitario oficial
+se deberá indicar la
+siguiente Declaración
+Adicional: "La partida
+proviene del Valle de
+Mexicali - México, área
+libre de Carbón Parcial
+del trigo (Tilletia indica
+Mitra.)
 4. Los siguientes productos, cualquiera sea su origen, no requieren de declaraciones adicionales en el Certificado Fitosanitario: Anís estrella (Illicium verum), canela (Cinnamomum camphora), clavo de olor (Syzygium aromaticum), hojas prensadas de tabaco (Nicotiana tabacum), fibras prensada de algodón (Gossypium spp) y vainilla (Vanilla planifolia).
 5. Los tratamientos requeridos deberán estar detallados en la sección correspondiente del Certificado Fitosanitario, especificando el producto químico empleado, dosis, tiempo de exposición, temperatura y fecha de tratamiento.
 6. Se aceptarán como tratamientos de fumigación las siguientes alternativas:
