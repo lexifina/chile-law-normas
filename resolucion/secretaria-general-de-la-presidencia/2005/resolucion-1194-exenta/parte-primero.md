@@ -1,0 +1,1 @@
+Primero: Dése inicio al proceso de elaboración del Plan de Descontaminación Atmosférica por Material Particulado Respirable MP10, como concentración de 24 horas, para las comunas de Temuco y Padre Las Casas.

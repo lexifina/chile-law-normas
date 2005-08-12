@@ -1,0 +1,1 @@
+Quinto: Fórmese un expediente para la tramitación del proceso de formulación del Plan de Descontaminación para Temuco y Padre Las Casas. El expediente será mantenido en custodia en las oficinas de la Conama Región de la Araucanía.
