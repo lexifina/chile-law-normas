@@ -1,0 +1,1 @@
+Artículo decimocuarto: Las Ferias Persas instaladas en la vía pública deberán contar con a lo menos un baño químico por cada cien puestos, los que deberán encontrarse en funcionamiento a contar de la fecha en que se haga efectivo el pago de los derechos municipales correspondientes.

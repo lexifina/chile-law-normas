@@ -1,0 +1,1 @@
+Artículo noveno: Cada puesto se identificará con una placa numerada que deberá ser mantenida en lugar visible, la que contará con el nombre, fotografía, cédula de identidad, rubro y Rol del comercio, placa que será proporcionada por el municipio.

@@ -1,0 +1,1 @@
+Artículo decimosexto: El ejercicio del comercio a que se refiere esta ordenanza estará afecto al pago de la patente correspondiente de acuerdo al DL 3.063/79, Rentas Municipales, y al derecho de ocupación de bien nacional de uso público determinado en la ordenanza respectiva, así como los derechos de aseo que correspondan.
