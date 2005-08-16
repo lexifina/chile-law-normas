@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ministerio de Enseñanza "Ven Jesús te Llama", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 22 de marzo de 2005, otorgada en la Notaría Pública de Graneros, de don Luis Gerardo Carvallo Salazar.
