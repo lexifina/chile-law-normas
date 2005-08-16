@@ -1,0 +1,1 @@
+Artículo decimoctavo: Todo comerciante que se desempeñe en feria persa en estado de ebriedad será denunciado por inspectores municipales a la unidad policial más cercana para su detención y denuncia al juzgado que corresponda.
