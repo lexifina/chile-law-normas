@@ -1,0 +1,1 @@
+Artículo decimonoveno: Los feriantes tendrán la obligación de dejar aseado su respectivo lugar de venta y entorno y acumular la basura en bolsas desechables, en espera de ser retirada. Ello de acuerdo a la ordenanza de aseo y a lo que disponga en terreno la inspección municipal.

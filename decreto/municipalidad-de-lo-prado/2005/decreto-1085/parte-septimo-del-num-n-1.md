@@ -1,0 +1,2 @@
+Artículo séptimo: Corresponderá al alcalde, previa solicitud escrita, otorgar el permiso de ocupación mediante decreto alcaldicio. El permiso para el ejercicio de este comercio es personal, intransferible, instransmisible y esencialmente precaria.
+En toda Feria Persa deberá instalarse al inicio y al término del lugar de funcionamiento de la feria persa, una barrera móvil de contención que indique "feria funcionando", la que deberá ser proporcionada y mantenida por los feriantes.
