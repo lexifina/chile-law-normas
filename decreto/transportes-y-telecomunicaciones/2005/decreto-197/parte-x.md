@@ -1,0 +1,2 @@
+Certifícase, de conformidad con lo dispuesto en el
+artículo 23º, número 4, de la ley, la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQJ-085, para la comuna de Melipilla, Región Metropolitana, otorgada a la sociedad Comunicaciones Sociales, RUT Nº 77.847.190-6, mediante el decreto supremo citado en la letra e) de los Vistos, por no publicación del citado decreto, dentro de los 30 días siguientes a la fecha de su notificación a la interesada.
