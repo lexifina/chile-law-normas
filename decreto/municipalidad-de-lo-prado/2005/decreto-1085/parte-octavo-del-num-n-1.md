@@ -1,0 +1,1 @@
+Artículo octavo: El número de puestos de venta y el espacio que ocupará cada puesto será determinado por el alcalde, según sean las características del giro que el feriante explotará, no pudiendo exceder de la medida máxima de tres metros de frente por tres metros de fondo.

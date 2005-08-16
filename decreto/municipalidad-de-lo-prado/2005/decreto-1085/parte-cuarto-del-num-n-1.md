@@ -1,0 +1,2 @@
+Artículo cuarto: Corresponderá al alcalde determinar los bienes nacionales de uso público en los que autorizará el funcionamiento de la o las ferias persas, previo informe de la Dirección de Obras Municipales y Dirección de Tránsito y Transporte Público.
+Asimismo será el alcalde quien determine el número de puestos, condiciones, implementación y otros requerimientos que estime esenciales para el adecuado funcionamiento de la(s) feria(s) persa(s) que autorice, especialmente considerando cualquier foco de insalubridad.
