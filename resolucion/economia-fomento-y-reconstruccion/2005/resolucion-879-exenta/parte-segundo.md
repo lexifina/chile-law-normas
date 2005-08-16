@@ -1,0 +1,1 @@
+Segundo: Podrán incorporarse en el Registro señalado en el numeral anterior, las Entidades Auditoras, en adelante "las Entidades", que deseen desarrollar actividades de certificación de capturas por viaje de pesca de las naves pesqueras industriales.
