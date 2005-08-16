@@ -1,0 +1,1 @@
+Artículo segundo: Las Ferias Persas se regirán por las disposiciones de la presente ordenanza y serán supervigiladas por la Dirección de Administración y Finanzas a través del Departamento de Rentas Municipales, sin perjuicio de las facultades de otras autoridades con competencia, tales como: Carabineros de Chile, SESMA u otros.

@@ -1,0 +1,3 @@
+Artículo décimo: Las Ferias Persas funcionarán los días sábado, domingo y festivos, entre los meses de mayo y agosto, ambos incluidos, desde las 10:00 horas hasta las 19:00 horas, y entre los meses de septiembre y abril, ambos incluidos, funcionarán desde las 10:00 horas hasta las 21:00 horas.
+Sin perjuicio de lo anterior, el alcalde en casos calificados podrá ampliar el funcionamiento de las ferias persas en días de semana y horarios distintos a los precedentemente establecidos, a través de decreto alcaldicio.
+Se prohíbe expresamente dejar abandonado cualquier tipo de especies después de los horarios de funcionamiento.
