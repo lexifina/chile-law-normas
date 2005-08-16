@@ -1,0 +1,1 @@
+Artículo decimoquinto: El ejercicio del comercio en las Ferias Persas deberá realizarse personalmente por el titular del permiso, quien podrá trabajar conjuntamente con su cónyuge o un ascendiente o descendiente directo, lo que deberá ser acreditado ante el Departamento de Rentas Municipales.
