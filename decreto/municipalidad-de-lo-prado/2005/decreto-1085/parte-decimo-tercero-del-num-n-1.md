@@ -1,0 +1,1 @@
+Artículo decimotercero: Los carros isotérmicos para el expendio de comestibles deberán contar con la autorización de la Secretaría Regional Ministerial del Servicio de Salud y con la aprobación del municipio.
