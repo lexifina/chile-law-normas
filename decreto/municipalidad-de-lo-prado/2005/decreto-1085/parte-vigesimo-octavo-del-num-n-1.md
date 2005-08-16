@@ -1,0 +1,1 @@
+Artículo vigésimo octavo: Si un comerciante inicia actividades gravadas con patente municipal, sin obtenerla previamente, se entenderá para los efectos del artículo 59 de la Ley de Rentas Municipales, que se encuentra en mora del pago de dicha contribución municipal desde el momento que le es notificada por la municipalidad.
