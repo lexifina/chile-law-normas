@@ -1,0 +1,3 @@
+CREA Y REGLAMENTA EL SERVICIO ADICIONAL 11 AM Y FIJA TARIFAS
+Núm. 44 exenta.- Santiago, 11 de agosto de 2005.- Vistos: El DFL N°10, de 1981 y el artículo N°5 del Decreto N°642, de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de crear un nuevo servicio postal que permita satisfacer las necesidades del mercado; el Acuerdo N° 100/2005, del Directorio de la Empresa de Correos de Chile, adoptado en la sesión duodécima ordinaria, del 24 días del mes de junio de 2005; la resolución N°520/1996 de la Contraloría General de la República; y en uso de las facultades que me confieren la Resolución N°1 del 2002, y la Resolución Exenta N°20 del 2001, de la Empresa de Correos de Chile, dicto lo siguiente:
+Resolución :
