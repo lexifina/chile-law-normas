@@ -1,0 +1,3 @@
+Artículo 6° En caso de no realizarse la entrega del envío en el horario establecido para el presente servicio adicional por causas imputables a Correos de Chile, se pagará, a título de indemnización la suma única correspondiente a la tarifa del servicio adicional 11 AM pagado por el cliente.
+La indemnización referida no se pagará en caso de faltante, pérdida, o extravío del envío, en cuyo caso se estará a la indemnización que corresponda al servicio principal contratado.
+En caso que no se encuentre persona alguna que recepcione el envío en el domicilio indicado como destino, se procederá a dejar constancia de la visita a través de un aviso, ante lo cual Correos de Chile quedará liberado del pago de la indemnización del servicio adicional 11 A.M.
