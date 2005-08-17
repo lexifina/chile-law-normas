@@ -1,0 +1,2 @@
+CONDICIONES MINIMAS PARA VIVIENDAS DEL FSV Los proyectos de construcción de viviendas deberán incorporar en sus especificaciones técnicas los requisitos aquí señalados en las partidas que correspondan. Aquellos sistemas constructivos que no están considerados en el presente documento deberán ser aprobados previamente por el Ministerio de Vivienda y Urbanismo.
+VER DIARIO OFICIAL DE 17.08.2005, PÁGINAS 4 a 6.
