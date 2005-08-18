@@ -1,0 +1,8 @@
+DEJA SIN EFECTO RESOLUCION Nº 5.758, DEL 18 DE JULIO DE 2005, Y MODIFICA FOLLETOS MEDICO Y PACIENTE DE PRODUCTOS FARMACEUTICOS QUE CONTENGAN PARECOXIB
+Núm. 6.422.- Santiago, 4 de agosto de 2005.- Visto estos antecedentes: Las medidas adoptadas por las Agencias de Medicamentos de Nueva Zelanda; de la Comunidad Europea (Emea) y de Estados Unidos (FDA), el documento emitido por la autoridad sanitaria de Australia, Therapeutic Good Administration (TGA) de fecha 20 de mayo de 2005 y la resolución Nº 4.575, de fecha 8 de junio de 2005; la comunicación del 28 de febrero de 2005 de la Organización Mundial de la Salud, sobre el aumento de riesgos cardiovasculares y accidentes cerebrales producidos por medicamentos inhibidores de la ciclooxigenasa-2 (Cox-2) y la providencia Nº 1.354, de fecha 3 de agosto de 2005, del Departamento de Control Nacional;
+Considerando:
+- Que la Comunicación de la Agencia Europea de Medicamentos de fecha 17 de febrero de 2005 señala que el riesgo de desarrollar eventos adversos cardiovasculares asociados al uso de los inhibidores de la Cox-2 están relacionados con la duración del tratamiento y la dosis administrada.
+- Que las indicaciones aprobadas para los productos que contienen como principio activo Parecoxib corresponden a "Tratamiento a corto plazo del dolor post operatorio".
+- Que el uso de Parecoxib es por un período corto de tiempo y se han descrito pocas reacciones severas de tipo dermatológico asociado a su uso.
+Teniendo presente: Las facultades que me confieren los artículos Nº 35, 37 y 38 del decreto ley Nº 2.763, de 1979, y el decreto supremo Nº 1.876, de 1995.
+Resolución:
