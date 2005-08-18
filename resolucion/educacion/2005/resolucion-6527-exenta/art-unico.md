@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al científico y académico danés Lauritz Broder Holm-Nielsen, en reconocimiento a su contribución al desarrollo de la educación y cultura chilena.
