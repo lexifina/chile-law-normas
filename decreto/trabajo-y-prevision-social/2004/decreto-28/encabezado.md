@@ -1,6 +1,0 @@
-ESTABLECE ORDEN DE SUBROGACION EN EL CARGO DE DIRECTOR NACIONAL DEL INSTITUTO DE NORMALIZACION PREVISIONAL
-Núm. 28.- Santiago, 10 de mayo de 2004.- Vistos: lo dispuesto por los artículos 13º, 74º y 75º de la ley Nº 18.834, sobre Estatuto Administrativo; lo señalado en los artículos 28º, 29º, 42º y 51º de la ley Nº 18.575, Orgánica Constitucional de Bases de la Administración Pública; en el DFL Nº 17 de 1989 del Ministerio del Trabajo y Previsión Social; en el artículo 10 de la ley Nº 19.269; el DS Nº 654, de 1994, del Ministerio del Interior; el DS Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; dictamen Nº 02894 de la Contraloría General de la República; en el Ord. Nº 2699, de 2004, del Instituto de Normalización Previsional, y
-Teniendo presente:
-1. Que, por Ord. Nº 2699, de fecha 10 de mayo de 2004, el Instituto de Normalización Previsional ha solicitado se dicte DS que establezca el orden de subrogación en caso de ausencia o impedimento del Director Nacional del Instituto de Normalización Previsional, de acuerdo a dictamen de Contraloría General de la República Nº 02894 de 21 de enero de 2004.
-2. Que, por razones de buen servicio es necesario establecer un orden de subrogación del cargo de Director Nacional del Instituto de Normalización Previsional,
-D e c r e t o:
