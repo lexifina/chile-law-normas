@@ -1,0 +1,2 @@
+Establece instrucciones para la extracción de muestras, que comprende definiciones, las mercancías que deben ser muestreadas, personas que deben realizar la extracción de muestras, procedimientos de extracción, remisión de muestras al laboratorio, informe de análisis de la muestra y retiro de muestras.
+El texto íntegro de esta resolución se encuentra publicado en el sitio web del Servicio Nacional de Aduanas (www.aduana.cl).
