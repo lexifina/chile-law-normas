@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el proyecto del Gobierno de Chile, denominado "Apoyo al Programa Directorio de Transporte de Santiago-Transantiago", suscrito con fechas 17 y 28 de febrero de 2005; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
