@@ -2448,6 +2448,18 @@ a 6 m3 de hormigón
 8709.1100 Eléctricas
 8709.1900 Las demás
 8801.9000 Los demás Sólo aeróstatos
+8805.2900 Las demás Solamente los accionados
+electrónicamente. Las
+condiciones de vuelo se
+simulan con aparatos
+electrónicos. Estos
+calculan y reproducen en
+los mandos e instrumentos
+de a bordo de la cabina,
+las indicaciones que
+resultan de las maniobras
+del piloto para unas
+condiciones dadas de vuelo.
 8901.1010 De tonelaje bruto
 superior a 3.500
 toneladas y/o 120
