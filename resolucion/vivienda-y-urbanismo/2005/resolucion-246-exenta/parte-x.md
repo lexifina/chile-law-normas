@@ -8,17 +8,12 @@ Requisitos Especiales:
 5.- Acreditar Ficha CAS de la Municipalidad respectiva (casos especiales serán resueltos conjuntamente entre la Directora del Serviu Región de Tarapacá y el Secretario Ministerial Minvu Región de Tarapacá.
 Para este llamado extraordinario no serán exigibles los requisitos o condiciones que señala el Art. 10 del D.S. 62/84, que a continuación se indican:
 a) Acreditar Ahorro Mínimo del Programa.
-b) No ser propietario o asignatario de una vivienda,
-sitio u otro inmueble o haber recibido un
-Subsidio anterior.
+b) No ser propietario o asignatario de una vivienda, sitio u otro inmueble o haber recibido un Subsidio anterior.
 Condiciones Generales para el Llamado:
-a) Presentar antecedentes personales del postulante
-y su grupo familiar.
-b) Llenar Formulario de Postulación proporcionado
-por el Serviu
-c) Declaración Jurada de no ser propietario de otra
-Vivienda, o sitio salvo que sea parte del proyecto.
-2º El monto de recursos disponibles para el Llamado dispuesto por la presente resolución alcanzan a 168.000 Unidades de Fomento.
+a) Presentar antecedentes personales del postulante y su grupo familiar.
+b) Llenar Formulario de Postulación proporcionado por el Serviu
+c) Declaración Jurada de no ser propietario de otra Vivienda, o sitio salvo que sea parte del proyecto.
+2º El monto de recursos disponibles para el Llamado dispuesto por la presente resolución alcanzan a 104.050 Unidades de Fomento.
 3º Declárase lugar hábil para formalizar la postulación, el siguiente:
 Iquique: Remodelación Oscar Bonilla, Block D-11, Oficina de Postulaciones y Asignaciones, Dirección Regional del Serviu Región de Tarapacá.
-4º Los proyectos deben contar con el correspondiente certificado de proyecto ingresado con fecha igual o anterior al 10 de agosto de 2005. Fecha de postulación: 16 de agosto de 2005.
+4º La postulación de proyectos que cuenten con su respectivo Certificado de Precalificación se efectuará el día 26 de agosto de 2005.
