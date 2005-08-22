@@ -1,0 +1,7 @@
+1.- Establécese bajo la supervisión de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones la aplicación del Plan de Gestión de Tránsito Talca (P.G.T.) que contempla dentro de sus medidas, la restricción de circulación de taxis colectivos urbanos inscritos en el Registro Nacional de Servicios de Transporte Público de Pasajeros.
+2.- Prohíbese la circulación de los taxis colectivos urbanos inscritos en el Registro Nacional de Servicios de Transporte Público de Pasajeros que transiten por calles 1 Norte y 2 Norte, en los tramos comprendidos entre las calles 1 Oriente y 11 Oriente; calle 14 Oriente entre las calles 3 Sur y 2 Norte, y de aquellos que lo hagan transitando por el resto de la ciudad de Talca prestando Servicios de Transporte Público Remunerado de Pasajeros, en ambos casos, de acuerdo al último dígito de su placa patente única, según se indica en cuadro siguiente.
+CALENDARIO RESTRICCIÓN VEHICULAR TAXIS COLECTIVOS URBANOS (22 DE AGOSTO HASTA EL 21 DE OCTUBRE 2005)
+VER DIARIO OFICIAL DE 22.08.2005, PÁGINA 3.
+La prohibición señalada regirá entre el 22 de agosto y el 21 de octubre del año 2005, ambas fechas inclusive, desde las 8:00 A.M. y hasta las 20:00 horas, de lunes a viernes, excepto los días festivos.
+3.- El Plan de Gestión de Tránsito Talca será sometido a evaluaciones técnicas periódicas que permitan validar sus resultados, por si fuese pertinente introducir las correcciones que se estimen necesarias.
+4.- Carabineros de Chile, Inspectores Fiscales y Municipales, fiscalizarán el cumplimiento de la presente resolución.
