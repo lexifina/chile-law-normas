@@ -1,0 +1,4 @@
+1º Modifícase el resuelvo 2º de la resolución exenta Nº 246 del 25 de julio 2005 de esta Secretaría Regional Ministerial que establece los recursos disponibles para el Primer Llamado Extraordinario del Programa Fondos Concursables para Proyectos Habitacionales Solidarios, dejándose en un total de 104.050 Unidades de Fomento los recursos destinados a la atención de los proyectos a seleccionar.
+2º Reemplácese el resuelvo 4º de la resolución exenta Nº246 del 25 de julio 2005 de esta Secretaría Regional Ministerial, por el siguiente:
+"4º La postulación de proyectos que cuenten con su respectivo Certificado de Precalificación se efectuará el día 26 de agosto de 2005.".
+3º Rija íntegramenmte lo no modificado de la resolución exenta Nº 246 del 25 de julio 2005 de esta Secretaría Regional Ministerial.
