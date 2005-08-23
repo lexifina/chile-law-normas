@@ -1,0 +1,1 @@
+Primero: Apruébanse las Bases Administrativas y Técnicas que contienen la forma, requisitos y condiciones para la selección y designación de Entidades Auditoras que deseen postular al Programa de Certificación de Desembarque Industrial, en adelante "Programa C.D.I.".
