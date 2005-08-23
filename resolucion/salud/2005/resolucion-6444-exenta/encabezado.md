@@ -1,0 +1,4 @@
+DETERMINA COMO ESPECIFICACIONES DE PRODUCTO TERMINADO PARA PRODUCTOS COSMETICOS LAS ESPECIFICACIONES TECNICAS MINIMAS QUE INDICA
+Núm. 6.444 exenta.- Santiago, 5 de agosto de 2005.- Visto estos antecedentes: Lo dispuesto en el Reglamento del Sistema Nacional de Control de Cosméticos; decreto supremo 239 de 2002, respecto a la declaración técnica de productos cosméticos, con relación al artículo 5º letra m), 26º letra b), artículos 54º, 56º, 58º del citado reglamento, el informe técnico respectivo que define las características; y
+Teniendo presente: Las disposiciones de los artículos 94 y 102 del Código Sanitario, del Reglamento del Sistema Nacional de Control de Cosméticos; DS 239 de 2002, del Ministerio de Salud y en uso de las facultades que me confiere la letra b) del artículo 39 del decreto ley Nº 2.763 de 1979, dicto la siguiente,
+Resolución:
