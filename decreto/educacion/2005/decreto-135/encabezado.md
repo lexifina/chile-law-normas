@@ -1,0 +1,3 @@
+NOMBRA A DON RAUL DARIO NAVARRO PIÑEIRO COMO RECTOR DE LA UNIVERSIDAD METROPOLITANA DE CIENCIAS DE LA EDUCACION
+Núm. 135.- Santiago, 30 de junio de 2005.- Visto: Lo dispuesto en el D.F.L. Nº 1, de 1986, de Educación; ley Nº19.305; decreto supremo Nº 222 de 2001 del Ministerio de Educación; en los artículos 32 Nº 12 y 35 de la Constitución Política de la República de Chile; resoluciones exentas Nºs. 811 y 1.205, ambas de 2005 del Rector de la Universidad Metropolitana de Ciencias de la Educación y en el oficio Nº001/2005 de 2 de junio de 2005 del Presidente de la Junta Directiva de la citada Universidad,
+Decreto:
