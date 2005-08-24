@@ -1,0 +1,7 @@
+Artículo 7º: La Municipalidad, previo informe del Departamento de Finanzas, podrá otorgar facilidades hasta de un año, para el pago de las contribuciones, patentes, permisos y derechos municipales adeudados, a aquellos contribuyentes que lo soliciten fundadamente.
+Estas facilidades se establecerán en un convenio, que preparará Asesoría Jurídica del municipio, el que será suscrito por el interesado y el Jefe del Departamento de Finanzas, previa delegación de funciones por parte del señor Alcalde.
+En este convenio será obligatorio el pago al contado, a lo menos del 20% de la deuda.
+La periodicidad de las cuotas se determinará por el Departamento de Finanzas atendido el monto del tributo y su naturaleza.
+El pago de cada cuota se considerará un abono a lo adeudado y, en consecuencia, las cuotas pagadas no seguirán devengando interés ni serán susceptibles de reajustes.
+La celebración de un convenio para el pago de contribuciones, permisos y derechos municipales atrasados implicará la inmediata suspensión de los procedimientos de apremio respectivos del contribuyente que lo haya suscrito. Esta suspensión operará mientras el deudor se encuentre al día en el pago de sus cuotas y mantenga vigente su convenio de pago.
+En caso de incumplimiento en el pago de una o más de las cuotas pactadas en el convenio, éste quedará sin efecto ipso facto, se hará exigible la totalidad del saldo de la deuda y se efectuará la denuncia correspondiente al Juzgado de Policía Local.
