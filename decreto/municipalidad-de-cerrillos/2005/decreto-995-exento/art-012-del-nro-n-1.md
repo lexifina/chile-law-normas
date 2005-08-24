@@ -1,0 +1,1 @@
+Artículo 12º: Las infracciones cometidas por vehículos que circulan o se estacionan en las aceras, con el consiguiente peligro de destrucción, serán denunciados en la misma forma que se establece en el capítulo de las sanciones de esta Ordenanza; sin perjuicio de las sanciones que resulten procedentes por infracción a las normas del tránsito.

@@ -1,0 +1,1 @@
+Artículo 6º: Tanto el permiso municipal como el otorgado por el Servicio Metropolitano de Vivienda y Urbanización deberá mantenerse en la faena permanente, para poder exhibirlo cuando sea solicitado por las autoridades.

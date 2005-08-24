@@ -1,0 +1,2 @@
+Artículo 13º: Para efectuar obras temporales en las vías públicas, parques y jardines que afectan de cualquier forma los elementos del mobiliario urbano, acequias, cañerías de riego y áreas verdes construidas en los parques públicos, veredones de las calles y antejardines, deberá solicitarle a la Municipalidad el correspondiente permiso.
+Se entenderá por mobiliario urbano los postes del alumbrado, monumentos, semáforos, señales de tránsito, kioscos, árboles, escaños, jardines y similares.
