@@ -1,0 +1,1 @@
+Artículo 46º: En los barrios y/o villas con calles o pasajes interiores en que no pueda acceder el vehículo recolector a los predios, los residuos sólidos domiciliarios se depositarán en contenedores que habrán de colocarse en lugares a los que tenga acceso dicho vehículo.

@@ -1,0 +1,1 @@
+Artículo 30°: Se prohíbe ingresar y/o depositar escombros y desechos de cualquier origen en sitios o lugares no autorizados por la autoridad competente en la comuna. Se prohibe desarrollar o permitir la actividad de recepción de escombros u otros desechos de cualquier origen en lugares no autorizados por la autoridad competente y por la municipalidad.

@@ -1,0 +1,1 @@
+Artículo 25°: El personal municipal y/o el concesionario del servicio de recolección, previa notificación, procederá a retirar junto con la basura todos los receptáculos para residuos que no cumplan con las exigencias de la presente Ordenanza.
