@@ -1,0 +1,1 @@
+Artículo 1º: Se entenderá por Feria Libre o Feria de Chacareros, el comercio que se ejerza en días, horas y lugares o locales que la Municipalidad autorice para el expendio de artículos alimenticios de origen animal, vegetal o mineral, entre productores, intermediario y consumidores.
