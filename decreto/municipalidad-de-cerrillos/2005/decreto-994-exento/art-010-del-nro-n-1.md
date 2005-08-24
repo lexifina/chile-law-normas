@@ -1,0 +1,2 @@
+Artículo 10º: Los árboles y áreas verdes deberán ser regados convenientemente por los propietarios u ocupantes de las viviendas, edificios y locales comerciales que enfrenten, especialmente en época de primavera y verano.
+El municipio atenderá el riego de las áreas verdes de plazas y parques, salvo en los casos que se haya establecido algún convenio con los vecinos para realizar la labor de mantención del área verde.
