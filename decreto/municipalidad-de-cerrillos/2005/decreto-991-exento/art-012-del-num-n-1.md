@@ -1,0 +1,2 @@
+Artículo 12º: Para los efectos de la presente Ordenanza, se entenderá por concesión el acto administrativo unilateral en virtud del cual la Municipalidad confiere a una persona natural o jurídica, a título oneroso, la facultad de usar en forma preferente y temporal un Bien Municipal o Nacional de Uso Público.
+Sin perjuicio de lo anterior, el acto administrativo unilateral genera una situación contractual que contiene las prestaciones recíprocas, especialmente económicas, entre concedente y concesionario.
