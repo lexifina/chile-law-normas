@@ -1,0 +1,1 @@
+Artículo 2º: Para los efectos de la presente Ordenanza, se entenderá por permiso el acto unilateral en virtud del cual el Municipio autoriza a una persona determinada para ocupar, a título precario y en forma temporal, parte de un Bien Municipal o Nacional de Uso Público, sin crear otros derechos en su favor.

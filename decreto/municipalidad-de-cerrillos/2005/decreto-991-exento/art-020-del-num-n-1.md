@@ -1,0 +1,1 @@
+Artículo 20º: Todo concesionario quedará obligado a los pagos de los consumos de energía eléctrica, agua y gas, y demás servicios que utilice con motivo del uso del bien entregado en concesión, debiendo acreditar ante el municipio encontrarse al día en dichos pagos.

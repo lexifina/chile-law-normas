@@ -1,0 +1,1 @@
+Artículo 29º: Cuando el Bien Nacional de Uso Público que se pretenda entregar en concesión pueda afectar en forma importante la denominada Red Vial Básica, previamente se deberá contar con un Informe de la Comisión de Transportes Urbanos, dependiente del Ministerio de Transportes y Telecomunicaciones o del organismo pertinente que la reemplace.
