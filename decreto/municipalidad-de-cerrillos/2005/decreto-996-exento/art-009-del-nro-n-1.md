@@ -1,0 +1,7 @@
+Artículo 9º: Queda estrictamente prohibido en todas las comunas:
+a) El uso de altoparlantes, radios y de cualquier instrumento musical, capaz de producir sonidos al exterior, como medio de propaganda en la periferia de los negocios. Sólo se permitirá el uso de los instrumentos musicales en aquellos establecimientos para sus huéspedes y siempre que funcionen en el interior de locales cerrados que no produzcan ruidos capaces de ser perceptibles desde el exterior.
+b) Las conversaciones de alta voz, las canciones y, la música ya sea que los ejecutantes vayan a pie o en vehículo, después de las 23:00 hrs. en la vía pública.
+c) Hacer estallar cohetes, petardos o toda otra materia detonante, en cualquier época del año.
+d) El funcionamiento de bandas musicales en la vía pública, salvo que se trate de elementos de las Fuerzas Armadas y de Orden o que estuvieran premunidas de un permiso de la Municipalidad.
+e) A los vendedores ambulantes o estacionados, el proferir gritos o pregones, usar pitos, campanillas u otros instrumentos en forma persistente o exagerada, o producir esos gritos o ruidos en las puertas mismas de las viviendas o negocios, o estacionar en un punto cualquiera vecino a las casas habitadas, o a colegios, hospitales, casas de reposo o clínicas.
+f) Producir música de cualquiera naturaleza en la vía pública, salvo expresa autorización de la Municipalidad; el uso de difusores o amplificadores y, todo sonido, cuando pueda ser percibido por los vecinos causando molestias.
