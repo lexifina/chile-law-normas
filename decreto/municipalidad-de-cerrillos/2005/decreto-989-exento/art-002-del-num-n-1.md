@@ -1,0 +1,2 @@
+Artículo 2º: Se prohíbe botar residuos de cualquier tipo y, en general, toda clase de objetos en la vía pública, parques y jardines o en los cauces naturales o artificiales, sumideros y otras obras, en acequias, ríos o canales. Asimismo, se prohíbe el vaciamiento o escurrimiento de aguas servidas y de cualquier líquido contaminante y/o tóxico, inflamable o corrosivo hacia la vía pública.
+Los papeles deberán botarse en los receptáculos (papeleros) instalados para ese fin en la vía pública. Esta norma también es válida para los ocupantes de vehículos detenidos o en marcha.
