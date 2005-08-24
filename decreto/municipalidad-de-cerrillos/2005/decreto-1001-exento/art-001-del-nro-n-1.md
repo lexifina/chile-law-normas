@@ -1,0 +1,1 @@
+Artículo 1º: La fijación de la tarifa anual que la Municipalidad de Cerrillos cobrará por el servicio de recolección, transporte y disposición final de los residuos sólidos domiciliarios, se regulará por los artículos 6, 7, 8 y 9 del D.L. Nº3.063 de 1979, Ley de Rentas Municipales, modificado por las Leyes Nº19.388 y Nº19.704.

@@ -1,0 +1,1 @@
+Artículo 13º: Las infracciones a la presente Ordenanza serán sancionadas por el Juez de Policía Local con multas desde media Unidad Tributaria Mensual hasta cinco Unidades Tributarias Mensuales, sin perjuicio de las acciones judiciales ante los Tribunales Ordinarios de Justicia.
