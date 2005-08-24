@@ -1,0 +1,1 @@
+Artículo 48º: Cualquier infracción a la presente Ordenanza será sancionada con una mínima de 0,5 U.T.M., y una máxima de 5 U.T.M., y su aplicación será competencia del Juzgado de Policía Local de la comuna. En caso de reincidencia se aplicará siempre una multa no inferior a 5 U.T.M.

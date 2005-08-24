@@ -1,0 +1,1 @@
+Artículo 11°: Los terminales de locomoción colectiva, deberán disponer de receptáculos para el depósito de residuos, de las características señaladas en el capítulo IV. Deberán además mantener barrido y aseado toda el área que ocupan.

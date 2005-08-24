@@ -1,0 +1,1 @@
+Artículo 41°: En las zonas, sectores o barrios donde la recogida se efectúe mediante contenedores individuales, el usuario de tales recipientes tiene la obligación de conservarlos y mantenerlos en adecuadas condiciones de higiene y seguridad, siendo responsables del deterioro que los recipientes puedan sufrir por su culpa, negligencia o imprudencia.

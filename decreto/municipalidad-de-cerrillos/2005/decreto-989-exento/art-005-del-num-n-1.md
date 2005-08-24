@@ -1,0 +1,2 @@
+Artículo 5°: Las personas que ordenen o hagan cargar o descargar cualquier clase de mercadería, materiales o residuos (sólidos y /o líquidos) deberán limpiar los residuos generados por la actividad y que hayan caído a la vía pública.
+Si se desconociera la persona que dio la orden, la notificación de la infracción se formulará al conductor del vehículo, y a falta de éste, será responsabilidad el ocupante de la propiedad donde se haya efectuado la carga o descarga.
