@@ -1,0 +1,1 @@
+Artículo 23º: Los perros que circulen o se mantengan libremente en la vía pública, sin ninguna persona que los conduzca y sin cumplir con las exigencias señaladas en el artículo anterior, serán considerados como perros vagos para todos los efectos de la presente Ordenanza, quedando por tanto expuestos a su captura y disposición.

@@ -1,0 +1,1 @@
+Artículo 14º: Se entenderá por Esterilización Quirúrgica "El procedimiento médico veterinario sobre mascotas caninas y/o felinas, de ambos sexos, con propietario conocido, para provocar la extirpación de uno o más órganos genitales sexuales a fin de inhibir la actividad reproductora".
