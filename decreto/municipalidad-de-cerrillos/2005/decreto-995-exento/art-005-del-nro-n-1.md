@@ -1,0 +1,2 @@
+Artículo 5º: Presentada la solicitud de ruptura de pavimentos, calzadas, aceras o soleras, en la Municipalidad, el interesado deberá dirigirse a las oficinas del Servicio Metropolitano de Vivienda y Urbanización y continuar con los trámites correspondientes de acuerdo al artículo 75 y siguientes de la ley Nº8.946, y su reglamento.
+La Municipalidad concederá el respectivo permiso o autorización previo informe favorable del Servicio Metropolitano de Vivienda y Urbanización, y pago de los derechos municipales que corresponda.

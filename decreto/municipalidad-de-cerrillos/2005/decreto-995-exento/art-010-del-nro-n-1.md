@@ -1,0 +1,1 @@
+Artículo 10º: Ninguna ruptura de pavimento, excavación o trabajo en el subsuelo podrá ejecutarse en perjuicio de las obras, canalizaciones o instalaciones existentes, siendo el cargo del peticionario todos los destrozos, daños, gastos e indemnizaciones que se deriven de su obra.

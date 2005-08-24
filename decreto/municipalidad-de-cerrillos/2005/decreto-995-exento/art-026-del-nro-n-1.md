@@ -1,0 +1,1 @@
+Artículo 26º: Los permisos de trabajos a que se refiere esta Ordenanza, estarán afectos al pago de los derechos correspondientes al permiso propiamente tal, las obras afectas cuando corresponda, al pago por ocupación de los Bienes Nacional de Uso Público.
