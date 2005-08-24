@@ -1,0 +1,1 @@
+Artículo 15º: Toda concesión será otorgada previo pago anticipado de los derechos que al efecto contempla la "Ordenanza Local sobre Derechos Municipales" y si ésta no la contempla, en cada concesión se señalará su monto y periodicidad de pago.

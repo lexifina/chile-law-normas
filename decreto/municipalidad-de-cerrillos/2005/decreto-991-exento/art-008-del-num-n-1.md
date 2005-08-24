@@ -1,0 +1,2 @@
+Artículo 8º: Los permisos serán personales, intransferibles e intransmisibles y podrán ser revocados discrecionalmente sin responsabilidad alguna para el municipio.
+Sin perjuicio de lo anterior, en caso de fallecimiento del titular, el cónyuge o hijos menores que así lo solicitaren dentro del plazo de cuarenta y cinco días contados desde la fecha del fallecimiento, tendrán preferencia para el otorgamiento de un nuevo permiso.

@@ -1,0 +1,1 @@
+Artículo 21º: Todo concesionario de Bien Nacional de Uso Público o Municipal deberá rendir caución para garantizar el cumplimiento de las obligaciones que contraiga con motivo de la concesión, en la forma establecida por el artículo 33 de la Ley Nº18.695 Ley Orgánica de Municipalidades.

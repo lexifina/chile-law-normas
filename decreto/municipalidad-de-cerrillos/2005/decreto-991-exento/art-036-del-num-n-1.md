@@ -1,0 +1,1 @@
+rtículo 36º: Las infracciones a las obligaciones que esta Ordenanza impone a los titulares de concesiones, serán sancionadas con caducidad inmediata del permiso o de la concesión, en su caso, la cual se declarará mediante Decreto Alcaldicio.

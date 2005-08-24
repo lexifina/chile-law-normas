@@ -1,0 +1,1 @@
+Artículo 10º: Extinguido el permiso se restituirá en forma inmediata el bien objeto de este permiso. No obstante, en el caso contemplado en la letra g) del artículo anterior, la restitución se hará efectiva una vez transcurrido el plazo establecido en el inciso 2º del artículo 8º de la presente Ordenanza.
