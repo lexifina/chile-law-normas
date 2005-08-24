@@ -1,0 +1,2 @@
+Artículo 4º: Se prohíbe a los usuarios, ferianos y comerciantes autorizados, concurrir con animales domésticos dentro de los límites fijados para el funcionamiento de estas ferias o mercados.
+Los animales de tiro, se encontrarán en un solo lugar, donde no produzcan molestias a la comunidad vecina, alejados convenientemente de los puestos de ventas y será responsabilidad de sus propietarios mantener aseado el lugar.

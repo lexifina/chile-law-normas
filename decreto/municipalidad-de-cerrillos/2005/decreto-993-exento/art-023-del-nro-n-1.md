@@ -1,0 +1,1 @@
+Artículo 23º: Los locales que expenden encurtidos y/o mote, deberán hacerlo exhibiendo estas mercaderías en vitrinas protectoras, expendedoras de vidrio o acrílico que aísle la mercadería del medio ambiente.

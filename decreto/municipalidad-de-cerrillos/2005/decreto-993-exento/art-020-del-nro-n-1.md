@@ -1,0 +1,1 @@
+Artículo 20º: Los pescados y mariscos, deberán exhibirse en bandejas metálicas perforadas e inoxidables o plásticas y mantenerse en hielo picado, quedando estrictamente prohibido mantener colgados los pescados.
