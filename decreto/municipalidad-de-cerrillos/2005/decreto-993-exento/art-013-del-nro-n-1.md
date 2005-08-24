@@ -1,0 +1,1 @@
+Artículo 13º: Las vacantes de puestos en ferias, serán asignadas por el Departamento de Patentes Comerciales, de acuerdo a la prelación establecida en el artículo anterior, previa aprobación del Alcalde. En ningún caso podrán los comerciantes vender o traspasar sus permisos. Sólo excepcionalmente, bajo la autorización expresa del Alcalde.

@@ -1,0 +1,1 @@
+Artículo 16º: Todos los puestos o locales de las Ferias Libres y Mercados de Productores estarán protegidos con toldos o carpas de lona, con armazón de metal o madera, los que deberán ser de igual altura, fácilmente desarmable y transportables.
