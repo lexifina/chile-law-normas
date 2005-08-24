@@ -1,0 +1,1 @@
+Artículo 11º: Los permisos de ocupación de Bienes Nacionales de Uso Público para el estacionamiento de vehículos, se regirán por las normas contempladas en los artículos 153 y siguiente de la Ley del Tránsito Nº18.290.

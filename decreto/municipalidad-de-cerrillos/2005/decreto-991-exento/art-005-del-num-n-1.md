@@ -1,0 +1,6 @@
+Artículo 5º: Para el otorgamiento del permiso se requerirá el informe previo a la Dirección de Obras Municipales respecto de su ubicación, tipo de actividad que se desarrollará, y sobre los efectos en relación al entorno urbano.
+Se prohíbe su ubicación en esquinas y cercanías de paraderos de vehículos de locomoción colectiva, accesos a estaciones de ferrocarril de superficie o subterráneo, cruces peatonales, acceso a locales de afluencia de público y todos aquellos sitios que puedan ocasionar entorpecimiento al tránsito peatonal o vehicular, o crear riesgos para el uso de aceras y calzadas.
+Del mismo modo se prohíbe su ubicación en aquellas vías que conforman la red vial básica, como en aquellas áreas en que el Plano Regulador lo prohíba.
+Para los efectos del inciso anterior se entenderá por esquina, la zona delimitada por líneas perpendiculares a las líneas oficiales de edificación, trazadas diez metros antes de su término en todas las calles que acceden a un cruce.
+Asimismo, se entenderá que existe entorpecimiento para el tránsito peatonal, cuando la acera quede, por el efecto del permiso, limitada a un ancho inferior a un metro y medio.
+En todo caso se respetará la continuidad lineal de las aceras, evitando cualquier cambio en la dirección de flujo peatonal.
