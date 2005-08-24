@@ -1,0 +1,1 @@
+Artículo 64º: En el caso de patentes municipales correspondientes a actividades ejercidas en Bienes Nacionales de Uso Público o Municipales, la reincidencia de infracciones de esta Ordenanza será causal suficiente para la cancelación del permiso en conformidad a las normas de la Ordenanza sobre permisos y concesiones de Bienes Nacionales de Uso Público y Municipales.
