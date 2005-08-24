@@ -1,0 +1,1 @@
+Artículo 34°: Los usuarios domiciliarios que requieren el acopio transitorio de escombros y/o materiales de la construcción fuera del límite de su predio, deberán solicitar el permiso respectivo en la Dirección de Obras Municipales.

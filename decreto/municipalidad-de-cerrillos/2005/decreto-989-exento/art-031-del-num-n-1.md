@@ -1,0 +1,2 @@
+Artículo 31°: Los escombros y otros desechos de la construcción producidos en obras que se realizan en la comuna, deberán ser retirados por las respectivas empresas constructoras y llevadas a los lugares autorizados para ello. Por consiguiente, se prohíbe depositar este tipo de residuos en BNUP de la comuna.
+Los escombros y/o materiales provenientes de reparaciones o remodelaciones de viviendas, podrán ser retiradas por sí mismos, por terceros depositándolos en un lugar autorizado y/o por el municipio previo pago del derecho municipal correspondiente.
