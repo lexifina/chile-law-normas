@@ -1,0 +1,2 @@
+Artículo 24º: Los propietarios de caninos y/o felinos que habiten en la comuna deberán mantenerlos permanentemente con la vacuna antirrábica vigente, circunstancia que sólo podrá acreditar mediante el certificado emitido para el efecto por un médico veterinario.
+Además deberá mantenerlos libre de enfermedades infecto - contagiosas, como sarna, tiña, garrapata, etc. Si el propietario es un menor de edad, para todos los efectos legales será responsable el adulto que esté a cargo del menor (padres o tutores legales).

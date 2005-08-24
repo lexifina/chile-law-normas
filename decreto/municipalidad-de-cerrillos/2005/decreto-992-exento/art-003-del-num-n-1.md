@@ -1,0 +1,1 @@
+Artículo 3º: La presente Ordenanza se entiende complementaria de las normas dictadas o que en el futuro dicte el Ministerio de Salud y de las instrucciones que emanen del Servicio de Salud Metropolitano del Ambiente o el Organismo que lo reemplace.
