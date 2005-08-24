@@ -1,0 +1,1 @@
+Artículo 21º: El pescado deberá ser vendido eviscerado (sardinas, pote) entero con cabeza, ojos y branquias, las especies de más de 4 kilos de peso, podrán venderse trozados (albacora, atún, cojinova).
