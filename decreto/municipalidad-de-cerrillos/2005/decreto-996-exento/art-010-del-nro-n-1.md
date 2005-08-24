@@ -1,0 +1,1 @@
+Artículo 10º: Las ferias de diversiones, carruseles, ruedas giratorias o cualquier otro entretenimiento semejante, podrán usar aparatos musicales que produzcan sonidos suaves, sólo entre las 10:00 a las 23:00 hrs.
