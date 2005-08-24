@@ -1,0 +1,1 @@
+Artículo 29º: Sin perjuicio de lo anterior, la Alcaldía a petición del Departamento de Patentes Comerciales, podrá aplicar administrativamente al infractor, la cancelación del permiso para comerciar en Ferias.
