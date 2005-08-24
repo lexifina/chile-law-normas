@@ -1,0 +1,1 @@
+Artículo 23º: En cada obra cuya duración sea superior a 48 horas se deberán instalar letreros con la indicación de la empresa de servicio público o del particular que está trabajando, fechas de inicio y término, obra que se está ejecutando y contratista que está a cargo del trabajo con expresa indicación de su domicilio y teléfono.
