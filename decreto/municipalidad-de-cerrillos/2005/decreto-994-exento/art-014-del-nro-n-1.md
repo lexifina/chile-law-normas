@@ -1,0 +1,1 @@
+Artículo 14º: Las líneas de follajes en los veredones o espacios de tierra ubicados frente a cada propiedad, no podrá entorpecer o impedir el libre tránsito de peatones por las veredas, como tampoco obstaculizar la visual necesaria para seguridad del tránsito vehicular.

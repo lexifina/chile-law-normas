@@ -1,0 +1,3 @@
+Artículo 9º: Las plantaciones o replantaciones de especies vegetales en la vía pública sólo las realizará el Departamento de Aseo y Ornato, por sí o por terceros con los cuales ha contratado esta labor. Queda prohibida esta actividad para los vecinos, sin la autorización por escrita y previa del Departamento de Aseo y Ornato.
+No regirá esta limitación, respecto de las arborizaciones que debe ejecutar el urbanizador, de acuerdo con lo establecido en la Ley General de Urbanismo y Construcción y su Ordenanza. En todo caso, deberá contar con la aprobación de la Dirección de Gestión Ambiental.
+Las plantaciones que se hagan a requerimiento de particulares, sin encontrarse programadas, deberán ser costeadas por el requirente según valores que fijará la Municipalidad.

@@ -1,0 +1,1 @@
+Artículo 16º: La municipalidad propiciará, entre los vecinos, la construcción de prados y áreas verdes, en los veredones o bandejones de tierra ubicados frente a la propiedad, debiendo el vecino atender su mantención. La Dirección de Gestión Ambiental a través del Departamento de Aseo y Ornato controlará expresamente el cumplimiento de esta disposición.
