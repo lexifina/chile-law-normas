@@ -1,0 +1,2 @@
+Artículo 16º: Sin perjuicio de lo anterior, el Alcalde podrá decretar la inmediata clausura del negocio o establecimiento que estuviera en mora en el pago de las contribuciones, patentes, permisos y derechos municipales, por todo el tiempo que dure la mora y sin perjuicio de las acciones judiciales que correspondiera ejercitar para obtener el pago de lo adeudado.
+Del mismo modo, podrá el Alcalde decretar la clausura de los negocios cuyos propietarios no enteren oportunamente las multas que les fueran impuestas.
