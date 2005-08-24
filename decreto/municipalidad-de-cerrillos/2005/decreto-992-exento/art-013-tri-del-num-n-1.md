@@ -1,0 +1,1 @@
+Artículo 13º tri: La acumulación, tratamiento y disposición final de residuos industriales dentro del predio industrial, local o lugar de trabajo, deberá contar con la autorización sanitaria pertinente.

@@ -1,0 +1,2 @@
+Artículo 28º: Corresponderá al personal de Carabineros de Chile, a los Inspectores Municipales de la Dirección de Gestión Ambiental o a funcionarios municipales debidamente acreditados, controlar el cumplimiento de la presente Ordenanza y notificar su infracción al Juzgado de Policía Local.
+Los inspectores municipales actuarán de oficio o ante cualquier reclamo formulado por cualquier habitante de la comuna, para cuyo efecto se llevará un sistema de registro de las denuncias, las que deberán ser suscritas por el reclamante.
