@@ -1,0 +1,1 @@
+Artículo 11º: El deterioro de aceras, calzadas, áreas verdes u otras análogas, por ocupación en forma indebida o no apropiada a sus condiciones, será de responsabilidad del ejecutante, debiendo pagar los daños y obras de refuerzo si fueren necesarias.
