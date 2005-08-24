@@ -1,0 +1,1 @@
+Artículo 15º: Podrán solicitar el servicio todos los habitantes de la comuna que acrediten tal calidad, mediante la exhibición de un certificado de residencia extendido por Carabineros y/o Junta de Vecinos que corresponda.

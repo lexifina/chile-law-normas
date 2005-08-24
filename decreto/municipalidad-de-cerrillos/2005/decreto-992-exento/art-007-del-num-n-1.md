@@ -1,0 +1,1 @@
+Artículo 7º: Se prohíbe contaminar los suelos por productos químicos o biológicos, que alteren nocivamente sus características naturales, y represente un riesgo para las especies vegetales o animales. Se prohíbe asimismo la construcción de pozos negros.
