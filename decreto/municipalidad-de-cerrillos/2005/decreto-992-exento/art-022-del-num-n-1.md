@@ -1,0 +1,1 @@
+Artículo 22º: El perro que transite o circule por las vías públicas, deberá estar dotado de collar o arnés, bozal y correa u otro medio de sujeción, el que será sostenido en todo momento por su dueño o el responsable de éste, a fin de impedir su fuga.
