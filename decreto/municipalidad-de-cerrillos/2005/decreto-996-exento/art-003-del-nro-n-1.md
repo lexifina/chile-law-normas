@@ -1,0 +1,2 @@
+Artículo 3º: La responsabilidad de los actos o hechos indicados precedentemente, se extiende a los dueños, poseedores o tenedores de los inmuebles y de los bienes muebles, ya sea que sirven de ellos o los tengan bajo su cuidado.
+La responsabilidad por la violación de cualquier precepto de esta Ordenanza, recaerá solidariamente sobre el autor de la acción u omisión y sobre sus empleadores y representantes legales.
