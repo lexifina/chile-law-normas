@@ -1,0 +1,2 @@
+Artículo 50º: La presentación exterior arquitectónica de los locales de venta y exhibición de vehículos, deberá reunir condiciones que a juicio de la Dirección de Obras Municipales, sean adecuadas y su localización cumpla con el Plan Regulador Comunal o Intercomunal.
+Excepcionalmente, la Dirección de Obras podrá autorizar la utilización de espacios abiertos, manteniendo una presentación exterior aceptable, a juicio exclusivo de la Municipalidad.

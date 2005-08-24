@@ -1,0 +1,1 @@
+Artículo 51º: Los locales que se instalen en edificaciones no construidas para exhibición y venta de vehículos, deberán proveerse de un espacio interior para la mantención de dichos vehículos, de acuerdo a las exigencias de la Ordenanza de Urbanismo y Construcciones.
