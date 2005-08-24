@@ -1,0 +1,1 @@
+Artículo 22º: Los vecinos podrán solicitar a la Municipalidad el retiro de residuos y podas en jardines particulares, cuando el volumen de ellos sobrepase los 60 litros, en cuyo caso deberán pagar los derechos municipales que correspondan.
