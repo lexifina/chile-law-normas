@@ -1,0 +1,2 @@
+Artículo 6º: Los contribuyentes podrán efectuar pagos parciales de las contribuciones, patentes, permisos o derechos municipales, más reajustes e intereses, para abonar a boletines u órdenes de ingresos, siempre que dichos pagos sean superiores a un 50% de una Unidad Tributaria Mensual.
+Los boletines correspondientes serán fraccionados de acuerdo a las sumas que el contribuyente desea cancelar y se liquidarán los intereses, sanciones y reajustes sobre la parte cancelada, procediendo a su ingreso a Rentas Municipales.

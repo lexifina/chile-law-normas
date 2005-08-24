@@ -1,0 +1,1 @@
+Artículo 15º: Las infracciones a la Ley de Rentas Municipales y a la presente Ordenanza serán castigadas con una multa no inferior a Unidad Tributaria Mensual ni superior a cinco Unidades Tributarias Mensuales.

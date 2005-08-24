@@ -1,0 +1,1 @@
+Artículo 14º: Los contribuyentes que no dieren satisfacción legal a su deuda, en el plazo señalado, serán denunciados al Juzgado de Policía Local por infracción a la Ley de Rentas Municipales y a la presente Ordenanza.
