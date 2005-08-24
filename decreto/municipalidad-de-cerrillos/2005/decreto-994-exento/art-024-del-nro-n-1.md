@@ -1,0 +1,1 @@
+Artículo 24º: Corresponderá al personal de Carabineros de Chile, a los Inspectores Municipales de la Dirección de Gestión Ambiental o a funcionarios municipales debidamente acreditados, controlar el cumplimiento de la presente Ordenanza sobre Mantención de Áreas Verdes y Especies Vegetales en la Vía Pública y notificar su infracción al Juzgado de Policía Local.

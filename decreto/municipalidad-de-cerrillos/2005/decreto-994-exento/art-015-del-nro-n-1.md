@@ -1,0 +1,1 @@
+Artículo 15º: Los veredones y bandejones sólo podrán ser cubiertos o pavimentados con materiales que den garantía de absorción de las aguas lluvias, debiendo, en todo caso, solicitarse autorización escrita para hacerlo a la Dirección de Gestión Ambiental.

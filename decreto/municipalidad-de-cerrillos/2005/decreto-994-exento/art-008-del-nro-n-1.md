@@ -1,0 +1,1 @@
+Artículo 8º: Se prohibe amarrar o encadenar animales, bicicletas, o carretones de mano al tronco de cualquier árbol o arbusto, como asimismo, colgar carteles, colocar alambres o clavar un tronco, pegar propaganda, amarrar telones o carpas, pintarlos y echar escombros y/o cualquier otro producto malsano en su contorno.
