@@ -1,0 +1,1 @@
+Artículo 31º: La concesión se extinguirá por las causales indicadas en el Artículo 32 bis de la Ley Orgánica de Municipalidades, por las establecidas en el contrato respectivo, por no destinar el bien entregado en concesión en forma permanente a su finalidad específica o por causales contempladas en esta Ordenanza.
