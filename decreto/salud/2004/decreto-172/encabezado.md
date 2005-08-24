@@ -1,0 +1,9 @@
+APRUEBA REGLAMENTO DEL TITULO II Y ARTICULO 57 DE LA LEY 19.925
+Núm. 172.- Santiago, 30 de noviembre de 2004.- Visto: Lo dispuesto en el artículo 33 y demás del Título II y en los artículos 39 y 57, todos de la ley 19.925, publicada en el Diario Oficial del 19 de enero de 2004, sobre expendio y consumo de bebidas alcohólicas y en el decreto ley Nº 2.763 de 1979;
+Considerando:
+1º.- Que los comportamientos sancionados en la ley 19.925 y en la Ley de Tránsito Nº 18.290, corresponden a conductas reversibles, susceptibles de reeducación o tratamiento que, no obstante ello, son socialmente sancionables y riesgosas para las personas afectadas y su entorno.
+2º.- Que el Ministerio de Salud y los organismos asistenciales procuran la salud y el bienestar de los individuos.
+3º.- Que en este caso es importante establecer una vinculación complementaria entre las entidades del sector de policía local municipal, responsable de las acciones de carácter correctivo, y el sector salud, a cargo de aquellas de índole preventiva y recuperativa, ambas en beneficio de las personas y de la comunidad afectadas.
+4º.- Que, por lo tanto, en lo que a Salud compete, es necesario que la reglamentación propenda a establecer un proceso de carácter propiamente asistencial, esto es al servicio de la prevención, tratamiento o rehabilitación, según corresponda, que sea de beneficio personal y comunitario, con prescindencia de toda connotación sancionatoria o discriminatoria; y Teniendo presente: las facultades que me confiere el artículo 32 Nº8 de la Constitución Política del Estado, dicto el siguiente,
+Decreto:
+Apruébase el siguiente reglamento sobre la prevención, tratamiento, rehabilitación y demás materias asistenciales relacionadas con las personas afectadas por la ley Nº 19.925, sobre expendio y consumo de bebidas alcohólicas.
