@@ -1,0 +1,1 @@
+Artículo 4º: El otorgamiento de todo tipo de patentes y autorizaciones de funcionamiento en general, estará siempre subordinado a las exigencias del Código Sanitario y sus Reglamentos, ordenanzas locales sobre condiciones sanitarias básicas, y Plan Intercomunal de Santiago.

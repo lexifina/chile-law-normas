@@ -1,0 +1,1 @@
+Artículo 58º: Se entenderá por talleres artesanales aquellos en que el artesano trabaje por su propia cuenta, ya sea personalmente o con un máximo de cuatro personas, en actividades donde en que prime el trabajo manual sobre el mecánico, tales como: confección o composturas de ropas, tejidos o calzados, muebles, grabados en metal, gásfiter, hojalateros, pintores, etc.
