@@ -1,0 +1,2 @@
+Artículo 33º: Toda concesión de servicio municipal se otorgará por Decreto Alcaldicio, en que deberá ordenar la celebración y suscripción del contrato correspondiente que será firmado por el Alcalde y el concesionario.
+Asimismo, se suscribirá un contrato por escritura pública que contendrá las cláusulas indispensables para resguardar los intereses municipales, en el cual insertará el Decreto respectivo.

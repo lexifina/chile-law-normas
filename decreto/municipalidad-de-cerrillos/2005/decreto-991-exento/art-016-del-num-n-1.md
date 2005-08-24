@@ -1,0 +1,1 @@
+Artículo 16º: En aquellos casos en que la concesión tenga por objeto instalar un establecimiento de comercio en el bien concedido, el concesionario deberá pagar, además del derecho a que está afecta la concesión y la correspondiente patente municipal.

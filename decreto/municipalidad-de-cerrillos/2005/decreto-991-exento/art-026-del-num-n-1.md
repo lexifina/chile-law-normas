@@ -1,0 +1,1 @@
+Artículo 26º: Las concesiones de Bienes Nacionales de Uso Público para el ejercicio del comercio, o para la instalación de propaganda en dichos bienes se regirá por lo dispuesto en la Ordenanza respectiva.
