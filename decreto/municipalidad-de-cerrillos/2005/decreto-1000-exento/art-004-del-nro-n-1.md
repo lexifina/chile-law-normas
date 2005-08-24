@@ -1,0 +1,1 @@
+Artículo 4º: Los propietarios de dichos terrenos que cuenten con dichos cierros serán notificados, fijándose un plazo de 60 días para ejecución de la obra de cierro. En casos justificados debidamente calificados por la Dirección de Obras Municipales, se podrá prorrogar el plazo anterior, por un máximo de 60 días y por una sola vez.
