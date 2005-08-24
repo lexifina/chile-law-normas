@@ -1,0 +1,1 @@
+Artículo 44º: Los establecimientos de entretenciones electrónicas, salas de billares, pool y similares, sólo podrán funcionar en locales ubicados en sectores comerciales de la comuna que cumplan con las exigencias establecidas en las normas generales vigentes.

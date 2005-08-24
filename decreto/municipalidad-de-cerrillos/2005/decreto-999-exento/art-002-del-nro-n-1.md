@@ -1,0 +1,2 @@
+Artículo 2º: Los interesados en establecer un comercio, industria o actividad de servicio deberán efectuar las declaraciones y trámites pertinentes para la obtención de la patente antes de instalarse y en todo caso, previamente a la iniciación de su funcionamiento.
+La Municipalidad dispondrá un sistema ágil y expedito que dé lugar a las aprobaciones oportunas que correspondan, por los Departamentos que procedan.

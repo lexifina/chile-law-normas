@@ -1,0 +1,1 @@
+Artículo 35º: El comerciante ambulante tendrá la obligación de portar en todo momento el comprobante de pago del permiso y su Cédula de Identidad, documentos que serán exigidos a requerimiento de Inspectores Municipales, Carabineros o autoridad competente.

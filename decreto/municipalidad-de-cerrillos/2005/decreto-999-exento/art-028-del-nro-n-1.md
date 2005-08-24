@@ -1,0 +1,1 @@
+Artículo 28º: Las personas que desarrollan actividades permitidas en la vía pública y sus dependientes, quedarán obligados a cumplir las disposiciones y exigencias que contempla la presente Ordenanza, como asimismo, las instrucciones especiales que dicta la unidad municipal respectiva.

@@ -1,0 +1,1 @@
+Artículo 13º: Si un contribuyente desea cambiar la actividad para la cual fue autorizado o cambiar la ubicación dentro de la comuna de su establecimiento, oficina o consulta, deberá solicitar con una anticipación no inferior a los 15 días permiso a la unidad municipal, que deberá ser tramitado igual que una nueva solicitud.
