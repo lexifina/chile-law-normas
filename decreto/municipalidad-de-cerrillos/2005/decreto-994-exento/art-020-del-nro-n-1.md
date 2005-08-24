@@ -1,0 +1,1 @@
+Artículo 20º: Se sancionará a los terceros que causen cualquier destrozo en parques o plazas públicas como en bandejones sembrados o plantados por particulares, debiendo el infractor cancelar la reposición de los destrozos causados sin perjuicio de la sanción que imponga el Juzgado de Policía Local.
