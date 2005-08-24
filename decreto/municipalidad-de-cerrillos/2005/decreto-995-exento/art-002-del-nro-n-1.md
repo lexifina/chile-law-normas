@@ -1,0 +1,2 @@
+Artículo 2º: Todo trabajo u ocupación transitoria por un objeto distinto de aquel para el que fueron construidos los pavimentos, equipamiento urbano, áreas verdes, vías públicas, parques y jardines, deberá contar con el permiso previo de la Municipalidad.
+Cuando tales trabajos u ocupación alteren la situación existente, deberá reponerse todo al mismo estado anterior, de acuerdo a las normas que señala la presente Ordenanza o la Ley según el caso.
