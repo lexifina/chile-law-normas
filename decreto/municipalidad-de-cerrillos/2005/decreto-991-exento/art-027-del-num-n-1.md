@@ -1,0 +1,1 @@
+Artículo 27º: La Dirección de Obras Municipales mantendrá un registro de todos los Bienes Nacionales de Uso Público y de las propiedades municipales entregadas en arrendamiento, comodato o concesión según corresponda, en el cual se anotarán todos los actos que se celebren a su respecto, y velarán porque los concesionarios, cumplan con sus obligaciones.

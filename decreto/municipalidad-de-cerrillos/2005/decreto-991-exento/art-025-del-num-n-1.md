@@ -1,0 +1,1 @@
+Artículo 25º: Las concesiones de Bienes Nacionales de Uso Público para la construcción de refugios en paraderos de vehículos de la locomoción colectiva, o de garitas para empresas propietarias de los vehículos, o asociaciones gremiales de empresarios, requerirán informe de la Dirección de Obras Municipales.

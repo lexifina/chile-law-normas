@@ -1,0 +1,1 @@
+Artículo 6º: Los permisos serán otorgados previo pago anticipados de los derechos contemplados en la Ordenanza Municipal respectiva, y si ésta no los contempla, en cada permiso se señalará su monto y periodicidad de pago. Si el permiso tuviere por objeto, el ejercicio de una actividad comercial se deberá pagar además, la correspondiente patente municipal.

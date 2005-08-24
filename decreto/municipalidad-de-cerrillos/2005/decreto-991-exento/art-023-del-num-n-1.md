@@ -1,0 +1,1 @@
+Artículo 23º: Ningún concesionario podrá introducir mejoras en el inmueble entregado en concesión, sin la autorización de la Dirección de Obras Municipales, y en todo caso, las mejoras quedarán a beneficio municipal, sin derecho a indemnización alguna por parte del concesionario.
