@@ -1,0 +1,22 @@
+Artículo 9°: Los servicios por trabajos especiales que se indican pagarán los derechos municipales que para cada caso se señalan:
+1. Retiro especial de vehículo 1 U.T.M.
+2. Retiro de kiosco 1 U.T.M.
+3. Retiro de letreros, atriles, y letreros
+de propaganda sin instalación eléctrica
+a) Menores de un metro cuadrado 0,5 U.T.M.
+b) Mayores o iguales a un metro
+cuadrado 1 U.T.M.
+4. Retiro por línea y cables aéreos no
+autorizados por cada 100 mts. 0,35 U.T.M.
+5. Evacuación de pozos negros, letrinas
+y fosas por metro cúbico:
+a) Hasta 5 mts.3 0,8 U.T.M.
+b) Más de 5 mts.3 y hasta 10 mts.3 1,5 U.T.M.
+c) Más de 10 mts.3 y hasta 20 mts.3 2,5 U.T.M.
+6. Mantención para el aumento de la vida útil de pozos negros, y letrinas sanitarias. Por tratamiento:
+a) Tratamiento 2 veces al mes 0,2 U.T.M.
+b) Tratamiento 3 veces al mes 0,3 U.T.M.
+7. Los servicios de bodegaje de letreros, atriles,
+vehículos o demás especies señaladas en este
+artículo o encontrados en la vía pública, diario
+por metro cúbico ocupado: 0,06 U.T.M.

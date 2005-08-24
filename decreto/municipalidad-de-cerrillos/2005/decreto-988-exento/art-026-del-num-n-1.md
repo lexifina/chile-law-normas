@@ -1,0 +1,1 @@
+Artículo 26°: Los permisos de BNUP otorgados por la Dirección de Obras Municipales tendrán una vigencia de 07 días corridos a contar de la fecha del día siguiente de cancelados los derechos respectivos. Sin perjuicio de los días otorgados para la ocupación.

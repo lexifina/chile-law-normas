@@ -1,0 +1,1 @@
+Artículo 23°: El Alcalde, previo informe de la Dirección de Obras y del Departamento Social, podrá rebajar de los derechos señalados en los artículos anteriores del presente título, en casos calificados. La rebaja se hará mediante la dictación de una resolución fundada.
