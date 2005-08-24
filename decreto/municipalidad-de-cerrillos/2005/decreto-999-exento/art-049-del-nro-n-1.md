@@ -1,0 +1,1 @@
+Artículo 49º: Los locales comerciales a que se refiere este capítulo no podrán instalarse a menos de 150 metros, medidos desde el eje central de la entrada principal de establecimientos educacionales de enseñanza básica, media o técnica.
