@@ -1,0 +1,1 @@
+Artículo 61º: La Dirección de Obras deberá velar permanentemente por el cumplimiento de las exigencias de estos establecimientos en coordinación con el Servicio de Salud del Ambiente, normas de edificación, Ordenanza del Plan Comunal e Intercomunal.

@@ -1,0 +1,1 @@
+Artículo 23º: El comercio en la vía pública a que se refiere este capítulo sólo podrá ejercerse en implementos que previa y expresamente han sido autorizados en cuanto a su diseño por la Municipalidad.

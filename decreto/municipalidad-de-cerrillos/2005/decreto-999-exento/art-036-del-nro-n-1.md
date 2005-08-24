@@ -1,0 +1,1 @@
+Artículo 36º: El no cumplimiento de lo indicado en el artículo 35 será causal de la retención de la autorización municipal para ejercer la actividad comercial como ambulante, reservando el derecho a la Municipalidad de Cerrillos su renovación posterior.

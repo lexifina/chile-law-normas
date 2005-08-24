@@ -1,0 +1,3 @@
+Artículo 33º: Se entenderá por comercio ambulante el que se ejerza en medios móviles (a pie y en vehículo motorizado, triciclo, etc.), quienes no podrán estacionarse o permanecer en algún lugar fijo.
+Esta patente es personal e intransferible e intransmisible y esencialmente precaria.
+Para el comercio ambulante se autorizará sólo los giros de diarios y revistas, alimentos envasados de fábricas autorizadas, dulces y confites, accesorios para vehículos, accesorios para telefonía, flores, banderines. En casos calificados por el Departamento de Patentes Comerciales y Actividades Lucrativas se otorgarán permisos para frutas y verduras u otros según temporada.
