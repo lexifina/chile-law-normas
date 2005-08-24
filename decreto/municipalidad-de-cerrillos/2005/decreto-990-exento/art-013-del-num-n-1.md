@@ -1,0 +1,1 @@
+Artículo 13º: El tesorero municipal en cualquier momento, de oficio o a petición de parte, podrá corregir los errores o vicios de que adolezca el rol de cobro, boletines, órdenes de ingreso u otros pertinentes.
