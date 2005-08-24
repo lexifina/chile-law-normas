@@ -1,0 +1,2 @@
+Artículo 6º: El valor anual de la tarifa se determinará dividiendo el costo total anual del servicio por el número total de usuarios, entendiéndose por tales los predios destinados a vivienda (exentos y no exentos de contribuciones) enrolados por el Servicio de Impuestos Internos y las patentes comerciales afectas al cobro del servicio.
+En el caso que el predio sea utilizado como sede por organizaciones constituidas por la Ley Nº19.418 y el D.S. Nº110, el pago de la tarifa de aseo será responsabilidad de las organizaciones que se reúnan en ella.
