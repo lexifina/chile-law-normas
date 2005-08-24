@@ -1,0 +1,1 @@
+Artículo 1º: Las contribuciones, patentes, permisos o derechos municipales que no se paguen en los plazos establecidos en la ley, se entenderán que están en mora por ese solo hecho y su pago se regirá por las normas de esta Ordenanza.
