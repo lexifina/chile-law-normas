@@ -1,0 +1,1 @@
+Artículo 21º bis: La Dirección de Gestión Ambiental a través del Departamento de Aseo y Ornato, evaluará la reposición de especies arbóreas en número suficiente que equivalga al follaje de la especie afectada, quedando a cargo del particular, la reposición y plantación definitiva de las especies en los lugares que el Departamento de Aseo y Ornato indique.
