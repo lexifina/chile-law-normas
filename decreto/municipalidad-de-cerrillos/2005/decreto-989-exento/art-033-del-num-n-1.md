@@ -1,0 +1,3 @@
+Artículo 33°: Toda empresa que ejecute trabajos en BNUP autorizado por la Dirección de Obras Municipales sólo podrá depositar escombros y/o materiales de la construcción previo pago del permiso municipal correspondiente.
+El acopio transitorio de los escombros y/o materiales de la construcción, resultantes de los trabajos deberá realizarse en los lugares y en la forma establecida por el municipio a fin de no entorpecer el paso de transeúntes y automovilistas. No se permitirá el acopio transitorio de escombros en la vialidad circundante.
+El cumplimiento de esta obligación será de responsabilidad en primer término del mandante de la obra y en segundo lugar de quien ejecute los trabajos.

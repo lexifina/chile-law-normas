@@ -1,0 +1,1 @@
+Artículo 32°: Los usuarios domiciliarios que requieran el acopio transitorio de materiales y/o escombros de la construcción fuera del límite de su predio, deberán solicitar el permiso respectivo en el Departamento de Aseo y Ornato.

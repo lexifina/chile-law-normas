@@ -1,0 +1,6 @@
+Artículo 36°: Todos los vehículos destinados al transporte de residuos de origen domiciliario, comercial o industrial, deberán cumplir las siguientes condiciones:
+a) Cumplir con las disposiciones sobre vehículos de carga contenidos en la ley Nº18.290 y someterse a los límites de carga y dimensiones reguladas por el Ministerio de Obras Públicas y de Transporte y Telecomunicaciones, así como los requisitos sanitarios del Servicio de Salud Metropolitano del Ambiente y Comisión Nacional del Medio Ambiente para el caso del transporte de residuos especiales.
+b) Estar dotados de cajas metálicas cerradas, tipo estanco, que evite el escurrimiento de líquidos lixiviados y/o sustancias de cualquier tipo hacia el suelo.
+c) Sistema de cubierta de la carga que evite la dispersión de ésta en cualquier momento.
+d) Contar con la hoja de origen y destino de los residuos que transporta de acuerdo a la normativa de la autoridad competente.
+e) La caja compactadora deberá ser cerrada por todos sus lados, con puertas laterales o en la cara posterior de ella, aun para el caso de que los residuos sean envasados en bolsas o cubierta con una tela resistente de lona o plástico prohibiéndose el uso de cubierta de malla.
