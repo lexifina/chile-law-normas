@@ -1,0 +1,1 @@
+Artículo 25º: Se prohíbe a los propietarios o tenedores de especies caninas mantener dichos animales sueltos en la vía pública, como asimismo proceder a la alimentación y cobijar a los animales domésticos en los espacios de uso público y/o común, y sitios eriazos.

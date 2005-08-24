@@ -1,0 +1,2 @@
+Artículo 6º: Se prohíbe la evacuación y descarga de aguas servidas a la vía pública y la construcción de letrinas en cursos de agua. Las viviendas, industria y comercio deberán estar conectados al suministro de agua potable y alcantarillado.
+Los desechos líquidos provenientes de la industria y el comercio deberán ser previamente tratados para hacerlos inofensivos antes de ser vaciados al sistema de alcantarillado.

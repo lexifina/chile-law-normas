@@ -1,0 +1,2 @@
+Artículo 26º: Todo animal mordedor o sospechoso de rabia, no podrá ser retirado, eutanasiado o trasladado por su dueño o terceras personas sin la autorización del Servicio de Salud Metropolitano del Ambiente o el funcionario responsable del municipio, debiendo dar cumplimiento a las instrucciones que emanen de la autoridad sanitaria competente.
+El propietario o tenedor del animal mordedor o sospechoso de rabia, deberá dar las facilidades al funcionario municipal responsable, para acceder a dicho animal.

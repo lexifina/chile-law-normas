@@ -1,0 +1,1 @@
+Artículo 19º: El valor del presente servicio será fijado en la Ordenanza Nº2, sobre Derechos Municipales. Todo usuario de la comuna que requiera de rebaja será calificado por Informe Social emitido por la Dirección de Desarrollo Comunitario de la I. Municipalidad de Cerrillos.
