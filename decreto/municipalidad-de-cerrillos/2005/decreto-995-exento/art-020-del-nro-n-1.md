@@ -1,0 +1,2 @@
+Artículo 20º: Las personas que soliciten los permisos deberán depositar a nombre de la Municipalidad una garantía ascendente al 150% del presupuesto elaborado.
+Si las personas, titulares del permiso, no ejecutaren los trabajos en la forma y dentro del plazo señalado en él, la Municipalidad quedará facultada para efectuarlo, haciendo efectiva la garantía, devolviendo el saldo si lo hubiera o cobrado la diferencia que faltare.
