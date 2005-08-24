@@ -1,0 +1,2 @@
+Artículo 18º: La inobservancia de las disposiciones contenidas en la presente Ordenanza será sancionada con multas de 1 hasta 5 Unidades Tributarias Mensuales vigente a la fecha de la infracción, las que serán sancionadas por el Juzgado de Policía Local correspondiente.
+Corresponderá la supervigilancia de las disposiciones contenidas en la presente Ordenanza a la Dirección de Obras Municipales y al Departamento de Patentes Comerciales, en lo que a cada Unidad le compete.
