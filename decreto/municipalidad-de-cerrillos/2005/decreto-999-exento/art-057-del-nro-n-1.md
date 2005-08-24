@@ -1,0 +1,1 @@
+Artículo 57º: La clasificación de las actividades a que se refiere este título se regirá por normas contempladas en la Ordenanza Comunal sobre condiciones sanitarias básicas, sin perjuicio de las normas sanitarias que dicte el Servicio de Salud del Ambiente y las normas del Plan Regulador Comunal o Intercomunal.
