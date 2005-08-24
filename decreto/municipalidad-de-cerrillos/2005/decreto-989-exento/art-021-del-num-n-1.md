@@ -1,0 +1,2 @@
+Artículo 21°: En edificios de 4 o más pisos que no cumplan con las exigencias contempladas en el artículo anterior, cualquiera sea el sistema alternativo utilizado, aprobado por la autoridad sanitaria competente, deberá contar con contenedores para el almacenamiento de sus residuos.
+En los conjuntos habitacionales de hasta dos pisos que a futuro se construyan, las empresas constructoras deberán consultar la incorporación de un contenedor individual de 120 litros, con tapa y ruedas para cada una de las viviendas.
