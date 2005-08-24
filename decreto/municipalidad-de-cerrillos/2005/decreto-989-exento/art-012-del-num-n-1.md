@@ -1,0 +1,3 @@
+Artículo 12°: Se prohibe pegar carteles, afiches, papeles y cualquier tipo de avisos de carácter comercial o de otra índole en los postes de alumbrado público, postes de teléfonos, señalizaciones viales, árboles, aceras, cierres, muros o similares ubicados en la vía pública.
+Se prohíbe también el pintado y/o rayado de postes de alumbrado público, postes telefónicos, señalizaciones viales, árboles, aceras, pavimentos, cierros o muros con todo tipo de avisos de carácter comercial o de otra índole, salvo que cuenten con la autorización del propietario del cierro o muro y que no transgredan otras normativas aplicables.
+Se presumirán responsables de la infracción el que ejecuta la acción, al representante de la empresa o entidad y/o al particular anunciante.
