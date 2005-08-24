@@ -1,0 +1,2 @@
+Artículo 9º: La Tesorería Municipal preparará los roles de cobro que consistirán en las listas o nóminas de los deudores, que contendrán la individualización completa del deudor y su domicilio, con especificación del período y cantidad adeudada por concepto de contribución, patente, permiso o derecho municipal.
+Podrán excluirse de dicho listado, aquellas obligaciones de montos inferiores a un 10% del valor de la Unidad Tributaria Mensual.
