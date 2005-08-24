@@ -1,0 +1,1 @@
+Artículo 14º: Para todos los efectos señalados en esta Ordenanza, la Municipalidad establecerá un listado con los valores unitarios para la reposición de los diferentes elementos del equipamiento urbano y áreas verdes.

@@ -1,0 +1,2 @@
+Artículo 22º: Será obligación de los peticionarios del permiso a que se refiere esta Ordenanza, cumplir en la faena con todas las medidas de seguridad que fueren aplicables y que resguarden la integridad física y patrimonio de vecinos, transeúntes y operarios.
+En toda excavación de aceras, calzadas, áreas verdes u otras que no puedan cubrirse, se deberán mantener en buen estado elementos de seguridad para operarios y tener barreras protectoras o señales luminosas que indiquen la existencia del peligro.
