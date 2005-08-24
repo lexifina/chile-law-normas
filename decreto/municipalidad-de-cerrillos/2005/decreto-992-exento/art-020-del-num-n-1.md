@@ -1,0 +1,1 @@
+Artículo 20º: Sin perjuicio de lo señalado en el Artículo 1º, aquel vecino que desee someter al procedimiento de esterilización un ejemplar canino y/o felino vagabundo, deberá cancelar el monto respectivo y por efecto inmediato asume la responsabilidad de los cuidados posteriores.

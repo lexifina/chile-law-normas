@@ -1,0 +1,1 @@
+Artículo 13º: Dentro de la comuna, se prohíbe la instalación de establos, lecheras, perreras, caballerizas, gallineros, chancherías, panales de abejas y cualquier otro tipo de instalación que cobije animales de características similares.

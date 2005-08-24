@@ -1,0 +1,1 @@
+Artículo 12º: Se prohíbe el funcionamiento de los establecimientos docentes, comerciales, industriales o mineros, en que utilicen y manipulen substancias radiactivas o equipos que generen radiaciones ionizantes, sin previa autorización sanitaria competente.
