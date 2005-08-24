@@ -1,0 +1,3 @@
+1.- Desígnase a la Dra. Nélida Velásquez González, RUN 5.713.434-8, en el cargo de Directora del Servicio de Salud Valparaíso San Antonio, en grado 2° EUS. y con la asignación de alta dirección pública fijada mediante decreto supremo Nº 717 del Ministerio de Hacienda, del 30 de julio de 2004, en calidad de titular, a contar del 15 de diciembre de 2004.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente a los Item 21-01-001, 21-02-002 y 21-02-006 del Presupuesto del Servicio de Salud Valparaíso San Antonio.
