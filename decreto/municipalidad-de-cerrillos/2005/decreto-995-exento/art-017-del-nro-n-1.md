@@ -1,0 +1,1 @@
+Artículo 17º: Si las obras objeto de un permiso no se ejecutaren dentro del plazo determinado, el peticionario deberá solicitar otro, con la debida antelación, debiendo pagar, por el mayor tiempo, los derechos correspondientes, salvo causas de fuerza mayor notificadas y sancionadas por la Municipalidad; en tal caso se solicitará la renovación del permiso.
