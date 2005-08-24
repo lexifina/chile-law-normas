@@ -1,0 +1,1 @@
+Artículo 60º: Toda industria, bodega y taller deberá renovar su clasificación cada dos años con el objeto de controlar que se mantengan las condiciones de operación originales o si se han producido cambios que exijan su reclasificación.

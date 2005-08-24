@@ -1,0 +1,1 @@
+Artículo 22º: Las patentes que gravan las actividades que se desarrollan en la vía pública serán accesorias al permiso municipal por ocupación de Bienes Nacionales de Uso Público, y sus titulares deberán dar estricto cumplimiento a la Ordenanza respectiva.
