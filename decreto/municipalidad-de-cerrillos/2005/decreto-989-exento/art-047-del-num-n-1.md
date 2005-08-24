@@ -1,0 +1,1 @@
+Artículo 47º: Corresponderá al personal de Carabineros de Chile, a los Inspectores Municipales de la Dirección de Gestión Ambiental o a funcionarios municipales debidamente acreditados, controlar el cumplimiento de la presente Ordenanza de Aseo y notificar su infracción al Juzgado de Policía Local.

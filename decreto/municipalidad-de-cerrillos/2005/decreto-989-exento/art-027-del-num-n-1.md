@@ -1,0 +1,1 @@
+Artículo 27°: Serán responsables del cumplimiento de estas normas los propietarios, arrendatarios u ocupantes o cualquier título de los inmuebles. En el caso de edificios que cuentan con un Administrador, corresponderá a éste la responsabilidad, y en el caso de viviendas arrendadas por piezas, al encargado.
