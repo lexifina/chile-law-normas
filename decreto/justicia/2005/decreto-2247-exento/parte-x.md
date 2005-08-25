@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Gestión y Desarrollo Sustentable", que podrá usar también el nombre "O.N.G. Gedes", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 647/2004, con fecha 12 de abril de 2004, en la Notaría Pública de Temuco, de don Claudio González Rosas, y la escritura pública de fecha 27 de abril de 2005, otorgada en la Notaría Pública de Santiago, de don Juan Ricardo San Martín Urrejola.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
