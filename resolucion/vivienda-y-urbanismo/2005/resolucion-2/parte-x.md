@@ -1,0 +1,2 @@
+1º Prorrógase por un plazo de nueve meses, hasta el 25 de mayo de 2006, inclusive, la postergación de los permisos de construcciones para el uso de suelo de equipamiento en los sitios que enfrentan a Camino Los Trapenses, desde calle José Alcalde Délano hasta Av. Paseo Pie Andino, de la comuna de Lo Barnechea.
+2º La presente resolución deberá ser publicada en el Diario Oficial y en uno de los diarios de mayor circulación de la comuna.
