@@ -1,0 +1,1 @@
+Certifícase por renuncia presentada por la concesionaria, la extinción de la concesión de Servicio Público de Transmisión de Datos, otorgada por decreto supremo Nº192 de 2003, del Ministerio de Transportes y Telecomunicaciones a la empresa Star One S.A. Chile Limitada, RUT.Nº77.842.040-6, con domicilio en calle Miraflores Nº222, piso 24, comuna de Santiago, Región Metropolitana.
