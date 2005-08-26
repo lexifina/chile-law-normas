@@ -1,4 +1,4 @@
-I.- Otórgase en concesión gratuita a la Comunidad Atacameña de Coyo, RUT Nº 72.676.000-5, los inmuebles fiscales, signados como Lotes A y B, ubicados en el lugar denominado Campos de Pastoreo de Yamala-Baltinache, comuna de San Pedro de Atacama, provincia de El Loa, II Región de Antofagasta, inscritos a nombre del Fisco, en mayor cabida, a Fs. 34 Nº 28, Registro de Propiedad de 1933, Conservador de Bienes Raíces de El Loa - Calama, Plano Nº II-3-5628-C.R.
+I.- Otórgase en concesión gratuita a la Comunidad Atacameña de Coyo, RUT Nº 72.676.800-5, los inmuebles fiscales, signados como Lotes A y B, ubicados en el lugar denominado Campos de Pastoreo de Yamala-Baltinache, comuna de San Pedro de Atacama, provincia de El Loa, II Región de Antofagasta, inscritos a nombre del Fisco, en mayor cabida, a Fs. 34 Nº 28, Registro de Propiedad de 1933, Conservador de Bienes Raíces de El Loa - Calama, Plano Nº II-3-5628-C.R.
 Deslindes:
 Lote A: (superficie de 14,50 há.) Rol SII Nº 3560-86.
 Noreste : Terrenos fiscales vacuos, separado por
