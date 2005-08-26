@@ -1,0 +1,4 @@
+1º.- Modifícase la parte dispositiva del decreto (exento) Nº 240, de fecha 9 de mayo de 2005, en el sentido que la Comunidad Atacameña de Coyo tiene el RUT Nº 72.676.800-5.
+2º.- Otórgase un nuevo plazo de treinta (30) días para que el Secretario Regional Ministerial de Bienes Nacionales de la II Región de Antofagasta conjuntamente con el representante legal de la Comunidad Atacameña de Coyo suscriban el contrato de concesión, contado desde la fecha de publicación del presente decreto de modificación en el Diario Oficial. Dicho contrato será redactado por la División Jurídica del Ministerio de Bienes Nacionales.
+3º.- Una vez tramitado el presente decreto, sus antecedentes deberán pasar a la División Jurídica, para los fines legales que correspondan.
+4º.- El presente decreto formará parte integrante del que se modifica para todos los efectos legales, el que se mantendrá vigente en todo lo demás.
