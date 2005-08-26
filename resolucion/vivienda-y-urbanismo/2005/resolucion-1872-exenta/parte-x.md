@@ -62,7 +62,8 @@ Mayor monto
 promedio aportes
 de Terceros 20
 Lugar de recepción de nuevos antecedentes:
-SERVIU: Bellavista Nº 168, entrepiso, Valparaíso. Delegación de Quillota: San Martín Nº 50, Quillota.
+SERVIU: Bellavista Nº 168, entrepiso, Valparaíso.
+Delegación de Quillota: San Martín Nº 50, Quillota.
 Delegación San Antonio: Hasta las 14:00 hrs
 Barros Luco Nº 1490,
 San Antonio.
@@ -121,7 +122,7 @@ en Llamado
 anterior
 Lugar de recepción de nuevos antecedentes: Depto. Técnico- Sub Depto.-Estudios y Proyectos SERVIU Región del Bío Bío Rengo Nº 476 -3er Piso Fecha: 08 de Junio Hasta las 16:00 hrs.
 Lugar de postulación: Depto. Operaciones Habitacionales SERVIU Región del Bío Bío O'Higgins Nº 510- Concepción Hasta las 17:00 hrs.
-IX 543 Vulnerabilidad 25 656.260 UF
+IX 543 Vulnerabilidad 25 656.332 UF
 Habilitación Social 25
 Condición de Pobreza 10
 Menor monto 20
