@@ -1,0 +1,4 @@
+Artículo 13º.- La Sección Turismo deberá determinar un listado de los corredores de propiedades que utilizarán los bienes nacionales de uso público y dispondrá su ubicación.
+Los corredores de propiedades que asistan a los cursos de capacitación anual, tendrán prioridad en la elección de los espacios para la instalación de sus módulos.
+Será causal de caducidad del permiso la circunstancia de que alguno de los solicitantes utilice un espacio diverso al que le ha sido asignado o utilice al efecto las vías públicas.
+Los corredores de propiedades, sus colaboradores y dependientes deberán circunscribir su acción comercial y propagandística, al espacio asignado para su módulo, quedando expresamente prohibido hacer propaganda a la orilla de la carretera, el que así lo hiciere será sancionado de conformidad a lo dispuesto en el artículo 17º de esta ordenanza.
