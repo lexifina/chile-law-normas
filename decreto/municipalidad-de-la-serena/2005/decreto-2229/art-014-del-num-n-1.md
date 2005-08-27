@@ -1,0 +1,1 @@
+Artículo 14º.- Las actividades realizadas en los módulos deberán ser fiscalizadas por el personal de la Sección Turismo y la Sección Patentes Comerciales, quienes deberán cautelar el cumplimiento de las normas de la presente ordenanza y, en especial, deberán velar por el buen trato que se debe dar al turista.
