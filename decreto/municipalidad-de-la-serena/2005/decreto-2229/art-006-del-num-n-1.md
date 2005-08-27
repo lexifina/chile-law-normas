@@ -1,0 +1,1 @@
+Artículo 6º.- Una vez acompañados los documentos exigidos por la Sección Patentes Comerciales, ésta solicitará a la Sección Turismo, el informe a que hace referencia el artículo 4º de esta ordenanza, sin el cual no podrá otorgarse la patente. Con el informe favorable, se otorgará la patente respectiva, previo pago de los derechos municipales.

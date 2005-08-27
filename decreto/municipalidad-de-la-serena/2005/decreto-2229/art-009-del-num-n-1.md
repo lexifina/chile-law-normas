@@ -1,0 +1,1 @@
+Artículo 9º.- Para mantener su registro de autorización, los corredores de propiedades deberán pagar regularmente los impuestos correspondientes y participar de los cursos de capacitación que otorga el Municipio en conjunto con otros servicios competentes.
