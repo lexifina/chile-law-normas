@@ -1,0 +1,2 @@
+Artículo 18º.- Los corredores de propiedades, en ejercicio de su actividad, deberán conservar en todo momento una actitud respetuosa con toda persona que concurra a los módulos de arrendamiento.
+Serán sancionados con la caducidad de la patente comercial por lo que resta del período y no renovación durante el período estival inmediatamente posterior, al corredor de propiedades que fuere sindicado de agredir de obra o de palabra a algún turista, a sus propios colegas, e inspectores municipales.
