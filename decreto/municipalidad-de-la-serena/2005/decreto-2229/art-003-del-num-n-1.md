@@ -1,0 +1,1 @@
+Artículo 3º.- Se prohíbe la práctica de actividades de promoción de arriendo de casas, cabañas, departamentos y similares, para alojamiento de turistas en temporada de verano, en vías o caminos públicos o en cualquier bien nacional de uso público que, encontrándose dentro de los límites comunales, no esté especialmente habilitado por esta Municipalidad para tales efectos.
