@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Jorge Font Carmona, RUN 8.975.699- 5, en el cargo de Director del Servicio de Salud Iquique, en grado 2º EUS. y con 55% de asignación de alta dirección pública fijada mediante decreto supremo Nº 578 del Ministerio de Hacienda, del 10 de mayo de 2005, en calidad de titular, a contar del 28 de junio de 2005.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente a los Item 21-01- 001-001-02, 21-01-001-003-02 y 21-01-001-013-01 del Presupuesto del Servicio de Salud Iquique.
