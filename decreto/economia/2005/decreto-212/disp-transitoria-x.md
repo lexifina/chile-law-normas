@@ -1,0 +1,1 @@
+Artículo transitorio.- El primer período calificatorio que se evalúe en el Servicio Nacional del Consumidor, de acuerdo a las normas que se modifican por el presente decreto, incluirá, complementariamente, los meses de septiembre y octubre que le precedan, cuya evaluación se añadirá al primer informe de desempeño a que se refiere el artículo 10 permanente.
