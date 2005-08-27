@@ -1,0 +1,1 @@
+Artículo 7º.- Toda persona natural o jurídica, que se disponga realizar la actividad de corretaje de propiedades a que se refiere el artículo 1º de la ley, deberá estar registrada y/o autorizada por la ilustre Municipalidad de La Serena.

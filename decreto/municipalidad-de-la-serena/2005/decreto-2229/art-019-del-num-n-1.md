@@ -1,0 +1,1 @@
+Artículo 19º.- Corresponderá a Carabineros de Chile e Inspectores Municipales, controlar el cumplimiento de las disposiciones contenidas en la presente Ordenanza y notificar su infracción a los Juzgados de Policía Local de La Serena.

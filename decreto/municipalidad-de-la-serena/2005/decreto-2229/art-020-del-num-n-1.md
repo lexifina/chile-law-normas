@@ -1,0 +1,1 @@
+Artículo 20º.- Derógase la Ordenanza para el Otorgamiento de Permisos de Ocupación de Módulos de Arriendo de Casas Particulares, aprobada mediante decreto alcaldicio Nº 7/02 de fecha 2 de enero de 2002.
