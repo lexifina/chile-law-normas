@@ -1,0 +1,8 @@
+Primero: Agréganse los siguientes artículos segundo
+y tercero nuevos, pasando el actual artículo segundo a
+ser cuarto y así sucesivamente hasta el nuevo artículo
+vigésimo cuarto:
+Artículo 2º: El período objeto de calificación comprenderá doce meses de desempeño funcionario, desde el primero de marzo hasta el último día calendario del mes de febrero del año siguiente. El proceso de calificaciones deberá iniciarse el primero de marzo y quedar terminado a más tardar el 31 de mayo de cada año. La calificación sólo podrá considerar la actividad desarrollada por el funcionario durante el respectivo período de calificaciones.
+Artículo 3º: La inscripción de los funcionarios propuestos como candidatos a representantes del personal de cada estamento deberá efectuarse por escrito dentro de los cinco primeros días hábiles del mes de marzo, ante el jefe de la unidad encargada de personal o quien haga sus veces, con la constancia de la propuesta y aceptación del funcionario propuesto y la unidad en la que presta servicios.
+Vencido el plazo de inscripción, el jefe de la unidad encargada de personal o quien haga sus veces, confeccionará listas por estamento con los nombres de los funcionarios propuestos, indicando la oficina en que trabajan, y los remitirá a todas las dependencias de la institución, por la vía más rápida y en número suficiente para su debida publicidad.
+El Jefe Superior del Servicio convocará a elección de los representantes del personal en una fecha comprendida dentro de los quince primeros días hábiles del mes de marzo, con sujeción en lo que corresponda, a los procedimientos establecidos en el artículo Nº 23 del decreto supremo del Ministerio del Interior Nº 1.825 de 1998.
