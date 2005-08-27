@@ -1,1 +1,0 @@
-Artículo 12º: La Secretaría Comunal de Turismo deberá determinar un listado de los permisionarios que utilizarán cada uno de los módulos o ubicaciones. Será causal de caducidad del permiso la circunstancia de que alguno de los solicitantes utilice un módulo diverso al que ha sido asignado o utilice al efecto las vías públicas.
