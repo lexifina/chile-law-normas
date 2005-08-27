@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- Francisco Vidal Salinas, Ministro del Interior.- María Eugenia Wagner Brizzi, Ministro de Hacienda (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Carlos Alvarez Voullieme, Subsecretario de Economía, Fomento y Reconstrucción.
