@@ -1,0 +1,2 @@
+Artículo único: Introdúcese la siguiente modificación al decreto supremo Nº 71, de 1996, del Ministerio del Trabajo y Previsión Social, que aprueba el reglamento para la aplicación de ley Nº 19.404: Sustitúyase el inciso segundo de la letra d) del artículo 10, por el siguiente:
+"La Comisión deberá mantener un registro público actualizado mensualmente de las listas a que se refiere el presente artículo.".
