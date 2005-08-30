@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº 1.017 EXENTO, DE 2004
+Núm. 1.024 exento.- Santiago, 25 de agosto de 2005.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en Informe Técnico (R. Pesq.) Nº 69/2005; por el Consejo Zonal de Pesca de la III y IV Regiones mediante Ord/Z2/Nº 450015005, de fecha 12 de agosto de 2005; por el Consejo Nacional de Pesca mediante carta (CNP) Nº 48 de fecha 25 de agosto de 2005; lo dispuesto en el artículo 32 Nº 8, de la Constitución Política de la República; el DFL Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822 y Nº 19.849; el decreto exento Nº 1.017 de 2004, del Ministerio de Economía, Fomento y Reconstrucción; el DS Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+Que mediante decreto exento Nº 1.017 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, se fijó la cuota global anual de captura para la unidad de pesquería de Langostino amarillo (Cervimunida johni) en el área marítima de la III y IV Regiones, año 2005.
+Que el artículo 26 de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para modificar las cuotas globales anuales de captura.
+Que el informe técnico de la Subsecretaría de Pesca ha recomendado aumentar la cuota global anual de captura de la unidad de pesquería antes señalada.
+Que se ha consultado previamente esta medida de conservación al Consejo Zonal de Pesca de la III y IV Regiones y se ha obtenido la aprobación del Consejo Nacional de Pesca,
+Decreto:
