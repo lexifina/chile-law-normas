@@ -1,0 +1,1 @@
+"Artículo único.- Prorrógase el plazo establecido en el artículo 7º de la ley Nº 19.626, para la construcción del monumento en memoria del cacique Lautaro, por tres años a partir de la publicación de la presente ley.".
