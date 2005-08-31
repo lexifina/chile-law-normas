@@ -1,0 +1,5 @@
+1.- Nómbrase a don Francisco Javier Eduardo Bahamonde Medina, RUN Nº 7.842.950-K, en el cargo de Director Nacional del Servicio Agrícola y Ganadero, grado 3º de la escala única de remuneraciones, a contar del 1º de agosto de 2005.
+2.- Por razones impostergables de buen servicio, el funcionario nombrado precedentemente asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El presente nombramiento otorga el derecho a recibir los beneficios del Estatuto Administrativo, cuando correspondan y la asignación de alta dirección pública, contemplada en la ley Nº 19.882 y autorizada por decreto con fuerza de ley Nº 10, de 2003, del Ministerio de Hacienda, que asciende a un 70% de la suma de las remuneraciones brutas de carácter permanente que le corresponda percibir al señor Bahamonde.
+4.- Declárase que el señor Bahamonde deberá rendir la fianza correspondiente.
+5.- El gasto que irrogue el presente decreto se imputará al presupuesto vigente del Servicio Agrícola y Ganadero.
