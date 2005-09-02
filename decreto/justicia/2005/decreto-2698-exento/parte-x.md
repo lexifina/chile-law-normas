@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Chilemedios", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 30 de marzo y 7 de junio de 2005, otorgadas en la Notaría Pública de Santiago, de doña María Angélica Zagal Cisternas.
