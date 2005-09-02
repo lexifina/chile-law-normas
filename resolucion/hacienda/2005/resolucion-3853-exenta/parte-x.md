@@ -1,0 +1,1 @@
+Prorrógase el período para importar las cuotas de los contingentes arancelarios de azúcar, concedidas en el primer proceso de asignación del presente año, en 30 días hábiles a contar del 1º de octubre de 2005.
