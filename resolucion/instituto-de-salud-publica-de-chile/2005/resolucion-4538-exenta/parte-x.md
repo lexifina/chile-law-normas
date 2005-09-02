@@ -1,0 +1,1 @@
+Prorrógase el plazo establecido en el número 5 de la parte resolutiva de la resolución exenta 547, de 30 de enero de 2004, en veinticuatro meses contados desde la fecha de publicación en el Diario Oficial de la presente resolución.
