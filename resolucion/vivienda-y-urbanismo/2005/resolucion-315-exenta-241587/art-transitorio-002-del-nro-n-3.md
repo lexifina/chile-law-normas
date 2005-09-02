@@ -1,0 +1,1 @@
+Art. 2.- Durante el año 2005, sin necesidad de efectuar llamados a postulación, podrán asignarse los subsidios correspondientes a este Programa, de acuerdo a las disponibilidades presupuestarias, a quienes se hayan inscrito en el Registro regulado por el DS Nº 62 (V. y U.), de 1984, optando por este Programa y reúnan los requisitos exigidos en los Párrafos 3, 4 y 5 del DS Nº 84.
