@@ -1,0 +1,1 @@
+Apruébanse las segundas modificaciones a las Bases Técnicas y Administrativas, del proceso de "Licitación de vías de la ciudad de Antofagasta a servicios de transporte público urbano remunerado de pasajeros prestado con buses.".
