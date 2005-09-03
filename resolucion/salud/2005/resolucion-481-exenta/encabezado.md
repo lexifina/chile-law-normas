@@ -1,0 +1,4 @@
+AUTORIZA FORTIFICACION DE LECHE CON FLUOR EN CONDICIONES QUE INDICA
+Núm. A15/481 exenta.- Santiago, 25 de agosto de 2005.- Visto: Lo dispuesto en los artículos 108 y 109 del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725, de 1967, del Ministerio de Salud; en el decreto supremo Nº 977, de 1996, de este Ministerio; en el Punto 4º de la resolución exenta Nº 393/02, del Ministerio de Salud, y en la resolución Nº 520, de 1996, de la Contraloría General de la República;
+Considerando: Que la fortificación de alimentos incluidos en programas de salud pública quedan excluidos de los límites establecidos a través de la resolución exenta Nº 393/02 y que, consecuente con ello, se excluyeron del listado de nutrientes del Punto Nº 1 de la misma resolución el flúor y el yodo y, Teniendo presente: las facultades que me confieren los artículos 4, letra b) y 6º del decreto ley Nº 2.763, de 1979, dicto la siguiente:
+Resolución:
