@@ -1,0 +1,1 @@
+Apruébanse las bases técnicas y administrativas y sus anexos, que forman parte integrante de esta resolución, sobre "Licitación de vías de la ciudad de Iquique a servicios urbanos de transporte público remunerado de pasajeros prestado con buses".
