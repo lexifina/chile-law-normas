@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA DENOMINADA "PROVISION, INSTALACION Y MANTENCION DE LA SEÑALIZACION VIAL Y DEMARCACIONES DE LA COMUNA DE LO PRADO"
+Lo Prado, 31 de agosto de 2005.- La Alcaldía decretó hoy:
+Núm. 1.186.- Vistos: Las Bases Administrativas y Técnicas Especiales correspondientes a la Propuesta Pública "Provisión, Instalación y Mantención de la Señalización Vial y Demarcaciones de la Comuna de Lo Prado"; el memorándum Nº208 de fecha 12 de agosto de 2005 de Director de Secplac; el memorándum Nº372 de fecha 25 de agosto de 2005 de Dirección de Asesoría Jurídica mediante el cual solicita dictar decreto alcaldicio que ordene publicar la citación licitación en el Portal ChileCompra; el visto bueno anotado por el Sr. Alcalde al margen de este último documento, y Teniendo presente: Las facultades que me confiere la ley Nº18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
