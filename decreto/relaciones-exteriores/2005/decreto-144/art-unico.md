@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno del Japón adoptado por Cambio de Notas de fechas 10 de mayo y 10 de junio de 2005, sobre el Proyecto "Assessment of Carbon in Chilean Forest Ecosystems"; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
