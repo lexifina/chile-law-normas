@@ -1,0 +1,1 @@
+Artículo primero: Reemplázase en ambos incisos del artículo único del decreto supremo de Educación Nº 468 de 1979 la expresión "del Departamento de Cultura y Publicaciones" por "de la División de Administración General".
