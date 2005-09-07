@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo sobre Exención del Requisito de Visa para los Titulares de Pasaportes Diplomáticos y Oficiales, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Socialista de Vietnam el 22 de octubre de 2003; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
