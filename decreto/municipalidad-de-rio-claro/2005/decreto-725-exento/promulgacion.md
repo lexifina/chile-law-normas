@@ -1,0 +1,1 @@
+Anótese y transcríbase el presente decreto a la Cuarta Comisaría de Carabineros de Talca, al Juzgado de Policía Local y a las Direcciones Municipales.- Isabel González González, Alcalde.- Sergio Venegas Contreras, Secretario Municipal.
