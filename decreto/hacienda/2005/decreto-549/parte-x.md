@@ -1,5 +1,4 @@
-1.- Autorízase al Ministro de Hacienda para que, en representación del Gobierno de Chile, contrate con el Banco Internacional de Reconstrucción y Fomento (BIRF), un préstamo hasta por la suma de US$25.130.000.-
-(Veinticinco millones ciento treinta mil dólares de los Estados Unidos de América) o su equivalente en otras monedas, más los intereses y comisiones que correspondan.
+1.- Autorízase al Ministro de Hacienda para que, en representación del Gobierno de Chile, contrate con el Banco Internacional de Reconstrucción y Fomento (BIRF), un préstamo hasta por la suma de US$25.130.000.- (Veinticinco millones ciento treinta mil dólares de los Estados Unidos de América) o su equivalente en otras monedas, más los intereses y comisiones que correspondan.
 2.- El préstamo estará destinado a financiar parcialmente el "Proyecto de Financiamiento de la Educación Terciaria por Resultados" ("Tertiary Education Finance for Results Project").
 3.- El Organismo ejecutor del Programa será el Ministerio de Educación a través de su División de Educación Superior (Desup).
 4.- Las condiciones financieras del préstamo serán las siguientes:
@@ -7,8 +6,8 @@ Monto : Hasta US$25.130.000.
 Amortización : En cuotas semestrales, consecutivas
 y en lo posible iguales, la primera
 de las cuales se pagará el 15 de
-febrero de 2009 y la última el 15 de
-febrero de 2023.
+agosto de 2009 y la última el 15
+de febrero de 2023.
 Período de
 Gracia : No menos de tres y medio años a
 contar de la fecha de firma del
