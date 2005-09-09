@@ -1,7 +1,8 @@
 Determínase los siguientes límites de gastos electorales para los candidatos a presidente, senador y diputado, con motivo de las elecciones presidencial y parlamentarias a efectuarse el día domingo 11 de diciembre 2005:
-* ELECCION PRESIDENCIAL Límite en pesos
+. ELECCION PRESIDENCIAL Límite en pesos
 4.292.165.204
-* ELECCION SENATORIAL
+Tratándose de la situación prevista en el inciso 1º del artículo 26 de la Constitución Política de la República, el límite de gastos para ésta será de $1.430.721.735.
+. ELECCION SENATORIAL
 Circunscripción
 Región Senatorial Límite en pesos
 Segunda Región
@@ -27,7 +28,7 @@ Duodécima Región
 de Magallanes y
 de la Antártica
 Chilena Décima Novena 123.453.475
-* ELECCION DIPUTADOS
+. ELECCION DIPUTADOS
 Región Distrito Límite en pesos
 Primera Región de
 Tarapacá 01 84.953.007
@@ -94,7 +95,8 @@ de Santiago 31 124.030.307
 Sexta Región del
 Libertador Bernardo
 O'Higgins 32 83.330.833
-Sexta Región del Libertador
+Sexta Región del
+Libertador
 Bernardo O'Higgins 33 98.588.206
 Sexta Región del
 Libertador Bernardo
