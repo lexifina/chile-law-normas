@@ -1,0 +1,1 @@
+Artículo 30 E.- Cuando el número de varones declarados aptos exceda la cantidad de contingente a que se refiere el artículo 20, se realizará un segundo sorteo público, denominado sorteo final, el que, con exclusión de los voluntarios aptos, determinará quiénes de entre ellos cumplirán con el servicio militar.
