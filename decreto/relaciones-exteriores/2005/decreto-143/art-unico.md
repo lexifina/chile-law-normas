@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Marco de la Organización Mundial de la Salud para el Control del Tabaco, adoptado el 21 de mayo de 2003; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
