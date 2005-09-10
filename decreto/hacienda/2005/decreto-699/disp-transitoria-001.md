@@ -1,0 +1,1 @@
+Artículo primero.- Mientras no se haya concluido el proceso de licitación de la administración del Fondo, los aportes señalados en el inciso primero del artículo 1º del presente reglamento se integrarán a la partida presupuestaria Tesoro Público, según lo determine la Dirección de Presupuestos.
