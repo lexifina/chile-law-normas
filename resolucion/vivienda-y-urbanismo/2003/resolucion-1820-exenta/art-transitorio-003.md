@@ -1,0 +1,1 @@
+Artículo 3° Transitorio: Durante el año 2005 el proceso de selección de proyectos efectuado por las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, tendrá como fecha de cierre el día 30 de Septiembre del 2005.
