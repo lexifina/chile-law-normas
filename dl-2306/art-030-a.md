@@ -1,0 +1,1 @@
+Artículo 30 A.- La lista de llamados para el cumplimiento del servicio militar estará conformada por los varones que determine el sorteo general y por aquellas personas que tengan la calidad de voluntarias según lo dispone el artículo 29 A.

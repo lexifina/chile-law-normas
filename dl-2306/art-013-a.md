@@ -1,0 +1,1 @@
+Artículo 13 A.- El cumplimiento de las obligaciones que impone este decreto ley se acreditará con el documento de situación militar expedido por el Cantón de Reclutamiento correspondiente, en la forma que determine el reglamento.
