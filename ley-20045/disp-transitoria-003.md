@@ -1,0 +1,1 @@
+Artículo tercero.- Las disposiciones de esta ley entrarán en vigencia para el proceso de reclutamiento y selección siguiente al de la fecha de su publicación, con excepción de las normas de los Capítulos I y II del Título Cuarto, las que entrarán en vigor para el proceso correspondiente al año 2005.
