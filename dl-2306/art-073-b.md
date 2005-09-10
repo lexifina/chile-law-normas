@@ -1,0 +1,2 @@
+Artículo 73 B.- El que, con el propósito de ser eximido o excluido del servicio militar obligatorio, hiciere uso de documento o certificado falso, será sancionado en conformidad con lo dispuesto en los párrafos 4, 5 y 6 del Título IV del Libro II del Código Penal.
+El que emitiere el mencionado documento o certificado falso será sancionado de acuerdo con las normas penales señaladas, y si fuere militar, en conformidad con lo dispuesto en el Título X del Libro III del Código de Justicia Militar.

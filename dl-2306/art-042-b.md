@@ -1,0 +1,1 @@
+Artículo 42 B.- Se asegura a las personas que se encuentren cumpliendo el servicio militar obligatorio el efectivo ejercicio del conducto regular, teniendo siempre derecho a ser oídas por la autoridad militar a cargo de la unidad o dependencia en que se desempeñen, con objeto de hacer presente cualquier situación de su interés.
