@@ -1,0 +1,1 @@
+Artículo 42 A.- Durante la realización del servicio militar obligatorio, los soldados conscriptos estarán obligados a dar cumplimiento a las órdenes que impartan los superiores y a las prescripciones y mandatos que constituyen la base fundamental del servicio, y deberán observar un comportamiento honorable compatible con esa carga pública.
