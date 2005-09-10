@@ -1,0 +1,1 @@
+Artículo primero.- Las causas que se encuentren en tramitación por delitos que actualmente contempla el decreto ley Nº 2.306, de 1978, continuarán substanciándose por los tribunales militares conforme al procedimiento previsto en dicho cuerpo legal.
