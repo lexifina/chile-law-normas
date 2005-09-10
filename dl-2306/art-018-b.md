@@ -1,0 +1,1 @@
+Artículo 18 B.- El Presidente de la República podrá ordenar a la Dirección General la actualización parcial o total de los datos contenidos en el Registro Militar respecto de las personas que hubiesen cumplido entre 20 y 45 años de edad.
