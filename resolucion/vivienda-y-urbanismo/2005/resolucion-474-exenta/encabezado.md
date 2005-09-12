@@ -1,0 +1,3 @@
+LLAMA A POSTULACION SEGUNDO LLAMADO AÑO 2005 A SUBSIDIO HABITACIONAL VIVIENDAS PROGRESIVAS
+Núm. 474 exenta.- Antofagasta, 31 de agosto de 2005.- Vistos: la resolución exenta Nº253 (V y U) de 1997, publicada en el Diario Oficial de 17 de febrero de 1997 y sus modificaciones posteriores; lo establecido en el decreto supremo Nº140 (V y U) de 1990 y sus modificaciones posteriores; la circular Nº1.160 de 2003 de la Subsecretaría de Vivienda y Urbanismo; la asignación presupuestaria ítem 021 del presupuesto ministerial año 2005; lo establecido en el decreto Nº397 (V y U) de 1976 Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; mi calidad de Secretario Regional Ministerial de Vivienda y Urbanismo II Región,
+Resuelvo:
