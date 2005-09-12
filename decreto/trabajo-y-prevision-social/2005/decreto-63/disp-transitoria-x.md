@@ -1,0 +1,1 @@
+Artículo Transitorio.- En tanto no se dicte la Guía Técnica a que se refiere el artículo 14º, deberán utilizarse otras metodologías que permitan evaluar los riesgos a la salud o a las condiciones físicas de los trabajadores considerando, a lo menos, los criterios indicados en el artículo 13º del presente Reglamento.
