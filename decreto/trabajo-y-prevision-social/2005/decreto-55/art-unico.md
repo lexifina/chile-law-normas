@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el Reglamento del Servicio de Bienestar de la Superintendencia de Servicios Sanitarios, aprobado por D.S. Nº 18 de 1999, del siguiente modo:
+Agréguese al artículo 9º, el siguiente inciso final:
+"Igualmente, podrá el Servicio de Bienestar contratar y financiar con cargo a sus propios recursos, de acuerdo a sus disponibilidades presupuestarias, seguros de vida para sus afiliados y seguros de salud para solventar los gastos de salud de sus afiliados y/o sus cargas familiares no cubiertos por los sistemas de salud previsional, sin perjuicio que los propios beneficiarios puedan concurrir a sufragar dichos seguros".
