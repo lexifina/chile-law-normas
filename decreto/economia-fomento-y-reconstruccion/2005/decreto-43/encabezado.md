@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 290 DE 1993. DEJA SIN EFECTO DECRETO QUE INDICA
+Núm. 43.- Santiago, 19 de enero de 2005.- Visto: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 10.336; los D.S. Nº 290 de 1993, Nº 604 de 1994, Nº 257 de 2001, Nº 165 de 2002, Nº 67 y Nº 164, ambos de 2003, y Nº 213 de 2004, sin tramitar, todos del Ministerio de Economía, Fomento y Reconstrucción.
+Decreto:
