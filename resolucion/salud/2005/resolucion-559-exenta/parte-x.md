@@ -1,0 +1,3 @@
+1º.- Prohíbese, dentro de la Región de Magallanes y Antártica Chilena, la venta, uso y tenencia de todo tipo de material empleado para elevar volantines, sea éste algodón, plástico, metal o cualquier otro, al cual se haya adherido algún elemento o compuesto abrasivo o cortante, cualquiera que sea la naturaleza del mismo.
+2º.- Previénese que el incumplimiento de lo dispuesto en el número anterior será sancionado en conformidad al Libro X del Código Sanitario, sin perjuicio de poder practicarse el decomiso de tales sustancias y productos.
+3º.- Establécese que los funcionarios del Departamento de Acción Sanitaria de esta Seremi quedan facultados para proceder al decomiso de este tipo de producto, sin perjuicio de lo establecido precedentemente.
