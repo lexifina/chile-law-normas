@@ -1,0 +1,1 @@
+Nómbrase, a contar desde la fecha de total tramitación del presente decreto y por el plazo de cinco años, a doña Gladys Raquel Camposano Echegaray, cédula nacional de identidad Nº 2.127.736-3, en el cargo de Abogado integrante del Tribunal de Contratación Pública, creado por el artículo 22 de la ley Nº 19.886, en calidad de suplente.
