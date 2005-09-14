@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, otorgada a la empresa Telefónica Móviles Chile S.A., R.U.T. Nº87.845.500-2, con domicilio en Avda. El Bosque Sur Nº90, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria de servicio público de telefonía móvil en las bandas de frecuencias 1.865 - 1.870 MHz; 1.885 - 1.895 MHz; 1.945 - 1.950 MHz. y 1.965 - 1.975 MHz, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar las coordenadas de la estación que fue autorizada mediante decreto supremo que se señala, del Ministerio de Transportes y Telecomunicaciones, quedando como se indica a continuación:
+VER DIARIO OFICIAL DE 14.09.2005, PÁGINA 13.
+2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
