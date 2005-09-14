@@ -1,0 +1,3 @@
+MODIFICA D.S. Nº 236, DE 2002, QUE APROBO BASES GENERALES REGLAMENTARIAS DE CONTRATACION DE OBRAS PARA LOS SERVICIOS DE VIVIENDA Y URBANIZACION, EN LO RELATIVO A APORTES DE FINANCIAMIENTO REEMBOLSABLES
+Núm. 138.- Santiago, 4 de agosto de 2005.- Visto: El D.S. Nº 236 (V. y U.), de 2002, que aprobó las "Bases Generales Reglamentarias de Contratación de Obras para los Servicios de Vivienda y Urbanización"; el D.L. Nº 1.305 de 1975; la ley Nº 16.391, en especial lo previsto en el inciso cuarto de su artículo 21, y las facultades que me confiere el número 8º del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
