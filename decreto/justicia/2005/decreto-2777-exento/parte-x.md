@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Adultos Mayores de las FF.AA. (R), Temaukel", con domicilio en la provincia de Concepción, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de junio de 2004 y 11 de enero de 2005, otorgada en las Notarías Públicas de Talcahuano, de don Ernesto Valenzuela Norambuena, la primera, y de Concepción, de don Mario Patricio Aburto Contardo, la segunda.
