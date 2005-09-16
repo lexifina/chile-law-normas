@@ -1,0 +1,4 @@
+1.- Acéptanse las siguientes declaraciones de candidaturas a Presidente de la República, por cumplir los requisitos constitucionales y legales:
+Sebastián Piñera Echenique Renovación Nacional Michelle Bachelet Jeria Partido Socialista de Chile Joaquín Lavín Infante Unión Demócrata Independiente Tomás Hirsch Goldschmidt Partido Humanista 2.- Recházase la declaración de candidatura a Presidente de la República del señor Aucán Huilcamán Paillama por la siguiente causal:
+- Incumplimiento al artículo 13º de la ley Nº 18.700, ya que, de las 39.100 firmas de ciudadanos indicadas por sus declarantes como patrocinios, sólo aparecen suscritas ante Notario Público 1.399, no alcanzando el mínimo legal requerido por resolución O - Nº 6.682, de fecha 11 de abril de 2005, del Servicio Electoral, que establece un número no inferior a 35.171 patrocinios ciudadanos.
+3.- Inscríbanse las candidaturas aceptadas en el número 1.- de esta resolución en el Registro Especial de Candidatos.
