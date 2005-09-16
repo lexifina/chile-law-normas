@@ -1,0 +1,1 @@
+Compleméntase la resolución exenta Nº 293, ya individualizada, en el sentido que para este proceso de selección de subsidios correspondientes al Programa de Mejoramiento de la Vivienda Familiar y su Entorno que regula el DS Nº 84 (V. y U.), de 2005, no será exigible el requisito de antigüedad de la vivienda.
