@@ -5,8 +5,7 @@ Asimismo, adecúanse las coordenadas de los puntos, en los sectores que se indic
 REEMPLAZO DE CARTAS DE REFERENCIA Y ADECUACION DE COORDENADAS GEOGRAFICAS DE LAS AREAS APROPIADAS PARA EL EJERCICIO DE LA ACUICULTURA EN LOS SECTORES QUE SE INDICAN:
 3.1.-AREA: Golfo de Ancud - Isla Mechuque a Isla Chaulinec (Plano Nº 15 - B).
 Carta de referencia vigente:
-Carta SHOA Nº 7390, escala 1:50.000, 1ª ed.
-Diciembre 1999, Datum WGS-84.
+Carta SHOA Nº 7390, escala 1:50.000, 1ª ed. Diciembre 1999, Datum WGS-84.
 Cartas y planos de referencia anteriores:
 Carta SHOA Nº 709: Golfo de Ancud:, escala 1:150.000, 1ª ed. 1951, Datum Local (Plano Nº 15).
 Plano Plano Nº 24, Ba. Pilcomayo: Carta SHOA Nº 721, escala 1:10.000, 1ª ed. 1969, Datum Local.
@@ -526,21 +525,21 @@ Carta SHOA Nº 710, escala 1:60.000, 4ª ed. 1952, Datum Local.
 Sector: Fondeadero Hueldén
 PUNTO LATITUD S. LONGITUD W.
 1 41° 55' 07,00" 73° 31' 02,12"
-2 41° 55' 07,00" 73° 30' 53,71"
-3 41° 55' 30,68" 73° 30' 58,94"
-4 41° 56' 09,48" 73° 31' 42,52"
-5 41° 55' 57,67" 73° 32' 37,30"
-6 41° 56' 02,51" 73° 33' 00,00"
-7 41° 56' 34,00" 73° 32' 32,84"
-8 41° 56' 38,57" 73° 32' 50,73"
-9 41° 56' 35,80" 73° 33' 31,82"
+2 41° 55' 07,00" 73° 30' 52,88"
+3 41° 55' 33,17" 73° 30' 57,20"
+4 41° 56' 11,40" 73° 31' 41,70"
+5 41° 55' 58,30" 73° 32' 37,60"
+6 41° 56' 00,80" 73° 33' 00,50"
+7 41° 56' 34,60" 73° 32' 33,20"
+8 41° 56' 37,70" 73° 32' 55,00"
+9 41° 56' 37,70" 73° 33' 32,40"
 Fondeadero: Radio de Borneo 1,5 Cables
-A 41° 55' 57,67" 73° 32' 48,26"
+A 41° 55' 58,00" 73° 32' 49,50"
 Sector: Península Guapilinao.
 PUNTO LATITUD S. LONGITUD W.
-1 41° 57' 55,16" 73° 32' 50,73"
-2 41° 57' 20,20" 73° 32' 50,31"
-3 41° 57' 11,96" 73° 32' 12,84"
+1 41° 57' 56,80" 73° 32' 55,00"
+2 41° 57' 20,50" 73° 32' 55,00"
+3 41° 57' 11,20" 73° 32' 11,20"
 Sector: Río Metrequén
 PUNTO LATITUD S. LONGITUD W.
 1 41° 57' 36,15" 73° 31' 32,75"
@@ -552,14 +551,14 @@ Carta de referencia vigente:
 Carta SHOA. N° 710, escala 1:20.000, 4ª ed. 1952, Datum Local.
 Sector: Bahía Linao
 PUNTO LATITUD S. LONGITUD W.
-1 41° 56' 37,62" 73° 33' 27,56"
-2 41° 56' 37,62" 73° 32' 53,19"
-3 41° 56' 42,00" 73° 32' 53,19"
-4 41° 56' 50,77" 73° 33' 30,00"
-5 41° 56' 58,70" 73° 33' 33,59"
-6 41° 57' 28,92" 73° 33' 23,11"
-7 41° 57' 23,22" 73° 32' 53,19"
-8 41° 58' 01,00" 73° 32' 53,19"
+1 41° 56' 37,60" 73° 33' 27,70"
+2 41° 56' 37,60" 73° 32' 53,20"
+3 41° 56' 41,70" 73° 32' 53,20"
+4 41° 56' 50,50" 73° 33' 30,00"
+5 41° 56' 00,15" 73° 33' 34,05"
+6 41° 57' 26,80" 73° 33' 22,50"
+7 41° 57' 23,50" 73° 32' 53,20"
+8 41° 58' 01,15" 73° 32' 53,20"
 Fondeadero: Radio de Borneo 2,8 Cables
-A 41° 57' 14,34" 73° 33' 33,13"
+A 41° 57' 14,81" 73° 33' 33,30"
 4.- Déjase sin efecto: Decreto Nº 343 de 2003, devuelto con oficio de la Contraloría General de la República Nº 57712 de fecha 16 Dic. 2003.
