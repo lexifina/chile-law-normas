@@ -1,0 +1,4 @@
+ESTABLECE CARACTERISTICAS Y DEMAS CONDICIONES DE CERTIFICADO Y SELLO DE BOMBA INYECTORA DE BUSES CON MOTOR DIESEL
+Núm. 3.859 exenta.- Santiago, 12 de septiembre de 2005.- Visto: La ley Nº 18.059; el artículo 3º de la ley 18.696, el decreto supremo Nº 24, de 1989, del Ministerio de Transportes y Telecomunicaciones, la resolución Nº 15, de 1992, modificada por la resolución Nº 61, de 2003, ambas del citado Ministerio, y las demás normas que resulten aplicables.
+Considerando: Que corresponde a la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en adelante, la Secretaría Regional, de conformidad con la resolución Nº 15, de 1992, citada en el Visto, el determinar el tipo de certificado y sellos que los Talleres o Entidades Autorizadas deberán extender y colocar respectivamente, dentro del proceso de certificación de la bomba inyectora de los buses con motor diesel.
+Resuelvo:
