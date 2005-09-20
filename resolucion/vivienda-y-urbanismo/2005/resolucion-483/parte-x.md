@@ -1,0 +1,1 @@
+Limítase a los postulantes residentes en la comuna de Viña del Mar de la V Región de Valparaíso la participación en el proceso de selección para la asignación de 240 Viviendas Sociales Dinámicas Sin Deuda ubicadas en la comuna de Viña del Mar.
