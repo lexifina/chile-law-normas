@@ -1,4 +1,5 @@
-Artículo 43.- Para los efectos de determinar los usos de suelo que se establecen en esta Ordenanza, la comuna de Vitacura se divide en: 10 zonas de uso del suelo, signadas con las siglas U-V (uso vivienda); U-PVEV (Uso preferente vivienda y equipamiento vecinal, U-PVO (uso preferente vivienda y oficinas), U-POC (uso preferente oficina y comercio), U-PC (uso preferente comercio), U-Ee1 (uso equipamiento especial Nº1), U-Ee2 (uso equipamiento especial Nº 2), U-Ee3 (uso equipamiento especial Nº 3), U-e4 (uso equipamiento especial Nº 4), U-AVPC (uso área verde pública comunal). Cada una de estas zonas está delimitada en el plano PRCV-93 lámina 2 sobre uso de suelo, el que se complementa con la presente Ordenanza. Para cada una de estas zonas, se señalan los usos de suelo permitidos o restringidos, en escala vecinal, comunal y metropolitana, con las condiciones que en cada caso se indican. Los usos del suelo no incluidos se entenderán prohibidos. Los usos o destinos que se permiten en la diferentes zonas de uso del suelo en que se divide la comuna son los que se indican en los cuadros siguientes, y deberán cumplir con las condiciones que se fijan en esta Ordenanza y de acuerdo a los niveles de desarrollo que se complementan con la Política Nacional de Desarrollo Urbano y la Ordenanza del Plan Regulador Metropolitano de Santiago, para cada una de ellas, considerando en los cuadros la siguiente simbología:
+Artículo 43.- Para los efectos de determinar los usos de suelo que se establecen en esta Ordenanza, la comuna de Vitacura se divide en: 10 zonas de uso del suelo, signadas con las siglas U-V (uso vivienda); U-PVEV (Uso preferente vivienda y equipamiento vecinal, U-PVO (uso preferente vivienda y oficinas), U-POC (uso preferente oficina y comercio), U-PC (uso preferente comercio), U-Ee1 (uso equipamiento especial Nº1), U-Ee2 (uso equipamiento especial Nº 2), U-Ee3 (uso equipamiento especial Nº 3), U-e4 (uso equipamiento especial Nº 4), U-AVPC (uso área verde pública comunal). Cada una de estas zonas está delimitada en el plano PRCV-93 lámina 2 sobre uso de suelo, el que se complementa con la presente Ordenanza.
+Para cada una de estas zonas, se señalan los usos de suelo permitidos o restringidos, en escala vecinal, comunal y metropolitana, con las condiciones que en cada caso se indican. Los usos del suelo no incluidos se entenderán prohibidos. Los usos o destinos que se permiten en la diferentes zonas de uso del suelo en que se divide la comuna son los que se indican en los cuadros siguientes, y deberán cumplir con las condiciones que se fijan en esta Ordenanza y de acuerdo a los niveles de desarrollo que se complementan con la Política Nacional de Desarrollo Urbano y la Ordenanza del Plan Regulador Metropolitano de Santiago, para cada una de ellas, considerando en los cuadros la siguiente simbología:
 0 = Uso Permitido
 - = Uso Prohibido
 S.R. = Sin Restricción
@@ -34,7 +35,8 @@ Pública
 Seguridad Cuarteles Comisarías Retenes
 Tenencias
 Bomberos
-El equipamiento comunal, está constituido por los terrenos y edificios destinados a complementar las funciones urbanas básicas, según se establece en la Ordenanza del Plan Regulador Metropolitano de Santiago. En el territorio Comunal de establecen los siguientes
+El equipamiento comunal, está constituido por los terrenos y edificios destinados a complementar las funciones urbanas básicas, según se establece en la Ordenanza del Plan Regulador Metropolitano de Santiago.
+En el territorio Comunal de establecen los siguientes
 a) Equipamiento de Salud
 Clínica Alemana Avda. Vitacura 5951
 Clínica Las Nieves Avda. Sta. María 5950
@@ -125,10 +127,14 @@ Comisaría Nº 37 Puerto Rico 7905
 Tenencia Vitacura Av. Sta. María 5554
 18º Compañía
 de Bomberos Las Hualtatas 7390
-7.- U-Ee2 Uso Equipamiento Especial Nº 2 Parques Metropolitanos
+7.- U-Ee2 Uso Equipamiento Especial Nº 2
+Parques Metropolitanos
 Los usos permitidos para la zona U-Ee2 corresponden a los establecidos en la Ordenanza del Plan Regulador Metropolitano de Santiago, artículo 5.2.2.
-En el territorio Comunal se establecen los siguientes: Parque Metropolitano San Cristóbal Parque del Río Mapocho
-8.- U-Ee3.- Uso Equipamiento Especial Nº 3 Parques Intercomunales Los usos permitidos y condiciones técnicas para la zona U-Ee3 corresponden a los establecidos en la Ordenanza del Plan Regulador Metropolitano de Santiago, artículo 5.2.3.1 y 5.2.3.2.
+En el territorio Comunal se establecen los siguientes:
+Parque Metropolitano San Cristóbal
+Parque del Río Mapocho
+8.- U-Ee3.- Uso Equipamiento Especial Nº 3 Parques Intercomunales
+Los usos permitidos y condiciones técnicas para la zona U-Ee3 corresponden a los establecidos en la Ordenanza del Plan Regulador Metropolitano de Santiago, artículo 5.2.3.1 y 5.2.3.2.
 En el territorio Comunal se establecen los siguientes:
 a) Parques: Parque Naciones Unidas
 Parque Cuauctemoc
@@ -150,4 +156,3 @@ Los usos permitidos para la zona U-Ee4 corresponden a lo establecidos en la Orde
 - Estadio Colegio Santa Ursula Nva. Costanera 4190
 - Club de Oficiales
 del Ejército Gran Vía 9006
--
