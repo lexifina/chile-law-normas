@@ -1,0 +1,6 @@
+DELEGA ATRIBUCIONES Y PODER DE FIRMA EN DIRECTORES REGIONALES Y DEJA SIN EFECTO RESOLUCIONES QUE INDICA
+Núm. 1.467.- Santiago, 30 de junio de 2005.- Visto: Las facultades que me otorga el decreto ley Nº 3.525 de 1980, la ley Nº 18.575 Orgánica Constitucional de Bases Generales de la Administración del Estado y el decreto supremo Nº 80, del 2003, del Ministerio de Minería; el artículo 16, de la ley Nº 10.336, los dictámenes Nº 04881, de 1982, y Nº 58060, de 2004, ambos de la Contraloría General de la República, y
+Considerando:
+1. Que, la desconcentración territorial del Sernageomin se efectúa a través de sus Direcciones Regionales, cuyo Director necesita estar dotado de facultades y poder de firma suficientes para un adecuado ejercicio de las funciones y de la ejecución de las directrices y políticas nacionales del servicio, en el territorio de su jurisdicción.
+2. Que, las facultades que actualmente detentan los referidos Directores Regionales necesitan ser reformuladas con el objeto de atender las crecientes exigencias de que son objeto en su jurisdicción, lo cual trae como consecuencia una mayor y más eficiente gestión de este Servicio, facilitándose, además, nuestra relación con los usuarios en los lugares donde concentran sus actividades las empresas mineras.
+Resuelvo:
