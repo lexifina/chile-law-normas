@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el proyecto del Gobierno de Chile, denominado "Fortalecimiento para el Desarrollo de Políticas Públicas en Juventud", suscrito con fechas 12 y 13 de mayo de 2005; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
