@@ -1,0 +1,1 @@
+Establécese en 15 días corridos el plazo mínimo para comunicar, tanto a la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Décima Región de Los Lagos, como a los usuarios, de parte de los servicios de transporte público de pasajeros, el cambio tarifario a que alude el artículo 41º bis del Reglamento precitado en el Visto.
