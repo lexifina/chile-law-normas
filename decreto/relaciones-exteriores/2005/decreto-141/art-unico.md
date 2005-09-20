@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el Addendum Nº 5 y sus Anexos entre el Gobierno de Chile y la Comunidad Europea al Convenio de Financiación Específico del "Programa Integrado de Gobernabilidad y Descentralización - Región de Coquimbo", suscrito el 26 de mayo de 2005, cúmplanse y publíquese en la forma establecida en la ley Nº 18.158.
