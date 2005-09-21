@@ -1,0 +1,1 @@
+Modifícase el párrafo del decreto de Justicia Nº 85, de 21 de enero de 2004, en el sentido de dejar establecido que don Roberto Andrés Neira Cáceres, RUN Nº 12.561.953-3, Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
