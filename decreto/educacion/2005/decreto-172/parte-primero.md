@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, por el período legal de tres años, a contar de la total tramitación de presente decreto, en el Consejo Superior de Ciencia, de la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt), a don Alejandro Eduardo Maass Sepúlveda, en la vacante dejada por expiración del plazo de nombramiento de don Patricio Luis Felmer Aichelle.
