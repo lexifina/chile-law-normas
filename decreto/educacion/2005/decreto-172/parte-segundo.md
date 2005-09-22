@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, por el período legal de tres años, a contar de la total tramitación de presente decreto, en el Consejo Superior de Ciencia, de la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt), a don Juan Alberto Correa Maldonado, en la vacante dejada por expiración del plazo de nombramiento de don Pablo Angel Marquet Iturriaga.
