@@ -1,0 +1,1 @@
+Artículo primero: Integra, a contar de esta fecha y por el plazo legal de cuatro años, el Consejo de Calificación Cinematográfica doña María Soledad Rivas Charme (RUT Nº 7.930.533-2), designada por el Consejo Nacional de la Cultura y las Artes.
