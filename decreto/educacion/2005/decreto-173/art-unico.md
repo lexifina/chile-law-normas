@@ -1,0 +1,1 @@
+Artículo único: Desígnase, por el período legal de tres años, a contar de la total tramitación de presente decreto, en el Consejo Superior de Desarrollo Tecnológico, de la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt), a la señora María de la Luz Mora Gil, en la vacante dejada por expiración del plazo de nombramiento de don Germán Antonio Reinhardt Vater.
