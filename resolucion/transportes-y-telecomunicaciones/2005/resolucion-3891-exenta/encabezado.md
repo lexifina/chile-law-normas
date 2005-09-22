@@ -1,0 +1,7 @@
+ESTABLECE NOMINA DE TALLERES AUTORIZADOS PARA LA CERTIFICACION DE BOMBAS INYECTORAS
+Núm. 3.893 exenta.- Santiago, 16 de septiembre de 2005.- Visto: El decreto supremo Nº 24, de 1989, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; lo dispuesto en la resolución Nº 15, de 1992, modificada por la resolución Nº 61, de 2003, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la resolución exenta Nº 1.610, de 24 de diciembre de 2004, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, y las resoluciones exentas Nºs. 3.878, 3.879, 3.880, 3.881, 3.882, 3.883, 3.884, 3.885, 3.886, 3.887, 3.888, 3.889, 3.890, 3.891 y 3.892, todas de 16 de septiembre de 2005 y del mismo origen, que autorizan talleres de certificación de bombas inyectoras y disponen su incorporación a la nomina respectiva; y la demás normativa que resulte aplicable.
+Considerando:
+1.- Que, mediante resolución exenta Nº 1.610/2004, citada en el Visto, se estableció un período de recepción de solicitudes de autorización de talleres de certificación de bombas inyectoras, dentro del cual se presentaron un total de 20 talleres.
+2.- Que, verificados los requisitos establecidos en la resolución Nº 15 de 1992, ya citada, han resultado autorizados un total de 15 talleres, los que se detallan en lo resolutivo del presente acto administrativo.
+3.- Que, debe establecerse la nómina de aquellos talleres que han resultado aprobados en el marco de la convocatoria antes señalada,
+Resuelvo:
