@@ -1,0 +1,6 @@
+1.- Acéptase, a contar del 1 de agosto de 2005, la renuncia no voluntaria presentada por don Rolando Núñez Herrera al cargo de Secretario Ejecutivo de la Comisión Nacional de Riego, acogiéndose a las disposiciones contenidas en el artículo 12º del DL Nº 2.448, de 1978, vigente en virtud del artículo 13º transitorio del texto actual de la ley Nº 18.834 sobre Estatuto Administrativo.
+2.- Nómbrase, a contar del 1 de agosto de 2005, Secretario Ejecutivo de la Comisión Nacional de Riego, grado 2° de la escala única de remuneraciones, a don Nelson Pereira Muñoz.
+3.- El señor Pereira asumirá sus funciones a partir del 1 de agosto del mismo año, sin esperar la total tramitación de este decreto.
+4.- Declárase que el señor Pereira deberá rendir una fianza equivalente a dos años del sueldo que le corresponda.
+5.- El presente nombramiento otorga el derecho a recibir los beneficios del Estatuto Administrativo, cuando correspondan, y la asignación de alta dirección pública, contemplada en la ley Nº 19.882 y autorizada por decreto con fuerza de ley Nº 10, de 2003, del Ministerio de Hacienda, que asciende a un 60% de la suma de las remuneraciones brutas de carácter permanente que le corresponda percibir al señor Pereira.
+6.- La persona designada percibirá las remuneraciones que señala la ley con cargo al presupuesto vigente de la Comisión Nacional de Riego.
