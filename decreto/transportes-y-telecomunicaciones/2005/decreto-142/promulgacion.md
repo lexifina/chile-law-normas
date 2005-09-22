@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese en el Diario Oficial.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jaime Estévez Valencia, Ministro de Transportes y Telecomunicaciones.- Jorge Correa Sutil, Ministro del Interior Subrogante.- Luis Bates Hidalgo, Ministro de Justicia.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Guillermo de la Jara Cárdenas, Subsecretario de Telecomunicaciones Subrogante.
