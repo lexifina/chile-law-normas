@@ -1,0 +1,1 @@
+Modifíquese el domicilio legal de la Municipalidad de Puente Alto, desde calle Balmaceda Nº265 a Avenida Concha y Toro Nº1820 de esta ciudad, lo que será puesto en conocimiento de todos los servicios públicos y entidades con las cuales el Municipio tenga relación. Publíquese en el Diario Oficial, en un diario de circulación nacional, y en el periódico Puente Alto Día.
