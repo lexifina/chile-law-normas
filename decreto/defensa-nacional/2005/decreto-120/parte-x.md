@@ -1,0 +1,1 @@
+1.- Derógase el decreto supremo (Av.) Nº43 de fecha 12 de enero de 1996, por el cual se aprobó el Plano que determina las zonas de protección para el "Aeródromo Chamonate", en la comuna y provincia de Copiapó, Tercera Región, según Plano Nº PP -95-04, escala 1:10.000, y que definió las zonas de protección y restricciones de altura que para el mismo se indican.
