@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Artística de Música Experimental, Matta Trescientos Sesenta y Cinco", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de junio de 2004 y 26 de mayo de 2005, otorgadas en la Notaría Pública de Valparaíso de don Marcos Díaz León.
