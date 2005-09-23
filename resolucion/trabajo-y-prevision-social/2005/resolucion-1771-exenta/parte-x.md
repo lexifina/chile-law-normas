@@ -1,0 +1,3 @@
+Establécese, a contar del 1º de octubre de 2005, una readecuación en la distribución de la jornada de trabajo fijada para el personal de la Secretaría Regional Ministerial del Trabajo y Previsión Social de la Región del Libertador Bernardo O'Higgins, en el sentido de disponer que las 44 horas de su duración semanal se dividirán en dos bloques, el primero con una extensión diaria de 9 horas los días lunes a jueves, y el segundo de 8 horas los días viernes, quedando, en consecuencia, el horario normal de dichos funcionarios de la siguiente forma:
+a) Lunes a jueves: 8:30 a 17:30 horas.
+b) Viernes: 8:30 a 16:30 horas.
