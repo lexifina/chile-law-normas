@@ -38,8 +38,7 @@ producido mediante la técnica de cultivo de tejido in vitro deberá cumplir con
 Certificado Fitosanitario Oficial otorgado por la autoridad fitosanitaria competente del país de origen, en que se consigne como Declaración Adicional, que el material a internar ha sido producido mediante la técnica de cultivo de tejido in vitro. 4.2 Debe venir en envases transparentes, cerrados,
 en condiciones asépticas y que contengan un medio de cultivo estéril. Los envases deben contar con la hermeticidad requerida para asegurar las condiciones fitosanitarias.
 Se aceptará el ingreso de material in vitro sin medio de cultivo cuando el material a importar se hubiere producido en medio líquido, mediante las técnicas de Inmersión Temporal o biorreactores, entre otras, situación que deberá ser consignado en el Certificado Fitosanitario. En esta condición el envío también deberá venir en envases herméticos y asépticos.
-4.3. En el Certificado Fitosanitario deberá
-consignarse además, como Declaración Adicional, que los materiales proceden de plantas madres que han sido analizadas mediante técnicas analíticas adecuadas y encontradas libres de las plagas que se detallan a continuación para cada especie, indicando la técnica utilizada para el diagnóstico de cada organismo:
+4.3. En el Certificado Fitosanitario deberá consignarse además, como Declaración Adicional, que los materiales proceden de plantas madres que han sido analizadas mediante técnicas analíticas adecuadas y encontradas libres de las plagas que se detallan a continuación para cada especie, indicando la técnica utilizada para el diagnóstico de cada organismo:
 FRUTALES:
 Especie Fitopatógenos a Certificar
 Actinidia spp. Sin Declaración Adicional
@@ -81,6 +80,8 @@ Manguifera indica Sin Declaración Adicional
 (Mango)
 Olea europaea Sin Declaración Adicional
 (Olivo)
+Opuntia ficus - indica Sin declaraciones
+Adicionales
 Persea americana Avocado sun blotch viroid
 (Palto) (ASBVd)
 Prunus armeniaca Apricot chlorotic leaf roll
@@ -419,19 +420,13 @@ Nemesia strumosa Vinca spp.
 Nicotiana affinis Wasabia japonica
 (= Eutrema wasabi)
 Pelargonium spp.
-5. En caso de envíos que procedan de países que se
-encuentren libres de alguna de las plagas establecida para la especie, no será necesario cumplir con el número 4.3 para esa plaga y bastará como Declaración Adicional, que la autoridad fitosanitaria competente del país de origen indique en el Certificado Fitosanitario, que dicha plaga no tiene reporte en el país.
-6. El ingreso de aquellas especies no incluidas en la
-presente resolución requerirá, a solicitud del interesado, de la emisión de un permiso de importación, el que se otorgará mediante una resolución exenta específica para el envío. Este ingreso quedará sujeto en lo general, a todo lo establecido en la presente resolución y, en lo específico, a lo que determine el Análisis de Riesgo de Plagas.
-7. Los híbridos interespecíficos no señalados
-expresamente en la presente resolución, y que deriven de especies reguladas en ésta, deberán cumplir con la suma de todas las Declaraciones Adicionales establecidas para cada una de las especies involucradas en el híbrido.
+5. En caso de envíos que procedan de países que se encuentren libres de alguna de las plagas establecida para la especie, no será necesario cumplir con el número 4.3 para esa plaga y bastará como Declaración Adicional, que la autoridad fitosanitaria competente del país de origen indique en el Certificado Fitosanitario, que dicha plaga no tiene reporte en el país.
+6. El ingreso de aquellas especies no incluidas en la presente resolución requerirá, a solicitud del interesado, de la emisión de un permiso de importación, el que se otorgará mediante una resolución exenta específica para el envío. Este ingreso quedará sujeto en lo general, a todo lo establecido en la presente resolución y, en lo específico, a lo que determine el Análisis de Riesgo de Plagas.
+7. Los híbridos interespecíficos no señalados expresamente en la presente resolución, y que deriven de especies reguladas en ésta, deberán cumplir con la suma de todas las Declaraciones Adicionales establecidas para cada una de las especies involucradas en el híbrido.
 Para aquellos híbridos en que al menos una de las especies que lo constituyen no estén contempladas en esta resolución, se procederá conforme al número 6 precedente.
-8. Las especies que requieren Declaración Adicional
-como condición de ingreso, deben cumplir con régimen de Depósito Particular, lugar donde quedará retenido el envío hasta que el Servicio compruebe mediante análisis de laboratorio oficial, la ausencia de las plagas solicitadas como Declaración Adicional.
-9. El Depósito Particular podrá corresponder a un
-laboratorio de cultivo in vitro o a una estructura de confinamiento que cumpla con las condiciones establecidas en los números 5 y 17 de la resolución Nº 3.280 de 1999 de este Servicio, que establece regulaciones para el ingreso de material vegetal con régimen de cuarentena de post-entrada y en los números 37 y 38 de la resolución Nº 2.863 de 2001, que la complementa. En ambos casos y previo al ingreso del material, el recinto deberá ser aprobado por los profesionales de Oficina del Servicio bajo cuya jurisdicción se encuentre el Depósito, quienes una vez autorizado el recinto, emitirán un informe de aprobación. Este documento deberá ser presentado en la Oficina del Servicio del puerto de ingreso, al momento de la inspección.
-10. En el puerto de ingreso el total de la partida,
-incluyendo el material de embalaje, será sometido a una inspección fitosanitaria. En caso de ser aprobada, se procederá de la siguiente forma:
+8. Las especies que requieren Declaración Adicional como condición de ingreso, deben cumplir con régimen de Depósito Particular, lugar donde quedará retenido el envío hasta que el Servicio compruebe mediante análisis de laboratorio oficial, la ausencia de las plagas solicitadas como Declaración Adicional.
+9. El Depósito Particular podrá corresponder a un laboratorio de cultivo in vitro o a una estructura de confinamiento que cumpla con las condiciones establecidas en los números 5 y 17 de la resolución Nº 3.280 de 1999 de este Servicio, que establece regulaciones para el ingreso de material vegetal con régimen de cuarentena de post-entrada y en los números 37 y 38 de la resolución Nº 2.863 de 2001, que la complementa. En ambos casos y previo al ingreso del material, el recinto deberá ser aprobado por los profesionales de Oficina del Servicio bajo cuya jurisdicción se encuentre el Depósito, quienes una vez autorizado el recinto, emitirán un informe de aprobación. Este documento deberá ser presentado en la Oficina del Servicio del puerto de ingreso, al momento de la inspección.
+10. En el puerto de ingreso el total de la partida, incluyendo el material de embalaje, será sometido a una inspección fitosanitaria. En caso de ser aprobada, se procederá de la siguiente forma:
 10.1 Las especies que no tengan Declaración
 Adicional como condición de ingreso, serán
 liberadas por el Servicio, en el puerto de
@@ -456,15 +451,10 @@ corresponder a un profesional del agro o del
 área biológica, con una carrera de 10
 semestres de duración; fono; fax y correo
 electrónico.
-11. El envío deberá ser remitido al Depósito
-Particular debidamente sellado y bajo responsabilidad del importador, debiendo ser abierto solamente en presencia de un inspector del Servicio.
-12. La Oficina del Servicio correspondiente, deberá
-proceder a la recepción del material, para lo cual el importador deberá comunicar el ingreso del material con 24 horas de antelación al arribo del
-envío al país.
-13. Al momento de la recepción en el depósito
-particular, los profesionales de la Oficina del Servicio procederán a captar muestras por especie y variedad/clon, para ser analizadas en el Laboratorio del Servicio, con el propósito de comprobar la ausencia de plagas cuarentenarias.
-14. De no ser posible el muestreo al momento de la
-recepción del envío en el Depósito Particular, por razones de índole operativo, la captación de la muestra podrá aplazarse hasta que se logre las condiciones adecuadas.
+11. El envío deberá ser remitido al Depósito Particular debidamente sellado y bajo responsabilidad del importador, debiendo ser abierto solamente en presencia de un inspector del Servicio.
+12. La Oficina del Servicio correspondiente, deberá proceder a la recepción del material, para lo cual el importador deberá comunicar el ingreso del material con 24 horas de antelación al arribo del envío al país.
+13. Al momento de la recepción en el depósito particular, los profesionales de la Oficina del Servicio procederán a captar muestras por especie y variedad/clon, para ser analizadas en el Laboratorio del Servicio, con el propósito de comprobar la ausencia de plagas cuarentenarias.
+14. De no ser posible el muestreo al momento de la recepción del envío en el Depósito Particular, por razones de índole operativo, la captación de la muestra podrá aplazarse hasta que se logre las condiciones adecuadas.
 Del mismo modo y a solicitud del importador, podrá aplazarse el muestreo cuando la cantidad de material ingresado sea inferior a 100 plántulas por variedad/clon. En este caso se procederá de la siguiente forma, de acuerdo al tipo de Depósito en que se mantenga el envío:
 14.1 Si se trata de un laboratorio, el muestreo
 se realizará al momento del primer repique o multiplicación, o en los subsiguientes requeridos para obtener una muestra representativa para los análisis de
@@ -475,19 +465,17 @@ sellados, junto al resto del envío, hasta
 que las plántulas alcancen el tamaño
 adecuado para ser remitidas al Laboratorio.
 14.2 Si el Depósito Particular corresponde a una
-estructura de confinamiento, el material no deberá multiplicarse y el muestreo se realizará una vez que las plantas se hayan desarrollado de tal forma que permita
+estructura de confinamiento, el material no
+deberá multiplicarse y el muestreo se
+realizará una vez que las plantas se hayan
+desarrollado de tal forma que permita
 extraer parte de la planta como muestra.
-15. El material una vez muestreado deberá permanecer
-en el Depósito Particular a la espera de los resultados de los análisis.
-16. Los envíos que hayan sido muestreados y se
-encuentren cumpliendo régimen de Depósito Particular en un laboratorio, a la espera de los resultados de los análisis, podrán ser traslados, previa autorización del Servicio a una estructura de confinamiento, de acuerdo a lo establecido en el número 9 de la resolución Nº 633/2003.
-17. Si el Depósito Particular corresponde a una
-estructura de confinamiento, ésta deberá ser de uso exclusivo para el envío. Dentro de ella se deberá mantener el material separado e identificado por variedad/clon.
+15. El material una vez muestreado deberá permanecer en el Depósito Particular a la espera de los resultados de los análisis.
+16. Los envíos que hayan sido muestreados y se encuentren cumpliendo régimen de Depósito Particular en un laboratorio, a la espera de los resultados de los análisis, podrán ser traslados, previa autorización del Servicio a una estructura de confinamiento, de acuerdo a lo establecido en el número 9 de la resolución Nº 633/2003.
+17. Si el Depósito Particular corresponde a una estructura de confinamiento, ésta deberá ser de uso exclusivo para el envío. Dentro de ella se deberá mantener el material separado e identificado por variedad/clon.
 Si los Depósitos Particulares corresponden a laboratorios, los materiales se deberán mantener en condiciones de resguardo, separados y claramente delimitados de cualquier otro material vegetal existente en él, debiéndose mantener el envío en bandejas o repisas de uso exclusivo, de manera de conservar la identificación del material. El envío deberá mantenerse separado por especie y variedad/clon y cada envase, tanto del material original como del derivado del mismo, rotulado e identificado. Los antecedentes requeridos para la identificación del material son: número del CDA, nombre o código de la variedad (ambos antecedentes deberán ir necesariamente en la etiqueta del frasco), fecha y número del repique, como mínimo.
-18. En los Depósitos Particulares no podrán realizarse
-multiplicaciones o repiques, destrucción de material u otras labores de manejo, sin la autorización del Servicio, para lo cual el importador o responsable técnico deberá solicitarlo a la Oficina del Servicio correspondiente, con 24 horas de anticipación. El importador deberá llevar un libro de registro foliado de todas las labores (multiplicaciones, repiques, destrucciones, etc.), el cual deberá contar con los siguientes antecedentes: Número de CDA, fecha de recepción, especie, variedad, cantidad inicial de plantas y envases, tipo de labor, fecha de ejecución de la labor, material resultante y nombre de la persona que registra el evento.
-19. Si los análisis efectuados al material resultaran
-positivos a cualquiera de las plagas cuarentenarias exigidas en la presente resolución u otras, que después de realizado el Análisis de Riesgo de Plagas respectivo califiquen como tal, se procederá de la siguiente forma, de acuerdo al tipo de Depósito Particular:
+18. En los Depósitos Particulares no podrán realizarse multiplicaciones o repiques, destrucción de material u otras labores de manejo, sin la autorización del Servicio, para lo cual el importador o responsable técnico deberá solicitarlo a la Oficina del Servicio correspondiente, con 24 horas de anticipación. El importador deberá llevar un libro de registro foliado de todas las labores (multiplicaciones, repiques, destrucciones, etc.), el cual deberá contar con los siguientes antecedentes: Número de CDA, fecha de recepción, especie, variedad, cantidad inicial de plantas y envases, tipo de labor, fecha de ejecución de la labor, material resultante y nombre de la persona que registra el evento.
+19. Si los análisis efectuados al material resultaran positivos a cualquiera de las plagas cuarentenarias exigidas en la presente resolución u otras, que después de realizado el Análisis de Riesgo de Plagas respectivo califiquen como tal, se procederá de la siguiente forma, de acuerdo al tipo de Depósito Particular:
 19.1 Si el Depósito corresponde a un laboratorio,
 se deberá destruir la totalidad de la
 variedad afectada, en la forma que determine
@@ -502,20 +490,12 @@ la forma que determine el Departamento de
 Protección Agrícola, en presencia de un
 inspector del Servicio y con costo del
 importador.
-20. La destrucción de los envíos deberá ser ordenada
-por una resolución fundada, emitida por el Director Regional correspondiente.
-21. Si los análisis de laboratorio determinan la
-ausencia de plagas cuarentenarias, la Oficina del Servicio correspondiente procederá a autorizar la liberación del material, entregando al importador un informe final en que conste dicha condición.
-22. Si el material de importación se destina a
-reproducción, el interesado deberá estar inscrito o inscribirse como viverista en la Oficina del Servicio correspondiente, debiendo dar cumplimiento a la normativa vigente para criaderos, viveros y depósitos de plantas.
+20. La destrucción de los envíos deberá ser ordenada por una resolución fundada, emitida por el Director Regional correspondiente.
+21. Si los análisis de laboratorio determinan la ausencia de plagas cuarentenarias, la Oficina del Servicio correspondiente procederá a autorizar la liberación del material, entregando al importador un informe final en que conste dicha condición.
+22. Si el material de importación se destina a reproducción, el interesado deberá estar inscrito o inscribirse como viverista en la Oficina del Servicio correspondiente, debiendo dar cumplimiento a la normativa vigente para criaderos, viveros y depósitos de plantas.
 Si el material corresponde a especies del género Prunus afectas al control obligatorio de Plum Pox Virus (PPV), deberá previo a su liberación, comunicar si el material ingresará a un Plantel de Plantas Madres libres de PPV, dando cumplimiento a la normativa vigente para esta plaga.
-23. Los envíos que provengan de Centros Reconocidos
-oficialmente por el Servicio, según lo establecido en la Res. Nº 2.863 de 2001, no cumplirán con régimen de Depósito Particular.
-24. A solicitud del importador se podrá conducir el
-Depósito Particular en forma conjunta con el sistema oficial de Certificación de Plantas Frutales dependiente del Departamento de Semillas del Servicio. En este caso, el sistema de certificación deberá atenerse a todas las normas dispuestas en esta resolución, teniendo prioridad las medidas de bioseguridad y los controles requeridos en el proceso de importación. Esta conducción conjunta deberá quedar establecida tanto en la solicitud de importación del material, como en la solicitud de inscripción de certificación de plantas frutales.
-25. Las plantas o partes de plantas cultivadas in
-vitro, que hayan sido modificadas genéticamente, deberán declarar tal condición y someterse a la normativa específica vigente.
-26. Derógase la resolución del Servicio Nº 1.717 de 5
-de junio de 1998 y toda otra norma que trate sobre la materia contenida en la presente resolución.
-27. La presente resolución entrará en vigencia 60 días
-después de su publicación en el Diario Oficial.
+23. Los envíos que provengan de Centros Reconocidos oficialmente por el Servicio, según lo establecido en la Res. Nº 2.863 de 2001, no cumplirán con régimen de Depósito Particular.
+24. A solicitud del importador se podrá conducir el Depósito Particular en forma conjunta con el sistema oficial de Certificación de Plantas Frutales dependiente del Departamento de Semillas del Servicio. En este caso, el sistema de certificación deberá atenerse a todas las normas dispuestas en esta resolución, teniendo prioridad las medidas de bioseguridad y los controles requeridos en el proceso de importación. Esta conducción conjunta deberá quedar establecida tanto en la solicitud de importación del material, como en la solicitud de inscripción de certificación de plantas frutales.
+25. Las plantas o partes de plantas cultivadas in vitro, que hayan sido modificadas genéticamente, deberán declarar tal condición y someterse a la normativa específica vigente.
+26. Derógase la resolución del Servicio Nº 1.717 de 5 de junio de 1998 y toda otra norma que trate sobre la materia contenida en la presente resolución.
+27. La presente resolución entrará en vigencia 60 días después de su publicación en el Diario Oficial.
