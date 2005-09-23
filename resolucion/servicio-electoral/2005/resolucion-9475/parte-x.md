@@ -1,0 +1,1 @@
+Declárase que los símbolos que identificarán en las cédulas oficiales de votación las listas o nóminas de los candidatos a Senadores y Diputados para las Elecciones Parlamentarias a efectuarse el domingo 11 de diciembre de 2005, son los que se señalan en el anexo que se entiende parte integrante de la presente resolución.
