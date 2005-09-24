@@ -1,0 +1,1 @@
+Otórgase un nuevo plazo de treinta (30) días hábiles para suscribir la escritura pública respectiva por la concesión otorgada mediante decreto (exento) Nº170, de fecha 17 de marzo de 2005, contado desde la fecha de publicación en extracto en el Diario Oficial del presente decreto.
