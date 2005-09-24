@@ -1,24 +1,6 @@
 Artículo Primero:
 DESCRIPCION DE LAS AMPLIACIONES DE INSTALACIONES EXISTENTES QUE REQUIEREN CONSTRUCCION INMEDIATA
 I. Descripción del Proyecto
-1.1 Nombre de Proyecto: Ampliación del Tramo Alto Jahuel - Chena 220 kV, simple circuito
-1.2 Descripción general del proyecto
-Este proyecto se ubica en la zona central del país, específicamente en la Región Metropolitana y consiste en prolongar uno de los circuitos de la línea existente entre la subestación Alto Jahuel y el punto El Rodeo en 220 kV, hasta la subestación Chena, a través de la construcción de una línea de simple circuito entre esta subestación y el punto El Rodeo.
-1.3 Principales actividades a desarrollar por la empresa propietaria
-La empresa propietaria de las instalaciones de este tramo, deberá efectuar a lo menos las siguientes actividades, cautelando en todo momento la seguridad de suministro en el SIC:
-. Construir una línea de simple circuito en estructura de doble circuito, en el nivel de 220 kV, desde el punto denominado El Rodeo hasta la subestación Chena,
-. Construir un paño 220 kV para la llegada de la línea El Rodeo - Chena a la subestación Chena.
-. Interconectar línea de 9,7 km en 220 kV que va desde la subestación Alto Jahuel y hasta el punto El Rodeo, con la línea que va desde El Rodeo y la subestación Chena.
-1.4 Características técnicas del proyecto
-- Tramo Chena 220 - El Rodeo 220: línea simple circuito 220 kV en estructura de doble circuito, conductor AAAC GreeLey, capacidad 260 MVA a 30º C con sol, longitud aproximada 20 km, interconexión con línea 220 kV Alto Jahuel - El Rodeo, paño 220 kV en subestación Chena.
-1.5 Empresa Propietaria
-Esta obra corresponde a una Ampliación de instalaciones existentes, propiedad de la empresa HQI Transelec Chile S.A., por lo que el desarrollo de esta obra debe ser ejecutado por esta empresa.
-1.6 Construcción y Entrada en Operaciones
-El proceso de licitación y construcción de esta obra deberá iniciarse a más tardar 60 días de finalizada la licitación respectiva, debiendo en todo caso entrar en operaciones a más tardar el 30 de septiembre de 2007.
-1.7 Valor de Inversión y COMA
-El Valor de Inversión referencial para esta obra es de 6,4 millones de dólares, moneda de los Estados Unidos de Norteamérica.
-El COMA para este proyecto se establece en un 2,3% de su V.I..
-II. Descripción del Proyecto
 1.1 Nombre de Proyecto: Ampliación barras 220 kV de la Subestación Charrúa
 1.2 Descripción general del proyecto
 Este proyecto se ubica en la VII Región, y consiste en la ampliación de la subestación existente Charrúa 220 kV.
@@ -29,8 +11,7 @@ La empresa propietaria de las instalaciones de este tramo deberá efectuar a lo 
 . Reordenamiento de las posiciones de línea.
 . Instalación equipos de maniobra.
 . Instalación equipos de protección.
-. Instalación interruptores seccionadores y
-acoplador de barras.
+. Instalación interruptores seccionadores y acoplador de barras.
 1.4 Características técnicas del proyecto
 - Barra Principal 220 kV, Barra de Transferencia 220 kV, interruptores seccionadores y acoplador de barras, equipos de maniobra, protección diferencial.
 1.5 Empresa Propietaria
@@ -40,7 +21,7 @@ El proceso de licitación y construcción de esta obra deberá iniciarse a más 
 Sin perjuicio de lo anterior, la empresa propietaria de esta obra deberá entregar todas las facilidades y habilitaciones necesarias para los proyectos de generación y transmisión que se interconecten al Sistema Interconectado Central (en adelante, indistintamente, "SIC") a partir del año 2006, sin que dichos proyectos de generación incurran en costos adicionales en caso de ser necesario conexiones provisorias hasta la entrega final de la ampliación de esta obra.1.7 Valor de Inversión y COMA
 El Valor de Inversión referencial de esta obra es de 9,1 millones de dólares, moneda de los Estados Unidos de Norteamérica.
 El COMA para este proyecto se establece en un 3% de su V.I.
-III. Descripción del Proyecto
+II. Descripción del Proyecto
 1.1 Nombre de Proyecto: Seccionamiento de Líneas 154 kV Itahue - Alto Jahuel en Punta de Cortés
 1.2 Descripción general del proyecto
 Este proyecto se ubica en la zona de Rancagua, VI Región, y consiste en la instalación de interruptores que permitan seccionar las líneas que unen la subestación Alto Jahuel y la subestación Itahue.
@@ -49,7 +30,8 @@ Esta obra implica la intervención en instalaciones existentes, propiedad de la 
 1.4 Principales actividades a desarrollar por la empresa propietaria
 La empresa propietaria de las instalaciones de este tramo deberá efectuar a lo menos las siguientes actividades, cautelando en todo momento la seguridad de suministro en el SIC:
 . Compra e instalación interruptores en las líneas 154 kV Itahue - Alto Jahuel.
-. Compra de los terrenos para instalar los interruptores e instalación de los sistemas de comunicaciones para su telecontrol.
+. Compra de los terrenos para instalar los
+interruptores e instalación de los sistemas de comunicaciones para su telecontrol.
 . Construcción de las instalaciones necesarias para la operación y funcionamiento de las instalaciones.
 1.5 Características técnicas del proyecto
 - Dos interruptores de 220 kV para ser energizados en 154 kV, que permitan el seccionamiento de las líneas 154 kV Itahue - Alto Jahuel en el sector sur de Punta de Cortés.
@@ -58,7 +40,7 @@ La construcción de esta obra deberá iniciarse a más tardar 60 días de finali
 1.7 Valor de Inversión y COMA
 El Valor de Inversión referencial de esta obra es de 2,8 millones de dólares, moneda de los Estados Unidos de Norteamérica.
 El COMA para este proyecto se establece en un 3% de su V.I.
-IV. Descripción del Proyecto
+III. Descripción del Proyecto
 1.1 Nombre de Proyecto: Ampliación de líneas 154 kV Itahue - San Fernando
 1.2 Descripción general del Proyecto
 Este proyecto se encuentra en la VI Región, abarcando instalaciones cercanas a las ciudades de Teno y San Fernando, y consiste en el refuerzo de los tramos de línea entre la subestación Itahue y los arranques hacia las ciudades del mismo nombre.
@@ -76,7 +58,7 @@ El proceso de licitación y construcción de esta obra deberá iniciarse a más 
 El Valor de Inversión referencial de esta obra es de 7,6 millones de dólares, moneda de los Estados Unidos de Norteamérica.
 Sin perjuicio de lo anterior, en caso que como parte de la licitación de esta obra se incluya como responsabilidad del oferente el arriendo o compra de terrenos para la habilitación de líneas de acercamiento o provisorias para el adecuado desarrollo de la ampliación señalada, los valores o precios finalmente acordados por el adjudicatario y los propietarios de los terrenos afectados, deberán ser informados a la Superintendencia de Electricidad y Combustibles en la forma y oportunidad que ésta disponga.
 El COMA para este proyecto se establece en un 2,1% de su V.I.
-V. Descripción del Proyecto
+IV. Descripción del Proyecto
 1.1 Nombre de Proyecto: Seccionamiento de líneas 220 kV Temuco - Ciruelos y Temuco - Puerto Montt
 1.2 Descripción general del Proyecto
 Este proyecto se ubica en la IX Región, aproximadamente 2 a 2,5 km al sur oriente de la actual subestación Temuco y consiste en seccionar y conectar a una nueva subestación (Nueva Temuco) la línea que une la actual subestación Temuco con la subestación Ciruelos, y la línea expresa que una la subestación Temuco con la subestación Puerto Montt.
@@ -97,7 +79,7 @@ El proceso de licitación y construcción de esta obra deberá iniciarse a más 
 1.7 Valor de Inversión y COMA
 El Valor de Inversión referencial de esta obra es de 10,9 millones de dólares, moneda de los Estados Unidos de Norteamérica.
 El COMA para este proyecto se establece en un 3% de su V.I.
-VI. Descripción del Proyecto
+V Descripción del Proyecto
 1.1 Nombre de Proyecto: Energización en 500 kV del tramo Alto Jahuel - Polpaico
 1.2 Descripción general del Proyecto
 Este proyecto se ubica en la zona central del país, específicamente en la Región Metropolitana y consiste en energizar en 500 kV los actuales circuitos en 220 kV que unen la subestación Polpaico - Alto Jahuel, mediante la:
@@ -124,7 +106,7 @@ La construcción de esta obra deberá iniciarse a más tardar 60 días de finali
 1.7 Valor de Inversión y COMA
 El Valor de Inversión referencial de esta obra es de 27,9 millones de dólares, moneda de los Estados Unidos de Norteamérica.
 El COMA para este proyecto se establece en un 3% de su V.I.
-VII. Descripción del Proyecto
+VI. Descripción del Proyecto
 1.1 Nombre de Proyecto: Seccionamiento de la línea 220 kV Nueva Temuco - Puerto Montt en Valdivia
 1.2 Descripción general del Proyecto
 Este proyecto se ubica en la IX Región, específicamente en las cercanías de la ciudad de Valdivia, y consiste en seccionar la línea expresa que unirá la subestación Nueva Temuco con la subestación Puerto Montt, a través de una ampliación de la subestación Valdivia.
