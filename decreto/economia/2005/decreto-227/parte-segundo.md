@@ -1,0 +1,1 @@
+Artículo segundo: Modifícase el decreto supremo Nº232, del Ministerio de Economía, Fomento y Reconstrucción, de 2004, en el sentido de suprimir en su Artículo Primero, el numeral romano I, pasando los actuales numerales romanos II, III, IV, V, VI y VII, a ser los nuevos numerales romanos I, II, III, IV, V y VI.
