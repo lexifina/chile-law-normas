@@ -1,0 +1,2 @@
+Acéptase, a contar de 20 de septiembre de 2005, la renuncia no voluntaria al cargo de Gerente, Grado 4º, del Escalafón de Directivos Superiores, de la Planta del Personal de la Empresa de Abastecimiento de Zonas Aisladas, presentada por don Gabriel Allende Peñaloza, RUT 5.672.439-7, designado en el cargo por decreto Nº 200, de 2005, del Ministerio de Economía, Fomento y Reconstrucción.
+El señor Allende no se encuentra sometido a Sumario Administrativo.
