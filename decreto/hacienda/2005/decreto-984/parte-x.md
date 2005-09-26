@@ -1,0 +1,2 @@
+Desígnase, a contar de la fecha del presente decreto, en el cargo de Director del Servicio Nacional de Aduanas, en calidad de subrogante, a don Karl Francisco Javier Dietert Reyes, RUT Nº 8.920.832-7, actual Jefe del Departamento de Estudios, de dicha repartición.
+Por razones impostergables de buen servicio la presente designación regirá a contar desde la fecha antes señalada, sin esperar la total tramitación de este decreto.
