@@ -1,0 +1,4 @@
+LEY NUM. 20.058
+MODIFICA DIVERSAS NORMAS DEL CODIGO DEL TRABAJO, CONTENIDAS EN EL DECRETO CON FUERZA DE LEY Nº 1, DE 1994, DEL MINISTERIO DEL TRABAJO Y PREVISION SOCIAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
