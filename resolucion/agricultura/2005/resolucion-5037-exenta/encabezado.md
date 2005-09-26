@@ -1,0 +1,8 @@
+ESTABLECE MEDIDAS SANITARIAS DE PREVENCION DE LAS ENCEFALOPATIAS ESPONGIFORMES TRANSMISIBLES EN LOS ANIMALES Y DEROGA RESOLUCION QUE INDICA
+Núm. 5.037 exenta.- Santiago, 15 de septiembre de 2005.- Vistos: Lo dispuesto en el DFL R.R.A. Nº 16 de 1963, sobre Sanidad Animal; lo establecido en la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero, modificada por ley Nº 19.283, en el decreto supremo de Agricultura Nº 249 de 1996, decreto 307 de 25 de octubre de 1979 y sus modificaciones; y lo establecido en las resoluciones 3.124 de 2000, y 614 de 2004, todas de la Dirección del Servicio Agrícola y Ganadero, y
+Considerando:
+1º Que las denominadas Encefalopatías Espongiformes Transmisibles de los animales (Encefalopatía Espongiforme Bovina, Scrapie o Prurigo Lumbar), son enfermedades de denuncia obligatoria y objeto de medidas sanitarias y que nunca ha sido comprobada su presencia en el país.
+2º Que la Organización Mundial de Sanidad Animal (O.I.E.) ha establecido los productos y tejidos de riesgo y los procedimientos de inactivación de los agentes causales de las Enfefalopatías Espongiformes Transmisibles.
+3º Que aun cuando no se ha detectado la presencia de las Encefalopatías Espongiformes Transmisibles en el país, se hace necesario como medida sanitaria de prevención, establecer los resguardos que permitan prevenir la incorporación del agente a la cadena de alimentos de uso animal de especies susceptibles.
+4º Que es necesario optimizar las medidas de resguardo y los controles que permitan garantizar el cumplimiento de las regulaciones existentes para aquellos establecimientos que fabriquen harina de carne y hueso rumiante destinada a la alimentación animal,
+Resuelvo:
