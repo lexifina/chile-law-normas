@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Identidad y Desarrollo Nacional", que podrá usar también el nombre "O.N.G. Idea Chile", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 53, con fecha 13 de julio de 2005, otorgado ante el Notario Público de Temuco, don Jorge Elías Tadres Hales.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
