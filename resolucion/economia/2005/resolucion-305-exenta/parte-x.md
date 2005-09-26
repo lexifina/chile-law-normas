@@ -16,14 +16,9 @@ presente resolución y el 31 de agosto de
 - 2 toneladas a ser capturadas en el período
 comprendido entre el 1º de septiembre y el
 31 de diciembre de 2005.
-c) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes (ITALMAR), Registro de Asociaciones Gremiales 392-8: 849,416 toneladas anuales, fraccionadas de la siguiente manera:
-- 811,416 toneladas a ser capturadas en el
-período comprendido entre la fecha de la
-presente resolución y el 31 de agosto de
-2005.
-- 38 toneladas a ser capturadas en el período
-comprendido entre el 1º de septiembre y el
-31 de diciembre de 2005.
+c) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes (ITALMAR), Registro de Asociaciones Gremiales 392-8: 4.320,059 toneladas anuales, fraccionadas de la siguiente manera:
+- 3.899,416 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº 245 de 2005, citado en Visto, y el 31 de agosto de 2005.
+- 420,643 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
 d) Asociación Gremial de Productores Pelágicos, Armadores Artesanales (ARMAR), Registro de Asociaciones Gremiales 834-8: 3.125 toneladas anuales, fraccionadas de la siguiente manera:
 - 3.010 toneladas a ser capturadas en el
 período comprendido entre la fecha de la
@@ -138,15 +133,18 @@ presente resolución y el 31 de agosto de
 - 987 toneladas a ser capturadas en el
 período comprendido entre el 1º de
 septiembre y el 31 de diciembre de 2005.
-t) Sindicato de Trabajadores Independientes de Pescadores Artesanales, Algueros, Buzos Mariscadores, Acuicultores y Actividades Conexas San Vicente, Registro Sindical Unico 08.05.216: 339 toneladas anuales, fraccionadas de la siguiente manera:
-- 326 toneladas a ser capturadas en el
-período comprendido entre la fecha de la
-presente resolución y el 31 de agosto de
+t) Sindicato de Trabajadores Independientes de Pescadores Artesanales, Algueros, Buzos Mariscadores, Acuicultores y Actividades Conexas San Vicente, Registro Sindical Unico 08.05.216: 110,357 toneladas anuales, fraccionadas de la siguiente manera:
+- 110,357 toneladas a ser capturadas en el
+período comprendido entre la fecha de
+inicio del Régimen Artesanal de
+Extracción por organización establecido
+mediante decreto exento Nº 245 de 2005,
+citado en Visto, y el 31 de agosto de
 2005.
-- 13 toneladas a ser capturadas en el período
-comprendido entre el 1º de septiembre y el
-31 de diciembre de 2005.
-u) Asociación Gremial de Pescadores Artesanales Caleta Infiernillo, Registro de Asociaciones Gremiales 98-8: 18 toneladas anuales, fraccionadas de la siguiente ma-nera:
+- 0 tonelada en el período comprendido
+entre el 1º de septiembre y el 31 de
+diciembre de 2005.
+u) Asociación Gremial de Pescadores Artesanales Caleta Infiernillo, Registro de Asociaciones Gremiales 98-8: 18 toneladas anuales, fraccionadas de la siguiente manera:
 - 17 tonelada a ser capturada en el período
 comprendido entre la fecha de la presente
 resolución y el 31 de agosto de 2005.
@@ -178,10 +176,9 @@ b) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afine
 - 140,469 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
 - 0 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
 - 0 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
-c) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes (Italmar), Registro de Asociaciones Gremiales 392-8: 940,531 toneladas anuales de Sardina conún, fraccionadas de la siguiente manera:
-- 778,531 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
-- 108 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
-- 54 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
+c) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes (ITALMAR), Registro de Asociaciones Gremiales 392-8: 1.807,014 toneladas anuales, fraccionadas de la siguiente manera:
+- 1.363,531 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº 245 de 2005, citado en Visto, y el 30 de abril de 2005.
+- 443,483 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2005.
 d) Asociación Gremial de Productores Pelágicos, Armadores Artesanales (ARMAR), Registro de Asociaciones Gremiales 834-8: 3.129 toneladas anuales, fraccionadas de la siguiente manera:
 - 2.659 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
 - 313 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
@@ -246,10 +243,9 @@ s) Asociación Gremial de Pescadores Artesanales de Lo Rojas, Registro de Asocia
 - 22.748 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
 - 2.676 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
 - 1.338 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
-t) Sindicato de Trabajadores Independientes de Pescadores Artesanales, Algueros, Buzos Mariscadores, Acuicultores y Actividades Conexas San Vicente, Registro Sindical Unico 08.05.216: 341 toneladas anuales, fraccionadas de la siguiente manera:
-- 290 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
-- 34 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
-- 17 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
+t) Sindicato de Trabajadores Independientes de Pescadores Artesanales, Algueros, Buzos Mariscadores, Acuicultores y Actividades Conexas San Vicente, Registro Sindical Unico 08.05.216: 22,157 toneladas anuales, fraccionadas de la siguiente manera:
+- 22,157 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº 245 de 2005, citado en Visto, y el 30 de abril de 2005.
+- 0 tonelada en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2005.
 u) Asociación Gremial de Pescadores Artesanales Caleta Infiernillo, Registro de Asociaciones Gremiales 98-8: 18 toneladas anuales, fraccionadas de la siguiente manera:
 - 15 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
 - 2 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
