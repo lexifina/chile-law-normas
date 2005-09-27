@@ -1,0 +1,1 @@
+Artículo 5. De acuerdo al artículo 59, de la Ley General de Urbanismo y Construcciones (DFL Nº 458/76), declárense de utilidad pública los terrenos necesarios para el trazado de la Avenida El Maitén, según se indica en el artículo 3.
