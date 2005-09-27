@@ -1,0 +1,6 @@
+LEY NUM. 20.054
+MODIFICA LA LEY Nº 18.962, ORGANICA CONSTITUCIONAL DE
+ENSEÑANZA, RESTABLECIENDO LA EXCLUSIVIDAD UNIVERSITARIA
+DEL TRABAJO SOCIAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
