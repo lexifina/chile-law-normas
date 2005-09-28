@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Marcos Portnoy Glisser, Quinta Región", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de agosto de 2001, 25 de noviembre de 2003, 1 y 14 de diciembre de 2004, otorgadas ante los Notarios Públicos de Viña del Mar, don Raúl Tavolari Vásquez, la primera, y don Luis Enrique Tavolari Oliveros, las últimas.
