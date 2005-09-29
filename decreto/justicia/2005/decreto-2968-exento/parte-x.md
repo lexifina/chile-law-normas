@@ -1,0 +1,1 @@
+Fíjase el arancel máximo que pueden percibir los mediadores inscritos en el Registro Unico de Mediadores que establece la ley Nº 19.968 y su Reglamento, en la suma de $40.000.- (cuarenta mil pesos) por cada sesión realizada durante un proceso de mediación.
