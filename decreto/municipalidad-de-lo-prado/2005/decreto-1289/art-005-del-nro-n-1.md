@@ -1,0 +1,2 @@
+Art. 5º.- La administración efectuará el contrato de arriendo correspondiente y la entrega física de los locales, mediante el acta correspondiente, a aquellas personas naturales o jurídicas interesadas en los mismos.
+La administración mediante comunicación escrita, informará mensualmente a la Dirección de Administración y Finanzas de todos los contratos suscritos en el período, la cual será remitida al Departamento de Rentas.
