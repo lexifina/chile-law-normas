@@ -1,0 +1,1 @@
+Art. 6º.- Corresponderá a Inspectores municipales fiscalizar el adecuado cumplimiento de las normas establecidas por el DL Nº 3.063, en el desarrollo de las actividades comerciales del centro comercial Persa Neptuno, sin perjuicio de otras autoridades competentes, tales como Carabineros, inspectores del SII, y del Servicio de Salud.
