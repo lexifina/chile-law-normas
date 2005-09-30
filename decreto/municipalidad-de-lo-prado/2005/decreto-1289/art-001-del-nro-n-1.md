@@ -1,0 +1,2 @@
+Art. 1º.- El Centro Comercial Persa Neptuno ubicado en el bandejón central de la Av. Neptuno entre las calles Reina Maud y Territorio Antártico de la comuna de Lo Prado, tiene una extensión de 9.900 m² edificada sobre el túnel del ferrocarril metropolitano, ocupando un bien nacional de uso público en su superficie.
+La presente ordenanza contempla las normas internas que regirán el funcionamiento del Centro Comercial Persa Neptuno.
