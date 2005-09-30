@@ -1,0 +1,4 @@
+LEY NUM. 20.046
+MODIFICA LA LEY Nº 18.290, DE TRANSITO, CON EL FIN DE PERMITIR EL RECONOCIMIENTO DE LAS LICENCIAS DE CONDUCIR EXPEDIDAS EN EL EXTRANJERO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
