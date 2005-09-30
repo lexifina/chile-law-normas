@@ -1,0 +1,1 @@
+Art. 23º.- La venta o consumo de bebidas alcohólicas en el centro comercial, por parte de arrendatarios o trabajadores, será considerada falta grave, lo que dará término inmediato al contrato de arriendo, independiente de las acciones legales que señala la Ley de Alcoholes que se deben adoptar en estos casos.

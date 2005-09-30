@@ -1,0 +1,2 @@
+Art. 22º.- El no pago oportuno de la renta, de los gastos comunes y de los derechos municipales será sancionado con la clausura inmediata del local, la que sólo se alzará una vez cancelada la totalidad de la deuda.
+Si persistiere en su mora por más de 30 días se remitirán los antecedentes a la Dirección de Asesoría Jurídica del municipio, quien iniciará las gestiones legales correspondientes para el cobro de la deuda y la restitución del local.
