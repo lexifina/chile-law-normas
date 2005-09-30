@@ -1,0 +1,3 @@
+Art. 16º.- Todos los locales deberán tener remarcadores eléctricos individuales. El remarcador y su instalación deberá estar a cargo de un instalador eléctrico autorizado por la Superintendencia de Electricidad y Combustibles y su costo será de cargo del arrendatario, quedando afectos a fiscalización de su funcionamiento por parte del personal especializado de la Municipalidad de Lo Prado.
+Los nuevos arrendatarios tendrán un plazo de 15 días, desde la fecha de la firma del contrato, para la instalación del remarcador.
+Queda prohibido a los locatarios dejar luces encendidas de los locales luego de la hora de cierre del funcionamiento de los locales.

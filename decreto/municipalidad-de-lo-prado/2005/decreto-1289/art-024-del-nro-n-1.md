@@ -1,0 +1,1 @@
+Art. 24º.- El incumplimiento al horario y días de funcionamiento (más de tres días cerrados) será sancionado con clausura del local por 15 días, la primera vez y la pérdida de la calidad de arrendatario en la segunda reincidencia.
