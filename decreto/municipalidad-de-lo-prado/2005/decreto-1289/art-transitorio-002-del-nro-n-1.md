@@ -1,0 +1,1 @@
+Art. 2º.- La adecuación de las actividades económicas a la Zonificación establecida en el presente Reglamento se realizará de acuerdo a la disponibilidad de locales, debiendo finalizar a más tardar el 31 de diciembre de 2005.
