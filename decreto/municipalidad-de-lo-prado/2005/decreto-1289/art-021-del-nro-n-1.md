@@ -1,0 +1,1 @@
+Art. 21º.- Las faltas, incumplimientos o inobservancias a las normas de este Reglamento Interno, motivará la citación del locatario infractor al Juzgado de Policía Local competente para la aplicación de la sanción correspondiente.

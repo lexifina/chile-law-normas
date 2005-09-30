@@ -1,0 +1,1 @@
+Art. 2º.- El Centro Comercial será administrado por un funcionario municipal dependiente de la Dirección de Desarrollo Comunitario a través del Departamento de Desarrollo Económico Laboral, quien velará por el adecuado cumplimiento de las normas del presente Reglamento.
