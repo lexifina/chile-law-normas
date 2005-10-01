@@ -1,0 +1,3 @@
+I.- Rectifícase el numerando I de la parte dispositiva del decreto (exento) Nº 530, de 16 de agosto de 2004, del Ministerio de Bienes Nacionales, en el sentido que el tramo que se fija como deslinde se encuentra ubicado en la ribera Norte, al costado poniente del Puente Alhué.
+II.- Compleméntase el decreto antes señalado, en el sentido que la superficie ganada al Estero Alhué es de 14.376,45 m2 (catorce mil trescientos setenta y seis coma cuarenta y cinco metros cuadrados), de acuerdo a lo señalado en el Plano Nº XIII-4-4898 C.R.
+III.- El presente decreto formará parte integrante del que se rectifica y complementa, para todos los efectos legales, el que mantiene su vigencia en todo lo demás.
