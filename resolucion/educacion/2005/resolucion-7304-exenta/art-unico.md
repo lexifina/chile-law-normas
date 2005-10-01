@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador al destacado gestor cultural, sociólogo y periodista don Arturo Navarro Ceardi, por su brillante trayectoria en la gestión cultural, en la conservación del patrimonio histórico y en la difusión de la cultura y las artes y por su aporte a la educación nacional.
