@@ -1,0 +1,2 @@
+1º. Acéptase, a contar del día 1º de septiembre de 2005, la renuncia presentada por don Enrique Ignacio Marshall Rivera, R.U.T. Nº 5.818.543-4, al cargo de Superintendente de Bancos e Instituciones Financieras.
+2º. Nómbrase, a contar del día 1º de septiembre de 2005, a don Gustavo Eduardo Arriagada Morales, RUT Nº6.976.508-4, en el cargo de Superintendente de Bancos e Instituciones Financieras, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación de este decreto.
