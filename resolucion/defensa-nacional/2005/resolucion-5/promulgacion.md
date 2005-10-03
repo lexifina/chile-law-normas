@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial.- Carlos Mackenney Urzúa, Subsecretario de Marina.- José Pelayo Castro, Subjefe de la Subsecretaría de Marina, lo que transcribe para su conocimiento.
