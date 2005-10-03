@@ -5,7 +5,7 @@ Considerando:
 - Que las principales enfermedades de esa clase del país asociadas a problemas de alimentación y nutrición, son las siguientes: enfermedades cardiovasculares, obesidad, cáncer, hipertensión arterial, diabetes, osteoporosis y anemia.
 - Que la nómina anterior permitió definir nutrientes y otras sustancias que se asocian como protectores o como factores de riesgo para dichas enfermedades.
 - Que determinados nutrientes y componentes de
-los alimentos contribuyen a la protección de las SALUD
-condiciones de la salud del organismo. Nº1 A)
+los alimentos contribuyen a la protección de las
+condiciones de la salud del organismo.
 - Que de acuerdo a lo antes expuesto y en consenso con los grupos de expertos consultados se han definido los siguientes mensajes como directrices nutricionales para aquellos alimentos que declaren propiedades saludables y en relación a los siguientes problemas de salud, teniendo presente lo cual dicto la siguiente:
 R e s o l u c i ó n:
