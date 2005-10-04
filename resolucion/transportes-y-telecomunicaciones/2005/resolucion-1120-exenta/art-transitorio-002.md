@@ -1,0 +1,1 @@
+Artículo 2º.- El plazo para efectuar la ampliación de numeración en las restantes zonas primarias, que no podrá ser inferior a 6 meses, será informado mediante oficio de la Subsecretaría de Telecomunicaciones.
