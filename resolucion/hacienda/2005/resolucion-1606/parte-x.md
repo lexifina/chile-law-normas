@@ -1,0 +1,1 @@
+Desígnase a contar del 8 de agosto de 2005 a don Leonidas Cofré Bonilla, RUT 6.733.675-5, suplente Planta de Directivos, Jefe Oficina grado 12° EU., para que ejerza la función de Tesorero Provincial en la Tesorería Provincial de San Felipe.
