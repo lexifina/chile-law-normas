@@ -1,0 +1,4 @@
+Desígnase a la abogado doña Norma Elena Carvajal Godoy, RUT 7.431.452-K, Planta de Directivos, Jefe Sección grado 8º E.U., para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 26 de agosto de 2005, con jurisdicción en todas las comunas de la II Región, con asiento en la Tesorería Regional de Antofagasta.
+Desígnase al abogado don Marcos Felipe Vicencio Ramos, RUT 11.929.884-9, profesional grado 11º E.U., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías a contar del 26 de agosto de 2005, con jurisdicción en todas las comunas de la II Región, con asiento en la Tesorería Regional de Antofagasta.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías dependientes de la Tesorería Regional de Antofagasta.
+Déjase sin efecto la resolución interna Nº 1.072, de 20 de mayo de 2005.
