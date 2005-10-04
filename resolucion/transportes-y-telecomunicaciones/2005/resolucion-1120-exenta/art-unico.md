@@ -1,0 +1,1 @@
+Artículo único.- Amplíase la cantidad de dígitos de la estructura de numeración de red local del servicio público telefónico a 9 dígitos, manteniendo los códigos de área, es decir el número de suscriptor local será de 8 dígitos en la zona primaria de Santiago y de 7 dígitos en el resto de las zonas primarias.
