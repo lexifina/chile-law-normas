@@ -1,0 +1,9 @@
+ACUERDO DE COMPLEMENTACION ECONOMICA N°35 CELEBRADO ENTRE LOS GOBIERNOS DE LOS ESTADOS PARTES DEL MERCOSUR Y EL GOBIERNO DE LA REPUBLICA DE CHILE
+Cuadragésimo Protocolo Adicional
+Los Plenipotenciarios de la República Argentina, de la República Federativa del Brasil, de la República del Paraguay y de la República Oriental del Uruguay, en su condición de Estados Partes del Mercado Común del Sur (MERCOSUR) por una parte, y de la República de Chile por la otra, acreditados por sus respectivos Gobiernos según poderes que fueron otorgados en buena y debida forma, depositados oportunamente en la Secretaría General de la Asociación Latinoamericana de Integración (ALADI).
+Visto la resolución MCS-CH Nº 04/05,
+CONVIENEN:
+Artículo 1°.- La República de Chile otorga a la República Federativa del Brasil una preferencia del 100% para los vehículos automotores clasificados en los ítem NALADISA 87.02.10.00 y 87.02.90.00
+Artículo 2°.- El presente Protocolo entrará en vigencia a partir de la fecha de su suscripción.
+La Secretaría General de la ALADI será depositaria del presente Protocolo, del cual enviará copias debidamente autenticadas a los Gobiernos signatarios.
+En fe de lo cual, los respectivos Plenipotenciarios suscriben el presente Protocolo en la ciudad de Montevideo, a los quince días del mes de setiembre de dos mil cinco, en un original en los idiomas español y portugués, siendo ambos textos igualmente válidos. Por el Gobierno de la República Argentina: Juan Carlos Olima; Por el Gobierno de la República Federativa del Brasil: Bernardo Pericás Neto; Por el Gobierno de la República del Paraguay: Juan Carlos Ramírez Montalbetti; Por el Gobierno de la República Oriental del Uruguay: Jorge Jure; Por el Gobierno de la República de Chile: Carlos Appelgren Balbontín.
