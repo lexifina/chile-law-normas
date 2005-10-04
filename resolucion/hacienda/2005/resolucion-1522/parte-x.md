@@ -1,0 +1,1 @@
+Desígnase a contar del 1 de agosto de 2005 a don Cristian Ignacio Urrutia González, RUT 11.480.190-9, suplente Planta de Directivos, Jefe Sección grado 8° EU, para que ejerza la función de Tesorero Provincial en la Tesorería Provincial Maipú.
