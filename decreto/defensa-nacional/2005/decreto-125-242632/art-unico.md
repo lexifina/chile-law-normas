@@ -1,0 +1,1 @@
+Artículo único: Declárense, para los efectos del artículo 17 Nº 5 del Código de Minería, necesarios para la Defensa Nacional los terrenos adyacentes al Aeródromo "Desierto de Atacama", ubicado en la comuna de Caldera, provincia de Copiapó, III Región, hasta la distancia de tres mil metros, medidos horizontalmente.
