@@ -1,0 +1,1 @@
+Art. 27. Organización: Para el cumplimiento de su cometido el Departamento "Prevención de Accidentes" se organizará de acuerdo a lo establecido en los documentos rectores destinados a establecer las disposiciones del funcionamiento interno.

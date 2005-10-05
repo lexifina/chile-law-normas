@@ -1,0 +1,1 @@
+Art. 94. Función básica: Proveer y mantener, a nivel nacional, el sistema de comunicaciones y de ayudas a la navegación aérea. Además, construir y mantener las instalaciones y obras anexas destinadas a servir de ayuda y protección a la navegación aérea.
