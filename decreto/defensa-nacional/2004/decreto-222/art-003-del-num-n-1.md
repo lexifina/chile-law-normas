@@ -1,0 +1,1 @@
+Art. 3. Será Director General de Aeronáutica Civil un Oficial General de la Rama del Aire, de la Fuerza Aérea de Chile, en servicio activo, que será el jefe superior del Servicio y el titular de las atribuciones que las leyes y reglamentos confieren a la DGAC.

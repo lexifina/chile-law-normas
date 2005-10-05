@@ -1,0 +1,1 @@
+Art. 14. Función básica: Realizar labores de difusión y entrega de información hacia el ámbito externo e interno, a través de los medios de comunicación social e institucional, a fin de mantener relaciones armónicas con organismos extrainstitucionales, mantener informado al personal de la Institución y promover la imagen corporativa de la DGAC.
