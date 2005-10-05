@@ -1,0 +1,1 @@
+Art. 2. En cumplimiento de su misión corresponde a este organismo ejecutar las funciones establecidas en el Título II de la ley Nº 16.752, en el Código Aeronáutico, y aquellas específicas que de ellas se derivan y que se consignan en el presente Reglamento.

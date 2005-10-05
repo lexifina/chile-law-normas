@@ -1,0 +1,1 @@
+Art. 12. Función básica: Preservar el patrimonio histórico, cultural y tecnológico de la aviación militar y civil, mediante la conservación de sus reliquias y la difusión de las etapas de su progreso e historia.
