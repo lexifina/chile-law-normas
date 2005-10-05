@@ -1,0 +1,1 @@
+Art. 84. Función básica: Ejecutar los procesos de obtención, mantención, desarrollo y término de los servicios del personal; asimismo, velar por el buen cumplimiento de las diferentes funciones del área de Prevención de Riesgos, Seguridad e Higiene Laboral y ejecutar el proceso de pago de remuneraciones y haberes del personal de la Institución.

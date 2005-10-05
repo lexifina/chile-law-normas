@@ -1,0 +1,1 @@
+Art. 80. Función básica: Ejecutar los procesos de personal, prevención de riesgos, instrucción y bienestar social, con el propósito de permitir que la Institución cuente con personal calificado y competente para la realización de las actividades aeronáuticas.

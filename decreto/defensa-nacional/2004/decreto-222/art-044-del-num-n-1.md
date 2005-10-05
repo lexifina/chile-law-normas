@@ -1,0 +1,1 @@
+Art. 44. Función básica: Fiscalizar las operaciones aéreas de la aviación civil que se desarrollan en el país y el cumplimiento de las normas que las regulan, además, otorgar, renovar o suspender los certificados y autorizaciones necesarias para ejercer las actividades aeronáuticas.

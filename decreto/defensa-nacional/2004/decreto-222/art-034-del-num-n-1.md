@@ -1,0 +1,1 @@
+Art. 34. Función básica: Controlar y monitorear la gestión institucional con el propósito de asesorar al Director General y Directores en la toma de decisiones a través de la entrega de información confiable, oportuna y fidedigna acerca del quehacer administrativo, logístico y operativo de la Institución.
