@@ -1,0 +1,1 @@
+Art. 60. Función básica: Administrar el espacio aéreo aplicando normas y procedimientos de navegación aérea. Instruir y calificar al personal especializado para suministrar servicio de control de tránsito aéreo, servicio de información de vuelo, servicio de alerta y servicio de información aeronáutica.

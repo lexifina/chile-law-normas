@@ -1,0 +1,1 @@
+Art. 96. Función básica: Proporcionar, según corresponda, el apoyo de bienes, contratación de servicios, transporte e infraestructura. Además, administrar el mantenimiento de depósito y correctivo de los vehículos extintores de incendio del Servicio.

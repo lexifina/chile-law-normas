@@ -1,0 +1,1 @@
+Art. 76. Función básica: Proporcionar e intercambiar información meteorológica pronosticada y en tiempo real para apoyar toda actividad que la requiera, manteniendo operativas las redes de estaciones meteorológicas.

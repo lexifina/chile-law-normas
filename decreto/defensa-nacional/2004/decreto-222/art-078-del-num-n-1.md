@@ -1,0 +1,1 @@
+Art. 78. Función básica: Proporcionar servicios meteorológicos y climatológicos a las diferentes actividades socioeconómicas del país. Realizar y participar en actividades técnicas y científicas, en coordinación con organismos nacionales e internacionales afines y administrar el Banco Nacional de Datos Meteorológicos.
