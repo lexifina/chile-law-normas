@@ -1,0 +1,1 @@
+Art. 56. Función básica: Planificar, controlar las actividades de los organismos dependientes del Departamento "Aeródromos y Servicios Aeronáuticos", y las que se le asignen a fin de asegurar una gestión eficaz y eficiente del Departamento.

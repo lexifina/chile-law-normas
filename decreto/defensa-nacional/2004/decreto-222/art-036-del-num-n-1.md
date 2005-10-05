@@ -1,0 +1,1 @@
+Art. 36. Función básica: Elaborar, armonizar y actualizar la normativa aeronáutica, a través de la publicación de reglamentos, normas, procedimientos y otros documentos que permitan a la Institución cumplir con sus funciones técnicas y administrativas.
