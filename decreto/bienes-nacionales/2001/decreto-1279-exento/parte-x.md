@@ -2,12 +2,12 @@ I.- Adjudícase la concesión onerosa directa a la sociedad Maderas de Aysén S.
 Lote "A" - Superficie: 24.638 Hás.
 Norte : Terreno Fiscal, separado por línea imaginaria;
 Este : Terreno Fiscal, separado por línea imaginaria y terreno particular, separado por faja; línea de las aguas máximas del Estero Norte; faja; línea de las aguas máximas del Río Ibáñez; faja; línea de las aguas máximas del Río Chiflón; faja; línea de las aguas máximas del Río Chiflón; y faja;
-Sur : Terreno Fiscal, separado por línea imaginaria;
-y terreno particular, separado por faja; línea de las aguas máximas del Río Cajón y faja, y Oeste : Terreno Fiscal, separado por línea imaginaria;
-línea de las aguas máximas del Estero Pichimahuida; línea imaginaria; línea de las aguas máximas del Estero El Frío; línea imaginaria; línea de las aguas máximas del Río Ibáñez; y línea imaginaria.
+Sur : Terreno Fiscal, separado por línea imaginaria; y terreno particular, separado por faja; línea de las aguas máximas del Río Cajón y faja, y
+Oeste : Terreno Fiscal, separado por línea imaginaria; línea de las aguas máximas del Estero Pichimahuida; línea imaginaria; línea de las aguas máximas del Estero El Frío; línea imaginaria; línea de las aguas máximas del Río Ibáñez; y línea imaginaria.
 Lote "B" - Superficie: 2.458,00 Hás.
 Norte : Terreno particular, separado por faja y terreno particular, separado por línea imaginaria;
-Este : Terreno particular, separado por faja; Sur : Línea de las aguas máximas del Río Ibáñez, y terreno particular, separado por faja, y
+Este : Terreno particular, separado por faja;
+Sur : Línea de las aguas máximas del Río Ibáñez, y terreno particular, separado por faja, y
 Oeste : Terreno particular, separado por faja.
 Lote "C" - Superficie: 3.216,00 Hás.
 Norte : Línea de las aguas máximas de la Laguna Los Coigües y terreno particular, separado por faja;
