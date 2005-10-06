@@ -30,8 +30,7 @@ Esta obra implica la intervención en instalaciones existentes, propiedad de la 
 1.4 Principales actividades a desarrollar por la empresa propietaria
 La empresa propietaria de las instalaciones de este tramo deberá efectuar a lo menos las siguientes actividades, cautelando en todo momento la seguridad de suministro en el SIC:
 . Compra e instalación interruptores en las líneas 154 kV Itahue - Alto Jahuel.
-. Compra de los terrenos para instalar los
-interruptores e instalación de los sistemas de comunicaciones para su telecontrol.
+. Compra de los terrenos para instalar los interruptores e instalación de los sistemas de comunicaciones para su telecontrol.
 . Construcción de las instalaciones necesarias para la operación y funcionamiento de las instalaciones.
 1.5 Características técnicas del proyecto
 - Dos interruptores de 220 kV para ser energizados en 154 kV, que permitan el seccionamiento de las líneas 154 kV Itahue - Alto Jahuel en el sector sur de Punta de Cortés.
@@ -79,33 +78,32 @@ El proceso de licitación y construcción de esta obra deberá iniciarse a más 
 1.7 Valor de Inversión y COMA
 El Valor de Inversión referencial de esta obra es de 10,9 millones de dólares, moneda de los Estados Unidos de Norteamérica.
 El COMA para este proyecto se establece en un 3% de su V.I.
-V Descripción del Proyecto
-1.1 Nombre de Proyecto: Energización en 500 kV del tramo Alto Jahuel - Polpaico
-1.2 Descripción general del Proyecto
-Este proyecto se ubica en la zona central del país, específicamente en la Región Metropolitana y consiste en energizar en 500 kV los actuales circuitos en 220 kV que unen la subestación Polpaico - Alto Jahuel, mediante la:
-- Conexión de los circuitos N° 1 y N° 2 del tramo Polpaico - El Rodeo a la actual línea de 500 kV Ancoa - Alto Jahuel N° 2, mediante su apertura en el sector El Rodeo.
+V.- Descripción y características técnicas del Proyecto:
+1.1 Nombre del Proyecto
+Energización en 500 kV del tramo Alto Jahuel- Polpaico.
+1.2 Empresa Propietaria del Proyecto Este Proyecto corresponde a una ampliación de las instalaciones existentes, de propiedad de la empresa HQI Transelec Chile S. A., por lo que el desarrollo de esta obra debe ser ejecutado por esta empresa.
+1.3 Descripción General del Proyecto Este proyecto se ubica en la zona central del país, específicamente en la Región Metropolitana y consiste en energizar en 500 kV los actuales circuitos en 220 kV que unen la subestación Polpaico - Alto Jahuel, mediante la:
+. Conexión del circuito Nº1 del tramo Polpaico - El Rodeo a la barra de 500 kV de la subestación Alto Jahuel.
+. Conexión del circuito Nº 2 del tramo Polpaico - El Rodeo a la actual línea de 500 kV Ancoa - Alto Jahuel Nº 2.
 El actual tramo troncal Alto Jahuel - Polpaico consta de dos circuitos de 220 kV, de una longitud aproximada de 62,2 km desde la subestación Polpaico hasta el punto denominado El Rodeo, y de 9,7 km desde este punto hasta la subestación Alto Jahuel. Estos circuitos se encuentran construidos con estructuras y aislamiento diseñados para poder operar en el nivel de 500 kV.
-El tramo de línea en 220 kV de 9,7 km entre El Rodeo y Alto Jahuel, y el paño en 220 kV correspondiente, serán utilizados en el proyecto de ampliación del tramo troncal Alto Jahuel - Chena.
-1.3 Principales actividades a desarrollar por la empresa propietaria
-La empresa propietaria de este tramo deberá efectuar, a lo menos, las siguientes actividades, cautelando en todo momento la seguridad de suministro en el SIC:
-Construcción patio de 500 kV en subestación Polpaico, con barra principal y de transferencia, dos paños de línea, un paño seccionador de barra, un paño de transferencia, un paño de transformación y dos paños para los reactores. Los nuevos interruptores de 500 kV deben incorporar la tecnología necesaria para permitir la energización de la unidad de transformación correspondiente.
-Traslado e instalación banco de autotransformadores 500/220 kV (3 unidades monofásicas), de 750 MVA, desde la subestación Ancoa a la subestación Polpaico. La subestación Polpaico debe contar con una unidad de autotransformador monofásico 500/220 kV, 250 MVA de reserva, por lo que la empresa propietaria de este tramo deberá adquirir e instalar dicha unidad en esta subestación.
-Compra e instalación de dos reactores 500 kV trifásicos, 75 MVAr, más la adquisición e instalación de la respectiva unidad de reserva en la subestación Polpaico.
-Construcción de un paño de 220 kV en el patio de 220 kV de la subestación Polpaico.
-Compra e instalación de sistema MAIS para el control de reactores de 500 kV.
-Compra e instalación de sistemas de servicios auxiliares de la subestación y de protección, control y medida correspondientes.
-Apertura línea Ancoa-Alto Jahuel Nº2 en El Rodeo y efectuar su interconexión con el circuito Nº1 y Nº2 El Rodeo-Polpaico.
-Adecuación compensación reactiva serie de las líneas 500 kV Ancoa - Alto Jahuel Nº1 y Ancoa - El Rodeo - Polpaico Nº2, en la subestación Ancoa.
-1.4 Características técnicas del proyecto
-Tramo Ancoa 500 - Polpaico 500: línea simple circuito, tensión 500 kV, capacidad 1400 MVA a 30º C con sol, compensación serie en Ancoa 500, autotransformador 500/220 kV 750 MVA en subestación Polpaico 500, autotransformador monofásico 500/220 kV, 250 MVA de reserva, dos reactores de 500 kV, 75 MVAr, un reactor 500 kV, 75 MVAr de respaldo.
-- Tramo Ancoa 500 - Alto Jahuel 500: línea simple circuito, tensión 500 kV, capacidad 1400 MVA a 30ºC con sol, compensación serie en Ancoa 500.
-1.5 Empresa Propietaria
-Esta obra corresponde a una Ampliación de instalaciones existentes, propiedad de la empresa HQI Transelec Chile S.A., por lo que el desarrollo de esta obra debe ser ejecutado por esta empresa.
-1.6 Construcción y Entrada en Operaciones
-La construcción de esta obra deberá iniciarse a más tardar 60 días de finalizada la licitación respectiva, debiendo en todo caso entrar en operaciones a más tardar el 31 de marzo de 2007.
+1.4 Principales actividades a realizar por la Empresa La empresa propietaria de este tramo deberá efectuar, a lo menos, las siguientes actividades, cautelando en todo momento la seguridad de suministro en el SIC:
+. Construcción patio de 500 kV en subestación Polpaico, con barra principal y de transferencia, dos paños de línea, un paño seccionador de barra, un paño de transferencia, un paño de transformación y dos paños para los reactores.
+Los nuevos interruptores de 500 kV deben incorporar la tecnología necesaria para permitir la energización de la unidad de transformación correspondiente.
+. Traslado e instalación banco de autotransformadores 500/220 kV (3 unidades monofásicas), de 750 MVA, desde la subestación Ancoa a la subestación Polpaico. La subestación Polpaico debe contar con una unidad de autotransformador monofásico 500/220 kV, 250 MVA de reserva, por lo que la empresa propietaria de este tramo deberá adquirir e instalar dicha unidad en esta subestación.
+. Compra e instalación de dos reactores 500 kV trifásicos, 75 MVAr, más la adquisición e instalación de la respectiva unidad de reserva en la subestación Polpaico.
+. Construcción de un paño de 220 kV en el patio de 220 kV de la subestación Polpaico.
+. Compra e instalación de sistema MAIS para el control de reactores de 500 kV.
+. Compra e instalación de sistemas de servicios auxiliares de la subestación y de protección, control y medida correspondientes.
+. Apertura línea Ancoa - Alto Jahuel Nº2 en El Rodeo y efectuar su interconexión con el circuito Nº1 y Nº2 El Rodeo - Polpaico.
+. Adecuación compensación reactiva serie de las líneas 500 kV Ancoa - Alto Jahuel Nº1 y Ancoa - El Rodeo - Polpaico Nº2, en la subestación Ancoa.
+1.5 Características Técnicas del Proyecto . Tramo Ancoa 500 - Polpaico 500: línea simple circuito, tensión 500 kV, capacidad 1400 MVA a 30º C con sol, compensación serie en Ancoa 500, autotransformador 500/220 kV 750 MVA en subestación Polpaico 500, autotransformador monofásico 500/220 kV, de 250 MVA de reserva, dos reactores de 500 kV, 75 MVAr, un reactor de 500 kV, 75 MVAr de respaldo.
+. Tramo Ancoa 500 - Alto Jahuel 500: línea simple circuito, tensión 500 kV, capacidad 1400 MVA a 30º C con sol, compensación serie en Ancoa 500.
+1.6 Construcción y Entrada en Operación
+El proceso de licitación y adjudicación del Proyecto deberá estar finalizado, a más tardar, dentro de los dos meses siguientes a la fecha de publicación del presente decreto en el Diario Oficial.
+El Proyecto deberá ser construido y entrar en operación, a más tardar, dentro de los 30 meses siguientes a la fecha de adjudicación de la licitación.
 1.7 Valor de Inversión y COMA
-El Valor de Inversión referencial de esta obra es de 27,9 millones de dólares, moneda de los Estados Unidos de Norteamérica.
-El COMA para este proyecto se establece en un 3% de su V.I.
+El Valor de Inversión referencial del Proyecto es de 36,5 millones de dólares, moneda de los Estados Unidos de Norteamérica.
+El Costo de Operación, Mantención y Administración del Proyecto, en adelante e indistintamente, el "COMA", se establece en un 3% del Valor de Inversión antes especificado.
 VI. Descripción del Proyecto
 1.1 Nombre de Proyecto: Seccionamiento de la línea 220 kV Nueva Temuco - Puerto Montt en Valdivia
 1.2 Descripción general del Proyecto
