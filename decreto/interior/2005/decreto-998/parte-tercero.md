@@ -1,0 +1,2 @@
+Artículo tercero: La ayuda especificada en el artículo 1º será enviada, a la brevedad, en el vuelo comercial Lan (cargo) a la ciudad de Miami, Estado de Florida, desde donde será transportada a la ciudad de Dallas, Texas, Estados Unidos de América.
+El costo de traslado de la ayuda solicitada será asumido por el Ministerio del Interior, con cargo al item 05.01.01.24.03.002, "Para atender situaciones de emergencia", del presupuesto de la Secretaría y Administración General para el año 2005.
