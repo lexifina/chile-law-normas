@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO PARA LA APLICACION DE LA ASIGNACION DE ESTIMULO ASOCIADA AL CUMPLIMIENTO DE PLANES DE MEJORAMIENTO DE LA GESTION Y DE EFICIENCIA INSTITUCIONAL DEL MINISTERIO DE RELACIONES EXTERIORES ESTABLECIDA EN EL ARTICULO 2º DE LA LEY Nº 19.999
+Núm. 192.- Santiago, 4 de agosto de 2005.- Vistos: El artículo 32 Nº 8 de la Constitución Política de la República, el DFL Nº 33, de 1979, del Ministerio de Relaciones Exteriores, y el artículo segundo de la ley Nº 19.999, y
+Considerando: La necesidad de dotar a los jefes superiores de los servicios del Ministerio de Relaciones Exteriores que se indican más adelante de instrumentos destinados a mejorar la gestión y la eficiencia institucional a través del cumplimiento de metas orientadas a brindar un mejor servicio a la ciudadanía,
+Decreto:
+Apruébese el siguiente Reglamento para la aplicación de la Asignación de Estímulo mensual asociada al cumplimiento de planes de mejoramiento de la gestión y de eficiencia institucional del Ministerio de Relaciones Exteriores establecida en el articulo 2º de la ley 19.999.
