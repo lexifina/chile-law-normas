@@ -22,13 +22,10 @@ llamado anterior
 Lugar de recepción de nuevos antecedentes:
 ARICA:18 de Septiembre Nº 122; fecha: 26 de Septiembre.
 Hora: de 9:00 a 13:00 hrs.
-IQUIQUE, Remodelación Oscar Bonilla Block D-11 hasta las
-13:00 hrs.
+IQUIQUE, Remodelación Oscar Bonilla Block D-11 hasta las 13:00 hrs.
 Lugar de postulación:
-ARICA:18 de Septiembre Nº 122, hora: de 9:00 a 13:00
-hrs.
-IQUIQUE, Remodelación Oscar Bonilla Block D-11 hasta
-las 13:00 hrs.
+ARICA:18 de Septiembre Nº 122, hora: de 9:00 a 13:00 hrs.
+IQUIQUE, Remodelación Oscar Bonilla Block D-11 hasta las 13:00 hrs.
 II 563 Vulnerabilidad 20 128.480 UF
 Habilitación social 10
 Condición de pobreza 30
@@ -43,7 +40,7 @@ seleccionado en
 llamado anterior
 Lugar de recepción de nuevos antecedentes: Serviu y delegaciones Fecha: 26 de Septiembre hasta las 13:00 hrs.
 Lugar de postulación: Serviu y delegaciones hasta las 13:00 hrs..
-III 533 Vulnerabilidad 10 87.600 UF
+III 554 Vulnerabilidad 10 87.600 UF
 Habilitación social 20
 Condición de pobreza 30
 Menor monto 20
@@ -64,19 +61,13 @@ subsidio
 Mayor monto promedio 20
 aportes de terceros
 Lugar de recepción de nuevos antecedentes:
-Serviu: Bellavista Nº 168, entrepiso, Valparaíso Hasta
-las 14:00 hrs.
-Delegación de Quillota: San Martín Nº 50, Quillota
-Hasta las 14:00 hrs.
-Delegación San Antonio: Barros Luco Nº 1490, San
-Antonio Hasta las 14:00 hrs.
-Delegación San Felipe: Av. Bernardo O'Higgins Nº 115,
-San Felipe Hasta las 14:00 hrs.
-Oficina Local de La Ligua: Vicuña Mackenna Nº 198, La
-Ligua Hasta las 14:00 hrs.
+Serviu: Bellavista Nº 168, entrepiso, Valparaíso Hasta las 14:00 hrs.
+Delegación de Quillota: San Martín Nº 50, Quillota Hasta las 14:00 hrs.
+Delegación San Antonio: Barros Luco Nº 1490, San Antonio Hasta las 14:00 hrs.
+Delegación San Felipe: Av. Bernardo O'Higgins Nº 115, San Felipe Hasta las 14:00 hrs.
+Oficina Local de La Ligua: Vicuña Mackenna Nº 198, La Ligua Hasta las 14:00 hrs.
 Fecha: 26 de Septiembre hasta 14:00 hrs.
-Lugar de postulación: Los mismos señalados para
-presentar los proyectos
+Lugar de postulación: Los mismos señalados para presentar los proyectos
 VI 532 Vulnerabilidad 15 86.532 UF
 Habilitación social 15
 Condición de pobreza 30
@@ -125,13 +116,9 @@ Menor monto promedio 20
 subsidio
 Mayor monto promedio 20
 aportes de Terceros
-Lugar de recepción de nuevos antecedentes: Serviu Aysén
-Dpto. Operaciones Habitacionales, Freire N° 5 primer
-piso, Coyhaique
+Lugar de recepción de nuevos antecedentes: Serviu Aysén Dpto. Operaciones Habitacionales, Freire N° 5 primer piso, Coyhaique
 Fecha: 26 de Septiembre hasta las 17:00 hrs.
-Lugar de postulación: Serviu Aysén Depto Operaciones
-Habitacionales, Freire N° 5 primer piso, Coyhaique
-hasta las 17:00 hrs.
+Lugar de postulación: Serviu Aysén Depto Operaciones Habitacionales, Freire N° 5 primer piso, Coyhaique hasta las 17:00 hrs.
 XII 543 Vulnerabilidad 20 76.166 U.F
 Habilitación social 20
 Condición de pobreza 20
@@ -143,12 +130,9 @@ Puntaje adicional al 20
 proyecto no seleccionado
 en llamado anterior
 Lugar de recepción de nuevos antecedentes:
-Punta Arenas: Croacia Nº 722 Fecha: 26 de Septiembre
-hasta las 17:00 hrs.
-Puerto Natales: Ladrilleros Nº 516 Fecha: 26 de
-Septiembre hasta las 17:00 hrs.
-Lugar de postulación: Punta Arenas: Croacia Nº 722
-hasta las 17:00 hrs.
+Punta Arenas: Croacia Nº 722 Fecha: 26 de Septiembre hasta las 17:00 hrs.
+Puerto Natales: Ladrilleros Nº 516 Fecha: 26 de Septiembre hasta las 17:00 hrs.
+Lugar de postulación: Punta Arenas: Croacia Nº 722 hasta las 17:00 hrs.
 Puerto Natales: Ladrilleros Nº 516 hasta las 17:00 hrs.
 RM 564 Vulnerabilidad 20
 Habilitación social 20
@@ -161,11 +145,9 @@ Puntaje adicional 20
 al proyecto no
 seleccionado en
 llamado anterior
-Lugar de recepción de nuevos antecedentes: Arturo Prat
-48, 6º piso Santiago Centro
-Fecha: 08 de Junio hasta las 17:00 hrs.
-Lugar de postulación: Arturo Prat 48- 6º piso Santiago
-Centro hasta las 17:00 hrs.
+Lugar de recepción de nuevos antecedentes: Arturo Prat 48, 6º piso Santiago Centro
+Fecha: 26 de septiembre hasta las 17:00 hrs.
+Lugar de postulación: Arturo Prat 48- 6º piso Santiago Centro hasta las 17:00 hrs.
 3º.- A los criterios de selección antes señalados se agrega el puntaje correspondiente al Jurado Regional, el que no podrá ser superior a 20 puntos y cuyos criterios han sido definidos con anterioridad, sobre los cuales los interesados se podrán informar en las oficinas del Serviu respectivo.
 El número de postulantes seleccionados en cada región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos para el otorgamiento del subsidio directo que para cada caso se fija en la tabla anterior.
 4º.- Mediante resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de los grupos y de miembros seleccionados. La difusión de dichas nóminas se realizará en un periódico de circulación regional o nacional. Mediante resoluciones fundadas del Director del Serviu se podrá modificar la lista de beneficiarios con objeto de acoger renuncias y reemplazos en los proyectos seleccionados.
