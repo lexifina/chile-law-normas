@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el D.S. Nº 96 en su texto modificado por el D.S. Nº127, ambos de Vivienda y Urbanismo de 2005, en el sentido de reemplazar el inciso primero del artículo 8º por el siguiente:
+"Si a la fecha de publicación del presente decreto el deudor se encontraba en mora, no se iniciará la cobranza judicial o ésta se suspenderá si se encontraba en tramitación, en cualquiera de ambos casos hasta el 31 de enero de 2006. Expirada esta fecha lo anterior regirá sólo respecto de aquellos deudores que hubieren suscrito convenio conforme al artículo 7º mientras estén dando cumplimiento al convenio.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
