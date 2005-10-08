@@ -1,1 +1,0 @@
-Artículo 47.- La resolución que autorice la elaboración de una autovacuna señalará el nombre del laboratorio productor, el predio o plantel donde se aplicará, la especie animal que será objeto de la vacunación y las condiciones de elaboración y uso de la autovacuna.

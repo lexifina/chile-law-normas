@@ -1,2 +1,0 @@
-Artículo 22.- El Servicio fiscalizará el cumplimiento de los requisitos indicados en los artículos precedentes y en caso de observar deficiencias en su instalación o funcionamiento, las comunicará al propietario o a su representante legal, debiendo fijar un plazo prudencial para subsanarlos o corregirlos.
-En el caso de que tales defectos no se subsanen dentro del plazo fijado, el Servicio ordenará la clausura del establecimiento, medida que se mantendrá hasta que se corrijan dichos defectos.

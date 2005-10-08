@@ -1,1 +1,0 @@
-Artículo 29.- El propietario y el Director Técnico del establecimiento responderán de la adquisición, mantención, tenencia y empleo de los estupefacientes, productos farmacéuticos que causan dependencia y otros sometidos a controles especiales en la forma y condiciones que establece la normativa pertinente.
