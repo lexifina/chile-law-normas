@@ -1,0 +1,1 @@
+Artículo 31: Todo sistema de control de calidad se conformará a la noción de seguridad integrada, entendiéndose por tal, el conjunto de normas y procedimientos planificados y sistematizados, necesarios para garantizar la calidad del producto terminado.
