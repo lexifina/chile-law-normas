@@ -1,1 +1,0 @@
-Por resolución exenta Nº2.399, de 27 de agosto de 2004 de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº201111707 presentada por CHILE SEAFOOD S.A., para instalar y operar un centro de cultivo ubicado en Isla Kent, sector 2 sur, XI Región.
