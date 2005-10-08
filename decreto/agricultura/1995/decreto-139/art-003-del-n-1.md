@@ -1,1 +1,0 @@
-Artículo 3°.- Corresponderá al Servicio verificar el cumplimiento de los requisitos establecidos en este Reglamento e inspeccionar y controlar los establecimientos que fabrican, importan o distribuyan productos.

@@ -1,3 +1,0 @@
-Artículo 59.- En la rotulación de los envases o en un folleto adjunto, se deberá indicar, en idioma español, a lo menos, nombre genérico y comercial, si lo tuviere; forma farmacéutica; contenido; composición de la fórmula; indicaciones y vía de administración; modo de empleo; advertencias, precauciones y contraindicaciones; condiciones de almacenamiento y conservación, nombre y domicilio del laboratorio productor o del importador, según el caso; fecha de expiración, número de Registro otorgado por el Servicio en que figure la sigla S.A.G. y clave de fabricación.
-Además, deberá señalarse en forma destacada la leyenda "USO VETERINARIO".
-En la rotulación o en el texto de los anexos de un producto de importación, podrán emplearse otros idiomas además del español.

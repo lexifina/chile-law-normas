@@ -1,1 +1,0 @@
-Artículo 38.- De cada partida, serie o lote de producto terminado, deberán conservarse muestras de referencia o contramuestras, convenientemente rotuladas y almacenadas hasta un año después de la fecha de expiración del producto.

@@ -1,1 +1,0 @@
-Artículo 16.- Si fuere necesario aplicar con urgencia un producto no registrado que no tenga un similar también registrado, el Servicio podrá aprobar mediante resolución fundada, su internación, elaboración, expendio y uso bajo las condiciones que indique.

@@ -1,1 +1,0 @@
-Artículo 14.- A petición del interesado y mediante resolución fundada del Servicio, podrá modificarse la fórmula en lo relativo a sus excipientes, la denominación, presentación o capacidad del envase, tipo del mismo, el rotulado gráfico y el período de eficacia de un producto, así como el contenido de los folletos de información y de los textos de propaganda.

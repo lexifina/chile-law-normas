@@ -1,1 +1,0 @@
-Artículo 24.- El profesional que asuma la dirección técnica de un laboratorio o de un departamento de producción y de control de calidad comunicará este hecho oportunamente al Servicio, así como el término de sus funciones.

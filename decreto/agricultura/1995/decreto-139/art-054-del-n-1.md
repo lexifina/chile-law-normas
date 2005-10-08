@@ -1,1 +1,0 @@
-Artículo 54.- La comercialización de productos se efectuará en depósitos o lugares que se encuentren inscritos en un rol especial que llevará el Servicio, para los efectos de fiscalización. Estos depósitos funcionarán bajo la dirección técnica de un profesional responsable.

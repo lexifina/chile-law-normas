@@ -1,1 +1,0 @@
-Artículo 19.- Las plantas y especialmente las áreas de almacenamiento, fabricación y control de calidad deberán ajustarse a las exigencias establecidas en las prácticas de buena manufactura recomendadas por la Organización Mundial de la Salud (OMS), asegurando, además, el tratamiento previo de desechos para impedir la contaminación del medio ambiente.

@@ -1,1 +1,0 @@
-Artículo 11.- El plazo que dispondrá el Servicio para registrar un producto, no podrá exceder de seis meses, a contar desde la fecha de ingreso de la solicitud, con todos sus antecedentes y del pago del arancel respectivo.
