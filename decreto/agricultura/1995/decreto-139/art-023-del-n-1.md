@@ -1,3 +1,0 @@
-Artículo 23.- La dirección técnica de un laboratorios de productos farmacéuticos de uso exclusivamente veterinario y los departamentos de producción y de control de calidad de los mismos, estarán a cargo de profesionales idóneos quienes serán, además, los responsables ante la autoridad del cumplimiento de las disposiciones de este reglamento.
-Los laboratorios deberán comunicar al Servicio el nombre de los profesionales a que se refiere el inciso anterior, los de sus reemplazantes y los datos necesarios para su cabal individualización.
-La dirección técnica será ejercida durante todo el tiempo de funcionamiento de laboratorio.
