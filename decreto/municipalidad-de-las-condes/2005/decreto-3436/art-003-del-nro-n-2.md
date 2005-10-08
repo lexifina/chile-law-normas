@@ -1,0 +1,5 @@
+Artículo 3º: De la Postulación
+Los taxistas que cumplan con los requisitos que establece la presente ordenanza y todas las exigencias que establece la ley para los vehículos y personas que se desempeñan en el rubro, podrán postular a ocupar en forma preferencial los distintos espacios que existan en los estacionamientos reservados para taxis.
+Los taxistas interesados podrán optar en sus postulaciones hasta un máximo de 2 puntos de ubicación en la Comuna en los cuales existan estacionamientos reservados para taxis.
+Las postulaciones se harán en la Dirección de Tránsito y Transporte Público, en formulario para postulaciones.
+En el evento que se ponga término a la autorización de ocupación de estacionamiento reservado para taxi por la causal establecida en la letra c) del artículo 9º, dicho conductor de taxi tendrá derecho a postular nuevamente al mismo paradero o a otro, previo pago de los derechos municipales adeudados y siempre que cumpla con todos los requisitos de la presente ordenanza y las exigencias que establece la ley para los vehículos y personas del rubro.
