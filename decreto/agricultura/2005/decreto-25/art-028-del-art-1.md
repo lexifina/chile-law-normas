@@ -1,0 +1,2 @@
+Artículo 28: El control de calidad es el sistema que tiene por objeto certificar, durante todas las etapas, la elaboración de partidas de productos conforme a las especificaciones de identidad, potencia, pureza y demás requisitos establecidos en sus respectivas monografías.
+La responsabilidad de la calidad de los productos corresponderá a los fabricantes o importadores, en lo que fuere pertinente.

@@ -1,0 +1,2 @@
+Artículo 1º transitorio: Las solicitudes de registro en trámite al momento de publicación del presente Reglamento se regirán por las normas vigentes al tiempo de la solicitud.
+El plazo de seis meses de anticipación para solicitar la renovación del registro de un producto que por este Reglamento se establece, comenzará a regir para aquellos productos cuyo registro expire a partir del primero de febrero de 2006.
