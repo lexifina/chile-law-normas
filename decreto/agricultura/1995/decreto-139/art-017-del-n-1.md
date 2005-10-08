@@ -1,1 +1,0 @@
-Artículo 17.- Los laboratorios de producción, en adelante los laboratorios, son los establecimientos en que se elaboran, fraccionan y envasan productos. Los laboratorios podrán, además, fabricar, importar o distribuir materias primas para elaborar productos e importar y distribuir productos a granel o terminados.

@@ -1,1 +1,0 @@
-Artículo 13.- El Servicio podrá cancelar la inscripción de un producto en el Registro, si con posterioridad se comprueba que éste no cumple con los requisitos que habilitaron su inscripción o si el interesado así lo solicita.

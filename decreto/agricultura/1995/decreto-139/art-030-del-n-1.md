@@ -1,1 +1,0 @@
-Artículo 30.- La producción de cada partida, serie o lote de un producto se consignará en un documento denominado "Planilla de Fabricación". Los laboratorios deberán conservar tales planillas por el término de un año, contados desde la fecha de expiración del respectivo producto.
