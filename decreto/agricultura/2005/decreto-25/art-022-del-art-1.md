@@ -1,0 +1,3 @@
+Artículo 22: Los laboratorios de producción deberán funcionar bajo la dirección técnica de un profesional en química y farmacia, medicina veterinaria o bioquímica, u otro profesional idóneo. Este profesional será responsable ante la autoridad del cumplimiento de las disposiciones de este Reglamento. La producción y el control de calidad en estos establecimientos, deberá desarrollarse bajo la responsabilidad de profesionales independientes entre sí.
+Los laboratorios deberán comunicar al Servicio el nombre de los profesionales a que se refiere el inciso anterior, los de sus reemplazantes y los datos necesarios para su cabal individualización.
+La dirección técnica será ejercida durante todo el tiempo de funcionamiento del laboratorio.
