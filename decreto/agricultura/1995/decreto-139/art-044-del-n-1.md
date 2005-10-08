@@ -1,1 +1,0 @@
-Artículo 44.- Cada fabricante, importador o distribuidor será responsable de la recuperación oportuna de una partida, serie o lote distribuido cuando el Servicio así lo determine, por motivos justificados.

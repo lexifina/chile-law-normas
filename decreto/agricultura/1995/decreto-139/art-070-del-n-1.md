@@ -1,1 +1,0 @@
-Artículo 70.- Cualquier infracción a las disposiciones del presente reglamento se sancionará con la multa establecida en el artículo 16 del DFL. RRA. 16 de 1963, en la forma indicada en la Ley N° 18.755 de 1989, modificada por la Ley N° 19.283 de 1994.
