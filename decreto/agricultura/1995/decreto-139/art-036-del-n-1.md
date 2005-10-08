@@ -1,1 +1,0 @@
-Artículo 36.- Para verificar la calidad de las materias primas, material de envase y empaque de los productos en todas las etapas del proceso de elaboración, los laboratorios externos de control de calidad deberán ajustarse a los métodos y procedimientos de análisis fijados por el departamento a que se refiere el artículo anterior.

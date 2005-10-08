@@ -1,1 +1,0 @@
-Artículo 32.- El Servicio verificará las características de calidad de los productos a través de inspecciones selectivas en los establecimientos de fabricación, de distribución o de ejecución de análisis de muestras de productos, en cualquiera de sus etapas de elaboración, distribución o expendio.

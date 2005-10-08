@@ -1,1 +1,0 @@
-Artículo 3°.- Los productos que se encuentren autorizados por el Instituto de Salud Pública y que no cumplan con las exigencias establecidas para su registro por este reglamento, tendrán un plazo de cinco años, a contar de la fecha de publicación del mismo en el Diario Oficial, para dar cumplimiento a tales exigencias.

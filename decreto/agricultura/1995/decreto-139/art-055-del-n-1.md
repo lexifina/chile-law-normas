@@ -1,1 +1,0 @@
-Artículo 55.- Los interesados en instalar un depósito o un lugar de expendio deberán comunicar al Servicio la individualización del propietario, dirección en que funcionará el establecimiento e individualización del profesional que tendrá a su cargo la responsabilidad técnica del mismo.
