@@ -1,0 +1,1 @@
+Artículo 8º: De la Fiscalización Fiscalizarán el cumplimiento de la presente ordenanza, Carabineros de Chile y/o los Inspectores Fiscales y/o Municipales según lo establece la Ley de Tránsito Nº 18.290 en su artículo 4º.

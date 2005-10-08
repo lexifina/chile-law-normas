@@ -1,0 +1,2 @@
+Artículo 1º: Del estacionamiento de taxis en la vía pública
+Los conductores de taxis que circulan en la comuna no podrán estacionar en la vía pública y en zonas de estacionamientos públicos en espera de conseguir pasajeros, sino solamente en los paraderos de uso libre o estacionamientos reservados, especialmente autorizados por la Municipalidad de Las Condes, los cuales contarán con la debida señalización.
