@@ -1,0 +1,19 @@
+Artículo 1: Para los efectos del presente Reglamento se entenderá por:
+1.- Certificado de libre venta: Documento extendido por la autoridad sanitaria competente del país de origen, el cual debe consignar que el establecimiento productor reúne las condiciones exigidas por la legislación sanitaria del país de procedencia, que tiene la autorización para elaborar, distribuir y vender el producto a importar, reproduciendo en forma íntegra la fórmula autorizada y si su expendio está sometido a algún régimen restrictivo o control especial.
+2.- Certificado sanitario de exportación: Documento extendido por la autoridad sanitaria competente del país de origen, el cual debe consignar que el establecimiento productor reúne las condiciones exigidas por la legislación sanitaria del país de procedencia y que tiene autorización para elaborar y exportar el producto en cuestión.
+3.- Estabilidad: Mantención de las especificaciones señaladas y aceptadas en la monografía de una forma farmacéutica que aseguran identidad, potencia, calidad, eficacia y pureza inalterables, desde su preparación, hasta la fecha de expiración.
+4.- Establecimiento animal: Corresponde a todo lugar donde exista una unidad productiva de animales, destinada a su utilización, tratamiento, crianza, engorda, comercialización, beneficio, faenamiento, producción de carnes, producción de leche, producción apícola, producción de genética o tránsito de ganado; se incluyen en esta definición, las clínicas veterinarias e hipódromos.
+5.- Estudio de estabilidad: Conjunto de pruebas y ensayos a que se somete un producto, en condiciones preestablecidas y que permitirá pronosticar o establecer su período de eficacia.
+6.- Forma farmacéutica: Estado físico o forma en la cual se presenta un producto para facilitar su fraccionamiento, dosificación, administración o empleo.
+7.- Lote: Fracción específica e identificada de una partida o serie.
+8.- Nombre genérico de un producto: Es la denominación aceptada para éste por la Organización Mundial de la Salud (O.M.S) bajo los distintivos y siglas "Denominaciones Comunes Internacionales" (DCI) o "International Nonpropietary Names" (INN), o por farmacopeas oficialmente reconocidas en el país.
+9.- Partida o serie: Cantidad de un producto obtenido en un ciclo de producción, a través de etapas continuadas y que se caracteriza por su homogeneidad.
+10.- Potencia: Actividad terapéutica de un producto para producir un efecto, verificada por ensayos de laboratorio o por datos clínicos controlados, obtenidos a través de la administración del producto en las condiciones de empleo prescritas.
+11.- Principio activo: Sustancia o mezcla de sustancias dotadas de efecto farmacológico específico, o bien, que sin poseer actividad farmacológica, al ser administrada al organismo adquieren dicha propiedad.
+12.- Producto: Producto farmacéutico de uso exclusivamente veterinario.
+13.- Producto adulterado: Es aquel que con posterioridad a su producción ha sido objeto de maniobras tendientes a alterar la fórmula aprobada o sufrido transformaciones o degradaciones que lo hagan inapto para los fines que se elaboró.
+14.- Productos biológicos: Son aquellos para cuya elaboración se recurre a sustancias originadas parcial o totalmente en procesos biológicos; se incluyen en este rubro, las vacunas, los sueros de origen animal, los antígenos, los alergenos, los antibióticos, las hormonas y las enzimas.
+15.- Producto contaminado: Es aquel que contiene microorganismos, parásitos o sustancias químicas que no corresponden a la fórmula registrada.
+16.- Producto falsificado: Es aquel en cuyo proceso de producción o fabricación se han empleado ingredientes distintos a los indicados en el momento del registro.
+17.- Servicio: Servicio Agrícola y Ganadero.
+Los plazos de días establecidos en este Reglamento son de días hábiles, entendiéndose que son inhábiles los días sábado, domingo y festivos.

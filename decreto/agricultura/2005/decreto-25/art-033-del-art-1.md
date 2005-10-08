@@ -1,0 +1,1 @@
+Artículo 33: Para verificar las características de los productos, materias primas, envase y empaques, los departamentos de control de calidad deberán utilizar las especificaciones y métodos de control aprobados al registrarse el producto.
