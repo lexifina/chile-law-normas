@@ -1,0 +1,1 @@
+Artículo 51: El envase de los productos deberá ser apto y adecuado para la conservación de su contenido, garantizar su inviolabilidad como producto terminado y estar de acuerdo con los estudios de estabilidad presentados al momento de su registro o de sus modificaciones.

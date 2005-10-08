@@ -1,0 +1,1 @@
+Artículo 13: A petición del interesado y mediante resolución del Servicio, podrá modificarse el registro de un producto, en tanto se acompañen antecedentes fundados y suficientes, siempre que no se agregue o retire principios activos o se cambie su forma farmacéutica. La transferencia de titularidad sobre productos registrados, se acreditará con los instrumentos correspondientes.
