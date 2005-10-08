@@ -1,0 +1,1 @@
+Artículo 34: Los establecimientos importadores deberán contar con un sistema de control de calidad para los productos que importen, el cual deberá implementarse y actuar en los mismos términos del artículo 32 de este Reglamento.

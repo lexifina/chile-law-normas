@@ -1,0 +1,5 @@
+Artículo 21: La fabricación de productos biológicos con componentes de origen animal, sólo podrá efectuarse en laboratorios que cumplan los requisitos de este Reglamento y que cuenten con equipos que permitan la descontaminación, neutralización, inactivación o incineración de los materiales de riesgo.
+El bioterio de producción y de infección, deberá instalarse en un recinto que reúna las condiciones que el Servicio establezca, considerando estándares o protocolos internacionales.
+Los laboratorios que fabriquen productos biotecnológicos deberán reunir los requisitos especiales de bioseguridad que en cada caso determine el Servicio considerando estándares o protocolos internacionales, sin perjuicio de lo que puedan establecer leyes y reglamentos especiales en materia de biotecnología moderna.
+Los laboratorios que fabriquen además otro tipo de productos, deberán tener infraestructuras independientes.
+La investigación y desarrollo de productos, deberá realizarse en instalaciones independientes de las de producción y control de calidad.
