@@ -1,0 +1,1 @@
+Artículo 67: Los laboratorios que según este Reglamento deben comunicar su instalación al Servicio para que éste pueda verificar que cumple con los requisitos del presente Reglamento, podrán obtener tal reconocimiento sin visita oficial a sus instalaciones en casos excepcionales y calificados, cuando del análisis de sus memorias descriptivas no resulte de riesgo.

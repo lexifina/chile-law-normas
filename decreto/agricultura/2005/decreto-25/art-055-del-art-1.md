@@ -1,0 +1,2 @@
+Artículo 55: La partida o serie de un producto se identificará mediante un código o clave que permita identificarlo en cualquiera de las etapas de producción, almacenamiento, distribución y comercio, y deberá reproducirse en las etiquetas y estuches de cada unidad del producto terminado.
+Dicha clave deberá ser informada al Servicio por el laboratorio de producción así como sus modificaciones y las diferentes claves que utilice el mismo laboratorio o distribuidor en uso de licencias extranjeras o convenios con terceros, según proceda.

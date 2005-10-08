@@ -1,0 +1,1 @@
+Artículo 69: Cualquier infracción a las disposiciones del presente Reglamento se sancionará con la multa establecida en el artículo 16 del DFL RRA 16 de 1963, en la forma indicada en la ley Nº 18.755 de 1989, modificada por la ley Nº 19.283 de 1994.
