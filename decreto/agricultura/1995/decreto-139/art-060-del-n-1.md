@@ -1,3 +1,0 @@
-Artículo 60.- Para los efectos señalados en el artículo anterior, todas las etiquetas o rótulos presentados al momento de solicitar la autorización o registro sanitario, deberán corresponder lo más fielmente posible a la composición tipográfica definitiva que tendrán una vez aprobados, sin perjuicio de las modificaciones que pueda introducirles el Servicio.
-La misma exigencia regirá para las modificaciones posteriores de tales etiquetas o rótulos.
-Tratándose de productos cuyas unidades están protegidas en tiras de celofán, aluminio y otro material o en los que se emplee el sistema blíster pack, cada tira o lámina deberá llevar impreso el nombre registrado del producto que corresponda a su rótulo externo y la dosis unitaria, si tuviere más de una.

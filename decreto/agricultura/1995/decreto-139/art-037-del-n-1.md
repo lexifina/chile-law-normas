@@ -1,1 +1,0 @@
-Artículo 37.- El sistema de control de calidad que adopten los importadores de productos a granel o terminados podrá desarrollarse en sus propios departamentos de inspección de calidad o en los laboratorios externos que les presten tales servicios.

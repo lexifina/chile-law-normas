@@ -1,1 +1,0 @@
-Artículo 51.- El Servicio aprobará la internación de elementos microbiológicos vivos para efectuar pruebas experimentales. En la respectiva solicitud deberá describirse en forma detallada la naturaleza del producto, el método de experimentación y el propósito de la misma.

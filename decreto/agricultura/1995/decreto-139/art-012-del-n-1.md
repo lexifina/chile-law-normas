@@ -1,1 +1,0 @@
-Artículo 12.- Todo registro sanitario tendrá una vigencia de cinco años, contado desde la fecha de su otorgamiento. Si al término de este lapso el registro no fuere cancelado, se entenderá renovado por períodos iguales y sucesivos, previo pago del arancel correspondiente, el que corresponderá a un 50% del tarifado vigente para el registro de un producto por primera vez.

@@ -1,1 +1,0 @@
-Artículo 64.- En caso de productos importados terminados, el establecimiento responsable de la distribución o venta, a cualquier título, deberá declarar la clave del país de origen, señalando su interpretación, la que podrá ser objetada si el Servicio lo estima conveniente.

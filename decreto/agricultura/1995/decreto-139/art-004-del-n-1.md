@@ -1,4 +1,0 @@
-Artículo 4°.- El registro sanitario o registro es el procedimiento destinado a verificar la calidad, eficacia e inocuidad de un producto, que consiste en el reconocimiento, evaluación de sus antecedentes y de su metodología analítica como apto para su uso en animales y en su incorporación en un rol especial, correlativo, que llevará el Servicio.
-La aprobación o rechazo de un producto se hará mediante una resolución que dictará el Director Nacional del Servicio y que se notificará al interesado mediante una carta certificada dirigida al domicilio que éste haya señalado en la solicitud.
-Al incorporarse al rol un producto aprobado, se dará a éste un número que servirá para identificarlo.
-Se prohíbe la fabricación, importación, tenencia, distribución, comercialización y transferencia, a cualquier título, de productos no registrados.
