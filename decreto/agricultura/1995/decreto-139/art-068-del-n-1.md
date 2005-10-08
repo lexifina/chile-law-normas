@@ -1,1 +1,0 @@
-Artículo 68.- Se prohíbe la fabricación, importación, tenencia, distribución y transferencia, a cualquier título, de los productos farmacéuticos de uso exclusivamente veterinario no registrados, contaminados, adulterados o falsificados.

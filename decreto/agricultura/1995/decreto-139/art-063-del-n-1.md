@@ -1,1 +1,0 @@
-Artículo 63.- Las claves estarán formadas por números o por combinaciones de letras y números, debiendo reproducir, a lo menos, mes y año de fabricación y número de serie correspondiente a la partida, en orden correlativo y cronológico.

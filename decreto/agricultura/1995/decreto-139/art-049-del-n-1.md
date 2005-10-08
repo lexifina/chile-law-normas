@@ -1,1 +1,0 @@
-Artículo 49.- Los rótulos de las autovacunas deberán indicar el nombre del producto y del laboratorio productor, número de serie, número de dosis, fecha de elaboración, fecha de expiración, número y fecha de la resolución del Servicio que aprobó su uso y, en forma destacada, la leyenda "AUTOVACUNA-PROHIBIDA SU VENTA".

@@ -1,1 +1,0 @@
-Artículo 2°.- Cualquier persona que cumpla con los requisitos establecidos en el presente reglamento, podrá producir, elaborar, importar o vender productos y las materias primas necesarias para la elaboración de los mismos.

@@ -1,1 +1,0 @@
-Artículo 20.- Los laboratorios deberán estar emplazados en sectores en cuyos alrededores no existan focos de insalubridad ambiental y los inmuebles en que funcionen deberán tener las condiciones de seguridad, higiene y salubridad que garanticen la calidad de los productos que en ellos se procesen o elaboren.
