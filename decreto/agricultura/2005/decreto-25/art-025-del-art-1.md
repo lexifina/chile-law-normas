@@ -1,0 +1,3 @@
+Artículo 25: Las responsabilidades que afecten al director técnico, al jefe del departamento de producción y al jefe del departamento de control de calidad alcanzarán al propietario del establecimiento, de acuerdo a las normas generales que regulan la materia.
+Para los efectos del inciso anterior, el propietario deberá proporcionar a los profesionales señalados los equipos e implementos que ellos precisen para responder de la calidad, potencia, pureza y estabilidad de las materias primas y de los productos elaborados.
+En todo caso, el propietario responderá directamente de la correcta distribución o expendio, a cualquier título, de los productos que el establecimiento fabrique o importe, así como de la promoción de los mismos.

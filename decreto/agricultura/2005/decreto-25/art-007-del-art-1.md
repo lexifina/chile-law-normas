@@ -1,0 +1,1 @@
+Artículo 7: Para los efectos de investigación y desarrollo de productos, así como para el establecimiento de las especificaciones de calidad, metodología analítica de identificación, valoración, determinación de potencia, pruebas microbiológicas y otras, se deberán utilizar referencias oficiales nacionales e internacionales.

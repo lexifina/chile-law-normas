@@ -1,0 +1,1 @@
+Artículo 45: Prohíbese la divulgación con fines comerciales de toda información relativa a la elaboración de productos experimentales y a los resultados de estas investigaciones, sin la aprobación expresa del Servicio. Prohíbese, también, la transferencia a cualquier título de productos experimentales y de autovacunas.
