@@ -1,4 +1,0 @@
-Por resolución Nº694, de 20 de mayo de 1998, de esta Subsecretaría de Pesca del Ministerio de Economía, Fomento y Reconstrucción, autorízase a COMPAÑIA PESQUERA CAMANCHACA S.A., para sustituir las naves ''Don Nelson'', ''Centaurus'' y ''Centaurus II'' autorizadas para operar por las resoluciones Nº1.325 de 1997; Nº50; Nº89 y Nº251, todas de 1998, de esta Subsecretaría, por la nave ''Ralún'', en el litoral de la I y II Regiones, donde podrá extraer con cerco, por fuera del área de reserva artesanal, los siguientes recursos hidrobiológicos: Anchoveta, Sardina española y Jurel.
-Además la interesada podrá capturar en la misma área y con el mismo arte de pesca, los siguientes recursos hidrobiológicos: Agujilla, Bacaladillo o mote y Caballa.
-Déjase sin efecto las resoluciones Nº1.325 de 1997; Nº50;
-Nº89 y Nº251, todas de 1998, de esta Subsecretaría, en virtud de lo dispuesto en la presente resolución.
