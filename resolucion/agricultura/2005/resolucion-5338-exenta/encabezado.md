@@ -1,0 +1,7 @@
+ESTABLECE MEDIDA SANITARIA DE DESTRUCCION DE ORGANOS DE RUMIANTES QUE INDICA
+Núm. 5.338 exenta.- Santiago, 4 de octubre de 2005.- Vistos: El decreto 249 de 16 de julio de 1996 que declara la Encefalopatía Espongiforme Bovina como enfermedad de declaración obligatoria y objeto de medidas sanitarias, el decreto con fuerza de ley RRA 16 de 1963, que establece normas sobre Sanidad Animal y la ley Nº 18.755 modificada por la ley 19.283, que establece la organización y atribuciones del Servicio Agrícola y Ganadero, resolución Nº 699 de 2001, que establece exigencias sanitarias para la internación de harinas de carne y hueso; resolución 3.321 del 2004 que Crea el Programa Oficial de Trazabilidad Sanitaria en Bovinos, y las resoluciones Nº 2.430 de 2002 y Nº 129 de 2003 también del citado Servicio, que aprueban convenios de delegación de la inspección médico veterinaria celebrados con los Servicios de Salud, y
+Considerando:
+1. Que las Encefalopatías Espongiformes Trasmisibles son enfermedades que causan perjuicio a la ganadería y restringen el comercio de sus productos.
+2. Que existen evidencias científicas que indican que ciertos tejidos de los rumiantes pueden ser portadores del PRION causante de las Encefalopatías Espongiformes Trasmisibles en el ciclo productivo de esta especie.
+3. Que estos tejidos pueden ser segregados en los establecimientos faenadores de carnes, previniendo la propagación del PRION en las explotaciones pecuarias del país;
+Resuelvo:
