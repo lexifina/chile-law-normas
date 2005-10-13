@@ -1,0 +1,2 @@
+1.- Establécese el siguiente como primer orden de subrogación del cargo de Director del Instituto de Salud Pública de Chile, en caso de ausencia o impedimento del titular, a don Roberto Bravo Méndez, cédula de identidad Nº 9.855.153-0, bioquímico, Jefe de Departamento grado 3º EUS del Instituto de Salud Pública de Chile.
+2.- Declárase que el Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha del presente decreto, sin esperar su total tramitación.
