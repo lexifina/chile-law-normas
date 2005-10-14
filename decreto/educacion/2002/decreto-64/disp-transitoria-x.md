@@ -1,1 +1,0 @@
-Artículo transitorio: Los Secretarios Regionales Ministeriales de Educación resolverán la situación de los alumnos de 7º año de establecimientos educacionales que, durante 2001 no impartieron el Subsector Idioma Extranjero-Inglés.
