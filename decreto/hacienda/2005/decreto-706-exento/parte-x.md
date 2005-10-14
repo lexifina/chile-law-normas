@@ -1,0 +1,1 @@
+Declárase que para el período comprendido entre el 16 de octubre de 2005 y hasta el 15 de diciembre de 2005, las importaciones de trigo y harina de trigo sólo estarán sujetas al pago del Arancel General ad-valorem vigente del Arancel Aduanero.
