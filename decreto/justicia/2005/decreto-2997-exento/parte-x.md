@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Manos de Hermanos", con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 28 de enero de 2005, otorgada en la Notaría Pública de Magallanes y Antártica Chilena, de don Horacio Silva Reyes.
