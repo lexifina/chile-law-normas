@@ -1,0 +1,1 @@
+Artículo único: Rectifícase la resolución Nº 994 del Servicio Nacional de Pesca, en orden a señalar que el número de Registro 05-006 del Registro Nacional de Entidades Auditoras corresponde a la empresa "Intertek Caleb Brett Chile S.A. RUT 96.862.190-4" y no a la empresa "Intertek Testing Service (Chile) S.A., RUT 96.801.160-K".
