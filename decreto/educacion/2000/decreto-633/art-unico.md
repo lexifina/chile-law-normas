@@ -1,1 +1,0 @@
-Artículo único: Modifícase el decreto supremo de Educación Nº 634, de 1998, de la siguiente manera: Sustitúyese en el artículo 1º, inciso 1º número ''2001'', por la siguiente frase: ''2003 en los establecimientos educacionales urbanos y a partir del año 2005 en los establecimientos educacionales rurales''.
