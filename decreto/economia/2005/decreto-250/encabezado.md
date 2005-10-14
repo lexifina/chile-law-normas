@@ -1,0 +1,3 @@
+DESIGNA SUBROGANTES DEL SECRETARIO REGIONAL MINISTERIAL DE ECONOMIA, FOMENTO Y RECONSTRUCCION DE LA REGION DE TARAPACA
+Núm. 250.- Santiago, 14 de septiembre de 2005.- Visto: El Oficio Ord. Nº 66, de 2005, del Intendente de la Región de Tarapacá, lo dispuesto en los artículos 7º y 81 de Estatuto Administrativo, en el artículo 62 de la Ley Orgánica Constitucional sobre Gobierno y Administración Regional, cuyo texto refundido, coordinado y sistematizado fue fijado mediante el decreto supremo Nº 291, de 1993, del Ministerio del Interior, y artículo 1º Nº 22 del decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia,
+Decreto:
