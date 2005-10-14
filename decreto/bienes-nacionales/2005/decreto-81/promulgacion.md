@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, tómese razón, publíquese en el Diario Oficial y comuníquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Sonia Tschorne Berestesky, Ministra de Bienes Nacionales.- Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Jacqueline Weinstein Levy, Subsecretaria de Bienes Nacionales.
