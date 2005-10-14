@@ -1,0 +1,1 @@
+Anótese, comuníquese y archívese.- Por orden del Presidente de la República, Jorge Vives Dibarrart, Intendente Regional X Región de Los Lagos.- Braulio Sanhueza Burgos, Secretario Intendencia Regional.
