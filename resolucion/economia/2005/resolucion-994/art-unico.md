@@ -10,7 +10,7 @@ S.A. 96.535.120-5
 Sociedad de Control 80.914.400-3
 05-005 World Survey Services
 Chile S.A. 96.947.280-5
-05-006 Intertek Testing Services
-(Chile) S.A. 96.801.160-K
+05-006 Intertek Caleb Brett
+Chile S.A 96.862.190-4
 05-007 Aguilera Carmona
 Consultores Ltda. 76.315.910-8
