@@ -1,0 +1,4 @@
+Postérgase los permisos de subdivisión, loteo o urbanización predial y de construcciones en el sector comprendido entre avenida Departamental, calle Nueva Uno, calle Mirador Azul y los predios que enfrentan el costado poniente de la calle Nueva Exequiel Fernández, por un período de tres meses a contar de la dictación del presente decreto.
+La Dirección de Comunicaciones deberá adoptar las medidas necesarias para publicar en el Diario Oficial y en algún diario de los de mayor circulación en la comuna y en la Región Metropolitana.
+La parte que sienta afectados sus derechos con la dictación del presente decreto podrá interponer el recurso de legalidad para ante el órgano que dictó el acto administrativo que se impugna dentro del plazo que señala la ley, sin perjuicio de los recursos que le franquea la justicia ordinaria.
+La Oficina de Partes y Reclamos del municipio mantendrá en su archivo una copia del presente acto administrativo, a disposición de la comunidad.
