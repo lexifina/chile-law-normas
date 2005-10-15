@@ -1,0 +1,1 @@
+- Santiago, 5 de octubre de 2005.- David Peralta Anabalón, Superintendente de Servicios Sanitarios (S).
