@@ -1,0 +1,3 @@
+PONE TERMINO Y ESTABLECE ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD VALDIVIA
+Núm. 61.- Santiago, 16 de septiembre de 2005.- Visto: Ordinario Nº 1.583 de 22 de agosto de 2005, del Director del Servicio de Salud Valdivia; la resolución exenta Nº 1.516/2005 del Servicio de Salud de Valdivia; lo dispuesto en el artículo 81º de la ley Nº 18.834; lo establecido en el artículo 9º del DS Nº 140 de 2004, del Ministerio de Salud; lo señalado en el Nº22 del artículo 1º del DS Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24º y 32º Nºs. 8, 12 y 35 de la Constitución Política de la República de Chile,
+Decreto:
