@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha y por el plazo legal de tres años, a la constructora civil señora Laura Elena Gómez Chaparro (RUT. Nº 5.323.421-6) como representante del Consejo Nacional de la Cultura y las Artes ante el Consejo de Monumentos Nacionales.
