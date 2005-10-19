@@ -1,0 +1,3 @@
+AUTORIZA AL CENTRO PRO-AYUDA AL NIÑO FISURADO DE CURICO PARA REALIZAR COLECTA PUBLICA
+Núm. J-323 exenta.- Talca, 16 de mayo de 2005.- Vistos: Lo dispuesto en el artículo 100 de la Constitución Política del Estado; lo señalado en la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional, cuyo texto refundido, coordinado y sistematizado fue fijado por el DFL Nº291 de 20.03.93; el decreto supremo Nº 955 de 1974, modificado; el decreto supremo Nº 969 de 1975; lo solicitado por el Centro Pro-Ayuda al Niño Fisurado de Curicó y lo normado en la resolución Nº 520 de la Contraloría General de la República,
+Resuelvo:
