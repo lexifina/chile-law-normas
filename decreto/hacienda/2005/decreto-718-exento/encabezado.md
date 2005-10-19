@@ -1,0 +1,4 @@
+MODIFICA SOBRETASA ARANCELARIA APLICADA A LA IMPORTACION DE HARINA DE TRIGO
+Núm. 718 exento.- Santiago, 14 de octubre de 2005.- Vistos: el oficio reservado Nº CD 167, del Presidente de la Comisión Nacional Encargada de Investigar la Existencia de Distorsiones en el Precio de las Mercaderías Importadas, de fecha 7 de octubre de 2005, y sus antecedentes; y
+Teniendo presente: lo dispuesto en el artículo 7 del decreto con fuerza de ley Nº 31 de 2004, que aprueba el texto refundido, coordinado y sistematizado de la ley Nº18.525; el decreto supremo Nº 909, del Ministerio de Hacienda, de 1999; el decreto Nº 129, del Ministerio de Hacienda, de 2005; en el Nº 1, del Acápite VI "Ministerio de Hacienda", del artículo 1 del decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 2001; y la resolución Nº 520, de la Contraloría General de la República, de 1996, dicto el siguiente,
+Decreto:
