@@ -1,0 +1,1 @@
+Artículo 1º.- La presente Ordenanza tiene por objeto regular la condonación de las deudas, intereses y multas por derechos de aseo domiciliario de los contribuyentes de la comuna de Villa Alemana, de acuerdo a las facultades otorgadas a los municipios por el artículo 3º transitorio de la ley Nº 20.033, publicada en el Diario Oficial el 1 de julio de 2005.

@@ -1,0 +1,1 @@
+Artículo 3º.- Condónese la deuda por derechos de aseo domiciliario de las propiedades exentas del pago de impuesto territorial, no contempladas en las unidades territoriales señaladas en el Art. 2º de la ordenanza, incluidas las multas e intereses, respecto de la parte de la deuda que tenga una antigüedad superior a 3 años, contados desde la publicación de la presente ordenanza.
