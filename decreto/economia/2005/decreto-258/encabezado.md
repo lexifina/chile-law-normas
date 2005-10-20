@@ -1,0 +1,3 @@
+NOMBRA A DON BERNARDO TRONCOSO NARVAEZ SECRETARIO REGIONAL MINISTERIAL DE ECONOMIA DE LA XII REGION
+Núm. 258.- Santiago, 22 de septiembre de 2005.- Vistos: artículos Nºs 3º, 7º y 14º del DFL Nº 29/2004 de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo; artículo Nº 19º de la ley Nº 19.185; ley Nº 19.986; DFL Nº 1/18.834 de 1990 de Economía; lo dispuesto en el artículo Nº 62º del decreto supremo del Ministerio del Interior Nº 291, de 20 de marzo de 1993, que fija el Texto Refundido de la ley Nº 19.175, sobre Gobierno y Administración Regional; resoluciones Nºs 520 de 1996, 117 del 2001 y 470 del 2003, todas de la Contraloría General de la República y antecedentes que se acompañan,
+Decreto:
