@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Hualpén", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 77, con fecha 22 de marzo de 2005, ante el Notario Público de Concepción, don Julio Kuncar Silhi, suplente del titular don Francisco Molina Valdés.
