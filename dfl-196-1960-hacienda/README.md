@@ -1,6 +1,6 @@
 # DFL 196: FIJA EL ESTATUTO ORGANICO DEL SERVICIO MEDICO LEGAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5009&idVersion=1960-04-04>
-- Date: 1960-04-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de abril de 1960 (1960-04-04); publicada en el Diario Oficial el 4 de abril de 1960, promulgada el 25 de marzo de 1960)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=5009&idVersion=2005-10-21>
+- Date: 2005-10-21 (LeyChile (BCN), versión «Última Versión» vigente desde el 21 de octubre de 2005 (2005-10-21))
 - Text layer: html
 - Units: 24
