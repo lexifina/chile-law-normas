@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Amigos De Siempre", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de abril y 30 de noviembre, ambas de 2004 y 15 de abril de 2005, otorgadas ante los notarios públicos de Curicó, don René León Manieu, la primera, y de Santiago, don Félix Jara Cadot, la segunda y tercera.
