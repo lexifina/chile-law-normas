@@ -8,7 +8,7 @@ Grupal Puntaje criterios de
 Selección Monto UF
 del
 Llamado
-VIII 529 Vulnerabilidad 15 133.246 UF
+VIII 529 Vulnerabilidad 15 276.434 UF
 Habilitación Social 5
 Condición de Pobreza 30
 Menor monto promedio 20
