@@ -5,7 +5,7 @@ Región Puntaje de Puntaje criterios de Monto UF del
 Corte Cas Selección Llamado
 Promedio
 Grupal
-V 555 Vulnerabilidad 20 33.600 UF
+V 555 Vulnerabilidad 20 17.466 UF
 Habilitación Social 15
 Condición de Pobreza 25
 Menor monto promedio
@@ -25,9 +25,8 @@ San Felipe. Hasta las 14:00 hrs.
 Oficina Local de La Ligua:
 Vicuña Mackenna Nº198, La Ligua. Hasta las 14:00 hrs.
 Fecha: 24 de agosto hasta 14:00 hrs.
-Lugar de postulación: Los mismos señalados para
-presentar los proyectos. Hasta las 17:00 hrs.
-VIII 529 Vulnerabilidad 15 65.050 UF
+Lugar de postulación: Los mismos señalados para presentar los proyectos. Hasta las 17:00 hrs.
+VIII 529 Vulnerabilidad 15 6.905 UF
 Habilitación Social 5
 Condición de Pobreza 30
 Menor monto promedio
@@ -37,10 +36,9 @@ aportes de Terceros 30
 Puntaje Adicional al
 Proyecto no seleccionado
 en Llamado anterior 10
-Lugar de recepción de nuevos antecedentes: Depto.
-Técnico-Sub Depto.- Estudios y Proyectos Serviu Región del Bío Bío, Rengo Nº 476 - 3er. piso. Fecha: 24 de agosto hasta las 16:00 hrs.
+Lugar de recepción de nuevos antecedentes: Depto. Técnico-Sub Depto.- Estudios y Proyectos Serviu Región del Bío Bío, Rengo Nº 476 - 3er. piso. Fecha: 24 de agosto hasta las 16:00 hrs.
 Lugar de postulación: Depto. Operaciones Habitacionales Serviu Región del Bío Bío, O'Higgins Nº 510 - Concepción, hasta las 17:00 hrs.
-RM 564 Vulnerabilidad 20 363.160 UF
+RM 564 Vulnerabilidad 20 474.588 UF
 Habilitación Social 20
 Condición de Pobreza 20
 Menor monto promedio
