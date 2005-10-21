@@ -1,0 +1,5 @@
+RECTIFICA RESOLUCION Nº 315 EXENTA, DE 2005
+Iquique, 17 de octubre de 2005.- Con esta fecha se ha dictado la siguiente:
+Núm. 360 exenta.- Visto: La resolución exenta Nº 315 de fecha 13 de septiembre de 2005 de esta Secretaría Ministerial, publicada en el Diario Oficial el 21 de septiembre de 2005; el D.S. Nº 155 (V. y U.), de 2001, que reglamenta el otorgamiento de Subsidios Habitacionales Modalidad Fondo Concursable para Proyectos Habitacionales Solidarios; el Manual de Procedimiento del Banco de Proyectos del Fondo Concursable para Proyectos Habitacionales Solidarios, aprobado por resolución exenta Nº 2.587, del Ministerio de Vivienda y Urbanismo, de fecha 12 de julio de 2002 y sus modificaciones; las facultades que me confiere el D.S. Nº 397, de 1976, y el D.S. Nº 52, de 2002, ambos de Vivienda y Urbanismo y la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando: Que el monto de recursos indicado en la resolución exenta Nº 315 de fecha 13 de septiembre de 2005, de esta Secretaría Ministerial, publicada en el Diario Oficial el 21 de septiembre de 2005, no corresponde al efectivamente asignado, dicto la siguiente,
+Resolución:
