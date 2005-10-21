@@ -1,0 +1,3 @@
+AUTORIZA A SOCIEDAD PRO-AYUDA AL NIÑO LEUCEMICO, SOPRANIL, FILIAL IQUIQUE, PARA REALIZAR COLECTA PUBLICA
+Núm. 895 exenta.- Iquique, 6 de octubre de 2005.- Vistos: Lo solicitado por la Sociedad Pro-Ayuda al Niño Leucémico, Sopranil, Filial Iquique, mediante carta fechada 27 de septiembre de 2005; el uso de las facultades que me concede el decreto supremo Nº 955, de 3 de junio de 1974, en relación con el D.S. Nº 969, de 1975, ambos del Ministerio del Interior; el D.F.L. 22, de 1959, Ley de Régimen Interior; la ley Nº 19.175 y lo señalado en la resolución Nº 520, de 1996, de la Contraloría General de la República,
+Resuelvo:
