@@ -13,7 +13,7 @@ Condiciones Generales para el Llamado:
 a) Presentar antecedentes personales del postulante y su grupo familiar.
 b) Llenar Formulario de Postulación proporcionado por el Serviu
 c) Declaración Jurada de no ser propietario de otra Vivienda, o sitio salvo que sea parte del proyecto.
-2º El monto de recursos disponibles para el llamado dispuesto por la presente resolución alcanzan a 62.570 Unidades de Fomento.
+2º El monto de recursos disponibles para el llamado dispuesto por la presente resolución alcanzan a 63.206 Unidades de Fomento.
 3º Declárase lugar hábil para formalizar la postulación, el siguiente:
 Iquique: Remodelación Oscar Bonilla, Block D-11, Oficina de Postulaciones y Asignaciones, Dirección Regional del Serviu Región de Tarapacá.
 4º La postulación de proyectos que cuenten con su respectivo Certificado de Precalificación se efectuará el día 26 de agosto de 2005.
