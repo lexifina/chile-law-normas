@@ -1,0 +1,1 @@
+Artículo 9º.- El mayor gasto que se derive del ejercicio de las facultades delegadas al Presidente de la República en el artículo 1º transitorio y del encasillamiento que se practique, considerado su efecto año completo, no podrá exceder de la cantidad de $1.377.484.000.
