@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Eduardo Dockendorff Vallejos, Ministro Secretario General de la Presidencia.- Ignacio Walker Prieto, Ministro de Relaciones Exteriores.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- Pedro García Aspillaga, Ministro de Salud.-Jaime Campos Quiroga, Ministro de Agricultura.-
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Rodrigo Egaña Baraona, Subsecretario General de la Presidencia.
