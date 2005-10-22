@@ -1,0 +1,2 @@
+1º.- Aceptáse, a contar de 1 de julio de 2005, la renuncia voluntaria presentada por doña Carolina Goic Boroevic (RUT Nº 8.124.187-2), profesional, Secretaria Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación Región de Magallanes y la Antártica Chilena (Punta Arenas).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
