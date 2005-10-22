@@ -1,3 +1,0 @@
-1. Prohíbase la internación y la comercialización en el territorio nacional de bovinos y productos de origen bovino, procedentes de Estados Unidos de América, exceptuándose la leche y los productos lácteos, semen, sebo libre de proteínas, pieles y cueros, gelatina y colágeno preparados a partir de pieles y cueros.
-2. Dispónese la destrucción de los productos que se consideren de riesgo de transmitir Encefalopatía Espongiforme Bovina, procedentes de Estados Unidos de América que se encuentran en el comercio del país.
-3. Elimínese Estados Unidos de América del punto 1 de la resolución Nº 1.048 de 2001, que establece los países de bajo riesgo de Encefalopatía Espongiforme Bovina y que califican para importar a Chile, bovinos y productos del mismo origen.
