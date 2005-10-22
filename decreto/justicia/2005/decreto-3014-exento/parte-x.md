@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Asistente de Español en Francia", que también podrá usar para todos los efectos legales el nombre de "Club del Asistente", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de octubre de 2004 y 11 de mayo de 2005, otorgadas en la Notaría Pública de Santiago, de don Aníbal Opazo Callis, interino de la Novena Notaría de Santiago.
