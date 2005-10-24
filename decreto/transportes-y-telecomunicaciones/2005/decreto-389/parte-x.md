@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Lampa, señal distintiva XQJ-028, individualizada en el acto administrativo señalado en la letra e) de los Vistos, cuyo titular es el Centro Construyendo La Paz.
