@@ -4,8 +4,7 @@ Temuco, 30 de septiembre de 2005.- Con esta fecha se ha dictado la siguiente:
 Núm. 790 exenta.- Vistos:
 a) El DS Nº 117 (V. y U.), de 2002, que regula el Sistema de Subsidio Habitacional Rural, y en especial lo estipulado en el art. 12;
 b) La resolución exenta Nº 3.287, de fecha 26 de septiembre de 2005, de la Sra. Ministra de Vivienda y Urbanismo, que fija, entre otros, el monto de recursos presupuestarios destinados al financiamiento del subsidio directo de los Llamados a Postulación Extraordinarios 2005 del Sistema de Subsidio Habitacional Rural para la IX Región de la Araucanía, que se individualizan, a realizarse entre los días 11 y 17 de octubre de 2005, ambas fechas inclusive:
-- Llamado Extraordinario Areas Desarrollo Indígena
-- Título I: 67.000 unidades de fomento.
+- Llamado Extraordinario Areas Desarrollo Indígena - Título I: 67.000 unidades de fomento.
 - Llamado Extraordinario Postulantes - Título I: 34.000 unidades de fomento;
 c) La resolución Nº 520, de 1996, de la Contraloría General de la República, y el DS Nº 250 (V. y U.), de 2003, que designa al infrascrito en el cargo de Secretario Regional Ministerial de Vivienda y Urbanismo en la IX Región, dicto la siguiente,
 Resolución:
