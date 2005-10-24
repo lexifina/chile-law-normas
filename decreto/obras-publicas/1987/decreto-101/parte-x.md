@@ -4,9 +4,10 @@ A) CURICO
 B) TALCA
 -El tramo urbano de la Ruta 5, Longitudinal Sur, comprendido entre el límite urbano norte y el límite urbano sur de dicha ciudad, a través de la Carretera Panamericana.
 - El tramo urbano de la Ruta 115-CH, Talca - San Clemente - Paso Pehuenche, desde su intersección con la Ruta 5, Longitudinal Sur, hasta el límite urbano oriente de dicha ciudad, a través de la Av. San Miguel.
+- El sistema vial urbano que interconecta la
+Ruta 118 con la Ruta K-610, desde el límite urbano Norte hasta el límite urbano Sur, a través de Av. Lircay, Av. Circunvalación Río Claro, Av. Ignacio Carrera Pinto, Av. Colin.
 C) LINARES
-- El tramo urbano de la Ruta 125, Acceso a Linares,
-desde el límite urbano poniente hasta Arturo Prat, a través de Avenida León Bustos, Chorrillos y Presidente Ibáñez.
+- El tramo urbano de la Ruta 125, Acceso a Linares, desde el límite urbano poniente hasta Arturo Prat, a través de Avenida León Bustos, Chorrillos y Presidente Ibáñez.
 - El tramo urbano de la Ruta L-35, Linares - Panimávida - Colbún - Queri, desde el límite urbano poniente hasta Presidente Ibáñez, a través de Arturo Prat.
 - El tramo urbano de la Ruta L-25, Linares - Puente Pando por Yerbas Buenas, desde el límite urbano norte hasta Presidente Ibáñez, a través de Januario Espinoza.
 2º.- Establécese que en las ciudades capitales de provincia de la VII Región, del Maule, solo son Caminos Públicos, las vías urbanas que se han declarado como tales, en el presente decreto.
