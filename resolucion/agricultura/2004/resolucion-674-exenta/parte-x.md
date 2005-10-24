@@ -1,3 +1,0 @@
-1. Apruébase el "Reglamento Específico para la Acreditación de Terceros que permite el desembarco, transporte y tratamiento de basuras inorgánicas de naves provenientes del extranjero que recalan en puertos chilenos", cuyo texto adjunto se entenderá como parte integrante de la presente resolución.
-2. Compleméntese la resolución Nº 606 del Servicio, publicada en el Diario Oficial de fecha 1 de marzo de 2003, con el objeto de establecer los requisitos que deben cumplir los postulantes a la acreditación, los procedimientos operativos y sanciones, según lo establece el reglamento específico citado precedentemente.
-3. La presente resolución comenzará a regir desde el día de su publicación en el Diario Oficial.
