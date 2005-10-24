@@ -1,0 +1,1 @@
+Artículo único.- Para efectos de proceder a la nominación de cargos declarados vacantes al Consejo Nacional de Pesca, el plazo establecido en el artículo 3º del decreto supremo Nº 56, modificado por decretos supremos Nº 172 y Nº 219, todos del 2005, de este Ministerio, debe entenderse referido al día 22 de septiembre de 2005.
