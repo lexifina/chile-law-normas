@@ -1,0 +1,3 @@
+FACULTA AL MINISTRO DE VIVIENDA Y URBANISMO PARA DISPONER EMISION DE NUEVOS CERTIFICADOS DE SUBSIDIO HABITACIONAL RURAL, REGULADOS POR EL DS Nº 167, DE 1986 Y POR EL DS Nº 117, DE 2002
+Núm. 86.- Santiago, 10 de mayo de 2005.- Visto: El DS Nº 117 (V. y U.), de 2002 y sus modificaciones, que reglamenta el Sistema de Subsidio Habitacional Rural, en especial lo dispuesto en sus artículos 19, 45 y 1º transitorio; el DS Nº 167 (V. y U.), de 1986 y sus modificaciones, en especial lo dispuesto en su artículo 21; la ley Nº 16.391, y en especial lo dispuesto en su artículo 21 inciso cuarto; el DL Nº 1.305, de 1975, y las facultades que me confiere el número 8º del artículo 32 de la Constitución Política de la República de Chile;
+Decreto:
