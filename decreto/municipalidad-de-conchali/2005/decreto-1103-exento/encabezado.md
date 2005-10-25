@@ -1,0 +1,5 @@
+APRUEBA MODIFICACION DE ORDENANZA SOBRE DERECHOS POR PERMISOS, CONCESIONES Y SERVICIOS
+Conchalí, 21 de septiembre de 2005.- La Alcaldía decretó hoy:
+Núm. 1.103 exento.- Vistos: El artículo 41º y siguientes del D.L. Nº 3.063 de 1979, Ley de Rentas Municipales, sistematizado y refundido por decreto Nº 2.385, de la Subsecretaría Regional y Administrativa, publicada en el Diario Oficial el 20 de noviembre de 1996; decreto exento Nº 127/1997, que fija texto refundido y sistematizado de la ordenanza respectiva, decretos exentos Nº 935/1997, Nº 136/1998, Nº 832/1998, Nº 4/1999, Nº 1.021/1999, Nº 102/2001, Nº 530/2001, Nº 1.417/2001, Nº 101/2002, Nº 1.425/2002 y Nº 1.551/2004, que modifican la mencionada ordenanza; acuerdo adoptado por el Concejo Municipal en sesión ordinaria celebrada el día 20 de septiembre de 2004, y teniendo presente las facultades y atribuciones que me confiere la Ley Nº 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
+Modifícase la Ordenanza Comunal sobre Derechos Municipales por Permisos, Concesiones y Servicios Municipales, en los siguientes términos:
