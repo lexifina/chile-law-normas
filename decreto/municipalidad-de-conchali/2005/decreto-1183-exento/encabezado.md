@@ -1,0 +1,8 @@
+APRUEBA TEXTO REFUNDIDO DE ORDENANZA LOCAL SOBRE LA FIJACION DE TARIFAS DE SERVICIO DOMICILIARIO POR EXTRACCION DE BASURAS Y EXENCIONES TOTALES Y PARCIALES
+Conchalí, 6 de octubre de 2005.- La Alcaldía decretó hoy:
+Núm. 1.183 exento.- Vistos: Decreto exento Nº 513, de 27.12.1995, que aprobó Ordenanza Local sobre Fijación de Tarifas del Servicio Domiciliario por Extracción de Basuras y Exención Total y Parcial; decreto exento Nº 471, del 25.07.96, que modificó el anterior; decreto exento Nº 552, del 28.08.96, que rectificó y complementó el decreto exento Nº 471/96; decreto exento Nº 934, del 24.12.97, que modificó la Ordenanza; decreto exento Nº 117, del 11.02.98, que rectificó el decreto exento Nº 934/97; decretos exentos Nº 1.020, del 14.12.99, Nº 1.436, del 19.12.02 y Nº 1.182, del 06.10.05, que modificaron dicha Ordenanza; acuerdo adoptado por el Concejo Municipal en sesión ordinaria celebrada el día 04 de octubre de 2005, 18:00 horas; y teniendo presente las facultades y atribuciones que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades,
+Considerando:
+a) La necesidad de establecer las condiciones generales por las que se determinaron las tarifas por el Servicio Domiciliario de Aseo, así como las condiciones necesarias para su exención, total o parcial.
+b) La preocupación de carácter social de esta Municipalidad, por la carga económica que representa para numerosos jubilados y pensionados jefes de hogar de la comuna, a raíz del pago del derecho de aseo.
+Decreto:
+Fíjase el presente texto refundido de Ordenanza Local sobre la Fijación de Tarifas de Servicio Domiciliario por Extracción de Basuras y Exenciones Totales y Parciales en los siguientes términos:
