@@ -1,0 +1,2 @@
+Artículo 1º transitorio: Todo letrero o elemento de publicidad que a la fecha de publicación de la presente Ordenanza en el Diario Oficial esté autorizado en la comuna y no cumpla con las disposiciones de esta Ordenanza, tendrá un plazo de un año a partir de dicha fecha para regularizar su situación, de lo contrario se le aplicarán las sanciones correspondientes.
+Déjase sin efecto el decreto exento Nº195, del año 1984.
