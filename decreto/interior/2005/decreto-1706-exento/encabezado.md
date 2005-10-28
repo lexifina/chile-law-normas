@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULO EN LOS TERMINOS QUE SEÑALA
+Santiago, 26 de septiembre de 2005.- Hoy se decretó lo que sigue:
+Núm. 1.706 exento.- Visto: Los oficios ordinarios S.G.S.B. Nº 0143 y 184, del 15 de julio y 14 de septiembre de 2005, del Contralor General de la República (S) y del Secretario General de esa entidad contralora, respectivamente; lo dispuesto en los artículos 1º y 3º del decreto ley Nº 799, de 1974, y sus modificaciones; en el oficio circular Nº 26, de abril de 2003, de los Ministros de Hacienda e Interior; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y en la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55, de 1992, y sus modificaciones, de la Contraloría General de la República, y
+Considerando: Que por la naturaleza de las funciones que la Constitución Política de la República y la ley le han encomendado a la Contraloría General de la República en el desempeño de las responsabilidades propias de su competencia, considerando también razones de seguridad involucrados al desempeño de tales labores,
+Decreto:
