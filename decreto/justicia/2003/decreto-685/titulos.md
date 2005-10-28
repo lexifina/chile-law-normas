@@ -16,10 +16,10 @@ b) Criterios de Calificación
 a) Beneficio de reducción de condena
 b) Anticipación de postulación a Libertad Condicional
 5.- DE LA CESACION DEL COMPORTAMIENTO SOBRESALIENTE
-T I T U L O V Reconocimiento del Beneficio
+T I T U L O V Beneficio para Condenados en Libertad Condicional
+T I T U L O VI Beneficio para Personas Condenadas en Reclusión Nocturna
+T I T U L O VII Reconocimiento del Beneficio
 1.- DE LA SOLICITUD
-2.- DEL PROCEDIMIENTO DE RECONOCIMIENTO DEL BENEFICIO
+Reconocimiento del Beneficio
 3.- DE LA NOTIFICACION DEL DECRETO SUPREMO
-T I T U L O VI Beneficio para Condenados en Libertad Condicional
-T I T U L O VII Beneficio para Personas Condenadas en Reclusión Nocturna
 Disposiciones Transitorias
