@@ -1,0 +1,2 @@
+1º Autorízase, a contar de la fecha de publicación de la presente resolución en el Diario Oficial, el funcionamiento del Terminal de Buses No Urbano, de propiedad de la Sociedad de Transporte y Turismo Pullman Bus Ltda., RUT Nº 79.553.530-6, ubicado en Avenida Huallilemu Nº 091, comuna de El Quisco.
+2º El propietario del terminal antes individualizado deberá dar cumplimiento a lo establecido en el decreto supremo Nº 94/84. Lo anterior, sin perjuicio de la normativa que a futuro pueda dictar la Subsecretaría de Transportes para este tipo de terminal.

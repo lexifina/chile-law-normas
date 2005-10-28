@@ -1,0 +1,3 @@
+AUTORIZA FUNCIONAMIENTO DE TERMINAL QUE INDICA PARA SERVICIO NO URBANO
+Núm. 2.162 exenta.- Valparaíso, 27 de septiembre de 2005.- Visto: Lo dispuesto en el decreto supremo Nº 94/84 del Ministerio de Transportes y Telecomunicaciones, la resolución Nº 12/87 de la Subsecretaría de Transportes, el decreto supremo Nº 212/92 del Ministerio de Transportes y Telecomunicaciones, la resolución Nº 57/2005 de la Dirección de Obras Municipales de la Ilustre Municipalidad de El Quisco, que acredita la Recepción Definitiva del Terminal de Buses; el certificado Nº 026/2005 del Departamento de Tránsito y Transporte Público de la Ilustre Municipalidad de El Quisco,
+Resuelvo:
