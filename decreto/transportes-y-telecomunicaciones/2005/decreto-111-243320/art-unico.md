@@ -1,0 +1,1 @@
+Artículo único: Reemplázase en el inciso 2º del artículo 1º del decreto supremo Nº 45, de 1989, de los Ministerios de Transportes y Telecomunicaciones, Educación y Economía, Fomento y Reconstrucción, el guarismo "35%" por el guarismo "33%".
