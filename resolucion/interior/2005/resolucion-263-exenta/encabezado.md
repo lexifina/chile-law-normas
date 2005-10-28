@@ -1,0 +1,4 @@
+DESIGNA REPRESENTANTE DEL GOBERNADOR PROVINCIAL DE CONCEPCION EN COLECTA PUBLICA DE "CORPORACION DE AYUDA AL LIMITADO VISUAL - COALIVI"
+Núm. 263 exenta.- Concepción, 20 de abril de 2005.- Vistos: Lo dispuesto en el decreto supremo Nº 955, del Ministerio del Interior, "Reglamento sobre Realización de Rifas, Sorteos y Colectas", publicado en el Diario Oficial de 24 de junio de 1974; art. 4º letra i), de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional, y resolución Nº 55, de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por resolución Nº 520, de 1996, ambas de la Contraloría General de la República,
+Considerando: Resolución exenta Nº 193, del 11 de abril de 2005, de Intendencia Regional, a través de la cual autoriza a la entidad denominada "Corporación de Ayuda al Limitado Visual - Coalivi" para realizar una colecta pública el día 8 de noviembre de 2005,
+Resuelvo:
