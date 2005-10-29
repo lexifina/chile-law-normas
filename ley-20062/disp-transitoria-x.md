@@ -1,0 +1,1 @@
+Artículo transitorio.- El Ministerio de Bienes Nacionales elaborará, en un plazo de ciento ochenta días a partir de la publicación de esta ley, un informe en conjunto con el Ministerio de Defensa que determine e identifique todos los sectores costeros, caletas u otros, que sean susceptibles de regularizar de acuerdo a los procedimientos y normas de esta ley.".
