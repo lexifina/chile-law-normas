@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Perseverancia de Coyhaique", con domicilio en la provincia de Coyhaique, Undécima Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de enero y 21 de julio de 2005, ambas otorgadas en la Notaría Pública de Coyhaique, de don Julio Mario Angulo Matamala.
