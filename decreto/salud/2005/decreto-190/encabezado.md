@@ -1,0 +1,4 @@
+DETERMINA SUSTANCIAS CANCERIGENAS PARA EFECTOS DEL REGLAMENTO SANITARIO DE MANEJO DE RESIDUOS PELIGROSOS
+Núm. 190.- Santiago, 18 de agosto de 2005.- Visto: Lo dispuesto en los artículos 1°, 2°, 67, 78, 80, 81 y 90 del Código Sanitario aprobado por DFL N° 725 de 1967 del Ministerio de Salud; en los artículos 4° número 3, 6°, 14B y 14C del decreto ley N° 2.763 de 1979; en los artículos 13 y 89 del decreto N° 148 de 2003 del Ministerio de Salud, que aprueba el Reglamento Sanitario de Manejo de Residuos Peligrosos, y teniendo presente las facultades que me concede el artículo 32 N° 8 de la Constitución Política de la República, y
+Considerando: La necesidad de determinar, de entre el listado de sustancias tóxicas crónicas, aquellas sustancias que tienen efectos cancerígenos, para efectos de la aplicación del Reglamento Sanitario de Manejo de Residuos Peligrosos,
+Decreto :
