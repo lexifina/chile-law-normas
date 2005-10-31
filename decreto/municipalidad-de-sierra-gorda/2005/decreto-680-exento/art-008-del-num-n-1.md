@@ -1,0 +1,1 @@
+Artículo 8º: Para los efectos de lo señalado en el artículo anterior se entiende por venta o expendio al por mayor, el realizado en cantidades no inferiores a 200 litros, si se trata de venta a granel, o de 48 botellas, cajas latas u otras unidades de consumo si la venta es de bebidas envasadas.
