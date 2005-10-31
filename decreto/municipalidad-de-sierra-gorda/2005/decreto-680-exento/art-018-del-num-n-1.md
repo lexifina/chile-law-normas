@@ -1,0 +1,3 @@
+Artículo 18º: Para funcionar en conjuntos habitacionales, sólo se otorgará patente a los siguientes establecimientos de expendio de bebidas alcohólicas:
+a) Supermercados de bebidas alcohólicas o minimercados de bebidas alcohólicas, que funcionarán anexos a supermercados de alimentos o establecimientos de expendio de combustibles, en los cuales se podrá expender bebidas alcohólicas envasada al por mayor o al detalle, para ser consumidas fuera del local de venta, sus dependencias y estacionamientos, y
+b) Salones de té o cafeterías, en los que se permite el expendio de cerveza, de sidra y de vino, siempre que vengan envasados.

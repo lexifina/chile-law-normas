@@ -1,0 +1,1 @@
+Artículo 47º: Las infracciones a la presente Ordenanza que no se encuentren especialmente tipificadas en la ley Nº 19.925 serán sancionadas con multa de una a cinco unidades tributarias mensuales, la que será aplicada por el Juez de Policía Local correspondiente, previa denuncia efectuada por Carabineros de Chile o Inspectores Municipales.

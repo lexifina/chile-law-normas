@@ -1,0 +1,1 @@
+Artículo 14º: Sin perjuicio de lo establecido en el artículo anterior el afectado podrá acreditar documentadamente al Alcalde la circunstancia de que el no pago de la patente se debe a un hecho no imputable al contribuyente, circunstancia en la cual, previo pago de la misma, el Alcalde, mediante decreto fundado, podrá permitir que el establecimiento siga funcionando.
