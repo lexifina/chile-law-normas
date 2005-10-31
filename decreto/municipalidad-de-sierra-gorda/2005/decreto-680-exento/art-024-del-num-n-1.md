@@ -1,0 +1,1 @@
+Artículo 24º: No podrán venderse bebidas alcohólica en los teatros, cines, circos y demás centros y lugares de espectáculos o diversiones públicas que no hubieren obtenido y pagado previamente y en conformidad con las normas legales y reglamentarias pertinentes, patente de cabaré.

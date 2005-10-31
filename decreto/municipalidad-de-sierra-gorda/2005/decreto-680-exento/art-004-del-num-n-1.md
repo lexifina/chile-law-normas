@@ -1,0 +1,4 @@
+Artículo 4º: El expediente de otorgamiento de Patente de Alcoholes deberá contener a lo menos los siguientes antecedentes:
+a) Respecto del Local: Certificado de cumplimiento de las Normas Sanitarias de Higiene y Seguridad, habida consideración a la categoría y ubicación del establecimiento y Recepción Final del edificio.
+b) Respecto de su Ubicación: Informe de la Dirección de Obras acerca de la ubicación del local dentro del Plan Regulador Comunal o Intercomunal cuando correspondiere e Informe de la Dirección de Obras acerca de no encontrarse el local en zona que de acuerdo con la presente Ordenanza se encuentre prohibida la instalación de dicho tipo de establecimientos.
+c) Distancia: Certificado del Departamento de Inspección acerca de la circunstancia de cumplir el Local con los distanciamientos establecidos en la presente Ordenanza y en la ley Nº19.925.

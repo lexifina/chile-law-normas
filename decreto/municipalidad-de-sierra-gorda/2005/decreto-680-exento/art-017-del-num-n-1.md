@@ -1,0 +1,1 @@
+Artículo 17º: Sólo podrán otorgarse patentes de expendio de bebidas alcohólicas de cabarets o peñas folclóricas; cantinas, bares, pubs o tabernas; salones de baile o discotecas, y locales que expendan bebidas alcohólicas para ser consumidas fuera del respectivo local en las siguientes zonas: Localidad de Baquedano y Sierra Gorda "ZONA C", zona consolidada, según Plan Regulador.

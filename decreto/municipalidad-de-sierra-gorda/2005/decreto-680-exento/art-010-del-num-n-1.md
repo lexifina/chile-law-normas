@@ -1,0 +1,1 @@
+Artículo 10º: Podrán otorgarse a un mismo establecimiento y contribuyente dos o más de las diversas patentes para el expendio de bebidas alcohólicas, en la medida en que éstas sean compatibles entre sí y se reúnan los demás requisitos legales y reglamentarios.
