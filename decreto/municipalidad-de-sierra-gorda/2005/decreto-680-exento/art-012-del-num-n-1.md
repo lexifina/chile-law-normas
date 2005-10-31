@@ -1,0 +1,1 @@
+Artículo 12º: La correspondiente patente de Alcoholes se girará por el valor determinado en el artículo 3 de la ley Nº19.925, sin perjuicio de la patente comercial, cuando proceda, la que se girará por el valor que resulte de aplicar lo establecido en el artículo 4 del D.L. Nº3.063 sobre Rentas Municipales.
