@@ -1,0 +1,1 @@
+Artículo 20º: A excepción de hoteles y casa de pensión, los restantes establecimientos de expendio de bebidas alcohólicas deberán estar absolutamente independiente de la casa habitación del comerciante o de cualquiera otra persona. Tampoco podrán funcionar conjuntamente o colindantes con casas de prenda o establecimientos de compraventa de frutos del país.
