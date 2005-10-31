@@ -1,0 +1,1 @@
+Fíjese las 00:00 horas del día 2 de noviembre de 2005 como fecha de puesta en marcha de los servicios de Taxis Básicos, Taxis Ejecutivos y Taxis Turismo en Vías de la Región Metropolitana, correspondientes a los procesos de licitación citados en el Visto.
