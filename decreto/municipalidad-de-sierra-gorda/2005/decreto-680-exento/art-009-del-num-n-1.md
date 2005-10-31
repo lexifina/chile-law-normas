@@ -1,0 +1,1 @@
+Artículo 9º: Las patentes que autorizan el funcionamiento de depósitos de bebidas alcohólicas, de cantinas, bares, pubs y tabernas; de establecimientos de expendio de cervezas o sidra de frutas y supermercados de bebidas alcohólicas o minimercados de bebidas alcohólicas no podrán exceder, en ningún caso, el número que, cada tres años, fije el intendente regional.
