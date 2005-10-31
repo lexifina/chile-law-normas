@@ -1,0 +1,1 @@
+2. Comuníquese a los Departamentos Municipales de Finanzas, Control, Secretaría Municipal, Dirección de Desarrollo Comunitario, Secretaría Comunal de Planificación y Coordinación, áreas traspasadas a la Gestión Municipal.
