@@ -1,0 +1,3 @@
+DESIGNA COMO SUPLENTE EN EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA XI REGION A LUIS HERMOSILLA BASTIDAS
+Núm. 191.- Santiago, 18 de agosto de 2005.- Visto: Lo dispuesto en los artículos 4º inciso segundo y quinto, 7º letra b) 14º y 87º letra e) del DFL Nº 29 de 2005 que fija el texto refundido, coordinado y sistematizado de la ley 18.834; artículo 62º del decreto supremo Nº 291 de 1993 del Ministerio del Interior, que fija el texto refundido de la ley 19.175 y teniendo presente las facultades que me confiere el artículo 32º Nº 12 de la Constitución Política de la República de Chile,
+Decreto:
