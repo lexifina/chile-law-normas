@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE DERECHOS, CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 1.488.- La Reina, Octubre 27 de 2005.- Vistos: Lo dispuesto en el Decreto Alcaldicio Nº 1.136 de fecha 17 de Agosto de 2005, que fija el texto refundido, coordinado y actualizado de la Ordenanza de la comuna de la Reina sobre derechos, concesiones, permisos y servicios; el Acuerdo Nº 1.148, adoptado en Sesión Extraordinaria Nº 17, del Concejo Municipal de La Reina celebrada el día 25 de Octubre de 2005; lo dispuesto en el Art. 42 del D.L. Nº 3.063 modificado por la Ley Nº 20.033; y en uso de las atribuciones que me confieren los artículos Nº 5 letra d); Nº 12; Nº 20; Nº 63 letra i); Nº 65 letra c) y Nº 79 letra b) de la Ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades.
+Decreto:
