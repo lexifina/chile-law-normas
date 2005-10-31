@@ -1,0 +1,1 @@
+Artículo 44º: La venta de alcohol a menores de edad por cualquier establecimiento comercial que cuente con patente de expendio de bebidas alcohólicas, será sancionada con la no renovación de dicha patente, previo acuerdo del H. Concejo Municipal.
