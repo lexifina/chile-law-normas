@@ -1,0 +1,1 @@
+Art. Nº 10. Para los efectos de iniciar la construcción o reparación de una sepultura, ya sea bóveda, mausoleo, marcos sobre tierra o capilla, deberá de contar con la autorización respectiva del propietario o sus causahabientes y cancelados los derechos correspondientes estipulados en la ordenanza de derechos municipales del CEMURIB.

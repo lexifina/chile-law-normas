@@ -1,0 +1,1 @@
+Art. Nº 9. En los casos en que se solicite la inhumación de un cadáver que no corresponda a una sepultura familiar, la autorización deberá realizarse personalmente por el propietario firmando un documento en la administración del CEMURIB. En los casos en que el propietario no pueda hacerlo personalmente podrá realizarlo mediante autorización notarial.

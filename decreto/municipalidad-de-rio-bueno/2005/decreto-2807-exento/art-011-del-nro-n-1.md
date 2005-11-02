@@ -1,0 +1,1 @@
+Art. Nº 11. Antes de realizar cualquier trabajo, ya sea de construcción o reparación de una sepultura, nicho o mausoleo, el propietario deberá haber cancelado los derechos de construcción en el Departamento de Rentas Municipales.

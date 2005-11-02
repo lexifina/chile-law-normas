@@ -1,0 +1,1 @@
+Art. Nº 8. En los nichos perpetuos se permitirá la inhumación de otro cadáver cuando la administración estime procedente la reducción del cadáver anterior de acuerdo al Art. Nº 32 del R.G.C. Así mismo, en los casos en que se requiera la inhumación o reducción de un cadáver, será la administración la que calificará la pertinencia de tal petición.
