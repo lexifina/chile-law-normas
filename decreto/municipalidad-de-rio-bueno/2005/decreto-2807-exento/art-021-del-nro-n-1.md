@@ -1,0 +1,1 @@
+Art. Nº 21. El contratista y su personal deberán velar por el orden y respeto hacia el campo santo público, quedando estrictamente prohibido al consumo de bebidas alcohólicas y toda conducta que atente contra la moral y las buenas costumbres.
