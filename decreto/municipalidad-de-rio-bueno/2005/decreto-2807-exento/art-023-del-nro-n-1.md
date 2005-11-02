@@ -1,0 +1,1 @@
+Art. Nº 23. Se llevará un libro de obras de los contratistas, donde quedarán establecidos los contratos, tipo de construcción y los plazos, como así mismo en reverso la conformidad del mandante una vez finalizada la obra o en su efecto la disconformidad.
