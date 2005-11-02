@@ -1,0 +1,2 @@
+Elevar el monto mínimo de proyectos nuevos de inversión extranjera, cuya modalidad de inversión sea la indicada en el artículo 2º letras b, c, d, e y f del DL 600 de US$250.000 (doscientos mil dólares de los Estados Unidos de América) a US$2.500.000 (dos millones quinientos mil dólares de los Estados Unidos de América).
+La presente resolución producirá sus efectos a partir de su notificación en el Diario Oficial.
