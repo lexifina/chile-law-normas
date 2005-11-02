@@ -1,0 +1,1 @@
+Art. Nº 20. Cualquier persona que labore dentro del cementerio en la construcción o reparación de sepulturas, deberá acreditar su calidad de contratista inscrito, o de lo contrario que es dependiente de éste para lo cual el contratista deberá entregar todos los meses una nómina del personal a su cargo.

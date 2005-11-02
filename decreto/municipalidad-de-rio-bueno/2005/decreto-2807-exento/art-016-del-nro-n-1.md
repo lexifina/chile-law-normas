@@ -1,0 +1,1 @@
+Art. Nº 16. A cargo de este registro estará la Dirección de Obras Municipales y por su intermedio la administración del CEMURIB quien será responsable de la inscripción, mantención y vigencia. Este registro tendrá una duración de un año y podrá renovarse siempre y cuando cumplan los requisitos establecidos en el Art. Nº 17.
