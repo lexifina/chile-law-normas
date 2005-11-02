@@ -1,0 +1,1 @@
+Art. Nº 14. Para regular el trabajo de los contratistas, se creará un registro de contratista del CEMURIB, a cargo de la administración debidamente aprobado por el concejo municipal. De igual forma el concejo deberá aprobar toda nueva solicitud de incorporación al registro de contratista del cementerio municipal y católico de Río Bueno.
