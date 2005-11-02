@@ -1,0 +1,4 @@
+Art. Nº 26. Se establecen las siguientes sanciones al incumplimiento o trasgresión de las normas de la presente Ordenanza.
+a) Amonestación escrita cuando existan más de los reclamos por incumplimiento por plazos establecidos en los contratos.
+b) Suspensión cuando ocurran reclamos reiterados por incumplimiento de plazos en entrega de trabajos.
+c) Eliminación del registro: Cuando se incurra en faltas como agresión verbal o física a clientes o personal del cementerio, atrasos en cancelación de pagos en derechos de contratistas (patente, derechos construcción, realizar trabajos sin dar aviso a la administración del CEMURIB, consumo de alcohol o conductas deshonestas que atenten contra la moral y las buenas costumbres, sustraer especies de cualquier sepultura o destrucción de bienes municipales o particulares), entre otras faltas.

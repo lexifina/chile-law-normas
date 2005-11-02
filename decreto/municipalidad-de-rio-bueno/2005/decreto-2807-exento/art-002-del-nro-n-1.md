@@ -1,0 +1,1 @@
+Art. Nº 2. Las disposiciones contenidas en la presente Ordenanza se entenderán complementarias a las contenidas en el Reglamento General de Cementerios publicado en el Diario Oficial Nº 27.674 del 18 de junio de 1970 y sus modificaciones posteriores.
