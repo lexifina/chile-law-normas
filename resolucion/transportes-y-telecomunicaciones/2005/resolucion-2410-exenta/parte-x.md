@@ -1,0 +1,5 @@
+1.- Establécese con carácter experimental la siguiente señal reglamentaria de tránsito para ser instalada en las vías en que el municipio respectivo determine estacionamientos reservados:
+Señal reglamentaria: "Estacionamiento reservado (RA-3)". Se utilizará para indicar la existencia de uno o más estacionamientos reservados. Su forma, diseño y color es el que se indica a continuación:
+.
+2.- La tipografía, retrorreflexión, emplazamiento y demás especificaciones de la señal deberán corresponder a lo establecido para las señales reglamentarias en el Capítulo 2 del Manual de Señalización de Tránsito.
+3.- Tratándose de estacionamientos reservados para servicios de taxis, el Secretario Regional Ministerial de Transportes y Telecomunicaciones competente, mediante resolución podrá, atendidas las condiciones del tipo de autorización otorgada por el municipio, establecer la incorporación en la misma señal, o bien, en una placa complementaria instalada en el mismo poste o en otro, de información adicional acerca del servicio ofrecido y de los vehículos.
