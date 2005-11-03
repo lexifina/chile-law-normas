@@ -1,0 +1,1 @@
+Cuarto: Las concesiones indicadas continuarán sujetas al mismo régimen jurídico a que estaban sometidas con anterioridad al presente acto administrativo y su transferencia, salvo expresa autorización legal, no podrá significar alteración en las obligaciones de los usuarios.
