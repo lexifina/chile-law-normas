@@ -1,0 +1,4 @@
+Por decreto exento Nº 990, de fecha 20 de julio de 2005, del Ministerio de Educación, se aprueba el plan y programa de estudios del Centro de Formación Técnica Cedep, de la carrera y título técnico de nivel superior que se indica, para ser impartido en la Sede Central de Temuco, a contar de agosto de 2005:
+Carrera : Contabilidad Computacional.
+Título : Técnico de Nivel Superior en Contabilidad
+Computacional.
