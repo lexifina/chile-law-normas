@@ -1,0 +1,1 @@
+Primero: Autorízase a Chilectra S.A., RUT Nº 96.524.320-8, para transferir a Elesur S.A., RUT 96.800.570-7, las concesiones de servicio público de distribución de energía eléctrica señaladas a continuación, incluidas las servidumbres definitivas, temporales y de ocupación contempladas en los respectivos decretos.
