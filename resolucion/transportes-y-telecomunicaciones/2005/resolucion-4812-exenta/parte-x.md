@@ -1,0 +1,1 @@
+Cancélanse, a partir del 2 de noviembre de 2005, del Registro Nacional de Servicios Urbanos de Transporte Público de Pasajeros de la Región Metropolitana, todos los servicios no licitados prestados mediante taxis básicos, taxis ejecutivos y taxis de turismo.
