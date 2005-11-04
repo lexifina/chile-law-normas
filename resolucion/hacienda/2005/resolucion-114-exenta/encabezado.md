@@ -1,0 +1,2 @@
+AUTORIZA A DIRECTORES REGIONALES Y DIRECTOR DE LA DIRECCION GRANDES CONTRIBUYENTES PARA DELEGAR LAS FACULTADES QUE SE SEÑALAN
+Extracto de resolución exenta del Servicio de Impuestos Internos Nº 114, del 28 de octubre de 2005, que establece:
