@@ -1,0 +1,1 @@
+Artículo 2: Desagréguese de la Zona ZE-7, e incorpórese a la Zona ZE-5, los terrenos ubicados al interior del polígono de estudio A-B-C-D-A, adyacentes al costado poniente de la Zona ZE-5 y que corresponden a terrenos propiedad del Paperchasse Club, de acuerdo a lo graficado en el plano de proposición.
