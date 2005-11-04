@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral", en el grado de Comendador, al Doctor en Ingeniería Operacional don Juan Prawda Witenberg, por su destacada trayectoria en el ámbito educacional y académico en Chile y a nivel internacional, y por su contribución a la reforma educacional en nuestro país.
