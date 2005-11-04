@@ -1,0 +1,1 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de Río Bueno, comuna de Río Bueno, provincia de Valdivia, en conformidad a lo indicado en el Plano Código RBU-M-02a y RBU-M-02b, denominado "Modificación Plan Regulador Comunal de Río Bueno, sectores Ex Aeródromo Choncomilla y Terrenos Paperchasse", confeccionado a escala 1:5.000.

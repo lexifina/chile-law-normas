@@ -1,0 +1,1 @@
+Artículo 6: Elimínense las Zonas Z-7 y Z-8 señaladas en los artículos 20 y 21 de la Ordenanza Local del Plan Regulador Comunal vigente de Río Bueno, graficadas en su Plano Regulador RBU-01 en escala 1:5.000.
