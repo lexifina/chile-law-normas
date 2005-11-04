@@ -1,0 +1,9 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE RIO BUENO, SECTORES EX AERODROMO CHONCOMILLA Y TERRENOS PAPERCHASSE
+Núm. 88 afecta.- Puerto Montt, 26 de septiembre de 2005.- Vistos:
+a) El decreto exento Nº 1.082, de 25/05/2005, de la I. Municipalidad de Río Bueno, por el cual se aprueba la modificación al Plan Regulador Comunal, de esa comuna, según el Plano Código RBU-M-02a y RBU-M-02b, denominado "Modificación al Plan Regulador Comunal de Río Bueno, Sectores Ex Aeródromo Choncomilla y Terrenos Paperchasse", elaborado a escala 1:5.000, mediante convenio de Cooperación Técnica I. Municipalidad de Río Bueno-
+Seremi Minvu X Región;
+b) La Res. Ex. Nº 714, de 20/06/05, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 11/05/05, del Jefe del DDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Río Bueno, Sectores Ex Aeródromo Choncomilla y Terrenos Paperchasse;
+c) El certificado Nº 176, de 19/08/05 del Secretario Ejecutivo del CORE, que informa que en la sesión ordinaria Nº 21, del día 03/08/05, el CORE aprobó la modificación al Plan Regulador Comunal de la Comuna de Río Bueno, Sectores Ex Aeródromo Choncomilla y Terrenos Paperchasse; y
+d) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V y U) de 1976, Ley General de Urbanismo y Construcciones, lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº 47 (V y U) de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nº 520/96, de la Contraloría General de la República y el D.S.
+1.269, del 17 de diciembre de 2004, de Interior, que me designa como Intendente Regional.
+Resuelvo:

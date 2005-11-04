@@ -1,0 +1,1 @@
+Artículo 11: Modifíquese el artículo 21 de la Ordenanza Local del Plan Regulador Comunal de Río Bueno en su Zona Z.3 Normas Específicas letra h) reemplazando la expresión "se exigirá un antejardín de una profundidad mínima de 3 m" por la expresión "la exigencia de disponer antejardín será optativa".

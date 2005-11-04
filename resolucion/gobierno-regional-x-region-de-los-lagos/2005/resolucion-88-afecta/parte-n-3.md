@@ -1,0 +1,1 @@
+3.- Remítanse, todos los antecedentes a la Secretaría Regional Ministerial de Vivienda y Urbanismo X Región, para su informe técnico de acuerdo a lo previsto en la letra c) Artículo 36 de la ley 19.175, Orgánica sobre Gobierno y Administración Regional para la prosecución de su trámite administrativo a nivel Regional.
