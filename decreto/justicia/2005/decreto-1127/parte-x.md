@@ -1,0 +1,2 @@
+1.- Creáse un segundo Conservador con asiento en Temuco, para el servicio de las comunas de Padre Las Casas, Vilcún, Freire, Cunco y Melipeuco, el cual tendrá a su cargo todos los registros que indica el artículo 446 del Código Orgánico de Tribunales.
+2.- A contar de la fecha de vigencia del presente decreto, el actual Conservador Archivero de Temuco, don Iván Uribe Sepúlveda, estará al servicio de la comuna del mismo nombre y continuará a cargo de todos los registros a que se refiere el artículo 446 del citado cuerpo legal.
