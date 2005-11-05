@@ -1,0 +1,1 @@
+Séptimo Las Entidades podrán aplicar el cobro de valores adicionales de certificación por concepto de horario nocturno, días festivos, horas adicionales de desembarque o falsa activación del servicio de certificación, en la forma y condiciones señalas en las Bases Técnicas de la Licitación.
