@@ -1,0 +1,1 @@
+Décimo primero El incumplimiento a lo establecido en la presente resolución será sancionado conforme a lo dispuesto en la Ley N° 19.713, a la resolución del Servicio que establece los procedimientos de certificación y a las Bases de Licitación aprobadas por resolución N° 893, de 2005, ambas del Servicio Nacional de Pesca.
