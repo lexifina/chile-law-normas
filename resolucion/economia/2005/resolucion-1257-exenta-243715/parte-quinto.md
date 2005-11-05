@@ -1,0 +1,1 @@
+Quinto Los reajustes de las tarifas se registrarán una vez al año, a contar del 1° de Enero de cada año y será igual al IPC registrado en los últimos 12 meses anteriores, contados desde el mes de noviembre del año anterior.
