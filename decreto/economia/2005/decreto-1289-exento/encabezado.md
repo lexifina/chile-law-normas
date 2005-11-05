@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
+Núm. 1.289 exento.- Santiago, 25 de octubre de 2005.- Visto: Los antecedentes que se acompañan; el oficio Nº 3000-0488-05, de fecha 13.10.05 del Instituto Nacional de Normalización; lo dispuesto en el artículo 4º del DFL Nº 88, de 1959, del Ministerio de Hacienda; el DFL Nº 1, de 1978, del Ministerio de Minería y el decreto Nº 132, de 1979, de dicho Ministerio; la ley Nº 18.410; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de Gobierno y la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Decreto:
