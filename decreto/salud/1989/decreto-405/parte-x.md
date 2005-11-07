@@ -23,6 +23,14 @@ apocarotenal
 beta, gama) zona ocular
 40.850 Cantaxantina E-161-g Uso general
 75.810 Clorofilas E-140 Uso general
+75.810 Complejos cúpricos 141 Uso general
+de clorofilas
+75.810 Complejos cúpricos 141(ii) Uso general
+de clorofilinas,
+sales de sodio o
+potasio Oleoresina 160c Uso general
+de pimentón
+(páprika)
 75.470 Carmín, extracto E-120 Uso general
 de cochinilla
 - Caramelo Clase I-II- E-150 Uso general
@@ -648,8 +656,7 @@ NOTAS
 · Colorante de uso general
 Es aquel que puede ser usado en cualquier preparación tanto farmacéutica como cosmética que no se aplique en el área ocular. Son colorantes en los cuales se ha establecido, con razonable certeza, que no producirán algún daño luego de su uso.
 · Colorantes de uso externo
-Colorantes que pueden ser utilizados en cualquier preparación farmacéutica o cosmética que vaya a ser aplicada sólo en las partes externas del cuerpo, no incluye los labios o cualquier zona cubierta por una membrana mucosa.
-· Zona ocular
+Colorantes que pueden ser utilizados en cualquier preparación farmacéutica o cosmética que vaya a ser aplicada sólo en las partes externas del cuerpo, no incluye los labios o cualquier zona cubierta por una membrana mucosa. · Zona ocular
 Es el área que encierra el anillo supra e infra orbital, incluyendo cejas y piel bajo las cejas, párpados, pestañas, saco conjuntival, globo ocular y el tejido sobre el anillo infra orbital.
 · Lacas FD & C
 Cualquier laca hecha, por la extensión de una sal, preparada de los colorantes FD & C, en alúmina o calcio.
@@ -657,13 +664,10 @@ Cualquier laca hecha, por la extensión de una sal, preparada de los colorantes 
 Cualquier laca hecha, por la extensión de una sal, de cualquier colorante D & C, en alúmina, blanco fijo, dióxido de titanio, talco, carbonato de calcio, óxido de zinc, rosina, blanco brillante, arcilla, benzoato de aluminio, o la mezcla de algunos de estos soportes.
 · C máx: Concentración máxima del colorante tolerado.
 · %: Porcentaje de colorante en relación al peso final del producto terminado.
-· mg/DD: Miligramos de colorante permitido como máximo por dosis diaria de
-medicamento.
+· mg/DD: Miligramos de colorante permitido como máximo por dosis diaria de medicamento.
 2.- OBSERVACIONES
 (1) Denominación y uso según Unión Europea (UE)
 (2) Denominación y uso según Code Federal (CFR21, 1999)
 (3) Denominación y uso según Code Federal (CFR 21, 1997)
-2.- El presente decreto regirá a contar del 1° del
-mes siguiente al de su publicación.
-3.- Déjase sin efecto la resolución N° 653, de 28 de
-abril de 1978, del Delegado de Gobierno del ex Servicio Nacional de Salud.
+2.- El presente decreto regirá a contar del 1° del mes siguiente al de su publicación.
+3.- Déjase sin efecto la resolución N° 653, de 28 de abril de 1978, del Delegado de Gobierno del ex Servicio Nacional de Salud.
