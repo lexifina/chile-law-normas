@@ -1,3 +1,0 @@
-TERCERA: Las concesionarias deberán regularizar contablemente su situación patrimonial derivada de la aplicación del D.F.L. 382, de 1988 del M.O.P. en el primer balance que efectúen con posterioridad a la fecha de su publicación, 21.06.89, considerando explícitamente los aportes de terceros y los bienes fiscales que tengan en uso y goce.
-Esta situación patrimonial deberá ser consistente con el inventario de bienes del servicio y su naturaleza, incluidos en la presentación de antecedentes para formalizar la concesión.
-Las redes y otras obras aportadas por terceros, así como los arranques de agua potable y uniones domiciliarias de alcantarillado, no se considerarán parte del activo de estos concesionarios.
