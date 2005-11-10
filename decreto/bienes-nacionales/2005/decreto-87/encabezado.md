@@ -1,0 +1,4 @@
+OTORGA LA CALIDAD DE POSEEDORA REGULAR DE INMUEBLE FISCAL UBICADO EN ISLA DE PASCUA A DOÑA MAGDALENA TERONGO HEY
+Núm. 87.- Santiago, 1 de septiembre de 2005.- Vistos: estos antecedentes, y teniendo presente lo informado por la Comisión de Desarrollo de Isla de Pascua (CODEIPA); por la Oficina Provincial de Bienes Nacionales de Isla de Pascua, mediante oficio Nº 132, de fecha 11 de julio de 2005; por la Dirección Nacional de Fronteras y Límites del Estado mediante oficio Nº F 1373, de fecha 8 de septiembre de 2004; y por oficio de la División Constitución Propiedad Raíz, que se adjunta,
+Teniendo presente, lo dispuesto en el DL Nº 2.885 de 1979 y sus modificaciones; en el DS Nº 269, de 1980, en el DL Nº 1.939, de 1977 todos del Ministerio de Bienes Nacionales; en la Ley Nº 17.288; y en la Ley Nº 19.253,
+Decreto:
