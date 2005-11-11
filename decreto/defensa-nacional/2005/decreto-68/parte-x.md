@@ -1,0 +1,1 @@
+Modifícase el decreto supremo MDN.SSG Depto.II/2 Nº55, de 10.ago.2005, citado en c) de Visto, en el sentido que el Ministro Secretario General de Gobierno, don Osvaldo Puccio Huidobro, subrogó al Ministro de Defensa Nacional a contar del término de la jornada de trabajo del día viernes 12, hasta las 8:00 horas del martes 16 de agosto de 2005.
