@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "MANTENCION DE AREAS VERDES Y VIVERO MUNICIPAL"
+Lo Prado, 4 de noviembre de 2005.- La Alcaldía decretó hoy:
+Núm. 1.519.- Vistos: Las Bases Administrativas Especiales y Especificaciones Técnicas para el llamado a Propuesta Pública "Mantención Areas Verdes y Vivero Municipal", el memorándum Nº 096/2005 de 31 de octubre de 2005 de Directora de Aseo y Ornato; el memorándum Nº 273 de 2 de noviembre de 2005 de Director de Secplac; el memorándum Nº 439 de fecha 4 de noviembre de 2005 de Dirección de Asesoría Jurídica, en el que señala que las Bases se ajustan a derecho y se dicte el respectivo decreto alcaldicio que las apruebe y disponga el llamado a propuesta; el visto bueno anotado por el Sr. Alcalde al margen del mismo documento; y Teniendo presente: Las facultades que me confiere la ley Nº 18.695 Orgánica Constitucional de Municipalidades.
+Decreto:
