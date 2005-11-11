@@ -1,0 +1,3 @@
+Primero: Delégase en el Jefe del Departamento Regional de Fiscalización, en los Jefes de Unidad de Calama y Tocopilla de la II Dirección Regional Antofagasta, las facultades que se señalan:
+1. Resolver administrativamente las peticiones de devoluciones y ordenar la devolución de las sumas ingresadas en arcas fiscales indebidamente, doblemente o en exceso a título de impuestos, reajustes, intereses o sanciones.
+2. Resolver administrativamente las peticiones de imputación al pago de impuestos o contribuciones de cualquier especie o a pagos provisionales de impuesto a que se refiere el artículo 51 del Código Tributario, de las sumas ingresadas en arcas fiscales indebidamente, doblemente o en exceso a título de impuestos, reajustes, intereses o sanciones.
