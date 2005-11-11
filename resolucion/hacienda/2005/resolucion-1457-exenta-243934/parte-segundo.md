@@ -1,0 +1,1 @@
+Segundo: Las facultades señaladas en los puntos 1 y 2, serán ejercidas por los delegados sólo cuando se trate de peticiones de devolución o imputación que den lugar a una resolución exenta del trámite de "toma de razón" por parte de la Contraloría General de la República, de acuerdo con la normativa establecida por dicho organismo.
