@@ -1,0 +1,1 @@
+I. Modifícase la Ordenanza Municipal de Derechos por Permisos, Concesiones y Servicios, dictada en decreto alcaldicio Nº 699 de fecha 18 de diciembre de 1998 y publicada en el Diario Oficial de fecha 2 de enero de 1999, en el siguiente sentido:
