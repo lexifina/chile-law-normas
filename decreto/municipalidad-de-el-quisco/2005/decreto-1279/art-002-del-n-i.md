@@ -1,0 +1,1 @@
+Art. 2º: Agréguese al artículo 12º el siguiente número 16 "Autorización para la realización de actividad comercial en la localidad de El Totoral, en el sector aledaño al Cementerio, por persona o módulo: 0,04 UTM", mensual.
