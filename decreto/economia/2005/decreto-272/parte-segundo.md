@@ -1,0 +1,1 @@
+Artículo segundo: Los plazos señalados en el Artículo Primero, numeral romano III, número 5, del Decreto Supremo Nº231, del Ministerio de Economía, Fomento y Reconstrucción, de 2004, se contarán desde la publicación del presente decreto en el Diario Oficial.
