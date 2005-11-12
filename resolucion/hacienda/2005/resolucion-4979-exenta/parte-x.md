@@ -1,0 +1,1 @@
+Concédese, en forma excepcional, un término especial hasta el 31 de diciembre de 2005, para importar las cuotas de los contingentes arancelarios de azúcar otorgadas en el primer y segundo proceso de asignación, correspondientes al año 2005.
