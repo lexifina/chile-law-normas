@@ -1,0 +1,12 @@
+INCORPORA ADVERTENCIAS EN LOS FOLLETOS DE INFORMACION AL PROFESIONAL Y AL PACIENTE DE LOS PRODUCTOS FARMACEUTICOS QUE CONTIENEN OXCARBAZEPINA
+Núm. 9.214 exenta.- Santiago, 26 de octubre de 2005.- Visto estos antecedentes:
+- La Providencia Nº 1.158 de la Jefa del Departamento de Control Nacional de este Instituto, de fecha 11 de julio de 2005, por la que instruye preparar resolución genérica.
+- El Memorando Nº 42 del Centro Nacional de Información de Medicamentos y Farmacovigilancia (Cenimef) de este Instituto, de fecha 7 de julio de 2005, por la que envía información de seguridad de la oxcarbazepina.
+- La Nota Informativa de Health Canadá, mediante la cual se informa de advertencias de seguridad específicas para el producto Trileptal (Health Canadá endorsed important safety information on Trileptal
+(oxcarbazepine): Association of Trileptal with life- threatening dermatological reactions and multiorgan hypersensivity, de fecha 27 de abril de 2005).
+- El Recordatorio de la Administración Nacional de Medicamentos, Alimentos y Tecnología Médica de Argentina (Anmat) a los profesionales de la salud, de fecha 22 de abril de 2005, por la que se advierte de efectos adversos serios a nivel dermatológico y reacciones multiorgánicas por hipersensibilidad asociadas al uso de Oxcarbazepina.
+- Las recomendaciones de la Food and Drug Administration (FDA) de incorporar advertencias y precauciones de seguridad acerca de reacciones dermatológicas severas y reacciones de hipersensibilidad multiorgánicas asociadas al uso de Oxcarbazepina (Dear Health Care Provider letter: Important drug warning, de fecha 18 de abril de 2005; Summary View: Safety labeling changes approves by FDA Center for Drug Evaluation and Research (CDER) de marzo de 2005).
+- El acuerdo de la Sexta Sesión del Grupo de Trabajo para evaluación de Productos Farmacéuticos Nuevos de fecha 20 de julio de 2005.
+Considerando: La necesidad de advertir a los profesionales de la salud que prescriben Oxcarbazepina y a los pacientes que están bajo tratamiento con este principio activo, del riesgo de reacciones de hipersensibilidad graves asociadas a él, las cuales si no son tratadas oportunamente pueden derivar en la muerte del paciente.
+Teniendo presente: Lo dispuesto en los arts. 94º y 102º del Código Sanitario, 2º y 15º letra a) del DS Nº 1.876/95 y los arts. 37º letra b) y 39º letra b) del decreto ley Nº 2.763 de 1979, dicto la siguiente:
+Resolución:
