@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 175/01 en el sentido de incorporar, para la prestación de servicios rurales e interurbanos con minibuses, los siguientes tramos: Coyhaique - Lago Portales y Lago Zenteno, Tortel - Lago Quetro, Villa O'Higgins - Entrada Mayer, Lago Cochrane - Bahía Silva, Cochrane - El Maitén.
