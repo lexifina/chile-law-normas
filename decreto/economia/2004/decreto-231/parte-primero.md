@@ -50,14 +50,15 @@ d) Plazo para la entrada en operación del Proyecto: a más tardar 37 meses cont
 En el caso que la adjudicación del Proyecto sea declarada desierta, las Bases especificarán los términos y condiciones para iniciar un nuevo Proceso de Licitación.
 III. Descripción de Proyecto.
 1. Nombre del Proyecto.
-Nueva Línea Alto Jahuel - Chena 1 x 220 kV.
+Nuevo Tramo de Línea El Rodeo - Chena 1 x 220 kV.
 2. Ubicación del Proyecto.
-Este proyecto se ubica en la zona sur de la Región Metropolitana, y consiste en el tendido de una nueva línea en 220 kV, simple circuito, entre las subestaciones existentes Alto Jahuel 220 kV y Chena 220 kV, la primera de propiedad de HQI Transelec Chile S.A., y la segunda de propiedad de Chilectra S.A.
+Este proyecto se ubica en la zona sur de la Región Metropolitana, y consiste en prolongar uno de los circuitos del tramo de línea existente entre la subestación Alto Jahuel y el punto El Rodeo en 220 kV, de propiedad de HQI Transelec Chile S. A., mediante la construcción de un nuevo tramo de línea, de simple circuito en estructuras de doble circuito, entre el punto El Rodeo y la subestación Chena, de propiedad de Chilectra S.A.
 3. Características Técnicas del Proyecto.
-Línea simple circuito 220 kV, en estructuras de doble circuito, conductor AAAC GreeLey, capacidad 260 MVA a 30º C con sol, longitud aproximada 30 km, paño 220 kV en subestación Chena, paño 220 kV en subestación Alto Jahuel.
+Tramo Chena 220 kV - El Rodeo 220 kV: línea simple circuito 220 kV en estructura de doble circuito, conductor AAAC GreeLey, capacidad 260 MVA a 30ºC con sol, longitud aproximada 20 km, interconexión con línea 220 kV Alto Jahuel - El Rodeo 220 kV en punto El Rodeo, paño 220 kV en subestación Chena.".
 4. Valor de Inversión y COMA.
 El Valor de Inversión, en adelante, indistintamente V.I., y el Costo de Operación, Mantención y Administración, en adelante, indistintamente COMA, aquí señalados, sólo tendrán un carácter referencial.
-El V.I. del Proyecto, para efectos de su licitación, deberá fijarse en 14,4 millones de dólares, moneda de los Estados Unidos de Norteamérica. El COMA referencial se fijará en un 2,2% de su V.I.
+El V.I. del Proyecto, para efectos de su licitación, deberá fijarse en 10,45 millones de dólares, moneda de los Estados Unidos de Norteamérica.
+El COMA referencial se fijará en un 2,2% de su V.I.
 5. De los Plazos.
 Los plazos del presente decreto están expresados en días corridos, a menos que se indique expresamente algo diferente en el párrafo correspondiente.
 En caso de que los plazos terminen en un día inhábil, entendiendo por tal un sábado, domingo o festivo, se entenderán prorrogados hasta el día hábil inmediatamente siguiente.
