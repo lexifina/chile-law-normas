@@ -1,0 +1,5 @@
+1. Limítase las indicaciones terapéuticas de todos los productos farmacéuticos registrados que contienen concentraciones superiores a 480 mg. de aceite de semillas de Oenothera biennis L., por cada forma farmacéutica de administración oral, a la siguiente:
+"Indicado en todos aquellos cuadros clínicos deficitarios en ácidos grasos esenciales".
+2. Los titulares de los registros sanitarios de productos farmacéuticos, señalados en el punto 1 de la presente resolución, deberán reemplazar los textos de los folletos de información al paciente anteriormente aprobados por el formato oficial de folleto de información al paciente que se adjunta a esta resolución.
+3. La presente resolución comenzará a regir a partir de la fecha de su publicación en el Diario Oficial.
+4. Se otorga un plazo máximo de 90 días, a contar de dicha fecha, para que los titulares de registros sanitarios que contengan este principio activo, que se encuentren vigentes, presenten nuevos textos de folletos de información al profesional y al paciente, así como para su rotulado gráfico, los cuales serán aprobados de oficio por este Instituto, es decir, sin costo para los interesados.
