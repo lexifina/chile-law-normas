@@ -1,0 +1,1 @@
+Artículo tercero: Se considerarán como parte integrante del presente decreto, para todos los efectos legales y procedentes, tanto los anexos precedentemente enumerados, como los anexos del Contrato que se aprueba por este acto, todos los cuales se incluyen en el presente decreto.
