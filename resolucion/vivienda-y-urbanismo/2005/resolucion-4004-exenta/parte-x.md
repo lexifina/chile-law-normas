@@ -1,0 +1,4 @@
+1°.- Modifícase la resolución exenta N° 843, de este Ministerio, de 1995, en el sentido de sustituir la zona de renovación urbana determinada para la comuna de Concepción, en la VIII Región del Bío Bío, por la que a continuación se indica:
+VER DIARIO OFICIAL DE 14.11.2005, PÁGINA 12.
+2°.- La Secretaría Regional Ministerial de Vivienda y Urbanismo de la VIII Región del Bío Bío, pondrá a disposición del Serviu respectivo, plano en el que se grafique la zona de renovación urbana determinada en la presente resolución, para que la misma pueda ser consultada por los interesados.
+3°.- La zona de renovación urbana que se determina en la presente resolución regirá para los llamados que se efectúen a partir de la fecha de publicación de esta resolución en el Diario Oficial, rigiendo para los llamados y programas efectuados o convenidos con anterioridad, las zonas que se encontraban vigentes al momento de su convocatoria o convenio, según corresponda.
