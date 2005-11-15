@@ -1,0 +1,1 @@
+1.- Congélense las Zonas ZE-6 (Zona de Extensión Urbana 6) ubicada en la parte alta del actual Condominio "Vista al Valle" y la Zona ZP-1 (Zona de Valor Silvoagropecuario), circunscrita entre Canal La Compañía por el Poniente, Canal Cachapoal por el Sur, Zona ZE-3 por el Norte y Monseñor Escrivá de Balaguer, límite con Zona ZE-4 y Camino Sauzal por el Oriente.
