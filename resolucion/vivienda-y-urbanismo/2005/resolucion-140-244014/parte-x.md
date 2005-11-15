@@ -1,0 +1,6 @@
+1º Prócedase a expropiar parte del inmueble ubicado en Avenida Argentina, sector subida a Coviefi, colindante con la Universidad Católica del Norte rol de avalúo Nº 187-1, de la comuna de Antofagasta, de dominio de la Universidad Católica del Norte.
+La parte del inmueble que se ordena expropiar tiene una superficie aproximada de 2.174,61 metros cuadrados que se individualiza en el Plano E-252 confeccionado por el Dpto. Técnico de Serviu II Región archivado bajo el Nº 1042, al final del Registro de Propiedad del año 2005, del Conservador de Bienes Raíces de Antofagasta.
+2º El monto provisional de la indemnización fijado en la suma de $25.008.015.- se pagará al contado con el reajuste del artículo 50 del DL Nº 2.186, en caso de ser procedente, reajuste que deberá ser imputado presupuestariamente al momento de la materialización del pago, si ello ocurriere.
+3º El Departamento de Administración y Finanzas pondrá a disposición del Dpto. Jurídico la suma señalada precedentemente en la forma y oportunidad en que ésta lo requiera.
+4º Por razones de urgencia, la presente resolución deberá tramitarse en el plazo de cinco días.
+5º Impútese el gasto que demande el cumplimiento de la presente resolución al Item 31-02-003, Código BIP 20109096-0 del presupuesto vigente para el año 2005.
