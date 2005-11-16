@@ -1,3 +1,0 @@
-Articulo único.- Ampliase el decreto exento de Educación N° 29, de 1982, que autorizó el funcionamiento al Centro de Formación Técnica "Instituto de Secretariado INSEC, cuyo fin es la docencia a nivel técnico para egresados de enseñanza media, en el Area de Servicios, en el sentido de incluir en dicha autorización de funcionamiento la sede que se indica, a contar de la fecha que se señala:
-Región Metropolitana: Sede N° 2 del Registro N° 10 Ciudad: Santiago Fecha: A contar de 1984.
-Las carretas que impartan, los títulos técnicos que se otorguen, y las normas de evaluación, promoción y titulación se aprobarán por resolución exenta del Subsecretario de Educación Pública.
