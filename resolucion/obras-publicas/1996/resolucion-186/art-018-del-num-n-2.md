@@ -1,1 +1,0 @@
-Artículo 18. Durante la exploración, la Dirección General de Aguas podrá establecer todas aquellas condiciones y medidas que estime pertinentes para resguardar el entorno ecológico y la calidad de las aguas subterráneas contenidas en el acuífero explorado:
