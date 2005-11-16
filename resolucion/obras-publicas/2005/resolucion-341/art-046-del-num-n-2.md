@@ -1,0 +1,1 @@
+Artículo 46.° Todas aquellas situaciones que no se puedan regir por las normas precedentes, se resolverán mediante la aplicación del contexto general del Código de Aguas y en especial, por las establecidas en el Título VI del Libro Primero del citado ordenamiento.
