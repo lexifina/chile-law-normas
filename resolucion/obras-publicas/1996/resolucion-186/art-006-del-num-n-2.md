@@ -1,2 +1,0 @@
-Artículo 6. La solicitud de permiso de exploración se publicará dentro del plazo de treinta días contados desde la fecha de su presentación en la forma prevista en el artículo 131 del Código de Aguas. Si así no se hiciere será rechazada de plano.
-En el caso del inciso 2° del artículo 3° de esta resolución, la solicitud deberá publicarse, además, en un diario o periódico de cada una de las provincias que comprenda.
