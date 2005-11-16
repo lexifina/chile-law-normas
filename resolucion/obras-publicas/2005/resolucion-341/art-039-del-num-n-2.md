@@ -1,0 +1,1 @@
+Artículo 39.° Las declaraciones de área de restricción y de zona de prohibición, darán origen a una comunidad de aguas formada por todos los usuarios de aguas subterráneas comprendidas en ella, siendo responsabilidad de los usuarios organizarse según lo dispuesto en el artículo 37 de la presente resolución.
