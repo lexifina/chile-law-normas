@@ -1,0 +1,2 @@
+Artículo 19.° En la resolución que autorice un permiso de exploración, la Dirección General de Aguas podrá establecer todas aquellas condiciones y medidas que estime pertinentes para resguardar el entorno ecológico y la calidad de las aguas subterráneas contenidas en el acuífero explorado.
+Asimismo, dichas condiciones podrán incorporarse durante la exploración mediante resolución fundada que modifique el permiso original.
