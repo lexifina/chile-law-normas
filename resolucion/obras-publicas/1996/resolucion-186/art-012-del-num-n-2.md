@@ -1,2 +1,0 @@
-Artículo 12. Antes de proceder a autorizar un permiso de exploración de aguas subterráneas en bienes nacionales, la Dirección General de Aguas deberá oír al Ministerio de Bienes Nacionales.
-Asimismo, en el caso de solicitudes de exploración que comprendan total o parcialmente áreas de bienes nacionales que se encuentren en trámite para ser incorporados al Sistema Nacional de Areas Silvestres Protegidas por el Estado, la Dirección General de Aguas deberá recabar la autorización previa del Ministerio de Bienes Nacionales.

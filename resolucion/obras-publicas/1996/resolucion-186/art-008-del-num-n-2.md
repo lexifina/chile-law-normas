@@ -1,1 +1,0 @@
-Artículo 8. Si se presentare una solicitud de exploración que se superponga en más de un cincuenta por ciento respecto de un área sobre la cual exista un permiso vigente, deberá ser denegada de plano. En caso que la superposición sea inferior al cincuenta por ciento se entenderá que la petición subsiste en todo lo relativo al área no superpuesta, debiendo denegarse en el resto.
