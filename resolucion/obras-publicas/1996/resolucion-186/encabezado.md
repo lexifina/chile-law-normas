@@ -1,4 +1,5 @@
-DEJA SIN EFECTO RESOLUCION N° 207, DE 1983, Y ESTABLECE NUEVO TEXTO DE RESOLUCION QUE DISPONE NORMAS DE EXPLORACION Y EXPLOTACION DE AGUAS SUBTERRANEAS Santiago, 11 de marzo de 1996.- Con esta fecha el Director General de Aguas ha resuelto lo que sigue:
+DEJA SIN EFECTO RESOLUCION N° 207, DE 1983, Y ESTABLECE NUEVO TEXTO DE RESOLUCION QUE DISPONE NORMAS DE EXPLORACION Y EXPLOTACION DE AGUAS SUBTERRANEAS
+Santiago, 11 de marzo de 1996.- Con esta fecha el Director General de Aguas ha resuelto lo que sigue:
 Núm. 186.- Vistos: Las necesidades del Servicio; lo dispuesto en los artículos 58 y 59 del Código de Aguas; la resolución D.G.A. N° 207, de 1983; las facultades que me confiere el artículo 300 letra c) del Código de Aguas, y
 Considerando:
 Que, por medio de la resolución N° 207, de 1983, la Dirección General de Aguas, dando cumplimiento a lo dispuesto en los artículos 58 y 59 del Código de Aguas, procedió a establecer las normas de aplicación general destinadas a regular la exploración y explotación de aguas subterráneas.
