@@ -1,2 +1,0 @@
-Artículo 17. Comprobada la existencia de aguas subterráneas en bienes nacionales, la Dirección General de Aguas preferirá al beneficiario del permiso de exploración, para la constitución del derecho sobre las aguas alumbradas durante la vigencia del permiso.
-Este derecho sólo podrá ejercerse dentro del plazo del permiso, y hasta tres meses después y siempre que el concesionario haya dado cumplimiento a la obligación indicada en el inciso segundo del artículo anterior.

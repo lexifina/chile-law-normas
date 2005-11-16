@@ -1,1 +1,0 @@
-Artículo 21. En ningún caso podrá constituirse un derecho de aprovechamiento de aguas subterráneas, en aquellos sectores próximos a afloramientos o vertientes, si de ello resultare perjuicio o menoscabo a derechos de terceros.
