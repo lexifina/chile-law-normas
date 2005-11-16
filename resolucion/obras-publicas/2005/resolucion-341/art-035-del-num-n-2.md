@@ -1,0 +1,2 @@
+Artículo 35.° La Dirección General de Aguas, de oficio o a petición de cualquier usuario, podrá alzar en cualquier momento la declaración de un área de restricción en aquellos casos en que nuevos estudios demuestren que ya no existen los riesgos que motivaron dicha declaración.
+El hecho de haberse dictado una resolución que declare el alzamiento de un área de restricción, será publicado por una sola vez en el Diario Oficial.

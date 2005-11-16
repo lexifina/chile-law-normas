@@ -1,0 +1,2 @@
+Artículo 37.° En conformidad con lo dispuesto por el artículo 186 del Código de Aguas, si dos o más personas aprovechan las aguas de un mismo acuífero, podrán organizarse como comunidad de aguas subterráneas del sector hidrogeológico de aprovechamiento común correspondiente.
+Dicha comunidad deberá organizarse en la forma prevista en el párrafo 1° del Título III del Libro Segundo del Código de Aguas, siendo igualmente aplicables a ella las disposiciones contenidas en el citado párrafo, en cuanto sean compatibles con su naturaleza.

@@ -1,0 +1,1 @@
+Artículo 41.° Los titulares de derechos provisionales de aguas subterráneas derivadas de obras de recarga artificial de acuíferos, de acuerdo con lo dispuesto en el artículo 66 inciso segundo del Código de Aguas, formarán parte de la comunidad de aguas que se origine, en tanto su derecho se encuentre vigente y mantengan operativas las obras.
