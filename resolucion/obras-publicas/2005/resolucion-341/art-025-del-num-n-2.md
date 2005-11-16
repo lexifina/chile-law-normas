@@ -1,0 +1,1 @@
+Artículo 25.° No podrán constituirse derechos de aprovechamiento de aguas subterráneas a una distancia menor de 200 metros de afloramientos o vertientes, si de ello resultare perjuicio o menoscabo a derechos de terceros o afectare la relación existente entre aguas superficiales y subterráneas.
