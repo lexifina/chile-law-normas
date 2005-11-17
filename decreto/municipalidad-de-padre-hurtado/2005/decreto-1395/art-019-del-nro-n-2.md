@@ -1,0 +1,1 @@
+Artículo 19º: Los locales deberán contar con un mesón adecuado, que facilite la venta de sus productos. Los mesones deberán estar a una altura mínima del suelo de 60 cm. y con una inclinación hacia el público.

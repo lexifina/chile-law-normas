@@ -1,0 +1,3 @@
+Artículo 5º: El número de puestos en cada Feria será determinado por la Municipalidad, de acuerdo a la superficie de terreno disponible.
+La resolución que autorice el funcionamiento de una feria, deberá delimitar claramente el espacio físico que ésta ocupará y el número máximo de puestos que podrá instalarse en ella. Sólo podrán concederse permisos hasta alcanzar dicho máximo de puestos autorizados para cada feria y una vez que ello se cumpla, deberá esperarse la caducación y/o vacancia de dichos permisos, para que sean otorgados otros nuevos permisos, en su reemplazo.
+Dicho máximo deberá ser explicitado bajo decreto alcaldicio, resuelto y especificado para cada feria libre de la comuna.
