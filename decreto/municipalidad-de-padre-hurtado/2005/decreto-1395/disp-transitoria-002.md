@@ -1,0 +1,2 @@
+Artículo segundo transitorio: La Municipalidad, en el plazo de 90 días, contados desde la presente modificación de esta Ordenanza, delimitará el espacio físico y fijará el número máximo de puestos, de todas las ferias libres que ya se encuentren en funcionamiento, conforme a lo dispuesto en el artículo 5º, inciso final de esta Ordenanza. Para ello, sírvase considerar especialmente el tamaño actual de cada feria.
+Dicha tramitación se hará efectiva a través de decreto alcaldicio en consecuencia.

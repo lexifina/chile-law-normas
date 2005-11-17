@@ -1,0 +1,1 @@
+Artículo 23º: El pescado deberá ser vendido aviscerado (sin vísceras), enteros con cabezas, ojos, branquias. Las especies de más de cuatro kilogramos de peso podrán venderse trozados (albacora, atún, cojinovas, etc.).

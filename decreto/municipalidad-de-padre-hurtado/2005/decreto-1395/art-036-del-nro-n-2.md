@@ -1,0 +1,1 @@
+Artículo 36º: Todo comerciante en artículos alimenticios deberá acreditar, toda vez que se le solicite, la procedencia u origen de éstos, por medio de facturas, guías, etc., para los efectos de su examen bromatológico.

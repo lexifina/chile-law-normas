@@ -1,0 +1,1 @@
+Artículo 38º: Sin perjuicio de lo anterior, la Alcaldía, a petición de la Dirección de Administración y Finanzas, podrá aplicar administrativamente al infractor la suspensión para comerciar en las ferias, hasta por quince días, según sea el caso.
