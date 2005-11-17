@@ -1,0 +1,10 @@
+Artículo 11º:
+a) Los permisos para el comercio en feria libre son personales e intransferibles, serán concedidos por el Alcalde, y para ello se preferirá a los solicitantes que tengan su residencia constatada en la comuna, y a los que cumpliendo con los demás requisitos, se encuentren en una situación económica deficitaria, lo que se acreditará mediante la información consignada fidedignamente en informe social, como el instrumento de caracterización socioeconómica pertinente.
+b) No podrá concederse permiso a menores de 18 años.
+c) Todo permiso concedido tendrá siempre el carácter de provisorio y revocable, en atención a que se conceden sobre un bien nacional de uso público.
+d) Cualquier locatario con permiso y patente para operar en una feria libre dispondrá de un plazo de 30 días para objetar el otorgamiento de un permiso, en caso de comprobarse que el solicitante no cumple con los requisitos establecidos en la presente Ordenanza.
+La objeción deberá ser fundada, acompañándose de los antecedentes probatorios pertinentes. Los datos serán remitidos por escrito al Alcalde. El afectado será notificado por el Alcalde de los fundamentos de tal objeción, quien tendrá derecho a presentar sus descargos en plazo fatal de 10 días, desde que recibió dicha notificación.
+Vencido dicho plazo, con los descargos o rebeldía del solicitante, el Alcalde, en el término de 30 días, resolverá ante la objeción, por escrito y fundadamente, denegándola o aceptándola.
+e) Los permisos provisorios, para la ocupación del bien nacional de uso público, que el Alcalde otorgue, de conformidad con sus facultades, tendrán una duración máxima de tres meses.
+Vencido el plazo, el permiso asumirá la clase de permanente, siempre y cuando en cumplimiento, el beneficiario del permiso haya iniciado actividades ante el Servicio de Impuestos Internos, y haya también obtenido su patente municipal para el ejercicio de actividad lucrativa, cumpla las exigencias sanitarias que correspondan, y haga efectivo los demás requisitos que esta Ordenanza exige.
+De no cumplimiento de lo anterior el permiso provisorio caducará de inmediato.

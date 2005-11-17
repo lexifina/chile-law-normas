@@ -1,0 +1,1 @@
+Artículo 1º: Se entenderá por Feria Libre, el comercio que se ejerza en días, horas y lugares o locales que la Municipalidad autorice para el expendio de artículos alimenticios de origen animal, vegetal o mineral y para el comercio de otros artículos de uso doméstico, de calzado, vestuario, y otros que el Municipio autorice.

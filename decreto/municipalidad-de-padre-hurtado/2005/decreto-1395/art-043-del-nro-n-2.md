@@ -1,0 +1,9 @@
+Artículo 43º: Será causal de caducidad:
+a) La ausencia injustificada del locatario por ocho a más días continuos, en toda la feria, en el semestre, en cuyo caso no podrá renovar la patente, haciéndose efectiva la caducidad, al término del semestre respectivo. Para ello, la información emanará del control diario de asistencia de los locatarios, que los inspectores municipales darán cuenta, registrando donde corresponda las inasistencias, la existencia o no de las justificaciones y la identificación de las personas designadas en reemplazo, para dichas ausencias.
+La información de la ausencia, de la justificación, o no justificación y nombres de los reemplazantes, se hará constar, previamente y por escrito, ante la oficina de inspectores municipales.
+La caducidad se hará efectiva posterior al decreto alcaldicio respectivo, con copia de conocimiento dirigida a la organización mencionada en el párrafo anterior.
+b) Ausencia injustificada del locatario por tres días consecutivos, en una misma feria, dentro del mes, será causal suficiente para perder el lugar
+asignado, debiendo ubicarse al final de la última patente.
+Asimismo, la mora injustificada por más de treinta días en el pago de cada una de las cuotas semestrales del valor del permiso para la ocupación del bien nacional de uso público y/o del valor de la patente para el ejercicio de una actividad lucrativa, facultará a la Municipalidad para decretar la caducidad de ambos permisos.
+Los locales y puestos no podrán funcionar sin que previamente hayan pagado los permisos y patentes que correspondan, ni podrán continuar funcionando sin tener al día dichos pagos, salvo que este hecho no fuere imputable al deudor y lo probare documentalmente.
+Los inspectores municipales deberán realizar un control quincenal del estado de pago de patentes y permisos.

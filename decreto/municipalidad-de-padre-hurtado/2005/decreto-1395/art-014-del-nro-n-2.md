@@ -1,0 +1,1 @@
+Artículo 14º: Si se produjera alguna vacante, el Director de la Dirección de Administración y Finanzas de la Municipalidad a través de su Departamento de Rentas, dará cuenta al Sr. Alcalde y elevará los antecedentes de los interesados a ocupar dichas vacantes, según listado previamente confeccionado y calificado por esa Dirección.

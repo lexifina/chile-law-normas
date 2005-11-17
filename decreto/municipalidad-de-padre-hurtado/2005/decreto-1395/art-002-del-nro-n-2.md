@@ -1,0 +1,1 @@
+Artículo 2º: Las ferias establecidas o que se establezcan en el futuro dentro de la comuna se regirán por las disposiciones de la presente Ordenanza y estarán a cargo del Departamento de Administración y Finanzas.
