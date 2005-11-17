@@ -1,8 +1,7 @@
 1. Resúmase y establécese áreas autorizadas extracción, transporte, procesamiento, tenencia, comercialización, distribución, venta y consumo, productos mar susceptibles ser contaminados por marea roja tóxica, VPM, aguas jurisdiccionales XII Región, son:
 1.1. Provincia de Magallanes: Estrecho de Magallanes desde boca oriental hasta Cabo Negro como límite sur; Seno Otway, desde línea imaginaria lado sur poniente entrada Estuario Wickham y sur poniente entrada Estuario Fanny, hacia interior Seno, incluyen: Estuario Silva Palma, Estuario Wickham y Estuario Fanny en toda extensión; Seno Skyring toda extensión.
 1.2. Provincia de Ultima Esperanza: Sector Puerto Natales, desde Canal Morla Vicuña, 73° 10'W., y todo interior Golfo Almirante Montt, incluye entre otros Estero Worsley; Estero de las Montañas, desde 52°05'S, hacia interior estero; Sector Puerto Edén, Canal Messier desde límite XI Región, hasta Bahía Liberta, en 48°30'S., como límite sur.
-Toda otra área fuera de esta ruta de navegación se entiende cerrada.
-Todo lo desembarcado en Puerto Edén, debe ser destinado sólo para producto deshidratado.
+Toda otra área fuera de esta ruta de navegación se entiende cerrada. Todo lo desembarcado en Puerto Edén, debe ser destinado sólo para producto deshidratado.
 1.3. Provincia de Tierra del Fuego.
 - Estrecho de Magallanes boca oriental toda extensión, hasta Cabo Negro como límite Sur, en línea imaginaria hacia Isla Tierra del Fuego, incluye lugares como Bahía Gente Grande.
 - Seno Almirantazgo, desde 70°30' hacia Sureste, incluye lugares como Bahía Broockes, Bahía Parry, otros como Puerto Yartou, Puerto Arturo, Seno Owen, Bahía Filton, Bahía Inútil, Canal Whiteside, Santa María, entre otros.
