@@ -1,0 +1,1 @@
+Artículo 24º: Los pescados podrán transportarse solamente en cajones de madera "Para un Uso", debidamente acondicionados con hielo trozados en escamas. La proporción de hielo no será inferior a 0,5 Kg. por cada kilogramo de pescado.
