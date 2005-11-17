@@ -1,0 +1,3 @@
+1º Modifícase la resolución exenta Nº 293, ya individualizada, en el sentido que para este proceso de selección de subsidios correspondientes al Programa de Mejoramiento de Vivienda Familiar y su Entorno que regula el D.S. Nº 84 (V. y U.) de 2005, no será exigible el requisito de ahorro de 1 U.F. que se establece en la letra h) de las Condiciones Generales del Llamado.
+2º Prorróganse los plazos indicados en el Cronograma del Llamado de la resolución exenta Nº 293, ya individualizada, hasta las fechas que a continuación se indican:
+Cierre de inscripción en el Registro Unico de Inscritos y Recepción de Proyectos: Hasta el 21 de noviembre de 2005. Publicación de los Resultados: 5 de diciembre de 2005.
