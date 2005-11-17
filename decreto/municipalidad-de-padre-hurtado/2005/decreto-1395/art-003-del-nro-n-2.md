@@ -1,0 +1,1 @@
+Artículo 3º: Estas ferias deberán ubicarse en lugares convenientemente aislados de cualquier foco de insalubridad ambiental. Todo lugar o local destinado al funcionamiento de ferias libres deberá ser aprobado previamente por el Servicio de Salud del Ambiente Región Metropolitana.

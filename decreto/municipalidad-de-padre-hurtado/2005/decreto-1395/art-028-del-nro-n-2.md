@@ -1,0 +1,1 @@
+Artículo 28º: Los locales que expendan mote con huesillos no podrán funcionar si no cuentan con vitrinas protectoras, de vidrio o acrílicos que aíslen la mercadería del medio ambiente y no cuenten con la resolución favorable del Servicio de Salud del Ambiente de la Región Metropolitana.
