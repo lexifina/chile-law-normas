@@ -1,0 +1,1 @@
+Artículo 37º: Toda infracción a esta ordenanza será denunciada al Juez de Policía Local, quien podrá aplicar sanciones de hasta 5 unidades tributarias. La reincidencia será sancionada con el doble del valor de la primera sanción, con tope de 5 UTM. La segunda reincidencia será causal suficiente para la cancelación del permiso por parte de la Municipalidad.

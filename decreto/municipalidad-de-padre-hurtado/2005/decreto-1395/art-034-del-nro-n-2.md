@@ -1,0 +1,1 @@
+Artículo 34º: Los inspectores municipales cursarán citaciones a los infractores de la presente ordenanza, remitiéndolas al Juzgado de Policía Local. Los inspectores municipales podrán hacerse asesorar por el médico veterinario o profesional competente en salubridad, de los establecimientos comerciales de la comuna, si lo hubiere, en materia de control de los alimentos.

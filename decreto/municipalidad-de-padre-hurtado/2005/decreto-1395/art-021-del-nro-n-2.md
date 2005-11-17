@@ -1,0 +1,1 @@
+Artículo 21º: Las mercaderías no podrán permanecer en contacto directo con el suelo, por lo cual será obligatorio almacenarlas en mesones de madera, especialmente acondicionados para su protección y aislamiento.
