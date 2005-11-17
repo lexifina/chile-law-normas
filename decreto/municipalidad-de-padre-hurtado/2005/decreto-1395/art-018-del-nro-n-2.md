@@ -1,0 +1,1 @@
+Artículo 18º: Todos los puestos o locales de las ferias libres estarán protegidos con toldos o carpas de lona, de un color uniforme, con armazón de metal o madera, los que deberán ser de igual altura, fácilmente desarmables y transportables.

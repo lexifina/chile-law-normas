@@ -1,0 +1,1 @@
+Artículo 30º: La Dirección de Administración y Finanzas, a través de la Unidad de Patentes Comerciales, llevará un rol actualizado de todos los comerciantes, donde se anotarán las modificaciones, las sanciones que se hubieren aplicado, como asimismo el Registro de Comerciantes Aspirantes a Puestos.

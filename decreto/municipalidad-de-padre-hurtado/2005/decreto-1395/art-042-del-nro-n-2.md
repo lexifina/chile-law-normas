@@ -1,0 +1,1 @@
+Artículo 42º: Todo incumplimiento o trasgresión que sea sancionado con alguna de las medidas señaladas en el artículo 37º, deberá quedar anotada en la hoja de vida del comerciante, registro que llevará el Departamento de Patentes.

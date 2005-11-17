@@ -1,0 +1,1 @@
+Artículo 22º: Los pescados y mariscos deberán exhibirse en bandejas metálicas, perforadas e inoxidables o plásticas, y mantenerse en hielo picado, quedando estrictamente prohibido exhibirse o mantener colgados los mariscos.
