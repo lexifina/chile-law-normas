@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "ADQUISICION JUGUETES DE NAVIDAD 2005"
+Lo Prado, 11 de noviembre de 2005.- La Alcaldía decretó hoy:
+Núm. 1.548.- Vistos: Las Bases administrativas especiales y especificaciones técnicas para el llamado a Propuesta Pública "Adquisición Juguetes de Navidad 2005"; el Memorándum Nº 277 de fecha 9 de noviembre de 2005 de Director de Secplac, que adjunta Bases respectivas para revisión; el Memorándum Nº 448 de fecha 9 de noviembre de 2005 de Dirección de Asesoría Jurídica, en el que señala que éstas se encuentran ajustadas a derecho por lo que procedería se dictara el respectivo decreto alcaldicio que las apruebe y disponga su publicación; el visto bueno anotado por el Sr. Alcalde al margen del mismo documento; y Teniendo presente: Las facultades que me confiere la ley Nº18.695 Orgánica Constitucional de Municipalidades,
+Decreto:
