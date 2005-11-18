@@ -1,0 +1,5 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "PROVISION, INSTALACION Y MANTENCION DE LA SEÑALIZACION VIAL Y DEMARCACIONES DE LA COMUNA DE LO PRADO"
+Lo Prado, 11 de noviembre de 2005.- La Alcaldía decretó hoy:
+Núm. 1.547.- Vistos: Las bases administrativas especiales y especificaciones técnicas para el llamado a Propuesta Pública "Provisión, Instalación y Mantención de la Señalización Vial y Demarcaciones de la Comuna de Lo Prado"; el Memorándum Nº 278 de fecha 10 de noviembre de 2005 de Director de Secplac, que adjunta Bases respectivas para revisión; el Memorándum Nº 450 de fecha 10 de noviembre de 2005 de Dirección de Asesoría Jurídica; el Memorándum Nº281 de 11 de noviembre de 2005 de Director de Secplac; el Memorándum Nº452 de 11 de noviembre de 2005 de Dirección de Asesoría Jurídica, en el que señala que éstas se ajustan a derecho y solicita se dicte decreto alcaldicio respectivo que las apruebe; el visto bueno anotado por el Sr. Alcalde al margen del mismo documento; y
+Teniendo presente: Las facultades que me confiere la ley Nº 18.695 Orgánica Constitucional de Municipalidades,
+Decreto:
