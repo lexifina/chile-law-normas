@@ -1,0 +1,3 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la institución denominada "Fundación Santa María de Chile para el Mundo" que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº1.129, de fecha 28 de octubre de 1998, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Destínanse las propiedades de la entidad disuelta a la institución denominada "Instituto de la Bienaventurada Virgen María", entidad que goza con personalidad jurídica de derecho Canónico, si faltare al Arzobispado de Santiago.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia de la Región Metropolitana y al Intendente de la Región Metropolitana.
