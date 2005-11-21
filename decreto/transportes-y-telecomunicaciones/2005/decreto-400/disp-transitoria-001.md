@@ -1,0 +1,1 @@
+Artículo único.- La Subsecretaría de Telecomunicaciones, mediante resolución exenta, establecerá el plazo para que las compañías telefónicas y portadores efectúen las adecuaciones técnicas y administrativas que corresponda para dar cumplimiento a lo establecido en el presente decreto. Dicho plazo no podrá ser inferior a 6 meses.
