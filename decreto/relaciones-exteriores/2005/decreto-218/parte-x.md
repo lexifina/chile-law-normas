@@ -1,0 +1,1 @@
+Desígnase a doña Adriana Vergara León, RUT 5.311.167-K, como miembro del Consejo de la Agencia de Cooperación Internacional de Chile (AGCI) en representación de la Ministra de Planificación. Por razones de buen servicio, la persona señalada asumirá su cargo en la fecha del presente decreto, sin esperar su total tramitación.
