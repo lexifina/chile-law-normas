@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Reconocer", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de julio y 18 de octubre de 2005, ambas otorgadas en la Notaría Pública de Santiago, de doña Antonieta Mendoza Escalas.
