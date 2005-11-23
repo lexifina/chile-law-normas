@@ -1,0 +1,3 @@
+AUTORIZA A CORPORACION "COMUNIDAD LA ROCA" PARA REALIZAR COLECTA PUBLICA REGIONAL
+Núm. 752 exenta.- Temuco, 16 de noviembre de 2005.- Vistos: Los antecedentes adjuntos, el informe favorable emitido por el Departamento de Protección Civil y Social de esta Intendencia, a través del memo Nº 102 de 15.11.2005, lo dispuesto en el decreto reglamentario Nº 955 de 03.06.74, de Interior y sus modificaciones, sobre Rifas, Sorteos y Colectas, y la resolución Nº 520 de 1996 de la Contraloría General de la República,
+Resuelvo:
