@@ -1,1 +1,1 @@
-Artículo 2º.- Las exigencias contenidas en la letra c) del artículo 17º, serán aplicables a contar del 30 de junio de 2005. La antigüedad máxima establecida para los vehículos en el artículo 17º será aplicable a partir del 1 de enero del año 2006.
+Artículo 2º.- Las exigencias contenidas en la letra c) del artículo 17º y en la letra a) del inciso segundo del artículo 16º, serán aplicables a contar del 31 de marzo de 2006. La antigüedad máxima establecida para los vehículos en el artículo 17º será aplicable a partir del 1 de enero del año 2006.
