@@ -1,3 +1,3 @@
-ARTICULO 6° Los cargos de la Sindicatura Nacional de Quiebras serán compatibles con los de la Superintendencia.
-Sin embargo, los funcionarios sólo percibirán la remuneración a que opten, de uno de los cargos servidos.
-La dotación máxima de la Superintendencia de Quiebras y de la Sindicatura Nacional de Quiebras, en tanto coexistan no podrá exceder en conjunto de 72 plazas.
+ARTICULO 6°
+NOTA:
+El inciso 2º del Art. único de la LEY 20080, publicada el 24.11.2005, incorporó el presente artículo en el Libro IV del Código de Comercio, bajo la denominación "De las Quiebras", no alterando su enumeración.
