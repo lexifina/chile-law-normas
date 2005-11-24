@@ -115,7 +115,8 @@ a) Reemplázase su encabezamiento por el siguiente:
 "Artículo 32. El síndico cesará en su cargo en la quiebra, convenio o cesión de bienes:".
 b) Sustitúyese en su número 5 el guarismo "6" por el número "9" y reemplázase el punto y coma (;) por una coma (,) y agrégase después de la coma (,) la conjunción "y".
 c) Sustitúyese el número 6 por el siguiente:
-"6. Por sobrevenir alguna de las causales de inhabilidad contempladas en los números 1, 2 y 3 del artículo 24. El síndico deberá dar cuenta al juez de la causa y a la Superintendencia de Quiebras de la inhabilidad que le afecte. El incumplimiento de la mencionada obligación será constitutivo de falta grave. Declarada la inhabilidad por el tribunal el síndico cesará en su cargo.
+"6. Por sobrevenir alguna de las causales de inhabilidad contempladas en los números 1, 2 y 3 del artículo 24. El síndico deberá dar cuenta al juez de la causa y a la Superintendencia de Quiebras de la inhabilidad que le afecte. El incumplimiento de la mencionada obligación será constitutivo de falta grave.
+Declarada la inhabilidad por el tribunal el síndico cesará en su cargo.
 La declaración de inhabilidad no podrá ser opuesta a terceros de buena fe.".
 d) Elimínase el número 7.
 13.-Artículo 33
@@ -140,7 +141,8 @@ El primer tramo de la tabla se calculará sobre los ingresos de la quiebra cuand
 En todos los repartos de fondos que el síndico efectúe, deducirá previamente la cantidad que le corresponda por honorarios.
 Para el cálculo del honorario que corresponda al síndico en cada reparto, la tabla precedente se aplicará en la forma progresiva descrita, a partir del respectivo tramo. En consecuencia, para la aplicación de la tabla y determinación del porcentaje de honorario que le corresponde en cada reparto, deberá considerarse el monto total distribuido en repartos anteriores.
 No obstante lo señalado anteriormente, en junta de acreedores se podrá convenir y fijar un honorario inferior o superior al establecido en este artículo.
-Para los efectos de acordar un honorario superior al de la tabla, bastará el voto favorable de cada uno de los acreedores que acepten concurrir al pago del exceso a su propio cargo y sólo a ellos corresponderá su pago. Estos acreedores podrán convenir con el síndico los valores correspondientes y su forma de pago, de lo cual deberá quedar constancia en actas. El acta de la respectiva junta será título ejecutivo suficiente para efectuar el cobro por el síndico a los acreedores de los valores que se convengan. Dicha acta deberá ser firmada además por todos los acreedores que han accedido al aumento de los honorarios.
+Para los efectos de acordar un honorario superior al de la tabla, bastará el voto favorable de cada uno de los acreedores que acepten concurrir al pago del exceso a su propio cargo y sólo a ellos corresponderá su pago.
+Estos acreedores podrán convenir con el síndico los valores correspondientes y su forma de pago, de lo cual deberá quedar constancia en actas. El acta de la respectiva junta será título ejecutivo suficiente para efectuar el cobro por el síndico a los acreedores de los valores que se convengan. Dicha acta deberá ser firmada además por todos los acreedores que han accedido al aumento de los honorarios.
 En junta extraordinaria de acreedores se podrán autorizar al síndico definitivo anticipos que no podrán exceder del diez por ciento de los ingresos en dinero efectivo que se hayan producido en la quiebra hasta ese momento, ni del veinticinco por ciento del honorario de la tabla correspondiente a los dos primeros tramos, ni del diez por ciento en los tramos siguientes. En caso alguno, el total de anticipos podrá exceder del treinta y tres por ciento de los honorarios que correspondan al síndico. Para estos efectos, la tabla de este artículo se aplicará sobre los ingresos efectivos que hasta ese momento se hayan producido en la quiebra.".
 15.-Artículo 36
 Reemplázase por el siguiente:
