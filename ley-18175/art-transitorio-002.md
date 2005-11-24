@@ -1,2 +1,3 @@
-ARTICULO 2° Sin perjuicio de lo establecido en el artículo precedente, en todas aquellas quiebras que carezcan de bienes o en que éstos no alcancen a cubrir los gastos necesarios para su prosecución, el respectivo tribunal, de oficio o a petición de parte, dentro del plazo de sesenta días corridos desde la vigencia de esta ley, deberá decretar el sobreseimiento temporal. La resolución se notificará mediante la publicación de un aviso en el periódico señalado para la publicación de la declaración de quiebra, si hubiere bienes; y en la forma prescrita en el artículo 50° del Código de Procedimiento Civil, si careciere de ellos.
-Las solicitudes de alzamiento del sobreseimiento temporal y la consecuente prosecución de la quiebra se tramitarán de acuerdo con las disposiciones de esta ley.
+ARTICULO 2°
+NOTA:
+El inciso 2º del Art. único de la LEY 20080, publicada el 24.11.2005, incorporó el presente artículo en el Libro IV del Código de Comercio, bajo la denominación "De las Quiebras", no alterando su enumeración.
