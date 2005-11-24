@@ -1,0 +1,1 @@
+Artículo primero: Prorrógase por un período de dos años la concesión de exploración "Chillán", otorgada a la Empresa Nacional de Geotermia S.A. por decreto Nº 13, publicado en el Diario Oficial con fecha 31 de enero de 2004, a contar del término del período original de exploración, esto es, desde el día 31 de enero de 2006.
