@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Calidad Asistencial", pudiendo ésta usar indistintamente la sigla "Soccas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de noviembre de 2004, 10 de mayo y 4 de agosto de 2005, todas otorgadas en la Notaría Pública de Santiago, de don Humberto Quezada Moreno.
