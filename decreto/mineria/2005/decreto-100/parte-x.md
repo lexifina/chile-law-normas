@@ -1,8 +1,8 @@
 1.- Fíjanse los siguientes Precios de Referencia de los Combustibles derivados del Petróleo:
 Combustible Precios de referencia
 Inferior Intermedio Superior
-US$/m³ US$/m³ US$/m³
-Gasolina Automotriz 508.7 535.5 562.2
-Kerosene Doméstico 503.8 530.4 556.9
-P. Diesel 478.4 503.6 528.7
+US$/m3 US$/m3 US$/m3
+Gasolina Automotriz 455.20 479.20 503.10
+Kerosene Doméstico 486.50 512.20 537.80
+P. Diesel 480.90 506.30 531.60
 2.- Los precios establecidos en el numeral precedente entrarán en vigencia el día lunes 21 de noviembre de 2005.
