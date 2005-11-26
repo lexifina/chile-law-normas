@@ -4,7 +4,8 @@ Zona R.1.
 USOS PERMITIDOS:
 - Vivienda.
 - Equipamiento, con la excepción de los expresamente excluidos.
-- Transporte con la excepción de los indicados en usos excluidos.
+- Transporte con la excepción de los indicados en usos
+excluidos.
 USOS EXCLUIDOS:
 - Equipamiento Escala
 Tipo Regional-Interurbana Comunal Vecinal
@@ -36,7 +37,9 @@ CONDICIONES DE SUBDIVISION PREDIAL Y DE EDIFICACION.
 - Para vivienda.
 Superficie predial minina: 200 m2.
 Frente predial mínimo: 8 m.
-Ocupación máxima del suelo: 60%. Coeficiente máximo de constructibilidad: 1.00. Densidad: 196 hab/há. Sistema de agrupamiento: aislado, pareado, continuo. Rasantes y distanciamiento: según Art. 4790.G.C. y U. Altura máxima de edificación
+Ocupación máxima del suelo: 60%. Coeficiente máximo de constructibilidad: 1.00. Densidad: 196 hab/há. Sistema de agrupamiento: aislado, pareado, continuo.
+Rasantes y distanciamiento: según Art. 4790.G.C. y U.
+Altura máxima de edificación
 aislado: según Art. 479 O. G.C. y U.
 pareado: según Art. 479 O.G.C. y U.
 consumo: 8 m.
@@ -148,8 +151,7 @@ Zona R.3
 USOS PERMITIDOS:
 - Vivienda.
 - Industria y almacenamiento inofensivo.
-- Equipamiento, con la excepción de los expresamente
-indicados como excluidos.
+- Equipamiento, con la excepción de los expresamente indicados como excluidos.
 - Transporte, con la excepción de los expresamente indicados como excluidos.
 USOS EXCLUIDOS:
 - Equipamiento
@@ -436,7 +438,8 @@ Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
 Altura máxima de edificación
 aislado y pareado: según Art. 479 O.G.C. y U.
 continuo: 10 m
-Antejardín mínimo: no se exige, salvo en Av. Tobalaba que será de 5. m.
+Antejardín mínimo: no se exige, salvo en Av. Tobalaba
+que será de 5. m.
 Estacionamientos: según Art. 17 pte. Ordenanza
 Escala Vecinal.
 Superficie predial mínima: 120 m2
@@ -582,6 +585,27 @@ Antejardín mínimo: 10 m
 Estacionamientos: según Art. 17 pte. Ordenanza
 AREAS DE EXTENSION URBANA.
 Primera Prioridad.
+ZONA PE
+USOS DE SUELO PERMITIDOS
+Clase ACTIVIDAD
+Científico Investigación técnica y Científica
+Educación Academias
+Institutos
+Culto y Cultura Capillas
+Bibliotecas
+Cines
+Teatros
+Galerías de Arte
+Centro de Convenciones
+Auditorios
+Radios
+Canales de Televisión
+Deporte y
+Recreación Estadio
+Gimnasio
+Canchas
+Multicanchas
+Salas Multiusos
 Zona Z.1
 USOS PERMITIDOS:
 - Vivienda.
@@ -623,7 +647,8 @@ Rasantes y distanciamiento: según Art. 479 O.G.C. y U.
 Altura máxima de edificación:
 aislado y pareado: según Art. 479 O.G.C. y U.
 continuo: 8 m
-Antejardín mínimo: no se exige, excepto con vías estructurantes que serán de 5 m.
+Antejardín mínimo: no se exige, excepto con vías
+estructurantes que serán de 5 m.
 Estacionamientos: según Art. 17 pte. Ordenanza
 - Para Equipamiento.
 Escala Regional e Interurbana.
@@ -693,7 +718,8 @@ Altura máxima de edificación
 aislado: según Art. 479 O.G.C. y U.
 pareado: según Art. 479 O.G.C. y U.
 continuo: 8 m
-Antejardín mínimo: no se exige, excepto frente a vías estructurantes que será de 5 m.
+Antejardín mínimo: no se exige, excepto frente a
+vías estructurantes que será de 5 m.
 Estacionamientos: según Art. 17 pte. Ordenanza
 - Para Equipamiento.
 Escala Regional e Interurbano
