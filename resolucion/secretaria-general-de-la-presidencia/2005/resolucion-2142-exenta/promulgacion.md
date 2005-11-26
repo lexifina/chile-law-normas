@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, en un diario de circulación nacional y en la página web de Conama; y archívese.- Paulina Saball Astaburuaga, Directora Ejecutiva Comisión Nacional del Medio Ambiente.
