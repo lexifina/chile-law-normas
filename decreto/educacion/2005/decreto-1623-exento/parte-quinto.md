@@ -1,0 +1,1 @@
+Artículo Quinto: Los establecimientos educacionales de Enseñanza Media Técnico Profesional administrados por las normas del decreto ley Nº 3.166, de 1980, no podrán, por ningún concepto o naturaleza, cobrar otros derechos, aportes, cuotas o mensualidades que los autorizados mediante el presente decreto.
