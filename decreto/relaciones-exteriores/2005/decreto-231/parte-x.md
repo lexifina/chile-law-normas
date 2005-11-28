@@ -1,0 +1,1 @@
+Modifícase el artículo primero del decreto supremo Nº 577, de 1984, del Ministerio de Relaciones Exteriores, en el sentido de agregar a continuación de la palabra "propiedad" la frase: "o de uso bajo el sistema de arrendamiento con opción de compra".
