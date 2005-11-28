@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Colectivo para el Desarrollo Comunitario y la Acción Solidaria", que podrá usar también el nombre "O.N.G. Colectivo Tremún", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 104, con fecha 17 de mayo de 2005, ante el Notario Público de Santiago, don Pablo Poblete Saavedra, suplente del titular don Iván Torrealba Acevedo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
