@@ -1,0 +1,1 @@
+Artículo 2°. Los servicios limitados que a la fecha de publicación de la presente resolución en el Diario Oficial operen en las bandas 896 - 900 MHz y 935 - 939 MHz, a requerimiento de la Subsecretaría de Telecomunicaciones, deberán despejar las respectivas frecuencias dentro del plazo que establezca para tal efecto, el cual no será inferior a doce meses.
