@@ -1,0 +1,8 @@
+1º.- Apruébase la siguiente lista de principios activos contenidos en productos farmacéuticos que deberán realizar estudios comparativos "in vivo" para demostrar su biodisponibilidad, con fines de acreditar su equivalencia terapéutica:
+PRINCIPIOS ACTIVOS CONTENIDOS EN PRODUCTOS FARMACEUTICOS QUE DEBERAN REALIZAR ESTUDIOS COMPARATIVOS DE BIODISPONIBILIDAD IN VIVO PARA DEMOSTRAR EQUIVALENCIA TERAPEUTICA
+Nº Principio Activo 1 Carbamazepina 2 Fenitoína 3 Nifedipino 4 Tolbutamida 5 Acido Valproico 6 Litio Carbonato 7 Teofilina 8 Glibenclamida 9 Tamoxifeno 10 Metotrexato 11 Digoxina 12 Ciclosporina 13 Verapamilo 14 Espironolactona 15 Dinitrato de Isosorbide 16 Etinilestradiol
+2º.- Apruébase la siguiente lista de principios activos contenidos en productos farmacéuticos que podrán optar a bioexención de estudios "in vivo", pudiendo demostrar su equivalencia terapéutica a través de estudios cinéticos de disolución "in vitro":
+LISTA DE PRINCIPIOS ACTIVOS CONTENIDOS EN PRODUCTOS FARMACEUTICOS QUE PODRAN OPTAR A BIOEXENCION DE ESTUDIOS "IN VIVO" PARA
+DEMOSTRAR EQUIVALENCIA TERAPEUTICA
+Nº Principio Activo 1 Amilorida 2 Amoxicilina 3 Biperiden 4 Ciclofosfamida 5 Clomifeno 6 Clomipramina 7 Cloxacillina Sódica 8 Dexametasona 9 Diazepam 10 Dietilcarbamazina 11 Doxiciclina 12 Eritromicina 13 Fenoximetilpenicilina 14 Isoniazida 15 Levamizol 16 Levodopa 17 Levonorgestrel 18 Levotiroxina 19 Metoclopramida 20 Noretisterona 21 Pirazinamida 22 Prometazina 23 Propranolol 24 Quinina 25 Salbutamol 26 Benznidazol 27 Clorfenamina
+3º.- Las nóminas que anteceden podrán ser readecuadas conforme a las recomendaciones que emanen de los organismos nacionales o internacionales expertos y de las publicaciones oficialmente reconocidas en la materia.
