@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Consejo Regional de Turismo de la Araucanía" o "CORETUR", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 4 de octubre de 2004, 12 de mayo, 26 de agosto y 3 de octubre de 2005, otorgadas en la Notaría Pública de Temuco, de don Humberto Toro Martínez-Conde.
