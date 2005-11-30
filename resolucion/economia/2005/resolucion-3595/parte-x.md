@@ -1,3 +1,0 @@
-Por resolución Nº 3.595, de 25 de octubre de 2005, de esta Subsecretaría, modifícase la resolución Nº 2.181 de 2005, de esta Subsecretaría, que fijó la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería de Camarón nailon Heterocarpus reedi, declarada en estado de plena explotación y sometida a dicho régimen de administración, en el litoral comprendido entre la II y la VIII Regiones, en el área señalada en sus respectivas autorizaciones, al 30 de junio de 2005, en el sentido de incluir en su numeral 1º lo siguiente:
-Armador Nave
-Concepción Ltda. Pesq. Hecht
