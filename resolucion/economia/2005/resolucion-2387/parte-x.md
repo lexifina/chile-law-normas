@@ -1,3 +1,0 @@
-Por resolución Nº 2.387, de 27 de julio de 2005, de esta Subsecretaría, modifícase la resolución Nº 2.184, de 2005, de esta Subsecretaría, que fijó la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería de Langostino colorado Pleuroncodes Monodon, declarada en estado de plena explotación y sometida a dicho régimen de administración, en el litoral comprendido entre la I y la IV Regiones, en el área señalada en sus respectivas autorizaciones, al 30 de junio de 2005, en el sentido de incluir en su numeral 1º lo siguiente:
-Armador Nave
-Cruz López David Marleen
