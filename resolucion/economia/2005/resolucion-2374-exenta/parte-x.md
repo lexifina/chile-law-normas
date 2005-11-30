@@ -1,3 +1,0 @@
-Por resolución exenta Nº 2.374, de 27 de julio de 2005, de esta Subsecretaría, rectifícase el numeral 1º de la resolución Nº 2.193, de 2005, de esta Subsecretaría, que estableció la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería de Jurel Trachurus Murphyi, declarada en estado de plena explotación y sometida a dicho régimen de administración, en el litoral de la X Región, en el área señalada en sus respectivas autorizaciones, al 30 de junio de 2005, en el sentido de reemplazar el armador y la nave en construcción "ITATA S.A. PESQ. BEC197805", por lo siguiente:
-Armador Nave
-Itata S.A. Pesq. BEC072305
