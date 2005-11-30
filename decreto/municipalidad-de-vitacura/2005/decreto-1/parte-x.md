@@ -74,7 +74,9 @@ sp, Magnoliáceas, Haya, Ginkgo,
 Ceibo, Cedro del Líbano, Araucaria
 araucana, Araucaria excelsa, Abeto,
 Ombú
-2. Costo de reposición de mobiliario urbano de la vía pública, por concepto de choques u otros:
+2. Costo de reposición de mobiliario
+urbano de la vía pública, por concepto
+de choques u otros:
 UTM
 2.1 Escaño Plaza de Armas de 1.8 MT.,
 por unidad 3,00
@@ -89,7 +91,10 @@ por unidad 5,30
 por unidad 2,40
 2.9 Papelero modelo Vitacura, por unidad 2,40
 2.10 Letrero nombre plaza, por unidad 2,90
-3. Costo de elementos de la vía pública para efectos de las garantías exigidas en los permisos de ocupación de espacio público:
+3. Costo de elementos de la vía pública
+para efectos de las garantías exigidas
+en los permisos de ocupación de espacio
+público:
 UTM
 3.1 Pasto, M2 0,15
 3.2 Maicillo o áridos, M2 0,05
@@ -185,8 +190,7 @@ de la propiedad privada para fines comerciales
 y/o eventos, según plazo otorgado por la
 DOM; por semana o fracción 10,00 U.T.M.
 RESOLUCIONES DOM U.T.M.
-7. Resoluciones de rectificación a
-petición de particulares:
+7. Resoluciones de rectificación a petición de particulares:
 7.1 Por cambio de profesionales. 3,00
 7.2 Por cambio de propietario. 1.00
 7.3 Designación de constructor 1.00
@@ -290,7 +294,7 @@ No obstante lo anterior, la Municipalidad atendiendo el buen uso que se le deben
 M2 x día x factor + 0,1 U.T.M.
 Considerando para cada tramo los siguientes factores de acuerdo a la cantidad de días solicitados e indicados en el permiso:
 TRAMO VALOR FACTOR EN U.T.M.
-Tramo: 0 a 157 días 0,041
+Tramo: 0 a 15 días 0,041
 Tramo: 0 a 30 días 0,055
 En el caso de las empresas de servicios cuyos proyectos de construcción excedan los 30 días y los 100 m2 de ocupación de bienes nacionales de uso público, el factor en UTM será de 0,003.
 Estos valores serán recargados en un 50% (cincuenta por ciento) cuando los trabajos se ejecuten en la red vial básica comunal y de un 100% (cien por cien) cuando los trabajos se ejecuten en las áreas verdes.
@@ -336,11 +340,13 @@ Calles afectas al recargo:
 - Avda. Costanera Sur, entre Avda. Américo Vespucio e Isabel Montt
 - Nueva Costanera, en toda su extensión
 - Luis Carrera entre Avda. Vitacura y Monseñor Escrivá de Balaguer
-y en otros lugares de la Comuna, donde previa certificación de la Dirección de Obras Municipales se hubieren ejecutado obras de remodelación urbana. Estos derechos se pagarán, sólo en la medida en que la normativa legal vigente no los considere exentos en virtud de la concesión del servicio público respectivo.
+y en otros lugares de la Comuna, donde previa certificación de la Dirección de Obras Municipales se hubieren ejecutado obras de remodelación urbana.
+Estos derechos se pagarán, sólo en la medida en que la normativa legal vigente no los considere exentos en virtud de la concesión del servicio público respectivo.
 13. En caso que los interesados no hagan uso de un permiso, podrán solicitar la devolución de los Derechos, devolviéndose sólo aquellos relacionados con el uso del espacio público. No se devolverá los derechos de inspección. La solicitud de devolución deberá ser efectuado por escrito, a mas tardar el día hábil siguiente de la fecha de inicio de los trabajos, consignada en el permiso.
 14. Quedarán exentas de pago de derechos aquellas empresas que trasladen sus redes aéreas a subterráneas, debiendo cumplir con los plazos acordados en los correspondientes permisos. Al no cumplir con los plazos convenidos quedarán afectas al pago de derechos por el tiempo acumulado desde el inicio de la obra.
 15. Los trabajos contratados por la Municipalidad estarán exentos del pago de derechos
-16. Estarán afectos al pago de derechos, el uso de espacios públicos construidos en uno o más niveles, para la instalación de faenas, salas de ventas, estacionamientos de carga y descarga de materiales de una obra de urbanización o construcción y la reposición de veredas y calzadas u otras obras en los bienes nacionales de uso público, calculándose dicha superficie en su proyección en planta. Dichos derechos serán recargados en un 50% (cincuenta por ciento) por el período que exceda los primeros 180 días hasta 365 días. Pasado este período se recargarán en un 100% (cien por cien).
+16. Estarán afectos al pago de derechos, el uso de espacios públicos construidos en uno o más niveles, para la instalación de faenas, salas de ventas, estacionamientos de carga y descarga de materiales de una obra de urbanización o construcción y la reposición de veredas y calzadas u otras obras en los bienes nacionales de uso público, calculándose dicha superficie en su proyección en planta. Dichos derechos serán recargados en un 50% (cincuenta por ciento) por el período que exceda los primeros 180 días hasta 365 días.
+Pasado este período se recargarán en un 100% (cien por cien).
 Lo anterior será aplicable en la medida que estos derechos no estén incluidos en los permisos de reposición o remodelación del espacio público y/o edificación otorgados por la Dirección de Obras Municipales, todo de acuerdo a la Ley.
 17. El Alcalde, con acuerdo del Concejo Municipal, a petición del interesado y previo informe favorable de la Dirección de Obras Municipales, podrá rebajar hasta el 100% (cien por cien) del valor de los derechos establecidos en este artículo cuando se trate de obras que signifiquen un claro beneficio social o un importante efecto sobre el desarrollo comunal. Igualmente podrá rebajar en el mismo porcentaje el valor de los derechos aplicables al uso de espacios públicos destinados a la instalación de faenas, carga y descarga, acopio de materiales de una obra de infraestructura, cuando éstos sean financiados por órganos de la Administración del Estado.
 7.- Reemplázase el artículo 32 por el siguiente:
@@ -445,7 +451,9 @@ con espera máxima de treinta minutos $10.000
 Traslado especial Ida o regreso $3.500
 Traslado especial Ida y regreso, con
 espera máxima treinta minutos $6.000
-La población adulto mayor de 60 años accederán a aranceles preferenciales del 50% de rebaja en consultas y procedimientos.
+La población adulto mayor de 60 años
+accederán a aranceles preferenciales
+del 50% de rebaja en consultas y procedimientos.
 8.- Reemplázase el artículo 33 por el siguiente:
 Artículo 33: El valor de la Tarifa de Aseo para el año 2006, en pesos al 30 de junio de 2005 $ 66.719
 Este valor debe ser actualizado aplicando la variación del IPC
