@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 1.616/2003 citada en Visto, en el sentido de reemplazar en el punto 1. del 1º del resuelvo la expresión "4 años de antigüedad", por: "ocho años de antigüedad, en el caso que cuenten con un motor de menos de 2.0 lts. de cilindrada y diez años para vehículos que cuenten con un motor igual o superior a 2.0 lts. de cilindrada".
