@@ -1,0 +1,3 @@
+DECLARA NORMA OFICIAL DE LA REPUBLICA
+Núm. 1.437 exento.- Santiago, 23 de noviembre de 2005.- Visto: Los antecedentes que se acompañan; el oficio Nº3000-014-05, de fecha 12.01.05 del Instituto Nacional de Normalización; los memorándum Nº20 y 205, de fecha 02.02.05, y 23.09.05, respectivamente, del Departamento de Comercio Exterior y el Ord. Nº5433, de fecha 03.11.05, de la Superintendencia de Electricidad y Combustibles; el DFL Nº88, de 1959, del Ministerio de Hacienda; el DFL Nº 1, de 1978, del Ministerio de Minería y el decreto Nº 132, de 1979, de dicho Ministerio; la ley Nº18.410; el decreto supremo Nº19, de 2001, del Ministerio Secretaría General de Gobierno y la resolución Nº520, de 1996, de la Contraloría General de la República,
+Decreto:
