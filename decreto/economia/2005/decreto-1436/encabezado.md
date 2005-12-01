@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA
+Núm. 1.436.- Santiago, 23 de noviembre de 2005.- Visto: Estos antecedentes; el oficio Nº3000-0249-05, de fecha 11.05.05 del Instituto Nacional de Normalización; el memorándum Nº110 de fecha 31.05.05, del Departamento de Comercio Exterior; el Ord. Nº5432, de fecha 03.11.05, de la Superintendencia de Electricidad y Combustibles; lo dispuesto en el Nº16 del artículo 4º del DFL Nº88, de 1953, del Ministerio de Hacienda; el DFL Nº1, de 1982, del Ministerio de Minería; el decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia, y la resolución Nº520, de 1996, de la Contraloría General de la República,
+Decreto:
