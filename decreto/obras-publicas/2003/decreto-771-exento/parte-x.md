@@ -1,2 +1,0 @@
-Por decreto MOP exento Nº 771 de fecha 31 de julio de 2003, se expropió el lote de terreno Nº 49, superficie 491 m², rol de avalúo Nº 181-12, comuna de Curepto, para la obra "Camino Ruta K-60 y K-16, Sector Mejoramiento Gualleco - Curepto Puente Lautaro Tramo Km.
-46,180 a Km. 83,91430; comuna de Curepto, provincia de Talca", VII región y se acordó el valor de la indemnización con su propietaria Clementina del Carmen Guerrero Muñoz, ascendente a la cantidad de $429.658.
