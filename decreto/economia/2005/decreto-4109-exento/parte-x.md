@@ -1,0 +1,5 @@
+1.- Fíjase para los ejemplares de la especie Huepo Ensis macha, extraídos en el área marítima correspondiente a la X Región, un tamaño mínimo de extracción legal de 110 milímetros de longitud valvar, medido a lo largo de su eje máximo.
+2.- Prohíbese la extracción, posesión, transporte, comercialización y almacenamiento del recurso Huepo, proveniente de la mencionada región, bajo el tamaño mínimo establecido en el numeral precedente, de conformidad con lo dispuesto en el artículo 112 letra d) de la Ley General de Pesca y Acuicultura.
+3.- El transporte de esta especie sólo podrá efectuarse en su respectiva concha.
+4.- El Servicio Nacional de Pesca deberá adoptar las medidas y efectuar los controles necesarios para el cumplimiento de lo dispuesto en la presente resolución, de conformidad con las disposiciones de la Ley General de Pesca y Acuicultura.
+5.- La infracción a las disposiciones de la presente resolución será sancionada de conformidad con el procedimiento y penas contempladas en la Ley General de Pesca y Acuicultura.
