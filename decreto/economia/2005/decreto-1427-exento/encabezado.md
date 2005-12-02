@@ -1,0 +1,6 @@
+ESTABLECE VEDA EXTRACTIVA PARA EL RECURSO HUEPO EN EL AREA MARITIMA QUE INDICA
+Núm. 1.427 exenta.- Santiago, 22 de noviembre de 2005.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en memorándum técnico (R. Pesq.) Nº 92, de fecha 9 de noviembre de 2005; lo informado por el Consejo Zonal de Pesca de la X y XI Regiones mediante Ord./Z4/Nº 175, de fecha 8 de julio de 2005; lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+Que el artículo 48 letra a) de la Ley General de Pesca y Acuicultura, establece la facultad y el procedimiento para establecer vedas extractivas por especie en un área determinada.
+Que la Subsecretaría de Pesca y el Consejo Zonal de Pesca de la X y XI Regiones, mediante Informes Técnicos citados en Visto, han recomendado establecer una veda extractiva para el recursos Huepo Ensis macha en el área marítima de la X Región.
+Decreto:
