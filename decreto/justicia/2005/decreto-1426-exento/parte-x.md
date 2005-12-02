@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Pentecostal Las Sendas Antiguas", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de febrero de 2004 y 15 de marzo de 2005, ambas otorgadas en la Notaría Pública de San Miguel, de doña Valeria del Carmen Ronchera Flores.
