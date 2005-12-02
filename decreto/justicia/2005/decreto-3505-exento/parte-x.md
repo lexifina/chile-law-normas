@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de San Pedro de la Paz", con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de marzo y 16 de agosto de 2005, ambas otorgadas en la Notaría Pública de San Pedro de la Paz, de don Héctor Sepúlveda Quintana.
