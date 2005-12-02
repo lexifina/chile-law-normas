@@ -1,0 +1,1 @@
+1.- Que es necesario reglamentar un plan por medio del cual se regirá la realización de trabajos en beneficio de la comunidad, que podrán efectuar los infractores que determine el Juez de Policía Local, en virtud de la norma legal antes citada.
