@@ -1,0 +1,1 @@
+Artículo Transitorio: La presente modificación entrará a regir a contar de la fecha de su publicación. La Junta Calificadora Regional Metropolitana de Santiago sólo podrá constituirse para el proceso calificatorio correspondiente, siempre que dicha publicación sea anterior al 21 de septiembre del año respectivo.
