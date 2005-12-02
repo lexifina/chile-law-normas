@@ -1,0 +1,1 @@
+Nómbrase Subsecretario de Marina, a contar del 5 de octubre de 2005, al abogado Sr. Gonzalo Antonio García Pino, RUN 10.203.889-4, quien por razones impostergables del servicio deberá asumir sus funciones en la fecha indicada.
