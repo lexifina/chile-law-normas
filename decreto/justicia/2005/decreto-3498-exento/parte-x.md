@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional 'Escuela San José Obrero' de las Siervas de San José", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de 13 de septiembre de 2004, 15 de junio y 1 de septiembre de 2005, otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
