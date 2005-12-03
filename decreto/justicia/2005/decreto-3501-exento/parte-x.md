@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social, Cultural y Fraternal para la Transferencia de Conocimientos que Permitan a las Personas Mejorar su Calidad de Vida", que podrá usar el nombre de:
+"Corporación Frater O.N.G.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de diciembre de 2004 y 27 de septiembre de 2005, ambas otorgadas en la Notaría Pública de Santiago, de don Gastón Iván Santibáñez Soto.
