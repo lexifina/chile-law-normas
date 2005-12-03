@@ -1,0 +1,3 @@
+MODIFICA PLAN REGULADOR COMUNAL DE CONCEPCION, SECTOR COSTA, SAN PEDRO DE LA PAZ
+Núm. 1.023.- San Pedro de la Paz, 28 de noviembre de 2005.- Vistos: Decreto alcaldicio Nº 999, de 17.11.2005, promulgatorio de la Modificación del Plan Regulador Comunal de Concepción, Sector Costa, San Pedro de la Paz; publicación del mismo decreto practicada en Diario Oficial del día 28.11.2005; lo dispuesto en los artículos 43 de la Ley General de Urbanismo y Construcciones, artículos 2.1.11 de la Ordenanza General de Urbanismo y Construcciones; artículo 24 letra o) y 36 letra c), de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; y las facultades que me confiere la ley 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
