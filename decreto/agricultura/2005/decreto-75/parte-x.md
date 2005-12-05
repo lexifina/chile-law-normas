@@ -1,0 +1,1 @@
+1.- Modifícase decreto Nº58, de 2005, del Ministerio de Agricultura, en el sentido de sustituir en el numeral Nº5.- la expresión "asignación de alta dirección pública" por "asignación de dirección superior".
