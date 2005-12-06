@@ -1,0 +1,2 @@
+Nómbrase miembro titular del Tribunal de Propiedad Industrial a don Víctor Hugo Rojas Aguirre, RUT 6.391.292-1.
+Impútese el gasto que irrogue este decreto y el anterior Nº249, de fecha 12.09.05, que nombró Ministro Titular a don Wladimir García-Huidobro Amunátegui a la partida 07, capítulo 01, programa 01, subtítulo 21, ítem 03 asignación 001, del presupuesto vigente de la Subsecretaría de Economía, Fomento y Reconstrucción.
