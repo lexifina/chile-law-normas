@@ -1,0 +1,7 @@
+CREA OFICINA DE SERVICIO DE REGISTRO CIVIL E IDENTIFICACION DE ALTO BIO BIO CON JURISDICCION SOBRE LA CIRCUNSCRIPCION Y COMUNA DEL MISMO NOMBRE, Y MODIFICA LOS LIMITES DE LA CIRCUNSCRIPCION DE REGISTRO CIVIL E IDENTIFICACION SANTA BARBARA, AMBAS EN LA PROVINCIA DE BIO BIO, REGION DEL BIO BIO
+Santiago, 5 de diciembre de 2005.- Hoy se resolvió lo que sigue:
+Núm. 3.173 exenta.- Vistos: Lo dispuesto en los artículos 21, 22 y 7º letra t) de la ley Nº 19.477, Orgánica del Servicio de Registro Civil e Identificación; lo informado por el Instituto Nacional de Estadísticas en oficios Nº 1.668 y Nº 275 de 13 y 29 de septiembre de 2005, respectivamente, y lo establecido en la resolución Nº 520, de 1996, de la Contraloría General de la República, y sus posteriores modificaciones;
+Considerando:
+1.- Que con fecha 21 de julio 2004 se publicó en el Diario Oficial la ley Nº 19.959, que creó la comuna de Alto Bío Bío, en la Región del Bío Bío.
+2.- Que con ocasión de la creación de la comuna de Alto Bío Bío y la determinación de los límites de la circunscripción del mismo nombre en virtud de la ley antes citada, resulta necesario modificar el territorio jurisdiccional de la circunscripción de la oficina de Registro Civil e Identificación de Santa Bárbara, por lo que en virtud de las facultades que me otorga la ley Nº 19.477, antes citada, y de acuerdo a los límites de las citadas circunscripciones informados por el Instituto Nacional de Estadísticas, dicto la siguiente:
+Resolución:
