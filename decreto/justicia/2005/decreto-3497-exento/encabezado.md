@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A "CIRCULO DEL PERSONAL DE CARABINEROS, GENDARMERIA DE CHILE EN SITUACION DE RETIRO Y MONTEPIADAS "ORO VERDE" DE LA COMUNA DE ARAUCO"
+Santiago, 10 de noviembre de 2005.- Hoy se decretó lo que sigue:
+Núm. 3.497 exento.- Vistos: estos antecedentes, lo dispuesto en el decreto supremo de Justicia Nº 110, de 1979, publicado el 20 de marzo de 1979, Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones, modificado por el decreto supremo de Justicia Nº 679, de 2003, publicado en el Diario Oficial de 13 de febrero de 2004; en el decreto supremo de Justicia Nº 766, de 1982, y modificada por decreto exento de Justicia Nº 3.317, de 2004, publicado en el Diario Oficial de 31 de octubre de 2002, ambas de la Contraloría General de la República,
+Decreto:
