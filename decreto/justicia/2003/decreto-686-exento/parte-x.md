@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Nuestro Tiempo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de febrero de 2002 y 26 de marzo de 2003, otorgadas ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
