@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Municipios Turísticos de Chile" (A.M.T.C.), con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de mayo y 30 de septiembre, ambas de 2005, otorgadas en la Notaría Pública de Santiago de don Alberto Mozó Aguilar.
