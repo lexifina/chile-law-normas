@@ -1,0 +1,15 @@
+APRUEBA REGLAMENTO DE VALORIZACION Y EXPANSION DE LOS SISTEMAS MEDIANOS ESTABLECIDOS EN LA LEY GENERAL DE SERVICIOS ELECTRICOS
+Núm. 229.- Santiago, 17 de agosto de 2005.- Vistos:
+1. Lo dispuesto en el Artículo 32 número 8 de la Constitución Política de la República.
+2. Lo dispuesto en el Artículo 2 de la Ley N° 19.940 de 2004, que introduce modificaciones al Decreto con Fuerza de Ley N° 1 del Ministerio de Minería, de 1982.
+3. Lo dispuesto en el Decreto Supremo N° 327 del Ministerio de Minería, de 1997, que establece el Reglamento de la Ley General de Servicios Eléctricos.
+Considerando:
+1. Que, el Artículo 2° de la Ley N° 19.940, incorporó al DFL N°1, Ley General de Servicios Eléctricos (en adelante e indistintamente, la "Ley") entre otras disposiciones, los artículos 104°-1, 104°-2, 104°-3, 104°-4, 104°-5,104°-6, 104°-7 y 104°-8, que regulan los Sistemas Eléctricos cuya capacidad instalada de generación sea inferior a 200 megawatts y superior a 1.500 kilowatts (en adelante, "Sistemas Medianos").
+2. Que, el artículo 104°-1 de la Ley, ordena establecer por reglamento las normas pertinentes respecto de las exigencias de seguridad y calidad de servicio, así como las normas de obligatoriedad y racionamiento establecidas en la Ley, junto con las normas que se requieran para cumplir con la operación y administración de los Sistemas Medianos, en las condiciones señaladas en esa disposición.
+3. Que, el artículo 104°-2 de la Ley, ordena fijar por reglamento las condiciones y requisitos para calificar las instalaciones presentes en los Sistemas Medianos, como instalaciones de generación o de transmisión.
+4. Que, el artículo 104°-3 de la Ley, ordena establecer por reglamento la metodología detallada de cálculo de costos y de proyección de demanda, así como las características de las bases de los estudios que deberán realizarse para la fijación de precios a nivel de generación y transmisión.
+5. Que, el artículo 104°-5 de la Ley, señala que la selección de empresas consultoras que efectúen el estudio para el plan de expansión y valorización de las instalaciones de generación y de transmisión de estos sistemas, se realizará de acuerdo a lo que se determine reglamentariamente y que, asimismo, se deberá establecer por esta vía la forma y contenido de los antecedentes que deberán aportarse para respaldar los resultados del estudio.
+6. Que, de acuerdo al artículo 104°-8 de la Ley, las empresas podrán solicitar a la Comisión Nacional de Energía la realización de un nuevo estudio de expansión y costos, así como adelantar o atrasar las inversiones del plan de expansión vigente, previa autorización de la referida Comisión.
+7. Que, finalmente, es necesario desarrollar y ejecutar las disposiciones señaladas de manera orgánica, coherente e integral con las demás normas de la Ley, a efectos de permitir su aplicación efectiva en los Sistemas Medianos,
+Decreto:
+Apruébase el siguiente reglamento de valorización y expansión de los Sistemas Medianos establecidos en los artículos 104°-1 y siguientes de la Ley General de Servicios Eléctricos:
