@@ -1,0 +1,4 @@
+1º Desígnase a contar del 1 de diciembre de 2005 y por un período de tres años, al Consejero señor Carlos Eugenio Mackenney Urzúa, RUT Nº 6.373.670-8, como Presidente del Consejo de Defensa del Estado, Grado 1ºB, de la EUS, de la Planta de Directivos de dicho Servicio.
+2º Por razones de buen servicio la persona que se nombra asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3º Don Carlos Eugenio Mackenney Urzúa percibirá la remuneración del cargo de Presidente en el que se le designa, según su opción ejercida conforme al derecho que le asigna la ley, y conservará la propiedad de su cargo de Consejero, grado 1º C de la Escala Unica de Sueldos, del Consejo de Defensa del Estado.
+Cárguese el gasto al ítem 08 30 01 21 01 001 del Presupuesto vigente del Consejo de Defensa del Estado.
