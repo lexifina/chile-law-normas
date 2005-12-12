@@ -1,1 +1,0 @@
-Por decreto exento Nº 1.111 de fecha 23 de diciembre de 1998 del Ministerio de Educación, se reemplazaron a contar del año 1999, las normas de evaluación, promoción y titulación del Centro de Formación Técnica English Languaje Training Centre, que fueran aprobadas por resolución exenta Nº 2.281 del 19 de agosto de 1998.-
