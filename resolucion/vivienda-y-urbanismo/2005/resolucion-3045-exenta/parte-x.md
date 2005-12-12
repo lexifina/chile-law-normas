@@ -8,7 +8,7 @@ Grupal Puntaje criterios
 de Selección
 Monto UF del
 Llamado
-I 553 Vulnerabilidad 20 175.200 UF
+I 553 Vulnerabilidad 20 172.280 UF
 Habilitación social 20
 Condición de Pobreza 20
 Menor monto 20
@@ -20,13 +20,12 @@ al proyecto no
 seleccionado en
 llamado anterior
 Lugar de recepción de nuevos antecedentes:
-ARICA:18 de Septiembre Nº 122; fecha: 26 de Septiembre.
-Hora: de 9:00 a 13:00 hrs.
+ARICA:18 de Septiembre Nº 122; fecha: 26 de Septiembre. Hora: de 9:00 a 13:00 hrs.
 IQUIQUE, Remodelación Oscar Bonilla Block D-11 hasta las 13:00 hrs.
 Lugar de postulación:
 ARICA:18 de Septiembre Nº 122, hora: de 9:00 a 13:00 hrs.
 IQUIQUE, Remodelación Oscar Bonilla Block D-11 hasta las 13:00 hrs.
-II 563 Vulnerabilidad 20 128.480 UF
+II 563 Vulnerabilidad 20 126.852 UF
 Habilitación social 10
 Condición de pobreza 30
 Menor monto 20
@@ -40,7 +39,7 @@ seleccionado en
 llamado anterior
 Lugar de recepción de nuevos antecedentes: Serviu y delegaciones Fecha: 26 de Septiembre hasta las 13:00 hrs.
 Lugar de postulación: Serviu y delegaciones hasta las 13:00 hrs..
-III 554 Vulnerabilidad 10 87.600 UF
+III 554 Vulnerabilidad 10 108.492 UF
 Habilitación social 20
 Condición de pobreza 30
 Menor monto 20
@@ -53,7 +52,7 @@ seleccionado en llamado
 anterior
 Lugar de recepción de nuevos antecedentes: Chacabuco Nº 520 3er. piso, fecha: 26 de Septiembre hasta las 14:00 hrs.
 Lugar de postulación: Chacabuco Nº 520 3er. piso hasta las 14:00 hrs.
-V 555 Vulnerabilidad 20 274.921 U.F
+V 555 Vulnerabilidad 20 347.086 U.F
 Habilitación social 15
 Condición de pobreza 25
 Menor monto promedio 20
@@ -68,7 +67,7 @@ Delegación San Felipe: Av. Bernardo O'Higgins Nº 115, San Felipe Hasta las 14:
 Oficina Local de La Ligua: Vicuña Mackenna Nº 198, La Ligua Hasta las 14:00 hrs.
 Fecha: 26 de Septiembre hasta 14:00 hrs.
 Lugar de postulación: Los mismos señalados para presentar los proyectos
-VI 532 Vulnerabilidad 15 86.532 UF
+VI 532 Vulnerabilidad 15 255.867 UF
 Habilitación social 15
 Condición de pobreza 30
 Menor monto promedio 20
@@ -81,7 +80,7 @@ en llamado anterior
 Lugar de recepción de nuevos antecedentes: Serviu VI Región, Of. 212
 Fecha: 26 de Septiembre hasta las 13:30 hrs.
 Lugar de postulación: Serviu VI Región, Of. 212 hasta las 18:00 hrs.
-VII 527 Vulnerabilidad 20 57.692 UF
+VII 527 Vulnerabilidad 20 142.096 UF
 Habilitación social 10
 Condición de pobreza 30
 Menor monto promedio 20
@@ -95,7 +94,7 @@ anterior 20
 Lugar de recepción de nuevos antecedentes: Serviu VII Región, 2 Norte Nº 925
 Fecha: 26 de Septiembre hasta las 18:00 hrs.
 Lugar de postulación: Serviu VII Región, 2 Norte Nº 925 hasta las 13:00 hrs.
-X 543 Vulnerabilidad 25 148.220 U.F
+X 543 Vulnerabilidad 25 272.390 U.F
 Habilitación social 10
 Condición de pobreza 25
 Menor monto promedio 20
@@ -109,7 +108,7 @@ llamado anterior
 Lugar de recepción de nuevos antecedentes: Urmeneta N° 680, Puerto Montt.
 Fecha: 26 de Septiembre hasta las 12:00 hrs.
 Lugar de postulación: Urmeneta N° 680, Puerto Montt hasta las 16:00 hrs.
-XI 543 Vulnerabilidad 20 25.990 U.F
+XI 543 Vulnerabilidad 20 26.124 U.F
 Habilitación social 15
 Condición de pobreza 25
 Menor monto promedio 20
@@ -119,7 +118,7 @@ aportes de Terceros
 Lugar de recepción de nuevos antecedentes: Serviu Aysén Dpto. Operaciones Habitacionales, Freire N° 5 primer piso, Coyhaique
 Fecha: 26 de Septiembre hasta las 17:00 hrs.
 Lugar de postulación: Serviu Aysén Depto Operaciones Habitacionales, Freire N° 5 primer piso, Coyhaique hasta las 17:00 hrs.
-XII 543 Vulnerabilidad 20 76.166 U.F
+XII 543 Vulnerabilidad 20 68.808 U.F
 Habilitación social 20
 Condición de pobreza 20
 Menor monto promedio 20
@@ -134,7 +133,7 @@ Punta Arenas: Croacia Nº 722 Fecha: 26 de Septiembre hasta las 17:00 hrs.
 Puerto Natales: Ladrilleros Nº 516 Fecha: 26 de Septiembre hasta las 17:00 hrs.
 Lugar de postulación: Punta Arenas: Croacia Nº 722 hasta las 17:00 hrs.
 Puerto Natales: Ladrilleros Nº 516 hasta las 17:00 hrs.
-RM 564 Vulnerabilidad 20
+RM 564 Vulnerabilidad 20 198.560
 Habilitación social 20
 Condición de pobreza 20
 Menor monto 20
