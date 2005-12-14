@@ -1,0 +1,1 @@
+1. Nómbrase Ministro de Relaciones Exteriores Subrogante a don Osvaldo Puccio Huidobro, Ministro Secretario General de Gobierno, por el término de 8 días, a contar del 23 al 30 de octubre del año 2005.
