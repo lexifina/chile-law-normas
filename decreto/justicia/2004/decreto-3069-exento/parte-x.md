@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Artística y Cultural Jaime Ireland Cortés", que podrá usar también el nombre de "Fundación La Casa de Jaime", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de marzo de 2003 y 5 de abril de 2004, ambas otorgadas en la Notaría Pública de Copiapó, de don Luis Alberto Contreras Fuentes.
