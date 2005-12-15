@@ -53,4 +53,4 @@ Podrán optar a quedar exentos parcial o totalmente aquellas personas que no est
 Reemplázase en el actual artículo 26º el inciso segundo por el siguiente:
 "Se entiende por extracción usual y ordinaria la que no sobrepasa un volumen de sesenta litros de residuos sólidos domiciliarios de promedio diario."
 Incorpórase el siguiente artículo transitorio:
-"Artículo transitorio: Las solicitudes individuales de exención total o parcial de la tarifa de aseo, para el año 2006, deberán presentarse en la Dirección de Desarrollo Comunitario, hasta el 30 de diciembre del 2006".
+"Artículo transitorio: Las solicitudes individuales de exención total o parcial de la tarifa de aseo, para el año 2006, deberán presentarse en la Dirección de Desarrollo Comunitario, hasta el 30 de diciembre del 2005".
