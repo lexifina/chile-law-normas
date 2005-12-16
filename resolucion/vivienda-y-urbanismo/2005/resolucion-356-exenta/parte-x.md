@@ -1,8 +1,11 @@
 1º Llámase extraordinariamente en la provincia de Iquique y comuna de Camarones a postulación para la asignación de Subsidio del Programa Fondos Concursables para Proyectos Habitacionales Solidarios que regula el DS Nº 155 (V. y U.) de 2001, a los damnificados del sismo del 13 de junio de 2005, que cumplan, además, los requisitos y condiciones especiales que se señalan a continuación:
 Requisitos Especiales:
 1.- Inscripción simultánea en el registro único.
-2.- Acreditar condición de damnificado mediante certificación emitida por Serviu (Indicará grado del daño de la vivienda)
-3.- Acreditar propiedad del sitio que corresponda (Sitio residente, nuevos terrenos)
+2.- Acreditar condición de damnificado mediante
+certificación emitida por Serviu (Indicará grado
+del daño de la vivienda)
+3.- Acreditar propiedad del sitio que corresponda
+(Sitio residente, nuevos terrenos)
 4.- Se postula hasta 280 U.F. de subsidio.
 Para este llamado extraordinario no serán exigibles los requisitos o condiciones que señala el art. 10 del DS 62/84, que a continuación se indican:
 a) Acreditar que se cuenta con Ficha CAS.
