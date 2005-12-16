@@ -1,0 +1,2 @@
+1.- Delégase en el Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, la facultad de suscribir, con los propietarios de taxis correspondientes, los contratos de concesión de los procesos de Licitación de Taxis Básicos, Taxis Ejecutivos y Taxis Turismo en Vías de la Región Metropolitana, citados en el Visto;
+2.- El referido Secretario Regional deberá informar semestralmente sobre las actuaciones verificadas en ejercicio de dicha facultad.
