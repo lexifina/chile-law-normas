@@ -1,6 +1,6 @@
 # Resolución 305 EXENTA de 2005, Ministerio de Economía: DISTRIBUCION DE LA FRACCION ARTESANAL DE PESQUERIA DE ANCHOVETA Y SARDINA COMUN EN LA VIII REGION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=235356&idVersion=2005-10-24>
-- Date: 2005-10-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de octubre de 2005 (2005-10-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=235356&idVersion=2005-12-16>
+- Date: 2005-12-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de diciembre de 2005 (2005-12-16))
 - Text layer: html
 - Units: full text (no article headings found)
