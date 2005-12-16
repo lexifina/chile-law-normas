@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jaime Estévez Valencia, Ministro de Obras Públicas.- Jorge Rodríguez Grossi, Ministro de Economía.- Jaime Campos Quiroga, Ministro de Agricultura.- Alfonso Dulanto Rencoret, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Pablo Piñera Echenique, Subsecretario de Obras Públicas.
