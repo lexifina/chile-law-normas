@@ -12,6 +12,6 @@ fosfuro de aluminio)
 2.2. Los envases deberán ser nuevos y de primer uso; deberán venir rotulados con una etiqueta que indique: país y provincia de origen, nombre de la especie y la variedad, nombre o código del productor, nombre o código de la empacadora y fecha de embalaje.
 2.3. El material de embalaje debe ser adecuado para acciones de tratamiento cuarentenario de fumigación.
 2.4. Si el material de embalaje, de acomodación y pallet es de madera, éste deberá venir libre de corteza y de daños causados por insectos.
-2.5. Los medios de transporte deben ser de uso exclusivo para partidas de similar condición fitosanitaria de ingreso y deberán estar sellados por la autoridad fitosanitaria competente del país de origen:
-- En caso de transporte marítimo, las partidas que vengan en contenedores, bodegas y con partidas de similar condición fitosanitaria, deberán venir selladas.
-- En caso de transporte aéreo, la partida deberá venir cubierta por malla tipo mosquitera y debidamente empacada, con sello o precinto en cada pallet.
+2.5 Los medios de transporte deben ser de uso exclusivo para partidas de similar condición fitosanitaria de ingreso:
+- En caso de transporte marítimo, los envíos que vengan en contenedores, bodegas y con envíos de similar condición fitosanitaria, se aceptará el uso de un sello de la Empresa Exportadora y cuyo número deberá venir consignado en la Guía o Factura Comercial.
+- En caso de transporte aéreo, el envío deberá estar debidamente empacado.
