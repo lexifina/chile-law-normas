@@ -1,0 +1,1 @@
+Rectifícase el D.S. Nº 107 (V. y U.), de 2004, en el sentido de reemplazar en el enunciado de su artículo único la expresión "pasando los actuales incisos séptimo y octavo a ser noveno y décimo, respectivamente", por la locución "pasando los actuales incisos séptimo, octavo y noveno a ser noveno, décimo y undécimo, respectivamente".
