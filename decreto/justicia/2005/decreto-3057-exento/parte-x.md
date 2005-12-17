@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Unión de Ex Prisioneros Políticos de Chile", que podrá usar también el nombre de "O.N.G. Corporación UNExPP de Chile" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº60, con fecha 29 de julio de 2005, ante el Notario Público de Santiago, don Juan Ignacio Carmona Zúñiga, suplente del titular don Sergio Carmona Barrales.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
