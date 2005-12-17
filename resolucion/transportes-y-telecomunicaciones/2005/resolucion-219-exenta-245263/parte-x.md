@@ -1,0 +1,3 @@
+1º. Prohíbese la circulación de todo vehículo de carga de más de dos ejes, sean del tipo camión o tractocamión, sus remolques o semirremolques, por la Ruta 126, en el tramo comprendido entre la ciudad de Tomé y la localidad de Rafael, ambos sentidos.
+2º. Exceptúense de la prohibición anterior los vehículos de carga pertenecientes a los residentes del sector de la prohibición y localidades costeras al norte de la ciudad de Tomé, cuya única alternativa de circulación sea esta ruta.
+3º. Carabineros de Chile y la Dirección de Vialidad, en el orden de sus competencias, dispondrán de las medidas de fiscalización y señalización que aseguren el cumplimiento de la presente resolución.
