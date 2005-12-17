@@ -100,10 +100,9 @@ n) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las I
 - 56.644 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº245 de 2005, citado en Visto, y el 31 de agosto de 2005.
 - 200 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005."
 o) Pesquería Artesanal de Anchoveta
-Sindicato de Trabajadores Independientes de Pescadores de Caleta Coliumo, Registro Sindical Unico:
-08.06.27: 10.567 toneladas anuales, fraccionadas de la siguiente manera:
-- 10.528 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº 245 de 2005, citado en Visto, y el 31 de agosto de 2005.
-- 39 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
+Sindicato de Trabajadores Independientes de Pescadores de Caleta Coliumo, Registro Sindical único: 08.06.27: 10.594 toneladas anuales, fraccionadas de la siguiente manera:
+- 10.528 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº 245, de 2005, citado en Visto, y el 31 de agosto de 2005.
+- 66 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
 p) Sindicato de Trabajadores Independientes de Pescadores Artesanales de Caleta Cocholgue, Registro Sindical Unico: 08.06.23: 85 toneladas anuales, fraccionadas de la siguiente manera:
 - 82 toneladas a ser capturadas en el período
 comprendido entre la fecha de la presente
@@ -223,10 +222,10 @@ n) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las I
 - 43.038 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
 - 5.063 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
 - 2.532 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
-o) Sindicato de Trabajadores Independientes de Pescadores de Caleta Coliumo, Registro Sindical Unico: 08.06.27: 9.412 toneladas anuales, fraccionadas de la siguiente manera:
-- 8.000 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
-- 941 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
-- 471 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2005.
+o) Sindicato de Trabajadores Independientes de Pescadores de Caleta Coliumo, Registro Sindical único:
+08.06.27: 8.779 toneladas anuales, fraccionadas de la siguiente manera:
+- 8.512 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante decreto exento Nº 245, de 2005, citado en Visto, y el 30 de abril de 2005.
+- 267 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2005.
 p) Sindicato de Trabajadores Independientes de Pescadores Artesanales de Caleta Cocholgue, Registro Sindical Unico: 08.06.23: 85 toneladas anuales, fraccionadas de la siguiente manera:
 - 72 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2005.
 - 8 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2005.
