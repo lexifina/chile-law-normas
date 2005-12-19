@@ -1,0 +1,3 @@
+Artículo 72º.- Todo concesionario tendrá la obligación de cuidar y mantener el tramo del río otorgado en permiso y restituirlo en buen estado al término de la misma.
+Se levantará un informe de entrega al inicio de la explotación, donde el concesionario deberá entregar un set de fotografías (mínimo 10) del sector de explotación. Al momento del término de la misma, se procederá de igual modo.
+Sin perjuicio de lo anterior, al término de la concesión, todas las obras erigidas por el concesionario y que no fueren retiradas por éste dentro de 90 días, a contar de la fecha de término, quedarán a beneficio de la Municipalidad, sin derecho a indemnización en dinero para el permisionario.
