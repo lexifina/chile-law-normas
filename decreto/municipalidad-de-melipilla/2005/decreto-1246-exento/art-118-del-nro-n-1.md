@@ -1,0 +1,1 @@
+Artículo 118º.- El no cumplimiento de las pautas técnicas exigidas por el Departamento de Obras Fluviales, de la Dirección Regional de Obras Hidráulicas, será causal suficiente para la caducidad del Permiso o Concesión por parte de la Municipalidad, como así también, el cobro de multas si correspondiese.

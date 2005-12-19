@@ -1,0 +1,1 @@
+Artículo 7º.- Toda persona natural o jurídica que desee obtener una Concesión o Permiso para extraer materiales áridos en el río Maipo deberá someterse a las reglas que se establecen en la presente Ordenanza.

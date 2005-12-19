@@ -1,0 +1,2 @@
+Artículo 87º.- En el evento de comprobarse alguna diferencia entre lo declarado por el titular de un permiso o concesión, a través de las Guías de Transporte Municipal, y lo efectivamente extraído y comercializado, se aplicará al infractor una multa de 10 UTM.
+Si se reincide en dicha falta en un mismo año calendario y el total de las diferencias que se detectaran fuesen iguales o superiores al 10%, se podrá poner término a la concesión o permiso.

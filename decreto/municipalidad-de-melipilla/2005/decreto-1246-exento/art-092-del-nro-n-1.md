@@ -1,0 +1,2 @@
+Artículo 92º.- En el evento de comprobarse que el concesionario o permisionario haya empezado a extraer material sobre un tramo de expansión sin la autorización municipal previa, se aplicará una multa de 15 UTM.
+Si se reincide en dicha falta más de dos veces dentro de un mismo año calendario, y se estima que la sobre explotación de material superó en más de un 10% lo permitido, el Municipio tendrá la facultad de poner término a la concesión o permiso.
