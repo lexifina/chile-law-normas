@@ -1,0 +1,1 @@
+Artículo 107º.- El tramo de explotación artesanal, podrá ser utilizado por cualquier persona natural que desee realizar faenas artesanales de extracción, previa autorización otorgada por la Dirección de Obras Municipales. Para tales efecto, el interesado deberá llenar la ficha tipo de solicitud de permiso.

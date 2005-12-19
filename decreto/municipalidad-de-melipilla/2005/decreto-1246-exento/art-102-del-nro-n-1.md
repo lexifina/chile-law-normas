@@ -1,0 +1,1 @@
+Artículo 102º.- En caso de reincidencia por parte del infractor, se le aplicará el máximo de la multa que permite esta Ordenanza o la clausura de la planta de extracción o penas de presidio si correspondiese.

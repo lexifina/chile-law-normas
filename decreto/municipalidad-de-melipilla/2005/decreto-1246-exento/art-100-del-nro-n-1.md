@@ -1,0 +1,1 @@
+Artículo 100º.- Los infractores a las normas de la presente ordenanza serán denunciados al Juzgado de Policía Local, el que aplicará multas de 1 hasta 10 Unidades Tributarias Mensuales, salvo que la infracción tenga asignada una multa específica.

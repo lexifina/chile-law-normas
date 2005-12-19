@@ -1,0 +1,1 @@
+Artículo 13º.- La explotación de áridos desde el lecho del río Maipo, bajo la jurisdicción de la Ilustre Municipalidad de Melipilla, en sus tramos de explotación, sólo se podrá efectuar a través de tres formas: faenas artesanales, faenas semi mecanizadas y faenas mecanizadas.

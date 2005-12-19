@@ -1,0 +1,1 @@
+Artículo 95º.- En caso de ser sorprendido un vehículo circulando cargado de material áridos sin contar con la respectiva Guía de Transporte Municipal, al conductor se le podrá aplicar una multa de 3 a 5 U.T.M.

@@ -1,0 +1,2 @@
+Artículo 37º.- Será responsabilidad del concesionario o permisionario, el mantener libre de contaminación (desechos sólidos, descargas de aguas servidas, emanación de olores, otros) el tramo del cauce del río otorgado.
+Serán los concesionarios y o permisionarios quienes tendrán la responsabilidad de denunciar al Municipio, cualquier irregularidad provocada por terceros y que atente contra el manejo sustentable del río Maipo, dentro del tramo adjudicado.

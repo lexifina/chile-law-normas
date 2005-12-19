@@ -1,0 +1,1 @@
+Artículo 111º.- La explotación en islas adyacentes a la ribera, se concentrará en sus centros y en los bordes próximos al eje del río. No se permite la extracción de material del borde ribereño, pues contribuirá a debilitar su compactación y su estabilidad.

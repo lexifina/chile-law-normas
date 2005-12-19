@@ -1,0 +1,2 @@
+Artículo 40º.- Una vez ingresada la solicitud y Ficha Técnica a la Dirección de Obras Municipales, ésta evaluará los antecedentes y en caso de existir disconformidad, información incompleta y/o no cumplimiento de algún requerimiento, procederá a la devolución de los mismos al interesado, indicándose las observaciones correspondientes.
+El interesado, tendrá un plazo de 15 días, para devolver los antecedentes corregidos a la Dirección de Obras Municipales. En caso de vencerse este plazo, deberá realizar todo el trámite de solicitud nuevamente.

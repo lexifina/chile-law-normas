@@ -1,0 +1,1 @@
+Artículo 29º.- Cualquier Permiso o Concesión será intransferible e intransmisible. En caso de producirse la venta de una planta de áridos, el nuevo propietario deberá realizar toda la tramitación requerida para la solicitud de Permisos y Concesiones para la extracción de áridos.

@@ -1,0 +1,2 @@
+Artículo 89º.- En el evento de comprobarse que el concesionario o permisionario se encuentre sobreexplotando material, es decir, que sobrepase los montos máximos de extracción permitidos, ya sea mensual como anualmente, se aplicará una multa de 15 UTM.
+Si se reincide en dicha falta más de dos veces dentro de un mismo año calendario, y se estima que la sobre explotación de material superó en más de un 10% lo permitido, el Municipio tendrá la facultad de poner término a la concesión o permiso.

@@ -1,0 +1,3 @@
+Artículo 83º.- Una vez recepcionadas las Guías de Transporte Municipal, la Dirección de Obras tendrá hasta el día 20 de cada mes, para entregar un informe detallando: los metros cúbicos declarados, las anomalías detectadas, y el monto preliminar a pagar por concepto de Derechos Municipales.
+Será de responsabilidad de los permisionarios o concesionarios retirar este informe el día 20 de cada mes.
+El permisionario o concesionario tendrá dentro de los días 20 y 25 del mes para revisar este informe y plantear sus inquietudes a la Dirección de Obras respecto a cualquier anomalía o consulta. Cumplido este plazo, se asume que se acepta el monto preliminar a cancelar.
