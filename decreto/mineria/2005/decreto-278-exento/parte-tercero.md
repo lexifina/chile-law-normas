@@ -1,0 +1,1 @@
+Artículo tercero: Autorízase al vehículo asignado al Secretario Ejecutivo e individualizado en el artículo primero del presente decreto para que pueda circular en días sábado, domingo y festivos, sin disco distintivo fiscal y sin sujeción de horarios, de acuerdo a lo establecido en la parte considerativa del presente decreto.
