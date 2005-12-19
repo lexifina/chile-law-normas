@@ -1,0 +1,1 @@
+Artículo 19º.- En casos debidamente calificados por la Dirección de Obras Municipales y/o la Dirección Regional de Obras Hidráulicas del Ministerio de Obras Públicas, se podrán dar autorizaciones provisorias, con acuerdo del Concejo Municipal.

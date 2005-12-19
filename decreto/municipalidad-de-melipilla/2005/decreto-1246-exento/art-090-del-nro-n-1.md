@@ -1,0 +1,1 @@
+Artículo 90º.- En el evento de comprobarse que el concesionario o permisionario supere la cuota de extracción permitida en el respectivo Proyecto de Extracción, es decir, que sobrepase los montos máximos de extracción permitidos por el proyecto se aplicará una multa de 15 UTM.

@@ -1,0 +1,1 @@
+Artículo 47º.- El permiso se declarará extinguido por Decreto Alcaldicio, previo informe de las Direcciones de Obras y/o Administración y Finanzas, en los casos que corresponda. De este hecho se informará a la Dirección Regional de Obras Hidráulicas del Ministerio de Obras Públicas para su conocimiento.

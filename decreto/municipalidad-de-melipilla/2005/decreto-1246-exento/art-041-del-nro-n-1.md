@@ -1,0 +1,2 @@
+Artículo 41º.- Una vez presentados todos los antecedentes correctamente, y no existiendo observaciones a la Ficha Técnica, la Dirección de Obras Municipales tendrá un plazo de 30 días, para proceder a su evaluación y emitir un informe de factibilidad para la extracción y comercialización de áridos, el cual será remitido al Alcalde, quien tendrá la facultad de aprobar o rechazar dicha factibilidad.
+No obstante, el Alcalde tendrá la facultad de requerir informes a las Direcciones Municipales que estime necesario o conveniente.

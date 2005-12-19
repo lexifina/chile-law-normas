@@ -1,0 +1,1 @@
+Artículo 45º.- El permisionario, durante todo el tiempo que perdure su permiso, deberá pagar los Derechos Municipales correspondientes, por extracción de áridos, tal como lo establece el Artículo 31º de la presente Ordenanza y que se encuentran establecidos en la Ordenanza de Derechos Municipales.

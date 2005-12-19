@@ -1,0 +1,1 @@
+Artículo 112º.- Toda excavación orientada a la extracción, deberá efectuarse en forma de canalones, esto es, en franjas paralelas al eje del río y no en forma de pozos o zanjas orientados en dirección transversal a éste.

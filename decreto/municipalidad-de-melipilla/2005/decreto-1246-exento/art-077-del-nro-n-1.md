@@ -1,0 +1,1 @@
+Artículo 77º.- El Titular del Permiso o Concesión deberá entregar una guía a cada vehículo que egrese cargado con material áridos desde el lugar de explotación y/o acopio de áridos. Ningún vehículo podrá circular cargado de áridos dentro de la comuna de Melipilla sin contar con dicho documento.

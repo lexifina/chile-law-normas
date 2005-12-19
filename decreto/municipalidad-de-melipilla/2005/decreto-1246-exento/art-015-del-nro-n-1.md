@@ -1,0 +1,1 @@
+Artículo 15º.- Toda persona natural o jurídica que desee explotar áridos desde el cauce del Río Maipo debe retirar desde la Dirección de Obras Municipales, el formulario de solicitud y ficha técnica para el otorgamiento de Permisos o Concesiones.
