@@ -1,0 +1,1 @@
+Artículo 33º.- Al término de un Permiso o Concesión, ya sea por caducidad del mismo o por otras causales, el permisionario o concesionario tendrá la obligación de restituir el tramo de explotación que le fue otorgado. Para tal caso, deberá solicitar la visita de un profesional de la Dirección de Obras Municipales que certifique dicha situación.

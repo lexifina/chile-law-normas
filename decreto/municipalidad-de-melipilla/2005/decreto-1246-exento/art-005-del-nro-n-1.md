@@ -1,0 +1,1 @@
+Artículo 5º.- Para los efectos de la presente ordenanza se entenderá por Permiso, el acto unilateral en virtud del cual la Municipalidad autoriza a una persona natural o jurídica determinada, para ocupar, a título precario, oneroso, en forma temporal, algún tramo de explotación dentro del lecho del río Maipo, sin crear otros derechos en su favor.

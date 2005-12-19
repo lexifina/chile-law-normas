@@ -1,0 +1,1 @@
+Artículo 79º.- En el evento de que el titular de un permiso o concesión no entregue al momento de despachar un vehículo cargado la respectiva Guía, a pesar de ser exigida por el conductor, éste deberá denunciar el hecho de inmediato al Municipio o abstenerse de transportar la carga.

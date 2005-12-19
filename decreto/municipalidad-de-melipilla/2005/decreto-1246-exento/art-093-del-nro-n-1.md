@@ -1,0 +1,1 @@
+Artículo 93º.- Habiéndose sorprendido el egreso, desde un lugar de extracción y/o acopio de material, un vehículo sin la Guía de Transporte Municipal, se aplicará una multa de 5 UTM al permisionario o concesionario.

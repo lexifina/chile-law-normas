@@ -1,0 +1,3 @@
+Artículo 75º.- Todo permisionario o concesionario deberá operar con el sistema de Guías de Transporte Municipal de Aridos para su funcionamiento. Para tal efecto, deberá retirar el formato tipo existente en la Dirección de Obras Municipales, y confeccionar sus guías.
+El permisionario o concesionario deberá hacer llegar a la Dirección de Obras los talonarios con las respectivas Guías de Transporte para su timbraje; ésta, tendrá un plazo de 15 días hábiles para tales efectos, por cada 1.000 Guías de Transporte.
+En ningún caso, el permisionario o concesionario podrá operar sin Guías de Transporte Municipal. Será de exclusiva responsabilidad del permisionario o concesionario, procurar tener un stock permanente de Guías de Transporte Municipal timbradas.
