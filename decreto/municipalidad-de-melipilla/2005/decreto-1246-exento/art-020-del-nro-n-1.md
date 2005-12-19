@@ -1,0 +1,1 @@
+Artículo 20º.- Conforme a las leyes vigentes, todo permisionario o concesionario que desee instalar una planta dedicada a la extracción, procesamiento, producción y venta de material áridos, deberá contar con un Certificado de Recepción Final otorgado por la Dirección de Obras Municipales. Además, si existe actividad comercial, se requiere de una Patente Comercial y/o industrial.

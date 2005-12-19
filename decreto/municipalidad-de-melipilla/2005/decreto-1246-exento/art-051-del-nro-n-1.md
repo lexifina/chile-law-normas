@@ -1,0 +1,6 @@
+Artículo 51º.- Recibidas las ofertas en la fecha de apertura de la propuesta, corresponderá a la Dirección de obras el estudio de éstas y proponer la adjudicación, a través de un informe. El tramo que se propondrá para cada oferente adjudicado considerará los siguientes aspectos:
+1. El tramo de concesión tendrá, como máximo, una longitud de 2.000 m. y un ancho máximo de 300 m.
+o bien, el ancho determinado por el cauce hasta el eje del río Maipo.
+Eventualmente, la concesión podrá otorgarse en un tramo superior a los 2.000 m. cuando desde el punto de vista técnico sea beneficioso para el cauce, y no exista otra concesión solicitada aguas abajo u arriba. Esta situación será evaluada previamente por la Dirección Regional de Obras Hidráulicas.
+2. Los tramos se entregarán en forma consecutiva y de forma tal que no queden espacios intermedios, sin faena mecanizada, esto con el objeto de dar continuidad al proyecto técnico de explotación del río Maipo.
+3. En casos especiales, que evaluará la Municipalidad, se podrá otorgar una Concesión en tramos no consecutivos, para lo cual se considerará como aspecto relevante la utilidad desde el punto vista ambiental. Para tal caso, el concesionario deberá detentar algún título de tenencia o dominio sobre una propiedad ribereña al río, en el tramo de concesión que se solicite.

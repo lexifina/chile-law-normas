@@ -1,0 +1,1 @@
+Artículo 114º.- Los areneros artesanales deberán mantener despejado y en buen estado los caminos que sean utilizados para acceder a sus áreas de trabajo. Además, deberán mantener limpio el cauce del río que tienen para el desarrollo de sus actividades.

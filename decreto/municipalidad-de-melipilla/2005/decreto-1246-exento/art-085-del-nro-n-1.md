@@ -1,0 +1,1 @@
+Artículo 85º.- La Municipalidad, a través de su Dirección de Obras, en conjunto con las direcciones de Finanzas, Control e Inspección, fiscalizarán la veracidad de la información entregada y declarada por las empresas, a través de la revisión de las facturas, guías de despacho y boletas.

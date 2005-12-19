@@ -1,0 +1,3 @@
+Artículo 91º.- En el evento de comprobarse que el concesionario o permisionario se encuentre acopiando material fuera de los límites establecidos, se aplicará una multa de 10 UTM, además de la obligación de retirarlos en un plazo máximo de dos días.
+Si se reincide en dicha falta más de dos veces dentro de un mismo año calendario, el Municipio tendrá la facultad de poner término a la concesión o permiso.
+En el caso de que el acopio en un lugar no autorizado, provocase algún daño de cualquier índole (estructural, social, ambiental, otro), el permisionario o concesionario deberá asumir las responsabilidades y pagar las costas respectivas a modo de indemnización.

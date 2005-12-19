@@ -1,0 +1,1 @@
+Artículo 88º.- En el evento de comprobarse que el concesionario o permisionario se encuentra extrayendo fuera de los límites establecidos dentro del tramo de explotación otorgado, se aplicará una multa de 10 UTM. Si se reincide en dicha falta más de dos veces dentro de un mismo año calendario, el Municipio tendrá la facultad de poner término a la concesión o permiso.

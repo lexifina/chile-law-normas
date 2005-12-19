@@ -1,0 +1,1 @@
+Artículo 56º.- Podrán renovarse las concesiones otorgadas originalmente en el proceso de licitación, sólo por un período de 3 años más, los que no podrán exceder de 8 años. Lo anterior, siempre y cuando el concesionario reúna la totalidad de los requisitos y condiciones establecidas para el otorgamiento de las concesiones.

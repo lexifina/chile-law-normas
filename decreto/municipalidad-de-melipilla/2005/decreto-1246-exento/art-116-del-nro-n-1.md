@@ -1,0 +1,2 @@
+Artículo 116º.- Tanto las empresas mecanizadas como los areneros, no podrán intervenir el cauce normal del río, desviando brazos y/o modificando las riveras, como tampoco, realizar trabajos de embancamiento artificiales tanto en el centro como en los bordes del lecho del río, sin previa autorización de la Dirección de Obras Municipales y/o Departamento de Obras Fluviales del Ministerio de Obras Públicas.
+Solamente se permitirá la explotación de islas formadas en condiciones naturales.

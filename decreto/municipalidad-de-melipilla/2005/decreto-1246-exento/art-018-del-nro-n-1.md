@@ -1,0 +1,2 @@
+Artículo 18º.- Las condiciones y exigencias del proyecto, serán fijadas por la Dirección Regional de Obras Hidráulicas, de acuerdo a solicitud tipo preparada para estos fines, como a su vez, la aceptación, rechazo y/o observaciones al proyecto, serán notificados al Ingeniero y a la Municipalidad.
+Aprobado el proyecto, el interesado deberá retirar desde la Dirección Regional de Obras Hidráulicas, la autorización del proyecto, la copia de los planos, memorias y otros antecedentes de éste, debidamente certificados, y hacerlos llegar a la Dirección de Obras Municipales.

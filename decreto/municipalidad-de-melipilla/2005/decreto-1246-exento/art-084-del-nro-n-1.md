@@ -1,0 +1,2 @@
+Artículo 84º.- Será de responsabilidad de los permisionarios o concesionarios, entre los días 25 y 30 de cada mes, retirar desde la Dirección de Obras el giro para la cancelación de los respectivos Derechos Municipales.
+El pago de los Derechos Municipales se debe realizar dentro de los días 25 y 30 de cada mes. Pasado este plazo, comenzarán a regir las multas por atraso, y las acciones judiciales correspondientes.

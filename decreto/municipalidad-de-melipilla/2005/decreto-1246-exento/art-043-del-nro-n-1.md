@@ -1,0 +1,1 @@
+Artículo 43º.- El interesado, contará con un total de seis meses para cumplir con los requerimientos antes mencionados. Vencido este plazo, la solicitud se entenderá por no presentada, debiendo realizar nuevamente todos los trámites requeridos para otorgar un permiso.
