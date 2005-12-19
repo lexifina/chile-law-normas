@@ -1,0 +1,1 @@
+Artículo cuarto: Autorízase al vehículo de respaldo, asignado a los funcionarios de la Comisión Nacional de Energía para sus funciones propias, conforme lo que se disponga por el Jefe Superior del Servicio, para que pueda circular en días hábiles, sin disco distintivo fiscal y sin sujeción de horarios, de acuerdo a lo establecido en la parte considerativa del presente decreto.
