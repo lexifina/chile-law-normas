@@ -1,3 +1,0 @@
-1º.- Apruébase nuevo "Listado Oficial de Soluciones Constructivas para Aislamiento Acústico", en adelante el Listado, documento, que se entenderá formar parte integrante de la presente resolución.
-2º.- Derógase la resolución exenta Nº 2.815 (V. y U.), de 2005. que aprueba "Listado Oficial de Soluciones Constructivas para Aislamiento Acústico".
-3º.- Publíquese el Listado que se aprueba en el número 1º de esta resolución en la Página Web del Ministerio de Vivienda y Urbanismo (www.minvu.cl) y manténgase ejemplares de éste a disposición de los interesados en la Unidad de Tecnología y en el Centro de Documentación o Biblioteca de la División Técnica de Estudio y Fomento Habitacional y en la Oficina de Partes del Ministerio de Vivienda y Urbanismo.
