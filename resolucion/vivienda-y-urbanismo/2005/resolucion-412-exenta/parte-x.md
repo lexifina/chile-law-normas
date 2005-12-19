@@ -2,7 +2,8 @@
 Requisitos Especiales:
 1.- Inscripción simultánea en el Registro Unico.
 2.- Acreditar condición de damnificado mediante certificación emitida por Serviu. (Indicará grado del daño de la vivienda).
-3.- Acreditar propiedad del sitio que corresponda. (Sitio residente, nuevos terrenos)
+3.- Acreditar propiedad del sitio que corresponda.
+(Sitio residente, nuevos terrenos)
 4.- Se postula hasta 280 U.F. de subsidio.
 Para este llamado extraordinario no serán exigibles los requisitos o condiciones que señala el Art. 10 del D.S. 62/84, que a continuación se indican:
 a) Acreditar que se cuenta con ficha CAS.
@@ -16,4 +17,4 @@ c) Declaración jurada de no ser propietario de otra vivienda o sitio, salvo que
 3º Declárase lugar hábil para formalizar la postulación los siguientes:
 Arica: 18 de Septiembre Nº 122, oficina Operaciones Habitacionales, Delegación Provincial Serviu Arica y Parinacota.
 Iquique: Remodelación Oscar Bonilla, Block D-11, oficina de Postulaciones y Asignaciones, Dirección Regional del Serviu Región de Tarapacá.
-4º Los proyectos que postulen deben contar con el correspondiente certificado de precalificación. Fecha de postulación: 12 de diciembre de 2005.
+4º Los proyectos que postulen deben contar con el correspondiente certificado de precalificación. Fecha de postulación: 16 de diciembre de 2005.
