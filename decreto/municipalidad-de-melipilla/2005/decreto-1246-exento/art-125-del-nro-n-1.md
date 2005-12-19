@@ -1,0 +1,1 @@
+Artículo 125º.- La Municipalidad a través de sus inspectores y encargados de la Gestión y Manejo Sustentable de la Cuenca del río Maipo, velará permanentemente por el cumplimiento de las normas de la presente ordenanza con el objeto de evitar una explotación indiscriminado de los áridos.

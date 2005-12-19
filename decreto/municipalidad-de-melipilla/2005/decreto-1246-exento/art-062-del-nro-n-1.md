@@ -1,0 +1,1 @@
+Artículo 62º.- Al Departamento de Rentas y Patentes le corresponderá clasificar la actividad económica que desempeña el concesionario, para los efectos del pago de patentes, industrial o comercial, según sea el caso que corresponda.

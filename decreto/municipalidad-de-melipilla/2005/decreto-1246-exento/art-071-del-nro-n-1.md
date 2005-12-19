@@ -1,0 +1,3 @@
+Artículo 71º.- Los permisionarios de la zona de Reserva Fiscal del Ministerio de Obras Públicas, no cancelarán derechos por concepto de extracción de áridos.
+El material que se extraiga desde la Reserva Fiscal MOP, será para exclusivo uso de la obra fiscal para la cual se adjudicó. Se prohíbe estrictamente cualquier tipo de comercialización de material por parte de los permisionarios, como así también el traspaso, donación de material.
+En caso de detectarse comercialización, donación y/o traspaso de material, el Municipio tendrá la facultad de poner término inmediato al permiso otorgado, como también hacer efectiva la boleta de garantía. Además, se perseguirán las acciones legales contra quienes resulten responsables.

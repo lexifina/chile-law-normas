@@ -1,0 +1,1 @@
+Artículo 17º.- Dicho Proyecto de Extracción deberá ser patrocinado y firmado por un Ingeniero Civil, quien será el responsable ante la Dirección Regional de Obras Hidráulicas en caso de cualquier problema técnico que se pueda presentar o generar durante las etapas de implementación, ejecución y cierre del permiso.

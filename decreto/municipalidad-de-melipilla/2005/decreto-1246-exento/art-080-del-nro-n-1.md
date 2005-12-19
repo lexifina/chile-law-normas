@@ -1,0 +1,1 @@
+Artículo 80º.- Los Titulares de permisos que posean la calidad de artesanales o que se encuentren en la Reserva Fiscal MOP, deberán cumplir todas y cada una de las normas, compromisos y obligaciones administrativas de esta ordenanza, aun cuando se encuentren exentos del pago de Derechos Municipales por extracción de áridos.

@@ -1,0 +1,1 @@
+Artículo 50º.- Los interesados deberán presentar los antecedentes técnicos-económicos-ambientales, que avalen y justifiquen el plazo de concesión, de modo que se avale la sustentabilidad del proyecto.

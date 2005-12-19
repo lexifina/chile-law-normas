@@ -1,0 +1,2 @@
+Artículo 36º.- Cualquier acción imputable al permisionario o concesionario, que genere algún daño dentro de la caja del río, ya sea de manera casual, o por mal manejo de las actividades de extracción, será responsabilidad de éstos, debiendo acatar las penas correspondientes.
+Cualquier problema de índole social y/o ambiental provocado por el desarrollo de las actividades de los concesionarios o permisionarios, será responsabilidad de los mismos, y por ende, deberá asumir los costos correspondientes a mitigación, reparación y/o indemnización.
