@@ -1,0 +1,1 @@
+Artículo sexto: La Comisión Nacional de Energía, en relación con los vehículos indicados, estará obligada a establecer los controles internos y de resguardo que procedan, de acuerdo a lo establecido en el artículo 6º del DL Nº 799 de 1974.
