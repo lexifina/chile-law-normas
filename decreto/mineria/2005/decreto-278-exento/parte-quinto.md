@@ -1,0 +1,1 @@
+Artículo quinto: El lugar de estacionamiento de los vehículos indicados, así como también los funcionarios responsables del cuidado y conducción de los vehículos, por razones de buen funcionamiento del Servicio, se establecerán por medio de resolución exenta del Servicio.
