@@ -8,7 +8,7 @@ Grupal Puntaje criterios
 de Selección
 Monto UF del
 Llamado
-IX 543 Vulnerabilidad 25 15.400 U.F
+IX 543 Vulnerabilidad 25 13.818 U.F
 Habilitación social 25
 Condición de pobreza 10
 Menor monto promedio 20
@@ -19,11 +19,9 @@ Puntaje adicional 20
 al proyecto no
 seleccionado en llamado
 anterior
-Lugar de recepción de nuevos antecedentes: Serviu IX
-Región
+Lugar de recepción de nuevos antecedentes: Serviu IX Región
 Fecha: 03 de Octubre hasta las 17:00 hrs.
-Lugar de postulación: Serviu IX Región. Hora: 9:30 a
-14:00 hrs.
+Lugar de postulación: Serviu IX Región. Hora: 9:30 a 14:00 hrs.
 3º.- A los criterios de selección antes señalados se agrega el puntaje correspondiente al Jurado Regional, el que no podrá ser superior a 20 puntos y cuyos criterios han sido definidos con anterioridad, sobre los cuales los interesados se podrán informar en las oficinas del Serviu respectivo.
 El número de postulantes seleccionados alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos para el otorgamiento del subsidio directo que, para cada caso se fija en la tabla anterior.
 4º.- Mediante resoluciones de la Ministra de Vivienda y Urbanismo publicadas en el Diario Oficial, se aprobarán las nóminas de los grupos y miembros seleccionados. La difusión de dichas nóminas se realizará en un periódico de circulación regional o nacional. Mediante resoluciones fundadas del director del Serviu se podrá modificar la lista de beneficiarios con objeto de acoger renuncias y reemplazos en los proyectos seleccionados.
