@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en un diario de circulación local, en el Diario Oficial y archívese.- Fernando Pérez Villagrán, Alcalde I. Municipalidad de Melipilla.- Carlos González Ramírez, Secretario Municipal (S).

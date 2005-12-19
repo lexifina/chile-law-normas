@@ -1,0 +1,3 @@
+Artículo 61º.- El concesionario, previo a la firma del contrato, deberá entregar una Boleta Bancaria de Garantía, a nombre de la Ilustre Municipalidad de Melipilla por un monto mínimo de 300 UF el primer año de Concesión y 200 UF los años siguientes, en resguardo del cumplimiento del contrato de explotación de áridos. Esta boleta tendrá vigencia de un año, y deberá ser renovada anualmente, en forma oportuna antes de su vencimiento.
+En caso de no renovarse oportunamente, el Municipio podrá hacer efectiva la Boleta de Garantía correspondiente al último período de concesión, la cual debe tener una vigencia superior a 90 días de la fecha de término de la concesión.
+La última Boleta será devuelta en forma conjunta con el Decreto que da término a la Concesión.

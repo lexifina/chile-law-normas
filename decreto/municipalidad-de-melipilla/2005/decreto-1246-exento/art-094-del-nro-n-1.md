@@ -1,0 +1,1 @@
+Artículo 94º.- En el evento de que el titular de un permiso o concesión sea sorprendido por segunda vez dentro del mes, no habiendo entregado la Guía de Transporte Municipal, el Alcalde podrá decretar de inmediato la cancelación del permiso o el término de la concesión, previo acuerdo del Concejo.

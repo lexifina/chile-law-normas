@@ -1,0 +1,1 @@
+Artículo 58º.- Todo Concesionario, durante toda la vigencia de su Concesión, tendrá la obligación de presentar semestralmente, un informe de autorregulación del proceso de extracción, tal como lo establece el artículo 35º de esta Ordenanza.
