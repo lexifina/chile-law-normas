@@ -1,0 +1,1 @@
+Artículo transitorio único: La presente ordenanza empezará a regir a los 45 días corridos, contados desde su publicación en el Diario Oficial, plazo en el cual el municipio deberá implementar el sistema de fiscalización de transporte de áridos; y déjese sin efecto el Decreto Ex. N° 301 de fecha 27 de marzo de 1997.

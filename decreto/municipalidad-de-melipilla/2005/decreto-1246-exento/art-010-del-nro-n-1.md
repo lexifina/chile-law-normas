@@ -1,0 +1,2 @@
+Artículo 10º.- Cualquier extracción y explotación de áridos en el cauce del río Maipo, se hará previo permiso o concesión otorgada por la Ilustre Municipalidad de Melipilla, de acuerdo a las disposiciones de la Ley Orgánica Constitucional de Municipalidades, y además conforme a las normas establecidas en esta Ordenanza.
+La extracción y explotación de áridos, sólo se podrá realizar en los tramos de explotación del lecho del río Maipo, autorizados por la Municipalidad, como también, utilizando los medios y métodos establecidos en virtud del permiso o concesión otorgada.

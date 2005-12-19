@@ -1,0 +1,1 @@
+Artículo 101º.- La fiscalización del cumplimiento de las normas de esta Ordenanza será ejercida por Carabineros, Inspectores Municipales y funcionarios de la Dirección de Obras, quienes denunciarán al Juzgado de Policía Local las infracciones correspondientes.

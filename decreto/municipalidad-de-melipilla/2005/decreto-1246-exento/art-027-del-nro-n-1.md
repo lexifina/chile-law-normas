@@ -1,0 +1,1 @@
+Artículo 27º.- Cualquier permisionario o concesionario está facultado sólo y exclusivamente a utilizar el tramo y la superficie de explotación del cauce del río estipulada y autorizada por la Dirección de Obras Municipales, y en ningún caso, podrá explotar fuera del tramo autorizado sin la aprobación previa por parte de esta Dirección.
