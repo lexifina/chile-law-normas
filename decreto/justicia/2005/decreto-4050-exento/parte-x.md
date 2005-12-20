@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Comunidad Terapéutica Carpe Diem", que podrá usar también el nombre de "O.N.G. Comunidad de Tratamiento Carpe Diem", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 238, de fecha 27 de septiembre de 2005, en la Notaría Pública de Santiago, de don Juan Eugenio del Real Armas.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
