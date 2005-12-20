@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 17 de octubre de 2005 y hasta el 17 de octubre de 2008, a don Ramón Cristián Martínez Ahumada, RUT 10.218.331-2, en el cargo de Secretario General de la Junta Nacional de Auxilio Escolar y Becas, Grado 4 E.U.R. de la Planta de Directivos de dicho Servicio.
