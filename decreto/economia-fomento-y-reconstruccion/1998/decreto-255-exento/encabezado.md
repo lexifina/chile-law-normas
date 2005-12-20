@@ -1,6 +1,0 @@
-DEROGA DECRETO Nº 91 EXENTO DE 1994. ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA
-Núm. 255 exento.- Santiago, 12 de junio de 1998.- Visto: Artículos Nºs. 1º y 3º del DL. Nº 799 de 1974, modificado por el DFL. Nº 12-2.345 de 1979; decreto Nº 654 de 1994 del Interior y sus modificaciones; circular Nº 35.593 de 1995 y resolución Nº 520 de 1996, de la Contraloría General de la República; oficio Segpres (D.Ejec.) Nº 225 de 1994; decreto ex. Nº 91 de 1994, de Economía; Ord. Nº 369 de 1998, de la Subsecretaría de Pesca y antecedentes que se acompañan.
-Considerando:
-Que, la Subsecretaría de Pesca ha solicitado derogar el decreto ex. Nº 91 de 1994, de Economía, mediante el cual se autorizaba la circulación del vehículo Camioneta Chevrolet, placa única LH.6111-3, año 1994, en atención a que éste fue dado de baja, y reemplazado por otro similar.
-Que, además solicita para el vehículo recientemente adquirido, autorización para circular en días sábado, domingo y festivos, exento de la obligación de usar el disco fiscal distintivo a que se refiere el artículo 3º del DL. Nº 799 de 1974, en el cumplimiento de las funciones propias que realiza este Servicio, entre otras, visitas a terreno y de fiscalización,
-D e c r e t o:
