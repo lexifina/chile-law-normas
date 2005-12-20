@@ -1,0 +1,1 @@
+Artículo cuarto: El gasto que demande este nombramiento deberá imputarse el Subtítulo 21, "gastos de personal", item 01, "personal de planta", asignación 001, "sueldos y sobresueldos", del presupuesto vigente para el año 2005, de la Junta Nacional de Auxilio Escolar y Becas.

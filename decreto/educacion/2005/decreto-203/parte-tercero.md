@@ -1,0 +1,1 @@
+Artículo tercero: El presente nombramiento otorga el derecho a percibir los beneficios del Estatuto Administrativo cuando procedan y la asignación de Alta Dirección Pública, cuyo porcentaje ascenderá al 82% de las remuneraciones brutas de carácter permanente que corresponda percibir al funcionario.
