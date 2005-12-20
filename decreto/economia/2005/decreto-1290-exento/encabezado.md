@@ -1,0 +1,7 @@
+DEJA SIN EFECTO DECRETO Nº 255/1998 EXENTO, DE ECONOMIA, ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA
+Núm. 1.290 exento.- Valparaíso, 25 de octubre de 2005.- Vistos: Artículo Nºs 1º, 3º y 6º del D.L. 799 de 1974 y sus modificaciones; decreto Nº 19 del 2001, de la Secretaría General de la Presidencia; oficio circular Nº 26/2003, de los Ministros de Hacienda e Interior; circular Nº 35.593 de 1995 y resoluciones Nº 520 de 1996, 117 del 2001 y 470 del 2003, todas de la Contraloría General de la República; decreto exento Nº 255, de 1998 de Economía y antecedentes que se acompañan.
+Considerando:
+Que, con el fin de regularizar la situación administrativa del vehículo asignado para uso del Gabinete del Sr. Subsecretario de Pesca.
+Que, de acuerdo a lo antes expuesto, se necesita dictar un nuevo decreto, autorizando al vehículo asignado al Gabinete del Sr. Subsecretario de Pesca, que pueda circular en días sábados en la tarde, domingos y festivos, exento del uso del disco fiscal distintivos, sin restricción de horarios y para ser estacionado en forma eventual en los domicilios que se señalan.
+Que, el vehículo citado será destinado para el reemplazo del vehículo asignado al Sr. Subsecretario de Pesca, en la eventualidad que uno de éstos presenten algún desperfecto y, además para el traslado de los directivos de las autoridades de esta Subsecretaría de Pesca en actos oficiales, cometidos funcionales y seguimiento de las labores que realiza esta Subsecretaría de Pesca.
+Decreto:
