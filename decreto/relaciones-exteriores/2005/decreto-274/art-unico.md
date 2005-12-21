@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo sobre Transporte Aéreo y su Anexo entre el Gobierno de la República de Chile y el Gobierno de Canadá, suscrito el 4 de diciembre de 2003; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
