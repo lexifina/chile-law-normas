@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo sobre Transporte Aéreo y su Anexo entre el Gobierno de la República de Chile y el Consejo Federal Suizo, suscrito el 22 de julio de 2004; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
