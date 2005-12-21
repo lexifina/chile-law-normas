@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo sobre Servicios Aéreos y su Anexo entre el Gobierno de la República de Chile y el Gobierno de Australia, suscrito el 7 de septiembre de 2001; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
