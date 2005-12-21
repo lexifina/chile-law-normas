@@ -1,0 +1,3 @@
+Anótese, comuníquese, publíquese y archívese.
+SECRETARIO REGIONAL MINISTERIAL DE
+(21) VIVIENDA Y URBANISMO REGION DEL BIO BIO
