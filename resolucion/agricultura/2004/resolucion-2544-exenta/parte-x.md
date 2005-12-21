@@ -1,13 +1,13 @@
-1. Se autoriza que los frutos frescos de Naranja var. Valencia (citrus sinensis) y Pomelo (Citrus paradisi), hospederas de moscas de la fruta provenientes del Noroeste y Noreste argentino, transiten exclusivamente por la ruta Paso de Jama (Jujuy, Argentina) hasta el Puerto de Mejillones y Puerto de Antofagasta, todos ubicados en la II Región de Chile.
+1. Se autoriza que los frutos frescos de Naranja var. Valencia (citrus sinensis) y Pomelo (Citrus paradisi), hospederas de moscas de la fruta provenientes del Noroeste y Noreste argentino, transiten exclusivamente por la ruta Paso de Jama (Jujuy, Argentina) hasta el Puerto de Mejillones y Puerto de Antofagasta, todos ubicados en la II Región de Chile. Igualmente estas especies podrán ser embarcadas por el puerto de Iquique, ubicado en la I Región de Chile.
 2. Para el tránsito por el país los frutos frescos, individualizados en el punto anterior, deberán estar amparados por un Certificado Fitosanitario Oficial del país de origen, en original, en el que conste lo que se detalla a continuación:
 2.1 La partida proviene de la Región NOA y/o la Región NEA.
 2.2 El tratamiento cuarentenario de frío para el control de moscas de la fruta, según se detalla por especie:
-* Para la especie Naranja var. Valencia (Citrus sinensis)
+. Para la especie Naranja var. Valencia (Citrus sinensis)
 Tiempo de
 Exposición (días) Temperatura (°C)
 21* 2,2 o menos
 * luego que la temperatura de pulpa alcanza los 1,9° C
-*Para la especie Pomelo (Citrus paradisi)
+.Para la especie Pomelo (Citrus paradisi)
 Tiempo de
 Exposición (días)
 Temperatura (°C)
