@@ -1,6 +1,0 @@
-Por decreto exento Nº 912 de fecha 12 de noviembre de 2001 del Ministerio de Educación, se reconoce oficialmente al Centro de Formación Técnica Santa María del Trabajo, inscrito en el Registro correspondiente bajo el Nº 300 de fecha 26 de septiembre de 2001, con domicilio en calle San José Nº 577, comuna de Maipú, de la ciudad de Santiago, organizado por la Fundación Santa María del Trabajo, cuya personalidad jurídica fue concedida por decreto supremo del 6 de julio de 1995, modificado por decreto supremo Nº 1.191 del 13 de diciembre de 2000, ambos del Ministerio de Justicia, representado legalmente por un Directorio, cuyo fin es la docencia a nivel técnico para egresados media de enseñanza.
-Asimismo, se aprueba el proyecto institucional y las normas de evaluación, promoción y titulación de dicho Centro de Formación Técnica, según lo dispuesto en el artículo 65º de la ley Nº 18.962 con la carrera y título técnico de nivel superior que se indica, la que podrá impartirse a contar del año 2002 en la Sede Central de Santiago:
-Carrera : Análisis de Sistemas
-Título : Técnico de Nivel Superior en Análisis
-de Sistemas
-El Ministerio de Educación hará seguimiento de su proyecto institucional y de su desarrollo progresivo, mediante el sistema de acreditación y el proceso de verificación de dicho proyecto.
