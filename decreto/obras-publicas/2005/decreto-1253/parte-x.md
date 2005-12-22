@@ -1,0 +1,4 @@
+1. Modifícase el decreto supremo Nº236 del 11/08/89, en el siguiente sentido:
+1.1. Declárase como caminos públicos en la V Región de Valparaíso, las siguientes calles y avenidas:
+-El sistema vial urbano que interconecta la Ruta 62 con la Ruta F-50, Cruce Ruta 68, Lo Orozco, Quilpué, Cruce Longitudinal La Calera, Quilpué, Ruta 60-CH; desde el límite urbano poniente hasta el límite urbano sur; a través de: Camino Troncal, Av. Vicepresidente Bernardo Leighton Guzmán y Vía La Playa.
+2. Establézcase que la calle o avenida declarada camino público en el presente decreto, sólo se considerará como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierda sus características de vía urbana, sujeta a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
