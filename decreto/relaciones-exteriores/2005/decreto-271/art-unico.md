@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Cooperación Turística entre la República de Chile y la República de Túnez, suscrito el 20 de enero de 1997; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
