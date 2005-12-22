@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 2 de diciembre de 2005.- Francisco Vidal Salinas, Vicepresidente de la República.- Jorge Correa Sutil, Ministro del Interior (S).- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Sergio Bitar Chacra, Ministro de Educación.
+Lo que transcribo a usted para su conocimiento.- Saluda a Ud., Adriana Delpiano Puelma, Subsecretaria de Desarrollo Regional y Administrativo.
