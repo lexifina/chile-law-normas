@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Referente a la Exención del Requisito de Visa para Titulares de Pasaportes Diplomáticos, Oficiales y Especiales entre el Gobierno de la República de Chile y el Gobierno de la República de Estonia, suscrito el 2 de noviembre de 2000; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
