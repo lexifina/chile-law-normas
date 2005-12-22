@@ -1,0 +1,1 @@
+Fíjase como fecha y hora de inicio del acto de entrega del informe de cómputos de resultados del proceso de elección de representantes de los cargos declarados vacantes de los Consejos Zonales de Pesca, el día 27 de diciembre de 2005, a las 10:00 horas.
