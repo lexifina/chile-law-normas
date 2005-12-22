@@ -1,0 +1,7 @@
+ESTABLECE METODOLOGIAS PARA DETERMINAR LIMITES DE BAHIAS, TIPO DE SUSTRATO Y SEXO EN ABALONES
+Núm. 4.282.- Valparaíso, 14 de diciembre de 2005.- Visto: El Informe Técnico (DAC) Nº1.823, de fecha 3 de noviembre del 2005, del Departamento de Acuicultura de esta Subsecretaría; lo dispuesto en el DFL Nº5 de 1983 y en la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los DS Nº319 de 2001, Nº320 de 2001, Nº106 de 2005 y Nº231 de 2005, todos del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que el DS Nº231 de 2005 del Ministerio de Economía, Fomento y Reconstrucción estableció las condiciones especiales para el cultivo abalón rojo y abalón verde, en sistemas de circuito abierto, en el área geográfica comprendida entre los paralelos 26°03'30" y 30°20'00", ambos de latitud sur, correspondientes al límite norte de la III Región y límite sur de la bahía de Tongoy, IV Región, respectivamente.
+Que el artículo 8º del citado decreto ordena que las metodologías para determinar los límites de las bahías o cuerpos de agua delimitados, el sexo de los ejemplares que se ingresarán a los centros de cultivo y el tipo de sustrato, serán establecidos mediante resolución que dictará esta Subsecretaría.
+Que mediante Informe Técnico citado en Visto el Departamento de Acuicultura de esta Subsecretaría ha definido las metodologías señaladas en el considerando anterior.
+Resuelvo:
