@@ -1,0 +1,1 @@
+Artículo primero: Créase, en cada una de las trece regiones del país, una comisión asesora del Ministerio de Justicia, denominada "Comisión de Selección Regional", cuyo objetivo, funciones, composición y organización se especifican en los artículos siguientes.
