@@ -1,0 +1,3 @@
+MODIFICA DECRETO (AV) Nº 53, DE 2003, REGLAMENTO SOBRE DIRECTIVAS DE AERONAVEGABILIDAD
+Núm. 156.- Santiago, 29 de agosto de 2005. Vistos: El decreto supremo Nº 53 (Av), del 3 de abril de 2003, del Ministerio de Defensa Nacional; el artículo 32 Nº 8 de la Constitución Política del Estado y lo propuesto por la Dirección General de Aeronáutica Civil. Considerando: Que el Reglamento sobre Directivas de Aeronavegabilidad, aprobado por decreto supremo (Av) Nº 53, de 2003, fue elaborado tomando como base las normas de la autoridad de los Estados Unidos de América y que dicho país ha modificado recientemente las normas correspondientes, enmiendas que la Dirección General de Aeronáutica Civil ha informado que son necesarias para la operación segura de las aeronaves.
+Decreto:
