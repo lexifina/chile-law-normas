@@ -1,0 +1,1 @@
+Artículo quinto: Cada Comisión de Selección Regional cumplirá sus funciones en los plazos establecidos en las Bases de Licitación Pública de Servicios de Mediación y sus miembros se relacionarán contractualmente con el Ministerio de Justicia, bajo la modalidad de contratación a honorarios a suma alzada.
