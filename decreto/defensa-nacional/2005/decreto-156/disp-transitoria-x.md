@@ -1,0 +1,1 @@
+Artículo transitorio: Las aeronaves que a la fecha de publicación de este reglamento se encuentren aplicando las Directivas de Aeronavegabilidad en forma diferente a lo establecido en la sección 39.29, deberán dar cumplimiento a lo dispuesto en esta sección, en un plazo máximo de dos años a partir de la fecha de publicación de este decreto.
