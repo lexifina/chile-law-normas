@@ -1,0 +1,1 @@
+Artículo segundo: El objetivo de cada Comisión de Selección Regional será asegurar el debido cumplimiento de la labor de evaluación técnica efectuada por la Entidad Evaluadora Externa, asegurando así la debida transparencia, eficiencia y eficacia del proceso de evaluación y posterior adjudicación de las ofertas presentadas.
