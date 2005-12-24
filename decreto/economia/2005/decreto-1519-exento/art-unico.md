@@ -1,0 +1,3 @@
+Artículo único.- Reemplázase el artículo 2° del Decreto Exento N° 605 de 2003, del Ministerio de Economía, Fomento y Reconstrucción, que estableció medidas de administración para las especies salmónidas en aguas terrestres comprendidas entre el río Palena y el límite sur de la XI Región, por el siguiente:
+"Artículo 2º.- En los ríos Cisnes y Ñirehuao, ambos de la XI Región, la veda biológica regirá desde el 1° de mayo al 31 de octubre de cada año, ambas fechas inclusive.
+En consecuencia, las actividades de pesca deportiva en los ríos señalados en el inciso anterior, sólo podrán realizarse entre el 1° de noviembre de cada año y el 30 de abril del año calendario siguiente."
