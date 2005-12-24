@@ -1,0 +1,2 @@
+AUTORIZA COMO EMISOR DE BOLETAS ELECTRONICAS Y BOLETAS NO AFECTAS O EXENTAS ELECTRONICAS A EMISOR ELECTRONICO QUE SEÑALA
+Extracto de resolución exenta del Servicios de Impuestos Internos Nº 141, del 21-12-2005, que establece:
