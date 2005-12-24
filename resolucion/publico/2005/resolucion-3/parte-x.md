@@ -1,0 +1,3 @@
+1º Desígnase en forma permanente a doña Sonia Rojas Valdebenito, Fiscal Regional Metropolitana Santiago-Centro, como Fiscal Nacional subrogante durante la ausencia o impedimento del titular.
+2º Desígnase en forma permanente a don Jorge Abbott Charme, Fiscal Regional de la V Región de Valparaíso, como segundo Fiscal Nacional subrogante durante la ausencia o impedimento de la primer subrogante doña Sonia Rojas Valdebenito.
+3º Déjase sin efecto las designaciones efectuadas por resoluciones FN (TR) Nº 334/2002, de 18 de noviembre de 2002; FN Nº 676/2003, de 22 de diciembre de 2003, y cualquier otra designación que se hubiera efectuado para subrogar al Fiscal Nacional en su ausencia o impedimento.
