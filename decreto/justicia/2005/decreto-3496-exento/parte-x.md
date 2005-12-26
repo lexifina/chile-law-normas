@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia por la Senda de la Fe Apostólica", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de junio de 2004 y 27 de julio de 2005, ambas otorgadas ante el Notario Público de Santiago, doña María Gloria Acharán Toledo.
