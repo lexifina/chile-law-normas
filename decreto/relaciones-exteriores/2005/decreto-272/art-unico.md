@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo sobre la Conservación de Albatros y Petreles y sus Anexos 1 y 2, adoptados el 19 de junio de 2001; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
