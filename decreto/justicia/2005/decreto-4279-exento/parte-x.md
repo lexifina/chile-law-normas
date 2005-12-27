@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para el Desarrollo Regional" o "Fundere", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de marzo, 11 de octubre y 15 de noviembre de 2005, otorgadas en la Notaría Pública de Iquique, de doña Antonieta Niño de Zepeda Parra, la primera, y de Santiago, de don Jaime Morandé Orrego, la segunda y tercera, respectivamente.
