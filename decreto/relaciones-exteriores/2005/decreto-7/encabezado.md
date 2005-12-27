@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO CON LA COMUNIDAD EUROPEA RELATIVO A LA MODIFICACION DEL APENDICE I DEL ACUERDO SOBRE EL COMERCIO DE BEBIDAS ESPIRITUOSAS Y BEBIDAS AROMATIZADAS, CONTEMPLADO EN EL ANEXO VI DEL ACUERDO POR EL QUE SE ESTABLECE UNA ASOCIACION ENTRE LA REPUBLICA DE CHILE, POR UNA PARTE, Y LA COMUNIDAD EUROPEA Y SUS ESTADOS MIEMBROS, POR OTRA, 2002
+Núm. 7.- Santiago, 10 de enero de 2005.- Vistos: Los artículos 32, Nº 17, y 50, Nº 1), inciso segundo, de la Constitución Política de la República.
+Considerando:
+Que por Canje de Notas de fecha 30 de noviembre de 2004 la República de Chile y la Comunidad Europea adoptaron el Acuerdo relativo a la modificación del Apéndice I del Acuerdo sobre el Comercio de Bebidas Espirituosas y Bebidas Aromatizadas, contemplado en el Anexo VI del Acuerdo por el que se Establece una Asociación entre la República de Chile, por una parte, y la Comunidad Europea y sus Estados Miembros, por otra, suscrito el 18 de noviembre de 2002, y publicado en el Diario Oficial de 1º de febrero de 2003 .
+Que el Acuerdo modificatorio del aludido Apéndice I fue adoptado de conformidad a lo dispuesto en el literal a), punto 2, artículo 16 del mencionado Acuerdo sobre el Comercio de Bebidas Espirituosas y Bebidas Aromatizadas.
+Decreto:
