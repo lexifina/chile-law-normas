@@ -1,0 +1,6 @@
+# Resolución 164 de 2005, Ministerio de Hacienda: APRUEBA CAMBIO DE NOMBRE DE SUCURSAL EN CHILE DE THE BANK OF TOKYO-MITSUBISHI, LTD.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=245579&idVersion=2005-12-28>
+- Date: 2005-12-28 (LeyChile (BCN), versión «Única» vigente desde el 28 de diciembre de 2005 (2005-12-28); publicada en el Diario Oficial el 28 de diciembre de 2005, promulgada el 23 de diciembre de 2005)
+- Text layer: html
+- Units: full text (no article headings found)
