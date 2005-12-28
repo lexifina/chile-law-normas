@@ -1,0 +1,4 @@
+Artículo 5º.- Las empresas que opten por los sistemas autorizados por esta Resolución deberán remunerar los días de descanso del ciclo respectivo a sus trabajadores de conformidad a las reglas siguientes:
+- Tratándose de remuneraciones fijas, el pago de los días de descanso del ciclo estará comprendido dentro del sueldo.
+- Tratándose de remuneraciones mixtas (sueldo base más variable), el pago de los días de descanso del ciclo deberá hacerse, en forma adicional, conforme al acuerdo de las partes. Con todo, la base de cálculo para el pago no podrá ser inferior al ingreso mínimo mensual.
+- Tratándose de remuneraciones exclusivamente variables se aplicará lo dispuesto en el artículo 45 del Código del Trabajo, esto es, dichos días se pagarán conforme al promedio de lo devengado por éstos durante los días trabajados a los que se hace imputable el descanso.
