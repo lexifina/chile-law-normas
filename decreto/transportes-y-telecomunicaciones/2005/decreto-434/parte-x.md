@@ -1,0 +1,2 @@
+Certifícase, de conformidad con lo dispuesto en el
+artículo 23º de la ley, la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQL-019, para la comuna de Puerto Varas, X Región, otorgada al Centro Cultural Turístico Social y Habitacional Carlos Lorca Tobar, RUT Nº65.115.160-0, mediante el decreto supremo Nº 272 de 15.06.2004, del Ministerio de Transportes y Telecomunicaciones, por no publicación, dentro de los 30 días siguientes a la fecha de su notificación al interesado, del citado decreto.
