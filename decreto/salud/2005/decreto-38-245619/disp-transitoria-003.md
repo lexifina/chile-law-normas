@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Durante el año 2005 la solicitud para obtener la calidad de Establecimiento de Menor Complejidad o de Establecimiento de Autogestión en Red a que se refieren los artículos 3º y 12 de este Reglamento, podrá presentarse una vez dictadas las instrucciones a que se refieren los artículos 6º, inciso final, y 17 de este Reglamento.
