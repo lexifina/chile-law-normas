@@ -1,0 +1,2 @@
+DISPONE CAMBIO TOTAL DEL SUJETO PASIVO DE DERECHO DEL IMPUESTO AL VALOR AGREGADO EN LOS CONTRATOS DE INSTALACION O CONFECCIÓN DE ESPECIALIDADES
+Extracto de resolución exenta del Servicio de Impuestos Internos Nº 142, de 26 de diciembre de 2005, que establece:
