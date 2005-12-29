@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Centro de Estudios Eticos y Humanísticos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de septiembre de 2004, 10 de agosto y 17 de octubre de 2005, todas otorgadas en la Notaría Pública de Santiago, de don Iván Torrealba Acevedo.
