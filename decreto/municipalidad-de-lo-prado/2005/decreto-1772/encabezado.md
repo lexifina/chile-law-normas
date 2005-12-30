@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "MEJORAMIENTO ESTABLECIMIENTO A-86"
+Lo Prado, 23 de diciembre de 2005.- La Alcaldía decretó hoy:
+Núm. 1.772.- Vistos: Las Bases Administrativas Especiales y Especificaciones Técnicas para el llamado a Propuesta Pública "Mejoramiento Establecimiento Educacional A-86"; el memorándum Nº 324 de fecha 21 de diciembre de 2005 de Director de Secplac, que adjunta Bases respectivas para revisión; el memorándum Nº 521 de fecha 22 de diciembre de 2005 de Dirección de Asesoría Jurídica, en el que señala que éstas se ajustan a derecho por lo que procedería se dictara el respectivo decreto alcaldicio que las apruebe y disponga su publicación; el visto bueno anotado por el Sr. Alcalde al margen del mismo documento; y Teniendo presente: Las facultades que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
