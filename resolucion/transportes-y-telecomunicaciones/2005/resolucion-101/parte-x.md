@@ -1,0 +1,1 @@
+Apruébanse las "Modificaciones a las Bases Técnicas Administrativas y Aclaraciones y Respuestas a las Consultas Efectuadas en el Proceso de Licitación de Vías de la Ciudad de Iquique a Servicios Urbanos de Transporte Público Remunerado de Pasajeros Prestado con Buses".
