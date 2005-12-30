@@ -1,0 +1,7 @@
+DISTRIBUCION DE LA FRACCION ARTESANAL DE PESQUERIA DE MERLUZA COMUN EN REGIONES QUE INDICA
+Núm. 4.433 exenta.- Valparaíso, 23 de diciembre de 2005.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en Memorando Técnico (R.PESQ.) Nº 120, de fecha 20 de diciembre de 2005; el D.F.L. N° 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las Leyes N° 19.713, Nº 19.822 y Nº 19.849; el D.S. Nº 11 de 2003, y los Decretos Exentos Nº 154 y Nº 366, ambos de 2003, Nº 240 y Nº 1559, ambos de 2005, todos del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que las pesquerías artesanales de Merluza común de la IV, V, VI, VII y VIII Regiones se encuentran sometidas al Régimen Artesanal de Extracción por áreas, de conformidad con lo dispuesto en los Decretos Exentos Nº 154 y Nº 366, ambos de 2003, del Ministerio de Economía, Fomento y Reconstrucción.
+Que el artículo 48 A de la Ley General de Pesca y Acuicultura, incorporado por la Ley Nº 19.849, establece que la distribución de la fracción artesanal se efectuará por el Subsecretario de Pesca.
+Que mediante Decreto Exento Nº 1559 de 2005, del Ministerio de Economía, Fomento y Reconstrucción, se estableció la cuota global anual de captura para el año 2006 para la unidad de pesquería de Merluza común,
+Resuelvo:
