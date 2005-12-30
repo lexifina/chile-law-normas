@@ -10,9 +10,13 @@ a) Acreditar que se cuenta con ficha CAS.
 b) Acreditar ahorro mínimo del programa.
 c) No ser propietario o asignatario de una vivienda, sitio u otro inmueble o haber recibido un subsidio anterior.
 CONDICIONES GENERALES PARA EL LLAMADO:
-a) Presentar antecedentes personales del postulante y su grupo familiar
-b) Llenar formulario de postulación proporcionado por el Serviu
-c) Declaración jurada de no ser propietario de otra vivienda o sitio, salvo que sea parte del proyecto.
+a) Presentar antecedentes personales del postulante
+y su grupo familiar
+b) Llenar formulario de postulación proporcionado
+por el Serviu
+c) Declaración jurada de no ser propietario de otra
+vivienda o sitio, salvo que sea parte del
+proyecto.
 2º El monto de recursos disponibles para el llamado dispuesto por la presente resolución alcanza a 278.288 Unidades de Fomento.
 3º Declárase lugar hábil para formalizar la postulación los siguientes:
 Arica: 18 de Septiembre Nº 122, oficina Operaciones Habitacionales, Delegación Provincial Serviu Arica y Parinacota.
