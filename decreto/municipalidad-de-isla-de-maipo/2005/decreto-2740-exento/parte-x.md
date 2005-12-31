@@ -1,0 +1,2 @@
+1.- Apruébase las modificaciones a la ordenanza sobre los derechos municipales en lo relativo al cobro de los derechos de extracción de basura, en virtud de las cuales se eliminan los arts. N° 5 y 5.1 del Título VI y fíjase el presente de ordenanza local I. Municipalidad de Isla de Maipo que establece las tarifas de basura y exenciones totales y parciales.
+2.- Publíquese el presente decreto por una sola vez en el Diario Oficial.
