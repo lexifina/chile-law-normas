@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Ministro Secretario General de Gobierno, don Osvaldo Puccio Huidobro, a contar de las 12:00 hrs. del 03 Nov., y hasta las 18:00 hrs., del 04 Nov. 2005.
