@@ -1,0 +1,1 @@
+Artículo segundo: Condónase las deudas por concepto de derechos de aseo domiciliario devengadas con anterioridad al día 1 de julio de 2005, a todos aquellos contribuyentes cuya vivienda o unidad habitacional tenga un avalúo fiscal igual o inferior a 225 UTM,
