@@ -1,0 +1,3 @@
+Artículo 3°: Los Derechos Municipales contemplados en la presente ordenanza que se encuentran expresados en Unidades Tributarias Mensuales se liquidarán y pagarán, cada vez, ajustándose al entero más próximo.
+El valor de la Unidad Tributaria Mensual a que se refiere esta ordenanza será el vigente a la fecha de efectuarse el correspondiente giro.
+Para todos los efectos de determinar los montos establecidos en la ordenanza deberá darse cumplimiento a lo dispuesto en el artículo 23 de la ley N° 18.267, de fecha 2 de diciembre de 1983, por lo tanto se girará y cobrará en cifras enteras despreciándose las fracciones de pesos inferiores a cincuenta centavos o elevándose al entero superior los de cincuenta centavos o más.
