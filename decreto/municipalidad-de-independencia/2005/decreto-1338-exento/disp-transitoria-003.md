@@ -1,0 +1,3 @@
+Artículo tercero: En conformidad con lo dispuesto en el artículo 3° transitorio de la Ley Nº 20.033.- establécese que, mediante decreto, el Alcalde podrá condonar, total o parcialmente las deudas vigentes por derechos de aseo domiciliario a los contribuyentes no comprendidos en los artículos anteriores, en los siguientes casos:
+a) Aquellos contribuyentes que celebren convenio de pago respecto de deudas devengadas entre el 30 de enero de 1996 y el 1 de julio de 2005.
+b) Aquellos contribuyentes que habiendo celebrado convenio de pago, opten por pagar de contado las cantidades adeudadas no cubiertas por la condonación.
