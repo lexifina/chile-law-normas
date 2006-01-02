@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Estudios del Cuaternario de Fuego - Patagonia y Antártica", que podrá usar también el nombre de "Fundación Cequa", con domicilio en la provincia de Punta Arenas, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de enero y 7 de noviembre de 2005, otorgadas en la Notaría Pública de Punta Arenas, de don Edmundo Correa Paredes.
