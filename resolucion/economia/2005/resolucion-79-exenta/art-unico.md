@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase la resolución triministerial exenta Nº 51, de fecha 21.07.05, en el sentido de incluir a la empresa CGE Distribución S.A. y eliminar a la empresa Compañía General de Electricidad S.A.
