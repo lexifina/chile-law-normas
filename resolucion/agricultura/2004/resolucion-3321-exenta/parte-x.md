@@ -1,6 +1,4 @@
-1.- Créase el Programa Oficial de Trazabilidad
-Sanitaria de Bovinos, en adelante "el Programa", que
-estará compuesto de los siguientes elementos:
+1.- Créase el Programa Oficial de Trazabilidad Sanitaria de Bovinos, en adelante "el Programa", que estará compuesto de los siguientes elementos:
 a. Registro Oficial de Establecimientos Pecuarios Bovinos y de Existencias, en el que se ingresarán los antecedentes de todos los establecimientos donde existan permanente o temporalmente animales bovinos; la información de población de bovinos existente por establecimiento; la individualización de todas las personas que manejen o comercialicen animales bovinos, sean propietarios, tenedores o corredores de ganado; y otros antecedentes.
 b. Registro de Dispositivos de Identificación Individual Oficial, en el que se ingresarán todos aquellos antecedentes necesarios que permitan individualizar un animal e identificar a su responsable.
 c. Registro de Movimientos de Bovinos, en el que se ingresarán los movimientos y traslados de animales que se realizan entre establecimientos pecuarios bovinos.
