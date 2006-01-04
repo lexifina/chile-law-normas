@@ -1,0 +1,2 @@
+Artículo transitorio.- Lo dispuesto en el artículo 4.1.10. de la Ordenanza General de Urbanismo y Construcciones, en su texto reemplazado por el numeral 2 del artículo único de este decreto, comenzará a regir una vez transcurrido un año desde la fecha de publicación del presente decreto en el Diario Oficial.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
