@@ -1,0 +1,5 @@
+1º Clasifícanse como Estaciones de Monitoreo con Representatividad Poblacional para Dióxido de Nitrógeno (NO2), (EMRPG), en la Región Metropolitana, las siguientes:
+Estación "M", Av. Las Condes 11755, comuna de Las Condes, con una población expuesta de 35.761 hbts., con un porcentaje de 0,59%, del total de la población de la Región Metropolitana;
+Estación "O", El Lazo Nº8667, comuna de Pudahuel, con una población expuesta de 243.660 hbts., con un porcentaje de 4,02%, del total de la población de la Región Metropolitana;
+Estación "P", Salomón Sack Nº 1376, comuna de Cerrillos, con una población expuesta de 77.583 hbts., con un porcentaje de 1,28%, del total de la población de la Región Metropolitana;
+2º El porcentaje poblacional referido en el cuadro precedente, corresponde a la población censada en el radio de dos kilómetros contados desde la ubicación de la estación. Sin embargo, las mediciones de estas estaciones son una muestra representativa de la calidad del aire de la Región Metropolitana al que está expuesta el total de su población.
