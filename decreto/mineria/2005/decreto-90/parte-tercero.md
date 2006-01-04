@@ -1,0 +1,1 @@
+Artículo Tercero: Para todos los efectos legales, forma parte integrante del presente acto administrativo el plano de delimitación de las zonas que se declaran como de interés científico para efectos mineros, el cual se adjunta como Anexo al presente decreto.
