@@ -1,0 +1,1 @@
+Artículo 1º.- Un reglamento establecerá los requisitos de las declaraciones de patrimonio a que se refiere esta ley y contendrá las demás normas necesarias para dar cumplimiento a sus disposiciones. El reglamento deberá dictarse en un plazo no mayor a ciento veinte días, contados desde la publicación de la presente ley.
