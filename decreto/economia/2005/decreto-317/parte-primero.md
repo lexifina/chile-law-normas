@@ -1,0 +1,1 @@
+Artículo primero. Otórgase a Innergy Transportes S.A., RUT Nº 96.856.700-4, concesión definitiva para establecer, operar y explotar el servicio público, bajo el sistema de acceso abierto, de transporte de gas de red en la Octava Región, área Pemuco, denominado Lateral Pemuco.

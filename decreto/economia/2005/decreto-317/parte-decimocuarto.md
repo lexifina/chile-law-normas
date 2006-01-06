@@ -1,0 +1,1 @@
+Artículo decimocuarto. La inversión total comprometida por Innergy Transportes S.A. para desarrollar el proyecto completo de transporte de gas de red en la zona definida en el artículo segundo del presente decreto, es de US$1.200.000, con una vida útil de 20 años.
