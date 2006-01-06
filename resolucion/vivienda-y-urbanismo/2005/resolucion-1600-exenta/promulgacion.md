@@ -1,0 +1,3 @@
+Anótese, comuníquese, transcríbase y publíquese.
+SECRETARIO REGIONAL MINISTERIAL DE VIVIENDA Y URBANISMO
+(6) REGION DEL BIO BIO
