@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Trastornos del Movimiento", que también será conocida indistintamente como "CETRAM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de septiembre y 2 de diciembre de 2004 y 1 de junio de 2005, todas otorgadas ante el Notario Público de Santiago, don Aníbal de Jesús Opazo Callis, Interino de la Novena Notaría.
