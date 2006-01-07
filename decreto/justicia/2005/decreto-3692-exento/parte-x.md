@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Trapananda", o bien "Corporación Consultora Trapananda", con domicilio en la provincia de Coyhaique, Décimo Primera Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 15 de noviembre de 2004, 11 de mayo y 28 de septiembre de 2005, todas otorgadas en la Notaría Pública de Coyhaique, de don Teodoro Durán Palma.
