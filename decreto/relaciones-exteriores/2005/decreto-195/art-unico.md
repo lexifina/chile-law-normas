@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Memorándum de Entendimiento sobre Cooperación en el Ambito de la Información, suscrito entre el Gobierno de la República de Chile y el Gobierno de Malasia el 18 de mayo de 1993; cúmplase y llévese a efecto como ley y publíquese copia autorizada de su texto en el Diario Oficial.
