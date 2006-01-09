@@ -1,0 +1,6 @@
+ESTABLECE PROTOCOLO DE CERTIFICACION E INSPECCION DE MÓDULO CONTENEDOR PARA GNC
+Núm. 2.145 exenta.- Santiago, 27 de diciembre de 2005.- Visto: 1º Las facultades que confiere a la Superintendencia los artículos 2° y 3° de la Ley Nº 18.410 de 1985, modificada por la Ley N°19.613 de 1999, la Resolución Exenta SEC N°527 de 1985, y sus modificaciones, la Resolución Exenta SEC N° 680 de 2000, la Norma Chilena NCh2110 Of.1998 Gas Natural Comprimido - Estaciones surtidoras de GNC - Requisitos mínimos de seguridad, y la Resolución Exenta N°520 de 1996, de la Contraloría General de la República, y,
+Considerando:
+1° Que es necesario establecer mecanismos de control para verificar el diseño y el estado de los módulos contenedores para transporte de gas natural comprimido, en adelante GNC, de tal forma que cumplan con requisitos y estándares mínimos para que estos equipos no constituyan peligro para las personas o cosas;
+2° Que considerando lo anterior, esta Superintendencia ha desarrollado un protocolo de análisis y/o ensayos a módulos contenedores para GNC, que establece pautas y directrices básicas que deben observar los Organismos de Certificación y/o Inspección que sean autorizados para aplicar el protocolo antes aludido, según la reglamentación vigente,
+Resuelvo:
