@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del día 6 de septiembre de 2005, la renuncia voluntaria presentada a su cargo de Director Ejecutivo del Programa Chile Barrio, por don Gonzalo Duarte Leiva.
+2.- Desígnase Director Ejecutivo del Programa Chile Barrio a doña Silvia Araos Herrera, arquitecto, Cédula Nacional de Identidad Nº 7.751.044-3, quien desempeñará este rol ad honorem, a contar del día 6 de septiembre de 2005, sin esperar la total tramitación de este decreto.
