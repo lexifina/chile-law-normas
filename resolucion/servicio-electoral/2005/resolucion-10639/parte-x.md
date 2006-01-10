@@ -1,6 +1,6 @@
 Por resolución O Nº 10.639, de 9 de diciembre de 2005, del Servicio Electoral, se ha ordenado publicar el siguiente Balance Ejercicio 2004, del partido Alianza Nacional de los Independientes.
 ALIANZA NACIONAL DE LOS INDEPENDIENTES
-BALANCE GENERAL AÑO 2003
+BALANCE GENERAL AÑO 2004
 RUT Nº 65.039.850-5
 ACTIVO PASIVO
 Caja $ 289 Cuentas por pagar $ 10.422.970
