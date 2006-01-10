@@ -1,0 +1,3 @@
+Artículo 6°.- Condónanse las deudas por concepto de patente única de acuicultura devengadas y no pagadas a la fecha de publicación de la presente ley, a los titulares de una concesión de acuicultura, otorgada exclusivamente para el cultivo de algas, y que se encuentren en alguno de los siguientes casos:
+a) Ser persona natural cuya única concesión tenga una extensión total inferior a una hectárea; o
+b) Ser una organización compuesta, a la fecha de publicación de esta ley, exclusivamente por pescadores artesanales, cuya única concesión de acuicultura tenga una extensión total igual o inferior a 50 hectáreas.".
