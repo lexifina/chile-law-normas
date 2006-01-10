@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Federación Chilena de Fotografía", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de marzo y 4 de diciembre de 2004 y 5 de julio y 26 de septiembre de 2005, otorgadas en la Notaría Pública de Quintero de don Marcelo Razón Sánchez.
