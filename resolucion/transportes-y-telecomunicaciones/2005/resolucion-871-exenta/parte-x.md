@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 47 de 1999, de esta Secretaría Regional, que autoriza funcionamiento del Terminal de Buses No Urbanos, ubicado en calle Riquelme Nº 551 de la ciudad de La Unión, en el sentido que su propiedad cambió a la sociedad "Inmobiliaria Catedral S.A.", representada legalmente por el Sr. José Bayelle Nahum.
