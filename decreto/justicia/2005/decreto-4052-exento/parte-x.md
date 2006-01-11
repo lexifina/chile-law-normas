@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Deportes de Padre Las Casas", con domicilio en la Provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de marzo y 3 de noviembre de 2005, otorgadas en la Notaría Pública de Temuco, de don Carlos Ramdohr Janssen.
