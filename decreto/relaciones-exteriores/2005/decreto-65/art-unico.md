@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Adicional al Convenio de Cooperación Cultural de 1975 entre la República de Chile y la República Argentina sobre Reconocimiento Mutuo de Certificados, Títulos y Grados Académicos de Educación Superior, suscrito el 14 de marzo de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
