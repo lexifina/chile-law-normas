@@ -1,0 +1,1 @@
+Artículo único: Prorrógase hasta el día 15 de enero de 2006, inclusive, la fecha de vencimiento de las cédulas de identidad para chilenos, que se encuentren vencidas o que caduquen antes de la fecha indicada, para el solo efecto de ejercer el derecho a sufragio en el mencionado proceso eleccionario.
