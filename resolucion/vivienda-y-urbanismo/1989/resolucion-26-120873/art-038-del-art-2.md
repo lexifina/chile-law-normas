@@ -1,6 +1,10 @@
-ARTICULO 38 Los terminales rodoviarios interurbanos se permitirán sólo en las Zonas C y E establecidas en el Artículo 21 debiendo ceñirse a la normativa de estas zonas, además de las siguientes condiciones:
-a) Distancia mínima entre dos terminales: 600 m.
-b) Vías desde las que se permitirá acceder: vías no intercomunales y con un ancho mínimo de 20 m.
-entre líneas oficiales.
-c) Distanciamiento mínimo de las edificaciones a los deslindes laterales y de fondo será de 5 m.
-Antejardín: 10 m. mínimo. La faja de aislación resultante deberá ser arborizada.
+ARTICULO 38 Sin perjuicio de lo dispuesto en el Plan Intercomunal de Santiago, la instalación de bombas de bencina y centros de servicio automotriz en las Zonas B, D y E establecidas en el Artículo 21 de la presente Ordenanza deberán cumplir con las normas de dichas zonas y además con las siguientes condiciones:
+a) Distancia Mínima entre dos bombas de bencina:
+300 m.
+b) Distancia mínima desde la entrada y salida hasta la esquina más próxima:
+- en calles de la Red Vial Intercomunal: desde la entrada: 15 m; desde la salida: 30 m.
+- en calles de la Red Vial Comunal: desde la entrada: 10 m.; desde la salida: 15 m.
+c) Ancho de los accesos: de 4 a 7.5 m. En caso que se consulten dos en una cuadra, la suma total de sus anchos no podrá ser superior a los 12 m.
+d) Angulo mínimo entre el eje de los accesos y el eje de la vía: 45 grados.
+Angulo máximo entre el eje de los accesos y el eje de la via: 70 grados.
+e) Distanciamiento mínimo de las edificaciones a los deslindes: 3 m. La faja de aislación resultante de este distanciamiento deberá ser arborizada.

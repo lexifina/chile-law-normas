@@ -1,6 +1,1 @@
-ARTICULO 29
-Los Monumentos Históricos y los Inmuebles de Conservación Histórica contemplados en el Plan Regulador y graficados en el PRS-02 son los siguientes:
-Monumentos Históricos:
-VER DIARIO OFICIAL DE 30.01.2003, PAGINAS 20 - 21
-Inmuebles de Conservación Histórica:
-VER DIARIO OFICIAL DE 30.01.2003, PAGINAS 21 - 25
+ARTICULO 29 Para los efectos de aplicar la presente Ordenanza, la Comuna de Santiago se divide en las siguientes Zonas, las que se encuentran graficadas en los Planos PRS-01C y PRS-02: Zona A Zona B Zona D Zona E Zona F Zona G La fusión, subdivisión predial, división de predio afecto a utilidad pública, no alterará la zonificación existente. Un predio podrá quedar emplazado en más de una Zona.
