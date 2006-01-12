@@ -1,0 +1,2 @@
+Anótese, publíquese en el Diario Oficial, en un diario de circulación nacional y en la página Web de Conama (www.conama.cl/clasificacionespecies) y archívese.- Eduardo Correa Martínez, Director Ejecutivo (S), Comisión Nacional del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Nury Valbuena Ovejero, Oficial de Parte, Comisión Nacional del Medio Ambiente (Conama).
