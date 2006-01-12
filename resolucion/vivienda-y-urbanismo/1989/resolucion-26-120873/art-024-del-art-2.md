@@ -1,5 +1,2 @@
 ARTICULO 24
-En los casos de agrupamiento de tipo continuo, las nuevas edificaciones deberán constituir un cuerpo edificado paralelo a la calle, el cual tendrá una profundidad máxima y mínima, de acuerdo a lo establecido para cada zona o sector.
-La Dirección de Obras Municipales podrá admitir una variación de hasta un 10% en la profundidad máxima y mínima del cuerpo edificado paralelo a la calle, para cualquier tipo de uso. Lo anterior siempre y cuando no supere el coeficiente máximo de ocupación de suelo respectivo, ni el coeficiente máximo de constructibilidad.
-Adicionalmente a dicho cuerpo edificado paralelo a la calle, se podrán consultar cuerpos edificados paralelos al volumen que enfrenta la calle y/o alas laterales o centrales continuas respecto de dicho volumen.
-Tanto el cuerpo edificado paralelo a la calle como los cuerpos posteriores antes indicados, deberán ceñirse a las alturas máximas y mínimas definidas para los volúmenes respectivos, de acuerdo a lo establecido para cada zona.
+Las alas laterales a que se refiere el artículo 24 podrán superar la altura máxima correspondiente, cuando se trate de volúmenes adosados a una edificación existente de mayor altura, ubicada en el predio vecino, a partir del deslinde común, no pudiendo, sin embargo, superar por dicha vía, la altura máxima definida para el cuerpo edificado paralelo a la calle.
