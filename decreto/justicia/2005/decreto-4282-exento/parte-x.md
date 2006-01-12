@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Sistema de Entretención Tradicional Infantil Seti", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de septiembre de 2002 y 2 de noviembre de 2005, otorgadas en las Notarías Públicas de Santiago, de don Enrique Tornero Figueroa, la primera, y de don Arturo Carvajal Escobar, la segunda.
