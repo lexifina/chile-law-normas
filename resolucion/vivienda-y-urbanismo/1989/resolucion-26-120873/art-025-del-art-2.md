@@ -1,2 +1,2 @@
 ARTICULO 25
-Las alas laterales a que se refiere el artículo 24 podrán superar la altura máxima correspondiente, cuando se trate de volúmenes adosados a una edificación existente de mayor altura, ubicada en el predio vecino, a partir del deslinde común, no pudiendo, sin embargo, superar por dicha vía, la altura máxima definida para el cuerpo edificado paralelo a la calle.
+En las distintas áreas, los proyectos de densificación que se ejecuten a través de nuevas edificaciones y que contemplen locales destinados a otros usos no residenciales a nivel de primer piso, deberán considerar para estos últimos, una altura mínima de 3 metros medidos verticalmente desde el nivel de la acera hasta el nivel del cielo.
