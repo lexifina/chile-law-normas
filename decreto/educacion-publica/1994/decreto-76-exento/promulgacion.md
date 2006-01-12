@@ -1,1 +1,0 @@
-Subsecretario de Educación.
