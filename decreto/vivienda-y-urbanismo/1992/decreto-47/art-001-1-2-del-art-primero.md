@@ -51,7 +51,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Densificación": DEROGADO.
 "Depósito de vehículos": inmueble destinado a guardar los vehículos de locomoción colectiva urbana una vez que han concluido sus servicios.
 "Desmonte":rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
-"Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.".
+"Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.
 "Ducto" (Shaft) : conducto técnico generalmente destinado a contener las instalaciones de un edificio.
 "Edificación aislada": la separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de las normas sobre rasantes y distanciamientos que se determinen en el instrumento de planificación territorial o, en su defecto, las que establece la presente Ordenanza.
 "Edificación colectiva": la constituida por unidades funcionales independientes, tales como departamentos, oficinas y locales comerciales, esté o no acogida a la ley de copropiedad inmobiliaria o a otras leyes especiales.
@@ -84,10 +84,11 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Fachada": cualquiera de los paramentos exteriores de un edificio.
 "Fachada con vano": paramento exterior de una edificación, desde el suelo natural hasta su punto más alto, que incluye entrantes y salientes, tales como puertas, ventanas, bow-windows, balcones, terrazas, azoteas, loggias, escaleras y pasillos exteriores, salvo que los vanos se ubiquen a una altura superior a 1,8 m con respecto al nivel interior del piso que sirven.
 "Galería": espacio generalmente cubierto, horizontal o en rampa, destinado a la circulación de público, con locales comerciales a uno o ambos lados.
-Informe de riesgos": DEROGADO.
+"Informe de riesgos": DEROGADO.
 "Inmueble de conservación histórica": el individualizado como tal en un Instrumento de Planificación Territorial dadas sus características arquitectónicas, históricas o de valor cultural, que no cuenta con declaratoria de Monumento Nacional.
 "Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente.
 Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
+"Instalación de publicidad": todo elemento publicitario ubicado en la vía pública o que pueda ser visto u oído desde la misma.
 "Instrumento de Planificación Territorial": vocablo referido genérica e indistintamente al Plan Regional de Desarrollo Urbano, al Plan Regulador Intercomunal o Metropolitano, al Plan Regulador Comunal, al Plan Seccional y al Límite Urbano.
 "Libro de Obras": documento con páginas numeradas que forma parte del expediente oficial de la obra y que se mantiene en ésta durante su desarrollo, en el cual se consignan las instrucciones y observaciones a la obra formuladas por los profesionales competentes, los instaladores autorizados, el inspector técnico, el revisor independiente cuando corresponda, y los inspectores de la Dirección de Obras Municipales o de los Organismos que autorizan las instalaciones.
 "Línea de edificación": la señalada en el instrumento de planificación territorial, a partir de la cual se podrá levantar la edificación en un predio.
@@ -138,6 +139,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Primer piso": planta o nivel de un edificio que está inmediatamente sobre el nivel del suelo natural o del suelo resultante del proyecto si fuere más bajo que el terreno natural o inmediatamente bajo éste si parte del piso está parcialmente enterrado en menos de un 50% de sus paramentos exteriores y no cumple las condiciones para ser considerado piso subterráneo.
 "Profesional competente": el arquitecto, ingeniero civil, ingeniero constructor o constructor civil, a quienes, dentro de sus respectivos ámbitos de competencia, les corresponda efectuar las tareas u obras a que se refiere la Ley General de Urbanismo y Construcciones y la presente Ordenanza.
 "Profesional especialista": profesional competente o bien otros profesionales tales como ingenieros de tránsito, ingenieros mecánicos, ingenieros agrónomos, ingenieros químicos, ingenieros forestales, geógrafos, geólogos, u otros cuyas especialidades tengan directa relación con el estudio que suscriben.
+"Propiedad abandonada": el inmueble no habitado que se encuentre permanentemente desatendido, ya sea por falta de cierros, protecciones adecuadas, aseo o mantención, o por otras circunstancias manifiestas de abandono o deterioro que afecten negativamente su entorno inmediato.
 "Propietario": persona natural o jurídica que declara, ante la Dirección de Obras Municipales o ante el servicio público que corresponda, ser titular del dominio del predio al que se refiere la actuación requerida.
 "Propietario primer vendedor": titular del dominio del inmueble en que se ejecutó una obra y que realiza, a cualquier título, después de su recepción definitiva, la primera enajenación de la totalidad o de cada una de las unidades vendibles.
 "Proyectista": profesional competente que tiene a su cargo la confección del proyecto de una obra sometida a las disposiciones de la Ley General de Urbanismo y Construcciones.
