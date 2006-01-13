@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Sara Philippi Izquierdo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 18 de octubre de 2005, otorgada ante el Notario Público de Santiago, don Pablo Alberto González Caamaño.
