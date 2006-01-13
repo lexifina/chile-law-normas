@@ -8,4 +8,4 @@ Sobre 3,5 metros y hasta
 Sin perjuicio de lo anterior, para la aplicación de la tabla contenida en este artículo, la suma de los adosamientos de distinta altura no podrá ser superior al 70% del deslinde común con el vecino.
 El porcentaje de adosamiento y la altura máxima de adosamiento podrá excederse, en este último caso, pudiendo llegar hasta los 7,5 metros de altura, previa autorización expresa del propietario del predio vecino, suscrita ante Notario.
 El adosamiento deberá inscribirse dentro de un ángulo no superior a 45 grados sexagesimales, aplicado en el deslinde, desde la altura máxima de adosamiento permitida.
-La tramitación del permiso y la recepción definitiva de las edificaciones a que se refiere este artículo, se efectuará conforme al procedimiento dispuesto para las obras menores de esta Ordenanza.
+La tramitación del permiso y la recepción definitiva de las edificaciones como también la regularización de la primera vivienda a que se refiere este artículo, se efectuará conforme al procedimiento dispuesto para las obras menores de esta Ordenanza.

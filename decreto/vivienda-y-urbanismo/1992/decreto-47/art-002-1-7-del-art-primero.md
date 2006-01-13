@@ -2,7 +2,7 @@ Artículo 2.1.7. La Planificación Urbana Intercomunal regulará el desarrollo f
 Cuando esta unidad sobrepase los 500.000 habitantes, le corresponderá la categoría de área metropolitana para los efectos de su planificación.
 El ámbito propio de este nivel de planificación territorial será el siguiente:
 1. La definición de los límites de extensión urbana, para los efectos de diferenciar el área urbana del resto del territorio, que se denominará área rural.
-2. La determinación de las relaciones viales intercomunales, mediante el trazado de las vías troncales.
+2. La determinación de las relaciones viales intercomunales, mediante el trazado de las vías expresas y troncales.
 3. La determinación de una zonificación general, en que se contemplen las construcciones e instalaciones de alto impacto en relación al resto de las actividades urbanas. En ella se incluirán, entre otras, las zonas o condiciones a cumplir para la instalación de industrias molestas y peligrosas; los vertederos de basura y las instalaciones de alto riesgo, como las que involucren radioactividad, almacenamiento de explosivos o productos inflamables, químicos tóxicos, o residuos industriales o mineros.
 4. La determinación de las áreas de desarrollo prioritario, para los efectos de orientar la inversión en materia de infraestructura urbana.
 5. La fijación de densidades promedio para los centros urbanos, preferentemente diferenciadas por comuna, para la confección o modificación de los planes reguladores comunales.
