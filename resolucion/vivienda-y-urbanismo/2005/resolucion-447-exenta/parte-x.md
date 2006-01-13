@@ -22,7 +22,8 @@ c) Autorización para intervenir espacios de uso público (viviendas vecinas) si
 Postulantes al Título II:
 a) Carpeta con proyecto de Mejoramiento de las Viviendas, que contenga: descripción del proyecto, especificaciones técnicas, presupuesto, plano ubicación de las viviendas, planos de obras y financiamiento.
 b) Acuerdo firmado por cada propietario para realizar el proyecto.
-c) Certificado de crédito pre-aprobado, si corresponde.
+c) Certificado de crédito pre-aprobado, si
+corresponde.
 2º Exímase de los siguientes requisitos a los proyectos presentados:
 a) Acreditar Antigüedad de la Vivienda
 b) Acreditar Ahorro mínimo
