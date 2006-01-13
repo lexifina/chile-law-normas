@@ -1,0 +1,2 @@
+Artículo transitorio: Las disposiciones de los instrumentos de planificación territorial vigentes que se refieran a niveles, escalas o denominaciones similares del equipamiento, sea que dichos niveles se denominen vecinal, comunal, intercomunal, metropolitano, regional o similares, cualquiera sea su tipo, se entenderán automáticamente derogadas.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
