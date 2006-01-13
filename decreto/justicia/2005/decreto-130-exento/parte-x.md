@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Bola de Nieve Arica", que podrá usar también el nombre "Bola de Nieve Arica", con domicilio en la provincia de Parinacota, Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 23 de agosto de 2004, otorgada en la Notaría Pública de Iquique, de doña María Antonieta Niño de Zepeda Parra.
