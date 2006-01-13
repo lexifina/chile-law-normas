@@ -15,5 +15,5 @@ aproximarse las cifras
 decimales al número entero
 siguiente.
 En los edificios colectivos de vivienda deberá contemplarse al menos un estacionamiento, del tipo indicado en el inciso anterior, como parte de la exigencia de estacionamientos de visitas.
-Los estacionamientos requeridos podrán disponerse como estacionamientos dobles, esto es, uno detrás de otro dispuestos en forma perpendicular a la circulación vehicular, en hasta un 30% del total, salvo que el respectivo Instrumento de Planificación Territorial disponga una mayor restricción.
+Los estacionamientos requeridos podrán disponerse como estacionamientos dobles, esto es, uno detrás de otro dispuestos en forma perpendicular a la circulación vehicular, en hasta un 30% del total.
 Las características de los estacionamientos que excedan la cuota mínima exigida no estarán reguladas como las anteriores.
