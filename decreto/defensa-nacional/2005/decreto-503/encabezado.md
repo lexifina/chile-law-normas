@@ -1,0 +1,8 @@
+MODIFICA DECRETO (M) Nº 340, DE 16 DE SEPTIEMBRE DE 1994
+Núm. 503.- Santiago, 1 de diciembre de 2005.- Vistos y teniendo presente:
+a) La necesidad de modificar el DS (M) Nº 340, 16 septiembre de 1994, que fijó las áreas apropiadas para el ejercicio de la acuicultura de la XII Región de Magallanes y Antártica Chilena, modificado por los DS (M) Nº 100, del 6 abril de 1995, DS (M) Nº 330, del 15 octubre de 1996, y el DS (M) Nº 364, de 14 diciembre de 2004, en el sentido de eliminar las áreas y sectores que se indican.
+b) Que, el DS (M) Nº 276 de fecha 5 de agosto de 2003, declara Area Marina y Costera Protegida "Francisco Coloane" un sector del Estrecho de Magallanes y Fiordos adyacentes a la Isla Carlos III y crea Parque Marino que se indica, en la provincia de Magallanes, XII Región de Magallanes y de la Antártica Chilena, quedando el área establecida en dicho decreto bajo protección, pudiendo realizarse sólo las actividades autorizadas entre las que no se comprende la acuicultura.
+c) Que, se dictó la resolución exenta de la Subsecretaría de Pesca Nº 2.436, de fecha 2 de agosto 2005, la cual fue publicada en el Diario Oficial Nº 38.324 de fecha 11 agosto de 2005, que propone Modificación de Areas Apropiadas para el Ejercicio de la Acuicultura en la XII Región, sin recibirse observaciones dentro del plazo establecido.
+d) Lo dispuesto por el art. 67 de la ley 18.892 de 1989, General de Pesca y Acuicultura y sus modificaciones cuyo texto refundido, coordinado y sistematizado, fue fijado por el DFL Nº 430 del Ministerio de Economía, Fomento y Reconstrucción, de 1991.
+e) El DS Nº 19 de 2001, modificado por el DS Nº 61 de 2001, del Ministerio Secretaría General de la Presidencia,
+Decreto:
