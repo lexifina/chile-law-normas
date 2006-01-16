@@ -194,9 +194,13 @@ rancho de naves.
 6.Aeródromo El Ocasional Paso de personas y
 Salvador Bajo todo tipo de opera-
 (El Salvador) ciones aduaneras.
-7.Aeródromo Chamote Ocasional Paso de personas y
-(Copiapó) todo tipo de opera-
-ciones aduaneras.
+7. Aeródromo
+Desierto Permanente Paso de personas y
+de Atacama Todo tipo de
+operaciones
+aduaneras.
+27°16'41"S
+70°46'46"W
 8.Aeródromo Vallenar Ocasional Paso de personas y
 (Vallenar) todo tipo de opera-
 ciones aduaneras.
