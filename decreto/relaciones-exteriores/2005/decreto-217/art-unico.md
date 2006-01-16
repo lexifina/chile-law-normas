@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos Mexicanos por el que se Adecua el Anexo 4-03 sobre Reglas de Origen Específicas del Tratado de Libre Comercio entre ambos países, adoptados por Cambio de Notas de fechas 14 y 27 de julio de 2005; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
