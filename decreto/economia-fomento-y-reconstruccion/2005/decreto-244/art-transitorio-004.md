@@ -1,0 +1,1 @@
+Artículo 4º: En tanto no se dicte la NTCO a que se refiere el presente reglamento, las variaciones de tensión señaladas en los literales b) y c) del Artículo 27º del presente reglamento no podrán exceder a ± 6%.
