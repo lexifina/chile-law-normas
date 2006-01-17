@@ -1,0 +1,1 @@
+Artículo 5°: Los propietarios u operadores de los medios de generación a que se refiere el presente reglamento participarán del financiamiento y composición del CDEC respectivo conforme se establezca en la reglamentación que se dicte de acuerdo a lo dispuesto en la Ley N° 20.018.
