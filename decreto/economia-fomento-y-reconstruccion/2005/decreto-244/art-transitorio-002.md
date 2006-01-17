@@ -1,0 +1,1 @@
+Artículo 2º: En tanto no se haya dictado la norma específica para PMGD, conectados en baja tensión, las condiciones técnicas de su conexión se regirán por lo establecido en la NCh Elec 4-2003 de la Superintendencia, y los criterios generales establecidos en este reglamento.
