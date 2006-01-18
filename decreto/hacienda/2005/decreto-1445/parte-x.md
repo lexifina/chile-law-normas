@@ -1,0 +1,2 @@
+Renuévase a contar desde el 19 de diciembre de 2005 y por un período de dos años el nombramiento del señor Domingo Eulogio Romero Cortés, RUT. Nº 3.400.258-4, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación de Su Excelencia el Presidente de la República.
+Por razones impostergables de buen servicio, el señor Romero Cortés, desempeñará sus funciones sin esperar la total tramitación del presente decreto.
