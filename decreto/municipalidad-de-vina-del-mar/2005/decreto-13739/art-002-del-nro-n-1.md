@@ -1,0 +1,1 @@
+Artículo 2º.- El área territorial sobre la cual se aplicarán las presentes disposiciones corresponde a tres sectores, denominados Sector 1, Sector 2 y Sector 3, que se inscriben respectivamente en las áreas poligonales "A-B-C-D - A" ; "E-F-G-H-I - E" y "G-H-J-K - G", graficadas en los planos PSLO-VAL 01, 02 y 03.
