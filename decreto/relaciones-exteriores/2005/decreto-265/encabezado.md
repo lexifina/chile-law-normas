@@ -1,0 +1,9 @@
+PROMULGA EL CONVENIO DE TRANSPORTE DE PASAJEROS POR CARRETERA ENTRE TACNA Y ARICA CON LA REPUBLICA DEL PERU, INCORPORADO COMO CUARTO PROTOCOLO ADICIONAL AL ACUERDO DE ALCANCE PARCIAL Nº 3 DEL TRATADO DE MONTEVIDEO DE 1980
+Núm. 265.- Santiago, 25 de octubre de 2005.- Vistos: El artículo 32, Nº 15, y 54, Nº 1, inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que por decreto supremo Nº 568, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 24 de agosto de 1981, fue promulgado el Tratado de Montevideo de 1980, que creó la Asociación Latinoamericana de Integración (Aladi).
+Que la resolución Nº 2, de 12 de agosto de 1980, del Consejo de Ministros de Relaciones Exteriores de Aladi, publicada en el Diario Oficial de 23 de febrero de 1981, estableció normas básicas y de procedimiento que regulan la celebración de Acuerdos de Alcance Parcial en las que no participa la totalidad de los miembros del Tratado de Montevideo de 1980.
+Que con fecha 1 de enero de 1990, la República Argentina, la República de Bolivia, la República Federativa del Brasil, la República de Chile, la República del Paraguay, la República del Perú y la República Oriental de Uruguay suscribieron, en Montevideo, el Acuerdo sobre Transporte Internacional Terrestre, publicado en el Diario Oficial de 17 de octubre de 1991 , que fuera incorporado como Acuerdo de Alcance Parcial Nº 3, al amparo del artículo 14 del Tratado de Montevideo de 1980.
+Que con fecha 10 de diciembre de 2004, se suscribió entre el Gobierno de la República de Chile y el Gobierno de la República del Perú, de conformidad a lo previsto en el antedicho Acuerdo, el Convenio de Transporte de Pasajeros por Carretera entre Tacna y Arica, que fuera incorporado en el marco de la Aladi como Cuarto Protocolo Adicional al referido Acuerdo de Alcance Parcial Nº 3.
+Que se dio cumplimiento a lo dispuesto en el primer párrafo del artículo 32º del Convenio,
+Decreto:
