@@ -1,0 +1,1 @@
+Artículo 6º.- Se define "línea referencial" como una línea, de carácter auxiliar, curva o recta según el caso, que tiene por objeto establecer medidas para definir las líneas oficiales en cada sector. La descripción de cada línea referencial, los puntos que la determinan y el sector correspondiente, se detalla en el artículo 9º de la presente ordenanza.
