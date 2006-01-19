@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Colegio San Pedro Nolasco de Valparaíso", con domicilio en la Provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de diciembre de 2004 y 25 de noviembre de 2005, ambas otorgadas en la Notaría Pública de Santiago de don Alberto Mozó Aguilar.
