@@ -7,7 +7,7 @@ Promedio Grupal Puntaje criterios de
 Selección Monto UF
 del
 Llamado
-RM 564 Vulnerabilidad 20 512.000 U.F
+RM 564 Vulnerabilidad 20 406.341 U.F
 Habilitación Social 20
 Condición de 20
 Pobreza
