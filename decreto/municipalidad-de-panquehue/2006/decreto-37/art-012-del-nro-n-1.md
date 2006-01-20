@@ -1,0 +1,1 @@
+Artículo 12º.- Todas las patentes que vendan alcohol de acuerdo a la ley Nº 19.925 pagarán la tarifa anual de derechos de aseo con un recargo del 50%. El cobro se efectuará en la patente comercial en el semestre correspondiente.
