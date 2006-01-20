@@ -1,0 +1,1 @@
+Artículo 8º.- La Dirección de Finanzas deberá mantener actualizado el rol de predios exentos de conformidad a la Ley de Rentas II, mediante la información entregada por el Servicio de Impuestos Internos.
