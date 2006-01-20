@@ -1,0 +1,1 @@
+Artículo 1º.- La presente ordenanza norma sobre la determinación del costo real del servicio de aseo domiciliario que corresponde pagar trimestralmente a cada vivienda o unidad habitacional, local, oficina, kiosco, y sitio eriazo.
