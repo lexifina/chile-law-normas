@@ -1,0 +1,11 @@
+1.- Los Folletos de Información al Profesional de los productos farmacéuticos que contengan Atomoxetina, deben incluir el texto siguiente en
+Advertencias:
+- El aumento en el riesgo de pensamiento suicida asociado al uso de este medicamento fue identificado en un análisis combinado de estudios clínicos placebo controlados de corto plazo (6 a 18 semanas), 11 de éstos fueron realizados en pacientes con Síndrome de Hiperactividad asociado a Déficit Atencional y uno en pacientes con enuresis. Estos 12 estudios incluyeron sobre 2200 pacientes, 1357 recibieron Atomoxetina y 851 placebo. El análisis mostró un riesgo mayor de pensamientos suicidas en el grupo que recibió el medicamento. El promedio de riesgo de pensamiento suicida fue de 4% versus ningún caso en el grupo placebo (esto implica 1 en 2200).
+- Este medicamento aumenta el riesgo de pensamiento suicida en niños y adolescentes tratados para el síndrome de hiperactividad asociado al déficit atencional
+- Los niños o adolescentes en tratamiento con este medicamento deben ser estrechamente observados, por el médico tratante y familiares, para detectar cualquier cambio conductual que señale un posible riesgo de pensamiento suicida.
+2.- El folleto de información al paciente debe incluir el texto siguiente en:
+Advertencias:
+- Este medicamento, en forma muy infrecuente, puede aumentar los pensamientos o acciones suicidas. Se debe llamar en forma inmediata al médico si el niño o adolescente en tratamiento se muestra irritable, ansioso, triste o tiene otras alteraciones de la conducta.
+- Este medicamento puede producir, con escasa frecuencia, daño hepático. Se debe llamar al doctor en forma inmediata si aparecen algunos de los síntomas siguientes: picazón, orina oscura, piel u ojos amarillos, dolor de estómago o síntomas parecidos a una gripe.
+3.- Los titulares de los registros de productos farmacéuticos que contengan Atomoxetina, tendrán un plazo de 90 días a partir de dicha fecha para efectuar las modificaciones en los rótulos, folletos médico y paciente en la forma que se indica en la presente resolución.
+4.- Todo registro sanitario que se conceda, con posterioridad a la publicación en el Diario Oficial de la presente resolución, deberá cumplir con las exigencias establecidas en ésta.
