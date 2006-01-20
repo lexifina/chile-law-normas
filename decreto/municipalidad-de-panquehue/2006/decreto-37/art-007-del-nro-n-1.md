@@ -1,0 +1,1 @@
+Artículo 7º.- De conformidad a la ley quedarán exentos automáticamente de dicho pago aquellos usuarios cuya vivienda o unidad habitacional tenga un avalúo igual o inferior a 225 Unidades Tributarias Mensuales.
