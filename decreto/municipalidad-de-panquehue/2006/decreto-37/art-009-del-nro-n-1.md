@@ -1,0 +1,1 @@
+Artículo 9º.- El usuario, entendiéndose por tal el dueño o el ocupante de la propiedad, que se encuentre en mora en el pago del derecho por el servicio domiciliario de aseo, será denunciado al Juzgado de Policía Local de Panquehue, Tribunal que conocerá en única instancia de esta infracción, pudiendo aplicar la pena de multa de 0,5 U.T.M.

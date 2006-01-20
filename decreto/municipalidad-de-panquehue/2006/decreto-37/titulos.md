@@ -1,0 +1,1 @@
+1º.- Refúndase y modifíquese las ordenanzas municipales sobre cobro del Servicio Domiciliario de Aseo, aprobadas por decretos alcaldicios Nºs 08-97, y 1.181-97, como luego se indica el texto refundido:
