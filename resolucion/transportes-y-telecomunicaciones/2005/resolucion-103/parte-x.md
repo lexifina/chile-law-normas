@@ -1,0 +1,1 @@
+Apruébanse las modificaciones a las Bases Técnicas y Administrativas y las Aclaraciones y Respuestas a las Consultas efectuadas en el proceso de "Licitación de vías del Gran Valparaíso a servicios urbanos de transporte público remunerado de pasajeros prestado con buses y/o trolebuses".
