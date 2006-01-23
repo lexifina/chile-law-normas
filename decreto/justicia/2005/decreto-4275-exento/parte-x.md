@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de La Higuera", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de julio, 25 de noviembre de 2004 y 26 de septiembre de 2005, otorgadas ante los Notarios Públicos de La Serena, don Jaime Morandé Miranda, la primera, don Raúl Salamanca Carvajal, la segunda, y don Oscar Fernández Mora, la última.
