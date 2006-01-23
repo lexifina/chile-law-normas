@@ -1,0 +1,4 @@
+IDENTIFICA PROPIEDADES CORRESPONDIENTES A SEDES MATRICES AFECTAS A IMPUESTO TERRITORIAL
+Núm. 1.187.- Santiago, 27 de octubre de 2005.- Vistos: El artículo 32 Nº 6 de la Constitución Política de la República de Chile; el artículo 3º de la ley Nº 20.033; el artículo 2º de la ley Nº 17.235, sobre Impuesto Territorial, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 1, de 1998, del Ministerio de Hacienda, y el número 1) de la letra A) del Párrafo I de su Cuadro Anexo;
+Considerando: Que conforme a lo dispuesto por el artículo 3º de la ley Nº 20.033, deben identificarse aquellos inmuebles de propiedad fiscal, correspondientes a las sedes matrices de los organismos señalados en el número 1) de la letra A) del Párrafo I del Cuadro Anexo de la ley Nº 17.235.
+Decreto:
