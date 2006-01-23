@@ -1,0 +1,7 @@
+REALIZA SEGUNDA ADJUDICACION DE APORTE SUPLEMENTARIO POR COSTO DE CAPITAL ADICIONAL PARA PROYECTOS DE INFRAESTRUCTURA PRESENTADOS AL OCTAVO CONCURSO PUBLICO (N°1/2004) DEL MINISTERIO DE EDUCACION, EN EL MARCO DE LA LEY N°19.532
+Núm. 444 exenta.- Santiago, 18 de enero de 2006.- Considerando:
+Que, en el marco de la Ley N°19.532 que Crea el Régimen de Jornada Escolar Completa Diurna y Dicta Normas para su Aplicación, el Ministerio de Educación llamó al Octavo Concurso Público (N°1/2004) sobre proyectos de infraestructura para que establecimientos educacionales regidos por el Decreto con Fuerza de Ley N°2, de Educación, de 1998, optaran al aporte suplementario por costo de capital adicional;
+Que, se efectuó la segunda evaluación y, en base a ello, se realizó la segunda selección de proyectos de infraestructura, como asimismo, se resolvió sobre los reclamos presentados por aquellos establecimientos educacionales que no resultaron preseleccionados, todo ello conforme a las bases que rigen el concurso, la Ley N°19.532 y su Reglamento;
+Que, dado lo anterior, corresponde adjudicar el aporte suplementario por costo de capital adicional a los proyectos que en definitiva han sido seleccionados;
+y, Lo dispuesto en la Ley N°18.956; Ley N°19.532; Ley N° 20.083; Decreto Supremo de Educación N°755, de 1997; Resolución de Educación N° 287, de 2004; y, Resolución N°520, de 1996 y sus modificaciones, de la Contraloría General de la República,
+Resuelvo:
