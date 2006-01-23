@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DE LABORATORIOS PRIVADOS DE SALUD PUBLICA DE CARACTERIZACION DE RESIDUOS PELIGROSOS
+Núm. 173.- Santiago, 5 de agosto de 2005.- Visto: Lo dispuesto en los artículos 1º, 2º, 3º, 43, 45, 46 y en el Libro Décimo del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud; en los artículos 5º y 20 del decreto supremo Nº 148 de 2003, del Ministerio de Salud; en los artículos 4º, 6º, 14, 14B número 2, 35, 37 letra a) del decreto ley Nº 2.763 de 1979; y las facultades que me confiere el artículo 32 Nº 8 de la Constitución Política de la República, y
+Considerando: La necesidad de contar con laboratorios autorizados que emitan informes sobre caracterización de residuos peligrosos que resulten confiables para la autoridad sanitaria y sirvan de fundamento eficaz para la adopción de medidas tendientes al control de los riesgos asociados al manejo de éstos,
+Decreto:
+Apruébase el siguiente Reglamento de Laboratorios Privados de Salud Pública de Caracterización de Residuos Peligrosos:
