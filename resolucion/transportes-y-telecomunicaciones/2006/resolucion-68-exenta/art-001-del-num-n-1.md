@@ -1,0 +1,1 @@
+Artículo 1° El servicio de encomienda estándar consiste en la admisión, clasificación, transporte y distribución de encomiendas, con estándares de distribución de 3 a 8 días hábiles para el servicio terrestre y 3 a 4 días hábiles para el servicio aéreo, que permite a personas naturales o jurídicas intercambiar este tipo de envíos.
