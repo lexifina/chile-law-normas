@@ -1,0 +1,1 @@
+Rectifícase el decreto exento de Justicia Nº 3.700, de 28 de noviembre de 2005, que concedió personalidad jurídica a la entidad denominada "Fundación Echo", en el sentido que su domicilio corresponde a la Provincia de Isla de Pascua, Quinta Región de Valparaíso, y no el indicado en dicho decreto.
