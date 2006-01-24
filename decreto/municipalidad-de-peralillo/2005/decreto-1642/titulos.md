@@ -1,0 +1,1 @@
+1.- Apruébase las modificaciones de la Ordenanza Local sobre cobro de Servicio de Aseo, aprobada por decreto alcaldicio Nº 692, del 21 de junio de 1996, cuyas innovaciones se detallan en los siguientes artículos:
