@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Monte Alianza", con domicilio en la provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de enero, 26 de octubre y 28 de noviembre de 2005, otorgadas en la Notaría Pública de Santiago de doña Antonieta Mendoza Escalas.
