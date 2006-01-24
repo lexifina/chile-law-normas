@@ -1,0 +1,3 @@
+1.- Apruébase la solicitud de disolución y cancélase la personalidad jurídica concedida a la institución denominada "Corporación Cristiana y Filosófica Umbanda", que podrá usar el nombre "UMBANDA", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 1.031, de fecha 31 de octubre de 2000, con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Se dispondrá de los bienes y patrimonio de la entidad de acuerdo con lo dispuesto en el artículo 561 del Código Civil.
+3.- La entrega de los bienes se hará por la Intendencia de la Región Metropolitana, bajo inventario valorado que se levantará en acta triplicada, debiendo remitirse copia de dicho inventario al Ministerio de Justicia.
