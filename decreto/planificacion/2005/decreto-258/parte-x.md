@@ -1,0 +1,1 @@
+Modifícase el decreto supremo Nº 168, del 2004, del Ministerio de Planificación, en el sentido de agregar en su Nº 1º de la parte dispositiva, luego de la mención Lumaco y seguido de una coma, la siguiente frase: "la parte Norte de la comuna de Nueva Imperial y".
