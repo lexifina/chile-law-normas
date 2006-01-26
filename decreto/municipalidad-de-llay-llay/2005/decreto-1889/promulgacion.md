@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase la presente Ordenanza a las Direcciones y Departamentos Municipales, sin perjuicio de quedar en la Secretaría Municipal a disposición para conocimiento público y archívese.- Mario Marillanca Ramírez, Alcalde.- Luis Edgard Soto Soto, Secretario Municipal.
