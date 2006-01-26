@@ -1,0 +1,1 @@
+Apruébase el siguiente texto en sus 62 artículos de la "Ordenanza Municipal sobre Medio Ambiente, Extracción y Disposición Final de Residuos Domiciliarios y Condiciones Generales para Determinar Tarifas de Aseo, Exenciones Parciales y Totales".
