@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, otorgada a la empresa Telefónica Móvil de Chile S.A., hoy Telefónica Móviles de Chile S.A., RUT Nº96.786.140-5, con domicilio en Avenida El Bosque Sur Nº90, piso 13, comuna de Las Condes, Región Metropolitana, concesionaria de Servicio Público de Telefonía Móvil Celular en la banda de 800 MHz, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar las coordenadas geográficas de las siguientes estaciones base, quedando como se indica a continuación:
+NOTA: VER D.O. 28.01.2006, PAGINA 21
+Las demás características se mantienen inalterables, de acuerdo a lo autorizado en los mencionados decretos supremos.
+2. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
