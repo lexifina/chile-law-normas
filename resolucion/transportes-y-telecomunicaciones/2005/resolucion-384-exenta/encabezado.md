@@ -1,0 +1,7 @@
+FIJA FECHAS Y CONDICIONES PARA EXIGENCIA DE TERMINAL DE VEHICULOS DE LOS SERVICIOS DE LOCOMOCION COLECTIVA URBANA EN REGION DEL MAULE
+Núm. 384 exenta.- Talca, 1 de septiembre de 2005.- Vistos: El decreto supremo Nº 212/1992, del Ministerio de Transportes y Telecomunicaciones y sus modificaciones, en especial las introducidas por los D.S. Nº 176/2004 y Nº 132/2005; el decreto supremo Nº 47/1992, del Ministerio de Vivienda y Urbanismo y la resolución Nº 52/2004, que delega facultades a los Secretarios Regionales Ministeriales de Transportes y Telecomunicaciones, del Ministerio de Transportes y Telecomunicaciones.
+Considerando:
+Que, se requiere determinar el tipo de terminal de los servicios de locomoción colectiva urbana con el que contará la región, como también la fecha de inicio en que será exigible.
+Que, en conformidad a lo dispuesto en el inciso primero del artículo 45º del D.S. Nº 212/92, citado en el visto, "La cantidad y tipos de terminales, así como el plazo en que éstos serán exigibles, serán determinados por resolución del Ministerio de Transportes y Telecomunicaciones para cada región, pudiendo hacer distinción por tipo o modalidad de servicio, tipo de vehículos con que éstos se presten o ciudades en las que operen".
+Que, es fundamental en la gestión del sistema de transporte público impulsar la implementación de recintos con determinado nivel de exigencia y funcionalidad desde donde se inicien y/o finalicen los servicios de locomoción colectiva urbana,
+Resuelvo:
