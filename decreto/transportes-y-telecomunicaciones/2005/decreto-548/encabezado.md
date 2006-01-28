@@ -1,0 +1,4 @@
+DESIGNA SUBROGANCIAS DEL SEÑOR SUBSECRETARIO DE TELECOMUNICACIONES
+Núm. 548.- Santiago, 28 de dicienbre de 2005.- Visto: Lo dispuesto por el artículo 32, Nºs. 9 y 12 de la Constitución Política de la República de Chile; el artículo 81 del DFL (H) Nº29, de fecha 16/03/2005, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834, de 1989, sobre Estatuto Administrativo; la resolución Nº 55, de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución Nº 520, de 1996, ambas de la Contraloría General de la República; decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; decreto Nº 29, de 21.01.2005, del Ministerio de Transportes y Telecomunicaciones, y
+Considerando: Que es necesario modificar la actual subrogancia del Sr. Subsecretario de Telecomunicaciones en caso de ausencia o impedimento transitorio del Titular, para una adecuada agilización del Servicio,
+Decreto:
