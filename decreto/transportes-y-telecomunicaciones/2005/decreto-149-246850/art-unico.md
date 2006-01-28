@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto supremo Nº 80, de 2004, del Ministerio de Transportes y Telecomunicaciones, en lo siguiente:
+- Modifícase en el artículo 2º del título V, Disposiciones Transitorias, la expresión "La antigüedad máxima establecida para los vehículos en el artículo 17º será aplicable a partir del 1 de enero del año 2006." por la siguiente "La antigüedad máxima establecida en el artículo 17º, cuando se trate de buses, será aplicable a partir del 30 de septiembre de 2006".
