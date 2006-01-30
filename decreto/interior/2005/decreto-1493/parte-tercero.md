@@ -1,0 +1,2 @@
+Artículo tercero: La ayuda especificada en el artículo primero será enviada, a la brevedad, en el vuelo comercial Lan Chile Cargo hacia la ciudad de Tegucigalpa.
+El costo de traslado de la ayuda indicada, que asciende a la suma de $4.464.919 (cuatro millones cuatrocientos sesenta y cuatro mil novecientos diecinueve pesos), será asumido por el Ministerio del Interior, con cargo al ítem 05.01.01.24.03.002, "Para atender situaciones de emergencia", del presupuesto de la Secretaría y Administración General para el año 2005.
