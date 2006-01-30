@@ -1,0 +1,1 @@
+Artículo transitorio.- La Garantía Explícita de Calidad será exigible cuando entren en vigencia los sistemas de certificación, acreditación y registro de la Superintendencia de Salud, conforme a lo dispuesto en la ley N° 19.937.
