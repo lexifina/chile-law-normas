@@ -53,6 +53,9 @@ E-Am5 E: edificación A: aislada m: media 5
 E-Am6 E: edificación A: aislada m: media 6
 E-Aa1 E: edificación A: aislada a: alta 1
 E-Aa2 E: edificación A: aislada a: alta 2
+E-Ae3 E: edificación A: aislada e: especial 3
+E-Ae4 E: e especial aislada ma: media
+alta 4
 E-e2 E: e especial aislada 2
 E-e3 E: e especial aislada 3
 E-e4 E: e especial aislada 4
@@ -60,4 +63,4 @@ E-e5 E: e especial aislada 5
 E-e6 E: e especial aislada 6
 E-e7 E: e especial aislada 7
 Zonas de Usos del Suelo
-VER D.O DE 30.12.1999
+VER DIARIO OFICIAL DE 30.12.1999.
