@@ -1,0 +1,4 @@
+Artículo segundo: La ayuda referida provendrá de los stocks de elementos de socorro que mantiene la Oficina Nacional de Emergencia del Ministerio del Interior y la Central Abastecimiento Sistema Nacional de Salud del Ministerio de Salud, entidades a las que se faculta para efectuar la donación antes indicada.
+La reposición del costo de las especies señaladas en el artículo anterior se realizará en los términos que se señalan a continuación:
+a) El Ministerio de Relaciones Exteriores financiará las especies proporcionadas por la Oficina Nacional de Emergencia, valorizadas en la suma de $4.000.000 (cuatro millones de pesos), IVA incluido.
+b) El Ministerio de Salud financiará el aporte en medicamentos de la Central Abastecimiento Sistema Nacional de Salud, que se detalla en anexo, valorizado en un monto de $10.154.770 (diez millones ciento cincuenta y cuatro mil setecientos setenta pesos), IVA incluido.
