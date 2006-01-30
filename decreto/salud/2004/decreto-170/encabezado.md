@@ -11,5 +11,13 @@ cambios de la sociedad;
 c) Corregir las inequidades en salud, y
 d) Proveer servicios acordes con las expectativas
 de la población.
-- Que se hace necesario resguardar las condiciones de acceso, la cobertura financiera y la oportunidad, con que deben ser cubiertas las prestaciones asociadas a la atención de las enfermedades que causan la mayor cantidad de muertes en el país o que generan mayor cantidad de años de vida perdidos, y que cuentan con tratamientos efectivos para su atención.
+- Que se hace necesario resguardar las
+condiciones de acceso, la cobertura financiera
+y la oportunidad, con que deben ser cubiertas
+las prestaciones asociadas a la atención de
+las enfermedades que causan la mayor cantidad
+de muertes en el país o que generan mayor
+cantidad de años de vida perdidos, y que
+cuentan con tratamientos efectivos para su
+atención.
 Decreto :
