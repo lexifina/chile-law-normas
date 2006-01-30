@@ -220,3 +220,111 @@ Dentro de esta área los proyectos que no sean de densificación se regirán por
 VER DIARIO OFICIAL DE 23.04.2003, PAGINA 5.
 . El área libre deberá ubicarse a nivel del terreno natural o en otros planos de nivel siempre que ellos estén física y directamente comunicados con el área libre a nivel del terreno.
 . Los subterráneos podrán ocupar hasta un 80% del terreno.
+s.- Area de Edificación Aislada especial Nº 3, E-Ae3, Sector Colegio Saint George
+Esta Area comprende el terreno delimitado por Av. Costanera Norte Santa María (M60), Vía Morada (C10) (tramo ex Américo Vespucio), Vía Morada (C10) y Av. Luis Carrera Norte, el que configura el polígono A-B-C-D-E-F-G-H-A graficado en el Plano MR-11-01.
+El Area E-Ee3, Sector Colegio Saint George estará dividida en los Subsectores 1 (polígono DE-F-J-D), 2 (polígono B-C-D-J-F-G-I-B), y 3 (polígono A-B-I-G-H-A), todos ellos graficados en el Plano MR-11-02.
+Las condiciones de Edificación dentro de esta Area son las siguientes:
+Subsector 1 (polígono D-E-F-J-D):
+VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
+El área libre deberá ubicarse a nivel del terreno natural.
+Los subterráneos podrán ocupar hasta el 20% del terreno Subsector 2 (polígono B-C-D-J-F-G-I-B):
+VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
+Los subterráneos podrán ocupar hasta el 30% del terreno.
+El 35% del nivel del terreno natural deberá ser área verde.
+Subsector 3 (polígono A-B-I-G-H-A):
+VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
+Los subterráneos podrán ocupar hasta el 50 % del terreno.
+El 22% del nivel de terreno natural deberá ser área verde.
+En los Subsectores 2 y 3, en tanto su dotación de infraestructura vial permanezca en las condiciones existentes al 612103, la constructibilidad total permitida en cada sector será sólo de un 10% de la indicada en los Cuadros precedentes. Para los proyectos cuya ejecución implique exceder dicho porcentaje, será requisito el que se encuentre construida la infraestructura vial y sanitaria de Av. Lo Recabarren (C20) entre Vía Morada (tramo ex A. Vespucio)(C10) y la futura Diagonal Saint George, así como la de dicha futura Diagonal y la de su prolongación en la calle lateral al poniente del futuro Puente Luis Carrera, hasta Costanera Norte Río Mapocho Av. Santa María (M60).
+Una vez que a la existencia física de la infraestructura señalada en el inciso anterior se haya agregado la ejecución del Puente Luis Carrera, en los Subsectores 2 y 3 se permitirá proyectos de mayor densidad según los índices que se indican en los siguientes Cuadros.
+Subsector 2 (polígono B-C-D-J-F-G-I-B):
+VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
+El área libre deberá ubicarse a nivel del terreno natural, o en otros planos de nivel que estén directamente comunicados con el área libre a nivel del terreno.
+Los subterráneos podrán ocupar hasta el 40 % del terreno.
+En primer piso no se autoriza la construcción de departamentos de uso residencial.
+Subsector 3 (polígono A-B-I-G-H-A):
+VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
+El área libre deberá ubicarse a nivel del terreno natural, o en otros planos de nivel que estén directamente comunicados con el área libre a nivel del terreno.
+Los subterráneos podrán ocupar hasta el 50 % del terreno.
+En primer piso no se autoriza la construcción de departamentos de uso residencial.
+Todas las edificaciones del Area de Edificación Aislada especial Nº 3, E-Ae3, deberán atenerse a lo indicado en las Normas Generales de Edificación de la Ordenanza Local en todos sus artículos.
+t.- Area E-Ae 4: Edificación Aislada especial Nº 4, Loteos Santa Teresa y El Portezuelo
+1.- Esta Area comprende los terrenos delimitados
+por el polígono A-B-C-D-E-FG-H-I-J-K-L-M-N-Ñ-
+O-P-Q-R-S-T-U-V-W-X-Y-Z-A1-B1-C1-A, graficado
+en el Plano MR-13-02 y detallado en el Plano
+MR-13-07.
+VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 32.
+Notas:
+. Esta norma puede usarse solo para edificios de uso residencial.
+. La ocupación de suelo para subterráneos podrá llegar hasta el 20% de la superficie del terreno.
+. Las cubiertas deberán tratarse con materiales no reflectantes
+2.- En esta área se permitirá proyectos de
+densificación según los sectores que se
+detallan más adelante, los que deberán cumplir
+con las Normas Generales de Edificación
+señaladas en esta Ordenanza para los sectores
+de Edificación Media y Alta y con las
+disposiciones de la Ordenanza General de
+Urbanismo y Construcciones que le sean
+aplicables.
+3.- En esta área se establecen los siguientes
+sectores:
+Sector 1
+Sector 2
+Sector 3
+3.1 Sector 1 (Polígono A-B-C-D-E-F-G-D1-E1-F1-X-Y-
+Z-A1-B1-C1-A del Plano MR-13-07)
+VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 32.
+Notas:
+. El área libre deberá ubicarse a nivel del terreno natural o en otros planos que estén directamente comunicados con el área libre a nivel del terreno.
+. No se admitirá situar departamentos de uso residencial en el primer piso en edificios de más de seis pisos de altura.
+. La ocupación de suelo para subterráneos podrá llegar hasta el 60% de la superficie del terreno.
+. Las cubiertas deberán tratarse con materiales no reflectantes.
+. Se deberá dar cumplimiento a lo establecido en el artículo 3.3.2.3 del PRMS para los terrenos en pendiente.
+. Deberá respetarse las franjas de protección de cauces artificiales, de acuerdo al art. 8.2.1.1 del PRMS
+3.2 Sector 2 (Polígono H-I-J-K-L-M-N-Ñ-O-P-Q-
+R-S-T-U-V-W-X-F1-G1-H1-I1-H del Plano MR-13-
+07)
+VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 32.
+Notas:
+. El área libre deberá ubicarse a nivel del terreno natural o en otros planos que estén directamente comunicados con el área libre a nivel del terreno.
+. No se admitirá situar departamentos de uso residencial en el primer piso en edificios de más de seis pisos de altura.
+. La ocupación de suelo para subterráneos podrá llegar hasta el 60% de la superficie del terreno.
+. Las cubiertas deberán tratarse con materiales no reflectantes.
+. Se deberá dar cumplimiento a lo establecido en el artículo 3.3.2.3 del PRMS para los terrenos en pendiente.
+. Deberá respetarse las franjas de protección de cauces artificiales, de acuerdo al art. 8.2.1.1 del PRMS.
+3.3. Sector 3: (Polígono G-H-I1-H1-G1-F1-E1-D1-G
+del Plano MR-13-07)
+Este sector posee distintas condiciones de edificación dependiendo de los Usos de Suelo a que se opte.
+3.3.1 Para los usos Residencial y Equipamiento de
+la clase Servicios, se deberá utilizar la
+siguiente tabla:
+VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 32.
+Notas:
+. El área libre deberá ubicarse a nivel del terreno natural o en otros planos que estén directamente comunicados con el área libre a nivel del terreno y siempre que la diferencia de altura con éste no exceda de un piso.
+. No se admitirá situar departamentos de uso residencial en el primer piso, salvo en edificios de cuatro o menos pisos de altura.
+. La ocupación de suelo para subterráneos podrá llegar hasta el 60% de la superficie del terreno.
+. Las cubiertas deberán tratarse con materiales no reflectantes.
+3.3.2 Para los usos de Equipamiento permitidos
+(incluido o no la clase Servicios), se deberá
+utilizar la siguiente tabla:
+VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 33.
+Notas:
+(1) En este sector se establecen algunos
+distanciamientos a medianeros especiales, según plano MR-13-08.
+. Para la aprobación de proyectos destinados al Uso de Suelo de Equipamiento (excepto Servicios) en cualquiera de los dos Subsectores o parte de ellos, será condición previa que se construya o garantice una solución vial segregada de acceso al Sector 3, desde y hacia la Costanera Norte Av. Santa María.
+. Se deberá proponer una solución vial técnica y económicamente factible para materializar un acceso directo desde la lateral oriente-poniente a Costanera Norte en el sector.
+Se establecen distanciamientos a medianeros especiales especificados en el plano MR-13-08, con destino exclusivamente vial o de Area verde, que separe el sector 3 de los Sectores 1 y 2, y que separe los subsectores 1 y 2 entre sí. Esta superficie será destinada a uso público (5.400 m2 para el Subsector 1 y 8.800 m2 para el Subsector 2), y no podrá ser disminuida, debiendo destinarse todo remanente a Area Verde. Los subsectores 1 y 2 podrán realizar, en estos espacios reservados, la parte de vialidad que los circunda independientes entre sí, pero si lo hacen ambos a la vez, puede no materializarse los distanciamientos especiales determinados en el mismo plano entre los subsectores 1 y 2.
+. Sobre estos espacios reservados, deberá constituirse una servidumbre de libre tránsito público en favor de la Municipalidad de Vitacura, válida en tanto exista edificación destinada al Uso de Suelo de Equipamiento en el Sector.
+. La superficie máxima a construir en este Sector 3 es de 100.000 m2, incluyendo los aumentos en constructibilidad que provengan de la fusión de predios, del Conjunto Armónico u otros.
+. La superficie total destinada a Equipamiento en el Sector 3 (excluido Servicios), no puede exceder los 60.000 m2, incluyendo tanto el Equipamiento construido en subterráneo como los aumentos de constructibilidad que provengan de la fusión de predios, del Conjunto Armónico u otros. Esta superficie autorizada se repartirá proporcionalmente al área de cada predio, permitiendo concentrarla en un predio ocupando el total de su Coeficiente de Constructibilidad, mediante la renuncia de un propietario en favor de otro a través de escritura pública inscrita.
+. El Equipamiento, excluido Servicios, no podrá superar los tres primeros pisos de altura.
+. La Ocupación de Suelo para subterráneos podrá llegar hasta el 60% de la superficie del terreno.
+Sólo podrá destinarse a Equipamiento el primer nivel de subterráneo con un límite del 40% de la superficie del terreno, El resto de los subterráneos serán destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
+. El área libre deberá ubicarse a nivel del terreno natural o en otros planos que estén directamente comunicados con el área libre a nivel del terreno y siempre que la diferencia de altura con éste no exceda de un piso.
+. Las cubiertas del equipamiento deberán ser proyectadas como quinta fachada y deberán optar entre las siguientes posibilidades: Terrazas abiertas que permitan acceso de público, terrazas impermeables cubiertas con gravilla fina que permitan una cierta utilización pública, terraza-jardín, con una adecuada solución de impermeabilización y dotación de vegetación auto regante, piscina y/o lucarnas de vidrio transparente. No se admitirá cubiertas tipo shed industriales.
+. En las fachadas deberán predominar materiales de tipo rugoso opaco (piedra, ladrillo, hormigón visto o similar). Los elementos reflectantes deberán contemplar dispositivos que atenúen el encandilamiento (parrones, quebrasoles, pantallas vegetales, etc.).
+. Los edificios de 4 o más pisos, que formen parte de un conjunto arquitectónico, deberán constituirse como cuerpos independientes, evitando de esta manera situar la torre sobre la placa.
+. Se permite ocupar sólo un 5% del nivel natural de terreno para estacionamiento.
+. La carga y descarga de productos deberá desarrollarse en un recinto interior cerrado y techado.
