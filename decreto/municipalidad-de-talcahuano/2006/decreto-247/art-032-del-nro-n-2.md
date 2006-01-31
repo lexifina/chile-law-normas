@@ -1,0 +1,2 @@
+ARTICULO 32.- Se permiten cuerpos salientes, según lo establecido para cada zona en el Artículo 42 de la presente Ordenanza. Se podrán ubicar sobre antejardines, medidos a partir de la línea de edificación, y también sobre el espacio público, medidos a partir de la línea oficial, en este último caso se exige una altura mínima libre de 3 m. a partir del nivel de acera.
+Se permitirán los cuerpos salientes siempre que no afecten las fajas de protección de las líneas de distribución eléctricas en media y alta tensión.

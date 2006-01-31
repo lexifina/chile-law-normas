@@ -1,0 +1,1 @@
+ARTICULO 11.- Las modificaciones y las enmiendas al Plan Regulador Comunal, se regirán de acuerdo a lo establecido en el Artículo 45 de la Ley General de Urbanismo y Construcciones; y en lo pertinente a lo que indica su Ordenanza.
