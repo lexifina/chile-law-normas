@@ -1,0 +1,2 @@
+1. Apruébanse las modificaciones de contrato de fecha 24 de noviembre de 2005, suscritas entre el Ministro de Transportes y Telecomunicaciones y los concesionarios del proceso de Licitación de Uso de Vías de la Ciudad de Rancagua para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Prestados con Buses.
+2.- Las referidas modificaciones se entenderán incorporadas a los contratos de concesión respectivos, los que se mantendrán vigentes en todo lo no modificado.
