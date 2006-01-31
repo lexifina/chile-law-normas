@@ -1,0 +1,2 @@
+ARTICULO 37.- La infraestructura de Terminales de Transporte Terrestre de pasajeros o rodoviarios de locomoción colectiva urbana e interurbana, sólo se podrán instalar en las zonas indicadas en Artículo 42 de la presente Ordenanza; en predios que cumplan con los requisitos mínimos de infraestructura física que señala la Ordenanza General de Urbanismo y Construcciones.
+La Infraestructura de Terminales de Transporte Terrestre de carga marítimo, rodoviario, ferroviario y aéreo, no se permitirán en las zonas con uso de suelo residencial.

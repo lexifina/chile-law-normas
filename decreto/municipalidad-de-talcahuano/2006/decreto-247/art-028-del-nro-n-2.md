@@ -1,0 +1,1 @@
+ARTICULO 28.- Sin perjuicio de lo establecido en la Ordenanza General de Urbanismo y Construcciones, en especial por el Artículo 2.6.2. sobre adosamientos, estos se regirán por lo establecido en el Artículo 42 de la presente Ordenanza.
