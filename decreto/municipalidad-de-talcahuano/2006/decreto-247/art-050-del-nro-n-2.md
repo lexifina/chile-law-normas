@@ -1,0 +1,1 @@
+ARTICULO 50.- Los proyectos que se emplacen en el área urbana y que operen bajo alguna de las condiciones que se indican en la Ordenanza General de Urbanismo y Construcciones, deberán ser objeto de un Estudio de Impacto sobre el Sistema de Transporte Urbano aprobado por la autoridad respectiva, y elaborado por un profesional especialista.

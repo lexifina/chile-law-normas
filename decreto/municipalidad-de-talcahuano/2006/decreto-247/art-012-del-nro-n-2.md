@@ -1,0 +1,1 @@
+ARTICULO 12.- La aprobación de proyectos de subdivisión, loteo y apertura de vías, se regirá por las disposiciones establecidas en el Artículo 42 de la presente Ordenanza; y demás disposiciones atingentes a la materia que indica la Ley General de Urbanismo y Construcciones y su Ordenanza.

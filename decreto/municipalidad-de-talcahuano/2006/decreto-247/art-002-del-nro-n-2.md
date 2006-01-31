@@ -1,0 +1,1 @@
+ARTICULO 2.- El área territorial reglamentada por el presente Plan Regulador Comunal de Talcahuano está definida por el límite urbano comunal, que corresponde a la línea poligonal cerrada entre los puntos 1 al 15 y 1, y entre los puntos 16 al 21 y 16, cuya descripción de puntos y tramos se describen en el Artículo 6 de esta Ordenanza, y es graficado en el Plano.
