@@ -1,0 +1,3 @@
+ARTICULO 29.- Los cierros exteriores definitivos, que se construyan en el área territorial normada por el presente Plan Regulador, deberán tener una altura máxima de 2,00 m. y un porcentaje mínimo de transparencia de un 50%.
+Los cierros exteriores provisorios en sitios eriazos, que se construyan en el área territorial normada por el presente Plan regulador, deberán tener una altura máxima de 2,00 m. y ser transparentes, u opacos previo acuerdo entre Dirección de Obras y Propietario.
+No obstante lo señalado, se permitirá a los Proyectistas, proposiciones de cierros, conforme a la imagen de conjuntos urbanos deseada, o de normas internacionales ratificadas por el Estado de Chile.

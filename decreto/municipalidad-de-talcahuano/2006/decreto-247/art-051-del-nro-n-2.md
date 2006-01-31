@@ -1,0 +1,1 @@
+ARTICULO 51.- De los resultados del Estudio de Impacto sobre el Sistema de Transporte Urbano, la Dirección de Obras Municipales, establecerá las adecuaciones que el propietario deberá efectuar en la vialidad afectada por el proyecto, cuyo cumplimiento se hará exigible a la recepción definitiva de la edificación.
