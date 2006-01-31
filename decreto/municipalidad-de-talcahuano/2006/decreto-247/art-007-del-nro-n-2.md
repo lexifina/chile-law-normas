@@ -1,0 +1,1 @@
+ARTICULO 7.- En lo que respecta al significado de los términos utilizados en la presente Ordenanza Local se estará a lo dispuesto en la Ordenanza General de Urbanismo y Construcciones, en particular por el Artículo 1.1.2.

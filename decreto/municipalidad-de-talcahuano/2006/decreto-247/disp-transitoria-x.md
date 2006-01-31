@@ -1,0 +1,1 @@
+Artículo Transitorio: Las solicitudes de Permisos que, contando con todos sus antecedentes hubieren ingresados a la Dirección de Obras Municipales, antes de la publicación del presente Decreto Alcaldicio que promulga el Plan Regulador Comunal de Talcahuano, se tramitarán conforme al Plan Regulador Comunal vigente a la fecha de ingreso de las solicitudes de Permisos.

@@ -1,0 +1,1 @@
+ARTICULO 22.- Los proyectos de edificaciones complementarias, que se emplacen en el Área de Protección; deberán cumplir con las Ordenanzas Locales de la Municipalidad de Talcahuano y contar con la aprobación del Director de Obras Municipales.

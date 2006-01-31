@@ -1,0 +1,1 @@
+ARTICULO 3.- Todas aquellas materias atingentes al desarrollo urbano que no estuvieran normadas por las disposiciones de la presente Ordenanza, deberán regirse por lo establecido en la Ley General y Ordenanza General de Urbanismo y Construcciones y demás disposiciones legales y reglamentarias sobre la materia y por el Plan Regulador Metropolitano de Concepción.
