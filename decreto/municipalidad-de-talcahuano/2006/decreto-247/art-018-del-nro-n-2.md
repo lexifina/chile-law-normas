@@ -1,0 +1,7 @@
+ARTICULO 18.- Las Instalaciones Radiactivas definidas en Ley N° 18.320/84 de Seguridad nuclear, título II, N° 10; y en D.L. N° 133/84; se clasifican en tres categorías, las que requerirán autorización expresa para su instalación y funcionamiento de los organismos competentes, según su categoría:
+* Primera categoría: Quedan comprendidas las instalaciones de aceleradores de partículas, plantas de irradiación, laboratorios de alta radiotoxicidad, radioterapia y roentgenterapia profunda, gammagrafía y radiografía industrial.
+Estas instalaciones deberán ser autorizadas por la Comisión Chilena de Energía Nuclear, para todo el país.
+* Segunda categoría: Quedan comprendidas las instalaciones de laboratorios de baja radiotoxicidad, rayos X para diagnóstico médico o
+dental, radioterapia y roentgenterapia superficial.
+Estas instalaciones deberán ser autorizadas por el Servicio de Salud Talcahuano.
+* Tercera categoría: Quedan comprendidas las instalaciones de equipos de fuentes selladas de uso industrial, tales como: pesómetros, densitómetros, medidores de flujo y de nivel, detectores de humo, medidores de espesor, etc. Así mismo se incluyen en esta categoría las fuentes patrones, estimuladores cardíacos, radioisótopos, marcadores o simuladores de uso médico, equipos de rayos X para control de equipajes, correspondencia y difractómetros. Estas instalaciones deberán ser autorizadas por el Servicio de Salud Talcahuano.

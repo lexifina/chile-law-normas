@@ -1,0 +1,3 @@
+ARTICULO 23.- Las antenas con sus soportes y elementos rígidos con sus elementos adicionales de acuerdo a lo establecido en la Ordenanza General de Urbanismo y Construcciones, se entenderán complementarias a los usos de suelo residencial, equipamiento, actividades productivas, infraestructura y área verde.
+En el uso Espacio Público no se podrán localizar antenas con sus soportes y elementos rígidos con sus elementos adicionales.
+Será responsabilidad del interesado dar aviso, previo a ejecutar las instalaciones, a la Dirección de Obras Municipales; adjuntando los planos y aprobaciones correspondientes del Ministerio de Transportes y Telecomunicaciones, y de la Dirección General de Aeronáutica Civil.
