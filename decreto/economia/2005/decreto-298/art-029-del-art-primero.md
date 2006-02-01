@@ -1,0 +1,1 @@
+Artículo 29°.- Las infracciones al presente reglamento serán sancionadas de acuerdo a lo dispuesto en la ley 18. 410 y en el decreto supremo Nº 119 de 1989 del Ministerio de Economía, Fomento y Reconstrucción.
