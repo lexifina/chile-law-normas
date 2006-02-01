@@ -1,0 +1,1 @@
+Artículo 1°.- El presente reglamento tiene por objeto establecer los procedimientos para la certificación de seguridad y calidad de los productos eléctricos y de combustibles, en adelante "productos", previo a su comercialización en el país, como asimismo normar la autorización de los organismos de certificación, organismos de inspección y laboratorios de ensayos.
