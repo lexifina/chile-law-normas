@@ -1,0 +1,6 @@
+1º Procédase a expropiar parte del inmueble ubicado en pasaje Quillota Nº321, rol de avalúo Nº335-10, de la comuna de Antofagasta, de dominio de don Héctor Rafael Godoy Cortés y de don Toribio Enrique Cortez Cortez.
+La parte del inmueble que se ordena expropiar tiene una superficie aproximada de 208 metros cuadrados que se individualiza en el Plano E256 confeccionado por el Dpto. Técnico de Serviu II Región archivado bajo el Nº1.264, al final del Registro de Propiedad del año 2005, del Conservador de Bienes Raíces de Antofagasta.
+2º El monto provisional de la indemnización fijado en la suma de $72.126.360.- se pagará al contado con el reajuste del artículo 5º del D.L. Nº2.186, en caso de ser procedente, reajuste que deberá ser imputado presupuestariamente al momento de la materialización del pago, si ello ocurriere.
+3º El Departamento de Administración y Finanzas pondrá a disposición del Dpto. Jurídico la suma señalada precedentemente en la forma y oportunidad en que ésta lo requiera.
+4º Por razones de urgencia la presente resolución deberá tramitarse en el plazo de cinco días.
+5º Impútese el gasto que demande el cumplimiento de la presente resolución al Item 31-02-003 Código BIP 20109096-0 del Presupuesto vigente para el año 2005.
