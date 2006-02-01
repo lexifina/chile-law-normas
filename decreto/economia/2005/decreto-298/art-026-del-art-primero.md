@@ -1,0 +1,1 @@
+Artículo 26°.- En la eventualidad que un producto sea rechazado por un Organismo de Certificación autorizado, y el solicitante de dicha certificación requiriera una nueva certificación ante otro Organismo de Certificación, estará obligado a informar en su nueva solicitud de certificación del rechazo anterior, adjuntando copia del informe de rechazo a dicha solicitud.

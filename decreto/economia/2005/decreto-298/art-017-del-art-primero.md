@@ -1,0 +1,4 @@
+Artículo 17°.- Los Organismos de Certificación, además de lo establecido en el artículo anterior, deberán cumplir con las siguientes obligaciones:
+a) Abstenerse de certificar un producto en cuyo proceso de diseño haya tenido participación.
+b) Abstenerse de certificar productos fabricados o importados por personas naturales o jurídicas respecto de las cuales, cualquiera de los socios o administradores del organismo, sus cónyuges y parientes hasta el segundo grado de consanguinidad o afinidad, mantenga vínculos en calidad de gerente, director, representante, administrador o socio titular de al menos 10% de los derechos de cualquier clase de sociedad.
+Tampoco podrá prestarse el servicio de certificación a sociedades anónimas con las cuales exista relación en calidad de sociedad matriz, filial o coligada, en los términos de la ley Nº18.046.
