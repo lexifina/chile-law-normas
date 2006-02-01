@@ -1,2 +1,0 @@
-Artículo 3°.- Los Organismos de Certificación autorizados a la fecha, deberán realizar los trámites que procedan con los tenedores de Certificados de Aprobación otorgados por ellos, para que éstos, en un plazo no mayor de 90 días a contar de la fecha de publicación del presente Reglamento, se acojan a cualquiera de los Sistemas de Certificación establecidos en el artículo 53 de este Reglamento.
-En caso de incumplimiento, los tenedores de Certificados no podrán comercializar las nuevas partidas que se fabriquen o importen de los productos amparados por ellos.
