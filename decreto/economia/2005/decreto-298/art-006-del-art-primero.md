@@ -1,0 +1,1 @@
+Artículo 6°.- Cualquiera sea el origen de los productos, éstos deberán certificarse previo a su comercialización en el país, mediante alguno de los sistemas de certificación indicados en el artículo 5° del presente reglamento, conforme con los protocolos de ensayos establecidos por la Superintendencia.

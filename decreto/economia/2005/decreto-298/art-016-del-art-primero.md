@@ -1,0 +1,12 @@
+Artículo 16°.- Sin perjuicio de lo que se establezca en otras disposiciones, son obligaciones de los Organismos de Certificación, Organismos de Inspección y Laboratorios de Ensayo, autorizados por la Superintendencia, las siguientes:
+a) Emitir los certificados de aprobación, informes de rechazo, informes de inspección o de ensayos, según corresponda, de acuerdo al presente reglamento y las disposiciones complementarias que de éste emanen.
+b) Informar a la Superintendencia de la revocación de su Certificado de Acreditación, en un plazo no superior a 10 días hábiles, a contar de la fecha en que tomó conocimiento del hecho.
+c) Comunicar a la Superintendencia, el cese de la vigencia de dicho Certificado, treinta días antes de su vencimiento.
+d) Disponer de un archivo permanente de los certificados de aprobación, informes de rechazos, informes de inspección o de ensayos, emitidos por ellos. Dichos documentos deberán permanecer en custodia durante un plazo no inferior a cinco años, a contar de la fecha de su emisión.
+e) Solicitar a la Superintendencia la habilitación o cambio de profesionales competentes que firmarán certificados, informes de rechazo, informes de inspección o informes de ensayos.
+f) Mantener las condiciones necesarias para el adecuado desarrollo de las actividades para las que fue autorizado.
+g) Informar a la Superintendencia, en un plazo no superior a diez días hábiles, cualquier cambio de los antecedentes que sirvieron de base para el otorgamiento de su autorización.
+h) Remitir a la Superintendencia, en la forma y plazo que ella determine, información relacionada con solicitudes de certificación; certificados de aprobación; informes de inspección o de ensayos, e informes de rechazo, según corresponda.
+i) Informar por escrito a la Superintendencia de cualquier situación que le impida desarrollar sus actividades en forma total o parcial, dentro del plazo de 15 días hábiles, contados desde el momento en que quedó impedido de desarrollar las actividades para las cuales fue autorizado por la Superintendencia.
+j) Contar con un programa de verificaciones y calibraciones de los equipos e instrumentos y mantener al efecto un registro del cumplimiento del mismo.
+k) Los organismos de certificación deberán, además, enviar copia del Informe de Rechazo a la Superintendencia, en un plazo no superior a cinco días hábiles, a contar de la fecha de emisión del informe.
