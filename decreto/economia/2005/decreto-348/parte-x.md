@@ -1,0 +1,1 @@
+Modifícase el decreto supremo Nº 181, de 2002, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el reglamento de la ley Nº 19.799, en el sentido de agregar en su artículo 48, una nueva letra e), del siguiente tenor: "e) El Subsecretario del Interior."
