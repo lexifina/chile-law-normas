@@ -1,2 +1,0 @@
-Artículo 5°.- Los Certificados de Aprobación otorgados por la ex-Superintendencia de Servicos Eléctricos y de Gas, caducarán definitivamente en la fecha de término de su vigencia, establecida en el respectivo Certificado.
-Las nuevas partidas de los productos eléctricos que se fabriquen o importen y que en su oportunidad fueron amparados por los Certificados señalados anteriormente, para su comercialización en el país, deberán obtener un nuevo Certificado otorgado de acuerdo a las disposiciones del presente Reglamento.

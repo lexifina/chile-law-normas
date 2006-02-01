@@ -1,1 +1,0 @@
-Artículo 2°.- Los Organismos de Certificación autorizados a la fecha, deberán cumplir con todas las disposiciones del presente Reglamento en un plazo de mayor de 180 días a contar de la publicación de éste.
