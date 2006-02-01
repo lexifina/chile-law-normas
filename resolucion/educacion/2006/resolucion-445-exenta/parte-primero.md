@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica doña Ana Mireya Letelier Gajardo, RUT Nº4.751.112-7, en representación de la Agrupación de Universidades Privadas Autónomas de Chile, en reemplazo de don Daniel Ballacey Frontaura, por el período que le restaba a éste, es decir, hasta el 9 de enero de 2007.
