@@ -1,0 +1,8 @@
+Artículo 21°.- Los interesados en comercializar productos que cuenten con certificados emitidos en el extranjero, podrán optar por el Sistema Especial de Certificación, presentando ante la Superintendencia a lo menos los siguientes antecedentes:
+a) Identificación del solicitante: Nombre o razón social, Rut y domicilio. En el caso de ser persona jurídica, certificado de vigencia de la sociedad y nombre y Rut del representante legal y documento que acredita su personería.
+b) Nómina de los productos cuya certificación se pretende reconocer.
+c) Individualización del organismo de certificación que emite el certificado extranjero.
+d) Documento otorgado por un organismo de acreditación que acredite que el organismo de certificación que emite los certificados, cuenta con las competencias requeridas para certificar los productos.
+El organismo de acreditación debe ser signatario del acuerdo multilateral de reconocimiento del Foro Internacional de Acreditación (IAF: International Accreditation Forum).
+e) Copia de la norma o especificación técnica extranjera utilizada para la certificación de cada producto en particular.
+Evaluados los antecedentes y determinado que las normas o especificaciones técnicas presentadas se ajustan a las establecidas en los protocolos nacionales, la Superintendencia emitirá una Resolución en la cual se especifique la identificación del organismo emisor de los certificados extranjeros, el listado de productos autorizados a certificar y las normas o especificaciones técnicas aplicables a cada producto. Dicha Resolución será requisito esencial para la posterior emisión del certificado que establece la conformidad del lote, por parte del organismo de certificación.
