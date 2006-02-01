@@ -1,0 +1,1 @@
+Artículo 8°.- El Certificado de Aprobación sólo podrá ser otorgado por un Organismo de Certificación autorizado o reconocido por la Superintendencia, para un producto o una familia de productos determinada.

@@ -1,0 +1,1 @@
+Artículo 15°.- Evaluados los antecedentes, y cuando corresponda, la Superintendencia dictará una resolución por la cual se autoriza al interesado para actuar como Organismo de Certificación, Organismo de Inspección o Laboratorio de Ensayos, según proceda, para los productos que en ella se indiquen.

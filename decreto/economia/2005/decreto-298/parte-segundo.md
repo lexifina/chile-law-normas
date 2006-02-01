@@ -1,0 +1,1 @@
+ARTICULO SEGUNDO.- Derógase el Decreto Supremo Nº399, de 1985, del Ministerio de Economía, Fomento y Reconstrucción y sus modificaciones, como asimismo toda otra disposición que se contraponga a lo establecido en el presente reglamento.

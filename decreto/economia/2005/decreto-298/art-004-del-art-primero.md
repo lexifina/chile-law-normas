@@ -1,0 +1,46 @@
+Artículo 4°.- Para los efectos del presente reglamento, los siguientes términos, tienen el significado que a continuación se indica:
+4.1 Acreditación: Reconocimiento formal de la competencia técnica de un organismo de certificación, organismo de inspección o laboratorio de ensayo, para llevar a cabo tareas específicas que impone el presente reglamento. La acreditación se otorga como resultado de una evaluación satisfactoria y es seguida de una vigilancia regular.
+4.2 Auditoría: Proceso sistemático, independiente y documentado para obtener registros, declaraciones de hechos o cualquier otra información que sea pertinente para verificar el cumplimiento de políticas, procedimientos o requisitos legales, en el ámbito de la certificación de productos.
+4.3 Calidad: Grado en que un conjunto de características inherentes a un producto cumple con los requisitos establecidos en una norma.
+4.4 Certificación: Procedimiento por el cual una tercera parte da garantía escrita que un producto cumple con los requisitos especificados en una norma u otro documento normativo.
+4.5 Certificado de Acreditación: Documento otorgado por un organismo de acreditación que establece que el organismo de certificación, el organismo de inspección o el laboratorio de ensayo está acreditado.
+4.6 Certificado de Aprobación o Conformidad: Documento emitido de acuerdo con las reglas de un sistema de certificación, en el que se declara que un producto debidamente identificado está conforme con una norma específica u otro documento normativo.
+4.7 Certificado de Seguimiento: Documento otorgado por un Organismo de Certificación, que acredita que la producción o partida de un producto continúa estando conforme con el tipo aprobado.
+4.8 Certificado de Tipo: Documento otorgado por un Organismo de Certificación, que acredita que un producto presentado para ensayo cumple con los Protocolos de análisis y/o ensayos asignados por la Superintendencia para ese producto.
+4.9 Control de Producción: Examen basado en los ensayos efectuados sobre muestras tomadas en fábrica en etapa de producto terminado, con el objeto de verificar que la producción continúa estando conforme con el Tipo aprobado.
+4.10 Distintivo: Sigla o marca de un Organismo de Certificación que es utilizada para mostrar que un producto ha sido certificado por dicha entidad.
+4.11 Ensayo de Tipo: Ensayo de Conformidad que se aplica a una o más muestras de un producto representativo de la producción
+4.12 Especificación Técnica: Documento emitido por el fabricante que indica las características del producto.
+4.13 Etiqueta: Toda leyenda, marca, imagen u otro elemento o signo descriptivo o gráfico, escrito, impreso, estampado, litografiado, marcado, grabado en relieve, huecograbado, adherido o sujeto al envase o sobre el propio producto.
+4.14 Fabricante: Persona natural o jurídica que elabora o confecciona productos.
+4.15 Familia de Productos: Conjunto de productos de un mismo fabricante, que poseen características similares de diseño, materiales, fabricación, funcionamiento, uso y tipo de energía, la que almacenan, trasportan, transforman o utilizan para su funcionamiento.
+4.16 Importador: Persona natural o jurídica que introduce al país mercancías extranjeras.
+4.17 In situ: En el lugar, en el sitio.
+4.18 Informe de Ensayos: Documento emitido por un Laboratorio de Ensayos que registra los resultados de las pruebas a que ha sido sometido un producto.
+4.19 Informe de Inspección: Documento emitido por un Organismo de Inspección que registra los resultados de los ensayos, mediciones y verificaciones a las que ha sido sometido un producto o familia de productos.
+4.20 Informe de Rechazo: Documento extendido por un Organismo de Certificación que establece la no conformidad de un producto o familia de productos.
+4.21 Inspección: Conjunto de procedimientos de medición, verificación y ensayos, realizados por los Organismos de Inspección y que tiene por objeto corroborar que un producto cumple con las especificaciones determinadas por la autoridad competente.
+4.22 Inspección de Comercio: Control realizado a los comercializadores de productos, con el objeto de verificar el cumplimiento de las disposiciones legales, reglamentarias y técnicas.
+4.23 Laboratorio de Ensayos: Persona jurídica autorizada por la autoridad competente para medir, examinar y ensayar productos, en las instalaciones autorizadas para tal fin.
+4.24 Lote o Partida: Cantidad determinada de unidades de un producto.
+4.25 Marca de Conformidad: Marca protegida, aplicada o emitida de acuerdo con las reglas de un sistema de certificación, para indicar la confianza de que el producto en cuestión, es conforme con una norma u otro documento normativo.
+4.26 Muestra: Conjunto de uno o más productos extraídos al azar de un lote o partida, de acuerdo a las normas técnicas y protocolos vigentes.
+4.27 Norma Técnica: Documento aprobado por un organismo reconocido, que proporciona, para un uso común y repetido, reglas, directrices o características para actividades o sus resultados, con el fin de conseguir un grado óptimo de orden en un contexto dado.
+4.28 Organismo de Acreditación: Organismo que administra un Sistema de Acreditación.
+4.29 Organismo de Certificación: Persona jurídica, que emite los respectivos certificados de aprobación o informes de rechazo, aplicando los sistemas de certificación de tercera parte establecidos en el presente reglamento.
+4.30 Organismo de Inspección: Persona jurídica, que realiza las actividades de verificación, medición, ensayos e inspección de productos, in situ, de acuerdo a los procedimientos establecidos por la Superintendencia.
+4.31 Organismo de Normalización: Organismo con reconocimiento en el ámbito nacional y/o internacional, cuya función principal es la preparación y publicación de normas técnicas.
+4.32 Productos de Combustibles: Término genérico empleado para referirse indistintamente a artefactos, accesorios, cilindros, dispositivos, tanques, materiales, equipos, instrumentos y tuberías, que se utilizan para liberar energía o para almacenar, transportar, expender y medir combustibles líquidos o gaseosos, o elementos que forman parte de ellos. Se excluyen los productos de uso aeronáutico, aeroespacial, automotriz, navales y equipos de generación eléctrica superiores a 500 KWatts.
+4.33 Producto Combinado: Término genérico empleado para referirse a un artefacto, dispositivo o equipo que opera alternativa o simultáneamente con electricidad, gas o combustible líquido.
+4.34 Productos Eléctricos: Término genérico empleado para referirse a aparatos, artefactos, accesorios, equipos, instrumentos, dispositivos, materiales o maquinarias, que utilicen, almacenen, transporten o aíslen la energía eléctrica, o elementos que forman parte de ellos.
+4.35 Protocolo: Documento técnico, mediante el cual se establecen los análisis y/o ensayos de los productos, con el objeto de comprobar que los mismos cumplen con requisitos mínimos de seguridad y calidad, basándose para ello, total o parcialmente, en especificaciones técnicas o en normas internacionales, regionales o nacionales.
+4.36 Reconocimiento: Acto administrativo por el cual la Superintendencia reconoce documentos extranjeros en el ámbito de la certificación de productos.
+4.37 Reconocimiento Mutuo: Acuerdo bilateral o multilateral entre Estados, mediante el cual se reconocen certificados, informes y en general, documentos que forman parte de un sistema de certificación de productos.
+4.38 Reglamento Técnico: Aquella disposición por medio de la cual la autoridad competente, a través de un acto administrativo, establece las características de un producto o los procesos y métodos de producción con ellos relacionados, con inclusión de las disposiciones administrativas aplicables y cuya observancia es obligatoria. También puede incluir prescripciones en materias de terminología, símbolos, embalaje, marcado o etiquetado aplicables a un producto, proceso o método de producción o tratar exclusivamente de ellas. Su elaboración, adopción y aplicación corresponderá a los respectivos Ministerios u organismos con facultades para ello.
+4.39 Servicio Técnico: Persona natural o jurídica reconocida por el fabricante, importador o comercializador, con el fin de efectuar el mantenimiento y reparación de los productos.
+4.40 Sistema de Control de la Calidad: Técnicas y actividades de carácter operacional utilizadas par a satisfacer los requisitos relativos a la calidad de los productos.
+4.41 Sistema de Certificación: Conjunto establecido y reconocido de procedimientos, mediante los cuales se determina la conformidad de productos con las normas o especificaciones técnicas aplicables.
+4.42 Sistema de Certificación de Tercera Parte: Sistema administrado por un Organismo de Certificación independiente del fabricante, del usuario, del vendedor o del comprador.
+4.43 Solicitud de Certificación: Documento por el cual un fabricante nacional o un importador solicita la certificación de un producto a un organismo autorizado para tal efecto.
+4.44 Tipo o prototipo: La unidad básica fabricada conforme a una norma u otro documento normativo asignado por la Superintendencia.
+4.45 Trazabilidad: Capacidad para seguir la historia, la aplicación o la localización de todo aquello que está bajo consideración.
