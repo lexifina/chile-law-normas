@@ -3,7 +3,7 @@
 Lugar Sector Espacios
 a. Apoquindo Av. IV Centenario / E. del Orto 18
 b. Lateral
-Vitacura Presidente Riesco / I. Goyenechea 47
+Vitacura Presidente Riesco / I. Goyenechea 28
 c. Cerro
 Colorado Alonso de Córdova /
 Rosario Norte 70
