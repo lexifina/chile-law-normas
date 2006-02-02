@@ -1,6 +1,5 @@
 1º.- Decláranse Normas Oficiales de la República de Chile, las normas técnicas que se indican a continuación:
-NCh 407 OF. 99 Artefactos sanitarios de loza vítrea-
-Requisitos y métodos de ensayo
+NCh 407 OF. 99 DEROGADO
 NCh 997 OF. 99 Andamios-Terminología y clasificación
 NCh 998 OF 99 Andamios-Requisitos generales de seguridad
 NCh 999 OF. 99 Andamios de madera de doble pie
