@@ -37,12 +37,12 @@ Elqui, Limarí y Choapa.
 b. Fiscalía Militar Letrada de Los Andes
 - Territorio Jurisdiccional: Provincias de
 San Felipe de Aconcagua y Los Andes.
-c. Fiscalía Militar Letrada de Valparaíso
-- Territorio Jurisdiccional: Provincias de
-Valparaíso y San Antonio.
-d. Fiscalía Militar Letrada de Quillota
-- Territorio Jurisdiccional: Provincias de
-Quillota y Petorca.
+c. Primera Fiscalía Militar Letrada de Valparaíso
+- Territorio Jurisdiccional: provincias de
+Valparaíso, San Antonio, Petorca y Quillota.
+d. Segunda Fiscalía Militar Letrada de Valparaíso
+- Territorio Jurisdiccional: provincias de
+Valparaíso, San Antonio, Quillota y Petorca:
 e. Primera, Segunda, Tercera, Cuarta,
 Quinta y Sexta Fiscalías Militares Letradas
 de Santiago
