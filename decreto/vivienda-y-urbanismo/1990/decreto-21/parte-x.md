@@ -1,7 +1,5 @@
 1°.- Decláranse Normas Oficiales de la República de Chile, las normas técnicas que se indican a continuación:
-NCh 1207 Of 90 Pino radiata Clasificación visual para
-uso estructural - Especificaciones de
-los grados de calidad.
+NCh 1207 Of 90 DEROGADO
 NCh 2114 Of 90 Prevención de incendio en edificios -
 Condiciones básicas y clasificación de
 las vías de evacuación según la carga
