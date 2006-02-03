@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Beneficencia Padre Patricio Espinosa Sáez", que podrá usar también el nombre de "O.N.G. Corporación Padre Patricio Espinosa", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 163, con fecha 8 de agosto de 2005, y la escritura pública de fecha 30 de noviembre de 2005, ambos otorgados en la Notaría Pública de Talagante, de doña María Eugenia Le-Bert Acheritogaray.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
