@@ -6,8 +6,7 @@ c) Sindicato de Trabajadores Independientes de la Pesca Artesanal Puerto Raúl M
 d) Cooperativa de Pescadores Artesanales y Buzos Mariscadores Última Esperanza de Puerto Gala o Cooperativa de Pescadores Última Esperanza de Gala o Coopue, Rol Nº 4309: 1,245% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-
 marzo: 5,553 toneladas mensuales.
 e) Sindicato de Trabajadores de la Pesca Artesanal "Esfuerzo del Moraleda" de Puerto Gala, Registro Sindical Unico 11.05.0003: 0,642% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 2,863 toneladas mensuales.
-f) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-5,778% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 25,772 toneladas mensuales.
+f) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 3,143% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, periodo febrero-marzo: 14,016 toneladas mensuales.
 2. Flota Norte 2:
 a) Sindicato de Trabajadores Independientes de la Pesca Artesanal de Puerto Gaviota, Registro Sindical Unico 11.02.0025: 2,017% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 8,997 toneladas mensuales.
 b) Sindicato de Trabajadores Independientes de la Pesca Artesanal "Amparo" de Puerto Gaviota, Registro Sindical Unico 11.05.0005: 1,130% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 5,040 toneladas mensuales.
@@ -33,8 +32,7 @@ b) Sindicato de Trabajadores Independientes de Pescadores Artesanales, Buzos Mar
 marzo: 3,547 toneladas mensuales.
 c) Sindicato de Buzos y Pescadores Artesanales SINDEQPAY de Puerto Aysén, Registro Sindical Unico 11.02.0097: 0,613% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-
 marzo: 2,732 toneladas mensuales.
-d) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-1,004% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 4,476 toneladas mensuales.
+d) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 0,521% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, periodo febrero-marzo: 2,325 toneladas mensuales.
 4. Flota Sur 2:
 a) Sindicato de Trabajadores Independientes de la Pesca Artesanal, Buzos Mariscadores y Algueros de las Islas Huichas de Puerto Aguirre, Registro Sindical Unico 11020019: 2,537% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 11,316 toneladas mensuales.
 b) Sindicato de Trabajadores Independientes de la Pesca Artesanal de Caleta Andrade, Registro Sindical Unico 11.02.0029: 4,096% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 18,268 toneladas mensuales.
