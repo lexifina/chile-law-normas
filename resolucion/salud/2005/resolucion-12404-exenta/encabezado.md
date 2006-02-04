@@ -1,0 +1,4 @@
+FIJA REQUISITO PARA REGISTRO ACOGIENDOSE AL ART. 42º EN EL CASO DE UN PRODUCTO QUE PRESENTE UNA FORMA FARMACEUTICA DIFERENTE A LAS REGISTRADAS
+Núm. 12.404 exenta.- Santiago, 30 de diciembre de 2005.- Visto y teniendo presente lo dispuesto en los artículos 94º y 102º del Código Sanitario, del Reglamento del Sistema Nacional de Control de Productos Farmacéuticos, aprobado por el decreto secreto Nº1.876/95 del Ministerio de Salud y, en uso de las facultades que me otorga la letra b) del artículo 39 del decreto ley Nº2.763 de 1979,
+Considerando: La necesidad de establecer criterios claros para la aplicación del DS 1.876/95 en materia de similaridad de productos farmacéuticos al momento de su presentación a registro sanitario las modificaciones a éste, además de señalar los antecedentes requeridos, dicto la siguiente,
+Resolución:
