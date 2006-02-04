@@ -1,0 +1,3 @@
+CONVOCA A POSTULACION AL NOVENO LLAMADO PARA LA ASISTENCIA FINANCIERA AÑO 2007 SOBRE COPROPIEDAD INMOBILIARIA
+Núm. 42 exenta.- Antofagasta, 26 de enero de 2006.- Vistos: El DS Nº 127 (V. y U.) de 1998 y sus modificaciones posteriores, Reglamento Programa Participativo de Asistencia Financiera en Condominios de Viviendas Sociales; la resolución Nº 89 (V. y U.) de 1999; lo solicitado por el Jefe Subrogante del Departamento de Planes y Programas de esta Secretaría; lo establecido en el decreto Nº 397 (V. y U.) de 1976, Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo; mi calidad de Secretario Ministerial de Vivienda y Urbanismo II Región Subrogante,
+Resuelvo:
