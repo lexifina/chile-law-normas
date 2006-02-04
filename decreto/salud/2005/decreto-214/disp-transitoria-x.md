@@ -1,0 +1,1 @@
+Artículo transitorio.- El presente decreto entrará en vigencia 180 días después de su publicación en el Diario Oficial, excepto las modificaciones que se introducen a los artículos 86, 145, 146, 149, 154, 157, 269 y 274 que entrarán en vigencia a partir de la fecha de su publicación en el Diario Oficial.
