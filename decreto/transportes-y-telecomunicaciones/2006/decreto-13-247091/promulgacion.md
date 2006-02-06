@@ -1,0 +1,1 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese en el Diario Oficial.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jaime Estévez Valencia, Ministro de Transportes y Telecomunicaciones.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.
