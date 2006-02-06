@@ -1,0 +1,2 @@
+Artículo único: Decláranse Monumento Nacional en la categoría de Monumento Histórico las Iglesias de Achauta, de Caraguano, de Cariquima, de Cotasaya y de Mauque, ubicadas en la comuna de Colchane, provincia de Iquique, I Región de Tarapacá.
+El área protegida correspondiente a cada Iglesia se delimita como se indica en los polígonos de los planos que se adjuntan y que forman parte del presente decreto.
