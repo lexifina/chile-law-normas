@@ -1,0 +1,2 @@
+1.- A contar de la fecha del presente decreto, la Tercera Notaría de Illapel con asiento en Los Vilos pasará a denominarse Notaría de Los Vilos, conservando su titular don Rodrigo Cabrera Albarrán su ubicación en el Escalafón Secundario del Poder Judicial como Notario de la Segunda Categoría.
+2.- La Notaría de Los Vilos estará al servicio de las comunas que constituyen el territorio jurisdiccional del Juzgado de Letras de Los Vilos.
