@@ -1,0 +1,3 @@
+RECTIFICA RESOLUCION Nº 1.257, DE 2005, QUE DESIGNA ENTIDADES AUDITORAS PARA LA CERTIFICACION DE DESEMBARQUES INDUSTRIALES
+Núm. 38 exenta.- Valparaíso, 26 de enero de 2006.- Visto: El D. S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892, y sus modificaciones, Ley General de Pesca y Acuicultura; la ley Nº 19.713 y sus modificaciones; la ley Nº 19.880; el D.F.L. Nº5 de 1983; la resolución Nº 520, de 1996, de la Contraloría General de la República; las resoluciones Nºs 879, 893, 994, 1.187 y 1.257, todas de 2005, del Servicio Nacional de Pesca,
+Resuelvo:
