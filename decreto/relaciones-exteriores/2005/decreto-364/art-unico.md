@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Cooperación Turística entre el Gobierno de la República de Chile y el Gobierno de la República de Guatemala, suscrito el 18 de mayo de 1995; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
