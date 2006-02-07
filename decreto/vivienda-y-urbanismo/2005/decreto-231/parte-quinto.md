@@ -1,0 +1,2 @@
+Artículo quinto: Para acogerse a los beneficios de la declaratoria de la "Zona de Remodelación Sector Recoleta / Artesanos /Independencia / Baeza" se dispondrá de un plazo de diez años contados desde la fecha de publicación en el Diario Oficial del presente decreto. De igual plazo dispondrán los propietarios de los inmuebles emplazados en ella para edificar de acuerdo a las nuevas normas que rigen para la zona.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.

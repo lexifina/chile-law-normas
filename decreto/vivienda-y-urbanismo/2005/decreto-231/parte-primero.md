@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la declaración de "Zona de Remodelación Sector Recoleta/ Artesanos/ Independencia/ Baeza" propuesta por la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo.
