@@ -1,0 +1,1 @@
+Artículo tercero: El texto de la Ordenanza del Plan Seccional "Zona de Remodelación Sector Recoleta/ Artesanos/Independencia/Baeza " es el siguiente: "ORDENANZA PLAN SECCIONAL SECTOR RECOLETA / ARTESANOS / INDEPENDENCIA / BAEZA"
