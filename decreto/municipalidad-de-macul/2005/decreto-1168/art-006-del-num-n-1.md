@@ -1,0 +1,1 @@
+Artículo 6º: La I. Municipalidad de Macul no tendrá responsabilidad alguna frente al interesado o a terceros por daños y perjuicios que sufra el sistema como consecuencia de las obras de normalización o retiro de redes y/o contactos no autorizados.
