@@ -1,0 +1,3 @@
+Artículo 20º: La I. Municipalidad de Macul, en caso de discrepancia con lo informado por el interesado o en el evento que éste no cumpla con la obligación de informar, podrá pedir al interesado un nuevo recuento total o parcial de postes usados.
+En caso de no existir causa justificada a juicio exclusivo de la I. Municipalidad de Macul para la no información por parte del interesado, regirá el recuento efectuado por la I. Municipalidad para todos los efectos y, en consecuencia, los apoyos se cobrarán basándose en el resultado de ese recuento.
+La I. Municipalidad de Macul podrá requerir recuentos en cualquier tiempo y los gastos que origine serán en su totalidad de cargo del interesado.

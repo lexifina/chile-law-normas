@@ -1,0 +1,1 @@
+Artículo 25º: Los permisos de uso que otorgue la I. Municipalidad de Macul al interesado son personalísimos, exclusivos, intransferibles y no se pueden arrendar o subarrendar, ni ser cedidos a ningún título.
