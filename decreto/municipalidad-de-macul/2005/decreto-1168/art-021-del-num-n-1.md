@@ -1,0 +1,2 @@
+Artículo 21º: Los nuevos usos de postes pagarán los derechos correspondientes al semestre en el cual se autoriza el proyecto, cualquiera que sea su fecha de instalación. Dentro de dicho semestre el permiso se contabilizará a contar de la fecha en que éste se autorice e informe al interesado.
+Si se detecta que el uso se efectuó con anterioridad a su autorización, la I. Municipalidad de Macul determinará a su solo arbitrio la contabilización, basándose en las inspecciones efectuadas por la Dirección de Obras Municipales.

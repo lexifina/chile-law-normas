@@ -1,0 +1,1 @@
+Anótese y comuníquese. Transcríbase el presente decreto al Juzgado de Policía Local de Macul. Cúmplase y hecho, archívese.- Sergio Puyol Carreño, Alcalde.- Sonia Pérez Sepúlveda, Secretaria Municipal.
