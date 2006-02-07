@@ -1,0 +1,3 @@
+Artículo 24º: En el evento de fuerza mayor o caso fortuito, tales como terremotos, inundaciones, temporales, accidentes del tránsito, la I. Municipalidad de Macul queda liberada de la obligación de dar y mantener el permiso de uso durante la contingencia.
+Para estos efectos, será obligación del interesado mantener personal durante las 24 horas del día durante todo el año para coordinar la atención de estos casos y/o aquellos en que se requiera una intervención operacional inmediata.
+Una vez restablecidas las condiciones normales, si se han realizado modificaciones en los trazados, estos cambios serán tratados como lo estipula la presente Ordenanza.
