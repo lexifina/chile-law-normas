@@ -1,0 +1,1 @@
+Artículo 11º: La Ilustre Municipalidad de Macul tendrá a su cargo el mantenimiento de los postes de su propiedad o administrados por ella. No obstante, las contribuciones, gravámenes o tributos de cualquier naturaleza derivados de la instalación o mantenimiento de redes del interesado serán de cargo exclusivo de este último.
