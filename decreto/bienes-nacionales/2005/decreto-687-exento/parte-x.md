@@ -1,0 +1,4 @@
+I.- Derógase el decreto (exento) Nº 204, de 8 de abril de 2005, del Ministerio de Bienes Nacionales.
+II.- Modifícase el DS Nº 69, de 18 de abril de 2001, complementado por DS Nº 117, de 22 de mayo de 2002, ambos del Ministerio de Bienes Nacionales, en la forma señalada en el Anexo III del Proyecto Agrícola San José de Pampa Tololo S.A., el que deberá ser debidamente protocolizado por la sociedad concesionaria al momento de suscribir la escritura modificatoria del contrato de concesión.
+III.- La escritura pública modificatoria del contrato de concesión deberá suscribirse dentro del plazo de 30 días contado desde la fecha de publicación en el Diario Oficial del extracto del decreto modificatorio de la concesión.
+IV.- El presente decreto formará parte integrante del que se modifica, el que para todos los efectos legales mantiene su vigencia en todo lo demás.
