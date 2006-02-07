@@ -1,0 +1,1 @@
+Artículo 28º: Respecto de las redes que actualmente se encuentran tendidas sobre postes de dominio de la I. Municipalidad de Macul o administrados por ella, deberán ser regularizadas dentro del plazo de sesenta días a contar de la publicación de la presente Ordenanza, pagándose los derechos que se devenguen a contar de dicho momento.
