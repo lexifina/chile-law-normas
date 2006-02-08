@@ -1,0 +1,1 @@
+Por resolución exenta Nº 357 de 31 de enero de 2006 de esta Subsecretaría, rectifícase la resolución Nº 197 de 2006, de esta Subsecretaría, que autorizó a PESQUERA LOTA PROTEIN S.A. para continuar desarrollando actividades pesqueras con una nave en construcción, en el sentido de señalar que la razón social de la empresa mencionada es Lota Protein S.A. y no la que allí se indica.
