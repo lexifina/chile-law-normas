@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- FRANCISCO VIDAL SALINAS, Vicepresidente de la República.- Jorge Correa Sutil, Ministro del Interior (S).- Cristián Barros Melet, Ministro de Relaciones Exteriores (S).- Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.- Pedro García Aspillaga, Ministro de Salud.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Ernesto Barros González, Subsecretario del Interior (S).
