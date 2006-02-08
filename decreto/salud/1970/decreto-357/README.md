@@ -1,6 +1,6 @@
 # Decreto 357 de 1970, Ministerio de Salud: REGLAMENTO GENERAL DE CEMENTERIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=12643&idVersion=2004-05-19>
-- Date: 2004-05-19 (LeyChile (BCN), versión «Intermedio» vigente desde el 19 de mayo de 2004 (2004-05-19))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=12643&idVersion=2006-02-08>
+- Date: 2006-02-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de febrero de 2006 (2006-02-08))
 - Text layer: html
 - Units: 86
