@@ -1,5 +1,5 @@
 FIJA ESTRUCTURA, NIVEL Y MECANISMO DE INDEXACION DE LAS TARIFAS DE LOS SERVICIOS AFECTOS A FIJACION TARIFARIA SUMINISTRADOS POR LA CONCESIONARIA VTR BANDA ANCHA S.A.
-Núm. 13.- Santiago, 13 de enero de 2006.- Vistos:
+Núm. 13.- Santiago, 13 de enero de 2005.- Vistos:
 a) Lo dispuesto en el artículo 32º Nº8 de la Constitución Política de la República;
 b) La Ley Nº18.168, General de Telecomunicaciones, en adelante e indistintamente la Ley; particularmente, lo previsto en los artículos 24° bis, 25º y en su Título V;
 c) El Decreto Supremo N°4, de 2003, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, que Aprueba el Reglamento que Regula el Procedimiento, Publicidad y Participación del Proceso de Fijación Tarifaria Establecido en el Título V de la Ley N°18.168, General de Telecomunicaciones;
