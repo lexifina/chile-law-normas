@@ -1,0 +1,1 @@
+Artículo 3º: Conforme lo expresado, se hace necesario regular las relaciones jurídicas internas existentes entre la I. Municipalidad y las personas naturales o jurídicas denominadas "locatarios", que surgen a propósito del desarrollo de los objetivos previstos en la Ordenanza antes citada.
