@@ -1,0 +1,1 @@
+Artículo 4.- En lo referente a las exigencias de estacionamientos en general para las diversas actividades permitidas en el macro sector identificado en el Artículo 1 de la presente modificación, se estará a lo establecido en la Ordenanza Local vigente del Plan Regulador Comunal de Puerto Montt, en su parte pertinente.
