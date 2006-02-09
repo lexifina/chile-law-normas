@@ -1,0 +1,1 @@
+1.- Apruébase la modificación al Plan Regulador Comunal de Puerto Montt Sector Chinquihue Alto, Comuna de Puerto Montt, Provincia de Llanquihue, en conformidad a lo indicado en el plano PRC-PMO-M-03-2004 denominado "Modificación Plan Regulador Comunal de Puerto Montt- Sector Chinquihue Alto", a escala 1:5000, documento elaborado por la I. Municipalidad de Puerto Montt;
