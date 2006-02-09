@@ -1,0 +1,1 @@
+Artículo 25º: Los camiones, camionetas, carretas y carretillas sólo podrán estacionarse en el lugar que para estos fines determine el Departamento Municipal competente, mientras dure la carga y/o descarga y dentro de las horas que para este objetivo fije la Dirección de Tránsito y Transporte Público.
