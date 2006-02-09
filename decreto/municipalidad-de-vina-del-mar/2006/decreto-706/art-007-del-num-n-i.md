@@ -1,0 +1,1 @@
+Artículo 7º: El cierre del Mercado será responsabilidad del Administrador y su horario de cierre al público será anunciando mediante carteles colocados en las puertas de acceso y demás lugares visibles.
