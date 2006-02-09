@@ -1,0 +1,1 @@
+Artículo 6º: Sin perjuicio de lo establecido en los artículos anteriores, la Municipalidad, de común acuerdo con los locatarios, podrá variar, prolongando o acortando, dichos horarios si las circunstancias así lo ameritan.
