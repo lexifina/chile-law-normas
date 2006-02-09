@@ -1,0 +1,1 @@
+Artículo 29º: El Administrador del Mercado Municipal llevará un libro de sanciones, en que anotará las infracciones en que incurran los locatarios y sus dependientes, anotando la fecha, tipo de infracción y la sanción correspondiente, como asimismo, la fecha de notificación de ésta.
