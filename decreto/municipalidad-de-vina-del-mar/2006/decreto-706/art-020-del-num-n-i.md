@@ -1,0 +1,1 @@
+Artículo 20º: Cada restorán deberá contar con un desgrasador y las pescaderías con una pileta de decantación para la arena y conchuela de mariscos. La limpieza de los desgrasadores y piletas deberá hacerse en los tarros de basuras destinados al efecto y por los respectivos locatarios.

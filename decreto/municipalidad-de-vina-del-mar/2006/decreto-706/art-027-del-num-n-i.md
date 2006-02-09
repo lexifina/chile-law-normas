@@ -1,0 +1,1 @@
+Artículo 27º: De conformidad con el Artículo 12º de la Ley Orgánica Constitucional de Municipales Ley Nº 18.695, toda infracción a la presente Ordenanza será sancionada con una multa de hasta 4 Unidades Tributarias Mensuales, las que serán denunciadas y aplicadas por los Juzgados de Policía Local correspondientes.

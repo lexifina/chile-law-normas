@@ -1,0 +1,1 @@
+Artículo 21º: No se podrán obstaculizar las vías destinadas a la circulación del público con canastos, cajones o cualquier otro objeto, ni se podrá colocar, por parte de los comerciantes, asientos y mesas en estas vías, sin previa autorización municipal.

@@ -1,0 +1,1 @@
+Artículo 24º: Sólo podrán ingresar al interior del Mercado, triciclos propios o fletados, y carros de manos con ruedas de goma y fondo o base cerrada que evite el escurrimiento de líquidos, a fin de abastecer los locales, sólo hasta las 10:00 hrs. A.M. Fuera de este horario no se autorizará la entrada y menos la permanencia de estos vehículos en el interior del Mercado.
