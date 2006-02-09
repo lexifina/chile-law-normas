@@ -1,0 +1,1 @@
+Artículo 2º: El Mercado Municipal es un recinto público de propiedad de la Municipalidad de Viña del Mar, cuyo objetivo principal es satisfacer las necesidades de abastecimiento y alimentación de la población que concurre a dicho lugar, todo lo cual es sin perjuicio del fomento y desarrollo de otras actividades relacionadas y conexas con su destino estrictamente comercial.
