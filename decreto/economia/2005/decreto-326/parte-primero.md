@@ -1,0 +1,1 @@
+Artículo primero. Otórgase a Gas Sur S.A., RUT Nº 96.853.490-4, concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas por red, en las comunas de Chillán, Chillán Viejo, Pemuco y Bulnes, en la Octava Región.
