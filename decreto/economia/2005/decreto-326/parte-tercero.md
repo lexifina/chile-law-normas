@@ -1,0 +1,1 @@
+Artículo tercero. La inversión total prevista por Gas Sur S.A. en la implementación de la red de distribución de gas natural asciende a US$7.803.000, en tuberías, accesorios de regulación, válvulas, mano de obra, permisos y otros elementos.
