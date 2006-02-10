@@ -1,0 +1,1 @@
+Artículo primero: Delégase en los Directores Regionales del Consejo Nacional de la Cultura y las Artes, incluido el Director de la Región Metropolitana, la facultad de visar las resoluciones que aprueben la contratación de personas naturales a honorarios establecida en el artículo 5º de la ley 19.896, cuya cuantía mensual no exceda las 12 UTM.
