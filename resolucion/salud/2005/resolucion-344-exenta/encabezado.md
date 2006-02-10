@@ -1,3 +1,0 @@
-APRUEBA NORMAS TECNICO MEDICO Y ADMINISTRATIVAS PARA EL CUMPLIMIENTO DE LAS GARANTIAS EXPLICITAS EN SALUD DE LA LEY 19.966 Y LA APLICACION DEL ARANCEL DEL REGIMEN DE GARANTIAS EXPLICITAS EN SALUD DE LA LEY 19.966
-Núm. 344 exenta.- Santiago, 16 de junio de 2005.- Visto: estos antecedentes; lo establecido en el artículo 4º, número 2, del decreto ley Nº 2.763, de 1979; lo dispuesto en el inciso final del artículo 3º, del decreto supremo Nº 170, de 2004, del Ministerio de Salud, que aprobó las Garantías Explícitas en Salud del Régimen General de Garantías en Salud de la Ley 19.966, y en la resolución Nº 520 de 1996, de la Contraloría General de la República, dicto la siguiente
-R e s o l u c i ó n:
