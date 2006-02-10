@@ -1,0 +1,8 @@
+Por resolución exenta Nº 328, de 30 de enero de 2006, de esta Subsecretaría, autorízase a PESCA CHILE S.A., para sustituir la nave "Tuamapu" por una nave en construcción, cuyas características náuticas son las siguientes:
+Eslora de arqueo: 26,56 m.
+T.R.G. (Internacional): 292,00
+Manga: 8,00 m.
+Capacidad de Bodega: 240,00 m3
+Arte de Pesca: Palangre
+Fíjase como zona de operación de la nave reemplazante individualizada precedentemente las áreas marítimas que a continuación se indican, donde podrá capturar, con palangre, los siguientes recursos hidrobiológicos: a) Entre los paralelos 41°28,6' L.S. y 47° L.S., por fuera de las líneas de bases rectas y hasta el límite oeste correspondiente a la línea imaginaria trazada a una distancia de 60 millas marinas contadas desde las respectivas líneas de base rectas: Congrio dorado, Merluza del sur o austral, Merluza de tres aletas; b) Entre el paralelo 41°28,6' L.S. y el límite sur de la X Región, por fuera de las líneas de bases rectas y hasta el límite oeste correspondiente a la línea imaginaria trazada a una distancia de 60 millas marinas contadas desde las respectivas líneas de base rectas: Merluza de cola; c) Entre el límite norte de la XI Región y el paralelo 47° L.S., por fuera de las líneas de bases rectas y hasta el límite oeste correspondiente a la línea imaginaria trazada a una distancia de 60 millas marinas, contadas desde las respectivas líneas de base rectas: Merluza de cola.
+Déjase sin efecto las resoluciones Nº 1.516 y Nº 2.244, ambas de 1999, Nº 2.520 de 2000, Nº 640 y Nº 886, ambas de 2001, Nº 188 de 2002, Nº 1.443, Nº 1.885 y Nº 2.652, todas de 2004, que autorizaron a Pesca Chile S.A. para realizar actividades pesqueras extractivas con la nave "Tuamapu".
