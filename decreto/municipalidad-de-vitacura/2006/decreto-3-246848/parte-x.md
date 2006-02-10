@@ -7,8 +7,7 @@ E-Ae3 E: edificación A: aislada e: especial 3
 1.2. Modifíquese el artículo Nº 41, en lo siguiente:
 Agréguese el siguiente punto "s":
 s.- Area de Edificación Aislada especial Nº 3, E-Ae3, Sector Colegio Saint George
-Esta Area comprende el terreno delimitado por Av.
-Costanera Norte Santa María (M60), Vía Morada (C10) (tramo ex Américo Vespucio), Vía Morada (C10) y Av. Luis Carrera Norte, el que configura el polígono A-B-C-D-E-F-G-H-A graficado en el Plano MR-11-01.
+Esta Area comprende el terreno delimitado por Av. Costanera Norte Santa María (M60), Vía Morada (C10) (tramo ex Américo Vespucio), Vía Morada (C10) y Av. Luis Carrera Norte, el que configura el polígono A-B-C-D-E-F-G-H-A graficado en el Plano MR-11-01.
 El Area E-Ee3, Sector Colegio Saint George estará dividida en los Subsectores 1 (polígono DE-F-J-D), 2 (polígono B-C-D-J-F-G-I-B), y 3 (polígono A-B-I-G-H-A), todos ellos graficados en el Plano MR-11-02.
 Las condiciones de Edificación dentro de esta Area son las siguientes:
 Subsector 1 (polígono D-E-F-J-D):
@@ -16,8 +15,7 @@ VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
 El área libre deberá ubicarse a nivel del terreno natural.
 Los subterráneos podrán ocupar hasta el 20% del terreno Subsector 2 (polígono B-C-D-J-F-G-I-B):
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
-Los subterráneos podrán ocupar hasta el 30% del terreno.
-El 35% del nivel del terreno natural deberá ser área verde.
+Los subterráneos podrán ocupar hasta el 30% del terreno. El 35% del nivel del terreno natural deberá ser área verde.
 Subsector 3 (polígono A-B-I-G-H-A):
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
 Los subterráneos podrán ocupar hasta el 50 % del terreno.
@@ -35,18 +33,16 @@ El área libre deberá ubicarse a nivel del terreno natural, o en otros planos d
 Los subterráneos podrán ocupar hasta el 50 % del terreno.
 En primer piso no se autoriza la construcción de departamentos de uso residencial.
 Todas las edificaciones del Area de Edificación Aislada especial Nº 3, E-Ae3, deberán atenerse a lo indicado en las Normas Generales de Edificación de la Ordenanza Local en todos sus artículos.
+Todas las edificaciones del Area de Edificación Aislada especial Nº 3, E-Ae3, deberán atenerse a lo indicado en el artículo 8.4.1.3 de la Ordenanza del PRMS, respecto a las limitaciones establecidas para las áreas de Resguardo de Aeropuertos, Aeródromos y Radio Ayudas.
 1.3. Modifíquese el Artículo Nº 43, en lo siguiente:
 Agrégase, a continuación del inciso 2º del Artículo Nº 43, lo siguiente:
 "Sin perjuicio de lo cual, en el Subsector 3 de la Modificación Sector Colegio Saint George, se permite expresamente Equipamiento Mayor."
 2. Modifícase los planos del Plan Regulador Comunal de Vitacura, en lo siguiente:
-2.1 Modifíquese el Plano de Edificación, Lámina 1,
-en lo siguiente:
+2.1 Modifíquese el Plano de Edificación, Lámina 1, en lo siguiente:
 Apruébase el Plano MR-11-02 por el cual se modifican las Areas de Edificación de los terrenos comprendidos en el polígono A-B-C-D-E-F-G-H-A, asignándoles la condición de Area de Edificación Aislada especial Nº 3, E-Ae3, según se indica en este Plano con la simbología correspondiente.
-2.2 Modifíquese el Plano de Usos de Suelo, Lámina
-2, en lo siguiente:
+2.2 Modifíquese el Plano de Usos de Suelo, Lámina 2, en lo siguiente:
 Apruébase el Plano MR-11-04 por el cual se modifica las Zonas de Usos de Suelo de los terrenos comprendidos en el polígono A-B-C-D-E-F-G-H-A, asignando la condición de Zona U-Ee1 (Uso Equipamiento Especial Nº 1), U-PVO (Uso Preferente Vivienda y Oficinas) y U-POC (Uso Preferente Oficina y Comercio) a los terrenos que respectivamente se indican, con la simbología correspondiente, en este Plano.
-2.3 Modifíquese el Plano de Vialidad, Lámina 3, en
-lo siguiente:
+2.3 Modifíquese el Plano de Vialidad, Lámina 3, en lo siguiente:
 Apruébase el Plano MR-11-06 por el cual se modifica la Vialidad del sector eliminando la "Calle Nueva" y graficando el nuevo trazado de la Vía C-20 (Lo Recabarren), todo según se indica en el Plano MR-11-06.
 3. Publíquese el presente Decreto en el Diario Oficial, junto al Texto de la Modificación Nº 11 aprobada por el Decreto del punto 9 de los Vistos, en conformidad a lo dispuesto en el Artículo 2.1.11. de la Ordenanza General de Urbanismo y Construcciones.
 4. Posterior a la publicación, los interesados podrán obtener la documentación del expediente, la que se encontrará archivada en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo y en la Asesoría Urbana de este Municipio.
