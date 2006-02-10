@@ -157,7 +157,8 @@ En el territorio comunal se consideran los siguientes:
 Los proyectos que se emplacen en estos Parques adyacentes a sistemas viales metropolitanos y/o fajas de protección de cauces de agua, deberán respetar en sus usos y ocupaciones, las condiciones establecidas en la Ordenanza del Plan Regulador Metropolitano de Santiago, en especial lo dispuesto en el artículo 5.2.3.4.
 o.- E-e4: Edificación Especial Nº 4 Areas Verdes Complementarias
 Corresponden a recintos de carácter público o privado según se establece en el art. 5.2.4. de la Ordenanza del Plan Regulador Metropolitano de Santiago y corresponden a:
-Equipamiento Recreacional Deportivo Son áreas existentes o proyectadas de propiedad fiscal, municipal o privada, de uso controlado y restringido, destinadas a acoger actividades deportivas y/o espectáculos de concurrencia masiva de público, definidas en el art. 5.2.4.1. de la Ordenanza del Plan Regulador Metropolitano de Santiago.
+Equipamiento Recreacional Deportivo
+Son áreas existentes o proyectadas de propiedad fiscal, municipal o privada, de uso controlado y restringido, destinadas a acoger actividades deportivas y/o espectáculos de concurrencia masiva de público, definidas en el art. 5.2.4.1. de la Ordenanza del Plan Regulador Metropolitano de Santiago.
 En el territorio comunal se establecen las siguientes:
 - Club de Polo San Cristóbal -1 M.E. de Balaguer 5561
 - Club de Polo San Cristóbal -2 Sta. María 5600
@@ -207,11 +208,25 @@ Sport Francés Lo Beltrán Nº 2500
 Manquehue Vía Blanca Nº 7000
 - Restaurant Baltazar Av. Las Condes Nº 10690
 q.- Area E e6, Edificación Especial Nº 6, calle El Mañío.
-El Area E-e6 comprende el entorno de calle El Mañío, la cual constituye un espacio público predominantemente peatonal con características de plazoleta, vinculado al sector comercial de Plaza Lo Castillo. Dentro del área E-e6 las normas de edificación serán las siguientes:
+El Area E-e6 comprende el entorno de calle El
+Mañío, la cual constituye un espacio público
+predominantemente peatonal con
+características de plazoleta, vinculado al
+sector comercial de Plaza Lo Castillo. Dentro
+del área E-e6 las normas de edificación serán
+las siguientes:
 En proyectos sin densificación:
-En los terrenos con frente a El Mañío que forman esquina con Av. Vitacura se aplicarán las normas del Area E-Aa1 y en los demás terrenos con frente a El Mañío las del Area E-Am5.
+En los terrenos con frente a El Mañío que
+forman esquina con Av. Vitacura se aplicarán
+las normas del Area E-Aa1 y en los demás
+terrenos con frente a El Mañío las del Area
+E-Am5.
 En proyectos de densificación:
-En los terrenos con frente a El Mañío que forman esquina con Av. Vitacura se aplicarán las normas del Area E-Aa1 y en los demás terrenos con frente a El Mañío las del Area E-Am5, salvo en los siguientes aspectos:
+En los terrenos con frente a El Mañío que
+forman esquina con Av. Vitacura se aplicarán
+las normas del Area E-Aa1 y en los demás
+terrenos con frente a El Mañío las del Area
+E-Am5, salvo en los siguientes aspectos:
 a) Será exigible un antejardín de 3 m por El Mañío y de 5 m por Av. Vitacura, para cuerpos de edificación de hasta dos pisos y 7 m de altura máxima, los que podrán ocupar hasta un 0,40 de la superficie del terreno, con un 0,30 mínimo de área libre, y podrán adosarse a los medianeros entre propiedades que enfrentan El Mañío en las condiciones establecidas en la OGUC. Sobre dichos dos pisos, la edificación deberá distanciarse en un mínimo de 7 m de la Línea Oficial y atenerse a la separación a medianeros, al coeficiente de ocupación de suelo y a las demás normas de las Areas E-Aa1 o E-Am5, según corresponda.
 b) Los accesos vehiculares de los terrenos esquina no deberán hacerse por la calle El Mañío.
 r.- Area E -e 7, Edificación Especial Nº 7, Sector Av. Luis Carrera.
@@ -229,8 +244,7 @@ VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
 El área libre deberá ubicarse a nivel del terreno natural.
 Los subterráneos podrán ocupar hasta el 20% del terreno Subsector 2 (polígono B-C-D-J-F-G-I-B):
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
-Los subterráneos podrán ocupar hasta el 30% del terreno.
-El 35% del nivel del terreno natural deberá ser área verde.
+Los subterráneos podrán ocupar hasta el 30% del terreno. El 35% del nivel del terreno natural deberá ser área verde.
 Subsector 3 (polígono A-B-I-G-H-A):
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
 Los subterráneos podrán ocupar hasta el 50 % del terreno.
@@ -248,6 +262,7 @@ El área libre deberá ubicarse a nivel del terreno natural, o en otros planos d
 Los subterráneos podrán ocupar hasta el 50 % del terreno.
 En primer piso no se autoriza la construcción de departamentos de uso residencial.
 Todas las edificaciones del Area de Edificación Aislada especial Nº 3, E-Ae3, deberán atenerse a lo indicado en las Normas Generales de Edificación de la Ordenanza Local en todos sus artículos.
+Todas las edificaciones del Area de Edificación Aislada especial Nº 3, E-Ae3, deberán atenerse a lo indicado en el artículo 8.4.1.3 de la Ordenanza del PRMS, respecto a las limitaciones establecidas para las áreas de Resguardo de Aeropuertos, Aeródromos y Radio Ayudas.
 t.- Area E-Ae 4: Edificación Aislada especial Nº 4, Loteos Santa Teresa y El Portezuelo
 1.- Esta Area comprende los terrenos delimitados
 por el polígono A-B-C-D-E-FG-H-I-J-K-L-M-N-Ñ-
