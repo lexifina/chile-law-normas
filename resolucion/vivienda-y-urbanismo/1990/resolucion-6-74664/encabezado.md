@@ -1,5 +1,6 @@
 APRUEBA PLAN REGULADOR COMUNAL DE PUERTO MONTT
-Puerto Montt, 8 de Marzo de 1990.- Con esta fecha se ha dictado la siguiente:
+Puerto Montt, 8 de Marzo de 1990.- Con esta fecha
+se ha dictado la siguiente:
 Núm. 6.- Vistos:
 a) Lo dispuesto en los Decretos Leyes Nº 575 de 1974 y 1305 de 1975;
 b) El D.S. Nº 46 (V. y U.) del 21.04.85, que nombra al infrascrito Secretario Regional Ministerial para la Décima Región.
