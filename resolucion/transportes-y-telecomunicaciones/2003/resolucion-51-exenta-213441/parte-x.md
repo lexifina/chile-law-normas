@@ -1,49 +1,5 @@
 1. Aplíquese, a contar del 11 de agosto de 2003, las tarifas fijadas en dólares de los Estados Unidos de Norteamérica para el producto EMS (Express Mail Service), Encomienda Internacional y Sur Postal Internacional conforme se indica a continuación:
-a) Encomienda Internacional:
-Precios en USD
-Peso hasta América América Europa Asia Oceanía
-(en kgs) zona 1 zona 2 Africa
-1 15,3 15,1 19,5 18,4 22,1
-2 17,9 21,8 24,7 25,8 32,6
-3 20,7 29,0 30,1 33,8 43,0
-4 23,5 36,3 36,1 41,8 53,5
-5 26,6 43,5 42,2 50,1 63,9
-6 30,3 50,7 48,2 58,9 74,4
-7 34,0 57,9 54,2 67,7 84,8
-8 37,6 65,1 60,2 76,6 95,3
-9 41,3 72,3 66,3 85,4 105,7
-10 45,0 79,5 72,3 94,3 116,2
-11 48,7 86,7 78,3 103,1 126,6
-12 52,3 94,0 84,3 112,0 137,1
-13 56,0 101,2 90,4 120,8 147,5
-14 59,7 108,4 96,4 129,7 158,0
-15 63,4 115,6 102,4 138,5 168,4
-16 67,0 122,8 108,5 147,4 178,9
-17 70,7 130,0 114,5 156,2 189,4
-18 74,4 137,2 120,5 165,1 199,8
-19 78,1 144,5 126,6 173,9 210,3
-20 81,7 151,7 132,7 182,8 220,7
-21 85,4 158,9 138,8 191,6 231,2
-22 89,1 166,1 144,9 200,5 241,6
-23 92,8 173,3 151,0 209,3 252,1
-24 96,4 180,5 157,1 218,2 262,5
-25 100,1 187,7 163,2 227,1 273,0
-26 103,8 194,9 169,3 235,9 283,4
-27 107,4 202,2 175,3 244,8 293,9
-28 111,1 209,4 181,5 253,6 304,3
-29 114,8 216,6 187,6 262,4 314,8
-30 118,5 223,8 193,7 271,3 325,2
-Zonas
-América 1 América 2 Europa Asia Oceanía y
-Africa
-Uruguay
-Perú Resto de Todos Todos Todos
-Paraguay América
-Brasil
-Bolivia
-Argentina
-EEUU
-b) Express Mail Service (EMS):
+a) DEROGADA b) Express Mail Service (EMS):
 Precios en USD
 Peso hasta América América Asia
 (kgs) del Sur del Norte y Europa Oceanía Africa
@@ -88,7 +44,8 @@ Centro
 28 233,2 209,4 242,6 376,3 378,2
 29 241,1 214,5 250,5 389,4 390,1
 30 249,1 219,7 258,4 402,5 402,0
-c) Sur Postal Internacional: SURPOSTAL Precios en USD
+c) Sur Postal Internacional:
+SURPOSTAL Precios en USD
 Nuevas Tarifas
 24 horas 11,3
 Express 8,5
