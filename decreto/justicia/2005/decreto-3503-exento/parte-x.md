@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Cultura de Sierra Gorda", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de marzo y 9 de septiembre de 2005, ambas otorgadas en la Notaría Pública de Santiago, de doña Linda Scarlett Bosch Jiménez.
