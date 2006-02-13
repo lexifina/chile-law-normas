@@ -1,0 +1,13 @@
+MODIFICA ORDENANZA COMUNAL DE BECAS MUNICIPALES
+Núm. 19 exento.- San José de Maipo, 18 de enero de 2006.- Vistos:
+1.- Decreto exento Nº 243 de fecha 08.08.2000 mediante el cual se aprueba la Ordenanza Comunal sobre Becas Municipales.
+2.- Decreto exento Nº 010 de fecha 05.01.2002 mediante el cual se aprueba Modificación a la Ordenanza Comunal sobre Becas Municipales, Título I, Requisitos 3º PARA LOS ALUMNOS DE EDUCACION SUPERIOR TECNICA o PROFESIONAL: I) LETRA A).
+3.- Memo Nº 64/241 de fecha 14.12.2005 del Secretario Municipal Subrogante al Asesor Jurídico, solicitando la propuesta de Modificación a la Ordenanza Comunal de Becas Municipales.
+4.- Memo Nº 316 de fecha 20.12.2005 del Asesor Jurídico al Sr. Alcalde, enviando el proyecto de modificación a la Ordenanza Comunal de Becas Municipales.
+5.- Lo dispuesto por el Sr. Alcalde inserto en el documento precedente, con fecha 21.12.2005.
+6.- Certificado Nº 159/05 de fecha 21.12.2006 del Secretario Municipal Subrogante, certificando que en Sesión Ordinaria Nº 30 de fecha 21.12.2005, el Concejo Municipal, aprobó por unanimidad, el proyecto de Modificación a la Ordenanza Comunal de Becas Municipales, presentada por el Asesor Jurídico a través del memo Nº 316 de fecha 20.12.2005, incluyendo, a proposición del Concejo Municipal, un artículo transitorio que permita otorgar el beneficio este año 2005 con efecto retroactivo por única vez y se agregue un artículo que dé la facultad extraordinaria al Concejo Municipal de otorgar el beneficio con acuerdo unánime a los casos excepcionales de solicitudes que se presenten fuera de plazo.
+4.- Memo Nº 008/2006 de fecha 04.01.2006 del Asesor Jurídico al Sr. Alcalde, remitiendo el proyecto de modificación a la Ordenanza Comunal de Becas Municipales, solicitado por el Concejo Municipal.
+5.- Decreto exento Nº 279 del 06.06.2005 que designa como Secretario Municipal Subrogante, a contar del 06.06.2005 y hasta que las necesidades del servicio así lo requieran, a don Alberto Alday Salinas, Director de Aseo-Ornato y Movilización, Grado 9° E.U.M., quien deberá desempeñar las funciones propias de su cargo como las que por este instrumento se decretan.
+6.- El decreto alcaldicio Nº 68 de fecha 06.12.2004, mediante el cual asume la Alcaldía de la Ilustre Municipalidad de la Comuna de San José de Maipo, don Víctor Cáceres Riquelme, a contar de igual fecha y por un período de cuatro años.
+Y teniendo presente: Las facultades que me confieren la ley Nº 18.695, Orgánica Constitucional de Municipalidades, sus posteriores modificaciones y la resolución Nº 55 del 24.01.1992, de Contraloría General de la República,
+Decreto:
