@@ -9,6 +9,8 @@ Comuna Aporte Comunal
 %
 Algarrobo 60
 Alhué 17
+Altos del Bío-Bío 12
+Alto Hospicio 20
 Ancud 15
 Andacollo 15
 Angol 15
@@ -48,6 +50,7 @@ Chile Chico 15
 Chillán 23
 Chillán Viejo 12
 Chimbarongo 20
+Cholchol 10
 Chonchi 17
 Cisnes 13
 Cobquecura 11
@@ -109,6 +112,7 @@ Hijuelas 14
 Hualaihue 13
 Hualañé 18
 Hualqui 16
+Hualpén 15
 Huara 40
 Huasco 18
 Huechuraba 17
@@ -392,16 +396,19 @@ Progresivas: 27 Puntos
 7.3. Aporte
 El puntaje del aporte se calculará en forma lineal, correspondiendo 0 punto al aporte mínimo del 5% y 9 puntos al aporte máximo del 30%, a los que se refiere la letra b) del número 4.
 Si algún Municipio aporta más del mínimo que le corresponde conforme a la letra c) del número 4., el exceso sobre dicho mínimo se sumará al aporte de los beneficiarios para los efectos del cálculo del puntaje a que se refiere el inciso anterior de este número.
-7.4. Valor de los proyectos Este parámetro se valorará en forma inversa a su costo total, es decir, a menor costo, mayor puntaje.
+7.4. Valor de los proyectos
+Este parámetro se valorará en forma inversa a su costo total, es decir, a menor costo, mayor puntaje.
 Los costos de los proyectos no podrán ser inferiores a 50 U.F. ni superiores a 5.000 U.F.
 El puntaje de este parámetro se calculará en forma lineal, obteniendo 0 punto el proyecto de 5.000 U.F. y 9 puntos, el proyecto de 50 U.F.
-7.5. Valor unitario del proyecto Se valorará calculando el valor del proyecto en relación al número de beneficiarios. Esto significa que mientras menor sea el índice costo/número de viviendas, mayor puntaje se otorgará. Este índice fluctuará entre valores de hasta 0,1 U.F./vivienda y valores de 15 U.F./vivienda y se calculará en forma lineal, como sigue:
-Hasta 0,1 U.F./vivienda = 27 Puntos.
-15 U.F./vivienda = 0 Punto.
-7.6. Antigüedad de la postulación
-Aquellos proyectos que no resulten seleccionados, podrán repostular en el llamado siguiente, obteniendo 10 puntos por cada vez que se presenten.
-7.7. Cumplimiento del pago de la deuda de la vivienda
-El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
+7.5. Valor unitario del proyecto.
+Se valorará calculando el valor del proyecto en relación al número de beneficiarios. Esto significa que mientras menor sea el costo por vivienda, mayor puntaje se otorgará. Este índice fluctuará entre valores de hasta 0,1 UF/vivienda y valores máximos que no superen las 15 UF/vivienda. El puntaje se calculará en forma lineal, como sigue:
+Costo por vivienda (en UF) Puntaje
+Hasta 0,1 27
+Más de 0,1 y hasta 15 1
+Más de 15 0
+En los casos en que el costo por vivienda supere las 15 UF, este diferencial deberá ser aportado por el Municipio y/o por los beneficiarios para los efectos de materializar el proyecto.
+7.6. Antigüedad de la postulación Aquellos proyectos que no resulten seleccionados, podrán repostular en el llamado siguiente, obteniendo 10 puntos por cada vez que se presenten.
+7.7. Cumplimiento del pago de la deuda de la vivienda El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
 100% de deudores al día en su deuda: 15% incremento
 puntaje.
 80% de deudores al día en su deuda : 0% incremento
