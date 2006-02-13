@@ -1,0 +1,1 @@
+Art. 9º. Toda situación específica relativa a los requisitos, otorgamiento y caducidad de las becas otorgadas según la presente Ordenanza, podrá ser evaluada y resuelta por el Concejo Municipal, la que será definida previa solicitud del interesado, acompañado del informe respectivo, que al efecto deberá evacuar el Comité Técnico.
