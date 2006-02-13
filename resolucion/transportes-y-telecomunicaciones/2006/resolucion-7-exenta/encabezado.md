@@ -1,0 +1,3 @@
+FIJA SISTEMA TARIFARIO
+Núm. 7 exenta.- Santiago, 26 de enero de 2006.- Vistos: El DFL Nº 10, de 1981 y el artículo Nº 5 del decreto Nº 642, de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de fijar tarifas a las prestaciones postales no señaladas en el citado decreto de Telecomunicaciones Nº 642 de 2004; el acuerdo Nº 178/2005, del Directorio de la Empresa de Correos de Chile, adoptado en la sesión décimo novena ordinaria del 11 de noviembre de 2005; la resolución Nº 520/1996 de la Contraloría General de la República; y en uso de las facultades que me confieren la resolución Nº 1 del 2002, y la resolución exenta Nº 20 del 2001, de la Empresa de Correos de Chile, dicto lo siguiente:
+Resolución:
