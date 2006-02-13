@@ -1,5 +1,5 @@
 Artículo 6º.- La beca caduca por las siguientes causales:
-a) Por egreso del estudiante de la carrera de educación superior.
+a) Por haber transcurrido el plazo de un año, contado desde la fecha de egreso de la carrera de educación superior, sin que el beneficiario haya obtenido el título técnico o profesional, según corresponda.
 b) Suspensión injustificada de los estudios. Por más de un semestre para los becados de educación superior.
 c) Cuando el ingreso per cápita familiar exceda el máximo determinado para la postulación.
 d) Por cambio de carrera, en el caso de educación superior.
