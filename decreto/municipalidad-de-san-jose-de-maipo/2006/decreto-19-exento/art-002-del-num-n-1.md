@@ -1,0 +1,4 @@
+Artículo 2º. Introdúzcase la siguiente modificación al Título II, de las Postulaciones:
+1) Incorpórese al final del artículo 4º, el siguiente texto: "En el caso de la solicitud de beca, para egresados de la educación superior, se requerirá:
+a) Certificado o comprobante de pago de matrícula del Instituto, Centro de Formación Técnica o Universidad según corresponda; b) Certificado de notas del último año cursado en la enseñanza superior; c) Acreditar el ingreso que el ingreso per cápita familiar no supere el máximo establecido en la pauta de "Evaluación de antecedente de la Beca Presidente de la República", decreto supremo Nº 1.500 de 1982, y sus posteriores modificaciones;
+d) Fotocopia de la cédula de identidad por ambos lados; e) Certificado de egreso de la carrera técnica o profesional según corresponda".
