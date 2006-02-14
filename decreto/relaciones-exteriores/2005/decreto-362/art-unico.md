@@ -1,0 +1,1 @@
+Artículo Unico: Promúlgase el Acuerdo de Cooperación Científica y Tecnológica, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República de Hungría el 8 de septiembre del año 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
