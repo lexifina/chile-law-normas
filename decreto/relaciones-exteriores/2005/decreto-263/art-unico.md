@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación Bilateral en Materia de Cambio Climático, suscrito entre el Gobierno de la República de Chile y el Gobierno de la República Francesa el 9 de diciembre de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
