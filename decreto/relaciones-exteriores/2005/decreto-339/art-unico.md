@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo de Ushuaia sobre Compromiso Democrático en el Mercosur, la República de Bolivia y la República de Chile, suscrito el 24 de julio de 1998; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
