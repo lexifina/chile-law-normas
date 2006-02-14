@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento en Materia de Iniciativas sobre Cambio Climático, suscrito entre el Gobierno de la República de Chile y el Gobierno del Reino de Dinamarca, suscrito el 8 de marzo de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
