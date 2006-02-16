@@ -1,0 +1,1 @@
+Artículo 15.- Las resoluciones de la Comisión serán incorporadas al expediente del respectivo Revisor y se mantendrán a disposición de los interesados en la Dirección del Registro y en las respectivas SEREMI. Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.

@@ -1,0 +1,6 @@
+Artículo 7.- En el Registro quedará constancia de los siguientes antecedentes, en la forma que en cada caso se indica:
+I.- Nombre, nacionalidad y domicilio del revisor. Se acreditará mediante presentación de la cédula de identidad y del certificado de antecedentes.
+II.- Profesión. Se acreditará mediante fotocopia del título autorizado por notario, o certificado de título profesional expedido por alguna Universidad estatal o particular reconocida por el Estado.
+Tratándose de extranjeros, se acreditará con certificado de reconocimiento de título profesional extendido conforme a la legislación vigente. En caso que los títulos profesionales tengan especialidades será menester que éstas se relacionen con la construcción. Si esta relación no fuera clara y existieran discrepancias, el Subsecretario de Vivienda y Urbanismo decidirá sobre el particular mediante resolución, con el mérito del informe que emita la institución de educación superior que otorgó el título en cuestión.
+III.- Experiencia. Se acreditará en la forma exigida por el artículo 5 del presente Reglamento.
+El respaldo físico de la información entregada en soporte papel, se mantendrá en la respectiva SEREMI; y el respaldo magnético en soporte electrónico, se enviará a la Dirección del Registro, que la mantendrá a disposición de los interesados.
