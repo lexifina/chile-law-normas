@@ -1,0 +1,2 @@
+Artículo 4.- En el formulario de inscripción se incluirá una declaración jurada del interesado donde señale no estar afecto a las inhabilidades que establece el artículo 5º de la Ley Nº 20.071. Dicha declaración no requerirá autorización notarial, conforme el artículo 4º de la Ley 18.181.
+El interesado deberá acreditar que no está afectado por la inhabilidad señalada en la letra c) del artículo 5º de la Ley Nº 20.071 acompañando al formulario de inscripción un certificado de antecedentes emitido por el Servicio de Registro Civil e Identificación.

@@ -1,0 +1,1 @@
+Artículo 8.- La inscripción deberá hacerse en la SEREMI que corresponda al domicilio del requirente, previa presentación de una solicitud, en el formulario que ésta proporcionará, acompañando los antecedentes exigidos.
