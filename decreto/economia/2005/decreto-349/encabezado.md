@@ -1,0 +1,3 @@
+DELEGA FACULTAD DE FIRMA EN MATERIAS QUE INDICA
+Núm. 349.- Santiago, 23 de diciembre de 2005.- Visto: El artículo 32º Nº 6 de la Constitución Política de la República de Chile, los artículos 5º y 41 de la Ley Orgánica Constitucional sobre Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; el artículo 5º de la ley Nº 16.436; el artículo 65 de la ley 16.840; la Ley Nº 20.083, en especial la partida 07, capítulo 01, programa 07, subtítulo 24 e ítem 02 y 03 del presupuesto del Ministerio de Economía, Fomento y Reconstrucción, y la resolución Nº 55, de 1992, de la Contraloría General de la República.
+Decreto:
