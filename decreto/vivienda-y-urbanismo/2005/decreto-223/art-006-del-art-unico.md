@@ -1,0 +1,1 @@
+Artículo 6.- Los certificados que se presenten deben ser originales o bien fotocopias autorizadas por notario. Los documentos originales que se acompañen con fotocopias simples de los mismos, serán devueltos previo su cotejo.

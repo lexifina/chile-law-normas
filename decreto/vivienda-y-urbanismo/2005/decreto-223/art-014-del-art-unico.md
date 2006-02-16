@@ -1,0 +1,1 @@
+Artículo 14.- Copia de las resoluciones no apeladas por los Revisores serán remitidas a la Dirección del Registro por las SEREMI. Asimismo, copia de las apelaciones falladas por la Comisión serán remitidas a la Dirección del Registro quien las remitirá a las respectivas SEREMI.
