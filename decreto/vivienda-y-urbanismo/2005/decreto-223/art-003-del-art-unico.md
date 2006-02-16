@@ -1,0 +1,1 @@
+Artículo 3.- Podrán inscribirse en el Registro y permanecer inscritas en él las personas naturales que cumplan con los requisitos exigidos en el artículo 3º de la ley Nº 20.071. La inscripción tendrá carácter indefinido.
