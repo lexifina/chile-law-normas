@@ -1,0 +1,1 @@
+Artículo 10.- Si estando la inscripción en trámite se produce cualquier cambio o modificación en los antecedentes del interesado, éste deberá comunicarlo al Registro en un plazo no superior a 30 días, contados desde la fecha del respectivo cambio o modificación.
