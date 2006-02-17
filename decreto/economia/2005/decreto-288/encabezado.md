@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 460, DE 1978
+Núm. 288.- Santiago, 2 de noviembre de 2005.- Visto: Lo dispuesto en el artículo 2º del decreto supremo Nº 458, de 1975, del Ministerio de Vivienda y Urbanismo, mediante el cual se fijó el nuevo texto de la Ley General de Urbanismo y Construcciones; en el capítulo 5 del título 5 del decreto supremo Nº 47, de 1992, del Ministerio de la Vivienda y Urbanismo, por medio del cual se aprobó la Ordenanza General de Urbanismo y Construcciones; en el decreto con fuerza de ley Nº 1.674; en la ley Nº 19.496, sobre Protección de los Derechos de los Consumidores; la facultad que me confiere el artículo 32, número 8, de la Constitución Política del Estado y la resolución Nº 520, de la Contraloría General de la República, de 1996.
+Considerando:
+Que por decreto supremo Nº 530, de 1941, del ex Ministerio de Fomento, se establecieron especificaciones generales aplicables a todos los cementos susceptibles de ser empleados en la confección de elementos de resistencia de obras públicas y edificios;
+Que es necesario asegurar el cumplimiento de los reglamentos técnicos aplicables al producto señalado precedentemente, debido al riesgo que para los consumidores implica la falta de cumplimiento de los requisitos técnicos establecidos.
+Decreto:
