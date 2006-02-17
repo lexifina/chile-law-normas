@@ -1,5 +1,6 @@
 1.- Apruébanse las siguientes fórmulas tarifarias para obtener los precios máximos y cargo fijo aplicables a los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas entregados por el Servicio Municipal de Agua Potable y Alcantarillado de Maipú, SMAPA, para el sector Los Bosquinos.
-a) Fórmulas tarifarias para usuarios finales a.1 Cargo fijo mensual por cliente ($/mes): CFCL
+a) Fórmulas tarifarias para usuarios finales
+a.1 Cargo fijo mensual por cliente ($/mes): CFCL
 CFCL = CF x IN1
 a.2 Cargo variable por consumo de agua potable
 en período no punta ($/m3): CVAP
@@ -15,8 +16,7 @@ de aguas servidas ($/m3): CVAL
 CVAL = CV7 x IN8 + CV8 x IN9
 b) Descripción de variables
 La descripción de las variables incorporadas en las fórmulas tarifarias anteriores y sus respectivos valores, a enero de 2003, son los que a continuación se señalan:
-b.1 Definición y valorización de los cargos
-tarifarios:
+b.1 Definición y valorización de los cargos tarifarios:
 Variable Definición Valor
 CF Cargo fijo por cliente. 104
 CV1 Cargo variable por producción de agua
@@ -38,10 +38,7 @@ aguas servidas. 41,48
 CV8 Cargo variable por disposición de
 aguas servidas. 116,86
 b.2 Polinomios de indexación:
-IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10,
-IN11, IN12, IN13, IN14, IN15 e IN16 son los
-polinomios de indexación de tarifas, y se calculan
-utilizando la siguiente fórmula general:
+IN1, IN2, IN3, IN4, IN5, IN6, IN7, IN8, IN9, IN10, IN11, IN12, IN13, IN14, IN15 e IN16 son los polinomios de indexación de tarifas, y se calculan utilizando la siguiente fórmula general:
 INi = ai x IIPC + bi x IIPMI+ ci x IIPMN
 donde:
 IIPC : Indice del Indice de Precios al
@@ -68,7 +65,46 @@ publicado por el INE e IPMNo el
 correspondiente a enero de 2003.
 IPMNo = 198,07.
 Los valores de ai, bi y ci, para los INi son los siguientes:
-VER DIARIO OFICIAL DE 27.12.2004, PÁGINA 6.
+Variable Definición Ini ai bi ci
+CF Cargo fijo por cliente 1 0,5940 0,0890 0,3170
+Cargo variable por
+producción de agua
+CV1 potable en periodo
+no punta 2 0,2411 0,2901 0,4688
+Cargo variable por
+producción de agua
+CV2 potable en periodo punta 3 0,2162 0,2564 0,5274
+Cargo variable de
+sobreconsumo por
+producción de agua
+potable en periodo
+CV3 no punta 4 0,1033 0,1405 0,7562
+Cargo variable por
+distribución de agua
+CV4 potable en periodo
+no punta 5 0,4567 0,4669 0,0764
+Cargo variable por
+distribución de agua
+CV5 potable en periodo
+punta 6 0,4121 0,5019 0,0860
+Cargo variable de
+sobreconsumo por
+distribución de agua
+potable en periodo
+CV6 no punta 7 0,2189 0,6440 0,1371
+Cargo variable por
+recolección de
+CV7 aguas servidas 8 0,6054 0,2342 0,1604
+Cargo variable por
+disposición de aguas
+CV8 servidas 9 0,1202 0,3692 0,5106
+Grifos contra incendio 10 0,0500 0,4772 0,4728
+Corte y Reposición 11 0,0500 0,7001 0,2499
+Riles 16 0,0806 0,3354 0,5840
+AFR Producción 12 0,0055 0,0290 0,9655
+AFR Distribución 13 0,1140 0,6911 0,1949
+AFR Recolección 14 0,0000 0,3218 0,6782
+AFR Disposición 15 0,2864 0,0836 0,6300
 2. Aplicación de las fórmulas tarifarias y otros cargos
 Las tarifas a cobrar a los usuarios corresponderán a los valores de los cargos resultantes de aplicar las fórmulas respectivas, definidas en el punto anterior, los que se sumarán en la boleta o factura cuando corresponda. Dichos cargos son los siguientes:
 2.1 Cargo fijo mensual por cliente:
@@ -193,8 +229,7 @@ Cr +6 , P total, nitrógeno amoniacal,
 sulfuros y sulfatos
 Grupo 5 : PEGrupo 6:As y Hg
 Grupo 7 : HC
-El índice IN16 corresponde al definido en el punto
-1 de este decreto.
+El índice IN16 corresponde al definido en el punto 1 de este decreto.
 6. Los valores que resulten de la aplicación del presente decreto se modificarán de acuerdo a lo dispuesto en el artículo 11º del D.F.L. Nº 70, de 1988, del Ministerio de Obras Públicas.
 La facturación de los consumos registrados se realizará aplicando las tarifas vigentes a la fecha de lectura de esos consumos, fecha que además determinará si corresponde período punta o no punta.
 Dichas tarifas se recargarán con el Impuesto al Valor Agregado (IVA), exceptuándose de este recargo los aportes de financiamiento reembolsables definidos en el punto 3 de este decreto.
