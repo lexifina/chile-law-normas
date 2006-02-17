@@ -1,0 +1,1 @@
+Artículo transitorio.- Para proceder a las primeras designaciones de integrantes del Consejo del Arte y la Industria Audiovisual, el requisito indicado en el Nº 5 del artículo 2º de esta resolución, será el número de asociados existentes al 10 de noviembre de 2004, fecha de publicación de la ley Nº 19.981, acreditado mediante el registro oficial pertinente de la organización.
