@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio de Santa Cruz de la Sierra Constitutivo de la Secretaría General Iberoamericana, adoptado el 15 de noviembre de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
