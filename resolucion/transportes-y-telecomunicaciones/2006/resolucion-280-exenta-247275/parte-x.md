@@ -22,10 +22,8 @@ Limitada 40 4 330
 05 Transportes
 Nueva Línea
 Seis Limitada 17 11 330
-07 Sociedad de
-Transportes de
-Pasajeros y
-Servicios.
-Alto Hospicio
-S.A. 18 16 330
+07 Sociedad Comercial
+Inmobiliaria y de
+Servicios Arturo
+Prat S.A. 18 16 330
 2º Declárase desierta la presente licitación en relación al Grupo de Circuitos Nº 06, al no haberse presentado ofertas válidas respecto de éste.
