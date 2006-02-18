@@ -1,0 +1,2 @@
+1º Se suspende el funcionamiento de la barrera sanitaria para la realización de control, vigilancia y fiscalización del transporte de mariscos, que se encuentra ubicada en el control carretero de Pichirropulli, comuna de Paillaco, provincia de Valdivia, Décima Región de Los Lagos.
+2º La presente resolución rige a contar de esta fecha, sin perjuicio de su posterior publicación en el Diario Oficial.
