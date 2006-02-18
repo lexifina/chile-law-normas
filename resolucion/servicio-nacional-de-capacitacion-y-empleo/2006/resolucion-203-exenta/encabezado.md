@@ -1,0 +1,7 @@
+ESTABLECE PROCEDIMIENTOS PARA EL PROCESO DE LIQUIDACIONES DE ACCIONES DE CAPACITACION CORRESPONDIENTES A LA OPERACIÓN RENTA 2006
+Núm. 203 exenta.-. Santiago, 2 de febrero de 2006.- Vistos:
+1. El artículo 2°, letra c) de la ley 19.518, sobre Estatuto de Capacitación y Empleo, que establece entre las obligaciones del Servicio las de estimular y supervigilar las acciones y programas de capacitación que desarrollen las empresas, de acuerdo con las disposiciones contempladas en la ley.
+2. El artículo 83, letra f) del citado cuerpo legal, que entrega al Servicio Nacional de Capacitación y Empleo la atribución de supervigilar los programas de capacitación que desarrollan las empresas, autorizar y fiscalizar el uso de los incentivos y subsidios establecidos para ese fin, en conformidad a lo dispuesto en la citada ley 19.518.
+3. El artículo 85, que faculta especialmente al (la) Director(a) Nacional para impartir las instrucciones de carácter general y obligatorio, así como también adoptar todas las resoluciones y providencias que sean necesarias para el cumplimiento de los fines del Servicio y su buena marcha administrativa.
+Teniendo presente: Las facultades que me otorga el artículo 85, que faculta especialmente al (la) Director(a) Nacional para impartir las instrucciones de carácter general y obligatorio, así como también adoptar todas las resoluciones y providencias que sean necesarias para el cumplimiento de los fines del Servicio y su buena marcha administrativa.
+Resuelvo:
