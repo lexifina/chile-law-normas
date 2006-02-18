@@ -1,0 +1,1 @@
+Artículo 52.- Las multas establecidas en el DFL Nº 235, de 1999, del Ministerio de Agricultura, serán aplicadas por el Servicio Agrícola y Ganadero de acuerdo con el procedimiento contenido en el párrafo IV, Título 1 de la ley Nº 18.755.
