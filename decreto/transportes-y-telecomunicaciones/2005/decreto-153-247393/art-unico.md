@@ -1,0 +1,1 @@
+Artículo único: En el artículo 3 bis del decreto supremo Nº 130, de 2001, del Ministerio de Transportes y Telecomunicaciones, reemplázase la expresión "1º de septiembre de 2005" por "1º de marzo de 2006".
