@@ -1,18 +1,39 @@
 1º.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta Engraulis ringens, Sardina común Strangomera bentincki y Jurel Trachurus murphyi, correspondiente al Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el periodo comprendido entre la fecha de la presente Resolución y el 31 de diciembre de 2009, se efectuará de la siguiente manera:
 A) Pesquería artesanal de Anchoveta
-Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
-a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 84,94% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Único 10.04.214: 2,68% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-c) Asociación de Armadores Cerqueros de Chiloé A.G., Registro de Asociaciones Gremiales 3532: 4,39% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573: 6,96% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 1,02% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-B) Pesquería artesanal de Sardina común Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
-a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 84,40% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Único 10.04.214: 2,40% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-c) Asociación de Armadores Cerqueros de Chiloé A.G., Registro de Asociaciones Gremiales 3532: 7,12% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573: 5,22% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
-0,86% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
+1. Área Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
+a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 5.676 toneladas anuales, fraccionadas de la siguiente manera:
+- 2.838 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de jumio de 2006; y
+- 2.838 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
+b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Único 10.04.214: 180 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 90 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
+- 90 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
+c) Asociación de Armadores Cerqueros de Chiloé A.G., Registro de Asociaciones Gremiales 3532: 294 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 147 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
+- 147 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
+d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573, Registro Sindical Único 10.02.0409: 466 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 233 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
+- 233 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
+e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 67 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 33 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
+- 34 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
+B) Pesquería artesanal de Sardina común
+1. Área Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
+a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 15.165 toneladas anuales, fraccionadas de la siguiente manera:
+- 7.582 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
+- 7.583 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
+b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Único 10.04.214: 432 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 216 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
+- 216 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
+c) Asociación de Armadores Cerqueros de Chiloé A.G.,
+Registro de Asociaciones Gremiales 3532: 1.280 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 640 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
+- 640 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
+d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573: 938 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 469 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
+- 469 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
+e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 154 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 77 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
+- 77 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
 C) Pesquería artesanal de Jurel
 Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
 a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156- 10: 97,066% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
@@ -22,7 +43,8 @@ d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Ra
 e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 2,509% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
 Los porcentajes antes indicados sólo serán modificados por efecto de las variaciones que experimenten las organizaciones de pescadores artesanales en su composición, las que serán consideradas en la distribución del año calendario siguiente.
 2.- De conformidad con lo dispuesto en el numeral anterior, la distribución del año 2006 será la siguiente:
-A) Pesquería artesanal de Anchoveta Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
+A) Pesquería artesanal de Anchoveta
+Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
 a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 4.205 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 3.995 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006; y
 - 210 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
