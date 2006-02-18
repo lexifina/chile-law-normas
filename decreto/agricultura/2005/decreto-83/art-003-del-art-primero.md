@@ -1,0 +1,1 @@
+Artículo 3.- La coordinación general del Programa estará radicada en la Subsecretaría de Agricultura, la que se ejercerá a nivel nacional a través de ODEPA y a nivel regional a través de las Secretarías Regionales Ministeriales de Agricultura correspondientes.
