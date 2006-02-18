@@ -1,0 +1,4 @@
+Para efectos de proceder a la emisión del certificado de liquidación de acciones de capacitación, con los montos debidamente visados por el Sence, los contribuyentes que pretendan hacer uso del incentivo tributario establecido en la ley Nº 19.518 deberán ratificar a través de la declaración jurada notarial, cuyo formato se adjunta, y presentar en la Dirección Regional del Sence la información que se detalla, adjuntando además respecto de cada trabajador la liquidación de sueldo del mes previo al de inicio del curso.
+- Identificación de los trabajadores participantes en cursos de capacitación contratados por el contribuyente durante el año 2005 con sus respectivos RUT y nombres completos.
+- Identificación de los cursos de capacitación contratados por el contribuyente durante el año 2005, con su respectivo código, nombre y fecha de ejecución.
+- Identificación de los Organismos Técnicos de Capacitación con que contrataron dichos cursos de capacitación.
