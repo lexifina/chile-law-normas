@@ -1,0 +1,1 @@
+Artículo 50.- El laboratorio acreditado que otorgare un certificado sin haber practicado el examen correspondiente o que consigne en él datos distintos a los resultados obtenidos en el análisis practicado, será sancionado con una multa de doscientas unidades tributarias mensuales.
