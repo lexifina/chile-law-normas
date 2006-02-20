@@ -1,0 +1,1 @@
+Artículo 15. La autoridad marítima no otorgará autorización de zarpe a aquellas embarcaciones pesqueras que, habiéndoles sido designado un observador, éste no figurare entre la dotación a bordo de la nave.
