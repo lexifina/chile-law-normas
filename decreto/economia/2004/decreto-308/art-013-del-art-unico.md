@@ -1,0 +1,1 @@
+Artículo 13. La Subsecretaría informará oportunamente a la Gobernación Marítima o a la Capitanía de Puerto, según corresponda, respecto de la nómina de observadores y las embarcaciones pesqueras a las que éstos han sido asignados, según lo dispuesto en el artículo 7 letra g) del presente reglamento.
