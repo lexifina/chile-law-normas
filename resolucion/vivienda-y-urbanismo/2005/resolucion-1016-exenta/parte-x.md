@@ -1,7 +1,8 @@
 1. Apruébese la nómina de postulantes seleccionados para el otorgamiento de subsidios habitacionales en la modalidad Fondo Concursable para Proyectos Habitacionales Solidarios correspondiente al 14º llamado, para atender a postulantes que integran los proyectos en las tipologías de construcción en nuevos terrenos en la IX Región de la Araucanía.
 Modalidad de Proyectos Monto Recursos
-Construcción en Nuevos Terrenos 57.160 UF
-Nómina de Comités adjudicados, Fondo Solidario Modalidad Construcción en nuevos terrenos:
+Construcción en Nuevos Terrenos 60.520 UF
+Nómina de Comités adjudicados, Fondo Solidario Modalidad
+Construcción en nuevos terrenos:
 s
 a
 a i
