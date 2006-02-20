@@ -1,0 +1,2 @@
+Artículo 6. La Subsecretaría coordinará el embarque de los observadores a bordo de las naves pesqueras, debiendo informar con antelación suficiente al armador sobre tal propósito. Para tal efecto, podrá requerir al armador la planificación de los zarpes y recaladas de las naves, encontrándose los armadores obligados a entregar oportunamente dicha información.
+Asimismo, la Subsecretaría deberá entregar oportunamente a la autoridad marítima correspondiente la nómina de las embarcaciones que deban zarpar con un observador a bordo.
