@@ -1,0 +1,7 @@
+DECLARA VACANTES Y ABRE PERIODO EXTRAORDINARIO DE NOMINACIONES PARA CARGOS QUE INDICA DE CONSEJO ZONAL DE PESCA DE LA III Y IV REGIONES
+Núm. 27.- Santiago, 17 de enero de 2006.- Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 453 de 1992, N° 421 de 2000 y N° 159 de 2005, todos del Ministerio de Economía, Fomento y Reconstrucción; el Informe de Cómputos emitido por la Comisión establecida mediante Resolución N° 768 de 2005 de la Subsecretaría de Pesca; la Ley Nº 10.336.
+Considerando:
+Que el Decreto Supremo Nº 159 de 2005, antes individualizado, abrió un periodo extraordinario para efectos de proceder a la nominación de los cargos declarados vacantes en el anterior proceso, disponiendo que las postulaciones debían efectuarse en la forma y de acuerdo con los requisitos previstos en el D.S. Nº 453 de 1992, modificado por D.S. Nº 421 de 2000, ambos del Ministerio de Economía, Fomento y Reconstrucción.
+Que habiéndose efectuado el proceso de nominaciones señalado en el D.S. Nº 159 de 2005, la Comisión Evaluadora de Nominaciones ha recomendado declarar vacantes los cargos que se indican del Consejo Zonal de Pesca de la III y IV Regiones, por no presentarse postulaciones conforme las normas reglamentarias vigentes.
+Que en consecuencia corresponde abrir un periodo extraordinario de postulaciones.
+Decreto:
