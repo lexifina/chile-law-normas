@@ -1,0 +1,1 @@
+Artículo 3. Los observadores serán designados mediante resolución de la Subsecretaría de Pesca y su función consistirá en la recopilación de datos en las operaciones de pesca y procesamiento. Para llevar adelante sus labores el observador estará facultado para utilizar instrumental científico.
