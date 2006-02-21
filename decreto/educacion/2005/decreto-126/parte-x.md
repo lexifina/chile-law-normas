@@ -1,0 +1,1 @@
+Sustitúyese el decreto supremo Nº 139, de 1998, del Ministerio de Educación, que introduce modificaciones al decreto supremo Nº 52, de 1995, del Ministerio de Educación que Reglamenta Becas Indígenas y fija su texto refundido, en la forma que a continuación se indica:
