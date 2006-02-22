@@ -1,0 +1,3 @@
+1º Reconócese los Certificados de Examen de Tipo para los productos indicados en la Tabla II precedente, otorgados por el Organismo autorizado por la Comunidad Europea, IMQ S.p.A., con domicilio en Vía Quintiliano, 43, 20138 Milán, Italia, de acuerdo a lo dispuesto en el punto 5.4 de la resolución exenta Nº 527, de 1985, de esta Superintendencia.
+2º La presente resolución sólo es válida con los antecedentes tenidos a la vista por esta Superintendencia; cualquier modificación sobre el particular, deberá ser informada oportunamente por el interesado, para su evaluación.
+3º La presente resolución entrará en vigencia una vez que ésta haya sido publicada en el Diario Oficial, por cuenta del interesado.
