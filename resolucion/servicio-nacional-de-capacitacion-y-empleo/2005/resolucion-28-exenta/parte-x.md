@@ -5,6 +5,7 @@ c) Jóvenes atendidos en programas del Servicio Nacional de Menores, SENAME, may
 d) Personas sujetas a medidas alternativas a la privación de libertad de acuerdo a los registros de Gendarmería de Chile.
 e) Personas beneficiarias de programas del Consejo Nacional para el Control de Estupefacientes, CONACE, mayores de 16 años.
 f) Beneficiarios del Programa Chile Solidario del Ministerio de Planificación y Cooperación, MIDEPLAN, mayores de 16 años.
-g) Beneficiarios del Programa ChileCalifica del Ministerio de Educación, MINEDUC, en su línea de Nivelación de Estudios o Educación para Adultos h) Beneficiarios de Programa Sociales del Servicio Nacional de Capacitación y Empleo, SENCE.
+g) Beneficiarios del Programa ChileCalifica del Ministerio de Educación, MINEDUC, en su línea de Nivelación de Estudios o Educación para Adultos
+h) Beneficiarios de Programa Sociales del Servicio Nacional de Capacitación y Empleo, SENCE.
 2.- La condición de beneficiario deberá acreditarse mediante certificado del Ministerio o Servicio que administre el programa respectivo.
 3.- Publíquese copia íntegra de la presente resolución en el Diario Oficial.
