@@ -1,0 +1,4 @@
+DETERMINA ORDEN DE SUBROGACION PARA EL DESEMPEÑO DEL CARGO DE DIRECTOR EJECUTIVO DEL FOSIS
+Núm. 62.- Santiago, 25 de enero de 2006.- Vistos: Lo dispuesto en el título II de la ley Nº 18.989; lo establecido en los artículos 73 y siguientes de la ley Nº 18.834, especialmente en su artículo 75; lo prescrito en la resolución Nº 520, de 1996, de la Contraloría General de la República; lo establecido en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y lo dispuesto en el decreto supremo Nº 80, de 2000, del Ministerio de Planificación y Cooperación;
+Considerando: Lo resuelto por el Consejo del Fondo de Solidaridad e Inversión Social (FOSIS), en su sesión ordinaria número nonagésima primera, de fecha 25 de enero de 2006;
+Decreto:
