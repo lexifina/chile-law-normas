@@ -1,0 +1,1 @@
+Suprímese, a contar del día 24 de febrero del 2006, la Suboficina de Registro Civil que funciona en el Hospital de Calama. Las actuaciones correspondientes a esta Suboficina se continuarán cumpliendo en la Oficina de Registro Civil e Identificación de Calama, la que se hará cargo también de la custodia de sus registros.
