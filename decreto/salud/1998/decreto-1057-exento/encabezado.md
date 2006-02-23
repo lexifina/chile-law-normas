@@ -1,3 +1,0 @@
-DECLARA NORMA OFICIAL DE LA REPUBLICA
-Núm. 1.057 exento.- Santiago, 17 de noviembre de 1998.- Visto: Lo solicitado por el Instituto Nacional de Normalización en su oficio Nº 12.748-300, de 22 de mayo de 1997; lo informado mediante memorándum 9B Nº 894, de 15 de septiembre de 1998 del Jefe de la División de Salud Ambiental del Ministerio de Salud; lo establecido en el artículo 1º Nº 30, del decreto supremo Nº 654, de 1994, del Ministerio del Interior; en la resolución Nº 520, de 1996, de la Contraloría General de la República; las atribuciones que me confieren los artículos 4º letra f) y 6º del decreto ley Nº 2.763, de 1979 y teniendo presente lo dispuesto en los artículos 24 y 32 Nº 8 de la Constitución Política de la República,
-D e c r e t o:
