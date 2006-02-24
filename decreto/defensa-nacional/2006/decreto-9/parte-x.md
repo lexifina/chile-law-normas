@@ -1,0 +1,3 @@
+1.- Derógase a partir del 15 de febrero del presente año, la zona de Protección del Aeródromo Los Cerrillos y sus radioayudas, establecida en el decreto supremo Nº 146 (AV) del 16 de marzo de 1992, del Ministerio de Defensa Nacional, que aprobó el Plano de Protección Nº PP-91-01 elaborado por la Dirección General de Aeronáutica Civil.
+2.- Manténgase vigente la Zona de Protección para el Aeródromo El Bosque establecida en el decreto supremo Nº 146 (AV) del 16 de marzo de 1992, del Ministerio de Defensa Nacional, antes individualizado.
+3.- Atendida la derogación de la Zona de Protección del Aeródromo Los Cerrillos, incorpórese este decreto supremo en los instrumentos de planificación territorial correspondientes.
