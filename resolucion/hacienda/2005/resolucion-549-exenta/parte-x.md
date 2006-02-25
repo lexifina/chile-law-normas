@@ -9,7 +9,7 @@ Los estados financieros se deberán presentar en papel en un original y una copi
 Además, deberá incluirse una declaración jurada de responsabilidad respecto de la veracidad de toda la información incorporada en los estados financieros trimestrales y anuales, la que también deberá ser firmada por la persona señalada en el párrafo anterior.
 A.3. Fechas de cierre y Plazos de presentación Los estados financieros deberán estar referidos a las siguientes fechas de cierre: 31 de marzo, 30 de junio, 30 de septiembre y 31 de diciembre de cada año.
 Los estados financieros trimestrales, individuales y consolidados, correspondientes a marzo, junio y septiembre deberán presentarse dentro del plazo de sesenta (60) días contado desde la fecha de cierre del respectivo trimestre calendario.
-El plazo de presentación de los estados financieros anuales será de sesenta (60) días contado desde la fecha de cierre del ejercicio anual. En caso de sociedades que tengan fechas distintas del 31 de diciembre para el cierre del ejercicio anual, éstas deberán informar de esta situación a este Servicio en forma previa a la primera presentación de estados financieros que deba efectuar, y los plazos anteriores deberán aplicarse en relación a dicho cierre considerando el resto de los períodos como de carácter interino.
+El plazo de presentación de los estados financieros anuales será de noventa (90) días contado desde la fecha de cierre del ejercicio anual. En caso de sociedades que tengan fechas distintas del 31 de diciembre para el cierre del ejercicio anual, éstas deberán informar de esta situación a este Servicio en forma previa a la primera presentación de estados financieros que deba efectuar, y los plazos anteriores deberán aplicarse en relación a dicho cierre considerando el resto de los períodos como de carácter interino.
 A.4. Estados financieros trimestrales y anuales Los estados financieros deberán incluir, al menos, lo siguiente:
 1) Balance general.
 2) Estado de resultados.
@@ -33,7 +33,9 @@ Descripción de cada una de las actividades y negocios que desarrolla.
 6) Políticas de inversión y financiamiento adoptadas por la sociedad.
 7) Política de dividendos o retiro de utilidades según corresponda, para los próximos años.
 8) Información sobre hechos relevantes o esenciales.
-9) Estados financieros anuales auditados, de acuerdo a lo dispuesto en las letras a. y b. del literal A.4. de la presente resolución.
+9) Estados financieros anuales auditados, de acuerdo a lo dispuesto en el numeral 1., literal A.4., de la presente resolución.
 Los requisitos mínimos de información aquí establecidos deberán ser complementados con toda la información que se estime esencial, bajo exclusiva responsabilidad, de los directores o administradores en ejercicio de la sociedad.
-2. VIGENCIA
+2 DISPOSICIÓN TRANSITORIA
+Respecto de los estados financieros trimestrales y anual, individuales y consolidados, referidos al ejercicio 2006 que se remitan a este Servicio en cumplimiento de esta resolución, no será obligación presentarlos en forma comparativa con igual período del año anterior.
+3. VIGENCIA
 Las disposiciones establecidas en la presente resolución comenzarán a regir a contar de esta fecha.-
