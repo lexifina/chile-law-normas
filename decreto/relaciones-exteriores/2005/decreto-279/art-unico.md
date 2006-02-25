@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo para el Ingreso y Tránsito de Nacionales Chilenos y Peruanos en Calidad de Turistas con Documento de Identidad entre el Gobierno de la República de Chile y el Gobierno de la República del Perú, suscrito el 6 de julio de 2005; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
