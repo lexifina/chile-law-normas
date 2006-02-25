@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Hermano Eugenio Eyraud", con domicilio en la provincia de Isla de Pascua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de noviembre de 2004, 17 de junio y 15 de noviembre de 2005, todas otorgadas en la Notaría Pública de Isla de Pascua, de don Jacobo Hey Patoa.
