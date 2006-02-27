@@ -1,0 +1,1 @@
+Artículo 31°: El seguimiento y la evaluación de los resultados e impactos conseguidos por el conjunto de incentivos otorgados al cliente, así como por los apoyos brindados por los instrumentos, se realizarán de acuerdo a los procedimientos que la Institución establezca para tales efectos.

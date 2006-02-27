@@ -1,0 +1,1 @@
+3. Póngase en ejecución el documento que reglamenta la entrega de Incentivos Económicos de Fomento Productivo, el que se considera como parte integrante de esta resolución y autorízase a los directores Regionales de INDAP y Jefes de Area para ponerlo en operación.

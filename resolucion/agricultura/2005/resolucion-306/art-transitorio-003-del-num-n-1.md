@@ -1,0 +1,1 @@
+Artículo 3°: No obstante lo anterior, los incentivos que a la entrada en vigencia del presente Reglamento se encontraren en proceso de postulación o pendientes de pago, continuarán tramitándose de acuerdo a las respectivas Bases Generales y Normas Técnicas y Operativas que los regulan, hasta la completa ejecución de los apoyos demandados.

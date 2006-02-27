@@ -1,0 +1,1 @@
+Artículo 29°: Los gastos que demande la aplicación de los incentivos a que se refiere este Reglamento se imputarán a los recursos que para estos efectos se consignen anualmente en la Ley de Presupuestos para INDAP.
