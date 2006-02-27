@@ -1,0 +1,1 @@
+Artículo 14°: Los instrumentos destinados al Fomento a la Inversión entregarán apoyos para incrementar y/o mejorar los niveles de capitalización de los(as) beneficiarios(as) y para posibilitar la transformación productiva y tecnológica de éstos.

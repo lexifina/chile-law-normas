@@ -1,0 +1,1 @@
+Artículo 7°: Los incentivos a que se refiere el presente Reglamento serán compatibles con los establecidos en otros cuerpos legales o reglamentarios sobre fomento a la actividad silvoagropecuaria y agroindustrial.
