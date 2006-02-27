@@ -1,0 +1,13 @@
+Artículo 4°: Los instrumentos que financian estos incentivos deberán incorporar elementos que aseguren su eficiencia, eficacia y transparencia en el tiempo, a través de los siguientes principios orientadores:
+a. Los instrumentos deberán estar diseñados y operar en coherencia con: la Política de Estado para la Agricultura Chilena; los desafíos sectoriales; el marco de orientaciones estratégicas de la Institución; y las propuestas y políticas para el desarrollo silvoagropecuario de cada Región.
+b. La operación de los instrumentos deberá realizarse en concordancia con las definiciones estratégicas regionales y territoriales de desarrollo, proyectándose gradualmente sobre la base de un trabajo articulado y coordinado con instituciones públicas y/o privadas presentes en el territorio donde operan, especialmente aquellas de fomento productivo.
+c. Los instrumentos deberán considerar acciones de participación de los(as) beneficiarios(as), que contribuyan a transparentar la acción de INDAP y mejorar la ejecución de los mismos.
+d. Los instrumentos deberán considerar elementos y criterios que orienten las intervenciones en función de logro de resultados e impacto.
+e. El diseño y ejecución de los instrumentos deberá considerar la integración y complementación de los mismos, en función de las necesidades del(a) beneficiario(a) y su negocio.
+f. Los instrumentos deberán reconocer la asociatividad y la gestión empresarial como elementos centrales para que la Agricultura Campesina desarrolle en mejor forma sus estrategias de negocios.
+g. Los instrumentos deberán dar cuenta de la realidad, necesidades y características de los(as) beneficiarios(as).
+h. Las decisiones en torno a la gestión de los instrumentos, deberán tender a desconcentrarse, recayendo en los niveles regionales y locales, según la magnitud del impacto de la intervención, para dar cuenta en mejor forma de las particularidades de cada territorio.
+i. La operación y entrega de los instrumentos deberán reconocer y acoger las diferencias culturales, étnicas, raciales y lingüísticas de los beneficiarios de INDAP provenientes de pueblos indígenas.
+j. Los instrumentos deberán reconocer las barreras culturales asociadas al género, creando condiciones para asegurar el acceso y participación en igualdad de condiciones a hombres y mujeres que tengan la calidad de beneficiario(a) de INDAP.
+k. Los instrumentos deberán operar con financiamiento compartido, es decir, financiamiento de INDAP y de los(as) beneficiarios(as), quienes pueden aportar financiamiento propio o de otras instituciones que patrocinen su demanda.
+m. El (la) beneficiario(a) deberá asumir el riesgo de su proyecto, que INDAP apoya con sus instrumentos.
