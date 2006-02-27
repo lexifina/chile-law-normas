@@ -1,0 +1,1 @@
+Artículo 10°: Serán beneficiarios(as) de los incentivos las personas que acrediten la calidad de pequeño(a) productor(a) agrícola o de campesino(a) y las organizaciones formadas mayoritariamente por ellos.
