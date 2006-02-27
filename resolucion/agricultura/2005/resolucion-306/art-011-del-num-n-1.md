@@ -1,0 +1,14 @@
+Artículo 11°: Los requisitos generales que deben cumplir los(as) beneficiarios(as) para postular a los incentivos son:
+a. Presentar una demanda a la Agencia de área, Dirección Regional o Dirección Nacional de INDAP, según corresponda, de acuerdo a los procedimientos que señalen las normativas específicas del instrumento al cual postula, ya sea directamente o a través de una institución, entidad administradora y/o ejecutora de éste.
+b. No estar recibiendo simultáneamente otro(s) incentivo(s) regulado(s) por este Reglamento, para cofinanciar un mismo apoyo con el mismo objetivo, salvo en situaciones de emergencia calificadas por la Institución u otras situaciones excepcionales, tales como emergencias, emergencias agrícolas o catástrofes calificadas por otras autoridades de gobierno y que afectan la actividad económica silvoagropecuaria y/o agroindustrial.
+c. No tener deudas morosas con INDAP, adquiridas en forma directa o en calidad de aval o codeudor solidario, tanto al postular como cuando el INDAP constate las condiciones de admisibilidad para acceder al instrumento que postula. Este requerimiento es exigible tanto para los(as) beneficiarios(as) como para las organizaciones formadas mayoritariamente por ellos. Se precisa que el aval o codeudor solidario queda en mora desde la misma fecha en que queda en mora el deudor principal.
+d. Suscribir y entregar a INDAP una Carta Compromiso en la cual el postulante declare:
+- Cumplir con los requisitos para ser beneficiario(a) de INDAP y cliente del instrumento al cual postula.
+- Aceptar y dar fiel cumplimiento a las regulaciones del Reglamento General para la entrega de Incentivos Económicos de Fomento Productivo y a las normativas específicas que regulan los instrumentos al cual postula.
+- Que si INDAP le asigna el(los) incentivo(s) solicitado(s) se compromete(n) a implementar los apoyos previstos en el instrumento al cual postula.
+- Que todos los antecedentes que respaldan su postulación son veraces.
+- El compromiso de entregar, cuando INDAP le solicite, toda la documentación que respalde el buen uso de los recursos recibidos y una declaración jurada dando cuenta de la buena ejecución de éstos.
+- El compromiso de cofinanciar los apoyos requeridos con recursos propios o asegurar para ello aportes provenientes de otras entidades, en las formas y plazos que indique las normativas específicas del instrumento al cual postula.
+- El compromiso de asumir un mayor cofinanciamiento que el comprometido en la postulación, cuando INDAP no asigne el total de los incentivos solicitados.
+- El compromiso de comunicar a INDAP oportunamente, cuando decida renunciar a los incentivos que se le hayan adjudicado.
+- El compromiso de aceptar, facilitar y apoyar los procesos de fiscalización, supervisión, seguimiento y evaluación del(os) incentivo(s) otorgado(s), así como también la calidad de los apoyos recibidos y las distorsiones que eventualmente pudieran ocurrir.

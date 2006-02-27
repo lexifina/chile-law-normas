@@ -1,0 +1,1 @@
+Artículo 5°: Los aspectos particulares, tales como: tipos de incentivo, campos de acción, porcentajes y montos máximos, serán aprobados por el Director Nacional de INDAP en Normas Técnicas y Procedimientos Operativos específicos para cada instrumento.

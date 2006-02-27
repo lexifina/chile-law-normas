@@ -1,0 +1,1 @@
+Artículo 3°: INDAP materializa esta iniciativa de fomento productivo poniendo a disposición de sus beneficiarios(as) programas y servicios, en adelante instrumentos, que proveerán apoyos en ámbitos tales como: Desarrollo de Capacidades Productivas y Empresariales; Fomento a la Inversión; u otros que propendan al logro de los objetivos institucionales.
