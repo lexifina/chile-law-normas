@@ -1,0 +1,1 @@
+Artículo 25°: En aquellas situaciones en que en las demandas están involucrados recursos de incentivos y créditos y la instancia resolutiva no tenga facultades para aprobar alguno de éstos, la resolución deberá ser firmada por la instancia inmediatamente superior que tenga facultades para hacerlo.

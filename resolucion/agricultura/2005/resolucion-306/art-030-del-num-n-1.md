@@ -1,0 +1,1 @@
+Artículo 30°: La supervisión del uso correcto del conjunto de incentivos otorgados al cliente, la calidad de los apoyos brindados por los instrumentos y las distorsiones que eventualmente pudieran ocurrir, se realizará de acuerdo a los procedimientos que la Institución establezca para tales efectos.

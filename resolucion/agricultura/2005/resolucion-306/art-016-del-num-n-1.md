@@ -1,0 +1,1 @@
+Artículo 16°: Esta línea de procesos se iniciará con la difusión de los instrumentos, la que deberá permitir el acceso a la información, en igualdad de condiciones a los actuales y potenciales beneficiarios(as) de la Institución.

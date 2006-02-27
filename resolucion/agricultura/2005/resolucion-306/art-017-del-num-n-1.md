@@ -1,0 +1,1 @@
+Artículo 17°: Los(as) beneficiarios(as) podrán postular sus demandas en forma individual, agrupada u organizada, constituyéndose para ello en categorías de potenciales clientes, los cuales serán definidos en las normativas específicas de cada instrumento.
