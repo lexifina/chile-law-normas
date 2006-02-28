@@ -1,6 +1,6 @@
 # Resolución 2305 de 2002, Ministerio de Hacienda: CALIFICA DOCUMENTOS RESERVADOS EMANADOS DEL SERVICIO NACIONAL DE ADUANAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=200036&idVersion=2002-07-04>
-- Date: 2002-07-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de julio de 2002 (2002-07-04); publicada en el Diario Oficial el 4 de julio de 2002, promulgada el 28 de junio de 2002)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=200036&idVersion=2006-02-28>
+- Date: 2006-02-28 (LeyChile (BCN), versión «Última Versión» vigente desde el 28 de febrero de 2006 (2006-02-28))
 - Text layer: html
 - Units: full text (no article headings found)
