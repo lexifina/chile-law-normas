@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Asociación Nacional de Padres y Amigos de Niños con Déficit Atencional", que podrá usar también el nombre "O.N.G. Juntos de La Mano", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 3.653, con fecha 25 de septiembre de 2003, ante el Notario Público de Santiago, don Sebastián Aninat Salas, suplente del titular don Alvaro Bianchi Rosas.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
