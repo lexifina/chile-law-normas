@@ -1,0 +1,1 @@
+Artículo 29°: La Municipalidad podrá celebrar convenios de apoyo mutuo con entidades de Salud o establecer convenios con organismos, instituciones privadas o públicas para el control de la población canina callejera a través del control reproductivo (esterilización) y para la educación de la comunidad sobre la tenencia responsable y trato digno de caninos en general.
