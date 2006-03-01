@@ -1,0 +1,1 @@
+Artículo 6°: Los caninos deberán permanecer en el domicilio del propietario o cuidador en lugares debidamente cerrados que impidan su evasión. En el caso de perros bravos, se deberá proveer de todos los mecanismos tendientes a que el animal no esté en contacto con personas, potenciales víctimas.
