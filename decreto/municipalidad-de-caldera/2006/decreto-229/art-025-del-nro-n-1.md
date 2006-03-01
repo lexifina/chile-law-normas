@@ -1,0 +1,1 @@
+Artículo 25°: Las acciones derivadas de la aplicación de los artículos 19° y 22° de la presente ordenanza, ejecutadas por la Municipalidad, a través de su personal, no darán lugar a recurso ni indemnización de ninguna especie al propietario o tenedor del animal o reclamante, si se presentan fuera de los plazos estipulados para tal efecto.
