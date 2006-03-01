@@ -1,0 +1,1 @@
+Artículo 2°: Esta ordenanza se entiende complementaria al DS N° 89/02 del Ministerio de Salud que reglamenta la prevención de la rabia en el hombre y en los animales, demás normativa vigente y que en el futuro se dicte referente a esta materia por el Ministerio de Salud a través de la autoridad sanitaria, en colaboración con la Ilustre Municipalidad de Caldera.

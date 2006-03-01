@@ -1,0 +1,1 @@
+Artículo 14°: Será responsabilidad del propietario o tenedor del perro, en caso de mordeduras a terceros o daños a la propiedad, para lo cual deberá asumir los gastos médicos y/o materiales para reparar dichos daños y cumplir con las sanciones correspondientes, sin perjuicio de las normas de responsabilidad civil extracontractual contenidas en el Código Civil.
