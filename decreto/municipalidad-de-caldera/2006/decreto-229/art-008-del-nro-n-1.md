@@ -1,0 +1,2 @@
+Artículo 8°: Para la obtención de la licencia canina, el propietario deberá firmar un compromiso de cuidar y mantener su perro de acuerdo a las normas indicadas en esta ordenanza.
+Si el propietario es una persona menor de edad, será responsable, para todos los efectos legales, el adulto a cargo del menor de edad, padre o tutor legal en el domicilio consignado en la documentación para obtener la licencia.
