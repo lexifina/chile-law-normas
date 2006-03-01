@@ -1,0 +1,1 @@
+Artículo 31°: Ningún particular podrá dedicarse a recoger animales muertos desde domicilios particulares o bienes nacionales de uso público, cobrando por ello, sin las autorizaciones correspondientes.
