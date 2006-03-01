@@ -1,0 +1,1 @@
+Artículo 5°: Los propietarios o los tenedores de caninos tendrán la obligación de someterlos a la vacunación antirrábica a partir de los 6 meses de vida, y las sucesivas revacunaciones tendrán el carácter de obligatorias y anuales, acreditando esta vacunación mediante certificado emitido por médico veterinario.
