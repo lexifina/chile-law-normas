@@ -1,0 +1,1 @@
+Artículo 15°: En el caso que el animal cause lesiones graves en las personas, los propietarios, tenedores o afectados deberán realizar la denuncia respectiva a Carabineros de Chile, a fin de remitir los antecedentes al Ministerio Público.
