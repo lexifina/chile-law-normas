@@ -1,0 +1,1 @@
+Artículo primero: Autorízase para que cualquiera de los vehículos de la dotación del Ministerio del Interior, Nivel Central, pueda ser guardado excepcionalmente en su domicilio particular del funcionario individualizado de José Domingo Cañas 961, Depto. 961, comuna de Ñuñoa.
