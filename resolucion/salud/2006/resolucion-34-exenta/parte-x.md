@@ -1,0 +1,4 @@
+1º. Fíjase, como metodología de medición de contaminantes atmosféricos, para la aplicación del reglamento de laboratorios de medición y análisis de emisiones atmosféricas provenientes de fuentes estacionarias, la siguiente:
+a) Método CH-5G: Determinación de las emisiones de partículas de calefactores a leña medidas desde un túnel de dilución.
+2º. El texto completo de la metodología antes referida, se encuentra en documento anexo a la presente resolución, que forma parte de ésta, y su edición será autorizada por el Ministerio de Salud. Adicionalmente este documento estará a disposición de los usuarios en la página web del Ministerio de Salud (www.minsal.cl) y en el sitio web del Instituto de Salud Pública de Chile (www.ispch.cl).
+3º Remítase un ejemplar de la citada metodología a las Secretarías Regionales Ministeriales de Salud del país, junto con una copia de la presente resolución.
