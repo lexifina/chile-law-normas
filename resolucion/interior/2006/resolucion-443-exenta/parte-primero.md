@@ -1,0 +1,1 @@
+Artículo primero: Autorízase para que cualquiera de los vehículos de la dotación del Ministerio del Interior, Nivel Central, pueda ser excepcionalmente guardado en el domicilio particular de la Jefe de la División de Informática del Ministerio del Interior de Eyzaguirre 1140 B1, Depto. 803, comuna de Santiago.
