@@ -1,0 +1,1 @@
+Artículo tercero: Los vehículos señalados podrán ser guardados en el domicilio particular del funcionario cuando ello sea expresamente autorizado mediante la dictación de la resolución correspondiente.
