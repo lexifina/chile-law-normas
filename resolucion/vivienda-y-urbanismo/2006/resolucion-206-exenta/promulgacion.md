@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase, publíquese en el Diario Oficial y en un diario o periódico de circulación regional y archívese.- Nelson Bustos Arancibia, Secretario Regional Ministerial Minvu Región de Los Lagos.
