@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 1º del decreto exento Nº 1.570 de 2005, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de sustituir los límites máximos de captura por armador para la unidad de pesquería Jurel Trachurus murphyi, en el área marítima de la V a IX Regiones, individualizada en la letra c) del artículo 2º de la Ley Nº 19.713, correspondientes al año 2006, por los siguientes:
+NOTA: VER D.O. 02.03.2006, PAGINA 4
