@@ -1,0 +1,2 @@
+Artículo 9: La municipalidad procederá por intermedio de la Oficina de Servicios Generales, al inmediato retiro o limpieza de la propaganda efectuada en contravención a las normas precedentes.
+Para este efecto los inspectores municipales y Carabineros, deberán informar a la Oficina de Servicios Generales, de todo hecho comprobado que contravenga la presente ordenanza para los fines antes señalados, sin perjuicio de dar curso a la correspondiente infracción para ser conocida por el Juzgado de Policía Local.

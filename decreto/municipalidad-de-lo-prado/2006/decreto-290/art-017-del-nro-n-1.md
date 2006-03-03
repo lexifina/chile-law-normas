@@ -1,0 +1,1 @@
+Artículo 17: En todos los avisos de publicidad y propaganda se deberá cumplir con las normas chilenas relativas a seguridad, resistencia y estabilidad, considerando factores de asismicidad, resistencia al viento, sistemas eléctricos y otros, la que deberá ser acreditada por profesional idóneo.

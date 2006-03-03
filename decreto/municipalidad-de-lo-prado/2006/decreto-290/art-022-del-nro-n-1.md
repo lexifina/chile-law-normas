@@ -1,0 +1,1 @@
+Artículo 22: Será obligación de todo propietario o usuario de un letrero de propaganda mantener al día el pago de los derechos que correspondan. En los establecimientos comerciales deberá mantenerse en algún lugar visible al público el comprobante del último pago del derecho correspondiente.

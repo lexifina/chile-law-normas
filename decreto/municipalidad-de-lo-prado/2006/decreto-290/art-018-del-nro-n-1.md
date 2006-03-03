@@ -1,0 +1,2 @@
+Artículo 18: El permiso concedido para la instalación de un aviso implica la autorización de ocupación de vía pública durante el plazo necesario para efectuar los trabajos o para ejecutar obras de conservación del mismo.
+El área de ocupación para estos fines deberá indicarse en el permiso de obra menor otorgado por la Dirección de Obras, y su cobro se efectuará conforme a la ordenanza comunal de derechos municipales. Debe contar con visto bueno de la Dirección de Tránsito y Transporte Público respecto del cumplimiento de la normativa respectiva.
