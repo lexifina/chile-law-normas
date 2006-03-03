@@ -1,0 +1,1 @@
+Artículo 26: Los propietarios de avisos instalados sin autorización municipal y que se ajusten a las disposiciones de la presente ordenanza, deberán regularizar su situación solicitando el correspondiente permiso y pagando los derechos municipales que procedan desde la fecha en que efectivamente se encuentre instalado el aviso.
