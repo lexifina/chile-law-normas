@@ -1,0 +1,1 @@
+Artículo 6: La publicidad y/o propaganda podrá mantenerse mientras subsistan las condiciones que se tuvieron en cuenta para su autorización y se encuentren al día los pagos de los derechos que correspondan.

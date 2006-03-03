@@ -1,0 +1,1 @@
+Artículo 14: Los avisos instalados en forma permanente serán enrolados por el Departamento de Rentas y pagarán los derechos que correspondan conjuntamente con la patente comercial del contribuyente. Se entenderán girados por periodos completos, aun cuando fuesen retirados con anterioridad al vencimiento.

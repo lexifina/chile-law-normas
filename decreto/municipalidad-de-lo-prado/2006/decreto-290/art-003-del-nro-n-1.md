@@ -1,0 +1,1 @@
+Artículo 3: Toda propaganda o publicidad a que se refiere la presente ordenanza requiere de un permiso municipal, afecto al pago de derechos municipales previos, cuya tramitación deberá iniciarse ante la ventanilla única, el que se otorgará con arreglo a los requisitos y procedimientos establecidos en la presente ordenanza.

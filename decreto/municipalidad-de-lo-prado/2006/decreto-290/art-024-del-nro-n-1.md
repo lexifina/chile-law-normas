@@ -1,0 +1,1 @@
+Artículo 24: Corresponderá a los inspectores municipales y Carabineros denunciar las infracciones a la presente ordenanza al Juzgado de Policía Local, quien sancionará con multas de una a veinte Unidades Tributarias Mensuales.
