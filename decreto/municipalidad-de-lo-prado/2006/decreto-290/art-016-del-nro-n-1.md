@@ -1,0 +1,1 @@
+Artículo 16: Tendrán también el carácter de temporal los permisos para instalar cualquier clase de aviso de propaganda con plazo definido en la vía pública, para instalar altoparlantes de propaganda y para realizar propaganda ambulante en vehículos anunciadores o por otros medios, los que deberán cumplir cabalmente con las normas acerca de ruidos molestos y aseo.

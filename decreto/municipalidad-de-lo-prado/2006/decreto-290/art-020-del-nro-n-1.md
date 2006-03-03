@@ -1,0 +1,1 @@
+Artículo 20: El retiro de cualquier aviso deberá efectuarse, previo aviso oportuno, por escrito a la Dirección de Administración y Finanzas. Mientras ello no ocurra el aviso se considerará existente para todos los efectos de la presente ordenanza.
