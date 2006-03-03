@@ -1,0 +1,5 @@
+Artículo 11: Según su emplazamiento los avisos se clasifican en:
+Avisos en la vía pública: son aquellos que ocupan un espacio físico en la vía pública, ubicados en la forma que señala el artículo 12 de la presente ordenanza.
+Avisos en la propiedad privada: son aquellos avisos colocados en la propiedad privada, detrás de la línea oficial de cierro, aceptándose solamente los avisos colocados en forma temporal de conformidad a la presente ordenanza, aquellos que se adosen a la fachada de comercios establecidos que cuenten con antejardín, no superando los 2 metros cuadrados de superficie.
+El diseño y ubicación de estos letreros serán aprobados por la Dirección de Obras Municipales con los antecedentes y procedimientos que se señalan en los artículos 14 y 15 de la presente ordenanza.
+Avisos camineros: son los avisos de publicidad y propaganda ubicados en las fajas adyacentes a la ruta 68. Estas autorizaciones serán otorgadas únicamente por la Dirección de Vialidad del Ministerio de Obras Públicas, sin perjuicio del permiso y pago de los derechos municipales de propaganda que correspondan.
