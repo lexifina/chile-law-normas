@@ -1,0 +1,1 @@
+Primera: Otórgase a contar de la publicación de la presente ordenanza, el plazo de seis meses para que los propietarios de avisos de propaganda y publicidad, permanente o temporal, se ajusten a las disposiciones de la presente ordenanza.

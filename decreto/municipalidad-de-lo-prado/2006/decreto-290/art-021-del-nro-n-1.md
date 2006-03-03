@@ -1,0 +1,1 @@
+Artículo 21: Sólo estarán exentos del pago de derechos de propaganda y publicidad aquellos letreros indicados en el artículo 17 de la presente ordenanza, los avisos que persigan una finalidad pública, debidamente calificada como tal por el alcalde y los que se mencionan en el artículo 16 y demás pertinentes de la Ordenanza de Derechos Municipales.
