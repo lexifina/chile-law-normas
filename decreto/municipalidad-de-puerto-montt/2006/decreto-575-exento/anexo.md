@@ -77,8 +77,8 @@ Establecimientos de impacto similar, sólo centros de servicio automotriz, los c
 B) Usos de suelo prohibido:
 Todos aquellos no señalados como permitidos.
 C) Normas específicas:
-Densidad máxima predial: 63 hab/há (para vivienda)
-31 hab/há (otros usos)
+Densidad máxima predial: 76 hab/há (para vivienda)
+37 hab/há (otros usos)
 Superficie predial mínima: Para vivienda 500 m2.
 Otros usos 1.000 m2.
 Frente predial mínimo: Para vivienda 20 m.
