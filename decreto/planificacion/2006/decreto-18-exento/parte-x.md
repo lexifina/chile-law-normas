@@ -1,0 +1,1 @@
+Elimínase del Registro Público de Consultores y Ejecutores del FOSIS a la sociedad "Espinoza e Ilabaca Consultores Limitada" por incumplimiento contractual con el FOSIS, de conformidad con lo dispuesto en el artículo 12, letra c) del Reglamento del Registro Público del FOSIS.
