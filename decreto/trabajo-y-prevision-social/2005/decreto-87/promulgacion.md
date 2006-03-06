@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- Por orden del Presidente de la República, Yerko Ljubetic Godoy, Ministro del Trabajo y Previsión Social.- Jaime Estévez Valencia, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Edgard Faure Bastías, Subsecretario de Previsión Social Subrogante.
