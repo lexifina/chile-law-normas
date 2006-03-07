@@ -1,0 +1,1 @@
+Artículo tercero: Las incompatibilidades establecidas en el inciso final del artículo 84 del Reglamento, para los miembros de la Comere, entrarán en vigencia el primer día del sexto mes siguiente a la publicación del presente decreto.
