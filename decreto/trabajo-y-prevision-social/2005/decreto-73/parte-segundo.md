@@ -1,0 +1,1 @@
+Artículo segundo: Los organismos administradores, dentro de un plazo de seis meses a contar de la publicación del presente Decreto, deberán implementar los procedimientos y demás requerimientos establecidos en el Título VI, "Reclamaciones y procedimientos", artículos 71 a 76 bis, contenidos en los números 51, 52, 53, 54, 55, 56 y 57 del anterior artículo primero.
