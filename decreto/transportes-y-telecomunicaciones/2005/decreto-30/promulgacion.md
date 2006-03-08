@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese en el Diario Oficial.- JosE Miguel Insulza Salinas, Vicepresidente de la República.- Jaime Estévez Valencia, Ministro de Transportes y Telecomunicaciones.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Christian Nicolai Orellana, Subsecretario de Telecomunicaciones.
