@@ -1,0 +1,1 @@
+Artículo primero: Autorízase a don Alejandro Matthews Cáceres para que cualquiera de los vehículos de la dotación del Ministerio del Interior, Nivel Central, pueda ser guardado excepcionalmente en su domicilio particular de Paso del Roble 311, Torre B, Depto. 15, comuna de La Florida, cuando ello sea expresamente autorizado mediante la dictación de la resolución correspondiente.
