@@ -1,6 +1,6 @@
 # Decreto 96 de 2005, Ministerio de Vivienda y Urbanismo: DISPONE BENEFICIOS PARA DEUDORES HABITACIONALES DE LOS SERVICIOS DE VIVIENDA Y URBANIZACION QUE SE ENCUENTREN EN LAS CONDICIONES QUE INDICA, MODIFICA DECRETOS Nº 105 Y Nº 106, DE 2004 Y DEJA SIN EFECTO DECRETO Nº 36, DE 2005
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=238994&idVersion=2005-10-07>
-- Date: 2005-10-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de octubre de 2005 (2005-10-07))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=238994&idVersion=2006-03-08>
+- Date: 2006-03-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de marzo de 2006 (2006-03-08))
 - Text layer: html
 - Units: 17
