@@ -1,0 +1,1 @@
+1.- Desígnase a D. Hernán Herrera Russell, RUT Nº 6.880.690-9, Jefe División, titular, grado 2º de la E.U.S., a contar desde el 13 y hasta el 15 de febrero de 2006, ambas fechas inclusive, como subrogante del Subsecretario General de la Presidencia de la República.
