@@ -1,0 +1,8 @@
+SUSPENDE TRANSITORIAMENTE LA INSCRIPCION EN EL REGISTRO ARTESANAL EN LAS PESQUERIAS QUE INDICA POR PERIODO QUE SEÑALA
+Núm. 736 exenta.- Valparaíso, 2 de marzo de 2006.- Visto: Lo informado por la División de Administración Pesquera de esta Subsecretaría mediante memorándum técnico (R. Pesq.) Nº 22, de fecha 28 de febrero de 2006; lo informado por el Consejo Zonal de Pesca de la III y IV Regiones mediante oficio ord./Z2/Nº 450001006, de fecha 18 de enero de 2006; lo dispuesto en el D. F.
+L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por D. S. Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que las pesquerías de los recursos Huiro negro o Chascón Lessonia nigrescens, Huiro palo Lessonia trabeculata y Huiro Macrocystis spp. han alcanzado el estado de plena explotación en el área marítima de la III Región.
+Que el artículo 50 de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para suspender transitoriamente por categoría de pescador artesanal y por pesquería, la inscripción en el Registro Artesanal en una o más regiones, tratándose de especies que hayan alcanzado el estado de plena explotación.
+Que el Consejo Zonal de Pesca de la III y IV Regiones ha evacuado un informe técnico aprobando la adopción de la medida de suspensión transitoria de la inscripción en el Registro Artesanal en todas sus categorías, para operar sobre los recursos Huiro negro o Chascón, Huiro palo y Huiro en el área marítima de la III Región, por un período de 3 años.
+Resolución:
