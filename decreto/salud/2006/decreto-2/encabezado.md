@@ -1,0 +1,4 @@
+MODIFICA EL DECRETO SUPREMO Nº 351, DE 2000, DEL MINISTERIO DE SALUD, QUE APRUEBA EL REGLAMENTO SOBRE ASISTENCIA RELIGIOSA EN RECINTOS HOSPITALARIOS
+Núm. 2.- Santiago, 12 de enero de 2006.- Visto: el decreto supremo Nº 351 de 12 de mayo de 2000 del Ministerio de Salud, lo dispuesto en el decreto ley Nº 2763, del año 1979 y las modificaciones introducidas por la ley Nº 19.937, la ley Nº 18.575, la ley Nº 19.638 y el artículo 32 Nº 6 de la Constitución Política de la República,
+Considerando: - La necesidad de modificar las disposiciones contenidas en el Reglamento Sobre Asistencia Religiosa en Recintos Hospitalarios en lo que se refiere a las normas sobre el uso de las capillas que se encuentran al interior de los establecimientos de salud del Sistema Nacional de Servicios de Salud.
+Decreto:
