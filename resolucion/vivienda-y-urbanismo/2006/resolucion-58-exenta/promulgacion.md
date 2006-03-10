@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en extracto de lo dispuesto en esta resolución en el Diario Oficial y transcríbase.- Seremi de Vivienda y Urbanismo Subrogante Región de Magallanes y Antártica Chilena.
