@@ -1,0 +1,1 @@
+Artículo 23. Responsabilidades. La infracción a las disposiciones del presente reglamento y a los actos administrativos de aplicación particular del mismo, serán sancionadas de conformidad con lo dispuesto en los títulos IX y X de la Ley General de Pesca y Acuicultura.
