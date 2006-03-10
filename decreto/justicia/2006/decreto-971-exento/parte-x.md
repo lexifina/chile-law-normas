@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Fundación Coopeuch", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de agosto de 2005 y 30 de enero de 2006, otorgada en la Notaría Pública de Santiago, de don Enrique Tornero Figueroa, la primera, y ante el Notario Público de Santiago, don Mauricio Javier Bertolino Rendic, Suplente del Titular don René Benavente Cash, la segunda.
