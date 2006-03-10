@@ -1,0 +1,1 @@
+Pronunciada por los Ministros señores Eduardo Jara Miranda, Presidente, Sra. Andrea Butelmann Peisajoff, Sr. Radoslav Depolo Razmilic, Sr. Tomás Menchaca Olivares y Sr. Pablo Serra Banfi.- Javier Velozo Alcaide, Secretario Abogado (S) Tribunal de Defensa de la Libre Competencia.
