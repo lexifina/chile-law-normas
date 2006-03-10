@@ -1,1 +1,0 @@
-Anótese, tómese razón, publíquese en el Diario Oficial e insértese en la Recopilación correspondiente de la Contraloría General de la República.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Carlos Massad Abud, Ministro de Salud.
