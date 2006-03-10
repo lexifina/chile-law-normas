@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Nacional del Deporte de Alto Rendimiento", pudiendo también usar el nombre de "ADO-Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 2 de febrero de 2006, otorgada en la Notaría Pública de Santiago de don Sergio Henríquez Silva.
