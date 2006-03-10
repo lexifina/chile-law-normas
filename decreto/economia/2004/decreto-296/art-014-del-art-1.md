@@ -1,0 +1,1 @@
+Artículo 14. Comunicación de las variaciones. La resolución de distribución establecerá el período dentro del cual deberán comunicarse las variaciones que en el número de pescadores o embarcaciones experimenten las unidades de asignación, a fin de que ellas sean consideradas en la próxima distribución.
