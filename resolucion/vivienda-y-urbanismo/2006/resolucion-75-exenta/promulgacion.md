@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en extracto de lo dispuesto en esta resolución en el Diario Oficial y transcríbase.- Secretario Regional Ministerial de Vivienda y Urbanismo, Región del Libertador Bernardo O'Higgins (S).
