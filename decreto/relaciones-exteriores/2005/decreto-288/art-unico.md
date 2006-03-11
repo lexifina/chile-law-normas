@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Italiana sobre Cooperación Técnica y Asistencia Recíproca, suscrito el 26 de abril de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
