@@ -1,0 +1,3 @@
+1.- Apruébese la adjunta Guía para la Realización y Presentación de Estudios de Estabilidad de Productos Farmacéuticos en Chile.
+2.- Los estudios de estabilidad de productos farmacéuticos que acompañen las solicitudes de registro sanitario o, las modificaciones de productos ya registrados, deberán dar cumplimiento al presente documento en un plazo no superior a 90 días, no obstante lo anterior cualquier solicitante podrá dar cumplimiento en forma inmediata a esta Guía si dispone de los antecedentes requeridos.
+3.- Parala realización de los "estudios de estabilidad a tiempo real" el plazo para cumplir con las condiciones de temperatura y humedad controlada (25°C ± 2°C / 60% H.R. ± 5% H.R.) será de 1 año.
