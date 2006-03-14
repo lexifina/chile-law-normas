@@ -1,0 +1,4 @@
+1. Adjudícase el Servicio de Administración del Fondo para la Bonificación por Retiro, establecido por el Título II de la ley Nº 19.882, al licitante Caja de Compensación de Asignación Familiar de Los Andes.
+2. Declárese que forman parte integrante de este decreto de adjudicación, las Bases de Licitación Pública para la Adjudicación del Servicio de Administración del Fondo para la Bonificación por Retiro, establecido por el Título II de la ley Nº 19.882.
+3. El adjudicatario, dentro del plazo de 60 días contado desde la publicación en el Diario Oficial de la presente adjudicación, deberá cumplir con lo previsto en artículo décimo quinto de la ley Nº 19.882.
+4. El plazo de duración del Servicio de Administración del Fondo para la Bonificación por Retiro, establecido por el Título II de la ley Nº 19.882, será de 10 años a contar de la total tramitación del decreto que apruebe el respectivo Contrato de Administración.
