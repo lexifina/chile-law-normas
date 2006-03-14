@@ -1,0 +1,2 @@
+1º. Prohíbase la inscripción de vehículos a los servicios de taxis colectivos urbanos de las ciudades de Valdivia y Puerto Montt, que operen desde recintos ajenos a la vía pública, conforme a facultad dispuesta en el artículo 45º del D.S. Nº212/92, salvo aquellas inscripciones que procedan por la vía del reemplazo.
+2º. La presente resolución regirá cumplidos 15 días, corridos desde su publicación en el Diario Oficial.
