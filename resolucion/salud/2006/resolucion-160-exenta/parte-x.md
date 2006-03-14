@@ -1,0 +1,1 @@
+Modifícase la resolución exenta N° 1.717 de 1985, de los Ministerios de Salud y Hacienda, que determina porcentaje de contribución del Estado al financiamiento de las prestaciones de la Modalidad Atención Institucional, del Régimen de Prestaciones de Salud de la ley N° 18.469 y sus modificaciones, sustituyendo en el inciso quinto de su punto 1° el guarismo "65" por "60".
