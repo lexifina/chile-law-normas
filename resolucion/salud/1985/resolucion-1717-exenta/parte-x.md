@@ -6,7 +6,7 @@ Grupo D 80% contribución
 La atención del parto tendrá una contribución del 90% para el Grupo C y un 80% para el Grupo D.
 Por su parte, las prestaciones codificadas en el grupo 19, subgrupo 01, prestación 023 Hemodiálisis con insumos incluidos; prestación 024 Hemodiálisis sin insumos; prestación 025 Peritoneodiálisis (incluye insumos); y prestación 026 Peritoneodiálisis continua en paciente crónico (adultos o niños), (tratamiento mensual), tendrán una contribución estatal de un 100% para todos los grupos (A, B, C y D).
 Esta contribución especial para los afiliados pertenecientes a los Grupos C y D se efectuará solamente para aquellos que no se encuentren acogidos a los beneficios del decreto ley Nº1.772 de 1977, o el artículo 7º transitorio del decreto supremo Nº369 de 1985, del Ministerio de Salud.
-Las prestaciones que se otorguen a las personas de 65 o más años de edad tendrán una contribución estatal de un 100% para todos los grupos (A, B, C y D). Lo anterior se aplicará igualmente en el caso de las prótesis que no estén incluidas en el valor de la prestación de acuerdo al arancel.
+Las prestaciones que se otorguen a las personas de 60 o más años de edad tendrán una contribución estatal de un 100% para todos los grupos (A, B, C y D). Lo anterior se aplicará igualmente en el caso de las prótesis que no estén incluidas en el valor de la prestación de acuerdo al arancel.
 Las prestaciones que a continuación se indican, y que resuelven enfermedades graves, tendrán una contribución estatal de un 100% para todos los grupos (A, B, C y D) y en las siguientes condiciones: PRESTACIONES CARDIOQUIRURGICAS
 Con Circulación Extracorpórea
 1703061 De Complejidad Mayor: incluye reemplazo
@@ -71,8 +71,7 @@ PARRAFO SUPRIMIDO
 La contribución estatal de 100% afecta a la totalidad de las prestaciones otorgadas, lo que incluye hospitalización, exámenes, procedimientos diagnósticos y terapéuticos, medicamentos e insumos asociados a las intervenciones quirúrgicas antes señaladas.
 Asimismo, tendrán una contribución estatal de 100% para todos los grupos (A, B, C y D) los siguientes tratamientos:
 PRESTACIONES DEL GRUPO QUIMIOTERAPIA
-Programa nacional de drogas antineoplásicas
-P.N.D.A. y cuidados paliativos en cáncer terminal Grupo 30, subgrupo 02
+Programa nacional de drogas antineoplásicas P.N.D.A. y cuidados paliativos en cáncer terminal Grupo 30, subgrupo 02
 PRESTACIONES DEL GRUPO RADIOTERAPIA
 Grupo 05, subgrupo 03 al 06
 Sin perjuicio de lo anterior, las prestaciones que a continuación se indican, que se otorguen en los establecimientos de atención primaria, tendrán una contribución estatal de un 100% para todos los grupos (A, B, C y D):
