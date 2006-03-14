@@ -1,0 +1,1 @@
+Comuníquese al Departamento Legal, a la División Auditoría y Control, División Comunicaciones, Dirección Regional I.N.P. V Región Valparaíso, a los subdepartamentos legal y operaciones, de la Dirección Regional I.N.P. Valparaíso.- Regístrese y distribúyase por Secretaría General.- Adriana Vásquez Cousin, Directora Nacional Instituto de Normalización Previsional.
