@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, comuníquese, publíquese en extracto en el Diario Oficial y archívese.- Por orden del Presidente de la República, Jacqueline Weinstein Levy, Ministra de Bienes Nacionales Subrogante.- Cristian Barros Melet, Ministro de Relaciones Exteriores Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Jacqueline Weinstein Levy, Subsecretaria de Bienes Nacionales.
