@@ -1,0 +1,4 @@
+FIJA VALORES DE TOXICIDAD DE LAS SUSTANCIAS PARA EFECTOS DEL REGLAMENTO SANITARIO SOBRE MANEJO DE RESIDUOS PELIGROSOS
+Núm. 209.- Santiago, 14 de octubre de 2005.- Visto: Lo dispuesto en los artículos 1°, 2°, 67, 78, 80, 81 y 90 del Código Sanitario aprobado por DFL N° 725 de 1967 del Ministerio de Salud; en los artículos 4° número 3, 6°, 14B y 14C del decreto ley N° 2.763 de 1979; en los artículos 12, 13, 88 y 89 del decreto N° 148 de 2003 del Ministerio de Salud, que aprueba el Reglamento Sanitario sobre Manejo de Residuos Peligrosos, y teniendo presente las facultades que me concede el artículo 32 N° 8 de la Constitución Política de la República, y
+Considerando.- La necesidad de determinar el valor de toxicidad de las sustancias para efectos de caracterizar los residuos que las contienen como de toxicidad aguda o crónica de acuerdo con el Reglamento Sanitario sobre Manejo de Residuos Peligrosos,
+Decreto:
