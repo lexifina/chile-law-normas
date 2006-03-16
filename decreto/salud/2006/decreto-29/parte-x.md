@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Antonio Infante Barros, RUN 5.542.172-2, en el cargo de Director del Servicio de Salud Metropolitano Norte, en grado 2° EUS. y con 75% de asignación de alta dirección pública fijada mediante decreto supremo Nº 1.205 del Ministerio de Hacienda, del 14 de diciembre de 2005, en calidad de titular, a contar del 1º de marzo de 2006.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente a los Item 21-01-001-001-02, 21-01-001-003-02 y 21-01-001-013-01 del Presupuesto del Servicio de Salud Metropolitano Norte.
