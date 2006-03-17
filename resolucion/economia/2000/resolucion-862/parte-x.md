@@ -1,1 +1,0 @@
-Por resolución Nº 862, de 12 de mayo de 2000 de esta Subsecretaría, autorízase a PESQUERA SAN JOSE S.A. para continuar desarrollando las actividades pesqueras autorizadas a Pesquera Coronel S.A., de conformidad con las escrituras públicas señaladas en Visto y lo dispuesto en el artículo 99 de la ley Nº 18.046.
