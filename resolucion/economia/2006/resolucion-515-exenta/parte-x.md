@@ -8,15 +8,14 @@ b) Pescadores artesanales no afiliados a las organizaciones de pescadores artesa
 - 90 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 30 de abril de 2006;
 - 150 toneladas a ser capturadas en el periodo comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
 - 60 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-B) Pesquería artesanal de Sardina común
-a) Armadores Artesanales del Puerto de San Antonio Asociación Gremial, Registro de Asociaciones Gremiales Nº 2510: 2.051 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 615 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 30 de abril de 2006;
-- 1.025 toneladas a ser capturadas en el periodo comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
-- 411 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-b) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 976 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 293 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 30 de abril de 2006;
-- 488 toneladas a ser capturadas en el periodo comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
-- 195 toneladas a ser capturadas en el periodo comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
+B) Pesquería artesanal de Sardina común a) Armadores Artesanales del Puerto de San Antonio Asociación Gremial, Registro de Asociaciones Gremiales Nº 2510: 2.074 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 622 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 30 de abril de 2006;
+- 1.037 toneladas a ser capturadas en el periodo comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
+- 415 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+b) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 987 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 296 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 30 de abril de 2006;
+- 494 toneladas a ser capturadas en el periodo comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
+- 197 toneladas a ser capturadas en el periodo comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
 C) Pesquería artesanal de Jurel
 a) Armadores Artesanales del Puerto de San Antonio Asociación Gremial, Registro de Asociaciones Gremiales Nº 2510: 6.549 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 2.620 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006;
