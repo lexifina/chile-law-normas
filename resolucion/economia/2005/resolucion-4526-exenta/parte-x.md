@@ -31,7 +31,8 @@ b) Sindicato de Trabajadores Independientes de la Pesca Artesanal, Buzos Marisca
 13,365 toneladas mensuales.
 c) Sindicato de Trabajadores Independientes de Pescadores Artesanales, Buzos Mariscadores y Algueros "Mares del Sur" de Islas Huichas, Registro Sindical Único Nº 11.02.0042: 2,278% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 10,162 toneladas mensuales.
 d) Sindicato de Trabajadores Independientes, Pescadores Artesanales, Buzos Mariscadores y Algueros Moraleda, Registro Sindical Único Nº 11.02.0051: 1,610% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 7,180 toneladas mensuales.
-e) Sindicato de Trabajadores Independientes de la Pesca Artesanal, Buzos Mariscadores Nueva Ventura; Registro Sindical Único Nº 11.02.0077: 1,542% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 6,877 toneladas mensuales.
+e) Sindicato de Trabajadores Independientes de la Pesca Artesanal, Buzos Mariscadores Nueva Ventura;
+Registro Sindical Único Nº 11.02.0077: 1,542% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 6,877 toneladas mensuales.
 f) Sindicato de Trabajadores Independientes de Pescadores Artesanales Francisco Andrade de Caleta Andrade, Registro Sindical Único Nº 11.02.0054:
 2,858% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 12,747 toneladas mensuales.
 g) Sindicato de Trabajadores Independientes de Pescadores Artesanales y Afines Nº 3 Islas Huichas, Registro Sindical Único Nº 11.02.0034: 2,035% de la fracción de la cuota global anual de captura de merluza del sur objetivo asignada a la XI Región, período enero-marzo: 9,078 toneladas mensuales.
