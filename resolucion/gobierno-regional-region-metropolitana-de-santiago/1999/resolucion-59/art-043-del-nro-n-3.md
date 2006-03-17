@@ -5,7 +5,8 @@ Para cada una de estas zonas, se señalan los usos de suelo permitidos o restrin
 - = Uso Prohibido
 S.R. = Sin Restricción
 VER DIARIO OFICIAL DE 30.12.1999, (PAGINAS 21-26)
-Sin perjuicio de lo cual, en el Subsector 3 de la Modificación Sector Colegio Saint George, se permite expresamente Equipamiento Mayor. 6.- U-Ee1 Uso Equipamiento Especial Nº 1
+Sin perjuicio de lo cual, en el Subsector 3 de la Modificación Sector Colegio Saint George, se permite expresamente Equipamiento Mayor.
+6.- U-Ee1 Uso Equipamiento Especial Nº 1
 Comprende las propiedades que se
 consideran parte de la dotación de
 equipamiento comunal básico de la
