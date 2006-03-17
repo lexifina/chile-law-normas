@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese lo dispuesto en esta resolución en el Diario Oficial.- Gregorio Paz Segura, Secretario Ministerial Vivienda y Urbanismo, Región de Tarapacá.- Ana María Vargas Vásquez, Ministro de Fe.
