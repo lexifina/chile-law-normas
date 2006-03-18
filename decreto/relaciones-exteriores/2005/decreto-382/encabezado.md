@@ -1,0 +1,10 @@
+PROMULGA EL ACUERDO CON EL PROGRAMA DE LAS NACIONES UNIDAS PARA EL DESARROLLO POR EL CUAL SE RENUEVA LA VIGENCIA Y SE MODIFICA EL ACUERDO SOBRE EL PROYECTO DENOMINADO "APOYO A LA GESTION DEL CONSEJO NACIONAL PARA EL CONTROL DE ESTUPEFACIENTES"
+Núm. 382.- Santiago, 27 de diciembre de 2005.- Vistos: El artículo 32, Nº 15, y 54, Nº 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fechas 31 de enero y 10 de febrero de 1997 se suscribió entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo el Acuerdo denominado "Apoyo a la Gestión del Consejo Nacional para el Control de Estupefacientes", publicado en el Diario Oficial el 19 de junio de 1997 .
+Que con fechas 28 de febrero y 6 de marzo de 1998 se suscribió entre el Gobierno de Chile y el Programa de las Naciones Unidas para el Desarrollo, el Acuerdo por el cual se extendió la vigencia del mencionado Acuerdo hasta el 31 de diciembre de 1999, publicado en el Diario Oficial de 29 de agosto de 1998.
+Que con fechas 27 y 28 de noviembre de 2000 las mismas Partes suscribieron el Acuerdo, publicado en el Diario Oficial de 30 de diciembre de 2000, por el cual se renovó hasta el 31 de diciembre de 2002 la vigencia de dicho Acuerdo.
+Que con fecha 30 de noviembre de 2002 el Gobierno de Chile y el Programa de las Naciones Unidas para el Desarrollo suscribieron el Acuerdo por el cual se prorrogó la vigencia del mencionado Acuerdo hasta el 31 de diciembre de 2005, publicado en el Diario Oficial de 23 de abril de 2003.
+Que con fecha 23 de noviembre de 2005 el Gobierno de Chile y el Programa de las Naciones Unidas para el Desarrollo suscribieron el Acuerdo por el cual se prorroga la vigencia del mencionado Acuerdo hasta el 31 de diciembre de 2008.
+Que este último Acuerdo fue adoptado en el marco del Acuerdo Básico sobre Asistencia Técnica, suscrito con las Naciones Unidas y diversas Agencias Especializadas de esa Organización, y del Acuerdo suscrito con el Fondo Especial de las Naciones Unidas sobre Asistencia del Fondo Especial, ambos publicados en el Diario Oficial de 24 de octubre de 1960,
+Decreto:
