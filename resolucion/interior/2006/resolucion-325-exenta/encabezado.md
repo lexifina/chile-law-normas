@@ -1,0 +1,3 @@
+AUTORIZA COLECTA PUBLICA A ASOCIACION DE CIEGOS DE CHILE, EN LA REGION METROPOLITANA
+Núm. 325 exenta.- Santiago, 10 de febrero de 2006.- Vistos: Lo solicitado por la entidad denominada Asociación de Ciegos de Chile, mediante presentación de 02.02.06; lo dispuesto en el DS Nº 955 de 1974 de Interior, y sus modificaciones, la ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; art. 2º de la ley Nº 19.175; DFL Nº 29 de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, y resolución Nº 520/96 de la Contraloría General de la República, y sus posteriores modificaciones,
+Resuelvo:
