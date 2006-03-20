@@ -1,0 +1,1 @@
+Artículo primero: Autorízase para que cualquiera de los vehículos de la dotación del Ministerio del Interior, Nivel Central, pueda ser guardado excepcionalmente en el domicilio particular del funcionario individualizado de Pasaje Monte Macalu 0316V, Los Molinos, Quilicura.
