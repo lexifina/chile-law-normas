@@ -1,0 +1,1 @@
+1º Deróguese en lo pertinente el decreto exento número 2.371, del Ministerio de Justicia, de fecha 12 de julio de 2004, en el sentido que se elimina la alusión al Centro de Detención Preventiva de Castro en la Décima Región, que estaba destinado a adolescentes sometidos a trámite de discernimiento.
