@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos Santa Rosa de Huantajaya", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el N° 1156, con fecha 15 de diciembre de 2004, y la escritura pública de fecha 7 de noviembre de 2005, otorgados ante el Notario Público de Iquique, don Carlos Ernesto Vila Molina.
