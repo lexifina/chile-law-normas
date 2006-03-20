@@ -1,0 +1,2 @@
+1º Modifíquese la denominación del establecimiento ubicado en la comuna de Isla de Pascua en el sentido que se trata de la Sexta Comisaría, ubicada en Manutara sin número, Isla de Pascua, dependiente de Carabineros de Chile, para adolescentes de sexo masculino.
+2º Modifíquese asimismo el decreto supremo Nº 2.366º en el sentido que se elimina como Centro de Observación y Diagnóstico el Centro de Cumplimiento Penitenciario de San Antonio, dependiente de Gendarmería de Chile, ubicado en Avenida La Marina Nº 1870.
