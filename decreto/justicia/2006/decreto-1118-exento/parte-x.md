@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Sierra Gorda", con domicilio en la Provincia de Antofagasta, Segunda Región de Antofagasta.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de febrero y 21 de noviembre de 2005, otorgadas en las Notarías Públicas de Antofagasta, de don Vicente E. Castillo Fernández, la primera y de don Edmundo Dagoberto Devia Osorio, la segunda.
