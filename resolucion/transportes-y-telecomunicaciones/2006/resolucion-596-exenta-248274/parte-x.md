@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 74, de 6 de enero de 2006, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de sustituir en su numeral 1º la frase: "9 de marzo" por: "las 6:00 hrs. del 3 de marzo".
