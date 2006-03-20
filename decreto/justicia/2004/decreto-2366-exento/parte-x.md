@@ -19,9 +19,10 @@ Además, brinda atención residencial para el diagnóstico de niños desde 6 y h
 - "Lihuén", dependiente del Servicio Nacional de Menores, ubicado en Camino San Alfonso Nº 1000 Sector camino Lliu-Lliu, comuna de San Francisco de Limache, para adolescentes de sexo masculino desde 14 hasta menores de 16 años de edad, inculpados de haber participado en hechos constitutivos de crimen o simple delito y para los efectos de lo dispuesto en el inciso 4º del artículo 16 bis de la ley 16.618.
 b) Centros de Observación y Diagnóstico (COD)
 - "Lihuén", dependiente del Servicio Nacional de Menores, ubicado en Camino San Alfonso Nº 1000 Sector camino Lliu-Lliu, comuna de San Francisco de Limache, para adolescentes de sexo masculino desde 16 hasta menores de 18 años de edad, inculpados de haber participado en hechos constitutivos de crimen o simple delito, mientras se resuelve acerca de su discernimiento. Este centro también podrá realizar dichos diagnósticos en forma ambulatoria.
-c) Establecimientos en que podrán ser internados los menores de edad que pudieren ser sometidos a examen de discernimiento, por no existir Centros de Observación y Diagnóstico en el lugar.
+c) Establecimientos en que podrán ser
+internados los menores de edad que pudieren ser sometidos a examen de discernimiento, por no existir Centros de Observación y Diagnóstico en el lugar.
 - Centro Penitenciario Femenino dependiente de Gendarmería de Chile, ubicado en Camino La Pólvora sin número, comuna de Valparaíso, para adolescentes de sexo femenino.
-- Centro de Cumplimiento Penitenciario, dependiente de Gendarmería de Chile, ubicado en Avenida La Marina Nº 1870, comuna de San Antonio, para adolescentes de sexo masculino.
+- ELIMINADO
 - Centro de Cumplimiento Penitenciario, dependiente de Gendarmería de Chile, ubicado en calle Avenida Carlos Díaz Nº 64, comuna de Los Andes, para adolescentes de sexo masculino.
 - Sección Menores de la Subcomisaría de Carabineros, ubicado en Manutara sin número, Isla de Pascua, para adolescentes de sexo masculino.
 2º Derógase el decreto supremo del Ministerio de Justicia Nº 363, de 17 de junio de 2002.
