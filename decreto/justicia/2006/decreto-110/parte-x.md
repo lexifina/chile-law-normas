@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo en Capacitación y Servicios Altoviña", que podrá usar también el nombre de "O.N.G. Altoviña", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 830, con fecha 3 de octubre de 2005, en la Notaría Pública de Viña del Mar, de doña María Victoria Lucares Robledo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
