@@ -1,0 +1,1 @@
+Apruébanse las Bases de Licitación Pública Para el Contrato de Prestación de los Servicios de Información y Atención a Usuarios de Transantiago (Licitación SIAUT 2006) y sus anexos, los cuales forman parte integrante de la presente resolución.
