@@ -1,0 +1,1 @@
+Artículo cuarto: Para todos los efectos legales, forma parte integrante del presente acto administrativo el plano de delimitación de la zona que se declara como de interés científico para efectos mineros, el cual se adjunta como Anexo al presente decreto.
