@@ -1,0 +1,1 @@
+Artículo tercero: Para poder ejecutar cualesquiera labores mineras en el área declarada como de interés científico para efectos mineros, los titulares de las concesiones mineras ubicadas en dicha área, deberán contar con el respectivo permiso a que se refiere el artículo 17 Nº 6 del Código de Minería.
