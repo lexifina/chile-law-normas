@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Las autoridades y funcionarios sujetos a la obligación de prestar declaración de patrimonio, que estuvieren en servicio a la fecha de entrada en vigencia de este reglamento, deberán presentarla dentro de los treinta días siguientes a dicha fecha.
