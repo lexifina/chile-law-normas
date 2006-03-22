@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Santos Apóstoles", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de agosto de 2005 y 11 de enero de 2006, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash, la primera, y don Juan Francisco Alamos Ovejero, reemplazante del Titular don René Benavente Cash, la segunda.
