@@ -19,43 +19,17 @@ b) En el renglón correspondiente a la calle San Patricio, reemplázase el rengl
 VER DIARIO OFICIAL DE 31.01.2006, PÁGINA 5.
 2. Modifícase el Plano de Edificación, Lámina 1 del PRCV, en lo siguiente:
 Apruébese el Plano MR-08-01, que modifica el referido Plano de Edificación, en el sentido de:
-2.1 otorgar la condición Aislada media Nº 5
-(E-Am5) al área que estaba destinada a la
-prolongación de la calle Agustín del Castillo
-2.2 establecer nuevos límites entre las Areas de
-Edificación Aislada media Nº 4 (E-Am4) y
-Aislada media Nº 5 (E-Am5) entre las calle
-Alonso de Sotomayor y Espoz, todo dentro del
-polígono A-B-C-D-A.
-2.3 otórgase condiciones de edificación a Rosario
-Gallo.
+2.1 otorgar la condición Aislada media Nº 5 (E-Am5) al área que estaba destinada a la prolongación de la calle Agustín del Castillo
+2.2 establecer nuevos límites entre las Areas de Edificación Aislada media Nº 4 (E-Am4) y Aislada media Nº 5 (E-Am5) entre las calle Alonso de Sotomayor y Espoz, todo dentro del polígono A-B-C-D-A.
+2.3 otórgase condiciones de edificación a Rosario Gallo.
 3. Modifícase el Plano de Usos de Suelo, Lámina 2 del PRCV, en lo siguiente:
-3.1 Apruébese el Plano MR-08-02, que modifica el
-referido Plano de Usos de Suelo, en el sentido
-de asignar el Uso de Suelo Vivienda (U-V) a la
-zona ocupada anteriormente por la prolongación
-de la calle Agustín del Castillo, desde la
-calle Candelaria Goyenechea hasta la calle San
-Patricio, todo dentro del polígono A-B-C-D-A.
-3.2 otórgase condiciones de Uso de Suelo a Rosario
-Gallo.
+3.1 Apruébese el Plano MR-08-02, que modifica el referido Plano de Usos de Suelo, en el sentido de asignar el Uso de Suelo Vivienda (U-V) a la zona ocupada anteriormente por la prolongación de la calle Agustín del Castillo, desde la calle Candelaria Goyenechea hasta la calle San Patricio, todo dentro del polígono A-B-C-D-A.
+3.2 otórgase condiciones de Uso de Suelo a Rosario Gallo.
 4. Modifícase el Plano de Vialidad, Lámina 3 del PRCV, en lo siguiente:
 Apruébese el Plano MR-08-03, que modifica el referido Plano de Vialidad, en el sentido de:
-4.1 suprimir el ensanche reemplazando la cota de
-20 m con la cual se marca el ancho oficial de
-la calle Agustín del Castillo, desde Nueva
-Costanera hasta la calle Candelaria
-Goyenechea, por una nueva cota de 15 m de
-ancho entre Líneas Oficiales
-4.2 suprimir el tramo proyectado de la calle
-Agustín del Castillo, desde Candelaria
-Goyenechea por el Nor-Oriente hasta San
-Patricio por el Sur-Poniente
-4.3 suprimir el ensanche dispuesto para la calle
-San Patricio, entre la curva Nor-Oriente y la
-Av. Vitacura, reemplazando la cota de 20 m por
-la de 10 m entre Líneas Oficiales.
-4.4 Suprimir el ensanche dispuesto para Rosario
-Gallo
+4.1 suprimir el ensanche reemplazando la cota de 20 m con la cual se marca el ancho oficial de la calle Agustín del Castillo, desde Nueva Costanera hasta la calle Candelaria Goyenechea, por una nueva cota de 15 m de ancho entre Líneas Oficiales
+4.2 suprimir el tramo proyectado de la calle Agustín del Castillo, desde Candelaria Goyenechea por el Nor-Oriente hasta San Patricio por el Sur-Poniente
+4.3 suprimir el ensanche dispuesto para la calle San Patricio, entre la curva Nor-Oriente y la Av. Vitacura, reemplazando la cota de 20 m por la de 10 m entre Líneas Oficiales.
+4.4 Suprimir el ensanche dispuesto para Rosario Gallo
 2. Publíquese la presente resolución en el Diario Oficial, al Texto de la Modificación Nº 08 aprobada por el decreto del punto 10 de los Vistos, en conformidad a lo dispuesto en el artículo 2.1.11. de la Ordenanza General de Urbanismo y Construcciones.
 3. Posterior a la publicación, los interesados podrán obtener la documentación del expediente, la que se encontrará archivada en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y en la Asesoría Urbana de este Municipio.
