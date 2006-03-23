@@ -1,0 +1,2 @@
+Desígnase al Abogado don Juan Paulo Lara González, RUT 12.520.809-6, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías con jurisdicción en todas las comunas pertenecientes a la VII Región, a contar del 22 de febrero de 2006.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías dependientes de la Tesorería Regional VII Región.
