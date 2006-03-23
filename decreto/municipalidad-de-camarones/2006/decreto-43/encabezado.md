@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 43.- Cuya, enero 5 de 2006.- Vistos: El artículo Nº42 y demás pertinentes del decreto ley Nº 3.067 de 1979; Ley de Rentas Municipales; el decreto alcaldicio Nº 641 de fecha 30.12.2004; el acuerdo Nº 02/2006 del Concejo Municipal de fecha 05.01.2006, que aprobó las modificaciones a la Ordenanza de Derechos Municipales, Permisos y Concesiones de fecha 30 de diciembre de 2003, y en uso de las facultades que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades y sus modificaciones posteriores,
+Decreto:
