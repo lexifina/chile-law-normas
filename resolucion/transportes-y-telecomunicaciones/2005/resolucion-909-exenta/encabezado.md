@@ -1,0 +1,4 @@
+APRUEBA GABINETE TECNICO Y AUTORIZA A LA MUNICIPALIDAD DE LOS MUERMOS PARA OTORGAR LICENCIAS DE CONDUCTOR
+Núm. 909 exenta.- Puerto Montt, 23 de diciembre de 2005.- Visto: Estos antecedentes; lo dispuesto por el artículo 9º de la Ley de Tránsito, ley Nº 18.290; el decreto supremo Nº97/84, la resolución Nº 249/98, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, y la resolución Nº 55/92, de la Contraloría General de la República; y
+Teniendo presente: Lo constatado por el Secretario Regional Ministerial de Transportes y Telecomunicaciones de la X Región, en el sentido de que la Municipalidad de Los Muermos cuenta con Gabinete Técnico provisto de los elementos para el otorgamiento de licencias, así como con el personal y servicios exigidos en los términos del D. S. 97/84 precitado,
+Resuelvo:
