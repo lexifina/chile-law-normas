@@ -1,1 +1,0 @@
-Séptimo: La excepción al principio de publicidad relativa a los actos y documentos enunciados y enumerados en la presente resolución es sin perjucio de las atribuciones que sobre aquellos tienen los órganos fiscalizadores del Estado, tanto políticos como administrativos y jurisdiccionales.
