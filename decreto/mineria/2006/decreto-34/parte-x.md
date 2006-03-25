@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de marzo de 2006, la renuncia voluntaria, presentada por el señor Mario Cabezas Thomas al cargo de Subsecretario del Ministerio de Minería, en el que fue designado por decreto supremo Nº 74, de fecha 1 de octubre de 2004.
