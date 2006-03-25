@@ -1,1 +1,0 @@
-Noveno: En todo lo no previsto por la presente resolución, será plenamente aplicable lo dispuesto en la ley 18.575 y en el decreto supremo 26 de 2001, y demás leyes o reglamentos especiales aplicables en la materia.
