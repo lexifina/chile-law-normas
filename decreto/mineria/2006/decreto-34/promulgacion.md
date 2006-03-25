@@ -1,0 +1,1 @@
+Anótese, regístrese, tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Alfonso Dulanto Rencoret, Ministro de Minería.
