@@ -1,2 +1,0 @@
-Segundo: Se entiende por acto o documento reservado a aquel que trate materias que, atendida su naturaleza, deban ser conocidas únicamente en el ámbito del Departamento o Unidad en que se elaboren y en aquel al que sean remitidos.
-Por acto o documento secreto se entiende a aquellos que deben ser conocidos sólo por las autoridades o personas a los cuales vayan dirigidos y por quienes participen o intervengan en su estudio o resolución.
