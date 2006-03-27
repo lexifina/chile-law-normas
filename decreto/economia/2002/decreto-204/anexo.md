@@ -1481,6 +1481,12 @@ inteligentes para
 operar como sistemas
 al servicio de
 loterías.
+8470.9000 Las demás Solamente sistemas de
+procesamiento de
+pagos, validación de
+apuestas y realización
+de transacciones
+comerciales en línea.
 8471.1000 Máquinas automáticas
 para tratamiento o
 procesamiento de
