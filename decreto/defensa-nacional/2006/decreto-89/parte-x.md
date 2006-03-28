@@ -1,0 +1,1 @@
+Nómbrase a contar del 1 de marzo del 2006, Ministro integrante de la Ilustrísima Corte Marcial, en representación del Ejército de Chile, al Coronel (OSJM) Hernán Luis Novoa Carvajal, RUN N° 5.543.470-0, en reemplazo del General de Brigada Juan Patricio Arab Nessrallah, RUN N°6.069.935-6.
