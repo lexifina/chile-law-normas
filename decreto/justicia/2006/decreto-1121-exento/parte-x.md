@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Agrupación Literaria Regional "ALIRE", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de marzo, 4 de julio, 8 de noviembre y 27 de diciembre de 2005, otorgadas en las Notarías Públicas de Valparaíso, de doña Sonia Ravanal Toro, la primera, y de Viña del Mar, de doña Eliana Gabriela Gervasio Zamudio, las últimas.
