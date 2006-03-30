@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo del 2006, la renuncia voluntaria presentada por el señor Luis Aurelio Sánchez Castellón, RUT Nº 6.579.043-2, al cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, cargo en que fue designado por decreto supremo Nº 68, del Ministerio de Minería, de fecha 14 de julio de 2003.
