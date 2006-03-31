@@ -1,0 +1,3 @@
+1.- Modifícase la ordenanza Nº 38 para la aplicación del art. 8 de la Ley 19.925 sobre Expendio y Consumo de Bebidas Alcohólicas, en el siguiente sentido:
+Reemplázase el texto del artículo 2° por el siguiente:
+"Art. 2: Podrán instalarse este tipo de establecimientos comerciales a partir de la calle Santos Dumont hacia el Norte, excluyendo por ende, toda la zona sur de la comuna desde esa calle. En esta última zona no podrán otorgarse, transferirse ni arrendarse en lo sucesivo, patentes de alcohol para ese giro. Se considerará como límite para cada una de las áreas, a las aceras norte y sur de la calle mencionada, vale decir, la zona sur comienza en la acera sur de Santos Dumont, y la zona norte en la acera norte de esta calle.".
