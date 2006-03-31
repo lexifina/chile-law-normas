@@ -81,6 +81,11 @@ El área libre deberá ubicarse a nivel de terreno natural.
 Los subterráneos podrán ocupar hasta un 80% del terreno, para ser destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
 En el primer piso no se autoriza la construcción de departamentos de uso residencial, sólo se permitirán usos complementarios a las viviendas, pertenecientes al bien común, los cuales no se podrán enajenar en forma independiente.
 Para los terrenos que enfrenten la calle Los Abedules, la subdivisión mínima será de 800 m; la construcción en los dos primeros pisos, hasta una altura de 6 m. mínimo, deberá situarse 2 m. al interior del predio en relación a la línea de Edificación y no se permitirá volados sobre el antejardín. En este sector, en proyectos destinados total o parcialmente a uso de Equipamiento y que contemplen Antejardines Abiertos (es decir, libres de elementos tales como estacionamientos, nichos de medidores, medidores, acometidas aéreas, cierros no removibles, cambios de nivel y que tengan un tratamiento de piso a nivel de la vereda que empalme con ella y con los paños vecinos de similares características), se admitirá un coeficiente de constructibilidad de 1,8 con un coeficiente de Area Libre de 0,25 y, para el primer y segundo pisos, una ocupación de suelo de 0,5 y una separación a medianeros de 4m. No se admitirá estacionamientos en superficie en calzada y no se aplicará el Art. 27 de la Ordenanza del PRCV.
+En los terrenos ubicados en Av. Vitacura desde El Manantial hacia el Oriente, y en Av. Tabancura, regirán las siguientes condiciones especiales:
+- El antejardín será de 5 m, y se admitirá que la edificación de hasta dos pisos de altura ocupe hasta el 0,40 del suelo, con 0,30 de área libre, y con un distanciamiento mínimo a los medianeros laterales de 4 m; sobre los dos pisos de altura la edificación deberá atenerse al coeficiente de ocupación de suelo y al distanciamiento mínimo a medianeros que figuran en esta tabla de densificación. La urbanización existente en dicho sector deberá complementarse de modo que todo cableado nuevo o preexistente en el frente del terreno sea subterráneo (incluidos transformadores u otros).
+- El área libre deberá ubicarse a nivel del terreno natural o en otros planos de nivel directamente comunicados con la parte de área libre a nivel del terreno.
+- Los subterráneos podrán ocupar hasta un 80% del terreno.
+- En el primer piso no se autoriza la construcción de departamentos de uso residencial.
 j.- Area E-Am6: Edificación Aislada media Nº 6
 VER DIARIO OFICIAL DE 30.12.1999
 Los subterráneos podrán ocupar hasta 20% del terreno, para ser destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
@@ -109,6 +114,7 @@ Los subterráneos podrán ocupar hasta un 80% del terreno para ser destinados a 
 En el primer piso no se autoriza la construcción de departamentos de uso residencial, sólo se permitirán usos complementarios a las viviendas, pertenecientes al bien común, los cuales no se podrán enajenar en forma independiente.
 l.- Area E-Aa2: Edificación Aislada alta Nº 2
 VER DIARIO OFICIAL DE 30.12.1999
+(1) Todo predio tendrá derecho a incrementar la densidad, en la Av. Tabancura, en 30 Viv./Há por cada 1.000 m2 adicionales sobre los 5.000 m2 de superficie del predio.
 Los subterráneos podrán ocupar hasta un 60% del terreno para ser destinados a bodegas y/o estacionamientos con sus respectivas áreas de circulación.
 El área libre debe ubicarse a nivel del terreno natural.
 En esta área se permitirán proyectos de densificación que cumplan con las siguientes normas, sin perjuicio del cumplimiento de las disposiciones de la Ordenanza General de Urbanismo y Construcciones que les sean aplicables.
@@ -158,8 +164,7 @@ En el territorio comunal se consideran los siguientes:
 Los proyectos que se emplacen en estos Parques adyacentes a sistemas viales metropolitanos y/o fajas de protección de cauces de agua, deberán respetar en sus usos y ocupaciones, las condiciones establecidas en la Ordenanza del Plan Regulador Metropolitano de Santiago, en especial lo dispuesto en el artículo 5.2.3.4.
 o.- E-e4: Edificación Especial Nº 4 Areas Verdes Complementarias
 Corresponden a recintos de carácter público o privado según se establece en el art. 5.2.4. de la Ordenanza del Plan Regulador Metropolitano de Santiago y corresponden a:
-Equipamiento Recreacional Deportivo
-Son áreas existentes o proyectadas de propiedad fiscal, municipal o privada, de uso controlado y restringido, destinadas a acoger actividades deportivas y/o espectáculos de concurrencia masiva de público, definidas en el art. 5.2.4.1. de la Ordenanza del Plan Regulador Metropolitano de Santiago.
+Equipamiento Recreacional Deportivo Son áreas existentes o proyectadas de propiedad fiscal, municipal o privada, de uso controlado y restringido, destinadas a acoger actividades deportivas y/o espectáculos de concurrencia masiva de público, definidas en el art. 5.2.4.1. de la Ordenanza del Plan Regulador Metropolitano de Santiago.
 En el territorio comunal se establecen las siguientes:
 - Club de Polo San Cristóbal -1 M.E. de Balaguer 5561
 - Club de Polo San Cristóbal -2 Sta. María 5600
@@ -173,6 +178,7 @@ En el territorio comunal se establecen las siguientes:
 - Av. Vespucio
 - Estadio Colegio Santa Ursula Nva. Costanera 4190
 - Club de Oficiales del Ejército Gran Vía 9006
+-
 Los proyectos que se emplacen en estos Equipamientos Recreacionales Deportivos deberán respetar en sus usos y ocupaciones, las condiciones establecidas en la Ordenanza del Plan Regulador Metropolitano de Santiago, en especial lo dispuesto en el artículo 5.2.4.1. Sin perjuicio de lo señalado se establecen las siguientes normas complementarias:
 VER DIARIO OFICIAL DE 30.12.1999
 De acuerdo a lo señalado en la Ordenanza del Plan Regulador Metropolitano de Santiago, el 20% de la superficie del predio podrá destinarse a otros usos, por lo que podrá contar con otras normas de edificación, las cuales se definirán para cada uno de estos equipamientos a través de un proyecto seccional específico en el cual se fijarán las condiciones de edificación de acuerdo a su localización, las que se ajustarán a las Areas de Edificación definidas en esta Ordenanza.
@@ -230,8 +236,7 @@ VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
 El área libre deberá ubicarse a nivel del terreno natural.
 Los subterráneos podrán ocupar hasta el 20% del terreno Subsector 2 (polígono B-C-D-J-F-G-I-B):
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
-Los subterráneos podrán ocupar hasta el 30% del terreno.
-El 35% del nivel del terreno natural deberá ser área verde.
+Los subterráneos podrán ocupar hasta el 30% del terreno. El 35% del nivel del terreno natural deberá ser área verde.
 Subsector 3 (polígono A-B-I-G-H-A):
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 31.
 Los subterráneos podrán ocupar hasta el 50 % del terreno.
@@ -257,17 +262,8 @@ Notas:
 . Esta norma puede usarse solo para edificios de uso residencial.
 . La ocupación de suelo para subterráneos podrá llegar hasta el 20% de la superficie del terreno.
 . Las cubiertas deberán tratarse con materiales no reflectantes
-2.- En esta área se permitirá proyectos de
-densificación según los sectores que se
-detallan más adelante, los que deberán cumplir
-con las Normas Generales de Edificación
-señaladas en esta Ordenanza para los sectores
-de Edificación Media y Alta y con las
-disposiciones de la Ordenanza General de
-Urbanismo y Construcciones que le sean
-aplicables.
-3.- En esta área se establecen los siguientes
-sectores:
+2.- En esta área se permitirá proyectos de densificación según los sectores que se detallan más adelante, los que deberán cumplir con las Normas Generales de Edificación señaladas en esta Ordenanza para los sectores de Edificación Media y Alta y con las disposiciones de la Ordenanza General de Urbanismo y Construcciones que le sean aplicables.
+3.- En esta área se establecen los siguientes sectores:
 Sector 1
 Sector 2
 Sector 3
