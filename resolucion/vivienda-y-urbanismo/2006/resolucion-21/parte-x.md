@@ -1,0 +1,3 @@
+1º.- Rectifícase la resolución Nº 180 de fecha 29 de diciembre de 2005, en la primera parte del resuelvo número uno, el que se reemplaza por el siguiente:
+"Procédase a expropiar parte del inmueble ubicado en calle Galleguillos Lorca Nº 322, de la comuna de Antofagasta, de dominio de doña Andrea Doria, doña Gilda Shenda, don Homero Angel, doña María Angélica, don Igor Alberto, don Iván Patricio, don Tibor Vladimir, don Víctor Manuel Silva del Canto, doña Margarita Susana Silva del Canto, doña Patricia Chenda Silva del Canto y doña Susana Albina del Canto Zepeda;
+2º.- Entiéndase la presente resolución formar parte integrante de la resolución que se rectifica singularizada anteriormente, la que tendrá plena vigencia y valor en todo lo no modificado.
