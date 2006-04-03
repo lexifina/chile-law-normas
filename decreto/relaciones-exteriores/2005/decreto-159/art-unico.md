@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el proyecto del Gobierno de Chile, denominado "Chile: Actividad Habilitante de Cambio Climático (ejercicio de autoevaluación)", suscrito con fechas 20 y 24 de mayo de 2005; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
