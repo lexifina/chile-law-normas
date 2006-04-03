@@ -1,0 +1,1 @@
+Artículo transitorio: En tanto no entre en vigencia la Ley que establece un sistema de responsabilidad de los adolescentes por infracciones a la ley penal, continuará rigiendo lo dispuesto en los artículos 18 y 32 del presente Reglamento.
