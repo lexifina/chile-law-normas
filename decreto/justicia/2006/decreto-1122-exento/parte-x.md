@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club de Golf Santa Augusta de Quintay", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de abril de 2005 y 11 de enero de 2006, otorgadas en la Notaría Pública de Santiago de doña Linda Scarlett Bosch Jiménez.
