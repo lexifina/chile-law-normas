@@ -1,0 +1,1 @@
+1º Renuévase el funcionamiento de la Comisión Técnica Asesora del Presidente de la República en las negociaciones con la Organización Mundial de la Salud (OMS), creada por decreto supremo Nº 296 de 1993 y prorrogada por los decretos supremos recientemente mencionados, por un nuevo período de dos (2) años.
