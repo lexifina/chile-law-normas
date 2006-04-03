@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA NO VOLUNTARIA A NOMBRAMIENTO COMO SUBSECRETARIO DE AVIACION A DON CARLOS HUMBERTO PARRA MERINO
+Núm. 32.- Santiago, 6 de marzo de 2006.- Vistos: Las atribuciones que me confiere la Constitución Política de la República en su artículo 32 Nº 9; los artículos Nºs. 140 letra a) y 141 de la ley Nº 18.834 "Estatuto Administrativo"; el DL Nº 2.448; el oficio "Ord." (DJ) Nº 204 de fecha 03.Mar.2006 de la Subsecretaría General de la Presidencia y
+Considerando: El término del actual período presidencial 2000 - 2006, y la necesidad de dejar disponible el cargo de Subsecretario de Aviación al sucesor que será nombrado por la nueva autoridad y lo solicitado por el Departamento V "Personal y Administración" de la Subsecretaría de Aviación en comunicación breve Nº 449 de fecha 06.Mar.2006,
+Decreto:
