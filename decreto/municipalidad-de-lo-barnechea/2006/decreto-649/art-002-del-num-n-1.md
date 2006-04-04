@@ -1,0 +1,4 @@
+Artículo 2º. Modifícase la Ordenanza del Plan Regulador Comunal de Lo Barnechea en la siguiente forma:
+Modifícase, en el cuadro d.- Vías Locales, Red Vial Local, contenido en el artículo 11° del Título III Vialidad reemplazando las filas para la Vía L13 Camino Turístico (El Taihuén) en el tramo Fondos de sitio calle Pedro Jesús Rodríguez - Av. La Dehesa; L19 El Tranque (Manquehue Oriente) en el tramo José Alcalde Délano -
+Vía Morada; L25 Pastor Fernández (Camino San Alfonso) en el tramo Plazuela Pastor Fernández - Puente Corral Quemado; L26 Pedro Lira Urquieta en el tramo Camino Los Trapenses Poniente - Camino Los Trapenses Oriente; L29 Santa Blanca en el tramo Camino Los Trapenses - José Alcalde Délano, por las nuevas filas que a continuación se indican:
+VER DIARIO OFICIAL DE 04.04.2006, PÁGINA 5.
