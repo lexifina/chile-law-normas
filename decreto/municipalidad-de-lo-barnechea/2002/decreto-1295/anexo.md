@@ -148,7 +148,7 @@ Adicionalmente, se deberán considerar los resultados y recomendaciones del estu
 CAPITULO II OBRAS DE URBANIZACION VIAL
 ARTICULO 10º El presente artículo define el listado de las obras generales que constituyen la infraestructura vial necesaria a ejecutar, total o parcialmente, para posibilitar el desarrollo de proyectos que se emplacen en las zonas. La ejecución de estas obras será determinada por el estudio de Impacto Vial del proyecto a realizar, de conformidad a lo dispuesto en el artículo 2.4.3 de la Ordenanza General de Urbanismo y Construcciones.
 Constituyen, además, obras de urbanización vial, el diseño y ejecución de obras de arte tales como: colectores de aguas lluvias, protección de quebradas y esteros (canalización, entubamiento y encauzamiento) y otras en cuanto afecten a la vialidad.
-A.1 VIAS METROPOLITANAS
+SUPRIMIDO
 M 6 O Avda. Costanera Norte
 Ejecución entre Puente San Enrique y Límite
 comuna Vitacura.
@@ -188,8 +188,7 @@ Ejecución nudo vial El Portezuelo.
 Ejecución cruce con calle El Tranque.
 Ejecución calle de servicio obligatoria en
 todo proyecto.
-A.2 VIAS TRONCALES
-T 22 O Avda. José Alcalde Délano
+SUPRIMIDO T 22 O Avda. José Alcalde Délano
 Ejecución cruce definitivo con Camino Central.
 Ejecución calle de servicio obligatoria en todo
 proyecto.
@@ -328,17 +327,14 @@ TITULO III VIALIDAD
 ARTICULO 11º La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras y otras que se grafican en el Plano PRC-LB 2 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en los siguientes cuadros.
 a.- VIAS METROPOLITANAS
 VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
-b.- VIAS INTERCOMUNALES PRINCIPALES
-VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
-c.- VIAS INTERCOMUNALES VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
-RED VIAL LOCAL
-VER DIARIO OFICIAL DE 05.09.2002, PAGINA 8
+b.- VIAS INTERCOMUNALES PRINCIPALES VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
+c.- VIAS INTERCOMUNALES VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7 RED VIAL LOCAL VER DIARIO OFICIAL DE 05.09.2002, PAGINA 8
 ARTICULO 12º Todas las vías públicas existentes en la comuna se reconocen como bienes nacionales de uso público destinados a vialidad.
 Estas vías mantienen sus anchos existentes entre líneas oficiales, salvo aquellos casos en que expresamente se dispongan modificaciones como ensanches, ya sea en el Plano Regulador, en los loteos y en las subdivisiones incorporadas a éstos.
 Igualmente, en el Plano de Vialidad del Plan Regulador Comunal quedan expresadas las vías nuevas, cuyas características se establecen en los cuadros de vialidad de la presente Ordenanza.
 ARTICULO 13º En base al Art. 3.3.2.3 del Plan Regulador Metropolitano de Santiago, se establece que en terrenos con pendientes mayores al 10%, no se permitirán los trazados de vialidades interiores con gradientes superiores al 15% y anchos menores de 6.0 mts.
 Los perfiles geométricos viales, el ancho de las calzadas, el diseño de los respectivos empalmes, los cruces a distinto nivel, etc., deberán ser definidos en los respectivos Proyectos de Loteos, en los Planos Seccionales y/o en los Estudios o Planos de Vialidad, según corresponda.
-En ningún caso se podrán proponer soluciones de diseño con cruces en "U" con ángulos menores a 70º. Igualmente, no se permitirán radios de giro en fondos de saco menores a 6 mts. de calzada. En el caso de rellenos en estos diseños, se deberán proteger los sectores de curvas con defensas camineras o similares.
+No se permitirán radios de giro en fondos de saco menores a 6 mts. de calzada. En el caso de rellenos en estos diseños, se deberán proteger los sectores de curvas con defensas camineras o similares.
 ARTICULO 14º De acuerdo al artículo 2.3.2. de la OGUC los loteos deberán respetar los siguientes anchos mínimos entre Líneas Oficiales y de calzada total, sean éstos uni o bidireccionales, en las vías que propongan, según su rol:
 ROL Ancho entre Ancho calzada
 Línea Oficial Mínimo
@@ -353,27 +349,21 @@ Pasajes en
 pendiente 4 1,2
 elevada (peatonal
 exclusivo)
-ARTICULO 15º Los proyectos que generen 10 o más unidades de estacionamiento, deberán disponer de accesos vehiculares por vías públicas, cuyo ancho de calzada sea de 7.0 mts. y su distancia entre líneas oficiales de 15 mts. en toda la extensión de la vía.
-No se autorizará, en estos mismos casos, el acceso vehicular por calles en fondo de saco.
+ARTICULO 15º Los proyectos que generen 30 o más unidades de estacionamiento, deberán disponer de acceso vehicular por vías de uso público existentes, proyectadas o previstas en el PRC cuyo ancho de calzada sea de 7 mts.
+y su distancia entre líneas oficiales de 15 mts., como mínimo.
 ARTICULO 16º Las vialidades internas en condominios tipo B del Reglamento de la Ley Nº19.537, deben cumplir con las disposiciones establecidas en el artículo 2.6.17 de la Ordenanza General de Urbanismo y Construcciones.
 ARTICULO 17º En el caso de las servidumbres a que se refiere el artículo 2.3.6 de la Ordenanza General de Urbanismo y Construcciones, se deberá cumplir con los requisitos mínimos de urbanización establecidos en el artículo 3.2.5 del Título 3 Capítulo 2 del mismo texto legal.
-ARTICULO 18º Para el diseño de accesos, se debe considerar lo siguiente:
-a) Cuando son de doble sentido se debe incluir una isleta que separe los flujos de ingreso y salida.
-b) El ancho mínimo de acceso en terrenos de menos de 10% de pendiente (6º de inclinación), será de 6.0 mts. para proyectos de equipamiento y de viviendas colectivas, y 3.50 mts. para proyectos de viviendas unifamiliares.
-c) En terrenos de más 10% de pendiente (angulo de 6º de inclinación), se debe considerar un ancho 3.50 mts. por pista.
-d) El radio mínimo de giro será de 5.0 mts. para proyectos de viviendas colectivas que generen menos de 10 estacionamientos y de 8.0 mts. para proyectos de viviendas colectivas y equipamientos de más de 10 estacionamientos.
-e) La distancia mínima entre accesos será en proyectos de equipamientos, de 12.0 mts, y en proyectos de viviendas colectivas de 10 mts. Entre viviendas unifamiliares no habrá restricción.
-f) Se deberá considerar un solo acceso por frente predial, y sólo se permitirá un segundo acceso en sitios con frente superior a 25 mts.
+ARTICULO 18º DEROGADO
 TITULO IV ESTACIONAMIENTOS
 ARTICULO 19º Los estacionamientos se regirán en general, por lo dispuesto en la Ordenanza General de Urbanismo y Construcciones, y en las normas establecidas en el PRMS. Los estándares fijados se encuentran definidos en el cuadro del artículo 20º de la presente Ordenanza.
 a) Los espacios de estacionamiento deberán desarrollarse en un plano horizontal, aceptándose una pendiente máxima del 10% (6º de inclinación).
 Cada estacionamiento deberá tener libre ingreso y salida.
-b) En aquellas densificaciones en las que de la aplicación del estándar, resulten asignadas dos o más unidades por unidad habitacional, ellas podrán ser emplazadas en línea, compartiendo el mismo ingreso y salida.
-c) El ancho mínimo de pasillo en función del radio de giro del estacionamiento, es el siguiente:
-En 45º = 4.0 mts. por sentido de tránsito.
-En 30º = 3.30 mts. por sentido de tránsito.
-En 0º = 3.0 mts. por sentido de tránsito.
-En el caso de doble sentido de tránsito, este ancho mínimo será de 5.0 mts.
+b) En aquellas densificaciones en las que de la aplicación del estándar, resulten asignadas dos o más unidades por unidad habitacional, ellas podrán ser emplazadas en línea, compartiendo el mismo
+ingreso y salida.
+c) El ancho mínimo de pasillo (un solo sentido de tránsito) en función del ángulo del estacionamiento, es el siguiente:
+e (°) 0 35 50 70 90
+Ap (m) 3.5 4.0 4.5 6.0 7.5
+En el caso de doble sentido de tránsito, los pasillos de circulación tendrán un ancho mínimo de 8.00 mts.".
 d) El ancho mínimo de las rampas de acceso con doble sentido de tránsito, será de 6.0 mts. con separación central, sin perjuicio de los ensanches requeridos por los radios de curvatura en rampas.
 En el caso de un solo sentido, podrá ser 3.50 mts.
 ARTÍCULO 20º Los estándares de estacionamientos a aplicar son los que se detallan en los siguientes cuadros para las Zonas que corresponda:
@@ -439,10 +429,7 @@ Cines, Teatros,
 Auditorios 1 / 10 espectadores
 Centros de Eventos 1 / 5 m2 de salones
 COMERCIO (**) A/B/C/D/F/G/J/M
-Supermercados, Mercados,
-Grandes tiendas, Centros
-Comerciales de todo tamaño,
-Agrupaciones Comerciales
+Supermercados, Mercados, Grandes tiendas, Centros Comerciales de todo tamaño, Agrupaciones Comerciales
 - Más de 1.000 m²
 edificados 1 / 15 m² sup. útil, mínimo
 3 estacionam.
@@ -476,16 +463,14 @@ Discotecas 1 / 10 m2 de sup. útil
 SERVICIOS (*) (**) A/B/C/D/F/G/J/M
 Oficinas o Agrupaciones
 de 1 / 30 m2 de sup. útil con un
-oficinas de cualquier mínimo de 3 estacionam.
-tamaño
+oficinas de cualquier mínimo de 3 estacionam. tamaño
 Talleres artesanales
 inofensivos 1 / 30 m2 de sup. útil
 de cualquier tamaño con un mínimo de 3
 estacionam.
 Talleres de reparación
 de vehículos 1 /150 m2 de sup. útil con un
-y Garages (además del mínimo de 3 estacionam.
-espacio de trabajo)
+y Garages (además del mínimo de 3 estacionam. espacio de trabajo)
 3.- ACTIVIDADES PRODUCTIVAS
 INDUSTRIA Y A/B/C/D/F/G/J/M
 ALMACENAMIENTO (**)
@@ -495,14 +480,9 @@ Almacenamiento de mínimo de 3 estacionam.
 cualquier tamaño
 En el caso de los estándares de estacionamiento para eL destino de "Vialidad y Transporte" y "Residuos Sólidos Domiciliarios" se aplicará la tabla del Cuadro 10, para la zona A, del artículo 7.1.2.9 del PRMS.
 (*) Adicionalmente deberá calcularse un 20% para
-visitas con un acceso directo desde el espacio
-público y podrán emplazarse ocupando hasta un
-máximo de 30% de la superficie del respectivo
-antejardín.
+visitas con un acceso directo desde el espacio público y podrán emplazarse ocupando hasta un máximo de 30% de la superficie del respectivo antejardín.
 (**) Adicionalmente deberá consultarse un
-estacionamiento para buses, camiones de carga
-y descarga u otros similares conforme al
-siguiente estándar:
+estacionamiento para buses, camiones de carga y descarga u otros similares conforme al siguiente estándar:
 - Hasta 1.000 m2 de
 sup. útil 1 estacionamiento de
 30 m²
@@ -519,14 +499,8 @@ de sup. útil 4 estacionamientos de
 sup. útil 5 estacionamientos de
 30 m² c/u
 (***) Adicionalmente deberá consultarse
-estacionamiento para transporte escolar
-conforme al siguiente estándar:
-- Enseñanza Básica/Media : 1 estacionamiento
-por cada 70 alumnos para las Zonas
-A/B/C/D/F/G/J/M y 1 por cada 55 alumnos para
-las Zonas A/F, con un mínimo de 1 unidad en
-ambos casos.
-- Enseñanza Pre-Básica : 1 estacionamiento
+estacionamiento para transporte escolar conforme al siguiente estándar:
+- Enseñanza Básica/Media : 1 estacionamiento por cada 70 alumnos para las Zonas A/B/C/D/F/G/J/M, con un mínimo de 1 unidad en ambos casos. - Enseñanza Pre-Básica : 1 estacionamiento
 por cada 100 alumnos, con un mínimo de 1
 unidad.
 TITULO V LAS AREAS VERDES
@@ -562,8 +536,7 @@ Comercio: Restaurantes
 Fuentes de Soda
 Bares y similares
 Esparcimiento al aire libre
-Educación: Institutos de Investigación
-Científica y/o Tecnológica
+Científico: Institutos de Investigación Científica y/o Tecnológica
 a.2.- Area Verde
 b.) Usos Prohibidos
 Los no indicados expresamente
@@ -603,8 +576,7 @@ Centro de convenciones
 Santuario
 Deporte: Piscinas, circuitos ciclísticos,
 de trote, etc.
-Educación: Institutos de Investigación
-Científica y/o Tecnológica
+Científico: Institutos de Investigación Científica y/o Tecnológica
 Comercio: Restaurantes
 Fuentes de Soda
 Bares y similares
@@ -703,16 +675,7 @@ El ancho mínimo de las fajas de restricción a cada lado del borde es 40 mts.
 Las construcciones y urbanizaciones que cuenten con Estudios y Obras de Protección de Quebradas, aprobadas y recibidas por el Ministerio de Obras Públicas, tienen como faja de restricción por riesgo la que dichos Estudios hayan definido.
 * Sin perjuicio de lo anterior, el uso de suelo definido para el uso de área verde, contemplado en el PRMS para los Parques Quebradas, no podrá disminuirse, como consecuencia de estudios, que permiten reducir el ancho de las áreas de restricción de dichas quebradas.
 RIESGO GEOFISICO ASOCIADO A INUNDACION RECURRENTE RIO MAPOCHO (Artículo 8.2.1.1 PRMS)
-Las áreas de resguardo río arriba del puente San Enrique serán definidas en cada predio por la Dirección General de Aguas del MOP (PRMS 8.2.1.1 letra a.1.1); y mediante estudios o proyectos específicos de riesgos aprobados por el Departamento de Defensas Fluviales del MOP en el tramo río abajo del puente San Enrique. Las dimensiones del Parque Metropolitano del Río Mapocho definido en el artículo 5.2.2 del PRMS son las siguientes:
-- 50 mts a cada lado del eje del cauce, río arriba
-del puente San Enrique
-- 50 mts desde el borde sur del cauce, río abajo del
-puente San Enrique
-- 50 mts desde el borde norte del cauce en un tramo
-de1.200 mts, río abajo del puente San Enrique.
-- 100 mts desde el borde norte del cauce, río abajo
-desde 1.200 mts del puente San Enrique al puente
-San Francisco de Asís.
+Las áreas de resguardo serán definidas en cada predio por la Dirección de Obras Hidráulicas del Ministerio de Obras Públicas (DOH-MOP), sobre la base de estudios o proyectos específicos desarrollados por los propietarios y aprobados por la Dirección General de Aguas de ese Ministerio (DGA-MOP) (PRMS, art. 8.2.1.1 letra a.1.1), debiendo ser oficializados por la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo.
 CAUCES ARTIFICIALES: CANAL LA DEHESA Y OTROS
 Los cauces artificiales están afectos en ambos bordes a áreas de restricción por riesgo de inundación por lo que se atendrá a lo estipulado en el artículo 26º de la presente ordenanza.
 Sin perjuicio que el Canal La Dehesa sea identificado, las normas establecidas rigen para todo cauce artificial bajo control de la Asociación de Canalistas.
@@ -721,14 +684,14 @@ El Estero El Arrayán es el segundo cauce natural de importancia dentro del áre
 El ancho de la faja de protección que se deberá respetar es de 25 mts a cada lado del eje del estero, pudiendo disminuirse siempre y cuando se realicen estudios y obras de protección que sean aprobadas por la Dirección General de Aguas del MOP.
 TITULO VII EDIFICACION
 CAPITULO I NORMAS GENERALES DE EDIFICACION
-ARTICULO 29º Los cierros exteriores hacia espacios públicos, tendrán una altura máxima de 2,00 mts. medidos verticalmente en el plano del eje del cierro con un 50% de transparencia mínima.
-Los cierros en esquina deberán formar ochavos de 4.00 mts. de longitud cuando éstos se produzcan en la línea oficial.
-Se prohíbe en toda la Comuna el uso de elementos cortantes o punzantes ubicados en la parte superior de los cierros exteriores.
+ARTICULO 29º Los cierros exteriores hacia espacios públicos, tendrán una altura máxima de 2,20 mts. medidos verticalmente en el plano del eje del cierro con un 50% de transparencia mínima.
+Los cierros en esquina deberán formar ochavos de a lo menos 4.00 mts. de longitud cuando éstos se produzcan en la línea oficial.
+Se prohíbe en toda la comuna el uso de elementos cortantes ubicados en la parte superior de los cierros exteriores, tales como alambrados de púas, vidrio cortado o similares. Se podrán autorizar elementos de seguridad que sean parte integrante del diseño del cierro, como rejas con elementos punzantes, siempre que no superen la altura máxima permitida.
 ARTICULO 30º Los cierros de sitios eriazos, obligatorios conforme lo dispone el Artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones, deberán tener las siguientes características:
 a) Altura 2,00 mts.
-b) Ser opacos y consignarse en la puerta el número del sitio y el teléfono del responsable de su mantención.
-ARTICULO 31º Los antejardines mínimos corresponderán a los establecidos en los respectivos planos de loteo y seccionales, sin perjuicio de las disposiciones establecidas sobre esta materia para las diferentes Zonas en que se divide la comuna. En aquellos casos en que sean aplicables diferentes niveles de exigencia, prevalecerá la norma que disponga el ancho mayor.
-Será obligatorio dejar un antejardín mínimo de 3,0 mts. en predios que colinden con áreas verdes públicas.
+b) Ser transparentes y consignarse en la puerta el número municipal y el teléfono del responsable de su mantención.
+ARTICULO 31º Los antejardines mínimos corresponderán a los DTO 1651, establecidos en los respectivos planos de loteo aprobados con anterioridad a la entrada en vigencia del PRC. Las disposiciones establecidas sobre esta materia para las diferentes Zonas en que se divide la comuna será aplicable a los futuros loteos.
+Los predios que colinden con áreas verdes públicas, deberán respetar un antejardín mínimo de 3.00 mts. en el frente que colinden con éstas.
 En los antejardines se permitirán únicamente construcciones de un piso destinadas a portería, pérgolas y piscinas; y exclusivamente, en el caso de viviendas unifamiliares se permitirán estacionamientos de vehículos, no pudiendo sobrepasar los márgenes establecidos en el artículo 2.5.8 de la Ordenanza General de Urbanismo y Construcciones.
 Las construcciones destinadas a pérgolas y estacionamiento, pueden contar con cubierta sobre un envigado y pilarización, pero deben carecer de paramentos opacos verticales. Las construcciones destinadas a portería no pueden exceder los 3,00 m².
 Las construcciones no podrán sobrepasar el 30% de la superficie del antejardín ni extenderse más del 30% del frente del predio. Deberán tener una distancia mínima de 1,00 mt. al medianero y respetar una rasante de 45º aplicada en los deslindes a 2,50 mts. de altura.
@@ -737,8 +700,7 @@ ARTICULO 32º El Director de Obras autorizará reducciones del ancho de los ante
 1. Para autorizar construcción de subterráneos, en cuyo caso la nueva línea de edificación así definida regirá sólo para estos subterráneos.
 2. Para autorizar obras de pareos de un piso edificados simultáneamente en el tiempo y cuyo destino sea estacionamiento de automóviles, que tengan dos de sus costados concurrentes abiertos.
 3. Para autorizar una línea de edificación ajustada a la topografía del terreno, dejando antejardines variables entre 2,50 y 5,0 mts.
-ARTICULO 33º Se autorizarán marquesinas que sobrepasen la línea de edificación sólo en construcciones destinadas a usos de equipamiento. Las marquesinas podrán ocupar un máximo de un 70% de la superficie del antejardín y no podrán sobresalir de la Línea de Edificación, en más de 2/3 del ancho del antejardín. Tendrán una altura mínima de 3.00 mts. sobre la solera que enfrenta el predio.
-Sobre los antejardines, el plano inferior de los balcones y cuerpos salientes deberá situarse a una altura mínima de 3.00 mts. sobre el nivel más alto de la solera respecto del frente del predio. La medida del volado correspondiente tendrá un máximo de 2.00 mts. y no podrá ser superior a un tercio del ancho del antejardín reglamentado.
+ARTICULO 33º Se autorizarán marquesinas que sobrepasen la línea de edificación sólo en construcciones destinadas a usos de equipamiento. Las marquesinas podrán ocupar un máximo de un 70% de la superficie del antejardín y no podrán sobresalir de la Línea de Edificación, en más de 2/3 del ancho del antejardín. Tendrán una altura mínima de 0.30 mts. sobre la solera que enfrenta el predio. . Sobre los antejardines, el plano inferior de los balcones y cuerpos salientes deberá situarse a una altura mínima de 3.00 mts. sobre el nivel más alto de la solera respecto del frente del predio. La medida del volado correspondiente tendrá un máximo de 2.00 mts. y no podrá ser superior a un tercio del ancho del antejardín reglamentado.
 En el primer piso se autorizarán cuerpos salientes en volado de un máximo de 1.00 mt., que no cubran más de un tercio del largo de la fachada respectiva y que se sitúen a una altura mínima de 3.00 mts. sobre el nivel del suelo definitivo del antejardín.
 ARTICULO 34º La presente Ordenanza fija para cada zona una altura máxima establecida en metros y en forma complementaria, fija la altura en cantidad de pisos, debiendo darse cumplimiento a ambas normas conjuntamente.
 La cantidad de pisos permitidos para cada zona corresponde a los pisos no subterráneos que podrán construirse como máximo dentro de la altura permitida sea en uso exclusivo o mixto. Para el caso de edificaciones de uso mixto, la altura máxima y número de pisos máximos serán los del uso más permisivo no pudiendo agregarse o sumarse las alturas de usos diferentes.
@@ -747,8 +709,8 @@ ARTICULO 35º El adosamiento permitido deberá plantearse retirado de la línea 
 ARTICULO 36º Los predios que se emplacen en terrenos con pendiente superior al 10%, deberán cumplir además de las disposiciones del P.R.M.S. (Artículo 3.3.2. al 3.3.2.5.), con las siguientes condiciones:
 a) El empalme de la vía pública con el acceso a un predio, o a un conjunto de predios, deberá contemplar un tramo con una pendiente máxima de un 5%, situado al interior de éste; con un mínimo de 5 mts. de longitud cumpliendo, en su ancho y gradiente, con lo establecido en el artículo 3.3.2.3 del P.R.M.S.
 b) En lo que se refiere al cálculo del porcentaje máximo de ocupación de suelo, se deberá cumplir con el artículo 3.3.2.2 del P.R.M.S.
-c) Los desmontes de terreno para producir
-escalonamientos, deberán circunscribirse a una franja paralela al nivel natural del terreno, ubicada a 3,50 mts. de éste medidos verticalmente en conformidad al artículo 3.3.2.3 del P.R.M.S.
+C) Los desmontes, definidos en el artículo 1.1.2. de la Ordenanza General de Urbanismo y Construcciones, que sea necesario efectuar para producir escalonamientos, no podrán superar los
+3,50 mts. de altura, medidos respecto al terreno natural, en conformidad al artículo 3.3.2.3 del PRMS.
 d) Los rellenos que produzcan abalconamientos, se deberán circunscribir a los distanciamientos y rasantes definidos en el artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
 ARTICULO 37º Los proyectos de edificación nueva, ubicarán el acceso de vehículos respetando la posición de los árboles existentes y se deberá disponer la protección de los mismos durante el período de la construcción de la obra. Se podrán relocalizar los árboles, con autorización de Dirección de Obras Municipales previa consulta a la Dirección de Aseo y Ornato.
 TITULO VIII USOS DE SUELO
@@ -771,8 +733,10 @@ ARTICULO 45º Los terminales de locomoción colectiva urbana, se permitirán exc
 ARTICULO 46º La instalación de terminales de locomoción colectiva, deben cumplir con lo dispuesto en el Título 4 Capítulo 13 de la Ordenanza General de Urbanismo y Construcciones y con las siguientes condiciones:
 a) En la Zona A, se permitirán las categorías A y B.
 Su acceso debe darse sólo por calles de un ancho mínimo de 15.0 mts., y sus condiciones de edificación se ajustarán a lo establecido para la Zona.
-b) En la Zona D, se permitirán las categorías A, B y C. Su acceso debe darse por calles de un ancho mínimo de 20.0 mts., y podrán desarrollarse sólo en nivel de subterráneo.
-c) En la Zona J, se permitirán las categorías A, B y C, exclusivamente en el sector de Equipamiento de Circunvalación. En la categoría C no se admitirá buses de un largo superior a 8.0 mts.
+b) En la Zona D, se permitirán las categorías A,
+B y C. Su acceso debe darse por calles de un ancho mínimo de 20.0 mts., y podrán desarrollarse sólo en nivel de subterráneo.
+c) En la Zona J, se permitirán las categorías A, B y
+C, exclusivamente en el sector de Equipamiento de Circunvalación. En la categoría C no se admitirá buses de un largo superior a 8.0 mts.
 Así mismo, en esta Zona se podrán considerar modos de transporte alternativos, como sistemas intermedios impulsados por otras energías.
 Igualmente los terminales que se emplacen en esta Zona, se considerarán como complementarios a las actividades de equipamiento que se desarrollan en terrenos de superficie mínima de 10.000 m².
 Para los efectos de la superficie a el programa a cumplir por ellos, se aplicará lo dispuesto en el artículo 4.13.8 de la Ordenanza General. En lo referido a las condiciones de edificación, se aplicarán aquellas establecidas para la Zona.
@@ -780,9 +744,8 @@ CAPITULO III ACTIVIDADES PRODUCTIVAS
 ARTICULO 47º En el territorio de este plan, las actividades definidas bajo el uso de actividad productiva, deberán ser de carácter inofensivo según clasificación del Servicio de Salud del Ambiente, y comprenderán las siguientes tipologías: talleres menores, almacenamiento ligado exclusivamente a actividades comerciales o de oficinas, y actividades de impacto similar al industrial.
 ARTICULO 48º Para los efectos señalados en el artículo anterior, se establecen las siguientes definiciones:
 a) Talleres Menores: Predios, recintos,
-instalaciones, construcciones y/o edificios en que se realizan las actividades de producción, procesamiento y/o transformación de productos finales, intermedios o insumos, ocupando para ello no más de 10 operarios. El radio de acción es de al menos el barrio y el límite comunal.
-b) Almacenamiento: Recintos de acopio, y bodegaje
-complementarios y ligados a la actividad comercial y de oficinas. En ningún caso existirán como destino independiente, y no podrán exceder del 50% de la superficie de la actividad.
+instalaciones, construcciones y/o edificios en que se realizan las actividades de producción, procesamiento y/o transformación de productos finales, intermedios o insumos, ocupando para ello
+no más de 10 operarios. El radio de acción es de al menos el barrio y como máximo el límite comunal. b) Almacenamiento: Recintos de acopio, y bodegaje complementarios y ligados a la actividad comercial y de oficinas. En ningún caso existirán como destino independiente, y no podrán exceder del 50% de la superficie de la actividad.
 c) Actividades de impacto similar al industrial:
 Aquellas definidas en el Título 6º artículo 6.1.1.2 del P.R.M.S. Sólo se permitirán las correspondientes a acopio y/o venta de materiales de construcción y venta minorista de combustibles sólidos.
 ARTICULO 49º Al adosarse las edificaciones que se destinen a las actividades productivas, sólo podrán hacerlo con sus recintos destinados a oficinas, servicios higiénicos, y en general a todos aquellos no comprometidos con los procesos de producción, ni almacenamiento.
@@ -913,7 +876,8 @@ ARTICULO 52º La extracción de áridos sólo se autorizará en el Río Mapocho,
 CAPITULO V INFRAESTRUCTURA
 ARTICULO 53º Dentro del territorio regido por este instrumento sólo se aceptarán las instalaciones de uso "Infraestructura", correspondientes a:
 - Terminales de Transporte Terrestre
-- Tratamiento y/o distribución de Agua Potable y/o Aguas Servidas
+- Tratamiento y/o distribución de Agua Potable y/o
+Aguas Servidas
 - Colectores de Aguas Lluvias
 Todas aquellas no mencionadas en esta Ordenanza se entenderán expresamente prohibidas.
 TITULO IX ZONIFICACION, USOS DE SUELO Y NORMAS ESPECIFICAS
@@ -937,7 +901,7 @@ ZONA O "PARQUE PRAGUER"
 PARRAFO 2º USOS DE SUELO Y NORMAS ESPECIFICAS
 ARTICULO 55º En las Zonas señaladas en el Artículo 54º se aplicarán las normas de usos de suelo permitidos, restringidos y prohibidos en los predios y edificaciones; y las normas de subdivisión de predios y de edificación contenidos en este artículo.
 Para cada una de estas zonas, se señalan los usos de suelo permitidos, con las restricciones que en cada caso se indican. Los usos de suelo no incluidos se entenderán siempre expresamente prohibidos.
-RESTRICCIONES Y NOTAS
+RESTRICCIONES, CONDICIONES Y NOTAS
 (R1) Corresponden a usos de suelo que no pueden localizarse en predios que enfrenten a calle Barnechea.
 (R2) Usos de suelo que deben estar incorporados en un Centro Comercial que cuente con una superficie edificada mínima de 1.000 m2.
 (R3) Se autorizan sólo en subterráneos los usos de estacionamiento y terminales de transporte rodoviario.
@@ -945,16 +909,18 @@ RESTRICCIONES Y NOTAS
 (R5) Antejardín mínimo en calle Barnechea debe ser 5,0 mts.
 (N1) Condición especial de altura máxima con 10.50 metros (3 pisos) para uso Educación.
 (N2) En la aplicación de las densidades, las fracciones resultantes en la cantidad de viviendas, subirán al entero superior si son iguales o mayor a 0.5.
-(N3) Se prohíbe la localización de Equipamiento y Actividades Productivas en calles y pasajes cerrados y/o abiertos de ancho entre líneas oficiales inferior a 15 mts. y calzada de más de 7 mts.
-(N4) Los equipamientos que se desempeñen en uno o más locales diferentes deberán formar parte de un conjunto unitario de a lo menos 1.500 m² construidos.
-(N5) En la zona D, al oriente de la calle San José de la Sierra la rasante será de 50º y el distanciamiento de 20 metros, medidos desde el eje del deslinde con la Zona C2.
-(N6) Para el destino "Oficinas en general", se podrán utilizar las condiciones de edificación correspondientes al Uso Residencial.
+(N3) Se prohíbe la localización de Equipamiento y
+Actividades Productivas en calles y pasajes cerrados y/o
+abiertos de ancho entre líneas oficiales inferior a 15 mts. y calzada menor a 7 mts. (N4) Los equipamientos que se desempeñen en uno o más locales diferentes deberán formar parte de un conjunto unitario de a lo menos 1.500 m² construidos.
+(N5) En la zona D, al oriente de la calle San José de la Sierra la rasante será de 46º y el distanciamiento de 20 metros, medidos desde el eje del deslinde con la Zona C2. (N6) Para el destino "Oficinas en general", se podrán utilizar las condiciones de edificación correspondientes
+al Uso Residencial.
+(N7) Los equipamientos que enfrenten a la Circunvalación Vial, en los tramos de Camino Los Trapenses y Paseo Pie Andino, sólo se podrán desarrollar en sitios de mínimo 10.000 m².
 ZONA A "PUEBLO LO BARNECHEA"
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
 a.1.) Residencial
 a.2.) Equipamiento:
-Tipo Equipamiento
+Clase Actividad
 Salud Clínicas
 Postas
 Dispensarios
@@ -1016,16 +982,10 @@ Telégrafos
 Servicios de utilidad pública
 Oficinas en general (abogados,
 dentistas, notarios, etc.)
-Bancos
-Correos
-Talleres
-Lavanderías
-Peluquerías
-Gasfiterías
+Bancos Servicios artesanales Lavanderías Peluquerías Gasfiterías
 Costurerías y modas
 Jardines de plantas
-Talleres pequeños
-a.3.) Areas Verdes
+Talleres menores a.3.) Areas Verdes
 a.4.) Actividades productivas
 Se permiten las actividades productivas clasificadas como inofensivas por el Servicio de Salud correspondiente y previa autorización del Director de Obras Municipal (OGUC Art. 2.1.28, inciso 2º).
 Sin perjuicio de las normas del artículo 4.14.2, capítulo 14 del título 4 de la OGUC las actividades productivas declaradas inofensivas se asimilarán a las disposiciones establecidas para Equipamiento, clases comercio o servicios, cuando se acredite que no producirán molestias al vecindario.
@@ -1041,7 +1001,7 @@ CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos.
 a.1) Residencial
 a.2) Equipamiento:
-Tipo Equipamiento
+Clase Actividad
 Salud Clínicas
 Postas
 Dispensarios
@@ -1099,15 +1059,11 @@ Telégrafos
 Servicios de utilidad pública
 Oficinas en general, (abogados,
 dentistas, notarios, etc.)
-Bancos
-Correos
-Talleres (R2)
-Lavanderías (R2)
-Peluquerías (R2)
+Bancos Talleres (R2) Lavanderías (R2) Peluquerías (R2)
 Gasfiterías (R2)
 Costurerías y modas (R2)
 Jardines de plantas (R2)
-Talleres pequeños (R2)
+Talleres menores (R2)
 a.3) Areas Verdes
 a.4) Actividades productivas
 Se permiten las actividades productivas clasificadas como inofensivas por el Servicio de Salud correspondiente y previa autorización del Director de Obras Municipal (OGUC Art. 2.1.28, inciso 2º).
@@ -1138,7 +1094,7 @@ CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos.
 a.1) Residencial
 a.2) Equipamiento:
-Tipo Equipamiento
+Clase Actividad
 Salud Clínicas
 Postas
 Dispensarios
@@ -1195,14 +1151,10 @@ Servicios de utilidad pública
 Oficinas en general, (abogados,
 dentistas, notarios, etc.)
 Bancos
-Correos
-Talleres
-Lavanderías
-Peluquerías
-Gasfiterías
+Servicios artesanales Lavanderías Peluquerías Gasfiterías
 Costurerías y modas
 Jardines de plantas
-Talleres pequeños
+Talleres menores
 a.3) Areas Verdes
 a.4) Actividades productivas
 Se permiten las actividades productivas clasificadas como inofensivas por el Servicio de Salud correspondiente y previa autorización del Director de Obras Municipal (OGUC Art. 2.1.28, inciso 2º).
@@ -1249,7 +1201,7 @@ Lavanderías
 Peluquerías
 Gasfiterías
 Costurerías y modas
-Talleres pequeños
+Talleres menores Servicios de utilidad pública
 a.3) Espacio Público (Artículo 2.1.30., Capitulo 1, Título 2 OGUC)
 b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
@@ -1275,7 +1227,7 @@ CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos.
 a.1) Residencial
 a.2) Equipamiento:
-Tipo Equipamiento
+Clase Actividad
 Salud Clínicas
 Hospitales
 Postas
@@ -1336,15 +1288,10 @@ pública
 Oficinas en general
 (abogados, dentistas,
 notarios, etc.)
-Bancos
-Correos
-Talleres
-Lavanderías
-Peluquerías
-Gasfiterías
+Bancos Servicios artesanales Lavanderías Peluquerías Gasfiterías
 Costurerías y modas
 Jardines de plantas
-Talleres pequeños
+Talleres menores
 a.3) Areas Verdes
 a.4) Actividades productivas
 Se permiten las actividades productivas clasificadas como inofensivas por el Servicio de Salud correspondiente y previa autorización del Director de Obras Municipal (OGUC Art. 2.1.28, inciso 2º).
@@ -1386,7 +1333,7 @@ CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos
 a.1) Residencial
 a.2) Equipamiento:
-Tipo Equipamiento
+Clase Actividad
 Salud Dispensarios
 Consultorios
 Educación (N1) Institutos
@@ -1428,9 +1375,8 @@ Peluquerías
 Gasfiterías
 Costurerías y modas
 Jardines de plantas
-Talleres pequeños
-Talleres
-a.3) Areas Verdes
+Talleres menores
+Servicios artesanales a.3) Areas Verdes
 a.4) Actividades productivas
 Se permiten las actividades productivas clasificadas como inofensivas por el Servicio de Salud correspondiente y previa autorización del Director de Obras Municipales (OGUC Art. 2.1.28, inciso 2º).
 Sin perjuicio de las normas del artículo 4.14.2, capítulo 14 del título 4 de la OGUC las actividades productivas declaradas inofensivas se asimilarán a las disposiciones establecidas para Equipamiento, clases comercio o servicios, cuando se acredite que no producirán molestias al vecindario.
@@ -1441,13 +1387,9 @@ b.) Usos Prohibidos
 Los no indicados expresamente. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO RESIDENCIAL EQUIPAMIENTO
-Superficie predial mínima 120 m2 800 m2
-Frente predial mínimo No 15 mts.
-Antejardín mínimo No No
+Superficie predial mínima 60 m2 800 m2 Frente predial mínimo No 15 mts. Antejardín mínimo No No Coeficiente de ocupación de suelo 0,6 0,7
 Coeficiente de
-ocupación de suelo 0,3 0,7
-Coeficiente de
-constructibilidad 0,6 0,8
+constructibilidad 1,5 0,8
 Sistema de
 Agrupamiento Aislado Aislado
 pareado pareado
@@ -1466,7 +1408,7 @@ CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos
 a.1) Residencial
 a.2) Equipamiento:
-Tipo Equipamiento
+Clase Actividad
 Salud Hospitales
 Clínicas
 Educación (N1) Universidades
@@ -1496,7 +1438,7 @@ Servicios Municipios
 Correos
 Jardines de plantas
 Invernaderos
-Talleres pequeños
+Talleres menores
 a.3) Areas Verdes
 a.4) Actividades productivas
 Se permiten las actividades productivas clasificadas como inofensivas por el Servicio de Salud correspondiente y previa autorización del Director de Obras Municipales (OGUC Art. 2.1.28, inciso 2º).
@@ -1541,16 +1483,12 @@ Coeficiente de ocupación de
 suelo 0,2
 Coeficiente de constructibilidad 0,4
 Sistema de Agrupamiento aislada
-Altura máxima 7 mts (2 pisos)
-Densidad bruta máxima 19 h/h
-Rasante y distanciamiento O. Gral. de U. y C.
-Adosamientos No
+Altura máxima 10.5 mts (2 pisos) Densidad bruta máxima 19 h/h Rasante y distanciamiento O. Gral. de U. y C. Adosamientos No
 ZONA I "EL ARRAYAN ALTO"
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos.
 a.1) Residencial
-a.2) Infraestructura
-a.3) Áreas Verdes
+a.2) Áreas Verdes
 b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
@@ -1571,7 +1509,7 @@ CONDICIONES DE USOS DE SUELO
 a.) Usos Permitidos y Restringidos
 a.1) Residencial:
 CONDICIONES DE SUBDIVISIÓN Y EDIFICACION
-USO DE SUELO Residencial
+Clase Actividad
 Superficie Predial Mínima 900 m2
 Frente Predial Mínimo 18 mts
 Un 15% del loteo
@@ -1624,7 +1562,7 @@ Adosamiento No
 a.2) Equipamiento:
 a.2.1) Equipamiento menor.
 Se aceptará equipamiento menor en todo loteo de superficie total igual o mayor a 20 hás., con la condición que forme parte de la planificación del loteo desde el momento en que se aprueba la urbanización, dentro de los siguientes tipos:
-Tipo Equipamiento
+Clase Actividad
 Educación Jardines Infantiles
 Parvularios
 Culto Bibliotecas
@@ -1655,12 +1593,11 @@ Rasante y Distanciamiento O. Gral. de U. y C.
 Adosamiento No
 a.2.2) Equipamiento de Circunvalación
 Se podrá construir equipamiento en los sitios que enfrentan la Circunvalación Vial formada por las siguientes vías:
-- Camino Los Trapenses, desde José Alcalde Délano hasta la Av. Paseo Pie Andino.
-- Av. Paseo Pie Andino, desde Camino Los Trapenses hasta calle El Rodeo.
-- El Rodeo, desde la Av. Paseo Pie Andino hasta José Alcalde Délano.
+- Camino Los Trapenses, desde José Alcalde Délano
+hasta la Av. Paseo Pie Andino.(N7) - Av. Paseo Pie Andino, desde Camino Los Trapenses hasta calle El Rodeo. - El Rodeo, desde la Av. Paseo Pie Andino hasta José Alcalde Délano.
 - José Alcalde Délano, desde calle El Rodeo hasta Camino Los Trapenses.
 No podrán acogerse a los usos de suelo que más adelante se señalan los sitios que cumplan con las siguientes condiciones:
-- Se eximen de esta posibilidad aquellos sitios que, enfrentando la Circunvalación Vial indicada, se ubican en la vereda norte Avda. José Alcalde Délano entre el Estero Las Hualtatas y fondos de sitios de casas al poniente de la calle La Madrugada y los sitios en la cuadra oriente de Camino Los Trapenses entre esquina Parque Las Pataguas a el límite norte del loteo Las Pataguas.
+- Se eximen de esta posibilidad aquellos sitios que, enfrentando la Circunvalación Vial indicada, se ubican en la vereda norte Avda. José Alcalde Délano entre el Estero Las Hualtatas y fondos de sitios de casas al poniente de la calle La Mañana y los sitios en la cuadra oriente de Camino Los Trapenses entre esquina Parque Las Pataguas a el límite norte del loteo Las Pataguas.
 El equipamiento permitido con frente a la Circunvalación Vial será de los siguientes tipos:
 Tipo Equipamiento
 Salud (N4) Clínicas
@@ -1720,9 +1657,7 @@ Peluquerías
 Gasfiterías
 Costurerías y modas
 Jardines de plantas
-Talleres pequeños
-Talleres
-CONDICIONES DE SUBDIVISION Y EDIFICACION
+Talleres menores Servicios artesanales CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO EQUIPAMIENTO CIRCUNVALACION
 Superficie Predial Mínima 10.000 m2
 Frente Predial Mínimo 50 mts
@@ -1762,9 +1697,7 @@ ZONA K "LA DEHESA ALTA"
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos.
 a.1) Residencial
-a.2) Infraestructura
-a.3) Areas Verdes
-a.4) Espacio Público
+a.2) Areas Verdes a.3) Espacio Público
 b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
@@ -1786,7 +1719,7 @@ CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
 a.1) Residencial
 a.2) Equipamiento:
-Tipo Equipamiento
+Clase Actividad
 Salud Clínicas
 Postas
 Consultorios
@@ -1843,9 +1776,7 @@ Lavanderías
 Peluquerías
 Gasfiterías
 Costurerías y modas
-Talleres pequeños
-Talleres
-Jardines de plantas
+Talleres menores Servicios artesanales Jardines de plantas
 a.3) Areas Verdes
 a.4) Espacio Público
 b.) Usos Prohibidos
