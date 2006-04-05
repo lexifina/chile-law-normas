@@ -1,0 +1,1 @@
+- Bernardo Seaman González, Director Regional XV Dir. Reg. Metr. Stgo. Oriente.
