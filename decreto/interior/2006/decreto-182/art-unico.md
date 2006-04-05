@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 1 de febrero de 2006, la renuncia voluntaria presentada por don Sergio Molina Silva, consejero, el cual había sido designado como Presidente del Consejo Nacional de la Beca Presidente de la República.
