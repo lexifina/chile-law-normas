@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Corporación Evangélica Refugio Espiritual Apostólica", con domicilio en la Provincia de Concepción, Octava Región del Bío-Bío.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 3 de agosto de 2005, otorgada en la Notaría Pública de Concepción, de don Juan Espinoza Bancalari.
