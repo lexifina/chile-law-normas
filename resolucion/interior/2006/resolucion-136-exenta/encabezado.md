@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS DE PROPIEDAD DEL PARQUE METROPOLITANO DE SANTIAGO EN DIAS QUE INDICA
+Núm. 136 exenta.- Santiago, 17 de enero de 2006.- Vistos: Lo solicitado por la Directora del Parque Metropolitano de Santiago por oficio Ord. Nº 20 de 05.01.06; lo dispuesto en el Art. 1º del decreto ley Nº 799 de 1974, modificado por el D.F.L. Nº 12-2.345 de 1979; el artículo 4º letra g) de la ley 19.175; la resolución Nº 520 de 1996, de la Contraloría General de la República, modificada por la resolución Nº 661 del 2002, y
+Considerando: La necesidad de que dos vehículos de propiedad del Parque Metropolitano de Santiago puedan circular los días sábado por la tarde, domingo y festivos, desde la fecha de la presente resolución para desarrollar las labores propias de la referida institución,
+Resuelvo:
