@@ -19,10 +19,10 @@ Párrafo 6, De los concursos
 Párrafo 7, Del proyecto de infraestructura
 Párrafo 8, De la postulación
 Párrafo 9, De la evaluación y selección de los proyectos
-Párrafo 10, De la adjudicación.
-Párrafo 11, Del Convenio
+Párrafo 10, De la adjudicación
 Párrafo 12, De las Garantías
-Párrafo 13, De la entrega del aporte.
-Párrafo 14, De los controles.
-Párrafo 15, De la devolución del aporte por cambio de destino del inmueble.
-Párrafo 16, Regla excepcional para emergencias.
+Párrafo 13, De la entrega del aporte
+Párrafo 14, De los controles
+Párrafo 15, De la devolución del aporte por cambio de destino del inmueble
+Párrafo 16, Regla excepcional para Emergencias
+Párrafo 17, Del ingreso de información al Banco Integrado de Proyectos
