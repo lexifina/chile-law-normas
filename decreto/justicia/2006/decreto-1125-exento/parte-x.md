@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional "Colegio Nuestra Señora del Carmen", pudiendo ocupar en todas sus actuaciones la denominación "Colegio Ntra. Sra. del Carmen", con domicilio en la provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de marzo y 27 de diciembre de 2005, ambas otorgadas en la Notaría Pública de Santiago de don Juan Ricardo San Martín Urrejola.
