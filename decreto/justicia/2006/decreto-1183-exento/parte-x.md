@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de San Pedro de Atacama", con domicilio en la provincia de El Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 234, de fecha 11 de julio de 2005, en la Notaría Pública de El Loa-Calama, de don Víctor Antonio Varas Plaza.
