@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, regístrese en el Ministerio de Bienes Nacionales y publíquese en el Diario Oficial.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.- Francisco Vidal Salinas, Ministro del Interior.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- Sonia Tschorne Berestesky, Ministra de Vivienda, Urbanismo y Bienes Nacionales.
+Lo que se transcribe para su conocimiento.- Gonzalo García Pino, Subsecretario de Marina.
