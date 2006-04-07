@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de marzo de 2006, la renuncia presentada por doña María Eugenia Wagner Brizzi, RUT Nº 7.107.202-9, al cargo de Subsecretario de Hacienda, del Escalafón Autoridades de Gobierno, Grado C de la Escala Unica de Sueldos de la Secretaría y Administración General del Ministerio de Hacienda.
