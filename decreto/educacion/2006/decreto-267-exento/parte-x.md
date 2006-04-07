@@ -1,0 +1,1 @@
+Por decreto exento Nº 267, de fecha 9 de marzo de 2006 del Ministerio de Educación, se reemplaza a contar del año 2006, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Aquatech, que fueran aprobadas por decreto exento de Educación Nº 684 del 25 de agosto de 2004.
