@@ -1,0 +1,7 @@
+APRUEBA MODELO DE FORMULARIOS Y PROCEDIMIENTO PARA CALCULO DEL PESO DE LAS CAPTURAS QUE INDICA
+Núm. 999 exenta.- Valparaíso, 3 de abril de 2006.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca mediante Memoranda Técnicos (R.PESQ.) Nº 33/2006 de fecha 21 de marzo de 2006 y (R.PESQ.) Nº 35/2006 de fecha 30 de marzo de 2006; lo dispuesto en la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el artículo 19 de la Ley Nº 19.713; el D.S. Nº 308 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento de Observadores Científicos designados de conformidad con la Ley Nº 19.713.
+Considerando:
+Que mediante D.S. Nº 308 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, se aprobó el Reglamento de Observadores Científicos designados de conformidad con la Ley Nº19.713.
+Que el artículo 5º del mencionado reglamento dispone que mediante resolución de la Subsecretaría de Pesca se aprobará el modelo de formulario de recopilación de datos que deberá ser utilizado por los observadores científicos en el desempeño de sus funciones.
+Que la señalada disposición reglamentaria agrega que en dicha resolución se determinarán además los procedimientos que deberán ser utilizados por los observadores científicos para el cálculo del peso de las capturas,
+Resuelvo:
