@@ -1,0 +1,1 @@
+Sustitúyese en la resolución exenta Nº 1.319, de 6 de octubre de 2004, de la Subsecretaría de Telecomunicaciones, el texto del Resuelvo 8 por el siguiente: "Los suministradores de servicios complementarios de acceso conmutado a Internet deberán ajustar la numeración que utilizan a la atribuida en la presente resolución, a más tardar el 31 de octubre de 2006.".
