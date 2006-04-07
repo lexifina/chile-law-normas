@@ -1,0 +1,1 @@
+1.- Modifícase el decreto exento de Hacienda Nº 89, de 27 de enero de 2006, en el sentido de establecer que las fechas de funcionamiento de la Feria Internacional "FILAN 2006" a que se refiere dicho decreto, serán desde el 7 al 16 de abril de 2006, ambas fechas inclusive, y no aquellas fechas que se indican en el aludido decreto.
