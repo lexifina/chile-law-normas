@@ -1,1 +1,0 @@
-Artículo único: Modifícase el artículo 1º transitorio del decreto supremo Nº 6 de 2005, del Ministerio de Minería, en el sentido que el Reglamento que establece el Boletín Oficial de Minería como Suplemento Especial del Diario Oficial, entrará a regir un año después de su publicación en el Diario Oficial.
