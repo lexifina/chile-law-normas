@@ -1,0 +1,1 @@
+Desígnase a contar del día 11 de marzo de 2006, a la señora Marisol Aravena Puelma, RUT 8.679.507-8, en el cargo de Subsecretaria del Ministerio de Minería, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
