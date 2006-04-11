@@ -1,0 +1,2 @@
+ARTICULO TRANSITORIO
+No obstante lo señalado en el Volumen IV, párrafo 1.1 los transmisores de localización de emergencia que se lleven de acuerdo con las normas del Reglamento Operación de Aeronaves, DAR-06, funcionarán, tanto en 406 MHz como en 121.5 MHz, o sólo en 121,5 MHz, hasta el 31 de diciembre del 2006, para el caso de aviones de transporte aéreo comercial y hasta el 31 de Diciembre del 2008 para los de aviación general y helicópteros.
