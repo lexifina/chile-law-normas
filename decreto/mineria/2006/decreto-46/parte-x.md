@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 11 de marzo de 2006, la renuncia voluntaria presentada por el señor Marco Antonio Solorza Moreno, RUT 11.980.590-2, al cargo de Secretario Regional Ministerial de Minería, de la VI Región del Libertador B. O'Higgins, Grado 5° de la Planta Directiva, de la Secretaría y Administración General del Ministerio de Minería.
+2º Déjase constancia que el funcionario antes mencionado, no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
