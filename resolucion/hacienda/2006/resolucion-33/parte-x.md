@@ -1,0 +1,2 @@
+Declárase que el Agente de la sucursal chilena de The Bank of Tokyo-Mitsubishi, Ltd. ha puesto en conocimiento de esta Superintendencia la fusión de dicha empresa bancaria con UFJ Bank Limited, con lo cual el banco resultante de la fusión pasa a denominarse The Bank of Tokyo-Mitsubishi UFJ, Ltd.
+Inscríbase esta resolución en el Registro de Comercio del Conservador de Bienes Raíces de Santiago y publíquese en el Diario Oficial, todo elllo dentro del plazo de sesenta días, contados desde la fecha de esta resolución.
