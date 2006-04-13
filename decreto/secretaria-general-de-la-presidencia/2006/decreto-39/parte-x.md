@@ -1,0 +1,1 @@
+1.- Acéptase la renuncia voluntaria a D. Paulina Saball Astaburuaga, RUT Nº 6.068.431-6, al cargo de Directora Ejecutiva de la Comisión Nacional del Medio Ambiente, grado 1C de la E.U.S., a contar del 11 de marzo de 2006.
