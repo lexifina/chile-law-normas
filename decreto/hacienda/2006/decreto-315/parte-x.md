@@ -1,0 +1,3 @@
+1º. Acéptase, a contar desde el 14 de marzo de 2006, la renuncia, en carácter de no voluntaria, presentada por doña María Catalina Bau Aedo, RUT Nº 5.169.397-3, al cargo de Directora Nacional de la Dirección Nacional del Servicio Civil, grado 1° C, de la Escala Unica de Sueldos.
+2º. Nómbrase, a contar desde el 14 de marzo de 2006, a doña Rossana Cecilia Pérez Fuentes, RUT Nº 10.024.136-6, en el cargo de Directora Nacional de la Dirección Nacional del Servicio Civil, grado 1° C, de la Escala Unica de Sueldos.
+La señora Pérez Fuentes, por razones impostergables de buen servicio, deberá asumir en la fecha que se señala las funciones del cargo en que se le nombra, sin esperar la total tramitación de este decreto.
