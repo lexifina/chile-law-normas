@@ -1,0 +1,1 @@
+1.- Desígnase a D. Osvaldo Puccio Huidobro, RUT Nº 6.374.833-1, como Ministro Secretario General de la Presidencia Subrogante, a contar desde el 6 y hasta el 12 de febrero de 2006, ambas fechas inclusive.
