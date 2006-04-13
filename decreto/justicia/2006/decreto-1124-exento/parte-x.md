@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Juan Luis Vives", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de mayo de 2005, otorgada ante el Notario Público de Valparaíso, don Gastón Flores Estay, Suplente del Titular don Luis Enrique Fischer Yávar; y de fecha 10 de enero de 2006, otorgada en la Notaría Pública de Valparaíso, de don Luis Enrique Fischer Yávar.
