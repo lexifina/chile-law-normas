@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2006, como Director Administrativo, Grado 2º EUR en la Planta de la Presidencia de la República, a don Cristián Gonzalo Riquelme Urra (12.305.666-3), quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
