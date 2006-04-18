@@ -1,0 +1,2 @@
+Nómbrase, a contar del 11 de marzo de 2006, a doña María Olivia Recart Herrera, RUT Nº9.568.435-1, en el cargo de Subsecretaria de Hacienda, del Escalafón Autoridades de Gobierno, Grado C de la Escala Unica de Sueldos de la Secretaría y Administración General del Ministerio de Hacienda.
+La Sra. Recart Herrera, por razones impostergables de buen servicio, deberá asumir en la fecha que se señala las funciones del cargo en que se le nombra, sin esperar la total tramitación del presente decreto.
