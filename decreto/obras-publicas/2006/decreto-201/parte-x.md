@@ -1,0 +1,127 @@
+1º Déjese sin efecto el DS Nº 236 del 11/08/89, DS Nº 844 del 14/10/96, DS Nº 1.660 del 31/10/01 y DS Nº 1.464 del 30/08/02.
+2º Declárese caminos públicos en la V Región de Valparaíso, todos los tramos urbanos ubicados en los centros poblados, pueblos y ciudades, de las siguientes rutas:
+Ruta 5, Longitudinal Norte, sector: Montenegro - Los
+Ermitaños.
+Ruta 57, A. Vespucio - Túnel Chacabuco - San Vicente -
+Cruce Ruta 60 CH, sector: Túnel Chacabuco - San
+Vicente - Cruce Ruta 60 CH.
+Ruta 60 CH, Cruce Longitudinal (Hijuelas) - Villa Dulce
+- Cruce Ruta 68.
+Ruta 60 CH, Cruce Longitudinal (Llay-Llay) - Túnel
+Cristo Redentor.
+Ruta 60 CH, nuevo trazado en construcción tramo: San
+Pedro - Enlace Peñablanca.
+Ruta 60 CH, nuevo trazado en construcción tramo: Llay-
+Llay - Los Andes.
+Ruta 62, Cruce Longitudinal (La Calera) - Quilpué -
+Cruce Ruta 60 CH, tramo: Limache - Ruta 60 CH,
+nuevo trazado en construcción.
+Ruta 66, Cruce Longitudinal (Pelequén) - San Antonio,
+sector: Límite Regional - San Antonio.
+Ruta 68, Santiago - Valparaíso, sector: Túnel Zapata -
+Valparaíso.
+Ruta 78, Santiago - San Antonio, sector: Paso Sepultura
+- San Antonio.
+Ruta E-37-D, Illapel - Pedegua, sector: Límite Regional
+- Pedegua.
+Ruta E-35, Cruce Longitudinal (Quebradilla) - La Ligua
+- Petorca - Chincolco.
+Ruta E-39, Cruce Longitudinal (Quínquimo) - La Ligua.
+Ruta E-41, Cabildo - La Vega - Guayacán - El Tártaro -
+Putaendo.
+Ruta E-46, Cruce Longitudinal (Catapilco) - La Laguna.
+Ruta E-71, San Felipe - Putaendo.
+Ruta E-85, San Felipe - Los Andes.
+Ruta E-89, Auco - Rinconada - Cruce Ruta 60 CH.
+Ruta F-30-E Cruce Ruta 5 - Papudo - Cruce Ruta 60 CH.
+Ruta F-20, Nogales - Puchuncaví.
+Ruta F-50, Cruce Ruta 68 - Lo Orozco - Quilpué.
+Ruta F-10-G, Til Til - Limache, sector: Cuesta La
+Dormida - Limache.
+Ruta F-74-G, Melipilla - Bollenar - Casablanca, Tramo:
+Cuesta Ibacache - Ruta F-90.
+Ruta F-98-G, Cruce Ruta 78 - San Sebastián - Algarrobo
+- Mirasol, tramo: Nuevo Camino La Pólvora -
+Laguna Verde.
+Ruta G-82, Cruce Ruta 78 (Agua Buena) - San Antonio.
+Ruta G-80-I, Cruce Ruta 66 (Retén Atalaya) - La Rosa,
+sector: Cruce Ruta 66 - Límite Regional.
+Ruta E-253, Longotoma - Artificio.
+Ruta F-190, Colmo - Puchuncaví.
+Ruta G-904, Leyda - San Juan - Tejas Verdes.
+By Pass Zapallar.
+Nuevo Troncal Sur, Viña del Mar - Enlace
+Peñablanca.
+Nuevo Camino La Pólvora:
+Nuevo trazado de acceso al Puerto.
+Ruta F-724, Acceso La Pólvora, tramo: Nuevo Trazado -
+Ruta F-730.
+Ruta F-730, Camino La Pólvora - Laguna Verde por cuesta
+Balmaceda, tramo: Ruta F-724 - Ruta F-718.
+Ruta F-718, Las Taguas - Placilla, tramo: Ruta F-730 -
+Nuevo trazado.
+Nuevo trazado, tramo: Ruta F-718 - Ruta 68.
+Circuito Costero del Litoral Central:
+Ruta F-800, Cruce Ruta 68 - Las Tablas - Quintay,
+tramo: Ruta 68 - Llampaiquillo.
+Ruta F-818, Acceso a Tunquén, tramo: Llampaiquillo -
+Ruta F-814.
+Ruta F-814 - San José de Mirasol - Los Cardos, tramo:
+Ruta F-818 - Los Cardos.
+Ruta F-98-G, Cruce Ruta 78 - San Sebastián - Algarrobo
+- Mirasol, tramo: Los Cardos - Ruta F-832.
+Ruta F-832, Cruce Ruta F-90 - Aguas Marinas -
+Algarrobo.
+Ruta F-90, Cruce Ruta 68 (Casablanca) - Algarrobo,
+tramo: Ruta F-832 - Ruta F-98-G.
+Ruta F-98-G, Cruce Ruta 78 San Sebastián - Algarrobo -
+Mirasol, tramo: Ruta F-90 - Ruta 78.
+Red Vial Litoral Central:
+Nuevo Camino Costero Cartagena - Algarrobo.
+Ruta F-950, Punta de Tralca - Loma Verde, tramo: Ruta
+F-98-G - Nuevo Camino Costero Cartagena - Algarrobo.
+Ruta G-984, Quillaicillo - Las Cruces, tramo: Ruta
+F-98-G - Nuevo Camino Costero Cartagena - Algarrobo.
+Ruta G-996, El Tabo - El Membrillo.
+Ruta F-90, Cruce Ruta 68 (Casablanca) - Algarrobo,
+tramo: Ruta 68 - Ruta F-832.
+Camino Costero Interior Variante Las
+Pataguas.
+Ruta F-962-G, Cruce Ruta 78 (Malvilla) - Lo Zárate -
+Orrego Abajo, tramo: Camino Costero Interior
+Variante Las Pataguas - Orrego Abajo.
+3º Declárese Caminos Públicos en las áreas urbanas de las siguientes Capitales de provincia, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
+Valparaíso:
+. El tramo urbano del Nuevo Camino La Pólvora, desde el Puerto de Valparaíso hasta el límite urbano Sur; a través de Nuevo trazado de acceso al Puerto y Av. Altamirano.
+. El tramo urbano de la Ruta 68, desde Av. Argentina hasta el límite urbano Sur; a través de Av. Santos Ossa.
+La Ligua:
+. El tramo urbano de la Ruta E-35, desde Ruta E-39 hasta el límite urbano Sur; a través de calle sin nombre, en el sector El Rayado.
+. El tramo urbano de la Ruta E-39, desde el límite urbano Poniente hasta Ruta E-35; a través de Portales.
+. El tramo urbano del trazado proyectado por Plan Intercomunal de Valparaíso en plano MPIV-02 del By Pass La Ligua.
+Los Andes:
+. El tramo urbano de la Ruta 60 CH, nuevo trazado en construcción, desde el límite urbano Norte hasta empalmar con Ruta 57; a través de vía proyectada.
+. El tramo urbano de la Ruta 60 CH, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de: San Rafael, Av. Argentina Poniente, Av. Argentina, Av. Argentina Oriente, General del Canto y Camino Internacional.
+. El tramo urbano de la Ruta 57, desde el límite urbano Oriente hasta Ruta 60 CH; a través de By Pass Auco - Los Andes.
+San Antonio:
+. El tramo urbano de la Ruta G-82, desde el límite urbano Oriente hasta la intersección de Av. Balmaceda con Av. Centenario; a través de Camino de Acceso a San Antonio.
+. El tramo urbano de la Ruta 78, desde la entrada Sur al Recinto Portuario hasta el límite urbano Oriente; a través de: 1º de Enero, Aníbal Pinto, Diputado Carlos Demarchi, 10 Sur y Av. Circunvalación Barrancas.
+. El tramo urbano de la Ruta 66, desde la Ruta G-904 hasta el límite urbano Sur; a través de Calle del Puente. Y su prolongación al Norte hasta Av. Circunvalación Barrancas; a través de Av. Chile.
+. El tramo urbano de la Ruta G-904, desde la Ruta 66 hasta el límite urbano Sur; a través de Camino San Juan - Leyda.
+San Felipe:
+. El tramo urbano de la Ruta 60 CH nuevo trazado en construcción, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de nuevo trazado en construcción.
+. El tramo urbano de la Ruta E-85 desde su conexión con la Ruta 60 CH nuevo trazado en construcción hasta el límite urbano Oriente; a través de Nueva Avenida Circunvalación y Tocornal.
+. El tramo urbano de la Ruta 60 CH, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de Ruta 60.
+. El tramo urbano de la Ruta E-71, desde el límite urbano Norte hasta el límite urbano Sur; a través de: Camino a Encón, Alameda Maipú y J.M. Velasco.
+. El tramo urbano de la Ruta E-89, desde Ruta 60 CH hasta el límite urbano Sur; a través de San Martín.
+4º Declárese Caminos Públicos en las áreas urbanas de las siguientes Ciudades, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
+Cabildo:
+. El Sistema Vial Urbano que interconecta las Rutas E-35 y E-41, dentro de los límites urbanos; a través de: Av. Costanera Sur, San José y camino a Alicahue.
+Limache:
+. El Sistema Vial Urbano que interconecta las Rutas 62 y F-10-G, dentro de los límites urbanos; a través de: San Alfonso, Los Laureles y 18 de Septiembre.
+Papudo:
+. El tramo urbano de la Ruta F-30-E, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de Av. Circunvalación 19 de Junio.
+Putaendo:
+. El Sistema Vial Urbano que interconecta las Rutas E-41 y E-71, dentro de los límites urbanos; a través de: Puentes Putaendo y Granalla y sus respectivas conexiones con La Costanera, La Costanera y Eduardo Weggener.
+Viña del Mar:
+. El tramo urbano de la Ruta 60 CH, desde el límite urbano Norte hasta el límite urbano Sur; a través de Gran Vía Las Palmas.
+5º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
