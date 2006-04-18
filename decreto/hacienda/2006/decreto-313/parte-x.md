@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2006, a don Alberto Arenas de Mesa, RUT Nº8.718.414-5, como Director de Presupuestos, grado 1º B de la Escala Unica de Sueldos, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
