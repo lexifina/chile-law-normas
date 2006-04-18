@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno del Reino de Suecia para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal en Relación a los Impuestos a la Renta y al Patrimonio y su Protocolo, suscritos en Estocolmo, el 4 de junio de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
