@@ -1,0 +1,1 @@
+Modifícase el decreto de Justicia Nº 192, de 16 de febrero de 2005, en el sentido de dejar establecido que don Roberto Eduardo Vergara González (RUN Nº 8.867.490-1), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.

@@ -1,0 +1,2 @@
+Anótese, comuníquese, tómese razón y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jaime Campos Quiroga, Ministro de Justicia (S).
+Lo que transcribo para su conocimiento.- Le saluda atentamente, Francisco Maldonado Fuentes, Subsecretario de Justicia (S).
