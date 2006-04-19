@@ -1,0 +1,6 @@
+APRUEBA TERMINOS DE REFERENCIA PARA LA POSTULACION Y ADJUDICACION DE PROYECTOS DE MEJORAMIENTO EDUCATIVO (PME) EN LAS LINEAS DE APOYO A LA GESTION ESCOLAR Y APOYO AL DESARROLLO CURRICULAR, AÑO 2006
+Núm. 2.814 exenta.- Santiago, 3 de abril de 2006. Considerando:
+Que, el Ministerio de Educación tiene el deber de promover acciones tendientes al mejoramiento de la educación en todos sus niveles,
+Que, para mejorar los resultados de aprendizaje que obtienen los alumnos y alumnas es necesario, en el contexto de la reforma educacional, apoyar la gestión como asimismo el desarrollo curricular a nivel de establecimiento educacional,
+Que, los proyectos de Mejoramiento Educativo, en adelante PME, están orientados a fortalecer la gestión escolar, el desarrollo curricular y tienen por objeto mejorar los resultados de aprendizaje de los alumnos, Que, la convocatoria del llamado a concurso se encuentra reglamentada en el decreto supremo de Educación Nº 313 de 2002 y sus modificaciones, y Visto: Lo dispuesto en la Ley Nº 18.962, Orgánica Constitucional de Enseñanza; artículo 4º de la Ley Nº 18.956; decreto supremo de Educación Nº 313, de 2002 y sus modificaciones; y la resolución Nº 520, de 1996 y sus modificaciones, de la Contraloría General de la República, dicto la presente,
+Resolución:
