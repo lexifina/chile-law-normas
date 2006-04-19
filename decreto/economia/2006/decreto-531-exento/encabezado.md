@@ -1,0 +1,7 @@
+RECTIFICA DECRETO Nº 429 EXENTO, DE 2004
+Núm. 531 exento.- Santiago, 10 de abril de 2006.- Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura, Nº 18.892, y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el D.F.L. Nº 5 de 1983; los D.S. Nº 355 de 1995, Nº 572 de 2000 y Nº 253 de 2002, y el decreto exento Nº 429 de 2004, todos del Ministerio de Economía, Fomento y Reconstrucción; el memorándum técnico AMERB Nº 11/06 de fecha 17 de marzo de 2006, de la División de Administración Pesquera de la Subsecretaría de Pesca.
+Considerando:
+Que, los numerales 1, 2 y 3 del artículo 1º, del decreto exento Nº 429 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, establecieron, respectivamente, las áreas de manejo y explotación de recursos bentónicos denominadas Galera Sector A, Galera Sector B, y Galera Sector C, todas en la X Región, de conformidad con la facultad y el procedimiento señalado en el artículo 48 letra d) de la Ley General de Pesca y Acuicultura;
+Que mediante memorándum técnico citado en Visto, la División de Administración Pesquera de la Subsecretaría de Pesca, recomienda rectificar las coordenadas geográficas de las áreas de manejo y explotación de recursos bentónicos antes individualizadas.
+Que el informe técnico de la Subsecretaría de Pesca aprueba la modificación de las áreas antes señaladas;
+Decreto:
