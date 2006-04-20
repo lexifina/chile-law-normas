@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION Nº 334, DE 2006, QUE ESTABLECIO LA DISTRIBUCION DE LA FRACCION ARTESANAL DE LAS PESQUERIAS DE ANCHOVETA, SARDINA COMUN Y JUREL EN EL AREA NORTE DE LA X REGION
+Núm. 1.056 exenta.- Valparaíso, 13 de abril de 2006.- Visto: Lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría de Pesca, mediante Memorando Nº 114, de fecha 5 de abril de 2006; lo dispuesto en el DFL Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los decretos exentos Nº 1.554 y Nº 1.557, ambos de 2005;
+Nº 240, Nº 272, Nº 273, Nº 373, Nº 374 y Nº 499, todos de 2006, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones exentas Nº 334, Nº 512 y Nº 844, todas de 2006, de esta Subsecretaría,
+Resuelvo:
