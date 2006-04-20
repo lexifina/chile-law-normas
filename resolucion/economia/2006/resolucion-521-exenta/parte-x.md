@@ -1,0 +1,3 @@
+1º Amplíase la autorización a Ingcer Ltda. para realizar las funciones de ensayo y otorgar los certificados de aprobación que procedan, de acuerdo a lo establecido en los puntos 58.3 y 58.4, es decir, según Sistemas C y D, del Reglamento para la Certificación de Productos Eléctricos, aprobado por el decreto Nº399, de 1985, del Ministerio de Economía, Fomento y Reconstrucción, para los productos indicados en el Considerando 4º de la presente resolución.
+Esta autorización es válida para ejercer las funciones de certificación precitada con la infraestructura y los recursos declarados por el solicitante y evaluados por esta Superintendencia.
+2º La presente Resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial por cuenta del interesado.
