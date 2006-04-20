@@ -10,7 +10,5 @@ d) Examen médico general
 2) Examen Dental
 Debe ser efectuado personalmente por el Odontólogo, en forma acuciosa a fin de determinar que no existan anomalías graves, falta de piezas o caries de consideración.
 b. A los ciudadanos seleccionados por el Jefe de la Comisión para ser acuartelados.
-1) Examen de Rayos X o Abreu.
-2) Examen de Sangre (Kahn St. y Pr., Grupo Sanguíneo y Rh.)
-3) Examen de Orina.
-4) Examen de detección del SIDA.
+1) Examen de Sangre (Kahn St. y Pr., Grupo Sanguíneo y Rh.)
+2) Examen de Orina. 3) Examen de detección del SIDA.
