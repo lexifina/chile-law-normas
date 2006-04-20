@@ -13,14 +13,17 @@ PARRAFO VIII Becas para Perfeccionamiento
 PARRAFO IX Participación
 PARRAFO X Autonomía Profesional
 PARRAFO XI Responsabilidad Profesional
-PARRAFO XII Evaluación de la Labor Docente.
+PARRAFO XII Evaluación de la Labor Docente, Directiva Docente y de Unidades Técnico Pedagógicas.
 TITULO III DE LA CARRERA DE LOS PROFESIONALES DE LA EDUCACION DEL SECTOR MUNICIPAL
 PARRAFO I Ambito de Aplicación y Normativa Supletoria
 PARRAFO II Ingreso a la Carrera Docente
 1. Forma de Ingreso y Disposiciones Generales
 De la Dotación Docente
-De los Concursos
-4. De las Comisiones Calificadoras de Concursos
+3. De los Concursos.
+A.- Normas generales.
+B.- Normas especiales para proveer el cargo de Director.
+C.- Normas especiales para proveer cargos Docente Directivos y Técnico-pedagógicos.
+D.- Normas especiales para proveer el cargo de Jefe de Departamento de Administración de Educación Municipal.
 PARRAFO III De los Derechos del Personal Docente del Sector Municipal
 1. ESTABILIDAD
 2. Accidentes en Actos de Servicios
