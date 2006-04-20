@@ -1,6 +1,7 @@
 Artículo primero.- Determínase que los establecimientos educacionales que se indican a continuación cumplen con los requisitos señalados en los incisos 2° y 4° del artículo 12 del D.F.L N° 2, de Educación, de 1998, que tienen derecho a percibir la Subvención de Ruralidad.
 NOMINA DE ESTABLECIMIENTOS EDUCACIONALES RURALES QUE RECIBEN LA SUBVENCION MINIMA O PISO RURAL, AÑO 2005
-Núm. Cód. Cód. Cód. Nombre RBD Dep. Nombre del Establecimiento Ord. Reg. Prov. Com. Comuna
+Núm. Cód. Cód. Cód. Nombre RBD Dep. Nombre del Establecimiento
+Ord. Reg. Prov. Com. Comuna
 1 1 1 1 Arica 41 Mun. Escuela Valle de Chaca
 2 1 1 1 Arica 42 Mun. Escuela Molinos Lluta
 3 1 1 2 Camarones 73 Mun. Escuela Valle de Cobija
@@ -672,8 +673,8 @@ Huelquelelfun
 421 9 3 14 Toltén 6367 Mun. Escuela La Colonia
 422 9 3 14 Toltén 6368 Mun. Escuela Las Loicas
 423 9 3 14 Toltén 6370 Mun. Escuela La Concepción
-424 9 3 14 Toltén 6374 Mun. Esc. Básica Rural Flor del
-Valle
+424 9 3 14 Toltén 6374 Mun. Esc. Básica Rural Flor
+del Valle
 425 9 3 14 Toltén 6389 Part. Escuela Bajo Pocoyán
 426 9 3 15 Teodoro
 Schmidt 6361 Mun. Escuela de Caychayén
