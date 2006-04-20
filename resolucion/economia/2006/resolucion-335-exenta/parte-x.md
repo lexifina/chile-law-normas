@@ -13,7 +13,8 @@ c) Asociación de Armadores Cerqueros de Chiloé A.G., Registro de Asociaciones 
 d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573, Registro Sindical Único 10.02.0409: 466 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 233 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
 - 233 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
-e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 67 toneladas anuales, las que se fraccionarán de la siguiente manera:
+e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
+67 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 33 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
 - 34 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
 B) Pesquería artesanal de Sardina común
@@ -30,78 +31,243 @@ c) Asociación de Armadores Cerqueros de Chiloé A.G., Registro de Asociaciones 
 d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573: 948 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 474 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
 - 474 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
-e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 156 toneladas anuales, las que se fraccionarán de la siguiente manera:
+e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
+156 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 78 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de junio de 2006; y
 - 78 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de diciembre de 2006.
 C) Pesquería artesanal de Jurel
 Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
-a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156- 10: 97,066% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Único 10.04.214: 0,394% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-c) Asociación de Armadores Cerqueros de Chiloé A.G., Registro de Asociaciones Gremiales 3532: 0,030% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573: 0,001% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 2,509% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
-Los porcentajes antes indicados sólo serán modificados por efecto de las variaciones que experimenten las organizaciones de pescadores artesanales en su composición, las que serán consideradas en la distribución del año calendario siguiente.
+a) Asociación de Armadores Artesanales de la Décima
+Región A.G., Registro de Asociaciones Gremiales 156-
+10: 97,066% de la fracción de la cuota global anual
+de captura que sea asignada al Area Sur de la X
+Región.
+b) Sindicato de Armadores y Tripulantes Cerqueros de
+la Isla de Chiloé, Registro Sindical Único
+10.04.214: 0,394% de la fracción de la cuota global
+anual de captura que sea asignada al Area Sur de
+la X Región.
+c) Asociación de Armadores Cerqueros de Chiloé A.G.,
+Registro de Asociaciones Gremiales 3532: 0,030% de
+la fracción de la cuota global anual de captura que
+sea asignada al Area Sur de la X Región.
+d) Sindicato de Trabajadores Independientes Pescadores
+Artesanales Caleta San Rafael, Registro Sindical
+Único 10.01.0573: 0,001% de la fracción de la cuota
+global anual de captura que sea asignada al Area
+Sur de la X Región.
+e) Pescadores artesanales no afiliados a las
+organizaciones de pescadores artesanales antes
+individualizadas, sea que estén afiliados a otras
+organizaciones o no integren ninguna organización:
+2,509% de la fracción de la cuota global anual de
+captura que sea asignada al Area Sur de la X
+Región.
+Los porcentajes antes indicados sólo serán
+modificados por efecto de las variaciones que
+experimenten las organizaciones de pescadores
+artesanales en su composición, las que serán
+consideradas en la distribución del año calendario
+siguiente.
 2.- De conformidad con lo dispuesto en el numeral anterior, la distribución del año 2006 será la siguiente:
 A) Pesquería artesanal de Anchoveta
-Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
-a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 4.205 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 3.995 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006; y
-- 210 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
-b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Único 10.04.214: 133 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 126 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006; y
-- 7 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
-c) Asociación de Armadores Cerqueros de Chiloé A.G., Registro de Asociaciones Gremiales 3532: 217 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 206 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006.
-- 11 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
-d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573: 344 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 328 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006.
-- 16 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
-e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 51 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 48 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006.
-- 3 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
-B) Pesquería artesanal de Sardina común Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
-a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 7.635 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 7.254 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006; y
-- 381 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
-b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Único 10.04.214: 217 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 206 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006; y
-- 11 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
-c) Asociación de Armadores Cerqueros de Chiloé A.G., Registro de Asociaciones Gremiales 3532: 644 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 612 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006; y
-- 32 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
-d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573: 473 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 449 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006; y
-- 24 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
-e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 78 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 74 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006; y
-- 4 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
+Area Sur de la X Región, comprendida entre el
+paralelo 40º 14' L.S. y el límite sur de la X
+Región:
+a) Asociación de Armadores Artesanales de la Décima
+Región A.G., Registro de Asociaciones Gremiales
+156-10: 4.205 toneladas anuales, las que se
+fraccionarán de la siguiente manera:
+- 3.995 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006; y
+- 210 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de abril y el 31 de
+diciembre de 2006.
+b) Sindicato de Armadores y Tripulantes Cerqueros de
+la Isla de Chiloé, Registro Sindical Único
+10.04.214: 133 toneladas anuales, las que se
+fraccionarán de la siguiente manera:
+- 126 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006; y
+- 7 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de abril y el 31 de
+diciembre de 2006.
+c) Asociación de Armadores Cerqueros de Chiloé A.G.,
+Registro de Asociaciones Gremiales 3532: 217
+toneladas anuales, las que se fraccionarán de la
+siguiente manera:
+- 206 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006.
+- 11 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de abril y el 31 de
+diciembre de 2006.
+d) Sindicato de Trabajadores Independientes
+Pescadores Artesanales Caleta San Rafael, Registro
+Sindical Único 10.01.0573: 344 toneladas anuales,
+las que se fraccionarán de la siguiente manera:
+- 328 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006.
+- 16 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de abril y el 31 de
+diciembre de 2006.
+e) Pescadores artesanales no afiliados a las
+organizaciones de pescadores artesanales antes
+individualizadas, sea que estén afiliados a otras
+organizaciones o no integren ninguna organización:
+51 toneladas anuales, las que se fraccionarán de
+la siguiente manera:
+- 48 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006.
+- 3 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de abril y el 31 de
+diciembre de 2006.
+B) Pesquería artesanal de Sardina común
+Area Sur de la X Región, comprendida entre el
+paralelo 40º 14' L.S. y el límite sur de la X
+Región:
+a) Asociación de Armadores Artesanales de la Décima
+Región A.G., Registro de Asociaciones Gremiales
+156-10: 7.635 toneladas anuales, las que se
+fraccionarán de la siguiente manera:
+- 7.254 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006; y
+- 381 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de abril y el 31 de
+diciembre de 2006.
+b) Sindicato de Armadores y Tripulantes Cerqueros de
+la Isla de Chiloé, Registro Sindical Único
+10.04.214: 217 toneladas anuales, las que se
+fraccionarán de la siguiente manera:
+- 206 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006; y
+- 11 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de abril y el 31 de
+diciembre de 2006.
+c) Asociación de Armadores Cerqueros de Chiloé A.G.,
+Registro de Asociaciones Gremiales 3532: 644
+toneladas anuales, las que se fraccionarán de la
+siguiente manera:
+- 612 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006; y
+- 32 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de abril y el 31 de
+diciembre de 2006.
+d) Sindicato de Trabajadores Independientes
+Pescadores Artesanales Caleta San Rafael, Registro
+Sindical Único 10.01.0573: 473 toneladas anuales,
+las que se fraccionarán de la siguiente manera:
+- 449 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006; y
+- 24 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de abril y el 31 de
+diciembre de 2006.
+e) Pescadores artesanales no afiliados a las
+organizaciones de pescadores artesanales antes
+individualizadas, sea que estén afiliados a otras
+organizaciones o no integren ninguna
+organización: 78 toneladas anuales, las que se
+fraccionarán de la siguiente manera:
+- 74 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006; y
+- 4 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de abril y el 31 de
+diciembre de 2006.
 C) Pesquería artesanal de Jurel
-Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
-a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de Asociaciones Gremiales 156-10: 11.691 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 4.677 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006;
-- 1.169 toneladas a ser capturadas en el período comprendido entre el 1° de abril y el 30 de junio de 2006;
-- 1.169 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de septiembre de 2006; y
-- 4.676 toneladas a ser capturadas en el período comprendido entre el 1° de octubre y el 31 de diciembre de 2006.
-b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registro Sindical Único 10.04.214: 48 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 19 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006;
-- 5 toneladas a ser capturadas en el período comprendido entre el 1° de abril y el 30 de junio de 2006;
-- 5 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de septiembre de 2006; y
-- 19 toneladas a ser capturadas en el período comprendido entre el 1° de octubre y el 31 de diciembre de 2006.
-c) Asociación de Armadores Cerqueros de Chiloé A.G., Registro de Asociaciones Gremiales 3532: 2 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 1 tonelada a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006;
-- 0 tonelada a ser capturadas en el período comprendido entre el 1° de abril y el 30 de junio de 2006;
-- 0 tonelada a ser capturadas en el período comprendido entre el 1º de julio y el 31 de septiembre de 2006; y
-- 1 tonelada a ser capturadas en el período comprendido entre el 1° de octubre y el 31 de diciembre de 2006.
-d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573: 0,120 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 0,048 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006;
-- 0,012 toneladas a ser capturadas en el período comprendido entre el 1° de abril y el 30 de junio de 2006;
-- 0,012 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de septiembre de 2006; y
-- 0,048 toneladas a ser capturadas en el período comprendido entre el 1° de octubre y el 31 de diciembre de 2006.
-e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 301,880 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 120,952 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006;
-- 29,988 toneladas a ser capturadas en el período comprendido entre el 1° de abril y el 30 de junio de 2006;
-- 29,988 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de septiembre de 2006; y
-- 120,952 toneladas a ser capturadas en el período comprendido entre el 1° de octubre y el 31 de diciembre de 2006.
+Area Sur de la X Región, comprendida entre el
+paralelo 40º 14' L.S. y el límite sur de la X
+Región:
+a) Asociación de Armadores Artesanales de la Décima
+Región A.G., Registro de Asociaciones Gremiales
+156-10: 11.691 toneladas anuales, las que se
+fraccionarán de la siguiente manera:
+- 4.677 toneladas a ser capturadas en el período
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006;
+- 1.169 toneladas a ser capturadas en el período
+comprendido entre el 1° de abril y el 30 de junio
+de 2006;
+- 1.169 toneladas a ser capturadas en el período
+comprendido entre el 1º de julio y el 31 de
+septiembre de 2006; y
+- 4.676 toneladas a ser capturadas en el período
+comprendido entre el 1° de octubre y el 31 de
+diciembre de 2006.
+b) Sindicato de Armadores y Tripulantes Cerqueros de
+la Isla de Chiloé, Registro Sindical Único
+10.04.214: 48 toneladas anuales, las que se
+fraccionarán de la siguiente manera:
+- 19 toneladas a ser capturadas en el período
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006;
+- 5 toneladas a ser capturadas en el período
+comprendido entre el 1° de abril y el 30 de junio
+de 2006;
+- 5 toneladas a ser capturadas en el período
+comprendido entre el 1º de julio y el 31 de
+septiembre de 2006; y
+- 19 toneladas a ser capturadas en el período
+comprendido entre el 1° de octubre y el 31 de
+diciembre de 2006.
+c) Asociación de Armadores Cerqueros de Chiloé
+A.G., Registro de Asociaciones Gremiales 3532: 2
+toneladas anuales, las que se fraccionarán de la
+siguiente manera:
+- 1 tonelada a ser capturadas en el período
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006;
+- 0 tonelada a ser capturadas en el período
+comprendido entre el 1° de abril y el 30 de junio
+de 2006;
+- 0 tonelada a ser capturadas en el período
+comprendido entre el 1º de julio y el 31 de
+septiembre de 2006; y
+- 1 tonelada a ser capturadas en el período
+comprendido entre el 1° de octubre y el 31 de
+diciembre de 2006.
+d) Sindicato de Trabajadores Independientes Pescadores
+Artesanales Caleta San Rafael, Registro Sindical
+Único 10.01.0573: 0,120 toneladas anuales, las que
+se fraccionarán de la siguiente manera:
+- 0,048 toneladas a ser capturadas en el período
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006;
+- 0,012 toneladas a ser capturadas en el período
+comprendido entre el 1° de abril y el 30 de junio
+de 2006;
+- 0,012 toneladas a ser capturadas en el período
+comprendido entre el 1º de julio y el 31 de
+septiembre de 2006; y
+- 0,048 toneladas a ser capturadas en el período
+comprendido entre el 1° de octubre y el 31 de
+diciembre de 2006.
+e) Pescadores artesanales no afiliados a las
+organizaciones de pescadores artesanales antes
+individualizadas, sea que estén afiliados a otras
+organizaciones o no integren ninguna
+organización: 301,880 toneladas anuales, las que
+se fraccionarán de la siguiente manera:
+- 120,952 toneladas a ser capturadas en el período
+comprendido entre la fecha de la presente
+resolución y el 31 de marzo de 2006;
+- 29,988 toneladas a ser capturadas en el período
+comprendido entre el 1° de abril y el 30 de junio
+de 2006;
+- 29,988 toneladas a ser capturadas en el período
+comprendido entre el 1º de julio y el 31 de
+septiembre de 2006; y
+- 120,952 toneladas a ser capturadas en el período
+comprendido entre el 1° de octubre y el 31 de
+diciembre de 2006.
 3.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta, Sardina común y Jurel, y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
 4.- Sin perjuicio de lo dispuesto en el numeral 2-., las capturas del recurso Jurel efectuadas entre el 1° de enero de 2006 y la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 240 de 2006, citado en Visto, deberán ser descontadas de la cuota asignada a cada organización de pescadores artesanales, en proporción a los desembarques informados por las embarcaciones artesanales cuyos armadores hayan sido incluidos en la nómina indicada en el numeral anterior.
 5.- La cuota asignada a cada organización, conforme al numeral 1º de la presente Resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
