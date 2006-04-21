@@ -1,20 +1,15 @@
 1.- Delégase en las personas que se indican, la facultad de suscribir bajo la fórmula "Por orden del Secretario Regional Ministerial de Salud de la X Región Los Lagos", los documentos relativos a las materias que se señalan:
-a.- En don Waldo Javier Gallardo Gallardo, ingeniero civil químico, grado 5 EUS, RUT Nº 7.765.673-1 titular, profesional, respecto de las materias que se originen en el territorio de la provincia de Valdivia.
-b.- En don J.H. Timoschenko Giliberto Yagnam, ingeniero agrónomo, grado 5 EUS, RUT Nº 4.502.909-3 contratado, profesional, respecto de las materias que se originen en el territorio de la provincia de Osorno.
+a.- ELIMINADA b.- En don J.H. Timoschenko Giliberto Yagnam, ingeniero agrónomo, grado 5 EUS, RUT Nº 4.502.909-3 contratado, profesional, respecto de las materias que se originen en el territorio de la provincia de Osorno.
 c.- En don Pedro Villar Bohle, ingeniero civil industrial, grado 5 EUS, RUT Nº 6.158.855-8, titular, profesional, respecto de las materias que se originen en el territorio de las provincias de Llanquihue y Palena.
 d.- En don Ramón Ismael Andrade Pinochet, médico veterinario, grado 6 EUS, RUT Nº 5.534.803-0, titular, respecto de las materias que se originen en el territorio de la provincia de Chiloé.
 En el Orden Sanitario y Medio Ambiental:
-1.- Estudiar las solicitudes que se presenten al
-Secretario Regional Ministerial, para obtener la autorización sanitaria requerida, emitiendo el informe correspondiente, para la aprobación de local, instalación, y funcionamiento de establecimientos asistenciales de salud dictando las resoluciones respectivas, tales como Hospitales, Clínicas, Maternidades, Policlínicos, Consultorios, Centros de Diálisis, Centros de Salud Familiar o Cesfam, Institutos, Centros de Enfermería, Centros de Rehabilitación, Centros de Referencia de Salud, Centros Dentales, Consultas Médicas, Consultas Dentales, Botiquines, Salas de Cuidados Intermedia e Intensiva, Laboratorios Clínicos, Maternidades, Salas Externas de Toma de Muestras, Salas de Procedimientos y Pabellón de Cirugía Menor, Opticas, Casas de Reposo, Hogares de Ancianos y otros establecimientos similares de internación de larga estadía, establecimientos farmacéuticos, laboratorios dentales; institutos de Fisioterapia, Radioterapia y Psicoterapia, Gabinete de Podólogos y demás establecimientos que determine la Autoridad Sanitaria.
+1.- Estudiar las solicitudes que se presenten al Secretario Regional Ministerial, para obtener la autorización sanitaria requerida, emitiendo el informe correspondiente, para la aprobación de local, instalación, y funcionamiento de establecimientos asistenciales de salud dictando las resoluciones respectivas, tales como Hospitales, Clínicas, Maternidades, Policlínicos, Consultorios, Centros de Diálisis, Centros de Salud Familiar o Cesfam, Institutos.
+Centros de Enfermería, Centros de Rehabilitación, Centros de Referencia de Salud, Centros Dentales, Consultas Médicas, Consultas Dentales, Botiquines, Salas de Cuidados Intermedia e Intensiva, Laboratorios Clínicos, Maternidades, Salas Externas de Toma de Muestras, Salas de Procedimientos y Pabellón de Cirugía Menor, Opticas, Casas de Reposo, Hogares de Ancianos y otros establecimientos similares de internación de larga estadía, establecimientos farmacéuticos, laboratorios dentales; institutos de Fisioterapia, Radioterapia y Psicoterapia, Gabinete de Podólogos y demás establecimientos que determine la Autoridad Sanitaria.
 2.- Estudiar y emitir en su caso las resoluciones sobre ampliación, cambio de objetivos, campos de acción de traslado y cambio de dominio y emitir la certificación correspondiente.
-3.- Autorizar y registrar instalaciones, equipos y
-operadores, según corresponda.
-4.- Autorizar las empresas aplicadoras de
-plaguicidas de uso doméstico y sanitario.
-5.- Autorizar el funcionamiento de calderas y
-equipos generadores de vapor.
-6.- Autorizar las instalaciones radiactivas o
-equipos generadores de radiaciones, así como las personas que se desempeñan en dichas instalaciones u operen equipos generadores de radiaciones ionizantes y estén expuestas a dichas radiaciones.
+3.- Autorizar y registrar instalaciones, equipos y operadores, según corresponda.
+4.- Autorizar las empresas aplicadoras de plaguicidas de uso doméstico y sanitario.
+5.- Autorizar el funcionamiento de calderas y equipos generadores de vapor.
+6.- Autorizar las instalaciones radiactivas o equipos generadores de radiaciones, así como las personas que se desempeñan en dichas instalaciones u operen equipos generadores de radiaciones ionizantes y estén expuestas a dichas radiaciones.
 7.- Autorizar la adquisición, posesión, uso, manejo, manipulación, almacenamiento, importación, exportación, distribución y venta de sustancias radioactivas.
 8.- Dirimir en caso de desacuerdo, entre una empresa y los trabajadores, respecto del contenido o normas a aplicar de los Reglamentos Internos de Higiene y Seguridad, o sus modificaciones.
 9.- Autorizar todos los locales y establecimientos a que se refiere el decreto con fuerza de ley Nº 1 de 1989 del Ministerio de Salud, que establece los locales y establecimientos que deben disponer de autorización sanitaria expresa para funcionar, o el decreto que lo sustituya o reemplace.
