@@ -1,0 +1,1 @@
+Décimo: Verificada la inscripción de la concesión de exploración o explotación en el Registro de Concesiones de Energía Geotérmica, el Servicio podrá emitir a solicitud de quien lo requiera, un certificado que acredite la inscripción.

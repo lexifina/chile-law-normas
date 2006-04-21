@@ -1,0 +1,1 @@
+Quinto: En caso de que el concesionario renuncie parcialmente a la concesión, deberá anotarse al margen de la inscripción de la misma, una referencia al Decreto modificatorio con indicación de la nueva extensión de la concesión y de la escritura pública de renuncia. Se archivarán la copia del Decreto modificatorio y de la escritura pública en el Archivo de documentos.
