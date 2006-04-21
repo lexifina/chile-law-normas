@@ -1,0 +1,1 @@
+Octavo: En el Libro de Catastro de Concesiones Geotérmicas se anotarán por fecha de otorgamiento las concesiones de exploración y de explotación, indicando el nombre del titular de la concesión, su ubicación con las coordenadas U.T.M. de sus vértices, indicando el sector, comuna, provincia y región de su emplazamiento.
