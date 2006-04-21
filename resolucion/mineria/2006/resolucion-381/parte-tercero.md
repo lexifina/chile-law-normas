@@ -1,0 +1,1 @@
+Tercero: El Servicio llevará un archivo de documentos donde guardará la copia autorizada del Decreto Supremo de Concesión y de su publicación en el Diario Oficial, documentos que serán remitidos a este Servicio en conformidad a lo establecido en el artículo 48 del Reglamento de la Ley sobre Concesiones de Energía Geotérmica.

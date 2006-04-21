@@ -1,0 +1,1 @@
+Primero transitorio: Las Concesiones de Energía Geotérmica otorgadas con anterioridad a la fecha de esta Resolución, se incorporarán paulatinamente a los libros correspondiente y al Catastro, según la fecha del Decreto que la otorga, comenzando por la de data más antigua.
