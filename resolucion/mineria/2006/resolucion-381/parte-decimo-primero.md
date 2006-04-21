@@ -1,0 +1,1 @@
+Décimo primero: Todos los libros que conforman el Registro de Concesiones de Energía Geotérmica, podrán ser llevados en forma magnética o digital, en la medida que los recursos con que cuente el Servicio, permitan utilizar tal tecnología.
