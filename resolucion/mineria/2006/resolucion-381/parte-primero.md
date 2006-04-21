@@ -1,0 +1,1 @@
+Primero: Abrase el Registro de Concesiones de Energía Geotérmica, que estará compuesto por cuatro libros: Libro de Concesiones de Exploración; Libro de Concesiones de Explotación, Libro de Cauciones y Libro de Catastro de Concesiones.
