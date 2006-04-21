@@ -1,0 +1,1 @@
+Séptimo: Se procederá a la cancelación en el libro de cauciones de la inscripción de las hipotecas y demás gravámenes que se hubieran otorgado en conformidad al número anterior, cuando conste por escritura pública su alzamiento.
