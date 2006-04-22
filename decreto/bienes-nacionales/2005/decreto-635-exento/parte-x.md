@@ -1,0 +1,26 @@
+1.- Destínase al Ministerio de Bienes Nacionales, para la conservación del patrimonio de biodiversidad y la formación glacio- geomorfológica contenida en él, el predio fiscal denominado Yelco Chico - Ventisquero, comuna de Chaitén, provincia de Palena, X Región de Los Lagos, inscrito a nombre del Fisco en mayor cabida a fojas 124 vta. Nº 150, Registro de Propiedad de 1982, del Conservador de Bienes Raíces de Chaitén, Plano Nº X-5-2091 C.R., superficie total de 1.420,71 hectáreas que se compone de un lote "a" de 1.403,51 hectáreas y de un lote "b" de 17,20 hectáreas.
+Deslindes
+Lote "a" de 1.403,51 hectáreas.
+Norte : Parque Corcovado, separado por línea
+quebrada imaginaria unida por los puntos
+C, D, E, F y G, y Osvaldo Figueroa,
+separado por línea imaginaria unida por
+los puntos G y H.
+Este : Camino Público (ruta 7) de Chaitén a
+Coyhaique.
+Sur : Río Ventisquero, Empresa de Turismo
+Mahier, separado por línea imaginaria
+unida por los puntos K y L y Parque
+Corcovado, separado por estero sin nombre
+y línea imaginaria unida por los puntos A
+y B, y
+Oeste : Parque Corcovado, separado por línea
+imaginaria unida por los puntos B y C.
+Lote "b" de 17,20 hectáreas.
+Norte : Osvaldo Figueroa, separado por línea
+imaginaria unida por los puntos I y J.
+Este : Río Yelcho Chico.
+Sur : Río Yelcho Chico.
+Oeste : Camino público de Coyhaique a Chaitén.
+2.- El Ministerio de Bienes Nacionales destinará el inmueble para sus fines propios, procurando su conservación ambiental y la protección del patrimonio y/o planificación, gestión y manejo sustentable de sus recursos, para lograr su desarrollo sustentable y el de los proyectos de inversión que en él se ejecuten, dentro de las facultades de administración y gestión que le confiere la ley.
+3.- Más aún, esta destinación tendrá como objetivo específico la conservación y protección de la formación vegetal Matorral Caducifolio Alto Montano y el Glaciar Yelcho Chico.
