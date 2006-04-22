@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de marzo de 2006, la renuncia presentada a su cargo de Subsecretario de Carabineros del Ministerio de Defensa Nacional, por don Neftalí Ricardo Carabantes Hernández (RUN Nº 8.608.030-3).
