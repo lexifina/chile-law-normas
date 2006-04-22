@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar desde esta fecha, la renuncia al cargo, presentada por el Subsecretario de Carabineros señor Felipe Harboe Bascuñán (RUN Nº 8.826.664-1).
+2º.- Nómbrase, a contar desde esta fecha, a don Neftalí Ricardo Carabantes Hernández (RUN Nº 8.608.030-3), en el cargo de Subsecretario de Carabineros del Ministerio de Defensa Nacional quien, por razones impostergables de buen servicio, deberá asumir de inmediato sus funciones.
