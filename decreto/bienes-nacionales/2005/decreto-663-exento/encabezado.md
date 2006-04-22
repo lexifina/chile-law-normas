@@ -1,0 +1,7 @@
+DESTINA AL MINISTERIO DE BIENES NACIONALES INMUEBLE FISCAL DENOMINADO VALLE EL FRIO, COMUNA DE CHAITEN, X REGION DE LOS LAGOS
+Núm. 663 exento.- Santiago, 16 de diciembre de 2005.
+Considerando:
+1.- Que, la Constitución Política de la República de Chile garantiza a todas las personas el derecho a vivir en un medio ambiente libre de contaminación, siendo deber del Estado velar para que este derecho no se vea afectado y tutelar la preservación de la naturaleza, por lo que las áreas o terrenos fiscales que por sus características ecológicas, por sus formaciones geológicas, por su flora y/o fauna, por sus riquezas naturales o escénicas, por su valor científico o patrimonial o que por cualquier otra cualidad tengan una influencia significativa sobre el medio ambiente, requieren una especial atención del Estado y sus organismos;
+2.- Que, el Ministerio de Bienes Nacionales, en el ejercicio de sus funciones propias, requiere reforzar y realizar una gestión especial de administración en el terreno fiscal que más adelante se singulariza, cuya vocación principal y finalidad es la conservación ambiental, protección del patrimonio y/o planificación, gestión y manejo sustentable de sus recursos.
+3.- Que, el Ministerio de Bienes Nacionales debe cumplir con lo preceptuado en el D.S. Nº 1.963, de 1994, Ministerio de Relaciones Exteriores, "Convenio sobre Biodiversidad Biológica" y con la "Estrategia Nacional de la Biodiversidad", aprobada en el año 2003.
+Decreto:
