@@ -1,0 +1,3 @@
+AUTORIZA A CORPORACION HOGAR DE ACOGIDA NUESTRA CASA PARA EFECTUAR COLECTA PUBLICA
+Núm. 631 exenta.- Santiago, 4 de abril de 2006.- Vistos: Lo solicitado por la entidad denominada Corporación Hogar de Acogida Nuestra Casa, mediante presentación de 27.10.05 y 03.01.06; Lo dispuesto en el DS Nº 955 de 1974 de Interior y sus modificaciones; la ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; art. 2º de la ley Nº 19.175; DFL Nº 29 de 2005, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, y resolución Nº 520/96 de la Contraloría General de la República, y sus posteriores modificaciones.
+Resuelvo :
