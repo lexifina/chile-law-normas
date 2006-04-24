@@ -1,0 +1,2 @@
+Artículo 3.14. Los Cementerios existentes dentro de las áreas urbanas se regirán por las disposiciones de los respectivos Planes Reguladores Comunales.
+El emplazamiento de nuevos cementerios sólo podrá efectuarse en las áreas urbanas y de extensión urbana donde expresamente lo permitan los Instrumentos de Planificación Territorial y deberán atenerse a lo dispuesto en el Libro Octavo del Código Sanitario, DFL Nº 725 de 1967 (D.O. del 31/01/68) y sus modificaciones, y DS del Ministerio de Salud Nº 357, de 1970 (D.O. del 18/06/70), "Reglamento General de Cementerios".

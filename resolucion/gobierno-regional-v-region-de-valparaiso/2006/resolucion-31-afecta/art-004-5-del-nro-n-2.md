@@ -1,0 +1,2 @@
+Artículo 4.5. Todo edificio que se construya deberá proyectarse con una dotación mínima de estacionamientos de acuerdo a lo que fije el Instrumento de Planificación Territorial respectivo; en mérito a lo cual se definen en la presente Ordenanza; respecto a las áreas urbanas regirán mientras no se establezcan en los respectivos Planes Reguladores Comunales.
+Para los efectos de su aplicación, cuando las normas determinen múltiplos igual o superior a 0,50 estacionamiento se considerará el entero inmediatamente superior.

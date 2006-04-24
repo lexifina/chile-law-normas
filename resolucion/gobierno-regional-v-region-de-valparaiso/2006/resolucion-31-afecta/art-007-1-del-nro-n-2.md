@@ -1,0 +1,1 @@
+Artículo 7.1. De conformidad a lo dispuesto en el articulo 2.3.1 de la Ordenanza General de Urbanismo y Construcciones, el sistema vial intercomunal del Satélite Borde Costero Sur, la definición de la red vial pública se conforma por las vías existentes y/o propuestas, que se grafican en el plano PIV-SBCS-01.

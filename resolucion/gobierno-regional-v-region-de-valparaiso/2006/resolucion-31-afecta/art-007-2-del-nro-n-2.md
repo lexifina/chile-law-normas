@@ -1,0 +1,1 @@
+Artículo 7.2. Los perfiles geométricos viales, así como el ancho de sus calzadas, el diseño de sus empalmes, cruces a distinto nivel, etc., deberán ser definidos en los respectivos proyectos de loteos y urbanización, en Planos Seccionales, en estudios o proyectos de vialidad, según corresponda.

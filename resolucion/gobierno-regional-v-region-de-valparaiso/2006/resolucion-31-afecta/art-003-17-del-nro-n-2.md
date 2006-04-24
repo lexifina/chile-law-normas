@@ -1,0 +1,2 @@
+Artículo 3.17. Cuando las edificaciones, los proyectos de loteo, subdivisión o urbanización contemplen la modificación de los cauces naturales o artificiales, deberá ajustarse a lo dispuesto sobre la materia en el artículo 41, 171 y siguientes del Código de Aguas.
+Dichos proyectos de edificación, loteo, subdivisión o urbanización sólo podrán ser recibidos por la Dirección de Obras Municipales respectiva, una vez que se encuentren ejecutadas íntegramente las obras de los cauces, las cuales serán aprobadas y recibidas por los Servicios correspondientes.

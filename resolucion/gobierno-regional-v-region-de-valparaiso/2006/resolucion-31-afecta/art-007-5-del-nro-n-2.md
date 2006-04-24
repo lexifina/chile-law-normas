@@ -1,0 +1,3 @@
+Artículo 7.5. Las Vías Expresas en el área territorial del Satélite Borde Costero Sur serán denominadas por el código VE-S, y corresponden a las siguientes, las que se grafican en el plano PIV-SBCS-01:
+VE-S.01; Corresponde en su inicio al trazado de la Ruta G-962-F desde Rosario Abajo (límite provincia de Valparaíso) pasando por Lo Zárate y Malvilla, continuando hacia el sur por los sectores de Lo Gallardo y San Juan, cruzando el río Maipo por un nuevo puente hacia la Ruta 66 (Camino de la Fruta).
+VE-S.02; Corresponde al trazado de la Ruta 78 (Autopista del Sol), desde el límite con la Región Metropolitana, pasando por el sector de Leyda hasta el cruce con Malvilla, nudo de empalme con la vía VE-S.01.
