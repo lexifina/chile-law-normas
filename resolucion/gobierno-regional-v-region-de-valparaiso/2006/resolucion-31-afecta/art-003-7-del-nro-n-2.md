@@ -1,0 +1,1 @@
+Artículo 3.7. Los Planes Reguladores Comunales podrán fijar sus propios estándares de intensidad de ocupación territorial, respetando las densidades definidas por el presente instrumento, según sean las características propias de cada comuna y las especiales condiciones que cada una de ellas pretenda consolidar dentro de su territorio.

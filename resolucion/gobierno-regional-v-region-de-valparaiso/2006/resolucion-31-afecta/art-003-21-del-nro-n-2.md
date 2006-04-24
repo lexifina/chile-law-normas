@@ -1,0 +1,1 @@
+Artículo 3.21. Para la delimitación de las riberas de los cauces de los ríos, lagos y esteros se estará a lo dispuesto en el DS Nº 609, Tierras y Colonización del 31/08/78, publicado en el Diario Oficial del 24/01/79, y el Código de Aguas.

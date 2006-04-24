@@ -1,0 +1,1 @@
+Artículo 1.3. El Area Metropolitana de Valparaíso comprende el territorio de las comunas de Valparaíso, Viña del Mar, Con-Con, Quilpué, Villa Alemana y Casablanca, de conformidad a lo establecido en el Plan Intercomunal de Valparaíso, aprobado por decreto 30 de 1965, MOP, y sus modificaciones posteriores.
