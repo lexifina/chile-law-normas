@@ -1,0 +1,1 @@
+Artículo 3.23. Su desarrollo y actividades complementarias se regirán por el Código de Minería, sin perjuicio de considerar que las obras de subdivisión, loteos, edificaciones o urbanizaciones que se ejecuten deberán atenerse a lo dispuesto en la Ley General de Urbanismo y Construcciones y su Ordenanza General.

@@ -1,0 +1,1 @@
+Artículo 2.1. El Plan Intercomunal de Valparaíso es un instrumento normativo conformado por la Ordenanza, la Memoria Explicativa y los Planos que deben leerse en forma complementaria y que para su aplicación constituyen un solo cuerpo legal.

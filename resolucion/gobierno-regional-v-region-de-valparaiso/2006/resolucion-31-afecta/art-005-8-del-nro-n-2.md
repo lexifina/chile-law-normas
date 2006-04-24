@@ -1,0 +1,1 @@
+Artículo 5.8. Las Direcciones de Obras Municipales respectivas de las comunas que conforman el Satélite Borde Costero Sur, no podrán otorgar permisos de subdivisión, urbanización, loteo o edificación, sin que previamente se le haya certificado que el predio en cuestión cuenta con factibilidad de agua potable y alcantarillado otorgado por un organismo competente en la materia.

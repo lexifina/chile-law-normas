@@ -1,0 +1,1 @@
+Artículo 2.3. Las disposiciones del Plan Intercomunal de Valparaíso deberán cumplirse obligatoriamente en los instrumentos de planificación local tanto de las comunas existentes, como de las que puedan crearse a futuro en los territorios comunales respectivos.

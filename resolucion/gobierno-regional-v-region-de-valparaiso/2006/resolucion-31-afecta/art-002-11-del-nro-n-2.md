@@ -1,0 +1,1 @@
+Artículo 2.11. Los Estudios de Riesgos para el emplazamiento de los Asentamientos Humanos u otros que se deriven de la aplicación del presente Plan, serán realizados por profesionales especialistas, ya sean Consultores o Empresas Consultoras, que deberán estar inscritos en el Registro de Consultores del Ministerio de Vivienda y Urbanismo y/o del Ministerio de Obras Públicas.

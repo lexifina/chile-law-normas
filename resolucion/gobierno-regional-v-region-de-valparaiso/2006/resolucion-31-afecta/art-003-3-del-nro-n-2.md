@@ -1,0 +1,1 @@
+Artículo 3.3. Las actividades productivas que sean de carácter insalubres, molestas y/o peligrosas que se encuentren actualmente emplazadas en terrenos que el Plan Intercomunal de Valparaíso no lo define para ello, se entenderán congeladas y se regirán por las normas previstas en el artículo 62º de la Ley General de Urbanismo y Construcciones.
