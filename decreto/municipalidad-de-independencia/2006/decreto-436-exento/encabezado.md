@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO DE CONTRATACIONES, CONCESIONES Y ADQUISICIONES DE LA MUNICIPALIDAD DE INDEPENDENCIA, EN LOS TERMINOS QUE INDICA
+Independencia, 17 de abril de 2006.- La alcaldía decretó hoy:
+Núm. 436 exento.- Vistos y teniendo presente: El memorándum Nº 166 de fecha 23 de marzo de 2006, de la Dirección de Asesoría Jurídica, con Vº Bº del Sr. Alcalde; el Memorándum Nº 456 de fecha 3 de abril de 2006, de Alcaldía; el Acuerdo Nº 149, adoptado en Sesión Ordinaria Nº 39 realizada el día martes 11 de abril de 2006; la ley Nº 19.886, de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios; lo establecido en el Art. 1º Transitorio de la Ley Nº19.886; el decreto Nº 250, de 2004, del Ministerio de Hacienda, que aprueba el Reglamento de la ley 19.886; dictamen Nº34.883 de 2004, de la Contraloría General de la República; teniendo presente lo establecido en los artículos 12 y 66 de la ley Nº 18.695; y, en uso de las atribuciones que me confieren los artículos 56 y 63 de la misma ley, Orgánica Constitucional de Municipalidades,
+Decreto:
+Apruébase: El Reglamento de Contrataciones, Concesiones y Adquisiciones de la I. Municipalidad de Independencia de acuerdo al siguiente texto:
+REGLAMENTO DE CONTRATACIONES, CONCESIONES Y ADQUISICIONES DE LA MUNICIPALIDAD DE INDEPENDENCIA
