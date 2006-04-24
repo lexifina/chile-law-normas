@@ -1,0 +1,1 @@
+Artículo 3.1. Los usos de suelo generales permitidos y prohibidos dentro de las áreas y zonas del Plan Intercomunal de Valparaíso se establecen en cada uno de los sistemas territoriales definidos por esta Ordenanza.

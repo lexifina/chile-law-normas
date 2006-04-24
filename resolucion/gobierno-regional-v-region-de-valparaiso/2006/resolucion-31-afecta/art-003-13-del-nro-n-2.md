@@ -1,0 +1,2 @@
+Artículo 3.13. Los campings o lugares de acampamiento deberán cumplir con lo establecido en el Reglamento sobre condiciones sanitarias mínimas de los camping o campamentos de turismo, DS Nº 301, del Ministerio de Salud, de fecha 24/09/84 (D.O. del 14/12/84), sin perjuicio del cumplimiento de las normas de esta Ordenanza para la zona en que se emplacen.
+Su emplazamiento sólo se permitirá donde los Planes Reguladores Comunales, o en su defecto el Plan Intercomunal de Valparaíso lo establezcan o no lo prohíban en forma expresa.

@@ -1,0 +1,2 @@
+Artículo 1.5. El Satélite Borde Costero Sur comprende el territorio de las comunas de Algarrobo, El Quisco, El Tabo, Cartagena y San Antonio. En una segunda etapa se incorporará el territorio de la comuna de Santo Domingo.
+La estructura territorial, las normas de aplicación específicas y la vialidad estructurante del Satélite Borde Costero Sur se establecen en el Título III de la presente Ordenanza.
