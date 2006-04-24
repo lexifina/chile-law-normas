@@ -1,0 +1,1 @@
+Artículo 1.4. El Satélite Borde Costero Norte comprende el territorio de las comunas de La Ligua, Papudo, Zapallar y parte de Puchuncaví, según lo establecido por la resolución Nº31/435 afecta, del Gobierno Regional de Valparaíso, publicada en el Diario Oficial de fecha 17 de agosto de 1996.

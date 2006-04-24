@@ -1,0 +1,1 @@
+Artículo 2.9. La inobservancia de las disposiciones del presente instrumento, serán sancionadas en la forma prevista por la Ley General de Urbanismo y Construcciones, y por la Ordenanza General de Urbanismo y Construcciones.

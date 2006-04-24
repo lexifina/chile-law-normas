@@ -1,0 +1,2 @@
+Artículo 5.6. Las condiciones de edificación y urbanización de los Planes Reguladores Comunales tendrán presente las disposiciones de la Ordenanza General de Urbanismo y Construcciones en la fijación de estándares de áreas verdes y estacionamientos, según determinen sus propios estándares de densidad.
+Los Planes Reguladores Comunales y los Seccionales, determinarán la capacidad máxima de edificación para cada zona.

@@ -1,0 +1,10 @@
+Artículo 7.11. Las vías de servicio en el área territorial del Satélite Borde Costero Sur serán denominadas por el código VS-S, y corresponden a las siguientes, las que se grafican en el plano PIV-SBCS-01:
+VS-S.01; corresponde en su inicio al trazado que une la vía VT-S.06, conectando y dando servicio por la parte alta de la meseta a los sectores de Mirasol, Algarrobo, El Quisco, Isla Negra, El Tabo, Las Cruces, San Sebastián, Cartagena; empalmando con la vía VC-S.19 en la parte alta de San Antonio.
+VS-S.02; corresponde al trazado que une las áreas urbanas por el alto de Algarrobo, El Quisco y El Tabo; tiene inicio y fin, o viceversa, en la vía VT-S.06.
+VS-S.03; corresponde en gran parte al trazado de la Ruta G-988, que une la vía VC-S.13 de la comuna de El Tabo, por la meseta, empalmando con la vía VC-S.16 al poniente del sector Lo Abarca.
+VS-S.04; corresponde al trazado de la Ruta G.-962-F, que une la vía VC-S.14 al poniente el sector Quillaicillo, pasando por el sector Lo Abarca, hasta su empalme con la Vía VE-S.01 en el sector Lo Zárate.
+VS-S.05; corresponde al trazado de la Ruta G.-950, que une la vía VE-S.01, al norte de Lo Zárate, pasando por los sectores de El Turco y las Palmas, hasta su empalme con la vía VE-S.02 al oriente de Leyda.
+VS-S.06; corresponde al trazado de la Ruta G.-952, que une la vía VE-S.01 al nor-oriente del sector Quillaicillo, con la vía VE-S.02, pasando por el sector El Turco
+VS-S.07; corresponde al trazado de la Ruta G-814, desde su empalme con la vía VT-S.04 al poniente de Leyda, pasando por el sector La Arboleda, continuando hacia el sector Cuncumén y prolongándose hacia el sector La Floresta, según trazado de la Ruta G-800, llegando hasta la localidad El Asilo por el trazado de la Ruta G-806.
+VS-S.08; corresponde al trazado de la Ruta G-806, desde la localidad El Asilo, continuando hacia el norte por el trazado de la Ruta G-800, hasta su empalme con la vía VE-S.02.
+VS-S.09; corresponde al trazado de la Ruta G-820, desde su empalme con la vía VS-S.07, pasando por Cuncumén Bajo y continuando por el trazado de la Ruta G-800 hasta empalmar con la vía VS-S.07, al poniente del sector La Floresta.

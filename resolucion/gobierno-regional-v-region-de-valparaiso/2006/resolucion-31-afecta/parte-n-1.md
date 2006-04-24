@@ -1,0 +1,1 @@
+1º. Téngase por aprobada la Modificación del Plan Regulador Intercomunal de Valparaíso que incorporando el Satélite Borde Costero Sur, correspondiente a los territorios de las comunas de Algarrobo, El Quisco, El Tabo, Cartagena y San Antonio de la provincia de San Antonio.

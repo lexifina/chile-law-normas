@@ -1,0 +1,1 @@
+Artículo 2.7. Todas aquellas materias atingentes al desarrollo urbano que no se encuentren previstas por la presente Ordenanza, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones, de la Ordenanza General de Urbanismo y Construcciones, de los Planes Reguladores Comunales y de los Planes Seccionales, vigentes.
