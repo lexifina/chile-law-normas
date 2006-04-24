@@ -1,0 +1,5 @@
+MODIFICA RESOLUCION Nº 40 EXENTA, DE 1997, EN EL SENTIDO DE FACULTAR AL OFICIAL CIVIL DE LA OFICINA QUE INDICA PARA AUTORIZAR LAS FIRMAS QUE SE ESTAMPEN EN SU PRESENCIA
+Santiago, 19 de abril de 2006.- Hoy se resolvió lo que sigue:
+Núm. 1.160 exenta.- Vistos: Lo dispuesto en los artículos 35 y 40 de la ley Nº 19.477, Orgánica del Servicio de Registro Civil e Identificación; el oficio SJ. Ord. Nº 453 de 25 de febrero de 2005 y la resolución Nº 520 de fecha 14 de diciembre de 1996, de la Contraloría General de la República y sus posteriores modificaciones.
+Considerando: La necesidad que los habitantes de sectores rurales, puedan acceder a un ministro de fe para que autorice las firmas en las declaraciones juradas y otros documentos privados que se estampen en presencia de este funcionario de conformidad a la ley, teniendo en cuenta los factores de ubicación geográfica, climáticos, dificultades de acceso y medios de transportes, de acuerdo a las facultades que me han sido concedidas,
+Resuelvo:
