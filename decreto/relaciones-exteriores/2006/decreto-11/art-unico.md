@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Addendum Nº 1 al Convenio entre el Gobierno de Chile y la Comunidad Europea de Financiación Específico del Proyecto de "Apoyo a la Creación y Desarrollo de Empresas Innovadoras", suscrito el 14 de septiembre y el 15 de noviembre de 2005 en Bruselas y Santiago, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
