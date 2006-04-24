@@ -1,0 +1,2 @@
+Artículo único.- Introdúcese en el artículo 87 del decreto supremo Nº 537, de 2001, del Ministerio de Relaciones Exteriores, que aprueba el Reglamento de Ceremonial Público y Protocolo, las siguientes modificaciones:
+a) En la letra A intercálense entre las palabras "Un alto representante de las Iglesias Evangélicas" y "Contralor General de la República" las expresiones "Presidente del Tribunal Constitucional". Suprímense, por tanto, las palabras "Presidente del Tribunal Constitucional" de su actual ubicación.
