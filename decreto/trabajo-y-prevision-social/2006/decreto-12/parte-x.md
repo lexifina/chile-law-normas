@@ -1,0 +1,1 @@
+Acéptase a contar del 21 de marzo de 2006, la renuncia voluntaria que don Guillermo Larraín Ríos, RUT Nº 9.057.005-6, Grado 1º EF, formula a su cargo de Superintendente de Administradoras de Fondos de Pensiones.
