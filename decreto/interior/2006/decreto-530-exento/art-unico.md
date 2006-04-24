@@ -1,0 +1,2 @@
+Artículo único: Modifíquese, conforme a lo que se indica, el artículo segundo del decreto exento Nº 448, de fecha 25 de febrero de 2003, de Interior:
+"El vehículo señalado podrá guardarse en el domicilio particular del Sr. Gobernador Provincial de Valparaíso, como también en el domicilio del conductor de dicho servicio, ubicado en Población Villa Oriente, Pasaje Quellón, Número 29, Sector Santa Julia, de Viña del Mar, Provincia de Valparaíso, V Región, adoptándose por sus responsables los resguardos correspondientes".
