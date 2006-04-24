@@ -1,1 +1,1 @@
-Artículo 11º: El Servicio podrá celebrar y financiar la Navidad, para los afiliados y sus cargas familiares, siempre que sus recursos presupuestarios lo permitan.
+Artículo 11º: El Servicio podrá celebrar y financiar la Navidad y Fiestas Patrias, para los afiliados y sus cargas familiares, siempre que sus recursos presupuestarios lo permitan. Asimismo, el Servicio podrá financiar con sus propios recursos, de acuerdo a su disponibilidad presupuestaria, la contratación de seguros de vida para sus afiliados, y de salud para solventar gastos de ellos y/o sus cargas familiares.
