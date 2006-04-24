@@ -1,0 +1,1 @@
+Artículo 1.6. El Satélite Borde Costero Quintero - Puchuncaví comprende el territorio de la comuna de Quintero y el área territorial de la comuna de Puchuncaví no incluida en el Satélite Borde Costero Norte.

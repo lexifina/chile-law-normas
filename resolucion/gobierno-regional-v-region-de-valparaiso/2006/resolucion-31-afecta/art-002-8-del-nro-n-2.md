@@ -1,0 +1,1 @@
+Artículo 2.8. La supervigilancia del cumplimiento de las presentes normas y la interpretación técnica de ellas, será de responsabilidad de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la V Región, en conformidad con lo previsto en el artículo 4º de la Ley General de Urbanismo y Construcciones.

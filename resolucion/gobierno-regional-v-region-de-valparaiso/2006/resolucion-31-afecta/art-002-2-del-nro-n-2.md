@@ -1,0 +1,1 @@
+Artículo 2.2. El Plan Intercomunal de Valparaíso regula y orienta el proceso de desarrollo físico del territorio, en conformidad a lo dispuesto en el Título Segundo, párrafo 3º "De la Planificación Urbana Intercomunal", artículos 34º y siguientes de la Ley General de Urbanismo y Construcciones.

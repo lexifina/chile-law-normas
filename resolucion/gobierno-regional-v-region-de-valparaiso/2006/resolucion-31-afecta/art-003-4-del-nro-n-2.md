@@ -1,0 +1,1 @@
+Artículo 3.4. Las actividades económicas o productivas de carácter industrial u otro calificadas como inofensivas, podrán emplazarse en las áreas y zonas definidas por el Plan Intercomunal de Valparaíso en que expresamente se permitan los usos económicos productivos cualquiera sea su naturaleza.

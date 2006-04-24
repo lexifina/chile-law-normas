@@ -1,0 +1,1 @@
+Artículo 3.5. Cada comuna incluida en el Plan Intercomunal de Valparaíso definirá en su Plan Regulador Comunal las zonas que serán de usos mixtos y/o de usos exclusivos, a excepción de las previstas como exclusivas en el presente instrumento.
