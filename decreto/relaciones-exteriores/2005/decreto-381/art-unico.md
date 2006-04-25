@@ -1,0 +1,1 @@
+Artículo único:.- Promúlgase la Convención sobre la Pronta Notificación de Accidentes Nucleares, adoptada en Viena el 26 de septiembre de 1986, con la designación de autoridad de punto de contacto; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
