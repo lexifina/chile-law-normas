@@ -1,0 +1,2 @@
+Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- Por orden del Presidente de la República, Yerko Ljubetic Godoy, Ministro del Trabajo y Previsión Social.- Francisco Vidal Salinas, Ministro del Interior.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Lissette García Bustamante, Subsecretaria de Previsión Social.
