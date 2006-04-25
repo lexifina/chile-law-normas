@@ -1,0 +1,1 @@
+Artículo único:.- Promúlgase el Acuerdo de Cooperación para la Promoción de la Ciencia y la Tecnología Nucleares en América Latina y el Caribe (Arcal), adoptada en Viena el 25 de septiembre de 1998, con la designación de Coordinador Nacional a los efectos establecidos en dicho Acuerdo; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
