@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Relativo a Vuelos Humanitarios, entre la República de Chile y la República Argentina, suscrito en Santiago, el 20 de agosto de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
