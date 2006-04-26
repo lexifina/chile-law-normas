@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Centro de Padres del Instituto Alemán de Puerto Montt", con domicilio en la Provincia de Llanquihue, Décima Región de Los Lagos.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de mayo de 2003 y 25 de enero de 2006, otorgadas en la Notaría Pública de Puerto Montt, de don Hernán Tike Carrasco.
