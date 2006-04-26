@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2006, la renuncia no voluntaria al cargo de Directora Nacional, Grado 1C, del Instituto Nacional del Deporte de Chile, presentada por doña Macarena de los Angeles Carvallo Silva, RUT: 9.669.026-6, quien no se encuentra sometida a sumario administrativo ni tiene cargos pecuniarios.
