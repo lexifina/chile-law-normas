@@ -1,0 +1,1 @@
+Artículo 7º.- La información exigida en las letras a), b) y c) del artículo 6º deberá realizarse por los medios definidos en las letras a) o b) del artículo 4º. La información exigida en la letra d) del artículo 6º podrá realizarse por cualquiera de los medios definidos en el artículo 4º.
