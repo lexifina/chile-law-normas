@@ -1,0 +1,1 @@
+Prohíbese el tránsito de vehículos por calle Amunátegui de la comuna de Puerto Montt, entre las calles Guillermo Gallardo y Dr. Martín, salvo los vehículos de emergencia y los de residentes de inmuebles colindantes a calle Amunátegui.
