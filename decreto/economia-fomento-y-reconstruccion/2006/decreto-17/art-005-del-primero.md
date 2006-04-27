@@ -1,0 +1,2 @@
+Artículo 5º.- El rótulo deberá ser visible, encontrarse bien sujeto, estar al menos en el calzado del pie derecho, y ser fácilmente accesible. Será aplicable tanto a las marcas como a las etiquetas lo establecido en la Norma NCh1808.Of2004 con respecto al tamaño mínimo.
+La información contenida en el rótulo deberá figurar en idioma castellano y no podrá inducir a error o engaño al consumidor, debiendo estar en caracteres fácilmente legibles. La altura de los caracteres se someterá a lo dispuesto en la norma precedentemente referida.

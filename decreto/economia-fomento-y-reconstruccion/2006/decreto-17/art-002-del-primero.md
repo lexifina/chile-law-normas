@@ -1,0 +1,2 @@
+Artículo 2º.- Este reglamento se aplicará a todo tipo de calzado nuevo, fabricado con cualquier tipo de material, incluyendo los ortopédicos, exceptuando los calzados de seguridad o con características de juguete, los cuales tienen su propia regulación.
+Se aplica, por tanto, a los calzados incluidos en el capítulo 64 de la nomenclatura arancelaria del Sistema Armonizado Chileno (SACH), además del calzado ortopédico, incluido en la glosa "90211000".
