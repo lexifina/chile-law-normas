@@ -1,0 +1,1 @@
+Nómbrase, como titular, a contar del 11 de marzo de 2006, a doña Ana María Correa López, rol único tributario Nº4.702.311-4, en el cargo de Subsecretaria de Economía, Fomento y Reconstrucción, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
