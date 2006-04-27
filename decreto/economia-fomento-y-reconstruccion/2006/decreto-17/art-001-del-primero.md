@@ -1,0 +1,1 @@
+Artículo 1º.- Este reglamento establece los requisitos que se deben cumplir en forma obligatoria en la rotulación del calzado, de cualquier origen o procedencia, que se comercialice en el mercado interno.

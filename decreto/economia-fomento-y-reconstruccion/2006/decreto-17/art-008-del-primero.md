@@ -1,0 +1,9 @@
+Artículo 8º.- La indicación del tipo de material se efectuará de acuerdo a los siguientes criterios generales:
+a) Se rotulará mediante la expresión "CUERO" solamente las partes hechas en su totalidad con este material, y de acuerdo a lo establecido en el punto 4.4. a) de la Norma NCh1808.Of2004;
+b) Si una o más partes están hechas de materiales sintéticos, deberá indicarse el nombre genérico del producto, tal como PVC o POLIURETANO, sin hacer uso de expresiones tales como "cuero sintético"; "sustituto de cuero" u otras similares;
+c) Si una o más partes están hechas de material obtenido por aglomeración de viruta o fibra de cuero, se debe indicar mediante la expresión "FIBRA DE CUERO AGLOMERADA", sin hacer uso de expresiones tales como "cuero reconstituido" u otras similares;
+d) Si una o más partes están hechas con material textil, deberá indicarse el nombre genérico del producto.
+e) Si una o más partes están hechas con materiales distintos a los mencionados en los puntos anteriores, se deben identificar por su nombre genérico.
+f) Si una o más partes están hechas de una combinación de materiales, incluidos distintos tipos de sintéticos, textiles y otros, se debe indicar, para cada parte, el nombre genérico del material que sea igual o superior a 80%, indicando su porcentaje efectivo; si no hay uno que sea igual o superior a 80%, se debe mencionar los nombres genéricos de los dos materiales de mayor contenido, con su correspondiente porcentaje efectivo en orden decreciente. En su defecto, de no indicarse porcentaje, se puede rotular como sintético.
+En el caso de la capellada y forro, para la determinación porcentual de los materiales se considerará la superficie, sin tener en cuenta los accesorios o refuerzos tales como ribetes, protectores de tobillos, adornos, hebillas, orejas, anillos para ojetes o dispositivos análogos.
+En caso de la planta, la determinación porcentual de los materiales se basará en el volumen que los contenga.
