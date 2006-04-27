@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Unión El Golf", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de diciembre de 2004, 6 de diciembre de 2005, 13 de marzo y 3 de abril de 2006, otorgadas en las Notarías Públicas de Santiago, de don Raúl Iván Perry Pefaur, la primera, y de don Eduardo Avello Concha, la segunda, tercera y cuarta.
