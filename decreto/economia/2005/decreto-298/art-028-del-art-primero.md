@@ -3,4 +3,4 @@ a) Certificar productos basado en informes de organismos de inspección y/o labo
 b) Certificar productos respecto de los cuales haya participado en su diseño.
 c) Otorgar Certificados de Aprobación con información incompleta o errónea.
 d) Inspeccionar, ensayar o certificar productos para los cuales no cuenta con autorización de acuerdo al presente reglamento.
-e) No cumplir con los programas de verificación y calibración de los instrumentos de medida y patrones de referencia. (incorporar como requisito)
+e) No cumplir con los programas de verificación y calibración de los instrumentos de medida y patrones de referencia.
