@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 405, DE 1984, REGLAMENTO DE PRODUCTOS PSICOTROPICOS
+Núm. 3.- Santiago, 16 de enero de 2006.- Visto: Lo dispuesto en el Libro Cuarto y en los artículos 1º, 2º, 6º y 9º del Código Sanitario, DFL Nº 725, de 1967, Ministerio de Salud;
+Considerando: Lo propuesto por el Instituto de Salud Pública en sus oficios 6.110 y 7.677, de 18 de junio y 16 de agosto de 2005, y de 14 de junio de 2005 y por la División de Políticas Públicas Saludables y Promoción en su memorando B316/857, de 11 de noviembre ppdo., conforme a los informes del Centro Nacional de Información de Medicamentos y Farmacovigilancia, del Consejo Nacional de Estupefacientes, del Centro Nacional de Farmacología de la Facultad de Medicina de la Universidad de Chile y del Colegio Médico; y Teniendo presente: las facultades que me confiere el artículo 32 Nº 6, de la Constitución Política del Estado, dicto el siguiente,
+Decreto:
