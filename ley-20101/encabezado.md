@@ -1,0 +1,4 @@
+LEY NUM. 20.101
+AMPLIA EL CONCEPTO DE ACCIDENTE DE TRABAJO CONTEMPLADO EN LA LEY Nº 16.744, SOBRE ACCIDENTES DEL TRABAJO Y ENFERMEDADES PROFESIONALES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
