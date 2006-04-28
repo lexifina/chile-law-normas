@@ -120,6 +120,9 @@ AMINEPTINA (ácido 7 - [(10,
 dibenzo [a, d]
 ciclohepteno-5 il)
 amino] heptanoico)
+KETAMINA ±2-(2-clorofenil)-2-
+(metilamino)-
+ciclohexan-1-ona.
 Las sales de las sustancias enumeradas en esta Lista, siempre que la existencia de esas sales sea posible.
 La condición de venta de los productos que contengan estas drogas o sus sales es "BAJO RECETA CHEQUE". \
 DROGAS: LISTA III
@@ -327,5 +330,8 @@ MESOCARBO (imina de 3-(alfa-
 metilfenetil)-N-
 (fenilcarbamoil)
 sidnona)
+SIBUTRAMINA ±1-(4-clorofenil)-N,
+N-dimetil-alfa-(2-metilpropil)-
+Ciclobutanometanamina.
 Las sales de las sustancias enumeradas en esta lista.
 La condición de venta de los productos farmacéuticos que contengan estas drogas y sus sales es mediante "RECETA MEDICA RETENIDA".
