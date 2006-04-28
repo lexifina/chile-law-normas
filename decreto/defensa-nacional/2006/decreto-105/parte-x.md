@@ -1,0 +1,1 @@
+Nómbrase Subsecretaria de Marina, a contar del 11 de marzo de 2006, a la Sra. Sonia Carolina Echeverría Moya, R.U.N. 9.614.616-7, quien por razones impostergables del servicio deberá asumir sus funciones en la fecha indicada.
