@@ -1,0 +1,4 @@
+1. Nómbrase a contar del 11 de marzo de 2006, como Intendente titular en la X Región de Los Lagos, grado 1-A EUR, del Escalafón del Servicio de Gobierno Interior, a don Jaime Alberto Bertin Valenzuela (6.304.905-0), quien, por razones importergables de buen servicio debe asumir sus funciones en la fecha antes citada, sin esperar la total tramitación del presente decreto.
+2.- Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185 y la asignación de Responsabilidad Superior de un 40%.
+3. Los antecedentes personales de don Jaime Alberto Bertin Valenzuela se encuentran registrados en la Contraloría General de la República.
+4. Impútese, el gasto correspondiente, al ítem 21.01.004, del Presupuesto del Servicio de Gobierno Interior.
