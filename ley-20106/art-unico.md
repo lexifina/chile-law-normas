@@ -1,0 +1,1 @@
+"Artículo único.- Suspéndese la vigencia del artículo 50 A de la Ley General de Pesca y Acuicultura, que establece el reemplazo de inscripciones en el Registro Pesquero Artesanal, hasta el 30 de abril del año 2007 inclusive. Suspéndese, asimismo, la tramitación de las solicitudes de reemplazo presentadas entre la fecha de publicación de la ley Nº 19.849 y la de esta ley.".
