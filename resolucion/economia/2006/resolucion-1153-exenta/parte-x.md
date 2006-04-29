@@ -1,0 +1,3 @@
+1.- Establécese una zona de prohibición de calado de artes y aparejos de pesca en las aguas de soberanía y jurisdicción nacional correspondiente a una franja de 185 metros en todo el tramo del Límite Marítimo Internacional del Canal Beagle.
+2.- La infracción a las disposiciones de la presente resolución será sancionada de conformidad con el procedimiento y las penas contempladas en los títulos IX y X de la Ley General de Pesca y Acuicultura.
+3.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca, a la Dirección General del Territorio Marítimo y Marina Mercante y a la Dirección Nacional de Fronteras y Límites del Estado.
