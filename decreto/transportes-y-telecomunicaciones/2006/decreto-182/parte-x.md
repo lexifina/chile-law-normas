@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, otorgada a la empresa Telefónica Móviles Chile S.A., RUT Nº 87.845.500-2, con domicilio en Av. El Bosque Sur Nº 90, piso 13, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Elimínase los radioenlaces autorizados en virtud de los decretos supremos Nº 278, de 1981; Nº 223, de 1989, y Nº 159, de 1993, todos del Ministerio de Transportes y Telecomunicaciones, y sus modificaciones posteriores.
+2. Autorízase a la concesionaria para utilizar medios de terceros debidamente autorizados en la operación y explotación del servicio.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
