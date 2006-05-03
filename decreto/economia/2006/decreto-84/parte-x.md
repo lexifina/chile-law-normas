@@ -1,0 +1,1 @@
+Nómbrase, como titular, a contar del 11 de marzo de 2006, a doña Patricia María Chotzen Gutiérrez, Rol Unico Tributario Nº 6.377.939-3, en el cargo de Superintendenta de Electricidad y Combustibles, quien, por razones de buen servicio, deberá asumir sus funciones sin esperar la total tramitación de este decreto.
