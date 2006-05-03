@@ -1,0 +1,7 @@
+AUTORIZA CIRCULACION EN DIAS Y HORAS INHABILES Y DEROGA DECRETOS SUPREMOS QUE INDICA
+Núm. 236 exento.- Santiago, 14 de marzo de 2006.- Visto:
+Lo dispuesto por el decreto ley Nº 799, de 1974; la ley Nº 16.752, Orgánica de la Dirección General de Aeronáutica Civil; el decreto supremo (I) Nº 19, de 22 de enero de 2001; la resolución Nº 520, de 1996, de la Contraloría General de la República; el oficio ord. Nº A 0779, de 5 de diciembre de 2001, y el oficio circular Nº 26, de 15 de abril de 2003, ambos del Ministerio del Interior, que imparten instrucciones sobre autorización de circulación en días y horas inhábiles y sobre exención de uso de disco distintivo fiscal; lo propuesto por la Dirección General de Aeronáutica Civil por medio del oficio "O" Nº 05/0/1613/7418, de fecha 07.dic.2005; lo informado por la Auditoría de la Subsecretaría de Aviación por medio de oficio "O" Nº 181, de fecha 19.ene.2006,
+Considerando:
+a) Que, atendida la naturaleza de las funciones propias de la Dirección General de Aeronáutica Civil, se hace necesario que camionetas y buses de propiedad fiscal puedan mantenerse en circulación los días sábado en la tarde, domingo y festivos.
+b) Que atendido las nuevas adquisiciones de vehículos, las modificaciones de ubicación física de éstos y las bajas de vehículos fiscales, es necesario dejar sin efecto las autorizaciones de circulación dispuestas para vehículos de la Dirección General de Aeronáutica Civil y dictar nuevas normas sobre el particular.
+Decreto:
