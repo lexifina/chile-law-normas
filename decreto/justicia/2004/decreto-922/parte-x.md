@@ -1,0 +1,3 @@
+1.- Apruébase el acuerdo de reforma de estatutos y disolución de la entidad denominada "Corporación de Ayuda al Menor Cordam", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº1.728, de fecha 14 de octubre de 1976, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago y cancélase su personalidad jurídica.
+2.- Destínanse los bienes y el patrimonio de la entidad disuelta a la "Corporación de Protección y Ayuda a la Familia de Carabineros de Chile", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº831, de 13 de septiembre de 2002.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Intendente de la Región Metropolitana.
