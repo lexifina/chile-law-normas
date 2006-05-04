@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 501, de 2 de mayo de 2005, en el sentido de dejar establecido que don Marco Antonio Sepúlveda Ayala (RUN Nº 8.664.034-1), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
