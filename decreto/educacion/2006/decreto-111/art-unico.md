@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto supremo N° 13, de 2006, del Ministerio de Educación, que aprobó el reglamento de suscripción de convenios para los efectos de lo dispuesto en el Cuadro Anexo, Nómina de Exenciones al impuesto territorial, Párrafo I, Exención del 100%, letra B), N° 3, de la ley N° 17.235, agregando la siguiente disposición transitoria:
+"Artículo Primero Transitorio.- No obstante lo señalado en el artículo 3°, durante el año 2006, los convenios que rijan para dicho año podrán suscribirse hasta el 31 de julio."
