@@ -1,0 +1,1 @@
+Acéptase, a contar del 20 de marzo de 2006, la renuncia voluntaria al cargo de Jefe de División, grado 2 E.U.S., en el Ministerio Secretaría General de Gobierno, del funcionario don Fuad Eduardo Chahin Valenzuela, RUT. 10.526.592-1.
