@@ -1,1 +1,1 @@
-Artículo 7°.- La insignia correspondiente a Oficial consistirá en la medalla anterior, pero pendiente de una cinta de seda moaré con los colores rojo y azul por mitades, sobre la que irá una roseta de dos centímetros de diámetro con iguales colores.
+Artículo 7°.- La insignia correspondiente a Comendador consistirá solamente en la medalla y cinta descritas en el artículo anterior, sin la placa.
