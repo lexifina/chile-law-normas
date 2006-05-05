@@ -1,6 +1,1 @@
-Artículo 10°.- Sin perjuicio de la facultad del Presidente de la República para otorgar los grados precedentes cuando lo estime del caso, las solicitudes de concesión sólo podrán ser sometidas al Ministro de Relaciones Exteriores por las siguientes personas:
-a) Ministros de Estado;
-b) Jefes de Misiones Diplomáticas chilenas;
-c) Cónsules Generales de Chile y demás Cónsules por su conducto;
-d) Intendentes y Gobernadores; y
-e) Corporaciones científicas, artísticas, educacionales y sociales e instituciones industriales y comerciales.
+Artículo 10°.- Cuando no se lleven las insignias respectivas, la de Caballero podrá simbolizarse, en el traje civil, por medio de una cinta de tres milímetros de ancho, con los colores rojo y azul; la de Oficial, por medio de una roseta simple de siete milímetros de diámetro, con los mismos colores; la de Comendador, de una idéntica roseta con dos aletas de plata; y la de Gran Oficial, de igual roseta con una aleta de oro y otra de plata.
