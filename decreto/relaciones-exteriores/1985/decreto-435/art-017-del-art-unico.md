@@ -1,4 +1,1 @@
-Artículo 17°.- La Condecoración "Servicios Meritorios a la República" estará compuesta de los siguientes grados:
-a) Gran Oficial, Gran Estrella de Oro;
-b) Comendador, Estrella de Plata con Laureles de oro;
-c) Caballero, Estrella de Plata.
+Artículo 17°.- La Condecoración será otorgada por el Presidente de la República, a propuesta de un Consejo integrado por los Ministros del Interior, de Relaciones Exteriores, de Defensa Nacional, de Justicia y Secretario General de la Presidencia, quien, a la vez, tendrá a su cargo el Registro de esta Condecoración.
