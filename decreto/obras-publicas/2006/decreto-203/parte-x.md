@@ -1,0 +1,3 @@
+1.- Desígnase, a contar del 11 de marzo de 2006, a don Juan Eduardo Saldivia Medina, RUT Nº9.804.538-4, abogado, en el cargo de Subsecretario de Obras Públicas, Autoridad de Gobierno, grado "C" de la Escala Única de Sueldos, de la Planta de la Secretaría y Administración General de Obras Públicas, con residencia en Santiago.
+2.- Establécese que por razones impostergables de buen servicio, el Sr. Saldivia Medina, deberá asumir sus funciones en la fecha señalada precedentemente sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes por intermedio de la Dirección de Contabilidad y Finanzas, con cargos a los subtítulos 21-01-001, personal de planta, y 21-02-002, asignación profesional, de la Ley de Presupuestos de 2006.
