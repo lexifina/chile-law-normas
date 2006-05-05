@@ -1,1 +1,1 @@
-Artículo 19°.- La insignia y el diploma respectivos serán entregados al agraciado por la autoridad que designe el Presidente de la República, a menos que estime del caso hacerlo por sí mismo.
+Artículo 19°.- La Condecoración será otorgada por decreto supremo del Ministerio del Interior, el que será publicado en el Diario Oficial y en el que se expresarán los fundamentos por los cuales se otorga la distinción.
