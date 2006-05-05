@@ -1,1 +1,1 @@
-Artículo 16°.- La Condecoración será otorgada por el Presidente de la República, a propuesta de un Consejo integrado por los Ministros del Interior, de Relaciones Exteriores, de Defensa Nacional, de Justicia y Secretario General de la Presidencia, quien, a la vez, tendrá a su cargo el Registro de esta Condecoración.
+Artículo 16°.- Establécese la Condecoración "Servicios Meritorios a la República", que estará reservada a todo ciudadano chileno que haya prestado un servicio o realizado una acción cuyas consecuencias sean de especial relevancia.

@@ -1,1 +1,6 @@
-Artículo 11°.- Las solicitudes de concesión deberán llevar los siguientes datos: nombres y apellidos completos del candidato; nacionalidad; biografía resumida con indicación de los cargos o funciones que haya desempeñado, y relación detallada de los servicios prestados a la Nación.
+Artículo 11°.- Sin perjuicio de la facultad del Presidente de la República para otorgar los grados precedentes cuando lo estime del caso, las solicitudes de concesión sólo podrán ser sometidas al Ministro de Relaciones Exteriores por las siguientes personas:
+a) Ministros de Estado;
+b) Jefes de Misiones Diplomáticas chilenas;
+c) Cónsules Generales de Chile y demás Cónsules por su conducto;
+d) Intendentes y Gobernadores; y
+e) Corporaciones científicas, artísticas, educacionales y sociales e instituciones industriales y comerciales.
