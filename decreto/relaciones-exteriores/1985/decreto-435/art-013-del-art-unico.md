@@ -1,1 +1,1 @@
-Artículo 13°.- El Ministro de Relaciones Exteriores podrá suspender transitoriamente o cancelar el derecho de usar las insignias otorgadas, por todo acto deshonroso o infamante.
+Artículo 13°.- La insignia y el diploma respectivo serán entregados al agraciado por el funcionario que designe el Ministro de Relaciones Exteriores, a menos que el propio Ministro estime del caso hacerlo por sí mismo.
