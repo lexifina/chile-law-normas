@@ -1,1 +1,2 @@
-Artículo 15°.- Establécese la Condecoración "Servicios Meritorios a la República", que estará reservada a todo ciudadano chileno que haya prestado un servicio o realizado una acción cuyas consecuencias sean de especial relevancia.
+Artículo 15°.- La Dirección de Protocolo del Ministerio de Relaciones Exteriores llevará un registro especial en el que se inscribirán los nombres y demás datos pertinentes de todas las personas a quienes se confiere esta distinción.
+La misma Dirección recibirá las solicitudes de concesión que se presenten y dará oportuna cuenta de ellas al Ministro.
