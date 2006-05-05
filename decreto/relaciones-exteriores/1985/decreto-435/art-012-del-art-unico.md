@@ -1,1 +1,1 @@
-Artículo 12°.- La insignia y el diploma respectivo serán entregados al agraciado por el funcionario que designe el Ministro de Relaciones Exteriores, a menos que el propio Ministro estime del caso hacerlo por sí mismo.
+Artículo 12°.- Las solicitudes de concesión deberán llevar los siguientes datos: nombres y apellidos completos del candidato; nacionalidad; biografía resumida con indicación de los cargos o funciones que haya desempeñado, y relación detallada de los servicios prestados a la Nación.
