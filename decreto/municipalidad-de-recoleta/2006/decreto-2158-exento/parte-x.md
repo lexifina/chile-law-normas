@@ -1,0 +1,4 @@
+Reemplazar en el Título VI 13 por Kioscos
+B Son estructuras metálicas estacionadas, cerradas y techadas. Sus dimensiones serán determinadas por la dirección de atención al contribuyente y tomando como base el informe de la Dirección de Obras Municipales, los cuales considerará de manera relevante el giro comercial, el espacio disponible en la platabanda, la ubicación respecto a la esquina más cercana, el impacto en la adecuada circulación de personas y vehículos; y, en general, cualquier antecedente técnico atingente al ordenamiento urbano. El ancho mínimo contemplado para estos efectos será de 1 mt. por lado, hasta un máximo de 2.5 metros, y una altura mínima de 2 metros, hasta 3.5 metros como máximo.
+Agregar Título XI, Art. 28, letra B
+-522090 Venta al por menor de productos de confiterías, envasados de fábrica autorizados, y cigarrillos.
