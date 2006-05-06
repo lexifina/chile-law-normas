@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- Por orden de la Presidenta de la República, Osvaldo Andrade Lara, Ministro del Trabajo y Previsión Social.- Isidro Solís Palma, Ministro de Justicia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Lissette García Bustamante, Subsecretaria de Previsión Social.
