@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Cooperación y Asistencia Mutua en Materia Aduanera entre el Gobierno de la República de Chile y el Gobierno de la República de Corea, suscrito el 18 de noviembre del año 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
