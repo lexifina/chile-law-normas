@@ -1,0 +1,3 @@
+DESIGNA COMO SUBSECRETARIA DE SALUD PUBLICA A LIDIA AMARALES OSORIO
+Núm. 51.- Santiago, 13 de marzo de 2006.- Visto: El artículo 32 Nº9 de la Constitución Política de la República de Chile; la ley Nº19.937, publicada en el Diario Oficial del 24 de febrero del 2005; y los artículos 42 de la Ley Orgánica Constitucional sobre Bases Generales de la Administración del Estado; DFL Nº5/2004 del Ministerio de Salud que fija la Planta de Personal para la Subsecretaría de Salud Pública; artículos Nºs. 16º y 87º del DFL 29/05 que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo;
+Decreto:
