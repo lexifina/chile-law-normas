@@ -1,0 +1,3 @@
+1º.- Acéptase, a conta del día 5 de abril de 2006, la renuncia presentada por don Javier Etcheberry Celhay, R.U.T. Nº 4.891.404-7, al cargo de Director del Consejo Directivo del Banco del Estado de Chile y Presidente de esa entidad bancaria.
+2º.- Nómbrase, a contar del día 5 de abril de 2006, a don José Luis Mardones Santander, R.U.T. Nº 5.201.915-K, en el cargo de Director del Consejo Directivo del Banco del Estado de Chile y Presidente de esa entidad bancaria.
+El señor José Luis Mardones Santander, por razones impostergables de buen servicio, asumirá sus funciones en la fecha a contar de la cual se le nombra, sin esperar la total tramitación del presente decreto.
