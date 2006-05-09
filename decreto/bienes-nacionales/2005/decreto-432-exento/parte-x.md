@@ -1,0 +1,1 @@
+Déjase sin efecto el decreto (exento) Nº 132, de 6 de marzo de 2003, modificado por decretos (exentos) Nº 344, de 4 de junio del mismo año y Nº 586, de 16 de septiembre de 2004, respectivamente, todos del Ministerio de Bienes Nacionales.
