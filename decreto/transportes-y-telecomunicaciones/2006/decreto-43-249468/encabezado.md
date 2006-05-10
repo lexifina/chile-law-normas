@@ -1,0 +1,3 @@
+ESTABLECE ORDEN DE SUBROGACION DEL MINISTRO DE TRANSPORTES Y TELECOMUNICACIONES
+Núm. 43.- Santiago, 27 de marzo de 2006.- Visto: Lo dispuesto en el artículo 32, Nº 7, de la Constitución Política de la República de Chile; en el artículo 25 del D.F.L. Nº 1/19.653, de 2000, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; y en el artículo 81, letra a) del D.F.L. Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, Considerando: Las facultades de que me encuentro investida, y razones de buen servicio,
+Decreto:
