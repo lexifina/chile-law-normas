@@ -1,0 +1,2 @@
+1º Acéptase a contar del 1 de abril de 2006, la renuncia voluntaria presentada por el señor Luis Alberto Sougarret Seitz, RUT Nº 2.800.050-2, al cargo de Director Nacional del Servicio Nacional de Geología y Minería.
+2º Desígnase, a contar del 1 de abril de 2006, en el cargo de Director Nacional del Servicio Nacional de Geología y Minería, a don Patricio Alberto Cartagena Díaz, RUT Nº 9.901.947-6, abogado, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
