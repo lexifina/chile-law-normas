@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 11 de marzo de 2006, como Intendente titular en la VI Región del Libertador Bernardo O'Higgins, grado 1-A EUR, del Escalafón del Servicio de Gobierno Interior, a don Héctor Fernando Leiva Polanco (6.525.442-5), quien por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes citada, sin esperar la total tramitación del presente decreto.
+2.- Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3.- Impútese el gasto correspondiente al ítem 21.01.004, del presupuesto del Servicio de Gobierno Interior.
