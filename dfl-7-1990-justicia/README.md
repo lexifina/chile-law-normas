@@ -1,6 +1,6 @@
 # DFL 7: ADECUA PLANTAS Y ESCALAFONES DEL SERVICIO MEDICO LEGAL AL ARTICULO 5° DE LA LEY N° 18.834, SOBRE ESTATUTO ADMINISTRATIVO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3757&idVersion=1993-11-30>
-- Date: 1993-11-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de noviembre de 1993 (1993-11-30))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3757&idVersion=2006-05-11>
+- Date: 2006-05-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de mayo de 2006 (2006-05-11))
 - Text layer: html
 - Units: 1
