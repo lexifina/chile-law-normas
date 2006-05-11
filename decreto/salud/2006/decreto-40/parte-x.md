@@ -1,0 +1,3 @@
+1. Desígnase en calidad de titular a Ricardo Fábrega Lacoa, RUN: 10.275.449-2, como Subsecretario de Redes Asistenciales, Grado C EUS, en el Ministerio de Salud, a contar del 11 de marzo de 2006.
+2. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación del presente decreto.
+3. Acéptase la renuncia voluntaria presentada por Ricardo Fábrega Lacoa al cargo de Jefe de División, Grado 2º EUS, que sirve en calidad de titular en esta Secretaría de Estado, a contar del 11 de marzo de 2006.
