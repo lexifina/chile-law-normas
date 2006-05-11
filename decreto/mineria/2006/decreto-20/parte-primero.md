@@ -1,0 +1,1 @@
+Artículo primero: Declárase lugar de interés científico para efectos mineros la Reserva Nacional Ralco, ubicada en la comuna de Santa Bárbara, Provincia y Región del Bío Bío, creada por decreto supremo Nº429 de fecha 9 de septiembre de 1987, modificado por decreto supremo Nº249 de fecha 19 de abril de 1989, ambos del Ministerio de Bienes Nacionales.
