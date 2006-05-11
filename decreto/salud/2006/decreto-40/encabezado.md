@@ -1,0 +1,3 @@
+DESIGNA COMO SUBSECRETARIO DE REDES ASISTENCIALES A RICARDO FABREGA LACOA
+Núm. 40.- Santiago, 13 de marzo de 2006.- Visto: El artículo 32 Nº 9 de la Constitución Política de la República de Chile; la ley Nº 19.937, publicada en el Diario Oficial del 24 de febrero de 2005; y el artículo 42 de la ley Orgánica Constitucional sobre Bases Generales de la Administración del Estado; DFL Nº 04/2004, del Ministerio de Salud, que fija la planta de personal para la Subsecretaría de Redes Asistenciales; artículo 16º del DFL 29/05, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo.
+Decreto:
