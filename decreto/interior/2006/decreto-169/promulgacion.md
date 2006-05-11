@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Osvaldo Puccio Huidrobro, Ministro del Interior (S).- Cristián Barros Melet, Ministro de Relaciones Exteriores (S).- Osvaldo Puccio Huidrobro, Ministro de Defensa Nacional (S).- Pedro García Aspillaga, Ministro de Salud.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Felipe Harboe Bascuñán, Subsecretario del Interior.
