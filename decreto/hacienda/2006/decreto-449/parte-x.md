@@ -1,0 +1,2 @@
+1º Acéptase la renuncia presentada por don Domingo Eulogio Romero Cortés, RUT Nº 3.400.258-4, al cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación del Presidente de la República.
+2º Nómbrase a don Alejandro Ascui Robles, RUT Nº 4.100.201-8, por el período de dos años, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación del Presidente de la República.
